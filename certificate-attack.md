@@ -1506,3 +1506,36 @@ consistent with §7.9 (an unconditional certificate lemma would settle a hard op
 The circuit machinery already built (thickness §6k.1, span-thickness §6n.4, double covering
 §6l.3, strict super-criticality §6l.1) is exactly the toolkit for that branch, and it now has a
 sharp target: control R_C when the class system carries a circuit.
+
+## 7.13 ★ THE UNCONDITIONAL REFORMULATION: the certificate lemma is
+"sparsity vs dimension for functions flat on the evaluation set" [PROVED — no hypotheses]
+
+Keep the notation of §7.12 but DROP the independence assumption. Let D ⊆ C^Γ be the space of
+dependency vectors: λ ∈ D iff Σ_{g∈Γ}λ_g·g ≡ 0 as a function on F₂ⁿ. Balance now reads
+    Σ_g R_C(g)·g = 1  ⟹  R_C = δ_1 + λ  for some λ ∈ D.
+Every point z ∈ F₂ⁿ gives a CHARACTER ξ_z ∈ Γ̂ by ξ_z(g) := g(z) (multiplicativity of phase
+functions), and λ ∈ D says precisely that λ̂ vanishes on the evaluation set
+    E := {ξ_z : z ∈ F₂ⁿ} ⊆ Γ̂,  which generates Γ̂ (phases separate points of Γ).
+Taking Fourier transforms of R_C = δ_1 + λ and using FT(R_C) = |Ĉ|²:
+    **|Ĉ(ξ)| = 1 for every ξ ∈ E** — unconditionally (no class-independence needed).
+Conversely |Ĉ| ≡ 1 on E is exactly the statement that f = Σc_ip_i is unimodular. Hence:
+
+  **CERTIFICATE LEMMA ⟺ the following sparsity-vs-dimension statement.** Let Γ be a finite
+  abelian group of exponent 4, E ⊆ Γ̂ a generating subset, and C: Γ → C supported on N points
+  with |Ĉ| ≡ 1 on E and ⟨supp C⟩ = Γ. Then rank(Γ) ≤ Õ(√N).
+
+Sanyal's theorem is exactly the case **E = Γ̂** (flat everywhere ⟺ perfect autocorrelation),
+i.e. §7.12's independent branch; the general case only knows flatness on the generating subset
+E. So the entire remaining difficulty of the program — the annulus, the circuits, the dependent
+branch — is precisely the difference between "unimodular on a generating subset" and
+"unimodular everywhere", i.e. the size of the dependency space D. This is the cleanest
+formulation of the problem obtained anywhere in this project: no quadratic phases, no Gauss
+sums, no clusters — a single statement about sparse functions on a bounded-exponent abelian
+group that are flat on a prescribed generating set.
+
+Two immediate consequences.
+ (a) If |E| = |Γ̂| (evaluation surjective) the certificate lemma holds by §7.12. More usefully:
+     if E merely CONTAINS a subgroup of index ≤ poly, one can hope to run Sanyal's machinery on
+     the quotient — a concrete next target.
+ (b) The known partial results (dim ≤ O(s^{2/3}) or O(s/log s)) transfer to the same regime and
+     already give super-linear QUP bounds there (§7.12, Cor. 7.12.1).
