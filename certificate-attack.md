@@ -1724,3 +1724,46 @@ finite abelian group Γ and C is a function on Γ: a covering statement in Γ wo
 |A| = N directly. Open question to pursue: find the analogue of their auxiliary g inside the
 quadratic-phase group, i.e. a small-support h with supp(Ĉ) + supp(ĥ) ⊇ Γ̂ forced by the AND
 structure. This is now the most promising concrete route to an UNCONDITIONAL bound.
+
+## 7.19 ★★★ THE SYNDROME-SURJECTIVITY THEOREM: an EXPONENTIAL lower bound for δ (hence AND)
+whenever the syndrome map is surjective — unconditional, and tight on every known construction
+
+Let δ = δ_{x₀} = Σ_{p∈A}C(p)·p be an exact decomposition into quadratic phases (nonclassical
+allowed), Γ := ⟨A⟩ the generated group (exponent 4 after absorbing constants), N = |A|.
+Define the **syndrome map** σ: F₂ⁿ → Γ̂ by σ(z) := ξ_z, ξ_z(g) := g(z); its image E has
+|E| = number of cells of the partition induced by the phases.
+
+**Theorem SS.** N ≥ |Γ| / (|Γ| − |E| + 1). In particular, **if σ is surjective (E = Γ̂) then
+A = Γ, i.e. N = |Γ|**, and every coefficient has the same modulus.
+*Proof.* δ(z) = 0 for z ≠ x₀ says Ĉ(ξ_z) = 0 for every z ≠ x₀, so Ĉ vanishes on E ∖ {ξ_{x₀}}:
+|supp Ĉ| ≤ |Γ| − |E| + 1. The Donoho–Stark/Matolcsi–Szűcs uncertainty principle on the finite
+abelian group Γ gives |supp C|·|supp Ĉ| ≥ |Γ|, i.e. N(|Γ| − |E| + 1) ≥ |Γ|. If E = Γ̂ then
+supp Ĉ = {ξ_{x₀}} is a single point, so C is a constant times a character of Γ: |C| is nonzero
+everywhere, A = Γ, N = |Γ|. ∎
+
+**Corollary SS1 (exponential bound in the surjective regime).** If σ is surjective then
+N = |Γ| ≥ 2^{rank Γ} ≥ 2^{rank₃(δ)} ≥ 2^{n/3}, using rank₃(δ) ≥ n/3 (Lemma CW-nc). For
+decompositions into CLASSICAL phases the same argument gives N ≥ 2^{n/2} (Lovett's bound).
+So **Hatami's conjecture holds outright for all syndrome-surjective decompositions.**
+
+**Tightness — the theorem explains every construction known.**
+ • Characters: Γ = F₂ⁿ, σ injective on F₂ⁿ hence surjective onto Γ̂, N = 2ⁿ ✓ exactly.
+ • The blocks-of-3 construction (§7.8 = Ghasemi–Kopparty m = 4): Γ = Z₄^{n/3}, the syndrome
+   (|z_B| mod 4)_B is surjective, N = 4^{n/3} = |Γ| ✓ exactly, with all coefficients of equal
+   modulus 4^{−n/3} ✓ — precisely as Theorem SS forces.
+ • Ghasemi–Kopparty's own lower bound (m/(m−1))^r in the Z_m-character model is a different
+   (support-sum) argument; Theorem SS is sharper in the surjective regime and applies to the
+   full quadratic dictionary.
+
+**What an adversary must do to beat 2^{n/3}.** By Theorem SS, a decomposition with
+N ≪ 2^{rank Γ} must have syndrome DEFICIENCY |Γ| − |E| ≥ |Γ|/N − 1: the phases must generate a
+group whose syndromes are almost entirely unattained — massive redundancy, with the quadratics
+failing to equidistribute over their own group. Since rank(Γ) ≤ N always, and the deficiency is
+controlled by the biases (a value v is missed only if Σ_{g≠1}|E_z g(z)| ≥ 1, §6n.4), this is
+exactly the "thick/degenerate system" regime that the whole of Part I was built to analyse.
+**Unconditional dichotomy:**
+    either the system is syndrome-surjective — and then N ≥ 2^{n/3};
+    or the system is syndrome-deficient — and then it is rank-metrically thick, i.e. it has
+    many low-rank Z₄-combinations (bias ≥ deficiency by Parseval: #missed ≤ |Γ|Σ_{g≠1}2^{−ρ(g)}).
+This is the sharpest unconditional statement the project has produced about the QUP, and it is
+independent of the autocorrelation reduction (§7.12) — no independence hypothesis is used.
