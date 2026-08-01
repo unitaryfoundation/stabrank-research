@@ -1180,7 +1180,63 @@ STRATEGIC NOTE: this is even better than the exponent improvement the constants 
 for — instead of making annulus circuits impossible, it makes them CHEAP: the
 dependency-evasion route terminates in extraction, matching every other route of the siege.
 
-**Remaining gaps, named:** [GAP-α] the F₂ compression-structure theorem (subspace with many
+---
+# PART II — opus5 branch (from 2026-08-02). Reasoning only, no scripts.
+
+## 7.1 GAP-α is FALSE as stated [counterexample, PROVED]
+
+Claim tested: "a subspace V ⊆ Sym_n(F₂) with ≥ 2^{r/2} elements of rank ≤ r has its low-rank
+part on a common support U, dim U = O(r)."
+
+**Counterexample: the diagonal space.** V = {Diag(d) : d ∈ F₂ⁿ} (legitimate twisted forms:
+Diag(d) = B(Q) for Q = ¼Σ_a d_a|z_a|, a genuine nonclassical quadratic phase). rank(Diag(d))
+= |d|, so V has Σ_{i≤r}C(n,i) ≈ n^r elements of rank ≤ r — hugely thick — yet their supports
+are ALL the weight-≤r coordinate sets: no common O(r)-dim support exists. Also
+T(V) = Σ_{d≠0}2^{−|d|/2} = (1+2^{−1/2})ⁿ − 1 ≈ 1.707ⁿ ≫ 1, so V is "thick" in the §6n sense.
+∎
+
+**Why §6n's argument is not dead: the diagonal space carries NO circuits [PROVED].** The
+phases are e(Q_d) = ⊗_a v_{d_a} with v_0 = (1,1), v_1 = (1,i) ∈ C² (per-coordinate tensor
+factors). Since v_0, v_1 are linearly independent in C², the 2ⁿ tensor products are a BASIS of
+C^{2ⁿ}: all diagonal phases are linearly independent, so no dependency exists there. ∎
+Moral: thickness of the span is NOT the right certificate for extractability — §6n.5 must be
+re-derived from the CIRCUIT itself (which is more than its span). The §6n chain (1)–(4) —
+homogeneous circuit ⟹ sparse vanishing on image ⟹ image deficiency ⟹ span thickness — stands;
+only the closing move (5) fails, and GAP-α is retired as a target.
+
+## 7.2 Prism rigidity: unimodularity kills common-difference doubling [PROVED]
+
+**Theorem P.** Let f = Σ_{i=1}^m [a_i e(Q_i) + b_i e(Q_i + D)] be exact and unimodular, with
+all a_i, b_i ≠ 0, D ≠ 0 fixed, and the Q_i "generic" (the only coincidences among the 2m
+phases' pairwise differences are the forced ones). If the class system is independent, then
+m ≤ 2.
+*Proof.* For i≠j the class of Q_i − Q_j contains exactly the ordered pairs ((i,0),(j,0)) and
+((i,1),(j,1)), so balance (L4(b)) gives a_iā_j + b_ib̄_j = 0. Put b_i = t_ia_i: t_it̄_j = −1
+for all i≠j. For distinct i,j,k: (t_it̄_j)(t_jt̄_k) = |t_j|²t_it̄_k = (−1)(−1) = 1 while
+t_it̄_k = −1, forcing |t_j|² = −1. Contradiction for m ≥ 3. ∎
+Consistency: m = 2 is solvable (t_1 = 1, t_2 = −1) and is EXACTLY the coefficient pattern
+(½,½,½,−½) of the t=1 calibration function ✓. Corollary: the naive "every difference doubled
+by a common shift" configuration — the obvious way to keep additive energy at the trivial
+threshold while keeping span dimension ≈ N/2 — is unimodularity-forbidden.
+
+## 7.3 QUANTITATIVE NO-GO: B″ can never feed BSG [PROVED — kills §6c Step 2a as designed]
+
+B″ case (3) delivers weighted energy E_R ≥ 1/2. In the balanced regime |c_i|² = 1/N (which
+the adversary may always choose, and which case (2) of B″ explicitly permits since M = 1/N),
+each colliding quadruple contributes N^{−2}, so B″ guarantees only
+    #(non-diagonal, non-conjugate colliding quadruples) ≥ N²/2.
+Additive energy at this level is the TRIVIAL threshold: E(A) ≥ N² holds for every set, and
+E = Θ(N²) is the Sidon/near-Sidon regime. Balog–Szemerédi–Gowers requires E ≥ N³/K to output
+structure with poly(K) loss; here K ≈ N, so BSG (and a fortiori the PFR step) is VACUOUS.
+Hence the §6c "Step 2a" pipeline (dyadic levels → graph-BSG → GGMT-PFR → span-cost) cannot be
+driven by B″: the energy Fable's intake theorem produces is a factor N/polylog short of the
+BSG threshold. §6c's economics check on the calibration function was not a counterexample to
+this: that family has E ≈ N^{2.5}, i.e. it is energy-rich for reasons B″ does not supply.
+**Status:** the extraction architecture needs a stronger intake than B″. Repair candidate:
+the moment hierarchy (§7.4).
+
+**Remaining gaps, named (Fable's list, updated):** [GAP-α] RETIRED — false (§7.1); the F₂
+compression-structure theorem (subspace with many
 low-rank points ⟹ low-rank part concentrated on O(r)-dim support) — classical-flavored,
 needs citation or proof; [GAP-β] the non-homogeneous branch (affine/depth-one parts):
 mechanisms identified — alignment conditions either vanish entries (route 2 exponent gain)
@@ -1202,3 +1258,50 @@ theorem. These three are the program's complete remaining task list.
   best-of-4-branch alignment arithmetic, the swamp/idempotency mechanism — all reusable in
   the cluster program. Lesson: the failed write-up was maximally informative — it converted
   a two-branch design into a one-branch program and prevented a content-free paper section.
+
+## 7.4 THE MOMENT HIERARCHY [new tool — repair candidate for the §7.3 no-go]
+
+Fable used only the 2nd moment |f|² = 1. The identities |f|^{2k} = 1 give further constraint
+systems. Logical status (important): if the order-2 class system is INDEPENDENT, all class
+sums A_D vanish and the higher identities follow automatically — no new content. The
+hierarchy has content EXACTLY in the dependent branch (circuits), i.e. precisely the branch
+that blocks the annulus:
+  • 2nd moment: Σ_D A_D e(D) = 0 ⟹ in the dependent branch (A_D) is a nonzero vector of the
+    circuit space, not necessarily 0.
+  • 4th moment: the square must vanish too: Σ_{D,D'} A_D A_{D'} e(D + D') = 0 — the class-sum
+    vector must be a circuit whose sumset-square is again a circuit.
+  • 2k-th: all k-fold products remain circuits.
+Since circuits are rank-metrically THICK (§6k.1, §6n.4), a vector all of whose powers stay
+circuits is pushed toward support closed under iterated sumsets ⟹ subgroup structure ⟹ the
+span-cost lemma converts it to cheap queries. This is the first tool that could yield subgroup
+structure WITHOUT BSG, sidestepping §7.3 entirely.
+Sanity: near-Sidon sets (E = Θ(N²) — the §7.3 adversary) have generic 4-fold combinations
+uniquely represented, and the 4th-moment identity then forces c_ic̄_jc_kc̄_l = 0 — a
+contradiction. So the 4th moment kills the §7.3 adversary whenever some 4-fold combination is
+uniquely represented. CONCRETE NEXT LEMMA: "E(A) = O(N²) ⟹ some 4-fold combination
+Q_i−Q_j+Q_k−Q_l is uniquely represented (with nonzero coefficient product)", quantitatively.
+
+## 7.5 DIRECT ROUTE TO AND, bypassing the certificate entirely [PROVED parts + one conjecture]
+
+Let δ = δ_{x₀}; the AND-phase is 1 − 2δ_{1ⁿ}, so frank₃(AND-phase) = frank₃(δ) ± 1.
+Let δ = Σ_{i=1}^N c_i e(Q_i) be exact and minimal (so the Gram matrix G is invertible).
+  (a) ⟨δ, e(Q_j)⟩ = 2^{−n}·(unit) for every j ⟹ **Gc = 2^{−n}u with |u_j| = 1 for all j**.
+  (b) δ(x₀) = 1 ⟹ ‖c‖₁ ≥ 1.
+  (c) c = 2^{−n}G^{−1}u ⟹ 1 ≤ ‖c‖₁ ≤ 2^{−n}√N‖G^{−1}u‖₂ ≤ 2^{−n}N/λ_min(G), hence
+      **N ≥ λ_min(G)·2ⁿ**  [PROVED].
+Any bound λ_min ≥ 2^{−g(N)} for N-element quadratic-phase systems gives g(N) + log N ≥ n;
+with g(N) = Õ(√N) this yields N ≥ n²/polylog — THE AND MILESTONE — with no certificate lemma,
+no clusters, no BSG. BUT the telescoping Gauss chain (§6g.1) has λ_min ≤ 2^{−2(N−1)/3}, so
+g(N) = Θ(N) in general and the plain route caps at N ≳ n (the known bound). The exploitable
+gap: ill-conditioning must be compatible with the SPECIFIC right-hand side, which by (a) is
+FLAT (all |(Gc)_j| equal).
+  **FLAT-RHS CONJECTURE [sharpened target]:** for every N-element quadratic-phase system,
+  max{‖G^{−1}u‖₁ : |u_j| = 1 ∀j} ≤ 2^{Õ(√N)}.
+This suffices for N ≥ n²/polylog by (b)+(c). Evidence: the chain's near-null vector has
+geometrically decaying coefficients and a SINGLE-phase image (concentrated spectrum), whereas
+δ's flat spectrum forces every coordinate of Gc to be equally tiny — visible tension.
+Fourier form: δ = Σc_ie(Q_i) forces ∪_i spec(Q_i) to cover all 2ⁿ characters with near-perfect
+cancellation |Σ_{i∋α}c_iγ_{i,α}2^{−ρ_i/2}| = 2^{−n} at EVERY α; under square-root-cancellation
+heuristics this alone gives N ≥ 2^{Ω(n)} (Hatami), so the entire content is the
+perfect-alignment structure of Gauss-sum phases (the §6m.5 question) — but the target here
+(n², not exponential) is modest.
