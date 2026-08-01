@@ -1305,3 +1305,84 @@ cancellation |Σ_{i∋α}c_iγ_{i,α}2^{−ρ_i/2}| = 2^{−n} at EVERY α; unde
 heuristics this alone gives N ≥ 2^{Ω(n)} (Hatami), so the entire content is the
 perfect-alignment structure of Gauss-sum phases (the §6m.5 question) — but the target here
 (n², not exponential) is modest.
+
+## 7.6 FLAT-RHS CONJECTURE IS FALSE; but the delta route survives in sharper form [PROVED]
+
+Falsification: for the telescoping chain, let b be the near-null unit vector (λ_min ≈ 2^{−2N/3}).
+Choosing u_j := b̄_j/|b_j| (flat, |u_j| = 1) gives ⟨u,b⟩ = ‖b‖₁ ≥ 1, so
+‖G^{−1}u‖₂ ≥ ‖b‖₁/λ_min ≥ 2^{2N/3}. Hence max over flat u is exponential. ∎
+BUT in the application u is NOT adversarial: u_j = conj(e(Q_j(x₀))) is the EVALUATION vector at
+the isolated point. The surviving question is whether an evaluation vector can align with a
+near-null direction. Averaging: (1/2ⁿ)Σ_x |⟨u^{(x)}, b⟩|² = b†Ḡb ≈ λ_min, so ALL BUT a
+2^{−n}-fraction of evaluation vectors are nearly orthogonal to b; the decomposition needs the
+single point x₀ to be the exception. This is the correct sharpened form.
+
+## 7.7 THE CONDITIONING ROUTE: what the best possible bound on this route is [PROVED framing]
+
+From §7.5(c): frank₃(δ) = N ≥ λ_min(G)·2ⁿ. Equivalently, with G = 2^{−n}W†W (W = 2ⁿ×N matrix
+of phase values), the content is an ANTICONCENTRATION statement:
+  **CONDITIONING CONJECTURE.** For any N distinct quadratic phases and any unit c ∈ C^N,
+      E_x |Σ_i c_i e(Q_i(x))|² ≥ 2^{−cN}  for an absolute constant c.
+  Consequence: frank₃(δ_n) ≥ (n − log₂N)/c, i.e. a LINEAR-in-n bound with constant 1/c.
+Calibration of what is attainable: the telescoping chain (§6g.1) forces c ≥ 2/3, and if the
+chain is extremal (c = 2/3) the route yields **frank₃(δ) ≥ 1.5n** — a 3× improvement on the
+n/2 record of Lovett–Williams, by a completely different (analytic, not Chevalley–Warning)
+mechanism. Note this route CANNOT give superlinear bounds: c is an absolute constant. So it is
+a "consolation prize" route: new technique, better constant, no asymptotic breakthrough.
+Attack sketch (dual recursion): normalize Q_N = 0; on the spectral coset C_1 of the
+largest-coefficient phase, cancellation forces
+  c_1 2^{−ρ_1/2} + Σ_{j≥2} c_j 2^{−ρ_j/2}·(quadratic phase in α)·1[α ∈ C_1∩C_j] ≈ 0,
+again a quadratic-phase identity, on the dual side, with one fewer free term but an enlarged
+dictionary (phases restricted to sub-cosets). Induction on N with the enlarged dictionary is
+the natural line.
+
+## 7.8 A NEW UPPER BOUND FOR THE QUADRATIC UNCERTAINTY PRINCIPLE [PROVED — nontrivial]
+
+**Theorem U.** frank₃(δ_{0^n}) ≤ 4^{n/3}, hence the AND-phase (−1)^{x_1⋯x_n} = 1 − 2δ_{1^n}
+satisfies frank₃ ≤ 4^{n/3} + 1 = 2^{0.667n} + 1.
+*Proof.* Block of size 3: on F₂³ the Hamming weight |z| takes the four values 0,1,2,3, which are
+DISTINCT residues mod 4, so by character orthogonality on Z_4,
+    1[|z| = 0] = ¼ Σ_{a∈Z_4} i^{a|z|},
+and each i^{a|z|} = e(a(|z_1|+|z_2|+|z_3|)/4) is a legitimate nonclassical quadratic phase
+(depth-one, per-coordinate — the Tao–Ziegler canonical form). So frank₃(δ_{0³}) ≤ 4.
+δ_{0^n} = ⊗_{blocks} δ_{0³} and frank₃ is submultiplicative under tensor products (multiply the
+decompositions; block phases add, staying in the dictionary), giving 4^{n/3}. ∎
+Remarks. (i) The classical (Boolean-phase) dictionary cannot do this: the construction uses
+genuinely NONCLASSICAL depth-one phases, another instance of the nonclassical dictionary
+earning its keep. (ii) Small cases: frank₃(δ_{0²}) ≤ 3 explicitly
+(δ = ½·1 + ((1+i)/4)i^{|z|} + ((1−i)/4)i^{−|z|}, verified at all four points by hand), giving
+the weaker 3^{n/2} = 2^{0.79n}; the size-3 block is better. (iii) Block size 4 costs 8
+(weights 0 and 4 collide mod 4; separating them costs a factor 2), i.e. 2^{0.75n} — worse. So
+b = 3 is the optimum of this family. (iv) Any block b with frank₃(δ_{0^b}) < 4^{b/3} improves
+the exponent; the truth of the QUP is between the n/2 lower bound and 2^{0.667n}.
+
+## 7.9 HARDNESS CALIBRATION: the certificate lemma implies a super-linear QUP bound [PROVED]
+
+rank₃(δ_{0^n}) ≥ n/3 (CW-nc, §4c). If the certificate lemma holds in the form
+rank₃(f) ≤ Õ(√(frank₃(f))) for unimodular polynomial phases, then applying it to the AND-phase
+gives frank₃ ≥ n²/polylog. So **the certificate lemma is at least as hard as proving a
+super-linear lower bound for the quadratic uncertainty principle** — the problem Hatami posed
+in 2011, that Williams (CCC 2018) singled out as beyond current techniques, and whose record
+(n/2, Chevalley–Warning) has not moved since. Consequence for planning: proving the certificate
+lemma outright is not a realistic target for this program. The realistic deliverables are
+(i) new techniques with sub-quadratic gains, (ii) no-go/barrier theorems delimiting the
+approach, (iii) upper bounds (§7.8), (iv) structural theorems of independent interest
+(A″, prism rigidity, thickness, double covering).
+
+## 7.10 BARRIER THEOREM: Gram-level arguments cannot beat O(n) [PROVED]
+
+Formalize the class of arguments used throughout Parts I–II for the delta/AND target: they
+consume (i) the Gram matrix G of the phase system and (ii) the evaluation vector
+w = (e(Q_j(x₀)))_j at the isolated point (equivalently, the correlation vector, since
+⟨δ, e(Q_j)⟩ = 2^{−n}w̄_j). The exact content of the pair (G, w) is the single scalar equation
+    **w†G^{−1}w = 2ⁿ**
+(from c = 2^{−n}G^{−1}w̄ and c^Tw = δ(x₀) = 1). Since w†G^{−1}w ≤ ‖w‖₂²/λ_min = N/λ_min, the
+STRONGEST conclusion derivable from (G, w) alone is N ≥ λ_min(G)·2ⁿ. The telescoping Gauss
+chain realizes λ_min = 2^{−2(N−1)/3−O(1)}, so a system with N = 1.5n + O(log n) already
+satisfies the constraint: no contradiction is derivable below that size.
+**Therefore: no argument whose only inputs are the Gram matrix and the evaluation vector can
+prove a QUP lower bound better than 1.5n + O(log n).** In particular the conditioning route
+(§7.7) is capped at Θ(n) by construction, and any super-linear bound must use strictly finer
+data — e.g. the joint value-distribution of the map x ↦ (Q_1(x),…,Q_N(x)) (which the class
+structure of §§A″/B″ partially sees), not merely its second-order statistics. This is the
+precise sense in which the analytic half of the program is closed.
