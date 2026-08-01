@@ -1613,3 +1613,31 @@ statement to aim at is:
   C on an exponent-4 group.
 With it, §7.12 becomes: certificate lemma in the independent branch, for the FULL nonclassical
 dictionary, conditional only on unimodular-Sanyal over F₂.
+
+## 7.16 CONSOLIDATED STATEMENT OF THE OPUS5 MAIN THEOREM, with exact hypotheses
+
+**Theorem (certificate lemma, independent branch).** Let f: F₂ⁿ → C be unimodular with an exact
+decomposition f = Σ_{i=1}^N c_i e(Q_i) into quadratic phases (nonclassical allowed), all c_i ≠ 0,
+phases distinct modulo constants. Let Γ = ⟨e(Q_i)⟩ (constants absorbed into the c_i). Assume:
+ (H1) the difference system {e(Q_i)e(Q_j)^{-1}} ∪ {1} is C-linearly independent;
+ (H2) [only if the Q_i are not all classical] the no-loss lemma of §7.15(c);
+ (H3) Sanyal's sparsity-vs-dimension theorem holds for unimodular (not merely Boolean)
+      functions on F₂^k — the extension audited in sanyal-notes.md §4.1.
+Then rank₃(f) ≤ rank(Γ) ≤ O(√N·log N).
+
+**Corollary (super-linear QUP under (H1)).** If (−1)^{x_1⋯x_n} = Σ_{i=1}^N c_i(−1)^{q_i(x)} with
+classical quadratics q_i satisfying (H1), then N ≥ Ω(n²/log²n) — since Lovett's Chevalley–
+Warning argument gives rank ≥ n/2 for classical certificates (and CW-nc gives n/3 in general).
+Under the weaker s^{2/3}-type sparsity-dimension bounds this still yields N ≥ Ω(n^{3/2}).
+
+**Remaining task list of the whole project, in dependency order.**
+ T1. Unimodular Sanyal over F₂ (H3). Technical; Fable's four-branch arithmetic is not even
+     needed here (two-branch folding suffices), only the complex-alignment constant.
+ T2. The no-loss lemma (H2): rank⟨π(supp C)⟩ ≤ rank⟨supp π_*C⟩ + O(log N).
+ T3. The dependent branch (H1 fails): R_C = δ + λ with λ a circuit vector; by §6l.1 its
+     participants sit in a rank-metric ball of radius O(log N). This is the genuine open core
+     and — by §7.9 — is as hard as the super-linear QUP problem itself.
+T1 and T2 are write-ups; T3 is research. The project's honest position: the independent branch
+is SOLVED (modulo two technical write-ups), the dependent branch is the open problem, and the
+reduction of §7.13 says exactly what the dependent branch is: sparse functions on a
+bounded-exponent abelian group that are unimodular only on the evaluation set E.
