@@ -1799,3 +1799,16 @@ group whose syndromes are almost all unattained, while their pairwise difference
 exact linear dependency. Both conditions are rank-metric-thickness phenomena, i.e. exactly the
 clustered regime that Part I isolated. That is the single remaining gap between this project
 and Hatami's conjecture, and it is stated here in fully explicit terms for the first time.
+
+### 7.19b Hand verification of Theorem SS on three examples (all consistent)
+ • n = 1: δ = ½(1 + (−1)^z). Γ = {1,χ} ≅ Z₂; syndromes ξ_0 = triv, ξ_1 = sign ⟹ |E| = 2 = |Γ|,
+   surjective ⟹ theorem forces N = |Γ| = 2 ✓ (matches).
+ • n = 2, the 3-term decomposition ½·1 + ((1+i)/4)i^{|z|} + ((1−i)/4)i^{−|z|}: here
+   p = i^{|z|} has order 4 (p² = (−1)^{|z|} ≠ 1), so |Γ| = 4 while N = 3 < |Γ|. The theorem
+   REQUIRES deficiency, and indeed the syndromes are i^{|z|} ∈ {1, i, −1}: the value i³ is never
+   attained because |z| ≤ 2. |E| = 3 ⟹ bound N ≥ 4/(4−3+1) = 2 ✓ consistent, not tight.
+ • n = 3 block: p = i^{|z|} with |z| ∈ {0,1,2,3} attains all four residues ⟹ surjective ⟹
+   N = |Γ| = 4 ✓ exactly the construction.
+This trio is the theorem in miniature and also explains the block-size tradeoff: b = 2 is
+deficient (N = 3 < 4, rate 3^{1/2} = 1.732) while b = 3 is surjective (N = 4 = |Γ|, rate
+4^{1/3} = 1.587) — deficiency buys a little at b = 2 but surjective b = 3 wins asymptotically.
