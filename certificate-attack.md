@@ -1539,3 +1539,40 @@ Two immediate consequences.
      the quotient — a concrete next target.
  (b) The known partial results (dim ≤ O(s^{2/3}) or O(s/log s)) transfer to the same regime and
      already give super-linear QUP bounds there (§7.12, Cor. 7.12.1).
+
+## 7.14 THEOREM S₄ (the missing input): sparsity-vs-dimension over Z₄ for unimodular
+functions — proof plan assembled entirely from parts already proved in this project [SKETCH,
+all ingredients identified]
+
+Statement wanted: *let U: Z₄^k → C with |U| ≡ 1 and Fourier sparsity s := |supp Û|. Then the
+subgroup ⟨supp Û⟩ has rank ≤ O(√s·log s).* (Sanyal's theorem is the case Z₂^k, U Boolean.)
+This is precisely the input §7.12 needs; with it, the independent-branch certificate lemma is
+unconditional for the FULL nonclassical dictionary (exponent-4 Γ), not just classical phases.
+
+Why it should be provable HERE, with parts we already own:
+ 1. **Dimension = non-adaptive query complexity.** Over Z₄^k, querying characters β_1..β_t and
+    knowing ⟨β_i,ξ⟩ determines U iff supp Û ⊆ ⟨β_1..β_t⟩; by uniqueness of Fourier expansions
+    this is an equivalence, so the quantity to bound is the rank of ⟨supp Û⟩. [Same proof as
+    Gopalan et al.; no obstruction over Z₄.]
+ 2. **Uncertainty principle** on any finite abelian group: our L3 (§1) is proved for arbitrary
+    finite abelian groups — this is Sanyal's Thm 2.4 input, already in hand.
+ 3. **Autocorrelation/balance**: |U| ≡ 1 ⟹ Û⋆Û̃ = δ, i.e. TWXZ's Prop 14 in the exact
+    unimodular form — our L4/§7.12 Step 1.
+ 4. **Folding over Z₄ = the four-branch merge.** Restricting to a level set of one character
+    merges each ⟨β⟩-coset of 4 Fourier coefficients into one; the two arithmetic lemmas Fable
+    proved for exactly this situation transfer verbatim: best-of-four-branch alignment gain
+    |a + be^{iθ}| ≥ a + b/√2 (the identity a²+b²+√2ab − (a+b/√2)² = b²/2), and the
+    anti-aligned ℓ₁-decrement ≥ ab/(a+b) driven by the balance (§4e-progress, §3b). CRUCIALLY,
+    in this LINEAR setting every error term of Part I disappears: level sets of characters are
+    exact cosets, restricted characters stay orthonormal, Parseval is exact — the atom-
+    regularity machinery (B.1/B.2) is not needed at all.
+ 5. **Amortization**: Sanyal's outer recursion (pick the sparsest-heavy leaf; pay O(√s^{(i)})
+    queries; kill Ω(s^{(i)}) spectral classes; telescope to O(√s log s)) is generic and uses
+    only 1–4. Our ε-free setting makes his Lemma 3.4 (merging on a constant leaf) exact.
+So Theorem S₄ is a matter of writing Sanyal's proof over Z₄ with the four-branch arithmetic in
+place of ± folding. **This is the single most valuable piece of writing left in the project**:
+it converts §7.12 from "conditional on a literature question" to a theorem, and with it
+Corollary 7.12.1 (super-linear QUP in the independent-class regime) becomes unconditional.
+Ironic and pleasing: the Phase-1/Phase-2 machinery Fable built for the regular branch — which
+Theorem A′ then proved EMPTY at the quadratic level — is exactly the machinery needed at the
+linear level, where it works without error terms.
