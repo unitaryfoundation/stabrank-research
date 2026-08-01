@@ -1,0 +1,1204 @@
+# Certificate lemma attack: level-set queries and forced additive structure
+
+*Working notes, 2026-08-01. Status labels: [PROVED-HERE] = complete argument written below,
+pending one independent verification pass; [SKETCH] = believed, argument outlined, not complete;
+[OPEN] = the target. Notation as in the note (`note/quadratic-calibration-note.tex`): dictionary
+= nonclassical degree-≤2 polynomials Q over F₂ⁿ, canonical form Q = α + ι(M_Q + L_Q) + ¼Σd_a|z_a|,
+twisted form B(Q), twisted rank ρ(Q), Gauss bound, exact sparsity 2^ρ, rigidity for R-separated
+systems (note Thm "separated systems behave like characters").*
+
+**Goal (certificate lemma).** If f = Σ_{i=1}^N c_i e(Q_i) exactly, with |f| ≡ 1, show f is
+constant on the joint level sets of s quadratics with s = o(N) (dream: Õ(√N)).
+
+---
+
+## 1. Step 1: the query machinery [PROVED-HERE]
+
+**L1 (pencil expansion).** Let S be a quadratic with values in θ + ¼ℤ/ℤ. For v in that coset:
+
+  1[S(z) = v] = ¼ Σ_{λ=0}^{3} e(λ(S(z) − v)).
+
+*Proof.* S(z) − v ∈ ¼ℤ/ℤ ≅ ℤ₄; this is character orthogonality on ℤ₄. ∎
+
+Moreover, mod degree ≤ 1: 2S has degree ≤ 1 (doubling kills the quadratic part; depth-1 falls
+to ι(Σd_a z_a) — proved in the note's addition law), and 3S = −S ≡ S. So the pencil {λS}
+contributes only B(S) or 0 to twisted forms: **B(λS) = (λ mod 2)B(S)**.
+
+**Consequence.** Everything about joint level sets of queries S₁,…,S_s reduces to global
+twisted Gauss sums over the module Λ := {Σ_j λ_j S_j : λ ∈ ℤ₄^s} (a subgroup of the quadratics
+mod constants, |Λ| ≤ 4^s). Restriction to quadric level sets never leaves the toolkit.
+
+**L2 (class structure / b-space bookkeeping).** Given queries S₁,…,S_s, partition the terms:
+i ~ i′ iff Q_i − Q_{i′} ∈ Λ + (constants). Then on each atom A_b = {z : S_j(z) = b_j ∀j}:
+
+  f|_{A_b} = Σ_{classes j} P_j(b) · e(Q_{rep_j})|_{A_b},
+
+where P_j(b) = Σ_{i ∈ class j} c_i e(θ_i) χ_{λ_i}(b) is a k_j-term **character sum on ℤ₄^s**
+(k_j = |class j|, λ_i ∈ ℤ₄^s the coordinates of Q_i − Q_{rep_j} in Λ). This is verbatim
+Sanyal's class bookkeeping with value group ℤ₄^s in place of F₂^s. [Straightforward; the only
+care point is choosing representatives when the S_j are module-dependent.]
+
+**L3 (b-space uncertainty; Gur–Tamuz on any finite abelian group).** If p(b) = Σ_{t=1}^k a_t χ_t(b)
+with distinct characters χ_t of a finite abelian group G and not all a_t zero, then
+Pr_b[p(b) ≠ 0] ≥ 1/k.
+
+*Proof.* WLOG |a₁| maximal; multiply by χ̄₁ (preserves zero set and k). Then
+|a₁| = |E_b p χ̄₁| ≤ E[|p|·1_{p≠0}] ≤ (E|p|²)^{1/2} Pr[p≠0]^{1/2} = ‖a‖₂ Pr^{1/2}
+≤ √k |a₁| Pr^{1/2}, using orthonormality (exact Parseval on G). Cancel and square. ∎
+
+So the b-space half of Sanyal's engine (his Prop 3.2 + Lemma 3.3) is **unconditional** here.
+The x-space half (atoms have near-uniform density; restricted class-phases near-orthogonal on
+atoms) holds when classes are separated **modulo Λ**: min_{L∈Λ} ρ(Q_i − Q_{i′} + L) ≥ R for
+cross-class pairs — by expanding atom indicators via L1 and applying the Gauss bound. [SKETCH —
+the quantitative statement needs the same care as the note's Thm 6; expected to be routine.]
+
+---
+
+## 2. Step 2, regular branch: what unimodularity buys [PROVED-HERE, the session's main find]
+
+**L4 (autocorrelation balance).** Suppose |f| ≡ 1 and f = Σ_{i=1}^N c_i e(Q_i), all c_i ≠ 0,
+phases pairwise distinct mod constants. Let 𝒟 be the set of distinct nonzero difference classes
+{Q_i − Q_j mod constants : i ≠ j}. Suppose the phase family {1} ∪ {e(D)}_{D∈𝒟} is C-linearly
+independent (by the note's rigidity theorem this holds whenever the differences-of-differences
+are separated: ρ((Q_i−Q_j) − (Q_k−Q_l)) ≥ R₂ for distinct classes, with |𝒟|·2^{−R₂/2} < 1).
+Then expanding 1 = f·f̄ = Σ_{i,j} c_i c̄_j e(Q_i − Q_j) and equating coefficients:
+
+  (a) ‖c‖₂² = 1 (exact Parseval — not approximate), and
+  (b) for every nonzero class D: Σ_{(i,j): Q_i − Q_j ≡ D} c_i c̄_j e(θ_{ij}) = 0.
+
+*Proof.* Group the N² terms of f·f̄ by difference class; linear independence forces each class
+coefficient to match the expansion of the constant 1. ∎
+
+**L5 (conjugate pairs are exactly orthogonal).** [PROVED-HERE] For any quadratic D:
+⟨e(D), e(−D)⟩ = E e(2D) = e(2α_D) E (−1)^{ℓ_D(z)}, where ℓ_D(z) = Σ_a d_{D,a} z_a. Hence:
+either d_D ≠ 0 and e(D) ⊥ e(−D) EXACTLY, or d_D = 0 (D classical mod const), in which case
+−D ≡ D mod constants and the two classes coincide. (2D = 2α + ι(ℓ_D) by the addition law.)
+
+**Theorem A (unimodularity forces additive structure) — CORRECTED after verification pass.**
+[PROVED-HERE] Let |f| ≡ 1 admit an exact N-term decomposition, N ≥ 2, with all c_i ≠ 0 and
+phases pairwise distinct mod constants. Then the phase system CANNOT be simultaneously:
+  (i) Sidon on ordered pairs: D_{ij} ≡ D_{kl} mod constants ⟹ (i,j) = (k,l); and
+  (ii′) separated off conjugates: ρ(D_{ij}) ≥ R₂ for all i ≠ j, and ρ(D_{ij} − D_{kl}) ≥ R₂
+        for all pairs of distinct classes with D_{kl} ∉ {D_{ij}, −D_{ij}},
+        where (N² )·2^{−R₂/2} < 1.
+
+*Proof.* Under (ii′) the Gram matrix of {1} ∪ {e(D)}_{D∈𝒟} has off-diagonal entries bounded
+by 2^{−R₂/2} except at conjugate-pair positions, where L5 gives EXACTLY 0 (a conjugate pair
+of distinct classes forces d_D ≠ 0 by L5). The rigidity proof (Gershgorin on the Gram matrix)
+uses only these inner-product bounds, so {1} ∪ {e(D)} is linearly independent. L4 then gives
+per-class cancellation; under (i) each class holds one ordered pair, so some c_i c̄_j = 0 —
+contradiction. ∎
+
+**Why the correction was needed (recorded honestly).** The original hypothesis (ii) demanded
+separation of ALL differences-of-differences — unsatisfiable: conjugate classes always sit at
+twisted-rank distance ρ(2D) = 0, since doubling kills the quadratic part. The repair is not a
+weakening but a sharpening: the offending pairs are exactly orthogonal (L5), which is stronger
+than separated. The contrapositive is unchanged: every exact multi-term decomposition of a
+unimodular function contains a cluster (some ρ(D_{ij}) < R₂), an approximate parallelogram
+(ρ(D_{ij} − D_{kl}) < R₂ for a non-conjugate class pair), or a Sidon violation (an exact
+parallelogram).
+
+**Contrapositive, plainly:** every exact quadratic-phase decomposition of a unimodular function
+(with more than one term) contains either
+  • a **cluster** (two terms whose difference has low twisted rank — including the degree-≤1
+    "same quadratic part" case), or
+  • an **approximate parallelogram**: (i,j) ≠ (k,l) with ρ((Q_i−Q_j) − (Q_k−Q_l)) small,
+    i.e. genuine additive structure in the phase system.
+
+Sanity checks: the r² decomposition of the calibration function has exact parallelograms
+(Q₁−Q₃ = Q₂−Q₄ = q₀−q₁ at t=1) AND rank-0 differences (Q₁−Q₂ = ι(x)); Gauss-sum identity
+decompositions of (−1)^q are entirely clustered. No known decomposition violates Theorem A. ✓
+
+**Hand verification of L4(b) on the t=1 calibration example.** f = ½[(−1)^{q₀} + (−1)^{x+q₀}
++ (−1)^{q₁} − (−1)^{x+q₁}], c = (½,½,½,−½), ‖c‖₂² = 1 ✓ (a). Nonzero difference classes and
+their coefficient sums:
+  • D = ι(x): pairs (1,2) and (3,4): ¼ + (½·(−½)) = ¼ − ¼ = 0 ✓
+  • D = ι(q₀+q₁): pairs (1,3) and (2,4): ¼ + (½·(−½)) = 0 ✓
+  • D = ι(q₀+q₁+x): pairs (1,4) and (2,3): −¼ + ¼ = 0 ✓
+(conjugate classes symmetric). Every nonzero class cancels — and each cancellation happens
+across a parallelogram pair, exactly the mechanism Theorem A says must be present. The example
+satisfies unimodularity *because of* its additive structure, not despite it.
+
+**Why this matters.** This is the exact-regime seed of a Balog–Szemerédi–Gowers-type argument:
+unimodularity *forces* the phase multiset to be additively non-generic. Iterating (every
+"difference-collision-free and separated" sub-configuration is forbidden) should force
+macroscopic additive structure — many parallelograms ⟹ the phases correlate with a coset of a
+small subgroup of the quadratics group ⟹ few clusters/low-dimensional Λ-structure. This is the
+missing bridge between "arbitrary decomposition" and the structured decompositions our two
+theorems handle. It is also exactly the quadratic analogue of the role TWXZ's Prop 14
+(autocorrelation) plays in the linear proof.
+
+---
+
+## 3. Step 2, both branches assembled [SKETCH]
+
+Regular branch (all relevant systems separated): approximate Parseval gives ‖c‖₁ ≤ √(2N) —
+the analogue of Sanyal's Claim 2.3. Folding: query S = Q_{i*} − Q_{j*} for the two heaviest
+terms; on each of the 4 level sets the pair merges with relative phase ω₄^λ, and on at least
+one branch alignment within π/4 gives |merged| ≥ |c_{i*}| + cos(π/4)|c_{j*}| — a TWXZ Phase-1
+boosting step with constant-factor loss. [SKETCH]
+
+**Phase-2 engine identified (2026-08-01, after the verification pass).** [SKETCH, promising]
+Note first a consequence of Theorem A: for unimodular f, a separated system can NEVER be Sidon
+— exact parallelograms must exist, i.e. in the regular branch the difference classes have
+multiplicity. Now query S = D_{i*j*}. Which pairs merge on the level sets of S? Pair (i,j)
+merges iff D_{ij} ∈ {λS mod constants}: λ = 2 is impossible in the regular branch (2S has
+ρ = 0 < R), so the merging pairs are EXACTLY the class of S (λ=1) and its conjugate class
+(λ=3) — i.e. one query simultaneously merges the heaviest pair AND all of its parallelogram
+partners, and nothing else. Moreover L4(b) says the class coefficient sum vanishes:
+Σ_{class} c_i c̄_j e(γ_{ij}) = 0. So the heaviest product c_{i*}c̄_{j*} is cancelled within
+its own class by the partners — on the branch where we align the heaviest pair positively,
+the partners are in aggregate anti-aligned. This is structurally identical to the P₊/P₋
+balance that drives TWXZ's Phase-2 ℓ₁-decrement (their Prop 14 ⟹ aligned mass = anti-aligned
+mass ⟹ every fold destroys ℓ₁ proportional to the top coefficient). The pieces of a
+conditional certificate theorem for separated systems are therefore all present:
+  Phase 1 (boost top coefficient via ℓ₁ ≤ √(2N) and aligned merges),
+  Phase 2 (ℓ₁ decrement via class balance),
+  and the merge bookkeeping is CLASS-wise (each query kills a whole difference class).
+To be written carefully: atom-relative inner products (regularity errors per round), the ℤ₄
+four-branch recursion (certificate must determine f on every branch), and how separation
+degrades as queries accumulate (each query adds elements to Λ; cross-class separation must be
+re-checked modulo the growing Λ — this is where the cluster branch can be triggered mid-run).
+Target statement: a unimodular N-term decomposition whose system remains R-separated mod Λ
+throughout is constant on a joint level set of O(√N · polylog) quadratics.
+
+Cluster branch: by Theorem A the only escapes from the regular branch are clusters and
+parallelograms. Clusters merge by the cluster theorem into e(Q)·(Fourier-sparse) objects;
+parallelograms feed the BSG-type iteration above. The recursion must therefore run on the mixed
+class {Σ_ℓ e(Q_ℓ) g_ℓ : g_ℓ sparse} — equivalently, clustered pure decompositions.
+
+---
+
+## 3b. Theorem B: the conditional certificate — assembled skeleton (2026-08-01) [SKETCH, ~80%]
+
+**Target statement (approximate form — see the endgame obstruction below for why).**
+Let |f| ≡ 1 with exact N-term decomposition, and suppose the system is *(R,m)-persistently
+separated*: for every chain of ≤ m queries the procedure below can make, all class differences
+remain ρ ≥ R modulo the growing module Λ, with 4^m·N²·2^{−R/2} ≤ 2^{−R/4} (so R ≳ m + log N
+suffices; with m = O(√N log N) the hypothesis reads R ≥ C√N log N — strong, but this is the
+conditional branch). Then there is a chain of ≤ m = O(√N log N) level-set queries and a branch
+choice such that on the final atom A, sup_{z∈A} |f(z) − u| ≤ 2^{−R/4} for a unimodular
+constant u.
+
+**Assembly, with the arithmetic verified this session:**
+
+*Phase 0 (exact bookkeeping).* On every atom in the chain, f|_A = Σ_j γ_j e(Q_j^rep)|_A holds
+EXACTLY (class members restrict to scalar multiples of the representative — no approximation).
+Approximation enters only through the atom-relative inner products (atom densities and
+orthogonality), controlled by the separation hypothesis. ‖γ‖₂² ≈ 1 (approx Parseval on the
+atom); ‖γ‖₁ ≤ √(2N)(1 + o(1)) initially and never increases under merging (triangle
+inequality).
+
+*Phase 1 (boosting).* Query S = difference of the two heaviest classes. λ = 2 merging is
+impossible (ρ(D) ≥ R > 0), so as the branch value ranges over ℤ₄ the relative phase of the
+merging pair takes all four values ω₄^k·const; the best branch has relative angle ≤ π/4, and
+  |γ_{j*} + e^{iθ}γ_{k*}| ≥ |γ_{j*}| + |γ_{k*}|/√2   whenever cos θ ≥ 1/√2
+(verified exactly: a² + b² + √2ab − (a + b/√2)² = b²/2 ≥ 0). With a₂ ≥ (3/4 − ε)/‖γ‖₁ from
+approximate Parseval, O(‖γ‖₁) = O(√N) queries boost the top class coefficient past 1/2.
+
+*Phase 2 (ℓ₁ decrement via the balance).* The atom-level analogue of L4(b) holds
+approximately: each class-coefficient of |f|² = 1 is ≤ ε in modulus. For the queried class
+this gives a four-sector version of TWXZ's P₊/P₋ balance. Verified arithmetic:
+  (i) from Re Σ w_p e^{iθ_p} = 0 (± ε) with the top pair contributing w₀ at angle ≤ π/4,
+      the anti-aligned mass (cos < 0) is ≥ w₀/√2 − ε;
+  (ii) an anti-aligned merge of magnitudes a, b (cos θ ≤ 0) drops ℓ₁ by ≥ ab/(a+b) ≥ min(a,b)/2
+      (from |a + be^{iθ}| ≤ √(a²+b²) ≤ (a+b) − ab/(a+b)).
+Together: once a₁ > 1/2, each query drops ‖γ‖₁ by a constant, so O(√N) further queries bring
+‖γ‖₁ ≤ 1 + δ. Crucially, one query merges the ENTIRE difference class of S simultaneously
+(all parallelogram partners — the multiplicity Theorem A guarantees), which is what makes
+many-pairs-per-query possible, exactly as folding does in TWXZ.
+
+*Error management.* Two schemes: (worst case) demand R ≳ 4^{#queries}-free bounds via
+system-regularity of the queried module — gives R ≳ m + log N as in the hypothesis; (average
+case) b-space Parseval shows Σ_b (density(A_b) − 4^{−s})² = small, so TYPICAL branches have
+small error — but Phase 1/2 need a SPECIFIC branch (the aligning one), so the average-case
+scheme needs the alignment and typicality events to intersect; deferred.
+
+**THE ENDGAME OBSTRUCTION — RESOLVED for the intended targets (2026-08-01, second session).**
+Original formulation: TWXZ finish with ℓ₁ ≤ 1 + EXACT Parseval; our atom-orthogonality is
+approximate, so a tiny nonzero residual survives and no approximate argument kills it.
+Both proposed routes were tried; results:
+
+**Route 2 (exactification) — RESOLVED by discreteness. [PROVED-HERE, elementary]**
+
+*Exactification Lemma.* If f takes values in a finite set V ⊂ C with minimum pairwise
+distance c > 0, A ≠ ∅, and sup_{z∈A}|f(z) − u| ≤ ε < c/2 for some constant u, then f is
+EXACTLY constant on A. (Any two values of f on A are within 2ε < c, hence equal.) ∎
+
+This applies to every target we actually care about: f = e(P) with P a nonclassical
+polynomial of degree d has depth ≤ d−1, so its values lie in a coset of μ_{2^d}; the value
+gap is c = 2sin(π/2^d). Magic phase (d = 3): values in μ₈·e(α), c = 2sin(π/8) ≈ 0.765;
+AND-phase: μ₂, c = 2. So for Theorem B applied to polynomial phase functions: run the engine,
+add ONE extra query (the surviving representative Q₁, so that γ₁e(Q₁) is constant on the
+final sub-atom), get sup|f − const| ≤ δ′ ≤ 2^{−R/4}; for R ≥ 8 this is below c/2, and the
+Lemma upgrades to EXACT constancy. The obstruction exists only for unimodular functions with
+continuum-valued phases — outside our targets. Conceptual point worth recording: discreteness
+of polynomial phase values is a rigidity resource that exactly dodges the Lovitz–Steffan
+fragility; the exact-regime theory is robust FOR POLYNOMIAL PHASES even though it is fragile
+for arbitrary states. The general question (must a sup-small exact clustered combination
+vanish on a large structured set?) remains open and interesting but is NO LONGER BLOCKING.
+
+**Route 1 (ε-tolerant outer recursion) — POSITIVE, with one new device. [SKETCH]**
+
+The quadratic analogue of Sanyal's outer recursion faces lingering "ghost" classes: even with
+exact leaf constancy (which discreteness now provides), atom-level rigidity is approximate,
+so vanishing of a separated system on an atom forces only |γ_j| ≤ ε_atom, not γ_j = 0.
+Resolution — thresholded counting:
+  • call a class LIVE if |γ| > ε_atom, GHOST otherwise;
+  • ε-version of Sanyal's Lemma 3.4: on a leaf made (exactly) constant, every live class must
+    merge with some other class mod the new queries — a surviving singleton would retain its
+    coefficient exactly, contradicting |γ| > ε_atom vs the atom-rigidity bound; so per round,
+    every live spectrum element of the chosen leaf merges or ghosts;
+  • BOTH channels decrement the live-class count, so Sanyal's amortization runs on live
+    classes; ghosts contribute ≤ N·ε_atom to any value, and every value conclusion is
+    exactified by the Exactification Lemma at each leaf.
+Remaining to write: the full ε-quantified recursion (ghost births at branchings, threshold
+hysteresis when live+ghost merge, error accumulation ≤ #rounds·N·ε_atom ≪ c). No visible
+obstruction; bookkeeping only.
+
+## 4. The potential function [OPEN — the target for next sessions]
+
+Wanted: μ(decomposition) with (1) μ ≥ (number of queries needed to finish), (2) μ decreases by
+a definite amount per query round in BOTH branches, (3) μ(N pure separated terms) = Õ(√N).
+Candidate shapes: μ = Σ_ℓ w(‖ĝ_ℓ‖₁) over the cluster representation, w concave (√ ?); or a
+two-term potential (Sanyal class count) + (total cluster ℓ₁-mass), with the exchange rate
+between the two calibrated by the merging costs. The forced-parallelogram theorem suggests a
+third component: an additive-energy term E(Q₁,…,Q_N) (number of low-rank parallelograms), with
+L4 guaranteeing E > 0 and BSG converting large E into cluster progress.
+
+Concrete next tasks, in order:
+1. ~~Independent verification pass of L1–L4 and Theorem A~~ DONE 2026-08-01: L1–L3 confirmed;
+   L4/Theorem A had an unsatisfiable hypothesis (conjugate pairs at distance ρ(2D) = 0),
+   repaired via L5 (conjugate pairs exactly orthogonal). Corrected Theorem A above.
+2. Write the regular-branch Phase 1/Phase 2 in full (the O(√N) conditional certificate).
+3. Formalize "iterated Theorem A ⟹ additive energy lower bound" (the BSG step) — this is
+   where the real novelty/risk sits.
+4. Only then: the combined potential.
+
+## 4b. Verification-pass notes (2026-08-01)
+
+- L1: values of S confined to α + ¼ℤ/ℤ verified from the canonical form; 4S ∈ constants
+  (φ: ℤ₄^s → G_Q/C is a well-defined ℤ₄-module map); B(λS) = (λ mod 2)B(S) via 2S = 2α + ι(Σd_a z_a).
+- L2 subtlety 1: the procedure must keep φ INJECTIVE (skip any query lying in Λ mod constants
+  — it refines nothing); otherwise formal b-labels overcount atoms and b-space arguments misfire.
+- L2 subtlety 2: Λ always contains degree-≤1 elements (all 2S). These have ρ = 0 but are
+  harmless: nonconstant degree-≤1 phases are characters and equidistribute EXACTLY. Atom-density
+  regularity must be demanded only of the genuinely quadratic elements of Λ:
+  atom densities = 4^{−s}(1 + error), |error| ≤ Σ_{λ: deg(λ·S)=2} 2^{−ρ(λ·S)/2}; need
+  R > 4s + O(1) for the crude bound, or per-λ bookkeeping for better constants.
+- L3: proof is verbatim valid for any finite abelian group (only orthonormality used).
+- L4/Thm A: gap found and fixed as documented above. Distinct-conjugate classes force d_D ≠ 0;
+  the Gershgorin argument in the note's rigidity theorem uses only inner-product bounds, so
+  exact zeros at conjugate positions are fine (a remark to that effect should be added to the
+  note's Thm 6 if this is ever written up).
+
+## 4c. The Chevalley–Warning gate: nonclassical quadratics — RESOLVED POSITIVELY (2026-08-01)
+[PROVED-HERE]
+
+**Lemma CW-nc.** Let Q₁,…,Q_m be nonclassical polynomials of degree ≤ 2 on F₂ⁿ with 3m < n.
+Then there is x* ≠ 0 with Q_i(x*) = Q_i(0) for all i. Consequently, if NOR (or AND, after the
+affine shift x ↦ x + 1ⁿ, which preserves the dictionary) is determined by m nonclassical
+quadratics — NOR = Γ(Q₁,…,Q_m) — then m ≥ n/3.
+
+*Proof.* Write Q_i canonically: Q_i − Q_i(0) = ι(M_i + L_i) + ¼ Σ_{a∈D_i} |x_a| where
+D_i = supp(d_i). The level-set condition Q_i(x) = Q_i(0) is the ℤ₄ equation
+2|M_i(x)+L_i(x)| + |x_{D_i}| ≡ 0 (mod 4), where |x_{D_i}| is the Hamming weight on D_i.
+Split by bits:
+  • bit 0: |x_{D_i}| must be even, i.e. the CLASSICAL LINEAR equation ℓ_i(x) := Σ_{a∈D_i} x_a = 0
+    (if |x_{D_i}| is odd the ℤ₄ equation fails outright, since 2|M+L| is even);
+  • bit 1: given evenness, |x_{D_i}| ≡ 2s_i(x) (mod 4) where s_i(x) = second bit of the weight
+    = e₂(x_{D_i}) mod 2 (Lucas: the k-th bit of the Hamming weight is e_{2^k} mod 2) — so the
+    condition becomes the CLASSICAL QUADRATIC equation M_i(x) + L_i(x) + e₂(x_{D_i}) = 0.
+So each nonclassical level-set condition is EXACTLY equivalent to one classical linear plus one
+classical quadratic equation, all vanishing at 0. Total degree of the system: m·(1+2) = 3m < n.
+By Chevalley–Warning over F₂ the number of common zeros is even; 0 is one; a second x* ≠ 0
+exists. For the determination consequence: NOR(x*) = Γ(Q(x*)) = Γ(Q(0)) = NOR(0) = 1 forces
+x* = 0 — contradiction. ∎
+
+Remarks: (i) the classical bound n/2 degrades only to n/3 — nonclassicality costs exactly the
+extra linear equation per polynomial; (ii) upper bound rank₃(NOR) ≤ ⌈n/2⌉ via pairing, so
+n/3 ≤ rank₃^{nc}(NOR) ≤ ⌈n/2⌉; (iii) plausible generalization to degree d−1, depth ≤ d−2:
+each level-set condition splits into d−1 classical bit-conditions of growing degrees — not
+worked out, not needed now.
+
+## 4d. The conditional AND corollary — statement and proof chain [stated; modulo B and C]
+
+**Corollary (conditional).** Assume Theorem B (regular-branch certificate, exact form for
+polynomial phases) and Theorem C (the ε-quantified outer recursion). Then every exact
+quadratic-phase decomposition of the AND-phase (−1)^{x₁⋯x_n} whose phase system is
+(R,m)-persistently separated satisfies N ≥ Ω̃(n²).
+
+*Chain:* separated N-term decomposition ⟹ [Thm C, using Thm B as the per-leaf certificate,
+values in μ₂ so the Exactification Lemma applies with gap c = 2] AND is determined by
+m = O(√N log N) nonclassical quadratics ⟹ [Lemma CW-nc] m ≥ n/3 ⟹ N ≥ Ω̃(n²). ∎
+
+Notes: (a) the anti-correlation route provably cannot give this — the AND-phase has correlation
+1 − 2^{1−n} with the constant function, so magic-phase-style dichotomies are useless for AND;
+only the exact determination route works; (b) unconditional version requires the cluster
+branch (BSG + potential), whose target specification this chain now fixes: the cluster branch
+must convert an arbitrary decomposition into one the (B, C) pipeline accepts, at cost
+polylog(N) in the query count.
+
+## 4e-progress (2026-08-01, fifth session): B.1–B.2 written; B.3/B.5 quantitative design issues found
+
+**Lemma B.1 [PROVED-HERE].** Queries S₁,…,S_s with φ: ℤ₄^s → G_Q/C injective; S_λ := Σλ_jS_j.
+(a) Atom densities: |A_b|/2ⁿ = 4^{−s}(1 + η_b) with η_b = Σ_{λ≠0} e(−λ·b)E e(S_λ); each term
+with deg(S_λ) ≤ 1 nonconstant vanishes EXACTLY; each degree-2 term is ≤ 2^{−ρ(S_λ)/2}. Crude:
+|η_b| ≤ 4^s 2^{−R_sys/2}, R_sys := min deg-2 system rank. Mean-square (branch-typicality):
+E_b|η_b|² = Σ_{λ≠0}|E e(S_λ)|² ≤ 4^s 2^{−R_sys} (Parseval over b ∈ ∏(θ_j + ¼ℤ/ℤ)).
+(b) Cross-class atom Gram: for D ∉ Λ + C,
+|⟨e(Q), e(Q′)⟩_{L²(A_b)}| ≤ 4^s 2^{−ρ*_Λ(D)/2}/(1 − |η_b|), ρ*_Λ(D) := min over λ with
+deg(D + S_λ) = 2 of ρ(D + S_λ) (deg-≤1 combinations again contribute exactly 0).
+
+**Lemma B.2 [PROVED-HERE].** On any atom, with the exact class decomposition f|_A = Σγ_je_j|_A
+and cross-class Gram ≤ ε_atom: |1 − ‖γ‖₂²| ≤ ε_atom‖γ‖₁² (each ‖e_j‖_{L²(A)} = 1 exactly).
+
+**The ℤ₄-chain wrinkle (found while writing B.3).** Querying S merges classes in ℤ₄S-ORBITS
+(chains …, Q+S, Q, Q−S, …, length up to 4), not pairs — translation by S is not an involution
+(char-2 luxury TWXZ had). Consequences: (i) the top pair's aligned merge can suffer
+interference from the other chain members; (ii) the balance B_S ≈ 0 contains TWO potentially
+big pairs, (1,2) and (k₀,1) where Q_{k₀} = Q₁ + S — they can cancel each other, starving the
+tiny-pair mass that the TWXZ ratio trick feeds on.
+
+**Partial resolutions found [PROVED-HERE where marked]:**
+  • Chain-Parseval: over the 4 branches, Σ_m |merged(m)|² = 4Σ_{r∈chain}|γ_r|², so the best
+    branch has |merged| ≥ ‖γ_chain‖₂ ≥ √(a₁² + a₂²) — interference cannot destroy ℓ₂ mass.
+  • Two-case potential lemma [PROVED-HERE]: let Φ := ‖γ‖₁ − a₁ (mass outside the top class).
+    One query on the top difference drops Φ by ≥ a₂ REGARDLESS of interference: if the merged
+    class is the new top, Φ′ = Φ + a₁ − Σ_chain|γ_r| ≤ Φ − a₂; if not, the merged magnitude g
+    is ≤ the new top |γ_k|, and Φ′ − Φ = a₁ − Σ_chain + g − |γ_k| ≤ −a₂. (Uses only
+    Σ_chain ≥ a₁ + a₂ and triangle inequalities.)
+  • Rate analysis: a₂ ≥ (1 − a₁² − ε)/Φ (from B.2), giving Φ-decrement ≥ (1 − a₁² − ε)/Φ per
+    query: in the regime 1 − a₁ ≥ Φ/2 this is ≥ 1/2 per query (fast); the SLOW regime is
+    a₁ ≈ 1 with Φ carried by many tiny classes (Θ(N) classes of size ~Φ/N) — decrement only
+    ~Φ/N. In that regime the balance-driven ratio trick gives ℓ₁ drop ≥ a₁/(2√2) per query
+    PROVIDED the two big chain-pairs don't cancel each other in the balance — the (k₀,1)
+    cancellation case is the one OPEN quantitative configuration.
+
+**Status of B.3/B.5:** correct in the 2-chain (involution-like) case and in the fast regime;
+the open design problem was the tiny-class swamp with big-pair balance cancellation —
+RESOLVED below (§4f), 2026-08-01, sixth session.
+
+## 4f. THE SWAMP RESOLUTION: exception-indicator idempotency [mechanism PROVED-HERE (μ₂);
+quantitative threading SKETCH]
+
+**Setup (swamp).** Atom A, exact class decomposition f|_A = γ₁e(Q₁)|_A + Σ_{j≥2}γ_je(Q_j)|_A,
+a₁ = |γ₁| ≈ 1, residual ℓ₂-small (Parseval) but possibly ℓ₁-large across many tiny classes.
+f = e(P) a polynomial phase; μ₂ case (AND target): g := f·conj(e(Q₁)) = e(P − Q₁) is a
+polynomial phase with values in a fixed coset {ζ, −ζ}. Exact identity on A:
+g = γ₁ + Σ_{j≥2}γ_je(D_j), D_j := Q_j − Q₁.
+
+**Step 1 (the exception set is a phase combination).** A₁ := {z ∈ A : g(z) = −ζ}. Then, exactly
+on A:  1_{A₁} = (1 − ζ̄g)/2 = u₀ + Σ_{j≥2}c_je(D_j),  u₀ := (1 − ζ̄γ₁)/2, c_j := −ζ̄γ_j/2.
+β := E_A 1_{A₁} = exception density; β ≈ u₀ up to Gram errors.
+
+**Step 2 (idempotency forces the dichotomy).** 1_{A₁}² = 1_{A₁} on A. Expanding the square:
+u₀² + 2u₀Σ_jc_je(D_j) + Σ_{j,k}c_jc_ke(D_j + D_k) = u₀ + Σ_jc_je(D_j) on A.
+Under THIRD-ORDER separation — the system {0} ∪ {D_j} ∪ {D_j + D_k}_{j≠k} pairwise separated
+mod Λ off forced coincidences — atom rigidity matches coefficients:
+  (a) for a non-colliding sum class D_j + D_k:  |c_j c_k| ≤ ε₃ — all products of residual
+      coefficients are tiny;
+  (b) for the class of D_j:  |c_j(1 − 2u₀) − (collision terms)| ≤ ε₃; with u₀ ≈ β small and
+      no collisions, |c_j| ≤ ε₃′ for EVERY j.
+Dichotomy: EITHER the sums collide massively (D_j + D_k ≡ D_l or ≡ D_{j′} + D_{k′} mod Λ+C at
+low rank) — genuine additive structure ⟹ CLUSTER BRANCH by definition (and precisely the
+additive-energy phenomenon the BSG step targets — sum-collisions and parallelograms are the
+same object) — OR all residual coefficients collapse: Σ_j|c_j|² ≤ Nε₃′², hence
+β = E 1_{A₁}² ≈ u₀² + Σ|c_j|² ≤ ε₃″: the exception DENSITY is error-small.
+
+**Step 3 (clean branch chains kill the exception set).** Exception fraction is non-increasing
+along well-chosen branches: averaging μ(A₁ ∩ branch)/μ(branch) over the 4 sub-branches
+(weights μ(branch)/μ(A)) equals the current fraction, so some branch does not increase it.
+Hence once β ≤ ε₃″, along a good chain the final atom A_fin has exception count
+≤ β·μ(A_fin) < 1 — i.e. A₁ ∩ A_fin = ∅ — PROVIDED β < 1/μ(A_fin). In the application regime
+(m < n/3 queries, μ(A_fin) ≥ 2^{n/3}), this needs β ≲ 2^{−n/3}: the CRUDE error scheme
+(ε ~ 4^s·2^{−R/2}, ranks capped at n) CANNOT deliver this, but the TYPICAL-BRANCH scheme
+(B.1 mean-square: per-level errors ~2^{−R/2} without the 4^s factor along typical chains)
+gives β ≲ N²·2^{−R₃/2} ≤ 2^{−n/2+polylog} < 2^{−n/3}. ✓
+On the clean final atom, g ≡ ζ exactly, i.e. f = ζ·e(Q₁): one further query (Q₁) and f is
+EXACTLY constant. ∎ (mechanism)
+
+**Consequences and new dependencies (honest ledger):**
+  1. Theorem B's hypothesis upgrades to THIRD-order persistent separation (sums of class
+     differences included). For general μ_M targets (magic phase: μ₈) the same mechanism runs
+     on g^M = const, requiring M-th-order separation [SKETCH — combinatorial bookkeeping of
+     the multinomial expansion; conceptually identical]. Configurations violating higher-order
+     separation are, by definition, additive structure — cluster-branch input, exactly what
+     the BSG step was already tasked with. The interface is CONSISTENT: no new branch needed.
+  2. The typical-branch (mean-square) error scheme is PROMOTED from optional refinement to
+     mandatory component: the swamp endgame needs β below 1/μ(A_fin), unreachable by the
+     crude scheme. Threading it through B.3–B.6 (alignment choice AND typicality must hold on
+     a common branch — Markov + union bound over the two events per round) is now on the
+     critical path of the write-up.
+  3. The swamp of the AND-phase itself (its character decomposition: top ≈ 1 plus 2ⁿ tiny
+     classes) is 100% CLUSTERED (all differences have ρ = 0) — regular-branch swamps are the
+     separated ones, and Step 2 shows those self-destruct. Reassuring consistency check.
+
+## 4e. Write-up plan for Theorems B and C (lemma list; to be filled in coming sessions)
+
+Theorem B full proof = L B.1 (atom inner products: densities and phase Gram bounds under
+(R,m)-persistent separation, worst-case scheme) → L B.2 (approx Parseval on chained atoms)
+→ L B.3 (Phase-1 boosting lemma, |a+be^{iθ}| ≥ a + b/√2 arithmetic) → L B.4 (atom-level class
+balance, ε-version of L4(b)) → L B.5 (Phase-2 decrement, four-sector arithmetic) → L B.6
+(endgame: one extra query + Exactification). Theorem C = ε-Lemma 3.4 (live/ghost dichotomy)
+→ live-class amortization (Sanyal's harmonic telescoping on live counts) → error accumulation
+budget (#rounds·N·ε_atom < c/2). Each lemma gets the same treatment as the note's theorems:
+full proof, then verification pass.
+
+## 4g. STRATEGIC COLLAPSE OF THE CONDITIONAL THEOREM (2026-08-01, seventh session)
+[the most important finding of the campaign so far]
+
+While writing B.3 in full under hypothesis (H) (persistent second-order separation), the
+following chain of simplifications closed into a proof:
+
+1. Under (H)(ii) (differences-of-differences separated off conjugates), the ℤ₄S-chains have
+   length ≤ 2 automatically: a chain neighbor Q_{k₀} = Q₁ + S would give the pair (k₀,1) the
+   SAME difference class as (1,2) — a Sidon violation at rank 0 mod Λ, excluded by (H)(ii).
+   So the 4-chain interference problem (§4e-progress) is PHANTOM in the conditional regime —
+   it is real only where additive structure exists.
+2. But then every difference class is a singleton, and the GLOBAL balance identities (L4(b),
+   exact, via the note's rigidity theorem + L5 conjugate-orthogonality) give
+   c_i c̄_j = 0 EXACTLY for every pair. Hence:
+
+**Theorem A′ (exact collapse — supersedes Theorem A).** [PROVED-HERE, short] Let |f| ≡ 1 admit
+an exact decomposition f = Σ_{i=1}^N c_i e(Q_i) whose phase system is Sidon (all ordered
+difference classes distinct mod constants) with the difference phases linearly independent
+(guaranteed by pairwise separation off conjugates at rank R with N²2^{−R/2} < 1, using L5 for
+conjugate positions). Then at most ONE c_i is nonzero: f is a single quadratic phase.
+*Proof:* L4(b) holds exactly (global rigidity); each class is a singleton, so each pairwise
+product c_ic̄_je(θ_{ij}) = 0. ∎
+
+3. Consequence: **the "regular branch" is EMPTY for unimodular targets.** Fully separated
+   multi-term decompositions of unimodular functions do not exist. The conditional Theorem B
+   and the conditional AND corollary are VACUOUSLY true and content-free — a separated
+   decomposition has one term, and there is nothing to certify. All Phase-1/Phase-2
+   scaffolding built for the separated regime (B.3–B.6 as scoped) is MOOT; recorded in §5
+   as a dead end with its salvageable pieces listed.
+
+**What survives (all still true and needed):**
+  • L1–L5, Theorem A′ (stronger than the old Theorem A), CW-nc, Exactification Lemma;
+  • B.1/B.2 atom machinery — foundational for cluster-side analysis;
+  • the swamp/idempotency mechanism (§4f) — a tool for collapsed configurations,
+    independent of how they arise;
+  • the strategic clarity: EVERY genuine multi-term exact decomposition of a unimodular
+    function carries additive structure (Theorem A′ is now a full structure theorem, not an
+    obstruction) — the certificate problem IS the additive-structure problem. There is no
+    second branch. BSG is not the next step; it is the whole remaining problem.
+
+**The new unconditional skeleton (the BSG program, now concrete):**
+Define the Λ-relative additive energy E of the phase system: the number of quadruples with
+D_{ij} ≡ D_{kl} (mod Λ + C, or within twisted rank < R). Then:
+  (1) Theorem A′ (quantified): E at the Sidon floor ⟹ ≤ 1 effective term. TARGET B″:
+      interpolate — an exact N-term decomposition of a unimodular f forces
+      E ≥ (quantitative function of N), via the balance identities (each nonzero class must
+      internally cancel: classes with k pairs give k-term vanishing constraints, and MANY
+      classes must be non-singleton to carry Σ|c|² ≈ 1).
+  (2) Freiman/BSG step: E large ⟹ the multiset {Q_i} has large intersection with a
+      low-complexity coset structure in the quadratics group (B(Q)-image + linear parts) ⟹
+      cluster decomposition with FEW clusters.
+  (3) Within a cluster: f-parts are e(Q*)·(character sums) — LINEAR objects; the exact
+      linear theory (TWXZ/Sanyal — exact Parseval available there!) applies WITHIN clusters.
+      The exact endgame that plagued the separated regime is not an issue inside clusters.
+  (4) Assemble: few clusters, each linearly certificated ⟹ the unconditional certificate.
+This replaces the two-branch design: there is one branch, and it starts from forced energy.
+
+## 6. THE BSG PROGRAM — Step 1 done: the energy trichotomy (2026-08-01, eighth session)
+[PROVED-HERE]
+
+**Definitions.** For an exact decomposition f = Σ_{i=1}^N c_ie(Q_i) of a unimodular f, and
+R ≥ 1, define with D_{ij} := Q_i − Q_j and w_{ij} := c_ic̄_j:
+  • pair-level cluster mass:  C₁ := Σ_{i≠j: ρ(D_{ij}) < R} |c_ic_j|;
+  • R-energy: E_R := Σ |c_ic_jc_kc_l| over quadruples ((i,j),(k,l)), i≠j, k≠l,
+    (k,l) ∉ {(i,j),(j,i)}, with ρ(D_{ij} − D_{kl}) < R  (diagonal and conjugate quadruples
+    excluded — the conjugates are FORCED at ρ(2D) = 0 and carry no information);
+  • M := max_i |c_i|²,  S₄ := Σ_i|c_i|⁴,  σ := ‖c‖₂².
+
+**Theorem B″ (energy trichotomy).** Let |f| ≡ 1, f = Σ_{i=1}^N c_ie(Q_i) exactly, and let
+R satisfy 2^{−R/2}‖c‖₁⁴ ≤ 1/32 (note ‖c‖₁ ≥ ‖f‖_∞ = 1, so R ≥ 8log₂‖c‖₁ + 10 suffices).
+Then at least one of:
+  (1) CLUSTER-HEAVY:  C₁ ≥ 1/8;
+  (2) DOMINANT TERM:  M ≥ 1/16;
+  (3) ENERGY-RICH:    E_R ≥ 1/2.
+
+*Proof.* Two exact identities from |f|² = 1.
+
+FIRST MOMENT. 1 = E|f|² = σ + Σ_{i≠j} w_{ij}·E e(D_{ij}). Low-rank pairs contribute at most
+C₁ in modulus; high-rank pairs at most 2^{−R/2}‖c‖₁² by the Gauss bound. Hence
+|1 − σ| ≤ C₁ + 2^{−R/2}‖c‖₁².   (I)
+
+SECOND MOMENT. The pointwise identity Σ_{i≠j}w_{ij}e(D_{ij}) = 1 − σ + (σ − ‖c‖₂²)… more
+precisely |f|² = 1 gives Σ_{i≠j}w_{ij}e(D_{ij}(z)) = 1 − σ for all z; take E|·|²:
+(1 − σ)² = Σ_{(i,j),(k,l)} w_{ij}w̄_{kl}\,E\,e(D_{ij} − D_{kl}). Split the quadruples:
+  (a) diagonal (k,l) = (i,j): contributes S₂ := Σ_{i≠j}|c_i|²|c_j|² = σ² − S₄.
+  (b) conjugate (k,l) = (j,i): the factor is E e(2D_{ij}) = e(2(α_i − α_j))·1[d_i = d_j]
+      (2D has degree ≤ 1; the expectation vanishes unless the depth vectors of Q_i, Q_j agree
+      — L5's computation). "Same depth vector" is an equivalence relation (depth vectors
+      subtract), so with c̃_i := c_i²e(2α_i) (|c̃_i| = |c_i|²), the total conjugate
+      contribution is T = Σ_{groups g}[|Σ_{i∈g} c̃_i|² − Σ_{i∈g}|c̃_i|²] ≥ −S₄.
+  (c) low-rank non-diagonal non-conjugate quadruples: bounded in modulus by E_R.
+  (d) high-rank quadruples: bounded by 2^{−R/2}‖c‖₁⁴.
+Hence (1 − σ)² ≥ (σ² − S₄) − S₄ − E_R − 2^{−R/2}‖c‖₁⁴, i.e.
+  E_R ≥ (2σ − 1) − 2S₄ − 2^{−R/2}‖c‖₁⁴.   (II)
+
+ASSEMBLY. Suppose (1) and (2) fail: C₁ < 1/8, M < 1/16. By (I) and 2^{−R/2}‖c‖₁² ≤ 1/32:
+σ ≥ 1 − 1/8 − 1/32 and σ ≤ 1 + 1/8 + 1/32. Then S₄ ≤ M·σ < (1/16)(1.157) < 0.0723, and by
+(II): E_R ≥ 2(0.844) − 1 − 2(0.0723) − 1/32 = 1.688 − 1 − 0.145 − 0.031 > 1/2. ∎
+
+**Sanity checks (verified):**
+  • t = 1 calibration example (c = (½,½,½,−½)): bound demands E_R ≥ 1/2 (σ = 1, S₄ = ¼
+    gives (II): E ≥ 1 − ½ = ½); actual energy: 12 exact-parallelogram quadruples × 1/16 = ¾ ✓.
+  • Gauss-identity decomposition of a single quadratic phase (N = 2^ρ, |c_i| = N^{−1/2}):
+    fully clustered, C₁ ≈ N·N^{−1} ≈ 1 ≥ 1/8 — lands in case (1) ✓.
+  • Sidon-separated: E_R = 0 and C₁ = 0 force case (2): M ≥ 1/16, one dominant term —
+    the quantitative shadow of Theorem A′ ✓.
+
+**Interpretation.** Every exact quadratic-phase decomposition of a unimodular function is
+cluster-heavy, dominated by a single term, or energy-rich at the constant level — with the
+energy weighted by coefficients, which is the correct normalization for unbalanced
+decompositions. Case (2) is the collapsed configuration (idempotency mechanism applies);
+cases (1) and (3) are first-order and fourth-order additive structure respectively.
+
+## 6b. BSG Step 2 (2026-08-01, ninth session): counterexample, corrected target, and the
+friendly-structure lemma
+
+**Counterexample to the naive Step 2.** "Energy ⟹ few small-diameter rank-metric clusters"
+is FALSE: take {Q_i} = a k-dimensional F₂-subspace V of pairwise-high-rank classical
+quadratics (N = 2^k). Exact quadruple collisions Q_i − Q_j = Q_k − Q_l abound (∼N³): energy
+is maximal, yet there is NO metric clustering (pairwise separated). Also constructed: genuine
+unimodular functions with separated non-Sidon systems exploiting −D ≡ D for classical D
+(e.g. e^{iθ(−1)^q} = c₀ + c₁(−1)^q, c₀ ⊥ c₁ — a 2-term separated decomposition whose balance
+is satisfied through the classical-conjugate collision; such f are polynomial phases exactly
+when θ is dyadic). Lesson: subgroup/coset structure and rank-ball structure are DISTINCT
+energy sources, and Step 2's output must be the hybrid.
+
+**But subgroup structure is FRIENDLY — the span-cost lemma [PROVED-HERE, trivial].** If
+{Q_i} ⊆ Q₀ + span_{F₂-ish}(V₁,…,V_k) (a coset of the module generated by k quadratics), then
+f = e(Q₀)·Γ(V₁(z),…,V_k(z)) for some Γ — i.e. f is DETERMINED by k + 1 quadratics: the
+certificate cost of a dim-k coset configuration is k + 1 queries, regardless of N ≤ |span|.
+(Determination is exactly what the certificate wants; subspace-energy is not an enemy but the
+cheapest possible win: cost log₂N.) Rank-ball clusters are the other friendly outcome (cost =
+within-cluster linear sparsity, TWXZ territory). So BOTH structure types convert to queries;
+the corrected Step-2 target is:
+
+**Corrected Step-2 target (hybrid structure theorem).** If E_R ≥ 1/2 (weights ℓ₂-normalized
+per B″), then a subset carrying ≥ δ of the ℓ₂-weight is contained in
+    ∪_{ℓ=1}^{L} [ T_ℓ + H + B_ρ(R′) ],
+where H is a module generated by ≤ k quadratics, T_ℓ are phases, B_ρ(R′) is a twisted-rank
+ball, and k, L, 1/δ, R′/R are polynomial in the energy parameters. Iterate on the remaining
+weight (re-run the B″ trichotomy) to exhaust the decomposition.
+
+**Status of the ingredients (literature check 2026-08-01):**
+  • EXACT-collision case: weighted-to-set reduction by dyadic weight levels (lose polylog),
+    then graph-BSG, then Freiman in our ambient group — which has EXPONENT 4, and the
+    bounded-torsion Polynomial Freiman–Ruzsa theorem is now a THEOREM (Gowers–Green–Manners–
+    Tao, arXiv:2404.02244): |A+A| ≤ K|A| in torsion-m groups ⟹ A covered by (2K)^{O(m³)}
+    translates of a subgroup H, |H| ≤ |A|. With m = 4 the bounds are polynomial. This case
+    is assemblable with citations. [SKETCH — to write]
+  • RANK-METRIC (approximate-collision) case: the genuinely open technical core — a
+    "weighted BSG/PFR in the rank metric" for symmetric F₂-matrices (collisions =
+    rank(B_i − B_j − B_k + B_l) < R). Not off-the-shelf. Closest toolbox: the bilinear
+    Bogolyubov line (Bienvenu–Lê arXiv:1711.05349; Gowers–Milićević; Hosseini–Lovett
+    arXiv:1808.04965 with polylog bounds — their method controls ranks of linear combinations
+    of linear maps, exactly our metric). Candidate routes: (i) Ruzsa covering with rank-balls
+    (rank-<R ball = R-fold sumset of the rank-1 variety — a coset-progression-like object);
+    (ii) adapt Hosseini–Lovett's rank-increment machinery; (iii) BYPASS structure theory
+    entirely via determination-propagation: each energy quadruple gives
+    e(Q_i) = e(Q_j)e(Q_k)ē(Q_l)·e(W + affine) with ρ(W) < R, i.e. Q_i is determined by three
+    other phases plus < R linear forms — high energy ⟹ the "determination matroid" of the
+    phase system has small rank ⟹ small generating set ⟹ few queries directly, no Freiman
+    needed. Route (iii) is native to our application (we want determination, not structure)
+    and should be tried FIRST next session.
+  • HONEST FLAG: the rank-metric BSG, if needed in full, is plausibly a standalone
+    paper-sized contribution; route (iii) may avoid it.
+
+Step 3 remains: within-cluster exact linear certificates (TWXZ); assembly after.
+
+## 6c. Step 2 continued (2026-08-01, tenth session): route (iii) fails informatively;
+Step 2a assembled; the economics check out on the calibration function
+
+**Route (iii) [determination-propagation] FAILS — recorded as a dead end.** Counting kills it:
+each quadruple relation determines one phase from three others at the price of < R fresh
+linear queries whose radicals differ per relation; walking phase-by-phase costs Ω(N·R)
+queries. Sharing the linear budget across relations requires the corrections W to live in a
+common low-dimensional patch — which is exactly coset/ball structure. Conclusion: at the
+certificate's economics (Õ(√N) total, amortized 1/√N per phase), determination must happen
+in BULK, and bulk determination ≡ the hybrid structure theorem. Structure is unavoidable;
+route (iii) collapses back into Step 2. (Value: this is now an argument for WHY the hybrid
+theorem is the necessary form of Step 2, not one option among several.)
+
+**Step 2a (exact-collision hybrid extraction) — assembled [SKETCH with citations].**
+Given E_exact ≥ ε (collisions D_ij ≡ D_kl mod constants):
+  1. Dyadic weight levels (T = O(log(N/ε)) levels; tail |c_i| ≤ ε/4N contributes ≤ ε/4);
+     pigeonhole a level 4-tuple carrying energy ≥ ε/T⁴; on fixed levels weights are
+     comparable and weighted energy becomes quadruple COUNTING.
+  2. Graph-BSG (Balog–Szemerédi–Gowers, Schoen's bounds) on the popular-difference bipartite
+     graph: extract A′ with |A′ − A′| ≤ K|A′|, K = poly(T/ε).
+  3. Bounded-torsion PFR [GGMT, arXiv:2404.02244; our group has exponent 4]: A′ covered by
+     (2K)^{O(4³)} = poly(1/ε, log N) translates of a subgroup H, |H| ≤ |A′| — a module
+     generated by ≤ log₂|A′| quadratics.
+  4. Span-cost lemma: the structured chunk (weight δ ≥ 1/poly(T/ε)·[level mass]) is
+     determined by dim H + #translates + 1 queries. Remove it; re-run the B″ trichotomy on
+     the remainder; iterate until the weight is exhausted.
+To be done for full rigor: the multi-level asymmetric BSG bookkeeping; the re-normalization
+of B″ after chunk removal (the remainder of an exact decomposition of unimodular f is no
+longer unimodular — B″ must be applied to f minus determined chunks on the appropriate
+atoms, or the trichotomy re-derived for "unimodular minus known" targets — DESIGN POINT for
+next session, nontrivial).
+
+**Economics sanity check on the calibration function [worked out, PASSES].** The r²-term
+decomposition of the address function F_r (|c| = 1/r each, N = r²): its energy is E ≈ r
+(class sizes r across ~r³ classes). BSG on it extracts an x-FIBER {Q_{α,x′}: α ∈ F₂^t}
+(fixed x′): a genuine coset of the character module V₁, doubling constant 1, chunk weight
+δ = 1/r, chunk cost ≈ t + 1 = log₂ r + 1. Full iteration: r fibers ⟹ total cost
+≈ r·log r = √N·polylog — EXACTLY the true certificate cost of F_r (rank₃ = Θ(r)). The
+iteration cannot do better (rank₃(F_r) ≥ r), and doesn't do worse: the design's economics
+(chunk cost/chunk weight ≤ Õ(√N) uniformly) are validated on the extremal example. Also
+note: global PFR applied naively to the whole address system has doubling K ≈ r and is
+vacuous — the ITERATED local extraction is essential, not a convenience.
+
+**State of Step 2 after this session:** exact-collision case assembled modulo (a) multi-level
+BSG bookkeeping, (b) the remainder-renormalization design point. Rank-metric case still the
+open core (routes: Ruzsa covering by rank balls; Hosseini–Lovett rank-increment machinery).
+
+## 6d. The remainder trichotomy B″-rem (2026-08-01, eleventh session)
+[PROVED-HERE at B″-rigor; conjugate-category bookkeeping replicates B″(b); constants loose]
+
+**Setting.** The iteration queries quadratics, restricts to atoms, and removes determined
+chunks. Key observation making the remainder problem well-posed: a chunk determined by the
+queries is CONSTANT on each atom. So the round-(t+1) object is always: |f| ≡ 1 with
+f|_A = κ + h,  h = Σ_{i=1}^{N′} c_i e(Q_i)|_A  exactly on the atom A (κ ∈ ℂ the accumulated
+determined value on A; phases non-Λ-measurable WLOG — measurable ones fold into κ or case (0)).
+
+**Theorem B″-rem.** Pointwise on A: κ̄h + κh̄ + |h|² ≡ 1 − |κ|². Squaring and taking E_A,
+with the system 𝒲 := {Q_i} ∪ {−Q_i} ∪ {D_ij} ∪ {0} and weights a_{Q_i} = κ̄c_i,
+a_{−Q_i} = κc̄_i, a_{D_ij} = c_ic̄_j, a₀ = σ − (1−|κ|²), the diagonal gives
+    2|κ|²σ + (σ² − S₄) + a₀²
+and must be absorbed by collision mass and Gauss error (B.1 atom bounds; conjugate categories
+via the depth-partition trick of B″(b)). Hence, with thresholds as in B″, at least one of:
+  (DONE) σ ≤ small AND |κ| ≈ 1: the remainder is negligible; the §4f idempotency/discreteness
+     mechanism applies verbatim (with the constant phase in place of e(Q₁)) and upgrades to
+     f EXACTLY constant on a further sub-atom — the iteration TERMINATES on this branch.
+     [The exit condition is built into the theorem.]
+  (0) Λ-MEASURABLE MASS: C₀ = Σ|c_i|·1[ρ_Λ(Q_i) < R] ≥ threshold — phases nearly determined
+     by existing queries: the cheapest chunk (few low-rank/linear top-ups).
+  (1) PAIR MASS: Σ|c_ic_j| over ρ_Λ(Q_i ∓ Q_j) < R ≥ threshold — note SUMS Q_i + Q_j now
+     count too (they arise from the κh̄ cross terms): cluster chunk.
+  (2) DOMINANT TERM: M ≥ σ/16-type — collapse mechanism (§4f).
+  (3) TRIPLE/QUADRUPLE ENERGY: Σ|κ c_ic_jc_k| over ρ_Λ(Q_i − Q_j + Q_k) < R, or E (quadruple)
+     ≥ threshold — BSG/extraction input. Triples are BETTER than quadruples: a triple
+     collision expresses Q_i from two phases + low rank (module extraction feeds directly).
+Structural remark: the κ-diagonal term 2|κ|²σ can only be cancelled by the low-order
+collision categories, so a large determined part FORCES the cheap cases — the iteration gets
+easier as it progresses, not harder. All five outcomes are handled by existing components;
+the iteration loop is now legitimate end to end in the exact-collision regime.
+
+**Updated dependency map:** Certificate = [B″ + B″-rem intake] → [chunk handlers: §4f
+collapse; cluster theorem + TWXZ; span-cost + Step 2a extraction] → [iteration bookkeeping:
+weight-vs-cost potential — still to be written, mechanical given the above] → the ONLY
+remaining research risk: RANK-METRIC extraction (approximate collisions).
+
+## 6e. Rank-metric attack I: covering, compression subgroups, the enemy configuration, and
+the minimal-scale strategy (2026-08-01, twelfth session)
+
+**1. Metric Ruzsa covering [PROVED-HERE].** In G = Sym_n(F₂) (equivalently quadratics mod
+degree ≤ 1 via B), the rank ball B(R) is symmetric, contains 0, and B(R) + B(R′) ⊆ B(R+R′).
+Covering lemma: if A + B(R)-translates of A cover A + A with multiplicity bound K (formally:
+a maximal subset X ⊆ A with {x + A + B(R)} pairwise disjoint has |X| ≤ K), then
+A ⊆ X + A − A + B(2R), |X| ≤ K. Proof verbatim Ruzsa, with the ball absorbing errors via
+subadditivity. Iterates: mA ⊆ (m−1)X + A + B((m−1)R) — controlled growth; the approximate-
+ball-group formalism is available. [Metric BSG at scale R → doubling at scale O(R): the
+path-of-length-3 proof adapts, defects adding along paths — SKETCH, routine.]
+
+**2. Structure of the ball: union of compression subgroups.** Every W with rank(W) < R is
+supported on an (R−1)-dimensional subspace U (its column space): W ∈ H_U := {symmetric
+matrices supported on U} — a genuine SUBGROUP of dimension ≈ nR. So B(R) = ∪_{dim U < R} H_U:
+the ball is a union of ~2^{nR} subgroups. This union structure is the entire difficulty
+(the same phenomenon as in bilinear Bogolyubov). QUOTIENT TRICK: if a 1/poly fraction of the
+energy's defect matrices W_{ijkl} share (up to small dim) a common support U*, then modulo
+the FIXED subgroup H_{U*} those collisions become EXACT and Step 2a (BSG + GGMT) finishes in
+the quotient; pulling back costs only + dim U* ≤ R′ extra linear queries per chunk (H_{U*}-
+coset elements are functions of dim U* coordinates — cheap). So support-CONCENTRATED energy
+is handled. [Formalized; proofs at Step-2a rigor.]
+
+**3. THE ENEMY CONFIGURATION identified: module + per-point noise.** Q_i = T + m_i + E_i
+with m_i in a module and E_i individual low-rank noise with spread supports. All quadruples
+collide at scale ~4·rank(E), supports spread — support-pigeonhole fails, and naive per-point
+determination costs N·rank(E), fatal. THIS is the configuration any rank-metric theorem must
+kill. RESOLUTION FOUND [SKETCH — the day's main result]:
+  • If the module part is rank-SEPARATED: the noise makes phases MORE separated; global
+    rigidity applies, difference classes are singletons, exact balance forces c_ic̄_j = 0 —
+    dead by the Theorem A′ mechanism. Separated noise cannot carry weight.
+  • If the module part is rank-CLUSTERED: all phases lie within rank ~2R₀ + cluster-diameter
+    of one center: case (1) cluster chunk; within the cluster the object is e(Q*)·g with g
+    LINEAR of sparsity ≤ N·2^{2R₀} — and the within-cluster determination cost is g's Fourier
+    DIMENSION, bounded by SANYAL'S THEOREM: O(√(N·2^{2R₀})·log) = √N·2^{R₀}·polylog.
+    The d = 2 theory is the endgame tool — full circle to where the campaign started.
+
+**4. The MINIMAL-SCALE STRATEGY (emerging master plan for the rank-metric case).** B″ and
+B″-rem are scale-free: they hold at every R ≥ R₀ := 8log₂‖c‖₁ + O(1) (the error-term floor).
+Run the ENTIRE iteration at the minimal scale R₀ = O(log‖c‖₁):
+  • defects of scale-R₀ collisions have supports of dim < R₀ = small: per-chunk quotient
+    costs +R₀ queries only;
+  • within-cluster objects have sparsity ≤ N·2^{O(R₀)}: Sanyal bounds their cost by
+    √N·2^{O(R₀)}·polylog;
+  • total over ~polylog·√N-many chunks: Õ(√N)·2^{O(R₀)} = Õ(√N)·poly(‖c‖₁).
+NEW FLAGGED DEPENDENCE: the final cost is polynomial in ‖c‖₁. For the certificate to be
+Õ(√N), minimal decompositions need ‖c‖₁ ≤ poly(N) — a coefficient bound for minimal exact
+decompositions that is NOT currently known [OPEN — add to the risk register; plausibly
+approachable via the rigidity/uniqueness theory; note ‖c‖₁ ≥ 1 always and ‖c‖₁ ≤ √N·‖c‖₂
+with ‖c‖₂ controlled when separation is present, but clusters can inflate ‖c‖₂].
+
+**Honest status after this session:** the rank-metric problem no longer looks like a monolith:
+(concentrated supports → quotient + Step 2a) + (spread supports → enemy configuration →
+separated-dead / clustered-Sanyal dichotomy) + (minimal-scale bookkeeping). The residual
+risks are now (a) making the scale bookkeeping rigorous across iteration rounds, and (b) the
+‖c‖₁ question. Neither looks like a wall; both look like work.
+
+## 6f. The coefficient question (2026-08-01, thirteenth session): minimality ⟹ independence;
+the λ_min formulation; partial results and the quantitative-independence conjecture
+
+**1. Minimal decompositions have linearly independent phases [PROVED-HERE, standard].**
+If {e(Q_i)} were dependent, Σa_ie(Q_i) = 0 nontrivially; adding t·a to c and choosing t to
+kill one coefficient gives a strictly shorter exact representation — contradicting
+minimality. Consequences: for a minimal decomposition the coefficient vector is UNIQUE given
+the phase set, and the Gram matrix G (of the unit vectors e(Q_i) in L²) is nonsingular.
+(Exact dependencies DO exist among quadratic phases — Gauss identities
+(−1)^q = 2^{−ρ/2}Σ±χ give 2^ρ + 1 dependent phases — but minimal systems exclude them.)
+
+**2. The λ_min formulation.** c = G^{−1}·(⟨f, e(Q_i)⟩)_i, so ‖c‖₂ ≤ λ_min(G)^{−1/2}‖f‖₂ and
+‖c‖₁ ≤ √N‖c‖₂. The coefficient question is EXACTLY: how well-conditioned can N linearly
+independent quadratic phases be forced to be? Equivalently (near-null-vector form): can
+‖Σc_ie(Q_i)‖₂ ≪ 1/poly(N) with ‖c‖₂ = 1 and independent phases?
+
+**3. Partial results [PROVED-HERE].**
+  (a) Same-B clusters are internally ORTHONORMAL (e(Q)χ_α for fixed Q): λ_min = 1 within a
+      cluster. Ill-conditioning can only come from cross-cluster interactions.
+  (b) R-separated systems: λ_min ≥ 1 − (N−1)2^{−R/2} (Gershgorin; the note's rigidity
+      theorem) — conditioning is perfect in the separated regime.
+  (c) Structure of the Gram matrix in general: |G_{ij}| ∈ {0} ∪ {2^{−k/2}: k ≥ 1} (Gauss
+      dichotomy — entries are QUANTIZED), and the exponent ρ_ij is a pseudometric. Test
+      computation (geometric-decay Toeplitz chain, worst-phase choice): the symbol stays
+      bounded below (≥ 1/3 in the alternating-phase chain) — the quantization + pseudometric
+      structure resists the near-singular configurations that generic unit vectors allow.
+  (d) A near-dependency ‖Σc_ie(Q_i)‖₂ = ε, ‖c‖₂ = 1 forces Σ_{i≠j}c_ic̄_j⟨e_i,e_j⟩ ≈ −1:
+      Ω(1) of coherent negative cross-mass ⟹ by the B″ mechanism, near-dependencies carry
+      cluster/energy structure — they cannot be "generic". [SKETCH: iterate to show
+      near-dependencies live inside clusters, where (a) forbids them — a plausible route to
+      the conjecture below.]
+
+**4. Quantitative-independence conjecture [OPEN — risk register].** For every linearly
+independent system of N quadratic phases, λ_min(G) ≥ 1/poly(N) (or at worst 2^{−polylog N}).
+Route: (d) + within-cluster orthonormality. Standalone interest: conditioning of Gauss-sum
+Gram matrices; also feeds the uniqueness/rigidity theory of the note.
+
+**5. DECISION (final theorem shape).** [Superseded same day by §6g — the conjecture is FALSE
+and the coefficient dependence is removable anyway.]
+
+## 6g. Plausibility session on quantitative independence (2026-08-01, fourteenth session):
+CONJECTURE FALSE; the operator-norm fix; and the true critical question exposed
+
+**1. The conjecture is FALSE [counterexample, PROVED-HERE].** The *telescoping Gauss chain*:
+disjoint 2-variable blocks with q_j = y₁^{(j)}y₂^{(j)}; start from the Gauss identity
+(−1)^{q₁} = ½(1 + χ₁ + χ₂ − χ₁χ₂), drop one character, and repeatedly re-expand the residual
+phase through the next block's identity (χ = χ·(−1)^{q_j}·(−1)^{q_j}, expanding one factor,
+dropping one term). After k levels: N = 3k + 1 phases, coefficient vector with ‖c‖₂² ≤ 2,
+and ‖Σc_ie(Q_i)‖₂ = 2^{−k}. INDEPENDENCE holds by a triangular block argument (level-j
+phases are the only ones depending on block j; the top-level combination must vanish, induct
+down). Hence λ_min(G) ≤ 2^{−2(N−1)/3}: EXPONENTIALLY ill-conditioned independent systems
+exist. Anatomy: ill-conditioning arises from nearly-contained Gauss dependencies, and the
+near-null image is itself a single phase — the ill-conditioned representation is a wildly
+non-minimal representation of a short object. (Optional question v2: does a near-null vector
+always have an image of small frank₃? Not needed below.)
+
+**2. The operator-norm fix [PROVED-HERE — removes coefficients from the intake].** B″'s
+error term was bounded crudely: Σ over high-rank quadruples of w_{ij}w̄_{kl}·G is a QUADRATIC
+FORM in w, so |·| ≤ ‖G_high‖_op·‖w‖₂² ≤ (N²·2^{−R/2})·σ² — and the first moment likewise
+≤ N·2^{−R/2}·σ. NO ‖c‖₁ anywhere. B″ and B″-rem restated with errors N²2^{−R/2}σ-type hold
+with R₀ = 4log₂N + O(1), UNIFORMLY in the coefficients. The coefficient question exits the
+program not by being answered but by being made irrelevant to the intake theorems. (The same
+ℓ₂-ification applies to the §4f coefficient-extraction steps — to replicate in the
+verification pass.)
+
+**3. THE TRUE CRITICAL QUESTION EXPOSED — sparsity inflation of clusters.** With R₀ = Θ(log N)
+forced by error floors, within-cluster objects g = Σc_ie(E_i) (ρ(E_i) < R₀) have character
+sparsity up to N·2^{O(R₀)} = poly(N) with exponent > 1, and the within-cluster Sanyal cost
+√(sparsity) can then EXCEED the Õ(√N) budget (e.g. √(N·N⁴) = N^{2.5}). Checks: pure rank-0
+clusters (sparsity = term count) are FINE — cost √N·log, and the AND-phase's own 2ⁿ-term
+expansion is consistent (cost n ≪ √N there). The danger is INFLATED clusters: rank-≈R₀ noise
+makes sparsity ≫ term count. Minimality does NOT obviously forbid this — compression is what
+clusters are, and minimality favors compression. So the program's decisive question is now:
+
+  **Sparsity-inflation question [OPEN — replaces both the coefficient question and part of
+  the scale bookkeeping as THE critical risk]:** can a minimal N-term exact decomposition of
+  a unimodular (polynomial-phase) function contain a positive-weight cluster whose character
+  sparsity exceeds N·polylog(N)? If NO (minimality caps inflation at polylog): the Õ(√N)
+  certificate closes along the §6 chain. If YES: the certificate's true shape carries
+  2^{O(R₀)} = poly(N) corrections, and the target statements must be re-calibrated (the AND
+  application survives in weakened exponent form; exact shape to be worked out).
+
+Candidate attacks on the inflation question: (a) re-clustering/minimality exchange arguments
+(an inflated cluster admits alternative groupings; does some grouping shorten?); (b) the
+balance identities applied WITHIN an inflated cluster (the E_i system has its own energy
+structure at scale < R₀ — a second-level trichotomy); (c) hunt for a counterexample: f whose
+minimal decomposition provably uses rank-R₀-noisy clusters (would refine the certificate
+conjecture itself — informative either way).
+
+## 6h. Verification round + inflation synthesis (2026-08-01/02, fifteenth session)
+
+**Verification verdicts (main-session, scripts verify6_main.py in scratchpad):**
+  • Telescoping Gauss chain (§6g.1): CONFIRMED in exact numerics for k = 2,3,4 — residual
+    exactly 2^{−k}, ‖c‖₂² < 2, full rank (independence), λ_min ≤ 2^{−2(N−1)/3} with ~2×
+    slack. One correction to the §6g description: the recursion's residual coefficients
+    ALTERNATE in sign (−c_r/2 each level); norms as claimed. Conjecture-falsity stands.
+  • Operator-norm fix (§6g.2): re-verified by hand — |w†Gw| ≤ ‖G‖_op‖w‖₂² holds for any
+    (non-Hermitian) matrix via Cauchy–Schwarz; ‖G‖_op ≤ √(max-row-ℓ₁·max-col-ℓ₁) ≤
+    N²2^{−R/2}. Fix stands; B″/B″-rem coefficient-free.
+  • B″ trichotomy: numerically consistent on the address example (cluster-heavy case fires:
+    C₁ = 1 at R = 1; E_R at rank-metric scale counts more quadruples than the exact-collision
+    hand count — 3.5 vs 0.75 — as the definition intends). B″-rem: referee pass still
+    PENDING (the killed agent never reached it) — carry forward.
+
+**Hunter results (agent report, inflation-hunt.md; verdict leans YES on inflation):**
+  • Lemma G [PROVED]: for independent atoms, compressible coefficient vectors form a finite
+    union of proper subspaces — GENERIC clusters are exactly incompressible. Minimality
+    alone cannot cap inflation; any cap must come from the unimodularity constraints
+    (non-generic coefficients). Cluster-local exchange (attack (a)) is generically dead.
+  • Every certified-minimal multi-term decomposition observed is inflated (ratio ≥ 2);
+    the minimal Tprod₃ decompositions route through genuinely nonclassical depth-one atoms
+    and are MORE inflated than the non-minimal engineered ones. AND_{2k}'s pair
+    decomposition (N = 2^k, one cluster, sparsity N²) is the natural asymptotic candidate.
+  • frank₃(AND₄) = 4 now FULLY CERTIFIED [NUMERICALLY-EXACT]: the complete 3-term search
+    over the full nonclassical dictionary found 0 exact 3-term decompositions (t = 998s;
+    infl_followup.out). So the AND₄ pair decomposition (N = 4, single cluster at R = 3,
+    sparsity 16 = N², inflation ratio N) is a certified minimal inflated instance — the
+    base case of the AND_{2k} asymptotic candidate family. (Job terminated after this
+    result at user request — remaining queued targets were nice-to-haves.)
+
+**SYNTHESIS — the question sharpens from sparsity to DIMENSION.** Inflation per se does NOT
+break the budget: the within-cluster certificate cost is the spectrum's Fourier DIMENSION,
+not √sparsity, and dim ≤ min(m·O(R₀), n, Õ(√sparsity)) (spectrum ⊆ union of m cosets of
+dim < 2R₀). The observed inflated clusters (AND-type) have TINY dimension — consistent with
+their tiny true certificate cost. Two structural remarks: (i) a cluster containing ~all the
+weight is not a leaf but a RECURSION (recenter by e(Q*) and the within-cluster system is
+again a quadratic-phase decomposition); (ii) the extremal-dimension linear objects (address
+functions, dim ≈ √sparsity) are exactly the ones the calibration theorem shows are
+COMPRESSIBLE in the quadratic dictionary — in direct tension with minimality. Hence:
+
+  **DIMENSION QUESTION (final sharpened form of the inflation question):** can a minimal
+  N-term decomposition contain a cluster with m ≫ √N terms whose spectrum dimension is
+  ≈ m·R₀ (supports in general position), carrying Ω(1) weight? Equivalently: does
+  minimality + unimodularity force within-cluster spectrum dimension ≤ Õ(√N)?
+  The binding cost bound is min(m·O(log N), n); danger requires m ≫ √N AND general-position
+  supports AND minimality — and remark (ii) suggests general-position/extremal-dimension
+  configurations are precisely the quadratic-compressible ones. Attack next (by hand):
+  the B″-rem-style balance applied WITHIN a big cluster (g enters unimodularity via
+  |κ + e(Q*)g + …|² = 1), at second-level scales, targeting "minimal ⟹ within-cluster
+  dimension ≤ Õ(√N + m^{1/2}·polylog)".
+
+## 6i. THE INDEPENDENCE UPGRADE — Theorem A″ and the death-or-structure dichotomy
+(2026-08-02, sixteenth session) [A″ PROVED-HERE; the rest is the identified program]
+
+**Preliminary observation.** The danger configuration exists: a STAR CLUSTER — E_i = E_1 +
+F_i with F_i rank-≤2 "direction" perturbations (e.g. B(F_i) = u_iu_iᵀ-type) in m independent
+directions u_i — has pairwise ρ(E_i − E_j) ≤ 4 (a legitimate tight cluster at any scale)
+while its spectrum dimension is ≈ m. So low cluster diameter does NOT force low dimension;
+the dimension question is genuinely about whether MINIMALITY + UNIMODULARITY kill such
+configurations. They do, generically, by the following upgrade:
+
+**Theorem A″ (independence version of A′ — separation was never the point).** [PROVED-HERE]
+Let |f| ≡ 1 with exact decomposition f = Σ_{i=1}^N c_ie(Q_i), c_i ≠ 0, N ≥ 2. Group ordered
+pairs into difference classes mod constants; suppose (i) the system {1} ∪ {e(D_class)} is
+LINEARLY INDEPENDENT (as functions), and (ii) some pair (i,j) has a singleton class. Then
+c_ic̄_j = 0 — contradiction. In particular, if ALL classes are singletons (Sidon) and the
+class-phase system is independent, no such decomposition exists.
+*Proof.* 1 = |f|² = Σ|c_i|² + Σ_{classes} A_D e(D_rep) exactly; independence forces every
+A_D = 0; a singleton class gives A_D = c_ic̄_je(γ_{ij}). ∎
+The old Theorem A′ is the special case where rank-separation certifies independence via the
+rigidity theorem. But EXACT independence — with no conditioning quantifier — suffices,
+because the balance identity is exact. This unlocks the low-rank regime where Gauss/Gershgorin
+arguments are useless (Gram entries ≥ 2^{−2}).
+
+**Consequence — the death-or-structure dichotomy.** Since f EXISTS, the contrapositive of A″
+says: for every pair (i,j) with c_i, c_j ≠ 0, EITHER its difference class collides (an exact
+parallelogram: some (k,l) with D_kl ≡ D_ij mod constants) OR the full class-phase system has
+a linear DEPENDENCY. Every weight-carrying pair is exactly-parallelogrammed or
+dependency-witnessed — Theorem A upgraded from approximate to exact, with the failure modes
+made precise and checkable.
+
+**Application to the star cluster [worked, generic case]:** internal collisions require
+u_iu_iᵀ + u_ju_jᵀ + u_ku_kᵀ + u_lu_lᵀ = 0, impossible for distinct directions (rank-1
+symmetric summands must pair up); dependencies among the rank-≤2 class phases require shared
+supports (a triangular/block argument as in the Gauss-chain shows distinct-direction systems
+are independent). So a GENERIC star cluster carrying ≥ 2 nonzero coefficients contradicts
+A″: generic high-dimension clusters are DEAD, and the adversary is forced into special
+direction-structures (shared supports, cross-cluster collisions) — precisely the structures
+that REDUCE dimension or create exploitable relations.
+
+**Remaining bridge (the next by-hand target — the dimension theorem):** quantify
+"special ⟹ small dimension": show that if a positive-weight cluster has spectrum dimension
+≥ T, then it contains a sub-configuration whose classes are singleton and whose class-phases
+are independent relative to the full system (⟹ A″-death, absurd), unless the
+collision/dependency structure itself caps the dimension at T ≤ Õ(√N) or yields a
+compression (contradicting minimality). Ingredients to develop: (a) collisions across
+clusters force shared direction-structure — a counting/rank argument; (b) dependencies among
+low-rank phases live on shared supports — dimension of the dependency-support lattice;
+(c) the compressibility tension (§6h remark (ii)) as the closing move. ALSO STILL PENDING:
+B″-rem referee pass (carried).
+
+## 6j. B″-rem referee pass + the Sanyal closure of the constant-rank case
+(2026-08-02, seventeenth session)
+
+**1. B″-rem referee pass [DONE — self-referee; verdict SOUND].** Re-derived from scratch
+with clean bookkeeping: group the system 𝒲 = {Q_i} ∪ {−Q_i} ∪ {D_ij} ∪ {0} into classes mod
+(Λ + C); label-collisions across categories are EXACTLY the collision categories (0)–(3)
+(D_ij vs ±Q_k are the triples; Q_i vs ±Q_j the pairs/sums; forced coincidences: Q_i vs −Q_i
+via 2Q_i deg ≤ 1 — depth-partition/L5 handles; D_ij vs D_ji conjugates as in B″). Under
+no-collisions + separation mod Λ, the op-norm error factor (coefficient-free, §6g.2 style,
+error ≤ 4N′²·2^{−R/2}/(1−η)) multiplies the whole diagonal: Σ|a_W|² ≤ err·Σ|a_W|² ⟹ all
+a_W = 0. Unpacking the diagonal components (|κ|²σ, σ²−S₄, a₀²): a₀ = 0 forces σ = 1−|κ|²;
+|κ|²σ = 0 forces |κ| ≈ 0 or σ ≈ 0 — reproducing exactly the five-way statement: (DONE) when
+|κ| ≈ 1, (2)-dominant when |κ| ≈ 0 (σ ≈ 1, S₄ ≈ σ²), and otherwise a collision category
+fires. §6d's statement CONFIRMED; the full write-up needs the class-mod-(Λ+C) taxonomy
+paragraph and the op-norm error propagation, both now specified here. (An eventual
+independent referee pass remains desirable; no longer blocking.)
+
+**2. THE SANYAL CLOSURE: dimension theorem for constant-rank clusters [PROVED-HERE].**
+Reduction: a cluster re-centered by its best center has phases e(F_i) with ρ(F_i) ≤ r₀
+(cluster radius). The cluster function (after recentering f′ = f·e(−Q*), still a unimodular
+polynomial phase) factors through the span of the F_i-spectra; its ordinary sparsity is
+≤ Σ_i 2^{ρ(F_i)} ≤ N·2^{r₀}. Now apply SANYAL'S THEOREM — which, per our original audit
+(sanyal-notes.md §4.1), holds for UNIMODULAR functions (Boolean-ness enters only through
+f·f̄ = 1; the complex-alignment loss costs constants): Fourier dimension ≤
+O(√(sparsity)·log) = O(√(N·2^{r₀})·log N). Hence:
+  • RANK-0 clusters: dimension ≤ Õ(√N) — literally Sanyal; the AND family sits here. ✓
+  • CONSTANT-RANK clusters (r₀ = O(1)) — including the STAR CLUSTER danger case with any
+    direction structure, generic or special: dimension ≤ Õ(√N). The A″ mechanism handled
+    the generic case; Sanyal now covers ALL constant-radius cases uniformly. THE STAR
+    CLUSTER IS DEAD as a budget threat. ✓
+  • The certificate cost of a constant-radius cluster chunk: ≤ dimension + r₀ + 1 ≤ Õ(√N). ✓
+
+**3. The residual gap — THE MIDDLE-RANK ANNULUS [the final enemy, sharply bounded].**
+What survives all our tools: CENTERLESS clusters of radius r₀ ∈ (ω(1), O(log N)] — pairwise
+differences < R₀ but no center within distance O(1). There: Sanyal costs √(N·2^{r₀}) (the
+2^{r₀} inflation), direct query costs m, and sub-scale separation analysis is blocked by the
+error floor (pairs at rank < R₀ never reach the N²2^{−R/2}-small regime). Scale-invariant:
+choosing a different base scale reproduces the annulus. FINAL QUESTION OF THE PROGRAM:
+  can Ω(1) weight sit on a CENTERLESS cluster of radius Θ(log N) in a minimal decomposition
+  of a unimodular polynomial phase?
+Candidate attacks: (a) A″/death-or-structure applied to the annulus pairs (their difference
+phases have rank Θ(log N): spectra of size poly(N) — the independence question is a
+poly-sized linear algebra question, maybe tractable via the triangular/support method);
+(b) a Balog–Szemerédi-type argument INSIDE the annulus: pairwise-close-but-centerless is an
+approximate-metric-space pathology that additive structure may forbid (in a group, a set of
+diameter 2r₀ sits within r₀·O(1) of ... — false in general metric spaces but rank-metric
+balls have the compression-subgroup structure: a centerless configuration must spread over
+many compression subgroups — a counting handle); (c) honest note: this annulus is
+structurally reminiscent of the intermediate-growth regimes that plague all of higher-order
+Fourier analysis; it may be genuinely hard. But it is ONE question, about ONE narrow band of
+scales, with all other regimes closed.
+
+## 6k. The siege of the annulus (2026-08-02, eighteenth session)
+
+**0. Clarification [trivial but reshaping].** Any cluster member is a center within the
+diameter, so "centerless" clusters don't exist in the strong sense: the annulus is exactly
+the clusters of DIAMETER Θ(log N) (radius and diameter comparable, both ω(1)).
+
+**1. Dependency Thickness Lemma [PROVED-HERE, new].** Any exact linear dependency
+Σ_D b_D e(D) = 0 among quadratic phases satisfies, on its support: 0 = b†Gb = ‖b‖₂² + b†G_off b
+⟹ ‖G_off‖_op ≥ 1 ⟹ (Hermitian row-sum bound) some participating D has Gauss-neighborhood
+mass Σ_{D′≠D} 2^{−ρ(D−D′)/2} ≥ 1. Dyadic corollary: an exact dependency among phases with
+pairwise twisted ranks ≥ r has ≥ 2^{r/2}/O(log) participants — dependencies require
+EXPONENTIAL-in-scale metric thickness. (Dependencies are decompositions of zero; zero is the
+most structured function of all.)
+
+**2. Collision-evasion is closed [assembled].** If an annulus cluster evades A″ mainly via
+EXACT collisions (parallelograms), the exact-collision machinery (Step 2a: graph-BSG +
+GGMT exponent-4 PFR + span-cost) applies with NO scale floor — exact additive combinatorics
+is scale-free. Massive collision structure ⟹ module extraction ⟹ cheap chunk. KILLED.
+
+**3. Dependency-evasion forces a THICKNESS CASCADE.** By the Thickness Lemma, dependencies
+witnessing annulus pairs need their class phases to be rank-metrically thick at some dyadic
+scale r: occupancy ≥ 2^{r/2}/O(log) in an r-ball. Two regimes:
+  • r = O(1): constant-scale thickness ⟹ quadruple defects have O(1)-dim supports; counting
+    (#supports ≈ n^{O(1)} ≪ #forced relations) gives SUPPORT CONCENTRATION ⟹ quotient by
+    the common compression subgroup ⟹ exact collisions in the quotient ⟹ Step 2a. KILLED.
+  • r = Θ(log): the thick ball is itself a cluster with diameter ≤ 2log(its size) — the
+    annulus REPRODUCES at smaller size: a self-similar cascade. Descending, sizes shrink
+    (occupancy ≥ 2^{r/2} forces size ≥ exponential in scale, so scales shrink as sizes do)
+    and the cascade bottoms out at constant scale — which is killed. THE REMAINING WORK is
+    the cascade bookkeeping: a potential argument showing the descent terminates with total
+    extracted-structure cost Õ(√N) — i.e., that the adversary cannot sustain infinitely
+    regenerating log-scale thickness without either exhausting N or dropping to a killed
+    regime. Care point: thickness is vacuous when the ball is the whole sub-cluster
+    (occupancy bound must bite against size — the informative regime is K ≥ 2^{r/2}), so
+    the descent argument must track the size-vs-scale ratio, which improves strictly at
+    each genuine descent step.
+
+**Status after the siege session:** both evasion routes (collisions, dependencies) terminate
+in extraction except through the self-similar cascade; the annulus question is reduced to
+ONE termination/bookkeeping argument (with the honest caveat that self-similar structures
+sometimes hide real hardness in exactly such bookkeeping). Next: the cascade potential.
+
+## 6l. The cascade session: three new lemmas and the final extremal problem
+(2026-08-02, nineteenth session)
+
+**1. Strict super-criticality [PROVED-HERE, sharpens the Thickness Lemma].** For a
+dependency among phases with pairwise ranks ≥ ρ_min: ‖G_off‖_op ≤ (K−1)·2^{−ρ_min/2}, so a
+dependency requires K > 2^{ρ_min/2} STRICTLY. At exactly critical density (K = 2^{ρ_min/2},
+"equidistant configurations"), λ_min ≥ 1/K > 0: independent — the critical configuration
+itself cannot carry dependencies; only strictly super-critical ones can.
+
+**2. Ball factorization [PROVED-HERE, makes the cascade exact].** Since the quadratics form
+a group, D = D₀ + W exactly, so e(D) = e(D₀)e(W) pointwise: a dependency among phases in a
+rank-r ball around D₀ holds IFF the same dependency holds among the rank-≤r phases {e(W_D)}.
+The cascade descends EXACTLY (no error terms): annulus dependencies = dependencies among
+rank-≤r phases, r = Θ(log N).
+
+**3. Double-Covering Lemma [PROVED-HERE, new & strong].** In a MINIMAL dependency (circuit)
+Σb_De(W_D) = 0, every character in any participant's spectrum is covered by ≥ 2 of the
+participants' spectra. (A privately-covered character has coefficient b_D·(±2^{−ρ/2})·unit,
+which must vanish, forcing b_D = 0 — contradiction with minimality of the circuit.)
+Corollary: the scale-separation heuristic of §6i is now a theorem — a low-rank phase in a
+circuit must have its (large-coefficient) spectrum doubly covered, quantifying how many
+high-rank participants any mixed-scale dependency needs.
+
+**4. Overlap bound [PROVED-HERE].** Spectra of e(W), e(W′) are cosets of the row-space
+complements; rank subadditivity gives dim(rowsp∩) ≤ ρ(W) + ρ(W′) − ρ(W−W′), hence
+|spectrum(W) ∩ spectrum(W′)| ≤ 2^{ρ(W)+ρ(W′)−ρ(W−W′)}: PAIRWISE-FAR phases have SMALL
+spectral overlap — in tension with the double covering that dependencies require.
+
+**5. THE FINAL EXTREMAL PROBLEM (the cascade's remaining core).** The stall point of the
+cascade is the strictly-super-critical near-equidistant configuration: K > 2^{ρ*/2} phases,
+pairwise ranks ≈ ρ*, in a ball of radius r ≈ ρ* — and by (2)+(3)+(4) a dependency there is
+a system of K cosets (dimensions ≈ ρ*) that DOUBLY COVERS its union while pairwise overlaps
+are ≤ 2^{2r−ρ*} ≈ 2^{ρ*}·(small). QUESTION (self-contained, finite, design-theoretic): can
+K ∈ (2^{ρ*/2}, N²] cosets of dimension ~ρ* in F₂ⁿ-dual doubly cover their union under the
+pairwise-overlap cap — with coefficients making the signed sum vanish? If NO (counting /
+linear-algebra obstruction): dependencies at log-scale die; the cascade terminates; THE
+CERTIFICATE PROGRAM CLOSES. If YES: the construction would be a candidate route to a genuine
+annulus counterexample — informative either way. This problem is delegable and numerically
+probeable at small ρ*.
+Sanity anchors: the Gauss identity IS a legitimate circuit (one rank-ρ phase + 2^ρ characters:
+double covering holds: each character covered by the big spectrum + itself... check: the
+characters' 1-point spectra ⊂ the big coset ✓ each covered twice ✓; occupancy: K = 2^ρ + 1
+phases with pairwise ranks... character-character distances are 0 — NOT super-critical at
+scale ρ: consistent with our framework: Gauss circuits are mixed-scale, not annulus-type ✓).
+The question is whether circuits can exist with all pairwise distances ≈ ρ* — no known
+example; my conjecture: NO for ρ* ≥ C·log K, via a second-moment count of covered characters
+against the overlap cap.
+
+**Honest status:** cascade termination NOT yet closed; but the remaining core is now a
+concrete finite extremal problem about doubly-covering coset systems, with a conjectured
+answer and a counting attack — no longer amorphous "bookkeeping".
+
+## 6m. The constants game and the circuit-exponent question
+(2026-08-02, twentieth session — reasoning only, per Farrokh's standing directive)
+
+**1. The plain second-moment count is VACUOUS [honest negative, worked].** At ball radius
+r ≈ ρ*, the overlap cap 2^{2r−ρ*} ≈ 2^{ρ*} is too weak: the covering count yields only
+K ≥ 2^{2ρ*−2r} ≈ 1. Double covering + overlap alone do not close the problem.
+
+**2. Projection identity [PROVED-HERE].** For any circuit, projecting the dependency onto
+each participant: b = −G_off·b exactly (b is a (−1)-eigenvector of the off-diagonal Gram).
+Corollary (nonvanishing-row lemma): summing |b_j| ≤ Σ_{D∈Z_j}|b_D|·2^{−ρ*/2} over j, where
+Z_j = {D : ⟨e(W_D), e(W_j)⟩ ≠ 0}: some row has |Z_j| ≥ 2^{ρ*/2} NONZERO Gram entries. By
+the Gauss dichotomy, nonzero entries are an algebraic alignment condition (the difference's
+spectrum coset passes through the origin): circuits force massive alignment structure.
+
+**3. Constructible circuits are exponentially super-critical [PROVED-HERE].** The map
+q ↦ e(q) is a group homomorphism (pointwise products), so a k-dimensional space V of
+quadratics with min-rank ≥ ρ* yields 2^k phases = the characters of z ↦ (q₁(z),…,q_k(z))
+composed with Φ; dependencies exist IFF Φ's image is deficient. Equidistribution (bias
+≤ 2^{−ρ*/2} for every nonzero combination) forces a FULL image whenever k < ρ*/2 — matching
+strict super-criticality — and in general deficiency requires 2^k > |image|, where the image
+can only be smaller than F₂^k if k > n. So group-constructed circuits require K > 2^n:
+exponentially above the critical density 2^{ρ*/2}. (Rank-metric-code subspaces of dimension
+≫ n with min-rank ρ* exist, so such circuits DO exist — but only at size > 2^n.) In the
+annulus application K ≤ N² ≪ 2^n: group circuits are EXCLUDED by the budget. The known
+world of circuits sits at ≥ 2^n; the needed world sits at ≤ N²; the gap is exponential.
+
+**4. THE CONSTANTS GAME [PROVED reduction — the program's final question, now an exponent].**
+The clustering scale is OURS to choose: R₀ = C·log₂N with C = 4 forced by error floors, and
+any C ≥ 4 available. Annulus dependencies live at scales ρ* ≈ C·log₂N with participant
+budget K ≤ N² = 2^{2log₂N}. Hence: IF every circuit with pairwise ranks ≥ ρ* requires
+K ≥ 2^{(1/2+ε)ρ*} for some fixed ε > 0, THEN annulus circuits would need
+2^{(1/2+ε)·4log₂N} = N^{2+4ε} > N² participants — impossible: the annulus DIES, the cascade
+terminates, and the certificate program CLOSES. The entire program is now equivalent to:
+
+  **CIRCUIT-EXPONENT QUESTION: does every exact linear dependency among quadratic phases
+  with pairwise twisted ranks ≥ ρ* have size ≥ 2^{(1/2+ε)ρ*} for some fixed ε > 0?**
+
+Anchors bracketing the truth: lower bound 2^{ρ*/2} (strict; §6l.1); all known constructions
+at ≥ 2^n (item 3). Only a sliver of the exponential gap is needed: exponent 1/2 → 1/2 + ε.
+
+**5. The G²/phase-cancellation route to ε = 1/6 [identified attack].** From b = −G_off·b:
+‖b‖₂² = b†G_off²b. The entries of G_off² are sums Σ_D ⟨e_j,e_D⟩⟨e_D,e_l⟩ of ±-phased Gauss
+products; SQUARE-ROOT CANCELLATION in these phase sums would give ‖G_off‖_op ≤ K^{3/4}2^{−ρ*/2},
+hence K ≥ 2^{2ρ*/3} — exponent 2/3, far more than needed. The Gauss-sum phases are quadratic
+data in the configuration; total adversarial alignment of them is itself an exact algebraic
+constraint — death-or-structure one level deeper: either phases cancel (⟹ exponent 2/3 ⟹
+program closes) or the alignment structure is extractable. Making one branch of this
+dichotomy rigorous is the next by-hand target.
+
+## 6n. The homogeneous breakthrough: circuits force thick spans, thick spans are
+extractable (2026-08-02, twenty-first session — reasoning only)
+
+**1. Trace re-derivation [PROVED-HERE, cleaner].** b = −G_off b ⟹ G_off² has eigenvalue 1
+⟹ 1 ≤ tr(G_off²) = Σ_{j≠D}|G_{jD}|² ≤ K²2^{−ρ*}: super-criticality by trace. Higher traces
+give nothing without cancellation; the gain must come from VANISHING entries or phases.
+
+**2. Vanishing-entries route [PROVED-HERE, conditional].** If each row has ≤ K^{1−c}
+nonzero (= aligned) entries, then tr(G_off²) ≤ K^{2−c}2^{−ρ*}, so K ≥ 2^{ρ*/(2−c)} —
+exponent 1/(2−c) > 1/2. But fully-aligned configurations exist (all-homogeneous phases have
+ALL Gauss sums nonzero), so this route alone cannot close the homogeneous case — which
+instead closes as follows.
+
+**3. Homogeneous circuits = sparse vanishing on the image [PROVED-HERE].** For homogeneous
+classical W's: q ↦ (−1)^q is a homomorphism, so with V = span{W_D} (dim k) and
+Φ: z ↦ (basis-evaluations) ∈ F₂^k, the phases are distinct characters of F₂^k composed with
+Φ. A circuit Σb_De(W_D) = 0 is EXACTLY a K-sparse character-combination F on F₂^k vanishing
+on S := image(Φ).
+
+**4. Uncertainty ⟹ image deficiency ⟹ SPAN THICKNESS [PROVED-HERE].** By our L3 (Gur–Tamuz
+on F₂^k), a nonzero K-sparse F is nonzero on ≥ 2^k/K points, so S misses ≥ 2^k/K values.
+But an unattained value v forces 0 = 2^{n−k}(1 + Σ_{λ≠0}(−1)^{⟨λ,v⟩}bias(λ·W)) with
+bias(λ·W) = ±2^{−rank(λ·W)/2}, hence T(V) := Σ_{λ≠0}2^{−rank(λ·W)/2} ≥ 1: dyadically, the
+SPAN of any homogeneous circuit contains ≥ 2^{r/2}/O(log) elements of rank ≤ r for some r ≤
+2log₂ dim-scale — the Thickness Lemma reappears at the level of the SPAN, proved by a
+completely different route (uncertainty + equidistribution, not Gram norms).
+
+**5. Thick spans are EXTRACTABLE [the closing move; one citation-or-proof gap].** A subspace
+containing ≥ 2^{r/2} elements of rank ≤ r should, by compression-space structure theory
+(linear spaces of low-rank symmetric matrices; Meshulam-type dimension bounds over F₂ —
+STATUS: the exact counting version needed here is flagged as [GAP-α], citable-or-provable),
+concentrate its low-rank part on a common support U of dimension O(r). Then QUOTIENT by
+H_U (cost dim U = O(r) = O(log N) queries): in the quotient the span has T < 1 ⟹ full
+image ⟹ the characters are independent on the image ⟹ THE DEPENDENCY DIES. So homogeneous
+circuits are not impossible — they are EXTRACTABLE: their existence forces compression
+structure that costs O(log N) queries to remove, after which A″ applies in the quotient.
+STRATEGIC NOTE: this is even better than the exponent improvement the constants game asked
+for — instead of making annulus circuits impossible, it makes them CHEAP: the
+dependency-evasion route terminates in extraction, matching every other route of the siege.
+
+**Remaining gaps, named:** [GAP-α] the F₂ compression-structure theorem (subspace with many
+low-rank points ⟹ low-rank part concentrated on O(r)-dim support) — classical-flavored,
+needs citation or proof; [GAP-β] the non-homogeneous branch (affine/depth-one parts):
+mechanisms identified — alignment conditions either vanish entries (route 2 exponent gain)
+or impose the affine structure; expected to combine routes 2 + 3–5; [GAP-γ] final assembly:
+thread the extraction through the cascade/iteration bookkeeping and state the certificate
+theorem. These three are the program's complete remaining task list.
+
+## 5. Dead ends recorded
+
+- Affine-only restriction: merging a pair at twisted-rank distance R costs ~R/2 codimension per
+  merge; economics cap at linear certificates. (This is why [Lab22]/[PSV22]-style subspace
+  methods stop at Ω(n).)
+- Bounded-N case analysis: asymptotically uninformative for the certificate shape; the only
+  value is harvesting compression examples (addressing, clustering — both already known).
+- THE CONDITIONAL SEPARATED-REGIME PROGRAM (2026-08-01): Theorem B/Phase 1/Phase 2 for
+  (R,m)-persistently separated systems, and the conditional AND corollary — VACUOUS by
+  Theorem A′ (separated ⟹ single term; the regular branch is empty for unimodular targets).
+  Salvage: B.1/B.2 (atom machinery), the two-case potential lemma, chain-Parseval, the
+  best-of-4-branch alignment arithmetic, the swamp/idempotency mechanism — all reusable in
+  the cluster program. Lesson: the failed write-up was maximally informative — it converted
+  a two-branch design into a one-branch program and prevented a content-free paper section.
