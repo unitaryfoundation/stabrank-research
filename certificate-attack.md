@@ -1675,3 +1675,52 @@ the AND-phase and for all ±1-valued polynomial phases. The consolidated corolla
 first super-linear lower bound for the quadratic uncertainty principle under any nontrivial
 structural hypothesis, and the hypothesis (H1) is exactly the "no circuit among the difference
 phases" condition whose failure mode is characterized (thick clusters, §6k–6l).
+
+## 7.18 LITERATURE VERDICT (agent sweep, full report in scratchpad/qup-novelty.md)
+— one correction, two novelties confirmed, one new attack
+
+**CORRECTION to §7.8 — the 4^{n/3} upper bound is NOT new.** It is exactly the m = 4 case of
+Ghasemi–Kopparty, *Fourier Sparsity of Delta Functions and Matching Vector PIRs*, ITCS 2026
+(arXiv:2512.09941, ePrint 2025/2289, DOI 10.4230/LIPIcs.ITCS.2026.68), Lemma 3.11 + Thm 3.13:
+for δ on {0,1}^r ⊆ Z_m^r they get sparsity ≤ m^{r/(m−1)} by exactly the
+blocks-of-(m−1) + root-of-unity-filter construction; m = 4 gives 4^{n/3}. Independent work
+(Dec 2025), motivated by Matching Vector PIR; they do not cite Hatami/Williams/PSV. They also
+prove a LOWER bound (m/(m−1))^r = (4/3)^n ≈ 2^{0.415n} in that model — by a support-sum
+covering argument (their Lemma 3.7/Thm 3.9), not Chevalley–Warning.
+Two qualifications that preserve some value here: (i) their dictionary is the Z_4-CHARACTERS
+i^{ℓ(x)} only, strictly smaller than our nonclassical degree-2 dictionary (which also has the
+(−1)^{q(x)} factor) — so their upper bound transfers to ours a fortiori, while their lower bound
+does NOT; (ii) nothing transfers to Hatami's classical problem: converting i^{ℓ} into classical
+phases costs 2ⁿ.
+
+**Confirmed novel (not found anywhere by the sweep):**
+ (1) Posing the QUP over the NONCLASSICAL degree-2 dictionary at all.
+ (2) The observation that this dictionary is exactly the FULL-SUPPORT STABILIZER FUNCTIONS
+     model — the natural intermediate between Hatami's QUP and stabilizer rank, repairing
+     PSV's objection that AND has stabilizer rank 1 (their §1.4).
+ (3) **Barrier observation:** since the nonclassical QUP has a 2^{0.667n} upper bound, any
+     proof of Hatami's conjecture at an exponent above 2/3 must USE CLASSICALITY of the phases.
+     In particular every tool in this project that is nonclassical-robust (CW-nc, the twisted-
+     rank toolkit, the autocorrelation reduction) is capped at 2^{0.667n} for AND. Our target
+     (n²) is far below the cap, so no conflict — but it delimits the method.
+ (4) The conditioning question (§7.7) is UNSTUDIED. Closest prior art: Cramer's-rule/Hadamard
+     upper bounds on coefficient magnitude (Williams Prop. 1; PSV §1.4), and coherence/StRIP
+     results for this very dictionary under another name (see below).
+
+**Useful identification: our dictionary = BINARY CHIRPS = Delsarte–Goethals / Z₄-Kerdock
+codewords** i^{xPxᵀ + 2bxᵀ} (Applebaum–Howard–Searle–Calderbank, ACHA 26 (2009) 283–290;
+Calderbank–Howard–Jafarpour arXiv:0910.1943; arXiv:1004.4949). The compressed-sensing
+literature has studied its coherence and statistical RIP. Caveat recorded there: worst-case
+coherence of the full family is only 1/√2 (two quadratics differing by a rank-1 form), so
+Elad–Bruckstein/Gribonval–Nielsen-type spark bounds give nothing — which is presumably why the
+QUP resists frame-theoretic attack, and independently confirms our §7.10 barrier.
+
+**NEW ATTACK SUGGESTED BY THE SWEEP: transfer Ghasemi–Kopparty's support-covering argument.**
+Their exponential lower bound comes from: for a suitable g, supp(f̂) + supp(ĝ) = the whole
+group, hence |supp f̂| ≥ |G|/|supp ĝ|. This is an "additive-support uncertainty principle"
+(Meshulam/Tao style) and, per the sweep, has never been tried on the F₂-quadratic problem.
+It is a natural fit for OUR §7.12 reduction, where the phases are literally elements of the
+finite abelian group Γ and C is a function on Γ: a covering statement in Γ would lower-bound
+|A| = N directly. Open question to pursue: find the analogue of their auxiliary g inside the
+quadratic-phase group, i.e. a small-support h with supp(Ĉ) + supp(ĥ) ⊇ Γ̂ forced by the AND
+structure. This is now the most promising concrete route to an UNCONDITIONAL bound.
