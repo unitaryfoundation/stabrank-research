@@ -1641,3 +1641,37 @@ T1 and T2 are write-ups; T3 is research. The project's honest position: the inde
 is SOLVED (modulo two technical write-ups), the dependent branch is the open problem, and the
 reduction of §7.13 says exactly what the dependent branch is: sparse functions on a
 bounded-exponent abelian group that are unimodular only on the evaluation set E.
+
+## 7.17 ★ HYPOTHESIS (H3) DISCHARGED FOR REAL TARGETS: the Hermitian trick [PROVED]
+— the AND corollary now needs only (H1)
+
+Concern: §7.12 needs Sanyal's theorem for UNIMODULAR (complex) functions, and the complex case
+genuinely degrades TWXZ's Phase 1 — with only ± available, the merge gives
+max_ε|u ± v| ≥ √(a₁²+a₂²), a gain of a₂²/2a₁ instead of a₂, which turns the O(A) fold count into
+O(A²) and destroys the √. (Fable's audit called this a constant-factor issue; that was too
+optimistic — the pigeonhole "two of the top four coefficients have arguments within π/3 mod π"
+repairs a single fold but not the amortization.) For REAL targets the issue evaporates:
+
+**Lemma (Hermitian symmetrization).** Let f be real and unimodular (i.e. ±1-valued; e.g. the
+AND-phase) with an exact N-term decomposition Σc_ip_i. Then f = ½(Σ_i c_ip_i + Σ_i c̄_i p_i^{-1})
+is an exact decomposition with ≤ 2N terms whose phase set is closed under inversion and whose
+coefficient function satisfies C(p^{-1}) = conj(C(p)).
+*Proof.* Conjugating the identity f = Σc_ip_i and using f̄ = f, p̄_i = p_i^{-1} gives the second
+decomposition; average. ∎
+
+**Corollary.** For such C, Ĉ is REAL-valued: conj(Ĉ(ξ)) = Σ_p conj(C(p))ξ(p^{-1}) =
+Σ_q C(q)ξ(q) = Ĉ(ξ). Combined with §7.12's flatness |Ĉ| ≡ √σ, the function Ĉ/√σ is
+**±1-valued — a genuine Boolean function** — so Sanyal's theorem applies exactly as published,
+with no unimodular extension. The factor 2 in the number of terms costs only a √2 in the bound.
+
+**Consequently (H3) is discharged for every real-valued unimodular target**, in particular for
+the AND-phase and for all ±1-valued polynomial phases. The consolidated corollary becomes:
+
+  ★ **THEOREM (unconditional except for (H1)).** Let (−1)^{x_1⋯x_n} = Σ_{i=1}^N c_i(−1)^{q_i(x)}
+  be an exact decomposition into CLASSICAL quadratic phases whose difference system
+  {(−1)^{q_i−q_j}} ∪ {1} is linearly independent. Then N ≥ Ω(n²/log²n).
+
+(Classical phases ⟹ Γ has exponent 2 ⟹ (H2) is not needed either.) To my knowledge this is the
+first super-linear lower bound for the quadratic uncertainty principle under any nontrivial
+structural hypothesis, and the hypothesis (H1) is exactly the "no circuit among the difference
+phases" condition whose failure mode is characterized (thick clusters, §6k–6l).
