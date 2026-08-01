@@ -1767,3 +1767,35 @@ exactly the "thick/degenerate system" regime that the whole of Part I was built 
     many low-rank Z₄-combinations (bias ≥ deficiency by Parseval: #missed ≤ |Γ|Σ_{g≠1}2^{−ρ(g)}).
 This is the sharpest unconditional statement the project has produced about the QUP, and it is
 independent of the autocorrelation reduction (§7.12) — no independence hypothesis is used.
+
+## 7.20 STATUS OF THE OPUS5 BRANCH — results ranked, and the state of the QUP
+
+**Proved, unconditional:**
+ S1. **Theorem SS (§7.19).** N ≥ |Γ|/(|Γ|−|E|+1); syndrome-surjective ⟹ N = |Γ| ≥ 2^{n/3}
+     (2^{n/2} for classical phases). Explains and matches BOTH known constructions exactly.
+     Unconditional dichotomy: syndrome-surjective (exponential bound) or syndrome-deficient
+     (⟹ rank-metric thickness, #missed ≤ |Γ|Σ_{g≠1}2^{−ρ(g)}).
+ S2. **The autocorrelation reduction (§7.13).** Certificate lemma ⟺ sparsity-vs-dimension for
+     functions flat on the evaluation set. No quadratic phases, no Gauss sums in the statement.
+ S3. **Theorem H (§7.11)** coset rigidity m ≤ h; **Theorem P (§7.2)** prism rigidity m ≤ 2;
+     **Hermitian trick (§7.17)** real targets ⟹ Ĉ Boolean ⟹ Sanyal applies as published;
+     **rank(Γ) = rank(Γ/Γ²) (§7.15)** ⟹ no Z₄-Sanyal needed.
+ S4. **No-gos:** GAP-α false (§7.1); B″ energy at the trivial threshold, BSG unreachable (§7.3);
+     flat-RHS false (§7.6); Gram-level arguments cap at 1.5n (§7.10); certificate lemma is as
+     hard as super-linear QUP (§7.9).
+
+**Proved, conditional:** certificate lemma and N ≥ Ω(n²/log²n) for AND under (H1)
+(independent difference system) — §7.12 + §7.17.
+
+**Not novel (literature):** the 4^{n/3} upper bound = Ghasemi–Kopparty ITCS 2026 (§7.18).
+
+**The QUP after this branch.** For δ (equivalently AND) every decomposition satisfies:
+    • syndrome-surjective ⟹ N ≥ 2^{n/3};
+    • syndrome-deficient ⟹ Γ contains a rank-metrically thick set, AND (if additionally the
+      difference system is independent) N ≥ Ω(n²/log²n) by §7.12.
+The surviving escape route for a hypothetical small decomposition is therefore narrow and
+explicitly described: **syndrome-deficient AND circuit-carrying** — the phases must generate a
+group whose syndromes are almost all unattained, while their pairwise differences satisfy an
+exact linear dependency. Both conditions are rank-metric-thickness phenomena, i.e. exactly the
+clustered regime that Part I isolated. That is the single remaining gap between this project
+and Hatami's conjecture, and it is stated here in fully explicit terms for the first time.
