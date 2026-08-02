@@ -179,6 +179,38 @@ By \cref{thm:auto} the independence hypothesis forces $R_C=\delta_1$; evaluating
 identity gives $\sigma=R_C(1)=1$. Apply \cref{thm:X}.
 \end{proof}
 
+The hypothesis of \cref{thm:main} can be replaced by a purely geometric one. Let
+$E:=\{\xi_z:z\in\F_p^n\}\subseteq\widehat\Gamma$ be the \emph{syndrome set}, so $|E|$ is the
+number of cells of the partition of $\F_p^n$ induced by the phases, and put
+$M:=\sum_{\xi\notin E}|\widehat C(\xi)|^2$.
+
+\begin{lemma}[Exact formula for $\sigma$]\label{lem:sigma}
+$\sigma=(|E|+M)/|\Gamma|$.
+\end{lemma}
+\begin{proof}
+Parseval on $\Gamma$ gives $\sum_{\xi\in\widehat\Gamma}|\widehat C(\xi)|^2=|\Gamma|\sigma$,
+and $\widehat C(\xi_z)=\sum_pC(p)p(z)=f(z)$ has modulus $1$ for every $z$, so the characters
+in $E$ contribute exactly $|E|$.
+\end{proof}
+
+\begin{theorem}[Exponential bound under syndrome surjectivity]\label{thm:X2}
+$N\ \ge\ \varepsilon^{-2}\,|\Gamma|/(|E|+M)$. In particular, if the syndrome map is
+surjective ($E=\widehat\Gamma$) then $\sigma=1$ and $N\ge\varepsilon^{-2}$; the same holds
+whenever $M=O(|\Gamma|)$.
+\end{theorem}
+\begin{proof}
+Combine \cref{thm:X} with \cref{lem:sigma} and $|E|\le|\Gamma|$.
+\end{proof}
+
+\begin{remark}
+The Fourier expansion of $e(P)$ into characters realizes the surjective case: there
+$\Gamma$ is the character group, the syndrome map is injective, $\sigma=1$, and
+$N=p^n\ge\varepsilon^{-2}$. Thus the only way a decomposition can evade
+\cref{thm:main,thm:X2} is to be \emph{syndrome-deficient} with exponentially large
+off-syndrome mass $M$ --- the formal extension of the decomposition to unrealized syndromes
+must blow up.
+\end{remark}
+
 \begin{remark}[Calibration]
 The mechanism of \cref{thm:X} is folklore in the qubit setting: since every stabilizer state
 has exponentially small overlap with $|T\rangle^{\otimes n}$, an exponential bound follows

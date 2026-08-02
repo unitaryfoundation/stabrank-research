@@ -2240,3 +2240,29 @@ Prop 4.2]; ε ≤ 2^{−c_p n} for all primes):
    N ≥ 2^{0.2075n}·2^{−2N/3} gives only N ≳ 0.31n. So the σ-route caps at LINEAR unconditionally
    — the §7.10 barrier again, now quantified for magic phases. Any unconditional exponential
    bound must control conditioning, i.e. exclude circuits: exactly (H1).
+
+## 10.6 ★★ THEOREM X2: σ has an exact geometric formula; SURJECTIVITY ⟹ exponential
+[PROVED — a second, coefficient-free sufficient condition]
+
+Keep f = e(P) = Σ_{p∈A}C(p)p, Γ = ⟨A⟩, and let E = {ξ_z} ⊆ Γ̂ be the syndrome set
+(ξ_z(g) = g(z)), so |E| = #cells of the induced partition. Put M := Σ_{ξ∉E}|Ĉ(ξ)|².
+
+**Lemma (exact formula for σ).** Parseval on Γ gives Σ_{ξ∈Γ̂}|Ĉ(ξ)|² = |Γ|σ, and for ξ = ξ_z
+we have Ĉ(ξ_z) = f(z), so |Ĉ| ≡ 1 on E. Hence
+        **σ = (|E| + M)/|Γ|.** ∎
+
+**Theorem X2.** If the syndrome map is SURJECTIVE (E = Γ̂) then σ = 1, hence N ≥ ε^{−2}
+(exponential, all primes). More generally
+        **N ≥ ε^{−2}·|Γ|/(|E| + M),**
+so any decomposition with M = O(|Γ|) — in particular any with M ≤ |E| — is exponentially
+long. The ONLY escape is M ≫ |Γ|: the formal extension of the decomposition to
+NON-REALIZED syndromes must have exponentially large L²-mass. ∎
+
+Consistency: the character decomposition of e(P_T) has Γ = the character group, syndrome map
+injective hence surjective onto Γ̂, σ = 1, and N = 2ⁿ ≥ (4/3)^{n/2} ✓.
+
+**Unified picture (magic phases).** Three sufficient conditions for the exponential bound,
+each coefficient-free: (H1) class independence; (SURJ) syndrome surjectivity; (M) off-syndrome
+mass M = O(|Γ|). All are instances of σ = O(1), and σ = (|E|+M)/|Γ| is exact. Deficiency of
+the syndrome map is once again the sole escape route — the same phenomenon Theorem SS
+isolated for delta targets (§7.19), now appearing for unimodular targets through σ.
