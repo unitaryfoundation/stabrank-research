@@ -2403,3 +2403,46 @@ N exponential (Thm X); σ = (|E| + M)/|Γ| (Thm X2); σ ≥ 2 ⟹ thickness (Lem
 single remaining question can be stated without reference to coefficients at all:
   **must the phase system of a minimal decomposition of a magic phase be rank-metrically
   thick?** If no (for some minimal decomposition), that decomposition is exponentially long.
+
+## 10.11 ★ THE THICKNESS QUESTION IS SETTLED: THICK, NECESSARILY — and therefore the
+dichotomy is CIRCULAR [PROVED, both directions]
+
+**Theorem T (thickness is forced).** Every exact decomposition of a magic phase with
+    N < ε^{−2}/2   (i.e. N < (4/3)^{n/2}/2 for p = 2)
+is rank-metrically thick; quantitatively, some phase p_i satisfies
+    Σ_{j≠i} 2^{−ρ(p_ip_j^{-1})/2} ≥ ‖G_off‖_op ≥ 1 − Nε² = 1 − o(1).
+*Proof.* If every row sum of |G_off| were < 1/2 then ‖G_off‖_op < 1/2, so λ_min(G) > 1/2 and
+σ ≤ 1/λ_min < 2; Theorem X then gives N ≥ ε^{−2}/σ > ε^{−2}/2, a contradiction. For the
+quantitative form: Theorem X gives σ ≥ ε^{−2}/N, so λ_min ≤ 1/σ ≤ Nε², whence
+‖G_off‖_op ≥ 1 − λ_min ≥ 1 − Nε², and the operator norm of a Hermitian matrix is at most its
+largest absolute row sum. ∎
+
+**Corollary (the route is circular).** The dichotomy "either σ ≤ 2 (⟹ N ≥ ε^{−2}/2) or the
+system is thick" has an EMPTY first branch below the exponential threshold: a non-thick
+decomposition can only exist if N is already ≥ ε^{−2}/2. Hence proving non-thickness for some
+minimal decomposition is not a route to the exponential bound — it is LOGICALLY EQUIVALENT to
+it. This settles the question the program has been circling: **thickness is not an obstacle to
+be removed; it is a theorem, and the "good branch" of every thickness-style dichotomy in this
+project is vacuous.**
+
+**Consistency with all known decompositions [verified].**
+ • Character decomposition (N = 2ⁿ): every difference is a character, ρ = 0, so the row sums
+   are N − 1 — maximally thick ✓.
+ • Blocks-of-b constructions: for the block-of-3 decomposition of the magic phase
+   (f = Π_B e(|x_B|/8), each block expanded in the four phases i^{a|x_B|}, giving
+   N ≤ 4^{n/3} = 2^{0.667n}), the row sums equal (2 + 2·2^{−3/2})^{n/3} − 1 = 2.707^{n/3} ≫ 1 ✓.
+ • Two-qubit blocks give frank₃ ≤ 3^{n/2} (verified by hand: e(|x|/8) on two bits lies in the
+   span of 1, i^{|x|}, i^{−|x|}), superseded by the block-of-3 bound 4^{n/3}.
+So the best known upper bound for the full-support model is frank₃(e(P_T)) ≤ 4^{n/3}, every
+known decomposition is thick, and Theorem T explains why: anything shorter than 2^{0.2075n}
+MUST be.
+
+**What this closes and what survives.**
+ CLOSED: the σ/thickness dichotomy as a proof strategy (§10.10's Corollary is vacuous in the
+ useful regime); with it, the last route that used only second-order data.
+ SURVIVES: the conditional theorems (X1, X2 — (H1)/surjectivity are hypotheses on the phase
+ system that are NOT implied by Theorem T, since thickness does not imply dependence or
+ deficiency), and the upper bound 4^{n/3}.
+ The honest position: within second-order/Gram-based methods the problem is now provably
+ closed; an unconditional bound requires a genuinely different invariant — one sensitive to
+ the target beyond its correlation profile, as §10.9(5) already indicated.
