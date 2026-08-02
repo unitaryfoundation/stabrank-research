@@ -2146,3 +2146,81 @@ chain interference is the SINGLE missing lemma for both S_p (odd p, clean) and S
 order-2 perpendicularity issue in mixed groups). Consequence: S_p/S₄ go into the paper as a
 clearly-labeled needed-theorem with the proved ingredients in an appendix; the n² statements
 are conditional on it (plus (H1)). My §9.4 "bounded write-up task" claim is retracted.
+
+---
+# PART IV — opus5: the Needed Theorem (S_p / S₄). Incremental log; every step written here.
+
+## 10.1 Exact statement and the reduction to the fold-count
+
+Target (S_p). $U:\Z_p^k\to\C$, $|U|\equiv1$, sparsity $s=|\supp\widehat U|$. Want
+rank⟨supp Û⟩ = O(√s·polylog s), or any O(s^c) with c<1.
+
+Sanyal's skeleton (all group-theoretic parts port verbatim; see §7.14):
+ (A) CERTIFICATE: ‖Û‖₁ = A ⟹ U constant on a coset of index p^{O(A)}.
+ (B) NADT/amortization: dimension ≤ Σ_i (queries in round i), with round i costing
+     O(√(s_i)) by (A) and killing Ω(s_i) spectral classes; harmonic telescoping ⟹ O(√s log s).
+(B) is proved for any finite abelian group (L3 + Sanyal's counting). So EVERYTHING reduces to
+(A), and inside (A) to Phase 1 (boosting a₁ past 1/2) — Phase 2 (ℓ₁ decay once a₁>1/2) is
+proved via the balance identity + decrement ab/(a+b).
+
+**The exact gap.** Fold along γ: spectrum classes are ⟨γ⟩-cosets {α, α+γ, …, α+(p−1)γ};
+branch t merges them as m_t(α) = Σ_{j} Û(α+jγ)ω^{jt}. TWXZ (p=2, real Û) gain a₁ per fold
+because ± aligns the top pair exactly. For complex Û we have, per §9.8:
+ • best-branch alignment of a CHOSEN pair: gain ≥ a₂cos(π/p) — but other coset members
+   can cancel it;
+ • chain-Parseval: Σ_t |m_t(α)|² = p·Σ_j|Û(α+jγ)|² ⟹ best branch ≥ ℓ₂ of the coset;
+ • two-case potential: Φ := ‖Û‖₁ − a₁ drops by ≥ a₂ per fold. Gives O(A²) folds. TOO WEAK.
+
+## 10.2 Attempt 1 — kill interference by choosing γ of order p in a "private" direction
+
+Idea: pick γ so that the coset of α₁ contains α₂ but the OTHER p−2 members carry small mass.
+Since we may pick γ = α₁−α₂ only if that forces the rest; but we may instead pick ANY γ with
+α₁−α₂ ∈ ⟨γ⟩. Take γ := α₁−α₂ (order p, p odd ⟹ ⟨γ⟩ = {0,γ,...,(p−1)γ}).
+The coset is α₁ + ⟨γ⟩ ∋ α₁, α₂ = α₁−γ, and p−2 others: α₁ + jγ, j ≠ 0,−1.
+NO CONTROL over their masses in general. ⟹ Attempt 1 fails as stated. Recorded.
+
+## 10.3 ★★★ THE S_p ROUTE IS SUPERSEDED: an exponential bound under (H1), in five lines
+[PROVED — supersedes the paper's conditional Ω̃(n²) and Theorem 8 of Note 1]
+
+While reducing the fold-count I noticed the certificate route was solving the wrong problem.
+Let f = e(P) be a magic phase (any prime p), f = Σ_{i=1}^N c_i p_i exact, p_i quadratic phases.
+
+**Theorem X (unconditional trade-off).** With σ := ‖c‖₂² = Σ_i|c_i|² and
+ε := max_Q |⟨e(P), e(Q)⟩| over quadratic phases Q (ε ≤ (3/4)^{n/4} for p = 2 by [Lab22,
+Prop 4.2]; ε ≤ 2^{−c_p n} for all primes):
+        **N · σ ≥ ε^{−2}.**
+*Proof.* 1 = ⟨f,f⟩ = Σ_i c_i⟨p_i,f⟩, so by Cauchy–Schwarz
+1 ≤ (Σ|c_i|²)^{1/2}(Σ_i|⟨f,p_i⟩|²)^{1/2} ≤ σ^{1/2}(Nε²)^{1/2}. ∎
+
+**Theorem X1 (exponential under class-independence).** If the difference system
+{p_ip_j^{-1}}∪{1} is linearly independent (hypothesis (H1)), then matching coefficients in
+1 = |f|² = Σ_g R_C(g)g forces R_C(1) = σ = 1, whence
+        **N ≥ ε^{−2} ≥ (4/3)^{n/2} for p = 2, and 2^{c_p n} for every prime p.** ∎
+
+**Consequences and corrections.**
+ • The paper's headline conditional bound Ω̃(n²) is REPLACED by an exponential bound under the
+   SAME hypothesis (H1), with a five-line proof that uses no Sanyal-type input at all.
+ • Hence the Needed Theorem (S_p/S₄) is NOT needed for the magic-phase paper; the entire
+   §7.14/§9.8/§10.1–10.2 fold-count programme is superseded for this application. (It remains
+   the right tool for delta/AND targets, where no correlation bound like Prop 4.2 exists —
+   the AND-phase correlates ≈ 1 with the constant phase.)
+ • Note 1's Theorem 8 (separated ⟹ N ≥ ½(4/3)^{n/2}) is superseded: separation ⟹ rigidity ⟹
+   (H1), so X1 has a strictly weaker hypothesis and the same conclusion.
+ • Unconditionally, by 1 = c†Gc ≥ λ_min σ we get σ ≤ 1/λ_min, so Theorem X reads
+   N ≥ λ_min(G)·ε^{−2} — the exact magic-phase analogue of §7.5's N ≥ λ_min·2ⁿ. The single
+   obstruction to an unconditional exponential bound is therefore ILL-CONDITIONING of the
+   phase system (equivalently σ exponentially large), nothing else.
+
+## 10.4 What the fold-count work established (kept, for the delta/AND line)
+ • Best-branch ℓ₁ drop: A − A' ≥ W(γ)/2 where W(γ) = Σ_{⟨γ⟩-cosets}(ℓ₁ − max) [PROVED:
+   ℓ₂ ≤ b₁ + R/2 when R = non-top mass, since Σ_{j≥2}b_j² ≤ b₁R].
+ • Both the folding route and a quotient-induction route (k(N) ≤ 1 + k(N−Δ) via pushforward,
+   using that perfect autocorrelation and ‖·‖₂ = 1 are preserved) reduce to the same
+   combinatorial core: the POPULAR-DIRECTION QUESTION — must a perfect-autocorrelation
+   support admit γ ≠ 0 with paired mass W(γ) = Ω(1)? Verified: chirps give W = A/2, the
+   address function gives W ≈ 1 with A = √s (matching TWXZ's O(A) folds exactly).
+ • Balance ⟹ every difference is ≥2-represented, giving only |S−S| ≤ N²/2; this is too weak
+   to force a popular direction. The gap is exactly "no popular direction" vs. "unimodular".
+ • Small-case datum: C = (1,1,1,−1)/2 on the coset {a,b,c,a+b+c} of a rank-2 subgroup of F₂³
+   has perfect autocorrelation with N = 4 and rank 3 = N−1 (verified at all 8 characters) —
+   so any bound rank ≤ O(√N) needs its log factor at small N.
