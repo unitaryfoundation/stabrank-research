@@ -2128,3 +2128,21 @@ superpolynomial campaign with current technology. BANKABLE remains: the structur
 paper (needs the S₄/S_p write-up, all arithmetic already proved — §9.4), the SS/deficiency
 QUP paper, and the barrier map itself (§§9.1–9.7 + 7.x), which we believe is publishable as a
 "why n² is the frontier" account.
+
+### 9.8 S₄/S_p write-up attempt: honest status [my §9.4 claim was overconfident]
+
+Attempting the full proof exposed that "all arithmetic already proved" was wrong. Status:
+PROVED and reusable: per-branch EXACT Parseval (restrictions of unimodular functions are
+unimodular — branch ℓ₂ ≡ 1, no error terms); exact autocorrelation balance R_Û = δ (from
+|U| ≡ 1, no hypotheses); p-branch alignment gain cos(π/p) ≥ 1/2 for odd p and π/4-alignment
+over Z₄ (identity a²+b²+√2ab−(a+b/√2)² = b²/2); anti-aligned decrement ≥ ab/(a+b); L3
+uncertainty on any finite abelian group; ℓ₁ non-increase per branch; Sanyal's outer
+amortization (group-theoretic, ports verbatim).
+THE GAP (same as §4e's chain wrinkle, now sharply isolated): in Phase 1, folding on γ merges
+full ⟨γ⟩-cosets of the spectrum (p or 4 members). Top-pair alignment gain a₂cos(π/p) can be
+eaten by the other coset members; the two-case potential (Φ = ‖Û‖₁ − a₁ drops by ≥ a₂ per
+fold, proved) gives only O(A²) folds where TWXZ get O(A). An O(A·polylog) fold-count under
+chain interference is the SINGLE missing lemma for both S_p (odd p, clean) and S₄ (plus an
+order-2 perpendicularity issue in mixed groups). Consequence: S_p/S₄ go into the paper as a
+clearly-labeled needed-theorem with the proved ingredients in an appendix; the n² statements
+are conditional on it (plus (H1)). My §9.4 "bounded write-up task" claim is retracted.
