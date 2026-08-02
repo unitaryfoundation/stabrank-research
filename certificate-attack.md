@@ -2103,3 +2103,28 @@ Next concrete steps: (1) prove single-direction trajectory rigidity at f(m) = Ω
 validate the mechanism; (2) formalize direction-independence for a Clifford orbit of θ's;
 (3) the composition lemma (per-direction × #directions with overlap losses) — the actual
 counting engine.
+
+### 9.6 LINEARITY NO-GO: explicit-design counting dies [PROVED, decisive]
+
+Attempting trajectory rigidity exposed a fatal flaw I should have seen at once: the profile
+map is LINEAR, so every ladder/profile constraint (⟨θ|^j⊗I applied to the decomposition) is a
+linear CONSEQUENCE of the j = 0 identity. Test families add zero equations; they can only
+forget information. So "explicit-design counting via more constraints" is vacuous as
+conceived. Salvage attempts, both dead: (i) valuation-depth invariants don't separate T^{⊗m}
+from stabilizer states (both have amplitude valuations in the same range [−2m, 0]); (ii)
+derandomizing MT properly requires an explicit family of states each with CERTIFIED true
+stabilizer rank, reachable cheaply from T^{⊗m} — but rank certification IS the open problem
+(our certificates cover frank₃/delta-models, not true χ). Circular.
+
+### 9.7 TERMINUS ASSESSMENT for superpolynomial χ (stopping rule invoked)
+
+All visible routes are now closed by proof or reduce to one core:
+  rank/determination Θ(n) · Gram Θ(n)-ish · monotones Θ(n) · counting Θ(n²), MT's own ceiling
+  · projections (9.2 no-go) · design-counting (9.6 no-go) · full-support model n²-capped (9.1).
+Every route past n² funnels into the CERTIFICATION CORE: exact-rank certificates for
+ill-conditioned/clustered (thick) decompositions — the same object as the QUP's dependent
+branch (§7.20), i.e. the known-hard open problem. This is the honest no-go terminus of the
+superpolynomial campaign with current technology. BANKABLE remains: the structural Ω̃(n²)
+paper (needs the S₄/S_p write-up, all arithmetic already proved — §9.4), the SS/deficiency
+QUP paper, and the barrier map itself (§§9.1–9.7 + 7.x), which we believe is publishable as a
+"why n² is the frontier" account.
