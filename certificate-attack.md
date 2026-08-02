@@ -1898,3 +1898,251 @@ is an LP over the dictionary: classical quadratics buy 1 syndrome-bit per 2 unit
 Chevalley–Warning degree, nonclassical ones 2 bits per 3 units, so classical is optimal and the
 LP optimum is exactly 2^{n/2} — the folklore construction. **Any improvement must come from
 syndrome deficiency (joint image strictly smaller than the product of the ranges).**
+
+---
+# PART III — fable branch resumes (2026-08-02). Review of Part II, then continuation.
+
+## 8. FABLE REVIEW OF THE OPUS5 BRANCH (every proof re-derived by hand; verdicts per item)
+
+**CONFIRMED CORRECT (re-derived in full):**
+ • §7.1 GAP-α counterexample. Verified: rank(Diag(d)) = |d|; the diagonal family is thick with
+   scattered supports; and the tensor-factor argument ((1,1),(1,i) independent in C² ⟹ the 2ⁿ
+   diagonal phases are a basis) is airtight. My §6n.5 closing move was wrong; Opus caught it.
+ • §7.2 Theorem P. The t_it̄_j = −1 ⟹ |t_j|² = −1 contradiction checks. Correct under its
+   stated genericity + independence hypotheses.
+ • §7.3 BSG no-go. Balanced weights make B″'s guarantee ≈ N² non-trivial quadruples — the
+   Sidon-regime floor; BSG needs N³/K. Correct, and it honestly kills my §6c Step 2a AS AN
+   UNCONDITIONAL PIPELINE (Step 2a still runs when energy happens to be large).
+ • §7.5(a)–(c). Gc = 2^{−n}u computation and N ≥ λ_min·2ⁿ: verified.
+ • §7.11 Theorem H. Cross-correlation ⟹ disjoint Fourier supports ⟹ m ≤ h: verified; the
+   tightness on the calibration function is exactly right.
+ • §7.12–7.13 AUTOCORRELATION REDUCTION. I verified every convention: p⁴ = 1 after zeroing
+   constants; R_C supported on the difference set; independence ⟹ R_C = δ₁ ⟹ |Ĉ| ≡ 1;
+   general case R_C = δ₁ + λ with λ̂ = 0 on the evaluation characters (up to the harmless
+   inversion ξ ↦ ξ^{-1} of conventions); E generates Γ̂ because phases separate points.
+   This is the right abstraction of the entire program. CONFIRMED.
+ • §7.15 rank(Γ) = rank(Γ/Γ²) and the pushforward of perfect autocorrelation: verified,
+   including R_{π*C}(τ̄) = Σ_{τ∈τ̄}R_C(τ). The no-loss gap is real and correctly flagged.
+ • §7.17 Hermitian trick: conj(Ĉ′) = Ĉ′ verified. ONE HYPOTHESIS CORRECTION (flag F2 below).
+ • §7.19 THEOREM SS + §7.19b examples: verified, including the Donoho–Stark step, the
+   "ξ_z distinct ⟹ ≥ |E|−1 zeros of Ĉ" count, and the n = 2 deficient example. The crown
+   jewel of the branch: three lines, unconditional, tight on all known constructions.
+ • §7.21.1 (Σ(ρᵢ+1) ≥ n), §7.21.2 (#missed ≤ |Γ|Σ2^{−ρ(g)} via Parseval — I verified the
+   fiber-count computation), §7.21.3, §7.22's corrected upper bound 2^{n/2}, frank₃(δ₂) = 2,
+   and "minimal ⟹ N ≤ #cells" (independence inside the cell-constant function space). All ✓.
+
+**FLAGS (downgrades and hypothesis corrections):**
+ F1. §7.10 "Gram-level barrier at 1.5n": the proof does not show the pair (G, w) with
+     w†G^{−1}w = 2ⁿ is REALIZABLE by an actual phase system at N ≈ 1.5n — w is an evaluation
+     vector, which is constrained (as §7.6 itself observes!). Downgraded from theorem to
+     [BARRIER-HEURISTIC]. The conclusion is plausibly true; the argument is incomplete.
+ F2. §7.17: after Hermitian symmetrization, hypothesis (H1) must be asserted for the
+     SYMMETRIZED system A ∪ A^{−1}, which is strictly stronger than (H1) for A. The AND
+     corollary is correct with this reading; the statement in §7.17 glosses it.
+ F3. §7.22 "the LP optimum is exactly 2^{n/2}": the syndrome-bit-per-CW-degree accounting is
+     a heuristic, not an LP theorem (the feasible region is not actually formulated).
+     Downgraded to [SKETCH]. The 2^{n/2} construction and the ≤ #cells bound remain proved.
+ F4. §7.21.4: the counterexample to "N ≥ #cells" is ABSTRACT (a pair (Γ, E) with the right
+     vanishing pattern); realizability by an actual quadratic-phase system is not exhibited.
+     Valid as a refutation of the abstract implication inside the reduction; flagged as such.
+ F5. §7.14 (Z₄-Sanyal plan) is SUPERSEDED by §7.15 + §7.17 and should not be pursued.
+
+**Verdict.** The opus5 branch is sound where it matters. Its two pillars — the autocorrelation
+reduction and Theorem SS — hold up under full re-derivation, and its self-correction (§7.22)
+was right. The program's state after review: QUP solved sharply in the syndrome-surjective
+regime; remaining question = can syndrome DEFICIENCY beat 2^{n/2}.
+
+## 8.1 THEOREM DT (deficiency–thickness): the quantitative bridge back to Part I [PROVED]
+
+**Theorem DT.** Let δ = Σ_{p∈A}C(p)p be any exact decomposition, Γ = ⟨A⟩, N = |A|,
+T := Σ_{g∈Γ∖1}2^{−ρ(g)}. Then either N ≥ |Γ|/2, or T ≥ 1/(2N).
+*Proof.* Theorem SS: N ≥ |Γ|/(#missed + 1); §7.21.2: #missed ≤ |Γ|T. So N(|Γ|T + 1) ≥ |Γ|,
+i.e. NT + N/|Γ| ≥ 1. If N ≤ |Γ|/2 then NT ≥ 1/2. ∎
+
+**Corollary DT1 (complete dichotomy for the QUP).** For any decomposition of δ_{x₀} on F₂ⁿ:
+either N ≥ 2^{rank(Γ)−1} ≥ 2^{n/3−1} (using rank Γ ≥ rank₃(δ) ≥ n/3, CW-nc; n/2 for classical
+systems), or the group Γ is (1/2N)-THICK: Σ_{g≠1}2^{−ρ(g)} ≥ 1/(2N), so dyadically some
+r ≤ n has #{g ∈ Γ : ρ(g) ≤ r} ≥ 2^{r−1}/(Nn).
+So a sub-exponential decomposition forces its phase GROUP to be a rank-metrically thick
+subgroup — the exact object Part I's machinery (thickness, compression subgroups, diagonal
+spaces) was built around, but now appearing UNCONDITIONALLY, with no independence hypothesis,
+no circuits, no clusters. The remaining problem is a classification question:
+
+  **THICK-SUBGROUP QUESTION (the whole QUP, final form).** Classify subgroups Γ of the
+  quadratic-phase group with Σ_{g≠1}2^{−ρ(g)} ≥ 1/(2N) and rank(Γ) ≥ n/2, and show that for
+  each class the syndrome-deficiency structure cannot produce a decomposition of δ with
+  N < 2^{n/2−o(n)} — or construct one that does.
+Known thick types and their status:
+  (i) DIAGONAL-type (Γ ⊇ many Diag(d), d low weight): the syndrome system contains the
+      Z_m-character setting; Ghasemi–Kopparty's covering lower bound (4/3)^{n'} lives exactly
+      here — the one place in the literature with an exponential bound for a deficient-type
+      dictionary. Route: transfer their support-sum argument to arbitrary diagonal-thick Γ.
+  (ii) COMPRESSION-type (low-rank part supported on a small U): quotient by H_U costs
+      O(dim U); recursion on n − dim U.
+  (iii) MIXED: unknown — this is where the problem now lives.
+
+## 9. QUANTUM PIVOT (fable, 2026-08-02): superpolynomial χ(|T⟩^⊗n), weak sense (n^{ω(1)})
+
+### 9.1 P1 executed — with an honest DOWNGRADE of my own claim [analysis PROVED]
+
+χ_full(T^⊗n) (full-support stabilizer states only) equals frank₃(e(P_T)) exactly: amplitudes
+give e(P_T) = Σc_ie(Q_i) with Q_i in the nonclassical degree-2 dictionary. Assembling our
+theorems for this target:
+ (a) SS gives NOTHING here: SS's engine was "δ vanishes off a point ⟹ Ĉ vanishes on E∖{ξ₀}".
+     For a UNIMODULAR target the constraint is |Ĉ| = 1 on E — flatness, the generic value, not
+     vanishing. My earlier statement that SS yields exponential full-support bounds for the
+     magic state in the surjective regime was WRONG (SS is delta-specific). Corrected.
+ (b) Theorem 8's separated regime is essentially EMPTY (A′: separated+Sidon multi-term
+     unimodular decompositions don't exist) — consistent with Part I's collapse discovery.
+ (c) The autocorrelation reduction DOES apply (P_T's phases: p⁴ = 1 ✓). Independent branch:
+     Ĉ flat on all of Γ̂ ⟹ Û = Ĉ is unimodular with sparsity N and spectrum generating Γ.
+     Sparsity-vs-dimension then gives N ≥ rank(Γ)²/polylog, and rank(Γ) ≥ rank₃(P_T) ≥ cn
+     (my Quantum paper). CEILING: the certificate only certifies rank(Γ) ≥ cn, and known
+     constructions (tensor blocks) have rank(Γ) = Θ(n), so this branch CAPS AT Ω̃(n²).
+     Two further honest caveats: (i) e(P_T) is NOT real, so the Hermitian trick (§7.17) is
+     unavailable and complex-Sanyal is genuinely needed (the complex Phase-1 alignment loss is
+     NOT constant-factor — flagged F-review of §7.17 stands); (ii) rank₃ ≤ n + 1 always, so
+     NO certificate-type argument exceeds n² — the §7.9 calibration, now on the quantum side.
+**P1's true content:** the full-support model hits the SAME n² wall as everything else; its
+value is as the structural/qudit-transferable route to Ω̃(n²) (original program goal P3), NOT
+as a superpolynomial stepping stone. Superpolynomial requires the dependent/thick branch even
+in the full-support model.
+
+### 9.2 PROJECTION NO-GO for the gain-per-scale route [PROVED, simple but decisive]
+
+Any partial stabilizer projection of the target factorizes: for Φ supported on a qubit subset
+S, (⟨Φ| ⊗ I)|T⟩^{⊗2m} = ⟨Φ|T^{⊗S}⟩ · |T⟩^{⊗S^c} — a SCALAR times a smaller T-power, because
+the target is a product state. So projection-based self-reductions generate NO target
+diversity: one cannot force the parent decomposition to serve many essentially different
+children. Consequently a gain-per-halving lemma cannot be obtained from target-side
+projections alone; any gain must come from the DECOMPOSITION side's collective rigidity: the
+fixed parent family {φ_i} must reproduce the entire stabilizer-fidelity profile
+(⟨Φ|T^{⊗S}⟩)_{S,Φ} simultaneously. This reframes the self-reduction front as a
+PROFILE-MATCHING / interpolation-rigidity question, not a divide-and-conquer question.
+
+### 9.3 The surviving route to n^{2+ε}: EXPLICIT-DESIGN COUNTING [program]
+
+MT's ceiling is the Haar-sampling T-count. Deterministic replacement: choose an explicit test
+family 𝒯 of stabilizer projections; a χ-term decomposition forces the profile vector
+(⟨Φ|ψ⟩)_{Φ∈𝒯} of the target into the χ-fold sumset of the dictionary's profile images.
+Lower-bound χ by showing T-power profiles are "deep" inside that sumset hierarchy — an
+entropy/covering count over an EXPLICIT 𝒯, with the spread of dictionary profiles certified by
+our rigidity theorems rather than by Haar concentration. Needed ingredients: (i) a test set 𝒯
+where stabilizer profiles are provably spread (candidate: 𝒯 = orbits under the Clifford group
+of a few fiducials; spread ⇐ our separated-systems Gram bounds); (ii) a counting lemma
+replacing MT's e^{n²M−Ω(2ⁿ)} tail with a 𝒯-restricted version. Target: beat n² by any ε.
+
+**Honest status of the quantum campaign after this session:** the two "quick" fronts each lost
+their naive version to a proved obstruction (9.1, 9.2) — both corrections of MY OWN proposals
+from earlier this session, recorded as such. What survives: (A) the structural Ω̃(n²) program
+(full-support independent branch + qudit transfer) — real, writable, at the known frontier;
+(B) profile-matching rigidity (9.2's reformulation); (C) explicit-design counting (9.3) — the
+only currently-visible route past n². Next: develop (C)'s counting lemma; keep (A) as the
+bankable deliverable.
+
+### 9.4 Clarifying the structural n² deliverable + REVERSAL OF FLAG F5 [important upgrade]
+
+**What the structural n² write-up is and is not.** It is NOT an alternative proof of MT's
+unconditional theorem: (i) it lives in the full-support model (χ_full = frank₃(e(P_T)); lower
+bounds here do NOT imply bounds on true χ, since χ ≤ χ_full — and MT's own Thm 1.4 already
+gives an unconditional Ω̃(n²) for a full-support-model statement over qubits); (ii) our
+version is conditional on class-independence (H1). What it IS: a structural (Fourier/
+autocorrelation) mechanism explaining WHERE n² comes from — rank ceiling × sparsity-dimension
+— and the first n²-type statement over QUDITS (all odd p), where MT's method does not apply
+at all. Honest label for the paper: "a structural route to quadratic lower bounds for
+quadratic-phase decompositions of magic phases, in all prime dimensions, under class
+independence; unconditional framework theorems (autocorrelation reduction, SS, DT, H)".
+
+**FLAG F5 REVERSED.** Reviewing the complex-Sanyal gap for e(P_T) (not real ⟹ §7.17
+unavailable) I checked the Phase-1 arithmetic over Z₄ and Z_p: the complex-alignment
+degradation is an F₂-ONLY phenomenon (± folding, worst case perpendicular, quadratic-order
+gain). Over Z₄ the four-branch fold aligns within π/4 and Fable's proved identity
+|a + be^{iθ}| ≥ a + b/√2 (θ ≤ π/4) restores the LINEAR Phase-1 gain; over Z_p (odd), p-branch
+folding gives gain cos(π/p)·b ≥ b/2. So Opus's §7.14 plan (Theorem S₄: Sanyal over Z₄ for
+unimodular complex functions, four-branch folding) — which §7.15 retired — is in fact the
+RIGHT and necessary route for complex targets, and its hardest arithmetic (four-branch
+alignment, four-sector balance decrement ab/(a+b), exact unimodular autocorrelation) is
+ALREADY PROVED in this project (§3b, §6d, L3, L4). Correct division of labor:
+   real targets (AND) → §7.15+§7.17 quotient route, Sanyal as published;
+   complex targets (magic phases, qubit and qudit) → Theorem S₄/S_p, four/p-branch folding.
+Remaining writing for S₄/S_p: port TWXZ Phase 2 and Sanyal's amortization to Z₄/Z_p with the
+already-proved arithmetic. This is the single missing input for the structural n² paper.
+
+### 9.5 EXPLICIT-DESIGN COUNTING, first development: trajectories, ladders, and the
+inverted no-go [program + first posed lemma]
+
+**The no-go inverts into an asset.** §9.2's obstruction — every partial stabilizer projection
+of T^{⊗m} factorizes to scalar·T^{rest} — makes the TARGET's profile perfectly structured:
+for a fixed single-qubit stabilizer ⟨θ| with ⟨θ|T⟩ =: μ (|μ| = cos(π/8) for the optimal θ,
+μ ∈ Z[ζ₈, 1/√2]), repeated contraction gives the exact geometric ladder
+    ⟨θ|^{⊗j} T^{⊗m} = μ^j · T^{⊗(m−j)},  j = 0, 1, …, m.
+A χ-term decomposition must reproduce the ENTIRE ladder with one fixed coefficient vector:
+writing φ_i^{(j)} := (⟨θ|^{⊗j} ⊗ I)φ_i (an UNNORMALIZED stabilizer state on m−j qubits, with
+quantized norm 2^{−k_i(j)/2}·|μ-type units|), we need Σ_i c_i φ_i^{(j)} = μ^j T^{⊗(m−j)} for
+every j. The dictionary-side trajectories j ↦ φ_i^{(j)} are stabilizer-valued dynamical
+orbits with quantized norm decay; the target decays at the NON-QUANTIZED-per-step rate |μ|
+(|μ|² = 2^{−3/2}·unit in Z[√2]: quantized only every 4 steps). This mismatch of decay
+lattices, plus the rigidity of serving all j at once, is the engine to exploit.
+
+**Connection to the only prior exponential-exact-rank technology.** Lovitz–Steffan's
+exponential bounds (arXiv:2110.07781) run Moulton-style number theory on exponentially spread
+subset sums — exactly the structure the ladder produces ACROSS SCALES, even though T's
+per-coordinate amplitudes are too tame for LS to apply directly. The ladder manufactures the
+spread that T itself lacks. This is, to my knowledge, an unexplored combination.
+
+**First target lemma (TRAJECTORY RIGIDITY).** Let φ_1,…,φ_χ be stabilizer states on m qubits
+and c ∈ C^χ with Σ_i c_i φ_i^{(j)} = μ^j T^{⊗(m−j)} for all 0 ≤ j ≤ m. Then χ ≥ f(m) — prove
+this with f as large as possible. Honest calibration: an eigen-decomposition heuristic
+(trajectories behaving like λ_i^j · fixed-state) suggests plain single-direction rigidity may
+cap at f(m) = Θ(m) — matching but not beating known bounds. The intended n^{2+ε} mechanism is
+MULTI-DIRECTION counting: the same c must serve the ladders of MANY contraction directions θ
+(and interleavings — contractions on different qubit subsets), and per-direction rigidity
+multiplied across a certified-independent design of directions is where super-quadratic
+counting can enter. Design independence is a Gram/rigidity question our toolkit addresses.
+Next concrete steps: (1) prove single-direction trajectory rigidity at f(m) = Ω(m) to
+validate the mechanism; (2) formalize direction-independence for a Clifford orbit of θ's;
+(3) the composition lemma (per-direction × #directions with overlap losses) — the actual
+counting engine.
+
+### 9.6 LINEARITY NO-GO: explicit-design counting dies [PROVED, decisive]
+
+Attempting trajectory rigidity exposed a fatal flaw I should have seen at once: the profile
+map is LINEAR, so every ladder/profile constraint (⟨θ|^j⊗I applied to the decomposition) is a
+linear CONSEQUENCE of the j = 0 identity. Test families add zero equations; they can only
+forget information. So "explicit-design counting via more constraints" is vacuous as
+conceived. Salvage attempts, both dead: (i) valuation-depth invariants don't separate T^{⊗m}
+from stabilizer states (both have amplitude valuations in the same range [−2m, 0]); (ii)
+derandomizing MT properly requires an explicit family of states each with CERTIFIED true
+stabilizer rank, reachable cheaply from T^{⊗m} — but rank certification IS the open problem
+(our certificates cover frank₃/delta-models, not true χ). Circular.
+
+### 9.7 TERMINUS ASSESSMENT for superpolynomial χ (stopping rule invoked)
+
+All visible routes are now closed by proof or reduce to one core:
+  rank/determination Θ(n) · Gram Θ(n)-ish · monotones Θ(n) · counting Θ(n²), MT's own ceiling
+  · projections (9.2 no-go) · design-counting (9.6 no-go) · full-support model n²-capped (9.1).
+Every route past n² funnels into the CERTIFICATION CORE: exact-rank certificates for
+ill-conditioned/clustered (thick) decompositions — the same object as the QUP's dependent
+branch (§7.20), i.e. the known-hard open problem. This is the honest no-go terminus of the
+superpolynomial campaign with current technology. BANKABLE remains: the structural Ω̃(n²)
+paper (needs the S₄/S_p write-up, all arithmetic already proved — §9.4), the SS/deficiency
+QUP paper, and the barrier map itself (§§9.1–9.7 + 7.x), which we believe is publishable as a
+"why n² is the frontier" account.
+
+### 9.8 S₄/S_p write-up attempt: honest status [my §9.4 claim was overconfident]
+
+Attempting the full proof exposed that "all arithmetic already proved" was wrong. Status:
+PROVED and reusable: per-branch EXACT Parseval (restrictions of unimodular functions are
+unimodular — branch ℓ₂ ≡ 1, no error terms); exact autocorrelation balance R_Û = δ (from
+|U| ≡ 1, no hypotheses); p-branch alignment gain cos(π/p) ≥ 1/2 for odd p and π/4-alignment
+over Z₄ (identity a²+b²+√2ab−(a+b/√2)² = b²/2); anti-aligned decrement ≥ ab/(a+b); L3
+uncertainty on any finite abelian group; ℓ₁ non-increase per branch; Sanyal's outer
+amortization (group-theoretic, ports verbatim).
+THE GAP (same as §4e's chain wrinkle, now sharply isolated): in Phase 1, folding on γ merges
+full ⟨γ⟩-cosets of the spectrum (p or 4 members). Top-pair alignment gain a₂cos(π/p) can be
+eaten by the other coset members; the two-case potential (Φ = ‖Û‖₁ − a₁ drops by ≥ a₂ per
+fold, proved) gives only O(A²) folds where TWXZ get O(A). An O(A·polylog) fold-count under
+chain interference is the SINGLE missing lemma for both S_p (odd p, clean) and S₄ (plus an
+order-2 perpendicularity issue in mixed groups). Consequence: S_p/S₄ go into the paper as a
+clearly-labeled needed-theorem with the proved ingredients in an appendix; the n² statements
+are conditional on it (plus (H1)). My §9.4 "bounded write-up task" claim is retracted.
