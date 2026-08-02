@@ -1980,3 +1980,62 @@ Known thick types and their status:
   (ii) COMPRESSION-type (low-rank part supported on a small U): quotient by H_U costs
       O(dim U); recursion on n − dim U.
   (iii) MIXED: unknown — this is where the problem now lives.
+
+## 9. QUANTUM PIVOT (fable, 2026-08-02): superpolynomial χ(|T⟩^⊗n), weak sense (n^{ω(1)})
+
+### 9.1 P1 executed — with an honest DOWNGRADE of my own claim [analysis PROVED]
+
+χ_full(T^⊗n) (full-support stabilizer states only) equals frank₃(e(P_T)) exactly: amplitudes
+give e(P_T) = Σc_ie(Q_i) with Q_i in the nonclassical degree-2 dictionary. Assembling our
+theorems for this target:
+ (a) SS gives NOTHING here: SS's engine was "δ vanishes off a point ⟹ Ĉ vanishes on E∖{ξ₀}".
+     For a UNIMODULAR target the constraint is |Ĉ| = 1 on E — flatness, the generic value, not
+     vanishing. My earlier statement that SS yields exponential full-support bounds for the
+     magic state in the surjective regime was WRONG (SS is delta-specific). Corrected.
+ (b) Theorem 8's separated regime is essentially EMPTY (A′: separated+Sidon multi-term
+     unimodular decompositions don't exist) — consistent with Part I's collapse discovery.
+ (c) The autocorrelation reduction DOES apply (P_T's phases: p⁴ = 1 ✓). Independent branch:
+     Ĉ flat on all of Γ̂ ⟹ Û = Ĉ is unimodular with sparsity N and spectrum generating Γ.
+     Sparsity-vs-dimension then gives N ≥ rank(Γ)²/polylog, and rank(Γ) ≥ rank₃(P_T) ≥ cn
+     (my Quantum paper). CEILING: the certificate only certifies rank(Γ) ≥ cn, and known
+     constructions (tensor blocks) have rank(Γ) = Θ(n), so this branch CAPS AT Ω̃(n²).
+     Two further honest caveats: (i) e(P_T) is NOT real, so the Hermitian trick (§7.17) is
+     unavailable and complex-Sanyal is genuinely needed (the complex Phase-1 alignment loss is
+     NOT constant-factor — flagged F-review of §7.17 stands); (ii) rank₃ ≤ n + 1 always, so
+     NO certificate-type argument exceeds n² — the §7.9 calibration, now on the quantum side.
+**P1's true content:** the full-support model hits the SAME n² wall as everything else; its
+value is as the structural/qudit-transferable route to Ω̃(n²) (original program goal P3), NOT
+as a superpolynomial stepping stone. Superpolynomial requires the dependent/thick branch even
+in the full-support model.
+
+### 9.2 PROJECTION NO-GO for the gain-per-scale route [PROVED, simple but decisive]
+
+Any partial stabilizer projection of the target factorizes: for Φ supported on a qubit subset
+S, (⟨Φ| ⊗ I)|T⟩^{⊗2m} = ⟨Φ|T^{⊗S}⟩ · |T⟩^{⊗S^c} — a SCALAR times a smaller T-power, because
+the target is a product state. So projection-based self-reductions generate NO target
+diversity: one cannot force the parent decomposition to serve many essentially different
+children. Consequently a gain-per-halving lemma cannot be obtained from target-side
+projections alone; any gain must come from the DECOMPOSITION side's collective rigidity: the
+fixed parent family {φ_i} must reproduce the entire stabilizer-fidelity profile
+(⟨Φ|T^{⊗S}⟩)_{S,Φ} simultaneously. This reframes the self-reduction front as a
+PROFILE-MATCHING / interpolation-rigidity question, not a divide-and-conquer question.
+
+### 9.3 The surviving route to n^{2+ε}: EXPLICIT-DESIGN COUNTING [program]
+
+MT's ceiling is the Haar-sampling T-count. Deterministic replacement: choose an explicit test
+family 𝒯 of stabilizer projections; a χ-term decomposition forces the profile vector
+(⟨Φ|ψ⟩)_{Φ∈𝒯} of the target into the χ-fold sumset of the dictionary's profile images.
+Lower-bound χ by showing T-power profiles are "deep" inside that sumset hierarchy — an
+entropy/covering count over an EXPLICIT 𝒯, with the spread of dictionary profiles certified by
+our rigidity theorems rather than by Haar concentration. Needed ingredients: (i) a test set 𝒯
+where stabilizer profiles are provably spread (candidate: 𝒯 = orbits under the Clifford group
+of a few fiducials; spread ⇐ our separated-systems Gram bounds); (ii) a counting lemma
+replacing MT's e^{n²M−Ω(2ⁿ)} tail with a 𝒯-restricted version. Target: beat n² by any ε.
+
+**Honest status of the quantum campaign after this session:** the two "quick" fronts each lost
+their naive version to a proved obstruction (9.1, 9.2) — both corrections of MY OWN proposals
+from earlier this session, recorded as such. What survives: (A) the structural Ω̃(n²) program
+(full-support independent branch + qudit transfer) — real, writable, at the known frontier;
+(B) profile-matching rigidity (9.2's reformulation); (C) explicit-design counting (9.3) — the
+only currently-visible route past n². Next: develop (C)'s counting lemma; keep (A) as the
+bankable deliverable.
