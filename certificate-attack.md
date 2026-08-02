@@ -2224,3 +2224,19 @@ Prop 4.2]; ε ≤ 2^{−c_p n} for all primes):
  • Small-case datum: C = (1,1,1,−1)/2 on the coset {a,b,c,a+b+c} of a rank-2 subgroup of F₂³
    has perfect autocorrelation with N = 4 and rank 3 = N−1 (verified at all 8 characters) —
    so any bound rank ≤ O(√N) needs its log factor at small N.
+
+## 10.5 Calibration of Theorem X against folklore, and the unconditional ceiling [honest]
+
+ • The MECHANISM of Theorem X is folklore: PSV §1.4 note that |⟨φ|H^{⊗n}⟩| ≤ 2^{−Ω(n)} for
+   every stabilizer state gives an exponential bound "whenever coefficients are bounded in
+   magnitude, e.g. when the states are orthogonal". Theorem X is that argument with ‖c‖₂ in
+   place of ‖c‖_∞ and with the precise threshold N·σ ≥ ε^{−2}.
+ • The NEW content is Theorem X1: class-independence (H1) — a STRUCTURAL hypothesis on the
+   phase system, with no reference to coefficients — forces σ = 1 exactly, hence exponential.
+   Plus: it holds for every prime p via [Lab22, Prop 4.2], whereas all prior exponential-type
+   statements are qubit-specific.
+ • UNCONDITIONAL CEILING (why (H1) cannot simply be removed): σ ≤ 1/λ_min, and the telescoping
+   Gauss chain (§6g.1) realizes λ_min ≤ 2^{−2(N−1)/3} inside this dictionary. Self-consistently
+   N ≥ 2^{0.2075n}·2^{−2N/3} gives only N ≳ 0.31n. So the σ-route caps at LINEAR unconditionally
+   — the §7.10 barrier again, now quantified for magic phases. Any unconditional exponential
+   bound must control conditioning, i.e. exclude circuits: exactly (H1).
