@@ -2374,3 +2374,32 @@ proving that quadratic-phase systems that decompose a magic phase cannot be as i
 as generic quadratic-phase systems are allowed to be** (the telescoping chain). Any proof must
 therefore use the TARGET (that f is a magic phase) beyond its correlation profile ε — the one
 thing none of routes (1)–(4) does.
+
+## 10.10 One more structural consequence: σ large ⟹ thickness [PROVED — near-null Thickness]
+
+**Lemma NT.** If σ = ‖c‖₂² ≥ 2 then some phase p_i satisfies
+        Σ_{j≠i} 2^{−ρ(p_ip_j^{-1})/2} ≥ 1 − 1/σ ≥ 1/2,
+i.e. the system is rank-metrically THICK around p_i.
+*Proof.* Put u := c/‖c‖₂. Then u†Gu = 1/σ, so with G = I + G_off,
+|u†G_off u| = 1 − 1/σ, hence ‖G_off‖_op ≥ 1 − 1/σ. For a Hermitian matrix the operator norm
+is at most the maximum absolute row sum, so some row i has Σ_{j≠i}|G_ij| ≥ 1 − 1/σ; and
+|G_ij| = |bias(p_ip_j^{-1})| ≤ 2^{−ρ(p_ip_j^{-1})/2}. ∎
+
+This is the near-null analogue of the exact Thickness Lemma (§6k.1) and it upgrades the
+dichotomy to a purely structural one:
+  **either σ = O(1) — and then N ≥ ε^{−2}/O(1), exponential —
+   or the phase system contains a thick cluster: ≥ 2^{r/2}/O(log) phases within twisted rank
+   r of a common phase, for some dyadic r.**
+Since a stabilizer state's full-support expansion IS a rank-0 cluster, the second branch is
+exactly the "stabilizer-like/clustered" regime, and this is the sharpest formulation of what
+must be ruled out. It also explains the failure of routes (1)–(4) of §10.9: they are all
+insensitive to clustering, whereas the entire difficulty lives there.
+
+**FINAL STATUS of the ‖c‖₂ question.** Unconditional bound: NOT obtained, and I now regard it
+as equivalent to the core open problem, for the reason isolated in §10.9(5): every available
+handle degrades exponentially in N while the target must survive to N quasi-polynomial. What
+IS obtained is a complete chain of equivalent structural reformulations — σ = O(1) ⟺
+N exponential (Thm X); σ = (|E| + M)/|Γ| (Thm X2); σ ≥ 2 ⟹ thickness (Lemma NT) — so that the
+single remaining question can be stated without reference to coefficients at all:
+  **must the phase system of a minimal decomposition of a magic phase be rank-metrically
+  thick?** If no (for some minimal decomposition), that decomposition is exponentially long.
