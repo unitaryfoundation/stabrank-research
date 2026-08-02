@@ -2563,3 +2563,55 @@ arbitrary functions of r stabilizer functions") which applies to g as well.
 + Grolmusz's Degree Decreasing Lemma (DMTCS 4(2):247–254, 2001) — the only machinery in the
 literature that trades degree for size in a modular dictionary, i.e. structurally our
 degree-4 → degree-2 question.
+
+---
+# PART V — fable review of opus5 Part IV (§§10–11), and one addition
+
+## 12. VERDICTS (every proof re-derived by hand)
+
+**§10.3 Theorem X — SOUND, and the best thing in Part IV.** 1 = ⟨f,f⟩ = Σ_ic_i⟨p_i,f⟩ and
+Cauchy–Schwarz give N·σ ≥ ε^{−2}; with 1 = c†Gc ≥ λ_min σ this is exactly N ≥ λ_min ε^{−2}. Both
+forms verified. The five-line proof genuinely supersedes the whole S_p/fold-count programme for
+magic phases (my §9.4/§9.8 work), which I confirm is now unnecessary for this target.
+
+**§10.3 Theorem X1 — SOUND, and NOT vacuous [I checked the point opus did not].** Under (H1)
+the identity 1 = Σ_g R(g)g forces R(1) = σ = 1 (using that constants are absorbed, so the p_i
+are distinct as functions and R(1) = Σ|c_i|²). Crucially: **(H1) is satisfiable and compatible
+with thickness** — the character expansion of e(P_T) has all differences equal to characters,
+which are linearly independent, so (H1) HOLDS there while the system is maximally thick, and
+X1 correctly predicts N ≥ (4/3)^{n/2} against the actual N = 2ⁿ. So Theorem T does not empty
+X1's hypothesis; the two are independent. This is the strongest statement in the project.
+
+**§10.6 Theorem X2 — SOUND.** σ|Γ| = Σ_{ξ∈Γ̂}|Ĉ(ξ)|² = |E| + M by Parseval, since |Ĉ| = 1 on the
+evaluation set; surjectivity gives σ = 1. Verified against the character expansion (syndrome map
+injective, |E| = |Γ| = 2ⁿ).
+
+**§10.10 Lemma NT and §10.11 Theorem T — SOUND, and the circularity verdict is right.**
+u = c/‖c‖₂ gives u†G_off u = 1/σ − 1, hence ‖G_off‖_op ≥ 1 − 1/σ, and for Hermitian matrices
+the operator norm is at most the largest absolute row sum. Theorem T then follows by
+contradiction with Theorem X. I confirm the conclusion opus drew: the "either σ ≤ 2 or thick"
+dichotomy has an empty first branch below the exponential threshold, so it cannot yield an
+unconditional bound. Good, honest self-refutation.
+
+**§11.1 Lucas reduction — SOUND (I re-derived it independently), and the calibration in §11.4
+is right.** |x| ≡ e₁+2e₂+4e₄ (mod 8) by Lucas; the first two factors are two-valued with all
+four constants nonzero; D is closed under multiplication; hence ¼·frank₃((−1)^{e₄}) ≤
+frank₃(e(P_T)) ≤ 4·frank₃((−1)^{e₄}). It is a multiplicative repackaging of PSV §1.4 — cleaner,
+but not new mathematics, and it inherits rather than improves the known bounds.
+
+**Overall.** Part IV is opus5's strongest work: it replaced a conditional Ω̃(n²) with a
+conditional EXPONENTIAL bound under two independent, checkable, coefficient-free hypotheses, and
+it correctly identified and then closed its own remaining route. Nothing in §§10–11 needs
+retraction.
+
+## 12.1 One addition: when can (H1) fail? [PROVED]
+
+(H1) fails exactly when the difference system carries a circuit Σ_g λ_g g ≡ 0. By strict
+super-criticality (§6l.1), a circuit among phases with pairwise twisted ranks ≥ R needs more
+than 2^{R/2} participants; the participants here are difference phases, of which there are at
+most N². Hence
+    **(H1) can fail only if some two difference phases lie within twisted rank 4log₂N of each
+    other** — i.e. only if the difference system is non-separated at the logarithmic scale.
+Combined with §12's observation that (H1) holds for the character expansion, this places (H1) in
+the right light: it is a genericity condition on the DIFFERENCE system, orthogonal to thickness
+of the phase system itself, and it fails only in a rank-metrically degenerate regime.
