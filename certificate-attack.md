@@ -1898,3 +1898,85 @@ is an LP over the dictionary: classical quadratics buy 1 syndrome-bit per 2 unit
 Chevalley–Warning degree, nonclassical ones 2 bits per 3 units, so classical is optimal and the
 LP optimum is exactly 2^{n/2} — the folklore construction. **Any improvement must come from
 syndrome deficiency (joint image strictly smaller than the product of the ranges).**
+
+---
+# PART III — fable branch resumes (2026-08-02). Review of Part II, then continuation.
+
+## 8. FABLE REVIEW OF THE OPUS5 BRANCH (every proof re-derived by hand; verdicts per item)
+
+**CONFIRMED CORRECT (re-derived in full):**
+ • §7.1 GAP-α counterexample. Verified: rank(Diag(d)) = |d|; the diagonal family is thick with
+   scattered supports; and the tensor-factor argument ((1,1),(1,i) independent in C² ⟹ the 2ⁿ
+   diagonal phases are a basis) is airtight. My §6n.5 closing move was wrong; Opus caught it.
+ • §7.2 Theorem P. The t_it̄_j = −1 ⟹ |t_j|² = −1 contradiction checks. Correct under its
+   stated genericity + independence hypotheses.
+ • §7.3 BSG no-go. Balanced weights make B″'s guarantee ≈ N² non-trivial quadruples — the
+   Sidon-regime floor; BSG needs N³/K. Correct, and it honestly kills my §6c Step 2a AS AN
+   UNCONDITIONAL PIPELINE (Step 2a still runs when energy happens to be large).
+ • §7.5(a)–(c). Gc = 2^{−n}u computation and N ≥ λ_min·2ⁿ: verified.
+ • §7.11 Theorem H. Cross-correlation ⟹ disjoint Fourier supports ⟹ m ≤ h: verified; the
+   tightness on the calibration function is exactly right.
+ • §7.12–7.13 AUTOCORRELATION REDUCTION. I verified every convention: p⁴ = 1 after zeroing
+   constants; R_C supported on the difference set; independence ⟹ R_C = δ₁ ⟹ |Ĉ| ≡ 1;
+   general case R_C = δ₁ + λ with λ̂ = 0 on the evaluation characters (up to the harmless
+   inversion ξ ↦ ξ^{-1} of conventions); E generates Γ̂ because phases separate points.
+   This is the right abstraction of the entire program. CONFIRMED.
+ • §7.15 rank(Γ) = rank(Γ/Γ²) and the pushforward of perfect autocorrelation: verified,
+   including R_{π*C}(τ̄) = Σ_{τ∈τ̄}R_C(τ). The no-loss gap is real and correctly flagged.
+ • §7.17 Hermitian trick: conj(Ĉ′) = Ĉ′ verified. ONE HYPOTHESIS CORRECTION (flag F2 below).
+ • §7.19 THEOREM SS + §7.19b examples: verified, including the Donoho–Stark step, the
+   "ξ_z distinct ⟹ ≥ |E|−1 zeros of Ĉ" count, and the n = 2 deficient example. The crown
+   jewel of the branch: three lines, unconditional, tight on all known constructions.
+ • §7.21.1 (Σ(ρᵢ+1) ≥ n), §7.21.2 (#missed ≤ |Γ|Σ2^{−ρ(g)} via Parseval — I verified the
+   fiber-count computation), §7.21.3, §7.22's corrected upper bound 2^{n/2}, frank₃(δ₂) = 2,
+   and "minimal ⟹ N ≤ #cells" (independence inside the cell-constant function space). All ✓.
+
+**FLAGS (downgrades and hypothesis corrections):**
+ F1. §7.10 "Gram-level barrier at 1.5n": the proof does not show the pair (G, w) with
+     w†G^{−1}w = 2ⁿ is REALIZABLE by an actual phase system at N ≈ 1.5n — w is an evaluation
+     vector, which is constrained (as §7.6 itself observes!). Downgraded from theorem to
+     [BARRIER-HEURISTIC]. The conclusion is plausibly true; the argument is incomplete.
+ F2. §7.17: after Hermitian symmetrization, hypothesis (H1) must be asserted for the
+     SYMMETRIZED system A ∪ A^{−1}, which is strictly stronger than (H1) for A. The AND
+     corollary is correct with this reading; the statement in §7.17 glosses it.
+ F3. §7.22 "the LP optimum is exactly 2^{n/2}": the syndrome-bit-per-CW-degree accounting is
+     a heuristic, not an LP theorem (the feasible region is not actually formulated).
+     Downgraded to [SKETCH]. The 2^{n/2} construction and the ≤ #cells bound remain proved.
+ F4. §7.21.4: the counterexample to "N ≥ #cells" is ABSTRACT (a pair (Γ, E) with the right
+     vanishing pattern); realizability by an actual quadratic-phase system is not exhibited.
+     Valid as a refutation of the abstract implication inside the reduction; flagged as such.
+ F5. §7.14 (Z₄-Sanyal plan) is SUPERSEDED by §7.15 + §7.17 and should not be pursued.
+
+**Verdict.** The opus5 branch is sound where it matters. Its two pillars — the autocorrelation
+reduction and Theorem SS — hold up under full re-derivation, and its self-correction (§7.22)
+was right. The program's state after review: QUP solved sharply in the syndrome-surjective
+regime; remaining question = can syndrome DEFICIENCY beat 2^{n/2}.
+
+## 8.1 THEOREM DT (deficiency–thickness): the quantitative bridge back to Part I [PROVED]
+
+**Theorem DT.** Let δ = Σ_{p∈A}C(p)p be any exact decomposition, Γ = ⟨A⟩, N = |A|,
+T := Σ_{g∈Γ∖1}2^{−ρ(g)}. Then either N ≥ |Γ|/2, or T ≥ 1/(2N).
+*Proof.* Theorem SS: N ≥ |Γ|/(#missed + 1); §7.21.2: #missed ≤ |Γ|T. So N(|Γ|T + 1) ≥ |Γ|,
+i.e. NT + N/|Γ| ≥ 1. If N ≤ |Γ|/2 then NT ≥ 1/2. ∎
+
+**Corollary DT1 (complete dichotomy for the QUP).** For any decomposition of δ_{x₀} on F₂ⁿ:
+either N ≥ 2^{rank(Γ)−1} ≥ 2^{n/3−1} (using rank Γ ≥ rank₃(δ) ≥ n/3, CW-nc; n/2 for classical
+systems), or the group Γ is (1/2N)-THICK: Σ_{g≠1}2^{−ρ(g)} ≥ 1/(2N), so dyadically some
+r ≤ n has #{g ∈ Γ : ρ(g) ≤ r} ≥ 2^{r−1}/(Nn).
+So a sub-exponential decomposition forces its phase GROUP to be a rank-metrically thick
+subgroup — the exact object Part I's machinery (thickness, compression subgroups, diagonal
+spaces) was built around, but now appearing UNCONDITIONALLY, with no independence hypothesis,
+no circuits, no clusters. The remaining problem is a classification question:
+
+  **THICK-SUBGROUP QUESTION (the whole QUP, final form).** Classify subgroups Γ of the
+  quadratic-phase group with Σ_{g≠1}2^{−ρ(g)} ≥ 1/(2N) and rank(Γ) ≥ n/2, and show that for
+  each class the syndrome-deficiency structure cannot produce a decomposition of δ with
+  N < 2^{n/2−o(n)} — or construct one that does.
+Known thick types and their status:
+  (i) DIAGONAL-type (Γ ⊇ many Diag(d), d low weight): the syndrome system contains the
+      Z_m-character setting; Ghasemi–Kopparty's covering lower bound (4/3)^{n'} lives exactly
+      here — the one place in the literature with an exponential bound for a deficient-type
+      dictionary. Route: transfer their support-sum argument to arbitrary diagonal-thick Γ.
+  (ii) COMPRESSION-type (low-rank part supported on a small U): quotient by H_U costs
+      O(dim U); recursion on n − dim U.
+  (iii) MIXED: unknown — this is where the problem now lives.
