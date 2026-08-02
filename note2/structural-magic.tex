@@ -1,0 +1,226 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
+\usepackage[capitalize]{cleveref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Needed Theorem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\supp}{\operatorname{supp}}
+\title{An autocorrelation reduction for exact quadratic-phase decompositions of magic phases}
+\author{Farrokh Labib}
+\date{August 2026 --- working draft}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $f=e(P)$ be the phase function of a magic state in prime dimension $p$ ($P(x)=|x|/8$ for
+$p=2$; a classical cubic for odd $p$), and let $f=\sum_{i=1}^{N}c_i e(Q_i)$ be an exact
+decomposition into quadratic phases (the full-support stabilizer dictionary). We prove an
+\emph{autocorrelation reduction}: after absorbing constants, the phases generate a finite
+abelian group $\Gamma$ of exponent $4$ (exponent $p$ for odd $p$), and unimodularity of $f$
+is equivalent to the statement that the coefficient function $C:\Gamma\to\C$ has
+autocorrelation $\delta_1+\lambda$ with $\lambda$ supported on the linear dependencies of
+$\Gamma$'s elements as functions; when the difference system is linearly independent,
+$\widehat{C}$ is unimodular. Consequently the decomposition problem for magic phases is
+exactly a sparsity-versus-dimension problem for unimodular functions on bounded-exponent
+abelian groups. \emph{What is proved unconditionally:} the reduction itself; rigidity
+theorems for structured configurations (single-difference and coset configurations); exact
+per-branch Parseval and balance identities for the associated folding dynamics; and a linear
+lower bound $N\ge\rk(\Gamma)\ge c\,n$ recovering the known linear frontier structurally,
+in all prime dimensions. \emph{What is conditional:} if a Sanyal-type sparsity-versus-
+dimension theorem holds for unimodular functions on $\Z_p^k$ (stated precisely as Needed
+Theorem~\ref{nt:Sp}; the classical Boolean case is Sanyal's theorem), then every
+decomposition with independent difference system satisfies $N\ge\widetilde\Omega(n^2)$ ---
+in \emph{all} prime dimensions, including qudits, where no quadratic lower bound of any kind
+is currently known. We include the proved ingredients of Needed Theorem~\ref{nt:Sp} and
+isolate the single missing lemma (a fold-count bound under coset interference). We do not
+claim an unconditional improvement over Mehraban--Tahmasbi for qubits.
+\end{abstract}
+
+\section{Introduction}
+The stabilizer rank of $|T\rangle^{\otimes n}$ governs classical simulation of
+Clifford$+T$ circuits; the state of the art is $\widetilde\Omega(n^2)$ for qubits
+\cite{MT24}, by a probabilistic method that does not extend to qudits. This note develops a
+structural (Fourier-analytic) route in the \emph{full-support model}: decompositions of the
+magic \emph{phase function} into full-support quadratic phases --- equivalently, the
+quantity $\mathrm{frank}_3(e(P))$ of \cite{Lab22}. Lower bounds in this model do not imply
+bounds on unrestricted stabilizer rank (supports may be proper affine subspaces); the model
+is the natural intermediate between the quadratic uncertainty principle of Hatami
+\cite{FHH14,Wil18} and stabilizer rank, and for qubits an unconditional
+$\widetilde\Omega(n^2)$ in a closely related model follows from \cite[Thm.~1.4]{MT24}. Our
+contribution is the mechanism --- an exact autocorrelation reduction --- and its consequence:
+quadratic bounds in all prime dimensions, conditional on one clearly-stated missing theorem
+of degree-$2$ Fourier analysis.
+
+\section{Preliminaries}
+We use the framework of \cite{Lab22} and of the companion note \cite{Note1}: nonclassical
+quadratics over $\F_2$ have canonical form
+$Q=\alpha+\tfrac12(M+L)+\tfrac14\sum_a d_a|z_a|$; for odd $p$, degree-$2$ nonclassical
+polynomials are classical. Phases $e(Q)$ with $\alpha=0$ satisfy $e(Q)^4=1$
+($e(Q)^p=1$ for odd $p$). For a magic phase, $\rk_3(e(P))\ge c\,n$ \cite{Lab22}.
+
+\section{The autocorrelation reduction}
+Fix an exact decomposition $f=\sum_{i=1}^N c_i p_i$, $p_i=e(Q_i)$, constants absorbed so
+$p_i^{4}=1$ (resp.\ $p_i^{p}=1$), phases pairwise distinct. Let
+$\Gamma=\langle p_1,\dots,p_N\rangle$, a finite abelian group of exponent dividing $4$
+(resp.\ $p$), and define $C:\Gamma\to\C$ by $C(p_i)=c_i$ and $C=0$ elsewhere. Let
+$R_C(g)=\sum_{h\in\Gamma}C(h)\overline{C(hg^{-1})}$.
+
+\begin{theorem}[Autocorrelation reduction]\label{thm:auto}
+$|f|\equiv 1$ holds iff $R_C=\delta_1+\lambda$, where $\sum_g\lambda_g\,g\equiv 0$
+pointwise on $\F_p^n$. Consequently $\widehat{\lambda}$ vanishes on the evaluation
+characters $E=\{\xi_z:z\in\F_p^n\}\subseteq\widehat\Gamma$ ($\xi_z(g):=g(z)$), a generating
+set, and $|\widehat C|\equiv 1$ on $E$. If, moreover, the system
+$\{p_ip_j^{-1}\}_{i\ne j}\cup\{1\}$ is linearly independent as functions, then $\lambda=0$
+and $|\widehat C|\equiv1$ on all of $\widehat\Gamma$.
+\end{theorem}
+\begin{proof}
+Expand $|f|^2=\sum_{i,j}c_i\overline{c_j}\,p_ip_j^{-1}=\sum_{g}R_C(g)\,g$. Thus
+$|f|^2\equiv1$ iff $\sum_g (R_C(g)-\delta_{g=1})\,g\equiv0$, which is the first claim with
+$\lambda=R_C-\delta_1$. Evaluating at $z$ gives $\widehat\lambda(\xi_z^{-1})=0$; $E$
+generates $\widehat\Gamma$ because elements of $\Gamma$ are distinct \emph{functions}, so
+evaluations separate them. Taking Fourier transforms, $\widehat{R_C}=|\widehat C|^2$ and
+$\widehat{\delta_1}\equiv1$. Under independence the only relation is $\lambda=0$.
+\end{proof}
+
+\begin{corollary}\label{cor:rank}
+$\rk_3(f)\le\rk(\Gamma)$, and hence $\rk(\Gamma)\ge c\,n$ for magic phases. Unconditionally
+$N\ge\rk(\Gamma)\ge c\,n$ whenever the spectrum of $\widehat C$ generates $\Gamma$, since a
+group of rank $r$ needs at least $r$ generators and $\supp C$ generates $\Gamma$.
+\end{corollary}
+\begin{proof}
+Values of generators of $\Gamma$ determine every $p\in\Gamma$ pointwise, hence $f$;
+generators are quadratic phases. For the second claim, $|\supp C|=N$ and
+$\langle\supp C\rangle=\Gamma$ force $N\ge\rk(\Gamma)$.
+\end{proof}
+
+\section{Rigidity of structured configurations}
+The following two unconditional theorems illustrate the strength of the balance identities
+$R_C(g)=0$ ($g\ne1$); proofs are exactly as in the companion working notes and are included
+in full.
+
+\begin{theorem}[Single-difference rigidity]\label{thm:prism}
+Let $f$ be unimodular with exact decomposition
+$f=\sum_{i=1}^m\big[a_ie(Q_i)+b_ie(Q_i+D)\big]$, all $a_i,b_i\ne0$, $D\ne0$ fixed, such
+that the only coincidences among pairwise differences are the forced ones and the class
+system is independent. Then $m\le2$.
+\end{theorem}
+\begin{proof}
+For $i\ne j$ the class of $Q_i-Q_j$ contains exactly the two pairs
+$((i,0),(j,0)),((i,1),(j,1))$, so the balance gives
+$a_i\overline{a_j}+b_i\overline{b_j}=0$. Writing $b_i=t_ia_i$ we get
+$t_i\overline{t_j}=-1$ for all $i\ne j$; for distinct $i,j,k$,
+$(t_i\overline{t_j})(t_j\overline{t_k})=|t_j|^2\,t_i\overline{t_k}$ equals $1$ while
+$t_i\overline{t_k}=-1$, forcing $|t_j|^2=-1$, a contradiction for $m\ge3$.
+\end{proof}
+
+\begin{theorem}[Coset rigidity]\label{thm:coset}
+Let $H\le\Gamma$ be finite of order $h$ and let $Q_1,\dots,Q_m$ represent distinct
+$H$-cosets, generic modulo $H$ (differences $Q_i-Q_j$ pairwise distinct mod $H$ for
+distinct ordered pairs). If a unimodular $f$ has an exact decomposition
+$f=\sum_{i,\eta\in H}c_{i,\eta}\,e(Q_i+\eta)$ with all $c_{i,\eta}\ne0$ and independent
+class system, then $m\le h$.
+\end{theorem}
+\begin{proof}
+For fixed $i\ne j$ and $\tau\in H$ the class of $Q_i-Q_j+\tau$ consists of the pairs
+$((i,\eta),(j,\eta-\tau))$, $\eta\in H$; the balance gives
+$\sum_{\eta}c_{i,\eta}\overline{c_{j,\eta-\tau}}=0$ for every $\tau$, i.e.\ the
+cross-correlation of $c_{i,\cdot},c_{j,\cdot}\in\C^H$ vanishes identically. By Fourier
+inversion on $H$, $\widehat{c_i}\cdot\overline{\widehat{c_j}}\equiv0$: the Fourier supports
+are pairwise disjoint nonempty subsets of $\widehat H$, so $m\le h$.
+\end{proof}
+
+\begin{remark}
+\Cref{thm:coset} is tight: the address function of \cite{Note1} realizes $m=h$ with
+$N=mh$, $\rk(\Gamma)=m+\log_2 h$, showing that the trade-off ``many orbits $\Rightarrow$
+large symmetry group'' pins the certificate cost at $\sqrt N$ on that family.
+\end{remark}
+
+\section{The conditional quadratic bound}
+\begin{conjecture}[Sparsity vs.\ dimension, unimodular, bounded exponent]\label{nt:Sp}
+There is $c<1$ such that every unimodular $U:\Z_p^k\to\C$ (any fixed prime $p$; for $p=2$,
+exponent-$4$ groups) with Fourier sparsity $s$ has
+$\rk\langle\supp\widehat U\rangle=O(s^{c}\,\mathrm{polylog}\,s)$; the target exponent is
+$c=1/2$, matching Sanyal's theorem \cite{San19} in the Boolean case.
+\end{conjecture}
+
+\begin{theorem}[Conditional quadratic bound, all prime dimensions]\label{thm:main}
+Assume Needed Theorem~\ref{nt:Sp} with exponent $c$. Let $f=e(P)$ be a magic phase in prime
+dimension $p$ and $f=\sum_{i=1}^Nc_ie(Q_i)$ an exact decomposition whose difference system
+is linearly independent. Then $N\ge\big(\Omega(n)\big)^{1/c}/\mathrm{polylog}$; in
+particular $c=1/2$ gives $N\ge\widetilde\Omega(n^2)$.
+\end{theorem}
+\begin{proof}
+By \cref{thm:auto}, $U:=\widehat C$ is unimodular on $\widehat\Gamma$ with Fourier sparsity
+$N$ and spectrum generating $\Gamma$. Needed Theorem~\ref{nt:Sp} bounds
+$\rk(\Gamma)=O(N^{c}\mathrm{polylog})$, while \cref{cor:rank} gives $\rk(\Gamma)\ge cn$.
+\end{proof}
+
+\begin{remark}[Status of Needed Theorem~\ref{nt:Sp}]
+The following ingredients are proved (Appendix~A): restrictions of unimodular functions to
+level sets are unimodular, so \emph{per-branch Parseval is exact}; the autocorrelation
+balance $\widehat U\star\widetilde{\widehat U}=\delta$ holds with no hypotheses; the
+$p$-branch alignment gain $\cos(\pi/p)\ge\tfrac12$ (and $\pi/4$-alignment over $\Z_4$ via
+$a^2+b^2+\sqrt2ab-(a+b/\sqrt2)^2=b^2/2$); the anti-aligned $\ell^1$-decrement
+$\ge ab/(a+b)$; the uncertainty principle on arbitrary finite abelian groups; and Sanyal's
+outer amortization, which is group-theoretic. The single missing lemma is a fold-count
+bound of $O(\|\widehat U\|_1\,\mathrm{polylog})$ under coset interference (folding merges
+full $\langle\gamma\rangle$-cosets of the spectrum, and the known two-case potential yields
+only $O(\|\widehat U\|_1^2)$). For $p=2$ an additional order-$2$ perpendicularity issue
+arises in mixed-exponent groups. We state these gaps explicitly rather than claim the
+theorem.
+\end{remark}
+
+\section{Discussion}
+The reduction locates the entire difficulty of quadratic-phase lower bounds for magic
+phases in classical degree-$2$ Fourier analysis on the dual group. Three honest limits:
+(i) all bounds here concern the full-support model; (ii) the independence hypothesis
+excludes the dependent (``circuit-carrying'') branch, which is where super-quadratic
+difficulty is known to concentrate; (iii) by the rank ceiling $\rk_3\le n+1$, no argument of
+this type can exceed $N=\widetilde\Omega(n^2)$. Within these limits, \cref{thm:main} would
+give the first quadratic bound of any kind for qudit magic phases.
+
+\appendix
+\section{Proved ingredients for Needed Theorem~\ref{nt:Sp}}
+\emph{(i) Exact branch Parseval.} If $|U|\equiv1$ on $G$ and $L_t=\{x:\gamma(x)=\omega^t\}$
+for a character $\gamma$, then $|U|\equiv1$ on $L_t$; hence the Fourier expansion of
+$U|_{L_t}$ on the subgroup $\ker\gamma$ satisfies Parseval exactly.
+\emph{(ii) Balance.} $\sum_{\delta}\widehat U(\delta)\overline{\widehat U(\delta\gamma)}
+=\widehat{|U|^2}(\gamma)=\delta_{\gamma=1}$.
+\emph{(iii) Alignment.} For $\theta\in[-\pi/p,\pi/p]$, $|a+be^{i\theta}|\ge a+b\cos(\pi/p)$;
+over $\Z_4$, if $\theta\in[-\pi/4,\pi/4]$ then $|a+be^{i\theta}|\ge a+b/\sqrt2$, by
+$a^2+b^2+\sqrt2ab-(a+b/\sqrt2)^2=b^2/2\ge0$.
+\emph{(iv) Decrement.} If $\cos\theta\le0$ then
+$|a+be^{i\theta}|\le\sqrt{a^2+b^2}\le a+b-\frac{ab}{a+b}$.
+\emph{(v) Uncertainty.} A nonzero $t$-sparse character combination on a finite abelian
+group is nonzero on at least a $1/t$ fraction of the group (multiply by the conjugate of a
+largest-coefficient character; compare the mean against Cauchy--Schwarz).
+\emph{(vi) Fold non-expansion.} Merged branch coefficients obey
+$\sum_\delta|b_{\delta,t}|\le\|\widehat U\|_1$ for each branch $t$.
+
+\begin{thebibliography}{9}
+\bibitem[FHH{+}14]{FHH14} Y.~Filmus et al., \emph{Real analysis in computer science: open
+problems}, Simons Institute (2014), p.~14.
+\bibitem[Lab22]{Lab22} F.~Labib, \emph{Stabilizer rank and higher-order Fourier analysis},
+Quantum \textbf{6}, 645 (2022).
+\bibitem[MT24]{MT24} S.~Mehraban, M.~Tahmasbi, \emph{Quadratic lower bounds on the
+approximate stabilizer rank}, STOC 2024, arXiv:2305.10277.
+\bibitem[Note1]{Note1} F.~Labib, \emph{Exact decompositions into quadratic phase functions
+over $\F_2$: a calibration at degree three and a regularity toolkit}, working note (2026).
+\bibitem[San19]{San19} S.~Sanyal, \emph{Fourier sparsity and dimension}, Theory of
+Computing \textbf{15}(11) (2019).
+\bibitem[Wil18]{Wil18} R.~R.~Williams, \emph{Limits on representing Boolean functions by
+linear combinations of simple functions}, CCC 2018.
+\end{thebibliography}
+\end{document}
