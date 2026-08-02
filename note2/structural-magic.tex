@@ -195,19 +195,25 @@ ill-conditioned: iterated Gauss identities produce $N$ phases with
 $\lambda_{\min}\le2^{-2(N-1)/3}$. Solving $N\ge2^{0.2075n}2^{-2N/3}$ self-consistently
 yields only $N\gtrsim0.31n$. Thus the route caps at a linear bound without a hypothesis
 excluding such degeneracies, and (H1) is exactly such a hypothesis.
-\end{remark>
+\end{remark}
 
 \section{Discussion}
 The reduction locates the entire difficulty of quadratic-phase lower bounds for magic
 phases in classical degree-$2$ Fourier analysis on the dual group. Three honest limits:
-(i) all bounds here concern the full-support model; (ii) the independence hypothesis
-excludes the dependent (``circuit-carrying'') branch, which is where super-quadratic
-difficulty is known to concentrate; (iii) by the rank ceiling $\rk_3\le n+1$, no argument of
-this type can exceed $N=\widetilde\Omega(n^2)$. Within these limits, \cref{thm:main} would
-give the first quadratic bound of any kind for qudit magic phases.
+(i) all bounds here concern the full-support model, so they do not bound unrestricted
+stabilizer rank; (ii) the independence hypothesis (H1) excludes the dependent
+(``circuit-carrying'') branch, which is exactly where ill-conditioned decompositions live;
+(iii) unconditionally the trade-off of \cref{thm:X} caps at a linear bound. Within these
+limits, \cref{thm:main} gives the first exponential-type statement for qudit magic phases.
+A natural next question is whether (H1) can be replaced by a quantitative
+near-independence hypothesis controlling $\sigma$.
 
 \appendix
-\section{Proved ingredients for Needed Theorem~\ref{nt:Sp}}
+\section{Auxiliary facts on folding of unimodular functions}
+These facts are not needed for \cref{thm:X,thm:main}; we record them because they are the
+proved ingredients of a sparsity-versus-dimension approach that we pursued before finding
+the shorter route, and they may be useful for targets (such as $\mathrm{AND}$) admitting no
+correlation bound of the type used above.
 \emph{(i) Exact branch Parseval.} If $|U|\equiv1$ on $G$ and $L_t=\{x:\gamma(x)=\omega^t\}$
 for a character $\gamma$, then $|U|\equiv1$ on $L_t$; hence the Fourier expansion of
 $U|_{L_t}$ on the subgroup $\ker\gamma$ satisfies Parseval exactly.
