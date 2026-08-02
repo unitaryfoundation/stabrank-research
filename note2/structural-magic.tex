@@ -233,6 +233,25 @@ the size of the target bound; the same is true of counting arguments (ceiling $n
 rank-type arguments (ceiling $n$).
 \end{remark}
 
+\begin{lemma}[Large coefficients force thickness]\label{lem:NT}
+If $\sigma\ge2$ then some phase $p_i$ satisfies
+$\sum_{j\ne i}2^{-\rho(p_ip_j^{-1})/2}\ge1-1/\sigma\ge1/2$, where $\rho$ denotes twisted
+rank; that is, the phase system is rank-metrically thick around $p_i$.
+\end{lemma}
+\begin{proof}
+Let $u=c/\|c\|_2$, so $u^\dagger Gu=1/\sigma$. Writing $G=I+G_{\mathrm{off}}$ gives
+$|u^\dagger G_{\mathrm{off}}u|=1-1/\sigma$, so $\|G_{\mathrm{off}}\|_{\mathrm{op}}\ge1-1/\sigma$.
+For a Hermitian matrix the operator norm is at most the largest absolute row sum, and
+$|G_{ij}|=|\mathbb{E}_z\,p_ip_j^{-1}|\le2^{-\rho(p_ip_j^{-1})/2}$.
+\end{proof}
+
+\begin{corollary}[Coefficient-free dichotomy]\label{cor:dich}
+For every exact decomposition of a magic phase: either $\sigma\le2$, and then
+$N\ge\varepsilon^{-2}/2$; or the phase system is rank-metrically thick in the sense of
+\cref{lem:NT}. Since the full-support expansion of a stabilizer state is exactly a cluster of
+phases sharing one quadratic part, the second alternative is the ``stabilizer-like'' regime.
+\end{corollary}
+
 \begin{remark}[Calibration]
 The mechanism of \cref{thm:X} is folklore in the qubit setting: since every stabilizer state
 has exponentially small overlap with $|T\rangle^{\otimes n}$, an exponential bound follows
