@@ -2325,3 +2325,52 @@ with the hypothesis "the coefficients are not MAXIMALLY large" rather than "σ =
    sub-exponential factor of the maximum permitted by 1 = c†Gc.
 No decomposition of a magic phase can avoid both. This is the strongest unconditional
 statement the method yields, and it is stated in the paper as the trade-off N·σ ≥ ε^{−2}.
+
+## 10.9 GOING ALL OUT ON ‖c‖₂ FOR MINIMAL DECOMPOSITIONS — five routes, results and verdicts
+
+Setting: f = Σ_{i=1}^N c_i p_i minimal (so G invertible, c = G^{-1}v unique), v_i = ⟨f,p_i⟩,
+|v_i| ≤ ε, 1 = c†Gc = v†G^{-1}v, σ = ‖c‖₂² = v†G^{-2}v.
+
+**(1) Near-null avoidance [PROVED].** For any unit u, ⟨v,u⟩ = ⟨f, Σ_iu_ip_i⟩, so
+    |⟨v,u⟩| ≤ ‖Σ_iu_ip_i‖₂ = (u†Gu)^{1/2}.
+Spectrally: w_j := |⟨v,u_j⟩|² ≤ λ_j for every eigenpair. Hence with t_j := w_j/λ_j ∈ [0,1],
+Σ_j t_j = 1 (this IS 1 = v†G^{-1}v) and σ = Σ_j t_j/λ_j. So v cannot load the near-null
+directions more than √λ. UNFORTUNATELY the constraint set {t_j ≥ 0, Σt_j = 1,
+Σt_jλ_j ≤ Nε²} yields exactly σ ≥ 1/(Nε²) (Theorem X) and NO upper bound: putting all weight
+on λ_min is consistent. So second-order data is exhausted — any upper bound on σ needs
+information beyond (G, v).
+
+**(2) Algebraic/Cramer route [PROVED to be too lossy].** All data lie in Z[ζ₈,1/2]. Nice
+sub-fact: for σ ∈ Gal(Q(ζ₈)/Q), σ(e(Q)) = e(kQ) with k odd, and B(kQ) = B(Q), so
+ρ(kQ) = ρ(Q): **all Galois conjugates of a Gram entry have EQUAL modulus**
+(|A_ij| = 2^{n−ρ_ij/2}, A := 2ⁿG). But the norm bound then gives only
+|det A| ≥ (N^{N/2}2^{nN})^{-3}, whence σ ≤ 1/λ_min ≤ 2^{O(nN)} — the exponent scales with
+N·n, while we need σ ≤ 2^{0.2n}. Determinant/Cramer bounds CANNOT work: every such bound
+carries N in the exponent.
+
+**(3) Sparse-polynomial (Remez/Nazarov) route [NEW ANGLE].** Writing ξ ∈ Γ̂ in generator
+coordinates, Ĉ(ξ) = Σ_p C(p)∏_jξ_j^{a_{p,j}} is an N-TERM exponential polynomial in k
+variables, with |Ĉ| ≡ 1 on the syndrome set E. A Remez/Turán-type inequality for sparse
+exponential sums (Nazarov) bounds the sup off E by (C|Γ|/|E|)^{N−1}, giving
+    **σ ≤ 1 + (C·|Γ|/|E|)^{2N}.**
+So σ can be large only if the system is syndrome-DEFICIENT *and* the phantom values blow up
+at the Remez rate. Useful qualitatively (it re-derives "surjective ⟹ σ = O(1)" and shows the
+escape needs deficiency ratio ≥ 2^{Ω(n/N)}), but the exponential-in-N Remez constant is
+unavoidable for sparse polynomials, so it does not give the target bound either.
+
+**(4) Cluster/separation route [PROVED, subsumes the known conditions].** If the phase system
+is R-separated with (N−1)2^{−R/2} ≤ 1/2 then λ_min ≥ 1/2 and σ ≤ 2. Generalization: if the
+system splits into RANK-0 clusters (phases sharing a quadratic part, differing by characters
+— exactly the full-support expansion of a stabilizer state) with cross-cluster separation R,
+the within-cluster Gram is the IDENTITY (distinct characters are orthonormal), so the same
+conclusion holds. In the stabilizer setting this recovers the folklore "quasi-orthogonal
+states ⟹ exponential rank".
+
+**(5) Verdict.** No unconditional bound on ‖c‖₂ was obtained, and routes (1)–(3) each fail for
+the SAME structural reason: every available handle (spectral, algebraic, extremal-polynomial)
+degrades exponentially in N, whereas the target σ ≤ 2^{0.2075n} must hold for N up to
+quasi-polynomial. This is the precise form of the barrier: **bounding ‖c‖₂ is equivalent to
+proving that quadratic-phase systems that decompose a magic phase cannot be as ill-conditioned
+as generic quadratic-phase systems are allowed to be** (the telescoping chain). Any proof must
+therefore use the TARGET (that f is a magic phase) beyond its correlation profile ε — the one
+thing none of routes (1)–(4) does.
