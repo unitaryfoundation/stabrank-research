@@ -2446,3 +2446,53 @@ MUST be.
  The honest position: within second-order/Gram-based methods the problem is now provably
  closed; an unconditional bound requires a genuinely different invariant — one sensitive to
  the target beyond its correlation profile, as §10.9(5) already indicated.
+
+## 11. INVARIANTS BEYOND THE CORRELATION PROFILE — a wandering, with one real find
+
+### 11.1 ★★★ THE DIGIT (LUCAS) REDUCTION: the magic phase IS a degree-4 symmetric phase
+[PROVED — equivalence up to a factor 16]
+
+By Kummer/Lucas, for x ∈ F₂ⁿ the k-th binary digit of the Hamming weight is
+    bit_k(|x|) = C(|x|, 2^k) mod 2 = e_{2^k}(x) mod 2,
+where e_j is the j-th elementary symmetric polynomial. Hence |x| ≡ e₁ + 2e₂ + 4e₄ (mod 8) and
+    **f(x) = ζ₈^{|x|} = ζ₈^{e₁(x)}·i^{e₂(x)}·(−1)^{e₄(x)}.**
+Now ζ₈^{e₁} and i^{e₂} are TWO-VALUED, hence each is a 2-term combination of dictionary
+elements: ζ₈^{e₁} = A + B(−1)^{e₁} with (−1)^{e₁} a character; i^{e₂} = C + D(−1)^{e₂} with
+(−1)^{e₂} a classical quadratic phase. Since quadratic phases form a group under multiplication,
+multiplying a decomposition by a dictionary element preserves term count, so
+    **frank₃(e(P_T)) ≤ 4·frank₃((−1)^{e₄})  and  frank₃((−1)^{e₄}) ≤ 4·frank₃(e(P_T)).**
+So, up to a factor 16, the full-support magic-state problem IS the following purely classical
+question:
+    **how many quadratic phases are needed to write (−1)^{e₄(x)}, e₄ = the 4th elementary
+    symmetric polynomial over F₂ (equivalently, the ±1 function of the 4's-bit of |x|)?**
+This is an invariant of a completely different type: it replaces the analytic correlation
+profile ε by an algebraic DEGREE-4 SYMMETRIC structure. Consequences and opportunities:
+ • The target is now SYMMETRIC (weight-based), so the whole symmetric-function toolkit applies:
+   Grolmusz–Tardos, the Constant Degree Hypothesis line, and in particular Kawałek–Weiß
+   (STACS 2025, arXiv:2311.17440) who prove CDH for SYMMETRIC circuits. Our target is exactly a
+   symmetric degree-4 phase against MOD2∘AND₂-type sums.
+ • It explains the appearance of the mod-8 indicator in Mehraban–Tahmasbi's Theorem 1.4: their
+   hard function is the same object viewed through its level sets.
+ • It suggests a graded attack: the analogous reduction for depth-d magic states gives
+   (−1)^{e_{2^{d−1}}}, so the difficulty is exactly the degree jump 2 → 4 (dictionary degree 2,
+   target degree 4).
+
+### 11.2 Other invariants considered (recorded, weaker)
+ • **Galois equivariance.** For odd k, σ_k(e(Q)) = e(kQ) and σ_k(f) = f^k = f·i^{|x|} (a
+   dictionary multiple, since f³ = f·i^{|x|}). Applying σ_k to a minimal decomposition yields
+   another minimal decomposition; hence the SET of minimal decompositions is invariant under
+   p ↦ p^k·(i^{|x|})^{-1}. If the minimizer is unique, its phase set is Galois-invariant.
+ • **Permutation symmetry.** f is symmetric, so the set of minimal decompositions is
+   S_n-invariant. Concrete fact [PROVED]: there are only EIGHT symmetric quadratic phases up to
+   constants — (−1)^{a e₁ + b e₂}i^{c|x|}, a,b,c ∈ {0,1} — and every one of them has period 4
+   in |x|, whereas f has period 8; so f is NOT in their span. Any decomposition therefore uses
+   non-symmetric phases, hence (if unique) full S_n-orbits, of size ≥ n.
+ • **π-adic filtration.** In Z[ζ₈], π = 1 − ζ₈ has residue field F₂ and every root of unity is
+   ≡ 1 (mod π); writing p_i(x) = (1−π)^{a_i(x)} and f(x) = (1−π)^{|x|} and matching π-adic
+   orders relates the digits of |x| (i.e. e₁, e₂, e₄ — the same objects as §11.1) to the
+   dictionary data. At order π⁰ it only gives "the number of minimal-valuation coefficients is
+   even". The useful content is exactly the digit identity of §11.1.
+ • **Value-lattice.** Each f(x) lies in the finite set {Σc_iu_i : u_i ∈ μ₄}; combined with
+   f(x) ∈ μ₈ this constrains the coefficient lattice, but weakly.
+ • **Increment (winding).** Every edge of the cube changes f by a PRIMITIVE 8th root, while each
+   dictionary phase changes by a 4th root — the same depth obstruction as §11.1, in local form.
