@@ -1812,3 +1812,45 @@ and Hatami's conjecture, and it is stated here in fully explicit terms for the f
 This trio is the theorem in miniature and also explains the block-size tradeoff: b = 2 is
 deficient (N = 3 < 4, rate 3^{1/2} = 1.732) while b = 3 is surjective (N = 4 = |Γ|, rate
 4^{1/3} = 1.587) — deficiency buys a little at b = 2 but surjective b = 3 wins asymptotically.
+
+## 7.21 Attacking the deficient case: four results (2026-08-02, later)
+
+**1. Isolation forces high generator ranks [PROVED].** If g = e(Q) has twisted rank ρ, then
+Q is constant on a coset of a subspace of codimension ≤ ρ+1 through any point (the radical of
+B(Q) intersected with ker of the character h ↦ Q(h)−Q(0), of index ≤ 2). Hence for generators
+g_1..g_k of Γ the cell of x₀ contains an affine subspace of codimension ≤ Σ_i(ρ_i+1), so
+isolation forces **Σ_{i=1}^{k}(ρ_i + 1) ≥ n** — a sharper, rank-sensitive form of CW-nc.
+
+**2. Regularity ⟹ surjectivity ⟹ exponential [PROVED].** #missed ≤ |Γ|·Σ_{g≠1}|bias(g)|² =
+|Γ|Σ_{g≠1}2^{−ρ(g)} (Parseval on Γ̂ applied to the fibre-counting function). Hence **if every
+g ∈ Γ∖1 has ρ(g) > 2log₂|Γ| then the syndrome map is surjective and N = |Γ| ≥ 2^{n/3}.** So a
+sub-exponential decomposition must have a group Γ containing a nonzero element of twisted rank
+≤ 2log₂|Γ| — i.e. Γ is NOT a high-rank (rank-metric-code-like) group.
+
+**3. Coset-refined Theorem SS [PROVED].** Let H ≤ Γ̂ and let v+H ⊆ E∖{ξ₀} be one of K cosets
+of H inside E avoiding ξ₀. Writing p = p₀h (h ∈ H^⊥), the vanishing of Ĉ on v+H says the
+function φ(h) := C(p₀h) on H^⊥ has φ̂ vanishing at K distinct characters of H^⊥. The
+uncertainty principle on H^⊥ then gives: **every H^⊥-coset meeting A contains at least
+|H^⊥|/(|H^⊥|−K) points of A.** (H = 1 recovers Theorem SS.) Optimising over H did not beat
+SS in the deficient regime, but the statement is the natural localisation.
+
+**4. NEGATIVE: "N ≥ #cells" is FALSE [counterexample].** One might hope N ≥ |E|. Take
+Γ = Γ̂ = Z₂², E = {00,01,10} (so the syndrome 11 is unattained), target δ at 00. Then
+C = ½δ_{(0,0)} + ½δ_{(1,1)} gives Ĉ(ξ) = ½(1 + (−1)^{ξ₁+ξ₂}), which is 1 at 00 and 0 at 01, 10
+— correct on all of E — with N = 2 < 3 = |E|. Deficiency genuinely buys savings: the
+decomposition is allowed to "misbehave" precisely at unattained syndromes. ∎
+
+**Consequence — the QUP as a cell-counting problem.** In every *generic* instance computed by
+hand, N = |E| (characters: 2ⁿ; blocks-of-3: 4^{n/3}; the n = 2 example: 3; the system
+(|z|/4, ι(z₁z₂)) on F₂⁴: 7 cells and exactly N = 7, rate 7^{1/4} = 1.627 — worse than
+4^{1/3} = 1.587). So heuristically **frank₃(δ) ≈ min #cells over isolating quadratic systems**,
+with item 4 showing the identity can fail (by a factor) in structured cases. This reframes the
+search for better constructions as: *minimise the number of attained joint syndromes of a
+quadratic system that isolates a point.* Concrete candidate worth settling: b = 6 with k = 2
+quadratics — Q₁ = |z|/4 (pins the weight mod 4) and Q₂ with depth-one vector of weight 5 plus a
+classical part chosen to be 1 on the five weight-4 vectors S with |d∩S| = 4 (a consistent
+5-condition linear system; the all-ones choice d = 1⁶ is INCONSISTENT by a parity count, which
+is why weight 5 is needed). This system provably isolates 0 on F₂⁶; if its syndrome image omits
+even one of the 16 values then N ≤ 15 and the rate 15^{1/6} = 1.570 beats 4^{1/3} = 1.587,
+improving the best known construction (Ghasemi–Kopparty). Settling it needs a finite
+computation, which this branch does not perform.
