@@ -2524,3 +2524,42 @@ linear slot, so degree ≤ 2 survives); and the equivalence, with the SHARP cons
      Q(ζ₈)-definable, so solvability over C descends — but then VACUOUS: f³ = f·i^{|x|},
      f⁵ = f·(−1)^{|x|}, f⁷ = f·(−i)^{|x|}, so frank₃(f^k) = frank₃(f) already follows from group
      closure. Galois symmetry gives NO leverage. Recorded as a dead end.
+
+### 11.4 LITERATURE VERDICT on the e₄ target — the reduction is a REDISCOVERY (in cleaner form),
+and the target already carries the known bounds
+
+**Not virgin territory.** PSV §1.4 already observes that T_n(x) depends only on |x| mod 8 and
+writes T_n = Σ_{j=0}^{7}b_jM_j with M_j the level-set indicators, explicitly stating that a
+super-linear bound on the mod-8 function's rank gives one for χ(H^{⊗n}). My Lucas factorization
+f = ζ₈^{e₁}i^{e₂}(−1)^{e₄} is a MULTIPLICATIVE refinement of that observation: it isolates a
+SINGLE function (−1)^{e₄} with a factor-4 equivalence, rather than a 8-term additive spread.
+Honest status: the equivalence class was known; this presentation of it (and the fact that the
+period-4 part of the mod-8 structure is FREE — (−1)^{e₂} has sparsity 1) appears not to be in
+print, but it is a repackaging, not a new theorem.
+
+**Consequently the known bounds transfer to g = (−1)^{e₄}, in both dictionaries** (classical and
+nonclassical: full-support i^{ℓ}(−1)^q functions ARE stabilizer states, so bounds stated against
+all of Stab_n apply):
+    exact: Ω(n) [PSV Thm 1.1]; and Ω̃(n²) via MT's δ = 0 remark (which our own first-session
+    sweep already established: MT Thm 1.1 holds at δ = 0 for any magic state);
+    approximate (constant δ, L²): Ω̃(n²) [MT Thm 1.4, verbatim about exactly |x| ≡ 0 mod 8];
+    upper: OUR block construction gives frank₃(g) ≤ 4·4^{n/3} = O(2^{0.667n}), better than the
+    trivial 2ⁿ the sweep found (stabilizer constructions like BSS/QPG do NOT transfer, since
+    they use proper affine supports and converting costs 2^{codim}).
+**So the reduction buys no new bound by itself** — its only value is as a change of language that
+might admit a new technique. Calibration unchanged: an exact ω(n²) bound for g is precisely the
+open problem.
+
+**Kawałek–Weiß (symmetric CDH) does NOT transfer [verified].** Two independent blockers: their
+top gate is MOD_q (converting to SUM_ℂ costs 2^s), and they require SYNTACTIC circuit symmetry,
+which a minimal sparse decomposition need not have (symmetrizing costs n!). Encouraging only as
+a diagnostic: their period obstruction p^{k_p} > d is sensitive to exactly the period-4 vs
+period-8 distinction that makes e₄ hard, and in THEIR model Theorem 1 does give 2^{Ω(n)} for e₄.
+Also confirmed: Lovett's Chevalley–Warning argument does not apply to g (it needs a single-point
+indicator; g is balanced-ish), and PSV state their own barrier ("our techniques extend to
+arbitrary functions of r stabilizer functions") which applies to g as well.
+
+**Reading list from the sweep:** MT §§1.2, 3–4 (the δ = 0 scope); PSV §§1.3–1.5; Kawałek–Weiß §4
++ Grolmusz's Degree Decreasing Lemma (DMTCS 4(2):247–254, 2001) — the only machinery in the
+literature that trades degree for size in a modular dictionary, i.e. structurally our
+degree-4 → degree-2 question.
