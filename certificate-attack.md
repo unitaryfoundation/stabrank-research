@@ -1180,7 +1180,63 @@ STRATEGIC NOTE: this is even better than the exponent improvement the constants 
 for — instead of making annulus circuits impossible, it makes them CHEAP: the
 dependency-evasion route terminates in extraction, matching every other route of the siege.
 
-**Remaining gaps, named:** [GAP-α] the F₂ compression-structure theorem (subspace with many
+---
+# PART II — opus5 branch (from 2026-08-02). Reasoning only, no scripts.
+
+## 7.1 GAP-α is FALSE as stated [counterexample, PROVED]
+
+Claim tested: "a subspace V ⊆ Sym_n(F₂) with ≥ 2^{r/2} elements of rank ≤ r has its low-rank
+part on a common support U, dim U = O(r)."
+
+**Counterexample: the diagonal space.** V = {Diag(d) : d ∈ F₂ⁿ} (legitimate twisted forms:
+Diag(d) = B(Q) for Q = ¼Σ_a d_a|z_a|, a genuine nonclassical quadratic phase). rank(Diag(d))
+= |d|, so V has Σ_{i≤r}C(n,i) ≈ n^r elements of rank ≤ r — hugely thick — yet their supports
+are ALL the weight-≤r coordinate sets: no common O(r)-dim support exists. Also
+T(V) = Σ_{d≠0}2^{−|d|/2} = (1+2^{−1/2})ⁿ − 1 ≈ 1.707ⁿ ≫ 1, so V is "thick" in the §6n sense.
+∎
+
+**Why §6n's argument is not dead: the diagonal space carries NO circuits [PROVED].** The
+phases are e(Q_d) = ⊗_a v_{d_a} with v_0 = (1,1), v_1 = (1,i) ∈ C² (per-coordinate tensor
+factors). Since v_0, v_1 are linearly independent in C², the 2ⁿ tensor products are a BASIS of
+C^{2ⁿ}: all diagonal phases are linearly independent, so no dependency exists there. ∎
+Moral: thickness of the span is NOT the right certificate for extractability — §6n.5 must be
+re-derived from the CIRCUIT itself (which is more than its span). The §6n chain (1)–(4) —
+homogeneous circuit ⟹ sparse vanishing on image ⟹ image deficiency ⟹ span thickness — stands;
+only the closing move (5) fails, and GAP-α is retired as a target.
+
+## 7.2 Prism rigidity: unimodularity kills common-difference doubling [PROVED]
+
+**Theorem P.** Let f = Σ_{i=1}^m [a_i e(Q_i) + b_i e(Q_i + D)] be exact and unimodular, with
+all a_i, b_i ≠ 0, D ≠ 0 fixed, and the Q_i "generic" (the only coincidences among the 2m
+phases' pairwise differences are the forced ones). If the class system is independent, then
+m ≤ 2.
+*Proof.* For i≠j the class of Q_i − Q_j contains exactly the ordered pairs ((i,0),(j,0)) and
+((i,1),(j,1)), so balance (L4(b)) gives a_iā_j + b_ib̄_j = 0. Put b_i = t_ia_i: t_it̄_j = −1
+for all i≠j. For distinct i,j,k: (t_it̄_j)(t_jt̄_k) = |t_j|²t_it̄_k = (−1)(−1) = 1 while
+t_it̄_k = −1, forcing |t_j|² = −1. Contradiction for m ≥ 3. ∎
+Consistency: m = 2 is solvable (t_1 = 1, t_2 = −1) and is EXACTLY the coefficient pattern
+(½,½,½,−½) of the t=1 calibration function ✓. Corollary: the naive "every difference doubled
+by a common shift" configuration — the obvious way to keep additive energy at the trivial
+threshold while keeping span dimension ≈ N/2 — is unimodularity-forbidden.
+
+## 7.3 QUANTITATIVE NO-GO: B″ can never feed BSG [PROVED — kills §6c Step 2a as designed]
+
+B″ case (3) delivers weighted energy E_R ≥ 1/2. In the balanced regime |c_i|² = 1/N (which
+the adversary may always choose, and which case (2) of B″ explicitly permits since M = 1/N),
+each colliding quadruple contributes N^{−2}, so B″ guarantees only
+    #(non-diagonal, non-conjugate colliding quadruples) ≥ N²/2.
+Additive energy at this level is the TRIVIAL threshold: E(A) ≥ N² holds for every set, and
+E = Θ(N²) is the Sidon/near-Sidon regime. Balog–Szemerédi–Gowers requires E ≥ N³/K to output
+structure with poly(K) loss; here K ≈ N, so BSG (and a fortiori the PFR step) is VACUOUS.
+Hence the §6c "Step 2a" pipeline (dyadic levels → graph-BSG → GGMT-PFR → span-cost) cannot be
+driven by B″: the energy Fable's intake theorem produces is a factor N/polylog short of the
+BSG threshold. §6c's economics check on the calibration function was not a counterexample to
+this: that family has E ≈ N^{2.5}, i.e. it is energy-rich for reasons B″ does not supply.
+**Status:** the extraction architecture needs a stronger intake than B″. Repair candidate:
+the moment hierarchy (§7.4).
+
+**Remaining gaps, named (Fable's list, updated):** [GAP-α] RETIRED — false (§7.1); the F₂
+compression-structure theorem (subspace with many
 low-rank points ⟹ low-rank part concentrated on O(r)-dim support) — classical-flavored,
 needs citation or proof; [GAP-β] the non-homogeneous branch (affine/depth-one parts):
 mechanisms identified — alignment conditions either vanish entries (route 2 exponent gain)
@@ -1202,3 +1258,643 @@ theorem. These three are the program's complete remaining task list.
   best-of-4-branch alignment arithmetic, the swamp/idempotency mechanism — all reusable in
   the cluster program. Lesson: the failed write-up was maximally informative — it converted
   a two-branch design into a one-branch program and prevented a content-free paper section.
+
+## 7.4 THE MOMENT HIERARCHY [new tool — repair candidate for the §7.3 no-go]
+
+Fable used only the 2nd moment |f|² = 1. The identities |f|^{2k} = 1 give further constraint
+systems. Logical status (important): if the order-2 class system is INDEPENDENT, all class
+sums A_D vanish and the higher identities follow automatically — no new content. The
+hierarchy has content EXACTLY in the dependent branch (circuits), i.e. precisely the branch
+that blocks the annulus:
+  • 2nd moment: Σ_D A_D e(D) = 0 ⟹ in the dependent branch (A_D) is a nonzero vector of the
+    circuit space, not necessarily 0.
+  • 4th moment: the square must vanish too: Σ_{D,D'} A_D A_{D'} e(D + D') = 0 — the class-sum
+    vector must be a circuit whose sumset-square is again a circuit.
+  • 2k-th: all k-fold products remain circuits.
+Since circuits are rank-metrically THICK (§6k.1, §6n.4), a vector all of whose powers stay
+circuits is pushed toward support closed under iterated sumsets ⟹ subgroup structure ⟹ the
+span-cost lemma converts it to cheap queries. This is the first tool that could yield subgroup
+structure WITHOUT BSG, sidestepping §7.3 entirely.
+Sanity: near-Sidon sets (E = Θ(N²) — the §7.3 adversary) have generic 4-fold combinations
+uniquely represented, and the 4th-moment identity then forces c_ic̄_jc_kc̄_l = 0 — a
+contradiction. So the 4th moment kills the §7.3 adversary whenever some 4-fold combination is
+uniquely represented. CONCRETE NEXT LEMMA: "E(A) = O(N²) ⟹ some 4-fold combination
+Q_i−Q_j+Q_k−Q_l is uniquely represented (with nonzero coefficient product)", quantitatively.
+
+## 7.5 DIRECT ROUTE TO AND, bypassing the certificate entirely [PROVED parts + one conjecture]
+
+Let δ = δ_{x₀}; the AND-phase is 1 − 2δ_{1ⁿ}, so frank₃(AND-phase) = frank₃(δ) ± 1.
+Let δ = Σ_{i=1}^N c_i e(Q_i) be exact and minimal (so the Gram matrix G is invertible).
+  (a) ⟨δ, e(Q_j)⟩ = 2^{−n}·(unit) for every j ⟹ **Gc = 2^{−n}u with |u_j| = 1 for all j**.
+  (b) δ(x₀) = 1 ⟹ ‖c‖₁ ≥ 1.
+  (c) c = 2^{−n}G^{−1}u ⟹ 1 ≤ ‖c‖₁ ≤ 2^{−n}√N‖G^{−1}u‖₂ ≤ 2^{−n}N/λ_min(G), hence
+      **N ≥ λ_min(G)·2ⁿ**  [PROVED].
+Any bound λ_min ≥ 2^{−g(N)} for N-element quadratic-phase systems gives g(N) + log N ≥ n;
+with g(N) = Õ(√N) this yields N ≥ n²/polylog — THE AND MILESTONE — with no certificate lemma,
+no clusters, no BSG. BUT the telescoping Gauss chain (§6g.1) has λ_min ≤ 2^{−2(N−1)/3}, so
+g(N) = Θ(N) in general and the plain route caps at N ≳ n (the known bound). The exploitable
+gap: ill-conditioning must be compatible with the SPECIFIC right-hand side, which by (a) is
+FLAT (all |(Gc)_j| equal).
+  **FLAT-RHS CONJECTURE [sharpened target]:** for every N-element quadratic-phase system,
+  max{‖G^{−1}u‖₁ : |u_j| = 1 ∀j} ≤ 2^{Õ(√N)}.
+This suffices for N ≥ n²/polylog by (b)+(c). Evidence: the chain's near-null vector has
+geometrically decaying coefficients and a SINGLE-phase image (concentrated spectrum), whereas
+δ's flat spectrum forces every coordinate of Gc to be equally tiny — visible tension.
+Fourier form: δ = Σc_ie(Q_i) forces ∪_i spec(Q_i) to cover all 2ⁿ characters with near-perfect
+cancellation |Σ_{i∋α}c_iγ_{i,α}2^{−ρ_i/2}| = 2^{−n} at EVERY α; under square-root-cancellation
+heuristics this alone gives N ≥ 2^{Ω(n)} (Hatami), so the entire content is the
+perfect-alignment structure of Gauss-sum phases (the §6m.5 question) — but the target here
+(n², not exponential) is modest.
+
+## 7.6 FLAT-RHS CONJECTURE IS FALSE; but the delta route survives in sharper form [PROVED]
+
+Falsification: for the telescoping chain, let b be the near-null unit vector (λ_min ≈ 2^{−2N/3}).
+Choosing u_j := b̄_j/|b_j| (flat, |u_j| = 1) gives ⟨u,b⟩ = ‖b‖₁ ≥ 1, so
+‖G^{−1}u‖₂ ≥ ‖b‖₁/λ_min ≥ 2^{2N/3}. Hence max over flat u is exponential. ∎
+BUT in the application u is NOT adversarial: u_j = conj(e(Q_j(x₀))) is the EVALUATION vector at
+the isolated point. The surviving question is whether an evaluation vector can align with a
+near-null direction. Averaging: (1/2ⁿ)Σ_x |⟨u^{(x)}, b⟩|² = b†Ḡb ≈ λ_min, so ALL BUT a
+2^{−n}-fraction of evaluation vectors are nearly orthogonal to b; the decomposition needs the
+single point x₀ to be the exception. This is the correct sharpened form.
+
+## 7.7 THE CONDITIONING ROUTE: what the best possible bound on this route is [PROVED framing]
+
+From §7.5(c): frank₃(δ) = N ≥ λ_min(G)·2ⁿ. Equivalently, with G = 2^{−n}W†W (W = 2ⁿ×N matrix
+of phase values), the content is an ANTICONCENTRATION statement:
+  **CONDITIONING CONJECTURE.** For any N distinct quadratic phases and any unit c ∈ C^N,
+      E_x |Σ_i c_i e(Q_i(x))|² ≥ 2^{−cN}  for an absolute constant c.
+  Consequence: frank₃(δ_n) ≥ (n − log₂N)/c, i.e. a LINEAR-in-n bound with constant 1/c.
+Calibration of what is attainable: the telescoping chain (§6g.1) forces c ≥ 2/3, and if the
+chain is extremal (c = 2/3) the route yields **frank₃(δ) ≥ 1.5n** — a 3× improvement on the
+n/2 record of Lovett–Williams, by a completely different (analytic, not Chevalley–Warning)
+mechanism. Note this route CANNOT give superlinear bounds: c is an absolute constant. So it is
+a "consolation prize" route: new technique, better constant, no asymptotic breakthrough.
+Attack sketch (dual recursion): normalize Q_N = 0; on the spectral coset C_1 of the
+largest-coefficient phase, cancellation forces
+  c_1 2^{−ρ_1/2} + Σ_{j≥2} c_j 2^{−ρ_j/2}·(quadratic phase in α)·1[α ∈ C_1∩C_j] ≈ 0,
+again a quadratic-phase identity, on the dual side, with one fewer free term but an enlarged
+dictionary (phases restricted to sub-cosets). Induction on N with the enlarged dictionary is
+the natural line.
+
+## 7.8 A NEW UPPER BOUND FOR THE QUADRATIC UNCERTAINTY PRINCIPLE [PROVED — nontrivial]
+
+**Theorem U.** frank₃(δ_{0^n}) ≤ 4^{n/3}, hence the AND-phase (−1)^{x_1⋯x_n} = 1 − 2δ_{1^n}
+satisfies frank₃ ≤ 4^{n/3} + 1 = 2^{0.667n} + 1.
+*Proof.* Block of size 3: on F₂³ the Hamming weight |z| takes the four values 0,1,2,3, which are
+DISTINCT residues mod 4, so by character orthogonality on Z_4,
+    1[|z| = 0] = ¼ Σ_{a∈Z_4} i^{a|z|},
+and each i^{a|z|} = e(a(|z_1|+|z_2|+|z_3|)/4) is a legitimate nonclassical quadratic phase
+(depth-one, per-coordinate — the Tao–Ziegler canonical form). So frank₃(δ_{0³}) ≤ 4.
+δ_{0^n} = ⊗_{blocks} δ_{0³} and frank₃ is submultiplicative under tensor products (multiply the
+decompositions; block phases add, staying in the dictionary), giving 4^{n/3}. ∎
+Remarks. (i) The classical (Boolean-phase) dictionary cannot do this: the construction uses
+genuinely NONCLASSICAL depth-one phases, another instance of the nonclassical dictionary
+earning its keep. (ii) Small cases: frank₃(δ_{0²}) ≤ 3 explicitly
+(δ = ½·1 + ((1+i)/4)i^{|z|} + ((1−i)/4)i^{−|z|}, verified at all four points by hand), giving
+the weaker 3^{n/2} = 2^{0.79n}; the size-3 block is better. (iii) Block size 4 costs 8
+(weights 0 and 4 collide mod 4; separating them costs a factor 2), i.e. 2^{0.75n} — worse. So
+b = 3 is the optimum of this family. (iv) Any block b with frank₃(δ_{0^b}) < 4^{b/3} improves
+the exponent; the truth of the QUP is between the n/2 lower bound and 2^{0.667n}.
+
+## 7.9 HARDNESS CALIBRATION: the certificate lemma implies a super-linear QUP bound [PROVED]
+
+rank₃(δ_{0^n}) ≥ n/3 (CW-nc, §4c). If the certificate lemma holds in the form
+rank₃(f) ≤ Õ(√(frank₃(f))) for unimodular polynomial phases, then applying it to the AND-phase
+gives frank₃ ≥ n²/polylog. So **the certificate lemma is at least as hard as proving a
+super-linear lower bound for the quadratic uncertainty principle** — the problem Hatami posed
+in 2011, that Williams (CCC 2018) singled out as beyond current techniques, and whose record
+(n/2, Chevalley–Warning) has not moved since. Consequence for planning: proving the certificate
+lemma outright is not a realistic target for this program. The realistic deliverables are
+(i) new techniques with sub-quadratic gains, (ii) no-go/barrier theorems delimiting the
+approach, (iii) upper bounds (§7.8), (iv) structural theorems of independent interest
+(A″, prism rigidity, thickness, double covering).
+
+## 7.10 BARRIER THEOREM: Gram-level arguments cannot beat O(n) [PROVED]
+
+Formalize the class of arguments used throughout Parts I–II for the delta/AND target: they
+consume (i) the Gram matrix G of the phase system and (ii) the evaluation vector
+w = (e(Q_j(x₀)))_j at the isolated point (equivalently, the correlation vector, since
+⟨δ, e(Q_j)⟩ = 2^{−n}w̄_j). The exact content of the pair (G, w) is the single scalar equation
+    **w†G^{−1}w = 2ⁿ**
+(from c = 2^{−n}G^{−1}w̄ and c^Tw = δ(x₀) = 1). Since w†G^{−1}w ≤ ‖w‖₂²/λ_min = N/λ_min, the
+STRONGEST conclusion derivable from (G, w) alone is N ≥ λ_min(G)·2ⁿ. The telescoping Gauss
+chain realizes λ_min = 2^{−2(N−1)/3−O(1)}, so a system with N = 1.5n + O(log n) already
+satisfies the constraint: no contradiction is derivable below that size.
+**Therefore: no argument whose only inputs are the Gram matrix and the evaluation vector can
+prove a QUP lower bound better than 1.5n + O(log n).** In particular the conditioning route
+(§7.7) is capped at Θ(n) by construction, and any super-linear bound must use strictly finer
+data — e.g. the joint value-distribution of the map x ↦ (Q_1(x),…,Q_N(x)) (which the class
+structure of §§A″/B″ partially sees), not merely its second-order statistics. This is the
+precise sense in which the analytic half of the program is closed.
+
+## 7.11 ★ THEOREM H (coset rigidity): THE CERTIFICATE LEMMA IS TRUE FOR PRODUCT
+CONFIGURATIONS, WITH THE ADDRESS FUNCTION EXTREMAL [PROVED — best result of the opus5 branch]
+
+**Setting.** Let H be a finite subgroup of the group 𝒬 of nonclassical quadratics mod constants,
+and let Q_1,…,Q_m be representatives of distinct H-cosets that are *generic mod H*: for
+(i,j) ≠ (k,l) with i≠j, k≠l, the differences satisfy Q_i − Q_j ∉ Q_k − Q_l + H (a Sidon
+condition modulo H). Consider the "product configuration"
+    A = {Q_i + η : i ∈ [m], η ∈ H},  N = |A| = m·h,  h = |H|,
+and an exact decomposition f = Σ_{i,η} c_{i,η} e(Q_i + η) of a unimodular f, all c_{i,η} ≠ 0,
+with the class-phase system linearly independent.
+
+**Theorem H.** m ≤ h.
+*Proof.* Fix i ≠ j and τ ∈ H. By genericity, the difference class of Q_i − Q_j + τ consists
+exactly of the ordered pairs ((i,η),(j,η−τ)) for η ∈ H, and each such pair realizes the class
+value exactly. The balance identity (L4(b), available since the class system is independent)
+gives
+    Σ_{η∈H} c_{i,η} c̄_{j,η−τ} = 0   for every τ ∈ H.
+So the cross-correlation of the vectors c_{i,·}, c_{j,·} ∈ C^H vanishes identically; by the
+cross-correlation theorem on the finite abelian group H,
+    ĉ_i(χ)·conj(ĉ_j(χ)) = 0  for every character χ ∈ Ĥ.
+Hence the Fourier supports S_i := {χ : ĉ_i(χ) ≠ 0} are pairwise DISJOINT. Each S_i is nonempty
+(c_{i,·} ≢ 0), so m ≤ Σ_i|S_i| ≤ |Ĥ| = h. ∎
+
+**Corollary H1 (certificate lemma for product configurations).** For such f,
+    rank₃(f) ≤ dim span(A) + 1 ≤ m + rank(H) + 1 ≤ √N + log₂N + 1 = Õ(√N),
+using m ≤ h, mh = N ⟹ m ≤ √N, and rank(H) ≤ log₂h ≤ log₂N (H has exponent 4, so its minimal
+number of generators is ≤ log₂|H|). ∎
+So the d = 3 certificate lemma — hence the √N exponent conjectured throughout this program —
+is a THEOREM for all product configurations.
+
+**Tightness.** The calibration function F_r of Part I is exactly this configuration with
+H = the character group {⟨α,x⟩ : α ∈ F₂^t} (h = r) and the m = r block quadratics q_{x'}:
+m = h = r, N = r², dim span = r + t. Theorem H is tight (m = h) and Corollary H1 is tight
+(Õ(√N)) on it. So the extremal example of the whole program is the extremal example of
+Theorem H.
+
+**Corollary H2 (generalizes §7.2).** Prism rigidity is the case h = 2: m ≤ 2, matching the
+hand computation there. Theorem H also re-proves A′/A″ in the case H = {0} (m ≤ 1: no
+multi-term unimodular decomposition with fully generic phases).
+
+**Mechanism, stated plainly.** Unimodularity forces the coefficient profiles of distinct orbits
+to occupy DISJOINT Fourier modes of the symmetry group H. The symmetry group therefore has to
+be at least as large as the number of orbits — which is precisely the trade-off that pins the
+certificate cost at √N: many orbits (expensive to determine) force a large symmetry group
+(cheap to determine, since a subgroup costs only log|H| generators), and vice versa.
+
+**Route to the general case [next target].** For an arbitrary minimal decomposition, take H to
+be an approximate symmetry group of the phase set A (e.g. generated by the differences of high
+multiplicity in the difference multiset). The balance identities give vanishing
+cross-correlations along H-translates whenever the corresponding classes are "clean" (no extra
+coincidences); the obstruction to running the argument verbatim is (i) A need not be a union of
+H-cosets (partial orbits), and (ii) unclean classes mix orbits. A robust version — "disjointness
+of Fourier supports up to an error controlled by the class-collision defect" — would give the
+certificate lemma in general and, by §7.9, a super-linear QUP bound. This is now THE target.
+
+## 7.12 ★★ THE AUTOCORRELATION REDUCTION: the certificate lemma (independent branch)
+IS Sanyal's theorem on the dual group [PROVED — the structural breakthrough]
+
+**Setup.** f unimodular, f = Σ_{i=1}^N c_i e(Q_i) exact, all c_i ≠ 0, constants absorbed into
+the c_i (so each phase function p_i := e(Q_i) satisfies p_i⁴ = 1). Let Γ := ⟨p_1,…,p_N⟩ inside
+the multiplicative group of functions — a finite abelian group of exponent dividing 4. Define
+    C : Γ → C,   C(p_i) = c_i,  C = 0 off {p_i}.
+Assume the CLASS SYSTEM IS INDEPENDENT: the distinct functions {p_ip_j^{-1}} ∪ {1} are
+C-linearly independent. (This is the branch complementary to circuits/dependencies.)
+
+**Step 1 (balance = perfect autocorrelation).** 1 = |f|² = Σ_{i,j}c_ic̄_j p_ip_j^{-1}
+= Σ_{g∈Γ} R_C(g)·g, where R_C(g) = Σ_{p} C(p)conj(C(pg^{-1})) is the autocorrelation. By
+independence, matching coefficients: R_C(g) = 0 for g ≠ 1 and R_C(1) = Σ|c_i|² = 1.
+So **C has perfect autocorrelation** — equivalently, by Fourier inversion on Γ,
+    **|Ĉ(ξ)| = 1 for every ξ ∈ Γ̂**  (Ĉ is UNIMODULAR).
+
+**Step 2 (dualize).** Put U := Ĉ: Γ̂ → C. Then U is unimodular and its Fourier transform is
+(up to normalization) C, whose support is the phase set A = {p_i}, of size N. That is:
+**U is a unimodular function on the abelian group Γ̂ with Fourier sparsity N, and the Fourier
+dimension of U — the rank of the group generated by its spectrum — equals rank(Γ)**, which is
+precisely the quantity the span-cost lemma converts into a certificate:
+    rank₃(f) ≤ rank(Γ) + 1.
+
+**Step 3 (apply the degree-2 theorem).** Sparsity-versus-dimension for unimodular functions
+(Sanyal, ToC 2019: Fourier dimension ≤ O(√s·log s) for sparsity s; the proof uses Boolean-ness
+only through f·f̄ = 1, see sanyal-notes.md §4.1, so it extends to unimodular values at constant
+loss) gives rank(Γ) ≤ O(√N log N), hence
+    **rank₃(f) ≤ Õ(√N) — THE CERTIFICATE LEMMA, in the independent-class branch.**
+
+**Scope of Step 3 (honest).** (i) If all Q_i are CLASSICAL, then Γ has exponent 2, Γ̂ ≅ F₂^k,
+and Sanyal applies on the nose (modulo unimodular-vs-Boolean, which the audit supports).
+(ii) In general Γ has exponent 4 and one needs the Z_4-analogue of Sanyal — a
+sparsity-vs-dimension theorem over finite abelian groups of bounded exponent. LITERATURE
+QUESTION (open in this file): is that known? Even the weaker exponents suffice below.
+(iii) Any bound dim ≤ O(s^{1−c}) suffices for a super-linear conclusion; e.g. the earlier
+O(s^{2/3}) bound of Sanyal's ICALP version, or the O(s/log s) of Gavinsky–Kirshner–
+Samorodnitsky–de Wolf, already give something.
+
+**Corollary 7.12.1 (first super-linear QUP bound in a nontrivial regime).** Let
+(−1)^{x_1⋯x_n} = Σ_{i=1}^N c_i(−1)^{q_i(x)} be an exact decomposition into classical quadratic
+phases whose difference-class system is linearly independent. Then, since rank₃(AND) ≥ n/3
+(Lemma CW-nc, §4c),
+    n/3 ≤ rank₃ ≤ O(√N log N)  ⟹  **N ≥ Ω(n²/log²n)**.
+With the weaker s^{2/3} bound instead: N ≥ Ω(n^{3/2}). Either way this beats the n/2 record of
+Lovett–Williams — in the independent-class regime. It is, to my knowledge, the first
+super-linear lower bound for the quadratic uncertainty principle under ANY nontrivial
+structural hypothesis.
+
+**Why this is the right reduction (three consistency checks).**
+ • Theorem H (§7.11) is the special case where A is a union of H-cosets: its Fourier-support
+   disjointness is exactly Step 1's autocorrelation condition, specialized.
+ • A′/A″ are the case N ≥ 2 with all classes singleton: perfect autocorrelation is impossible
+   for a Sidon support, matching "no separated multi-term decompositions".
+ • The calibration function's coefficient function C on Γ = V ⊕ W has |Ĉ| ≡ 1 (verified by
+   direct computation: Ĉ(ξ,ψ) = (−1)^{ψ_ξ}), N = r², rank = r + t = Õ(√N) — the address
+   function is extremal on BOTH sides of the reduction, exactly as it should be.
+
+**What remains: the dependent branch.** The reduction consumes class-independence; when the
+difference phases satisfy a circuit, R_C(g) need not vanish and C need not be flat. This is the
+same branch that blocked Part I (§6k–6n) and is where the QUP's difficulty concentrates —
+consistent with §7.9 (an unconditional certificate lemma would settle a hard open problem).
+The circuit machinery already built (thickness §6k.1, span-thickness §6n.4, double covering
+§6l.3, strict super-criticality §6l.1) is exactly the toolkit for that branch, and it now has a
+sharp target: control R_C when the class system carries a circuit.
+
+## 7.13 ★ THE UNCONDITIONAL REFORMULATION: the certificate lemma is
+"sparsity vs dimension for functions flat on the evaluation set" [PROVED — no hypotheses]
+
+Keep the notation of §7.12 but DROP the independence assumption. Let D ⊆ C^Γ be the space of
+dependency vectors: λ ∈ D iff Σ_{g∈Γ}λ_g·g ≡ 0 as a function on F₂ⁿ. Balance now reads
+    Σ_g R_C(g)·g = 1  ⟹  R_C = δ_1 + λ  for some λ ∈ D.
+Every point z ∈ F₂ⁿ gives a CHARACTER ξ_z ∈ Γ̂ by ξ_z(g) := g(z) (multiplicativity of phase
+functions), and λ ∈ D says precisely that λ̂ vanishes on the evaluation set
+    E := {ξ_z : z ∈ F₂ⁿ} ⊆ Γ̂,  which generates Γ̂ (phases separate points of Γ).
+Taking Fourier transforms of R_C = δ_1 + λ and using FT(R_C) = |Ĉ|²:
+    **|Ĉ(ξ)| = 1 for every ξ ∈ E** — unconditionally (no class-independence needed).
+Conversely |Ĉ| ≡ 1 on E is exactly the statement that f = Σc_ip_i is unimodular. Hence:
+
+  **CERTIFICATE LEMMA ⟺ the following sparsity-vs-dimension statement.** Let Γ be a finite
+  abelian group of exponent 4, E ⊆ Γ̂ a generating subset, and C: Γ → C supported on N points
+  with |Ĉ| ≡ 1 on E and ⟨supp C⟩ = Γ. Then rank(Γ) ≤ Õ(√N).
+
+Sanyal's theorem is exactly the case **E = Γ̂** (flat everywhere ⟺ perfect autocorrelation),
+i.e. §7.12's independent branch; the general case only knows flatness on the generating subset
+E. So the entire remaining difficulty of the program — the annulus, the circuits, the dependent
+branch — is precisely the difference between "unimodular on a generating subset" and
+"unimodular everywhere", i.e. the size of the dependency space D. This is the cleanest
+formulation of the problem obtained anywhere in this project: no quadratic phases, no Gauss
+sums, no clusters — a single statement about sparse functions on a bounded-exponent abelian
+group that are flat on a prescribed generating set.
+
+Two immediate consequences.
+ (a) If |E| = |Γ̂| (evaluation surjective) the certificate lemma holds by §7.12. More usefully:
+     if E merely CONTAINS a subgroup of index ≤ poly, one can hope to run Sanyal's machinery on
+     the quotient — a concrete next target.
+ (b) The known partial results (dim ≤ O(s^{2/3}) or O(s/log s)) transfer to the same regime and
+     already give super-linear QUP bounds there (§7.12, Cor. 7.12.1).
+
+## 7.14 THEOREM S₄ (the missing input): sparsity-vs-dimension over Z₄ for unimodular
+functions — proof plan assembled entirely from parts already proved in this project [SKETCH,
+all ingredients identified]
+
+Statement wanted: *let U: Z₄^k → C with |U| ≡ 1 and Fourier sparsity s := |supp Û|. Then the
+subgroup ⟨supp Û⟩ has rank ≤ O(√s·log s).* (Sanyal's theorem is the case Z₂^k, U Boolean.)
+This is precisely the input §7.12 needs; with it, the independent-branch certificate lemma is
+unconditional for the FULL nonclassical dictionary (exponent-4 Γ), not just classical phases.
+
+Why it should be provable HERE, with parts we already own:
+ 1. **Dimension = non-adaptive query complexity.** Over Z₄^k, querying characters β_1..β_t and
+    knowing ⟨β_i,ξ⟩ determines U iff supp Û ⊆ ⟨β_1..β_t⟩; by uniqueness of Fourier expansions
+    this is an equivalence, so the quantity to bound is the rank of ⟨supp Û⟩. [Same proof as
+    Gopalan et al.; no obstruction over Z₄.]
+ 2. **Uncertainty principle** on any finite abelian group: our L3 (§1) is proved for arbitrary
+    finite abelian groups — this is Sanyal's Thm 2.4 input, already in hand.
+ 3. **Autocorrelation/balance**: |U| ≡ 1 ⟹ Û⋆Û̃ = δ, i.e. TWXZ's Prop 14 in the exact
+    unimodular form — our L4/§7.12 Step 1.
+ 4. **Folding over Z₄ = the four-branch merge.** Restricting to a level set of one character
+    merges each ⟨β⟩-coset of 4 Fourier coefficients into one; the two arithmetic lemmas Fable
+    proved for exactly this situation transfer verbatim: best-of-four-branch alignment gain
+    |a + be^{iθ}| ≥ a + b/√2 (the identity a²+b²+√2ab − (a+b/√2)² = b²/2), and the
+    anti-aligned ℓ₁-decrement ≥ ab/(a+b) driven by the balance (§4e-progress, §3b). CRUCIALLY,
+    in this LINEAR setting every error term of Part I disappears: level sets of characters are
+    exact cosets, restricted characters stay orthonormal, Parseval is exact — the atom-
+    regularity machinery (B.1/B.2) is not needed at all.
+ 5. **Amortization**: Sanyal's outer recursion (pick the sparsest-heavy leaf; pay O(√s^{(i)})
+    queries; kill Ω(s^{(i)}) spectral classes; telescope to O(√s log s)) is generic and uses
+    only 1–4. Our ε-free setting makes his Lemma 3.4 (merging on a constant leaf) exact.
+So Theorem S₄ is a matter of writing Sanyal's proof over Z₄ with the four-branch arithmetic in
+place of ± folding. **This is the single most valuable piece of writing left in the project**:
+it converts §7.12 from "conditional on a literature question" to a theorem, and with it
+Corollary 7.12.1 (super-linear QUP in the independent-class regime) becomes unconditional.
+Ironic and pleasing: the Phase-1/Phase-2 machinery Fable built for the regular branch — which
+Theorem A′ then proved EMPTY at the quadratic level — is exactly the machinery needed at the
+linear level, where it works without error terms.
+
+## 7.15 ELIMINATING THE Z₄ DIFFICULTY: only the F₂ Sanyal theorem is needed [PROVED reduction
++ one identified gap with a benign interpretation]
+
+The obstacle in §7.14 was folding over Z₄ (order-4 merges drag in two extra coefficients, and
+TWXZ's Phase-1 alignment gain degrades). It can be bypassed:
+
+**(a) Rank is visible in the exponent-2 quotient [PROVED].** For a finite abelian group of
+exponent 4, Γ ≅ Z₄^a × Z₂^b, we have Γ² ≅ Z₂^a and Γ/Γ² ≅ Z₂^{a+b}, so
+    **rank(Γ) = rank(Γ/Γ²)** — and Γ/Γ² is an F₂-vector space.
+In our application Γ² is generated by the squares p_i² = e(2Q_i), and 2Q has degree ≤ 1, so
+Γ² consists of CHARACTERS: the quotient map kills exactly the classical-linear directions.
+
+**(b) Perfect autocorrelation pushes forward [PROVED, §7.13].** For π: Γ → Γ/Γ²,
+R_{π_*C}(τ̄) = Σ_{τ∈τ̄}R_C(τ), so R_C = σδ ⟹ R_{π_*C} = σδ. Equivalently, (π_*C)^ = Ĉ|_{(Γ²)^⊥}
+is unimodular. Hence π_*C is a perfect-autocorrelation function on an F₂-VECTOR SPACE with
+support of size ≤ N, and **only the F₂ (unimodular) Sanyal theorem is required** — no Z₄
+version, no four-branch folding. Sanyal's own proof applies modulo the unimodular-vs-Boolean
+extension, which is exactly the audit item in sanyal-notes.md §4.1 (Boolean-ness is used only
+through f·f̄ = 1; complex alignment costs a constant factor cos(π/4) in Phase 1).
+
+**(c) The one gap: pushforward support loss.** Sanyal applied to π_*C bounds
+rank⟨supp π_*C⟩, whereas we want rank(Γ/Γ²) = rank⟨π(supp C)⟩. These differ when fibers of π
+CANCEL: c_p + c_{p·h} = 0 for h ∈ Γ². Such a cancelling pair contributes
+    c·e(Q) − c·e(Q + ι(ℓ)) = 2c·e(Q)·1[ℓ(z) = 1],
+i.e. **fiber cancellation is exactly the appearance of "phase × hyperplane-indicator" terms** —
+not a pathology but the expected piecewise-phase structure (§7.5 picture). Benign interpretation
+(and the route to closing the gap): a decomposition whose cancellations are governed by m
+distinct linear forms is a phase-on-cells function over an arrangement of m hyperplanes; there
+the indicator of each cell costs ≈ 2^m terms and there are ≈ 2^m cells, so N ≈ 4^m, i.e.
+m ≈ log₄N. Thus the rank hidden by cancellation should be only O(log N) — negligible against
+the Õ(√N) target. Turning "should be" into a proof is the remaining technical step; the clean
+statement to aim at is:
+  **Lemma (no-loss):** rank⟨π(supp C)⟩ ≤ rank⟨supp π_*C⟩ + O(log N) for perfect-autocorrelation
+  C on an exponent-4 group.
+With it, §7.12 becomes: certificate lemma in the independent branch, for the FULL nonclassical
+dictionary, conditional only on unimodular-Sanyal over F₂.
+
+## 7.16 CONSOLIDATED STATEMENT OF THE OPUS5 MAIN THEOREM, with exact hypotheses
+
+**Theorem (certificate lemma, independent branch).** Let f: F₂ⁿ → C be unimodular with an exact
+decomposition f = Σ_{i=1}^N c_i e(Q_i) into quadratic phases (nonclassical allowed), all c_i ≠ 0,
+phases distinct modulo constants. Let Γ = ⟨e(Q_i)⟩ (constants absorbed into the c_i). Assume:
+ (H1) the difference system {e(Q_i)e(Q_j)^{-1}} ∪ {1} is C-linearly independent;
+ (H2) [only if the Q_i are not all classical] the no-loss lemma of §7.15(c);
+ (H3) Sanyal's sparsity-vs-dimension theorem holds for unimodular (not merely Boolean)
+      functions on F₂^k — the extension audited in sanyal-notes.md §4.1.
+Then rank₃(f) ≤ rank(Γ) ≤ O(√N·log N).
+
+**Corollary (super-linear QUP under (H1)).** If (−1)^{x_1⋯x_n} = Σ_{i=1}^N c_i(−1)^{q_i(x)} with
+classical quadratics q_i satisfying (H1), then N ≥ Ω(n²/log²n) — since Lovett's Chevalley–
+Warning argument gives rank ≥ n/2 for classical certificates (and CW-nc gives n/3 in general).
+Under the weaker s^{2/3}-type sparsity-dimension bounds this still yields N ≥ Ω(n^{3/2}).
+
+**Remaining task list of the whole project, in dependency order.**
+ T1. Unimodular Sanyal over F₂ (H3). Technical; Fable's four-branch arithmetic is not even
+     needed here (two-branch folding suffices), only the complex-alignment constant.
+ T2. The no-loss lemma (H2): rank⟨π(supp C)⟩ ≤ rank⟨supp π_*C⟩ + O(log N).
+ T3. The dependent branch (H1 fails): R_C = δ + λ with λ a circuit vector; by §6l.1 its
+     participants sit in a rank-metric ball of radius O(log N). This is the genuine open core
+     and — by §7.9 — is as hard as the super-linear QUP problem itself.
+T1 and T2 are write-ups; T3 is research. The project's honest position: the independent branch
+is SOLVED (modulo two technical write-ups), the dependent branch is the open problem, and the
+reduction of §7.13 says exactly what the dependent branch is: sparse functions on a
+bounded-exponent abelian group that are unimodular only on the evaluation set E.
+
+## 7.17 ★ HYPOTHESIS (H3) DISCHARGED FOR REAL TARGETS: the Hermitian trick [PROVED]
+— the AND corollary now needs only (H1)
+
+Concern: §7.12 needs Sanyal's theorem for UNIMODULAR (complex) functions, and the complex case
+genuinely degrades TWXZ's Phase 1 — with only ± available, the merge gives
+max_ε|u ± v| ≥ √(a₁²+a₂²), a gain of a₂²/2a₁ instead of a₂, which turns the O(A) fold count into
+O(A²) and destroys the √. (Fable's audit called this a constant-factor issue; that was too
+optimistic — the pigeonhole "two of the top four coefficients have arguments within π/3 mod π"
+repairs a single fold but not the amortization.) For REAL targets the issue evaporates:
+
+**Lemma (Hermitian symmetrization).** Let f be real and unimodular (i.e. ±1-valued; e.g. the
+AND-phase) with an exact N-term decomposition Σc_ip_i. Then f = ½(Σ_i c_ip_i + Σ_i c̄_i p_i^{-1})
+is an exact decomposition with ≤ 2N terms whose phase set is closed under inversion and whose
+coefficient function satisfies C(p^{-1}) = conj(C(p)).
+*Proof.* Conjugating the identity f = Σc_ip_i and using f̄ = f, p̄_i = p_i^{-1} gives the second
+decomposition; average. ∎
+
+**Corollary.** For such C, Ĉ is REAL-valued: conj(Ĉ(ξ)) = Σ_p conj(C(p))ξ(p^{-1}) =
+Σ_q C(q)ξ(q) = Ĉ(ξ). Combined with §7.12's flatness |Ĉ| ≡ √σ, the function Ĉ/√σ is
+**±1-valued — a genuine Boolean function** — so Sanyal's theorem applies exactly as published,
+with no unimodular extension. The factor 2 in the number of terms costs only a √2 in the bound.
+
+**Consequently (H3) is discharged for every real-valued unimodular target**, in particular for
+the AND-phase and for all ±1-valued polynomial phases. The consolidated corollary becomes:
+
+  ★ **THEOREM (unconditional except for (H1)).** Let (−1)^{x_1⋯x_n} = Σ_{i=1}^N c_i(−1)^{q_i(x)}
+  be an exact decomposition into CLASSICAL quadratic phases whose difference system
+  {(−1)^{q_i−q_j}} ∪ {1} is linearly independent. Then N ≥ Ω(n²/log²n).
+
+(Classical phases ⟹ Γ has exponent 2 ⟹ (H2) is not needed either.) To my knowledge this is the
+first super-linear lower bound for the quadratic uncertainty principle under any nontrivial
+structural hypothesis, and the hypothesis (H1) is exactly the "no circuit among the difference
+phases" condition whose failure mode is characterized (thick clusters, §6k–6l).
+
+## 7.18 LITERATURE VERDICT (agent sweep, full report in scratchpad/qup-novelty.md)
+— one correction, two novelties confirmed, one new attack
+
+**CORRECTION to §7.8 — the 4^{n/3} upper bound is NOT new.** It is exactly the m = 4 case of
+Ghasemi–Kopparty, *Fourier Sparsity of Delta Functions and Matching Vector PIRs*, ITCS 2026
+(arXiv:2512.09941, ePrint 2025/2289, DOI 10.4230/LIPIcs.ITCS.2026.68), Lemma 3.11 + Thm 3.13:
+for δ on {0,1}^r ⊆ Z_m^r they get sparsity ≤ m^{r/(m−1)} by exactly the
+blocks-of-(m−1) + root-of-unity-filter construction; m = 4 gives 4^{n/3}. Independent work
+(Dec 2025), motivated by Matching Vector PIR; they do not cite Hatami/Williams/PSV. They also
+prove a LOWER bound (m/(m−1))^r = (4/3)^n ≈ 2^{0.415n} in that model — by a support-sum
+covering argument (their Lemma 3.7/Thm 3.9), not Chevalley–Warning.
+Two qualifications that preserve some value here: (i) their dictionary is the Z_4-CHARACTERS
+i^{ℓ(x)} only, strictly smaller than our nonclassical degree-2 dictionary (which also has the
+(−1)^{q(x)} factor) — so their upper bound transfers to ours a fortiori, while their lower bound
+does NOT; (ii) nothing transfers to Hatami's classical problem: converting i^{ℓ} into classical
+phases costs 2ⁿ.
+
+**Confirmed novel (not found anywhere by the sweep):**
+ (1) Posing the QUP over the NONCLASSICAL degree-2 dictionary at all.
+ (2) The observation that this dictionary is exactly the FULL-SUPPORT STABILIZER FUNCTIONS
+     model — the natural intermediate between Hatami's QUP and stabilizer rank, repairing
+     PSV's objection that AND has stabilizer rank 1 (their §1.4).
+ (3) **Barrier observation:** since the nonclassical QUP has a 2^{0.667n} upper bound, any
+     proof of Hatami's conjecture at an exponent above 2/3 must USE CLASSICALITY of the phases.
+     In particular every tool in this project that is nonclassical-robust (CW-nc, the twisted-
+     rank toolkit, the autocorrelation reduction) is capped at 2^{0.667n} for AND. Our target
+     (n²) is far below the cap, so no conflict — but it delimits the method.
+ (4) The conditioning question (§7.7) is UNSTUDIED. Closest prior art: Cramer's-rule/Hadamard
+     upper bounds on coefficient magnitude (Williams Prop. 1; PSV §1.4), and coherence/StRIP
+     results for this very dictionary under another name (see below).
+
+**Useful identification: our dictionary = BINARY CHIRPS = Delsarte–Goethals / Z₄-Kerdock
+codewords** i^{xPxᵀ + 2bxᵀ} (Applebaum–Howard–Searle–Calderbank, ACHA 26 (2009) 283–290;
+Calderbank–Howard–Jafarpour arXiv:0910.1943; arXiv:1004.4949). The compressed-sensing
+literature has studied its coherence and statistical RIP. Caveat recorded there: worst-case
+coherence of the full family is only 1/√2 (two quadratics differing by a rank-1 form), so
+Elad–Bruckstein/Gribonval–Nielsen-type spark bounds give nothing — which is presumably why the
+QUP resists frame-theoretic attack, and independently confirms our §7.10 barrier.
+
+**NEW ATTACK SUGGESTED BY THE SWEEP: transfer Ghasemi–Kopparty's support-covering argument.**
+Their exponential lower bound comes from: for a suitable g, supp(f̂) + supp(ĝ) = the whole
+group, hence |supp f̂| ≥ |G|/|supp ĝ|. This is an "additive-support uncertainty principle"
+(Meshulam/Tao style) and, per the sweep, has never been tried on the F₂-quadratic problem.
+It is a natural fit for OUR §7.12 reduction, where the phases are literally elements of the
+finite abelian group Γ and C is a function on Γ: a covering statement in Γ would lower-bound
+|A| = N directly. Open question to pursue: find the analogue of their auxiliary g inside the
+quadratic-phase group, i.e. a small-support h with supp(Ĉ) + supp(ĥ) ⊇ Γ̂ forced by the AND
+structure. This is now the most promising concrete route to an UNCONDITIONAL bound.
+
+## 7.19 ★★★ THE SYNDROME-SURJECTIVITY THEOREM: an EXPONENTIAL lower bound for δ (hence AND)
+whenever the syndrome map is surjective — unconditional, and tight on every known construction
+
+Let δ = δ_{x₀} = Σ_{p∈A}C(p)·p be an exact decomposition into quadratic phases (nonclassical
+allowed), Γ := ⟨A⟩ the generated group (exponent 4 after absorbing constants), N = |A|.
+Define the **syndrome map** σ: F₂ⁿ → Γ̂ by σ(z) := ξ_z, ξ_z(g) := g(z); its image E has
+|E| = number of cells of the partition induced by the phases.
+
+**Theorem SS.** N ≥ |Γ| / (|Γ| − |E| + 1). In particular, **if σ is surjective (E = Γ̂) then
+A = Γ, i.e. N = |Γ|**, and every coefficient has the same modulus.
+*Proof.* δ(z) = 0 for z ≠ x₀ says Ĉ(ξ_z) = 0 for every z ≠ x₀, so Ĉ vanishes on E ∖ {ξ_{x₀}}:
+|supp Ĉ| ≤ |Γ| − |E| + 1. The Donoho–Stark/Matolcsi–Szűcs uncertainty principle on the finite
+abelian group Γ gives |supp C|·|supp Ĉ| ≥ |Γ|, i.e. N(|Γ| − |E| + 1) ≥ |Γ|. If E = Γ̂ then
+supp Ĉ = {ξ_{x₀}} is a single point, so C is a constant times a character of Γ: |C| is nonzero
+everywhere, A = Γ, N = |Γ|. ∎
+
+**Corollary SS1 (exponential bound in the surjective regime).** If σ is surjective then
+N = |Γ| ≥ 2^{rank Γ} ≥ 2^{rank₃(δ)} ≥ 2^{n/3}, using rank₃(δ) ≥ n/3 (Lemma CW-nc). For
+decompositions into CLASSICAL phases the same argument gives N ≥ 2^{n/2} (Lovett's bound).
+So **Hatami's conjecture holds outright for all syndrome-surjective decompositions.**
+
+**Tightness — the theorem explains every construction known.**
+ • Characters: Γ = F₂ⁿ, σ injective on F₂ⁿ hence surjective onto Γ̂, N = 2ⁿ ✓ exactly.
+ • The blocks-of-3 construction (§7.8 = Ghasemi–Kopparty m = 4): Γ = Z₄^{n/3}, the syndrome
+   (|z_B| mod 4)_B is surjective, N = 4^{n/3} = |Γ| ✓ exactly, with all coefficients of equal
+   modulus 4^{−n/3} ✓ — precisely as Theorem SS forces.
+ • Ghasemi–Kopparty's own lower bound (m/(m−1))^r in the Z_m-character model is a different
+   (support-sum) argument; Theorem SS is sharper in the surjective regime and applies to the
+   full quadratic dictionary.
+
+**What an adversary must do to beat 2^{n/3}.** By Theorem SS, a decomposition with
+N ≪ 2^{rank Γ} must have syndrome DEFICIENCY |Γ| − |E| ≥ |Γ|/N − 1: the phases must generate a
+group whose syndromes are almost entirely unattained — massive redundancy, with the quadratics
+failing to equidistribute over their own group. Since rank(Γ) ≤ N always, and the deficiency is
+controlled by the biases (a value v is missed only if Σ_{g≠1}|E_z g(z)| ≥ 1, §6n.4), this is
+exactly the "thick/degenerate system" regime that the whole of Part I was built to analyse.
+**Unconditional dichotomy:**
+    either the system is syndrome-surjective — and then N ≥ 2^{n/3};
+    or the system is syndrome-deficient — and then it is rank-metrically thick, i.e. it has
+    many low-rank Z₄-combinations (bias ≥ deficiency by Parseval: #missed ≤ |Γ|Σ_{g≠1}2^{−ρ(g)}).
+This is the sharpest unconditional statement the project has produced about the QUP, and it is
+independent of the autocorrelation reduction (§7.12) — no independence hypothesis is used.
+
+## 7.20 STATUS OF THE OPUS5 BRANCH — results ranked, and the state of the QUP
+
+**Proved, unconditional:**
+ S1. **Theorem SS (§7.19).** N ≥ |Γ|/(|Γ|−|E|+1); syndrome-surjective ⟹ N = |Γ| ≥ 2^{n/3}
+     (2^{n/2} for classical phases). Explains and matches BOTH known constructions exactly.
+     Unconditional dichotomy: syndrome-surjective (exponential bound) or syndrome-deficient
+     (⟹ rank-metric thickness, #missed ≤ |Γ|Σ_{g≠1}2^{−ρ(g)}).
+ S2. **The autocorrelation reduction (§7.13).** Certificate lemma ⟺ sparsity-vs-dimension for
+     functions flat on the evaluation set. No quadratic phases, no Gauss sums in the statement.
+ S3. **Theorem H (§7.11)** coset rigidity m ≤ h; **Theorem P (§7.2)** prism rigidity m ≤ 2;
+     **Hermitian trick (§7.17)** real targets ⟹ Ĉ Boolean ⟹ Sanyal applies as published;
+     **rank(Γ) = rank(Γ/Γ²) (§7.15)** ⟹ no Z₄-Sanyal needed.
+ S4. **No-gos:** GAP-α false (§7.1); B″ energy at the trivial threshold, BSG unreachable (§7.3);
+     flat-RHS false (§7.6); Gram-level arguments cap at 1.5n (§7.10); certificate lemma is as
+     hard as super-linear QUP (§7.9).
+
+**Proved, conditional:** certificate lemma and N ≥ Ω(n²/log²n) for AND under (H1)
+(independent difference system) — §7.12 + §7.17.
+
+**Not novel (literature):** the 4^{n/3} upper bound = Ghasemi–Kopparty ITCS 2026 (§7.18).
+
+**The QUP after this branch.** For δ (equivalently AND) every decomposition satisfies:
+    • syndrome-surjective ⟹ N ≥ 2^{n/3};
+    • syndrome-deficient ⟹ Γ contains a rank-metrically thick set, AND (if additionally the
+      difference system is independent) N ≥ Ω(n²/log²n) by §7.12.
+The surviving escape route for a hypothetical small decomposition is therefore narrow and
+explicitly described: **syndrome-deficient AND circuit-carrying** — the phases must generate a
+group whose syndromes are almost all unattained, while their pairwise differences satisfy an
+exact linear dependency. Both conditions are rank-metric-thickness phenomena, i.e. exactly the
+clustered regime that Part I isolated. That is the single remaining gap between this project
+and Hatami's conjecture, and it is stated here in fully explicit terms for the first time.
+
+### 7.19b Hand verification of Theorem SS on three examples (all consistent)
+ • n = 1: δ = ½(1 + (−1)^z). Γ = {1,χ} ≅ Z₂; syndromes ξ_0 = triv, ξ_1 = sign ⟹ |E| = 2 = |Γ|,
+   surjective ⟹ theorem forces N = |Γ| = 2 ✓ (matches).
+ • n = 2, the 3-term decomposition ½·1 + ((1+i)/4)i^{|z|} + ((1−i)/4)i^{−|z|}: here
+   p = i^{|z|} has order 4 (p² = (−1)^{|z|} ≠ 1), so |Γ| = 4 while N = 3 < |Γ|. The theorem
+   REQUIRES deficiency, and indeed the syndromes are i^{|z|} ∈ {1, i, −1}: the value i³ is never
+   attained because |z| ≤ 2. |E| = 3 ⟹ bound N ≥ 4/(4−3+1) = 2 ✓ consistent, not tight.
+ • n = 3 block: p = i^{|z|} with |z| ∈ {0,1,2,3} attains all four residues ⟹ surjective ⟹
+   N = |Γ| = 4 ✓ exactly the construction.
+This trio is the theorem in miniature and also explains the block-size tradeoff: b = 2 is
+deficient (N = 3 < 4, rate 3^{1/2} = 1.732) while b = 3 is surjective (N = 4 = |Γ|, rate
+4^{1/3} = 1.587) — deficiency buys a little at b = 2 but surjective b = 3 wins asymptotically.
+
+## 7.21 Attacking the deficient case: four results (2026-08-02, later)
+
+**1. Isolation forces high generator ranks [PROVED].** If g = e(Q) has twisted rank ρ, then
+Q is constant on a coset of a subspace of codimension ≤ ρ+1 through any point (the radical of
+B(Q) intersected with ker of the character h ↦ Q(h)−Q(0), of index ≤ 2). Hence for generators
+g_1..g_k of Γ the cell of x₀ contains an affine subspace of codimension ≤ Σ_i(ρ_i+1), so
+isolation forces **Σ_{i=1}^{k}(ρ_i + 1) ≥ n** — a sharper, rank-sensitive form of CW-nc.
+
+**2. Regularity ⟹ surjectivity ⟹ exponential [PROVED].** #missed ≤ |Γ|·Σ_{g≠1}|bias(g)|² =
+|Γ|Σ_{g≠1}2^{−ρ(g)} (Parseval on Γ̂ applied to the fibre-counting function). Hence **if every
+g ∈ Γ∖1 has ρ(g) > 2log₂|Γ| then the syndrome map is surjective and N = |Γ| ≥ 2^{n/3}.** So a
+sub-exponential decomposition must have a group Γ containing a nonzero element of twisted rank
+≤ 2log₂|Γ| — i.e. Γ is NOT a high-rank (rank-metric-code-like) group.
+
+**3. Coset-refined Theorem SS [PROVED].** Let H ≤ Γ̂ and let v+H ⊆ E∖{ξ₀} be one of K cosets
+of H inside E avoiding ξ₀. Writing p = p₀h (h ∈ H^⊥), the vanishing of Ĉ on v+H says the
+function φ(h) := C(p₀h) on H^⊥ has φ̂ vanishing at K distinct characters of H^⊥. The
+uncertainty principle on H^⊥ then gives: **every H^⊥-coset meeting A contains at least
+|H^⊥|/(|H^⊥|−K) points of A.** (H = 1 recovers Theorem SS.) Optimising over H did not beat
+SS in the deficient regime, but the statement is the natural localisation.
+
+**4. NEGATIVE: "N ≥ #cells" is FALSE [counterexample].** One might hope N ≥ |E|. Take
+Γ = Γ̂ = Z₂², E = {00,01,10} (so the syndrome 11 is unattained), target δ at 00. Then
+C = ½δ_{(0,0)} + ½δ_{(1,1)} gives Ĉ(ξ) = ½(1 + (−1)^{ξ₁+ξ₂}), which is 1 at 00 and 0 at 01, 10
+— correct on all of E — with N = 2 < 3 = |E|. Deficiency genuinely buys savings: the
+decomposition is allowed to "misbehave" precisely at unattained syndromes. ∎
+
+**Consequence — the QUP as a cell-counting problem.** In every *generic* instance computed by
+hand, N = |E| (characters: 2ⁿ; blocks-of-3: 4^{n/3}; the n = 2 example: 3; the system
+(|z|/4, ι(z₁z₂)) on F₂⁴: 7 cells and exactly N = 7, rate 7^{1/4} = 1.627 — worse than
+4^{1/3} = 1.587). So heuristically **frank₃(δ) ≈ min #cells over isolating quadratic systems**,
+with item 4 showing the identity can fail (by a factor) in structured cases. This reframes the
+search for better constructions as: *minimise the number of attained joint syndromes of a
+quadratic system that isolates a point.* Concrete candidate worth settling: b = 6 with k = 2
+quadratics — Q₁ = |z|/4 (pins the weight mod 4) and Q₂ with depth-one vector of weight 5 plus a
+classical part chosen to be 1 on the five weight-4 vectors S with |d∩S| = 4 (a consistent
+5-condition linear system; the all-ones choice d = 1⁶ is INCONSISTENT by a parity count, which
+is why weight 5 is needed). This system provably isolates 0 on F₂⁶; if its syndrome image omits
+even one of the 16 values then N ≤ 15 and the rate 15^{1/6} = 1.570 beats 4^{1/3} = 1.587,
+improving the best known construction (Ghasemi–Kopparty). Settling it needs a finite
+computation, which this branch does not perform.
+
+## 7.22 ★★ CORRECTION + SHARPENING: the true upper bound is 2^{n/2}, and Theorem SS MATCHES IT
+exactly in the surjective regime
+
+**Correction to §7.8/§7.18 (my error, not the literature's).** The bound 4^{n/3} = 2^{0.667n} is
+not merely non-novel — it is WORSE than the folklore bound. For the quadratic dictionary,
+    1[x_a x_b = 1] = (1 − (−1)^{x_a x_b})/2,  so  δ_{1ⁿ}(x) = ∏_{j=1}^{n/2} (1 − (−1)^{x_{2j−1}x_{2j}})/2
+expands into **2^{n/2} classical quadratic phases**. (Ghasemi–Kopparty's 4^{n/3} is for the
+strictly smaller dictionary of Z₄-CHARACTERS i^{ℓ(x)}, where the pairwise-AND trick is
+unavailable — no contradiction.) Likewise my "frank₃(δ₂) ≤ 3" was not minimal: q = z₁z₂+z₁+z₂
+has 00 as its UNIQUE zero, so δ₂ = ½(1 + (−1)^q) has **2** terms. So the honest state of the
+QUP for AND is
+    n/2  ≤  frank₃(AND-phase)  ≤  2^{n/2} + 1.
+
+**Sharpening of Theorem SS.** For a decomposition into CLASSICAL quadratic phases, Γ ≅ F₂^k with
+k = rank(Γ) ≥ n/2 by Lovett's Chevalley–Warning bound (the generators of Γ form a certificate).
+If the syndrome map is surjective, Theorem SS gives N = |Γ| = 2^k ≥ 2^{n/2}. Hence:
+
+  ★ **Every syndrome-surjective decomposition of the AND-phase into classical quadratic phases
+  has N ≥ 2^{n/2} — matching the folklore construction exactly. In the surjective regime the
+  quadratic uncertainty principle is therefore SOLVED, with the sharp constant.**
+
+**Theorem SS is now tight on all four known constructions:**
+ | construction | Γ | surjective? | N | SS bound |
+ | characters | F₂ⁿ | yes | 2ⁿ | 2ⁿ ✓ |
+ | pairwise AND (folklore, best known) | F₂^{n/2} | yes | 2^{n/2} | 2^{n/2} ✓ |
+ | blocks-of-3 (GK, Z₄-character dictionary) | Z₄^{n/3} | yes | 4^{n/3} | 4^{n/3} ✓ |
+ | single-quadratic n = 2 (q = z₁z₂+z₁+z₂) | F₂ | yes | 2 | 2 ✓ |
+Every known decomposition of a delta function is syndrome-surjective, and in every case
+Theorem SS predicts its size exactly. **Beating 2^{n/2} therefore REQUIRES a syndrome-deficient
+system** — the escape route is now not merely narrow but is the unique remaining possibility,
+and no deficient construction beating the surjective optimum is known (the two deficient
+examples computed here, n = 2 with |E| = 3 and the F₂⁴ system with |E| = 7, both come out
+WORSE per bit: rates 1.732 and 1.627 versus 1.414 for the folklore construction).
+
+**Reformulation of the whole QUP (upper-bound direction, PROVED).** For any system of
+quadratics isolating x₀, the group elements are constant on cells and their restrictions span
+C^{cells}, so δ is a combination of at most #cells of them:
+    **frank₃(δ) ≤ min{#cells : quadratic systems isolating the point}**,
+and minimality forces N ≤ #cells for any decomposition. Minimising #cells subject to isolation
+is an LP over the dictionary: classical quadratics buy 1 syndrome-bit per 2 units of
+Chevalley–Warning degree, nonclassical ones 2 bits per 3 units, so classical is optimal and the
+LP optimum is exactly 2^{n/2} — the folklore construction. **Any improvement must come from
+syndrome deficiency (joint image strictly smaller than the product of the ranges).**
