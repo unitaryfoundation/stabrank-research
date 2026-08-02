@@ -252,6 +252,28 @@ $N\ge\varepsilon^{-2}/2$; or the phase system is rank-metrically thick in the se
 phases sharing one quadratic part, the second alternative is the ``stabilizer-like'' regime.
 \end{corollary}
 
+\begin{theorem}[Thickness is forced; the dichotomy is circular]\label{thm:T}
+Every exact decomposition of a magic phase with $N<\varepsilon^{-2}/2$ is thick: some $p_i$
+satisfies $\sum_{j\ne i}2^{-\rho(p_ip_j^{-1})/2}\ge1-N\varepsilon^{2}=1-o(1)$.
+\end{theorem}
+\begin{proof}
+If every row sum of $|G_{\mathrm{off}}|$ were $<1/2$, then $\lambda_{\min}>1/2$, so
+$\sigma<2$ and \cref{thm:X} would force $N\ge\varepsilon^{-2}/2$. Quantitatively \cref{thm:X}
+gives $\sigma\ge\varepsilon^{-2}/N$, hence $\lambda_{\min}\le N\varepsilon^2$ and
+$\|G_{\mathrm{off}}\|_{\mathrm{op}}\ge1-N\varepsilon^2$, which is at most the largest absolute
+row sum.
+\end{proof}
+
+\begin{remark}
+\cref{thm:T} shows the first alternative of \cref{cor:dich} is empty below the exponential
+threshold: a non-thick decomposition can exist only when $N\ge\varepsilon^{-2}/2$ already, so
+proving non-thickness is logically equivalent to the exponential bound rather than a route to
+it. This is consistent with every decomposition we know: the character expansion has all
+differences of twisted rank $0$; and the block construction $f=\prod_Be(|x_B|/8)$, with each
+three-qubit block expanded in the four phases $i^{a|x_B|}$ --- which gives the best upper
+bound we are aware of, $N\le4^{n/3}$ --- has row sums $(2+2^{-1/2})^{n/3}-1$.
+\end{remark}
+
 \begin{remark}[Calibration]
 The mechanism of \cref{thm:X} is folklore in the qubit setting: since every stabilizer state
 has exponentially small overlap with $|T\rangle^{\otimes n}$, an exponential bound follows
