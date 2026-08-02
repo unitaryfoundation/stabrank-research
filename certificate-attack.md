@@ -2266,3 +2266,30 @@ each coefficient-free: (H1) class independence; (SURJ) syndrome surjectivity; (M
 mass M = O(|Γ|). All are instances of σ = O(1), and σ = (|E|+M)/|Γ| is exact. Deficiency of
 the syndrome map is once again the sole escape route — the same phenomenon Theorem SS
 isolated for delta targets (§7.19), now appearing for unimodular targets through σ.
+
+## 10.7 Attempts to remove the hypothesis (all recorded, all obstructed)
+
+ (a) **Restriction to a random subspace V (dim m).** f|_V is again a product magic phase
+     e(Σ_j|ℓ_j(y)|/8) and retains exponential decorrelation ε_V ≈ 2^{−min(m,n/2)/4}. If the
+     RESTRICTED system were syndrome-surjective we would get N ≥ N_V ≥ ε_V^{−2} = 2^{Ω(m)}
+     unconditionally. OBSTRUCTION: surjectivity requires |Γ_V| ≤ 2^m, while rank(Γ_V) can be
+     as large as N; for N > m/2 surjectivity is impossible. The trick therefore only
+     re-proves what it assumes. Recorded as a dead end.
+ (b) **U³-duality.** ‖e(P_T)‖_{U³} = (3/4)^{n/8} (the double derivative of |x|/8 is linear and
+     is constant only when h∘h' = 0), and quadratic phases have U³-dual norm 1, giving
+     ‖c‖₁ ≥ (4/3)^{n/8}. Via ‖c‖₁ ≤ √(Nσ) this yields Nσ ≥ (4/3)^{n/4} — WEAKER than
+     Theorem X's (4/3)^{n/2}. Recorded: the U³ route is subsumed.
+ (c) **Bounding M or σ intrinsically.** σ = v†G^{−2}v with v†G^{−1}v = 1 and |v_i| ≤ ε gives
+     λ_min ≤ ‖v‖² ≤ Nε² — i.e. ANY decomposition of a magic phase forces exponential
+     ill-conditioning; and this inequality is EXACTLY equivalent to Theorem X. So no further
+     information is extractable from second-order data. Combined with the chain construction
+     (λ_min ≤ 2^{−2N/3}), the unconditional ceiling of the whole σ-route is N = Θ(n).
+
+**Session verdict.** The Needed Theorem (S_p/S₄) is not needed and the paper is strictly
+stronger without it: conditional Ω̃(n²) → conditional EXPONENTIAL, under three alternative
+coefficient-free hypotheses (class independence; syndrome surjectivity; bounded off-syndrome
+mass), in ALL prime dimensions. What remains open is exactly the syndrome-deficient,
+circuit-carrying, ill-conditioned branch — the same object every route in this project has
+identified, now with the sharpest possible formulation: σ = (|E| + M)/|Γ| must be
+exponentially large, i.e. the formal extension of the decomposition to unrealized syndromes
+must blow up exponentially.
