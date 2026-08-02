@@ -2039,3 +2039,67 @@ from earlier this session, recorded as such. What survives: (A) the structural �
 (B) profile-matching rigidity (9.2's reformulation); (C) explicit-design counting (9.3) — the
 only currently-visible route past n². Next: develop (C)'s counting lemma; keep (A) as the
 bankable deliverable.
+
+### 9.4 Clarifying the structural n² deliverable + REVERSAL OF FLAG F5 [important upgrade]
+
+**What the structural n² write-up is and is not.** It is NOT an alternative proof of MT's
+unconditional theorem: (i) it lives in the full-support model (χ_full = frank₃(e(P_T)); lower
+bounds here do NOT imply bounds on true χ, since χ ≤ χ_full — and MT's own Thm 1.4 already
+gives an unconditional Ω̃(n²) for a full-support-model statement over qubits); (ii) our
+version is conditional on class-independence (H1). What it IS: a structural (Fourier/
+autocorrelation) mechanism explaining WHERE n² comes from — rank ceiling × sparsity-dimension
+— and the first n²-type statement over QUDITS (all odd p), where MT's method does not apply
+at all. Honest label for the paper: "a structural route to quadratic lower bounds for
+quadratic-phase decompositions of magic phases, in all prime dimensions, under class
+independence; unconditional framework theorems (autocorrelation reduction, SS, DT, H)".
+
+**FLAG F5 REVERSED.** Reviewing the complex-Sanyal gap for e(P_T) (not real ⟹ §7.17
+unavailable) I checked the Phase-1 arithmetic over Z₄ and Z_p: the complex-alignment
+degradation is an F₂-ONLY phenomenon (± folding, worst case perpendicular, quadratic-order
+gain). Over Z₄ the four-branch fold aligns within π/4 and Fable's proved identity
+|a + be^{iθ}| ≥ a + b/√2 (θ ≤ π/4) restores the LINEAR Phase-1 gain; over Z_p (odd), p-branch
+folding gives gain cos(π/p)·b ≥ b/2. So Opus's §7.14 plan (Theorem S₄: Sanyal over Z₄ for
+unimodular complex functions, four-branch folding) — which §7.15 retired — is in fact the
+RIGHT and necessary route for complex targets, and its hardest arithmetic (four-branch
+alignment, four-sector balance decrement ab/(a+b), exact unimodular autocorrelation) is
+ALREADY PROVED in this project (§3b, §6d, L3, L4). Correct division of labor:
+   real targets (AND) → §7.15+§7.17 quotient route, Sanyal as published;
+   complex targets (magic phases, qubit and qudit) → Theorem S₄/S_p, four/p-branch folding.
+Remaining writing for S₄/S_p: port TWXZ Phase 2 and Sanyal's amortization to Z₄/Z_p with the
+already-proved arithmetic. This is the single missing input for the structural n² paper.
+
+### 9.5 EXPLICIT-DESIGN COUNTING, first development: trajectories, ladders, and the
+inverted no-go [program + first posed lemma]
+
+**The no-go inverts into an asset.** §9.2's obstruction — every partial stabilizer projection
+of T^{⊗m} factorizes to scalar·T^{rest} — makes the TARGET's profile perfectly structured:
+for a fixed single-qubit stabilizer ⟨θ| with ⟨θ|T⟩ =: μ (|μ| = cos(π/8) for the optimal θ,
+μ ∈ Z[ζ₈, 1/√2]), repeated contraction gives the exact geometric ladder
+    ⟨θ|^{⊗j} T^{⊗m} = μ^j · T^{⊗(m−j)},  j = 0, 1, …, m.
+A χ-term decomposition must reproduce the ENTIRE ladder with one fixed coefficient vector:
+writing φ_i^{(j)} := (⟨θ|^{⊗j} ⊗ I)φ_i (an UNNORMALIZED stabilizer state on m−j qubits, with
+quantized norm 2^{−k_i(j)/2}·|μ-type units|), we need Σ_i c_i φ_i^{(j)} = μ^j T^{⊗(m−j)} for
+every j. The dictionary-side trajectories j ↦ φ_i^{(j)} are stabilizer-valued dynamical
+orbits with quantized norm decay; the target decays at the NON-QUANTIZED-per-step rate |μ|
+(|μ|² = 2^{−3/2}·unit in Z[√2]: quantized only every 4 steps). This mismatch of decay
+lattices, plus the rigidity of serving all j at once, is the engine to exploit.
+
+**Connection to the only prior exponential-exact-rank technology.** Lovitz–Steffan's
+exponential bounds (arXiv:2110.07781) run Moulton-style number theory on exponentially spread
+subset sums — exactly the structure the ladder produces ACROSS SCALES, even though T's
+per-coordinate amplitudes are too tame for LS to apply directly. The ladder manufactures the
+spread that T itself lacks. This is, to my knowledge, an unexplored combination.
+
+**First target lemma (TRAJECTORY RIGIDITY).** Let φ_1,…,φ_χ be stabilizer states on m qubits
+and c ∈ C^χ with Σ_i c_i φ_i^{(j)} = μ^j T^{⊗(m−j)} for all 0 ≤ j ≤ m. Then χ ≥ f(m) — prove
+this with f as large as possible. Honest calibration: an eigen-decomposition heuristic
+(trajectories behaving like λ_i^j · fixed-state) suggests plain single-direction rigidity may
+cap at f(m) = Θ(m) — matching but not beating known bounds. The intended n^{2+ε} mechanism is
+MULTI-DIRECTION counting: the same c must serve the ladders of MANY contraction directions θ
+(and interleavings — contractions on different qubit subsets), and per-direction rigidity
+multiplied across a certified-independent design of directions is where super-quadratic
+counting can enter. Design independence is a Gram/rigidity question our toolkit addresses.
+Next concrete steps: (1) prove single-direction trajectory rigidity at f(m) = Ω(m) to
+validate the mechanism; (2) formalize direction-independence for a Clifford orbit of θ's;
+(3) the composition lemma (per-direction × #directions with overlap losses) — the actual
+counting engine.
