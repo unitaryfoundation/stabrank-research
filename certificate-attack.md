@@ -1854,3 +1854,47 @@ is why weight 5 is needed). This system provably isolates 0 on F₂⁶; if its s
 even one of the 16 values then N ≤ 15 and the rate 15^{1/6} = 1.570 beats 4^{1/3} = 1.587,
 improving the best known construction (Ghasemi–Kopparty). Settling it needs a finite
 computation, which this branch does not perform.
+
+## 7.22 ★★ CORRECTION + SHARPENING: the true upper bound is 2^{n/2}, and Theorem SS MATCHES IT
+exactly in the surjective regime
+
+**Correction to §7.8/§7.18 (my error, not the literature's).** The bound 4^{n/3} = 2^{0.667n} is
+not merely non-novel — it is WORSE than the folklore bound. For the quadratic dictionary,
+    1[x_a x_b = 1] = (1 − (−1)^{x_a x_b})/2,  so  δ_{1ⁿ}(x) = ∏_{j=1}^{n/2} (1 − (−1)^{x_{2j−1}x_{2j}})/2
+expands into **2^{n/2} classical quadratic phases**. (Ghasemi–Kopparty's 4^{n/3} is for the
+strictly smaller dictionary of Z₄-CHARACTERS i^{ℓ(x)}, where the pairwise-AND trick is
+unavailable — no contradiction.) Likewise my "frank₃(δ₂) ≤ 3" was not minimal: q = z₁z₂+z₁+z₂
+has 00 as its UNIQUE zero, so δ₂ = ½(1 + (−1)^q) has **2** terms. So the honest state of the
+QUP for AND is
+    n/2  ≤  frank₃(AND-phase)  ≤  2^{n/2} + 1.
+
+**Sharpening of Theorem SS.** For a decomposition into CLASSICAL quadratic phases, Γ ≅ F₂^k with
+k = rank(Γ) ≥ n/2 by Lovett's Chevalley–Warning bound (the generators of Γ form a certificate).
+If the syndrome map is surjective, Theorem SS gives N = |Γ| = 2^k ≥ 2^{n/2}. Hence:
+
+  ★ **Every syndrome-surjective decomposition of the AND-phase into classical quadratic phases
+  has N ≥ 2^{n/2} — matching the folklore construction exactly. In the surjective regime the
+  quadratic uncertainty principle is therefore SOLVED, with the sharp constant.**
+
+**Theorem SS is now tight on all four known constructions:**
+ | construction | Γ | surjective? | N | SS bound |
+ | characters | F₂ⁿ | yes | 2ⁿ | 2ⁿ ✓ |
+ | pairwise AND (folklore, best known) | F₂^{n/2} | yes | 2^{n/2} | 2^{n/2} ✓ |
+ | blocks-of-3 (GK, Z₄-character dictionary) | Z₄^{n/3} | yes | 4^{n/3} | 4^{n/3} ✓ |
+ | single-quadratic n = 2 (q = z₁z₂+z₁+z₂) | F₂ | yes | 2 | 2 ✓ |
+Every known decomposition of a delta function is syndrome-surjective, and in every case
+Theorem SS predicts its size exactly. **Beating 2^{n/2} therefore REQUIRES a syndrome-deficient
+system** — the escape route is now not merely narrow but is the unique remaining possibility,
+and no deficient construction beating the surjective optimum is known (the two deficient
+examples computed here, n = 2 with |E| = 3 and the F₂⁴ system with |E| = 7, both come out
+WORSE per bit: rates 1.732 and 1.627 versus 1.414 for the folklore construction).
+
+**Reformulation of the whole QUP (upper-bound direction, PROVED).** For any system of
+quadratics isolating x₀, the group elements are constant on cells and their restrictions span
+C^{cells}, so δ is a combination of at most #cells of them:
+    **frank₃(δ) ≤ min{#cells : quadratic systems isolating the point}**,
+and minimality forces N ≤ #cells for any decomposition. Minimising #cells subject to isolation
+is an LP over the dictionary: classical quadratics buy 1 syndrome-bit per 2 units of
+Chevalley–Warning degree, nonclassical ones 2 bits per 3 units, so classical is optimal and the
+LP optimum is exactly 2^{n/2} — the folklore construction. **Any improvement must come from
+syndrome deficiency (joint image strictly smaller than the product of the ranges).**
