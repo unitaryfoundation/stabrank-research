@@ -2496,3 +2496,31 @@ profile ε by an algebraic DEGREE-4 SYMMETRIC structure. Consequences and opport
    f(x) ∈ μ₈ this constrains the coefficient lattice, but weakly.
  • **Increment (winding).** Every edge of the cube changes f by a PRIMITIVE 8th root, while each
    dictionary phase changes by a 4th root — the same depth obstruction as §11.1, in local form.
+
+### 11.3 REFEREE VERDICT on §11.1–11.2 (independent adversarial check) — reduction CONFIRMED,
+four of my justifications corrected
+
+**Confirmed sound:** the Lucas digit identity (checked weight by weight, m = 0..12); the
+factorization f = ζ₈^{e₁}i^{e₂}(−1)^{e₄} (with the 0/1 lift load-bearing); two-valuedness of the
+first two factors with A = (1±ζ₈)/2, C = (1±i)/2 all nonzero; (−1)^{e₁},(−1)^{e₂} ∈ D; group
+closure of D including the depth-one carry ¼(d⊕d′) + ½(dd′)·x (the carry lands in the classical
+linear slot, so degree ≤ 2 survives); and the equivalence, with the SHARP constants
+    **¼·frank₃((−1)^{e₄}) ≤ frank₃(ζ₈^{|x|}) ≤ 4·frank₃((−1)^{e₄}).**
+(My "factor 16" was the chained bound; 4 each way is the honest statement.)
+
+**Corrections to my justifications (mine, not the referee's):**
+ (C1) My reason for i^{e₂} ∉ D was WRONG. I claimed "(1/4)|q| has degree 4"; false in general —
+     for n = 2, ¼|x₁||x₂| is a Tao–Ziegler monomial of degree 3. Correct proof is a three-point
+     evaluation: x = 0 forces α = 0; x = e_a forces ½ℓ_a + ¼d_a = 0 hence ℓ_a = d_a = 0;
+     x = e_a + e_b then forces ¼ = ½M̃ ∈ {0,½}, contradiction. Same style proves
+     (−1)^{e₄} ∉ D for n ≥ 4.
+ (C2) MISSING HYPOTHESES: n ≥ 4 is needed in "(−1)^{e₄} ∉ D" and in the period-4 argument (for
+     n ≤ 3 the eight symmetric phases DO span the functions of |x| mod 4 and f IS in their span);
+     uniqueness of the Tao–Ziegler canonical form should be cited where used.
+ (C3) The eight-symmetric-phases fact yields only frank₃(f) ≥ 2 — a decomposition need not have
+     symmetric terms, and symmetrizing costs n!. Do not advertise it as more.
+ (C4) The GALOIS item has a genuine logical gap (σ ∈ Gal(Q(ζ₈)/Q) does not act on complex
+     coefficients; also α ∈ T need not be dyadic). Repairable — the linear system is
+     Q(ζ₈)-definable, so solvability over C descends — but then VACUOUS: f³ = f·i^{|x|},
+     f⁵ = f·(−1)^{|x|}, f⁷ = f·(−i)^{|x|}, so frank₃(f^k) = frank₃(f) already follows from group
+     closure. Galois symmetry gives NO leverage. Recorded as a dead end.
