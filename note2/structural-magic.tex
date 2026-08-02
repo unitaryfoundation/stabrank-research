@@ -38,14 +38,16 @@ abelian groups. \emph{What is proved unconditionally:} the reduction itself; rig
 theorems for structured configurations (single-difference and coset configurations); exact
 per-branch Parseval and balance identities for the associated folding dynamics; and a linear
 lower bound $N\ge\rk(\Gamma)\ge c\,n$ recovering the known linear frontier structurally,
-in all prime dimensions. \emph{What is conditional:} if a Sanyal-type sparsity-versus-
-dimension theorem holds for unimodular functions on $\Z_p^k$ (stated precisely as Needed
-Theorem~\ref{nt:Sp}; the classical Boolean case is Sanyal's theorem), then every
-decomposition with independent difference system satisfies $N\ge\widetilde\Omega(n^2)$ ---
-in \emph{all} prime dimensions, including qudits, where no quadratic lower bound of any kind
-is currently known. We include the proved ingredients of Needed Theorem~\ref{nt:Sp} and
-isolate the single missing lemma (a fold-count bound under coset interference). We do not
-claim an unconditional improvement over Mehraban--Tahmasbi for qubits.
+in all prime dimensions. \emph{Main consequence:} if the difference system is linearly independent
+(hypothesis~(H1)), then $\sigma:=\sum_i|c_i|^2=1$ exactly, and combining this with the
+correlation bound of \cite{Lab22} yields an \emph{exponential} lower bound
+$N\ge\varepsilon^{-2}$, i.e.\ $N\ge(4/3)^{n/2}$ for $p=2$ and $N\ge2^{c_pn}$ for every prime
+$p$ --- in all prime dimensions, including qudits, where no exponential-type statement was
+previously available. Unconditionally we prove the trade-off $N\cdot\sigma\ge\varepsilon^{-2}$,
+equivalently $N\ge\lambda_{\min}(G)\,\varepsilon^{-2}$; since ill-conditioned quadratic-phase
+systems exist ($\lambda_{\min}$ can be $2^{-\Omega(N)}$), this route caps at a linear bound
+without~(H1), and we make that ceiling explicit. We do not claim an unconditional improvement
+over Mehraban--Tahmasbi for qubits.
 \end{abstract}
 
 \section{Introduction}
@@ -147,52 +149,166 @@ $N=mh$, $\rk(\Gamma)=m+\log_2 h$, showing that the trade-off ``many orbits $\Rig
 large symmetry group'' pins the certificate cost at $\sqrt N$ on that family.
 \end{remark}
 
-\section{The conditional quadratic bound}
-\begin{conjecture}[Sparsity vs.\ dimension, unimodular, bounded exponent]\label{nt:Sp}
-There is $c<1$ such that every unimodular $U:\Z_p^k\to\C$ (any fixed prime $p$; for $p=2$,
-exponent-$4$ groups) with Fourier sparsity $s$ has
-$\rk\langle\supp\widehat U\rangle=O(s^{c}\,\mathrm{polylog}\,s)$; the target exponent is
-$c=1/2$, matching Sanyal's theorem \cite{San19} in the Boolean case.
-\end{conjecture}
+\section{An exponential bound under class independence}
+Write $\sigma:=\sum_i|c_i|^2$ and
+$\varepsilon:=\max\{|\langle e(P),e(Q)\rangle| : Q \text{ quadratic}\}$. By
+\cite[Prop.~4.2]{Lab22}, $\varepsilon\le(3/4)^{n/4}$ for $p=2$, and
+$\varepsilon\le2^{-c_pn}$ for every prime $p$.
 
-\begin{theorem}[Conditional quadratic bound, all prime dimensions]\label{thm:main}
-Assume Needed Theorem~\ref{nt:Sp} with exponent $c$. Let $f=e(P)$ be a magic phase in prime
-dimension $p$ and $f=\sum_{i=1}^Nc_ie(Q_i)$ an exact decomposition whose difference system
-is linearly independent. Then $N\ge\big(\Omega(n)\big)^{1/c}/\mathrm{polylog}$; in
-particular $c=1/2$ gives $N\ge\widetilde\Omega(n^2)$.
+\begin{theorem}[Unconditional trade-off]\label{thm:X}
+$N\cdot\sigma\ \ge\ \varepsilon^{-2}$. Equivalently, since $1=c^\dagger Gc\ge
+\lambda_{\min}(G)\,\sigma$ for the Gram matrix $G$ of the phases,
+$N\ge\lambda_{\min}(G)\,\varepsilon^{-2}$.
 \end{theorem}
 \begin{proof}
-By \cref{thm:auto}, $U:=\widehat C$ is unimodular on $\widehat\Gamma$ with Fourier sparsity
-$N$ and spectrum generating $\Gamma$. Needed Theorem~\ref{nt:Sp} bounds
-$\rk(\Gamma)=O(N^{c}\mathrm{polylog})$, while \cref{cor:rank} gives $\rk(\Gamma)\ge cn$.
+$1=\langle f,f\rangle=\sum_i c_i\langle p_i,f\rangle$, so by Cauchy--Schwarz
+$1\le\big(\sum_i|c_i|^2\big)^{1/2}\big(\sum_i|\langle f,p_i\rangle|^2\big)^{1/2}
+\le\sigma^{1/2}(N\varepsilon^2)^{1/2}$.
 \end{proof}
 
-\begin{remark}[Status of Needed Theorem~\ref{nt:Sp}]
-The following ingredients are proved (Appendix~A): restrictions of unimodular functions to
-level sets are unimodular, so \emph{per-branch Parseval is exact}; the autocorrelation
-balance $\widehat U\star\widetilde{\widehat U}=\delta$ holds with no hypotheses; the
-$p$-branch alignment gain $\cos(\pi/p)\ge\tfrac12$ (and $\pi/4$-alignment over $\Z_4$ via
-$a^2+b^2+\sqrt2ab-(a+b/\sqrt2)^2=b^2/2$); the anti-aligned $\ell^1$-decrement
-$\ge ab/(a+b)$; the uncertainty principle on arbitrary finite abelian groups; and Sanyal's
-outer amortization, which is group-theoretic. The single missing lemma is a fold-count
-bound of $O(\|\widehat U\|_1\,\mathrm{polylog})$ under coset interference (folding merges
-full $\langle\gamma\rangle$-cosets of the spectrum, and the known two-case potential yields
-only $O(\|\widehat U\|_1^2)$). For $p=2$ an additional order-$2$ perpendicularity issue
-arises in mixed-exponent groups. We state these gaps explicitly rather than claim the
-theorem.
+\begin{theorem}[Exponential bound under (H1); all prime dimensions]\label{thm:main}
+Assume the difference system $\{p_ip_j^{-1}\}_{i\ne j}\cup\{1\}$ is linearly independent.
+Then $\sigma=1$ and hence
+\[
+  N\ \ge\ \varepsilon^{-2}\ \ge\ (4/3)^{n/2}\quad(p=2),\qquad N\ \ge\ 2^{2c_pn}\quad
+  \text{(every prime }p).
+\]
+\end{theorem}
+\begin{proof}
+By \cref{thm:auto} the independence hypothesis forces $R_C=\delta_1$; evaluating at the
+identity gives $\sigma=R_C(1)=1$. Apply \cref{thm:X}.
+\end{proof}
+
+The hypothesis of \cref{thm:main} can be replaced by a purely geometric one. Let
+$E:=\{\xi_z:z\in\F_p^n\}\subseteq\widehat\Gamma$ be the \emph{syndrome set}, so $|E|$ is the
+number of cells of the partition of $\F_p^n$ induced by the phases, and put
+$M:=\sum_{\xi\notin E}|\widehat C(\xi)|^2$.
+
+\begin{lemma}[Exact formula for $\sigma$]\label{lem:sigma}
+$\sigma=(|E|+M)/|\Gamma|$.
+\end{lemma}
+\begin{proof}
+Parseval on $\Gamma$ gives $\sum_{\xi\in\widehat\Gamma}|\widehat C(\xi)|^2=|\Gamma|\sigma$,
+and $\widehat C(\xi_z)=\sum_pC(p)p(z)=f(z)$ has modulus $1$ for every $z$, so the characters
+in $E$ contribute exactly $|E|$.
+\end{proof}
+
+\begin{theorem}[Exponential bound under syndrome surjectivity]\label{thm:X2}
+$N\ \ge\ \varepsilon^{-2}\,|\Gamma|/(|E|+M)$. In particular, if the syndrome map is
+surjective ($E=\widehat\Gamma$) then $\sigma=1$ and $N\ge\varepsilon^{-2}$; the same holds
+whenever $M=O(|\Gamma|)$.
+\end{theorem}
+\begin{proof}
+Combine \cref{thm:X} with \cref{lem:sigma} and $|E|\le|\Gamma|$.
+\end{proof}
+
+\begin{remark}
+The Fourier expansion of $e(P)$ into characters realizes the surjective case: there
+$\Gamma$ is the character group, the syndrome map is injective, $\sigma=1$, and
+$N=p^n\ge\varepsilon^{-2}$. Thus the only way a decomposition can evade
+\cref{thm:main,thm:X2} is to be \emph{syndrome-deficient} with exponentially large
+off-syndrome mass $M$ --- the formal extension of the decomposition to unrealized syndromes
+must blow up.
+\end{remark}
+
+\begin{corollary}[Trade-off form; weak hypotheses suffice for weak conclusions]\label{cor:Q}
+For every $\delta>0$: if $\sigma\le\varepsilon^{-2}2^{-\delta n}$ then $N\ge2^{\delta n}$. In
+particular a quasipolynomial conclusion $N\ge n^{\log n}$ needs only
+$\sigma\le\varepsilon^{-2}/n^{\log n}$, i.e.\ that the coefficients are not within a
+quasipolynomial factor of the largest $\ell^2$-norm compatible with $1=c^\dagger Gc$.
+Equivalently: \emph{every} decomposition of a magic phase satisfies
+\[
+  \text{either}\quad N\ \ge\ 2^{\delta n}\qquad\text{or}\qquad
+  \|c\|_2\ \ge\ \varepsilon^{-1}2^{-\delta n/2}.
+\]
+\end{corollary}
+
+\begin{remark}[Why the conclusion cannot be weakened into unconditionality]
+One might hope that aiming lower --- quasipolynomial instead of exponential --- would remove
+the hypothesis. It does not. Granting even the strongest conceivable conditioning bound
+$\lambda_{\min}\ge2^{-2N/3}$ (which is best possible: iterated Gauss identities realize
+$\lambda_{\min}\le2^{-2(N-1)/3}$), \cref{thm:X} becomes $\log_2N\ge0.415n-2N/3$, whose fixed
+point is $N\gtrsim0.62n$. The ceiling of this route is \emph{linear} and does not depend on
+the size of the target bound; the same is true of counting arguments (ceiling $n^2$) and
+rank-type arguments (ceiling $n$).
+\end{remark}
+
+\begin{lemma}[Large coefficients force thickness]\label{lem:NT}
+If $\sigma\ge2$ then some phase $p_i$ satisfies
+$\sum_{j\ne i}2^{-\rho(p_ip_j^{-1})/2}\ge1-1/\sigma\ge1/2$, where $\rho$ denotes twisted
+rank; that is, the phase system is rank-metrically thick around $p_i$.
+\end{lemma}
+\begin{proof}
+Let $u=c/\|c\|_2$, so $u^\dagger Gu=1/\sigma$. Writing $G=I+G_{\mathrm{off}}$ gives
+$|u^\dagger G_{\mathrm{off}}u|=1-1/\sigma$, so $\|G_{\mathrm{off}}\|_{\mathrm{op}}\ge1-1/\sigma$.
+For a Hermitian matrix the operator norm is at most the largest absolute row sum, and
+$|G_{ij}|=|\mathbb{E}_z\,p_ip_j^{-1}|\le2^{-\rho(p_ip_j^{-1})/2}$.
+\end{proof}
+
+\begin{corollary}[Coefficient-free dichotomy]\label{cor:dich}
+For every exact decomposition of a magic phase: either $\sigma\le2$, and then
+$N\ge\varepsilon^{-2}/2$; or the phase system is rank-metrically thick in the sense of
+\cref{lem:NT}. Since the full-support expansion of a stabilizer state is exactly a cluster of
+phases sharing one quadratic part, the second alternative is the ``stabilizer-like'' regime.
+\end{corollary}
+
+\begin{theorem}[Thickness is forced; the dichotomy is circular]\label{thm:T}
+Every exact decomposition of a magic phase with $N<\varepsilon^{-2}/2$ is thick: some $p_i$
+satisfies $\sum_{j\ne i}2^{-\rho(p_ip_j^{-1})/2}\ge1-N\varepsilon^{2}=1-o(1)$.
+\end{theorem}
+\begin{proof}
+If every row sum of $|G_{\mathrm{off}}|$ were $<1/2$, then $\lambda_{\min}>1/2$, so
+$\sigma<2$ and \cref{thm:X} would force $N\ge\varepsilon^{-2}/2$. Quantitatively \cref{thm:X}
+gives $\sigma\ge\varepsilon^{-2}/N$, hence $\lambda_{\min}\le N\varepsilon^2$ and
+$\|G_{\mathrm{off}}\|_{\mathrm{op}}\ge1-N\varepsilon^2$, which is at most the largest absolute
+row sum.
+\end{proof}
+
+\begin{remark}
+\cref{thm:T} shows the first alternative of \cref{cor:dich} is empty below the exponential
+threshold: a non-thick decomposition can exist only when $N\ge\varepsilon^{-2}/2$ already, so
+proving non-thickness is logically equivalent to the exponential bound rather than a route to
+it. This is consistent with every decomposition we know: the character expansion has all
+differences of twisted rank $0$; and the block construction $f=\prod_Be(|x_B|/8)$, with each
+three-qubit block expanded in the four phases $i^{a|x_B|}$ --- which gives the best upper
+bound we are aware of, $N\le4^{n/3}$ --- has row sums $(2+2^{-1/2})^{n/3}-1$.
+\end{remark}
+
+\begin{remark}[Calibration]
+The mechanism of \cref{thm:X} is folklore in the qubit setting: since every stabilizer state
+has exponentially small overlap with $|T\rangle^{\otimes n}$, an exponential bound follows
+whenever coefficients are bounded (see \cite[\S1.4]{PSV22}). Two things are new here. First,
+\cref{thm:main} replaces the coefficient hypothesis by a purely \emph{structural} one:
+class independence forces $\sigma=1$ exactly. Second, the bound holds in every prime
+dimension, whereas prior exponential-type statements are qubit-specific.
+\end{remark}
+
+\begin{remark}[Why (H1) cannot simply be dropped]
+By \cref{thm:X} an unconditional exponential bound would require
+$\lambda_{\min}(G)\ge\varepsilon^{2-o(1)}$. Quadratic-phase systems can be exponentially
+ill-conditioned: iterated Gauss identities produce $N$ phases with
+$\lambda_{\min}\le2^{-2(N-1)/3}$. Solving $N\ge2^{0.2075n}2^{-2N/3}$ self-consistently
+yields only $N\gtrsim0.31n$. Thus the route caps at a linear bound without a hypothesis
+excluding such degeneracies, and (H1) is exactly such a hypothesis.
 \end{remark}
 
 \section{Discussion}
 The reduction locates the entire difficulty of quadratic-phase lower bounds for magic
 phases in classical degree-$2$ Fourier analysis on the dual group. Three honest limits:
-(i) all bounds here concern the full-support model; (ii) the independence hypothesis
-excludes the dependent (``circuit-carrying'') branch, which is where super-quadratic
-difficulty is known to concentrate; (iii) by the rank ceiling $\rk_3\le n+1$, no argument of
-this type can exceed $N=\widetilde\Omega(n^2)$. Within these limits, \cref{thm:main} would
-give the first quadratic bound of any kind for qudit magic phases.
+(i) all bounds here concern the full-support model, so they do not bound unrestricted
+stabilizer rank; (ii) the independence hypothesis (H1) excludes the dependent
+(``circuit-carrying'') branch, which is exactly where ill-conditioned decompositions live;
+(iii) unconditionally the trade-off of \cref{thm:X} caps at a linear bound. Within these
+limits, \cref{thm:main} gives the first exponential-type statement for qudit magic phases.
+A natural next question is whether (H1) can be replaced by a quantitative
+near-independence hypothesis controlling $\sigma$.
 
 \appendix
-\section{Proved ingredients for Needed Theorem~\ref{nt:Sp}}
+\section{Auxiliary facts on folding of unimodular functions}
+These facts are not needed for \cref{thm:X,thm:main}; we record them because they are the
+proved ingredients of a sparsity-versus-dimension approach that we pursued before finding
+the shorter route, and they may be useful for targets (such as $\mathrm{AND}$) admitting no
+correlation bound of the type used above.
 \emph{(i) Exact branch Parseval.} If $|U|\equiv1$ on $G$ and $L_t=\{x:\gamma(x)=\omega^t\}$
 for a character $\gamma$, then $|U|\equiv1$ on $L_t$; hence the Fourier expansion of
 $U|_{L_t}$ on the subgroup $\ker\gamma$ satisfies Parseval exactly.
@@ -218,6 +334,8 @@ Quantum \textbf{6}, 645 (2022).
 approximate stabilizer rank}, STOC 2024, arXiv:2305.10277.
 \bibitem[Note1]{Note1} F.~Labib, \emph{Exact decompositions into quadratic phase functions
 over $\F_2$: a calibration at degree three and a regularity toolkit}, working note (2026).
+\bibitem[PSV22]{PSV22} S.~Peleg, A.~Shpilka, B.~L.~Volk, \emph{Lower bounds on stabilizer
+rank}, Quantum \textbf{6}, 652 (2022).
 \bibitem[San19]{San19} S.~Sanyal, \emph{Fourier sparsity and dimension}, Theory of
 Computing \textbf{15}(11) (2019).
 \bibitem[Wil18]{Wil18} R.~R.~Williams, \emph{Limits on representing Boolean functions by

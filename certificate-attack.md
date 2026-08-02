@@ -2146,3 +2146,420 @@ chain interference is the SINGLE missing lemma for both S_p (odd p, clean) and S
 order-2 perpendicularity issue in mixed groups). Consequence: S_p/S₄ go into the paper as a
 clearly-labeled needed-theorem with the proved ingredients in an appendix; the n² statements
 are conditional on it (plus (H1)). My §9.4 "bounded write-up task" claim is retracted.
+
+---
+# PART IV — opus5: the Needed Theorem (S_p / S₄). Incremental log; every step written here.
+
+## 10.1 Exact statement and the reduction to the fold-count
+
+Target (S_p). $U:\Z_p^k\to\C$, $|U|\equiv1$, sparsity $s=|\supp\widehat U|$. Want
+rank⟨supp Û⟩ = O(√s·polylog s), or any O(s^c) with c<1.
+
+Sanyal's skeleton (all group-theoretic parts port verbatim; see §7.14):
+ (A) CERTIFICATE: ‖Û‖₁ = A ⟹ U constant on a coset of index p^{O(A)}.
+ (B) NADT/amortization: dimension ≤ Σ_i (queries in round i), with round i costing
+     O(√(s_i)) by (A) and killing Ω(s_i) spectral classes; harmonic telescoping ⟹ O(√s log s).
+(B) is proved for any finite abelian group (L3 + Sanyal's counting). So EVERYTHING reduces to
+(A), and inside (A) to Phase 1 (boosting a₁ past 1/2) — Phase 2 (ℓ₁ decay once a₁>1/2) is
+proved via the balance identity + decrement ab/(a+b).
+
+**The exact gap.** Fold along γ: spectrum classes are ⟨γ⟩-cosets {α, α+γ, …, α+(p−1)γ};
+branch t merges them as m_t(α) = Σ_{j} Û(α+jγ)ω^{jt}. TWXZ (p=2, real Û) gain a₁ per fold
+because ± aligns the top pair exactly. For complex Û we have, per §9.8:
+ • best-branch alignment of a CHOSEN pair: gain ≥ a₂cos(π/p) — but other coset members
+   can cancel it;
+ • chain-Parseval: Σ_t |m_t(α)|² = p·Σ_j|Û(α+jγ)|² ⟹ best branch ≥ ℓ₂ of the coset;
+ • two-case potential: Φ := ‖Û‖₁ − a₁ drops by ≥ a₂ per fold. Gives O(A²) folds. TOO WEAK.
+
+## 10.2 Attempt 1 — kill interference by choosing γ of order p in a "private" direction
+
+Idea: pick γ so that the coset of α₁ contains α₂ but the OTHER p−2 members carry small mass.
+Since we may pick γ = α₁−α₂ only if that forces the rest; but we may instead pick ANY γ with
+α₁−α₂ ∈ ⟨γ⟩. Take γ := α₁−α₂ (order p, p odd ⟹ ⟨γ⟩ = {0,γ,...,(p−1)γ}).
+The coset is α₁ + ⟨γ⟩ ∋ α₁, α₂ = α₁−γ, and p−2 others: α₁ + jγ, j ≠ 0,−1.
+NO CONTROL over their masses in general. ⟹ Attempt 1 fails as stated. Recorded.
+
+## 10.3 ★★★ THE S_p ROUTE IS SUPERSEDED: an exponential bound under (H1), in five lines
+[PROVED — supersedes the paper's conditional Ω̃(n²) and Theorem 8 of Note 1]
+
+While reducing the fold-count I noticed the certificate route was solving the wrong problem.
+Let f = e(P) be a magic phase (any prime p), f = Σ_{i=1}^N c_i p_i exact, p_i quadratic phases.
+
+**Theorem X (unconditional trade-off).** With σ := ‖c‖₂² = Σ_i|c_i|² and
+ε := max_Q |⟨e(P), e(Q)⟩| over quadratic phases Q (ε ≤ (3/4)^{n/4} for p = 2 by [Lab22,
+Prop 4.2]; ε ≤ 2^{−c_p n} for all primes):
+        **N · σ ≥ ε^{−2}.**
+*Proof.* 1 = ⟨f,f⟩ = Σ_i c_i⟨p_i,f⟩, so by Cauchy–Schwarz
+1 ≤ (Σ|c_i|²)^{1/2}(Σ_i|⟨f,p_i⟩|²)^{1/2} ≤ σ^{1/2}(Nε²)^{1/2}. ∎
+
+**Theorem X1 (exponential under class-independence).** If the difference system
+{p_ip_j^{-1}}∪{1} is linearly independent (hypothesis (H1)), then matching coefficients in
+1 = |f|² = Σ_g R_C(g)g forces R_C(1) = σ = 1, whence
+        **N ≥ ε^{−2} ≥ (4/3)^{n/2} for p = 2, and 2^{c_p n} for every prime p.** ∎
+
+**Consequences and corrections.**
+ • The paper's headline conditional bound Ω̃(n²) is REPLACED by an exponential bound under the
+   SAME hypothesis (H1), with a five-line proof that uses no Sanyal-type input at all.
+ • Hence the Needed Theorem (S_p/S₄) is NOT needed for the magic-phase paper; the entire
+   §7.14/§9.8/§10.1–10.2 fold-count programme is superseded for this application. (It remains
+   the right tool for delta/AND targets, where no correlation bound like Prop 4.2 exists —
+   the AND-phase correlates ≈ 1 with the constant phase.)
+ • Note 1's Theorem 8 (separated ⟹ N ≥ ½(4/3)^{n/2}) is superseded: separation ⟹ rigidity ⟹
+   (H1), so X1 has a strictly weaker hypothesis and the same conclusion.
+ • Unconditionally, by 1 = c†Gc ≥ λ_min σ we get σ ≤ 1/λ_min, so Theorem X reads
+   N ≥ λ_min(G)·ε^{−2} — the exact magic-phase analogue of §7.5's N ≥ λ_min·2ⁿ. The single
+   obstruction to an unconditional exponential bound is therefore ILL-CONDITIONING of the
+   phase system (equivalently σ exponentially large), nothing else.
+
+## 10.4 What the fold-count work established (kept, for the delta/AND line)
+ • Best-branch ℓ₁ drop: A − A' ≥ W(γ)/2 where W(γ) = Σ_{⟨γ⟩-cosets}(ℓ₁ − max) [PROVED:
+   ℓ₂ ≤ b₁ + R/2 when R = non-top mass, since Σ_{j≥2}b_j² ≤ b₁R].
+ • Both the folding route and a quotient-induction route (k(N) ≤ 1 + k(N−Δ) via pushforward,
+   using that perfect autocorrelation and ‖·‖₂ = 1 are preserved) reduce to the same
+   combinatorial core: the POPULAR-DIRECTION QUESTION — must a perfect-autocorrelation
+   support admit γ ≠ 0 with paired mass W(γ) = Ω(1)? Verified: chirps give W = A/2, the
+   address function gives W ≈ 1 with A = √s (matching TWXZ's O(A) folds exactly).
+ • Balance ⟹ every difference is ≥2-represented, giving only |S−S| ≤ N²/2; this is too weak
+   to force a popular direction. The gap is exactly "no popular direction" vs. "unimodular".
+ • Small-case datum: C = (1,1,1,−1)/2 on the coset {a,b,c,a+b+c} of a rank-2 subgroup of F₂³
+   has perfect autocorrelation with N = 4 and rank 3 = N−1 (verified at all 8 characters) —
+   so any bound rank ≤ O(√N) needs its log factor at small N.
+
+## 10.5 Calibration of Theorem X against folklore, and the unconditional ceiling [honest]
+
+ • The MECHANISM of Theorem X is folklore: PSV §1.4 note that |⟨φ|H^{⊗n}⟩| ≤ 2^{−Ω(n)} for
+   every stabilizer state gives an exponential bound "whenever coefficients are bounded in
+   magnitude, e.g. when the states are orthogonal". Theorem X is that argument with ‖c‖₂ in
+   place of ‖c‖_∞ and with the precise threshold N·σ ≥ ε^{−2}.
+ • The NEW content is Theorem X1: class-independence (H1) — a STRUCTURAL hypothesis on the
+   phase system, with no reference to coefficients — forces σ = 1 exactly, hence exponential.
+   Plus: it holds for every prime p via [Lab22, Prop 4.2], whereas all prior exponential-type
+   statements are qubit-specific.
+ • UNCONDITIONAL CEILING (why (H1) cannot simply be removed): σ ≤ 1/λ_min, and the telescoping
+   Gauss chain (§6g.1) realizes λ_min ≤ 2^{−2(N−1)/3} inside this dictionary. Self-consistently
+   N ≥ 2^{0.2075n}·2^{−2N/3} gives only N ≳ 0.31n. So the σ-route caps at LINEAR unconditionally
+   — the §7.10 barrier again, now quantified for magic phases. Any unconditional exponential
+   bound must control conditioning, i.e. exclude circuits: exactly (H1).
+
+## 10.6 ★★ THEOREM X2: σ has an exact geometric formula; SURJECTIVITY ⟹ exponential
+[PROVED — a second, coefficient-free sufficient condition]
+
+Keep f = e(P) = Σ_{p∈A}C(p)p, Γ = ⟨A⟩, and let E = {ξ_z} ⊆ Γ̂ be the syndrome set
+(ξ_z(g) = g(z)), so |E| = #cells of the induced partition. Put M := Σ_{ξ∉E}|Ĉ(ξ)|².
+
+**Lemma (exact formula for σ).** Parseval on Γ gives Σ_{ξ∈Γ̂}|Ĉ(ξ)|² = |Γ|σ, and for ξ = ξ_z
+we have Ĉ(ξ_z) = f(z), so |Ĉ| ≡ 1 on E. Hence
+        **σ = (|E| + M)/|Γ|.** ∎
+
+**Theorem X2.** If the syndrome map is SURJECTIVE (E = Γ̂) then σ = 1, hence N ≥ ε^{−2}
+(exponential, all primes). More generally
+        **N ≥ ε^{−2}·|Γ|/(|E| + M),**
+so any decomposition with M = O(|Γ|) — in particular any with M ≤ |E| — is exponentially
+long. The ONLY escape is M ≫ |Γ|: the formal extension of the decomposition to
+NON-REALIZED syndromes must have exponentially large L²-mass. ∎
+
+Consistency: the character decomposition of e(P_T) has Γ = the character group, syndrome map
+injective hence surjective onto Γ̂, σ = 1, and N = 2ⁿ ≥ (4/3)^{n/2} ✓.
+
+**Unified picture (magic phases).** Three sufficient conditions for the exponential bound,
+each coefficient-free: (H1) class independence; (SURJ) syndrome surjectivity; (M) off-syndrome
+mass M = O(|Γ|). All are instances of σ = O(1), and σ = (|E|+M)/|Γ| is exact. Deficiency of
+the syndrome map is once again the sole escape route — the same phenomenon Theorem SS
+isolated for delta targets (§7.19), now appearing for unimodular targets through σ.
+
+## 10.7 Attempts to remove the hypothesis (all recorded, all obstructed)
+
+ (a) **Restriction to a random subspace V (dim m).** f|_V is again a product magic phase
+     e(Σ_j|ℓ_j(y)|/8) and retains exponential decorrelation ε_V ≈ 2^{−min(m,n/2)/4}. If the
+     RESTRICTED system were syndrome-surjective we would get N ≥ N_V ≥ ε_V^{−2} = 2^{Ω(m)}
+     unconditionally. OBSTRUCTION: surjectivity requires |Γ_V| ≤ 2^m, while rank(Γ_V) can be
+     as large as N; for N > m/2 surjectivity is impossible. The trick therefore only
+     re-proves what it assumes. Recorded as a dead end.
+ (b) **U³-duality.** ‖e(P_T)‖_{U³} = (3/4)^{n/8} (the double derivative of |x|/8 is linear and
+     is constant only when h∘h' = 0), and quadratic phases have U³-dual norm 1, giving
+     ‖c‖₁ ≥ (4/3)^{n/8}. Via ‖c‖₁ ≤ √(Nσ) this yields Nσ ≥ (4/3)^{n/4} — WEAKER than
+     Theorem X's (4/3)^{n/2}. Recorded: the U³ route is subsumed.
+ (c) **Bounding M or σ intrinsically.** σ = v†G^{−2}v with v†G^{−1}v = 1 and |v_i| ≤ ε gives
+     λ_min ≤ ‖v‖² ≤ Nε² — i.e. ANY decomposition of a magic phase forces exponential
+     ill-conditioning; and this inequality is EXACTLY equivalent to Theorem X. So no further
+     information is extractable from second-order data. Combined with the chain construction
+     (λ_min ≤ 2^{−2N/3}), the unconditional ceiling of the whole σ-route is N = Θ(n).
+
+**Session verdict.** The Needed Theorem (S_p/S₄) is not needed and the paper is strictly
+stronger without it: conditional Ω̃(n²) → conditional EXPONENTIAL, under three alternative
+coefficient-free hypotheses (class independence; syndrome surjectivity; bounded off-syndrome
+mass), in ALL prime dimensions. What remains open is exactly the syndrome-deficient,
+circuit-carrying, ill-conditioned branch — the same object every route in this project has
+identified, now with the sharpest possible formulation: σ = (|E| + M)/|Γ| must be
+exponentially large, i.e. the formal extension of the decomposition to unrealized syndromes
+must blow up exponentially.
+
+## 10.8 Does relaxing EXPONENTIAL → QUASIPOLYNOMIAL open an unconditional route? [ANALYSIS]
+
+Answer: essentially no — but the hypothesis weakens a lot, which is worth banking.
+
+**(i) The σ-route's ceiling is LINEAR regardless of the target [PROVED].** Theorem X gives
+N ≥ λ_min·ε^{−2} with ε^{−2} = 2^{0.415n/2}= 2^{0.2075n} (p = 2 form: ε^{-2}=(4/3)^{n/2}).
+Even GRANTING the conditioning conjecture λ_min ≥ 2^{−2N/3} (which the telescoping Gauss
+chain shows is best possible), self-consistency gives
+    log₂N ≥ 0.415n − 2N/3  ⟹  N ≳ 0.62n.
+The fixed point is linear: the target size never enters. So no relaxation of the goal
+(exponential → quasipolynomial → n^{2+ε}) changes what this route can prove. Same for MT-type
+counting (ceiling n²) and rank-type arguments (ceiling n): all ceilings are POLYNOMIAL and sit
+far below quasipolynomial, so the relaxation cannot be exploited by any technique we have.
+
+**(ii) What the relaxation DOES buy: a much weaker hypothesis [PROVED].** Since
+N ≥ ε^{−2}/σ, the target N ≥ n^{log n} requires only
+    σ ≤ ε^{−2}/n^{log n} = 2^{0.2075n − log²n},
+whereas the exponential conclusion needed σ = O(1). So the conditional theorem can be stated
+with the hypothesis "the coefficients are not MAXIMALLY large" rather than "σ = 1":
+
+  **Corollary Q.** If σ = ‖c‖₂² ≤ ε^{−2}/n^{log n} then N ≥ n^{log n}. More usefully: for any
+  δ > 0, σ ≤ 2^{(0.2075−δ)n} implies N ≥ 2^{δn} — still exponential. Quasipolynomial is
+  therefore what one gets only in the extreme regime where σ is within a quasipolynomial
+  factor of its maximum possible value.
+
+**(iii) Consequence for how to state the paper.** The clean dichotomy is:
+   either ‖c‖₂² ≤ 2^{(0.2075−δ)n} — and then N ≥ 2^{δn}, exponential;
+   or ‖c‖₂ ≥ 2^{(0.104−δ/2)n} — the coefficients are exponentially large, within a
+   sub-exponential factor of the maximum permitted by 1 = c†Gc.
+No decomposition of a magic phase can avoid both. This is the strongest unconditional
+statement the method yields, and it is stated in the paper as the trade-off N·σ ≥ ε^{−2}.
+
+## 10.9 GOING ALL OUT ON ‖c‖₂ FOR MINIMAL DECOMPOSITIONS — five routes, results and verdicts
+
+Setting: f = Σ_{i=1}^N c_i p_i minimal (so G invertible, c = G^{-1}v unique), v_i = ⟨f,p_i⟩,
+|v_i| ≤ ε, 1 = c†Gc = v†G^{-1}v, σ = ‖c‖₂² = v†G^{-2}v.
+
+**(1) Near-null avoidance [PROVED].** For any unit u, ⟨v,u⟩ = ⟨f, Σ_iu_ip_i⟩, so
+    |⟨v,u⟩| ≤ ‖Σ_iu_ip_i‖₂ = (u†Gu)^{1/2}.
+Spectrally: w_j := |⟨v,u_j⟩|² ≤ λ_j for every eigenpair. Hence with t_j := w_j/λ_j ∈ [0,1],
+Σ_j t_j = 1 (this IS 1 = v†G^{-1}v) and σ = Σ_j t_j/λ_j. So v cannot load the near-null
+directions more than √λ. UNFORTUNATELY the constraint set {t_j ≥ 0, Σt_j = 1,
+Σt_jλ_j ≤ Nε²} yields exactly σ ≥ 1/(Nε²) (Theorem X) and NO upper bound: putting all weight
+on λ_min is consistent. So second-order data is exhausted — any upper bound on σ needs
+information beyond (G, v).
+
+**(2) Algebraic/Cramer route [PROVED to be too lossy].** All data lie in Z[ζ₈,1/2]. Nice
+sub-fact: for σ ∈ Gal(Q(ζ₈)/Q), σ(e(Q)) = e(kQ) with k odd, and B(kQ) = B(Q), so
+ρ(kQ) = ρ(Q): **all Galois conjugates of a Gram entry have EQUAL modulus**
+(|A_ij| = 2^{n−ρ_ij/2}, A := 2ⁿG). But the norm bound then gives only
+|det A| ≥ (N^{N/2}2^{nN})^{-3}, whence σ ≤ 1/λ_min ≤ 2^{O(nN)} — the exponent scales with
+N·n, while we need σ ≤ 2^{0.2n}. Determinant/Cramer bounds CANNOT work: every such bound
+carries N in the exponent.
+
+**(3) Sparse-polynomial (Remez/Nazarov) route [NEW ANGLE].** Writing ξ ∈ Γ̂ in generator
+coordinates, Ĉ(ξ) = Σ_p C(p)∏_jξ_j^{a_{p,j}} is an N-TERM exponential polynomial in k
+variables, with |Ĉ| ≡ 1 on the syndrome set E. A Remez/Turán-type inequality for sparse
+exponential sums (Nazarov) bounds the sup off E by (C|Γ|/|E|)^{N−1}, giving
+    **σ ≤ 1 + (C·|Γ|/|E|)^{2N}.**
+So σ can be large only if the system is syndrome-DEFICIENT *and* the phantom values blow up
+at the Remez rate. Useful qualitatively (it re-derives "surjective ⟹ σ = O(1)" and shows the
+escape needs deficiency ratio ≥ 2^{Ω(n/N)}), but the exponential-in-N Remez constant is
+unavoidable for sparse polynomials, so it does not give the target bound either.
+
+**(4) Cluster/separation route [PROVED, subsumes the known conditions].** If the phase system
+is R-separated with (N−1)2^{−R/2} ≤ 1/2 then λ_min ≥ 1/2 and σ ≤ 2. Generalization: if the
+system splits into RANK-0 clusters (phases sharing a quadratic part, differing by characters
+— exactly the full-support expansion of a stabilizer state) with cross-cluster separation R,
+the within-cluster Gram is the IDENTITY (distinct characters are orthonormal), so the same
+conclusion holds. In the stabilizer setting this recovers the folklore "quasi-orthogonal
+states ⟹ exponential rank".
+
+**(5) Verdict.** No unconditional bound on ‖c‖₂ was obtained, and routes (1)–(3) each fail for
+the SAME structural reason: every available handle (spectral, algebraic, extremal-polynomial)
+degrades exponentially in N, whereas the target σ ≤ 2^{0.2075n} must hold for N up to
+quasi-polynomial. This is the precise form of the barrier: **bounding ‖c‖₂ is equivalent to
+proving that quadratic-phase systems that decompose a magic phase cannot be as ill-conditioned
+as generic quadratic-phase systems are allowed to be** (the telescoping chain). Any proof must
+therefore use the TARGET (that f is a magic phase) beyond its correlation profile ε — the one
+thing none of routes (1)–(4) does.
+
+## 10.10 One more structural consequence: σ large ⟹ thickness [PROVED — near-null Thickness]
+
+**Lemma NT.** If σ = ‖c‖₂² ≥ 2 then some phase p_i satisfies
+        Σ_{j≠i} 2^{−ρ(p_ip_j^{-1})/2} ≥ 1 − 1/σ ≥ 1/2,
+i.e. the system is rank-metrically THICK around p_i.
+*Proof.* Put u := c/‖c‖₂. Then u†Gu = 1/σ, so with G = I + G_off,
+|u†G_off u| = 1 − 1/σ, hence ‖G_off‖_op ≥ 1 − 1/σ. For a Hermitian matrix the operator norm
+is at most the maximum absolute row sum, so some row i has Σ_{j≠i}|G_ij| ≥ 1 − 1/σ; and
+|G_ij| = |bias(p_ip_j^{-1})| ≤ 2^{−ρ(p_ip_j^{-1})/2}. ∎
+
+This is the near-null analogue of the exact Thickness Lemma (§6k.1) and it upgrades the
+dichotomy to a purely structural one:
+  **either σ = O(1) — and then N ≥ ε^{−2}/O(1), exponential —
+   or the phase system contains a thick cluster: ≥ 2^{r/2}/O(log) phases within twisted rank
+   r of a common phase, for some dyadic r.**
+Since a stabilizer state's full-support expansion IS a rank-0 cluster, the second branch is
+exactly the "stabilizer-like/clustered" regime, and this is the sharpest formulation of what
+must be ruled out. It also explains the failure of routes (1)–(4) of §10.9: they are all
+insensitive to clustering, whereas the entire difficulty lives there.
+
+**FINAL STATUS of the ‖c‖₂ question.** Unconditional bound: NOT obtained, and I now regard it
+as equivalent to the core open problem, for the reason isolated in §10.9(5): every available
+handle degrades exponentially in N while the target must survive to N quasi-polynomial. What
+IS obtained is a complete chain of equivalent structural reformulations — σ = O(1) ⟺
+N exponential (Thm X); σ = (|E| + M)/|Γ| (Thm X2); σ ≥ 2 ⟹ thickness (Lemma NT) — so that the
+single remaining question can be stated without reference to coefficients at all:
+  **must the phase system of a minimal decomposition of a magic phase be rank-metrically
+  thick?** If no (for some minimal decomposition), that decomposition is exponentially long.
+
+## 10.11 ★ THE THICKNESS QUESTION IS SETTLED: THICK, NECESSARILY — and therefore the
+dichotomy is CIRCULAR [PROVED, both directions]
+
+**Theorem T (thickness is forced).** Every exact decomposition of a magic phase with
+    N < ε^{−2}/2   (i.e. N < (4/3)^{n/2}/2 for p = 2)
+is rank-metrically thick; quantitatively, some phase p_i satisfies
+    Σ_{j≠i} 2^{−ρ(p_ip_j^{-1})/2} ≥ ‖G_off‖_op ≥ 1 − Nε² = 1 − o(1).
+*Proof.* If every row sum of |G_off| were < 1/2 then ‖G_off‖_op < 1/2, so λ_min(G) > 1/2 and
+σ ≤ 1/λ_min < 2; Theorem X then gives N ≥ ε^{−2}/σ > ε^{−2}/2, a contradiction. For the
+quantitative form: Theorem X gives σ ≥ ε^{−2}/N, so λ_min ≤ 1/σ ≤ Nε², whence
+‖G_off‖_op ≥ 1 − λ_min ≥ 1 − Nε², and the operator norm of a Hermitian matrix is at most its
+largest absolute row sum. ∎
+
+**Corollary (the route is circular).** The dichotomy "either σ ≤ 2 (⟹ N ≥ ε^{−2}/2) or the
+system is thick" has an EMPTY first branch below the exponential threshold: a non-thick
+decomposition can only exist if N is already ≥ ε^{−2}/2. Hence proving non-thickness for some
+minimal decomposition is not a route to the exponential bound — it is LOGICALLY EQUIVALENT to
+it. This settles the question the program has been circling: **thickness is not an obstacle to
+be removed; it is a theorem, and the "good branch" of every thickness-style dichotomy in this
+project is vacuous.**
+
+**Consistency with all known decompositions [verified].**
+ • Character decomposition (N = 2ⁿ): every difference is a character, ρ = 0, so the row sums
+   are N − 1 — maximally thick ✓.
+ • Blocks-of-b constructions: for the block-of-3 decomposition of the magic phase
+   (f = Π_B e(|x_B|/8), each block expanded in the four phases i^{a|x_B|}, giving
+   N ≤ 4^{n/3} = 2^{0.667n}), the row sums equal (2 + 2·2^{−3/2})^{n/3} − 1 = 2.707^{n/3} ≫ 1 ✓.
+ • Two-qubit blocks give frank₃ ≤ 3^{n/2} (verified by hand: e(|x|/8) on two bits lies in the
+   span of 1, i^{|x|}, i^{−|x|}), superseded by the block-of-3 bound 4^{n/3}.
+So the best known upper bound for the full-support model is frank₃(e(P_T)) ≤ 4^{n/3}, every
+known decomposition is thick, and Theorem T explains why: anything shorter than 2^{0.2075n}
+MUST be.
+
+**What this closes and what survives.**
+ CLOSED: the σ/thickness dichotomy as a proof strategy (§10.10's Corollary is vacuous in the
+ useful regime); with it, the last route that used only second-order data.
+ SURVIVES: the conditional theorems (X1, X2 — (H1)/surjectivity are hypotheses on the phase
+ system that are NOT implied by Theorem T, since thickness does not imply dependence or
+ deficiency), and the upper bound 4^{n/3}.
+ The honest position: within second-order/Gram-based methods the problem is now provably
+ closed; an unconditional bound requires a genuinely different invariant — one sensitive to
+ the target beyond its correlation profile, as §10.9(5) already indicated.
+
+## 11. INVARIANTS BEYOND THE CORRELATION PROFILE — a wandering, with one real find
+
+### 11.1 ★★★ THE DIGIT (LUCAS) REDUCTION: the magic phase IS a degree-4 symmetric phase
+[PROVED — equivalence up to a factor 16]
+
+By Kummer/Lucas, for x ∈ F₂ⁿ the k-th binary digit of the Hamming weight is
+    bit_k(|x|) = C(|x|, 2^k) mod 2 = e_{2^k}(x) mod 2,
+where e_j is the j-th elementary symmetric polynomial. Hence |x| ≡ e₁ + 2e₂ + 4e₄ (mod 8) and
+    **f(x) = ζ₈^{|x|} = ζ₈^{e₁(x)}·i^{e₂(x)}·(−1)^{e₄(x)}.**
+Now ζ₈^{e₁} and i^{e₂} are TWO-VALUED, hence each is a 2-term combination of dictionary
+elements: ζ₈^{e₁} = A + B(−1)^{e₁} with (−1)^{e₁} a character; i^{e₂} = C + D(−1)^{e₂} with
+(−1)^{e₂} a classical quadratic phase. Since quadratic phases form a group under multiplication,
+multiplying a decomposition by a dictionary element preserves term count, so
+    **frank₃(e(P_T)) ≤ 4·frank₃((−1)^{e₄})  and  frank₃((−1)^{e₄}) ≤ 4·frank₃(e(P_T)).**
+So, up to a factor 16, the full-support magic-state problem IS the following purely classical
+question:
+    **how many quadratic phases are needed to write (−1)^{e₄(x)}, e₄ = the 4th elementary
+    symmetric polynomial over F₂ (equivalently, the ±1 function of the 4's-bit of |x|)?**
+This is an invariant of a completely different type: it replaces the analytic correlation
+profile ε by an algebraic DEGREE-4 SYMMETRIC structure. Consequences and opportunities:
+ • The target is now SYMMETRIC (weight-based), so the whole symmetric-function toolkit applies:
+   Grolmusz–Tardos, the Constant Degree Hypothesis line, and in particular Kawałek–Weiß
+   (STACS 2025, arXiv:2311.17440) who prove CDH for SYMMETRIC circuits. Our target is exactly a
+   symmetric degree-4 phase against MOD2∘AND₂-type sums.
+ • It explains the appearance of the mod-8 indicator in Mehraban–Tahmasbi's Theorem 1.4: their
+   hard function is the same object viewed through its level sets.
+ • It suggests a graded attack: the analogous reduction for depth-d magic states gives
+   (−1)^{e_{2^{d−1}}}, so the difficulty is exactly the degree jump 2 → 4 (dictionary degree 2,
+   target degree 4).
+
+### 11.2 Other invariants considered (recorded, weaker)
+ • **Galois equivariance.** For odd k, σ_k(e(Q)) = e(kQ) and σ_k(f) = f^k = f·i^{|x|} (a
+   dictionary multiple, since f³ = f·i^{|x|}). Applying σ_k to a minimal decomposition yields
+   another minimal decomposition; hence the SET of minimal decompositions is invariant under
+   p ↦ p^k·(i^{|x|})^{-1}. If the minimizer is unique, its phase set is Galois-invariant.
+ • **Permutation symmetry.** f is symmetric, so the set of minimal decompositions is
+   S_n-invariant. Concrete fact [PROVED]: there are only EIGHT symmetric quadratic phases up to
+   constants — (−1)^{a e₁ + b e₂}i^{c|x|}, a,b,c ∈ {0,1} — and every one of them has period 4
+   in |x|, whereas f has period 8; so f is NOT in their span. Any decomposition therefore uses
+   non-symmetric phases, hence (if unique) full S_n-orbits, of size ≥ n.
+ • **π-adic filtration.** In Z[ζ₈], π = 1 − ζ₈ has residue field F₂ and every root of unity is
+   ≡ 1 (mod π); writing p_i(x) = (1−π)^{a_i(x)} and f(x) = (1−π)^{|x|} and matching π-adic
+   orders relates the digits of |x| (i.e. e₁, e₂, e₄ — the same objects as §11.1) to the
+   dictionary data. At order π⁰ it only gives "the number of minimal-valuation coefficients is
+   even". The useful content is exactly the digit identity of §11.1.
+ • **Value-lattice.** Each f(x) lies in the finite set {Σc_iu_i : u_i ∈ μ₄}; combined with
+   f(x) ∈ μ₈ this constrains the coefficient lattice, but weakly.
+ • **Increment (winding).** Every edge of the cube changes f by a PRIMITIVE 8th root, while each
+   dictionary phase changes by a 4th root — the same depth obstruction as §11.1, in local form.
+
+### 11.3 REFEREE VERDICT on §11.1–11.2 (independent adversarial check) — reduction CONFIRMED,
+four of my justifications corrected
+
+**Confirmed sound:** the Lucas digit identity (checked weight by weight, m = 0..12); the
+factorization f = ζ₈^{e₁}i^{e₂}(−1)^{e₄} (with the 0/1 lift load-bearing); two-valuedness of the
+first two factors with A = (1±ζ₈)/2, C = (1±i)/2 all nonzero; (−1)^{e₁},(−1)^{e₂} ∈ D; group
+closure of D including the depth-one carry ¼(d⊕d′) + ½(dd′)·x (the carry lands in the classical
+linear slot, so degree ≤ 2 survives); and the equivalence, with the SHARP constants
+    **¼·frank₃((−1)^{e₄}) ≤ frank₃(ζ₈^{|x|}) ≤ 4·frank₃((−1)^{e₄}).**
+(My "factor 16" was the chained bound; 4 each way is the honest statement.)
+
+**Corrections to my justifications (mine, not the referee's):**
+ (C1) My reason for i^{e₂} ∉ D was WRONG. I claimed "(1/4)|q| has degree 4"; false in general —
+     for n = 2, ¼|x₁||x₂| is a Tao–Ziegler monomial of degree 3. Correct proof is a three-point
+     evaluation: x = 0 forces α = 0; x = e_a forces ½ℓ_a + ¼d_a = 0 hence ℓ_a = d_a = 0;
+     x = e_a + e_b then forces ¼ = ½M̃ ∈ {0,½}, contradiction. Same style proves
+     (−1)^{e₄} ∉ D for n ≥ 4.
+ (C2) MISSING HYPOTHESES: n ≥ 4 is needed in "(−1)^{e₄} ∉ D" and in the period-4 argument (for
+     n ≤ 3 the eight symmetric phases DO span the functions of |x| mod 4 and f IS in their span);
+     uniqueness of the Tao–Ziegler canonical form should be cited where used.
+ (C3) The eight-symmetric-phases fact yields only frank₃(f) ≥ 2 — a decomposition need not have
+     symmetric terms, and symmetrizing costs n!. Do not advertise it as more.
+ (C4) The GALOIS item has a genuine logical gap (σ ∈ Gal(Q(ζ₈)/Q) does not act on complex
+     coefficients; also α ∈ T need not be dyadic). Repairable — the linear system is
+     Q(ζ₈)-definable, so solvability over C descends — but then VACUOUS: f³ = f·i^{|x|},
+     f⁵ = f·(−1)^{|x|}, f⁷ = f·(−i)^{|x|}, so frank₃(f^k) = frank₃(f) already follows from group
+     closure. Galois symmetry gives NO leverage. Recorded as a dead end.
+
+### 11.4 LITERATURE VERDICT on the e₄ target — the reduction is a REDISCOVERY (in cleaner form),
+and the target already carries the known bounds
+
+**Not virgin territory.** PSV §1.4 already observes that T_n(x) depends only on |x| mod 8 and
+writes T_n = Σ_{j=0}^{7}b_jM_j with M_j the level-set indicators, explicitly stating that a
+super-linear bound on the mod-8 function's rank gives one for χ(H^{⊗n}). My Lucas factorization
+f = ζ₈^{e₁}i^{e₂}(−1)^{e₄} is a MULTIPLICATIVE refinement of that observation: it isolates a
+SINGLE function (−1)^{e₄} with a factor-4 equivalence, rather than a 8-term additive spread.
+Honest status: the equivalence class was known; this presentation of it (and the fact that the
+period-4 part of the mod-8 structure is FREE — (−1)^{e₂} has sparsity 1) appears not to be in
+print, but it is a repackaging, not a new theorem.
+
+**Consequently the known bounds transfer to g = (−1)^{e₄}, in both dictionaries** (classical and
+nonclassical: full-support i^{ℓ}(−1)^q functions ARE stabilizer states, so bounds stated against
+all of Stab_n apply):
+    exact: Ω(n) [PSV Thm 1.1]; and Ω̃(n²) via MT's δ = 0 remark (which our own first-session
+    sweep already established: MT Thm 1.1 holds at δ = 0 for any magic state);
+    approximate (constant δ, L²): Ω̃(n²) [MT Thm 1.4, verbatim about exactly |x| ≡ 0 mod 8];
+    upper: OUR block construction gives frank₃(g) ≤ 4·4^{n/3} = O(2^{0.667n}), better than the
+    trivial 2ⁿ the sweep found (stabilizer constructions like BSS/QPG do NOT transfer, since
+    they use proper affine supports and converting costs 2^{codim}).
+**So the reduction buys no new bound by itself** — its only value is as a change of language that
+might admit a new technique. Calibration unchanged: an exact ω(n²) bound for g is precisely the
+open problem.
+
+**Kawałek–Weiß (symmetric CDH) does NOT transfer [verified].** Two independent blockers: their
+top gate is MOD_q (converting to SUM_ℂ costs 2^s), and they require SYNTACTIC circuit symmetry,
+which a minimal sparse decomposition need not have (symmetrizing costs n!). Encouraging only as
+a diagnostic: their period obstruction p^{k_p} > d is sensitive to exactly the period-4 vs
+period-8 distinction that makes e₄ hard, and in THEIR model Theorem 1 does give 2^{Ω(n)} for e₄.
+Also confirmed: Lovett's Chevalley–Warning argument does not apply to g (it needs a single-point
+indicator; g is balanced-ish), and PSV state their own barrier ("our techniques extend to
+arbitrary functions of r stabilizer functions") which applies to g as well.
+
+**Reading list from the sweep:** MT §§1.2, 3–4 (the δ = 0 scope); PSV §§1.3–1.5; Kawałek–Weiß §4
++ Grolmusz's Degree Decreasing Lemma (DMTCS 4(2):247–254, 2001) — the only machinery in the
+literature that trades degree for size in a modular dictionary, i.e. structurally our
+degree-4 → degree-2 question.
