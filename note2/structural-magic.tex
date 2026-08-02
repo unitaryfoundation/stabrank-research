@@ -211,6 +211,28 @@ off-syndrome mass $M$ --- the formal extension of the decomposition to unrealize
 must blow up.
 \end{remark}
 
+\begin{corollary}[Trade-off form; weak hypotheses suffice for weak conclusions]\label{cor:Q}
+For every $\delta>0$: if $\sigma\le\varepsilon^{-2}2^{-\delta n}$ then $N\ge2^{\delta n}$. In
+particular a quasipolynomial conclusion $N\ge n^{\log n}$ needs only
+$\sigma\le\varepsilon^{-2}/n^{\log n}$, i.e.\ that the coefficients are not within a
+quasipolynomial factor of the largest $\ell^2$-norm compatible with $1=c^\dagger Gc$.
+Equivalently: \emph{every} decomposition of a magic phase satisfies
+\[
+  \text{either}\quad N\ \ge\ 2^{\delta n}\qquad\text{or}\qquad
+  \|c\|_2\ \ge\ \varepsilon^{-1}2^{-\delta n/2}.
+\]
+\end{corollary}
+
+\begin{remark}[Why the conclusion cannot be weakened into unconditionality]
+One might hope that aiming lower --- quasipolynomial instead of exponential --- would remove
+the hypothesis. It does not. Granting even the strongest conceivable conditioning bound
+$\lambda_{\min}\ge2^{-2N/3}$ (which is best possible: iterated Gauss identities realize
+$\lambda_{\min}\le2^{-2(N-1)/3}$), \cref{thm:X} becomes $\log_2N\ge0.415n-2N/3$, whose fixed
+point is $N\gtrsim0.62n$. The ceiling of this route is \emph{linear} and does not depend on
+the size of the target bound; the same is true of counting arguments (ceiling $n^2$) and
+rank-type arguments (ceiling $n$).
+\end{remark}
+
 \begin{remark}[Calibration]
 The mechanism of \cref{thm:X} is folklore in the qubit setting: since every stabilizer state
 has exponentially small overlap with $|T\rangle^{\otimes n}$, an exponential bound follows
