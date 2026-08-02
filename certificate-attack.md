@@ -2293,3 +2293,35 @@ circuit-carrying, ill-conditioned branch — the same object every route in this
 identified, now with the sharpest possible formulation: σ = (|E| + M)/|Γ| must be
 exponentially large, i.e. the formal extension of the decomposition to unrealized syndromes
 must blow up exponentially.
+
+## 10.8 Does relaxing EXPONENTIAL → QUASIPOLYNOMIAL open an unconditional route? [ANALYSIS]
+
+Answer: essentially no — but the hypothesis weakens a lot, which is worth banking.
+
+**(i) The σ-route's ceiling is LINEAR regardless of the target [PROVED].** Theorem X gives
+N ≥ λ_min·ε^{−2} with ε^{−2} = 2^{0.415n/2}= 2^{0.2075n} (p = 2 form: ε^{-2}=(4/3)^{n/2}).
+Even GRANTING the conditioning conjecture λ_min ≥ 2^{−2N/3} (which the telescoping Gauss
+chain shows is best possible), self-consistency gives
+    log₂N ≥ 0.415n − 2N/3  ⟹  N ≳ 0.62n.
+The fixed point is linear: the target size never enters. So no relaxation of the goal
+(exponential → quasipolynomial → n^{2+ε}) changes what this route can prove. Same for MT-type
+counting (ceiling n²) and rank-type arguments (ceiling n): all ceilings are POLYNOMIAL and sit
+far below quasipolynomial, so the relaxation cannot be exploited by any technique we have.
+
+**(ii) What the relaxation DOES buy: a much weaker hypothesis [PROVED].** Since
+N ≥ ε^{−2}/σ, the target N ≥ n^{log n} requires only
+    σ ≤ ε^{−2}/n^{log n} = 2^{0.2075n − log²n},
+whereas the exponential conclusion needed σ = O(1). So the conditional theorem can be stated
+with the hypothesis "the coefficients are not MAXIMALLY large" rather than "σ = 1":
+
+  **Corollary Q.** If σ = ‖c‖₂² ≤ ε^{−2}/n^{log n} then N ≥ n^{log n}. More usefully: for any
+  δ > 0, σ ≤ 2^{(0.2075−δ)n} implies N ≥ 2^{δn} — still exponential. Quasipolynomial is
+  therefore what one gets only in the extreme regime where σ is within a quasipolynomial
+  factor of its maximum possible value.
+
+**(iii) Consequence for how to state the paper.** The clean dichotomy is:
+   either ‖c‖₂² ≤ 2^{(0.2075−δ)n} — and then N ≥ 2^{δn}, exponential;
+   or ‖c‖₂ ≥ 2^{(0.104−δ/2)n} — the coefficients are exponentially large, within a
+   sub-exponential factor of the maximum permitted by 1 = c†Gc.
+No decomposition of a magic phase can avoid both. This is the strongest unconditional
+statement the method yields, and it is stated in the paper as the trade-off N·σ ≥ ε^{−2}.
