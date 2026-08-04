@@ -526,9 +526,90 @@ check of Theorem R5 (per-orbit SAT over ≤ 30 F₂ variables) would be a
 natural sanctioned verification under the no-scripts directive, if
 authorized.
 
-## §7. Consequence targets
+## §7. The decision: r(5) = 6 [MACHINE-DECIDED, certificate below]
 
-If §5 and all ten orbits of §6 are impossible: no 4-family at n = 5, so with
-Corollary 3.2, r(5) ∈ {6, 8} — the pivot's strict-growth outcome. If any case
-yields a family, r(5) = 4 and the refuter's conjecture r(n) = 2^{⌈n/2⌉} is
-false; either outcome resolves the pivot.
+Machine campaign of 2026-08-04, explicitly sanctioned by the project
+owner ("what are the next computational steps for you to run to prove
+this bound"). Scripts in `machine/`. Two kinds of results: verifications
+of Theorem R5, and a witness that settles 6 vs 8.
+
+### 7.1 Two independent machine verifications of Theorem R5
+
+(a) Affine-space check (`machine/r5_verify.c`). For every diagonal
+assignment d₁ = 0, d₂, d₃ ∈ F₂⁵, d₄ = d₂+d₃ (all 1024 zero-sum
+quadruples, using only the proven common-shift normalization of §2),
+the |T| = 3 constraints form an affine system in the 30 off-diagonal
+unknowns of M₂, M₃, M₄ (M₁ is eliminated by the pair constraints; its
+3×3 minors vanish identically, which the run confirms numerically).
+The top constraint C_{[5]} restricted to the solution space has degree
+≤ 2 (spot-verified by cubic-difference tests), so C_{[5]} ≡ 0 on the
+space iff it vanishes at a particular solution, at all single
+null-basis steps, and at all pairs. Determinants are computed by F₂
+Gaussian elimination and constraint rows extracted by evaluation, so
+nothing from §2's matchings formula is reused. Result: all 1024
+configurations pass; C_{[5]} ≡ 0 on the |T| ≤ 3 space everywhere.
+
+(b) SAT exhaustion (`machine/family_sat.py`), which unlike (a) also
+imposes the |T| = 4 constraints. The constraint polynomials are
+obtained by ANF interpolation of actual determinant evaluations, CNF
+via Tseitin gates, solver CaDiCaL 1.9.5. All 1024 diagonal
+configurations are UNSAT for N = 4 at n = 5. The same encoder
+reproduces the known values as controls: no 2-family at n = 3, 4, 5;
+4-families exist at n = 3 and n = 4 (models re-verified against the
+original definition Σ_i det(M_i + diag x) = 1 for all x before being
+accepted).
+
+### 7.2 A 6-family at n = 5 exists
+
+Diagonal orbits at n = 5, N = 6: the 2²⁰ zero-sum diagonal 6-tuples
+with d₁ = 0 reduce to 86 canonical orbits under S₅ × shift × reorder
+(`machine/canon.c`). SAT search over the orbits found a model at orbit
+17, diagonals (0, 0, e₁, e₁, e₂, e₂). Witness (symmetric, entries in
+F₂; rows of each matrix):
+
+    M₁ = 01111 10010 10011 11101 10110
+    M₂ = 00000 00100 01011 00101 00110
+    M₃ = 10010 00001 00010 10101 01010
+    M₄ = 10100 00000 10010 00101 00010
+    M₅ = 00000 01010 00000 01001 00010
+    M₆ = 01001 11101 01000 00001 11010
+
+(row a, position b is the entry M[a][b]; e.g. M₁ has zero diagonal and
+edge set {12, 13, 14, 15, 24, 34, 35, 45}). Verification is finite and
+independent of every derivation in this file: for each of the 32
+vectors x ∈ F₂⁵, Σ_{i=1}^{6} det(M_i + diag x) = 1 over F₂. Checked
+twice with independent implementations (bit-level Gaussian elimination
+inside the search; exact integer determinants reduced mod 2 in sympy,
+`machine/verify_6family.py`). The matrices are pairwise distinct, as
+Theorem R5 forces (an equal pair would cancel and leave a 4-family).
+
+**Theorem R6 (machine-assisted).** r(5) = 6. The lower bound is
+Theorem R5 with Corollary 3.2 (no 2-family at odd n, no 4-family by
+R5); the upper bound is the explicit witness above.
+
+### 7.3 Consequences and the new growth picture
+
+The refuted conjecture r(n) = 2^{⌈n/2⌉} predicted r(5) = 8. The known
+values are now
+
+    r(1) = 2, r(2) = 2, r(3) = 4, r(4) = 4, r(5) = 6,
+
+(r(2) = 2 via the witness M₁ = antidiagonal(1,1), M₂ = 0, checked by
+the same encoder). Every data point fits the linear formula
+
+    r(n) = 2⌈n/2⌉,
+
+which the product bound is consistent with (r(6) ≤ r(4)r(2) = 8;
+linear predicts 6). This reorients the program: if r(n) is linear, the
+staircase system in its present symmetric-determinant form cannot by
+itself give superlinear lower bounds, and the conditional 2^{Ω(√n)}
+route through r_der must either find growth elsewhere in the hierarchy
+(derived/depth-capped variants) or fail. Deciding r(6) is therefore
+the next pivot: r(6) = 6 (linear continues) versus r(6) = 8 (the
+product bound is tight and growth is stepwise-but-faster).
+
+Next computational rungs: r(6) via N = 6 orbit search at n = 6 (2²⁴
+raw configurations, canonical orbits pending); r(7) ∈ 2ℤ with linear
+prediction 8 (needs N = 6 exclusion plus an 8-family, or a 6-family
+for a refutation in the other direction; the orbit enumeration at
+n = 7 needs a smarter canonicalizer or the remote box).

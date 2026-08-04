@@ -478,3 +478,19 @@ Established 2026-07-31:
   the prover/refuter convergent pivot in the growth direction; conjecture
   r(n) = 2^{⌈n/2⌉} remains open (6 vs 8 at n = 5 undecided). Pending: one
   independent verification pass; optional sanctioned SAT sanity check.
+
+- SESSION 2026-08-04 (Fable 5, cont.) — r(5) = 6 DECIDED, conjecture refuted:
+  owner sanctioned a machine campaign ("next computational steps"). (1) Theorem
+  R5 verified twice independently: affine-space check over all 1024 diagonal
+  configs (machine/r5_verify.c, C_{[5]} ≡ 0 on the |T| ≤ 3 space everywhere),
+  and SAT exhaustion including |T| = 4 (machine/family_sat.py, all UNSAT;
+  encoder controls reproduce r(3) = r(4) = 4 and the odd-n N = 2 kill).
+  (2) 6-family search at n = 5: 2²⁰ diagonal configs reduce to 86 canonical
+  orbits (machine/canon.c); SAT hit at orbit 17, diagonals (0,0,e₁,e₁,e₂,e₂).
+  Explicit witness in staircase-r5.md §7.2, verified against the original
+  definition by two independent implementations (bit-level + sympy exact).
+  So r(5) = 6 (Theorem R6): lower from R5, upper from witness. The refuter's
+  conjecture r(n) = 2^{⌈n/2⌉} is FALSE; all known values r(1..5) = 2,2,4,4,6
+  fit r(n) = 2⌈n/2⌉ (linear). Program reorientation: linear r(n) would cap
+  the plain staircase route at linear bounds; next pivot is r(6) = 6 vs 8
+  (orbit enumeration at n = 6 running). r(2) = 2 settled en passant.
