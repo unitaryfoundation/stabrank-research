@@ -26,16 +26,22 @@ the second hit). Verified against Σ_i det(M_i + diag x) = 1 for all
 ## Lower bound status
 
 - No 2-family (hand, any n ≥ 3).
-- No 4-family: OPEN at n = 7. The all-zero-diagonal orbit dies
-  analytically (odd alternating determinants make the top constraint
-  0 = 1 at the linear level, which the enumerator reports as an
-  infeasible system). The remaining 30 canonical orbits have free
-  dimension 38 (23 orbits) or 48 (7 orbits) after linear elimination:
-  ~230 core-hours of bitsliced enumeration, not run. The better route
-  is a hand theorem: the R5 mechanism (every case dies at C_top ≡ 0
-  modulo the |T| ≤ 3 layer) plus the D₀/Pfaffian machinery of
-  staircase-r6 look like they generalize to "no 4-family for all
-  n ≥ 5"; that would give r(7) ∈ {6, 8} with no computation.
+- No 4-family: 8 of 31 orbits dead, 23 in progress. Orbit 1
+  (all-zero diagonals) dies analytically (odd alternating determinants
+  make the top constraint 0 = 1 at the linear level). Orbits 2-8 are
+  the two-pair patterns (0, 0, d, d), s = |d| = 1..7: killed by the
+  pair-substituted affine method (`machine/kill4p.c`): setting
+  M2 = M1 + U, M4 = M3 + U (forced by the pair constraints), each
+  nonlinear constraint whose quadratic part cancels between pair
+  members is re-extracted as an affine row; for every one of the 2^21
+  candidate U (per orbit) the affine system is already inconsistent,
+  so no enumeration is needed. The same holds at n = 5 (mirroring the
+  hand proof of R5 §5) and at n = 4 the method reproduces the known
+  count 129024 exactly. Conjecture: the (0,0,d,d) case dies at the
+  substituted affine level for every odd n — a finite-looking hand
+  theorem. The 23 generic orbits (free dimension 38) are running as a
+  sharded bitsliced-enumeration campaign on the remote box
+  (~175 core-hours; owner authorized stopping the prior workload).
 - No 6-family at n = 7 would give r(7) = 8; exhaustion is far out of
   reach (free dimension ~70), and a budgeted SAT hunt over 62
   structured paired-diagonal candidates is running (UNKNOWNs so far,

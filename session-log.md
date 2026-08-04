@@ -520,3 +520,15 @@ Established 2026-07-31:
   (product bound reproved); additive 2⌈n/2⌉ construction still open. Next
   theorem targets: no-4-family for all n ≥ 5 (R5 mechanism + D₀/Pfaffian
   machinery); closed-form linear-size families.
+
+- SESSION 2026-08-04 (Fable 5, cont.) — n=7 4-family exclusion mostly done:
+  orbits 2-8 ((0,0,d,d) two-pair patterns, free dim 48) killed in seconds by
+  the pair-substituted affine method (machine/kill4p.c): M2=M1+U, M4=M3+U;
+  substituted constraints that become affine are harvested as rows; feasible
+  U count = 0 for ALL 2^21 U in every orbit, at n=5 and n=7 alike (n=4
+  control reproduces 129024). Orbit 1 analytic. Remaining 23 orbits (free 38)
+  running on remote box UNATCO (qLDPC search stopped with owner permission,
+  results preserved; 184 sharded kill4 jobs, resume-safe runner + watchloop
+  under ~/work/k74/). If all return 0: r(7) in {6,8}. Local N=6 hunt at n=7
+  continues (all UNKNOWNs so far). New conjecture: two-pair case dies at the
+  substituted affine level for every odd n.
