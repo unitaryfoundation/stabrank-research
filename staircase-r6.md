@@ -66,10 +66,10 @@ Pf₆(D₀ + K) = Pf₆(D₀) + Pf₆(K).
 
 Machine-established over all 2³⁰ pairs (implicitly, via the validated
 D₀ computation, which checks exactly this through the φ_K constants).
-A Nullstellensatz certificate with multipliers of degree ≤ 1 does not
-exist (`machine/cert.py`, exhaustive linear-algebra search including
-constant terms), so a hand proof needs either quadratic multipliers or
-an idea; the vertex-expansion identity
+Nullstellensatz certificates with multipliers of degree ≤ 1
+(`machine/cert.py`) and degree ≤ 2 (`machine/cert2.py`, 23145 × 6990
+GF(2) system) do not exist, so a hand proof needs degree ≥ 3
+multipliers or an idea; the vertex-expansion identity
 Pf(D₀+K) + Pf(D₀) + Pf(K) = Σ_{f ∋ v} [d_f Pf_{T_f}(K) + k_f Pf_{T_f}(D₀)]
 (valid for every vertex v, using the hypothesis on the five T_f at v)
 shows the obstruction R_v is independent of v, which a proof could
