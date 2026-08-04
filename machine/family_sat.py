@@ -155,7 +155,14 @@ def solve_config(n, N, ds, edges, table):
         encode_xor(lits, target)
 
     with Cadical195(bootstrap_with=clauses) as s:
-        if not s.solve():
+        if BUDGET:
+            s.conf_budget(BUDGET)
+            res = s.solve_limited()
+        else:
+            res = s.solve()
+        if res is None:
+            return "UNKNOWN"
+        if not res:
             return None
         model = set(l for l in s.get_model() if l > 0)
         fam = []
@@ -180,10 +187,60 @@ def verify_family(n, fam):
     return True
 
 
+def load_anf_file(path, n, edges):
+    """Load a table produced by anfgen.c; verify a sample against the
+    in-process interpolation before trusting it."""
+    raw = {}
+    with open(path) as f:
+        for line in f:
+            parts = line.split()
+            d, T, cnt = int(parts[0]), int(parts[1]), int(parts[2])
+            mons = []
+            for tok in parts[3:3 + cnt]:
+                g = int(tok)
+                mons.append(frozenset(e for e in range(len(edges))
+                                      if (g >> e) & 1))
+            raw[(d, T)] = mons
+
+    class Table:
+        def __getitem__(self, key):
+            d, T = key
+            return raw[(d & T, T)]
+    # spot check against direct evaluation on random assignments
+    import random
+    rng = random.Random(7)
+    for _ in range(200):
+        T = rng.randrange(1 << n)
+        if bin(T).count("1") < 2:
+            continue
+        d = rng.randrange(1 << n)
+        bits = rng.randrange(1 << len(edges))
+        direct = minor(build_rows(n, d & T, bits, edges), T, n)
+        acc = 0
+        for mon in raw[(d & T, T)]:
+            if all((bits >> e) & 1 for e in mon):
+                acc ^= 1
+        assert acc == direct, f"table mismatch at d={d} T={T}"
+    return Table()
+
+
+BUDGET = 0
+
+
 def main():
+    global BUDGET
+    if "--budget" in sys.argv:
+        i = sys.argv.index("--budget")
+        BUDGET = int(sys.argv[i + 1])
+        del sys.argv[i:i + 2]
     n, N = int(sys.argv[1]), int(sys.argv[2])
     edges = [(a, b) for a in range(n) for b in range(a + 1, n)]
-    table = anf_table(n, edges)
+    tfile = None
+    if "--table" in sys.argv:
+        i = sys.argv.index("--table")
+        tfile = sys.argv[i + 1]
+        del sys.argv[i:i + 2]
+    table = load_anf_file(tfile, n, edges) if tfile else anf_table(n, edges)
     if len(sys.argv) > 3:
         configs = []
         with open(sys.argv[3]) as f:
@@ -198,9 +255,14 @@ def main():
                 x ^= v
             configs.append((0,) + tup + (x,))
     sat = 0
+    unknown = 0
     for ci, ds in enumerate(configs):
         fam = solve_config(n, N, ds, edges, table)
-        if fam is not None:
+        if fam == "UNKNOWN":
+            unknown += 1
+            print(f"UNKNOWN (budget) ds={ds}", file=sys.stderr)
+            fam = None
+        elif fam is not None:
             if not verify_family(n, fam):
                 print(f"ENCODING BUG: model fails direct check, ds={ds}")
                 sys.exit(1)
@@ -216,8 +278,9 @@ def main():
         if (ci + 1) % 500 == 0:
             print(f"  ...{ci+1}/{len(configs)} configs, {sat} SAT",
                   file=sys.stderr)
-    print(f"n={n} N={N}: {len(configs)} configs, {sat} SAT "
-          f"-> {'family exists' if sat else 'NO family (UNSAT everywhere)'}")
+    print(f"n={n} N={N}: {len(configs)} configs, {sat} SAT, "
+          f"{unknown} unknown -> "
+          f"{'family exists' if sat else 'no family found'}")
 
 
 if __name__ == "__main__":

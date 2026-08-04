@@ -509,3 +509,14 @@ Established 2026-07-31:
   and was killed). Next: r(7) data point (8-family search needs anfgen
   table); mathematical pivot to derived variants / RELFAC since linear r(n)
   caps the plain staircase route.
+
+- SESSION 2026-08-04 (Fable 5, cont.) — r(7) ≤ 8: staircase-r7.md. Explicit
+  8-family at n = 7, diagonals (0,0,e₁,e₁,e₂,e₂,e₃,e₃) (budgeted SAT over
+  structured paired-diagonal candidates, C ANF table; witness verified twice).
+  Beats product bound 12; matches linear prediction. 4-family exclusion at
+  n = 7 NOT run (free dims 38/48 after linear elimination, ~230 core-hours;
+  zero-diag orbit dies analytically). Doubling identity isolated:
+  det(M+E_ab+X)+det(M+X) = minor on complement of {a,b}; gives r(n) ≤ 2r(n−2)
+  (product bound reproved); additive 2⌈n/2⌉ construction still open. Next
+  theorem targets: no-4-family for all n ≥ 5 (R5 mechanism + D₀/Pfaffian
+  machinery); closed-form linear-size families.

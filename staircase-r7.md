@@ -1,0 +1,72 @@
+# staircase-r7: r(7) ≤ 8; status r(7) ∈ {4, 6, 8}
+
+Same sanctioned campaign (2026-08-04). The linear formula predicts
+r(7) = 8; the product bound only gave r(7) ≤ r(6)r(1) = 12.
+
+## Upper bound: an explicit 8-family at n = 7
+
+Diagonals (0, 0, e₁, e₁, e₂, e₂, e₃, e₃), continuing the paired
+pattern of the n = 5 witness. Rows (position b of row a = M[a][b]):
+
+    M₁ = 0101011 1000010 0000001 1000100 0001001 1100000 1010100
+    M₂ = 0000001 0011001 0100110 0100100 0011001 0010000 1100100
+    M₃ = 1110110 1001111 1001110 0110000 1110011 1110100 0100100
+    M₄ = 1100000 1001110 0000011 0100000 0100011 0110100 0010100
+    M₅ = 0111001 1101011 1001001 1110001 0000010 0100101 1111010
+    M₆ = 0011000 0111101 1100101 1100001 0110010 0000101 0111010
+    M₇ = 0001110 0010100 0111100 1010011 1110000 1001001 0001010
+    M₈ = 0010011 0011000 1111010 0110011 0000000 1011001 1001010
+
+Found by budgeted SAT over structured paired-diagonal candidates
+(`machine/genconf7.py`, ANF table from `machine/anfgen.c`; the first
+candidate (0,0,e₁,e₁,e₂,e₂,e₁+e₂,e₁+e₂) exhausted its conflict budget,
+the second hit). Verified against Σ_i det(M_i + diag x) = 1 for all
+128 x by two independent implementations.
+
+## Lower bound status
+
+- No 2-family (hand, any n ≥ 3).
+- No 4-family: OPEN at n = 7. The all-zero-diagonal orbit dies
+  analytically (odd alternating determinants make the top constraint
+  0 = 1 at the linear level, which the enumerator reports as an
+  infeasible system). The remaining 30 canonical orbits have free
+  dimension 38 (23 orbits) or 48 (7 orbits) after linear elimination:
+  ~230 core-hours of bitsliced enumeration, not run. The better route
+  is a hand theorem: the R5 mechanism (every case dies at C_top ≡ 0
+  modulo the |T| ≤ 3 layer) plus the D₀/Pfaffian machinery of
+  staircase-r6 look like they generalize to "no 4-family for all
+  n ≥ 5"; that would give r(7) ∈ {6, 8} with no computation.
+- No 6-family at n = 7 would give r(7) = 8; exhaustion is far out of
+  reach (free dimension ~70), and a budgeted SAT hunt over 62
+  structured paired-diagonal candidates is running (UNKNOWNs so far,
+  consistent with nonexistence but proving nothing).
+
+## A doubling identity and what it does not give
+
+For symmetric M over F₂, flipping one off-diagonal entry obeys the
+exact identity
+
+    det(M + E_ab + X) + det(M + X) = det((M + X)_{[n] \ {a,b}}),
+
+(X = diag x; matchings through the pair {a,b} are exactly the toggled
+terms). Consequence: if {C_j} is an N'-family on [n] \ {a,b}, the 2N'
+matrices {C_j, C_j + E_ab} (zero-extended) form a 2N'-family at n, so
+r(n) ≤ 2r(n−2). This reproves the product bound r(2)r(n−2) but with a
+one-edge mechanism; the observed growth r(n) = 2⌈n/2⌉ is additive
+(+2 per two coordinates), so the true construction must reuse pairs
+across several difference-edges at once (the witnesses' diagonal pairs
+(0,0), (e₁,e₁), ..., (e_m,e_m) at odd n are the visible trace).
+Extracting that construction in closed form would settle
+r(n) ≤ 2⌈n/2⌉ for all n. Open.
+
+## Known values and predictions
+
+    n     : 1  2  3  4  5  6  7
+    r(n)  : 2  2  4  4  6  6  ∈{4,6,8} (linear formula: 8)
+
+Next: (a) hand theorem "no 4-family for n ≥ 5"; (b) closed-form
+2⌈n/2⌉-family construction; (c) if both land, r(7) = 8 reduces to the
+6-family exclusion at n = 7, which needs the structural theorem rather
+than enumeration. The staircase's value to the quasi-polynomial
+program remains as stated in staircase-r6.md: linear r(n) caps this
+route, so the growth must be sought in r_der / RELFAC.

@@ -44,7 +44,7 @@ static int cmp_u64(const void *a, const void *b) {
 int main(int argc, char **argv) {
     if (argc != 4) { fprintf(stderr, "usage: canon n N out\n"); return 1; }
     n = atoi(argv[1]); N = atoi(argv[2]);
-    if (n > 6 || N > 8) { fprintf(stderr, "too big\n"); return 1; }
+    if (n > 7 || N > 8) { fprintf(stderr, "too big\n"); return 1; }
     int fact = 1;
     for (int i = 2; i <= n; i++) fact *= i;
     NP = fact;
