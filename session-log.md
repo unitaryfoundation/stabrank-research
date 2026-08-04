@@ -494,3 +494,18 @@ Established 2026-07-31:
   fit r(n) = 2⌈n/2⌉ (linear). Program reorientation: linear r(n) would cap
   the plain staircase route at linear bounds; next pivot is r(6) = 6 vs 8
   (orbit enumeration at n = 6 running). r(2) = 2 settled en passant.
+
+- SESSION 2026-08-04 (Fable 5, cont.) — r(6) = 6: staircase-r6.md. Upper:
+  zero-diagonal 6-family at n = 6 (SAT, first of 218 orbits; sympy-verified).
+  Lower: no 4-family at n = 6, exhaustive over 23 diagonal orbits: 16 by
+  bitsliced enumeration (machine/kill4.c, also re-verifies R5 at n = 5 a third
+  way), 6 sharded at free dim 35, and the zero-diagonal orbit (free 45) by the
+  D₀ reduction (machine/zero6.c, validated on the n = 4 count 129024). The
+  zero-diag case reduces analytically to a Pfaffian additivity lemma
+  (local mixed-pm orthogonality on 4-sets ⟹ Pf₆ additive), machine-true,
+  no degree-≤1 certificate (machine/cert.py); hand proof open. Data now
+  r(1..6) = 2,2,4,4,6,6 = 2⌈n/2⌉ throughout. SAT abandoned for exclusions
+  (XOR Tseitin UNSAT instances are resolution-hard; one run wedged >25 min
+  and was killed). Next: r(7) data point (8-family search needs anfgen
+  table); mathematical pivot to derived variants / RELFAC since linear r(n)
+  caps the plain staircase route.
