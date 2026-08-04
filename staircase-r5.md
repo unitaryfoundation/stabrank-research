@@ -462,9 +462,69 @@ cancelling (constants, τ-, Xc-, φ_l- and cross-bilinear layers each
 appear twice; the residual Σ_{a≠b} ρ_{a4}ρ_{b4} is a doubled sum):
 C_{[5]} ≡ 0 ≠ 1. ∎  (m_{3,45} never occurs in C_{[5]}.)
 
-**Status: cases (i), (ii) and orbits O1, O2, O5–O10 impossible, all via
-|T| ≤ 3 and C_{[5]} only. Remaining: O3 (β,β,β,α,γ), O4 (β,β,α,α,γ).**
-[OPEN]
+### 6.12 Orbit O4 (z = 0; types β,β,α,α,γ) [PROVED-HERE]
+
+Vertices 1,2 = β; 3,4 = α; 5 = γ; supp d₂ = {1,2,5}, supp d₃ = {3,4,5},
+supp d₄ = {1,2,3,4}; linear layer m₂,34 + m₃,12 + Σ_{a≤4} m₄,a5; c = 1
+exactly on the six triples with a repeated type. (T3) yields, with
+x_k = (m₂+m₄)(m_{k5}), y_j = (m₃+m₄)(m_{j5}) (j ∈ {1,2}, k ∈ {3,4}):
+(m₂+m₃)(m_{jk}) = x_k + y_j on the four cross edges; m₃,12 =
+m₄,12 + 1 + P and m₂,34 = m₄,34 + 1 + R with P = (m₂+m₄)(m₁₃+m₂₃)
+(= same with k = 4, the consistency CA), R = (m₂+m₄)(m₁₃+m₁₄) + x₃+x₄
+(row-2 version equal by CA); and the two remaining relations
+(B″) (r₁+t₁)+(r₂+t₂) = p₂+p₄+P, (D″) (s₃+t₃)+(s₄+t₄) = q₃+q₄+R in the
+spoke entries r = m₂,·₅, s = m₃,·₅, t = m₄,·₅. Substituting into the
+compact form of §6.9: the constant and all linear layers cancel via
+(B″), (D″); the product layers reduce to R(t₁+t₂) + P(t₃+t₄) + CS + M5,
+and after replacing r+t = x, s+t = y and using both CA-equal versions of
+P, R appropriately, every remaining bilinear monomial occurs exactly
+twice. C_{[5]} ≡ 0 ≠ 1. ∎
+
+### 6.13 Orbit O3 (z = 0; types β,β,β,α,γ) [PROVED-HERE]
+
+Vertices 1,2,3 = β; 4 = α; 5 = γ; supp d₂ = {1,2,3,5}, supp d₃ = {4,5},
+supp d₄ = {1,2,3,4}; linear layer Σ_j m₂,j4 + m₂,45 + Σ_j m₄,j5 + m₄,45.
+(T3): with u_j = (m₂+m₄)(m_{j4}), w_j = (m₂+m₄)(m_{j5}),
+y_j = (m₃+m₄)(m_{j5}), τ = (m₂+m₄)(m₄₅):
+core edges satisfy m₃,jk = m₄,jk + 1 + u_j + u_k and
+m₂,jk = m₄,jk + u_j+u_k+w_j+w_k (the {1,2,3}-triangle relation is then
+automatic, rank 9); the mixed triples give (m₂+m₃)(m_{j4}) = τ + y_j.
+Substitution into §6.9 collapses everything except
+
+  Σ_{j≠k} c_j e_k + Σ_{j≠k} d_j g_k + Σ_{j≠k}(c_j+d_j)g_k
+  + Σ_{j≠k}(e_j+g_j)c_k
+
+(c, d = m₂, m₄ on 4-spokes; e, g = m₂, m₄ on 5-spokes), which vanishes
+as transpose pairs. C_{[5]} ≡ 0 ≠ 1. ∎
+
+## §6.14 Conclusion of the elimination [PROVED-HERE, pending one
+independent pass]
+
+**Theorem R5.** Let M₁, …, M₄ ∈ F₂^{5×5} be symmetric and satisfy
+Σ_i det((M_i)_T) = 0 for every T with |T| ≤ 3. Then
+Σ_i det₅(M_i) = 0. Consequently there is no 4-family at n = 5, and
+
+    r(5) ∈ {6, 8}:  r(4) = 4 < 6 ≤ r(5) — the first strict growth.
+
+*Proof.* C_{j} forces the diagonals to sum to zero; §4 splits into the
+three diagonal patterns; §4.1, §5, and §6.2–6.13 (all ten S₅ × GL₂(F₂)
+orbits of 2-flats) each derive C_{[5]} = 0 from |T| ≤ 3 alone. The
+|T| = 4 constraints and the entries of M₁ beyond the pair constraints
+were never needed. With Corollary 3.2, r(5) ∈ {6, 8}. ∎
+
+Remarks. (1) The refuter's conjecture r(n) = 2^{⌈n/2⌉} predicts
+r(5) = 8; deciding 6 vs 8 needs a 6-family exclusion or construction and
+is not attempted here. (2) The uniformity of the mechanism (every case
+died at C_{[5]} ≡ 0 mod the ≤3 layer) suggests a structural theorem
+behind Theorem R5; the compact form of §6.9 is the natural starting
+point for a case-free proof and for attacking general odd n. (3) Per
+the campaign's Final state A, strict growth feeds the STAIRCASE
+program: with the depth-cap (F2) and degree-taming (F3) conjectures it
+is the first step of the 2^{Ω(√n)} route; unconditionally it sharpens
+the finite side of N ≥ min{r_der(n), Ω(n/log n)}. (4) A machine sanity
+check of Theorem R5 (per-orbit SAT over ≤ 30 F₂ variables) would be a
+natural sanctioned verification under the no-scripts directive, if
+authorized.
 
 ## §7. Consequence targets
 

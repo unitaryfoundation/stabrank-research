@@ -461,3 +461,20 @@ Established 2026-07-31:
   Full record in campaign-registry.md. Outcome: frank3(F_4) <= 6 hence frank3(F_n) <= 6^{n/4}
   (new record upper bound); exact values frank3(F_1..F_3) = 2,3,4; STAIRCASE and RELFAC
   reduction programs with finite isolated gaps; ~12 barrier theorems closing method families.
+
+- SESSION 2026-08-04 (Fable 5, successor session) — STAIRCASE pivot resolved:
+  r(5) ∈ {6, 8} (staircase-r5.md, Theorem R5). Reconstructed the r(n) system
+  from the registry (symmetric matrices are load-bearing: asymmetric relaxation
+  has a 2-family at n = 3, cyclic + zero); re-derived matchings determinant,
+  parity, product bound, case split. All three diagonal patterns for 4-families
+  at n = 5 killed: (i) one line; (ii) all supports s = 1..5 via determined
+  difference matrix + even-multiplicity top cancellation; (iii) all ten
+  S₅ × GL₂ orbits of 2-flats via the compact top-constraint form
+  (Q_φ-bilinear over disjoint edge pairs) and the symmetric-representability
+  criterion (SYM) for orbits with a type-0 vertex. Every kill uses only
+  |T| ≤ 3 + C_{[5]}; |T| = 4 never needed. Mid-session: two algebra slips at
+  O7 caught by an explicit core example (logged in file); corrected machinery
+  then killed O5–O7 uniformly. First strict growth r(4) = 4 < r(5) confirms
+  the prover/refuter convergent pivot in the growth direction; conjecture
+  r(n) = 2^{⌈n/2⌉} remains open (6 vs 8 at n = 5 undecided). Pending: one
+  independent verification pass; optional sanctioned SAT sanity check.
