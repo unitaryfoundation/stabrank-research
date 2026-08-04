@@ -12,3 +12,6 @@
 # Python
 __pycache__/
 *.pyc
+
+# Background paper (arXiv:2107.10551) — keep local, do not commit
+2107.10551v2.pdf
