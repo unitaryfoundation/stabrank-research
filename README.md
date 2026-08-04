@@ -128,8 +128,8 @@ Bankable write-up: the 6^{n/4} upper bound (self-contained, verified).
 
 ## Conventions
 
-- **Branches are model-attributed**: `fable` = work by Claude Fable 5, `opus5` = work by
-  Claude Opus 5. New work goes on the branch of the model that produced it; merges are
+- **Branches are model-attributed**: `main` (formerly `fable`) = work by Claude Fable 5,
+  `opus5` = work by Claude Opus 5. New work goes on the branch of the model that produced it; merges are
   reviewed (see §8, §12 of `certificate-attack.md` for review protocols and verdicts).
 - **Status labels** in working files: [PROVED-HERE] = complete argument written, pending one
   independent pass; [SKETCH] = outlined, not complete; [OPEN] = target. Nothing unlabeled
