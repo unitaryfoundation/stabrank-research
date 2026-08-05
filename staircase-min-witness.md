@@ -56,3 +56,31 @@ with the XOR relation; cancellation by the pair-sum telescoping.
 Next: instantiate at n = 7 and check the 128 determinant sums
 directly; if it verifies, prove the general telescoping identity.
 Enumeration script: machine/enum_min.py.
+
+## Minimal classes for all n <= 5, and the phase change (2026-08-05)
+
+Minimal-weight solution classes (canonicalized):
+- n = 3, N = 4: min weight 2, ONE class: {0, E12, D_e0, D_e0 + E12}.
+  This is a 2-FLAT: base 0, directions U1 = E12, U2 = D_e0.
+- n = 4, N = 4 (zero diag): min weight 4, ONE class:
+  {0, E01, E01 + E23, E23}, the 2-flat spanned by two disjoint edges.
+  Sum = iterated difference Delta_{E01} Delta_{E23} det = the minor on
+  the empty complement = 1, i.e., the doubling identity applied twice.
+- n = 5, N = 6: min weight 10, 16 classes, pair-union (1-flat)
+  telescoping structure (see above), NOT a flat (6 is not a power of 2).
+
+Interpretation: for n <= 4 the minimal families are affine FLATS and
+the mechanism is iterated doubling, which produces family sizes 2^k.
+This is exactly why r(n) = 2^ceil(n/2) and r(n) = 2*ceil(n/2) agree
+for n <= 4 and why the exponential conjecture could only die at n = 5:
+the flat mechanism caps out and the telescoping pair mechanism takes
+over. The two known constructions are the k-flat (multiplicative,
+size 2^k) and the pair-telescope (additive, size 2m + 2); minimal
+families interpolate: flats up to n = 4, pair unions from n = 5.
+
+Recursion status: multiplicative recursion (doubling, r(n) <=
+2r(n-2)) is proved. The additive recursion (+2 coordinates, +2
+matrices: one new pair) is the ansatz; the n = 7 minimal-weight
+descent is running to test whether n = 7 minimal classes contain an
+n = 5 class as a sub-block, which would exhibit the inductive step
+explicitly.
