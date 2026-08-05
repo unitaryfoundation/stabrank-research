@@ -532,3 +532,22 @@ Established 2026-07-31:
   under ~/work/k74/). If all return 0: r(7) in {6,8}. Local N=6 hunt at n=7
   continues (all UNKNOWNs so far). New conjecture: two-pair case dies at the
   substituted affine level for every odd n.
+
+- SESSION 2026-08-05 (Fable 5, cont.) — PAIR RIGIDITY THEOREM proved for all
+  odd n (staircase-pair-rigidity.md; paper Theorem 5.4 with proof + figure).
+  Route: kill4p cert mode extracted the inconsistency certificates for the
+  (0,0,d,d) exclusions; every certificate was the substituted top constraint
+  ALONE, at n = 5 and n = 7, sparse and full-support d alike. Read off and
+  generalized: T3 classifies U (cut delta(A) inside supp d + W joined to all
+  of supp d); pair-sum identity turns C_[n] into a polynomial whose
+  coefficients count matchings covering W; parity argument (w>=2: factor w!;
+  w=1: two cancelling terms; w=0: m(a,b) odd for a+b odd) shows all
+  coefficients even, so C_[n] = 0 != 1. Parity facts brute-verified before
+  commit. Consequence: the two-pair case of no-4-family closed for ALL odd n;
+  remaining family for a general theorem: 2-flat diagonal patterns. Paper
+  draft (paper/rn-note.tex, 9pp): values, witnesses appendix, doubling
+  identity, R5 outline, methodology + epistemic status, pair rigidity
+  theorem, Pfaffian additivity conjecture, open problems. r(8) assessed:
+  deciding it needs a 6-family exclusion at free dim >= 84, ~2^46 times the
+  n=7 campaign; hardware (boxes, GPUs) buys linear factors against an
+  exponential wall, so only structural reductions can open it.
