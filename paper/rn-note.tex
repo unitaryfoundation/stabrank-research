@@ -3,6 +3,7 @@
 \usepackage[margin=1.1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
+\usepackage{tikz}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
 
 \newtheorem{theorem}{Theorem}[section]
@@ -43,7 +44,9 @@ exhaustive computer verifications with released code and validation
 controls, partially reduced to two structural statements of
 independent interest: a Pfaffian additivity lemma (local mixed
 perfect-matching parity on all $4$-subsets forces global additivity of
-the Pfaffian) and an affine rigidity property of paired families. We
+the Pfaffian), which remains open, and a pair rigidity statement,
+which we prove: for every odd $n$, no $4$-family has diagonals of the
+two-pair shape $(0, 0, d, d)$. We
 also prove an exact one-edge doubling identity for symmetric
 determinants over $\F$, giving $r(n) \le 2\,r(n-2)$, and state the
 open problems that would settle $r(n) = 2\lceil n/2\rceil$ in general.
@@ -360,9 +363,11 @@ difference $U$. Substituting this into each constraint cancels the
 quadratic parts between pair members, and the constraints that become
 affine are harvested as linear conditions. At both $n = 5$ and
 $n = 7$, for every one of the $2^{|E|}$ candidate differences $U$,
-the resulting affine system is already inconsistent: the exclusion
-needs no enumeration at all beyond linear algebra. We conjecture this
-affine rigidity for every odd $n$ (Problem~\ref{prob:pairs}).
+the resulting affine system is already inconsistent, and the machine
+certificates showed the inconsistency always involves the top
+constraint alone. Reading the certificates led to
+Theorem~\ref{thm:pairs}, which now covers this case for every odd
+$n$; the computations stand as confirmations.
 
 \emph{Validation.} Every tool was required to reproduce known
 answers through the identical code path before being trusted on an
@@ -428,22 +433,106 @@ cancellation, so a general additivity lemma would remove all
 zero-diagonal cases from Conjecture~\ref{conj:linear}'s lower
 direction by hand.
 
-The second statement is the affine rigidity observed in the
-equal-pairs reduction.
+The second statement is the rigidity of paired families at odd $n$,
+which we can prove outright. The machine certificates for the
+equal-pairs exclusions turned out to consist, in every observed
+instance, of the substituted top constraint alone; the following
+theorem is those certificates read off and generalized.
 
-\begin{conjecture}[Pair rigidity]\label{conj:pairs}
-For odd $n$ and every diagonal pattern $(0, 0, g, g)$ with
-$g \ne 0$, and every candidate common difference $U$, the affine
-system obtained by substituting $M_2 = M_1 + U$, $M_4 = M_3 + U$
-into~\eqref{eq:system} and collecting the constraints whose
-quadratic parts cancel is inconsistent.
-\end{conjecture}
+\begin{theorem}[Pair rigidity]\label{thm:pairs}
+Let $n$ be odd. No $4$-family at $n$ has diagonals
+$(0, 0, d, d)$.
+\end{theorem}
 
-This holds at $n = 5$ (where it mirrors the hand proof of
-Theorem~\ref{thm:r5}) and at $n = 7$ (verified for all $2^{21}$
-differences in each of the seven orbits). Since the affine system is
-explicit, Conjecture~\ref{conj:pairs} is a statement about a
-structured family of linear systems and looks approachable.
+\begin{proof}
+For $d = 0$ all four matrices are alternating of odd order and every
+determinant vanishes, so $C_{[n]}$ fails. Assume $d \ne 0$ and let
+$Z = \operatorname{supp}(d)$.
+
+The pair constraints force $M_2 = M_1 + U$ and $M_4 = M_3 + U$ for a
+common difference graph $U$, and the weight-$3$ constraints become
+conditions on $U$ alone: for every triple $\{p, q, r\}$,
+$u_{pq} d_r + u_{pr} d_q + u_{qr} d_p = 0$. These classify $U$
+(Figure~\ref{fig:ustructure}): triples with one vertex in $Z$ forbid
+edges outside $Z$; triples with two vertices in $Z$ force each
+outside vertex to be joined to all of $Z$ or none of it, defining
+$W$; and triples inside $Z$ give the triangle-parity condition, so
+$U|_Z$ is a cut $\delta(A)$ for some $A \subseteq Z$ (fix
+$v_0 \in Z$ and set $f(q) = u_{v_0 q}$; triangles through $v_0$ give
+$u_{qr} = f(q) + f(r)$).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.9,
+    zdot/.style={circle, fill, inner sep=1.6pt},
+    wdot/.style={circle, draw, fill=white, inner sep=1.6pt}]
+  \draw[rounded corners=10pt] (-2.3,-1.05) rectangle (2.3,1.05);
+  \node at (0,1.35) {$Z = \operatorname{supp}(d)$};
+  \node[zdot] (a1) at (-1.6,0.5) {}; \node[zdot] (a2) at (-1.6,-0.5) {};
+  \node at (-1.6,-1.35) {$A$};
+  \node[zdot] (b1) at (1.6,0.6) {}; \node[zdot] (b2) at (1.6,0) {};
+  \node[zdot] (b3) at (1.6,-0.6) {};
+  \node at (1.6,-1.35) {$Z \setminus A$};
+  \foreach \x in {a1,a2} \foreach \y in {b1,b2,b3}
+      \draw (\x) -- (\y);
+  \node[wdot] (w1) at (-4.2,0.4) {}; \node[wdot] (w2) at (-4.2,-0.4) {};
+  \node at (-4.2,-1.0) {$W$};
+  \foreach \x in {w1,w2} \foreach \y in {a1,a2,b1,b2,b3}
+      \draw[gray] (\x) -- (\y);
+  \node[wdot] at (4.0,0.4) {}; \node[wdot] at (4.0,-0.4) {};
+  \node at (4.0,-1.0) {isolated};
+\end{tikzpicture}
+\caption{The difference graphs $U$ allowed by the weight-$3$
+constraints: a cut $\delta(A)$ inside $Z$, a set $W$ of outside
+vertices joined to all of $Z$, and no other edges.}
+\label{fig:ustructure}
+\end{figure}
+
+By the pair-sum identity~\eqref{eq:pairsum} applied to both pairs,
+\[
+    C_{[n]} = \sum_{\emptyset \ne S \subseteq U \text{ matching}}
+    \Bigl[
+    \det\bigl((M_1)_{[n] \setminus V(S)}\bigr) +
+    \det\bigl((D_d + M_3)_{[n] \setminus V(S)}\bigr)
+    \Bigr].
+\]
+The $M_1$ terms vanish identically: they are alternating minors of
+odd order, since $|V(S)|$ is even and $n$ is odd. Expanding the
+$M_3$ terms by the matchings formula~\eqref{eq:matchings}, and using
+that $d$ is a fixed $0/1$ vector, the coefficient of a monomial
+$m^\mu$ ($\mu$ a partial matching of $K_n$) equals, modulo $2$,
+\[
+    N(\mu) = \#\bigl\{ S \ne \emptyset \text{ matching in } U :
+    V(S) \cap V(\mu) = \emptyset, \;
+    [n] \setminus V(S) \setminus V(\mu) \subseteq Z \bigr\}.
+\]
+We claim every $N(\mu)$ is even, so $C_{[n]}$ is the zero polynomial
+and the constraint $C_{[n]} = 1$ is unsatisfiable.
+
+Let $R = [n] \setminus V(\mu)$, of odd size, and
+$X = R \setminus Z$. If $X$ contains a vertex that is isolated in
+$U$ (outside $Z$, not in $W$), no qualifying $S$ exists. Otherwise
+$X = W' := W \cap R$, and a qualifying $S$ is a matching of the
+graph $\delta(A', B') \cup \bigl(W' \times (A' \cup B')\bigr)$
+covering $W'$, where $A' = A \cap R$, $B' = (Z \setminus A) \cap
+R$. Write $a, b, w$ for the sizes, $a + b + w$ odd, and let
+$m(a, b) = \sum_k \binom{a}{k}\binom{b}{k} k!$ count all partial
+matchings of $K_{a,b}$. The covering count is
+\[
+    \sum_i \binom{a}{i} \binom{b}{w - i}\, w!\;
+    m(a - i,\, b - w + i).
+\]
+If $w \ge 2$ every term is even. The parity of $m$ obeys
+$m(a,b) \equiv 0 \pmod 2$ if and only if $a$ and $b$ are both odd
+(induction on $m(a,b) = m(a-1,b) + b\,m(a-1,b-1)$). If $w = 1$ then
+$a + b$ is even and the count is
+$a\,m(a-1, b) + b\,m(a, b-1) \bmod 2$: for $a, b$ both even each
+term has an even factor, and for $a, b$ both odd both terms equal
+$1$ and cancel. If $w = 0$ then $X = \emptyset$, the empty matching
+is excluded by $S \ne \emptyset$, and the count of all matchings is
+$m(a, b)$ with $a + b$ odd, hence odd; removing the empty matching
+leaves an even $N(\mu)$.
+\end{proof}
 
 \section{Open problems}\label{sec:open}
 
@@ -465,11 +554,13 @@ modulo the weight-$\le 3$ layer) suggests a structural theorem.
 \end{question}
 
 \begin{question}\label{prob:pairs}
-Prove Conjectures~\ref{conj:pfaffian} and~\ref{conj:pairs}. Either
-would convert a block of the exhaustions into mathematics; both
-together, with their even-$n$ and general-odd-$n$ extensions, would
-put the lower direction of Conjecture~\ref{conj:linear} within reach
-of a finite amount of hand analysis per $n$.
+Prove Conjecture~\ref{conj:pfaffian}, and extend
+Theorem~\ref{thm:pairs} beyond the two-pair diagonal pattern. The
+remaining diagonal patterns for a general odd-$n$ no-$4$-family
+theorem are the two-dimensional affine ones (the ten orbits of
+Theorem~\ref{thm:r5} at $n = 5$); a uniform treatment of those in
+the style of Theorem~\ref{thm:pairs} would make ``no $4$-family for
+all $n \ge 5$'' a theorem.
 \end{question}
 
 \begin{question}
