@@ -43,9 +43,11 @@ the second hit). Verified against Σ_i det(M_i + diag x) = 1 for all
   sharded bitsliced-enumeration campaign on the remote box
   (~175 core-hours; owner authorized stopping the prior workload).
 - No 6-family at n = 7 would give r(7) = 8; exhaustion is far out of
-  reach (free dimension ~70), and a budgeted SAT hunt over 62
-  structured paired-diagonal candidates is running (UNKNOWNs so far,
-  consistent with nonexistence but proving nothing).
+  reach (free dimension ~70). The budgeted SAT hunt over 62 structured
+  paired-diagonal candidates CONCLUDED: 0 SAT, 5 proven UNSAT, 57
+  budget-exhausted UNKNOWN. No 6-family found; consistent with
+  r(7) = 8 but not a proof (budgeted, and the candidate list was not
+  exhaustive over diagonal orbits).
 
 ## A doubling identity and what it does not give
 
