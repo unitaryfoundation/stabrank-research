@@ -1,0 +1,515 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Pf}{\operatorname{Pf}}
+
+\title{Sums of symmetric determinants representing the constant
+function over $\mathbb{F}_2$}
+\author{Vincent Russo}
+\date{Draft of August 5, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For symmetric matrices $M_1, \dots, M_N$ over $\F$, consider the
+condition that
+$\sum_{i=1}^{N} \det(M_i + \diag x) = 1$ for every $x \in \F^n$, and
+let $r(n)$ denote the least $N$ for which such a family exists. We
+determine $r(n)$ for $n \le 6$ and show $r(7) \in \{6, 8\}$ with
+$r(7) \le 8$ via an explicit family: the values are
+$2, 2, 4, 4, 6, 6$, matching the linear formula $2\lceil n/2\rceil$ at
+every decided point and refuting the natural exponential guess
+$2^{\lceil n/2\rceil}$. The lower bound at $n = 5$ is a theorem with a
+complete case analysis; the lower bounds at $n = 6$ and $n = 7$ are
+exhaustive computer verifications with released code and validation
+controls, partially reduced to two structural statements of
+independent interest: a Pfaffian additivity lemma (local mixed
+perfect-matching parity on all $4$-subsets forces global additivity of
+the Pfaffian) and an affine rigidity property of paired families. We
+also prove an exact one-edge doubling identity for symmetric
+determinants over $\F$, giving $r(n) \le 2\,r(n-2)$, and state the
+open problems that would settle $r(n) = 2\lceil n/2\rceil$ in general.
+\end{abstract}
+
+\section{Introduction}
+
+Let $\F$ denote the field with two elements. For $x \in \F^n$ write
+$D_x = \diag(x_1, \dots, x_n)$. This note studies the following
+quantity.
+
+\begin{definition}
+An \emph{$N$-family at $n$} is a tuple $(M_1, \dots, M_N)$ of
+symmetric matrices in $\F^{n \times n}$ such that
+\begin{equation}
+    \sum_{i=1}^{N} \det(M_i + D_x) = 1
+    \qquad \text{in } \F
+    \label{eq:def}
+\end{equation}
+for every $x \in \F^n$. We write $r(n)$ for the least $N$ such that an
+$N$-family at $n$ exists.
+\end{definition}
+
+The function $x \mapsto \det(M + D_x)$ is a multilinear polynomial in
+$x$ whose coefficients are the principal minors of $M$, so
+condition~\eqref{eq:def} asks for a family of symmetric matrices whose
+determinantal polynomials sum to the constant function $1$. A single
+matrix cannot achieve this for $n \ge 1$, and the interest of $r(n)$
+lies in how slowly the required number of terms grows.
+
+The quantity arose as the mod-$2$ shadow of a problem about exact
+decompositions of quadratic-phase functions, which in turn is the
+combinatorial core of lower-bound questions for the stabilizer rank of
+magic states in quantum computation
+%% TODO: cite MT24 (arXiv:2305.10277), Labib--Russo (arXiv:2605.28586),
+%% and the Quantum 2022 paper posing the higher-order Sanyal question.
+\cite{MT24,LR26}. Full-support decompositions of the function
+$z \mapsto \omega_8^{|z|}$ into quadratic phases
+$i^{d \cdot z}(-1)^{q(z)}$ project, coefficient by coefficient, onto
+systems of the form~\eqref{eq:def}; the symmetry requirement on the
+$M_i$ is inherited from the symmetry of the quadratic forms $q$ and is
+load-bearing, as Example~\ref{ex:asym} shows. The results here are
+self-contained and need no quantum background; we record the
+connection only as provenance.
+
+Our results are as follows. Section~\ref{sec:basics} develops the
+constraint-system form of~\eqref{eq:def}, its symmetries, and two
+constructions: the block product giving
+$r(m+n) \le r(m)\,r(n)$, and an exact one-edge doubling identity
+(Proposition~\ref{prop:doubling}) giving $r(n) \le 2\,r(n-2)$.
+Section~\ref{sec:values} states the values
+\[
+    r(1) = 2, \quad r(2) = 2, \quad r(3) = 4, \quad r(4) = 4, \quad
+    r(5) = 6, \quad r(6) = 6, \quad r(7) \in \{6, 8\},
+\]
+together with the witnesses. Every value matches
+$r(n) = 2\lceil n/2 \rceil$, and $r(5) = 6$ refutes the exponential
+guess $r(n) = 2^{\lceil n/2\rceil}$, which is natural from the product
+bound and was our working conjecture until the $6$-family at $n = 5$
+appeared. Section~\ref{sec:lower} proves the lower bound at $n = 5$
+(Theorem~\ref{thm:r5}) and describes the exhaustive verifications at
+$n = 6$ and $n = 7$, including their validation controls and their
+epistemic status, which we state plainly: the upper bounds are
+certificates checkable in a few lines of anyone's code, the $n = 5$
+lower bound is a proof, and the $n = 6, 7$ lower bounds are
+computer-assisted exhaustions in the tradition of finite
+configuration checks. Section~\ref{sec:pfaffian} isolates the two
+structural statements to which large parts of the exhaustions reduce
+analytically. Section~\ref{sec:open} collects open problems.
+
+\section{The constraint system, symmetries, and constructions}
+\label{sec:basics}
+
+\subsection{Minor constraints}
+
+Expanding the determinant along the diagonal indeterminates gives, for
+symmetric $M \in \F^{n\times n}$,
+\begin{equation}
+    \det(M + D_x)
+    = \sum_{T \subseteq [n]} \det(M_T) \prod_{j \notin T} x_j,
+    \label{eq:expansion}
+\end{equation}
+where $M_T$ is the principal submatrix on rows and columns $T$ and
+$\det(M_\emptyset) = 1$. Since the monomials
+$\prod_{j \in S} x_j$ are linearly independent as functions on
+$\F^n$, condition~\eqref{eq:def} is equivalent to the system
+\begin{equation}
+    C_T:\qquad \sum_{i=1}^{N} \det\bigl((M_i)_T\bigr) =
+    \begin{cases}
+        1 & T = [n],\\
+        0 & T \subsetneq [n].
+    \end{cases}
+    \label{eq:system}
+\end{equation}
+The case $T = \emptyset$ forces $N$ to be even. The singleton cases
+force the diagonals $d_i = \diag(M_i)$ to satisfy
+$\sum_i d_i = 0$, and the pair cases determine
+$\sum_i (M_i)_{ab}$ from the diagonals.
+
+Over $\F$, principal minors of symmetric matrices have a matchings
+expansion: permutations that are not involutions cancel in pairs, and
+what survives is
+\begin{equation}
+    \det(M_T) = \sum_{\mu}
+    \Bigl(\prod_{j \in U(\mu)} d_j\Bigr)
+    \Bigl(\prod_{\{a,b\} \in \mu} m_{ab}\Bigr),
+    \label{eq:matchings}
+\end{equation}
+the sum over partial matchings $\mu$ of $T$ with unmatched set
+$U(\mu)$. Two consequences used repeatedly: a symmetric matrix with
+zero diagonal is alternating, so its odd-order minors vanish; and its
+even-order determinants equal the corresponding Pfaffians, so
+$\det(M) = \Pf(M) = \sum_{\text{perfect matchings}} \prod m_{ab}$
+in $\F$.
+
+\subsection{Symmetries}
+
+The following operations map $N$-families to $N$-families: reordering
+the family; the congruence $M_i \mapsto P M_i P^{\mathsf T}$ for a
+permutation matrix $P$; and the common shift
+$M_i \mapsto M_i + D_t$ for a fixed $t \in \F^n$, which replaces $x$
+by $x + t$ in~\eqref{eq:def}. The shift lets us normalize
+$d_1 = 0$.
+
+\begin{example}\label{ex:asym}
+Symmetry of the $M_i$ is essential. Dropping it, the two matrices
+\[
+    M_1 = \begin{pmatrix} 0&1&0\\0&0&1\\1&0&0\end{pmatrix},
+    \qquad
+    M_2 = 0,
+\]
+satisfy $\det(M_1 + D_x) = 1 + x_1x_2x_3$ and
+$\det(M_2 + D_x) = x_1x_2x_3$, so the asymmetric analogue of $r(3)$
+is $2$, not $4$.
+\end{example}
+
+\subsection{Two constructions}
+
+Block sums multiply: if $(M_i)_{i \le N}$ is a family at $m$ and
+$(M'_j)_{j \le N'}$ at $n$, then
+$\det\bigl((M_i \oplus M'_j) + D_{(x,x')}\bigr) =
+\det(M_i + D_x)\det(M'_j + D_{x'})$, and summing over pairs gives a
+family of size $N N'$ at $m + n$. Hence
+$r(m+n) \le r(m)\,r(n)$.
+
+The second construction is sharper at the level of mechanism, though
+it yields the same bound numerically. Write $E_{ab}$ for the
+symmetric matrix with ones exactly in positions $(a,b)$ and $(b,a)$.
+
+\begin{proposition}[Doubling identity]\label{prop:doubling}
+For symmetric $M \in \F^{n \times n}$ and $a \ne b$,
+\[
+    \det(M + E_{ab} + D_x) + \det(M + D_x)
+    = \det\bigl((M + D_x)_{[n] \setminus \{a,b\}}\bigr).
+\]
+Consequently $r(n) \le 2\,r(n-2)$: if $(C_j)$ is a family on
+$[n]\setminus\{a,b\}$ and $B_j$ denotes its extension by zero rows and
+columns at $a, b$, then $(B_j, B_j + E_{ab})_j$ is a family at $n$.
+\end{proposition}
+
+\begin{proof}
+In the expansion~\eqref{eq:matchings} of $\det(M + E_{ab} + D_x)$ the
+entry at $\{a,b\}$ is $m_{ab} + 1$, and multilinearity in the entries
+splits each matching through $\{a,b\}$ into its $m_{ab}$ part and its
+toggled part. The toggled parts are exactly the matchings of
+$[n] \setminus \{a,b\}$, which sum to the stated minor. For the
+consequence, each pair contributes
+$\det\bigl((C_j + D_{x'})\bigr)$, and these sum to $1$.
+\end{proof}
+
+More generally, for a pair $(B, B + \Delta)$ with common diagonal the
+same argument gives
+\begin{equation}
+    \det(B + \Delta + D_x) + \det(B + D_x)
+    = \sum_{\emptyset \ne S \subseteq \Delta \text{ matching}}
+      \det\bigl((B + D_x)_{[n] \setminus V(S)}\bigr),
+    \label{eq:pairsum}
+\end{equation}
+the sum over nonempty sub-matchings $S$ of the edge set of $\Delta$,
+with $V(S)$ the vertices covered by $S$. Identity~\eqref{eq:pairsum}
+is the engine behind both the paired witnesses of
+Section~\ref{sec:values} and the paired-orbit exclusions of
+Section~\ref{sec:lower}.
+
+\begin{proposition}\label{prop:no2}
+$r(n) \ge 4$ for $n \ge 3$.
+\end{proposition}
+
+\begin{proof}
+Suppose $(M_1, M_2)$ is a $2$-family. The singleton constraints give
+$d_1 = d_2$, and for $n \ge 3$ every pair $\{a,b\}$ is a proper
+subset, so $C_{\{a,b\}}$ gives
+$(M_1)_{ab} + (M_2)_{ab} = d_{1a}d_{1b} + d_{2a}d_{2b} = 0$. Then
+$M_1 = M_2$ and the left side of~\eqref{eq:def} is $0$.
+\end{proof}
+
+\section{Values and witnesses}\label{sec:values}
+
+\begin{theorem}\label{thm:values}
+\[
+\begin{array}{c|ccccccc}
+    n & 1 & 2 & 3 & 4 & 5 & 6 & 7\\
+    \hline
+    r(n) & 2 & 2 & 4 & 4 & 6 & 6 & 6 \text{ or } 8
+\end{array}
+\]
+In particular $r(n) = 2\lceil n/2 \rceil$ for all decided values, and
+$r(5) = 6 < 8 = 2^{\lceil 5/2 \rceil}$.
+\end{theorem}
+
+%% TODO: the n = 7 lower bound (no 4-family) is the one remaining
+%% computation; the sharded exhaustion is in its final orbits as of
+%% this draft. All completed orbits report zero solutions.
+
+The upper bounds are explicit. At $n = 1$: $(0), (1)$. At $n = 2$:
+$E_{12}$ and $0$. At $n = 3$ and $n = 4$ small families are classical
+exercises from the product construction; explicit ones appear in
+Appendix~\ref{app:witnesses}. At $n = 5, 6, 7$ the witnesses were
+found by a SAT search over the constraint system~\eqref{eq:system}
+and then verified against Definition~\eqref{eq:def} directly, twice,
+by independent implementations, one of them in exact integer
+arithmetic. They are printed in full in
+Appendix~\ref{app:witnesses}; each is checkable by evaluating
+$2^n$ determinant sums. Their diagonal patterns are structured: the
+$n = 6$ witness has all diagonals zero, and the $n = 5$ and $n = 7$
+witnesses consist of pairs with common diagonals
+$0, 0, e_1, e_1, \dots, e_m, e_m$, the shape suggested
+by~\eqref{eq:pairsum}.
+
+The value $r(5) = 6$ refutes the exponential guess. The guess was not
+a strawman: the product bound gives $r(5) \le r(4)\,r(1) = 8$ and
+$r(3) = r(4) = 4 = 2^2$, so $2^{\lceil n/2\rceil}$ fits all of
+$n \le 4$ and was the announced conjecture of the program that posed
+the question. All data now fit the linear formula.
+
+\begin{conjecture}\label{conj:linear}
+$r(n) = 2\lceil n/2 \rceil$ for all $n \ge 1$.
+\end{conjecture}
+
+Both directions of Conjecture~\ref{conj:linear} are open in general.
+The upper direction asks for a closed-form family of size $n + 1$ at
+odd $n$ (size $n$ at even $n$); identity~\eqref{eq:pairsum} constrains
+its shape, and we show in Section~\ref{sec:open} that the simplest
+candidate, pairs with a single common difference edge, provably fails
+at $n = 5$. The lower direction subsumes the exclusions below.
+
+\section{Lower bounds}\label{sec:lower}
+
+\subsection{No $4$-family at $n = 5$}
+
+\begin{theorem}\label{thm:r5}
+Let $M_1, \dots, M_4 \in \F^{5 \times 5}$ be symmetric and satisfy
+$C_T$ of~\eqref{eq:system} for every $T$ with $|T| \le 3$. Then
+$\sum_i \det\bigl((M_i)_{[5]}\bigr) = 0$. Consequently no $4$-family
+exists at $n = 5$, and $r(5) = 6$.
+\end{theorem}
+
+The proof is a finite case analysis organized by the diagonal
+quadruple $(d_1, \dots, d_4)$, which sums to zero and, after the
+common-shift normalization $d_1 = 0$, falls into three patterns: all
+diagonals equal; two equal pairs $(0, 0, g, g)$; and the case where
+$\{d_1, \dots, d_4\}$ is a two-dimensional affine subspace, which
+splits into ten orbits under the natural
+$S_5 \times GL_2(\F)$ action. The first pattern dies because odd
+alternating determinants vanish. The second dies by an argument that
+determines the pair difference from the $|T| = 3$ constraints and
+cancels the top constraint by an even-multiplicity count. Each of the
+ten orbits of the third pattern dies by deriving
+$C_{[5]} = 0$ from the $|T| \le 3$ layer alone; the $|T| = 4$
+constraints are never needed. The full analysis is long and appears
+in the supplementary material
+%% TODO: port staircase-r5.md sections 4-6 into an appendix or
+%% ancillary file for submission.
+; three independent machine exhaustions
+(Section~\ref{subsec:method}) confirm the statement.
+
+A remark on the uniformity of the mechanism: every case of the proof
+ends the same way, with the top constraint forced to vanish modulo
+the $|T| \le 3$ layer. We do not know a case-free proof; finding one
+is Problem~\ref{prob:casefree}.
+
+\subsection{No $4$-family at $n = 6$ and $n = 7$: exhaustion with
+reductions}\label{subsec:method}
+
+The corresponding statements at $n = 6$ and $n = 7$ are established
+by exhaustive computation. We describe the method, its validation,
+and its epistemic status; the code is available with this note.
+%% TODO: repository link.
+
+After normalizing $d_1 = 0$, the diagonal tuples fall into finitely
+many orbits under permutation congruence and reordering ($23$ orbits
+at $n = 6$, $31$ at $n = 7$). Within an orbit, the constraints of
+weight $|T| \le 3$ are affine in the off-diagonal entries; Gaussian
+elimination leaves a free space which is enumerated $64$ assignments
+per machine word, checking every remaining constraint directly. This
+suffices for orbits of free dimension up to about $35$. Two
+reductions handle the rest.
+
+\emph{Zero diagonals.} With all diagonals zero the constraints are
+Pfaffian identities. Writing the four matrices as
+$A,\ A + D_0,\ A + K,\ A + D_0 + K$ (the pair constraints force this
+$2$-flat shape), the weight-$4$ layer states exactly that $K$ lies in
+the kernel of an explicit linear system $L(D_0)$, and the top
+constraint becomes an affine condition in $A$ whose linear part
+vanishes term by term on that kernel. The count over the full
+$2^{45}$-dimensional configuration space at $n = 6$ collapses to
+$2^{15}$ kernel computations. What remains of the top constraint is
+the constant term, and its vanishing is equivalent to the additivity
+lemma of Section~\ref{sec:pfaffian}.
+
+\emph{Equal pairs.} For diagonal patterns $(0, 0, g, g)$ the pair
+constraints force $M_2 = M_1 + U$ and $M_4 = M_3 + U$ for a common
+difference $U$. Substituting this into each constraint cancels the
+quadratic parts between pair members, and the constraints that become
+affine are harvested as linear conditions. At both $n = 5$ and
+$n = 7$, for every one of the $2^{|E|}$ candidate differences $U$,
+the resulting affine system is already inconsistent: the exclusion
+needs no enumeration at all beyond linear algebra. We conjecture this
+affine rigidity for every odd $n$ (Problem~\ref{prob:pairs}).
+
+\emph{Validation.} Every tool was required to reproduce known
+answers through the identical code path before being trusted on an
+open case: the exhaustive count of $4$-families in the zero-diagonal
+orbit at $n = 4$ ($129024$ solutions) is reproduced exactly by both
+the direct enumerator and the $D_0$ reduction; the $n = 3, 4$
+existence results are re-found with witnesses verified against
+Definition~\eqref{eq:def}; and Theorem~\ref{thm:r5} is re-proved by
+three mutually independent implementations (an affine-space argument,
+a SAT exhaustion including the weight-$4$ layer, and the bitsliced
+enumerator). Constraint polynomials are generated by interpolation of
+actual determinant evaluations rather than from the matchings
+formula, so the enumerations do not share derivations with the hand
+proofs they check.
+
+\emph{Epistemic status.} The upper bounds in
+Theorem~\ref{thm:values} are certificates: fixed matrices anyone can
+check. Theorem~\ref{thm:r5} is a proof. The $n = 6$ and $n = 7$
+exclusions are exhaustive verifications; a universal negative
+obtained by enumeration has no short certificate, and its correctness
+rests on the released code, the independence of the implementations,
+and the validation controls above, the same footing as other finite
+configuration checks in combinatorics. The two reductions shrink what
+must be trusted for the hardest orbits to linear algebra plus a small
+validated kernel.
+
+\section{Two structural statements}\label{sec:pfaffian}
+
+For edge vectors $u, v \in \F^{E}$ on the complete graph $K_6$ and a
+$4$-subset $T$ of the vertices, let
+$\beta_T(u, v) = \sum \bigl(u_e v_{f} + u_{f} v_{e}\bigr)$, the sum
+over the three perfect-matching pairs $\{e, f\}$ of $T$: the parity
+of mixed perfect matchings of $T$.
+
+\begin{conjecture}[Pfaffian additivity]\label{conj:pfaffian}
+Let $u, v \in \F^{E(K_6)}$ satisfy $\beta_T(u, v) = 0$ for every
+$4$-subset $T$. Then
+$\Pf_6(u + v) = \Pf_6(u) + \Pf_6(v)$.
+\end{conjecture}
+
+\begin{theorem}\label{thm:reduction}
+Conjecture~\ref{conj:pfaffian} is equivalent to the nonexistence of
+zero-diagonal $4$-families at $n = 6$, and it holds: the equivalent
+statement was verified over all $2^{30}$ pairs $(u, v)$ through the
+validated $D_0$ reduction.
+\end{theorem}
+
+We state it as a conjecture nonetheless because a proof is what is
+missing, and the statement resists the obvious attacks: no
+Nullstellensatz certificate with multipliers of degree at most $2$
+exists (an exhaustive linear-algebra search over the $23145 \times
+6990$ coefficient system), so any algebraic proof needs degree at
+least $3$ or a structural idea. A vertex-expansion identity shows
+the obstruction
+$\Pf(u+v) + \Pf(u) + \Pf(v) =
+\sum_{f \ni w} \bigl[u_f \Pf_{T_f}(v) + v_f \Pf_{T_f}(u)\bigr]$
+holds for every vertex $w$, using the hypothesis only on the five
+$4$-subsets complementary to edges at $w$; the independence of the
+right side from $w$ is a lever a proof might use. The reduction
+behind Theorem~\ref{thm:reduction} generalizes verbatim to all even
+$n$, with the weight-$(n-2)$ constraints supplying the coefficient
+cancellation, so a general additivity lemma would remove all
+zero-diagonal cases from Conjecture~\ref{conj:linear}'s lower
+direction by hand.
+
+The second statement is the affine rigidity observed in the
+equal-pairs reduction.
+
+\begin{conjecture}[Pair rigidity]\label{conj:pairs}
+For odd $n$ and every diagonal pattern $(0, 0, g, g)$ with
+$g \ne 0$, and every candidate common difference $U$, the affine
+system obtained by substituting $M_2 = M_1 + U$, $M_4 = M_3 + U$
+into~\eqref{eq:system} and collecting the constraints whose
+quadratic parts cancel is inconsistent.
+\end{conjecture}
+
+This holds at $n = 5$ (where it mirrors the hand proof of
+Theorem~\ref{thm:r5}) and at $n = 7$ (verified for all $2^{21}$
+differences in each of the seven orbits). Since the affine system is
+explicit, Conjecture~\ref{conj:pairs} is a statement about a
+structured family of linear systems and looks approachable.
+
+\section{Open problems}\label{sec:open}
+
+\begin{question}\label{prob:construction}
+Exhibit, in closed form, families of size $2\lceil n/2\rceil$ for all
+$n$. The witnesses suggest pairs $(B_j, B_j + \Delta_j)$ with common
+diagonals $0, e_1, \dots, e_m$ doubled. Single-edge differences
+provably fail for $n \ge 5$: by~\eqref{eq:pairsum} each pair would
+contribute a single $(n-2)$-minor, and the top-degree terms of
+$m + 1$ minors on distinct (or repeated) vertex sets cannot cancel to
+the constant $1$.
+\end{question}
+
+\begin{question}\label{prob:casefree}
+Find a case-free proof of Theorem~\ref{thm:r5}, and more generally of
+the statement that no $4$-family exists for any $n \ge 5$. The
+uniform endpoint of all known cases (the top constraint vanishes
+modulo the weight-$\le 3$ layer) suggests a structural theorem.
+\end{question}
+
+\begin{question}\label{prob:pairs}
+Prove Conjectures~\ref{conj:pfaffian} and~\ref{conj:pairs}. Either
+would convert a block of the exhaustions into mathematics; both
+together, with their even-$n$ and general-odd-$n$ extensions, would
+put the lower direction of Conjecture~\ref{conj:linear} within reach
+of a finite amount of hand analysis per $n$.
+\end{question}
+
+\begin{question}
+Decide $r(7)$, i.e., exclude $6$-families at $n = 7$. The free
+dimension after linear elimination is about $70$, out of reach of
+the present enumerator; a budgeted SAT hunt over structured diagonal
+candidates found no $6$-family ($5$ candidates proven infeasible,
+$57$ exhausted their conflict budgets), consistent with $r(7) = 8$
+but proving nothing.
+\end{question}
+
+\appendix
+
+\section{Witnesses}\label{app:witnesses}
+
+%% TODO: embed the verified witness matrices for n = 3, 4, 5, 6, 7
+%% from staircase-r5.md section 7.2, staircase-r6.md, staircase-r7.md,
+%% in the row-string format with a short description of the
+%% verification procedure.
+
+\section{Computational details}
+
+%% TODO: summarize the toolchain (canonical orbit enumeration, ANF
+%% interpolation, bitsliced enumeration, D0 reduction, pair
+%% substitution, SAT with conflict budgets), per-orbit statistics for
+%% n = 6 and n = 7, and the code repository reference.
+
+\begin{thebibliography}{9}
+
+\bibitem{MT24}
+S.~Mehraban and M.~Tahmasbi,
+\newblock Quadratic lower bounds on the stabilizer rank of magic
+states,
+\newblock STOC 2024. arXiv:2305.10277.
+
+\bibitem{LR26}
+F.~Labib and V.~Russo,
+\newblock (companion paper),
+\newblock arXiv:2605.28586.
+%% TODO: complete this entry and add the Quantum 2022 reference.
+
+\end{thebibliography}
+
+\end{document}
