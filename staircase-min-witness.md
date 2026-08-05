@@ -84,3 +84,17 @@ matrices: one new pair) is the ansatz; the n = 7 minimal-weight
 descent is running to test whether n = 7 minimal classes contain an
 n = 5 class as a sub-block, which would exhibit the inductive step
 explicitly.
+
+## QUEUED (owner-approved, 2026-08-05): the lift experiment
+
+Once n = 7 concludes (box exclusion campaign + minimal-witness
+descent/ansatz comparison), run the lift experiment: take the minimal
+r(n) skeletons at n = 4, 5 and attempt to lift them to genuine
+full-support quadratic-phase decompositions of F_n = omega_8^{|z|}
+with coefficients in Q(i)/omega_8 (exact linear algebra: fix the
+dictionary terms matching the skeleton, solve for coefficients).
+Outcomes: a lift => frank3(F_n) linear upper bounds (deflationary
+answer to the program's central finite question, kills the growth
+engine); an obstruction => proof that frank3 hardness is invisible
+mod 2 and lives in the phase level, sharpening lower-bound
+methodology. Either outcome reshapes the RELFAC priority.
