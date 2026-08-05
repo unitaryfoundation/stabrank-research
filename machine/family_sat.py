@@ -154,6 +154,13 @@ def solve_config(n, N, ds, edges, table):
         lits = [monomial_lit(k) for k, p in parity.items() if p]
         encode_xor(lits, target)
 
+    if MAXW is not None:
+        from pysat.card import CardEnc, EncType
+        lits = [1 + i * E + e for i in range(N) for e in range(E)]
+        cnf = CardEnc.atmost(lits=lits, bound=MAXW,
+                             top_id=aux[0], encoding=EncType.seqcounter)
+        clauses.extend(cnf.clauses)
+        aux[0] = max(aux[0], cnf.nv)
     with Cadical195(bootstrap_with=clauses) as s:
         if BUDGET:
             s.conf_budget(BUDGET)
@@ -225,10 +232,15 @@ def load_anf_file(path, n, edges):
 
 
 BUDGET = 0
+MAXW = None
 
 
 def main():
-    global BUDGET
+    global BUDGET, MAXW
+    if "--maxweight" in sys.argv:
+        i = sys.argv.index("--maxweight")
+        MAXW = int(sys.argv[i + 1])
+        del sys.argv[i:i + 2]
     if "--budget" in sys.argv:
         i = sys.argv.index("--budget")
         BUDGET = int(sys.argv[i + 1])
