@@ -130,9 +130,15 @@ static uint64_t verify_and_print(const uint64_t *assign, const uint32_t *ds) {
     return 1;
 }
 
-// in-place Gaussian elimination; returns 1 if infeasible
+// in-place Gaussian elimination; returns 1 if infeasible.
+// If combo != NULL it must hold nl rows of 4 words each, initialized
+// to unit vectors; row operations are mirrored so that on return
+// combo[r] records which original rows XOR to reduced row r. If
+// infeas_row != NULL it receives the index of a reduced row that is
+// zero on all variables with right-hand side 1.
 static int eliminate(vmask *lrow, int *lrhs, int nl, int nv,
-                     int *pivvar, int *npiv, vmask *used) {
+                     int *pivvar, int *npiv, vmask *used,
+                     uint64_t (*combo)[4], int *infeas_row) {
     int infeas = 0;
     *npiv = 0;
     used->w[0] = used->w[1] = 0;
@@ -140,12 +146,18 @@ static int eliminate(vmask *lrow, int *lrhs, int nl, int nv,
         int pv = -1;
         for (int v = 0; v < nv; v++)
             if (vm_get(&lrow[r], v)) { pv = v; break; }
-        if (pv < 0) { if (lrhs[r]) infeas = 1; continue; }
+        if (pv < 0) {
+            if (lrhs[r]) { infeas = 1; if (infeas_row) *infeas_row = r; }
+            continue;
+        }
         for (int r2 = 0; r2 < nl; r2++)
             if (r2 != r && vm_get(&lrow[r2], pv)) {
                 lrow[r2].w[0] ^= lrow[r].w[0];
                 lrow[r2].w[1] ^= lrow[r].w[1];
                 lrhs[r2] ^= lrhs[r];
+                if (combo)
+                    for (int w = 0; w < 4; w++)
+                        combo[r2][w] ^= combo[r][w];
             }
         pivvar[(*npiv)++] = pv;
         vm_set(used, pv);
@@ -156,10 +168,11 @@ static int eliminate(vmask *lrow, int *lrhs, int nl, int nv,
 static int only_orbit = 0;
 
 int main(int argc, char **argv) {
-    if (argc != 4) {
-        fprintf(stderr, "usage: kill4p n orbitfile orbit-index\n");
+    if (argc != 4 && argc != 5) {
+        fprintf(stderr, "usage: kill4p n orbitfile orbit-index [cert]\n");
         return 1;
     }
+    int certmode = (argc == 5);
     only_orbit = atoi(argv[3]);
     n = atoi(argv[1]); N = 4;
     E = 0;
@@ -171,10 +184,11 @@ int main(int argc, char **argv) {
     if (!f) { perror("orbitfile"); return 1; }
 
     static con cons[MAXCON];
+    static int contag[MAXCON];
     static uint32_t monbuf[1 << 12];
     uint32_t ds[8];
     long long grand = 0;
-    int orbit = 0, families = 0;
+    int orbit = 0, families = 0, certprinted = 0;
 
     while (1) {
         int got = 0;
@@ -212,11 +226,13 @@ int main(int argc, char **argv) {
                 j = j2;
             }
             c->nm = w;
+            contag[nc] = T;
             nc++;
         }
 
         // split off linear constraints (base rows, U-independent)
         vmask blrow[MAXCON]; int blrhs[MAXCON]; int nbl = 0;
+        int btag[MAXCON];              // constraint subset per base row
         int keep[MAXCON], nk = 0;
         for (int ci = 0; ci < nc; ci++) {
             int deg = 0;
@@ -233,6 +249,7 @@ int main(int argc, char **argv) {
                 }
                 blrow[nbl] = r;
                 blrhs[nbl] = cons[ci].target ^ cons[ci].cst;
+                btag[nbl] = contag[ci];
                 nbl++;
             } else keep[nk++] = ci;
         }
@@ -246,14 +263,17 @@ int main(int argc, char **argv) {
         for (uint64_t U = 0; U < (1ull << E); U++) {
         vmask lrow[MAXCON]; int lrhs[MAXCON]; int nl = nbl;
         int pivvar[MAXCON], npiv; vmask used;
+        int rkind[MAXCON], rval[MAXCON];   // 0=constraint,1=pairing,2=subst
         memcpy(lrow, blrow, nbl * sizeof(vmask));
         memcpy(lrhs, blrhs, nbl * sizeof(int));
+        for (int r = 0; r < nbl; r++) { rkind[r] = 0; rval[r] = btag[r]; }
         for (int e = 0; e < E; e++) {          // M2 = M1 + U pairing rows
             vmask r = {{0, 0}};
             vm_set(&r, e);                     // x[M1][e]
             vm_set(&r, E + e);                 // x[M2][e]
             lrow[nl] = r;
             lrhs[nl] = (int)((U >> e) & 1);
+            rkind[nl] = 1; rval[nl] = e;
             nl++;
         }
         // stage 1: cheap feasibility with base + pairing rows only
@@ -261,7 +281,8 @@ int main(int argc, char **argv) {
             vmask t1row[MAXCON]; int t1rhs[MAXCON];
             memcpy(t1row, lrow, nl * sizeof(vmask));
             memcpy(t1rhs, lrhs, nl * sizeof(int));
-            if (eliminate(t1row, t1rhs, nl, nv, pivvar, &npiv, &used))
+            if (eliminate(t1row, t1rhs, nl, nv, pivvar, &npiv, &used,
+                          NULL, NULL))
                 continue;
         }
         // stage 2: substitute x2 = x1 + U, x4 = x3 + U into each
@@ -321,10 +342,41 @@ int main(int argc, char **argv) {
                 if (vm_zero(&sterms[j])) rhs ^= 1;
                 else { row.w[0] |= sterms[j].w[0]; row.w[1] |= sterms[j].w[1]; }
             }
-            lrow[nl] = row; lrhs[nl] = rhs; nl++;
+            lrow[nl] = row; lrhs[nl] = rhs;
+            rkind[nl] = 2; rval[nl] = contag[keep[ki]];
+            nl++;
         }
-        int infeas = eliminate(lrow, lrhs, nl, nv, pivvar, &npiv, &used);
-        if (infeas) continue;
+        static uint64_t combo[MAXCON][4];
+        int infrow = -1;
+        if (certmode) {
+            memset(combo, 0, sizeof(combo));
+            for (int r = 0; r < nl; r++) combo[r][r >> 6] = 1ull << (r & 63);
+        }
+        int infeas = eliminate(lrow, lrhs, nl, nv, pivvar, &npiv, &used,
+                               certmode ? combo : NULL,
+                               certmode ? &infrow : NULL);
+        if (infeas) {
+            if (certmode && infrow >= 0) {
+                printf("CERT orbit %d U=%llu edges{", orbit,
+                       (unsigned long long)U);
+                for (int e = 0; e < E; e++)
+                    if ((U >> e) & 1) printf(" %d-%d", ea[e], eb[e]);
+                printf(" }  rows XORing to 0=1:\n");
+                for (int r = 0; r < nl; r++) {
+                    if (!((combo[infrow][r >> 6] >> (r & 63)) & 1)) continue;
+                    if (rkind[r] == 1)
+                        printf("  pairing edge %d-%d\n", ea[rval[r]], eb[rval[r]]);
+                    else {
+                        printf("  %s constraint T={", rkind[r] ? "subst" : "linear");
+                        for (int v = 0; v < n; v++)
+                            if ((rval[r] >> v) & 1) printf("%d ", v + 1);
+                        printf("}\n");
+                    }
+                }
+                if (++certprinted >= 4) return 0;
+            }
+            continue;
+        }
         feas++;
         int freev[MAXV], nf = 0;
         for (int v = 0; v < nv; v++)
