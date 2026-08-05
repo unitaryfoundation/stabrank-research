@@ -30,3 +30,29 @@ minimal witnesses at n = 6 (zero-diag) and n = 7 for the pattern's
 scaling; then attempt the general telescoping design.
 
 Machine artifact: family_sat.py --maxweight (CardEnc.atmost).
+
+## Full minimal-solution-set enumeration at n = 5 (2026-08-05)
+
+All weight-<=10 solutions in orbit (0,0,e0,e0,e1,e1): exactly 1536,
+falling into 16 symmetry classes (coordinate perms fixing {0,1} and
+{2,3,4} + matrix reordering), every class of orbit size 96. Common
+skeleton across ALL classes:
+
+- zero-diagonal pair base: the zero matrix (or a single edge);
+- each e_j-pair base: a SINGLE edge inside the unmarked vertex set
+  {2,3,4};
+- pair differences satisfy Delta_0 = Delta_1 + Delta_2 (forced by T2
+  since P = 0), realized minimally with |Delta_{e1}| = 1,
+  |Delta_{e0}| = 2, |Delta_0| = 3, edges running between the marked
+  set {0,1} and the unmarked set {2,3,4}.
+
+Example (class 0): bases 0, {24}, {34}; differences {02,03,12},
+{03,12}, {02}.
+
+General ansatz for r(2m+1) <= 2m+2: m marked vertices carrying
+diagonals e_0..e_{m-1} in pairs plus a zero pair; single-edge bases in
+the (m+1)-vertex free part; small marked-to-free difference graphs
+with the XOR relation; cancellation by the pair-sum telescoping.
+Next: instantiate at n = 7 and check the 128 determinant sums
+directly; if it verifies, prove the general telescoping identity.
+Enumeration script: machine/enum_min.py.
