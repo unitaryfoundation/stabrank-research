@@ -485,10 +485,85 @@ but proving nothing.
 
 \section{Witnesses}\label{app:witnesses}
 
-%% TODO: embed the verified witness matrices for n = 3, 4, 5, 6, 7
-%% from staircase-r5.md section 7.2, staircase-r6.md, staircase-r7.md,
-%% in the row-string format with a short description of the
-%% verification procedure.
+Each matrix is printed as its $n$ rows; position $b$ of row $a$ is the
+entry $M[a][b] \in \F$. Every family below satisfies
+Definition~\eqref{eq:def}; verification is a loop over all $2^n$
+vectors $x$ computing $n \times n$ determinants over $\F$. Each family
+was checked by two independent implementations, one using bit-level
+Gaussian elimination and one in exact integer arithmetic reduced
+modulo $2$.
+
+\medskip\noindent
+$n = 3$, $N = 4$:
+\begin{center}\ttfamily
+\begin{tabular}{llll}
+M1: & 000 & 001 & 010\\
+M2: & 000 & 000 & 000\\
+M3: & 100 & 001 & 010\\
+M4: & 100 & 000 & 000
+\end{tabular}
+\end{center}
+
+\noindent
+$n = 4$, $N = 4$ (all diagonals zero):
+\begin{center}\ttfamily
+\begin{tabular}{lllll}
+M1: & 0100 & 1000 & 0001 & 0010\\
+M2: & 0000 & 0000 & 0001 & 0010\\
+M3: & 0100 & 1000 & 0000 & 0000\\
+M4: & 0000 & 0000 & 0000 & 0000
+\end{tabular}
+\end{center}
+
+\noindent
+$n = 5$, $N = 6$ (diagonals $0, 0, e_1, e_1, e_2, e_2$):
+\begin{center}\ttfamily
+\begin{tabular}{llllll}
+M1: & 01111 & 10010 & 10011 & 11101 & 10110\\
+M2: & 00000 & 00100 & 01011 & 00101 & 00110\\
+M3: & 10010 & 00001 & 00010 & 10101 & 01010\\
+M4: & 10100 & 00000 & 10010 & 00101 & 00010\\
+M5: & 00000 & 01010 & 00000 & 01001 & 00010\\
+M6: & 01001 & 11101 & 01000 & 00001 & 11010
+\end{tabular}
+\end{center}
+
+\noindent
+$n = 6$, $N = 6$ (all diagonals zero):
+\begin{center}\ttfamily
+\begin{tabular}{lllllll}
+M1: & 000010 & 000011 & 000110 & 001001 & 111000 & 010100\\
+M2: & 011111 & 101000 & 110110 & 101000 & 101000 & 100000\\
+M3: & 000001 & 000100 & 000101 & 011000 & 000000 & 101000\\
+M4: & 000000 & 000010 & 000010 & 000000 & 011000 & 000000\\
+M5: & 011000 & 101001 & 110000 & 000001 & 000001 & 010110\\
+M6: & 000100 & 000100 & 000111 & 111000 & 001001 & 001010
+\end{tabular}
+\end{center}
+
+\noindent
+$n = 7$, $N = 8$ (diagonals $0, 0, e_1, e_1, e_2, e_2, e_3, e_3$):
+\begin{center}\ttfamily
+\begin{tabular}{llllllll}
+M1: & 0101011 & 1000010 & 0000001 & 1000100\\
+    & 0001001 & 1100000 & 1010100 & \\
+M2: & 0000001 & 0011001 & 0100110 & 0100100\\
+    & 0011001 & 0010000 & 1100100 & \\
+M3: & 1110110 & 1001111 & 1001110 & 0110000\\
+    & 1110011 & 1110100 & 0100100 & \\
+M4: & 1100000 & 1001110 & 0000011 & 0100000\\
+    & 0100011 & 0110100 & 0010100 & \\
+M5: & 0111001 & 1101011 & 1001001 & 1110001\\
+    & 0000010 & 0100101 & 1111010 & \\
+M6: & 0011000 & 0111101 & 1100101 & 1100001\\
+    & 0110010 & 0000101 & 0111010 & \\
+M7: & 0001110 & 0010100 & 0111100 & 1010011\\
+    & 1110000 & 1001001 & 0001010 & \\
+M8: & 0010011 & 0011000 & 1111010 & 0110011\\
+    & 0000000 & 1011001 & 1001010 &
+\end{tabular}
+\end{center}
+(each $n = 7$ matrix is printed as rows $1$--$4$ then rows $5$--$7$).
 
 \section{Computational details}
 
