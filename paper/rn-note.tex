@@ -4,6 +4,7 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
 \usepackage{tikz}
+\usetikzlibrary{shapes.geometric}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
 
 \newtheorem{theorem}{Theorem}[section]
@@ -463,28 +464,36 @@ $u_{qr} = f(q) + f(r)$).
 
 \begin{figure}[ht]
 \centering
-\begin{tikzpicture}[scale=0.9,
-    zdot/.style={circle, fill, inner sep=1.6pt},
-    wdot/.style={circle, draw, fill=white, inner sep=1.6pt}]
-  \draw[rounded corners=10pt] (-2.3,-1.05) rectangle (2.3,1.05);
-  \node at (0,1.35) {$Z = \operatorname{supp}(d)$};
-  \node[zdot] (a1) at (-1.6,0.5) {}; \node[zdot] (a2) at (-1.6,-0.5) {};
-  \node at (-1.6,-1.35) {$A$};
-  \node[zdot] (b1) at (1.6,0.6) {}; \node[zdot] (b2) at (1.6,0) {};
-  \node[zdot] (b3) at (1.6,-0.6) {};
-  \node at (1.6,-1.35) {$Z \setminus A$};
-  \foreach \x in {a1,a2} \foreach \y in {b1,b2,b3}
-      \draw (\x) -- (\y);
-  \node[wdot] (w1) at (-4.2,0.4) {}; \node[wdot] (w2) at (-4.2,-0.4) {};
-  \node at (-4.2,-1.0) {$W$};
-  \foreach \x in {w1,w2} \foreach \y in {a1,a2,b1,b2,b3}
-      \draw[gray] (\x) -- (\y);
-  \node[wdot] at (4.0,0.4) {}; \node[wdot] at (4.0,-0.4) {};
-  \node at (4.0,-1.0) {isolated};
+\begin{tikzpicture}[
+    blob/.style={draw, ellipse, minimum width=1.5cm, minimum height=2.2cm},
+    dot/.style={circle, fill, inner sep=1.5pt},
+    odot/.style={circle, draw, fill=white, inner sep=1.5pt}]
+  \draw[rounded corners=12pt] (0.6,-1.75) rectangle (5.4,1.75);
+  \node at (3.0,2.1) {$Z=\operatorname{supp}(d)$};
+  \node[blob] (A) at (1.7,0) {};
+  \node at (1.7,-2.15) {$A$};
+  \node[dot] at (1.7,0.55) {}; \node[dot] at (1.7,0) {};
+  \node[dot] at (1.7,-0.55) {};
+  \node[blob] (B) at (4.3,0) {};
+  \node at (4.3,-2.15) {$Z\setminus A$};
+  \node[dot] at (4.3,0.4) {}; \node[dot] at (4.3,-0.4) {};
+  \fill[black!22] (2.42,0.55) -- (3.58,0.55) -- (3.58,-0.55)
+      -- (2.42,-0.55) -- cycle;
+  \node at (3.0,0) {\small all};
+  \node[blob] (W) at (-2.4,0) {};
+  \node at (-2.4,-2.15) {$W$};
+  \node[odot] at (-2.4,0.4) {}; \node[odot] at (-2.4,-0.4) {};
+  \fill[black!12] (-1.68,0.5) -- (0.6,1.1) -- (0.6,-1.1)
+      -- (-1.68,-0.5) -- cycle;
+  \node at (-0.55,0) {\small all};
+  \node[odot] at (7.0,0.4) {}; \node[odot] at (7.0,-0.4) {};
+  \node at (7.0,-2.15) {isolated};
 \end{tikzpicture}
 \caption{The difference graphs $U$ allowed by the weight-$3$
-constraints: a cut $\delta(A)$ inside $Z$, a set $W$ of outside
-vertices joined to all of $Z$, and no other edges.}
+constraints. A shaded band between two vertex classes means all edges
+between them are present: a cut $\delta(A)$ inside $Z$, a set $W$ of
+outside vertices joined to all of $Z$, and no other edges. Vertices
+outside $Z \cup W$ are isolated in $U$.}
 \label{fig:ustructure}
 \end{figure}
 
