@@ -98,3 +98,22 @@ answer to the program's central finite question, kills the growth
 engine); an obstruction => proof that frank3 hardness is invisible
 mod 2 and lives in the phase level, sharpening lower-bound
 methodology. Either outcome reshapes the RELFAC priority.
+
+## n = 6 sample census (2026-08-06): even-n skeleton confirmed
+
+Boundary status: weight <= 11 provably UNSAT; weight 14 SAT; minimum
+in {12, 13, 14} (boundary instances resist 2h attempts). Census from
+a 3000-solution sample at weight <= 14: 7 symmetry classes. Class-0
+anatomy (zero diagonals throughout, as forced at even n):
+
+    pairs (M3,M6), (M1,M4), (M2,M5) with differences
+    D1 = {01}, D2 = {02,15}, D3 = {01,02,15} = D1 + D2,
+    bases: {24,35}, empty, {03,14} (small matchings).
+
+Identical telescoping shape to the n = 5 minimal classes: three
+pairs, difference sizes 1, 2, 3 with XOR closure, sparse matching
+bases. The construction ansatz is now confirmed at both parities.
+n = 8 prediction: four pairs, zero diagonals, differences with XOR
+closure and sizes growing 1,2,3,(4ish), bases small matchings on the
+vertices missed by the differences. Next: ansatz-constrained SAT at
+n = 8 (d=0-only ANF table), then the lift experiment.
