@@ -26,7 +26,8 @@ the second hit). Verified against Σ_i det(M_i + diag x) = 1 for all
 ## Lower bound status
 
 - No 2-family (hand, any n ≥ 3).
-- No 4-family: 8 of 31 orbits dead, 23 in progress. Orbit 1
+- No 4-family: COMPLETE (2026-08-05). All 31 orbits dead, so
+  r(7) >= 6 and r(7) in {6, 8}. Orbit 1
   (all-zero diagonals) dies analytically (odd alternating determinants
   make the top constraint 0 = 1 at the linear level). Orbits 2-8 are
   the two-pair patterns (0, 0, d, d), s = |d| = 1..7: killed by the
@@ -39,9 +40,12 @@ the second hit). Verified against Σ_i det(M_i + diag x) = 1 for all
   hand proof of R5 §5) and at n = 4 the method reproduces the known
   count 129024 exactly. Conjecture: the (0,0,d,d) case dies at the
   substituted affine level for every odd n — a finite-looking hand
-  theorem. The 23 generic orbits (free dimension 38) are running as a
-  sharded bitsliced-enumeration campaign on the remote box
-  (~175 core-hours; owner authorized stopping the prior workload).
+  theorem. The 23 generic orbits (free dimension 38) were exhausted by
+  the sharded bitsliced-enumeration campaign on the remote box UNATCO
+  (184 shards, ~2 days wall on 16 cores, owner authorized): zero
+  solutions in every shard. Orbits 2-8 are additionally covered
+  analytically by the pair rigidity theorem
+  (staircase-pair-rigidity.md), proved after the campaign launched.
 - No 6-family at n = 7 would give r(7) = 8; exhaustion is far out of
   reach (free dimension ~70). The budgeted SAT hunt over 62 structured
   paired-diagonal candidates CONCLUDED: 0 SAT, 5 proven UNSAT, 57

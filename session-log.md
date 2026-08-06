@@ -551,3 +551,15 @@ Established 2026-07-31:
   deciding it needs a 6-family exclusion at free dim >= 84, ~2^46 times the
   n=7 campaign; hardware (boxes, GPUs) buys linear factors against an
   exponential wall, so only structural reductions can open it.
+
+- SESSION 2026-08-05 (Fable 5, cont.) — n=7 EXCLUSION COMPLETE: all 184
+  shards on UNATCO returned zero solutions; with orbit 1 analytic and
+  orbits 2-8 under the pair rigidity theorem, no 4-family at n = 7. So
+  r(7) in {6, 8}; table r(1..7) = 2,2,4,4,6,6,{6,8}, linear formula intact.
+  Solution-set program: minimal classes computed (n=3: 1 class, weight 2;
+  n=4: 1 class, weight 4, a 2-FLAT; n=5: 16 classes, weight 10,
+  pair-telescopes); phase change flats->pairs at n=5 explains why
+  2^ceil(n/2) fit n<=4 exactly. n=7 minimal-weight descent inconclusive
+  (budget UNKNOWNs); next: ansatz-constrained search + the queued lift
+  experiment (owner-approved) + degree-3 additivity certificate on the
+  freed box. Box now idle; owner may want the qLDPC search restarted.
