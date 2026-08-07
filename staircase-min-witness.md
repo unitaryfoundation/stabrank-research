@@ -140,3 +140,22 @@ Priority correction: confirming or refuting an 8-family at n = 8 is
 now more informative than any further n <= 7 work, since it decides
 the linear conjecture's fate at the first case that separates the two
 mechanisms.
+
+## n = 8 RESOLVED: witness found (2026-08-07)
+
+The diversified SAT fleet (12 clause-shuffled instances on UNATCO)
+found a zero-diagonal 8-family at n = 8 after ~7 hours; one instance
+hit, verified in-script against the definition and independently in
+exact sympy arithmetic (machine/verify8.py; all 256 x). So
+
+    r(8) <= 8,  r(8) in {4, 6, 8},
+
+and the linear formula r(n) = 2*ceil(n/2) survives its designated
+stress test: 8 is a power of two, where the flat mechanism can only
+produce size 16, so this witness is necessarily of non-flat type.
+The earlier failures (4h single SAT, 200k ansatz samples) reflect
+search hardness, not nonexistence. Witness stored in
+machine/verify8.py. The lower half (excluding 4- and 6-families at
+n = 8) remains out of computational reach; the linear conjecture's
+lower direction above n = 7 stays with the hand-theorem program.
+Fleet stopped; box idle again.
