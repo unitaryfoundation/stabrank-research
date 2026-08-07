@@ -202,3 +202,17 @@ they are the blueprint for a hypothetical 4-term decomposition of F_4
 and the concrete threat (H4) must exclude. Dictionary at n = 3 is 64
 terms; C(64,4) = 635k exact 8x4 solves is a bounded computation
 (hours in exact arithmetic, or minutes with a numeric prefilter).
+
+### Entry 6 (2026-08-07): 5-term census at n = 3 (template-iteration test)
+
+Exhaustive sweep of all C(64,5) = 7,624,512 supports: EXACTLY 266
+five-term decompositions of F_3, every numeric candidate confirming
+exactly. None is fully symmetric (q-symmetry breaks at 5 terms), but
+in every inspected support the d-vectors lie in {000, 111}: the
+DIAGONAL rigidity appears to persist even as the quadratic parts
+relax. Full-dump rerun in flight to verify d-rigidity across all 266
+and to extract the q-structure. If d-rigidity holds, any 5-term
+decomposition of F_4 has (by the restriction argument) all d in
+{0000, 1111}, cutting its effective dictionary from 1024 to 128 terms
+and putting the frank_3(F_4) = 5-vs-6 decision plausibly within
+reach of the same machinery that closed (H4).
