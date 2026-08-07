@@ -41,3 +41,43 @@ mu_8-vs-mu_4 squaring identities are the entry point); (b) state and
 prove the shallow-cascade projection; (c) compute r_der(1..4);
 (d) decide whether (F1) survives contact with data, exactly as
 r(n) = 2^{ceil(n/2)} did not.
+
+## Derivation log
+
+### Entry 1 (2026-08-07): the squaring identity and the level structure
+
+Let F(z) = omega_8^{|z|} = sum_i c_i t_i(z), with t_i(z) =
+i^{d_i.z} (-1)^{q_i(z)} and c_i in C nonzero. Two exact facts:
+
+(1) F^2(z) = i^{|z|} = i^{1.z} (all-ones d, q = 0): the SQUARE of the
+target is itself a dictionary element. Squaring the decomposition:
+
+    sum_i c_i^2 (-1)^{d_i.z}
+      + 2 sum_{i<j} c_i c_j t_i t_j  =  i^{1.z},
+
+using t_i^2 = (-1)^{d_i.z} (squares of dictionary terms drop to level
+mu_2: pure sign phases, quadratic part killed).
+
+(2) Products stay in the dictionary with an F2-shadow correction:
+
+    t_i t_j = i^{(d_i XOR d_j).z} (-1)^{q_i + q_j + (d_i AND d_j).z}.
+
+Interpretation: over O = Z[i] with pi = 1+i (pi^2 = 2i), the squared
+equation separates by pi-valuation: the diagonal terms c_i^2 carry the
+level-mu_2 part, the cross terms carry an explicit factor 2 = -i pi^2,
+and the right side is level mu_4. This is the seed of the "ledger":
+matching pi-valuations term by term forces membership relations among
+the phase data, and iterating (squaring again, or applying difference
+operators Delta_a f(z) = f(z + e_a) conj(f(z)), which reduce quadratic
+phases to linear ones and linear to constants) produces the cascade.
+The registry's "derivative-of-det" subleading forms h_2, h_3 should
+arise from evaluating the iterated differences against Gauss sums,
+which is where determinant-like quantities (and hence an r(n)-shaped
+shadow WITH coefficient data attached) enter. Crucially, the
+coefficients c_i survive in the shadow here (unlike raw r(n)), which
+is how an odd N like frank_3(F_2) = 3 can be consistent: the derived
+system constrains (c, q, d) jointly, not the (q, d) parity alone.
+
+Next entry: work out the n = 1 and n = 2 cases of the squared system
+explicitly and identify the first ledger membership tau in
+Span_O{h_i} that the registry's linearity collapse refers to.
