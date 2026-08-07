@@ -112,3 +112,30 @@ data (this is where an r(n)-like shadow lives, but coefficient-aware,
 hence no even-N obstruction); higher levels are Diophantine over
 Z[i]. Next: n = 2, N = 3, where an odd family exists, to see the
 first genuinely multi-term ledger and compute r_der(2).
+
+### Entry 3 (2026-08-07): n = 2 in full; the symmetric-subspace mechanism
+
+Exhaustive enumeration (machine/n2dec.py): F_2 admits EXACTLY four
+3-term decompositions, namely the four 3-subsets of the sub-dictionary
+
+    D_sym = { 1, (-1)^{z1 z2}, i^{z1+z2}, i^{z1+z2}(-1)^{z1 z2} }
+
+(d in {00, 11}, q in {0, 1}: the terms invariant under z1 <-> z2).
+Explanation: F_2 is swap-symmetric; the symmetric function space on
+F_2^2 is 3-dimensional; the four symmetric dictionary terms span it
+and any three form a basis. So frank_3(F_2) = 3 is a DIMENSION count:
+the odd value is the dimension of a symmetry-reduced function space,
+which no parity-constrained (q, d)-only shadow could see. Confirmed:
+the (q, d) shadows of these decompositions are not r-families (their
+det-sums equal x1 + x2 + x1 x2, not 1), consistent with the
+correction in lift-experiment.md.
+
+Consequences for the reconstruction: (i) the derived system must
+incorporate the symmetry type of F_n (S_n-isotypic decomposition of
+the function space), and dimension counts of isotypic components are
+lower-bound mechanisms in their own right; (ii) the genuinely
+Diophantine content at n = 2 is the TWO-term exclusion
+(frank_3(F_2) >= 3, proved twice per the registry): F_2 lies in no
+2-term span. Deriving that exclusion pi-adically is the next entry,
+since it is the smallest instance of the ledger actually forbidding
+something, which is what a lower-bound engine must do at scale.
