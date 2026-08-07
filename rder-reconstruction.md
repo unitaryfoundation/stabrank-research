@@ -139,3 +139,34 @@ Diophantine content at n = 2 is the TWO-term exclusion
 2-term span. Deriving that exclusion pi-adically is the next entry,
 since it is the smallest instance of the ledger actually forbidding
 something, which is what a lower-bound engine must do at scale.
+
+### Entry 4 (2026-08-07): the two-term exclusion and its lambda-adic frame
+
+Machine fact (machine/n2pairs.py): none of the 28 dictionary pairs
+admits an exact 2-term decomposition of F_2, re-verifying
+frank_3(F_2) >= 3 independently of both registry proofs.
+
+The lambda-adic skeleton of the analytic proof (lambda = 1 - omega_8,
+the prime above 2 in Z[omega_8]; v(2) = 4): dividing a putative
+F_2 = c_1 t_1 + c_2 t_2 by t_1 gives c_1 + c_2 u(z) with u mu_4-valued
+and u(0) = 1, against target values in omega_8-cosets. The key
+valuations: v(omega_8 alpha - 1) = 1 for any alpha in mu_4 (elements
+of mu_8 outside mu_4 sit at distance lambda from 1), while
+v(mu - 1) in {2, 4} for mu in mu_4, mu != 1. Eliminating c_1 via the
+z = 0 equation forces v(c_2) in {-1, -3}: the coefficient is not
+lambda-integral, and propagating this through the remaining equations
+mismatches valuations branch by branch. One degenerate branch (where
+the z = (1,1) equation collapses onto the z = 0 equation) needs the
+support constraint on t_1 itself to close; the complete case write-up
+is pending, but the mechanism is identified and matches the
+registry's "ratio-pair two-value structure" keyword from VERIFY-F3.
+
+Status of the reconstruction after entries 1-4: level structure
+(squaring), the n = 1 ledger (monic Z[i] quadratic), the n = 2
+mechanism (symmetric-subspace dimension for the upper bound,
+lambda-adic valuation mismatch for the exclusion). These are the
+atoms of r_der. The next structural step is to see how the atoms
+COMPOSE at n = 3 (frank_3(F_3) = 4, two independent proofs on
+record), where difference operators first genuinely enter; that
+composition rule is what the registry calls the cascade, and it is
+where the depth parameter m* and the shallow-cascade theorem live.
