@@ -247,3 +247,16 @@ assignment vectorized, test the remaining three coordinate
 restrictions by membership against the packed valid-key set, and
 exact-solve survivors. Outcome decides frank_3(F_4) = 5 vs 6 (upper
 bound 6 known), i.e. the next rung of the growth ladder.
+
+### Entry 7 (2026-08-07): 6-term census at n = 3 complete
+
+Sharded sweep of all C(64,6) = 74,974,368 supports: exactly 46,058
+admit exact all-nonzero 6-term decompositions of F_3
+(machine/data/n3census6.txt; sound criterion throughout). Growth of
+the census sizes 1 (4-term), 266 (5-term), 46,058 (6-term) is the
+cost curve of the restriction ladder. Stage 2: lift-and-filter this
+census to enumerate the complete 6-term census at n = 4 (46,058
+anchors x 16^6 lifts, ~9 core-days, box job), which is the input for
+the frank_3(F_5) exclusion rung and also yields ALL minimal
+decompositions of F_4 (nonempty: frank_3(F_4) = 6), whose structure
+is the empirical guide for the general growth proof.
