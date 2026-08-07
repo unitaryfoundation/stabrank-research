@@ -170,3 +170,35 @@ COMPOSE at n = 3 (frank_3(F_3) = 4, two independent proofs on
 record), where difference operators first genuinely enter; that
 composition rule is what the registry calls the cascade, and it is
 where the depth parameter m* and the shallow-cascade theorem live.
+
+### Entry 5 (2026-08-07): the dimension heuristic and why (H4) is the crux
+
+Observation composing entries 3-4. The known values satisfy
+frank_3(F_n) = n + 1 for n = 1, 2, 3, and n + 1 is exactly the
+dimension of the S_n-symmetric function space on F_2^n (one value per
+level |z| = 0..n). At n = 2 we PROVED this is the mechanism: the
+decompositions are precisely bases of the symmetric subspace drawn
+from the swap-symmetric sub-dictionary. But the symmetric
+sub-dictionary is 4-dimensional for EVERY n (d in {0, all-ones},
+q in {0, complete graph}: four terms total), while the symmetric
+space has dimension n + 1. So at n = 4 the symmetric mechanism
+exhausts: four symmetric terms cannot span a 5-dimensional space.
+
+Consequence: (H4), i.e. frank_3(F_4) >= 5, is exactly the statement
+that the dimension heuristic survives the death of the mechanism that
+enforced it for n <= 3. Either asymmetric terms can conspire to beat
+the dimension count (then frank_3(F_4) = 4 and the growth engine
+dies), or the heuristic persists for a deeper reason, and THAT reason,
+whatever it is, is the germ of every lower bound this program could
+ever prove: it would be the first frank_3 bound not explained by
+symmetric linear algebra. This also explains why (H4) resisted the
+earlier campaign: it is the first genuinely non-linear-algebraic case.
+
+Testable next step: classify ALL 4-term decompositions of F_3 (the
+registry's F4-PIN goal "minimal-decomposition classification"): if
+they are all symmetric-subspace bases (rigidity), the heuristic's
+persistence at n = 4 gains force; if exotic asymmetric ones exist,
+they are the blueprint for a hypothetical 4-term decomposition of F_4
+and the concrete threat (H4) must exclude. Dictionary at n = 3 is 64
+terms; C(64,4) = 635k exact 8x4 solves is a bounded computation
+(hours in exact arithmetic, or minutes with a numeric prefilter).
