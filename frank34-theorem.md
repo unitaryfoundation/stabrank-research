@@ -49,3 +49,13 @@ and h4-theorem.md). Registry: frank_3(F_3) = 4 (two independent
 proofs); the 6-term upper witness. Machine (exact, code released):
 the 266-classification with all-nonzero soundness, the compatibility
 sweep, the 3208 exact solves.
+
+**Independent verification (2026-08-07).** A second implementation
+(machine/h4verify.py) with no shared code paths: the 5-term census of
+F_3 regenerated from scratch (266 again), anchor on coordinate 0
+instead of 3, restrictions computed by polynomial re-expansion, exact
+decisions via rank comparison. Verdict: 3208 candidates, zero exact
+all-nonzero solutions, frank_3(F_4) = 6. The candidate count matching
+across independent anchors is itself a consistency check (the
+survivor set is anchor-invariant, as it must be for the set of
+genuine restriction-compatible supports).
