@@ -563,3 +563,22 @@ Established 2026-07-31:
   (budget UNKNOWNs); next: ansatz-constrained search + the queued lift
   experiment (owner-approved) + degree-3 additivity certificate on the
   freed box. Box now idle; owner may want the qLDPC search restarted.
+
+- SESSION 2026-08-06/07 (Fable 5, overnight) — r(8) WITNESS + r_der
+  reconstruction begun. (1) n=8 zero-diagonal 8-family found by a 12-instance
+  clause-shuffled SAT fleet on UNATCO (~7h), independently sympy-verified:
+  r(8) <= 8; the witness is necessarily non-flat (8 = 2^3), so the linear
+  formula survives its mechanism-separation stress test; fleet stopped, box
+  idle; paper updated. (2) Lift experiment: minimal skeletons at n=4,5 do NOT
+  lift to exact omega_8 decompositions (inconsistent over Q(omega_8)):
+  frank_3 hardness is phase-level, invisible mod 2. (3) The tempting
+  "exhaustive lift-check decides (H4)" shortcut was invalidated by an odd-N
+  counterexample (frank_3(F_2) = 3 vs even-only r-families) BEFORE any sweep
+  ran; correction committed. (4) r_der reconstruction log entries 1-4:
+  squaring/level structure; n=1 ledger = monic Z[i] quadratic (verified
+  against the known decomposition); n=2 solved completely (exactly 4
+  decompositions = 3-subsets of the swap-symmetric sub-dictionary;
+  frank_3(F_2) = 3 is a symmetric-subspace dimension); 2-term exclusion
+  re-verified (0 of 28 pairs) with the lambda-adic valuation mechanism
+  identified (lambda = 1 - omega_8; v(omega_8 alpha - 1) = 1 vs
+  v(mu - 1) in {2,4}). Next: composition at n=3 (the cascade, depth m*).
