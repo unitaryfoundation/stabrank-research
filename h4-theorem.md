@@ -13,7 +13,8 @@ frank_3(F_4) in {5, 6}.
    of F_3: the fully symmetric support
    {(d,q) : d in {0, 111}, q in {0, K_3}} (machine/n3class.py;
    numeric prefilter at 1e-9 confirmed exactly in sympy; robustness
-   rerun at tolerance 1e-5 pending, see status below).
+   rerun at tolerance 1e-5 CONFIRMED the same unique support,
+   2026-08-07).
 3. RESTRICTION: suppose F_4 = sum_{i=1}^4 c_i t_i. Fix a coordinate j
    and set z_j = 0. Each t_i restricts to an n = 3 dictionary term
    (d and q restrict to the complementary 3-subset), giving a

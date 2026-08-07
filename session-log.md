@@ -582,3 +582,15 @@ Established 2026-07-31:
   re-verified (0 of 28 pairs) with the lambda-adic valuation mechanism
   identified (lambda = 1 - omega_8; v(omega_8 alpha - 1) = 1 vs
   v(mu - 1) in {2,4}). Next: composition at n=3 (the cascade, depth m*).
+
+- SESSION 2026-08-07 (Fable 5) — ★ (H4) RESOLVED: frank_3(F_4) >= 5
+  (h4-theorem.md). Route: entry-5 dimension analysis identified (H4) as the
+  point where the symmetric mechanism exhausts; exhaustive classification
+  showed F_3 has a UNIQUE 4-term decomposition (the symmetric one; 1 of
+  635,376 supports; robustness rerun at 1e-5 confirmed); restriction
+  argument (coordinate-by-coordinate, merging excluded by frank_3(F_3)=4)
+  forces any 4-term F_4 decomposition into the symmetric sub-dictionary;
+  exact span check shows F_4 is not in it. Ledger now
+  frank_3(F_1..F_4) = 2, 3, 4, {5,6}. The growth engine's gate is open;
+  central question: does the restriction+uniqueness+span template iterate
+  (uniqueness of minimal decompositions at n = 4 would feed n = 5, etc.)?
