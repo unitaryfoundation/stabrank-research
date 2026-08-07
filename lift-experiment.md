@@ -33,3 +33,22 @@ direction of the staircase reduction (that every exact decomposition's
 (q, d) data must satisfy the full mod-2 constraint system), then
 enumerate and check. The necessity argument is the load-bearing step
 and must be written out, not assumed.
+
+## CORRECTION (same day, before any sweep was run)
+
+The necessity claim above is FALSE as stated. Counterexample from
+known values: frank3(F_2) = 3, an odd term count, while the r(n)
+system forbids odd families outright (the T = empty-set constraint
+forces N even). So exact decompositions do NOT project onto raw r(n)
+families, and the proposed (H4) sweep over 4-families at n = 4 is NOT
+a valid decision procedure in this form.
+
+What survives: (i) the negative lift results at n = 4, 5 stand (they
+are direct linear-algebra facts about those fixed dictionaries, and
+need no projection lemma); (ii) the registry's unconditional bound
+goes through r_der(n), the DERIVED system, which is where the true
+projection must land. Reconstructing the r_der reduction from the
+registry is now the prerequisite for any lift-based (H4) attack, and
+the odd-N counterexample is a sharp constraint on what that reduction
+can say. Recorded here so no one (including future sessions) runs the
+invalid sweep.
