@@ -117,3 +117,26 @@ n = 8 prediction: four pairs, zero diagonals, differences with XOR
 closure and sizes growing 1,2,3,(4ish), bases small matchings on the
 vertices missed by the differences. Next: ansatz-constrained SAT at
 n = 8 (d=0-only ANF table), then the lift experiment.
+
+## n = 8 witness search: INCONCLUSIVE (2026-08-06)
+
+Zero-diagonal 8-family search at n = 8: SAT with a 50M-conflict budget
+returned UNKNOWN (not UNSAT), and direct sampling of 200,000
+telescoping-ansatz candidates (4 pairs, difference sizes 1/2/3/XOR,
+random small-matching bases) found no family. So r(8) <= 8 is NOT
+established; the honest status is r(8) in [6, 12] with 12 from the
+doubling bound r(8) <= 2 r(6).
+
+This is a live risk to the linear conjecture, not just a compute
+shortfall: if no 8-family exists at n = 8, then r(8) >= 10 and
+r(n) = 2*ceil(n/2) is FALSE. The random ansatz search failing is weak
+evidence (the n=5 solution density was ~1536 of 2^60, so sampling
+would be expected to miss), but the SAT UNKNOWN plus the sampling miss
+together mean the construction has NOT been confirmed at the first
+even case where flats cannot produce the linear size (8 is a power of
+two, so a flat family at n = 8 has size 16, not 8).
+
+Priority correction: confirming or refuting an 8-family at n = 8 is
+now more informative than any further n <= 7 work, since it decides
+the linear conjecture's fate at the first case that separates the two
+mechanisms.
