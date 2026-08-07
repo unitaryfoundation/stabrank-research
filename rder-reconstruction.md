@@ -232,3 +232,18 @@ a constraint-propagation search, feasible but no longer a one-line
 span check. 84 distinct q-multisets appear across the 266; the
 structure of that list is the next thing to understand before
 designing the n = 4 search.
+
+**Soundness confirmation (entry 6, final):** rerunning the 5-term
+census without the nonzero-coefficient prefilter yields 326 consistent
+supports, of which exactly 266 admit all-nonzero solutions (exact
+solution-space analysis; the 60 others have a coefficient identically
+zero, i.e. they are padded smaller decompositions). The 266-list is
+therefore COMPLETE for the restriction argument's purposes, and the
+n = 4 compatibility search can use it for exclusion, not just
+discovery. Search design (next): anchor on the coordinate-4
+restriction (266 supports + the merged-pair patterns over the unique
+4-support), enumerate the 16^5 star-and-diagonal lifts per anchored
+assignment vectorized, test the remaining three coordinate
+restrictions by membership against the packed valid-key set, and
+exact-solve survivors. Outcome decides frank_3(F_4) = 5 vs 6 (upper
+bound 6 known), i.e. the next rung of the growth ladder.
