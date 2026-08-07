@@ -594,3 +594,12 @@ Established 2026-07-31:
   frank_3(F_1..F_4) = 2, 3, 4, {5,6}. The growth engine's gate is open;
   central question: does the restriction+uniqueness+span template iterate
   (uniqueness of minimal decompositions at n = 4 would feed n = 5, etc.)?
+
+- SESSION 2026-08-07 (Fable 5, cont.) — ★★ frank_3(F_4) = 6 EXACTLY
+  (frank34-theorem.md). Restriction-compatibility sweep over the sound
+  266-classification: 3208 survivors, ZERO admit all-nonzero exact
+  solutions; with the known 6-term witness, the value is 6. Ledger
+  2, 3, 4, 6: jump of 2 where the symmetric mechanism dies; 6^{n/4} upper
+  bound TIGHT at n = 4; growth exceeds the engine's (4/3) rate at this
+  step. Template has closed two rungs; next rung (frank_3(F_5) via 6-term
+  census at n = 3, C(64,6) = 74M) is compute-bound.
