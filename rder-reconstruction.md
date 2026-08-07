@@ -216,3 +216,19 @@ decomposition of F_4 has (by the restriction argument) all d in
 {0000, 1111}, cutting its effective dictionary from 1024 to 128 terms
 and putting the frank_3(F_4) = 5-vs-6 decision plausibly within
 reach of the same machinery that closed (H4).
+
+**Correction to entry 6 (same day, full parse):** d-rigidity does NOT
+hold across the census: of the 266 five-term decompositions, 108 have
+all d in {000, 111} and 158 do not (the first-listed samples were
+lexicographically biased toward the rigid ones). The correct
+statement is weaker but still strong: the 266-element list IS the
+complete classification, so any 5-term decomposition of F_4 must
+have, for every coordinate restriction, either (a) five distinct
+restricted terms forming one of the 266 supports, or (b) a merger
+down to the unique 4-term decomposition (mergers below 4 are
+impossible). The frank_3(F_4) = 5-vs-6 decision is therefore a
+finite compatibility problem over the classified restriction data:
+a constraint-propagation search, feasible but no longer a one-line
+span check. 84 distinct q-multisets appear across the 266; the
+structure of that list is the next thing to understand before
+designing the n = 4 search.
