@@ -106,3 +106,19 @@ unscheduled rather than pending.
 
 Neither result should be quoted anywhere until the corrected sweep
 returns. frank_3(F_4) <= 6 remains the only F_4 statement in hand.
+
+## Corrected census complete (2026-08-08)
+
+The 4-term census of F_3 over the TRUE 512-term dictionary:
+**1368 decompositions** (machine/true4census.py; exhaustive over all
+C(512,4) = 2.79e9 supports). The restricted dictionary found 1. That
+ratio is the size of the error.
+
+The corrected frank_3(F_4) >= 5 rung is now running with a valid
+argument: restricting a 4-term decomposition of F_4 at any coordinate
+gives a decomposition of F_3 with at most 4 terms; a merger would
+give at most 3, impossible since frank_3(F_3) = 4; so the four
+restrictions are distinct and form one of the 1368 census members.
+Anchor on coordinate 0 (1368 anchors x 32^4 = 1.4e9 lifts), filter by
+coordinates 1, 2, 3, exact-solve survivors (machine/h4redo.py).
+Outcome is genuinely open: it decides frank_3(F_4) = 4 versus >= 5.
