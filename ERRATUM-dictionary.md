@@ -71,3 +71,38 @@ summary ("quadratic phases i^{d.z}(-1)^{q(z)}") without checking that
 my parametrization of q was complete. The check that caught it -- ask
 whether a specific obviously-legitimate object is in my search space
 -- should have run before the first sweep, not after two theorems.
+
+## How material the error was (measured 2026-08-08)
+
+Partial results of the corrected census (121 of the eventual count):
+
+- 120 of 121 four-term decompositions of F_3 USE a linear term, i.e.
+  exactly the terms my dictionary omitted. The restricted dictionary
+  found precisely the one decomposition that avoids them, and I read
+  that artifact as a uniqueness theorem.
+- Those 121 fall into 52 distinct S_3 orbits with 16 distinct
+  d-multisets, versus a single orbit before.
+
+Consequence for the retracted proof: its engine was the UNIQUENESS of
+the 4-term decomposition of F_3, which forced every restriction of a
+hypothetical 5-term F_4 decomposition into the symmetric
+sub-dictionary. With ~50+ orbits the forcing step has no content, so
+the argument is not merely unproved but structurally dead in that
+form.
+
+## Revised outlook
+
+frank_3(F_4) >= 5 (true dictionary) is DECIDABLE with the same
+machinery and modest compute: anchors = the corrected 4-term census
+(a few hundred), lifts per term = 16384/512 = 32, so 32^4 = 1.05e6
+per anchor, ~1e9 filtered lifts total. That runs in hours and settles
+the rung honestly.
+
+frank_3(F_4) >= 6 is much harder now: it needs the 5-term census of
+F_3 over the true dictionary, C(512,5) = 2.9e11 supports ~ 2200
+core-hours ~ 6 days on the box, and the anchor count will be large
+enough that the lift stage may not close. Treat >= 6 as open and
+unscheduled rather than pending.
+
+Neither result should be quoted anywhere until the corrected sweep
+returns. frank_3(F_4) <= 6 remains the only F_4 statement in hand.
