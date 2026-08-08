@@ -1,0 +1,60 @@
+# Theorem (corrected): frank_3(F_4) >= 5
+
+2026-08-08. This REPLACES h4-theorem.md, which was retracted because
+its dictionary omitted linear terms (ERRATUM-dictionary.md). The
+result is restored here over the TRUE dictionary, by a different and
+weaker-hypothesis argument.
+
+**Statement.** F_4(z) = omega_8^{|z|} admits no exact decomposition
+into 4 full-support quadratic-phase terms
+c_i i^{d_i.z} (-1)^{Q_i(z)}, where Q_i ranges over ALL quadratic
+polynomials over F_2 (linear terms included). Hence
+frank_3(F_4) >= 5, and with the known 6-term witness,
+frank_3(F_4) in {5, 6}.
+
+**Proof.**
+1. frank_3(F_3) = 4 (registry, two independent proofs; the lower
+   bound re-confirmed here against the full 512-term dictionary,
+   machine/dictcheck3.py).
+2. CENSUS (machine, exhaustive): over the true 512-term dictionary at
+   n = 3, exactly 1368 four-term supports admit a decomposition of
+   F_3 with all coefficients nonzero (all C(512,4) = 2.79e9 supports
+   swept; machine/true4census.py).
+3. RESTRICTION: suppose F_4 = sum_{i=1}^4 c_i t_i with all c_i /= 0.
+   Fix a coordinate j and set z_j = 0. Each t_i restricts to a true
+   n = 3 dictionary term (d, linear and cross parts all simply drop
+   the j-th coordinate), and the restricted identity is a
+   decomposition of F_3 into at most 4 terms. If two restrictions
+   coincided, combining them would leave at most 3 terms, and any
+   sub-collection with a vanishing combined coefficient leaves fewer
+   still, contradicting (1). So the four restrictions are distinct
+   with nonzero coefficients, i.e. a member of the census (2).
+4. SWEEP (machine): anchor on coordinate 0. Each census member has
+   32 lifts per term (one d-bit, one linear bit, three j-edges), so
+   1368 x 32^4 = 1.43e9 candidate supports; require the restrictions
+   at coordinates 1, 2, 3 to be census members as well. 760 supports
+   survive all four conditions. Exact linear algebra over Q(omega_8)
+   on each: none admits a solution with all four coefficients
+   nonzero (machine/h4redo.py, 14 shards, survivors 54/41/70/45/52/
+   78/57/32/49/41/74/41/51/75, exact hits 0 in every shard).
+   Contradiction. QED.
+
+**Why this argument is sound where the retracted one was not.** The
+retracted proof needed UNIQUENESS of the 4-term decomposition of F_3
+(true only in the too-small dictionary, where the count was 1) to
+force all terms into a 4-element symmetric sub-dictionary, and then
+checked a single span condition. This proof needs no uniqueness: it
+uses the census only as a finite filter, and every surviving
+candidate is decided by exact arithmetic. Enlarging the dictionary
+grows the census (1 -> 1368) but does not weaken the logic.
+
+**Status of the remaining rung.** frank_3(F_4) = 6 stays RETRACTED
+and open. Deciding 5 vs 6 needs the 5-term census of F_3 over the
+true dictionary, C(512,5) = 2.9e11 supports, roughly 2200 core-hours
+(~6 days on this box), and the lift stage after it may not close.
+Not scheduled.
+
+**Independent verification.** Pending: a second implementation
+anchored on a different coordinate, per campaign standard. The
+dictionary itself is now checked (machine/gap.py, dictcheck.py,
+dictcheck3.py), which was the failure mode last time.
