@@ -603,3 +603,19 @@ Established 2026-07-31:
   bound TIGHT at n = 4; growth exceeds the engine's (4/3) rate at this
   step. Template has closed two rungs; next rung (frank_3(F_5) via 6-term
   census at n = 3, C(64,6) = 74M) is compute-bound.
+
+- SESSION 2026-08-08 (Fable 5) — DICTIONARY ERRATUM + CORRECTED RESULT.
+  Self-check found that my frank_3 dictionary omitted linear terms in q
+  (2^n too small; (-1)^{z_1} absent). Retracted frank_3(F_4) >= 5 and = 6;
+  stopped the census built on them. Materiality: 120/121 sampled
+  decompositions used the omitted terms, and the corrected 4-term census of
+  F_3 over the true 512-term dictionary has 1368 members versus 1 before,
+  which killed the retracted proof's uniqueness mechanism outright.
+  REDONE: frank_3(F_4) >= 5 restored (frank34-corrected.md) by a
+  uniqueness-free argument: restrictions of a 4-term F_4 decomposition are 4
+  distinct census members (mergers impossible since frank_3(F_3) = 4);
+  1368 anchors x 32^4 lifts, 760 survivors, zero exact over Q(omega_8).
+  Independently verified on a different anchor coordinate; the identical
+  per-shard counts with differing sets are forced by S_4-symmetry of the
+  survivor condition. Status: frank_3(F_4) in {5,6}; the = 6 rung stays
+  retracted and unscheduled (needs the 5-term census, C(512,5) = 2.9e11).

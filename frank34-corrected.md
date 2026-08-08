@@ -54,7 +54,24 @@ true dictionary, C(512,5) = 2.9e11 supports, roughly 2200 core-hours
 (~6 days on this box), and the lift stage after it may not close.
 Not scheduled.
 
-**Independent verification.** Pending: a second implementation
-anchored on a different coordinate, per campaign standard. The
-dictionary itself is now checked (machine/gap.py, dictcheck.py,
+**Independent verification (done).** A second implementation
+(machine/h4redo2.py) anchors on coordinate 3 instead of 0, inserting
+the new coordinate last in the lift map and filtering on coordinates
+0, 1, 2. Verdict: 14/14 shards, 760 survivors, zero exact
+decompositions. Both lift/restrict map pairs were unit-tested for
+round-trip consistency (32 distinct lifts per term, each restricting
+back to it; 0 failures in 200 random trials each).
+
+One check worth recording, because it looked wrong at first: the two
+runs report IDENTICAL per-shard survivor counts (54, 41, 57, 32, ...)
+yet their per-shard survivor SETS differ (shard 0 shares only 5 of
+54). This is forced, not suspicious. The survivor condition ("all
+four coordinate restrictions lie in the census") is symmetric in the
+four coordinates, so the survivor set is S_4-invariant and the
+multiset of restriction-indices is the same for every coordinate;
+hence identical shard histograms. The two runs partition the same
+union differently, which is exactly what an independent anchoring
+should do.
+
+The dictionary itself is now checked (machine/gap.py, dictcheck.py,
 dictcheck3.py), which was the failure mode last time.
