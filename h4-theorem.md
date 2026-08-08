@@ -1,3 +1,8 @@
+**RETRACTED AS STATED (2026-08-08): the dictionary used omitted
+linear terms in q and was 2^n times too small. See
+ERRATUM-dictionary.md. The statement holds for the small
+dictionary only; the lower bound must be redone.**
+
 # Theorem: frank_3(F_4) >= 5  [(H4) resolved, 2026-08-07]
 
 **Statement.** F_4(z) = omega_8^{|z|} admits no exact decomposition

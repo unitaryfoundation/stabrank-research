@@ -1,0 +1,73 @@
+# ERRATUM: the frank_3 dictionary I used was incomplete
+
+2026-08-08, found by self-check before any of this was circulated.
+
+## The error
+
+All my frank_3 computations (2026-08-07) used the dictionary
+
+    t(z) = i^{d.z} (-1)^{q(z)},  d in F_2^n,
+    q = sum_{a<b} q_ab z_a z_b      <-- CROSS TERMS ONLY
+
+Over F_2 one has z^2 = z, so a general quadratic polynomial also has
+LINEAR terms, and (-1)^{l(z)} is a legitimate full-support stabilizer
+amplitude function (e.g. (-1)^{z_1}, the state |0> - |1> on qubit 1).
+Machine check (machine/gap.py): (-1)^{z_1} is NOT in the dictionary I
+used. The true dictionary is 2^n times larger:
+
+    n = 3:   64 used   vs  512 true
+    n = 4: 1024 used   vs 16384 true
+
+(The carry identity i^s = i^{s mod 2}(-1)^{e_2(z)}, verified in the
+same script, shows the two parametrizations agree once linear terms
+are allowed; my omission was the linear terms, not the Z_4 range.)
+
+## What is invalidated
+
+Lower bounds only. Every exclusion I proved ruled out decompositions
+drawn from the SMALL dictionary and says nothing about the missing
+terms. Specifically RETRACTED as stated:
+
+- h4-theorem.md: "frank_3(F_4) >= 5"
+- frank34-theorem.md: "frank_3(F_4) = 6"
+- the 266-classification of 5-term decompositions of F_3, the
+  46,058-element 6-term census, and the F_4 stage-2 census (stopped
+  mid-run) are all classifications WITHIN the small dictionary.
+
+They remain valid as statements about the small dictionary, i.e. for
+the quantity frank_3^{cross}(F_n). That is not the quantity the
+program cares about.
+
+## What survives untouched
+
+- All UPPER bounds: a witness in the small dictionary is a witness in
+  the true one. frank_3(F_4) <= 6 stands.
+- frank_3(F_1..F_3) = 2, 3, 4: these come from the registry's own
+  proofs, not from my dictionary. Independently re-confirmed here
+  against the TRUE dictionary: no 2-term decomposition of F_2 among
+  all 32 true terms, and no 3-term decomposition of F_3 among all 512
+  true terms (machine/dictcheck.py, machine/dictcheck3.py).
+- The lift experiment's negative results (n = 4, 5 skeletons do not
+  lift) are unaffected in direction: they tested specific fixed
+  supports, and enlarging the dictionary cannot make a fixed
+  inconsistent system consistent.
+- Everything in the r(n) staircase program: that is a mod-2
+  determinantal system with its own definition, independent of this
+  dictionary.
+
+## Redo plan (feasible)
+
+The correct computation is within reach because the anchor census is
+small:
+1. 4-term census of F_3 over the true 512-term dictionary:
+   C(512,4) = 2.79e9 numeric solves, ~22 core-hours, ~2 h on the box.
+2. Restriction argument for frank_3(F_4) >= 5: each true n = 4 term
+   restricts to a true n = 3 term with 16384/512 = 32 lifts per term,
+   so 32^5 = 3.4e7 lifts per anchor: feasible if the census is small.
+3. Then the >= 6 rung by the same route with the 5-term census.
+
+Lesson recorded: I reconstructed the dictionary from a one-line
+summary ("quadratic phases i^{d.z}(-1)^{q(z)}") without checking that
+my parametrization of q was complete. The check that caught it -- ask
+whether a specific obviously-legitimate object is in my search space
+-- should have run before the first sweep, not after two theorems.

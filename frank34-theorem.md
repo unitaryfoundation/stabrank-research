@@ -1,3 +1,8 @@
+**RETRACTED AS STATED (2026-08-08): the dictionary used omitted
+linear terms in q and was 2^n times too small. See
+ERRATUM-dictionary.md. The statement holds for the small
+dictionary only; the lower bound must be redone.**
+
 # Theorem: frank_3(F_4) = 6  (2026-08-07)
 
 **Statement.** The exact full-support quadratic-phase rank of
