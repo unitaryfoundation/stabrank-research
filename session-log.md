@@ -635,3 +635,8 @@ Established 2026-07-31:
   2, 3, 4, 6. NOTE: this does not advance the quasi-polynomial goal; it
   settles one finite value and closes the (H4) frontier the earlier
   campaign left open.
+  UPDATE same session: upper bound closed too. Local search over 6-subsets
+  found an explicit 6-term decomposition of F_4, verified exactly in
+  Q(sqrt2,i) at all 16 points with all coefficients nonzero. So
+  frank_3(F_4) = 6 is now fully self-contained, and frank_3(F_n) <= 6^{n/4}
+  is confirmed tight at n = 4. Ledger 2, 3, 4, 6 complete.
