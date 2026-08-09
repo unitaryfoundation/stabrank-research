@@ -1,4 +1,4 @@
-# Theorem: frank_3(F_4) >= 6
+# Theorem: frank_3(F_4) = 6
 
 2026-08-09. Supersedes the retracted h4-theorem.md / frank34-theorem.md
 (dictionary erratum) and extends frank34-corrected.md (>= 5).
@@ -54,20 +54,40 @@ produced two wrong answers from unchecked assumptions):
   restricting back to its source, and the 512 x 32 lifts partition
   the 16384-term dictionary exactly.
 
-**The exact value.** The registry records an upper bound
-frank_3(F_4) <= 6 (source of frank_3(F_n) <= 6^{n/4}), which combined
-with the above gives frank_3(F_4) = 6. I have NOT re-derived that
-upper bound and do not have its witness in hand; it is inherited.
-Independently verifiable here is only frank_3(F_4) <= 8, from
-F_4(z) = F_3(z')omega_8^{z_4}, decomposing omega_8^{z_4} into 2 terms
-(frank_3(F_1) = 2) and F_3 into 4. So:
+**Upper bound (now self-contained).** An explicit 6-term
+decomposition of F_4 was found by local search over 6-subsets
+(machine/ls6.py) and verified exactly (machine/verify6b.py). Terms as
+(d, linear, cross) bit-masks, where bit v of d and of linear is the
+coefficient of z_v, and the cross bits index the edges
+(0,1),(0,2),(0,3),(1,2),(1,3),(2,3):
 
-    proved here:            frank_3(F_4) >= 6
-    with inherited bound:   frank_3(F_4) = 6
-    fully self-contained:   frank_3(F_4) in {6, 7, 8}
+    t_1 = (8, 0, 0)        t_2 = (13, 15, 0)
+    t_3 = (12, 3, 21)      t_4 = (12, 6, 21)
+    t_5 = (8, 5, 38)       t_6 = (13, 15, 38)
 
-Anyone quoting the exact value should also verify the 6-term witness.
+with coefficients in Q(sqrt2, i) = Q(omega_8):
 
-**Ledger.** frank_3(F_1..F_4) = 2, 3, 4, 6 (last entry modulo the
-inherited upper bound). The jump from 4 to 6 occurs exactly where the
+    c_1 = (1 + sqrt2)/4 (1 + i)
+    c_2 = (1 - sqrt2)/4 + i(sqrt2 - 1)/4
+    c_3 = c_4 = -i sqrt2/4
+    c_5 = (1 - i)/4        c_6 = (1 + i)/4
+
+Verification is finite and independent of everything above: expand
+sum_j c_j t_j(z) in Q(sqrt2, i) and compare with omega_8^{|z|} at each
+of the 16 points z. All six coefficients are nonzero, so this is a
+genuine 6-term decomposition. (A first verification pass reported two
+mismatches; that was sympy failing to reconcile exp(i pi/4) against
+radical forms, and re-running entirely in Q(sqrt2, i) gives exact
+agreement at all 16 points with 50-digit deviation 0. Recorded because
+the failure mode looks alarming and is not.)
+
+Combining with the lower bound proved above:
+
+    frank_3(F_4) = 6,  self-contained, no inherited claims.
+
+This also confirms independently the registry's frank_3(F_n) <= 6^{n/4}
+at n = 4, and shows that bound is TIGHT there.
+
+**Ledger.** frank_3(F_1..F_4) = 2, 3, 4, 6, all four now
+self-contained here or doubly proved in the registry. The jump from 4 to 6 occurs exactly where the
 symmetric-subspace mechanism that pins the earlier values exhausts.
