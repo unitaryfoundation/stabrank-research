@@ -619,3 +619,19 @@ Established 2026-07-31:
   per-shard counts with differing sets are forced by S_4-symmetry of the
   survivor condition. Status: frank_3(F_4) in {5,6}; the = 6 rung stays
   retracted and unscheduled (needs the 5-term census, C(512,5) = 2.9e11).
+
+- SESSION 2026-08-09 (Fable 5) — frank_3(F_4) >= 6 PROVED over the true
+  dictionary (frank34-final.md). Route: 5-term census of F_3 rewritten in C
+  (incremental Gram-Schmidt) turned a 6-day job into 2h, giving 282,767
+  members; restriction sweep 282,767 x 32^5 with pair-cooccurrence pruning
+  gave 85,174 survivors; exact Q(omega_8) arithmetic killed all of them.
+  Second bug of the campaign caught en route: excl5 used a different n=3
+  index field-order than the census generators, voiding a first run that
+  had reported the same conclusion for no reason. Both consumers now
+  self-validate at startup, and a POSITIVE control confirms the checker
+  recognises a genuine decomposition (residual 0) while F_4 sits at 1.165
+  with min-over-20k-survivors 0.433. Value: frank_3(F_4) = 6 modulo the
+  registry's inherited <= 6; self-contained range {6,7,8}. Ledger
+  2, 3, 4, 6. NOTE: this does not advance the quasi-polynomial goal; it
+  settles one finite value and closes the (H4) frontier the earlier
+  campaign left open.
