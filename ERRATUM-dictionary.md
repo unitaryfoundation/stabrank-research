@@ -122,3 +122,34 @@ restrictions are distinct and form one of the 1368 census members.
 Anchor on coordinate 0 (1368 anchors x 32^4 = 1.4e9 lifts), filter by
 coordinates 1, 2, 3, exact-solve survivors (machine/h4redo.py).
 Outcome is genuinely open: it decides frank_3(F_4) = 4 versus >= 5.
+
+## Second bug, caught by validation before it became a claim (2026-08-09)
+
+The first run of the 5-term exclusion (machine/excl5.c) reported
+32,640 compatibility survivors and zero exact decompositions, which
+would have read as frank_3(F_4) = 6. That run is VOID.
+
+Cause: three different index encodings for the n = 3 dictionary were
+in play. The Python census generators index terms as
+d*64 + l*8 + c (diagonal in the high field); excl5.c used
+d | (l<<3) | (c<<6) (cross-terms in the high field). Those are not
+related by any symmetry, so the restriction filter was comparing
+incompatible indices and the "zero survivors" conclusion carried no
+information. (Two of the encodings, big- versus little-endian bit
+order within each field, ARE related by the coordinate swap
+z_0 <-> z_2 and are therefore harmless, since F_3 is symmetric; only
+the field-order swap is fatal. This is why a naive spot check of
+census members passed and a sharper one was needed.)
+
+Detection: evaluating a census member with the consumer's own
+decoder gave residual 1.54 instead of 0. excl5.c now performs that
+check itself at startup over 50 census entries and aborts on any
+failure; the corrected run reports "50 checked, 0 FAILED" before
+sweeping.
+
+Standing rule added: any program that consumes an index file
+produced by another program must, at startup, re-derive a known
+property of a sample of those indices (here: that a census member
+actually decomposes the target) and abort on mismatch. Cross-program
+index conventions are the second failure of this campaign; both were
+found by asking what the data should satisfy, not by reading code.

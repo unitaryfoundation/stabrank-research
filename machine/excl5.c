@@ -9,6 +9,8 @@
 #include <stdlib.h>
 #include <string.h>
 #include <stdint.h>
+#include <complex.h>
+#include <math.h>
 
 #define N3 512
 #define NA 5
@@ -39,7 +41,7 @@ static int E3[3][2]={{0,1},{0,2},{1,2}};
 static int rest[16384][4];              // restriction ids
 static int lifts[N3][32];               // lifts at coordinate 0
 
-static int t3id(int d,int l,int c){ return (d) | (l<<3) | (c<<6); }
+static int t3id(int d,int l,int c){ return d*64 + l*8 + c; }
 
 int main(int argc,char**argv){
     int shard=atoi(argv[1]), nsh=atoi(argv[2]);
@@ -99,7 +101,7 @@ int main(int argc,char**argv){
     }
     // lifts at coordinate 0
     for(int r=0;r<N3;r++){
-        int d3=r&7,l3=(r>>3)&7,c3=(r>>6)&7,n=0;
+        int d3=r/64,l3=(r/8)%8,c3=r%8,n=0;
         for(int dj=0;dj<2;dj++)for(int lj=0;lj<2;lj++)for(int st=0;st<8;st++){
             int dd=(dj)|(((d3)&7)<<1), ll=(lj)|(((l3)&7)<<1), cc=0;
             // cross: edges among {1,2,3} come from c3; edges (0,*) from st
@@ -109,6 +111,47 @@ int main(int argc,char**argv){
             lifts[r][n++]=dd|(ll<<4)|(cc<<8);
         }
     }
+    // SELF-VALIDATION: sample census entries must have residual ~0 under
+    // this program's own dictionary indexing. Catches encoding mismatch.
+    {
+        double complex V[N3][8];
+        int Ed[3][2]={{0,1},{0,2},{1,2}};
+        for(int t=0;t<N3;t++){int d=t/64,l=(t/8)%8,c=t%8;
+            for(int z=0;z<8;z++){int zb[3]={z&1,(z>>1)&1,(z>>2)&1};
+                int de=0,ex=0;
+                for(int v=0;v<3;v++){de+=((d>>v)&1)*zb[v]; ex+=((l>>v)&1)*zb[v];}
+                for(int e=0;e<3;e++) ex+=((c>>e)&1)*zb[Ed[e][0]]*zb[Ed[e][1]];
+                double complex ip=cpow(I,de);
+                V[t][z]=ip*((ex&1)?-1.0:1.0);}}
+        double complex Fv[8];
+        for(int z=0;z<8;z++){int zb[3]={z&1,(z>>1)&1,(z>>2)&1};
+            Fv[z]=cexp(I*M_PI*(zb[0]+zb[1]+zb[2])/4.0);}
+        int checked=0,failed=0;
+        for(long long i=0;i<nvalid && checked<50;i+=nvalid/50+1){
+            uint64_t kk=valid[i]; int v5[5];
+            for(int j=4;j>=0;j--){v5[j]=kk&511;kk>>=9;}
+            // Gram-Schmidt residual of Fv on span{V[v5[.]]}
+            double complex r[8]; for(int z=0;z<8;z++) r[z]=Fv[z];
+            double complex B[5][8]; int nb=0;
+            for(int s2=0;s2<5;s2++){
+                double complex q[8]; for(int z=0;z<8;z++) q[z]=V[v5[s2]][z];
+                for(int t2=0;t2<nb;t2++){double complex ip2=0;
+                    for(int z=0;z<8;z++) ip2+=conj(B[t2][z])*q[z];
+                    for(int z=0;z<8;z++) q[z]-=ip2*B[t2][z];}
+                double nn=0; for(int z=0;z<8;z++) nn+=creal(q[z]*conj(q[z]));
+                if(nn<1e-12) continue;
+                nn=sqrt(nn); for(int z=0;z<8;z++) B[nb][z]=q[z]/nn; nb++;}
+            for(int t2=0;t2<nb;t2++){double complex ip2=0;
+                for(int z=0;z<8;z++) ip2+=conj(B[t2][z])*r[z];
+                for(int z=0;z<8;z++) r[z]-=ip2*B[t2][z];}
+            double rn=0; for(int z=0;z<8;z++) rn+=creal(r[z]*conj(r[z]));
+            checked++; if(rn>1e-12) failed++;
+        }
+        fprintf(stderr,"self-validation: %d census entries checked, %d FAILED\n",
+                checked,failed);
+        if(failed){fprintf(stderr,"ENCODING MISMATCH - aborting\n"); return 2;}
+    }
+
     // sweep anchors
     long long surv=0, done=0;
     for(long long ai=0; ai<nvalid; ai++){
