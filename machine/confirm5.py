@@ -29,11 +29,45 @@ def symval(tid, z):
     return sp.I**de * (-1)**ex
 bn = np.array([np.exp(1j*np.pi*sum(z)/4) for z in P4])
 bs = sp.Matrix([I8**sum(z) for z in P4])
+# VALIDATION: restrictions of each survivor must be census members
+# under THIS program's decoder. Catches any encoding drift from excl5.
+def t3id_local(tid, j):
+    d,l,c = decode(tid)
+    keep = [v for v in range(4) if v != j]
+    d3 = sum(((d>>keep[v])&1)<<v for v in range(3))
+    l3 = sum(((l>>keep[v])&1)<<v for v in range(3))
+    E3 = [(0,1),(0,2),(1,2)]
+    c3 = 0
+    for e,(x,y) in enumerate(E3):
+        a,b = keep[x], keep[y]
+        c3 |= ((c>>E4.index((min(a,b),max(a,b))))&1)<<e
+    return d3*64 + l3*8 + c3
+cen5 = set()
+for ln in open("c5census.txt"):
+    if ln.startswith("HIT"):
+        cen5.add(tuple(sorted(int(x) for x in
+                              ln.split("(")[1].strip(")\n").split(","))))
+cen4 = set()
+for ln in open("t4census.txt"):
+    cen4.add(tuple(sorted(int(x) for x in ln.strip().strip("()").split(","))))
+
 rows = []
 for line in open("e5all.txt"):
     if line.startswith("SURV "):
         rows.append([int(x) for x in line.split()[1:6]])
 print(f"survivors to check: {len(rows)}", flush=True)
+badval = 0
+for sup in rows[:200]:
+    for j in range(4):
+        r = tuple(sorted(t3id_local(t, j) for t in sup))
+        ok = r in cen5
+        if not ok:
+            u = sorted(set(r))
+            ok = len(u) == 4 and tuple(u) in cen4
+        if not ok: badval += 1
+print(f"VALIDATION: restriction-membership failures {badval} of 800", flush=True)
+if badval:
+    print("ENCODING MISMATCH with excl5 - aborting"); sys.exit(2)
 npass = 0; nexact = 0
 for i, sup in enumerate(rows):
     if i % nsh != shard: continue
