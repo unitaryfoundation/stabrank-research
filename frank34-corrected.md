@@ -75,3 +75,31 @@ should do.
 
 The dictionary itself is now checked (machine/gap.py, dictcheck.py,
 dictcheck3.py), which was the failure mode last time.
+
+## The 5-vs-6 rung is running after all (2026-08-08)
+
+The earlier cost estimate (6 days, "unscheduled") assumed the Python
+sweep. Rewriting the census in C with incremental Gram-Schmidt (each
+candidate costs O(dim) instead of a least-squares solve) changed the
+arithmetic: the complete 5-term census of F_3 over the true 512-term
+dictionary, all C(512,5) = 2.86e11 supports, finished in about two
+hours and contains **282,767** members (machine/census5.c).
+
+The exclusion of 5-term decompositions of F_4 is now running
+(machine/excl5.c): 282,767 anchors x 32^5 lifts, pruned by presence
+and pair co-occurrence tables over the valid restriction multisets
+(288,239 of them: the 5-term census members plus 4-term census
+members with one element doubled, the only merger pattern a genuine
+decomposition can produce, since a double merger leaves at most 3
+terms and frank_3(F_3) = 4). Estimated 1-2 hours on 14 cores.
+
+Self-tests passed before launch (machine/selftest.c): every lift
+restricts back to its source term, no duplicate lifts, and the
+512 x 32 lifts partition the 16384-term n = 4 dictionary exactly.
+
+Outcome will be one of: survivors that pass exact confirmation, hence
+frank_3(F_4) = 5; or none, hence frank_3(F_4) = 6 and the value is
+settled over the correct dictionary. Note the census is a numeric
+superset (some members may have a vanishing coefficient), which is
+sound for exclusion: filtering against a superset can only admit
+extra candidates, never reject a genuine one.
