@@ -208,6 +208,16 @@ invariant decomposition exists at all. The value $6$ is therefore not
 a continuation of the pattern $n+1$ but the first output of a
 different mechanism.
 
+Proposition~\ref{prop:sym} does not, however, seed a lower bound.
+Averaging a decomposition over the Hamming-weight slices sends
+$F_n$ to the vector $w \mapsto \w^{w}$ in $\mathbb{C}^{n+1}$ and each
+term to its slice-average, so the number of terms is bounded below by
+the least number of slice-averages spanning that vector. Those
+averages lie in $\mathbb{C}^{n+1}$, so a basis of their span has at
+most $n+1$ elements and the resulting bound never exceeds $n+1$. It
+is in fact weaker still: the least number of spanning averages is $3$
+at both $n = 3$ and $n = 4$, against true values $4$ and $6$.
+
 \emph{Reproducibility.} The enumerations and the exclusion are
 released with this note. Each consumer program validates at startup
 that a sample of the census it reads actually decomposes $F_3$ under
