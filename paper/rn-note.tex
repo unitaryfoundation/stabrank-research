@@ -20,6 +20,7 @@
 
 \newcommand{\F}{\mathbb{F}_2}
 \newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Z}{\mathbb{Z}}
 \newcommand{\Pf}{\operatorname{Pf}}
 
 \title{Sums of symmetric determinants representing the constant
@@ -43,11 +44,11 @@ $2^{\lceil n/2\rceil}$. The lower bound at $n = 5$ is a theorem with a
 complete case analysis; the lower bounds at $n = 6$ and $n = 7$ are
 exhaustive computer verifications with released code and validation
 controls, partially reduced to two structural statements of
-independent interest: a Pfaffian additivity lemma (local mixed
-perfect-matching parity on all $4$-subsets forces global additivity of
-the Pfaffian), which remains open, and a pair rigidity statement,
-which we prove: for every odd $n$, no $4$-family has diagonals of the
-two-pair shape $(0, 0, d, d)$. We
+independent interest, both proved here: a Pfaffian additivity theorem
+(for symmetric matrices of any even order over $\F$, vanishing of the
+mixed perfect-matching parity on every $4$-subset forces additivity of
+the Pfaffian), and a pair rigidity statement (for every odd $n$, no
+$4$-family has diagonals of the two-pair shape $(0, 0, d, d)$). We
 also prove an exact one-edge doubling identity for symmetric
 determinants over $\F$, giving $r(n) \le 2\,r(n-2)$, and state the
 open problems that would settle $r(n) = 2\lceil n/2\rceil$ in general.
@@ -447,42 +448,169 @@ validated kernel.
 
 \section{Two structural statements}\label{sec:pfaffian}
 
-For edge vectors $u, v \in \F^{E}$ on the complete graph $K_6$ and a
+For edge vectors $u, v \in \F^{E}$ on the complete graph $K_n$ and a
 $4$-subset $T$ of the vertices, let
 $\beta_T(u, v) = \sum \bigl(u_e v_{f} + u_{f} v_{e}\bigr)$, the sum
 over the three perfect-matching pairs $\{e, f\}$ of $T$: the parity
 of mixed perfect matchings of $T$.
 
-\begin{conjecture}[Pfaffian additivity]\label{conj:pfaffian}
-Let $u, v \in \F^{E(K_6)}$ satisfy $\beta_T(u, v) = 0$ for every
-$4$-subset $T$. Then
-$\Pf_6(u + v) = \Pf_6(u) + \Pf_6(v)$.
-\end{conjecture}
-
-\begin{theorem}\label{thm:reduction}
-Conjecture~\ref{conj:pfaffian} is equivalent to the nonexistence of
-zero-diagonal $4$-families at $n = 6$, and it holds: the equivalent
-statement was verified over all $2^{30}$ pairs $(u, v)$ through the
-validated $D_0$ reduction.
+\begin{theorem}[Pfaffian additivity]\label{thm:pfaffian}
+Let $n$ be even and let $u, v \in \F^{E(K_n)}$ satisfy
+$\beta_T(u, v) = 0$ for every $4$-subset $T$ of the vertices. Then
+\begin{equation}
+    \Pf_n(u + v) = \Pf_n(u) + \Pf_n(v) .
+    \label{eq:pfadd}
+\end{equation}
 \end{theorem}
 
-We state it as a conjecture nonetheless because a proof is what is
-missing, and the statement resists the obvious attacks: no
-Nullstellensatz certificate with multipliers of degree at most $2$
-exists (an exhaustive linear-algebra search over the $23145 \times
-6990$ coefficient system), so any algebraic proof needs degree at
-least $3$ or a structural idea. A vertex-expansion identity shows
-the obstruction
-$\Pf(u+v) + \Pf(u) + \Pf(v) =
-\sum_{f \ni w} \bigl[u_f \Pf_{T_f}(v) + v_f \Pf_{T_f}(u)\bigr]$
-holds for every vertex $w$, using the hypothesis only on the five
-$4$-subsets complementary to edges at $w$; the independence of the
-right side from $w$ is a lever a proof might use. The reduction
-behind Theorem~\ref{thm:reduction} generalizes verbatim to all even
-$n$, with the weight-$(n-2)$ constraints supplying the coefficient
-cancellation, so a general additivity lemma would remove all
-zero-diagonal cases from Conjecture~\ref{conj:linear}'s lower
-direction by hand.
+The proof runs in the exterior algebra, where the hypothesis collapses
+to a single equation. Let $V = \F^n$ with basis $y_1, \dots, y_n$ and
+write $x_e = y_a \wedge y_b$ for an edge $e = \{a, b\}$. Identify $u$
+with the $2$-form $\omega = \sum_e u_e x_e \in \Lambda^2 V$ and set
+\begin{equation}
+    \omega^{[k]} = \sum_{\{e_1, \dots, e_k\}} u_{e_1} \cdots u_{e_k}\,
+    x_{e_1} \wedge \dots \wedge x_{e_k} ,
+    \label{eq:divpow}
+\end{equation}
+the sum running over the sets of $k$ pairwise disjoint edges. These
+are the divided powers of $\omega$; in characteristic $2$ they carry
+the information that $\omega^k$ loses, since $\omega \wedge \omega = 0$
+for every $2$-form.
+
+\begin{lemma}\label{lem:divpow}
+Let $\omega, \eta \in \Lambda^2 V$ be the forms of $u, v$. For every
+even $S \subseteq [n]$ the coefficient of $x_S$ in
+$\omega^{[|S|/2]}$ is $\Pf(u[S])$. Moreover
+\begin{equation}
+    (\omega + \eta)^{[k]} = \sum_{i + j = k} \omega^{[i]} \wedge \eta^{[j]},
+    \qquad
+    \omega^{[i]} \wedge \omega^{[j]} = \binom{i+j}{i} \omega^{[i+j]},
+    \label{eq:divrules}
+\end{equation}
+and $\Lambda(g)\,\omega^{[k]} = (\Lambda(g)\,\omega)^{[k]}$ for every
+$g \in \mathrm{GL}(V)$.
+\end{lemma}
+
+\begin{proof}
+Work over $\Z$ with the same basis and let $\tilde\omega$ be the
+integral form with the same coefficients. Distinct $2$-forms commute
+and $x_e \wedge x_e = 0$, so expanding $\tilde\omega^{\,k}$ collects
+each set of $k$ pairwise disjoint edges exactly $k!$ times, giving
+$\tilde\omega^{\,k} = k!\,\tilde\omega^{\,[k]}$ with
+$\tilde\omega^{\,[k]}$ as in~\eqref{eq:divpow}. Since
+$\Lambda^{2k}(\Z^n)$ is free, $\tilde\omega^{\,[k]}$ is determined by
+$\tilde\omega^{\,k}$, and it reduces mod $2$ to $\omega^{[k]}$. The
+coefficient statement is then the perfect-matching expansion of the
+Pfaffian. The first identity in~\eqref{eq:divrules} follows by
+expanding $(\tilde\omega + \tilde\eta)^k$ by the binomial theorem and
+dividing by $k!$, the second from
+$\tilde\omega^{\,i} \tilde\omega^{\,j} = \tilde\omega^{\,i+j}$ and
+$i!\,j!\binom{i+j}{i} = (i+j)!$. For the last, lift $g$ to an integer
+matrix $\tilde g$; then $\Lambda(\tilde g)$ is a ring homomorphism, so
+it commutes with $k$-th powers and hence with divided powers, and it
+reduces to $\Lambda(g)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:pfaffian}]
+Write $n = 2m$. For a $4$-subset $T$, the coefficient of $x_T$ in
+$\omega \wedge \eta$ is $\sum (u_e v_f + u_f v_e)$ over the three
+perfect-matching pairs $\{e, f\}$ of $T$, since the signs are
+irrelevant over $\F$; that is exactly $\beta_T(u,v)$. So the
+hypothesis says precisely that $\omega \wedge \eta = 0$ in
+$\Lambda^4 V$. By Lemma~\ref{lem:divpow} the coefficient of $x_{[n]}$
+in $(\omega + \eta)^{[m]}$ is $\Pf_n(u+v)$, and expanding that by the
+first rule of~\eqref{eq:divrules} shows that~\eqref{eq:pfadd} is
+equivalent to
+\begin{equation}
+    \sum_{i=1}^{m-1} \omega^{[i]} \wedge \eta^{[m-i]} = 0
+    \label{eq:goal}
+\end{equation}
+in $\Lambda^{n} V \cong \F$.
+
+Both the hypothesis and~\eqref{eq:goal} are invariant under
+$\mathrm{GL}(V)$: the map $\Lambda^4(g)$ is injective, and
+$\Lambda^n(g)$ is multiplication by $\det g$, which is $1$ over $\F$.
+Every alternating form over a field admits a symplectic basis, so
+after applying a suitable $g$ we may assume
+\begin{equation}
+    \omega = x_{e_1} + \dots + x_{e_k}
+    \label{eq:normalform}
+\end{equation}
+with $e_1, \dots, e_k$ the disjoint edges $\{1,2\}, \{3,4\}, \dots,
+\{2k-1, 2k\}$, where $2k$ is the rank of $u$.
+
+Read the hypothesis in this basis. For a $4$-subset $T$ the
+coefficient of $x_T$ in $\omega \wedge \eta$ is
+$\sum_{i \,:\, e_i \subseteq T} \pm\, v_{T \setminus e_i}$. Taking
+$T = e_i \cup f$ for a $2$-set $f$ disjoint from $e_i$ and equal to no
+$e_j$ leaves the single term $v_f$, so
+\begin{equation}
+    v_f = 0
+    \label{eq:kill}
+\end{equation}
+for every $2$-set $f$ outside $\{e_1, \dots, e_k\}$ that is disjoint
+from at least one $e_i$. Taking $T = e_i \cup e_j$ gives
+$v_{e_i} = v_{e_j}$ for all $i, j$. Now argue by cases on $k$.
+
+If $k = 0$ then $\omega = 0$ and every term of~\eqref{eq:goal}
+vanishes.
+
+If $k \ge 3$, a $2$-set meets at most two of the $k$ disjoint edges
+$e_i$, hence is disjoint from at least one of them, so~\eqref{eq:kill}
+kills every $v_f$ off $\{e_1, \dots, e_k\}$ and the surviving
+coefficients are all equal. Thus $\eta = c\,\omega$ for a single
+$c \in \F$, and $\eta^{[j]} = c\,\omega^{[j]}$ for $j \ge 1$. The
+second rule of~\eqref{eq:divrules} then gives
+\begin{equation*}
+    \sum_{i=1}^{m-1} \omega^{[i]} \wedge \eta^{[m-i]}
+    = c \sum_{i=1}^{m-1} \binom{m}{i} \omega^{[m]}
+    = c\,(2^m - 2)\,\omega^{[m]} = 0 .
+\end{equation*}
+
+If $k = 1$, then~\eqref{eq:kill} forces $v_f = 0$ for every $f$
+disjoint from $e_1$, so every edge in the support of $\eta$ meets
+$e_1$. Also $\omega^{[i]} = 0$ for $i \ge 2$, so~\eqref{eq:goal}
+reduces to $\omega \wedge \eta^{[m-1]}$. A nonzero contribution would
+need $m-1$ pairwise disjoint edges of that support all disjoint from
+$e_1$, and there are none.
+
+If $k = 2$, then~\eqref{eq:kill} kills every $f$ disjoint from $e_1$
+other than $e_2$, and every $f$ disjoint from $e_2$ other than $e_1$.
+The surviving $2$-sets are $e_1$, $e_2$, and the four that meet both,
+all of them contained in $\{1,2,3,4\}$. Writing $W$ for the span of
+$y_1, \dots, y_4$, both $\omega$ and $\eta$ lie in $\Lambda^2 W$, so
+every term of~\eqref{eq:goal} lies in $\Lambda^{n} W$, which vanishes
+because $\dim W = 4 < n$ whenever $n > 4$. For $n = 4$ the sum
+in~\eqref{eq:goal} is $\omega \wedge \eta$, zero by hypothesis.
+\end{proof}
+
+\begin{theorem}\label{thm:reduction}
+At $n = 6$, Theorem~\ref{thm:pfaffian} is equivalent to the
+nonexistence of zero-diagonal $4$-families, and the equivalent
+statement was also verified directly over all $2^{30}$ pairs
+$(u, v)$ through the validated $D_0$ reduction.
+\end{theorem}
+
+The statement had resisted the obvious algebraic attacks, which is
+worth recording: no Nullstellensatz certificate with multipliers of
+degree at most $2$ exists, by an exhaustive linear-algebra search over
+the $23145 \times 6990$ coefficient system, so no proof by manipulating
+the polynomial ring was going to appear at low degree. The proof above
+leaves that ring entirely. Its content is that the hypothesis, which
+reads as fifteen separate parity conditions in coordinates, is the
+single equation $\omega \wedge \eta = 0$ in a space carrying a
+$\mathrm{GL}(V)$ action, and the conclusion is a scalar that the same
+action fixes; normal form then reduces the problem to four cases.
+
+The reduction behind Theorem~\ref{thm:reduction} generalizes verbatim
+to all even $n$, with the weight-$(n-2)$ constraints supplying the
+coefficient cancellation. Since Theorem~\ref{thm:pfaffian} holds at
+every even order, that reduction now excludes the zero-diagonal orbit
+by hand for all even $n$, replacing the enumeration at $n = 6$. At odd
+$n$ the orbit needs no argument at all: a zero-diagonal symmetric
+matrix over $\F$ is alternating, an alternating matrix of odd order is
+singular, and so $C_{[n]}$ reads $0 = 1$. Hence no zero-diagonal
+$4$-family exists at any $n \ge 5$.
 
 The second statement is the rigidity of paired families at odd $n$,
 which we can prove outright. The machine certificates for the
@@ -613,8 +741,8 @@ modulo the weight-$\le 3$ layer) suggests a structural theorem.
 \end{question}
 
 \begin{question}\label{prob:pairs}
-Prove Conjecture~\ref{conj:pfaffian}, and extend
-Theorem~\ref{thm:pairs} beyond the two-pair diagonal pattern. The
+Extend Theorem~\ref{thm:pairs} beyond the two-pair diagonal
+pattern. The
 remaining diagonal patterns for a general odd-$n$ no-$4$-family
 theorem are the two-dimensional affine ones (the ten orbits of
 Theorem~\ref{thm:r5} at $n = 5$); a uniform treatment of those in
