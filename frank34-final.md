@@ -91,3 +91,28 @@ at n = 4, and shows that bound is TIGHT there.
 **Ledger.** frank_3(F_1..F_4) = 2, 3, 4, 6, all four now
 self-contained here or doubly proved in the registry. The jump from 4 to 6 occurs exactly where the
 symmetric-subspace mechanism that pins the earlier values exhausts.
+
+## Addendum (2026-08-09): why the growth starts at n = 4
+
+The permutation-invariant elements of D_n are exactly the eight functions
+i^{a|z|} (-1)^{b|z| + c e_2(|z|)}, a,b,c in F_2, since invariance forces d and
+the linear part of Q to be constant vectors and the quadratic part to be a
+multiple of sum_{a<b} z_a z_b = e_2(|z|). Every one of them depends on |z|
+only through |z| mod 4: i^{aw} has period 4, (-1)^{bw} has period 2, and
+e_2(w+4) - e_2(w) = 4w + 6 = 0 mod 2. Conversely the four functions i^{mw},
+m = 0..3, span all functions of w mod 4 (Vandermonde in the nodes i^w). So the
+invariant span is exactly the space of functions of |z| mod 4, of dimension
+min(4, n+1) on the weights that occur.
+
+F_n(z) = omega_8^{|z|} has period 8, not 4. For n >= 4 the weights 0 and 4 both
+occur and omega_8^0 = 1 != -1 = omega_8^4, so F_n admits NO invariant
+decomposition at all. For n <= 3 fewer than one full period occurs, F_n lies in
+the invariant span, and an invariant (n+1)-term decomposition exists; it is
+minimal because frank_3(F_n) = n+1 there over the full dictionary.
+
+Consequence: frank_3(F_1..F_3) = 2,3,4 is entirely explained by symmetric
+linear algebra, and n = 4 is the first bit count where that explanation is
+unavailable. The value 6 is the first output of a different mechanism, not a
+continuation of n+1. Numerics confirming the ranks: machine/sym.py (invariant
+span rank 2,3,4,4,4,4,4,4 for n = 1..8; least invariant decomposition n+1 for
+n <= 3, none for n >= 4). Written up as Proposition 4.1 of paper/frank3-note.tex.

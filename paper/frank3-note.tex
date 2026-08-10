@@ -79,19 +79,18 @@ part of $Q$, and the bits of $q$ index the edges
 $(0,1),(0,2),(0,3),(1,2),(1,3),(2,3)$ in that order. Take
 \[
 \begin{array}{lll}
-    t_1 = (8, 0, 0), &\quad t_2 = (13, 15, 0), &\quad
-    t_3 = (12, 3, 21),\\[2pt]
-    t_4 = (12, 6, 21), &\quad t_5 = (8, 5, 38), &\quad
-    t_6 = (13, 15, 38),
+    t_1 = (8, 0, 0), & t_2 = (13, 15, 0), & t_3 = (12, 3, 21),\\[2pt]
+    t_4 = (12, 6, 21), & t_5 = (8, 5, 38), & t_6 = (13, 15, 38),
 \end{array}
 \]
 with
 \[
-\begin{array}{lll}
-    c_1 = \frac{1+\sqrt2}{4}(1+i), &\quad
-    c_2 = \frac{1-\sqrt2}{4} + i\,\frac{\sqrt2-1}{4}, &\quad
-    c_3 = c_4 = -\frac{i\sqrt2}{4},\\[4pt]
-    c_5 = \frac{1-i}{4}, &\quad c_6 = \frac{1+i}{4}. &
+\begin{array}{ll}
+    c_1 = \frac{1+\sqrt2}{4}(1+i),
+        & c_2 = \frac{1-\sqrt2}{4} + i\frac{\sqrt2-1}{4},\\[4pt]
+    c_3 = c_4 = -\frac{i\sqrt2}{4},
+        & c_5 = \frac{1-i}{4},\\[4pt]
+    c_6 = \frac{1+i}{4}. &
 \end{array}
 \]
 Expanding $\sum_j c_j t_j(z)$ in $\mathbb{Q}(\sqrt2, i)$ and
@@ -127,10 +126,11 @@ is also excluded directly). By Lemma~\ref{lem:restrict}, for every
 coordinate $j$ the multiset of restrictions is either a $5$-element
 support carrying an exact decomposition of $F_3$, or a $4$-element one
 with a single repetition. Both families are finite and were
-enumerated exhaustively: sweeping all $\binom{512}{5} = 2.86 \times
-10^{11}$ five-element supports of $\mathcal{D}_3$ yields $282{,}767$
-that span $F_3$, and all $\binom{512}{4} = 2.79 \times 10^{9}$
-four-element supports yield $1368$. Anchoring on $j = 0$, every term
+enumerated exhaustively. Sweeping the
+$\binom{512}{5} = 2.86 \times 10^{11}$ five-element supports of
+$\mathcal{D}_3$ yields $282{,}767$ that span $F_3$; the
+$\binom{512}{4} = 2.79 \times 10^{9}$ four-element supports yield
+$1368$. Anchoring on $j = 0$, every term
 of a hypothetical decomposition lifts its restriction in exactly
 $32$ ways, giving $282{,}767 \times 32^5$ candidate supports;
 requiring the same condition at $j = 1, 2, 3$ leaves $85{,}174$.
@@ -147,26 +147,66 @@ $\mathrm{frank}_3(F_4) = 6$, and the ledger through four bits is
     \mathrm{frank}_3(F_2) = 3,\quad
     \mathrm{frank}_3(F_3) = 4,\quad
     \mathrm{frank}_3(F_4) = 6 .
+\]
 \end{theorem}
 
 \section{Remarks}
 
 \emph{Tightness of the tensor bound.} Tensoring the decomposition of
-Proposition~\ref{prop:upper} gives
-$\mathrm{frank}_3(F_{4m}) \le 6^m$, i.e.
-$\mathrm{frank}_3(F_n) \le 6^{n/4} = 2^{0.6462\dots n}$ along
-multiples of four. Theorem~\ref{thm:lower} shows this construction
-cannot be improved at its base case. Improving the rate requires a
-decomposition of $F_5$ into at most nine terms, which is open.
+Proposition~\ref{prop:upper} with itself $m$ times gives the bound
+$\mathrm{frank}_3(F_{4m}) \le 6^m$, that is,
+\[
+    \mathrm{frank}_3(F_n) \le 6^{n/4} = 2^{0.6462\dots n}
+\]
+along multiples of four. Theorem~\ref{thm:lower} shows that this
+construction cannot be improved at its base case. A decomposition of
+$F_5$ into at most nine terms would give a smaller exponent, since
+$9^{1/5} = 2^{0.6340\dots}$; whether one exists is open.
 
-\emph{Where the growth starts.} For $n \le 3$ the value equals
-$n+1$, the dimension of the space of symmetric functions on $\F^n$,
-and at $n = 2$ one can check that the decompositions are exactly the
-bases of that space drawn from the four swap-symmetric dictionary
-elements. That mechanism cannot survive past $n = 3$: the symmetric
-sub-dictionary has only four elements for every $n$, while the
-symmetric space has dimension $n+1$. The value $6 > 5$ at $n = 4$ is
-the first that is not explained by symmetric linear algebra.
+\emph{Where the growth starts.} For $n \le 3$ the value equals $n+1$,
+and the decompositions can be taken permutation-invariant. That
+mechanism dies exactly at $n = 4$, for a reason with a two-line proof.
+
+\begin{proposition}\label{prop:sym}
+Let $\mathcal{D}_n^{S}$ be the set of elements of $\mathcal{D}_n$
+invariant under permutations of the coordinates. Then
+$\mathcal{D}_n^{S}$ consists of the eight functions
+$i^{a|z|}(-1)^{b|z| + c\,e_2(|z|)}$ with $a,b,c \in \F$, where
+$e_2(w) = \binom{w}{2}$, and its span is exactly the space of
+functions of $|z| \bmod 4$. Consequently $F_n$ admits a decomposition
+into invariant terms if and only if $n \le 3$, and the least such
+decomposition then has $n+1$ terms.
+\end{proposition}
+
+\begin{proof}
+A term $i^{d \cdot z}(-1)^{Q(z)}$ is invariant exactly when $d$ and
+the linear part of $Q$ are constant vectors and the quadratic part of
+$Q$ is a multiple of $\sum_{a<b} z_a z_b$, which evaluates to
+$e_2(|z|)$. This gives the eight listed functions. Each depends only
+on $|z| \bmod 4$: $i^{aw}$ has period $4$, $(-1)^{bw}$ has period
+$2$, and
+\[
+    e_2(w+4) - e_2(w) = 4w + 6 \equiv 0 \pmod 2 ,
+\]
+so $(-1)^{c\,e_2(w)}$ has period $4$ as well. Conversely, on the
+residues that occur the matrix $(i^{mw})_{m,w}$ is Vandermonde in the
+distinct nodes $i^{w}$, hence of full rank, so the four functions
+$i^{mw}$ already span every function of $w \bmod 4$.
+Now $F_n(z) = \w^{|z|}$ has period $8$ and not $4$: for $n \ge 4$ the
+weights $0$ and $4$ both occur, and $\w^0 = 1 \ne -1 = \w^4$, so
+$F_n$ is not a function of $|z| \bmod 4$ and no invariant
+decomposition exists. For $n \le 3$ only the weights $0, \dots, n$
+occur, fewer than one full period of $4$, so $F_n$ does lie in the
+span and an invariant decomposition into $n+1$ terms exists. It
+cannot be shortened, since $\mathrm{frank}_3(F_n) = n+1$ for
+$n \le 3$ over the full dictionary.
+\end{proof}
+
+So $\mathrm{frank}_3(F_n) = n+1$ for $n \le 3$ has a purely
+symmetric explanation, and $n = 4$ is the first bit count at which no
+invariant decomposition exists at all. The value $6$ is therefore not
+a continuation of the pattern $n+1$ but the first output of a
+different mechanism.
 
 \emph{Reproducibility.} The enumerations and the exclusion are
 released with this note. Each consumer program validates at startup
