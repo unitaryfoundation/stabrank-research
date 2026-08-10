@@ -721,6 +721,141 @@ $m(a, b)$ with $a + b$ odd, hence odd; removing the empty matching
 leaves an even $N(\mu)$.
 \end{proof}
 
+\section{A normal form for families}\label{sec:normal}
+
+The exterior algebra that proved Theorem~\ref{thm:pfaffian} also carries
+the whole system~\eqref{eq:def}, and in that setting the system has a
+symmetry group large enough to normalise one member of a family to zero
+and to collapse the diagonal patterns to a short list.
+
+Keep $V = \F^n$ with basis $y_1, \dots, y_n$, write $y_T$ for the wedge
+of the $y_v$ with $v \in T$ in increasing order, and set
+\begin{equation}
+    E(M) = \sum_{T \subseteq [n]} \det(M_T)\, y_T \in \Lambda V ,
+    \label{eq:emap}
+\end{equation}
+the generating element of the principal minors of $M$. For an
+alternating $A$ let $\Omega_A = \sum_{k \ge 0} \omega^{[k]}$ be the
+divided-power exponential of its $2$-form, and for $d \in \F^n$ let
+$\Delta_d = \prod_{v \in \operatorname{supp} d} (1 + y_v)$, a product of
+commuting factors.
+
+\begin{lemma}\label{lem:emap}
+Write $M = A + D_d$ with $A$ alternating and $d$ the diagonal of $M$.
+Then $E(M) = \Omega_A \wedge \Delta_d$, and $(M_1, \dots, M_N)$ is an
+$N$-family at $n$ if and only if
+\begin{equation}
+    \sum_{i=1}^{N} E(M_i) = y_{[n]} .
+    \label{eq:famform}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Over $\F$ the determinant is the sum over all permutations of the
+corresponding products, and a permutation with a cycle of length at
+least $3$ is paired with its inverse, a different permutation with the
+same product, so those contributions cancel. What survives are the
+involutions, that is, the partial matchings of $A$ inside $T$ together
+with $d$ on the uncovered vertices:
+\begin{equation*}
+    \det(M_T) = \sum_{P} \Bigl(\prod_{e \in P} A_e\Bigr)
+    \prod_{v \in T \setminus V(P)} d_v ,
+\end{equation*}
+the sum over partial matchings $P$ of $T$. Grouping by $S = V(P)$ turns
+the inner sum into $\Pf(A_S)$ and the trailing product into the
+condition $T \setminus S \subseteq \operatorname{supp} d$, which is the
+coefficient of $y_T$ in $\Omega_A \wedge \Delta_d$. For the second
+claim, $\det(M + D_x)$ is multilinear in $x$ with the principal minors
+of $M$ as coefficients, so \eqref{eq:def} holds for every $x$ if and
+only if the minors sum to $[T = [n]]$ for every $T$.
+\end{proof}
+
+\begin{theorem}[Invariance]\label{thm:invariance}
+The set of $N$-families at $n$ is preserved by each of the following:
+permuting $M_1, \dots, M_N$; the common diagonal shift
+$M_i \mapsto M_i + D_c$; the common alternating shift
+$M_i \mapsto M_i + A$ for any alternating $A$; and simultaneous
+congruence $M_i \mapsto h M_i h^{\mathsf T}$ for any
+$h \in \mathrm{GL}_n(\F)$.
+\end{theorem}
+
+\begin{proof}
+Permutation is clear, and $M_i \mapsto M_i + D_c$ replaces
+$F(x) = \sum_i \det(M_i + D_x)$ by $F(x + c)$.
+
+For the alternating shift, $\Omega_{A + A'} = \Omega_A \wedge
+\Omega_{A'}$, because summing the first rule of~\eqref{eq:divrules}
+over $k$ is exactly that identity. The elements $\Omega_A$ have even
+degree, so they are central, and by Lemma~\ref{lem:emap}
+\begin{equation*}
+    \sum_i E(M_i + A) = \Omega_A \wedge \sum_i E(M_i)
+    = \Omega_A \wedge y_{[n]} = y_{[n]} ,
+\end{equation*}
+the last step because $\Omega_A$ has constant term $1$ and every other
+homogeneous part of it has positive degree, so it dies against the top
+form.
+
+For congruence, $\det(h M h^{\mathsf T} + D_x) = \det(M + h^{-1} D_x
+h^{-\mathsf T})$. Over $\F$ the diagonal of $h^{-1} D_x h^{-\mathsf T}$
+is $\sum_a (h^{-1})_{va}^2 x_a = (h^{-1}x)_v$, since the cross terms
+appear twice, so $h^{-1} D_x h^{-\mathsf T} = A_x + D_{h^{-1}x}$ with
+$A_x$ alternating. Applying the alternating shift by $A_x$ gives
+$\sum_i \det(h M_i h^{\mathsf T} + D_x) = F(h^{-1}x)$, which is
+constant $1$ exactly when $F$ is.
+\end{proof}
+
+\begin{corollary}\label{cor:normalform}
+Every $N$-family is congruent, after a common shift, to one with
+$M_1 = 0$. Its diagonals then satisfy $d_1 = 0$ and
+$\sum_{i} d_i = 0$, and the remaining data is
+$M_2, \dots, M_N$ alone.
+\end{corollary}
+
+\begin{proof}
+Shift by the alternating part of $M_1$ and then by its diagonal; both
+are allowed by Theorem~\ref{thm:invariance}, and together they send
+$M_1$ to $0$. The relation $\sum_i d_i = 0$ is the weight-$1$ layer of
+\eqref{eq:famform}, which asserts that the degree-$1$ part of the left
+side vanishes for $n > 1$. Congruence fixes $M_1 = 0$, so all of
+$\mathrm{GL}_n(\F)$ survives as a symmetry of the normalised problem, acting on
+the diagonals by $d_i \mapsto h d_i$.
+\end{proof}
+
+The last point is what makes the normal form useful: after fixing
+$M_1 = 0$ the full linear group is still available, and it acts on the
+diagonal tuple linearly. For $N = 4$ this leaves almost nothing.
+
+\begin{corollary}\label{cor:threeorbits}
+Up to the symmetries of Theorem~\ref{thm:invariance}, the diagonal
+pattern of a $4$-family at $n$ is one of exactly three:
+\begin{equation*}
+    (0, 0, 0, 0), \qquad (0, 0, e_1, e_1), \qquad
+    (0, e_1, e_2, e_1 + e_2) .
+\end{equation*}
+\end{corollary}
+
+\begin{proof}
+Normalise $M_1 = 0$, so $d_1 = 0$ and $d_4 = d_2 + d_3$. Hence
+$\{d_1, \dots, d_4\}$ is a subspace of $\F^n$ of dimension at most $2$,
+and $\mathrm{GL}_n(\F)$ acts transitively on the subspaces of each dimension.
+The three cases are the dimensions $0$, $1$, $2$.
+\end{proof}
+
+The first pattern is settled for all $n \ge 5$ by the discussion after
+Theorem~\ref{thm:reduction}, and the second for odd $n$ by
+Theorem~\ref{thm:pairs}. So ``no $4$-family for any $n \ge 5$'' now
+rests on the single orbit $(0, e_1, e_2, e_1+e_2)$, together with the
+second pattern at even $n$. This replaces the orbit counts the
+enumerations worked with: at $n = 5$ the two-dimensional patterns form
+ten orbits under the symmetric group alone, and all ten are congruent.
+
+Corollary~\ref{cor:normalform} also cuts the configuration spaces the
+exclusions must sweep. A normalised $N$-family carries
+$(N-1)\binom{n+1}{2}$ free bits rather than $N\binom{n+1}{2}$, with
+$\mathrm{GL}_n(\F)$ still acting; at $n = 7$ that is a factor of $2^{28}$ before
+any orbit reduction, which is the difference between the $4$-family
+sweep as it was run and a sweep that fits on one machine.
+
 \section{Open problems}\label{sec:open}
 
 \begin{question}\label{prob:construction}
@@ -741,13 +876,11 @@ modulo the weight-$\le 3$ layer) suggests a structural theorem.
 \end{question}
 
 \begin{question}\label{prob:pairs}
-Extend Theorem~\ref{thm:pairs} beyond the two-pair diagonal
-pattern. The
-remaining diagonal patterns for a general odd-$n$ no-$4$-family
-theorem are the two-dimensional affine ones (the ten orbits of
-Theorem~\ref{thm:r5} at $n = 5$); a uniform treatment of those in
-the style of Theorem~\ref{thm:pairs} would make ``no $4$-family for
-all $n \ge 5$'' a theorem.
+Settle the single orbit $(0, e_1, e_2, e_1 + e_2)$ of
+Corollary~\ref{cor:threeorbits}, and extend Theorem~\ref{thm:pairs}
+to even $n$. By that corollary those two cases are all that stands
+between the present results and ``no $4$-family for all $n \ge 5$''
+as a theorem.
 \end{question}
 
 \begin{question}
