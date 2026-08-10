@@ -47,7 +47,7 @@ controls, partially reduced to two structural statements of
 independent interest, both proved here: a Pfaffian additivity theorem
 (for symmetric matrices of any even order over $\F$, vanishing of the
 mixed perfect-matching parity on every $4$-subset forces additivity of
-the Pfaffian), and a pair rigidity statement (for every odd $n$, no
+the Pfaffian), and a pair rigidity statement (for every $n \ge 5$, no
 $4$-family has diagonals of the two-pair shape $(0, 0, d, d)$). We
 also prove an exact one-edge doubling identity for symmetric
 determinants over $\F$, giving $r(n) \le 2\,r(n-2)$, and state the
@@ -418,8 +418,8 @@ $n = 7$, for every one of the $2^{|E|}$ candidate differences $U$,
 the resulting affine system is already inconsistent, and the machine
 certificates showed the inconsistency always involves the top
 constraint alone. Reading the certificates led to
-Theorem~\ref{thm:pairs}, which now covers this case for every odd
-$n$; the computations stand as confirmations.
+Theorem~\ref{thm:pairs}, which now covers this case for every
+$n \ge 5$; the computations stand as confirmations.
 
 \emph{Validation.} Every tool was required to reproduce known
 answers through the identical code path before being trusted on an
@@ -612,115 +612,6 @@ matrix over $\F$ is alternating, an alternating matrix of odd order is
 singular, and so $C_{[n]}$ reads $0 = 1$. Hence no zero-diagonal
 $4$-family exists at any $n \ge 5$.
 
-The second statement is the rigidity of paired families at odd $n$,
-which we can prove outright. The machine certificates for the
-equal-pairs exclusions turned out to consist, in every observed
-instance, of the substituted top constraint alone; the following
-theorem is those certificates read off and generalized.
-
-\begin{theorem}[Pair rigidity]\label{thm:pairs}
-Let $n$ be odd. No $4$-family at $n$ has diagonals
-$(0, 0, d, d)$.
-\end{theorem}
-
-\begin{proof}
-For $d = 0$ all four matrices are alternating of odd order and every
-determinant vanishes, so $C_{[n]}$ fails. Assume $d \ne 0$ and let
-$Z = \operatorname{supp}(d)$.
-
-The pair constraints force $M_2 = M_1 + U$ and $M_4 = M_3 + U$ for a
-common difference graph $U$, and the weight-$3$ constraints become
-conditions on $U$ alone: for every triple $\{p, q, r\}$,
-$u_{pq} d_r + u_{pr} d_q + u_{qr} d_p = 0$. These classify $U$
-(Figure~\ref{fig:ustructure}): triples with one vertex in $Z$ forbid
-edges outside $Z$; triples with two vertices in $Z$ force each
-outside vertex to be joined to all of $Z$ or none of it, defining
-$W$; and triples inside $Z$ give the triangle-parity condition, so
-$U|_Z$ is a cut $\delta(A)$ for some $A \subseteq Z$ (fix
-$v_0 \in Z$ and set $f(q) = u_{v_0 q}$; triangles through $v_0$ give
-$u_{qr} = f(q) + f(r)$).
-
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[
-    blob/.style={draw, ellipse, minimum width=1.5cm, minimum height=2.2cm},
-    dot/.style={circle, fill, inner sep=1.5pt},
-    odot/.style={circle, draw, fill=white, inner sep=1.5pt}]
-  \draw[rounded corners=12pt] (0.6,-1.75) rectangle (5.4,1.75);
-  \node at (3.0,2.1) {$Z=\operatorname{supp}(d)$};
-  \node[blob] (A) at (1.7,0) {};
-  \node at (1.7,-2.15) {$A$};
-  \node[dot] at (1.7,0.55) {}; \node[dot] at (1.7,0) {};
-  \node[dot] at (1.7,-0.55) {};
-  \node[blob] (B) at (4.3,0) {};
-  \node at (4.3,-2.15) {$Z\setminus A$};
-  \node[dot] at (4.3,0.4) {}; \node[dot] at (4.3,-0.4) {};
-  \fill[black!22] (2.42,0.55) -- (3.58,0.55) -- (3.58,-0.55)
-      -- (2.42,-0.55) -- cycle;
-  \node at (3.0,0) {\small all};
-  \node[blob] (W) at (-2.4,0) {};
-  \node at (-2.4,-2.15) {$W$};
-  \node[odot] at (-2.4,0.4) {}; \node[odot] at (-2.4,-0.4) {};
-  \fill[black!12] (-1.68,0.5) -- (0.6,1.1) -- (0.6,-1.1)
-      -- (-1.68,-0.5) -- cycle;
-  \node at (-0.55,0) {\small all};
-  \node[odot] at (7.0,0.4) {}; \node[odot] at (7.0,-0.4) {};
-  \node at (7.0,-2.15) {isolated};
-\end{tikzpicture}
-\caption{The difference graphs $U$ allowed by the weight-$3$
-constraints. A shaded band between two vertex classes means all edges
-between them are present: a cut $\delta(A)$ inside $Z$, a set $W$ of
-outside vertices joined to all of $Z$, and no other edges. Vertices
-outside $Z \cup W$ are isolated in $U$.}
-\label{fig:ustructure}
-\end{figure}
-
-By the pair-sum identity~\eqref{eq:pairsum} applied to both pairs,
-\[
-    C_{[n]} = \sum_{\emptyset \ne S \subseteq U \text{ matching}}
-    \Bigl[
-    \det\bigl((M_1)_{[n] \setminus V(S)}\bigr) +
-    \det\bigl((D_d + M_3)_{[n] \setminus V(S)}\bigr)
-    \Bigr].
-\]
-The $M_1$ terms vanish identically: they are alternating minors of
-odd order, since $|V(S)|$ is even and $n$ is odd. Expanding the
-$M_3$ terms by the matchings formula~\eqref{eq:matchings}, and using
-that $d$ is a fixed $0/1$ vector, the coefficient of a monomial
-$m^\mu$ ($\mu$ a partial matching of $K_n$) equals, modulo $2$,
-\[
-    N(\mu) = \#\bigl\{ S \ne \emptyset \text{ matching in } U :
-    V(S) \cap V(\mu) = \emptyset, \;
-    [n] \setminus V(S) \setminus V(\mu) \subseteq Z \bigr\}.
-\]
-We claim every $N(\mu)$ is even, so $C_{[n]}$ is the zero polynomial
-and the constraint $C_{[n]} = 1$ is unsatisfiable.
-
-Let $R = [n] \setminus V(\mu)$, of odd size, and
-$X = R \setminus Z$. If $X$ contains a vertex that is isolated in
-$U$ (outside $Z$, not in $W$), no qualifying $S$ exists. Otherwise
-$X = W' := W \cap R$, and a qualifying $S$ is a matching of the
-graph $\delta(A', B') \cup \bigl(W' \times (A' \cup B')\bigr)$
-covering $W'$, where $A' = A \cap R$, $B' = (Z \setminus A) \cap
-R$. Write $a, b, w$ for the sizes, $a + b + w$ odd, and let
-$m(a, b) = \sum_k \binom{a}{k}\binom{b}{k} k!$ count all partial
-matchings of $K_{a,b}$. The covering count is
-\[
-    \sum_i \binom{a}{i} \binom{b}{w - i}\, w!\;
-    m(a - i,\, b - w + i).
-\]
-If $w \ge 2$ every term is even. The parity of $m$ obeys
-$m(a,b) \equiv 0 \pmod 2$ if and only if $a$ and $b$ are both odd
-(induction on $m(a,b) = m(a-1,b) + b\,m(a-1,b-1)$). If $w = 1$ then
-$a + b$ is even and the count is
-$a\,m(a-1, b) + b\,m(a, b-1) \bmod 2$: for $a, b$ both even each
-term has an even factor, and for $a, b$ both odd both terms equal
-$1$ and cancel. If $w = 0$ then $X = \emptyset$, the empty matching
-is excluded by $S \ne \emptyset$, and the count of all matchings is
-$m(a, b)$ with $a + b$ odd, hence odd; removing the empty matching
-leaves an even $N(\mu)$.
-\end{proof}
-
 \section{A normal form for families}\label{sec:normal}
 
 The exterior algebra that proved Theorem~\ref{thm:pfaffian} also carries
@@ -841,11 +732,67 @@ and $\mathrm{GL}_n(\F)$ acts transitively on the subspaces of each dimension.
 The three cases are the dimensions $0$, $1$, $2$.
 \end{proof}
 
+\begin{theorem}[Pair rigidity]\label{thm:pairs}
+Let $n \ge 5$. No $4$-family at $n$ has a diagonal pattern of span
+dimension $1$. At $n = 3$ and $n = 4$ such families do exist.
+\end{theorem}
+
+\begin{proof}
+Normalise $M_1 = 0$ by Corollary~\ref{cor:normalform} and apply an
+element of $\mathrm{GL}_n(\F)$ carrying the spanning vector to $e_1$, so
+the diagonals are $0, 0, e_1, e_1$. Write $\Omega_i$ for the
+divided-power exponential of the alternating part $A_i$ of $M_i$. By
+Lemma~\ref{lem:emap} the family condition reads
+\begin{equation*}
+    1 + \Omega_2 + (\Omega_3 + \Omega_4) \wedge (1 + y_1) = y_{[n]} .
+\end{equation*}
+Put $P = \Omega_3 + \Omega_4$. It has zero constant term and lives in
+even degrees, so $P \wedge y_1$ lives in odd degrees, and separating the
+identity by the parity of the degree gives two equations.
+
+Let $n$ be odd. The even part is $1 + \Omega_2 + P = 0$ and the odd part
+is $P \wedge y_1 = y_{[n]}$; substituting the first into the second,
+\begin{equation}
+    \sum_{k \ge 1} \omega_2^{[k]} \wedge y_1 = y_{[n]} .
+    \label{eq:starforced}
+\end{equation}
+The term $k = 1$ has degree $3 < n$, so it must vanish by itself:
+$\omega_2 \wedge y_1 = 0$, which says $(A_2)_{ab} = 0$ for all
+$a, b \ne 1$. Every edge of $A_2$ then meets the vertex $1$, so no two
+are disjoint and $\omega_2^{[k]} = 0$ for $k \ge 2$. The left side
+of~\eqref{eq:starforced} is $0$, not $y_{[n]}$.
+
+Let $n$ be even. The even part is $1 + \Omega_2 + P = y_{[n]}$ and the
+odd part is $P \wedge y_1 = 0$; substituting and using
+$y_{[n]} \wedge y_1 = 0$ gives the left side of~\eqref{eq:starforced}
+equal to $0$, so as before $A_2$ is a star at the vertex $1$ and
+$\Omega_2 = 1 + \omega_2$. Hence $P = \omega_2 + y_{[n]}$, and comparing
+degrees term by term: in degree $2$, $A_3 + A_4 = A_2$; in degree $2k$
+for $4 \le 2k \le n-2$, $\Pf(A_3[T]) = \Pf(A_4[T])$ for every $T$ of
+that size; and in degree $n$, $\Pf(A_3) + \Pf(A_4) = 1$.
+
+Suppose $n \ge 6$, so that the middle conditions include $|T| = 4$. A
+star has no two disjoint edges, so $\Pf((A_3+A_4)[T]) = 0$ for every
+$4$-subset $T$, and hence
+\begin{equation*}
+    \beta_T(A_3, A_4) = \Pf(A_3[T]) + \Pf(A_4[T])
+    + \Pf\bigl((A_3+A_4)[T]\bigr) = 0
+\end{equation*}
+for every such $T$. Theorem~\ref{thm:pfaffian} applies and gives
+$\Pf(A_3) + \Pf(A_4) = \Pf(A_3 + A_4)$, which is $0$ because a star has
+no perfect matching. That contradicts the degree-$n$ condition.
+\end{proof}
+
+At $n = 4$ the middle conditions are vacuous, and the theorem genuinely
+fails there: a sweep of the $512$ normalised configurations finds $224$
+$4$-families of this shape. The argument above supersedes a longer
+case analysis over difference graphs that reached the same conclusion
+for odd $n$ only.
+
 The first pattern is settled for all $n \ge 5$ by the discussion after
-Theorem~\ref{thm:reduction}, and the second for odd $n$ by
+Theorem~\ref{thm:reduction}, and the second for all $n \ge 5$ by
 Theorem~\ref{thm:pairs}. So ``no $4$-family for any $n \ge 5$'' now
-rests on the single orbit $(0, e_1, e_2, e_1+e_2)$, together with the
-second pattern at even $n$. This replaces the orbit counts the
+rests on the single orbit $(0, e_1, e_2, e_1+e_2)$. This replaces the orbit counts the
 enumerations worked with: at $n = 5$ the two-dimensional patterns form
 ten orbits under the symmetric group alone, and all ten are congruent.
 
@@ -909,10 +856,10 @@ modulo the weight-$\le 3$ layer) suggests a structural theorem.
 
 \begin{question}\label{prob:pairs}
 Settle the single orbit $(0, e_1, e_2, e_1 + e_2)$ of
-Corollary~\ref{cor:threeorbits}, and extend Theorem~\ref{thm:pairs}
-to even $n$. By that corollary those two cases are all that stands
-between the present results and ``no $4$-family for all $n \ge 5$''
-as a theorem.
+Corollary~\ref{cor:threeorbits}. By that corollary, together with
+Theorem~\ref{thm:pairs} and the zero-diagonal case, it is the only
+pattern left, so settling it would make ``no $4$-family for all
+$n \ge 5$'' a theorem.
 \end{question}
 
 \begin{question}
