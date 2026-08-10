@@ -63,3 +63,43 @@ M at n=3,4,5 with zero mismatches; common alternating shift preserved families
 in 400/400 trials; the M_1 -> 0 normalisation verified, and the normalised
 diagonals came out as 2-dimensional subspaces exactly as predicted
 (n=3: {0,3,1,2}; n=4: {0,2,8,10}).
+
+## Addendum: the diagonal case list is finite and n-independent
+
+Let phi: F_2^N -> F_2^n send e_i to d_i, let E be the even-weight subspace of
+F_2^N, and K = ker(phi) ^ E. Then K contains the all-ones vector (N even, and
+sum d_i = 0), and K is a COMPLETE invariant of the tuple under common
+translation plus GL_n, provided n >= N-2:
+
+  - translation changes phi by z -> (sum_i z_i) c, which vanishes on E, so
+    phi|_E and hence K is untouched;
+  - phi|_E determines every difference d_i + d_j = phi(e_i + e_j), so it
+    determines the tuple up to translation;
+  - two maps out of E with the same kernel differ by an isomorphism of their
+    images, extendable to GL_n once n >= dim E - dim K <= N-2.
+
+So the diagonal patterns are the subspaces of an (N-1)-dimensional space
+containing a fixed nonzero vector, modulo S_N. Counts (machine/diagorbits.py),
+INDEPENDENT OF n:
+
+    N = 2:  1 admissible subspace,   1 orbit
+    N = 4:  5 admissible subspaces,  3 orbits  (span dims 0, 1, 2)
+    N = 6: 67 admissible subspaces,  6 orbits  (span dims 0, 1, 2, 2, 3, 4)
+
+The two span-dimension-2 orbits at N = 6 are genuinely distinct (orbit sizes 15
+and 20). Compare the old campaign figure of 86 diagonal orbits for n=5, N=6,
+which was under a smaller group.
+
+## CORRECTION to the first draft of this note
+
+The first version said the 2^{binom(n+1,2)} saving "could put r(8) in range"
+and was "the difference between the 4-family sweep as it was run and a sweep
+that fits on one machine". That was not supported and is withdrawn. Honest
+accounting for the case that would actually settle r(7), namely excluding
+6-families at n = 7: after normalising M_1 = 0 there are still 5 x 21 = 105
+edge bits, against a stabiliser of order at most |GL_7(F_2)| < 2^48, so roughly
+2^57 configurations before the constraint reductions do anything. Brute force
+is not close. What the normal form genuinely buys is (a) one whole matrix
+removed from every search, and (b) a case list of 3 (N=4) or 6 (N=6) diagonal
+patterns that does not grow with n, which is what matters for proving
+statements for ALL n rather than for one n.

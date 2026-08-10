@@ -849,12 +849,44 @@ second pattern at even $n$. This replaces the orbit counts the
 enumerations worked with: at $n = 5$ the two-dimensional patterns form
 ten orbits under the symmetric group alone, and all ten are congruent.
 
-Corollary~\ref{cor:normalform} also cuts the configuration spaces the
-exclusions must sweep. A normalised $N$-family carries
-$(N-1)\binom{n+1}{2}$ free bits rather than $N\binom{n+1}{2}$, with
-$\mathrm{GL}_n(\F)$ still acting; at $n = 7$ that is a factor of $2^{28}$ before
-any orbit reduction, which is the difference between the $4$-family
-sweep as it was run and a sweep that fits on one machine.
+The same argument classifies the diagonal patterns for every $N$ at
+once, and the answer does not depend on $n$.
+
+\begin{proposition}\label{prop:ndiag}
+Let $\varphi : \F^N \to \F^n$ send $e_i$ to $d_i$, let $E$ be the
+even-weight subspace of $\F^N$, and put $K = \ker \varphi \cap E$. Then
+$K$ contains the all-ones vector, and it is a complete invariant of
+$(d_1, \dots, d_N)$ under common translation together with
+$\mathrm{GL}_n(\F)$, provided $n \ge N-2$. Hence the diagonal patterns
+of $N$-families, up to all the symmetries of
+Theorem~\ref{thm:invariance}, correspond to the subspaces of an
+$(N-1)$-dimensional space containing a fixed nonzero vector, modulo
+$S_N$, and their number is independent of $n$. There are three for
+$N = 4$ and six for $N = 6$.
+\end{proposition}
+
+\begin{proof}
+The all-ones vector lies in $E$ because $N$ is even, and in
+$\ker\varphi$ because $\sum_i d_i = 0$. A common translation
+$d_i \mapsto d_i + c$ changes $\varphi$ by $z \mapsto (\sum_i z_i) c$,
+which vanishes on $E$, so $\varphi|_E$ and hence $K$ is unchanged.
+Conversely $\varphi|_E$ determines every difference
+$d_i + d_j = \varphi(e_i + e_j)$, so it determines the tuple up to
+translation, and two maps out of $E$ with the same kernel differ by an
+isomorphism of their images, which extends to $\mathrm{GL}_n(\F)$ once
+$n$ is at least the common image dimension $\dim E - \dim K \le N-2$.
+The counts are a finite enumeration of the subspaces modulo $S_N$.
+\end{proof}
+
+Corollary~\ref{cor:normalform} also cuts the configuration space by a
+full matrix: a normalised $N$-family carries $(N-1)\binom{n+1}{2}$ free
+bits rather than $N\binom{n+1}{2}$, with $\mathrm{GL}_n(\F)$ still
+acting. That is a real saving but not a decisive one. Excluding
+$6$-families at $n = 7$, the case that would settle $r(7)$, still leaves
+$105$ edge bits against a stabiliser of order below
+$|\mathrm{GL}_7(\F)| < 2^{48}$, so the reductions of
+Appendix~\ref{app:comp} remain what does the work; the normal form
+shortens the case list in front of them rather than replacing them.
 
 \section{Open problems}\label{sec:open}
 
