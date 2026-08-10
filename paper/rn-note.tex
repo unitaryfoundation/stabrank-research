@@ -40,18 +40,21 @@ determine $r(n)$ for $n \le 6$ and show $r(7) \in \{6, 8\}$ with
 $r(7) \le 8$ via an explicit family: the values are
 $2, 2, 4, 4, 6, 6$, matching the linear formula $2\lceil n/2\rceil$ at
 every decided point and refuting the natural exponential guess
-$2^{\lceil n/2\rceil}$. The lower bound at $n = 5$ is a theorem with a
-complete case analysis; the lower bounds at $n = 6$ and $n = 7$ are
-exhaustive computer verifications with released code and validation
-controls, partially reduced to two structural statements of
-independent interest, both proved here: a Pfaffian additivity theorem
-(for symmetric matrices of any even order over $\F$, vanishing of the
-mixed perfect-matching parity on every $4$-subset forces additivity of
-the Pfaffian), and a pair rigidity statement (for every $n \ge 5$, no
-$4$-family has diagonals of the two-pair shape $(0, 0, d, d)$). We
-also prove an exact one-edge doubling identity for symmetric
-determinants over $\F$, giving $r(n) \le 2\,r(n-2)$, and state the
-open problems that would settle $r(n) = 2\lceil n/2\rceil$ in general.
+$2^{\lceil n/2\rceil}$. Our main result is that no $4$-family exists
+for any $n \ge 5$, so $r(n) \ge 6$ there; this was previously known
+only at $n = 5, 6, 7$ and by exhaustive search at the last two. The
+proof carries the system into an exterior algebra, where a family is a
+single identity $\sum_i E(M_i) = y_{[n]}$, the symmetries visible in
+that form normalise one member to zero and reduce the diagonal
+patterns to three, and separating the identity by the parity of the
+degree settles each. Two structural statements of independent interest
+come out along the way: a Pfaffian additivity theorem (for symmetric
+matrices of any even order over $\F$, vanishing of the mixed
+perfect-matching parity on every $4$-subset forces additivity of the
+Pfaffian), and a pair rigidity statement. We also prove an exact
+one-edge doubling identity for symmetric determinants over $\F$,
+giving $r(n) \le 2\,r(n-2)$, and state the open problems that would
+settle $r(n) = 2\lceil n/2\rceil$ in general.
 \end{abstract}
 
 \section{Introduction}
@@ -789,6 +792,88 @@ $4$-families of this shape. The argument above supersedes a longer
 case analysis over difference graphs that reached the same conclusion
 for odd $n$ only.
 
+\begin{theorem}\label{thm:no4}
+For every $n \ge 5$ there is no $4$-family, so $r(n) \ge 6$.
+\end{theorem}
+
+\begin{proof}
+By Corollary~\ref{cor:threeorbits} the diagonal pattern is one of three.
+The first is excluded for $n \ge 5$ by the discussion after
+Theorem~\ref{thm:reduction} and the second by Theorem~\ref{thm:pairs},
+so assume the third: normalise $M_1 = 0$ with diagonals
+$0, e_1, e_2, e_1 + e_2$. By Lemma~\ref{lem:emap} the family condition
+is
+\begin{equation*}
+    1 + \Omega_2 \wedge (1 + y_1) + \Omega_3 \wedge (1 + y_2)
+    + \Omega_4 \wedge (1 + y_1) \wedge (1 + y_2) = y_{[n]} .
+\end{equation*}
+Put $U = \Omega_2 + \Omega_4$ and $V = \Omega_3 + \Omega_4$, both of
+even degree with zero constant term. Expanding and separating by the
+parity of the degree gives
+\begin{align}
+    1 + U + V + \Omega_4 \wedge (1 + y_1 \wedge y_2)
+        &= \delta\, y_{[n]} , \label{eq:s2even}\\
+    U \wedge y_1 + V \wedge y_2 &= (1 + \delta)\, y_{[n]} ,
+    \label{eq:s2odd}
+\end{align}
+where $\delta = 1$ if $n$ is even and $0$ if $n$ is odd.
+
+In degree $2$, \eqref{eq:s2even} reads
+$\omega_2 + \omega_3 + \omega_4 + y_1 \wedge y_2 = 0$, that is
+\begin{equation}
+    A_2 + A_3 + A_4 = E_{12} ,
+    \label{eq:s2sum}
+\end{equation}
+the single edge $\{1,2\}$. In degree $3$, \eqref{eq:s2odd} reads
+$(\omega_2 + \omega_4) \wedge y_1 + (\omega_3 + \omega_4) \wedge y_2 = 0$.
+Take a $3$-set $T = \{1\} \cup e$ with $e \subseteq [n] \setminus
+\{1,2\}$: only the first summand contributes to $y_T$, giving
+$(A_2 + A_4)_e = 0$. Taking $T = \{2\} \cup e$ gives
+$(A_3 + A_4)_e = 0$. Adding these and using~\eqref{eq:s2sum} gives
+$(A_4)_e = 0$, hence also $(A_2)_e = (A_3)_e = 0$. So
+\begin{equation}
+    \text{every edge of } A_2, A_3, A_4 \text{ meets } \{1, 2\} .
+    \label{eq:doublestar}
+\end{equation}
+
+Three pairwise disjoint edges would need three distinct vertices in
+$\{1,2\}$, so by~\eqref{eq:doublestar} no graph $A_i$ has a matching of
+size $3$. Hence $\Pf(A_i[S]) = 0$ whenever $|S| \ge 6$.
+
+Now read off the coefficient of $y_{[n]}$. If $n$ is odd, that
+coefficient in~\eqref{eq:s2odd} is
+\begin{equation*}
+    \Pf\bigl(A_2[[n] \setminus 1]\bigr)
+    + \Pf\bigl(A_4[[n] \setminus 1]\bigr)
+    + \Pf\bigl(A_3[[n] \setminus 2]\bigr)
+    + \Pf\bigl(A_4[[n] \setminus 2]\bigr) ,
+\end{equation*}
+and every term vanishes: deleting the vertex $1$ leaves a graph all of
+whose edges meet $\{2\}$, a star, which has no perfect matching on the
+$n - 1 \ge 4$ remaining vertices. So the left side of~\eqref{eq:s2odd}
+has zero top coefficient while the right side has $1$.
+
+If $n$ is even, the coefficient of $y_{[n]}$ in~\eqref{eq:s2even} is
+$\Pf(A_2) + \Pf(A_3) + \Pf(A_4) + \Pf\bigl(A_4[[n] \setminus \{1,2\}]\bigr)$.
+The first three vanish because $n \ge 6$, and the fourth because
+by~\eqref{eq:doublestar} the graph $A_4$ has no edge inside
+$[n] \setminus \{1,2\}$, a set of size $n - 2 \ge 4$. Again the top
+coefficient is $0$ against a required $1$.
+\end{proof}
+
+At $n = 4$ the argument stops at the last step, where
+$[n] \setminus \{1,2\}$ has size $2$ and the graphs are small enough to
+carry a perfect matching; a sweep of the $1024$ normalised
+configurations finds $96$ $4$-families of this shape, and every one of
+them satisfies~\eqref{eq:s2sum} and~\eqref{eq:doublestar}, so the
+derivation above is forced rather than assumed.
+
+Theorem~\ref{thm:no4} subsumes Theorem~\ref{thm:r5} and the
+computational $4$-family exclusions at $n = 6$ and $n = 7$; together
+with the witnesses of Appendix~\ref{app:witnesses} it makes
+$r(5) = r(6) = 6$ theorems with no machine input, and gives
+$r(7) \ge 6$.
+
 The first pattern is settled for all $n \ge 5$ by the discussion after
 Theorem~\ref{thm:reduction}, and the second for all $n \ge 5$ by
 Theorem~\ref{thm:pairs}. So ``no $4$-family for any $n \ge 5$'' now
@@ -848,10 +933,12 @@ the constant $1$.
 \end{question}
 
 \begin{question}\label{prob:casefree}
-Find a case-free proof of Theorem~\ref{thm:r5}, and more generally of
-the statement that no $4$-family exists for any $n \ge 5$. The
-uniform endpoint of all known cases (the top constraint vanishes
-modulo the weight-$\le 3$ layer) suggests a structural theorem.
+Decide $r(7)$, that is, exclude $6$-families at $n = 7$. With
+Theorem~\ref{thm:no4} in hand this is the first undecided value, and
+the parity split that settled the $4$-family patterns does not by
+itself reach $N = 6$: there the diagonal case list has six entries
+rather than three, and the analogue of~\eqref{eq:doublestar} does not
+follow from the low-degree layers alone.
 \end{question}
 
 \begin{question}\label{prob:pairs}
