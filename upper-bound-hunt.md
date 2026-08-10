@@ -71,3 +71,34 @@ decomposition certainly exists. Running k = 12, 11, 10.
 
 Recorded in advance so the interpretation is fixed before the result
 arrives.
+
+## Control FAILED: line closed (2026-08-09)
+
+The positive control did not pass. Random-restart local search does
+not find a 12-term decomposition of F_5 (best residual 0.335) even
+though one provably exists. By the interpretation fixed in advance,
+the searcher is too weak at this dictionary size (1,048,576 terms,
+ambient dimension 32) and the k = 8, 9 nulls are UNINFORMATIVE. They
+are not evidence that the 6^{n/4} rate is unimprovable, and must not
+be reported as such.
+
+This line is closed rather than continued with a stronger searcher,
+per the pre-commitment. Recording what it did produce:
+
+- An explicit, numerically verified 12-term decomposition of F_5
+  (residual 7.6e-16, all coefficients nonzero), built by tensoring
+  the verified 6-term F_4 witness with the 2-term decomposition of
+  omega_8^{z_4} (machine/compress5.py). This confirms the tensor
+  construction behaves as expected but gives rate 12^{1/5} = 1.644,
+  worse than the record 6^{1/4} = 1.565, so it is not an improvement.
+- Simple deletion does not compress it: the best 11-term residual
+  after dropping one term is 0.289.
+
+## What would actually settle it
+
+frank_3(F_5) <= 9 remains open and is the concrete target. A serious
+attempt needs a better search than random restarts: seeded local
+search starting from the 12-term construction with simulated
+annealing over swaps, or a SAT/algebraic encoding over the
+coefficient field. Not attempted here. Anyone picking this up should
+first reproduce the k = 12 control as a searcher qualification test.
