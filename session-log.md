@@ -640,3 +640,13 @@ Established 2026-07-31:
   Q(sqrt2,i) at all 16 points with all coefficients nonzero. So
   frank_3(F_4) = 6 is now fully self-contained, and frank_3(F_n) <= 6^{n/4}
   is confirmed tight at n = 4. Ledger 2, 3, 4, 6 complete.
+  F_5 UPPER-BOUND LINE OPENED AND CLOSED same session: any k <= 9 at n = 5
+  would beat the 6^{1/4} record rate. Local search found nothing at k = 8, 9,
+  but the positive control (k = 12, where tensoring guarantees a solution)
+  ALSO failed, so the searcher is too weak at a 1M-term dictionary and the
+  nulls are uninformative. Line closed per pre-commitment rather than
+  reported as "no improvement". Byproduct: explicit verified 12-term
+  decomposition of F_5 (rate 12^{1/5}, worse than the record, so not an
+  improvement). frank_3(F_5) <= 9 remains the concrete open target; a
+  serious attempt needs seeded annealing or an algebraic encoding, and
+  should reproduce the k = 12 control first as a qualification test.
