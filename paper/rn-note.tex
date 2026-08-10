@@ -920,6 +920,52 @@ $|\mathrm{GL}_7(\F)| < 2^{48}$, so the reductions of
 Appendix~\ref{app:comp} remain what does the work; the normal form
 shortens the case list in front of them rather than replacing them.
 
+The reach of the argument in Theorem~\ref{thm:no4} can be stated
+exactly, and it is limited.
+
+\begin{proposition}\label{prop:reach}
+Consider an $N$-family normalised as in
+Corollary~\ref{cor:normalform}, let $S$ be the support of the
+normalised diagonals and $s = \dim \operatorname{span}\{d_i\}$. Reading
+degree $2$ and degree $3$ of the family identity forces every edge of
+every $A_i$ to meet $S$ if and only if $s = N-2$, the maximal value.
+In that case no $N$-family exists for $n > 3(N-2)$.
+\end{proposition}
+
+\begin{proof}
+Degree $3$, read at a $3$-set $\{v\} \cup \{a,b\}$ with $v \in S$ and
+$a, b \notin S$, gives $\sum_{i \in I_v} (A_i)_{ab} = 0$, where
+$I_v = \{i : (d_i)_v = 1\}$; degree $2$ at $\{a,b\}$ gives
+$\sum_i (A_i)_{ab} = 0$. So the vector
+$\bigl((A_2)_{ab}, \dots, (A_N)_{ab}\bigr)$ lies in the kernel of the
+matrix formed by the rows of $[d_2 \cdots d_N]$ together with the
+all-ones vector, and it is forced to zero exactly when that matrix has
+rank $N-1$. Its rank is $s+1$, so this happens exactly when
+$s = N-2$.
+
+Given that, every edge of every $A_i$ meets the $s$-element set $S$, so
+no $A_i$ has a matching of more than $s$ edges and $\Pf(A_i[T]) = 0$
+for $|T| > 2s$. The coefficient of $y_{[n]}$ in
+$\sum_i \Omega_i \wedge \Delta_{d_i}$ is a sum of terms
+$\Pf(A_i[[n] \setminus S'])$ with $S' \subseteq \operatorname{supp} d_i
+\subseteq S$, so each has $|[n] \setminus S'| \ge n - s$. If
+$n - s > 2s$ every term vanishes and the coefficient is $0$, against
+the required $1$.
+\end{proof}
+
+At $N = 4$ the condition $s = N-2 = 2$ is exactly the third orbit, the
+one Theorem~\ref{thm:no4} had to treat directly, and $n > 3(N-2) = 6$
+is weaker than what the sharper top-degree analysis there gave. At
+$N = 6$ the condition picks out one orbit of the six, with
+$n > 12$.
+
+Proposition~\ref{prop:reach} also bounds what this route can prove.
+Even if every orbit yielded to the same mechanism, the conclusion
+obtained is that no $N$-family exists once $n > 3(N-2)$, that is
+$r(n) \ge n/3 + 2$. A lower bound of order $n$ is the ceiling here, and
+it is the same order as the upper bound $2\lceil n/2 \rceil$. Nothing
+superlinear can come out of the low-degree layers alone.
+
 \section{Open problems}\label{sec:open}
 
 \begin{question}\label{prob:construction}
@@ -934,11 +980,10 @@ the constant $1$.
 
 \begin{question}\label{prob:casefree}
 Decide $r(7)$, that is, exclude $6$-families at $n = 7$. With
-Theorem~\ref{thm:no4} in hand this is the first undecided value, and
-the parity split that settled the $4$-family patterns does not by
-itself reach $N = 6$: there the diagonal case list has six entries
-rather than three, and the analogue of~\eqref{eq:doublestar} does not
-follow from the low-degree layers alone.
+Theorem~\ref{thm:no4} in hand this is the first undecided value.
+Proposition~\ref{prop:reach} says how far the method of
+Theorem~\ref{thm:no4} gets: it reaches one of the six diagonal orbits
+at $N = 6$, and only for $n \ge 13$, so $n = 7$ needs something else.
 \end{question}
 
 \begin{question}\label{prob:pairs}
