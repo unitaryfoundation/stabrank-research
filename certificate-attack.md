@@ -2829,3 +2829,124 @@ sign-problem intuition and the current line are the same question.
 (Huang–Newman–Szegedy-type) give ETH-conditional exponential lower bounds for
 strong simulation, hence conditionally for χ — evidence the truth is
 exponential; exact statement to be re-checked before use.
+
+## 15. SOLVING ATTEMPT (2026-08-11, full session): the normal form and the λ-adic
+invariant. Two theorems proved; the problem not solved; the ceiling of each new
+tool located honestly.
+
+### 15.1 ★ Theorem D6 (normal form: every decomposition is a coset lift of a
+primitive one) [PROVED — resolves the coset half of (DS-STAB) for free]
+
+Let C decompose δ_{x₀} with group Γ = ⟨A⟩, modulated so the spectrum contains 1.
+Let H := ⟨supp Ĉ⟩ ≤ Γ̂ be the spectral group and K := H^⊥ ≤ Γ.
+(a) C = (character) × (lift of a function g on Q := Γ/K): supp C is a union of
+    s_Q FULL cosets of K, where s_Q = |supp g|. Hence **N = s_Q·|K| exactly.**
+    *Proof.* C = χ₀·u with u := (1/|Γ|)Σ_{η∈H}Ĉ(χ₀η)η a combination of H-characters,
+    hence K-periodic. ∎
+(b) On the cell V := Cell_K(x₀) = {z : g(z) = g(x₀) ∀g ∈ K}, every element of K
+    is constant, so Q acts as a group of functions on V; the conditions
+    Ĉ(ξ_z) = δ_{z,x₀} hold automatically for z ∉ V (spectrum ⊆ ξ₀H and
+    ξ_z ∈ ξ₀H ⟺ z ∈ V by biduality), and for z ∈ V they say exactly that
+    **g is an exact decomposition of δ_{x₀} ON THE CELL V with phase group Q,
+    whose spectral ratios generate ALL of Q̂ (primitive).**
+(c) Consequences. (i) Deficiency savings through subgroup/coset structure are
+    completely classified: they pay |K| per quotient term (N = s_Q|K|) and
+    reduce the problem to a primitive one on a quadratic cell — the recursion
+    suspected in §13.7, now exact and unconditional, no ℓ¹-tail caveat needed.
+    (ii) (DS-STAB)'s coset half is automatic: EVERY decomposition has
+    perfectly coset-structured support; the entire question is the size s_Q of
+    the PRIMITIVE CORE. (iii) The primitive core restated: a function g on a
+    group Q, |supp g| = s, spectrum generating Q̂ and avoiding the attained
+    syndromes of the cell; the open question is a lower bound on s. The D3
+    generation argument gives only s ≥ rank(Q) here — LINEAR. The wall stands,
+    but it now has a single, clean face.
+
+### 15.2 ★★ THE λ-ADIC INVARIANT: forced denominators [Theorem V, PROVED]
+
+Motivation (owner's sign-problem question, §14): archimedean cancellation of
+huge coefficients is unconstrained (§10.11), but decompositions are forced to be
+ALGEBRAIC, and cancellation at the finite place above 2 is governed by exact
+F₂ carry algebra. This evades the §10.11 closure: v_λ is not a function of the
+correlation profile ε. In-repo precedent: the λ-adic exclusion at n = 2
+(r_der log, 2026-08-06/07).
+
+Setup. WLOG coefficients lie in Q(i): the defining linear system has entries in
+Z[i] (dictionary values in μ₄), and solvability over C implies solvability over
+the base field with support no larger. Let λ := 1 − i (so λ² = −2i, 2 = iλ²,
+i = 1 − λ, v := v_λ, v(2) = 2, Z[i]/λ = F₂), digits b_k(x) ∈ {0,1} of the
+λ-adic expansion x = Σ_k b_k(x)λ^k, unique.
+
+**Carry-weight Lemma.** Let x₁,…,x_N be λ-integral. Then each digit
+b_k(Σᵢxᵢ) is a finite F₂-polynomial in the digits {b_a(xᵢ) : a ≤ k}, and every
+monomial with m digit-factors satisfies  k ≥ (min layer of its factors) + 2log₂m.
+*Proof.* Layer-wise integer sums: Σᵢxᵢ = Σ_a λ^a n_a with n_a = Σᵢb_a(xᵢ) ∈ Z≥0,
+and bit_t(n_a) = e_{2^t}(b_a(x_·)) mod 2 (Lucas): a multiplicity-2^t monomial.
+Rewrite 2^t = i^tλ^{2t} — cost exactly 2t layers for multiplicity 2^t — then
+eliminate unit/integer constants via i = 1 − λ, −1 = 1 + λ² + λ³ + … and binary
+splitting of integer constants: each such step raises the layer by ≥ 0 and adds
+no digit-factors. Iterate; every path from source layer a to sink layer k
+strictly increases the layer, so finitely many paths (coefficients in F₂ =
+path-count parity). Composition: merging pieces of multiplicities m₁, m₂ at
+layers k₁, k₂ costs ≥ 2 layers and gives m ≤ 2max(mᵢ), so
+2log₂m ≤ 2 + max(kᵢ) − a ≤ k − a; induction closes. Idempotent reduction b² = b
+only lowers m, which only weakens the requirement. ∎
+
+**Theorem V (forced denominators).** Every exact decomposition
+δ_0 = Σᵢcᵢpᵢ over the μ₄ quadratic dictionary satisfies
+    minᵢ v_λ(cᵢ) ≤ −2log₂(n/3)   (classical dictionary: ≤ −2log₂(n/2)),
+and the top carry layer must involve ≥ n/3 (classical: n/2) DISTINCT terms,
+re-deriving N ≥ n/3 (resp. N ≥ n/2 — the sharp Lovett/CW constant) with no
+Chevalley–Warning input.
+*Proof.* V := −minᵢv(cᵢ) ≥ 1: else reduce mod λ; pᵢ ≡ 1, so the left side is
+constant in z while δ₀ mod λ is not (n ≥ 1). Multiply by λ^V: Σc̃ᵢpᵢ = λ^Vδ₀
+with all c̃ᵢ integral, some c̃ᵢ a unit. Fix z: the right side has digits
+b_j = 0 (j ≠ V) and b_V = δ₀(z). Each summand c̃ᵢpᵢ(z) takes one of only FOUR
+values {c̃ᵢ, ic̃ᵢ, −c̃ᵢ, −ic̃ᵢ} selected by (q₀ᵢ(z), q₁ᵢ(z)) — the two bits of
+Qᵢ(z), with deg q₀ᵢ ≤ 1 (bit-0 of the Z₄-linear part) and deg q₁ᵢ ≤ 2 (the
+classical quadratic plus binary carries of the linear part, quadratic by Lucas).
+So every digit function z ↦ b_a(c̃ᵢpᵢ(z)) is a Boolean function of two bits:
+an F₂-polynomial of degree ≤ 3 (classical: one bit, degree ≤ 2). By the Lemma,
+b_V(S(·)) = δ₀ is a finite sum of carry monomials; δ₀ = Π(1+zᵢ) has degree n,
+so some single monomial has z-degree ≥ n; a monomial with d distinct terms has
+z-degree ≤ 3d, so d ≥ n/3, hence N ≥ n/3 and m ≥ d ≥ n/3, so
+V ≥ 2log₂(n/3) by the Lemma (min layer ≥ 0). Classical: 3 → 2 throughout. ∎
+
+### 15.3 Calibration and consistency checks
+
+ • Classical constant is SHARP at the linear level: N ≥ n/2 = Lovett's bound,
+   derived purely λ-adically. The μ₄ constant n/3 matches CW-nc. The mechanism
+   is the right 2-adic home of the degree bound (Ax–Katz-flavoured; the
+   denominator statement for DECOMPOSITIONS appears new — literature check
+   pending, not run today).
+ • Folklore construction: coefficients 2^{−n/2}, v = −n ≤ −2log₂(n/2) ✓ (the
+   theorem is far from tight there; truth plausibly −Θ(n) for minimal systems).
+ • n = 2, two-term witness (q = z₁z₂+z₁+z₂): v(1/2) = −2 ≤ 0 ✓; V ≥ 1 matches.
+ • Magic-phase target e(P_T): its digit layers stop at degree 4 (Lucas: |z|, e₂,
+   e₄), so Theorem V's engine gives only O(1) forced layers there — the λ-adic
+   route as constituted is a DELTA/AND tool, consistent with the programme
+   split (SS/deficiency for δ; the magic phase still needs an invariant beyond
+   ε — v_λ is a candidate FAMILY but with no leverage yet on unimodular targets).
+ • §10.11 compatibility: v_λ is not determined by the correlation profile, so
+   the closure verdict does not apply to it — this is the first post-closure
+   invariant in the project with a proved nontrivial consequence.
+
+### 15.4 Honest status of the solving attempt
+
+NOT SOLVED. Both new tools individually cap at LINEAR today: D6's generation
+bound gives s_Q ≥ rank(Q); Theorem V's degree count gives N ≥ n/3. What is
+genuinely new: (1) the deficient/coset escape route is now a NORMAL FORM, not
+an enemy — all savings are |K|-per-term subgroup passes down to a primitive
+core on a quadratic cell; (2) the coefficient-blowup intuition is now a
+THEOREM (denominators are forced, growing with n) in a formalism the Gram
+closure cannot see. The two levers for superlinear, in order:
+ (λ1) INTERMEDIATE LAYERS: Theorem V uses only the top layer V and one
+      monomial. Layers 1..V−1 must all vanish identically while unit
+      coefficients are present — a hierarchy of ~V·(monomial count)
+      F₂-constraints against ~N·(V + n²) digit freedoms. Count it. The known
+      constructions satisfy it with N = 2^{n/2}; the question is whether
+      N = poly(n) is compatible with the FULL hierarchy, not just the top.
+ (λ2) CELL VERSION of Theorem V (for the D6 recursion): degrees must be read
+      modulo the cell ideal; if the forced-denominator bound survives
+      restriction to cells, the two tools compose: primitive core on a cell
+      + λ-adic hierarchy on that cell. Composition is where a superlinear
+      bound would first plausibly appear.
