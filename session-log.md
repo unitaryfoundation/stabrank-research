@@ -868,3 +868,25 @@ Established 2026-07-31:
   ℓ's against generic affine subspaces — explicit tension). NEXT: settle
   |O| = 4, 6, 8 by hand with the staircase toolkit; superpolynomial
   minimal-|O| growth = the unconditional superpolynomial bound.
+
+- SESSION 2026-08-11 (Fable 5, cont. 10) — |O| = 4 SETTLED NEGATIVELY
+  (certificate-attack.md §23). Attempted the odd-layer exclusion and
+  instead PROVED the escape: the common-M cluster ansatz (four phases
+  sharing one quadratic part, ℓ₄ = ℓ₁+ℓ₂+ℓ₃) satisfies the ENTIRE
+  height-free level-1 system — even-k laws vanish 4-fold, and at every
+  corank-1 odd window the four bits ℓᵢ·ρ have even weight since Σℓᵢ = 0,
+  so every count is 0/2/4. The height-free route caps at |O| ≥ 4; the
+  staircase-transfer plan is moot at level 1 (clusters trivialize the
+  Pfaffian conditions). Also: precision fix to the general odd-window
+  law — the visibility bit is [|ρ| + q(ρ) = 0] including the quadratic
+  self-evaluation on the radical (verified on all three k = 3 edge
+  patterns; a sign error in the triangle case caught en route).
+  Assessment: the level-coupled hierarchy reconverges to linear via the
+  §21.1 budget cap (≤ Õ(N) levels, each yielding O(1) forced terms).
+  END-OF-DAY STATUS: every route opened today is either proved tight at
+  linear or reduces to the standing wall (N = O(n), H = 2^{Θ(n)} integer
+  window-solutions ≡ unbounded-weight parity hierarchy); the wall is
+  exactly localized with tight structure on every approach; the 2-adic
+  note is banked. Sane continuations listed: verification pass over
+  §§15–23; deficiency branch with the new tools; N_min(δ) at n = 5
+  calibration; or rest the problem.
