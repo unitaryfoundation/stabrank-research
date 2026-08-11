@@ -913,3 +913,25 @@ Established 2026-07-31:
   functional / budget) do NOT apply to this mechanism. Next: close
   general branch (i) via sparse-Boolean structure; attack self-supported
   circuits with Part I circuit theory + 2-adic pinning; μ₄ version.
+
+- SESSION 2026-08-11 (Fable 5, cont. 12) — BRANCH (i) CLOSED SUPERLINEAR;
+  (SANYAL-V) NAMED (certificate-attack.md §25). ★★★ Theorem SQ-i: in the
+  idempotent branch, 1_Ξ is Boolean with Fourier support A ∪ {0}, so
+  Sanyal's dimension theorem (dim ≤ Õ(√sparsity) — the program's founding
+  citation, now load-bearing at last) collides with Chevalley–Warning
+  isolation (span(A) isolates 0 ⟹ dim ≥ n/2):
+  **N ≥ Ω(n²/log²n) unconditionally in the idempotent branch** —
+  superlinear, matching the §9.1 ceiling prediction and the MT24 shape;
+  subgroup spectra remain sharply exponential. Veronese interpolation
+  reformulation (exact): frank_cl(δ₀) = minimal Fourier sparsity of ANY
+  extension of δ₀ from the Veronese variety to V̂ — branch (i) = Boolean
+  extensions, and the circuit branch is demystified: ĉ vanishes on the
+  Veronese automatically, so branch (ii) is precisely "Boolean on the
+  variety, non-Boolean somewhere off it" — the default, not an exotic
+  object. ★ The (SANYAL-V) reduction [PROVED]: if variety-Boolean sparse
+  functions obey a Sanyal-type dimension collapse d(s), then
+  frank ≥ d^{-1}(n/2) unconditionally — Õ(√s) gives the full Ω̃(n²).
+  The superlinear goal is now ONE named Fourier-analytic question away,
+  with both flanks (subgroup, full-Boolean) closed at or above target.
+  No known construction lives off-branch-(i); a (SANYAL-V) counterexample
+  would be the first candidate ever to beat the folklore shape.
