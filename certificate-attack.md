@@ -3652,3 +3652,70 @@ circuits). The barrier theorems of §§20–21 do not apply to it. NEXT:
 (double covering, ball factorization, constructible super-criticality)
 plus the 2-adic pinning of c; (3) the μ₄ version (signs/torsor
 bookkeeping: φφ' = ±φ'' — the sign character is itself Veronese-linear).
+
+## 25. BRANCH (i) CLOSED AT QUADRATIC; THE CIRCUIT BRANCH DEMYSTIFIED
+(2026-08-11, cont. 10): Sanyal on the idempotent branch; the Veronese
+interpolation reformulation; the (SANYAL-V) reduction.
+
+### 25.1 ★★★ Theorem SQ-i (general idempotent branch: SUPERLINEAR) [PROVED]
+
+In branch (i), 1_Ξ: V̂ → {0,1} is a Boolean function with Fourier support
+A ∪ {0} (sparsity ≤ N+1). Two facts collide:
+ (a) SANYAL'S THEOREM (the program's founding citation): a Boolean function
+     of Fourier sparsity s has Fourier DIMENSION dim span(supp) ≤
+     O(√s·log s).
+ (b) ISOLATION: span(A) must isolate 0 — if some z₀ ≠ 0 had q(z₀) = 0 for
+     all q ∈ A then f(z₀) = Σaᵢ = f(0) = 2B ≠ 0, contradiction — so by
+     Chevalley–Warning dim span(A) ≥ ⌈n/2⌉.
+Together: n/2 ≤ C√(N+1)·log(N+1), i.e.
+    **N ≥ Ω(n² / log² n)  in the idempotent branch, unconditionally.**
+(The subgroup-spectrum sub-case remains sharply exponential, §24.3; the
+general Boolean case is at least quadratic — matching both the §9.1
+prediction that the independent branch caps at Ω̃(n²) and the shape of the
+Mehraban–Tahmasbi χ bound.)
+
+### 25.2 The Veronese interpolation reformulation [PROVED, exact]
+
+For any function G on V̂: Ĝ evaluated... conversely, since
+(−1)^{q_u(z)} = (−1)^{⟨ev_z, u⟩}, a combination Σ_u a(u)φ_u equals the
+Fourier evaluation â(ev_z) on the Veronese. Hence, EXACTLY:
+    **frank_cl(δ₀) = min{ Fourier sparsity of F: V̂ → C such that
+                          F|_Veronese = 2B·δ₀-normalised }**
+— the whole problem is SPARSE INTERPOLATION ON THE VERONESE VARIETY: extend
+δ₀ from the 2ⁿ Veronese points to all of V̂ ≅ F₂^D with minimal spectrum.
+Under this reformulation:
+ • Branch (i) = Boolean-valued extensions (F/2B ∈ {0,1} everywhere): closed
+   at Ω̃(n²) by 25.1, at 2^{n/2} sharp for subgroup spectra.
+ • Branch (ii) demystified: ĉ = â² − 2Bâ vanishes on the Veronese
+   AUTOMATICALLY (it is the original identity restated), so the circuit
+   branch is simply: F is {0,1}-valued ON the variety but NON-Boolean
+   somewhere off it. The circuit is not an exotic object — it is the
+   default; its entire content is the failure of Boolean-ness off-variety.
+
+### 25.3 ★ The (SANYAL-V) reduction [PROVED reduction; question named]
+
+**(SANYAL-V).** If F: V̂ → C has Fourier sparsity s and F is {0,1}-valued
+on the Veronese variety (a 2ⁿ-point degree-2 structured subset), must
+dim span(supp F̂) ≤ Õ(√s) — or any bound o(s)?
+**Reduction theorem: (SANYAL-V) with bound d(s) implies
+frank_cl(δ₀) ≥ d^{-1}(n/2) unconditionally** — e.g. d(s) = Õ(√s) gives the
+full Ω̃(n²), superlinear, closing the program's stated goal at the
+quadratic level for the AND-delta. The isolation step (25.1b) needs no
+Boolean-ness and survives as-is. Honest assessment: Sanyal's proof uses
+Boolean-ness under all coset restrictions; the Veronese meets cosets
+thinly, so partial-Sanyal is genuinely new Fourier analysis — but it is a
+single, clean, well-posed question, and EVERYTHING else is now proved
+around it. Calibration sanity: folklore has full Boolean spectrum (deep in
+branch (i)); no known construction is non-Boolean off-variety with small
+sparsity; a (SANYAL-V) counterexample would itself be the first candidate
+ever for beating the folklore shape.
+
+### 25.4 Status after the squaring campaign
+
+    N ≥ Ω̃(n²)  for every Boolean-spectrum (idempotent) decomposition;
+    N ≥ 2^{⌈n/2⌉} sharp for subgroup-spectrum decompositions;
+    the general case is superlinear iff (SANYAL-V)-type dimension
+    collapse holds for variety-Boolean sparse functions.
+The program's goal (superlinear for the QUP/AND) is now one named
+Fourier-analytic question away, with the reduction fully proved and both
+flanks (subgroup, Boolean) closed at or above the target.
