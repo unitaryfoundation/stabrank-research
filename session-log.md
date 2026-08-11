@@ -675,3 +675,28 @@ Established 2026-07-31:
   new deficient-construction candidate. §13.7: compression branch recurses
   onto the low-rank subgroup via D4 (one ℓ¹-tail caveat). Next: DS-STAB
   over F_2^k by the polynomial method; single-scale recursion; GK transfer.
+
+- SESSION 2026-08-11 (Fable 5, cont.) — SOLVING ATTEMPT on the general bound
+  (certificate-attack.md §15). Owner asked for a direct attempt. Result: NOT
+  solved; two new theorems, both proved by hand, each currently capped at
+  linear. (1) ★ Theorem D6 (normal form): every decomposition is a
+  character-modulated lift of a PRIMITIVE decomposition on a quadratic cell —
+  supp C is always a union of full cosets of K = (spectral group)^perp,
+  N = s_Q·|K| exactly, and the quotient problem is the same problem on the
+  cell Cell_K(x_0) with spectral ratios generating the full dual. All
+  deficiency savings are subgroup passes; the coset half of (DS-STAB) is
+  automatic; the open core is a lower bound on the primitive size s_Q
+  (generation gives only rank — linear). (2) ★★ Theorem V (λ-adic forced
+  denominators), the sign-problem-inspired invariant: coefficients are WLOG
+  in Q(i); with λ = 1−i, every exact decomposition of δ has
+  min v_λ(c_i) ≤ −2log₂(n/3) (classical: −2log₂(n/2)), proved via a
+  carry-weight lemma (digit-monomials of an N-term sum with m factors sit at
+  layer ≥ 2log₂m; e_{2^t} carries cost exactly 2t layers). Byproduct: N ≥ n/2
+  (classical) re-derived with NO Chevalley–Warning input — the sharp Lovett
+  constant from pure 2-adic carry algebra; μ₄ gives n/3 matching CW-nc.
+  v_λ is not a function of the correlation profile, so §10.11's closure does
+  not apply — first post-closure invariant with a proved consequence. Magic
+  phase: digit degrees cap at 4 (Lucas), so the tool bites only for δ/AND.
+  Levers identified for superlinear: (λ1) count the FULL vanishing hierarchy
+  at layers 1..V−1 against digit freedoms (Theorem V uses only the top
+  layer); (λ2) prove the cell version so it composes with the D6 recursion.
