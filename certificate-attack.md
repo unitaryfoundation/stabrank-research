@@ -3057,3 +3057,84 @@ place: the blowup is exactly 2^{n/2}, forced, with zero slack.
  • Extensions pending (not claimed): μ₄ dictionary version of V′ (λ-adic
    Gauss sums; expected v_λ(B) ≥ n − O(1), nonclassicality buying only the
    n/3 vs n/2 isolation constant); cell version for the D6 recursion.
+
+## 17. THE (LAT) SIEGE (2026-08-11, continuation 2): a tight height–length
+tradeoff theorem; the design laws of the window system; the wall in final form.
+
+### 17.1 ★★ Theorem H (height–length tradeoff, both ends tight) [PROVED]
+
+Normalize any classical decomposition to its integer form Σaᵢqᵢ = A − Bδ₀
+(§16.1: aᵢ ∈ Z not all even). Let H := maxᵢ|aᵢ| (the height). Then
+    **N · H ≥ |B| ≥ 2^{⌈n/2⌉−1}.**
+*Proof.* Window T = {j}: c_{{j}}(qᵢ) ∈ {−1,0,1}, so
+2^{⌈n/2⌉−1} ≤ 2^{v₂(B)} ≤ |B| = |Σᵢaᵢc_{{j}}(qᵢ)| ≤ N·H — using Theorem V′ and
+the fact that a nonzero integer is at least its 2-part. ∎
+
+Sharpness at BOTH ends: the folklore construction has H = 1, N = 2^{n/2}
+(equality up to the −1); and Cramer solutions at small N have exponential
+height, as they must. Consequences:
+ (a) **Bounded-height decompositions are exponentially long, unconditionally:**
+     H ≤ 2^{o(n)} ⟹ N ≥ 2^{n/2−o(n)} — Hatami's conjecture holds with the
+     sharp constant against every sub-exponential-height adversary. This is
+     the exact-integer sharpening of the coefficient dichotomy the programme
+     kept circling (§6f, §10.9): not ℓ¹ vs N (trivial for δ: folklore has
+     ‖c‖₁ = 1) but HEIGHT-after-normalisation vs N, with constant 2^{1/2}
+     per qubit, tight.
+ (b) **Small decompositions are doubly monstrous:** N = poly(n) forces
+     integer heights ≥ 2^{⌈n/2⌉−1}/poly AND denominators ≥ 2^{⌈n/2⌉}
+     (Theorem V′) simultaneously. The "miraculous cancellation" is now
+     quantified on both the archimedean and the 2-adic side, with matching
+     exponential rates — the two-place squeeze conjectured in §14, proved.
+
+### 17.2 Design laws of the window system [PROVED, the structural residue]
+
+ (i) **Covering law.** For every T ≠ ∅ some c_T(qᵢ) ≠ 0 (else the window sum
+     is 0 ≠ ±B). Cheap to satisfy (the complete-graph quadratic
+     Σ_{i<j}zᵢzⱼ + Σzᵢ covers all windows alone — computed via the corank-1
+     kernel 1_T; covering is not the obstruction).
+ (ii) **Min-level parity law.** Fix T; let m_T := minᵢ v₂(aᵢc_T(qᵢ)) (over
+     nonvanishing entries) and S_T its achiever set. If m_T < v₂(B) then
+     |S_T| is EVEN. With G3 this is a rank-design condition: the terms
+     maximizing (restricted symplectic rank − 2v₂(aᵢ)) must pair up at every
+     window where they overshoot. At T = [n] it reproduces §16.4(b).
+ (iii) **Restriction laws.** Fixing z_j = 0 preserves the identity with the
+     SAME (aᵢ, A, B) — the one coefficient vector solves the δ-problem on
+     every 0-subcube simultaneously. Fixing z_j = 1 yields a FLAT identity
+     Σaᵢq̃ᵢ = A: i.e. every off-subcube carries an exact integer DEPENDENCY
+     among ≤ N+1 restricted phases (subtract the constant, a phase). By
+     strict super-criticality (§6l.1), the restricted system has two phases
+     within twisted rank 2log₂(N+1) — every decomposition of δ is
+     rank-metrically clustered in EVERY off-restriction, re-deriving
+     Theorem T's thickness at all scales from the integer identity alone.
+
+### 17.3 Depth is exhausted at n/2; superlinear needs solution-coupled depth
+
+Universal congruences (functionals Φ with Φ(profile of q) ≡ 0 mod 2^M for ALL
+quadratics q and Φ(w) odd) cannot certify depth beyond ⌈n/2⌉−1: the folklore
+solution has v₂(B) = ⌈n/2⌉, so any deeper universal congruence would be
+violated by it. Theorem V′ is therefore the END of the universal-congruence
+line, exactly as far as it goes. A forced-depth theorem that beats it must
+COUPLE depth to N: "few generators can reach w only deeply". The pincer
+(§16.4c: v₂(B) ≤ v₂(det M′) ≤ (N/2)log₂N for minimal systems) then converts
+any such theorem into an N-bound:
+    **forced-depth h(N) with h(N) > (N/2)log₂N at N = Õ(n) ⟹ superlinear N**
+(e.g. h(N) ≈ n²/√N would give N ≥ n^{4/3}; consistency with folklore requires
+only h(2^{n/2}) ≤ n/2). No such theorem is proved; this is the sharpest
+target the λ-adic line now has.
+
+### 17.4 The wall, in final form
+
+All results — V′ (tight), H (tight both ends), the pincer, folklore — are
+mutually consistent around one uncharted corner:
+    **integer solutions of the window system with N = O(n) and height
+    H = 2^{Θ(n)}.**
+Nothing known forbids them; nothing known constructs them. Ruling them out is
+equivalent to the superlinear QUP for AND along this route. Concretely: does
+the lattice slice {a ∈ Z^N : Σaᵢc_T(qᵢ) = −B(−1)^{|T|} ∀T} with
+v₂(B) ≥ n/2−1, over ANY choice of N = O(n) quadratics, contain a point of
+height 2^{O(n)}? The available structure for an attack: the exact rank-graded
+valuations (G3), the design laws (17.2), the restriction recursion (same
+vector on all subcubes — a strong self-consistency), and D6-primitivity
+excluding subgroup extremals. Natural imports: 2-adic weight enumerators /
+MacWilliams identities for the rank-graded column code; counting solutions
+mod 2^k layer by layer against the C(n,k)-many window constraints per size.
