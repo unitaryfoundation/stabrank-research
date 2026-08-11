@@ -770,3 +770,23 @@ Established 2026-07-31:
   independent explanation of folklore's extremality. Next target named:
   RANK-RIGIDITY LAW (whole odd layer must be full-rank) via mixed-path
   bookkeeping; would collapse the window design laws' freedom at the wall.
+
+- SESSION 2026-08-11 (Fable 5, cont. 5) — UNIFORMITY + SELF-CORRECTION
+  (certificate-attack.md §19). ★ Master coverage-cost lemma: writing any μ₄
+  quadratic phase as a product of elementary factors (depth-1 linear: cost
+  1 covers 1; classical: cost 2 covers ≤ 2), the window Möbius kills terms
+  not covering T, giving v_λ(c_T(p)) ≥ |T| — one lemma now underlies every
+  granularity statement (G1/G2 re-derived). ★★ Theorems V′₄ and H₄: forced
+  denominators v_λ(B) ≥ n − 2 and the height–length tradeoff extend to the
+  FULL nonclassical dictionary with the same n/2-order constants — the
+  λ-adic invariant is dictionary-uniform and now covers Hatami's actual
+  setting: every sub-exponential decomposition of the AND-delta, classical
+  or nonclassical, carries exponential heights and exponential
+  λ-denominators. HONEST NEGATIVE: the §18.4 rank-rigidity law is FALSE as
+  stated — n = 2 counterexample: the constant phase has rank 0 and odd
+  coefficient but is invisible at every window (vanishing Gauss sums).
+  Corrected to the visibility-restricted parity law; sharpened open
+  question: how much odd, low-rank, partially-visible mass can the design
+  laws tolerate (constants yes; anything between constants and full rank?).
+  Next levers: visibility-weighted window counting; cell version of the
+  Master Lemma (D6 cells are not subcubes — new bookkeeping).
