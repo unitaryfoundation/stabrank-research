@@ -3357,3 +3357,76 @@ combination h = Σμⱼ(−1)^{qⱼ} is CONSTANT on the ball B(0,k) (the empty w
 is not controlled by the light-window rank argument); h − h(0)·1 is then a
 nonzero combination of ≤ N+1 dictionary phases vanishing on the ball. All
 uses unaffected. Corrected in the banked note (paper/twoadic-note.tex).
+
+## 21. THE BUDGET BARRIER AND THE PARITY-DESIGN REDIRECT (2026-08-11, cont. 6)
+
+### 21.1 ★ The budget cap [PROVED] — why depth bookkeeping can never go superlinear
+
+Proposition (budget cap). For a minimal decomposition whose quadratics are
+F₂-linearly independent modulo constants, the ≤2-windows already carry an
+invertible N×N minor (the mod-2 window matrix IS the coefficient matrix of
+the q̄ᵢ, supported on |T| ≤ 2), so by Theorem M and Hadamard:
+    v₂(B) ≤ v₂(det M_R) ≤ log₂|det M_R| ≤ N(1 + ½log₂N).
+THE ENTIRE 2-ADIC BUDGET IS Õ(N). Consequently ANY argument of the form
+"each of ≤ N objects absorbs bounded depth, total ≥ v₂(B)" is capped at
+linear N — not for lack of cleverness but because the fuel itself is Õ(N).
+This is the proved form of §20.4's linear horizon: valuation bookkeeping on
+the single identity is structurally exhausted. (If the quadratics are
+F₂-DEPENDENT, each dependency is the first floor of a congruence tower —
+see 21.2 — and the system recurses; either way no superlinear from depth.)
+
+### 21.2 Smith-form reformulation: congruence-dependency towers [PROVED]
+
+Let s₁ | … | s_N be the elementary divisors of the window matrix C (minimal
+system, rank N), and ρ_j := #{i : v₂(sᵢ) < j} (the rank over Z/2^j). Theorem
+M says v₂(d_N) = Σᵢv₂(sᵢ) ≥ v₂(B), i.e.
+    Σ_{j≥1}(N − ρ_j) ≥ ⌈n/2⌉ − 1:
+the window matrix must be rank-deficient across 2-adic layers with TOTAL
+deficiency ≥ n/2, and each unit of deficiency at layer j is a primitive
+μ ∈ Z^N with Σμᵢqᵢ = γ + 2^j·G (G integer-valued, non-constant by
+minimality): a CONGRUENCE-DEPENDENCY of depth j. So every small
+decomposition carries a tower of congruence-dependencies among its own
+quadratics of total depth ≥ n/2. Per-dependency depth costs height
+(j ≤ n − 1 + log₂‖μ‖₁, by evaluating a top window), and — by 21.1 — no
+counting of tower depth alone can exceed linear.
+
+### 21.3 The parity-design laws are DEPTH-FREE — hand verification at n = 4
+
+The §17.2(ii) parity laws consume no budget: they are mod-2 constraints at
+every window, and there are ~2ⁿ of them. Hand check on the folklore system
+at n = 4 (q's: 0, p₁, p₂, p₁⊕p₂ with pⱼ = z_{2j−1}+z_{2j}+z_{2j−1}z_{2j};
+a = (1,1,1,1), A = B = 2, v = 1 — integer identity Σqᵢ = 2 − 2δ₀ verified
+pointwise):
+ • T = {1}: window values (0,1,0,1), sum 2 = B ✓; min-level achievers
+   {q_{p₁}, q_{p₁⊕p₂}}, count 2, EVEN ✓ (level 0 < v: parity required).
+ • T = {1,3}: window values (0,0,0,−2), sum −2 = −B ✓; single achiever at
+   level 1 = v: count ODD, permitted exactly by the level-v exception ✓.
+The laws hold with zero slack, through the exception clause, on the real
+extremal object — as they must.
+
+### 21.4 Structure of the laws at small windows [PROVED consequences]
+
+At 2-windows T = {t,t′}: c_T(q) = Δ_tΔ_{t′}q ∈ {±1} iff M_q has edge
+(t,t′), else ∈ {0,±2} (Lemma ∂). The mod-2 window law at every 2-window
+says: Σ_{i: aᵢ odd} Mᵢ = 0 as alternating matrices — the odd layer's
+symplectic forms SUM TO ZERO (the quadratic part of the layer-0
+dependency). Note also that 2-window data determines an alternating matrix
+completely (M_{tt′} = r_{{t,t′}}/2), so "rank-profile locking" is
+equality: parity pairing at higher windows cannot be faked by distinct
+forms with identical profiles.
+
+### 21.5 THE REDIRECTED TARGET (the only route left standing)
+
+**PARITY-DESIGN QUESTION.** Do there exist, for N = O(n) (or poly(n)):
+alternating matrices M₁..M_N over F₂, affine parts, and weights
+w_i = v₂(aᵢ), such that (i) the odd layer sums to zero (forms and, with
+carries, all higher symmetric layers of the §16 hierarchy), and (ii) at
+EVERY window T with |T| ≤ ⌈n/2⌉−1, the set of visible terms attaining the
+minimal level v₂(aᵢ) + |T| − 1 − r_{T,i}/2 has EVEN cardinality?
+The count of constraints is ~2ⁿ and depth-free (the budget cap does not
+apply); the folklore solution satisfies them with N = 2^{n/2}; every
+smaller candidate must thread all of them simultaneously. This is now the
+sharpest surviving formulation of the superlinear question in this
+programme: a design-theoretic extremal problem about principal-rank
+patterns of alternating matrices — no valuations, no analysis, pure
+combinatorics of symplectic rank profiles.
