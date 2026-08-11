@@ -2950,3 +2950,110 @@ closure cannot see. The two levers for superlinear, in order:
       restriction to cells, the two tools compose: primitive core on a cell
       + λ-adic hierarchy on that cell. Composition is where a superlinear
       bound would first plausibly appear.
+
+## 16. THE HIERARCHY COUNTED (2026-08-11, continuation): Theorem V upgraded from
+logarithmic to LINEAR and tight. The λ-adic programme reaches its own sharp
+linear milestone; the superlinear residue isolated as a lattice question.
+
+### 16.1 Classical linearization and the window system [exact reformulation]
+
+Classical phases: (−1)^{q(z)} = 1 − 2q(z) EXACTLY as integer-valued functions
+(q(z) ∈ {0,1} the Boolean value of the degree-≤2 polynomial). So an exact
+decomposition δ₀ = Σᵢcᵢ(−1)^{qᵢ} is, after clearing denominators, an INTEGER
+identity
+    Σᵢ aᵢ qᵢ(z) = A − B·δ₀(z)   for all z ∈ F₂ⁿ,
+with aᵢ ∈ Z not all even (normalise by dividing out common 2s), A, B ∈ Z,
+B ≠ 0, and min v₂(cᵢ) = −1 − v₂(B). Apply the multilinear-coefficient
+functionals c_T (Möbius over the subcube of T ⊆ [n], off-T coordinates at 0):
+c_T(δ₀) = (−1)^{|T|} for every T. Hence the ENTIRE decomposition identity is
+equivalent to the window system
+    (W_T):   Σᵢ aᵢ·c_T(qᵢ) = A·[T = ∅] − B·(−1)^{|T|}     for ALL T ⊆ [n].
+One equation per window T; the full λ-adic hierarchy of §15 is exactly the
+2-adic content of this system.
+
+### 16.2 Granularity of low-degree Boolean functions [PROVED, self-contained]
+
+**Lemma G1 (exponential-sum divisibility, Ax over F₂ with a 3-line proof).**
+For P ∈ F₂[s₁..s_k] of degree ≤ d: v₂(Σ_{s∈F₂^k}(−1)^{P(s)}) ≥ ⌈k/d⌉.
+*Proof.* (−1)^{P} = Π_{U∈mon(P)}(1 − 2s^U); expand: Σ_{J⊆mon(P)}(−2)^{|J|}s^{∪J};
+sum over s: Σ_s s^W = 2^{k−|W|}; the J-term has v₂ = |J| + k − |∪J| with
+|∪J| ≤ min(k, d|J|): if d|J| ≥ k this is ≥ |J| ≥ k/d, else ≥ k − (d−1)|J| > k/d. ∎
+
+**Lemma G2 (granularity).** For Boolean f of F₂-degree ≤ d and T ≠ ∅:
+v₂(c_T(f)) ≥ ⌈|T|/d⌉ − 1.
+*Proof.* c_T(f) = Σ_{S⊆T}(−1)^{|T∖S|}f(1_S) and f = (1−(−1)^f)/2 pointwise, and
+Σ_{S⊆T}(−1)^{|T∖S|} = 0, so c_T(f) = −½Σ_{s∈F₂^{|T|}}(−1)^{|s| + f|_T(s)}: half an
+exponential sum of a degree-≤d polynomial (f restricted to the T-subcube plus a
+linear term). Apply G1. ∎
+
+**Lemma G3 (exact valuations for quadratics).** For deg-2 q, the inner sum is a
+classical quadratic Gauss sum over F₂^{|T|}: it is 0 or ±2^{|T| − r_T/2} where
+r_T = rank of the symplectic form B_q(x,y) = q(x+y)+q(x)+q(y) restricted to the
+T-subcube. Hence
+    v₂(c_T(q)) = |T| − 1 − r_T/2   (or ∞).
+The window system (W_T) is therefore a 2-ADICALLY GRADED, RANK-METRIC-INDEXED
+lattice system: Part I's rank metric returns, now carrying exact 2-adic weights
+over all coordinate windows simultaneously.
+
+### 16.3 ★★★ THEOREM V′ (linear forced denominators, TIGHT AT EVERY n) [PROVED]
+
+**Theorem V′.** v₂(B) ≥ ⌈n/2⌉ − 1. Equivalently: every exact decomposition of
+δ₀ into classical quadratic phases has a coefficient with
+    v₂(cᵢ) ≤ −⌈n/2⌉,  i.e. denominator at least 2^{⌈n/2⌉}.
+*Proof.* Window T = [n] of (W_T): Σᵢaᵢc_{[n]}(qᵢ) = −B(−1)ⁿ. By G2 (d = 2)
+every term has v₂ ≥ ⌈n/2⌉ − 1, so v₂(B) ≥ ⌈n/2⌉ − 1; and
+min v₂(cᵢ) = −1 − v₂(B). ∎
+
+**Tightness at every n.** The folklore construction (pair the coordinates; for
+odd n tensor one 1-qubit factor (1+(−1)^z)/2) has denominators exactly
+2^{⌈n/2⌉}. So Theorem V′ is sharp on the nose, all n. This CLOSES the
+forced-denominator question for classical decompositions of δ, and supersedes
+§15's Theorem V (whose top-layer count gave only 2log₂(n/2)). The owner's
+"coefficients blow up miraculously" is now fully quantified at the finite
+place: the blowup is exactly 2^{n/2}, forced, with zero slack.
+
+### 16.4 Corollaries of the window system [all PROVED]
+
+ (a) **Integral sign-problem bound.** Window T = {j} (any j): c_{{j}}(qᵢ) ∈
+     {−1,0,1}, so Σᵢ|aᵢ| ≥ |B| ≥ 2^{⌈n/2⌉−1}: after clearing denominators the
+     integer coefficient mass is exponential — the exact-arithmetic avatar of
+     the severe sign problem, unconditional.
+ (b) **Full-rank parity.** At T = [n], terms achieve v₂ = ⌈n/2⌉−1 only if
+     r_{[n]} is maximal and aᵢ is odd (G3): dividing (W_{[n]}) by 2^{⌈n/2⌉−1},
+     when v₂(B) = ⌈n/2⌉−1 the number of full-rank quadratics with odd aᵢ (and
+     nonvanishing Gauss sum) is ODD — in particular ≥ 1: every
+     minimal-denominator decomposition contains a full-rank quadratic phase.
+ (c) **The local–global pincer: a third proof of the near-linear bound.**
+     Minimality ⟹ phases linearly independent (§6f) ⟹ an invertible N×N value
+     matrix M′ = ((−1)^{qᵢ(zⱼ)}); Cramer gives V ≤ v₂(det M′); det M′ is a
+     NONZERO INTEGER, so its 2-part is bounded by its archimedean size:
+     v₂(det M′) ≤ log₂|det M′| ≤ (N/2)log₂N (Hadamard). With Theorem V′:
+         (N/2)·log₂N ≥ ⌈n/2⌉ − 1,  i.e.  N ≥ Ω(n/log n).
+     A number-theoretic pincer — the 2-adic and archimedean places squeezing
+     the same determinant — entirely independent of CW, of Gauss-sum
+     correlations, and of the uncertainty principle.
+
+### 16.5 Honest ceilings, and the superlinear residue in its new form
+
+ • The single-determinant pincer CAPS AT LINEAR for a structural reason:
+   ±1 matrices always have v₂(det) ≥ N − 1, so no strengthening of the
+   determinant-valuation bound can push (c) beyond N ≳ n/2 — which would
+   merely re-match the sharp constant. Superlinear cannot come from one
+   Cramer solve.
+ • The true residue is the LATTICE-REACH QUESTION (LAT): let L ⊆ Z^{2ⁿ} be
+   the lattice generated by the N columns (c_T(qᵢ))_T (rank-graded by G3).
+   (W_T) says B·((−1)^{|T|})_T ∈ L + Z·e_∅ with v₂(B) ≈ n/2. The Sylvester–
+   Hadamard/subgroup systems realise this with N = 2^{n/2}; nothing smaller
+   is known; every mechanism so far (degree, uncertainty, generation,
+   determinant) caps at linear. (LAT) is where a superlinear bound now lives:
+   show that N quadratic columns cannot 2-adically reach the all-±1 vector
+   at depth n/2 unless N = ω(n). The grading by restricted symplectic ranks
+   across all windows is strong, code-like structure (2-adic weight
+   enumerators / MacWilliams-type constraints are the natural imports), and
+   it composes with the D6 normal form: primitivity excludes the known
+   (subgroup) extremals. This is the sharpest formulation the programme has
+   ever had of the superlinear question, and the first with exact integral
+   structure rather than analytic inequalities.
+ • Extensions pending (not claimed): μ₄ dictionary version of V′ (λ-adic
+   Gauss sums; expected v_λ(B) ≥ n − O(1), nonclassicality buying only the
+   n/3 vs n/2 isolation constant); cell version for the D6 recursion.
