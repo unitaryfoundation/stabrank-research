@@ -2766,3 +2766,66 @@ controls ℓ²-type sums; the approximation step needs an exception-set argument
 4. Counterexample hunt (BY HAND, small cases): a deficient isolating system whose
    missed set is NOT coset-structured; §7.21's b = 6, k = 2 candidate is the
    natural first configuration to analyse — but analytically, not by census.
+
+## 14. The sign-problem correspondence (owner's question, 2026-08-11) [ANALYSIS]
+
+Question: does the QMC sign problem relate to the coefficient-vector obstruction
+(large ‖c‖ with miraculous cancellation)? Answer: yes, precisely — and the
+mapping shows our ℓ¹ layer is already sharp, our wall is their wall, and their
+one genuinely unmined idea has exactly the shape §10.11 demands.
+
+**The dictionary.** Quasiprobability simulation over stabilizer frames samples
+i ∝ |c_i| and reweights by arg(c_i); cost/variance ∝ ‖c‖₁² (negativity). The
+ℓ¹ minimum over decompositions is the STABILIZER EXTENT ξ (pure-state
+robustness of magic); the field's dual-witness bound is ξ ≥ 1/F², F = stabilizer
+fidelity = our ε, and BBCCGH's multiplicativity (≤3-qubit factors) gives
+ξ(T^⊗n) = ε^{-2} EXACTLY (not multiplicative in general — Heimendahl et al.).
+Under this dictionary Theorem X (N·σ ≥ ε^{-2}) is: extent dual-witness bound
+(‖c‖₁ ≥ ε^{-1}, witness = the state itself) + Cauchy–Schwarz ‖c‖₁² ≤ Nσ.
+"Average sign" ⟨s⟩ ≈ ‖f‖/‖c‖₁, so Theorem X rearranged says: **any decomposition
+with N < ε^{-2} has average sign ≤ √N·ε — every small decomposition is an
+exponentially severe sign-problem representation of the magic state.** σ = ‖c‖₂²
+is the (squared) inverse-average-sign in our normalisation; Theorem T (thickness
+forced) is the statement that this severity cannot be excluded by any
+Gram/second-order method.
+
+**The wall is shared.** The owner's diagnosis (coefficients arbitrarily large,
+miraculous cancellation) is exactly §6g's telescoping Gauss chain + §10.11's
+closure verdict. The sign-problem field's core results CORROBORATE the verdict
+rather than bypass it: deciding/curing sign problems is NP-hard (Troyer–Wiese;
+Marvian–Hastings et al.) — the space of cancelling representations is genuinely
+unstructured. Their ℓ¹/witness technology is fully absorbed already (= our ε
+bounds); ℓ¹ is solved sharply on both sides, and the open gap on both sides is
+identical: ℓ⁰ vs ℓ¹, i.e. σ.
+
+**The importable idea: INTRINSIC sign problems.** Recent TQFT results prove some
+phases admit NO sign-problem-free representation under any local basis change
+(Smith–Golan–Ringel PRResearch 2020 ×2; Ringel–Kovrizhin; arXiv:2503.21925
+"nonpositive Gauss sum as an indicator"). The obstruction is an INVARIANT of the
+phase (anyon statistics / modular data not forming complete root-of-unity sets —
+and in 2503.21925, literally the sign of a Gauss sum), NOT a dual witness. This
+is exactly the shape §10.11 demands ("an invariant sensitive to the target beyond
+its correlation profile ε"). Ellison–Kato–Liu–Hsieh (Quantum 5, 612 (2021),
+"Symmetry-protected sign problem and magic") already connect sign problems to
+MAGIC — the closest existing bridge between the fields. OPEN TRANSFER QUESTION
+(worth one session): is there an intrinsic-cancellation invariant of e(P_T) —
+candidate: the μ₈ level / the Lucas layer e₄ (§11.1), the exact analogue of
+"statistics not exhausting roots of unity" — that lower-bounds σ for ALL
+decompositions, where ε provably cannot? Calibration to check first: the
+invariant must vanish for δ/AND-type targets or it would contradict the 2^{n/2}
+folklore construction's σ = 1... no — folklore is σ = 1 with N = 2^{n/2}; the
+invariant must obstruct SMALL-N-with-large-σ, i.e. bound N directly or bound σ
+on SPARSE supports only. That sparsity-restriction is where the novelty would
+have to sit — flag this as the honest difficulty before investing.
+
+**Convergence with Part VI.** In the deficiency frame the correspondence is
+exact: surjectivity forces |Ĉ| ≡ 1 (zero cancellation freedom — "sign-free" in
+modulus, SS sharp); the missed set M is precisely where Ĉ is unconstrained,
+i.e. THE ONLY PLACE CANCELLATION CAN HIDE. (DS-STAB) is literally a
+"no miraculous cancellation without coset structure" theorem-candidate. The
+sign-problem intuition and the current line are the same question.
+
+**Conditional calibration (verify before citing):** fine-grained results
+(Huang–Newman–Szegedy-type) give ETH-conditional exponential lower bounds for
+strong simulation, hence conditionally for χ — evidence the truth is
+exponential; exact statement to be re-checked before use.
