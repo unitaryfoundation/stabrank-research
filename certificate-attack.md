@@ -2615,3 +2615,154 @@ most N². Hence
 Combined with §12's observation that (H1) holds for the character expansion, this places (H1) in
 the right light: it is a genericity condition on the DIFFERENCE system, orthogonal to thickness
 of the phase system itself, and it fails only in a rank-metrically degenerate regime.
+
+---
+
+# PART VI — main branch, Fable 5 (2026-08-11). REDIRECTION: general bounds only.
+# The deficient case opened.
+
+## 13. Owner directive and reorientation
+
+Owner (2026-08-11): general asymptotic lower bounds are the goal; no more exact
+values of frank₃ for finite magic states. Target confirmed: **frank₃(F_n) / frank₃(δ)
+asymptotics** (the QUP), not χ. The finite-value lines (r(n), frank₃(F₄) = 6) stay
+closed per route-assessment.md.
+
+Where the general frontier stands (from Parts II–V): Theorem SS is sharp on every
+known construction, all of which are syndrome-surjective; the LP over the dictionary
+(§7.22) shows the surjective optimum is exactly 2^{n/2}. Therefore
+**the entire remaining problem is the syndrome-deficient case** (Theorem DT's thick
+branch). This part attacks it. Conventions as in §7.19: δ = δ_{x₀} = Σ_{p∈A} C(p)p,
+Γ := ⟨A⟩ inside the group of μ₄-valued quadratic phases (constants absorbed,
+exponent 4), N = |A|, syndrome map σ(z) = ξ_z ∈ Γ̂ with ξ_z(g) = g(z), E = im σ,
+D := |Γ| − |E|, ξ₀ := ξ_{x₀}. Fourier convention Ĉ(χ) := Σ_{p∈Γ} C(p)χ(p), so
+δ(z) = Ĉ(ξ_z).
+
+## 13.1 Lemma D1 (sparsest-function reformulation) [PROVED, exact]
+
+Fix a subgroup Γ of the quadratic-phase group and a point x₀. Say Γ *isolates* x₀
+if σ^{-1}(ξ₀) = {x₀}.
+(a) If Γ does not isolate x₀ then NO exact decomposition of δ_{x₀} with phases in Γ
+exists (a z ≠ x₀ with ξ_z = ξ₀ would force δ(z) = Ĉ(ξ₀) = δ(x₀) = 1 ≠ 0).
+(b) If Γ isolates x₀ then
+    N_min(Γ, x₀) = min{ |supp C| : C: Γ → C, Ĉ = 0 on E∖{ξ₀}, Ĉ(ξ₀) = 1 }.
+*Proof.* δ(z) = Ĉ(ξ_z), so the decomposition identity is EXACTLY the two displayed
+spectral conditions; conversely any such C, restricted to its support, is a legal
+decomposition (every element of Γ is a constant times a dictionary phase, and the
+constant folds into C). ∎
+Modulation-invariance: replacing C by C·ξ₀ translates supp Ĉ by ξ₀^{-1} without
+changing supp C, so WLOG the spectrum constraint set is S₀ := (Γ̂∖E)ξ₀^{-1} ∪ {1}
+with f̂(1) = 1. **The deficient QUP is the problem: how sparse can a function on Γ
+be whose spectrum lies in the (modulated) missed-syndrome set plus the trivial
+character?**
+
+## 13.2 Lemma D2 (the attained set generates the dual) [PROVED]
+
+⟨E⟩ = Γ̂ always. *Proof.* If g ≠ 1 in Γ then g ≠ 1 as a function on F₂ⁿ, so some z
+has ξ_z(g) = g(z) ≠ 1. Hence ∩_{v∈E} ker v = {1}, i.e. ⟨E⟩^⊥ = 1, i.e. ⟨E⟩ = Γ̂. ∎
+So the missed set M := Γ̂∖E never contains the complement of a proper subgroup: E is
+always a generating set, however deficient the system.
+
+## 13.3 ★ Lemma D3 (self-defeating extremals): uncertainty equality forces N ≥ |Γ|/4
+[PROVED — the first structural bound on deficiency savings]
+
+**Lemma D3.** If a decomposition attains the Theorem-SS uncertainty bound with
+EQUALITY, N(D+1) = |Γ|, then supp C is a full coset of a subgroup K ≤ Γ, and
+consequently N ≥ |Γ|/4 ≥ 2^{rank(Γ)−2} ≥ 2^{n/3−2} (2^{n/2−2} classical).
+
+*Proof.* Step 1 (equality forces DS-equality with full missed spectrum): supp Ĉ ⊆
+M ∪ {ξ₀} has size ≤ D+1, and Donoho–Stark gives N·|supp Ĉ| ≥ |Γ|; equality in
+N(D+1) = |Γ| forces |supp Ĉ| = D+1 and DS-equality.
+Step 2 (DS equality analysis, hand proof): write f = C, s = |supp f|, ŝ = |supp f̂|,
+sŝ = |Γ|. For x* ∈ argmax|f|:
+   |f(x*)| ≤ (1/|Γ|) Σ_{χ∈supp f̂} |f̂(χ)| ≤ (ŝ/|Γ|)·max|f̂| ≤ (ŝ·s/|Γ|)·|f(x*)|,
+and the two ends are equal, so every inequality is tight. Tightness of the third
+forces, for EVERY χ ∈ supp f̂: |f(x)| = max|f| on all of supp f AND the argument of
+f(x)χ(x) constant over x ∈ supp f. Hence for χ₁, χ₂ ∈ supp f̂ the character χ₁χ₂^{-1}
+is CONSTANT on supp f, so supp f lies in one coset of K := Q^⊥ where
+Q := ⟨supp f̂ · (supp f̂)^{-1}⟩ ≤ Γ̂. Then s ≤ |K| = |Γ|/|Q| ≤ |Γ|/ŝ = s, so equality
+throughout: supp f is a FULL coset of K (and supp f̂ a full coset of Q).
+Step 3 (generation is the killer): A = supp C = x*K, so Γ = ⟨A⟩ = ⟨x*⟩·K, and x* has
+order dividing 4 (exponent-4 group), so |Γ| ≤ 4|K| = 4N. With rank Γ ≥ rank₃(δ) ≥ n/3
+(CW-nc; n/2 classical, Lovett) this is exponential. ∎
+
+**Corollary D3.1.** In any sub-exponential decomposition (N < 2^{rank Γ − 2}) the
+uncertainty inequality is STRICT: the adversary cannot sit at the Donoho–Stark
+extremal. The §7.21.4 counterexample (N = 2 = |Γ|/2 on Γ = Z₂²) is exactly the
+extremal mechanism and exactly obeys the cap — its savings factor |Γ|/N = 2 ≤ 4.
+**Deficiency at the extremal exchange rate is structurally unavailable: the support
+would have to be a subgroup coset, but the support must GENERATE Γ, and a coset
+generates almost nothing.** This is a new use of minimal-Γ generation as a
+constraint — none of Parts I–V used it against the uncertainty extremals.
+
+## 13.4 Lemma D4 (spectral coset-covering bound) [PROVED]
+
+If supp Ĉ is covered by t cosets of a subgroup H ≤ Γ̂, then N ≥ |Γ|/(t·|H|).
+*Proof.* Write supp Ĉ ⊆ ∪_{i≤t} χ_iH. For y ∈ Γ and h ∈ H^⊥ (annihilator in Γ,
+|H^⊥| = |Γ|/|H|), Fourier inversion gives C(yh) = Σ_{i≤t} a_i(y)·χ_i(h): on every
+H^⊥-coset, C is a ≤ t-term character sum on H^⊥. By DS on H^⊥, each coset carries
+either 0 or ≥ |H^⊥|/t points of supp C; since C ≠ 0, N ≥ |H^⊥|/t. ∎
+So coset-structured missed sets cannot produce sub-exponential decompositions
+unless t·|H| is itself exponential: **savings require SPECTRAL SPREAD — a missed
+set that is far from a bounded union of subgroup cosets.**
+
+## 13.5 Lemma D5 (the syndrome map is quadratic) [PROVED]
+
+σ(z+w) = σ(z)·σ(w)·σ(0)^{-1}·β(z,w), where β(z,w) ∈ Γ̂ is the bi-additive map
+β(z,w): e(Q) ↦ e(B_Q(z,w)), B_Q(z,w) := Q(z+w) − Q(z) − Q(w) + Q(0).
+*Proof.* The identity is the definition of B_Q read through ξ. For deg Q ≤ 2 all
+double derivatives D_uD_vQ are constants, so telescoping over coordinates makes
+B_Q(z,w) bi-additive in (z,w); B_{Q+Q'} = B_Q + B_{Q'} and constancy of Q−Q' kills
+well-definedness issues, so each β(z,w) is a character of Γ and β is bi-additive
+into Γ̂. ∎
+Consequences. (i) E is the image of an explicit QUADRATIC map F₂ⁿ → Γ̂ — the missed
+set is a quadratic-image complement, the object of §6n, not an arbitrary set.
+(ii) If β ≡ 1 (all phases linear characters) then σ is a homomorphism times a
+constant, E is a coset of a subgroup, M is coset-structured, and Lemma D4 applies
+directly — deficiency is carried entirely by the bilinear twist β.
+
+## 13.6 The new named target: (DS-STAB), with honest status
+
+**(DS-STAB).** Does N(D+1) ≤ λ·|Γ| force supp C to be covered by O_λ(1) cosets of
+a subgroup K ≤ Γ with |K| = O_λ(N)?
+If yes with polynomial (even quasi-polynomial) dependence on λ, then Step 3 of D3
+generalises: A ⊆ ∪_{i≤t}p_iK ⟹ Γ = ⟨A⟩ ≤ ⟨p_1..p_t⟩K ⟹ |Γ| ≤ 4^t|K| — and
+**deficiency can never beat the surjective bound by more than the stability
+constants: Hatami's conjecture for AND follows up to 2^{o(n)}.**
+Honest status: this is an inverse/stability theorem for the uncertainty principle
+on abelian 2-groups — same family as the quantitative idempotent theorem
+(Green–Sanders), which needs ‖Ĉ‖_A control we do not have; for integer/Boolean
+valued functions sparse spectrum forces junta/coset structure, but C is
+complex-valued. Product examples (tensor powers of the Z₂² extremal) stay
+coset-structured at every λ = 2^m, so no cheap counterexample; a genuine
+counterexample would itself be a new deficient-construction candidate — either
+outcome is progress. This is the right difficulty to be stuck on: it replaces
+"classify thick subgroups" (DT) by a single clean stability question with no
+rank-metric quantifiers in it.
+
+## 13.7 Compression-branch recursion [program, one caveat]
+
+Missedness of v is the level-set condition Σ_{g≠1} v̄(g)·bias(g) = −1 (from
+#fiber(v) = 0), and by DT the bias mass concentrates on the low-rank part
+Γ_low = {g : ρ(g) ≤ r}. To the extent the high-rank tail is negligible, the
+condition depends only on v̄|_{Γ_low}, so M is (approximately) a union of cosets of
+H := Γ_low^⊥ ≤ Γ̂, with the number of cosets t = #missed restricted syndromes ON
+Γ_low. Lemma D4 then gives N ≥ |Γ|/(t|H|) = |Γ_low|/t — i.e. **the deficiency
+question RECURSES onto the low-rank subgroup**: sub-exponential N needs Γ_low to be
+missing almost all of ITS syndromes, one scale down. Caveat before this becomes a
+theorem: the tail Σ_{g high} |bias(g)| is an ℓ¹ quantity and thickness only
+controls ℓ²-type sums; the approximation step needs an exception-set argument
+(§4f-style) or a scale cutoff. This is the precise form of DT's branch (ii)
+"quotient + recursion", now with the quantitative engine (D4) identified.
+
+## 13.8 Next steps (in order)
+
+1. (DS-STAB) on F₂^k first (classical systems, exponent 2): try the polynomial
+   method / dimension argument directly on "sparse function, spectrum in M ∪ {1}".
+2. Make §13.7 rigorous at a single scale (exception sets for the ℓ¹ tail).
+3. Diagonal branch: transfer Ghasemi–Kopparty's support-sum bound to
+   diagonal-thick Γ (DT branch (i)) — the one literature tool for deficient-type
+   dictionaries.
+4. Counterexample hunt (BY HAND, small cases): a deficient isolating system whose
+   missed set is NOT coset-structured; §7.21's b = 6, k = 2 candidate is the
+   natural first configuration to analyse — but analytically, not by census.

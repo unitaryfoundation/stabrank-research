@@ -650,3 +650,28 @@ Established 2026-07-31:
   improvement). frank_3(F_5) <= 9 remains the concrete open target; a
   serious attempt needs seeded annealing or an algebraic encoding, and
   should reproduce the k = 12 control first as a qualification test.
+
+- SESSION 2026-08-11 (Fable 5, main) — REDIRECTION + DEFICIENT CASE OPENED
+  (certificate-attack.md Part VI §13). Owner directive: general asymptotic
+  lower bounds only; no more finite frank_3 values (target confirmed:
+  frank_3 asymptotics, not chi). Since Theorem SS is sharp on every known
+  construction and all are syndrome-surjective (§7.22), the whole remaining
+  QUP is the deficient case. New results, all by hand: D1 exact
+  reformulation (deficient QUP = sparsest function on Gamma with spectrum in
+  the missed set + trivial character; isolation is forced); D2 the attained
+  syndrome set always generates the dual; ★ D3 SELF-DEFEATING EXTREMALS:
+  any decomposition attaining the uncertainty bound with equality has
+  supp C = full coset of a subgroup (hand proof of the DS equality case),
+  but supp C generates Gamma, so |Gamma| <= 4N — extremal-rate deficiency
+  savings are capped at factor 4 and unavailable below the exponential
+  regime (the §7.21.4 counterexample is exactly this mechanism, obeying the
+  cap); D4 spectral coset-covering bound N >= |Gamma|/(t|H|) — savings
+  require spectral spread; D5 the syndrome map is quadratic (bi-additive
+  twist beta into the dual; beta = 1 ⟹ coset-structured E ⟹ D4 applies:
+  deficiency is carried by the bilinear twist). NEW NAMED TARGET (DS-STAB):
+  stability of the uncertainty extremal — bounded-ratio N(D+1) <= λ|Gamma|
+  forces O_λ(1)-coset structure of supp C? YES ⟹ Hatami for AND up to
+  2^{o(n)} via the D3 generation argument; NO ⟹ the counterexample is a
+  new deficient-construction candidate. §13.7: compression branch recurses
+  onto the low-rank subgroup via D4 (one ℓ¹-tail caveat). Next: DS-STAB
+  over F_2^k by the polynomial method; single-scale recursion; GK transfer.
