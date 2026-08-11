@@ -890,3 +890,26 @@ Established 2026-07-31:
   note is banked. Sane continuations listed: verification pass over
   §§15–23; deficiency branch with the new tools; N_min(δ) at n = 5
   calibration; or rest the problem.
+
+- SESSION 2026-08-11 (Fable 5, cont. 11) — ★★★ THEOREM SQ: THE SQUARING
+  DICHOTOMY (certificate-attack.md §24). The first genuinely second-order
+  use of the identity: δ₀² = δ₀ ⟹ f² = 2Bf ⟹ (a★a − 2Ba) is either zero
+  or an exact circuit supported in the decomposition's OWN product cloud
+  A+A. Branch (i) (idempotent): ê ∈ {0,1}, and the evaluation sum
+  Σ_q(−1)^{⟨ξ,q⟩+q(z)} = |V|[ξ = ev_z] identifies the constraint as:
+  the spectrum set Ξ meets the VERONESE variety {ev_z} ⊆ V̂ only at ev₀.
+  For subgroup spectra this is SOLVED SHARPLY: avoiding subgroups ↔
+  isolating quadratic systems (⟨W-cutting functionals⟩ = the isolating
+  quadratics), Chevalley–Warning gives codim ≥ n/2, so N = 2^c ≥
+  2^{⌈n/2⌉} with the folklore construction forced as the extremal object
+  (its support IS the span of the minimal isolating system). General
+  spectra: reduced to the structure theory of Fourier-sparse BOOLEAN
+  functions (one citeable external input). Branch (ii): the circuit is
+  pinned — c ≡ 1_O★1_O mod 2 (odd-layer sumset representation parity),
+  super-criticality re-derives thickness with coefficients now
+  prescribed. CONSEQUENCE: beating 2^{n/2} requires one's own product
+  cloud to carry an exact circuit with prescribed coefficients — the
+  wall is now SELF-REFERENTIAL, and the §§20–21 barriers (linear
+  functional / budget) do NOT apply to this mechanism. Next: close
+  general branch (i) via sparse-Boolean structure; attack self-supported
+  circuits with Part I circuit theory + 2-adic pinning; μ₄ version.
