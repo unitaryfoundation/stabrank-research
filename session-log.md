@@ -827,3 +827,22 @@ Established 2026-07-31:
   n = 5). Epistemic-status section per house style: hand-proved, checked
   at n ≤ 4, unrefereed, citations provisional. Bibliography: Ax, BBCCGH,
   GK (placeholder), Howard–Campbell, Labib, Mehraban–Tahmasbi.
+
+- SESSION 2026-08-11 (Fable 5, cont. 8) — BUDGET BARRIER + PARITY REDIRECT
+  (certificate-attack.md §21). ★ Budget cap [PROVED]: for F₂-independent
+  minimal systems the ≤2-windows already carry an invertible minor, so
+  v₂(B) ≤ N(1 + ½log₂N) — the ENTIRE 2-adic budget is Õ(N), hence every
+  depth-bookkeeping argument is structurally capped at linear (the proved
+  form of the linear horizon; dependent systems recurse through towers).
+  Smith-form reformulation: total 2-adic rank deficiency of the window
+  matrix across layers ≥ n/2; each unit = a congruence-dependency
+  Σμᵢqᵢ = γ + 2^jG among the quadratics themselves (new object: towers).
+  Parity design laws hand-verified on folklore at n = 4, including the
+  level-v exception firing exactly where it must (T = {1}: two achievers,
+  even ✓; T = {1,3}: one achiever at level v, odd, permitted ✓). At
+  2-windows the law says: the odd layer's symplectic forms sum to zero.
+  REDIRECT (the only route left standing): the PARITY-DESIGN QUESTION —
+  ~2ⁿ depth-free mod-2 constraints on principal-rank patterns of
+  alternating matrices; folklore satisfies them at N = 2^{n/2}; the
+  superlinear question = can N = O(n) thread them all. Pure combinatorics
+  of symplectic rank profiles; the budget cap does not apply to it.
