@@ -3351,3 +3351,9 @@ cleanly: extract SECOND-ORDER information — many minors' simultaneous depth
 far only one at a time), or the joint solvability of the design laws across
 all windows. That is a counting problem over an explicitly presented integer
 system, no longer an analytic one.
+
+### 20.5 Erratum to §20.2 (precision). Theorem BV's conclusion is that the
+combination h = Σμⱼ(−1)^{qⱼ} is CONSTANT on the ball B(0,k) (the empty window
+is not controlled by the light-window rank argument); h − h(0)·1 is then a
+nonzero combination of ≤ N+1 dictionary phases vanishing on the ball. All
+uses unaffected. Corrected in the banked note (paper/twoadic-note.tex).

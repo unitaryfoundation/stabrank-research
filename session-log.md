@@ -814,3 +814,16 @@ Established 2026-07-31:
   the exponentially many independent minor congruences of Theorem M
   jointly, or the joint solvability of the design laws. The problem is now
   a counting question over an explicit integer system, not analysis.
+
+- SESSION 2026-08-11 (Fable 5, cont. 7) — RESULTS BANKED: paper/twoadic-note
+  (.tex + .pdf, 9pp, compiles clean). "Two-adic rigidity of quadratic-phase
+  decompositions of delta functions": self-contained write-up of the
+  campaign's proved results — forced denominators V′/V′₄ (tight),
+  height–length tradeoff H/H₄ (tight both ends), minor depth M, ball
+  flatness BV (stated correctly: CONSTANT on the ball; §20.5 erratum
+  recorded), derivative calculus + flag depletion F with the cluster
+  corollary, deficiency normal form + linear cell cost, the linear-horizon
+  meta-theorems, and the two open questions (the (N,H) wall; N_min at
+  n = 5). Epistemic-status section per house style: hand-proved, checked
+  at n ≤ 4, unrefereed, citations provisional. Bibliography: Ax, BBCCGH,
+  GK (placeholder), Howard–Campbell, Labib, Mehraban–Tahmasbi.

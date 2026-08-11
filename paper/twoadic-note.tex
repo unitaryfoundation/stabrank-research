@@ -1,0 +1,651 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\la}{\lambda}
+\newcommand{\vv}{v_2}
+\newcommand{\vl}{v_\la}
+
+\title{Two-adic rigidity of quadratic-phase decompositions\\ of delta functions}
+\author{}
+\date{Draft of August 11, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $\delta_0$ be the indicator of $0$ on $\F^n$ and consider exact
+decompositions $\delta_0 = \sum_{i=1}^N c_i p_i$ into quadratic phase
+functions, either classical ($p = (-1)^{q}$, $\deg q \le 2$) or
+nonclassical ($p = i^{L}(-1)^{q}$ with $\Z_4$-linear $L$). The minimal
+$N$ is the quadratic uncertainty principle (QUP) quantity for the AND
+function; the best known bounds are $n/2 \le N_{\min} \le 2^{n/2}+1$,
+and closing this gap is a frontier open problem. We prove that the
+\emph{coefficients} of every decomposition are rigidly constrained at
+the prime $2$. Main results, with $\la = 1-i$: (i)~every decomposition
+has a coefficient with $\la$-adic valuation at most $-n$
+(equivalently, denominator at least $2^{\lceil n/2\rceil}$ in the
+classical case) --- tight at every $n$, attained by the folklore
+pairing construction; (ii)~a height--length tradeoff: in normalized
+integer form, $N \cdot \max_i |a_i| \ge 2^{\lceil n/2\rceil - 1}$,
+tight at both ends, so every bounded-height decomposition is
+exponentially long; (iii)~for minimal systems, \emph{every} invertible
+$N \times N$ minor of the window (multilinear-coefficient) matrix is
+divisible by $2^{\lceil n/2 \rceil - 1}$; (iv)~consequently any
+minimal decomposition with $N = O(n/\log n)$ forces a nonzero rational
+combination of its own phases that is constant on a Hamming ball of
+radius $\approx n/2N$; (v)~a flag-depletion theorem excluding coherently
+low-rank systems: $N \ge 2^{n-2k}$ under a common symplectic
+depletion hypothesis, so in particular decompositions whose phases
+share one quadratic part of rank $r$ have $N \ge 2^{n-r}$. The proofs
+are elementary and self-contained (a three-line proof of Ax's theorem
+over $\F$ is included), and the constants are matched exactly by the
+folklore construction, which we show saturates every bound
+simultaneously. We conclude with a precise statement of what these
+methods provably cannot do: all first-order extractions from the
+window system cap at linear lower bounds on $N$.
+\end{abstract}
+
+\section{Introduction}
+
+Write $\delta_0(z) = [z = 0]$ on $\F^n$. The \emph{classical
+quadratic dictionary} is
+\[
+\mathcal{D}_{\mathrm{cl}} \;=\; \bigl\{ (-1)^{q(z)} : q \in
+\F[z_1,\dots,z_n]_{\le 2} \bigr\},
+\]
+and the \emph{full ($\mu_4$) dictionary} is
+\[
+\mathcal{D}_4 \;=\; \bigl\{ i^{a \cdot z}(-1)^{q(z)} : a \in \Z_4^n,\
+q \in \F[z]_{\le 2} \bigr\},
+\]
+where $a \cdot z$ is an integer sum, so the values lie in
+$\mu_4 = \{\pm 1, \pm i\}$. An \emph{exact decomposition} is an
+identity $\delta_0 = \sum_{i=1}^N c_i p_i$ with distinct $p_i$ in the
+dictionary and nonzero $c_i \in \mathbb{C}$. Determining the minimal
+$N$ is the quadratic uncertainty principle for the AND function
+(equivalently, for point indicators), a central open problem in the
+exact-sparsity theory of higher-order Fourier analysis and in the
+theory of stabilizer-rank upper bounds \cite{Lab22,GK26}. The known
+bounds are
+\[
+n/2 \;\le\; N_{\min}(\delta_0)\;\le\; 2^{n/2} + O(1),
+\]
+the lower bound by a Chevalley--Warning argument, the upper bound by
+the folklore pairing construction
+$\delta_0 = \prod_{j=1}^{n/2}\tfrac{1}{2}\bigl(1 +
+(-1)^{z_{2j-1}+z_{2j}+z_{2j-1}z_{2j}}\bigr)$.
+Even a super-linear lower bound is open; the conjecture (often
+referred to as Hatami's conjecture in this context) is that the upper
+bound is essentially tight.
+
+This note does not close that gap. It establishes, instead, that the
+\emph{coefficient vector} of every decomposition is rigidly
+constrained at the prime $2$, with constants matched exactly by the
+folklore construction, and it isolates --- with proofs --- the exact
+boundary of what such ``first-order'' arithmetic arguments can give.
+The motivation is the observation, familiar from quasi-probability
+simulation (the sign problem, negativity, stabilizer extent
+\cite{BBCCGH19,HC17}), that archimedean cancellation among large
+coefficients is essentially unconstrained; the results here show that
+cancellation at the finite place above $2$ is, by contrast, governed
+by exact $\F$ carry algebra, and extract from this several tight
+theorems.
+
+\subsection*{Results}
+
+Throughout, $\la = 1 - i$, so $\la^2 = -2i$, $\vl(2) = 2$,
+$\Z[i]/\la = \F$, and $\vl$ restricted to $\Q$ is $2\vv$.
+
+\begin{enumerate}
+\item[R1.] \textbf{Forced denominators} (Theorems~\ref{thm:vprime}
+and~\ref{thm:vprime4}). Every exact decomposition over
+$\mathcal{D}_4$ has $\min_i \vl(c_i) \le -n$; over
+$\mathcal{D}_{\mathrm{cl}}$, $\min_i \vv(c_i) \le -\lceil n/2
+\rceil$. Tight at every $n$ (classical) and every even $n$ ($\mu_4$):
+the folklore construction attains it.
+\item[R2.] \textbf{Height--length tradeoff}
+(Theorem~\ref{thm:height}). In normalized integer form
+$\sum a_i q_i = A - B\delta_0$: $N \cdot \max_i|a_i| \ge |B| \ge
+2^{\lceil n/2\rceil - 1}$. Tight at both ends. Hence bounded-height
+decompositions are exponentially long, and any $N = \mathrm{poly}(n)$
+decomposition has both heights and denominators of size
+$2^{\Omega(n)}$.
+\item[R3.] \textbf{Minor depth} (Theorem~\ref{thm:minor}). For
+minimal systems, every invertible $N \times N$ minor of the window
+matrix is divisible by $2^{\lceil n/2\rceil - 1}$; consequently
+invertibility is impossible on light windows.
+\item[R4.] \textbf{Ball flatness} (Theorem~\ref{thm:ball}). A
+minimal decomposition with $N(k - 1 + \tfrac12\log_2 N) <
+\lceil n/2\rceil - 1$ forces a nonzero rational combination of its
+phases that is constant on the Hamming ball $B(0,k)$.
+\item[R5.] \textbf{Flag depletion} (Theorem~\ref{thm:flag}). If a
+common symplectic flag sequence depletes all phases to affine in $k$
+steps, $N \ge 2^{n - 2k}$; in particular phases sharing a single
+quadratic part of rank $r$ force $N \ge 2^{n-r}$.
+\item[R6.] \textbf{Structure} (Theorem~\ref{thm:normalform},
+Proposition~\ref{prop:cell}). Every decomposition is a
+character-modulated coset lift of a primitive decomposition on a
+quadratic cell, and the forced-denominator theorem degrades only
+linearly in the codimension of the cell --- the $2$-adic rigidity
+composes with this normal form, so subgroup-type (``syndrome
+deficient'') savings cannot evade it.
+\end{enumerate}
+
+Section~\ref{sec:horizon} proves the honest complement: every one of
+these mechanisms, used as a linear functional on the single exact
+identity, caps at $N = \Omega(n/\mathrm{polylog}\,n)$, in several
+cases provably so. The super-linear question is equivalent to a
+counting question over an explicitly presented integer system
+(Question~\ref{q:wall}).
+
+\section{Setup and normalization}\label{sec:setup}
+
+\subsection{Rationality}
+
+\begin{lemma}\label{lem:rational}
+If $\delta_0 = \sum_{i \in A} c_i p_i$ with $c_i \in \mathbb{C}^\times$,
+then there is a decomposition with support contained in $A$ and
+coefficients in $\Q(i)$ (in $\Q$, if all $p_i$ are classical).
+\end{lemma}
+
+\begin{proof}
+The defining linear system (one equation per $z \in \F^n$) has
+coefficients in $\Z[i]$ (in $\Z$), and a linear system solvable over
+an extension field is solvable over the base field, with support no
+larger. \qedhere
+\end{proof}
+
+\subsection{Integer normal form (classical case)}
+
+For a Boolean value $q(z) \in \{0,1\}$ one has $(-1)^{q(z)} = 1 -
+2q(z)$ \emph{exactly} as integers. Substituting and clearing
+denominators:
+
+\begin{lemma}\label{lem:normalform}
+Every classical decomposition yields integers $a_1,\dots,a_N$ (not
+all even), $A$, and $B \neq 0$ with
+\begin{equation}\label{eq:int}
+\sum_{i=1}^N a_i\, q_i(z) \;=\; A - B\,\delta_0(z)
+\qquad \text{for all } z \in \F^n,
+\end{equation}
+and $\min_i \vv(c_i) = -1 - \vv(B)$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:rational} take $c_i \in \Q$. From $(-1)^q = 1-2q$:
+$\sum_i (2c_i) q_i = s - \delta_0$ with $s = \sum_i c_i$. The set
+$\{t \in \Q : 2tc_i \in \Z\ \forall i\}$ is a nonzero cyclic
+$\Z$-module $\beta\Z$; put $a_i := 2\beta c_i$ (not all even by
+minimality of $\beta$), $B := \beta$, $A := \beta s$. Evaluating
+\eqref{eq:int} at any $z \neq 0$ shows $A \in \Z$, and at $z = 0$
+that $B = A - \sum a_i q_i(0) \in \Z$. Finally $c_i = a_i/2B$.
+\end{proof}
+
+\subsection{Windows}
+
+For $f \colon \F^n \to \mathbb{C}$ and $T \subseteq [n]$ define the
+\emph{window functional} (the multilinear coefficient)
+\[
+c_T(f) \;:=\; \sum_{S \subseteq T} (-1)^{|T| - |S|} f(1_S),
+\]
+where $1_S$ is the indicator vector of $S$. These are the
+coefficients of the multilinear extension: $\tilde f(x) = \sum_T
+c_T(f)\, x^T$. Note $c_T(\delta_0) = (-1)^{|T|}$ for every $T$.
+Applying $c_T$ to \eqref{eq:int} gives the \emph{window system}
+\begin{equation}\label{eq:window}
+\sum_{i=1}^N a_i\, c_T(q_i) \;=\; A\,[T = \emptyset] \;-\;
+B\,(-1)^{|T|} \qquad (T \subseteq [n]),
+\end{equation}
+which is \emph{equivalent} to \eqref{eq:int}: the window rows exhaust
+all linear functionals.
+
+\section{Granularity}\label{sec:gran}
+
+\begin{lemma}[Ax's theorem over $\F$, exponential-sum
+form]\label{lem:ax}
+For $P \in \F[s_1,\dots,s_k]$ of degree $\le d$,
+\[
+\vv\Bigl(\sum_{s \in \F^k} (-1)^{P(s)}\Bigr) \;\ge\; \lceil k/d
+\rceil.
+\]
+\end{lemma}
+
+\begin{proof}
+Write $(-1)^{P(s)} = \prod_{U \in \mathrm{mon}(P)} (1 - 2 s^U)$ and
+expand: the term of a subset $J$ of monomials is $(-2)^{|J|}
+s^{\cup J}$, and $\sum_s s^W = 2^{k - |W|}$. The $J$-term has
+$\vv = |J| + k - |{\cup J}|$ with $|{\cup J}| \le \min(k, d|J|)$: if
+$d|J| \ge k$ this is $\ge |J| \ge k/d$; otherwise $\ge k -
+(d-1)|J| > k/d$.
+\end{proof}
+
+\begin{lemma}[granularity]\label{lem:gran}
+For Boolean $f$ of $\F$-degree $\le d$ and $T \neq \emptyset$:
+$\vv(c_T(f)) \ge \lceil |T|/d \rceil - 1$.
+\end{lemma}
+
+\begin{proof}
+Pointwise $f = \tfrac12(1 - (-1)^f)$, and $\sum_{S \subseteq
+T}(-1)^{|T|-|S|} = 0$, so
+$c_T(f) = -\tfrac12 \sum_{s \in \F^{T}} (-1)^{|s| + f|_T(s)}$, an
+exponential sum of a degree-$\le d$ polynomial on the $T$-subcube.
+Apply Lemma~\ref{lem:ax}.
+\end{proof}
+
+\begin{lemma}[exact valuations]\label{lem:exact}
+For $\deg q \le 2$ the inner sum in the proof of
+Lemma~\ref{lem:gran} is a quadratic Gauss sum: it equals $0$ or
+$\pm 2^{|T| - r_T/2}$, where $r_T$ is the rank of the symplectic form
+$B_q(x,y) = q(x{+}y) + q(x) + q(y) + q(0)$ restricted to the
+$T$-subcube. Hence
+\[
+\vv(c_T(q)) \;=\; |T| - 1 - r_T/2 \quad \text{or} \quad \infty.
+\]
+\end{lemma}
+
+\begin{proof}
+Standard theory of quadratic exponential sums in characteristic~$2$:
+split off the radical of $B_q|_T$ (on which the affine part either
+vanishes, contributing a factor $2^{\dim\mathrm{rad}}$, or makes the
+sum vanish), and on a symplectic complement of rank $r_T$ the sum has
+modulus $2^{(|T| - r_T/2) - \dim\mathrm{rad}}\cdot
+2^{\dim\mathrm{rad}}$. The linear twist $|s|$ is absorbed into the
+affine part.
+\end{proof}
+
+The window system \eqref{eq:window} is thus a $2$-adically graded,
+rank-metric-indexed integer system: the valuation of every entry is
+determined by a restricted symplectic rank.
+
+For the full dictionary the same holds in a stronger, simpler form.
+
+\begin{lemma}[master coverage-cost lemma]\label{lem:master}
+For every $p \in \mathcal{D}_4$ and every $T \neq \emptyset$:
+$\vl(c_T(p)) \ge |T|$.
+\end{lemma}
+
+\begin{proof}
+Factor $p(z) = \prod_{j: a_j \text{ odd}} \bigl(1 - (1 -
+i^{a_j}) z_j\bigr) \cdot \prod_{V} (1 - 2 z^V)$, over the monomials
+$V$ ($|V| \le 2$) of $q$ plus the even part of $a$: every factor has
+$\la$-cost ($\vl$ of its nonconstant coefficient) at least the number
+of variables it covers ($1 \ge 1$ and $2 \ge |V|$). Expand the
+product; a term with factor set $J$ has coefficient of valuation
+$\mathrm{cost}(J) \ge |{\cup J}|$. Applying $c_T$ coordinatewise
+annihilates every term with $\cup J \not\supseteq T$
+($\sum_{s_t \in \{0,1\}} (-1)^{1 - s_t} \cdot 1 = 0$ for an uncovered
+coordinate $t \in T$), so $c_T(p) = \sum_{J : \cup J \supseteq T}
+\mathrm{coef}_J$ with every $\vl(\mathrm{coef}_J) \ge |T|$.
+\end{proof}
+
+Lemma~\ref{lem:master} re-derives Lemma~\ref{lem:gran} for $d = 2$
+(classical phases: $\vl(c_T((-1)^q)) = 2|T| - r_T \ge |T|$) and is
+the entire $2$-adic theory in one sentence: \emph{reaching a window
+costs one $\la$ per variable}.
+
+\section{Forced denominators}\label{sec:denom}
+
+\begin{theorem}[forced denominators, classical]\label{thm:vprime}
+In the normal form \eqref{eq:int}, $\vv(B) \ge \lceil n/2 \rceil -
+1$. Equivalently, every classical decomposition of $\delta_0$ has a
+coefficient with $\vv(c_i) \le -\lceil n/2 \rceil$, i.e.\ denominator
+at least $2^{\lceil n/2 \rceil}$.
+\end{theorem}
+
+\begin{proof}
+Apply the window $T = [n]$ to \eqref{eq:window}: $\sum_i a_i
+c_{[n]}(q_i) = -B(-1)^n$. By Lemma~\ref{lem:gran} with $d = 2$ every
+term on the left has $\vv \ge \lceil n/2\rceil - 1$. Use
+$\min_i\vv(c_i) = -1 - \vv(B)$.
+\end{proof}
+
+\begin{theorem}[forced denominators, full dictionary]\label{thm:vprime4}
+Every decomposition over $\mathcal{D}_4$ (coefficients WLOG in
+$\Q(i)$, normalized to $\sum a_i p_i = \beta\,\delta_0$ with $a_i \in
+\Z[i]$ not all divisible by $\la$) has $\vl(\beta) \ge n$;
+equivalently $\min_i \vl(c_i) \le -n$.
+\end{theorem}
+
+\begin{proof}
+As in Lemma~\ref{lem:normalform} (the module $\{t : tc_i \in
+\Z[i]\,\forall i\}$ is cyclic since $\Z[i]$ is a PID; $\beta \in
+\Z[i]$ by evaluation at $z = 0$). Window $T = [n]$:
+$\sum_i a_i c_{[n]}(p_i) = \pm\beta$, and every term has $\vl \ge n$
+by Lemma~\ref{lem:master}.
+\end{proof}
+
+\begin{proposition}[tightness]\label{prop:tight}
+The folklore construction (pair the coordinates; for odd $n$ tensor
+one factor $\tfrac12(1 + (-1)^{z_n})$) has coefficients with
+denominator exactly $2^{\lceil n/2\rceil}$, i.e.\
+$\vv(c_i) = -\lceil n/2 \rceil$ and $\vl(c_i) = -2\lceil n/2\rceil$.
+Theorem~\ref{thm:vprime} is therefore tight at every $n$, and
+Theorem~\ref{thm:vprime4} at every even $n$ (within $1$ for odd $n$).
+Nonclassicality changes the isolation constant ($n/3$ vs $n/2$) but
+not the $2$-adic forcing.
+\end{proposition}
+
+\section{The height--length tradeoff}\label{sec:height}
+
+\begin{theorem}[height--length tradeoff]\label{thm:height}
+In the normal form \eqref{eq:int}, with $H := \max_i |a_i|$:
+\[
+N \cdot H \;\ge\; |B| \;\ge\; 2^{\lceil n/2 \rceil - 1}.
+\]
+Over $\mathcal{D}_4$: $N \cdot 2H \ge |\beta| \ge 2^{n/2}$.
+\end{theorem}
+
+\begin{proof}
+Window $T = \{j\}$: $c_{\{j\}}(q_i) = q_i(e_j) - q_i(0) \in
+\{-1,0,1\}$, so $|B| = |\sum_i a_i c_{\{j\}}(q_i)| \le NH$; and a
+nonzero integer is at least its $2$-part, $|B| \ge 2^{\vv(B)}$, by
+Theorem~\ref{thm:vprime}. For $\mathcal{D}_4$: $|c_{\{j\}}(p_i)| \le
+2$ and $|\beta|^2 = N(\beta) \ge 2^{\vl(\beta)} \ge 2^n$.
+\end{proof}
+
+\begin{corollary}\label{cor:height}
+(a) Every decomposition with height $H \le 2^{o(n)}$ has $N \ge
+2^{n/2 - o(n)}$: the conjectured exponential lower bound holds, with
+the sharp constant, against every sub-exponential-height adversary.
+(b) Every decomposition with $N = \mathrm{poly}(n)$ has
+$H \ge 2^{\lceil n/2\rceil - 1}/\mathrm{poly}(n)$ \emph{and}
+denominators $\ge 2^{\lceil n/2 \rceil}$: small decompositions are
+exponentially unbalanced at the archimedean and $2$-adic places
+simultaneously.
+\end{corollary}
+
+Both ends of the tradeoff curve are attained: the folklore
+construction has $H = 1$, $N = 2^{\lceil n/2\rceil}$, and minimal-$N$
+solutions obtained by Cramer's rule have exponential height. We note
+that the corresponding $\ell^1$ statement is trivial for $\delta_0$
+(the folklore construction has $\|c\|_1 = 1$); the content of
+Theorem~\ref{thm:height} lives entirely in the integer normalization.
+
+\section{Minor depth and ball vanishing}\label{sec:minor}
+
+Call a decomposition \emph{minimal} if no decomposition of $\delta_0$
+with support strictly contained in $\{p_i\}$ exists; minimality
+implies the phases are linearly independent, so the window matrix
+$C = (c_T(q_i))_{T \neq \emptyset,\, i \in [N]}$ has rank $N$.
+
+\begin{theorem}[minor depth]\label{thm:minor}
+For a minimal classical decomposition, \emph{every} invertible
+$N \times N$ minor $M_R$ of $C$ (any set $R$ of $N$ windows)
+satisfies
+\[
+\vv(\det M_R) \;\ge\; \vv(B) \;\ge\; \lceil n/2 \rceil - 1 .
+\]
+\end{theorem}
+
+\begin{proof}
+The rows $R$ of \eqref{eq:window} give $M_R\, a = -B\, w_R$ with
+$w_R = ((-1)^{|T|})_{T \in R}$. Cramer at a column $j_0$ with
+$a_{j_0}$ odd: $a_{j_0} \det M_R = -B \det M_R^{(j_0 \leftarrow
+w_R)}$, and the right-hand determinant is an integer.
+\end{proof}
+
+\begin{corollary}[no light invertibility]\label{cor:light}
+If the windows in $R$ have sizes $k_1, \dots, k_N$ and $M_R$ is
+invertible, then (by Hadamard's inequality applied to
+$|{\det M_R}| \ge 2^{\vv(\det M_R)}$, using $|c_T(q)| \le
+2^{|T|-1}$):
+\[
+\sum_{i=1}^N (k_i - 1) + \tfrac{N}{2}\log_2 N \;\ge\; \lceil n/2
+\rceil - 1 .
+\]
+\end{corollary}
+
+\begin{theorem}[ball flatness]\label{thm:ball}
+Let the decomposition be minimal and suppose
+$N\bigl(k - 1 + \tfrac12\log_2 N\bigr) < \lceil n/2\rceil - 1$. Then
+there is $\mu \in \Q^N \setminus 0$ such that the nonzero function
+$h := \sum_j \mu_j (-1)^{q_j}$ is \emph{constant} on the Hamming
+ball $B(0, k)$; equivalently, $h - h(0)\cdot 1$ is a nonzero
+combination of at most $N + 1$ dictionary phases vanishing on
+$B(0,k)$.
+\end{theorem}
+
+\begin{proof}
+By Corollary~\ref{cor:light} every $N \times N$ minor on windows of
+size $1 \le |T| \le k$ vanishes (such a window set violates the
+displayed inequality), so the light-window submatrix has rank $\le
+N - 1$: some $\mu \neq 0$ has $\sum_j \mu_j c_T(q_j) = 0$ for all
+$1 \le |T| \le k$. Since $f(1_S) = \sum_{T \subseteq S} c_T(f)$,
+the function $g := \sum_j \mu_j q_j$ satisfies $g(1_S) = g(0)$
+whenever $|S| \le k$, so $h = \sum_j \mu_j - 2g$ is constant on
+$B(0,k)$, and $h \neq 0$ because the phases are linearly
+independent and $\mu \neq 0$.
+\end{proof}
+
+Small decompositions therefore carry \emph{ball-flat dependencies}:
+with $N \approx n / (4\log_2 N)$ the radius is $\approx n/2N$. These
+are Reed--Muller-coset--structured objects; ruling them out at radius
+$\omega(1)$ would give $N = \Omega(n/\log n)$ --- and provably not
+more (Section~\ref{sec:horizon}).
+
+\section{The derivative calculus and flag depletion}\label{sec:flag}
+
+For Boolean $q$ with symplectic form $B_q$, directions $u, v$, define
+$\partial_{uv} q := q + D_u q + D_v q + D_u q \cdot D_v q$ (with
+$D$ the $\F$-derivative).
+
+\begin{lemma}[second differences]\label{lem:deriv}
+As integer-valued functions, with $\Delta$ the integer difference
+operator:
+\begin{align*}
+B_q(u,v) = 1:&\quad \Delta_u \Delta_v\, q = (-1)^{\partial_{uv} q},
+&\Delta_u \Delta_v\, (-1)^q &= -2\,(-1)^{\partial_{uv} q},\\
+B_q(u,v) = 0:&\quad \Delta_u \Delta_v\, q = -2\, D_uq\, D_vq\,
+(-1)^{q},
+&\Delta_u \Delta_v\, (-1)^q &= \phantom{-}4\, D_uq\, D_vq\, (-1)^{q}.
+\end{align*}
+Moreover $\partial_{uv}$ reduces the symplectic rank by exactly $2$
+on the $(u,v)$-plane.
+\end{lemma}
+
+\begin{proof}
+For Booleans $a - b = (a \oplus b)(-1)^b$ as integers; hence
+$\Delta_v q(z) = D_v q(z)\,(-1)^{q(z)}$ up to the sign convention,
+and one further difference splits over the four values of
+$(D_u q, D_v q)$, using $D_v q(z + u) = D_v q(z) \oplus B_q(u,v)$.
+Case-checking gives the four formulas. (Verified by direct
+evaluation at $n = 2, 3, 4$; e.g.\ $q = z_1z_2 + z_3z_4$, $u = e_1$,
+$v = e_2$ gives $\partial q = z_3z_4 + z_1 + z_2$: the residual form
+is the complementary quadratic.)
+\end{proof}
+
+Differentiating $\sum a_i (-1)^{q_i} = 2B\delta_0$ at $(u,v)$ yields,
+for every direction pair, the exact \emph{derived identity}
+\[
+\sum_{B_i(u,v) = 1} a_i (-1)^{\partial q_i}
+\;-\; 2\!\!\sum_{B_i(u,v) = 0}\!\! a_i\, D_uq_i D_vq_i (-1)^{q_i}
+\;=\; -B\,(\delta_0 - \delta_u - \delta_v + \delta_{u+v}),
+\]
+a four-point signed-delta decomposition with inherited coefficients:
+one decomposition spawns $\sim 4^n$ coupled exact circuits. A flagged
+step ($B_i = 1$) costs one factor $2$ and reduces rank by $2$; an
+unflagged step costs $2^2$ and attaches a codimension-$\le 2$
+restriction indicator.
+
+\begin{theorem}[flag depletion]\label{thm:flag}
+Suppose there are pairs $(u_1,v_1), \dots, (u_k,v_k)$ with the $2k$
+vectors linearly independent, such that at every step every surviving
+phase is flagged, and after $k$ steps all phases are affine. Then
+$N \ge 2^{n - 2k}$.
+\end{theorem}
+
+\begin{proof}
+Iterating the flagged phase formula:
+$(-2)^k \sum_i a_i (-1)^{\varphi_i} = 2B \cdot (\pm\text{-signed sum
+over } 4^k \text{ points})$ with all $\varphi_i$ affine. The
+right-hand side is nonzero (the $4^k$ points are distinct by
+independence and carry coefficients $\pm 2B/2^{k} \ne 0$), so the
+left is a nonzero combination of at most $N$ distinct characters
+supported on $\le 4^k$ points; the Donoho--Stark uncertainty
+principle on $\F^n$ gives $2^n / N \le 4^k$.
+\end{proof}
+
+\begin{corollary}[coherent clusters are exponential]\label{cor:cluster}
+If all $q_i$ share one quadratic part of rank $r$ (arbitrary affine
+parts), then $N \ge 2^{n - r}$.
+\end{corollary}
+
+The folklore construction evades the hypothesis exactly as it must:
+its forms are not simultaneously flagged
+($B_{q_S}(e_1, e_2) = [\,\text{pair } 1 \in S\,]$ varies with $S$).
+
+There is also an exact criticality here: Theorem~\ref{thm:vprime}
+caps the total $2$-budget at $\sim n/2$, and depleting a rank-$n$
+form costs exactly $n/2$ flagged steps --- budget and requirement
+coincide with zero slack, a further sense in which the folklore
+construction is simultaneously extremal.
+
+\section{Deficiency normal form and cells}\label{sec:cells}
+
+Let $\Gamma$ be the (finite, exponent-$4$) group of functions
+generated by the phases of a decomposition, modulated so the
+spectrum of the coefficient function $C \colon \Gamma \to
+\mathbb{C}$ contains the trivial character, and let
+$H \le \widehat\Gamma$ be the group generated by the spectrum,
+$K := H^\perp \le \Gamma$.
+
+\begin{theorem}[normal form]\label{thm:normalform}
+$\operatorname{supp} C$ is a union of $s_Q$ full cosets of $K$, so
+$N = s_Q \cdot |K|$ exactly; on the cell
+$V = \{z : g(z) = g(0)\ \forall g \in K\}$ every element of $K$ is
+constant, and the quotient function is an exact decomposition of
+$\delta_0|_V$ with phase group $\Gamma/K$ whose spectrum generates
+the full dual (``primitive''). All subgroup-type savings thus pay
+$|K|$ per term and reduce to a primitive core on a quadratic cell.
+\end{theorem}
+
+\begin{proof}
+$C = \chi_0 \cdot u$ with $u = |\Gamma|^{-1}\sum_{\eta \in H}
+\widehat C(\chi_0 \eta)\, \eta$, a combination of $H$-characters,
+hence $K$-periodic; the rest is biduality and restriction to $V$.
+\end{proof}
+
+\begin{proposition}[cells cost linearly]\label{prop:cell}
+If the identity $\sum a_i p_i = 2B \delta_0$ holds only on a cell $V$
+cut by $\kappa$ quadrics, then $\vv(B) \ge \lceil n/2 \rceil -
+\kappa - 1$.
+\end{proposition}
+
+\begin{proof}
+Multiply by the cell indicator $1_V = 2^{-\kappa} \sum_{W}
+\pm(-1)^{g_W}$: this converts the identity into a full-cube identity
+with $N \cdot 2^\kappa$ terms and target $2^{\kappa + 1} B \delta_0$;
+apply Theorem~\ref{thm:vprime} there.
+\end{proof}
+
+Forced depth degrades linearly in $\kappa$ while the coset lift pays
+$2^{\kappa}$ in $N$: syndrome-deficiency cannot evade the $2$-adic
+rigidity.
+
+\section{The linear horizon, and open problems}\label{sec:horizon}
+
+Each result above, used alone, caps at a linear lower bound on $N$,
+and in several cases provably so:
+
+\begin{enumerate}
+\item \emph{Universal congruences are exhausted at depth $n/2$.} Any
+functional $\Phi$ with $\Phi(\text{window profile of } q) \equiv 0
+\pmod{2^M}$ for all quadratics $q$ and $\Phi(w)$ odd would force
+$\vv(B) \ge M$; since the folklore solution has $\vv(B) = \lceil n/2
+\rceil$, no such $\Phi$ exists with $M > \lceil n/2\rceil$.
+Theorem~\ref{thm:vprime} is the end of that line.
+\item \emph{The determinant pincer caps at linear.} Every $\pm1$
+$N\times N$ matrix has $\vv(\det) \ge N - 1$, so no improvement of
+minor-valuation bounds can push the Cramer pincer
+($\vv(B) \le \vv(\det M')$, $|\det M'| \le N^{N/2}$) beyond
+$N \gtrsim n/2$.
+\item \emph{Ball vanishing self-limits.} The radius in
+Theorem~\ref{thm:ball} scales as $n/2N$, so even the strongest
+conceivable impossibility theorem for ball-flat dependencies returns
+$N = \Omega(n/\log n)$.
+\item \emph{The depth--rank balance is critical}: flagged depletion
+spends exactly the depth that Theorem~\ref{thm:vprime} provides.
+\end{enumerate}
+
+This is a second-moment-free analogue of the barrier situation
+familiar from Gram-matrix methods \cite{Lab22}: one exact identity,
+probed by linear functionals, yields linear bounds. What remains is
+genuinely second-order:
+
+\begin{question}\label{q:wall}
+Do there exist, for $N = O(n)$, quadratics $q_1, \dots, q_N$ and an
+integer solution $(a, A, B)$ of \eqref{eq:int} with height
+$2^{\Theta(n)}$? Equivalently (by the results here): can the
+exponentially many independent minor congruences of
+Theorem~\ref{thm:minor} be satisfied jointly at $N = O(n)$?
+Nothing known forbids such solutions; nothing known constructs
+them; and every bound in this note is consistent-tight around
+exactly this corner.
+\end{question}
+
+\begin{question}
+Determine $N_{\min}(\delta_0)$ at $n = 5$ (folklore gives $8$; the
+methods here give $\ge 4$; the gap $\{5,6,7\}$ is a finite
+question and would calibrate the design laws of the window system).
+\end{question}
+
+\section*{Epistemic status}
+
+All results in this note were proved by hand in a single research
+campaign (August 11, 2026) recorded in the project working file, with
+the following verifications: the second-difference formulas
+(Lemma~\ref{lem:deriv}) were checked by direct evaluation at
+$n = 2, 3, 4$; tightness of Theorems~\ref{thm:vprime}
+and~\ref{thm:height} against the folklore construction was checked at
+$n \in \{1, 2, 3, 4\}$ by hand; a first version of the
+``rank-rigidity law'' conjectured during the campaign was
+\emph{refuted} by an explicit counterexample at $n = 2$ (the constant
+phase) and does not appear here. No machine verification has been
+performed; the note has not been independently refereed. The
+attribution of the conjecture named in the introduction, and the
+bibliography generally, are provisional and to be completed.
+
+\begin{thebibliography}{9}
+
+\bibitem[Ax64]{Ax64} J.~Ax, \emph{Zeroes of polynomials over finite
+fields}, Amer. J. Math. 86 (1964), 255--261.
+
+\bibitem[BBC+19]{BBCCGH19} S.~Bravyi, D.~Browne, P.~Calpin,
+E.~Campbell, D.~Gosset, M.~Howard, \emph{Simulation of quantum
+circuits by low-rank stabilizer decompositions}, Quantum 3 (2019),
+181.
+
+\bibitem[GK26]{GK26} A.~Ghasemi, S.~Kopparty, \emph{[title as
+published]}, ITCS 2026. (Blocks-of-three upper bound and
+$\Z_m$-character lower bounds; citation to be completed.)
+
+\bibitem[HC17]{HC17} M.~Howard, E.~Campbell, \emph{Application of a
+resource theory for magic states to fault-tolerant quantum
+computing}, Phys. Rev. Lett. 118 (2017), 090501.
+
+\bibitem[Lab22]{Lab22} F.~Labib, \emph{Stabilizer rank and
+higher-order Fourier analysis}, Quantum 6 (2022), 645;
+arXiv:2107.10551.
+
+\bibitem[MT24]{MT24} S.~Mehraban, M.~Tahmasbi, \emph{Quadratic lower
+bounds on the stabilizer rank: a probabilistic approach}, STOC 2024;
+arXiv:2305.10277.
+
+\end{thebibliography}
+
+\end{document}
