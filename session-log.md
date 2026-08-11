@@ -749,3 +749,24 @@ Established 2026-07-31:
   them. Next imports: MacWilliams/2-adic weight enumerators for the
   rank-graded column code; mod-2^k solution counting per window size;
   μ₄ and cell versions of V′.
+
+- SESSION 2026-08-11 (Fable 5, cont. 4) — DERIVATIVE CALCULUS
+  (certificate-attack.md §18). New machinery: exact integer second-difference
+  formulas for Boolean quadratics and their phases (Lemma ∂, four cases,
+  hand-verified at n = 2,3,4): a flagged step (B(u,v)=1) costs one factor 2
+  and kills rank 2, an unflagged step costs 4 and attaches a codim-2
+  restriction indicator — derivatives and D6 cell recursion are the same
+  operation. Derived circuits: every direction pair maps the decomposition
+  to an exact 4-point-delta identity with inherited coefficients; one
+  decomposition spawns ~4ⁿ coupled circuits feeding Part I's circuit
+  theory. ★ Theorem F (flag-depletion exclusion): if a common flag sequence
+  depletes all phases to affine in k steps, N ≥ 2^{n−2k} (Donoho–Stark on
+  the depleted character system vs the 4^k-point target). Corollary:
+  single-cluster decompositions (shared quadratic part of rank r) have
+  N ≥ 2^{n−r} unconditionally. Complementary to SS: SS = surjective branch,
+  F = flag-coherent low-rank branch; the open middle = flag-incoherent
+  deficient. Critical balance observed: V′'s depth budget (n/2) exactly
+  equals the rank-depletion requirement (n/2 steps) — zero slack, third
+  independent explanation of folklore's extremality. Next target named:
+  RANK-RIGIDITY LAW (whole odd layer must be full-rank) via mixed-path
+  bookkeeping; would collapse the window design laws' freedom at the wall.
