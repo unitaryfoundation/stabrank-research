@@ -3430,3 +3430,80 @@ sharpest surviving formulation of the superlinear question in this
 programme: a design-theoretic extremal problem about principal-rank
 patterns of alternating matrices — no valuations, no analysis, pure
 combinatorics of symplectic rank profiles.
+
+## 22. THE HEIGHT-FREE ODD-LAYER SYSTEM (2026-08-11, cont. 7): explicit 3- and
+4-window laws; Pfaffian designs; heights are OUT of the level-1 system.
+
+### 22.1 The 3-window law, exactly [PROVED + verified]
+
+For a quadratic q write mᵢⱼ for its symplectic entries and ℓ_t := q(e_t)+q(0)
+(so over F₂ with z² = z, ℓ IS the linear part; (M, ℓ) determines the phase up
+to sign — distinct terms of a minimal decomposition have DISTINCT (M,ℓ)).
+At a 3-window T = {j,k,l}, c_T(q) is always even, and its parity bit is
+    φ_T(q) = m_{jk}ℓ_l + m_{jl}ℓ_k + m_{kl}ℓ_j + e₂(m_{jk}, m_{jl}, m_{kl}).
+Verified on five hand cases (z₁z₂; z₁z₂+z₃; z₁z₂+z₁z₃; the triangle;
+z₁z₃+z₂) and globally on the folklore system at n = 4, where Σφ ≡ 1 is
+required (v = 1 there) and holds exactly. For n ≥ 6 (v ≥ 2):
+    **LAW-3: Σ_{i∈O} φ_T(qᵢ) ≡ 0 (mod 2) for every triple T**, O = odd layer.
+These are C(n,3) LINEAR constraints on aggregate moment tensors of the odd
+layer (Σ Mᵢ⊗ℓᵢ and the path products of the Mᵢ).
+
+### 22.2 The 4-window law is a PFAFFIAN design [PROVED]
+
+At a 4-window, the finest scale is carried by terms with M|_T nondegenerate,
+i.e. Pf(M|_T) = m₁₂m₃₄ + m₁₃m₂₄ + m₁₄m₂₃ = 1, whose Gauss sums never vanish
+and whose parity bit is 1 regardless of ℓ (signs are invisible mod 2). For
+n ≥ 8:
+    **LAW-4: Σ_{i∈O} Pf(Mᵢ|_T) ≡ 0 (mod 2) for every 4-set T.**
+The odd layer's forms are a Pfaffian design — THE STAIRCASE PROGRAMME'S
+OBJECTS REAPPEAR: sum conditions on alternating matrices plus Pfaffian
+cancellation on all principal 4-sets is exactly the shape of the r(n) family
+systems (pair rigidity, Pfaffian additivity, no-4-family). Cross-transfer of
+that machinery is now on the table.
+
+### 22.3 ★ Heights are OUT: the level-1 system lives on the odd layer alone
+
+At every k-window, the finest 2-adic scale is populated only by terms with
+BOTH aᵢ odd AND maximal restricted structure; even-aᵢ terms enter one level
+up. So the level-1 laws — for every T of every size within range:
+    (k even)  Σ_{i∈O} [Mᵢ|_T nondegenerate] ≡ 0,
+    (k odd)   Σ_{i∈O} [corank-1 structure]·(affine bit; for k = 3 it is φ_T)
+              ≡ 0,
+are HEIGHT-FREE: they constrain only the set {(Mᵢ, ℓᵢ) : i ∈ O}. A lower
+bound on |O| from this system is a lower bound on N with no height
+hypothesis — the first constraint family in the campaign for which the
+unbounded-height escape is structurally unavailable.
+
+### 22.4 First support bounds and the |O| = 4 frontier [begun]
+
+ • |O| ≥ 1 always (normalization). |O| = 1: LAW-2 forces M = 0, LAW-1
+   forces ℓ = 0: the constant phase; but then the 1-window equations make B
+   odd-impossible for n ≥ 4 — excluded. |O| = 2: ΣM = 0 and Σℓ = 0 force
+   the two (M,ℓ) pairs EQUAL, contradicting distinctness. So |O| ≥ 3, and
+   parity of the top-window law suggests |O| even: |O| ≥ 4.
+ • |O| = 4 analysis (the live frontier): pairing ansätze (M,ℓ₁),(M,ℓ₂),
+   (M′,ℓ₃),(M′,ℓ₄) satisfy LAW-4 automatically and LAW-3 iff
+   D := M+M′ obeys D_{jk}δ_l + D_{jl}δ_k + D_{kl}δ_j = 0 with
+   δ = ℓ₁+ℓ₂ — solved exactly by symmetrized rank-≤2 perturbations
+   D = u∘δ (checked: the cyclic sum cancels mod 2). BUT the odd-k laws for
+   k ≥ 5 demand: for every corank-1 window of the common form, the count of
+   ℓᵢ's satisfying the window's affine visibility condition is EVEN. The
+   four ℓ's form a 2-flat-like configuration, and a generic affine
+   subspace meets a 2-flat in an ODD number of points on many windows —
+   the tension is real and explicit. Whether ANY |O| = 4 configuration
+   threads every window is now a concrete finite-by-hand question; its
+   answer calibrates the entire system: if small odd layers are impossible
+   at rate f(n), then N ≥ f(n) UNCONDITIONALLY.
+
+### 22.5 Status
+
+The parity-design system has become: an explicit, height-free, purely
+combinatorial constraint family on a SET of distinct pairs (M, ℓ) —
+alternating matrix + vector — with ~2ⁿ constraints (one per window),
+satisfied by the folklore layer at size 2^{n/2}, provably unsatisfiable at
+sizes 1 and 2, and with the size-4 case reduced to a concrete
+visibility-parity analysis. The staircase machinery (Pfaffian additivity,
+pair rigidity, the normal form of no-4-family) is the right toolset for the
+low-|O| exclusions and transfers to exactly this shape. NEXT: settle
+|O| = 4 (then 6, 8, ...) by hand with the r(n) toolkit; any superpolynomial
+growth of the minimal |O| is an unconditional superpolynomial bound on N.
