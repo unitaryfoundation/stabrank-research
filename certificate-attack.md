@@ -3138,3 +3138,82 @@ vector on all subcubes — a strong self-consistency), and D6-primitivity
 excluding subgroup extremals. Natural imports: 2-adic weight enumerators /
 MacWilliams identities for the rank-graded column code; counting solutions
 mod 2^k layer by layer against the C(n,k)-many window constraints per size.
+
+## 18. THE DERIVATIVE CALCULUS ON DECOMPOSITIONS (2026-08-11, continuation 3):
+exact second-difference formulas, derived circuits, a new conditional
+exponential exclusion (Theorem F), and the critical depth–rank balance.
+
+### 18.1 Lemma ∂ (exact second-difference formulas) [PROVED]
+
+For Boolean q of F₂-degree ≤ 2, directions u, v, symplectic form B_q, define
+    ∂_{uv}q := q + D_uq + D_vq + D_uq·D_vq   (F₂; D = F₂-derivative).
+Then, as INTEGER-valued functions (Δ = integer difference):
+ (B1) if B_q(u,v) = 1:  Δ_uΔ_v q       =  (−1)^{∂_{uv}q},
+ (B0) if B_q(u,v) = 0:  Δ_uΔ_v q       =  −2·D_uq·D_vq·(−1)^{q},
+ (P1) if B_q(u,v) = 1:  Δ_uΔ_v(−1)^q   =  −2·(−1)^{∂_{uv}q},
+ (P0) if B_q(u,v) = 0:  Δ_uΔ_v(−1)^q   =  +4·D_uq·D_vq·(−1)^{q}.
+*Proof.* For Booleans a−b = (a⊕b)(−1)^b; so Δ_vq(z→) = D_vq·(−1)^{q}-type
+splits; case-check on (D_uq, D_vq) gives (B1)/(B0). For phases,
+Δ_v(−1)^q = −2D_vq(−1)^q, and one more difference splits the same way. ∎
+Verified by direct evaluation on q = z₁z₂ (n = 2), q = z₁z₂+z₂z₃ (n = 3),
+q = z₁z₂+z₃z₄ (n = 4, where ∂q = z₃z₄+z₁+z₂ shows the residual form is the
+COMPLEMENTARY quadratic: ∂ kills exactly the rank-2 piece on the (u,v)-plane).
+The costs: a flagged step (B = 1) costs one factor 2 and reduces rank by 2;
+an unflagged step (B = 0) costs 2² and attaches the indicator D_uqD_vq — which
+is a RESTRICTION to a codim-≤2 affine piece: the derivative calculus and the
+D6 cell recursion are the same operation seen from two sides.
+
+### 18.2 Derived circuits [PROVED]
+
+Differentiating Σaᵢ(−1)^{qᵢ} = 2Bδ₀ (phase-integer form) at any (u,v):
+    Σ_{Bᵢ(u,v)=1} aᵢ(−1)^{∂qᵢ}  −  2Σ_{Bᵢ(u,v)=0} aᵢD_uqᵢD_vqᵢ(−1)^{qᵢ}
+        = −B·(δ₀ − δ_u − δ_v + δ_{u+v}).
+Every direction pair yields an exact integer identity for a 4-point signed
+delta, with INHERITED coefficients, reduced-rank phases on the flagged part,
+and 2-weighted restricted phases on the unflagged part. Off the 4 points this
+is an exact circuit: all of Part I's circuit theory (super-criticality,
+thickness) applies to every derived system simultaneously — one decomposition
+spawns ~4ⁿ coupled circuits.
+
+### 18.3 ★ Theorem F (flag-depletion exclusion) [PROVED, conditional]
+
+Suppose there are pairs (u₁,v₁),…,(u_k,v_k) with {uⱼ,vⱼ} linearly independent
+(2k vectors), such that at every step j EVERY surviving phase is flagged
+(B^{(j−1)}_i(uⱼ,vⱼ) = 1), and after k steps all phases are affine. Then
+iterating (P1):
+    (−2)^k Σᵢaᵢ(−1)^{φᵢ} = 2B·(±4^k-point signed combination),  φᵢ affine.
+Grouping by distinct affine forms: a nonzero combination of ≤ N distinct
+characters supported on ≤ 4^k points; Donoho–Stark gives 2ⁿ/N ≤ 4^k:
+    **N ≥ 2^{n−2k}.**
+(Nonvacuity of the RHS: the 4^k points are distinct by independence and carry
+coefficients ±2B/2^k ≠ 0.) Corollaries:
+ (a) k = 0: character decompositions need N = 2ⁿ (known ✓ SS-surjective case).
+ (b) **Single-cluster exclusion:** if all qᵢ share one quadratic part of rank
+     r (arbitrary affine parts), flags are automatically common and k = r/2
+     depletes: N ≥ 2^{n−r}. Pure clusters are exponentially expensive,
+     unconditionally — the integral form of the Part-I cluster-branch bound,
+     and it extends to UNEQUAL quadratic parts whenever a common depleting
+     flag sequence exists.
+ (c) Folklore evades the hypothesis exactly as it must: its terms' forms
+     B_{q_S}(e₁,e₂) = [pair 1 ∈ S] are not simultaneously flagged. Theorem F
+     is a genuine new conditional exponential bound COMPLEMENTARY to SS:
+     SS covers syndrome-surjective systems, F covers flag-coherent low-rank
+     systems; the open middle is flag-INcoherent, syndrome-deficient.
+
+### 18.4 The critical depth–rank balance [observation, proved constraints]
+
+Each flagged derivative buys rank−2 at 2-cost 1; Theorem V′ caps the total
+2-budget at v ≈ n/2; full depletion of a rank-n form needs exactly n/2 steps.
+The budget and the requirement COINCIDE exactly: the system is critically
+balanced, with zero slack — a second structural explanation (after V′/H
+tightness) of why the 2^{n/2} folklore construction sits precisely on every
+extremal line at once. Consequence worth pursuing (next session's target, the
+RANK-RIGIDITY LAW): odd-coefficient terms cannot afford ANY rank deficit —
+a term of rank n − 2s reaches affine s steps early, and the surviving depth
+must be spent as class-sum 2-divisibility on its character class (the §17.2
+parity laws are the first shadow of this). Making the mixed-path bookkeeping
+(flags + restrictions + carries) rigorous would upgrade 16.4(b) from "one
+full-rank term exists" to "the whole odd layer is full-rank" — and a
+rank-rigid odd layer is exactly the regime where the window design laws have
+the fewest degrees of freedom. That is the sharpest concrete path to the wall
+that the calculus has exposed.
