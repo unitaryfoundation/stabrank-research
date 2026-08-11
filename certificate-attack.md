@@ -3568,3 +3568,87 @@ sane continuations: (i) an independent verification pass over §§15–23;
 tools; (iii) small-n calibration (N_min at n = 5) to test whether the
 wall is even tight at accessible sizes; (iv) rest the problem and let the
 new formulations breathe.
+
+## 24. ★★★ THE SQUARING DICHOTOMY (2026-08-11, cont. 9): second-order at last.
+δ₀² = δ₀ turns every decomposition into an idempotency-or-circuit dichotomy;
+the idempotent branch is solved SHARPLY via the Veronese variety.
+
+### 24.1 Setup: the convolution square [exact]
+
+Classical case. Let V := {polynomials of deg ≤ 2, zero constant term},
+dim V = D = n + C(n,2); phases φ_q := (−1)^q multiply EXACTLY:
+φ_qφ_{q'} = φ_{q+q'} (signs absorbed into coefficients, so a: V → Z is the
+signed integer coefficient function, supp a = A, |A| = N, and
+f := Σ_v a(v)φ_v = 2Bδ₀). Since δ₀² = δ₀: f² = 2B·f, and expanding,
+    Σ_u (a★a)(u)·φ_u = 2B Σ_u a(u)·φ_u   (★ = convolution on the group V).
+Define c := a★a − 2B·a : V → Z, supported on (A+A) ∪ A (≤ N(N+3)/2 points).
+Then Σ_u c(u)φ_u = 0 identically on F₂ⁿ.
+
+### 24.2 ★★★ Theorem SQ (squaring dichotomy) [PROVED]
+
+Every exact classical decomposition satisfies exactly one of:
+ (i) IDEMPOTENT BRANCH: c ≡ 0, i.e. a★a = 2B·a exactly on V. Then
+     e := a/2B satisfies e★e = e, so ê(ξ) ∈ {0,1} for every ξ ∈ V̂:
+     ê = 1_Ξ for a set Ξ ⊆ V̂, and the evaluation computation
+         Σ_{q∈V}(−1)^{⟨ξ,q⟩ + q(z)} = |V|·[ξ = ev_z]
+     (both exponents are linear in q) gives f = 2B·[ev_z ∈ Ξ]. Hence
+     f = 2Bδ₀ ⟺ **Ξ meets the evaluation (Veronese) variety
+     {ev_z : z ∈ F₂ⁿ} ⊆ V̂ exactly in ev₀ = 0.**
+ (ii) CIRCUIT BRANCH: c ≠ 0 is a nonzero exact integer circuit among
+     quadratic phases, supported INSIDE THE PRODUCT CLOUD A+A of the
+     decomposition itself, with coefficients determined by a.
+
+### 24.3 ★★★ The idempotent branch is solved at the sharp exponent [PROVED
+for subgroup spectra; general case reduced to sparse-Boolean structure]
+
+Subgroup case: Ξ = W a subgroup avoiding the punctured Veronese. Writing
+W = {ξ : ⟨ξ, g_i⟩ = 0, i ≤ c} for quadratics g₁..g_c, the avoidance
+condition W ∩ {ev_z : z ≠ 0} = ∅ says exactly: no z ≠ 0 has g₁(z) = … =
+g_c(z) = 0 — **the g_i ISOLATE 0**. By Chevalley–Warning c ≥ n/2, and then
+    N = |supp 1̂_W| = |W^⊥| = |⟨g₁..g_c⟩| = 2^c ≥ 2^{⌈n/2⌉},
+with equality achieved: the pairing quadratics g_j = z_{2j−1}+z_{2j}+
+z_{2j−1}z_{2j} isolate 0 with c = ⌈n/2⌉, and the resulting idempotent IS
+the folklore construction (support = the subspace they span, constant
+|coefficients| — exactly its known structure). So in the idempotent branch
+with subgroup spectrum, **Hatami's bound N ≥ 2^{⌈n/2⌉} holds SHARPLY, and
+the extremal object is forced to be the folklore construction's shape:
+minimum isolating systems ↔ maximal Veronese-avoiding subgroups.**
+General Ξ: 1_Ξ is a BOOLEAN function on V̂ with Fourier sparsity N; the
+structure theory of Fourier-sparse Boolean functions (Sanyal-type /
+sparsity ⟹ coset-structure results) is the one external input needed to
+force the general case to the subgroup case — next session's target, with
+citeable literature.
+
+### 24.4 The circuit branch: first structure [PROVED]
+
+ (a) Mod 2: 2Ba ≡ 0 and (a★a) ≡ (a mod 2)★(a mod 2), so
+     **c ≡ 1_O ★ 1_O (mod 2)** — the circuit's odd part is the
+     representation-parity function of the ODD LAYER's sumset. The §23
+     common-M escape has O+O affine: its circuit is odd-supported on
+     characters, which are linearly independent — the escape must pay
+     with even-layer/deeper structure to build c at all.
+ (b) Super-criticality (§6l.1) applied to c: the participants lie in
+     A+A (≤ N² elements), so some two participants are within twisted
+     rank 4log₂N — re-deriving thickness (Theorem T) from the square,
+     and now with the circuit's coefficients pinned to a.
+ (c) Consequence of the dichotomy: **beating 2^{⌈n/2⌉} REQUIRES the
+     decomposition's own product cloud to carry a nonzero exact circuit
+     with prescribed coefficients a★a − 2Ba.** Hatami's conjecture is
+     equivalent (given 24.3's general case) to: no small product cloud
+     carries its own circuit. The wall is no longer a free integer
+     system: it is self-referential — the obstruction must be built
+     from the solution's own sumset.
+
+### 24.5 Why this is different from everything before it
+
+Every prior mechanism (Parts VI–§23) probed the identity with LINEAR
+functionals and was capped by the 2-adic budget. Theorem SQ uses the
+identity's MULTIPLICATIVE self-consistency (δ² = δ) — second-order,
+budget-free, and it splits the problem into a branch solved at the sharp
+exponent and a branch that is a single new object (self-supported
+circuits). The barrier theorems of §§20–21 do not apply to it. NEXT:
+(1) close the general idempotent branch via sparse-Boolean structure;
+(2) attack self-supported circuits with the circuit theory of Part I
+(double covering, ball factorization, constructible super-criticality)
+plus the 2-adic pinning of c; (3) the μ₄ version (signs/torsor
+bookkeeping: φφ' = ±φ'' — the sign character is itself Veronese-linear).
