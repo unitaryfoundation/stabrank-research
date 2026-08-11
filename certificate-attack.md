@@ -3217,3 +3217,65 @@ full-rank term exists" to "the whole odd layer is full-rank" — and a
 rank-rigid odd layer is exactly the regime where the window design laws have
 the fewest degrees of freedom. That is the sharpest concrete path to the wall
 that the calculus has exposed.
+
+## 19. UNIFORMITY SESSION (2026-08-11, continuation 4): the master coverage-cost
+lemma; V′ and H extended to the full nonclassical dictionary with the SAME
+constants; the rank-rigidity law corrected by counterexample.
+
+### 19.1 ★ Master Lemma (coverage-cost) [PROVED — one lemma under everything]
+
+Write any μ₄ quadratic phase as a product of elementary factors:
+    p(z) = Π_{j∈L₁}(1 − (1−i^{a_j})z_j) · Π_{V}(1 − 2 z^V)   (|V| ≤ 2),
+(depth-one linear factors: cost v_λ = 1, cover 1 variable; classical
+linear/quadratic factors: cost 2, cover ≤ 2 variables — in every case
+COST ≥ COVERAGE). Expanding the product and applying the window functional,
+the subcube Möbius sum annihilates every expansion term whose variable set
+does not CONTAIN T (computed coordinatewise: Σ_{s_t}(−1)^{1−s_t}[...] = 0
+unless t is covered), leaving
+    c_T(p) = Σ_{J : ∪J ⊇ T} coef_J,   v_λ(coef_J) = cost(J) ≥ |∪J| ≥ |T|.
+Hence  **v_λ(c_T(p)) ≥ |T| for every μ₄ quadratic phase and every window T.**
+Checks: p = i^z, T = {1}: c = i−1, v_λ = 1 = |T| ✓; p = (−1)^{z₁z₂},
+T = {1,2}: c = −2, v_λ = 2 = |T| ✓ (equality at classical full rank:
+v_λ = 2|T| − r). This single bound re-derives G1/G2 (classical granularity)
+and is exactly the statement "reaching a window costs one λ per variable".
+
+### 19.2 ★★ Theorems V′₄ and H₄ (full-dictionary versions, same constants) [PROVED]
+
+Normalize a μ₄-dictionary decomposition of δ₀ over Q(i) (linear-system
+argument as in §16.1; coefficients WLOG in Q(i)) to Σᵢaᵢpᵢ = 2Bδ₀ with
+aᵢ ∈ Z[i], not all ≡ 0 mod λ, B ∈ Z[i]∖0.
+ • **V′₄:** window T = [n] plus the Master Lemma: v_λ(2B) ≥ n, i.e.
+   v_λ(B) ≥ n − 2 — the SAME n/2-order forced denominators as the classical
+   case (v_λ = 2v₂ on rationals). Nonclassicality changes the isolation
+   constant (n/3 vs n/2, CW-nc) but does NOT weaken the 2-adic forcing:
+   the λ-adic invariant is dictionary-uniform.
+ • **H₄:** window T = {j}: |c_{{j}}(pᵢ)| ≤ 2, so N·H ≥ |B|/2 ≥ 2^{n/2−O(1)}
+   with H := max|aᵢ| — bounded-height nonclassical decompositions of δ are
+   exponentially long, unconditionally.
+Consequence: the invariant now covers the ACTUAL QUP dictionary (Hatami's
+setting, the frank₃ dictionary of this programme), not a classical toy: every
+sub-exponential-length decomposition of the AND-phase delta, classical or
+nonclassical, must carry exponential heights AND exponential λ-denominators.
+Calibration: the 2-qubit-block construction (rate 3^{1/2}) has coefficients
+(1±i)/4 with v_λ = −7 at n = 2 — deeper than classical (−4), consistent with
+uniform forcing.
+
+### 19.3 Rank-rigidity law: COUNTEREXAMPLE and correction [honest negative]
+
+The §18.4 target ("every odd-coefficient term is full-rank") is FALSE as
+stated: at n = 2, δ₀ = ½(1 + (−1)^{z₁+z₂+z₁z₂}) has the CONSTANT phase
+(rank 0) with odd normalized coefficient. Diagnosis: the constant is
+INVISIBLE at every window T ≠ ∅ (its Gauss sums vanish: c_T(1) = 0), so the
+window design laws never see it. The corrected surviving statement is the
+visibility-restricted law (§17.2(ii) as stated, now understood as sharp):
+    at every window, among the VISIBLE terms (nonvanishing compatible Gauss
+    sum), the minimal-level set has even parity unless the level equals
+    v₂(B) — and low-rank terms escape only by invisibility, which for a
+    nonconstant phase fails on the windows inside its compatibility support.
+So the rigidity question becomes quantitative: how much odd-coefficient,
+low-rank, PARTIALLY VISIBLE mass can the design laws tolerate? The n = 2
+example shows: at least constants. Whether anything between constants and
+full rank survives is the sharpened open question (visibility-weighted
+window counting), and it is the right next lever together with the cell
+version of the Master Lemma (windows adapted to D6 cells, which are not
+subcubes — genuinely new bookkeeping needed).
