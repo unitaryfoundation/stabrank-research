@@ -3279,3 +3279,75 @@ full rank survives is the sharpened open question (visibility-weighted
 window counting), and it is the right next lever together with the cell
 version of the Master Lemma (windows adapted to D6 cells, which are not
 subcubes — genuinely new bookkeeping needed).
+
+## 20. MINOR DEPTH AND BALL VANISHING (2026-08-11, continuation 5): three new
+theorems; every first-order use of the window system provably caps at linear.
+
+### 20.1 ★★ Theorem M (minor depth) [PROVED]
+
+Let the decomposition be minimal (phases linearly independent, §6f), so the
+window matrix C = (c_T(qᵢ)) has rank N. Then EVERY invertible N×N minor M_R
+of C (any N windows R) satisfies
+    v₂(det M_R) ≥ v₂(2B) ≥ ⌈n/2⌉.
+*Proof.* The rows R give M_R·a = 2B·w_R; Cramer at a column j₀ with a_{j₀}
+odd: a_{j₀}·det M_R = 2B·det(M_R^{j₀←w_R}), and the right determinant is an
+integer. ∎
+This strengthens the §16.4(c) pincer from one determinant to ALL of them:
+the entire window matrix of a small decomposition is 2-adically deep at rank
+N. Archimedean consequence (product formula per minor): any N windows of
+sizes k₁..k_N carrying an invertible minor satisfy
+    Σᵢkᵢ + (N/2)log₂N ≥ n/2 − O(N)
+— invertibility is impossible using only light windows.
+
+### 20.2 ★★ Theorem BV (ball-vanishing dependency) [PROVED]
+
+If N(k + log₂N) < n/2 then all N-minors on windows of size ≤ k vanish, so the
+light-window data has rank ≤ N−1: there is μ ∈ Q^N ∖ 0 with Σⱼμⱼc_T(qⱼ) = 0
+for all |T| ≤ k. Since h(1_S) = Σ_{T⊆S}c_T(h), the function
+h := Σⱼμⱼ(−1)^{qⱼ} (nonzero by minimality) VANISHES ON THE HAMMING BALL
+B(0, k). Taking k = ⌊n/(2N)⌋ − ⌈log₂N⌉:
+    **every minimal decomposition with N ≲ n/(4log₂N) terms forces a nonzero
+    rational combination of its phases vanishing on a Hamming ball of radius
+    ≈ n/(2N).**
+A brand-new necessary condition: small decompositions carry ball-flat
+dependencies. Contrapositive: if quadratic-phase combinations cannot vanish
+on radius-ω(1) balls with few terms, then N ≳ n/log n. Connections: ball
+vanishing = Reed–Muller coset weight structure; also the same shape as the
+staircase annihilator systems (r(n) programme) — machinery exists on both
+sides.
+
+### 20.3 Theorem V′_cell (cells cost linearly) [PROVED — the un-restriction trick]
+
+If the identity Σaᵢpᵢ = 2Bδ_{x₀} holds only ON A CELL V cut by κ quadrics
+g₁..g_κ (the D6 primitive core), multiply by the cell indicator
+1_V = 2^{−κ}Σ_{W⊆[κ]}±(−1)^{g_W}: this converts it into a FULL-CUBE identity
+with N·2^κ terms and target 2^{κ+1}Bδ_{x₀}. Applying V′ there:
+    v₂(B) ≥ ⌈n/2⌉ − κ − 1.
+Forced depth degrades only LINEARLY in the number of cutting quadrics, while
+the D6 coset lift pays |K| ≥ 2^κ in N per term — so the λ-adic forcing
+composes with the deficiency normal form: syndrome-deficiency cannot evade it
+unless κ ≈ n/2, at which point the lift cost is itself exponential. (Theorem
+H needed no cell version: it already applies to arbitrary decompositions.)
+
+### 20.4 The multilinear-extension identity, and an honest meta-theorem
+
+The window system is exactly the polynomial identity Σᵢaᵢp̃ᵢ(x) = 2BΠ(1−xᵢ)
+of multilinear extensions over Z — so window rows exhaust ALL linear
+functionals; along the diagonal it is the noise-curve identity
+Σᵢaᵢ·E[(−1)^{qᵢ(Z_t)}] = 2B(1−t)ⁿ (Bernoulli(t) inputs), whose t = ½ point
+is the bias identity Σaᵢ·bias(qᵢ) = B/2^{n−1}.
+
+META-OBSERVATION (the linear horizon). Every FIRST-ORDER use of the window
+system proved today and before — single window (V′/V′₄), single row + height
+(H/H₄), single Cramer (pincer), all-minors depth (M), light-window rank (BV),
+flag depletion (F), derived circuits — caps at N = Θ(n/polylog) or is
+conditional, each for its own structural reason (±1-determinant floor,
+1/N-radius shrinkage, criticality of the depth–rank balance). This is the
+window-system analogue of method-ceiling.md's low-degree ceiling for r(n):
+first-order/linear-functional extraction from ONE exact identity yields
+linear bounds, provably in several cases. The superlinear question is now
+cleanly: extract SECOND-ORDER information — many minors' simultaneous depth
+(Theorem M gives exponentially many independent congruences: exploited so
+far only one at a time), or the joint solvability of the design laws across
+all windows. That is a counting problem over an explicitly presented integer
+system, no longer an analytic one.
