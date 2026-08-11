@@ -700,3 +700,29 @@ Established 2026-07-31:
   Levers identified for superlinear: (λ1) count the FULL vanishing hierarchy
   at layers 1..V−1 against digit freedoms (Theorem V uses only the top
   layer); (λ2) prove the cell version so it composes with the D6 recursion.
+
+- SESSION 2026-08-11 (Fable 5, cont. 2) — HIERARCHY COUNTED, THEOREM V
+  UPGRADED TO LINEAR AND TIGHT (certificate-attack.md §16). Lever (λ1)
+  executed in the classical case via the linearization (−1)^q = 1 − 2q:
+  a decomposition is an INTEGER identity Σaᵢqᵢ = A − Bδ₀, and applying
+  multilinear-coefficient functionals gives the window system (W_T) over
+  all T ⊆ [n] — the whole λ-adic hierarchy in one line. Granularity lemmas:
+  3-line self-contained proof of Ax-over-F₂ (product expansion (1−2s^U));
+  exact valuations v₂(c_T(q)) = |T| − 1 − r_T/2 with r_T the restricted
+  symplectic rank — the rank metric returns, 2-adically graded over all
+  windows. ★★★ Theorem V′: v₂(B) ≥ ⌈n/2⌉ − 1, i.e. every classical
+  decomposition of δ₀ has a coefficient with denominator ≥ 2^{⌈n/2⌉} —
+  TIGHT AT EVERY n (folklore attains it exactly). The forced-denominator
+  question is CLOSED; §15's Theorem V (log) superseded. Corollaries:
+  integer ℓ¹ mass ≥ 2^{n/2−1} after clearing denominators (the exact
+  integral sign-problem statement); every minimal-denominator decomposition
+  contains a full-rank quadratic (parity at T = [n]); local–global pincer
+  (Cramer + "a nonzero integer's 2-part is at most its size" + Hadamard)
+  gives a third, independent N ≥ Ω(n/log n). Honest ceilings: the
+  single-determinant pincer caps at linear (±1 dets always have
+  v₂ ≥ N−1); the superlinear residue is now the LATTICE-REACH question
+  (LAT): can N rank-graded quadratic Möbius columns 2-adically reach the
+  all-±1 vector at depth n/2 with N = O(n)? Known realizations only at
+  N = 2^{n/2} (subgroup/Sylvester); natural imports: 2-adic weight
+  enumerators/MacWilliams; composes with D6 (primitivity excludes the
+  known extremals). Pending: μ₄ and cell versions of V′.
