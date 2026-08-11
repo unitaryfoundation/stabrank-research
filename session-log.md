@@ -726,3 +726,26 @@ Established 2026-07-31:
   N = 2^{n/2} (subgroup/Sylvester); natural imports: 2-adic weight
   enumerators/MacWilliams; composes with D6 (primitivity excludes the
   known extremals). Pending: μ₄ and cell versions of V′.
+
+- SESSION 2026-08-11 (Fable 5, cont. 3) — (LAT) SIEGE (certificate-attack.md
+  §17). ★★ Theorem H (height–length tradeoff): in the normalized integer
+  form, N·max|aᵢ| ≥ |B| ≥ 2^{⌈n/2⌉−1} — one line from V′ + a singleton
+  window + "a nonzero integer is at least its 2-part". TIGHT AT BOTH ENDS
+  (folklore: H=1, N=2^{n/2}; Cramer: small N, exponential H). So:
+  bounded-height decompositions of δ are exponentially long UNCONDITIONALLY
+  (Hatami with the sharp constant against every 2^{o(n)}-height adversary),
+  and small decompositions are doubly monstrous — exponential heights AND
+  exponential denominators, the two-place squeeze proved. Design laws: 
+  covering (cheap — complete-graph quadratic covers everything); min-level
+  parity (rank-design pairing at every window); restriction laws (same
+  integer vector solves δ on every 0-subcube; every 1-restriction is an
+  integer circuit ⟹ super-criticality ⟹ clustering at scale 2log N in
+  every off-restriction — Theorem T re-derived integrally). Proved meta:
+  universal congruences are EXHAUSTED at depth n/2 (folklore blocks
+  anything deeper), so superlinear needs solution-coupled depth; pincer
+  conversion: any forced-depth h(N) > (N/2)log₂N at N = Õ(n) ⟹
+  superlinear. THE WALL, FINAL FORM: rule out integer window-solutions
+  with N = O(n) and height 2^{Θ(n)} — nothing known forbids or constructs
+  them. Next imports: MacWilliams/2-adic weight enumerators for the
+  rank-graded column code; mod-2^k solution counting per window size;
+  μ₄ and cell versions of V′.
