@@ -3507,3 +3507,64 @@ pair rigidity, the normal form of no-4-family) is the right toolset for the
 low-|O| exclusions and transfers to exactly this shape. NEXT: settle
 |O| = 4 (then 6, 8, ...) by hand with the r(n) toolkit; any superpolynomial
 growth of the minimal |O| is an unconditional superpolynomial bound on N.
+
+## 23. THE |O| = 4 TEST: SETTLED, NEGATIVELY (2026-08-11, cont. 8) — the
+common-M escape; precision fix to §22; honest reassessment of the route.
+
+### 23.1 Precision fix to §22.3 (odd-window visibility bit)
+
+The general odd-k level-1 law reads: at a corank-1 window T with radical
+generator ρ = ρ_T(M), the term contributes iff |ρ| + q(ρ) = 0 over F₂,
+where q(ρ) = Σ_{edges}ρ_jρ_k + ℓ·ρ INCLUDES the quadratic self-evaluation
+(not just the affine pairing; my §22.4 tension analysis used the imprecise
+form). Verified against the exact k = 3 formula on all three edge patterns:
+single edge (ρ = e_l: bit = ℓ_l ✓), path (ρ = e_k + e_l: bit = 1 + ℓ_k +
+ℓ_l ✓), triangle (ρ = 1: bit = Σℓ + 1 ✓, catching a sign error in the
+radical computation en route — the triangle IS visible at ℓ = 0).
+
+### 23.2 ★ The common-M escape [PROVED]: |O| = 4 satisfies the entire
+level-1 system
+
+Take M₁ = M₂ = M₃ = M₄ = M arbitrary, and any distinct ℓ₁, ℓ₂, ℓ₃,
+ℓ₄ := ℓ₁+ℓ₂+ℓ₃ (a cluster: four phases sharing one quadratic part). Then:
+ • LAW-1/2: Σℓᵢ = 0, ΣMᵢ = 4M = 0 ✓.
+ • All even-k laws: Σᵢ Pf(Mᵢ|_T) = 4Pf = 0 ✓ automatically.
+ • All odd-k laws: at a corank-1 window with radical ρ, the four bits are
+   [c(T) + ℓᵢ·ρ = 0] with c(T) common; since Σᵢ(ℓᵢ·ρ) = (Σℓᵢ)·ρ = 0, the
+   four values ℓᵢ·ρ have even weight, so the count of any fixed value is
+   0, 2, or 4 — EVEN, for every window, automatically. ✓
+So the height-free level-1 system ADMITS |O| = 4. The hoped-for
+superpolynomial growth of the minimal odd layer is dead at level 1: the
+route caps at |O| ≥ 4 (with |O| ∈ {1,2} still excluded, §22.4). The
+staircase-transfer plan is moot for level 1 (the design constraints are
+satisfiable by clusters, which trivialize every Pfaffian condition).
+
+### 23.3 What survives, and the reconvergence to linear
+
+The common-M escape is a CLUSTER, so the burden moves to the level-coupled
+system: level-2 laws (mod 4, involving carry parities e₂ of the level-1
+bits and the weight-1 layer) constrain the escape configuration, heights
+re-entering only through the 2-adic weight filtration of the aᵢ. Assessment
+(not a proof, but forced by the budget cap of §21.1): the level-coupled
+hierarchy has ~v ≤ Õ(N) levels; even if every level forces a fresh
+cluster-or-4-terms dichotomy, the yield is N = Ω(v) = Ω(n) — LINEAR. Every
+route opened today, including the height-free design, ultimately meters the
+single identity through its 2-adic budget, which is Θ(n) on the target
+side. This is now understood as structural, not bad luck.
+
+### 23.4 Honest status of the campaign (end of 2026-08-11)
+
+Banked and tight: V′/V′₄, H/H₄, M, BV, F, D6 + cells, budget cap, the
+window design laws with their exact 3-/4-window forms, and today's
+closure of the level-1 design route. Every mechanism is now either
+(a) proved tight at linear, or (b) proved to reduce to the standing wall:
+integer window-solutions with N = O(n), H = 2^{Θ(n)} — equivalently the
+level-coupled parity hierarchy at unbounded weight depth. No known
+mathematics crosses that wall today; the campaign's contribution is that
+the wall is now exactly localized, with tight structures on every
+approach to it, and a publishable note of intermediate theorems. The
+sane continuations: (i) an independent verification pass over §§15–23;
+(ii) the thick-subgroup/deficiency branch (Part III) with the new 2-adic
+tools; (iii) small-n calibration (N_min at n = 5) to test whether the
+wall is even tight at accessible sizes; (iv) rest the problem and let the
+new formulations breathe.
