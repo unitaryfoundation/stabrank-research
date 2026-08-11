@@ -846,3 +846,25 @@ Established 2026-07-31:
   alternating matrices; folklore satisfies them at N = 2^{n/2}; the
   superlinear question = can N = O(n) thread them all. Pure combinatorics
   of symplectic rank profiles; the budget cap does not apply to it.
+
+- SESSION 2026-08-11 (Fable 5, cont. 9) — HEIGHT-FREE ODD-LAYER SYSTEM
+  (certificate-attack.md §22). The parity-design laws made fully explicit
+  at 3- and 4-windows. LAW-3: the parity bit of c_T(q) at a triple is
+  φ_T = Σ m_{jk}ℓ_l + e₂(edges) — derived, verified on five hand cases
+  AND globally on folklore at n = 4 (where Σφ ≡ 1 is required since v = 1,
+  and holds). LAW-4: the finest 4-window scale is carried exactly by
+  terms with Pf(M|_T) = 1, sign-blind mod 2: the odd layer is a PFAFFIAN
+  DESIGN — the staircase programme's objects reappear inside the frank
+  programme (sum conditions + principal-Pfaffian cancellation = the r(n)
+  family shape; pair rigidity / Pfaffian additivity / no-4-family
+  machinery transfers). ★ KEY STRUCTURAL FACT: the level-1 laws at every
+  window are HEIGHT-FREE — only odd-coefficient terms populate the finest
+  scale, so the system constrains the set of distinct pairs (Mᵢ, ℓᵢ) of
+  the odd layer alone: a lower bound on minimal |O| is an UNCONDITIONAL
+  lower bound on N, with no height escape. First exclusions: |O| = 1, 2
+  impossible (distinctness vs Σℓ = ΣM = 0); |O| = 4 reduced to a concrete
+  visibility-parity question (pairing ansatz solves LAW-3 via D = u∘δ
+  perturbations but the odd-k ≥ 5 visibility parities put a 2-flat of
+  ℓ's against generic affine subspaces — explicit tension). NEXT: settle
+  |O| = 4, 6, 8 by hand with the staircase toolkit; superpolynomial
+  minimal-|O| growth = the unconditional superpolynomial bound.
