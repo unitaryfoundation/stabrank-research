@@ -790,3 +790,27 @@ Established 2026-07-31:
   laws tolerate (constants yes; anything between constants and full rank?).
   Next levers: visibility-weighted window counting; cell version of the
   Master Lemma (D6 cells are not subcubes — new bookkeeping).
+
+- SESSION 2026-08-11 (Fable 5, cont. 6) — MINORS, BALLS, CELLS
+  (certificate-attack.md §20). ★★ Theorem M (minor depth): for minimal
+  systems EVERY invertible N×N minor of the window matrix is divisible by
+  2^{⌈n/2⌉} (Cramer at an odd coefficient) — the pincer upgraded from one
+  determinant to all of them; corollary: invertibility is impossible on
+  light windows (Σ sizes ≥ n/2 − Õ(N)). ★★ Theorem BV (ball vanishing):
+  N ≲ n/(4log N) forces the light-window data to be rank-deficient, hence
+  a nonzero rational combination of the phases VANISHING ON A HAMMING BALL
+  of radius ≈ n/(2N) — a brand-new necessary condition on small
+  decompositions (Reed–Muller coset / staircase-annihilator shaped).
+  ★ Theorem V′_cell via the un-restriction trick (multiply by the cell
+  indicator, apply V′ on the full cube): cells cut by κ quadrics lose only
+  κ + 1 in forced depth, so the λ-adic forcing composes with the D6
+  deficiency recursion (lift cost 2^κ vs depth cost κ — deficiency cannot
+  evade). Multilinear/noise-curve identity recorded (windows = all linear
+  functionals; bias identity at t = ½). META (the linear horizon): every
+  first-order extraction from the window system — V′, H, pincer, M, BV, F —
+  caps at Θ(n/polylog), each provably for its own reason (±1-det floor,
+  1/N-radius shrinkage, depth–rank criticality): the window-system
+  analogue of method-ceiling.md. Superlinear = second-order counting: use
+  the exponentially many independent minor congruences of Theorem M
+  jointly, or the joint solvability of the design laws. The problem is now
+  a counting question over an explicit integer system, not analysis.
