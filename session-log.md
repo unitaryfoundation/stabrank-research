@@ -1056,3 +1056,26 @@ Established 2026-07-31:
   load-bearing: if failures must surface at depth 1, engagement counting
   opens; if not, CERT-FIBER generalizes layer-by-layer up the filtration.
   No N-bound moved; honest status recorded.
+
+- SESSION 2026-08-12 (Fable 5, cont. 6) — DEEP HIDING SETTLED, AGAINST US
+  (certificate-attack.md §32). Erratum first: I² = I in the semisimple
+  group algebra (every ideal idempotent — §31.4's "I-adic order" was
+  wrong; the correct object is the variety filtration J_k; CERT-FIBER
+  unaffected; depth ≥ 2 ⟺ twisted-circuit multipliers, proved). ★★
+  Theorem DH: deep hiding EXISTS at every depth — a := a₀ + t·w with
+  w ∈ J_k∖0 and generic integer t is a decomposition whose canonical
+  circuit ĉ = ŵ_t(2â₀ + ŵ_t − 2B) vanishes on the whole depth-≤k region
+  yet is nonzero. Consequences: "failures surface at depth 1" is FALSE;
+  engagement counting is closed as a route (Φ-abundance gives no
+  depth-N coupling — avoiding depth-≤k costs nothing); the
+  fiber-geometry programme describes the solution fiber a₀ + I, on
+  which all depths occur — minimal N is invisible to depth
+  stratification alone. END-OF-CAMPAIGN ASSESSMENT: proved-closed this
+  campaign: linear-functional/2-adic budgets, level-1 designs, raw
+  lattice moments, engagement/depth counting. Proved-solved: branch (i)
+  at Ω̃(n²), subgroup sharp, clusters, flags, low-rank profiles.
+  Standing: (α) the certificate lemma enriched with the zero-one
+  failure geometry (Φ abundant, integrally separated, mass-pinned);
+  (β) extraction bookkeeping with the exponential leaf waiting.
+  Recommendation recorded: consolidate §§24–32 into the note, then a
+  dedicated multi-session assault on (α).
