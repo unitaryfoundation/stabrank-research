@@ -4564,3 +4564,43 @@ stated with their field; cross-field comparisons need the ramification
 index. The criticality pattern sharpens: in the RIGHT field the magic
 state sits at exactly HALF the dictionary floor — the slack that powers
 MD/Hχ.
+
+## 39. ALGORITHMIC PAYOFFS OF THE TOOLKIT (2026-08-12, survey; owner question)
+
+Four candidate algorithm families, ranked by immediacy; none developed yet.
+
+(A) SEARCH PRUNING FOR EXACT-DECOMPOSITION HUNTING [immediately practical].
+The forced-denominator theorems FIX the 2-adic shape of coefficients in
+advance (search over a/2^v with v known, not over Q); the level-1 design
+laws (height-free!) are poly-time necessary conditions per window — sample
+windows to prune candidate supports; window-matrix rank + Smith tests
+prune further. Directly retrofittable to this repo's own machine campaigns
+(the frank₃(F₄) census's 32^4/32^5 lift spaces would have shrunk by the
+V′-shape constraint). Deliverable shape: a pruned enumeration/SAT pipeline.
+
+(B) A RESOURCE FRONTIER FOR EXACT STRONG SIMULATION [cost-model theorem].
+Hχ in log form: log₂N + log₂H̃ ≥ n/4 for full-support stabilizer
+decompositions of T^⊗n — terms and coefficient precision are exchangeable
+resources with a proven floor on their product; the 2-adic folding engine
+is a preprocessing transform trading precision against cell-branching.
+Speaks directly to BBCCGH-style simulators (which prefer nice
+coefficients: our theorems say nice ⟹ exponentially many terms).
+
+(C) EXACT SPARSE QUADRATIC-PHASE INTERPOLATION [new algorithm, one careful
+session to pin]. Prony/Ben-Or–Tiwari analogue over the quadratic-phase
+dictionary: autocorrelation E_z[f(z)f̄(z+u)] peaks reveal the forms'
+radicals (regularity toolkit: separated systems have exact
+Parseval/uniqueness = identifiability); the integrality gap quantizes the
+peaks so sampling + rounding is EXACT for bounded-height systems;
+conjugate-and-recurse via the derivative calculus. Positioning: the exact
+bounded-height separated-regime complement of Tulsiani–Wolf's approximate
+quadratic Goldreich–Levin (and the 2025 near-optimal version) — no exact
+analogue found in the literature. Guarantees would need: sample complexity
+poly(N, n, log H) and the cluster case handled by cell-splitting.
+
+(D) CERTIFICATE ALGORITHMS [small, clean]. Window-valuation lower-bound
+certificates are poly-time verifiable refutations ("this f needs ≥ X
+terms with ≥ Y precision"); CERT-FIBER gives constructive depth-1 ideal
+membership for the circuit ideal (explicit multiplier formulas — no
+Gröbner machinery). Could power an automated small-n prover (e.g., the
+N_min(δ, n=5) calibration).

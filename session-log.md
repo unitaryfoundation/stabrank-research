@@ -1309,3 +1309,20 @@ Established 2026-07-31:
   unrestricted χ: an arithmetic account of the strict χ < frank gap.
   Demo D added to demos-note (now "Four demonstrations"); next-demo list
   updated with the support-codimension transition question.
+
+- SESSION 2026-08-12 (Fable 5, cont. 17) — ALGORITHMIC SURVEY
+  (certificate-attack.md §39). Owner asked whether the toolkit yields
+  algorithms. Four families identified and recorded: (A) search pruning
+  for exact-decomposition hunting (coefficient-shape fixing from V′,
+  height-free design-law filters, window-rank tests — retrofittable to
+  the repo's own past censuses); (B) the resource frontier for exact
+  strong simulation (log N + log H̃ ≥ n/4: terms × precision floor;
+  folding as precision-vs-branching preprocessing); (C) exact sparse
+  quadratic-phase interpolation — Prony/Ben-Or–Tiwari analogue via
+  autocorrelation peaks + integrality-gap rounding + separated-system
+  uniqueness; literature check: Tulsiani–Wolf (+ 2025 near-optimal,
+  cubic GL) are all APPROXIMATE/U³ regime — no exact analogue exists;
+  (D) certificate algorithms (poly-verifiable lower-bound refutations;
+  constructive depth-1 ideal membership from CERT-FIBER). None
+  developed yet; (C) needs one careful session, (A) is immediately
+  practical.
