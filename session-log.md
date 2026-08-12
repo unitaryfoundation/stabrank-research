@@ -1146,3 +1146,27 @@ Established 2026-07-31:
   (ordered-pair symmetry in char 2); corrected to c(u) ≡ 2r_O(u) mod 4
   (unordered representation counts) — downstream results unaffected;
   correction trail updated in the note.
+
+- SESSION 2026-08-12 (Fable 5, cont. 10) — SIEGE PHASE 3
+  (certificate-attack.md §35). ★★ Determinant reformulation: via the
+  Pfaffian-minor expansion det(M + diag(x)) = Σ_T Pf(M|_T)x^{[n]∖T}
+  (verified at n = 2), the full even-window design-law system is
+  equivalent to POINTWISE CANCELLATION of characteristic-type functions
+  Σᵢ det(Mᵢ + diag(x)) ≡ boundary terms; M is readable off its
+  det-function (rigidity). ★ |O| = 4 Sidon kill: the zero-sum law forces
+  an additive quadruple (o₁+o₂ = o₃+o₄), so four-element odd layers are
+  never difference-Sidon — small layers are PUSHED toward the foldable
+  structure the 2-adic engine eats (consistent with §23's common-M
+  escape being maximally non-Sidon). Disjoint-pair example (|O| = 3,
+  M₁ = pair(12), M₂ = pair(34), M₃ = M₁+M₂ at n = 4): det-sum = ab + 1 —
+  all interior even-window laws PASS, violations only at the ∅-artifact
+  and the [n]-exception window; but the example has additive dimension 2
+  and collapses in two folds: Sidon-ness is NOT the enemy criterion —
+  DIMENSION is. SHARPENED PHASE-3 QUESTION: can the deepest 2-adic
+  layer of a small decomposition have additive dimension ≫ √N under
+  zero-sum + determinant cancellation + odd-window ℓ-laws + mod-4
+  sumset pinning? The certificate-lemma shape one 2-adic level down —
+  but with the recursion GAINING structure per descent for the first
+  time (the layer is a constrained design, not an arbitrary sparse
+  set). Next: test whether determinant cancellation caps dimension
+  (small-|O| classification; block structure of cancelling families).
