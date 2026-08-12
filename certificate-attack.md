@@ -4534,3 +4534,33 @@ twoadic-note: correct the μ₄ tightness remark and strengthen V′₄ to 2n;
 demos-note: add Demonstration D (§§38.1–38.4). The criticality pattern
 (the magic state sits exactly on extremal floors — SS-tightness,
 depth–rank balance, and now the window floor) continues.
+
+### 38.6 CORRECTION TO §38.1: not an erratum — a unit conversion [same session]
+
+§38.1 wrongly accused §19.2/twoadic-note of an arithmetic error. The note
+works in Z[i] with λ₄ = 1−i, e(2) = 2: there v(1−i) = 1 and the floor |T|
+and the tightness claims are all CORRECT as written. Today's computation
+was in Z[ω₈] with λ₈ = 1−ω₈, e(2) = 4, where every Z[i]-valuation doubles:
+the "improved floor 2|T|" is the SAME floor in different units. No patch
+to the twoadic-note is needed; §38.1's erratum label is retracted.
+
+What SURVIVES, restated in consistent λ₈-units (v := v_{λ₈}, v(2) = 4):
+ • Dictionary floor: v(c_T(μ₄ phase)) ≥ 2|T| [= the note's |T| in its
+   units ✓].
+ • Magic target: c_T(ω₈^{|·|}) = (−λ₈)^{|T|}: v = |T| EXACTLY — visible
+   ONLY in the enlarged field K = Q(ω₈), since ω₈^{|z|} ∉ Q(i). The slack
+   2|T| − |T| = |T| is real, and §15.3's old belief ("λ-adic route bites
+   only for δ") was an artifact of working in the too-small field:
+ • ★★ Theorem MD stands: full-support decompositions of the magic phase
+   have v_{λ₈}(β) ≥ n (2-adic denominator depth ≥ n/4).
+ • ★★ Theorem Hχ stands: N·H̃ ≥ sin(π/8)·2^{n/4} (H̃ = house of the
+   normalized integral coefficients) — bounded-height FULL-SUPPORT
+   stabilizer decompositions of |T⟩^{⊗n} are exponentially long.
+ • ★ Theorem Bχ stands: unrestricted χ admits unit-valuation terms at
+   every window (basis states) — no window functional forces depth for
+   the full stabilizer dictionary; an arithmetic account of χ < frank.
+The methodological lesson joins the correction trail: valuations must be
+stated with their field; cross-field comparisons need the ramification
+index. The criticality pattern sharpens: in the RIGHT field the magic
+state sits at exactly HALF the dictionary floor — the slack that powers
+MD/Hχ.
