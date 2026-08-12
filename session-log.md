@@ -1123,3 +1123,26 @@ Established 2026-07-31:
   depth under exactly these moves); (T3) syzygy merging count with the
   zero-one law. The two-adic toolkit turns out to have been built for
   precisely the two holes in the transported proof.
+
+- SESSION 2026-08-12 (Fable 5, cont. 9) — SIEGE PHASE 2
+  (certificate-attack.md §34). ToC engine audited to the bottom from the
+  full text: the √s·log s improvement over arXiv v1 is TAL'S AMORTIZATION
+  of the same procedure (largest-sparsity leaf, TWXZ constancy at cost
+  O(√s^{(i)}), Δℓ ≥ s^{(i)}/2 from forced pairing, harmonic telescope);
+  Boolean-ness consumption confirmed final at (C1) TWXZ folding and (C2)
+  Parseval-ℓ₁; all counting Boolean-free. ★ 2-ADIC FOLDING LEMMA
+  [PROVED]: folding along w merges a(q) ± a(q+w) and restricts the
+  variety to the quadric cell {w = b}; two EQUAL-depth coefficients gain
+  depth on one side (odd+odd = even) at cost one query — the first piece
+  of the 2-adic TWXZ, with V′'s tight n/2 depth as total budget. THE
+  POPULAR-DIFFERENCE IDENTIFICATION: one fold merges all pairs at one
+  difference, so the engine is efficient iff deep layers have popular
+  differences and expensive iff they are difference-Sidon — §10.4's
+  popular-direction question reached a THIRD time, now as the exact
+  efficiency criterion of the transported Sanyal engine. Phase-3 target:
+  the SIDON-LAYER QUESTION (can a small decomposition's odd layer be
+  difference-Sidon under the design laws?). ERRATUM found and fixed in
+  the squaring-note: the mod-2 pinning c ≡ 1_O★1_O is vacuous off 0
+  (ordered-pair symmetry in char 2); corrected to c(u) ≡ 2r_O(u) mod 4
+  (unordered representation counts) — downstream results unaffected;
+  correction trail updated in the note.

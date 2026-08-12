@@ -102,8 +102,12 @@ Exactly one of:
 \item[(i)] \emph{idempotent branch:} $c \equiv 0$, i.e.\
 $\hat a(\xi) \in \{0, 2B\}$ for \emph{every} $\xi \in \Vd$;
 \item[(ii)] \emph{circuit branch:} $c \neq 0$ is a nonzero circuit
-supported in $(A+A) \cup A$, with coefficients pinned by $a$; modulo
-$2$, $c \equiv 1_O \star 1_O$ where $O$ is the odd-coefficient layer.
+supported in $(A+A) \cup A$, with coefficients pinned by $a$: for
+$u \neq 0$ and $n \ge 6$, $c(u) \equiv 2\,r_O(u) \pmod 4$, where
+$r_O(u)$ counts unordered pairs of distinct odd-coefficient terms
+summing to $u$. (Note: $(a \star a)(u)$ is automatically even for
+$u \neq 0$ --- ordered pairs come in symmetric couples in an
+$\F$-vector space --- so the pinning begins at the mod-$4$ layer.)
 \end{itemize}
 \end{theorem}
 
@@ -362,7 +366,10 @@ reduction ``(L1)'' corrected (peeling inflates the count; the true
 remaining statement is the certificate lemma itself); an implicit
 minimum-weight-5 assumption corrected by Theorem~\ref{thm:w4}; an
 $I$-adic framing corrected ($I^2 = I$ in the semisimple algebra; the
-depth filtration is by varieties). Nothing in this note has been
+depth filtration is by varieties); and the mod-$2$ pinning of the
+canonical circuit corrected to the mod-$4$ statement in
+Theorem~\ref{thm:sq}(ii) (the mod-$2$ version is vacuous off the
+origin by ordered-pair symmetry). Nothing in this note has been
 independently refereed; citations are provisional.
 
 \begin{thebibliography}{9}
