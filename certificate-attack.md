@@ -4288,3 +4288,64 @@ circuit's mod-4 layer reads the UNORDERED sumset representation function of
 the odd layer. (The 2Ba term has v₂ ≥ v+1 and is invisible mod 4 for
 n ≥ 6.) Downstream uses unaffected (Φ, mass, ENG, CERT-FIBER, DH used
 exact values); the squaring-note's Theorem statement to be corrected.
+
+## 35. SIEGE PHASE 3 (2026-08-12, cont. 10): the determinant reformulation of
+the design laws; the |O| = 4 Sidon kill; the disjoint-pair example; the
+sharpened enemy criterion.
+
+### 35.1 ★★ The determinant reformulation [PROVED]
+
+For an alternating M over F₂, the Pfaffian-minor expansion holds as
+functions on F₂-points (x² = x):
+    det(M + diag(x)) = Σ_T Pf(M|_T)·x^{[n]∖T}
+(verified at n = 2: both sides are x₁x₂ + m on all four points). Hence the
+FULL even-window design-law system Σ_{i∈O} Pf(Mᵢ|_T) ≡ 0 is equivalent to
+pointwise cancellation of characteristic-type functions:
+    **Σ_{i∈O} det(Mᵢ + diag(x)) ≡ (boundary terms) for all x ∈ F₂ⁿ,**
+with the T = ∅ artifact carrying |O| mod 2 on x^{[n]} and the T = [n]
+window carrying the §16.4(b) exception. Rigidity: M is readable off its
+det-function (the degree-(n−2) coefficients are the entries), so distinct
+forms give distinct det-functions and the cancellation is a genuine
+nonlinear design condition on the multiset {Mᵢ}.
+
+### 35.2 ★ The |O| = 4 Sidon kill [PROVED]
+
+The layer satisfies Σ_{o∈O} o = 0 in V (the layer-0 dependency). For
+|O| = 4 this FORCES an additive quadruple: o₄ = o₁+o₂+o₃ gives
+o₁+o₂ = o₃+o₄ with {o₁,o₂} ≠ {o₃,o₄}. **Four-element odd layers are never
+difference-Sidon.** Pleasingly consistent with §23: the |O| = 4 escape was
+the common-M cluster — maximally NON-Sidon, i.e. maximally foldable: the
+zero-sum law pushes small layers toward exactly the structure the 2-adic
+folding engine eats.
+
+### 35.3 The disjoint-pair example: Sidon layers are NOT excluded [computed]
+
+|O| = 3 zero-sum sets {o₁, o₂, o₁+o₂} ARE Sidon (all three differences
+distinct). Take M₁ = pair(1,2), M₂ = pair(3,4) at n = 4: with a = x₁x₂,
+b = x₃x₄, the det-functions are (a+1)b, a(b+1), (a+1)(b+1), and their sum
+is ab + 1: ALL interior window coefficients vanish; the two nonzero
+coefficients sit exactly at the ∅-artifact and the [n]-exception window.
+So this Sidon layer passes every interior even-window law. (Odd-window
+laws involve the ℓᵢ and are not checked here — flagged.) HOWEVER: the
+example has additive DIMENSION 2 — its difference set lies in its own
+2-dimensional span, so two folds collapse it: Sidon-ness alone is not the
+enemy criterion.
+
+### 35.4 The sharpened criterion: dimension, not Sidon-ness
+
+One fold clears all pairs at one difference; a layer of additive dimension
+d collapses in ~d well-chosen folds regardless of Sidon-ness. The
+transported engine is defeated only by deep layers that are large, spread
+(Sidon-like), AND of additive dimension exceeding the folding budget
+Õ(√N). The Phase-3 question therefore sharpens to:
+    **can the deepest 2-adic layer of a small decomposition have additive
+    dimension ≫ √N, given that it must satisfy: zero-sum, the determinant
+    cancellation of 35.1, the odd-window ℓ-laws, and the mod-4 sumset
+    pinning c ≡ 2r_O (§34.4)?**
+This is the certificate-lemma shape (dimension vs size) reappearing one
+2-adic level down — but for the FIRST time, the recursion GAINS structure
+on descent: the layer is not an arbitrary sparse set (as A was) but a
+zero-sum, design-law-constrained, determinant-cancelling multiset. Each
+level of the 2-adic filtration imposes the full law system afresh. Whether
+the gained structure compounds into a dimension bound is the next
+question — and it is quantitative design theory, not open-ended analysis.
