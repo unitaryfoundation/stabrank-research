@@ -1326,3 +1326,33 @@ Established 2026-07-31:
   constructive depth-1 ideal membership from CERT-FIBER). None
   developed yet; (C) needs one careful session, (A) is immediately
   practical.
+
+- SESSION 2026-08-12 (Fable 5, cont. 18) — ALGORITHM DEVELOPED:
+  paper/interp-note (.tex + .pdf, compiles clean). "Exact interpolation
+  of sparse quadratic-phase functions" — the toolkit's first algorithm.
+  Contents: (1) ILL-POSEDNESS IN GENERAL, explained exactly by the W4
+  circuit classification: splitting a 4-circuit 2+2 gives two distinct
+  2-term representations of one function ((−1)^r + (−1)^{r'} =
+  1 + (−1)^{r+r'} for rr' ≡ 0) — the identifiability boundary IS the
+  minimum-circuit theory, and ambiguity is a cluster phenomenon;
+  (2) identifiability for R-separated representations with
+  2^{R/2} > (2N)² (separated rigidity + super-criticality, constants
+  deferred to toolkit citations); (3) THE ALGORITHM — subspace Gauss
+  spectroscopy: random core C of dim R + 2log(N/δ), subspaces
+  W_ij = C + ⟨eᵢ,eⱼ⟩, exact WHT per subspace, cloud extraction by
+  quantized modulus + affine span-closure (overlap bound caps
+  contamination), dual-form sign-fitting recovers restricted forms and
+  coefficients, matching across subspaces by (c, q|_C) keys, assembly,
+  Las Vegas verification; query complexity O(n²·2^R·(N/δ)²) —
+  POLYNOMIAL for R = O(log N) vs trivial 2ⁿ; (4) sampling variant:
+  integrality/forced-denominator grid makes rounding exact for
+  bounded-height representations — the lower-bound theory and the
+  algorithm's cost agree; (5) clustered instances via the folding
+  reduction (term-count guarantee per fold; canonical forms open);
+  (6) positioning: exact-regime complement of Tulsiani–Wolf quadratic
+  Goldreich–Levin; Veronese-confined evaluations explain why subspace
+  spectroscopy replaces Prony recurrences. Three open questions (optimal
+  R-dependence via fold-first; μ₄/stabilizer extension; confluent
+  rewriting modulo the five-term relations). Epistemic status: design
+  note at draft rigor, no implementation (no-numerics directive),
+  referee items listed.

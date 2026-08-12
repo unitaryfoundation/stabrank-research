@@ -1,0 +1,275 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{openq}[theorem]{Open question}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+
+\title{Exact interpolation of sparse quadratic-phase functions}
+\author{}
+\date{Draft of August 12, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give an algorithm that exactly recovers an unknown function of the
+form $f = \sum_{i=1}^N c_i(-1)^{q_i}$ on $\F^n$ ($q_i$ distinct
+quadratics, $c_i \in \Q^\times$) from evaluation queries, in the
+regime where the representation is $R$-separated (pairwise twisted
+rank of differences $\ge R$). The query complexity is $O(n^2)\cdot
+2^{R}\cdot\mathrm{poly}(N)$ with an exact-value oracle --- polynomial
+in $N$ and $n$ for the natural separation scale $R = O(\log N)$ ---
+against the trivial $2^n$. A sampling variant recovers bounded-height
+representations exactly, by rounding to the coefficient grid that the
+integrality theory forces. The design is an application of the exact
+quadratic Fourier toolkit \cite{Toolkit}: the minimum-weight
+classification of circuits explains exactly when the problem is
+ill-posed (already two-term representations can be non-unique);
+separated-system rigidity provides identifiability; Gauss-cloud
+quantization and the overlap bound drive the recovery
+(``subspace Gauss spectroscopy''); and the folding engine handles
+clustered instances by reduction. The algorithm is the exact-regime
+complement of the (approximate, $U^3$-based) quadratic
+Goldreich--Levin line of Tulsiani--Wolf.
+\end{abstract}
+
+\section{The problem, and when it is well-posed}\label{sec:problem}
+
+\textbf{Model.} An oracle returns $f(z) \in \Q$ exactly on query
+$z \in \F^n$ (the sampling model is treated in
+\S\ref{sec:sampling}). Promise: $f = \sum_{i=1}^N c_i (-1)^{q_i}$
+with distinct quadratics $q_i$ (zero constant terms; the constant
+phase is allowed as $q = 0$) and $c_i \neq 0$. Goal: output the pairs
+$(q_i, c_i)$.
+
+\textbf{Ill-posedness in general.} Recovery of ``the'' representation
+is impossible without further hypotheses, and the toolkit says
+exactly why: the minimum-weight circuits of the dictionary have four
+terms, classified as $1 - (-1)^{r} - (-1)^{r'} + (-1)^{r+r'} = 0$ for
+pointwise-disjoint $r\cdot r' \equiv 0$ \cite[Tool 5.1]{Toolkit}.
+Splitting a $4$-circuit $2{+}2$ gives two DISTINCT two-term
+representations of one function:
+\[
+(-1)^{r} + (-1)^{r'} \;=\; 1 + (-1)^{r+r'},
+\qquad r\cdot r' \equiv 0 ,
+\]
+e.g.\ $r = z_1z_2$, $r' = z_1 + z_1z_2$. So even $N = 2$ is ambiguous
+in general. Note the colliding terms are rank-metrically CLOSE
+($\mathrm{rank}(r - r') = \mathrm{rank}(z_1) $ small): ambiguity is a
+cluster phenomenon. This motivates the standard hypothesis of the
+exact theory:
+
+\begin{definition}
+A representation is \emph{$R$-separated} if
+$\mathrm{rank}(q_i - q_j) \ge R$ for all $i \neq j$ (twisted rank in
+the $\mu_4$ setting; symplectic rank here).
+\end{definition}
+
+\begin{proposition}[identifiability]\label{prop:unique}
+There are constants such that if $f$ admits an $R$-separated $N$-term
+representation with $2^{R/2} > (2N)^2$, it is the unique minimal
+representation, and the unique $R$-separated one.
+\end{proposition}
+
+\begin{proof}[Proof sketch]
+Two representations subtract to a nonzero circuit with $\le 2N$
+participants. Within each representation, pairwise ranks are $\ge R$;
+a cross-pair of rank $< R/2$ would force, via the Gram rigidity of
+separated systems \cite[Tool 7.1]{Toolkit}, a merger reducing one
+representation; absent close cross-pairs, all participant pairs have
+rank $\ge R/2$ and strict super-criticality \cite[Tool 7.3]{Toolkit}
+requires $> 2^{R/4} > 2N$ participants --- contradiction. (Constants
+deferred to the toolkit's cited statements.)
+\end{proof}
+
+\section{The algorithm: subspace Gauss spectroscopy}\label{sec:algo}
+
+\textbf{Ingredients from the toolkit.} (i) A quadratic phase
+restricted to a subspace $W$ has ordinary Fourier support equal to a
+coset of the row space of its restricted form, of size $2^{\rho_W}$,
+with all values of modulus $|c|\,2^{-\rho_W/2}$ and signs given by the
+DUAL quadratic form on the coset (Gauss expansion; \cite[Tool
+7.1]{Toolkit}). (ii) Two phases at rank distance $\ge R$ have spectral
+overlap at most $2^{\rho + \rho' - R}$ (overlap bound; \cite[Tool
+7.3]{Toolkit}). (iii) Restriction to a random subspace of dimension
+$d$ preserves pairwise ranks up to $\min(R, d) - O(\log(N/\delta))$
+with probability $1-\delta$ (restricted-rank preservation;
+\cite[Tool 3.1]{Toolkit} exact-valuation frame). (iv) Folding merges
+cluster partners \cite[Tool 6.2]{Toolkit}.
+
+\medskip
+\textbf{Algorithm} (exact oracle, $R$-separated promise,
+$2^{R/2} > (2N)^2$).
+
+\emph{Parameters:} $d := R + 2\log_2(N/\delta) + O(1)$; a uniformly
+random ``core'' $C \le \F^n$ of dimension $d - 2$.
+
+\emph{Step 1 (local spectroscopy).} For each pair $1 \le i < j \le
+n$: set $W_{ij} := C + \langle e_i, e_j\rangle$ (adjusting $C$ off
+the coordinates in question); query $f$ on all $2^d$ points of
+$W_{ij}$ and compute the exact Walsh--Hadamard transform of
+$f|_{W_{ij}}$.
+
+\emph{Step 2 (cloud extraction).} In the spectrum of $f|_{W_{ij}}$:
+group points by quantized modulus class $|c|2^{-\rho/2}$; within a
+class, greedily extract affine cosets (a coset of an unknown linear
+space: pick points, close under affine span, discard contaminated
+points --- by the overlap bound, at most an
+$N^2 2^{-R+O(\log N)}$-fraction of each cloud is contaminated, so
+span-closure succeeds). For each extracted coset: read the row space
+(the coset's direction space), and fit the sign pattern to a
+quadratic form on the coset ($O(\rho^2)$ exact linear equations over
+$\F$): this yields the restricted form $M_i|_{W_{ij}}$, the
+restricted linear part, and the coefficient $c_i$ (modulus from the
+quantized value, sign from the fit's constant).
+
+\emph{Step 3 (matching and assembly).} Terms recovered in different
+$W_{ij}$ are matched by the key $(c_i,\ q_i|_C)$ (the core is common
+to all subspaces; separated restrictions are distinct with
+probability $1 - \delta$). The $(i,j)$ entry of $M_i$ and the linear
+coefficients of $q_i$ are read from the $W_{ij}$-restrictions;
+assembling over all pairs reconstructs each $q_i$ exactly.
+
+\emph{Step 4 (verification).} Verify the candidate representation on
+$O(N)$ fresh random points (exact equality of rationals); if
+verification fails or Step 2 found overlapping unextractable clouds,
+declare CLUSTERED and hand off to the folding reduction
+(\S\ref{sec:clusters}).
+
+\begin{theorem}[main guarantee]\label{thm:main}
+Under the promise, with probability $1 - O(\delta)$ the algorithm
+outputs exactly the terms $(q_i, c_i)$, using
+\[
+Q \;=\; O(n^2)\cdot 2^{d} \;=\; O\!\bigl(n^2\,2^{R}\,
+(N/\delta)^{2}\bigr)
+\]
+exact evaluation queries and $\mathrm{poly}(Q)$ arithmetic. For
+$R = O(\log N)$ this is $O(n^2\,\mathrm{poly}(N/\delta))$ ---
+polynomial, against the trivial $2^n$.
+\end{theorem}
+
+\begin{proof}[Proof outline]
+Restricted separation holds on every $W_{ij}$ w.p.\ $1-\delta$ by
+(iii) and a union bound absorbed into $d$. Each term's cloud on
+$W_{ij}$ has $2^{\rho_W}$ points of common quantized modulus; by the
+overlap bound (ii) the contamination fraction is
+$O(N^2 2^{-R + O(\log N)}) < 1/2$, so span-closure extracts each
+coset and majority-fit recovers the dual form exactly (exact
+arithmetic: any consistent fit is THE fit). Uniqueness of the global
+assembly is Proposition~\ref{prop:unique}. Verification converts the
+w.h.p.\ statements into a Las Vegas output.
+\end{proof}
+
+\section{Sampling model and integrality}\label{sec:sampling}
+
+If the oracle instead returns $f(z)$ to additive error (or one
+samples a quantum state's amplitudes), exactness is recovered from
+the toolkit's integrality theory: for representations with integer
+normal form of height $H$ and denominator depth $v$ \cite[Tools
+2.2, 3.2]{Toolkit}, all spectral values in Step 2 lie on the grid
+$(2^{-v-d/2})\Z$, so estimating each Walsh coefficient to error
+$2^{-v-d/2}/3$ and ROUNDING yields the exact spectrum; standard
+concentration gives sample complexity
+$\mathrm{poly}(2^{d},\, 2^{v},\, H,\, \log(1/\delta))$ per subspace
+--- polynomial for bounded-height, bounded-depth representations.
+The forced-denominator theorems say which targets CANNOT have small
+$v$ (e.g.\ full-$\F$-degree Boolean targets); for such targets the
+sampling variant is correspondingly expensive --- the lower-bound
+theory and the algorithm's cost agree, as they must.
+
+\section{Clustered instances: the folding reduction}\label{sec:clusters}
+
+When separation fails, ambiguity is real (\S\ref{sec:problem}), and
+the right output is a CANONICAL representation. The folding engine
+provides the reduction: detected near-collisions (overlapping clouds
+at common modulus, or Step-4 failure) exhibit a difference direction
+$w$ of low rank; restricting to the two cells of a quadric
+$\{w' = b\}$ chosen along the cluster's structure merges partners
+\cite[Tool 6.2]{Toolkit}, strictly reducing the term count on each
+cell; recursion terminates in separated (or single-term) leaves, and
+the un-restriction identity \cite[Tool 3.6]{Toolkit} reassembles a
+representation of $f$ from the leaves. We state this as a reduction
+with a term-count guarantee per fold, not as a canonical-form
+theorem; the classification of minimal representations in the
+clustered regime is exactly the circuit-ideal theory and is open in
+general.
+
+\section{Positioning and open questions}\label{sec:open}
+
+The approximate regime is served by the quadratic Goldreich--Levin
+theorem of Tulsiani--Wolf and its successors (near-optimal quadratic,
+and cubic, versions): those algorithms decompose ANY bounded function
+into a few quadratic phases plus $U^3$-pseudorandom and small errors.
+The present algorithm is their exact-regime complement: under an
+exactness promise it recovers the representation itself ---
+coefficients and all --- with identifiability delimited by the
+circuit classification rather than by analytic error terms. The
+group-translation structure ($f \mapsto f\cdot(-1)^w$ shifts the
+whole support) is the quadratic-dictionary analogue of the shift
+structure in Ben-Or--Tiwari sparse interpolation; here the usable
+evaluations are confined to the Veronese characters, which is why
+subspace spectroscopy replaces Prony recurrences.
+
+\begin{openq}
+Optimal separation dependence: is $2^{\Theta(R)}$ in the query count
+necessary, or can adaptive quadric-cell queries (folding before
+spectroscopy) reach $\mathrm{poly}(N, n, R)$?
+\end{openq}
+
+\begin{openq}
+The $\mu_4$/nonclassical extension (twisted ranks, $\Z[i]$
+arithmetic), and the stabilizer-state extension (low-support terms:
+the $\chi$-barrier of the demonstrations note suggests genuinely new
+phenomena there).
+\end{openq}
+
+\begin{openq}
+Canonical forms in the clustered regime: the circuit ideal is
+finitely presented \cite[Tool 5.1]{Toolkit}; is there a confluent
+rewriting system on representations modulo the local five-term
+relations?
+\end{openq}
+
+\section*{Epistemic status}
+
+Design note. Theorem~\ref{thm:main} is stated at draft rigor: the
+toolkit ingredients cited are proved in the working records; the new
+glue (restricted-rank union bounds, span-closure under bounded
+contamination, matching keys) is standard but written here in
+outline, and constants are deferred. The ambiguity example and the
+identifiability boundary are exact statements. No implementation
+exists; the owner's no-numerics directive means none was attempted.
+Before external use: tighten
+Proposition~\ref{prop:unique}'s constants against the toolkit's cited
+rigidity statements, and referee Step 2's contamination bookkeeping.
+
+\begin{thebibliography}{9}
+
+\bibitem[TK26]{Toolkit} \emph{Exact quadratic Fourier analysis: a
+toolkit}, August 12, 2026, this repository (paper/toolkit-note); tool
+numbers as there.
+
+\bibitem[TW11]{TW} M.~Tulsiani, J.~Wolf, \emph{Quadratic
+Goldreich--Levin theorems}, FOCS 2011 / SIAM J. Comput.
+
+\bibitem[BT88]{BT} M.~Ben-Or, P.~Tiwari, \emph{A deterministic
+algorithm for sparse multivariate polynomial interpolation},
+STOC 1988.
+
+\end{thebibliography}
+
+\end{document}
