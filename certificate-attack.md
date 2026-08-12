@@ -4036,3 +4036,63 @@ a single point". Next: second moments of ĉ over the twist lattice
 (Parseval gives Σ_ξ|ĉ|² = 2^D Σ_u c(u)² — the failure MASS is pinned to
 the coefficients; combining with per-edge structure of 30.1 may bound
 engagement counts from below).
+
+## 31. THE SECOND-MOMENT RUN (2026-08-12, cont. 5): certificates are canonical
+on fibers; the integrality gap; the first quantitative bound on the canonical
+circuit; the I-adic depth invariant.
+
+### 31.1 ★★ Theorem CERT-FIBER (canonical certificates) [PROVED]
+
+On the ij-flip fiber {ev_z^{(ij)}}, every generator transform ĝ_kl with
+kl ≠ ij VANISHES (the flip preserves kl-correctness), while
+ĝ_ij(ev_z^{(ij)}) = −4(−1)^{z_iz_j} ≠ 0 (direct evaluation using the
+five-term identity). Hence for ANY certificate c = Σ m_kl ★ g_kl:
+    ĉ(ev_z^{(ij)}) = m̂_ij(ev_z^{(ij)}) · (−4)(−1)^{z_iz_j},
+so the multiplier transforms are DETERMINED on their own fibers:
+    m̂_ij|_fiber = ∓¼·T_ij(T_ij − 2B)·(−1)^{z_iz_j},   T_ij = f − 2f_ij.
+Certificates are canonical on the depth-1 layer; all syzygy freedom lives
+off-fiber. (Integrality check: T even ⟹ T(T−2B) ≡ 0 mod 4 ✓.)
+
+### 31.2 ★ The integrality gap and the circuit mass bound [PROVED]
+
+â(ξ) ∈ Z for every character (a is integral), so on the failure set Φ:
+ĉ = â(â − 2B) with â ∉ {0,2B} integer, giving |ĉ(ξ)| ≥ 2B − 1 — failures
+are never faint. Combining with Theorem Φ (|Φ| ≥ 2^D/K, K := |supp c| ≤
+N(N+3)/2) and Parseval (Σ_ξ ĉ² = 2^D‖c‖₂²):
+    **‖c‖₂ ≥ (2B−1)/N   and   max_u |c(u)| ≥ (2B−1)/N².**
+The canonical circuit of any branch-(ii) decomposition carries coefficient
+mass at least 2^{n/2}/N — the first quantitative lower bound on the
+obstruction object itself. (Branch (i) trivially consistent: c = 0 and the
+bound's hypothesis is empty.)
+
+### 31.3 The fiber-average identity and layer masses [computed; first order
+is Parseval-trivial]
+
+Averaging over twists at fixed z: E_F[T_F(z)] = f₀(z) (affine part),
+E_F[T_F(z)²] = Σ_M |f_M(z)|² (exact-form cluster masses), and the layer
+Parseval Σ_{z,M}|f_M(z)|² = 2ⁿΣ_q a_q² is an identity — the first-order
+moments over the lattice carry no tension by themselves. The leverage is
+NOT in raw moments; it is in the grading:
+
+### 31.4 ★ The I-adic depth invariant [new structure, PROVED basics]
+
+Products g_ij★g_kl vanish on the entire depth-1 layer, so I² lies inside
+the ideal of (Veronese ∪ all single flips): the filtration I ⊇ I² ⊇ …
+grades branch (ii) by the I-ADIC ORDER k* of the canonical circuit:
+k* = 1 ⟺ some pair is engaged (failure at depth 1, CERT-FIBER pins the
+certificate); k* ≥ 2 ⟺ all single twists two-valued but some deeper twist
+fails — "deep hiding". k*(decomposition) is a canonical new invariant.
+OPEN and load-bearing: is deep hiding possible at all (∃ decompositions
+with k* ≥ 2), and is k* bounded? If failures must surface at depth 1,
+engagement counting becomes available; if not, the depth-k fibers see the
+degree-k multiplier products (CERT-FIBER generalizes layer by layer) and
+the counting must run up the filtration.
+
+### 31.5 Honest status
+
+No N-bound moved. New today: canonical certificates on fibers, the
+integrality gap, the circuit mass bound ‖c‖₂ ≥ (2B−1)/N, and the I-adic
+depth stratification with its open bounded-depth question. The
+second-moment landscape is now mapped: first-order lattice moments are
+identities; the information sits in the I-adic grading and in WHERE the
+failure mass lives — which the mass bound now says is substantial.
