@@ -935,3 +935,24 @@ Established 2026-07-31:
   with both flanks (subgroup, full-Boolean) closed at or above target.
   No known construction lives off-branch-(i); a (SANYAL-V) counterexample
   would be the first candidate ever to beat the folklore shape.
+
+- SESSION 2026-08-12 (Fable 5) — DISCLOSURE + THEOREM R + BRANCH (ii)
+  RESHAPED (certificate-attack.md §26). Integrity check first: Theorem SQ
+  is the §7.12 autocorrelation reduction specialized to the real target δ₀,
+  and SQ-i is Cor 7.12.1's mechanism — disclosed in the file. Genuinely
+  new in §§24–25: the δ-specialization needs only plain F₂ Sanyal (S₄ and
+  complex-Sanyal caveats vanish — unconditional within branch, vs
+  (H1)-conditional); the checkable branch condition c ≡ 0 with the pinning
+  supp c ⊆ A+A, c ≡ 1_O★1_O mod 2; the Veronese geometry and sharp
+  subgroup analysis. ★★ Theorem R (rank-profile inequality): every
+  decomposition of a FULL-Fourier-support target satisfies
+  Σᵢ2^{ρᵢ} ≥ 2ⁿ (character covering; applies to δ AND the magic phase).
+  Corollaries: all-ranks-≤ρ₀ decompositions have N ≥ 2^{n−ρ₀}; conjugation
+  strengthens Theorem F's cluster corollary to N ≥ 2ⁿ (shared part of ANY
+  rank — δ₀·(−1)^{q₀} = ±δ₀ pointwise); radius-R rank-metric balls die at
+  N ≥ 2^{n−2R}, so thickness-scale clusters (R = O(log N)) are
+  EXPONENTIALLY dead. Consequence: the Part-I extraction machinery's
+  terminal difficulty — the cluster/annulus leaf — is now exponentially
+  dead for the δ-target; the surviving gap is the extraction BOOKKEEPING
+  (thick spot in A+A ⟹ cluster in a positive-weight part of A), to be
+  run with c's pinned coefficients. Target lemma: "cluster or Ω̃(n²)."
