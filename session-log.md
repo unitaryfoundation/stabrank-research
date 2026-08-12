@@ -1079,3 +1079,20 @@ Established 2026-07-31:
   (β) extraction bookkeeping with the exponential leaf waiting.
   Recommendation recorded: consolidate §§24–32 into the note, then a
   dedicated multi-session assault on (α).
+
+- SESSION 2026-08-12 (Fable 5, cont. 7) — CONSOLIDATION: paper/squaring-note
+  (.tex + .pdf, compiles clean). "The squaring dichotomy, the circuit
+  ideal, and the failure geometry of quadratic-phase decompositions":
+  companion to twoadic-note, consolidating §§22–32 — squaring dichotomy
+  (with provenance remark re §7.12), idempotent branch (Veronese
+  reformulation; subgroup case sharp with folklore forced; general case
+  Ω(n²/log²n) via Sanyal + isolation), rank-profile inequality with
+  cluster kills, circuit ideal structure (I-GEN local generation, W4
+  minimum weight 4 + classification, NG essential generators / AND
+  corners), failure geometry (zero-one law, integrality gap, circuit
+  mass, engagement criterion, canonical fiber certificates), deep hiding
+  (DH — engagement route closed) with the corrected variety-filtration
+  framing, exact peeling identity with scope note, the height-free
+  design laws with the common-M escape, and the standing walls (α)/(β).
+  Epistemic-status section documents the full five-item correction
+  trail. Citations provisional (Sanyal reference to complete).
