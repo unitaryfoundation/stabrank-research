@@ -53,7 +53,7 @@ do not generate. Each demonstration uses only tools stated in
 Notation as in \cite{TwoAdic,Toolkit}: classical quadratic phases
 $\varphi_q = (-1)^q$, $q \in \F[z_1..z_n]_{\le 2}$ with zero constant
 term; $c_T(f) = \sum_{S \subseteq T}(-1)^{|T|-|S|}f(1_S)$ the
-multilinear (window) coefficients; $\deg_\F f := \max\{|T| :
+multilinear (window) coefficients; $\deg_{\F} f := \max\{|T| :
 c_T(f) \text{ odd}\}$ for integer-valued $f$ (for Boolean $f$ this is
 the $\F$-degree); granularity: for Boolean $g$ of $\F$-degree
 $\le d$ and $T \neq \emptyset$, $v_2(c_T(g)) \ge \lceil |T|/d\rceil -
@@ -124,7 +124,7 @@ quadratic dictionary}\label{sec:demoB}
 
 For Boolean $f$, let $t_0(f) := \min\{|T| : T \neq \emptyset,\,
 c_T(f) \neq 0\}$ (define $t_0 = \infty$ for constants) and
-$d := \deg_\F f$.
+$d := \deg_{\F} f$.
 
 \begin{theorem}\label{thm:degcomplex}
 Let $f$ be Boolean, non-constant, and let $f = \sum_{i=1}^N
@@ -136,7 +136,7 @@ v_2(B) \;\ge\; \Bigl\lceil \frac d2 \Bigr\rceil - 1
 \qquad\text{and}\qquad
 N \cdot H \;\ge\; 2^{\lceil d/2\rceil - t_0(f)} .
 \]
-Equivalently, $\deg_\F f \le 2\log_2(NH) + 2\,t_0(f) + 2$: the
+Equivalently, $\deg_{\F} f \le 2\log_2(NH) + 2\,t_0(f) + 2$: the
 $\F$-degree of a Boolean function is at most twice the log of the
 integer complexity of any of its quadratic-phase representations,
 offset by its lowest spectral size.
@@ -166,7 +166,7 @@ $\mathrm{AND}_k$ has cheap representations.
 \end{corollary}
 
 \begin{remark}
-For the CHARACTER dictionary the analogous statement, $\deg_\F f \le
+For the CHARACTER dictionary the analogous statement, $\deg_{\F} f \le
 \log_2(\text{sparsity})$, is classical (via Fourier granularity; see
 e.g.\ \cite{GF2}). Theorem~\ref{thm:degcomplex} is its analogue one
 level up the polynomial hierarchy: the exponent doubles (each
@@ -250,7 +250,7 @@ nothing. Citations \cite{GF2} provisional.
 see also \emph{Fourier sparsity of GF(2) polynomials},
 arXiv:1508.02158, and Gopalan--O'Donnell--Servedio--Shpilka--Wimmer,
 SIAM J. Comput. 40(4) (2011). (Exact attribution of
-$\deg_\F \le \log_2 s$ to be settled.)
+$\deg_{\F} \le \log_2 s$ to be settled.)
 
 \bibitem[Sq26]{Squaring} \emph{The squaring dichotomy, the circuit
 ideal, and the failure geometry of quadratic-phase decompositions},
