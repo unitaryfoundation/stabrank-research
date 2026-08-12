@@ -4155,3 +4155,77 @@ marginal yield of further same-frame sessions is declining; the rational
 next moves are consolidation (fold §§24–32 into the note), then a
 dedicated multi-session assault on (α) with the failure-geometry
 enrichments as new hypotheses Sanyal's induction never had.
+
+## 33. SIEGE OF (α), PHASE 1 (2026-08-12, cont. 8): Sanyal's proof audited from
+the source; the two consumption points of Boolean-ness; the transport map; the
+2-adic TWXZ target.
+
+### 33.1 Citation verified (and a version trap avoided)
+
+Fetched both versions. arXiv:1407.3500v1 proves dim ≤ O(s^{2/3})
+unconditionally (Õ(√s) only under TWXZ Conjecture 27); the FINAL version
+(S. Sanyal, "Fourier Sparsity and Dimension", Theory of Computing 15 (2019),
+article 11) proves **dim(f) ≤ O(√s·log s) unconditionally** — confirmed from
+the journal page. Theorem SQ-i and the squaring-note's Ω(n²/log²n) stand as
+stated; the bibliography entry can now be completed. (Had the truth been
+s^{2/3}, SQ-i would have degraded to Ω(n^{3/2}) — this check was necessary.)
+
+### 33.2 Proof anatomy (from the source) and the Boolean-ness audit
+
+Architecture (arXiv version; the ToC version refines the engine, Phase-2
+audit pending): dim = non-adaptive parity decision tree complexity (Prop 2.7,
+Boolean-free); a procedure queries, at each round, the parities that make the
+currently-largest-sparsity leaf CONSTANT, then re-restricts every leaf;
+constancy forces every nonzero parity of that leaf to pair up (class
+merging); a convexity + uncertainty-principle count (Lemma 3.3: some leaf has
+support ≥ ℓ²/s; Thm 2.4 holds for ARBITRARY real sparse polynomials) drives
+ℓ^{(i)} ≤ 4s/i; summing √ℓ^{(i)} gives the bound. Boolean-ness is consumed at
+EXACTLY TWO points:
+ (C1) TWXZ Lemma 30: a ±1-valued function with ‖f̂‖₁ = A is constant on an
+      affine subspace of codimension O(A) — the folding/constancy engine;
+ (C2) ‖f̂‖₁ ≤ √s via Parseval ‖f‖₂ = 1 — Boolean values normalize the
+      spectral ℓ₁ norm;
+ (C3) (structural) restrictions of Boolean functions are Boolean — the class
+      is closed under the procedure's own moves.
+Everything else — uncertainty principle, merging counts, arithmetic — is
+Boolean-free and transports verbatim.
+
+### 33.3 The transport map: Sanyal's induction IS the level-set plan
+
+For our F = â/2B on V̂ (sparsity ≤ N+1, Boolean on the Veronese E only):
+affine hyperplanes of V̂ are cut by elements w ∈ V, and
+E ∩ {⟨ξ,w⟩ = b} = {ev_z : w(z) = b} — restriction in Sanyal's procedure
+corresponds EXACTLY to restricting the z-domain to a quadric level set. The
+transported induction is the July programme's "level-set query" procedure,
+and the class "Boolean on the (restricted) variety" is closed under it
+(C3-transport ✓, with the variety shrinking by ~half per balanced query).
+The two consumption points transport onto ALREADY-MAPPED walls:
+ (C2-transport) ‖F̂‖₁ = ‖a‖₁/2B is EXPONENTIAL for the enemy — this is not a
+      technical inconvenience but a THEOREM of this campaign (V′/H: small-N
+      decompositions have exponential heights). The ℓ₁-wall of §6e–§6g
+      reappears precisely where the audit says it must. Consequence: any
+      transported proof MUST replace ℓ₁-control by what the enemy provably
+      does have — INTEGRALITY and bounded λ-adic depth (V′ tight at n/2).
+ (C1-transport) constancy on E ∩ V_b does not kill parities (off-variety
+      values keep them alive); it gives IDEAL MEMBERSHIP: g − const ∈
+      (ideal of the sub-variety). The merging step becomes certificate
+      calculus over the local generators — CERT-FIBER is exactly its
+      depth-1 case. The merging count must be replaced by syzygy counting.
+
+### 33.4 Phase-2 targets (the concrete siege plan)
+
+ (T1) Audit the ToC engine (the unconditional √s log s needs a stronger
+      constancy/folding lemma than arXiv v1; obtain and dissect it).
+ (T2) 2-ADIC TWXZ (the candidate substitute for C1+C2): TWXZ's greedy kills
+      the largest |coefficient|; our enemy's coefficients have denominators
+      of λ-depth EXACTLY ≤ n/2+O(1) (V′, tight). Target lemma: a greedy that
+      kills the DEEPEST DENOMINATOR per quadric-cell query, with total
+      budget = the V′ depth: "every decomposition admits a quadric-cell
+      restriction of co-depth O(v₂(B)) on which the system collapses" —
+      note this is the D6 recursion with a termination guarantee, and the
+      un-restriction trick (V′_cell) already controls how depth moves under
+      exactly these restrictions. The two-adic toolkit was built, without
+      knowing it, for the two holes in Sanyal's transported proof.
+ (T3) Syzygy merging count: replace Lemma 3.4's pairing by certificate
+      bookkeeping at depth 1 (canonical, by CERT-FIBER), with the zero-one
+      law bounding how much failure mass a leaf can carry.
