@@ -1218,3 +1218,21 @@ Established 2026-07-31:
   the notes, state the μ-question as the flagship open problem, seek
   external eyes — the residue now belongs to the community-scale
   difficulty class, and the campaign's proper deliverable is the map.
+
+- SESSION 2026-08-12 (Fable 5, cont. 13) — FINAL NOTE BANKED:
+  paper/folding-note (.tex + .pdf, compiles clean). "Folding, the
+  matching-cover invariant, and the residue of the quadratic uncertainty
+  principle" — third and final note of the trilogy: the Sanyal transport
+  and audit (two consumption points; quadric-cell restriction moves;
+  version discrepancy documented), the 2-adic folding lemma, the
+  determinant reformulation, the size-4 Sidon kill, the generalized
+  escape (level-1 cannot cap dimension), the μ-invariant with its
+  calibrations, carry absorption and the fixed-point observation, the
+  campaign LEDGER TABLE (every known construction type covered by a
+  proved bound), and the μ-QUESTION stated as the flagship open problem
+  with the log-rank calibration (HHL: TWXZ conjecture ⟺ log-rank for
+  XOR). Epistemic status: full correction trail continued; TWXZ/HHL
+  citations flagged for verification against originals. THE TRILOGY:
+  twoadic-note (arithmetic rigidity) + squaring-note (multiplicative
+  structure) + folding-note (the engine and the residue). Programme
+  deliverable complete; residue handed to the community-scale question.
