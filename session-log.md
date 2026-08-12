@@ -998,3 +998,20 @@ Established 2026-07-31:
   (Q1 activation count, Q2 activation-vs-N, Q3 certificate degree with
   the 2-adic tools); honest note: naive counting caps at linear, the
   leverage must come from multiplier support geometry.
+
+- SESSION 2026-08-12 (Fable 5, cont. 3) — CIRCUIT IDEAL FINE STRUCTURE
+  (certificate-attack.md §29). ★ Theorem W4: the minimum circuit weight
+  of the classical quadratic-phase dictionary is 4, not 5 (my implicit
+  §28 assumption corrected): complete classification — all 4-circuits
+  are translates of 1 − (−1)^r − (−1)^{r'} + (−1)^{r+r'} with r·r' ≡ 0
+  pointwise (verified: r = z₁z₂, r' = z₁+z₁z₂, all four points);
+  byproduct: 3-term product-phase identity. ★ Theorem NG: the minimal
+  (weight-4) circuits do NOT generate the ideal — the (−1,−1) corner
+  characters (ξ(xᵢ) = ξ(xⱼ) = −1, ξ(x_ij) = +1) satisfy every 4-relation
+  (no quadratic with zero constant term vanishes on {zᵢ∨zⱼ = 1}), so the
+  4-circuit variety strictly contains the Veronese: the five-term g_ij
+  are ESSENTIAL, and the ideal is generated at weight 5 while its
+  minimum distance is 4. The hardness of the delta problem is localized
+  at the AND corners — the multiplicative heart of the target inside the
+  syzygy structure. No N-bound advance today; next: corner-engagement
+  counting (Q1'), minimal generating sets as activation dimension (Q2').
