@@ -1096,3 +1096,30 @@ Established 2026-07-31:
   design laws with the common-M escape, and the standing walls (α)/(β).
   Epistemic-status section documents the full five-item correction
   trail. Citations provisional (Sanyal reference to complete).
+
+- SESSION 2026-08-12 (Fable 5, cont. 8) — SIEGE OF (α), PHASE 1
+  (certificate-attack.md §33). Sanyal audited FROM SOURCE: fetched
+  arXiv:1407.3500v1 (proves only O(s^{2/3}) unconditionally!) and
+  verified the ToC 2019 journal version proves O(√s·log s)
+  UNCONDITIONALLY — Theorem SQ-i and the squaring-note stand as stated;
+  version trap avoided and the [San19] bibliography entry completed.
+  AUDIT: Boolean-ness is consumed at exactly two points — (C1) TWXZ
+  constancy (codim O(‖f̂‖₁) subspace where the leaf is constant) and
+  (C2) Parseval ‖f̂‖₁ ≤ √s; everything else (uncertainty principle on
+  real sparse polynomials, merging counts, dim = NADT) is Boolean-free
+  and transports verbatim. TRANSPORT MAP: hyperplanes of V̂ are cut by
+  w ∈ V and meet the Veronese in quadric level sets — Sanyal's
+  induction transported IS the July level-set-query plan; the class
+  "Boolean on the restricted variety" is closed under the procedure.
+  The consumption points land on already-mapped walls: (C2) ↔ the
+  height/ℓ₁ wall (PROVED real by V′/H — the enemy genuinely has
+  exponential ‖F̂‖₁, so ℓ₁-control must be replaced by
+  integrality/λ-depth, which V′ bounds TIGHTLY at n/2); (C1) ↔
+  constancy-on-variety = ideal membership, merging becomes certificate
+  calculus (CERT-FIBER = its depth-1 case). PHASE-2 TARGETS: (T1) audit
+  the ToC engine; (T2) 2-ADIC TWXZ — greedy on deepest denominators
+  with the V′ depth as budget, over quadric-cell queries (= D6
+  recursion with a termination guarantee; V′_cell already controls
+  depth under exactly these moves); (T3) syzygy merging count with the
+  zero-one law. The two-adic toolkit turns out to have been built for
+  precisely the two holes in the transported proof.
