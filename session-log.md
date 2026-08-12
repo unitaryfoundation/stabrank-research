@@ -1259,3 +1259,31 @@ Established 2026-07-31:
   engines). Extract-and-restate only — proves nothing new; generality
   flags noted for pre-external-use checking. Corpus now: toolkit +
   trilogy + calibration/structural-magic + working file.
+
+- SESSION 2026-08-12 (Fable 5, cont. 15) — TOOLKIT DEMONSTRATIONS:
+  paper/demos-note (.tex + .pdf, compiles clean). Owner asked for proof
+  that the tools are useful outside the programme: reprove known results
+  more simply and/or prove overlooked new ones. Literature-checked
+  (character-dictionary deg₂ ≤ log₂(sparsity) is classical; no
+  quadratic-dictionary analogue found; no literature on exact relations
+  among quadratic phase functions). THREE DEMONSTRATIONS: (A) NEW PROOF
+  of the sharp linear bound — isolation c ≥ ⌈n/2⌉ and decomposition
+  N ≥ ⌈n/2⌉ (n/3 for μ₄) — by pure binary-carry counting (carry-degree
+  lemma, distinct-count and span forms), NO Chevalley–Warning, no
+  algebraic geometry; reveals the linear bound and the forced-denominator
+  bound as one phenomenon at two layers. Proof tightened during
+  write-up (span form fixes the isolation case). (B) NEW THEOREM
+  (degree–complexity): for every Boolean f, every exact quadratic-phase
+  representation satisfies v₂(B) ≥ ⌈deg₂f/2⌉−1 and
+  N·H ≥ 2^{⌈deg₂f/2⌉−t₀(f)} — deg₂f ≤ 2log₂(NH) + 2t₀ + 2; tight at
+  AND/folklore; generalizes Theorem H; the quadratic-level analogue of
+  the classical granularity–degree fact with exponent doubled and
+  heights necessarily included; corollary: nearly half of all Boolean
+  functions have N·H ≥ 2^{n/2−1}; monomial case correctly vacuous.
+  (C) STANDALONE STRUCTURE THEOREM: the relation module of the
+  quadratic-phase dictionary (3-independence; 4-term relations
+  classified; 5-term local generation; minimal relations don't
+  generate; content localized at AND corners) — consolidated with proof
+  pointers. Candidate next demos flagged, incl. the χ-height tradeoff
+  for stabilizer decompositions (delicate, not claimed). Epistemic
+  status with novelty caveats recorded.
