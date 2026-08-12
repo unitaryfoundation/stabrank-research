@@ -1287,3 +1287,25 @@ Established 2026-07-31:
   pointers. Candidate next demos flagged, incl. the χ-height tradeoff
   for stabilizer decompositions (delicate, not claimed). Epistemic
   status with novelty caveats recorded.
+
+- SESSION 2026-08-12 (Fable 5, cont. 16) — χ-HEIGHT ATTEMPT: MAGIC-PHASE
+  THEOREMS + χ BARRIER (certificate-attack.md §38; demos-note Demo D).
+  Mid-session self-correction of a self-correction: briefly mislabeled a
+  Z[i]-vs-Z[ω₈] unit conversion as an erratum to twoadic-note (v(1−i) is
+  1 in Z[i], 2 in Z[ω₈]: ramification doubles) — retracted in §38.6; the
+  note is correct as written; lesson added to the trail (valuations must
+  carry their field). SURVIVING NEW THEOREMS (in λ₈-units): the magic
+  target's windows FACTOR: c_T(ω₈^{|·|}) = (−λ₈)^{|T|}, v = |T| exactly
+  — HALF the dictionary floor 2|T|, slack visible only in Q(ω₈) (the
+  §15.3 "λ-adics bite only for δ" belief was a too-small-field
+  artifact). ★★ Theorem MD: full-support stabilizer (= frank₃)
+  decompositions of the magic phase have v_λ₈(β) ≥ n (2-adic denominator
+  depth ≥ n/4). ★★ Theorem Hχ: N·H̃ ≥ sin(π/8)·2^{n/4} (house heights,
+  Galois-conjugated singleton window) — bounded-height full-support
+  stabilizer decompositions of |T⟩^⊗n are exponentially long; consistent
+  with blocks-of-3 and characters; n/4 attainability open. ★ Theorem Bχ:
+  the FULL stabilizer dictionary admits unit-valuation terms at every
+  window (basis states) — no window functional forces depth for
+  unrestricted χ: an arithmetic account of the strict χ < frank gap.
+  Demo D added to demos-note (now "Four demonstrations"); next-demo list
+  updated with the support-codimension transition question.
