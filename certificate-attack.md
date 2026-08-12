@@ -4096,3 +4096,62 @@ depth stratification with its open bounded-depth question. The
 second-moment landscape is now mapped: first-order lattice moments are
 identities; the information sits in the I-adic grading and in WHERE the
 failure mass lives — which the mass bound now says is substantial.
+
+## 32. DEEP HIDING SETTLED — AGAINST US (2026-08-12, cont. 6): erratum to the
+I-adic framing; deep hiding exists at every depth; the engagement route is
+closed; where the siege honestly stands.
+
+### 32.1 Erratum to §31.4 (the I-adic language was wrong)
+
+In the semisimple algebra Q[V] ≅ Q^{2^D} every ideal is idempotent: I² = I
+(single-point indicators off the variety are their own squares). The
+"I-adic order" does not exist; what §31.4 correctly identified is the
+VARIETY FILTRATION J_k := ideal of (Veronese ∪ depth-≤k flip layers).
+CERT-FIBER is unaffected (its proof never used I-adic structure), and
+depth ≥ 2 is correctly characterized as: every certificate's multipliers
+satisfy χ_ij·m_ij ∈ I (twisted-circuit multipliers), equivalently
+c ∈ J₁. My statement "products g★g vanish on depth 1, hence I² ⊆ deep"
+was about generator products, not the ideal I².
+
+### 32.2 ★★ Theorem DH (deep hiding exists at every depth) [PROVED]
+
+Let a₀ be any decomposition (e.g. folklore) and w ∈ J_k ∖ 0 any nonzero
+integer element of the depth-k ideal (these exist in abundance: J_k
+constrains ≤ n^{2k}·2ⁿ of the 2^D characters). Then a := a₀ + t·w (generic
+integer scaling t) is again a decomposition of 2Bδ₀, and its canonical
+circuit satisfies
+    ĉ = ŵ_t·(2â₀ + ŵ_t − 2B),   ŵ_t := t·ŵ,
+which vanishes wherever ŵ does — in particular on the whole depth-≤k
+region — and is nonzero at any ξ₀ with ŵ(ξ₀) ≠ 0 for generic t. Hence:
+**decompositions with canonical circuits hiding to arbitrary depth k
+exist** (at N = 2^{n/2} + |supp w|). Consequences:
+ (a) The hoped-for theorem "failures must surface at depth 1" is FALSE;
+     engagement counting cannot carry a lower bound without coupling
+     depth to N — and Φ-abundance provides no such coupling (avoiding
+     the depth-≤k region costs nothing at |Φ| ≥ 2^D/N²).
+ (b) The fiber-geometry programme (engagement, depth, canonical
+     certificates) describes the geometry of the SOLUTION FIBER
+     a₀ + (I ∩ Z-lattice), on which all depths occur at large N.
+     Minimal N is an extremal property of that fiber which the depth
+     stratification alone provably does not see.
+
+### 32.3 Where the siege honestly stands (end of 2026-08-12)
+
+Routes now closed or capped BY PROOF, this campaign: all linear-functional
+/2-adic budgets (§§20–21); level-1 height-free designs (§23); raw
+twist-lattice moments (§31.3); engagement/depth counting (§32.2). Routes
+solved: branch (i)/Boolean spectra at Ω̃(n²), subgroup spectra sharp,
+total clusters, coherent flags, low-rank profiles (Theorems SQ-i, SQ, R,
+F). Standing open, unrefuted, and now carrying the full weight:
+ (α) (SANYAL-V) = the certificate lemma: Boolean-on-the-Veronese sparse
+     spectra with zero-one failure geometry (Φ abundant, integrally
+     bounded away from Boolean, mass-pinned) — the crux, enriched by
+     every structural theorem above;
+ (β) the extraction bookkeeping (thick product cloud ⟹ positive-weight
+     cluster) with the exponential leaf (Theorem R) waiting.
+Assessment: the enemy configuration is boxed into a shape with a dozen
+proved unnatural properties, and two genuinely open walls hold it. The
+marginal yield of further same-frame sessions is declining; the rational
+next moves are consolidation (fold §§24–32 into the note), then a
+dedicated multi-session assault on (α) with the failure-geometry
+enrichments as new hypotheses Sanyal's induction never had.
