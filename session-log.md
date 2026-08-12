@@ -956,3 +956,22 @@ Established 2026-07-31:
   dead for the δ-target; the surviving gap is the extraction BOOKKEEPING
   (thick spot in A+A ⟹ cluster in a positive-weight part of A), to be
   run with c's pinned coefficients. Target lemma: "cluster or Ω̃(n²)."
+
+- SESSION 2026-08-12 (Fable 5, cont.) — EXTRACTION ATTEMPT: GAP OWNED,
+  PEELING MADE EXACT (certificate-attack.md §27). The extraction lemma did
+  NOT fall; the attack instead: (1) found a gap in §26.3's claim —
+  positive-fraction clusters are NOT directly dead by Theorem R (only
+  covering-duty clusters die); corrected to a peeling recursion with
+  target corrections. (2) ★★ Theorem P (exact peeling identity):
+  f_rest² − λf_rest = h(h+λ) with λ = 2B − 2h(0) — the remainder
+  renormalization that §6c flagged as THE load-bearing design point, now
+  with ZERO error terms; peeling a log-radius cluster costs a defect of
+  character sparsity 2^{O(log²N)} vs the 2ⁿ Veronese. (3) Partial
+  extraction PROVED in the top-scale regime: thick product cloud at scale
+  O(log N) ⟹ a size-~N cluster inside A itself (shared-partner
+  subtraction). (4) Self-duality: the problem is Fourier self-dual
+  (δ ↔ constant, phases ↔ coset-atoms). REMAINING (nothing else): (L1)
+  perturbed (SANYAL-V) — Boolean-on-Veronese-minus-2^{polylog}-exceptions
+  ⟹ dimension collapse; (L2) spread-regime extraction respecting the
+  defect budget. Every other component of the superlinear claim for the
+  AND-delta is now a theorem in the working file.
