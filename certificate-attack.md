@@ -4349,3 +4349,63 @@ zero-sum, design-law-constrained, determinant-cancelling multiset. Each
 level of the 2-adic filtration imposes the full law system afresh. Whether
 the gained structure compounds into a dimension bound is the next
 question — and it is quantitative design theory, not open-ended analysis.
+
+## 36. SIEGE PHASE 4 (2026-08-12, cont. 11): level-1 laws do NOT cap dimension
+(generalized escape, proved); the matching-cover invariant μ; the final form
+of the folding question.
+
+### 36.1 ★ The generalized common-M escape [PROVED — closes §35.4's route]
+
+For ANY alternating M, any δ ≠ 0, and any even-size set L ⊆ F₂ⁿ, the layer
+    O = { (M, ℓ), (M, ℓ+δ) : ℓ ∈ L }
+passes EVERY level-1 height-free law: even windows are ℓ-blind and see 2|L|
+copies of M (even); at every odd window with radical ρ, each pair
+contributes 0 mod 2 if δ·ρ = 0 and exactly 1 if δ·ρ = 1, so the aggregate
+is |L| ≡ 0 either way; Σℓ = 2Σ_L ℓ + |L|δ = 0; LAW-3's ℓ-part is linear in
+Σℓ and its e₂-part is doubled. The span of O can be as large as n+1: THE
+LEVEL-1 SYSTEM PROVABLY DOES NOT CAP THE LAYER'S ADDITIVE DIMENSION.
+(§35.4's hope, as stated, is dead — third escape of the design-law family,
+each found before anything was built on it.)
+
+### 36.2 ★★ The matching-cover invariant μ [the right quantity, at last]
+
+But dimension was the wrong invariant. One fold along w clears ALL pairs at
+difference w simultaneously; to clear a (deepest) layer the engine needs a
+PARALLEL MATCHING COVER: a partition of O into pairs whose differences use
+as few distinct directions as possible. Define
+    **μ(O) := min #directions {w₁..w_k} such that O partitions into pairs
+    with differences among the wᵢ.**
+Folding cost of clearing the layer = μ(O) queries (+ recursion). The
+generalized escape of 36.1 has span up to n but μ = 1 — one fold along
+(0,δ) annihilates it: FOLDABILITY AND SPAN DECOUPLE, and μ, not dimension,
+is the cost. Calibration: Sidon layers have μ = |O|/2 (maximal); subspace
+layers have μ ≤ log₂|O|; the folklore construction's layers are subspace-
+structured (μ logarithmic — consistent with its constructibility).
+
+### 36.3 Where the law system actually bites pair structures [computed]
+
+For pair-structured layers {(Mⱼ,ℓⱼ),(Mⱼ,ℓⱼ+δⱼ)}: singleton windows are
+corank-1 for EVERY M with radical e_t, so the aggregate law forces
+Σⱼδⱼ = 0; windows where exactly one Mⱼ is corank-1-active force
+δⱼ ⊥ (exclusive radicals). |O| = 2 dies instantly (δ ⊥ all e_t ⟹ δ = 0 —
+re-deriving §22.4 from the law system ✓); distinct Mⱼ's generate exclusive
+windows whose radicals squeeze the δⱼ; ONLY repeated-M structures escape
+freely — and repeated-M structures have small μ. The mechanism visibly
+pushes law-compliant layers toward small μ; making that quantitative is
+exactly the remaining work.
+
+### 36.4 The final form of the folding question
+
+    **(μ-QUESTION) Can the deepest 2-adic layer of a small decomposition
+    have matching-cover number μ ≫ Õ(√N), while satisfying the full law
+    hierarchy (all levels, with carries), the zero-sum, the determinant
+    cancellation, and the mod-4 sumset pinning c ≡ 2r_O?**
+NO ⟹ the 2-adic folding engine clears layers within Sanyal's budget, the
+transported amortization runs, and the certificate lemma — hence the
+unconditional superlinear QUP — follows. YES ⟹ an explicit obstruction to
+the last known engine. Status of evidence: level-1 laws alone cannot decide
+(36.1); the bite must come from level-≥2 couplings (carry parities — where
+heights re-enter, but only mod small powers) together with 36.3's
+exclusive-radical squeeze. μ is precisely a popular-difference measure: the
+§10.4 / §34.3 three-fold convergence point, now carried by a single named
+combinatorial invariant of a constrained design.
