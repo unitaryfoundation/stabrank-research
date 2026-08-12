@@ -1170,3 +1170,28 @@ Established 2026-07-31:
   time (the layer is a constrained design, not an arbitrary sparse
   set). Next: test whether determinant cancellation caps dimension
   (small-|O| classification; block structure of cancelling families).
+
+- SESSION 2026-08-12 (Fable 5, cont. 11) — SIEGE PHASE 4
+  (certificate-attack.md §36). ★ Generalized common-M escape [PROVED]:
+  O = {(M,ℓ),(M,ℓ+δ): ℓ ∈ L}, |L| even, passes EVERY level-1 height-free
+  law (odd windows: each pair contributes δ·ρ ∈ {0,1}, aggregate |L| ≡ 0;
+  even windows ℓ-blind) with span up to n+1 — the level-1 system provably
+  does NOT cap layer dimension; §35.4's route as stated is dead (third
+  design-law escape, caught before building on it). ★★ THE
+  MATCHING-COVER INVARIANT μ(O) := min #directions covering a perfect
+  pairing of O — the true folding cost: the escape has span n but μ = 1
+  (one fold kills it); Sidon layers have μ = m/2 (maximal); subspace
+  layers μ ≤ log m; folklore is subspace-structured ✓. Span and
+  foldability DECOUPLE; μ is the right quantity. Law bite on pair
+  structures computed: singleton radicals force Σδⱼ = 0; exclusive
+  corank-1 windows of distinct Mⱼ's squeeze δⱼ toward 0 (|O| = 2
+  re-derived dead from the law system); only repeated-M structures
+  escape freely — and they have small μ: the laws visibly push
+  compliant layers toward small μ. FINAL FORM (μ-QUESTION): can the
+  deepest 2-adic layer have μ ≫ Õ(√N) under the full law hierarchy +
+  zero-sum + determinant cancellation + mod-4 pinning? NO ⟹ folding
+  engine within Sanyal's budget ⟹ certificate lemma ⟹ unconditional
+  superlinear QUP. Level-1 provably insufficient to decide; the bite is
+  at level-≥2 carries + exclusive radicals. μ = the popular-difference
+  measure: the three-fold convergence point now carried by one named
+  invariant of a constrained design.
