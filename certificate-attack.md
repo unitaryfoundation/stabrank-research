@@ -3781,3 +3781,71 @@ extraction — use that c's coefficients are PINNED (c = a★a − 2Ba) to run
 the §6d trichotomy on the circuit directly, aiming for "either A contains
 a positive-fraction radius-O(log N) cluster (dead by R) or N ≥ Ω̃(n²)
 (matching branch (i))".
+
+## 27. THE EXTRACTION ATTEMPT (2026-08-12, cont.): a gap in §26.3 found and
+fixed; the exact peeling identity (remainder renormalization with zero
+error); partial extraction; the two lemmas that remain.
+
+### 27.1 Correction to §26.3 [gap found by own attack]
+
+The claim "positive-fraction cluster ⟹ dead by Theorem R" is WRONG as
+stated. Theorem R kills clusters that carry the COVERING DUTY (all of A, or
+the terms responsible for the 2ⁿ character coverage). A positive-fraction
+cluster can coexist with a high-rank remainder that covers: peeling
+f = f_clu + f_rest leaves f_rest decomposing a MODIFIED target
+2Bδ₀ − f_clu, and nothing yet bounds the rest. The extraction target lemma
+must be run as a PEELING RECURSION with target corrections — exactly the
+remainder-renormalization problem §6c flagged as the load-bearing design
+point. Today's find: in the squaring frame that renormalization is EXACT:
+
+### 27.2 ★★ Theorem P (the peeling identity) [PROVED — zero error terms]
+
+Let h be any function (the peeled cluster part), f_rest := 2Bδ₀ − h, and
+λ := 2B − 2h(0). Then
+    **f_rest² − λ·f_rest = h·(h + λ).**
+*Proof.* (2Bδ−h)² = (4B² − 4Bh(0))δ + h² using δ² = δ, δh = h(0)δ; subtract
+λ(2Bδ − h) and the δ-coefficient cancels identically by the choice of λ. ∎
+So the remainder satisfies a PERTURBED idempotency whose defect h(h+λ) has
+character sparsity ≤ S_h² + S_h, with S_h ≤ |clu|·2^{2R} for a radius-R
+cluster (Gauss expansion after conjugation). Peeling a log-radius cluster
+costs a defect of sparsity 2^{O(log² N)} — exponentially small compared to
+the 2ⁿ Veronese. In the convolution frame: a★a − λa equals a defect of
+controlled support plus a circuit; the §6d five-way trichotomy now has an
+exact, error-free algebraic skeleton. This is the identity the 2026-08-01
+programme wanted ("B″-rem ... do FIRST") and could not have in the
+approximate setting.
+
+### 27.3 Partial extraction [PROVED, one regime]
+
+In the top-scale-thick regime of branch (ii) (the dependency mass of the
+circuit sitting at scale R = O(log N): ~N² pairs (v,w) with all sums in a
+rank-R ball around u*), fixing a partner w of maximal pair-degree d ≥
+(#pairs)/N ≈ N and subtracting pairs (v₁,w), (v₂,w) gives
+rank(v₁ − v₂) ≤ 2R: **a cluster of size ~N at radius O(log N) inside A
+itself.** This is the first rigorous "thick product cloud ⟹ cluster in A"
+step; other spread regimes need the full trichotomy iteration.
+
+### 27.4 Self-duality [PROVED, structural]
+
+Fourier transform maps the problem to itself: the dual of a quadratic
+phase is a coset-supported quadratic phase and vice versa (Gauss), δ₀ ↔
+constant, so frank_cl(δ₀) equals the minimal signed quadratic-coset-atom
+tiling of the constant function. Any future asymmetric tool can be applied
+on either side.
+
+### 27.5 The honest remaining architecture
+
+The extraction lemma ("cluster or Ω̃(n²)") reduces, via Theorem P and
+27.3, to TWO named lemmas:
+ (L1) PERTURBED (SANYAL-V): a function of Fourier sparsity s on V̂ that is
+      {0,λ}-valued on all but 2^{O(log²s)} points of the Veronese has
+      Fourier dimension Õ(√s) (or any o(s)). [The terminal state of the
+      peeling recursion: branch (i) with defect exceptions.]
+ (L2) SPREAD EXTRACTION: in the non-top-scale regimes of branch (ii), the
+      §6d/§6k trichotomy iteration reaches either a peelable cluster or
+      Ω̃(n²) directly, with the defect budget of Theorem P respected.
+Both are well-posed; neither is proved; nothing else is missing. Every
+other component of the superlinear claim for the AND-delta is now a
+theorem in this file: branch (i) at Ω̃(n²) (SQ-i), subgroup case sharp
+(SQ), total clusters exponentially dead (R), peeling exact (P), one
+extraction regime done (27.3).
