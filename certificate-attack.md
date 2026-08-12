@@ -3719,3 +3719,65 @@ ever for beating the folklore shape.
 The program's goal (superlinear for the QUP/AND) is now one named
 Fourier-analytic question away, with the reduction fully proved and both
 flanks (subgroup, Boolean) closed at or above the target.
+
+## 26. DISCLOSURE, THE RANK-PROFILE INEQUALITY, AND THE NEW SHAPE OF BRANCH (ii)
+(2026-08-12)
+
+### 26.1 Disclosure: Theorem SQ's overlap with the autocorrelation reduction
+
+Checked against Part II: Theorem SQ is the §7.12 autocorrelation reduction
+SPECIALIZED to the real target δ₀ (f² = 2Bf is |f|²-flatness for a real
+two-valued f), and SQ-i's mechanism is Cor 7.12.1's. What is genuinely new
+in §§24–25: (a) the δ-specialization needs only PLAIN F₂ Sanyal — the
+S₄/complex-Sanyal caveats (§7.14, F5) vanish, so the branch-(i) bound is
+unconditional-within-branch rather than (H1)-conditional; (b) the branch
+condition c ≡ 0 is checkable and exactly complementary (c ≠ 0 IS the
+dependent branch λ ≠ 0 of Part II, with the NEW pinning supp c ⊆ A+A,
+c ≡ 1_O★1_O mod 2); (c) the Veronese geometry and the sharp subgroup
+analysis (isolating systems ↔ avoiding subgroups; folklore forced) are new.
+The campaign has, honestly, come around the great circle to Part II's open
+dependent branch — but with new weapons. One of them, found today, changes
+that branch's economics:
+
+### 26.2 ★★ Theorem R (rank-profile / character-covering inequality) [PROVED]
+
+A classical quadratic phase of symplectic rank ρ has character-support of
+size 2^ρ (Gauss expansion on the row space). δ₀ has FULL character support
+(δ̂₀ ≡ 2^{−n} ≠ 0). A decomposition must cover every character:
+    **Σ_{i=1}^{N} 2^{ρ_i} ≥ 2ⁿ.**
+Elementary, unconditional, and target-generic: it holds for ANY target with
+full Fourier support — including e(P_T), hence for frank₃ of the magic
+phase (μ₄ version via twisted-rank supports). Folklore satisfies it with
+slack (Σ = 5^{n/2}). Corollaries:
+ (a) **Low-rank decompositions are exponentially impossible:** all ranks
+     ≤ ρ₀ ⟹ N ≥ 2^{n−ρ₀}.
+ (b) **Theorem F's cluster corollary strengthened for free:** if all
+     phases share a quadratic part q₀ (any rank!), conjugating by
+     (−1)^{q₀} fixes δ₀ pointwise (δ₀·(−1)^{q₀} = ±δ₀) and re-centers the
+     cluster at rank 0: N ≥ 2ⁿ — not 2^{n−r}. More generally A ⊆ ball(q₀,R)
+     in the rank metric ⟹ N ≥ 2^{n−2R}: **the cluster branch at radius R
+     is dead below 2^{n−2R}; at the thickness scale R = O(log N) this
+     forces N ≥ 2^{n−O(log N)}, i.e. clusters are exponentially dead.**
+ (c) The rank profile of any small decomposition must be top-heavy:
+     ≥ 2^{n−1} of the covering mass sits on terms of rank ≥ n − 1 − log₂N.
+
+### 26.3 The new shape of branch (ii) [assessment, with the derivation]
+
+Branch (ii): the circuit c ≠ 0, supp c ⊆ A+A, and the dependency-thickness
+lemma (§6k.1) forces a rank-metric cluster at some scale ≤ 4log₂N inside
+the product cloud. Part I's extraction machinery (§6d–§6l) converts
+product-cloud thickness into A-structure, and its terminal difficulty was
+always the CLUSTER/ANNULUS LEAF — the configuration the iteration bottoms
+out on. Theorem R(b) kills that leaf EXPONENTIALLY for the δ-target: any
+cluster the extraction isolates dies at rate 2^{n−2R}. What remains open is
+not the leaf but the EXTRACTION BOOKKEEPING: threading §6d's B″-rem
+five-way trichotomy and §6k's cascade from "thick spot in A+A" to "cluster
+in (a positive-weight part of) A" with controlled losses. This was exactly
+the §6l/§6m residual question — but the game is now easier: the cascade no
+longer needs to terminate in a *bounded* number of steps against a hard
+leaf; ANY arrival at a cluster of radius O(log N) ends the game
+exponentially. NEXT (the concrete lemma to attempt): a δ-specific
+extraction — use that c's coefficients are PINNED (c = a★a − 2Ba) to run
+the §6d trichotomy on the circuit directly, aiming for "either A contains
+a positive-fraction radius-O(log N) cluster (dead by R) or N ≥ Ω̃(n²)
+(matching branch (i))".
