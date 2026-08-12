@@ -4229,3 +4229,62 @@ The two consumption points transport onto ALREADY-MAPPED walls:
  (T3) Syzygy merging count: replace Lemma 3.4's pairing by certificate
       bookkeeping at depth 1 (canonical, by CERT-FIBER), with the zero-one
       law bounding how much failure mass a leaf can carry.
+
+## 34. SIEGE PHASE 2 (2026-08-12, cont. 9): the ToC engine audited to the
+bottom; the 2-adic folding lemma; the popular-difference identification; an
+erratum to §24.2(a).
+
+### 34.1 ToC audit complete: the improvement is amortization, not engine
+
+Full text obtained and read. The ToC version's √s·log s comes from Tal's
+amortization of the SAME procedure as the arXiv version: pick the
+largest-sparsity leaf g^{(i)} (sparsity s^{(i)}), make it constant at cost
+q^{(i)} = O(√s^{(i)}) (TWXZ), get Δℓ^{(i)} ≥ s^{(i)}/2 (constancy forces
+every parity of ĝ to pair up — Lemma 3.4), and use Lemma 3.3
+(s^{(i)} ≥ (ℓ^{(i−1)})²/s, via the uncertainty principle for arbitrary REAL
+sparse polynomials — Boolean-free) so that q^{(i)} = √s·O(Δℓ/ℓ): the
+harmonic telescope gives O(√s log s). CONFIRMED FINAL: Boolean-ness is
+consumed only in (C1) TWXZ folding-to-constancy (±1 values: ‖f̂‖∞ ≥ 1/‖f̂‖₁
+and the endgame) and (C2) Parseval ‖f̂‖₁ ≤ √s. All counting and
+amortization transports verbatim.
+
+### 34.2 ★ The 2-adic folding lemma [PROVED — first piece of the 2-adic TWXZ]
+
+Folding F along w ∈ V (restricting V̂ to ⟨ξ,w⟩ = b) merges coefficient
+pairs a(q) ± a(q+w) — and on the variety side restricts z to the quadric
+cell {w(z) = b}. If a(q), a(q+w) have EQUAL 2-adic depth d (both odd after
+scaling by 2^{−d}), then on at least one side the merged coefficient has
+depth ≥ d+1 (odd + odd = even): **folding two equal-depth coefficients
+along their difference strictly gains depth on one side, at cost one
+quadric-cell query.** The deepest layer of the coefficient vector can
+always be reduced pairwise; the V′-tight depth (n/2) is the total budget.
+
+### 34.3 The popular-difference identification [the transported engine's
+efficiency criterion — third independent arrival]
+
+One fold merges ALL pairs at difference w simultaneously. So the 2-adic
+folding engine is EFFICIENT iff the deep coefficient layers have POPULAR
+DIFFERENCES (many pairs sharing one difference), and expensive (≈ |layer|
+folds) iff the layers are difference-Sidon. This is exactly the
+POPULAR-DIRECTION question of §10.4 (fold-count programme), reached now a
+third time and from the TWXZ side: the enemy evades the transported Sanyal
+engine only by keeping every 2-adic layer of its coefficient vector
+Sidon-like in the difference sense — while simultaneously satisfying the
+odd-layer design laws (ΣM = 0, Σℓ = 0, the Pfaffian design), the zero-one
+failure geometry, and exponential heights. SIDON-LAYER QUESTION (Phase 3):
+can the odd layer of a small decomposition be difference-Sidon? (Part I's
+Theorem A′ killed Sidon systems for unimodular targets; the δ-target
+version is open.)
+
+### 34.4 Erratum to §24.2(a) (mod-2 pinning is vacuous off the origin)
+
+In an F₂-vector space, v + w = u with v = w is impossible for u ≠ 0, so
+(a★a)(u) = Σ_{ordered pairs} is automatically EVEN for every u ≠ 0: the
+statement "c ≡ 1_O★1_O (mod 2)" is true but contentless off 0 (both sides
+vanish identically there). The real pinning starts one layer deeper:
+    **c(u) ≡ 2·r_O(u) (mod 4) for u ≠ 0, n ≥ 6,**
+where r_O(u) := #{unordered pairs {o,o′} ⊆ O, o ≠ o′, o + o′ = u} — the
+circuit's mod-4 layer reads the UNORDERED sumset representation function of
+the odd layer. (The 2Ba term has v₂ ≥ v+1 and is invisible mod 4 for
+n ≥ 6.) Downstream uses unaffected (Φ, mass, ENG, CERT-FIBER, DH used
+exact values); the squaring-note's Theorem statement to be corrected.
