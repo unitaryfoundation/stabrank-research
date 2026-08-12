@@ -1036,3 +1036,23 @@ Established 2026-07-31:
   blocked by "failure could be one point"); Parseval pins the failure
   mass to Σc(u)². Next: second moments of ĉ over the twist lattice vs
   per-edge structure to bound engagement counts.
+
+- SESSION 2026-08-12 (Fable 5, cont. 5) — SECOND-MOMENT RUN
+  (certificate-attack.md §31). ★★ Theorem CERT-FIBER: on the ij-flip
+  fiber, every ĝ_kl with kl ≠ ij vanishes and ĝ_ij = −4(−1)^{z_iz_j}, so
+  the multiplier transforms of ANY certificate are DETERMINED on their
+  own fibers: m̂_ij|fiber = ∓¼T_ij(T_ij−2B)(−1)^{z_iz_j} — certificates
+  are canonical at depth 1, syzygy freedom lives off-fiber. ★ Integrality
+  gap: â integral ⟹ |ĉ| ≥ 2B−1 on the failure set (failures are never
+  faint). ★ Circuit mass bound: with Theorem Φ's abundance + Parseval:
+  ‖c‖₂ ≥ (2B−1)/N and max|c(u)| ≥ (2B−1)/N² — the first quantitative
+  lower bound on the canonical obstruction (mass ≥ 2^{n/2}/N). Computed:
+  first-order twist-lattice moments are Parseval identities (E_F[T_F] =
+  affine part, E_F[T_F²] = exact-form cluster masses; layer Parseval
+  trivial) — raw moments carry no tension; the information sits in the
+  I-ADIC GRADING: I² vanishes on the whole depth-1 layer, so the
+  canonical circuit has an I-adic order k* (new invariant): k* = 1 ⟺
+  engagement (canonical certificates); k* ≥ 2 = "deep hiding", open and
+  load-bearing: if failures must surface at depth 1, engagement counting
+  opens; if not, CERT-FIBER generalizes layer-by-layer up the filtration.
+  No N-bound moved; honest status recorded.
