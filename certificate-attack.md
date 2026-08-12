@@ -3849,3 +3849,71 @@ other component of the superlinear claim for the AND-delta is now a
 theorem in this file: branch (i) at Ω̃(n²) (SQ-i), subgroup case sharp
 (SQ), total clusters exponentially dead (R), peeling exact (P), one
 extraction regime done (27.3).
+
+## 28. THE (L1) ATTACK (2026-08-12, cont. 2): the formulation error owned;
+the certificate-lemma identity of the gap; ★ the local generation theorem
+for circuits — a new attack surface with exactly n²/2 generators.
+
+### 28.1 (L1) as stated in §27.5 is wrong-shaped [owned]
+
+Two errors of formulation. (a) Peeling INFLATES the count: characters are
+rank-0 dictionary elements, so replacing a cluster by its Gauss expansion
+is a re-expansion inside the same dictionary — N increases by the factor
+2^{O(R)}, and with R = Θ(log N) the defect budget 2^{O(log²N)} eats any
+poly(n) bound. (b) The defect h(h+λ) is small in CHARACTER sparsity, not
+in pointwise support: the terminal state is not "Boolean on the Veronese
+minus few exceptions". Correcting both: the statement actually needed is
+(SANYAL-V) with NO exceptions — F of sparsity s, exactly {0,λ}-valued on
+the whole Veronese, must have dimension collapse. But that is precisely:
+any two-valued function with an N-term quadratic-phase decomposition has
+dim span ≤ Õ(√N) — **the certificate lemma at degree 2, the programme's
+original crux**, exactly as the §7.9 calibration predicted (it is
+equivalent-hardness to the super-linear QUP; there was never going to be
+a shortcut around it). The squaring dichotomy's true contribution stands
+unchanged: the c ≡ 0 case of the certificate lemma is PROVED (honest
+Sanyal on V̂), for every two-valued target, not just δ.
+
+### 28.2 ★★ Theorem I-GEN (local generation of all circuits) [PROVED]
+
+Let I := ker(eval: Q[V] → functions on F₂ⁿ) — the ideal of ALL circuits
+among classical quadratic phases (an ideal: eval is an algebra map, since
+phases multiply exactly). Writing X_i := (−1)^{z_i}, X_{ij} := (−1)^{z_iz_j},
+the pointwise identity
+    2(−1)^{z_iz_j} = 1 + X_i + X_j − X_iX_j
+(checked on all four points) says the five-term local element
+    g_{ij} := 2x_{ij} − 1 − x_i − x_j + x_ix_j ∈ Q[V]
+is a circuit. A character ξ of Q[V] assigns ±1 freely to the generators;
+ξ kills all g_{ij} iff X_{ij} is DETERMINED as (−1)^{z_iz_j} with
+z_i := (1−X_i)/2 — i.e. iff ξ = ev_z. So the common zero set of
+{g_{ij}}_{i<j} is EXACTLY the Veronese, and since Q[V] ≅ Q^{2^{|V|}} is
+semisimple (ideals ↔ character subsets, and any elements cutting out a
+character set generate its vanishing ideal):
+    **I = ( g_{ij} : 1 ≤ i < j ≤ n ) — every circuit among quadratic
+    phases, of any size and complexity, is a group-algebra combination of
+    the C(n,2) local five-term circuits.**
+The syzygies of the entire dictionary are locally generated, with exactly
+n(n−1)/2 generators — the first finite presentation of the circuit ideal
+in this programme, and (suggestively) the generator count is the very
+quantity Ω(n²) the goal demands.
+
+### 28.3 The new attack surface: syzygy complexity [programme]
+
+Branch (ii)'s circuit now has a certificate: c = a★a − 2B·a =
+Σ_{i<j} m_{ij} ★ g_{ij} for multipliers m_{ij} ∈ Q[V]. Crisp questions:
+ (Q1) ACTIVATION COUNT: must Ω(n²) of the g_{ij} appear (m_{ij} ≠ 0) for
+      the δ-target? (δ₀ is full-dimensional: no coordinate is spared —
+      plausible via a specialization argument: setting z_j = 0 kills all
+      g_{ij} involving j and must collapse the certificate consistently
+      with the restriction laws of §17.2.)
+ (Q2) ACTIVATION vs N: does each activated generator force a distinct
+      "witness" inside A+A (supp c ⊆ A+A pins the certificate's reach)?
+      An affirmative pair (Q1)+(Q2) is a route N² ≳ n² … i.e. N ≥ Ω(n) —
+      LINEAR again unless witnesses multiply; honest note: the naive
+      count caps at linear (supp c ≤ N² vs n² activations gives nothing);
+      the leverage must come from the multipliers' SUPPORT geometry.
+ (Q3) NULLSTELLENSATZ DEGREE: minimal total support of certificates for
+      the specific c of a small decomposition — the 2-adic tools (V′, M)
+      apply to the certificate equation itself.
+Status: I-GEN is proved and new; the counting questions are open; no
+overclaim — the certificate lemma remains the crux, now with a finite
+presentation of its obstruction ideal to work against.
