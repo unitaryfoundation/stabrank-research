@@ -4409,3 +4409,64 @@ heights re-enter, but only mod small powers) together with 36.3's
 exclusive-radical squeeze. μ is precisely a popular-difference measure: the
 §10.4 / §34.3 three-fold convergence point, now carried by a single named
 combinatorial invariant of a constrained design.
+
+## 37. SIEGE PHASE 5 (2026-08-12, cont. 12): the carry-absorption structure of
+level 2; the fixed-point discovery; the log-rank calibration.
+
+### 37.1 Level 2 = carry absorption [derived]
+
+At each window T the level-2 (mod-4) law reads: bit₁(C(T)) + Σ_{i∈O} γᵢ·
+bit_T(i) + Σ_{i∈O₂} bit_T(i) ≡ 0, where C(T) = #on-terms of the odd layer,
+γᵢ = the second coefficient bit (FREE to the adversary), and O₂ = the
+weight-1 layer (also free). Since bit₁(C(T)) = e₂(bit-functions of O), the
+level-2 system says exactly:
+    **the elementary-symmetric square e₂ of the odd layer's det-type bit
+    functions must be expressible as a (|O| + |O₂|)-sparse linear
+    combination of det-type bit functions.**
+The adversary escapes level 2 iff the quadratic content of its own layer is
+sparsely re-expressible in the dictionary of layer-functions. Forcing
+|O₂| ≥ f(m, μ) for high-μ layers would cascade down the weight filtration —
+but each level's forcing question is AGAIN "quadratic content needs many
+linear terms": the certificate-lemma shape.
+
+### 37.2 ★ The fixed-point discovery [assessment, load-bearing]
+
+Every reduction this campaign has produced — the squaring dichotomy, the
+window hierarchy, the design laws, the folding engine, now the carry
+absorption — reproduces, at its final step, the SAME question shape:
+sparse expressibility of quadratic content in a quadratic-phase-type
+dictionary. The problem is a FIXED POINT of its own reduction structure:
+it is self-similar at every 2-adic level, every window scale, and every
+branch. This is not an accident of our methods; it is strong evidence that
+no elementary bootstrap closes the gap, because any bootstrap re-enters
+the crux one level down with the same face.
+
+### 37.3 The log-rank calibration [from the literature, verifiable]
+
+Sanyal's paper records (attributed to Hatami–Hosseini–Lovett, SICOMP 2018)
+that the TWXZ polylog-constancy conjecture — the statement that would
+improve his engine to optimal — is EQUIVALENT to the log-rank conjecture
+for XOR functions. Our crux ((SANYAL-V)/the certificate lemma, and now the
+μ-question) is a variety-restricted relative of exactly that circle: the
+same folding economics, the same constancy engines, the same fixed-point
+shape. Honest calibration: the residual gap of this programme plausibly
+sits at log-rank-conjecture difficulty — a famous, decades-open barrier —
+and the campaign's fixed-point phenomenology is consistent with exactly
+that. This does NOT diminish what is proved (branch-(i) superlinear
+unconditionally within branch; the sharp subgroup case; the reduction of
+everything else to μ); it locates the residue among problems where
+breakthroughs are measured in decades, and where the right next move is
+exposure to the community, not another private session.
+
+### 37.4 Programme status (end of siege phases 1–5)
+
+PROVED this siege: the transport map, the 2-adic folding lemma, the
+determinant reformulation, the |O|=4 Sidon kill, the generalized escape,
+the μ-invariant identification, the carry-absorption structure. The
+programme's standing results: superlinear Ω̃(n²) for every idempotent
+decomposition; sharp 2^{⌈n/2⌉} for subgroup spectra; exponential kills for
+clusters/low-rank/flag-coherent/surjective classes — together these cover
+every construction type known to exist. The single residue: the μ-question
+(equivalently the certificate lemma), calibrated at log-rank difficulty.
+RECOMMENDATION: fold the siege results into the notes; state the
+μ-question as the programme's flagship open problem; seek external eyes.
