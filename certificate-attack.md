@@ -4470,3 +4470,67 @@ every construction type known to exist. The single residue: the μ-question
 (equivalently the certificate lemma), calibrated at log-rank difficulty.
 RECOMMENDATION: fold the siege results into the notes; state the
 μ-question as the programme's flagship open problem; seek external eyes.
+
+## 38. THE χ-HEIGHT ATTEMPT (2026-08-12, cont. 13): an arithmetic error found
+and fixed (Master Lemma floor is 2|T|, not |T|); the magic-phase forced-
+denominator theorem; the barrier for unrestricted χ.
+
+### 38.1 Erratum to §19.2 / twoadic-note V′₄ [arithmetic]
+
+In Z[ω₈], λ = 1 − ω₈, (2) = (λ)⁴, N(λ) = 2. The §19.2 check claimed
+v_λ(i−1) = 1; in fact N_{K/Q}(1−i) = (N_{Q(i)/Q}(1−i))² = 4, so
+v_λ(1−i) = 2. Consequently every elementary factor of a μ₄ phase has
+λ-cost ≥ TWICE its coverage (depth-1 linear: cost 2, covers 1; classical:
+cost 4, covers ≤ 2), and the Master Lemma floor improves to
+    **v_λ(c_T(p)) ≥ 2|T| for every μ₄ quadratic phase** (attained: i^z at
+singletons gives v(i−1) = 2; full-rank classical pairs give v(−2) = 4).
+V′₄ correspondingly improves to v_λ(β) ≥ 2n − O(1) for δ-targets — NOW
+genuinely tight against classical folklore inside the μ₄ frame
+(v_λ(2B) = 4⌈n/2⌉ ≈ 2n ✓); the note's earlier tightness remark (folklore
+"within 1") was wrong (folklore sits at 2n, the old bound at n).
+
+### 38.2 ★★ Theorem MD (magic-phase forced denominators) [PROVED]
+
+Target ω₈^{|z|}: the window coefficients FACTOR: c_T(ω₈^{|·|}) =
+(ω₈−1)^{|T|} = (−λ)^{|T|}, so v_λ(target at T) = |T| EXACTLY — the magic
+target sits on the OLD (understated) floor; against the CORRECTED floor
+2|T| there is linear slack. For any full-support decomposition
+Σaᵢpᵢ = β·ω₈^{|z|} (μ₄ phases; a ∈ Z[ω₈] normalized λ-primitively): the
+top window gives 2n ≤ v_λ(β) + n:
+    **v_λ(β) ≥ n:  full-support stabilizer (= frank₃) decompositions of
+    the magic phase have forced denominators of λ-depth n (2-adic depth
+    n/4).**
+This overturns §15.3's belief that the λ-adic route bites only for
+δ-targets — that belief rested on the understated floor.
+
+### 38.3 ★★ Theorem Hχ (height–length tradeoff, full-support magic) [PROVED]
+
+Singleton windows: c_{{j}}(p) = p(e_j) − 1, |c| ≤ 2; target coefficient
+−λ. Some Galois conjugate has |σ(β)| ≥ |N(β)|^{1/4} ≥ 2^{v_λ(β)/4} ≥
+2^{n/4}; conjugating the whole identity (σ maps the dictionary to itself)
+and applying the singleton window there:
+    **N · H̃ ≥ c₀·2^{n/4},  H̃ := max house of the aᵢ, c₀ = sin(π/8):**
+bounded-height full-support stabilizer decompositions of |T⟩^{⊗n} are
+exponentially long. Consistency: blocks-of-3 (N = 4^{n/3}, H̃ = O(1)) and
+characters (N = 2ⁿ) satisfy it with room ✓. Tightness of the n/4 exponent
+unknown (both constructions overshoot; recorded as open).
+
+### 38.4 ★ Theorem Bχ (barrier for unrestricted χ) [PROVED]
+
+For the FULL stabilizer dictionary, every window admits unit-valuation
+terms: c_T(δ_x) = ±[supp x ⊆ T], and more generally any
+full-rank-on-support state attains the minimum. Hence NO window functional
+forces coefficient depth for unrestricted stabilizer decompositions: the
+λ-adic tradeoff mechanism provably does not transport to χ proper. This
+is an arithmetic explanation of the strict χ < frank gap: the full-support
+sub-dictionary is λ-adically rigid; adding low-support states makes the
+dictionary λ-adically complete. (Small positive remnant: decompositions
+into strictly-degenerate-on-support states obey a covering bound
+Σ2^{ρᵢ−kᵢ} ≥ 1.)
+
+### 38.5 Note patches required
+
+twoadic-note: correct the μ₄ tightness remark and strengthen V′₄ to 2n;
+demos-note: add Demonstration D (§§38.1–38.4). The criticality pattern
+(the magic state sits exactly on extremal floors — SS-tightness,
+depth–rank balance, and now the window floor) continues.
