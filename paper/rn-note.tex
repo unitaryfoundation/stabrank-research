@@ -86,9 +86,7 @@ The quantity arose as the mod-$2$ shadow of a problem about exact
 decompositions of quadratic-phase functions, which in turn is the
 combinatorial core of lower-bound questions for the stabilizer rank of
 magic states in quantum computation
-%% TODO: cite MT24 (arXiv:2305.10277), Labib--Russo (arXiv:2605.28586),
-%% and the Quantum 2022 paper posing the higher-order Sanyal question.
-\cite{MT24,LR26}. Full-support decompositions of the function
+\cite{MT24,LR26,Lab22}. Full-support decompositions of the function
 $z \mapsto \omega_8^{|z|}$ into quadratic phases
 $i^{d \cdot z}(-1)^{q(z)}$ project, coefficient by coefficient, onto
 systems of the form~\eqref{eq:def}; the symmetry requirement on the
@@ -380,8 +378,9 @@ in the supplementary material
 
 A remark on the uniformity of the mechanism: every case of the proof
 ends the same way, with the top constraint forced to vanish modulo
-the $|T| \le 3$ layer. We do not know a case-free proof; finding one
-is Problem~\ref{prob:casefree}.
+the $|T| \le 3$ layer. Theorem~\ref{thm:no4} later supersedes this
+argument with a uniform one covering every $n \ge 5$, so the case
+analysis below is kept only for the record.
 
 \subsection{No $4$-family at $n = 6$ and $n = 7$: exhaustion with
 reductions}\label{subsec:method}
@@ -966,6 +965,18 @@ $r(n) \ge n/3 + 2$. A lower bound of order $n$ is the ceiling here, and
 it is the same order as the upper bound $2\lceil n/2 \rceil$. Nothing
 superlinear can come out of the low-degree layers alone.
 
+Declaring the limit of one's own method is the normal state of affairs
+in the neighbouring literature on stabilizer rank rather than a
+confession: no barrier theorem of the natural-proofs kind is known
+there, and instead the linear bounds of~\cite{PSV22, Lab22, LS22} each
+come with an explicit statement of the step that caps them, as does
+the quadratic bound of~\cite{MT24}. We record
+Proposition~\ref{prop:reach} in that spirit, and it is worth saying
+which step does the capping here: the degree-$2$ and degree-$3$ layers
+see the diagonals only through the matrix $[d_2 \cdots d_N]$, whose
+rank is at most $N-2$, so they cannot constrain more than $N-2$ of the
+$N-1$ free graphs.
+
 \section{Open problems}\label{sec:open}
 
 \begin{question}\label{prob:construction}
@@ -1139,8 +1150,23 @@ states,
 
 \bibitem{LR26}
 F.~Labib and V.~Russo,
+\newblock Stabilizer rank bounds for magic-state orbits,
 \newblock arXiv:2605.28586.
-%% TODO(vprusso): confirm title/author list before submission.
+
+\bibitem{PSV22}
+S.~Peleg, A.~Shpilka, and B.~L.~Volk,
+\newblock Lower bounds on stabilizer rank,
+\newblock Quantum \textbf{6}, 652 (2022), arXiv:2106.03214.
+
+\bibitem{Lab22}
+F.~Labib,
+\newblock Stabilizer rank and higher-order Fourier analysis,
+\newblock Quantum \textbf{6}, 645 (2022), arXiv:2107.10551.
+
+\bibitem{LS22}
+B.~Lovitz and V.~Steffan,
+\newblock New techniques for bounding stabilizer rank,
+\newblock Quantum \textbf{6}, 692 (2022), arXiv:2110.07781.
 
 \end{thebibliography}
 
