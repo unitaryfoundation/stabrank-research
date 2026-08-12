@@ -1015,3 +1015,24 @@ Established 2026-07-31:
   at the AND corners — the multiplicative heart of the target inside the
   syzygy structure. No N-bound advance today; next: corner-engagement
   counting (Q1'), minimal generating sets as activation dimension (Q2').
+
+- SESSION 2026-08-12 (Fable 5, cont. 4) — ENGAGEMENT COMPUTABLE + THE
+  ZERO-ONE LAW (certificate-attack.md §30). ★★ Theorem ENG: x_ij appears
+  in exactly one generator, so pair (i,j) is needed in EVERY certificate
+  ⟺ ĉ ≠ 0 on the ij-flipped Veronese ⟺ the EDGE PART
+  f_ij = Σ_{q ∋ ij}a_q(−1)^q fails B-quantized-indicator structure
+  (values {0,−B} off 0). Engagement is a property of the decomposition,
+  computable, not certificate-relative. Folklore verified: all pairs
+  non-engaged (consistent: branch (i), c ≡ 0). Twist lattice: iterated
+  edge flips reach the ENTIRE character group — branch (i) ⟺ every
+  iterated twist of the decomposition is two-valued. ★★★ Theorem Φ
+  (zero-one law): supp ĉ = Φ := {ξ: â ∉ {0,2B}} EXACTLY, and c has
+  ≤ N²-ish support, so Donoho–Stark gives |Φ| ≥ 2^D/N² in branch (ii):
+  NO MIDDLE GROUND — either perfectly Boolean on all 2^D characters
+  (⟹ N ≥ Ω̃(n²), SQ-i) or non-Boolean on a ≥ 1/N² fraction of the whole
+  character space while staying Boolean on the tiny Veronese island.
+  The sharpest form of the crux to date. Failure abundance unlocks
+  averaging/second-moment arguments over twist positions (previously
+  blocked by "failure could be one point"); Parseval pins the failure
+  mass to Σc(u)². Next: second moments of ĉ over the twist lattice vs
+  per-edge structure to bound engagement counts.
