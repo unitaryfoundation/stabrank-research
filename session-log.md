@@ -1195,3 +1195,26 @@ Established 2026-07-31:
   at level-≥2 carries + exclusive radicals. μ = the popular-difference
   measure: the three-fold convergence point now carried by one named
   invariant of a constrained design.
+
+- SESSION 2026-08-12 (Fable 5, cont. 12) — SIEGE PHASE 5: THE FIXED POINT
+  (certificate-attack.md §37). Level-2 analysis: the mod-4 laws are CARRY
+  ABSORPTION — bit₁ of the odd layer's window counts equals e₂ of its
+  det-type bit functions, and the law says this quadratic object must be
+  (|O|+|O₂|)-sparsely re-expressible in det-type functions, with the
+  second coefficient bits and the weight-1 layer as the adversary's free
+  absorbers. Forcing questions at every level have the SAME shape:
+  sparse expressibility of quadratic content — ★ THE FIXED-POINT
+  DISCOVERY: the problem is self-similar under every reduction the
+  campaign owns (squaring, windows, designs, folding, carries); no
+  elementary bootstrap closes it because every bootstrap re-enters the
+  crux one level down. LOG-RANK CALIBRATION (from Sanyal's paper, citing
+  Hatami–Hosseini–Lovett SICOMP 2018): the TWXZ polylog-constancy
+  conjecture is EQUIVALENT to the log-rank conjecture for XOR functions;
+  our residue (μ-question / certificate lemma) is a variety-restricted
+  relative of that circle — plausibly log-rank-hard. What stands proved:
+  superlinear for every idempotent decomposition; sharp subgroup case;
+  exponential kills covering every known construction type; everything
+  else reduced to μ. RECOMMENDATION RECORDED: consolidate the siege into
+  the notes, state the μ-question as the flagship open problem, seek
+  external eyes — the residue now belongs to the community-scale
+  difficulty class, and the campaign's proper deliverable is the map.
