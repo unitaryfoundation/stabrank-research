@@ -1,0 +1,559 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{tool}[theorem]{Tool}
+\newtheorem{openq}[theorem]{Open question}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Vd}{\widetilde{V}}
+\newcommand{\scope}[1]{\smallskip\noindent\emph{Scope.} #1}
+
+\title{Exact quadratic Fourier analysis:\\
+a toolkit, demonstrations, and an interpolation algorithm}
+\author{}
+\date{Draft of August 12, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We develop \emph{exact} quadratic Fourier analysis: the study of exact
+representations $f = \sum_{i=1}^{N} c_i\,p_i$ of functions on $\F^n$
+into quadratic phase functions ($p = (-1)^q$, $\deg q \le 2$, and the
+nonclassical $\mu_4$ variants), in the regime where identities hold
+exactly rather than up to Gowers-norm error. Part I presents a toolkit
+of techniques with proven scopes and proven limitations: exact
+arithmetic normalization and a window (multilinear-coefficient)
+calculus; $2$-adic valuation technology (granularity, forced
+denominators, height--length tradeoffs, minor depth); a group-algebra
+frame in which decompositions become sparse interpolation on a
+Veronese variety; the finitely presented ideal of all linear relations
+among quadratic phases; exact difference and folding calculi; and
+rank-metric covering tools. Part II demonstrates the toolkit beyond
+its native problem: (A) a Chevalley--Warning-free proof of the sharp
+linear lower bound for isolating quadratic systems; (B) a new
+degree--complexity theorem, $\deg_{\F} f \le 2\log_2(NH) + 2t_0(f) +
+2$, tight for AND, implying that nearly half of all Boolean functions
+have $N \cdot H \ge 2^{\lceil n/2\rceil - 1}$ in every exact
+quadratic-phase representation; (C) the complete basic structure of
+the relation module (independence at three terms, classified minimum
+at four, generation at five, minimal relations do not generate);
+(D) forced denominators of $2$-adic depth $n/4$ and a height--length
+tradeoff $N\widetilde H \ge \sin(\pi/8)\,2^{n/4}$ for full-support
+stabilizer decompositions of the magic state, together with a proof
+that the mechanism cannot extend to unrestricted stabilizer rank ---
+an arithmetic account of the gap $\chi < \mathrm{frank}$. Part III
+turns the theory into an algorithm: exact recovery of sparse
+quadratic-phase functions from evaluation queries (``subspace Gauss
+spectroscopy''), with identifiability delimited exactly by the
+four-term relations, and an exact-integer implementation whose
+experiments --- including failure modes that reshaped the design ---
+are reported. We close with applications: decomposition tomography
+and precision--length frontiers for quantum simulation, exact
+learning, higher-order differential cryptanalysis, and computational
+experiments on the programme's own open questions.
+\end{abstract}
+
+\tableofcontents
+
+\section{Introduction}\label{sec:intro}
+
+Quadratic Fourier analysis, in the tradition of Gowers norms and
+inverse theorems, is quantitative and approximate: functions are
+decomposed into quadratic phases up to errors measured in $U^3$. This
+paper develops the \emph{exact} regime: identities
+$f = \sum_i c_i p_i$ that hold pointwise, with the integrality,
+valuation, and ideal-theoretic structure that exactness makes
+available and that approximation destroys. The motivating problem is
+the quadratic uncertainty principle (QUP) for AND --- the minimal
+length of an exact quadratic-phase decomposition of a point indicator,
+with known bounds $n/2 \le N_{\min} \le 2^{n/2} + O(1)$ and even
+super-linearity open --- and its quantum-information counterpart, the
+stabilizer rank of magic states. The techniques, however, are not
+specific to those targets, and this paper is organized to demonstrate
+exactly that.
+
+\textbf{Contributions.}
+(1) \emph{The toolkit} (Part I): eight families of techniques, each
+stated in reusable generality with mechanism, origin, and ---
+distinctively --- proven boundaries: nine barrier theorems delimit
+what each family cannot do.
+(2) \emph{Demonstrations} (Part II): four applications outside the
+programme that built the tools, two of them new theorems
+(Theorems~\ref{thm:degcomplex}, \ref{thm:MD}, \ref{thm:Hchi}), one a
+new proof of a classical bound (Theorem~\ref{thm:linear}), one a
+complete basic-structure theorem (Theorem~\ref{thm:relations}).
+(3) \emph{An algorithm} (Part III): exact interpolation of sparse
+quadratic-phase functions, whose well-posedness theory is the
+relation-module classification and whose engine is the Gauss-cloud
+geometry; with an exact-integer implementation and experiments
+(\S\ref{sec:numerics}), including two instructive failure modes.
+(4) \emph{Applications} (\S\ref{sec:applications}).
+
+\textbf{Provenance and epistemic commitments.} The material was
+developed in a documented research campaign (working records and five
+precursor notes in the project repository); all results are
+hand-proved and the campaign's practice of recording self-corrections
+is continued here (\S\ref{sec:status}): six theory-level corrections
+and two implementation-level findings are documented. Nothing has
+been independently refereed.
+
+\section{Setting}\label{sec:setting}
+
+$V$ denotes the $\F$-space of polynomials of degree $\le 2$ in
+$z_1..z_n$ with zero constant term; $D := \dim V = n + \binom n2$;
+$\varphi_q := (-1)^q$ takes Boolean evaluations of $q$; phases
+multiply exactly, $\varphi_q \varphi_{q'} = \varphi_{q+q'}$. The
+$\mu_4$ dictionary adjoins $i^{a\cdot z}$ factors ($a \in \Z_4^n$).
+An exact decomposition of $f$ is $f = \sum_{i=1}^N c_i p_i$ with
+distinct dictionary phases and nonzero coefficients. Windows:
+$c_T(f) := \sum_{S \subseteq T}(-1)^{|T|-|S|} f(1_S)$, the multilinear
+coefficients; $\deg_{\F} f := \max\{|T| : c_T(f)\ \mathrm{odd}\}$;
+$t_0(f) := \min\{|T| \neq \emptyset : c_T(f) \neq 0\}$. For a
+quadratic $q$, $M_q$ is its symplectic (alternating) form and
+$\rho$ its rank; twisted forms/ranks extend this to $\mu_4$.
+
+\section{Part I: the toolkit}\label{sec:toolkit}
+
+We state the tools compactly; the companion toolkit note carries the
+full versions with per-tool origins. Proofs of the load-bearing items
+appear where they are used in Parts II--III.
+
+\subsection{Normalization and windows}
+\begin{tool}[rationality; integer normal form]\label{t:norm}
+Exact decompositions exist over $\Q$ (resp.\ $\Q(i)$, $\Q(\omega_8)$)
+whenever they exist over $\mathbb{C}$, with support no larger.
+Classical decompositions linearize exactly via $(-1)^q = 1 - 2q$ to
+$\sum_i a_i q_i = A - Bf$ with $a_i \in \Z$ not all even, $B \neq 0$
+determined, and coefficient denominators $-1 - v_2(B)$.
+\end{tool}
+\begin{tool}[window calculus]\label{t:windows}
+The window functionals exhaust all linear functionals of an identity
+on $\F^n$; the window system is the multilinear-extension identity,
+and restrictions, biases, and noise curves are specializations.
+\scope{Universal bookkeeping. Proven limit: first-order window
+extraction caps at linear lower bounds (\S\ref{sec:boundary}).}
+\end{tool}
+
+\subsection{Valuation technology}
+\begin{tool}[granularity; three-line Ax]\label{t:gran}
+$v_2(\sum_{s\in\F^k}(-1)^{P(s)}) \ge \lceil k/d\rceil$ for
+$\deg P \le d$: expand $(-1)^P = \prod_U(1 - 2s^U)$; every term's
+$2$-cost is at least its coverage. Hence $v_2(c_T(g)) \ge \lceil
+|T|/d\rceil - 1$ for Boolean $g$ of $\F$-degree $\le d$, and for
+quadratics the valuations are exact: $v_2(c_T(q)) = |T| - 1 - r_T/2$
+with $r_T$ the restricted symplectic rank --- window systems are
+$2$-adically graded by a rank metric. The $\mu_4$ master bound is
+$v_\lambda(c_T(p)) \ge |T|$ over $\Z[i]$ ($\lambda = 1 - i$);
+valuations must always be stated with their field (ramification
+doubles them in $\Z[\omega_8]$).
+\end{tool}
+\begin{tool}[forced denominators; height--length; pincers]\label{t:val}
+Top windows force $v_2(B) \ge \lceil \deg_{\F} f/2\rceil - 1$; light
+windows give $N \cdot H \ge |B|$; Cramer at an odd coefficient forces
+every invertible $N\times N$ window minor to be divisible by
+$2^{v_2(B)}$, and Hadamard's inequality caps its size --- the
+local--global pincer. Light-window rank deficiency yields ball
+flatness: small systems carry rational combinations of their own
+phases constant on Hamming balls of radius $\approx n/2N$.
+Cell-restricted identities un-restrict at linear cost in the number
+of cutting quadrics.
+\scope{Tight: the folklore construction attains the denominator and
+height--length bounds exactly. Proven limits: the $2$-adic budget of
+one identity is $\tilde O(N)$; single determinants carry a $2^{N-1}$
+floor; both cap first-order valuation arguments at linear.}
+\end{tool}
+
+\subsection{The group-algebra and Veronese frame}
+\begin{tool}[squaring dichotomy; Veronese geometry]\label{t:sq}
+For idempotent-like targets ($\delta^2 = \delta$), the coefficient
+function satisfies $a \star a - 2Ba \in I$ (the circuit ideal), with
+the canonical circuit's mod-$4$ layer pinned to the odd layer's
+unordered sumset counts. Evaluation characters form a Veronese
+variety $E$ in the character space of $\Q[V]$; decompositions are
+sparse-spectrum functions prescribed on $E$; Boolean spectra
+correspond to sets meeting $E$ once; Veronese-avoiding subgroups
+dualize exactly to isolating quadratic systems. Consequences: sharp
+$2^{\lceil n/2\rceil}$ for subgroup spectra with the folklore
+construction forced, and $N = \Omega(n^2/\log^2 n)$ for all Boolean
+spectra via Sanyal's sparsity--dimension theorem.
+\end{tool}
+\begin{tool}[syndromes; correlation duals]\label{t:synd}
+Donoho--Stark on the phase group: syndrome-surjective decompositions
+are exponentially long (sharp); deficiency converts to rank-metric
+thickness. Correlation duals give $N\|c\|_2^2 \ge \varepsilon^{-2}$.
+\scope{Proven limit: Gram/second-order methods cannot bound
+$\|c\|_2$; the thickness dichotomy is circular below the exponential
+threshold.}
+\end{tool}
+
+\subsection{The circuit ideal}
+\begin{tool}[finite presentation; failure geometry;
+certificates]\label{t:ideal}
+$I := \ker(\mathrm{eval})$ is generated by the $\binom n2$ local
+five-term circuits $g_{ij} = 2x_{ij} - 1 - x_i - x_j + x_ix_j$
+(semisimple cut-out of $E$). Minimum circuit weight is $4$
+(classified; \S\ref{sec:demoC}); minimal circuits do not generate.
+The canonical circuit's spectral support is exactly the failure set
+of Boolean-ness, which is either empty or of density $\ge 1/N^2$
+(zero--one law), integrally separated ($|\hat c| \ge 2B-1$), and
+mass-pinned ($\|c\|_2 \ge (2B-1)/N$). Certificates over the $g_{ij}$
+are canonical on twist fibers.
+\scope{Proven limit: depth stratification cannot see minimal $N$
+(deep hiding exists at every depth).}
+\end{tool}
+
+\subsection{Difference and folding calculi}
+\begin{tool}[exact second differences; 2-adic folding;
+$\mu$]\label{t:fold}
+$\Delta_u\Delta_v(-1)^q = -2(-1)^{\partial_{uv}q}$ when $B_q(u,v)=1$
+(rank drops by 2) and $= 4 D_uq D_vq(-1)^q$ otherwise; every
+direction pair yields a derived circuit with inherited coefficients.
+Folding along $w$ merges coefficient pairs at difference $w$ while
+restricting to a quadric cell; equal $2$-adic depths strictly gain
+depth on one side. The folding cost of clearing a layer is its
+matching-cover invariant $\mu$ (least number of directions
+partitioning it into pairs) --- not its dimension.
+\scope{Kills flag-coherent low-rank systems exponentially; the
+$\mu$-question is the programme's flagship open problem.}
+\end{tool}
+
+\subsection{Rank-metric and covering tools}
+\begin{tool}[rank profile; super-criticality]\label{t:rank}
+Any decomposition of a full-Fourier-support target satisfies
+$\sum_i 2^{\rho_i} \ge 2^n$; conjugation recenters shared quadratic
+parts, so clusters die exponentially ($N \ge 2^{n-2R}$ at radius
+$R$). Exact dependencies are super-critical (participants exceed
+$2^{\rho_{\min}/2}$), doubly covering, and ball-factorizable;
+thickness is forced below the correlation threshold.
+\end{tool}
+
+\subsection{Counterexample technology}
+\begin{tool}[escape hunting; exactification]\label{t:escape}
+Before building on a conjectured law, construct its escape ---
+cluster ans\"atze with free linear families, generic scaling,
+solution-fiber perturbations $a_0 + tw$, char-$2$ parity
+self-cancellation checks. Discreteness of polynomial-phase values
+upgrades $\varepsilon$-constancy to exact constancy.
+\end{tool}
+
+\subsection{The boundary map}\label{sec:boundary}
+Nine barrier theorems delimit the families: Gram methods cap at
+$O(n)$; the $2$-adic budget is $\tilde O(N)$; universal congruences
+stop at depth $n/2$; single determinants carry $2^{N-1}$;
+ball-flatness radii self-limit at $n/2N$; level-$1$ design laws cap
+no dimension; depth stratification misses minimal $N$; first-order
+twist moments are Parseval identities; product-target projections
+give no self-reduction. Every reduction reproduces the
+certificate-lemma shape one level down (the fixed point), and the
+remaining question is calibrated against the log-rank conjecture for
+XOR functions.
+
+\section{Part II: demonstrations}\label{sec:demos}
+
+\subsection{A: the sharp linear bound, without
+Chevalley--Warning}\label{sec:demoA}
+
+\begin{theorem}\label{thm:linear}
+(i) Quadratics $g_1..g_c$ with common zero set $\{0\}$ satisfy
+$c \ge \lceil n/2\rceil$. (ii) Every exact decomposition
+$2B\delta_0 = \sum a_i(-1)^{q_i}$ has $N \ge \lceil n/2\rceil$
+($N \ge n/3$ over $\mu_4$), and $\dim\mathrm{span}\{q_i\} \ge
+\lceil n/2 \rceil$.
+\end{theorem}
+
+\begin{proof}
+\emph{Carry-degree lemma:} every binary digit of
+$\sum_i a_i q_i(z)$ is an $\F$-polynomial whose monomials involving
+$m$ distinct terms have degree $\le 2m$ (digits of integer sums of
+bits are iterated $e_{2^t}$'s; multilinearize), and $\le 2c$ if the
+$q_i$ span $c$ dimensions. In the normal form, the layer-$v_2(B)$
+digit equation reads $\sum_i \mathrm{bit}_v(a_i) q_i +
+\mathrm{Carry}_v \equiv \mathrm{bit}_v(A) + \delta_0 \pmod 2$, and
+$\delta_0$ has degree $n$ while the linear part has degree $\le 2$:
+the carry must produce degree $n$, so $\ge n/2$ distinct terms and
+$\ge n/2$ span dimensions participate. For (i), expand
+$2^c\delta_0 = \prod_j(1 + (-1)^{g_j})$ and apply the span form.
+Over $\mu_4$, single-term digits are Boolean functions of two bit
+polynomials of degrees $1, 2$: degree $\le 3$ per distinct term.
+\end{proof}
+
+\begin{remark}
+The classical proofs are Chevalley--Warning or Lovett's certificate
+form. The carry mechanism shows the linear bound and the
+forced-denominator theorem are one phenomenon at two layers.
+\end{remark}
+
+\subsection{B: a degree--complexity theorem}\label{sec:demoB}
+
+\begin{theorem}\label{thm:degcomplex}
+For non-constant Boolean $f$ with any exact classical decomposition
+of integer normal form $\sum a_iq_i = A - Bf$, $H := \max|a_i|$,
+$d := \deg_{\F} f$:
+\[
+v_2(B) \ge \lceil d/2\rceil - 1, \qquad
+N \cdot H \ge 2^{\lceil d/2\rceil - t_0(f)},\qquad\text{i.e.}\quad
+\deg_{\F} f \le 2\log_2(NH) + 2\,t_0(f) + 2 .
+\]
+\end{theorem}
+
+\begin{proof}
+A degree-witnessing window and Tool~\ref{t:gran} give the first
+claim; the window realizing $t_0$ has $|c_{T_0}(q_i)| \le 2^{t_0-1}$
+and $|c_{T_0}(f)| \ge 1$, so $2^{\lceil d/2\rceil - 1} \le |B| \le
+NH\,2^{t_0-1}$.
+\end{proof}
+
+\begin{corollary}
+Tight at $\delta_0$/folklore ($d = n$, $t_0 = 1$, $NH =
+2^{\lceil n/2\rceil}$). A $(\tfrac12 - 2^{-n+1})$-fraction of all
+Boolean functions satisfies $N\cdot H \ge 2^{\lceil n/2\rceil-1}$ in
+every exact quadratic-phase representation. Monomials ($t_0 = d$)
+are correctly exempt. The character-dictionary analogue
+($\deg_{\F} \le \log_2 s$) is classical; the doubled exponent, the
+necessity of heights, and the $t_0$ offset are the quadratic-level
+phenomena.
+\end{corollary}
+
+\subsection{C: the relation module}\label{sec:demoC}
+
+\begin{theorem}\label{thm:relations}
+Among classical quadratic phase functions: any two or three distinct
+phases are linearly independent; the minimal relations have exactly
+four terms, classified as $1 - (-1)^r - (-1)^{r'} + (-1)^{r+r'} = 0$
+for pointwise-disjoint $r \cdot r' \equiv 0$ (translates/scalings);
+the relation ideal is generated by the $\binom n2$ local five-term
+relations; the minimal relations do not generate, their deficit
+being exactly the corner constraint ``$z_i = z_j = 1$ forces
+$(-1)^{z_iz_j} = -1$''.
+\end{theorem}
+
+\subsection{D: the magic state, and a barrier for
+$\chi$}\label{sec:demoD}
+
+Work in $\Q(\omega_8)$, $\lambda = 1 - \omega_8$, $v := v_\lambda$,
+$v(2) = 4$. The magic state $|T\rangle^{\otimes n}$ has unnormalized
+amplitude $\omega_8^{|z|}$, and its windows factor:
+$c_T(\omega_8^{|\cdot|}) = (-\lambda)^{|T|}$, $v = |T|$ exactly ---
+HALF the $\mu_4$ dictionary floor $2|T|$ (Tool~\ref{t:gran} in
+$\lambda$-units), a slack invisible in $\Q(i)$.
+
+\begin{theorem}\label{thm:MD}
+Every full-support stabilizer ($= \mu_4$ quadratic-phase)
+decomposition $\sum a_i p_i = \beta\,\omega_8^{|z|}$, normalized
+$\lambda$-primitively over $\Z[\omega_8]$, has $v(\beta) \ge n$:
+coefficient denominators of $2$-adic depth $\ge n/4$.
+\end{theorem}
+
+\begin{theorem}\label{thm:Hchi}
+$N \cdot \widetilde H \ge \sin(\pi/8)\, 2^{n/4}$, $\widetilde H$ the
+house of the coefficients: bounded-height full-support stabilizer
+decompositions of $|T\rangle^{\otimes n}$ are exponentially long.
+\end{theorem}
+
+\begin{theorem}\label{thm:Bchi}
+For the full stabilizer dictionary the mechanism provably fails:
+basis states have $c_T(\delta_x) = \pm[\mathrm{supp}\,x \subseteq
+T]$, a unit at every window --- no window functional forces
+coefficient depth for unrestricted $\chi$. (An arithmetic account of
+the strict gap $\chi < \mathrm{frank}$: the full-support
+sub-dictionary is $\lambda$-adically rigid; low-support states make
+the dictionary $\lambda$-adically complete.)
+\end{theorem}
+
+\section{Part III: the interpolation algorithm}\label{sec:algo}
+
+\subsection{Well-posedness}\label{sec:wellposed}
+Recovery of ``the'' representation is impossible in general:
+splitting a four-term relation $2{+}2$ gives
+$(-1)^{r} + (-1)^{r'} = 1 + (-1)^{r+r'}$ ($r\cdot r' \equiv 0$) ---
+two distinct two-term representations of one function, with the
+colliding terms rank-metrically close. Identifiability holds in the
+separated class: if $f$ has an $R$-separated $N$-term representation
+with $2^{R/2} > (2N)^2$, it is the unique minimal one (separated
+rigidity + super-criticality, Tools~\ref{t:synd}, \ref{t:rank}).
+
+\subsection{Subspace Gauss spectroscopy}\label{sec:sgs}
+On a subspace $W$ of dimension $d$, each term appears in the exact
+Walsh spectrum of $f|_W$ as a \emph{Gauss cloud}: an affine coset of
+the row space of its restricted form, of size $2^{\rho_W}$, constant
+modulus $|c|2^{d-\rho_W/2}$ (unnormalized), signs a dual quadratic.
+The algorithm, as implemented (v3; the design history is part of the
+data, \S\ref{sec:numerics}):
+\begin{enumerate}
+\item\emph{Blocks.} Choose a fixed fingerprint core (dimension $4$).
+Repeatedly analyse subspaces spanned by $k$ coordinate vectors, the
+core, and fresh random vectors: transform exactly, group spectrum
+points by modulus, extract candidate clouds (whole class as one
+affine coset, else singleton fallback), and invert each candidate
+alone: the inverse transform must be $2^d$-divisible, $\pm c$-valued,
+and quadratic (ANF check) --- exactness makes wrong candidates
+self-rejecting. Each clean term yields its restriction: coefficient,
+all pairwise form entries $M_{ij}$ and linear values on the block,
+and its fingerprint (restriction to the core), which matches it
+across subspaces.
+\item\emph{Chase.} For (term, pair) holes --- e.g.\ from cloud
+overlaps --- revisit with dedicated pair subspaces and fresh
+randomness.
+\item\emph{Assembly and peeling.} Assemble terms whose data covers
+all pairs; verify on random points; subtract and repeat on the
+residual (rounds), which resolves systematic collisions.
+\end{enumerate}
+
+\begin{theorem}[guarantee, draft rigor]\label{thm:algomain}
+For $R$-separated representations whose restricted ranks on
+$d$-dimensional subspaces are $\le d - 2\log_2 N - O(1)$, with
+$d = \rho_{\max} + 2\log_2(N/\delta) + O(1)$: the algorithm returns
+exactly the terms with probability $1 - O(\delta)$, using
+$O(n^2/k^2 + \text{holes})$ subspace analyses of $2^d$ exact queries
+each --- $\mathrm{poly}(N, n)\cdot 2^{\rho_{\max}}$ overall. The
+sampling variant is exact for bounded-height representations by
+rounding to the integrality grid.
+\end{theorem}
+
+\subsection{Implementation and experiments}\label{sec:numerics}
+
+\texttt{machine/interp.py} implements the algorithm in exact integer
+arithmetic (pure Python, no dependencies; coefficients scaled to a
+common denominator). The engineering history is itself a
+demonstration of the theory:
+
+\emph{Failure mode 1 (overlap fragility).} A first version required
+every term clean in every pair subspace under one global core; cloud
+overlaps ($\Pr \approx |A||B|/2^d$ per pair) made this fail almost
+surely at $d = 9$. Fix: fingerprint-matched retries with fresh
+vectors, block harvesting, and the chase pass.
+
+\emph{Failure mode 2 (degenerate instances).} Test terms whose
+linear parts lay in their own forms' images put $0$ in every cloud
+--- all clouds through one point, in every subspace, at every $d$
+(diagnosed when raising $d$ did not help). This is a real geometric
+phenomenon, not a bug: cloud position is $\ell + \mathrm{rowspace}
+(M)$, and $\ell \in \mathrm{rowspace}(M)$ forces $0 \in$ cloud. The
+peeling rounds resolve such instances; generic instances avoid them.
+
+\emph{Results} (Python 3, exact integer arithmetic, single core; all
+assertions of the suite pass):
+
+\begin{center}\small
+\begin{tabular}{lccccc}
+\toprule
+instance & $n$ & $N$ & $d$ & queries / $2^n$ & outcome \\
+\midrule
+T1 separated low-rank & 20 & 4 & 10 & $247{,}088$ / $2^{20}$
+ ($\times 4.2$) & exact \\
+T1b degenerate (collided clouds) & 20 & 3 & 10 & $325{,}382$ /
+ $2^{20}$ ($\times 3.2$) & exact \\
+T2 ambiguous cluster & 8 & 2 & 7 & $256$ / $2^{8}$ & canonical form
+ \\
+T3.0--T3.4 random blocks & 16 & 3 & 9 & $\approx\!4$--$6\times
+ 10^4$ / $2^{16}$ & exact ($5/5$) \\
+T4 large-$n$ showcase & 28 & 3 & 9 & $1{,}780{,}432$ / $2^{28}$
+ ($\times 151$) & exact \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Every recovered term list matches the hidden representation exactly
+(coefficients and quadratics), with functional verification on $500$
+random points per instance; the W4-ambiguous instance
+(\S\ref{sec:wellposed}) is returned in its canonical two-character
+form; the degenerate instance T1b --- whose clouds all collide at one
+point in every subspace --- is resolved by hole-completion. The
+savings factor grows with $n$ at fixed $d$, as the theory predicts
+($O(n^2\,2^d)$ versus $2^n$): modest at $n = 16$--$20$, $\times 151$
+at $n = 28$, and asymptotically exponential. Development surfaced and
+fixed, beyond the two failure modes above: a block-order/sorted-key
+inconsistency; phantom local characters ($2^d$-divisible collision
+values) tamed by attestation-gated chasing; and a fingerprint-core
+degeneracy at small $n$ (pairs linearly dependent with the fixed
+core) fixed by validating the core against all pairs.
+
+\section{Applications}\label{sec:applications}
+
+\textbf{Immediate --- within the programme.} The algorithm is a
+computational microscope for the programme's own questions:
+verification and pruning for exact-decomposition searches (the
+forced-denominator shape and the design laws already prune candidate
+spaces); small-$n$ calibration ($N_{\min}(\delta_0)$ at $n = 5$);
+experiments on the $\mu$-question's design laws.
+
+\textbf{Near-term --- quantum simulation.} (i) \emph{Decomposition
+tomography}: given amplitude-oracle access to a state promised to be
+a short combination of full-support stabilizer states, recover the
+decomposition exactly --- a compiler from black-box access to the
+data structure that strong simulators consume. (ii) \emph{Resource
+frontiers}: $\log N + \log \widetilde H \ge n/4$
+(Theorem~\ref{thm:Hchi}) is a design constraint for
+simulator decompositions --- terms and coefficient precision are
+exchangeable resources with a proven floor; the folding transform
+trades precision against cell-branching. (iii) \emph{Verification}:
+claimed decompositions are certifiable by sampled windows and the
+integrality grid.
+
+\textbf{Near-term --- learning and testing.} Exact learning of
+quadratic-phase-sparse functions in the separated regime, as the
+exact complement of the (approximate) quadratic Goldreich--Levin
+line; the identifiability boundary (four-term relations) tells any
+property tester what is information-theoretically distinguishable.
+
+\textbf{Speculative --- cryptanalysis and coding.} The derivative
+calculus is higher-order differential analysis with exact
+bookkeeping: detection and recovery of hidden sparse quadratic
+structure (bent-function components, quadratic masking) from
+input--output access is precisely this interpolation problem.
+Ball-flatness and the relation module connect small quadratic-phase
+representations to Reed--Muller order-$2$ coset structure;
+sparse-superposition recovery over RM(2) is the coding-theoretic
+reading of the algorithm.
+
+\section{Epistemic status and correction trail}\label{sec:status}
+
+Hand-proved throughout; the campaign's documented corrections carry
+over: a rank-rigidity conjecture refuted at $n = 2$; covering-duty
+versus positive-fraction clusters; a mis-shaped perturbed reduction;
+minimum weight $4$ versus an implicit $5$; $I^2 = I$ versus the
+variety filtration; the mod-$2$ pinning corrected to mod-$4$; a
+$\Z[i]$-versus-$\Z[\omega_8]$ unit conversion briefly mislabeled as
+an erratum (retracted within the session --- the enlarged field is
+where Theorem~\ref{thm:MD} lives). Implementation findings
+(\S\ref{sec:numerics}) are reported as part of the record. Sanyal's
+theorem was verified against the journal version (the arXiv v1
+proves a weaker bound). Citations to classical facts (granularity,
+Ax, TWXZ, Goldreich--Levin variants) are as in the precursor notes
+and should be checked against originals before external use.
+
+\begin{thebibliography}{9}
+\bibitem{San19} S.~Sanyal, \emph{Fourier sparsity and dimension},
+Theory of Computing 15 (2019), Article 11.
+\bibitem{TWXZ} H.~Y. Tsang, C.~H. Wong, N.~Xie, S.~Zhang,
+\emph{Fourier sparsity, spectral norm, and the log-rank conjecture},
+FOCS 2013.
+\bibitem{TW} M.~Tulsiani, J.~Wolf, \emph{Quadratic Goldreich--Levin
+theorems}, FOCS 2011.
+\bibitem{BT} M.~Ben-Or, P.~Tiwari, \emph{A deterministic algorithm
+for sparse multivariate polynomial interpolation}, STOC 1988.
+\bibitem{Lab22} F.~Labib, \emph{Stabilizer rank and higher-order
+Fourier analysis}, Quantum 6 (2022), 645.
+\bibitem{BBCCGH} S.~Bravyi et al., \emph{Simulation of quantum
+circuits by low-rank stabilizer decompositions}, Quantum 3 (2019).
+\bibitem{Notes} Precursor notes and working records, this repository:
+paper/twoadic-note, paper/squaring-note, paper/folding-note,
+paper/toolkit-note, paper/demos-note, paper/interp-note;
+certificate-attack.md; session-log.md.
+\end{thebibliography}
+
+\end{document}

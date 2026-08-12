@@ -1356,3 +1356,27 @@ Established 2026-07-31:
   rewriting modulo the five-term relations). Epistemic status: design
   note at draft rigor, no implementation (no-numerics directive),
   referee items listed.
+
+- SESSION 2026-08-12 (Fable 5, cont. 19) — IMPLEMENTATION + FULL PAPER.
+  Owner lifted the no-numerics directive for implementing the
+  interpolation algorithm. machine/interp.py (pure Python, exact integer
+  arithmetic): subspace Gauss spectroscopy v3 with block harvesting,
+  fixed-core fingerprints, attestation-gated chase, hole-completion
+  (punctured-coset sign search), singleton fallback, peeling rounds,
+  Gray-code query enumeration, ANF quadratic verification. DEBUGGING
+  TRAIL (all recorded): (1) overlap fragility killed the all-pairs-clean
+  design; (2) degenerate test instances (linear parts inside form
+  images ⟹ all clouds through 0 — a real geometric phenomenon);
+  (3) phantom local characters (2^d-divisible collision values) exploded
+  the chase — attestation gate; (4) block-order vs sorted-key swap bug;
+  (5) out-of-range test literal; (6) fixed-core/pair dependence at small
+  n — core validated against all pairs. ALL TESTS PASS: T1 (n=20, N=4,
+  exact, ×4.2 queries saved), T1b degenerate (exact via
+  hole-completion), T2 ambiguous cluster → canonical character form,
+  T3.0–4 random (5/5 exact), T4 showcase (n=28: exact in 29s, 1.78M
+  queries vs 2^28 — ×151 savings). FULL PAPER: paper/qfa-paper
+  (.tex+.pdf, compiles clean, ToC): toolkit (compact, with boundary
+  map) + demonstrations A–D + algorithm + real numerics table +
+  applications section (tomography, resource frontiers, exact learning,
+  higher-order differential cryptanalysis, programme microscope) +
+  aggregate correction trail incl. implementation findings.
