@@ -1,0 +1,490 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
+
+\newtheorem{tool}{Tool}[section]
+\theoremstyle{definition}
+\newtheorem{remark}[tool]{Remark}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Vd}{\widetilde{V}}
+\newcommand{\scope}[1]{\smallskip\noindent\emph{Scope.} #1}
+\newcommand{\mech}[1]{\smallskip\noindent\emph{Mechanism.} #1}
+\newcommand{\orig}[1]{\smallskip\noindent\emph{Origin.} #1}
+
+\title{Exact quadratic Fourier analysis:\\ a toolkit}
+\author{}
+\date{Draft of August 12, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We collect, in general and reusable form, the techniques developed in
+a research programme on exact decompositions of functions on $\F^n$
+into quadratic phase functions (classical $(-1)^q$ and nonclassical
+$i^{L}(-1)^q$), spanning: exact-arithmetic normalization and the
+window calculus; valuation (granularity) technology at the prime $2$;
+the group-algebra and Veronese-variety frame; the circuit ideal and
+its certificate calculus; difference and folding calculi; rank-metric
+and covering tools; design-law extraction; and counterexample
+technology. Each tool is stated in its natural generality with its
+mechanism and its \emph{proven} scope limits; a final section maps the
+boundaries --- the barrier theorems that delimit what each family can
+deliver. The tools are independent of the specific target for which
+they were built (the point indicator / AND phase and the magic phase),
+and most apply to exact sparse representations over any
+finite-abelian-group dictionary with a multiplicative structure and a
+distinguished evaluation variety.
+\end{abstract}
+
+\section{Setting and how to read this note}\label{sec:setting}
+
+$V$ denotes the $\F$-space of degree-$\le 2$ polynomials on $\F^n$
+(zero constant term), $\varphi_q := (-1)^q$; nonclassical phases take
+values in $\mu_4$; phases multiply within the dictionary. An
+\emph{exact decomposition} of a target $f$ is an identity
+$f = \sum_{i=1}^N c_i p_i$ with distinct dictionary phases. The
+programme's working records are \cite{WF} (cited by section) and the
+notes \cite{Calib,SM,TwoAdic,Squaring,Folding}. Each tool below is
+stated so as to be applicable without the surrounding campaign;
+\emph{Scope} records both reach and proven limits.
+
+\section{Normalization and the window calculus}\label{sec:window}
+
+\begin{tool}[rationality of exact decompositions]\label{t:rational}
+If a target with values in a number field $K$ admits an exact
+$N$-term decomposition over $\mathbb{C}$ into phases with values in
+$K$, it admits one with coefficients in $K$ and support no larger.
+\mech{Solvability of linear systems is field-independent.}
+\orig{\cite[Lem.~2.1]{TwoAdic}.}
+\scope{Unconditional; makes every subsequent arithmetic tool
+available. The passage may shrink the support, so it is safe exactly
+for lower-bound purposes.}
+\end{tool}
+
+\begin{tool}[integer normal form and primitive scaling]\label{t:int}
+A classical decomposition of $2B\delta_0$ linearizes exactly via
+$(-1)^q = 1-2q$ to an integer identity $\sum a_i q_i = A - B\delta_0$
+with $a_i \in \Z$ not all even and $B \in \Z_{\neq 0}$ determined; the
+coefficient denominators are $-1 - v_2(B)$.
+\mech{Clear denominators along the unique primitive $2$-scaling; $A,
+B$ are integral by evaluation.}
+\orig{\cite[Lem.~2.2]{TwoAdic}.}
+\scope{Classical phases (the $\mu_4$ analogue replaces $\Z$ by
+$\Z[i]$ and $2$ by $\lambda = 1-i$). Converts analytic questions into
+Diophantine ones; the basis of all valuation tools.}
+\end{tool}
+
+\begin{tool}[the window system]\label{t:window}
+The multilinear-coefficient functionals $c_T(f) = \sum_{S \subseteq
+T}(-1)^{|T \setminus S|}f(1_S)$, $T \subseteq [n]$, exhaust all linear
+functionals of an identity on $\F^n$: an exact decomposition is
+EQUIVALENT to one equation per window, and the generating function of
+the window values is the multilinear extension. Restrictions to
+subcubes, biases, and noise curves are all specializations.
+\mech{M\"obius inversion on the subset lattice.}
+\orig{\cite[\S2]{TwoAdic}; \cite[\S16]{WF}.}
+\scope{Universal bookkeeping frame. Proven limit: linear-functional
+information alone caps at linear lower bounds
+(Tool~\ref{t:boundary}).}
+\end{tool}
+
+\section{Valuation technology at the prime 2}\label{sec:valuation}
+
+\begin{tool}[three-line Ax; coverage-cost granularity]\label{t:ax}
+$v_2\bigl(\sum_{s \in \F^k}(-1)^{P(s)}\bigr) \ge \lceil k/d\rceil$ for
+$\deg P \le d$: write $(-1)^P = \prod_U (1 - 2s^U)$ and expand ---
+every expansion term's $2$-cost is at least the number of variables
+it covers. In $\lambda$-adic form this gives the master bound
+$v_\lambda(c_T(p)) \ge |T|$ for every $\mu_4$ quadratic phase:
+\emph{reaching a window costs one $\lambda$ per variable}. For
+classical quadratics the valuations are EXACT:
+$v_2(c_T(q)) = |T| - 1 - r_T/2$ with $r_T$ the restricted symplectic
+rank --- window systems are $2$-adically graded by a rank metric.
+\orig{\cite[\S3]{TwoAdic}; \cite[\S19]{WF}.}
+\scope{Any dictionary whose elements factor into low-arity
+elementary factors. The exact-valuation form is the bridge between
+$2$-adic and rank-metric methods.}
+\end{tool}
+
+\begin{tool}[forced denominators; tightness calibration]\label{t:vprime}
+Apply the top window to the integer normal form: every classical
+decomposition of $\delta_0$ has a coefficient with denominator $\ge
+2^{\lceil n/2\rceil}$ (tight at every $n$); the $\mu_4$ dictionary
+forces the same order. The calibration discipline: check every such
+bound against the extremal construction --- equality everywhere is
+evidence the bound is the truth of the method, not of the problem.
+\orig{\cite[Thm.~V$'$, V$'_4$]{TwoAdic}.}
+\scope{Delta-type targets (full-degree multilinear coefficient).
+Unimodular targets have bounded digit degrees and escape (proven,
+\cite[\S15.3]{WF}).}
+\end{tool}
+
+\begin{tool}[height--length tradeoffs]\label{t:height}
+Light windows have $O(1)$ entries, so $N \cdot \max_i|a_i| \ge |B|
+\ge 2^{v_2(B)}$: bounded-height decompositions are exponentially
+long, and small decompositions have simultaneously exponential
+heights and denominators. The mechanism ``a nonzero integer is at
+least its $2$-part'' converts valuation bounds into archimedean ones.
+\orig{\cite[Thm.~H, H$_4$]{TwoAdic}.}
+\scope{Tight at both ends of the tradeoff curve. The unbounded-height
+regime is untouched --- by design, it is where the open problem
+lives.}
+\end{tool}
+
+\begin{tool}[local--global pincers; minor depth]\label{t:pincer}
+For minimal (linearly independent) systems, Cramer at an odd
+coefficient forces EVERY invertible $N \times N$ window minor to be
+divisible by $2^{v_2(B)}$; Hadamard bounds its archimedean size; a
+nonzero integer squeezed between its $2$-part and its size yields
+lower bounds ($N \log N \gtrsim n$) and structural consequences:
+invertibility is impossible on light windows, hence small systems
+carry rational combinations of their own phases that are CONSTANT on
+Hamming balls of radius $\approx n/2N$ (ball flatness).
+\orig{\cite[Thm.~M, BV]{TwoAdic}.}
+\scope{Proven limit: $\pm1$ determinants always carry $2^{N-1}$, so
+single-determinant pincers cap at linear (Tool~\ref{t:boundary}).}
+\end{tool}
+
+\begin{tool}[the un-restriction trick]\label{t:unrestrict}
+An identity holding only on a cell cut by $\kappa$ quadrics extends
+to a full-cube identity by multiplying with the expanded cell
+indicator $2^{-\kappa}\sum_W \pm(-1)^{g_W}$: valuation bounds
+degrade only LINEARLY in $\kappa$ while coset-lift costs are
+exponential in $\kappa$ --- valuation technology composes with
+quotient/deficiency recursions.
+\orig{\cite[Prop.~7.2]{TwoAdic}; \cite[\S20.3]{WF}.}
+\scope{Any subvariety cut by dictionary-expressible indicators.}
+\end{tool}
+
+\section{The group-algebra and Veronese frame}\label{sec:veronese}
+
+\begin{tool}[the autocorrelation/squaring reduction]\label{t:squaring}
+When the target satisfies an exact algebraic relation ($|f|^2 = 1$;
+$\delta^2 = \delta$), the coefficient function on the phase group
+satisfies an exact convolution equation modulo the dependency space:
+for real two-valued targets, $a \star a - \lambda a$ is either zero
+(idempotent branch: the spectrum is Boolean on ALL characters) or a
+canonical circuit supported in $A + A$ with pinned coefficients
+($c \equiv 2r_O \bmod 4$, $r_O$ the odd layer's unordered sumset
+counts). The peeling identity $(f - h)^2 - \lambda'(f-h) =
+h(h+\lambda')$ renormalizes remainders with zero error.
+\orig{\cite[\S7.12]{WF}; \cite[Thm.~SQ, P]{Squaring}.}
+\scope{Any idempotent-like target. The idempotent branch is fully
+analyzable (Tool~\ref{t:veroneseT}); the circuit branch is the open
+residue.}
+\end{tool}
+
+\begin{tool}[Veronese geometry of evaluation]\label{t:veroneseT}
+Evaluation characters form a quadratic (Veronese) variety $E$ in the
+character space of the group algebra $\Q[V]$; a decomposition is a
+sparse-spectrum function prescribed on $E$; the whole minimal-$N$
+problem is SPARSE INTERPOLATION ON A VARIETY. Consequences: Boolean
+spectra correspond to sets meeting $E$ once, subgroup spectra to
+Veronese-avoiding subgroups, and avoidance dualizes EXACTLY to
+isolating quadratic systems --- whence sharp bounds via
+Chevalley--Warning, and super-linear bounds via sparsity--dimension
+theorems (Sanyal) whenever global Boolean-ness is available.
+\orig{\cite[\S\S24--25]{WF}; \cite[\S3]{Squaring}.}
+\scope{The frame is general (any multiplicative dictionary with an
+evaluation variety). Sharpness: subgroup case exact; Boolean case
+$\Omega(n^2/\log^2 n)$; non-Boolean case open.}
+\end{tool}
+
+\begin{tool}[syndrome/uncertainty machinery]\label{t:syndrome}
+On the group generated by the phases, target vanishing off a point
+forces the coefficient transform to vanish on the attained syndrome
+set; Donoho--Stark then bounds $N \ge |\Gamma|/(\#\text{missed}+1)$,
+with surjectivity forcing character structure (sharp exponential
+bounds); missed-syndrome Parseval converts deficiency into
+rank-metric thickness. Coset-refined and quotient versions
+localize the argument.
+\orig{\cite[\S7.19--7.22, \S8.1]{WF} (Theorems SS, DT).}
+\scope{Delta-type targets. Deficient-and-thick systems are the open
+branch; the normal form (every decomposition = coset lift of a
+primitive core on a cell) classifies all subgroup-type savings.}
+\end{tool}
+
+\begin{tool}[correlation duals]\label{t:corr}
+$1 = \sum c_i\langle p_i, f\rangle$ plus Cauchy--Schwarz gives
+$N \cdot \|c\|_2^2 \ge \varepsilon^{-2}$ with $\varepsilon$ the best
+phase--target correlation: exponential bounds follow whenever
+$\|c\|_2$ is bounded --- e.g.\ under class-independence or syndrome
+surjectivity, in all prime dimensions. The same computation shows
+every small decomposition is an exponentially severe sign-problem
+representation (the quasi-probability dictionary: extent, negativity).
+\orig{\cite[\S10]{WF} (Theorems X, X1, X2); \cite[\S14]{WF}.}
+\scope{Proven limit: second-order/Gram information cannot force
+$\|c\|_2$ bounds --- Theorem T makes the thickness dichotomy circular
+(Tool~\ref{t:boundary}).}
+\end{tool}
+
+\section{The circuit ideal and certificate calculus}\label{sec:ideal}
+
+\begin{tool}[finite presentation of the circuit ideal]\label{t:igen}
+The ideal of ALL linear dependencies among classical quadratic phases
+is generated by the $\binom n2$ local five-term circuits
+$g_{ij} = 2x_{ij} - 1 - x_i - x_j + x_ix_j$ (semisimple cut-out of
+the Veronese). The minimum circuit weight is $4$, with a complete
+classification (XOR of pointwise-disjoint quadratics); the minimal
+circuits do NOT generate --- the essential content of the generators
+sits at the AND corners. Every obstruction phenomenon in the
+dictionary is a combination of local ones.
+\orig{\cite[\S\S28--29]{WF}; \cite[\S5]{Squaring}.}
+\scope{The presentation is exact and complete; certificate
+complexity over it is the open frontier.}
+\end{tool}
+
+\begin{tool}[failure geometry]\label{t:failure}
+For the canonical circuit: its transform's support is EXACTLY the set
+where the spectrum fails Boolean-ness; uncertainty gives failure
+ABUNDANCE (density $\ge 1/N^2$: a zero--one law with no middle
+ground); integrality gives failure SEPARATION ($|\hat c| \ge
+2B - 1$); Parseval pins the failure MASS to the coefficients
+($\|c\|_2 \ge (2B-1)/N$). The twist lattice (edge flips) reaches the
+whole character space and grades failures by depth.
+\orig{\cite[\S\S30--31]{WF}; \cite[\S6]{Squaring}.}
+\scope{Makes averaging arguments admissible. Proven limit: depth
+stratification cannot see minimal $N$ (deep hiding exists at every
+depth, Tool~\ref{t:escape}).}
+\end{tool}
+
+\begin{tool}[canonical certificates on fibers]\label{t:cert}
+Each ideal generator owns one coordinate, so on each flip fiber all
+other generator transforms vanish and the certificate multiplier is
+DETERMINED by the decomposition ($\widehat{m_{ij}} =
+\mp\frac14 T_{ij}(T_{ij}-2B)(-1)^{z_iz_j}$): engagement of a
+generator is a computable property (its edge part fails
+$B$-quantized-indicator structure), not certificate-relative.
+\orig{\cite[Thm.~ENG, CERT-FIBER]{WF}[\S\S30--31]; \cite[\S6]{Squaring}.}
+\scope{Depth-$1$ exactly; deeper fibers see multiplier products.}
+\end{tool}
+
+\section{Difference and folding calculi}\label{sec:folding}
+
+\begin{tool}[exact second-difference formulas]\label{t:deriv}
+For Boolean quadratics and their phases, second differences have
+closed forms split by the symplectic pairing: flagged directions
+($B_q(u,v)=1$) yield a pure phase of rank reduced by $2$ at
+$2$-adic cost $1$; unflagged directions cost $2^2$ and attach a
+codimension-$\le2$ restriction. Every direction pair maps a
+decomposition to an exact four-point identity with inherited
+coefficients: one decomposition spawns $\sim 4^n$ coupled circuits.
+Iterated flagged depletion plus Donoho--Stark kills flag-coherent
+low-rank systems exponentially.
+\orig{\cite[\S18]{WF}; \cite[Thm.~F]{Squaring}.}
+\scope{The depth--rank balance is exactly critical against the
+forced-denominator budget: zero slack (a structural explanation of
+the extremal construction's tightness).}
+\end{tool}
+
+\begin{tool}[2-adic folding and the invariant $\mu$]\label{t:mu}
+Folding along $w$ merges coefficient pairs at difference $w$ while
+restricting the domain to a quadric cell; equal-depth pairs strictly
+gain depth on one side (odd $+$ odd $=$ even). One fold clears ALL
+pairs at one difference, so the cost of clearing a layer is its
+MATCHING-COVER invariant $\mu$ (least number of directions
+partitioning the layer into pairs) --- not its dimension: layers of
+full span but $\mu = 1$ exist. Sidon layers have maximal
+$\mu = |O|/2$; subspace layers logarithmic $\mu$. Termination: when
+all coefficients exceed the target's depth, two-valuedness forces
+collapse.
+\orig{\cite[\S\S34--36]{WF}; \cite[\S\S3--4]{Folding}.}
+\scope{The engine is built from proven enemy properties (integrality,
+tight depth) in place of unavailable ones ($\ell_1$). Its efficiency
+question --- can constrained deep layers have large $\mu$? --- is the
+programme's flagship open problem.}
+\end{tool}
+
+\begin{tool}[transport-and-audit methodology]\label{t:audit}
+To transport a literature proof into an exact setting: obtain the
+FINAL version (version discrepancies are real: Sanyal's arXiv v1
+proves $s^{2/3}$, the journal $\sqrt s\log s$); list every point
+where the special hypothesis (Boolean-ness) is consumed; verify all
+other steps transport; match each consumption point against the
+enemy's PROVEN properties. For Sanyal: two consumption points; the
+restriction moves transport to quadric cells; one point hits the
+proven height wall (so $\ell_1$ must be replaced by integrality), the
+other becomes certificate calculus.
+\orig{\cite[\S\S33--34]{WF}; \cite[\S2]{Folding}.}
+\scope{General methodology; the audit table is reusable for any
+future engine candidate.}
+\end{tool}
+
+\section{Rank-metric and covering tools}\label{sec:rank}
+
+\begin{tool}[the twisted-rank toolkit]\label{t:twisted}
+Twisted forms $B(Q) = B_M + \mathrm{Diag}(d)$ and twisted rank
+$\rho$: quadratic phases have exact character sparsity $2^\rho$;
+$R$-separated systems behave like characters (approximate Parseval,
+rigidity, uniqueness, uncertainty); conjugate classes are exactly
+orthogonal; cluster structure of arbitrary exact decompositions.
+\orig{\cite[step 2, 2026-07-31]{WF}; \cite{Calib}.}
+\scope{The foundational regularity layer; everything separated is
+solved, everything clustered feeds the cluster tools.}
+\end{tool}
+
+\begin{tool}[rank-profile / character covering]\label{t:profile}
+Any decomposition of a FULL-Fourier-support target satisfies
+$\sum_i 2^{\rho_i} \ge 2^n$; conjugating by a shared quadratic part
+recenters clusters at rank $0$: shared-part systems need $2^n$ terms,
+radius-$R$ balls $2^{n-2R}$ --- clusters at the thickness scale are
+exponentially dead. Rank profiles of small systems are necessarily
+top-heavy.
+\orig{\cite[\S26]{WF}; \cite[Thm.~R]{Squaring}.}
+\scope{Target-generic (includes the magic phase). Kills every
+low-rank ansatz; the covering duty can be delegated to a sub-family,
+so partial clusters survive (proven; see the correction trail).}
+\end{tool}
+
+\begin{tool}[circuit super-criticality and thickness]\label{t:super}
+Exact dependencies are maximally structured: participants exceed
+$2^{\rho_{\min}/2}$ strictly; some participant carries unit
+Gauss-neighborhood mass; minimal circuits doubly cover their
+characters; ball factorization descends cascades with zero error;
+constructible (subspace-type) circuits are exponentially
+super-critical. Every decomposition below the correlation threshold
+is thick (Theorem T) --- thickness is forced, not optional.
+\orig{\cite[\S6k--6n, \S10.10--10.11]{WF}.}
+\scope{The rank-metric structure theory of obstructions; its
+terminal cluster/annulus regime now has an exponentially dead leaf
+(Tool~\ref{t:profile}).}
+\end{tool}
+
+\section{Design-law extraction}\label{sec:design}
+
+\begin{tool}[height-free parity laws]\label{t:design}
+At every window, the finest $2$-adic scale is populated only by
+odd-coefficient terms: the level-$1$ laws constrain the ODD LAYER
+alone --- zero-sum of forms and linear parts; the explicit triple law
+$\varphi_T = \sum m_{jk}\ell_l + e_2(\text{edges})$; the Pfaffian
+design at $4$-windows; radical visibility bits at odd windows
+($[\,|\rho| + q(\rho) = 0\,]$ on corank-$1$ restrictions). The even
+laws aggregate into pointwise cancellation of determinant functions
+$\sum_i \det(M_i + \mathrm{diag}\,x) \equiv 0$ (Pfaffian-minor
+expansion), with the form readable off its determinant function.
+\orig{\cite[\S\S22, 35]{WF}; \cite[\S4]{Folding}.}
+\scope{Proven limits: the level-$1$ system admits full-dimensional
+escapes ($\mu = 1$ clusters) and caps no dimension; its bite is the
+exclusive-radical squeeze on pair structures, and its quantitative
+reach is open. Level $2$ is carry absorption --- the layer's $e_2$
+must be sparsely re-expressible --- reproducing the certificate-lemma
+shape (the fixed point).}
+\end{tool}
+
+\section{Counterexample technology}\label{sec:counter}
+
+\begin{tool}[escape hunting as method]\label{t:escape}
+Before building on a conjectured law, construct its escape: the
+campaign's own record --- telescoping Gauss chains (ill-conditioned
+independent systems), the constant-phase escape (rank rigidity),
+common-form clusters (level-$1$ designs, twice: $|O| = 4$ and the
+generalized even-$L$ escape), deep hiding $a_0 + t w$ with $w$ in a
+depth ideal (kills depth-counting), and the ordered-pair-symmetry
+vacuity (mod-$2$ pinning) --- each found within one session of the
+conjecture it killed. Techniques: cluster ansätze with a free linear
+family; generic scaling to avoid quadrics; solution-fiber
+perturbations $a_0 + I$; parity self-cancellation checks
+(char-$2$ symmetries) before trusting a mod-$2$ statement.
+\orig{\cite[\S\S6g, 19.3, 23, 32, 34.4]{WF}.}
+\scope{The reason the surviving statements can be trusted.}
+\end{tool}
+
+\begin{tool}[exactification by discreteness]\label{t:exact}
+Polynomial phases take values in $\mu_{2^d}$-cosets with a positive
+value gap; $\varepsilon$-constancy with $\varepsilon$ below half the
+gap is EXACT constancy: approximate endgames close exactly for
+polynomial-phase targets (and provably not for continuum-valued
+ones).
+\orig{\cite[session 3, 2026-08-01]{WF}.}
+\scope{The standard bridge from approximate arguments to the exact
+regime.}
+\end{tool}
+
+\section{The boundary map}\label{sec:boundary}
+
+\begin{tool}[proven ceilings]\label{t:boundary}
+The campaign's barrier theorems, each delimiting a family above:
+(i) Gram/second-order methods cap at $O(n)$ --- the thickness
+dichotomy is circular below the exponential threshold
+\cite[\S10.11]{WF}. (ii) The $2$-adic budget of a single identity is
+$\tilde O(N)$ for minimal systems, so all valuation bookkeeping caps
+at linear \cite[\S21]{WF}. (iii) Universal congruences stop exactly
+at depth $n/2$ (the extremal construction blocks more)
+\cite[\S17.3]{WF}. (iv) Single-determinant pincers cap at linear
+($2^{N-1}$ floor) \cite[\S16.5]{WF}. (v) Ball-flatness radii
+self-limit at $n/2N$ \cite[\S20]{WF}. (vi) Level-$1$ design laws cap
+no dimension \cite[\S36]{WF}. (vii) Depth stratification cannot see
+minimal $N$ (deep hiding) \cite[\S32]{WF}. (viii) First-order
+twist-lattice moments are Parseval identities \cite[\S31]{WF}.
+(ix) The projection/self-reduction route generates no target
+diversity for product targets \cite[\S9.2]{WF}. Together with the
+fixed-point observation (every owned reduction reproduces the
+certificate-lemma shape one level down \cite[\S37]{WF}) and the
+log-rank calibration \cite[\S6]{Folding}, these boundaries say: the
+open residue is not reachable by recombining the above tools at first
+order; new leverage must enter through the $\mu$-question, the
+level-$\ge 2$ carries, or genuinely new invariants.
+\end{tool}
+
+\section{Composition patterns}\label{sec:compose}
+
+Three assembled engines illustrate how the families compose.
+(1) \emph{Arithmetic engine}: Tools \ref{t:rational}--\ref{t:pincer}
+in sequence give tight denominators, the height--length curve, and
+minor depth from nothing but the identity's integrality.
+(2) \emph{Algebraic engine}: Tools \ref{t:squaring},
+\ref{t:veroneseT}, \ref{t:syndrome} split any two-valued target's
+decompositions into a solved Boolean branch (sharp for subgroups,
+super-linear in general) and a circuit branch handed to
+Tools \ref{t:igen}--\ref{t:cert}. (3) \emph{Folding engine}: Tools
+\ref{t:audit}, \ref{t:ax}, \ref{t:mu} transport a literature
+induction into the exact setting, replacing each unavailable
+hypothesis by a proven one, and concentrate its efficiency in a
+single combinatorial invariant. The boundary map
+(Tool~\ref{t:boundary}) tells the user where each engine provably
+stalls.
+
+\section*{Epistemic status}
+
+This note extracts and restates; it proves nothing new. Every tool
+points to its proof in the working records \cite{WF} or the notes
+\cite{Calib,SM,TwoAdic,Squaring,Folding}; the correction trails of
+those documents apply. Statement-level generality occasionally
+exceeds the recorded proofs (flagged by ``the $\mu_4$ analogue'',
+``target-generic''); before external use, each such extension should
+be checked against the cited section. Citations to external
+literature follow the companion notes.
+
+\begin{thebibliography}{9}
+
+\bibitem[Cal26]{Calib} \emph{Quadratic calibration note}
+(note/quadratic-calibration-note), July 2026, this repository.
+
+\bibitem[SM26]{SM} \emph{Structural magic} (note2/structural-magic),
+August 2026, this repository.
+
+\bibitem[TA26]{TwoAdic} \emph{Two-adic rigidity of quadratic-phase
+decompositions of delta functions}, August 11, 2026, this repository
+(paper/twoadic-note).
+
+\bibitem[Sq26]{Squaring} \emph{The squaring dichotomy, the circuit
+ideal, and the failure geometry of quadratic-phase decompositions},
+August 12, 2026, this repository (paper/squaring-note).
+
+\bibitem[Fo26]{Folding} \emph{Folding, the matching-cover invariant,
+and the residue of the quadratic uncertainty principle}, August 12,
+2026, this repository (paper/folding-note).
+
+\bibitem[WF]{WF} \emph{certificate-attack.md}, the programme's
+working file (this repository), sections as cited; session history in
+session-log.md.
+
+\end{thebibliography}
+
+\end{document}

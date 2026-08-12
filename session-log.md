@@ -1236,3 +1236,26 @@ Established 2026-07-31:
   twoadic-note (arithmetic rigidity) + squaring-note (multiplicative
   structure) + folding-note (the engine and the residue). Programme
   deliverable complete; residue handed to the community-scale question.
+
+- SESSION 2026-08-12 (Fable 5, cont. 14) — TECHNIQUES BANKED:
+  paper/toolkit-note (.tex + .pdf, compiles clean). "Exact quadratic
+  Fourier analysis: a toolkit" — owner-requested synthesis extracting
+  every reusable TECHNIQUE of the programme (July 2026 → siege end) in
+  general form, each with Mechanism / Origin pointer / honest Scope:
+  normalization + window calculus; valuation technology (3-line Ax,
+  coverage-cost, forced denominators with tightness-calibration
+  discipline, height–length, pincers/minor depth, un-restriction);
+  group-algebra + Veronese frame (squaring/autocorrelation, sparse
+  interpolation on a variety, syndrome/uncertainty, correlation duals);
+  circuit ideal + certificate calculus (I-GEN presentation, failure
+  geometry, canonical fiber certificates); difference + folding calculi
+  (second-difference formulas, 2-adic folding, μ, transport-and-audit
+  methodology); rank-metric + covering tools (twisted-rank toolkit,
+  rank-profile inequality, super-criticality/thickness); design-law
+  extraction (parity laws, Pfaffian designs, determinant reformulation);
+  counterexample technology (escape hunting as method, exactification);
+  THE BOUNDARY MAP (all nine barrier theorems in one place + fixed point
+  + log-rank calibration); composition patterns (the three assembled
+  engines). Extract-and-restate only — proves nothing new; generality
+  flags noted for pre-external-use checking. Corpus now: toolkit +
+  trilogy + calibration/structural-magic + working file.
