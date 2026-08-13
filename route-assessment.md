@@ -49,3 +49,56 @@ r(n) paper is the deliverable.
 Any future attempt at the goal needs a mechanism that survives outside the
 low-degree layers and that bounds chi from below rather than a restricted
 ansatz from below. Nothing in the current toolkit does either.
+
+## CORRECTION 2026-08-12 (deep literature sweep, adversarially verified)
+
+Two things above were wrong or overstated. Fixing them here rather than editing
+in place, so the error is visible.
+
+1. "Best known unconditional lower bounds on chi are linear" is WRONG, and was
+   a generation out of date. The best known bound is Omega(n^2/polylog n), for
+   the EXACT rank as well as the approximate one: Mehraban-Tahmasbi (STOC 2024,
+   arXiv:2305.10277) Theorem 3.1 gives chi_delta(|T>^{tensor m}) =
+   Omega((1-delta^2)^2 m^2/polylog m) for every 0 < delta < 1, and since
+   chi = chi_0 >= chi_delta the exact rank inherits it. The linear bounds
+   (Peleg-Shpilka-Volk, Labib, Lovitz-Steffan, all 2022) are the previous
+   generation. Upper bounds: 2^{0.3963 n} exact (Qassim-Pashayan-Gosset,
+   log_2(3)/4, unbeaten as of 2026) and 2^{0.23 n} for constant-delta
+   approximate. The live gap is QUADRATIC vs EXPONENTIAL, not linear vs
+   exponential.
+
+2. "Barrier" was too strong. There is NO natural-proofs-style or
+   algebrization-style barrier theorem for stabilizer rank. What exists is
+   author-declared, technique-specific ceilings: Labib says his method cannot
+   pass linear because of the PSV pigeonhole lemma; Lovitz-Steffan's subset-sum
+   route is capped by an O(n) bound on exponentially increasing coordinate
+   sequences; PSV's extends to arbitrary functions of r stabilizer functions
+   and hits the mod-8 rank problem; Mehraban-Tahmasbi say their own pipeline
+   tops out at quadratic. Our method-ceiling.md result is the SAME GENRE as
+   these, which makes it a citable contribution rather than a private dead end.
+   It is now a remark in the note alongside those citations.
+
+## The frank_3 verdict above needs softening too
+
+Still literally true: chi <= frank_3, strict already at n = 2, so frank_3 lower
+bounds do not transfer to chi. But calling it "the wrong side" understated its
+standing. Labib's Problem 6.1 asks whether frank_d(e(P)) >= omega(rank_d(P)); a
+positive answer would give super-linear lower bounds for decompositions into
+stabilizer states supported on the FULL space F_p^n, which is exactly the
+restricted class frank_3 measures. So the restricted-class bound is a named open
+problem, not a detour. Williams' frank'_3(e(AND)) >= n/2 (via Chevalley-Warning)
+is still the best known there, so the same linear wall sits on the classical
+side. Our frank_3(F_4) = 6, exact in both directions, is a data point in that
+line.
+
+## Routes experts name (for whenever this is picked up again)
+
+  1. Kalra-Sinha Problem 58: a product state |psi> with
+     chi_{delta(n)}(|psi>) = 2^{Omega(n)} for some delta(n) = 2^{-O(n)} would
+     force chi(|H>^{tensor n}) superpolynomial.
+  2. Labib Problem 6.1 (above), which is the frank_d question.
+  3. Mehraban-Tahmasbi multiplicativity: beating
+     chi_delta(psi tensor phi) > (chi_delta(psi) chi_delta(phi))^{1/2+c} at
+     delta = 2^{-poly(n)} would push past quadratic.
+  Kalra-Sinha also prove Fidelity Amplification, reducing superpolynomial
+  approximate-rank bounds to proving them only for polynomially small error.
