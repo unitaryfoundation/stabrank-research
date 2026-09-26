@@ -3,9 +3,9 @@
 Written 2026-09-25. Private, embargoed. Source of record for the merged
 draft: `research/private_dicke/paper/main.tex` on the private stabrank
 branch (50 pages, 11 sections). This directory holds the refined version:
-`main.tex`, `refs.bib`, `main.pdf` (29 pages: 22 pages of main text through
+`main.tex`, `refs.bib`, `main.pdf` (32 pages: 22 pages of main text through
 the library section and acknowledgments, one page of references, Appendix A
-on pages 24 to 26, Appendix B on pages 26 to 29).
+on pages 24 to 26, Appendix B on pages 26 to 32).
 
 ## Narrative
 
@@ -81,3 +81,28 @@ decompositions compacted with the W states in one subsection. Two entries
 were added to `refs.bib` (surnames only; first names and one title are to
 be checked against arXiv before circulation); the rest of `refs.bib` is the
 merged draft's file verbatim.
+
+## Update of 2026-09-26: the rank-4 exclusion of D(7,2) is certified
+
+The pod run finished (429 batches, 655,139 items over the three-qubit
+slice with base D(4,2), 0 hits, 0 undecided, 217 CPU-hours, content digest
+bce7d65d494d552b; artifacts on the private-dicke branch at 85ef0d1). The
+paper now states chi(D(7,2)) >= 5 (Theorem 19), hence chi(D(8,2)),
+chi(D(8,3)), chi(D(9,4)) >= 5 by slice monotonicity: abstract, results
+paragraph, certificates paragraph, the remark after the linear bound, the
+remark after slice monotonicity, Section 6 (intro, theorem with a summary
+proof, table rows (7,2), (8,2), (8,3), the theorem statement, the
+paragraph on the heuristic table), Section 7 intro, Problem 30 (now rank 5
+against 6), the library table (attested row with the artifact and digest).
+The work-in-progress placeholder is removed; the S(13) <= 54 placeholder
+stays. Appendix B.3 (new, three pages) gives the exclusion with full
+proofs: the slice structure lemma along several qubits, the exclusion of a
+term with a coordinate fixed to 1 (16,974,593 residuals), the weight-one
+lemma for hidden terms, the symmetry group of order 384 with the diagonal
+Clifford corrections, and the proposition describing the five item classes
+(626,041 independent covers, 14,109 dependent, 11,653 repeated including
+1,681 cancelling-pair orbits, 3,330 three-covers with one hidden term, 6
+two-covers with two), the completeness argument for the dependent covers,
+the exact matching, the two item classes with their own matcher, and the
+certificate checks with the three re-run batches compared on decision
+content.
