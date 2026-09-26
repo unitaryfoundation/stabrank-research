@@ -1766,8 +1766,16 @@ and $\chi(\dk{8}{3}) \in \{5, 6\}$. By Corollary~\ref{cor:pascal},
 $\chi(\dk{8}{2})$ and $\chi(\dk{8}{3})$ are at least $\chi(\dk{7}{2})$, so a
 rank-$5$ exclusion at $(7,2)$ would settle $\chi(\dk{7}{2}) = \chi(\dk{8}{3})
 = 6$. The design of Appendix~\ref{app:exact} applies at rank $5$ with
-five-term base covers and up to three hidden terms; its cost has not been
-estimated, and the rank-$4$ exclusion took $217$ CPU-hours.
+five-term base covers and up to three hidden terms, but not at the cost of
+the rank-$4$ run ($217$ CPU-hours). By our estimates, the base slice has
+on the order of $10^7$ to $10^8$ independent five-term covers, and with
+the present matchers the exclusion would need roughly $4 \times 10^4$
+CPU-hours, dominated by the dependent-cover class, or about $10^3$
+CPU-hours with compiled kernels for the dense one-parameter solve and the
+four-term slice matcher; three item classes new at rank $5$ (three hidden
+terms, two hidden terms with a family parameter, and two-parameter
+coefficient families) would need matchers that do not yet exist. All of
+these figures are estimates extrapolated from the rank-$4$ run.
 \end{problem}
 
 \begin{problem}
