@@ -96,27 +96,25 @@
 
 \begin{abstract}
 The stabilizer rank $\chi(\psi)$ is the least number of stabilizer states
-whose span contains $\psi$. How it grows for $n$ copies of the magic state
-$T$ is the central open problem of the subject: the growth is believed to
-be exponential, the best proved lower bound is $\Omega(n^2 / \log^2 n)$,
-the best construction is $2^{0.3963 n}$, and the question has resisted
-direct attack. We study the Dicke states $\dk{n}{k}$ as a graded model of
-it. The first layer, the $W$ states, was settled in the companion paper by
-an induction on projections. We show that the second layer is where that
-induction stops: it gives only a linear bound, and the quadratic constant
-$c^{*} = \lim_n \chi(\dk{n}{2})/n^2$ exists and equals an infimum over
-finite graphs, so the next case is a combinatorial problem rather than an
-analytic one. We show that the middle layer is at least as hard as the
-magic state itself, $\chi(\dk{2m}{m}) \geq \chi(T^{\otimes m})/(m+1)$, so
-that a subexponential construction there would refute the magic-state
-conjecture; its growth rate lies within a factor of two of the exponent of
-the hardest single-qubit product state, whose defining quantity $S(m)$, the
-least number of stabilizer states spanning the symmetric subspace of $m$
-qubits, we determine for $m \leq 6$.
-We compute $\chi(\dk{n}{k})$ for every $n \leq 8$ except three cells, where
-the bounds differ by one, using an exhaustive exclusion of $217$ CPU-hours
-and a classification of the permutation-symmetric stabilizer states. Every
-explicit decomposition is checked by the Lean~4 kernel.
+whose span contains $\psi$. Its growth for $n$ copies of the magic state
+$T$ fixes the cost of classically simulating a Clifford circuit with $n$
+$T$ gates. That growth is believed to be exponential, the best
+construction is $2^{0.3963 n}$, the best proved lower bound is
+$\Omega(n^2 / \log^2 n)$, and the gap has resisted direct attack. We show
+that the question is carried by a single family of
+permutation-symmetric states. Let $\dk{n}{k}$ denote the Dicke state of
+Hamming weight $k$. The middle layer satisfies $\chi(\dk{2m}{m}) \geq
+\chi(T^{\otimes m})/(m+1)$, and in the other direction a decomposition of
+$\dk{2m}{m}$ into fewer than $2^{0.3963 m}$ stabilizer states would improve
+the record for $T$, while a subexponential one would refute the
+magic-state conjecture. The family is graded by weight, and the grading
+measures difficulty: at $k = 1$ the $W$ states have rank $\ceil{n/2}$ by
+the induction of the companion paper, at $k = 2$ that induction stops and
+the rank is quadratic with a constant we characterize as an infimum over
+finite graphs, and the middle layer is the hard end. We determine $S(m)$,
+the least number of stabilizer states spanning the symmetric subspace of
+$m$ qubits, for $m \leq 6$, and we compute $\chi(\dk{n}{k})$ for every $n
+\leq 8$ apart from three cells, where the surviving gap is one or two.
 \end{abstract}
 
 \section{Introduction}
