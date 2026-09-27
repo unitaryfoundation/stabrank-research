@@ -95,41 +95,28 @@
 \url{https://github.com/unitaryfoundation/stabrank}~\cite{stabrank-software}.}
 
 \begin{abstract}
-The stabilizer rank $\chi(\psi)$ of an $n$-qubit state $\psi$ is the least
-number of stabilizer states whose span contains $\psi$. The central open
-problem of the subject is the rank of $n$ copies of the magic state $T$,
-for which the exact bounds stand at $\Omega(n^2 / \log^2 n)$ and
-$2^{0.3963 n}$, and it has resisted direct attack. We study the Dicke
-states $\dk{n}{k}$, the uniform superpositions of the strings of Hamming
-weight $k$, as a graded model of the same question. The first layer, the
-$W$ states, was settled in the companion paper by a projection-separation
-induction, $\chi(\wst{n}) = \ceil{n/2}$. We show that the second layer is
-the first case in which that induction stops: it certifies only a linear
-bound, the truth is expected to be quadratic, and the quadratic constant
-$c^{*} = \lim_n \chi(\dk{n}{2})/n^2$ exists and equals the infimum over
-finite graphs $G$ of $\chi(G)/(2\abs{E(G)})$, with $c^{*} \leq 3/32$ and a
-two-sided bound in terms of the rank of $\wst{m} \otimes \wst{m}$. We show
-that the middle layer is at least as hard as the magic state itself. With
-$S(m)$ the least number of stabilizer states spanning the symmetric
-subspace of $m$ qubits, $\chi(T^{\otimes m}) \leq S(m) \leq (m + 1)
-\chi(\dk{2m}{m})$ and $\chi(\dk{n}{k}) \leq S(m)^{n/m}$ whenever $m$
-divides $n$; so the exponential growth rate of $\chi(\dk{2m}{m})$ in $m$
-lies between $\csym$ and $2 \csym$, where $\csym = \lim_m m^{-1} \log_2
-S(m)$ is the exponent of the hardest single-qubit product state, and a
-rate below $0.3963$ would improve the record for $T$. We prove $S(m) = m
-+ 1$ for $m \leq 5$ and $S(6) = 8$. For $n \leq 8$ we determine
-$\chi(\dk{n}{k})$ in every cell except three: $\chi(\dk{4}{2}) =
-\chi(\dk{5}{2}) = \chi(\dk{6}{3}) = 2$ and $\chi(\dk{6}{2}) = \chi(\dk{7}{3})
-= \chi(\dk{8}{4}) = 3$, while $5 \leq \chi(\dk{7}{2}) \leq 6$, $5 \leq
-\chi(\dk{8}{2}) \leq 7$, and $5 \leq \chi(\dk{8}{3}) \leq 6$. The lower
-bounds come from the linear bound $\chi(\dk{n}{k}) \geq \ceil{(n - k +
-1)/2}$, valid at every layer, and from an exhaustive exclusion of rank $4$
-at $(7,2)$, an exact computation of $217$ CPU-hours; the upper bounds come
-from a
-classification of the permutation-symmetric stabilizer states, whose
-amplitudes depend on the Hamming weight modulo $4$. Every explicit
-decomposition is a theorem checked by the Lean~4 kernel, and every
-exhaustive exclusion is an exact integer computation with a stored record.
+The stabilizer rank $\chi(\psi)$ is the least number of stabilizer states
+whose span contains $\psi$. How it grows for $n$ copies of the magic state
+$T$ is the central open problem of the subject: the growth is believed to
+be exponential, the best proved lower bound is $\Omega(n^2 / \log^2 n)$,
+the best construction is $2^{0.3963 n}$, and the question has resisted
+direct attack. We study the Dicke states $\dk{n}{k}$ as a graded model of
+it. The first layer, the $W$ states, was settled in the companion paper by
+an induction on projections. We show that the second layer is where that
+induction stops: it gives only a linear bound, and the quadratic constant
+$c^{*} = \lim_n \chi(\dk{n}{2})/n^2$ exists and equals an infimum over
+finite graphs, so the next case is a combinatorial problem rather than an
+analytic one. We show that the middle layer is at least as hard as the
+magic state itself, $\chi(\dk{2m}{m}) \geq \chi(T^{\otimes m})/(m+1)$, so
+that a subexponential construction there would refute the magic-state
+conjecture; its growth rate lies within a factor of two of the exponent of
+the hardest single-qubit product state, whose defining quantity $S(m)$, the
+least number of stabilizer states spanning the symmetric subspace of $m$
+qubits, we determine for $m \leq 6$.
+We compute $\chi(\dk{n}{k})$ for every $n \leq 8$ except three cells, where
+the bounds differ by one, using an exhaustive exclusion of $217$ CPU-hours
+and a classification of the permutation-symmetric stabilizer states. Every
+explicit decomposition is checked by the Lean~4 kernel.
 \end{abstract}
 
 \section{Introduction}
