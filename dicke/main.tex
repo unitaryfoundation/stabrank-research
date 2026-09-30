@@ -2013,13 +2013,19 @@ rank-$5$ exclusion at $(7,2)$ would settle $\chi(\dk{7}{2}) = \chi(\dk{8}{3})
 five-term base covers and up to three hidden terms, but not at the cost of
 the rank-$4$ run ($217$ CPU-hours). By our estimates, the base slice has
 on the order of $10^7$ to $10^8$ independent five-term covers, and with
-the present matchers the exclusion would need roughly $4 \times 10^4$
-CPU-hours, dominated by the dependent-cover class, or about $10^3$
-CPU-hours with compiled kernels for the dense one-parameter solve and the
-four-term slice matcher; three item classes new at rank $5$ (three hidden
+the present matchers the exclusion would need roughly $3 \times 10^4$
+to $4 \times 10^4$ CPU-hours, dominated by the dependent-cover class, or
+$3 \times 10^3$ to $6 \times 10^3$ CPU-hours with compiled kernels for the
+dense one-parameter solve and the four-term slice matcher, and $1.5
+\times 10^3$ to $3 \times 10^3$ with a third compiled path for the
+single-hidden-term class; three item classes new at rank $5$ (three hidden
 terms, two hidden terms with a family parameter, and two-parameter
-coefficient families) would need matchers that do not yet exist. All of
-these figures are estimates extrapolated from the rank-$4$ run.
+coefficient families) would need matchers that do not yet exist. The
+$2$-adic depth and pair theorems of the obstruction notes exclude part of
+the independent and hidden-term classes by proof, but not the
+dependent-cover class, whose free family parameter reaches any depth, so
+they change the total little. All of these figures are estimates
+extrapolated from the rank-$4$ run.
 \end{problem}
 
 \begin{problem}
