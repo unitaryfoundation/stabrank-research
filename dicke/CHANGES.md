@@ -1,3 +1,15 @@
+# Status (2026-10-01)
+
+This 35-page draft is the long version and is superseded as the working
+paper by `~/Projects/genesis/dicke/paper/main.tex` ("Dicke states as a proxy
+for the magic state"), which is built from the vetted note series under
+`~/Projects/genesis/dicke/notes/series/` and carries results this file does
+not: the converse transfer (every non-stabilizer state on d qubits has the
+exponent of T up to constants), the layer constants at every weight, the
+additive bound for tensor products of W states, and the W-state rank as a
+result of the paper. Edit the results-first paper, not this file, unless a
+long version is wanted later.
+
 # Refined Dicke paper: what changed from the 50-page merged draft
 
 Written 2026-09-25. Private, embargoed. Source of record for the merged
