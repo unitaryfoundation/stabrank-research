@@ -104,14 +104,17 @@ $\Omega(n^2 / \log^2 n)$, and the gap has resisted direct attack. We show
 that the question is carried by a single family of
 permutation-symmetric states. Let $\dk{n}{k}$ denote the Dicke state of
 Hamming weight $k$. The middle layer satisfies $\chi(\dk{2m}{m}) \geq
-\chi(T^{\otimes m})/(m+1)$, and in the other direction a decomposition of
-$\dk{2m}{m}$ into fewer than $2^{0.3963 m}$ stabilizer states would improve
-the record for $T$, while a subexponential one would refute the
-magic-state conjecture. The family is graded by weight, and the grading
+\chi(T^{\otimes m})/(m+1)$, while exact postselected preparation gives
+$\chi(\dk{n}{k}) \leq \chi(T^{\otimes 56n})$ for every layer. Thus any
+superquadratic exact-rank lower bound at a fixed layer would give one for
+the magic state, with no robustness hypothesis or logarithmic loss; such
+a Dicke bound remains open. The middle layer has exponential rank if and
+only if the magic-state conjecture holds. The family is graded by weight,
+and the grading
 measures difficulty: at $k = 1$ the $W$ states have rank $\ceil{n/2}$ by
 the induction of the companion paper, at $k = 2$ that induction stops and
-the rank is quadratic with a constant we characterize as an infimum over
-finite graphs, and the middle layer is the hard end. We determine $S(m)$,
+the rank is conjectured to be quadratic, with its limiting ratio to
+$n^2$ characterized as an infimum over finite graphs. We determine $S(m)$,
 the least number of stabilizer states spanning the symmetric subspace of
 $m$ qubits, for $m \leq 6$, and we compute $\chi(\dk{n}{k})$ for every $n
 \leq 8$ apart from three cells, where the surviving gap is one or two.
@@ -162,16 +165,29 @@ Dicke state of $m$ qubits is a restriction of $\dk{2m}{m}$, so
     \chi(T^{\otimes m}) \leq S(m) \leq (m + 1)\, \chi(\dk{2m}{m}),
 \end{equation}
 and in the other direction $\chi(\dk{n}{k}) \leq S(m)^{n/m}$ for every
-$k$ whenever $m$ divides $n$. Any lower bound for the middle layer is a
-lower bound for $T^{\otimes m}$ up to a factor $m + 1$, and any
-construction for the middle layer is a construction for $T^{\otimes m}$:
-for upper bounds the middle layer is not a simpler problem than the magic
-state, and a decomposition of $\dk{2m}{m}$ with fewer than $2^{0.3963 m}/(m
-+ 1)$ terms would improve the record for $T$. The goal of the program is a
-technique that improves the bounds on magic states; the Dicke layers are
-the ladder toward it, with the rungs in order of difficulty, and this
-paper records where the first two rungs stand and why the third is the
-magic-state problem in another guise.
+$k$ whenever $m$ divides $n$. Equation~\eqref{eq:middle-intro} transfers
+magic-state lower bounds to the middle layer, up to the factor $m + 1$,
+and middle-layer upper bounds to the magic state with the same factor.
+In particular, a decomposition of $\dk{2m}{m}$ with fewer than
+$2^{0.3963 m}/(m+1)$ terms would improve the record upper bound for $T$.
+
+Exact postselected preparation supplies the other direction for lower
+bounds. A balanced tree of reversible adders computes Hamming weight
+using fewer than $8n$ Toffoli gates, including the uncomputation. Inject
+the gates from magic states and postselect the weight register on $k$;
+the resulting stabilizer map gives
+\begin{equation}
+    \label{eq:exact-transfer-intro}
+    \chi(\dk{n}{k}) \leq \chi(T^{\otimes 56n})
+\end{equation}
+for every $0 \leq k \leq n$ (Theorem~\ref{thm:exact-transfer}). Hence a
+bound $\chi(\dk{n}{k}) = \omega(n^2)$ at any fixed layer, in particular
+$k = 3$ or $5$, would imply $\chi(T^{\otimes m}) = \omega(m^2)$.
+This implication concerns exact rank and requires neither a robust
+Dicke lower bound nor an approximation of the preparation circuit. The
+superquadratic Dicke bound is open (Problem~\ref{prob:superquadratic}).
+The results here establish the connection and the first layers of the
+family; they do not establish that lower bound.
 
 \paragraph{Results.}
 Section~\ref{sec:symmetric} classifies the permutation-symmetric
@@ -197,7 +213,10 @@ least number of stabilizer states spanning a subspace equals the largest
 rank of a vector in it (Theorem~\ref{thm:spanning}), computes $S(m) = m +
 1$ for $m \leq 5$ and $S(6) = 8$ (Proposition~\ref{prop:s6}), and pins the
 growth rate of the middle layer between $\csym$ and $2\csym$, where $\csym
-= \lim_m m^{-1} \log_2 S(m)$ (Theorem~\ref{thm:middle}).
+= \lim_m m^{-1} \log_2 S(m)$ (Theorem~\ref{thm:middle}). The same section
+proves the exact transfer~\eqref{eq:exact-transfer-intro} and its
+consequences for fixed-layer lower bounds and exponential growth
+(Theorem~\ref{thm:exact-transfer}, Corollary~\ref{cor:exact-transfer}).
 Section~\ref{sec:second-layer} treats the second layer: the constant $c^{*}
 = \lim_n \chi(\dk{n}{2})/n^2$ exists and is the infimum of $\chi(G)/(2
 \abs{E(G)})$ over finite graphs $G$, where $\chi(G)$ is the rank of the
@@ -896,7 +915,7 @@ the second; with Theorem~\ref{thm:d72lower} it gives $\chi(\dk{8}{3}) \geq
 5$.
 
 
-\section{Upper bounds and the magic-state connection}
+\section{Spanning bounds and the magic-state connection}
 \label{sec:spanning}
 
 \begin{definition}
@@ -1105,12 +1124,14 @@ again, with $\log_2(m + 1) = o(m)$.
 
 Measured per qubit rather than per $m$, the growth rate of the middle
 layer lies between $\csym/2$ and $\csym$; the per-$m$ normalization is the
-one that compares with $T^{\otimes m}$. For lower bounds the middle layer
-is at least as hard as the magic state up to the factor $m + 1$; for upper
-bounds it is at least as hard outright, since a decomposition of
-$\dk{2m}{m}$ is, after restrictions, a decomposition of every Dicke state
-of $m$ qubits and hence of $T^{\otimes m}$. Whether $\chi(\dk{2m}{m})$
-grows like $S(m)$ or like $S(2m)$ is open (Problem~\ref{prob:csym}).
+one that compares with $T^{\otimes m}$. Equation~\eqref{eq:middle}
+transfers a magic-state lower bound to the middle layer after division
+by $m+1$, and a middle-layer upper bound to the magic state after
+multiplication by $m+1$. A lower bound for the middle layer transfers
+back to the magic state by the exact preparation argument below, with
+a constant increase in the number of copies of $T$. Whether
+$\chi(\dk{2m}{m})$ grows like $S(m)$ or like $S(2m)$ is open
+(Problem~\ref{prob:csym}).
 
 \begin{remark}
 \label{rem:texceptional}
@@ -1122,6 +1143,142 @@ Corollary~\ref{cor:symmax} is not attained at $z = e^{i\pi/4}$. Every known
 efficient decomposition of $T^{\otimes m}$ exploits the relation $e^{8 i
 \pi/4} = 1$, and none of them transfers to $\csym$.
 \end{remark}
+
+\subsection{Exact transfer by postselected preparation}
+\label{sec:exact-transfer}
+
+The reduction in this subsection uses exact reversible arithmetic and
+postselected magic-state injection. Its cost is linear in $n$ and
+independent of the layer $k$.
+% No priority claim is made for this reduction. Attribution of the
+% general principle is awaiting the separate literature check.
+
+\begin{lemma}
+\label{lem:clean-weight}
+Let $n \geq 1$, $L = \ceil{\log_2 n}$, and $N = 2^L$. There is a
+reversible circuit implementing
+\begin{equation}
+    \label{eq:clean-weight}
+    \ket{x}\ket{0^{L+1}}\ket{0^a}
+    \longmapsto \ket{x}\ket{\abs{x}}\ket{0^a}
+\end{equation}
+with a binary weight register, $a = O(n)$ work qubits, CNOT gates, and
+$2(2N-L-2) < 8n$ Toffoli gates.
+\end{lemma}
+
+\begin{proof}
+Pad the input with $N-n$ zero bits and use a balanced tree of additions.
+At level $j$ there are $N/2^j$ additions of two $j$-bit integers, each
+producing a $(j+1)$-bit output. A full-adder step on bits $a,b,c$, with
+$c$ the incoming carry, uses the identities
+\[
+    p = a \oplus c, \qquad q = b \oplus c, \qquad
+    s = a \oplus b \oplus c, \qquad c' = c \oplus pq,
+    \qquad a+b+c = s+2c'.
+\]
+CNOT gates compute $p,q,s$ into fresh wires and initialize the outgoing
+carry wire to $c$; one Toffoli controlled by $p,q$ completes $c'$.
+Retain the input and temporary wires. Starting with carry zero, an
+addition of $j$-bit integers uses $j$ such steps, so the forward tree
+uses
+\[
+    A = \sum_{j=1}^L \frac{N}{2^j}j = 2N-L-2
+\]
+Toffolis and $O(n)$ wires. Copy the root output into a fresh weight
+register using CNOTs and reverse the tree. All work wires return to zero,
+while the data and copied weight remain. The total is $2A < 4N \leq 8n$
+Toffolis. For $n=1$, a CNOT copying the input bit suffices.
+\end{proof}
+
+\begin{theorem}
+\label{thm:exact-transfer}
+For every $n \geq 1$ and $0 \leq k \leq n$, set
+$M(n) = 14(2N-L-2)$ with $L,N$ as in Lemma~\ref{lem:clean-weight}.
+Then
+\begin{equation}
+    \label{eq:exact-transfer}
+    \chi(\dk{n}{k}) \leq \chi(T^{\otimes M(n)})
+    \leq \chi(T^{\otimes 56n}),
+\end{equation}
+where $T^{\otimes 0}$ is the scalar state of rank one.
+\end{theorem}
+
+\begin{proof}
+Prepare $\ket{+}^{\otimes n}$, apply the clean weight circuit of
+Lemma~\ref{lem:clean-weight}, and postselect the weight register on
+$\ket{k}$. The remaining data vector is
+\[
+    2^{-n/2} \sum_{\abs{x}=k} \ket{x}
+    = \sqrt{\binom{n}{k}/2^n}\,\dk{n}{k},
+\]
+which is nonzero. The work registers are cleaned before this
+postselection, so no intermediate sums remain entangled with the data.
+
+Write $U_T = \op{diag}(1,e^{i\pi/4})$ for the gate and
+$\tau = 2^{-1/2}T$ for the normalized resource state. A Toffoli has an
+exact implementation with seven gates $U_T^{\pm1}$ and Clifford gates.
+Indeed, for bits $a,b,c$, the integer identity
+\[
+    4abc = a+b+c-(a\oplus b)-(a\oplus c)-(b\oplus c)
+           +(a\oplus b\oplus c)
+\]
+implements $CCZ$ by computing parities, applying the seven indicated
+phases, and uncomputing. Conjugating its target by $H$ gives Toffoli.
+The clean weight circuit therefore uses $7\cdot2A = M(n)$ such gates.
+
+Each gate is supplied by one magic state through a fixed postselected
+Clifford branch: for any data vector $\psi$,
+\[
+    (\I\otimes\bra{0})\,\op{CNOT}\,(\psi\otimes\tau)
+    = 2^{-1/2}U_T\psi,
+\]
+where the data is the control. For $U_T^{-1}$, use $S^\dagger\tau$.
+After substituting these injections, the selected branch consists of
+Clifford gates, preparations of stabilizer ancillas, and restrictions
+in the computational basis acting on $T^{\otimes M(n)}$. It is
+nonzero and outputs a scalar multiple of $\dk{n}{k}$, with the other
+registers fixed to stabilizer states. Such a map does not increase
+exact stabilizer rank, by Lemma~\ref{lem:projections} and invariance
+under stabilizer tensor factors, proving the first inequality.
+
+Finally $M(n)<56n$. Projecting unused copies of $T$ onto $\ket{0}$
+shows that $\chi(T^{\otimes m})$ is nondecreasing in $m$, which proves
+the second inequality.
+\end{proof}
+
+\begin{cor}
+\label{cor:exact-transfer}
+For fixed $k$, a bound $\chi(\dk{n}{k}) = \Omega(n^\alpha)$ implies
+$\chi(T^{\otimes m}) = \Omega(m^\alpha)$ for every fixed $\alpha>0$.
+In particular, $\chi(\dk{n}{k}) = \omega(n^2)$ implies
+$\chi(T^{\otimes m}) = \omega(m^2)$. Moreover,
+\[
+    \chi(\dk{2m}{m}) = 2^{\Omega(m)}
+    \quad\Longleftrightarrow\quad
+    \chi(T^{\otimes m}) = 2^{\Omega(m)}.
+\]
+Equivalently, $\csym>0$ if and only if $c_T>0$.
+\end{cor}
+
+\begin{proof}
+For the polynomial and superquadratic claims, take
+$n=\floor{m/56}$ in Theorem~\ref{thm:exact-transfer} and use
+monotonicity of $\chi(T^{\otimes m})$. For exponential growth, one
+direction is Theorem~\ref{thm:middle}. In the other direction,
+Theorem~\ref{thm:exact-transfer} gives
+$\chi(\dk{2m}{m}) \leq \chi(T^{\otimes 112m})$; taking
+$m=\floor{t/112}$ extends the exponential lower bound to all sufficiently
+large numbers $t$ of magic-state copies. The assertion about the
+exponents then follows from~\eqref{eq:middle-sandwich}.
+\end{proof}
+
+The weight outcome in the ideal arithmetic circuit has probability
+$\binom{n}{k}/2^n$, exponentially small for fixed $k$. This affects
+approximation error under conditioning, but it has no cost for exact
+rank because nonzero scalar factors do not change $\chi$. Thus
+Corollary~\ref{cor:exact-transfer} requires no robustness hypothesis on
+the Dicke lower bound and loses no logarithm. This argument alone does
+not transfer a bound to constant-error approximate magic-state rank.
 
 \subsection{Small values}
 
@@ -1745,6 +1902,16 @@ or by merging.
 \label{sec:problems}
 
 \begin{problem}
+\label{prob:superquadratic}
+Prove $\chi(\dk{n}{k}) = \omega(n^2)$ for a fixed $k \geq 3$, in
+particular $k=3$ or $5$. By Corollary~\ref{cor:exact-transfer}, any such
+bound gives a superquadratic exact-rank lower bound for the magic state
+with no logarithmic loss. The linear bound of
+Theorem~\ref{thm:linear} and the finite exclusions of
+Theorem~\ref{thm:d72lower} do not establish this growth.
+\end{problem}
+
+\begin{problem}
 \label{prob:cells}
 Determine $\chi(\dk{7}{2}) \in \{5, 6\}$, $\chi(\dk{8}{2}) \in \{5, 6, 7\}$,
 and $\chi(\dk{8}{3}) \in \{5, 6\}$. By Corollary~\ref{cor:pascal},
@@ -1778,10 +1945,10 @@ Is $c_T = \csym$? Known: $c_T \leq \csym \leq 1/2$
 (Theorem~\ref{thm:middle}), with strict inequality of the finite values
 at $m = 4$ (Remark~\ref{rem:texceptional}), and $c_T \leq
 0.3963$~\cite{qassim2021improved}. Is the growth rate of $\chi(\dk{2m}{m})$
-per $m$ equal to $\csym$, to $2 \csym$, or strictly between? An affirmative
-answer to the first question would make the exponential growth of the
-middle Dicke layer equivalent to the magic-state conjecture in both
-directions.
+per $m$ equal to $\csym$, to $2 \csym$, or strictly between?
+Corollary~\ref{cor:exact-transfer} already makes exponential growth of
+the middle layer equivalent to the magic-state conjecture, and gives
+$c_T>0$ if and only if $\csym>0$. Equality of the rates remains open.
 \end{problem}
 
 \begin{problem}

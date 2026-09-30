@@ -106,3 +106,29 @@ two-covers with two), the completeness argument for the dependent covers,
 the exact matching, the two item classes with their own matcher, and the
 certificate checks with the three re-run batches compared on decision
 content.
+
+## Update of 2026-09-30: exact transfer to magic-state rank
+
+Integrated the exact postselection proof from
+`../../dicke/proofs/exact_dicke_transfer.tex` into the magic-state
+connection section. A clean balanced adder tree uses fewer than 8n
+Toffolis; exact seven-T implementations and postselected injection give
+chi(D(n,k)) <= chi(T^M(n)) <= chi(T^(56n)), with
+M(n) = 14(2N - L - 2), L = ceil(log2 n), N = 2^L. The full arithmetic,
+workspace cleanup, injection, and rank-monotonicity arguments are in the
+paper. This is a prose proof, not a computer-dependent theorem. No
+priority claim is made; the separate literature check is pending.
+
+Added the fixed-layer implication, including little-omega(n^2), with no
+robustness hypothesis or logarithmic loss. Combined with the existing
+middle-layer inequality, the transfer also proves equivalence of
+exponential rank growth for the middle layer and magic states. The open
+problem about equality of growth rates remains; the claim that the
+qualitative equivalence depends on that equality has been removed.
+
+Updated the abstract, introduction, results paragraph, and open problems.
+Corrected the introduction's reversed lower-bound inference from the
+middle-layer inequality and the abstract's assertion of quadratic
+second-layer growth, which is still conjectural. The superquadratic
+Dicke lower bound is explicitly open. The conditioning criterion and
+W-block reformulation have not been added as lower-bound progress.
