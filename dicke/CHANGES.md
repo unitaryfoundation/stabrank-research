@@ -132,3 +132,24 @@ middle-layer inequality and the abstract's assertion of quadratic
 second-layer growth, which is still conjectural. The superquadratic
 Dicke lower bound is explicitly open. The conditioning criterion and
 W-block reformulation have not been added as lower-bound progress.
+
+## Update of 2026-09-30, later: tightened transfer constant
+
+Section 5.3 now states the exact transfer as chi(D(n,k)) <=
+chi(T^(4(n - h(n)))) <= chi(T^(4n - 4)), with h(n) the number of ones in
+the binary expansion of n, in place of chi(T^(56n)). The ripple adder
+tree with uncomputation and seven-T Toffolis is replaced by three lemmas:
+garbage erasure (a postselected X measurement erases any garbage wire, so
+nothing is uncomputed), the four-T postselected Toffoli (the Bravyi and
+Gosset gadget with one postselection bit), and a carry-save weight
+circuit with exactly n - h(n) Toffolis, whose count is the multiplicative
+complexity of the Hamming weight (Boyar and Peralta, added to refs.bib).
+The corollary now has three items: polynomial and superquadratic
+transfer, the exponential equivalence for the middle layer, and
+c_T <= c_sym <= 4 c_T with chi(phi^m) <= (m + 1) chi(T^(4m)) for every
+single-qubit product state. An attribution remark records what is in
+print (the principle in Mehraban and Tahmasbi, the gadget in Bravyi and
+Gosset, the overclaim of equality in Bravyi et al. 2019) and what is
+new. The abstract and introduction carry the new constant; the proof of
+the corollary uses 4 and 8 in place of 56 and 112. Theorem, corollary,
+and problem labels are unchanged.

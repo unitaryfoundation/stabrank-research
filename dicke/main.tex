@@ -105,7 +105,7 @@ that the question is carried by a single family of
 permutation-symmetric states. Let $\dk{n}{k}$ denote the Dicke state of
 Hamming weight $k$. The middle layer satisfies $\chi(\dk{2m}{m}) \geq
 \chi(T^{\otimes m})/(m+1)$, while exact postselected preparation gives
-$\chi(\dk{n}{k}) \leq \chi(T^{\otimes 56n})$ for every layer. Thus any
+$\chi(\dk{n}{k}) \leq \chi(T^{\otimes (4n - 4)})$ for every layer. Thus any
 superquadratic exact-rank lower bound at a fixed layer would give one for
 the magic state, with no robustness hypothesis or logarithmic loss; such
 a Dicke bound remains open. The middle layer has exponential rank if and
@@ -172,13 +172,16 @@ In particular, a decomposition of $\dk{2m}{m}$ with fewer than
 $2^{0.3963 m}/(m+1)$ terms would improve the record upper bound for $T$.
 
 Exact postselected preparation supplies the other direction for lower
-bounds. A balanced tree of reversible adders computes Hamming weight
-using fewer than $8n$ Toffoli gates, including the uncomputation. Inject
-the gates from magic states and postselect the weight register on $k$;
-the resulting stabilizer map gives
+bounds. A carry-save adder tree computes the binary digits of the
+Hamming weight with $n - h(n)$ Toffoli gates, where $h(n)$ is the number
+of ones in the binary expansion of $n$; under postselection the garbage
+wires need no uncomputation and each Toffoli costs four magic states.
+Injecting the gates from magic states and postselecting the weight
+register on $k$ gives a stabilizer map, and hence
 \begin{equation}
     \label{eq:exact-transfer-intro}
-    \chi(\dk{n}{k}) \leq \chi(T^{\otimes 56n})
+    \chi(\dk{n}{k}) \leq \chi\bigl(T^{\otimes 4(n - h(n))}\bigr)
+    \leq \chi\bigl(T^{\otimes (4n - 4)}\bigr)
 \end{equation}
 for every $0 \leq k \leq n$ (Theorem~\ref{thm:exact-transfer}). Hence a
 bound $\chi(\dk{n}{k}) = \omega(n^2)$ at any fixed layer, in particular
@@ -1149,128 +1152,216 @@ efficient decomposition of $T^{\otimes m}$ exploits the relation $e^{8 i
 
 The reduction in this subsection uses exact reversible arithmetic and
 postselected magic-state injection. Its cost is linear in $n$ and
-independent of the layer $k$.
-% No priority claim is made for this reduction. Attribution of the
-% general principle is awaiting the separate literature check.
-
-\begin{lemma}
-\label{lem:clean-weight}
-Let $n \geq 1$, $L = \ceil{\log_2 n}$, and $N = 2^L$. There is a
-reversible circuit implementing
-\begin{equation}
-    \label{eq:clean-weight}
-    \ket{x}\ket{0^{L+1}}\ket{0^a}
-    \longmapsto \ket{x}\ket{\abs{x}}\ket{0^a}
-\end{equation}
-with a binary weight register, $a = O(n)$ work qubits, CNOT gates, and
-$2(2N-L-2) < 8n$ Toffoli gates.
-\end{lemma}
-
-\begin{proof}
-Pad the input with $N-n$ zero bits and use a balanced tree of additions.
-At level $j$ there are $N/2^j$ additions of two $j$-bit integers, each
-producing a $(j+1)$-bit output. A full-adder step on bits $a,b,c$, with
-$c$ the incoming carry, uses the identities
-\[
-    p = a \oplus c, \qquad q = b \oplus c, \qquad
-    s = a \oplus b \oplus c, \qquad c' = c \oplus pq,
-    \qquad a+b+c = s+2c'.
-\]
-CNOT gates compute $p,q,s$ into fresh wires and initialize the outgoing
-carry wire to $c$; one Toffoli controlled by $p,q$ completes $c'$.
-Retain the input and temporary wires. Starting with carry zero, an
-addition of $j$-bit integers uses $j$ such steps, so the forward tree
-uses
-\[
-    A = \sum_{j=1}^L \frac{N}{2^j}j = 2N-L-2
-\]
-Toffolis and $O(n)$ wires. Copy the root output into a fresh weight
-register using CNOTs and reverse the tree. All work wires return to zero,
-while the data and copied weight remain. The total is $2A < 4N \leq 8n$
-Toffolis. For $n=1$, a CNOT copying the input bit suffices.
-\end{proof}
+independent of the layer $k$. Throughout, $\omega = e^{i\pi/4}$, so that
+$T = \ket{0} + \omega \ket{1}$, and $h(n)$ is the number of ones in the
+binary expansion of $n$. A \emph{postselected map} is a composition of
+Clifford unitaries, tensor products with fixed stabilizer states, and
+projectors $\Pi^{+}_{P}$ onto the $+1$ eigenspace of a Hermitian Pauli
+operator $P$. Coordinate restriction, the map $\psi \mapsto (\bra{a}
+\otimes \I)\psi$ for $a \in \{0, 1\}$, is the composition of
+$\Pi^{(-1)^a}_{Z}$ with dropping the qubit, so it is covered, and by
+Lemma~\ref{lem:projections}, item 3, together with the invariance of
+$\chi$ under stabilizer tensor factors, $\chi(\Pi \psi) \leq \chi(\psi)$
+for every postselected map $\Pi$.
 
 \begin{theorem}
 \label{thm:exact-transfer}
-For every $n \geq 1$ and $0 \leq k \leq n$, set
-$M(n) = 14(2N-L-2)$ with $L,N$ as in Lemma~\ref{lem:clean-weight}.
-Then
+For every $n \geq 1$ and $0 \leq k \leq n$,
 \begin{equation}
     \label{eq:exact-transfer}
-    \chi(\dk{n}{k}) \leq \chi(T^{\otimes M(n)})
-    \leq \chi(T^{\otimes 56n}),
+    \chi(\dk{n}{k}) \leq \chi\bigl(T^{\otimes 4(n - h(n))}\bigr)
+    \leq \chi\bigl(T^{\otimes (4n - 4)}\bigr),
 \end{equation}
 where $T^{\otimes 0}$ is the scalar state of rank one.
 \end{theorem}
 
+\begin{lemma}[injection]
+\label{lem:inject}
+For every vector $\psi$ on a register containing a qubit $a$, with $a$
+as control and a fresh qubit in the state $T$ as target,
+\begin{equation}
+    (\I \otimes \bra{0})\, \op{CNOT}\, (\psi \otimes T) = T_a \psi ,
+\end{equation}
+where $T_a = \op{diag}(1, \omega)$ acts on $a$. The resource $S^{\dagger}
+T$ gives $T_a^{\dagger}\psi$ in the same way.
+\end{lemma}
+
 \begin{proof}
-Prepare $\ket{+}^{\otimes n}$, apply the clean weight circuit of
-Lemma~\ref{lem:clean-weight}, and postselect the weight register on
-$\ket{k}$. The remaining data vector is
-\[
-    2^{-n/2} \sum_{\abs{x}=k} \ket{x}
-    = \sqrt{\binom{n}{k}/2^n}\,\dk{n}{k},
-\]
-which is nonzero. The work registers are cleaned before this
-postselection, so no intermediate sums remain entangled with the data.
+Write $\psi = \sum_x \psi(x) \ket{x}$ and let $x_a$ be the bit on $a$.
+Then $\op{CNOT}(\ket{x} \otimes \ket{t}) = \ket{x}\ket{t \oplus x_a}$,
+and $\bra{0}$ on the target keeps the terms with $t = x_a$, whose
+coefficient is $\omega^{x_a}$. Since $S^{\dagger} T = \ket{0} +
+\omega^{-1}\ket{1}$, the second claim is the same computation.
+\end{proof}
 
-Write $U_T = \op{diag}(1,e^{i\pi/4})$ for the gate and
-$\tau = 2^{-1/2}T$ for the normalized resource state. A Toffoli has an
-exact implementation with seven gates $U_T^{\pm1}$ and Clifford gates.
-Indeed, for bits $a,b,c$, the integer identity
-\[
-    4abc = a+b+c-(a\oplus b)-(a\oplus c)-(b\oplus c)
-           +(a\oplus b\oplus c)
-\]
-implements $CCZ$ by computing parities, applying the seven indicated
-phases, and uncomputing. Conjugating its target by $H$ gives Toffoli.
-The clean weight circuit therefore uses $7\cdot2A = M(n)$ such gates.
+\begin{lemma}[garbage erasure]
+\label{lem:erase}
+Let $\Phi = \sum_x \psi(x)\, \ket{o(x)} \otimes \ket{g(x)}$, where
+$g(x) \in \{0,1\}$ is the value of one wire and $o(x)$ collects the
+other wires, both arbitrary functions of $x$. Then
+\begin{equation}
+    \Bigl(\I \otimes \frac{\I + X}{2}\Bigr)\Phi
+    = \Bigl(\sum_x \psi(x)\ket{o(x)}\Bigr) \otimes
+      \frac{\ket{0} + \ket{1}}{2} .
+\end{equation}
+\end{lemma}
 
-Each gate is supplied by one magic state through a fixed postselected
-Clifford branch: for any data vector $\psi$,
-\[
-    (\I\otimes\bra{0})\,\op{CNOT}\,(\psi\otimes\tau)
-    = 2^{-1/2}U_T\psi,
-\]
-where the data is the control. For $U_T^{-1}$, use $S^\dagger\tau$.
-After substituting these injections, the selected branch consists of
-Clifford gates, preparations of stabilizer ancillas, and restrictions
-in the computational basis acting on $T^{\otimes M(n)}$. It is
-nonzero and outputs a scalar multiple of $\dk{n}{k}$, with the other
-registers fixed to stabilizer states. Such a map does not increase
-exact stabilizer rank, by Lemma~\ref{lem:projections} and invariance
-under stabilizer tensor factors, proving the first inequality.
+\begin{proof}
+$(\I + X)\ket{g}/2 = (\ket{0} + \ket{1})/2$ for both values of $g$.
+\end{proof}
 
-Finally $M(n)<56n$. Projecting unused copies of $T$ onto $\ket{0}$
-shows that $\chi(T^{\otimes m})$ is nondecreasing in $m$, which proves
-the second inequality.
+The lemma is the reason no uncomputation is needed below: in the
+unitary model a garbage wire entangled with the data must be
+uncomputed, while a postselected $X$ measurement erases it for any
+input. The outcome $-1$ would instead leave the phase $(-1)^{g(x)}$.
+
+\begin{lemma}[postselected Toffoli]
+\label{lem:toffoli}
+There is a postselected map consuming four copies of $T$ that sends
+$\psi_{abc} \otimes T^{\otimes 4}$ to a nonzero multiple of
+$(\op{Toffoli}\,\psi)_{abc} \otimes \ket{+} \otimes \ket{000}$ for every
+three-qubit vector $\psi$, where $\op{Toffoli}$ flips $c$ when $a = b =
+1$.
+\end{lemma}
+
+\begin{proof}
+Let $g$ be the first resource qubit and write the input as
+$\sum_{a,b,c,t} \psi(a,b,c)\, \omega^{t} \ket{a,b,c}\ket{t}_g$. Apply
+$\op{CNOT}(a,g)$, $\op{CNOT}(b,g)$, $\op{CNOT}(g,a)$, $\op{CNOT}(g,b)$,
+in that order, with the first argument the control. Afterwards $g$
+holds $u = t \oplus a \oplus b$, $a$ holds $t \oplus b$, and $b$ holds
+$t \oplus a$. Apply $T^{\dagger}$ to $a$, $T^{\dagger}$ to $b$, and
+$T$ to $g$, each by Lemma~\ref{lem:inject} on one of the remaining
+three resource qubits; the phase acquired is
+$\omega^{-(t \oplus b) - (t \oplus a) + (t \oplus a \oplus b)}$.
+Apply $\op{CNOT}(g,a)$ and $\op{CNOT}(g,b)$, which restore $a$ and $b$.
+Using $x \oplus y = x + y - 2xy$ and $x \oplus y \oplus z = x + y + z -
+2(xy + yz + xz) + 4xyz$ as integer identities on bits, the total
+exponent of $\omega$, including the resource's own $t$, is
+\begin{equation}
+    t - (t \oplus b) - (t \oplus a) + (t \oplus a \oplus b)
+    = -2ab + 4abt .
+\end{equation}
+So the state is $\sum \psi(a,b,c)\, i^{-ab} \ket{a,b,c} \otimes \sum_t
+(-1)^{abt} \ket{t \oplus a \oplus b}_g$. If $ab = 1$ then $a = b = 1$
+and $u = t$; if $ab = 0$ the sign is $1$; in both cases the $g$ factor
+is $\ket{0} + (-1)^{ab}\ket{1}$, which $H$ maps to $\sqrt{2}\ket{ab}$,
+and $S$ on $g$ then contributes $i^{ab}$, cancelling $i^{-ab}$. Apply
+$\op{CNOT}(g,c)$, which sends $c$ to $c \oplus ab$, and finally the
+projector $(\I + X)/2$ on $g$, which by Lemma~\ref{lem:erase} leaves
+$(\op{Toffoli}\,\psi) \otimes \ket{+}$ up to a nonzero scalar. The three
+injection ancillas end in $\ket{0}$.
+\end{proof}
+
+\begin{lemma}[carry-save weight]
+\label{lem:weight}
+For every $n \geq 1$ there is a circuit of CNOT and Toffoli gates on
+$n$ data wires and $O(n)$ fresh wires initialized to $0$ that leaves the
+data wires unchanged, uses exactly $n - h(n)$ Toffoli gates, and leaves
+$\ell = \ceil{\log_2 (n + 1)}$ designated wires holding the binary
+digits of the Hamming weight $\abs{x}$ of the data, the remaining fresh
+wires holding arbitrary functions of $x$.
+\end{lemma}
+
+\begin{proof}
+Copy $x$ into $n$ fresh wires by CNOTs. Maintain bags $B_j$ of wires
+whose value currently carries weight $2^j$, with the invariant
+$\sum_j 2^j \sum_{w \in B_j} w = \abs{x}$; initially $B_0$ holds the $n$
+copies. A full adder on wires $a, b, c \in B_j$ and a fresh wire $d$
+applies $\op{CNOT}(c,a)$, $\op{CNOT}(c,b)$, $\op{Toffoli}(a,b;d)$,
+$\op{CNOT}(c,d)$, $\op{CNOT}(a,c)$, $\op{CNOT}(b,c)$, leaving $(a
+\oplus c,\ b \oplus c,\ a \oplus b \oplus c,\ \op{MAJ}(a,b,c))$ on
+$(a,b,c,d)$, as one checks on the eight input triples; $c$ stays in
+$B_j$, $d$ joins $B_{j+1}$, and $a, b$ become garbage. A half adder on
+$a, b \in B_j$ and fresh $d$ applies $\op{Toffoli}(a,b;d)$,
+$\op{CNOT}(a,b)$, leaving $(a,\ a \oplus b,\ ab)$; $b$ stays, $d$ joins
+$B_{j+1}$, $a$ is garbage. Process $j = 0, 1, \dots$ in order: at level
+$j$ apply full adders while $\abs{B_j} \geq 3$, then a half adder if
+$\abs{B_j} = 2$; the surviving wire of $B_j$ is the digit $2^j$. If $m_j
+= \abs{B_j}$ when level $j$ starts, then level $j$ sends $\floor{m_j/2}$
+carries up, so $m_j = \floor{n / 2^j}$, the levels with $m_j \geq 1$ are
+$j < \ell$, and a half adder occurs at level $j$ exactly when the $j$-th
+binary digit of $n$ is $0$. A full adder lowers the number of wires held
+in the bags by one and a half adder leaves it unchanged; that number
+goes from $n$ to $\ell$, so there are $n - \ell$ full adders and $\ell -
+h(n)$ half adders, and $n - h(n)$ Toffolis in all. The invariant
+identifies the surviving wires as the digits of $\abs{x}$, and $\abs{x}
+\leq n < 2^{\ell}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:exact-transfer}]
+Start from $\ket{0}^{\otimes n}$ on the data wires, all fresh wires in
+$\ket{0}$, and $4(n - h(n))$ copies of $T$. Apply $H^{\otimes n}$ to
+obtain $\sum_x \ket{x}$, then the circuit of Lemma~\ref{lem:weight}
+with each Toffoli realized by Lemma~\ref{lem:toffoli}. The result is a
+nonzero multiple of $\sum_x \ket{x} \otimes \ket{G(x)} \otimes
+\ket{\abs{x}} \otimes \ket{\text{anc}}$, where $\abs{x}$ occupies the
+$\ell$ digit wires, $G(x)$ the garbage wires, and the ancillas are in
+fixed stabilizer states. Project the digit wires onto the binary digits
+of $k$ by $Z$ projectors, which keeps exactly the strings of weight $k$,
+then project every garbage wire onto $\ket{+}$ by
+Lemma~\ref{lem:erase}. The output is a nonzero multiple of $\dk{n}{k}
+\otimes \ket{k} \otimes \ket{+ \cdots +} \otimes \ket{\text{anc}}$. The
+whole map is postselected, so $\chi(\dk{n}{k} \otimes \text{stabilizer})
+\leq \chi(\ket{0 \cdots 0} \otimes T^{\otimes 4(n - h(n))}) =
+\chi(T^{\otimes 4(n - h(n))})$, and restricting the ancilla coordinates
+to their basis values gives the first inequality
+of~\eqref{eq:exact-transfer}. Restricting one copy of $T$ to $\ket{0}$
+shows that $\chi(T^{\otimes m})$ is nondecreasing in $m$, which with
+$h(n) \geq 1$ gives the second.
 \end{proof}
 
 \begin{cor}
 \label{cor:exact-transfer}
-For fixed $k$, a bound $\chi(\dk{n}{k}) = \Omega(n^\alpha)$ implies
-$\chi(T^{\otimes m}) = \Omega(m^\alpha)$ for every fixed $\alpha>0$.
-In particular, $\chi(\dk{n}{k}) = \omega(n^2)$ implies
-$\chi(T^{\otimes m}) = \omega(m^2)$. Moreover,
-\[
-    \chi(\dk{2m}{m}) = 2^{\Omega(m)}
-    \quad\Longleftrightarrow\quad
-    \chi(T^{\otimes m}) = 2^{\Omega(m)}.
-\]
-Equivalently, $\csym>0$ if and only if $c_T>0$.
+\begin{enumerate}
+\item If $\chi(\dk{n}{k}) = \Omega(n^{\alpha})$ for some fixed $k$ and
+$\alpha > 0$, then $\chi(T^{\otimes m}) = \Omega(m^{\alpha})$. In
+particular a bound $\omega(n^2)$ at any fixed layer gives
+$\chi(T^{\otimes m}) = \omega(m^2)$, with no logarithmic loss.
+\item $\chi(\dk{2m}{m}) = 2^{\Omega(m)}$ if and only if
+$\chi(T^{\otimes m}) = 2^{\Omega(m)}$; equivalently, $\csym > 0$ if and
+only if $c_T > 0$.
+\item $c_T \leq \csym \leq 4 c_T$. In particular every single-qubit
+product state $\phi^{\otimes m}$ satisfies $\chi(\phi^{\otimes m}) \leq
+(m + 1)\, \chi(T^{\otimes 4m})$.
+\end{enumerate}
 \end{cor}
 
 \begin{proof}
-For the polynomial and superquadratic claims, take
-$n=\floor{m/56}$ in Theorem~\ref{thm:exact-transfer} and use
-monotonicity of $\chi(T^{\otimes m})$. For exponential growth, one
-direction is Theorem~\ref{thm:middle}. In the other direction,
-Theorem~\ref{thm:exact-transfer} gives
-$\chi(\dk{2m}{m}) \leq \chi(T^{\otimes 112m})$; taking
-$m=\floor{t/112}$ extends the exponential lower bound to all sufficiently
-large numbers $t$ of magic-state copies. The assertion about the
-exponents then follows from~\eqref{eq:middle-sandwich}.
+For item 1, given $m$ let $n = \floor{m/4}$; then $4n - 4 \leq m$ and
+monotonicity gives $\chi(T^{\otimes m}) \geq \chi(\dk{n}{k}) =
+\Omega(n^{\alpha}) = \Omega(m^{\alpha})$. For item 2, one direction is
+Theorem~\ref{thm:middle}; for the other, Theorem~\ref{thm:exact-transfer}
+with $n = 2m$ gives $\chi(\dk{2m}{m}) \leq \chi(T^{\otimes 8m})$, and
+taking $m = \floor{t/8}$ with monotonicity extends an exponential lower
+bound at the middle layer to all sufficiently large numbers $t$ of
+magic-state copies. For item 3, $c_T \leq \csym$ is
+Theorem~\ref{thm:middle}. Every $\phi^{\otimes m}$ lies in $\Sym_m$,
+which the $m + 1$ Dicke states $\dk{m}{0}, \dots, \dk{m}{m}$ span, so a
+union of decompositions of these spans it and $S(m) \leq \sum_{k}
+\chi(\dk{m}{k}) \leq (m + 1)\, \chi(T^{\otimes 4m})$ by
+Theorem~\ref{thm:exact-transfer} and monotonicity; taking logarithms and
+the limit gives $\csym \leq 4 c_T$, and the same chain gives the stated
+bound for each $\phi$. The equivalence of $\csym > 0$ and $c_T > 0$
+follows from item 3.
 \end{proof}
+
+\begin{remark}
+\label{rem:transfer-attribution}
+The inequality $\chi(\text{output}) \leq \chi(T^{\otimes t})$ for a
+Clifford circuit with $t$ gates $T$ is folklore since the postselected
+gadget identity of~\cite{bravyi2016improved}, is stated (with an
+incorrect claim of equality) in~\cite{bravyi2019simulation}, and is
+proved as a lemma in~\cite{mehraban2024quadratic} for unitary circuits;
+its postselected form is Lemma~\ref{lem:projections}, item 3. The
+four-$T$ postselected Toffoli is in~\cite{bravyi2016improved}. The
+application to Dicke layers, the constant $4(n - h(n))$, the fact that
+garbage needs no uncomputation under postselection, and
+Corollary~\ref{cor:exact-transfer} are not in those papers. The count
+$n - h(n)$ is the multiplicative complexity of the Hamming weight over
+$\F{2}$~\cite{boyar2008tight}, so it is optimal for computing all
+digits; computing only the indicator of one layer might be cheaper.
+\end{remark}
 
 The weight outcome in the ideal arithmetic circuit has probability
 $\binom{n}{k}/2^n$, exponentially small for fixed $k$. This affects
