@@ -1,0 +1,7 @@
+[      0s] blocks=[1, 3, 3] k=12 seed=1 dict=9720: greedy residual 0.057151
+[      0s] step 4 kicks 0: residual 0.04265155
+[      0s] step 8 kicks 0: residual 0.02355256
+[      0s] step 36 kicks 1: residual 0.02266792
+[      0s] step 92 kicks 3: residual 0.00000000
+[      0s] HIT [(4, 8), (8, 789), (1, 490), (6, 805), (8, 206), (2, 48), (5, 380), (6, 733), (0, 488), (3, 660), (6, 207), (2, 486)] residual 1.775616841556135e-15
+[      0s] done: best residual 1.776e-15, steps 92, kicks 3

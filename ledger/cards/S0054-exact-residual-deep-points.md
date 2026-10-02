@@ -1,0 +1,30 @@
+---
+id: S0054
+aliases: [S0054]
+kind: theorem
+title: exact residual: a cheap exact decomposition has (1-o(1))N deep layer points
+status: refereed
+date: 2026-09-29
+round: attacks/round24-k5
+uses: [S0041, S0047, S0052]
+proofs: [attacks/round24-k5/10-exact.md]
+referees: [attacks/round24-k5/11-referee-10.md]
+tags: [exact, Dicke, 2-adic, reduction]
+statement_sha: 054d45d6ba29084f
+---
+
+## Statement
+
+(Thm 10.1 / Cor 10.2, pointwise exact closure at three rates.) If $\mathbf 1_{\Lambda_5}=\sum_{l\le M}b_l\tau_l\mathbf 1_{A_l}$ exactly with $M\le n^{2+\epsilon}$, then for every $T\le n^{3/5-\epsilon}$ at least $(1-o(1))N$ layer points are deep: they are not in the degree-5 closure of the low supports and are covered only through pieces whose coefficients have large negative $\varpi$-adic valuation.
+
+## Description
+
+The reduction that defines the current frontier: [[S0045]] is equivalent to showing that cheap exact decompositions cannot be that deep. Depth alone is cheap ([[S0055]]), so the missing ingredient is optimality of rank-attaining decompositions ([[S0057]]). Junk reformulation: $|\chi(D^n_5)-\chi(J)|\le n+4$ with $J=\mathbf 1\{|x|\equiv1\ (4),\ |x|\ge9\}$ (improved from $\lceil n/2\rceil+4$).
+
+## Evidence
+
+`attacks/round24-k5/REPORT.md` (Route 10 hand-back; REFEREED route 11).
+
+## History
+
+- 2026-10-02 card created (backfill of round 24).

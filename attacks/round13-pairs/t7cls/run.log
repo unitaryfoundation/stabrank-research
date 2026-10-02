@@ -1,0 +1,36 @@
+12:10:52 todo 24 classes, P=3, cap 6000 MB
+12:10:52 all done
+12:11:17 todo 24 classes, P=3, cap 6000 MB
+KILLED +IIIZZZZ: rss 7640 MB > cap 6000 MB
+12:16:12 +IIIZZZZ NO VERDICT rss 7650 MB
+KILLED +IZZZZZZ: rss 10186 MB > cap 6000 MB
+12:16:14 +IZZZZZZ NO VERDICT rss 10188 MB
+KILLED +IIIIIZZ: rss 10178 MB > cap 6000 MB
+12:16:16 +IIIIIZZ NO VERDICT rss 10181 MB
+12:22:07 todo 24 classes, P=3, cap 5000 MB
+12:22:53 +IZZZZZZ TRUE   [46s] rss 169 MB
+12:24:25 +IIIIIZZ TRUE   [138s] rss 105 MB
+12:25:11 +IIIIIXX TRUE   [138s] rss 105 MB
+12:26:50 +IIIZZXX false   [145s] rss 115 MB
+12:26:51 +IZZZZXX false   [100s] rss 98 MB
+12:28:41 +IIIZXXX false   [110s] rss 89 MB
+12:29:40 +IIZZXXX false   [168s] rss 101 MB
+12:30:28 +IZZZXXX false   [107s] rss 90 MB
+12:31:23 +ZZZZXXX false   [103s] rss 102 MB
+12:31:51 +IIIXXXX TRUE   [83s] rss 156 MB
+12:32:36 +IIIZZZZ 4002 MB in use + 0 MB requested > 4000 MB at vocabulary  [629s] rss 4072 MB
+12:32:37 -IIIXXXX false   [74s] rss 96 MB
+12:34:09 +ZZZXXXX false   [92s] rss 101 MB
+12:34:16 +IIZXXXX false   [145s] rss 100 MB
+12:34:49 +IIIZZZZ TRUE by explicit witness (zwitness)
+12:35:18 +IIXXXXX false   [68s] rss 94 MB
+12:35:21 +IZZXXXX false   [165s] rss 160 MB
+12:35:25 -IIXXXXX false   [68s] rss 90 MB
+12:36:31 +IXXXXXX TRUE   [66s] rss 164 MB
+12:36:41 +ZZXXXXX false   [80s] rss 94 MB
+12:37:03 +IZXXXXX false   [105s] rss 88 MB
+12:37:27 -IXXXXXX TRUE   [56s] rss 94 MB
+12:37:44 +ZXXXXXX false   [62s] rss 98 MB
+12:37:53 +XXXXXXX false   [49s] rss 109 MB
+12:38:15 -XXXXXXX false   [48s] rss 109 MB
+12:38:15 all done

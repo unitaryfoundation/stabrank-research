@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{enumitem,microtype}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\fs}{\operatorname{fs}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+
+\title{A quadratic uncertainty principle over $\F_2^n$}
+\author{F.~Labib\thanks{Working note, 6 September 2026 (revised the same day); from \texttt{analytic\_rank/attacks/round2/15-qup2-theorem.md}.}}
+\date{6 September 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A \emph{quadratic phase} on $\F_2^n$ is a function $i^{a(x)}$ with $a(x) = m\cdot x+2q(x)\in\Z_4$, $m\in\Z_4^n$, $q$ a quadratic polynomial; these are the amplitude functions of full-support stabilizer states. The classical uncertainty principle says that a nonzero combination of $s$ characters is nonzero on at least a $1/s$ fraction of $\F_2^n$. We prove that a nonzero combination $g$ of $s$ quadratic phases satisfies $\abs{g(x)}^2\le 2^{2d+\ell'}\E\abs g^2$ for every $x$, where $d\le s-1$ is the number of independent bilinear forms and $\ell'$ the number of independent characters among the $\Z_4$-relations of the phases; in particular $g$ is nonzero on at least a $2^{-3(s-1)}$ fraction of $\F_2^n$ ($2^{-2(s-1)}$ for real phases), independently of $n$, and on at least a $1/(2s)$ fraction whenever the relations have high rank. The example $\mathbf 1[x = 0] = \prod_{i}\tfrac12\big(1+(-1)^{x_{2i-1}\vee x_{2i}}\big)$ shows that the fraction can be as small as $s^{-2}$ and that the parameters $d,\ell'$ are sharp. On $\mathbf 1[x=0]$ the theorem reproduces the Chevalley--Warning bound $n/2$ of Williams for the quadratic sparsity of AND; a polynomial bound $s^{-O(1)}$ would prove the quadratic uncertainty conjecture of Filmus et al.\ and Williams.
+\end{abstract}
+
+\section{Setting}
+
+Let $e(t) = e^{2\pi it}$. A nonclassical polynomial of degree $\le 2$ on $\F_2^n$ with values in $\tfrac14\Z/\Z$ is a function $\tfrac14a(x)$ with $a(x) = m\cdot x+2q(x)\in\Z_4$, where $m\in\Z_4^n$, $m\cdot x = \sum_im_ix_i$ computed in $\Z$, and $q$ is a quadratic polynomial over $\F_2$. Its \emph{bilinear form} is $B(h,k) = 2\,\partial_h\partial_k(\tfrac14a)\in\F_2$, a symmetric bilinear form with $\operatorname{diag}B = m\bmod 2$. We call $i^{a(x)}$ a quadratic phase; it is \emph{real} if $m\in\{0,2\}^n$, i.e.\ $i^{a} = (-1)^{q'}$ with $q'$ a classical quadratic polynomial. Nonclassical polynomials of degree $\le1$ with values in $\tfrac14\Z/\Z$ are the functions $\tfrac14(c+2\lambda(x))$, $c\in\Z_4$, $\lambda$ linear.
+
+\begin{lemma}[Gauss sums]\label{lem:gauss}
+Let $F = \tfrac14a$ be as above with bilinear form $B$. Then $\abs{\E_xe(F(x))}\in\{0,2^{-\rk B/2}\}$. If $\rk B = 0$, then $a(x) = c+2\lambda(x)$ and $\E_xi^{a(x)} = i^{c}\,[\lambda = 0]$.
+\end{lemma}
+\begin{proof}
+$\abs{\E e(F)}^2 = \E_h\E_xe(F(x+h)-F(x))$, and $\partial_hF$ is affine in $x$ with linear part $B(h,\cdot)$, so the inner average vanishes unless $h\in\rad B$, where it has modulus $1$. The second statement is immediate.
+\end{proof}
+
+Throughout,
+\begin{equation}\label{eq:g}
+g(x) = \sum_{j=1}^{s}c_j\,i^{a_j(x)},\qquad c_j\in\C\setminus\{0\},\qquad g\not\equiv 0,
+\end{equation}
+with $a_j(x) = m_j\cdot x+2q_j(x)$ and bilinear forms $B_j$. Put $R_j := a_j-a_1:\F_2^n\to\Z_4$ for $j = 2,\dots,s$ and $R := (R_2,\dots,R_s)$. For $a\in\Z_4^{s-1}$ let $a\cdot R := \sum_ja_jR_j$; this is again of the form $m'\cdot x+2q'(x)$. Let $D_a$ be the bilinear form of $\tfrac14(a\cdot R)$ and $\rho(a) := \rk D_a$. Only the parities of the $a_j$ enter $D_a$, so $D_{a+b} = D_a+D_b$ and
+\[
+\Lambda := \{a\in\Z_4^{s-1}:\rho(a) = 0\}
+\]
+is a subgroup containing $2\Z_4^{s-1}$: the group of $\Z_4$-relations among the phases ($a\in\Lambda$ iff $\prod_j(i^{a_j-a_1})^{a_j}$ is a character times a constant). For $a\in\Lambda$ write $(a\cdot R)(x) = c_a+2\lambda_a(x)$ with $c_a\in\Z_4$ and $\lambda_a$ linear; $a\mapsto\lambda_a$ is a homomorphism with kernel $\Lambda_2$. The complexity parameters of the family are
+\begin{equation}\label{eq:params}
+\begin{aligned}
+d &:= \log_2[\Z_4^{s-1}:\Lambda] = \dim_{\F_2}\operatorname{span}\{B_j-B_1\},\\
+\ell' &:= \log_2[\Lambda:\Lambda_2] = \dim_{\F_2}\{\lambda_a:a\in\Lambda\},\qquad
+\ell := \dim_{\F_2}\operatorname{span}\{m_j-m_1\bmod 2\},
+\end{aligned}
+\end{equation}
+so $d\le s-1$, $\ell\le\min(n,s-1)$, and $\ell = 0$ if all phases are real. Finally
+\[
+\Sigma := \sum_{a\in\Z_4^{s-1}\setminus\Lambda}2^{-\rho(a)/2}.
+\]
+
+\begin{lemma}\label{lem:params}
+$2d+\ell'\le 2(s-1)+\ell\le 3(s-1)$.
+\end{lemma}
+\begin{proof}
+$\Lambda$ is generated by the $2e_j$ ($j\le s-1$) together with lifts of an $\F_2$-basis of $\Lambda/2\Z_4^{s-1}$, which has dimension $(s-1)-d$. Now $2e_j\cdot R = 2R_j$, so $\lambda_{2e_j}$ is the low binary digit of $R_j$, namely the linear form $(m_j-m_1\bmod 2)\cdot x$; these span a space of dimension $\ell$. Each further generator adds at most one dimension, so $\ell'\le\ell+(s-1)-d$ and $2d+\ell'\le d+\ell+(s-1)\le 2(s-1)+\ell$.
+\end{proof}
+
+\section{The theorem}
+
+\begin{theorem}\label{thm:main}
+Let $g$ be as in \eqref{eq:g}, with parameters \eqref{eq:params}.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item If $\Sigma\le\tfrac12$, then $\Pr_x[g(x)\ne0]\ge\dfrac{1}{2s}$.
+\item For every $x_0\in\F_2^n$, $\abs{g(x_0)}^2\le 2^{\,2d+\ell'}\,\E_x\abs{g(x)}^2$. Consequently
+\[
+\Pr_x[g(x)\ne0]\ \ge\ 2^{-(2d+\ell')}\ \ge\ 2^{-2(s-1)-\ell}\ \ge\ 2^{-3(s-1)},
+\]
+and $\Pr_x[g(x)\ne 0]\ge 2^{-2(s-1)}$ if all phases are real.
+\end{enumerate}
+\end{theorem}
+
+For characters ($q_j = 0$, $m_j\in 2\Z_4^n$) one has $\Lambda = \Z_4^{s-1}$, $\Sigma = 0$, $d = \ell = 0$, and (i) is the classical uncertainty principle up to a factor $2$. The function $\mathbf 1[x=0] = \prod_{i\le n/2}\tfrac12\big(1+(-1)^{x_{2i-1}\vee x_{2i}}\big)$ is a combination of $s = 2^{n/2}$ real quadratic phases, with $d = n/2$ (the forms are the sums of hyperbolic planes $\bigoplus_{i\in S}\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$) and $\ell' = 0$, whose support has density exactly $2^{-n} = 2^{-2d} = s^{-2}$. So (ii) is attained in the parameters $d,\ell'$, and no bound better than $s^{-2}$ in terms of $s$ is possible.
+
+\begin{proof}
+\emph{Step 0.} Write $g(x) = i^{a_1(x)}\,\Gamma(R(x))$ with
+\[
+\Gamma(\alpha) := c_1+\sum_{j\ge2}c_j\,i^{\alpha_j},\qquad\alpha\in\Z_4^{s-1};
+\]
+$\Gamma$ is a function on the group $\Z_4^{s-1}$ whose Fourier support consists of the trivial character and the coordinate characters $\chi_j(\alpha) = i^{\alpha_j}$. Let $\nu$ be the law of $R(x)$ for uniform $x\in\F_2^n$. Then $\Pr_x[g\ne0] = \nu(\{\Gamma\ne0\})$, $\E\abs g^2 = \sum_\alpha\nu(\alpha)\abs{\Gamma(\alpha)}^2$, and $\hat\nu(a) := \sum_\alpha\nu(\alpha)\,i^{a\cdot\alpha} = \E_x\,i^{(a\cdot R)(x)}$.
+
+\emph{Step 1: the structured part of $\nu$.} By Lemma~\ref{lem:gauss},
+\[
+\hat\nu(a) = i^{c_a}\ (a\in\Lambda_2),\qquad\hat\nu(a) = 0\ (a\in\Lambda\setminus\Lambda_2),\qquad\abs{\hat\nu(a)}\le2^{-\rho(a)/2}\ (a\notin\Lambda).
+\]
+Let $G := \Lambda_2^{\perp} = \{\alpha: a\cdot\alpha = 0\ \forall a\in\Lambda_2\}$ and $C := \{\alpha: a\cdot\alpha = c_a\ \forall a\in\Lambda_2\}$. As $(a\cdot R)(x) = c_a$ for $a\in\Lambda_2$, we have $R(x)\in C$ for all $x$; so $C$ is a nonempty coset of $G$ containing $\supp\nu$. Let $\nu_0$ be the uniform measure on $C$. By duality in $\Z_4^{s-1}$, the characters $\alpha\mapsto i^{a\cdot\alpha}$ that are trivial on $G$ are exactly those with $a\in\Lambda_2$, hence $\hat\nu_0(a) = i^{c_a}[a\in\Lambda_2]$, which equals $\hat\nu(a)$ for every $a\in\Lambda$. Fourier inversion gives, for every $\alpha$,
+\[
+\abs{\nu(\alpha)-\nu_0(\alpha)} = 4^{-(s-1)}\Big\lvert\sum_{a\notin\Lambda}\hat\nu(a)\,i^{-a\cdot\alpha}\Big\rvert\le4^{-(s-1)}\,\Sigma,
+\]
+whereas $\nu_0(\alpha) = 1/\abs C = \abs{\Lambda_2}/4^{s-1}\ge4^{-(s-1)}$ for $\alpha\in C$. Hence, if $\Sigma\le\tfrac12$, then $\nu(\alpha)\ge\tfrac12\nu_0(\alpha)$ for all $\alpha\in C$.
+
+\emph{Step 2: uncertainty on the coset.} Fix $\alpha_0\in C$; for $\beta\in G$,
+\[
+\Gamma(\alpha_0+\beta) = c_1+\sum_{j\ge2}\big(c_j\,i^{\alpha_{0,j}}\big)\,i^{\beta_j}
+\]
+is a linear combination of at most $s$ characters of the finite abelian group $G$. For a nonzero function $f$ on a finite abelian group with at most $s$ nonzero Fourier coefficients, $\norm f_\infty^2\le\norm{\hat f}_1^2\le s\norm{\hat f}_2^2 = s\,\E\abs f^2$, so $\abs{\supp f}\ge\abs G/s$. Since $g\ne0$ and $R(x)\in C$, $\Gamma\rvert_C\not\equiv0$, so $A := \{\alpha\in C:\Gamma(\alpha)\ne0\}$ satisfies $\abs A\ge\abs C/s$. If $\Sigma\le\tfrac12$,
+\[
+\Pr_x[g\ne0] = \nu(A)\ge\tfrac12\nu_0(A) = \tfrac12\,\abs A/\abs C\ge\frac1{2s},
+\]
+which is (i).
+
+\emph{Step 3: a single fibre.} Fix $x_0$, put $\alpha_0 := R(x_0)$ and $F := R^{-1}(\alpha_0)$. On $F$, $g(x) = i^{a_1(x)}\Gamma(\alpha_0)$, so $\abs{g(x)} = \abs{g(x_0)}$ for all $x\in F$. Hence $\E\abs g^2\ge(\abs F/2^n)\,\abs{g(x_0)}^2$, and $\Pr[g\ne0]\ge\abs F/2^n$ whenever $g(x_0)\ne0$. Statement (ii) therefore follows from Lemma~\ref{lem:fibre} below together with Lemma~\ref{lem:params}.
+\end{proof}
+
+\begin{lemma}[fibre bound]\label{lem:fibre}
+Every nonempty fibre of $R:\F_2^n\to\Z_4^{s-1}$ has at least $2^{\,n-\ell'-2d}$ elements.
+\end{lemma}
+\begin{proof}
+We use Warning's second theorem \cite{Warning}: if $f_1,\dots,f_r\in\F_q[t_1,\dots,t_N]$ have total degree $\sum_i\deg f_i = D$ and a common zero, then they have at least $q^{N-D}$ common zeros (trivially so when $D\ge N$).
+
+Let $F = R^{-1}(\alpha_0)\ni x_0$. Choose $b_1,\dots,b_d\in\Z_4^{s-1}$ whose images form an $\F_2$-basis of $\Z_4^{s-1}/\Lambda$ (an $\F_2$-space because $2\Z_4^{s-1}\subseteq\Lambda$). Then $\Lambda\cup\{b_1,\dots,b_d\}$ generates $\Z_4^{s-1}$, so
+\[
+x\in F\iff a\cdot R(x) = a\cdot\alpha_0\ \ (a\in\Lambda)\quad\text{and}\quad b_i\cdot R(x) = b_i\cdot\alpha_0\ \ (i\le d).
+\]
+\emph{The $\Lambda$-conditions.} For $a\in\Lambda$, $a\cdot R(x) = c_a+2\lambda_a(x)$, so the condition reads $\lambda_a(x) = \tfrac12(a\cdot\alpha_0-c_a)$ in $\F_2$ (consistency $c_a\equiv a\cdot\alpha_0\bmod 2$ holds because $x_0\in F$). Since $a\mapsto\lambda_a$ is a homomorphism, these are linear conditions whose homogeneous parts span a space of dimension $\ell'$; they cut out an affine subspace $L\ni x_0$ of codimension $\ell'$.
+
+\emph{The $b_i$-conditions.} Write $b_i\cdot R(x) = \beta_i(x)+2\eta_i(x)$ with binary digits $\beta_i,\eta_i:\F_2^n\to\{0,1\}$. The low digit satisfies $2\beta_i(x)\equiv(2b_i)\cdot R(x)\pmod 4$ with $2b_i\in\Lambda$, so the condition $\beta_i(x) = \beta_i(x_0)$ is among the $\Lambda$-conditions and holds on $L$. The high digit is a polynomial of degree $\le 2$ over $\F_2$: writing $b_i\cdot R(x) = m'\cdot x+2q'(x)$ and $m'_k = \mu_k+2\mu'_k$ with $\mu,\mu'\in\{0,1\}^n$, the integer $N = \sum_k\mu_kx_k$ has $N\bmod 4 = e_1(x)+2e_2(x)$ with $e_1 = \sum_k\mu_kx_k\bmod 2$ and $e_2 = \binom N2\bmod 2 = \sum_{k<k'}\mu_k\mu_{k'}x_kx_{k'}$ (Lucas), whence $\eta_i = e_2+\sum_k\mu'_kx_k+q'\bmod 2$. Thus
+\[
+F = L\cap\{x:\eta_i(x) = \eta_i(x_0),\ i = 1,\dots,d\}.
+\]
+Identify $L$ affinely with $\F_2^{n-\ell'}$; the polynomials $\eta_i-\eta_i(x_0)$ restricted to $L$ have degree $\le 2$ in $n-\ell'$ variables and the common zero $x_0$. Warning's theorem with $N = n-\ell'$, $D = 2d$ gives $\abs F\ge 2^{n-\ell'-2d}$.
+\end{proof}
+
+\begin{remark}
+Lemma~\ref{lem:fibre} is attained: for random families with $n\le 8$, $s\le 4$ the minimal fibre equals $2^{n-\ell'-2d}$ in the worst case (\texttt{scripts/check\_qup2\_fibre\_bound.py}), and the pairs family above has a fibre of size $1 = 2^{n-2d}$. Any improvement of (ii) must therefore use the coefficients: the image of $R$ minus $\{R(x_0)\}$ lies in the zero set of the $s$-sparse exponential polynomial $\Gamma$.
+\end{remark}
+
+\begin{remark}[restriction chains]
+An earlier version of (ii) gave $2^{-4s^2}$ by repeatedly restricting to the radical of a lowest-rank relation $a^\ast\notin\Lambda$ (codimension $\rho(a^\ast)\le 4s-3$ when $\Sigma>\tfrac12$; at most $s-1$ steps as $\Lambda$ at least doubles each time) and then applying (i). The loss is that a \emph{subspace} on which a relation becomes affine costs its full rank, whereas fixing the \emph{value} of the relation costs two dimensions by Warning's theorem. The quantity $\Sigma$ has a tensor interpretation: $\bar a\mapsto D_{\bar a}$ embeds $\Z_4^{s-1}/\Lambda\cong\F_2^d$ into the symmetric matrices with image $\mathcal D$, and $\Sigma = \abs\Lambda\sum_{D\in\mathcal D\setminus0}2^{-\rk D/2}$; up to the square root this is the bias of the $3$-tensor with slices $\mathcal D$, so the hypothesis of (i) is an analytic-rank condition on the relation tensor.
+\end{remark}
+
+\section{The test problem and the exponent gap}
+
+Let $\fs(\lvert0^n\rangle)$ be the least number of full-support stabilizer states whose span contains $\lvert0^n\rangle$, i.e.\ the least $s$ with $\mathbf 1[x=0] = \sum_{j\le s}c_ji^{a_j(x)}$, and $\fs^{\mathrm{real}}(\lvert 0^n\rangle)$ the same with real phases $(-1)^{q_j}$ (the quadratic sparsity of AND after the change of basis $x\mapsto x+\mathbf 1$).
+
+\begin{corollary}\label{cor:fs}
+Every representation of $\mathbf 1[x=0]$ by $s$ quadratic phases has $2d+\ell'\ge n$. Hence
+\[
+\frac n3+1\ \le\ \fs(\lvert0^n\rangle)\ \le\ 2^{\lceil n/2\rceil},\qquad \frac n2+1\le\fs^{\mathrm{real}}(\lvert0^n\rangle)\le 2^{\lceil n/2\rceil}.
+\]
+The pairs construction has $2d+\ell' = n$.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:main}(ii) with $\Pr[g\ne0] = 2^{-n}$ and Lemma~\ref{lem:params}; the upper bound is the pairs construction.
+\end{proof}
+
+The real-phase bound is Williams' $n/2$ \cite{Williams}, obtained there from the Chevalley--Warning theorem; its generalisation to nonclassical polynomials of higher degree is Theorem~6.2 of \cite{Labib}. The conjecture that $\fs^{\mathrm{real}}(\lvert0^n\rangle)\ge 2^{\Omega(n)}$ (equivalently, that AND needs exponentially many quadratic phases) is the ``quadratic uncertainty principle'' of \cite{FHHMOSWW,Williams}; see also \cite{PSV,Labib}. Since $\mathbf 1[x=0]$ is a combination of quadratic phases with support density $2^{-n}$, any uncertainty principle of the form $\Pr[g\ne0]\ge\phi(s)$ gives $\fs(\lvert0^n\rangle)\ge\phi^{-1}(2^{-n})$. Therefore:
+\begin{itemize}[nosep]
+\item Theorem~\ref{thm:main}(ii) is, on $\mathbf 1[x=0]$, exactly the state of the art (linear in $n$).
+\item A bound $\Pr[g\ne0]\ge 2^{-o(s)}$ would give a super-linear lower bound for the quadratic sparsity of AND, open since 2014.
+\item A polynomial bound $\Pr[g\ne0]\ge s^{-C}$ would give $\fs(\lvert0^n\rangle)\ge 2^{n/C}$, i.e.\ the conjecture of \cite{FHHMOSWW,Williams} (for real and for $\Z_4$ phases).
+\end{itemize}
+
+\begin{conjecture}[quadratic uncertainty principle, QUP$_2$]
+If $g\ne 0$ is a combination of $s$ quadratic phases then $\Pr[g\ne0]\ge s^{-2}$.
+\end{conjecture}
+
+\begin{conjecture}[sharp form: leverage of spans of quadratic phases]\label{conj:lev}
+For every $x\in\F_2^n$ and every $g$ in the span $V$ of $s$ quadratic phases, $\abs{g(x)}^2\le s^2\,\E\abs g^2$. Equivalently $\norm{P_V\delta_x}^2\le s^2/2^n$; equivalently $\mathbf 1^\ast G^{-1}\mathbf 1\le s^2$ for the Gram matrix $G$ of the phases normalised by $a_j(0) = 0$.
+\end{conjecture}
+
+Theorem~\ref{thm:main}(ii) is Conjecture~\ref{conj:lev} with $2^{2d+\ell'}$ in place of $s^2$, and (i) proves it with $2s$ when $\Sigma\le\tfrac12$. Conjecture~\ref{conj:lev} is tight for the pairs family and holds for random families with $n\le 5$; it implies QUP$_2$ ($\Pr[g\ne0]\ge\E\abs g^2/\norm g_\infty^2$) and, since a representation of $\mathbf 1[x=0]$ has $\mathbf 1^\ast G^{-1}\mathbf 1 = 2^n$, the exact value $\fs(\lvert0^n\rangle) = 2^{\lceil n/2\rceil}$ for even $n$. It is thus strictly stronger than the conjecture of \cite{FHHMOSWW,Williams}.
+
+\begin{thebibliography}{9}
+\bibitem{FHHMOSWW} Y.~Filmus, H.~Hatami, S.~Heilman, E.~Mossel, R.~O'Donnell, S.~Sachdeva, A.~Wan, K.~Wimmer, \emph{Real analysis in computer science: a collection of open problems}, Simons Institute, 2014.
+\bibitem{Labib} F.~Labib, \emph{Stabilizer rank and higher-order Fourier analysis}, Quantum 6 (2022), 645.
+\bibitem{PSV} S.~Peleg, A.~Shpilka, B.~L.~Volk, \emph{Lower bounds on stabilizer rank}, Quantum 6 (2022), 652.
+\bibitem{Warning} E.~Warning, \emph{Bemerkung zur vorstehenden Arbeit von Herrn Chevalley}, Abh. Math. Sem. Univ. Hamburg 11 (1935), 76--83. See also P.~L.~Clark, A.~Forrow, J.~R.~Schmitt, \emph{Warning's second theorem with restricted variables}, Combinatorica 37 (2017), 397--417.
+\bibitem{Williams} R.~R.~Williams, \emph{Limits on representing Boolean functions by linear combinations of simple functions: thresholds, ReLUs, and low-degree polynomials}, CCC 2018.
+\end{thebibliography}
+
+\end{document}

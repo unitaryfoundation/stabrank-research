@@ -1,0 +1,6 @@
+[tuneB] (8,1,6) chains 2 cfg {"clifford_ratio": 0.75, "two_func_perturb_prob": 0.3, "random_replace_prob": 0.05}
+[tuneB] seed 0: err 1.947e-01 (40s)
+[tuneB] seed 1: err 1.871e-01 (39s)
+[tuneB] seed 2: err 1.845e-01 (38s)
+[tuneB] seed 3: err 2.508e-01 (36s)
+[tuneB] done: 0/4 hits; min err 1.845e-01; median 1.909e-01

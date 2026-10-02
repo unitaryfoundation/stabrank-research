@@ -1,0 +1,145 @@
+%% D6 / round 9 prep.  The exact base case chi(phi^{ox2}) and the theorem it upgrades.
+%% Compiles against writeup/wstate/main.tex's preamble.  Splice after Lemma~\ref{lem:twoqubit}
+%% (the lemma) and in place of Theorem~\ref{thm:universalphi} (the theorem).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% 1.  The lemma.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Write
+$$\ket F=\ket0+\tfrac{\sqrt3-1}2(1+i)\ket1,$$
+the state whose Bloch vector is $(1,1,1)/\sqrt3$, a three-fold axis of the octahedron; $\ket T$ has
+Bloch vector $(1,1,0)/\sqrt2$, a two-fold axis. The next lemma determines
+$\chi(\ket\phi^{\otimes2})$ for every single-qubit $\ket\phi$, and it is exactly the Clifford symmetry
+group $H_\phi$ that decides.
+
+\begin{lemma}\label{lem:phi2}
+For every single-qubit state $\ket\phi$,
+$$\chi\big(\ket\phi^{\otimes2}\big)\le2\iff H_\phi\ne\{1\},$$
+i.e.\ iff the Bloch vector of $\ket\phi$ lies on a symmetry axis of the octahedron. Consequently, for
+a non-stabilizer $\ket\phi$,
+$$\chi\big(\ket\phi^{\otimes2}\big)=
+\begin{cases}
+2,&H_\phi\ne\{1\},\\
+3,&H_\phi=\{1\},
+\end{cases}$$
+and the first case comprises exactly $20$ states $[\phi]$: the $12$ Clifford images of $\ket T$ (the
+two-fold axes) and the $8$ Clifford images of $\ket F$ (the three-fold axes).
+\end{lemma}
+
+\begin{proof}
+Identify $\C^2\otimes\C^2$ with the $2\times2$ matrices by $\psi\mapsto M_\psi=(\psi_{ij})_{i,j}$,
+so that $\ket u\otimes\ket v\mapsto uv^\top$ and $(A\otimes B)\psi\mapsto AM_\psi B^\top$. Under this
+identification $\ket\phi^{\otimes2}\mapsto\phi\phi^\top$, and a matrix $M$ equals $\phi\phi^\top$ for
+some $\phi\ne0$ iff $M$ is symmetric of rank $1$: indeed $ab^\top=ba^\top$ with $a,b\ne0$ forces
+$b=\lambda a$, and $\lambda aa^\top=(\sqrt\lambda a)(\sqrt\lambda a)^\top$.
+
+By Lemma~\ref{lem:twoqubit} a two-qubit stabilizer state is either a product $\ket u\otimes\ket v$ of
+single-qubit stabilizer states, whose matrix is $uv^\top$ (rank $1$), or maximally entangled, equal to
+$(U_1\otimes U_2)\ket{\Phi^+}$ with $U_1,U_2$ Clifford, whose matrix is $U_1U_2^\top$, a single-qubit
+Clifford unitary up to a scalar (rank $2$). So, up to scalars, the images of the $60$ two-qubit
+stabilizer states are the $36$ matrices $uv^\top$ with $u,v$ stabilizer and the $24$ elements of $G$.
+
+\smallskip
+\noindent\emph{($\Rightarrow$).} Suppose $\phi\phi^\top=c_1M_1+c_2M_2$ with $M_1,M_2$ in that list and
+$M_1\not\propto M_2$. If some $c_j=0$ then $\phi\phi^\top\propto M_{3-j}$ has rank $1$, so
+$M_{3-j}=uv^\top$, whence $\phi\propto u$ is a stabilizer state and $\abs{H_\phi}=4$. Assume both
+$c_j\ne0$.
+
+\emph{Case 1: $M_1=u_1v_1^\top$ and $M_2=u_2v_2^\top$.} If $u_1,u_2$ were independent and $v_1,v_2$
+were independent, then choosing $x$ with $v_1^\top x=1$, $v_2^\top x=0$ and $y$ with $v_1^\top y=0$,
+$v_2^\top y=1$ shows that the image of $c_1u_1v_1^\top+c_2u_2v_2^\top$ contains $c_1u_1$ and
+$c_2u_2$, so the rank is $2$, contradicting rank $1$. Hence $u_1\propto u_2$ or $v_1\propto v_2$. In
+the first case $\phi\phi^\top=u_1w^\top$ for some $w$, so $\phi\propto u_1$; in the second, taking
+transposes, $\phi\propto v_1$. Either way $\ket\phi$ is a stabilizer state.
+
+\emph{Case 2: $M_1=uv^\top$ and $M_2=C\in G$.} Put $w=C^{-1}u$ and $\gamma=c_1/c_2$, so that
+$$\phi\phi^\top=c_2\,C\,(I+\gamma wv^\top).$$
+The matrix $A=I+\gamma wv^\top$ has rank $1$, since $C$ is invertible and $c_2\ne0$. From
+$Aw=(1+\gamma v^\top w)w$ and $\det A=1+\gamma v^\top w$ we get $\det A=0$, so $Aw=0$ and
+$\ker A=\C w$. Let $J=\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)=-iY$, a Clifford; then
+$v^\top Jv=0$, so $A(Jv)=Jv$ and the image of $A$ is $\C\,Jv$. Hence the image of $\phi\phi^\top$,
+which is $\C\phi$, equals $\C\,CJv$, i.e.\ $\phi\propto CJv$. As $v$ is a stabilizer state and $CJ$ is
+Clifford, $\ket\phi$ is a stabilizer state.
+
+\emph{Case 3: $M_1=C_1\in G$ and $M_2=C_2\in G$.} Put $V=C_1^{-1}C_2\in G$, which is not a scalar
+because $M_1\not\propto M_2$. Then $\phi\phi^\top=C_1(c_1I+c_2V)$ has rank $1$, so $c_1I+c_2V$ has
+rank $1$ and $\lambda_1:=-c_1/c_2$ is an eigenvalue of $V$. A unitary is diagonalizable, so $V$ has a
+second eigenvalue $\lambda_2\ne\lambda_1$ (equal eigenvalues would make $V$ scalar), with eigenvectors
+$v_1,v_2$. Now $c_1I+c_2V=c_2(V-\lambda_1I)$ has kernel $\C v_1$ and image $\C v_2$, so
+$\C\phi=\C\,C_1v_2$, i.e.\ $\phi\propto C_1v_2$. Thus $\ket\phi$ is an eigenvector of the non-scalar
+Clifford $C_1VC_1^{-1}$, i.e.\ $H_\phi\ne\{1\}$.
+
+In every case $H_\phi\ne\{1\}$, since a stabilizer state has $\abs{H_\phi}=4$.
+
+\smallskip
+\noindent\emph{($\Leftarrow$).} If $C$ is a single-qubit Clifford then $C^{\otimes2}$ is Clifford, so
+$\chi(\ket\phi^{\otimes2})$ depends only on the $G$-orbit of $[\phi]$. The set of $[\phi]$ with
+$H_\phi\ne\{1\}$ is the set of Bloch vectors lying on a symmetry axis of the octahedron, namely the
+$6$ vertices, the $12$ edge midpoints and the $8$ face centres, and these are three $G$-orbits with
+representatives $\ket0$, $\ket T$ and $\ket F$. For $\ket0$ the claim is trivial. For the other two,
+using $\omega^2=i$ and $\big(\tfrac{\sqrt3-1}2(1+i)\big)^2=(2-\sqrt3)i$:
+\begin{align*}
+\ket T^{\otimes2}&=\big(\ket{00}+i\ket{11}\big)+\omega\big(\ket{01}+\ket{10}\big),\\
+\ket F^{\otimes2}&=\tfrac{1-(2-\sqrt3)i}2\big(\ket{00}+\ket{01}+\ket{10}-\ket{11}\big)
++\tfrac{1+(2-\sqrt3)i}2\big(\ket{00}+i\ket{01}+i\ket{10}+\ket{11}\big),
+\end{align*}
+and the four states in brackets are stabilizer states: $\ket{00}+i\ket{11}$ and
+$\ket{01}+\ket{10}$ are stabilized by $\{ZZ,XY,YX\}$ resp.\ $\{XX,YY,-ZZ\}$, while
+$\ket{00}+\ket{01}+\ket{10}-\ket{11}$ and $\ket{00}+i\ket{01}+i\ket{10}+\ket{11}$ are stabilized by
+$\{XZ,YY,ZX\}$ resp.\ $\{XX,YZ,ZY\}$. So $\chi\le2$ in both cases.
+
+\smallskip
+Finally, for a non-stabilizer $\ket\phi=a\ket0+b\ket1$ one has $ab\ne0$ and
+$$\ket\phi^{\otimes2}=a^2\ket{00}+ab\big(\ket{01}+\ket{10}\big)+b^2\ket{11},$$
+a combination of three stabilizer states, so $\chi(\ket\phi^{\otimes2})\le3$; and
+$\chi(\ket\phi^{\otimes2})\ge2$ because $\ket\phi^{\otimes2}$ is not a stabilizer state. The two
+displayed values follow. The count $12+8=20$ is the number of edge midpoints and face centres.
+\end{proof}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% 2.  The upgraded theorem (drop-in replacement for Theorem~\ref{thm:universalphi}).
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{theorem}\label{thm:universalphi}
+Let $\ket\phi$ be a single-qubit state that is not a stabilizer state. Then for every $n\ge1$
+$$\chi\big(\ket\phi^{\otimes n}\big)\ \ge\ \Big\lfloor\frac n2\Big\rfloor+2,$$
+except when $n$ is even and $H_\phi\ne\{1\}$, in which case
+$\chi(\ket\phi^{\otimes n})\ge\lfloor n/2\rfloor+1$. The exceptional case concerns exactly $20$ states
+$[\phi]$, the Clifford images of $\ket T$ and of $\ket F$, and there the even bound cannot be improved
+by this route: $\chi(\ket T^{\otimes2})=2$.
+\end{theorem}
+
+\begin{proof}
+Take $L_0=L_Z$ and let
+$$B=\big\{(0^n,0^n),\ (1^n,0^n),\ (0^n,1^n),\ (1^n,1^n)\big\}$$
+be the set of phase-space points of the four uniform Paulis $I$, $X^{\otimes n}$, $Z^{\otimes n}$,
+$Y^{\otimes n}$. Two of them lie in $L_Z$, so $\abs{B\setminus L_Z}=2<2^{\,n-1}$ for $n\ge3$. Let
+$q=(a,b)\notin L_Z\cup B$ and $\epsilon=\pm1$. Then $a\ne0$ and $q$ is not uniform, so by
+Corollary~\ref{cor:phinonuniform} the hypothesis \eqref{eq:star} of Theorem~\ref{thm:phistep} holds
+and $\chi(\Pi_{\epsilon W_q}\ket\phi^{\otimes n})\ge\chi(\ket\phi^{\otimes(n-2)})$. Both amplitudes of
+$\ket\phi$ are nonzero, else $\ket\phi$ would be a stabilizer state, so
+$\abs{\supp_{L_Z}\ket\phi^{\otimes n}}=2^n$, and Corollary~\ref{cor:sepbad} gives, for $n\ge3$,
+$$\chi\big(\ket\phi^{\otimes n}\big)\ \ge\ \min\big(2^n,\ 1+\chi(\ket\phi^{\otimes(n-2)})\big)
+\ =\ 1+\chi\big(\ket\phi^{\otimes(n-2)}\big),$$
+the minimum being resolved because $\chi(\ket\phi^{\otimes(n-2)})\le2^{\,n-2}$.
+
+Unroll this in the two parities separately. For odd $n$ the recursion bottoms out at
+$\chi(\ket\phi)=2$ and gives $\chi\ge\tfrac{n-1}2+2=\lfloor n/2\rfloor+2$. For even $n$ it bottoms out
+at $\chi(\ket\phi^{\otimes2})$ and gives $\chi\ge\tfrac{n-2}2+\chi(\ket\phi^{\otimes2})$, which by
+Lemma~\ref{lem:phi2} is $\tfrac n2+2=\lfloor n/2\rfloor+2$ when $H_\phi=\{1\}$ and
+$\tfrac n2+1$ when $H_\phi\ne\{1\}$. The two cases $n=1,2$ are the base cases themselves. Finally
+$\chi(\ket T^{\otimes2})=2$ by Lemma~\ref{lem:phi2}, so no choice of base case improves the even
+branch for the $20$ exceptional states.
+\end{proof}
+
+\begin{remark}\label{rem:phi2}
+Two comments on Lemma~\ref{lem:phi2}. First, the dichotomy it exhibits is the same one that governs
+the induction step: by Corollary~\ref{cor:phinonuniform} and the discussion after it, the two uniform
+Paulis $\pm X^{\otimes n}$, $\pm Y^{\otimes n}$ obstruct the step precisely for the states with
+$H_\phi=\{1\}$, and it is precisely those states for which the base case is cheap. The $20$ states of
+large Clifford symmetry pay at the base what they save at the step. Second, the lemma says that
+$\ket T$ is \emph{not} the only non-stabilizer qubit state with $\chi(\ket\phi^{\otimes2})=2$: the
+three-fold state $\ket F$, whose Bloch vector is a face centre, has it too, and $\ket F$ is not
+Clifford-equivalent to $\ket T$.
+\end{remark}

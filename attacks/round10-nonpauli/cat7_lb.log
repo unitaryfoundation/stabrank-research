@@ -1,0 +1,14 @@
+12 representatives
++_____X (orbit 84): LB(A')>=4; min projected rank 3; hist {None: 1900, 3: 146}  (61s)
++____XZ (orbit 840): LB(A')>=3; min projected rank 2; hist {3: 174, None: 1869, 2: 3}  (160s)
++___X_X (orbit 560): LB(A')>=3; min projected rank 2; hist {None: 1860, 2: 4, 3: 182}  (105s)
+-___X_X (orbit 560): LB(A')>=3; min projected rank 2; hist {3: 626, None: 1382, 2: 38}  (422s)
++___XZ_ (orbit 1680): LB(A')>=3; min projected rank 2; hist {None: 1873, 3: 168, 2: 5}  (149s)
+-_____X (orbit 84): LB(A')>=3; min projected rank 2; hist {3: 1745, 'zero': 1, 2: 300}  (1369s)
++__X_XZ (orbit 3360): LB(A')>=3; min projected rank 2; hist {3: 161, None: 1880, 2: 5}  (162s)
++_X_X_X (orbit 448): LB(A')>=3; min projected rank 2; hist {None: 1845, 2: 17, 3: 184}  (118s)
++____Z_ (orbit 42): LB(A')>=3; min projected rank 2; hist {3: 1745, 'zero': 1, 2: 300}  (1673s)
++_____Z (orbit 14): LB(A')>=3; min projected rank 2; hist {3: 1652, 2: 394}  (1773s)
+-_X_X_X (orbit 448): LB(A')>=3; min projected rank 2; hist {None: 1585, 3: 429, 2: 32}  (206s)
++___Z__ (orbit 70): LB(A')>=3; min projected rank 2; hist {None: 40, 2: 102, 3: 1904}  (2373s)
+chi(cat_7) >= 1 + min over representatives = 4

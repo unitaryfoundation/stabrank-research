@@ -1,0 +1,561 @@
+8 qubit permutations fix psi
+1706 undecided signed Paulis in 380 orbits; exact enumeration with time limit 1500s each
+  [1/380] ('IIIYI', 1): noncheap (m=5, 5s)  totals {'noncheap': 1}  elapsed 6s
+  [3/380] ('IIIIY', -1): cheap (m=4, 36s)  totals {'noncheap': 2, 'cheap': 1}  elapsed 37s
+  [4/380] ('IIIXY', -1): cheap (m=4, 37s)  totals {'noncheap': 2, 'cheap': 2}  elapsed 37s
+  [5/380] ('IIIIX', -1): cheap (m=4, 37s)  totals {'noncheap': 2, 'cheap': 3}  elapsed 38s
+  [6/380] ('IIIXY', 1): cheap (m=4, 37s)  totals {'noncheap': 2, 'cheap': 4}  elapsed 38s
+  [7/380] ('IIIXX', -1): cheap (m=4, 38s)  totals {'noncheap': 2, 'cheap': 5}  elapsed 39s
+  [8/380] ('IIIIY', 1): cheap (m=4, 38s)  totals {'noncheap': 2, 'cheap': 6}  elapsed 39s
+  [10/380] ('IIIYY', 1): cheap (m=4, 38s)  totals {'noncheap': 3, 'cheap': 7}  elapsed 44s
+  [11/380] ('IIIYX', -1): cheap (m=4, 38s)  totals {'noncheap': 3, 'cheap': 8}  elapsed 44s
+  [16/380] ('IIIYY', -1): cheap (m=4, 36s)  totals {'noncheap': 7, 'cheap': 9}  elapsed 73s
+  [17/380] ('IIXIX', 1): cheap (m=4, 37s)  totals {'noncheap': 7, 'cheap': 10}  elapsed 85s
+  [20/380] ('IIXXX', 1): cheap (m=4, 57s)  totals {'noncheap': 9, 'cheap': 11}  elapsed 105s
+  [21/380] ('IIXYI', 1): noncheap (m=5, 5s)  totals {'noncheap': 10, 'cheap': 11}  elapsed 107s
+  [22/380] ('IIXXX', -1): cheap (m=4, 56s)  totals {'noncheap': 10, 'cheap': 12}  elapsed 110s
+  [23/380] ('IIXXY', 1): cheap (m=4, 57s)  totals {'noncheap': 10, 'cheap': 13}  elapsed 130s
+  [26/380] ('IIXYX', -1): cheap (m=4, 57s)  totals {'noncheap': 12, 'cheap': 14}  elapsed 162s
+  [27/380] ('IIXYY', 1): cheap (m=4, 58s)  totals {'noncheap': 12, 'cheap': 15}  elapsed 165s
+  [28/380] ('IIXYY', -1): cheap (m=4, 57s)  totals {'noncheap': 12, 'cheap': 16}  elapsed 167s
+  [37/380] ('IIYIX', 1): cheap (m=4, 37s)  totals {'noncheap': 20, 'cheap': 17}  elapsed 214s
+  [40/380] ('IIYYX', -1): cheap (m=4, 57s)  totals {'noncheap': 22, 'cheap': 18}  elapsed 242s
+  [41/380] ('IIXZI', 1): noncheap (m=5, 102s)  totals {'noncheap': 23, 'cheap': 18}  elapsed 243s
+  [42/380] ('IIYYY', 1): cheap (m=4, 57s)  totals {'noncheap': 23, 'cheap': 19}  elapsed 244s
+  [46/380] ('IIIZI', 1): cheap (m=4, 211s)  totals {'noncheap': 26, 'cheap': 20}  elapsed 249s
+  [47/380] ('IIIZI', -1): cheap (m=4, 211s)  totals {'noncheap': 26, 'cheap': 21}  elapsed 249s
+  [52/380] ('IIZZX', 1): cheap (m=4, 36s)  totals {'noncheap': 30, 'cheap': 22}  elapsed 286s
+  [53/380] ('IIZZY', 1): cheap (m=4, 37s)  totals {'noncheap': 30, 'cheap': 23}  elapsed 287s
+  [55/380] ('IXIXY', -1): cheap (m=4, 38s)  totals {'noncheap': 31, 'cheap': 24}  elapsed 291s
+  [61/380] ('IXIZX', 1): noncheap (m=5, 5s)  totals {'noncheap': 37, 'cheap': 24}  elapsed 322s
+  [63/380] ('IXIYY', 1): cheap (m=4, 37s)  totals {'noncheap': 38, 'cheap': 25}  elapsed 323s
+  [64/380] ('IXIYY', -1): cheap (m=4, 37s)  totals {'noncheap': 38, 'cheap': 26}  elapsed 326s
+  [70/380] ('IXXIX', 1): cheap (m=4, 36s)  totals {'noncheap': 43, 'cheap': 27}  elapsed 362s
+  [71/380] ('IXXIX', -1): cheap (m=4, 36s)  totals {'noncheap': 43, 'cheap': 28}  elapsed 364s
+  [72/380] ('IXXXX', 1): cheap (m=4, 58s)  totals {'noncheap': 43, 'cheap': 29}  elapsed 401s
+  [73/380] ('IXXXX', -1): cheap (m=4, 58s)  totals {'noncheap': 43, 'cheap': 30}  elapsed 420s
+  [74/380] ('IXXXY', 1): cheap (m=4, 57s)  totals {'noncheap': 43, 'cheap': 31}  elapsed 422s
+  [78/380] ('IXXXY', -1): cheap (m=4, 57s)  totals {'noncheap': 46, 'cheap': 32}  elapsed 458s
+  [79/380] ('IIZZZ', 1): cheap (m=4, 210s)  totals {'noncheap': 46, 'cheap': 33}  elapsed 460s
+  [81/380] ('IXXYZ', -1): noncheap (m=5, 12s)  totals {'noncheap': 48, 'cheap': 33}  elapsed 472s
+  [88/380] ('IXXYX', -1): cheap (m=4, 58s)  totals {'noncheap': 54, 'cheap': 34}  elapsed 492s
+  [90/380] ('IXXYY', -1): cheap (m=4, 56s)  totals {'noncheap': 55, 'cheap': 35}  elapsed 510s
+  [91/380] ('IXYIX', -1): cheap (m=4, 35s)  totals {'noncheap': 55, 'cheap': 36}  elapsed 527s
+  [92/380] ('IXYIX', 1): cheap (m=4, 37s)  totals {'noncheap': 55, 'cheap': 37}  elapsed 527s
+  [94/380] ('IXYXY', 1): cheap (m=4, 56s)  totals {'noncheap': 56, 'cheap': 38}  elapsed 549s
+  [97/380] ('IXYYX', -1): cheap (m=4, 56s)  totals {'noncheap': 58, 'cheap': 39}  elapsed 583s
+  [99/380] ('IXYYY', 1): cheap (m=4, 57s)  totals {'noncheap': 59, 'cheap': 40}  elapsed 584s
+  [101/380] ('IXYZX', -1): noncheap (m=5, 5s)  totals {'noncheap': 61, 'cheap': 40}  elapsed 589s
+  [102/380] ('IXYYY', -1): cheap (m=4, 56s)  totals {'noncheap': 61, 'cheap': 41}  elapsed 593s
+  [107/380] ('IXZZX', 1): cheap (m=4, 37s)  totals {'noncheap': 65, 'cheap': 42}  elapsed 669s
+  [109/380] ('IXZZX', -1): cheap (m=4, 37s)  totals {'noncheap': 66, 'cheap': 43}  elapsed 706s
+  [112/380] ('IXZZY', 1): cheap (m=4, 37s)  totals {'noncheap': 68, 'cheap': 44}  elapsed 728s
+  [114/380] ('IXZZY', -1): cheap (m=4, 36s)  totals {'noncheap': 69, 'cheap': 45}  elapsed 742s
+  [115/380] ('IYIYX', -1): cheap (m=4, 36s)  totals {'noncheap': 69, 'cheap': 46}  elapsed 778s
+  [117/380] ('IYIYY', 1): cheap (m=4, 37s)  totals {'noncheap': 70, 'cheap': 47}  elapsed 815s
+  [121/380] ('IYIYY', -1): cheap (m=4, 37s)  totals {'noncheap': 73, 'cheap': 48}  elapsed 832s
+  [130/380] ('IYXXX', -1): cheap (m=4, 57s)  totals {'noncheap': 81, 'cheap': 49}  elapsed 996s
+  [132/380] ('IYXXY', 1): cheap (m=4, 56s)  totals {'noncheap': 82, 'cheap': 50}  elapsed 1052s
+  [137/380] ('IYXXY', -1): cheap (m=4, 56s)  totals {'noncheap': 86, 'cheap': 51}  elapsed 1101s
+  [138/380] ('IYXYX', -1): cheap (m=4, 57s)  totals {'noncheap': 86, 'cheap': 52}  elapsed 1152s
+  [139/380] ('IYXYY', 1): cheap (m=4, 57s)  totals {'noncheap': 86, 'cheap': 53}  elapsed 1154s
+  [140/380] ('IYXYY', -1): cheap (m=4, 58s)  totals {'noncheap': 86, 'cheap': 54}  elapsed 1159s
+  [141/380] ('IYXYZ', 1): noncheap (m=5, 21s)  totals {'noncheap': 87, 'cheap': 54}  elapsed 1173s
+  [149/380] ('IYYIX', 1): cheap (m=4, 47s)  totals {'noncheap': 94, 'cheap': 55}  elapsed 1235s
+  [150/380] ('IYYXX', 1): cheap (m=4, 65s)  totals {'noncheap': 94, 'cheap': 56}  elapsed 1300s
+  [152/380] ('IYYYX', 1): cheap (m=4, 106s)  totals {'noncheap': 95, 'cheap': 57}  elapsed 1423s
+  [161/380] ('IYYZI', -1): noncheap (m=5, 22s)  totals {'noncheap': 104, 'cheap': 57}  elapsed 1522s
+  [162/380] ('IYYYX', -1): cheap (m=4, 106s)  totals {'noncheap': 104, 'cheap': 58}  elapsed 1529s
+  [165/380] ('IYYYY', 1): cheap (m=4, 107s)  totals {'noncheap': 106, 'cheap': 59}  elapsed 1540s
+  [166/380] ('IYZZX', -1): cheap (m=4, 70s)  totals {'noncheap': 106, 'cheap': 60}  elapsed 1610s
+  [167/380] ('IYZZY', -1): cheap (m=4, 70s)  totals {'noncheap': 106, 'cheap': 61}  elapsed 1680s
+  [171/380] ('IZIZX', 1): cheap (m=4, 16s)  totals {'noncheap': 109, 'cheap': 62}  elapsed 1720s
+  [172/380] ('IZIZX', -1): cheap (m=4, 16s)  totals {'noncheap': 109, 'cheap': 63}  elapsed 1725s
+  [173/380] ('IZIZY', 1): cheap (m=4, 17s)  totals {'noncheap': 109, 'cheap': 64}  elapsed 1736s
+  [174/380] ('IZIZY', -1): cheap (m=4, 16s)  totals {'noncheap': 109, 'cheap': 65}  elapsed 1741s
+  [181/380] ('IZIZZ', 1): cheap (m=4, 95s)  totals {'noncheap': 115, 'cheap': 66}  elapsed 1831s
+  [187/380] ('IXXII', -1): cheap (m=4, 1622s)  totals {'noncheap': 120, 'cheap': 67}  elapsed 1948s
+  [190/380] ('IXYZZ', -1): cheap (m=4, 1636s)  totals {'noncheap': 122, 'cheap': 68}  elapsed 2230s
+  [191/380] ('IYIXI', -1): cheap (m=4, 1572s)  totals {'noncheap': 122, 'cheap': 69}  elapsed 2300s
+  [194/380] ('IZXZX', 1): cheap (m=4, 12s)  totals {'noncheap': 124, 'cheap': 70}  elapsed 2392s
+  [195/380] ('IZXZX', -1): cheap (m=4, 12s)  totals {'noncheap': 124, 'cheap': 71}  elapsed 2393s
+  [196/380] ('IZXZY', 1): cheap (m=4, 12s)  totals {'noncheap': 124, 'cheap': 72}  elapsed 2403s
+  [197/380] ('IZXZY', -1): cheap (m=4, 11s)  totals {'noncheap': 124, 'cheap': 73}  elapsed 2405s
+  [201/380] ('IZYYI', -1): noncheap (m=5, 16s)  totals {'noncheap': 128, 'cheap': 73}  elapsed 2437s
+  [205/380] ('IYXXI', -1): cheap (m=4, 1609s)  totals {'noncheap': 131, 'cheap': 74}  elapsed 2451s
+Process SpawnPoolWorker-9:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-7:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-4:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-6:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-8:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-5:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-2:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-3:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-10:
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Users/farrokhlabib/.local/share/uv/python/cpython-3.13.5-macos-aarch64-none/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-l2jjd_dw', '/mp-skm1xsfp', '/mp-dp27lhls', '/mp-3xof3nij', '/mp-inmpbqku', '/mp-whwm8lks'}
+  warnings.warn(
+  [21/173] ('IZYZI', -1): noncheap (m=5, 1077s)  totals {'cheap': 12, 'noncheap': 9}  elapsed 1079s
+  [41/173] ('XXYZI', -1): noncheap (m=5, 15s)  totals {'cheap': 12, 'noncheap': 29}  elapsed 1114s
+  [47/173] ('XXZZX', 1): cheap (m=4, 20s)  totals {'cheap': 13, 'noncheap': 34}  elapsed 1199s
+  [48/173] ('XXXXI', -1): cheap (m=4, 133s)  totals {'cheap': 14, 'noncheap': 34}  elapsed 1210s
+  [49/173] ('XXZZX', -1): cheap (m=4, 21s)  totals {'cheap': 15, 'noncheap': 34}  elapsed 1220s
+  [50/173] ('XXXZZ', 1): cheap (m=4, 134s)  totals {'cheap': 16, 'noncheap': 34}  elapsed 1227s
+  [51/173] ('XXZZY', 1): cheap (m=4, 21s)  totals {'cheap': 17, 'noncheap': 34}  elapsed 1232s
+  [52/173] ('XXZZY', -1): cheap (m=4, 21s)  totals {'cheap': 18, 'noncheap': 34}  elapsed 1241s
+  [55/173] ('XXYZZ', -1): cheap (m=4, 131s)  totals {'cheap': 19, 'noncheap': 36}  elapsed 1247s
+  [57/173] ('XYIIX', 1): cheap (m=4, 25s)  totals {'cheap': 20, 'noncheap': 37}  elapsed 1267s
+  [61/173] ('XYXZI', -1): noncheap (m=5, 15s)  totals {'cheap': 20, 'noncheap': 41}  elapsed 1291s
+  [65/173] ('XYIXI', -1): cheap (m=4, 135s)  totals {'cheap': 21, 'noncheap': 44}  elapsed 1377s
+  [78/173] ('XYYYI', -1): cheap (m=4, 132s)  totals {'cheap': 22, 'noncheap': 56}  elapsed 1509s
+  [79/173] ('XYZZX', 1): cheap (m=4, 21s)  totals {'cheap': 23, 'noncheap': 56}  elapsed 1531s
+  [80/173] ('XYZZX', -1): cheap (m=4, 21s)  totals {'cheap': 24, 'noncheap': 56}  elapsed 1552s
+  [81/173] ('XYZZY', 1): cheap (m=4, 21s)  totals {'cheap': 25, 'noncheap': 56}  elapsed 1573s
+  [82/173] ('XYZZY', -1): cheap (m=4, 21s)  totals {'cheap': 26, 'noncheap': 56}  elapsed 1594s
+  [86/173] ('XYZYZ', -1): cheap (m=4, 135s)  totals {'cheap': 27, 'noncheap': 59}  elapsed 1633s
+  [87/173] ('XZXZX', 1): cheap (m=4, 11s)  totals {'cheap': 28, 'noncheap': 59}  elapsed 1643s
+  [88/173] ('XZXZY', 1): cheap (m=4, 11s)  totals {'cheap': 29, 'noncheap': 59}  elapsed 1654s
+  [89/173] ('XZXZY', -1): cheap (m=4, 10s)  totals {'cheap': 30, 'noncheap': 59}  elapsed 1664s
+  [100/173] ('XZIYZ', 1): cheap (m=4, 132s)  totals {'cheap': 31, 'noncheap': 69}  elapsed 1756s
+  [101/173] ('XZYZX', 1): cheap (m=4, 11s)  totals {'cheap': 32, 'noncheap': 69}  elapsed 1767s
+  [102/173] ('XZYZX', -1): cheap (m=4, 11s)  totals {'cheap': 33, 'noncheap': 69}  elapsed 1778s
+  [103/173] ('XZYZY', 1): cheap (m=4, 10s)  totals {'cheap': 34, 'noncheap': 69}  elapsed 1788s
+  [104/173] ('XZYZY', -1): cheap (m=4, 11s)  totals {'cheap': 35, 'noncheap': 69}  elapsed 1799s
+  [107/173] ('XZYZI', 1): cheap (m=4, 132s)  totals {'cheap': 36, 'noncheap': 71}  elapsed 1837s
+  [108/173] ('XZZXX', -1): cheap (m=4, 11s)  totals {'cheap': 37, 'noncheap': 71}  elapsed 1848s
+  [118/173] ('YIXXX', 1): cheap (m=4, 25s)  totals {'cheap': 38, 'noncheap': 80}  elapsed 1911s
+  [119/173] ('YIYYY', -1): cheap (m=4, 25s)  totals {'cheap': 39, 'noncheap': 80}  elapsed 1913s
+  [120/173] ('XZZXI', -1): cheap (m=4, 131s)  totals {'cheap': 40, 'noncheap': 80}  elapsed 1959s
+  [121/173] ('YYIIY', -1): cheap (m=4, 25s)  totals {'cheap': 41, 'noncheap': 80}  elapsed 1985s
+  [123/173] ('YYIXX', 1): cheap (m=4, 25s)  totals {'cheap': 42, 'noncheap': 81}  elapsed 2036s
+  [124/173] ('YXXZZ', 1): cheap (m=4, 131s)  totals {'cheap': 43, 'noncheap': 81}  elapsed 2042s
+  [125/173] ('YXYXI', -1): cheap (m=4, 134s)  totals {'cheap': 44, 'noncheap': 81}  elapsed 2047s
+  [136/173] ('YYZZX', -1): cheap (m=4, 21s)  totals {'cheap': 45, 'noncheap': 91}  elapsed 2111s
+  [137/173] ('YYIXI', -1): cheap (m=4, 135s)  totals {'cheap': 46, 'noncheap': 91}  elapsed 2119s
+  [141/173] ('XYZZI', -1): noncheap (m=5, 761s)  totals {'cheap': 46, 'noncheap': 95}  elapsed 2264s
+  [142/173] ('YZYZI', -1): cheap (m=4, 132s)  totals {'cheap': 47, 'noncheap': 95}  elapsed 2266s
+  [143/173] ('YZYZX', 1): cheap (m=4, 10s)  totals {'cheap': 48, 'noncheap': 95}  elapsed 2269s
+  [144/173] ('YZYZX', -1): cheap (m=4, 11s)  totals {'cheap': 49, 'noncheap': 95}  elapsed 2275s
+  [145/173] ('YZYZY', 1): cheap (m=4, 11s)  totals {'cheap': 50, 'noncheap': 95}  elapsed 2277s
+  [147/173] ('YZZYY', -1): cheap (m=4, 10s)  totals {'cheap': 51, 'noncheap': 96}  elapsed 2287s
+  [155/173] ('ZZIIY', -1): cheap (m=4, 25s)  totals {'cheap': 52, 'noncheap': 103}  elapsed 2332s
+  [156/173] ('ZZIIZ', -1): cheap (m=4, 56s)  totals {'cheap': 53, 'noncheap': 103}  elapsed 2389s
+  [157/173] ('ZZIYX', 1): cheap (m=4, 27s)  totals {'cheap': 54, 'noncheap': 103}  elapsed 2415s
+  [159/173] ('ZZIYY', 1): cheap (m=4, 27s)  totals {'cheap': 55, 'noncheap': 104}  elapsed 2442s
+  [160/173] ('ZZYYY', 1): cheap (m=4, 25s)  totals {'cheap': 56, 'noncheap': 104}  elapsed 2442s
+  [161/173] ('ZZZZX', 1): cheap (m=4, 20s)  totals {'cheap': 57, 'noncheap': 104}  elapsed 2462s
+  [162/173] ('ZZYYY', -1): cheap (m=4, 25s)  totals {'cheap': 58, 'noncheap': 104}  elapsed 2467s
+  [164/173] ('ZZZZY', 1): cheap (m=4, 21s)  totals {'cheap': 59, 'noncheap': 105}  elapsed 2483s
+  [165/173] ('ZZZZZ', -1): cheap (m=4, 26s)  totals {'cheap': 60, 'noncheap': 105}  elapsed 2493s
+  [166/173] ('ZZZZZ', 1): cheap (m=4, 26s)  totals {'cheap': 61, 'noncheap': 105}  elapsed 2493s
+done: {'cheap': 61, 'noncheap': 112}; 1878 signed Paulis decided (2866s)

@@ -1,0 +1,408 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\hypersetup{pdftitle={The stabilizer rank of the W state},pdfauthor={Farrokh Labib}}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\bone}{\mathbf 1}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\sfc}{\operatorname{sfc}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\braket}[2]{\langle #1\vert #2\rangle}
+\DeclareMathOperator{\Span}{span}
+
+\title{The stabilizer rank of the W state}
+\author{Farrokh Labib\\[2pt]
+\small Unitary Foundation\\
+\small\href{mailto:farrokh@unitary.foundation}{\texttt{farrokh@unitary.foundation}}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The stabilizer rank $\chi(\psi)$ of an $n$-qubit state $\psi$ is the least number of stabilizer states whose span contains $\psi$. We determine it exactly for the W states: $\chi(W_n)=\lceil n/2\rceil$. The upper bound pairs up the points of the support. The lower bound is an induction that removes one term of a decomposition per step, by projecting onto an eigenspace of a Pauli operator taken from that term's stabilizer group. A general projection--separation lemma shows that any Pauli outside a fixed Lagrangian subspace will serve, and for $W_n$ each such projection costs two qubits. The same argument gives $\chi\ge\lceil m/2\rceil$ for every state $(\gamma+\sum_{i\le m}\alpha_iP_i)\ket s$ with $\ket s$ a stabilizer state, all $\alpha_i\ne0$, and $P_1,\dots,P_m$ commuting Paulis that are independent modulo the stabilizer group of $\ket s$. On this class the conjectured polynomial fidelity--rank relation holds in the linear form $F\ge1/(2\chi+1)$, and the exact value $F(W_n)=9/(4n)$ shows that the minimum stabilizer fidelity of a rank-$k$ state is at most $9/(8k)$; the stabilizer extent is $\xi(W_n)=4n/9$ whenever $3$ divides $n$. Linearity is essential: the indicator of the unit vectors is a pointwise function of $2\lceil\log_2n\rceil$ stabilizer states, so restriction-based methods, which see only pointwise structure, cannot prove more than $O(\log n)$ for $W_n$. Two variants follow from the same induction: $\lceil n/2\rceil$ affine subspaces are needed to write this indicator as a sum of affine indicators over $\F_2$, and the approximate rank satisfies $\chi_\delta(W_n)\ge\min\big(\lfloor(n-1)/2\rfloor,\ \lfloor1+\log_2(1/\delta)-\tfrac12\log_2n\rfloor\big)$, which is linear for exponentially small $\delta$.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+A stabilizer state is a state of the form $C\ket{0^n}$ with $C$ a Clifford unitary. The \emph{stabilizer rank} $\chi(\psi)$ of a vector $\psi\in\C^{2^n}$ is the least $r$ such that $\psi=\sum_{j\le r}c_js_j$ with stabilizer states $s_j$ and coefficients $c_j\in\C$ \cite{BSS,BG}. It governs the cost of the best known classical simulation of Clifford$+T$ circuits: a circuit with $t$ gates of type $T$ is simulated in time $\mathrm{poly}(n)\cdot\chi_\delta(\ket T^{\otimes t})$, where $\ket T=\ket0+e^{i\pi/4}\ket1$ is the magic state and $\chi_\delta$ is the approximate version of $\chi$ \cite{BG,BBCCGH}. Upper bounds on $\chi(\ket T^{\otimes n})$ have been driven down to $2^{0.3963n}$ \cite{QPG}. Lower bounds are $\Omega(\sqrt n)$ \cite{BSS}, $\Omega(n)$ by two different exact-rank methods \cite{PSV,Labib} and $\Omega(n/\log n)$ by a third \cite{LS}, and $\Omega(n^2/\log^2n)$ for the approximate rank at constant error, hence also for the exact rank \cite{MT} (the $\log^2$ factor is from \cite[footnote~8]{GKW}). Improving the quadratic bound is the main open problem of the subject.
+
+The W state
+\[
+W_n=\frac1{\sqrt n}\sum_{i=1}^n\ket{e_i},\qquad E_n=\{e_1,\dots,e_n\}\subset\F_2^n\text{ the unit vectors},
+\]
+is perhaps the simplest entangled non-stabilizer state that is not a tensor power of a single-qubit magic state. It is a superposition of $n$ computational basis states, so $\chi(W_n)\le n$ trivially, and $\chi(W_3)=\chi(W_4)=2$ is easy to check. The heuristic simulated-annealing search of Bravyi et al.\ for stabilizer decompositions was run on the Dicke states $D^n_w$ in \cite[Appendix~G]{LIMDD}; the $w=1$ column of their Table~2 gives $\chi(W_n)\le\lceil n/2\rceil$ for $n\le8$, and, as the authors note, such a search ``cannot guarantee any statement on the scaling''. The stabilizer extent of $W_6$ was computed in \cite{dSYS}. No lower bound on $\chi(W_n)$ beyond the $\Omega(\log n/\log\log n)$ implied by the fidelity--rank bound of \cite{KS} (see Section~\ref{sec:weighted}) appears in the literature.
+
+\subsection{Results}
+
+\begin{theorem}\label{thm:main}
+For every $n\ge1$, $\chi(W_n)=\lceil n/2\rceil$.
+\end{theorem}
+
+The lower bound is a two-lemma induction (Section~\ref{sec:lower}). Fix a decomposition $\psi=\sum_jc_js_j$. Either every $s_j$ is a computational basis vector, in which case there are at least $\abs{\supp\psi}$ of them, or some $s_j$ has a stabilizer Pauli $Q$ with nonzero $X$-part, and the projection $\tfrac12(1\pm Q)$ onto the eigenspace of the wrong sign removes $s_j$ while mapping every other term to a stabilizer state or to zero, so the rank of the projected target is at most $\chi(\psi)-1$ (Lemma~\ref{lem:sep}, the projection--separation lemma). For the W state such a projection is cheap: it mixes the target with its shift by the bit-flip pattern $a$ of $Q$, the shifted support meets a coordinate slice in a single point, and two restrictions return a copy of the target on $n-2$ qubits (Lemma~\ref{lem:xsparse}). Running the induction on $g_n=\bone_{E_n\cup\{0\}}$ gives $\chi(g_n)\ge\min(n+1,\chi(g_{n-2})+1)$, and the bound follows. The proof never looks at the coefficients $c_j$.
+
+The argument applies verbatim to a larger class.
+
+\begin{theorem}\label{thm:weighted}
+Let $\ket s$ be a stabilizer state on $n$ qubits and $P_1,\dots,P_m$ pairwise commuting Hermitian Pauli operators whose phase-space points are linearly independent modulo the Lagrangian of $\ket s$ (Section~\ref{sec:prelim}). Then for all $\gamma\in\C$ and all nonzero $\alpha_1,\dots,\alpha_m\in\C$,
+\[
+\chi\Big(\big(\gamma+\sum_{i\le m}\alpha_iP_i\big)\ket s\Big)\ \ge\ \lceil m/2\rceil .
+\]
+The class of such states is exactly the union of the Clifford orbits of the weighted W-type vectors $(\gamma\delta_0+\sum_{i\le m}\alpha_i\delta_{e_i})\otimes\ket{0^{n-m}}$, and $W_m$ attains the bound.
+\end{theorem}
+
+Let $F(\psi)=\max_s\abs{\braket s\psi}^2/\norm\psi^2$ be the stabilizer fidelity and $\delta_k=\min\{F(\psi):\chi(\psi)\le k\}$ the fidelity--rank function. Mehraban and Tahmasbi conjecture, in effect, that every state of stabilizer rank $r$ has a stabilizer overlap of at least $1/\mathrm{poly}(r)$, i.e.\ $\delta_k\ge k^{-O(1)}$ \cite[Conjecture~1.13]{MT} (their conjecture is stated for states of exponentially small fidelity), which would imply $\chi(\ket T^{\otimes n})=2^{\Omega(n)}$. What is known is much weaker. The same authors assert $\delta_k\ge4^{-k}$ without proof \cite[Section~1.5]{MT}; their follow-up work proves that $\delta_k>0$ for every $k$ and conjectures $\delta_k\ge2^{-k}/C$ \cite[Theorem~1.3]{MT2}; and the first explicit bound, $\delta_k\ge e^{-1}(2k)^{-(2k+1)}$, is due to Kalra and Sinha \cite[Theorem~2]{KS}. Since $F(\psi)\ge\max_i\abs{\alpha_i}^2/\norm\psi^2$ for the states of Theorem~\ref{thm:weighted}, we get:
+
+\begin{corollary}\label{cor:fidelity}
+On the class of Theorem~\ref{thm:weighted}, $F(\psi)\ge1/(m+1)\ge1/(2\chi(\psi)+1)$. Moreover $F(W_n)=9/(4n)$ for $n\ge3$, hence $\delta_k\le9/(8k)$ for all $k\ge2$.
+\end{corollary}
+
+The W states are a natural test of a linear relation $\delta_k\ge c/k$, since their fidelity decays as $1/n$ while their rank grows as $n/2$. They satisfy it, and $9/8$ is the first explicit upper bound on $c$ that we are aware of; the W states thus sit between the polynomial conjecture of \cite{MT} and the exponential one of \cite{MT2}. The fidelity value is tight for the stabilizer extent when $3$ divides $n$: $\xi(W_n)=4n/9$ (Proposition~\ref{prop:extent}), matching the value $\xi(W_6)=8/3$ computed numerically in \cite{dSYS}.
+
+\paragraph{Linearity is necessary.}
+The proof of Theorem~\ref{thm:main} uses the linear structure of a decomposition exactly once, in the projection step. The restriction method of Peleg, Shpilka and Volk \cite{PSV} proves $\chi(\ket T^{\otimes n})=\Omega(n)$ by an argument that, as they remark, ``extend[s] to any representation of $H_n$ as an arbitrary function of $r$ stabilizer functions, and not necessarily a linear combination of them'' \cite[Section~1.5]{PSV}. For the W state such arguments are provably useless:
+
+\begin{proposition}\label{prop:logcap}
+For $n\ge2$ there are $r=2\lceil\log_2n\rceil$ stabilizer states $t_1,\dots,t_r$ and a function $\Phi\colon\C^r\to\C$ such that $\bone_{E_n}(x)=\Phi(t_1(x),\dots,t_r(x))$ for all $x\in\F_2^n$.
+\end{proposition}
+
+So the ``stabilizer function complexity'' $\sfc$ of $W_n$ (Section~\ref{sec:linearity}) is logarithmic while its stabilizer rank is linear. The two quantities were already known to differ, since $\sfc(f)\le n$ for every $n$-qubit $f$ while $\chi(\ket T^{\otimes n})=\tilde\Omega(n^2)$ \cite{MT,GKW}; that separation is quadratic, and on $W_n$ it is exponential, $\chi=2^{\Omega(\sfc)}$. Because $\sfc\le n$ always, this says nothing new about the magic state, where restriction methods were already known to stop at linear; what it says is that for $W_n$ they stop at $\log n$.
+
+A projection $\tfrac12(1\pm Q)$ with nonzero $X$-part is not a pointwise operation on amplitude functions, which is why it does not commute with a nonlinear $\Phi$. The only line of the proof specific to the W state is the cost accounting: a projection with bit-flip pattern $a$ mixes $W_n$ with its shift by $a$, and the shifted support meets a coordinate slice in a single point (Lemma~\ref{lem:xsparse}). For the Dicke state $D^n_2$ the overlap has $\Theta(n)$ points, and for $\ket T^{\otimes n}$ the shifted state is the same phase pattern modulated by a mod-$4$ function. The mechanism is general; the accounting is not.
+
+\paragraph{Two variants.}
+The $\F_2$-linear analogue of the proof, with the $\F_2$-derivative $D_a$ in place of the projector, gives:
+
+\begin{proposition}\label{prop:f2rank}
+The least number of affine subspaces $A_1,\dots,A_r\subseteq\F_2^n$ with $\sum_j\bone_{A_j}=\bone_{E_n}$ over $\F_2$ is $\lceil n/2\rceil$.
+\end{proposition}
+
+For the approximate rank $\chi_\delta(\psi)=\min\{\chi(\phi):\norm{\psi-\phi}\le\delta\}$ (for unit $\psi$) each step of the induction doubles the relative error, which yields:
+
+\begin{proposition}\label{prop:approx}
+For all $n\ge2$ and $\delta>0$, $\chi_\delta(W_n)\ge\min\big(\lfloor(n-1)/2\rfloor,\ \lfloor1+\log_2(1/\delta)-\tfrac12\log_2n\rfloor\big)$. In particular $\chi_\delta(W_n)=\Omega(n)$ for $\delta\le2^{-cn}$, for every fixed $c>0$.
+\end{proposition}
+
+At exponentially small $\delta$ the bound is one less than the exact rank; at constant $\delta$ the question is open (Problem~\ref{prob:approx}).
+
+\paragraph{Organisation.}
+Section~\ref{sec:prelim} collects preliminaries. Theorem~\ref{thm:main} is proved in Section~\ref{sec:proof}, Theorem~\ref{thm:weighted} and Corollary~\ref{cor:fidelity} in Section~\ref{sec:weighted}, Propositions~\ref{prop:logcap} and~\ref{prop:f2rank} in Section~\ref{sec:linearity}, and Proposition~\ref{prop:approx} in Section~\ref{sec:approx}. Section~\ref{sec:discussion} discusses open problems.
+
+\section{Preliminaries}\label{sec:prelim}
+
+\paragraph{Stabilizer states as functions.}
+We identify a vector $\psi\in\C^{2^n}$ with the function $x\mapsto\psi(x)=\braket x\psi$ on $\F_2^n$ and write $\delta_p=\ket p$ for the point mass at $p$ and $\bone_S$ for the indicator of $S\subseteq\F_2^n$; we use the ket and the function notation interchangeably. For a statement $\mathcal P$, $[\mathcal P]$ is $1$ if $\mathcal P$ holds and $0$ otherwise. Since $\chi$ is invariant under scaling, we work with unnormalized vectors; $\chi(0)=0$. Every stabilizer state is, up to a scalar, of the form
+\[
+s=\bone_A\,i^{q},\qquad A=p+V\text{ an affine subspace of }\F_2^n,\quad q\colon A\to\Z_4\text{ a quadratic function on }A,
+\]
+i.e.\ in affine coordinates $y\in\F_2^{\dim A}$ on $A$, $q(y)=\ell\cdot y+2\sum_{j<k}b_{jk}y_jy_k$ with $\ell\in\Z_4^{\dim A}$ and $b_{jk}\in\F_2$, and conversely every such vector is a stabilizer state \cite{DDM,vdN}. We call $A=\supp s$ the support and $V$ the direction space of $s$.
+
+\paragraph{Weyl operators and Lagrangians.}
+For $(a,b)\in\F_2^n\times\F_2^n$ let $W_{(a,b)}=i^{a\cdot b}X^aZ^b$, a Hermitian Pauli operator, acting on functions by
+\begin{equation}\label{eq:weyl}
+(W_{(a,b)}\psi)(x)=i^{a\cdot b}(-1)^{b\cdot(x+a)}\psi(x+a).
+\end{equation}
+We call $(a,b)\in\F_2^{2n}$ the \emph{phase-space point} of $W_{(a,b)}$ and $a$ its \emph{$X$-part}. $W_{(a,b)}$ and $W_{(a',b')}$ commute if and only if the symplectic form $\omega((a,b),(a',b'))=a\cdot b'+a'\cdot b$ vanishes. For a stabilizer state $s$ the set $L_s=\{(a,b):W_{(a,b)}s=\pm s\}$ is a Lagrangian subspace of $\F_2^{2n}$ ($\dim L_s=n$, $L_s^\perp=L_s$), which we call the Lagrangian of $s$; for each $(a,b)\in L_s$ exactly one sign occurs. The computational basis has Lagrangian $L_Z=\{(0,b)\}$; a stabilizer state is a computational basis vector if and only if $L_s=L_Z$. For a Lagrangian $L$ the stabilizer states with Lagrangian $L$ form an orthonormal basis of $\C^{2^n}$ (indexed by the characters of $L$); we write $\supp_L\psi$ for the set of basis vectors with nonzero overlap with $\psi$.
+
+\paragraph{Pauli projections and restrictions.}
+For a Hermitian Pauli $Q$ and a sign $\epsilon\in\{\pm1\}$ let $\Pi_{\epsilon Q}=\tfrac12(1+\epsilon Q)$. We use the following standard facts.
+\begin{enumerate}[label=(P\arabic*),leftmargin=3em]
+\item\label{P1} If $s$ is a stabilizer state then $\Pi_{\epsilon Q}s$ is a stabilizer state or $0$; it is $0$ if and only if $Qs=-\epsilon s$, and we then say that $\Pi_{\epsilon Q}$ \emph{kills} $s$. Hence if $q\in L_s$ there is a sign $\epsilon$ such that $\Pi_{\epsilon W_q}$ kills $s$. Consequently, for any decomposition $\psi=\sum_{j\le r}c_js_j$ and any $q\in L_{s_j}$ there is $\epsilon$ with $\chi(\Pi_{\epsilon W_q}\psi)\le r-1$.
+\item\label{P2} \emph{Restriction} to a coordinate hyperplane $\{x_p=\beta\}$, i.e.\ $\psi\mapsto\psi|_{x_p=\beta}$ regarded as a vector on $n-1$ qubits, is $\Pi_{\pm Z_p}$ followed by the removal of a tensor factor $\ket\beta$; more generally restriction to an affine hyperplane $\{x:a\cdot x=\beta\}$ is $\Pi_{\pm Z^a}$ followed by an affine Clifford (CNOTs and $X$'s) that moves the hyperplane to a coordinate one. Restrictions map stabilizer states to stabilizer states or $0$, so they do not increase $\chi$. Tensoring with a stabilizer state does not change $\chi$ (apply a Clifford that maps the factor to $\ket{0^m}$ and restrict back), and Clifford unitaries preserve $\chi$.
+\item\label{P3} All the maps in \ref{P2} are contractions in the Euclidean norm (orthogonal projections followed by isometries), and so is $\Pi_{\epsilon Q}$.
+\end{enumerate}
+
+\paragraph{Fidelity and extent.}
+The stabilizer fidelity is $F(\psi)=\max_s\abs{\braket s\psi}^2/\norm\psi^2$ over stabilizer states $s$. The stabilizer extent is $\xi(\psi)=\min\{\norm c_1^2:\psi=\sum_jc_js_j\}$ over decompositions into normalized stabilizer states, for unit $\psi$, and $\xi(\psi)\ge1/F(\psi)$ \cite[Theorem~4 and Eq.~(127)]{BBCCGH}.
+
+\section{The rank of the W state}\label{sec:proof}
+
+Recall $E_n=\{e_1,\dots,e_n\}\subset\F_2^n$, so $W_n\propto\bone_{E_n}$, and let
+\[
+g_n:=\bone_{E_n\cup\{0\}}=\bone_{\{x\in\F_2^n:\abs x\le1\}}\qquad(g_0=\delta_0,\ g_1=\delta_0+\delta_1).
+\]
+The lower bound is proved for $g_n$ rather than for $\bone_{E_n}$, because the induction creates a point mass at the origin (Lemma~\ref{lem:xsparse}) and must run in a class containing one; Lemma~\ref{lem:reduce} passes between the two. The upper bound is a pairing of the support (Section~\ref{sec:upper}), the lower bound an induction on $g_n$ (Section~\ref{sec:lower}), and the two meet at $\lfloor n/2\rfloor+1$.
+
+\subsection{The upper bound}\label{sec:upper}
+
+Any two points $p\ne q$ of $\F_2^n$ form an affine line, $\{p,q\}=p+\langle p+q\rangle$, so $\bone_{\{p,q\}}$ has affine support and constant phase and is a stabilizer state; so is a single point $\delta_p$.
+
+\begin{lemma}\label{lem:upper}
+$\chi(W_n)\le\lceil n/2\rceil$ and $\chi(g_n)\le\lfloor n/2\rfloor+1$.
+\end{lemma}
+
+\begin{proof}
+Pair off the points of the support. For $W_n\propto\bone_{E_n}$, whose support has $n$ points,
+\[
+\bone_{E_n}=\sum_{k\le\lfloor n/2\rfloor}\bone_{\{e_{2k-1},e_{2k}\}}+[n\ \text{odd}]\,\delta_{e_n},
+\]
+a sum of $\lceil n/2\rceil$ stabilizer states with disjoint supports. For $g_n$, whose support $E_n\cup\{0\}$ has $n+1$ points, any pairing of those points gives $\lceil(n+1)/2\rceil=\lfloor n/2\rfloor+1$ terms, for instance $g_n=\bone_{\{0,e_1\}}+\bone_{\{e_2,e_3\}}+\dots$, with a final singleton $\delta_{e_n}$ when $n$ is even.
+\end{proof}
+
+\begin{remark}\label{rem:rec}
+The bound for $g_n$ also has a recursive form, which is the one that runs parallel to the lower bound of Section~\ref{sec:lower}: splitting the last two coordinates,
+\[
+g_n=g_{n-2}\otimes\ket{00}+\ket{0^{n-2}}\otimes(\ket{10}+\ket{01})\qquad(n\ge2),
+\]
+and $\ket{10}+\ket{01}$ is a stabilizer state, so $\chi(g_n)\le\chi(g_{n-2})+1$; with $\chi(g_0)=\chi(g_1)=1$ this is Lemma~\ref{lem:upper} again. Theorem~\ref{thm:main} proves the reverse inequality, so in fact $\chi(g_n)=\chi(g_{n-2})+1$ for all $n\ge2$.
+\end{remark}
+
+\begin{example}\label{ex:W4}
+Optimal decompositions need not be pairings. On the odd-weight affine $3$-space $O\subset\F_2^4$ with coordinates $y=(x_1,x_2,x_3)$, the weight-one strings are $\{\abs y\le1\}$ and $(-1)^{y_1y_2+y_1y_3+y_2y_3}$ equals $1$ exactly there, so
+\[
+2\bone_{E_4}=\bone_O+(-1)^{y_1y_2+y_1y_3+y_2y_3}\bone_O .
+\]
+Here the target arises entirely from the cancellation of two quadratic phases with full support on $O$; the lower bound has to handle both kinds of decomposition.
+\end{example}
+
+\subsection{The lower bound}\label{sec:lower}
+
+\begin{lemma}\label{lem:reduce}
+$\chi(\bone_{E_n}+\gamma\delta_0)\ge\chi(g_{n-1})$ for every $\gamma\in\C$, with equality for $\gamma=0$: $\chi(W_n)=\chi(g_{n-1})$.
+\end{lemma}
+
+\begin{proof}
+The odd-weight hyperplane $H=\{x:\sum_ix_i=1\}$ contains $E_n$ and not $0$. The CNOT circuit $U\colon x\mapsto(x_1,\dots,x_{n-1},x_n+\sum_{i<n}x_i)$ maps $H$ onto $\{x_n=1\}$ and $E_n$ onto $E_{n-1}\times\{1\}\cup\{(0,1)\}$, so $U(\bone_{E_n}|_H)=g_{n-1}\otimes\ket1$. By \ref{P2}, $\chi(\bone_{E_n}+\gamma\delta_0)\ge\chi\big((\bone_{E_n}+\gamma\delta_0)|_H\big)=\chi(g_{n-1})$, and $\bone_{E_n}=U^{-1}(g_{n-1}\otimes\ket1)$ gives $\chi(\bone_{E_n})=\chi(g_{n-1})$, since by \ref{P2} Cliffords preserve $\chi$ and tensoring with $\ket1$ does not change it.
+\end{proof}
+
+The parameter $\gamma$ is needed because the coefficient of the point mass created by the induction can be any complex number, including $0$. Lemma~\ref{lem:reduce} is used twice, both times in the direction ``$\ge$'': in the branch $\bar a=0$ of Lemma~\ref{lem:xsparse}, where $\gamma=1+\epsilon\theta$ may vanish, and at the end of the proof of Theorem~\ref{thm:main}, to carry the bound proved for $g_{n-1}$ back to $W_n$.
+
+\begin{lemma}[projection--separation]\label{lem:sep}
+Let $\psi\in\C^{2^n}$ and let $L_0$ be a Lagrangian. Then
+\[
+\chi(\psi)\ \ge\ \min\Big(\abs{\supp_{L_0}\psi},\ \ 1+\min_{q\notin L_0,\ \epsilon=\pm1}\chi\big(\Pi_{\epsilon W_q}\psi\big)\Big).
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\psi=\sum_{j\le r}c_js_j$ with $r=\chi(\psi)$. If $L_{s_j}=L_0$ for all $j$, the $s_j$ are (multiples of) elements of the orthonormal basis associated with $L_0$, so $r\ge\abs{\supp_{L_0}\psi}$. Otherwise some $L_{s_j}\ne L_0$; since both are $n$-dimensional, $L_{s_j}\not\subseteq L_0$, so there is $q\in L_{s_j}\setminus L_0$, and by \ref{P1} a sign $\epsilon$ with $\chi(\Pi_{\epsilon W_q}\psi)\le r-1$.
+\end{proof}
+
+The decomposition, and hence the Lagrangian $L_{s_j}$ of the term removed, is not ours to choose. The lemma only requires that $\chi(\Pi_{\epsilon W_q}\psi)$ be bounded uniformly over all $q\notin L_0$, and every Lagrangian other than $L_0$ contains such a $q$. For $L_0=L_Z$ the condition $q=(a,b)\notin L_0$ means $a\ne0$: the projector has nonzero $X$-part. The content of Theorem~\ref{thm:main} is that such a projection costs $g_n$ only two qubits.
+
+\begin{lemma}[$X$-sparsity of $g_n$]\label{lem:xsparse}
+Let $n\ge2$, $Q=W_{(a,b)}$ with $a\ne0$, and $\epsilon=\pm1$. Then $\chi(\Pi_{\epsilon Q}g_n)\ge\chi(g_{n-2})$. More precisely, if $a_n=1$ and $a=(\bar a,1)$, then
+\begin{equation}\label{eq:slice}
+(\Pi_{\epsilon Q}g_n)|_{x_n=0}=\frac12\big(g_{n-1}+\epsilon\theta\,\delta_{\bar a}\big)\qquad\text{for some }\theta\in\{\pm1,\pm i\},
+\end{equation}
+and a further coordinate restriction (or the odd-weight restriction of Lemma~\ref{lem:reduce}) maps the right-hand side to $\frac12g_{n-2}$, up to an affine Clifford and a tensor factor $\ket1$.
+\end{lemma}
+
+\begin{proof}
+Since $g_n$ is invariant under permutations of the coordinates and permutations conjugate $Q$ to a Pauli with the same $X$-weight, we may assume $a_n=1$. For $x=(y,0)$ with $y\in\F_2^{n-1}$, \eqref{eq:weyl} gives $(Qg_n)(y,0)=i^{a\cdot b}(-1)^{b\cdot(y+\bar a,1)}g_n(y+\bar a,1)$. The only point of $E_n\cup\{0\}$ with last coordinate $1$ is $e_n$, so $g_n(y+\bar a,1)=\delta_{\bar a}(y)$, and $(Qg_n)(y,0)=\theta\delta_{\bar a}(y)$ with $\theta$ a fixed fourth root of unity. Together with $g_n(y,0)=g_{n-1}(y)$ this is \eqref{eq:slice}. Now:
+\begin{itemize}[leftmargin=2em]
+\item if $\bar a=0$, the right-hand side is $\frac12\big((1+\epsilon\theta)\delta_0+\bone_{E_{n-1}}\big)$, and Lemma~\ref{lem:reduce} gives $\chi\ge\chi(g_{n-2})$;
+\item if $\bar a=e_k$, restricting to $x_k=0$ removes $e_k$ (whatever its coefficient, which may have cancelled) and leaves $\frac12g_{n-2}$;
+\item if $\abs{\bar a}\ge2$, pick $p$ with $\bar a_p=1$; restricting to $x_p=0$ removes $e_p$ and $\bar a$ and leaves $\frac12g_{n-2}$.
+\end{itemize}
+By \ref{P2} none of these steps increases $\chi$. Figure~\ref{fig:fold} shows the two coordinate-restriction cases for $n=3$.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\input{fig-fold}
+\caption{Lemma~\ref{lem:xsparse} for $n=3$. The projector $\Pi_{\epsilon W_{(a,b)}}$ averages the values of $g_3$ at $x$ and $x+a$, so it mixes the support of $g_3$ (the star at the origin, circles) with its translate by $a$ (the star at $a$, squares). Two stars meet in at most two points. The slice $x_3=0$ (shaded face) keeps the whole original star except $e_3$, which is $g_2$, and exactly one point of the translate, namely $\bar a$. (a) $\abs{\bar a}\ge2$: the stars are disjoint and $\bar a=e_1+e_2$ is a new point. (b) $\bar a=e_1$: the extra point lands on $e_1$, whose coefficient becomes $1+\epsilon\theta$ and may vanish. In both cases the further restriction $x_1=0$ (green edge) removes $e_1$ and $\bar a$ and leaves $g_1$ on the remaining coordinate.}
+\label{fig:fold}
+\end{figure}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Apply Lemma~\ref{lem:sep} to $g_n$ with $L_0=L_Z$: $\supp_{L_Z}g_n=E_n\cup\{0\}$ has $n+1$ elements, and every $q\notin L_Z$ has nonzero $X$-part, so Lemma~\ref{lem:xsparse} bounds the second branch by $1+\chi(g_{n-2})$. Hence
+\[
+\chi(g_n)\ \ge\ \min\big(n+1,\ \chi(g_{n-2})+1\big)\qquad(n\ge2).
+\]
+With $\chi(g_0)=\chi(g_1)=1$, induction gives $\chi(g_n)\ge\min(n+1,\lfloor n/2\rfloor+1)=\lfloor n/2\rfloor+1$. Lemma~\ref{lem:upper} gives the matching upper bound, and Lemma~\ref{lem:reduce} gives $\chi(W_n)=\chi(g_{n-1})=\lceil n/2\rceil$.
+\end{proof}
+
+\begin{remark}
+The proof shows slightly more: in every optimal decomposition of $g_n$ with $n\ge2$, some term is not a computational basis vector, and after removing it by a projection with nonzero $X$-part the remaining $\lfloor n/2\rfloor$ terms still have to represent a copy of $g_{n-2}$. For $n=4$ (i.e.\ $W_5$) this rules out rank $2$ directly: a single stabilizer state cannot equal $\frac12(g_3+\epsilon\theta\delta_{\bar a})$, whose support has three points, or four points not forming an affine plane, or five points.
+\end{remark}
+
+The proof dualizes: non-membership of $W_n$ in the span of fewer than $\lceil n/2\rceil$ stabilizer states is always certified by a single stabilizer state.
+
+\begin{proposition}[dual certificates]\label{prop:cert}
+Let $s_1,\dots,s_r$ be stabilizer states on $n$ qubits with $r<\lceil n/2\rceil$. Then there is a stabilizer state $V$ with $\ip V{s_j}=0$ for all $j$ and $\ip V{W_n}\ne0$. In particular every family of fewer than $\lceil n/2\rceil$ stabilizer states has a stabilizer state in its orthogonal complement.
+\end{proposition}
+
+\begin{proof}
+We first prove the analogous statement for $g_m$: if $s_1,\dots,s_r$ are stabilizer states on $m$ qubits with $r\le\lfloor m/2\rfloor$, there is a stabilizer state $V$ with $\ip V{s_j}=0$ for all $j$ and $\ip V{g_m}\ne0$. Induction on $m$; for $m\le1$ the family is empty and $V=\delta_0$ works, so let $m\ge2$. If every $s_j$ is a computational basis vector, then since $r<m+1=\abs{\supp g_m}$ some $\delta_x$ with $x\in\supp g_m$ is orthogonal to all $s_j$, and $V=\delta_x$ works. Otherwise some $s_j$ has $L_{s_j}\ne L_Z$; pick $q\in L_{s_j}\setminus L_Z$ and, by \ref{P1}, a sign $\epsilon$ such that $\Pi=\Pi_{\epsilon W_q}$ kills $s_j$. Let $T$ be the map of Lemma~\ref{lem:xsparse} (a coordinate permutation, the restriction $x_m=0$, the further restriction, and in the branch $\bar a=0$ the odd-weight restriction, the CNOT circuit and the removal of the factor $\ket1$), so that $T\Pi g_m=\frac12g_{m-2}$. $T$ is a composition of Cliffords, projectors $\Pi_{\pm Z^a}$ and removals of tensor factors, so $T\Pi$ maps each $s_i$ to a stabilizer state or $0$ on $m-2$ qubits, and $T\Pi s_j=0$. The nonzero vectors among $T\Pi s_i$, $i\ne j$, number at most $r-1\le\lfloor(m-2)/2\rfloor$, so by induction there is a stabilizer state $V'$ on $m-2$ qubits with $\ip{V'}{T\Pi s_i}=0$ for all $i$ and $\ip{V'}{g_{m-2}}\ne0$. Put $V=\Pi T^\dagger V'$. The adjoint $T^\dagger$ is a composition of Cliffords, tensorings with $\ket\beta$ and projectors $\Pi_{\pm Z^a}$, so $T^\dagger V'$, and hence $V$, is a stabilizer state or $0$. Since $\Pi$ is self-adjoint, $\ip V{s_i}=\ip{V'}{T\Pi s_i}=0$ for all $i$, and $\ip V{g_m}=\ip{V'}{T\Pi g_m}=\frac12\ip{V'}{g_{m-2}}\ne0$; in particular $V\ne0$.
+
+For $W_n$, let $T_0\psi=(\bra1_n\otimes I)\,U\psi$ with $U$ the CNOT circuit of Lemma~\ref{lem:reduce}, so that $T_0W_n=n^{-1/2}g_{n-1}$ and $T_0$ maps stabilizer states to stabilizer states or $0$. Given $s_1,\dots,s_r$ with $r<\lceil n/2\rceil=\lfloor(n-1)/2\rfloor+1$, apply the first part to the nonzero vectors among $T_0s_j$ to get $V'$ on $n-1$ qubits, and set $V=T_0^\dagger V'=U^{-1}(V'\otimes\ket1)$, a stabilizer state. Then $\ip V{s_j}=\ip{V'}{T_0s_j}=0$ and $\ip V{W_n}=n^{-1/2}\ip{V'}{g_{n-1}}\ne0$.
+\end{proof}
+
+\section{Weighted states and Clifford orbits}\label{sec:weighted}
+
+The proof of Theorem~\ref{thm:main} used neither the equality of the coefficients of $W_n$ nor the coordinates in which $E_n$ was written. This section makes both observations precise, extending the bound to arbitrary nonzero weights (Proposition~\ref{prop:weighted}) and identifying the resulting class as a union of Clifford orbits, namely the states $(\gamma+\sum_i\alpha_iP_i)\ket s$ of Theorem~\ref{thm:weighted} (Lemma~\ref{lem:orbit}). The point of doing so is Corollary~\ref{cor:fidelity}: the class is Clifford-invariant, so it is a meaningful test of the conjectured fidelity--rank relation of \cite{MT}, which holds on it in the strong form $F\ge1/(2\chi+1)$, while the exact value $F(W_n)=9/(4n)$ (Proposition~\ref{prop:FW}) gives $\delta_k\le9/(8k)$.
+
+For $m\ge1$ let $\mathcal F_m$ be the set of vectors $\gamma\delta_0+\sum_{i\le m}\alpha_i\delta_{e_i}$ on $\F_2^m$ with $\gamma\in\C$ and all $\alpha_i\ne0$, and $\mu(m)=\min_{\psi\in\mathcal F_m}\chi(\psi)$.
+
+\begin{proposition}\label{prop:weighted}
+$\mu(m)=\lceil m/2\rceil$ for all $m\ge1$.
+\end{proposition}
+
+\begin{proof}
+The upper bound is $W_m\in\mathcal F_m$ (with $\gamma=0$) and Theorem~\ref{thm:main}. For the lower bound, let $\psi\in\mathcal F_m$ and repeat the proof of Lemma~\ref{lem:xsparse}. Permuting coordinates maps $\mathcal F_m$ to itself and preserves $\chi$, so for $Q=W_{(a,b)}$ with $a\ne0$ we may assume $a_m=1$, $a=(\bar a,1)$, and then
+\[
+(\Pi_{\epsilon Q}\psi)|_{x_m=0}=\frac12\big(\psi_{m-1}+\epsilon\theta\alpha_m\delta_{\bar a}\big),\qquad\psi_{m-1}=\gamma\delta_0+\sum_{i<m}\alpha_i\delta_{e_i}\in\mathcal F_{m-1}.
+\]
+If $\bar a=0$ the right-hand side lies in $\mathcal F_{m-1}$ (with a new $\gamma$); if $\bar a=e_k$, restrict to $x_k=0$ (the coefficient of $e_k$ may have cancelled, which is why we do not keep it) to land in $\mathcal F_{m-2}$; if $\abs{\bar a}\ge2$, restrict to $x_p=0$ for some $p$ with $\bar a_p=1$ to land in $\mathcal F_{m-2}$. Since $\mathcal F_{m-1}$ restricts to $\mathcal F_{m-2}$ under $x_{m-1}=0$, in all cases $\chi(\Pi_{\epsilon Q}\psi)\ge\mu(m-2)$. The support of $\psi$ in the computational basis has at least $m$ points, so Lemma~\ref{lem:sep} with $L_0=L_Z$ gives $\mu(m)\ge\min(m,\mu(m-2)+1)$ for $m\ge3$; with $\mu(1)=\mu(2)=1$ (attained by $W_1$ and $W_2$) this yields $\mu(m)\ge\lceil m/2\rceil$.
+\end{proof}
+
+\begin{lemma}\label{lem:orbit}
+Let $\ket s$ be a stabilizer state with Lagrangian $L_s$, and let $P_1,\dots,P_m$ be pairwise commuting Hermitian Pauli operators whose phase-space points $p_1,\dots,p_m$ are linearly independent modulo $L_s$. Then there is a Clifford unitary $C$ with $C\ket{0^n}=\ket s$ up to a phase and $CX_iC^\dagger=\pm P_i$ for $i\le m$. Conversely, for every Clifford $C$ the operators $CX_iC^\dagger$ commute and are independent modulo the Lagrangian of $C\ket{0^n}$.
+\end{lemma}
+
+\begin{proof}
+Let $M=\Span(p_1,\dots,p_m)$, an isotropic subspace with $M\cap L_s=0$. The pairing $L_s\times M\to\F_2$, $(z,p)\mapsto\omega(z,p)$, is nondegenerate on the $M$ side: if $\omega(p,L_s)=0$ then $p\in L_s^\perp=L_s$, so $p=0$. Hence there are $z_1,\dots,z_m\in L_s$ with $\omega(z_j,p_i)=\delta_{ij}$, and they extend by a basis $z_{m+1},\dots,z_n$ of $\{z\in L_s:\omega(z,M)=0\}$ to a basis of $L_s$. Writing $\zeta_j=(0,e_j)$ and $\xi_i=(e_i,0)$ for the points of $Z_j$ and $X_i$, the linear map $\zeta_j\mapsto z_j$, $\xi_i\mapsto p_i$ is an isometry $L_Z\oplus\Span(\xi_1,\dots,\xi_m)\to L_s\oplus M$ for $\omega$. By Witt's extension theorem it extends to $g\in\Sp(2n,\F_2)$, and $g$ is induced by a Clifford $C_0$ with $C_0W_qC_0^\dagger=\pm W_{g(q)}$. Then $C_0\ket{0^n}$ has Lagrangian $g(L_Z)=L_s$, so $C_0\ket{0^n}=W_p\ket s$ for some Pauli $W_p$ (up to phase), and $C=W_p^\dagger C_0$ satisfies $C\ket{0^n}=\ket s$ up to a phase and $CX_iC^\dagger=\pm W_p^\dagger P_iW_p=\pm P_i$. The converse is clear.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:weighted}]
+By Lemma~\ref{lem:orbit}, $(\gamma+\sum_i\alpha_iP_i)\ket s=C\big(\gamma\delta_0+\sum_i\pm\alpha_i\delta_{e_i}\big)$ up to a phase, for a Clifford $C$; this is a vector in $C(\mathcal F_m\otimes\ket{0^{n-m}})$, and the sign changes keep all $\alpha_i\ne0$. Clifford unitaries and tensoring with $\ket{0^{n-m}}$ preserve $\chi$, so Proposition~\ref{prop:weighted} applies.
+\end{proof}
+
+\begin{proposition}\label{prop:FW}
+$F(W_n)=9/(4n)$ for $n\ge3$. More generally, if $\psi=\sum_{i\le n}\alpha_i\delta_{e_i}$ then
+\[
+F(\psi)\le\max_{0\le d\le n-1}\ (d+1)2^{-d}\,\max_{\abs I=d+1}\sum_{i\in I}\abs{\alpha_i}^2/\norm\psi^2 .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $s=2^{-d/2}\bone_Ai^{q}$ be a normalized stabilizer state with $\dim A=d$. The set $E_n$ is affinely independent, so $\abs{A\cap E_n}\le\min(d+1,n)$, and by Cauchy--Schwarz $\abs{\braket s\psi}^2\le2^{-d}\abs{A\cap E_n}\sum_{e_i\in A}\abs{\alpha_i}^2$; for $d\ge n$ the right-hand side is at most $2^{-n}n\norm\psi^2$, which is below the $d=n-1$ term, so we may take $d\le n-1$. For $W_n$ this is $\le(d+1)^22^{-d}/n$, maximized at $d=2$ with value $9/(4n)$ (here $n\ge3$ is used), and attained by the uniform superposition on the affine plane $\{e_1,e_2,e_3,e_1+e_2+e_3\}$.
+\end{proof}
+
+\begin{proposition}\label{prop:extent}
+$\xi(W_n)\ge4n/9$ for $n\ge3$, with equality whenever $3$ divides $n$.
+\end{proposition}
+
+\begin{proof}
+The lower bound is $\xi\ge1/F$ and Proposition~\ref{prop:FW}. For a triple $\{i,j,k\}\subseteq[n]$, the affine plane $\{e_i,e_j,e_k,e_i+e_j+e_k\}$ carries the two normalized stabilizer states $P_\pm=\frac12(\delta_{e_i}+\delta_{e_j}+\delta_{e_k}\pm\delta_{e_i+e_j+e_k})$, and $P_++P_-=\delta_{e_i}+\delta_{e_j}+\delta_{e_k}$. If $n=3t$, partition $[n]$ into $t$ triples; then $W_n=n^{-1/2}\sum_{\text{triples}}(P_++P_-)$ is a decomposition into $2t$ normalized stabilizer states with coefficients of modulus $n^{-1/2}$, so $\xi(W_n)\le(2t)^2/n=4n/9$.
+\end{proof}
+
+For $n=6$ this is the value $\xi(D^6_1)=8/3$ found numerically in \cite[Table~1]{dSYS}. For $3\nmid n$ the bound need not be tight: Example~\ref{ex:W4} gives $\xi(W_4)\le2$, while $1/F(W_4)=16/9$.
+
+\begin{proof}[Proof of Corollary~\ref{cor:fidelity}]
+For $\psi=(\gamma+\sum_i\alpha_iP_i)\ket s$ the vectors $\ket s,P_1\ket s,\dots,P_m\ket s$ are orthonormal stabilizer states (their phase-space points are distinct modulo $L_s$), so $\norm\psi^2=\abs\gamma^2+\sum_i\abs{\alpha_i}^2$ and $F(\psi)\ge\max(\abs\gamma^2,\max_i\abs{\alpha_i}^2)/\norm\psi^2\ge1/(m+1)$. Theorem~\ref{thm:weighted} gives $m\le2\chi(\psi)$. For $\delta_k$: $W_{2k}$ has $\chi=k$ and, for $k\ge2$, $F=9/(8k)$.
+\end{proof}
+
+Combined with the bound $F\ge e^{-1}(2k)^{-(2k+1)}$ of \cite[Theorem~2]{KS}, the value $F(W_n)=9/(4n)$ gives $\chi(W_n)=\Omega(\log n/\log\log n)$, the bound quoted in the introduction as the best available from fidelity alone.
+
+\section{Linearity is necessary}\label{sec:linearity}
+
+For a function $f\colon\F_2^n\to\C$ let $\sfc(f)$ be the least $r$ such that $f=\Phi(t_1,\dots,t_r)$ pointwise for some stabilizer states $t_j$ and some $\Phi\colon\C^r\to\C$. Clearly $\sfc(f)\le\chi(f)$, and $\sfc(f)\le n$ for every $f$, since the $n$ stabilizer functions $[x_i=0]$ determine $x$. Restrictions to affine subspaces are pointwise, so $\sfc$ does not increase under them. This is the structure used by the restriction method of \cite{PSV}, who remark that their argument extends to arbitrary functions of $r$ stabilizer functions \cite[Section~1.5]{PSV}, that is, to $\sfc$.
+
+\begin{proof}[Proof of Proposition~\ref{prop:logcap}]
+Let $\ell=\lceil\log_2n\rceil\ge1$, identify $[n]$ with distinct binary strings of length $\ell$, and for $j\le\ell$ let $S_j=\{i:\mathrm{bit}_j(i)=1\}$ and $S_j'=[n]\setminus S_j$. For a set $S$ the function $[x_S=0]$ is (a multiple of) the stabilizer state uniform on the coordinate subspace $\{x_S=0\}$. Consider the $2\ell$ values $u_j(x)=[x_{S_j}=0]$, $u_j'(x)=[x_{S_j'}=0]$. For $x=e_i$, $u_j(e_i)=1-\mathrm{bit}_j(i)$ and $u_j'(e_i)=\mathrm{bit}_j(i)$, so exactly one of $u_j,u_j'$ equals $1$ for every $j$. For $x=0$ all values are $1$. For $\abs x\ge2$ pick $i\ne k$ in $\supp x$; they differ in some bit $j$, so $x$ meets both $S_j$ and $S_j'$ and $u_j(x)=u_j'(x)=0$. Hence $\bone_{E_n}(x)=\prod_j[u_j(x)+u_j'(x)=1]$.
+\end{proof}
+
+Thus $\sfc(\bone_{E_n})\le2\lceil\log_2n\rceil$ while $\chi(\bone_{E_n})=\lceil n/2\rceil$. In the proof of Theorem~\ref{thm:main} every step except one is pointwise (restrictions to coordinate and odd-weight hyperplanes) and would commute with a nonlinear $\Phi$; the exception is the projector $\Pi_{\epsilon W_{(a,b)}}$ with $a\ne0$ in Lemma~\ref{lem:sep}, which by \eqref{eq:weyl} mixes the values at $x$ and $x+a$ and is applied termwise to the decomposition. Heuristically, pointwise steps alone give only $\log n$. A coordinate restriction $x_i=0$ maps $W_n$ to $W_{n-1}$ and removes a term $s_j$ only if $\supp s_j\subseteq\{x_i=1\}$. The hyperplane $\{a\cdot x=\beta\}$ that removes a term with direction space $V$ (any $a\in V^\perp$) maps $W_n$ to $W_{\#\{i:a_i=\beta\}}$, which for a generic $V$ of dimension $n/2$ loses a constant fraction of the qubits per removed term.
+
+We now turn to the $\F_2$-linear analogue. Write $\rho_2(f)$ for the least number of affine indicators summing to $f$ over $\F_2$. The indicator of a $d$-dimensional flat in $\F_2^n$ is a product of $n-d$ affine linear forms, hence a polynomial of degree $n-d$, and the Reed--Muller code $\mathrm{RM}(r,n)$ is spanned by the indicators of its minimum-weight flats \cite[Chapter~13]{MS}; the quantity $\rho_2$, the least number of flats of any dimension whose indicators sum to a given function, does not seem to have been studied.
+
+\begin{proof}[Proof of Proposition~\ref{prop:f2rank}]
+The pairing $\bone_{E_n}=\sum_k\bone_{\{e_{2k-1},e_{2k}\}}$ (plus $\delta_{e_n}$ for odd $n$) gives $\rho_2(\bone_{E_n})\le\lceil n/2\rceil$.
+
+For the lower bound, the $\F_2$-derivative $D_af=f+f(\cdot+a)$ replaces the projector: for $A=p+V$ affine and $a\ne0$, $D_a\bone_A=0$ if $a\in V$ and $D_a\bone_A=\bone_{A+\langle a\rangle}$ if $a\notin V$ (then $A$ and $A+a$ are disjoint parallel cosets). So $D_a$ maps a sum of $r$ affine indicators to a sum of at most $r$, and to at most $r-1$ if $a$ lies in the direction space of one of them.
+
+Let $\bone_{E_n}=\sum_{j\le r}\bone_{A_j}$, $n\ge2$. If every $A_j$ is a point then $r\ge n$. Otherwise pick $a\ne0$ in the direction space of some $A_j$, so $\rho_2(D_a\bone_{E_n})\le r-1$, where $D_a\bone_{E_n}=\bone_{E_n}+\bone_{E_n+a}$. Pick $p$ with $a_p=1$ and restrict to $x_p=0$: $E_n\cap\{x_p=0\}=E_n\setminus\{e_p\}$ and $(E_n+a)\cap\{x_p=0\}=\{e_p+a\}$, since $e_i+a$ has $p$-th coordinate $[i=p]+1$. Deleting the coordinate $p$ we obtain $\bone_{E_{n-1}}+\delta_{\bar a}$ with $\bar a$ the vector $a$ with coordinate $p$ deleted. Restrictions are pointwise and map affine indicators to affine indicators or $0$, so $\rho_2$ does not increase.
+
+Three cases remain. If $\bar a=e_k$ (where $\bone_{E_{n-1}}+\delta_{e_k}=\bone_{E_{n-1}\setminus\{e_k\}}$) restrict to $x_k=0$, and if $\abs{\bar a}\ge2$ restrict to $x_q=0$ for some $q$ with $\bar a_q=1$; both leave $\bone_{E_{n-2}}$. If $\bar a=0$ the function is $\bone_{E_{n-1}}+\delta_0=g_{n-1}$, whose point mass at the origin no coordinate restriction removes, and we use instead the $\F_2$ analogue of Lemma~\ref{lem:reduce}: $\bone_{E_m}$ is supported in the odd-weight hyperplane $H$, which the CNOT $U$ maps affinely onto $\F_2^{m-1}\times\{1\}$ carrying $\bone_{E_m}$ to $g_{m-1}$, and affine subspaces correspond under this bijection, so $\rho_2(\bone_{E_m})=\rho_2(g_{m-1})$ for every $m$. The odd-weight restriction and $U$ applied to $g_{n-1}$ remove $\delta_0$ and leave $g_{n-2}$, and $\rho_2(g_{n-2})=\rho_2(\bone_{E_{n-1}})\ge\rho_2(\bone_{E_{n-2}})$, the last step by restricting to $x_{n-1}=0$. So in all three cases the result has $\rho_2\ge\rho_2(\bone_{E_{n-2}})$.
+
+Hence $\rho_2(\bone_{E_n})\ge\min(n,\rho_2(\bone_{E_{n-2}})+1)$, and with $\rho_2(\bone_{E_1})=\rho_2(\bone_{E_2})=1$ induction gives $\rho_2(\bone_{E_n})\ge\lceil n/2\rceil$.
+\end{proof}
+
+\section{Approximate rank}\label{sec:approx}
+
+We now run the induction of Section~\ref{sec:lower} with an error budget. Each projection halves the squared norm of the target while the error is only known not to grow, which is the source of a factor $2$ per step in the relative error.
+
+\begin{proof}[Proof of Proposition~\ref{prop:approx}]
+For $\eta>0$ let $R(n,\eta)$ be the least stabilizer rank of a vector $u$ with $\norm{g_n-u}\le\eta$ (unnormalized $g_n$, $\norm{g_n}^2=n+1$). We claim
+\begin{equation}\label{eq:approxrec}
+R(n,\eta)\ \ge\ \min\big(n+1-\eta^2,\ 1+R(n-2,2\eta)\big)\qquad(n\ge2).
+\end{equation}
+Let $u=\sum_{j\le r}c_js_j$ with $r=R(n,\eta)$. If all $s_j$ are computational basis vectors, $u$ is supported on at most $r$ points, so $\eta^2\ge\norm{g_n-u}^2\ge n+1-r$. Otherwise, as in Lemma~\ref{lem:sep}, there is a Pauli $Q$ with nonzero $X$-part and a sign $\epsilon$ such that $\Pi_{\epsilon Q}u$ has stabilizer rank at most $r-1$, and by \ref{P3} $\norm{\Pi_{\epsilon Q}g_n-\Pi_{\epsilon Q}u}\le\eta$. Apply the restriction $x_n=0$ (after a coordinate permutation) and then the second restriction of Lemma~\ref{lem:xsparse} (or the odd-weight restriction and CNOT of Lemma~\ref{lem:reduce}); all are contractions by \ref{P3} and do not increase the rank by \ref{P2}. They map $\Pi_{\epsilon Q}g_n$ to $\frac12g_{n-2}$ (up to a tensor factor $\ket1$ in the odd-weight case) and $\Pi_{\epsilon Q}u$ to some $u'$ of rank $\le r-1$ with $\norm{\frac12g_{n-2}-u'}\le\eta$, i.e.\ $\norm{g_{n-2}-2u'}\le2\eta$. This proves \eqref{eq:approxrec}.
+
+Iterate \eqref{eq:approxrec} $k$ times, where $1\le k\le\lfloor n/2\rfloor$, so that $n-2j\ge2$ at every step $j\le k-1$. Either the first branch of \eqref{eq:approxrec} is taken at some step $j<k$, giving $R(n,\eta)\ge j+(n-2j+1-4^j\eta^2)\ge n-k+2-4^{k-1}\eta^2$, or all $k$ steps take the second branch and $R(n,\eta)\ge k+R(n-2k,2^k\eta)\ge k$. If $4^{k-1}\eta^2\le1$, both are $\ge\min(n-k+1,k)=k$. Taking $k=\min(\lfloor n/2\rfloor,\lfloor1+\log_2(1/\eta)\rfloor)$ gives $R(n,\eta)\ge k$ when $k\ge1$, and trivially otherwise.
+
+Finally, for the normalized $W_n$ and a vector $u$ with $\norm{W_n-u}\le\delta$: the restriction to the odd-weight hyperplane followed by the CNOT of Lemma~\ref{lem:reduce} is a contraction that maps $W_n$ to $n^{-1/2}g_{n-1}\otimes\ket1$ without loss of norm, so $\chi_\delta(W_n)\ge R(n-1,\delta\sqrt n)\ge\min\big(\lfloor(n-1)/2\rfloor,\lfloor1+\log_2(1/\delta)-\tfrac12\log_2n\rfloor\big)$. For $\delta\le2^{-cn}$ the second entry is at least $cn-\tfrac12\log_2n$, which is $\Omega(n)$.
+\end{proof}
+
+The loss of a factor $2$ per step is intrinsic to every one-term-per-projection induction, whatever replaces the restrictions: $\norm{\Pi_{\epsilon Q}g_n}^2=\frac12(n+1)+O(1)$ for every $Q$ with nonzero $X$-part, since $(E_n\cup\{0\})+a$ meets $E_n\cup\{0\}$ in at most two points, and the restriction halves the squared norm again, while the absolute error is only known not to grow. At constant $\delta$ the bound is therefore $O(1)$, and in the absence of a structural argument the fidelity bound $\chi_\delta\ge\Omega(\log(1/F))$ is all that this method gives. This $O(\log(1/\delta))$ ceiling is why Proposition~\ref{prop:approx} says nothing at constant $\delta$, and why all other bounds in this paper concern the exact rank (Problem~\ref{prob:approx}).
+
+\section{Discussion}\label{sec:discussion}
+
+Proposition~\ref{prop:logcap} shows that methods which lower-bound $\sfc$ cannot distinguish $W_n$ from a state of logarithmic rank. Any bound beyond that must use the linear structure of a decomposition, and Lemma~\ref{lem:sep} does so in a single step, $\Pi_{\epsilon Q}\sum_jc_js_j=\sum_jc_j\Pi_{\epsilon Q}s_j$. It never looks at the values of the $c_j$: removed terms vanish whatever their coefficient, so the bound holds for every coefficient vector at once. The method removes one term per projection at $O(1)$ qubits of cost, and for the W state that is exactly right, since the rank is linear. Four directions remain.
+
+\paragraph{Approximate rank.}
+Proposition~\ref{prop:approx} is linear only at exponentially small $\delta$ (Section~\ref{sec:approx}). Exact and approximate rank can differ by an arbitrary factor in general \cite[Lemma~A.5]{MT}, and for $W_n$ nothing is known at constant $\delta$ beyond the fidelity bound $\chi_\delta(W_n)=\Omega(\log n)$.
+
+\begin{problem}\label{prob:approx}
+Is $\chi_\delta(W_n)=\Omega(n)$ at constant $\delta$, or is there a state of rank $o(n)$ within constant distance of $W_n$?
+\end{problem}
+
+\paragraph{Fidelity and rank.}
+Corollary~\ref{cor:fidelity} verifies a linear fidelity--rank relation on the Pauli-sum class and gives $\delta_k\le9/(8k)$. Every family of witnesses known to us gives only upper bounds $\delta_k\le O(1/k)$. In the other direction, $\delta_k\ge c/k$ would give $\chi(\ket T^{\otimes n})\ge c\cos^{-2n}(\pi/8)$, the exact-rank case of the Bravyi--Gosset conjecture \cite{BG} (cf.\ \cite{BSS}).
+
+\paragraph{Dicke states.}
+The natural next case is $D^n_2=\sum_{\abs x=2}\delta_x$, the uniform superposition of the weight-two strings; the heuristic search of \cite[Table~2]{LIMDD} gives $\chi(D^6_2)\le4$, $\chi(D^7_2)\le7$ and $\chi(D^8_2)\le8$. Lemma~\ref{lem:sep} applies to it, but the analogue of Lemma~\ref{lem:xsparse} fails as stated: $D^n_2$ and its translate by a weight-two $a$ overlap in $\Theta(n)$ points, so a projection with nonzero $X$-part no longer reduces to a smaller copy of the target after two restrictions.
+
+\begin{problem}\label{prob:dicke}
+Determine $\chi(D^n_2)$.
+\end{problem}
+
+\paragraph{The magic state.}
+Lemma~\ref{lem:sep} is not specific to $W_n$, and it is natural to ask what it offers for $\ket T^{\otimes n}$, the target that governs simulation. The exact-rank methods used for $\ket T^{\otimes n}$ so far see a decomposition only through restrictions and hence, by Section~\ref{sec:linearity}, cannot exceed a linear bound, which is where they sit. Lemma~\ref{lem:sep} sees a decomposition through the Lagrangians of its terms instead. Applied with $L_0=L_Z$ it reads
+\[
+\chi(\ket T^{\otimes n})\ \ge\ 1+\min_{a\ne0,\ b,\ \epsilon}\chi\big(\Pi_{\epsilon W_{(a,b)}}\ket T^{\otimes n}\big),
+\]
+the support branch being vacuous because $\ket T^{\otimes n}$ has full support: the entire bound comes from the projections, that is, from the amplitudes. For a Pauli $Q$ supported on $w$ qubits the projection factorizes, $\Pi_{\epsilon Q}\ket T^{\otimes n}=(\Pi_{\epsilon Q}\ket T^{\otimes w})\otimes\ket T^{\otimes(n-w)}$ with the first factor nonzero since $\abs{\bra TP\ket T}<1$ for every non-identity single-qubit Pauli $P$, so $\chi(\Pi_{\epsilon Q}\ket T^{\otimes n})\ge\chi(\ket T^{\otimes(n-w)})$ (contract the first factor with a stabilizer state of nonzero overlap), and low-weight Paulis cost as little as for $W_n$. For high weight the projected state is $\frac12(\ket T^{\otimes n}+\mu\,C\ket T^{\otimes n})$ with $C$ a product of single-qubit Cliffords, and a restriction no longer separates the two terms, since both have full support. A two-qubit stabilizer state orthogonal to $\ket T\otimes\ket T$ separates them at a cost of two qubits, but a one-term-per-step induction gives at best a linear bound in any case, which is not new \cite{PSV,Labib,LS} and is superseded by \cite{MT,GKW}; we do not pursue it.
+
+The limitation of the method is quantitative. The lemma removes one term per projection, so it is linear by design and stays below the quadratic bound of \cite{MT,GKW}. A version reaching beyond would have to remove $\Omega(r)$ terms of every $r$-term decomposition at a cost of $O(1)$ qubits while leaving a target of comparable rank, and we do not know how. What the W state offers the magic-state problem is therefore not a bound but a template: a target-independent lemma that isolates the one linear step, and reduces a linear lower bound to a single cost estimate for one Pauli projection.
+
+\section*{Use of AI}
+
+The proof of Theorem~\ref{thm:main} was found with substantial assistance from Claude (Anthropic; models Claude Fable 5.1 and Claude Opus 5, run through Claude Code, September 2026), and the text was drafted with the same assistance. All proofs were checked by the author, who is responsible for the final text and for any errors it contains.
+
+\begin{thebibliography}{99}
+\bibitem{BBCCGH} S.~Bravyi, D.~Browne, P.~Calpin, E.~Campbell, D.~Gosset and M.~Howard, \emph{Simulation of quantum circuits by low-rank stabilizer decompositions}, Quantum 3 (2019), 181, arXiv:1808.00128.
+\bibitem{BG} S.~Bravyi and D.~Gosset, \emph{Improved classical simulation of quantum circuits dominated by Clifford gates}, Phys.\ Rev.\ Lett.\ 116 (2016), 250501, arXiv:1601.07601.
+\bibitem{BSS} S.~Bravyi, G.~Smith and J.~A.~Smolin, \emph{Trading classical and quantum computational resources}, Phys.\ Rev.\ X 6 (2016), 021043, arXiv:1506.01396.
+\bibitem{dSYS} N.~de Silva, M.~Yin and S.~Strelchuk, \emph{Bases for optimising stabiliser decompositions of quantum states}, Quantum Sci.\ Technol.\ 9 (2024), 045004, arXiv:2311.17384.
+\bibitem{DDM} J.~Dehaene and B.~De Moor, \emph{Clifford group, stabilizer states, and linear and quadratic operations over GF(2)}, Phys.\ Rev.\ A 68 (2003), 042318, arXiv:quant-ph/0304125.
+\bibitem{GKW} D.~Gosset, R.~Kothari and K.~Wu, \emph{Quantum state preparation with optimal $T$-count}, Quantum 10 (2026), 2168, arXiv:2411.04790.
+\bibitem{KS} A.~R.~Kalra and P.~Sinha, \emph{Stabilizer ranks, Barnes Wall lattices and magic monotones}, Quantum 10 (2026), 2179, arXiv:2503.04101.
+\bibitem{Labib} F.~Labib, \emph{Stabilizer rank and higher-order Fourier analysis}, Quantum 6 (2022), 645, arXiv:2107.10551.
+\bibitem{LS} B.~Lovitz and V.~Steffan, \emph{New techniques for bounding stabilizer rank}, Quantum 6 (2022), 692, arXiv:2110.07781.
+\bibitem{MS} F.~J.~MacWilliams and N.~J.~A.~Sloane, \emph{The Theory of Error-Correcting Codes}, North-Holland, Amsterdam, 1977.
+\bibitem{MT} S.~Mehraban and M.~Tahmasbi, \emph{Quadratic lower bounds on the approximate stabilizer rank: a probabilistic approach}, Proc.\ 56th ACM Symposium on Theory of Computing (STOC 2024), 608--619, arXiv:2305.10277.
+\bibitem{MT2} S.~Mehraban and M.~Tahmasbi, \emph{Improved bounds for testing low stabilizer complexity states}, arXiv:2410.24202 (2024).
+\bibitem{PSV} S.~Peleg, A.~Shpilka and B.~L.~Volk, \emph{Lower bounds on stabilizer rank}, Quantum 6 (2022), 652, arXiv:2106.03214.
+\bibitem{QPG} H.~Qassim, H.~Pashayan and D.~Gosset, \emph{Improved upper bounds on the stabilizer rank of magic states}, Quantum 5 (2021), 606, arXiv:2106.07740.
+\bibitem{vdN} M.~Van den Nest, \emph{Classical simulation of quantum computation, the Gottesman--Knill theorem, and slightly beyond}, Quantum Inf.\ Comput.\ 10 (2010), 258--271, arXiv:0811.0898.
+\bibitem{LIMDD} L.~Vinkhuijzen, T.~Coopmans, D.~Elkouss, V.~Dunjko and A.~Laarman, \emph{LIMDD: a decision diagram for simulation of quantum computing including stabilizer states}, Quantum 7 (2023), 1108, arXiv:2108.00931.
+\end{thebibliography}
+
+\end{document}

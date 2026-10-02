@@ -1,0 +1,6 @@
+[tuneC] (8,1,6) chains 2 cfg {"initial_temperature": 0.1, "cooling_rate": 0.997, "num_iterations_at_temp": 4000, "min_temperature": 3e-05}
+[tuneC] seed 0: err 1.453e-01 (167s)
+[tuneC] seed 1: err 1.900e-01 (174s)
+[tuneC] seed 2: err 1.453e-01 (259s)
+[tuneC] seed 3: err 1.453e-01 (245s)
+[tuneC] done: 0/4 hits; min err 1.453e-01; median 1.453e-01

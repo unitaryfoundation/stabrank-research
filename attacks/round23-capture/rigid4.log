@@ -1,0 +1,20 @@
+stabilizer states: 1080
+(a) dim span = 4
+    stabilizer states in V4: 5
+    d=0 amplitudes (x: i^ph): 0:0
+    d=3 amplitudes (x: i^ph): 0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0
+    d=3 amplitudes (x: i^ph): 0:0 1:1 2:1 3:2 4:1 5:2 6:2 7:3
+    d=3 amplitudes (x: i^ph): 0:0 1:2 2:2 3:2 4:1 5:1 6:3 7:1
+    d=3 amplitudes (x: i^ph): 0:0 1:1 2:1 3:0 4:2 5:3 6:1 7:0
+(b) stabilizer bases of V4:
+    basis dims (0,3,3,3): lambda_min(M)=0.380301 lambda_min(G)=0.174660
+    basis dims (0,3,3,3): lambda_min(M)=0.460330 lambda_min(G)=0.174660
+    basis dims (0,3,3,3): lambda_min(M)=0.380301 lambda_min(G)=0.174660
+    basis dims (0,3,3,3): lambda_min(M)=0.460330 lambda_min(G)=0.174660
+    basis dims (3,3,3,3): lambda_min(M)=1.397280 lambda_min(G)=0.174660
+    5 bases; max over bases of lambda_min(M) = 1.397280; log_4(1/max) = -0.2413
+(c) min over rigid V = span(delta_0, s, t, u) of lambda_min(M_V): 0.475311  (log_4(1/.) = 0.5365; 10 improving rigid hits)
+    d=0 amplitudes (x: i^ph): 0:0
+    d=3 amplitudes (x: i^ph): 0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0
+    d=3 amplitudes (x: i^ph): 0:0 1:0 2:0 3:2 4:0 5:2 6:2 7:2
+    d=3 amplitudes (x: i^ph): 0:0 1:2 2:2 3:0 4:1 5:3 6:3 7:1

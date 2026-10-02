@@ -1,0 +1,24 @@
+[S6] B on 7 qubits, fold 1 -> T^6, k=3: would give chi(T^(n+5)) <= 3 chi(T^n), exponent 0.3170
+  dim V_T = 14, orbits 335, invariant Lagrangians 45, vocabulary 180 (1s)
+  folded vocabulary spans 6 dims; T^6 in span: False
+[S5] B on 7 qubits, fold 1 -> T^6, k=3: would give chi(T^(n+5)) <= 3 chi(T^n), exponent 0.3170
+  dim V_T = 24, orbits 895, invariant Lagrangians 405, vocabulary 3240 (11s)
+  folded vocabulary spans 12 dims; T^6 in span: True
+  [S5] k=3: no hit; best residual^2 1.160e-01 (493s)
+[S4xS2] B on 7 qubits, fold 1 -> T^6, k=3: would give chi(T^(n+5)) <= 3 chi(T^n), exponent 0.3170
+  dim V_T = 30, orbits 1399, invariant Lagrangians 1125, vocabulary 9180 (62s)
+  folded vocabulary spans 15 dims; T^6 in span: True
+  [S4xS2] k=3: no hit; best residual^2 2.064e-01 (1520s)
+[S3xS3] B on 7 qubits, fold 1 -> T^6, k=3: would give chi(T^(n+5)) <= 3 chi(T^n), exponent 0.3170
+  dim V_T = 32, orbits 1599, invariant Lagrangians 1215, vocabulary 9720 (41s)
+  folded vocabulary spans 16 dims; T^6 in span: True
+  [S3xS3] k=3: no hit; best residual^2 1.793e-01 (1450s)
+[S4] B on 7 qubits, fold 1 -> T^6, k=3: would give chi(T^(n+5)) <= 3 chi(T^n), exponent 0.3170
+  dim V_T = 40, orbits 2239, invariant Lagrangians 6885, vocabulary 110160 (486s)
+  folded vocabulary spans 20 dims; T^6 in span: True
+  [S4] k=3: no hit; best residual^2 1.160e-01 (12440s)
+[S3xS2] B on 7 qubits, fold 1 -> T^6, k=3: would give chi(T^(n+5)) <= 3 chi(T^n), exponent 0.3170
+  dim V_T = 48, orbits 3199, invariant Lagrangians 19845, vocabulary 320760 (1228s)
+  folded vocabulary spans 24 dims; T^6 in span: True
+  [S3xS2] k=3: no hit; best residual^2 1.160e-01 (25407s)
+[S2xS2xS2] B on 7 qubits, fold 1 -> T^6, k=3: would give chi(T^(n+5)) <= 3 chi(T^n), exponent 0.3170

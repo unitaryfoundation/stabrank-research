@@ -1,0 +1,10 @@
+ seeded from seeds/qpg.bin (9 slots), drop -1, rand 3: initial residual 0.765156
+ chain 0: best residual 0.000000 (recomputed 3.92e-15) after 14226 moves (2s)
+ HIT saved runs/diagf3_c0.bin
+ chain 1: best residual 0.000000 (recomputed 2.89e-15) after 15715 moves (5s)
+ HIT saved runs/diagf3_c1.bin
+ chain 2: best residual 0.000000 (recomputed 2.58e-15) after 12867 moves (7s)
+ HIT saved runs/diagf3_c2.bin
+ chain 3: best residual 0.000000 (recomputed 3.35e-15) after 12554 moves (9s)
+ HIT saved runs/diagf3_c3.bin
+RESULT HB g_8 (cat_9) r=9 real(mu_8): hits 4/4, floor 0.000000, 9s

@@ -1,0 +1,9 @@
+[     0s] |G|=64 dimV^G=3 orbits=6571 cand(<= 12)=16 -> COST 12 (complete, 2 nodes) sizes [4, 8]
+[     1s] |G|=32 dimV^G=3 orbits=10682 cand(<= 12)=16 -> COST 12 (complete, 2 nodes) sizes [4, 8]
+[     1s] |G|=16 dimV^G=7 orbits=22750 cand(<= 12)=2629 -> COST 12 (complete, 4051 nodes) sizes [2, 2, 4, 4]
+[     1s] |G|=32 dimV^G=3 orbits=11014 cand(<= 12)=16 -> COST 12 (complete, 2 nodes) sizes [4, 8]
+[     1s] |G|=16 dimV^G=4 orbits=20992 cand(<= 12)=119 -> COST 12 (complete, 2 nodes) sizes [4, 8]
+[     1s] |G|=32 dimV^G=3 orbits=10682 cand(<= 12)=16 -> COST 12 (complete, 2 nodes) sizes [4, 8]
+[     1s] |G|=32 dimV^G=3 orbits=10774 cand(<= 12)=16 -> COST 12 (complete, 2 nodes) sizes [4, 8]
+[     1s] |G|=32 dimV^G=6 orbits=13142 cand(<= 12)=424 -> COST 12 (complete, 1235 nodes) sizes [2, 2, 4, 4]
+[     1s] finished

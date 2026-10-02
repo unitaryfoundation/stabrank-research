@@ -1,0 +1,11 @@
+m=5 r=4 W={ 2 }: |U|=22 dictionary 1831218 (1.3s)
+  best rel residual 1.642e-02 (2.9s, 1 descents)
+  best rel residual 1.622e-02 (2.9s, 2 descents)
+  best rel residual 1.516e-02 (3.8s, 10 descents)
+  best rel residual 1.356e-02 (4.5s, 12 descents)
+  best rel residual -2.019e-17 (4.6s, 17 descents)
+FOUND rank 4:
+  d = 1 2 1 1 2 2 3 3 2 3 1 2 2 1 2 3 2 3 2 3 2 3
+  d = 1 2 3 3 4 2 3 3 4 3 3 4 4 1 4 3 4 3 4 3 4 1
+  d = 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+  d = 1 0 0 0 0 0 0 0 0 3 0 0 0 0 3 0 0 3 0 3 3 0

@@ -1,0 +1,12 @@
+S_3^3 x 1^0 model for cat_9: vocabulary 29160 rays in dim 64, span rank 64 (0s)
+ chain 0: best residual 0.22278 (24s)
+ chain 1: best residual 0.27945 (47s)
+ chain 2: best residual 0.21511 (70s)
+RESULT b=3 s=0 r=9: hits 0/3, floor 0.21511, 70s
+S_3^3 x 1^0 model for cat_9: vocabulary 29160 rays in dim 64, span rank 64 (0s)
+ chain 0: best residual 0.00000 (17s)
+ HIT [3, 370, 6178, 6561, 11216, 14542, 18416, 21976, 25302, 27056]
+ chain 1: best residual 0.16286 (46s)
+ chain 2: best residual 0.00000 (65s)
+ HIT [372, 374, 4522, 6562, 11216, 18416, 21976, 24805, 25302, 27056]
+RESULT b=3 s=0 r=10: hits 2/3, floor 0.00000, 65s

@@ -1,0 +1,4 @@
+S_3^3 x 1^1 model for cat_10: vocabulary 991440 rays in dim 128, span rank 128 (2s)
+ chain 0: best residual 0.19204 (389s)
+ chain 1: best residual 0.21596 (820s)
+RESULT b=3 s=1 r=10: hits 0/2, floor 0.19204, 820s

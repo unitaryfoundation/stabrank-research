@@ -1,0 +1,6 @@
+ seeded from seeds/qpg.bin (9 slots), drop -1, rand 2: initial residual 0.453185
+ chain 0: best residual 0.387333 (recomputed 3.87e-01) after 20000 moves (3s)
+ chain 1: best residual 0.384006 (recomputed 3.84e-01) after 20000 moves (6s)
+ chain 2: best residual 0.384006 (recomputed 3.84e-01) after 20000 moves (9s)
+ chain 3: best residual 0.365445 (recomputed 3.65e-01) after 20000 moves (12s)
+RESULT HB g_8 (cat_9) r=9 real(mu_8): hits 0/4, floor 0.365445, 12s

@@ -1,0 +1,29 @@
+---
+id: S0070
+aliases: [S0070]
+kind: proposition
+title: flag recursion with mass-based section bounds is capped at alpha >= 2 (route 57)
+status: proved
+date: 2026-09-28
+round: attacks/round23-capture
+uses: [S0041]
+proofs: [attacks/round23-capture/57-target42.md]
+tags: [barrier, exact]
+statement_sha: beb123e168839d62
+---
+
+## Statement
+
+(Cor 2.2) Any flag recursion for the Schur-cube exponent that uses a mass-based hyperplane-section bound is capped at $\alpha\ge2$: the rational-normal-curve cone is $2^s$-divisible, every proper hyperplane section is heavy, yet $h_Q(k)\le(c+1)D_k(L)$. (Prop 3.1) Local richness is insufficient (random sets reach $\alpha=3$). (Prop 3.2) Delsarte / weight counting is capped (concatenated GV+RM codes).
+
+## Description
+
+Barriers for Target 4.2 ([[S0071]]); the best exponent there stayed $\alpha(\gamma)=\min\{3,1+2/(3\gamma)\}$, i.e. $\alpha\ge2$ in the tiling regime. Superseded in importance by the closure lemma [[S0047]], which proves the tiling theorem directly with $\alpha=1$.
+
+## Evidence
+
+`attacks/round23-capture/REPORT.md` (Route 57 hand-back).
+
+## History
+
+- 2026-10-02 card created (backfill of round 23).

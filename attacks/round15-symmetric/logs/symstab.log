@@ -1,0 +1,54 @@
+== 1. classification of S_m-symmetric stabilizer states (brute force over weight functions)
+m=2: 15 symmetric stabilizer rays; all 4-periodic on the interior: True   (0s)
+m=3: 18 symmetric stabilizer rays; all 4-periodic on the interior: True   (0s)
+      support w in {3}  values 0 0 0 1
+      support w in {1,3}  values 0 1 0 1
+      support w in {1,3}  values 0 1 0 -1
+      support w in {0}  values 1 0 0 0
+      support w in {0,3}  values 1 0 0 1
+      support w in {0,3}  values 1 0 0 i
+      support w in {0,3}  values 1 0 0 -1
+      support w in {0,3}  values 1 0 0 -i
+      support w in {0,2}  values 1 0 1 0
+      support w in {0,2}  values 1 0 -1 0
+      support w in {0,1,2,3}  values 1 1 1 1
+      support w in {0,1,2,3}  values 1 1 -1 -1
+      support w in {0,1,2,3}  values 1 i 1 i
+      support w in {0,1,2,3}  values 1 i -1 -i
+      support w in {0,1,2,3}  values 1 -1 1 -1
+      support w in {0,1,2,3}  values 1 -1 -1 1
+      support w in {0,1,2,3}  values 1 -i 1 -i
+      support w in {0,1,2,3}  values 1 -i -1 i
+m=4: 18 symmetric stabilizer rays; all 4-periodic on the interior: True   (0s)
+m=5: 18 symmetric stabilizer rays; all 4-periodic on the interior: True   (0s)
+m=6: 18 symmetric stabilizer rays; all 4-periodic on the interior: True   (0s)
+      support w in {6}  values 0 0 0 0 0 0 1
+      support w in {1,3,5}  values 0 1 0 1 0 1 0
+      support w in {1,3,5}  values 0 1 0 -1 0 1 0
+      support w in {0}  values 1 0 0 0 0 0 0
+      support w in {0,6}  values 1 0 0 0 0 0 1
+      support w in {0,6}  values 1 0 0 0 0 0 i
+      support w in {0,6}  values 1 0 0 0 0 0 -1
+      support w in {0,6}  values 1 0 0 0 0 0 -i
+      support w in {0,2,4,6}  values 1 0 1 0 1 0 1
+      support w in {0,2,4,6}  values 1 0 -1 0 1 0 -1
+      support w in {0,1,2,3,4,5,6}  values 1 1 1 1 1 1 1
+      support w in {0,1,2,3,4,5,6}  values 1 1 -1 -1 1 1 -1
+      support w in {0,1,2,3,4,5,6}  values 1 i 1 i 1 i 1
+      support w in {0,1,2,3,4,5,6}  values 1 i -1 -i 1 i -1
+      support w in {0,1,2,3,4,5,6}  values 1 -1 1 -1 1 -1 1
+      support w in {0,1,2,3,4,5,6}  values 1 -1 -1 1 1 -1 -1
+      support w in {0,1,2,3,4,5,6}  values 1 -i 1 -i 1 -i 1
+      support w in {0,1,2,3,4,5,6}  values 1 -i -1 i 1 -i -1
+m=7: 18 symmetric stabilizer rays; all 4-periodic on the interior: True   (1s)
+m=8: 18 symmetric stabilizer rays; all 4-periodic on the interior: True   (5s)
+
+== 2. span and symmetric rank
+m=2: dim span = 3 of 3;  chi_sym(cat_2) = 1;  chi_sym(T^2) = 2
+m=3: dim span = 4 of 4;  chi_sym(cat_3) = 2;  chi_sym(T^3) = 3
+m=4: dim span = 5 of 5;  chi_sym(cat_4) = 2;  chi_sym(T^4) = 4
+m=5: dim span = 6 of 6;  chi_sym(cat_5) = 3;  chi_sym(T^5) = 6
+m=6: dim span = 6 of 7;  chi_sym(cat_6) = 3;  chi_sym(T^6) = None
+      cat_6 = [1 0 0 0 0 0 -i] + [1 0 1 0 1 0 1] + [1 0 -1 0 1 0 -1]
+m=7: dim span = 6 of 8;  chi_sym(cat_7) = None;  chi_sym(T^7) = None
+m=8: dim span = 6 of 9;  chi_sym(cat_8) = None;  chi_sym(T^8) = None

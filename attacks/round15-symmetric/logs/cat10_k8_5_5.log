@@ -1,0 +1,14 @@
+H = S5xS5, target cat_10, k = 8: dictionary 540, grid dim 36, 30 invariant signed Paulis; dictionary elements without invariant stabiliser: 0   (0s)
+  cheap invariant Paulis: ['+XX', '-XX', '+XY', '-XY', '+YX', '-YX', '+YY', '-YY', '+ZZ']
+  vocabulary after the cheap filter: 36 of 540   (3s)
+  combinations to fix: C(36,6) = 1.95e+06
+    2e+05 / 1.95e+06   (16s)
+    4e+05 / 1.95e+06   (29s)
+    6e+05 / 1.95e+06   (42s)
+    8e+05 / 1.95e+06   (55s)
+    1e+06 / 1.95e+06   (67s)
+    1.2e+06 / 1.95e+06   (79s)
+    1.4e+06 / 1.95e+06   (91s)
+    1.6e+06 / 1.95e+06   (103s)
+    1.8e+06 / 1.95e+06   (114s)
+RESULT: rank_H(cat_10) <= 8 with H = S5xS5: False   [5415 subproblems, 122s]

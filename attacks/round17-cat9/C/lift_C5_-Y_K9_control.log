@@ -1,0 +1,5 @@
+C5 q=-Y K=9: preimage counts per class-q state: min 4 max 4
+ optimal decompositions of P_q cat: 1
+  dec 0 [151, 157, 407, 413, 1565, 1853]: lifts 1.56e+04
+   HIT: [143, 148, 404, 399, 1565, 1853, 4, 1438, 1918] verified True coeffs [(-1+1j), (-1-1j), (-1-1j), (-1+1j), (-0+0.5j), (-0-0.5j), (4-0j), (0.5+0j), (0.5+0j)]
+RESULT C5 q=-Y K=9: 1 optimal decs, 15625 lifts tested, solutions 1  (1149s)

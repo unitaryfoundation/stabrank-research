@@ -1,0 +1,12 @@
+[ctrl8_k6] B on 8 qubits, fold 1, target T^7, k=6: would give chi(T^(n+6)) <= 6 chi(T^n), exponent 0.4308
+[ctrl8_k6] seed 0: err 2.073e-01 (45s)
+[ctrl8_k6] seed 1: err 2.108e-01 (45s)
+[ctrl8_k6] seed 2: err 1.453e-01 (44s)
+[ctrl8_k6] seed 3: err 1.742e-01 (45s)
+[ctrl8_k6] seed 4: err 2.260e-01 (45s)
+[ctrl8_k6] seed 5: err 1.011e-01 (46s)
+[ctrl8_k6] seed 6: err 2.032e-01 (46s)
+[ctrl8_k6] seed 7: err 1.630e-01 (47s)
+[ctrl8_k6] seed 8: err 2.347e-01 (47s)
+[ctrl8_k6] seed 9: err 1.933e-01 (47s)
+[ctrl8_k6] done: 0/10 seeds hit

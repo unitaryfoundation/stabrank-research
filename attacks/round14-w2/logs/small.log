@@ -1,0 +1,4 @@
+w=2 unit rays: 66 on 1 qubit, 3300 on 2 qubits  (0s)
+T^2: is w=2 unit: True;  nec(nu_2 <= 2): True   [nu(T^1) = 1]  (0s)
+T^3: is w=2 unit: False;  nec(nu_2 <= 2): True   [nu(T^2) = 2]  (0s)
+T^4: is w=2 unit: False;  nec(nu_2 <= 2): True   [nu(T^3) = 2]  (0s)

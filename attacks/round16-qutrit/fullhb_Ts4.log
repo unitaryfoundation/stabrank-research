@@ -1,0 +1,9 @@
+fullhb Ts_4 r=9 seed=2 best=0.000e+00 verify=8.699e-16 time=215s
+fullhb Ts_4 r=9 seed=3 best=0.000e+00 verify=8.537e-16 time=240s
+fullhb Ts_4 r=9 seed=1 best=0.000e+00 verify=8.555e-16 time=252s
+fullhb Ts_4 r=8 seed=1 best=5.774e-01 verify=3.333e-01 time=2042s
+fullhb Ts_4 r=8 seed=4 best=5.774e-01 verify=3.333e-01 time=2045s
+fullhb Ts_4 r=8 seed=6 best=5.774e-01 verify=3.333e-01 time=2046s
+fullhb Ts_4 r=8 seed=3 best=5.774e-01 verify=3.333e-01 time=2046s
+fullhb Ts_4 r=8 seed=5 best=5.774e-01 verify=3.333e-01 time=2049s
+fullhb Ts_4 r=8 seed=2 best=5.774e-01 verify=3.333e-01 time=2051s

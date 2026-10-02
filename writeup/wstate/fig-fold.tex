@@ -1,0 +1,86 @@
+% Figure: folding the star. Two panels for n=3.
+% Preamble: \usepackage{tikz} \usetikzlibrary{arrows.meta}
+% Suggested use in main.tex (e.g. right after Lemma lem:xsparse):
+%
+% \begin{figure}[t]
+% \centering
+% \input{fig-fold}
+% \caption{Lemma~\ref{lem:xsparse} for $n=3$. The projector $\Pi_{\epsilon W_{(a,b)}}$
+% averages the values of $g_3$ at $x$ and $x+a$, so it mixes the support of $g_3$
+% (the star at the origin, circles) with its translate by $a$ (the star at $a$,
+% squares). Two stars meet in at most two points. The slice $x_3=0$ (shaded face)
+% keeps the whole original star except $e_3$, which is $g_2$, and exactly one point
+% of the translate, namely $\bar a$. (a) $\abs{\bar a}\ge2$: the stars are disjoint
+% and $\bar a=e_1+e_2$ is a new point. (b) $\bar a=e_1$: the extra point lands on
+% $e_1$, whose coefficient becomes $1+\epsilon\theta$ and may vanish. In both
+% cases the further restriction $x_1=0$ (green edge) removes $e_1$ and $\bar a$
+% and leaves $g_1$ on the remaining coordinate.}
+% \label{fig:fold}
+% \end{figure}
+% Left:  a=(1,1,1), |abar|=2  -- the two stars are disjoint.
+% Right: a=(1,0,1), abar=e_1  -- the two stars meet in two points and the
+%        extra point on the slice lands on e_1, where it may cancel.
+\newcommand{\foldcube}[5]{%
+% #1#2#3 = shift vector a (bits), #4 = coordinate to restrict after the slice (1 or 2), #5 = caption
+\begin{scope}
+  % vertex coordinates: (x1,x2,x3) -> (2.2 x1 + 1.05 x3, 2.2 x2 + 0.85 x3)
+  \foreach \i in {0,1}{\foreach \j in {0,1}{\foreach \k in {0,1}{
+    \coordinate (v\i\j\k) at ({2.2*\i+1.05*\k},{2.2*\j+0.85*\k});}}}
+  % the slice x3=0 (front face)
+  \fill[slicefill] (v000)--(v100)--(v110)--(v010)--cycle;
+  % second restriction: edge {x3=0, x_#2=0}
+  \ifnum#4=1 \draw[cut] (v000)--(v010); \else \draw[cut] (v000)--(v100); \fi
+  % cube edges, hidden ones dashed
+  \draw[hidden] (v000)--(v001) (v001)--(v101) (v001)--(v011);
+  \draw[cubeedge] (v000)--(v100) (v000)--(v010) (v100)--(v110) (v010)--(v110)
+    (v100)--(v101) (v010)--(v011) (v110)--(v111) (v101)--(v111) (v011)--(v111);
+  % the original star: origin and its three neighbours
+  \draw[arm] (v000)--(v100) (v000)--(v010);
+  \draw[arm,dashed] (v000)--(v001);
+  % the shifted star, centred at a
+  \def\Ax{#1}\def\Ay{#2}\def\Az{#3}
+  \pgfmathtruncatemacro{\bx}{1-#1}\pgfmathtruncatemacro{\by}{1-#2}\pgfmathtruncatemacro{\bz}{1-#3}
+  \ifnum\bx\Ay\Az=1 \draw[sarm,dashed] (v\Ax\Ay\Az)--(v\bx\Ay\Az); \else \draw[sarm] (v\Ax\Ay\Az)--(v\bx\Ay\Az); \fi
+  \ifnum\Ax\by\Az=1 \draw[sarm,dashed] (v\Ax\Ay\Az)--(v\Ax\by\Az); \else \draw[sarm] (v\Ax\Ay\Az)--(v\Ax\by\Az); \fi
+  \ifnum\Ax\Ay\bz=1 \draw[sarm,dashed] (v\Ax\Ay\Az)--(v\Ax\Ay\bz); \else \draw[sarm] (v\Ax\Ay\Az)--(v\Ax\Ay\bz); \fi
+  % translation vector
+  \draw[tvec] (v000) -- node[pos=0.55,above left=-1pt,font=\scriptsize,black] {$a$} (v\Ax\Ay\Az);
+  % points of the original star (circles) and of the shifted star (squares)
+  \foreach \p in {000,100,010,001}{\node[pt] at (v\p) {};}
+  \foreach \p in {\Ax\Ay\Az,\bx\Ay\Az,\Ax\by\Az,\Ax\Ay\bz}{\node[spt] at (v\p) {};}
+  % labels
+  \node[lab,below left=1pt] at (v000) {$0$};
+  \node[lab,below right=0pt] at (v100) {$e_1$};
+  \node[lab,above left=0pt] at (v010) {$e_2$};
+  \node[lab,right=2pt] at (v001) {$e_3$};
+  \node[lab,above right=0pt] at (v\Ax\Ay\Az) {$a$};
+  \node[lab,above right=0pt,orange!70!black] at (v\Ax\Ay 0) {$\bar a$};
+  \node[font=\small,anchor=north] at ({1.6},{-0.5}) {#5};
+\end{scope}}
+
+\begin{tikzpicture}[
+  cubeedge/.style={gray!55,thin},
+  hidden/.style={gray!55,thin,dashed},
+  arm/.style={blue!65!black,line width=1.3pt},
+  sarm/.style={orange!85!black,line width=1.3pt},
+  tvec/.style={black!70,densely dotted,-{Stealth[length=4pt]},line width=0.7pt},
+  pt/.style={circle,draw=blue!65!black,fill=blue!65!black,inner sep=0pt,minimum size=6pt},
+  spt/.style={rectangle,draw=orange!85!black,fill=orange!85!black,inner sep=0pt,minimum size=4.2pt},
+  lab/.style={font=\scriptsize,black!75,inner sep=1pt},
+  slicefill/.style={fill=blue!9},
+  cut/.style={green!55!black,line width=5pt,opacity=0.28,line cap=round},
+  ]
+  \begin{scope}[xshift=0cm]
+    \foldcube{1}{1}{1}{1}{(a)\ $a=(1,1,1)$, $\bar a=e_1+e_2$}
+  \end{scope}
+  \begin{scope}[xshift=6.3cm]
+    \foldcube{1}{0}{1}{1}{(b)\ $a=(1,0,1)$, $\bar a=e_1$}
+  \end{scope}
+  % legend
+  \begin{scope}[xshift=0cm,yshift=-1.55cm]
+    \node[pt] at (0.1,0) {}; \node[lab,right=2pt,black] at (0.1,0) {$\supp g_3=\{0,e_1,e_2,e_3\}$};
+    \node[spt] at (3.9,0) {}; \node[lab,right=2pt,black] at (3.9,0) {$\supp g_3+a$};
+    \fill[slicefill] (6.3,-0.13) rectangle (6.7,0.13); \node[lab,right=2pt,black] at (6.7,0) {slice $x_3=0$};
+    \draw[cut] (8.9,0)--(9.4,0); \node[lab,right=2pt,black] at (9.4,0) {second restriction $x_1=0$, leaving $g_1$};
+  \end{scope}
+\end{tikzpicture}

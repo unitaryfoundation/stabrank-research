@@ -1,0 +1,6 @@
+[tuneA] (8,1,6) chains 2 cfg {"cooling_rate": 0.998, "num_iterations_at_temp": 3000}
+[tuneA] seed 0: err 1.011e-01 (208s)
+[tuneA] seed 1: err 2.193e-01 (175s)
+[tuneA] seed 2: err 1.899e-01 (260s)
+[tuneA] seed 3: err 1.011e-01 (273s)
+[tuneA] done: 0/4 hits; min err 1.011e-01; median 1.455e-01

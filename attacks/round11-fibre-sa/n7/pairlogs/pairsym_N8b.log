@@ -1,0 +1,7 @@
+[S5] B on 8 qubits, fold 1 -> T^7, k=5: would give chi(T^(n+6)) <= 5 chi(T^n), exponent 0.3870
+  dim V_T = 48, orbits 3583, invariant Lagrangians 6885, vocabulary 110160 (1276s)
+  folded vocabulary spans 24 dims; T^7 in span: True
+  [S5] k=5: no hit; best residual^2 5.947e-02 (19829s)
+[S4xS2] B on 8 qubits, fold 1 -> T^7, k=5: would give chi(T^(n+6)) <= 5 chi(T^n), exponent 0.3870
+  dim V_T = 60, orbits 5599, invariant Lagrangians 19845, vocabulary 320760 (3015s)
+  folded vocabulary spans 30 dims; T^7 in span: True

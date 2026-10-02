@@ -1,0 +1,12 @@
+ chain 0: best residual 0.000000 (recomputed 1.33e-15) after 391865 moves (43s)
+ HIT saved runs/cplx9_c0.bin
+ chain 1: best residual 0.000000 (recomputed 2.40e-15) after 23385 moves (46s)
+ HIT saved runs/cplx9_c1.bin
+ chain 2: best residual 0.000000 (recomputed 1.88e-15) after 171705 moves (65s)
+ HIT saved runs/cplx9_c2.bin
+ chain 3: best residual 0.000000 (recomputed 1.54e-15) after 432910 moves (111s)
+ HIT saved runs/cplx9_c3.bin
+ chain 4: best residual 0.000000 (recomputed 2.39e-15) after 24468 moves (113s)
+ HIT saved runs/cplx9_c4.bin
+ chain 5: best residual 0.304941 (recomputed 3.05e-01) after 640000 moves (177s)
+RESULT HB g_8 (cat_9) r=9 complex: hits 5/6, floor 0.000000, 177s

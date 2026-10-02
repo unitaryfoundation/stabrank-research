@@ -1,0 +1,160 @@
+[      0s] t=3 k=16 seed=1 dict=29160: greedy residual 0.170092
+[      0s] step 15 kicks 0: residual 0.16256593
+[      0s] step 28 kicks 0: residual 0.16122659
+[      0s] step 43 kicks 0: residual 0.15917404
+[      1s] step 115 kicks 1: residual 0.15910736
+[      1s] step 117 kicks 1: residual 0.15415237
+[      1s] step 128 kicks 1: residual 0.15237395
+[      1s] step 165 kicks 2: residual 0.15171255
+[      1s] step 175 kicks 2: residual 0.14507983
+[      1s] step 231 kicks 3: residual 0.14368437
+[      1s] step 269 kicks 4: residual 0.14339433
+[      1s] step 274 kicks 4: residual 0.10428972
+[      3s]   kick 10 (step 519), best so far 0.10428972
+[      5s]   kick 20 (step 1000), best so far 0.10428972
+[      8s] step 1427 kicks 27: residual 0.10127588
+[      8s]   kick 30 (step 1566), best so far 0.10127588
+[     10s]   kick 40 (step 1953), best so far 0.10127588
+[     13s]   kick 50 (step 2380), best so far 0.10127588
+[     15s]   kick 60 (step 2820), best so far 0.10127588
+[     18s]   kick 70 (step 3314), best so far 0.10127588
+[     19s]   kick 80 (step 3667), best so far 0.10127588
+[     22s]   kick 90 (step 4127), best so far 0.10127588
+[     24s]   kick 100 (step 4564), best so far 0.10127588
+[     26s]   kick 110 (step 4966), best so far 0.10127588
+[     27s] step 5099 kicks 114: residual 0.06684065
+[     28s]   kick 120 (step 5300), best so far 0.06684065
+[     31s]   kick 130 (step 5777), best so far 0.06684065
+[     33s]   kick 140 (step 6223), best so far 0.06684065
+[     35s]   kick 150 (step 6635), best so far 0.06684065
+[     38s]   kick 160 (step 7105), best so far 0.06684065
+[     40s]   kick 170 (step 7521), best so far 0.06684065
+[     42s]   kick 180 (step 7965), best so far 0.06684065
+[     45s]   kick 190 (step 8469), best so far 0.06684065
+[     47s]   kick 200 (step 8914), best so far 0.06684065
+[     49s]   kick 210 (step 9289), best so far 0.06684065
+[     51s]   kick 220 (step 9630), best so far 0.06684065
+[     52s] step 9852 kicks 224: residual 0.06126149
+[     53s] step 9953 kicks 227: residual 0.06083638
+[     53s]   kick 230 (step 10046), best so far 0.06083638
+[     56s]   kick 240 (step 10500), best so far 0.06083638
+[     59s]   kick 250 (step 11063), best so far 0.06083638
+[     61s]   kick 260 (step 11481), best so far 0.06083638
+[     63s]   kick 270 (step 11917), best so far 0.06083638
+[     66s]   kick 280 (step 12304), best so far 0.06083638
+[     68s]   kick 290 (step 12683), best so far 0.06083638
+[     70s]   kick 300 (step 13103), best so far 0.06083638
+[     72s]   kick 310 (step 13457), best so far 0.06083638
+[     74s]   kick 320 (step 13850), best so far 0.06083638
+[     77s]   kick 330 (step 14253), best so far 0.06083638
+[     79s]   kick 340 (step 14626), best so far 0.06083638
+[     81s]   kick 350 (step 15090), best so far 0.06083638
+[     83s]   kick 360 (step 15453), best so far 0.06083638
+[     86s]   kick 370 (step 15884), best so far 0.06083638
+[     88s]   kick 380 (step 16247), best so far 0.06083638
+[     89s] step 16549 kicks 387: residual 0.05779511
+[     90s]   kick 390 (step 16641), best so far 0.05779511
+[     92s] step 17051 kicks 399: residual 0.05154076
+[     92s]   kick 400 (step 17067), best so far 0.05154076
+[     94s]   kick 410 (step 17467), best so far 0.05154076
+[     96s]   kick 420 (step 17861), best so far 0.05154076
+[     99s]   kick 430 (step 18209), best so far 0.05154076
+[    101s]   kick 440 (step 18556), best so far 0.05154076
+[    103s]   kick 450 (step 18914), best so far 0.05154076
+[    105s]   kick 460 (step 19303), best so far 0.05154076
+[    107s]   kick 470 (step 19663), best so far 0.05154076
+[    110s]   kick 480 (step 20110), best so far 0.05154076
+[    112s]   kick 490 (step 20569), best so far 0.05154076
+[    115s]   kick 500 (step 21038), best so far 0.05154076
+[    118s]   kick 510 (step 21532), best so far 0.05154076
+[    120s]   kick 520 (step 21894), best so far 0.05154076
+[    122s]   kick 530 (step 22246), best so far 0.05154076
+[    124s]   kick 540 (step 22649), best so far 0.05154076
+[    127s]   kick 550 (step 23087), best so far 0.05154076
+[    129s]   kick 560 (step 23439), best so far 0.05154076
+[    131s]   kick 570 (step 23822), best so far 0.05154076
+[    133s]   kick 580 (step 24184), best so far 0.05154076
+[    136s]   kick 590 (step 24652), best so far 0.05154076
+[    138s]   kick 600 (step 24993), best so far 0.05154076
+[    141s]   kick 610 (step 25447), best so far 0.05154076
+[    144s]   kick 620 (step 25981), best so far 0.05154076
+[    146s]   kick 630 (step 26358), best so far 0.05154076
+[    148s]   kick 640 (step 26794), best so far 0.05154076
+[    150s]   kick 650 (step 27130), best so far 0.05154076
+[    153s]   kick 660 (step 27534), best so far 0.05154076
+[    155s]   kick 670 (step 27910), best so far 0.05154076
+[    158s]   kick 680 (step 28403), best so far 0.05154076
+[    160s]   kick 690 (step 28748), best so far 0.05154076
+[    162s]   kick 700 (step 29073), best so far 0.05154076
+[    164s]   kick 710 (step 29481), best so far 0.05154076
+[    167s]   kick 720 (step 30011), best so far 0.05154076
+[    170s]   kick 730 (step 30472), best so far 0.05154076
+[    172s]   kick 740 (step 30855), best so far 0.05154076
+[    174s]   kick 750 (step 31253), best so far 0.05154076
+[    177s]   kick 760 (step 31700), best so far 0.05154076
+[    179s]   kick 770 (step 32094), best so far 0.05154076
+[    181s]   kick 780 (step 32494), best so far 0.05154076
+[    184s]   kick 790 (step 32985), best so far 0.05154076
+[    186s]   kick 800 (step 33337), best so far 0.05154076
+[    188s]   kick 810 (step 33740), best so far 0.05154076
+[    191s]   kick 820 (step 34177), best so far 0.05154076
+[    193s]   kick 830 (step 34555), best so far 0.05154076
+[    195s]   kick 840 (step 34981), best so far 0.05154076
+[    198s]   kick 850 (step 35438), best so far 0.05154076
+[    200s]   kick 860 (step 35814), best so far 0.05154076
+[    203s]   kick 870 (step 36256), best so far 0.05154076
+[    206s]   kick 880 (step 36780), best so far 0.05154076
+[    208s]   kick 890 (step 37203), best so far 0.05154076
+[    211s]   kick 900 (step 37670), best so far 0.05154076
+[    213s]   kick 910 (step 38100), best so far 0.05154076
+[    216s]   kick 920 (step 38566), best so far 0.05154076
+[    218s]   kick 930 (step 39098), best so far 0.05154076
+[    221s]   kick 940 (step 39522), best so far 0.05154076
+[    223s]   kick 950 (step 39955), best so far 0.05154076
+[    225s]   kick 960 (step 40375), best so far 0.05154076
+[    228s]   kick 970 (step 40840), best so far 0.05154076
+[    230s]   kick 980 (step 41282), best so far 0.05154076
+[    233s]   kick 990 (step 41755), best so far 0.05154076
+[    235s]   kick 1000 (step 42132), best so far 0.05154076
+[    237s]   kick 1010 (step 42462), best so far 0.05154076
+[    240s]   kick 1020 (step 42957), best so far 0.05154076
+[    242s]   kick 1030 (step 43469), best so far 0.05154076
+[    245s]   kick 1040 (step 43889), best so far 0.05154076
+[    247s]   kick 1050 (step 44287), best so far 0.05154076
+[    250s]   kick 1060 (step 44802), best so far 0.05154076
+[    252s]   kick 1070 (step 45213), best so far 0.05154076
+[    254s]   kick 1080 (step 45564), best so far 0.05154076
+[    256s]   kick 1090 (step 46000), best so far 0.05154076
+[    258s]   kick 1100 (step 46389), best so far 0.05154076
+[    261s]   kick 1110 (step 46804), best so far 0.05154076
+[    263s]   kick 1120 (step 47272), best so far 0.05154076
+[    266s]   kick 1130 (step 47688), best so far 0.05154076
+[    268s]   kick 1140 (step 48061), best so far 0.05154076
+[    270s]   kick 1150 (step 48428), best so far 0.05154076
+[    272s]   kick 1160 (step 48829), best so far 0.05154076
+[    274s]   kick 1170 (step 49215), best so far 0.05154076
+[    276s]   kick 1180 (step 49571), best so far 0.05154076
+[    278s]   kick 1190 (step 49992), best so far 0.05154076
+[    281s]   kick 1200 (step 50436), best so far 0.05154076
+[    283s]   kick 1210 (step 50905), best so far 0.05154076
+[    286s]   kick 1220 (step 51419), best so far 0.05154076
+[    288s]   kick 1230 (step 51828), best so far 0.05154076
+[    291s]   kick 1240 (step 52332), best so far 0.05154076
+[    294s]   kick 1250 (step 52768), best so far 0.05154076
+[    296s]   kick 1260 (step 53233), best so far 0.05154076
+[    299s]   kick 1270 (step 53732), best so far 0.05154076
+[    301s]   kick 1280 (step 54220), best so far 0.05154076
+[    304s]   kick 1290 (step 54662), best so far 0.05154076
+[    306s]   kick 1300 (step 55080), best so far 0.05154076
+[    308s]   kick 1310 (step 55525), best so far 0.05154076
+[    311s]   kick 1320 (step 55899), best so far 0.05154076
+[    313s]   kick 1330 (step 56287), best so far 0.05154076
+[    314s]   kick 1340 (step 56630), best so far 0.05154076
+[    317s]   kick 1350 (step 57045), best so far 0.05154076
+[    319s]   kick 1360 (step 57387), best so far 0.05154076
+[    321s]   kick 1370 (step 57804), best so far 0.05154076
+[    323s]   kick 1380 (step 58215), best so far 0.05154076
+[    325s]   kick 1390 (step 58620), best so far 0.05154076
+[    328s]   kick 1400 (step 59123), best so far 0.05154076
+[    330s]   kick 1410 (step 59604), best so far 0.05154076
+[    332s] done: best residual 5.154e-02, steps 60000, kicks 1418

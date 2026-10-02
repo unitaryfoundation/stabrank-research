@@ -1,18 +1,42 @@
 .DS_Store
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+__pycache__/
+*.pyc
+.venv/
 
 # LaTeX build artifacts
 *.aux
-*.log
+*.fls
+*.fdb_latexmk
 *.out
 *.toc
 *.synctex.gz
-*.fls
-*.fdb_latexmk
+writeup/**/*.log
+writeup/**/build.log
+.claude/settings.local.json
 
-# Python
-__pycache__/
-*.pyc
+# private or bulky: agent transcripts, third-party PDFs, the separate stabrank repo
+attacks/logs/
+attacks/*/logs/readable/
+attacks/*/logs/sync*
+attacks/*/logs/.last_sync
+*.transcript.jsonl
+literature/sources/
+stabrank/
 
-# Background paper (arXiv:2107.10551) — keep local, do not commit
-2107.10551v2.pdf
-progress.log
+# regenerable search data and compiled binaries (exact certificates are .json/.py/.tex)
+*.npy
+*.npz
+*.pkl
+*.bin
+attacks/round10-nonpauli/t7_results/data/
+attacks/round7/data/
+attacks/round13-pairs/cpp/nu_chain
+attacks/round13-pairs/cpp/nu_exact
+attacks/round13-pairs/cpp/nu_exact2
+attacks/round13-pairs/cpp/nu_exact3
+
+# generated handoff bundle (regenerate with: uv run python ledger/build.py --handoff ledger/handoff)
+ledger/handoff/

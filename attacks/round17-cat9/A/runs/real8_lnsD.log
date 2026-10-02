@@ -1,0 +1,13 @@
+ chain 0: best residual 0.415902 (recomputed 4.16e-01) after 640000 moves (69s)
+ chain 1: best residual 0.236115 (recomputed 2.36e-01) after 640000 moves (136s)
+ chain 2: best residual 0.415902 (recomputed 4.16e-01) after 640000 moves (204s)
+ chain 3: best residual 0.415902 (recomputed 4.16e-01) after 640000 moves (271s)
+ chain 4: best residual 0.415902 (recomputed 4.16e-01) after 640000 moves (339s)
+ chain 5: best residual 0.415902 (recomputed 4.16e-01) after 640000 moves (406s)
+ chain 6: best residual 0.236650 (recomputed 2.37e-01) after 640000 moves (474s)
+ chain 7: best residual 0.415902 (recomputed 4.16e-01) after 640000 moves (541s)
+ chain 8: best residual 0.415902 (recomputed 4.16e-01) after 640000 moves (609s)
+ chain 9: best residual 0.233078 (recomputed 2.33e-01) after 640000 moves (676s)
+ chain 10: best residual 0.415902 (recomputed 4.16e-01) after 640000 moves (742s)
+ chain 11: best residual 0.233078 (recomputed 2.33e-01) after 640000 moves (808s)
+RESULT HB g_8 (cat_9) r=8 real(mu_8): hits 0/12, floor 0.233078, 808s

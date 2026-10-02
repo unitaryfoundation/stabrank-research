@@ -1,0 +1,36 @@
+[g_8 r=8 +ZZZIIIII prod ] |A|=0.7071 factors [[0, 1], [2, 3, 4, 5, 6]] ranks [2, 3] p=6 k=2
+[g_8 r=8 +ZZZIIIII prod ]  factor [0, 1]: 13 distinct rank-2 decompositions (0s)
+[g_8 r=8 +ZZZIIIII prod ]  factor [2, 3, 4, 5, 6]: 15 distinct rank-3 decompositions (5s)
+[g_8 r=8 +ZZZIIIII prod ] 24 decompositions of A, lifting with 2 chains x 100000 moves
+[g_8 r=8 +ZZZIIIII prod ]  4/48 chains, hits 0, min resid 0.4022 (116s)
+[g_8 r=8 +ZZZIIIII prod ]  8/48 chains, hits 0, min resid 0.4022 (176s)
+[g_8 r=8 +ZZZIIIII prod ]  12/48 chains, hits 0, min resid 0.2282 (237s)
+[g_8 r=8 +ZZZIIIII prod ]  16/48 chains, hits 0, min resid 0.2282 (346s)
+[g_8 r=8 +ZZZIIIII prod ]  20/48 chains, hits 0, min resid 0.2282 (396s)
+[g_8 r=8 +ZZZIIIII prod ]  24/48 chains, hits 0, min resid 0.2282 (446s)
+[g_8 r=8 +ZZZIIIII prod ]  28/48 chains, hits 0, min resid 0.2282 (535s)
+[g_8 r=8 +ZZZIIIII prod ]  32/48 chains, hits 0, min resid 0.2282 (580s)
+[g_8 r=8 +ZZZIIIII prod ]  36/48 chains, hits 0, min resid 0.2282 (626s)
+[g_8 r=8 +ZZZIIIII prod ]  40/48 chains, hits 0, min resid 0.2282 (713s)
+[g_8 r=8 +ZZZIIIII prod ]  44/48 chains, hits 0, min resid 0.2282 (762s)
+[g_8 r=8 +ZZZIIIII prod ]  48/48 chains, hits 0, min resid 0.2282 (818s)
+[g_8 r=8 +ZZZIIIII prod ] RESULT 0/24 decs lift, 0 verified hits in 48 chains; floor [0.2282 0.2282 0.2282 0.2282 0.2282]; 818s
+[g_8 r=8 +ZZZZIIII prod ] |A|=0.7071 factors [[0, 1, 2], [3, 4, 5, 6]] ranks [2, 3] p=6 k=2
+[g_8 r=8 +ZZZZIIII prod ]  factor [0, 1, 2]: 13 distinct rank-2 decompositions (0s)
+[g_8 r=8 +ZZZZIIII prod ]  factor [3, 4, 5, 6]: 15 distinct rank-3 decompositions (3s)
+[g_8 r=8 +ZZZZIIII prod ] 24 decompositions of A, lifting with 2 chains x 100000 moves
+[g_8 r=8 +ZZZZIIII prod ]  4/48 chains, hits 0, min resid 0.4022 (117s)
+[g_8 r=8 +ZZZZIIII prod ]  8/48 chains, hits 0, min resid 0.4022 (175s)
+[g_8 r=8 +ZZZZIIII prod ]  12/48 chains, hits 0, min resid 0.4022 (235s)
+[g_8 r=8 +ZZZZIIII prod ]  16/48 chains, hits 0, min resid 0.2282 (353s)
+[g_8 r=8 +ZZZZIIII prod ]  20/48 chains, hits 0, min resid 0.2282 (409s)
+[g_8 r=8 +ZZZZIIII prod ]  24/48 chains, hits 0, min resid 0.2282 (465s)
+[g_8 r=8 +ZZZZIIII prod ]  28/48 chains, hits 0, min resid 0.2282 (576s)
+[g_8 r=8 +ZZZZIIII prod ]  32/48 chains, hits 0, min resid 0.2282 (633s)
+[g_8 r=8 +ZZZZIIII prod ]  36/48 chains, hits 0, min resid 0.2282 (690s)
+[g_8 r=8 +ZZZZIIII prod ]  40/48 chains, hits 0, min resid 0.2282 (807s)
+[g_8 r=8 +ZZZZIIII prod ]  44/48 chains, hits 0, min resid 0.2282 (867s)
+[g_8 r=8 +ZZZZIIII prod ]  48/48 chains, hits 0, min resid 0.2282 (924s)
+[g_8 r=8 +ZZZZIIII prod ] RESULT 0/24 decs lift, 0 verified hits in 48 chains; floor [0.2282 0.2282 0.2282 0.2282 0.2282]; 924s
+[g_8 r=8 -XXIIIIII prod ] |A|=0.5000 factors [[0], [1, 2, 3, 4, 5, 6]] ranks [1, 6] p=6 k=2
+[g_8 r=8 -XXIIIIII prod ]  factor [0]: 1 distinct rank-1 decompositions (0s)

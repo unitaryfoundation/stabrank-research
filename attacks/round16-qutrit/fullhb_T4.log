@@ -1,0 +1,5 @@
+fullhb T_4 r=8 seed=1 best=2.746e-01 verify=2.746e-01 time=1312s
+fullhb T_4 r=8 seed=2 best=2.746e-01 verify=2.746e-01 time=1313s
+fullhb T_4 r=8 seed=3 best=2.746e-01 verify=2.746e-01 time=1317s
+fullhb T_4 r=9 seed=2 best=2.728e-01 verify=2.728e-01 time=1552s
+fullhb T_4 r=9 seed=1 best=2.282e-01 verify=2.282e-01 time=1559s

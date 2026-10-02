@@ -1,0 +1,22 @@
+self-test ok (1290240 group elements)
+nu(T^7) <= 5: exact cheapness of the 42 classes (nu(projection) <= 4)
+  [m=6 k=4] cheap 88, vocabulary 0 (0 singletons), v1 reps 0 (68s)
+class -IIXXXXX (orbit 672, |Stab| 1920): nu(projection) <= 4: false   [68s]
+       68,49 real        64,77 user         0,47 sys
+            95272960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6233  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              129700  involuntary context switches
+       1322018623895  instructions retired
+        229238203665  cycles elapsed
+            94847384  peak memory footprint

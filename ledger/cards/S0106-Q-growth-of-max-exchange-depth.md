@@ -1,0 +1,33 @@
+---
+id: S0106
+aliases: [S0106]
+kind: question
+title: growth of sup{a_max(V) : dim V = M} over stabilizer-spanned spaces: log M, M^theta, or M?
+status: stated
+priority: high
+date: 2026-10-02
+round: attacks/round25-exchange
+uses: [S0100, S0103, S0105]
+related: [S0057, S0107]
+proofs: []
+referees: []
+superseded_by:
+tags: [exact, 2-adic, exchange, open]
+statement_sha: d16ed71bb925cf4f
+---
+
+## Statement
+
+Determine the growth of $A(M)=\sup\{a_{\max}(V):\ V\ \text{stabilizer-spanned},\ \dim V=M\}$, i.e. of the largest exchange-minimal depth of an integral vector in an $M$-dimensional stabilizer span. Known: $\log_2M\le A(M)\le M\log_2M$. Equivalently: how divisible can a vector $\phi\in R^{2^n}$ be against every stabilizer state of an $M$-dimensional stabilizer span while being a unit against one of its integral vectors?
+
+## Description
+
+The universal form of the exchange question. A super-logarithmic example must be lattice-rigid, non-tower, and have the profile of [[S0107]]; rigid spans (route 02) are the extreme case. Includes as a sub-question the exchange depth of Kerdock/MUB clusters on one flat (route file Question 4.7).
+
+## Evidence
+
+`attacks/round25-exchange/01-basis-exchange.md` Question 2.4, §3.
+
+## History
+
+- 2026-10-02 created in round 25 by agent 01.

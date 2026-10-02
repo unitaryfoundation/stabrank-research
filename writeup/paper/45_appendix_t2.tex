@@ -1,0 +1,50 @@
+\appendix
+\section{Linearly dependent triples, and two coset families with pairing intersection}\label{app:t2}
+
+Let $n=2m$ and $M=\{(u,u):u\in\F_2^m\}$. The cosets of $M$ are $\{(u,u+w)\}$, $w\in\F_2^m$, and on the $w$-th coset
+\[
+\phi_w(u):=e\big(P(u,u+w)\big)=\omega^{\abs w}\,i^{\abs{u*\bar w}},\qquad\bar w:=w+\bone,
+\]
+since $\abs{(u,u+w)}=\abs w+2\abs{u*\bar w}$. A \emph{$t=2$ coset-family decomposition with pairing intersection} is $e(P)=G_1+G_2$ with $G_i$ $L_i$-cosetwise stabilizer for $L_i=M\oplus\{(0,w):w\in W_i\}$, $W_1\oplus W_2=\F_2^m$; it has $2^{\dim W_2}+2^{\dim W_1}$ terms and would give $\chi(\lvert T\rangle^{\otimes n})\le2^{n/4+1}$ if $\dim W_1=\dim W_2=m/2$ were possible. Denote by $\psi_{w_2}$ the phase of $G_1$ on the $L_1$-coset indexed by $w_2\in W_2$ (coordinates $(u,w_1)$, $w_1\in W_1$) and by $\rho_{w_1}$ the phase of $G_2$ on the $L_2$-coset indexed by $w_1$.
+
+\begin{lemma}[linearly dependent full-support triples]\label{lem:triples}
+Let $\phi,\psi,\rho$ be quadratic phases on $\F_2^m$ with $\phi=c\psi+d\rho$, $c,d\ne0$, $\phi\not\propto\psi$. Then there are a linear form $\ell$ on $\F_2^m$ and distinct $a,a'\in\{1,2,3\}$ with
+\[
+\psi\propto\phi\cdot e\big(\tfrac a4\iota(\ell)\big),\qquad\rho\propto\phi\cdot e\big(\tfrac{a'}4\iota(\ell)\big).
+\]
+\end{lemma}
+\begin{proof}
+Multiplying by $\overline{e(Q_\psi)}$: $e(Q_\phi-Q_\psi)=c+d\,e(Q_\rho-Q_\psi)$. The left side is unimodular, so $e(R)$, $R:=Q_\rho-Q_\psi$, takes at most two values (a circle of radius $\abs d$ about $c\ne0$ meets the unit circle in at most two points). A two-valued nonclassical quadratic is $r_0+\delta\bone_S$ with $\delta\in\{\tfrac14,\tfrac12,\tfrac34\}$. If $\delta=\pm\tfrac14$, then $\tfrac14\iota(\bone_S)$ has degree $\deg\bone_S+1\le2$, so $\bone_S$ is affine and $R=r_0+\tfrac a4\iota(\ell)$. If $\delta=\tfrac12$, $R=r_0+\tfrac12q$ with $q$ a classical quadratic; then $R':=Q_\phi-Q_\psi$ is two-valued with the same level sets $\{q=0\},\{q=1\}$, hence $R'=r_0'+\tfrac12q$ unless $q$ is affine (the previous case), and then $\phi\propto\rho$, trivial. In the case $R=r_0+\tfrac a4\iota(\ell)$, $R'$ has level sets $\{\ell=0\},\{\ell=1\}$, so $R'=r_0'+\tfrac{a'}4\iota(\ell)$ with $a'\ne0$ (else $\phi\propto\psi$) and $a'\ne a$ (else $\phi\propto\rho$). Relative to $\phi$, $Q_\psi=Q_\phi-R'$ and $Q_\rho=Q_\phi-R'+R$.
+\end{proof}
+
+\begin{theorem}\label{thm:t2}
+If $e(P)=G_1+G_2$ is a $t=2$ coset-family decomposition with $L_1\cap L_2=M$ the pairing subspace, then $\dim W_1\le1$ and $\dim W_2\le1$. Hence no such decomposition exists for $n\ge6$, and for every $n$ such a decomposition has at least $2^{m-1}+2$ terms.
+\end{theorem}
+\begin{proof}
+\emph{Step 1.} For each $w=w_1+w_2$: $\phi_w=c_{w_2}\psi_{w_2}\rvert_w+d_{w_1}\rho_{w_1}\rvert_w$, and the restrictions are quadratic phases on $\F_2^m$. By Lemma~\ref{lem:triples}, together with the degenerate cases ($c_{w_2}=0$, $d_{w_1}=0$, or a proportionality), for every $w$ there are $\alpha_w,\beta_w\in\Z_4$ and $\ell_w\in\F_2^m$ with
+\[
+\psi_{w_2}\rvert_w\propto\phi_w\,e\big(\tfrac{\alpha_w}4\iota(\ip{\ell_w}u)\big),\qquad\rho_{w_1}\rvert_w\propto\phi_w\,e\big(\tfrac{\beta_w}4\iota(\ip{\ell_w}u)\big)
+\]
+whenever the corresponding coefficient is nonzero.
+
+\emph{Step 2.} Fix $w_2$ with $c_{w_2}\ne0$. On its $L_1$-coset, identified with $\F_2^m\times W_1$, $\psi_{w_2}=e(\Psi)$ with
+\[
+\Psi(u,w_1)=\kappa(w_1)+\frac{\abs w}8+\frac14\abs{u*\bar w}+\frac{\alpha_w}4\iota\big(\ip{\ell_w}u\big),\qquad w=w_1+w_2,
+\]
+for some function $\kappa$ of $w_1$ alone, and $\Psi$ must be a nonclassical polynomial of degree $\le2$ in $(u,w_1)$. Terms depending on $w_1$ alone impose no constraint. Expand the $u$-dependent part in binary digits. By Lucas' theorem, $\frac14N=\frac14\iota(N\bmod2)+\frac12\binom N2$ modulo $1$, so
+\[
+\frac14\abs{u*\bar w}=\frac14\iota\big(\ip u{\bar w}\big)+\frac12e_2(u*\bar w),\qquad e_2(z):=\sum_{j<k}z_jz_k\bmod2.
+\]
+A function into $\tfrac14\Z/\Z$ is uniquely $\tfrac14\iota(g_1)+\tfrac12g_0$ with Boolean digits $g_1,g_0$, and it has degree $\le2$ iff $\deg g_1\le1$ and $\deg g_0\le2$; adding $\tfrac14$-digits produces a carry, $\tfrac14\iota(a)+\tfrac14\iota(b)=\tfrac14\iota(a\oplus b)+\tfrac12ab$. With $\lambda_w:=[\alpha_w\text{ odd}]\cdot\ell_w$ the digits of the $u$-part of $\Psi$ are
+\[
+g_1=\ip u{\bar w+\lambda_w},\qquad g_0=e_2(u*\bar w)\oplus\ip u{\bar w}\ip u{\lambda_w}\oplus[\alpha_w\in\{2,3\}]\ip u{\ell_w}.
+\]
+The condition $\deg g_1\le1$ in $(u,w_1)$ forces the bilinear part of $\ip u{w_1+\lambda_{w_1+w_2}}$ to vanish, i.e.\ $\lambda_{w_1+w_2}=w_1+\lambda'$ for a vector $\lambda'$ depending only on $w_2$. Now write $w_1=\sum_iy_iv^{(i)}$ in a basis of $W_1$ and expand $g_0$ as a multilinear polynomial in $(u,y)$. From $e_2(u*\bar w)=\sum_{j<k}u_ju_k(\bar w_{2,j}+(w_1)_j)(\bar w_{2,k}+(w_1)_k)$ it contains the degree-$4$ monomials $u_ju_ky_iy_{i'}$ ($i<i'$) with coefficient $v^{(i)}_jv^{(i')}_k+v^{(i')}_jv^{(i)}_k$. The carry term $\ip u{\bar w}\ip u{w_1+\lambda'}$ reduces to $\ip u{w_1}^2=\ip u{w_1}$ plus terms containing at most one factor from $w_1$, hence contributes no monomial $u_ju_ky_iy_{i'}$; the last term of $g_0$ is linear in $u$. Therefore $\deg g_0\le2$ forces $v^{(i)}_jv^{(i')}_k=v^{(i')}_jv^{(i)}_k$ for all $j\ne k$ and $i\ne i'$: every pair of vectors of $W_1$ has all $2\times2$ minors zero, hence is linearly dependent over $\F_2$, so $\dim W_1\le1$.
+
+\emph{Step 3.} Some $d_{w_1}\ne0$: otherwise $e(P)=G_1$ would be a single quadratic phase on cosets of dimension $>n/2$ (if $W_1\ne0$), impossible by Theorem~\ref{thm:structure}. The argument of Step 2 applied to $\rho_{w_1}$ on $\F_2^m\times W_2$ gives $\dim W_2\le1$. Hence $m=\dim W_1+\dim W_2\le2$.
+\end{proof}
+
+\begin{remark}
+An exhaustive computer search (each coset phase restricted to the pairing cosets must be an $\ell$-rotation of $\phi_w$, which leaves at most $32$ candidates per coset) finds no such decomposition for $n=4$ either, and for $n=6$ no candidate phase at all on the cosets carrying a $2$-dimensional $W_i$. Not covered by Theorem~\ref{thm:t2}: intersections $M$ that are not the pairing subspace but still have $\fr(a+M)\le2$ on every coset, and $t\ge3$.
+\end{remark}
+

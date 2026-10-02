@@ -1,0 +1,576 @@
+#!/usr/bin/env python3
+"""
+Ledger builder (standard library only).
+
+    uv run python ledger/build.py
+
+Reads every ledger/cards/*.md, validates it, seals the "## Statement" section
+of new cards (writes statement_sha into the frontmatter), computes the
+*effective* status of every card from the dependency DAG, and regenerates
+
+    ledger/INDEX.md     one row per card, declared vs effective status
+    ledger/FRONTIER.md  errors, tainted cards, what is ready to attack, what
+                        awaits a referee
+    ledger/GRAPH.md     the DAG as a Mermaid diagram (renders in Obsidian)
+    ledger/graph.dot    the same for Graphviz
+
+Exit status is 1 when any error was found.  Never edit the generated files.
+"""
+import datetime
+import hashlib
+import re
+import shutil
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+CARDS = ROOT / "cards"
+REPO = ROOT.parent
+
+KINDS = {"definition", "lemma", "proposition", "theorem", "computation",
+         "conjecture", "question"}
+OPEN_KINDS = {"conjecture", "question"}
+STATUSES = ["refuted", "deprecated", "stated", "claimed", "proved", "refereed"]
+RANK = {s: i for i, s in enumerate(STATUSES)}
+SETTLED = RANK["proved"]
+REQUIRED = ["id", "kind", "title", "status", "uses"]
+PRIORITIES = ["goal", "high", "normal", "parked"]   # parked = kept, but never offered as frontier
+ID_RE = re.compile(r"^S\d{4}$")
+EXTERNAL_PREFIXES = ("literature:", "memory:", "user:", "http://", "https://")
+
+# --------------------------------------------------------------------------
+# frontmatter (YAML subset: scalars, [a, b] lists, "- item" block lists)
+# --------------------------------------------------------------------------
+
+
+def clean(v):
+    v = v.strip()
+    if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+        v = v[1:-1]
+    return v
+
+
+def split_inline_list(inner):
+    """Split 'a, "b, c", d' on commas outside quotes."""
+    items, cur, quote = [], "", None
+    for ch in inner:
+        if quote:
+            cur += ch
+            if ch == quote:
+                quote = None
+        elif ch in "\"'":
+            quote = ch
+            cur += ch
+        elif ch == ",":
+            items.append(cur)
+            cur = ""
+        else:
+            cur += ch
+    items.append(cur)
+    return [clean(x) for x in items if x.strip()]
+
+
+def parse_front(text):
+    m = re.match(r"\A---\r?\n(.*?)\r?\n---\r?\n(.*)\Z", text, re.S)
+    if not m:
+        return None, text
+    fm, key = {}, None
+    for line in m.group(1).splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if line[0] in " \t" and line.strip().startswith("- ") and key is not None:
+            if not isinstance(fm.get(key), list):
+                fm[key] = [] if fm.get(key) in (None, "") else [fm[key]]
+            fm[key].append(clean(line.strip()[2:]))
+            continue
+        k, sep, v = line.partition(":")
+        if not sep:
+            continue
+        key, v = k.strip(), v.strip()
+        if v == "":
+            fm[key] = []
+        elif v.startswith("[") and v.endswith("]"):
+            inner = v[1:-1].strip()
+            fm[key] = split_inline_list(inner) if inner else []
+        else:
+            fm[key] = clean(v)
+    return fm, m.group(2)
+
+
+def as_list(v):
+    if v is None:
+        return []
+    return v if isinstance(v, list) else [v]
+
+
+def as_str(v):
+    if v is None:
+        return ""
+    if isinstance(v, list):
+        return v[0] if v else ""
+    return v
+
+
+def section(body, name):
+    m = re.search(r"^## " + re.escape(name) + r"[ \t]*\r?\n(.*?)(?=^## |\Z)",
+                  body, re.S | re.M)
+    return m.group(1) if m else None
+
+
+def statement_hash(s):
+    return hashlib.sha256(" ".join(s.split()).encode()).hexdigest()[:16]
+
+
+def seal(path, text, h):
+    """Insert statement_sha into the frontmatter (first build of a card)."""
+    new = re.sub(r"\A(---\r?\n.*?)(\r?\n---\r?\n)",
+                 lambda m: m.group(1) + "\nstatement_sha: " + h + m.group(2),
+                 text, count=1, flags=re.S)
+    path.write_text(new, encoding="utf-8")
+
+
+# --------------------------------------------------------------------------
+# loading and validation
+# --------------------------------------------------------------------------
+
+
+def load_cards():
+    cards, errors, warnings, sealed = {}, [], [], []
+    for p in sorted(CARDS.glob("*.md")):
+        text = p.read_text(encoding="utf-8")
+        rel = p.relative_to(REPO).as_posix()
+        fm, body = parse_front(text)
+        if fm is None:
+            errors.append(f"{rel}: no YAML frontmatter")
+            continue
+        for k in REQUIRED:
+            if k not in fm:
+                errors.append(f"{rel}: missing field '{k}'")
+        cid = as_str(fm.get("id"))
+        if not ID_RE.match(cid):
+            errors.append(f"{rel}: bad id '{cid}' (want S0000 form)")
+            continue
+        if cid in cards:
+            errors.append(f"{rel}: duplicate id {cid} (also {cards[cid]['file']})")
+            continue
+        if not (p.name.startswith(cid + "-") or p.name == cid + ".md"):
+            errors.append(f"{rel}: filename must start with '{cid}-'")
+        kind, status = as_str(fm.get("kind")), as_str(fm.get("status"))
+        if kind not in KINDS:
+            errors.append(f"{rel}: unknown kind '{kind}'")
+        if status not in RANK:
+            errors.append(f"{rel}: unknown status '{status}'")
+        stmt = section(body, "Statement")
+        if stmt is None or not stmt.strip():
+            errors.append(f"{rel}: no '## Statement' section")
+            stmt = ""
+        h = statement_hash(stmt)
+        old = as_str(fm.get("statement_sha"))
+        if old and old != h:
+            errors.append(f"{rel}: STATEMENT EDITED after sealing (sha {old} -> {h}). "
+                          "Statements are immutable: revert the edit, or deprecate "
+                          "this card and create a new one.")
+        elif not old and stmt.strip():
+            seal(p, text, h)
+            sealed.append(cid)
+        if status == "deprecated" and not as_str(fm.get("superseded_by")):
+            errors.append(f"{rel}: deprecated without superseded_by")
+        if status in ("proved", "refereed") and kind != "definition" \
+                and not as_list(fm.get("proofs")):
+            errors.append(f"{rel}: status {status} but no 'proofs' pointer")
+        if status == "refereed" and kind != "definition" \
+                and not as_list(fm.get("referees")):
+            errors.append(f"{rel}: status refereed but no 'referees' pointer")
+        if kind in OPEN_KINDS and status in ("proved", "refereed"):
+            errors.append(f"{rel}: a {kind} cannot be {status}; make a theorem card")
+        for ptr in as_list(fm.get("proofs")) + as_list(fm.get("referees")):
+            if ptr.startswith(EXTERNAL_PREFIXES):
+                continue
+            target = REPO / ptr.split("#", 1)[0]
+            if not target.exists():
+                warnings.append(f"{rel}: pointer not found on disk: {ptr}")
+        priority = as_str(fm.get("priority")) or "normal"
+        if priority not in PRIORITIES:
+            errors.append(f"{rel}: unknown priority '{priority}' (want {'/'.join(PRIORITIES)})")
+        cards[cid] = dict(
+            id=cid, file=rel, stem=p.stem, fm=fm, kind=kind, status=status, priority=priority,
+            title=as_str(fm.get("title")), uses=as_list(fm.get("uses")),
+            related=as_list(fm.get("related")), round=as_str(fm.get("round")),
+            date=as_str(fm.get("date")), superseded_by=as_str(fm.get("superseded_by")),
+            tags=as_list(fm.get("tags")))
+    for c in cards.values():
+        for d in c["uses"] + c["related"]:
+            if d not in cards:
+                errors.append(f"{c['file']}: references unknown card {d}")
+        if c["superseded_by"] and c["superseded_by"] not in cards:
+            errors.append(f"{c['file']}: superseded_by unknown card {c['superseded_by']}")
+        if c["id"] in c["uses"]:
+            errors.append(f"{c['file']}: uses itself")
+    return cards, errors, warnings, sealed
+
+
+# --------------------------------------------------------------------------
+# effective status
+# --------------------------------------------------------------------------
+# A card's effective status is the weakest link of its dependency chain:
+#   refuted / deprecated           -> itself
+#   any dependency refuted/deprecated/tainted/in a cycle -> "tainted"
+#   definition                     -> refereed (no proof to check)
+#   conjecture / question          -> "open"
+#   theorem-kinds                  -> min(own status, dependencies), where a
+#                                     dependency that is "open" counts as stated
+BAD = {"refuted", "deprecated", "tainted", "cycle"}
+
+
+def rank_of(label):
+    return RANK.get(label, RANK["stated"])
+
+
+def compute_effective(cards, errors):
+    eff = {}
+
+    def visit(cid, stack):
+        if cid in eff:
+            return eff[cid]
+        if cid in stack:
+            errors.append("cycle: " + " -> ".join(stack[stack.index(cid):] + [cid]))
+            return ("cycle", cid)
+        c = cards[cid]
+        if c["status"] in ("refuted", "deprecated"):
+            eff[cid] = (c["status"], cid)
+            return eff[cid]
+        stack.append(cid)
+        if c["kind"] == "definition":
+            label = "refereed"
+        elif c["kind"] in OPEN_KINDS:
+            label = "open"
+        else:
+            label = c["status"]
+        link = cid
+        for d in c["uses"]:
+            if d not in cards:
+                continue
+            dl, dlink = visit(d, stack)
+            if dl in BAD:
+                label, link = "tainted", (d if dl == "cycle" else dlink)
+                break
+            if label == "open":
+                continue
+            if rank_of(dl) < rank_of(label):
+                label, link = ("stated" if dl == "open" else dl), dlink
+        stack.pop()
+        eff[cid] = (label, link)
+        return eff[cid]
+
+    for cid in cards:
+        visit(cid, [])
+    return eff
+
+
+# --------------------------------------------------------------------------
+# reports
+# --------------------------------------------------------------------------
+
+
+def wl(c):
+    """Obsidian wikilink to a card, displayed as its id."""
+    return f"[[{c['stem']}|{c['id']}]]"
+
+
+def header(title):
+    today = datetime.date.today().isoformat()
+    return (f"# {title}\n\n_Generated by `ledger/build.py` on {today}. "
+            "Do not edit; edit the cards in `ledger/cards/` and rebuild._\n\n")
+
+
+def write_index(cards, eff):
+    out = [header("Ledger index")]
+    counts = {}
+    for cid in cards:
+        counts[eff[cid][0]] = counts.get(eff[cid][0], 0) + 1
+    out.append(f"{len(cards)} cards. Effective status: " +
+               ", ".join(f"{k} {v}" for k, v in sorted(counts.items())) + ".\n\n")
+    out.append("| id | kind | title | declared | effective | priority | weakest link | uses | where |\n")
+    out.append("|---|---|---|---|---|---|---|---|---|\n")
+    for cid, c in cards.items():
+        label, link = eff[cid]
+        weak = "" if link == cid else wl(cards[link])
+        uses = " ".join(wl(cards[d]) for d in c["uses"] if d in cards)
+        pri = "" if c["priority"] == "normal" else c["priority"]
+        out.append(f"| {wl(c)} | {c['kind']} | {c['title']} | {c['status']} | "
+                   f"**{label}** | {pri} | {weak} | {uses} | `{c['round']}` |\n")
+    (ROOT / "INDEX.md").write_text("".join(out), encoding="utf-8")
+
+
+def write_frontier(cards, eff, errors, warnings):
+    out = [header("Frontier")]
+
+    def block(title, items, note=""):
+        out.append(f"## {title}\n\n")
+        if note:
+            out.append(note + "\n\n")
+        if not items:
+            out.append("_none_\n\n")
+        else:
+            out.extend(f"- {it}\n" for it in items)
+            out.append("\n")
+
+    def row(c, extra=""):
+        s = f"{wl(c)} **{c['title']}** ({c['kind']}, `{c['round']}`)"
+        return s + (f" — {extra}" if extra else "")
+
+    block("Errors", errors,
+          "Fix these before trusting anything below.") if errors else None
+    if warnings:
+        block("Warnings", warnings)
+
+    tainted = [row(c, f"weakest link {wl(cards[eff[cid][1]])} is {eff[eff[cid][1]][0] if eff[cid][1] in eff else '?'}")
+               for cid, c in cards.items() if eff[cid][0] == "tainted"]
+    block("Tainted: depends on something refuted or deprecated", tainted,
+          "Repair the chain (new card for the dependency) or deprecate these.")
+
+    def deps_settled(c):
+        return all(d in cards and eff[d][0] not in BAD and
+                   (eff[d][0] == "refereed" or rank_of(eff[d][0]) >= SETTLED)
+                   for d in c["uses"])
+
+    order = {p: i for i, p in enumerate(PRIORITIES)}
+    ready = [row(c, f"priority {c['priority']}")
+             for cid, c in sorted(cards.items(), key=lambda kv: order[kv[1]["priority"]])
+             if c["kind"] in OPEN_KINDS and c["status"] == "stated" and deps_settled(c)
+             and c["priority"] != "parked"]
+    block("Ready to attack: open conjectures and questions whose dependencies are settled", ready,
+          "Sorted by priority (goal, high, normal). Parked cards are listed at the end.")
+
+    blocked = []
+    for cid, c in cards.items():
+        if c["kind"] in OPEN_KINDS and c["status"] == "stated" and not deps_settled(c) \
+                and eff[cid][0] != "tainted" and c["priority"] != "parked":
+            weak = [wl(cards[d]) + f" ({eff[d][0]})" for d in c["uses"]
+                    if d in cards and not (eff[d][0] == "refereed" or rank_of(eff[d][0]) >= SETTLED)]
+            blocked.append(row(c, "waiting on " + ", ".join(weak)))
+    block("Open but blocked: a dependency is itself unsettled", blocked)
+
+    sorry = [row(c) for cid, c in cards.items()
+             if c["kind"] not in OPEN_KINDS and c["kind"] != "definition"
+             and c["status"] == "stated"]
+    block("Statements without a proof (the `sorry` list)", sorry,
+          "Theorem-kind cards whose proof has not been attached.")
+
+    claimed = [row(c) for cid, c in cards.items() if c["status"] == "claimed"]
+    block("Claimed: someone is working on it", claimed)
+
+    conditional = [row(c, f"rests on {wl(cards[eff[cid][1]])} ({eff[eff[cid][1]][0]})")
+                   for cid, c in cards.items()
+                   if c["kind"] not in OPEN_KINDS and c["kind"] != "definition"
+                   and c["status"] in ("proved", "refereed")
+                   and eff[cid][0] in ("stated", "claimed")]
+    block("Conditional: declared proved, but a dependency is only stated/claimed", conditional,
+          "These are 'proved modulo X'. They become unconditional when X does.")
+
+    referee = [row(c, f"declared proved; chain bottoms out at {wl(cards[eff[cid][1]])}"
+                      if eff[cid][1] != cid else "declared proved")
+               for cid, c in cards.items()
+               if c["kind"] != "definition" and c["status"] == "proved"
+               and eff[cid][0] == "proved"]
+    block("Proved, awaiting a referee", referee,
+          "A referee file in `referees:` and status `refereed` close these.")
+
+    weakened = [row(c, f"declared refereed, effective {eff[cid][0]} via {wl(cards[eff[cid][1]])}")
+                for cid, c in cards.items()
+                if c["status"] == "refereed" and c["kind"] != "definition"
+                and eff[cid][0] not in ("refereed", "tainted")]
+    block("Refereed cards resting on unrefereed dependencies", weakened)
+
+    parked = [row(c) for cid, c in cards.items()
+              if c["priority"] == "parked" and c["status"] in ("stated", "claimed")]
+    block("Parked: open, but deliberately not on the frontier", parked,
+          "Kept so nobody re-discovers them; see each card's History for why.")
+
+    (ROOT / "FRONTIER.md").write_text("".join(out), encoding="utf-8")
+
+
+COLORS = {  # effective status -> (fill, stroke)
+    "refereed": ("#b7e4b7", "#2e7d32"),
+    "proved": ("#bcd8f5", "#1565c0"),
+    "claimed": ("#fff3b0", "#b08900"),
+    "stated": ("#e0e0e0", "#616161"),
+    "open": ("#ffffff", "#616161"),
+    "tainted": ("#ffd59e", "#e65100"),
+    "refuted": ("#f5b7b1", "#b71c1c"),
+    "deprecated": ("#f5b7b1", "#b71c1c"),
+    "cycle": ("#f5b7b1", "#b71c1c"),
+}
+
+
+def mermaid_label(c):
+    t = (c["title"].replace('"', "'").replace("<=", "≤").replace(">=", "≥")
+         .replace("<", "‹").replace(">", "›").replace("#", ""))
+    return f'{c["id"]}["{c["id"]} {t}"]'
+
+
+def write_graph(cards, eff):
+    out = [header("Dependency graph")]
+    out.append("Arrows point from a card to the cards whose proofs use it. "
+               "Dotted arrows are `related:` (no logical dependency). "
+               "Colour = effective status: green refereed, blue proved, yellow claimed, "
+               "grey stated, white open, orange tainted, red refuted/deprecated.\n\n")
+    out.append("```mermaid\ngraph LR\n")
+    for cid, c in cards.items():
+        out.append(f"  {mermaid_label(c)}:::{eff[cid][0]}\n")
+    for cid, c in cards.items():
+        for d in c["uses"]:
+            if d in cards:
+                out.append(f"  {d} --> {cid}\n")
+        for d in c["related"]:
+            if d in cards:
+                out.append(f"  {d} -.-> {cid}\n")
+    for label, (fill, stroke) in COLORS.items():
+        out.append(f"  classDef {label} fill:{fill},stroke:{stroke},color:#000\n")
+    out.append("```\n")
+    (ROOT / "GRAPH.md").write_text("".join(out), encoding="utf-8")
+
+    dot = ["digraph ledger {\n  rankdir=LR; node [shape=box, style=filled, fontname=Helvetica];\n"]
+    for cid, c in cards.items():
+        fill, stroke = COLORS[eff[cid][0]]
+        t = c["title"].replace('"', "'")
+        dot.append(f'  {cid} [label="{cid}\\n{t}", fillcolor="{fill}", color="{stroke}"];\n')
+    for cid, c in cards.items():
+        for d in c["uses"]:
+            if d in cards:
+                dot.append(f"  {d} -> {cid};\n")
+        for d in c["related"]:
+            if d in cards:
+                dot.append(f"  {d} -> {cid} [style=dotted, arrowhead=none];\n")
+    dot.append("}\n")
+    (ROOT / "graph.dot").write_text("".join(dot), encoding="utf-8")
+
+
+# --------------------------------------------------------------------------
+# handoff bundle: the frontier, its dependency cone, and the files they cite
+# --------------------------------------------------------------------------
+
+
+def handoff(cards, eff, out_dir):
+    """Copy a minimal, self-contained package for a collaborator into out_dir."""
+    out = Path(out_dir)
+    if not out.is_absolute():
+        out = REPO / out
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+
+    seeds = [cid for cid, c in cards.items()
+             if c["kind"] in OPEN_KINDS and c["status"] in ("stated", "claimed")
+             and c["priority"] != "parked"]
+    cone, order = set(), []
+
+    def dfs(cid):
+        if cid in cone or cid not in cards:
+            return
+        cone.add(cid)
+        for d in cards[cid]["uses"] + cards[cid]["related"]:
+            dfs(d)
+        order.append(cid)
+
+    for s in sorted(seeds, key=lambda s: ["goal", "high", "normal"].index(cards[s]["priority"])
+                    if cards[s]["priority"] in ("goal", "high", "normal") else 9):
+        dfs(s)
+    for cid, c in cards.items():          # definitions are always cheap to include
+        if c["kind"] == "definition":
+            dfs(cid)
+
+    files, rounds = set(), set()
+    for cid in cone:
+        fm = cards[cid]["fm"]
+        for ptr in as_list(fm.get("proofs")) + as_list(fm.get("referees")):
+            if ptr.startswith(EXTERNAL_PREFIXES):
+                continue
+            rel = ptr.split("#", 1)[0]
+            if (REPO / rel).is_file():
+                files.add(rel)
+                if rel.endswith(".tex"):
+                    pdf = rel[:-4] + ".pdf"
+                    if (REPO / pdf).is_file():
+                        files.add(pdf)
+        r = cards[cid]["round"]
+        if r and (REPO / r).is_dir():
+            rounds.add(r)
+    for r in rounds:                       # orientation files of the rounds involved
+        for name in ("00-brief.md", "README.md"):
+            if (REPO / r / name).is_file():
+                files.add(f"{r}/{name}")
+    for extra in ("LITERATURE.md",):
+        if (REPO / extra).is_file():
+            files.add(extra)
+
+    # the ledger itself (all cards, generated reports, protocol, builder)
+    (out / "ledger" / "cards").mkdir(parents=True, exist_ok=True)
+    for p in ROOT.iterdir():
+        if p.is_file():
+            shutil.copy2(p, out / "ledger" / p.name)
+    for p in CARDS.glob("*.md"):
+        shutil.copy2(p, out / "ledger" / "cards" / p.name)
+    for rel in sorted(files):
+        dst = out / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(REPO / rel, dst)
+
+    today = datetime.date.today().isoformat()
+    lines = [f"# Handoff ({today})\n\n",
+             "A self-contained snapshot for a collaborator: the open frontier, every statement it "
+             "depends on, and the files those statements cite as proofs or referee reports. "
+             "Generated by `uv run python ledger/build.py --handoff <dir>`; regenerate rather than edit.\n\n",
+             "## Reading order\n\n",
+             "1. `ledger/README.md`: how the cards work (immutable statements, computed status).\n",
+             "2. `ledger/FRONTIER.md`: what is open, what is tainted, what awaits a referee.\n",
+             "3. The frontier cards and their dependency chain, bottom-up:\n"]
+    for cid in order:
+        c = cards[cid]
+        lines.append(f"   - `ledger/cards/{c['stem']}.md` [{eff[cid][0]}] {c['title']}\n")
+    lines.append("4. `ledger/INDEX.md` and `ledger/GRAPH.md` (Mermaid; renders in Obsidian) for the whole picture.\n")
+    lines.append("5. The round briefs listed below for the current line of attack.\n\n")
+    lines.append("## Files included\n\n")
+    lines.append(f"{len(cone)} of {len(cards)} cards are in the frontier's cone; all cards are included anyway. "
+                 f"Cited files ({len(files)}):\n\n")
+    for rel in sorted(files):
+        lines.append(f"- `{rel}`\n")
+    lines.append("\n## Not included\n\nEverything in `attacks/` not cited by a card in the cone "
+                 "(superseded routes, logs, data), parked questions' sources, and scripts. "
+                 "Ask for a specific file by the path given on its card.\n")
+    (out / "HANDOFF.md").write_text("".join(lines), encoding="utf-8")
+    return len(cone), len(files)
+
+
+def main():
+    if not CARDS.is_dir():
+        print(f"no cards directory at {CARDS}", file=sys.stderr)
+        return 1
+    cards, errors, warnings, sealed = load_cards()
+    eff = compute_effective(cards, errors)
+    write_index(cards, eff)
+    write_frontier(cards, eff, errors, warnings)
+    write_graph(cards, eff)
+    if "--handoff" in sys.argv:
+        i = sys.argv.index("--handoff")
+        target = sys.argv[i + 1] if len(sys.argv) > i + 1 else "ledger/handoff"
+        ncone, nfiles = handoff(cards, eff, target)
+        print(f"handoff: {ncone} cards in the frontier cone, {nfiles} cited files -> {target}/HANDOFF.md")
+
+    counts = {}
+    for cid in cards:
+        counts[eff[cid][0]] = counts.get(eff[cid][0], 0) + 1
+    print(f"{len(cards)} cards; effective: " +
+          ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
+    if sealed:
+        print(f"sealed {len(sealed)} new statement(s): {' '.join(sealed)}")
+    for w in warnings:
+        print("warning:", w)
+    for e in errors:
+        print("ERROR:", e)
+    print("wrote INDEX.md, FRONTIER.md, GRAPH.md, graph.dot")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

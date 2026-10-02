@@ -1,0 +1,10 @@
+[t7_ZZZZZZZ_p] rank-5 cheap set: 1666 signed 6-qubit Paulis (ranks: [3, 3, 3, 4, 4, 4, 4, 9, 9, 9, 9, 9])
+[t7_ZZZZZZZ_p] vocabulary: 1088 allowed stabilizer groups (454s)
+[t7_ZZZZZZZ_p] vocabulary nonempty: run the vocabulary-restricted rank-5 search (t7_rank5_search.py)
+[t7_ZZZZZZZ_p] vocabulary (1088, 64)
+[t7_ZZZZZZZ_p] rank(V)=64, A in span(V): True
+[t7_ZZZZZZZ_p] -_X_X_X (rank 4): |K|=34, rays 541, spanning triples 0, quadruples 417718 (636s)
+[t7_ZZZZZZZ_p]   systems checked 0, hits so far 0  (1216s)
+[t7_ZZZZZZZ_p] -_____X (rank 3): |K|=32, rays 512, spanning triples 16, quadruples 424136 (391s)
+[t7_ZZZZZZZ_p]   systems checked 5376, hits so far 0  (716s)
+[t7_ZZZZZZZ_p] +_____Z (rank 3): |K|=96, rays 160, spanning triples 16, quadruples 19224 (5s)

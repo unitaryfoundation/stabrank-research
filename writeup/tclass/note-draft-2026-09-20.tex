@@ -1,0 +1,624 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\hypersetup{pdftitle={The projection lemma as an algorithm},pdfauthor={Farrokh Labib}}
+\usepackage{enumitem,microtype,booktabs}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{problem}[theorem]{Problem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb F}
+\newcommand{\C}{\mathbb C}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\Stab}{\mathrm{Stab}}
+\newcommand{\cat}{\mathrm{cat}}
+\DeclareMathOperator{\Span}{span}
+\DeclareMathOperator{\rank}{rank}
+
+\title{The projection lemma as an algorithm:\\ exact stabilizer ranks and the structure of optimal decompositions of $\ket T^{\otimes n}$ for small $n$}
+\author{Farrokh Labib\\[2pt]\small Unitary Foundation}
+\date{\today\quad(research note, work in progress)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The projection--separation lemma of \cite{Wstate} says that in any stabilizer decomposition of a state $\psi$, some term is killed by projecting onto an eigenspace of a Pauli operator from that term's stabilizer group, and the surviving terms become eigenstates of that Pauli. We turn this into an exact algorithm. Killing a term with $\Pi_{\epsilon Q}$ maps an $n$-qubit decomposition to a decomposition of $\Pi_{\epsilon Q}\psi$ on $n-1$ qubits, and every $n$-qubit stabilizer state lies in an explicit fibre of size $4\cdot2^{n-1}+1$ over its projection. Enumerating decompositions of the projected target and lifting through the fibres enumerates all optimal decompositions of $\psi$, provided the enumeration is organised around the \emph{subspaces} spanned by decompositions rather than the decompositions themselves. Applied to magic states this gives $\chi(\ket T^{\otimes4})=4$, $\chi(\ket T^{\otimes5})=6$, hence $\chi(\ket T^{\otimes6})=6$, and, via a vocabulary argument that needs no lifting, $\chi(\cat_7)=6$ (previously only the upper bounds $4,6,6$ of \cite{BSS,QPG} and lower bounds $3,4,4$ were known), the complete list of optimal decompositions for $n\le4$ ($1$, $16$ and $449$ of them, spanning $1$, $16$ and $225$ subspaces), and a list of ``forbidden'' stabilizers that no term of an optimal decomposition can have. The same fibre construction contains the cat-state upper bound $\chi(T^{\otimes m})\le2\chi(\cat_m)$ of \cite{QPG} as the special case of pure fibre elements. Run as a search over fibre elements rather than an enumeration, it also produces upper bounds: over the $ZZ$-pair slice of $T^{\otimes7}$, whose projection is a stabilizer state times $T^{\otimes5}$, it finds an exactly verified decomposition with $\chi(\ket T^{\otimes7})\le9$, improving the bound $12$ of \cite{QPG} and the cat-state bound $2\chi(\cat_7)=12$, which is tight for that construction. The lemma also classifies the \emph{uniform} lifts, those that work for every decomposition of the slice: they are the stabilizer-preserving one-qubit maps $\ket0\mapsto a$, $\ket1\mapsto\mu Pa$, and a decomposition of $T^{\otimes(b+1)}$ into $r$ Pauli pairs $a_i+\omega\mu_iP_ia_i$ gives $\chi(T^{\otimes(n+b)})\le r\,\chi(T^{\otimes n})$ for all $n$. The three-term decomposition of $\cat_6$ of \cite{QPG} is such a pair decomposition of $T^{\otimes5}$, so $\chi(T^{\otimes(n+4)})\le3\chi(T^{\otimes n})$ for all $n\ge1$: a two-line proof of $\chi(T^{\otimes7})\le9$, and $\chi(T^{\otimes(4\ell+3)})\le3^{\ell+1}$ in place of $4\cdot3^\ell$. In this language the exponent $\log_23/4$ is the pair $(r,b)=(3,4)$, and the pair decompositions that would improve it are finite questions at $n\le9$; a unit version of the projection lemma decides the two smallest ones negatively ($T^{\otimes4}$ is not two Pauli pairs, $T^{\otimes6}$ is not three), and one level deeper $T^{\otimes7}$ is not five, so the smallest open one is $T^{\otimes8}$ as six pairs. We also record why the method cannot reach $n\ge8$. Beyond the enumerations, three short arguments give lower bounds by hand: a Galois argument ($\omega\mapsto-\omega$ fixes stabilizer states) shows $\chi(T^{\otimes n})\ge\chi(\cat_n)+1$, and two contraction arguments show $\chi(T^{\otimes n})\ge\chi(T^{\otimes(n-2)})+1$ and $\chi(\cat_m)\ge\chi(\cat_{m-2})+1$; hence $7\le\chi(T^{\otimes7})\le9$, $\chi(T^{\otimes9})\ge8$ and $\chi(\cat_9)\ge7$. Finally we answer the question of \cite{QPG} whether a magic code state can beat $\log_23/4$: every code state of excess $d=m-2k$ has rank at least $\min(\chi(\cat_{d+2}),\chi(T^{\otimes d}))$, so a code never does better than the cat state or the tensor power with the same gain, and no code of excess $d\le7$ beats $\log_23/4$. The last two sections ask why $\cat_6$ is where the exponent comes from and whether any recursion of the same kind can do better. Permutation-symmetric stabilizer states see the Hamming weight only modulo $4$ in the interior, while $T^{\otimes m}$ carries it modulo $8$; hence $T^{\otimes m}$ lies in their span exactly for $m\le5$ and $\cat_m$ exactly for $m\le6$, and block-symmetric decompositions can only use blocks of size at most $5$. Gluing, Pauli pairs and folds are special cases of \emph{heterogeneous recursions} $T^{\otimes n}=\sum_jF_j(T^{\otimes m_j})$ with stabilizer maps $F_j$, whose rate is the root of $\sum_j\lambda^{-(n-m_j)}=1$. A projection bound valid for every Pauli except $Z^{\otimes n}$ turns the projection lemma into a descent on such identities, and gives a sharp criterion: a pattern of savings with $d_{(t)}\ge2t-1$ for all $t$ is realized at no $n$. Consequently an identity with $k$ terms has rate at least $\log_2k/(2k-2)$, the gluing identity of \cite{QPG} is optimal among all identities with at most three terms and among all with savings at most $5$, and the question for four terms is equivalent to excluding the two patterns $\{4,5,6,6\}$ and $\{5,5,5,6\}$, which descent provably cannot decide. We also show $\nu(T^{\otimes7})=6$ (computer-assisted), which closes the Pauli-pair route for $b\le6$, and the sandwich $\nu(T^{\otimes n})\le\chi(\cat_{n+1})\le\chi(T^{\otimes n})$.
+\end{abstract}
+
+\section{Setting}
+
+A stabilizer state on $n$ qubits is $C\ket{0^n}$ with $C$ Clifford; we write $\Stab_n$ for the set of such states up to phase, $\abs{\Stab_n}=2^n\prod_{k\le n}(2^k+1)$ ($6,60,1080,36720,2\,423\,520,\dots$). The stabilizer rank $\chi(\psi)$ is the least $r$ with $\psi\in\Span(s_1,\dots,s_r)$, $s_j\in\Stab_n$. We use $\ket T=(\ket0+e^{i\pi/4}\ket1)/\sqrt2$. Previously known values: $\chi(T^{\otimes2})=2$, $\chi(T^{\otimes3})=3$, and upper bounds $\chi(T^{\otimes m})\le4,6,6,12,12$ for $m=4,\dots,8$ \cite[Table~1]{QPG}; the cat states $\cat_m\propto\Pi_{+Z^{\otimes m}}T^{\otimes m}$ have $\chi(\cat_5)=\chi(\cat_6)=3$ and $3\le\chi(\cat_7)\le6$ \cite{QPG}. After this note the table reads $\chi(T^{\otimes m})=2,3,4,6,6$ for $m=2,\dots,6$, $7\le\chi(T^{\otimes7})\le9$, $7\le\chi(T^{\otimes8})\le12$, $8\le\chi(T^{\otimes9})\le18$, $\chi(T^{\otimes11})\le27$, $\chi(\cat_7)=\chi(\cat_8)=6$ and $7\le\chi(\cat_9)\le\chi(\cat_{10})\le9$; more generally $\chi(T^{\otimes(4\ell+3)})\le3^{\ell+1}$ (Theorem~\ref{thm:recursion}) and $\chi(T^{\otimes n})\ge\lfloor(n+7)/2\rfloor$ for $n\ge5$ (Corollary~\ref{cor:twostep}). None of this moves the asymptotic exponent: the best bound remains $\chi(T^{\otimes m})=O(2^{\alpha m})$ with $\alpha=\log_23/4\approx0.3963$ \cite{QPG}, and a decomposition of $T^{\otimes n}$ improves it through sub-multiplicativity only if its rank is below $3^{n/4}$, i.e.\ rank $6$ at $n=7$ (excluded by Corollary~\ref{cor:twostep}), $8$ at $n=8$, $11$ at $n=9$, $15$ at $n=10$.
+
+For a stabilizer state $s$ let $L_s\subset\F_2^{2n}$ be its Lagrangian (the phase-space points of the Paulis $W_q$ with $W_qs=\pm s$), and $\Pi_{\epsilon Q}=\tfrac12(1+\epsilon Q)$ for a Hermitian Pauli $Q$ and $\epsilon=\pm1$. The two facts we use throughout: $\Pi_{\epsilon Q}s$ is a stabilizer state or $0$, and it is $0$ iff $Qs=-\epsilon s$, in which case we say $\Pi_{\epsilon Q}$ \emph{kills} $s$.
+
+\begin{lemma}[projection--separation \cite{Wstate}]\label{lem:sep}
+Let $\psi=\sum_{j\le r}c_js_j$ with $r=\chi(\psi)$, and let $L_0$ be any Lagrangian. Either every $L_{s_j}$ equals $L_0$, or there are $j$, $q\in L_{s_j}\setminus L_0$ and $\epsilon$ such that $\Pi_{\epsilon W_q}$ kills $s_j$; then $\chi(\Pi_{\epsilon W_q}\psi)\le r-1$.
+\end{lemma}
+
+Everything below is the observation that this lemma can be run forwards (enumerate decompositions of $\Pi\psi$, lift them) rather than only backwards (bound $\chi(\Pi\psi)$).
+
+\section{The fibre over a projection}
+
+Fix a signed Pauli $(Q,\epsilon)$ on $n$ qubits. Choose a Clifford $U$ with $UQU^\dagger=\sigma Z_n$, $\sigma=\pm1$, and let $\beta\in\{0,1\}$ with $(-1)^\beta=\epsilon\sigma$, so that $U$ maps the $\epsilon$-eigenspace of $Q$ onto $\C^{2^{n-1}}\otimes\ket\beta$. We work in this \emph{$U$-picture}: an $n$-qubit vector $\phi$ becomes $U\phi=a\otimes\ket\beta+b\otimes\ket{\bar\beta}$, and we call $a$ the $\epsilon$-slice and $b$ the $-\epsilon$-slice of $\phi$. The projection $\Pi_{\epsilon Q}$ is ``keep the $\epsilon$-slice''. For the target we write $U\psi=A\otimes\ket\beta+B\otimes\ket{\bar\beta}$; $A$ is an $(n-1)$-qubit vector and $\chi(\Pi_{\epsilon Q}\psi)=\chi(A)$.
+
+For an $(n-1)$-qubit stabilizer state $t$ let $\mathcal B(t)=\{Pt:P\text{ Pauli}\}$, the orthonormal eigenbasis of the Lagrangian $L_t$ ($2^{n-1}$ states up to phase).
+
+\begin{lemma}[three types]\label{lem:fibre}
+In the $U$-picture every $n$-qubit stabilizer state is, up to phase, of exactly one of the forms
+\[
+\text{(i) } t\otimes\ket\beta,\qquad \text{(ii) } t\otimes\ket{\bar\beta},\qquad \text{(iii) } \tfrac1{\sqrt2}\big(t\otimes\ket\beta+\lambda\,u\otimes\ket{\bar\beta}\big),\quad u\in\mathcal B(t),\ \lambda\in\{\pm1,\pm i\},
+\]
+with $t\in\Stab_{n-1}$. Type (ii) states are the ones killed by $\Pi_{\epsilon Q}$. Consequently the \emph{fibre} $\{s\in\Stab_n:\Pi_{\epsilon Q}s\propto t\otimes\ket\beta\}$ over a given $t$ has exactly $4\cdot2^{n-1}+1$ elements: $t\otimes\ket\beta$ and the $4\cdot 2^{n-1}$ states of type (iii).
+\end{lemma}
+
+\begin{proof}
+If $Z_n\in\pm L_s$ we are in case (i) or (ii). Otherwise $L_s$ contains a Pauli anticommuting with $Z_n$, i.e.\ $P\otimes X$ or $P\otimes Y$ with $P$ an $(n-1)$-qubit Pauli, and $(P\otimes X)s=\pm s$ forces $s=(a\otimes\ket\beta+b\otimes\ket{\bar\beta})$ with $b=\pm Pa$; both slices are then stabilizer states of equal norm, $a\propto t$, $b\propto Pt\in\mathcal B(t)$, and the relative phase is $\pm1$ for $X$ and $\pm i$ for $Y$. Distinct $(u,\lambda)$ give distinct states.
+\end{proof}
+
+\section{Decompositions as subspaces, and a complete enumeration}
+
+A decomposition $\psi=\sum_{j\le r}c_js_j$ with independent terms is the same thing as an $r$-dimensional subspace $W\ni\psi$ spanned by stabilizer states, together with a choice of $r$ independent stabilizer rays in $W$. Since $W\cap\Stab_n$ is finite, all decompositions with the same span are read off from the list of rays in $W$. Two decompositions with the same $W$ differ by ``shears'', and it is the subspaces, not the term sets, that should be enumerated: the term-level lift below misses decompositions whose projected terms coincide or become dependent, while the subspace-level lift does not.
+
+Fix $(Q,\epsilon)$ and an optimal $W$ ($\dim W=r=\chi(\psi)$) containing a stabilizer ray $s_1$ killed by $\Pi_{\epsilon Q}$, which exists by Lemma~\ref{lem:sep} as soon as some $q\in L_{s_1}$ is chosen. Put $W_-=W\cap\ker\Pi_{\epsilon Q}$, $k=\dim W_-\ge1$, and $W_A=\Pi_{\epsilon Q}W$, a subspace of the $\epsilon$-slice of dimension $r-k$. Then:
+\begin{enumerate}[label=(\alph*),leftmargin=2em]
+\item $W_A$ contains $A$ and is spanned by stabilizer rays of $\Stab_{n-1}$ (the projections of the rays of $W$), so $\chi(A)\le r-k$, i.e.\ $k\le r-\chi(A)$.
+\item $W$ is the direct sum of $W_-$ and the graph of a linear map $f\colon W_A\to(\text{the $-\epsilon$-slice})/W_-$. On a basis of rays $t_1,\dots,t_{r-k}$ of $W_A$ with $A=\sum_id_it_i$, the lifts of the $t_i$ to rays of $W$ are fibre elements, so $f(t_i)=\lambda_iu_i$ (or $0$) with $u_i\in\mathcal B(t_i)$, and all $d_i\ne0$ by optimality.
+\item The residual $R:=B-\sum_id_if(t_i)$ lies in $W_-$, and $R$ is not contained in a $(k-1)$-dimensional ray-spanned subspace, by optimality.
+\item $W$ is spanned by its rays. The $r-k$ lifted basis rays span the graph part; the remaining $k$ directions of $W_-$ come from killed rays of type (ii) lying in $W_-$, and from ``dependent'' mixed rays over further stabilizer rays $t\in W_A\cap\Stab_{n-1}$ whose defect $d_t=\lambda u-f(t)$ lies in $W_-$. A second fibre element over the same $t_i$ contributes the difference of two elements of $\mathcal B(t_i)$, which is itself a stabilizer ray in $W_-$.
+\end{enumerate}
+
+This gives a finite, complete enumeration of the optimal $W$: for each signed Pauli $(Q,\epsilon)$ (up to the symmetry of $\psi$), each $k$ with $1\le k\le r-\chi(A)$, each $(r-k)$-dimensional ray-spanned $W_A\ni A$, each basis of rays of $W_A$ and each choice of fibre elements, compute $R$ and test whether $W_-$ can be completed: for $k=1$, $R$ must be a stabilizer ray; for $k=2$, either $R$ lies in the span of two killed rays, or $R$ together with the defect of one dependent ray spans a plane containing a killed ray; for $k=3$, $R$ lies in the span of three killed rays, or analogous mixed cases. Membership of all of $\Stab_{n-1}$ in a given low-dimensional subspace is a single matrix product, so the tests are cheap; the cost is in the number of fibre choices, $(4\cdot2^{n-1}+1)^{r-k}$ per basis.
+
+The enumeration of $W_A$ is the same problem one qubit down, so the whole thing is recursive, bottoming out where $\abs{\Stab_{n_0}}^2$ pair searches are affordable ($n_0=3$ comfortably, $n_0=4$ with chunking). The recursion only needs \emph{optimal} decompositions of $A$ when $k=r-\chi(A)$; for smaller $k$ it needs all $(r-k)$-dimensional ray-spanned subspaces containing $A$, which are far more numerous (a rank-2 four-qubit target sits in $10^3$ to $2.5\cdot10^4$ three-dimensional ones).
+
+\begin{remark}[symmetry]
+$\ket T$ is fixed by the involutive Clifford $C\propto XS^\dagger$, so $\Span(C_i,\,S_n,\,K)$ with $K=S^{\otimes n}\circ\mathrm{conj}$ acts on decompositions of $T^{\otimes n}$. Signed Paulis fall into $18$ classes for $n=4$ and $25$ for $n=5$, and only class representatives need be processed at the top level; the projected targets $A$ have little symmetry, so deeper levels run over all $2(4^m-1)$ signed Paulis.
+\end{remark}
+
+\section{Lower bounds: cheap and forbidden Paulis}
+
+Statement (a) above is the quantitative form of Lemma~\ref{lem:sep}: for every term $s$ of an optimal decomposition and every signed Pauli $(Q,\epsilon)$ with $Q\in L_s$ of the killing sign, $\chi(\Pi_{\epsilon Q}\psi)\le\chi(\psi)-1$. Call $(Q,\epsilon)$ \emph{cheap for rank $r$} if $\chi(\Pi_{\epsilon Q}\psi)\le r-1$. Then every one of the $2^n-1$ signed stabilizers of every term of a rank-$r$ decomposition is cheap for rank $r$. This restricts the vocabulary of terms before any lifting is done, and when no term can satisfy it, it proves $\chi(\psi)>r$ outright.
+
+\begin{theorem}\label{thm:T4}
+$\chi(\ket T^{\otimes4})=4$.
+\end{theorem}
+
+\begin{proof}[Proof (computer-assisted)]
+Of the $18$ classes of signed four-qubit Paulis, the projected target $A=\Pi_{\epsilon Q}T^{\otimes4}$ has rank $2$ for four classes ($-XX$ on a pair, $ZZ$ on a pair, $-X^{\otimes4}$, $Z^{\otimes4}$; the last is $\cat_4$), rank $3$ for nine, and rank $\ge4$ for five. A rank-$3$ decomposition would have $k\le3-\chi(A)=1$, hence one killed ray and a two-dimensional ray-spanned $W_A\ni A$; there are $1,1,1,15$ such planes in the four rank-$2$ classes, and none of the $33^2$ fibre choices over any of them leaves a residual proportional to a stabilizer state.
+\end{proof}
+
+\begin{theorem}\label{thm:T5}
+$\chi(\ket T^{\otimes5})=6$, and consequently $\chi(\ket T^{\otimes6})=6$.
+\end{theorem}
+
+\begin{proof}[Proof (computer-assisted)]
+Of the $25$ classes of signed five-qubit Paulis, none has a projected target of rank $\le2$, and exactly five have rank $3$: $-XX$ on a pair (orbit size $40$), $ZZ$ on a pair ($20$), $\pm X^{\otimes5}$ ($32+32$) and $Z^{\otimes5}$ ($2$, the class of $\cat_5$). All weight-one Paulis have rank $4$ ($A$ is $T^{\otimes4}$ up to a stabilizer factor). A rank-$4$ decomposition would therefore have $k=1$ for every term and every Pauli of its Lagrangian, with the three survivors projecting to a basis of one of the three-dimensional ray-spanned subspaces containing $A$; there are $16+16+1+1+16=50$ of these, each containing exactly three rays, and none of the $65^3$ fibre choices over any of them leaves a stabilizer residual. This proves $\chi\ge5$.
+
+For rank $5$ the same analysis allows $k\le2$. With $k=2$ the projected subspace is one of the same $50$ three-dimensional ones, the two extra directions are two killed rays (the subspaces have no further rays, and a second fibre element over a basis ray differs from the first by a killed ray), so the residual must have stabilizer rank exactly $2$; a projection-based rank-$2$ test, validated on planted instances, finds none over the pruned fibre choices. With $k=1$ the four survivors project to a basis of a four-dimensional ray-spanned subspace containing $A$; the complete enumeration of Section~3 (implemented in C++, validated against the Python enumeration on every class where both exist) produces between $1$ and $374\,081$ such subspaces per class ($374\,081$ for the class of $\cat_5$), and the one-kill lift over every basis of every subspace, with fibre elements pruned by the cheap-Pauli table for rank $5$, finds no stabilizer residual. Hence $\chi(\ket T^{\otimes5})\ge6$, and $\chi(\ket T^{\otimes5})\le6$ is \cite{QPG}. Finally $\chi(\ket T^{\otimes6})\ge\chi(\ket T^{\otimes5})=6$ by contraction with a stabilizer state, and $\chi(\ket T^{\otimes6})\le6$ is \cite{QPG}.
+\end{proof}
+
+The rank-$3$ subspaces containing the projected targets were found by the recursive enumeration of Section~3 (projection to three qubits, all $510$ signed four-qubit Paulis, cases $k'=1$ and $k'=2$), validated against the directly computed data at $n=4$.
+
+\paragraph{Forbidden stabilizers.} The same computation shows that no term of any optimal decomposition of $T^{\otimes4}$ has a stabilizer in the classes of $IIIZ$, $+IIXX$, $IIXZ$, $IXXZ$, $IXZZ$ or $IZZZ$: the first because its rank-$3$ projections lift to nothing, the others because their projections have rank $\ge4$. In particular no term is $\ket0$ or $\ket1$ on any qubit. For $T^{\otimes5}$ and rank $5$ the corresponding computation is in progress; its first output is that the class of $+XX$ on a pair has projected rank $\ge5$, so it is forbidden even for rank-$5$ decompositions.
+
+\section{The optimal decompositions for $n\le4$}
+
+Table~\ref{tab:counts} summarises the exhaustive enumeration. At $n=4$ the subspace-level enumeration of Section~3 finds $225$ four-dimensional ray-spanned subspaces containing $T^{\otimes4}$, in $9$ orbits; $209$ of them contain exactly four stabilizer rays and are therefore rigid, and $16$ contain eight rays. The independent $4$-subsets of rays give exactly the $449$ decompositions ($19$ orbits) that the simpler term-level lift had found, so the two computations agree.
+
+\begin{table}[h]\centering
+\begin{tabular}{@{}lcccc@{}}\toprule
+$n$ & $\chi(T^{\otimes n})$ & optimal decompositions & orbits & distinct terms used\\\midrule
+2 & 2 & 1 & 1 & 2 of 60\\
+3 & 3 & 16 & 2 & 48 of 1080\\
+4 & 4 & 449 (225 subspaces) & 19 (9) & 124 of 36720\\\bottomrule
+\end{tabular}
+\caption{Optimal decompositions of $T^{\otimes n}$ and their orbits under $\langle C_i,S_n,K\rangle$.}\label{tab:counts}
+\end{table}
+
+Structural features at $n=4$:
+\begin{itemize}[leftmargin=2em]
+\item The unique decomposition at $n=2$ is $T\otimes T=(\ket{00}+i\ket{11})+e^{i\pi/4}(\ket{01}+\ket{10})$, the stabilizer basis of the $+1$ eigenspace of $C\otimes C$. At $n=3$ every decomposition consists of a product state such as $(\ket0+i\ket1)^{\otimes3}$, a GHZ-type state and a third $1$-uniform state, with $\abs{c_j}^2\in\{\tfrac{2\pm\sqrt2}4\}$.
+\item At $n=4$ the terms that occur are: $32$ product states, $32$ full-support entangled states, $32$ states of support $8$, $16$ two-point states $\ket x+\lambda\ket{\bar x}$, and $12$ pair$\otimes$pair states. Every decomposition has at least two terms with $\abs{c_j}^2=\tfrac14$, and $\abs{c_j}^2\in\{\tfrac14,\tfrac38,\tfrac12,\tfrac34,1,\tfrac{3\pm2\sqrt2}4,\tfrac{3\pm2\sqrt2}8\}$; a product state occurs only with an irrational coefficient.
+\item $49$ decompositions are into four mutually orthogonal stabilizer states with $\abs{c_j}^2=\tfrac14$; the three tensor squares of the $n=2$ decomposition are among them. Every other decomposition contains a two-point term.
+\end{itemize}
+
+The vocabulary matches the ingredients of the cat-state constructions of \cite{QPG}: two-point states $\ket{0^m}\pm i\ket{1^m}$ and full-support quadratic-phase states.
+
+\section{Upper bounds: the lift as a construction}
+
+Read forwards, statements (b)--(d) of Section~3 are a recipe. Given any decomposition $A=\sum_{i\le p}d_it_i$ of the $\epsilon$-slice of $\psi$ and any choice of fibre elements $f_i\in\{0\}\cup\{\lambda u:u\in\mathcal B(t_i)\}$,
+\begin{equation}\label{eq:lift}
+\chi(\psi)\ \le\ p+\chi\Big(B-\sum_id_if_i\Big).
+\end{equation}
+With all $f_i=0$ this is $\chi(\psi)\le\chi(A)+\chi(B)$, which for $\psi=T^{\otimes m}$ and $Q=Z^{\otimes m}$ is exactly the bound $\chi(T^{\otimes m})\le2\chi(\cat_m)$ of \cite{QPG} (their $\cat_m$ is the $\epsilon$-slice, and the $-\epsilon$-slice is its image under $X^{\otimes m}$ up to conjugation). Mixed fibre elements let each term serve both slices, and \eqref{eq:lift} improves on the cat bound exactly when the residual has rank below $\chi(B)$.
+
+Theorem~\ref{thm:T5} says that for $T^{\otimes5}$ no fibre choice leaves a residual of rank below $\chi(B)$: the cat-state bound is optimal there, and at $n=6$ as well. It is not optimal at $n=3$, where $2\chi(\cat_3)=4$ and in fact $\min_Q\big[\chi(\Pi_{+Q}T^{\otimes3})+\chi(\Pi_{-Q}T^{\otimes3})\big]=4$ over all $63$ Paulis, while $\chi(T^{\otimes3})=3$: the rank-$3$ decompositions arise from the weight-one $X$ and $Y$ slices, where the unique decomposition of $T^{\otimes2}$ lifts in exactly $4$ of $17^2$ ways, always with both lifts mixed, and not at all from the cat slice. At $n=7$ it is not optimal either.
+
+\begin{theorem}\label{thm:T7}
+$\chi(\ket T^{\otimes7})\le9$.
+\end{theorem}
+
+\begin{proof}[Proof (computer-found, exactly verified)]
+Take $Q=Z_1Z_2$, $\epsilon=+1$. Since $T\otimes T=\tfrac12(\ket{00}+i\ket{11})+\tfrac{\omega}2(\ket{01}+\ket{10})$, the $\epsilon$-slice is $A=\phi\otimes T^{\otimes5}$ with $\phi\propto\ket{00}+i\ket{11}$ a stabilizer state, so $\chi(A)=\chi(T^{\otimes5})=6$, and $B\propto(\ket{01}+\ket{10})\otimes T^{\otimes5}$ has rank $6$ as well; pure lifts give only $12$. Starting from a rank-$6$ decomposition $T^{\otimes5}=\sum_{i\le6}d_it_i$ (so $A=\sum_id_i\,\phi\otimes t_i$), a simulated-annealing search over the six fibre choices, one element of $\{0\}\cup\{\lambda u:u\in\mathcal B(\phi\otimes t_i)\}$ per term, with the objective ``the residual $B-\sum_id_if_i$ lies in the span of $k=3$ killed stabilizer states'', finds a solution in which all six lifts are mixed. The resulting nine terms (six mixed, of supports $128,128,128,128,16,16$, and three killed, of supports $8,8,4$) and their coefficients in $\mathbb Q(\omega)$ were checked independently of the search: each term is rescaled to entries in $\{0,\pm1,\pm i\}$ and shown to have exactly $2^7$ stabilizing Paulis by integer arithmetic on $\mathbb Z_4$ phases, and $\sum_jc_js_j=T^{\otimes7}$ is solved and checked exactly over $\mathbb Q(\omega)$ on all $128$ amplitudes. The decomposition is listed in the appendix.
+\end{proof}
+
+Some remarks on the search, since it is the constructive counterpart of the enumeration. Which decomposition of $A$ is lifted matters far more than annealing effort: of $300$ distinct rank-$6$ decompositions of $T^{\otimes5}$ tried (in $25$ families by the pattern of $\abs{d_i}^2$), only the two in the family with normalised $\abs{d_i}^2=(0.029,0.059,0.059,0.171,0.341,0.341)$ lift at rank $9$, while the most common family ($163$ members) never lifts at rank $9$ or $10$. With $k=4$ and $k=5$ the same slice gives rank-$10$ and rank-$11$ decompositions from more of the families, and the cat slice $Q=Z^{\otimes7}$, lifting rank-$6$ decompositions of $\cat_7$, gave nothing at rank $11$. A rank-$2$ residual over a rank-$6$ decomposition of $\cat_7$ would give $\chi(T^{\otimes7})\le8$ and has not been excluded. None of these bounds affects the exponent: $\log_29/7\approx0.453$ is above $\log_26/6\approx0.431$ from Theorem~\ref{thm:T5} and far above $0.3963$; at $n=7$ only $\chi(T^{\otimes7})=6=\chi(T^{\otimes6})$ would, and this is excluded: $\chi(T^{\otimes7})\ge7$ (Section~\ref{sec:hand}). What Theorem~\ref{thm:T7} does show is that the cat construction as used in \cite{QPG}, $\chi(T^{\otimes m})\le2\chi(\cat_m)$, is not optimal at $n=7$, since $\chi(\cat_7)=6$ makes $12$ the best it can give there (Section~\ref{sec:uniform} shows that the same ingredients, used differently, do give $9$), and that $\chi(T^{\otimes7})<\chi(T^{\otimes6})\chi(T)$, so the product bound $12$ from the split $6+1$ is not tight either (strict sub-multiplicativity is already visible at $n=6$, where $\chi(T^{\otimes6})=6<\chi(T^{\otimes3})^2=9$).
+
+For searches that do not start from a known decomposition, the cheap-Pauli constraint of Section~4 is a sound restriction of the vocabulary: at target rank $r$ only stabilizer states whose entire signed Lagrangian is cheap for rank $r$ can occur.
+
+\section{Uniform lifts: the recursion behind the exponent}\label{sec:uniform}
+
+The lifts of Theorem~\ref{thm:T7} depend on the decomposition of the slice that is lifted: of $300$ decompositions of $T^{\otimes5}$ only one family lifts. A lift that works for \emph{every} decomposition of the slice is a linear map that sends stabilizer states to stabilizer states, and Lemma~\ref{lem:fibre} says what such maps look like on one qubit.
+
+\begin{lemma}[uniform lifts]\label{lem:uniform}
+Let $a\in\Stab_m$, $P$ a Pauli and $\mu\in\{\pm1,\pm i\}$, and let $E\colon\C^2\to\C^{2^m}$ be the linear map with $E\ket0=a$, $E\ket1=\mu Pa$. Then for every $n$ the map $I_{n-1}\otimes E$ sends every $n$-qubit stabilizer state to a stabilizer state or to $0$.
+\end{lemma}
+
+\begin{proof}
+Write the input as $\psi_0\otimes\ket0+\psi_1\otimes\ket1$. Append $a$, apply the controlled-$\mu P$ with the last input qubit as control (a Clifford, since $\mu P$ is a Pauli times a power of $S$ on the control), and contract the control with $\bra0+\bra1$. The result is $\psi_0\otimes a+\psi_1\otimes\mu Pa=(I\otimes E)(\psi)$, and each step preserves stabilizer states up to zero.
+\end{proof}
+
+By Lemma~\ref{lem:fibre}, $a\otimes\ket0+\mu Pa\otimes\ket1$ is exactly a mixed fibre element (type (iii)), so a uniform lift is a fibre element read as a map; pure lifts are the degenerate case $P a\propto a$.
+
+\begin{proposition}[Pauli pairs]\label{prop:pairs}
+Suppose
+\begin{equation}\label{eq:pairs}
+T^{\otimes(b+1)}=\sum_{i\le r}c_i\,\big(a_i+\omega\,\mu_iP_ia_i\big),\qquad a_i\in\Stab_{b+1},\ P_i\text{ Pauli},\ \mu_i^4=1 .
+\end{equation}
+Then $\chi(T^{\otimes(n+b)})\le r\,\chi(T^{\otimes n})$ for all $n\ge1$, hence $\chi(T^{\otimes n})=O(r^{n/b})$. Equivalently, $r$ may be taken to be $\chi(B)$ for any $(b+2)$-qubit state $B$ with $(\bra T\otimes I)B\propto T^{\otimes(b+1)}$.
+\end{proposition}
+
+\begin{proof}
+With $E_i$ as in Lemma~\ref{lem:uniform}, $E_i\ket T\propto a_i+\omega\mu_iP_ia_i$, so $T^{\otimes(n+b)}=T^{\otimes(n-1)}\otimes T^{\otimes(b+1)}=\sum_ic_i\,(I\otimes E_i)\,T^{\otimes n}$, and each term has stabilizer rank at most $\chi(T^{\otimes n})$ by the lemma. For the second form, write $B=\sum_ic_is_i$ and split each $s_i$ by its first qubit: by Lemma~\ref{lem:fibre} the two slices are $(a_i,\lambda_iP_ia_i)$, or one of them is $0$, and $\sqrt2(\bra T\otimes I)B=B_0+\bar\omega B_1=\sum_ic_i(a_i+\bar\omega\lambda_iP_ia_i)$ is of the form \eqref{eq:pairs} with $\mu_i=-i\lambda_i$; singletons $a_i$ or $\bar\omega a_i$ are allowed and also cost one unit.
+\end{proof}
+
+The second form is Theorem~4 of \cite{QPG} with $k=1$ and the magic code state $\hat L$ replaced by an arbitrary $B$; the point of the first form is that the magic contraction $\bra T$ is implemented by a \emph{stabilizer} contraction once a $T$ qubit is available: $\langle\cat_2|_{(q,1)}\big(T_q\otimes B\big)=\bra{0}T\rangle B_0-i\bra1T\rangle B_1=B_0+\bar\omega B_1$. Pure lifts, $a_i=t_i\otimes\ket0$ and $P_i=X$ on the new qubit, give $r=\chi(T^{\otimes b})$, i.e.\ sub-multiplicativity; the gain is when pairs are shared.
+
+\begin{theorem}\label{thm:recursion}
+$\chi(T^{\otimes(n+4)})\le3\,\chi(T^{\otimes n})$ for all $n\ge1$. Consequently $\chi(T^{\otimes(4\ell+3)})\le3^{\ell+1}$, $\chi(T^{\otimes(4\ell+1)}),\chi(T^{\otimes(4\ell+2)})\le2\cdot3^\ell$ and $\chi(T^{\otimes4\ell})\le4\cdot3^{\ell-1}$; in particular $\chi(T^{\otimes7})\le9$ and $\chi(T^{\otimes11})\le27$.
+\end{theorem}
+
+\begin{proof}
+Take $B=\cat_6\propto(I+Z^{\otimes6})T^{\otimes6}$, which has $\chi(\cat_6)=3$ \cite[Eq.~(5)]{QPG}. Since $\bra TZ\ket T=0$, $(\bra T\otimes I)(I+Z^{\otimes6})T^{\otimes6}=T^{\otimes5}$, so $B$ satisfies the hypothesis of Proposition~\ref{prop:pairs} with $b=4$, $r=3$. Explicitly, $T^{\otimes(n+4)}\propto\langle\cat_2|_{(n,1)}\big(T^{\otimes n}\otimes\cat_6\big)=\sum_{j\le3}c_j\,\langle\cat_2|\big(T^{\otimes n}\otimes s_j\big)$, and $\langle\cat_2|(t\otimes s_j)$ is a stabilizer state for every stabilizer $t$. The pairs are the first-qubit slices of the three terms of $\cat_6$: $(\ket{0^5},-i\ket{1^5})$, the even- and odd-weight halves of $E_6$, and those of $K_6$, in each case related by a Pauli.
+\end{proof}
+
+The residue class $4\ell+3$ is where this improves \cite{QPG}, whose route through $\chi(T^{\otimes m})\le2\chi(\cat_m)$ gives $4\cdot3^\ell$ there; the other classes coincide. For $n=7$ the decomposition $\sum_{j,k}c_jd_k\,\langle\cat_2|(t_k\otimes s_j)$, with $T^{\otimes3}=\sum_{k\le3}d_kt_k$, has nine terms of supports $2,8,8,32,32,128,128,128,128$; it was verified in exact arithmetic with the same independent checker as Theorem~\ref{thm:T7}. It is termwise invariant under a group of order $480$ ($S_5$ on the five remaining $\cat_6$ qubits, $S_2$, and the antiunitary $K$), whereas the decomposition of Theorem~\ref{thm:T7} is termwise invariant under a group of order $288$ ($S_4\times S_3$ on the qubit split $\{1,2,5,7\}\,|\,\{3,4,6\}$, conjugated by $C_2$, and $K$), so the two rank-$9$ decompositions are inequivalent. The values $6,6,9,12$ at $n=5,\dots,8$ are $3\times(2,2,3,4)$.
+
+\paragraph{Units and the pair rank.} Call a \emph{unit} on $m$ qubits a stabilizer ray or a pair ray $t+\bar\omega\lambda u$ ($u=Pt$, $\lambda^4=1$), and let $\nu(\psi)$ be the least number of units whose span contains $\psi$. By the second form of Proposition~\ref{prop:pairs}, $\nu(\psi)=\min\{\chi(B):(\bra T\otimes I)B\propto\psi\}$, and
+\begin{equation}\label{eq:nu}
+\alpha\ \le\ \log_2\nu(T^{\otimes(b+1)})/b\qquad\text{for every }b\ge1 .
+\end{equation}
+Pure lifts give $\nu(T^{\otimes(n+1)})\le\chi(T^{\otimes n})$, and $\nu$ is nondecreasing under stabilizer contractions (they map units to units or $0$). The bound of \cite{QPG} is $b=4$: $\nu(T^{\otimes5})=3$. The projection lemma has a version for units:
+
+\begin{lemma}[unit projection]\label{lem:unitproj}
+Let $\psi=\sum_{i\le k}c_iv_i$ with units $v_i$. For a pair $v_i=t_i+\bar\omega\lambda_iu_i$ let $G_i=\{Q\in L_i: Qt_i=\sigma t_i,\ Qu_i=\sigma u_i\}$ be its \emph{agreement subgroup}, of index $2$ in the common Lagrangian $L_i$; for a singleton let $G_i$ be its signed Lagrangian. Then $\nu(\Pi_{-\sigma Q}\psi)\le k-1$ for every $i$ and every signed $(Q,\sigma)\in G_i$, in the $(m-1)$-qubit picture.
+\end{lemma}
+\begin{proof}
+$\psi=(\bra T\otimes I)B$ with $B=\sum_ic_is_i$, $s_i=\ket0t_i+\lambda_i\ket1u_i$. The projector $I\otimes\Pi_{-\sigma Q}$ kills $s_i$, commutes with the contraction, and maps every other $s_j$ to a stabilizer state or $0$, whose contraction is a unit or $0$ by Lemma~\ref{lem:fibre}.
+\end{proof}
+
+Thus a $k$-unit decomposition needs a whole agreement subgroup ($2^{m-1}-1$ non-identity elements) of signed Paulis $(Q,\sigma)$ with $\nu(\Pi_{-\sigma Q}\psi)\le k-1$, and $\nu\le1$ is a lookup in the table of all units ($1\,138\,320$ rays on $4$ qubits). Running the lemma down two levels is enough for:
+
+\begin{theorem}\label{thm:nopairs}
+$\nu(T^{\otimes4})=3$ and $\nu(T^{\otimes6})\ge4$. In particular $T^{\otimes4}$ is not a sum of two Pauli pairs and $T^{\otimes6}$ is not a sum of three.
+\end{theorem}
+\begin{proof}[Proof (computer-assisted)]
+None of the $510$ signed four-qubit Paulis projects $T^{\otimes4}$ onto a unit, while a $2$-unit decomposition needs $7$; and $T\otimes T^{\otimes3}$ is three pairs $\ket0t_i+\omega\ket1t_i$. For every one of the $8190$ signed six-qubit Paulis $(Q,\sigma)$ ($33$ classes; also checked without symmetry) the five-qubit projection $A_Q=\Pi_{-\sigma Q}T^{\otimes6}$ has at most one signed five-qubit Pauli whose projection is a unit (exactly one for the classes $ZZ$ and $-XX$ on a pair, none otherwise), while $\nu(A_Q)\le2$ needs $15$; so $\nu(A_Q)\ge3$ for all $Q$ and $\nu(T^{\otimes6})\ge4$. The unit test is exact: every entry of a canonical unit ray lies in a set of $57$ algebraic numbers, and the projected vectors are snapped to it with tolerance $10^{-6}$. The same code recovers $\nu(T^{\otimes5})=3$ ($150$ cheap signed Paulis, $576$ candidate pair rays, one of which triples is a decomposition).
+\end{proof}
+
+One level deeper the same recursion needs compiled code, and it decides the next two cases.
+
+\begin{theorem}\label{thm:nu7}
+$\nu(T^{\otimes6})\ge5$ and $\nu(T^{\otimes7})=6$. In particular $T^{\otimes7}$ is not a sum of five units, and no Pauli-pair decomposition with $b\le6$ beats $(r,b)=(3,4)$.
+\end{theorem}
+\begin{proof}[Proof (computer-assisted)]
+The upper bound is $\nu(T^{\otimes7})\le\chi(T^{\otimes6})=6$ by pure lifts. Call a signed Pauli $(Q,\sigma)$ \emph{$k$-cheap} if $\nu(\Pi_{-\sigma Q}\psi)\le k$; by Lemma~\ref{lem:unitproj} the agreement subgroup of every unit of a $(k+1)$-unit decomposition consists of $k$-cheap elements. An exact recursive solver for ``$\nu\le k$'' (C++; stabilizer reduction of the projected target, the $k-1$ question tried first, unit lookups on at most four qubits) refutes $\nu(T^{\otimes6})\le4$. For $T^{\otimes7}$ and five units: the $4$-cheap set consists of $1666$ signed Paulis ($7$ of the $42$ classes: $ZZ$ and $-XX$ on a pair, $Z^{\otimes4}$ and $-X^{\otimes4}$ on four qubits, $Z^{\otimes6}$ and $\pm X^{\otimes6}$ on six), and the units whose agreement subgroup lies inside it are $13\,056$ pair rays in $1088$ agreement subgroups, and no singletons. This vocabulary spans $\C^{128}$, so there is no cheap negative. The $3$-cheap set has $140$ elements (the classes of $ZZ$, $-XX$ and $Z^{\otimes6}$), and the $2$-cheap set is empty. Applying Lemma~\ref{lem:unitproj} to two and to three units at once, the agreement subgroups of a five-unit decomposition satisfy $G_i\cap G_j\setminus\{I\}\subseteq$ ($3$-cheap set) for all pairs and $G_i\cap G_j\cap G_k=\{I\}$ for all triples; $16.6\%$ of the $8.5\cdot10^7$ pairs survive. The search runs $u_1$ over the $324$ orbits of the vocabulary under $S_7$, $(u_2,u_3)$ over admissible triangles, and finds $(u_4,u_5)$ as a collision between rows that are collinear after projecting out $u_1,u_2,u_3$ and $T^{\otimes7}$; every candidate is verified by least squares. It examines $6.9\cdot10^7$ triangles and finds no solution, while two planted five-unit instances are recovered.
+\end{proof}
+
+The numbers $1666$, $140$ and $1088$ also occur in the proof of Theorem~\ref{thm:cat7} below, where they were computed by different code for $\cat_7$. The two problems are linked by the sandwich $\nu(T^{\otimes n})\le\chi(\cat_{n+1})\le\chi(T^{\otimes n})$ of Corollary~\ref{cor:sandwich}, but we have not tried to turn the coincidence into a statement.
+
+\paragraph{Two magic bras.} Folding with two magic bras instead of one does not help at these sizes. Let $\nu_2(\psi)=\min\{\chi(B):(\bra{T}^{\otimes2}\otimes I)B\propto\psi\}$; then $\alpha\le\log_2\nu_2(T^{\otimes m})/(m-2)$ and trivially $\nu_2(T^{\otimes m})\le\nu(T^{\otimes(m-1)})$. The exact values are $\nu_2(T^{\otimes m})=1,2,2,3,3$ for $m=2,\dots,6$, equal to the trivial bound in every case, and $\nu_2(T^{\otimes7})\le3$ (which would have given $0.317$) is false; all the refuted statements have empty cheap sets, and positive controls at the same depth pass.
+
+\paragraph{What would improve the exponent.} By \eqref{eq:nu}, $\nu(T^{\otimes(b+1)})<3^{b/4}$ beats $\log_23/4$:
+\begin{center}
+\begin{tabular}{@{}clccl@{}}\toprule
+$b$ & target & would need & known $\nu$ & status\\\midrule
+3 & $T^{\otimes4}$ as $2$ pairs & $r\le2$ & $3$ & closed (Theorem~\ref{thm:nopairs})\\
+4 & $T^{\otimes5}$ as $2$ pairs & $r\le2$ & $3$ & closed ($\chi(T^{\otimes5})=6$)\\
+5 & $T^{\otimes6}$ as $3$ pairs & $r\le3$ & $[5,6]$ & closed (Theorem~\ref{thm:nopairs})\\
+6 & $T^{\otimes7}$ as $5$ pairs & $r\le5$ & $6$ & closed (Theorem~\ref{thm:nu7})\\
+7 & $T^{\otimes8}$ as $6$ pairs & $r\le6$ & $[6,9]$ & open; $0.369$\\
+8 & $T^{\otimes9}$ as $8$ pairs & $r\le8$ & $[6,9]$ & open; $0.375$\\\bottomrule
+\end{tabular}
+\end{center}
+(The upper bounds in the last two lines are $\nu(T^{\otimes n})\le\chi(\cat_{n+1})$, Corollary~\ref{cor:sandwich}, with $\chi(\cat_9)\le\chi(\cat_{10})\le9$.) The open lines need the exact $5$-cheap set of $T^{\otimes8}$, i.e.\ the computation of Theorem~\ref{thm:nu7} run once per class of eight-qubit Paulis. Against them stands the data: none of the stored decompositions ($183$ of rank $6$ for $T^{\otimes5}$, the rank-$6$ ones for $T^{\otimes6}$, all rank-$9$, $10$, $11$ and $12$ ones for $T^{\otimes7}$) contains a single Pauli pair with ratio in $\omega\{\pm1,\pm i\}$, apart from the cat-derived decomposition of \cite{QPG} itself. The lifts found by the annealer are therefore not uniform, which is why they improve finite values without compounding. Section~\ref{sec:hetero} puts pairs, folds and gluing under one roof (maps consuming any number of $T$ qubits, with different numbers in different terms) and shows how far the projection lemma caps that larger class.
+
+\section{The vocabulary argument and $\chi(\cat_7)=6$}
+
+Statement (a) of Section~3 has a consequence that needs no lifting at all.
+
+\begin{lemma}[cheap-Pauli vocabulary]\label{lem:vocab}
+For a target $\psi$ and an integer $r$, let $\mathcal C_r(\psi)$ be the set of signed Paulis $(Q,\sigma)$ such that $\chi(\Pi_{-\sigma Q}\psi)\le r-1$. Then every term $s$ of a decomposition of $\psi$ into $r$ stabilizer states satisfies $\{(Q,\sigma):Qs=\sigma s\}\subseteq\mathcal C_r(\psi)$. In particular, if no Lagrangian with signs lies inside $\mathcal C_r(\psi)$, then $\chi(\psi)>r$.
+\end{lemma}
+
+\begin{proof}
+If $Qs=\sigma s$ then $\Pi_{-\sigma Q}$ kills $s$ and maps the other $r-1$ terms to stabilizer states or zero, so $\chi(\Pi_{-\sigma Q}\psi)\le r-1$.
+\end{proof}
+
+The set of stabilizer states whose signed group lies in $\mathcal C_r(\psi)$, the \emph{vocabulary} $V_r(\psi)$, is found by an exhaustive search over abelian subgroups (with canonical augmentation, each group once), and when it is small the rank-$r$ question becomes a finite search over $r$-subsets of $V_r(\psi)$, organised by the projection lemma exactly as before but with every fibre and every residual restricted to the vocabulary.
+
+\begin{theorem}\label{thm:cat7}
+$\chi(\cat_7)=6$.
+\end{theorem}
+
+\begin{proof}[Proof (computer-assisted)]
+Work in the six-qubit picture, where $\cat_7$ is a vector $A$ with $\chi(A)=\chi(\cat_7)$. Its symmetry group (permutations of the seven qubits, products of two of the $T$-fixing local Cliffords $XS^\dagger$, and the antiunitary $S^{\otimes7}\circ\mathrm{conj}$), transported by the Clifford that maps $Z^{\otimes7}$ to $Z_7$, has $12$ orbits on the $8190$ signed six-qubit Paulis. The exact ranks of the twelve projected five-qubit targets, computed with the enumeration of Section~3 over orbit representatives of the five-qubit projectors under the stabilizer of each class, are $3$ (three classes, the restrictions to $\cat_6$), $4$ (four classes) and $\ge5$ (five classes). The upper bound $\chi(\cat_7)\le6$ is \cite{QPG}.
+
+Rank $4$: $\mathcal C_4$ consists of the three rank-$3$ orbits, $140$ signed Paulis, and contains no signed Lagrangian, so $\chi(\cat_7)\ge5$ by Lemma~\ref{lem:vocab}.
+
+Rank $5$: $\mathcal C_5$ has $1666$ signed Paulis and contains exactly $1088$ signed Lagrangians, i.e.\ $|V_5|=1088$ (cross-checked by recomputing the signed group of each vocabulary state independently and by verifying that $3000$ random stabilizer states avoiding the complement all lie in the vocabulary). A rank-$5$ decomposition has all five terms in $V_5$; by symmetry one term is killed by one of the seven cheap class representatives, at most two directions are killed since every projected rank is $\ge3$, and the survivors project to distinct rays among the projections of $V_5$ (at most $600$ per class). The three configurations, four survivors with independent projections and a residual proportional to a killed vocabulary state, three survivors and two killed vocabulary states, and four survivors with dependent projections and one killed state, are searched exhaustively ($4\cdot10^5$ to $7\cdot10^5$ spanning quadruples per class, $16$ spanning triples in each of two classes) and yield nothing. Hence $\chi(\cat_7)\ge6$.
+\end{proof}
+
+\begin{corollary}\label{cor:cat8}
+$\chi(\cat_m)$ is nondecreasing in $m$, and $\chi(\cat_8)=6$.
+\end{corollary}
+
+\begin{proof}
+$\cat_m\propto\sum_{\abs x\text{ even}}\omega^{\abs x}\ket x$, so contracting the last qubit with $\bra0$ maps $\cat_m$ to $\cat_{m-1}$; this is a stabilizer projection, hence $\chi(\cat_{m-1})\le\chi(\cat_m)$. Then $6=\chi(\cat_7)\le\chi(\cat_8)\le6$ by Theorem~\ref{thm:cat7} and \cite{QPG}.
+\end{proof}
+
+The known values thus come in pairs, $\chi(\cat_3)=\chi(\cat_4)=2$, $\chi(\cat_5)=\chi(\cat_6)=3$, $\chi(\cat_7)=\chi(\cat_8)=6$, followed by $\chi(\cat_9)\le\chi(\cat_{10})\le9$.
+
+For $T^{\otimes7}$ this settles the two classes that looked most dangerous: the cat class now gives the projection bound $1+6=7$, and so do the weight-one classes via $\chi(T^{\otimes6})=6$. The remaining classes, of weight $2$ to $6$, do not need the computation of Theorem~\ref{thm:cat7} either: Lemma~\ref{lem:repair} below gives projected rank at least $\chi(T^{\otimes5})=6$ for every class of weight $1$ to $6$, so $\chi(T^{\otimes7})\ge7$, and Proposition~\ref{prop:galois} gives the same bound from $\chi(\cat_7)=6$. Together with Theorem~\ref{thm:T7} the current range is $7\le\chi(T^{\otimes7})\le9$.
+
+\section{Lower bounds by hand}\label{sec:hand}
+
+The enumerations above stop at $n=6$ (Theorem~\ref{thm:T5}) and at $\cat_7$ (Theorem~\ref{thm:cat7}). Three short arguments push the lower bounds a little further without any search. Each uses the exact values above as input, and each is a one-step recursion, so on its own it gives only linear lower bounds.
+
+\paragraph{The Galois argument.} Put $\cat_n=\sum_{\abs x\text{ even}}i^{\abs x/2}\ket x$ and $D_n=\sum_{\abs x\text{ odd}}i^{(\abs x-1)/2}\ket x$, so that
+\[
+\textstyle\sum_x\omega^{\abs x}\ket x=\cat_n+\omega D_n,\qquad D_n=X_1S_1^\dagger\cat_n .
+\]
+(For $\abs y$ odd, $(X_1S_1^\dagger\cat_n)(y)=(-i)^{1-y_1}\,i^{(\abs y+1)/2-y_1}=i^{(\abs y-1)/2}$.) Both vectors have entries in $\mathbb Q(i)$.
+
+\begin{proposition}\label{prop:galois}
+$\chi(T^{\otimes n})\ge\chi(\cat_n)+1$ for every $n\ge1$. More precisely, a subspace spanned by stabilizer states contains $T^{\otimes n}$ if and only if it contains both $\cat_n$ and $D_n$.
+\end{proposition}
+
+\begin{proof}
+Let $W$ be spanned by stabilizer states $s_1,\dots,s_r$. Up to scalars each $s_j$ has entries in $\{0,\pm1,\pm i\}$, so $W$ is defined over $\mathbb Q(i)$: $W=\ker M$ for a matrix $M$ with entries in $\mathbb Q(i)$. If $T^{\otimes n}\in W$ then $M\cat_n+\omega MD_n=0$ with $M\cat_n,MD_n\in\mathbb Q(i)^N$, and since $\omega\notin\mathbb Q(i)$ both vanish; so $\cat_n,D_n\in W$. Now let $r=\chi(T^{\otimes n})$. The projection $\Pi_+=\Pi_{+Z^{\otimes n}}$ maps each $s_j$ to a stabilizer state or $0$, so $\Pi_+W$ is spanned by at most $r$ stabilizer states and contains $\Pi_+\cat_n=\cat_n$. Its dimension is at most $r-1$, because $D_n$ is a nonzero vector of $W$ killed by $\Pi_+$. Hence $\chi(\cat_n)\le\dim\Pi_+W\le r-1$.
+\end{proof}
+
+Together with $\chi(T^{\otimes n})\le2\chi(\cat_n)$ \cite{QPG} this pins $\chi(T^{\otimes n})$ between $\chi(\cat_n)+1$ and $2\chi(\cat_n)$: sharing of terms between the even and the odd part can save at most a factor $2$. The lower end is attained at $n=1,2,3$, the upper end at $n=1,2,4,5,6$. With Theorem~\ref{thm:cat7} and Corollary~\ref{cor:cat8}: $\chi(T^{\otimes7})\ge7$ and $\chi(T^{\otimes8})\ge7$.
+
+The first half of the proof gives more: every vector of the \emph{Galois pencil} $\Span(\cat_n,D_n)$ lies in every stabilizer-spanned subspace containing $T^{\otimes n}$, so $\chi(T^{\otimes n})\ge\chi(\cat_n+\lambda D_n)$ for every $\lambda$. One point of the pencil is a cat state again.
+
+\begin{corollary}\label{cor:sandwich}
+$\nu(T^{\otimes n})\le\chi(\cat_{n+1})\le\chi(T^{\otimes n})$ for every $n\ge1$.
+\end{corollary}
+
+\begin{proof}
+Apply $\mathrm{CNOT}_{j\to n+1}$ for $j=1,\dots,n$ to $\cat_{n+1}$. On an even-weight string $(y,y_{n+1})$ the last bit becomes $y_{n+1}+\abs y=0$, and the total weight was $2\lceil\abs y/2\rceil$, so the result is $\big(\sum_yi^{\lceil\abs y/2\rceil}\ket y\big)\otimes\ket0=(\cat_n+iD_n)\otimes\ket0$. Hence $\chi(\cat_{n+1})=\chi(\cat_n+iD_n)\le\chi(T^{\otimes n})$. For the left inequality, $\bra TZ\ket T=0$ gives $(\bra T\otimes I)\cat_{n+1}\propto(\bra T\otimes I)(I+Z^{\otimes(n+1)})T^{\otimes(n+1)}\propto T^{\otimes n}$, so $\cat_{n+1}$ is an admissible $B$ in the definition of $\nu$.
+\end{proof}
+
+The right inequality is tight at $n=6$ ($\chi(\cat_7)=6$) and the left one at $n=7$ ($\nu(T^{\otimes7})=6=\chi(\cat_8)$, Theorem~\ref{thm:nu7}). It also ties the two open small cases together: $\chi(T^{\otimes8})\le8$ would force $\chi(\cat_9)\le8$, and $\chi(\cat_9)=9$ would force $\chi(T^{\otimes8})\ge9$. In the other direction $\chi(T^{\otimes n})\le2\chi(\cat_n)$, so the two sequences determine each other up to a factor $2$ and a shift by one.
+
+\paragraph{Contraction with a repaired qubit.} The next lemma replaces the case analysis over Pauli classes by a single stabilizer contraction.
+
+\begin{lemma}\label{lem:repair}
+Let $(Q,\sigma)$ be a signed Pauli on $n$ qubits whose support has size $w$ with $1\le w\le n-1$. Then $\chi(\Pi_{\sigma Q}T^{\otimes n})\ge\chi(T^{\otimes(n-2)})$.
+\end{lemma}
+
+\begin{proof}
+Let $S$ be the support of $Q$, pick $j\in S$ and $k\notin S$, and write $Q=Q_j\otimes Q_{S\setminus j}$. Then $2\Pi_{\sigma Q}T^{\otimes n}=T^{\otimes n}+\sigma\,(Q_j\ket T)\otimes(Q_{S\setminus j}T^{\otimes(S\setminus j)})\otimes T^{\otimes([n]\setminus S)}$. Let $\varphi$ be the single-qubit state orthogonal to $Q_j\ket T$. The single-qubit Clifford orbit of $\ket T$ consists of the $12$ states with Bloch vectors $(\pm1,\pm1,0)/\sqrt2$ and their coordinate permutations; this set is closed under negation (so it contains $\varphi$, which is antipodal to $Q_j\ket T$) and under complex conjugation ($y\mapsto-y$). So there is a single-qubit Clifford $V$ with $V\ket T\propto\bar\varphi$. Moreover $\langle\varphi\vert T\rangle\ne0$, since otherwise $\ket T\propto Q_j\ket T$ would be a Pauli eigenstate. Contract qubits $j$ and $k$ with the stabilizer bra $\bra{\Phi}_{jk}(I\otimes V_k)$, $\bra\Phi=\bra{00}+\bra{11}$. Since $\bra\Phi(a\otimes b)=\langle\bar b\vert a\rangle$, qubit $j$ is paired with $\varphi$: the first term becomes $\langle\varphi\vert T\rangle\,T^{\otimes(n-2)}$ and the second term vanishes because $\langle\varphi\vert Q_j\vert T\rangle=0$. So a stabilizer operation, which does not increase $\chi$, maps $\Pi_{\sigma Q}T^{\otimes n}$ to a nonzero multiple of $T^{\otimes(n-2)}$.
+\end{proof}
+
+\begin{corollary}\label{cor:twostep}
+$\chi(T^{\otimes n})\ge\chi(T^{\otimes(n-2)})+1$ for all $n\ge3$. Hence $\chi(T^{\otimes n})\ge\lfloor(n+7)/2\rfloor$ for $n\ge5$; in particular $\chi(T^{\otimes7})\ge7$, $\chi(T^{\otimes8})\ge7$, $\chi(T^{\otimes9})\ge8$, $\chi(T^{\otimes10})\ge8$.
+\end{corollary}
+
+\begin{proof}
+Let $T^{\otimes n}=\sum_{j\le r}c_js_j$ with $r=\chi(T^{\otimes n})$. The Lagrangian $L_{s_1}$ has dimension $n$, and restricting to qubit $1$ is a linear map $L_{s_1}\to\F_2^2$ whose kernel has dimension at least $n-2\ge1$; a nonzero kernel element is a Pauli $Q$ of weight between $1$ and $n-1$, with $Qs_1=\sigma s_1$. Then $\Pi_{-\sigma Q}$ kills $s_1$ and maps the other terms to stabilizer states or $0$, so $\chi(T^{\otimes(n-2)})\le\chi(\Pi_{-\sigma Q}T^{\otimes n})\le r-1$ by Lemma~\ref{lem:repair}. The numerical bounds follow from $\chi(T^{\otimes5})=\chi(T^{\otimes6})=6$ (Theorem~\ref{thm:T5}).
+\end{proof}
+
+For $n=7$ the lemma settles, in one line, every Pauli class of weight $1$ to $6$ (projected rank at least $6$). Lemma~\ref{lem:projbound} below extends it to the full-weight classes other than $Z^{\otimes n}$, which is therefore the only Pauli whose projection of $T^{\otimes n}$ can have rank below $\chi(T^{\otimes(n-2)})$.
+
+\paragraph{Cat states.} The same idea works for cat states, with the $\langle\cat_2\rvert$ gluing in place of the repaired contraction. Write $c_m=\chi(\cat_m)$ and $\cat^o_m=\sum_{\abs x\text{ odd}}i^{(\abs x+1)/2}\ket x=iX_1S_1^\dagger\cat_m$, a Clifford image of $\cat_m$. For a partition $[m]=A\sqcup R$,
+\begin{equation}\label{eq:blocksplit}
+\cat_m=\cat_A\otimes\cat_R-i\,\cat^o_A\otimes\cat^o_R ,
+\end{equation}
+since for $\abs{x_A},\abs{x_R}$ both odd $i^{(\abs{x_A}+\abs{x_R})/2}=-i\cdot i^{(\abs{x_A}+1)/2}\,i^{(\abs{x_R}+1)/2}$.
+
+\begin{lemma}\label{lem:catproj}
+Let $m\ge3$ and let $Q$ be a Hermitian Pauli of one of the following types: (1) $Q$ anticommutes with $Z^{\otimes m}$; (2) $Q=Z^b$ with $b\notin\{0,1^m\}$; (3) the $X$-part of $Q$ has weight exactly $2$. Then $\chi(\Pi_{\pm Q}\cat_m)\ge c_{m-2}$ for both signs.
+\end{lemma}
+
+\begin{proof}
+(1) $\Pi_{+Z^{\otimes m}}\Pi_{\pm Q}\cat_m=\tfrac12(\cat_m\pm Q\,\Pi_{-Z^{\otimes m}}\cat_m)=\tfrac12\cat_m$, so the rank is at least $c_m\ge c_{m-2}$ (monotonicity, Corollary~\ref{cor:cat8}).
+(2) Let $s=\abs b$. By \eqref{eq:blocksplit}, $\Pi_{+Z^b}\cat_m=\cat_s\otimes\cat_{m-s}$ and $\Pi_{-Z^b}\cat_m=-i\,\cat^o_s\otimes\cat^o_{m-s}$. If $s=1$ or $s=m-1$ the rank is $c_{m-1}\ge c_{m-2}$. Otherwise gluing one qubit of each factor with $\langle\cat_2\rvert$ (after the Clifford taking $\cat^o$ to $\cat$) gives $\cat_{m-2}$.
+(3) Say the $X$-part is supported on $A=\{1,2\}$, so $Q=\pm P_A\otimes Z^{b_R}$ with $P_A\in\{XX,XY,YX,YY\}$ and $R=[m]\setminus A$. Split $\cat_R=\cat_R^{(+)}+\cat_R^{(-)}$ and $\cat^o_R=\cat_R^{o(+)}+\cat_R^{o(-)}$ into $Z^{b_R}$-eigencomponents. By \eqref{eq:blocksplit},
+\[
+\Pi_{\sigma Q}\cat_m=\sum_{\eta=\pm}\Big(\Pi_{\eta\sigma P_A}\cat_A\otimes\cat_R^{(\eta)}-i\,\Pi_{\eta\sigma P_A}\cat^o_A\otimes\cat_R^{o(\eta)}\Big),\qquad \cat_A=\ket{00}+i\ket{11},\ \cat^o_A=i(\ket{01}+\ket{10}).
+\]
+If $P_A\in\{XX,YY\}$, then $P_A$ is $\pm$ the swap on $\Span(\ket{00},\ket{11})$, and $\cat_A=\tfrac{1+i}2(\ket{00}+\ket{11})+\tfrac{1-i}2(\ket{00}-\ket{11})$ is split into its two eigencomponents. Contracting $A$ with $\bra{00}$ kills the odd sector and leaves $\tfrac{1\pm i}2(\Pi_+\mp i\Pi_-)\cat_R$, where $\Pi_\pm$ project onto the $Z^{b_R}$-eigenspaces; $\Pi_+\mp i\Pi_-$ is a Clifford ($e^{\mp i\pi Z^{b_R}/4}$ up to phase). If $P_A\in\{XY,YX\}$, then $\cat_A$ is a $P_A$-eigenvector, the odd-sector eigenvectors are $\ket{01}\pm i\ket{10}$, and $\ket{01}+\ket{10}=\tfrac{1-i}2(\ket{01}+i\ket{10})+\tfrac{1+i}2(\ket{01}-i\ket{10})$; contracting $A$ with $\bra{01}$ kills the even sector and leaves a multiple of $(\Pi_+\pm i\Pi_-)\cat^o_R$. In all cases a stabilizer operation maps $\Pi_{\sigma Q}\cat_m$ to a nonzero Clifford image of $\cat_{m-2}$. (When $b_R\in\{0,1^{m-2}\}$ one eigencomponent is $0$, and the same computation applies.)
+\end{proof}
+
+\begin{lemma}\label{lem:typefree}
+Every stabilizer state $s$ on $m\ge2$ qubits has in its signed stabilizer group an element of type (1), (2) or (3) of Lemma~\ref{lem:catproj}.
+\end{lemma}
+
+\begin{proof}
+Let $\pi\colon L_s\to\F_2^m$ be the $X$-part, so $\dim\pi(L_s)+\dim\ker\pi=m$ and $\ker\pi$ consists of the $Z$-type elements. If $\ker\pi\not\subseteq\{0,1^m\}$ we have type (2). Otherwise $\dim\pi(L_s)\ge m-1$. If $\pi(L_s)$ contains an odd-weight vector we have type (1); if not, $\pi(L_s)$ is the even-weight code, which contains $e_1+e_2$, and the corresponding element is of type (3).
+\end{proof}
+
+\begin{theorem}\label{thm:catstep}
+$\chi(\cat_m)\ge\chi(\cat_{m-2})+1$ for all $m\ge3$. Hence $\chi(\cat_9)\ge7$ and $\chi(\cat_{10})\ge7$, and by Proposition~\ref{prop:galois} $\chi(T^{\otimes9})\ge8$ and $\chi(T^{\otimes10})\ge8$.
+\end{theorem}
+
+\begin{proof}
+Let $\cat_m=\sum_{j\le r}c_js_j$ with $r=c_m$. By Lemma~\ref{lem:typefree}, $s_1$ has a signed stabilizer $(Q,\sigma)$ of type (1)--(3); $\Pi_{-\sigma Q}$ kills $s_1$, so $c_{m-2}\le\chi(\Pi_{-\sigma Q}\cat_m)\le r-1$ by Lemma~\ref{lem:catproj}. The numerical values use $c_7=c_8=6$ (Theorem~\ref{thm:cat7}, Corollary~\ref{cor:cat8}).
+\end{proof}
+
+In particular the target $\chi(\cat_9)\le6$, which would have given $\alpha\le\log_26/7\approx0.369$, is impossible. The values $c_m=1,1,2,2,3,3,6,6$ for $m=1,\dots,8$ meet the bound of Theorem~\ref{thm:catstep} with equality at $m=3,5$ and show that it is far from tight at $m=7$; the gap is where the computer-assisted vocabulary argument of Theorem~\ref{thm:cat7} was needed.
+
+\section{Magic code states reduce to cat states}\label{sec:codes}
+
+Theorem~4 of \cite{QPG} generalises the cat construction to \emph{magic code states}: for a linear code $L\subseteq\F_2^m$ of dimension $k<m/2$, the state $\ket{\hat L}\propto\sum_{x\in L^\perp}\omega^{\abs x}\ket x$ gives $\alpha\le\log_2\chi(\hat L)/(m-2k)$, and $\cat_m$ is the case $k=1$, $L=\langle1^m\rangle$. \cite{QPG} ask whether some code beats $\log_23/4$. The answer is that codes add nothing beyond cat states and tensor powers. For a linear code $C\subseteq\F_2^m$ of dimension $n$ write
+\[
+\psi_C=\sum_{x\in C}\omega^{\abs x}\ket x,\qquad k=m-n=\dim C^\perp,\qquad d=m-2k=2n-m\quad(\text{the \emph{excess}}),
+\]
+so that $\ket{\hat L}=\psi_{L^\perp}$ and the rate of \cite{QPG} is $\log_2\chi(\psi_C)/d$. Examples: $\psi_{\F_2^m}=T^{\otimes m}$ ($d=m$), $\psi_{\text{even}}=\cat_m$ ($d=m-2$). Coset states $\sum_{x\in s+C}\omega^{\abs x}\ket x=\omega^{\abs s}X^s\prod_{i\in s}S_i^\dagger\,\psi_C$ are Clifford images of $\psi_C$, since $\abs{x+s}=\abs x+\abs s-2\abs{x\wedge s}$.
+
+\begin{theorem}\label{thm:codes}
+For every linear code $C$ with excess $d\ge1$,
+\[
+\chi(\psi_C)\ \ge\ \min\big(\chi(\cat_{d+2}),\ \chi(T^{\otimes d})\big).
+\]
+More precisely, stabilizer operations turn $\psi_C$ into $\cat_M$ with $M\ge d+2$ or into $T^{\otimes M'}$ with $M'\ge d$.
+\end{theorem}
+
+\begin{proof}
+We use three moves. Each maps a code state to a code state (up to Cliffords and stabilizer tensor factors), does not increase $\chi$, and does not decrease $d$.
+\begin{enumerate}[label=(M\arabic*),leftmargin=3em,start=0]
+\item \emph{Zero coordinate} ($x_i=0$ on $C$): $\psi_C=\psi_{C'}\otimes\ket0$ with $C'$ the puncture; $m$ drops by one, $n$ is unchanged, $d$ grows by one.
+\item \emph{Repeated coordinate} ($x_i=x_j$ on $C$, $i\ne j$): the pair contributes $\omega^{2x_i}=i^{x_i}$. Apply $S_i^\dagger$ and $\mathrm{CNOT}_{i\to j}$, which turns qubit $j$ into $\ket0$ and removes the phase. If $x_i$ is a linear function of the coordinates other than $i,j$ on $C$, further CNOTs turn qubit $i$ into $\ket0$: $m$ drops by $2$, $n$ is unchanged, $d$ grows by $2$. Otherwise $e_i+e_j\in C$ and $C=C_1\oplus\langle e_i+e_j\rangle$ with disjoint supports, so $\psi_C=\psi_{C_1}\otimes(\ket{00}+i\ket{11})$: $m$ drops by $2$, $n$ by $1$, and $d$ is unchanged.
+\item \emph{Self-gluing}: for $i\ne j$ with $e_i+e_j\notin C^\perp$ and $e_i+e_j\notin C$, contract qubits $i,j$ with $\bra{00}-i\bra{11}$. For $x_i=x_j=1$ the amplitude is $-i\cdot\omega^2\cdot\omega^{\abs{x_{\rm rest}}}=\omega^{\abs{x_{\rm rest}}}$, so the result is $\sum_{x\in C'}\omega^{\abs{x_{\rm rest}}}\ket{x_{\rm rest}}$ with $C'=\{x\in C:x_i=x_j\}$. Since $e_i+e_j\notin C^\perp$, $\dim C'=n-1$; since $e_i+e_j\notin C$, deleting coordinates $i,j$ is injective on $C'$. The result is the code state of a code of length $m-2$ and dimension $n-1$: $d$ is unchanged and $k$ drops by one.
+\end{enumerate}
+Apply (M0) and (M1) while possible; afterwards $C^\perp$ has no words of weight $\le2$. If then $k\ge2$, (M2) applies: otherwise $e_i+e_j\in C$ for all $i\ne j$, so $C$ contains the even-weight code and $k\le1$. Every move lowers $m$, so the process ends with $k\le1$ and excess $d'\ge d$. If $k=0$ the state is $T^{\otimes d'}$, and $\chi(T^{\otimes d})\le\chi(T^{\otimes d'})$ by contracting with $\bra0$. If $k=1$, $C^\perp=\langle l\rangle$ with $\abs l\ge3$ and length $M=d'+2$. If $\abs l=M$ the state is $\cat_M$ and $\chi(\cat_{d+2})\le\chi(\cat_M)$ by Corollary~\ref{cor:cat8}. If $\abs l<M$, take $i\in\operatorname{supp}l$ and $j\notin\operatorname{supp}l$; then $e_i+e_j\notin C$ (it has odd inner product with $l$) and $e_i+e_j\notin C^\perp$, and (M2) gives $T^{\otimes d'}$.
+\end{proof}
+
+\begin{corollary}\label{cor:codes}
+\begin{enumerate}[label=(\roman*),leftmargin=2em]
+\item A code state gives a rate $\log_2\chi(\psi_C)/d$ below $\log_23/4$ only if $\cat_{d+2}$ does in the construction of \cite{QPG} ($\log_2\chi(\cat_{d+2})/d$) or $T^{\otimes d}$ does by sub-multiplicativity ($\log_2\chi(T^{\otimes d})/d$). Codes with $k\ge2$ add no new target.
+\item No code state of excess $d\le7$ beats $\log_23/4$. Beating it needs $\chi(\psi_C)<3^{d/4}$, i.e.\ $\chi\le1,1,2,2,3,5,6$ for $d=1,\dots,7$, while Theorem~\ref{thm:codes} gives $\chi(\psi_C)\ge2,2,3,3,6,6,7$ (from $c_3,\dots,c_9$ and $\chi(T^{\otimes d})$, using Theorems~\ref{thm:T4}, \ref{thm:T5}, \ref{thm:cat7}, \ref{thm:catstep} and Corollary~\ref{cor:twostep}). In particular every code with $k=2$, $m=10$ has $\chi(\psi_C)\ge6$, including the products $\cat_6\otimes\cat_4$ and $\cat_5\otimes\cat_5$ (which also glue directly to $\cat_8$). The first open case is $d=8$, which needs $\chi(\cat_{10})\le8$ or $\chi(T^{\otimes8})\le8$.
+\item Since $T^{\otimes m}\phi$ is a coset code state for every stabilizer state $\phi$ (write $\phi$ as a diagonal Clifford applied to a uniform superposition over an affine subspace; the diagonal part commutes with $T^{\otimes m}$), the same bound covers ``$T$ gates applied to an arbitrary stabilizer state''.
+\end{enumerate}
+\end{corollary}
+
+The proof is the observation that the $\langle\cat_2\rvert$ gluing of \cite{QPG} can also be applied \emph{inside} a single code state, where it lowers $k$ without changing the excess, until only a cat state or a tensor power of $T$ is left. So, for each excess $d$, the codes of excess $d$ are no better than the two simplest ones, $\cat_{d+2}$ and $T^{\otimes d}$, and the question of \cite{QPG} is equivalent to asking whether some cat state or some finite tensor power beats $\log_23/4$.
+
+\section{Why $\cat_6$: symmetric stabilizer states see the weight modulo $4$}\label{sec:sym}
+
+Sections~\ref{sec:uniform} and~\ref{sec:codes} leave $\cat_6$ looking sporadic: no pair decomposition with $b\le6$, no two-bra fold with $m\le7$ and no code state of excess $d\le7$ does better. In the permutation-symmetric setting there is a reason. A vector $\psi(x)=F(\abs x)$ on $m$ qubits is $S_m$-invariant, and we identify it with its weight function $F\colon\{0,\dots,m\}\to\C$; the \emph{interior} is $\{1,\dots,m-1\}$.
+
+\begin{proposition}\label{prop:sym}
+Let $m\ge3$ and let $F$ be the weight function of an $S_m$-invariant stabilizer state. Then $F(w+4)=F(w)$ whenever $1\le w<w+4\le m-1$. Consequently the span $V_m$ of the $S_m$-invariant stabilizer states has dimension at most $\min(m+1,6)$.
+\end{proposition}
+
+\begin{proof}
+The support is an $S_m$-invariant affine subspace $a+V$, and the $S_m$-invariant linear subspaces of $\F_2^m$ are $0$, $\langle1^m\rangle$, the even-weight code and $\F_2^m$. In the first two cases the support lies in $\{0^m,1^m\}$ and the claim is empty. On the full cube a stabilizer state has a unique representation $i^{\sum_jc_jx_j}(-1)^{\sum_{j<l}d_{jl}x_jx_l}$ with $c_j\in\mathbb Z_4$, $d_{jl}\in\mathbb Z_2$; invariance forces $c_j=c$ and $d_{jl}=d$, so $F(w)=i^{cw}(-1)^{d\binom w2}$, which is $4$-periodic because $\binom{w+4}2-\binom w2=4w+6$ is even. If the support is the set of even-weight strings, apply $\mathrm{CNOT}_{j\to m}$ for all $j<m$ as in Corollary~\ref{cor:sandwich}: the result is $G\otimes\ket0$ with $G$ an $S_{m-1}$-invariant stabilizer state of full support and $G(v)=F(2\lceil v/2\rceil)$, so $F(w)=G(w)$ for even $w\le m-1$ and $F$ inherits the $4$-periodicity of $G$ there. Odd supports are the same after $X_m$. For the dimension count, a function that is $4$-periodic on the interior is determined by $F(0)$, $F(m)$ and at most four interior values.
+\end{proof}
+
+A brute-force enumeration for $m\le8$ finds exactly $18$ invariant stabilizer rays for every $m\ge3$ (eight of full support, two on even and two on odd weights, four GHZ states and the two basis states), and $\dim V_m=\min(m+1,6)$. In binary digits $\abs x=w_0+2w_1+4w_2+\cdots$ we have $\omega^{\abs x}=\omega^{w_0}i^{w_1}(-1)^{w_2}$: stabilizer phases reach $w_0$ and $w_1$, while $w_2=e_4(x)\bmod2$ is a quartic polynomial in $x$. The target $T^{\otimes m}$ carries three bits of the weight and a symmetric stabilizer state sees two.
+
+\begin{theorem}\label{thm:window}
+$T^{\otimes m}\in V_m$ if and only if $m\le5$, and $\cat_m\in V_m$ if and only if $m\le6$.
+\end{theorem}
+
+\begin{proof}
+$F(w)=\omega^w$ has $F(w+4)=-F(w)\ne0$, and a pair $w,w+4$ in the interior exists if and only if $m\ge6$. For $\cat_m$ only even weights are in the support, and the first even pair in the interior is $(2,6)$, which needs $m\ge7$. For the converse, $V_m$ is the whole symmetric subspace for $m\le5$, and $\cat_6=\tfrac{-1+i}2E_6+\tfrac{-1-i}2K_6+2(\ket{0^6}-i\ket{1^6})$ with $E_6,K_6$ the even-weight states with weight functions $1$ and $(-1)^{w/2}$; this is the decomposition of \cite{QPG}.
+\end{proof}
+
+At $m=6$ the space $V_6$ has codimension one in the symmetric subspace, cut out by $F(1)=F(5)$. $T^{\otimes6}$ violates this equation ($\omega^5=-\omega$), and the parity projection satisfies it by deleting exactly these two coordinates. The rank is $3$ and not $4$ because the target is a character with values in $\mu_4$: fitting the interior by $E_6$ and $K_6$ leaves defects at the two endpoints whose ratio is $-i$, so they merge into one GHZ state. Within the symmetric window the ranks are optimal, $\chi_{\rm sym}(T^{\otimes m})=2,3,4,6=\chi(T^{\otimes m})$ for $m=2,\dots,5$ and $\chi_{\rm sym}(\cat_m)=1,2,2,3,3$ for $m=2,\dots,6$, so the cost is linear in $m$ while the gain of the gluing is $m-2$ qubits. The exponent $\log_2(m/2)/(m-2)$ is $0.5$ at $m=4$ and $0.396$ at $m=6$, and would be $0.333$ at $m=8$ if the pattern continued. It cannot, since $\dim V_m$ stays $6$: the exponent of \cite{QPG} is the last point of a sequence that the modulo-$4$ wall cuts off.
+
+\begin{theorem}\label{thm:blocks}
+Let $H=\prod_jS_{a_j}\le S_m$ be a Young subgroup with at least two blocks. If $T^{\otimes m}$ or $\cat_m$ is a linear combination of $H$-invariant stabilizer states, then every $a_j\le5$.
+\end{theorem}
+
+\begin{proof}
+Fix the bits outside block $j$, of total weight $v$. Restricting a stabilizer state to a subcube gives a stabilizer state or $0$, and $S_{a_j}$-invariance survives, so every term restricts to an element of $V_{a_j}$ as a function of the block weight $w_j$. The target restricts to $\omega^{w_j+v}$, which is not in $V_{a_j}$ for $a_j\ge6$. For $\cat_m$ choose $v$ odd, which is possible because there is another block; then the restriction is supported on odd $w_j$, where the pair $(1,5)$ lies in the interior as soon as $a_j\ge6$.
+\end{proof}
+
+This explains why the rank-$9$ decomposition of Theorem~\ref{thm:T7} is termwise $S_4\times S_3$-invariant while termwise $S_7$ or $S_6\times S_1$ is impossible. A fully symmetric block of six qubits can be used only as a tensor factor $\cat_6$ of the \emph{target}, which is what gluing does. Exact searches in complete dictionaries of block-invariant stabilizer states support the picture: in the termwise $S_5\times S_5$ model $\chi(\cat_{10})=9$ exactly, attained by the glued decomposition of \cite{QPG}; the same holds for terms that are projectively invariant under the dihedral group $D_5$, or its cyclic subgroup $C_5$, acting on the ten qubits as the edges of $K_5$ ($510$ and $1950$ invariant rays; rank $8$ is excluded class by class with the cheap-Pauli argument, and a rank-$9$ control recovers the glued decomposition). Two further statements are proved by hand in the project notes and not reproduced here: a decomposition of $\cat_9$ or $\cat_{10}$ in which every term is symmetric on some block of at least three qubits has at least $9$ terms, and no transitive permutation group of degree $9$ admits a termwise-invariant decomposition of $\cat_9$ or of $T^{\otimes9}$ (every such group contains a regular $C_3^2$ or $C_9$). None of this bounds the rank of decompositions without symmetry.
+
+\section{Heterogeneous recursions, and how far the projection lemma caps them}\label{sec:hetero}
+
+Gluing, Pauli pairs and the two-bra fold all write $T^{\otimes n}$ as a sum of images of one smaller tensor power under stabilizer-preserving maps. Nothing forces the inputs to have the same size. This section sets up the general class, shows that the projection lemma caps it exactly as far as the linear lower bound of Corollary~\ref{cor:twostep} reaches, and locates the first patterns it cannot decide. We write $\chi(n)=\chi(T^{\otimes n})$, $c_n=\chi(\cat_n)$, and use the unnormalised $\ket T=\ket0+\omega\ket1$.
+
+\paragraph{Stabilizer maps.} A linear map $F\colon(\C^2)^{\otimes m}\to(\C^2)^{\otimes n}$ is a \emph{stabilizer map} if its Choi vector $\ket F=(I\otimes F)\sum_x\ket x\ket x$ is a multiple of a stabilizer state. Cliffords, tensoring with $\ket0$, contraction with $\bra0$, Pauli projections and the maps $E$ of Lemma~\ref{lem:uniform} are stabilizer maps. We use three facts. (a) $F(s)=(\bra{\bar s}\otimes I)\ket F$ is a stabilizer state or $0$ for every stabilizer state $s$. (b) $F\otimes I$ is a stabilizer map, and a composition of stabilizer maps is a stabilizer map or $0$. (c) If $m<n$, the image of $F$ is fixed by at least $n-m$ independent commuting signed Paulis: the stabilizer group of $\ket F$ has dimension $m+n$, its restriction to the $m$ input qubits has rank at most $2m$, and an element $I\otimes Q$ of the kernel satisfies $QF=F$. We call these Paulis \emph{checks} of the term.
+
+\begin{proposition}[heterogeneous recursion]\label{prop:hetero}
+Suppose
+\begin{equation}\label{eq:hetero}
+T^{\otimes n}=\sum_{j=1}^kF_j\big(T^{\otimes m_j}\big),\qquad F_j\text{ stabilizer maps},\quad m_j<n,
+\end{equation}
+and put $d_j=n-m_j$ (the \emph{savings}). Then $\chi(N+n)\le\sum_j\chi(N+m_j)$ for all $N\ge0$, and therefore $\chi(N)=O(\lambda^N)$, i.e.\ $\alpha\le\log_2\lambda$, where $\lambda>1$ is the root of $\sum_j\lambda^{-d_j}=1$.
+\end{proposition}
+
+\begin{proof}
+$T^{\otimes(N+n)}=\sum_j(I_N\otimes F_j)(T^{\otimes(N+m_j)})$; apply (a) and (b) to an optimal decomposition of each $T^{\otimes(N+m_j)}$. The growth rate is that of a linear recurrence with nonnegative coefficients.
+\end{proof}
+
+We call the multiset $\{d_j\}$ the \emph{pattern} of \eqref{eq:hetero} and say that it is \emph{realized at $n$}. A stabilizer term has $d=n$, a Pauli pair $a+\omega\mu Pa=E\ket T$ has $d=n-1$, a decomposition into $r$ stabilizer states is $\{n^r\}$, and $r$ units on $b+1$ qubits are a pattern with all $d_j\in\{b,b+1\}$. The gluing of \cite{QPG} is $\{4,4,4\}$, realized at $n=5$ by Theorem~\ref{thm:recursion}, with $\lambda_0=3^{1/4}$. A pattern beats it if and only if its \emph{weight} $W=\sum_j3^{-d_j/4}$ is below $1$. Two trivial closure properties: if a pattern is realized at $n$, it is realized at every $n'\ge n$ (tensor with $T^{\otimes(n'-n)}$), and so is every pattern with pointwise smaller savings $\ge1$ (a stabilizer map may discard input qubits with $\bra0$, and $\langle0\vert T\rangle=1$). So the set of patterns realized nowhere is closed under increasing the savings.
+
+\paragraph{The projection bound.} Lemma~\ref{lem:repair} extends to Paulis of full weight, with one exception.
+
+\begin{lemma}[projection bound]\label{lem:projbound}
+Let $n\ge2$ and let $(Q,\sigma)$ be a signed Pauli on $n$ qubits with $Q\notin\{I,Z^{\otimes n}\}$. There is a stabilizer map $\Gamma$ from $n$ to $n-2$ qubits with $\Gamma\,\Pi_{\sigma Q}T^{\otimes n}=T^{\otimes(n-2)}$. In particular $\chi(\Pi_{\sigma Q}T^{\otimes n})\ge\chi(n-2)$.
+\end{lemma}
+
+\begin{proof}
+Write $Q=\bigotimes_iQ_i$ with $Q_i\in\{I,X,Y,Z\}$, the sign being absorbed in $\sigma$. \emph{Case 1: $Q_j\ne Q_k$ for some sites $j,k$} (one of them may be $I$). Contract $j,k$ with the singlet bra $\bra{01}-\bra{10}$, for which $(\bra{01}-\bra{10})(a\otimes b)=\det(a,b)$. The term $T^{\otimes n}$ of $2\Pi_{\sigma Q}T^{\otimes n}=T^{\otimes n}+\sigma QT^{\otimes n}$ is annihilated, and the other one becomes $\sigma\det(Q_jT,Q_kT)\,Q_rT^{\otimes(n-2)}$, with $Q_r$ the restriction of $Q$ to the remaining sites. The determinant is nonzero: otherwise $\ket T$ would be an eigenvector of the non-identity Pauli $Q_jQ_k$. Compose with the Pauli $Q_r$ and a scalar. \emph{Case 2: $Q=P^{\otimes n}$ with $P\in\{X,Y\}$.} Contract sites $1,2$ with $\bra{00}$. Since $\langle00\vert T^{\otimes2}\rangle=1$ and $\bra{00}P\otimes P\ket{T^{\otimes2}}=\bra0P\ket T^2=\pm i$ (namely $\omega^2$ for $X$ and $(-i\omega)^2$ for $Y$), the result is $\tfrac12(I\pm i\sigma P^{\otimes(n-2)})T^{\otimes(n-2)}$, and $(I\pm iR)/\sqrt2$ is a Clifford for every Hermitian Pauli $R$.
+\end{proof}
+
+The exception is genuine: $\Pi_{\pm Z^{\otimes n}}T^{\otimes n}$ is $\cat_n$ or $\omega D_n$, of rank $c_n$, and $c_6=3<4=\chi(4)$. It is repaired by gluing instead of contracting: for $\langle\cat_2\rvert=\bra{00}-i\bra{11}$ acting on a fresh $T$ qubit and one qubit of the projected state,
+\begin{equation}\label{eq:catglue}
+\langle\cat_2\rvert\big(T\otimes\cat_n\big)=T^{\otimes(n-1)},\qquad\langle\cat_2\rvert\big(T\otimes\omega D_n\big)=T^{\otimes(n-1)},
+\end{equation}
+as one checks on even and odd $\abs y$ separately (this is the identity behind Theorem~\ref{thm:recursion}).
+
+\begin{corollary}[complement bound]\label{cor:complement}
+Let $T^{\otimes n}=A+B$ with $A$ fixed by a signed Pauli $\sigma Q\ne I$. If $Q\ne Z^{\otimes n}$ then $\chi(B)\ge\chi(n-2)$, and if $Q=Z^{\otimes n}$ then $\chi(B)\ge c_n$.
+\end{corollary}
+
+\begin{proof}
+$\Pi_{-\sigma Q}T^{\otimes n}=\Pi_{-\sigma Q}B$, and Pauli projections do not increase $\chi$.
+\end{proof}
+
+\paragraph{Descent.} Applied to an identity instead of a decomposition, the same step produces a smaller identity.
+
+\begin{lemma}[descent]\label{lem:descent}
+Suppose the pattern $\{d_1,\dots,d_k\}$ is realized at $n$ by \eqref{eq:hetero}, and let $j$ be any index such that $d_i\ge3$ for all $i\ne j$. Then a sub-multiset of $\{d_i-2\}_{i\ne j}$ is realized at $n-2$ or at $n-1$.
+\end{lemma}
+
+\begin{proof}
+By (c) the term $A_j=F_j(T^{\otimes m_j})$ is fixed by some signed Pauli $\sigma Q\ne I$. If $Q\ne Z^{\otimes n}$, apply $\Gamma\,\Pi_{-\sigma Q}$ with $\Gamma$ from Lemma~\ref{lem:projbound}: the left side becomes $T^{\otimes(n-2)}$, the term $A_j$ is killed, and every other term becomes $(\Gamma\Pi_{-\sigma Q}F_i)(T^{\otimes m_i})$, a stabilizer map of $T^{\otimes m_i}$ at size $n-2$, or $0$; its saving is $d_i-2$. If $Q=Z^{\otimes n}$, the remaining terms sum to $\cat_n$ or to $\omega D_n$, and by \eqref{eq:catglue} gluing a fresh $T$ qubit turns the sum into $T^{\otimes(n-1)}$ and each term into a stabilizer map of $T^{\otimes(m_i+1)}$ at size $n-1$, again with saving $d_i-2$. Vanishing terms are dropped.
+\end{proof}
+
+The base of the induction is that $T^{\otimes n}$ is fixed by no signed Pauli other than $I$ (it is a product state and $\ket T$ is not a Pauli eigenstate), so by (c) no pattern with a single term is realized, and the empty pattern is not realized either.
+
+\begin{theorem}[descent criterion]\label{thm:criterion}
+Sort the savings, $d_{(1)}\le\dots\le d_{(k)}$. If $d_{(t)}\ge2t-1$ for all $1\le t\le k$, then the pattern is realized at no $n$.
+\end{theorem}
+
+\begin{proof}
+Induction on $k$; $k=1$ is the base. For $k\ge2$ all savings other than $d_{(1)}$ are at least $3$, so Lemma~\ref{lem:descent} applies to the term with saving $d_{(1)}$. The survivors are a sub-multiset of $\{d_{(t+1)}-2\}_{t\le k-1}$, and $d_{(t+1)}-2\ge2t-1$; passing to a sub-multiset only increases the order statistics. So the survivors satisfy the criterion with fewer terms.
+\end{proof}
+
+For the pattern $\{n^k\}$ of $k$ stabilizer states the criterion reads $n\ge2k-1$, i.e.\ $\chi(n)\ge\lfloor n/2\rfloor+1$: the theorem is the heterogeneous form of the linear bound of Corollary~\ref{cor:twostep}, and this already indicates its reach. Deleting terms in increasing order of savings is optimal, since the term deleted at step $t$ must still have saving at least $1$; so Theorem~\ref{thm:criterion} describes exactly the patterns that iterated descent and the base can exclude. Examples: the ``Fibonacci'' recursion $\{2,4\}$, which would give $\alpha=0.347$, is realized nowhere, and neither is $\{3,3\}$ ($\alpha=1/3$). A pattern with two terms is realized if and only if both savings are at most $2$ ($\{2,2\}$ is $T^{\otimes2}=\cat_2+\omega(\ket{01}+\ket{10})$), so every two-term recursion has $\alpha\ge1/2$. A pattern with three terms and $d_{(2)}\ge3$ is realized if and only if $d_{(3)}\le4$, i.e.\ if and only if it lies below $\{4,4,4\}$.
+
+\begin{theorem}[few terms]\label{thm:kterms}
+Every identity \eqref{eq:hetero} with at most $k$ terms gives an exponent
+\[
+\log_2\lambda\ \ge\ \frac{\log_2k}{2k-2}\qquad(\tfrac12,\ \tfrac{\log_23}4,\ \tfrac13,\ 0.290\ \text{for }k=2,3,4,5).
+\]
+In particular, no identity with at most three terms beats $\log_23/4$: every such identity has $W\ge1$, with equality if and only if its pattern is $\{4,4,4\}$. The same holds for every identity, with any number of terms, all of whose savings are at most $5$.
+\end{theorem}
+
+\begin{proof}
+A realized pattern violates the criterion, so there is $t$ with $d_{(t)}\le2t-2$, and $t\ge2$ because savings are positive. Then $t$ terms have savings at most $2t-2$, so $1=\sum_j\lambda^{-d_j}\ge t\lambda^{-(2t-2)}$ and $\log_2\lambda\ge\log_2t/(2t-2)$, which is decreasing in $t\le k$. For $k\le3$: if $t=2$ then $W\ge2\cdot3^{-1/2}>1$, and if $t=3$ then $W\ge3\cdot3^{-1}=1$ with equality only if all three savings are $4$ and there is no further term. If all savings are at most $5$ and there are at least four terms, $W\ge4\cdot3^{-5/4}>1$.
+\end{proof}
+
+So the gluing identity of \cite{QPG} is optimal among all heterogeneous identities with three terms, and among all with savings at most $5$, for any choice of stabilizer maps. These classes exclude the all-stabilizer patterns $\{n^k\}$ with $k$ and $n$ large, which is why they can be capped with a linear lower bound.
+
+\paragraph{Unit accounting.} Stabilizer maps send units to units or $0$ (a unit is $(\bra T\otimes I)s$ with $s$ a stabilizer state), so an identity \eqref{eq:hetero} at size $n$ requires
+\begin{equation}\label{eq:unitcount}
+\nu(T^{\otimes n})\ \le\ \sum_j\nu(T^{\otimes m_j}),\qquad \nu(T^{\otimes m})=1,1,2,2,3,3,[5,6],6\ \text{ for }m=0,\dots,7 .
+\end{equation}
+This is sharper than the counting test $\chi(n)\le\sum_j\chi(m_j)$. At $n\le5$ all savings are at most $5$, so nothing wins (Theorem~\ref{thm:kterms}). At $n=6$ the winning patterns that survive Theorem~\ref{thm:criterion} are the six four-term patterns of Section~\ref{sec:wall} and $\{6,6,6,6,6\}$; the counting test with $\chi(6)=6$ leaves $\{4,5,6,6\}$, $\{5,5,5,6\}$ and $\{5,5,6,6\}$, and \eqref{eq:unitcount} with $\nu(T^{\otimes6})\ge5$ (Theorem~\ref{thm:nu7}) removes the last two, which have four units. The pattern $\{4,5,6,6\}$ has exactly five units at $n=6$. It is excluded there by a further argument that uses the data of Theorem~\ref{thm:nu7}: the term with saving $4$ has a check group of dimension at least $4$, all of whose elements $(Q,\sigma)$ must satisfy $\nu(\Pi_{-\sigma Q}T^{\otimes6})\le3$ and $\chi(\Pi_{-\sigma Q}T^{\otimes6})\le4$; the $524$ signed Paulis with the first property are, apart from weight one (excluded by the second property, since the projection is then $T^{\otimes5}$ times a stabilizer state), of $Z$-type or $X/Y$-type with weights in $\{2,5,6\}$, and a subspace of such elements has dimension at most $3$. So \emph{no heterogeneous identity at $n\le6$ beats \cite{QPG}}. At $n=7$, \eqref{eq:unitcount} with $\nu(T^{\otimes7})=6$ excludes $\{4,6,6,6\}$, $\{5,6,6,6\}$ and $\{6,6,6,6\}$ (at most five units each). Unlike Theorem~\ref{thm:criterion}, these exclusions hold at one size only.
+
+\begin{remark}[other framings reduce to \eqref{eq:hetero}]\label{rem:framings}
+The project notes show, by arguments we do not reproduce here, that the following generalisations give no new rates. For a complex-linear map $M$, the largest stabilizer rank of $(M\otimes I_N)s$ over all $N$ and all stabilizer states $s$ is the stabilizer rank of its Choi vector, so general maps reduce to \eqref{eq:hetero} with multiplicity. Joint systems of identities for $T^{\otimes n}$, $\cat_n$ and Pauli projections win only if a single-family identity does. One-qubit magic states other than $\ket T$ that arise from projections enter counted in units of stabilizer nullity. Catalysed identities $T^{\otimes n}\otimes R=\sum_jF_j(T^{\otimes m_j}\otimes R)$ have the same infimal rate as plain ones, and only catalysts of the form $T^{\otimes c}\otimes$(stabilizer) are lossless. Identities with $\mu_8$-phased coefficients gain one qubit of saving for free in odd positions (the ``parity bump'', which is how the three units of $T^{\otimes4}$ become the three pairs of $T^{\otimes5}$ in \cite{QPG}), but a $\mu_8$ identity at $n$ is an ordinary identity at $n+1$ with savings $2\lceil d_j/2\rceil$, so this is not a new mechanism either.
+\end{remark}
+
+\subsection{The four-term wall}\label{sec:wall}
+
+With four terms descent stops. A pattern that survives Theorem~\ref{thm:criterion} and has $W<1$ is one of
+\begin{center}
+\begin{tabular}{@{}lcccccc@{}}\toprule
+pattern & $\{4,5,6,6\}$ & $\{5,5,5,6\}$ & $\{4,6,6,6\}$ & $\{5,5,6,6\}$ & $\{5,6,6,6\}$ & $\{6,6,6,6\}$\\\midrule
+$W$ & $0.971$ & $0.952$ & $0.911$ & $0.892$ & $0.831$ & $0.770$\\
+$\log_2\lambda$ & $0.388$ & $0.383$ & $0.371$ & $0.366$ & $0.349$ & $0.333$\\\bottomrule
+\end{tabular}
+\end{center}
+(every other four-term survivor has $W>1$: $\{5,5,5,5\}$ has $1.013$, $\{3,6,6,6\}$ has $1.016$, $\{4,5,5,6\}$ has $1.032$). Each row dominates one of the first two, and unrealized patterns stay unrealized when savings increase, so:
+
+\begin{corollary}\label{cor:wall}
+``No identity \eqref{eq:hetero} with at most four terms beats $\log_23/4$'' is equivalent to: $\{4,5,6,6\}$ and $\{5,5,5,6\}$ are realized at no $n$.
+\end{corollary}
+
+Descent cannot decide either pattern, with any choice of deleted term and any depth: deleting one term leaves savings at most $4$, i.e.\ a pattern below $\{4,4,4\}$, and all of those are realized. What descent does give are constraints on a hypothetical identity.
+
+\begin{proposition}\label{prop:nosharing}
+In an identity whose pattern is one of the six above, the four terms are linearly independent, and no two of them are fixed by the same signed Pauli.
+\end{proposition}
+
+\begin{proof}
+A linear relation would let one term be eliminated, leaving a three-term identity with savings at least $4,5,5$, which Theorem~\ref{thm:criterion} excludes. If two terms share a check $\sigma Q$, the step of Lemma~\ref{lem:descent} kills both, and the two survivors have savings at least $2$ and $3$, which the criterion excludes as well.
+\end{proof}
+
+The exclusions by \eqref{eq:unitcount} show that the wall is not reached before $n=7$, where $\{4,5,6,6\}$ passes unit accounting with equality and $\{5,5,5,6\}$ needs $\chi(7)\le8$. Beyond that the status is the following; the statements are proved in the project notes (\texttt{attacks/round20-wall/}) with the caveat that they have been checked by one referee pass only, and we record them as claims.
+\begin{itemize}[leftmargin=2em]
+\item \emph{Counting cannot decide the wall.} Norm and stabilizer-extent budgets are not tight even at $\{4,4,4\}$. Any subadditive stabilizer monotone $g$ (flattening ranks, Galois ranks, and so on) excludes a wall pattern only if it satisfies a jump condition of the type $g(N)>2g(N-4)$ infinitely often, which for regular growth is already an exponential lower bound at rate about $0.38$. Galois labels of the terms, iteration of the identity, projections onto several checks at once and the symplectic position of the four check groups all lead back to statements implied by the single-check bound.
+\item \emph{Exact vanishing and locality do bite.} Whether $\Pi_{G}T^{\otimes n}=0$ for a check group $G$ is not a symplectic invariant (it is the vanishing of a signed weight enumerator), and it localises identities. If $T^{\otimes N}=B+B'$ with both check groups of dimension at least $2$, then both have dimension exactly $2$ with weight-two checks on a pair or a triangle. Every $\{4,4,4\}$ identity is $T^{\otimes(n-c)}\otimes(\text{core})$ with $c\le15$, and every $\{6,6,6,6\}$ identity reduces to cores on at most $42$ qubits. In all three wall patterns a generic commuting pair of checks from two different terms has joint support at most $6$: spread-out configurations are impossible, and only magic clustered on about six qubits survives. Terms have the normal form $C_j(\ket{0^{d_j}}\otimes\Pi_{G_j}T^{\otimes m_j})$ with stabilizer dimension at most $6$.
+\item \emph{A relaxation.} Replacing each term by the code space it lies in (require $T^{\otimes n}\in\sum_jC_j$ with $\dim C_j\le2^{n-d_j}$) keeps descent valid verbatim and defines invariants $\rho^\infty_d$ with $\rho^\infty_2=2$, $\rho^\infty_4=3$ and $4\le\rho^\infty_5,\rho^\infty_6\le6$; $\rho^\infty_6\ge5$ would exclude $\{6,6,6,6\}$ and $\rho^\infty_5\ge5$ would exclude $\{5,5,5,6\}$.
+\item \emph{Leverage of small exact values.} $\chi(T^{\otimes7})\ge9$ alone would exclude $\{5,5,5,6\}$ for $n\le7$, $\{6,6,6,6\}$ for $n\le8$ and $\{5,5,5,5\}$ for $n\le7$.
+\end{itemize}
+The picture these results converge on is that a wall identity is a small core tensored with idle $T$ qubits. A \emph{core bound} (every wall identity is $T^{\otimes(n-c)}\otimes(\text{core})$ with $c\le8$, say) would make Corollary~\ref{cor:wall} a finite statement at $n=6,7,8$, to be settled by small exact ranks of the kind computed in this note. A cap on \emph{all} patterns, on the other hand, contains $\chi(n)\ge3^{n/4}$ (the patterns $\{n^k\}$), an exponential lower bound far beyond the known polynomial ones; we do not know whether the four-term wall is of that difficulty, and nothing proved so far says that it is.
+
+\section{What does and does not scale}
+
+The number of stabilizer states grows like $2^{n^2/2}$, so the direct pair search at the bottom of the recursion is confined to $n_0\le4$. The number of fibre choices per projected basis is $(4\cdot2^{n-1}+1)^{r-k}$, and the number of projected subspaces to lift grows with the gap between $r-k$ and $\chi(A)$. Both are manageable at $n=5$ and become a matter of days of computation at $n=6$.
+
+The structural limit is sharper. Weight-one Paulis always cost one qubit and kill one term, so the recursion $\chi(\psi)\ge1+\min_{Q,\epsilon}\chi(\Pi_{\epsilon Q}\psi)$ certifies at most $n+1$ for $T^{\otimes n}$ (indeed $\chi(\Pi_{\pm X_1}T^{\otimes n})=\chi(T^{\otimes(n-1)})$). The algorithm stays exact beyond that only by enumerating non-optimal decompositions of the projected targets, whose number explodes with the gap. Since $\chi(T^{\otimes n})$ grows like $2^{0.4n}$ eventually, the method cannot decide $\chi(T^{\otimes n})$ once $\chi(T^{\otimes n})>n+1$, which the known bounds allow from $n=7$ on ($7\le\chi(T^{\otimes7})\le9$ against $n+1=8$). What can survive to larger $n$ is the cheap-Pauli constraint as a \emph{proof technique}: an argument that too few classes are cheap for rank $r$, as in the proof of Theorem~\ref{thm:T5}, needs the ranks of the projected targets, not their decompositions.
+
+\section{Open questions and next steps}\label{sec:open}
+
+\begin{enumerate}[leftmargin=2em]
+\item $\chi(\cat_7)=6$ (added 2026-09-17): the projection recursion gives only $\ge4$, but the cheap-Pauli constraint at rank $5$ leaves a vocabulary of $1088$ six-qubit stabilizer states, and an exhaustive search over decompositions built from that vocabulary finds none of rank $5$. Determine $\chi(T^{\otimes7})\in[7,9]$ (upper bound Theorem~\ref{thm:T7}, lower bound Section~\ref{sec:hand}); by Lemma~\ref{lem:repair} only the full-weight classes can have projected rank below $6$, so a proof of $\chi(T^{\otimes7})\ge8$ by the vocabulary method needs the projected ranks of those classes and the lifting condition, as for $\cat_7$. On the upper side, rank $8$ was searched without success over the $ZZ$ pair slice with $(p,k)=(6,2)$ ($600$ decompositions of $T^{\otimes5}$ in $38$ families, residual floor $0.142$) and $(7,1)$ ($400$ seven-term decompositions, floor $0.226$) and over the $-XX$ pair slice with $(6,2)$ ($400$, floor $0.160$); near-misses at ranks where solutions exist are $0.02$--$0.05$, so these floors suggest, without proving, that this family of slices stops at $9$. Untried at rank $8$: the weight-one Paulis with $A\propto T^{\otimes6}$ and a rank-$2$ residual over $\cat_7$.
+\item Why do only some decompositions of the projected target lift? At $n=7$ the lifting decompositions of $T^{\otimes5}$ form one family by $\abs{d_i}^2$ pattern out of $25$; at $n=6$ the lift over the $ZZ$ slice succeeds only from the orthogonal (equal-$\abs{d_i}$) decompositions of $T^{\otimes4}$. A criterion for liftability, read off from the decomposition of $A$, would turn the search into an enumeration.
+\item $T^{\otimes8}$. The bound $12$ did not move: rank $11$ over the $ZZ$ pair slice with $A=\phi\otimes T^{\otimes6}$ failed for $221$ rank-$6$ decompositions of $T^{\otimes6}$, and over the weight-one slices with $A\propto T^{\otimes7}$ decomposed by the rank-$9$ solutions ($p=9$, $k=2$) for all $14$ attempts. Two differences from $n=7$ may explain this. First, $12$ at $n=8$ is already an optimised value ($2\chi(\cat_8)$, rate $\log_212/8=0.448$), whereas $12$ at $n=7$ was a product bound (rate $0.512$) with slack. Second, the search feeds on the variety of decompositions of the projected target: $T^{\otimes5}$ at rank $6=\chi(T^{\otimes6})$ is loose and has at least $38$ families, while every rank-$6$ decomposition of $T^{\otimes6}$ we can produce, from the cat slice or from the pair slices, lies in the single family $\abs{d_i}^2\propto(1,1,2,2,2,2)$. No positive control was run at $n=8$ (recovering a known rank-$12$ decomposition with fibre moves switched on), so the negative result is weaker than the rank-$8$ one at $n=7$. To try, in this order: that control; the cat slice $A=\cat_8$ ($p=6$, $k=5$); the pair slice with seven-term decompositions of $T^{\otimes6}$, $(p,k)=(7,4)$, which restores variety; the $-XX$ pair slice.
+\item $T^{\otimes9}$. The best known bound is $18$, inherited from $\chi(T^{\otimes10})\le2\chi(\cat_{10})\le18$ \cite{QPG}, equal to the product bound $\chi(T^{\otimes7})\chi(T^{\otimes2})$ from Theorem~\ref{thm:T7} and to $3\chi(T^{\otimes5})$ from Theorem~\ref{thm:recursion}; its rate $\log_218/9=0.463$ is off the trend of the optimised even cases, as $12$ was at $n=7$. Over the $ZZ$ pair slice $A=\phi\otimes T^{\otimes7}$, so a rank-$p$ decomposition of $T^{\otimes7}$ gives the pure-lift bound $2p$, and any $(p,k)$ with $p+k\le17$ is new: $(9,\le8)$, $(10,\le7)$, $(11,\le6)$, with $7$, $14$ and $64$ decompositions of $T^{\otimes7}$ in hand and more available from the family-restricted search. This is the configuration in which $n=7$ went from $12$ to $11$ at once and then to $9$; the caveat is that $T^{\otimes7}$ is not known to be loose in the strong sense in which $T^{\otimes5}$ is ($\chi(T^{\otimes5})=\chi(T^{\otimes6})$), and all rank-$9$ solutions so far come from one family. Plan: replace the $D^4$ deduplication in the fibre table by hashing (the slice dimension is $D=256$); a positive control at rank $18$; then $k=8$ downwards, watching for the jump in the residual floor; family statistics at each rank. If the values at odd $n$ keep falling halfway between the even ones ($6,9,12$), the guess is $15$.
+\item The exponent. The bound $\alpha\le\log_23/4=0.3963$ of \cite{QPG} comes from $\chi(\cat_6)=3$ and gluing, $\chi(\cat_{\ell(m-2)+2})\le\chi(\cat_m)^\ell$, i.e.\ $\alpha\le\log_2\chi(\cat_m)/(m-2)$; it does not come from a value of $\chi(T^{\otimes n})$. Section~\ref{sec:uniform} restates it as the Pauli-pair recursion $(r,b)=(3,4)$ and lists the pair decompositions of $T^{\otimes6},\dots,T^{\otimes9}$ that would improve it; Theorems~\ref{thm:nopairs} and~\ref{thm:nu7} close $T^{\otimes4}$, $T^{\otimes6}$ and $T^{\otimes7}$, and the smallest open one is $\nu(T^{\otimes8})\le6$. Going through $T^{\otimes n}$ directly one needs $\chi(T^{\otimes n})<3^{n/4}$, i.e.\ $\le8,11,15,46$ at $n=8,9,10,14$ against the known $12,18,18,54$: at $n=4\ell+2$ the known bound $2\cdot3^\ell$ is a constant factor $2/\sqrt3$ above the threshold, so larger $n$ does not help. Through cat states one needs $\chi(\cat_m)<3^{(m-2)/4}$: $\chi(\cat_8)\le5$ is impossible by Corollary~\ref{cor:cat8}; $\chi(\cat_9)\le6$, which would give $0.369$, is impossible by Theorem~\ref{thm:catstep}; and $\chi(\cat_{10})\le8$, \emph{one term} below the glued bound $3\times3$, would give $\alpha\le\log_28/8=0.375$ (and $\chi(T^{\otimes10})\le16$); the next single-term target is $\chi(\cat_{14})\le26$. So the question is whether $\chi(\cat_{10})\le8$ (known: $7\le\chi(\cat_{10})\le9$). Magic code states with $k\ge2$ add no further target (Corollary~\ref{cor:codes}): the first open excess is $d=8$, i.e.\ again $\chi(\cat_{10})\le8$ or $\chi(T^{\otimes8})\le8$. The glued $9$ is a product bound and has, as far as we know, not been optimised directly; against this, every small case settled so far ($\chi(T^{\otimes6})$, $\chi(\cat_7)$, $\chi(\cat_8)$) turned out tight. $\cat_{10}$ is a nine-qubit vector, so the fibre search runs at $D=256$ as for $T^{\otimes9}$. Plan: compute which slices $(Q,\epsilon)$ see the explicit nine-term decomposition and with which $(p,k)$, as was done for $T^{\otimes6}$ and $T^{\otimes7}$, and search $p+k=8$ there; slices adapted to the gluing (e.g.\ $Z^{\otimes5}$ on half of the qubits, where $\cat_{10}=\cat_5\otimes\cat_5+\cat_5'\otimes\cat_5'$) are more promising than the pair slice, on which $A=\phi\otimes\cat_8$ has $p=6$ and one would need $k\le2$. A cheap first test is $\chi(\cat_9)\le8$ at $D=128$. \emph{Update.} Three targeted searches found nothing. (i) A $\mu_8$-phased $8$-term $\cat_9$ lifts to an $8$-term $\cat_{10}$ (the lifted terms are $a\ket0+iX^{\otimes9}\bar a\ket1$); a heat-bath search over the full Pauli neighbourhood finds none in $315$ chains (residual floor $0.233$; $0.210$ without the phase restriction, $0.336$ at rank $7$), while the same engine recovers $\mu_8$-phased rank-$9$ decompositions of $\cat_9$ and rank-$6$ ones of $\cat_8$. All floors are truncations of the glued decomposition of \cite{QPG}. (ii) $\chi(\cat_{10})=9$ exactly in the termwise $D_5$- and $C_5$-invariant edge models (Section~\ref{sec:sym}). (iii) $T^{\otimes12}$ at cost $26$ in the termwise $S_3^{4}$ model reduces to an $11$-term $T^{\otimes8}$ that is termwise $S_3\times S_3$-invariant on six of the qubits; a swap search finds $12$ terms in every run and $11$ in none (floors $0.068$ to $0.076$), but it failed one solvable control, so this is evidence and not a proof. A by-product is a family of rank-$9$ decompositions of $T^{\otimes7}$, termwise invariant under $S_1\times S_3\times S_3$, inequivalent to the two of Section~\ref{sec:uniform}. The single most informative computation left is the exact value of $\chi(\cat_9)\in\{7,8,9\}$; by Corollary~\ref{cor:sandwich}, $\chi(\cat_9)=9$ would give $\chi(T^{\otimes8})\ge9$.
+\item The four-term wall (Section~\ref{sec:wall}). Are $\{4,5,6,6\}$ and $\{5,5,5,6\}$ realized at some $n$? The next step by hand is a core bound: every such identity is $T^{\otimes(n-c)}\otimes(\text{core})$ with $c$ bounded, using pair locality, the locality of $\{4,4,4\}$ identities and two-term rigidity. The finite remainder needs small exact values: $\chi(T^{\otimes7})\ge9$, the relaxation invariants $\rho^\infty_5,\rho^\infty_6\ge5$, or a joint cheap-set lookup for $\{4,5,6,6\}$ at $n=7$, where the pattern is tight for unit accounting. Is every $\{4,4,4\}$ identity the gluing identity on five qubits times idle $T$ qubits?
+\item $\chi(T^{\otimes7})\ge8$. A seven-term decomposition has seven pairwise non-proportional even parts inside an optimal six-dimensional $\cat_7$ space, and at least one term whose coordinates in the Galois pencil have ratio outside $\{0,\infty,\pm1,\pm i\}$; by descent it forces an optimal decomposition of $T^{\otimes5}$ with such a term. So $\chi(T^{\otimes7})\ge8$ would follow from $\chi(\cat_5+\mu D_5)=6$ for all other $\mu\in\mathbb Q(i)$, a statement that can be checked against the complete list of rank-$6$ decompositions of $T^{\otimes5}$.
+\item Do the rigidity features persist at $n=5$: the small vocabulary, the absence of single-qubit $Z$ stabilizers, the coefficient ring, product terms with irrational coefficients?
+\item Is there a conceptual reason for the ``cheap'' classes at $n=4,5$ ($-XX$ and $ZZ$ on pairs, $\pm X^{\otimes n}$, $Z^{\otimes n}$)? They are the Paulis whose projection of $T^{\otimes n}$ is a superposition of two product states with the largest overlap, which suggests a fidelity-type explanation.
+\end{enumerate}
+
+\section*{Code and data}
+Scripts and logs are in \texttt{attacks/round10-nonpauli/} of the project repository (\texttt{t4\_step*.py}, \texttt{t4\_complete.py}, \texttt{rank4lib.py}, \texttt{rank3lib.py}, \texttt{t5\_step*.py}); the README there has the full orbit table for $n=4$. The fibre search of Theorem~\ref{thm:T7} is in \texttt{attacks/round11-fibre-sa/} (\texttt{n7/sweep.py}, \texttt{n7/targeted.py}); the rank-$9$ decomposition is \texttt{n7/T7\_rank9\_exact.json} and the independent verifier is \texttt{n7/verify\_exact.py}; the recursion of Theorem~\ref{thm:recursion} and its rank-$9$ decomposition are checked by \texttt{n7/pair\_recursion.py} (output \texttt{n7/T7\_rank9\_recursion.npy}); the C++ engine is \texttt{fibre\_anneal} in the \texttt{stabrank} package (\texttt{cpp/src/fibre\_engine.cpp}), and the logs of the runs quoted in Section~\ref{sec:open} are in \texttt{n7/remote/}. The unit-projection computations of Theorem~\ref{thm:nopairs} are in \texttt{attacks/round13-pairs/} (\texttt{pairlib.py}, \texttt{run\_pairs.py}, exact re-verification \texttt{verify\_t6.py}; README with the counts per class), and those of Theorem~\ref{thm:nu7} in the same directory (\texttt{cpp/nu\_exact2.cpp}, \texttt{t7\_top.py}, \texttt{t7\_search.py}, logs in \texttt{t7cls/}, \texttt{t7cls3/}, \texttt{t7search/}); the two-bra fold is in \texttt{attacks/round14-w2/}. The symmetric dictionaries of Section~\ref{sec:sym} are in \texttt{attacks/round15-symmetric/} and the searches quoted in Section~\ref{sec:open} in \texttt{attacks/round17-cat9/} (reports \texttt{A-cat9-mu8.md}, \texttt{B-s3-young.md}, \texttt{C-edge-d5.md}). Section~\ref{sec:hetero} has no computational part beyond Theorems~\ref{thm:nopairs} and~\ref{thm:nu7}; the hand arguments it summarises, including those quoted without proof in Remark~\ref{rem:framings} and Section~\ref{sec:wall}, are in \texttt{attacks/round18-pure/}, \texttt{attacks/round19-pure/} and \texttt{attacks/round20-wall/}, each with a synthesis at the end of its README.
+
+\section*{Use of AI}
+The algorithm, the computations and this text were produced with substantial assistance from Claude (Anthropic; Claude Fable 5.1 and Claude Opus 5 through Claude Code, September 2026). The author is responsible for the content.
+
+\appendix
+\section{A rank-$9$ decomposition of $\ket T^{\otimes7}$}
+
+$\sum_{x\in\F_2^7}\omega^{\abs x}\ket x=\sum_{j=1}^9c_js_j$, where $s_j$ is the stabilizer state with the signed generators listed (qubit $1$ is the leftmost letter), normalised so that its first nonzero amplitude in lexicographic order is $1$. Relative to $Z_1Z_2$, terms $1$--$6$ are the mixed lifts and $7$--$9$ are killed; terms $2$ and $3$ are product states. The identity was re-verified in exact arithmetic with the states rebuilt from these generators (\texttt{n7/generators.py}).
+
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{@{}cll@{}}\toprule
+$j$ & generators of the stabilizer group of $s_j$ & $c_j$\\\midrule
+1 & $+\mathtt{IIIIXIX},\ +\mathtt{XIIIIIX},\ +\mathtt{IIIIIYX},\ +\mathtt{IIIYIIX},\ +\mathtt{IIYIIIX},\ +\mathtt{IYIIIIX},\ +\mathtt{ZXXXZXY}$ & $\frac14-\frac{1+\sqrt2}4i$ \\
+2 & $-\mathtt{IIIIIIX},\ -\mathtt{IIIIIXI},\ -\mathtt{IIIIXII},\ -\mathtt{IIIXIII},\ -\mathtt{IIXIIII},\ -\mathtt{XIIIIII},\ -\mathtt{IYIIIII}$ & $-\frac14+\frac{1-\sqrt2}4i$ \\
+3 & $+\mathtt{IIIIIXI},\ +\mathtt{IIIXIII},\ +\mathtt{IIXIIII},\ +\mathtt{IXIIIII},\ +\mathtt{IIIIIIY},\ +\mathtt{IIIIYII},\ +\mathtt{YIIIIII}$ & $\frac{1+\sqrt2}4+\frac14i$ \\
+4 & $+\mathtt{IXIIIIY},\ +\mathtt{IXIIIYI},\ +\mathtt{IXIIYII},\ +\mathtt{IXIYIII},\ +\mathtt{IXYIIII},\ +\mathtt{YXIIIII},\ +\mathtt{XYXXXXX}$ & $\frac{\sqrt2-1}4-\frac14i$ \\
+5 & $+\mathtt{IIIIXIX},\ +\mathtt{XIIIIIX},\ +\mathtt{IIIZIZI},\ +\mathtt{IIZIIZI},\ +\mathtt{IYIIIIX},\ +\mathtt{IIXXIYI},\ +\mathtt{ZXIIZIY}$ & $\frac12+\frac{1+\sqrt2}2i$ \\
+6 & $+\mathtt{IXIIIIY},\ +\mathtt{IXIIYII},\ +\mathtt{IIIZIZI},\ +\mathtt{IIZIIZI},\ +\mathtt{YXIIIII},\ -\mathtt{IIXXIYI},\ -\mathtt{XYIIXIX}$ & $\frac{1-\sqrt2}2-\frac12i$ \\
+7 & $+\mathtt{IIIIZIZ},\ +\mathtt{IIIZIZI},\ +\mathtt{IIZIIZI},\ -\mathtt{IZIIIIZ},\ +\mathtt{ZIIIIIZ},\ +\mathtt{IIXXIXI},\ +\mathtt{XXIIXIX}$ & $-1+(\sqrt2-1)i$ \\
+8 & $+\mathtt{IIIIZIZ},\ +\mathtt{IIIYIYI},\ +\mathtt{IIYIIYI},\ -\mathtt{IZIIIIZ},\ +\mathtt{ZIIIIIZ},\ -\mathtt{IIXXIZZ},\ +\mathtt{XXIIXYY}$ & $\frac{2+\sqrt2}2-\frac{\sqrt2}2i$ \\
+9 & $+\mathtt{IIIXIXI},\ +\mathtt{IIXIIXI},\ +\mathtt{IIIIZIZ},\ -\mathtt{IZIIIIZ},\ +\mathtt{ZIIIIIZ},\ -\mathtt{IIZZIZZ},\ +\mathtt{XXIIXXX}$ & $-\frac{\sqrt2}2+\frac{2-\sqrt2}2i$ \\\bottomrule
+\end{tabular}
+\end{center}}
+
+\begin{thebibliography}{9}
+\bibitem{Wstate} F.~Labib, \emph{The stabilizer rank of the W state}, manuscript (2026).
+\bibitem{BSS} S.~Bravyi, G.~Smith and J.~A.~Smolin, \emph{Trading classical and quantum computational resources}, Phys.\ Rev.\ X 6 (2016), 021043.
+\bibitem{QPG} H.~Qassim, H.~Pashayan and D.~Gosset, \emph{Improved upper bounds on the stabilizer rank of magic states}, Quantum 5 (2021), 606, arXiv:2106.07740.
+\end{thebibliography}
+\end{document}

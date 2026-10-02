@@ -1,0 +1,4 @@
+H = S5xS3xS1, target cat_9, k = 6: dictionary 9720, grid dim 48, 126 invariant signed Paulis; dictionary elements without invariant stabiliser: 0   (15s)
+  cheap invariant Paulis: ['+ZZZ']
+  vocabulary after the cheap filter: 0 of 9720   (7540s)
+RESULT: rank_H(cat_9) <= 6 with H = S5xS3xS1: False   [1326940 subproblems, 7540s]

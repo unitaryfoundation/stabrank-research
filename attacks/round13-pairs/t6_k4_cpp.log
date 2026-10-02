@@ -1,0 +1,3 @@
+self-test ok (92160 group elements)
+  [m=6 k=4] cheap 524, vocabulary 0 (0 singletons), v1 reps 0 (75s)
+RESULT: nu(T^6) <= 4 is FALSE  [75s, leaves 34429581]

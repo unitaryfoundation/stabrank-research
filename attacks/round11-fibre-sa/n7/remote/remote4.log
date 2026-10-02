@@ -1,0 +1,81 @@
+=== 14:36 sweep 6 pair ZZIIII 1 4 2 6000 449 8 200000 [FAMILY= POOL= TAG=]
+[T^6 pair +ZZIIII p=4 k=2 rank 6] stage 1: 189 distinct decompositions in 13 families; 8 chains x 200000 moves on 224 procs (42s)
+[T^6 pair +ZZIIII p=4 k=2 rank 6] 8/189 decompositions lift, 25 verified hits; lowest miss 0.0732; 212s
+    family (np.float64(0.25), np.float64(0.25), np.float64(0.25), np.float64(0.25)): 8/16 lift, best miss 0.0732
+    family (np.float64(0.033), np.float64(0.193), np.float64(0.193), np.float64(0.58)): 0/32 lift, best miss 0.2286
+    family (np.float64(0.167), np.float64(0.167), np.float64(0.333), np.float64(0.333)): 0/30 lift, best miss 0.2286
+    family (np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.4)): 0/24 lift, best miss 0.2192
+    family (np.float64(0.041), np.float64(0.24), np.float64(0.24), np.float64(0.479)): 0/16 lift, best miss 0.1464
+    family (np.float64(0.017), np.float64(0.2), np.float64(0.2), np.float64(0.583)): 0/16 lift, best miss 0.2011
+    family (np.float64(0.028), np.float64(0.162), np.float64(0.162), np.float64(0.648)): 0/16 lift, best miss 0.2090
+    family (np.float64(0.111), np.float64(0.111), np.float64(0.333), np.float64(0.444)): 0/11 lift, best miss 0.2286
+    family (np.float64(0.092), np.float64(0.092), np.float64(0.277), np.float64(0.538)): 0/8 lift, best miss 0.2276
+    family (np.float64(0.2), np.float64(0.2), np.float64(0.3), np.float64(0.3)): 0/7 lift, best miss 0.2286
+    family (np.float64(0.085), np.float64(0.085), np.float64(0.338), np.float64(0.493)): 0/6 lift, best miss 0.2276
+    family (np.float64(0.143), np.float64(0.143), np.float64(0.286), np.float64(0.429)): 0/4 lift, best miss 0.2286
+=== 14:39 sweep 6 pair XXIIII -1 4 2 6000 449 8 200000 [FAMILY= POOL= TAG=]
+[T^6 pair -XXIIII p=4 k=2 rank 6] stage 1: 192 distinct decompositions in 13 families; 8 chains x 200000 moves on 224 procs (45s)
+[T^6 pair -XXIIII p=4 k=2 rank 6] 2/192 decompositions lift, 2 verified hits; lowest miss 0.0959; 217s
+    family (np.float64(0.167), np.float64(0.167), np.float64(0.333), np.float64(0.333)): 2/38 lift, best miss 0.0959
+    family (np.float64(0.033), np.float64(0.193), np.float64(0.193), np.float64(0.58)): 0/32 lift, best miss 0.1036
+    family (np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.4)): 0/27 lift, best miss 0.0959
+    family (np.float64(0.25), np.float64(0.25), np.float64(0.25), np.float64(0.25)): 0/19 lift, best miss 0.1177
+    family (np.float64(0.041), np.float64(0.24), np.float64(0.24), np.float64(0.479)): 0/16 lift, best miss 0.1036
+    family (np.float64(0.017), np.float64(0.2), np.float64(0.2), np.float64(0.583)): 0/16 lift, best miss 0.1036
+    family (np.float64(0.028), np.float64(0.162), np.float64(0.162), np.float64(0.648)): 0/16 lift, best miss 0.1036
+    family (np.float64(0.143), np.float64(0.143), np.float64(0.286), np.float64(0.429)): 0/8 lift, best miss 0.1036
+    family (np.float64(0.111), np.float64(0.111), np.float64(0.333), np.float64(0.444)): 0/8 lift, best miss 0.1036
+    family (np.float64(0.2), np.float64(0.2), np.float64(0.3), np.float64(0.3)): 0/5 lift, best miss 0.1036
+    family (np.float64(0.085), np.float64(0.085), np.float64(0.338), np.float64(0.493)): 0/3 lift, best miss 0.1036
+    family (np.float64(0.102), np.float64(0.102), np.float64(0.203), np.float64(0.593)): 0/2 lift, best miss 0.1036
+T^6 pool: (27, 6, 64) ['../attacks/round11-fibre-sa/n7/HITS_T6_pair_mXXIIII_p4k2.npy', '../attacks/round11-fibre-sa/n7/HITS_T6_pair_pZZIIII_p4k2.npy']
+=== 14:43 sweep 8 pair ZZIIIIII 1 6 5 108 200 6 250000 [FAMILY= POOL=../attacks/round11-fibre-sa/n7/POOL_T6_r6.npy TAG=_pool]
+[T^8 pair +ZZIIIIII p=6 k=5 rank 11] stage 1: 21 distinct decompositions in 1 families; 6 chains x 250000 moves on 224 procs (3s)
+[T^8 pair +ZZIIIIII p=6 k=5 rank 11] 0/21 decompositions lift, 0 verified hits; lowest miss 0.1054; 500s
+    family (np.float64(0.1), np.float64(0.1), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2)): 0/21 lift, best miss 0.1054
+=== 14:51 sweep 7 pair ZZIIIII 1 7 1 4000 400 6 300000 [FAMILY= POOL= TAG=]
+[T^7 pair +ZZIIIII p=7 k=1 rank 8] stage 1: 400 distinct decompositions in 161 families; 6 chains x 300000 moves on 224 procs (65s)
+[T^7 pair +ZZIIIII p=7 k=1 rank 8] 0/400 decompositions lift, 0 verified hits; lowest miss 0.2256; 1348s
+    family (np.float64(0.007), np.float64(0.078), np.float64(0.078), np.float64(0.078), np.float64(0.078), np.float64(0.227), np.float64(0.454)): 0/34 lift, best miss 0.2482
+    family (np.float64(0.006), np.float64(0.072), np.float64(0.072), np.float64(0.072), np.float64(0.145), np.float64(0.211), np.float64(0.421)): 0/17 lift, best miss 0.2639
+    family (np.float64(0.013), np.float64(0.077), np.float64(0.077), np.float64(0.077), np.float64(0.154), np.float64(0.154), np.float64(0.448)): 0/10 lift, best miss 0.2524
+    family (np.float64(0.007), np.float64(0.041), np.float64(0.081), np.float64(0.081), np.float64(0.081), np.float64(0.236), np.float64(0.473)): 0/10 lift, best miss 0.2577
+    family (np.float64(0.014), np.float64(0.014), np.float64(0.081), np.float64(0.081), np.float64(0.162), np.float64(0.324), np.float64(0.324)): 0/9 lift, best miss 0.2755
+    family (np.float64(0.015), np.float64(0.015), np.float64(0.088), np.float64(0.176), np.float64(0.176), np.float64(0.176), np.float64(0.353)): 0/8 lift, best miss 0.2608
+    family (np.float64(0.014), np.float64(0.083), np.float64(0.083), np.float64(0.083), np.float64(0.083), np.float64(0.167), np.float64(0.486)): 0/8 lift, best miss 0.2401
+    family (np.float64(0.015), np.float64(0.015), np.float64(0.088), np.float64(0.088), np.float64(0.088), np.float64(0.353), np.float64(0.353)): 0/8 lift, best miss 0.2534
+    family (np.float64(0.006), np.float64(0.035), np.float64(0.07), np.float64(0.07), np.float64(0.205), np.float64(0.205), np.float64(0.409)): 0/7 lift, best miss 0.2540
+    family (np.float64(0.01), np.float64(0.059), np.float64(0.059), np.float64(0.059), np.float64(0.119), np.float64(0.346), np.float64(0.346)): 0/7 lift, best miss 0.2524
+    family (np.float64(0.005), np.float64(0.057), np.float64(0.057), np.float64(0.057), np.float64(0.165), np.float64(0.33), np.float64(0.33)): 0/7 lift, best miss 0.2871
+    family (np.float64(0.013), np.float64(0.077), np.float64(0.077), np.float64(0.077), np.float64(0.077), np.float64(0.231), np.float64(0.448)): 0/7 lift, best miss 0.2763
+=== 15:14 sweep 7 pair ZZIIIII 1 6 2 6000 600 6 300000 [FAMILY= POOL= TAG=]
+[T^7 pair +ZZIIIII p=6 k=2 rank 8] stage 1: 600 distinct decompositions in 38 families; 6 chains x 300000 moves on 224 procs (95s)
+[T^7 pair +ZZIIIII p=6 k=2 rank 8] 0/600 decompositions lift, 0 verified hits; lowest miss 0.1424; 2421s
+    family (np.float64(0.007), np.float64(0.085), np.float64(0.085), np.float64(0.085), np.float64(0.246), np.float64(0.493)): 0/301 lift, best miss 0.1932
+    family (np.float64(0.014), np.float64(0.083), np.float64(0.083), np.float64(0.083), np.float64(0.25), np.float64(0.486)): 0/84 lift, best miss 0.1932
+    family (np.float64(0.013), np.float64(0.077), np.float64(0.077), np.float64(0.077), np.float64(0.308), np.float64(0.448)): 0/55 lift, best miss 0.1923
+    family (np.float64(0.014), np.float64(0.083), np.float64(0.083), np.float64(0.167), np.float64(0.167), np.float64(0.486)): 0/36 lift, best miss 0.1906
+    family (np.float64(0.016), np.float64(0.091), np.float64(0.091), np.float64(0.091), np.float64(0.182), np.float64(0.53)): 0/35 lift, best miss 0.1886
+    family (np.float64(0.005), np.float64(0.06), np.float64(0.06), np.float64(0.175), np.float64(0.35), np.float64(0.35)): 0/17 lift, best miss 0.2001
+    family (np.float64(0.024), np.float64(0.095), np.float64(0.095), np.float64(0.095), np.float64(0.138), np.float64(0.553)): 0/9 lift, best miss 0.2229
+    family (np.float64(0.026), np.float64(0.026), np.float64(0.102), np.float64(0.102), np.float64(0.149), np.float64(0.596)): 0/7 lift, best miss 0.2297
+    family (np.float64(0.038), np.float64(0.038), np.float64(0.038), np.float64(0.221), np.float64(0.221), np.float64(0.443)): 0/5 lift, best miss 0.2642
+    family (np.float64(0.029), np.float64(0.059), np.float64(0.059), np.float64(0.171), np.float64(0.341), np.float64(0.341)): 0/5 lift, best miss 0.1424
+    family (np.float64(0.051), np.float64(0.051), np.float64(0.102), np.float64(0.102), np.float64(0.102), np.float64(0.593)): 0/5 lift, best miss 0.2041
+    family (np.float64(0.027), np.float64(0.027), np.float64(0.054), np.float64(0.108), np.float64(0.157), np.float64(0.628)): 0/5 lift, best miss 0.2266
+=== 15:54 sweep 7 pair XXIIIII -1 6 2 4000 400 6 300000 [FAMILY= POOL= TAG=]
+[T^7 pair -XXIIIII p=6 k=2 rank 8] stage 1: 400 distinct decompositions in 40 families; 6 chains x 300000 moves on 224 procs (69s)
+[T^7 pair -XXIIIII p=6 k=2 rank 8] 0/400 decompositions lift, 0 verified hits; lowest miss 0.1596; 1620s
+    family (np.float64(0.007), np.float64(0.085), np.float64(0.085), np.float64(0.085), np.float64(0.246), np.float64(0.493)): 0/220 lift, best miss 0.2413
+    family (np.float64(0.014), np.float64(0.083), np.float64(0.083), np.float64(0.083), np.float64(0.25), np.float64(0.486)): 0/43 lift, best miss 0.2467
+    family (np.float64(0.014), np.float64(0.083), np.float64(0.083), np.float64(0.167), np.float64(0.167), np.float64(0.486)): 0/28 lift, best miss 0.2443
+    family (np.float64(0.016), np.float64(0.091), np.float64(0.091), np.float64(0.091), np.float64(0.182), np.float64(0.53)): 0/25 lift, best miss 0.2252
+    family (np.float64(0.013), np.float64(0.077), np.float64(0.077), np.float64(0.077), np.float64(0.308), np.float64(0.448)): 0/23 lift, best miss 0.2386
+    family (np.float64(0.024), np.float64(0.095), np.float64(0.095), np.float64(0.095), np.float64(0.138), np.float64(0.553)): 0/9 lift, best miss 0.1596
+    family (np.float64(0.005), np.float64(0.06), np.float64(0.06), np.float64(0.175), np.float64(0.35), np.float64(0.35)): 0/6 lift, best miss 0.2206
+    family (np.float64(0.044), np.float64(0.044), np.float64(0.044), np.float64(0.089), np.float64(0.259), np.float64(0.518)): 0/4 lift, best miss 0.2121
+    family (np.float64(0.03), np.float64(0.03), np.float64(0.176), np.float64(0.176), np.float64(0.236), np.float64(0.352)): 0/3 lift, best miss 0.2287
+    family (np.float64(0.064), np.float64(0.064), np.float64(0.064), np.float64(0.064), np.float64(0.372), np.float64(0.372)): 0/3 lift, best miss 0.2458
+    family (np.float64(0.038), np.float64(0.038), np.float64(0.038), np.float64(0.221), np.float64(0.221), np.float64(0.443)): 0/2 lift, best miss 0.2572
+    family (np.float64(0.029), np.float64(0.059), np.float64(0.059), np.float64(0.171), np.float64(0.341), np.float64(0.341)): 0/2 lift, best miss 0.2326
+=== 16:21 QUEUE4 DONE

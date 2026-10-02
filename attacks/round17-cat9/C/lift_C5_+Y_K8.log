@@ -1,0 +1,6 @@
+C5 q=+Y K=8: preimage counts per class-q state: min 4 max 4
+ optimal decompositions of P_q cat: 2
+  dec 0 [150, 156, 409, 411, 1438, 1918]: lifts 1.56e+04
+  dec 1 [153, 155, 406, 412, 1438, 1918]: lifts 1.56e+04
+    20000 lifts (135s)
+RESULT C5 q=+Y K=8: 2 optimal decs, 31250 lifts tested, solutions 0  (212s)

@@ -1,0 +1,4 @@
+self-test ok (1290240 group elements)
+nu(T^7) <= 5: exact cheapness of the 42 classes (nu(projection) <= 4)
+  [m=6 k=4] cheap 72, vocabulary 0 (0 singletons), v1 reps 0 (202s)
+class +IIZZZZX (orbit 420, |Stab| 3072): nu(projection) <= 4: false   [202s]

@@ -1,0 +1,18 @@
+\section{Open problems}\label{sec:open}
+
+\begin{problem}[the threshold for stabilizer-state annihilators]
+Determine the growth of $s^\ast(n)$. Dimension counting predicts $\tilde\Theta(n^2)$; a proof would need, for every family of $s\ll n^2/\log^2n$ symmetric matrices over $\F_2$, a symmetric $P$ with $\corank(P-B_j)\ge\log_2s+1$ for all $j$, and must overcome parity obstructions of the type in Proposition~\ref{prop:pairsdet}. If instead $s^\ast(n)=O(n)$, then stabilizer-state annihilators cannot even reproduce the quadratic bound of \cite{MT}.
+\end{problem}
+
+\begin{problem}[the exponent of the quadratic uncertainty principle]
+Is $\Pr[g\ne0]\ge s^{-O(1)}$ for every nonzero combination $g$ of $s$ quadratic phases? Any bound $2^{-o(s)}$ would already give a super-linear lower bound for the quadratic sparsity of AND \cite{FHHMOSWW,Williams}. Theorem~\ref{thm:qup}(ii) is attained on the fibre level, so a better bound must use the coefficients; by Corollary~\ref{cor:magic} it cannot come from stabilizer-state annihilators beyond $0.64\,n^2$.
+\end{problem}
+
+\begin{problem}[certifiable annihilators]
+By Corollary~\ref{cor:descr}, an annihilator for a generic family of $s$ stabilizer states must have description length $\Omega(s)$, so no class of witnesses with $O(n^2)$-bit descriptions (Clifford orbits of finitely many fixed states, states of bounded T-count, bounded stabilizer rank) can support a super-quadratic proof. The witnesses that remain are, for instance, the kernel vectors $W=\sum_{i\le r}d_iw_i$ of rank-deficient overlap matrices $(\ip{w_i}{s_j})_{j\le s,\,i\le r}$ with $r\approx s/n^2$. Is there any such class for which $\ip W\psi\ne0$ can be certified without controlling the coefficients $d$, for example $2$-adically, using that all overlaps lie in $\Z[\zeta_8,1/\sqrt2]$? This is the residue of every coefficient-free approach we know.
+\end{problem}
+
+\begin{problem}[coset families]
+Classify the subspaces $M$ with $\fr(a+M)\le2$ on every coset, and extend Theorem~\ref{thm:t2} to $t\ge3$; the mechanism (uncancellable degree-$4$ monomials from the second digit of $\abs{u*\bar w}/4$) is expected to persist.
+\end{problem}
+

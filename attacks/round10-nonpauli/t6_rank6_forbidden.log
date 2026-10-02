@@ -1,0 +1,9 @@
+classes of signed 6-qubit Paulis under Sym(T^6): 33
+-_____X (weight 1, orbit 12): 4-qubit projected ranks {4: 600, None: 1320, 3: 126}; cheap-5 set 726; group fits: inconclusive (chi(A)<=5 or undecided)  (5167s)
++_____Z (weight 1, orbit 12): 4-qubit projected ranks {4: 600, None: 1320, 3: 126}; cheap-5 set 726; group fits: inconclusive (chi(A)<=5 or undecided)  (5167s)
++_____X (weight 1, orbit 12): 4-qubit projected ranks {4: 600, None: 1320, 3: 126}; cheap-5 set 726; group fits: inconclusive (chi(A)<=5 or undecided)  (5171s)
++____XX (weight 2, orbit 60): 4-qubit projected ranks {4: 212, None: 1832, 3: 2}; cheap-5 set 214; group fits: inconclusive (chi(A)<=5 or undecided)  (7187s)
++____XZ (weight 2, orbit 120): 4-qubit projected ranks {4: 270, None: 1776}; cheap-5 set 270; group fits: inconclusive (chi(A)<=5 or undecided)  (7349s)
++___XXX (weight 3, orbit 160): 4-qubit projected ranks {4: 367, 3: 35, None: 1644}; cheap-5 set 402; group fits: inconclusive (chi(A)<=5 or undecided)  (3658s)
+-___XXX (weight 3, orbit 160): 4-qubit projected ranks {4: 367, 3: 35, None: 1644}; cheap-5 set 402; group fits: inconclusive (chi(A)<=5 or undecided)  (3664s)
++___XXZ (weight 3, orbit 480): 4-qubit projected ranks {None: 1810, 3: 5, 4: 231}; cheap-5 set 236; group fits: inconclusive (chi(A)<=5 or undecided)  (5184s)

@@ -1,0 +1,32 @@
+cat_6 x T^2 folds to T^7: True
+Launching 2 parallel SA chains for k=6...
+SA Pauli Expansion Initial (k=6): Temp=0.1, Cost=0.693025, Error=0.693025
+  Temp=0.0995: CurrentCost=0.983937, BestCost=0.693025
+  Temp=0.00996821: CurrentCost=0.973933, BestCost=0.693025
+  Temp=0.000998645: CurrentCost=0.230199, BestCost=0.230199
+Finished SA for k=6. Best cost: 0.230199, Best error: 0.230199
+  Chain 0 finished: cost=0.230199, error=0.230199
+  Chain 1 finished: cost=0.18067, error=0.18067
+Best across 2 chains: cost=0.18067, error=0.18067
+k=6 drop=2 seed 0: err 1.807e-01 (16s)
+Launching 2 parallel SA chains for k=6...
+SA Pauli Expansion Initial (k=6): Temp=0.1, Cost=0.689428, Error=0.689428
+  Temp=0.0995: CurrentCost=0.982386, BestCost=0.689428
+  Temp=0.00996821: CurrentCost=0.978961, BestCost=0.689428
+  Temp=0.000998645: CurrentCost=0.251402, BestCost=0.251402
+Finished SA for k=6. Best cost: 0.251402, Best error: 0.251402
+  Chain 0 finished: cost=0.251402, error=0.251402
+  Chain 1 finished: cost=0.258524, error=0.258524
+Best across 2 chains: cost=0.251402, error=0.251402
+k=6 drop=2 seed 1: err 2.514e-01 (17s)
+Launching 2 parallel SA chains for k=6...
+SA Pauli Expansion Initial (k=6): Temp=0.1, Cost=0.694347, Error=0.694347
+  Temp=0.0995: CurrentCost=0.978336, BestCost=0.693811
+  Temp=0.00996821: CurrentCost=0.940028, BestCost=0.693811
+  Temp=0.000998645: CurrentCost=0.166688, BestCost=0.165619
+Finished SA for k=6. Best cost: 0.145298, Best error: 0.145298
+  Chain 0 finished: cost=0.145298, error=0.145298
+  Chain 1 finished: cost=0.239997, error=0.239997
+Best across 2 chains: cost=0.145298, error=0.145298
+k=6 drop=2 seed 2: err 1.453e-01 (18s)
+k=6 drop=2: 0/3 hits

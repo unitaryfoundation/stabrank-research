@@ -1,0 +1,4 @@
+D5 U maps the dictionary bijectively onto itself; U tgt = i tgt
+ class map: {'+Z': '-Z', '-Z': '+Z', '+X': '-X', '-X': '+X', '+Y': '+Y', '-Y': '-Y'}
+ +X dec [2, 52, 254, 278, 365, 373] -> -X dec [3, 47, 262, 270, 357, 381] verified True
+ +X dec [2, 116, 254, 317, 349, 350] -> -X dec [3, 111, 285, 286, 318, 381] verified True

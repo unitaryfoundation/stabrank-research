@@ -1,0 +1,8 @@
+D5 class +X: 85 states, dim 34
+  rank <= 1: False   (0s)
+  rank <= 2: False   (0s)
+  rank <= 3: False   (0s)
+  rank <= 4: False   (0s)
+  rank <= 5: False   (7s)
+  rank <= 6: True   (8s)
+  solution: class idx [0, 4, 21, 33, 76, 80] dict idx [2, 52, 254, 278, 365, 373] coeffs [(2+2j), (-1-1j), (-0.25-0.25j), (0.25+0.25j), (-0.25-0.25j), (-0.25-0.25j)]

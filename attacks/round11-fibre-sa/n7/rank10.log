@@ -1,0 +1,3 @@
+[pair +ZZIIIII p=6 k=4 (rank 10)] stage 1: 100/200 successes, lifting 60 distinct decompositions, 4 chains x 200000 moves (29s)
+[pair +ZZIIIII p=6 k=4 (rank 10)] 1/60 decompositions lift, 2 verified hits; lowest residuals [0.0333 0.0342 0.0342 0.0342 0.0343 0.0364]; 955s
+[pair -XXIIIII p=6 k=5 (rank 11)] stage 1: 57/120 successes, lifting 40 distinct decompositions, 4 chains x 150000 moves (9s)

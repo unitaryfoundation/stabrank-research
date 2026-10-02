@@ -1,0 +1,23 @@
+self-test ok (1290240 group elements)
+nu(T^7) <= 5: exact cheapness of the 42 classes (nu(projection) <= 4)
+  [m=6 k=4] cheap 233, vocabulary 492 (0 singletons), v1 reps 60 (56s)
+    solution: pair[gens +IIIIIZ +IIIIZI +IIIZII +IIZIII +IZIIII | ext ZIIIII lam i^1] c=(-0.3018,0.3018) pair[gens -IIIIIZ +IIIIZI -IIIZII +IIZIII -IZIIII | ext ZIIIII lam i^1] c=(-0.0518,0.0518) pair[gens +IIIIIX +IIIIXI +IIIXII +IIXIII +IXIIII | ext ZIIIII lam i^1] c=(0.0221,-0.0221) pair[gens -IIIIZX -IIIZXZ -IIZXZI -IZXZII -IXZIII | ext ZIIIII lam i^1] c=(-0.0312,0.0312)
+class -IXXXXXX (orbit 448, |Stab| 2880): nu(projection) <= 4: TRUE   [56s]
+       56,29 real        56,22 user         0,05 sys
+            98697216  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6339  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 627  involuntary context switches
+       1219624578672  instructions retired
+        203808767022  cycles elapsed
+            98255232  peak memory footprint

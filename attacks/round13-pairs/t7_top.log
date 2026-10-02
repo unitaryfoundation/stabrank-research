@@ -1,0 +1,15 @@
+self-test ok (1290240 group elements)
+nu(T^7) <= 5: exact cheapness of the 42 classes (nu(projection) <= 4)
+  TRUE class +IIIIIZZ (orbit 42)
+  TRUE class +IIIZZZZ (orbit 70)
+  TRUE class +IZZZZZZ (orbit 14)
+  TRUE class +IIIIIXX (orbit 84)
+  TRUE class +IIIXXXX (orbit 560)
+  TRUE class +IXXXXXX (orbit 448)
+  TRUE class -IXXXXXX (orbit 448)
+true cheap set: 1666 signed Paulis
+top vocabulary: 13056 rays (0 singletons)  [8s]
+RESULT: top-level search for k=5 not implemented; vocabulary saved size above
+        8,01 real         7,68 user         0,02 sys
+           119062528  maximum resident set size
+           118620568  peak memory footprint

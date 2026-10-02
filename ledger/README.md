@@ -1,0 +1,155 @@
+# Ledger: the statement DAG
+
+The ledger is the project's shared state, modelled on how the Anthropic/Prove2Me
+formalization of Fermat's Last Theorem (Sept 2026) kept dozens of agents from
+"losing track of the project's state": every mathematical claim is one
+**immutable card**, proofs are attached to cards, dependencies are explicit, and
+the status of a claim is **computed from its dependency chain**, never asserted.
+
+It lives entirely in this folder. `attacks/` and `writeup/` are untouched; cards
+only point into them.
+
+```
+ledger/
+  README.md      this protocol
+  TEMPLATE.md    copy to make a card
+  build.py       uv run python ledger/build.py
+  cards/         one file per statement, S0001-slug.md
+  INDEX.md       generated: every card, declared vs effective status
+  FRONTIER.md    generated: errors, tainted chains, what to attack, what needs a referee
+  GRAPH.md       generated: Mermaid DAG (renders in Obsidian)
+  graph.dot      generated: Graphviz
+```
+
+## A card
+
+```markdown
+---
+id: S0017
+aliases: [S0017]            # so [[S0017]] resolves in Obsidian
+kind: theorem               # definition | lemma | proposition | theorem | computation | conjecture | question
+title: chi(T^7) >= 7        # plain ASCII, no $..$ (used in tables and graphs)
+status: proved              # stated | claimed | proved | refereed | refuted | deprecated
+priority: normal            # goal | high | normal | parked (optional; parked = kept but never offered as frontier)
+date: 2026-09-19
+round: attacks/round16-ideas
+uses: [S0012, S0016]        # cards the PROOF (or, for a conjecture, the statement) depends on
+related: [S0013]            # context links, not logical dependencies
+proofs: [attacks/round16-ideas/README.md]   # paths (optionally #anchor) or "literature: ..."
+referees: []                # referee files; required for status refereed
+superseded_by:              # required for status deprecated
+tags: [T-state, lower-bound]
+---
+
+## Statement
+(LaTeX in $...$; IMMUTABLE once built — build.py seals it with statement_sha)
+
+## Description
+(natural language: what it is, why it matters, how it is proved, what it connects to.
+ This is what the next round's agents search before stating anything new.)
+
+## Evidence
+(pointers to proofs, logs, scripts, paper sections; appendable)
+
+## History
+- YYYY-MM-DD what changed
+```
+
+### Statuses
+
+| declared | meaning |
+|---|---|
+| `stated` | statement recorded, no proof attached (Prove2Me "open"; Lean `sorry`). Natural state of a conjecture/question. |
+| `claimed` | someone is working on it (name the round/agent in History). |
+| `proved` | a proof pointer is attached and the author believes it. |
+| `refereed` | an independent referee file is attached and says Correct. **Only a referee moves a card here.** |
+| `refuted` | shown false; keep the card, it documents the error. |
+| `deprecated` | statement withdrawn (wrong range, bad definition, superseded); `superseded_by` names the replacement. |
+
+Definitions are always sound (nothing to prove); conjectures/questions are `stated` or `claimed`.
+
+### Effective status (what `build.py` computes)
+
+The effective status of a card is the weakest link in its `uses` chain:
+
+- any dependency `refuted`/`deprecated`/tainted ⇒ **tainted**;
+- otherwise the minimum of the card's own status and its dependencies' effective
+  statuses, with an open conjecture counting as `stated`.
+
+So "Proved modulo round-23 lemmas" stops being a phrase: the card is declared
+`proved`, its effective status shows `stated`, and FRONTIER lists it under
+*Conditional* with the exact card it rests on. When the Dicke draft's Prop 4.5
+was refuted ([[S0034-dicke-prop45-REFUTED|S0034]]), everything that used it
+turned orange ([[S0036-dicke-prop415-cstar-k|S0036]]) instead of staying
+"proved" in a PDF.
+
+## Rules
+
+1. **Statements are immutable.** `build.py` seals `## Statement` on first build
+   and errors if it changes. To fix a statement: set `status: deprecated`,
+   `superseded_by: S0xxx`, create the new card. Everything else on the card may
+   be appended to.
+2. **Search before you state.** Read `INDEX.md` and grep `cards/` for the
+   objects involved. Reuse an existing card (cite it in `uses`) rather than
+   restating. A statement that other proofs `use` is the ledger's citation.
+3. **Every proved claim names its dependencies.** `uses` lists the cards the
+   proof invokes, including definitions. If the proof needs something not yet in
+   the ledger, add it as a `stated` card first (that is how a proof sketch spawns
+   subproblems) and use it.
+4. **Status is earned, not declared.** `proved` needs a `proofs` pointer;
+   `refereed` needs a `referees` pointer written by someone other than the
+   prover. The builder refuses otherwise.
+5. **Refutations are kept.** A refuted card stays, with the counterexample in
+   `Evidence`, so nobody re-proves it.
+6. **One claim per card.** A card with "and" in the statement usually wants to
+   be two cards; dependencies become unmanageable otherwise.
+7. **Generated files are never edited.** Rebuild instead.
+
+## Rounds
+
+For a new attack round, the brief hands each agent a block of ids (agent 1:
+S0100–S0119, agent 2: S0120–S0139, ...) so parallel work cannot collide. An
+agent's deliverable is:
+
+- new cards (`stated` for what it conjectures, `proved` for what it proves, with
+  `proofs` pointing at its route file in `attacks/roundNN/`);
+- for existing cards it settles: append to `Evidence`/`History`, set
+  `status: proved`, add the pointer. Never touch `## Statement`.
+
+Referees read a card's Statement + proof pointer and write
+`attacks/roundNN/NN-referee-MM.md`; on Correct they add it to `referees:` and set
+`refereed`; on Wrong they set `refuted` (or `deprecated` if the statement, not
+the proof, is at fault) and write the counterexample into `Evidence`.
+
+The coordinator runs `uv run python ledger/build.py` at the end and reads
+`FRONTIER.md`: errors first, then tainted chains, then the ready-to-attack list,
+which is the input for the next brief.
+
+## Sharing with a collaborator
+
+`uv run python ledger/build.py --handoff ledger/handoff` writes a self-contained
+folder: the whole ledger, plus every file cited as proof or referee report by a
+card in the dependency cone of the open (non-parked) frontier, plus the briefs
+of the rounds involved and the paper PDFs, with paths preserved, and a
+`HANDOFF.md` giving the reading order. Zip that folder; nothing else is needed
+to start from the frontier. It is git-ignored; regenerate it when the frontier
+moves. Tell the recipient: **cards outrank PDFs** (the Dicke draft still
+contains statements the ledger marks refuted or tainted).
+
+## Backfill policy
+
+Started 2026-10-02 with a seed of ~25 cards (T-count spine, W state, Dicke
+error). Rounds 1–24 are **not** backfilled wholesale; a result from an old round
+gets a card when something new `uses` it, at which point its proof pointer is
+re-read (the "re-verify every Proved label" rule from `attacks/README.md`).
+
+## Lineage
+
+- Prove2Me (Peng et al., arXiv 2608.28433): immutable theorem cards with
+  DESCRIPTION / PREAMBLE / FORMAL STATEMENT, statement–proof separation, the
+  DAG as shared state, verified iff all imported lemmas verified, deprecate
+  instead of edit, natural-language search before stating.
+- `leanblueprint` (Massot): `\uses{}` edges and status-coloured dependency graph.
+- Anthropic, "Formalizing Fermat's Last Theorem" (Sept 2026): the DAG "was
+  particularly helpful for mitigating memory degradation and allowing multiple
+  agents to work in parallel."
