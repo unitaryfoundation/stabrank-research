@@ -1,0 +1,360 @@
+\input{preamble}
+
+\title{The spanning number of the symmetric subspace\\
+and the middle Dicke layer}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note proves that the least number $S(m)$ of stabilizer states
+spanning the symmetric subspace of $m$ qubits is the largest stabilizer
+rank of a symmetric vector, computes $S(m)$ for $m \leq 6$, and shows
+that the middle Dicke layer $\dk{2m}{m}$ is at least as hard as $m$
+copies of the magic state up to a factor $m + 1$, with growth rate
+pinned between $\csym$ and $2\csym$. Together with the exact transfer
+of Note~1 it gives $c_T \leq \csym \leq 4 c_T$ and makes exponential
+growth of the middle layer equivalent to the magic-state conjecture.
+
+\section{Statement}
+
+Notation is that of Note~0: $\Sym_m$ is the symmetric subspace of $m$
+qubits, $\dk{n}{k}$ the Dicke state with unnormalized indicator
+$\delta_{n,k}$, $\wst{n} = \dk{n}{1}$, $\phi_z = \ket{0} + z \ket{1}$,
+$T = \phi_{\omega}$ with $\omega = e^{i\pi/4}$, $\chi$ the stabilizer
+rank, $\Stab_m$ the finite set of unit-norm stabilizer states, $S(U)$
+the spanning number of a subspace $U$, $S(m) = S(\Sym_m)$, and $c_T =
+\lim_m m^{-1} \log_2 \chi(T^{\otimes m})$.
+
+\begin{theorem}
+\label{thm:spanning}
+For every subspace $U \subseteq \complex^{\F_2^m}$,
+\begin{equation}
+    \label{eq:spanning}
+    S(U) = \max_{\psi \in U} \chi(\psi),
+\end{equation}
+and the maximum is attained on the complement of a finite union of
+proper subspaces of $U$.
+\end{theorem}
+
+\begin{corollary}
+\label{cor:symmax}
+$S(m) = \max_{\psi \in \Sym_m} \chi(\psi)$. In particular $S(m) \geq
+\chi(\dk{m}{k})$ for every $k$, and $S(m) \geq \chi(\wst{m}) =
+\ceil{m/2}$.
+\end{corollary}
+
+\begin{theorem}
+\label{thm:generic}
+$\chi(\phi_z^{\otimes m}) \leq S(m)$ for every $z \in \complex$, with
+equality for all but finitely many values of $z$; equality holds for
+every $z$ transcendental over $\Qi$.
+\end{theorem}
+
+\begin{proposition}
+\label{prop:submult}
+$S(a + b) \leq S(a) S(b)$ for all positive integers $a$ and $b$;
+consequently the limit
+\begin{equation}
+    \label{eq:csym}
+    \csym = \lim_{m \to \infty} \frac{\log_2 S(m)}{m}
+\end{equation}
+exists and equals the infimum of $m^{-1} \log_2 S(m)$ over $m \geq 1$.
+Moreover $\chi(\psi) \leq S(m)^{n/m}$ for every permutation-symmetric
+$\psi$ on $n$ qubits and every $m$ dividing $n$; in particular
+$\chi(\dk{n}{k}) \leq S(m)^{n/m}$ for every $k$.
+\end{proposition}
+
+\begin{corollary}
+\label{cor:middle}
+$\chi(\dk{m}{k}) \leq \chi(\dk{2m}{m})$ for every $0 \leq k \leq m$, and
+\begin{equation}
+    \label{eq:middle}
+    \chi(T^{\otimes m}) \leq S(m) \leq (m + 1)\, \chi(\dk{2m}{m}).
+\end{equation}
+\end{corollary}
+
+\begin{proposition}
+\label{prop:s6}
+$S(m) = m + 1$ for $3 \leq m \leq 5$, and $S(6) = 8$. Explicitly, split
+$\{1, \dots, 6\} = A \sqcup B$ with $\abs{A} = \abs{B} = 3$, write $x_A$
+and $x_B$ for the restrictions of a string $x$ to $A$ and $B$, let
+$P_{6,1}$ be the set of strings of odd weight, and let $u_A$ and $u_B$
+be the vectors supported on $P_{6,1}$ with
+\begin{equation}
+    \label{eq:uAuB}
+    u_A(x) = (-1)^{\binom{\abs{x_A}}{2}},
+    \qquad
+    u_B(x) = (-1)^{\binom{\abs{x_B}}{2}}
+\end{equation}
+for every $x \in P_{6,1}$. These are stabilizer states and
+\begin{equation}
+    \label{eq:s6-identity}
+    u_A + u_B = 2 (\delta_{6,1} - \delta_{6,5}).
+\end{equation}
+Together with six permutation-symmetric stabilizer states spanning the
+span $V_6$ of all permutation-symmetric stabilizer states, they span
+$\Sym_6$.
+\end{proposition}
+
+\begin{theorem}
+\label{thm:middle}
+The exponents satisfy $c_T \leq \csym \leq 1/2$ and
+\begin{equation}
+    \label{eq:middle-sandwich}
+    \csym \leq \liminf_{m \to \infty} \frac{\log_2 \chi(\dk{2m}{m})}{m}
+    \leq \limsup_{m \to \infty} \frac{\log_2 \chi(\dk{2m}{m})}{m}
+    \leq 2 \csym.
+\end{equation}
+If $\chi(\dk{2m}{m}) \leq 2^{e m}$ for some $e > 0$ and all
+sufficiently large $m$, then $\chi(T^{\otimes m}) \leq (m + 1) 2^{e m}$
+for the same $m$, so any such $e < 0.3963$ would improve the record
+upper bound for the magic state.
+\end{theorem}
+
+\begin{corollary}
+\label{cor:exponents}
+$c_T \leq \csym \leq 4 c_T$. Moreover $\chi(\dk{2m}{m}) = 2^{\Omega(m)}$
+if and only if $\chi(T^{\otimes m}) = 2^{\Omega(m)}$, and $\csym > 0$ if
+and only if $c_T > 0$.
+\end{corollary}
+
+\section{Proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:spanning}]
+The set $\Stab_m$ is finite up to scalars. If $U \subseteq W =
+\Span(s_1, \dots, s_r)$ then every $\psi \in U$ has $\chi(\psi) \leq r$,
+so the maximum is at most $S(U)$. For the converse let $\mathcal{W}_r$
+be the finite set of spans of $r$-element subsets of $\Stab_m$, so that
+$\chi(\psi) \leq r$ if and only if $\psi \in W$ for some $W \in
+\mathcal{W}_r$. Fix $r < S(U)$. For each $W \in \mathcal{W}_r$ we have
+$U \not\subseteq W$, so $W \cap U$ is a proper subspace of $U$. Hence
+\begin{equation}
+    \{\psi \in U : \chi(\psi) \leq r\} = \bigcup_{W \in \mathcal{W}_r}
+    (W \cap U)
+\end{equation}
+is a finite union of proper subspaces of $U$, and a vector space over
+an infinite field is not a finite union of proper subspaces. Any $\psi
+\in U$ outside that union has $\chi(\psi) > r$. Taking $r = S(U) - 1$
+gives $\max_{\psi \in U} \chi(\psi) \geq S(U)$ and shows that the
+maximum is attained off a finite union of proper subspaces.
+\end{proof}
+
+The only input is the finiteness of $\Stab_m$ up to scalars.
+Corollary~\ref{cor:symmax} is the case $U = \Sym_m$, using $\wst{m} \in
+\Sym_m$ and $\chi(\wst{m}) = \ceil{m/2}$ from~\cite{labib-inprep}.
+
+The vectors $\phi_z^{\otimes m} = \sum_k z^k \delta_{m,k}$, for $z \in
+\complex$, trace out the curve $(1, z, \dots, z^m)$ in the coordinates
+$(\delta_{m,0}, \dots, \delta_{m,m})$ of $\Sym_m$. Any $m + 1$ distinct
+points of it are linearly independent, by the Vandermonde determinant,
+and therefore span $\Sym_m$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:generic}]
+The upper bound is $\phi_z^{\otimes m} \in \Sym_m$. For the lower bound
+fix $r = S(m) - 1$ and $W \in \mathcal{W}_r$, in the notation of the
+proof of Theorem~\ref{thm:spanning}. If $W$ contained $m + 1$ distinct
+points of the curve it would contain $\Sym_m$, forcing $r \geq S(m)$;
+so $W$ contains at most $m$ curve points. Summing over the finitely
+many $W \in \mathcal{W}_r$ bounds the set of exceptional $z$ by $m
+\abs{\mathcal{W}_r}$.
+
+Now let $z$ be transcendental over $\Qi$ and suppose $\phi_z^{\otimes
+m} \in W = \Span(s_1, \dots, s_r)$. Normalize each $s_i$ so that its
+entries lie in $\integer[i]$, which is possible by the canonical form of
+Note~0. Let $W_0 \subseteq \Qi^{2^m}$ be the $\Qi$-span of the $s_i$;
+then $W$ is the $\complex$-extension of $W_0$, so $W$ is cut out by the
+linear forms $\ell$ with $\Qi$-coefficients that annihilate $W_0$. For
+such an $\ell$,
+\begin{equation}
+    0 = \ell(\phi_z^{\otimes m}) = \sum_{k=0}^{m} z^k \ell(\delta_{m,k}),
+\end{equation}
+a polynomial in $z$ with coefficients $\ell(\delta_{m,k}) \in \Qi$. As
+$z$ is transcendental over $\Qi$, all these coefficients vanish. Hence
+every $\delta_{m,k}$ is annihilated by every such $\ell$, that is,
+$\Sym_m \subseteq W$, and $r \geq S(m)$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:submult}]
+Split the $a + b$ qubits into a block $B_1$ of size $a$ and a block
+$B_2$ of size $b$. A symmetric function of $x \in \F_2^{a+b}$ is a
+function of $\abs{x} = \abs{x_{B_1}} + \abs{x_{B_2}}$, hence a function
+of the pair $(\abs{x_{B_1}}, \abs{x_{B_2}})$, and so lies in $\Sym_a
+\otimes \Sym_b$, which is spanned by the products $\delta_{a,j} \otimes
+\delta_{b,l}$. If $\Sym_a \subseteq \Span(s_i)$ and $\Sym_b \subseteq
+\Span(t_j)$ then $\Sym_a \otimes \Sym_b \subseteq \Span(s_i \otimes
+t_j)$, a family of $S(a) S(b)$ stabilizer states. Submultiplicativity
+of $S$ makes $m \mapsto \log_2 S(m)$ subadditive, and Fekete's lemma
+(Note~0) gives the limit and its identification with the infimum. For
+the last claim, partition the $n$ qubits into $n/m$ blocks of size $m$;
+a symmetric $\psi$ is a function of the block weights, hence lies in
+$\Sym_m^{\otimes n/m}$, which is spanned by $S(m)^{n/m}$ stabilizer
+states.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:middle}]
+$T^{\otimes m} = \phi_\omega^{\otimes m} \in \Sym_m$ gives the first
+inequality of~\eqref{eq:middle}, which is noted in~\cite{lovitz2022new}.
+Restrict $\delta_{2m,m}$ to $x_p = 1$ for $p$ in a set of size $m - k$
+and to $x_p = 0$ for $p$ in a further set of size $k$: the surviving
+strings are the strings of weight $k$ on the remaining $m$ coordinates,
+so the restriction is $\delta_{m,k}$, and restrictions do not increase
+$\chi$ (Note~0, Lemma~1). As $\Sym_m$ is spanned by the $m + 1$ vectors
+$\delta_{m,k}$, subadditivity gives $S(m) \leq \sum_k \chi(\dk{m}{k})$,
+and each summand is at most $\chi(\dk{2m}{m})$.
+\end{proof}
+
+The restriction to $\dk{2m}{m}$ alone is what pins the middle layer
+rather than some layer.
+
+\begin{proof}[Proof of Proposition~\ref{prop:s6}]
+Let $V_m$ be the span of the permutation-symmetric stabilizer states on
+$m$ qubits. Note~4 (Corollary~2) describes $V_m$, viewed as a space of
+functions $g$ of the weight $w \in \{0, \dots, m\}$, as the functions
+with $g(w) = g(w + 4)$ whenever $1 \leq w < w + 4 \leq m - 1$, and shows
+$\dim V_m = \min(m + 1, 6)$. For $m \leq 5$ this gives $V_m = \Sym_m$,
+so the symmetric stabilizer states span $\Sym_m$ and $S(m) \leq \dim
+\Sym_m = m + 1$; and $S(m) \geq \dim \Sym_m$ trivially. For the lower
+bound at $m = 6$, suppose $\Sym_6 \subseteq \Span(s_1, \dots, s_7)$.
+Since $\dim \Sym_6 = 7$, the span is exactly $\Sym_6$ and each $s_i$
+is a permutation-symmetric stabilizer state, so $\Sym_6 \subseteq V_6$;
+but $\dim V_6 = 6$. Hence $S(6) \geq 8$.
+
+For the upper bound, each of $u_A$ and $u_B$ has affine support the
+odd-weight class and a phase that is $(-1)$ to an $\F_2$-quadratic form
+in the coordinates, since $\binom{\abs{x_A}}{2} \equiv \sum_{i < j \in
+A} x_i x_j$ modulo $2$; hence each is a stabilizer state. Write $n_1 =
+\abs{x_A}$ and $n_2 = \abs{x_B}$, both in $\{0, 1, 2, 3\}$, and
+$\sigma(n) = (-1)^{\binom{n}{2}}$, so $\sigma = (1, 1, -1, -1)$ at $n =
+0, 1, 2, 3$. On the odd-weight class $u_A + u_B = \sigma(n_1) +
+\sigma(n_2)$. If $n_1 + n_2 = 1$ the only split is $\{0, 1\}$, giving
+$1 + 1 = 2$; if $n_1 + n_2 = 3$ the splits are $\{0, 3\}$ and $\{1,
+2\}$, both giving $1 - 1 = 0$; if $n_1 + n_2 = 5$ the only split is
+$\{2, 3\}$, giving $-1 - 1 = -2$. This is~\eqref{eq:s6-identity}. The
+space $V_6 = \{g : g(1) = g(5)\}$ has dimension $6$ and does not contain
+$\delta_{6,1} - \delta_{6,5}$; adding that one direction gives all of
+$\Sym_6$. Hence $S(6) \leq 6 + 2 = 8$.
+\end{proof}
+
+The identity does not generalize to blocks of size $b \geq 4$, where
+$\sigma(n_1) + \sigma(n_2)$ is no longer a function of $n_1 + n_2$
+alone. The values $S(3) = 4$, $S(4) = 5$, $S(5) = 6$, and $S(6) = 8$
+give $m^{-1} \log_2 S(m) = 0.667$, $0.580$, $0.517$, and $0.500$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:middle}]
+The bound $c_T \leq \csym$ is $\chi(T^{\otimes m}) \leq S(m)$, and
+$\csym \leq 1/2$ is $S(6) = 8$ with the infimum characterization of
+Proposition~\ref{prop:submult}. For the first inequality
+of~\eqref{eq:middle-sandwich}, \eqref{eq:middle} gives $m^{-1} \log_2
+\chi(\dk{2m}{m}) \geq m^{-1} \log_2 S(m) - m^{-1} \log_2 (m + 1)$, whose
+right side tends to $\csym$. For the last inequality, $\dk{2m}{m} \in
+\Sym_{2m}$ gives $\chi(\dk{2m}{m}) \leq S(2m)$, and $m^{-1} \log_2
+S(2m)$ tends to $2 \csym$. The remaining claim is~\eqref{eq:middle}
+again.
+\end{proof}
+
+Measured per qubit rather than per $m$, the growth rate of the middle
+layer lies between $\csym/2$ and $\csym$; the per-$m$ normalization is
+the one that compares with $T^{\otimes m}$.
+
+\begin{proof}[Proof of Corollary~\ref{cor:exponents}]
+The first inequality is Theorem~\ref{thm:middle}. For the second,
+Note~1 (Theorem~1) gives $\chi(\dk{m}{k}) \leq \chi(T^{\otimes (4m -
+4)})$ for every $k$ and $m \geq 1$, so $S(m) \leq \sum_k
+\chi(\dk{m}{k}) \leq (m + 1)\, \chi(T^{\otimes 4m})$ by the chain of
+the proof of Corollary~\ref{cor:middle} and the monotonicity of
+$\chi(T^{\otimes m})$ in $m$ (Note~0, Proposition~2); taking
+logarithms, dividing by $m$, and passing to the limit gives $\csym
+\leq 4 c_T$.
+
+For the equivalence, suppose $\chi(T^{\otimes m}) \geq C 2^{\epsilon
+m}$ for some $C, \epsilon > 0$ and all large $m$. Then $c_T \geq
+\epsilon$, so $\csym \geq c_T > 0$, and the first inequality
+of~\eqref{eq:middle-sandwich} gives $\chi(\dk{2m}{m}) \geq 2^{(\csym -
+\epsilon') m}$ for every $\epsilon' > 0$ and all large $m$, which is
+$2^{\Omega(m)}$. Conversely suppose $\chi(\dk{2m}{m}) \geq C
+2^{\epsilon m}$ for all large $m$. Note~1 with $n = 2m$ gives
+$\chi(T^{\otimes (8m - 4)}) \geq \chi(\dk{2m}{m})$; for a given $t$ let
+$m = \floor{(t + 4)/8}$, so that $8m - 4 \leq t$, and monotonicity gives
+$\chi(T^{\otimes t}) \geq \chi(T^{\otimes (8m - 4)}) \geq C 2^{\epsilon
+m} \geq C 2^{\epsilon (t - 4)/8}$, which is $2^{\Omega(t)}$. The last
+sentence is the two-sided inequality $c_T \leq \csym \leq 4 c_T$.
+\end{proof}
+
+\begin{remark}
+\label{rem:exceptional}
+The magic state is an exceptional point of Theorem~\ref{thm:generic}.
+Since $\chi(T^{\otimes 2}) = 2$~\cite{bravyi2016trading},
+submultiplicativity gives $\chi(T^{\otimes 4}) \leq 4$, while $S(4) =
+5$ by Proposition~\ref{prop:s6}. So the maximum of
+Corollary~\ref{cor:symmax} is not attained at $z = \omega$. The record
+upper bound $c_T \leq \log_2(3)/4$ of~\cite{qassim2021improved} uses
+$\omega^8 = 1$ at the level of the six-qubit cat state, which it writes
+as a sum of three stabilizer states, and its finite values for
+$T^{\otimes m}$ lie below $S(m)$. Its exponent nevertheless transfers:
+Note~2e shows that the three species of stabilizer state in that
+decomposition, kept as Clifford images of a single qubit instead of
+collapsed to single terms, span the symmetric subspace at the same
+rate, so $\csym \leq \log_2(3)/4$.
+\end{remark}
+
+\section{What it is for, and what is open}
+
+Equation~\eqref{eq:middle} transfers a magic-state lower bound to the
+middle layer after division by $m + 1$, and a middle-layer upper bound
+to the magic state after multiplication by $m + 1$: a decomposition of
+$\dk{2m}{m}$ with fewer than $2^{0.3963 m}/(m + 1)$ terms would improve
+the record upper bound for $T^{\otimes m}$. By Corollary~\ref{cor:symmax}
+and Proposition~\ref{prop:submult}, $S(m)$ is the exact stabilizer rank
+of a generic single-qubit product state and $\csym$ is the exponent of
+the hardest single-qubit product state; deciding $S(m) \leq r$ is
+deciding the rank of one explicit vector, and every spanning set of
+$\Sym_m$ of size $r$ is a certificate $\chi(\phi^{\otimes m}) \leq r$
+for every single-qubit state $\phi$. The per-layer bound
+$\chi(\dk{n}{k}) \leq S(m)^{n/m}$ is the only general upper bound on
+Dicke ranks in the series; with $S(6) = 8$ it gives $\chi(\dk{n}{k})
+\leq 2^{n/2}$ for $6 \mid n$ and every $k$.
+
+Attribution. The quantity $S(m)$ is the generic stabilizer rank
+of~\cite{lovitz2022new}, defined there as the maximum of
+$\chi(\psi^{\otimes m})$ over single-qubit states $\psi$, shown to be
+attained off a finite set, and shown to equal the least number of
+stabilizer states whose span contains every single-qubit tensor power;
+the bounds $m + 1 \leq S(m) = O(2^{m/2})$ are due to them and
+to~\cite{qassim2021improved}. Theorem~\ref{thm:spanning} for $U =
+\Sym_m$ is their proposition that a set of $S(m)$ stabilizer states
+spans the symmetric subspace, proved there by the lower semicontinuity
+of border rank on secant varieties; the statement for an arbitrary
+subspace and the elementary proof are new. The first half of
+Theorem~\ref{thm:generic} is their fact that all but finitely many
+single-qubit states maximize $\chi(\psi^{\otimes m})$, and the
+rationality half is the argument of their theorem on two-qubit tensor
+squares. The values $S(m) = m + 1$ for $m \leq 5$ are due
+to~\cite{bravyi2019simulation}, by the stabilizer $3$-design property;
+the proof through the span of the symmetric stabilizer states is new,
+and so are $S(6) = 8$, the per-layer bound, the middle-layer
+inequality~\eqref{eq:middle}, and Corollary~\ref{cor:exponents}.
+Identity~\eqref{eq:s6-identity} has also been checked in exact
+arithmetic.
+
+\begin{problem}
+\label{prob:open}
+Is $c_T = \csym$? Known: $c_T \leq \csym \leq \log_2(3)/4$ (Note~2e),
+with strict inequality of the finite values at $m = 4$
+(Remark~\ref{rem:exceptional}), and $c_T \leq
+0.3963$~\cite{qassim2021improved}, the same number. Is the growth rate
+of $\chi(\dk{2m}{m})$ per $m$ equal to $\csym$, to $2 \csym$, or
+strictly between? Determine $S(7) \in \{8, \dots, 12\}$; verified
+spanning sets of $\Sym_m$ with $m^{-1} \log_2 S(m) < 1/2$ are in
+Notes~2d and~2e, where the ratio reaches $0.4308$ at $m = 18$ and the
+infimum $\log_2(3)/4$ is approached but not attained. Do the methods
+of~\cite{peleg2022lower, lovitz2022new} give $\chi(\phi_z^{\otimes m}) =
+\omega(m^2)$ for transcendental $z$? By Theorem~\ref{thm:generic} that
+is a lower bound on $S(m)$, hence on $(m + 1)\, \chi(\dk{2m}{m})$.
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

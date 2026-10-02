@@ -1,0 +1,448 @@
+\input{preamble}
+
+\title{Exact stabilizer ranks of Dicke states\\
+on at most eight qubits}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note records the stabilizer rank of every Dicke state on at most
+eight qubits, apart from three cells where the surviving gap is one or
+two, with the explicit decompositions that give the upper bounds and
+the arguments that give the lower bounds. The one computational lower
+bound, the exclusion of rank $4$ at $\dk{7}{2}$, is described in full:
+the slice structure lemma, the enumeration classes, and the certificate
+policy.
+
+\section{Statement}
+
+Notation is that of Note~0. From Note~4 we use the parity-class states
+$u_{n,\epsilon}$ and $v_{n,\epsilon}$, the indicator of the strings of
+weight $\equiv \epsilon$ modulo $2$ and its image under $S^{\otimes n}$,
+written $u_{n,k}$ and $v_{n,k}$ with $\epsilon \equiv k$ modulo $2$. We
+write $g_n = \ket{0^n} + \ket{1^n}$ and, on $n$ qubits, $b^{(j)}$ for
+the vector $\ket{01} + \ket{10}$ on the qubit pair $(2j - 1, 2j)$
+tensored with $\ket{0}$ on the remaining qubits. All identities are
+written for the unnormalized indicators $\delta_{n,k}$.
+
+\begin{theorem}
+\label{thm:table}
+The stabilizer ranks of the Dicke states with $n \leq 8$ qubits and $1
+\leq k \leq n/2$ are as listed in Table~\ref{tab:values}. In particular
+\begin{equation}
+    \chi(\dk{4}{2}) = \chi(\dk{5}{2}) = \chi(\dk{6}{3}) = 2,
+    \qquad
+    \chi(\dk{6}{2}) = \chi(\dk{7}{3}) = \chi(\dk{8}{4}) = 3,
+\end{equation}
+and $5 \leq \chi(\dk{7}{2}) \leq 6$, $5 \leq \chi(\dk{8}{2}) \leq 6$, $5
+\leq \chi(\dk{8}{3}) \leq 6$, and $\chi(\dk{9}{4}) \geq 5$. The minimal
+decompositions of $\dk{5}{2}$, $\dk{6}{2}$, $\dk{7}{3}$, and $\dk{8}{4}$
+are unique.
+\end{theorem}
+
+\begin{theorem}
+\label{thm:d72}
+$\chi(\dk{7}{2}) \geq 5$.
+\end{theorem}
+
+\begin{corollary}
+\label{cor:propagate}
+$\chi(\dk{8}{2}) \geq 5$, $\chi(\dk{8}{3}) \geq 5$, and $\chi(\dk{9}{4})
+\geq 5$.
+\end{corollary}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rrcccll@{}}
+\toprule
+$n$ & $k$ & lower & upper & $\chi$ & lower bound & upper bound \\
+\midrule
+4 & 1 & 2 & 2 & 2 & Note~3, Thm.~3 & \eqref{eq:W} \\
+4 & 2 & 2 & 2 & 2 & Note~3, Thm.~3 & \eqref{eq:rank2} \\
+5 & 1 & 3 & 3 & 3 & Note~3, Thm.~3; Prop.~\ref{prop:exact}(b) & \eqref{eq:W} \\
+5 & 2 & 2 & 2 & 2 & Note~3, Thm.~3 & \eqref{eq:rank2} \\
+6 & 1 & 3 & 3 & 3 & Note~3, Thm.~3 & \eqref{eq:W} \\
+6 & 2 & 3 & 3 & 3 & Note~3, Thm.~3 & \eqref{eq:six} \\
+6 & 3 & 2 & 2 & 2 & Note~3, Thm.~3 & \eqref{eq:six} \\
+7 & 1 & 4 & 4 & 4 & Note~3, Thm.~3 & \eqref{eq:W} \\
+7 & 2 & 5 & 6 & open & Theorem~\ref{thm:d72} & \eqref{eq:d72} \\
+7 & 3 & 3 & 3 & 3 & Note~3, Thm.~3 & \eqref{eq:chain} \\
+8 & 1 & 4 & 4 & 4 & Note~3, Thm.~3 & \eqref{eq:W} \\
+8 & 2 & 5 & 6 & open & Corollary~\ref{cor:propagate} & \eqref{eq:d82} \\
+8 & 3 & 5 & 6 & open & Corollary~\ref{cor:propagate} & \eqref{eq:d83} \\
+8 & 4 & 3 & 3 & 3 & Note~3, Thm.~3 & \eqref{eq:chain} \\
+\bottomrule
+\end{tabular}
+\caption{Stabilizer rank of $\dk{n}{k}$ for $n \leq 8$. Where the
+linear bound of Note~3 appears with Proposition~\ref{prop:exact}, the
+proposition reproduces the bound independently of the $W$ theorem.}
+\label{tab:values}
+\end{table}
+
+\section{Proof}
+
+\subsection{Upper bounds}
+
+Each identity below exhibits $\chi(\dk{n}{k}) \leq$ (number of
+stabilizer terms). The pairing decompositions of the $W$
+states~\cite{labib-inprep} are
+\begin{equation}
+    \label{eq:W}
+    \delta_{2m,1} = \sum_{j=1}^{m} b^{(j)},
+    \qquad
+    \delta_{2m+1,1} = \sum_{j=1}^{m} b^{(j)} + \ket{0^{2m} 1},
+\end{equation}
+with $m$, $m$, $m + 1$ terms: ranks $2, 3, 3, 4, 4$ at $n = 4, \dots,
+8$. A second three-term decomposition of $\wst{5}$ is the symmetric one,
+$\delta_{5,1} = (u_{5,1} - i v_{5,1})/2 - \ket{1^5}$, from
+Proposition~3 of Note~4 with the residue class $\{1, 5\}$. The two-term
+decompositions
+\begin{equation}
+    \label{eq:rank2}
+    \delta_{4,2} = u_{4,0} - g_4,
+    \qquad
+    \delta_{5,2} = \frac{1}{2} (u_{5,0} - v_{5,0})
+\end{equation}
+remove the endpoints of the even class from the even-weight indicator,
+and select the class of $2$ modulo $4$ in $\{0, \dots, 5\}$, which is
+$\{2\}$ alone. The six-qubit identities
+\begin{equation}
+    \label{eq:six}
+    \delta_{6,2} = \frac{1}{2} (u_{6,0} - v_{6,0}) - \ket{1^6},
+    \qquad
+    \delta_{6,3} = \frac{1}{2} (u_{6,1} + i v_{6,1})
+\end{equation}
+have three and two terms, the classes being $\{2, 6\}$ and $\{3\}$. The
+chain
+\begin{equation}
+    \label{eq:chain}
+    \delta_{7,3} = \frac{1}{2} (u_{7,1} + i v_{7,1}) - \ket{1^7},
+    \qquad
+    \delta_{8,4} = \frac{1}{2} (u_{8,0} + v_{8,0}) - g_8
+\end{equation}
+has three terms each, the classes being $\{3, 7\}$ and $\{0, 4, 8\}$
+with the endpoints merged into $g_8$. The slice witness
+\begin{equation}
+    \label{eq:d72}
+    \delta_{7,2} = \ket{0} \otimes \delta_{6,2} + \ket{1} \otimes
+    \delta_{6,1}
+\end{equation}
+has $3 + 3 = 6$ terms by~\eqref{eq:six} and~\eqref{eq:W}. The identity
+\begin{equation}
+    \label{eq:d83}
+    \delta_{8,3} = \frac{1}{2} (u_{8,1} + i v_{8,1}) - X^{\otimes 8}
+    \delta_{8,1}
+\end{equation}
+has $2 + 4 = 6$ terms, the class $\{3, 7\}$ containing the weight $7$
+with $\delta_{8,7} = X^{\otimes 8} \delta_{8,1}$ removed by the
+four-term pairing of $\wst{8}$.
+
+For the six-term identity at $(8,2)$ let $A = \{x \in \F_2^8 : x_8 =
+0,\ \abs{x} \text{ even}\}$, a flat of dimension $6$, let $u_A = \ind{A}$ and
+$v'_A = (-1)^{\binom{\abs{x}}{2}} \ind{A}$, let $p_i = 1^7 0 + e_i$ for $i
+\leq 7$ be the seven strings of weight $6$ with $x_8 = 0$, and let
+$t_{ij} = \ket{e_i + e_8} + \ket{e_j + e_8} - \ket{p_i} - \ket{p_j}$.
+Then
+\begin{equation}
+    \label{eq:d82}
+    \delta_{8,2} = \frac{1}{2} \bigl( u_A - v'_A \bigr) + t_{12} + t_{34}
+    + t_{56} + \bigl( \ket{e_7 + e_8} - \ket{p_7} \bigr),
+\end{equation}
+six terms. Indeed, by Proposition~3 of Note~4 on the first seven
+coordinates, $(u_A - v'_A)/2$ is the indicator of the strings of $A$
+whose weight is congruent to $2$ modulo $4$, namely the $21$ edges of
+$K_7$ and the seven points $p_i$; the four points of $t_{ij}$ form an
+affine plane, since $p_i + p_j = e_i + e_j = (e_i + e_8) + (e_j + e_8)$,
+on which the phase is $-1$ on the two points with $x_8 = 0$ and $+1$ on
+the two with $x_8 = 1$, an affine function of the coordinates, so
+$t_{ij}$ is a stabilizer state, and the last term is a line; adding,
+the seven points $p_i$ cancel and the seven edges at the vertex $8$ are
+added. Every identity is verified by expanding both sides, and each
+term is a stabilizer state by Theorem~1 of Note~4 or as a phased
+indicator of a flat.
+
+\subsection{Lower bounds from the linear bound}
+
+Theorem~3 of Note~3 gives $\chi(\dk{n}{k}) \geq \ceil{(n - k + 1)/2}$,
+which is the stated lower bound in every row of Table~\ref{tab:values}
+except $(7,2)$, $(8,2)$, and $(8,3)$, and which gives $3$ at $(9,4)$.
+In the rows with equal lower and upper bounds the value follows.
+
+\subsection{Slices and lifts}
+
+\begin{lemma}
+\label{lem:slice}
+Let $t = \ket{0} \otimes a + \ket{1} \otimes b$ be an $n$-qubit vector
+with slices $a$ and $b$, and let $s = \ket{0} \otimes u + \ket{1}
+\otimes v$ be an $n$-qubit stabilizer state with slices $u$ and $v$.
+\begin{enumerate}
+\item Each of $u$ and $v$ is zero or a nonzero scalar multiple of a
+stabilizer state.
+\item If $u \neq 0$ then $v = 0$ or $v = \mu P u$ for a Pauli operator
+$P = X^{\alpha} Z^{z}$ on $n - 1$ qubits and a fourth root of unity
+$\mu$.
+\item Conversely, for every stabilizer state $u$ on $n - 1$ qubits,
+every Pauli operator $P$, and every fourth root of unity $\mu$, the
+vectors $\ket{0} \otimes u$ and $\ket{0} \otimes u + \ket{1} \otimes
+\mu P u$ are stabilizer states.
+\item Suppose $\chi(a) = r$ and $t = \sum_{j=1}^{r} c_j s_j$ with
+stabilizer states $s_j = \ket{0} \otimes u_j + \ket{1} \otimes v_j$.
+Then every $u_j$ is nonzero, $\{u_1, \dots, u_r\}$ is a minimal
+decomposition of $a$ with $a = \sum_j c_j u_j$, and for every $j$ either
+$v_j = 0$ or $v_j = \mu_j P_j u_j$ as in item 2, with $\sum_j c_j v_j =
+b$. Consequently $\chi(t) = r$ if and only if some minimal
+decomposition $\{u_j\}$ of $a$, with coefficients $c_j$ determined by
+$a = \sum_j c_j u_j$, admits $\mu_j \in \{0, 1, i, -1, -i\}$ and Pauli
+operators $P_j$ with $\sum_j c_j \mu_j P_j u_j = b$.
+\end{enumerate}
+The same statements hold with the roles of the two slices exchanged.
+\end{lemma}
+
+\begin{proof}
+Item 1 is Note~0, Lemma~1, item 2, since the slices are the
+restrictions of $s$ to $\{x_1 = 0\}$ and $\{x_1 = 1\}$.
+
+Item 2. Let $A$ be the support of $s$ and $V$ its direction space. The
+operator $Z^z$ fixes $s$ up to a sign exactly when $(-1)^{\ip{z}{x}}$
+is constant on $A$, that is, when $z$ is orthogonal to $V$; so the
+elements of the Lagrangian $\mathcal{L}_s$ with zero $X$-part form a
+subspace of dimension $n - \dim V$. Since $\dim \mathcal{L}_s = n$, the
+$X$-parts of the elements of $\mathcal{L}_s$ form a subspace of
+dimension $\dim V$, and it is contained in $V$ because $X^{\tau} Z^{z}
+s \in \{\pm s, \pm i s\}$ forces $A + \tau = A$. So for every $\tau \in
+V$ there are $z \in \F_2^n$ and a scalar $\mu_0$ with $X^{\tau} Z^{z} s
+= \mu_0 s$, and $\mu_0$ is a fourth root of unity because $(X^\tau
+Z^z)^2 = \pm \I$. If $u \neq 0$ and $v \neq 0$ then $A$ meets both
+hyperplanes $\{x_1 = 0\}$ and $\{x_1 = 1\}$, so $V$ contains a vector
+$\tau = (1, \alpha)$ with $\alpha \in \F_2^{n-1}$. Write $z = (z_1,
+z')$. By the Pauli action of Note~0, $(X^{\tau} Z^{z} s)(y) =
+(-1)^{\ip{z}{y + \tau}} s(y + \tau)$ for every $y$, so the identity
+$X^\tau Z^z s = \mu_0 s$ at $y = (0, x')$ reads
+\begin{equation}
+    \label{eq:slice-shift}
+    (-1)^{z_1 + \ip{z'}{x' + \alpha}}\, v(x' + \alpha) = \mu_0\, u(x')
+\end{equation}
+for every $x' \in \F_2^{n-1}$. Hence $v(x' + \alpha) = \mu
+(-1)^{\ip{z'}{x'}} u(x')$ with $\mu = \mu_0 (-1)^{z_1 +
+\ip{z'}{\alpha}}$, which says $v = \mu X^{\alpha} Z^{z'} u$.
+
+Item 3. The vector $\ket{0} \otimes u$ is a tensor product of
+stabilizer states. Let $C_P = \ketbra{0}{0} \otimes \I + \ketbra{1}{1}
+\otimes P$ be the controlled Pauli, a product of controlled-$X$ and
+controlled-$Z$ gates and hence a Clifford unitary; then $C_P \bigl(
+(\ket{0} + \mu \ket{1}) \otimes u \bigr) = \ket{0} \otimes u + \ket{1}
+\otimes \mu P u$, and $\ket{0} + \mu \ket{1}$ is a stabilizer state for
+every fourth root of unity $\mu$ (an eigenvector of $X$ or of $Y$).
+
+Item 4. Taking the first slice of $t = \sum_j c_j s_j$ gives $a =
+\sum_j c_j u_j$ and the second gives $b = \sum_j c_j v_j$. By item 1
+each $u_j$ is zero or a scalar multiple of a stabilizer state; if some
+$u_j$ were zero, $a$ would lie in the span of at most $r - 1$
+stabilizer states, contradicting $\chi(a) = r$. So all $u_j$ are
+nonzero and $\{u_j\}$ is a decomposition of $a$ with $r = \chi(a)$
+terms, hence minimal. Item 2 gives the form of $v_j$. For the
+equivalence, $\chi(t) \geq \chi(a) = r$ by item 1 applied to any
+decomposition of $t$, and $\chi(t) = r$ holds exactly when a
+decomposition with $r$ terms exists; by what was just shown such a
+decomposition is a lift of a minimal decomposition of $a$, and by item
+3 every choice of $\mu_j$ and $P_j$ with $\sum_j c_j \mu_j P_j u_j = b$
+defines stabilizer states $s_j = \ket{0} \otimes u_j + \ket{1} \otimes
+\mu_j P_j u_j$ with $\sum_j c_j s_j = t$. The last sentence follows by
+applying $X \otimes \I$.
+\end{proof}
+
+The lemma turns the question whether $\chi(t) = \chi(a)$ into a finite
+matching problem over the $(1 + 4 \times 2^{n-1})^r$ assignments of a
+phase and a Pauli class to each term of each minimal decomposition of
+$a$, the Pauli operators being taken modulo the stabilizer group of
+$u_j$, which leaves $2^{n-1}$ classes with distinct images $P u_j$ up
+to phase.
+
+\subsection{Uniqueness by exact computation}
+
+Every vector handled in the computations below is a Gaussian-integer
+vector, and every decision is an equality of such vectors or an exact
+linear solve over $\Qi$. Hashing enters in one place: to group equal
+vectors among millions, each vector is mapped to two $64$-bit integers
+by fixed integer linear functionals, and the groups of equal hashes are
+then split by comparing the vectors themselves, so a wrong hash can
+cost time but never a candidate.
+
+\begin{proposition}[exact computation]
+\label{prop:exact}
+\begin{enumerate}
+\item[(a)] For $n \in \{3, 4, 5\}$ a list $L_n$ of $N_n$ pairwise
+non-parallel stabilizer states is held as Gaussian-integer vectors,
+where $N_n$ is the count of Note~0; $L_n$ is therefore the complete
+list of $n$-qubit stabilizer states up to phase.
+\item[(b)] The complete lists of decompositions with two terms are: $6$
+for $\wst{3}$, $15$ for $\wst{4}$, $6$ for $\dk{4}{2}$, and exactly one
+for $\dk{5}{2}$, namely~\eqref{eq:rank2}; $\wst{5}$ has none, so
+$\chi(\wst{5}) \geq 3$.
+\item[(c)] Let $G_5$ be the group of maps on five qubits generated by
+the qubit permutations, $S^{\otimes 5}$, $K_5$, $CZ_{12}$, and $\kappa$.
+It permutes $L_5$ in $366$ orbits, and every decomposition of $\wst{5}$
+with three terms is the image under $G_5$ of one of $102$ listed
+decompositions.
+\item[(d)] Each of $\dk{6}{2}$, $\dk{7}{3}$, and $\dk{8}{4}$ has exactly
+one decomposition with three terms, namely the one
+of~\eqref{eq:six} or~\eqref{eq:chain}. Neither $\dk{8}{3}$ nor
+$\dk{9}{4}$ has a decomposition with three terms.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}[Description of the computation]
+(a) The list is produced by closing the orbit of $\ket{0^n}$ under the
+Clifford generators in floating point and rounding, which is exact
+because every entry of a stabilizer state divided by its first nonzero
+entry is one of $0, \pm 1, \pm i$. None of this is trusted: the
+certificate rechecks the count against $N_n$, pairwise non-parallelism
+by comparing canonical projective representatives (each vector
+multiplied by the conjugate of its first nonzero entry and divided by
+the greatest common divisor of its real and imaginary parts), and
+membership in $\Stab_n$ by recovering the parametrization of Note~0
+from the support, which must be an affine subspace of size $2^d$, and
+from the phases at the coordinate points and their pairwise sums,
+which are then checked at every point.
+
+(b) Fix a target $\delta = \delta_{n,k}$ and a support point $p_0$ of
+$\delta$. The $\integer[i]$-linear map $\rho(s)_x = s_x - \delta_x
+s_{p_0}$ has kernel exactly the multiples of $\delta$. For two
+non-parallel stabilizer states $s$ and $s'$, $\delta \in \Span(s, s')$
+if and only if $\rho(s)$ and $\rho(s')$ are parallel: if $\lambda s +
+\lambda' s' = \delta$ with $\lambda \neq 0$ then $\rho(s) =
+-(\lambda'/\lambda) \rho(s')$, and conversely $\rho(s) = \lambda
+\rho(s')$ means $s - \lambda s' = \mu \delta$ with $\mu \neq 0$ because
+$s$ and $s'$ are not parallel. The computation evaluates $\rho$ on
+$L_n$, groups canonical representatives of the nonzero residues, lists
+every pair inside a group, and re-solves each pair exactly over $\Qi$.
+
+(c) Each generator of $G_5$ acts on $\integer[i]^{32}$ by a signed
+permutation of coordinates, a diagonal fourth-root scaling, or
+conjugation; the computation applies each generator to every element
+of $L_5$ and locates the image in $L_5$, so the induced permutation is
+verified rather than assumed. Every element of $G_5$ fixes
+$\delta_{5,1}$ up to a fourth root of unity, so $G_5$ acts on the
+decompositions of $\wst{5}$. For each orbit representative $s_i$,
+every $s \in L_5$ is reduced modulo $\Span(\delta_{5,1}, s_i)$ by an
+exact $\integer[i]$-linear residue map built from Cramer's rule; two
+states $s_j, s_k$ complete $s_i$ to a decomposition exactly when their
+residues are parallel and the exact solve of $\delta_{5,1} = c_i s_i +
+c_j s_j + c_k s_k$ has $c_i \neq 0$, and every decomposition contains
+an image of some representative, so the $102$ triples are complete up
+to $G_5$.
+
+(d) Write $\delta_{6,2} = \ket{0} \otimes \delta_{5,2} + \ket{1}
+\otimes \delta_{5,1}$. Since $\chi(\wst{5}) = 3$ by (b)
+and~\eqref{eq:W}, Lemma~\ref{lem:slice}, item 4, with the slices
+exchanged says that every three-term decomposition of $\delta_{6,2}$ is
+a lift of a minimal decomposition $\{u_j\}$ of $\delta_{5,1}$ along
+$x_1 = 1$, and by (c) $\{u_j\} = g \cdot d$ with $d$ among the $102$
+and $g \in G_5$. The subgroup $H_5$ generated by the permutations,
+$S^{\otimes 5}$, $K_5$, and $\kappa$ multiplies $\delta_{5,2}$ and
+$\delta_{5,1}$ by scalars whose ratio is a fourth root of unity ($1$,
+$-i$, $-1$, $1$ for the four generators), so each $h \in H_5$ extends,
+by a power of $S$ on the first qubit, to a Clifford or antiunitary
+Clifford map fixing $\delta_{6,2}$ and carrying lifts to lifts. The
+gates $CZ_{ij}$ generate an elementary abelian normal subgroup $N_5$ of
+order $2^{10}$ of diagonal maps fixing $\delta_{5,1}$, and $G_5 = H_5
+N_5$. It therefore suffices to enumerate the lifts of $\nu \cdot d$
+for $d$ among the $102$ and $\nu \in N_5$; conjugating the Pauli
+operators by $\nu$ turns the lift equation into $\sum_j c_j \mu_j P'_j
+u_j = \nu \delta_{5,2}$, so one table of the $1 + 4 \times 2^5$ options
+per term serves all $2^{10}$ twists. The equation is solved exactly for
+every $(d, \nu)$ by meet in the middle on the integer hashes, every
+match re-checked by summing the option vectors, every solution mapped
+back by $\I \otimes \nu$ and re-verified. Exactly one term set results;
+it is checked to be~\eqref{eq:six} and to be invariant under the
+extensions of the generators of $H_5$. The same procedure with base
+slice $\delta_{6,2}$ at $x_1 = 1$ in $\delta_{7,3} = \ket{0} \otimes
+\delta_{6,3} + \ket{1} \otimes \delta_{6,2}$ gives exactly one term set
+for $\dk{7}{3}$, identified with~\eqref{eq:chain}; with base slice
+$\delta_{7,3}$ it gives exactly one for $\dk{8}{4}$; and for
+$\delta_{8,3} = \ket{0} \otimes \delta_{7,3} + \ket{1} \otimes
+\delta_{7,2}$ and $\delta_{9,4} = \ket{0} \otimes \delta_{8,4} +
+\ket{1} \otimes \delta_{8,3}$ the enumeration of lifts of the unique
+base decomposition is empty.
+\end{proof}
+
+\subsection{The lower bound at \texorpdfstring{$(7,2)$}{(7,2)}}
+
+\begin{proof}[Proof of Theorem~\ref{thm:d72}]
+Write $\delta_{7,2} = \ket{0} \otimes \delta_{6,2} + \ket{1} \otimes
+\delta_{6,1}$. Since $\chi(\dk{6}{2}) = 3$, Corollary~4 of Note~3 gives
+$\chi(\dk{7}{2}) \geq 3$. Suppose $\chi(\dk{7}{2}) = 3$. By
+Lemma~\ref{lem:slice}, item 4, a decomposition with three terms
+restricts on the slice $x_1 = 0$ to a three-term decomposition of
+$\delta_{6,2}$, which by Proposition~\ref{prop:exact}(d) is $\{u_{6,0},
+v_{6,0}, \ket{1^6}\}$ with the coefficients $c = (1/2, -1/2, -1)$
+of~\eqref{eq:six}, and the other slice satisfies $\sum_j c_j \mu_j P_j
+u_j = \delta_{6,1}$ for some $\mu_j \in \{0, 1, i, -1, -i\}$ and Pauli
+operators $P_j$ on six qubits. The computation enumerates the $(1 + 4
+\times 2^6)^3$ assignments exactly and finds no solution. Hence
+$\chi(\dk{7}{2}) \geq 4$. Rank $4$ is excluded by the exhaustive
+enumeration of Note~5b, whose inputs are Lemma~\ref{lem:slice},
+Proposition~\ref{prop:exact}, and $\chi(\dk{4}{2}) = 2$: every
+four-term decomposition of $\delta_{7,2}$ is sliced along three qubits
+onto a decomposition of $\delta_{4,2}$ at the base point, the finitely
+many base covers are enumerated up to a symmetry group of order $384$,
+and the slice equations at the remaining seven points are solved exactly
+for each, with no solution. Hence $\chi(\dk{7}{2}) \geq 5$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:propagate} and
+Theorem~\ref{thm:table}]
+Since $\dk{7}{2}$ is a slice of $\dk{8}{2}$ and of $\dk{8}{3}$, and
+$\dk{8}{3}$ is a slice of $\dk{9}{4}$, Corollary~4 of Note~3 gives
+$\chi \geq 5$ at $(8,2)$, $(8,3)$, and $(9,4)$. The table combines these
+lower bounds with the linear bound and the witnesses of the first
+subsection, and the uniqueness statements are
+Proposition~\ref{prop:exact}(b) and (d).
+\end{proof}
+
+
+\section{What it is for, and what is open}
+
+Certificates. The upper-bound witnesses \eqref{eq:W} for $n = 4, \dots,
+8$ (with the symmetric $\wst{5}$ decomposition), \eqref{eq:rank2},
+\eqref{eq:six}, \eqref{eq:chain}, \eqref{eq:d72}, \eqref{eq:d83},
+and~\eqref{eq:d82}, together with the seven-term block witness at
+$(8,2)$, are each machine-checked in Lean~4 against the canonical-form
+definition of a stabilizer state, as are the bound $\chi(\dk{n}{k}) \geq
+2$ and slice monotonicity; the six-term witness~\eqref{eq:d82} is also
+verified in exact arithmetic by the repository's decomposition verifier,
+as is an independent six-term decomposition of $\dk{8}{2}$ found by an
+annealing search. The lower bounds attributed to the linear bound rest
+on the prose of Note~3 and the cited $W$ theorem. The uniqueness
+statements of Proposition~\ref{prop:exact} and the bound
+$\chi(\dk{7}{2}) \geq 4$ rest on exact computations whose every
+decision is an integer equality or a rational linear solve, and the
+bound $\chi(\dk{7}{2}) \geq 5$ on the same kind of computation carried
+out offline in $429$ batches with the certificate policy of Note~5b.
+None of the lower bounds of this note beyond $\chi \geq 2$ is a Lean
+theorem.
+
+The only previously published table of Dicke ranks, the heuristic
+random-walk table of~\cite{vinkhuijzen2023limdd}, agrees with the exact
+values at $(4,2)$, $(5,2)$, and $(6,3)$ and reports $4$, $7$, $4$, $8$,
+$11$, and $5$ at $(6,2)$, $(7,2)$, $(7,3)$, $(8,2)$, $(8,3)$, and
+$(8,4)$, against $3$, $6$, $3$, $6$, $6$, and $3$ here.
+
+\begin{problem}
+\label{prob:cells}
+Determine $\chi(\dk{7}{2})$, $\chi(\dk{8}{2})$, and $\chi(\dk{8}{3})$,
+each in $\{5, 6\}$. By slice monotonicity a rank-$5$ exclusion at $(7,2)$
+would settle all three at once, $\chi(\dk{7}{2}) = \chi(\dk{8}{2}) =
+\chi(\dk{8}{3}) = 6$; Note~5b estimates its cost. The remaining
+question at all three cells is whether the slice and block
+witnesses~\eqref{eq:d72}, \eqref{eq:d83}, and~\eqref{eq:d82} are
+optimal.
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

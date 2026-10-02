@@ -1,0 +1,405 @@
+\input{preamble}
+
+\newcommand{\red}{\op{red}}
+\newcommand{\dig}{\op{d}}
+\newcommand{\Rval}{R}
+\newcommand{\Gsp}[1]{\mathfrak{G}_{#1}}
+\newcommand{\CC}{\mathcal{C}}
+\newcommand{\symdiff}{\mathbin{\triangle}}
+
+\title{Obstructions to superlinear lower bounds at a fixed\\
+Dicke layer, VI: the $\pi$-adic filtration of a decomposition}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+A stabilizer decomposition of a layer indicator with denominators has a
+$\pi$-adic filtration, $\pi = 1 + i$, whose levels satisfy relations over
+$\F_2$ among the supports, the odd parts, and the quadrics of the terms.
+This note proves those relations up to level two, including the carry
+term, classifies the dependencies of two and three flats, shows that
+depth at most one forces at least $\rho_2(\delta_{n,k})$ terms, so that
+the minimal decompositions at five exact cells have depth exactly two
+and any five-term decomposition of $\delta_{7,2}$ has depth at least
+two, reduces a level-zero pair to a flat rank of the higher layers, which
+gives at least six terms for both kinds of the pair $u_{7,0}, v_{7,0}$
+at $(7,2)$, and proves that counting the sets in the level relations
+certifies at most a linear bound at the second layer.
+
+\section{Statement}
+
+Notation is that of Note~0 and Note~8b. A stabilizer state is primitive
+if its entries lie in $\{0, \pm 1, \pm i\}$; every stabilizer state is a
+nonzero scalar times a primitive one, unique up to a factor in $\{\pm 1,
+\pm i\}$, and a primitive state is $s = i^{q} \ind{A}$ with $A$ a flat
+and $q \colon A \to \integer_4$ quadratic in affine coordinates. Let
+$\pi = 1 + i$, let $v_\pi$ be the $\pi$-adic valuation on $\Qi$ with
+$v_\pi(\pi) = 1$, and let $\Rval = \{z \in \Qi : v_\pi(z) \geq 0\}$, a
+discrete valuation ring with maximal ideal $\pi\Rval$ and residue field
+$\Rval/\pi\Rval = \F_2$; $\red \colon \Rval \to \F_2$ is the reduction,
+applied entrywise to vectors, with $\red(\pm 1) = \red(\pm i) = 1$.
+Since $i - 1 = i\pi$ and $\pi^2 = 2i$,
+\begin{equation}
+    \label{eq:units}
+    i = 1 + i\pi, \qquad -1 = 1 + i\pi^2, \qquad -i = 1 - \pi, \qquad
+    2 = -i\pi^2, \qquad \pi^3 = 2i - 2 .
+\end{equation}
+Every element of $\Rval/\pi^{j+1}\Rval$ has a unique expansion $\sum_{t
+\leq j} a_t \pi^t$ with digits $a_t \in \{0, 1\}$, by induction on $j$
+from $\Rval/\pi\Rval = \F_2$; for $y \in \Rval^N$ we write $\dig_t(y)
+\in \{0, 1\}^N$ for its $t$-th digit vector, and if $y \in \pi^j
+\Rval^N$ then $\dig_j(y) = \red(y/\pi^j)$. For a $0/1$ vector $g$ we
+write $\bar g$ for the same vector in $\F_2^N$, $N = 2^n$.
+
+Throughout, $\delta = \delta_{n,k} = \sum_{i \leq r} c_i s_i$ is a
+decomposition into primitive stabilizer states $s_i = i^{q_i} \ind{A_i}$
+with coefficients $c_i \in \Qi^\times$; minimal decompositions have this
+form (Note~8b, Lemma~1). Its depth is $D = -\min_i v_\pi(c_i) \geq 0$,
+the level of the term $i$ is $\lambda_i = v_\pi(c_i) + D \geq 0$, and $I_j
+= \{i : \lambda_i = j\}$, so $I_0 \neq \emptyset$; rescaling the identity
+changes neither $D$ nor the levels. Write $\rho_2$ for the $\F_2$ flat
+rank (Note~8b).
+
+\begin{lemma}[digits of a primitive stabilizer state]
+\label{lem:digits}
+Let $s = i^{q} \ind{A}$ be primitive. Then $q = \ell + 2B$ with $\ell$
+affine-linear and $B$ of degree at most $2$ in affine coordinates on
+$A$, both $\{0, 1\}$-valued, and with $H = \{x \in A : \ell(x) = 1\}$
+and $Q = \{x \in A : B(x) = 1\}$,
+\begin{equation}
+    \label{eq:digits}
+    s = \ind{A} + i\pi\, \ind{H} + i\pi^2\, \ind{Q} - \pi^3\, \ind{H
+    \cap Q} .
+\end{equation}
+So $H$ is empty, all of $A$, or a hyperplane of $A$, and $Q$ is a
+quadric of $A$. Replacing $s$ by $is$ replaces $(\ell, B)$ by $(\ell +
+1, B + \ell)$, and replacing $s$ by $-s$ replaces $B$ by $B + 1$. Every
+unit of $\Rval$ is $\zeta(1 + \pi^3 z)$ for a unique $\zeta \in \{\pm 1,
+\pm i\}$ and some $z \in \Rval$; hence every decomposition can be put in
+the normal form
+\begin{equation}
+    \label{eq:normal}
+    \pi^{D} \delta = \sum_{i \leq r} \pi^{\lambda_i} (1 + \pi^3 z_i)\,
+    s'_i, \qquad s'_i = \zeta_i s_i,\ z_i \in \Rval .
+\end{equation}
+\end{lemma}
+
+From now on decompositions are in normal form, with $A_i, H_i, Q_i$ the
+sets of the lemma for $s'_i$.
+
+\begin{theorem}[level relations]
+\label{thm:levels}
+In $\F_2^N$, with the second sum over unordered pairs of distinct
+elements of $I_0$:
+\begin{align}
+    \label{eq:level0}
+    \sum_{i \in I_0} \ind{A_i} &= [D = 0]\, \bar\delta, \\
+    \label{eq:level1}
+    \sum_{i \in I_0} \ind{H_i} + \sum_{i \in I_1} \ind{A_i} &= [D = 1]\,
+    \bar\delta \quad (D \geq 1), \\
+    \label{eq:level2}
+    \sum_{i \in I_0} \bigl( \ind{H_i} + \ind{Q_i} \bigr) + \sum_{\{i,
+    k\} \subseteq I_0} \ind{A_i \cap A_k} + \sum_{i \in I_1} \ind{H_i} +
+    \sum_{i \in I_2} \ind{A_i} &= [D = 2]\, \bar\delta \quad (D \geq 2).
+\end{align}
+\end{theorem}
+
+\begin{lemma}[small dependencies]
+\label{lem:small}
+Let $B_1, \dots, B_m$ be flats with $\sum_j \ind{B_j} = 0$ in $\F_2^N$
+and no proper nonempty subfamily with the same property. Then $m \geq
+2$; if $m = 2$ then $B_1 = B_2$; and if $m = 3$ then, after relabeling,
+either (I) $B_1 = B_2 \sqcup B_3$ with $B_2, B_3$ the two cosets of a
+hyperplane direction of $B_1$, or (II) there are a flat $P$ and a
+subspace $W$ of codimension $2$ in the direction space of $P$, with
+cosets $C_0, C_1, C_2, C_3$ in $P$, such that $B_1 = C_0 \cup C_1$, $B_2
+= C_0 \cup C_2$, $B_3 = C_1 \cup C_2$. Conversely every family of type
+(I) or (II) is a dependency of size $3$. Consequently, if $D \geq 1$
+then $\abs{I_0} \geq 2$, and $\abs{I_0} \geq 3$ if the level-zero
+supports are pairwise distinct, in which case $\abs{I_0} = 3$ forces
+type (I) or (II).
+\end{lemma}
+
+\begin{theorem}[level counting and its cap]
+\label{thm:count}
+Let $\CC$ be the class of flats and quadrics of flats, and for a class
+$\mathcal{K}$ of sets let $\rho_{\mathcal{K}}(f)$ be the least number of
+indicators of sets in $\mathcal{K}$ summing to $f$ over $\F_2$.
+\begin{enumerate}
+\item If $D \leq 1$ then $r \geq \rho_2(\delta_{n,k})$.
+\item If $D = 2$ then $\bar\delta$ is a sum of at most $r(r + 3)/2$
+indicators of sets in $\CC$.
+\item For every $D$, $\bar\delta$ is a sum of indicators of intersections
+of at most $2^{\floor{D/2}}$ of the $4r$ sets $A_i, H_i, Q_i, H_i \cap
+Q_i$.
+\item At $k = 2$ these inequalities are satisfied by every $r \geq
+r_D(n)$ with $r_0 = r_1 = \rho_2(\delta_{n,2}) \leq n^2/8 + O(n \log n)$,
+$r_2 = r_3 = n/2 + O(\log n)$, and $r_D = O(n^{2^{1 - \floor{D/2}}})$ for
+$D \geq 4$; so no lower bound on $r$ deduced from them by counting sets
+exceeds these functions.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}
+\label{cor:depth2}
+At $(5,2)$, $(6,2)$, $(5,3)$, $(6,3)$, and $(7,3)$ every minimal
+decomposition has depth at least $2$, and the known minimal
+decompositions, which are unique at $(5,2)$, $(6,2)$, $(5,3)$, and
+$(7,3)$, have depth exactly $2$. At $(7,2)$ every decomposition with at
+most five terms has depth at least $2$.
+\end{corollary}
+
+\begin{theorem}[pair reduction]
+\label{thm:pair}
+Let $\delta_{n,k} = \sum_{i \leq r} c_i s_i$ have depth $2$ and $I_0 =
+\{1, 2\}$. Then $A_1 = A_2 =: A$, $\ind{H_1} + \ind{H_2} = \sum_{i \in
+I_1} \ind{A_i}$, and
+\begin{equation}
+    \label{eq:pair}
+    r \geq 2 + \rho_2\bigl( \bar\delta_{n,k} + \ind{A \setminus (Q_1
+    \symdiff Q_2)} \bigr).
+\end{equation}
+If the two level-zero terms are, up to units, $u_{n,\epsilon}$ and
+$v_{n,\epsilon}$ with $\epsilon \equiv k$ modulo $2$ (Note~4), then $A$
+is the parity class of $k$ and $A \setminus (Q_1 \symdiff Q_2)$ is one
+of the two residue classes of the weight modulo $4$ inside $A$, so
+\begin{equation}
+    \label{eq:pair-uv}
+    r \geq 2 + \min\bigl( \rho_2(J_{n,k}),\ \rho_2(\bar\delta_{n,k} +
+    \ind{J'_{n,k}}) \bigr),
+\end{equation}
+where $J_{n,k}$ is the indicator of the strings whose weight is
+congruent to $k$ modulo $4$ and different from $k$, and $J'_{n,k}$ that
+of the strings whose weight is congruent to $k + 2$ modulo $4$. Call the
+decomposition of the first kind if $A \setminus (Q_1 \symdiff Q_2)$ is
+the class of $k$ and of the second kind otherwise. At $(7,2)$ the first
+kind has $r \geq 6$, attained by the rank-$6$ witness of Note~5, and the
+second kind has $r \geq 7$; at $(8,2)$ the first kind has $r \geq 8$; at
+$(8,3)$ the first kind has $r \geq 6$, attained; at $(6,2)$, $(7,3)$,
+and $(5,2)$ the first kind gives the exact values $3$, $3$, $2$.
+\end{theorem}
+
+\section{Proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:digits}]
+By Note~0, $q(y) = \sum_j l_j y_j + 2 \sum_{j < j'} q_{jj'} y_j y_{j'}$
+modulo $4$ with $l_j \in \integer_4$, $q_{jj'} \in \{0, 1\}$, and the
+bits read as integers. Write $l_j = a_j + 2b_j$ with $a_j, b_j \in \{0,
+1\}$. For $0/1$ integers $m_1, \dots, m_d$ with sum $M$, $M \equiv
+e_1(m) + 2 e_2(m)$ modulo $4$, where $e_1(m) = \sum_j m_j$ and $e_2(m) =
+\sum_{j < j'} m_j m_{j'}$ are read modulo $2$: indeed $\floor{M/2}
+\equiv \binom{M}{2}$ modulo $2$, since $\binom{M}{2} = \floor{M/2}(M -
+1)$ for even $M$ and $\binom{M}{2} = M \floor{M/2}$ for odd $M$. Applied
+to $m_j = a_j y_j$ this gives $q \equiv \ell + 2B$ with $\ell = \sum_j
+a_j y_j$ and $B = e_2(a_1 y_1, \dots, a_d y_d) + \sum_j b_j y_j +
+\sum_{j < j'} q_{jj'} y_j y_{j'}$ modulo $2$. The identity $i^{\ell +
+2B} = 1 + i\pi\ell + i\pi^2 B - \pi^3 \ell B$ for $\ell, B \in \{0, 1\}$
+is~\eqref{eq:units} for $(\ell, B) = (1, 0)$ and $(0, 1)$, and for $(1,
+1)$ it reads $1 + (i - 1) - 2 - (2i - 2) = -i = i^3$. The effect of $i$
+and $-1$ reads $q + 1 = (\ell + 1) + 2(B + \ell)$ and $q + 2 = \ell +
+2(B + 1)$ modulo $4$, using $\ell + 1 = (\ell + 1 \bmod 2) + 2\ell$. For
+the units: by~\eqref{eq:units}, $i \equiv 1 + \pi + \pi^2$, $-1 \equiv 1
++ \pi^2$, and $-i \equiv 1 + \pi$ modulo $\pi^3$, so $1, i, -1, -i$
+represent the four classes of $\Rval/\pi^3\Rval$ congruent to $1$
+modulo $\pi$, which are all the unit classes, and $u\zeta^{-1} \equiv 1$
+modulo $\pi^3$ for exactly one $\zeta$. Writing $c_i \pi^D =
+\pi^{\lambda_i} u_i$ with $u_i$ a unit and absorbing $\zeta_i$ into the
+term gives~\eqref{eq:normal}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:levels}]
+Write~\eqref{eq:normal} as $\pi^D \delta = Y + Z$ with $Y = \sum_i
+\pi^{\lambda_i} s'_i$ and $Z \in \pi^3 \Rval^N$. Expanding each $s'_i$
+by~\eqref{eq:digits} and collecting powers of $\pi$, $Y = X_0 + \pi X_1
++ \pi^2 X_2 + \pi^3 X_3$ with $X_0 = \sum_{I_0} \ind{A_i}$, $X_1 = i
+\sum_{I_0} \ind{H_i} + \sum_{I_1} \ind{A_i}$, $X_2 = i \sum_{I_0}
+\ind{Q_i} + i \sum_{I_1} \ind{H_i} + \sum_{I_2} \ind{A_i}$, and $X_3 \in
+\Rval^N$, the sums being integer sums of $0/1$ vectors. Reducing modulo
+$\pi$ gives~\eqref{eq:level0}. Let $D \geq 1$; then $X_0$ has even
+entries, $X_0 = 2 h_0$ with $h_0(x) = \frac{1}{2} \#\{i \in I_0 : x \in
+A_i\}$, and $2h_0 = -i\pi^2 h_0$, so $Y = \pi X_1 + \pi^2 (X_2 - i h_0)
++ \pi^3 X_3$; dividing by $\pi$ and reducing gives $\red(X_1) = [D = 1]
+\bar\delta$, which is~\eqref{eq:level1} since $\red(i) = 1$. Let $D \geq
+2$, and put $G = \sum_{I_0} \ind{H_i}$ and $F = \sum_{I_1} \ind{A_i}$,
+so that $X_1 = iG + F$ and, by~\eqref{eq:level1}, $G + F = 2m$ has even
+entries. Then $X_1 = (i - 1) G + 2m = i\pi G - i\pi^2 m$ and $X_1/\pi
+\equiv G$ modulo $\pi$. At a point $x$ lying in exactly $2h$ of the
+level-zero flats, $\sum_{\{i,k\} \subseteq I_0} \ind{A_i \cap A_k}(x) =
+\binom{2h}{2} = h(2h - 1) \equiv h = h_0(x)$ modulo $2$. Dividing $\pi^D
+\delta = Y + Z$ by $\pi^2$ and reducing gives $\bar G + \red(X_2) + \bar
+h_0 = [D = 2] \bar\delta$, which is~\eqref{eq:level2}.
+\end{proof}
+
+The carry term $\sum \ind{A_i \cap A_k}$ is where the filtration stops
+being linear in the terms: it is the second elementary symmetric
+polynomial of the level-zero indicators.
+
+\begin{proof}[Proof of Lemma~\ref{lem:small}]
+A flat indicator is nonzero, so $m \geq 2$, and $\ind{B_1} = \ind{B_2}$
+forces $B_1 = B_2$. Let $m = 3$, so $B_3 = B_1 \symdiff B_2$ with $B_1
+\neq B_2$; let $d_1 \geq d_2$ be the dimensions of $B_1, B_2$ and $E =
+B_1 \cap B_2$, a flat or empty. Then $\abs{B_3} = 2^{d_1} + 2^{d_2} -
+2\abs{E}$ is a power of $2$. If $E = \emptyset$ this forces $d_1 = d_2$,
+and $B_3 = B_1 \sqcup B_2$ is a flat of dimension $d_1 + 1$ in which
+$B_1$ is a hyperplane coset and $B_2$ the other: type (I) with the roles
+$(B_3; B_1, B_2)$. If $E \neq \emptyset$ has dimension $e$: when $e =
+d_2$, $\abs{B_3} = 2^{d_1} - 2^{d_2}$ is a power of $2$ only for $d_2 =
+d_1 - 1$, type (I) with $(B_1; B_2, B_3)$; when $e < d_2$, $\abs{B_3} =
+2^{e+1}(2^{d_1 - e - 1} + 2^{d_2 - e - 1} - 1)$, and the bracket is a
+power of $2$ only if $d_2 = e + 1$, so $E$ is a hyperplane of $B_2$ and
+$\abs{B_3} = 2^{d_1}$. If moreover $d_2 < d_1$, then $E$ has codimension
+at least $2$ in $B_1$, so $B_1 \setminus E$ contains a hyperplane coset
+of $B_1$ and a point outside it and spans $B_1$ affinely; as $B_3
+\supseteq B_1 \setminus E$ and $B_3 \supseteq B_2 \setminus E
+\not\subseteq B_1$, the affine span of $B_3$ has dimension at least $d_1
++ 1 > \log_2 \abs{B_3}$, so $B_3$ is not a flat. Hence $d_1 = d_2 = d$
+and $E$ is a hyperplane of both; the affine span $P$ of $B_1 \cup B_2$
+has dimension $d + 1$, the direction space $W$ of $E$ has codimension $2$
+in that of $P$, and with $C_0 = E$, $C_1 = B_1 \setminus E$, $C_2 = B_2
+\setminus E$ this is type (II), $B_3 = C_1 \cup C_2$ being a coset of $W$
+extended by the difference of $C_1$ and $C_2$. The converse is a direct
+check. For the consequence, \eqref{eq:level0} with $D \geq 1$ is a
+dependency among the level-zero supports; extract a minimal one.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:count}]
+Item 1: for $D = 0$, \eqref{eq:level0} writes $\bar\delta$ as a sum of
+$\abs{I_0} \leq r$ flat indicators; for $D = 1$, \eqref{eq:level1} does
+so with the $H_i$, which are flats or empty, and the $A_i$, $i \in I_1$.
+Item 2: \eqref{eq:level2}, in which the $A_i \cap A_k$ are flats or
+empty and the $Q_i$ are quadrics of flats, with at most $2\abs{I_0} +
+\binom{\abs{I_0}}{2} + \abs{I_1} + \abs{I_2} \leq 2r + \binom{r}{2}$
+sets.
+
+Item 3 rests on a carry lemma. Let $g_1, \dots, g_M \in \{0,1\}^N$ and
+let $\Gsp{b}$ be the $\F_2$-span of the indicators of intersections of
+at most $2^b$ of the sets $g_m$; we claim that $y \in \sum_m \Rval g_m$
+implies $\dig_t(y) \in \Gsp{\floor{t/2}}$ for every $t$. Fix $j$, expand
+each coefficient of $y = \sum_m a_m g_m$ in digits modulo $\pi^{j+1}$,
+and maintain a list of pairs $(t, h)$, $t \leq j$, $h$ a $0/1$ lift of an
+element of $\Gsp{\floor{t/2}}$, with $y \equiv \sum_{(t,h)} \pi^t h$
+modulo $\pi^{j+1}$; initially the pairs are $(t, g_m)$ for the digits
+$a_{m,t} = 1$. For $t = 0, 1, \dots, j$ in turn let $h_1, \dots, h_p$ be
+the vectors paired with $t$ and $S = \sum_q h_q$, an integer vector. By
+Lucas' theorem the $b$-th binary digit of $S$ is $\binom{S}{2^b} =
+e_{2^b}(h_1, \dots, h_p)$ modulo $2$ pointwise, an $\F_2$-sum of
+products of $2^b$ of the $h_q$, hence in $\Gsp{\floor{t/2} + b}$. Write
+$S = \sum_b 2^b \beta_b$ with $2^b = (-i)^b \pi^{2b}$ and $(-i)^b \equiv
+\sum_{u \leq j} \eta_{b,u} \pi^u$ modulo $\pi^{j+1}$, $\eta_{b,0} = 1$;
+replace the pairs at level $t$ by $(t, \beta_0)$ and the pairs $(t + 2b
++ u, \beta_b)$ for $b \geq 1$, $\eta_{b,u} = 1$, $t + 2b + u \leq j$. The
+list still represents $y$ modulo $\pi^{j+1}$, level $t$ now carries one
+vector in $\Gsp{\floor{t/2}}$, which later steps leave alone, and a new
+pair at level $t' = t + 2b + u$ carries $\beta_b \in \Gsp{\floor{t/2} + b}
+\subseteq \Gsp{\floor{t'/2}}$. After the step $t = j$, uniqueness of
+digits gives $\dig_t(y) = h_t$ for $t \leq j$, which is the claim. Now
+$\pi^D \delta = \sum_i c_i \pi^D s'_i$ with $c_i \pi^D \in \Rval$ is, by
+\eqref{eq:digits}, an $\Rval$-combination of the $4r$ vectors $\ind{A_i},
+\ind{H_i}, \ind{Q_i}, \ind{H_i \cap Q_i}$, and $\bar\delta = \dig_D(\pi^D
+\delta) \in \Gsp{\floor{D/2}}$.
+
+Item 4. Flats belong to $\CC$ and to every class of intersections, so
+the right sides of items 1 to 3 are all bounded by
+$\rho_2(\delta_{n,2}) \leq n^2/8 + O(n \log n)$ (Note~8b,
+Proposition~3). Item 2 is satisfied once $r(r+3)/2 \geq n^2/8 + c\, n
+\log n$; with $r = n/2 + t$ the left side is $n^2/8 + n(2t + 3)/4 + t(t
++ 3)/2$, so $t = 2c \log n$ suffices. In item 3 the number of available
+intersections is at least $\binom{4r}{2^e} \geq (4r/2^e)^{2^e}$ with $e
+= \floor{D/2}$, which exceeds $n^2/8 + O(n \log n)$ once $r \geq
+2^{e-2} (n^2/4)^{2^{-e}} (1 + o(1))$, that is, $r = O(n^{2^{1-e}})$. An
+argument that concludes $r \geq f(n)$ from one of these inequalities
+alone has $f(n) \leq r_D(n)$, since $r = r_D(n)$ satisfies it.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:depth2}]
+Item 1 of Theorem~\ref{thm:count} with the values $\rho_2 = 3, 4, 3, 3,
+5$ of Note~8c against $\chi = 2, 3, 2, 2, 3$ of Note~5 at the five cells,
+and $\rho_2(\delta_{7,2}) \geq 6$ at $(7,2)$. The known minimal
+decompositions are $(u - v)/2$, $(u - v)/2 - \ket{1^6}$, $(u + i v)/2$,
+$(u + iv)/2 - \ket{1^7}$ and their $X^{\otimes n}$ images (Note~5),
+whose coefficients have valuations $-2$ and $0$, so their depth is $2$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:pair}]
+Relation~\eqref{eq:level0} with $\abs{I_0} = 2$ gives $A_1 = A_2$ by
+Lemma~\ref{lem:small}, and~\eqref{eq:level1} gives $\ind{H_1} +
+\ind{H_2} = \sum_{I_1} \ind{A_i}$. Substituting this
+into~\eqref{eq:level2} with $D = 2$ and $A_1 \cap A_2 = A$,
+\begin{equation}
+    \bar\delta + \ind{A} + \ind{Q_1} + \ind{Q_2} = \sum_{i \in I_1}
+    \bigl( \ind{A_i} + \ind{H_i} \bigr) + \sum_{i \in I_2} \ind{A_i}.
+\end{equation}
+Each $\ind{A_i} + \ind{H_i} = \ind{A_i \setminus H_i}$ is a flat
+indicator or zero, as is each $\ind{A_i}$, so the right side is a sum of
+at most $\abs{I_1} + \abs{I_2} \leq r - 2$ flat indicators, and the left
+side is $\bar\delta + \ind{A \setminus (Q_1 \symdiff Q_2)}$. For the pair
+$u_{n,\epsilon}, v_{n,\epsilon}$, in normal form the terms are $\zeta_1
+u$ and $\zeta_2 v$ with $q_1$ constant and $q_2 = \abs{x} + c_2$ on the
+parity class $A$; by Lemma~\ref{lem:digits}, $B_1$ is constant, so $Q_1
+\in \{\emptyset, A\}$, and $B_2(x) = \floor{((\abs{x} + c_2) \bmod
+4)/2}$, so $Q_2$ is the set of $x \in A$ with $\abs{x} + c_2 \in \{2,
+3\}$ modulo $4$, one residue class of $\abs{x}$ modulo $4$ inside $A$
+because $\abs{x}$ has fixed parity there. Hence $A \setminus (Q_1
+\symdiff Q_2)$ is $Q_2$ or $A \setminus Q_2$, one of the two classes
+$\{\abs{x} \equiv k\}$ and $\{\abs{x} \equiv k + 2\}$ modulo $4$, and
+$\bar\delta_{n,k}$ plus its indicator is $\bar J_{n,k}$ or
+$\bar\delta_{n,k} + \ind{J'_{n,k}}$. For the values: $J_{7,2} =
+\delta_{7,6}$, $J_{8,2} = \delta_{8,6}$, $J_{8,3} = \delta_{8,7}$,
+$J_{6,2} = \delta_{6,6}$, $J_{7,3} = \delta_{7,7}$, $J_{5,2} = 0$, with
+$\rho_2(\delta_{n,k}) = \rho_2(\delta_{n,n-k})$ (Note~8c,
+Proposition~1), $\rho_2(\delta_{m,1}) = \ceil{m/2}$, and
+$\rho_2(\delta_{8,2}) \geq \rho_2(\delta_{7,2}) \geq 6$ (Note~8c). For
+the second kind at $(7,2)$, $\bar\delta_{7,2} + \ind{J'_{7,2}}$ is the
+indicator of the weights $0, 2, 4$, which the transport of Note~8c,
+Proposition~1, carries to $\ind{\{\abs{y} \leq 4\}}$ on $\F_2^6$; this is
+$\ind{\F_2^6} + \ind{\{\abs{y} \geq 5\}}$ and the Hamming ball of radius
+$1$ around $1^6$ is a point and three lines, so its flat rank is at most
+$5$, and the SAT encoding of Note~8c shows that $3$ and $4$ flats do not
+suffice (computation). So the second kind has $r \geq 7$.
+\end{proof}
+
+The rank-$6$ witness of $\dk{7}{2}$ has level-zero part $\ket{0} \otimes
+u_{6,0}$, $\ket{0} \otimes v_{6,0}$ and four level-two terms, the point
+$\ket{0 1^6}$ and three lines covering the six edges at the first
+vertex; relation~\eqref{eq:level2} for it reads $\ind{\{x_1 = 0, \abs{x}
+\in \{2, 6\}\}} + \ind{\{01^6\}} + \sum_j \ind{L_j} = \bar\delta_{7,2}$.
+The witnesses at $(8,3)$ and $(8,2)$ have the same shape, with $I_1 =
+\emptyset$; the $W$ pairings and both depth-zero decompositions of
+$\delta_{4,2}$ (Note~8c) have depth $0$; the symmetric decompositions of
+$\wst{3}$ and $\wst{5}$ have depth $2$. The level relations were also
+verified on every decomposition of Note~5 by exact computation.
+
+\section{What it is for, and what is open}
+
+The filtration gives the shape of any rank-$5$ decomposition of
+$\delta_{7,2}$, if one exists: by Corollary~\ref{cor:depth2} it has
+depth at least $2$, by Theorem~\ref{thm:pair} its level-zero part is not
+the pair $u_{7,0}, v_{7,0}$ in either kind, and by
+Lemma~\ref{lem:small} its level-zero part is a pair on another flat $A$
+(where~\eqref{eq:pair} asks for a flat $A$ and a quadric $Q$ of $A$ with
+$\rho_2(\bar\delta_{7,2} + \ind{A \setminus Q}) \leq 3$, a finite $\F_2$
+problem per pair), or three to five terms whose supports satisfy a
+dependency of type (I) or (II) or repeat, with a level-two relation of
+at most twenty sets, or has depth at least $3$, where all three
+relations vanish. Each case is a structured enumeration rather than a
+search over all five-tuples, which is the route to a rank-$5$ exclusion
+cheaper than the estimate of Note~5b. Theorem~\ref{thm:count}, item 4,
+says what the filtration cannot do: counting the sets in the level
+relations certifies at most a linear bound at the second layer, because
+the carries are quadratic in the number of level-zero terms while the
+flat rank of the target is at most quadratic in $n$, and at depth $2$
+the pair $u, v$ alone satisfies the level-two relation up to the higher
+layers $J_{n,k}$. Any bound beyond the cap must use which flats and
+quadrics can occur together.
+
+\begin{problem}
+\label{prob:open}
+Carry out the structured rank-$5$ exclusion at $(7,2)$ described above,
+or find the decomposition. Determine whether a minimal decomposition of
+some $\delta_{n,k}$ can have depth at least $3$; every one in hand has
+depth $0$ or $2$.
+\end{problem}
+
+\end{document}

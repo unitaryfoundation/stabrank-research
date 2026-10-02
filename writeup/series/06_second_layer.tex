@@ -1,0 +1,260 @@
+\input{preamble}
+
+\title{The second Dicke layer: the tiling constant\\
+and two copies of the $W$ state}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note proves that the limit $c^{*} = \lim_n \chi(\dk{n}{2})/n^2$
+exists and equals an infimum over finite graphs, that a sixteen-edge
+graph of rank three gives $c^{*} \leq 3/32$, and that $c^{*}$ is
+bounded on both sides by the growth constant of $\chi(\wst{m} \otimes
+\wst{m})$. The question whether $c^{*} > 0$, that is, whether the second
+layer has quadratic rank, is thereby the same as whether two copies of
+a $W$ state have rank $\Omega(m^2)$; it is open.
+
+\section{Statement}
+
+Notation is that of Note~0: for a graph $G$ on the vertex set $\{1,
+\dots, v\}$, $\chi(G)$ is the stabilizer rank of the indicator of its
+edge set, viewed as a vector on $v$ qubits supported in the weight-two
+layer; $\delta_{n,2} = \ind{E(K_n)}$ and $\ind{E(K_{a,b})} = \delta_{a,1}
+\otimes \delta_{b,1}$. Write
+\begin{equation}
+    \label{eq:gamma}
+    \gamma(a, b) = \chi(\wst{a} \otimes \wst{b}),
+    \qquad
+    c^{**} = \inf_{a, b \geq 1} \frac{\gamma(a, b)}{ab}.
+\end{equation}
+
+\begin{theorem}
+\label{thm:tiling}
+The limit $c^{*} = \lim_n \chi(\dk{n}{2})/n^2$ exists and
+\begin{equation}
+    \label{eq:tiling}
+    c^{*} = \inf_{G} \frac{\chi(G)}{2 \abs{E(G)}},
+\end{equation}
+the infimum over all finite graphs $G$ with at least one edge; the
+infimum is unchanged if it is taken over the complete graphs only.
+\end{theorem}
+
+\begin{theorem}
+\label{thm:tile16}
+Let $G$ be the graph on $\{1, \dots, 7\}$ consisting of the complete
+graph $K_6$ on $S = \{2, \dots, 7\}$ together with the pendant edge
+$\{1, 7\}$, so $\abs{E(G)} = 16$. Then $\chi(G) = 3$. Explicitly, let $A
+= \{x \in \F_2^7 : x_1 = 0,\ \abs{x_S} \in 2\integer\}$, an affine
+subspace of dimension $5$, where $x_S$ is the restriction of $x$ to the
+coordinates in $S$, and let $\ind{S}$ denote the string with ones
+exactly on $S$; then
+\begin{equation}
+    \label{eq:tile16}
+    \ind{E(G)} = \frac{1}{2} \ind{A} - \frac{1}{2}
+    (-1)^{\binom{\abs{x_S}}{2}} \ind{A} + \bigl( \ket{e_1 + e_7} -
+    \ket{\ind{S}} \bigr),
+\end{equation}
+where the second term is the vector with amplitude
+$(-1)^{\binom{\abs{x_S}}{2}}$ at each $x \in A$, and all three terms are
+stabilizer states. Consequently
+\begin{equation}
+    \label{eq:cstar-bound}
+    c^{*} \leq \frac{3}{32},
+    \qquad
+    \chi(\dk{n}{2}) \leq \frac{3}{32} n^2 + o(n^2).
+\end{equation}
+\end{theorem}
+
+\begin{proposition}
+\label{prop:bipartite}
+For every partition $\{1, \dots, n\} = A \sqcup B$ into nonempty sets,
+$\chi(\dk{n}{2}) \geq \gamma(\abs{A}, \abs{B})$, and $\chi(\dk{2m}{2})
+\leq 2 \chi(\dk{m}{2}) + \gamma(m, m)$ for every $m \geq 1$.
+\end{proposition}
+
+\begin{theorem}
+\label{thm:sandwich}
+$c^{**}/4 \leq c^{*} \leq c^{**}/2$. In particular $c^{*} = 0$ if and
+only if $c^{**} = 0$, if and only if $\gamma(m, m) = o(m^2)$.
+\end{theorem}
+
+\begin{proposition}
+\label{prop:gamma-small}
+$\gamma(1, b) = \gamma(2, b) = \ceil{b/2}$, and in general
+$\ceil{\max(a, b)/2} \leq \gamma(a, b) \leq \ceil{a/2} \ceil{b/2}$. At
+$(3, 3)$ the product bound $4$ is not tight: with $u = u_{3,1}$ the
+indicator of the odd-weight strings of three bits and $v$ the vector
+with amplitude $(-1)^{\binom{\abs{x}}{2}}$ on those strings,
+\begin{equation}
+    \label{eq:w3w3}
+    \delta_{3,1} \otimes \delta_{3,1} = \frac{1}{2} \bigl( u \otimes u +
+    v \otimes v \bigr) - \ket{111} \otimes \ket{111},
+\end{equation}
+so $\gamma(3, 3) \leq 3$.
+\end{proposition}
+
+\section{Proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:tiling}]
+Placing a copy of a graph $H$ on a vertex subset of $\{1, \dots, n\}$
+and padding with $\ket{0}$ on the remaining qubits does not change the
+rank of its edge indicator, since relabeling qubits is a Clifford
+unitary and tensoring with a stabilizer state preserves $\chi$ (Note~0).
+The input from design theory is the following: for every fixed graph
+$H$ with at least one edge and every $\epsilon > 0$, for all
+sufficiently large $n$ the complete graph $K_n$ contains edge-disjoint
+copies of $H$ covering all but at most $\epsilon \binom{n}{2}$ of its
+edges~\cite{rodl1985packing, frankl1985near}. Fix $H$ and $\epsilon$,
+and let $n$ be large. Take edge-disjoint copies $H_1, \dots, H_b$ of $H$
+in $K_n$ covering all but at most $\epsilon \binom{n}{2}$ edges, so $b
+\leq \binom{n}{2}/\abs{E(H)}$. Then $\delta_{n,2} = \sum_j \ind{E(H_j)}
++ \sum_{e} \ket{e}$, the last sum over the uncovered edges, and each
+point mass is a stabilizer state; by subadditivity $\chi(\dk{n}{2})
+\leq b \chi(H) + \epsilon \binom{n}{2}$. Dividing by $n^2$ and letting
+$n \to \infty$ and then $\epsilon \to 0$ gives $\limsup_n
+\chi(\dk{n}{2})/n^2 \leq \chi(H)/(2 \abs{E(H)})$. Conversely $K_s$ is an
+admissible graph with $2 \abs{E(K_s)} = s(s - 1)$, so the infimum over
+all graphs is at most $\chi(\dk{s}{2})/(s(s-1))$ for every $s$, hence
+at most $\liminf_s \chi(\dk{s}{2})/s^2$. The two bounds squeeze: the
+limit exists and equals the infimum over all graphs, and also the
+infimum over the complete graphs, since the latter lies between the
+two.
+\end{proof}
+
+Improving the upper bound on $c^{*}$ therefore means exhibiting one
+finite graph with a smaller ratio of rank to edges. A $4$-cycle
+$\{e_a + e_b, e_b + e_c, e_c + e_d, e_d + e_a\}$ is an affine subspace
+of the weight-two layer, so its indicator is a stabilizer state with
+ratio $1/8$, and $K_5$ has ratio $\chi(\dk{5}{2})/20 = 1/10$ (Note~5).
+
+\begin{proof}[Proof of Theorem~\ref{thm:tile16}]
+The first two terms have affine support $A$ and phases $1$ and
+$(-1)^{\binom{\abs{x_S}}{2}}$, the latter an $\F_2$-quadratic form in
+the coordinates since $\binom{\abs{x_S}}{2} \equiv \sum_{i < j \in S}
+x_i x_j$ modulo $2$, so they are stabilizer states. By Proposition~3 of
+Note~4 applied on the six coordinates of $S$, their sum is the
+indicator of $\{x : x_1 = 0,\ \abs{x_S} \equiv 2 \pmod 4\}$; inside $S$
+the weights congruent to $2$ modulo $4$ are $2$ and $6$, so this is
+$\ind{E(K_6)} + \ket{\ind{S}}$. The third term is supported on the
+two-point set $\{e_1 + e_7, \ind{S}\}$, an affine line, with the phase
+$(+1, -1)$, so it is a stabilizer state. Adding, the terms at $\ind{S}$
+cancel and $\ind{E(K_6)} + \ket{e_1 + e_7} = \ind{E(G)}$ remains, so
+$\chi(G) \leq 3$. For the lower bound, restrict $x_7 = 1$: the
+surviving edges are the six edges at the vertex $7$, so the restriction
+is $\delta_{6,1}$ on the remaining coordinates, of rank $3$ by the $W$
+theorem~\cite{labib-inprep}, and restrictions do not increase $\chi$
+(Note~0). The bound~\eqref{eq:cstar-bound} is
+Theorem~\ref{thm:tiling}.
+\end{proof}
+
+The graph is $K_6$ with one extra edge, and the decomposition is the
+three-term decomposition of $\dk{6}{2}$ of Note~5 with the endpoint
+term $\ket{1^6}$ replaced by a two-point stabilizer state that removes
+$\ket{\ind{S}}$ and adds the pendant edge for free. The tile was found
+by a search, not by a structural principle, and we do not know a graph
+with a smaller ratio.
+
+\begin{proof}[Proof of Proposition~\ref{prop:bipartite}]
+Let $Z_A = \prod_{i \in A} Z_i$ and $Z_B = \prod_{j \in B} Z_j$, two
+commuting Hermitian Pauli operators with $Z_A \ket{x} =
+(-1)^{\abs{x_A}} \ket{x}$ and likewise for $B$. The product
+$\Pi^{-}_{Z_A} \Pi^{-}_{Z_B}$, with $\Pi^{-}_{Q} = (\I - Q)/2$, keeps
+exactly the strings with $\abs{x_A}$ and $\abs{x_B}$ both odd, so
+$\Pi^{-}_{Z_A} \Pi^{-}_{Z_B} \delta_{n,2} = \sum_{i \in A,\, j \in B}
+\ket{e_i + e_j}$, which after a qubit permutation is $\delta_{\abs{A},1}
+\otimes \delta_{\abs{B},1}$. Pauli projections and Clifford unitaries do
+not increase $\chi$ (Note~0), which gives the first claim. For the
+second, the edges of $K_{2m}$ split into the edges inside the first $m$
+vertices, the edges inside the last $m$, and the edges between the two
+sets, so $\delta_{2m,2} = \delta_{m,2} \otimes \ket{0^m} + \ket{0^m}
+\otimes \delta_{m,2} + \delta_{m,1} \otimes \delta_{m,1}$, and
+subadditivity gives the bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:sandwich}]
+Split the two sides of $K_{ab,ab}$ into $b$ groups of $a$ vertices on
+the left and $a$ groups of $b$ vertices on the right; each pair of a
+left group and a right group spans a copy of $K_{a,b}$, the $ab$ copies
+are edge-disjoint, and together they cover all $(ab)^2$ edges.
+Subadditivity gives $\gamma(ab, ab) \leq ab\, \gamma(a, b)$, so
+$\gamma(ab, ab)/(ab)^2 \leq \gamma(a, b)/(ab)$, and $\inf_m \gamma(m,
+m)/m^2 = c^{**}$. Since $K_{m,m}$ is an admissible graph with $m^2$
+edges, Theorem~\ref{thm:tiling} gives $c^{*} \leq \inf_m \gamma(m,
+m)/(2m^2) = c^{**}/2$. Conversely Proposition~\ref{prop:bipartite}
+gives $\chi(\dk{2m}{2}) \geq \gamma(m, m) \geq c^{**} m^2$, so $c^{*} =
+\lim_m \chi(\dk{2m}{2})/(2m)^2 \geq c^{**}/4$.
+
+For the last sentence we show that $\lim_m \gamma(m, m)/m^2$ exists and
+equals $c^{**}$. Fix $a \geq 1$ and write $m = qa + r$ with $0 \leq r <
+a$. Split each side of $K_{m,m}$ into $q$ groups of $a$ vertices and a
+remainder of $r$ vertices. The $q^2$ pairs of a left group and a right
+group span edge-disjoint copies of $K_{a,a}$; the edges with left
+endpoint in the left remainder are covered by the $r$ stars at those
+vertices, each a copy of $\wst{m}$ tensored with a basis vector, of rank
+$\ceil{m/2}$ by the $W$ theorem~\cite{labib-inprep}; and the edges with
+right endpoint in the right remainder and left endpoint in a left group
+are covered by $r$ stars of rank $\ceil{qa/2}$. These sets partition
+$E(K_{m,m})$, so subadditivity gives $\gamma(m, m) \leq q^2 \gamma(a,
+a) + 2r \ceil{m/2} \leq q^2 \gamma(a, a) + a(m + 1)$. Dividing by $m^2$
+and letting $m \to \infty$ gives $\limsup_m \gamma(m, m)/m^2 \leq
+\gamma(a, a)/a^2$ for every $a$, hence $\limsup_m \gamma(m, m)/m^2 \leq
+c^{**}$, while $\liminf_m \gamma(m, m)/m^2 \geq \inf_m \gamma(m, m)/m^2
+= c^{**}$. So the limit exists and equals $c^{**}$, and $c^{**} = 0$ if
+and only if $\gamma(m, m) = o(m^2)$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:gamma-small}]
+$\wst{1} = \ket{1}$ and the Bell state $\wst{2}$ are stabilizer states,
+and tensoring with a stabilizer state preserves $\chi$ (Note~0), so
+$\gamma(1, b) = \gamma(2, b) = \chi(\wst{b}) = \ceil{b/2}$. The upper
+bound is submultiplicativity with the $W$ theorem, and the lower bound
+restricts one coordinate on the smaller side to $1$, which leaves
+$\wst{b}$ on the other side. For~\eqref{eq:w3w3}, both $u$ and $v$ are
+stabilizer states by Theorem~1 of Note~4, and $u + v = 2
+\delta_{3,1}$, $u - v = 2 \ket{111}$, since $(-1)^{\binom{\abs{x}}{2}}$
+is $1$ at weight $1$ and $-1$ at weight $3$. Expanding $(u + v) \otimes
+(u + v) = u \otimes u + v \otimes v + (u \otimes v + v \otimes u)$ and
+$(u - v) \otimes (u - v) = u \otimes u + v \otimes v - (u \otimes v + v
+\otimes u)$ and adding gives $4 \delta_{3,1} \otimes \delta_{3,1} + 4
+\ket{111} \otimes \ket{111} = 2 (u \otimes u + v \otimes v)$, which
+is~\eqref{eq:w3w3}.
+\end{proof}
+
+The pairing bound gives $c^{**} \leq 1/4$, and the record $c^{*} \leq
+3/32$ gives through Theorem~\ref{thm:sandwich} only $c^{**} \leq 3/8$,
+so bipartite tiles are at present behind general ones.
+
+\section{What it is for, and what is open}
+
+The second layer is the smallest case in which the rank is unknown.
+What is proved: $\ceil{(n-1)/2} \leq \chi(\dk{n}{2})$ (Note~3), the
+exact values $2, 2, 3$ at $n = 4, 5, 6$ and $5 \leq \chi(\dk{7}{2}) \leq
+6$ (Note~5), and the upper bound $(3/32) n^2 + o(n^2)$ of
+Theorem~\ref{thm:tile16}. Theorem~\ref{thm:tiling} reduces the quadratic
+constant to a finite problem about graphs, and
+Theorem~\ref{thm:sandwich} shows that the qualitative question $c^{*} >
+0$ is a statement about the tensor square of a $W$ state; by Note~3 the
+induction that settled one copy certifies only linear bounds here, and
+by~\eqref{eq:w3w3} the one-copy theorem does not multiply. Identities
+\eqref{eq:tile16} and~\eqref{eq:w3w3} have also been checked term by
+term in exact arithmetic.
+
+\begin{problem}
+\label{prob:gamma}
+Determine the growth of $\gamma(m, m) = \chi(\wst{m} \otimes \wst{m})$:
+is it $\Theta(m^2)$ or $o(m^2)$? By Theorem~\ref{thm:sandwich} this is
+equivalent to $c^{*} > 0$. Known: $\ceil{m/2} \leq \gamma(m, m) \leq
+\ceil{m/2}^2$ and $\gamma(3, 3) \leq 3$. Is $\gamma(a, b) < ab/4$ for
+some $a, b$? Is there a graph $G$ with $\chi(G)/(2 \abs{E(G)}) < 3/32$?
+The paper conjectures, with low confidence since the record improved
+twice in two rounds of search, that $c^{*} = 3/32$, so that
+$\chi(\dk{n}{2}) = \Theta(n^2)$; this is an open question, not a
+result.
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,253 @@
+\input{preamble}
+
+\title{Obstructions to superlinear lower bounds at a fixed\\
+Dicke layer, IV: profiles of stabilizer states}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note closes the route to a lower bound on $\chi(\dk{n}{k})$ through
+the weight profiles of stabilizer states: the profile of a stabilizer
+state is a phased weight enumerator obeying a MacWilliams identity, but
+the profile rank of every unit vector $e_k$ is $1$, it stays at most $2$
+or $4$ under the dimension restrictions treated here, and a
+symmetrization over a Young subgroup with $m$ blocks certifies at most
+$\binom{m + k - 1}{k}$. No superlinear bound follows at any layer.
+
+\section{Statement}
+
+Notation is that of Note~0. For a vector $t \in \complex^{\F_2^n}$
+define its profile $v_t \in \complex^{n+1}$ and generating polynomial
+$P_t$ by
+\begin{equation}
+    \label{eq:profile}
+    v_t(j) = \sum_{\abs{x} = j} t(x) = \ip{\delta_{n,j}}{t},
+    \qquad
+    P_t(z) = \sum_{j=0}^{n} v_t(j) z^j = \ip{\phi_z^{\otimes n}}{t},
+\end{equation}
+where $\ip{a}{b} = \sum_x a(x) b(x)$ is the bilinear pairing without
+conjugation and $\phi_z = \ket{0} + z \ket{1}$. The profile is the image
+of $t$ under the linear map $\Pi \colon t \mapsto v_t$; it depends only
+on the symmetrization $\frac{1}{n!} \sum_\pi P_\pi t$, and $\Pi$ is a
+bijection on the symmetric subspace. For a stabilizer state $s =
+\ind{A}\, i^{q}$ the profile is the phased weight enumerator of the flat
+$A$; when $A$ is a linear code and $q = 0$ it is the weight enumerator.
+We write $e_0, \dots, e_n$ for the unit vectors of $\complex^{n+1}$, and
+$\hat t = H^{\otimes n} t$ for the Hadamard transform.
+
+\begin{definition}
+For $0 \leq k \leq n$ and $0 \leq d \leq n$, the profile rank
+$\varpi_d(n, k)$ is the least number of stabilizer states $s_1, \dots,
+s_r$ of dimension at least $d$ with $e_k \in \Span(v_{s_1}, \dots,
+v_{s_r})$; $\varpi(n,k) = \varpi_0(n,k)$.
+\end{definition}
+
+Applying $\Pi$ to a decomposition $\delta_{n,k} = \sum_i c_i s_i$ gives
+$\binom{n}{k} e_k = \sum_i c_i v_{s_i}$, so $\chi(\dk{n}{k}) \geq
+\varpi(n, k)$, and $\chi(\dk{n}{k}) \geq \varpi_d(n,k)$ for every $d$
+such that some minimal decomposition has all terms of dimension at least
+$d$.
+
+\begin{proposition}[MacWilliams identity for phased enumerators]
+\label{prop:macwilliams}
+For every $t \in \complex^{\F_2^n}$,
+\begin{equation}
+    \label{eq:macwilliams}
+    P_t(z) = \Bigl( \frac{1 + z}{\sqrt 2} \Bigr)^{n} P_{\hat t}\Bigl(
+    \frac{1 - z}{1 + z} \Bigr),
+    \qquad
+    v_t(j) = 2^{-n/2} \sum_{i=0}^{n} v_{\hat t}(i)\, K_j(i),
+\end{equation}
+where $K_j(i) = \sum_{u} (-1)^u \binom{i}{u} \binom{n-i}{j-u}$ is the
+coefficient of $z^j$ in $(1 - z)^i (1 + z)^{n-i}$. For a stabilizer
+state $s$ of dimension $d$, $\hat s$ is $2^{(d - d')/2}$ times a
+stabilizer state of some dimension $d'$ with $d + d' \geq n$, so the
+profile of every stabilizer state is the Krawtchouk transform of a
+scaled phased enumerator of another one. For $s = \ind{V}$ with $V$
+linear of dimension $d$ this is the classical identity $W_V(z) = 2^{d -
+n} (1 + z)^n W_{V^\perp}((1 - z)/(1 + z))$ between the weight enumerators
+of $V$ and its dual.
+\end{proposition}
+
+\begin{theorem}[the profile rank is one]
+\label{thm:profile}
+For all $n \geq 1$ and $0 \leq k \leq n$, $\varpi(n, k) = 1$: the point
+mass $\ket{x}$ with $\abs{x} = k$ has profile $e_k$. Under a dimension
+floor $d$:
+\begin{enumerate}
+\item $\varpi_d(n,k) = 1$ for $d \leq \min(k, n - k)$, and
+$\varpi_2(n,k) = 1$ for $1 \leq k \leq n - 2$;
+\item if $\varpi_{d-1}(n,k) = 1$ and $d \leq n$ then $\varpi_d(n,k) \leq
+2$; in particular $\varpi_1(n,k) \leq 2$ always, $\varpi_d(n,k) \leq 2$
+for $d \leq \min(k, n-k) + 1$, and $\varpi_3(n,k) \leq 2$ for $1 \leq k
+\leq n - 2$;
+\item $\varpi_d(n,k) \leq 4$ for $d \leq 3$ whenever $\min(k, n - k) \leq
+n - d$;
+\item $\varpi_n(n,k) \geq 2$ for $1 \leq k \leq n - 1$.
+\end{enumerate}
+For $n \leq 5$ the exact values are in Table~\ref{tab:profranks}.
+\end{theorem}
+
+\begin{theorem}[block symmetrization]
+\label{thm:block}
+Let $[n] = U_1 \sqcup \dots \sqcup U_m$ with $\abs{U_b} = n_b$, let
+$\Pi_{\mathbf U}$ be the block profile $(\Pi_{\mathbf U} t)(j_1, \dots,
+j_m) = \sum t(x)$ over the strings with $\abs{x \cap U_b} = j_b$ for all
+$b$, and let $\varpi_{\mathbf U}(n,k)$ be the least number of stabilizer
+states $s_i$ with $\Pi_{\mathbf U} \delta_{n,k} \in \Span(\Pi_{\mathbf U}
+s_i)$. Then
+\begin{equation}
+    \label{eq:block}
+    \varpi_{\mathbf U}(n,k) \leq \chi(\dk{n}{k}),
+    \qquad
+    \varpi_{\mathbf U}(n,k) \leq \bigabs{\{(j_1, \dots, j_m) : 0 \leq j_b
+    \leq n_b,\ \textstyle\sum_b j_b = k\}} \leq \binom{m + k - 1}{k},
+\end{equation}
+with $\varpi_{\mathbf U} = \chi$ when all blocks are singletons and
+$\varpi_{\mathbf U} = 1$ when $m = 1$. Hence no symmetrization over a
+Young subgroup with $m = o(n^{2/k})$ blocks certifies $\chi(\dk{n}{k}) =
+\Omega(n^2)$, and for $k = 2$ a quadratic bound by this method needs
+$\Omega(n)$ blocks.
+\end{theorem}
+
+\section{Proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:macwilliams}]
+For $w \neq -1$, $H \phi_w = 2^{-1/2} \bigl( (1 + w) \ket{0} + (1 - w)
+\ket{1} \bigr) = 2^{-1/2} (1 + w)\, \phi_{(1-w)/(1+w)}$, and $w \mapsto
+(1 - w)/(1 + w)$ is an involution of $\complex \setminus \{-1\}$. With $w
+= (1 - z)/(1 + z)$ we have $1 + w = 2/(1 + z)$, hence $\phi_z = 2^{-1/2}
+(1 + z)\, H \phi_w$. Since $H$ is symmetric, $\ip{H^{\otimes n} a}{t} =
+\ip{a}{H^{\otimes n} t}$ for the bilinear pairing, so $P_t(z) =
+\ip{\phi_z^{\otimes n}}{t} = 2^{-n/2} (1 + z)^n \ip{\phi_w^{\otimes
+n}}{\hat t} = 2^{-n/2} (1 + z)^n P_{\hat t}(w)$ for $z \neq -1$; both
+sides are polynomials in $z$, since $(1 + z)^n P_{\hat t}(w) = \sum_i
+v_{\hat t}(i) (1 - z)^i (1 + z)^{n-i}$, so the identity holds for all
+$z$, and comparing coefficients of $z^j$ gives the Krawtchouk form. The
+Hadamard transform is a Clifford unitary, so $\hat s$ is a scalar
+multiple of a stabilizer state $s'$ of some dimension $d'$; as $\norm{s}
+^2 = 2^d$, $\norm{s'}^2 = 2^{d'}$, and $\norm{\hat s} = \norm{s}$, the
+scalar has modulus $2^{(d - d')/2}$. The elements of the Lagrangian of
+$s$ with zero $X$-part form a subspace of dimension $n - d$ (Note~5,
+proof of Lemma~4), and those with zero $Z$-part form a subspace of
+dimension $n - d'$, since conjugation by $H^{\otimes n}$ exchanges $X$
+and $Z$ and maps the Lagrangian of $s$ onto that of $s'$; the two
+subspaces meet only in $0$ inside the $n$-dimensional Lagrangian, so
+$(n - d) + (n - d') \leq n$. For $t = \ind{V}$, $\hat t = 2^{-n/2}
+\sum_x \sum_{v \in V} (-1)^{\ip{x}{v}} \ket{x} = 2^{d - n/2}
+\ind{V^\perp}$, and~\eqref{eq:macwilliams} becomes the classical
+identity.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:profile}]
+$\Pi \ket{x} = e_{\abs{x}}$, and $\Pi$ is linear. The profile of $\ket{x}
+\otimes t$ is $v_t$ shifted by $\abs{x}$, and $X^{\otimes n}$ maps
+stabilizer states to stabilizer states and reverses profiles, so every
+statement may be proved for $k$ or for $n - k$.
+
+Item 1. For $d \leq \min(k, n - k)$ let $A$ be the set of strings with
+$x_{2i-1} + x_{2i} = 1$ for $i \leq d$ and with prescribed values on the
+remaining $n - 2d$ coordinates, of weight $k - d \in [0, n - 2d]$; $A$
+is a flat of dimension $d$ all of whose points have weight $k$, so
+$\ind{A}$ is a stabilizer state with profile $2^d e_k$. For $d = 2$ and
+$1 \leq k \leq n - 2$, the three-qubit vector $\ket{100} + \ket{010} +
+\ket{101} - \ket{011}$ is the plane $\{y : y_1 + y_2 = 1\}$ with phase
+$(-1)^{y_2 y_3}$, a stabilizer state whose weight-one points carry $+1,
++1$ and whose weight-two points carry $+1, -1$; tensored with $\ket{x}$
+of weight $k - 1$ on the other $n - 3$ qubits it has profile $2 e_k$.
+
+Item 2. Let $t'' = \ind{A''}\, i^{q''}$ have dimension $d - 1$ and
+profile $c\, e_k$ with $c \neq 0$. Choose a flat $A \supseteq A''$ of
+dimension $d \leq n$ and affine coordinates on $A$ in which $A'' = \{y :
+\ell(y) = 1\}$ for one coordinate $\ell$, and let $q$ be $q''$ read in
+the remaining coordinates, so that $q$ is a $\integer_4$-quadratic
+function on $A$ that does not depend on $\ell$ and agrees with $q''$ on
+$A''$. Then $t = \ind{A}\, i^{q}$ and $t' = \ind{A}\, i^{q} (-1)^{\ell}$
+are stabilizer states of dimension $d$, and $t - t' = 2 t''$, so $v_t -
+v_{t'} = 2c\, e_k$. The special cases combine this with the point mass
+($d - 1 = 0$) and with item 1.
+
+Item 3. For $\zeta \in \{1, -1, i, -i\}$ the state $\ket{x} \otimes
+\phi_\zeta^{\otimes d}$, with $\abs{x} = k$ on $n - d$ qubits, has
+profile $\sum_j \binom{d}{j} \zeta^j e_{k+j}$, and $\sum_\zeta \zeta^j =
+4 [j \equiv 0 \pmod 4]$, so the four profiles sum to $4 e_k$ when $d
+\leq 3$; this needs $k \leq n - d$, or $n - k \leq n - d$ after
+reversal.
+
+Item 4. A full-support stabilizer state has $s(0^n) \in \{\pm 1, \pm
+i\}$, so its profile has a nonzero entry at weight $0$ and is not
+proportional to $e_k$ for $k \geq 1$; by reversal the same holds at
+weight $n$.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rll@{}}
+\toprule
+$n$ & $k$ & $\varpi_d(n,k)$ for $d = 0, \dots, n$ \\
+\midrule
+3 & 0, 3 & $1, 2, 2, 3$ \\
+3 & 1, 2 & $1, 1, 1, 2$ \\
+4 & 0, 4 & $1, 2, 2, {>}2, {>}2$ \\
+4 & 1, 2, 3 & $1, 1, 1, 1, 2$ \\
+5 & 0, 5 & $1, 2, 2, 2, 2, {>}2$ \\
+5 & 1, 2, 3, 4 & $1, 1, 1, 1, 1, 2$ \\
+\bottomrule
+\end{tabular}
+\caption{Restricted profile ranks for $n \leq 5$, by exhaustive
+computation over the complete lists of stabilizer states; the entries
+${>}2$ were not resolved further. An entry $1$ at $d \geq 1$ is a single
+flat of positive dimension whose off-layer amplitudes cancel weight by
+weight.}
+\label{tab:profranks}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:block}]
+Applying the linear map $\Pi_{\mathbf U}$ to a decomposition
+$\delta_{n,k} = \sum_i c_i s_i$ gives the first inequality. For the
+second, $\Pi_{\mathbf U} \ket{x} = e_{(\abs{x \cap U_1}, \dots, \abs{x
+\cap U_m})}$ and $\Pi_{\mathbf U} \delta_{n,k} = \sum_{\mathbf j}
+\prod_b \binom{n_b}{j_b} e_{\mathbf j}$ over the tuples with $\sum_b j_b
+= k$ and $j_b \leq n_b$, so one point mass per tuple suffices, and the
+number of tuples is at most the number of weak compositions of $k$ into
+$m$ parts, $\binom{m + k - 1}{k}$. When all blocks are singletons
+$\Pi_{\mathbf U}$ is injective, so the span condition is membership in
+the span of the $s_i$, and when $m = 1$ it is $\Pi$ and
+Theorem~\ref{thm:profile} applies. The count is $O(m^k)$, which is
+$o(n^2)$ when $m = o(n^{2/k})$.
+\end{proof}
+
+\section{What it is for, and what is open}
+
+The profile identity $\binom{n}{k} e_k = \sum_i c_i v_{s_i}$ does carry
+information: at every weight $j \neq k$ the Gaussian integers
+$v_{s_i}(j)$ satisfy $\sum_i c_i v_{s_i}(j) = 0$. But any lower bound
+extracted from these $n + 1$ scalar equations alone is bounded by the
+number of them that are independent on the span of the profiles, and
+Theorem~\ref{thm:profile} shows that they impose nothing on a
+decomposition beyond membership of $e_k$ in that span: the point-mass
+decomposition satisfies them with one term, and the dimension floors
+that exclude point masses raise the count to at most two or four in the
+cases treated. Theorem~\ref{thm:block} quantifies the same collapse for
+every intermediate symmetrization: only symmetrizations with $\Omega(n)$
+blocks at $k = 2$, that is, blocks of bounded average size, are not
+capped below quadratic, and for those $\Pi_{\mathbf U}$ is the tensor
+product of the block symmetrizers and bounding $\varpi_{\mathbf U}$ from
+below is a coarse-grained form of the original problem. The route
+through profiles cannot give a superlinear bound at a fixed layer, and
+this is a theorem rather than an obstruction to a particular argument.
+
+\begin{problem}
+\label{prob:open}
+Is $\varpi_d(n, k) \leq 2$ for every $d \leq n - 1$ and every $k$, as
+the computed values for $n \leq 5$ suggest? The constructions of
+Theorem~\ref{thm:profile} cover $d \leq \min(k, n - k) + 1$ and $d \leq
+3$; for larger $d$ a single flat of dimension $d$ whose profile is
+proportional to $e_k$ would need a phase whose off-layer contributions
+cancel weight by weight, and none is exhibited here.
+\end{problem}
+
+\end{document}

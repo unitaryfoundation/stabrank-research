@@ -1,0 +1,391 @@
+\input{preamble}
+
+\title{Obstructions to superlinear lower bounds at a fixed\\
+Dicke layer, III: the $\F_2$ flat rank of the layer indicators}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note works out what the $\F_2$ flat rank $\rho_2$ of Note~8b can
+and cannot certify about the stabilizer rank of a Dicke state: the
+transport of the layer indicator to a parity class, the structure of the
+weight-two points of a flat with the sharp edge count and the covering
+bound it implies, the exact values of $\rho_2$ at small $n$, the
+reduction of its growth to the flat rank of complete bipartite graphs,
+and the theorem that minimal stabilizer decompositions need not have
+$\pi$-integral coefficients, so that $\rho_2$ bounds a coefficient class
+that excludes every minimal decomposition at five cells. No superlinear
+bound on $\chi(\dk{n}{k})$ follows, for any layer or any class.
+
+\section{Statement}
+
+Notation is that of Note~0 and Note~8b. Strings $x \in \F_2^n$ are
+identified with their supports, subsets of $[n] = \{1, \dots, n\}$, and
+a weight-two string $e_a + e_b$ with the edge $\{a, b\}$ of the complete
+graph $K_n$, so $\Lam{n}{2} = E(K_n)$. A flat is a nonempty affine
+subspace $A = x_0 + V$ of $\F_2^n$ with direction space $V$ and
+dimension $\dim V$; the restriction of a function to a flat $L$, viewed
+on $L$ through an affine bijection $L \cong \F_2^{\dim L}$, maps flat
+indicators to flat indicators or zero. For $U \subseteq [n]$ let $E_U$
+be the set of strings of even weight supported in $U$, a linear subspace
+of dimension $\abs{U} - 1$ when $U \neq \emptyset$, and for disjoint
+nonempty $U_1, U_2$ let $B_{U_1,U_2}$ be the set of strings supported in
+$U_1 \cup U_2$ with odd weight on $U_1$ and odd weight on $U_2$, a flat
+of dimension $\abs{U_1} + \abs{U_2} - 2$. The flat rank $\rho_2(f)$ of
+$f \colon \F_2^n \to \F_2$ is the least $r$ with $f = \sum_{i \leq r}
+\ind{A_i}$ over $\F_2$ for flats $A_i$ (Note~8b), and $T(n) =
+\rho_2(\delta_{n,2})$. By Note~8b, Proposition~2, a stabilizer
+decomposition of $\delta_{n,k}$ with $r$ terms whose coefficients all
+have $\pi$-adic valuation at least $0$, with $\pi = 1 + i$, satisfies $r
+\geq \rho_2(\delta_{n,k})$. The value $\rho_2(\delta_{n,1}) = \ceil{n/2}$
+is proved in the companion paper~\cite{labib-inprep} and used as an
+input.
+
+\begin{proposition}[transport to a parity class]
+\label{prop:parity}
+For $1 \leq k \leq n$, $\rho_2(\delta_{n,k}) = \rho_2(\delta_{n-1,k-1} +
+\delta_{n-1,k})$, the right side computed on $\F_2^{n-1}$. In particular
+$T(n) = \rho_2(g_{n-1})$ with $g_m = \ind{\{y \in \F_2^m : 1 \leq \abs{y}
+\leq 2\}}$, and $\rho_2(\delta_{n,k}) = \rho_2(\delta_{n,n-k})$.
+\end{proposition}
+
+\begin{theorem}[the edges of a flat]
+\label{thm:edges}
+Let $A$ be a flat and let $G_A$ be the graph on $[n]$ with edge set $A
+\cap \Lam{n}{2}$.
+\begin{enumerate}
+\item Every connected component of $G_A$ with at least one edge is a
+complete graph $K_U$ with $\abs{U} \geq 3$, in which case $E_U \subseteq
+A$, or a complete bipartite graph $K_{U_1,U_2}$ (a single edge
+included), in which case $B_{U_1,U_2} \subseteq A$.
+\item Let the components be $H_1, \dots, H_c$ with $t_j = \abs{U} - 1$
+for $H_j = K_U$ and $t_j = \abs{U_1} + \abs{U_2} - 2$ for $H_j =
+K_{U_1,U_2}$, and let $q$ be the number of complete bipartite
+components. Then $\dim A \geq \sum_j t_j + q - 1$ if $q = c$, and $\dim
+A \geq \sum_j t_j + q$ if $q < c$.
+\item The largest number $\mu(d)$ of edges a flat of dimension $d$ can
+contain is $\mu(0) = 1$, $\mu(1) = 2$, $\mu(2) = 4$, and $\mu(d) =
+\binom{d+1}{2}$ for $d \geq 3$, attained by a point, a pair of edges, a
+$4$-cycle, and $E_U$ with $\abs{U} = d + 1$.
+\item Every decomposition $\delta_{n,2} = \sum_{i \leq r} \ind{A_i}$
+with $\dim A_i = d_i$ satisfies $\sum_i \mu(d_i) \geq \binom{n}{2}$;
+hence it contains a flat of dimension at least $\sqrt{n(n-1)/r} - 2$,
+and a decomposition with $r \leq \epsilon n^2$ flats contains a flat of
+dimension at least $\sqrt{(1 - 1/n)/\epsilon} - 2$, of which at most
+$\binom{d+1}{2}$ of the $2^d$ points are edges and all the others must
+be covered an even number of times.
+\end{enumerate}
+\end{theorem}
+
+\begin{proposition}[the quadratic-form construction]
+\label{prop:quad}
+For $m \geq 1$ let $Q_m = \ind{\{\abs{y} \equiv 1, 2 \pmod 4\}}$ and
+$h_m = \ind{\{\abs{y} \equiv 1, 2 \pmod 4,\ \abs{y} \geq 5\}}$ on
+$\F_2^m$, so that $g_m = Q_m + h_m$. Then $Q_m$ is a quadratic form over
+$\F_2$ of rank $2\floor{m/2}$, $\rho_2(Q_m) \leq \floor{m/2} + 1$, and
+\begin{equation}
+    \label{eq:quad}
+    T(n) \leq \Bigl\lfloor \frac{n-1}{2} \Bigr\rfloor + 1 +
+    \rho_2(h_{n-1}),
+\end{equation}
+which gives $T(n) \leq 2, 3, 4, 8$ for $n = 4, 5, 6, 7$.
+\end{proposition}
+
+\begin{proposition}[the bipartite constant]
+\label{prop:kappa}
+Let $\kappa(a, b) = \rho_2(\delta_{a,1} \otimes \delta_{b,1})$, the flat
+rank of the edge indicator of $K_{a,b}$ on $a + b$ coordinates. Then $T$
+and $\kappa$ are nondecreasing in each argument, and
+\begin{equation}
+    \label{eq:kappa}
+    T(a + b) \leq T(a) + T(b) + \kappa(a, b),
+    \qquad
+    \Bigl\lceil \frac{\max(a,b)}{2} \Bigr\rceil \leq \kappa(a, b) \leq
+    \min\Bigl( \Bigl\lceil \frac{a}{2} \Bigr\rceil \Bigl\lceil \frac{b}{2}
+    \Bigr\rceil,\ T(a + b) \Bigr).
+\end{equation}
+Consequently $T(n) = \Omega(n^2)$ if and only if $\kappa(a, a) =
+\Omega(a^2)$, $T(n) = o(n^2)$ if and only if $\kappa(a, a) = o(a^2)$,
+and $\kappa(a, b) = O(a + b)$ would give $T(n) = O(n \log n)$.
+\end{proposition}
+
+\begin{theorem}[exact values; computation]
+\label{thm:values}
+The values in Table~\ref{tab:values} hold. Each lower bound not marked
+as proved by hand is an unsatisfiability result of a SAT encoding in
+which every flat is represented uniquely by a reduced row echelon system,
+the flats are ordered, and the parity of the memberships of every point
+is constrained to the target; each upper bound is a witness list of
+flats verified to sum to the target.
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lcll@{}}
+\toprule
+target & value & lower bound & upper bound \\
+\midrule
+$\delta_{3,2}$ & $2$ & hand ($3$ points are not a flat) & hand: point, line \\
+$\delta_{4,2}$ & $2$ & hand ($6$ points are not a flat) & hand: $4$-cycle, line \\
+$\delta_{5,2}$ & $3$ & SAT & witness, dimensions $2, 4, 2$ \\
+$\delta_{6,2}$ & $4$ & SAT & witness~\eqref{eq:w6}, verified by hand \\
+$\delta_{7,2}$ & $6$ or $7$ & SAT excludes $5$ & hand: $\delta_{6,2} \otimes \ket{0} + \delta_{6,1} \otimes \ket{1}$ \\
+$\delta_{5,3}$ & $3$ & $= \rho_2(\delta_{5,2})$ & Proposition~\ref{prop:quad} on the odd hyperplane \\
+$\delta_{6,3}$ & $3$ & SAT & Proposition~\ref{prop:quad} on the odd hyperplane \\
+$\delta_{7,3}$ & $5$ & SAT & hand: four flats plus the point $1^7$ \\
+$K_{2,2}$ & $1$ & trivial & hand: a $4$-cycle \\
+$K_{2,3}$ & $2$ & hand ($6$ points) & hand: $B_{\{1,2\},\{3,4,5\}}$ minus a line \\
+$K_{3,3}$ & $4$ & SAT & product construction \\
+$K_{3,4}$ & $4$ & SAT & product construction \\
+$K_{4,4}$ & $4$ & SAT & product construction \\
+\bottomrule
+\end{tabular}
+\caption{Exact flat ranks. The values of $T(n) = \rho_2(\delta_{n,2})$
+for $n = 3, \dots, 6$ are $2, 2, 3, 4$; $\rho_2(\delta_{n,3}) = 3, 3, 5$
+for $n = 5, 6, 7$; and $\kappa = 4$ at the three computed cells with $a,
+b \geq 3$.}
+\label{tab:values}
+\end{table}
+
+\begin{theorem}[minimality does not force $\pi$-integrality]
+\label{thm:integral}
+Let $\delta_{n,k} = \sum_{i \leq r} c_i s_i$ be a minimal stabilizer
+decomposition, so that $c_i \in \Qi$ (Note~8b, Lemma~1), and let $V =
+-\min_i v_\pi(c_i)$.
+\begin{enumerate}
+\item If $V \leq 0$ then $r \geq \rho_2(\delta_{n,k})$; if $V > 0$ the
+bound does not apply, and no rescaling of the identity changes $V$.
+\item Whenever $\rho_2(\delta_{n,k}) > \chi(\dk{n}{k})$, every minimal
+decomposition of $\dk{n}{k}$ has $V > 0$. This is the case at $(n, k) =
+(5,2)$, $(6,2)$, $(5,3)$, $(6,3)$, and $(7,3)$, where $(\rho_2, \chi) =
+(3,2)$, $(4,3)$, $(3,2)$, $(3,2)$, $(5,3)$.
+\item At $(4,2)$ both kinds occur: $\delta_{4,2} = \ind{C} + \ind{L}$
+with $C$ the $4$-cycle $\{12, 23, 34, 41\}$ and $L$ the line $\{13,
+24\}$, and $\delta_{4,2} = u_{4,0} - (\ket{0^4} + \ket{1^4})$, both
+with coefficients of valuation $0$; and $\delta_{4,2} = \frac{1}{2}
+(u_{4,0} - v_{4,0})$ with coefficients of valuation $-2$. All three are
+minimal.
+\end{enumerate}
+\end{theorem}
+
+\section{Proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:parity}]
+Let $P \subseteq \F_2^n$ be the parity class of $k$, a hyperplane
+containing $\Lam{n}{k}$, and let $\phi \colon P \to \F_2^{n-1}$ delete
+the last coordinate; $\phi$ is an affine bijection, so it carries flats
+of $P$ to flats of $\F_2^{n-1}$ and back. For $x \in P$ with $y =
+\phi(x)$ one has $\abs{x} = \abs{y} + x_n$ with $x_n \equiv k - \abs{y}$
+modulo $2$, so $\abs{x} = k$ exactly when $\abs{y} \in \{k - 1, k\}$;
+hence $\delta_{n,k}|_P \circ \phi^{-1} = \delta_{n-1,k-1} +
+\delta_{n-1,k}$. If $\delta_{n,k} = \sum_i \ind{A_i}$, restricting to $P$
+and transporting by $\phi$ gives a decomposition of the right side with
+at most as many flats. Conversely a decomposition of the right side
+transports to flats of $P$, which are flats of $\F_2^n$, and their sum
+equals $\delta_{n,k}$ on $P$ and $0$ off $P$, where $\delta_{n,k}$ also
+vanishes. For $k = 2$ the right side is $g_{n-1}$. The last claim is the
+affine bijection $x \mapsto x + 1^n$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:edges}]
+Item 1. Let $H$ be a component with at least one edge, on the vertex set
+$U$ of its non-isolated vertices. The affine span of $E(H)$ is $e_0 + W$
+with $e_0 \in E(H)$ and $W$ the span of the sums $e + e'$ of two edges,
+which is the set of sums $\sum_{e \in M} e$ over multisets $M$ of edges
+of even size. The linear map $M \mapsto \sum_{e \in M} e$ from
+$\F_2^{E(H)}$ to $\F_2^U$ has image $E_U$, since the edge vectors of a
+connected graph on $U$ span the even-weight vectors on $U$, and its
+kernel is the cycle space of $H$. The even-size multisets form a
+hyperplane $Y$ of $\F_2^{E(H)}$, so $W$ is $E_U$ or a hyperplane of
+$E_U$, and $W = E_U$ exactly when the kernel is not contained in $Y$,
+that is, when the cycle space contains an odd-weight vector, that is,
+when $H$ has an odd cycle. If $H$ is not bipartite then $W = E_U$ and,
+as $e_0 \in E_U$, the affine span of $E(H)$ is $E_U$; it contains every
+edge of $K_U$, and $A$ contains it, so every edge of $K_U$ is an edge of
+$G_A$ in the component $H$, whence $H = K_U$ and $\abs{U} \geq 3$. If $H$
+is bipartite with parts $U_1, U_2$, the size of $M$ is congruent to the
+weight of $\sum_M e$ on $U_1$, so $W \subseteq \{x \in E_U : \abs{x \cap
+U_1} \text{ even}\}$, a hyperplane of $E_U$ (the edge $e_a + e_b$ with
+$a \in U_1$, $b \in U_2$ lies outside it), hence equality, and the affine
+span $e_0 + W$ is $B_{U_1,U_2}$, which contains every edge of
+$K_{U_1,U_2}$ and no other edge; so $H = K_{U_1,U_2}$.
+
+Item 2. The components have pairwise disjoint vertex sets, so their
+spans lie in disjoint coordinate blocks. Write $S_j$ for the span of
+$E(H_j)$: $S_j = E_{U_j}$ is a linear subspace for a clique component,
+and $S_j = s_j + W_j$ with $W_j \subseteq E_{U_j}$ and $s_j$ of odd weight
+on the first part for a bipartite component. If $q = c$, the
+differences from $s_1$ of the points of $\bigcup_j S_j$ span $W_1 \oplus
+\bigoplus_{j \geq 2} (W_j \oplus \langle s_1 + s_j \rangle)$, a direct
+sum because the blocks are disjoint and $s_1 + s_j$ has odd weight on
+the first part of block $j$ while $W_j$ has even weight there; the
+dimension is $\sum_j t_j + q - 1$. If $q < c$, some $S_j$ contains $0$,
+so the affine span of $\bigcup_j S_j$ is the linear span of all $S_j$,
+which is $\bigoplus_{j \text{ clique}} E_{U_j} \oplus \bigoplus_{j
+\text{ bipartite}} (W_j \oplus \langle s_j \rangle)$ by the same parity
+argument, of dimension $\sum_j t_j + q$. In both cases $A$ contains the
+span.
+
+Item 3. A clique component of span dimension $t \geq 2$ has
+$\binom{t+1}{2}$ edges and a bipartite one of span dimension $t \geq 0$
+has $\abs{U_1}\abs{U_2} \leq \floor{(t+2)^2/4}$ edges. If all components
+are bipartite, item 2 gives $\sum_j t_j \leq d - c + 1$; replacing two
+components of span dimensions $t, t'$ by one of span dimension $t + t' +
+1$ keeps this constraint and does not decrease the bound, since
+$\floor{(t+2)^2/4} + \floor{(t'+2)^2/4} \leq \floor{(t + t' + 3)^2/4}$
+(the difference of the un-floored values is $(2tt' + 2t + 2t' + 1)/4 >
+1/4$), so the count is at most $\floor{(d+2)^2/4}$, the value for one
+bipartite component. If some component is a clique, item 2 gives $\sum_j
+t_j + q \leq d$; merging two cliques of span dimensions $t, t'$ into one
+of span dimension $t + t'$ keeps the constraint and does not decrease
+the count, as $\binom{t+1}{2} + \binom{t'+1}{2} \leq \binom{t+t'+1}{2}$,
+and merging a bipartite component of span dimension $t$ into a clique of
+span dimension $t_0 \geq 2$, giving a clique of span dimension $t_0 + t
++ 1$, keeps $\sum_j t_j + q$ and raises the count by $\binom{t_0 + t +
+2}{2} - \binom{t_0 + 1}{2} = (t + 1)(2t_0 + t + 2)/2 \geq (t+1)(t+6)/2
+> (t+2)^2/4$. So the count is at most $\binom{d+1}{2}$, the value for
+one clique of span dimension $d \geq 2$. Hence $\mu(d) = \max\bigl(
+\floor{(d+2)^2/4}, \binom{d+1}{2} [d \geq 2] \bigr)$, which is $1, 2, 4,
+6, 10, \dots$; the two expressions are $4 > 3$ at $d = 2$, both $6$ at
+$d = 3$, and $\binom{d+1}{2} > (d+2)^2/4$ for $d \geq 4$ since $d^2 - 2d
+- 4 > 0$ there. The listed flats attain the values.
+
+Item 4. Every edge lies in some $A_i$. For the consequences, $\mu(d)
+\leq (d + 2)^2/2$ for all $d \geq 0$, so $\binom{n}{2} \leq r (d_{\max} +
+2)^2/2$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:quad}]
+As functions on $\F_2^m$, with $w = \abs{y}$ read as an integer, the
+elementary symmetric polynomials satisfy $e_1(y) = w \bmod 2$ and
+$e_2(y) = \binom{w}{2} \bmod 2 = [w \equiv 2, 3 \pmod 4]$, so $e_1 + e_2
+= [w \equiv 1, 2 \pmod 4] = Q_m$, and $g_m = [w \in \{1, 2\}]$ differs
+from $Q_m$ exactly on the weights at least $5$ in these classes, which is
+$h_m$. By Dickson's normal form, a quadratic polynomial in $m$ variables
+over $\F_2$ is, after an invertible affine change of variables, $\sum_{j
+\leq h} y_{2j-1} y_{2j} + \ell(y) + c$ with $\ell$ linear, $c \in \F_2$,
+and $2h$ the rank of its polar bilinear form; each product is the
+indicator of a flat of codimension $2$, and $\ell + c$ is the indicator
+of a hyperplane, of the whole space, or zero, so $\rho_2 \leq h + 1$. The
+polar form of $e_2$ has matrix $J + I$, of rank $m$ for even $m$, since
+$(J + I)^2 = I$ then, and $m - 1$ for odd $m$, since $(J + I) 1^m = 0$
+then; so $h = \floor{m/2}$. Proposition~\ref{prop:parity} and
+subadditivity of $\rho_2$ give~\eqref{eq:quad}. For $m = n - 1 \leq 4$,
+$h_m = 0$; for $m = 5$, $h_5$ is the point $1^5$; for $m = 6$, $h_6 =
+[w \in \{5, 6\}]$ is the Hamming ball of radius $1$ around $1^6$, a
+translate of $\{\abs{y} \leq 1\}$, whose flat rank is
+$\rho_2(\delta_{7,1}) = 4$ by Proposition~\ref{prop:parity} with $k =
+1$. This gives $2, 3, 4, 8$ at $n = 4, 5, 6, 7$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:kappa}]
+Restricting a coordinate to $0$ maps $\delta_{n,2}$ to $\delta_{n-1,2}$
+and $\delta_{a,1} \otimes \delta_{b,1}$ to the indicator of $K_{a-1,b}$
+or $K_{a,b-1}$, which gives the monotonicity. The edge sets of $K_a$,
+$K_b$, and $K_{a,b}$ partition $E(K_{a+b})$, and a flat of $\F_2^a$ times
+the point $0^b$ is a flat of $\F_2^{a+b}$: this is the first inequality
+of~\eqref{eq:kappa}. Write $\delta_{a,1} = \sum_j \ind{L_j}$ with
+$\ceil{a/2}$ pairwise disjoint flats, pairs of unit vectors and, for odd
+$a$, one point, and likewise $\delta_{b,1} = \sum_k \ind{L'_k}$; the
+products $L_j \times L'_k$ are flats and $\delta_{a,1} \otimes
+\delta_{b,1} = \sum_{j,k} \ind{L_j \times L'_k}$, which gives the product
+bound. Restricting to $\{x_{a+1} = 1,\ x_{a+2} = \dots = x_{a+b} = 0\}$
+leaves $\delta_{a,1}$, of flat rank $\ceil{a/2}$; with the sides
+exchanged this gives the lower bound. Restricting $\delta_{a+b,2}$ to
+the hyperplane of strings with odd weight on $[a]$ leaves exactly the
+weight-two strings with one $1$ on each side, the indicator of
+$K_{a,b}$, so $\kappa(a, b) \leq T(a + b)$.
+
+If $\kappa(a, a) \geq c\, a^2$ then $T(2a) \geq c\, a^2$ and, by
+monotonicity, $T(n) \geq c\, \floor{n/2}^2$. Conversely suppose
+$\kappa(a, a) \leq \epsilon a^2$ for $a \geq a_0$. With $m = \ceil{n/2}$,
+monotonicity and the first inequality give $T(n) \leq 2 T(m) +
+\kappa(m, m) \leq 2T(m) + \epsilon m^2$ as long as $m \geq a_0$.
+Unrolling with $m_0 = n$ and $m_{i+1} = \ceil{m_i/2} \leq n/2^{i+1} + 1$
+until $m_j < 2a_0$ gives $T(n) \leq 2^j T(m_j) + \epsilon \sum_{i < j}
+2^i m_{i+1}^2$; here $2^j T(m_j) \leq 2^j \binom{2a_0}{2} = O_{a_0}(n)$
+and $\sum_{i < j} 2^i (n/2^{i+1} + 1)^2 \leq \sum_{i \geq 0} 2^i \cdot 2
+(n^2/4^{i+1} + 1) \leq n^2 + O(n)$. So $T(n) \leq \epsilon n^2 +
+O_\epsilon(n)$ for every $\epsilon > 0$, that is, $T(n) = o(n^2)$. The
+same unrolling with $\kappa(m, m) \leq C m$ gives $T(n) \leq C n \log_2
+n + O(n)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:values}, the hand entries]
+At $n = 3$ the three edges are not a flat, and $\{12\}$, $\{13, 23\}$
+are a point and a line. At $n = 4$ the six edges are not a flat (six is
+not a power of two), and the $4$-cycle $\{12, 23, 34, 41\}$ is an affine
+plane while $\{13, 24\}$ is a line. At $n = 6$, in the coordinates of
+$\F_2^6$ and writing strings by their supports, the four flats
+\begin{equation}
+    \label{eq:w6}
+    E_{\{1,3,4,5,6\}}, \quad
+    \{0, 24, 25, 45, 1236, 1346, 1356, 1^6\}, \quad
+    \{12, 23, 26, 45, 1236, 1345, 1456, 3456\}, \quad
+    \{1^6\}
+\end{equation}
+have dimensions $4, 3, 3, 0$: the second is the linear span of $24$,
+$25$, $1236$, and the third is $12$ plus the span of $13$, $16$, $1245$.
+The first covers the ten edges inside $\{1, 3, 4, 5, 6\}$, the second the
+triangle $24, 25, 45$, the third the edges $12, 23, 26, 45$; every edge
+of $K_6$ is covered once except $45$, covered three times, and the
+off-layer points $0$, $1236$, $1345$, $1346$, $1356$, $1456$, $3456$, and
+$1^6$ are each covered twice. So $T(6) \leq 4$. At $n = 7$, $\delta_{7,2}
+= \delta_{6,2} \otimes \ket{0} + \delta_{6,1} \otimes \ket{1}$, and
+$\delta_{6,1}$ is the sum of three pairs of unit vectors, so $T(7) \leq
+4 + 3 = 7$. For $\delta_{n,3}$, the function $[\abs{x} \equiv 3 \pmod
+4] = e_1 e_2$ is the quadratic form $e_2$ restricted to the odd
+hyperplane, of flat rank at most $\floor{(n-1)/2} + 1$ by the argument
+of Proposition~\ref{prop:quad}; it equals $\delta_{n,3}$ for $n \leq 6$,
+which gives $3$ at $n = 5, 6$, and equals $\delta_{7,3} + \ket{1^7}$ at
+$n = 7$, which gives $4 + 1 = 5$; the lower bound at $(5,3)$ is
+Proposition~\ref{prop:parity}. The edges of $K_{2,2}$ form a
+$4$-cycle, and $B_{\{1,2\},\{3,4,5\}}$ consists of the six edges of
+$K_{2,3}$ and the line $\{1345, 2345\}$. The remaining
+lower bounds and the witnesses at $(5,2)$ and at $K_{a,b}$ with $a, b
+\geq 3$ are the computation described in the statement.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:integral}]
+Item 1 is Note~8b, Proposition~2; multiplying the identity by $\lambda
+\in \Qi^\times$ shifts every valuation by $v_\pi(\lambda)$ and leaves
+the set of terms of least valuation, and hence the $\F_2$ relation among
+their supports, unchanged. Item 2: if a minimal decomposition had $V
+\leq 0$, item 1 would give $\chi(\dk{n}{k}) = r \geq
+\rho_2(\delta_{n,k})$; the values of $\rho_2$ are Theorem~\ref{thm:values}
+and those of $\chi$ are Note~5. Item 3: the $4$-cycle is an affine plane
+inside $\Lam{4}{2}$ and $L$ is a line, so both indicators are stabilizer
+states, and $E(K_4) = C \sqcup L$; the second identity is Note~5,
+identity~(2), and the third is Note~4, Proposition~3, with the class
+$\{2\}$ of $2$ modulo $4$ in $\{0, \dots, 4\}$; all have $2 =
+\chi(\dk{4}{2})$ terms.
+\end{proof}
+
+\section{What it is for, and what is open}
+
+The one implication of the $\F_2$ route for the stabilizer rank is
+Theorem~\ref{thm:integral}, item 1: a decomposition of $\delta_{n,k}$
+whose coefficients are, up to a common scalar, units and integers of
+$\integer[i]$ has at least $\rho_2(\delta_{n,k})$ terms. Minimal
+decompositions need not be of this kind, and at five cells none is, so
+$\rho_2$ is not a bound on $\chi$; the coefficients of a minimal
+decomposition are determined by its terms, so this cannot be repaired
+by rescaling. The order of growth of $\rho_2(\delta_{n,2})$ is itself
+open; the exact values of Table~\ref{tab:values} lie within one of
+$\ceil{n^2/8} - 1$ over the computed range.
+
+\begin{problem}
+\label{prob:growth}
+Is $\rho_2(\delta_{n,2}) = \Theta(n^2)$? By Proposition~\ref{prop:kappa}
+this is equivalent to $\kappa(a, a) = \Theta(a^2)$, and
+Table~\ref{tab:values} finds the product construction $\ceil{a/2}
+\ceil{b/2}$ optimal for $K_{a,b}$ whenever $a, b \leq 4$.
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

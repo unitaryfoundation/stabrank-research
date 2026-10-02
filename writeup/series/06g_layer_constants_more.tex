@@ -1,0 +1,420 @@
+\input{preamble}
+
+\newcommand{\Sbar}{\bar S}
+
+\title{The layer constants, II: the decay exponent, the best bound from
+the known tiles,\\ weighted layers, and the slopes of the $W$ product}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note records what the product inequality $c^{*}_{k_1 + k_2} \leq
+c^{*}_{k_1} c^{*}_{k_2}$ of Note~6d gives for the sequence of layer
+constants: non-positivity propagates upward in $k$, the decay exponent
+$\rho = \lim_k (-\log_2 c^{*}_k)/k$ exists as a supremum and is at
+least $1.6617$, and among all bounds obtainable by multiplying the
+known ingredients the tile products win up to $k = 6$ and the spanning
+bound from $k = 7$ on. It also extends the layer constant to nowhere
+zero weightings of a layer, and proves that for fixed $a$ the function
+$b \mapsto \gamma(a, b) = \chi(\wst{a} \otimes \wst{b})$ has a slope
+$\lambda(a)$, in terms of which the constant $c^{**}$ of Note~6 is
+$\inf_a \lambda(a)/a$.
+
+\section{Statement}
+
+Notation is that of Note~0 and Note~6d: $c^{*}_k = \lim_n
+\chi(\dk{n}{k})/\binom{n}{k}$ is the layer constant, equal to the
+infimum of $\chi(H)/\abs{E(H)}$ over finite $k$-uniform hypergraphs $H$
+with at least one edge, and $\gamma = -\log_2(3^{1/4} - 1) =
+1.6617\ldots$ is the exponent of the spanning bound $c^{*}_k \leq
+2^{-\gamma k + O(\log k)}$ of Note~2e, which supersedes the exponents
+$1.2716\ldots$ of Note~6d and $1.4774\ldots$ of Note~2d; $\beta =
+\log_2(3)/4 = 0.3962\ldots$ is the bound $\csym \leq \beta$ of
+Note~2e. For a hypergraph $H$ we write
+$\chi(H)$ for the rank of the indicator of its edge set, as in Note~6d.
+From Note~6 we use $\gamma(a, b) = \chi(\wst{a} \otimes \wst{b})$ and
+$c^{**} = \inf_{a, b \geq 1} \gamma(a, b)/(ab)$. Logarithms are to base
+two, and $-\log_2 0 = \infty$.
+
+\begin{theorem}[decay exponent]
+\label{thm:decay}
+\begin{enumerate}
+\item If $c^{*}_{k_0} = 0$ then $c^{*}_k = 0$ for every $k \geq k_0$.
+So the set $\{k \geq 1 : c^{*}_k > 0\}$ is either all of $\{1, 2,
+\dots\}$ or an initial segment $\{1, \dots, K\}$ with $K \geq 1$.
+\item The limit $\rho = \lim_{k \to \infty} (-\log_2 c^{*}_k)/k$
+exists in $[\gamma, \infty]$ and equals $\sup_{k \geq 1} (-\log_2
+c^{*}_k)/k$. If $c^{*}_k = 0$ for some $k$ then $\rho = \infty$.
+\end{enumerate}
+\end{theorem}
+
+Whether $\rho < \infty$ when every $c^{*}_k$ is positive is open: no
+lower bound on $c^{*}_k$ of the form $2^{-Ck}$ is known, the linear
+lower bound of Note~3 giving only $c^{*}_k \geq 0$.
+
+The upper bounds on $c^{*}_k$ available in the series come from finitely
+many kinds of ingredient. An atom at layer $k$ is one of: the complete
+layer $K^{(k)}_s$ with $s \leq 8$, with the upper bound on
+$\chi(\dk{s}{k})$ of Note~5, of ratio $\chi(\dk{s}{k})/\binom{s}{k}$;
+the sixteen-edge tile of Note~6, of ratio $3/16$ at $k = 2$; the
+thirty-six-edge tile of Note~6d, of ratio $1/12$ at $k = 3$; and, for
+every $s \geq k$, the spanning atom $K^{(k)}_s$ with the bound
+$\chi(\dk{s}{k}) \leq \Sbar(s)$, of ratio $\Sbar(s)/\binom{s}{k}$. Here
+$S_0(m)$ denotes the value $S(m)$ of Note~2 for $m \leq 6$ and the
+certified bound $12, 15, 18, 24, 36, 45, 54, 81$ of Note~2d for $7 \leq
+m \leq 14$, and $\Sbar(s)$ is the least of $S_0(s)$ when $s \leq 14$,
+of $3^a \Sbar(s - 4a)$ for $1 \leq a \leq s/5$, and of $\Sbar(t)
+\Sbar(s - t)$ for $1 \leq t < s$; then $S(s) \leq \Sbar(s)$ by the lift
+of Note~2e and by submultiplicativity, $\Sbar(s) = 6 \times
+3^{(s-5)/4}$ when $s \equiv 1$ modulo $4$ and $s \geq 5$, and $\Sbar(s)
+\geq 2 \times 3^{-1/4} \times 3^{s/4}$ for every $s$. A product of two
+hypergraphs $H_1, H_2$ at layers
+$k_1, k_2$ on disjoint vertex sets is the $(k_1 + k_2)$-uniform
+hypergraph with edges $e_1 \cup e_2$; its ratio is the product of the
+ratios (Note~6d). Let
+$A(k)$ be the set of ratios of the atoms at layer $k$ and $b(k)$ the
+least ratio of any product of atoms whose layers sum to $k$, so that
+\begin{equation}
+    \label{eq:recursion}
+    b(k) = \min\Bigl\{ \min A(k),\ \min_{0 < j < k} b(j) b(k - j)
+    \Bigr\},
+\end{equation}
+and $c^{*}_k \leq b(k)$ for every $k$.
+
+\begin{theorem}[the best bound from the known ingredients]
+\label{thm:table}
+For $1 \leq k \leq 6$,
+\begin{equation}
+    \label{eq:bk}
+    b(k) = \begin{cases}
+        1/2 & k = 1, \\
+        (3/16)^{k/2} & k \text{ even}, \\
+        (1/12)(3/16)^{(k - 3)/2} & k \geq 3 \text{ odd},
+    \end{cases}
+\end{equation}
+realized by sixteen-edge tiles alone for even $k$ and by one
+thirty-six-edge tile and sixteen-edge tiles for odd $k$. For $7 \leq k
+\leq 300$, $b(k) = \min_{s \geq k} \Sbar(s)/\binom{s}{k}$ is a single
+spanning atom with $s \equiv 1$ modulo $4$, of value $6 \times
+3^{(s-5)/4}/\binom{s}{k}$: $s = 4k + 1$ for $7 \leq k \leq 21$, $s =
+209$ at $k = 50$, $s = 417$ at $k = 100$, $s = 833$ at $k = 200$, and
+$s = 1249$ at $k = 300$. The rate $-\log_2 b(k)/k$ equals
+$\log_2(16/3)/2 = 1.2075\ldots$ at $k = 2, 4, 6$, is $1.2113\ldots$ at
+$k = 7$, $1.3213\ldots$ at $k = 10$, $1.4663\ldots$ at $k = 20$,
+$1.5705\ldots$ at $k = 50$, $1.6111\ldots$ at $k = 100$,
+$1.6339\ldots$ at $k = 200$, and $1.6422\ldots$ at $k = 300$, and
+$\lim_k (-\log_2 b(k))/k = \gamma$. Table~\ref{tab:bk} lists $b(k)$ for
+$k \leq 12$.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}rllr@{}}
+\toprule
+$k$ & $b(k)$ & realized by & spanning atoms alone \\
+\midrule
+1 & $1/2$ & $W$ theorem (exact) & $1.2$ \\
+2 & $3/16 = 0.1875$ & tile$_{16}$ & $0.5$ \\
+3 & $1/12 = 0.0833$ & tile$_{36}$ & $0.189$ \\
+4 & $9/256 = 0.0352$ & tile$_{16}^2$ & $0.0681$ \\
+5 & $1/64 = 0.0156$ & tile$_{16}$ tile$_{36}$ & $0.0239$ \\
+6 & $27/4096 = 6.59 \times 10^{-3}$ & tile$_{16}^3$ & $8.23 \times 10^{-3}$ \\
+7 & $2.80 \times 10^{-3}$ & spanning atom, $s = 29$ & $2.80 \times 10^{-3}$ \\
+8 & $9.45 \times 10^{-4}$ & spanning atom, $s = 33$ & $9.45 \times 10^{-4}$ \\
+9 & $3.16 \times 10^{-4}$ & spanning atom, $s = 37$ & $3.16 \times 10^{-4}$ \\
+10 & $1.05 \times 10^{-4}$ & spanning atom, $s = 41$ & $1.05 \times 10^{-4}$ \\
+11 & $3.49 \times 10^{-5}$ & spanning atom, $s = 45$ & $3.49 \times 10^{-5}$ \\
+12 & $1.15 \times 10^{-5}$ & spanning atom, $s = 49$ & $1.15 \times 10^{-5}$ \\
+\bottomrule
+\end{tabular}
+\caption{The bound $b(k)$ on $c^{*}_k$ and, for comparison, the best
+spanning atom $\min_s \Sbar(s)/\binom{s}{k}$. The value $c^{*}_1 = 1/2$
+is exact by the $W$ theorem.}
+\label{tab:bk}
+\end{table}
+
+\begin{theorem}[weighted layers]
+\label{thm:weighted}
+For $1 \leq k \leq n$ let $m_k(n)$ be the minimum and $M_k(n)$ the
+maximum of $\chi(\sum_{\abs{x} = k} \alpha_x \ket{x})$ over all
+weightings $\alpha$ with every $\alpha_x \neq 0$.
+\begin{enumerate}
+\item $M_k(n) = \binom{n}{k}$, attained for all weightings outside a
+finite union of proper subspaces of $\complex^{\Lam{n}{k}}$.
+\item The limit $c^{w}_k = \lim_n m_k(n)/\binom{n}{k}$ exists and
+equals the infimum of $\chi(H, \alpha)/\abs{E(H)}$ over finite
+$k$-uniform hypergraphs $H$ with at least one edge and nowhere zero
+edge weightings $\alpha$, where $\chi(H, \alpha) = \chi(\sum_{e \in
+E(H)} \alpha_e \ket{e})$. Moreover $m_k(n) \geq c^{w}_k \binom{n}{k}$
+for every $n$, $c^{w}_k \leq c^{*}_k$, $c^{w}_{k_1 + k_2} \leq
+c^{w}_{k_1} c^{w}_{k_2}$, and $m_k(n) \geq \ceil{(n - k + 1)/2}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[slopes of the $W$ product]
+\label{thm:slopes}
+For fixed $a \geq 1$ the function $b \mapsto \gamma(a, b)$ is
+nondecreasing and subadditive, so $\lambda(a) = \lim_b \gamma(a, b)/b =
+\inf_b \gamma(a, b)/b$ exists, and
+\begin{equation}
+    \label{eq:slopes}
+    c^{**} = \inf_{a \geq 1} \frac{\lambda(a)}{a}, \qquad
+    \frac{1}{2} \leq \lambda(a) \leq \frac{\ceil{a/2}}{2}, \qquad
+    \lambda(1) = \lambda(2) = \frac{1}{2}, \qquad
+    \frac{1}{2} \leq \lambda(3) \leq \frac{5}{6}.
+\end{equation}
+For $a = 3^j$, $b = t 3^j$, and every $t \geq 1$,
+\begin{equation}
+    \label{eq:threepower}
+    \gamma(3^j, t 3^j) \leq \frac{ab}{4} + \frac{3t}{4}, \qquad
+    \lambda(3^j) \leq \frac{3^j}{4} + \frac{3}{4} 3^{-j}.
+\end{equation}
+The conjecture $\gamma(a, b) \geq ab/4$ of Note~6b holds at every cell
+with $\min(a, b) \leq 2$ and at $(3,3)$, $(3,4)$, $(3,5)$, $(3,6)$,
+$(4,4)$, $(4,5)$, which are all the cells with $ab \leq 20$; the
+smallest cells where it is open are $(3,7)$, $(3,8)$, and $(4,6)$.
+\end{theorem}
+
+\begin{problem}
+\label{prob:open}
+Is $\rho < \infty$, that is, does some $C$ satisfy $c^{*}_k \geq
+2^{-Ck}$ for all $k$? Is $c^{w}_k = c^{*}_k$? Is $\lambda(a) = a/4$ for
+some even $a \geq 4$?
+\end{problem}
+
+\section{Proofs}
+
+\subsection{The decay exponent}
+
+\begin{proof}[Proof of Theorem~\ref{thm:decay}]
+Item~1 is the product inequality of Note~6d with $c^{*}_j \leq 1$:
+$c^{*}_{k_0 + j} \leq c^{*}_{k_0} c^{*}_j = 0$ for every $j \geq 1$.
+
+Item~2. Let $f(k) = -\log_2 c^{*}_k \in [0, \infty]$. The product
+inequality says that $f$ is superadditive, $f(k_1 + k_2) \geq f(k_1) +
+f(k_2)$. If every $f(k)$ is finite, Fekete's lemma applied to the
+subadditive sequence $-f$ gives that $\lim_k f(k)/k$ exists in $[0,
+\infty]$ and equals $\sup_k f(k)/k$. If $f(k_0) = \infty$ for some
+$k_0$, then $f(k) = \infty$ for all $k \geq k_0$ by item~1, so both the
+limit and the supremum are $\infty$. In both cases $\rho = \sup_k
+f(k)/k$. Finally $\rho \geq \gamma$ because $c^{*}_k \leq 2^{-\gamma k
++ O(\log k)}$ by Note~2e, so $f(k)/k \geq \gamma - O(\log k)/k$.
+\end{proof}
+
+\subsection{The best bound from the known ingredients}
+
+The spanning atoms are admissible because a permutation-symmetric
+vector on $s$ qubits is invariant under $S_{m_1} \times \cdots \times
+S_{m_r}$ for every partition $s = \sum_i m_i$, hence lies in the tensor
+product of the symmetric subspaces of the blocks, which is spanned by
+the $\prod_i S(m_i)$ products of spanning stabilizer states; this is
+the argument of Note~2 for one block size, and with the bounds of
+Note~2d for blocks of seven to fourteen qubits and the lift of Note~2e
+it gives $\chi(\dk{s}{k}) \leq \Sbar(s)$. The exact-cell atoms are
+admissible by Note~5, and the tiles by Notes~6 and~6d. Write $c = 2
+\times 3^{-1/4} = 1.5196\ldots$; each $S_0(m)$ is at least $c\,
+3^{m/4}$, with equality at $m = 1, 5, 9, 13$, lifts preserve this
+inequality since $3^a = (3^{1/4})^{4a}$, and products preserve it
+since $c > 1$, so $\Sbar(s) \geq c\, 3^{s/4}$ for every $s$ by
+induction, with equality $\Sbar(s) = 6 \times 3^{(s-5)/4}$ when $s
+\equiv 1$ modulo $4$ and $s \geq 5$ by the lift of $S(5) = 6$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:table}]
+The values $b(k)$ for $k \leq 300$ were computed from the
+recursion~\eqref{eq:recursion} in exact rational arithmetic, with the
+spanning atoms ranging over $k \leq s \leq 1301$ and $\Sbar$ computed
+by its own recursion. The range of $s$ suffices: $\Sbar(s) \geq c\,
+2^{\beta s}$ with equality when $s \equiv 1$ modulo $4$; and for fixed
+$k$ the ratio $2^{\beta s}/\binom{s}{k}$ is nondecreasing in $s$ as
+soon as $s + 1 \geq k/(1 - 2^{-\beta}) = 4.1638\ldots k$, since
+consecutive terms have quotient $2^\beta (s + 1 - k)/(s + 1)$. For $k
+\leq 300$ this holds from $s = 1249$ on, so every $s > 1301$ has
+$\Sbar(s)/\binom{s}{k} \geq c\, 2^{\beta s}/\binom{s}{k} \geq c\,
+2^{1301 \beta}/\binom{1301}{k} = \Sbar(1301)/\binom{1301}{k}$, which is
+in the range.
+
+The identities~\eqref{eq:bk} can also be read off by hand once the
+spanning atoms are known not to enter for $k \leq 6$, which is the
+computational part. At $k = 1$ the $W$ theorem gives the exact value
+$1/2$. At $k = 2$ the atoms are the tile, $3/16$, and the exact cells
+$2/6$, $2/10$, $3/15$, $6/21$, $6/28$ at $(4,2)$, $(5,2)$, $(6,2)$,
+$(7,2)$, $(8,2)$, all larger than $3/16$, and $b(1)^2 = 1/4$. At $k =
+3$ the atoms are the tile, $1/12$, and $2/20$, $3/35$, $6/56$ at
+$(6,3)$, $(7,3)$, $(8,3)$, all larger than $1/12$, and $b(1) b(2) =
+3/32 > 1/12$. At $k = 4$ the exact cell $(8,4)$ has ratio $3/70 >
+9/256 = b(2)^2$. For general $k$ the products of tile ratios are
+minimized by sixteen-edge tiles throughout when $k$ is even, and by one
+thirty-six-edge tile and sixteen-edge tiles when $k$ is odd, since
+$1/12 < (3/16)(1/2) = 3/32$ and $(1/12)^2 = 1/144 > (3/16)^3 =
+27/4096$, so two thirty-six-edge tiles never beat three sixteen-edge
+tiles; the best spanning atoms at $k = 1, \dots, 6$ have ratios $1.2$,
+$0.5$, $0.189$, $0.0681$, $0.0239$, $0.00823$, at $s = 5, 9, 13, 17,
+21, 25$, all above the tile products. The computation confirms that no
+spanning atom, alone or in a product, is below these values for $k
+\leq 6$, and that from $k = 7$ to $k = 300$ the minimum is a single
+spanning atom with $s \equiv 1$ modulo $4$; at $k = 6$ the tile
+product is $6.592 \times 10^{-3}$ against the best spanning atom $8.233
+\times 10^{-3}$, at $s = 25$, and at $k = 7$ the spanning atom
+$4374/\binom{29}{7} = 2.802 \times 10^{-3}$, at $s = 29$, beats the
+tile product $3/1024 = 2.930 \times 10^{-3}$. The rates stated are
+evaluations of $-\log_2 b(k)/k$.
+
+For the limit, every atom has rate at most $\gamma$: a spanning atom
+has rate at most $(s H(k/s) - \beta s)/k$, where $H$ is the binary
+entropy, by $\Sbar(s) \geq c\, 2^{\beta s}$ with $c > 1$ and
+$\binom{s}{k} \leq 2^{s H(k/s)}$, and the maximum over $\sigma > 1$ of
+$\sigma H(1/\sigma) - \beta \sigma$ is $\gamma$ by the computation of
+Note~2e. The tiles have rates $\log_2(16/3)/2 = 1.2075\ldots$ and
+$\log_2(12)/3 = 1.1950\ldots$, and the exact cells have rates below
+$1.19$, the largest being $\log_2(35/3)/3 = 1.181\ldots$ at $(7,3)$.
+The rate of a product at layer $k_1 + k_2$ of factors with rates
+$\rho_1, \rho_2$ is $(k_1 \rho_1 + k_2 \rho_2)/(k_1 + k_2) \leq
+\max(\rho_1, \rho_2)$. So $-\log_2 b(k)/k \leq \gamma$ for every $k$,
+while the spanning atoms alone give $-\log_2 b(k)/k \geq \gamma -
+O(\log k)/k$ by Note~2e.
+\end{proof}
+
+The tile products beat the spanning atoms for $k \leq 6$ because of
+the polynomial factor: $\binom{s}{k}$ is $2^{s H(k/s)}$ divided by a
+factor of order $\sqrt s$, which costs $O(\log k)/k$ in the rate, and
+the gap $\gamma - 1.2075 = 0.454$ is closed at $k = 7$. A new tile at
+layer $2$ with rate above $\gamma$ would be a graph $G$ with
+$\chi(G)/\abs{E(G)} < 2^{-2\gamma} = 0.0999\ldots$, against $3/16 =
+0.1875$; at layer $3$ it would be a $3$-uniform hypergraph with ratio
+below $2^{-3\gamma} = 0.0316\ldots$, against $1/12 = 0.0833$. The
+script and the table of $b(k)$ for $k \leq 300$ are stored with the
+record of Note~2d.
+
+\subsection{Weighted layers}
+
+\begin{proof}[Proof of Theorem~\ref{thm:weighted}]
+Item~1. Let $U = \complex^{\Lam{n}{k}}$ be the span of the basis vectors
+of the layer. By Note~2, Theorem~1, the spanning number $S(U)$ equals
+$\max_{\psi \in U} \chi(\psi)$, attained off a finite union of proper
+subspaces of $U$; $S(U) \leq \binom{n}{k}$ because the basis vectors
+are stabilizer states spanning $U$, and $S(U) \geq \dim U =
+\binom{n}{k}$. The nowhere zero weightings form the complement of
+finitely many coordinate hyperplanes, which is not contained in any
+finite union of proper subspaces, so the maximum $\binom{n}{k}$ is
+attained at nowhere zero weightings.
+
+Item~2. The proof of Theorem~1 of Note~6d carries the weights along.
+Write $c$ for the infimum in the statement. A nowhere zero weighting of
+$\Lam{n}{k}$ is a weighted hypergraph $(K^{(k)}_n, \alpha)$, so
+$m_k(n)/\binom{n}{k} \geq c$ for every $n$. For the upper bound fix
+$(H, \alpha)$ and $\epsilon > 0$. By the near-perfect packing
+theorem~\cite{rodl1985packing, frankl1985near}, for all large $n$ the
+complete hypergraph $K^{(k)}_n$ contains edge-disjoint copies $H_1,
+\dots, H_r$ of $H$ covering all but at most $\epsilon \binom{n}{k}$ of
+its edges, with $r \leq \binom{n}{k}/\abs{E(H)}$. Weight the edges of
+each copy by $\alpha$ transported along the copy and every uncovered
+edge by $1$; the weighting is nowhere zero, and its vector is the sum
+of the $r$ transported copies of $\sum_e \alpha_e \ket{e}$, each of
+rank $\chi(H, \alpha)$ since a qubit permutation and a tensor product
+with $\ket{0}$ on the other qubits do not change $\chi$, plus at most
+$\epsilon \binom{n}{k}$ basis vectors. By subadditivity $m_k(n) \leq
+r \chi(H, \alpha) + \epsilon \binom{n}{k}$, hence $\limsup_n
+m_k(n)/\binom{n}{k} \leq \chi(H, \alpha)/\abs{E(H)} + \epsilon$. Taking
+the infimum over $(H, \alpha)$ and $\epsilon \to 0$ gives $\limsup
+\leq c \leq \liminf$, so the limit exists and equals $c$. The
+inequality $c^{w}_k \leq c^{*}_k$ is the case of constant weights,
+which are among the nowhere zero weightings. For the product
+inequality, the vector of the product of $(H_1, \alpha_1)$ and $(H_2,
+\alpha_2)$ with weights $\alpha_{e_1} \alpha_{e_2}$ is the tensor
+product of the two weighted vectors, so its rank is at most $\chi(H_1,
+\alpha_1) \chi(H_2, \alpha_2)$ while its edge count is $\abs{E(H_1)}
+\abs{E(H_2)}$; taking infima gives $c^{w}_{k_1 + k_2} \leq c^{w}_{k_1}
+c^{w}_{k_2}$. The last inequality is the weighted form of the linear
+bound, Note~3, Theorem~3.
+\end{proof}
+
+Whether $c^{w}_k = c^{*}_k$ is open. The symmetry lemma of Note~6e does
+not decide it, since it constrains the parity class of the terms and not
+the weights.
+
+\subsection{Slopes of the $W$ product}
+
+\begin{proof}[Proof of Theorem~\ref{thm:slopes}]
+Monotonicity: restricting one qubit of the second factor to $0$ maps
+$\wst{a} \otimes \wst{b}$ to $\wst{a} \otimes \wst{b - 1}$, and
+restrictions do not increase $\chi$ (Note~0). Subadditivity: with the
+qubits of the second factor split into blocks of sizes $b_1$ and $b_2$,
+\begin{equation}
+    \label{eq:split}
+    \delta_{b_1 + b_2, 1} = \delta_{b_1, 1} \otimes \ket{0^{b_2}} +
+    \ket{0^{b_1}} \otimes \delta_{b_2, 1},
+\end{equation}
+so $\wst{a} \otimes \wst{b_1 + b_2}$ is the sum of two vectors which,
+after a qubit permutation and the removal of a tensor factor
+$\ket{0^{b_2}}$ or $\ket{0^{b_1}}$, are $\wst{a} \otimes \wst{b_1}$ and
+$\wst{a} \otimes \wst{b_2}$; subadditivity of $\chi$ gives $\gamma(a,
+b_1 + b_2) \leq \gamma(a, b_1) + \gamma(a, b_2)$. Fekete's lemma gives
+the limit $\lambda(a)$ and its identification with the infimum. Then
+$c^{**} = \inf_a \inf_b \gamma(a, b)/(ab) = \inf_a \lambda(a)/a$.
+
+The bounds. Restricting $a - 1$ qubits of the first factor to $0$
+leaves $\ket{1} \otimes \wst{b}$, so $\gamma(a, b) \geq \chi(\wst{b}) =
+\ceil{b/2}$ and $\lambda(a) \geq 1/2$. The pairing bound $\gamma(a, b)
+\leq \ceil{a/2} \ceil{b/2}$ of Note~6 gives $\lambda(a) \leq
+\ceil{a/2}/2$. The values $\gamma(1, b) = \gamma(2, b) = \ceil{b/2}$
+of Note~6 give $\lambda(1) = \lambda(2) = 1/2$. The bound $\gamma(3, 6)
+\leq 5$ of Note~6b with subadditivity gives $\gamma(3, 6t) \leq 5t$,
+so $\lambda(3) \leq 5/6$. For~\eqref{eq:threepower}, Note~6b,
+Theorem~4, gives $\gamma(3^j, 3^j) \leq (9^j + 3)/4$, and subadditivity
+gives $\gamma(3^j, t 3^j) \leq t (9^j + 3)/4 = ab/4 + 3t/4$ with $ab =
+t 9^j$; dividing by $b = t 3^j$ and letting $t \to \infty$ gives the
+bound on $\lambda(3^j)$.
+
+The cells. For $\min(a, b) \leq 2$, $\gamma(a, b) = \ceil{\max(a, b)/2}
+\geq \max(a, b)/2 \geq ab/4$. The exact values $\gamma(3,3) = 3$,
+$\gamma(3,4) = 4$, $\gamma(4,4) = 4$, $\gamma(3,5) = \gamma(3,6) = 5$,
+and the lower bound $\gamma(4,5) \geq 5$ (Notes~6e and~6i) are at least
+$9/4$, $3$, $4$, $15/4$, $9/2$, and $5$. These are all the cells with
+$a, b \geq 3$ and $ab \leq 20$. At $(3,7)$, $(3,8)$, and $(4,6)$ the
+lower bound $5$ (monotonicity from $(3,6)$ and $(4,5)$) is below $21/4$,
+$6$, and $6$.
+\end{proof}
+
+The excess $\gamma(a, b) - ab/4$ is bounded by a constant times $b/a$
+along the cells $(3^j, t 3^j)$, while at $a = 1$ it is $b/4 + O(1)$; so
+no bound of the form $ab/4 + O(1)$ holds uniformly in $a$ and $b$, and
+the pairing bound $ab/4 + O(a + b)$ is the right order of the excess
+without further input.
+
+\section{What it is for, and what is open}
+
+Theorem~\ref{thm:decay} settles one direction of the positivity question
+of Note~6d: positivity of $c^{*}_k$ propagates downward in $k$, so
+$c^{*}_3 > 0$ would imply the quadratic conjecture $c^{*}_2 > 0$ for
+the second layer, and a single vanishing layer constant makes every
+higher one vanish. Theorem~\ref{thm:table} says where improvements of
+the upper bounds would have to come from: for every $k \leq 6$ the
+record is a product of the two tiles, and a better tile at layer $2$ or
+$3$ improves every $k \leq 6$ at once, while the spanning bound, whose
+rate is the best available, overtakes from $k = 7$ on with the lift of
+Note~2e. Theorem~\ref{thm:weighted}
+is the general form of the layer constant for nowhere zero weightings,
+which is the setting of the weighted $W$ theorem and of the additive
+bound of Note~6e. Theorem~\ref{thm:slopes} reorganizes the constant
+$c^{**}$ of Note~6 by the slopes $\lambda(a)$: the conjecture $c^{**} =
+1/4$ is the statement $\lambda(a) \geq a/4$ for every $a$, which is
+known for $a \leq 2$, and the smallest cells whose values could refute
+it are $(3, 7)$, $(3, 8)$, and $(4, 6)$.
+
+Open are the three questions of Problem~\ref{prob:open}. The finiteness
+of $\rho$ is a lower-bound question of a new kind, since it asks for
+$c^{*}_k \geq 2^{-Ck}$ at every layer while no lower bound beyond
+linear is known at any fixed layer. The values $\gamma(3,5) = \gamma(3,6)
+= 5$ of Note~6i leave the bounds $1/2 \leq \lambda(3) \leq 5/6$
+unchanged, since $5/6$ is $\gamma(3,6)/6$ already and the lower bound
+is the linear bound $\gamma(3, b) \geq \ceil{b/2}$. The values of $b(k)$ in
+Theorem~\ref{thm:table} rest on an exact rational computation over the
+finite range described in the proof.
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

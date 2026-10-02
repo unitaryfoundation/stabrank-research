@@ -1,0 +1,289 @@
+\input{preamble}
+
+\newcommand{\Rfree}{R_{\mathrm{free}}}
+
+\title{Obstructions to superlinear lower bounds at a fixed\\
+Dicke layer, V: free layer weights and coefficient norms}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note asks whether the support of a Dicke layer alone forces its
+stabilizer rank, and what the coefficients of the known optimal
+decompositions say about the conditioning route. It proves an explicit
+five-term identity for $\delta_{7,2} + \ket{e_6 + e_7}$, so that a
+vector with full support on the second layer of seven qubits has rank at
+most $5$ while $\chi(\dk{7}{2}) \in \{5, 6\}$; it computes the exact
+stabilizer fidelity $F(\dk{n}{2}) = 225/(32 \binom{n}{2})$ for $n \geq
+6$, which sharpens the coefficient-norm inequality of Note~7; and it
+records the coefficient norms of every exact decomposition in hand,
+which are data, together with the conjecture they support.
+
+\section{Statement}
+
+Notation is that of Note~0. Strings are identified with their supports,
+$\Lam{n}{k}$ is the weight-$k$ layer, $\delta_{n,k}$ its indicator,
+$\dk{n}{k}$ the unit Dicke state, $u_{n,\epsilon}$ and $v_{n,\epsilon}$
+are the parity-class states of Note~4, and $F(\psi) = \max_{s \in
+\Stab_n} \abs{\braket{s}{\psi}}^2$ is the stabilizer fidelity of a unit
+vector (Note~7).
+
+\begin{definition}
+For $1 \leq k \leq n - 1$ let $\Rfree(n, k)$ be the least $r$ such that
+some vector $\sum_{\abs{x} = k} w_x \ket{x}$ with every $w_x \neq 0$ has
+stabilizer rank $r$.
+\end{definition}
+
+\begin{proposition}
+\label{prop:rfree}
+For $1 \leq k \leq n - 1$: $\Rfree(n, k) \leq \chi(\dk{n}{k})$;
+$\Rfree(n, k) = \Rfree(n, n - k)$; $\Rfree(n, k) \geq \Rfree(n - 1, k)$
+for $k \leq n - 2$ and $\Rfree(n, k) \geq \Rfree(n - 1, k - 1)$ for $k
+\geq 2$; $\Rfree(n, 1) = \ceil{n/2}$ and $\Rfree(n, k) \geq \ceil{(n - k
++ 1)/2}$; and if $w_x = \prod_j \zeta_j^{x_j}$ for fourth roots of
+unity $\zeta_j$ then $\chi(\sum_x w_x \ket{x}) = \chi(\dk{n}{k})$.
+Consequently $\Rfree(6, 2) = 3$, $3 \leq \Rfree(7, 2) \leq 6$, and $4
+\leq \Rfree(8, 2) \leq 6$.
+\end{proposition}
+
+\begin{theorem}
+\label{thm:hit}
+Let $S = \{1, 3, 4, 5, 6, 7\}$, let $A = \{x \in \F_2^7 : x_2 = 0,\
+\abs{x} \text{ even}\}$, a flat of dimension $5$, let $u_A = \ind{A}$
+and $v_A = i^{\abs{x}} \ind{A}$, let $p = e_1 + e_3 + e_4 + e_5 + e_6 +
+e_7$, and let $q = e_2 + e_3 + e_4 + e_5$. With
+\begin{align}
+    s_1 &= \ket{e_6 + e_7} + \ket{e_1 + e_2} + \ket{q} - \ket{p}, \\
+    s_2 &= \ket{e_2 + e_3} + \ket{e_2 + e_4} + \ket{e_2 + e_5} -
+    \ket{q}, \\
+    s_3 &= \ket{e_2 + e_6} + \ket{e_2 + e_7},
+\end{align}
+the vectors $u_A$, $v_A$, $s_1$, $s_2$, $s_3$ are stabilizer states and
+\begin{equation}
+    \label{eq:hit}
+    \delta_{7,2} + \ket{e_6 + e_7} = \frac{1}{2} \bigl( u_A - v_A
+    \bigr) + s_1 + s_2 + s_3 .
+\end{equation}
+Consequently $\Rfree(7, 2) \leq 5 \leq \chi(\dk{7}{2})$: the vector with
+weight $2$ on one edge of $K_7$ and weight $1$ on the other twenty has
+rank at most $5$, and if $\chi(\dk{7}{2}) = 6$ then the support of the
+second layer does not force the rank at $n = 7$.
+\end{theorem}
+
+\begin{theorem}
+\label{thm:fid}
+Let $\Lambda \subseteq \F_2^n$ be nonempty and $t = \ind{\Lambda} /
+\sqrt{\abs{\Lambda}}$. Then $F(t) = \abs{\Lambda}^{-1} \max_A 2^{-\dim
+A} \abs{A \cap \Lambda}^2$, the maximum over all flats $A$, attained by
+the constant-phase state on a maximizing flat. In particular
+\begin{equation}
+    \label{eq:fid2}
+    F(\dk{n}{2}) = \frac{225}{32 \binom{n}{2}} \quad (n \geq 6),
+    \qquad
+    F(\dk{5}{2}) = \frac{5}{8},
+    \qquad
+    F(\dk{4}{2}) = \frac{3}{4},
+\end{equation}
+the first attained by the even-weight indicator of six of the qubits;
+and $F(\dk{n}{k}) \geq \binom{n}{k}/2^{n-1}$, attained by the parity
+class of $k$. Hence every decomposition $\dk{n}{2} = \sum_{j \leq r} a_j
+\hat s_j$ into unit stabilizer states satisfies $r \norm{a}_2^2 \geq 32
+\binom{n}{2}/225$ for $n \geq 6$.
+\end{theorem}
+
+By exact enumeration of all flats (computation), the parity-class value
+$\binom{n}{k}/2^{n-1}$ is the fidelity at $(5,2)$, $(6,3)$, $(7,3)$,
+$(8,3)$, and $(8,4)$, namely $5/8$, $5/8$, $35/64$, $7/16$, and
+$35/64$; the enumeration also reproduces $F(\wst{n}) = 9/(4n)$ (Note~7)
+and $F(\wst{a} \otimes \wst{b}) = 81/(16ab)$ (Note~6c) for $n \leq 8$
+and $a + b \leq 8$.
+
+\section{Proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:rfree}]
+$\dk{n}{k}$ is a weighted layer vector, and $X^{\otimes n}$ maps
+weighted layer vectors of weight $k$ to weighted layer vectors of weight
+$n - k$ and preserves $\chi$. Restricting a weighted layer vector to
+$\{x_p = 0\}$ gives a weighted layer vector of weight $k$ on $n - 1$
+qubits with all weights nonzero, and restricting to $\{x_p = 1\}$ gives
+one of weight $k - 1$; restrictions do not increase $\chi$ (Note~0,
+Lemma~1). The lower bound $\ceil{(n - k + 1)/2}$ is Note~3, Theorem~3,
+in its weighted form, and $\wst{n}$ attains $\ceil{n/2}$ at $k = 1$.
+Finally $\sum_x w_x \ket{x} = \bigl( \bigotimes_j \op{diag}(1, \zeta_j)
+\bigr) \delta_{n,k}$ with each factor a Clifford unitary. The values
+combine the lower bound with the upper bounds of Note~5.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:hit}]
+The vectors $u_A$ and $v_A$ are $\ket{0}_2 \otimes u_{6,0}$ and
+$\ket{0}_2 \otimes v_{6,0}$ on the qubits of $S$, stabilizer states by
+Note~4, and Note~4, Proposition~3, gives $(u_A - v_A)/2 = \ind{\{x \in A
+: \abs{x} \equiv 2 \pmod 4\}}$, the indicator of the fifteen edges
+inside $S$ together with the weight-six string $p = \ind{S}$. The set
+$\{e_6 + e_7, e_1 + e_2, q, p\}$ is an affine plane, since $(e_6 + e_7)
++ (e_1 + e_2) + q = p$; in affine coordinates with base point $e_6 +
+e_7$ and directions $e_1 + e_2 + e_6 + e_7$ and $q + e_6 + e_7$, the
+point $p$ has coordinates $(1, 1)$, so the phase of $s_1$ is $(-1)^{y_1
+y_2}$ and $s_1$ is a stabilizer state. Likewise $\{e_2 + e_3, e_2 + e_4,
+e_2 + e_5, q\}$ is a plane, since $(e_2 + e_3) + (e_2 + e_4) + (e_2 +
+e_5) = q$, with $q$ at the coordinates $(1, 1)$, so $s_2$ is a
+stabilizer state, and $s_3$ is supported on a line. Adding the five
+terms, $\ket{p}$ cancels between $(u_A - v_A)/2$ and $s_1$, $\ket{q}$
+cancels between $s_1$ and $s_2$, and what remains is the fifteen edges
+inside $S$, the edge $\{6, 7\}$ once more, and the six edges $\{1,2\}$,
+$\{2,3\}$, $\{2,4\}$, $\{2,5\}$, $\{2,6\}$, $\{2,7\}$ at the vertex $2$,
+which is $\delta_{7,2} + \ket{e_6 + e_7}$. The last claims follow from
+$\chi(\dk{7}{2}) \geq 5$ (Note~5).
+\end{proof}
+
+The identity is the rank-$6$ witness of $\dk{7}{2}$ with its $\wst{6}$
+part rebuilt: there, the junk point $\ket{p}$ of the pair $u_A, v_A$
+costs one term and the six edges at the vertex $2$ cost three; here the
+plane of $s_1$ removes $\ket{p}$ while adding the edge $\{1, 2\}$, the
+point $\ket{q}$, and a second copy of the edge $\{6, 7\}$, the plane of
+$s_2$ removes $\ket{q}$ while adding three edges at the vertex $2$, and
+the line adds the last two. The saving of one term is paid for by the
+doubled edge, and within this five-term span it is forced: the
+intersection of the span with the layer subspace is two-dimensional,
+spanned by $s_3$ and by the vector with weight $2$ on $\{6, 7\}$, weight
+$1$ on the eighteen edges not at the vertex $2$, and weight $0$ on
+$\{2, 6\}$ and $\{2, 7\}$, so no member has constant modulus and
+$\delta_{7,2}$ is not in the span (exact linear algebra). The identity
+was found by an annealing search alternating between the tuple and the
+weights; in the same budget no full-support layer vector was found at
+rank $4$ for $(7,2)$ or at ranks $4$ and $5$ for $(8,2)$, where the
+partial hits reached $19$ of $21$ and $23$ of $28$ edges. Those are
+misses of a search, not exclusions.
+
+\begin{proof}[Proof of Theorem~\ref{thm:fid}]
+For a unit stabilizer state $s = 2^{-d/2} i^{q} \ind{A}$ with $d = \dim
+A$, the triangle inequality gives $\abs{\braket{s}{t}}^2 = 2^{-d}
+\abs{\Lambda}^{-1} \bigl| \sum_{x \in A \cap \Lambda} i^{-q(x)}
+\bigr|^2 \leq 2^{-d} \abs{A \cap \Lambda}^2 / \abs{\Lambda}$, with
+equality when $q$ is constant on $A \cap \Lambda$, in particular for $q
+= 0$; this is the formula. For the second layer, $\binom{n}{2}
+F(\dk{n}{2}) = \max_d 2^{-d} \mu_n(d)^2$, where $\mu_n(d)$ is the largest
+number of edges in a flat of dimension $d$ in $\F_2^n$. By Note~8c,
+Theorem~2, $\mu_n(d) \leq \mu(d)$ with $\mu(d) = 1, 2, 4$ for $d = 0, 1,
+2$ and $\mu(d) = \binom{d+1}{2}$ for $d \geq 3$, and $\mu_n(d) = \mu(d)$
+whenever $d + 1 \leq n$, the value being attained by the even-weight
+strings on $d + 1$ coordinates. The numbers $2^{-d} \mu(d)^2$ for $d =
+0, \dots, 7$ are $1$, $2$, $4$, $9/2$, $25/4$, $225/32$, $441/64$,
+$49/8$, and for $d \geq 5$ the ratio of consecutive terms is $((d +
+2)/d)^2/2 < 1$; so the maximum is $225/32$ at $d = 5$, available when $n
+\geq 6$. For $n = 5$ the flats have $d \leq 4$ and the maximum is
+$25/4$, giving $F = 5/8$; for $n = 4$, $d \leq 3$ gives $9/2$ and $F =
+3/4$. The parity class of $k$ is a flat of dimension $n - 1$ containing
+the layer, which gives the lower bound. The last claim is Note~7,
+Proposition~3, with the value~\eqref{eq:fid2}.
+\end{proof}
+
+At the second layer the constant $C_2 = 8$ of Note~7 is therefore not
+sharp; the sharp constant is $225/32$.
+
+\section{The coefficient norms in hand}
+
+Table~\ref{tab:norms} lists, for every exact decomposition in hand,
+written as $\psi = \sum_{j \leq r} a_j \hat s_j$ with unit target and
+unit terms, the quantities $\norm{a}_2^2$, $\norm{a}_2^2/r$,
+$\norm{a}_1^2$, the exact fidelity $F$, and the product $r \norm{a}_2^2
+F$, which is at least $1$ by Note~7. The magic-state fidelities are
+$\cos^{2m}(\pi/8)$ for the $H$-type and $((1 + 1/\sqrt 3)/2)^m$ for the
+$T$-type state, by the multiplicativity of the stabilizer fidelity on
+products of single-qubit states~\cite{bravyi2019simulation}. Every row
+was rebuilt from its formula or witness and checked against its target;
+the table is data and proves nothing about asymptotics.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+decomposition & $n$ & $r$ & $\norm{a}_2^2$ & $\norm{a}_2^2/r$ &
+$\norm{a}_1^2$ & $F$ & $r\norm{a}_2^2 F$ \\
+\midrule
+$\wst{3}$ ($u$, $v$) & 3 & 2 & 0.667 & 0.333 & 1.33 & 0.750 & 1.00 \\
+$\wst{3}$ (pair, point) & 3 & 2 & 1.000 & 0.500 & 1.94 & 0.750 & 1.50 \\
+$\wst{4}$ (pairs) & 4 & 2 & 1.000 & 0.500 & 2.00 & 0.562 & 1.13 \\
+$\wst{5}$ (pairs, point) & 5 & 3 & 1.000 & 0.333 & 2.93 & 0.450 & 1.35 \\
+$\wst{5}$ ($u$, $v$, point) & 5 & 3 & 1.800 & 0.600 & 5.00 & 0.450 & 2.43 \\
+$\wst{6}$ (pairs) & 6 & 3 & 1.000 & 0.333 & 3.00 & 0.375 & 1.13 \\
+$\wst{7}$ (pairs, point) & 7 & 4 & 1.000 & 0.250 & 3.93 & 0.321 & 1.29 \\
+$\wst{8}$ (pairs) & 8 & 4 & 1.000 & 0.250 & 4.00 & 0.281 & 1.13 \\
+$\dk{4}{2}$ ($u$, GHZ) & 4 & 2 & 1.667 & 0.833 & 3.00 & 0.750 & 2.50 \\
+$\dk{5}{2}$ & 5 & 2 & 0.800 & 0.400 & 1.60 & 0.625 & 1.00 \\
+$\dk{6}{2}$ & 6 & 3 & 1.133 & 0.378 & 2.95 & 0.469 & 1.59 \\
+$\dk{6}{3}$ & 6 & 2 & 0.800 & 0.400 & 1.60 & 0.625 & 1.00 \\
+$\dk{7}{3}$ & 7 & 3 & 0.943 & 0.314 & 2.31 & 0.547 & 1.55 \\
+$\dk{8}{4}$ & 8 & 3 & 0.943 & 0.314 & 2.31 & 0.547 & 1.55 \\
+$\dk{7}{2}$, rank 6 & 7 & 6 & 1.095 & 0.183 & 5.66 & 0.335 & 2.20 \\
+$\dk{8}{3}$, rank 6 & 8 & 6 & 1.286 & 0.214 & 5.14 & 0.438 & 3.37 \\
+$\dk{8}{2}$, rank 7 & 8 & 7 & 1.071 & 0.153 & 6.66 & 0.251 & 1.88 \\
+$\wst{3} \otimes \wst{3}$ & 6 & 3 & 1.000 & 0.333 & 2.78 & 0.562 & 1.69 \\
+$\wst{3} \otimes \wst{6}$ & 9 & 5 & 1.000 & 0.200 & 4.92 & 0.281 & 1.41 \\
+$\wst{4} \otimes \wst{4}$ & 8 & 4 & 1.750 & 0.437 & 6.87 & 0.316 & 2.21 \\
+$\wst{4} \otimes \wst{6}$ & 10 & 6 & 2.167 & 0.361 & 12.49 & 0.211 & 2.74 \\
+$\wst{5} \otimes \wst{5}$ & 10 & 7 & 1.320 & 0.189 & 8.59 & 0.203 & 1.87 \\
+$H^{\otimes 2}$ & 2 & 2 & 1.000 & 0.500 & 2.00 & 0.729 & 1.46 \\
+$H^{\otimes 3}$ & 3 & 3 & 1.146 & 0.382 & 2.85 & 0.622 & 2.14 \\
+$H^{\otimes 4}$ & 4 & 4 & 1.250 & 0.313 & 4.87 & 0.531 & 2.65 \\
+$H^{\otimes 5}$ & 5 & 6 & 2.146 & 0.358 & 9.95 & 0.453 & 5.83 \\
+$H^{\otimes 6}$ (cat) & 6 & 6 & 1.250 & 0.208 & 7.33 & 0.387 & 2.90 \\
+$H^{\otimes 6}$, rank 7 & 6 & 7 & 1.625 & 0.232 & 9.53 & 0.387 & 4.40 \\
+$T^{\otimes 2}$ & 2 & 2 & 1.333 & 0.667 & 2.67 & 0.622 & 1.66 \\
+$T^{\otimes 3}$ & 3 & 3 & 1.615 & 0.538 & 4.36 & 0.491 & 2.38 \\
+$T^{\otimes 4}$ & 4 & 3 & 1.333 & 0.444 & 4.00 & 0.387 & 1.55 \\
+$T^{\otimes 5}$ & 5 & 6 & 1.333 & 0.222 & 7.27 & 0.305 & 2.44 \\
+$T^{\otimes 6}$ & 6 & 6 & 1.778 & 0.296 & 10.67 & 0.241 & 2.57 \\
+\bottomrule
+\end{tabular}
+\caption{Coefficient norms of the exact decompositions in hand (data).
+Every row except the two rank-$7$ rows and the best-known witnesses
+at $(7,2)$ and $(8,3)$ is an optimal decomposition; $H$ and $T$ are
+the $H$-type and the $T$-type magic states.}
+\label{tab:norms}
+\end{table}
+
+On the thirty-three decompositions, $\norm{a}_2^2$ lies in $[0.67,
+2.17]$ and shows no growth with $r$: the six rows with $r \geq 6$ have
+$\norm{a}_2^2 \in [1.07, 2.15]$, the same range as the rows with $r \leq
+3$. Within the Dicke family the range is $[0.80, 1.29]$. Orthonormal
+decompositions are the $W$ pairings and the three $\wst{a} \otimes
+\wst{b}$ witnesses whose terms have disjoint supports; the inequality $r
+\norm{a}_2^2 F \geq 1$ is tight at $\wst{3}$ with $u, v$, at $\dk{5}{2}$,
+and at $\dk{6}{3}$, where every term has overlap $F$ with the target.
+Since $r \leq 7$ throughout, the data cannot separate a bounded norm
+from any growth that starts beyond $r = 7$.
+
+\section{What it is for, and what is open}
+
+Theorem~\ref{thm:hit} says that a lower bound $\chi(\dk{7}{2}) \geq
+6$, if true, must use the equal coefficients of the target and not only
+its support; Theorem~\ref{thm:fid} gives the sharp form of the one
+unconditional inequality of the conditioning route at the second layer.
+
+\begin{problem}[conjecture]
+\label{conj:norm}
+For every fixed $k$ there is a constant $C'_k$ such that every
+$\dk{n}{k}$ has a minimal decomposition $\dk{n}{k} = \sum_{j \leq r} a_j
+\hat s_j$ into unit stabilizer states with $\norm{a}_2^2 \leq C'_k$. By
+Note~7, Proposition~3, and Theorem~\ref{thm:fid} this would give
+$\chi(\dk{n}{2}) \geq 32 \binom{n}{2}/(225\, C'_2)$ and in general
+$\chi(\dk{n}{k}) = \Omega(n^k)$, the conjectured order at $k = 2$ and a
+superquadratic bound at every $k \geq 3$, which by Note~1 would transfer
+to the magic state. It is the strongest statement consistent with every
+decomposition of Table~\ref{tab:norms}, and it is falsifiable cell by
+cell: a single optimal decomposition with large $\norm{a}_2^2$ at a
+cell all of whose minimal decompositions are known would refute it
+there. The weaker form $\norm{a}_2^2 \leq C r^{\beta}$ gives
+$\chi(\dk{n}{k}) = \Omega(n^{k/(1 + \beta)})$ (Note~8), superquadratic
+only for $\beta < k/2 - 1$. Nothing here supports either form as a truth
+claim.
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}
