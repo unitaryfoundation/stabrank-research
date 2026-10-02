@@ -23,11 +23,10 @@ Rebuild after editing cards: `uv run python ledger/build.py`
 | path | content |
 |---|---|
 | `ledger/` | statements, status, dependency graph, builder |
-| `attacks/` | attack rounds: `roundNN-*/00-brief.md` (task), route files `NN-*.md` (agent reports), `NN-referee-MM.md`, `REPORT.md` (coordinator verdicts), `README.md` (table, resume notes). Cards cite these as proofs. |
-| `writeup/` | paper drafts (`wstate/`, `dicke/`, `tclass/`, `paper/`). Some statements in older drafts are refuted or tainted; the ledger says which. |
+| `attacks/` | attack rounds (`attacks/dicke-program/` holds the Dicke program's proofs, exact certificates, search records, and pipelines; see its README): `roundNN-*/00-brief.md` (task), route files `NN-*.md` (agent reports), `NN-referee-MM.md`, `REPORT.md` (coordinator verdicts), `README.md` (table, resume notes). Cards cite these as proofs. |
+| `writeup/` | paper drafts (`wstate/`, `dicke/`, `tclass/`, `paper/`, and `dicke-proxy/`, the results-first Dicke manuscript with its current PDF in `drafts/` and the program status in `STATUS.md`). Some statements in older drafts are refuted or tainted; the ledger says which. `writeup/series/` holds the Dicke program's vetted result notes, one per result, indexed in its README. |
 | `literature/`, `LITERATURE.md` | literature notes and scoreboard |
 | `scripts/` | verification scripts referenced by cards and papers |
-| `dicke/` | the Dicke-state program (Russo): `paper/` (results-first manuscript, current PDF in `drafts/`), `notes/series/` (one vetted note per result, with the index in its README), `proofs/` (source proofs, exact certificates, search records), `computations/private_dicke/` (the exclusion pipelines, the Lean library sources, design notes, records). `dicke/README.md` has the status. |
 
 Not in the repository: agent transcripts (`attacks/logs/`), third-party PDFs
 (`literature/sources/`), the C++ search toolchain (separate repo `stabrank`),
