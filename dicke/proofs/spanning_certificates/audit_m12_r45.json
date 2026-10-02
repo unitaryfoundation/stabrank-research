@@ -1,0 +1,10 @@
+{
+  "n": 12,
+  "vectors": 45,
+  "independent_exact_reconstruction": true,
+  "full_sympy_identity": true,
+  "exact_column_independence": true,
+  "physical_coordinates_checked": 4096,
+  "symbolic_row_representatives": 64,
+  "certificate_sha256": "0c0634df0b7a799af4a5d7bade4919d044c0298922e6fe536f1e93687cf05b53"
+}

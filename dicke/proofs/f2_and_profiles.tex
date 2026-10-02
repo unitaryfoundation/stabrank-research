@@ -1,0 +1,1051 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,
+    urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{open}[theorem]{Open}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Lam}[2]{\Lambda_{#1,#2}}
+\newcommand{\del}[2]{\delta_{#1,#2}}
+\newcommand{\ind}[1]{\mathbf{1}_{#1}}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\newcommand{\ip}[2]{\langle #1, #2 \rangle}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\aff}{\operatorname{aff}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Stab}{\mathcal{S}}
+\newcommand{\rhotwo}{\rho_2}
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+\newcommand{\Even}[1]{E_{#1}}
+\newcommand{\Odd}[1]{O_{#1}}
+\newcommand{\Sym}{\mathrm{Sym}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+
+\title{The $\F$ flat rank of the second layer and the profiles of
+stabilizer states: exact values, proofs, and obstructions}
+\author{}
+\date{September 30, 2026 (private working note)}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Verdict in one line.} No superlinear lower bound on the
+stabilizer rank $\chi(D(n,k))$ is proved here, for any layer, in any
+coefficient class. Route A (the $\F$ flat rank $\rhotwo$) is worked out
+completely for what it can and cannot certify: it bounds only
+decompositions with $\pi$-integral coefficients, every minimal
+decomposition of $D(5,2)$, $D(6,2)$, $D(5,3)$, $D(6,3)$, and $D(7,3)$
+violates it, and the exact values
+$\rhotwo(\del{n}{2}) = 2, 2, 3, 4$ for $n = 3, \dots, 6$ and
+$\rhotwo(\del{7}{2}) \in \{6, 7\}$
+track $n^2/8$ over the computed range; whether the growth is quadratic is
+open, and it is equivalent to the growth of the flat rank of $K_{a,a}$.
+Route B (profiles)
+is closed by a one-line theorem: the profile rank of every $e_k$ is $1$.
+
+\section{Setting and conventions}
+\label{sec:setting}
+
+Throughout, $n \geq 1$, $\F^n$ is the set of bit strings of length $n$,
+$\abs{x}$ is the Hamming weight, $e_j$ is the $j$-th unit vector, and for
+$S \subseteq [n] = \{1, \dots, n\}$ we write $\ind{S} \in \F^n$ for the
+string with ones exactly on $S$, so that $x \mapsto \supp x$ identifies
+$\F^n$ with the subsets of $[n]$. For $0 \leq k \leq n$,
+\[
+    \Lam{n}{k} = \{x \in \F^n : \abs{x} = k\},
+    \qquad
+    \del{n}{k} = \ind{\Lam{n}{k}},
+\]
+and $\del{n}{k}$ is read either as a function $\F^n \to \{0, 1\}$ or as
+the vector $\sum_{\abs{x} = k}\ket{x} \in \C^{2^n}$; the Dicke state is
+$D(n,k) = \binom nk^{-1/2}\del{n}{k}$. A weight-$2$ string $e_a + e_b$ is
+identified with the edge $\{a, b\}$ of the complete graph $K_n$, so
+$\Lam{n}{2} = E(K_n)$. For $U \subseteq [n]$ let
+\[
+    \Even{U} = \{x \in \F^n : \supp x \subseteq U,\ \abs{x} \text{ even}\},
+    \qquad
+    \Odd{U} = \{x \in \F^n : \supp x \subseteq U,\ \abs{x} \text{ odd}\},
+\]
+and for disjoint nonempty $U_1, U_2 \subseteq [n]$ let $B_{U_1, U_2} = \{x
+: \supp x \subseteq U_1 \cup U_2,\ \abs{x \cap U_1} \text{ odd},\ \abs{x
+\cap U_2} \text{ odd}\}$. $\Even{U}$ is a linear subspace of dimension
+$\abs U - 1$ (for $U \neq \emptyset$), $\Odd{U}$ is its nontrivial coset
+inside $\F^U$, and $B_{U_1,U_2}$ is an affine subspace of dimension
+$\abs{U_1} + \abs{U_2} - 2$.
+
+A flat is a nonempty affine subspace $A = x_0 + V \subseteq \F^n$; $V$ is
+its direction space and $d = \dim V$ its dimension. A flat of dimension
+$d$ is the solution set of $n - d$ independent affine equations, and its
+indicator is the product of the corresponding $n - d$ affine forms (each
+form $\ell(x) + a + 1$), hence an $\F$-polynomial of degree exactly $n -
+d$; conversely a product of affine forms is a flat indicator or zero.
+
+\begin{definition}[flat rank]
+For $f\colon \F^n \to \F$, the flat rank $\rhotwo(f)$ is the least $r$
+such that $f = \sum_{i=1}^{r}\ind{A_i}$ over $\F$ for flats $A_1, \dots,
+A_r$; $\rhotwo(0) = 0$. Equivalently, $\rhotwo(f)$ is the least top fan-in
+of a depth-three $\Sigma\Pi\Sigma$ circuit over $\F$ computing $f$ as a
+function.
+\end{definition}
+
+The stabilizer states of $n$ qubits are, up to scalars, the vectors $s =
+\ind{A}\, i^{q}$ with $A$ a flat and $q$ a nonclassical quadratic phase in
+affine coordinates on $A$ (algebraic\_route.tex, Section~1); the
+stabilizer rank $\chi(\psi)$ is the least number of stabilizer states
+whose span contains $\psi$, and a decomposition is minimal if no proper
+subset of its terms spans the target. We use two results of
+algebraic\_route.tex without reproving them: the coefficients of a minimal
+decomposition of $\del{n}{k}$ lie in $\Q(i)$ (its Lemma~1.1), and the
+$\pi$-adic reduction (its Proposition~3.3, with $\pi = 1 + i$): if
+$\del{n}{k} = \sum_{i \leq r} c_i s_i$ with all $c_i$ $\pi$-integral, that
+is, $v_\pi(c_i) \geq 0$, then the supports $A_i$ of the terms with $c_i$
+a $\pi$-adic unit satisfy $\sum_i \ind{A_i} = \del{n}{k}$ over $\F$, so
+$r \geq \rhotwo(\del{n}{k})$.
+
+Two operations on functions are used repeatedly.
+
+\begin{lemma}[restriction and derivative]
+\label{lem:ops}
+Let $A = x_0 + V$ be a flat, $L$ a flat, and $a \in \F^n \setminus \{0\}$.
+\begin{enumerate}
+\item $\ind{A}\ind{L} = \ind{A \cap L}$, and $A \cap L$ is a flat or
+empty. Hence the restriction of $f$ to $L$ satisfies $\rhotwo(f|_L) \leq
+\rhotwo(f)$, where $f|_L$ is regarded as a function on $L$ (a copy of
+$\F^{\dim L}$ after an affine bijection, which carries flats to flats).
+\item The derivative $\Delta_a f(x) = f(x) + f(x + a)$ satisfies $\Delta_a
+\ind{A} = 0$ if $a \in V$ and $\Delta_a \ind{A} = \ind{A + \{0, a\}}$, the
+indicator of a flat of dimension $\dim A + 1$, if $a \notin V$. Hence if
+$f = \sum_{i \leq r}\ind{A_i}$ then $\rhotwo(\Delta_a f) \leq r - \abs{\{i
+: a \in V_i\}}$.
+\item If $\pi\colon \F^n \to \F^m$ is linear, the pushforward $\pi_* f(c)
+= \sum_{x \in \pi^{-1}(c)} f(x)$ satisfies $\pi_*\ind{A} = \ind{\pi(A)}$
+if $\pi|_V$ is injective and $\pi_*\ind{A} = 0$ otherwise. Hence
+$\rhotwo(\pi_* f) \leq \abs{\{i : \pi|_{V_i} \text{ injective}\}} \leq
+\abs{\{i : \dim A_i \leq m\}}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) The intersection of two affine subspaces is affine or empty. (2) If
+$a \in V$ then $A + a = A$ and the two indicators cancel; if $a \notin V$
+then $A$ and $A + a$ are disjoint parallel cosets whose union is the flat
+$x_0 + (V + \langle a \rangle)$. (3) The fibres of $\pi|_A$ are the sets
+$A \cap \pi^{-1}(c)$, which are cosets of $V \cap \ker \pi$ or empty; if
+$\pi|_V$ is injective every nonempty fibre is a single point and
+$\pi_*\ind{A} = \ind{\pi(A)}$, with $\pi(A)$ a flat of dimension $\dim A$;
+otherwise every nonempty fibre has even size and the sum is $0$. In both
+(2) and (3) the operation is linear over $\F$, so it maps a sum of $r$
+flat indicators to a sum of at most the stated number.
+\end{proof}
+
+Item 2 is Labib's mechanism for $\rhotwo(\del{n}{1}) = \lceil n/2\rceil$
+(the $W$-state paper, Proposition~1.5), and item 3 is the reason the small
+flats of a decomposition are constrained separately from the large ones.
+
+\section{Route A: the flat rank of the second layer}
+\label{sec:routeA}
+
+\subsection{Transport to a parity class}
+
+\begin{proposition}[the layer inside its parity class]
+\label{prop:parity}
+For $1 \leq k \leq n$,
+\[
+    \rhotwo(\del{n}{k}) = \rhotwo\bigl(\del{n-1}{k-1} + \del{n-1}{k}\bigr),
+\]
+the right side computed on $\F^{n-1}$. In particular $\rhotwo(\del{n}{2})
+= \rhotwo(g_{n-1})$ with $g_m = \ind{\{y \in \F^m : 1 \leq \abs y \leq
+2\}}$, and $\rhotwo(\del{n}{1}) = \rhotwo(\ind{\{\abs y \leq 1\}}) =
+\lceil n/2 \rceil$.
+\end{proposition}
+
+\begin{proof}
+Let $P \subseteq \F^n$ be the parity class of $k$, a flat of dimension
+$n-1$ containing $\Lam{n}{k}$, and let $\phi\colon P \to \F^{n-1}$ delete
+the last coordinate; $\phi$ is an affine bijection, so it carries flats of
+$P$ to flats of $\F^{n-1}$ and back. For $x \in P$ with $y = \phi(x)$ one
+has $\abs x = \abs y + x_n$ with $x_n \equiv k - \abs y \pmod 2$, so
+$\abs x = k$ exactly when $\abs y \in \{k - 1, k\}$; hence $\del{n}{k}|_P
+\circ \phi^{-1} = \del{n-1}{k-1} + \del{n-1}{k}$. If $\del{n}{k} = \sum_i
+\ind{A_i}$ then restricting to $P$ and transporting by $\phi$ gives a
+decomposition of the right side with at most as many flats
+(Lemma~\ref{lem:ops}, item 1). Conversely a decomposition of the right
+side transports to flats of $P$, which are flats of $\F^n$, and their sum
+equals $\del{n}{k}$ on $P$ and $0$ off $P$, where $\del{n}{k}$ also
+vanishes. The value for $k = 1$ is Labib's.
+\end{proof}
+
+\subsection{The edges of a flat}
+
+\begin{theorem}[structure of the second-layer points of a flat]
+\label{thm:edges}
+Let $A$ be a flat and let $G_A$ be the graph on $[n]$ whose edge set is
+$A \cap \Lam{n}{2}$. Then every connected component of $G_A$ with at least
+one edge is a complete graph $K_U$ on some $U \subseteq [n]$ with $\abs U
+\geq 3$, or a complete bipartite graph $K_{U_1, U_2}$ (this includes a
+single edge, $\abs{U_1} = \abs{U_2} = 1$), and
+\[
+    K_U \text{ a component} \implies \Even{U} \subseteq A,
+    \qquad
+    K_{U_1, U_2} \text{ a component} \implies B_{U_1, U_2} \subseteq A .
+\]
+If the components are $H_1, \dots, H_c$ with $\dim \aff E(H_j) =: t_j$,
+where $t_j = \abs{U} - 1$ for $K_U$ and $t_j = \abs{U_1} + \abs{U_2} - 2$
+for $K_{U_1, U_2}$, and $q$ of the components are bipartite, then $\dim
+A \geq \sum_j t_j + q$ if some component is a clique and $\dim A \geq
+\sum_j t_j + q - 1$ if all components are bipartite. Consequently the
+number $\mu(d)$ of edges a flat of dimension $d$ can contain satisfies
+\[
+    \mu(0) = 1,\quad \mu(1) = 2,\quad \mu(2) = 4,\quad
+    \mu(d) = \binom{d+1}{2} \quad (d \geq 3),
+\]
+attained by a point, a pair of edges, a $4$-cycle, and $\Even{U}$ with
+$\abs U = d + 1$. Every decomposition $\del{n}{2} = \sum_{i \leq r}
+\ind{A_i}$ with $\dim A_i = d_i$ satisfies $\sum_i \mu(d_i) \geq \binom n2$.
+\end{theorem}
+
+\begin{proof}
+Let $H$ be a component of $G_A$ with at least one edge, on the vertex set
+$U$ of its non-isolated vertices. The affine span of $E(H)$ is $e_0 +
+W$ with $e_0 \in E(H)$ and $W$ the span of all sums $e + e'$ of two edges
+of $H$; equivalently $W$ is the set of sums $\sum_{e \in M} e$ over
+multisets $M$ of edges of even size. The map $M \mapsto \sum_{e \in M} e$
+from $\F^{E(H)}$ to $\F^U$ has image $\Even{U}$ (the edge vectors of a
+connected graph on $U$ span the even-weight vectors on $U$) and kernel the
+cycle space of $H$. The even-size multisets form a hyperplane of
+$\F^{E(H)}$, so its image $W$ is either all of $\Even{U}$ or a hyperplane
+of $\Even{U}$, and it is all of $\Even{U}$ exactly when the cycle space
+contains a vector outside the even hyperplane, that is, when $H$ has a
+cycle of odd length. If $H$ is not bipartite, then $W = \Even{U}$ and
+$\aff E(H) = \Even{U}$ (since $e_0 \in \Even{U}$), which contains every
+edge of $K_U$; as $A \supseteq \aff E(H)$, all edges of $K_U$ lie in $A$,
+hence in $G_A$, hence in the component $H$, so $H = K_U$ and $\abs U \geq
+3$. If $H$ is bipartite with parts $U_1, U_2$, the number of edges in $M$
+is congruent to $\abs{(\sum_M e) \cap U_1}$ modulo $2$, so $W = \{x \in
+\Even{U} : \abs{x \cap U_1} \text{ even}\}$ and $\aff E(H) = e_0 + W =
+B_{U_1, U_2}$, which contains every edge of $K_{U_1,U_2}$ and no other
+edge; the same argument gives $H = K_{U_1, U_2}$. This proves the first
+two claims, with $t_j = \dim \aff E(H_j)$ as stated.
+
+For the dimension bound, the spans $S_j = \aff E(H_j)$ lie in pairwise
+disjoint coordinate blocks. For a clique component $S_j = \Even{U_j}$ is
+a linear subspace of dimension $t_j$. For a bipartite component $S_j =
+s_j + W_j$ with $W_j = \{x \in \Even{U_j} : \abs{x \cap U_j^1} \text{
+even}\}$ of dimension $t_j$ and $s_j$ of odd weight on $U_j^1$, so $s_j
+\notin W_j$. If some component is a clique, then $0 \in \bigcup_j S_j$
+and $\aff \bigcup_j S_j = \operatorname{span}\bigcup_j S_j =
+\bigoplus_{\text{clique}} \Even{U_j} \oplus \bigoplus_{\text{bipartite}}
+(W_j \oplus \langle s_j \rangle)$, a direct sum because the blocks are
+disjoint and $s_j \notin W_j$; its dimension is $\sum_j t_j + q$. If all
+components are bipartite, $\aff \bigcup_j S_j = s_1 + \bigl(W_1 \oplus
+\bigoplus_{j \geq 2}(W_j \oplus \langle s_1 + s_j\rangle)\bigr)$, again
+a direct sum because $s_1 + s_j$ has odd weight on $U_j^1$ while $W_1
+\oplus W_j$ has even weight there; its dimension is $\sum_j t_j + q - 1$.
+In both cases $\aff \bigcup_j S_j \subseteq A$. (The bound $\sum_j t_j +
+c - 1$ would be false with two cliques: $\Even{U_1} \oplus \Even{U_2}$
+has dimension $t_1 + t_2$.)
+
+For $\mu(d)$: a clique component $K_U$ with $t = \abs U - 1 \geq 2$ has
+$\binom{t+1}{2}$ edges and contributes $t$ to the dimension bound; a
+bipartite component $K_{U_1,U_2}$ with $t = \abs{U_1} + \abs{U_2} - 2 \geq
+0$ has $\abs{U_1}\abs{U_2} \leq \lfloor (t+2)^2/4 \rfloor$ edges and
+contributes $t + 1$, less $1$ in total when no clique is present. Three
+merging steps show that a single component is optimal. Two cliques of
+span dimensions $t, t'$ may be replaced by one of span dimension $t +
+t'$ (same contribution) since $\binom{t+1}{2} + \binom{t'+1}{2} \leq
+\binom{t+t'+1}{2}$, the difference being $tt'$. If a clique of span
+dimension $T \geq 2$ is present, a bipartite component of span dimension
+$t$ may be absorbed by enlarging the clique to span dimension $T + t + 1$
+(same contribution): the gain $\binom{T+t+2}{2} - \binom{T+1}{2} =
+(t+1)(2T + t + 2)/2 \geq (t+1)(t+6)/2$ exceeds $(t+2)^2/4$ because
+$2(t+1)(t+6) - (t+2)^2 = t^2 + 10t + 8 > 0$. If no clique is present, two
+bipartite components of span dimensions $t, t'$ (joint contribution $t +
+t' + 1$ after the $-1$) may be merged into one of span dimension $t + t'
++ 1$ (contribution $t + t' + 1$), since $(t+t'+3)^2 - (t+2)^2 - (t'+2)^2
+= 2tt' + 2t + 2t' + 1 \geq 1$ gives $\lfloor (t+2)^2/4 \rfloor + \lfloor
+(t'+2)^2/4 \rfloor \leq \lfloor (t+t'+3)^2/4 \rfloor$. A single clique or
+a single bipartite component of span dimension $d$ contributes exactly
+$d$, so
+\[
+    \mu(d) = \max\Bigl(\binom{d+1}{2}[d \geq 2],\ \Bigl\lfloor
+    \frac{(d+2)^2}{4} \Bigr\rfloor\Bigr),
+\]
+which is $1, 2, 4, 6$ for $d = 0, 1, 2, 3$ and $\binom{d+1}{2}$ for $d
+\geq 3$, because $\binom{d+1}{2} \geq (d+2)^2/4$ exactly when $d^2 - 2d -
+4 \geq 0$, that is, $d \geq 4$, with the two values tied at $6$ for $d =
+3$. The examples attain the values, and
+the covering inequality holds because every edge lies in at least one
+$A_i$.
+\end{proof}
+
+\begin{corollary}
+\label{cor:bigflat}
+A decomposition of $\del{n}{2}$ into $r$ flats contains a flat of dimension
+at least $\sqrt{n(n-1)/r} - 2$. In particular a decomposition with
+$r \leq \epsilon n^2$ flats contains a flat of dimension
+$d \geq \sqrt{(1 - 1/n)/\epsilon} - 2$; its $2^d$ points include at
+most $\mu(d)$ edges, and all its other points must be covered an even
+number of times.
+\end{corollary}
+
+\begin{proof}
+$\mu(d) \leq (d+2)^2/2$ for every $d \geq 0$ (the values $1, 2, 4, 6$
+against $2, 4.5, 8, 12.5$, and $\binom{d+1}{2} \leq (d+2)^2/2$), so
+$\binom n2 \leq \sum_i \mu(d_i) \leq r (d_{\max}+2)^2/2$.
+\end{proof}
+
+\begin{proposition}[forbidden and rare directions]
+\label{prop:directions}
+Let $T(n) = \rhotwo(\del{n}{2})$ and let $\del{n}{2} = \sum_{i \leq r}
+\ind{A_i}$, $A_i = x_i + V_i$.
+\begin{enumerate}
+\item If $r = T(n)$ then no $V_i$ contains a unit vector: no flat of an
+optimal decomposition contains two strings at Hamming distance $1$.
+\item For $a$ of weight $w \geq 3$, $\abs{\{i : a \in V_i\}} \leq r -
+T(n - w)$; for $w = 2$, $\abs{\{i : a \in V_i\}} \leq r - T(n-2) + 1$.
+\item For every linear $\pi\colon \F^n \to \F^m$ with $v_j = \pi(e_j)$,
+the function $R_\pi(c) = \abs{\{\{a, b\} : v_a + v_b = c\}} \bmod 2$ on
+$\F^m$ satisfies $\rhotwo(R_\pi) \leq \abs{\{i : d_i \leq m\}}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) $\Delta_{e_1}\del{n}{2}(x) = [\abs{x + e_1} = 2] + [\abs x = 2]$; for
+$x = (x_1, y)$ the two weights are $\abs y + 1$ and $\abs y$ in one order
+or the other, so the sum is $\del{n-1}{1}(y) + \del{n-1}{2}(y)$ whatever
+$x_1$ is, and $\Delta_{e_1}\del{n}{2} = \ind{\F} \otimes g_{n-1}$.
+Restricting to
+$x_1 = 0$ shows $\rhotwo(\ind\F \otimes g_{n-1}) \geq \rhotwo(g_{n-1}) =
+T(n)$ (Proposition~\ref{prop:parity}). Lemma~\ref{lem:ops}, item 2, gives
+$T(n) \leq r - \abs{\{i : e_1 \in V_i\}}$, so the count is $0$ when $r =
+T(n)$; permuting coordinates gives every unit vector.
+(2) For $\abs a = w \geq 3$ restrict $\Delta_a \del{n}{2}$ to the flat
+$\{x : x_j = 0 \text{ for } j \in \supp a\}$: there $\abs{x + a} = \abs x +
+w \geq 3$ whenever $\abs x \geq 0$, so the restriction is $\del{n-w}{2}$
+on the remaining coordinates, and $T(n-w) \leq r - \abs{\{i : a \in
+V_i\}}$. For $a = e_1 + e_2$ the same restriction gives $[\abs x = 0] +
+[\abs x = 2] = \del{n-2}{0} + \del{n-2}{2}$, whose flat rank is at least
+$T(n-2) - 1$ (add the point $0$).
+(3) Lemma~\ref{lem:ops}, item 3, with $\pi_*\del{n}{2}(c) = \sum_{\abs x =
+2}[\pi(x) = c] = \abs{\{a < b : v_a + v_b = c\}} \bmod 2$.
+\end{proof}
+
+Item 1 is a genuine constraint: the flat $\Even{U}$ never contains two
+strings at distance $1$, and neither does $B_{U_1,U_2}$, but a
+coordinate subspace does. Item 3 says that the flats of dimension at most
+$m$ alone must reproduce, for every $\pi$, the parity of the pair-sum
+representation function of the multiset $\{\pi(e_a)\}$ in $\F^m$; with
+$\pi$ the identity it is the whole problem, and with $\pi$ of rank $m
+\leq n$ it can force at most $2^m$ small flats, so it cannot by itself
+give more than $\Omega(n^2)$ small flats even if the sumset function were
+maximally hard, and proving that it is maximally hard is an explicit
+lower-bound problem for $\Sigma\Pi\Sigma$ circuits over $\F$ that we do
+not solve.
+
+\subsection{The Möbius picture}
+
+The algebraic normal form of $f\colon \F^n \to \F$ is $f(x) = \sum_T
+\tilde f(T) x^T$ with $\tilde f(T) = \sum_{\supp x \subseteq T} f(x)$, the
+Möbius transform, an $\F$-linear bijection $M$ on functions.
+
+\begin{proposition}[Möbius transform of a flat indicator]
+\label{prop:mobius}
+For a flat $A = x_0 + V$ let $H$ be a matrix whose rows span $V^\perp$
+(so $A = \{x : Hx = s\}$ with $s = Hx_0$), let $h_j$ be its $j$-th column,
+and let $\mathcal M_A$ be the binary matroid on $[n]$ represented by the
+columns of $H$. Then
+\[
+    M(\ind{A})(T) = \bigl[\abs{A \cap \F^T} = 1\bigr]
+    = [T \text{ independent in } \mathcal M_A]\,[s \in \operatorname{span}
+    (h_j : j \in T)],
+\]
+where $\F^T = \{x : \supp x \subseteq T\}$. In particular $M(\ind A)$ is
+supported on sets of size at most $n - \dim A$, $M(\ind{\{x_0\}})(T) =
+[\supp x_0 \subseteq T]$, $M(\ind{\Even U})(T) = [\abs{T \cap U} \leq 1]$,
+and $M(\del{n}{2})(T) = \binom{\abs T}{2} \bmod 2 = [\abs T \equiv 2, 3
+\pmod 4]$. Hence
+\[
+    \rhotwo(\del{n}{2}) = \min\Bigl\{ r : e_2 = \sum_{i \leq r}
+    M(\ind{A_i}) \Bigr\},
+    \qquad e_2(T) = \bigl[\abs T \equiv 2, 3 \pmod 4\bigr],
+\]
+and the family $\{\Even{U} : U \in \mathcal F\}$ sums to $\del{n}{2}$
+exactly when $\sum_{U \in \mathcal F}[\abs{T \cap U} \leq 1] \equiv
+\binom{\abs T}{2} \pmod 2$ for every $T \subseteq [n]$.
+\end{proposition}
+
+\begin{proof}
+$\F^T$ is a linear subspace, so $A \cap \F^T$ is a flat or empty, and its
+cardinality is odd exactly when it is a single point. The point exists and
+is unique when $V \cap \F^T = 0$ and $x_0 \in V + \F^T$. Now $v = yG \in
+V$ (rows of $G$ spanning $V$) has support in $T$ exactly when $y$
+annihilates the columns of $G$ outside $T$, so $V \cap \F^T = 0$ exactly
+when the columns of $G$ indexed by $[n] \setminus T$ span $\F^{\dim V}$,
+that is, when $[n] \setminus T$ is spanning in the column matroid of $G$,
+that is, when $T$ is independent in the dual matroid, which is the column
+matroid of $H$. And $x_0 \in V + \F^T$ exactly when $s = Hx_0 \in
+H\F^T = \operatorname{span}(h_j : j \in T)$. Independent sets have size
+at most $\rk H = n - \dim A$. For $\Even U$ the columns $h_j$, $j \notin
+U$, are distinct unit vectors and the columns $h_a$, $a \in U$, all equal
+one further vector, so $T$ is independent exactly when $\abs{T \cap U}
+\leq 1$. The transform of $\del{n}{2}$ counts the edges inside $T$. The
+last two statements are the linearity of $M$.
+\end{proof}
+
+The Möbius picture is the reason the top-degree part of the identity is
+carried by the flats of least dimension: $e_2(T) = 1$ for $\abs T = n$
+when $n \equiv 2, 3 \pmod 4$ forces a point, and for $\abs T = n - 1$ in
+the other cases forces a flat of dimension at most $1$. It is also the
+reason no covering count works on the $T$-side: the sets $T$ needing odd
+coverage are all $T$ with $\abs T \equiv 2, 3 \pmod 4$, about half of all
+sets, while a single hyperplane $\{\sum_{a \in S}x_a = 0\}$ covers
+$\{T \subseteq S : \abs T \leq 1\}$ only and the whole space covers only
+$T = \emptyset$; the coverage of a flat is not monotone in its dimension.
+
+\subsection{Exact values}
+\label{sec:values}
+
+The values in Table~\ref{tab:rho2} were computed by a SAT encoding
+(\texttt{proofs/f2\_flatrank\_sat.py}, solver kissat): each of $r$ flats is
+encoded as the solution set of an $n \times n$ system in reduced row
+echelon form (a unique representation per flat), the flats are strictly
+ordered lexicographically, and the parity of the memberships of every
+point is constrained to the target. Unsatisfiability at $r - 1$ and a
+verified witness at $r$ give the exact value. For $n \geq 7$ the
+computation was run on $g_{n-1}$ on $\F^{n-1}$ (Proposition~\ref{prop:parity}),
+which halves the number of points.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}rcccccl@{}}
+\toprule
+$n$ & $\rhotwo(\del{n}{2})$ & $\lceil (n-1)/2\rceil$ & $n - 2$ &
+$\lceil n^2/8 \rceil$ & $\chi(D(n,2))$ & optimal $\F$ witness (dimensions) \\
+\midrule
+3 & 2 & 1 & 1 & 2 & 2 & point, line \\
+4 & 2 & 2 & 2 & 2 & 2 & $4$-cycle, line ($2, 1$) \\
+5 & 3 & 2 & 3 & 4 & 2 & $2, 4, 2$ \\
+6 & 4 & 3 & 4 & 5 & 3 & $4, 3, 3, 0$ \\
+7 & $6$ or $7$ & 3 & 5 & 7 & $5$ or $6$ & $4, 3, 3, 0$ on $[6]$ plus $1, 1, 1$
+\\
+\bottomrule
+\end{tabular}
+\caption{The flat rank of the second layer against the linear lower
+bound, the linear pattern $n-2$, the recursive upper bound, and the
+stabilizer rank of the paper's table.}
+\label{tab:rho2}
+\end{table}
+
+The optimal witness at $n = 6$ is, in the coordinates of $\F^6$, the
+linear flat $\Even{\{1,3,4,5,6\}}$ (dimension $4$, containing the ten edges
+of $K_5$ on $\{1,3,4,5,6\}$, the origin, and five strings of weight $4$),
+the linear flat $\{0, 24, 25, 45, 1236, 1346, 1356, 1^6\}$ (dimension $3$,
+the triangle on $\{2,4,5\}$), the affine flat $\{12, 23, 26, 45, 1236,
+1345, 1456, 3456\}$ (dimension $3$, the star $K_{1,3}$ at vertex $2$ and
+the edge $45$), and the point $1^6$; the edge $45$ is covered three
+times. Transported to $\F^5$ by Proposition~\ref{prop:parity} it is the
+quadratic-form construction of Proposition~\ref{prop:quadconstr}: the
+hyperplane $\{y_2 = 0\}$ and two flats of codimension $2$ add up to
+$e_1 + e_2$ on $\F^5$, and the point $1^5$ is $h_5$. At $n = 7$ the value
+$5$ is excluded by a $756$-second unsatisfiability proof on $g_6$, and no
+witness with $6$ flats was found by the SAT solver within the fifteen-minute
+cap (the echelon encoding, three hinted variants, the full $\F^7$
+encoding, and a direct one-variable-per-flat encoding) nor by five
+minutes of simulated annealing; the $7$-flat witness is $\del{6}{2}
+\otimes \ket 0$ (the four
+flats above) plus $\del{6}{1} \otimes \ket 1$ (three pairs of edges at
+vertex $7$). So $\rhotwo(\del{7}{2}) \in \{6, 7\}$, and in either case
+it exceeds $\chi(D(7,2)) \leq 6$ or equals it.
+
+\subsection{Upper bounds}
+
+\begin{proposition}[the quadratic-form construction]
+\label{prop:quadconstr}
+As an $\F$-polynomial, $g_m = \sum_{j \equiv 1, 2 \pmod 4} e_j$, where
+$e_j$ is the $j$-th elementary symmetric polynomial, and as a function
+$g_m = Q_m + h_m$ with
+\[
+    Q_m = e_1 + e_2 = \bigl[\abs y \equiv 1, 2 \pmod 4\bigr],
+    \qquad
+    h_m = \bigl[\abs y \equiv 1, 2 \pmod 4,\ \abs y \geq 5\bigr].
+\]
+$Q_m$ is a quadratic form of rank $2\lfloor m/2 \rfloor$ or $2\lfloor
+(m-1)/2\rfloor$, so $\rhotwo(Q_m) \leq \lfloor m/2\rfloor + 1$, and
+therefore
+\[
+    \rhotwo(\del{n}{2}) = \rhotwo(g_{n-1}) \leq \lfloor (n-1)/2 \rfloor + 1
+    + \rhotwo(h_{n-1}).
+\]
+For $n \leq 5$ one has $h_{n-1} = 0$, for $n = 6$ it is the point
+$1^5$, and for $n = 7$ it is the Hamming ball of radius $1$ around $1^6$,
+of flat rank $\lceil 7/2\rceil = 4$; this gives $\rhotwo(\del{n}{2}) \leq
+2, 3, 4, 8$ for $n = 4, 5, 6, 7$, sharp at $n = 4, 5, 6$ and equal to the
+optimal witness at $n = 6$.
+\end{proposition}
+
+\begin{proof}
+By Lucas' theorem, $\del{m}{k} = \sum_{k \preceq j} e_j$ over $\F$
+(algebraic\_route.tex, Proposition~3.1), so $g_m = \del{m}{1} + \del{m}{2}
+= \sum_{j \text{ odd}} e_j + \sum_{j \equiv 2, 3 (4)} e_j = \sum_{j \equiv
+1, 2 (4)} e_j$. As functions, $e_1(y) = \abs y \bmod 2$ and $e_2(y) =
+\binom{\abs y}{2} \bmod 2 = [\abs y \equiv 2, 3 \pmod 4]$, so $e_1 + e_2 =
+[\abs y \equiv 1, 2 \pmod 4]$, and $g_m$ differs from it exactly on the
+weights $\geq 5$ in these classes. A quadratic polynomial over $\F$ in $m$
+variables is $\sum_{j \leq h}\ell_{2j-1}\ell_{2j} + \ell_0 + c$ with
+$2h$ the rank of its alternating form, $\ell_0$ linear and $c \in \F$
+(classification of quadratic forms over $\F$); each product
+$\ell_{2j-1}\ell_{2j}$ is the indicator of a flat of codimension $2$ and
+$\ell_0 + c$ is the indicator of a hyperplane, the whole space, or empty,
+so $\rhotwo \leq h + 1 \leq \lfloor m/2 \rfloor + 1$. The alternating form
+of $e_2$ is $J + I$, of rank $m$ for $m$ even and $m - 1$ for $m$ odd. The
+values of $h_m$ for $m \leq 6$ are read off from the weights $5, 6$, and
+the ball of radius $1$ around $1^6$ is a translate of $\{\abs y \leq
+1\}$, whose flat rank is $\rhotwo(\del{7}{1}) = 4$ by
+Proposition~\ref{prop:parity}.
+\end{proof}
+
+\begin{proposition}[recursive bounds and the bipartite constant]
+\label{prop:recur}
+Let $T(n) = \rhotwo(\del{n}{2})$ and let $\kappa(a,b) = \rhotwo(\del{a}{1}
+\otimes \del{b}{1})$ be the flat rank of the edge indicator of the
+complete bipartite graph $K_{a,b}$ on $a + b$ qubits. Then
+\[
+    T(a + b) \leq T(a) + T(b) + \kappa(a, b),
+    \qquad
+    \max\bigl(\lceil a/2\rceil, \lceil b/2 \rceil\bigr) \leq \kappa(a, b)
+    \leq \min\bigl(\lceil a/2 \rceil \lceil b/2 \rceil,\ T(a + b)\bigr).
+\]
+Consequently $T(n) = \Theta(n^2)$ if and only if $\kappa(a,a) =
+\Theta(a^2)$, and $\kappa(a,b) = O(a+b)$ would give $T(n) = O(n \log n)$.
+\end{proposition}
+
+\begin{proof}
+The three edge sets of $K_a$, $K_b$, and $K_{a,b}$ partition $E(K_{a+b})$,
+and a flat of $\F^a$ times the point $0^b$ is a flat of $\F^{a+b}$, which
+gives the first inequality. For the upper bound on $\kappa$, write
+$\del{a}{1} = \sum_j \ind{L_j}$ with $\lceil a/2\rceil$ flats (pairs of
+unit vectors and, for odd $a$, one point) and similarly for $b$; the
+products $L_j \times L'_k$ are flats. For the lower bound restrict to
+$\{x_{a+1} = 1, x_{a+2} = \dots = x_{a+b} = 0\}$, which leaves
+$\del{a}{1}$. For $\kappa \leq T$, restrict $\del{a+b}{2}$ to the flat
+$\{x : \abs{x_{[a]}} \text{ odd}\}$: a weight-$2$ string with odd weight
+on $[a]$ has exactly one $1$ on each side, so the restriction is
+$\ind{E(K_{a,b})}$ (on the flat, which is a copy of $\F^{a+b-1}$ carrying
+flats to flats). The two consequences follow from the first and third
+inequalities and the recursion $T(n) \leq 2T(\lceil n/2\rceil) + O(n)$.
+\end{proof}
+
+Table~\ref{tab:kappa} lists the exact values of $\kappa$ that were
+computed. \begin{table}[H]
+\centering
+\begin{tabular}{@{}ccccl@{}}
+\toprule
+$(a,b)$ & $\kappa(a,b)$ & $\lceil a/2\rceil\lceil b/2\rceil$ &
+$\max(\lceil a/2\rceil, \lceil b/2\rceil)$ & witness (dimensions) \\
+\midrule
+$(2,2)$ & 1 & 1 & 1 & $4$-cycle \\
+$(2,3)$ & 2 & 2 & 2 & $B_{\{1,2\},\{3,4,5\}}$ minus a line ($3, 1$) \\
+$(3,3)$ & 4 & 4 & 2 & $2, 0, 1, 1$ \\
+$(3,4)$ & 4 & 4 & 2 & $4, 1, 3, 1$ (in the $\F^6$ picture) \\
+$(4,4)$ & 4 & 4 & 2 & $3, 3, 3, 2$ (in the $\F^7$ picture) \\
+\bottomrule
+\end{tabular}
+\caption{The flat rank of complete bipartite graphs. In every computed
+case the product construction is optimal.}
+\label{tab:kappa}
+\end{table}
+The values $(2,2)$ and $(2,3)$ are by hand: a $4$-cycle is one flat, and
+$K_{2,3} = B_{\{1,2\},\{3,4,5\}} \setminus \{12345 + \dots\}$, more
+precisely $B_{\{1,2\},\{3,4,5\}}$ has eight points, the six edges and the
+two strings $1345, 2345$, which form a line; two flats suffice and one
+does not (six points is not a power of two). The others are SAT values
+with verified witnesses.
+
+\subsection{What Route A gives for the stabilizer rank}
+\label{sec:routeA-chi}
+
+\begin{theorem}[the $\F$ bound and the coefficient class it governs]
+\label{thm:pi-integral}
+Let $\del{n}{k} = \sum_{i \leq r} c_i s_i$ be a decomposition into
+stabilizer states $s_i = \ind{A_i} i^{q_i}$ with $c_i \in \Q(i)$ (every
+minimal decomposition has this form), and let $V = -\min_i v_\pi(c_i)$.
+\begin{enumerate}
+\item If $V = 0$ then $r \geq \rhotwo(\del{n}{k})$; more precisely the
+supports of the terms whose coefficient is a $\pi$-adic unit form an
+$\F$ decomposition of $\del{n}{k}$.
+\item If $V > 0$ the bound does not apply, and no scaling recovers it:
+multiplying the identity by a scalar changes every coefficient by the
+same valuation and does not change the set $I$ of terms of least
+valuation, whose supports satisfy $\sum_{i \in I}\ind{A_i} = 0$ over $\F$.
+\item Minimality permits $V > 0$ and sometimes forces it. Whenever
+$\rhotwo(\del{n}{k}) > \chi(D(n,k))$, every minimal decomposition of
+$D(n,k)$ has $V > 0$; by Table~\ref{tab:rho2} and
+Proposition~\ref{prop:k3} this is the case at $(n,k) = (5,2), (6,2),
+(5,3), (6,3), (7,3)$, where $(\rhotwo, \chi) = (3,2), (4,3), (3,2),
+(3,2), (5,3)$. At $D(4,2)$ both kinds of minimal decomposition exist:
+$\del{4}{2} = \ind{C} + \ind{L}$ with $C$ the $4$-cycle $\{12, 23, 34,
+41\}$ and $L$ the pair $\{13, 24\}$, both stabilizer states with trivial
+phase (coefficients $1, 1$, $V = 0$, $r = 2 = \rhotwo$), and $\del{4}{2}
+= \frac12 u_{4,0} - \frac12 (\ket{0^4} + \ket{1^4})$ (coefficients of
+valuation $-2$). The explicit minimal decompositions at the five cells
+above are the paper's: $\frac12(u_{5,0} - v_{5,0})$ for $\del{5}{2}$
+(unique), $\frac12(u_{6,0} - v_{6,0}) - \ket{1^6}$ for $\del{6}{2}$
+(unique), and their $X^{\otimes n}$ images and the analogous
+Proposition~\texttt{prop:sym} witnesses at $k = 3$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) is the $\pi$-adic reduction quoted in Section~\ref{sec:setting}. (2)
+Scaling by $\lambda \in \Q(i)^\times$ shifts all valuations by
+$v_\pi(\lambda)$; the residue-class computation of that reduction, with
+$\pi^V c_i$ in place of $c_i$, gives the stated relation. (3) If a minimal
+decomposition had $V = 0$, item (1) would give
+$\chi(D(n,k)) = r \geq \rhotwo(\del{n}{k})$. The $4$-cycle is an affine
+plane inside $\Lam{4}{2}$ and $L$ is an affine line, so both indicators
+are stabilizer states, and $E(K_4) = C \sqcup L$. The other identities,
+the uniqueness statements, and the values of $\chi$ are the paper's
+(Theorem~\texttt{thm:table}); the values of $\rhotwo$ are computed here.
+\end{proof}
+
+The dichotomy cannot be repaired by Cramer's rule either: the
+coefficients of a minimal decomposition are determined by the terms, so a
+term set either is $\pi$-integral or is not, and
+Theorem~\ref{thm:pi-integral}(3)
+exhibits term sets of minimal size that are not. Route A therefore
+certifies, at best, a bound for the class of $\pi$-integral
+decompositions, and Table~\ref{tab:rho2} says that even this bound is
+linear over the computed range.
+
+\begin{open}
+\label{open:growth}
+Is $\rhotwo(\del{n}{2}) = O(n)$? The data $2, 2, 3, 4$ ($n = 3, \dots, 6$)
+and $6 \leq
+\rhotwo(\del{7}{2}) \leq 7$ lie within one of $\lceil n^2/8\rceil - 1$ and
+are consistent with quadratic growth of constant near $1/8$; the linear
+pattern $n - 2$ is broken at $n = 7$. By Proposition~\ref{prop:recur} the
+question is equivalent to whether $\kappa(a,a) = \Theta(a^2)$, and
+Table~\ref{tab:kappa} finds the product construction optimal for
+$K_{a,b}$ whenever $a, b \leq 4$. A proof of $\rhotwo(\del{n}{2}) =
+\Omega(n^2)$ would be a superlinear top-fan-in lower bound for
+$\Sigma\Pi\Sigma$ circuits over $\F$ computing an explicit sparse
+function; the tools of Section~\ref{sec:routeA} (restriction,
+derivative, pushforward, degree) each certify at most a linear bound,
+for the same structural reason as the paper's Proposition
+\texttt{prop:exponent}: each kills at most one flat per coordinate it
+consumes. We did not find a tool that kills $\Omega(n)$ flats per
+$O(1)$ coordinates, and we do not claim that one exists.
+\end{open}
+
+\subsection{The third layer}
+
+\begin{proposition}
+\label{prop:k3}
+As an $\F$-polynomial $\del{n}{3} = \sum_{3 \preceq j} e_j = e_3 + e_7 +
+e_{11} + \cdots$, and as a function
+\[
+    \del{n}{3} = \bigl[\abs x \equiv 3 \pmod 4\bigr] + \bigl[\abs x \equiv
+    7 \pmod 8\bigr] + \bigl[\abs x \equiv 11 \pmod{16}\bigr] + \cdots,
+\]
+each bracket being the block of $e_j$ with $2^t \leq j < 2^{t+1}$. The
+first bracket is $e_1e_2$, the quadratic form $e_2$ restricted to the
+odd-weight hyperplane, so $\rhotwo([\abs x \equiv 3 \pmod 4]) \leq
+\lfloor (n-1)/2 \rfloor + 1$, and for $n \leq 6$ this is all of
+$\del{n}{3}$. Moreover $\rhotwo(\del{n}{3}) = \rhotwo(\del{n-1}{2} +
+\del{n-1}{3}) \geq \rhotwo(\del{n-1}{2})$. The exact values are
+$\rhotwo(\del{n}{3}) = 3, 3, 5$ for $n = 5, 6, 7$ (SAT, on
+$\del{n-1}{2} + \del{n-1}{3}$ in $\F^{n-1}$), against $\chi(D(n,3)) = 2,
+2, 3$, so at all three cells every minimal decomposition has a
+coefficient of negative valuation (Theorem~\ref{thm:pi-integral}); at
+$n = 7$ the value $5$ is attained by the construction $e_1e_2 +
+\ket{1^7}$ (the quadratic form on the odd hyperplane, four flats, plus the
+point of weight $7$), and the SAT unsatisfiability proof at $4$ took
+$19$ seconds.
+\end{proposition}
+
+\begin{proof}
+Lucas' theorem gives the polynomial; $e_j(x) = \binom{\abs x}{j} \bmod 2
+= [j \preceq \abs x]$ as a function, and $\sum_{j : 2^t \leq j <
+2^{t+1},\ 3 \preceq j}[j \preceq w]$ counts the submasks $j$ of $w$ with
+bits $0, 1, t$ set and no bit above $t$, which is $2^{(\text{number of
+bits of } w \text{ strictly between } 1 \text{ and } t)}$ if bits $0, 1,
+t$ of $w$ are set and $0$ otherwise; modulo $2$ this is $[w \equiv 2^t +
+3 \pmod{2^{t+1}}]$ for $t \geq 2$ and $[w \equiv 3 \pmod 4]$ for $t = 1$.
+The identity and the inequality are
+Proposition~\ref{prop:parity} and the restriction to $\{x_1 = 1\}$ in the
+$\F^{n-1}$ picture. The quadratic form bound is as in
+Proposition~\ref{prop:quadconstr}, on the hyperplane $\{\abs x \text{
+odd}\} \cong \F^{n-1}$.
+\end{proof}
+
+\section{Route B: Dicke profiles}
+\label{sec:routeB}
+
+\subsection{Definitions and the transform identities}
+
+For a vector $t \in \C^{2^n}$ define its profile $v_t \in \C^{n+1}$ and
+generating polynomial $P_t$ by
+\[
+    v_t(j) = \sum_{\abs x = j} t(x) = \ip{\del{n}{j}}{t},
+    \qquad
+    P_t(z) = \sum_{j=0}^{n} v_t(j) z^j = \sum_{x} t(x) z^{\abs x}
+    = \ip{\phi_z^{\otimes n}}{t},
+\]
+where $\ip{\cdot}{\cdot}$ is the bilinear pairing $\sum_x a(x)b(x)$
+without conjugation and $\phi_z = \ket 0 + z\ket 1$. The profile is the
+image of $t$ under the linear map $\Pi\colon \C^{2^n} \to \C^{n+1}$,
+$\Pi t = (\ip{\del{n}{j}}{t})_j$; $\Pi$ restricted to the symmetric
+subspace $\Sym_n = \operatorname{span}(\del{n}{0}, \dots, \del{n}{n})$ is
+a bijection, and $\Pi t = \Pi(\bar t)$ where $\bar t = \frac{1}{n!}\sum_\pi
+P_\pi t$ is the symmetrization, since $\ip{\del{n}{j}}{P_\pi t} =
+\ip{\del{n}{j}}{t}$. For a stabilizer state $s = \ind A\, i^{q}$ (all
+amplitudes in $\{0, \pm1, \pm i\}$) the profile is the phased weight
+enumerator of $A$; when $A$ is a linear code and $q = 0$ it is the
+weight enumerator.
+
+\begin{definition}[profile rank]
+For $0 \leq k \leq n$ the profile rank $\varpi(n,k)$ is the least number
+of stabilizer states $s_1, \dots, s_r$ with $e_k \in
+\operatorname{span}(v_{s_1}, \dots, v_{s_r})$.
+\end{definition}
+
+If $\del{n}{k} = \sum_i c_i s_i$ then applying $\Pi$ gives $\binom nk e_k
+= \sum_i c_i v_{s_i}$, so $\chi(D(n,k)) \geq \varpi(n,k)$.
+
+\begin{proposition}[MacWilliams identity for phased enumerators]
+\label{prop:macwilliams}
+For every $t \in \C^{2^n}$, with $\hat t = H^{\otimes n} t$ the Hadamard
+transform,
+\[
+    P_t(z) = \Bigl(\frac{1 + z}{\sqrt 2}\Bigr)^{n}
+    P_{\hat t}\Bigl(\frac{1 - z}{1 + z}\Bigr),
+    \qquad
+    v_t(j) = 2^{-n/2}\sum_{i=0}^{n} v_{\hat t}(i)\, K_j(i),
+\]
+where $K_j(i) = \sum_{u}(-1)^u\binom iu\binom{n-i}{j-u}$ is the
+Krawtchouk polynomial, the coefficient of $z^j$ in $(1-z)^i(1+z)^{n-i}$.
+For a stabilizer state $s$ the vector $\hat s$ is $2^{(d - n)/2}$ times a
+stabilizer state of dimension $d'$ with $d + d' \geq n$, so the profile of
+every stabilizer state is the Krawtchouk transform of a scaled phased
+enumerator of another one. For $s = \ind V$ with $V$ linear of dimension
+$d$ this is the classical identity $W_V(z) = 2^{d-n}(1+z)^n
+W_{V^\perp}((1-z)/(1+z))$.
+\end{proposition}
+
+\begin{proof}
+$H\phi_w = 2^{-1/2}\bigl((1 + w)\ket 0 + (1 - w)\ket 1\bigr) =
+2^{-1/2}(1+w)\,\phi_{(1-w)/(1+w)}$ for $w \neq -1$, and $w \mapsto (1 -
+w)/(1 + w)$ is an involution of $\C \setminus \{-1\}$; with $w = (1 - z)/(1
++ z)$ we get $\phi_z = 2^{-1/2}(1 + z)\, H\phi_w$ because $1 + w = 2/(1 +
+z)$. Since $H$ is symmetric, $\ip{H^{\otimes n}a}{t} = \ip{a}{H^{\otimes
+n}t}$ for the bilinear pairing, so $P_t(z) = \ip{\phi_z^{\otimes n}}{t} =
+2^{-n/2}(1+z)^n\ip{\phi_w^{\otimes n}}{\hat t} = 2^{-n/2}(1+z)^n
+P_{\hat t}(w)$; both sides are polynomials in $z$ (after clearing $(1 +
+z)^n$), so the identity extends to $z = -1$. Expanding $P_{\hat t}(w)(1 +
+z)^n = \sum_i v_{\hat t}(i)(1 - z)^i(1 + z)^{n-i}$ gives the Krawtchouk
+form. The Hadamard transform of a stabilizer state is a scalar multiple
+of a stabilizer state $s'$ of some dimension $d'$ (Clifford unitary); the
+scalar has modulus $2^{(d - d')/2}$ because $\norm{\hat s}_2 = \norm{s}_2$
+and both vectors have unimodular amplitudes on their flats; the inequality
+$d + d' \geq n$ is algebraic\_route.tex, Proposition~6.6. For $t = \ind V$,
+$\hat t = 2^{d - n/2}\ind{V^\perp}$.
+\end{proof}
+
+\begin{proposition}[structure of a profile]
+\label{prop:profile-structure}
+Let $s = \ind A\, i^{q}$ be a stabilizer state of dimension $d$ with
+$A = x_0 + W\F^d$ and symplectic rank $\rho$ (the rank of the alternating
+form of $q$).
+\begin{enumerate}
+\item $v_s \in \Z[i]^{n+1}$, $P_s(z) = \sum_{y \in \F^d} i^{q(y)}
+z^{\abs{x_0 + Wy}}$, the degree of $P_s$ is at most $\max_{x \in A}\abs
+x$ and its order at least $\min_{x \in A}\abs x$, and $P_s(z)$ is the
+bilinear pairing of $s$ with the product state $\phi_z^{\otimes n}$.
+\item For $\zeta \in \{1, -1, i, -i\}$, $P_s(\zeta) = \sum_{y \in \F^d}
+i^{q_\zeta(y)}$ is a quadratic Gauss sum, where $i^{q_\zeta}$ is the
+phase of the stabilizer state $(\operatorname{diag}(1, \zeta))^{\otimes
+n} s$ on the same flat, and $\abs{P_s(\zeta)} \in \{0, 2^{d -
+\rho_\zeta/2}\}$ with $\rho_\zeta$ the symplectic rank of that state.
+\item The profiles of the $2^n$ point masses are the unit vectors $e_0,
+\dots, e_n$ (with multiplicity $\binom nj$), so the set of profiles spans
+$\C^{n+1}$; the profiles of the permutation-symmetric stabilizer states
+span the $\min(n+1, 6)$-dimensional space of the paper's
+Corollary~\texttt{cor:span} after multiplication by $\binom nj$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) is the definition. (2) $\operatorname{diag}(1,\zeta)^{\otimes n}$
+multiplies the amplitude at $x$ by $\zeta^{\abs x}$, and $\zeta^{\abs{x_0
++ Wy}}$ is $i^{c\abs{x_0 + Wy}}$ for $\zeta = i^c$; since $\abs{a + b} =
+\abs a + \abs b - 2\abs{a \wedge b}$, the weight $\abs{x_0 + Wy}$ is a
+nonclassical quadratic function of $y$ modulo $4$, so the product is
+again a stabilizer state on $A$ (it is the image of $s$ under the
+Clifford unitary $S^{c \otimes n}$). For a nonclassical quadratic $q'$ on
+$\F^d$ with alternating form $B$ of rank $\rho'$ and radical $R$,
+$\abs{\sum_y i^{q'(y)}}^2 = \sum_{y, h} i^{q'(y + h) - q'(y)} = \sum_h
+i^{q'(h) - q'(0)}\sum_y (-1)^{B(y, h)} = 2^d\sum_{h \in R} i^{q'(h) -
+q'(0)}$, and $h \mapsto q'(h) - q'(0)$ is a homomorphism $R \to \Z_4$
+(its second differences are $2B = 0$ on $R$), so the last sum is $\abs R
+= 2^{d - \rho'}$ or $0$. (3) $\Pi\ket x = e_{\abs x}$; the symmetric
+states are the eighteen vectors of the paper's Lemma~\texttt{lem:structure},
+whose amplitudes are functions of the weight, and their span is described
+in Corollary~\texttt{cor:span}.
+\end{proof}
+
+\subsection{The profile rank is one}
+
+\begin{theorem}
+\label{thm:profile-one}
+For all $n \geq 1$ and $0 \leq k \leq n$, $\varpi(n,k) = 1$: the point
+mass $\ket{x}$ with $\abs x = k$ is a stabilizer state with $v = e_k$.
+Restricting the terms to stabilizer states of dimension at least $d$,
+the following is proved.
+\begin{enumerate}
+\item One term suffices whenever a stabilizer state of dimension $d$ has
+profile proportional to $e_k$. This holds for $d \leq \min(k, n - k)$:
+the flat $\{y : y_{2i-1} + y_{2i} = 1 \text{ for } i \leq d\} \times
+\{x'\}$ with $\abs{x'} = k - d$ on the remaining $n - 2d$ qubits lies
+inside $\Lam{n}{k}$, and with trivial phase its profile is $2^d e_k$
+(for $k = 2$ these are the flats inside $\Lam{n}{2}$ of
+algebraic\_route.tex, Lemma~4.4). It also holds for $d = 2$ and every
+interior $1 \leq k \leq n - 1$ when $n \geq 3$: the state $\ket{x}
+\otimes (\ket{100} + \ket{010} + \ket{101} - \ket{011})$ with $\abs x = k
+- 1$ on $n - 3$ qubits (for $k \leq n - 2$; apply $X^{\otimes n}$ for $k
+\geq 2$) is a flat of dimension $2$ whose weight-$2$ amplitudes cancel,
+with profile $2e_k$.
+\item Two terms suffice for dimension $d$ whenever some stabilizer state
+$s$ of dimension $d - 1$ on $n - 1$ qubits has profile $c\, e_k$: the
+states $s \otimes (\ket 0 \pm \ket 1)$ have dimension $d$ and profiles
+$c(e_k \pm e_{k+1})$.
+\item Four terms suffice for $d \leq 3$ when $k \leq n - d$: the states
+$\ket x \otimes \phi_{i^c}^{\otimes d}$, $c \in \Z_4$, with $\abs x = k$
+on $n - d$ qubits, have profiles $\sum_{j \leq d}\binom dj i^{cj}
+e_{k+j}$, and $\frac14\sum_c i^{cj} = [j \equiv 0 \pmod 4]$ leaves
+$e_k$ alone when $d \leq 3$.
+\item For $d = n$ (full support) and $1 \leq k \leq n-1$ at least two
+terms are needed, since a full-support profile has $v(0) = s(0^n) \neq
+0$; exactly two suffice for $n \leq 5$ (computed).
+\end{enumerate}
+The exact restricted values for $n \leq 5$ are in Table~\ref{tab:profranks}.
+\end{theorem}
+
+\begin{proof}
+$\Pi\ket x = e_{\abs x}$ and $\Pi$ is linear; tensor products of
+stabilizer states are stabilizer states, and the profile of $\ket x
+\otimes t$ is $v_t$ shifted by $\abs x$. (1) Each equation $y_{2i-1} +
+y_{2i} = 1$ puts exactly one $1$ on the pair, so every point of the flat
+has weight $d + (k - d) = k$; the flat is nonempty and of dimension $d$
+when $2d \leq n$ and $0 \leq k - d \leq n - 2d$, which is $d \leq
+\min(k, n-k)$. The three-qubit vector is the plane $\{y : y_1 + y_2 =
+1\}$ with phase $(-1)^{y_2 y_3}$, a stabilizer state; its weight-$1$
+points $100, 010$ carry $+1, +1$ and its weight-$2$ points $101, 011$
+carry $+1, -1$. (2) $\ket 0 \pm \ket 1$ are stabilizer states of
+dimension $1$ with profiles $e_0 \pm e_1$. (3) The profile of
+$\phi_z^{\otimes d}$ is $\sum_j \binom dj z^j e_j$, and for $0 \leq j
+\leq 3$ the only $j \equiv 0 \pmod 4$ is $j = 0$. (4) A full-support
+state has $s(0^n) \in \{\pm 1, \pm i\}$, so its profile is not
+proportional to $e_k$ for $k \geq 1$; the value $2$ for $n \leq 5$ is
+Table~\ref{tab:profranks}.
+\end{proof}
+
+\begin{open}
+\label{open:restricted}
+Is the least number of stabilizer states of dimension at least $d$
+whose profiles span $e_k$ at most $2$ for every $d \leq n - 1$ and every
+interior $k$? Table~\ref{tab:profranks} says yes for $n \leq 5$;
+Theorem~\ref{thm:profile-one} proves it only in the listed ranges. The
+question has no bearing on $\chi$: any answer is $O(1)$.
+\end{open}
+
+\begin{theorem}[block symmetrization certifies at most a constant at a
+fixed layer]
+\label{thm:block}
+Let $[n] = U_1 \sqcup \dots \sqcup U_m$ with $\abs{U_b} = n_b$, let
+$\Pi_{\mathbf U}\colon \C^{2^n} \to \bigotimes_b \C^{n_b + 1}$ be the
+block profile $(\Pi_{\mathbf U} t)(j_1, \dots, j_m) = \sum_{x :\, \abs{x
+\cap U_b} = j_b\ \forall b} t(x)$, and let $\varpi_{\mathbf U}(n,k)$ be
+the least number of stabilizer states $s_i$ with $\Pi_{\mathbf U}
+\del{n}{k} \in \operatorname{span}(\Pi_{\mathbf U}s_i)$. Then
+\[
+    \varpi_{\mathbf U}(n,k) \leq \chi(D(n,k)),
+    \qquad
+    \varpi_{\mathbf U}(n,k) \leq \abs{\{(j_1, \dots, j_m) : 0 \leq j_b
+    \leq n_b,\ \textstyle\sum_b j_b = k\}} \leq \binom{m + k - 1}{k},
+\]
+with equality $\varpi_{\mathbf U} = \chi$ when all blocks are singletons
+and $\varpi_{\mathbf U} = 1$ when $m = 1$. In particular no
+symmetrization over a Young subgroup with $m = o(n^{2/k})$ blocks can
+certify $\chi(D(n,k)) = \Omega(n^2)$, and for $k = 2$ a quadratic bound
+by this method needs $m = \Omega(n)$ blocks, that is, blocks of bounded
+average size; for such blocks $\Pi_{\mathbf U}$ is the tensor product of
+the block symmetrizers, and bounding $\varpi_{\mathbf U}$ from below is a
+coarse-grained form of the original problem for which this note offers
+no tool.
+\end{theorem}
+
+\begin{proof}
+Applying the linear map $\Pi_{\mathbf U}$ to a decomposition $\del{n}{k}
+= \sum c_i s_i$ gives $\Pi_{\mathbf U}\del{n}{k} = \sum_i c_i
+\Pi_{\mathbf U} s_i$, which is the first inequality. For the second,
+$\Pi_{\mathbf U}\ket x = e_{(\abs{x \cap U_1}, \dots, \abs{x \cap U_m})}$
+and $\Pi_{\mathbf U}\del{n}{k} = \sum_{\mathbf j} \prod_b \binom{n_b}{j_b}
+e_{\mathbf j}$ over the tuples with $\sum_b j_b = k$, so one point mass per
+tuple suffices; the number of tuples is at most the number of weak
+compositions of $k$ into $m$ parts. When all blocks are singletons
+$\Pi_{\mathbf U}$ is the identity, and when $m = 1$ it is $\Pi$ and
+Theorem~\ref{thm:profile-one} applies. The count $\binom{m+k-1}{k} =
+O(m^k)$ is $o(n^2)$ when $m = o(n^{2/k})$.
+\end{proof}
+
+\begin{remark}[weighted profile identities]
+The profile identity $\binom nk e_k = \sum_i c_i v_{s_i}$ does carry
+information about the coefficients: at every weight $j \neq k$ the
+Gaussian integers $v_{s_i}(j)$ satisfy $\sum_i c_i v_{s_i}(j) = 0$, and
+at $j = k$ they sum to $\binom nk$. Any lower bound extracted from these
+$n + 1$ scalar equations alone is bounded by the number of equations that
+are linearly independent on the span of the $v_{s_i}$, which is at most
+$n + 1$, and the point-mass decomposition shows that the equations
+impose nothing on a decomposition beyond membership of $e_k$ in the
+span. This is the same collapse as Proposition~4.2 of
+algebraic\_route.tex, now with the block refinement quantified by
+Theorem~\ref{thm:block}.
+\end{remark}
+
+\subsection{Numerical data for \texorpdfstring{$n \leq 5$}{n <= 5}}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}rrrl@{}}
+\toprule
+$n$ & states & distinct profiles ($d = 0, \dots, n$) & total \\
+\midrule
+2 & 60 & $3, 16, 18$ & 35 \\
+3 & 1\,080 & $4, 27, 108, 96$ & 227 \\
+4 & 36\,720 & $5, 59, 329, 837, 645$ & 1\,764 \\
+5 & 2\,423\,520 & $6, 91, 788, 3\,795, 8\,400, 5\,572$ & 17\,670 \\
+\bottomrule
+\end{tabular}
+\caption{Distinct profiles of stabilizer states, $n \leq 5$ (profiles
+counted as vectors in $\Z[i]^{n+1}$, not up to scalar).}
+\label{tab:profiles}
+\end{table}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}rrl@{}}
+\toprule
+$n$ & $k$ & least number spanning $e_k$, terms of dimension $\geq d$,
+$d = 0, \dots, n$ \\
+\midrule
+3 & 0, 3 & $1, 2, 2, 3$ \\
+3 & 1, 2 & $1, 1, 1, 2$ \\
+4 & 0, 4 & $1, 2, 2, {>}2, {>}2$ \\
+4 & 1, 2, 3 & $1, 1, 1, 1, 2$ \\
+5 & 0, 5 & $1, 2, 2, 2, 2, {>}2$ \\
+5 & 1, 2, 3, 4 & $1, 1, 1, 1, 1, 2$ \\
+\bottomrule
+\end{tabular}
+\caption{Restricted profile ranks: the least number of stabilizer
+states of dimension at least $d$ whose profiles span $e_k$. An entry $1$
+at $d \geq 1$ is a single flat of positive dimension whose off-layer
+amplitudes cancel weight by weight, as in Theorem~\ref{thm:profile-one}(2).
+Entries ${>}2$ were not resolved further.}
+\label{tab:profranks}
+\end{table}
+
+The first table is the size of the dictionary; the second is
+Theorem~\ref{thm:profile-one} made quantitative for $n \leq 5$: under
+every dimension restriction the profile rank of an interior $e_k$ is at
+most $2$ in the computed range, and it is $1$ unless the terms are
+forced to have full support, in which case it is $2$ for interior $k$
+(the general statement is Open~\ref{open:restricted}). The profile rank
+never reaches the
+stabilizer rank $\chi(D(n,k)) \in \{2, 3\}$ of the paper's table except
+through the full-support restriction at the cells with $\chi = 2$, and
+Theorem~\ref{thm:block} shows that no refinement by symmetrization can
+change this as $n$ grows.
+
+\section{Verdict}
+\label{sec:verdict}
+
+\paragraph{What is proved about $\chi(D(n,k))$.} Nothing superlinear,
+at any layer, for any class of decompositions. The one implication Route
+A yields is Theorem~\ref{thm:pi-integral}(1): a decomposition of
+$\del{n}{k}$ whose coefficients are $\pi$-integral has at least
+$\rhotwo(\del{n}{k})$ terms. Two facts make this weaker than it looks.
+First, minimal decompositions need not be $\pi$-integral, and at the five
+cells $(5,2), (6,2), (5,3), (6,3), (7,3)$ none is
+(Theorem~\ref{thm:pi-integral}(3)); the $\F$ bound
+is therefore not a bound on $\chi$. Second, the quantity it bounds by,
+$\rhotwo(\del{n}{2})$, has the exact values $2, 2, 3, 4$ at $n = 3, \dots,
+6$ and lies in
+$\{6, 7\}$ at $n = 7$; its order of growth is open
+(Open~\ref{open:growth}), so even the restricted bound is not known to
+be superlinear, although the data and the bipartite values of
+Table~\ref{tab:kappa} point to quadratic growth with constant about
+$1/8$. If $\rhotwo(\del{n}{2}) = \Omega(n^2)$ were proved, the precise
+consequence would be: every decomposition of $D(n,2)$ whose
+coefficients are, up to a common scalar, units and integers of $\Z[i]$
+has $\Omega(n^2)$ terms; and by Theorem~\ref{thm:pi-integral}(3) this
+class does not contain the minimal decompositions in general.
+
+\paragraph{What is proved about $\rhotwo$.} The transport to a parity
+class (Proposition~\ref{prop:parity}); the structure theorem for the
+edges of a flat, with the sharp edge count $\mu(d)$ and the covering
+inequality (Theorem~\ref{thm:edges}); the forbidden unit directions in
+optimal decompositions and the multiplicity bounds for other directions
+(Proposition~\ref{prop:directions}); the Möbius form of the problem
+(Proposition~\ref{prop:mobius}); the quadratic-form construction, sharp
+at $n = 5, 6$ (Proposition~\ref{prop:quadconstr}); the reduction of the
+growth question to the bipartite constant $\kappa$
+(Proposition~\ref{prop:recur}); and the exact values of
+Tables~\ref{tab:rho2} and~\ref{tab:kappa}.
+
+\paragraph{What is proved about profiles.} The MacWilliams identity for
+phased weight enumerators and the Gauss-sum values
+(Propositions~\ref{prop:macwilliams} and~\ref{prop:profile-structure});
+the profile rank of every $e_k$ is $1$ (Theorem~\ref{thm:profile-one});
+every block symmetrization with $m$ blocks certifies at most $\binom{m +
+k - 1}{k}$ (Theorem~\ref{thm:block}). Route B cannot give a superlinear
+bound at a fixed layer, and this is a theorem, not an obstruction to a
+particular argument.
+
+\paragraph{Open.} Open~\ref{open:growth}: the order of growth of
+$\rhotwo(\del{n}{2})$, equivalently of the bipartite constant
+$\kappa(a,a)$. Whatever the answer, it bounds $\chi$ only on the
+$\pi$-integral class.
+
+\appendix
+\section{Scripts}
+\label{app:scripts}
+
+\texttt{proofs/f2\_flatrank\_sat.py} is the SAT encoder and verifier
+(each satisfying assignment is decoded to explicit flats and the parity
+identity is re-checked point by point in Python before it is reported);
+\texttt{proofs/f2\_flatrank\_targets.py} builds the targets of
+Tables~\ref{tab:rho2} and~\ref{tab:kappa} and of Proposition~\ref{prop:k3}
+and runs the
+encoder for a range of $r$; \texttt{proofs/profiles\_check.py} enumerates
+all stabilizer states for $n \leq 5$, their profiles, and the restricted
+profile ranks of Table~\ref{tab:profiles}. All runs were made at
+\texttt{nice 19}, one at a time, each under the fifteen-minute cap; the
+solver times are recorded in \texttt{proofs/f2\_flatrank\_runs.log}.
+
+\end{document}

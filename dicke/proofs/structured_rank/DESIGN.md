@@ -1,0 +1,350 @@
+# Structured rank of W_a (x) W_b: design, counts, costs
+
+Status: 2026-10-01. Private. Companion to `structured_rank.tex` (statements and proofs)
+and `README.md` (code map). Numbers marked TBD depend on runs still pending on the pod
+(the chain's list comparison and the six-qubit timing); see the "Records" section.
+
+## 1. Definition and what is proved
+
+psi_{a,b} = W_a (x) W_b is the indicator of the strings of bidegree (1,1) on L u R,
+n = a + b qubits. Its Pauli symmetry group is {I, Z_L, Z_R, Z_L Z_R} with Z_L psi =
+Z_R psi = -psi (Note 6e). The structured dictionary is
+
+    D(a,b) = { stabilizer states s on n qubits : Z_L s = -s, Z_R s = -s },
+
+the stabilizer states supported on (odd, odd) strings, up to scalars. The structured
+rank is the rank of psi_{a,b} over D(a,b).
+
+Proved (structured_rank.tex, Theorem 1 and Propositions 2 and 3):
+
+- Every term of every optimal decomposition of psi_{a,b} lies in D(a,b); of the four
+  eigenvalue patterns of (Z_L, Z_R) only (-1,-1) occurs. The argument is Note 6e,
+  Lemma 1 (symmetries pass to the terms) plus the vanishing of the restriction of psi
+  to the other three parity classes and the independence of the terms. Minimality
+  alone does not suffice: |11> = (|00> + |11>) - |00> is a minimal decomposition of
+  psi_{1,1} whose first term is not a Z_L eigenvector.
+- Hence chi(psi_{a,b}) = rank over D(a,b): structured rank is the true rank computed
+  over a smaller dictionary, a proved pruning.
+- The parity compression U_a (x) U_b (CNOTs of every qubit of a block into its first
+  qubit) maps D(a,b) bijectively onto the full dictionary on a + b - 2 qubits and
+  psi_{a,b} to |11> (x) g_{a-1} (x) g_{b-1}. So |D(a,b)| = N_{a+b-2}, and the
+  structured rank is chi(g_{a-1} (x) g_{b-1}), the quantity the project already
+  computes in Note 6e and proofs/gamma_3b_exact.tex. The Pauli symmetries prune the
+  dictionary by exactly the factor 4 (2^{n-1} + 1)(2^n + 1) and by nothing more; the
+  remaining Clifford symmetries (S_a x S_b, S^{(x)a}, K_a, side swap) permute
+  decompositions and fix no term (Note 6h), so no further per-term restriction comes
+  from symmetry.
+- Slices along a qubit of L map D(a,b) into D(a-1,b) u {0} (slice x_p = 0) and into
+  X_i D(a-1,b) u {0} (slice x_p = 1); in the compressed picture, slices of stabilizer
+  states are stabilizer states, so every level of a slice-and-lift recursion stays in
+  a structured dictionary automatically.
+
+Not proved, and not used in any exclusion (heuristic restrictions, kept apart): a
+bound on the dimension of a term, on its support off the layer, or on its separability
+structure. A computation over a heuristically restricted dictionary can only find
+decompositions (upper bounds); it cannot exclude a rank. None was run.
+
+Verification of the lemma on the stored decompositions (`verify_lemma.py`,
+`results/lemma_checks.json`): every term of the two optimal decompositions of psi_{3,3}
+(census of g_2 (x) g_2, and ww_3_3_r3_seed1.npz), of the stored optimal decomposition
+of psi_{4,4} (ww_4_4_r4_seed1.npz), and also of the stored non-optimal decompositions
+at (3,6), (4,6), (5,5), is a stabilizer vector supported on (odd, odd) strings, a
+(-1,-1) eigenvector of (Z_L, Z_R), has even weight on each side for every X-part of its
+Lagrangian, and compresses to a stabilizer vector; the compressed terms sum to
+g_{a-1} (x) g_{b-1} with the exact coefficients. The stored (3,4) list did not exist
+before this work; the complete list of optimal decompositions of psi_{3,4} produced here
+(Section 4) is checked the same way (`analyze.py`, all terms in D(3,4)).
+
+## 2. Counts
+
+| cell  | D(a,b) = N_{a+b-2} | full N_{a+b}       | ratio      | orbits under S_a x S_b          |
+|-------|-------------------:|-------------------:|-----------:|--------------------------------:|
+| (3,3) | 36,720             | 315,057,600        | 8,580      | 1,763 (Burnside, exact)         |
+| (3,4) | 2,423,520          | 81,284,860,800     | 33,540     | 26,370 (Burnside, exact)        |
+| (4,4) | 315,057,600        | 4.18e13            | 132,612    | 747,572 (Burnside, exact)       |
+| (3,5) | 315,057,600        | 4.18e13            | 132,612    | 612,898 (Burnside, exact)       |
+| (4,5) | 81,284,860,800     | 4.29e16            | 527,364    | >= 2.82e7 (= D / 2880)          |
+| (3,6) | 81,284,860,800     | 4.29e16            | 527,364    | >= 1.88e7 (= D / 4320)          |
+| (5,5) | 4.18e13            | 8.79e19            | 2,103,300  | >= 2.90e9 (= D / 14400)         |
+| (5,6) | 4.29e16            | 3.60e23            | 8,400,900  | >= 4.96e11                      |
+| (6,6) | 8.79e19            | 2.95e27            | 33,579,012 | >= 1.69e14                      |
+
+Ratio = 4 (2^{n-1} + 1)(2^n + 1). The Pauli symmetries act trivially on D(a,b), so the
+orbits under S_a x S_b x (Pauli symmetries) are the S_a x S_b orbits. Orbit counts are
+by Burnside's lemma, with the fixed states of each conjugacy class (cycle-type pair)
+counted exactly in a streaming pass over the compressed dictionary (`orbits.py`); the
+lower bounds are |D| / |S_a x S_b|. Brute-force checks of |D(a,b)| by filtering the
+full dictionary for (odd, odd) support: (2,2) 60 = N_2, (2,3) and (3,2) 1,080 = N_3 (four
+and five qubits, `verify_lemma.py`), (3,3) 36,720 = N_4 (six qubits, `orbits.py 4 4
+--check33`, streaming over all 315,057,600 six-qubit states).
+
+## 3. Architecture
+
+Everything runs in the compressed picture on m = a + b - 2 qubits (g3b conventions:
+`gg_A_B` = g_A on the low A qubits, g_B on the high B qubits), which is the structured
+dictionary by Proposition 2. Decompositions are stored as normalized Gaussian-integer
+terms with exact Q(i) coefficients; every lifted term passes the direct stabilizer test
+(flat support, equal moduli, Z_4-quadratic phase); sums are checked exactly; records
+carry sha256.
+
+### 3.1 All-visible lift (equal ranks along the slice)
+
+If gamma(a-1,b) = gamma(a,b) = r, every r-term decomposition of gg_{a-1}_{b-1} restricts
+along a qubit of the g_{a-1} factor to an optimal decomposition of gg_{a-2}_{b-1}
+(Note 5, Lemma 4, item 4), and the other slice of each term is 0 or mu P (base slice):
+1 + 4 2^{m-1} options per term. `avlift.py` lifts the complete base list by meet in the
+middle on exact integer keys (terms scaled by the common denominator of the exact
+coefficients). Cost per base decomposition: two tables of (1 + 4 2^{m-1})^{r/2} keys.
+Measured: r = 4, m - 1 = 4 (65 lifts): 65^4 = 1.8e7 patterns in < 0.1 s; m - 1 = 5
+(129 lifts): 129^4 = 2.8e8 patterns in about 0.1 s; m - 1 = 6 (257 lifts): 257^4 =
+4.4e9 patterns, 0.58 s (pilot). Controls: planted lifts of listed decompositions are
+recovered; the stored (4,4) decomposition is recovered from its base slice.
+
+Cells reachable by all-visible lifts alone from the (3,4) list: (4,4) (rank 4 = 4), and
+the rank-4 decision at (4,5) (a four-term decomposition of gg_3_4 would restrict to the
+rank-4 list of gg_3_3). The pilot (Section 4) is exactly this chain.
+
+### 3.2 One-up lift (rank increases by one along the slice)
+
+If chi(base) = r - 1, Proposition 4 of the note gives the trichotomy for an r-term
+decomposition: (A) one invisible term (base slices form an optimal decomposition of the
+base plus a term |1> (x) v with v = phi_1 - sum c_j v_j a ray); (B2) all base slices
+nonzero spanning r - 1 dimensions (an optimal decomposition plus a ray in its span; one
+free coefficient, pinned by the proportionality of two lift sums); (B1) all base slices
+nonzero and independent (a minimal non-optimal r-term decomposition of the base).
+`oneup.py` implements (A) and (B2) from the complete optimal list of the base and (B1)
+from AllDec(base, r). (A) and (B2) are cheap (65^3 patterns per base decomposition at
+m - 1 = 4; (B2) also scans the dictionary for rays in the span of each optimal
+decomposition). (B1) is the cost.
+
+The product decomposition (t_1 + t_2) (x) (t'_1 + t'_2) of psi_{3,4} is of type (B1)
+along every qubit of R, so (B1) is the generic case for product-like decompositions,
+not a corner case.
+
+### 3.3 AllDec: all minimal r-term decompositions, by the item method
+
+AllDec(phi, r) is the item method of Note 6e one level up (g3b.py for r = 4, optimal):
+for each Hermitian Pauli Q with nonzero X-part and each sign (I(m) = 2 (2^m - 1) 2^m
+items on m qubits, reduced to orbit representatives under the block permutations), the
+killed term is recovered from the fibers of the survivors' projections, which span
+v = Pi phi. With S' the survivors of nonzero net coefficient and K' the rest, the
+branches are indexed by (|S'|, dim span S', chi(v)):
+
+| chi(v)  | branch                                              | primitive                         | status            |
+|---------|-----------------------------------------------------|-----------------------------------|-------------------|
+| r - 1   | r-1 independent survivors                            | AllDec_opt(v, r-1), fibers, ray test | g3b regular     |
+| r - 2   | r-2 independent survivors, residual rank <= 2       | enumerate_rank2 after the rank-2 filter | g3b degenerate |
+| r - 2   | r-1 survivors spanning r-2 dims (incl. repeats)     | two-term decs of v, rays in a 2-span, one-parameter lemma | g3b degenerate |
+| r - 3   | r-3 independent survivors, residual rank <= 3       | enumerate_rank3_all on the residual | easy, not written |
+| r - 3   | r-2 survivors, one parameter, residual rank <= 2    | one-parameter rank-2 (P1)         | not written       |
+| r - 3   | r-1 survivors, two parameters, residual a ray       | two-parameter ray lemma (P2)      | not written       |
+
+At excess e = r - chi(phi) the branches needed are those with chi(v) >= r - 1 - e - (how
+far the item projects down). The precheck classes decide which are needed for a given
+target: gg_2_2 (rank 3) has chi(Pi phi) in {3, 2} for all 480 items (432 and 48), so
+AllDec(gg_2_2, 4) needs only g3b's regular and degenerate paths, with the single change
+that a pair residual may itself be a ray (phi has rank 3), whose two-term decompositions
+are then enumerated too (`alldec.py`). gg_2_3 (rank 4) has chi(Pi phi) in {3, 2} (1922
+and 62 items), so AllDec(gg_2_3, 5) needs P1 and P2 at 62 items.
+
+Unit cost: the rank-3 enumerator C_3(m) (enumerate_rank3_all: 2 I(m) projections, each
+with a two-term enumeration over all 4^m Paulis, fibers, one-parameter candidates;
+about 4 x 16^m dictionary lookups). Its cost and output depend strongly on the excess
+of its input: on the rank-3 vector g_2 (x) g_2 it returns the 2 optimal decompositions
+in 3.4 s, while on the rank-2 projection v = Pi phi of the degenerate item 1 of gg_2_2 it
+returns 11,080 independent three-term decompositions (5,206 two-term enumerations, 540 s
+on the laptop; profile: 370 s in enumerate_rank3_all, 110 s in the fiber lifts of the
+triples, the rest in the pair and one-parameter branches), and the item yields 9,206
+four-term decompositions. The number of minimal non-optimal decompositions, not the
+dictionary, is what grows with the excess. About two thirds of the time is Python-level
+per-vector key hashing (normalize_codes called once per vector); vectorizing it would
+gain a factor 2 to 3, no more.
+
+### 3.4 Symmetry
+
+Items are reduced to orbit representatives under the block permutations of the
+compressed qubits (S_{a-1} x S_{b-1}: 376 of 1,984 at gg_2_3, 182 of 480 at gg_2_2).
+The full S_a x S_b acts on the compressed picture by Cliffords (the permutations
+moving the parity qubit become CNOT circuits) and also permutes items and
+decompositions (Note 6h, Theorem 1). In the uncompressed picture an item is a class
+of (u, v, eps) with u of even weight on each side modulo (u, v, eps) ~ (u, v + 1_L,
+-eps) ~ (u, v + 1_R, -eps), on which S_a x S_b acts by permuting bits; the orbit
+counts (`item_orbits.py`) are
+
+| cell  | items  | orbits, block permutations (g3b) | orbits, full S_a x S_b | saving |
+|-------|-------:|---------------------------------:|-----------------------:|-------:|
+| (3,3) | 480    | 182                              | 42                     | 4.3    |
+| (3,4) | 1,984  | 376                              | 85                     | 4.4    |
+| (4,4) | 8,064  | 768                              | 172                    | 4.5    |
+| (3,5) | 8,064  | 670                              | 128                    | 5.2    |
+| (4,5) | 32,512 | 1,360                            | 251                    | 5.4    |
+
+Not implemented (it needs the compressed Clifford action to map the found
+decompositions back across the orbit); listed as an available saving of a factor 4 to 5
+on the top level of every item phase. Inside a sub-item (AllDec of a projected vector)
+no symmetry is available.
+
+## 4. Runs, measurements, and results
+
+Unit timings (laptop = M-series at nice 19, one process; pod = 32 vCPU at nice 19 under
+a 29-worker load from the gamma(3,5) chain, so pod times are 2 to 3 times laptop times):
+
+| sub-task                                             | m | time           | source                     |
+|------------------------------------------------------|---|----------------|----------------------------|
+| C_3(4): enumerate_rank3_all(g_2 (x) g_2)             | 4 | 3.4 s laptop   | this work                  |
+| C_3(5): rank-3 search of g_2 (x) g_3, all items       | 5 | about 50 s laptop | w_product_additive_data/gg_2_3.log |
+| rank-4 item, excess 0 (gg_2_3), regular (class 3)    | 5 | 82-2,467 s pod, median 125 s; 401 four-term records per item on average | chain item records (first 281) |
+| rank-4 item, excess 0 (gg_2_3), degenerate (class 2) | 5 | pending (the chain's 19 OOM-killed items are rerunning; none finished at the time of writing) | chain item records |
+| rank-4 item, excess 1 (gg_2_2), regular, 360 decs    | 4 | 4.7 s laptop, 12.7 s pod | alldec4 items     |
+| rank-4 item, excess 1 (gg_2_2), degenerate (class 2), about 9,200 decs each | 4 | 490 s laptop; 1,086 s median, 1,540 s max pod (first 4 of 24) | alldec4 items |
+| AllDec(gg_2_2, 4): 182 representatives, 16,080 decompositions | 4 | 5.88 pod CPU-h (items 8 s to 2,545 s, median 26 s) | results/alldec4_gg_2_2.json |
+| one-up lift gg_2_2 -> gg_2_3, cases A + B2           | 4 | 26 s laptop    | results/oneup_gg_2_3.json  |
+| one-up lift, case B1 (lift of 16,080 AllDec decompositions, 2.9e11 patterns) | 4 | 741 s pod | results/oneup_gg_2_3.json |
+| all-visible lift per base decomposition, 129 lifts (11,208 decs of gg_2_3 -> gg_3_3) | 5 | 0.44 s pod | avlift_oneup_gg_3_3 |
+| all-visible lift per base decomposition, 257 lifts (gg_3_3 -> gg_3_4) | 6 | 0.64 s pod | avlift_oneup_gg_3_4 shards |
+| C_3(6): enumerate_rank3_all on a six-qubit projection | 6 | pending (phase 2, after the chain) | results/time_rank3_6q_*.json |
+| Burnside pass over the dictionary                    | 5 | 4 s laptop     | orbits_3_4                 |
+| Burnside pass over the dictionary (25 and 21 classes) | 6 | 4,837 s and 3,401 s pod | orbits_4_4, orbits_3_5 |
+
+Results:
+
+- Complete list of optimal decompositions of psi_{3,4}: 11,208 decompositions, 483 orbits
+  under S_3 x S_4 (orbit sizes from 1 to 144). Obtained by the one-up lift from psi_{3,3}
+  (`oneup_gg_2_3.json`, sha256 7394285d29dec952): case A gives 114, case B2 gives 0 (the
+  only rays in the span of either optimal decomposition of the base are its three terms),
+  case B1 gives 11,094 from the 16,080 minimal four-term decompositions of g_2 (x) g_2
+  (`alldec4_gg_2_2.json`, sha256 89c0e3c8fd75ef11; 182 representatives, 158 regular and 24
+  degenerate, 0 refused, 295,882 records before the group, 5.88 pod CPU-h, three seeded
+  re-runs match). The chain's independent item-method list is compared by phase 2 when it
+  lands (`compare_gg_2_3.log`). Every term lies in D(3,4) (analyze.py). Term dimensions are
+  at most 5; 7,224 decompositions have terms on all four bidegree classes (1,1), (1,3),
+  (3,1), (3,3), 3,471 on two, 432 on three, and 81 are supported on the layer alone.
+  Separability (`analysis_psi34.json`, sha256 83ae8488e970a90b): (drop L, drop R) =
+  (2,2) for 7,114 decompositions, (1,2) for 3,370, (2,1) for 532, (1,1) for 192; the
+  largest c is 2/3 for 10,484, 1/2 for 532, and 1/3 for 192. So every optimal
+  decomposition of psi_{3,4} is 1/3-separable and 192 of them are not c-separable for any
+  c > 1/3: the value 1/3 of quadratic_weight2.tex is tight at (3,4) over the complete list.
+  For 30 decompositions the drop (L) exceeds the number of annihilated terms (a projection
+  merges terms without killing them), which did not occur on the five stored
+  decompositions.
+- Complete list of optimal decompositions of psi_{4,4}: 39,453 decompositions, obtained by
+  the all-visible lift of the 11,208 decompositions of psi_{3,4} along a qubit of L
+  (3.10e12 lift patterns by meet in the middle on exact Gaussian-integer keys, 4,946 s on
+  one pod core; `avlift_oneup_gg_3_3.json`, sha256 3749f9214c3bec7f). Controls
+  (`logs/avlift_oneup_controls.log`): the stored optimal decomposition of psi_{4,4}
+  (ww_4_4_r4_seed1.npz) restricts to a member of the (3,4) list and is one of the four
+  lifts of that member; three planted lifts at each of the two levels (129 and 257 lifts
+  per term) are recovered. Orbits under S_4 x S_4 and separability drops
+  (`analysis_psi44.json`, sha256 e916ffceb34087b2): 597 orbits (sizes 1 to 288; no orbit is
+  regular, so every optimal decomposition has a nontrivial stabilizer in S_4 x S_4). Every
+  term lies in D(4,4); term dimensions are at most 6; 37,296 decompositions have terms on
+  all four bidegree classes, 2,112 on two, and 45 are supported on the layer alone.
+  Separability: (drop L, drop R) = (2,2) for 35,785 decompositions and (2,1) or (1,2) for
+  1,834 each; the drop equals the number of annihilated terms in every case; the largest c
+  is exactly 1/2 for all 39,453. So every optimal decomposition of psi_{4,4} is
+  1/2-separable and none is c-separable for c > 1/2. Over the three cells with complete
+  lists the uniform value is min = 1/3, attained at (3,3) (both decompositions) and at
+  (3,4) (192 of 11,208).
+- gamma(4,5) >= 5, hence gamma(4,5) in {5, 6}: the lift of the 39,453 optimal
+  decompositions of psi_{4,4} along a qubit of R (257 lifts per term, 4.36e9 patterns per
+  base decomposition, 1.72e14 in all, exact Gaussian-integer meet in the middle, two shards,
+  22,169 s = 6.2 pod CPU-h) solves no slice equation. Record `avlift_oneup_gg_3_4.json`
+  (sha256 12cfd0fb9a68ef50; shard records `avlift_oneup_gg_3_4_shard_{0,1}_of_2.json`,
+  merged with every decomposition re-verified), decision line `CERTIFIED chi(gg_3_4) >= 5`
+  in `logs/avlift_oneup_gg_3_4.log`. Controls as above (stored (4,4) decomposition and six
+  planted lifts recovered). The phase-2 script repeats the comparison with the chain's list
+  and the two lifts from that list when the chain's rerun aggregate lands
+  (`compare_gg_2_3.log`, `avlift_gg_3_3.json`, `avlift_gg_3_4.json`), and then measures C_3(6).
+
+- gamma(3,5) = 5 and gamma(3,6) = 5 (run 2026-10-02, on request, from the one-up list
+  instead of waiting a day for the chain's degenerate items): the all-visible lift of the
+  11,208 optimal decompositions of psi_{3,4} to psi_{3,5} along the top qubit of g_4 (129
+  lifts per term, 3.10e12 patterns, two shards, 1,260 s = 0.35 pod CPU-h, three planted
+  lifts recovered) solves no slice equation, so gamma(3,5) >= 5; record
+  `avlift_oneup_gg_2_4.json` (sha256 6d2f7b8b56a388ef; shards 0c2ae0e5e9d86dcd and the
+  second shard record), decision line `CERTIFIED chi(gg_2_4) >= 5` in
+  `logs/avlift_oneup_gg_2_4.log`, driver `pod_g35.sh`, log `logs/sr_g35.log`. The stored
+  five-term decomposition of psi_{3,6} (ww_3_6_r5_seed1.npz, exact identity re-verified in
+  lemma_checks.json) gives gamma(3,6) <= 5 and, by restriction, gamma(3,5) <= 5; so
+  gamma(3,5) = 5. For gamma(3,6): a four-term decomposition of psi_{3,6} restricts along a
+  qubit of R to at most four stabilizer rays spanning psi_{3,5}, impossible since
+  gamma(3,5) = 5; so gamma(3,6) = 5 (Note 6e, Problem 1, settled). No lift to psi_{3,6}
+  was needed. Both values rest on the completeness of the one-up list (the trichotomy,
+  the all-visible lemma, and AllDec(g_2 x g_2, 4) by the item method at excess one);
+  the chain's independent list is the cross-check, compared by phase 2 when it lands.
+  Consistency: the conjecture gamma >= ab/4 predicts >= 4 at (3,5) and >= 5 at (3,6);
+  monotonicity gamma(4,5) >= gamma(3,5) = 5 agrees with the (4,5) exclusion above.
+
+## 5. Cost model and estimates
+
+Notation: I(m) = 2 (2^m - 1) 2^m items on m qubits (480, 1,984, 8,064, 32,512 for
+m = 4, 5, 6, 7); reps(m) the orbit representatives (182, 376, about 250 to 700, about
+1,000 to 3,000); C_3(m) the rank-3 enumerator (3.4 s, 50 s, predicted 600 to 1,000 s at
+m = 6 by the 16^m scaling of lookups with a dictionary of 3.15e8 states, predicted 3e4 to
+1e5 s at m = 7 without a dictionary); L(m) = 1 + 4 2^m lifts per term.
+
+- AllDec_opt(phi, 4) on m qubits ~ reps(m) (C_3(m) + fibers) + degenerate items.
+  Measured at m = 5: the chain, 23 pod CPU-h for its 357 regular representatives, the 19
+  degenerate ones pending.
+- AllDec(phi, 5) on m qubits at excess <= 1 ~ reps(m) x I(m) x C_3(m) (one AllDec of
+  rank 4 per item, no symmetry inside), plus the branches P1, P2 at items with
+  chi(Pi phi) <= 2, plus the lift of the resulting list (count unknown; at m = 4 and
+  rank 4 one degenerate item alone yields 9,206 decompositions).
+- One-up with (B1) from a rank-(r-1) base on m qubits ~ AllDec(base, r) + |AllDec| x
+  (lift of L(m)^{ceil(r/2)} keys).
+
+Cell estimates (CPU-hours; error bars: unit costs within a factor 3, list sizes within a
+factor 10, so the totals are order-of-magnitude):
+
+| exclusion                      | route                                                        | estimate            |
+|--------------------------------|--------------------------------------------------------------|---------------------|
+| (3,5) rank 4 -> gamma(3,5) = gamma(3,6) = 5 (done) | all-visible: (3,4) list -> (3,5)                      | measured: 0.35 CPU-h after the (3,4) list |
+| (4,5) rank 4 -> gamma >= 5 (done) | all-visible: (3,4) list -> (4,4) list -> (4,5)             | measured: 1.4 CPU-h for the (4,4) list, 6.2 CPU-h for the (4,5) lift, after the (3,4) list (6 CPU-h by the one-up route; the chain's item route is at 23 CPU-h for 357 of 376 representatives with the degenerate items pending) |
+| (4,5) rank 5 (gamma(3,5) = 5 is now known) | all-visible from the complete 5-term list of gg_2_4; that list by one-up from gg_2_3 with B1 = AllDec(gg_2_3, 5) at m = 5: 376 x 2,048 x 80 s = 6e7 s, plus P1/P2 at 62 items, plus the lift of 1e5 to 1e7 decompositions at 2 s each | 2e4 (1e4 to 6e4) |
+| (5,5) rank 5 -> gamma >= 6      | by monotonicity if gamma(4,5) = 6 (same cost as the row above); otherwise one-up at m = 7 from a rank-5 base: reps(7) x I(7)^2 x C_3(7) > 1e14 s | > 1e10 |
+| (5,5) rank 6 -> gamma = 7       | needs the complete 6-term list of gg_3_4 (if gamma(4,5) = 6): one-up from (3,5) with B1 = AllDec(gg_2_4, 6) at m = 6: 250 x 8,064^2 x 700 s = 1e13 s | > 1e9 |
+| (5,6), (6,6)                    | rank >= 6 enumerations at m >= 7                             | far beyond          |
+
+The conjecture gamma(a,b) >= ab/4 predicts gamma(4,5) >= 5 and gamma(5,5) = 7. The first
+is the pilot; the second needs the rank-6 exclusion at (5,5), which this architecture
+does not reach at any scale considered below.
+
+### Frontier scale
+
+One node = 64 cores; 1 node-day = 1,536 CPU-h; 10 node-days = 15,360; 100 node-days =
+153,600. Scaling to many nodes is embarrassingly parallel over items and base
+decompositions (independent processes, no communication), so wall time divides by the
+core count and the CPU-hour estimates carry over.
+
+| budget        | cells that fit                                                                                 |
+|---------------|------------------------------------------------------------------------------------------------|
+| 1 node-day    | the complete (3,4) and (4,4) lists and the (4,5) rank-4 decision (all done here, 14 pod CPU-h in total), the (4,4)-list analysis, every other all-visible lift (e.g. (5,5) rank-4 and rank-5 decisions whenever the ranks do not increase along a slice), Burnside orbit counts at m = 6 |
+| 10 node-days  | the complete 5-term list of (3,5) and the (4,5) rank-5 decision (gamma(3,5) = 5 is now known; estimate 13 node-days, inside the error bar); then gamma(5,5) >= gamma(4,5) by monotonicity, and the (5,5) rank-5 decision if gamma(4,5) = 5 (all-visible) |
+| 100 node-days | nothing more with certainty (the (4,5) rank-5 decision is the one item inside the error bar of 10 node-days, and its error bar reaches 40) |
+| not reachable | (5,5) rank 6 (the conjectured value gamma(5,5) = 7), (5,6), (6,6)                              |
+
+What would change the picture: a proved per-term restriction beyond D(a,b) (Problem 1 of
+the note) shrinking AllDec at the rank-increasing slices; or an enumerator of minimal
+non-optimal decompositions that avoids the item recursion (every cost above is a power
+of I(m) times C_3(m)).
+
+## 6. Records
+
+All records live in `results/` with sha256 fields; logs in `results/logs/`.
+
+| record | content | sha256 |
+|--------|---------|--------|
+| lemma_checks.json | per-term checks of the stored decompositions, counts at (2,2), (2,3), (3,2) | c3d5f95246e682be |
+| orbits_3_3.json | Burnside count, 1,763 orbits | 18e47f7bbef14239 |
+| orbits_3_4.json | Burnside count, 26,370 orbits | 4ef4d9a71ba1cc8c |
+| orbits_4_4.json | Burnside count 747,572, plus the six-qubit (odd, odd) filter count 36,720 for (3,3) | 0dfb963027b65613 |
+| orbits_3_5.json | Burnside count 612,898 | b669bd9ffc35579f |
+| alldec4_gg_2_2.json | AllDec(g_2 (x) g_2, 4), complete, 16,080 decompositions | 89c0e3c8fd75ef11 |
+| oneup_gg_2_3.json | one-up list of four-term decompositions of g_2 (x) g_3, complete, 11,208 | 7394285d29dec952 |
+| chain_decompositions_gg_2_3.json | the chain's list (copied by phase 2 when it lands) | pending |
+| avlift_oneup_gg_3_3.json | all 39,453 four-term decompositions of g_3 (x) g_3 = optimal decompositions of psi_{4,4} | 3749f9214c3bec7f |
+| avlift_oneup_gg_3_4.json | four-term decompositions of g_3 (x) g_4: none; gamma(4,5) >= 5 | 12cfd0fb9a68ef50 |
+| avlift_oneup_gg_2_4.json | four-term decompositions of g_2 (x) g_4: none; gamma(3,5) = 5, gamma(3,6) = 5 | 6d2f7b8b56a388ef |
+| analysis_psi34.json | orbits, dimensions, separability drops of the (3,4) list | 83ae8488e970a90b |
+| analysis_psi44.json | the same for the (4,4) list, 597 orbits | e916ffceb34087b2 |
+| time_rank3_6q_gg_3_3_0.json | C_3(6) measurement | TBD |

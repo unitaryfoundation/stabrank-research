@@ -1,0 +1,339 @@
+\input{preamble}
+
+\title{Permutation-symmetric stabilizer states\\
+and the two-term construction}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note classifies the stabilizer states that are
+permutation-symmetric up to phase: on $n \geq 3$ qubits there are
+eighteen of them, their amplitudes depend only on the Hamming weight
+modulo $4$, and the GHZ-type states account for six. It derives the
+criterion for a Dicke state to lie in their span and the two-term
+construction that supplies every explicit upper bound in the exact
+table of Note~5.
+
+\section{Statement}
+
+Notation is that of Note~0. We write $E_n$ for the even-weight code,
+the set of strings of even Hamming weight, a linear subspace of
+$\F_2^n$ of codimension one, and $\ket{+} = \ket{0} + \ket{1}$,
+unnormalized. We use that $\binom{m}{2}$ modulo $2$ depends only on $m$
+modulo $4$.
+
+\begin{theorem}
+\label{thm:structure}
+Let $n \geq 3$ and let $s$ be an $n$-qubit stabilizer state that is
+permutation-symmetric up to phase. Then the support of $s$ is one of
+the six sets $\{0^n\}$, $\{1^n\}$, $\{0^n, 1^n\}$, $E_n$, $\F_2^n
+\setminus E_n$, and $\F_2^n$, and the amplitude $s(x)$ depends only on
+$\abs{x}$. Up to a global scalar, the amplitude on the support is as
+follows.
+\begin{enumerate}
+\item If the support is $\F_2^n$, there are $c \in \integer_4$ and $a
+\in \{0, 1\}$ with
+\begin{equation}
+    \label{eq:sym-amplitude}
+    s(x) = i^{c \abs{x}} (-1)^{a \binom{\abs{x}}{2}}
+\end{equation}
+for every $x$; these are the eight states $K_n^{a} (S^{\otimes n})^{c}
+\ket{+}^{\otimes n}$.
+\item If the support is a parity class, there is $a \in \{0, 1\}$ with
+$s(x) = (-1)^{a \binom{\abs{x}}{2}}$ on the class; these are the four
+restrictions of the states of item 1 to a parity class.
+\item If the support is $\{0^n, 1^n\}$, then $s = \ket{0^n} + i^{c}
+\ket{1^n}$ for some $c \in \integer_4$.
+\item If the support is a point, $s$ is $\ket{0^n}$ or $\ket{1^n}$.
+\end{enumerate}
+Conversely each of these eighteen vectors is a stabilizer state that is
+permutation-symmetric up to phase.
+\end{theorem}
+
+Let $V_n \subseteq \Sym_n$ denote the span of the permutation-symmetric
+stabilizer states. Since the amplitude of a symmetric vector is a
+function $g$ of the weight $m \in \{0, \dots, n\}$, the theorem
+describes $V_n$ as a space of functions on $\{0, \dots, n\}$.
+
+\begin{corollary}
+\label{cor:span}
+Let $n \geq 3$. The space $V_n$ consists of the functions $g$ on $\{0,
+\dots, n\}$ with $g(m) = g(m + 4)$ whenever $1 \leq m < m + 4 \leq n -
+1$, and $\dim V_n = \min(n + 1, 6)$. For $0 < k < n$, the Dicke state
+$\dk{n}{k}$ lies in $V_n$ if and only if every weight $m \in \{0,
+\dots, n\}$ with $m \equiv k$ modulo $4$ and $m \neq k$ lies in $\{0,
+n\}$. When this holds, $\chi(\dk{n}{k}) = 2$ if $k$ is alone in its
+residue class within $\{0, \dots, n\}$, and $\chi(\dk{n}{k}) \leq 3$
+otherwise.
+\end{corollary}
+
+For $\epsilon \in \{0, 1\}$ let $P_{n,\epsilon}$ be the set of strings
+$x \in \F_2^n$ with $\abs{x} \equiv \epsilon$ modulo $2$, and let
+\begin{equation}
+    \label{eq:uv}
+    u_{n,\epsilon} = \sum_{x \in P_{n,\epsilon}} \ket{x},
+    \qquad
+    v_{n,\epsilon} = \sum_{x \in P_{n,\epsilon}} i^{\abs{x}} \ket{x}
+\end{equation}
+be the unnormalized indicator of the parity class and its image under
+$S^{\otimes n}$. Both are stabilizer states by
+Theorem~\ref{thm:structure} (item 2, and item 1 restricted to a class).
+For an integer $k$ we write $u_{n,k}$ and $v_{n,k}$ for the vectors with
+$\epsilon \equiv k$ modulo $2$.
+
+\begin{proposition}
+\label{prop:sym}
+For $0 \leq k \leq n$ the vector $t_{n,k} = (u_{n,k} + (-i)^k
+v_{n,k})/2$ is the indicator of the strings whose weight is congruent
+to $k$ modulo $4$, so $\chi(t_{n,k}) \leq 2$. Consequently, writing
+$M_{n,k}$ for the set of $m \in \{0, \dots, n\}$ with $m \equiv k$
+modulo $4$ and $m \neq k$,
+\begin{equation}
+    \label{eq:sym-bound}
+    \chi(\dk{n}{k}) \leq 2 + \sum_{m \in M_{n,k}} \chi(\dk{n}{m}),
+\end{equation}
+and when $M_{n,k} = \{0, n\}$ the two endpoint terms merge into the
+single stabilizer state $\ket{0^n} + \ket{1^n}$, so that
+$\chi(\dk{n}{k}) \leq 3$.
+\end{proposition}
+
+\begin{proposition}
+\label{prop:block}
+For positive integers $a$ and $b$ with $a + b = n$ and for $0 \leq k
+\leq n$,
+\begin{equation}
+    \label{eq:block}
+    \dk{n}{k} = \sum_{j} \sqrt{\frac{\binom{a}{j} \binom{b}{k-j}}
+        {\binom{n}{k}}}\, \dk{a}{j} \otimes \dk{b}{k-j},
+    \qquad
+    \chi(\dk{n}{k}) \leq \sum_{j} \chi(\dk{a}{j})\, \chi(\dk{b}{k-j}),
+\end{equation}
+both sums running over $\max(0, k - b) \leq j \leq \min(a, k)$.
+\end{proposition}
+
+\section{Proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:structure}]
+Let $A$ be the support of $s$, an affine subspace by the canonical form
+of Note~0, and let $V$ be its direction space. Since $P_\pi s$ is a
+scalar multiple of $s$ for every $\pi$, the sets $A$ and $V$ are
+invariant under every permutation of coordinates.
+
+We first show that $V$ is one of $\{0\}$, $\langle 1^n \rangle$, $E_n$,
+and $\F_2^n$. If every vector of $V$ is constant, then $V \subseteq
+\{0^n, 1^n\}$ and $V$ is $\{0\}$ or $\langle 1^n \rangle$. Otherwise
+$V$ contains a vector $v$ with $v_i = 1$ and $v_j = 0$ for some $i \neq
+j$; if $\tau$ is the transposition of $i$ and $j$ then $v + \tau v =
+e_i + e_j$ lies in $V$, and applying all permutations shows that every
+$e_a + e_b$ lies in $V$. These vectors span $E_n$, which has
+codimension one, so $V$ is $E_n$ or $\F_2^n$.
+
+Next, $A = x_0 + V$ is an invariant coset. If $V = \F_2^n$ then $A =
+\F_2^n$. If $V = E_n$ then $A$ is one of the two parity classes, both
+of which are invariant. If $V = \langle 1^n \rangle$ then $A = \{x_0,
+x_0 + 1^n\}$; if $x_0$ had both a $0$ and a $1$, the transposition
+exchanging them would map $x_0$ to a string at Hamming distance $2$
+from $x_0$, which is neither $x_0$ nor its complement (at distance $n
+\geq 3$), so $A$ would not be invariant; hence $x_0 \in \{0^n, 1^n\}$
+and $A = \{0^n, 1^n\}$. If $V = \{0\}$ then $A = \{x_0\}$ with $x_0$
+fixed by every permutation, so $x_0 \in \{0^n, 1^n\}$. This gives the
+six supports.
+
+For the dependence on the weight, write $P_\pi s = \lambda_\pi s$.
+Since $\pi \mapsto P_\pi$ is a group action and $s \neq 0$, the map
+$\pi \mapsto \lambda_\pi$ is a homomorphism from the symmetric group to
+$\complex^{\times}$, hence trivial or the sign character. For $n \geq
+3$ every string $x$ has two equal bits, so $x$ is fixed by a
+transposition $\tau$; evaluating $P_\tau s = \lambda_\tau s$ at a
+string $x$ of the support fixed by $\tau$ gives $s(x) = \lambda_\tau
+s(x)$ with $s(x) \neq 0$, so $\lambda_\tau = 1$. All transpositions are
+conjugate, so $\lambda$ is trivial and $s(\pi x) = s(x)$ for every
+permutation, that is, $s(x)$ depends only on $\abs{x}$.
+
+Items 3 and 4 follow: on a point the amplitude is a constant, and on
+$\{0^n, 1^n\}$ the canonical form with $d = 1$ gives the amplitude $1$
+at $0^n$ and $i^{l_1}$ at $1^n$, with $l_1 \in \integer_4$ arbitrary.
+
+Suppose $A = \F_2^n$. Taking $y = x$ in the canonical form, the phase
+is $s(x) = i^{\varphi(x)}$ with
+\begin{equation}
+    \label{eq:full-phase}
+    \varphi(x) = \sum_j c_j x_j + 2 \sum_{i < j} a_{ij} x_i x_j
+\end{equation}
+modulo $4$, for some $c_j \in \integer_4$ and $a_{ij} \in \{0, 1\}$,
+the bits $x_j$ read as integers. Evaluating at $e_j$ gives
+$\varphi(e_j) = c_j$, and since all $e_j$ have weight $1$, $c_j = c$
+for a single $c$. Evaluating at $e_i + e_j$ gives $2c + 2 a_{ij}$, and
+since all these strings have weight $2$, $a_{ij} = a$ for a single $a$.
+Hence $\varphi(x) = c \abs{x} + 2a \binom{\abs{x}}{2}$, which
+is~\eqref{eq:sym-amplitude}. The vector $\ket{+}^{\otimes n}$ has
+constant amplitude on $\F_2^n$, $S^{\otimes n}$ multiplies the
+amplitude at $x$ by $i^{\abs{x}}$, and $K_n$ multiplies it by
+$(-1)^{\binom{\abs{x}}{2}}$, so~\eqref{eq:sym-amplitude} is the
+amplitude of $K_n^a (S^{\otimes n})^c \ket{+}^{\otimes n}$; the eight
+pairs $(c, a)$ give eight distinct vectors, since $c$ is read off at
+weight $1$ and then $a$ at weight $2$.
+
+Suppose $A = E_n$. The first $n - 1$ bits are affine coordinates on
+$A$, so $s(x) = i^{\varphi(x)}$ with $\varphi(x) = \sum_{j < n} c_j x_j
++ 2 \sum_{i < j < n} a_{ij} x_i x_j$ modulo $4$. The strings $e_j +
+e_n$ for $j < n$ all have weight $2$ and coordinates $y = e_j$, so $c_j
+= c$ for all $j < n$; the strings $e_i + e_j$ with $i < j < n$ also
+have weight $2$ and coordinates $y = e_i + e_j$, so $2c + 2a_{ij}
+\equiv c$ modulo $4$, that is, $c$ is even and $a_{ij} = c/2 =: a$ for
+all $i < j < n$. Writing $m' = \abs{(x_1, \dots, x_{n-1})}$ we get
+$\varphi(x) = 2a m' + 2a \binom{m'}{2} = 2a \binom{m' + 1}{2}$. If $x_n
+= 0$ then $m' = \abs{x}$ is even and $\binom{m' + 1}{2} - \binom{m'}{2}
+= m'$ is even; if $x_n = 1$ then $m' + 1 = \abs{x}$. In both cases
+$\varphi(x) \equiv 2a \binom{\abs{x}}{2}$ modulo $4$. The odd class $A
+= e_n + E_n$ is handled in the same coordinates with base point $e_n$,
+so that $x_n = 1 + m'$ modulo $2$: the strings $e_n$ and $e_j$ for $j <
+n$ have weight $1$ and coordinates $y = 0$ and $y = e_j$, which forces
+$c_j = \varphi(e_j) = \varphi(0) = 0$; the strings $e_i + e_j + e_n$
+with $i < j < n$ have weight $3$ and coordinates $e_i + e_j$, which
+forces $a_{ij} = a$ for a single $a$; hence $\varphi(x) = 2a
+\binom{m'}{2}$. If $x_n = 0$ then $m' = \abs{x}$; if $x_n = 1$ then
+$m'$ is even and $\abs{x} = m' + 1$, so $\binom{\abs{x}}{2} =
+\binom{m'}{2} + m' \equiv \binom{m'}{2}$ modulo $2$. Either way
+$\varphi(x) \equiv 2a \binom{\abs{x}}{2}$ modulo $4$. These restricted
+vectors are $\pi_A K_n^a \ket{+}^{\otimes n}$ for the projector $\pi_A$
+onto the class, and they are stabilizer states: $\ket{+}^{\otimes n}
+\pm \ket{-}^{\otimes n}$ are the two parity indicators up to scalars,
+both stabilizer states as Hadamard images of $\ket{0^n} \pm \ket{1^n}$,
+and $K_n$ is Clifford. The restrictions of the eight full-support
+states to a class collapse to two per class because on a parity class
+$i^{c\abs{x}}$ is a constant times $(-1)^{c \binom{\abs{x}}{2}}$: for
+$\abs{x}$ even, $i^{\abs{x}} = (-1)^{\abs{x}/2} =
+(-1)^{\binom{\abs{x}}{2}}$, and for $\abs{x}$ odd, $i^{\abs{x}} = i
+(-1)^{(\abs{x}-1)/2} = i (-1)^{\binom{\abs{x}}{2}}$.
+
+For the converse, the states of items 1 and 2 were just shown to be
+stabilizer states, and $\ket{0^n} + i^c \ket{1^n}$ has the canonical
+form with $d = 1$, $W = 1^n$, and $l = c$. Every listed vector has an
+amplitude depending only on the weight, so it is fixed by every
+$P_\pi$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:span}]
+We work in the space $\complex^{\{0, \dots, n\}}$ of functions of the
+weight. Let $Q$ be the subspace of functions of $m$ modulo $4$ and let
+$\Delta = \Span(\ket{0}, \ket{n})$ be spanned by the point masses at
+$0$ and $n$. By Theorem~\ref{thm:structure}, the symmetric stabilizer
+states span exactly $Q + \Delta$: the four characters $m \mapsto
+i^{cm}$ are the states of item 1 with $a = 0$ and they span $Q$
+(Fourier analysis on $\integer_4$); the remaining states of items 1
+and 2 are functions of $m$ modulo $4$ times parity indicators, which
+lie in $Q$; and the states of items 3 and 4 lie in $\Delta$. A function
+$g$ lies in $Q + \Delta$ exactly when it is a function of $m$ modulo
+$4$ on the interior $\{1, \dots, n - 1\}$, which is the stated
+description. The dimension is $4 + 2 = 6$ once $Q \cap \Delta = 0$,
+which holds for $n \geq 5$ because a function of $m$ modulo $4$
+supported on $\{0, n\}$ vanishes at the interior points $4$ and $n - 4$
+of the same classes; for $n = 3, 4$ every function on $\{0, \dots, n\}$
+satisfies the description and $\dim V_n = n + 1$.
+
+Now let $f = g + \alpha \ket{0} + \beta \ket{n}$ with $g \in Q$. If $m
+\equiv k$ modulo $4$ with $m \notin \{0, n\}$ then $f(m) = g(m) = g(k)
+= f(k)$, using $k \notin \{0, n\}$; so if such an $m \neq k$ exists,
+the point mass $\ket{k}$ is not in $Q + \Delta$. Conversely, if no such
+$m$ exists, let $g$ be the indicator of the residue class of $k$ modulo
+$4$, an element of $Q$; then $\ket{k} = g - [0 \equiv k]\, \ket{0} - [n
+\equiv k]\, \ket{n}$ lies in $Q + \Delta$, where $[0 \equiv k]$ and $[n
+\equiv k]$ are $1$ or $0$ according to whether the congruence modulo
+$4$ holds. The rank statements are Proposition~\ref{prop:sym} together
+with $\chi(\dk{n}{k}) \geq 2$ from Note~3, Theorem~1.
+\end{proof}
+
+For $\wst{n}$ the condition of the corollary holds exactly for $n \leq
+5$, matching the observation of~\cite{bravyi2016trading} for
+$H^{\otimes n}$, and every minimal decomposition of $\wst{6}$ and
+$\wst{7}$ uses non-symmetric terms. Any lower bound above $3$ for a
+Dicke state must therefore argue about non-symmetric terms, which is
+what the enumerations of Note~5 do.
+
+\begin{proof}[Proof of Proposition~\ref{prop:sym}]
+Every $x$ in the parity class of $k$ has $\abs{x} = k + 2j$ for an
+integer $j$, so $i^{\abs{x}} = i^k (-1)^j$ and $(-i)^k v_{n,k} =
+\sum_x (-1)^{j} \ket{x}$ over the class. Adding $u_{n,k}$ and halving
+leaves at $x$ the coefficient $(1 + (-1)^j)/2$, which is $1$ when $j$
+is even, that is, when $\abs{x} \equiv k$ modulo $4$, and $0$
+otherwise. For the bound, $t_{n,k} = \delta_{n,k} + \sum_{m \in
+M_{n,k}} \delta_{n,m}$, so
+\begin{equation}
+    \label{eq:sym-solve}
+    \delta_{n,k} = t_{n,k} - \sum_{m \in M_{n,k}} \delta_{n,m}.
+\end{equation}
+The vector $t_{n,k}$ is in the span of the two stabilizer states
+$u_{n,k}$ and $v_{n,k}$, each $\delta_{n,m}$ has rank $\chi(\dk{n}{m})$,
+and $\chi$ is subadditive; this gives~\eqref{eq:sym-bound}. When
+$M_{n,k} = \{0, n\}$ the two terms $\delta_{n,0} + \delta_{n,n} =
+\ket{0^n} + \ket{1^n}$ form one stabilizer state
+(Theorem~\ref{thm:structure}, item 3), so three terms suffice.
+\end{proof}
+
+The proposition gives every upper bound in the exact table of Note~5
+outside the $W$ column: two terms for $\dk{4}{2}$, $\dk{5}{2}$, and
+$\dk{6}{3}$ (the weight is alone in its class), three terms for
+$\dk{6}{2}$ and $\dk{7}{3}$ (the class also contains $n$), three terms
+for $\dk{8}{4}$ (the class $\{0, 4, 8\}$ with the merged endpoints), and
+$2 + \chi(\wst{8}) = 6$ terms for $\dk{8}{3}$, whose class $\{3, 7\}$
+contains the weight $7$ with $\delta_{8,7} = X^{\otimes 8}
+\delta_{8,1}$ of rank $\chi(\wst{8}) = 4$. The condition for two
+terms, that $k$ be alone in its class, says $k - 4 < 0$ and $k + 4 >
+n$, that is, $k \leq 3$ and $n \leq k + 3$; the condition $n \leq k +
+3$ alone is not sufficient, since for $k \geq 4$ the class of $k$
+contains the interior weight $k - 4$, and indeed $\chi(\dk{7}{4}) =
+\chi(\dk{7}{3}) = 3$.
+
+\begin{proof}[Proof of Proposition~\ref{prop:block}]
+A string $x \in \F_2^n$ of weight $k$ is a pair $(x', x'')$ with $x'
+\in \F_2^a$ of some weight $j$ and $x'' \in \F_2^b$ of weight $k - j$,
+so $\delta_{n,k} = \sum_j \delta_{a,j} \otimes \delta_{b,k-j}$;
+dividing by $\binom{n}{k}^{1/2}$ and inserting the normalizations of
+the factors gives the identity. The bound follows from the
+submultiplicativity and subadditivity of $\chi$ (Note~0).
+\end{proof}
+
+For $k = 1$ and $a = 2$ the identity is the recursion behind the
+pairing decomposition of~\cite{labib-inprep}, $\floor{n/2}$ Bell pairs
+on disjoint qubit pairs plus one basis state when $n$ is odd, which
+attains $\chi(\wst{n}) = \ceil{n/2}$. Outside the $W$ column the block
+bound is not tight at any exact cell of Note~5, but it gives the upper
+bound $7$ for $\dk{8}{2}$, improved to $6$ in Note~5, through the split
+\begin{equation}
+    \delta_{8,2} = \ket{00} \otimes \delta_{6,2} + (\ket{01} +
+    \ket{10}) \otimes \delta_{6,1} + \ket{11} \otimes \ket{0^6}
+\end{equation}
+with $3 + 3 + 1$ terms.
+
+\section{What it is for, and what is open}
+
+Theorem~\ref{thm:structure} is where every explicit witness of the
+series comes from: the two-term construction of
+Proposition~\ref{prop:sym} gives the upper bounds of the exact table
+(Note~5), the parity-class states $u_A$ and $u_B$ of Note~2 are the
+restrictions of item 1 to a class with the quadratic phase taken on a
+block, and the sixteen-edge tile of Note~6 is the three-term
+decomposition of $\dk{6}{2}$ with the endpoint term replaced by a
+two-point stabilizer state. Corollary~\ref{cor:span} gives $\dim V_6 =
+6 < 7 = \dim \Sym_6$, which is the lower bound $S(6) \geq 8$ of Note~2.
+
+The lemma is elementary and we have not found it in print: the
+observation of~\cite{bravyi2016trading} that $H^{\otimes 6}$ lies
+outside the span of the symmetric six-qubit stabilizer states while
+$H^{\otimes n}$ lies in it for $n \leq 5$ is the same phenomenon; the
+local-unitary classification of symmetric states with infinite
+stabilizer in~\cite{cenci2010symmetric} includes the Dicke states, and
+the local Pauli stabilizers of symmetric hypergraph states are
+characterized in~\cite{lyons2017local}, but neither states the
+modulo-$4$ property. What the classification does not give is any
+lower bound above $3$: every decomposition of a Dicke state with more
+than three terms that is minimal must use non-symmetric terms, and
+bounding those is the subject of Notes~3, 5, and~8.
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

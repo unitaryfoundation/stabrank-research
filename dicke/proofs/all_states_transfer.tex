@@ -1,0 +1,669 @@
+% Private working note, joint work in progress with Farrokh Labib. Not for
+% circulation. Conventions follow Note 0 of notes/series (00_notation.tex);
+% the preamble below is a copy of notes/series/preamble.tex so that this
+% file compiles standalone from proofs/.
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,%
+    urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{problem}[theorem]{Problem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+\newcommand{\bra}[1]{\langle #1 \rvert}
+\newcommand{\braket}[2]{\langle #1 | #2 \rangle}
+\newcommand{\ketbra}[2]{\lvert #1 \rangle\langle #2 \rvert}
+\newcommand{\dk}[2]{d_{#1,#2}}
+\newcommand{\wst}[1]{w_{#1}}
+\newcommand{\I}{\mathbb{1}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\complex}{\mathbb{C}}
+\newcommand{\integer}{\mathbb{Z}}
+\newcommand{\rational}{\mathbb{Q}}
+\newcommand{\op}[1]{\operatorname{#1}}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\newcommand{\bigabs}[1]{\bigl\lvert #1 \bigr\rvert}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\ceil}[1]{\lceil #1 \rceil}
+\newcommand{\floor}[1]{\lfloor #1 \rfloor}
+\newcommand{\ind}[1]{\mathbf{1}_{#1}}
+\newcommand{\Sym}{\op{Sym}}
+\newcommand{\Stab}{\op{Stab}}
+\newcommand{\supp}{\op{supp}}
+\newcommand{\Span}{\op{span}}
+\newcommand{\Paulis}{\mathcal{P}}
+\newcommand{\Lam}{\Lambda}
+
+\emergencystretch=1em
+
+\author{}
+\title{Transfer for states on any fixed number of qubits:\\
+$c_T/3 \leq c_\psi \leq 4(2^d - 1)\, c_T$}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+Notes~1 and~1b prove that every non-stabilizer single-qubit state $\psi$
+has stabilizer-rank exponent $c_\psi$ within the constants $1/3$ and $4$
+of the magic-state exponent $c_T$. This note extends both halves to
+states on any fixed number $d$ of qubits. The upper half expands
+$\psi^{\otimes m}$ in the generalized Dicke basis of the symmetric
+subspace of $m$ copies of $\complex^{2^d}$, whose $\binom{m + 2^d -
+1}{2^d - 1}$ elements are each prepared exactly by a postselected
+Clifford circuit with $(2^d - 1)(m - h(m))$ Toffoli gates, giving $c_\psi
+\leq 4(2^d - 1)\, c_T$. The lower half proves that every non-stabilizer
+state on $d$ qubits is sent by a postselected Clifford map to a
+non-stabilizer single-qubit state, using the Pauli-spectrum
+characterization of stabilizer states and the fact that stabilizer
+states form a projective $3$-design; Note~1b then gives $c_\psi \geq
+c_T/3$. Consequently all non-stabilizer states on $d$ qubits share one
+exponent up to a factor $12(2^d - 1)$, the magic-state conjecture is
+equivalent to exponential stabilizer rank for the tensor powers of any
+one state on a bounded number of qubits, and $\chi(\psi^{\otimes m}) =
+\Omega(m^2/\log^2 m)$ for every non-stabilizer $\psi$ on any number of
+qubits.
+
+\section{Statement}
+
+Conventions are those of Note~0. For a nonzero vector $\psi$ on $n$
+qubits, $\chi(\psi)$ is its stabilizer rank, invariant under nonzero
+scalars; a postselected map is a composition of Clifford unitaries,
+tensor products with fixed stabilizer states, Pauli projectors $(\I +
+\epsilon P)/2$ with $\epsilon \in \{\pm 1\}$, and restrictions, and
+$\chi(\Pi \psi) \leq \chi(\psi)$ for every postselected map $\Pi$
+(Note~0, Lemma~1). The magic state is $T = \ket{0} + \omega \ket{1}$
+with $\omega = e^{i\pi/4}$, $c_T = \lim_m m^{-1} \log_2 \chi(T^{\otimes
+m})$ is its exponent (Note~0, Proposition~2), and $h(n)$ is the number
+of ones in the binary expansion of $n$. Throughout, $d \geq 1$ is a
+fixed number of qubits and $q = 2^d$.
+
+\begin{proposition}[the exponent]
+\label{prop:exponent}
+Let $\psi$ be a nonzero vector on $d$ qubits. The sequence
+$\chi(\psi^{\otimes m})$ is nondecreasing and submultiplicative, and
+\begin{equation}
+    \label{eq:cpsi}
+    c_\psi = \lim_{m \to \infty} \frac{\log_2 \chi(\psi^{\otimes m})}{m}
+\end{equation}
+exists and equals $\inf_{m \geq 1} m^{-1} \log_2 \chi(\psi^{\otimes
+m})$. It is invariant under Clifford unitaries and under tensoring with
+stabilizer states, it is $0$ when $\psi$ is a stabilizer state, and
+$c_{\Pi \psi} \leq c_\psi$ for every postselected map $\Pi$ with $\Pi
+\psi \neq 0$.
+\end{proposition}
+
+For $m \geq 1$, a vector on $md$ qubits is indexed by strings $x =
+(x_1, \dots, x_m) \in (\F_2^d)^m$, the $j$-th block $x_j \in \F_2^d$
+occupying the qubits $(j - 1)d + 1, \dots, jd$; we write $x_{j,i}$ for
+the $i$-th bit of the $j$-th block and call the elements of $\F_2^d$
+letters. The letter count of $x$ is the vector $\mu(x) \in
+\integer^{\F_2^d}$ with entries $\mu_y(x) = \abs{\{ j : x_j = y \}}$,
+and
+\begin{equation}
+    \label{eq:Lambda}
+    \Lam_{m,d} = \Bigl\{ \mu \in \integer_{\geq 0}^{\F_2^d} :
+    \sum_{y \in \F_2^d} \mu_y = m \Bigr\}
+\end{equation}
+is the set of letter counts of length $m$. For $\mu \in \Lam_{m,d}$ let
+$L_\mu = \{ x : \mu(x) = \mu \}$ and $\delta_\mu = \ind{L_\mu} = \sum_{x
+\in L_\mu} \ket{x}$, the generalized Dicke indicator; the normalized
+vector $\abs{L_\mu}^{-1/2} \delta_\mu$ is the generalized Dicke state.
+For $d = 1$, $\mu = (m - k, k)$ and $\delta_\mu = \delta_{m,k}$. A block
+permutation is the qubit permutation that permutes the $m$ blocks as
+wholes; the symmetric subspace $\Sym_m(\complex^q)$ is the set of
+vectors fixed by every block permutation. For a $d$-qubit vector $\psi$
+and $\mu \in \Lam_{m,d}$ we write $\psi^\mu = \prod_{y} \psi(y)^{\mu_y}$.
+
+\begin{theorem}[upper half]
+\label{thm:upper}
+Let $\psi$ be any vector on $d$ qubits and let $m \geq 1$.
+\begin{enumerate}
+\item The symmetric subspace of $m$ copies of $\complex^{q}$ has the
+orthogonal basis of generalized Dicke indicators $\delta_\mu$, $\mu \in
+\Lam_{m,d}$, and their number is
+\begin{equation}
+    \label{eq:count}
+    \binom{m + q - 1}{q - 1} \leq (m + 1)^{q - 1}.
+\end{equation}
+\item Every $\delta_\mu$ satisfies $\chi(\delta_\mu) \leq
+\chi(T^{\otimes t(m, d)})$ with
+\begin{equation}
+    \label{eq:t}
+    t(m, d) = 4\, (2^d - 1)\, (m - h(m)) \leq 4\, (2^d - 1)\, (m - 1).
+\end{equation}
+\item Consequently
+\begin{equation}
+    \label{eq:upper}
+    \chi(\psi^{\otimes m}) \leq \binom{m + q - 1}{q - 1}\,
+    \chi\bigl(T^{\otimes t(m, d)}\bigr)
+    \leq (m + 1)^{2^d - 1}\, \chi\bigl(T^{\otimes 4(2^d - 1) m}\bigr),
+\end{equation}
+and $c_\psi \leq C_d\, c_T$ with $C_d = 4(2^d - 1)$.
+\end{enumerate}
+\end{theorem}
+
+For $d = 1$ the letter counts are the weights $k \in \{0, \dots, m\}$,
+$\delta_\mu$ is the layer indicator $\delta_{m,k}$, $t(m, 1) = 4(m -
+h(m))$, and $C_1 = 4$: items~2 and~3 are Theorem~1 and Corollary~2,
+item~3, of Note~1.
+
+\begin{lemma}[reduction to one qubit]
+\label{lem:reduction}
+Let $\psi$ be a non-stabilizer vector on $d$ qubits. There are a Clifford
+unitary $C$ on $d$ qubits and a stabilizer state $s$ on $d - 1$ qubits
+such that
+\begin{equation}
+    \label{eq:reduction}
+    v = (\I \otimes \bra{s})\, C \psi
+\end{equation}
+is a non-stabilizer single-qubit vector, where $\I$ acts on the first
+qubit and $\bra{s}$ on the remaining $d - 1$. The map $\psi \mapsto v$ is
+a postselected map.
+\end{lemma}
+
+\begin{theorem}[two-sided transfer]
+\label{thm:twosided}
+Let $\psi$ be a non-stabilizer vector on $d$ qubits. For every $m \geq
+1$,
+\begin{equation}
+    \label{eq:lower}
+    \chi(\psi^{\otimes m}) \geq \frac{1}{2}\,
+    \chi\bigl(T^{\otimes \floor{m/3}}\bigr)
+    = \Omega\Bigl( \frac{m^2}{\log^2 m} \Bigr),
+\end{equation}
+and
+\begin{equation}
+    \label{eq:twosided}
+    \frac{c_T}{3} \leq c_\psi \leq 4\, (2^d - 1)\, c_T .
+\end{equation}
+\end{theorem}
+
+\begin{corollary}
+\label{cor:consequences}
+\begin{enumerate}
+\item If $\psi$ is a non-stabilizer vector on $d$ qubits and $\phi$ is a
+non-stabilizer vector on $d'$ qubits, then $c_\phi \leq 12\, (2^{d'} -
+1)\, c_\psi$. In particular all non-stabilizer vectors on $d$ qubits
+have the same exponent up to the factor $12(2^d - 1)$.
+\item The following are equivalent: $c_T > 0$; $\chi(T^{\otimes m}) =
+2^{\Omega(m)}$; there exist $d$ and a vector $\psi$ on $d$ qubits with
+$\chi(\psi^{\otimes m}) = 2^{\Omega(m)}$; for every $d$ and every
+non-stabilizer vector $\psi$ on $d$ qubits, $\chi(\psi^{\otimes m}) =
+2^{\Omega(m)}$.
+\item $\chi(\psi^{\otimes m}) = \Omega(m^2 / \log^2 m)$ for every
+non-stabilizer vector $\psi$ on any number of qubits.
+\end{enumerate}
+\end{corollary}
+
+The lower constant $1/3$ does not depend on $d$; the upper constant
+$4(2^d - 1)$ is the cost of counting letters from an alphabet of size
+$2^d$ and is not claimed to be optimal. Nothing here bears on whether
+$c_T > 0$.
+
+\section{The upper half}
+
+Fix $m \geq 1$.
+
+\begin{lemma}[Dicke expansion]
+\label{lem:expansion}
+The sets $L_\mu$, $\mu \in \Lam_{m,d}$, are nonempty and partition
+$(\F_2^d)^m$, so the $\delta_\mu$ are nonzero and pairwise orthogonal;
+they form a basis of $\Sym_m(\complex^q)$; their number
+is~\eqref{eq:count}; and for every $d$-qubit vector $\psi$,
+\begin{equation}
+    \label{eq:expansion}
+    \psi^{\otimes m} = \sum_{\mu \in \Lam_{m,d}} \psi^{\mu}\, \delta_\mu .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Every $x$ has exactly one letter count, and every $\mu \in \Lam_{m,d}$
+is the letter count of the string listing each letter $y$ exactly
+$\mu_y$ times; this gives the partition, and disjoint nonempty supports
+give orthogonality. Block permutations preserve letter counts and act
+transitively on each $L_\mu$, so a vector is fixed by all of them
+exactly when its amplitude is constant on each $L_\mu$, that is, when
+it is a combination of the $\delta_\mu$. The map $\mu \mapsto
+(\mu_y)_{y \neq 0^d}$ is injective on $\Lam_{m,d}$ with values in $\{0,
+\dots, m\}^{q - 1}$, which gives the inequality in~\eqref{eq:count},
+and the number of ways to write $m$ as an ordered sum of $q$ nonnegative
+integers is $\binom{m + q - 1}{q - 1}$. Finally $\psi^{\otimes m}(x) =
+\prod_{j} \psi(x_j) = \prod_y \psi(y)^{\mu_y(x)} = \psi^{\mu(x)}$
+depends only on $\mu(x)$, which is~\eqref{eq:expansion}.
+\end{proof}
+
+The postselected preparation of $\delta_\mu$ isolates the strings with
+letter count $\mu$. Counting the occurrences of each letter separately
+would cost an AND of $d$ literals per block and letter; the following
+lemma replaces the letter counts by $2^d - 1$ Hamming weights of parity
+columns, which are computed by CNOT gates alone.
+
+\begin{lemma}[parity weights determine the letter count]
+\label{lem:parity}
+For a nonempty set $U \subseteq \{1, \dots, d\}$ and a letter $y \in
+\F_2^d$ let $\pi_U(y) = \sum_{i \in U} y_i$ modulo $2$, read as an
+integer in $\{0, 1\}$, and for $x \in (\F_2^d)^m$ let
+\begin{equation}
+    \label{eq:PU}
+    P_U(x) = \sum_{j=1}^{m} \pi_U(x_j),
+\end{equation}
+the Hamming weight of the parity column $(\pi_U(x_1), \dots,
+\pi_U(x_m)) \in \F_2^m$. For $\mu \in \Lam_{m,d}$ let $p_U(\mu) =
+\sum_{y} \mu_y\, \pi_U(y)$. Then $P_U(x) = p_U(\mu(x))$ for every $x$,
+the map $\mu \mapsto (p_U(\mu))_{U \neq \emptyset}$ is injective on
+$\Lam_{m,d}$, and therefore
+\begin{equation}
+    \label{eq:Lmu}
+    L_\mu = \bigl\{ x \in (\F_2^d)^m : P_U(x) = p_U(\mu)
+    \text{ for every nonempty } U \bigr\}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Grouping the blocks by their letter, $P_U(x) = \sum_y \mu_y(x)
+\pi_U(y) = p_U(\mu(x))$. For $U \subseteq \{1, \dots, d\}$ let $\chi_U
+\colon \F_2^d \to \{\pm 1\}$ be the Walsh function $\chi_U(y) =
+\prod_{i \in U} (-1)^{y_i} = (-1)^{\pi_U(y)}$, with $\chi_\emptyset =
+1$. The $2^d$ Walsh functions are orthogonal for the pairing $\sum_y
+f(y) g(y)$, since $\chi_U \chi_V = \chi_{U \triangle V}$ sums to $0$
+unless $U = V$, so they form a basis of the space $\rational^{\F_2^d}$
+of rational functions on the letters. As $\chi_U = 1 - 2\pi_U$ for $U
+\neq \emptyset$, the $2^d$ functions $1$ and $\pi_U$, $U \neq
+\emptyset$, span the same space and form a basis of it too. If $\mu,
+\mu' \in \Lam_{m,d}$ have $p_U(\mu) = p_U(\mu')$ for every nonempty
+$U$, then $\nu = \mu - \mu'$ satisfies $\sum_y \nu_y f(y) = 0$ for $f =
+1$, because both sum to $m$, and for every $f = \pi_U$, hence for every
+$f$ in the space; taking $f$ the point mass at $z$ gives $\nu_z = 0$
+for every $z$. For~\eqref{eq:Lmu}, $x \in L_\mu$ means $\mu(x) = \mu$,
+which by injectivity is the same as $p_U(\mu(x)) = p_U(\mu)$ for every
+nonempty $U$, and $p_U(\mu(x)) = P_U(x)$.
+\end{proof}
+
+\begin{lemma}[postselected preparation]
+\label{lem:prepare}
+For every $\mu \in \Lam_{m,d}$ there is a postselected map sending
+$\ket{0}^{\otimes md} \otimes T^{\otimes t(m,d)}$, with $t(m, d) =
+4(2^d - 1)(m - h(m))$, to a nonzero multiple of $\delta_\mu \otimes
+\tau$ for a fixed stabilizer state $\tau$. Hence $\chi(\delta_\mu) \leq
+\chi(T^{\otimes t(m,d)})$.
+\end{lemma}
+
+\begin{proof}
+The circuit has $md$ data wires, fresh wires initialized to $\ket{0}$,
+and $t(m, d)$ resource wires in the state $T$. Apply $H^{\otimes md}$
+to the data wires, which gives $\sum_x \ket{x}$ up to a scalar. For each
+nonempty $U \subseteq \{1, \dots, d\}$ take a register $R_U$ of $m$
+fresh wires and, for each block $j$ and each $i \in U$, apply a CNOT
+with control the data wire $(j, i)$ and target the $j$-th wire of
+$R_U$; afterwards that wire holds $\pi_U(x_j)$, so $R_U$ holds the
+parity column of $U$. Apply to $R_U$, as its data wires, the carry-save
+weight circuit of Note~1, Lemma~7, which uses $m - h(m)$ Toffoli gates
+and further fresh wires and leaves $\ell = \ceil{\log_2 (m + 1)}$
+designated digit wires holding the binary digits of $P_U(x)$, the
+remaining wires it touched holding arbitrary functions of $x$. Realize
+each Toffoli by the postselected Toffoli of Note~1, Lemma~6, which
+consumes four resource wires and leaves them in a fixed stabilizer
+state. In all, $(2^d - 1)(m - h(m))$ Toffoli gates and $t(m, d)$
+copies of $T$ are used. Every gate so far permutes computational basis
+strings of the data and fresh wires, so the register now holds a
+nonzero multiple of
+\begin{equation}
+    \sum_{x \in (\F_2^d)^m} \ket{x} \otimes \ket{G(x)} \otimes
+    \bigotimes_{U \neq \emptyset} \ket{P_U(x)} \otimes \ket{\mathrm{anc}},
+\end{equation}
+where $\ket{P_U(x)}$ is the $\ell$-digit binary encoding on the digit
+wires of $U$, $G(x)$ collects the values of all other fresh wires, and
+$\ket{\mathrm{anc}}$ is the fixed stabilizer state of the used resource
+wires. For each $U$ apply to each digit wire the projector $(\I \pm
+Z)/2$ selecting the corresponding binary digit of $p_U(\mu)$, which is
+at most $m < 2^\ell$; by~\eqref{eq:Lmu} the surviving strings are
+exactly those of $L_\mu$. Then apply $(\I + X)/2$ to each wire of $G$ in
+turn; by the garbage-erasure lemma (Note~1, Lemma~5) each application
+replaces that wire by $(\ket{0} + \ket{1})/2$ without changing the
+remaining sum. The result is a nonzero multiple of $\delta_\mu \otimes
+\tau$ with $\tau$ the product of the digit states, the erased wires,
+and $\ket{\mathrm{anc}}$, a stabilizer state. All steps are Clifford
+unitaries, Pauli projectors, or the postselected Toffoli, so Note~0,
+Lemma~1, and the invariance of $\chi$ under tensoring with stabilizer
+states give $\chi(\delta_\mu) = \chi(\delta_\mu \otimes \tau) \leq
+\chi(\ket{0}^{\otimes md} \otimes \ket{0 \cdots 0} \otimes T^{\otimes
+t(m,d)}) = \chi(T^{\otimes t(m,d)})$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:upper}]
+Item~1 is Lemma~\ref{lem:expansion} and item~2 is
+Lemma~\ref{lem:prepare}, with $h(m) \geq 1$ for the inequality
+in~\eqref{eq:t}. For item~3, apply the subadditivity of $\chi$ (Note~0)
+to~\eqref{eq:expansion}: $\chi(\psi^{\otimes m}) \leq \sum_\mu
+\chi(\delta_\mu) \leq \binom{m + q - 1}{q - 1} \chi(T^{\otimes
+t(m,d)})$, and then~\eqref{eq:count}, $t(m, d) \leq 4(q - 1) m$, and
+the monotonicity of $\chi(T^{\otimes n})$ in $n$ (Note~0,
+Proposition~2). Taking logarithms in~\eqref{eq:upper} and dividing by
+$m$,
+\begin{equation}
+    \frac{\log_2 \chi(\psi^{\otimes m})}{m}
+    \leq \frac{(q - 1) \log_2 (m + 1)}{m}
+    + 4 (q - 1)\, \frac{\log_2 \chi(T^{\otimes 4(q - 1) m})}{4 (q - 1) m},
+\end{equation}
+and the right side tends to $4(q - 1)\, c_T$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:exponent}]
+Choose a letter $y$ with $\psi(y) \neq 0$. Restricting the $d$ qubits of
+the last block of $\psi^{\otimes (m+1)}$ to the bits of $y$, which is a
+composition of $d$ restrictions, gives $\psi(y)\, \psi^{\otimes m}$, so
+$\chi(\psi^{\otimes m}) \leq \chi(\psi^{\otimes (m+1)})$ by Note~0,
+Lemma~1. Submultiplicativity is the product bound of Note~0, and
+Fekete's lemma applied to $m \mapsto \log_2 \chi(\psi^{\otimes m})$
+gives the limit and its identification with the infimum. Clifford
+unitaries preserve $\chi$ termwise, and $(C\psi)^{\otimes m} =
+C^{\otimes m} \psi^{\otimes m}$; tensoring with a stabilizer state $t$
+preserves $\chi$ (Note~0), and $(\psi \otimes t)^{\otimes m}$ is a
+qubit permutation of $\psi^{\otimes m} \otimes t^{\otimes m}$. A tensor
+power of a stabilizer state is a stabilizer state, so $c_\psi = 0$ in
+that case. For a postselected map $\Pi$ on $d$ qubits, $\Pi^{\otimes m}$
+is a postselected map on $md$ qubits, since its constituents act on
+disjoint qubits, and $\Pi^{\otimes m} \psi^{\otimes m} = (\Pi
+\psi)^{\otimes m}$; so $\chi((\Pi \psi)^{\otimes m}) \leq
+\chi(\psi^{\otimes m})$ for every $m$ and $c_{\Pi \psi} \leq c_\psi$.
+\end{proof}
+
+\section{The lower half}
+
+Let $\Paulis_n = \{\I, X, Y, Z\}^{\otimes n}$ be the set of the $4^n$
+Hermitian Pauli strings on $n$ qubits. Two Pauli strings either commute
+or anticommute, the product of two commuting Pauli strings is $\pm$ a
+Pauli string, and $\op{tr}(PQ) = 2^n$ if $P = Q$ and $0$ otherwise, so
+every operator $A$ on $n$ qubits has the expansion $A = 2^{-n} \sum_{P
+\in \Paulis_n} \op{tr}(PA)\, P$.
+
+\begin{lemma}[Pauli test]
+\label{lem:paulitest}
+A unit vector $\psi$ on $n$ qubits is a stabilizer state if and only if
+$\braket{\psi}{P \psi} \in \{-1, 0, 1\}$ for every $P \in \Paulis_n$.
+In particular, if $\psi$ is not a stabilizer state, there is a $P \in
+\Paulis_n$, $P \neq \I$, with $0 < \abs{\braket{\psi}{P \psi}} < 1$.
+\end{lemma}
+
+\begin{proof}
+Let $\psi$ be a stabilizer state and let $G$ be the abelian group of
+$2^n$ Pauli operators fixing $\psi$. Each $g \in G$ satisfies $g^2 \psi
+= \psi$ while $g^2$ is a scalar multiple of $\I$, so $g^2 = \I$ and $g =
+\pm P$ for some $P \in \Paulis_n$; the $2^n$ strings arising this way
+are distinct, and for each of them $\braket{\psi}{P \psi} = \pm 1$. Any
+other $P \in \Paulis_n$ anticommutes with some $g \in G$, because the
+Pauli operators commuting with every element of $G$ are, up to phase,
+the elements of $G$ (Note~0, proof of Lemma~1); then
+$\braket{\psi}{P\psi} = \braket{g\psi}{P g\psi} = \braket{\psi}{g P g
+\psi} = -\braket{\psi}{P \psi}$, so the expectation is $0$.
+
+Conversely suppose every expectation lies in $\{-1, 0, 1\}$. The Pauli
+expansion of the projector onto $\psi$ is
+\begin{equation}
+    \ketbra{\psi}{\psi} = 2^{-n} \sum_{P \in \Paulis_n}
+    \braket{\psi}{P\psi}\, P,
+\end{equation}
+and taking the trace of its square gives $1 = 2^{-n} \sum_P
+\braket{\psi}{P\psi}^2$, so exactly $2^n$ strings $P$ have
+$\braket{\psi}{P\psi} = \epsilon_P \in \{\pm 1\}$; for each of them
+equality holds in the Cauchy--Schwarz inequality $\abs{\braket{\psi}{P
+\psi}} \leq \norm{\psi} \norm{P \psi}$, so $P \psi = \epsilon_P \psi$.
+Let $G$ be the set of these $2^n$ operators $\epsilon_P P$. If $g_1,
+g_2 \in G$ then $g_1 g_2 \psi = \psi = g_2 g_1 \psi$; as $g_1 g_2 = \pm
+g_2 g_1$, the sign is $+$, so $g_1$ and $g_2$ commute, $g_1 g_2$ is $\pm$
+a string $P_3$ with $P_3 \psi = \pm \psi$, and $g_1 g_2 \in G$. Thus $G$
+is an abelian group of $2^n$ Pauli operators fixing $\psi$, and $\psi$
+is a stabilizer state. The last claim follows because every expectation
+$\braket{\psi}{P \psi}$ has modulus at most $1$ and
+$\braket{\psi}{\I \psi} = 1$.
+\end{proof}
+
+\begin{lemma}[transitivity]
+\label{lem:transitive}
+For every $P \in \Paulis_n$ with $P \neq \I$ there is a Clifford unitary
+$C$ with $C P C^{\dagger} = Z_1$, the operator $Z$ on the first qubit.
+\end{lemma}
+
+\begin{proof}
+Write $P = P_1 \otimes \cdots \otimes P_n$ and let $A = \{ i : P_i \neq
+\I \}$, which is nonempty. On each qubit $i \in A$ apply $H$ if $P_i =
+X$ and $H S^{\dagger}$ if $P_i = Y$, using $H X H = Z$ and $S^{\dagger}
+Y S = X$; now the string is $Z$ on $A$ and $\I$ elsewhere. Fix $i_0 \in
+A$. For each $i \in A \setminus \{i_0\}$ apply the CNOT with control $i$
+and target $i_0$, which conjugates $Z_i Z_{i_0}$ to $Z_{i_0}$ and fixes
+$Z_j$ for $j \notin \{i, i_0\}$; now the string is $Z_{i_0}$. Finally
+swap the qubits $i_0$ and $1$. Each conjugation is exact, with no sign.
+\end{proof}
+
+For $n \geq 1$ let $\Stab_n$ be the set of unit stabilizer states on $n$
+qubits, one per ray, of size $N_n = 2^n \prod_{j=1}^n (2^j + 1)$ (Note~0),
+and let $D = 2^n$. The symmetric subspace of $(\complex^D)^{\otimes 3}$
+has dimension $D_3 = \binom{D + 2}{3}$, and its projector is
+$\Pi^{(3)}_{\mathrm{sym}} = \frac{1}{6} \sum_{\sigma \in S_3} W_\sigma$,
+where $W_\sigma$ permutes the three tensor factors. The stabilizer
+states form a complex projective $3$-design~\cite{kueng2015qubit,
+webb2016clifford, zhu2017multiqubit}:
+\begin{equation}
+    \label{eq:design}
+    \sum_{s \in \Stab_n} \bigl( \ketbra{s}{s} \bigr)^{\otimes 3}
+    = \frac{N_n}{D_3}\, \Pi^{(3)}_{\mathrm{sym}} .
+\end{equation}
+The normalization is fixed by taking the trace of both sides.
+
+\begin{lemma}[third moments]
+\label{lem:moments}
+Let $n \geq 1$, let $\kappa_n = 2 N_n / (D (D + 1) (D + 2))$, and let
+$a, b \in \complex^{D}$ with $p_a = \norm{a}^2$, $p_b = \norm{b}^2$, and
+$g = \abs{\braket{a}{b}}^2$. Then
+\begin{equation}
+    \label{eq:moments}
+    \sum_{s \in \Stab_n} \abs{\braket{s}{a}}^2 \abs{\braket{s}{b}}^2
+    \bigl( \abs{\braket{s}{a}}^2 - \abs{\braket{s}{b}}^2 \bigr)
+    = \kappa_n\, (p_a - p_b)\, (p_a p_b + 2g) .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By~\eqref{eq:design}, $\sum_s \abs{\braket{s}{a}}^4 \abs{\braket{s}{b}}^2
+= \bra{a \otimes a \otimes b} \sum_s (\ketbra{s}{s})^{\otimes 3} \ket{a
+\otimes a \otimes b} = (N_n / 6 D_3) \sum_\sigma \bra{a \otimes a
+\otimes b} W_\sigma \ket{a \otimes a \otimes b}$. The identity and the
+transposition of the first two factors contribute $p_a^2 p_b$ each; the
+other two transpositions and the two $3$-cycles each move $b$ to a
+position occupied by $a$ and contribute $\braket{a}{b}
+\braket{b}{a}\braket{a}{a} = p_a g$ each. So the sum is $(N_n / 6 D_3)(2
+p_a^2 p_b + 4 p_a g)$, and by symmetry $\sum_s \abs{\braket{s}{a}}^2
+\abs{\braket{s}{b}}^4 = (N_n / 6 D_3)(2 p_a p_b^2 + 4 p_b g)$. The
+difference is $(N_n / 3 D_3)(p_a - p_b)(p_a p_b + 2g)$, and $6 D_3 = D(D
++ 1)(D + 2)$.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:reduction}]
+Normalize $\psi$ to a unit vector. If $d = 1$ take $C = \I$ and no
+projection. Let $d \geq 2$. By Lemma~\ref{lem:paulitest} there is a $P
+\in \Paulis_d$, $P \neq \I$, with $0 < \abs{\braket{\psi}{P\psi}} < 1$,
+and by Lemma~\ref{lem:transitive} a Clifford $C$ with $C P C^{\dagger} =
+Z_1$. Let $\phi = C\psi = \ket{0} \otimes a + \ket{1} \otimes b$ be the
+slice decomposition of $\phi$ along the first qubit, with $a$ and $b$
+vectors on $d - 1$ qubits, and set $p_a = \norm{a}^2$ and $p_b =
+\norm{b}^2$. Then $p_a + p_b = 1$ and $p_a - p_b = \braket{\phi}{Z_1
+\phi} = \braket{\psi}{P \psi}$, so $p_a \neq p_b$ and both are
+positive. For $s \in \Stab_{d-1}$ the vector~\eqref{eq:reduction} is
+\begin{equation}
+    v_s = (\I \otimes \bra{s}) \phi = \braket{s}{a} \ket{0} +
+    \braket{s}{b} \ket{1} .
+\end{equation}
+Suppose, for a contradiction, that every $v_s$ is zero or a stabilizer
+state. A single-qubit vector $v_0 \ket{0} + v_1 \ket{1}$ is zero or a
+stabilizer state exactly when $v_0 = 0$, or $v_1 = 0$, or $(v_1/v_0)^4
+= 1$ (Note~1b); in each case $v_0 v_1 (\abs{v_0}^2 - \abs{v_1}^2) = 0$.
+So every summand on the left of~\eqref{eq:moments}, with $n = d - 1$,
+vanishes, while the right side is $\kappa_{d-1} (p_a - p_b)(p_a p_b +
+2g)$ with $\kappa_{d-1} > 0$, $p_a \neq p_b$, and $p_a p_b > 0$, which
+is nonzero. Hence some $v_s$ is a non-stabilizer single-qubit vector.
+For the last claim, $s$ is a Clifford image of $\ket{0^{d-1}}$, say $s
+= C'^{\dagger} \ket{0^{d-1}}$ up to phase, so $\I \otimes \bra{s} = (\I
+\otimes \bra{0^{d-1}})(\I \otimes C')$ up to phase, and $\psi \mapsto
+v_s$ is the Clifford $(\I \otimes C') C$ followed by the restriction of
+the last $d - 1$ qubits to $0$.
+\end{proof}
+
+The design property enters only through the single
+identity~\eqref{eq:moments}, and it is used at degree three: the
+condition on each $v_s$ has degree three in $\ketbra{s}{s}$, and the
+degree-two moments $\sum_s \abs{\braket{s}{a}}^2 \abs{\braket{s}{b}}^2$
+are compatible with every $v_s$ being a stabilizer state.
+
+\section{Proofs of the theorem and the corollary}
+
+\begin{proof}[Proof of Theorem~\ref{thm:twosided}]
+Let $\Pi$ be the postselected map of Lemma~\ref{lem:reduction}, so that
+$v = \Pi \psi$ is a non-stabilizer single-qubit vector. By
+Proposition~\ref{prop:exponent}, $\chi(\psi^{\otimes m}) \geq
+\chi(v^{\otimes m})$ for every $m$ and $c_\psi \geq c_v$. Note~1b,
+Theorem~3, gives $\chi(v^{\otimes m}) \geq \chi(T^{\otimes
+\floor{m/3}})/2$, which is $\Omega(m^2 / \log^2 m)$
+by~\cite{mehraban2024quadratic, gosset2026state}, and $c_v \geq
+c_T/3$. This is~\eqref{eq:lower} and the lower bound
+in~\eqref{eq:twosided}; the upper bound is Theorem~\ref{thm:upper},
+item~3.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:consequences}]
+Item~1: $c_\phi \leq 4(2^{d'} - 1)\, c_T \leq 12 (2^{d'} - 1)\, c_\psi$
+by the two halves of~\eqref{eq:twosided}. Item~2: $c_T > 0$ is
+equivalent to $\chi(T^{\otimes m}) = 2^{\Omega(m)}$, since
+$\chi(T^{\otimes m}) \geq 2^{c_T m}$ for every $m$ by the infimum
+characterization (Note~0, Proposition~2) and, conversely, a bound
+$\chi(T^{\otimes m}) \geq K 2^{\epsilon m}$ for all large $m$ forces
+$c_T \geq \epsilon$. If $c_T > 0$ then~\eqref{eq:lower} gives
+$\chi(\psi^{\otimes m}) \geq 2^{c_T \floor{m/3}}/2 = 2^{\Omega(m)}$ for
+every non-stabilizer $\psi$ on any $d$; this implies the existence
+statement, with $\psi = T$ and $d = 1$. If some $\psi$ on $d$ qubits
+has $\chi(\psi^{\otimes m}) \geq K 2^{\epsilon m}$ for all large $m$,
+then $\psi$ is not a stabilizer state, $c_\psi \geq \epsilon > 0$, and
+$c_T \geq c_\psi / (4(2^d - 1)) > 0$ by Theorem~\ref{thm:upper}. Item~3
+is~\eqref{eq:lower}.
+\end{proof}
+
+\section{Remarks}
+
+\begin{remark}[the constant]
+\label{rem:constant}
+The Toffoli count $(2^d - 1)(m - h(m))$ is $2^d - 1$ Hamming weights of
+$m$ bits, each at the cost $m - h(m)$, which is the multiplicative
+complexity of the Hamming weight over $\F_2$~\cite{boyar2008tight};
+the parity columns cost nothing. No optimality is claimed: the $2^d -
+1$ weights are computed independently, and a joint computation of the
+letter count, whose output has only about $(2^d - 1) \log_2 (m + 1)$
+bits, might need fewer nonlinear gates. Any postselected Clifford
+circuit with $\tau(m)$ Toffoli gates that isolates every $L_\mu$ gives
+$c_\psi \leq 4 \lim_m \tau(m)/m\, c_T$.
+\end{remark}
+
+\begin{remark}[smaller alphabets]
+\label{rem:support}
+If the support of $\psi$ lies in an affine subspace of $\F_2^d$ of
+dimension $d' < d$, then a product of $X$ gates and CNOT gates maps that
+subspace onto $\F_2^{d'} \times \{0^{d - d'}\}$, so $C \psi = \psi'
+\otimes \ket{0^{d - d'}}$ for a Clifford $C$ and a vector $\psi'$ on
+$d'$ qubits, and $c_\psi = c_{\psi'} \leq 4(2^{d'} - 1)\, c_T$ by
+Proposition~\ref{prop:exponent}. In the prefactor of~\eqref{eq:upper}
+only the letter counts supported on $\supp(\psi)$ contribute, since
+$\psi^\mu = 0$ otherwise, so $\binom{m + q - 1}{q - 1}$ may be replaced
+by $\binom{m + \sigma - 1}{\sigma - 1}$ with $\sigma =
+\abs{\supp(\psi)}$; this does not change the exponent bound.
+\end{remark}
+
+\begin{remark}[what is used]
+\label{rem:used}
+From the series: Note~0, Lemma~1 and Proposition~2; Note~1, Lemmas~5,
+6, and~7; Note~1b, Theorem~3. From the literature: the four-$T$
+postselected Toffoli through Note~1; the $3$-design property of
+stabilizer states~\cite{kueng2015qubit, webb2016clifford,
+zhu2017multiqubit}, used only as identity~\eqref{eq:design}; and the
+magic-state lower bound $\Omega(m^2/\log^2 m)$~\cite{mehraban2024quadratic,
+gosset2026state} through Note~1b. The Pauli test and the transitivity
+lemma are standard and proved here for completeness. The sanity-check
+script \texttt{all\_states\_transfer\_checks.py} verifies numerically,
+on small instances, the expansion~\eqref{eq:expansion} and the
+count~\eqref{eq:count}; the injectivity of Lemma~\ref{lem:parity} and
+the Walsh basis; the counting circuit of Lemma~\ref{lem:prepare} as a
+classical reversible circuit on every input, including the Toffoli count
+$(2^d - 1)(m - h(m))$; the Pauli test on random and stabilizer states;
+identity~\eqref{eq:design} at $n = 1, 2$ over the $6$ and $60$
+stabilizer states and identity~\eqref{eq:moments} at $n = 1, 2, 3$ with
+$\kappa_1 = 1/2$, $\kappa_2 = 1$, $\kappa_3 = 3$; and
+Lemma~\ref{lem:reduction} on random two- and three-qubit states, on the
+CCZ state, where projecting two qubits onto $\ket{+}$ leaves $2\ket{0}
++ \ket{1}$, and on states of the form $\alpha \ket{0} \otimes s_0 +
+\beta \ket{1} \otimes s_1$ with orthogonal stabilizer $s_0, s_1$ and
+$\abs{\alpha} \neq \abs{\beta}$, whose computational slices are all
+stabilizer states. In every case the moment sum was nonzero and some
+stabilizer projection produced a non-stabilizer qubit.
+\end{remark}
+
+\begin{problem}
+Lower the constant $4(2^d - 1)$: is $c_\psi \leq C c_T$ with $C$
+independent of $d$, or is $c_\psi = c_T$ for every non-stabilizer
+$\psi$? The lower constant $1/3$ is already independent of $d$, so an
+upper constant independent of $d$ would make all non-stabilizer states
+on any bounded number of qubits equivalent up to one absolute factor.
+Determine the multiplicative complexity of the letter-count map $x
+\mapsto \mu(x)$ on $(\F_2^d)^m$; the count $(2^d - 1)(m - h(m))$ is an
+upper bound on it.
+\end{problem}
+
+\begin{thebibliography}{9}
+
+\bibitem{kueng2015qubit}
+R.~Kueng and D.~Gross,
+\newblock Qubit stabilizer states are complex projective 3-designs,
+\newblock arXiv:1510.02767 (2015).
+
+\bibitem{webb2016clifford}
+Z.~Webb,
+\newblock The Clifford group forms a unitary 3-design,
+\newblock Quantum Information and Computation \textbf{16}, 1379--1400
+(2016), arXiv:1510.02769.
+
+\bibitem{zhu2017multiqubit}
+H.~Zhu,
+\newblock Multiqubit Clifford groups are unitary 3-designs,
+\newblock Physical Review A \textbf{96}, 062336 (2017), arXiv:1510.02619.
+
+\bibitem{boyar2008tight}
+J.~Boyar and R.~Peralta,
+\newblock Tight bounds for the multiplicative complexity of symmetric
+functions,
+\newblock Theoretical Computer Science \textbf{396}, 223--246 (2008).
+
+\bibitem{mehraban2024quadratic}
+S.~Mehraban and M.~Tahmasbi,
+\newblock Quadratic lower bounds on the approximate stabilizer rank: a
+probabilistic approach,
+\newblock Proceedings of the 56th Annual ACM Symposium on Theory of
+Computing (STOC 2024), 608--619, arXiv:2305.10277.
+
+\bibitem{gosset2026state}
+D.~Gosset, R.~Kothari, and K.~Wu,
+\newblock Quantum state preparation with optimal $T$-count,
+\newblock Quantum \textbf{10}, 2168 (2026), arXiv:2411.04790.
+
+\end{thebibliography}
+
+\end{document}

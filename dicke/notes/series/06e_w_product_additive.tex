@@ -1,0 +1,499 @@
+\input{preamble}
+
+\newcommand{\Lag}{\mathcal{L}}
+\newcommand{\W}{\mathcal{W}}
+
+\title{Two copies of the $W$ state, III: the additive lower bound\\
+$\gamma(a,b) \geq \ceil{a/2} + \ceil{b/2} - 1$ and the value $\gamma(3,4)
+= 4$}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note proves the additive lower bound $\gamma(a, b) = \chi(\wst{a}
+\otimes \wst{b}) \geq \ceil{a/2} + \ceil{b/2} - 1$ for all $a, b \geq
+1$, its weighted form, and its extension to $k$ factors, $\chi(\wst{m_1}
+\otimes \cdots \otimes \wst{m_k}) \geq \sum_j \ceil{m_j/2} - (k - 1)$.
+The proof runs the projection-separation induction directly on the
+layer, and the parity that the induction of Note~6b lost is recovered by
+one observation: every term of an optimal decomposition is fixed, up to
+sign, by every Pauli symmetry of the target. The same argument proves
+the weighted $W$ theorem, so the lower bound $\chi(\wst{n}) \geq
+\ceil{n/2}$ that Note~3 cites is proved within the series. The note then
+records the exact computation giving $\gamma(3, 4) = 4$, with two
+independent certificates, and deduces $\gamma(4, 4) = 4$. It supersedes
+Theorem~1 of Note~6b and the lower bounds of its table.
+
+\section{Statement}
+
+Notation is that of Note~0 and Note~6b: $L$ and $R$ are the two sets of
+qubits, $e_i$ and $f_j$ the unit strings, $\psi_{a,b} = \delta_{a,1}
+\otimes \delta_{b,1} = \sum_{i,j} \ket{e_i + f_j}$, and $\gamma(a, b) =
+\chi(\psi_{a,b})$. For a Hermitian Pauli operator $Q$ and a sign
+$\epsilon$, $\Pi^\epsilon_Q = (\I + \epsilon Q)/2$. The Lagrangian
+$\Lag_s$ of a stabilizer state $s$ is the set of Pauli operators $P$,
+modulo phase, with $Ps \in \{\pm s, \pm is\}$ (Note~0); for a nonzero
+vector $\phi$ the symmetry group $G_\phi$ is the set of Hermitian Pauli
+operators $P$ with $P\phi = \pm\phi$, modulo phase. Two Pauli operators
+commute or anticommute, and $G_\phi$ is a commuting set, since two
+anticommuting symmetries would give $\phi = -\phi$. A decomposition
+$\phi = \sum_{j \leq r} c_j s_j$ is optimal if $r = \chi(\phi)$; its
+terms are then linearly independent and its coefficients nonzero
+(Note~0).
+
+\begin{lemma}[symmetries pass to the terms]
+\label{lem:symmetry}
+Let $\phi \neq 0$, let $P \in G_\phi$, and let $Q$ be a Hermitian Pauli
+operator anticommuting with $P$. Then $\chi(\Pi^\epsilon_Q \phi) =
+\chi(\phi)$ for both signs $\epsilon$. Consequently every term $s$ of
+every optimal decomposition of $\phi$ satisfies $Ps = \pm s$; that is,
+$G_\phi \subseteq \Lag_s$.
+\end{lemma}
+
+\begin{corollary}
+\label{cor:parity}
+Every term of an optimal decomposition of $\psi_{a,b}$ is an
+eigenvector of $Z_L = \prod_{i \in L} Z_i$ and of $Z_R = \prod_{j \in
+R} Z_j$, is supported in the strings of bidegree $(\text{odd},
+\text{odd})$, and has a Lagrangian all of whose $X$-parts have even
+weight on $L$ and on $R$. Every term of an optimal decomposition of
+$\delta_{n,k}$, $0 < k < n$, is supported in the strings of weight
+congruent to $k$ modulo $2$.
+\end{corollary}
+
+\begin{theorem}[additive bound, weighted, $k$ factors]
+\label{thm:additive}
+Let $k \geq 1$, let $\{1, \dots, n\} = B_1 \sqcup \cdots \sqcup B_k$ be
+a partition into blocks of sizes $m_1, \dots, m_k \geq 1$, and let
+$\phi = \sum \alpha_{i_1 \cdots i_k} \ket{e_{i_1} + \cdots + e_{i_k}}$,
+the sum over $i_1 \in B_1, \dots, i_k \in B_k$, with every coefficient
+nonzero. Then
+\begin{equation}
+    \label{eq:additive}
+    \chi(\phi) \geq \sum_{j=1}^{k} \Bigceil{\frac{m_j}{2}} - (k - 1).
+\end{equation}
+In particular $\chi(\wst{m_1} \otimes \cdots \otimes \wst{m_k}) \geq
+\sum_j \ceil{m_j/2} - k + 1$; for $k = 2$, $\gamma(a, b) \geq \ceil{a/2}
++ \ceil{b/2} - 1$ for all $a, b \geq 1$, and the same holds for
+$\sum_{i,j} \alpha_{ij} \ket{e_i + f_j}$ with nonzero weights; for $k =
+1$ it is the weighted $W$ theorem $\chi(\sum_{i \leq m} \alpha_i
+\ket{e_i}) \geq \ceil{m/2}$ for nonzero $\alpha_i$.
+\end{theorem}
+
+The bound of Note~6b, Theorem~1, is $\ceil{(a + b)/2} - 1$; the two
+agree unless $a$ and $b$ are both odd, where~\eqref{eq:additive} is
+larger by one. Through the block projection of Note~7, Theorem~4, the
+$k$-factor bound gives $\chi(\dk{n}{k}) \geq \max \sum_j \ceil{m_j/2} -
+k + 1$ over partitions $n = m_1 + \cdots + m_k$; the maximum is
+$\floor{(n + k)/2} - k + 1 = \ceil{(n - k + 1)/2}$, attained when all
+but at most one block have odd size, which is exactly Theorem~3 of
+Note~3. The extension holds but adds nothing at the Dicke states.
+
+\begin{theorem}[computation]
+\label{thm:34}
+$\gamma(3, 4) = 4$ and $\gamma(4, 4) = 4$; hence $\gamma(a, b) \geq 4$
+for all $a \geq 3$, $b \geq 4$. Moreover $\psi_{3,3}$ has exactly two
+decompositions with three terms, the two forms of the block identity of
+Note~6b.
+\end{theorem}
+
+The additive bound gives $3$ at $(3,4)$ and at $(4,4)$, so it is a lower
+bound that is attained at $(1, b)$, $(2, b)$, and $(3, 3)$ and is strict
+from $(3, 4)$ on; the exact values known are $\gamma(1, b) = \gamma(2,
+b) = \ceil{b/2}$, $\gamma(3, 3) = 3$, $\gamma(3, 4) = 4$, and $\gamma(4,
+4) = 4$. Note~6i adds $\gamma(3, 5) = \gamma(3, 6) = 5$ and $\gamma(4,
+5) \geq 5$, by exhaustive lifts of the complete lists of optimal
+decompositions of $\psi_{3,4}$ and $\psi_{4,4}$, so that $\gamma(4, 5)
+\in \{5, 6\}$ and the additive bound, which gives $4$ at all three
+cells, is strict there as well.
+
+\section{Proof of the bounds}
+
+\begin{proof}[Proof of Lemma~\ref{lem:symmetry}]
+Let $P\phi = \lambda\phi$ with $\lambda = \pm 1$. Since $P$ anticommutes
+with $Q$, $PQ\phi = -QP\phi = -\lambda Q\phi$, so $Q\phi$ lies in the
+$(-\lambda)$-eigenspace of $P$ and $\Pi^\lambda_P Q\phi = 0$, while
+$\Pi^\lambda_P \phi = \phi$. Hence
+\begin{equation}
+    \label{eq:free}
+    \Pi^\lambda_P \Pi^\epsilon_Q \phi = \frac{1}{2} \Pi^\lambda_P (\phi
+    + \epsilon Q\phi) = \frac{1}{2} \phi,
+\end{equation}
+and since Pauli projections do not increase $\chi$ (Note~0, Lemma~1),
+$\chi(\phi) \leq \chi(\Pi^\epsilon_Q \phi) \leq \chi(\phi)$. Now let
+$\phi = \sum_{j \leq r} c_j s_j$ be optimal and suppose some $Q \in
+\Lag_{s_1}$ anticommutes with $P$. As $Q$ is Hermitian, $Q^2 = \I$ and
+$Qs_1 = \eta s_1$ with $\eta = \pm 1$, so $\Pi^{-\eta}_Q$ annihilates
+$s_1$, and $\Pi^{-\eta}_Q \phi = \sum_{j \geq 2} c_j \Pi^{-\eta}_Q s_j$
+lies in the span of at most $r - 1$ stabilizer states (each image is a
+stabilizer state or zero), giving $\chi(\Pi^{-\eta}_Q \phi) \leq r - 1 <
+\chi(\phi)$, which contradicts~\eqref{eq:free}. So every element of
+$\Lag_{s_1}$ commutes with $P$; since a Lagrangian is its own commutant
+among Pauli operators modulo phase (Note~0, proof of Lemma~1), $P \in
+\Lag_{s_1}$, and $Ps_1 = \pm s_1$ because $P$ is Hermitian.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:parity}]
+The symmetry group of $\psi_{a,b}$ contains $Z_L$ and $Z_R$, since every
+layer point has odd weight on each side. By Lemma~\ref{lem:symmetry}
+each term $s_j$ is an eigenvector of both, so $(-1)^{\abs{x_L}}$ and
+$(-1)^{\abs{x_R}}$ are constant on its support, which therefore lies in
+one bidegree-parity class $C$; and the $X$-part $u$ of any element of
+$\Lag_{s_j}$ commutes with $Z_L$ and $Z_R$, that is, $\abs{u_L}$ and
+$\abs{u_R}$ are even. The terms supported in a class $C \neq
+(\text{odd}, \text{odd})$ sum to the restriction of $\psi_{a,b}$ to $C$,
+which is zero; a vanishing combination with nonzero coefficients of
+linearly independent vectors is empty, so there are no such terms. For
+$\delta_{n,k}$ the symmetry $Z^{\otimes n}$ gives the same argument with
+the two weight parities.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:additive}]
+Write $m = (m_1, \dots, m_k)$, let $\W(m)$ be the class of vectors
+$\phi$ of the theorem, $\mu(m) = \min\{\chi(\phi) : \phi \in \W(m)\}$,
+and $\beta(m) = \sum_j \ceil{m_j/2} - (k - 1)$. Every point of the
+support of $\phi \in \W(m)$ has weight exactly $1$ on each block, so
+$Z_{B_j} \phi = -\phi$ for $Z_{B_j} = \prod_{i \in B_j} Z_i$ and every
+$j$. We prove $\mu(m) \geq \beta(m)$ by induction on $n = \sum_j m_j$;
+fix $\phi \in \W(m)$ with $r = \chi(\phi)$ and an optimal decomposition
+$\phi = \sum_{l \leq r} c_l s_l$.
+
+If $k = 1$ and $m_1 \leq 2$, then $r \geq 1 = \beta(m)$. If $k \geq 2$
+and some $m_j \leq 2$, pick $p \in B_j$ and restrict $x_p = 1$ and the
+other coordinates of $B_j$ to $0$. The surviving points are the
+$e_{i_1} + \cdots + e_{i_k}$ with $i_j = p$, whose coefficients are
+nonzero, so the result is a vector of $\W(m')$ on the other blocks,
+where $m'$ is $m$ with $m_j$ deleted, tensored with a basis vector on
+$B_j$. Restrictions do not increase $\chi$ and stabilizer tensor
+factors do not change it (Note~0), so $r \geq \mu(m') \geq \beta(m') =
+\beta(m) - \ceil{m_j/2} + 1 = \beta(m)$.
+
+Let now every $m_j \geq 3$. If every term $s_l$ is a computational basis
+vector, then $r \geq \abs{\supp \phi} = \prod_j m_j \geq \sum_j m_j \geq
+\beta(m)$, the middle inequality because $xy \geq x + y$ for $x, y \geq
+2$. Otherwise some term, say $s_1$, has $\Lag_{s_1} \neq \{Z^z : z \in
+\F_2^n\}$, and as both sets have $2^n$ elements, $\Lag_{s_1}$ contains
+an operator $Q = \theta X^u Z^v$ with $u \neq 0$, Hermitian for a
+suitable $\theta \in \{\pm 1, \pm i\}$. By Lemma~\ref{lem:symmetry} with
+$P = Z_{B_j}$, the operator $Q$ commutes with every $Z_{B_j}$, that is,
+$\abs{u \cap B_j}$ is even for every $j$; since $u \neq 0$, some block
+$B_j$ contains two distinct coordinates $p, q$ with $u_p = u_q = 1$. Let
+$\eta = \pm 1$ with $Qs_1 = \eta s_1$, so that $\chi(\Pi^{-\eta}_Q \phi)
+\leq r - 1$ (Note~0, Lemma~1), and restrict $\Pi^{-\eta}_Q \phi = (\phi -
+\eta Q\phi)/2$ to $x_p = x_q = 0$. The vector $Q\phi$ is supported on
+$\supp\phi + u$, and a point $x + u$ with $x \in \supp \phi$ has $(x +
+u)_p = x_p + 1$ and $(x + u)_q = x_q + 1$, which both vanish only if
+$x_p = x_q = 1$, impossible since $x$ has weight $1$ on $B_j$. So the
+restriction of $Q\phi$ is zero, and the restriction of $\Pi^{-\eta}_Q
+\phi$ is one half of the restriction of $\phi$, namely $\frac{1}{2}
+\sum \alpha_{i_1 \cdots i_k} \ket{e_{i_1} + \cdots + e_{i_k}}$ over the
+indices with $i_j \notin \{p, q\}$, an element of $\W(m - 2e_j)$; here
+$m_j - 2 \geq 1$. Hence $r - 1 \geq \mu(m - 2e_j) \geq \beta(m - 2e_j)
+= \beta(m) - 1$.
+
+In every case $r \geq \beta(m)$. The tensor product $\wst{m_1} \otimes
+\cdots \otimes \wst{m_k}$ is, up to a scalar, the element of $\W(m)$
+with all coefficients $1$. For $k = 1$ the class $\W(m)$ consists of the
+vectors $\sum_i \alpha_i \ket{e_i}$ with nonzero weights, which is the
+weighted $W$ theorem without a $\ket{0^m}$ term; a term $\gamma
+\ket{0^m}$ with $\gamma \neq 0$ is removed by the odd-parity projector
+$(\I - Z^{\otimes m})/2$ without increasing $\chi$ (Note~0, Lemma~1), so
+the bound $\ceil{m/2}$ holds for every $\gamma$.
+\end{proof}
+
+The parity was lost in Note~6b at the cost $(1, 1)$ of its Lemma~7,
+which arises for $X$-parts $u$ with $\abs{u_L} = 1$ or $\abs{u_R} = 1$;
+by Lemma~\ref{lem:symmetry} no term of an optimal decomposition has such
+an operator in its Lagrangian, and the junk at bidegrees $(1, 0)$, $(0,
+1)$, $(0, 0)$ that Note~6b carried along is unnecessary, because the two
+restrictions remove the whole translate $\supp\phi + u$ at once. For the
+unweighted target and $a, b \geq 3$ the proof gives the recursion
+$\gamma(a, b) \geq \min(ab,\ 1 + \min(\gamma(a - 2, b), \gamma(a, b -
+2)))$; seeded with the exact values below and with $\gamma(1, b) =
+\gamma(2, b) = \ceil{b/2}$, it certifies nothing beyond the additive
+bound and the monotonicity $\gamma(a, b) \geq \gamma(a - 1, b)$, and by
+Note~3, Theorem~5, no recursion of this shape certifies more than a
+linear bound.
+
+\section{The value $\gamma(3,4) = 4$}
+
+For $m \geq 1$ let $g_m = \ind{\{y \in \F_2^m : \abs{y} \leq 1\}}$. The
+CNOT circuit $U_m = \prod_{l < m} \op{CNOT}(l \to m)$ maps $\ket{y}$ to
+$\ket{y'} \otimes \ket{\abs{y} \bmod 2}$ with $y'$ the first $m - 1$
+bits, so $U_m \delta_{m,1} = g_{m-1} \otimes \ket{1}$ and
+\begin{equation}
+    \label{eq:reduce}
+    \gamma(a, b) = \chi(g_{a-1} \otimes g_{b-1})
+\end{equation}
+by Clifford invariance and the invariance of $\chi$ under stabilizer
+tensor factors (Note~0). In particular $\gamma(3, 4) = \chi(g_2 \otimes
+g_3)$, a vector on five qubits with twelve entries equal to $1$. The
+upper bound $\gamma(3,4) \leq 4$ is the product bound of Note~6; the
+lower bound is an exhaustive exact computation deciding whether a given
+vector on five qubits lies in the span of three stabilizer states, run
+against the complete dictionary of the $N_5 = 2\,423\,520$ five-qubit
+stabilizer states (Note~5, Proposition~5). Its soundness rests on three
+lemmas. Throughout, a stabilizer ray is a nonzero scalar multiple of a
+stabilizer state, and for a Hermitian Pauli $Q$, a sign $\epsilon$, and
+a stabilizer ray $w$ with $Qw = \epsilon w$,
+\begin{equation}
+    \label{eq:fiber}
+    T(w, Q, \epsilon) = \{ t \text{ a stabilizer ray} : \Pi^\epsilon_Q t
+    = w \}.
+\end{equation}
+
+\begin{lemma}[the fiber of a projection]
+\label{lem:fiber}
+$T(w, Q, \epsilon)$ consists of $w$ and the vectors $w + \lambda Pw$
+with $P$ a Hermitian Pauli operator anticommuting with $Q$ and $\lambda
+\in \{\pm 1\}$; it is finite.
+\end{lemma}
+
+\begin{proof}
+Let $P$ anticommute with $Q$ and $t = w + \lambda Pw$. Then $QPw =
+-PQw = -\epsilon Pw$, so $\Pi^\epsilon_Q t = \frac{1}{2}(w + \lambda Pw
++ w - \lambda Pw) = w$. Moreover $Pt = Pw + \lambda w = \lambda t$, and
+every $h \in \Lag_w$ commuting with $P$ fixes $t$ up to the phase it
+gives $w$; the elements of $\Lag_w$ commuting with $P$ form a subgroup
+of index $2$, since $Q \in \Lag_w$ anticommutes with $P$, and together
+with $P$ they generate a commuting group of $2^n$ Pauli operators fixing
+$t$ up to phase. Finally $t \neq 0$, because $\braket{w}{Pw} =
+\braket{Qw}{QPw} = -\braket{w}{Pw}$ vanishes while $w, Pw \neq 0$. So
+$t$ is a stabilizer ray in $T(w, Q, \epsilon)$. Conversely let $t \in
+T(w, Q, \epsilon)$. If $Qt = \pm t$ then $\Pi^\epsilon_Q t \in \{t,
+0\}$, so $t = w$. Otherwise $Q \notin \Lag_t$; the elements of $\Lag_t$
+commuting with $Q$ form a subgroup $H$ of index $2$, and by Note~0,
+Lemma~1, $w = \Pi^\epsilon_Q t$ is fixed up to phase by $H$ and by $Q$,
+so $\Lag_w$ is generated by $H$ and $Q$. Pick $P \in \Lag_t \setminus
+H$, Hermitian with $Pt = \eta t$, $\eta = \pm 1$; it anticommutes with
+$Q$, so $P \Pi^\epsilon_Q = \Pi^{-\epsilon}_Q P$ and $\Pi^{-\epsilon}_Q
+t = \eta \Pi^{-\epsilon}_Q P t = \eta P \Pi^\epsilon_Q t = \eta Pw$.
+Hence $t = \Pi^\epsilon_Q t + \Pi^{-\epsilon}_Q t = w + \eta Pw$.
+\end{proof}
+
+\begin{lemma}[two-term decompositions]
+\label{lem:two}
+Let $v = c_2 t_2 + c_3 t_3$ with $t_2, t_3$ linearly independent
+stabilizer states and $c_2 c_3 \neq 0$. Then, after renumbering, there
+are a Hermitian Pauli operator $Q' \notin G_v$ and a sign $\epsilon'$
+such that $w = \Pi^{\epsilon'}_{Q'} v$ is a stabilizer ray different
+from $0$ and $v$, $c_3 t_3 \in T(w, Q', \epsilon')$, and $v - c_3 t_3 =
+c_2 t_2$.
+\end{lemma}
+
+\begin{proof}
+If $\Lag_{t_2} \subseteq G_v$ then, $G_v$ being a commuting set and
+$\Lag_{t_2}$ a maximal one, $\Lag_{t_2} = G_v$, so $v$ is fixed up to
+sign by every element of $\Lag_{t_2}$; the joint eigenspaces of that
+group are one-dimensional, and $v$ is not proportional to $t_2$ (else
+$c_3 t_3$ would be), so $v \perp t_2$. If also $\Lag_{t_3} \subseteq
+G_v$ then $v \perp t_3$ and $\braket{v}{v} = c_2 \braket{v}{t_2} + c_3
+\braket{v}{t_3} = 0$, a contradiction. So, after renumbering, some $Q'
+\in \Lag_{t_2} \setminus G_v$ exists; let $\epsilon'$ be the sign with
+$Q' t_2 = -\epsilon' t_2$. Then $w = \Pi^{\epsilon'}_{Q'} v = c_3
+\Pi^{\epsilon'}_{Q'} t_3$ is nonzero and different from $v$, because $Q'
+v \neq \pm v$, hence a stabilizer ray, and $\Pi^{\epsilon'}_{Q'}(c_3
+t_3) = w$ puts $c_3 t_3$ in $T(w, Q', \epsilon')$.
+\end{proof}
+
+Given $v$, the procedure $\op{Two}(v)$ runs over the Hermitian Pauli
+operators $Q' \neq \I$ and both signs, forms $w = \Pi^{\epsilon'}_{Q'}
+v$, discards it unless it is a stabilizer ray different from $0$ and
+$v$, lists $T(w, Q', \epsilon')$ by Lemma~\ref{lem:fiber}, and keeps
+every $t$ in the list for which $v - t$ is a stabilizer ray not
+proportional to $t$. Every pair it returns is a decomposition, and by
+Lemma~\ref{lem:two} every two-term decomposition of $v$ into independent
+stabilizer rays is returned.
+
+\begin{lemma}[one parameter]
+\label{lem:param}
+Let $u, d$ be vectors with $d \neq 0$ and $u$ not proportional to $d$,
+let $S = \supp u \cup \supp d$, and let $x_0$ be the first element of
+$S$. If $u - \alpha d$ is a stabilizer ray for some $\alpha \in
+\complex$, then either $\alpha$ lies in the finite set of the ratios
+$u(x)/d(x)$, $x \in \supp d$, and the numbers $(u(x_0) - \theta u(y)) /
+(d(x_0) - \theta d(y))$ for $y \in S \setminus \{x_0\}$ and $\theta \in
+\{\pm 1, \pm i\}$ with nonzero denominator, or $u - \alpha' d$ is a
+stabilizer ray for every $\alpha'$ outside that set.
+\end{lemma}
+
+\begin{proof}
+Let $t = u - \alpha d$ be a stabilizer ray with support $S_\alpha
+\subseteq S$. If some $x \in S \setminus S_\alpha$ has $d(x) \neq 0$
+then $\alpha = u(x)/d(x)$; if $d(x) = 0$ then $u(x) \neq 0$ and $x \in
+S_\alpha$; so $S_\alpha = S$ whenever $\alpha$ is not a ratio. Assume
+$S_\alpha = S$ and $\abs{S} \geq 2$. The entries of $t$ on $S$ have
+equal modulus and phases that are fourth roots of unity relative to one
+another, so for each $y \in S \setminus \{x_0\}$ there is $\theta_y$
+with $u(x_0) - \alpha d(x_0) = \theta_y (u(y) - \alpha d(y))$. If some
+denominator $d(x_0) - \theta_y d(y)$ is nonzero, $\alpha$ is one of the
+listed numbers. Otherwise $d(x_0) = \theta_y d(y)$ and hence $u(x_0) =
+\theta_y u(y)$ for every $y$, so $u$ and $d$ are both proportional on
+$S$ to the phased indicator $\sum_y \theta_y^{-1} \ket{y}$ with
+$\theta_{x_0} = 1$, and $u - \alpha' d$ is a nonzero multiple of it for
+every $\alpha'$ outside the ratios, a stabilizer ray exactly when that
+indicator is. If $\abs{S} = 1$, $u - \alpha' d$ is a point mass for
+every $\alpha'$ outside the ratios.
+\end{proof}
+
+\begin{proposition}[soundness of the search]
+\label{prop:search}
+Let $\psi$ be a vector on $n$ qubits that is not a stabilizer ray, with
+$\abs{\supp \psi} > 3$ and $\chi(\psi) > 2$. Then $\chi(\psi) \leq 3$ if
+and only if the following search finds a decomposition. For every
+Hermitian Pauli operator $Q$ with nonzero $X$-part and every sign
+$\epsilon$, let $v = \Pi^\epsilon_Q \psi$, skipping $v \in \{0, \psi\}$.
+\begin{enumerate}
+\item[(i)] If $v$ is a stabilizer ray: for every $b' \in T(v, Q,
+\epsilon)$, test whether $\psi - b'$ is a stabilizer ray or
+$\op{Two}(\psi - b')$ is nonempty.
+\item[(ii)] For every pair $(r, t)$ returned by $\op{Two}(v)$, every
+$a \in T(r, Q, \epsilon)$, and every $b \in T(t, Q, \epsilon)$, test
+whether $\psi - a - b$ is a stabilizer ray.
+\item[(iii)] If $v$ is a stabilizer ray: for every ordered pair $a' \neq
+b'$ in $T(v, Q, \epsilon)$, test whether $(\psi - b') - \alpha(a' - b')$
+is a stabilizer ray for some $\alpha \notin \{0, 1\}$ in the candidate
+set of Lemma~\ref{lem:param} for $u = \psi - b'$, $d = a' - b'$, or for
+one number outside it.
+\end{enumerate}
+Every decomposition found is a genuine one; the content is that none is
+missed.
+\end{proposition}
+
+\begin{proof}
+Let $\psi = c_1 t_1 + c_2 t_2 + c_3 t_3$ be a decomposition into three
+stabilizer states, necessarily optimal, so the $t_j$ are independent
+and the $c_j$ nonzero. Not all $t_j$ are basis vectors, since
+$\abs{\supp \psi} > 3$; say $t_1$ is not. A subspace contained in the
+union of two subspaces lies in one of them, and $\Lag_{t_1}$ lies
+neither in $\{Z^z\}$ nor in $G_\psi$ (a Lagrangian inside the commuting
+set $G_\psi$ would make $\psi$ a stabilizer ray), so $\Lag_{t_1}$
+contains a $Q \notin G_\psi$ with nonzero $X$-part. Let $\epsilon$ be
+the sign with $Qt_1 = -\epsilon t_1$, so $\Pi = \Pi^\epsilon_Q$
+annihilates $t_1$ and $v = \Pi\psi = c_2 \Pi t_2 + c_3 \Pi t_3$, which
+is not $0$ or $\psi$ because $Q \notin G_\psi$. If $\Pi$ annihilates
+$t_2$, then $v = c_3 \Pi t_3$ is a stabilizer ray, $b' = c_3 t_3 \in
+T(v, Q, \epsilon)$, and $\psi - b' = c_1 t_1 + c_2 t_2$ has rank at most
+$2$: step (i). If $\Pi t_2$ and $\Pi t_3$ are nonzero and independent,
+then $(c_2 \Pi t_2, c_3 \Pi t_3)$ is returned by $\op{Two}(v)$, $a =
+c_2 t_2$ and $b = c_3 t_3$ lie in the corresponding fibers, and $\psi -
+a - b = c_1 t_1$: step (ii). If $\Pi t_2 = \kappa \Pi t_3$ with $\kappa
+\neq 0$, then $v = (c_2 \kappa + c_3) \Pi t_3$ is a stabilizer ray; put
+$\alpha = c_2\kappa/(c_2\kappa + c_3)$, $a' = c_2 t_2/\alpha$, and $b' =
+c_3 t_3/(1 - \alpha)$, so that $\Pi a' = \Pi b' = v$, $a' \neq b'$,
+$\alpha \notin \{0, 1\}$, and $c_1 t_1 = \psi - \alpha a' - (1 - \alpha)
+b' = (\psi - b') - \alpha(a' - b')$; here $d = a' - b' \neq 0$ and $u =
+\psi - b'$ is not proportional to $d$, since otherwise $\psi \in
+\Span(a', b')$ would have rank at most $2$. Lemma~\ref{lem:param} puts
+$\alpha$ in the candidate set or makes every value outside it work:
+step (iii).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:34}]
+By~\eqref{eq:reduce}, $\gamma(3,4) = \chi(g_2 \otimes g_3)$; this vector
+is not a stabilizer ray, has support of size $12$, and has $\chi > 2$ by
+Theorem~\ref{thm:additive}. The proof of record is the exact certificate
+of \texttt{proofs/gamma\_3b\_exact.tex}, Section~5, with no
+floating-point operation in any decision. Slicing $g_2 \otimes g_3$
+along the last qubit gives the slices $g_2 \otimes g_2$ at $0$ and $g_2
+\otimes \ket{00}$ at $1$, and a three-term decomposition restricts at
+$0$ to a three-term decomposition of $g_2 \otimes g_2$ with all terms
+visible, since $\chi(g_2 \otimes g_2) = \gamma(3,3) = 3$ (Note~5,
+Lemma~4). The $36\,720$ four-qubit stabilizer states of the dictionary
+of Note~5 are re-verified by an integer test of the canonical form and
+by their count; the three-term decompositions of $g_2 \otimes g_2$ are
+enumerated by exact pivot reduction over $\integer[i]$, proportionality
+of the residues being decided by projective hashing modulo the prime
+$2\,013\,265\,921$, which is exact for entries of modulus at most $8$,
+and the two candidate triples are confirmed by Gaussian elimination over
+$\Qi$: they are the images under $U_3 \otimes U_3$ of the two forms of
+the block identity of Note~6b, which gives the uniqueness statement for
+$\psi_{3,3}$. By Note~5, Lemma~4, the slice at $1$ of each lifted term
+is $0$ or a fourth root of unity times a Pauli translate of its slice at
+$0$, $65$ options per term; all $2 \times 65^3 = 549\,250$ patterns are
+checked over $\integer[i]$, and none sums to $g_2 \otimes \ket{00}$.
+Hence $\chi(g_2 \otimes g_3) \geq 4$. Two earlier runs confirm this: the
+search of Proposition~\ref{prop:search} over all pairs $(Q, \epsilon)$
+with nonzero $X$-part on five qubits, whose stabilizer test rounds
+floating-point candidates with tolerance $10^{-7}$ before an exact
+recheck against the dictionary, found no decomposition, and the same
+search in enumeration mode produced the same two base decompositions,
+whose exact lift also found none.
+Finally $\gamma(4,4) \geq \gamma(3,4) = 4$ by restricting one coordinate
+of $L$ to $0$, $\gamma(4,4) \leq 4$ is the product bound, and
+monotonicity in each argument gives $\gamma(a,b) \geq 4$ for $a \geq 3$,
+$b \geq 4$.
+\end{proof}
+
+Controls of the computation: the search reports $\chi \leq 2$ for $g_3
+= \wst{4}$ and $g_1 \otimes g_2 = \wst{2} \otimes \wst{3}$ and $\chi > 2$
+for $g_4 = \wst{5}$ and $g_2 \otimes g_2$, finds three-term
+decompositions of $g_4$, $g_5$, and $g_2 \otimes g_2$, and on $210$
+random vectors built as combinations of two or three random four- and
+five-qubit stabilizer states with cancelling coefficients it found a
+decomposition every time.
+
+\section{What it is for, and what is open}
+
+Table~\ref{tab:data} lists the cells of Note~6b, Table~1, whose lower
+bound changes; the lower bounds of that table are superseded by
+Theorem~\ref{thm:additive} and Theorem~\ref{thm:34} throughout. When $a$
+or $b$ is even the additive bound equals the old one; the gain is one
+term at every $(\text{odd}, \text{odd})$ cell and one more at $(4,4)$ by
+monotonicity.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}cclll@{}}
+\toprule
+$(a,b)$ & $ab$ & Note~6b lower & lower now & upper \\
+\midrule
+$(3,4)$ & $12$ & $3$ & $4$, exact (Theorem~\ref{thm:34}) & $4$ \\
+$(3,5)$ & $15$ & $3$ & $5$, exact (Note~6i) & $5$ \\
+$(3,7)$ & $21$ & $4$ & $5$ (Theorem~\ref{thm:additive}) & $7$ \\
+$(4,4)$ & $16$ & $3$ & $4$, exact (monotone from $(3,4)$) & $4$ \\
+$(5,5)$ & $25$ & $4$ & $5$ (Theorem~\ref{thm:additive}) & $7$ \\
+$(5,7)$ & $35$ & $5$ & $6$ (Theorem~\ref{thm:additive}) & $10$ \\
+$(9,9)$ & $81$ & $8$ & $9$ (Theorem~\ref{thm:additive}) & $21$ \\
+$(15,15)$ & $225$ & $14$ & $15$ (Theorem~\ref{thm:additive}) & $57$ \\
+\bottomrule
+\end{tabular}
+\caption{Cells of Note~6b whose lower bound changes.}
+\label{tab:data}
+\end{table}
+
+What is proved: the additive bound with weights and any number of
+factors; that every term of an optimal decomposition commutes with the
+symmetries of the target, which confines the terms for $\psi_{a,b}$ to
+the odd-odd strings and for $\dk{n}{k}$ to one weight parity; the
+weighted $W$ theorem, so that Note~3, Theorem~2, no longer needs to be
+cited; and, by computation, $\gamma(3,4) = \gamma(4,4) = 4$ and the two
+three-term decompositions of $\psi_{3,3}$. The additive form is the
+exact limit of the one-term-per-projection mechanism on this family: it
+is attained at $(1,b)$, $(2,b)$, $(3,3)$ and strict by one at $(3,4)$
+and $(4,4)$, where the product bound is the truth, and strict at
+$(3,5)$, $(3,6)$, and $(4,5)$ (Note~6i). The block projection
+of Note~7 turns the $k$-factor bound into Theorem~3 of Note~3 and
+nothing more, so the route to a superlinear Dicke bound through tensor
+powers of $W$ states still needs an input of a different kind. Nothing
+here bears on whether $\gamma(m, m)$ is quadratic, and the values
+$\gamma(4,4) = 4 = 16/4$ and $\gamma(3,3) = 3 \geq 9/4$ are consistent
+with the conjecture $\gamma(a,b) \geq ab/4$ of Note~6b.
+
+\begin{problem}
+\label{prob:open}
+The values $\gamma(3,5)$ and $\gamma(3,6)$, left in $\{4, 5\}$ here,
+are both $5$ by Note~6i: a rank-$4$ exclusion of $g_2 \otimes g_4$, the
+image of $\psi_{3,5}$ under the reduction~\eqref{eq:reduce}, by the
+exhaustive lift of the complete list of optimal decompositions of
+$\psi_{3,4}$, gives $\gamma(3,5) = 5$, and monotonicity gives
+$\gamma(3,6) = 5$. What
+remains open here: does the weighted minimum $\min \chi(\sum_{i,j}
+\alpha_{ij} \ket{e_i + f_j})$ over nonzero weights at $(3,4)$ equal $4$
+as well? The computation above treats the unweighted target only.
+\end{problem}
+
+\end{document}

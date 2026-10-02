@@ -1,0 +1,102 @@
+{
+ "item": 4,
+ "cover": [
+  3745,
+  10503
+ ],
+ "coefficients": [
+  [
+   0.9999999999999998,
+   -0.0
+  ],
+  [
+   1.0,
+   -0.0
+  ]
+ ],
+ "order": [
+  4,
+  2,
+  6,
+  1,
+  5,
+  3,
+  7
+ ],
+ "tables": {
+  "4": {
+   "zero_residual_pairs": 0,
+   "pairs_feasible_some_orbit": 48,
+   "orbit_pair_incidences": 1488,
+   "seconds": 0.61
+  },
+  "2": {
+   "zero_residual_pairs": 0,
+   "pairs_feasible_some_orbit": 48,
+   "orbit_pair_incidences": 1488,
+   "seconds": 0.61
+  },
+  "6": {
+   "zero_residual_pairs": 0,
+   "pairs_feasible_some_orbit": 33,
+   "orbit_pair_incidences": 295,
+   "seconds": 0.59
+  },
+  "1": {
+   "zero_residual_pairs": 0,
+   "pairs_feasible_some_orbit": 48,
+   "orbit_pair_incidences": 1488,
+   "seconds": 0.61
+  },
+  "5": {
+   "zero_residual_pairs": 0,
+   "pairs_feasible_some_orbit": 33,
+   "orbit_pair_incidences": 295,
+   "seconds": 0.59
+  },
+  "3": {
+   "zero_residual_pairs": 0,
+   "pairs_feasible_some_orbit": 33,
+   "orbit_pair_incidences": 295,
+   "seconds": 0.59
+  },
+  "7": {
+   "zero_residual_pairs": 1,
+   "pairs_feasible_some_orbit": 641,
+   "orbit_pair_incidences": 11383,
+   "seconds": 0.59
+  }
+ },
+ "stage1_states_per_point": [
+  48,
+  2304,
+  432,
+  17280,
+  5088,
+  3456,
+  0
+ ],
+ "stage1_survivors": 0,
+ "survivor_orbit_incidences": 0,
+ "survivors": [],
+ "stage2": {
+  "flat_pairs": 0,
+  "assignments": 0
+ },
+ "solutions": [],
+ "decompositions": 0,
+ "seconds_stage1": 2.29,
+ "seconds_stage2": 0.0,
+ "which": "D72",
+ "target": "D(7,2)",
+ "n1": 3,
+ "N": 36720,
+ "pauli_orbits": 2295,
+ "git_commit": "77d6d9b04a1d783f9dc8496aeade51fd1b0c13bd",
+ "python": "3.14.7",
+ "numpy": "2.4.4",
+ "machine": "arm64",
+ "hostname": "vincentrusso-MacBook-Pro",
+ "generated": "2026-09-30T23:22:26-0400",
+ "sha256": "40b70c7afc9f6a11acc1de7a2ef5b7cebcc19730a008efe3ba8d9c271373c29f"
+}

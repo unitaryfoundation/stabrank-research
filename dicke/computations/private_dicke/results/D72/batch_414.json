@@ -1,0 +1,49 @@
+{
+ "batch": {
+  "index": 414,
+  "stage": "H2",
+  "item_ids": [
+   655136
+  ],
+  "n_items": 1
+ },
+ "which": "D72",
+ "target": "D(7,2)",
+ "n1": 3,
+ "rank": 4,
+ "N": 36720,
+ "matcher": "hybrid",
+ "bc_matcher": "hybrid",
+ "first_cap_s": 60.0,
+ "second_cap_s": 120.0,
+ "matcher_used": {
+  "hidden": 1
+ },
+ "partition_sha256": "6854a665bf4841ee3234ec6f596964301ec7fc50fa715b6eab8a7e243ba9115f",
+ "degenerate_sha256": "356b835ac3f3b9ce2a09dd1c3ca04b0b7c9c65fb79b7b52b35e7ed0238e15b97",
+ "covers": 1,
+ "matched": 1,
+ "refused": 0,
+ "solution_hist": {
+  "55539,12823,0": 1
+ },
+ "hits": [],
+ "hit_count": 0,
+ "decompositions": 0,
+ "undecided": [],
+ "fallbacks": [],
+ "deterministic_sha256": "df163bd0f4ffbc26fd3099c0054b1b1269f71346eb5a1f5b489567ccf21277a4",
+ "wall_s": 767.9677033424377,
+ "cpu_s": 810.8000000000001,
+ "started": "2026-09-25T17:41:49+00:00",
+ "ended": "2026-09-25T17:54:37+00:00",
+ "hostname": "b429c21234f4",
+ "git_commit": "91ab076b18d21674550e4848635cf3a5dee183ec",
+ "cover_cap_s": 3600.0,
+ "kernel_version": "Linux 6.8.0-51-generic",
+ "machine": "x86_64",
+ "python": "3.12.14",
+ "numpy": "2.3.5",
+ "hit_numerics": [],
+ "sha256": "e0428b8350d549afdb5389f090f16a56621a3509c2c6e74cef1dd5b90b9ba524"
+}

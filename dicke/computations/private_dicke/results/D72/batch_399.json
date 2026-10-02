@@ -1,0 +1,196 @@
+{
+ "batch": {
+  "index": 399,
+  "stage": "H3",
+  "item_ids": [
+   651849,
+   651907,
+   651965,
+   652023,
+   652081,
+   652139,
+   652197,
+   652255,
+   652313,
+   652371,
+   652429,
+   652487,
+   652545,
+   652603,
+   652661,
+   652719,
+   652777,
+   652835,
+   652893,
+   652951,
+   653009,
+   653067,
+   653125,
+   653183,
+   653241,
+   653299,
+   653357,
+   653415,
+   653473,
+   653531,
+   653589,
+   653647,
+   653705,
+   653763,
+   653821,
+   653879,
+   653937,
+   653995,
+   654053,
+   654111,
+   654169,
+   654227,
+   654285,
+   654343,
+   654401,
+   654459,
+   654517,
+   654575,
+   654633,
+   654691,
+   654749,
+   654807,
+   654865,
+   654923,
+   654981,
+   655039,
+   655097
+  ],
+  "n_items": 57
+ },
+ "which": "D72",
+ "target": "D(7,2)",
+ "n1": 3,
+ "rank": 4,
+ "N": 36720,
+ "matcher": "hybrid",
+ "bc_matcher": "hybrid",
+ "first_cap_s": 60.0,
+ "second_cap_s": 600.0,
+ "matcher_used": {
+  "hidden": 50,
+  "hidden->pauli->hidden": 7
+ },
+ "partition_sha256": "6854a665bf4841ee3234ec6f596964301ec7fc50fa715b6eab8a7e243ba9115f",
+ "degenerate_sha256": "356b835ac3f3b9ce2a09dd1c3ca04b0b7c9c65fb79b7b52b35e7ed0238e15b97",
+ "covers": 57,
+ "matched": 57,
+ "refused": 0,
+ "solution_hist": {
+  "56,0": 14,
+  "24,0": 2,
+  "60,0": 6,
+  "8,0": 4,
+  "54,0": 1,
+  "44,0": 1,
+  "352,0": 2,
+  "1733,6948,0": 2,
+  "176,0": 3,
+  "80,0": 1,
+  "59,0": 1,
+  "1197,4804,0": 3,
+  "1669,6692,0": 4,
+  "1081,3253,0": 2,
+  "168,0": 4,
+  "248,0": 1,
+  "686,1376,0": 2,
+  "1240,0": 1,
+  "464,0": 2,
+  "192,0": 1
+ },
+ "hits": [],
+ "hit_count": 0,
+ "decompositions": 0,
+ "undecided": [],
+ "fallbacks": [
+  {
+   "stage": "H3",
+   "cover": [
+    995,
+    1285,
+    4312
+   ],
+   "hidden": 1,
+   "reason": "CoverTimeout: hidden matcher over the 60s first cap, two-pass matcher over the 600s second cap"
+  },
+  {
+   "stage": "H3",
+   "cover": [
+    1285,
+    6419,
+    28494
+   ],
+   "hidden": 1,
+   "reason": "CoverTimeout: hidden matcher over the 60s first cap, two-pass matcher over the 600s second cap"
+  },
+  {
+   "stage": "H3",
+   "cover": [
+    1285,
+    7488,
+    8516
+   ],
+   "hidden": 1,
+   "reason": "CoverTimeout: hidden matcher over the 60s first cap, two-pass matcher over the 600s second cap"
+  },
+  {
+   "stage": "H3",
+   "cover": [
+    1285,
+    11879,
+    35183
+   ],
+   "hidden": 1,
+   "reason": "CoverTimeout: hidden matcher over the 60s first cap, two-pass matcher over the 600s second cap"
+  },
+  {
+   "stage": "H3",
+   "cover": [
+    1285,
+    13538,
+    17482
+   ],
+   "hidden": 1,
+   "reason": "CoverTimeout: hidden matcher over the 60s first cap, two-pass matcher over the 600s second cap"
+  },
+  {
+   "stage": "H3",
+   "cover": [
+    1285,
+    17388,
+    31670
+   ],
+   "hidden": 1,
+   "reason": "CoverTimeout: hidden matcher over the 60s first cap, two-pass matcher over the 600s second cap"
+  },
+  {
+   "stage": "H3",
+   "cover": [
+    1285,
+    20506,
+    29003
+   ],
+   "hidden": 1,
+   "reason": "CoverTimeout: hidden matcher over the 60s first cap, two-pass matcher over the 600s second cap"
+  }
+ ],
+ "deterministic_sha256": "de80e14cdba4f431a923fa5fbaabf154eb47eec7ea37fcbac4a1a2eef314868a",
+ "wall_s": 5450.057239532471,
+ "cpu_s": 5448.75,
+ "started": "2026-09-25T16:17:07+00:00",
+ "ended": "2026-09-25T17:47:57+00:00",
+ "hostname": "b429c21234f4",
+ "git_commit": "91ab076b18d21674550e4848635cf3a5dee183ec",
+ "cover_cap_s": 3600.0,
+ "kernel_version": "Linux 6.8.0-51-generic",
+ "machine": "x86_64",
+ "python": "3.12.14",
+ "numpy": "2.3.5",
+ "hit_numerics": [],
+ "sha256": "297b12e30d0fb6677e3742b26d760cbc2136edb01bca9c77a5fa7ba7dda3206e"
+}

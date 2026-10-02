@@ -1,0 +1,437 @@
+\input{preamble}
+
+\title{A five-qubit splitting of the symmetric subspace\\
+and the exponent $\csym \leq \log_2(3)/4$}
+\date{October 1, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note proves $S(5a + q) \leq 3^a S(a + q)$ for all $a, q \geq 0$:
+every spanning set of $\Sym_{a+q}$ by stabilizer states lifts, with a
+factor $3^a$, to a spanning set of $\Sym_{5a+q}$. The lift replaces each
+of $a$ five-qubit blocks by three Clifford images of a single qubit. It
+gives $S(n) \leq 4 \times 3^{(n-3)/4}$ for every $n \geq 1$, explicit
+verified sets with $S(16) \leq 135$, $S(17) \leq 162$, $S(18) \leq 216$,
+$S(19) \leq 324$, and $S(20) \leq 405$, the exponent $\csym \leq
+\log_2(3)/4 = 0.3962$, and the decay rate $1.6617$ for the layer
+constants, against $0.4427$ and $1.4774$ in Note~2d. The exponent is the
+one proved for the magic state in~\cite{qassim2021improved}, whose
+six-qubit cat-state decomposition uses the same three species of
+stabilizer state; the lift extends that exponent from $T^{\otimes m}$ to
+every permutation-symmetric vector, where the argument
+of~\cite{qassim2021improved} gave $1/2$.
+
+\section{Statement}
+
+Notation is that of Notes~0, 2, and~2d: $\delta_{n,k} = \sum_{\abs{x} =
+k} \ket{x}$ is the unnormalized Dicke indicator on $n$ qubits, $\Sym_n =
+\Span\{ \delta_{n,k} : 0 \leq k \leq n \}$ is the symmetric subspace,
+$\chi$ is the stabilizer rank, $S(n)$ is the least number of stabilizer
+states whose span contains $\Sym_n$, $\csym = \lim_n n^{-1} \log_2 S(n)
+= \inf_n n^{-1} \log_2 S(n)$ is the exponent of Note~2, $c_T$ is the
+magic-state exponent, and $c^{*}_k = \lim_n \chi(\dk{n}{k}) /
+\binom{n}{k}$ and $\rho = \lim_k (-\log_2 c^{*}_k)/k$ are the layer
+constants and their decay rate of Notes~6d and~6g. All vectors are
+unnormalized, and a stabilizer state is taken up to a nonzero scalar.
+For an indeterminate $x$ let
+\begin{equation}
+    \label{eq:dicke-generating}
+    D_n(x) = \sum_{k=0}^{n} x^k \delta_{n,k},
+\end{equation}
+a vector whose entries are polynomials in $x$; the entry of $D_n(x)$ at
+the string $y$ is $x^{\abs{y}}$, so $D_{n+n'}(x) = D_n(x) \otimes
+D_{n'}(x)$ and $D_n(x) = u(x)^{\otimes n}$ with $u(x) = \ket{0} + x
+\ket{1} = D_1(x)$.
+
+On five qubits write
+\begin{equation}
+    \label{eq:slots}
+    \begin{aligned}
+        e_1 &= \delta_{5,0} + \delta_{5,2} + \delta_{5,4}, &
+        o_1 &= \delta_{5,1} + \delta_{5,3} + \delta_{5,5}, \\
+        e_2 &= \delta_{5,0} - \delta_{5,2} + \delta_{5,4}, &
+        o_2 &= \delta_{5,1} - \delta_{5,3} + \delta_{5,5}, \\
+        e_3 &= \delta_{5,0}, &
+        o_3 &= \delta_{5,5},
+    \end{aligned}
+\end{equation}
+and for $p = 1, 2, 3$ let $\Omega_p \colon \complex^2 \to \Sym_5$ be the
+linear map with $\Omega_p \ket{0} = e_p$ and $\Omega_p \ket{1} = o_p$.
+Let $X$ and $Z$ be the Pauli operators on one qubit, and put $L_1 = X$,
+$L_2 = XZ$, and $L_3 = Z$. For a linear map $A$ on the first qubit of a
+register, $A \otimes \I$ denotes $A$ applied to that qubit and the
+identity on the remaining ones; when $A$ maps one qubit to five, the
+image register has four more qubits than the source.
+
+\begin{lemma}
+\label{lem:identity}
+The six vectors in~\eqref{eq:slots} form a basis of $\Sym_5$, and
+\begin{equation}
+    \label{eq:identity}
+    D_5(x)
+    = \frac{x (1 + x^2)}{2} \Omega_1 X u(x)
+    + \frac{x (1 - x^2)}{2} \Omega_2 X Z u(x)
+    + (1 - x^4) \Omega_3 Z u(x).
+\end{equation}
+\end{lemma}
+
+\begin{lemma}
+\label{lem:clifford}
+Let $V \colon \complex^2 \to (\complex^2)^{\otimes 5}$ be the isometry
+with $V \ket{\epsilon} = \ket{\epsilon \epsilon \epsilon \epsilon
+\epsilon}$ for $\epsilon \in \{0, 1\}$, let $H$ be the Hadamard gate,
+and let $K_5 = \prod_{i < j} \mathrm{CZ}_{ij}$ be the product of the ten
+controlled-$Z$ gates on five qubits. Then
+\begin{equation}
+    \label{eq:omegas}
+    \Omega_1 = 4 H^{\otimes 5} V H, \qquad
+    \Omega_2 = 4 K_5 H^{\otimes 5} V H, \qquad
+    \Omega_3 = V.
+\end{equation}
+Consequently, for every $n \geq 0$, every $p \in \{1, 2, 3\}$, every
+Pauli operator $L$ on one qubit, and every stabilizer state $s$ on $1 +
+n$ qubits, the vector $(\Omega_p L \otimes \I) s$ is a nonzero scalar
+multiple of a stabilizer state on $5 + n$ qubits.
+\end{lemma}
+
+\begin{theorem}
+\label{thm:lift}
+Let $a, q \geq 0$ with $a + q \geq 1$, and let $s_1, \dots, s_r$ be
+stabilizer states on $a + q$ qubits whose span contains $\Sym_{a+q}$. For
+$p = (p_1, \dots, p_a) \in \{1, 2, 3\}^a$ let $\Omega_p = \Omega_{p_1}
+\otimes \dots \otimes \Omega_{p_a}$ and $L_p = L_{p_1} \otimes \dots
+\otimes L_{p_a}$ act on the first $a$ qubits. Then the $3^a r$ vectors
+\begin{equation}
+    \label{eq:lifted}
+    (\Omega_p L_p \otimes \I) s_i,
+\end{equation}
+for $p \in \{1, 2, 3\}^a$ and $1 \leq i \leq r$, are nonzero scalar
+multiples of stabilizer states on $5a + q$ qubits whose span contains
+$\Sym_{5a+q}$. In particular
+\begin{equation}
+    \label{eq:recursion}
+    S(5a + q) \leq 3^a S(a + q)
+\end{equation}
+for all $a, q \geq 0$, that is, $S(m) \leq 3^a S(m - 4a)$ whenever $0
+\leq a \leq m/5$.
+\end{theorem}
+
+\begin{corollary}
+\label{cor:finite}
+$S(n) \leq 4 \times 3^{(n-3)/4}$ for every $n \geq 1$. With the exact
+values $S(n)$ for $n \leq 6$ and the certified bounds of Note~2d for $7
+\leq n \leq 14$, Theorem~\ref{thm:lift} gives
+\begin{center}
+\begin{tabular}{@{}lcccccccccccc@{}}\toprule
+$m$ & 15 & 16 & 17 & 18 & 19 & 20 & 21 & 22 & 25 & 26 & 30 & 34 \\
+\midrule
+$S(m) \leq$ & 108 & 135 & 162 & 216 & 324 & 405 & 486 & 648 & 1458 &
+    1944 & 5832 & 17496 \\
+$m^{-1} \log_2 S(m) \leq$ & .4503 & .4423 & .4318 & .4308 & .4389 &
+    .4331 & .4250 & .4245 & .4204 & .4202 & .4170 & .4146 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Each entry is $3^a S(m - 4a)$ for the best $a$. For $15 \leq m \leq 20$
+explicit sets of the stated sizes exist and pass the exact stabilizer
+and spanning tests of the independent verifier of Note~2d. Every entry
+with $m \geq 16$ is below $\log_2(54)/13 = 0.4427$.
+\end{corollary}
+
+\begin{corollary}
+\label{cor:exponent}
+$\csym \leq \beta^{*} = \log_2(3)/4 = 0.39624\ldots$. Every
+permutation-symmetric vector $\psi$ on $n$ qubits, in particular every
+Dicke state $\dk{n}{k}$ and every tensor power $\phi^{\otimes n}$ of a
+single-qubit state $\phi$, satisfies $\chi(\psi) \leq 4 \times
+3^{(n-3)/4} < 1.755 \times 2^{\beta^{*} n}$; the middle layer satisfies
+$\chi(\dk{2m}{m}) \leq 4 \times 3^{(2m-3)/4}$; and $c_T \leq \csym \leq
+\beta^{*}$.
+\end{corollary}
+
+\begin{corollary}
+\label{cor:layers}
+Let $\vartheta = -\log_2\bigl(3^{1/4} - 1\bigr) = 1.66167\ldots$. Then
+\begin{equation}
+    \label{eq:layers}
+    c^{*}_k \leq \min_{s \geq k} \frac{4 \times 3^{(s-3)/4}}{\binom{s}{k}}
+    = 2^{-\vartheta k + O(\log k)},
+\end{equation}
+where the minimum ranges over all integers $s \geq k$, and the decay
+rate of the layer constants satisfies $\rho \geq \vartheta$, against
+$\rho \geq 1.4774$ in Note~2d.
+\end{corollary}
+
+\section{Proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:identity}]
+The pairs $\{e_1, e_2\}$ and $\{o_1, o_2\}$ span $\{\delta_{5,0} +
+\delta_{5,4}, \delta_{5,2}\}$ and $\{\delta_{5,1} + \delta_{5,5},
+\delta_{5,3}\}$; with $e_3 = \delta_{5,0}$ and $o_3 = \delta_{5,5}$ the
+six vectors span all of $\delta_{5,0}, \dots, \delta_{5,5}$, so they are
+a basis of the six-dimensional space $\Sym_5$. For the identity, $X u(x)
+= x \ket{0} + \ket{1}$, $X Z u(x) = -x \ket{0} + \ket{1}$, and $Z u(x) =
+\ket{0} - x \ket{1}$, so the right side of~\eqref{eq:identity} is
+\begin{equation}
+    \frac{x^2 + x^4}{2} e_1 + \frac{x + x^3}{2} o_1
+    + \frac{x^4 - x^2}{2} e_2 + \frac{x - x^3}{2} o_2
+    + (1 - x^4) e_3 + (x^5 - x) o_3.
+\end{equation}
+Collecting the coefficient of each $\delta_{5,j}$ from~\eqref{eq:slots}:
+at $\delta_{5,0}$ it is $(x^2 + x^4)/2 + (x^4 - x^2)/2 + 1 - x^4 = 1$;
+at $\delta_{5,2}$ it is $(x^2 + x^4)/2 - (x^4 - x^2)/2 = x^2$; at
+$\delta_{5,4}$ it is $(x^2 + x^4)/2 + (x^4 - x^2)/2 = x^4$; at
+$\delta_{5,1}$ it is $(x + x^3)/2 + (x - x^3)/2 = x$; at $\delta_{5,3}$
+it is $(x + x^3)/2 - (x - x^3)/2 = x^3$; and at $\delta_{5,5}$ it is $(x
++ x^3)/2 + (x - x^3)/2 + x^5 - x = x^5$. This is $D_5(x)$. The identity
+was also checked symbolically, entry by entry over $\mathbb{Q}[x]$ on all
+$32$ amplitudes, with $\Omega_1, \Omega_2, \Omega_3$ built from the
+right sides of~\eqref{eq:omegas}.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:clifford}]
+For $\epsilon \in \{0, 1\}$, $V H \ket{\epsilon} = (\ket{00000} +
+(-1)^\epsilon \ket{11111})/\sqrt 2$, and applying $H^{\otimes 5}$ gives
+$2^{-3} \sum_x (1 + (-1)^{\epsilon + \abs{x}}) \ket{x} = \frac{1}{4}
+\sum_{\abs{x} \equiv \epsilon} \ket{x}$, the sum over the strings whose
+weight is congruent to $\epsilon$ modulo $2$. For $\epsilon = 0$ this
+is $e_1/4$ and for $\epsilon = 1$ it is $o_1/4$, which is the first
+identity. The gate $K_5$ multiplies $\ket{x}$ by $(-1)^{\sum_{i < j} x_i
+x_j} = (-1)^{\binom{\abs{x}}{2}}$, and $\binom{w}{2}$ is even for $w =
+0, 1, 4, 5$ and odd for $w = 2, 3$; so $K_5 e_1 = e_2$ and $K_5 o_1 =
+o_2$, which is the second identity. The third is the definition of $V$.
+
+The isometry $V$ is implemented by four controlled-NOT gates acting on
+$\ket{\epsilon} \otimes \ket{0000}$, so by~\eqref{eq:omegas} each
+$\Omega_p$ is a nonzero scalar times the map $v \mapsto C_p (v \otimes
+\ket{0000})$ for a Clifford unitary $C_p$ on five qubits. If $s$ is a
+stabilizer state on $1 + n$ qubits then so is $(L \otimes \I) s$, since
+$L$ is a Pauli operator; $(L \otimes \I) s \otimes \ket{0000}$,
+reordered so that the four ancilla qubits follow the first qubit, is a
+stabilizer state on $5 + n$ qubits; and applying $C_p \otimes \I$ keeps
+it one. The result is $(\Omega_p L \otimes \I) s$ up to the scalar, and
+it is nonzero because $\Omega_p$ is injective.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:lift}]
+Let $f_1 = x(1 + x^2)/2$, $f_2 = x(1 - x^2)/2$, and $f_3 = 1 - x^4$, and
+for $p \in \{1, 2, 3\}^a$ let $f_p = \prod_{j=1}^{a} f_{p_j}$, a
+polynomial with coefficients $f_{p,n}$, so that $f_p(x) = \sum_n f_{p,n}
+x^n$. Since $u(x) = D_1(x)$, Lemma~\ref{lem:identity} reads
+\begin{equation}
+    \label{eq:d5}
+    D_5(x) = \sum_{p=1}^{3} f_p(x) \Omega_p L_p D_1(x).
+\end{equation}
+Taking the tensor product of $a$ copies of~\eqref{eq:d5} with $D_q(x)$
+and using $D_{5a+q}(x) = D_5(x)^{\otimes a} \otimes D_q(x)$ and
+$D_{a+q}(x) = D_1(x)^{\otimes a} \otimes D_q(x)$,
+\begin{equation}
+    \label{eq:expanded}
+    D_{5a+q}(x) = \sum_{p \in \{1,2,3\}^a} f_p(x)
+    (\Omega_p L_p \otimes \I) D_{a+q}(x).
+\end{equation}
+Both sides are vectors with polynomial entries, and the maps $\Omega_p
+L_p \otimes \I$ do not depend on $x$. Comparing the coefficients of
+$x^k$ on both sides of~\eqref{eq:expanded},
+\begin{equation}
+    \label{eq:coefficient}
+    \delta_{5a+q,k} = \sum_{p \in \{1,2,3\}^a} \sum_{i=0}^{a+q} f_{p,k-i}
+    (\Omega_p L_p \otimes \I) \delta_{a+q,i}
+\end{equation}
+for every $0 \leq k \leq 5a + q$. Each $\delta_{a+q,i}$ lies in
+$\Sym_{a+q} \subseteq \Span(s_1, \dots, s_r)$, so each $\delta_{5a+q,k}$
+lies in the span of the vectors~\eqref{eq:lifted}, and so does
+$\Sym_{5a+q}$. Each vector~\eqref{eq:lifted} is obtained from $s_i$ by
+applying $\Omega_{p_1} L_{p_1} \otimes \I, \dots, \Omega_{p_a} L_{p_a}
+\otimes \I$ in turn to the first $a$ qubits, each application keeping a
+nonzero scalar multiple of a stabilizer state by
+Lemma~\ref{lem:clifford}. Taking $r = S(a + q)$ gives~\eqref{eq:recursion};
+the last form is the substitution $m = 5a + q$, in which $q = m - 5a
+\geq 0$ and $a + q = m - 4a$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:finite}]
+For the uniform bound, $S(1), S(2), S(3), S(4) = 2, 3, 4, 5$ (Note~2,
+Proposition~6) are at most $4 \times 3^{-1/2} = 2.309$, $4 \times
+3^{-1/4} = 3.039$, $4$, and $4 \times 3^{1/4} = 5.264$, and
+\eqref{eq:recursion} with $a = 1$ and $q = n - 1$ gives $S(n + 4) \leq 3
+S(n)$ for every $n \geq 1$; induction on $n$ in steps of four gives
+$S(n) \leq 4 \times 3^{(n-3)/4}$ for all $n \geq 1$. Each table entry is
+$\min_a 3^a S(m - 4a)$ over $0 \leq a \leq m/5$, evaluated with $S(1),
+\dots, S(6) = 2, 3, 4, 5, 6, 8$ and the certified bounds $S(7), \dots,
+S(14) \leq 12, 15, 18, 24, 36, 45, 54, 81$; for instance $S(18) \leq 27
+S(6) = 216$ and $S(20) \leq 81 S(4) = 27 S(8) = 405$. For $16 \leq m
+\leq 20$ the explicit sets were produced by applying the lift of
+Theorem~\ref{thm:lift} to explicit spanning sets of $\Sym_4$, $\Sym_5$,
+$\Sym_6$, and $\Sym_7$ in the term format of Note~2d, and the set for
+$m = 15$, of size $108 = 27 S(3)$, by the block search of Notes~2b
+and~2c; all six pass the exact stabilizer and spanning tests of the
+verifier of Note~2d, the largest ($m = 20$, $405$ vectors on $2^{20}$
+coordinates) in fourteen minutes. The record is the directory
+\texttt{proofs/spanning\_search} of the private repository.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:exponent}]
+By Corollary~\ref{cor:finite}, $n^{-1} \log_2 S(n) \leq n^{-1} (2 +
+\frac{n - 3}{4} \log_2 3)$, which tends to $\log_2(3)/4$, and $\csym$ is
+the infimum of the left side (Note~2, Proposition~4). The rank bounds
+are Note~2, Theorem~1 ($\chi(\psi) \leq S(n)$ for $\psi \in \Sym_n$)
+with $4 \times 3^{(n-3)/4} = 4 \times 3^{-3/4} \times 2^{\beta^{*} n}$
+and $4 \times 3^{-3/4} = 1.7547\ldots$; the inequality $c_T \leq \csym$
+is Note~2, Theorem~7.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:layers}]
+Note~6d, Theorem~1, gives $c^{*}_k = \inf_{s \geq k}
+\chi(\dk{s}{k})/\binom{s}{k}$, and Note~2, Theorem~1, gives
+$\chi(\dk{s}{k}) \leq S(s)$; with Corollary~\ref{cor:finite} this is the
+inequality in~\eqref{eq:layers}. For the asymptotics write $\beta =
+\beta^{*}$, so that $4 \times 3^{(s-3)/4} = 4 \times 3^{-3/4} \times
+2^{\beta s}$, and follow the proof of Note~2d, Corollary~3, with its
+$\beta = \log_2(54)/13$ replaced by $\beta^{*}$: for $s = \sigma k$ with
+$\sigma > 1$ and $H$ the binary entropy, $\log_2 (2^{\beta
+s}/\binom{s}{k})$ lies within $\log_2(s + 1)$ of $-k\, g(\sigma)$, where
+$g(\sigma) = \sigma H(1/\sigma) - \beta \sigma$ is concave with its
+maximum at $\sigma_0 = 2^\beta/(2^\beta - 1)$ and $g(\sigma_0) =
+-\log_2(2^\beta - 1)$. With $2^{\beta^{*}} = 3^{1/4} = 1.31607\ldots$
+this is $\vartheta = -\log_2(3^{1/4} - 1) = 1.66167\ldots$, attained at
+$\sigma_0 = 4.16382\ldots$. Taking $s$ the integer nearest to $\sigma_0
+k$, which is allowed since the minimum in~\eqref{eq:layers} ranges over
+all integers, gives the upper bound $2^{-\vartheta k + O(\log k)}$ on
+the minimum, and $g \leq g(\sigma_0)$ gives the matching lower bound
+$2^{-\vartheta k - O(\log k)}$; the constant $4 \times 3^{-3/4}$ is
+absorbed in the error term. Note~6g, Theorem~1, shows that $\rho$
+exists in $[0, \infty]$, and~\eqref{eq:layers} gives $(-\log_2
+c^{*}_k)/k \geq \vartheta - O(\log k)/k$, so $\rho \geq \vartheta$. The
+decimal values of $\beta^{*}$, $\vartheta$, and $\sigma_0$ were checked
+in thirty-digit arithmetic.
+\end{proof}
+
+\section{What it is for, and what is open}
+
+Relation to the magic-state bound. The record upper bound $\chi(T^{\otimes
+m}) = O(2^{\alpha m})$ with $\alpha = \log_2(3)/4$ is the main result
+of~\cite{qassim2021improved}, stated there for the two magic states $T$
+and $F$. Its mechanism is a decomposition of the six-qubit cat state
+$2^{-1/2}(T^{\otimes 6} + (ZT)^{\otimes 6})$ into three stabilizer
+states, namely a multiple of $\ket{0^6} - i \ket{1^6}$, the even-parity
+indicator $E_6$, and $K_6 E_6$ with $K_6$ the product of all
+controlled-$Z$ gates, followed by a contraction of a chain of such cat
+states with the two-qubit stabilizer state $\ket{00} + i \ket{11}$,
+which yields $3^\ell$ terms for $4\ell + 2$ copies. The three species
+are the three pairs in~\eqref{eq:slots}: parity indicators, parity
+indicators twisted by $K_5$, and the two endpoint strings. The
+difference is what happens to each species. For the magic state, $x =
+e^{i\pi/4}$ and $x^4 = -1$, so the two members of each pair combine into
+a single stabilizer state and each cat state costs three terms; this
+uses $\omega^8 = 1$ and is specific to $T$ and $F$. For a general
+equatorial state the same paper decomposes the six-qubit cat state
+into four stabilizer states, and for an arbitrary single-qubit state
+$\psi$ it reaches only $\chi(\psi^{\otimes m}) = O((m + 1) 2^{m/2})$,
+through the spanning lemma of~\cite{watrous2018theory} that $m + 1$
+tensor powers with amplitudes in a fixed set of size $m + 1$ span the
+symmetric subspace. Lemma~\ref{lem:identity}
+keeps each pair as the image of a single qubit under a fixed Clifford
+isometry, with the $x$-dependence carried by $u(x)$ itself, and
+Theorem~\ref{thm:lift} recurses on the smaller symmetric subspace. The
+result is the exponent $\log_2(3)/4$ for every permutation-symmetric
+vector, with the explicit bound $4 \times 3^{(n-3)/4}$ in place of $(m
++ 1) 2^{m/2}$, and $c_T \leq \csym \leq \log_2(3)/4$: the hardest
+single-qubit product state is, as far as upper bounds go, no harder in
+exponent than the magic state. The value of the exponent is theirs; the
+statement about the symmetric subspace and the recursion
+$S(5a + q) \leq 3^a S(a + q)$ are new. For $T$ itself the finite
+values of~\cite{qassim2021improved}, $\chi(T^{\otimes(4\ell + 2)}) \leq
+2 \times 3^\ell$, are below $S(4\ell + 2)$, so the identity does not
+reproduce their finite table, only their rate.
+
+Block profiles. Theorem~\ref{thm:lift} is the mechanism behind the
+block profiles of Notes~2b, 2c, and~2d, all of which have the form $(5,
+\dots, 5, Q)$ with $Q$ a list of blocks of size at most four. Call a
+vector on $m$ qubits symmetric on a set $B$ of qubits if it is invariant
+up to a nonzero scalar under every permutation of $B$, and for a profile
+$P$ let $T(P)$ be the least number of stabilizer states, each symmetric
+on every block of $P$, whose span contains $\Sym_m$. The lift maps
+states symmetric on the blocks of $Q$ to states symmetric on the blocks
+of $(5^a, Q)$, so $T(5^a, Q) \leq 3^a T(1^a, Q)$, where $(1^a, Q)$ has
+$a$ blocks of size one in place of the five-blocks. The following
+proposition settles the question whether larger blocks could help.
+
+\begin{proposition}
+\label{prop:sixblock}
+Let $B$ be a set of $b \geq 6$ qubits among $m$, and let $s_1, \dots,
+s_r$ be stabilizer states on $m$ qubits, each symmetric on $B$. Then
+$\Sym_m \not\subseteq \Span(s_1, \dots, s_r)$.
+\end{proposition}
+
+\begin{proof}
+Let $V_b$ be the span of the symmetric stabilizer states on $b$ qubits;
+$\dim V_b = 6$ for $b \geq 5$ by Note~4, Corollary~2. For a string $y$
+on the complement of $B$, the slice $(\I_B \otimes \bra{y}) s_i$ is zero
+or a stabilizer state on $B$ (Note~0), and it is symmetric on $B$, so it
+lies in $V_b$; hence $s_i \in V_b \otimes (\complex^2)^{\otimes (m -
+b)}$, and so does every vector in the span. The slice of $\delta_{m,k}$
+at $y = 0^{m-b}$ is $\delta_{b,k}$ for $0 \leq k \leq b$, so if
+$\Sym_m$ lay in the span then $\Sym_b$, of dimension $b + 1 \geq 7$,
+would lie in $V_b$, which is impossible.
+\end{proof}
+
+\begin{remark}
+\label{rem:template}
+The reverse inequality $T(5^a, Q) \geq 3^a T(1^a, Q)$, hence $T(5^a, Q)
+= 3^a T(1^a, Q)$, is not proved in this note. The evidence for it: by
+Note~4, Theorem~1, the slice of a $(5^a, Q)$-symmetric stabilizer state
+on a five-block is one of eighteen symmetric stabilizer states, and in
+the basis~\eqref{eq:slots} each of these is a combination $\alpha e_p +
+\beta o_p$ for a single $p$, with $p = 3$ for the supports $\{0^5\}$,
+$\{1^5\}$, and $\{0^5, 1^5\}$ and otherwise $p$ determined by the
+parity of $c + d$ in the amplitude $i^{c w} (-1)^{d \binom{w}{2}}$ at
+weight $w$, with $c \in \integer_4$ and $d \in \{0, 1\}$;
+if $p$ did not depend on the slice, every such state would be
+$(\Omega_p \otimes \I) s'$ with $s'$ a stabilizer state on $(1^a, Q)$,
+the direct sum $\Sym_5 = \Omega_1 \complex^2 \oplus \Omega_2 \complex^2
+\oplus \Omega_3 \complex^2$ would split any spanning set into $3^a$
+sectors, and each sector would have to span $(\Omega_p L_p \otimes \I)
+\Sym_{a+q}$ on its own. The enumerated dictionaries agree with the
+sector picture: the $(5,5,3)$ dictionary has $29160 = 27 \times 1080$
+rays, $1080$ being the number of three-qubit stabilizer states, and the
+$(5,5)$ dictionary has $540 = 9 \times 60$. Every certified size of
+Notes~2b to~2d is an instance of the formula: $(5,2)$, $(5,3)$, $(5,4)$
+give $3 S(3), 3 S(4), 3 S(5) = 12, 15, 18$; $(5,3,2)$ gives $3 T(1,3,2)
+= 24$ with $T(1,3,2) = 8 = S(6)$; $(5,5,1)$, $(5,5,2)$, $(5,5,3)$ give
+$9 S(3), 9 S(4), 9 S(5) = 36, 45, 54$; and $(5,5,4)$ gives $81 = 9
+T(1,1,4)$ if $81$ is optimal for that profile. The searches behind
+this note found $27 = 9 S(2)$ for $(5,5)$ in two minutes and $108 = 27
+S(3)$ for $(5,5,5)$ in twelve minutes, and nothing smaller. Blocks of
+size four split as $\Sym_4 = \Omega_1 \complex^2 + \Omega_2 \complex^2 +
+\Omega_3 \complex^2$ with a one-dimensional overlap, which costs more
+per qubit than the five-block; this is why every good profile is a list
+of fives with one small residual block.
+\end{remark}
+
+The finite bounds of Corollary~\ref{cor:finite} improve on the
+block-search values because the lift applies to arbitrary spanning sets
+of $\Sym_{a+q}$, not only to block-symmetric ones. Any improvement of a
+small value propagates: $S(7) \leq 11$ would give $S(19) \leq 297$, and
+$S(8) \leq 14$ would give $S(20) \leq 378$. An eight-minute search over
+the stabilizer states on seven qubits that are symmetric on a block of
+four did not find eleven. The uniform bound $S(n) \leq 4 \times
+3^{(n-3)/4}$ is exact at $n = 3$ and $n = 7$ and otherwise slack, so
+the finite values of Corollary~\ref{cor:layers} can be improved at
+every $k$ by the table values, and recomputing the bound $b(k)$ of
+Note~6g with the new values of $S(m)$ remains a follow-up.
+
+Open: the values $S(m)$ for $m \geq 7$ are still only bracketed between
+$m + 1$ and the bounds above; whether a non-block-symmetric spanning
+set beats the lifted ones, which by Remark~\ref{rem:template} is the
+only way to lower $\log_2(3)/4$ through this template; whether
+$\csym = c_T$; and whether the infimum $\log_2(3)/4$ is attained at any
+finite $m$, which it is not along the lifts, since $m^{-1} \log_2 (3^a
+S(n))$ decreases strictly to the limit for every fixed $n$.
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

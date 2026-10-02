@@ -1,0 +1,1173 @@
+% Free layer weights, coefficient norms, and the pi-adic filtration.
+% Series conventions (notes/series/preamble.tex inlined); compile with
+% tectonic from this directory:  perl -e 'alarm 600; exec @ARGV' -- \
+%     tectonic --keep-logs free_weights_and_filtration.tex
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,%
+    urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{problem}[theorem]{Problem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+\newcommand{\bra}[1]{\langle #1 \rvert}
+\newcommand{\braket}[2]{\langle #1 | #2 \rangle}
+\newcommand{\dk}[2]{d_{#1,#2}}
+\newcommand{\wst}[1]{w_{#1}}
+\newcommand{\I}{\mathbb{1}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\complex}{\mathbb{C}}
+\newcommand{\integer}{\mathbb{Z}}
+\newcommand{\Qi}{\mathbb{Q}(i)}
+\newcommand{\op}[1]{\operatorname{#1}}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\ceil}[1]{\lceil #1 \rceil}
+\newcommand{\floor}[1]{\lfloor #1 \rfloor}
+\newcommand{\ind}[1]{\mathbf{1}_{#1}}
+\newcommand{\Lam}[2]{\Lambda_{#1,#2}}
+\newcommand{\Stab}{\op{Stab}}
+\newcommand{\supp}{\op{supp}}
+\newcommand{\Span}{\op{span}}
+\newcommand{\Rfree}{R_{\mathrm{free}}}
+\newcommand{\red}{\op{red}}
+\newcommand{\dig}{\op{d}}
+\newcommand{\Rval}{R}
+\newcommand{\Gsp}[1]{\mathfrak{G}_{#1}}
+\newcommand{\CC}{\mathcal{C}}
+
+\emergencystretch=1em
+
+\title{Free layer weights, coefficient norms,\\
+and the $\pi$-adic filtration of minimal decompositions}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+\author{}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note reports three things about decompositions of the layer
+indicators $\delta_{n,k}$ into stabilizer states. First, a search for
+layer-supported vectors with arbitrary nonzero weights in the span of few
+stabilizer states, which asks whether the support alone forces the rank;
+it found $\chi(\delta_{7,2} + \ket{e_6 + e_7}) \leq 5$ (proved by an
+explicit identity), against $\chi(\dk{7}{2}) \in \{5, 6\}$. Second, the
+coefficient norms of every exact decomposition we
+hold, against the exact stabilizer fidelities computed here, which
+decides which form of the coefficient-norm conjecture the data supports
+(data). Third, the $\pi$-adic filtration of a decomposition with
+denominators, $\pi = 1 + i$: the level relations over $\F_2$, the
+structure of the small dependencies, the explicit filtrations of the
+known minimal decompositions, a pair-reduction bound, and the theorem
+that counting the levels certifies at most a linear bound at the second
+layer (proved). Nothing here proves a superlinear lower bound.
+
+\section{Conventions}
+
+Notation is that of Note~0. Strings $x \in \F_2^n$ are identified with
+their supports, $\Lam{n}{k}$ is the weight-$k$ layer, $\delta_{n,k} =
+\ind{\Lam{n}{k}}$, and $\dk{n}{k}$ is the unit Dicke state. A flat is a
+nonempty affine subspace of $\F_2^n$. A stabilizer state is primitive if
+its entries lie in $\{0, \pm 1, \pm i\}$; every stabilizer state is a
+nonzero scalar times a primitive one, unique up to a factor in $\{\pm 1,
+\pm i\}$, and a primitive state is $s = i^{q} \ind{A}$ with $A$ a flat
+and $q \colon A \to \integer_4$ a $\integer_4$-quadratic function in
+affine coordinates on $A$ (Note~0). For a decomposition $\psi = \sum_{i
+\leq r} c_i s_i$ into primitive terms we write $A_i = \supp s_i$. We
+write $E_n$ and $O_n$ for the sets of even-weight and odd-weight strings
+of $\F_2^n$, $u_{n,\epsilon} = \ind{\{\abs{x} \equiv \epsilon \pmod
+2\}}$ and $v_{n,\epsilon} = i^{\abs{x}} u_{n,\epsilon}$ for the two
+symmetric stabilizer states of Note~4, and $\rho_2(f)$ for the $\F_2$
+flat rank of a function $f \colon \F_2^n \to \F_2$ (Note~8b). For a
+$0/1$ vector $t$ we write $\bar t$ for the same vector read in $\F_2^N$,
+$N = 2^n$. Every numerical statement below is labeled as data; every
+proved statement carries a proof.
+
+\section{Free weights on a layer}
+
+\begin{definition}
+For $1 \leq k \leq n - 1$ let $\Rfree(n, k)$ be the least $r$ such that
+some vector $\sum_{\abs{x} = k} w_x \ket{x}$ with every $w_x \neq 0$ has
+stabilizer rank $r$; equivalently, the least $r$ such that the span of
+$r$ stabilizer states contains a vector supported exactly on
+$\Lam{n}{k}$ with no zero coordinate on the layer.
+\end{definition}
+
+\begin{proposition}
+\label{prop:rfree}
+For $1 \leq k \leq n - 1$:
+\begin{enumerate}
+\item $\Rfree(n, k) \leq \chi(\dk{n}{k})$, and $\Rfree(n, k) = \Rfree(n,
+n - k)$;
+\item $\Rfree(n, k) \geq \Rfree(n - 1, k)$ for $k \leq n - 2$ and
+$\Rfree(n, k) \geq \Rfree(n - 1, k - 1)$ for $k \geq 2$;
+\item $\Rfree(n, 1) = \ceil{n/2}$ and $\Rfree(n, k) \geq \ceil{(n - k +
+1)/2}$;
+\item if $w_x = \prod_{j} \zeta_j^{x_j}$ for fourth roots of unity
+$\zeta_1, \dots, \zeta_n$ then $\chi(\sum_x w_x \ket{x}) =
+\chi(\dk{n}{k})$; weights that are products of unit single-qubit phases
+do not lower the rank.
+\end{enumerate}
+Consequently $\Rfree(6, 2) = 3 = \chi(\dk{6}{2})$, $3 \leq \Rfree(7, 2)
+\leq 6$, and $4 \leq \Rfree(8, 2) \leq 7$.
+\end{proposition}
+
+\begin{proof}
+Item 1: $\dk{n}{k}$ is such a vector, and $X^{\otimes n}$ maps weighted
+layer vectors of weight $k$ to weighted layer vectors of weight $n - k$
+and preserves $\chi$. Item 2: restricting a weighted layer vector to
+$\{x_p = 0\}$ gives a weighted layer vector of weight $k$ on $n - 1$
+qubits with all $\binom{n-1}{k}$ weights nonzero, and restricting to
+$\{x_p = 1\}$ gives one of weight $k - 1$; restrictions do not increase
+$\chi$ (Note~0, Lemma~1). Item 3 is the weighted $W$ theorem and Note~3,
+Theorem~3, whose proof applies verbatim to weighted layer vectors. Item
+4: $\sum_x w_x \ket{x} = \bigl(\bigotimes_j \op{diag}(1, \zeta_j)\bigr)
+\delta_{n,k}$, and $\op{diag}(1, \zeta_j)$ is a Clifford unitary for
+$\zeta_j \in \{\pm 1, \pm i\}$. The values: item 3 gives $\Rfree(6,2)
+\geq 3$, $\Rfree(7, 2) \geq 3$, and $\Rfree(8, 2) \geq 4$, and item 1
+with Note~5 gives the upper bounds.
+\end{proof}
+
+The question whether $\Rfree(6, 2) < 3$ is therefore settled in the
+negative by Note~3 before any computation, and the open cells at $n \leq
+8$ are $\Rfree(7, 2) \in \{3, 4, 5, 6\}$ and $\Rfree(8, 2) \in \{4, 5, 6,
+7\}$. A full-support layer vector in the span of four stabilizer states
+at $n = 7$ or $n = 8$ would show that the support does not force the
+rank there, since $\chi(\dk{7}{2}) \geq 5$ and $\chi(\dk{8}{2}) \geq 5$
+(Note~5).
+
+\subsection{The search}
+
+Let $P_V$ be the orthogonal projector onto the span $V$ of an $r$-tuple
+of stabilizer states and $P_L$ the projector onto the coordinates of the
+layer. The largest eigenvalue $\sigma^2$ of $P_L P_V P_L$ is $1$ exactly
+when $V$ contains a nonzero vector supported in the layer, and its
+eigenvector is the layer vector closest to $V$. The search alternates
+two steps: for a weighted layer target $t_w = \sum_{\abs{x} = k} w_x
+\ket{x}$ the public repository's annealing kernel
+(\texttt{run\_sa\_pauli\_expansion}, read-only) anneals the $r$-tuple
+toward $t_w$; then $w$ is replaced by the top eigenvector of $P_L P_V
+P_L$ for the tuple found, with moduli clamped to at least a quarter of
+the maximum so that the target keeps full support, and the kernel is
+warm-started from the tuple. Replacing $w$ by the eigenvector does not
+increase the residual $1 - \norm{P_V t_w}^2$ for the current span, so
+the alternation is a descent; the initial weights are all ones, random,
+or random in $\{1/2, 1, 2\} \times \{\pm 1, \pm i\}$. A numerical hit
+($1 - \sigma^2 < 10^{-9}$) is verified exactly: each term is
+canonicalized to a Gaussian-integer vector through the repository's
+\texttt{term\_from\_vector}, the intersection $V \cap \complex^{\Lam{n}{k}}$
+is computed over $\Qi$ by an exact rational nullspace, and the layer
+coordinates on which every vector of the intersection vanishes are
+listed. A hit is a full-support hit when no coordinate is forced to
+zero; then a random small Gaussian-integer combination of the nullspace
+basis is checked exactly to have full support, and written out. A pure
+numpy annealer with Clifford moves on the terms and the same objective
+was tried first and did not reach the rank-$3$ control at $n = 6$ in
+ninety seconds; the kernel reaches it in seconds. Scripts:
+\texttt{free\_weights\_alternate.py} (the search),
+\texttt{free\_weights\_anneal.py} (the exact check and the first
+annealer), \texttt{free\_weights\_chain.sh} (the run chain, one process,
+\texttt{nice 19}, at most fifteen minutes per cell); logs
+\texttt{free\_weights\_alt\_runs.jsonl} and
+\texttt{free\_weights\_hits.jsonl}.
+
+\subsection{Results}
+
+Table~\ref{tab:free} is the record of the run chain (one seed per cell;
+data). A partial hit is an exactly verified layer-supported vector in the
+span of the tuple with at least one layer coordinate forced to zero;
+the column ``largest support'' is the largest number of nonzero layer
+coordinates among the partial hits of the cell.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+$(n,k)$ & $r$ & trials & seconds & best $1 - \sigma^2$ & median &
+partial hits & largest support & full-support hits \\
+\midrule
+$(6,2)$ & 2 & 55 & 301 & $< 10^{-9}$ & 0.000 & 148 & 10/15 & 0 \\
+$(6,2)$ & 3 & 3 & 10 & $< 10^{-9}$ & 0.039 & 0 & 0/15 & 1 \\
+$(7,2)$ & 3 & 57 & 601 & $< 10^{-9}$ & 0.000 & 202 & 15/21 & 0 \\
+$(7,2)$ & 4 & 82 & 902 & $< 10^{-9}$ & 0.000 & 315 & 19/21 & 0 \\
+$(7,2)$ & 5 & 35 & 396 & $< 10^{-9}$ & 0.000 & 157 & 19/21 & 1 \\
+$(8,2)$ & 4 & 45 & 902 & $< 10^{-9}$ & 0.000 & 189 & 17/28 & 0 \\
+$(8,2)$ & 5 & 41 & 902 & $< 10^{-9}$ & 0.000 & 148 & 23/28 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{The free-weight search (data). Every cell reached $1 - \sigma^2
+< 10^{-9}$ in most trials, always through partial layer vectors (two
+disjoint $4$-cycles at $(6,2)$ and rank $2$, for instance); the
+rank-$3$ row at $(6,2)$ is the positive control, which found the
+$\dk{6}{2}$ decomposition from equal weights in the third trial, and the
+rank-$2$ row at $(6,2)$ is the negative control, where
+Proposition~\ref{prop:rfree} forbids a full-support hit. The one
+full-support hit is at $(7,2)$, rank $5$.}
+\label{tab:free}
+\end{table}
+
+The full-support hit at $(7, 2)$ was re-verified exactly
+(\texttt{verify\_free\_hit.py}: the five terms rebuilt in exact
+arithmetic with the verifier's \texttt{stabilizer\_vector}, the
+intersection with the layer subspace by sympy's rational nullspace). The
+intersection has dimension $2$; it is spanned by the line term $\ket{e_2 +
+e_6} + \ket{e_2 + e_7}$, which lies in the layer by itself, and by a
+vector with weight $2$ on the edge $\{6, 7\}$, weight $1$ on the
+eighteen other edges not at the vertex $2$, and weight $0$ on the two
+edges $\{2,6\}, \{2,7\}$. The two-parameter family therefore has, up to
+a scalar, weights $1$ on eighteen edges, $2$ on the edge $\{6,7\}$, and
+a free common weight $\lambda \neq 0$ on $\{2,6\}$ and $\{2,7\}$; no
+member has constant modulus, and $\delta_{7,2}$ is not in the span
+(exact linear solve). Read off the terms, the hit is the following
+identity.
+
+\begin{proposition}
+\label{prop:hit}
+Let $S = \{1, 3, 4, 5, 6, 7\}$, let $A = \{x \in \F_2^7 : x_2 = 0,\
+\abs{x} \text{ even}\}$, a flat of dimension $5$, let $u_A = \ind{A}$ and
+$v_A = i^{\abs{x}} \ind{A}$, let $p = \ind{S}$ be the string with ones
+exactly on $S$, and let $q = e_2 + e_3 + e_4 + e_5$. Let
+\begin{align}
+    P_1 &= \{e_6 + e_7,\ e_1 + e_2,\ q,\ p\}, &
+    s_1 &= \ket{e_6 + e_7} + \ket{e_1 + e_2} + \ket{q} - \ket{p}, \\
+    P_2 &= \{e_2 + e_3,\ e_2 + e_4,\ e_2 + e_5,\ q\}, &
+    s_2 &= \ket{e_2 + e_3} + \ket{e_2 + e_4} + \ket{e_2 + e_5} - \ket{q}, \\
+    L &= \{e_2 + e_6,\ e_2 + e_7\}, &
+    s_3 &= \ket{e_2 + e_6} + \ket{e_2 + e_7} .
+\end{align}
+Then $u_A$, $v_A$, $s_1$, $s_2$, $s_3$ are stabilizer states and
+\begin{equation}
+    \label{eq:hit}
+    \delta_{7,2} + \ket{e_6 + e_7} = \frac{1}{2} \bigl( u_A - v_A \bigr)
+    + s_1 + s_2 + s_3 .
+\end{equation}
+Consequently $\Rfree(7, 2) \leq 5$, and the vector $\delta_{7,2} +
+\ket{e_6 + e_7}$, which has weight $2$ on one edge of $K_7$ and weight
+$1$ on the other twenty, has stabilizer rank at most $5 \leq
+\chi(\dk{7}{2})$. If $\chi(\dk{7}{2}) = 6$, the support of the second
+layer does not force the rank at $n = 7$.
+\end{proposition}
+
+\begin{proof}
+$u_A$ and $v_A$ are $\ket{0}_2 \otimes u_{6,0}$ and $\ket{0}_2 \otimes
+v_{6,0}$ on the qubits of $S$, stabilizer states by Note~4, and Note~4,
+Proposition~3, gives $(u_A - v_A)/2 = \ind{\{x \in A : \abs{x} \equiv 2
+\pmod 4\}} = \delta_{S,2} + \ket{p}$, where $\delta_{S,2}$ is the
+indicator of the fifteen edges inside $S$. $P_1$ is an affine plane: $e_6
++ e_7 + e_1 + e_2 = q + p = e_1 + e_2 + e_6 + e_7$. In affine coordinates
+with base point $e_6 + e_7$ and directions $e_1 + e_2 + e_6 + e_7$ and $q
++ e_6 + e_7$, the point $p$ has coordinates $(1, 1)$, so the phase of
+$s_1$ is $(-1)^{y_1 y_2}$, a quadratic form, and $s_1$ is a stabilizer
+state; likewise $P_2$ is a plane ($e_2 + e_3 + e_2 + e_4 = e_3 + e_4 =
+e_2 + e_5 + q$) with $q$ at the coordinates $(1,1)$, and $L$ is a line.
+Adding, $\ket{p}$ cancels between the first term and $s_1$, $\ket{q}$
+cancels between $s_1$ and $s_2$, and what remains is $\delta_{S,2} +
+\ket{e_6 + e_7}$ plus the six edges at the vertex $2$, which is
+$\delta_{7,2} + \ket{e_6 + e_7}$. The last claims follow from
+$\chi(\dk{7}{2}) \geq 5$ (Note~5).
+\end{proof}
+
+The identity is the rank-$6$ witness of $\dk{7}{2}$ with its
+$\wst{6}$ part rebuilt: there, the junk point $\ket{p}$ of the pair $u_A,
+v_A$ costs one term and the six edges at the vertex $2$ cost three; here
+the plane $P_1$ removes $\ket{p}$ while adding the edge $\{1,2\}$, the
+point $\ket{q}$, and a second copy of the edge $\{6,7\}$, the plane $P_2$
+removes $\ket{q}$ while adding three more edges at the vertex $2$, and the
+line adds the last two. The saving of one term is paid for by the
+doubled edge; within this $5$-tuple the doubled edge is forced, since the
+intersection of the span with the layer subspace is the two-dimensional
+family above. Whether a rank-$5$ vector with all twenty-one weights of
+equal modulus exists is exactly the open question $\chi(\dk{7}{2}) \in
+\{5, 6\}$, on which this search says nothing: the equal-weight starts
+(mode $0$, one third of the trials) never reached it.
+
+At $(7,2)$ and rank $4$ and at $(8,2)$ and ranks $4$ and $5$, no
+full-support layer vector was found in the fifteen-minute budget, and
+the partial hits reach $19$ of $21$ and $23$ of $28$ edges. These are
+misses of an annealer, not exclusions: they say that the search did not
+find such a vector, and the rank-$5$ hit at $(7,2)$ came in the
+thirty-fifth trial, after thirty-four trials that plateaued at partial
+vectors.
+
+\section{Coefficient norms of the known decompositions}
+
+\subsection{Exact fidelities}
+
+\begin{lemma}
+\label{lem:fid01}
+Let $\Lambda \subseteq \F_2^n$ be nonempty and $t = \ind{\Lambda} /
+\sqrt{\abs{\Lambda}}$. Then
+\begin{equation}
+    \label{eq:fid01}
+    F(t) = \frac{1}{\abs{\Lambda}} \max_{A} 2^{-\dim A} \abs{A \cap
+    \Lambda}^2 ,
+\end{equation}
+the maximum over all flats $A$, and it is attained by the constant-phase
+state $2^{-\dim A/2} \ind{A}$ for a maximizing $A$.
+\end{lemma}
+
+\begin{proof}
+A unit stabilizer state is $s = 2^{-d/2} i^{q} \ind{A}$ with $d = \dim
+A$, and by the triangle inequality
+\begin{equation}
+    \abs{\braket{s}{t}}^2 = \frac{2^{-d}}{\abs{\Lambda}} \Bigl\lvert
+    \sum_{x \in A \cap \Lambda} i^{-q(x)} \Bigr\rvert^2 \leq
+    \frac{2^{-d} \abs{A \cap \Lambda}^2}{\abs{\Lambda}} ,
+\end{equation}
+with equality when $q$ is constant on $A \cap \Lambda$, in particular
+for $q = 0$.
+\end{proof}
+
+\begin{proposition}
+\label{prop:fid}
+The following values hold.
+\begin{enumerate}
+\item $F(\dk{n}{2}) = 225 / (32 \binom{n}{2})$ for every $n \geq 6$,
+attained by the even-weight indicator of six of the qubits; $F(\dk{5}{2})
+= 5/8$ and $F(\dk{4}{2}) = 3/4$.
+\item $F(\dk{n}{k}) \geq \binom{n}{k} / 2^{n-1}$, attained by the parity
+class of $k$; by exact enumeration of all flats of $\F_2^n$ for $n \leq
+8$ (\texttt{layer\_fidelity.py}, computation) this is the value at
+$(5,2)$, $(6,3)$, $(7,3)$, $(8,3)$, and $(8,4)$: $5/8$, $5/8$, $35/64$,
+$7/16$, and $35/64$.
+\item $F(\wst{a} \otimes \wst{b}) = 81/(16ab)$ for $a, b \geq 3$ (Note~6c)
+and $F(\wst{n}) = 9/(4n)$ for $n \geq 3$ (Note~7); the enumeration
+reproduces both for $a + b \leq 8$ and $n \leq 8$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Item 1. By Lemma~\ref{lem:fid01}, $\binom{n}{2} F(\dk{n}{2}) = \max_d
+2^{-d} \mu_n(d)^2$, where $\mu_n(d)$ is the largest number of weight-two
+strings in a flat of dimension $d$ in $\F_2^n$. Note~8c, Theorem~2, gives
+$\mu(d) = 1, 2, 4$ for $d = 0, 1, 2$ and $\mu(d) = \binom{d+1}{2}$ for
+$d \geq 3$, attained by the even-weight strings on $d + 1$ coordinates,
+which exist in $\F_2^n$ when $d + 1 \leq n$; so $\mu_n(d) = \mu(d)$ for
+$d \leq n - 1$ and $\mu_n(d) \leq \mu(d)$ always. The values of $2^{-d}
+\mu(d)^2$ are $1, 2, 4, 9/2, 25/4, 225/32, 441/64, 49/8$ for $d = 0,
+\dots, 7$, and for $d \geq 5$ the ratio of consecutive values is
+$\bigl((d + 2)/d\bigr)^2 / 2 < 1$, so the maximum is $225/32$ at $d =
+5$, available when $n \geq 6$. For $n = 5$ the flats have $d \leq 4$ and
+the maximum is $25/4$, so $F = (25/4)/10 = 5/8$; for $n = 4$, $d \leq 3$
+gives $9/2$ and $F = (9/2)/6 = 3/4$. Item 2: the parity class of $k$ is a
+flat of dimension $n - 1$ containing the whole layer, so
+Lemma~\ref{lem:fid01} gives $F \geq 2^{-(n-1)} \binom{n}{k}^2 /
+\binom{n}{k}$; the listed values are the enumeration. Item 3 is cited;
+the enumeration is the check.
+\end{proof}
+
+At the second layer the constant $C_2 = 8$ of Note~7 is therefore not
+sharp: the sharp form of the coefficient-norm inequality is $r
+\norm{a}_2^2 \geq 32 \binom{n}{2} / 225$ for $n \geq 6$.
+
+\subsection{The table}
+
+Table~\ref{tab:norms} lists, for every exact decomposition we hold, the
+unit-normalized data: $\psi = \sum_{j \leq r} a_j \hat s_j$ with unit
+target and unit terms, $\norm{a}_2^2$, $\norm{a}_2^2 / r$,
+$\norm{a}_1^2$, the exact fidelity $F$, the product $r \norm{a}_2^2 F$
+(at least $1$ by Note~7, Proposition~3), and for the Dicke layers the
+ratio $r \norm{a}_2^2 C_k / \binom{n}{k}$ with $C_1 = 9/4$, $C_2 = 8$,
+$C_3 = 93^2/256$, $C_4 = 562^2/2^{11}$. The magic-state fidelities are
+$\cos^{2m}(\pi/8)$ for the $H$-type and $((1 + 1/\sqrt 3)/2)^m$ for the
+$T$-type state, by the multiplicativity of the stabilizer fidelity for
+products of single-qubit states~\cite{bravyi2019simulation}. Script:
+\texttt{coefficient\_norms.py}, which rebuilds every decomposition and
+checks it against its target to $10^{-9}$; the $\wst{a} \otimes \wst{b}$
+rows are the verified witnesses of \texttt{w\_tensor\_w\_data/}.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+decomposition & $n$ & $r$ & $\norm{a}_2^2$ & $\norm{a}_2^2/r$ &
+$\norm{a}_1^2$ & $F$ & $r\norm{a}_2^2 F$ & $C_k$ ratio \\
+\midrule
+$\wst{3}$ ($u$, $v$) & 3 & 2 & 0.667 & 0.333 & 1.33 & 0.750 & 1.00 & 1.00 \\
+$\wst{3}$ (pair, point) & 3 & 2 & 1.000 & 0.500 & 1.94 & 0.750 & 1.50 & 1.50 \\
+$\wst{4}$ (pairs) & 4 & 2 & 1.000 & 0.500 & 2.00 & 0.562 & 1.13 & 1.13 \\
+$\wst{5}$ (pairs, point) & 5 & 3 & 1.000 & 0.333 & 2.93 & 0.450 & 1.35 & 1.35 \\
+$\wst{5}$ ($u$, $v$, point) & 5 & 3 & 1.800 & 0.600 & 5.00 & 0.450 & 2.43 & 2.43 \\
+$\wst{6}$ (pairs) & 6 & 3 & 1.000 & 0.333 & 3.00 & 0.375 & 1.13 & 1.13 \\
+$\wst{7}$ (pairs, point) & 7 & 4 & 1.000 & 0.250 & 3.93 & 0.321 & 1.29 & 1.29 \\
+$\wst{8}$ (pairs) & 8 & 4 & 1.000 & 0.250 & 4.00 & 0.281 & 1.13 & 1.13 \\
+$\dk{4}{2}$ ($u$, GHZ) & 4 & 2 & 1.667 & 0.833 & 3.00 & 0.750 & 2.50 & 4.44 \\
+$\dk{5}{2}$ & 5 & 2 & 0.800 & 0.400 & 1.60 & 0.625 & 1.00 & 1.28 \\
+$\dk{6}{2}$ & 6 & 3 & 1.133 & 0.378 & 2.95 & 0.469 & 1.59 & 1.81 \\
+$\dk{6}{3}$ & 6 & 2 & 0.800 & 0.400 & 1.60 & 0.625 & 1.00 & 2.70 \\
+$\dk{7}{3}$ & 7 & 3 & 0.943 & 0.314 & 2.31 & 0.547 & 1.55 & 2.73 \\
+$\dk{8}{4}$ & 8 & 3 & 0.943 & 0.314 & 2.31 & 0.547 & 1.55 & 6.23 \\
+$\dk{7}{2}$, rank 6 & 7 & 6 & 1.095 & 0.183 & 5.66 & 0.335 & 2.20 & 2.50 \\
+$\dk{8}{3}$, rank 6 & 8 & 6 & 1.286 & 0.214 & 5.14 & 0.438 & 3.37 & 4.65 \\
+$\dk{8}{2}$, rank 7 & 8 & 7 & 1.071 & 0.153 & 6.66 & 0.251 & 1.88 & 2.14 \\
+$\wst{3} \otimes \wst{3}$ & 6 & 3 & 1.000 & 0.333 & 2.78 & 0.562 & 1.69 & \\
+$\wst{3} \otimes \wst{6}$ & 9 & 5 & 1.000 & 0.200 & 4.92 & 0.281 & 1.41 & \\
+$\wst{4} \otimes \wst{4}$ & 8 & 4 & 1.750 & 0.437 & 6.87 & 0.316 & 2.21 & \\
+$\wst{4} \otimes \wst{6}$ & 10 & 6 & 2.167 & 0.361 & 12.49 & 0.211 & 2.74 & \\
+$\wst{5} \otimes \wst{5}$ & 10 & 7 & 1.320 & 0.189 & 8.59 & 0.203 & 1.87 & \\
+$H^{\otimes 2}$ & 2 & 2 & 1.000 & 0.500 & 2.00 & 0.729 & 1.46 & \\
+$H^{\otimes 3}$ & 3 & 3 & 1.146 & 0.382 & 2.85 & 0.622 & 2.14 & \\
+$H^{\otimes 4}$ & 4 & 4 & 1.250 & 0.313 & 4.87 & 0.531 & 2.65 & \\
+$H^{\otimes 5}$ & 5 & 6 & 2.146 & 0.358 & 9.95 & 0.453 & 5.83 & \\
+$H^{\otimes 6}$ (cat) & 6 & 6 & 1.250 & 0.208 & 7.33 & 0.387 & 2.90 & \\
+$H^{\otimes 6}$, rank 7 & 6 & 7 & 1.625 & 0.232 & 9.53 & 0.387 & 4.40 & \\
+$T^{\otimes 2}$ & 2 & 2 & 1.333 & 0.667 & 2.67 & 0.622 & 1.66 & \\
+$T^{\otimes 3}$ & 3 & 3 & 1.615 & 0.538 & 4.36 & 0.491 & 2.38 & \\
+$T^{\otimes 4}$ & 4 & 3 & 1.333 & 0.444 & 4.00 & 0.387 & 1.55 & \\
+$T^{\otimes 5}$ & 5 & 6 & 1.333 & 0.222 & 7.27 & 0.305 & 2.44 & \\
+$T^{\otimes 6}$ & 6 & 6 & 1.778 & 0.296 & 10.67 & 0.241 & 2.57 & \\
+\bottomrule
+\end{tabular}
+\caption{Coefficient norms of the exact decompositions in hand (data).
+Every row except the last of the $H$-type block and the three
+best-known Dicke witnesses is an optimal decomposition. $H$ and $T$ are
+the $H$-type and the Bravyi--Kitaev $T$-type magic states of the public
+board.}
+\label{tab:norms}
+\end{table}
+
+\subsection{Reading}
+
+On the thirty-three decompositions, $\norm{a}_2^2$ lies in $[0.67,
+2.17]$ and shows no growth with $r$: the six rows with $r \geq 6$ have
+$\norm{a}_2^2 \in [1.07, 2.15]$, the same range as the rows with $r \leq
+3$. Within the Dicke family the range is $[0.80, 1.29]$, and $\norm{a}_2^2
+/ r$ falls like $1/r$. Orthonormal decompositions ($\norm{a}_2^2 = 1$)
+are the $W$ pairings and the three $\wst{a} \otimes \wst{b}$ witnesses
+whose terms have disjoint supports. The coefficient-norm inequality is
+tight ($r \norm{a}_2^2 F = 1$) at $\wst{3}$ with $u, v$, at $\dk{5}{2}$,
+and at $\dk{6}{3}$: there every term has overlap $F$ with the target and
+the Cauchy--Schwarz step is an equality. The most cancellation, measured
+by $\norm{a}_2^2$, occurs at $H^{\otimes 5}$ ($2.15$), $\wst{4} \otimes
+\wst{6}$ ($2.17$), $\wst{5}$ symmetric ($1.80$), $T^{\otimes 6}$
+($1.78$), $\wst{4} \otimes \wst{4}$ ($1.75$), and $\dk{4}{2}$ with the
+GHZ term ($1.67$); measured by $r \norm{a}_2^2 F$ it occurs at
+$H^{\otimes 5}$ ($5.8$), $\dk{8}{3}$ ($3.4$), and $H^{\otimes 6}$
+($2.9$). On this data $\norm{a}_2^2$ looks bounded, by about $2.2$; it is
+in particular consistent with $\norm{a}_2^2 \leq C$ and a fortiori with
+$\norm{a}_2^2 \leq C r$. Since $r \leq 7$ throughout, the data cannot
+separate a bounded norm from any growth that starts beyond $r = 7$; it
+is evidence about which conjecture to state, not about its truth.
+
+\section{The \texorpdfstring{$\pi$}{pi}-adic filtration}
+
+\subsection{Setting}
+
+Let $\pi = 1 + i$, let $v_\pi$ be the $\pi$-adic valuation on $\Qi$
+with $v_\pi(\pi) = 1$, so $v_\pi(2) = 2$, and let $\Rval = \{z \in \Qi :
+v_\pi(z) \geq 0\}$ be its valuation ring, a discrete valuation ring with
+maximal ideal $\pi \Rval$ and residue field $\Rval/\pi\Rval = \F_2$. We
+write $\red \colon \Rval \to \F_2$ for the reduction, applied entrywise
+to vectors, and note $\red(\pm 1) = \red(\pm i) = 1$. Since $i - 1 =
+i\pi$ and $\pi^2 = 2i$,
+\begin{equation}
+    \label{eq:units}
+    i = 1 + i\pi, \qquad -1 = 1 + i\pi^2, \qquad -i = 1 - \pi, \qquad
+    2 = -i\pi^2 = \pi^2 - \pi^3 .
+\end{equation}
+For $j \geq 0$ every element of $\Rval / \pi^{j+1} \Rval$ has a unique
+representation $\sum_{t \leq j} a_t \pi^t$ with digits $a_t \in \{0,
+1\}$, by induction on $j$ from $\Rval/\pi\Rval = \F_2$; for $y \in
+\Rval^N$ we write $\dig_t(y) \in \{0, 1\}^N$ for its $t$-th digit vector,
+so that $y \equiv \sum_{t \leq j} \pi^t \dig_t(y) \pmod{\pi^{j+1}}$. If
+$y \in \pi^j \Rval^N$ then $\dig_t(y) = 0$ for $t < j$ and $\dig_j(y) =
+\red(y / \pi^j)$.
+
+Throughout this section $\delta = \delta_{n,k} = \sum_{i \leq r} c_i
+s_i$ is a decomposition into primitive stabilizer states $s_i = i^{q_i}
+\ind{A_i}$ with coefficients $c_i \in \Qi^\times$. Minimal decompositions
+have coefficients in $\Qi$ (Note~8b, Lemma~1); for other decompositions
+this is a hypothesis. The depth is
+\begin{equation}
+    \label{eq:depth}
+    D = - \min_{i \leq r} v_\pi(c_i),
+\end{equation}
+and $D \geq 0$: if every $v_\pi(c_i)$ were positive, then $\delta \equiv
+0$ modulo $\pi$, but $\delta$ has an entry $1$. The level of the term $i$
+is $\lambda_i = v_\pi(c_i) + D \geq 0$, and $I_j = \{i : \lambda_i =
+j\}$; $I_0 \neq \emptyset$ by definition of $D$. Rescaling the identity
+by a nonzero element of $\Qi$ shifts every valuation by the same amount
+and changes neither $D$ nor the levels.
+
+\subsection{Normal form of a term and of a decomposition}
+
+\begin{lemma}[units]
+\label{lem:units}
+Every unit $u$ of $\Rval$ is $u = \zeta (1 + \pi^3 z)$ for a unique
+$\zeta \in \{1, i, -1, -i\}$ and some $z \in \Rval$.
+\end{lemma}
+
+\begin{proof}
+By~\eqref{eq:units}, $i \equiv 1 + \pi + \pi^2$, $-1 \equiv 1 + \pi^2$,
+and $-i \equiv 1 + \pi$ modulo $\pi^3$ (for $i$: $i\pi = \pi + i\pi^2$
+and $i\pi^2 \equiv \pi^2$; for $-i$: $-\pi = \pi(1 + i\pi^2) \equiv
+\pi$). So $1, i, -1, -i$ represent the four classes of $\Rval/\pi^3
+\Rval$ that are $\equiv 1$ modulo $\pi$, which are all the unit classes,
+since $\Rval/\pi^3\Rval$ has eight elements, four of them divisible by
+$\pi$. Hence $u \zeta^{-1} \equiv 1$ modulo $\pi^3$ for exactly one
+$\zeta$.
+\end{proof}
+
+\begin{lemma}[digits of a primitive stabilizer state]
+\label{lem:digits}
+Let $s = i^{q} \ind{A}$ be primitive, $d = \dim A$, and write $q = \ell +
+2B$ with $\ell, B \colon A \to \{0, 1\}$. In affine coordinates $y \in
+\F_2^d$ on $A$, $\ell$ is an affine-linear function and $B$ a polynomial
+of degree at most $2$ over $\F_2$. With $H = \{x \in A : \ell(x) = 1\}$
+and $Q = \{x \in A : B(x) = 1\}$,
+\begin{equation}
+    \label{eq:digits}
+    s = \ind{A} + i\pi \ind{H} + i\pi^2 \ind{Q} - \pi^3 \ind{H \cap Q} .
+\end{equation}
+Thus $H$ is empty, all of $A$, or a hyperplane of $A$, and $Q$ is a
+quadric of $A$ (the set where a quadratic polynomial takes the value
+$1$). Replacing $s$ by $is$ replaces $(\ell, B)$ by $(\ell + 1, B +
+\ell)$, and replacing $s$ by $-s$ replaces $B$ by $B + 1$.
+\end{lemma}
+
+\begin{proof}
+By Note~0, $q(y) = \sum_j l_j y_j + 2 \sum_{j < j'} q_{jj'} y_j y_{j'}$
+modulo $4$, with $l_j \in \integer_4$, $q_{jj'} \in \{0,1\}$, and the
+bits $y_j$ read as integers. Write $l_j = a_j + 2 b_j$ with $a_j, b_j
+\in \{0, 1\}$. For $0/1$ integers $m_1, \dots, m_d$ one has $\sum_j m_j
+\equiv e_1(m) + 2 e_2(m)$ modulo $4$, where $e_1(m) = \sum_j m_j$ and
+$e_2(m) = \sum_{j < j'} m_j m_{j'}$ are read modulo $2$: indeed with $M =
+\sum_j m_j$, the integer $\floor{M/2}$ is congruent to $\binom{M}{2} =
+e_2(m)$ modulo $2$, because $\binom{M}{2} = \floor{M/2} (M - 1)$ when
+$M$ is even and $\binom{M}{2} = M \floor{M/2}$ when $M$ is odd. Applying
+this to $m_j = a_j y_j$ gives $q \equiv \ell + 2B$ with $\ell = \sum_j
+a_j y_j$ modulo $2$ and $B = e_2(a_1 y_1, \dots, a_d y_d) + \sum_j b_j
+y_j + \sum_{j < j'} q_{jj'} y_j y_{j'}$ modulo $2$, which have the
+stated degrees. The identity $i^{\ell + 2B} = 1 + i\pi \ell + i\pi^2 B
+- \pi^3 \ell B$ for $\ell, B \in \{0, 1\}$ is~\eqref{eq:units} for
+$(\ell, B) = (1, 0), (0, 1)$ and, for $(1, 1)$, $1 + i\pi + i\pi^2 -
+\pi^3 = i - 2 - (2i - 2) = -i$ using $\pi^3 = 2i(1 + i) = 2i - 2$. The
+last claims read $q + 1 = (\ell + 1) + 2(B + \ell)$ and $q + 2 = \ell +
+2(B + 1)$ modulo $4$, using $\ell + 1 = (\ell + 1 \bmod 2) + 2\ell$ for
+$\ell \in \{0, 1\}$.
+\end{proof}
+
+\begin{corollary}[normal form]
+\label{cor:normal}
+For every decomposition $\delta = \sum_{i \leq r} c_i s_i$ of depth $D$
+there are primitive $s'_i = \zeta_i s_i$ with $\zeta_i \in \{\pm 1, \pm
+i\}$ and elements $z_i \in \Rval$ with
+\begin{equation}
+    \label{eq:normal}
+    \pi^{D} \delta = \sum_{i \leq r} \pi^{\lambda_i} (1 + \pi^3 z_i)\,
+    s'_i .
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+$c_i \pi^D = \pi^{\lambda_i} u_i$ with $u_i$ a unit; apply
+Lemma~\ref{lem:units} to $u_i$ and absorb $\zeta_i$ into the term.
+\end{proof}
+
+From now on a decomposition is assumed to be in normal form, and $A_i$,
+$H_i$, $Q_i$ denote the sets of Lemma~\ref{lem:digits} for the term
+$s'_i$; the pairs $\{H_i, A_i \setminus H_i\}$ and the spans
+$\Span_{\F_2}\{\ind{A_i}, \ind{H_i}, \ind{Q_i}\}$ do not depend on the
+choice of $\zeta_i$, by the last sentence of Lemma~\ref{lem:digits}.
+
+\subsection{The lattice filtration}
+
+\begin{theorem}
+\label{thm:lattice}
+Let $s_1, \dots, s_r$ be linearly independent primitive stabilizer states
+on $n$ qubits, $N = 2^n$, and $L = \sum_i \Rval s_i \subseteq \Rval^N$.
+\begin{enumerate}
+\item There are an $\Rval$-basis $f_1, \dots, f_N$ of $\Rval^N$ and
+integers $0 \leq a_1 \leq \dots \leq a_r$ with $L = \bigoplus_{i \leq r}
+\pi^{a_i} \Rval f_i$.
+\item For $j \geq 0$ let $M_j = \{\red(y/\pi^j) : y \in L \cap \pi^j
+\Rval^N\} \subseteq \F_2^N$. Then $M_j$ is a subspace, $M_0 \subseteq
+M_1 \subseteq \cdots$, $\dim M_j = \#\{i : a_i \leq j\} \leq r$, and $M_0
+= \Span_{\F_2}\{\ind{A_1}, \dots, \ind{A_r}\}$.
+\item If $\delta = \sum_i c_i s_i$ is a decomposition of a $0/1$ vector
+$\delta$ with depth $D$, then $D = \min\{D' \geq 0 : \pi^{D'} \delta \in
+L\} \leq a_r$ and $\bar\delta \in M_D$. In particular $r \geq \dim M_D$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item 1 is the elementary divisor theorem over the discrete valuation ring
+$\Rval$ applied to the $N \times r$ matrix with columns $s_i$; the
+exponents are finite because the columns are independent. Item 2: $y \in
+L$ is $y = \sum_{i \leq r} g_i \pi^{a_i} f_i$ with $g_i \in \Rval$, and
+in the coordinates of the basis $f$ the condition $y \in \pi^j \Rval^N$
+reads $v_\pi(g_i) + a_i \geq j$ for all $i$; then $\red(y/\pi^j) =
+\sum_{i : a_i \leq j} \red(g_i \pi^{a_i - j}) \bar f_i$, every
+$\F_2$-combination of the $\bar f_i$ with $a_i \leq j$ occurs, and the
+$\bar f_i$ are independent because the reduction of an $\Rval$-basis of
+$\Rval^N$ is an $\F_2$-basis of $\F_2^N$. The chain follows from $\pi (L
+\cap \pi^j \Rval^N) \subseteq L \cap \pi^{j+1} \Rval^N$, and $M_0 =
+\red(L)$ is spanned by $\red(s_i) = \ind{A_i}$. Item 3: $L = \bigoplus_i
+\Rval s_i$ since the $s_i$ are independent, so $\pi^{D'} \delta = \sum_i
+\pi^{D'} c_i s_i$ lies in $L$ exactly when every $\pi^{D'} c_i$ lies in
+$\Rval$, that is, when $D' \geq D$. Since $\delta \in \Rval^N$ lies in
+the $\Qi$-span of $f_1, \dots, f_r$, its coordinates $b_i$ in the basis
+$f$ vanish for $i > r$ and lie in $\Rval$, and $\pi^{D'} \delta \in L$
+reads $D' + v_\pi(b_i) \geq a_i$ for $i \leq r$, which holds for $D' =
+a_r$. Finally $\pi^D \delta \in L \cap \pi^D \Rval^N$ and
+$\red(\pi^D\delta / \pi^D) = \bar\delta$.
+\end{proof}
+
+\subsection{The level relations}
+
+\begin{theorem}[level relations]
+\label{thm:levels}
+Let $\delta = \sum_{i \leq r} c_i s_i$ be a decomposition of depth $D$ in
+normal form, with the sets $A_i, H_i, Q_i$ of Lemma~\ref{lem:digits}. All
+sums below are in $\F_2^N$.
+\begin{enumerate}
+\item[(0)] $\sum_{i \in I_0} \ind{A_i} = [D = 0]\, \bar\delta$.
+\item[(1)] If $D \geq 1$: $\sum_{i \in I_0} \ind{H_i} + \sum_{i \in I_1}
+\ind{A_i} = [D = 1]\, \bar\delta$.
+\item[(2)] If $D \geq 2$:
+\begin{equation}
+    \label{eq:level2}
+    \sum_{i \in I_0} \bigl( \ind{H_i} + \ind{Q_i} \bigr) + \sum_{\{i, k\}
+    \subseteq I_0} \ind{A_i \cap A_k} + \sum_{i \in I_1} \ind{H_i} +
+    \sum_{i \in I_2} \ind{A_i} = [D = 2]\, \bar\delta ,
+\end{equation}
+the second sum over unordered pairs of distinct elements of $I_0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Write~\eqref{eq:normal} as $\pi^D \delta = Y + Z$ with $Y = \sum_i
+\pi^{\lambda_i} s'_i$ and $Z = \sum_i \pi^{\lambda_i + 3} z_i s'_i \in
+\pi^3 \Rval^N$. Expanding each $s'_i$ by~\eqref{eq:digits} and collecting
+powers of $\pi$,
+\begin{equation}
+    Y = X_0 + \pi X_1 + \pi^2 X_2 + \pi^3 X_3
+\end{equation}
+with $X_0 = \sum_{I_0} \ind{A_i}$, $X_1 = i \sum_{I_0} \ind{H_i} +
+\sum_{I_1} \ind{A_i}$, $X_2 = i \sum_{I_0} \ind{Q_i} + i \sum_{I_1}
+\ind{H_i} + \sum_{I_2} \ind{A_i}$, and $X_3 \in \Rval^N$, the sums
+being integer sums of $0/1$ vectors.
+
+(0) Reducing $\pi^D \delta = Y + Z$ modulo $\pi$ gives $\red(X_0) =
+\sum_{I_0} \ind{A_i}$ on the left and $[D = 0] \bar\delta$ on the right.
+
+(1) Let $D \geq 1$. By (0), $X_0$ has even entries, $X_0 = 2 h_0$ with
+$h_0 \in \integer_{\geq 0}^N$, $h_0(x) = \frac{1}{2} \#\{i \in I_0 : x
+\in A_i\}$. By~\eqref{eq:units}, $2 h_0 = -i \pi^2 h_0$, so $Y = \pi X_1
++ \pi^2 (X_2 - i h_0) + \pi^3 X_3$. Dividing $\pi^D \delta = Y + Z$ by
+$\pi$ and reducing modulo $\pi$ gives $\red(X_1) = \sum_{I_0} \ind{H_i} +
+\sum_{I_1} \ind{A_i}$, since $\red(i) = 1$, and $[D = 1] \bar\delta$ on
+the right.
+
+(2) Let $D \geq 2$. Put $G = \sum_{I_0} \ind{H_i}$ and $F = \sum_{I_1}
+\ind{A_i}$, integer vectors, so that $X_1 = iG + F$. By (1), $G + F$ has
+even entries; write $G + F = 2m$. Then $X_1 = (i - 1) G + 2m = i\pi G -
+i\pi^2 m$, so $X_1 / \pi = iG - i\pi m \equiv G$ modulo $\pi$. Next,
+$h_0 \equiv \sum_{\{i,k\} \subseteq I_0} \ind{A_i \cap A_k}$ modulo $2$:
+at a point $x$ lying in exactly $2h$ of the flats $A_i$, $i \in I_0$, the
+right side is $\binom{2h}{2} = h(2h - 1) \equiv h = h_0(x)$. Dividing
+$\pi^D \delta = Y + Z$ by $\pi^2$ and reducing gives on the left
+$\red(X_1/\pi) + \red(X_2) + \red(-i h_0) = \bar G + \sum_{I_0}
+\ind{Q_i} + \sum_{I_1} \ind{H_i} + \sum_{I_2} \ind{A_i} + \bar h_0$,
+which is the left side of~\eqref{eq:level2}, and $[D = 2] \bar\delta$ on
+the right; $Z/\pi^2 \in \pi \Rval^N$ contributes nothing.
+\end{proof}
+
+The relations show how the levels are coupled. The odd parts $H_i$ of
+the level-$0$ terms enter at level $1$ together with the supports of the
+level-$1$ terms; the quadrics $Q_i$ of the level-$0$ terms enter at
+level $2$ together with the carries $\ind{A_i \cap A_k}$ of the level-$0$
+supports, the odd parts of the level-$1$ terms, and the supports of the
+level-$2$ terms. The carry term is where the filtration stops being
+linear in the terms: it is the elementary symmetric polynomial $e_2$ of
+the level-$0$ indicators.
+
+\subsection{Small dependencies among flats}
+
+\begin{lemma}
+\label{lem:small}
+Let $B_1, \dots, B_m$ be flats with $\sum_{j \leq m} \ind{B_j} = 0$ in
+$\F_2^N$ and no proper nonempty subfamily with the same property. Then
+$m \geq 2$. If $m = 2$ then $B_1 = B_2$. If $m = 3$ then, after
+relabeling, one of the following holds:
+\begin{enumerate}
+\item[(I)] $B_1 = B_2 \sqcup B_3$, where $B_2$ and $B_3$ are the two
+cosets in $B_1$ of a hyperplane direction of $B_1$;
+\item[(II)] there are a flat $P$ and a subspace $W$ of codimension $2$
+in the direction space of $P$, with cosets $C_0, C_1, C_2, C_3$ in $P$,
+such that $B_1 = C_0 \cup C_1$, $B_2 = C_0 \cup C_2$, $B_3 = C_1 \cup
+C_2$.
+\end{enumerate}
+Conversely every family of type (I) or (II) is a dependency of size $3$.
+\end{lemma}
+
+\begin{proof}
+A single flat has a nonzero indicator, so $m \geq 2$, and $\ind{B_1} =
+\ind{B_2}$ forces $B_1 = B_2$. Let $m = 3$, so $B_3 = B_1 \mathbin{\triangle}
+B_2$ with $B_1 \neq B_2$; let $d_1 \geq d_2$ be the dimensions of $B_1,
+B_2$ and $E = B_1 \cap B_2$, a flat or empty. Then $\abs{B_3} = 2^{d_1} +
+2^{d_2} - 2\abs{E}$ must be a power of $2$.
+
+If $E = \emptyset$, then $2^{d_1} + 2^{d_2}$ is a power of $2$ only for
+$d_1 = d_2$, and $B_3 = B_1 \sqcup B_2$ is a flat of dimension $d_1 + 1$
+in which $B_1$ is a hyperplane, so $B_2 = B_3 \setminus B_1$ is the
+parallel coset: type (I) with the roles $(B_3; B_1, B_2)$.
+
+If $E \neq \emptyset$ has dimension $e \leq d_2$: when $e = d_2$, $B_2
+\subseteq B_1$ and $\abs{B_3} = 2^{d_1} - 2^{d_2}$ is a power of $2$
+only for $d_2 = d_1 - 1$, giving type (I) with $(B_1; B_2, B_3)$. When
+$e < d_2$, $\abs{B_3} = 2^{e+1} (2^{d_1 - e - 1} + 2^{d_2 - e - 1} - 1)$,
+and the bracket is odd and larger than $1$ unless $d_2 = e + 1$; so $E$
+is a hyperplane of $B_2$ and $\abs{B_3} = 2^{d_1}$. If $d_2 < d_1$, then
+$E$ has codimension at least $2$ in $B_1$, so $B_1 \setminus E$ contains
+a hyperplane coset of $B_1$ together with a point outside it and
+therefore spans $B_1$ affinely; as $B_3 \supseteq B_1 \setminus E$ and
+$B_3 \supseteq B_2 \setminus E \not\subseteq B_1$, the affine span of
+$B_3$ strictly contains $B_1$ and has dimension at least $d_1 + 1 >
+\log_2 \abs{B_3}$, so $B_3$ is not a flat. Hence $d_1 = d_2 = d$, $E$ is
+a hyperplane of both, $P = $ the affine span of $B_1 \cup B_2$ has
+dimension $d + 1$, and $W$, the direction space of $E$, has codimension
+$2$ in the direction space of $P$; with $C_0 = E$, $C_1 = B_1 \setminus
+E$, $C_2 = B_2 \setminus E$ this is type (II), and $B_3 = C_1 \cup C_2$
+is a flat because the union of two cosets of $W$ is a coset of $W$
+extended by their difference. The converse is a direct check.
+\end{proof}
+
+\begin{corollary}
+\label{cor:I0}
+Let $\delta = \sum_i c_i s_i$ have depth $D \geq 1$. Then $\abs{I_0} \geq
+2$; if the supports $A_i$, $i \in I_0$, are pairwise distinct then
+$\abs{I_0} \geq 3$; and if $\abs{I_0} = 3$ with pairwise distinct
+supports then $\{A_i : i \in I_0\}$ is of type (I) or (II).
+\end{corollary}
+
+\begin{proof}
+Relation (0) of Theorem~\ref{thm:levels} is a dependency among the
+$\ind{A_i}$, $i \in I_0$; extract a minimal one and apply
+Lemma~\ref{lem:small}. If $\abs{I_0} = 3$ the minimal subfamily has size
+$2$ or $3$, and size $2$ is excluded by distinctness.
+\end{proof}
+
+\subsection{The pair reduction}
+
+\begin{proposition}
+\label{prop:pair}
+Let $\delta_{n,k} = \sum_{i \leq r} c_i s_i$ have depth $2$ and $\abs{I_0}
+= 2$, say $I_0 = \{1, 2\}$. Then $A_1 = A_2 =: A$, $H_1 \mathbin{\triangle}
+H_2 = \sum_{i \in I_1} \ind{A_i}$, and
+\begin{equation}
+    \label{eq:pair}
+    r \geq 2 + \rho_2\bigl( \bar\delta_{n,k} + \ind{A \setminus (Q_1
+    \mathbin{\triangle} Q_2)} \bigr) .
+\end{equation}
+If the two level-$0$ terms are, up to units, $u_{n,\epsilon}$ and
+$v_{n,\epsilon}$ with $\epsilon \equiv k$ modulo $2$, then $A$ is the
+parity class of $k$ and $A \setminus (Q_1 \mathbin{\triangle} Q_2)$ is
+one of the two residue classes of the weight modulo $4$ inside $A$, so
+\begin{equation}
+    \label{eq:pair-uv}
+    r \geq 2 + \min\bigl( \rho_2(J_{n,k}),\ \rho_2(\bar\delta_{n,k} +
+    \ind{J'_{n,k}}) \bigr), \qquad J_{n,k} = \sum_{j \neq 0}
+    \delta_{n, k + 4j}, \quad J'_{n,k} = \sum_{j} \delta_{n, k + 2 + 4j},
+\end{equation}
+where $J_{n,k}$ is the indicator of the strings whose weight is congruent
+to $k$ modulo $4$ and different from $k$, and $J'_{n,k}$ that of the
+strings whose weight is congruent to $k + 2$ modulo $4$.
+\end{proposition}
+
+\begin{proof}
+Relation (0) with $\abs{I_0} = 2$ gives $A_1 = A_2$ by
+Lemma~\ref{lem:small}. Relation (1) gives $\ind{H_1} + \ind{H_2} =
+\sum_{I_1} \ind{A_i}$. Relation (2) with $D = 2$ reads $\bar\delta =
+\ind{H_1} + \ind{Q_1} + \ind{H_2} + \ind{Q_2} + \ind{A} + \sum_{I_1}
+\ind{H_i} + \sum_{I_2} \ind{A_i}$, and substituting relation (1),
+$\bar\delta + \ind{A} + \ind{Q_1} + \ind{Q_2} = \sum_{I_1} (\ind{A_i} +
+\ind{H_i}) + \sum_{I_2} \ind{A_i}$. Each $\ind{A_i} + \ind{H_i} =
+\ind{A_i \setminus H_i}$ is a flat indicator or zero, as is each
+$\ind{A_i}$, so the right side is a sum of at most $\abs{I_1} +
+\abs{I_2} = r - 2$ flat indicators, while the left side is $\bar\delta +
+\ind{A \setminus (Q_1 \triangle Q_2)}$. For the pair $u_{n,\epsilon},
+v_{n,\epsilon}$: in normal form the terms are $\zeta_1 u$ and $\zeta_2 v$
+with $q_1 = c_1$ constant and $q_2 = \abs{x} + c_2$ on $A$, the parity
+class of $k$. By Lemma~\ref{lem:digits}, $\ell_1$ and $B_1$ are constant,
+so $Q_1 \in \{\emptyset, A\}$, and $B_2(x) = \floor{(\abs{x} + c_2)/2}
+\bmod 2$, so $Q_2$ is the set of $x \in A$ with $\abs{x} + c_2 \in \{2,
+3\}$ modulo $4$, which is one residue class of $\abs{x}$ modulo $4$
+inside $A$ because $\abs{x}$ has fixed parity on $A$. Hence $A \setminus
+(Q_1 \mathbin{\triangle} Q_2)$ is $Q_2$ or $A \setminus Q_2$, one of the
+two classes $\{\abs{x} \equiv k\}$ and $\{\abs{x} \equiv k + 2\}$ modulo
+$4$, and $\bar\delta_{n,k}$ plus its indicator is $\bar J_{n,k}$ or
+$\bar\delta_{n,k} + \ind{J'_{n,k}}$.
+\end{proof}
+
+\begin{corollary}
+\label{cor:pair-values}
+Let a decomposition of $\delta_{n,k}$ have depth $2$ and level-$0$ part
+the pair $u_{n,\epsilon}, v_{n,\epsilon}$, and call it of the first kind
+if $A \setminus (Q_1 \mathbin{\triangle} Q_2)$ is the class of $k$ and
+of the second kind otherwise. Then:
+\begin{enumerate}
+\item at $(7, 2)$, the first kind has $r \geq 2 + \rho_2(\delta_{7,6}) =
+2 + \rho_2(\delta_{7,1}) = 6$, attained by the rank-$6$ witness of
+Note~5, and the second kind has $r \geq 2 + \rho_2(\ind{\{\abs{x} \in
+\{0, 2, 4\}\}}) = 7$;
+\item at $(8, 2)$, the first kind has $r \geq 2 + \rho_2(\delta_{8,6}) = 2
++ \rho_2(\delta_{8,2}) \geq 8$, so the rank-$7$ witness, which uses
+$\ket{00} \otimes u_{6,0}$ and $\ket{00} \otimes v_{6,0}$, could not
+have used $u_{8,0}, v_{8,0}$ with the class of $2$;
+\item at $(8, 3)$ the first kind has $r \geq 2 + \rho_2(\delta_{8,7}) =
+6$, attained by the rank-$6$ witness; at $(6,2)$, $(7,3)$, and $(5,2)$
+the first kind gives $3$, $3$, and $2$, the exact values.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Insert $J_{7,2} = \delta_{7,6}$, $J_{8,2} = \delta_{8,6}$, $J_{8,3} =
+\delta_{8,7}$, $J_{6,2} = \delta_{6,6}$, $J_{7,3} = \delta_{7,7}$, $J_{5,2}
+= 0$ into~\eqref{eq:pair-uv}, with $\rho_2(\delta_{n,k}) =
+\rho_2(\delta_{n,n-k})$ (Note~8c, Proposition~1), $\rho_2(\delta_{m,1}) =
+\ceil{m/2}$, and $\rho_2(\delta_{8,2}) \geq \rho_2(\delta_{7,2}) \geq 6$
+(Note~8c, Theorem~5 and monotonicity). For the second kind at $(7,2)$,
+$\bar\delta_{7,2} + \ind{J'_{7,2}}$ is the indicator of the weights $0$,
+$2$, $4$; by the transport of Note~8c, Proposition~1, to $\F_2^6$ it is
+$\ind{\{\abs{y} \leq 4\}}$, whose flat rank is $5$: the SAT encoding of
+\texttt{f2\_flatrank\_targets.py} (\texttt{layers 6 0 1 2 3 4}) is
+unsatisfiable with $3$ and with $4$ flats and satisfiable with $5$
+(computation; the witness is $\F_2^6$ itself, the point $111101$, and
+three lines in the ball of radius $1$ around $1^6$).
+\end{proof}
+
+\subsection{Level counting and its cap}
+
+\begin{lemma}[carries]
+\label{lem:carry}
+Let $g_1, \dots, g_M \in \{0, 1\}^N$, and for $b \geq 0$ let $\Gsp{b}
+\subseteq \F_2^N$ be the $\F_2$-span of the pointwise products of at
+most $2^b$ of the $g_m$, that is, of the indicators of intersections of
+at most $2^b$ of the sets. If $y \in \sum_m \Rval g_m$ then $\dig_t(y)
+\in \Gsp{\floor{t/2}}$ for every $t \geq 0$.
+\end{lemma}
+
+\begin{proof}
+Fix $j$; we determine $\dig_t(y)$ for $t \leq j$. Write $y = \sum_m a_m
+g_m$ and $a_m \equiv \sum_{t \leq j} \epsilon_{m,t} \pi^t$ modulo
+$\pi^{j+1}$ with $\epsilon_{m,t} \in \{0,1\}$. We maintain a finite list
+of pairs $(t, h)$ with $t \leq j$ and $h \in \{0,1\}^N$ the lift of an
+element of $\Gsp{\floor{t/2}}$, such that $y \equiv \sum_{(t,h)} \pi^t h$
+modulo $\pi^{j+1}$; initially the list is $\{(t, g_m) : \epsilon_{m,t} =
+1\}$. For $t = 0, 1, \dots, j$ in turn, let $h_1, \dots, h_p$ be the
+vectors paired with $t$ and $S = \sum_{q \leq p} h_q \in
+\integer_{\geq 0}^N$. By Lucas' theorem the $b$-th binary digit of an
+integer $s$ is $\binom{s}{2^b}$ modulo $2$, and for a sum of $0/1$
+integers $\binom{S}{2^b} = e_{2^b}(h_1, \dots, h_p)$ pointwise, so the
+$b$-th binary digit $\beta_b$ of $S$ is an $\F_2$-sum of products of
+$2^b$ of the $h_q$ and lies in $\Gsp{\floor{t/2} + b}$. Now $S = \sum_b
+2^b \beta_b$ and $2^b = (-i)^b \pi^{2b}$ by~\eqref{eq:units}, where
+$(-i)^b \equiv \sum_{u \leq j} \eta_{b,u} \pi^u$ modulo $\pi^{j+1}$ with
+$\eta_{b,u} \in \{0,1\}$ and $\eta_{b,0} = 1$. Replace the pairs $(t,
+h_q)$ by the single pair $(t, \beta_0)$ together with the pairs $(t + 2b
++ u, \beta_b)$ for $b \geq 1$, $\eta_{b,u} = 1$, and $t + 2b + u \leq
+j$; the discarded terms are divisible by $\pi^{j+1}$, so the sum of the
+list is unchanged modulo $\pi^{j+1}$. The new pair at level $t$ has
+$\beta_0 = \sum_q h_q \in \Gsp{\floor{t/2}}$, and a new pair at level $t'
+= t + 2b + u$ has $\beta_b \in \Gsp{\floor{t/2} + b} \subseteq
+\Gsp{\floor{t'/2}}$. Levels below $t$ are not touched, and level $t$ now
+carries exactly one vector, which later steps do not change. After the
+step $t = j$, $y \equiv \sum_{t \leq j} \pi^t h_t$ with $h_t$ a lift of
+an element of $\Gsp{\floor{t/2}}$ (or $0$), and by uniqueness of digits
+$\dig_t(y) = h_t$.
+\end{proof}
+
+\begin{theorem}[level counting]
+\label{thm:count}
+Let $\delta = \delta_{n,k} = \sum_{i \leq r} c_i s_i$ have depth $D$, in
+normal form with sets $A_i, H_i, Q_i$. Let $\CC$ be the class of subsets
+of $\F_2^n$ that are flats or quadrics of flats, and for a class
+$\mathcal{K}$ of sets let $\rho_{\mathcal{K}}(f)$ be the least number of
+indicators of sets in $\mathcal{K}$ summing to $f$ over $\F_2$.
+\begin{enumerate}
+\item If $D \leq 1$ then $\bar\delta$ is a sum of at most $r$ flat
+indicators; hence $r \geq \rho_2(\delta_{n,k})$.
+\item If $D = 2$ then $\bar\delta$ is a sum of at most $2\abs{I_0} +
+\binom{\abs{I_0}}{2} + \abs{I_1} + \abs{I_2} \leq r(r + 3)/2$ indicators
+of sets in $\CC$; hence $r(r+3)/2 \geq \rho_{\CC}(\delta_{n,k})$.
+\item For every $D$, $\bar\delta$ is a sum of indicators of intersections
+of at most $2^{\floor{D/2}}$ of the $4r$ sets $A_i, H_i, Q_i, H_i \cap
+Q_i$; hence $\rho_{\CC_D}(\delta_{n,k}) \leq \sum_{m = 1}^{2^{\floor{D/2}}}
+\binom{4r}{m}$, where $\CC_D$ is the class of intersections of at most
+$2^{\floor{D/2}}$ sets of $\CC$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item 1: relation (0) for $D = 0$ and relation (1) for $D = 1$ of
+Theorem~\ref{thm:levels}; the sets $H_i$ are flats or empty. Item 2:
+relation (2) with $D = 2$; the sets $A_i \cap A_k$ are flats or empty and
+the $Q_i$ are quadrics of flats; the count is at most $2r + \binom{r}{2}$
+since $\abs{I_0} \leq r$. Item 3: by~\eqref{eq:digits}, $\pi^D \delta =
+\sum_i c_i \pi^D s'_i$ is an $\Rval$-combination of the $4r$ vectors
+$\ind{A_i}, \ind{H_i}, \ind{Q_i}, \ind{H_i \cap Q_i}$, so
+Lemma~\ref{lem:carry} with these generators and $t = D$ gives $\bar\delta
+= \dig_D(\pi^D \delta) \in \Gsp{\floor{D/2}}$; the sets $H_i \cap Q_i$ are
+quadrics of the flats $H_i$, so all generators lie in $\CC$.
+\end{proof}
+
+\begin{corollary}
+\label{cor:depth2}
+At $(5,2)$, $(6,2)$, $(5,3)$, $(6,3)$, and $(7,3)$ every minimal
+decomposition has depth at least $2$, and at $(7,2)$ every decomposition
+with at most five terms has depth at least $2$.
+\end{corollary}
+
+\begin{proof}
+Item 1 of Theorem~\ref{thm:count} with the values $\rho_2 = 3, 4, 3, 3,
+5$ against $\chi = 2, 3, 2, 2, 3$ at the five cells, and $\rho_2
+(\delta_{7,2}) \geq 6$ (Note~8c, Theorem~5). This sharpens Note~8c,
+Theorem~6, item 2, from depth at least $1$ to depth at least $2$.
+\end{proof}
+
+\begin{theorem}[the count is capped]
+\label{thm:cap}
+Let $k = 2$. For every $D$, the inequalities of Theorem~\ref{thm:count}
+are satisfied by every $r \geq r_D(n)$, where $r_0(n) = r_1(n) =
+\rho_2(\delta_{n,2}) \leq n^2/8 + O(n \log n)$, $r_2(n) = r_3(n) = n/2 +
+O(\sqrt{n \log n})$, and $r_D(n) = O\bigl(n^{2^{1 - \floor{D/2}}}\bigr)$
+for $D \geq 4$. Consequently no lower bound on $r$ that is deduced from
+the level relations by counting the sets that occur in them exceeds
+$\rho_2(\delta_{n,2})$ at depth at most $1$, exceeds $n/2 + O(\sqrt{n
+\log n})$ at depth $2$ or $3$, or exceeds $O(\sqrt n)$ at depth $4$ or
+$5$.
+\end{theorem}
+
+\begin{proof}
+Flats belong to $\CC$ and to every $\CC_D$, so $\rho_{\CC_D}(\delta_{n,2})
+\leq \rho_{\CC}(\delta_{n,2}) \leq \rho_2(\delta_{n,2}) \leq n^2/8 + O(n
+\log n)$ by Note~8b, Proposition~3. The right side of item 2 of
+Theorem~\ref{thm:count} is $r(r+3)/2$, which exceeds $n^2/8 + O(n \log
+n)$ once $r \geq n/2 + O(\sqrt{n \log n})$; the right side of item 3 is
+at least $\binom{4r}{2^{e}}$ with $e = \floor{D/2}$, which is at least
+$(2r/2^{e})^{2^{e}}$ for $4r \geq 2^{e+1}$ and exceeds $n^2/8 + O(n \log
+n)$ once $r = \Omega(n^{2^{1 - e}})$, with the implied constant depending
+on $D$. An argument that concludes $r \geq f(n)$ from one of these
+inequalities alone must have $f(n) \leq r_D(n)$, since $r = r_D(n)$
+satisfies the inequality.
+\end{proof}
+
+The cap has a simple source: the level-$2$ relation contains the carries
+$\ind{A_i \cap A_k}$, quadratically many in $\abs{I_0}$, and higher levels
+contain intersections of more sets; a count of sets therefore grows
+like a power of $r$ while the target's flat rank is at most quadratic in
+$n$. The count cannot see that the $A_i \cap A_k$ are not arbitrary
+flats but intersections of the supports of the level-$0$ terms, nor
+which quadrics can occur together; any bound beyond the cap must use
+this geometry. At depth $2$ the geometry is also thin: the pair
+$u_{n,\epsilon}, v_{n,\epsilon}$ alone produces, at level $2$, the
+indicator of a full residue class of the weight modulo $4$
+(Proposition~\ref{prop:pair}), so the level-$2$ relation for
+$\delta_{n,k}$ is satisfied by two terms up to the higher layers
+$J_{n,k}$, and any bound from the filtration is a bound on the flat rank
+of $J_{n,k}$ or on decompositions that avoid the pair.
+
+\subsection{The filtrations of the known minimal decompositions}
+
+The script \texttt{filtration\_levels.py} fits the coefficients of every
+decomposition of Appendix~A of the paper exactly over $\Qi$, computes
+the valuations, the depth, the normal form, and the sets $A_i, H_i,
+Q_i$, and verifies relations (0) to (2) of Theorem~\ref{thm:levels}
+(log: \texttt{filtration\_levels.log}). Every decomposition has depth
+$0$ or $2$, and relations (0) to (2) hold in every case.
+
+\begin{proposition}[explicit filtrations]
+\label{prop:explicit}
+In the notation of Theorem~\ref{thm:levels}, with the terms listed in
+the order of Appendix~A of the paper:
+\begin{enumerate}
+\item $\dk{5}{2}$: $2i\,\delta_{5,2} = i u_{5,0} + (-i) v_{5,0}$, depth
+$2$, $I_0 = \{1, 2\}$. Both terms have $A = E_5$ (dimension $4$; weights
+$0, 2, 4$) and $H = E_5$; $Q_1 = \emptyset$ and $Q_2 = \{x \in E_5 :
+\abs{x} \equiv 0 \pmod 4\}$, the six strings of weight $0$ and $4$.
+Relations: (0) $\ind{E_5} + \ind{E_5} = 0$; (1) $\ind{E_5} + \ind{E_5} =
+0$; (2) $\ind{E_5} + \ind{E_5} + \ind{Q_2} + \ind{E_5} = \ind{E_5
+\setminus Q_2} = \bar\delta_{5,2}$. The chain of
+Theorem~\ref{thm:lattice} is $M_0 = M_1 = \Span\{\ind{E_5}\}$, $M_2 =
+\Span\{\ind{E_5}, \bar\delta_{5,2}\}$, with elementary divisors $(a_1,
+a_2) = (0, 2)$.
+\item $\dk{6}{2}$: $2i\,\delta_{6,2} = i u_{6,0} + (-i) v_{6,0} - 2i
+\ket{1^6}$, depth $2$, $I_0 = \{1, 2\}$, $I_2 = \{3\}$. The pair has $A =
+H = E_6$ (weights $0, 2, 4, 6$), $Q_1 = \emptyset$, $Q_2 = \{\abs{x}
+\equiv 0 \pmod 4\}$ (weights $0$ and $4$, sixteen strings); the third
+term has $A_3 = \{1^6\}$. Relation (2): $\ind{E_6 \setminus Q_2} +
+\ind{\{1^6\}} = \ind{\{\abs{x} \in \{2, 6\}\}} + \ind{\{1^6\}} =
+\bar\delta_{6,2}$. Here $M_0 = M_1 = \Span\{\ind{E_6}, \ind{\{1^6\}}\}$
+and $M_2$ has dimension $3$; the elementary divisors are $(0, 0, 2)$.
+\item $\dk{7}{3}$: $2i\,\delta_{7,3} = i u_{7,1} + (-1) v_{7,1} - 2i
+\ket{1^7}$, depth $2$, $I_0 = \{1,2\}$, $I_2 = \{3\}$, with $A = H = O_7$
+(weights $1, 3, 5, 7$), $Q_1 = \emptyset$, $Q_2 = \{\abs{x} \equiv 1
+\pmod 4\}$ (weights $1$ and $5$, twenty-eight strings), $A_3 =
+\{1^7\}$. Relation (2): $\ind{\{\abs{x} \in \{3, 7\}\}} + \ind{\{1^7\}} =
+\bar\delta_{7,3}$; the elementary divisors are $(0, 0, 2)$.
+\item The decompositions of $\dk{6}{3}$ and $\dk{8}{4}$ have the same
+shape with the pair $u, v$ on $E_6$, $O_6$, or $E_8$ and, at $(8,4)$, the
+GHZ vector $\ket{0^8} + \ket{1^8}$ at level $2$. The rank-$6$ witness of
+$\dk{7}{2}$ has $I_0 = \{\ket{0} \otimes u_{6,0}, \ket{0} \otimes
+v_{6,0}\}$ and four level-$2$ terms, the point $\ket{0 1^6}$ and three
+lines $\ket{1} \otimes (\ket{e_{2j-1}} + \ket{e_{2j}})$; relation (2)
+reads $\ind{\{x_1 = 0, \abs{x} \in \{2, 6\}\}} + \ind{\{01^6\}} +
+\sum_{j} \ind{L_j} = \bar\delta_{7,2}$ with the three lines covering the
+six edges at the first vertex, the flat decomposition of
+$J_{7,2}|_{x_1 = 0}$ plus $\delta_{6,1}$ on the other coordinates that
+Corollary~\ref{cor:pair-values} says is forced. The rank-$6$ witness of
+$\dk{8}{3}$ and the rank-$7$ witness of $\dk{8}{2}$ have the same shape,
+with $I_1 = \emptyset$ throughout.
+\item The $W$ pairings, the decomposition $\ind{C} + \ind{L}$ of
+$\delta_{4,2}$ into a $4$-cycle and a line, and the decomposition
+$\delta_{4,2} = u_{4,0} - (\ket{0^4} + \ket{1^4})$ have depth $0$; the
+symmetric decompositions of $\wst{3}$ and $\wst{5}$ have depth $2$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The coefficients are those of Appendix~A of the paper with the
+normalizations cleared, and the valuations are $v_\pi(1/2) = -2$,
+$v_\pi(\pm 1) = v_\pi(\pm i) = 0$. The units are absorbed by
+Lemma~\ref{lem:units}: $1/2 = \pi^{-2} \, i$ so $\zeta = i$ for the
+$u$ terms, $-1/2 = \pi^{-2} (-i)$ and $i/2 = \pi^{-2}(-1)$ for the $v$
+terms, and $-1 = \pi^0 (-1)$ for the endpoint terms. The sets follow
+from Lemma~\ref{lem:digits}: $i u$ has $q \equiv 1$, so $H = A$ and $Q =
+\emptyset$; $-i v_{n,0} = i^{\abs{x} + 3} u_{n,0}$ has $q = \abs{x} + 3$,
+odd on even weights, with $B = (\abs{x} + 2)/2 \bmod 2$, which is $1$
+exactly when $\abs{x} \equiv 0$ modulo $4$; $-v_{n,1} = i^{\abs{x} + 2}
+u_{n,1}$ has $q = \abs{x} + 2$, odd on odd weights, with $B = (\abs{x} +
+1)/2 \bmod 2$, which is $1$ exactly when $\abs{x} \equiv 1$ modulo $4$.
+The relations are then read off, and the script confirms them on every
+decomposition. The elementary divisors follow from the dimensions of the
+$M_j$ (Theorem~\ref{thm:lattice}, item 2): $M_0$ is spanned by the
+support indicators, $M_1 = M_0$ because relation (1) produces nothing
+new, and $M_2$ contains $\bar\delta$, which is outside $M_0$.
+\end{proof}
+
+\begin{remark}
+Note~8c, Theorem~6, item 3, states that $\delta_{4,2} = \frac{1}{2}
+u_{4,0} - \frac{1}{2}(\ket{0^4} + \ket{1^4})$ with coefficients of
+valuation $-2$. The identity is off by the factor $2$: $u_{4,0} -
+(\ket{0^4} + \ket{1^4}) = \delta_{4,2}$ exactly, so this decomposition
+has coefficients $1, -1$ and depth $0$. The depth-$2$ decomposition at
+$(4, 2)$ is $\delta_{4,2} = \frac{1}{2} (u_{4,0} - v_{4,0})$, the same
+pattern as at $(5, 2)$; so both kinds do occur at $(4,2)$, with this
+example in place of the one printed there.
+\end{remark}
+
+\section{Verdict and next step}
+
+\paragraph{What was found.}
+The three tasks come out as follows.
+
+Free weights (Section~2, data plus Proposition~\ref{prop:hit}). Weights
+do lower the rank at $(7, 2)$ relative to everything we can prove:
+$\delta_{7,2} + \ket{e_6 + e_7}$ has rank at most $5$, while the best
+upper bound for $\delta_{7,2}$ itself is $6$ and its rank is $5$ or $6$.
+So either $\chi(\dk{7}{2}) = 5$, or the support of the second layer does
+not force the rank at $n = 7$ and any proof of a lower bound that beats
+the weighted bound must use the equal coefficients. Rank $4$ at $(7,2)$
+and ranks $4$ and $5$ at $(8,2)$ produced no full-support vector in the
+budget; that is data, and weak data, since the hit at $(7,2)$ needed
+thirty-five trials. The lower bound $\Rfree(n,k) \geq \ceil{(n - k +
+1)/2}$ of Note~3 is the only proved statement about $\Rfree$, and it is
+linear.
+
+Coefficient norms (Section~3, data). On all thirty-three exact
+decompositions, $\norm{a}_2^2 \leq 2.2$, with no trend in $r$, and the
+inequality $r \norm{a}_2^2 F \geq 1$ is tight at three cells. The data
+supports stating the strong form: for every fixed $k$ there is a
+constant $C_k'$ such that every $\dk{n}{k}$ has a minimal decomposition
+with $\norm{a}_2^2 \leq C_k'$; by Proposition~\ref{prop:fid} this gives
+$\chi(\dk{n}{2}) \geq 32 \binom{n}{2} / (225\, C_2')$ and in general
+$\chi(\dk{n}{k}) = \Omega(n^k)$, the conjectured order at $k = 2$. The
+weak form $\norm{a}_2^2 \leq C r$ is not distinguishable from the strong
+one at $r \leq 7$ and gives only $\Omega(n^{k/2})$, which is
+superquadratic only from $k = 5$ on. The data cannot support either as
+a truth claim.
+
+The filtration (Section~4, proved). A decomposition of depth $D$ has
+level relations over $\F_2$ at levels $0$, $1$, $2$
+(Theorem~\ref{thm:levels}); the level-$0$ terms form a dependency among
+flats whose small cases are classified (Lemma~\ref{lem:small}); depth $0$
+or $1$ forces $r \geq \rho_2(\delta_{n,k})$ (Theorem~\ref{thm:count}),
+so the minimal decompositions at five cells have depth exactly $2$ and a
+rank-$5$ decomposition of $\delta_{7,2}$ must have depth at least $2$
+(Corollary~\ref{cor:depth2}); a level-$0$ pair reduces the bound to a
+flat rank of the higher layers (Proposition~\ref{prop:pair}), which at
+$(7,2)$ gives $r \geq 6$ for both kinds of the pair $u_{7,0}, v_{7,0}$
+(Corollary~\ref{cor:pair-values}), so a rank-$5$ decomposition of
+$\delta_{7,2}$, if one exists, has depth at least $2$ and a level-$0$
+part that is not that pair; and counting the sets in the level
+relations certifies at most $n/2 + O(\sqrt{n \log n})$ at depth $2$ or
+$3$ and less at higher depth (Theorem~\ref{thm:cap}), because the
+carries are quadratic in the number of level-$0$ terms while the flat
+rank of the target is at most quadratic in $n$. The route therefore
+caps at linear unless it uses which flats and quadrics can occur
+together, and at depth $2$ two terms already satisfy the level-$2$
+relation up to the higher layers.
+
+\paragraph{Which conjecture to state.}
+State the strong coefficient-norm conjecture, with $k = 2$ first: some
+minimal decomposition of every $\dk{n}{2}$ has $\norm{a}_2^2 \leq C$.
+It is the strongest statement consistent with every decomposition in
+hand, it is falsifiable cell by cell, and it is the only unconditional
+inequality that survives (Note~7, Proposition~3, with the sharp constant
+of Proposition~\ref{prop:fid}). The weighted question of Section~2 does
+not change this choice but changes what a proof may use: since weights
+lower the rank at $(7,2)$ relative to every proved bound, a proof cannot
+be expected to work for arbitrary weights, and the equal coefficients
+have to enter, as they do in the conjecture through $\norm{a}_2$.
+
+\paragraph{Next step.}
+Close $\chi(\dk{7}{2})$, and use the filtration to make the rank-$5$
+exclusion cheaper than the estimate of Note~5. Corollary~\ref{cor:depth2}
+and Corollary~\ref{cor:pair-values} remove the depth-$0$ and depth-$1$
+decompositions and the depth-$2$ decompositions built on the pair
+$u_{7,0}, v_{7,0}$. What remains splits by the level-$0$ structure of
+Theorem~\ref{thm:levels}: depth $2$ with a level-$0$ pair on another
+flat $A$, where Proposition~\ref{prop:pair} asks for a flat $A$ and a
+quadric $Q$ of $A$ with $\rho_2(\bar\delta_{7,2} + \ind{A \setminus Q})
+\leq 3$, a finite $\F_2$ problem that the SAT encoding of Note~8c decides
+per pair; depth $2$ with three to five level-$0$ terms, whose supports
+satisfy a dependency of Lemma~\ref{lem:small} or a repeated support, and
+whose level-$2$ relation~\eqref{eq:level2} then has at most twenty sets;
+and depth at least $3$, where relations (0) to (2) all vanish. Each case
+is a structured enumeration rather than a search over all $5$-tuples,
+and the outcome decides both questions of this note at $n = 7$: if the
+cell closes at $6$, the support does not force the rank and the
+weighted bound $\Rfree(7,2) \leq 5$ separates; if it closes at $5$, the
+new decomposition is one more data point for $\norm{a}_2^2$, at the
+first cell where the pair structure of every known minimal
+decomposition is absent. In parallel, the coefficient-norm table should
+be extended to every minimal decomposition of a cell as soon as the cell
+has a complete list, starting with the $102$ term sets of $\wst{5}$
+(Note~5), which is where a large $\norm{a}_2^2$ at fixed rank would first
+show.
+
+\begin{thebibliography}{9}
+\bibitem{bravyi2019simulation}
+S.~Bravyi, D.~Browne, P.~Calpin, E.~Campbell, D.~Gosset, and M.~Howard,
+Simulation of quantum circuits by low-rank stabilizer decompositions,
+Quantum 3, 181 (2019).
+\end{thebibliography}
+
+\end{document}

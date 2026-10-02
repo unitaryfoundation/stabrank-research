@@ -1,0 +1,199 @@
+{
+ "cell": [
+  3,
+  4
+ ],
+ "D_size": 2423520,
+ "group_order": 144,
+ "orbits": 26370,
+ "classes": [
+  {
+   "cycle_type_L": [
+    3
+   ],
+   "cycle_type_R": [
+    4
+   ],
+   "class_size": 12,
+   "fixed": 24
+  },
+  {
+   "cycle_type_L": [
+    3
+   ],
+   "cycle_type_R": [
+    3,
+    1
+   ],
+   "class_size": 16,
+   "fixed": 162
+  },
+  {
+   "cycle_type_L": [
+    3
+   ],
+   "cycle_type_R": [
+    2,
+    2
+   ],
+   "class_size": 6,
+   "fixed": 168
+  },
+  {
+   "cycle_type_L": [
+    3
+   ],
+   "cycle_type_R": [
+    2,
+    1,
+    1
+   ],
+   "class_size": 12,
+   "fixed": 504
+  },
+  {
+   "cycle_type_L": [
+    3
+   ],
+   "cycle_type_R": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "class_size": 2,
+   "fixed": 3240
+  },
+  {
+   "cycle_type_L": [
+    2,
+    1
+   ],
+   "cycle_type_R": [
+    4
+   ],
+   "class_size": 18,
+   "fixed": 224
+  },
+  {
+   "cycle_type_L": [
+    2,
+    1
+   ],
+   "cycle_type_R": [
+    3,
+    1
+   ],
+   "class_size": 24,
+   "fixed": 504
+  },
+  {
+   "cycle_type_L": [
+    2,
+    1
+   ],
+   "cycle_type_R": [
+    2,
+    2
+   ],
+   "class_size": 9,
+   "fixed": 4832
+  },
+  {
+   "cycle_type_L": [
+    2,
+    1
+   ],
+   "cycle_type_R": [
+    2,
+    1,
+    1
+   ],
+   "class_size": 18,
+   "fixed": 14496
+  },
+  {
+   "cycle_type_L": [
+    2,
+    1
+   ],
+   "cycle_type_R": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "class_size": 3,
+   "fixed": 108000
+  },
+  {
+   "cycle_type_L": [
+    1,
+    1,
+    1
+   ],
+   "cycle_type_R": [
+    4
+   ],
+   "class_size": 6,
+   "fixed": 480
+  },
+  {
+   "cycle_type_L": [
+    1,
+    1,
+    1
+   ],
+   "cycle_type_R": [
+    3,
+    1
+   ],
+   "class_size": 8,
+   "fixed": 3240
+  },
+  {
+   "cycle_type_L": [
+    1,
+    1,
+    1
+   ],
+   "cycle_type_R": [
+    2,
+    2
+   ],
+   "class_size": 3,
+   "fixed": 12000
+  },
+  {
+   "cycle_type_L": [
+    1,
+    1,
+    1
+   ],
+   "cycle_type_R": [
+    2,
+    1,
+    1
+   ],
+   "class_size": 6,
+   "fixed": 108000
+  },
+  {
+   "cycle_type_L": [
+    1,
+    1,
+    1
+   ],
+   "cycle_type_R": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "class_size": 1,
+   "fixed": 2423520
+  }
+ ],
+ "seconds": 3.6,
+ "sha256": "4ef4d9a71ba1cc8cfb1fdfd435ecdd8ca21c096f9c29475537f3abcbcc256ddd"
+}

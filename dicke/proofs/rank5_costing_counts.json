@@ -1,0 +1,120 @@
+{
+ "covers2": {
+  "n": 6,
+  "depth": {
+   "0": 5,
+   "2": 1
+  },
+  "survivors": 1,
+  "structure": {
+   "2:pair-same": 1
+  },
+  "pairs": {
+   "8:eq:nonpauli": 1
+  }
+ },
+ "covers3": {
+  "n": 3317,
+  "depth": {
+   "0": 1061,
+   "1": 845,
+   "2": 1168,
+   "3": 226,
+   "4": 17
+  },
+  "survivors": 1411,
+  "structure": {
+   "2:pair-same": 1228,
+   "3:triple-I": 47,
+   "3:triple-II": 136
+  },
+  "pairs": {
+   "4:ne:pauli": 22,
+   "4:eq:pauli": 31,
+   "8:ne:nonpauli": 41,
+   "8:ne:pauli": 11,
+   "8:eq:nonpauli": 693,
+   "8:eq:pauli": 25,
+   "16:eq:nonpauli": 361,
+   "16:eq:pauli": 44
+  }
+ },
+ "covers4_stored": {
+  "n": 8572,
+  "depth": {
+   "0": 4080,
+   "1": 2036,
+   "2": 2292,
+   "3": 149,
+   "4": 15
+  },
+  "survivors": 2456,
+  "structure": {
+   "2:pair-same": 2433,
+   "3:triple-I": 11,
+   "3:triple-II": 10,
+   "4:4-terms": 2
+  },
+  "pairs": {
+   "2:ne:pauli": 3,
+   "2:eq:pauli": 34,
+   "4:ne:nonpauli": 18,
+   "4:ne:pauli": 16,
+   "4:eq:nonpauli": 539,
+   "4:eq:pauli": 41,
+   "8:ne:nonpauli": 243,
+   "8:ne:pauli": 22,
+   "8:eq:nonpauli": 1415,
+   "8:eq:pauli": 5,
+   "16:eq:pauli": 97
+  }
+ },
+ "covers5": {
+  "n": 23072,
+  "depth": {
+   "1": 11516,
+   "2": 9141,
+   "3": 2206,
+   "4": 201,
+   "5": 8
+  },
+  "survivors": 11556,
+  "structure": {
+   "2:pair-same": 9258,
+   "3:triple-II": 1099,
+   "4:4-terms": 1055,
+   "5:5-terms": 144
+  },
+  "pairs": {
+   "4:ne:pauli": 4226,
+   "4:eq:pauli": 2158,
+   "8:ne:nonpauli": 290,
+   "8:ne:pauli": 108,
+   "8:eq:nonpauli": 2034,
+   "8:eq:pauli": 442
+  },
+  "pivots": [
+   337,
+   354
+  ]
+ },
+ "covers5_pivot320": {
+  "n": 586,
+  "depth": {
+   "2": 586
+  },
+  "survivors": 586,
+  "structure": {
+   "2:pair-same": 122,
+   "3:triple-II": 352,
+   "4:4-terms": 60,
+   "5:5-terms": 52
+  },
+  "pairs": {
+   "8:eq:nonpauli": 122
+  }
+ },
+ "check_340": {
+  "covers4_stored": 48
+ }
+}

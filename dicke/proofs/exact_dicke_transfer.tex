@@ -1,0 +1,240 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\D}[2]{D_{#2}^{#1}}
+\newcommand{\F}{\mathbb F}
+\title{An exact transfer from Dicke rank to magic-state rank}
+\author{Private working note; not for circulation}
+\date{September 30, 2026}
+\begin{document}
+\maketitle
+
+This note gives an elementary exact, postselected reduction. It does not
+prove a superquadratic Dicke lower bound, and makes no priority claim for
+the reduction. Its purpose is to remove the robustness hypothesis from
+the proposed implication for \emph{exact} magic-state rank. The
+approximate-preparation reduction in Section 7.9 of the September Dicke
+draft remains a separate route to approximate-rank conclusions.
+
+Write
+\[
+ \ket{\D nk}=\binom nk^{-1/2}\sum_{|x|=k}\ket x,
+ \qquad \ket T=2^{-1/2}(\ket0+e^{i\pi/4}\ket1),
+\]
+and let $\chi$ denote exact stabilizer rank over $\mathbb C$.
+Nonzero scalar factors do not change $\chi$.
+
+\begin{theorem}\label{thm:transfer}
+For every $n\geq1$ and $0\leq k\leq n$, put
+$L=\lceil\log_2 n\rceil$, $N=2^L$, and
+$M(n)=14(2N-L-2)$. Then
+\[
+ \chi(\D nk)\leq\chi(T^{\otimes M(n)})
+ \leq\chi(T^{\otimes 56n}).
+\]
+Here $T^{\otimes0}$ is the scalar state. In particular, for fixed $k$,
+$\chi(\D nk)=\omega(n^2)$ implies
+$\chi(T^{\otimes m})=\omega(m^2)$, and a bound
+$\Omega(n^{2+\epsilon})$ transfers to $\Omega(m^{2+\epsilon})$
+without a logarithmic loss.
+\end{theorem}
+
+\begin{lemma}\label{lem:weight}
+There is a clean reversible circuit computing
+\[
+ \ket x\ket{0^{L+1}}\ket{0^a}
+ \longmapsto \ket x\ket{|x|}\ket{0^a}
+\]
+using $2(2N-L-2)<8n$ Toffoli gates, CNOT gates, and $a=O(n)$
+work qubits. The weight register is binary.
+\end{lemma}
+\begin{proof}
+Pad the input with $N-n$ zero bits and use a balanced binary tree of
+additions. At level $j$, there are $N/2^j$ additions of two $j$-bit
+integers, each producing $j+1$ output bits.
+
+One full-adder step can be computed into fresh wires with a single
+Toffoli. For input bits $a,b,c$ (where $c$ is the incoming carry), set
+\[
+ p=a\mathbin\oplus c,\qquad q=b\mathbin\oplus c,
+ \qquad s=a\mathbin\oplus b\mathbin\oplus c,
+ \qquad c'=c\mathbin\oplus(pq).
+\]
+CNOTs compute $p,q,s$ and initialize the output carry to $c$; a
+Toffoli controlled by $p,q$ completes $c'$. The identity
+$a+b+c=s+2c'$ holds on all eight input triples. The input wires and
+temporary wires are retained. Ripple this construction through an
+addition, starting with a fresh zero carry. An addition of $j$-bit
+inputs therefore uses $j$ Toffolis.
+
+The forward tree uses
+\[
+ A=\sum_{j=1}^L \frac{N}{2^j}j=2N-L-2
+\]
+Toffolis. Copy its root output into a separate initially zero weight
+register by CNOTs, then reverse the entire tree. This cleans every
+temporary wire and leaves both $x$ and its copied weight intact. The
+total is $2A<4N\leq8n$ Toffolis. The number of temporary wires is
+$O(\sum_j jN/2^j)=O(n)$. For $n=1$, copying the input bit suffices.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:transfer}]
+Prepare $\ket+^{\otimes n}$, compute its weight by
+Lemma~\ref{lem:weight}, and project the weight register onto the
+computational basis state $\ket k$. The surviving data state is
+\[
+ 2^{-n/2}\sum_{|x|=k}\ket x
+ =\sqrt{\binom nk/2^n}\ket{\D nk},
+\]
+which is nonzero for all $0\leq k\leq n$. Cleaning the tree before
+postselection is essential: otherwise the intermediate sums could
+remain entangled with the data.
+
+Each Toffoli has an exact implementation with seven $T$ or $T^\dagger$
+gates and Clifford gates. For completeness, the phase-polynomial identity
+\[
+ 4abc=a+b+c-(a\oplus b)-(a\oplus c)-(b\oplus c)
+       +(a\oplus b\oplus c)
+\]
+holds for bits as an integer identity. Computing these parities with
+CNOTs, applying the seven indicated $T^{\pm1}$ phases, and uncomputing
+implements $\mathrm{CCZ}$; conjugating its target by $H$ gives Toffoli.
+Thus the clean weight circuit uses $M(n)=7\cdot2A$ such gates.
+
+Replace each $T$ gate by its postselected injection from $\ket T$.
+Explicitly, for data as control and resource as target,
+\[
+ (I\otimes\bra0)\,\mathrm{CNOT}\,
+       (\ket\psi\otimes\ket T)=2^{-1/2}T\ket\psi.
+\]
+For $T^\dagger$, use $S^\dagger\ket T$ as the resource. Consequently
+the whole construction is a fixed Clifford circuit with stabilizer
+ancillas and computational-basis postselections, acting on
+$T^{\otimes M(n)}$. Its selected branch is nonzero and proportional to
+$\D nk$, with the other registers fixed to stabilizer states.
+
+Every such branch sends an individual stabilizer state to a scalar
+multiple of a stabilizer state or zero. Applying it termwise to an
+optimal input decomposition proves the first inequality. Since
+$M(n)<56n$, the second follows by projecting unused copies of $T$
+onto $\ket0$: exact rank of $T^{\otimes m}$ is nondecreasing in $m$.
+For an arbitrary sufficiently large $m$, take
+$n=\lfloor m/56\rfloor$ and apply the same monotonicity. This proves
+the asymptotic statements.
+\end{proof}
+
+\paragraph{Scope of the postselection.}
+The weight outcome has probability $\binom nk/2^n$ in the ideal
+weight circuit, exponentially small for fixed $k$. This does not affect
+exact rank, which is invariant under rescaling. It does mean that this
+construction alone gives no transfer at a fixed approximation error:
+conditioning can amplify an error by the reciprocal square root of the
+success probability. No assertion about constant-error approximate
+magic-state rank is made here.
+
+\paragraph{Existing conditioning reformulation; no lower-bound advance.}
+The following restates the conditioning argument of Section 5.6 of
+the September draft, restricted to spans containing the Dicke target.
+The hypothesis is the unresolved cancellation-control problem, not an
+independently supported intermediate lemma. Nothing proved in this note
+provides evidence that an optimal span has a polynomially conditioned
+stabilizer basis. The algebra is retained for reference only.
+
+\begin{lemma}\label{lem:fidelity}
+For fixed $k$, the stabilizer fidelity of the normalized state $\D nk$
+satisfies $F(\D nk)=\Theta_k(n^{-k})$.
+\end{lemma}
+\begin{proof}
+A unit stabilizer state has support an affine $d$-flat $A$ and
+amplitudes of modulus $2^{-d/2}$. Choose $d$ coordinates whose
+projection is injective on $A$. A weight-$k$ point projects to a bit
+string of weight at most $k$, so
+\[
+ |A\cap\{x:|x|=k\}|\leq\sum_{j=0}^{\min(k,d)}\binom dj.
+\]
+Hence
+\[
+ F(\D nk)\leq \frac{C_k}{\binom nk},\qquad
+ C_k=\sup_{d\geq0}2^{-d}
+       \left(\sum_{j=0}^{\min(k,d)}\binom dj\right)^2<\infty.
+\]
+Finiteness follows since the sum is a polynomial in $d$ for fixed $k$.
+A computational-basis vector of weight $k$ gives the lower bound
+$F(\D nk)\geq1/\binom nk$.
+\end{proof}
+
+\begin{proposition}[Conditional target-specific criterion]
+Fix $k$. Suppose that for each sufficiently large $n$, some
+$r$-dimensional stabilizer-spanned subspace containing $\D nk$, with
+$r=\chi(\D nk)$, admits a basis of unit stabilizer states with Gram
+matrix $G$ satisfying
+\[
+ \lambda_{\min}(G)\geq c r^{-\beta}
+\]
+for constants $c>0$, $\beta\geq0$ independent of $n$. Then
+\[
+ \chi(\D nk)=\Omega_k(n^{k/(1+\beta)}).
+\]
+This is superquadratic when $\beta<1/2$ at $k=3$, or
+$\beta<3/2$ at $k=5$.
+\end{proposition}
+\begin{proof}
+Let the basis be $s_1,\ldots,s_r$ and put
+$b_i=\langle s_i\mid\D nk\rangle$. Since the normalized target
+lies in the span,
+\[
+ 1=b^*G^{-1}b
+ \leq\frac{\|b\|_2^2}{\lambda_{\min}(G)}
+ \leq c^{-1}r^{1+\beta}F(\D nk)
+ \leq\frac{C_k r^{1+\beta}}{c\binom nk}.
+\]
+Rearranging gives the result.
+\end{proof}
+
+One could instead bound the target-dependent quantity $b^*G^{-1}b$
+directly; small Gram eigenvalues matter only to the extent that $b$
+overlaps their eigenspaces. The required conditioning estimate above
+is not established by a low fidelity, by a few small-rank numerical
+examples, or by the exact $W$-state theorem.
+
+\paragraph{The $W$-block reformulation.}
+Partition $km$ qubits into $k$ blocks of size $m$, and project each
+block onto odd parity. On the weight-$k$ layer, every surviving block
+has exactly one excitation. Thus, writing $W_m=\D m1$,
+\[
+ \left(\prod_{j=1}^k\frac{I-Z_{B_j}}2\right)\ket{\D{km}k}
+ =\sqrt{\frac{m^k}{\binom{km}k}}\ket{W_m}^{\otimes k},
+ \qquad
+ \chi(\D{km}k)\geq\chi(W_m^{\otimes k}).
+\]
+This is the direct $k$-block extension of the bipartite restriction in
+the current paper. A superquadratic lower bound for either
+$W_m^{\otimes3}$ or $W_m^{\otimes5}$ would therefore suffice too.
+The known one-copy value $\chi(W_m)=\lceil m/2\rceil$ does not supply
+such a tensor-product lower bound: stabilizer rank is submultiplicative,
+and the current paper already gives
+$\chi(W_3^{\otimes2})\leq3<\chi(W_3)^2=4$.
+
+\paragraph{Verification and references.}
+The companion script \texttt{check\_exact\_dicke\_transfer.py} constructs
+the reversible circuit and exhaustively checks its weight output and
+clean work registers for $1\leq n\leq12$. It also checks the full-adder
+and seven-phase identities on all bit triples. These finite checks
+support the construction; the proofs above establish the all-$n$
+statements. For the standard Clifford+$T$ construction see
+P.~Selinger, \emph{Quantum circuits of $T$-depth one},
+\href{https://arxiv.org/abs/1210.0974}{arXiv:1210.0974}.
+The published nearly quadratic magic-state benchmark is due to
+S.~Mehraban and M.~Tahmasbi, \emph{Quadratic Lower Bounds on the
+Approximate Stabilizer Rank: A Probabilistic Approach},
+\href{https://arxiv.org/abs/2305.10277}{arXiv:2305.10277}.
+The conditioning criterion and the role of fixed layers are already
+discussed in the private September Dicke draft; no new lower bound
+is claimed in this note.
+\end{document}

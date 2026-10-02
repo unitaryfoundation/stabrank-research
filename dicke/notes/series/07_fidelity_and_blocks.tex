@@ -1,0 +1,205 @@
+\input{preamble}
+
+\title{Stabilizer fidelity of Dicke states\\
+and the block projection to $W$ states}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note proves that the stabilizer fidelity of the Dicke state
+$\dk{n}{k}$ is $\Theta_k(n^{-k})$, with an explicit constant, and
+derives the coefficient-norm inequality $r \norm{a}_2^2 \geq
+\binom{n}{k}/C_k$ that every $r$-term decomposition with coefficient
+vector $a$ must satisfy. It also proves the $k$-block odd-parity
+projection $\chi(\dk{km}{k}) \geq \chi(\wst{m}^{\otimes k})$, which moves
+the superquadratic question at layer $k$ to a tensor power of $W$
+states.
+
+\section{Statement}
+
+Notation is that of Note~0. The stabilizer fidelity of a unit vector
+$\psi$ is
+\begin{equation}
+    \label{eq:fidelity}
+    F(\psi) = \max_{s \in \Stab_n} \abs{\braket{s}{\psi}}^2,
+\end{equation}
+the maximum over unit-norm stabilizer states. For $k \geq 0$ let
+\begin{equation}
+    \label{eq:Ck}
+    C_k = \sup_{d \geq 0} 2^{-d} \Bigl( \sum_{j=0}^{\min(k, d)}
+    \binom{d}{j} \Bigr)^2 .
+\end{equation}
+
+\begin{theorem}
+\label{thm:fidelity}
+$C_k < \infty$ for every $k$, and for all $0 \leq k \leq n$
+\begin{equation}
+    \label{eq:fidelity-bounds}
+    \frac{1}{\binom{n}{k}} \leq F(\dk{n}{k}) \leq
+    \frac{C_k}{\binom{n}{k}} .
+\end{equation}
+In particular $F(\dk{n}{k}) = \Theta_k(n^{-k})$ for fixed $k$. The
+constants are $C_1 = 9/4$, $C_2 = 8$, and $C_3 = 93^2/256$.
+\end{theorem}
+
+\begin{corollary}
+\label{cor:W}
+$F(\wst{n}) = 9/(4n)$ for every $n \geq 3$.
+\end{corollary}
+
+\begin{proposition}
+\label{prop:coeff}
+Let $\psi$ be a unit vector and $\psi = \sum_{j=1}^{r} a_j s_j$ with
+unit-norm stabilizer states $s_j$ and $a \in \complex^r$. Then
+\begin{equation}
+    \label{eq:coeff}
+    r \norm{a}_2^2 \geq \frac{1}{F(\psi)},
+    \qquad
+    \norm{a}_1 \geq \frac{1}{\sqrt{F(\psi)}} .
+\end{equation}
+For $\psi = \dk{n}{k}$ the first inequality reads $r \norm{a}_2^2 \geq
+\binom{n}{k}/C_k$: every decomposition of $\dk{n}{k}$ either has
+$\Omega_k(n^k)$ terms or has a coefficient vector of squared $2$-norm
+$\Omega_k(n^k/r)$.
+\end{proposition}
+
+\begin{theorem}
+\label{thm:blocks}
+Let $\{1, \dots, n\} = B_1 \sqcup \cdots \sqcup B_k$ be a partition into
+$k$ nonempty blocks of sizes $m_1, \dots, m_k$, and let $Z_{B_j} =
+\prod_{i \in B_j} Z_i$. Then
+\begin{equation}
+    \label{eq:blocks}
+    \Bigl( \prod_{j=1}^{k} \frac{\I - Z_{B_j}}{2} \Bigr) \delta_{n,k}
+    = \delta_{m_1,1} \otimes \cdots \otimes \delta_{m_k,1}
+\end{equation}
+after the qubit permutation that places the blocks side by side, and
+consequently $\chi(\dk{n}{k}) \geq \chi(\wst{m_1} \otimes \cdots \otimes
+\wst{m_k})$. For $n = km$ and equal blocks, $\chi(\dk{km}{k}) \geq
+\chi(\wst{m}^{\otimes k})$, the projected unit vector being
+$\sqrt{m^k/\binom{km}{k}}\, \wst{m}^{\otimes k}$.
+\end{theorem}
+
+\section{Proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:fidelity}]
+Let $s$ be a unit-norm stabilizer state with support the affine flat
+$A = x_0 + W \F_2^d$ of dimension $d$, so that $\abs{s(x)} = 2^{-d/2}$
+on $A$ (Note~0). Since $W \in \F_2^{n \times d}$ has rank $d$, some $d$
+of its rows form an invertible matrix, and the projection of $\F_2^n$
+onto those $d$ coordinates is injective on $A$. A string of weight $k$
+projects to a string of weight at most $k$ in $\F_2^d$, so
+\begin{equation}
+    \abs{A \cap \Lam{n}{k}} \leq \sum_{j=0}^{\min(k, d)} \binom{d}{j} .
+\end{equation}
+Hence, by the triangle inequality applied to the sum over $A \cap
+\Lam{n}{k}$,
+\begin{equation}
+    \abs{\braket{s}{\dk{n}{k}}}^2 = \binom{n}{k}^{-1} \Bigl|
+    \sum_{x \in A \cap \Lam{n}{k}} \overline{s(x)} \Bigr|^2 \leq
+    \binom{n}{k}^{-1} 2^{-d} \abs{A \cap \Lam{n}{k}}^2 \leq
+    \frac{C_k}{\binom{n}{k}} .
+\end{equation}
+The supremum defining $C_k$ is finite because the sum is a polynomial
+in $d$ of degree $k$ for fixed $k$, so $2^{-d}$ times its square tends
+to $0$. For the lower bound take $s = \ket{x}$ with $\abs{x} = k$, which
+gives $\abs{\braket{s}{\dk{n}{k}}}^2 = 1/\binom{n}{k}$. For the
+constants, the function $d \mapsto 2^{-d} (\sum_{j \leq \min(k,d)}
+\binom{d}{j})^2$ is $2^{-d}(d + 1)^2$ for $k = 1$, maximal at $d = 2$
+with value $9/4$; for $k = 2$ it is $2^{-d}(1 + d + \binom{d}{2})^2$ for
+$d \geq 2$, with values $49/8$, $121/16$, $8$, $121/16$ at $d = 3, 4,
+5, 6$ and decreasing thereafter, so $C_2 = 8$; for $k = 3$ it is
+$2^{-d}(1 + d + \binom{d}{2} + \binom{d}{3})^2$ for $d \geq 3$, with
+values $32$, $93^2/256$, $130^2/512$ at $d = 7, 8, 9$ and decreasing
+thereafter, so $C_3 = 93^2/256$. In each case the ratio of consecutive
+values is below $1$ from the stated $d$ on, since $(p(d+1)/p(d))^2 < 2$
+once $d$ exceeds the listed maximizer, for the polynomial $p$ in
+question.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:W}]
+The upper bound is~\eqref{eq:fidelity-bounds} with $k = 1$ and $C_1 =
+9/4$. For the lower bound let $A = \{e_1, e_2, e_3, e_1 + e_2 + e_3\}$,
+an affine plane in $\F_2^n$, and let $s = \ind{A}/2$, a unit-norm
+stabilizer state with constant phase. Then $\braket{s}{\wst{n}} = 3/(2
+\sqrt{n})$, whose square is $9/(4n)$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:coeff}]
+Since $\psi$ has unit norm, $1 = \braket{\psi}{\psi} = \sum_j a_j
+\braket{\psi}{s_j}$, so by the Cauchy--Schwarz inequality
+\begin{equation}
+    1 \leq \sum_j \abs{a_j}\, \abs{\braket{s_j}{\psi}} \leq \norm{a}_2
+    \Bigl( \sum_j \abs{\braket{s_j}{\psi}}^2 \Bigr)^{1/2} \leq
+    \norm{a}_2 \sqrt{r F(\psi)},
+\end{equation}
+which squared is the first inequality, and $1 \leq \norm{a}_1 \max_j
+\abs{\braket{s_j}{\psi}} \leq \norm{a}_1 \sqrt{F(\psi)}$ is the second.
+The specialization inserts~\eqref{eq:fidelity-bounds}.
+\end{proof}
+
+The second inequality is the known bound on the stabilizer extent, the
+least $\norm{a}_1^2$ over decompositions, by the reciprocal of the
+fidelity. For the $W$ states the pairing decompositions have
+$\norm{a}_2 = 1$ and $r = \ceil{n/2}$, so the first inequality is tight
+up to the constant $9/8$ at $k = 1$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:blocks}]
+The operators $Z_{B_j}$ commute and satisfy $Z_{B_j} \ket{x} =
+(-1)^{\abs{x_{B_j}}} \ket{x}$, where $x_{B_j}$ is the restriction of $x$
+to the block, so $(\I - Z_{B_j})/2$ keeps exactly the strings with
+$\abs{x_{B_j}}$ odd, and the product keeps the strings all of whose
+block weights are odd. A string of total weight $k$ with $k$ odd block
+weights has every block weight equal to $1$, so the image of
+$\delta_{n,k}$ is $\sum \ket{e_{i_1} + \cdots + e_{i_k}}$ over $i_1 \in
+B_1, \dots, i_k \in B_k$, which after the permutation is $\delta_{m_1,1}
+\otimes \cdots \otimes \delta_{m_k,1}$. Pauli projections and qubit
+permutations do not increase $\chi$ (Note~0, Lemma~1), which gives the
+rank inequality. For equal blocks the image has $m^k$ unit entries, and
+dividing by the normalization $\binom{km}{k}^{1/2}$ of $\dk{km}{k}$
+gives the stated unit vector.
+\end{proof}
+
+For $k = 2$ this is the bipartite restriction of Note~6.
+
+\section{What it is for, and what is open}
+
+Theorem~\ref{thm:fidelity} is the quantitative input of the
+conditioning criterion of Note~8: if an optimal decomposition of
+$\dk{n}{k}$ had a Gram matrix with least eigenvalue at least $c\,
+r^{-\beta}$, then $\chi(\dk{n}{k}) = \Omega(n^{k/(1 + \beta)})$, and
+Proposition~\ref{prop:coeff} is the equivalent statement in terms of
+the coefficient norm. Neither hypothesis is proved for any layer;
+what Proposition~\ref{prop:coeff} shows unconditionally is that a
+decomposition of $\dk{n}{k}$ with $o(n^k)$ terms must have coefficients
+whose squared norm grows, that is, must cancel. Theorem~\ref{thm:blocks}
+shows that a superquadratic bound at layer $k \geq 3$ would follow from
+$\chi(\wst{m}^{\otimes k}) = \omega(m^2)$ for that $k$; the one-copy
+value $\chi(\wst{m}) = \ceil{m/2}$~\cite{labib-inprep} gives no such
+bound, since stabilizer rank is submultiplicative and $\chi(\wst{3}
+\otimes \wst{3}) \leq 3 < \chi(\wst{3})^2$ (Note~6).
+Corollary~\ref{cor:W} shows that the upper bound of
+Theorem~\ref{thm:fidelity} is attained at $k = 1$.
+
+The proofs of this note are entirely in prose; the fidelity theorem and
+the block projection were verified line by line in the review of the
+transfer note.
+
+\begin{problem}
+\label{prob:tensor}
+Is $\chi(\wst{m}^{\otimes 3}) = \omega(m^2)$, or $\chi(\wst{m}^{\otimes
+k}) = \omega(m^2)$ for some fixed $k$? No lower bound on the rank of a
+tensor power of $W$ states beyond $\chi(\wst{m}^{\otimes k}) \geq
+\chi(\wst{m}) = \ceil{m/2}$, obtained by restricting all but one factor,
+is known, and no tensor-product lower bound for stabilizer rank is
+known for any non-stabilizer pair. Separately, is there any bound on
+$\norm{a}_2$ for a minimal decomposition of $\dk{n}{k}$ beyond
+Proposition~\ref{prop:coeff}?
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

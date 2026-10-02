@@ -1,0 +1,497 @@
+% Private working note. Not for circulation. Conventions follow Note 0 of the
+% series (notes/series); the preamble is that of the series.
+\input{../../notes/series/preamble}
+
+\newcommand{\Lag}{\mathcal{L}}
+\newcommand{\Dict}{\mathcal{D}}
+\newcommand{\AllDec}{\op{AllDec}}
+% placeholders filled by fill_tex.py from the records
+\newcommand{\ORBITS}[1]{\textsc{tbd}}
+\newcommand{\NDEC}[1]{\textsc{tbd}}
+\newcommand{\NORB}[1]{\textsc{tbd}}
+\newcommand{\DROPS}[1]{\textsc{tbd}}
+\newcommand{\CHECK}[1]{\textsc{tbd}}
+\newcommand{\RESULT}[1]{\textsc{tbd}}
+
+\title{The structured rank of $\wst{a} \otimes \wst{b}$:\\
+rank over the parity-structured dictionary equals rank,\\
+and the slice-and-lift enumeration it supports}
+\date{October 1, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+Every term of an optimal decomposition of $\psi_{a,b} = \wst{a} \otimes
+\wst{b}$ is fixed up to sign by the Pauli symmetries $Z_L$ and $Z_R$ of
+the target (Note~6e). This note isolates the dictionary that this fact
+singles out, the structured dictionary $\Dict(a,b)$ of stabilizer states
+that are $(-1,-1)$ eigenvectors of $(Z_L, Z_R)$, proves that the
+stabilizer rank of $\psi_{a,b}$ equals its rank over $\Dict(a,b)$,
+identifies $\Dict(a,b)$ with the full dictionary on $a + b - 2$ qubits
+through the parity compression, counts it and its orbits under $S_a
+\times S_b$, and records the trichotomy that governs the slice-and-lift
+enumeration of optimal decompositions when the rank increases along the
+slice. The computation that rests on it produces the complete list of the
+$11\,208$ optimal decompositions of $\psi_{3,4}$, from it, by an
+all-visible lift, the complete list of the $39\,453$ optimal
+decompositions of $\psi_{4,4}$, and from these the exclusions of rank
+$4$ at $(3,5)$ and $(4,5)$, which give $\gamma(3,5) = \gamma(3,6) = 5$
+and $\gamma(4,5) \in \{5, 6\}$; \texttt{DESIGN.md} of the same directory
+records the architecture, the measured costs, and the certificates.
+
+\section{Statement}
+
+Notation is that of Note~0 and Note~6e. The qubits are $L = \{1, \dots,
+a\}$ and $R = \{a + 1, \dots, a + b\}$, $n = a + b$, a string $x \in
+\F_2^n$ is written $(x_L, x_R)$, and its bidegree is $(\abs{x_L},
+\abs{x_R})$. The target is $\psi_{a,b} = \sum_{i \in L, j \in R} \ket{e_i
++ f_j}$, the indicator of the strings of bidegree $(1,1)$, and
+$\gamma(a,b) = \chi(\psi_{a,b})$. The operators $Z_L = \prod_{i \in L}
+Z_i$ and $Z_R = \prod_{j \in R} Z_j$ satisfy $Z_L \psi_{a,b} = Z_R
+\psi_{a,b} = -\psi_{a,b}$. A decomposition of a vector $\phi$ is a finite
+set $T$ of stabilizer states with $\phi \in \Span(T)$; it is minimal if
+no proper subset spans $\phi$, and optimal if $\abs{T} = \chi(\phi)$. The
+terms of a minimal decomposition are linearly independent and its
+coefficients are nonzero (Note~0). For a dictionary $\Dict$ of stabilizer
+states, the rank of $\phi$ over $\Dict$ is $\chi_{\Dict}(\phi) = \min\{
+\abs{T} : T \subseteq \Dict,\ \phi \in \Span(T)\}$, with $\chi_\Dict(\phi)
+= \infty$ if no such $T$ exists; $\chi_{\Dict} \geq \chi$ for every
+$\Dict$.
+
+\begin{definition}
+\label{def:dict}
+The structured dictionary of the cell $(a, b)$ is
+\begin{equation}
+    \label{eq:dict}
+    \Dict(a,b) = \{ s \in \Stab_{a+b} : Z_L s = -s \text{ and } Z_R s = -s
+    \},
+\end{equation}
+the stabilizer states supported on the strings of bidegree
+$(\text{odd}, \text{odd})$, up to scalars. The structured rank of
+$\psi_{a,b}$ is $\chi_{\Dict(a,b)}(\psi_{a,b})$.
+\end{definition}
+
+\begin{theorem}
+\label{thm:structured}
+Let $a, b \geq 1$.
+\begin{enumerate}
+\item Every term of every optimal decomposition of $\psi_{a,b}$ lies in
+$\Dict(a,b)$. Of the four joint eigenvalue patterns of $(Z_L, Z_R)$, only
+$(-1, -1)$ occurs among the terms of an optimal decomposition.
+\item $\chi(\psi_{a,b}) = \chi_{\Dict(a,b)}(\psi_{a,b})$.
+\item The restriction to optimal decompositions cannot be dropped: there
+are minimal decompositions of $\psi_{a,b}$ whose terms are not
+eigenvectors of $Z_L$.
+\end{enumerate}
+\end{theorem}
+
+For $m \geq 1$ let $U_m = \prod_{l=2}^{m} \op{CNOT}(l \to 1)$ on $m$
+qubits, which replaces the first bit of a string by the parity of the
+string and leaves the other bits unchanged, so that $U_m \delta_{m,1} =
+\ket{1} \otimes g_{m-1}$ with $g_{m-1} = \ind{\{y \in \F_2^{m-1} :
+\abs{y} \leq 1\}}$ as in Note~6e. Write $N_n = 2^n \prod_{j \leq n} (2^j +
+1)$ for the number of $n$-qubit stabilizer states up to phase (Note~0).
+
+\begin{proposition}
+\label{prop:compression}
+The Clifford unitary $U_a \otimes U_b$ maps every vector supported on the
+strings of bidegree $(\text{odd}, \text{odd})$ to a vector of the form
+$\ket{1}_{1} \otimes \ket{1}_{a+1} \otimes c$ with $c$ a vector on the
+remaining $a + b - 2$ qubits, and $\psi_{a,b}$ to $\ket{1} \otimes \ket{1}
+\otimes (g_{a-1} \otimes g_{b-1})$. The map $s \mapsto c$ is a linear
+bijection from the vectors supported on $(\text{odd}, \text{odd})$ onto
+all vectors on $a + b - 2$ qubits, and it restricts to a bijection from
+$\Dict(a,b)$ onto $\Stab_{a+b-2}$. Consequently
+\begin{equation}
+    \label{eq:count}
+    \abs{\Dict(a,b)} = N_{a+b-2},
+    \qquad
+    \abs{\Stab_{a+b}} = 4\,(2^{a+b-1} + 1)(2^{a+b} + 1)\, \abs{\Dict(a,b)},
+\end{equation}
+and $\chi_{\Dict(a,b)}(\psi_{a,b}) = \chi(g_{a-1} \otimes g_{b-1})$, the
+quantity computed in Note~6e and in the exact certificate of
+$\gamma(3,4) = 4$ (\texttt{proofs/gamma\_3b\_exact.tex}).
+\end{proposition}
+
+Table~\ref{tab:counts} lists the counts. The Pauli symmetries $Z_L$,
+$Z_R$ act trivially on $\Dict(a,b)$, so the orbits of $\Dict(a,b)$ under
+$S_a \times S_b \times \{\I, Z_L, Z_R, Z_L Z_R\}$ are the orbits under
+the qubit permutations $S_a \times S_b$; they were counted by Burnside's
+lemma, with the fixed states of each conjugacy class counted by a
+streaming pass over the compressed dictionary
+(\texttt{orbits.py}).
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+$(a,b)$ & $\abs{\Dict(a,b)} = N_{a+b-2}$ & $\abs{\Stab_{a+b}} = N_{a+b}$ & ratio & orbits under $S_a \times S_b$ \\
+\midrule
+$(3,3)$ & $36\,720$ & $315\,057\,600$ & $8\,580$ & $1\,763$ \\
+$(3,4)$ & $2\,423\,520$ & $81\,284\,860\,800$ & $33\,540$ & $26\,370$ \\
+$(4,4)$ & $315\,057\,600$ & $4.18 \times 10^{13}$ & $132\,612$ & $747\,572$ \\
+$(3,5)$ & $315\,057\,600$ & $4.18 \times 10^{13}$ & $132\,612$ & $612\,898$ \\
+$(4,5)$ & $81\,284\,860\,800$ & $4.29 \times 10^{16}$ & $527\,364$ & $\geq 2.8 \times 10^{7}$ \\
+$(3,6)$ & $81\,284\,860\,800$ & $4.29 \times 10^{16}$ & $527\,364$ & $\geq 1.9 \times 10^{7}$ \\
+$(5,5)$ & $4.18 \times 10^{13}$ & $8.79 \times 10^{19}$ & $2\,103\,300$ & $\geq 2.9 \times 10^{9}$ \\
+\bottomrule
+\end{tabular}
+\caption{The structured dictionary against the full one. The ratio is
+$4(2^{a+b-1} + 1)(2^{a+b} + 1)$. Orbit counts at $(3,3)$ and $(3,4)$ are
+exact Burnside counts; at $(4,4)$ and $(3,5)$ they are the Burnside
+counts of \texttt{results/orbits\_4\_4.json} and
+\texttt{results/orbits\_3\_5.json}; the lower bounds are $\abs{\Dict(a,b)}
+/ (a!\, b!)$.}
+\label{tab:counts}
+\end{table}
+
+The slice-and-lift enumeration of Note~5 and Note~6e works one qubit at
+a time, and the compressed picture keeps every intermediate object in a
+structured dictionary. For a qubit $p \in L$ and a vector $\phi$ on $L
+\cup R$ write $\phi = \ket{0}_p \otimes \phi_0 + \ket{1}_p \otimes
+\phi_1$ with the slices $\phi_0, \phi_1$ on the other $n - 1$ qubits.
+
+\begin{proposition}
+\label{prop:slices}
+Let $p \in L$ and $s \in \Dict(a,b)$ with slices $s_0, s_1$ along $p$.
+Then $s_0 \in \Dict(a-1,b) \cup \{0\}$, and $s_1$ is zero or a stabilizer
+state supported on the strings of bidegree $(\text{even}, \text{odd})$
+of the cell $(a-1, b)$, that is, $s_1 \in X_i \Dict(a-1,b) \cup \{0\}$
+for any $i \in L \setminus \{p\}$. The slices of $\psi_{a,b}$ along $p$
+are $\psi_{a-1,b}$ and $\ket{0^{a-1}} \otimes \delta_{b,1}$. In the
+compressed picture the statement reads: the slices of an $(a+b-2)$-qubit
+stabilizer state along any qubit are $(a+b-3)$-qubit stabilizer states
+or zero, and the slices of $g_{a-1} \otimes g_{b-1}$ along a qubit of
+the first factor are $g_{a-2} \otimes g_{b-1}$ and $\ket{0^{a-2}}
+\otimes g_{b-1}$.
+\end{proposition}
+
+When $\gamma(a-1,b) = \gamma(a,b)$ the slice is all-visible: every term
+of an optimal decomposition of $\psi_{a,b}$ has a nonzero slice at $x_p
+= 0$, and the slices form an optimal decomposition of $\psi_{a-1,b}$
+(Note~5, Lemma~4, item~4). When the rank increases by one along the
+slice, the following trichotomy governs the enumeration.
+
+\begin{proposition}
+\label{prop:oneup}
+Let $\phi = \ket{0} \otimes \phi_0 + \ket{1} \otimes \phi_1$ with
+$\chi(\phi_0) = r - 1$, and let $\phi = \sum_{j \leq r} c_j s_j$ be a
+decomposition into $r$ linearly independent stabilizer states with
+nonzero coefficients, $s_j = \ket{0} \otimes u_j + \ket{1} \otimes
+v_j$. Then $\phi_0 = \sum_j c_j u_j$, every $v_j$ with $u_j \neq 0$ is
+zero or of the form $\mu_j P_j u_j$ with $P_j$ a Pauli operator and
+$\mu_j$ a fourth root of unity, and exactly one of the following holds.
+\begin{enumerate}
+\item[(A)] Exactly one $u_j$ is zero; the other $r - 1$ vectors $c_j u_j$
+form an optimal decomposition of $\phi_0$, and the term with $u_j = 0$ is
+$\ket{1} \otimes v_j$ with $v_j = \phi_1 - \sum_{i \neq j} c_i v_i$ a
+stabilizer ray.
+\item[(B2)] All $u_j$ are nonzero and span a space of dimension $r - 1$.
+Every maximal linearly independent subset of $\{u_j\}$ carries an optimal
+decomposition of $\phi_0$, and the remaining vector lies in its span.
+\item[(B1)] All $u_j$ are nonzero and linearly independent; $\{c_j u_j\}$
+is a minimal, non-optimal decomposition of $\phi_0$ with $r$ terms.
+\end{enumerate}
+In case (B2), writing $B = \{t_1, \dots, t_{r-1}\}$ for the optimal
+decomposition with $\phi_0 = \sum_i t_i$ (coefficients absorbed) and $w
+= \sum_i \beta_i t_i$ for the remaining vector up to scale, the
+coefficients of the $r$-term decomposition are $1 - c\beta_i$ on $t_i$
+and $c$ on $w$ for a single nonzero parameter $c$, and the slice
+equation is equivalent to the proportionality
+\begin{equation}
+    \label{eq:b2}
+    \sum_{i} v_i - \phi_1 = c \Bigl( \sum_i \beta_i v_i - v_w \Bigr),
+\end{equation}
+where $v_i$ and $v_w$ are the second slices of the lifts of $t_i$ and
+$w$.
+\end{proposition}
+
+Cases (A) and (B2) are decided from the complete list of optimal
+decompositions of $\phi_0$ and finitely many lifts; case (B1) needs the
+complete list $\AllDec(\phi_0, r)$ of minimal $r$-term decompositions of
+a rank-$(r-1)$ vector, which the item method of Note~6e (one item per
+Hermitian Pauli operator with nonzero $X$-part and sign, the killed term
+recovered from the fibers) produces, with the branches listed in
+\texttt{alldec.py}. The product decomposition $(t_1 + t_2) \otimes (t'_1
++ t'_2)$ of $\psi_{3,4}$ is of type (B1) along every qubit of $R$: all
+four slices are nonzero and independent, and they span $\psi_{3,3}$,
+whose rank is $3$. Case (B1) is therefore not a corner case but the
+generic one for product-like decompositions.
+
+\begin{theorem}
+\label{thm:results}
+\begin{enumerate}
+\item The two three-term decompositions of $\psi_{3,3}$ and the stored
+optimal decomposition of $\psi_{4,4}$ (\texttt{proofs/w\_tensor\_w\_data})
+have all their terms in $\Dict(3,3)$, respectively $\Dict(4,4)$; so do
+the stored non-optimal decompositions at $(3,6)$, $(4,6)$, and $(5,5)$.
+\item $\psi_{3,4}$ has exactly $11\,208$ optimal decompositions, forming
+$483$ orbits under $S_3 \times S_4$. Every term has dimension at most
+$5$. Every one of them is $\frac{1}{3}$-separable in the sense of
+Definition~1 of \texttt{proofs/quadratic\_weight2.tex}, with the drops
+(L, R) equal to $(2,2)$ for $7\,114$ decompositions, $(1,2)$ for
+$3\,370$, $(2,1)$ for $532$, and $(1,1)$ for $192$; so $192$ of them are
+not $c$-separable for any $c > 1/3$, and the value $1/3$ is tight at
+$(3,4)$ over the complete list.
+\item $\gamma(4,4) = 4$ and the optimal decompositions of $\psi_{4,4}$
+are exactly the lifts, along a qubit of $L$, of the decompositions of
+item~2; a four-term decomposition of $\psi_{4,5}$, if one exists,
+restricts along a qubit of $R$ to an optimal decomposition of
+$\psi_{4,4}$ and is one of its finitely many lifts.
+\item $\gamma(3,5) = 5$ and $\gamma(3,6) = 5$.
+\end{enumerate}
+\end{theorem}
+
+The completeness of the lists in items~2 and~3, and hence item~4 and the
+exclusion at $(4,5)$ below, rest on three ingredients: the trichotomy of
+Proposition~\ref{prop:oneup} (proved), the all-visible slice lemma
+(Note~5, Lemma~4, proved), and the completeness of the item-method
+enumeration $\AllDec(g_2 \otimes g_2, 4)$ at excess one, which is the
+soundness argument of Note~6e, Proposition~8, extended to non-optimal
+decompositions as described in \texttt{alldec.py}, with the branches
+needed at each item determined by the precheck. The independent
+enumeration of the same list by the chain of
+\texttt{proofs/gamma\_3b\_data} (item method at excess zero) is the
+cross-check, compared when that chain completes.
+
+\section{Proofs}
+
+\begin{proof}[Proof of Theorem~\ref{thm:structured}]
+Item~1. Let $\psi_{a,b} = \sum_{j \leq r} c_j s_j$ be optimal. By Note~6e,
+Lemma~1, every $s_j$ is an eigenvector of $Z_L$ and of $Z_R$, with
+eigenvalues $\pm 1$ since both operators square to the identity; the
+eigenvalue pattern of $s_j$ is determined by the bidegree parities of
+any point of its support, and all points of its support have the same
+parities. Let $C$ be one of the three patterns other than $(-1, -1)$ and
+let $J_C$ be the set of terms with pattern $C$. The restriction of the
+identity to the strings whose bidegree parities match $C$ reads $0 =
+\sum_{j \in J_C} c_j s_j$, because $\psi_{a,b}$ vanishes off the
+$(\text{odd}, \text{odd})$ strings and the terms with other patterns
+vanish on the strings of pattern $C$. The terms are linearly
+independent and the coefficients are nonzero, so $J_C$ is empty.
+
+Item~2. Since $\Dict(a,b) \subseteq \Stab_{a+b}$, $\chi_{\Dict(a,b)}
+(\psi_{a,b}) \geq \chi(\psi_{a,b})$. Conversely an optimal decomposition
+has $\chi(\psi_{a,b})$ terms, all in $\Dict(a,b)$ by item~1, so
+$\chi_{\Dict(a,b)}(\psi_{a,b}) \leq \chi(\psi_{a,b})$.
+
+Item~3. For $a = b = 1$, $\psi_{1,1} = \ket{11}$ is a stabilizer state
+and $\ket{11} = (\ket{00} + \ket{11}) - \ket{00}$ is a decomposition
+with two linearly independent terms, neither of which spans $\ket{11}$,
+so it is minimal; its first term is supported on bidegrees $(0,0)$ and
+$(1,1)$ and is not an eigenvector of $Z_L$. For general $(a,b)$ take an
+optimal decomposition $\sum_j c_j s_j$, a term $s_1$, and a Hermitian
+Pauli operator $Q$ with $Q \notin \Lag_{s_1}$ and $X$-part of odd weight
+on $L$; then $s_1 = \Pi^{+}_Q s_1 + \Pi^{-}_Q s_1$ with both projections
+nonzero stabilizer states (Note~0, Lemma~1), and replacing $s_1$ by them
+gives a decomposition with $r + 1$ terms, minimal after discarding
+dependent terms if necessary, in which $\Pi^{\pm}_Q s_1$ are supported on
+both parities of $\abs{x_L}$ because $Q$ moves the support across the
+parity classes.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:compression}]
+Conjugation by $\op{CNOT}(l \to 1)$ fixes $Z_1$ and maps $Z_l$ to $Z_1
+Z_l$; hence $U_m Z^{\otimes m} U_m^\dagger = Z_1$, and $U_m$ maps the
+$(-1)$-eigenspace of $Z^{\otimes m}$, the vectors supported on
+odd-weight strings, onto the $(-1)$-eigenspace of $Z_1$, the vectors of
+the form $\ket{1} \otimes c$. Applying this on $L$ and on $R$ gives the
+first claim, and $U_m \ket{e_l} = \ket{1} \otimes \ket{e_{l-1}}$ for $l
+\geq 2$, $U_m \ket{e_1} = \ket{1} \otimes \ket{0^{m-1}}$ give $U_m
+\delta_{m,1} = \ket{1} \otimes g_{m-1}$. The map $s \mapsto c$ is the
+composition of a unitary with the removal of a fixed tensor factor, so
+it is a linear bijection onto all vectors on $a + b - 2$ qubits. A
+stabilizer state supported on $(\text{odd}, \text{odd})$ is mapped by
+the Clifford unitary $U_a \otimes U_b$ to a stabilizer state of the form
+$\ket{11} \otimes c$, and $c$ is then a stabilizer state (Note~0, proof of
+Lemma~1); conversely $\ket{11} \otimes c$ is a stabilizer state for every
+stabilizer state $c$, and $(U_a \otimes U_b)^\dagger$ maps it into
+$\Dict(a,b)$. Both directions preserve scalars, so the bijection holds up
+to scalars, which gives the count~\eqref{eq:count}; the ratio is
+$N_{a+b}/N_{a+b-2} = 2^2 (2^{a+b-1} + 1)(2^{a+b} + 1)$. Finally a
+decomposition of $\psi_{a,b}$ over $\Dict(a,b)$ maps to a decomposition
+of $\ket{11} \otimes (g_{a-1} \otimes g_{b-1})$ into stabilizer states
+of the form $\ket{11} \otimes c_j$, and removing the factor is a
+bijection of decompositions, so $\chi_{\Dict(a,b)}(\psi_{a,b}) = \chi(
+g_{a-1} \otimes g_{b-1})$.
+\end{proof}
+
+The counts at $(2,2)$, $(2,3)$, and $(3,2)$ were also obtained by
+filtering the complete four- and five-qubit dictionaries for support on
+$(\text{odd}, \text{odd})$ ($60 = N_2$ and $1\,080 = N_3$ states), and at
+$(3,3)$ by filtering the six-qubit dictionary during the streaming pass
+of \texttt{orbits.py} ($36\,720$ states, against $N_4 = 36\,720$).
+
+\begin{proof}[Proof of Proposition~\ref{prop:slices}]
+Slices of a stabilizer state are stabilizer states or zero (Note~0,
+Lemma~1). A point $(y_L, y_R)$ of the support of $s_0$ comes from the
+point $x$ of the support of $s$ with $x_p = 0$ and the other coordinates
+given by $y$, so $\abs{y_L} = \abs{x_L}$ is odd and $\abs{y_R} =
+\abs{x_R}$ is odd; for $s_1$ the point has $x_p = 1$, so $\abs{y_L} =
+\abs{x_L} - 1$ is even. The operator $X_i$, $i \in L \setminus \{p\}$,
+maps the $(\text{odd}, \text{odd})$ strings of the cell $(a-1,b)$ onto
+the $(\text{even}, \text{odd})$ strings and stabilizer states to
+stabilizer states. The slices of $\psi_{a,b}$ follow from $\delta_{a,1} =
+\ket{0} \otimes \delta_{a-1,1} + \ket{1} \otimes \ket{0^{a-1}}$ (Note~0),
+and the compressed statement from $g_{m} = \ket{0} \otimes g_{m-1} +
+\ket{1} \otimes \ket{0^{m-1}}$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:oneup}]
+Restricting the identity to $x_p = 0$ gives $\phi_0 = \sum_j c_j u_j$,
+and $v_j \in \{0\} \cup \{\mu P u_j\}$ for $u_j \neq 0$ is Note~5,
+Lemma~4, item~2. Let $J = \{j : u_j \neq 0\}$ and $V = \Span\{u_j : j \in
+J\}$. Since $\phi_0 \in V$ and $\chi(\phi_0) = r - 1$, $V$ contains at
+least $r - 1$ of the $u_j$ and has dimension at least $r - 1$; so
+$\abs{J} \in \{r - 1, r\}$ and $\dim V \in \{r - 1, r\}$. If $\abs{J} = r
+- 1$ then the $u_j$, $j \in J$, are $r - 1$ rays spanning a vector of
+rank $r - 1$, hence linearly independent with nonzero coefficients, an
+optimal decomposition of $\phi_0$; the remaining term is $\ket{1}
+\otimes v_j$ and the slice equation at $x_p = 1$ determines $c_j v_j$:
+case (A). If $\abs{J} = r$ and $\dim V = r - 1$, a maximal independent
+subset $B$ of $\{u_j\}$ has $r - 1$ elements and spans $V \ni \phi_0$,
+so it is an optimal decomposition of $\phi_0$ (with nonzero
+coefficients, as $\chi(\phi_0) = r - 1$), and the remaining $u_j$ lies in
+$V = \Span(B)$: case (B2). If $\abs{J} = r$ and $\dim V = r$, the $u_j$
+are independent and $\{c_j u_j\}$ is a decomposition of $\phi_0$ with $r
+> \chi(\phi_0)$ terms, minimal because its terms are independent with
+nonzero coefficients: case (B1). The three cases are exclusive by the
+values of $\abs{J}$ and $\dim V$.
+
+For the coefficients in case (B2), write $\phi_0 = \sum_i t_i$ with $B =
+\{t_i\}$ and the remaining ray as $w = \sum_i \beta_i t_i$ up to scale.
+The $r$-term decomposition reads $\phi_0 = \sum_i \lambda_i t_i + c w$
+with all $\lambda_i, c \neq 0$; comparing coefficients in the basis $B$
+of $V$ gives $\lambda_i + c \beta_i = 1$. The full terms are $\lambda_i
+(\ket{0} \otimes t_i + \ket{1} \otimes v_i)$ and $c (\ket{0} \otimes w +
+\ket{1} \otimes v_w)$ with $v_i \in \{0\} \cup \{\mu P t_i\}$ and $v_w
+\in \{0\} \cup \{\mu P w\}$, and the slice equation at $x_p = 1$ is
+$\sum_i (1 - c \beta_i) v_i + c v_w = \phi_1$, which rearranges
+to~\eqref{eq:b2}. If the left side of~\eqref{eq:b2} vanished, the lifts
+$\ket{0} \otimes t_i + \ket{1} \otimes v_i$ would form an $(r-1)$-term
+decomposition of $\phi$, contradicting $\chi(\phi) \geq r$; so $c$ is
+determined by the pattern of lifts, and both sides are nonzero.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:results}]
+Item~1 is the check of \texttt{verify\_lemma.py}: for every stored
+term, the direct stabilizer test, the support parities, the eigenvalue
+equations $Z_L t = -t$ and $Z_R t = -t$, the even weight on each side of
+every $X$-part of the Lagrangian, and the stabilizer test of the
+compressed term. The record is the file \texttt{lemma\_checks.json} in
+\texttt{results}.
+
+Item~2. The one-up lift is Proposition~\ref{prop:oneup} with $\phi =
+g_2 \otimes g_3$ sliced along the last qubit, $\phi_0 = g_2 \otimes g_2$
+of rank $3$ (Note~6e), and $\phi_1 = g_2 \otimes \ket{00}$: case (A)
+over the two optimal decompositions of $\phi_0$ and the $65^3$ lift
+patterns of each ($114$ decompositions), case (B2) over the stabilizer
+rays in the span of each (there are none beyond the three terms, so
+nothing new), and case (B1) over $\AllDec(g_2 \otimes g_2, 4)$, the
+$16\,080$ minimal four-term decompositions of $g_2 \otimes g_2$,
+computed by the item method with the branches of \texttt{alldec.py}
+(every one of the $480$ items has $\chi(\Pi \phi_0) \in \{2, 3\}$ by
+the precheck, so the regular and the degenerate-by-one branches
+suffice; $182$ orbit representatives, none refused, three seeded
+re-runs agree), lifted by the slice equation ($11\,094$ further
+decompositions). Each decomposition is verified: stabilizer terms by
+the direct test, exact identity over $\Qi$, linear independence. The
+orbit count and the drops are \texttt{analyze.py}
+(\texttt{results/analysis\_psi34.json}); the drops use the rank
+tolerance $10^{-8}$ on Gaussian-integer vectors of length $128$, as in
+\texttt{quadratic\_weight2.tex}. Planted controls: random four-term
+decompositions on five qubits with one term invisible at the slice and a
+base slice of rank $3$ are recovered by cases (A) and (B2). An
+independent enumeration of the same list by the item method on $g_2
+\otimes g_3$ (the chain of \texttt{proofs/gamma\_3b\_data}) is compared
+with it by \texttt{oneup.py compare} when that chain completes.
+
+Item~4. By Note~6e, $\gamma(3,4) = 4$. A four-term decomposition of
+$\psi_{3,5}$ would restrict along a qubit of $R$ to an optimal
+decomposition of $\psi_{3,4}$ with all four terms visible (Note~5,
+Lemma~4, item~4), one of the $11\,208$ of item~2, and be one of its
+$129^4$ lifts. The exact lift of all of them ($3.10 \times 10^{12}$
+patterns, meet in the middle on Gaussian-integer keys, two shards merged
+and re-verified, three planted lifts recovered) solves no slice
+equation, so $\gamma(3,5) \geq 5$; the record is the file
+\texttt{avlift\_oneup\_gg\_2\_4.json} in \texttt{results}, with sha256
+\texttt{6d2f7b8b56a388ef}. The stored five-term decomposition of
+$\psi_{3,6}$ in \texttt{proofs/w\_tensor\_w\_data}, whose exact identity
+is re-verified in \texttt{lemma\_checks.json}, gives $\gamma(3,6) \leq
+5$, and
+restricting one coordinate of $R$ to $0$ gives $\gamma(3,5) \leq
+\gamma(3,6) \leq 5$ (Note~0, Lemma~1); hence $\gamma(3,5) = 5$. For
+$\gamma(3,6)$, write $\psi_{3,6} = \ket{0}_p \otimes \psi_{3,5} +
+\ket{1}_p \otimes (\delta_{3,1} \otimes \ket{0^5})$ along a qubit $p \in
+R$. If $\psi_{3,6} = \sum_{j \leq 4} c_j s_j$, then restricting to $x_p =
+0$ gives $\psi_{3,5} = \sum_{j \leq 4} c_j u_j$ with each $u_j$ a
+stabilizer ray or zero (Note~0, Lemma~1), so $\chi(\psi_{3,5}) \leq 4$,
+contradicting $\gamma(3,5) = 5$. Hence $\gamma(3,6) \geq 5$, and with the
+stored decomposition $\gamma(3,6) = 5$. This settles Problem~1 of
+Note~6e.
+
+Item~3. By Note~6e, $\gamma(3,4) = \gamma(4,4) = 4$, so the slice of
+$\psi_{4,4}$ along a qubit of $L$ is all-visible for its optimal
+decompositions (Note~5, Lemma~4, item~4): each restricts to an optimal
+decomposition of $\psi_{3,4}$, from the list of item~2, and lifts by the
+slice equation, solved exactly by meet in the middle on
+Gaussian-integer keys after scaling by the common denominator of the
+coefficients (\texttt{avlift.py}). The statement about $\psi_{4,5}$ is
+the same observation one qubit further, from $\gamma(4,4) = 4$.
+\end{proof}
+
+\paragraph{The lifts of item~3.}
+The records are three files in \texttt{results}: the list of
+$\psi_{4,4}$ with its controls (the stored optimal decomposition of
+$\psi_{4,4}$ is recovered from its base slice, and planted lifts are
+recovered), its analysis (orbits under $S_4 \times S_4$ and separability
+drops), and the lift to $\psi_{4,5}$; their names are
+\texttt{avlift\_oneup\_gg\_3\_3}, \texttt{analysis\_psi44}, and
+\texttt{avlift\_oneup\_gg\_3\_4}, with the extension \texttt{.json}.
+
+The vector $\psi_{4,4}$ has $39\,453$ optimal decompositions in $597$
+orbits under $S_4 \times S_4$; every one of them has drops (L, R) in
+$\{(2,2), (2,1), (1,2)\}$ and largest $c$ exactly $1/2$, so every optimal
+decomposition of $\psi_{4,4}$ is $\frac{1}{2}$-separable and none is
+$c$-separable for $c > 1/2$. The lift along a qubit of $R$ gives
+$\gamma(4,5) \geq 5$, hence $\gamma(4,5) \in \{5, 6\}$: the $1.72 \times
+10^{14}$ lift patterns of the $39\,453$ optimal decompositions of
+$\psi_{4,4}$ solve no slice equation (record sha256
+\texttt{12cfd0fb9a68ef50}, two shards merged and re-verified). The
+additive bound $\ceil{a/2} + \ceil{b/2} - 1 = 4$ is strict at $(4,5)$;
+whether the product bound $\ceil{a/2}\ceil{b/2} = 6$ is attained needs
+the rank-$5$ decision, whose cost \texttt{DESIGN.md} estimates.
+
+\section{What it is for, and what is open}
+
+The content of Theorem~\ref{thm:structured} is that the Pauli
+symmetries of $\psi_{a,b}$ prune the dictionary by the factor
+$4(2^{n-1} + 1)(2^n + 1) \approx 2^{2n+2}$ and by nothing more: the
+pruned dictionary is the full dictionary two qubits down, and the
+parity compression of Note~6e already realizes it. No further proved
+restriction on individual terms is available from symmetry, because the
+remaining Clifford symmetries of $\psi_{a,b}$ permute decompositions
+without fixing terms (Note~6h). The cost of the exact computations is
+therefore governed not by the dictionary but by the enumeration of
+decompositions, and Proposition~\ref{prop:oneup} says where that cost
+lies: an all-visible slice (equal ranks) costs one meet-in-the-middle
+pass per base decomposition, while a rank-increasing slice requires the
+list $\AllDec(\phi_0, r)$ of non-optimal minimal decompositions of the
+base, whose size and cost grow with the number of items $2(2^m - 1)
+2^m$ on $m$ qubits at each level of the recursion. \texttt{DESIGN.md}
+records the measured unit costs and the resulting estimates for the
+cells $(4,5)$, $(5,5)$, $(5,6)$, and $(6,6)$.
+
+\begin{problem}
+\label{prob:open}
+Is there a proved restriction on the terms of optimal decompositions of
+$\psi_{a,b}$ beyond membership in $\Dict(a,b)$, for instance a bound on
+the dimension of a term or on its support off the layer, that holds for
+every optimal decomposition? Any such restriction would shrink
+$\AllDec$ at the rank-increasing slices, which is where the exact
+computation of $\gamma(4,5)$ and $\gamma(5,5)$ stands or falls.
+\end{problem}
+
+\end{document}

@@ -1,0 +1,41 @@
+[
+  {
+    "n": 7,
+    "vectors": 12,
+    "independent_exact_reconstruction": true,
+    "full_sympy_identity": true,
+    "exact_column_independence": true
+  },
+  {
+    "adversarial_rejections": 7,
+    "generic_codes": true,
+    "gaussian_rational_dense": true,
+    "genuinely_complex_basis": true
+  },
+  {
+    "n": 8,
+    "vectors": 15,
+    "independent_exact_reconstruction": true,
+    "full_sympy_identity": true,
+    "exact_column_independence": true
+  },
+  {
+    "adversarial_rejections": 7,
+    "generic_codes": true,
+    "gaussian_rational_dense": true,
+    "genuinely_complex_basis": true
+  },
+  {
+    "capacity_test_m14": {
+      "exact": true,
+      "field": "Q(i)",
+      "vector_count": 144,
+      "column_rank": 144,
+      "all_vectors_stabilizer": true,
+      "all_dicke_layers_spanned": true,
+      "coordinates_checked": 16384,
+      "distinct_amplitude_rows": 196,
+      "coefficient_convention": "rows are input vectors; columns are unnormalized layers k=0,...,n"
+    }
+  }
+]

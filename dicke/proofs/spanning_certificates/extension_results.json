@@ -1,0 +1,58 @@
+{
+  "certificates": [
+    {
+      "n": 9,
+      "rank_upper_bound": 18,
+      "certificate": "certificate_m9_r18_real.json",
+      "coefficient_matrix": "coefficients_m9_r18.csv",
+      "certificate_sha256": "934ce7874efa2addd593fbd1aabbc791f101882c9b90d3a9487636358940f498",
+      "independently_verified": true
+    },
+    {
+      "n": 10,
+      "rank_upper_bound": 24,
+      "certificate": "certificate_m10_r24_real.json",
+      "coefficient_matrix": "coefficients_m10_r24.csv",
+      "certificate_sha256": "9a11bf98b34b545642395cd10a3451b25d20fd880881c24db48603a23d9281f2",
+      "independently_verified": true
+    },
+    {
+      "n": 11,
+      "rank_upper_bound": 36,
+      "certificate": "certificate_m11_r36_real.json",
+      "coefficient_matrix": "coefficients_m11_r36.csv",
+      "certificate_sha256": "692003e06c58eda03c1d029c1393f9d50f377eb75b6357f5939972f59681ad5e",
+      "independently_verified": true
+    },
+    {
+      "n": 12,
+      "rank_upper_bound": 45,
+      "certificate": "certificate_m12_r45_real.json",
+      "coefficient_matrix": "coefficients_m12_r45.csv",
+      "certificate_sha256": "0c0634df0b7a799af4a5d7bade4919d044c0298922e6fe536f1e93687cf05b53",
+      "independently_verified": true
+    },
+    {
+      "n": 13,
+      "rank_upper_bound": 54,
+      "certificate": "certificate_m13_r54_real.json",
+      "coefficient_matrix": "coefficients_m13_r54.csv",
+      "certificate_sha256": "6a97e35ca9b2eb8cc31a1b04f48a4f8188055f1c956af091714d0b3b1e8dece3",
+      "independently_verified": true
+    },
+    {
+      "n": 14,
+      "rank_upper_bound": 81,
+      "certificate": "certificate_m14_r81_real.json",
+      "coefficient_matrix": "coefficients_m14_r81.csv",
+      "certificate_sha256": "870596665442c1ca8ed76f3241f7ea2a0cdc703831d9a669c04b1c35be8d1e20",
+      "independently_verified": true
+    }
+  ],
+  "best_m": 13,
+  "best_size": 54,
+  "exponent_exact": "log_2(54)/13",
+  "layer_decay_exact": "-log_2(54^(1/13)-1)",
+  "note": "/Users/vincent.russo/Projects/genesis/dicke/notes/series/02c_spanning_extension.tex",
+  "paper_modified": false
+}

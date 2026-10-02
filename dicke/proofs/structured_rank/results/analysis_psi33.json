@@ -1,0 +1,117 @@
+{
+ "source": "list_gg_2_2_rank3.json",
+ "source_sha256": "27b46dff4a8ed381b22f868dbce6a5e3bd8ef469fa72777d98dd875213bc9934",
+ "cell": [
+  3,
+  3
+ ],
+ "count": 2,
+ "orbits": 2,
+ "rows": [
+  {
+   "orbit": 0,
+   "size": 1,
+   "representative": 0,
+   "dims": [
+    0,
+    4,
+    4
+   ],
+   "bidegrees": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "coefficients": [
+    "1",
+    "1/2",
+    "1/2"
+   ],
+   "drops": {
+    "r": 3,
+    "drop_L": 1,
+    "killed_L": 1,
+    "at_L": [
+     3,
+     0,
+     -1
+    ],
+    "drop_R": 1,
+    "killed_R": 1,
+    "at_R": [
+     24,
+     0,
+     -1
+    ],
+    "largest_c": "1/3"
+   }
+  },
+  {
+   "orbit": 1,
+   "size": 1,
+   "representative": 1,
+   "dims": [
+    0,
+    4,
+    4
+   ],
+   "bidegrees": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "coefficients": [
+    "-1",
+    "1/2",
+    "1/2"
+   ],
+   "drops": {
+    "r": 3,
+    "drop_L": 1,
+    "killed_L": 1,
+    "at_L": [
+     3,
+     0,
+     -1
+    ],
+    "drop_R": 1,
+    "killed_R": 1,
+    "at_R": [
+     24,
+     0,
+     -1
+    ],
+    "largest_c": "1/3"
+   }
+  }
+ ],
+ "all_terms_in_D": true,
+ "seconds": 0.1,
+ "sha256": "29e069c2421e32ab121a5c095a20dd3459f4157ffe2cf8c84aacb504f620c2df"
+}

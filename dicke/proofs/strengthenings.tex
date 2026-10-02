@@ -1,0 +1,1581 @@
+% Private working note, joint work in progress with Farrokh Labib. Not for
+% circulation. Conventions follow Note 0 of the series (notes/series).
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,%
+    urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{problem}[theorem]{Problem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+\newcommand{\bra}[1]{\langle #1 \rvert}
+\newcommand{\braket}[2]{\langle #1 | #2 \rangle}
+\newcommand{\dk}[2]{d_{#1,#2}}
+\newcommand{\wst}[1]{w_{#1}}
+\newcommand{\I}{\mathbb{1}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\complex}{\mathbb{C}}
+\newcommand{\integer}{\mathbb{Z}}
+\newcommand{\rational}{\mathbb{Q}}
+\newcommand{\Qi}{\mathbb{Q}(i)}
+\newcommand{\op}[1]{\operatorname{#1}}
+\newcommand{\csym}{c_{\mathrm{sym}}}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\ceil}[1]{\lceil #1 \rceil}
+\newcommand{\Bigceil}[1]{\Bigl\lceil #1 \Bigr\rceil}
+\newcommand{\floor}[1]{\lfloor #1 \rfloor}
+\newcommand{\ip}[2]{\langle #1 , #2 \rangle}
+\newcommand{\ind}[1]{\mathbf{1}_{#1}}
+\newcommand{\Lam}[2]{\Lambda_{#1,#2}}
+\newcommand{\Sym}{\op{Sym}}
+\newcommand{\Stab}{\op{Stab}}
+\newcommand{\supp}{\op{supp}}
+\newcommand{\Span}{\op{span}}
+\newcommand{\Lag}{\mathcal{L}}
+\newcommand{\Dec}{\mathcal{D}}
+\newcommand{\Cl}{\mathcal{G}}
+\newcommand{\ccz}{\gamma_{\mathrm{ccz}}}
+\newcommand{\nullity}{\nu}
+\newcommand{\extent}{\xi}
+
+\emergencystretch=1em
+\author{}
+
+\title{Strengthenings and obstructions for the theorems of the Dicke
+paper:\\ the transfer constants, the layer constants, symmetries, and
+the $W$ product}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note takes each of six items of the paper (the two-sided
+universality theorem, the exact transfer, the layer constants, the
+symmetry lemma, the $W$-product bound, and the linear lower bound) and
+records, with complete proofs, what can be strengthened and what cannot,
+and why. The main positive results are: the lower constant $1/3$ of the
+universality theorem improves to $1$ for every single-qubit state whose
+amplitude ratio is transcendental over $\Qi$, and for every state on $d$
+qubits with algebraically independent amplitude ratios, by the identity
+$\chi(\psi^{\otimes m}) = S(\Sym_m(\complex^{2^d})) \geq \chi(T^{\otimes
+m})$; a field obstruction shows that the catalyst in the converse
+transfer cannot be removed for most algebraic states; a nullity argument
+shows that any universal protocol, catalytic or not, needs at least six
+copies, and that no universal protocol exists for mixed products; the
+stabilizer nullity bounds the magic-state cost of every postselected
+preparation of a Dicke layer from below by $n - 2$, so the constant $4$
+of the exact transfer can drop at most to $1$ by better circuits; the
+decay exponent of the layer constants exists and is at least
+$1.2716$, non-positivity propagates upward in $k$, and for $k \leq 62$
+the best bound available is the product of tiles while the spanning
+bound takes over at $k = 63$; the hypergraph characterization extends to
+weighted layers; Clifford symmetries permute optimal decompositions
+rather than fixing their terms, with an explicit counterexample to the
+per-term statement; the $W$-product growth constant is already pinned
+at $1/4$ from above by the pairing bound, and the conjecture $\gamma(a,b)
+\geq ab/4$ is verified exactly at the cells with $ab \leq 17$ and open
+from $(3,6)$ and $(4,5)$ on; and the linear lower bound is tight at
+exactly the known cells, strict by at least one at fifteen explicit
+cells, and of unknown tightness at every cell with $n - k \geq 8$ and
+$k \geq 2$. Items that could not be strengthened are recorded as
+precise open problems, with the obstruction that stopped them.
+
+\section{Summary}
+
+Table~\ref{tab:summary} lists, for each item, the statement in the
+paper, the strengthened statement proved here or the reason none is
+available, and the status. Notation is that of Note~0 throughout: $\chi$
+is the stabilizer rank, invariant under nonzero scalars; a postselected
+map is a composition of Clifford unitaries, tensor products with fixed
+stabilizer states, Pauli projectors $(\I + \epsilon P)/2$, and
+restrictions, and $\chi(\Pi\psi) \leq \chi(\psi)$ for every postselected
+map $\Pi$; $T = \ket{0} + \omega\ket{1}$ with $\omega = e^{i\pi/4}$;
+$\phi_z = \ket{0} + z\ket{1}$; $c_\psi = \lim_m m^{-1}\log_2
+\chi(\psi^{\otimes m})$; $S(U)$ is the spanning number of a subspace
+$U$, $S(m) = S(\Sym_m)$, and $\csym$ its exponent; $\delta_{n,k}$ is the
+indicator of the weight-$k$ layer $\Lam{n}{k}$, $\dk{n}{k}$ the Dicke
+state, $\wst{n} = \dk{n}{1}$; $h(n)$ is the binary weight of $n$;
+$\gamma(a, b) = \chi(\wst{a} \otimes \wst{b})$; and $c^{*}_k = \lim_n
+\chi(\dk{n}{k})/\binom{n}{k}$ is the layer constant of Note~6d.
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.8cm}%
+    >{\raggedright\arraybackslash}p{3.9cm}%
+    >{\raggedright\arraybackslash}p{6.6cm}%
+    >{\raggedright\arraybackslash}p{2.3cm}@{}}
+\caption{Outcome per item. ``Open'' means that neither a strengthening
+nor its impossibility is proved here.}
+\label{tab:summary}\\
+\toprule
+Item & Current statement & Strengthened statement, or ``no'' and the
+obstruction & Status \\
+\midrule
+\endfirsthead
+\toprule
+Item & Current statement & Strengthened statement, or ``no'' and the
+obstruction & Status \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1a & $c_T/3 \leq c_\psi$ for every non-stabilizer single-qubit $\psi$
+& $\chi(T^{\otimes m}) \leq \chi(\psi^{\otimes m})$ for every $m$, so
+$c_T \leq c_\psi$, when the ratio of $\psi$ is transcendental over
+$\Qi$, and for every $d$-qubit $\psi$ with algebraically independent
+amplitude ratios (Theorem~\ref{thm:generic}). For algebraic ratios the
+constant $3$ stands; no catalyst-free extraction when $\sqrt 2 \notin
+\Qi(z)$ (Theorem~\ref{thm:field}); every universal protocol needs six
+copies and gains at most four magic states per six copies
+(Theorem~\ref{thm:universal}). & proved; algebraic case open \\
+1b & $c_\psi \leq 4(2^d - 1)c_T$ & No improvement of the circuit. Every
+postselected preparation of $\delta_{n,k}$ from magic states uses at
+least $n - 2$ of them, and of a generic $\delta_\mu$ at least $md - 2d$
+(Theorem~\ref{thm:nullity-dicke}); additive statistics cannot number
+fewer than $2^d - 1$ (Proposition~\ref{prop:statistics}); a cheaper
+basis of the symmetric subspace is the same question as $S(\Sym_m
+(\complex^{2^d}))$ (Proposition~\ref{prop:Sd}). & obstructions proved;
+constant open in $[1, 4]$ for $d = 1$ \\
+1c & fixed $d$ & The lower half holds for every $d = d(m)$ with the
+same constant; the upper half is a finite inequality valid for every
+$d$ and $m$, informative against the dimension bound only for $d$
+bounded in terms of $c_T$ (Theorem~\ref{thm:growing}). & proved \\
+1d & identical factors & Generic mixed products have the maximal rank
+$2^m$; over a finite alphabet of $s$ states, $c_T/(3s) \leq c \leq
+4c_T$; no universal protocol, catalytic or not, exists for mixed
+products (Theorem~\ref{thm:mixed}). The uniform bound $c \geq c_T/3$ is
+open. & partly proved; general case open \\
+2 & $\chi(\dk{n}{k}) \leq \chi(T^{\otimes 4(n - h(n))})$ & A three-$T$
+postselected Toffoli is equivalent to $T^{\otimes 3} \to \ccz$ by a
+postselected map; the nullity allows it, the extent bound of
+Beverland et al.\ does not apply under postselection
+(Proposition~\ref{prop:extent}); open. The indicator of one layer is not
+cheaper than all digits in the deterministic AND model
+(Theorem~\ref{thm:indicator}); in the postselected model the cost is
+between $n - 2$ and $4(n - h(n))$. & open, obstructions proved \\
+3 & $c^{*}_k \leq 2^{-1.2716k + O(\log k)}$ & The decay exponent
+$\rho = \lim_k (-\log_2 c^{*}_k)/k$ exists, equals the supremum, is at
+least $1.2716$, and is finite iff every $c^{*}_k > 0$; $c^{*}_k = 0$
+implies $c^{*}_{k'} = 0$ for all $k' \geq k$
+(Theorem~\ref{thm:decay}); the best bound from all known ingredients is
+$(3/16)^{k/2}$ for even $k \leq 62$ and $(1/12)(3/16)^{(k-3)/2}$ for odd
+$3 \leq k \leq 61$, and the spanning bound from $k = 63$
+(Theorem~\ref{thm:table}); weighted layers have their own constant
+$c^{w}_k \leq c^{*}_k$ with the same hypergraph characterization
+(Theorem~\ref{thm:weighted}). & proved \\
+4 & Pauli symmetries fix every term & Clifford symmetries permute the
+optimal decompositions; they fix terms only when they are Pauli up to
+the $\sqrt{P}$ form; the per-term statement fails for the qubit
+transposition on $\wst{4}$ (Theorem~\ref{thm:clifford}); the unique
+decompositions at $(5,2)$, $(6,2)$, $(7,3)$, $(8,4)$ are invariant under
+the full Clifford symmetry group (Corollary~\ref{cor:dicke-sym}). &
+proved; no new lower bound \\
+5 & $\gamma(a,b) \leq \ceil{a/2}\ceil{b/2}$ & The bound $ab/4 + O(a+b)$
+is the pairing bound itself; $c^{**} \leq 1/4$ is Note~6. New: the
+slopes $\lambda(a) = \lim_b \gamma(a,b)/b$ exist, $c^{**} = \inf_a
+\lambda(a)/a$, $1/2 \leq \lambda(3) \leq 5/6$, and $\gamma(3^j, t3^j)
+\leq ab/4 + 3t/4$ (Theorem~\ref{thm:slopes}); the conjecture $\gamma
+\geq ab/4$ holds at every cell with $ab \leq 17$ or $\min(a,b) \leq 2$
+and is open at $(3,6)$, $(4,5)$, and beyond; $\gamma(3,6) = 4$ would give
+$c^{**} \leq 2/9$ (Proposition~\ref{prop:cells}). $\gamma(3,5)$:
+no laptop argument found. & premise corrected; open \\
+6 & $\chi(\dk{n}{k}) \geq \ceil{(n-k+1)/2}$ & Equality exactly at $k =
+1$ and at $(4,2)$, $(5,2)$, $(6,2)$, $(6,3)$, $(7,3)$, $(8,4)$ among the
+cells with $n - k \leq 7$; strict by at least one at the fifteen cells
+with $2 \leq k \leq n/2$ and $5 \leq n - k \leq 7$; tightness open at
+every cell with $k \geq 2$ and $n - k \geq 8$ (Theorem~\ref{thm:tight}).
+& classification proved \\
+\end{longtable}
+}
+
+\section{The two-sided transfer}
+\label{sec:transfer}
+
+Theorem~2.1 of the paper states, for a non-stabilizer state $\psi$ on $d$
+qubits, $c_T/3 \leq c_\psi \leq 4(2^d - 1)c_T$. The lower constant comes
+from the six-copy concentration of~\cite{rizzo2026universal} followed by
+the catalytic conversion of~\cite{gidney2019efficient} (Note~1b), the
+upper constant from one carry-save popcount per parity column
+(Note~1c).
+
+\subsection{Two tools: the nullity and the amplitude field}
+
+The two obstructions used below are the stabilizer nullity
+of~\cite{beverland2020lower} and a field-of-definition argument, which
+is the density-matrix field argument of the same paper transposed to
+amplitude ratios. Both are proved here in the form needed, since the
+proofs are short and the postselected model of Note~0 must be covered
+explicitly.
+
+\begin{definition}
+For a nonzero $n$-qubit vector $\psi$ let $\Stab(\psi)$ be the set of
+Pauli operators $g = \theta X^a Z^z$, $\theta \in \{\pm 1, \pm i\}$, with
+$g\psi = \psi$. It is an abelian group of order $2^{n - \nullity(\psi)}$
+for an integer $0 \leq \nullity(\psi) \leq n$, the stabilizer nullity of
+$\psi$~\cite{beverland2020lower}; $\nullity(\psi) = 0$ exactly when
+$\psi$ is a stabilizer state, $\nullity(\psi \otimes \phi) =
+\nullity(\psi) + \nullity(\phi)$, and $\nullity(C\psi) = \nullity(\psi)$
+for every Clifford unitary $C$.
+\end{definition}
+
+That the order is a power of two, the additivity, and the Clifford
+invariance are immediate: $\Stab(\psi)$ is a subgroup of the Pauli group
+in which no two elements differ by a nontrivial phase (if $g, \theta g
+\in \Stab(\psi)$ then $\theta = 1$), so it is isomorphic to a subgroup of
+$\F_2^{2n}$; $\Stab(\psi \otimes \phi) = \Stab(\psi) \otimes
+\Stab(\phi)$, since a Pauli $g_1 \otimes g_2$ fixing $\psi \otimes \phi$
+has $g_1\psi \propto \psi$ and $g_2\phi \propto \phi$ with the two
+scalars inverse to each other, and both scalars are fourth roots of
+unity that can be absorbed into $g_1$ and $g_2$; and $\Stab(C\psi) =
+C\Stab(\psi)C^\dagger$. The nullity $\nullity(\psi) = 1$ for every
+non-stabilizer single-qubit $\psi$.
+
+\begin{lemma}[the nullity does not increase under postselected maps]
+\label{lem:nullity}
+Let $\Pi$ be a postselected map and $\Pi\psi \neq 0$. Then
+$\nullity(\Pi\psi) \leq \nullity(\psi)$.
+\end{lemma}
+
+\begin{proof}
+It suffices to treat the four kinds of factors. Clifford unitaries and
+tensoring with a stabilizer state preserve the nullity by the remarks
+above. Let $\Pi = (\I + \epsilon P)/2$ for a Hermitian Pauli $P$ and
+$G = \Stab(\psi)$. If $P$ commutes with every element of $G$, then every
+$g \in G$ satisfies $g\Pi\psi = \Pi g\psi = \Pi\psi$, so $G \subseteq
+\Stab(\Pi\psi)$ and the nullity does not increase. Otherwise some $g \in
+G$ anticommutes with $P$; then $Pg$ is a Pauli operator with $(Pg)^2 =
+-PPgg = -\I$, so $\epsilon Pg = iQ$ for a Hermitian Pauli $Q$, and
+\begin{equation}
+    (\I + \epsilon P)\psi = (\I + \epsilon P)g\psi = (\I + \epsilon Pg)\psi
+    = (\I + iQ)\psi = \sqrt 2\, e^{i\pi Q/4}\psi,
+\end{equation}
+where $e^{i\pi Q/4} = (\I + iQ)/\sqrt 2$ is a Clifford unitary. So
+$\Pi\psi$ is a Clifford image of $\psi$ up to a scalar and has the same
+nullity. A restriction is a $Z$ projector followed by the removal of a
+tensor factor $\ket{\beta}$, and $\nullity(\phi \otimes \ket{\beta}) =
+\nullity(\phi)$.
+\end{proof}
+
+This is the measurement-monotonicity statement of~\cite{beverland2020lower};
+the lemma makes explicit that postselection on the accepted branch is
+covered.
+
+\begin{definition}
+For a nonzero vector $\psi$ with $\psi(x_0) \neq 0$ let $F_\psi$ be the
+subfield of $\complex$ generated over $\Qi$ by the ratios
+$\psi(x)/\psi(x_0)$, $x \in \supp\psi$. It does not depend on $x_0$,
+since the ratios with respect to another base point are quotients of
+these.
+\end{definition}
+
+\begin{theorem}[the amplitude field does not grow]
+\label{thm:field}
+Let $\Pi$ be a postselected map with $\Pi\psi \neq 0$. Then $F_{\Pi\psi}
+\subseteq F_\psi$. For stabilizer states $\tau$, $F_\tau = \Qi$, and
+$F_{\psi \otimes \phi}$ is the field generated by $F_\psi$ and $F_\phi$;
+in particular $F_{\psi^{\otimes k} \otimes \tau} = F_\psi$.
+Consequently, if $\sqrt 2 \notin F_\psi$, then no postselected map sends
+$\psi^{\otimes k} \otimes \tau$, for any $k$ and any stabilizer state
+$\tau$, to a nonzero multiple of $T \otimes \phi$ for any vector $\phi$.
+\end{theorem}
+
+\begin{proof}
+Scale $\psi$ so that $\psi(x_0) = 1$; then all entries of $\psi$ lie in
+$F_\psi$, and it suffices to show that each factor of $\Pi$ maps vectors
+with entries in a field $F \supseteq \Qi$ to nonzero scalar multiples of
+such vectors. A Clifford unitary $C$ on $n$ qubits has the form $C =
+2^{-d/2}M$ with $M$ having entries in $\{0, \pm 1, \pm i\}$: the column
+$C\ket{0^n}$ is a stabilizer state, hence $2^{-d/2}$ times a vector with
+entries in $\{0, \pm 1, \pm i\}$, where $2^d$ is its support size
+(Note~0); and $C\ket{x} = (CX^xC^\dagger)C\ket{0^n}$, where $CX^xC^\dagger$
+is a Pauli operator up to a sign, which permutes the entries of
+$C\ket{0^n}$ and multiplies them by fourth roots of unity. So $C$ maps
+$F^{2^n}$ into $2^{-d/2}F^{2^n}$. A Pauli projector $(\I + \epsilon
+P)/2$ has entries in $\{0, \pm 1/2, \pm i/2\}$, a restriction selects
+entries, and tensoring with a stabilizer state multiplies entries by
+elements of $\{0, \pm 1, \pm i\}$ and a common scalar. Hence the output
+is a nonzero scalar times a vector with entries in $F$, and its ratios
+lie in $F$. The statements about $\tau$ and about tensor products follow
+from the canonical form of Note~0 and from the multiplicativity of
+entries. For the last claim, $T \otimes \phi$ has the ratio $\omega$
+between the entries at $(1, x)$ and $(0, x)$ for $x \in \supp\phi$, and
+$\omega = (1 + i)/\sqrt 2 \in F$ if and only if $\sqrt 2 \in F$, because
+$i \in F$.
+\end{proof}
+
+The theorem applies to $\psi = \phi_z$ whenever $\sqrt 2 \notin \Qi(z)$:
+to every $z \in \Qi$ other than the stabilizer ratios, such as $z = 2$,
+$z = 1/2$, $z = 1 + i$; to $z = 2^{1/3}$; and to every $z$ transcendental
+over $\Qi$, since the algebraic elements of $\Qi(z)$ over $\Qi$ are then
+the elements of $\Qi$. For such $\psi$ the catalyst in Theorem~2 of
+Note~1b cannot be dispensed with by any change of the postselected map:
+the inequality $\chi(T^{\otimes(2k+1)}) \leq \chi(\ccz^{\otimes k} \otimes
+T)$ has to pass through a vector containing $T$, and
+$\chi(\ccz^{\otimes k} \otimes T) \leq 2\chi(\ccz^{\otimes k})$ is where
+the factor $2$ enters. The field-of-definition theorem
+of~\cite{beverland2020lower} is the same statement for density matrices
+and conjugation-closed fields; for the pure vectors of the present
+setting no closure under conjugation is needed.
+
+\subsection{The lower constant}
+
+\begin{theorem}[generic states have the spanning rank]
+\label{thm:generic}
+Let $\psi$ be a vector on $d$ qubits, $q = 2^d$, with $\psi(y_0) \neq 0$,
+and suppose that the $q - 1$ ratios $\psi(y)/\psi(y_0)$, $y \neq y_0$, are
+algebraically independent over $\Qi$. Write $S_d(m) =
+S(\Sym_m(\complex^q))$ for the spanning number of the block-symmetric
+subspace of Note~1c. Then for every $m \geq 1$
+\begin{equation}
+    \label{eq:generic}
+    \chi(\psi^{\otimes m}) = S_d(m) \geq S(m) \geq \chi(T^{\otimes m}),
+\end{equation}
+and consequently $c_T \leq \csym \leq c_\psi \leq 4(2^d - 1)c_T$. For
+$d = 1$ the hypothesis is that $z$ is transcendental over $\Qi$, where
+$\psi \propto \phi_z$, and then $c_\psi = \csym$ and $c_T \leq c_\psi
+\leq 4c_T$.
+\end{theorem}
+
+\begin{proof}
+Scale $\psi(y_0) = 1$. By Note~1c, item~1 of Theorem~2, $\psi^{\otimes m}
+= \sum_\mu \psi^\mu \delta_\mu$ with $\psi^\mu = \prod_{y \neq y_0}
+\psi(y)^{\mu_y}$, the sum over the letter counts $\mu \in \Lambda_{m,d}$;
+since $\mu_{y_0} = m - \sum_{y \neq y_0}\mu_y$, distinct $\mu$ give
+distinct monomials in the $q - 1$ ratios. Suppose $\psi^{\otimes m} \in
+W = \Span(s_1, \dots, s_r)$ with $s_i$ stabilizer states, scaled to have
+entries in $\{0, \pm 1, \pm i\}$ (Note~0). Let $W_0$ be the $\Qi$-span of
+the $s_i$; a $\Qi$-basis of $W_0$ is a $\complex$-basis of $W$, so the
+$\Qi$-linear forms vanishing on $W_0$ span, over $\complex$, the
+annihilator of $W$. For such a form $l$,
+\begin{equation}
+    0 = l(\psi^{\otimes m}) = \sum_\mu l(\delta_\mu)\, \psi^\mu,
+\end{equation}
+with $l(\delta_\mu) \in \Qi$. A nontrivial $\Qi$-linear relation among
+distinct monomials in algebraically independent elements is impossible,
+so every $l(\delta_\mu)$ vanishes, every $\delta_\mu$ lies in $W$, and
+$\Sym_m(\complex^q) \subseteq W$. Hence $r \geq S_d(m)$; and
+$\chi(\psi^{\otimes m}) \leq S_d(m)$ because $\psi^{\otimes m} \in
+\Sym_m(\complex^q)$.
+
+For $S_d(m) \geq S(m)$: if $\Pi$ is a postselected map and $U$ a
+subspace, then $S(\Pi U) \leq S(U)$, since the images of a spanning set
+of stabilizer states are stabilizer states or zero and span $\Pi U$.
+Take $\Pi$ to be the qubit permutation that brings the first qubit of
+each of the $m$ blocks to the front, followed by the restriction of the
+remaining $(d - 1)m$ qubits to $0$. For $u \in \Sym_m(\complex^2)$ let
+$u'$ be the vector on $(\F_2^d)^m$ with $u'(x) = u(x_{1,1}, \dots,
+x_{m,1})$ when every other bit of $x$ is $0$ and $u'(x) = 0$ otherwise;
+$u'$ is block-permutation invariant, so $u' \in \Sym_m(\complex^q)$, and
+$\Pi u' = u$. So $\Sym_m(\complex^2) \subseteq \Pi\Sym_m(\complex^q)$,
+and $S(m) \leq S_d(m)$. Finally $\chi(T^{\otimes m}) \leq S(m)$ since
+$T^{\otimes m} \in \Sym_m$ (Note~2). The exponent statements follow by
+taking logarithms, with $c_\psi \leq 4(2^d - 1)c_T$ from Note~1c and
+$c_\psi = \csym$ at $d = 1$ from $\chi(\phi_z^{\otimes m}) = S(m)$.
+\end{proof}
+
+The equivalence theorem of the paper (Theorem~2.2) already records
+$\chi(\phi_z^{\otimes m}) = S(m)$ for transcendental $z$ (Note~2,
+Theorem~3); the point here is
+that this is a strengthening of the lower constant from $1/3$ to $1$
+for a set of states whose complement is countable, and that it extends
+to $d$ qubits with the same proof. For algebraic ratios the constant $3$
+is what is proved, and the next two results explain the obstacle.
+
+\begin{proposition}[direct extraction]
+\label{prop:direct}
+\begin{enumerate}
+\item For a fixed postselected map $\Pi$, fixed $k$, $j \geq 1$, and a
+fixed stabilizer state $\tau$, the set of $z \in \complex$ such that
+$\Pi(\phi_z^{\otimes k})$ is a nonzero multiple of $T^{\otimes j} \otimes
+\tau$ is finite. Hence the set of single-qubit states from which some
+postselected map extracts magic states without a catalyst is
+countable.
+\item Let $\mathcal{O}$ be the orbit of $\omega$ under the action of the
+single-qubit Clifford group on ratios, a set of twelve numbers. If
+$z^{2^j} \in \mathcal{O}$ then $\chi(T^{\otimes m}) \leq
+\chi(\phi_z^{\otimes 2^j m})$ for every $m$, so $c_T \leq 2^j c_\psi$. In
+particular the twenty-four states with $z^2 \in \mathcal{O}$ have $c_T
+\leq 2c_\psi$.
+\item If $z$ is algebraic of degree $D$ over $\Qi$, then
+$\chi(\phi_z^{\otimes m}) = S(m) \geq \chi(T^{\otimes m})$ for every $m
+\leq D - 1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Item~1. Write $\Pi(\phi_z^{\otimes k}) = \sum_{i=0}^{k} z^i v_i$ with
+$v_i = \Pi(\delta_{k,i})$ fixed vectors, and $v_0' = T^{\otimes j} \otimes
+\tau$. Let $Q$ be the orthogonal projector onto the complement of
+$\complex v_0'$. The condition $\Pi(\phi_z^{\otimes k}) \in \complex
+v_0'$ reads $Q\sum_i z^i v_i = 0$, a system of polynomial equations in
+$z$ of degree at most $k$, whose solution set is finite or all of
+$\complex$. In the second case $\Pi(\phi_z^{\otimes k}) = c(z)v_0'$ for a
+polynomial $c$. For $z \in \Qi$ the field $F_{\phi_z}$ is $\Qi$, which
+does not contain $\omega$, so Theorem~\ref{thm:field} forces $c(z) = 0$
+for the infinitely many $z \in \Qi$, hence $c \equiv 0$ and
+$\Pi(\phi_z^{\otimes k}) = 0$ for all $z$, contradicting the existence of
+a nonzero multiple. So the set is finite. There are countably many
+postselected maps up to the choices that matter (finitely many Clifford
+unitaries, Pauli operators, and stabilizer states on each number of
+qubits), countably many $k$, $j$, $\tau$, and a countable union of finite
+sets is countable.
+
+Item~2. Apply $\op{CNOT}$ from the first to the second qubit of $\phi_z
+\otimes \phi_z = \ket{00} + z\ket{01} + z\ket{10} + z^2\ket{11}$, giving
+$\ket{00} + z\ket{01} + z\ket{11} + z^2\ket{10}$, and restrict the second
+qubit to $0$: the result is $\ket{0} + z^2\ket{1} = \phi_{z^2}$. So a
+postselected map sends $\phi_z^{\otimes 2}$ to $\phi_{z^2}$, and $j$
+rounds send $\phi_z^{\otimes 2^j}$ to $\phi_{z^{2^j}}$. If $z^{2^j} \in
+\mathcal{O}$, a single-qubit Clifford maps $\phi_{z^{2^j}}$ to a
+multiple of $T$. Applying this blockwise to $\phi_z^{\otimes 2^j m}$
+gives $T^{\otimes m}$ up to a scalar, and Note~0, Lemma~1, gives the
+inequality. The orbit of $\omega$ has twelve elements: the single-qubit
+Clifford group modulo phases has order $24$ and acts on the Bloch sphere
+as the rotation group of the octahedron, and the Bloch vector of $T$,
+$(1, 1, 0)/\sqrt 2$, is an edge midpoint, with stabilizer of order $2$.
+Each element of $\mathcal{O}$ has two square roots.
+
+Item~3. By the proof of Theorem~3 of Note~2, $\phi_z^{\otimes m} \in W$
+for $W$ spanned by stabilizer states forces $\sum_k l(\delta_{m,k})z^k =
+0$ for every $\Qi$-form $l$ annihilating $W_0$; this is a polynomial of
+degree at most $m$ with coefficients in $\Qi$ vanishing at $z$, so it is
+divisible by the minimal polynomial of $z$, of degree $D > m$, and
+therefore it is zero. Hence $\Sym_m \subseteq W$ and $\chi(\phi_z^{\otimes
+m}) \geq S(m)$; the reverse inequality is $\phi_z^{\otimes m} \in
+\Sym_m$.
+\end{proof}
+
+Item~1 says that for all but countably many algebraic $z$ the magic
+state can be reached from $\phi_z^{\otimes k}$ only through a catalyst,
+as in Note~1b, and item~3 says that the Galois degree controls how far
+the generic identity $\chi(\phi_z^{\otimes m}) = S(m)$ persists; it gives
+nothing for the exponent.
+
+\begin{theorem}[universal protocols]
+\label{thm:universal}
+Let $\Pi$ be a postselected map on $k + 1$ qubits and further ancillas,
+let $j \geq 1$, let $\tau$ be a stabilizer state, and suppose that
+\begin{equation}
+    \label{eq:univ}
+    \Pi\bigl(\psi^{\otimes k} \otimes T\bigr) = c(\psi)\, T^{\otimes(j+1)}
+    \otimes \tau
+\end{equation}
+for every single-qubit vector $\psi = a\ket{0} + b\ket{1}$, with $c$ not
+identically zero. Then:
+\begin{enumerate}
+\item $c(a, b)$ is a homogeneous polynomial of degree $k$ divisible by
+$f(a, b) = ab(a^4 - b^4)$; hence $k \geq 6$, and if $k = 6$ then $c$ is a
+nonzero constant times $f$, so $c(\psi) \neq 0$ for every non-stabilizer
+$\psi$.
+\item $j \leq k - 1$. If $k = 6$ then $j \leq 4$, and $\Pi$ sends
+$(\delta_{6,1} - \delta_{6,5}) \otimes T$ to a nonzero multiple of
+$T^{\otimes(j+1)} \otimes \tau$.
+\item The same holds without a catalyst: if $\Pi(\psi^{\otimes k}) =
+c(\psi)v_0$ for all $\psi$, with $v_0$ a fixed non-stabilizer vector and
+$c \not\equiv 0$, then $f$ divides $c$ and $k \geq 6$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Expanding $\psi^{\otimes k} = \sum_i a^{k-i}b^i\delta_{k,i}$, the left
+side of~\eqref{eq:univ} is $\sum_i a^{k-i}b^i w_i$ with $w_i =
+\Pi(\delta_{k,i} \otimes T)$ fixed vectors. For every linear functional
+$\ell$ vanishing on $v_0' = T^{\otimes(j+1)} \otimes \tau$ the polynomial
+$\sum_i a^{k-i}b^i\ell(w_i)$ vanishes identically, so $\ell(w_i) = 0$ for
+all $i$; hence $w_i = c_i v_0'$ and $c(a, b) = \sum_i c_i a^{k-i}b^i$ is
+homogeneous of degree $k$. Let $s$ be a single-qubit stabilizer state.
+Then $\nullity(s^{\otimes k} \otimes T) = 1$, while $\nullity(v_0') = j + 1
+\geq 2$; by Lemma~\ref{lem:nullity}, $\Pi(s^{\otimes k} \otimes T) =
+c(s)v_0'$ cannot be a nonzero vector, so $c(s) = 0$. The six stabilizer
+states are the points $(a : b) \in \{(1 : 0), (0 : 1), (1 : \pm 1), (1 :
+\pm i)\}$ of the projective line, which are exactly the six zeros of $f$
+(Note~1b). A homogeneous form vanishing at these six points is divisible
+by the product of the six linear forms, which is $f$. So $k \geq 6$, and
+$k = 6$ forces $c = \text{const}\cdot f$, nonzero at every non-stabilizer
+$\psi$ since $f$ vanishes only at stabilizer states (Note~1b).
+
+Item~2. Some $c_i \neq 0$, so $v_0'$ is a postselected image of
+$\delta_{k,i} \otimes T$ up to a scalar, and Lemma~\ref{lem:nullity}
+gives $j + 1 = \nullity(v_0') \leq \nullity(\delta_{k,i}) + 1 \leq (k - 1)
++ 1$, using $\pm Z^{\otimes k} \in \Stab(\delta_{k,i})$. For $k = 6$,
+$c \propto f = a^5b - ab^5$ gives $c_1 = -c_5 \neq 0$ and $c_i = 0$
+otherwise, so $\Pi((\delta_{6,1} - \delta_{6,5}) \otimes T) = 2c_1 v_0'$.
+The group $\Stab(\delta_{6,1} - \delta_{6,5})$ has order $4$: a Pauli
+$\theta X^aZ^z$ fixing this vector must map its support $\Lam{6}{1} \cup
+\Lam{6}{5}$ to itself by translation by $a$, which for $0 < \abs{a} < 6$
+fails at some $e_i$ (if $\abs{a} \leq 3$ take $i \notin \supp a$, giving
+weight $\abs{a} + 1 \in \{2, 3, 4\}$; if $\abs{a} \in \{4, 5\}$ take $i \in
+\supp a$ or $i \notin \supp a$, giving weight $3$ or $6$), so $a \in \{0,
+1^6\}$; and $(-1)^{\ip{z}{x}}$ must be constant on the weight-one
+strings, so $z \in \{0, 1^6\}$; the four resulting operators do fix the
+vector up to the sign absorbed in $\theta$. So the nullity of
+$(\delta_{6,1} - \delta_{6,5}) \otimes T$ is $4 + 1 = 5$ and $j + 1 \leq
+5$.
+
+Item~3. Without a catalyst, $\Pi(s^{\otimes k})$ is a stabilizer state or
+zero, while $v_0$ is not a stabilizer state, so $c(s) = 0$ at the six
+stabilizer states and the argument of item~1 applies.
+\end{proof}
+
+Item~3 is the six-copy lower bound of~\cite{rizzo2026universal} with a
+three-line proof; item~1 shows that a catalyst does not help below six
+copies. The six-copy protocol of Note~1b has gain $j = 2$, and item~2
+leaves room for $j \in \{3, 4\}$, which would lower the constant $3$ to
+$2$ or $3/2$. Whether $(\delta_{6,1} - \delta_{6,5}) \otimes T$ can be
+sent to $T^{\otimes 4}$ or $T^{\otimes 5}$ by a postselected map is the
+exact question; by Note~2, Proposition~6, $\delta_{6,1} - \delta_{6,5}$
+has stabilizer rank at most $2$, so $\chi$ of the left side is at most
+$4$, which excludes $T^{\otimes 5}$ as soon as $\chi(T^{\otimes 5}) \geq
+5$, and the route passing through $\ccz$ loses one unit of nullity
+($\nullity(\ccz) = 3$ against $4$). Universal protocols with $k \geq 7$
+copies are allowed gains up to $k - 1$ by the nullity alone; nothing
+here constructs one.
+
+\begin{problem}
+\label{prob:lower}
+Is there a postselected map sending $(\delta_{6,1} - \delta_{6,5})
+\otimes T$ to a nonzero multiple of $T^{\otimes 4} \otimes \tau$? More
+generally, is $c_T \leq \alpha c_\psi$ with $\alpha < 3$ for every
+algebraic non-stabilizer single-qubit $\psi$? By Theorem~\ref{thm:generic}
+the transcendental case has $\alpha = 1$.
+\end{problem}
+
+\subsection{The upper constant}
+
+\begin{theorem}[nullity bounds on every preparation route]
+\label{thm:nullity-dicke}
+\begin{enumerate}
+\item For $0 < k < n$, $\nullity(\delta_{n,k}) = n - 1$ if $k \neq n/2$
+and $n - 2$ if $k = n/2$. Consequently, if a postselected map sends
+$T^{\otimes t} \otimes \tau$ to a nonzero multiple of $\delta_{n,k}
+\otimes \tau'$ for stabilizer states $\tau, \tau'$, then $t \geq n - 2$.
+\item Let $\mu \in \Lambda_{m,d}$ with $m \geq 2$ and $\mu_y \geq 1$ for
+every letter $y \in \F_2^d$. Then $\abs{\Stab(\delta_\mu)} \leq 4^d$, so
+$\nullity(\delta_\mu) \geq md - 2d$, and any postselected preparation of
+$\delta_\mu$ from $T^{\otimes t} \otimes \tau$ has $t \geq md - 2d$.
+\end{enumerate}
+In particular the constant $4$ in $\chi(\dk{n}{k}) \leq \chi(T^{\otimes
+4(n - h(n))})$ cannot be lowered below $1$ by any postselected circuit,
+and the per-copy cost of preparing the generalized Dicke basis of
+Note~1c by any postselected circuit is at least $d$, against the
+$4(2^d - 1)$ of the parity-column circuit.
+\end{theorem}
+
+\begin{proof}
+Item~1. A Pauli $\theta X^aZ^z$ fixes $\delta_{n,k}$ only if translation
+by $a$ maps $\Lam{n}{k}$ onto itself and $(-1)^{\ip{z}{x}}$ is constant
+on $\Lam{n}{k}$. If $0 < \abs{a} < n$, pick $i \in \supp a$ and $i'
+\notin \supp a$ and a string $x \in \Lam{n}{k}$ containing exactly one of
+$i, i'$; then $\abs{x + a}$ differs from $\abs{x' + a}$ for the string
+$x'$ with $i, i'$ exchanged, while both would have to equal $k$; so $a
+\in \{0, 1^n\}$, and $a = 1^n$ maps $\Lam{n}{k}$ to $\Lam{n}{n-k}$,
+admissible only for $k = n/2$. The parity $\ip{z}{x}$ is constant on
+$\Lam{n}{k}$ only if $z_i = z_{i'}$ for all $i, i'$ (exchange two
+coordinates with different bits of $x$), so $z \in \{0, 1^n\}$. Both
+remaining choices do fix $\delta_{n,k}$ up to a sign. So the order is $2$
+or $4$. Lemma~\ref{lem:nullity} and $\nullity(T^{\otimes t} \otimes
+\tau) = t$ give $t \geq \nullity(\delta_{n,k} \otimes \tau') \geq n - 2$.
+
+Item~2. Let $\theta X^aZ^z \in \Stab(\delta_\mu)$, with blocks $a = (a_1,
+\dots, a_m)$ and $z = (z_1, \dots, z_m)$. Translation by $a$ must map
+$L_\mu$ to itself. Suppose $a_j \neq a_{j'}$ for two blocks. Choose $x
+\in L_\mu$ with $x_j = y$, $x_{j'} = y'$ for two distinct letters (every
+letter is present), and let $x'$ be $x$ with blocks $j, j'$ exchanged.
+The letter multisets of $x + a$ and $x' + a$ agree outside the two blocks
+and are $\{y + a_j, y' + a_{j'}\}$ and $\{y' + a_j, y + a_{j'}\}$ there;
+both must equal $\mu$, so the two pairs coincide as multisets, which
+forces $a_j = a_{j'}$ since $y \neq y'$. So $a = (\alpha, \dots,
+\alpha)$ for a letter $\alpha$, at most $2^d$ choices. The phase
+$(-1)^{\ip{z}{x}}$ must be constant on $L_\mu$; exchanging two blocks
+holding $y \neq y'$ changes $\ip{z}{x}$ by $\ip{z_j + z_{j'}}{y + y'}$, so
+$\ip{z_j + z_{j'}}{y + y'} = 0$ for all present $y, y'$, and the
+differences $y + y'$ span $\F_2^d$ because all letters are present; so
+$z_j = z_{j'}$ for all $j, j'$, at most $2^d$ choices. Hence
+$\abs{\Stab(\delta_\mu)} \leq 4^d$ and $\nullity(\delta_\mu) \geq md -
+2d$; the bound on $t$ follows as in item~1.
+\end{proof}
+
+The nullity of $\delta_{n,k}$ is also the reason the parity-column
+circuit cannot be replaced by a cheaper Pauli-measurement scheme: the
+only Pauli symmetries of a layer are $Z^{\otimes n}$ and, at the middle
+layer, $X^{\otimes n}$, so Pauli projectors alone separate weight
+classes modulo $2$ and nothing finer.
+
+\begin{proposition}[the number of statistics]
+\label{prop:statistics}
+Let $g_1, \dots, g_s \colon \F_2^d \to \integer$ and consider the
+statistics $P_i(x) = \sum_{j \leq m} g_i(x_j)$ on $x \in (\F_2^d)^m$,
+which depend only on the letter count $\mu(x)$. If the map $\mu \mapsto
+(P_i)_{i \leq s}$ is injective on $\Lambda_{m,d}$ for all sufficiently
+large $m$, then $s \geq 2^d - 1$.
+\end{proposition}
+
+\begin{proof}
+The map is the restriction of the $\integer$-linear map $L \colon
+\integer^{\F_2^d} \to \integer^s$, $L(\mu)_i = \sum_y \mu_y g_i(y)$. If
+the $s + 1$ functions $1, g_1, \dots, g_s$ do not span the rational
+functions on $\F_2^d$, a space of dimension $2^d$, there is a nonzero
+rational $\nu$ with $\sum_y \nu_y = 0$ and $L\nu = 0$; scale it to be an
+integer vector. For $m \geq \sum_y \abs{\nu_y}$ choose $\mu \in
+\Lambda_{m,d}$ with $\mu_y \geq \abs{\nu_y}$ for all $y$; then $\mu + \nu
+\in \Lambda_{m,d}$ differs from $\mu$ and has the same statistics. So
+injectivity for large $m$ forces the $s + 1$ functions to span, and $s +
+1 \geq 2^d$.
+\end{proof}
+
+The parity columns realize this bound with $g_U = \pi_U$ (Note~1c,
+Lemma~6). Nonadditive statistics, which depend on several blocks
+jointly, are not covered; no cheap ones are known.
+
+\begin{proposition}[the cheapest basis]
+\label{prop:Sd}
+$S_d(a + b) \leq S_d(a)S_d(b)$, so $c_{\mathrm{sym},d} = \lim_m m^{-1}
+\log_2 S_d(m)$ exists and equals the infimum. Every $d$-qubit $\psi$ has
+$c_\psi \leq c_{\mathrm{sym},d}$, with equality for the $\psi$ of
+Theorem~\ref{thm:generic}, and
+\begin{equation}
+    \label{eq:csymd}
+    c_T \leq \csym \leq c_{\mathrm{sym},d} \leq 4(2^d - 1)c_T .
+\end{equation}
+Every basis $B$ of $\Sym_m(\complex^q)$ contains an element of
+stabilizer rank at least $S_d(m)/\binom{m + q - 1}{q - 1} \geq
+\chi(T^{\otimes m})/\binom{m + q - 1}{q - 1}$.
+\end{proposition}
+
+\begin{proof}
+A block-permutation-invariant function on $a + b$ blocks is invariant
+under $S_a \times S_b$, hence lies in $\Sym_a(\complex^q) \otimes
+\Sym_b(\complex^q)$, which the $S_d(a)S_d(b)$ products of spanning
+stabilizer states span; Fekete's lemma gives the limit. The inequality
+$c_\psi \leq c_{\mathrm{sym},d}$ is $\psi^{\otimes m} \in
+\Sym_m(\complex^q)$; the equality case and $\csym \leq c_{\mathrm{sym},d}$
+are Theorem~\ref{thm:generic}; the last inequality
+of~\eqref{eq:csymd} is item~3 of Theorem~2 of Note~1c applied to a
+generic $\psi$. For a basis $B$, $S_d(m) \leq \sum_{b \in B}\chi(b)
+\leq \abs{B}\max_b \chi(b)$ by subadditivity, and $\abs{B} = \binom{m + q
+- 1}{q - 1}$.
+\end{proof}
+
+Thus a ``cheaper basis of the symmetric subspace'' is not a route to a
+better constant independent of $S_d(m)$: any basis whose elements all
+have rank $2^{o(m)}$ would give $c_{\mathrm{sym},d} = 0$, hence $c_T =
+0$. The affine-hull refinement of Note~1c, $c_\psi \leq 4(2^{d'} -
+1)c_T$ when $\supp(C\psi)$ lies in a flat of dimension $d'$ for some
+Clifford $C$, is the only structural improvement available from the
+parity-column circuit, since isolating a non-affine letter alphabet $Y$
+costs an AND circuit per block.
+
+\subsection{The number of qubits growing with the number of copies}
+
+\begin{theorem}[growing $d$]
+\label{thm:growing}
+Let $t(N) = \log_2 \chi(T^{\otimes N})$, so that $t$ is nondecreasing,
+subadditive, and $t(N)/N \to c_T$. For every $m \geq 1$, every $d \geq
+1$, and every non-stabilizer $\psi$ on $d$ qubits,
+\begin{equation}
+    \label{eq:growing}
+    t(\floor{m/3}) - 1 \leq \log_2 \chi(\psi^{\otimes m}) \leq
+    \min\Bigl\{ dm,\ (2^d - 1)\log_2(m + 1) + t\bigl(4(2^d - 1)(m -
+    h(m))\bigr) \Bigr\}.
+\end{equation}
+The lower bound does not depend on $d$; in particular for any sequence
+$\psi_m$ of non-stabilizer states on $d_m$ qubits, with $d_m$ arbitrary,
+$\chi(\psi_m^{\otimes m}) \geq \chi(T^{\otimes\floor{m/3}})/2 =
+\Omega(m^2/\log^2 m)$. The second term of the upper bound is below the
+dimension bound $dm$ for all large $m$ if $4(2^d - 1)c_T < d$, and above
+it for all large $m$ if $4(2^d - 1)c_T > d$; if $c_T \geq 1/4$ the first
+case never occurs, and if $c_T > 0$ it occurs only for $d \leq d_0(c_T)$,
+where $d_0$ is the largest $d$ with $4(2^d - 1)c_T < d$. If $c_T = 0$ and
+$d = d_m$ varies with $m$, the second term is at most
+$(2^{d_m} - 1)\bigl(\log_2(m + 1) + 4m\,\epsilon(4(2^{d_m} - 1)m)\bigr)$
+with $\epsilon(N) = t(N)/N \to 0$.
+\end{theorem}
+
+\begin{proof}
+Both inequalities of~\eqref{eq:growing} are finite statements: the lower
+one is Theorem~4 of Note~1c, whose proof never uses a bound on $d$ (the
+reduction lemma produces a single-qubit non-stabilizer state from any
+non-stabilizer $\psi$, and the six-copy argument acts on that state);
+the upper one is item~3 of Theorem~2 of Note~1c together with
+$\chi(\psi^{\otimes m}) \leq 2^{dm}$. For the comparison with $dm$,
+divide by $m$: the second term is $(2^d - 1)m^{-1}\log_2(m + 1) +
+4(2^d - 1)(1 - h(m)/m)\,t(N)/N$ with $N = 4(2^d - 1)(m - h(m)) \to
+\infty$, whose limit is $4(2^d - 1)c_T$. If $4(2^d - 1)c_T < d$ the
+term is eventually below $dm$, and if $4(2^d - 1)c_T > d$ it is
+eventually above. Since $4(2^d - 1)
+\geq 4d$ for $d \geq 1$, the condition fails for every $d$ when $c_T \geq
+1/4$, and when $0 < c_T < 1/4$ it fails for all large $d$ since $4(2^d -
+1)c_T/d \to \infty$. The last statement is the same expansion with $t(N)
+= \epsilon(N)N$.
+\end{proof}
+
+With the record $c_T \leq 0.3963$ of~\cite{qassim2021improved} the upper
+half is not known to be informative against the dimension bound for any
+$d$, including $d = 1$, where it reads $c_\psi \leq 4c_T$ against the
+trivial $c_\psi \leq \csym \leq 1/2$; its content is the relation
+between the two unknown exponents, and this content survives for
+growing $d$ only in the regime stated.
+
+\subsection{Mixed tensor products}
+
+For a sequence $\psi_1, \psi_2, \dots$ of single-qubit vectors write
+$\Psi_m = \psi_1 \otimes \cdots \otimes \psi_m$. The paper's lower bound
+is for identical factors, and the question is whether $\chi(\Psi_m) \geq
+\chi(T^{\otimes\floor{m/3}})/2$ for every sequence of non-stabilizer
+factors. The reduction lemma of Note~1c does not apply: it reduces one
+$d$-qubit state to one single-qubit state, and the six-copy
+concentration of Note~1b needs six copies of the same state. The
+following theorem records what is proved.
+
+\begin{theorem}[mixed products]
+\label{thm:mixed}
+\begin{enumerate}
+\item If $z_1, \dots, z_m$ are algebraically independent over $\Qi$,
+then $\chi(\phi_{z_1} \otimes \cdots \otimes \phi_{z_m}) = 2^m$, the
+largest possible value.
+\item Let the factors take values in a set of $s$ non-stabilizer
+single-qubit vectors. Then for every $m$
+\begin{equation}
+    \label{eq:alphabet}
+    \chi(\Psi_m) \geq \frac{1}{2}\chi\bigl(T^{\otimes\floor{m/(3s)}}\bigr),
+    \qquad
+    \limsup_{m \to \infty} \frac{\log_2\chi(\Psi_m)}{m} \leq 4c_T,
+\end{equation}
+so every limit point $c$ of $m^{-1}\log_2\chi(\Psi_m)$ satisfies
+$c_T/(3s) \leq c \leq 4c_T$.
+\item There is no universal protocol for mixed products: if a
+postselected map $\Pi$ satisfies $\Pi(\phi_{z_1} \otimes \cdots \otimes
+\phi_{z_k}) = c(z)v_0$ for all $(z_1, \dots, z_k) \in \complex^k$, with
+$v_0$ a fixed non-stabilizer vector, then $c \equiv 0$; and the same
+holds with a catalyst, $\Pi(\phi_{z_1} \otimes \cdots \otimes \phi_{z_k}
+\otimes T) = c(z)\,T^{\otimes(j+1)} \otimes \tau$ with $j \geq 1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item~1. The vector is $\sum_x z^x\ket{x}$ with $z^x = \prod_{j : x_j =
+1}z_j$, and the $2^m$ monomials $z^x$ are distinct. If it lies in $W =
+\Span(s_1, \dots, s_r)$, then as in the proof of
+Theorem~\ref{thm:generic} every $\Qi$-form $l$ annihilating $W_0$
+satisfies $\sum_x l(\ket{x})z^x = 0$, hence $l(\ket{x}) = 0$ for all
+$x$, so $W$ contains every basis vector and $r \geq 2^m$.
+
+Item~2. Some value $\chi$ occurs at least $\ceil{m/s}$ times among the
+first $m$ factors; restricting the other qubits to basis values at which
+their factors are nonzero (a postselected map, Note~0) leaves
+$\chi^{\otimes\ceil{m/s}}$ up to a scalar, and Theorem~3 of Note~1b gives
+$\chi(\Psi_m) \geq \chi(\chi^{\otimes\ceil{m/s}}) \geq
+\chi(T^{\otimes\floor{m/(3s)}})/2$. For the upper bound, a qubit
+permutation groups the factors as $\chi_1^{\otimes m_1} \otimes \cdots
+\otimes \chi_s^{\otimes m_s}$ with $\sum m_i = m$, and Note~1 gives
+$\chi(\Psi_m) \leq \prod_i (m_i + 1)\chi(T^{\otimes 4m_i})$. Fix
+$\epsilon > 0$ and $N_0$ with $t(N) \leq (c_T + \epsilon)N$ for $N \geq
+N_0$, and use $t(N) \leq N$ otherwise; then $\log_2\chi(\Psi_m) \leq
+s\log_2(m + 1) + 4(c_T + \epsilon)m + 4sN_0$, and dividing by $m$ gives
+the limsup bound.
+
+Item~3. Expanding, $\Pi(\phi_{z_1} \otimes \cdots \otimes \phi_{z_k}) =
+\sum_x z^x\,\Pi(\ket{x})$, and as the $2^k$ monomials are linearly
+independent functions of $z$, each $\Pi(\ket{x})$ must be a multiple of
+$v_0$. But $\Pi(\ket{x})$ is a stabilizer state or zero and $v_0$ is not
+a stabilizer state, so $\Pi(\ket{x}) = 0$ for all $x$ and $c \equiv 0$.
+With a catalyst, $\Pi(\ket{x} \otimes T)$ has nullity at most $1$ by
+Lemma~\ref{lem:nullity}, while $T^{\otimes(j+1)} \otimes \tau$ has
+nullity $j + 1 \geq 2$, so again every $\Pi(\ket{x} \otimes T)$
+vanishes.
+\end{proof}
+
+Item~3 is the precise reason the identical-copy structure is essential:
+in $\psi^{\otimes k}$ the $2^k$ monomials collapse to the $k + 1$ layer
+coefficients $a^{k-i}b^i$, and the protocol only has to control $k + 1$
+vectors $\Pi(\delta_{k,i} \otimes T)$, which Theorem~\ref{thm:universal}
+shows is possible from $k = 6$. For mixed products a lower bound would
+need a map chosen in dependence on the sequence, or an argument of a
+different kind; item~1 shows that for generic sequences no such argument
+is needed, and that no upper bound in terms of $T$ holds for mixed
+products.
+
+\begin{problem}
+Is $\chi(\psi_1 \otimes \cdots \otimes \psi_m) \geq
+\chi(T^{\otimes\floor{cm}})/C$ for some $c, C > 0$ and every sequence of
+non-stabilizer single-qubit vectors? Theorem~\ref{thm:mixed} proves it
+for sequences over a finite alphabet and for generic sequences, and
+rules out a universal postselected protocol.
+\end{problem}
+
+\section{The exact transfer: three magic states per Toffoli, and the
+layer indicator}
+\label{sec:toffoli}
+
+Theorem~1 of Note~1 gives $\chi(\dk{n}{k}) \leq \chi(T^{\otimes 4(n -
+h(n))})$ with four magic states per postselected Toffoli. Two ways to
+lower the count are examined: a postselected Toffoli consuming three
+magic states, and a circuit that isolates one layer with fewer Toffoli
+gates than the $n - h(n)$ needed to compute every digit of the weight.
+Here $\ccz = \sum_x (-1)^{x_1x_2x_3}\ket{x}$ is the CCZ state of
+Note~1b.
+
+\begin{proposition}[Toffoli gadgets and CCZ states]
+\label{prop:gadget}
+The following are equivalent for an integer $t$.
+\begin{enumerate}
+\item[(i)] There is a postselected map consuming $t$ copies of $T$ that
+sends $\psi \otimes T^{\otimes t}$ to a nonzero multiple of
+$(\op{Toffoli}\,\psi) \otimes \tau$ for every three-qubit $\psi$, with
+$\tau$ a fixed stabilizer state.
+\item[(ii)] There is a postselected map sending $T^{\otimes t} \otimes
+\tau_0$ to a nonzero multiple of $\ccz \otimes \tau_1$, with $\tau_0,
+\tau_1$ stabilizer states.
+\end{enumerate}
+If they hold, then $\chi(\dk{n}{k}) \leq \chi(T^{\otimes t(n - h(n))})$
+for all $n, k$, and the constants $4$ in $\csym \leq 4c_T$ and in
+$c_\psi \leq 4(2^d - 1)c_T$ become $t$.
+\end{proposition}
+
+\begin{proof}
+(i) implies (ii): apply the gadget to $\psi = \ket{+}^{\otimes 3}$,
+whose Toffoli image is $\sum_{x_1, x_2}\ket{x_1, x_2, x_1x_2}$ up to a
+scalar, which equals $H_3\ccz/\sqrt 2$ (Note~1b, Lemma~5), and $H_3$ is
+Clifford. (ii) implies (i): given $\ccz$ on a resource register $r_1r_2r_3$
+and $\psi$ on $a_1a_2a_3$, apply $\op{CNOT}(a_i, r_i)$ for $i = 1, 2, 3$
+and restrict $r_1r_2r_3$ to $000$. Writing $\ccz = \sum_y
+(-1)^{y_1y_2y_3}\ket{y}$, the CNOTs send $\ket{x}\ket{y}$ to
+$\ket{x}\ket{y + x}$, and the restriction keeps $y = x$, leaving $\sum_x
+\psi(x)(-1)^{x_1x_2x_3}\ket{x} = \op{CCZ}\,\psi$; the Toffoli gate is
+$H_3\,\op{CCZ}\,H_3$. Composing with the map of (ii) gives (i). The
+consequences follow by replacing Lemma~6 of Note~1 in the proofs of
+Note~1, Theorem~1, Note~2, Corollary~8, and Note~1c, Theorem~2.
+\end{proof}
+
+\begin{proposition}[what the monotones say]
+\label{prop:extent}
+\begin{enumerate}
+\item $\nullity(\ccz) = 3$; hence a postselected map as in
+Proposition~\ref{prop:gadget}(ii) needs $t \geq 3$, and $t = 3$ is not
+excluded by the nullity.
+\item Let $\extent$ be the stabilizer extent of~\cite{bravyi2019simulation},
+$\extent(\psi) = \min\{\norm{c}_1^2 : \psi = \sum_\alpha c_\alpha
+\phi_\alpha\}$ over decompositions into unit stabilizer states, defined
+for unit vectors. If $\Pi$ is a postselected map, $\psi$ a unit vector,
+and $p = \norm{\Pi\psi}^2 > 0$, then
+\begin{equation}
+    \label{eq:extent}
+    \extent\bigl(\Pi\psi/\sqrt p\bigr) \leq \extent(\psi)/p .
+\end{equation}
+Consequently a map as in (ii) with $t = 3$ must have $p \leq
+\extent(T)^3/\extent(\ccz) = (9/16)\sec^6(\pi/8) = 0.9045\ldots$; the
+bound $t \geq 3.63$ recorded in~\cite{beverland2020lower} is the case $p =
+1$ and does not apply to a single accepted branch.
+\item The amplitude field gives no obstruction: $F_{T^{\otimes 3}} =
+\rational(\omega) \supseteq \Qi = F_{\ccz}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Item~1. A Pauli $\theta X^aZ^z$ fixes $\ccz$ only if $(-1)^{(x + a)_1(x +
+a)_2(x + a)_3} = \theta(-1)^{\ip{z}{x} + x_1x_2x_3}$ for all $x$. The
+difference $(x + a)_1(x + a)_2(x + a)_3 - x_1x_2x_3$ is, for $a \neq
+0$, a polynomial of degree exactly $2$ over $\F_2$ (for $a = e_1$ it is
+$x_2x_3$, and in general it contains the monomial $x_ix_j$ for $\{i, j\}$
+the complement of some $l \in \supp a$), while $\ip{z}{x}$ plus a
+constant has degree at most $1$; so $a = 0$, and then $z = 0$. Hence
+$\Stab(\ccz)$ is trivial, $\nullity(\ccz) = 3$, and Lemma~\ref{lem:nullity}
+gives $3 \leq \nullity(T^{\otimes t} \otimes \tau_0) = t$.
+
+Item~2. Let $\psi = \sum_\alpha c_\alpha\phi_\alpha$ attain
+$\extent(\psi)$. Each factor of $\Pi$ maps a unit stabilizer state to a
+scalar multiple of a unit stabilizer state with scalar of modulus at
+most $1$: Clifford unitaries and tensoring with unit stabilizer states
+are isometries, Pauli projectors have norm $1$, and a restriction is a
+projector followed by the removal of a unit factor. So $\Pi\phi_\alpha =
+\lambda_\alpha\phi'_\alpha$ with $\abs{\lambda_\alpha} \leq 1$, and
+$\Pi\psi/\sqrt p = \sum_\alpha (c_\alpha\lambda_\alpha/\sqrt p)
+\phi'_\alpha$, whence $\extent(\Pi\psi/\sqrt p) \leq (\sum_\alpha
+\abs{c_\alpha})^2/p$. For the consequence, $\extent(T) = \sec^2(\pi/8)$
+and $\extent(\ccz) = 16/9$, and $\extent(T^{\otimes 3}) = \extent(T)^3$
+by the multiplicativity of the extent for products of states on at most
+three qubits~\cite{bravyi2019simulation}; tensoring with $\tau_0$ and
+$\tau_1$ changes neither side.
+
+Item~3 is Theorem~\ref{thm:field}.
+\end{proof}
+
+The question of a three-$T$ postselected Toffoli is therefore open in
+the exact postselected model: the two monotones that give lower bounds
+in the deterministic model (nullity and extent) permit it, the field
+argument is silent, and no construction is known; the four-$T$ gadget
+of~\cite{bravyi2016improved} and Note~1 is the best available. A search
+of the literature found no statement about postselected Toffoli gadgets
+with three magic states; the lower bounds in print~\cite{beverland2020lower}
+concern deterministic protocols, where the extent bound gives $4$.
+
+\begin{problem}
+\label{prob:three}
+Does a postselected map send $T^{\otimes 3} \otimes \tau_0$ to a
+nonzero multiple of $\ccz \otimes \tau_1$? A positive answer gives
+$\chi(\dk{n}{k}) \leq \chi(T^{\otimes 3(n - h(n))})$ and lowers the
+constant $4$ to $3$ throughout the paper.
+\end{problem}
+
+\subsection{The layer indicator against all digits}
+
+The circuit of Note~1 computes all $\ceil{\log_2(n + 1)}$ digits of
+$\abs{x}$ with $n - h(n)$ Toffoli gates and then postselects them. For
+the transfer only the indicator $E^n_k(x) = [\abs{x} = k]$ is needed.
+Two cost models must be separated. In the deterministic model a circuit
+of CNOT, NOT, and Toffoli gates computes a Boolean function into a
+wire, and the Toffoli count is the multiplicative complexity
+$c_\wedge$ of~\cite{boyar2008tight}. In the postselected model, fresh
+wires may be initialized to $\ket{+} = \ket{0} + \ket{1}$, which
+supplies a uniform superposition over witness bits, and any wire may be
+projected to a basis value; the accepted branch of such a circuit on
+input $\sum_x\ket{x}$ is $\sum_x N(x)\ket{x} \otimes (\text{fixed})$ after
+garbage erasure, where $N(x)$ is the number of witness assignments
+accepted on input $x$, so the circuit isolates the layer exactly when
+$N$ is a nonzero constant on $\Lam{n}{k}$ and zero off it.
+
+\begin{theorem}[the indicator is not cheaper in the deterministic model]
+\label{thm:indicator}
+For $0 < k < n$,
+\begin{equation}
+    \label{eq:bp}
+    c_\wedge(E^n_k) \geq \max\bigl\{k - 1,\ n - k - 1,\ 2^{\floor{\log_2 n}}
+    - 2\bigr\} \geq \frac{n + 1}{2} - 2,
+\end{equation}
+and for $n = 2^r - 1$ and $k = 2^{r-1}$, $c_\wedge(E^n_k) = n - 1 > n - r =
+c_\wedge(\text{all digits of } \abs{x})$. In the postselected model, the
+least number $\tau_{\mathrm{post}}(n, k)$ of magic states consumed by any
+postselected Clifford circuit that isolates $\Lam{n}{k}$ satisfies
+\begin{equation}
+    \label{eq:taupost}
+    n - 2 \leq \tau_{\mathrm{post}}(n, k) \leq 4(n - h(n)) .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The lower bound~\eqref{eq:bp} is the degree lower bound
+of~\cite{boyar2008tight}, applied to the $\F_2$-expansion $E^n_k =
+\bigoplus_{i \geq k}\binom{i}{k}\Sigma^n_i$ and to its complement $E^n_{n-k}$,
+and $2^{\floor{\log_2 n}} \geq (n + 1)/2$. The exact value $n - 1$ at $n
+= 2^r - 1$, $k = 2^{r-1}$ is proved in the same paper from the Hamming
+weight circuit and the degree bound, and the multiplicative complexity
+of the Hamming weight is $n - h(n) = n - r$ there. The
+upper bound in~\eqref{eq:taupost} is Note~1, and the lower bound is
+Theorem~\ref{thm:nullity-dicke}, since a circuit isolating the layer is
+a postselected map producing $\delta_{n,k}$ up to a stabilizer factor.
+\end{proof}
+
+So in the deterministic model the indicator of the middle layer costs
+more AND gates than all digits together, by $r - 1$ at $n = 2^r - 1$, and
+the saving sought cannot come from computing less. In the postselected
+model the relevant quantity is a nondeterministic AND complexity with a
+uniform witness count, for which the only lower bound available is the
+nullity bound $n - 2$, a factor of about $4$ below the circuit of
+Note~1. No verifier with fewer than $n - h(n)$ Toffoli gates is known;
+the natural witnesses (the digits of the weight, or the carries of the
+adder tree) are as expensive to check as to compute.
+
+\begin{problem}
+Determine $\lim_n \tau_{\mathrm{post}}(n, \floor{n/2})/n \in [1, 4]$.
+\end{problem}
+
+\section{The layer constants}
+\label{sec:layers}
+
+Note~6d proves that $c^{*}_k = \lim_n \chi(\dk{n}{k})/\binom{n}{k}$ exists,
+equals $\inf_H \chi(H)/\abs{E(H)}$ over $k$-uniform hypergraphs, satisfies
+$c^{*}_{k_1 + k_2} \leq c^{*}_{k_1}c^{*}_{k_2}$, and decays like
+$2^{-\gamma k + O(\log k)}$ with $\gamma = \log_2(2 + \sqrt 2) - 1/2 =
+1.2716\ldots$ by the spanning bound $\chi(\dk{s}{k}) \leq S(6)^{s/6} =
+2^{s/2}$.
+
+\subsection{The decay exponent}
+
+\begin{theorem}[decay exponent]
+\label{thm:decay}
+\begin{enumerate}
+\item If $c^{*}_{k_0} = 0$ then $c^{*}_k = 0$ for every $k \geq k_0$. So
+$\{k : c^{*}_k > 0\}$ is either all of $\{1, 2, \dots\}$ or an initial
+segment $\{1, \dots, K\}$ with $K \geq 1$.
+\item The limit $\rho = \lim_{k \to \infty}(-\log_2 c^{*}_k)/k$ exists
+in $(0, \infty]$, equals $\sup_k (-\log_2 c^{*}_k)/k$, and is finite if
+and only if $c^{*}_k > 0$ for every $k$. Moreover $\rho \geq \gamma$.
+\item The best decay obtainable from the sequence $S(m)$ alone is
+$\gamma$: for every $\beta \geq \inf_m m^{-1}\log_2 S(m) = \csym$ one has
+$c^{*}_k \leq 2^{-\gamma(\beta)k + O(\log k)}$ with $\gamma(\beta) =
+\max_{\sigma > 1}(\sigma H(1/\sigma) - \beta\sigma)$, attained at
+$\sigma/(\sigma - 1) = 2^\beta$, and $\gamma(1/2) = \gamma$; a verified
+value $S(m) < 2^{m/2}$ for some $m$ would raise the exponent to
+$\gamma(\beta)$ with $\beta = m^{-1}\log_2 S(m) < 1/2$, and $\rho \geq
+\gamma(\csym)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item~1 is the product inequality with $c^{*}_j \leq 1$: $c^{*}_{k_0 + j}
+\leq c^{*}_{k_0}c^{*}_j = 0$. Item~2: $f(k) = -\log_2 c^{*}_k \in (0,
+\infty]$ is superadditive, $f(k_1 + k_2) \geq f(k_1) + f(k_2)$, by the
+product inequality; if all values are finite, Fekete's lemma applied to
+$-f$ gives $\lim f(k)/k = \sup f(k)/k$, and the limit is at least
+$f(2)/2 = -\log_2 c^{*}_2/2 \geq \log_2(16/3)/2 > 0$; if some $f(k_0) =
+\infty$ then $f(k) = \infty$ for $k \geq k_0$ by item~1 and both sides
+are $\infty$. The bound $\rho \geq \gamma$ is $c^{*}_k \leq 2^{-\gamma k
++ O(\log k)}$ from Note~6d. Item~3 repeats the computation of Note~6d
+with $2^{s/2}$ replaced by $2^{\beta s}$: $\log_2(2^{\beta s}/\binom{s}{k})
+\leq -k(\sigma H(1/\sigma) - \beta\sigma) + \log_2(s + 1)$ at $s = \sigma
+k$, and the derivative of $\sigma H(1/\sigma) - \beta\sigma$ in $\sigma$
+is $\log_2(\sigma/(\sigma - 1)) - \beta$, which decreases from $+\infty$
+to $-\beta$, so the maximum is at $\sigma/(\sigma - 1) = 2^\beta$. Since
+$\csym = \inf_m m^{-1}\log_2 S(m)$ (Note~2) and $\chi(\dk{s}{k}) \leq
+S(m)^{s/m}$ for $m \mid s$, every $\beta > \csym$ is admissible, and
+$\gamma(\beta)$ is continuous, which gives $\rho \geq \gamma(\csym)$.
+\end{proof}
+
+Item~1 settles one direction of the question left open in Note~6d,
+Problem~4, whether positivity at one layer implies positivity at
+another: non-positivity propagates upward, so positivity propagates
+downward. In particular $c^{*}_3 > 0$ would imply $c^{*}_2 > 0$, that
+is, the quadratic conjecture for the second layer.
+
+\subsection{The best bound at each $k$}
+
+The ingredients available for an upper bound on $c^{*}_k$ are finite
+hypergraphs $H$ with a bound on $\chi(H)$: the complete layers
+$K^{(k)}_s$ for $s \leq 8$ with the values of Note~5 (using the upper
+bounds $6$ at $(7,2)$, $(8,2)$, $(8,3)$), the sixteen-edge tile of
+Note~6 (ratio $3/16$ at $k = 2$), the thirty-six-edge tile of Note~6d
+(ratio $1/12$ at $k = 3$), the complete layers $K^{(k)}_s$ for every $s$
+with $\chi(\dk{s}{k}) \leq \bar S(s)$, where $\bar S(s) = \min\prod_i
+S(m_i)$ over partitions $s = \sum_i m_i$ with all $m_i \leq 6$ (Note~2,
+Proposition~4, with the values $S(1), \dots, S(6) = 2, 3, 4, 5, 6, 8$),
+and products $H_1 * H_2$ of hypergraphs at layers $k_1 + k_2 = k$, whose
+ratio is the product of the ratios. Let $b(k)$ be the minimum ratio over
+all hypergraphs built from these atoms by products; since the ratio is
+multiplicative, $b(k) = \min\{\text{atom ratios at } k,\ \min_{0 < j <
+k} b(j)b(k - j)\}$.
+
+\begin{theorem}[the table]
+\label{thm:table}
+With the ingredients above, for $1 \leq k \leq 62$,
+\begin{equation}
+    \label{eq:bk}
+    b(k) = \begin{cases}
+        1/2 & k = 1, \\
+        (3/16)^{k/2} & k \text{ even}, \\
+        (1/12)(3/16)^{(k-3)/2} & k \geq 3 \text{ odd},
+    \end{cases}
+\end{equation}
+realized by products of the sixteen-edge tile and, for odd $k$, one
+thirty-six-edge tile; the spanning ingredients do not contribute. From
+$k = 63$ on, $b(k)$ is the spanning bound $\min_s \bar S(s)/\binom{s}{k}$
+or a product involving it, with the minimizing $s$ near $(2 + \sqrt 2)k$
+(for example $s = 216$ at $k = 63$ and $k = 64$, $s = 342$ at $k = 100$,
+$s = 684$ at $k = 200$); the exponent $-\log_2 b(k)/k$ is $1.2075$ for
+even $k \leq 62$, $1.2070$ at $k = 63$, $1.2276$ at $k = 100$, $1.2471$
+at $k = 200$, $1.2542$ at $k = 300$, and tends to $\gamma = 1.2716$.
+Table~\ref{tab:bk} lists $b(k)$ for $k \leq 20$.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}rllr@{}}
+\toprule
+$k$ & $b(k)$ & realized by & spanning alone \\
+\midrule
+1 & $1/2$ & $W$ theorem (exact) & $1.2$ \\
+2 & $3/16 = 0.1875$ & tile$_{16}$ & $0.533$ \\
+3 & $1/12 = 0.0833$ & tile$_{36}$ & $0.291$ \\
+4 & $9/256 = 0.0352$ & tile$_{16}^2$ & $0.129$ \\
+5 & $1/64 = 0.0156$ & tile$_{16}\,$tile$_{36}$ & $0.0598$ \\
+6 & $27/4096 = 6.59\times 10^{-3}$ & tile$_{16}^3$ & $0.0276$ \\
+7 & $3/1024 = 2.93\times 10^{-3}$ & tile$_{16}^2\,$tile$_{36}$ & $0.0118$ \\
+8 & $81/65536 = 1.24\times 10^{-3}$ & tile$_{16}^4$ & $5.57\times 10^{-3}$ \\
+9 & $5.49\times 10^{-4}$ & tile$_{16}^3\,$tile$_{36}$ & $2.29\times 10^{-3}$ \\
+10 & $2.32\times 10^{-4}$ & tile$_{16}^5$ & $1.03\times 10^{-3}$ \\
+11 & $1.03\times 10^{-4}$ & tile$_{16}^4\,$tile$_{36}$ & $4.36\times 10^{-4}$ \\
+12 & $4.35\times 10^{-5}$ & tile$_{16}^6$ & $1.90\times 10^{-4}$ \\
+13 & $1.93\times 10^{-5}$ & tile$_{16}^5\,$tile$_{36}$ & $8.22\times 10^{-5}$ \\
+14 & $8.15\times 10^{-6}$ & tile$_{16}^7$ & $3.48\times 10^{-5}$ \\
+15 & $3.62\times 10^{-6}$ & tile$_{16}^6\,$tile$_{36}$ & $1.53\times 10^{-5}$ \\
+16 & $1.53\times 10^{-6}$ & tile$_{16}^8$ & $6.36\times 10^{-6}$ \\
+17 & $6.79\times 10^{-7}$ & tile$_{16}^7\,$tile$_{36}$ & $2.77\times 10^{-6}$ \\
+18 & $2.86\times 10^{-7}$ & tile$_{16}^9$ & $1.16\times 10^{-6}$ \\
+19 & $1.27\times 10^{-7}$ & tile$_{16}^8\,$tile$_{36}$ & $4.96\times 10^{-7}$ \\
+20 & $5.37\times 10^{-8}$ & tile$_{16}^{10}$ & $2.11\times 10^{-7}$ \\
+\bottomrule
+\end{tabular}
+\caption{Best upper bound $b(k)$ on $c^{*}_k$ from the known
+ingredients, and the spanning bound $\min_s \bar S(s)/\binom{s}{k}$
+alone. The exact value $c^{*}_1 = 1/2$ is the $W$ theorem.}
+\label{tab:bk}
+\end{table}
+
+\begin{proof}
+The minimum over a finite family at each $k$ was evaluated in exact
+rational arithmetic for $k \leq 300$ and $s \leq 1200$, with $\bar S$
+computed by the same recursion over partitions (the ranges suffice: $\bar S(s)
+\geq 2^{s/2}$ for all $s$, $\bar S(1200) = 2^{600}$, and for fixed $k$ the
+ratio $2^{s/2}/\binom{s}{k}$ is nondecreasing in $s$ once $s + 1 \geq k/(1
+- 2^{-1/2}) = 3.414k$, since consecutive terms have quotient $\sqrt 2\,(s
++ 1 - k)/(s + 1)$; so for $k \leq 300$ no $s > 1200$ improves on $s =
+1200$). The identities~\eqref{eq:bk} hold because the atom ratios at $k
+\leq 3$ are the stated ones (the exact values $2/6$, $2/10$, $3/15$ at
+$(4,2)$, $(5,2)$, $(6,2)$ and $6/21$, $6/28$ at $(7,2)$, $(8,2)$ all
+exceed $3/16$; $2/20$, $3/35$, $6/56$ at $(6,3)$, $(7,3)$, $(8,3)$ exceed
+$1/12$; $3/70$ at $(8,4)$ exceeds $9/256$), the spanning atoms at $k
+\leq 62$ exceed the tile products as the computation shows, and the
+products of tile ratios are minimized by using the sixteen-edge tile
+throughout, with one thirty-six-edge tile at odd $k$, since $1/12 <
+(3/16)(1/2) = 3/32$. The asymptotic statement is Proposition~\ref{prop:dp}.
+\end{proof}
+
+\begin{proposition}[asymptotics of the combined bound]
+\label{prop:dp}
+$\lim_k (-\log_2 b(k))/k = \gamma$. No finite ingredient has rate above
+$\gamma$: a spanning atom $\bar S(s)/\binom{s}{k}$ has rate $(\log_2
+\binom{s}{k} - \log_2 \bar S(s))/k \leq g(s/k) \leq \gamma$ with $g$ the
+function of Note~6d, the tiles have rates $\log_2(16/3)/2 = 1.2075$ and
+$\log_2(12)/3 = 1.1950$, the exact cells have rates below $1.19$, and a
+product has rate at most the largest rate of its factors.
+\end{proposition}
+
+\begin{proof}
+$\bar S(s) \geq 2^{s/2}$ because each factor satisfies $S(m) \geq 2^{m/2}$
+for $m \leq 6$ ($2 \geq 1.42$, $3 \geq 2$, $4 \geq 2.83$, $5 \geq 4$, $6
+\geq 5.66$, $8 = 8$), and $\binom{s}{k} \leq 2^{sH(k/s)}$, so the rate of
+a spanning atom is at most $(sH(k/s) - s/2)/k = g(s/k) \leq \gamma$. A
+product of ratios $r_1r_2$ at layers $k_1 + k_2$ has rate $(k_1\rho_1 +
+k_2\rho_2)/(k_1 + k_2) \leq \max(\rho_1, \rho_2)$. So $-\log_2 b(k)/k
+\leq \gamma$ for every $k$, and the spanning atoms alone give $-\log_2
+b(k)/k \geq \gamma - O(\log k)/k$ by Note~6d.
+\end{proof}
+
+The combined bound is therefore the tile products up to $k = 62$ and the
+spanning bound afterwards; the spanning bound has rate above $1.2075$
+only from $k = 63$ on because of the polynomial factor $\binom{s}{k}
+\approx 2^{sH(k/s)}/\sqrt{s}$, which costs $O(\log k)/k$ in the rate. A
+new tile at layer $2$ or $3$ with rate above $1.2716$ would require a
+graph $G$ with $\chi(G)/\abs{E(G)} < 2^{-2.543} = 0.1716$ (against
+$3/16 = 0.1875$) or a $3$-uniform hypergraph with ratio below
+$2^{-3.815} = 0.0710$ (against $1/12 = 0.0833$).
+
+\subsection{Weighted layers and symmetric vectors}
+
+\begin{theorem}[weighted layers]
+\label{thm:weighted}
+For $1 \leq k \leq n$ let $m_k(n) = \min\chi\bigl(\sum_{\abs{x} = k}
+\alpha_x\ket{x}\bigr)$ over all weightings with every $\alpha_x \neq 0$,
+and $M_k(n)$ the corresponding maximum. Then:
+\begin{enumerate}
+\item $M_k(n) = \binom{n}{k}$, attained for all weightings outside a
+finite union of proper subspaces of $\complex^{\Lam{n}{k}}$.
+\item $c^{w}_k = \lim_n m_k(n)/\binom{n}{k}$ exists and equals the infimum
+of $\chi(H, \alpha)/\abs{E(H)}$ over finite $k$-uniform hypergraphs $H$
+with a nowhere-zero edge weighting $\alpha$, where $\chi(H, \alpha) =
+\chi(\sum_{e \in E(H)}\alpha_e\ket{e})$; moreover $m_k(n) \geq c^{w}_k
+\binom{n}{k}$ for every $n$, $c^{w}_k \leq c^{*}_k$, $c^{w}_{k_1 + k_2}
+\leq c^{w}_{k_1}c^{w}_{k_2}$, and $\ceil{(n - k + 1)/2} \leq m_k(n)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item~1. Let $U = \complex^{\Lam{n}{k}}$ be the span of the basis vectors
+of the layer. By Theorem~1 of Note~2, $S(U) = \max_{\psi \in U}\chi(\psi)$,
+attained off a finite union of proper subspaces; $S(U) \leq \binom{n}{k}$
+because the basis vectors span $U$, and $S(U) \geq \dim U$. The
+fully-supported vectors form the complement of finitely many coordinate
+hyperplanes, which is not contained in a finite union of proper
+subspaces, so the maximum $\binom{n}{k}$ is attained at fully supported
+weightings, and $M_k(n) = \binom{n}{k}$.
+
+Item~2. The proof of Theorem~1 of Note~6d goes through with weights.
+Lower bound: a fully supported weighting of $\Lam{n}{k}$ is a weighted
+hypergraph $(K^{(k)}_n, \alpha)$, so $m_k(n)/\binom{n}{k} \geq
+\inf_{(H,\alpha)}\chi(H,\alpha)/\abs{E(H)} =: c$. Upper bound: fix
+$(H, \alpha)$ and $\epsilon > 0$; for large $n$ pack edge-disjoint copies
+$H_1, \dots, H_b$ of $H$ into $K^{(k)}_n$ covering all but $\epsilon
+\binom{n}{k}$ edges; weight the edges of each copy by $\alpha$ transported
+along the copy and the uncovered edges by $1$; the resulting weighting is
+nowhere zero and its vector is $\sum_j (\text{copy of } (H, \alpha)) +
+\sum_e \ket{e}$, of rank at most $b\chi(H, \alpha) + \epsilon\binom{n}{k}$
+with $b \leq \binom{n}{k}/\abs{E(H)}$. Hence $\limsup_n
+m_k(n)/\binom{n}{k} \leq \chi(H,\alpha)/\abs{E(H)}$, and taking the
+infimum, $\limsup \leq c \leq \liminf$. The inequality $c^{w}_k \leq
+c^{*}_k$ is the constant weighting; the product inequality is
+$\ind{E(H_1)}$-type products with weights $\alpha_{e_1}\alpha_{e_2}$,
+all nonzero; and the linear bound is the weighted statement of Note~3,
+Theorem~3.
+\end{proof}
+
+Whether $c^{w}_k = c^{*}_k$ is open; the symmetry lemma of Note~6e does
+not decide it, since it fixes the parity class of the terms and not the
+weights. For permutation-symmetric vectors the situation is different.
+For $\psi = \sum_k a_k\delta_{n,k} \in \Sym_n$ Theorem~1 of Note~2 gives
+$\chi(\psi) = S(n)$ for all coefficient vectors $a$ outside a finite
+union of proper subspaces of $\complex^{n+1}$, so the rank is generically
+the spanning number and drops only on Zariski-closed sets, each of which
+is of the form $W \cap \Sym_n$ for a span $W$ of fewer than $S(n)$
+stabilizer states; and $\chi(\psi) \leq \sum_{k : a_k \neq 0}
+\chi(\dk{n}{k})$. There is no analog of the layer constant for symmetric
+vectors as a class, because the class is not closed under the tiling
+operation (a sum of copies of a symmetric vector on disjoint vertex sets
+is not symmetric); the analog for product states $\phi^{\otimes n}$ is
+the exponent $c_\phi$ of Note~1b, which is $\csym$ for transcendental
+ratio by Theorem~\ref{thm:generic}.
+
+\section{Clifford symmetries and optimal decompositions}
+\label{sec:clifford}
+
+Lemma~1 of Note~6e: if $P$ is a Hermitian Pauli with $P\phi = \pm\phi$,
+then every term of every optimal decomposition of $\phi$ is a $\pm 1$
+eigenvector of $P$. For a Clifford unitary $C$ with $C\phi \propto \phi$
+the analogous per-term statement is false, and what is true is an action
+on the set of optimal decompositions.
+
+Let $\Dec(\phi)$ be the set of optimal decompositions of $\phi$, each
+recorded as the set of its terms up to nonzero scalars; it is finite,
+since $\Stab_n$ is finite up to scalars. Let $\Cl_\phi$ be the group of
+Clifford unitaries $C$ with $C\phi \in \complex^{\times}\phi$, modulo
+phases, and $G_\phi \subseteq \Cl_\phi$ the Hermitian Pauli symmetries
+of Note~6e.
+
+\begin{theorem}[the action on optimal decompositions]
+\label{thm:clifford}
+\begin{enumerate}
+\item $\Cl_\phi$ acts on $\Dec(\phi)$ by $\mathcal{T} \mapsto
+C\mathcal{T} = \{Cs : s \in \mathcal{T}\}$; the coefficients transform by
+$\phi = \lambda^{-1}\sum_s c_s\,Cs$ when $C\phi = \lambda\phi$ and $\phi =
+\sum_s c_s s$.
+\item Every $P \in G_\phi$ acts trivially: $Ps \propto s$ for every term
+$s$ of every $\mathcal{T} \in \Dec(\phi)$. The same holds for every
+Clifford of the form $C = e^{i\pi P/4} = (\I + iP)/\sqrt 2$ with $P$ a
+Hermitian Pauli: if $C\phi \propto \phi$ then $P \in G_\phi$.
+\item If $\abs{\Dec(\phi)} = 1$ then the unique optimal decomposition is
+$\Cl_\phi$-invariant as a set of rays. In general $\Dec(\phi)$ is a
+disjoint union of $\Cl_\phi$-orbits, and the orbit of $\mathcal{T}$ has
+$[\Cl_\phi : \Cl_{\phi,\mathcal{T}}]$ elements, where
+$\Cl_{\phi,\mathcal{T}}$ is the set-stabilizer of $\mathcal{T}$.
+\item The per-term statement fails for non-Pauli symmetries: for $\phi =
+\wst{4}$, the qubit transposition $C = P_{(13)}$ is a Clifford symmetry,
+the pairing $\mathcal{T} = \{(\ket{01} + \ket{10}) \otimes \ket{00},\
+\ket{00} \otimes (\ket{01} + \ket{10})\}$ is optimal, and $C\mathcal{T}
+\neq \mathcal{T}$; in particular $Cs \not\propto s$ for both terms. The
+set $\Dec(\wst{2m})$ contains the $(2m - 1)!!$ perfect matchings of
+$K_{2m}$ as distinct optimal decompositions, one $S_{2m}$-orbit, and
+$\Dec(\wst{3})$ contains the three matchings and the symmetric
+decomposition $u_{3,1} - \ket{111}$, two orbits.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item~1. $C$ maps stabilizer states to stabilizer states and is
+invertible, so $C\mathcal{T}$ is a set of $\chi(\phi)$ stabilizer states
+spanning $C\phi \propto \phi$, hence optimal; the coefficient formula is
+$C$ applied to $\phi = \sum c_s s$. Item~2. The first statement is
+Lemma~1 of Note~6e. If $(\I + iP)\phi = \sqrt 2\lambda\phi$ then $P\phi =
+-i(\sqrt 2\lambda - 1)\phi$, and since $P^2 = \I$ the eigenvalue is $\pm
+1$, so $P \in G_\phi$ and the first statement applies. Item~3 is the
+orbit decomposition of a finite group action. Item~4. $P_{(13)}$ is a
+Clifford unitary fixing $\wst{4}$. The pairing $\delta_{4,1} = (\ket{01}
++ \ket{10}) \otimes \ket{00} + \ket{00} \otimes (\ket{01} + \ket{10})$ is
+optimal since $\chi(\wst{4}) = 2$ (Note~3). The transposition sends the
+first term to the Bell pair on qubits $3, 2$ with $\ket{0}$ on $1, 4$,
+and the second to the Bell pair on $1, 4$ with $\ket{0}$ on $2, 3$;
+neither is proportional to a term of $\mathcal{T}$, as the supports
+differ. For $\wst{2m}$, each perfect matching $M$ of $K_{2m}$ gives
+$\delta_{2m,1} = \sum_{\{i,j\} \in M}(\ket{e_i} + \ket{e_j})$, a
+decomposition with $m = \chi(\wst{2m})$ terms, and distinct matchings
+give distinct term sets since the support of a term determines its
+edge; $S_{2m}$ acts transitively on matchings. For $\wst{3}$, $u_{3,1} -
+\ket{111} = \delta_{3,1}$ (Note~5) has two terms, both permutation
+symmetric, so it is fixed by $S_3$, while the three matchings
+$\{(\ket{e_i} + \ket{e_j}), \ket{e_l}\}$ are permuted transitively.
+\end{proof}
+
+\begin{corollary}[Dicke states and the $W$ product]
+\label{cor:dicke-sym}
+\begin{enumerate}
+\item $\Cl_{\delta_{n,k}}$ contains the qubit permutations $P_\pi$, the
+diagonal Cliffords $S^{\otimes n}$ and $K_n = \prod_{i<j}CZ_{ij}$ (with
+eigenvalues $i^k$ and $(-1)^{\binom{k}{2}}$), and $Z^{\otimes n}$, and
+$X^{\otimes n}$ when $k = n/2$; complex conjugation $\kappa$ also acts on
+$\Dec(\delta_{n,k})$. The unique optimal decompositions of Note~5 at
+$(5,2)$, $(6,2)$, $(7,3)$, and $(8,4)$ are invariant under all of these,
+as the explicit terms confirm: $S^{\otimes n}$ exchanges $u_{n,\epsilon}$
+and $v_{n,\epsilon}$ up to sign and fixes $\ket{1^n}$ and $g_n$ up to
+scalars, and $X^{\otimes 8}$ fixes $u_{8,0}$, $v_{8,0}$, and $g_8$.
+\item For every $(n, k)$ with $0 < k < n$, $\abs{\Dec(\delta_{n,k})}$ is a
+sum of indices $[S_n : \Sigma]$ over the set-stabilizers $\Sigma$ of one
+optimal decomposition per orbit; in particular, if some optimal
+decomposition is not $S_n$-invariant then $\abs{\Dec(\delta_{n,k})} \geq
+2$, and for $n \geq 5$ it is at least $n$ unless every optimal
+decomposition is $A_n$-invariant.
+\item $\Cl_{\psi_{a,b}}$ for $\psi_{a,b} = \wst{a} \otimes \wst{b}$
+contains $S_a \times S_b$, the side swap when $a = b$, the diagonal
+Cliffords $S^{\otimes a} \otimes \I$, $\I \otimes S^{\otimes b}$, $K_a
+\otimes \I$, $\I \otimes K_b$, and the Pauli symmetries $Z_L$, $Z_R$;
+only the last two constrain individual terms (Note~6e, Corollary~2),
+and the rest permute $\Dec(\psi_{a,b})$. For $a = b = 3$ the two
+optimal decompositions of Note~6e (the two forms of the block identity)
+are each $S_3 \times S_3$-invariant.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Item~1. $P_\pi$ permutes strings preserving weight; $S^{\otimes n}\ket{x}
+= i^{\abs{x}}\ket{x}$ and $K_n\ket{x} = (-1)^{\binom{\abs{x}}{2}}\ket{x}$
+are constant on the layer; $X^{\otimes n}$ maps $\Lam{n}{k}$ to
+$\Lam{n}{n-k}$; $\kappa$ fixes $\delta_{n,k}$, maps stabilizer states to
+stabilizer states (Note~0), and preserves linear independence of
+decompositions, so it acts on $\Dec$. Invariance of the unique
+decompositions follows from Theorem~\ref{thm:clifford}, item~3, and the
+explicit check is a reading of the identities of Note~5: $v_{n,\epsilon}
+= S^{\otimes n}u_{n,\epsilon}$ by definition, $S^{\otimes n}v_{n,\epsilon}
+= Z^{\otimes n}u_{n,\epsilon} = (-1)^\epsilon u_{n,\epsilon}$, and for $n
+= 8$, $X^{\otimes 8}$ preserves the even-weight class and $v_{8,0}(\bar x)
+= i^{8 - \abs{x}} = i^{-\abs{x}} = v_{8,0}(x)$ on even weights. Item~2 is
+the orbit decomposition under $S_n$, together with the classical fact
+that for $n \geq 5$ every proper subgroup of $S_n$ other than $A_n$ has
+index at least $n$. Item~3:
+the listed unitaries preserve $\psi_{a,b}$ up to the scalars $i$, $-1$, or
+$1$; the terms $u_A \otimes u_B$, $w_A \otimes w_B$, $\ket{e_A} \otimes
+\ket{f_B}$, and $u_A \otimes w_B$, $w_A \otimes u_B$ of the two block
+identities are permutation symmetric within each side.
+\end{proof}
+
+For the $W$-product bound the conclusion is negative: a Clifford
+symmetry yields no constraint on an individual term beyond those from
+its Pauli part, so the additive bound of Note~6e cannot be improved by
+this route; what the Clifford group adds is the orbit structure of
+$\Dec$, which is a counting statement about the number of optimal
+decompositions, not about their size.
+
+\section{The $W$ product}
+\label{sec:wproduct}
+
+\begin{proposition}[the premise]
+\label{prop:premise}
+$\gamma(a, b) \leq \ceil{a/2}\ceil{b/2} \leq (ab + a + b + 1)/4$ for all
+$a, b \geq 1$, so $\gamma(a, b) \leq ab/4 + O(a + b)$ holds already by
+the pairing bound of Note~6, and $c^{**} = \inf\gamma(a,b)/(ab) \leq 1/4$
+is Note~6, Theorem~4. The open direction is whether $c^{**} < 1/4$, that
+is, whether some cell has $\gamma(a, b) < ab/4$.
+\end{proposition}
+
+\begin{proof}
+$\ceil{a/2} \leq (a + 1)/2$.
+\end{proof}
+
+\begin{theorem}[slopes]
+\label{thm:slopes}
+For fixed $a$ the function $b \mapsto \gamma(a, b)$ is nondecreasing and
+subadditive, so $\lambda(a) = \lim_b \gamma(a, b)/b = \inf_b \gamma(a,
+b)/b$ exists, and
+\begin{equation}
+    \label{eq:cstar-slopes}
+    c^{**} = \inf_{a \geq 1}\frac{\lambda(a)}{a}, \qquad
+    \frac{1}{2} \leq \lambda(a) \leq \frac{\ceil{a/2}}{2}, \qquad
+    \lambda(1) = \lambda(2) = \frac{1}{2}, \qquad
+    \frac{1}{2} \leq \lambda(3) \leq \frac{5}{6}.
+\end{equation}
+For $a = 3^j$ and every $t \geq 1$,
+\begin{equation}
+    \label{eq:threepower}
+    \gamma(3^j, t\,3^j) \leq \frac{ab}{4} + \frac{3t}{4}
+    = \frac{ab}{4} + \frac{3b}{4a}, \qquad
+    \lambda(3^j) \leq \frac{3^j}{4} + \frac{3}{4\cdot 3^j},
+\end{equation}
+with $a = 3^j$, $b = t\,3^j$. The conjecture $c^{**} = 1/4$ of Note~6b is
+equivalent to $\lambda(a) \geq a/4$ for every $a$.
+\end{theorem}
+
+\begin{proof}
+Monotonicity: restricting one qubit of the second factor to $0$ maps
+$\wst{a} \otimes \wst{b}$ to $\wst{a} \otimes \wst{b-1}$. Subadditivity:
+$\delta_{b_1 + b_2, 1} = \delta_{b_1,1} \otimes \ket{0^{b_2}} +
+\ket{0^{b_1}} \otimes \delta_{b_2,1}$, so $\wst{a} \otimes \wst{b_1 +
+b_2}$ is a sum of two vectors of ranks $\gamma(a, b_1)$ and $\gamma(a,
+b_2)$ after a qubit permutation (stabilizer tensor factors do not change
+$\chi$), and subadditivity of $\chi$ gives $\gamma(a, b_1 + b_2) \leq
+\gamma(a, b_1) + \gamma(a, b_2)$. Fekete's lemma gives the limit and its
+identification with the infimum. Then $c^{**} = \inf_a\inf_b
+\gamma(a,b)/(ab) = \inf_a \lambda(a)/a$. The bounds: $\gamma(a, b) \geq
+\gamma(1, b) = \ceil{b/2}$ gives $\lambda(a) \geq 1/2$; the pairing bound
+gives $\lambda(a) \leq \ceil{a/2}/2$; $\gamma(1, b) = \gamma(2, b) =
+\ceil{b/2}$ (Note~6) gives $\lambda(1) = \lambda(2) = 1/2$; and $\gamma(3,
+6) \leq 5$ (Note~6b) with subadditivity gives $\gamma(3, 6t) \leq 5t$ and
+$\lambda(3) \leq 5/6$. For~\eqref{eq:threepower}, Note~6b, Theorem~4,
+gives $\gamma(3^j, 3^j) \leq (9^j + 3)/4$, and subadditivity gives
+$\gamma(3^j, t\,3^j) \leq t(9^j + 3)/4 = ab/4 + 3t/4$; dividing by $b$ and
+letting $t \to \infty$ gives the bound on $\lambda(3^j)$. The last
+sentence restates $c^{**} = \inf_a\lambda(a)/a$.
+\end{proof}
+
+The excess $\gamma(a, b) - ab/4$ is therefore bounded by a constant times
+$b/a$ along the cells $(3^j, t\,3^j)$, while at $a = 1$ it equals $b/4 +
+O(1)$ exactly; no bound of the form $ab/4 + O(1)$ holds uniformly, and
+whether $\lambda(a) = a/4$ for even $a$ beyond $a = 2$ is open ($\lambda(4)
+\in [1/2, 1]$).
+
+\begin{proposition}[where the conjecture is verified]
+\label{prop:cells}
+The inequality $\gamma(a, b) \geq ab/4$ holds at every cell with
+$\min(a, b) \leq 2$ and at $(3,3)$, $(3,4)$, $(3,5)$, $(4,4)$, that is, at
+every cell with $ab \leq 17$. At every other cell it is open; the two
+smallest open cells are $(3, 6)$, where $4 \leq \gamma \leq 5$ against
+$ab/4 = 4.5$, and $(4, 5)$, where $4 \leq \gamma \leq 6$ against $5$. If
+$\gamma(3, 6) = 4$ then $c^{**} \leq 2/9$; if $\gamma(4, 5) = 4$ then
+$c^{**} \leq 1/5$; if $\gamma(3, 5) = 5$ then $\gamma(3, 6) = 5$ and the
+conjecture holds at $(3, 6)$, while $\gamma(3, 5) = 4$ has no consequence
+for $c^{**}$ since $4 \geq 15/4$.
+\end{proposition}
+
+\begin{proof}
+For $\min(a,b) \leq 2$, $\gamma(a, b) = \ceil{\max(a,b)/2} \geq ab/4$ with
+$\max(a,b)/2 \geq ab/4$ because $\min(a,b) \leq 2$. The exact values
+$\gamma(3,3) = 3 \geq 9/4$, $\gamma(3,4) = \gamma(4,4) = 4 \geq 3, 4$, and
+the lower bound $\gamma(3,5) \geq 4 \geq 15/4$ (Note~6e) cover the four
+cells; these are all the cells with $a, b \geq 3$ and $ab \leq 17$. The
+additive lower bound $\ceil{a/2} + \ceil{b/2} - 1$ and monotonicity give
+$\gamma(3,6) \geq 4$, $\gamma(4,5) \geq 4$, and no better bound is
+proved; the upper bounds are Note~6b. The consequences use $c^{**} \leq
+\gamma(a,b)/(ab)$ (Note~6, proof of Theorem~4, via $\gamma(ab, ab) \leq
+ab\,\gamma(a,b)$), and $\gamma(3,5) \leq \gamma(3,6)$ by monotonicity.
+\end{proof}
+
+On $\gamma(3, 5)$: the value is $\chi(g_2 \otimes g_4)$ on six qubits,
+where the dictionary has $3.2 \times 10^8$ states; the slice-and-lift
+plan of \texttt{proofs/gamma\_3b\_exact.tex} is the laptop-feasible
+route and is a pod job in progress. No argument shorter than that
+enumeration was found here: the symmetry lemma confines terms to the
+odd-odd sector and even $X$-parts, which the plan already uses, and
+Theorem~\ref{thm:clifford} adds only the $S_3 \times S_5$ orbit
+structure.
+
+\section{Tightness of the linear lower bound}
+\label{sec:linear}
+
+Theorem~3 of Note~3 gives $\chi(\dk{n}{k}) \geq L(n,k) = \ceil{(n - k +
+1)/2}$ by restriction to $\wst{n-k+1}$; by the symmetry $k \leftrightarrow
+n - k$ it suffices to consider $1 \leq k \leq n/2$.
+
+\begin{theorem}[where the linear bound is tight]
+\label{thm:tight}
+Let $1 \leq k \leq n/2$.
+\begin{enumerate}
+\item Equality $\chi(\dk{n}{k}) = L(n,k)$ holds for $k = 1$ and all $n$,
+and at $(4,2)$, $(5,2)$, $(6,2)$, $(6,3)$, $(7,3)$, $(8,4)$, with the
+decompositions
+\begin{align}
+    \delta_{2m,1} &= \sum_{j \leq m} b^{(j)}, &
+    \delta_{2m+1,1} &= \sum_{j \leq m} b^{(j)} + \ket{0^{2m}1},
+    \nonumber \\
+    \delta_{4,2} &= u_{4,0} - g_4, &
+    \delta_{5,2} &= \frac{1}{2}(u_{5,0} - v_{5,0}), \nonumber \\
+    \delta_{6,2} &= \frac{1}{2}(u_{6,0} - v_{6,0}) - \ket{1^6}, &
+    \delta_{6,3} &= \frac{1}{2}(u_{6,1} + iv_{6,1}), \label{eq:tightdec} \\
+    \delta_{7,3} &= \frac{1}{2}(u_{7,1} + iv_{7,1}) - \ket{1^7}, &
+    \delta_{8,4} &= \frac{1}{2}(u_{8,0} + v_{8,0}) - g_8, \nonumber
+\end{align}
+in the notation of Note~5 ($u_{n,\epsilon}$ the indicator of the weight
+class $\epsilon$ modulo $2$, $v_{n,\epsilon} = S^{\otimes n}u_{n,\epsilon}$,
+$g_n = \ket{0^n} + \ket{1^n}$, $b^{(j)}$ the Bell pair on qubits $2j-1,
+2j$). These are all the cells with $n - k \leq 4$, and among the cells
+with $n - k \leq 7$ they are exactly the cells of equality.
+\item $\chi(\dk{n}{k}) \geq L(n,k) + 1$ at the fifteen cells with $k \geq
+2$ and $5 \leq n - k \leq 7$: $(7,2)$, $(8,2)$, $(8,3)$, $(9,2)$, $(9,3)$,
+$(9,4)$, $(10,3)$, $(10,4)$, $(10,5)$, $(11,4)$, $(11,5)$, $(12,5)$,
+$(12,6)$, $(13,6)$, $(14,7)$; at these cells $\chi \geq 5$, which exceeds
+$L$ by $2$ when $n - k = 5$ and by $1$ when $n - k \in \{6, 7\}$.
+\item At every cell with $k \geq 2$ and $n - k \geq 8$ the best lower
+bound proved in the series is $L(n,k)$ itself, and tightness is open;
+in particular, for every $k \geq 2$ it is open whether $L(n,k)$ is
+attained at some $n$, and for $k \geq 5$ the smallest cell where it could
+be attained is $(k + 8, k)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item~1. The $k = 1$ case is the $W$ theorem. The six identities are those
+of Note~5, each with $L(n,k)$ terms: $L = 2, 2, 3, 2, 3, 3$ at the six
+cells, matching the term counts $2, 2, 3, 2, 3, 3$. The cells with $1
+\leq k \leq n/2$ and $n - k \leq 4$ are $(n, 1)$ for $n \leq 5$, $(4,2)$,
+$(5,2)$, $(6,2)$, $(6,3)$, $(7,3)$, $(8,4)$. Item~2. For $k \geq 2$ and $n
+- k \geq 5$, restricting $k - 2$ coordinates to $1$ and $n - k - 5$
+coordinates to $0$ maps $\delta_{n,k}$ to $\delta_{7,2}$ (Note~0), so
+$\chi(\dk{n}{k}) \geq \chi(\dk{7}{2}) \geq 5$ by Note~5b. This exceeds
+$L(n,k) = \ceil{(n - k + 1)/2}$ exactly when $n - k + 1 \leq 8$, that is,
+$n - k \leq 7$; with $2 \leq k \leq n/2$ this gives the fifteen listed
+cells, with $L = 3, 4, 4$ at $n - k = 5, 6, 7$. Combined with item~1 this
+classifies all cells with $n - k \leq 7$. Item~3. For $n - k \geq 8$,
+$L(n,k) \geq 5$, so the slice bound to $(7,2)$ gives nothing beyond $L$;
+the only other lower bounds in the series are the exact computations at
+$n \leq 8$ and the additive bound through the block projection of
+Note~7, which by Note~6e reproduces $L$. For $k \geq 5$ and $k \leq n/2$
+one has $n - k \geq k \geq 5$, so the cells with $n - k \leq 7$ are strict
+by item~2, and the first candidate is $n - k = 8$.
+\end{proof}
+
+So the ceiling can be improved by one at exactly the fifteen cells of
+item~2 (and by two at the three cells with $n - k = 5$), and nowhere
+else with the tools of the series. The conjectured truth at the second
+layer is quadratic, $\chi(\dk{n}{2}) \approx (3/32)n^2$, so the linear
+bound is expected to be far from tight for all $n \geq 7$; but at
+$(10,2)$, for instance, the proved bounds are $5 \leq \chi(\dk{10}{2})
+\leq 2\chi(\dk{5}{2}) + \gamma(5,5) \leq 11$ (Note~6, Proposition~3, and
+Note~6b), and $5 = L(10,2)$.
+
+\begin{thebibliography}{9}
+
+\bibitem{beverland2020lower}
+M.~Beverland, E.~Campbell, M.~Howard, and V.~Kliuchnikov, Lower bounds
+on the non-Clifford resources for quantum computations, \emph{Quantum
+Science and Technology} 5 (2020), 035009; arXiv:1904.01124.
+
+\bibitem{boyar2008tight}
+J.~Boyar and R.~Peralta, Tight bounds for the multiplicative complexity
+of symmetric functions, \emph{Theoretical Computer Science} 396 (2008),
+223--246.
+
+\bibitem{bravyi2016improved}
+S.~Bravyi and D.~Gosset, Improved classical simulation of quantum
+circuits dominated by Clifford gates, \emph{Physical Review Letters} 116
+(2016), 250501.
+
+\bibitem{bravyi2019simulation}
+S.~Bravyi, D.~Browne, P.~Calpin, E.~Campbell, D.~Gosset, and M.~Howard,
+Simulation of quantum circuits by low-rank stabilizer decompositions,
+\emph{Quantum} 3 (2019), 181.
+
+\bibitem{gidney2019efficient}
+C.~Gidney and A.~G. Fowler, Efficient magic state factories with a
+catalyzed $\lvert CCZ\rangle \to 2\lvert T\rangle$ transformation,
+\emph{Quantum} 3 (2019), 135.
+
+\bibitem{qassim2021improved}
+H.~Qassim, H.~Pashayan, and D.~Gosset, Improved upper bounds on the
+stabilizer rank of magic states, \emph{Quantum} 5 (2021), 606.
+
+\bibitem{rizzo2026universal}
+J.~Rizzo and L.~Leone, Universal magic state concentration,
+arXiv:2608.13376 (2026).
+
+\end{thebibliography}
+
+\end{document}

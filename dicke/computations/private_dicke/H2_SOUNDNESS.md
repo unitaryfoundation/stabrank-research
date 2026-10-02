@@ -1,0 +1,314 @@
+# Stage H2 of the D(7,2) rank-4 exclusion: the cancelling hidden pair
+
+Date: 2026-09-30. Scope: the flag raised in `RANK5_DESIGN.md`, section
+2.4, against the certified result chi(D(7,2)) >= 5 (`NOTES.md` 8.11, Note
+05b): the hidden matcher of `hidden_match.py` treats an unborn hidden term
+as absent and births it at the first processed point where the residual
+is nonzero, so two hidden terms that cancel exactly at their common first
+point are never born there. The question is whether the six stage H2
+items (a full 2-cover of D(4,2) at 000 plus two hidden terms) could hide a
+rank-4 decomposition of that form.
+
+Answer. The gap in the written completeness argument is real: Note 05b's
+sentence "a hidden term is absent until the first point at which the
+residual is nonzero; there it must equal c_j times a dictionary state, or
+for two hidden terms lie in the span of two dictionary states" does not
+hold when the two hidden contributions cancel at that point, and neither
+NOTES 6.3 nor the matcher's code covers that case. The exclusion survives
+it: the six items are re-decided here by a search over every hidden pair
+whose slices lie in one Pauli orbit, which contains every pair that can
+cancel at a common point and makes no reference to birth order, and it
+finds nothing (`results/D72_h2_recheck/item_{0..5}.json`, 2 to 4 s per
+item on the laptop). For five of the six covers the configuration cannot
+even start, since the two visible terms alone never satisfy a slice
+equation at a point of weight 1 or 2; for the Pauli-related cover
+(1285, 21746) one visible code pair does, and the full search is what
+excludes it. Stage H3 is not affected, and the public exclusions do not
+use this matcher. The theorem chi(D(7,2)) >= 5 stands; Note 05b needs the
+amendment of section 7.
+
+Notation is that of NOTES section 5: points of F_2^3 along the three
+sliced qubits are integers with qubit 0 the most significant bit, so e_0 =
+4, e_1 = 2, e_2 = 1; the processing order is 4, 2, 6, 1, 5, 3, 7; the slice
+target is D(4,2) at 000, W_4 at the three points of weight 1, |0000> at
+the three points of weight 2, and 0 at 7. A term's flat is the set of
+points at which it is nonzero, an affine flat of F_2^3; a term is visible
+when its flat contains 000 and hidden otherwise. The dictionary L_4 has
+36,720 four-qubit stabilizer states up to scalar, and the 2^4 Pauli
+translates of a state (up to phase) are mutually orthogonal, so they are
+an orthogonal basis of C^16; the 36,720 states fall into 2,295 Pauli
+orbits of 16.
+
+## 1. The configuration
+
+Let D(7,2) = d_1 V_1 + d_2 V_2 + c_1 s_1 + c_2 s_2 be a rank-4
+decomposition with V_1, V_2 visible, their base slices (u_1, u_2) one of
+the six full 2-covers of D(4,2), and s_1, s_2 hidden. Write s = c_1 s_1 +
+c_2 s_2 and let x be the first point in the processing order at which s_1
+or s_2 is nonzero. The matcher, run with the true options of V_1 and V_2,
+sees at every point z the residual rhs(z) - d_1 V_1(z) - d_2 V_2(z) =
+s(z). The gap configuration is
+
+    x in F_1 and x in F_2,   c_1 s_1(x) + c_2 s_2(x) = 0,
+
+so that s(x) = 0 and the matcher's k = 0 branch (no birth) is the only one
+open at x (`_birth2` scans only combos with a nonzero residual, line 521;
+`_birth1` canonicalizes the residual, which fails on zero). The
+consequences:
+
+1. s_1(x) and s_2(x) are parallel, so both are phased Pauli translates of
+   one dictionary state u_a, and by the slice structure lemma every slice
+   of s_1 and of s_2 at every point is a phased Pauli translate of u_a:
+   both hidden terms live in one Pauli orbit a. Also |c_1| = |c_2|.
+2. The two visible terms alone satisfy the slice equation at x: d_1
+   V_1(x) + d_2 V_2(x) = rhs(x), with V_i(x) zero or a phased Pauli
+   translate of u_i.
+3. s is nonzero somewhere after x (s_1 and s_2 are independent, as
+   otherwise the decomposition has rank 3), so there is a first point y >
+   x with s(y) != 0, and at y the matcher births one or two terms with
+   base y. A born term's flat is y plus the span of offsets to later
+   points, and the vector the matcher builds for it is zero at every
+   point before y (`Term.vector` writes only the base and the codes
+   assigned at processed offsets). So from y on the matcher can
+   represent the truncations s_i restricted to the points >= y, and
+   nothing containing x.
+
+Whether a decomposition of this form is found therefore depends on what
+the truncations look like, not on the decomposition itself:
+
+- If both s_1(y) and s_2(y) are nonzero, the pair kernel births both at y
+  (non-parallel: coefficients pinned; parallel: the pair (a, a) with a
+  free split), the continuation is the truncated pair, the final state
+  passes `confirm` (the 7-qubit equation holds, since s vanishes before
+  y), and a hit is recorded. The hit is counted whether or not the
+  truncated terms are stabilizer states (`confirm` tests the equation,
+  the rank, and the span condition, not stabilizerness; `genuine` then
+  decides rank 4). So this case cannot have escaped silently: it would
+  have put `hit_count >= 1` into the batch record, and the six records
+  (batches 411 to 416) have `hit_count 0`.
+- If exactly one of them, say s_1(y), is nonzero and s_2 is nonzero at
+  some later point, the matcher births s_1's truncation at y and s_2's at
+  its own first later point, and again a hit results.
+- If s_2 vanishes at every point >= y, then s_2 is supported on points
+  before y where it cancels s_1, so F_2 is a proper sub-flat of F_1 and
+  s_2 = -(c_1 / c_2) s_1 restricted to F_2. The matcher's k = 1 branch at
+  y births s_1's truncation and never births a second term; that state is
+  dropped as unborn (line 685) and produces no hit. Its k = 2 branch
+  births (a, a) with a free split and continues with two copies of the
+  same truncation, which does produce a hit (non-genuine, rank 3 as a
+  term set). Whether that branch survives depends on the dense solve on a
+  one-parameter family at the later points; on planted instances of
+  this shape the matcher reached a 300 s cap without any hit (section
+  6). Either way nothing in the records can be read as excluding this
+  sub-case by itself: a decision must come from a search that models
+  the cancelling birth.
+
+Note 05b's proof and NOTES 6.1 both state the birth rule as if the first
+nonzero residual were the first point of each hidden flat. NOTES 6.3
+treats the cancelling pair (b, b) at 000, which stage C enumerates as a
+block with a free split, and says of the hidden-term version of that
+argument only that "the argument does not close in general", about
+whether the pair's sum s is nonzero at a weight-1 point. The flag of
+RANK5_DESIGN 2.4 is correct, and the sub-case list above is the complete
+list of what the matcher does when it fires.
+
+## 2. Necessary condition: the visible pair alone at the first point
+
+Consequence 2 is a condition on the visible pair only, and it can be
+tabulated: for each of the three right-hand sides (W_4, |0000>, 0) and
+each of the 65 x 65 option pairs (absent, or one of the 4 x 16 phased
+Pauli translates of u_1 and of u_2), is rhs - d_1 w_1 - d_2 w_2 = 0? All
+entries are Gaussian half-integers, so the float test is exact.
+
+| cover | d_1, d_2 | zero-residual pairs at W_4 | at `|0000>` | at 0 |
+|---|---|---|---|---|
+| (167, 1285) | -1, 1 | 0 | 0 | 1 (both absent) |
+| (167, 21746) | 1, -1 | 0 | 0 | 1 |
+| (1285, 21746) | 1/2, -1/2 | 1 | 0 | 1 |
+| (3744, 10472) | 1, 1 | 0 | 0 | 1 |
+| (3745, 10503) | 1, 1 | 0 | 0 | 1 |
+| (3808, 10469) | 1, 1 | 0 | 0 | 1 |
+
+(`tables` in each record.) The first point x of F_1 u F_2 has weight 1
+or 2 (a flat missing 000 has a point of weight 1 by Lemma 5.3, and the
+point 7 comes last in the order; a pair whose flats are both the point
+{7} is two parallel point terms, a dependent pair). So for the five covers
+other than (1285, 21746) the two visible terms never satisfy a slice
+equation at a point of weight 1 or 2 on their own, every such point needs
+a nonzero hidden contribution, and the hidden pair cannot cancel at its
+first point: the configuration does not exist, independently of the
+search below. For (1285, 21746) exactly one option pair at the weight-1
+points leaves a zero residual (the translates of the two even-code
+states to the odd code whose signs differ exactly on the weight-1
+strings), so a pair cancelling at 4, 2, or 1 is not ruled out by this
+table and the full search is needed.
+
+## 3. The re-decision: hidden pairs in one Pauli orbit
+
+`h2_recheck.py`. The class searched is every decomposition d_1 V_1 + d_2
+V_2 + c_1 s_1 + c_2 s_2 of D(7,2) with the given 2-cover at 000 and two
+hidden terms whose slices all lie in one Pauli orbit a (consequence 1).
+It contains every cancelling-pair configuration, and it is decided
+without a birth rule.
+
+Stage 1 (visible terms, per-point necessary condition). For each
+right-hand side and each option pair (o_1, o_2) the residual R = rhs -
+d_1 w_1(o_1) - d_2 w_2(o_2) is expanded in the translate basis of every
+orbit: the inner products of R with all 36,720 dictionary states (16 per
+orbit, orthogonal), and the number of nonzero coordinates per orbit. A
+vector c_1 s_1(z) + c_2 s_2(z) with both slices in orbit a has at most two
+nonzero coordinates in that basis, so an option pair is feasible for
+orbit a at a point only if that count is at most 2. The visible terms are
+then enumerated point by point in the processing order through the
+`Term` model of `hidden_match.py` (flats through 000, a phased Pauli
+translate at each new basis offset, class products with free signs
+inside the span, absence outside; this is the slice structure lemma, the
+same model the certified run relies on for every visible term), and
+each state carries the set of orbits still feasible at every processed
+point, as a 2,295-bit mask intersected at each step. A true decomposition
+of the class survives with its orbit in the mask, since each test is a
+necessary condition evaluated on the true options.
+
+Stage 2 (exact decision on survivors). For every surviving visible pair
+and orbit a, the 7-qubit residual R = D(7,2) - d_1 V_1 - d_2 V_2 is
+formed and the pair (s_1, s_2) is enumerated exactly: flats F_1, F_2 among
+the 35 affine flats missing 000, with the per-point coordinate count of
+R forcing presence (one nonzero coordinate at a point of exactly one
+flat, at most two at a common point, none outside); translate classes
+read off the coordinates (two orders at a two-coordinate common point,
+16 choices at a zero-residual common point); phases at every point a
+fourth root of unity with the first fixed to 1; every candidate term
+checked to be a stabilizer state by `to_witness.term_from_vector`; and
+c_1, c_2 solved over the 128 entries with the residual, the rank, and
+nonzero coefficients checked. Any solution is a rank-4 decomposition and
+is written to the record.
+
+Result (`results/D72_h2_recheck/item_{0..5}.json`; laptop, one process,
+nice 19, 0.8 GB):
+
+| item | cover | states after 4, 2, 6, 1, 5, 3, 7 | survivors | stage 2 | seconds |
+|---|---|---|---|---|---|
+| 0 | (167, 1285) | 44, 1552, 64, 1280, 248, 176, 0 | 0 | not reached | 1.8 |
+| 1 | (167, 21746) | 44, 1552, 64, 1280, 248, 176, 0 | 0 | not reached | 1.7 |
+| 2 | (1285, 21746) | 181, 18617, 1026, 54710, 15468, 26936, 0 | 0 | not reached | 3.4 |
+| 3 | (3744, 10472) | 48, 2304, 432, 17280, 5088, 3456, 0 | 0 | not reached | 2.3 |
+| 4 | (3745, 10503) | 48, 2304, 432, 17280, 5088, 3456, 0 | 0 | not reached | 2.3 |
+| 5 | (3808, 10469) | 48, 2304, 432, 17280, 5088, 3456, 0 | 0 | not reached | 2.2 |
+
+No visible pair reaches the end of the order with a feasible orbit: at
+the point 7 (target 0) every surviving state has at least one visible
+term forced present by its span, and the residual it leaves has more
+than two coordinates in every orbit still in the mask. So no decomposition
+of the class exists for any of the six covers, and in particular no
+cancelling hidden pair. Stage 2 is exercised by the planted controls of
+section 6, not by the real items.
+
+Taken with the standing argument for the non-cancelling case (section 1:
+distinct first points, or a common first point with nonzero residual,
+are born by `_birth1` or the pair kernel and continued by the Term
+model, and the six records have no hit and no undecided item), the six
+H2 items are decided: no rank-4 decomposition of D(7,2) has exactly two
+terms visible at 000.
+
+## 4. Stage H3
+
+One hidden term over a full 3-cover. With the true options of the three
+visible terms the residual at the hidden term's first point is c_h s_h(x)
+!= 0, so `_birth1` births it there (a one-term lookup, complete up to the
+modular hashing that every candidate list in the pipeline shares). A
+single hidden term cannot cancel against anything: the visible terms are
+enumerated exhaustively, so "cancelling against visible terms at x"
+means only that some other visible option combination leaves a zero
+residual at x, a different branch that the matcher also explores. The
+two-pass matcher used on the Pauli-related and equal-modulus H3 classes
+(NOTES 7, 8.7, 8.9) births its hidden term at the first point of its
+flat by the same one-term logic. Stage H3 is not affected by the flag.
+
+Stages A, B, and C run the matchers with no hidden term (the hidden
+matcher as the B/C fallback has `hidden = 0`), and the cancelling pair
+(b, b) at 000 is a stage C block with a free split, not a birth. Not
+affected.
+
+## 5. Public pipelines
+
+`hidden_match.py` and `HiddenMatcher` exist only on private-dicke
+(`git grep` on `origin/main` finds neither). The public exclusions:
+
+- H^6 rank 5 (`docs/notes/h6_rank5_exclusion.md`): the all-visible slice
+  lemma from property P, no hidden term, no birth logic.
+- H^5 rank 5 (`docs/notes/h5_rank5_exclusion.md`): stage (beta) has one
+  invisible term on a known flat; two invisible terms are excluded by the
+  (2, 2) argument of its section 2. One term cannot cancel at birth.
+- T^5 rank 5 (`docs/notes/t5_rank5_exclusion.md`, `research/t5_rank5/
+  invisible.py`): stage (gamma) has two invisible terms, and its scan2
+  carries the case r = 0 explicitly ("a cancelling pair, c_5 = -c_4, v
+  unknown") to the next point of the flat, with planted kinds cancel,
+  cancel1, samec recovered in its controls.
+- N^4 rank 6 (`docs/notes/n4_rank6_exclusion.md`, `research/n4_rank6/
+  invisible3.py`): stage (gamma) likewise, scan2 with r = 0 carried to
+  the line's second point; its controls found and fixed one defect in
+  exactly that branch (the common slice's phase) before the record.
+- T^5 rank 4, T^3 rank 7, qutrit N m4 rank 5: no slicing with invisible
+  terms or no two-invisible stage.
+
+So the public pipelines that have two hidden terms model the cancelling
+birth explicitly, and the private hidden matcher is the one that does
+not. Nothing public needs changing on this account.
+
+## 6. Controls
+
+`h2_recheck.py --control` plants decompositions of the cancelling kind on
+the covers: random visible terms from the cover, a random orbit state
+u_a, two hidden terms with equal slice u_a at their common first point 4
+and coefficients c and -c, on the flat shapes line/point ({4, 2} and
+{4}), plane/point ({4, 2, 1, 7} and {4}), line/line ({4, 2} and {4, 1}),
+and plane/plane (two random terms on {4, 2, 1, 7}). The target is the
+planted sum; stage 1 runs on its slices and stage 2 on the planted
+visible state and orbit; then `HiddenMatcher.run(cover, 2)` is run on
+the same target with a 300 s cap, to record what the matcher does on the
+configuration.
+
+| shape (F_1, F_2) | planted orbit survives stage 1 | stage 2 recovers the planted pair | `HiddenMatcher.run`, 300 s cap | seconds (recheck) |
+|---|---|---|---|---|
+| line/point ({4, 2}, {4}) | yes (one visible state) | yes (34,688 solutions, the planted pair among them) | cap, no hit | 220 |
+| plane/point ({4, 2, 1, 7}, {4}) | yes | yes (12 solutions) | cap, no hit | 7 |
+| line/line ({4, 2}, {4, 1}) | yes | yes (2,452 solutions) | cap, no hit | 19 |
+| plane/plane ({4, 2, 1, 7} twice) | yes | yes (16 solutions) | cap, no hit | 6 |
+
+(`control_planted.json`, cover (167, 1285), seed 7. The solution counts
+are the alternative pairs of the same class that also sum to the planted
+residual; a planted target of this kind is degenerate, since c(s_1 -
+s_2) is also, for instance, c s_1 restricted to F_1 minus F_2 plus
+nothing, and stage 2 lists every pair that works.) The orbit search
+finds the cancelling configuration in seconds and the hidden matcher
+does not: it cannot return the planted pair at all, since no term it
+births after x can be nonzero at x, and on these four targets it
+produced no hit of any kind before its cap. That is why the re-decision
+was needed.
+
+## 7. What to amend
+
+Note 05b, proof of Theorem 1, the sentence on hidden terms: replace by
+"A hidden term is absent until the first point at which the residual is
+nonzero; there it equals c_j times a dictionary state, or for two hidden
+terms lies in the span of two dictionary states, unless the two hidden
+contributions cancel at their common first point. In that case both
+hidden terms have all their slices in one Pauli orbit, and the six
+2-covers were decided separately for every such pair (H2_SOUNDNESS.md),
+with no solution." NOTES 6.1 and 8.11 should carry the same one-line
+pointer. The rank-5 design's hidden same-support block (RANK5_DESIGN 2.4)
+remains necessary at rank 5, where the stage-0 and 2-cover arguments
+above are not available; the orbit search of `h2_recheck.py` is the
+cheap form of that block when the visible cover is small.
+
+## 8. Files
+
+- `h2_recheck.py`: the orbit tables, stage 1, stage 2, the controls.
+- `results/D72_h2_recheck/item_{0..5}.json`: one record per item (cover,
+  coefficients, per-point table statistics, state counts, survivors,
+  stage 2 statistics, solutions, timings, git commit). File sha256
+  (first 16 hex digits): item_0 9f4fecbadd819a9a, item_1
+  e990593050eab08c, item_2 4ef554eca27207c3, item_3 523b4cf82b3637ee,
+  item_4 648193ad0137431b, item_5 97242ad81a71a3b3.
+- `results/D72_h2_recheck/control_planted.json`: the planted controls
+  (sha256 c8197b626fdebda8).

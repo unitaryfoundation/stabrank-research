@@ -1,0 +1,347 @@
+{
+ "how_compiled": "research/private_dicke/lean/tools/compile.sh <Module>: LEAN_PATH taken from `lake env printenv LEAN_PATH` in lean_proofs/ (whose .lake is a symlink to the built library and mathlib of the main checkout, Lean 4.29.1, mathlib v4.29.1), with research/private_dicke/lean/build appended; then `LEAN_NUM_THREADS=2 nice -n 19 lean -o build/<Module>.olean -i build/<Module>.ilean Dicke/<Module>.lean`, one module at a time. The transfer modules Dicke/PostSel, PlusSlice, WireOps, Injection, Erasure, Toffoli (2026-09-30) and Dicke/Bridge, Spectator, Catalysis, Concentration, Converse (2026-10-01; Bridge imports LeanProofs.QubitProjection and LeanProofs.QubitHStabRank from the public library) are compiled the same way, in that import order. Every final theorem was audited with `#print axioms` in Dicke/Audit.lean and depends only on propext, Classical.choice, and Quot.sound.",
+ "generator": "research/private_dicke/lean/tools/gen_dicke_lean.py --dicke (private copy of lean_proofs/tools/gen_witness_lean.py with the Dicke branch appended; it checks every integer identity in exact arithmetic before writing); research/private_dicke/lean/tools/gen_weight_circuit.py --n <n> emits Dicke/TransferN<n>.lean (carry-save weight circuit, checked in Python before writing and by decide in Lean)",
+ "modules": [
+  {
+   "module": "Dicke.DickeShared",
+   "theorem": "stabRankP_dickeVec_ge_max",
+   "statement": "max (stabRankP 2 (dickeVec n (k+1))) (stabRankP 2 (dickeVec n k)) <= stabRankP 2 (dickeVec (n+1) (k+1)) for all n k",
+   "built": true,
+   "wall_seconds": 5,
+   "notes": "also stabRankP_dickeVec_le_succ_left, stabRankP_dickeVec_le_succ_right, sliceP_dickeVec_zero, sliceP_dickeVec_one, IsStabP.support_affine, dickeVec_eq_ev, and the fourteen cell theorems dickeVec_not_isStabP_n_k and dickeVec_stabRankP_gt_one_n_k for (n,k) in (4,1),(4,2),(5,1),(5,2),(6,1),(6,2),(6,3),(7,1),(7,2),(7,3),(8,1),(8,2),(8,3),(8,4)"
+  },
+  {
+   "module": "Dicke.DickeGeneral",
+   "theorem": "dickeVec_stabRankP_gt_one",
+   "statement": "stabRankP 2 (dickeVec n k) > 1 for all n >= 3 and 1 <= k < n",
+   "built": true,
+   "wall_seconds": 3,
+   "notes": "uniform version via dickeVec_not_isStabP; affine closure of the support, two cases k+2 <= n and k = n-1"
+  },
+  {
+   "module": "Dicke.DickeW4Rank2",
+   "theorem": "dicke_4_1_stabRankP_le_two",
+   "statement": "stabRankP 2 (dickeVec 4 1) <= 2",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "constructions.json W_4",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeD42Rank2",
+   "theorem": "dicke_4_2_stabRankP_le_two",
+   "statement": "stabRankP 2 (dickeVec 4 2) <= 2",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "constructions.json D(4,2)",
+   "den": 1
+  },
+  {
+   "module": "Dicke.DickeD52Rank2",
+   "theorem": "dicke_5_2_stabRankP_le_two",
+   "statement": "stabRankP 2 (dickeVec 5 2) <= 2",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "constructions.json D(5,2)",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeW5SymRank3",
+   "theorem": "dicke_5_1_sym_stabRankP_le_three",
+   "statement": "stabRankP 2 (dickeVec 5 1) <= 3",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "constructions.json W_5_sym",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeW5PairsRank3",
+   "theorem": "dicke_5_1_pairs_stabRankP_le_three",
+   "statement": "stabRankP 2 (dickeVec 5 1) <= 3",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "constructions.json W_5_pairs",
+   "den": 1
+  },
+  {
+   "module": "Dicke.DickeW6Rank3",
+   "theorem": "dicke_6_1_stabRankP_le_three",
+   "statement": "stabRankP 2 (dickeVec 6 1) <= 3",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "constructions.json W_6_pairs",
+   "den": 1
+  },
+  {
+   "module": "Dicke.DickeW7Rank4",
+   "theorem": "dicke_7_1_stabRankP_le_four",
+   "statement": "stabRankP 2 (dickeVec 7 1) <= 4",
+   "built": true,
+   "wall_seconds": 4,
+   "source": "constructions.json W_7_pairs",
+   "den": 1
+  },
+  {
+   "module": "Dicke.DickeW8Rank4",
+   "theorem": "dicke_8_1_stabRankP_le_four",
+   "statement": "stabRankP 2 (dickeVec 8 1) <= 4",
+   "built": true,
+   "wall_seconds": 5,
+   "source": "constructions.json W_8_pairs",
+   "den": 1
+  },
+  {
+   "module": "Dicke.DickeD62Rank3",
+   "theorem": "dicke_6_2_stabRankP_le_three",
+   "statement": "stabRankP 2 (dickeVec 6 2) <= 3",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "constructions.json D(6,2)",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeD63Rank2",
+   "theorem": "dicke_6_3_stabRankP_le_two",
+   "statement": "stabRankP 2 (dickeVec 6 3) <= 2",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "constructions.json D(6,3)",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeD73Rank3",
+   "theorem": "dicke_7_3_stabRankP_le_three",
+   "statement": "stabRankP 2 (dickeVec 7 3) <= 3",
+   "built": true,
+   "wall_seconds": 5,
+   "source": "constructions.json D(7,3)",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeD84Rank3",
+   "theorem": "dicke_8_4_stabRankP_le_three",
+   "statement": "stabRankP 2 (dickeVec 8 4) <= 3",
+   "built": true,
+   "wall_seconds": 9,
+   "source": "D8_4_rank3.json",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeD72Rank6",
+   "theorem": "dicke_7_2_stabRankP_le_six",
+   "statement": "stabRankP 2 (dickeVec 7 2) <= 6",
+   "built": true,
+   "wall_seconds": 4,
+   "source": "constructions.json D(7,2)_6",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeD83Rank6",
+   "theorem": "dicke_8_3_stabRankP_le_six",
+   "statement": "stabRankP 2 (dickeVec 8 3) <= 6",
+   "built": true,
+   "wall_seconds": 9,
+   "source": "constructions.json D(8,3)",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeD82Rank7",
+   "theorem": "dicke_8_2_stabRankP_le_seven",
+   "statement": "stabRankP 2 (dickeVec 8 2) <= 7",
+   "built": true,
+   "wall_seconds": 6,
+   "source": "block identity |00> D(6,2) + W_2 W_6 + |11> |0^6>, terms assembled by tensor_term in the generator from constructions.json D(6,2) and W_6_pairs",
+   "den": 2
+  },
+  {
+   "module": "Dicke.DickeD82Rank6",
+   "theorem": "dicke_8_2_stabRankP_le_six",
+   "statement": "stabRankP 2 (dickeVec 8 2) <= 6",
+   "built": true,
+   "wall_seconds": 10,
+   "source": "results/witnesses/d82_rank6_witness.json (hand-constructed six-term decomposition, NOTES.md 8.13; generator cell D(8,2)_6, coefficients re-solved exactly by dicke_solve: C = (1, -1, 2, 2, 2, 2) over Den = 2)",
+   "den": 2
+  },
+  {
+   "module": "Dicke.PostSel",
+   "theorem": "stabRankP_le_of_map",
+   "statement": "for L : (Fin (p^n) -> C) ->l[C] (Fin (p^m) -> C) with L sigma = 0 or IsStabP p (L sigma) for every IsStabP p sigma, stabRankP p (L psi) <= stabRankP p psi (Lemma 1 of the transfer note, abstract form stabRank_le_of_linearMap for any predicates)",
+   "built": true,
+   "wall_seconds": 5,
+   "notes": "instances: IsStabP.permVec_affine and stabRankP_permVec_affine_eq (pullback along an affine bijection of digit strings: CNOT cnotEquiv, wire permutations wireEquiv, X translations), IsStabP.phaseVec and stabRankP_phaseVec_le (diagonal phases satisfying IsQuadPhase: S^k isQuadPhase_sGate, CZ isQuadPhase_czGate), stabRankP_tensorP_eq_of_isStabP (tensoring with a stabilizer state), snocQubit (append one qubit) with stabRankP_snocQubit_eq, zProjLast (projector (1 + (-1)^a Z)/2 on the last wire) with IsStabP.zProjLast and stabRankP_zProjLast_le; stabRankP_le_of_map_smul is the scalar-multiple form of the hypothesis"
+  },
+  {
+   "module": "Dicke.PlusSlice",
+   "theorem": "IsStabP.plusSlice",
+   "statement": "for IsStabP 2 v on n+1 qubits, plusSlice v = sliceP 2 v 0 + sliceP 2 v 1 (that is (1 (x) <+|) v) is zero or IsStabP 2; stabRankP_plusSlice_le: stabRankP 2 (plusSlice psi) <= stabRankP 2 psi",
+   "built": true,
+   "wall_seconds": 5,
+   "notes": "the one non-permutation, non-diagonal step; proof: the dropped-coordinate parametrisation is injective (direct) or the direction space contains e_n (exists_y0_of_not_injective), in which case the phase difference r(y + y0) - r(y) = C + 2 L(y) in ZMod 4 (phaseZ_add_right) and plus_factor_cases splits C even (hyperplane L = b, encoded as an extra coordinate, two applications of stabVecP_snoc_cases) / C odd (phase i^(m L), one application)"
+  },
+  {
+   "module": "Dicke.WireOps",
+   "theorem": "IsStabP.had, IsStabP.xproj, IsStabP.zproj",
+   "statement": "on a register of m+1 qubits and any wire i: had i (sqrt 2 H_i), xproj i (1 + X_i), zproj i a (projector onto x_i = a) send IsStabP 2 states to zero or IsStabP 2; rank bounds stabRankP_had_le, stabRankP_xproj_le, stabRankP_zproj_le, stabRankP_cnot_eq, stabRankP_sgate_le",
+   "built": true,
+   "wall_seconds": 5,
+   "notes": "hadLast v = plusSlice (swap (CZ (v (x) |+>))) with hadLast_apply: hadLast v (x,u) = v(x,0) + (-1)^u v(x,1); xProjLast_eq_snocQubit: (1 + X_last) v = plusSlice v (x) (|0> + |1>); general wires by conjugation with the swap (i, last) (zproj_eq_conj, xproj_eq_conj, had_eq_conj); commutation of every op on a castSucc wire with snocQubit (cnot_snocQubit, sgate_snocQubit, zproj_snocQubit, xproj_snocQubit, had_snocQubit)"
+  },
+  {
+   "module": "Dicke.Injection",
+   "theorem": "injection_slice",
+   "statement": "sliceP 2 (cnot (castSucc i) (last n) _ (snocQubit 2 tAmp psi)) 0 = tGate i psi, i.e. (1 (x) <0|) CNOT(i, new) (psi (x) |T>) = T_i psi with |T> = |0> + omega |1>, omega = exp(i pi/4) : C (omega8), tGate i = diag(1, omega) on wire i",
+   "built": true,
+   "wall_seconds": 6,
+   "notes": "injection_slice_inv (T^dagger with the resource S^3|T> = |0> + omega^7 |1>, sgate_last_snocQubit_tAmp), wire-keeping forms injection_zproj and injection_zproj_inv (resource wire left in |0>), magicT m = powVecP 2 tAmp m = |T>^{(x) m}, tensorP_magicT_four: psi (x) magicT 4 as four snocQubit tAmp, omega8_sq : omega8^2 = zeta 2 = I, omega8_pow_four, omega8_pow_eight"
+  },
+  {
+   "module": "Dicke.Erasure",
+   "theorem": "garbage_erasure",
+   "statement": "xProjLast (sum_x psi x . |o x, g x>) = snocQubit 2 (fun _ => 1) (sum_x psi x . |o x>), i.e. (1 (x) (1 + X)) Phi = (sum_x psi(x) |o(x)>) (x) (|0> + |1>); garbage_erasure_half with (1+X)/2 and (|0>+|1>)/2; garbage_erasure_rank: stabRankP 2 (sum_x psi x |o x>) <= stabRankP 2 Phi",
+   "built": true,
+   "wall_seconds": 5,
+   "notes": "garbageVec s psi o g and erasedVec s psi o over any Finset s; plusSlice_single: plusSlice |o, g> = |o>"
+  },
+  {
+   "module": "Dicke.Toffoli",
+   "theorem": "toffoliGadget_tensorP, stabRankP_toffoliVec_le",
+   "statement": "toffoliGadget a b c (tensorP 2 Phi (magicT 4)) = snocQubit pt0 (snocQubit pt0 (snocQubit pt0 (snocQubit (fun _ => 2) (toffoliVec a b c Phi)))) for every Phi on N data qubits and distinct a b c : Fin N (the four-T postselected Toffoli, unnormalized sqrt 2 H and 1 + X, scalar 2); stabRankP 2 (toffoliVec a b c Phi) <= stabRankP 2 (tensorP 2 Phi (magicT 4)) <= stabRankP 2 Phi * stabRankP 2 (magicT 4)",
+   "built": true,
+   "wall_seconds": 6,
+   "notes": "toffoliGadget is the explicit 18-gate composite on N+4 wires (CNOT(a,g), CNOT(b,g), CNOT(g,a), CNOT(g,b); S^3, CNOT(a,r3), zproj r3 0; S^3, CNOT(b,r2), zproj r2 0; CNOT(g,r1), zproj r1 0; CNOT(g,a), CNOT(g,b), had g, S g, CNOT(g,c), xproj g); toffoliGadget_eq peels the three resources with the snocQubit commutation lemmas and the injection lemmas, toffoli_core is the 8-case phase check on data (x) g; stabRankP_toffoliGadget_le chains the 18 monotonicity lemmas; toffoli3_gadget_eq and toffoli3_rank_le are the N = 3, (a,b,c) = (0,1,2) instances"
+  },
+  {
+   "module": "Dicke.Circuit",
+   "theorem": "stabRankP_liftGates_le, transfer_of_circuit",
+   "statement": "for a list gs of CNOT/Toffoli gates (Gate M) and any Phi, stabRankP 2 (liftGates gs Phi) <= stabRankP 2 (tensorP 2 Phi (magicT (4 * toffoliCount gs))); transfer_of_circuit: for gs on n + m wires with every target a fresh wire (FreshTargets n gs), final operations ops : Fin m -> Option (ZMod 2) (none = erase, some a = fix the digit wire to a), and the classical fact (forall j a, ops j = some a -> circuitF gs x j = a) <-> hammingWeight x = k for all x, stabRankP 2 (dickeVec n k) <= stabRankP 2 (magicT (4 * toffoliCount gs))",
+   "built": true,
+   "wall_seconds": 4,
+   "notes": "Gate.eval (classical action, an involution), Gate.lift (cnot / toffoliVec), evalGates, pullGates (inverse), liftGates = permVec (pullGates); gadget substitution with the resources consumed from the end (stabRankP_toffoli_step, tensorP_powVecP_add_four, toffoliVec_castAdd_tensorP, cnot_castAdd_tensorP); graphVec P F = sum_{x : P x} |x, F x>, startVec = |+>^n (x) |0>^m (isStabP_start), liftGates_start (the circuit map on the start state is the graph of circuitF), finish m ops (plusSlice for none, sliceP for some a) with stabRankP_finish_le and finish_graphVec, graphVec_zero_eq_dickeVec"
+  },
+  {
+   "module": "Dicke.TransferN3",
+   "theorem": "dicke_3_transfer",
+   "statement": "stabRankP 2 (dickeVec 3 k) <= stabRankP 2 (magicT 4) for all k <= 3 (t(3) = 3 - h(3) = 1 Toffoli, 4 copies of T)",
+   "built": true,
+   "wall_seconds": 3,
+   "source": "tools/gen_weight_circuit.py --n 3 (carry-save circuit: 3 copies, one full adder; 9 gates, 7 wires; digit wires 5, 6)",
+   "notes": "gates3_count by rfl, gates3_fresh and gates3_class (digit wires carry the binary digits of the Hamming weight, all k <= 3 and all 2^3 inputs) by decide +kernel"
+  },
+  {
+   "module": "Dicke.TransferN4",
+   "theorem": "dicke_4_transfer",
+   "statement": "stabRankP 2 (dickeVec 4 k) <= stabRankP 2 (magicT 12) for all k <= 4 (t(4) = 4 - h(4) = 3 Toffolis)",
+   "built": true,
+   "wall_seconds": 4,
+   "source": "tools/gen_weight_circuit.py --n 4 (14 gates on 11 wires, 7 fresh; digit wires 7, 9, 10)",
+   "notes": "gates4_count by rfl, gates4_fresh and gates4_class by decide +kernel over all k <= 4 and all 2^4 inputs"
+  },
+  {
+   "module": "Dicke.TransferN5",
+   "theorem": "dicke_5_transfer",
+   "statement": "stabRankP 2 (dickeVec 5 k) <= stabRankP 2 (magicT 12) for all k <= 5 (t(5) = 5 - h(5) = 3 Toffolis)",
+   "built": true,
+   "wall_seconds": 4,
+   "source": "tools/gen_weight_circuit.py --n 5 (19 gates on 13 wires, 8 fresh; digit wires 9, 11, 12)",
+   "notes": "gates5_count by rfl, gates5_fresh and gates5_class by decide +kernel over all k <= 5 and all 2^5 inputs"
+  },
+  {
+   "module": "Dicke.TransferN6",
+   "theorem": "dicke_6_transfer",
+   "statement": "stabRankP 2 (dickeVec 6 k) <= stabRankP 2 (magicT 16) for all k <= 6 (t(6) = 6 - h(6) = 4 Toffolis)",
+   "built": true,
+   "wall_seconds": 6,
+   "source": "tools/gen_weight_circuit.py --n 6 (26 gates on 16 wires, 10 fresh; digit wires 11, 14, 15)",
+   "notes": "gates6_count by rfl, gates6_fresh and gates6_class by decide +kernel over all k <= 6 and all 2^6 inputs"
+  },
+  {
+   "module": "Dicke.TransferN7",
+   "theorem": "dicke_7_transfer",
+   "statement": "stabRankP 2 (dickeVec 7 k) <= stabRankP 2 (magicT 16) for all k <= 7 (t(7) = 7 - h(7) = 4 Toffolis)",
+   "built": true,
+   "wall_seconds": 10,
+   "source": "tools/gen_weight_circuit.py --n 7 (31 gates on 18 wires, 11 fresh; digit wires 13, 16, 17)",
+   "notes": "gates7_count by rfl, gates7_fresh and gates7_class by decide +kernel over all k <= 7 and all 2^7 inputs"
+  },
+  {
+   "module": "Dicke.TransferN8",
+   "theorem": "dicke_8_transfer",
+   "statement": "stabRankP 2 (dickeVec 8 k) <= stabRankP 2 (magicT 28) for all k <= 8 (t(8) = 8 - h(8) = 7 Toffolis)",
+   "built": true,
+   "wall_seconds": 28,
+   "source": "tools/gen_weight_circuit.py --n 8 (38 gates on 23 wires, 15 fresh; digit wires 15, 19, 21, 22)",
+   "notes": "gates8_count by rfl, gates8_fresh and gates8_class by decide +kernel over all k <= 8 and all 2^8 inputs"
+  },
+  {
+   "module": "Dicke.CarrySave",
+   "theorem": "weightCircuitN_spec",
+   "statement": "the carry-save weight circuit weightCircuitN n (gates on N-indexed wires, digit wires D, next fresh wire nxt): for every input x zero off the data wires 0..n-1, digitsVal (evalN gates x) D = sum_{i<n} (x i).val (little-endian binary digits of the Hamming weight on the digit wires); D nodup, digit wires and gate targets in [n, nxt), every gate valid, nxt <= 3n - 1 for n >= 1, toffoliCountN gates = nxt - 2n",
+   "built": true,
+   "wall_seconds": 8,
+   "notes": "NGate / evalN on N -> ZMod 2; full and half adders fa, ha with fa_val, ha_val ((a+b+c) + 2 MAJ = a+b+c, (a+b) + 2ab = a+b, by decide); level (one bag: full adders while >= 3 wires, half adder at 2) with level_spec (value identity bagSum surv + 2 bagSum carries = bagSum B, untouched/fresh-zero, carries = [nxt, nxt'), count = |B|/2); levels (fuel |B|) with levels_spec (digitsVal = bagSum, count = nxt'' - nxt <= |B| - 1); copiesAux, bag0"
+  },
+  {
+   "module": "Dicke.TransferGeneral",
+   "theorem": "dicke_transfer_linear",
+   "statement": "stabRankP 2 (dickeVec n k) <= stabRankP 2 (magicT (4 * (n - 1))) for all 1 <= n and k <= n; dicke_transfer_count: stabRankP 2 (dickeVec n k) <= stabRankP 2 (magicT (4 * tN n)) for k <= n, with tN n = (weightCircuitN n).2.2 - 2n the Toffoli count of the circuit and tN_le : tN n <= n - 1",
+   "built": true,
+   "wall_seconds": 4,
+   "notes": "NGate.toGate converts valid N-gates to Gate (n + 2n); extendN_evalGates bridges the two evaluations; gatesFin n, gatesFin_fresh, opsN n k (digit wires fixed to the binary digits of k through List.idxOf, other fresh wires erased), gatesFin_class (the classical hypothesis of transfer_of_circuit: digitsVal_bit, eq_of_bits_lt, n < 2^|D| from the all-ones input)"
+  },
+  {
+   "module": "Dicke.TransferCount",
+   "theorem": "dicke_transfer",
+   "statement": "stabRankP 2 (dickeVec n k) <= stabRankP 2 (magicT (4 * (n - hBits n))) for all n and k <= n, with hBits n = (Nat.digits 2 n).sum the number of ones in the binary expansion of n (Theorem 1 of the transfer note); tN_eq : tN n = n - hBits n",
+   "built": true,
+   "wall_seconds": 4,
+   "notes": "tcount b = b/2 + tcount (b/2) (the carries of one level), tcount_eq : tcount b = b - hBits b by strong induction with Nat.digits_def' and Nat.digit_sum_le, levels_nxt_eq : the next fresh wire after the tree on a bag of size b is nxt + tcount b"
+  },
+  {
+   "module": "Dicke.Bridge",
+   "theorem": "stabRankP_hVec_eq_magicT, dicke_transfer_h",
+   "statement": "stabRankP 2 (hVec m) = stabRankP 2 (magicT m) for every m (the library's H-type state cos(pi/8)|0> + sin(pi/8)|1> and the note's |0> + omega|1> have the same rank in every tensor power); dicke_transfer_h: stabRankP 2 (dickeVec n k) <= stabRankP 2 (hVec (4 * (n - hBits n))) for k <= n; dicke_3_transfer_h: stabRankP 2 (dickeVec 3 k) <= 4 for k <= 3 (composition with the public qubit_h_m4_stabRankP_le_four)",
+   "built": true,
+   "wall_seconds": 4,
+   "notes": "milestone M4. mixVec g = product vector with amplitude g i on wire i; had_mixVec and sgate_mixVec: a one-wire gate acts on the factor (hadAmp f = f 0 + (-1)^u f 1, sAmp k f = i^(k u) f u); word_tAmp: hadAmp (sAmp 1 (hadAmp tAmp)) = cTH • hAmp1 with cTH = ((1 + sqrt 2) + i)/cos(pi/8), word_hAmp1: hadAmp (sAmp 3 (hadAmp hAmp1)) = cHT • tAmp with cHT = (cH + sH) - i (cH - sH), both nonzero (cHT times its conjugate is 2 by cH_sq, sH_sq); stabRankP_mixVec_update_le converts one wire by the word sqrt2 H, S^k, sqrt2 H and stabRankP_smul; stabRankP_powVecP_le_of_word converts the wires in order (convVec f f' m j has the first j wires converted). No Clifford group: the word is applied gate by gate with the WireOps rank bounds. The public tVec (Bravyi-Kitaev face state) is a different state and is not bridged."
+  },
+  {
+   "module": "Dicke.Spectator",
+   "theorem": "cnot_dmul, had_dmul, xproj_dmul, zproj_dmul, sgate_dmul, cczState_snocQubit",
+   "statement": "a gate on wire i commutes with multiplication by a function of the digit string that does not depend on x_i (Spectator d i); cczState B h = (prod of CCZ phases (-1)^(x_a x_b x_g) over the triples (a,b,g) in B) * (prod_w h w (x_w)) is the CCZ-block state, cczState_empty : cczState ∅ h = mixVec h, cczState_snocQubit : snocQubit f (cczState B h) = cczState (B.map castSuccTriple) (Fin.snoc h f)",
+   "built": true,
+   "wall_seconds": 5,
+   "notes": "dmul d v = x ↦ d x * v x; Spectator.mul, Spectator.prod, spectator_amp, spectator_prod_amp, spectator_cczPhase; this is how the converse identities are reduced to their active wires"
+  },
+  {
+   "module": "Dicke.Catalysis",
+   "theorem": "round_core, round_cczState, stabRankP_magicT_three_le",
+   "statement": "round a b g c = S^3_c, sqrt2 H_g, S^3_g, sqrt2 H_g, CNOT(g,b), CNOT(g,a), CNOT(a,g), CNOT(b,g), CNOT(g,c), project c onto 0, CNOT(b,g), CNOT(a,g), S_a, S_b on four distinct wires of a register of m+1 qubits (the catalyst wire is kept as |0>); round_core: it sends (-1)^(x_a x_b x_g) omega^(x_c) to 2 omega^(x_a) omega^(x_b) omega^(x_g) pt0(x_c) (16-case check); round_cczState: on cczState B h with (a,b,g) in B, h = 1 on a b g, h c = tAmp, other triples avoiding the four wires, round (cczState B h) = 2 • cczState (B.erase (a,b,g)) (roundAmp h a b g c) with roundAmp = tAmp on a b g, pt0 on c; stabRankP_round_le; cczVec = CCZ state on three wires; stabRankP_magicT_one_le_two : chi(T) <= 2; stabRankP_magicT_three_le_tensor : chi(T^3) <= chi(cczVec (x) T); stabRankP_magicT_three_le : chi(T^3) <= 2 chi(CCZ)",
+   "built": true,
+   "wall_seconds": 5,
+   "notes": "Note 1b Lemma 7 (one catalytic round), k = 1 instance of the first two inequalities of the chain; the general-wire form is what the assembly uses"
+  },
+  {
+   "module": "Dicke.Concentration",
+   "theorem": "xi_core, xiBlock_cczState, stabRankP_cczVec_le, converse_transfer_one",
+   "statement": "xiBlock p q r a b g = parC, project r onto 1, parC ((1 - Z^6)/2 by conjugating a Z projector with five CNOTs onto r), flipD, S^2_r, 1 + X_r, S^2_r, flipD (1 - X^6 by conjugating Z(1+X)Z with five CNOTs from r), project p onto 0, project q onto 0, 1 + X_r, CNOT(a,b), CNOT(a,g), sqrt2 H_a, on six distinct wires; xi_core: it sends prod_{w in {p,q,r,a,b,g}} psiAmp α β (x_w) to fpoly α β • (-1)^(x_a x_b x_g) pt0(x_p) pt0(x_q) with fpoly α β = α β (α^4 - β^4) (64-case check with symbolic α, β); xiBlock_cczState: on cczState B h with h = psiAmp α β on the six wires and the triples of B avoiding them, xiBlock (cczState B h) = fpoly α β • cczState (insert (a,b,g) B) (xiAmp h ...) with xiAmp = pt0 on p q, 1 on r a b g; stabRankP_xiBlock_le; parC_zproj_parC, flipD_conj (the two Pauli projectors); psiVec α β m = powVecP 2 (psiAmp α β) m; stabRankP_cczVec_le : fpoly α β ≠ 0 → chi(CCZ) <= chi(psiVec α β 6); converse_transfer_one : fpoly α β ≠ 0 → chi(T^3) <= 2 chi(psiVec α β 6)",
+   "built": true,
+   "wall_seconds": 9,
+   "notes": "Note 1b Lemmas 4 to 6; the unnormalized scalar is fpoly (the note's f/(2 sqrt 2) with the normalizations 1/2, 1/2, 1/2, 1/sqrt 2 removed); gate orders and scalar checked in sympy before formalizing"
+  },
+  {
+   "module": "Dicke.Converse",
+   "theorem": "converse_transfer",
+   "statement": "stabRankP 2 (magicT (2 * k + 1)) <= 2 * stabRankP 2 (psiVec α β (6 * k)) for every k and every α β with fpoly α β ≠ 0 (Theorem 1 of Note 1b, chi(T^{2k+1}) <= 2 chi(psi^{6k})); stabRankP_mixVec_eq_magicT : a product vector whose wires carry tAmp or a stabilizer one-qubit amplitude has the rank of magicT (number of tAmp wires) (tCount)",
+   "built": true,
+   "wall_seconds": 12,
+   "notes": "register 4k + (2k+1) wires: block j uses p = 3j, q = 3j+1, r = 3j+2, g = 3k+1+j, a = 4k+1+j, b = 5k+1+j, the catalyst starts on wire 3k, round j uses catalyst 3k+j; amplitudes described by tags (Amp = T | Z | O | P) as functions of the wire number (tagA k j, tagB k j), with the updates xiTag_tagA and roundTag_tagB by omega; stabRankP_phaseA (k six-copy blocks, by induction on j), stabRankP_phaseB (k rounds), tCount_ampB_final : 2k+1 T wires at the end (wires 4k..6k), stabRankP_start_le : the start state is a wire swap of psiVec (6k) (x) T, chi <= 2 chi(psiVec); the exponent form c_T <= 3 c_psi and the two-sided theorem are not formalized (limits)"
+  },
+  {
+   "module": "Dicke.Audit",
+   "theorem": "(none)",
+   "statement": "#print axioms of all 111 final theorems above (23 Dicke-cell theorems, 36 transfer-module theorems, 12 phase-2 theorems for n <= 8, 10 general-n theorems, 8 bridge theorems, 22 converse theorems)",
+   "built": true,
+   "wall_seconds": 29
+  }
+ ]
+}

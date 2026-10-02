@@ -1,0 +1,859 @@
+{
+ "n": 10,
+ "profile": [
+  5,
+  5
+ ],
+ "terms": [
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    1,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    1,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     0
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     0
+    ]
+   ],
+   "linear": [
+    2,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     0
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    1,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     0
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     0
+    ]
+   ],
+   "linear": [
+    2,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     0
+    ]
+   ],
+   "linear": [
+    2,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    2
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    2
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    2
+   ],
+   "quadratic": [
+    0,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    2
+   ],
+   "quadratic": [
+    1,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    2
+   ],
+   "quadratic": [
+    0,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    2
+   ],
+   "quadratic": [
+    1,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [],
+   "linear": [
+    0,
+    2
+   ],
+   "quadratic": [
+    0,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     0
+    ]
+   ],
+   "linear": [
+    2,
+    0
+   ],
+   "quadratic": [
+    1,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    1,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "tied",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    0,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "tied"
+   ],
+   "parity_equations": [
+    [
+     3,
+     1
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    1,
+    0
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "freeze": [
+    -1,
+    -1
+   ],
+   "modes": [
+    "free",
+    "free"
+   ],
+   "parity_equations": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "linear": [
+    0,
+    0
+   ],
+   "quadratic": [
+    1,
+    1
+   ],
+   "cross": [
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  }
+ ],
+ "provenance": {
+  "method": "SOMP + ruin-and-recreate (proofs/spanning_search/search.py); exact modular filter passed; requires verify_independent.py",
+  "seed": 1,
+  "complex": false,
+  "dictionary_size": 216,
+  "how": "restart",
+  "elapsed": 0.0
+ }
+}

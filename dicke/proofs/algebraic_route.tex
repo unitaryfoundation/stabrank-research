@@ -1,0 +1,1237 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,
+    urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{open}[theorem]{Open}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Lam}[2]{\Lambda_{#1,#2}}
+\newcommand{\del}[2]{\delta_{#1,#2}}
+\newcommand{\ind}[1]{\mathbf{1}_{#1}}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\newcommand{\ip}[2]{\langle #1, #2 \rangle}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Stab}{\mathcal{S}}
+\newcommand{\frank}{\operatorname{f}_3}
+\newcommand{\sfc}{\operatorname{sfc}}
+\newcommand{\rhotwo}{\rho_2}
+\newcommand{\Ver}{\mathrm{ev}}
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+
+\title{Algebraic and analytic routes to a superlinear lower bound at a
+fixed Dicke layer: inventory, proved statements, and obstructions}
+\author{}
+\date{September 30, 2026 (private working note)}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Verdict in one line.} No superlinear lower bound on
+$\chi(D(n,k))$ is proved here. Every route below ends either in a proved
+statement that is linear or coefficient-weighted, or in a proved
+obstruction theorem saying why the route cannot certify more than a
+constant, a logarithm, or a linear function of $n$.
+
+\section{Setting and conventions}
+
+Throughout, $n \geq 1$ is the number of qubits, $\F^n$ is the set of bit
+strings of length $n$, $\abs{x}$ is the Hamming weight of $x \in \F^n$,
+and for $0 \leq k \leq n$
+\[
+    \Lam{n}{k} = \{x \in \F^n : \abs{x} = k\},
+    \qquad
+    \del{n}{k} = \ind{\Lam{n}{k}} = \sum_{\abs{x} = k} \ket{x}
+\]
+are the weight-$k$ layer and its indicator. The Dicke state is
+$D(n,k) = \binom{n}{k}^{-1/2} \del{n}{k}$. A function $f\colon \F^n \to
+\C$ and the vector $\sum_x f(x)\ket{x}$ are identified. We write $e_j$
+for the $j$-th unit vector, $x \cdot y = \sum_j x_j y_j \in \F$, and
+$\ind{S}$ for the indicator of a set $S$.
+
+A stabilizer state is, up to a nonzero scalar, a vector
+\[
+    s = \ind{A}\, i^{q},
+    \qquad
+    A = x_0 + V \subseteq \F^n \text{ an affine flat},
+    \quad \dim A = \dim V = d,
+\]
+where in affine coordinates $y \in \F^d$ on $A$ the exponent is $q(y) =
+\sum_j l_j y_j + 2\sum_{a<b} q_{ab} y_a y_b \pmod 4$ with $l_j \in \Z_4$,
+$q_{ab} \in \{0,1\}$, and the bits $y_j$ read as integers. We call $A$
+the support, $V$ the direction space, $d$ the dimension, and $i^{q}$ the
+phase of $s$; the phase is a nonclassical quadratic phase in the sense
+of higher-order Fourier analysis. In this note stabilizer states are
+always taken in this unnormalized form, with all amplitudes in
+$\{\pm 1, \pm i\}$ on $A$, so that a unit stabilizer state of dimension
+$d$ is $2^{-d/2} s$. The set of all such $s$ is $\Stab_n$. The second
+difference $q(y + h + h') - q(y + h) - q(y + h') + q(y)$ is independent
+of $y$ and lies in $2\Z_4$; writing it as $2B(h, h')$ defines a
+symmetric $\F$-bilinear form $B$ on $V$ with $B(h, h) = \sum_j l_j h_j
+\bmod 2$, so $B$ is alternating exactly when every $l_j$ is even. The
+phase rank of $s$ is the rank $\rho \in \{0, 1, \dots, d\}$ of $B$; it
+may be odd (for $\ket{0} + i\ket{1}$ it is $1$).
+
+The stabilizer rank $\chi(\psi)$ of a nonzero vector $\psi$ is the least
+$r$ such that $\psi = \sum_{i=1}^{r} c_i s_i$ with $s_i \in \Stab_n$ and
+$c_i \in \C$; such a representation is a decomposition, and it is minimal
+if no proper subset of the terms spans $\psi$. The full-support rank
+$\frank(\psi)$ is the same quantity with the terms restricted to
+dimension $d = n$; this is the quantity the user's frank$_3$ program
+studies (there written $\mathrm{frank}_3$), and $\chi \leq \frank$ with
+strict inequality already for $T^{\otimes 2}$ (route-assessment.md).
+
+Expectation-normalized norms are used for functions on $\F^n$: $\norm{f}_p
+= (\E_x \abs{f(x)}^p)^{1/p}$, $\ip{f}{g} = \E_x f(x)\overline{g(x)}$, and
+the Fourier transform is $\hat f(\alpha) = \E_x f(x)(-1)^{\alpha \cdot x}$
+for $\alpha \in \F^n$, so that $\sum_\alpha \abs{\hat f(\alpha)}^2 =
+\norm{f}_2^2$.
+
+\begin{lemma}[coefficients of a minimal decomposition]
+\label{lem:coeff}
+Let $\del{n}{k} = \sum_{i=1}^{r} c_i s_i$ be a minimal decomposition.
+Then the $s_i$ are linearly independent, the coefficients are uniquely
+determined and lie in $\Q(i)$, and with $\pi = 1 + i$ and $v_\pi$ the
+$\pi$-adic valuation on $\Q(i)$ (so $v_\pi(2) = 2$),
+\[
+    v_\pi(c_i) \geq - r \log_2 r
+    \qquad (1 \leq i \leq r).
+\]
+\end{lemma}
+
+\begin{proof}
+If $\sum_i a_i s_i = 0$ with some $a_j \neq 0$, then $\del{n}{k} = \sum_i
+(c_i - (c_j/a_j) a_i) s_i$ omits the term $j$, contradicting minimality.
+Independence gives points $x_1, \dots, x_r \in \F^n$ with $M = (s_i(x_j))_{j,i}$
+invertible. The identity at these points reads $M c = b$ with $b \in
+\{0,1\}^r$, so $c = M^{-1} b$ is unique, and since the entries of $M$
+lie in $\{0, \pm 1, \pm i\} \subset \Z[i]$, Cramer's rule gives $(\det M)
+c_i \in \Z[i]$ with $\det M \in \Z[i] \setminus \{0\}$. Hadamard's
+inequality gives $\abs{\det M} \leq r^{r/2}$ because every row has
+Euclidean norm at most $\sqrt r$. For $z \in \Z[i] \setminus \{0\}$ the
+norm $\abs{z}^2$ is an integer divisible by $2^{v_\pi(z)}$, hence
+$v_\pi(z) \leq 2\log_2 \abs{z}$, and $v_\pi(c_i) \geq - v_\pi(\det M)
+\geq -2 \log_2 (r^{r/2}) = -r\log_2 r$.
+\end{proof}
+
+\section{Inventory of the user's frank\texorpdfstring{$_3$}{3} results}
+\label{sec:inventory}
+
+Table~\ref{tab:inventory} lists every proved lemma and recorded method
+ceiling in the user's repository that concerns decompositions into
+quadratic phases, with the hypothesis under which it is proved and its
+status for the present target. ``FS'' means the statement is proved only
+for full-support terms ($d = n$ for every term); ``general'' means it
+holds for arbitrary affine supports.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{p{0.33\textwidth} p{0.11\textwidth} p{0.48\textwidth}}
+\toprule
+Result (source) & Hypothesis & Status for $\del{n}{k}$ \\
+\midrule
+Symmetrization ceiling $\rho(n) \leq n+1$
+(symmetrization-closed.md, frank3-note Prop.\ 4.1) & FS &
+Extends verbatim (Prop.~\ref{prop:sym}); for $\del{n}{k}$ the bound
+collapses to $1$. \\
+Invariant dictionary spans functions of $\abs{z} \bmod 4$ & FS &
+Correct; general-support analog is the paper's $V_n$ of dimension
+$\min(n+1, 6)$. \\
+Staircase system $r(n)$, values $r(1..8)$, no $4$-family for $n \geq 5$,
+Pfaffian additivity, normal form (staircase-*.md, pfaffian-*.md,
+normal-form.md, no-4-family.md) & FS, target $F_n$ &
+Not applicable: the system is the $\pi$-adic leading term of the Fourier
+side of $F_n$, driven by $v_\pi(\hat F_n(S)) = \abs{S}$. The layer has
+$2^n \hat{\delta}_{n,k}(\alpha) = K_k(\abs{\alpha})$ (Krawtchouk), integers
+with no staircase in $\abs{\alpha}$. Pfaffian additivity is a general
+theorem in $\Lambda(\F^n)$ but nothing here produces its hypothesis. \\
+Method ceiling $r(n) \geq n/3 + 2$ is the most the parity-split method
+gives (method-ceiling.md) & FS, $F_n$ & Same genre as
+Proposition \texttt{prop:exponent} of the paper. \\
+Theorem SS, Lemmas D1--D6 (syndrome surjectivity, deficiency, coset
+lift; certificate-attack.md \S7.19, \S13, \S15) & FS &
+Transfers to the layer inside the FS model (Prop.~\ref{prop:ss}); fails
+for general support because $\ind{A}\ind{A'} = \ind{A \cap A'}$ is not in
+a group of phases. \\
+Theorem X, $N\sigma \geq \varepsilon^{-2}$ (structural-magic.tex) &
+general & Identical to Prop.~4.2 of lower\_bound\_attempt.md:
+$r\norm{a}_2^2 \geq \binom{n}{k}/C_k$. Coefficient-weighted. \\
+Autocorrelation reduction, Theorems H, T, NT (\S7.11--7.12,
+structural-magic.tex) & FS and $\abs{f} \equiv 1$ &
+Not applicable even in the FS model: $\del{n}{k}$ is not unimodular. Its
+idempotent analog is the squaring dichotomy. \\
+Squaring dichotomy SQ, SQ-i (\S24--25, squaring-note.tex) & FS,
+classical, target idempotent & Transfers to the layer in the FS classical
+model (Prop.~\ref{prop:sq}); general-support form in
+Prop.~\ref{prop:product}, which yields no bound. \\
+Theorem R (character covering $\sum 2^{\rho_i} \geq 2^n$; \S26.2) &
+general & Prop.~\ref{prop:cover}: $\sum_i 2^{d_i'} \geq
+\abs{\supp \hat{\delta}_{n,k}}$ with $d_i'$ the Fourier dimension. One
+full-support term satisfies it. \\
+Theorems V$'$, M, BV, budget cap (\S16.3, \S20, \S21.1,
+twoadic-note.tex) & FS, classical, target $\delta_0$ &
+Not applicable: the layer forces no denominators
+(Thm.~\ref{thm:depth}). The Cramer cap $v_\pi \geq -r\log_2 r$ is
+Lemma~\ref{lem:coeff}, general. \\
+Gram barrier (\S7.10): Gram plus evaluation vector cap at $1.5n$ & FS &
+The general-support version is the conditioning route of the record, not
+treated here. \\
+Projection no-go (\S9.2), linearity no-go (\S9.6) & FS, $T^{\otimes n}$
+& The linearity no-go holds verbatim for any target: test functionals
+are linear consequences of the identity (Sec.~\ref{sec:C}). \\
+Ledger $\frank(F_1..F_4) = 2,3,4,6$, upper bound $6^{n/4}$ & FS & Values
+only; the layer analog $\frank(\del{n}{k})$ is not computed here. \\
+\bottomrule
+\end{tabular}
+\caption{The user's results and their applicability. None of the FS
+results bounds $\chi$; the ones marked general are exactly the two
+coefficient-free covering bounds and the Cramer cap.}
+\label{tab:inventory}
+\end{table}
+
+Two general remarks fix the relation between the two models.
+
+\begin{proposition}[lifting a decomposition to full support]
+\label{prop:lift}
+If $\del{n}{k} = \sum_{i \leq r} c_i s_i$ with $\dim s_i = d_i$, then
+$\frank(\del{n}{k}) \leq \sum_{i \leq r} 2^{n - d_i}$. Consequently a
+lower bound $\frank(\del{n}{k}) \geq L$ implies that every stabilizer
+decomposition with $r$ terms has a term of dimension at most $n -
+\log_2(L/r)$, and nothing else.
+\end{proposition}
+
+\begin{proof}
+Let $s = \ind{A} i^{q}$ with $A = x_0 + V$. Extend $q$ to a quadratic
+phase $\varphi$ on all of $\F^n$ by choosing a complement of $V$ and
+letting $q$ ignore the complementary coordinates. Since $\ind{A}(x) =
+2^{-(n-d)} \sum_{\beta \in V^\perp} (-1)^{\beta \cdot (x + x_0)}$, the
+vector $s$ is a combination of the $2^{n-d}$ full-support quadratic
+phases $(-1)^{\beta \cdot x}\varphi(x)$. Summing over the terms gives the
+first claim. If $\sum_i 2^{n - d_i} \geq L$ then $r \max_i 2^{n-d_i} \geq
+L$, which is the second claim; the example of one full-support term shows
+that nothing beyond the dimension profile is constrained.
+\end{proof}
+
+\begin{proposition}[symmetrization]
+\label{prop:sym}
+For a vector $t$ on $n$ qubits let $p_t \in \C^{n+1}$ be its layer
+profile, $p_t(w) = \sum_{\abs{x} = w} t(x)$. Averaging a decomposition
+$\del{n}{k} = \sum_i c_i s_i$ over the symmetric group gives
+$\binom{n}{k} e_k = \sum_i c_i\, p_{s_i}$ in $\C^{n+1}$, and the least
+number of profiles of stabilizer states whose span contains $e_k$ is $1$.
+In the full-support model the profiles of the invariant terms span only
+the functions of $w \bmod 4$, so $\del{n}{k}$ has an invariant
+full-support decomposition only if no $m \in \{0, \dots, n\} \setminus
+\{k\}$ satisfies $m \equiv k \pmod 4$; the symmetrized bound $\rho(n)$ of
+the user's note is at most $n + 1$ there as well.
+\end{proposition}
+
+\begin{proof}
+The average $\frac{1}{n!}\sum_\pi P_\pi t$ of $t$ over the qubit
+permutations $P_\pi$ is the symmetric vector $\sum_w p_t(w)
+\binom{n}{w}^{-1} \del{n}{w}$, and $\del{n}{k}$ is fixed by every
+$P_\pi$; comparing coefficients of $\del{n}{w}$ gives the displayed
+identity. A point mass $\ket{x}$ with $\abs{x} = k$ is a stabilizer state
+with $p = e_k$, so one profile suffices. The full-support statements are
+the user's Proposition~4.1 of frank3-note.tex, whose proof does not use
+the target and applies to $\del{n}{k}$ as written.
+\end{proof}
+
+\section{Route A: the frank\texorpdfstring{$_3$}{3} machinery on the
+layer indicator}
+\label{sec:A}
+
+\subsection{The layer over \texorpdfstring{$\F$}{F2} and the
+\texorpdfstring{$\pi$}{pi}-adic reduction}
+
+\begin{proposition}[Lucas form of the layer]
+\label{prop:lucas}
+As a function $\F^n \to \F$, $\del{n}{k} \equiv \sum_{m :\, k \preceq m}
+e_m \pmod 2$, where $e_m = \sum_{\abs{T} = m} \prod_{j \in T} x_j$ is the
+$m$-th elementary symmetric polynomial and $k \preceq m$ means that every
+binary digit of $k$ is a digit of $m$. Its degree is $\max\{m \leq n : k
+\preceq m\} \geq n - 2k$.
+\end{proposition}
+
+\begin{proof}
+Over $\Z$, $\del{n}{k}(x) = \sum_{\abs{S} = k} \prod_{j \in S} x_j
+\prod_{j \notin S} (1 - x_j) = \sum_{T} (-1)^{\abs{T} - k}
+\binom{\abs{T}}{k} \prod_{j \in T} x_j$, the second equality by
+expanding the products and collecting the monomials $x^T$ with $T
+\supseteq S$. By Lucas' theorem $\binom{m}{k}$ is odd exactly when $k
+\preceq m$. For the degree, let $B$ be the least power of $2$ exceeding
+$k$; every $m \equiv k \pmod B$ satisfies $k \preceq m$, and one such $m$
+lies in $\{n - B + 1, \dots, n\}$; since $B \leq 2k$ when $k \geq 1$, the
+degree is at least $n - 2k + 1$.
+\end{proof}
+
+Write $\rhotwo(f)$ for the least number of affine flats whose indicators
+sum to $f$ over $\F$ (the top fan-in of a depth-three
+$\Sigma\Pi\Sigma$ circuit computing $f$; Labib determines
+$\rhotwo(\del{n}{1}) = \lceil n/2 \rceil$ in Proposition~1.5 of the
+$W$-state paper).
+
+\begin{proposition}[$\pi$-adic reduction]
+\label{prop:pi}
+Let $\del{n}{k} = \sum_{i \leq r} c_i s_i$ with all $c_i \in \Q(i)$ (for
+instance a minimal decomposition), let $-V = \min_i v_\pi(c_i)$, and let
+$I = \{i : v_\pi(c_i) = -V\}$. If $V = 0$ then $\sum_{i \in I} \ind{A_i}
+= \del{n}{k}$ over $\F$, so $r \geq \rhotwo(\del{n}{k})$. If $V > 0$ then
+$\sum_{i \in I} \ind{A_i} = 0$ over $\F$, so $\abs{I} \geq 2$ and the
+supports of the bottom-valuation terms carry an $\F$-relation.
+\end{proposition}
+
+\begin{proof}
+Let $R \subset \Q(i)$ be the valuation ring $\{z : v_\pi(z) \geq 0\}$;
+then $R/\pi R \cong \F$, and $i \equiv 1 \pmod{\pi}$ because $1 - i =
+-i(1+i)$. Multiplying the
+identity by $\pi^V$ gives $\sum_i (\pi^V c_i) s_i = \pi^V \del{n}{k}$
+with all $\pi^V c_i \in R$, and the residue of $\pi^V c_i$ is $1$ for $i
+\in I$ and $0$ otherwise. Since $s_i \equiv \ind{A_i} \pmod{\pi}$
+pointwise, reduction modulo $\pi$ gives $\sum_{i \in I} \ind{A_i} \equiv
+\pi^V \del{n}{k} \pmod \pi$, whose right side is $\del{n}{k}$ if $V = 0$
+and $0$ if $V > 0$. A single flat indicator is nonzero, so $\abs{I} \geq
+2$ in the second case.
+\end{proof}
+
+\begin{proposition}[$\F$ flat rank of the second layer]
+\label{prop:rho2}
+$\lceil (n-1)/2 \rceil \leq \rhotwo(\del{n}{2}) \leq n^2/8 + O(n \log n)$,
+and $\rhotwo(\del{n}{2}) = 2, 2, 3$ for $n = 3, 4, 5$ (exhaustive
+computation, Appendix~\ref{app:num}).
+\end{proposition}
+
+\begin{proof}
+Lower bound. Restricting to $\{x_1 = 1\}$ maps a flat indicator to a
+flat indicator or $0$ and maps $\del{n}{2}$ to $\del{n-1}{1}$ on the
+remaining coordinates, so $\rhotwo(\del{n}{2}) \geq
+\rhotwo(\del{n-1}{1}) = \lceil (n-1)/2 \rceil$ by Labib's
+Proposition~1.5.
+
+Upper bound. Split the coordinates into $A \sqcup B$ with $\abs{A} =
+\lceil n/2 \rceil$, $\abs{B} = \lfloor n/2 \rfloor$. The edges of $K_n$
+are the edges inside $A$, the edges inside $B$, and the edges of the
+complete bipartite graph $K_{A,B}$; these three sets are disjoint, so
+$\del{n}{2} = \del{A}{2} \otimes \ket{0^B} + \ket{0^A} \otimes \del{B}{2}
++ \ind{E(K_{A,B})}$ over $\F$, and a flat in $\F^A$ times a point is a
+flat in $\F^n$. For $K_{a,b}$ with $a = 2p$ and $b = 2q$ even, the
+$pq$ subgraphs $K_{2,2}$ on the pairs $\{a_{2u-1}, a_{2u}\}$ and
+$\{b_{2v-1}, b_{2v}\}$ are edge-disjoint and cover $K_{a,b}$, and each
+$K_{2,2}$ is a $4$-cycle $\{e_\alpha + e_\beta, e_\alpha + e_{\beta'},
+e_{\alpha'} + e_\beta, e_{\alpha'} + e_{\beta'}\}$, an affine plane. If
+$a$ or $b$ is odd, remove one vertex on each odd side; its at most $a +
+b$ edges are covered by pairs of edges, each pair an affine line. Hence
+$\rhotwo(\ind{E(K_{a,b})}) \leq ab/4 + (a+b)/2 + 2$, and with $T(n) =
+\rhotwo(\del{n}{2})$, $T(n) \leq T(\lceil n/2 \rceil) + T(\lfloor n/2
+\rfloor) + n^2/16 + n + 2$. Unrolling, $T(n) \leq (n^2/16)(1 + 1/2 + 1/4
++ \cdots) + O(n \log n) = n^2/8 + O(n \log n)$.
+\end{proof}
+
+\begin{theorem}[no forced depth]
+\label{thm:depth}
+For every $n \geq 7$ there is a decomposition of $\del{n}{2}$ with at most
+$\frac{3}{32} n^2 + o(n^2)$ terms all of whose coefficients lie in
+$\{\pm 1, \pm \frac12\}$, hence with $\min_i v_\pi(c_i) = -2$.
+Consequently no argument that bounds $r$ from below by the $\pi$-adic
+depth $V = -\min_i v_\pi(c_i)$ of a decomposition (in the manner of the
+user's Theorems V$'$, M, BV) can certify more than what it certifies for
+depth $2$, and by Lemma~\ref{lem:coeff} depth is in any case at most
+$r\log_2 r$.
+\end{theorem}
+
+\begin{proof}
+The tile decomposition of Theorem \texttt{thm:tile16} of the paper
+writes the indicator of $K_6$ plus a pendant edge as $\frac12 \ind{A} -
+\frac12 (-1)^{\binom{\abs{x_S}}{2}}\ind{A} + (\ket{e_1 + e_7} -
+\ket{\ind{S}})$, and the tiling theorem \texttt{thm:tiling} writes
+$\del{n}{2}$ as a sum of edge-disjoint copies of this tile plus at most
+$\epsilon\binom n2$ point masses with coefficient $1$. All coefficients
+are in $\{\pm 1, \pm\frac12\}$, and $v_\pi(1/2) = -2$. The rest is
+Lemma~\ref{lem:coeff}.
+\end{proof}
+
+\subsection{The syndrome and squaring machinery in the full-support model}
+
+The following two propositions transplant the user's Theorem SS and
+Theorem SQ-i to the layer target. Both live in the full-support model
+and therefore bound $\frank$, not $\chi$; by Proposition~\ref{prop:lift}
+their only consequence for $\chi$ is a statement about the dimension
+profile.
+
+\begin{proposition}[syndrome dichotomy for the layer, full support]
+\label{prop:ss}
+Let $\del{n}{k} = \sum_{i \leq N} c_i p_i$ with distinct full-support
+quadratic phases $p_i$ (constants absorbed into the $c_i$ so that $p_i^4
+= 1$ pointwise), let $\Gamma$ be the multiplicative group generated by
+the $p_i$, and for $z \in \F^n$ let $\xi_z \in \hat\Gamma$ be the
+evaluation character $g \mapsto g(z)$. Then
+\[
+    N \geq \frac{\abs{\Gamma}}{\abs{\Gamma} - \abs{\{\xi_z : z \notin
+    \Lam{n}{k}\}}},
+\]
+and if the syndrome map $z \mapsto \xi_z$ is onto $\hat\Gamma$ then $N
+\geq \abs{\Gamma}/\binom{n}{k}$. If moreover all $p_i$ are classical,
+$p_i = \pm(-1)^{Q_i}$, then $\abs{\Gamma} \geq 2^{(n - \log_2
+\binom{n}{k})/2}$, so in the surjective classical case $N \geq
+2^{n/2}\binom{n}{k}^{-3/2}$.
+\end{proposition}
+
+\begin{proof}
+Define $C\colon \Gamma \to \C$ by $C(p_i) = c_i$ and $C = 0$ elsewhere,
+and $\hat C(\xi) = \sum_g C(g)\xi(g)$. Then $\hat C(\xi_z) = \sum_i c_i
+p_i(z) = \del{n}{k}(z)$, so $\hat C$ vanishes on $E_{\mathrm{off}} =
+\{\xi_z : z \notin \Lam{n}{k}\}$ and $\abs{\supp \hat C} \leq
+\abs{\Gamma} - \abs{E_{\mathrm{off}}}$. The uncertainty principle on the
+finite abelian group $\Gamma$ (Donoho and Stark; Matolcsi and Sz\H{u}cs)
+gives $\abs{\supp C}\,\abs{\supp \hat C} \geq \abs{\Gamma}$, and
+$\abs{\supp C} = N$. If the syndrome map is onto, $\hat\Gamma =
+E_{\mathrm{off}} \sqcup E_{\mathrm{on}}$ with $E_{\mathrm{on}} = \{\xi_z
+: z \in \Lam{n}{k}\}$ of size at most $\binom nk$.
+
+In the classical case $\Gamma$ is an elementary abelian $2$-group of
+order $2^m$, generated by phases $(-1)^{Q_j}$, $1 \leq j \leq m$, for
+some quadratic polynomials $Q_j \in \F[x]$, and $\xi_z$ is determined
+by the values $Q_1(z), \dots, Q_m(z)$. Two points with the same
+syndrome have the same value of $\del{n}{k}$, so the common level set
+of the $Q_j$
+through a point $x_0 \in \Lam{n}{k}$ is contained in $\Lam{n}{k}$. That
+level set is the common zero set of $Q_j - Q_j(x_0)$, $j \leq m$, a
+system of total degree at most $2m$ with a solution; if $2m < n$,
+Warning's second theorem gives at least $2^{n-2m}$ solutions, so
+$2^{n-2m} \leq \binom nk$. In either case
+\[
+    2m \geq n - \log_2 \binom nk .
+\]
+\end{proof}
+
+\begin{proposition}[squaring dichotomy for the layer, full support]
+\label{prop:sq}
+Let $\del{n}{k} = \sum_{q \in \mathcal A} a(q) (-1)^{q}$ with $\mathcal A$
+a set of $N$ distinct quadratic polynomials over $\F$ with zero constant
+term and all $a(q) \neq 0$; write $\mathcal V$ for the $\F$-vector space
+of such polynomials and extend $a$ by zero to $\mathcal V$. Then either
+(i) $a * a = a$ as functions on $\mathcal V$, in which case $\hat a =
+\ind{\Xi}$ for a set $\Xi \subseteq \hat{\mathcal V}$ and $\del{n}{k}(z)
+= [\Ver_z \in \Xi]$ where $\Ver_z(q) = (-1)^{q(z)}$, or (ii) the
+function $a * a - a$ is nonzero, supported on $\mathcal A + \mathcal A$,
+and satisfies
+\[
+    \sum_{u \in \mathcal V} (a * a - a)(u)\, (-1)^{u(z)} = 0
+    \qquad (z \in \F^n),
+\]
+an exact relation among at most $N(N+3)/2$ quadratic phases. In case
+(i), $N \geq c\, n^2/\log^2 n$ for an absolute constant $c > 0$ when $n
+\geq 4k \log_2 n$.
+\end{proposition}
+
+\begin{proof}
+Since $(-1)^q (-1)^{q'} = (-1)^{q + q'}$ and $\del{n}{k}^2 = \del{n}{k}$,
+\[
+    \sum_{u \in \mathcal V} (a * a)(u) (-1)^{u(z)} = \del{n}{k}(z)^2 =
+    \del{n}{k}(z) = \sum_{u} a(u) (-1)^{u(z)}
+\]
+for every $z$, where $(a * a)(u) = \sum_{q + q' = u} a(q) a(q')$ is
+supported on $\mathcal A + \mathcal A$. This is the dichotomy. In case
+(i), with $\hat a(\xi) = \sum_q a(q) (-1)^{\ip{\xi}{q}}$ for $\xi \in
+\hat{\mathcal V}$, convolution becomes multiplication, so $\hat a^2 =
+\hat a$ and $\hat a = \ind{\Xi}$. The map $\Ver_z\colon q \mapsto q(z)$
+is $\F$-linear in $q$, hence a character of $\mathcal V$, and $\sum_q
+a(q)(-1)^{q(z)} = \hat a(\Ver_z)$, which is the displayed formula.
+
+For the bound in case (i): $\ind{\Xi}$ is a Boolean function on the
+group $\hat{\mathcal V} \cong \F^{\dim \mathcal V}$ whose Fourier
+transform is, up to normalization, $a$, so its Fourier sparsity is $N$.
+Sanyal's theorem (Theory of Computing 15, 2019) gives $\dim_{\F}
+\operatorname{span}(\mathcal A) \leq C\sqrt{N}\log N$. On the other hand
+$\del{n}{k}(z)$ is a function of $(q(z))_{q \in \mathcal A}$, hence of
+$(Q_1(z), \dots, Q_m(z))$ for a basis $Q_1, \dots, Q_m$ of
+$\operatorname{span}(\mathcal A)$, and the argument of
+Proposition~\ref{prop:ss} gives $m \geq (n - \log_2 \binom nk)/2 \geq n/4$
+under the stated hypothesis. Combining, $\sqrt N \log N \geq n/(4C)$,
+which gives the claim.
+\end{proof}
+
+\begin{remark}
+Both propositions are the user's arguments with $\abs{E_{\mathrm{on}}}
+\leq \binom nk$ in place of $\abs{E_{\mathrm{on}}} = 1$; the layer costs
+a factor $\binom nk$ against the point mass and nothing else. The
+general-support obstruction is structural: with affine supports the
+pointwise products $s_i s_j = \ind{A_i \cap A_j} i^{q_i + q_j}$ do not
+lie in a group, so neither $\Gamma$ nor the convolution on $\mathcal V$
+exists. What survives of the squaring identity for general support is
+Proposition~\ref{prop:product} in Section~\ref{sec:D}.
+\end{remark}
+
+\subsection{Verdict on Route A}
+
+The symmetrization, staircase, Pfaffian, and normal-form results do not
+apply (Table~\ref{tab:inventory}). The $\pi$-adic route applies but
+certifies nothing: the layer has decompositions of depth $2$ and
+quadratic size (Theorem~\ref{thm:depth}), so a depth argument would have
+to prove $r = \Omega(n^2)$ for depth-$2$ decompositions, which by
+Proposition~\ref{prop:pi} is a statement about $\F$-relations among
+flats and about $\rhotwo$; the latter is between $\lceil (n-1)/2\rceil$
+and $n^2/8 + O(n\log n)$ (Proposition~\ref{prop:rho2}) and its true
+order is open.
+
+\begin{open}
+\label{open:rho2}
+Is $\rhotwo(\del{n}{2}) = \Theta(n^2)$? A proof would give $\chi \geq
+\rhotwo$ for decompositions with $\pi$-integral coefficients
+(Proposition~\ref{prop:pi}, $V = 0$), and nothing for general ones.
+\end{open}
+
+\section{Route B: Gowers norms and quadratic-phase correlations}
+\label{sec:B}
+
+For $k \geq 1$ and $f\colon \F^n \to \C$ the Gowers norm is
+\[
+    \norm{f}_{U^k}^{2^k} = \E_{x, h_1, \dots, h_k \in \F^n}
+    \prod_{\omega \in \{0,1\}^k} \mathcal{C}^{\abs{\omega}}
+    f\bigl(x + \omega_1 h_1 + \cdots + \omega_k h_k\bigr),
+\]
+where $\mathcal{C}$ is complex conjugation; $\norm{f}_{U^2}^4 =
+\sum_\alpha \abs{\hat f(\alpha)}^4$, $\norm{f}_{U^k}$ is a norm for $k
+\geq 2$, $\norm{f}_{U^k} \leq \norm{f}_{U^{k+1}}$, and
+$\norm{f}_{U^{k+1}}^{2^{k+1}} = \E_h \norm{\Delta_h f}_{U^k}^{2^k}$ with
+$\Delta_h f(x) = f(x+h)\overline{f(x)}$. The dual norm is $\norm{f}_{U^k
+*} = \sup\{\abs{\ip{f}{g}} : \norm{g}_{U^k} \leq 1\}$.
+
+\subsection{Gowers norms of stabilizer states}
+
+\begin{proposition}
+\label{prop:gowers-stab}
+Let $s \in \Stab_n$ have dimension $d$ and phase rank $\rho$. Then
+\[
+    \norm{s}_{U^2}^4 = 2^{3(d-n) - \rho},
+    \qquad
+    \norm{s}_{U^k}^{2^k} = 2^{(k+1)(d-n)} \quad (k \geq 3),
+\]
+so $\norm{s}_{U^k} = \norm{s}_{L^{p_k}}$ with $p_k = 2^k/(k+1)$ for every
+$k \geq 3$; in particular $\norm{s}_{U^3} = \norm{s}_2 = 2^{(d-n)/2}$.
+Moreover $\norm{s}_{U^3 *} \leq 1$.
+\end{proposition}
+
+\begin{proof}
+Write $s = \ind{A} i^{q}$ with $A = x_0 + V$. The product in the
+definition of $\norm{s}_{U^k}^{2^k}$ vanishes unless $x \in A$ and $h_1,
+\dots, h_k \in V$: if $x \in A$ then $x + h \in A$ exactly when $h \in
+V$, and if $x \notin A$ the factor $\omega = 0$ vanishes. The
+probability of this event is $2^{d-n} \cdot 2^{k(d-n)}$. On the event,
+the product is $i^{\Delta_{h_1}\cdots\Delta_{h_k} q(y)}$ in the additive
+sense on $\Z_4$, where $y$ are the coordinates of $x$. The first
+additive derivative of $q$ is $\Delta_h q(y) = q(y + h) - q(y)$; since
+$q$ is a nonclassical polynomial of degree at most $2$ (Labib,
+arXiv:2107.10551, Section~3), $\Delta_h q$ has degree at most $1$,
+$\Delta_{h'}\Delta_h q$ is the constant $2B(h, h')$, and every third
+derivative vanishes. For $k \geq 3$ the product is therefore $1$ on the
+event, which gives $2^{(k+1)(d-n)}$; and $\norm{s}_p^p = 2^{d-n}$ for
+every $p$, so $\norm{s}_{U^k} = 2^{(k+1)(d-n)/2^k} = \norm{s}_{p_k}$. For
+$k = 2$ the product on the event is $(-1)^{B(h_1, h_2)}$, and
+for fixed $h_1$ the map $h_2 \mapsto B(h_1, h_2)$ is a linear functional
+on $V$ that vanishes identically exactly when $h_1$ lies in the radical
+of $B$, a subspace of dimension $d - \rho$; hence $\E_{h_1, h_2 \in V}
+(-1)^{B(h_1,h_2)} = 2^{-\rho}$. (The formula was checked against every
+stabilizer state for $n \leq 4$, where odd $\rho$ occurs;
+Appendix~\ref{app:num}.)
+
+For the dual norm, Proposition~\ref{prop:lift} writes $s$ as
+$2^{-(n-d)}\sum_{\beta \in V^\perp} \pm \chi_\beta \varphi$ with
+$\chi_\beta$ characters and $\varphi$ a full-support quadratic phase.
+For any $g$ and any full-support quadratic phase $\psi$,
+\[
+    \abs{\ip{g}{\psi}}^2 \leq \E_h \abs{\ip{\Delta_h g}{\Delta_h \psi}}
+    \leq \E_h \norm{\Delta_h g}_{U^2}
+    \leq \bigl(\E_h \norm{\Delta_h g}_{U^2}^4\bigr)^{1/4}
+    = \norm{g}_{U^3}^2 :
+\]
+the first step is Cauchy--Schwarz applied to $\abs{\E_x g(x)
+\overline{\psi(x)}}^2 = \abs{\E_{x,h} g(x+h)\overline{g(x)}
+\overline{\psi(x+h)}\psi(x)}$, the second uses that $\Delta_h \psi$ is a
+constant times a character $\chi$, so $\abs{\ip{G}{\chi}} = \abs{\hat
+G(\alpha)} \leq \norm{\hat G}_4 = \norm{G}_{U^2}$, and the third is
+Jensen. Hence $\abs{\ip{g}{s}} \leq 2^{-(n-d)} \cdot 2^{n-d}
+\norm{g}_{U^3}$.
+\end{proof}
+
+Stabilizer states are thus extremal for the inequality $\norm{f}_{U^k}
+\leq \norm{f}_{L^{p_k}}$ of Eisner and Tao for every $k \geq 3$; their
+Gowers norms carry no information beyond $d$ (and $\rho$ at $k = 2$).
+
+\subsection{Gowers norms of the layer indicators}
+
+\begin{lemma}[flats inside the second layer]
+\label{lem:flats}
+The affine subspaces of $\F^n$ contained in $\Lam{n}{2}$ are the points,
+the pairs of distinct edges, and the $4$-cycles $\{e_a + e_b, e_b +
+e_c, e_c + e_d, e_d + e_a\}$ on four distinct vertices. There is no
+affine subspace of dimension $3$ inside $\Lam{n}{2}$, and none of
+dimension $2$ inside $\Lam{n}{1}$.
+\end{lemma}
+
+\begin{proof}
+Identify a weight-$2$ string with an edge of $K_n$. An affine subspace
+is closed under $x + y + z$ for any three of its points. Let $F$ be a set
+of at least four edges forming an affine subspace. If $F$ contains two
+disjoint edges $ab$ and $cd$, then for every further edge $z \in F$ the
+string $ab + cd + z$ has weight $2$, which forces $z \subseteq \{a, b,
+c, d\}$, so $F \subseteq E(K_4)$, and closure under triple sums then
+forces $F$ to be one of the $4$-cycles of $K_4$ ($ab + cd + ac = bd$,
+while $ab + cd + z$ for $z \in \{ac, ad, bc, bd\}$ stays inside $K_4$,
+and a $5$-element or $6$-element affine set is impossible since affine
+subspaces have size $2^t$ and $\abs{E(K_4)} = 6 < 8$). If $F$ has no two
+disjoint edges, $F$ is a star or a triangle; a triangle has $3$ edges,
+and a star with edges $ab_1, ab_2, ab_3$ has $ab_1 + ab_2 + ab_3 = a +
+b_1 + b_2 + b_3$ of weight $4$. So an affine subspace of $\Lam{n}{2}$
+with at least four points is a $4$-cycle, which has exactly four points;
+this excludes dimension $3$. In $\Lam{n}{1}$ any three distinct points
+sum to a string of weight $3$, which excludes dimension $2$.
+\end{proof}
+
+\begin{proposition}[exact Gowers norms of the first two layers]
+\label{prop:gowers-layer}
+With $n_2 = \binom n2$,
+\begin{align*}
+    2^{3n}\norm{\del{n}{1}}_{U^2}^4 &= 3n^2 - 2n, &
+    2^{4n}\norm{\del{n}{1}}_{U^3}^8 &= 7n^2 - 6n, \\
+    2^{3n}\norm{\del{n}{2}}_{U^2}^4 &= 3n_2^2 - 2n_2 + 72\binom n4, &
+    2^{4n}\norm{\del{n}{2}}_{U^3}^8 &= 7n_2^2 - 6n_2 + 504\binom n4 .
+\end{align*}
+In particular $\norm{\del{n}{k}}_{U^3} = \Theta(n^{k/2})\, 2^{-n/2}$ for
+$k = 1, 2$, against $\norm{\del{n}{k}}_2 = \binom nk^{1/2} 2^{-n/2}$.
+\end{proposition}
+
+\begin{proof}
+For an indicator $\ind{S}$, $2^{3n}\norm{\ind{S}}_{U^2}^4$ counts the
+quadruples $(x, y, z, w) \in S^4$ with $x + y + z + w = 0$, and
+$2^{4n}\norm{\ind{S}}_{U^3}^8$ counts the quadruples $(x, h_1, h_2, h_3)$
+with all eight points $x + \omega \cdot h$ in $S$, that is, the affine
+parallelepipeds inside $S$ counted with their parametrizations.
+
+$U^2$, $k = 1$: four unit vectors sum to zero only if they form two
+equal pairs: $n$ quadruples with all four equal and $3 n(n-1)$ with two
+distinct values, each pattern of positions counted by the three ways to
+pair four positions. $U^2$, $k = 2$: four edges with even degree at every
+vertex form either two equal pairs ($n_2 + 3n_2(n_2 - 1)$ quadruples as
+before) or the four edges of a $4$-cycle in some order ($3\binom n4$
+cycles, $4!$ orders each), and no other configuration, since a
+multigraph with four edges and all degrees even is one of these.
+
+$U^3$: by Lemma~\ref{lem:flats}, the span $H$ of $(h_1, h_2, h_3)$ must
+have dimension $t \leq 1$ for $S = \Lam{n}{1}$ and $t \leq 2$ for $S =
+\Lam{n}{2}$, with $x + H \subseteq S$. For $t = 0$ there are $\abs{S}$
+choices of $x$. For $t = 1$ choose the ordered pair $(x, x + h)$ of
+distinct points of $S$ in $\abs{S}(\abs{S} - 1)$ ways and then $(h_1,
+h_2, h_3) \in \{0, h\}^3 \setminus \{0\}$ in $7$ ways. For $t = 2$
+(second layer only) choose $x$ and a $4$-cycle through it in $4 \cdot
+3\binom n4$ ways, and then a triple spanning the plane $H \cong \F^2$ in
+$4^3 - 22 = 42$ ways ($22$ triples lie in one of the three lines through
+$0$, the zero triple counted once). Summing gives $7\abs{S}^2 - 6\abs{S}$
+plus, for the second layer, $12 \cdot 42\binom n4 = 504 \binom n4$.
+The orders of growth follow. All four formulas agree with direct
+computation for $3 \leq n \leq 8$ (Appendix~\ref{app:num}).
+\end{proof}
+
+\subsection{What the norms say about decompositions}
+
+\begin{theorem}[Gowers-norm inequalities are coefficient-weighted]
+\label{thm:gowers-vacuous}
+Let $\del{n}{k} = \sum_{i \leq r} c_i s_i$ with $\dim s_i = d_i$.
+\begin{enumerate}
+\item The triangle inequality in $U^3$ gives $\sum_i \abs{c_i}
+2^{d_i/2} \geq 2^{n/2}\norm{\del{n}{k}}_{U^3}$, and this is implied by
+the triangle inequality in $\ell^2$, $\sum_i \abs{c_i} 2^{d_i/2} \geq
+\binom nk^{1/2}$, because $\norm{\ind{S}}_{U^3} \leq \norm{\ind{S}}_2$
+for every set $S$.
+\item The triangle inequality in $U^2$ gives $\sum_i \abs{c_i}
+2^{(3d_i - \rho_i)/4} \geq 2^{3n/4}\norm{\del{n}{k}}_{U^2}$ with $\rho_i$
+the phase rank of $s_i$. It is not implied by the $\ell^2$ inequality,
+since $\norm{s}_{U^2} \leq \norm{s}_2$ with strict inequality when $\rho
+> d - n$; it is implied by $\sum_i \abs{c_i} 2^{d_i/2} \geq \binom
+nk^{3/4}$, and for $k = 2$ by $\sum_i \abs{c_i} 2^{d_i/2} \geq (3n_2^2 -
+2n_2 + 72\binom n4)^{1/4} \leq 1.4\,n$.
+\item The dual-norm inequality gives $\sum_i \abs{c_i} \geq
+\norm{\del{n}{k}}_{U^3 *}$, and $\norm{\del{n}{k}}_{U^3 *} \leq
+\binom nk^{1/2} 2^{-n/4}$, while trivially $\sum_i \abs{c_i} \geq 1$.
+\item Every stabilizer state satisfies $\norm{s}_{U^k} = \norm{s}_{L^{p_k}}$
+for $k \geq 3$, so no inequality of the form $\Phi(\norm{\cdot}_{U^k})$
+distinguishes a stabilizer state from any other function with the same
+$L^{p_k}$ norm.
+\end{enumerate}
+Consequently every lower bound on $r$ obtained from the triangle or
+dual-norm inequalities for $U^2$ and $U^3$ is a consequence of a
+coefficient-weighted statement of the form $\sum_i \abs{c_i} 2^{d_i/2}
+\geq M$ with $M \leq \binom nk^{3/4}$; for $U^3$ the $\ell^2$ triangle
+inequality ($M = \binom nk^{1/2}$) suffices.
+\end{theorem}
+
+\begin{proof}
+(1) $\norm{s_i}_{U^3} = 2^{(d_i - n)/2}$ by
+Proposition~\ref{prop:gowers-stab}, so the triangle inequality reads as
+stated. For an indicator, $2^{4n}\norm{\ind{S}}_{U^3}^8$ counts
+parallelepipeds inside $S$, each determined by its four points $x, x +
+h_1, x + h_2, x + h_3 \in S$, so it is at most $\abs{S}^4 = 2^{4n}
+\norm{\ind{S}}_2^8$.
+(1$'$) $\norm{s_i}_{U^2} = 2^{(3(d_i - n) - \rho_i)/4}$ by
+Proposition~\ref{prop:gowers-stab}; multiplying by $2^{3n/4}$ gives the
+stated form. Since $\rho_i \leq d_i$, $2^{(3d_i - \rho_i)/4} \geq
+2^{d_i/2}$, so the inequality follows from $\sum_i \abs{c_i} 2^{d_i/2}
+\geq 2^{3n/4}\norm{\del{n}{k}}_{U^2}$; and $2^{3n}\norm{\ind{S}}_{U^2}^4$
+counts the quadruples of $S^4$ with zero sum, each determined by three
+of its entries, so it is at most $\abs{S}^3$, which gives $M = \binom
+nk^{3/4}$; for $k = 2$ the exact count of
+Proposition~\ref{prop:gowers-layer} gives the stated value, and $(3n_2^2
++ 72\binom n4)^{1/4} \leq (15 n^4/4)^{1/4} < 1.4\,n$. The comparison
+$\norm{s}_{U^2} \leq \norm{s}_2$ is $3(d-n) - \rho \leq 2(d-n)$, that is
+$\rho \geq d - n$, which always holds, with equality only for $\rho = 0$
+and $d = n$.
+(2) $\norm{s_i}_{U^3 *} \leq 1$ by Proposition~\ref{prop:gowers-stab},
+and $\norm{\cdot}_{U^2} \leq \norm{\cdot}_{U^3}$ makes the $U^3$ unit
+ball a subset of the $U^2$ unit ball, so $\norm{f}_{U^3 *} \leq
+\norm{f}_{U^2 *} = \norm{\hat f}_{4/3}$, the last equality by H\"older
+duality between $\ell^{4/3}$ and $\ell^4$ on the Fourier side. By
+H\"older on $2^n$ coordinates, $\norm{\hat f}_{4/3} \leq 2^{n/4}
+\norm{\hat f}_2 = 2^{n/4}\norm{f}_2$, and $\norm{\del{n}{k}}_2 =
+\binom nk^{1/2} 2^{-n/2}$. The trivial bound is $\sum_i \abs{c_i} \geq
+\norm{\del{n}{k}}_\infty / \max_i \norm{s_i}_\infty = 1$.
+(3) is Proposition~\ref{prop:gowers-stab}.
+\end{proof}
+
+\begin{remark}[correlations]
+The largest correlation of the normalized Dicke state with a stabilizer
+state is the stabilizer fidelity, $F(D(n,k)) = \Theta_k(n^{-k})$
+(the fidelity lemma of the exact-transfer note, with $F(W_n) = 9/(4n)$
+exactly by Labib). Through Cauchy--Schwarz this is
+Proposition~4.2 of lower\_bound\_attempt.md, $r\norm{a}_2^2 \geq
+1/F$, the coefficient-weighted statement that the conditioning route
+of the record starts from. Nothing in the Gowers-norm calculus improves
+it: the inverse theorem for $U^3$ converts a large $U^3$ norm into a
+large correlation with some quadratic phase, and the target's $U^3$ norm
+is exponentially small (Proposition~\ref{prop:gowers-layer}) for the
+reason of sparsity alone.
+\end{remark}
+
+\subsection{Verdict on Route B}
+
+Every Gowers-norm quantity of a stabilizer state is a function of its
+dimension and, at $k = 2$ only, of the rank of its phase form, and every
+inequality derived from them is implied by a coefficient-weighted
+statement $\sum_i \abs{c_i} 2^{d_i/2} \geq M$ with $M$ polynomial in $n$
+(Theorem~\ref{thm:gowers-vacuous}). The cancellation between terms is
+invisible: the norms see $\sum_i \abs{c_i}\norm{s_i}$, never the phases.
+Restricting the analysis to the layer does not help either: on
+$\Lam{n}{k}$ the restrictions $s_i|_{\Lam{n}{k}}$ span all of
+$\C^{\Lam{n}{k}}$ (record, R1), and the quantity that would have to be
+large, the target's norm relative to the terms', is again a coefficient
+statement. Route B is closed as a source of coefficient-free bounds.
+
+\section{Route C: the dual method}
+\label{sec:C}
+
+A vector $\psi$ lies in $\operatorname{span}(s_1, \dots, s_r)$ if and
+only if every functional vanishing on all $s_i$ vanishes on $\psi$. Two
+ways to use this were proposed: a fixed family of test vectors against
+which the terms are mostly orthogonal and the target is not, and a
+fixed linear map whose images of the terms are easier to count.
+
+\subsection{Fixed families of test vectors}
+
+For a finite family $\mathcal F$ of nonzero vectors and a vector $v$
+let $h_{\mathcal F}(v) = \abs{\{\tau \in \mathcal F : \ip{\tau}{v} \neq
+0\}}$. If $\psi = \sum_{i \leq r} c_i s_i$ then every $\tau$
+orthogonal to all $s_i$ is orthogonal to $\psi$, so $h_{\mathcal F}(\psi)
+\leq \sum_i h_{\mathcal F}(s_i)$ and
+\[
+    r \geq \frac{h_{\mathcal F}(\psi)}{\max_{s \in \Stab_n}
+    h_{\mathcal F}(s)} .
+\]
+This is the counting form of the dual method; the record's Pauli-support
+count is the special case $\mathcal F = $ Pauli operators applied to the
+density matrix.
+
+\begin{theorem}[the counting form certifies less than $2$]
+\label{thm:design}
+For every $n \geq 1$, every finite family $\mathcal F$ of nonzero vectors
+in $\C^{2^n}$, and every nonzero $\psi$,
+\[
+    \frac{h_{\mathcal F}(\psi)}{\max_{s \in \Stab_n} h_{\mathcal F}(s)}
+    < 2 .
+\]
+\end{theorem}
+
+\begin{proof}
+Let $s$ be a uniformly random unit stabilizer state (a uniformly random
+element of $\Stab_n$, normalized). The unit stabilizer states form a
+complex projective $2$-design (Gross, Audenaert, and Eisert, J.\ Math.\
+Phys.\ 48, 2007; they are even a $3$-design for qubits by Kueng and
+Gross and by Webb, 2015), so for a fixed nonzero $\tau$ the random
+variable $X = \abs{\ip{\tau}{s}}^2$ has the Haar moments
+\[
+    \E X = \frac{\norm{\tau}^2}{2^n},
+    \qquad
+    \E X^2 = \frac{2\norm{\tau}^4}{2^n(2^n + 1)} .
+\]
+The Paley--Zygmund inequality $\Pr[X > 0] \geq (\E X)^2/\E X^2$ gives
+$\Pr[\ip{\tau}{s} \neq 0] \geq (2^n+1)/(2 \cdot 2^n) > 1/2$. Summing over
+$\tau \in \mathcal F$, $\E_s h_{\mathcal F}(s) > \abs{\mathcal F}/2$, so
+some stabilizer state has $h_{\mathcal F}(s) > \abs{\mathcal F}/2 \geq
+h_{\mathcal F}(\psi)/2$.
+\end{proof}
+
+The numbers behind the theorem for small $n$: a fixed stabilizer state
+is non-orthogonal to $17/24$ of all stabilizer states at $n = 3$ and to
+$11/16$ at $n = 4$, a random vector to all of them, and $\del{n}{2}$ to
+$88\%$ and $86\%$ respectively (Appendix~\ref{app:num}). The weighted
+variants of the count, $\sum_\tau \abs{\ip{\tau}{v}}^2$ and the like,
+are Parseval-type quantities whose comparison between target and terms
+reintroduces the coefficients; they are the fidelity bound again.
+
+\subsection{Fixed linear maps and isotypic projections}
+
+For a linear map $L$ on $\C^{2^n}$ define $\chi_L(\psi)$ as the least
+number of stabilizer states $t_j$ with $L\psi \in \operatorname{span}(L
+t_j)$; then $\chi_L(\psi) \leq \chi(\psi)$, with equality for $L$
+injective on the relevant span. The natural $S_n$-equivariant choices
+are the isotypic projections $P_\lambda$ onto the components of type
+$\lambda \vdash n$ of the permutation action, and the restrictions to
+layers.
+
+\begin{proposition}
+\label{prop:isotypic}
+For the symmetrizer $P_{(n)}$ and for the restriction $R_k\colon \psi
+\mapsto \psi|_{\Lam{n}{k}}$ one has $\chi_L(\del{n}{k}) = 1$; more
+generally $\chi_L(\del{n}{k}) = 1$ for every $L$ that maps some
+stabilizer state to a nonzero multiple of $L\del{n}{k}$. For $\lambda
+\neq (n)$, $P_\lambda \del{n}{k} = 0$ and $\chi_{P_\lambda}$ carries no
+information.
+\end{proposition}
+
+\begin{proof}
+$P_{(n)}\ket{x} = \binom nk^{-1}\del{n}{k}$ for $\abs{x} = k$, and
+$R_k\ket{+}^{\otimes n} = R_k \del{n}{k}$, the constant function $1$ on
+the layer; both $\ket{x}$ and $\ket{+}^{\otimes n}$ are stabilizer
+states. The last claim follows from $P_\lambda P_{(n)} = 0$ and
+$\del{n}{k} = P_{(n)}\del{n}{k}$.
+\end{proof}
+
+\subsection{Decomposition-adapted certificates}
+
+Labib's Proposition~3.8 shows that non-membership of $W_n$ in the span
+of fewer than $\lceil n/2 \rceil$ stabilizer states is always certified
+by a single stabilizer state $\tau$ orthogonal to the terms and not to
+$W_n$; the certificate is built from the decomposition by the
+projection--restriction induction. For $\del{n}{2}$ the analogous
+question is whether, for every tuple $T$ with $\del{n}{2} \notin
+\operatorname{span} T$, the stabilizer states in $T^\perp$ span
+$T^\perp$ (then a stabilizer certificate exists). The computation of
+Appendix~\ref{app:num} finds no failure of the spanning property for
+any single stabilizer state or any pair at $n = 3$, for any single state
+at $n = 4$, and for $20\,000$ sampled pairs at $n = 4$; a stabilizer
+certificate for $\del{n}{2}$ existed in every tested case. This is data,
+not a theorem, and it is consistent with the certificate problem being
+as hard as the rank problem: the family of all stabilizer states is
+complete as a certificate family exactly to the extent that
+Theorem~\ref{thm:design} says it is useless as a counting family.
+
+\begin{open}
+\label{open:cert}
+Is $T^\perp$ spanned by the stabilizer states it contains for every set
+$T$ of stabilizer states? A counterexample would be a set $T$ whose
+orthogonal complement contains a vector orthogonal to every stabilizer
+state in $T^\perp$; no such set was found at $n \leq 4$ in the cases
+tested.
+\end{open}
+
+\subsection{Verdict on Route C}
+
+The counting form is dead by the $2$-design property
+(Theorem~\ref{thm:design}), the fixed-map form collapses on every
+$S_n$-equivariant map because point masses are stabilizer states
+(Proposition~\ref{prop:isotypic}), and the adapted form is complete but
+is the original problem: a certificate is a vector in $T^\perp$ not
+orthogonal to the target, and constructing it for an arbitrary $T$ is
+what the projection--separation induction does, with its linear ceiling
+(Proposition \texttt{prop:exponent} of the paper).
+
+\section{Route D: off-layer cancellation as a constraint system}
+\label{sec:D}
+
+Fix a decomposition $\del{n}{k} = \sum_{i \leq r} c_i s_i$ with $s_i =
+\ind{A_i} i^{q_i}$ of dimension $d_i$. A term of dimension $d_i$ has
+$2^{d_i}$ points on its flat and at most $\sum_{j \leq \min(k, d_i)}
+\binom{d_i}{j}$ of them on the layer (choose $d_i$ coordinates on which
+$A_i$ projects injectively; a weight-$k$ point projects to weight at most
+$k$); everything else must cancel against the other terms.
+
+\subsection{Cells: the lossless formulation and its pointwise ceiling}
+
+\begin{definition}
+The cell vector of $x \in \F^n$ is $\xi(x) = (s_1(x), \dots, s_r(x)) \in
+(\{0\} \cup \{\pm 1, \pm i\})^r$. The cell of $x$ is $\xi^{-1}(\xi(x))$.
+\end{definition}
+
+\begin{proposition}[the constraint system]
+\label{prop:cells}
+\begin{enumerate}
+\item $\del{n}{k} \in \operatorname{span}(s_1, \dots, s_r)$ if and only if
+there is $c \in \C^r$ with $c \cdot \xi(x) = 0$ for every $x \notin
+\Lam{n}{k}$ and $c \cdot \xi(x) = 1$ for every $x \in \Lam{n}{k}$.
+Equivalently, the cell vectors of the off-layer points span a subspace
+$U \subseteq \C^r$ and the cell vectors of the layer points all lie in
+one affine hyperplane parallel to $U$ and disjoint from $U$.
+\item The off-layer equations $c \cdot \xi(x) = 0$, $x \notin \Lam{n}{k}$,
+have rank exactly $r - \dim W_\Lambda$, where $W_\Lambda = \{w \in
+\operatorname{span}(s_i) : \supp w \subseteq \Lam{n}{k}\}$; in
+particular at most $r - 1$ of the $2^n - \binom nk$ equations are
+linearly independent whenever the decomposition exists.
+\item In every decomposition, $\del{n}{k}$ is a function of the $r$
+stabilizer functions,
+\[
+    \del{n}{k}(x) = \Phi\bigl(s_1(x), \dots, s_r(x)\bigr),
+    \qquad \Phi(\xi) = c \cdot \xi .
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) is the identity $\sum_i c_i s_i(x) = \del{n}{k}(x)$ read pointwise;
+the geometric reformulation says that the linear functional $c$ vanishes
+on $U$ and equals $1$ on the layer cells. (2) The matrix of the off-layer
+system is $M_{\mathrm{off}} = (s_i(x))_{x \notin \Lam{n}{k},\, i}$, and
+$c \in \ker M_{\mathrm{off}}$ exactly when $\sum_i c_i s_i$ is supported
+on the layer; when the $s_i$ are linearly independent, which we may
+assume after discarding dependent terms, $\ker M_{\mathrm{off}} \cong
+W_\Lambda$, and $W_\Lambda \ni \del{n}{k} \neq 0$. (3) is (1).
+\end{proof}
+
+Item (3) is the input of the restriction method of Peleg, Shpilka, and
+Volk and of Labib's ``stabilizer function complexity'' $\sfc(f)$, the
+least $m$ such that $f = \Phi(t_1, \dots, t_m)$ pointwise for stabilizer
+states $t_j$ and some $\Phi\colon \C^m \to \C$. Labib shows
+$\sfc(\del{n}{1}) \leq 2\lceil \log_2 n \rceil$. The layer indicators
+behave the same way.
+
+\begin{theorem}[pointwise ceiling]
+\label{thm:sfc}
+For $1 \leq k \leq n$, $\sfc(\del{n}{k}) \leq \lceil e (k+2)^2 \ln n
+\rceil + 1$. Consequently every lower-bound argument whose only input is
+item (3) of Proposition~\ref{prop:cells}, that is, an argument valid for
+all functions of the form $\Phi(t_1, \dots, t_r)$, certifies at most $r
+\geq \lceil e(k+2)^2 \ln n\rceil + 1 = O_k(\log n)$.
+\end{theorem}
+
+\begin{proof}
+For $S \subseteq [n]$ let $u_S = \ind{\{x : x_j = 0 \ \forall j \in
+S\}}$, the indicator of a coordinate subspace, a stabilizer state. Call a
+pair $(x, j)$ with $\abs{x} \leq k+1$, $j \notin \supp x$, separated by
+$S$ if $S \cap \supp x = \emptyset$ and $j \in S$. Choose $m$ random sets
+$S_1, \dots, S_m$, each containing every coordinate independently with
+probability $p = 1/(k+2)$. A fixed pair is separated by a fixed $S_t$
+with probability $(1-p)^{\abs{x}} p \geq (1 - 1/(k+2))^{k+1}/(k+2) \geq
+1/(e(k+2))$, using $(1 - 1/m)^{m-1} \geq e^{-1}$ for $m \geq 2$. The
+number of pairs is at most $\sum_{j \leq k+1}\binom nj (n - j) \leq
+n^{k+2}$, so the probability that some pair is separated by none of the
+$S_t$ is at most $n^{k+2}(1 - 1/(e(k+2)))^m \leq \exp((k+2)\ln n -
+m/(e(k+2)))$, which is less than $1$ for $m > e(k+2)^2\ln n$. Fix such a
+family.
+
+Given $x$, let $Y(x) = \bigcap_{t :\, u_{S_t}(x) = 1} ([n] \setminus
+S_t)$, with $Y(x) = [n]$ if the intersection is empty. Since $u_{S_t}(x)
+= 1$ means $\supp x \cap S_t = \emptyset$, we have $\supp x \subseteq
+Y(x)$ always. If $\abs{x} \leq k+1$ and $j \notin \supp x$, some $S_t$
+separates $(x, j)$, so $j \notin Y(x)$; hence $Y(x) = \supp x$. If
+$\abs{x} \geq k+2$ then $\abs{Y(x)} \geq \abs{x} \geq k+2$. Therefore
+$[\abs{x} = k] = [\abs{Y(x)} = k]$, and $Y(x)$ is a function of
+$(u_{S_1}(x), \dots, u_{S_m}(x))$. The consequence is immediate: the
+argument would apply to this representation.
+\end{proof}
+
+This sharpens Proposition~4.3 of lower\_bound\_attempt.md (the PSV
+mechanism is linear by construction) to a logarithmic ceiling for every
+argument that forgets the coefficients, and it locates where the
+coefficients enter: they are the single linear functional $\Phi = c
+\cdot (\,\cdot\,)$ on the cell vectors, and Proposition~\ref{prop:cells}
+(1) says the whole content of the problem is that $\Phi$ is linear. Item
+(2) says that counting constraints against unknowns is vacuous, since
+the off-layer constraints are redundant down to rank at most $r - 1$
+whenever a decomposition exists; the difficulty is to identify which
+$r - 1$ points carry independent constraints, which depends on the
+decomposition.
+
+\subsection{Products: the general-support squaring identity}
+
+\begin{proposition}[algebra dichotomy]
+\label{prop:product}
+Let $W = \operatorname{span}(s_1, \dots, s_r)$ with the $s_i$ linearly
+independent and $\del{n}{k} \in W$. The pointwise products $s_i s_j =
+\ind{A_i \cap A_j} i^{q_i + q_j}$ are stabilizer states or zero, and
+$\sum_{i,j} c_i c_j s_i s_j = \sum_i c_i s_i$. Exactly one of the
+following holds.
+\begin{enumerate}
+\item $W$ is closed under pointwise multiplication. Then $W$ has a basis
+of indicators $\ind{B_1}, \dots, \ind{B_r}$ of pairwise disjoint
+nonempty sets, the $B_j$ are exactly the nonzero cells of the
+decomposition, every $s_i$ is constant on every $B_j$, and $\Lam{n}{k}$
+is a union of cells.
+\item Some product $s_i s_j$ lies outside $W$, and then the displayed
+identity is a nontrivial linear relation among at most $r(r+3)/2$
+stabilizer states whose coefficients are prescribed by $c$.
+\end{enumerate}
+In case (1), if moreover the supports $A_i$ are pairwise disjoint, then
+every $s_i$ is supported inside $\Lam{n}{k}$ and $r \geq \binom nk /
+\max\{\abs{A} : A \text{ an affine flat inside } \Lam{n}{k}\}$; for $k =
+2$ this is $r \geq \binom n2/4$.
+\end{proposition}
+
+\begin{proof}
+The product of two quadratic phases on flats is a quadratic phase on the
+intersection flat, so $s_i s_j \in \Stab_n \cup \{0\}$, and the identity
+is $\del{n}{k}^2 = \del{n}{k}$. If $W$ is closed under multiplication,
+it is a finite-dimensional commutative algebra of functions on the
+finite set $X = \bigcup_i A_i$, closed under pointwise product and
+containing, for each $w \in W$, all polynomials in $w$; such an algebra
+is spanned by its minimal idempotents, which are indicators of disjoint
+sets $B_1, \dots, B_m$ with $m = \dim W = r$. Every $w \in W$ is a
+combination of the $\ind{B_j}$, hence constant on each $B_j$; conversely
+two points with the same cell vector have the same value under every
+element of $W$, so the $B_j$ are unions of cells, and since the $r$ cell
+indicators of the nonzero cells are linearly independent functions
+contained in the span of the $\ind{B_j}$, they coincide with the $B_j$.
+Since $\del{n}{k} \in W$ the layer is a union of cells. If (1) fails,
+some product is outside $W$ and the identity, which involves the
+products and the $s_i$, is a nontrivial relation; the number of distinct
+vectors involved is at most $\binom r2 + r + r$. For the last claim,
+disjoint supports and $\sum_i c_i s_i = \del{n}{k}$ force $c_i s_i =
+\ind{A_i}$ with $A_i \subseteq \Lam{n}{k}$ (an off-layer point of $A_i$
+would be uncancelled), so the $A_i$ partition the layer into flats, and
+Lemma~\ref{lem:flats} bounds a flat inside $\Lam{n}{2}$ by four points.
+\end{proof}
+
+Case (1) is realized by the exact decompositions of the paper: for
+$\del{6}{2} = \frac12(u - v) - \ket{1^6}$ one has $u^2 = u$, $v^2 = u$,
+$uv = v$, $u\ket{1^6} = \ket{1^6}$, $v \ket{1^6} = -\ket{1^6}$, and the
+three cells are $\Lam{6}{0} \cup \Lam{6}{4}$, $\Lam{6}{2}$, and
+$\{1^6\}$. The dichotomy is the general-support form of the user's
+Theorem SQ; unlike the full-support case, case (1) yields no bound,
+because the cell count is not tied to any invariant of the layer (the
+three-cell example has $r = 3$ for a layer with $15$ points).
+
+\subsection{Covering bounds and the Fourier side}
+
+\begin{proposition}[primal and dual covering]
+\label{prop:cover}
+Let $d_i' = \log_2 \abs{\supp \hat s_i}$, the Fourier dimension of
+$s_i$ (an integer in $\{0, \dots, n\}$, since $\hat s_i$ is a scalar
+multiple of a stabilizer state); then $d_i + d_i' \geq n$. Every
+decomposition satisfies
+\[
+    \sum_{i \leq r} \sum_{j \leq \min(k, d_i)} \binom{d_i}{j} \geq
+    \binom nk
+    \qquad\text{and}\qquad
+    \sum_{i \leq r} 2^{d_i'} \geq \abs{\supp \hat{\delta}_{n,k}},
+\]
+where $2^n\hat{\delta}_{n,k}(\alpha) = K_k(\abs{\alpha}) = \sum_{j}
+(-1)^j \binom{\abs\alpha}{j}\binom{n - \abs\alpha}{k - j}$ is the
+Krawtchouk polynomial. For $k = 1$ the Fourier support is $2^n -
+[n \text{ even}]\binom{n}{n/2}$; for $k = 2$ it is $2^n$ unless $n$ is a
+perfect square, in which case it is $2^n - 2\binom{n}{(n - \sqrt n)/2}$.
+Both bounds are satisfied by a single full-support term.
+\end{proposition}
+
+\begin{proof}
+$\hat s_i$ is $2^{-n}$ times $H^{\otimes n}s_i$, a stabilizer state up
+to scalar, so its support is a flat of some dimension $d_i'$. A Pauli
+$Z^b$ fixes $s_i$ up to sign exactly when $b \perp V_i$, so the
+subspace $\{(0,b) \in L_{s_i}\}$ of the Lagrangian of $s_i$ has
+dimension $n - d_i$; conjugating by $H^{\otimes n}$ exchanges $X$ and $Z$,
+so the subspace $\{(a,0) \in L_{s_i}\}$ has dimension $n - d_i'$. The
+two subspaces meet only in $0$ and both lie in the $n$-dimensional
+$L_{s_i}$, so $(n - d_i) + (n - d_i') \leq n$. The primal bound is the
+requirement that every layer point lie on some flat, with the per-term
+count from the injective projection; the dual bound is $\hat{\delta}_{n,k} =
+\sum_i c_i \hat s_i$. The Krawtchouk formula is the Fourier transform of
+a layer indicator. For $k = 1$, $K_1(j) = n - 2j$. For $k = 2$, expanding
+gives $K_2(j) = \bigl((n - 2j)^2 - n\bigr)/2$, which vanishes exactly
+when $(n - 2j)^2 = n$. The state $\ket{+}^{\otimes n}$ has $d = n$ and
+$d' = 0$ but $\ind{\F^n}$ covers the layer, and $S^{\otimes n}\ket{+}^{\otimes
+n}$ has $d = d' = n$ and satisfies both.
+\end{proof}
+
+\subsection{The eigen-equation and the single-class case}
+
+The off-layer constraints are the statement $(\abs{x} - k) f(x) = 0$ for
+$f = \sum_i c_i s_i$, that is, $f$ is an eigenvector of $J_z = \sum_j
+Z_j$ with eigenvalue $n - 2k$. Since $Z_j s_i$ is again a stabilizer
+state, $\sum_i c_i \bigl(\sum_j Z_j s_i - (n - 2k) s_i\bigr) = 0$ is a
+linear relation among at most $r(n+1)$ stabilizer states; but $J_z$ is
+diagonal in the computational basis, so this relation is the pointwise
+identity again and carries nothing new for general supports. In the
+full-support model it becomes a statement on the Fourier side.
+
+\begin{proposition}[single quadratic class, full support]
+\label{prop:single}
+Suppose $\del{n}{k} = \sum_{i \leq N} c_i (-1)^{b_i \cdot x} i^{Q(x)}$
+with a common quadratic phase $i^{Q}$ and distinct $b_i \in \F^n$. Then
+$N \geq 2^n/\binom nk$.
+\end{proposition}
+
+\begin{proof}
+The function $F = \sum_i c_i (-1)^{b_i \cdot x} = \del{n}{k} i^{-Q}$ has
+$\abs{\supp F} = \binom nk$ and Fourier support $\{b_i\}$ of size $N$;
+the uncertainty principle $\abs{\supp F}\,\abs{\supp \hat F} \geq 2^n$
+gives the claim.
+\end{proof}
+
+With several quadratic classes $Q$ the identity $\sum_Q F_Q i^{Q} =
+\del{n}{k}$ couples the classes, and bounding $N$ is the user's circuit
+problem (certificate-attack.md, \S\S24--30), open for the point mass and
+therefore open for the layer.
+
+\subsection{Verdict on Route D}
+
+The constraint system is lossless (Proposition~\ref{prop:cells}), but
+any use of it that forgets that $\Phi$ is linear is capped at $O(\log
+n)$ (Theorem~\ref{thm:sfc}), any counting of constraints is vacuous by
+redundancy (item (2)), the multiplicative structure of the identity
+either produces a relation among $O(r^2)$ stabilizer states with
+prescribed coefficients or makes the span a cell algebra with no
+resulting bound (Proposition~\ref{prop:product}), and the covering and
+Fourier-covering counts are satisfied by single terms
+(Proposition~\ref{prop:cover}). Nothing in the off-layer system forces
+$r$ large without controlling the coefficients or the geometry of
+several terms at once. The one exact algebraic consequence found, the
+single-class bound (Proposition~\ref{prop:single}), lives in the
+full-support model.
+
+\section{Verdict}
+\label{sec:verdict}
+
+\paragraph{What is proved.}
+Lemma~\ref{lem:coeff} (coefficients in $\Q(i)$, $\pi$-adic depth at most
+$r\log_2 r$); Proposition~\ref{prop:lift} (full-support lifting costs
+$2^{n-d}$ per term); Proposition~\ref{prop:sym} (symmetrization gives
+$1$); Proposition~\ref{prop:lucas} (Lucas form and degree $\geq n - 2k$
+of the layer over $\F$); Proposition~\ref{prop:pi} ($\pi$-adic
+reduction: integral coefficients give $r \geq \rhotwo$, otherwise an
+$\F$-relation among the bottom flats); Proposition~\ref{prop:rho2}
+($\lceil (n-1)/2\rceil \leq \rhotwo(\del{n}{2}) \leq n^2/8 + O(n\log
+n)$, values $2, 2, 3$ at $n = 3, 4, 5$); Theorem~\ref{thm:depth} (depth
+$2$ suffices, so valuation arguments certify nothing);
+Propositions~\ref{prop:ss} and~\ref{prop:sq} (syndrome and squaring
+bounds for the layer in the full-support model);
+Proposition~\ref{prop:gowers-stab} (Gowers norms of stabilizer states
+are $L^{p_k}$ norms for $k \geq 3$ and $2^{3(d-n)-\rho}$ at $k = 2$;
+dual $U^3$ norm at most $1$);
+Lemma~\ref{lem:flats} (flats inside the second layer are points, edge
+pairs, and $4$-cycles); Proposition~\ref{prop:gowers-layer} (exact $U^2$
+and $U^3$ norms of the first two layers); Theorem~\ref{thm:gowers-vacuous}
+(every $U^2$ and $U^3$ inequality is implied by a coefficient-weighted
+statement, the $\ell^2$ triangle inequality in the $U^3$ case);
+Theorem~\ref{thm:design} (fixed test families certify less than $2$,
+by the $2$-design property); Proposition~\ref{prop:isotypic};
+Proposition~\ref{prop:cells}; Theorem~\ref{thm:sfc} (pointwise methods
+cap at $O_k(\log n)$); Proposition~\ref{prop:product} (algebra
+dichotomy; disjoint supports give $\binom n2/4$);
+Proposition~\ref{prop:cover}; Proposition~\ref{prop:single}.
+
+\paragraph{Sharpest obstruction per route.}
+Route A: the layer forces no denominators (Theorem~\ref{thm:depth}), so
+the $\pi$-adic and staircase machinery has no fuel; the surviving
+$\F$-question is Open~\ref{open:rho2}. Route B: stabilizer states
+saturate $\norm{\cdot}_{U^k} \leq \norm{\cdot}_{L^{p_k}}$ for $k \geq 3$,
+so Gowers norms see only dimensions (and at $k = 2$ the phase rank), and
+the inequalities reduce to coefficient-weighted statements $\sum_i
+\abs{c_i}2^{d_i/2} \geq \mathrm{poly}(n)$ (Theorem~\ref{thm:gowers-vacuous}).
+Route C: stabilizer states are a $2$-design, so any fixed family of test
+vectors is hit by more than half of them (Theorem~\ref{thm:design}), and
+equivariant maps collapse on point masses. Route D: forgetting the
+linearity of the coefficient functional caps at $O(\log n)$
+(Theorem~\ref{thm:sfc}); keeping it is the original problem.
+
+\paragraph{Which of the user's results apply.}
+General support: the Cramer cap (as Lemma~\ref{lem:coeff}), the
+symmetrization ceiling (trivially), the character-covering bound
+(Proposition~\ref{prop:cover}), and Theorem X (the fidelity bound). Full
+support only: the syndrome theorems, the squaring dichotomy, the
+autocorrelation reduction (which additionally needs a unimodular target
+and so does not apply to the layer even there), the $2$-adic theorems
+V$'$, M, BV, the budget cap, the Gram barrier, and the entire staircase
+program. The full-support results transfer to the layer target within
+their model at the cost of a factor $\binom nk$ (Propositions~\ref{prop:ss},
+\ref{prop:sq}, \ref{prop:single}), and by Proposition~\ref{prop:lift} they
+constrain only the dimension profile of a stabilizer decomposition.
+
+\paragraph{What would be needed.}
+Every coefficient-free quantity examined is either satisfied by a single
+full-support term or blind to phases. A superlinear bound needs an
+invariant that is additive over terms, bounded on every stabilizer state
+including $\ket{+}^{\otimes n}$, the parity indicators, and the point
+masses, and of order $n^2$ on $\del{n}{2}$; by subadditivity over the
+$\binom n2$ point masses such an invariant must be nearly additive on
+the layer and must assign to the $16$-edge tile of Theorem
+\texttt{thm:tile16} at most $3$ times the point value, although the
+tile is a sum of $16$ point masses. No candidate with these properties
+was found in the algebraic, analytic, dual, or constraint toolkits, and
+the obstruction theorems above rule out the natural ones.
+
+\appendix
+\section{Numerical data}
+\label{app:num}
+
+All numbers below come from \texttt{proofs/algebraic\_route\_checks.py}
+(run with the stabrank virtual environment; total time under two
+minutes at nice 19). They are sanity checks for the formulas and data
+for the open questions; none is a proof.
+
+\begin{itemize}
+\item Stabilizer states enumerated: $1\,080$ at $n = 3$ and $36\,720$ at
+$n = 4$, matching $2^n\prod_{j \leq n}(2^j + 1)$; dimension histograms
+$(8, 112, 448, 512)$ and $(16, 480, 4480, 15360, 16384)$ for $d = 0,
+\dots, n$.
+\item Gowers norms: the four closed forms of
+Proposition~\ref{prop:gowers-layer} agree with direct computation for $3
+\leq n \leq 8$; for instance $2^{4n}\norm{\del{n}{2}}_{U^3}^8 = 45, 720,
+3160, 9045, 20601, 40600$. For random stabilizer states
+$2^{4(n-d)}\norm{s}_{U^3}^8 = 1$ to machine precision, and
+$\norm{s}_{U^2}^4 = 2^{3(d-n)-\rho}$ holds for every stabilizer state at
+$n = 2, 3, 4$ with $\rho$ the rank of the symmetric phase form computed
+from the second differences of the amplitudes; the rank is odd for
+$24$, $504$, and $17\,280$ of the $60$, $1\,080$, and $36\,720$ states.
+\item Fourier support of $\del{n}{k}$: the number of vanishing Fourier
+coefficients is $0$ for $k = 2$ at $n = 3, 5, 6, 7, 8, 10, 11, 12$ and $8$,
+$168$ at $n = 4, 9$, in agreement with Proposition~\ref{prop:cover}; for
+$k = 1$ it is $\binom{n}{n/2}$ at even $n$.
+\item Non-orthogonality: a fixed stabilizer state is non-orthogonal to
+$765/1080 = 17/24$ of all stabilizer states at $n = 3$ and to $11/16$ at
+$n = 4$ (independent of the state, by Clifford transitivity); a random
+vector to all of them; $\del{n}{2}$ to $88.15\%$ and $85.56\%$; a
+weight-$2$ point mass to $17/24$ and $11/16$.
+\item Dual certificates: for every single stabilizer state at $n = 3, 4$
+and every pair at $n = 3$ ($582\,660$ pairs), the stabilizer states
+orthogonal to the tuple span its full orthogonal complement, and a
+stabilizer certificate for $\del{n}{2}$ exists whenever $\del{n}{2}$ is
+not in the span; the same holds for $20\,000$ random pairs at $n = 4$.
+\item $\F$ flat rank: $\rhotwo(\del{n}{2}) = 2, 2, 3$ for $n = 3, 4, 5$
+(exhaustive over $51$, $307$, $2\,451$ flats), against $\chi(D(n,2)) =
+2, 2, 2$.
+\end{itemize}
+
+\end{document}

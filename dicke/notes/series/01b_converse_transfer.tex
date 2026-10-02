@@ -1,0 +1,402 @@
+\input{preamble}
+
+\newcommand{\ccz}{\gamma}
+
+\title{A converse transfer: every non-stabilizer qubit state\\
+bounds the magic state}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+Note~1 proves $\chi(\psi^{\otimes m}) \leq (m + 1)\, \chi(T^{\otimes
+4m})$ for every single-qubit state $\psi$, so the stabilizer-rank
+exponent of any single-qubit product state is at most four times that
+of the magic state. This note proves the converse: for every
+non-stabilizer single-qubit state $\psi$ and every $m$, $\chi(T^{\otimes
+m}) \leq 2\, \chi(\psi^{\otimes 3m})$. The route is the six-copy
+postselected concentration of~\cite{rizzo2026universal}, which maps
+$\psi^{\otimes 6}$ to a CCZ state, followed by the catalyzed conversion
+of a CCZ state into two magic states of~\cite{gidney2019efficient}, both
+recomputed here as explicit postselected Clifford maps. Together the two
+bounds place every non-stabilizer single-qubit exponent within the
+constants $1/3$ and $4$ of the magic-state exponent.
+
+\section{Statement}
+
+Conventions are those of Note~0: $\chi$ is the exact stabilizer rank,
+invariant under nonzero scalars, so all vectors are unnormalized; a
+postselected map is a composition of Clifford unitaries, tensor products
+with fixed stabilizer states, Pauli projectors $(\I + \epsilon P)/2$, and
+restrictions, and $\chi(\Pi \psi) \leq \chi(\psi)$ for every
+postselected map $\Pi$ (Note~0, Lemma~1). The magic state is $T = \ket{0}
++ \omega \ket{1}$ with $\omega = e^{i\pi/4}$, $S = \op{diag}(1, i)$, $H$
+is the normalized Hadamard gate, $T_a = \op{diag}(1, \omega)$ is the $T$
+gate on the qubit $a$, and $\op{CNOT}(a, g)$ has control $a$ and target
+$g$. For a nonzero vector $\psi = a\ket{0} + b\ket{1}$ let
+\begin{equation}
+    \label{eq:f}
+    f(a, b) = ab\,(a^4 - b^4).
+\end{equation}
+The single-qubit stabilizer states are, up to scalars, $\ket{0}$,
+$\ket{1}$, $\ket{0} \pm \ket{1}$, and $\ket{0} \pm i\ket{1}$, that is, $b
+= 0$, $a = 0$, or $(b/a)^4 = 1$; so $\psi$ is a stabilizer state if and
+only if $f(a, b) = 0$. The CCZ state on three qubits is
+\begin{equation}
+    \label{eq:ccz}
+    \ccz = \sum_{x \in \F_2^3} (-1)^{x_1 x_2 x_3} \ket{x}
+    = \ket{+}^{\otimes 3} - 2 \ket{111},
+\end{equation}
+with $\ket{+} = \ket{0} + \ket{1}$. The second form gives $\chi(\ccz)
+\leq 2$, and $\ccz$ is not a stabilizer state: a stabilizer state
+supported on the whole cube has amplitude $i^{r(x)}$ with $r(x) = \sum_j
+l_j x_j + 2 \sum_{i<j} q_{ij} x_i x_j$ modulo $4$ (Note~0), and if
+$i^{r(x)} = (-1)^{x_1 x_2 x_3}$ then $r$ takes only even values, so all
+$l_j$ are even and $r/2$ modulo $2$ is a polynomial of degree at most
+$2$ over $\F_2$, while $x_1 x_2 x_3$ has degree $3$. Hence $\chi(\ccz) =
+2$, and likewise $\chi(T) = 2$ since $\omega^4 = -1$.
+
+\begin{proposition}
+\label{prop:exponent}
+For every nonzero single-qubit vector $\psi$ the sequence
+$\chi(\psi^{\otimes m})$ is nondecreasing and submultiplicative, and
+\begin{equation}
+    \label{eq:cpsi}
+    c_\psi = \lim_{m \to \infty} \frac{\log_2 \chi(\psi^{\otimes m})}{m}
+\end{equation}
+exists and equals $\inf_m m^{-1} \log_2 \chi(\psi^{\otimes m})$; $c_T$ is
+the exponent of Note~0, and $c_\psi = 0$ when $\psi$ is a stabilizer
+state.
+\end{proposition}
+
+\begin{theorem}[converse transfer]
+\label{thm:converse}
+Let $\psi = a\ket{0} + b\ket{1}$ be a non-stabilizer single-qubit
+vector. For every $k \geq 0$,
+\begin{equation}
+    \label{eq:chain}
+    \chi\bigl(T^{\otimes (2k + 1)}\bigr)
+    \leq \chi\bigl(\ccz^{\otimes k} \otimes T\bigr)
+    \leq 2\, \chi\bigl(\ccz^{\otimes k}\bigr)
+    \leq 2\, \chi\bigl(\psi^{\otimes 6k}\bigr),
+\end{equation}
+and consequently, for every $m \geq 1$,
+\begin{equation}
+    \label{eq:converse}
+    \chi(T^{\otimes m}) \leq 2\, \chi(\psi^{\otimes 3m})
+    \qquad\text{and}\qquad
+    c_T \leq 3\, c_\psi .
+\end{equation}
+\end{theorem}
+
+\begin{theorem}[two-sided transfer]
+\label{thm:twosided}
+For every non-stabilizer single-qubit vector $\psi$,
+\begin{equation}
+    \label{eq:twosided}
+    \frac{c_T}{3} \leq c_\psi \leq 4\, c_T .
+\end{equation}
+Hence $c_\phi \leq 12\, c_\psi$ for any two non-stabilizer single-qubit
+vectors $\phi$ and $\psi$; the exponent of one non-stabilizer
+single-qubit state is positive if and only if the exponent of every one
+is; and every non-stabilizer single-qubit $\psi$ satisfies
+\begin{equation}
+    \label{eq:quadratic}
+    \chi(\psi^{\otimes m}) \geq \frac{1}{2}\,
+    \chi\bigl(T^{\otimes \floor{m/3}}\bigr)
+    = \Omega\Bigl( \frac{m^2}{\log^2 m} \Bigr).
+\end{equation}
+\end{theorem}
+
+The upper bound in~\eqref{eq:twosided} is item~3 of Corollary~2 of
+Note~1 and holds for every single-qubit $\psi$; the lower bound needs
+$\psi$ non-stabilizer. The constant $3$ is six copies of $\psi$ per CCZ
+state times one half of a CCZ state per magic state under catalysis, and
+the factor $2$ in~\eqref{eq:chain} is the rank of the one catalyst $T$
+that the conversion never consumes. The bound~\eqref{eq:quadratic} is
+the magic-state bound of~\cite{mehraban2024quadratic, gosset2026state}
+transported through~\eqref{eq:converse}.
+
+\section{Proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:exponent}]
+Submultiplicativity is the product bound of Note~0. If $a \neq 0$,
+restricting one factor of $\psi^{\otimes (m + 1)}$ to the value $0$
+gives $a\, \psi^{\otimes m}$; if $a = 0$ then $b \neq 0$ and restricting
+to $1$ gives $b\, \psi^{\otimes m}$; either way $\chi(\psi^{\otimes m})
+\leq \chi(\psi^{\otimes (m+1)})$ by Note~0, Lemma~1. Fekete's lemma
+applied to $m \mapsto \log_2 \chi(\psi^{\otimes m})$ gives the limit and
+the infimum. A tensor power of a stabilizer state is a stabilizer state,
+so then $\chi(\psi^{\otimes m}) = 1$ for all $m$.
+\end{proof}
+
+As in Note~0, $\delta_{n,j} = \sum_{\abs{x} = j} \ket{x}$ is the
+indicator of the weight-$j$ layer and $\wst{n} = \delta_{n,1}$.
+
+\begin{lemma}[the six-copy sector]
+\label{lem:sector}
+Let $\psi = a\ket{0} + b\ket{1}$. The Hermitian Pauli operators
+$X^{\otimes 6}$ and $Z^{\otimes 6}$ commute, and
+\begin{equation}
+    \label{eq:sector}
+    \frac{\I - X^{\otimes 6}}{2}\, \frac{\I - Z^{\otimes 6}}{2}\,
+    \psi^{\otimes 6}
+    = \frac{f(a, b)}{2}\, \bigl( \delta_{6,1} - \delta_{6,5} \bigr).
+\end{equation}
+In particular the left side is nonzero if and only if $\psi$ is not a
+stabilizer state.
+\end{lemma}
+
+\begin{proof}
+The operators commute because $X$ and $Z$ anticommute on each of an even
+number of qubits. Expanding, $\psi^{\otimes 6} = \sum_{j=0}^{6} a^{6-j}
+b^{j} \delta_{6,j}$. Since $Z^{\otimes 6} \delta_{6,j} = (-1)^j
+\delta_{6,j}$, the projector $(\I - Z^{\otimes 6})/2$ keeps the odd
+layers, giving $a^5 b\, \delta_{6,1} + a^3 b^3\, \delta_{6,3} + a b^5\,
+\delta_{6,5}$. Since $X^{\otimes 6}$ complements every string,
+$X^{\otimes 6} \delta_{6,j} = \delta_{6,6-j}$, so $(\I - X^{\otimes
+6})/2$ annihilates $\delta_{6,3}$, sends $\delta_{6,1}$ to $(\delta_{6,1}
+- \delta_{6,5})/2$, and sends $\delta_{6,5}$ to the negative of that.
+Collecting terms gives $(a^5 b - a b^5)(\delta_{6,1} - \delta_{6,5})/2$.
+The vector $\delta_{6,1} - \delta_{6,5}$ is nonzero, so the last claim
+is the characterization of $f(a, b) = 0$.
+\end{proof}
+
+\begin{lemma}[from the sector to the CCZ state]
+\label{lem:toccz}
+Let $\Theta$ be the postselected map on six qubits that restricts qubits
+$1$ and $2$ to the value $0$, applies $(\I + X)/2$ to qubit $3$ and drops
+the fixed factor $(\ket{0} + \ket{1})/2$ it leaves there, and then
+applies the Clifford unitary $H_1 \op{CNOT}(1, 3) \op{CNOT}(1, 2)$ to
+the three remaining qubits. Then $\Theta(\delta_{6,1} - \delta_{6,5}) =
+\ccz / \sqrt 2$.
+\end{lemma}
+
+\begin{proof}
+The strings of weight $1$ with $x_1 = x_2 = 0$ are $e_3, \dots, e_6$,
+and no string of weight $5$ has $x_1 = x_2 = 0$; so the double
+restriction sends $\delta_{6,1} - \delta_{6,5}$ to $\wst{4} = \ket{1000}
++ \ket{0100} + \ket{0010} + \ket{0001}$. By the garbage-erasure lemma
+(Note~1, Lemma~5), applying $(\I + X)/2$ to the first qubit of a vector
+$\sum_x \phi(x) \ket{o(x)} \otimes \ket{g(x)}$ leaves $\bigl( \sum_x
+\phi(x) \ket{o(x)} \bigr) \otimes (\ket{0} + \ket{1})/2$; on $\wst{4}$
+this gives $\chi_3 = \ket{000} + \ket{100} + \ket{010} + \ket{001}$ on
+the last three qubits, and the dropped factor is a fixed stabilizer
+state, which does not change $\chi$ (Note~0). Then $\op{CNOT}(1, 2)$
+sends $\ket{100}$ to $\ket{110}$ and fixes the other three terms,
+$\op{CNOT}(1, 3)$ sends $\ket{110}$ to $\ket{111}$, and $H_1$, with
+$\sqrt 2\, H\ket{0} = \ket{0} + \ket{1}$ and $\sqrt 2\, H\ket{1} =
+\ket{0} - \ket{1}$, sends $\ket{000} + \ket{111} + \ket{010} +
+\ket{001}$ to $\bigl( \sum_x \ket{x} - 2\ket{111} \bigr)/\sqrt 2 =
+\ccz/\sqrt 2$.
+\end{proof}
+
+Composing the two lemmas, the postselected map $\Xi = \Theta \circ (\I -
+X^{\otimes 6})(\I - Z^{\otimes 6})/4$ satisfies, for every single-qubit
+vector $\psi = a\ket{0} + b\ket{1}$,
+\begin{equation}
+    \label{eq:Xipsi}
+    \Xi\, \psi^{\otimes 6} = \frac{f(a, b)}{2\sqrt 2}\, \ccz .
+\end{equation}
+This is the six-copy protocol of~\cite{rizzo2026universal} with one
+accepted outcome pattern kept, $X^{\otimes 6} = Z^{\otimes 6} = -1$,
+then $Z_1 = Z_2 = +1$, then $X_3 = +1$. The other accepted patterns give
+$\ccz$ up to a Pauli operator, which is why the protocol needs a
+correction to be deterministic on its accepted set; for a rank
+inequality one branch suffices and no correction is used.
+
+\begin{lemma}[the AND circuit]
+\label{lem:and}
+On three qubits $a, b, g$ let $V$ be the unitary that applies, in this
+order, $\op{CNOT}(a, g)$, $\op{CNOT}(b, g)$, $T_g$, $\op{CNOT}(b, g)$,
+$\op{CNOT}(a, g)$, $\op{CNOT}(g, a)$, $\op{CNOT}(g, b)$, $H_g$, and
+$S_g$. Then
+\begin{equation}
+    \label{eq:and}
+    V \bigl( S^{\dagger} T \otimes S^{\dagger} T \otimes T \bigr)
+    = \sqrt 2 \sum_{\alpha, \beta \in \F_2} \ket{\alpha, \beta,
+    \alpha\beta}
+    = H_g\, \ccz ,
+\end{equation}
+with $\ccz$ on the qubits $a, b, g$ in this order.
+\end{lemma}
+
+\begin{proof}
+Since $S^{\dagger} T = \ket{0} + \omega^{-1} \ket{1}$, the input is
+$\sum_{v, w, u} \omega^{u - v - w} \ket{v, w, u}$ with $v, w, u$ the bits
+on $a, b, g$. After $\op{CNOT}(a, g)$ and $\op{CNOT}(b, g)$ the qubit
+$g$ holds $u \oplus v \oplus w$, the gate $T_g$ multiplies the amplitude
+by $\omega^{u \oplus v \oplus w}$, and the next two gates restore $g$ to
+$u$. Then $\op{CNOT}(g, a)$ and $\op{CNOT}(g, b)$ replace $v$ by $\alpha
+= v \oplus u$ and $w$ by $\beta = w \oplus u$. In the new labels $v =
+u \oplus \alpha$ and $w = u \oplus \beta$, so the exponent of $\omega$
+is
+\begin{equation}
+    u - (u \oplus \alpha) - (u \oplus \beta) + (u \oplus \alpha \oplus
+    \beta) = -2\alpha\beta + 4\alpha\beta u,
+\end{equation}
+by the integer identities $x \oplus y = x + y - 2xy$ and $x \oplus y
+\oplus z = x + y + z - 2(xy + yz + xz) + 4xyz$ on bits. The state is
+thus $\sum_{\alpha, \beta} i^{-\alpha\beta} \ket{\alpha, \beta} \otimes
+\sum_u (-1)^{\alpha\beta u} \ket{u}$. If $\alpha\beta = 0$ the factor on
+$g$ is $\ket{0} + \ket{1}$, which $H$ maps to $\sqrt 2\, \ket{0}$ and $S$
+fixes. If $\alpha\beta = 1$ the factor is $i^{-1}(\ket{0} - \ket{1})$,
+which $H$ maps to $\sqrt 2\, i^{-1} \ket{1}$ and $S$ to $\sqrt 2\,
+\ket{1}$. In both cases the result is $\sqrt 2\, \ket{\alpha, \beta,
+\alpha\beta}$. For the last equality, $H_g \ccz = \sum_{\alpha, \beta}
+\ket{\alpha, \beta} \otimes H(\ket{0} + (-1)^{\alpha\beta} \ket{1}) =
+\sqrt 2 \sum_{\alpha, \beta} \ket{\alpha, \beta, \alpha\beta}$.
+\end{proof}
+
+The circuit $V$ is the four-$T$ AND computation
+of~\cite{gidney2018halving}, equivalently the postselected Toffoli of
+Note~1, Lemma~6, with three of its four $T$ gates moved onto the input
+states; the exponent computation is the one of that lemma. Read
+backwards, it is the conversion of a CCZ state into three magic states
+with Clifford gates and one $T$ gate described
+in~\cite{gidney2019efficient}, the $T$ gate being powered by a fourth
+magic state that is returned at the end.
+
+\begin{lemma}[one catalytic round]
+\label{lem:round}
+Let $\Phi$ be the postselected map on four qubits $a, b, g, c$ that
+applies $S^{\dagger}_c$, then $H_g$, then $S^{\dagger}_g$, $H_g$,
+$\op{CNOT}(g, b)$, $\op{CNOT}(g, a)$, $\op{CNOT}(a, g)$, $\op{CNOT}(b,
+g)$, then $\op{CNOT}(g, c)$ followed by the restriction of $c$ to the
+value $0$, then $\op{CNOT}(b, g)$, $\op{CNOT}(a, g)$, and finally $S_a$
+and $S_b$. Then, for the CCZ state on $a, b, g$ and the catalyst $T$ on
+$c$,
+\begin{equation}
+    \label{eq:round}
+    \Phi\bigl( \ccz \otimes T_c \bigr) = T_a \otimes T_b \otimes T_g ,
+\end{equation}
+with no scalar, the qubit $c$ having been deleted.
+\end{lemma}
+
+\begin{proof}
+After $S^{\dagger}_c$ the catalyst is $S^{\dagger} T$, and after $H_g$
+the register $a, b, g$ holds $H_g \ccz = V(S^{\dagger} T \otimes
+S^{\dagger} T \otimes T)$ by Lemma~\ref{lem:and}. The gates
+$S^{\dagger}_g$, $H_g$, $\op{CNOT}(g, b)$, $\op{CNOT}(g, a)$,
+$\op{CNOT}(a, g)$, $\op{CNOT}(b, g)$ are the inverses of the last six
+gates of $V$ in reverse order. The next gate of $V^{\dagger}$ is
+$T_g^{\dagger}$; by the injection lemma (Note~1, Lemma~4), applying
+$\op{CNOT}(g, c)$ with $c$ in the state $S^{\dagger} T$ and restricting
+$c$ to $0$ applies exactly $T_g^{\dagger}$ to the remaining register,
+with no scalar. The gates $\op{CNOT}(b, g)$ and $\op{CNOT}(a, g)$
+complete $V^{\dagger}$, so the register now holds $S^{\dagger} T
+\otimes S^{\dagger} T \otimes T$, and $S_a$, $S_b$ turn the first two
+factors into $T$. Every step is a Clifford unitary or a restriction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:converse}]
+Fix a non-stabilizer $\psi$ and $k \geq 0$. For the first inequality
+of~\eqref{eq:chain} define postselected maps $\Phi_k$ on $\ccz^{\otimes k}
+\otimes T$ by induction: $\Phi_0$ is the identity, and $\Phi_{k+1}$
+applies $\Phi$ of Lemma~\ref{lem:round} to the last copy of $\ccz$ and
+the catalyst, producing three magic states, and then applies $\Phi_k$ to
+the first $k$ copies of $\ccz$ with the third of these magic states as
+catalyst. By~\eqref{eq:round} and induction, $\Phi_k(\ccz^{\otimes k}
+\otimes T) = T^{\otimes (2k+1)}$: each round consumes one $\ccz$ and one
+$T$ and produces three $T$, and the last round returns the catalyst. A
+composition of postselected maps is a postselected map, so Note~0,
+Lemma~1, gives $\chi(T^{\otimes (2k+1)}) \leq \chi(\ccz^{\otimes k}
+\otimes T)$. The second inequality is the product bound with $\chi(T) =
+2$. For the third, $\Xi^{\otimes k}$ is a postselected map, since its
+constituents act on disjoint qubits and a tensor product of Pauli
+projectors, Clifford unitaries, or restrictions on disjoint qubits is
+again one, and by~\eqref{eq:Xipsi} it maps $\psi^{\otimes 6k}$ to $(f(a,
+b)/2\sqrt 2)^k\, \ccz^{\otimes k}$ with $f(a, b) \neq 0$; so
+$\chi(\ccz^{\otimes k}) \leq \chi(\psi^{\otimes 6k})$.
+
+For~\eqref{eq:converse}, given $m \geq 1$ let $k = \ceil{(m-1)/2}$, so
+that $2k + 1 \geq m$ and $6k \leq 3m$. Monotonicity of $\chi(T^{\otimes
+n})$ (Note~0, Proposition~2) and of $\chi(\psi^{\otimes n})$
+(Proposition~\ref{prop:exponent}) give $\chi(T^{\otimes m}) \leq
+\chi(T^{\otimes (2k+1)}) \leq 2\chi(\psi^{\otimes 6k}) \leq 2
+\chi(\psi^{\otimes 3m})$. Taking logarithms in $\chi(T^{\otimes (2k+1)})
+\leq 2 \chi(\psi^{\otimes 6k})$ and dividing by $2k + 1$,
+\begin{equation}
+    \frac{\log_2 \chi(T^{\otimes (2k+1)})}{2k + 1}
+    \leq \frac{1}{2k + 1} + \frac{6k}{2k + 1}\,
+    \frac{\log_2 \chi(\psi^{\otimes 6k})}{6k},
+\end{equation}
+and letting $k \to \infty$ gives $c_T \leq 3 c_\psi$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:twosided}]
+The lower bound is Theorem~\ref{thm:converse}; the upper bound is item~3
+of Corollary~2 of Note~1, $\chi(\psi^{\otimes m}) \leq (m + 1)
+\chi(T^{\otimes 4m})$, whose logarithm divided by $m$ tends to $4 c_T$.
+For two non-stabilizer vectors, $c_\phi \leq 4 c_T \leq 12 c_\psi$. If
+$c_\psi > 0$ for one non-stabilizer $\psi$ then $c_T \geq c_\psi/4 > 0$,
+so $c_\phi \geq c_T/3 > 0$ for every non-stabilizer $\phi$. Finally, with
+$n = \floor{m/3}$, \eqref{eq:converse} and monotonicity give
+$\chi(\psi^{\otimes m}) \geq \chi(\psi^{\otimes 3n}) \geq \chi(T^{\otimes
+n})/2$, and $\chi(T^{\otimes n}) = \Omega(n^2/\log^2 n)$
+by~\cite{mehraban2024quadratic, gosset2026state}.
+\end{proof}
+
+\begin{remark}
+The vector through which every block $\psi^{\otimes 6}$ passes is
+$\delta_{6,1} - \delta_{6,5} = \wst{6} - X^{\otimes 6} \wst{6}$, a
+difference of two Dicke indicators, and Lemma~\ref{lem:sector} gives
+$\chi(\wst{6} - X^{\otimes 6} \wst{6}) \leq \chi(\psi^{\otimes 6})$ for
+every non-stabilizer $\psi$. It is shown in~\cite{rizzo2026universal}
+that this is the only vector of the six-qubit symmetric subspace
+orthogonal to all six $s^{\otimes 6}$ with $s$ a single-qubit stabilizer
+state; the present proof does not use that uniqueness.
+\end{remark}
+
+\section{What the proof relies on, and what it leaves open}
+
+From this series the proof uses Note~0, Lemma~1 (postselected maps do
+not increase $\chi$), Note~1, Lemmas~4 and~5 (the injection and
+garbage-erasure identities), and the upper bound of Note~1 for the
+second half of Theorem~\ref{thm:twosided}. From the two cited papers it
+takes constructions, not proofs. From~\cite{rizzo2026universal}: the
+identification of the $X^{\otimes 6} = Z^{\otimes 6} = -1$ sector of
+$\psi^{\otimes 6}$ as a fixed vector with amplitude proportional to
+$ab(a^4 - b^4)$ and the two further measurements and the Clifford
+unitary that turn it into a CCZ state; Lemmas~\ref{lem:sector}
+and~\ref{lem:toccz} recompute these in full. Its optimality statements
+(fewer than six copies cannot produce a fixed non-stabilizer state, six
+copies cannot produce two CCZ states, the acceptance probability is
+optimal) are not used and were not verified; they bear only on whether
+the constant $3$ can be lowered by another fixed-block protocol.
+From~\cite{gidney2019efficient}: the catalytic principle and the
+rewriting of the four-$T$ AND computation into a three-input, one-$T$
+circuit; Lemma~\ref{lem:and} derives such a circuit directly, so that
+paper's circuit diagram is not needed. That an exact conversion of
+finitely many CCZ states into magic states is impossible without a
+catalyst is asserted in~\cite{rizzo2026universal} with a reference
+to~\cite{beverland2020lower}; it is not used, and it explains only why
+the factor $2$ in~\eqref{eq:chain} is present. The protocol needs no
+adaptive correction for the rank inequality, since one outcome pattern
+yields $\ccz$ exactly, and there are no exceptions among single-qubit
+vectors, since $f(a, b) \neq 0$ characterizes the non-stabilizer ones.
+
+Every identity of Lemmas~\ref{lem:sector} to~\ref{lem:round}, the
+composed map~\eqref{eq:Xipsi} with its exact scalar at five test points
+and its vanishing at the six stabilizer states, and the two- and
+three-round compositions of Lemma~\ref{lem:round} have also been checked
+in exact arithmetic over $\mathbb{Q}(\omega)$, with the scalars tracked
+exactly; the proofs above are the argument.
+
+\begin{problem}
+Improve the constants in $c_T/3 \leq c_\psi \leq 4 c_T$. The lower bound
+uses six copies of $\psi$ per CCZ state and two magic states per CCZ
+state; the upper bound uses the $4(n - h(n))$ magic states of Note~1 per
+Dicke layer on $n$ qubits, with $h(n)$ the number of ones in the binary
+expansion of $n$, and spans $\psi^{\otimes m}$ by $m + 1$ layers. A
+postselected map producing $\ccz^{\otimes j}$ from $\psi^{\otimes k}$
+with $j > k/6$ would lower the constant $3$, and one producing
+$\ccz^{\otimes j}$ from $T^{\otimes k}$ with $k < 4j$ would lower the
+constant $4$. Whether $c_T = c_\psi$ for every non-stabilizer $\psi$ is open.
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

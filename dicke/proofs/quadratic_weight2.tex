@@ -1,0 +1,787 @@
+% Private working note, joint work in progress with Farrokh Labib. Not for
+% circulation. Conventions follow Note 0 of the series (notes/series).
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,%
+    urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{problem}[theorem]{Problem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+\newcommand{\bra}[1]{\langle #1 \rvert}
+\newcommand{\braket}[2]{\langle #1 | #2 \rangle}
+\newcommand{\dk}[2]{d_{#1,#2}}
+\newcommand{\wst}[1]{w_{#1}}
+\newcommand{\I}{\mathbb{1}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\complex}{\mathbb{C}}
+\newcommand{\integer}{\mathbb{Z}}
+\newcommand{\op}[1]{\operatorname{#1}}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\ceil}[1]{\lceil #1 \rceil}
+\newcommand{\floor}[1]{\lfloor #1 \rfloor}
+\newcommand{\ip}[2]{\langle #1 , #2 \rangle}
+\newcommand{\ind}[1]{\mathbf{1}_{#1}}
+\newcommand{\Lam}[2]{\Lambda_{#1,#2}}
+\newcommand{\Stab}{\op{Stab}}
+\newcommand{\supp}{\op{supp}}
+\newcommand{\Span}{\op{span}}
+\newcommand{\Lag}{\mathcal{L}}
+\newcommand{\Pau}{\mathcal{P}}
+\newcommand{\sect}{\chi}
+
+\emergencystretch=1em
+\author{}
+
+\title{Two copies of the $W$ state, IV: sector counting, common
+symmetries,\\ and a one-step reduction for $\chi(\wst{m} \otimes
+\wst{m}) = \Omega(m^2)$}
+\date{October 1, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note records an attempt to prove $\gamma(m, m) = \chi(\wst{m}
+\otimes \wst{m}) \geq c\, m^2$ for some $c > 0$. The attempt does not
+succeed, and the note is of the third kind described in its brief: it
+isolates the mechanism behind every lower bound on $\gamma(a, b)$ in the
+series, a family of necessary conditions on a decomposition that we call
+sector counting, proves that this family is exact on the pairing
+decomposition and reproduces $\ceil{a/2} \ceil{b/2}$ there, proves the
+theorem that locates exactly where it stops (one term sharing no
+symmetry with the chosen group reduces the method to projection
+monotonicity), states the sharpest one-step condition found that implies
+the quadratic bound, with the proof of the implication and with every
+stored decomposition checked against it, and closes the four angles
+that the brief asked to try, each with a certificate. Nothing here
+proves $\gamma(m, m) = \Omega(m^2)$ or its negation.
+
+\section{Setting}
+
+Notation is that of Notes~0, 6b, 6c, and~6e. The qubits are $L = \{1,
+\dots, a\}$ and $R = \{a + 1, \dots, a + b\}$, $n = a + b$, $e_i$ and
+$f_j$ are the unit strings, a string is written $x = (x_L, x_R)$, and
+\begin{equation}
+    \psi = \psi_{a,b} = \delta_{a,1} \otimes \delta_{b,1} = \sum_{i \in
+    L,\ j \in R} \ket{e_i + f_j}
+\end{equation}
+is the indicator of the layer $\Lambda$ of strings of bidegree $(1,1)$,
+with $\gamma(a, b) = \chi(\psi_{a,b})$. A decomposition is a finite set
+$T$ of stabilizer states with $\psi \in \Span(T)$, written $\psi =
+\sum_{s \in T} c_s s$; it is optimal if $\abs{T} = \gamma(a, b)$. For $u,
+v \in \F_2^n$ we write $Q_{u,v}$ for a fixed Hermitian Pauli operator
+with $X$-part $u$ and $Z$-part $v$, so that $Q_{u,v}$ is $X^u Z^v$ times
+$1$ or $i$ and $Q_{u,v}^2 = \I$. Two such operators $Q_{u,v}$
+and $Q_{u',v'}$ commute or anticommute, and they commute exactly when
+the symplectic form $\ip{u}{v'} + \ip{u'}{v}$ vanishes. The Lagrangian
+$\Lag_s$ of a stabilizer state $s$ is the set of $(u, v)$ with $Q_{u,v} s
+= \pm s$, an $n$-dimensional subspace of $\F_2^{2n}$ whose projection to
+the first factor is the direction space of the support of $s$ (Note~0).
+For $(u, v) \in \Lag_s$ we write $\eta_s(u, v) \in \{\pm 1\}$ for the
+eigenvalue. The symmetry group of $\psi$ is $G_\psi = \{(0, 0), (0,
+\ind{L}), (0, \ind{R}), (0, \ind{L} + \ind{R})\}$, that is, the identity,
+$Z_L$, $Z_R$, and $Z_L Z_R$, with eigenvalues $1$, $-1$, $-1$, and $1$; by
+Note~6e, Lemma~1, $G_\psi \subseteq \Lag_s$ for every term $s$ of every
+optimal decomposition, every such term is supported on strings of bidegree
+$(\text{odd}, \text{odd})$, and every $X$-part of every element of its
+Lagrangian has even weight on $L$ and on $R$.
+
+A subspace $S \subseteq \F_2^{2n}$ is isotropic if the symplectic form
+vanishes on it, that is, if the operators $Q_{u,v}$, $(u, v) \in S$,
+pairwise commute. For an isotropic $S$ of dimension $m$ fix a basis
+$(u_1, v_1), \dots, (u_m, v_m)$ and write $Q_j = Q_{u_j, v_j}$. For a sign
+pattern $\sect \in \{\pm 1\}^m$ the sector projector is
+\begin{equation}
+    \label{eq:sector}
+    \Pi_\sect = \prod_{j = 1}^{m} \frac{\I + \sect_j Q_j}{2},
+\end{equation}
+the orthogonal projector onto the joint eigenspace on which $Q_j$ has
+eigenvalue $\sect_j$; the $2^m$ sector projectors are pairwise
+orthogonal and sum to $\I$. For a stabilizer state $s$ put $S_s = S \cap
+\Lag_s$ and $m_s = \dim S_s$. We write $\Pau_L$ for the subspace $\{(u,
+v) : u_R = 0,\ v_R = 0\}$ of Pauli operators acting on $L$ only, and
+likewise $\Pau_R$; the $L$-marginal group of $s$ is $S^L_s = \Lag_s \cap
+\Pau_L$, the set of Pauli operators on $L$ that fix $s$ up to sign
+when tensored with the identity on $R$. The $L$-projection $A^L_s$ of
+the support of $s$ is a flat in $\F_2^a$, and for $x \in \F_2^a$ the
+slice $\sigma_s(x) = (\bra{x} \otimes \I) s$ is the restriction of $s$ to
+$x_L = x$, a vector on $b$ qubits.
+
+\begin{lemma}
+\label{lem:slices}
+Let $s$ be a stabilizer state on $L \cup R$. For $x \in A^L_s$ the slice
+$\sigma_s(x)$ is a nonzero scalar multiple of a stabilizer state, and
+$\sigma_s(x) = 0$ for $x \notin A^L_s$. For $x, x' \in A^L_s$ there are
+$u' \in \F_2^b$, $v' \in \F_2^b$, and a scalar $\theta$ of modulus one
+with $\sigma_s(x') = \theta X^{u'} Z^{v'} \sigma_s(x)$. Moreover the
+elements of $S^L_s$ with zero $X$-part form a subspace of dimension $a -
+\dim A^L_s$, so that $\abs{A^L_s} = 2^{a - \dim(S^L_s \cap \{(u, v) : u
+= 0\})}$.
+\end{lemma}
+
+\begin{proof}
+A slice is a restriction, which is a stabilizer state or zero by Note~0,
+Lemma~1, and it is nonzero exactly when some point of the support has
+$L$-part $x$. For the second claim, $x + x'$ lies in the direction space
+of the support, so $\Lag_s$ contains an element $((x + x', u'), (v_L,
+v'))$, and $Q s = \lambda s$ with $\abs{\lambda} = 1$ gives, at the point
+$(x', y)$,
+\begin{equation}
+    \lambda\, s(x', y) = \theta_0 (-1)^{\ip{v_L}{x'} + \ip{v'}{y}}\,
+    s(x, y + u')
+\end{equation}
+for a fixed scalar $\theta_0$ of modulus one, which is the stated
+relation between $\sigma_s(x')$ and $Z^{v'} X^{u'} \sigma_s(x)$ up to a
+scalar of modulus one. The elements of $S^L_s$ with $X$-part zero are the
+$Z^{v}$, $v \in \F_2^a$, with $\ip{v}{x}$ constant on $A^L_s$, a space
+of dimension $a - \dim A^L_s$, which gives the last claim.
+\end{proof}
+
+In an optimal decomposition $\psi = \sum_{s \in T} c_s s$ the slices
+satisfy, for every $x \in \F_2^a$,
+\begin{equation}
+    \label{eq:rows}
+    \sum_{s \in T} c_s\, \sigma_s(x) = [x \in \{e_1, \dots, e_a\}]\,
+    \delta_{b,1},
+\end{equation}
+since the left side is the restriction of $\psi$ to $x_L = x$. We call
+the $a$ identities at $x = e_i$ the rows and the identities at the other
+$x$ the junk rows; the terms present in a row or junk row $x$ are those
+with $x \in A^L_s$.
+
+\section{Sector counting}
+
+\begin{theorem}
+\label{thm:sector}
+Let $S$ be an isotropic subspace of $\F_2^{2n}$ of dimension $m$ with
+sector projectors $\Pi_\sect$, $\sect \in \{\pm 1\}^m$.
+\begin{enumerate}
+\item For every stabilizer state $s$ and every $\sect$, the vector
+$\Pi_\sect s$ is a stabilizer state or zero, and the number of sign
+patterns $\sect$ with $\Pi_\sect s \neq 0$ is exactly $2^{m - m_s}$.
+\item For every nonzero vector $\phi$, every decomposition $T$ of
+$\phi$, and every $\sect$,
+\begin{equation}
+    \label{eq:persector}
+    \chi(\Pi_\sect \phi) \leq n_\sect(T), \qquad n_\sect(T) = \abs{\{ s
+    \in T : \Pi_\sect s \neq 0 \}}.
+\end{equation}
+\item Consequently
+\begin{equation}
+    \label{eq:summed}
+    \sum_{\sect \in \{\pm 1\}^m} \chi(\Pi_\sect \phi) \leq \sum_{s \in T}
+    2^{m - m_s}, \qquad \text{hence} \qquad \abs{T} \geq
+    \frac{\sum_\sect \chi(\Pi_\sect \phi)}{\max_{s \in T} 2^{m - m_s}} .
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item~1. The projector $(\I + \epsilon Q)/2$ for a Hermitian Pauli $Q$
+maps a stabilizer state to a stabilizer state or to zero, and to zero
+exactly when $Qs = -\epsilon s$ (Note~0, Lemma~1); iterating over $j =
+1, \dots, m$ gives the first claim. For the count we induct on $m$. Let
+$S' = \Span\{(u_2, v_2), \dots, (u_m, v_m)\}$ and let $t_\pm = (\I \pm
+Q_1) s/2$. If $(u_1, v_1) \in \Lag_s$, exactly one of $t_\pm$ is nonzero
+and equals $s$, and $S \cap \Lag_s = (S' \cap \Lag_s) \oplus \Span\{(u_1,
+v_1)\}$, because an element $P + \epsilon (u_1, v_1)$ of $S$ with $P \in
+S'$ lies in $\Lag_s$ exactly when $P$ does; so $\dim(S' \cap \Lag_s) =
+m_s - 1$ and the induction hypothesis gives $2^{(m - 1) - (m_s - 1)}$
+patterns. If $(u_1, v_1) \notin \Lag_s$, both $t_\pm$ are nonzero, and
+by the proof of Note~0, Lemma~1, the Lagrangian of $t_\pm$ is generated
+by $(u_1, v_1)$ and by the elements of $\Lag_s$ commuting with $Q_1$.
+Every element of $S$ commutes with $Q_1$, so $S \cap \Lag_{t_\pm}
+\supseteq (S \cap \Lag_s) \oplus \Span\{(u_1, v_1)\}$, and conversely an
+element of $S \cap \Lag_{t_\pm}$ is $h$ or $h + (u_1, v_1)$ with $h \in
+\Lag_s$, and then $h \in S \cap \Lag_s$. Hence $S \cap \Lag_{t_\pm} = (S
+\cap \Lag_s) \oplus \Span\{(u_1, v_1)\}$, and the map $P \mapsto P +
+\epsilon(P) (u_1, v_1)$, where $\epsilon(P)$ is the coefficient of
+$(u_1, v_1)$ in $P$, is a bijection from $S \cap \Lag_s$ onto $S' \cap
+\Lag_{t_\pm}$; so $\dim(S' \cap \Lag_{t_\pm}) = m_s$, and the induction
+hypothesis applied to $t_+$ and to $t_-$ gives $2 \times 2^{(m - 1) -
+m_s}$ patterns.
+
+Item~2. Applying $\Pi_\sect$ to $\phi = \sum_s c_s s$ gives $\Pi_\sect
+\phi = \sum_s c_s \Pi_\sect s$, a combination of the $n_\sect(T)$
+nonzero vectors $\Pi_\sect s$, each a stabilizer state by item~1.
+Item~3 sums item~2 over $\sect$ and uses item~1 to count, for each $s$,
+the sectors in which it is present.
+\end{proof}
+
+With $S = \Span\{(u, v)\}$ one-dimensional and $Q = Q_{u,v}$, item~2 for
+the sector $-\eta$ reads $\chi((\I - \eta Q)\phi/2) \leq \abs{T} -
+\abs{\{s \in T : (u,v) \in \Lag_s,\ \eta_s(u,v) = \eta\}}$, which is the
+projection-separation inequality of Note~0, Lemma~1, item~3, in the
+form that counts every term annihilated by the projection rather than
+one. Every lower bound on $\gamma(a, b)$ in Notes~6b and~6e is an
+iteration of this one-dimensional case; the two corollaries below are
+the cases that use larger $S$.
+
+\begin{corollary}
+\label{cor:rows}
+Let $T$ be a decomposition of $\psi_{a,b}$.
+\begin{enumerate}
+\item For every $i \in L$, at least $\ceil{b/2}$ terms are present in
+the row $e_i$, and $\sum_{s \in T} \abs{A^L_s} \geq a \ceil{b/2}$.
+\item For every $z \in \F_2^a$ with $2\abs{z} \neq a$, at least
+$\ceil{b/2}$ terms $s$ satisfy $(\bra{z} H^{\otimes a} \otimes \I) s
+\neq 0$, and
+\begin{equation}
+    \label{eq:hadamardrows}
+    \sum_{s \in T} 2^{\,a - \dim(\Lag_s \cap \{(u, 0) : u_R = 0\})}
+    \geq \Bigl( 2^a - [a \text{ even}] \binom{a}{a/2} \Bigr)
+    \Bigl\lceil \frac{b}{2} \Bigr\rceil .
+\end{equation}
+\end{enumerate}
+Both items certify $\abs{T} \geq \ceil{b/2}$ and, as stated, nothing
+larger: in item~1 a term can be present in every row, and in item~2 a
+term can be present in every one of the $2^a$ sectors.
+\end{corollary}
+
+\begin{proof}
+Item~1 is Theorem~\ref{thm:sector} with $S = \{(0, v) : v_R = 0\}$, the
+$Z$-type operators on $L$: the sector of the pattern $\sect_j = (-1)^{x_j}$
+is $\ket{x}\bra{x} \otimes \I$, so $\Pi_\sect \psi$ is $\ket{e_i} \otimes
+\delta_{b,1}$ when $x = e_i$, of rank $\chi(\wst{b}) = \ceil{b/2}$, and
+zero otherwise; a term is present in the sector of $x$ exactly when $x
+\in A^L_s$, and $2^{m - m_s} = \abs{A^L_s}$ by Lemma~\ref{lem:slices}.
+Item~2 is the same with $S = \{(u, 0) : u_R = 0\}$, the $X$-type
+operators on $L$, whose sectors are the Hadamard basis vectors $\ket{z}_H
+= H^{\otimes a} \ket{z}$ on $L$: $(\bra{z}_H \otimes \I)\, \psi = 2^{-a/2}
+\sum_i (-1)^{\ip{z}{e_i}} \delta_{b,1} = 2^{-a/2} (a - 2\abs{z})
+\delta_{b,1}$, nonzero exactly when $2 \abs{z} \neq a$, and then of rank
+$\ceil{b/2}$. The number of nonzero sectors is $2^a$ minus the number of
+$z$ of weight $a/2$. The last sentence: $A^L_s$ can be the whole odd
+hyperplane, and a term whose Lagrangian contains no $X$-type operator
+on $L$, such as $\ket{\ind{L}} \otimes t$, is present in every Hadamard
+sector.
+\end{proof}
+
+\begin{corollary}
+\label{cor:common}
+Let $T$ be a decomposition of $\psi_{a,b}$ and let $S \subseteq \Pau_L$
+be isotropic with $S \subseteq \Lag_s$ for every $s \in T$; the largest
+such $S$ is the common $L$-marginal group $S^L_\cap = \bigcap_{s \in T}
+S^L_s$. Then every term is present in exactly one sector, and
+\begin{equation}
+    \label{eq:common}
+    \abs{T} \geq \sum_{\sect} \chi\bigl( (\Pi_\sect \delta_{a,1}) \otimes
+    \delta_{b,1} \bigr) \geq N(S) \Bigl\lceil \frac{b}{2} \Bigr\rceil,
+    \qquad N(S) = \abs{\{ \sect : \Pi_\sect \delta_{a,1} \neq 0 \}} .
+\end{equation}
+If moreover $S = S^L \oplus S^R$ with $S^L \subseteq \Pau_L$ and $S^R
+\subseteq \Pau_R$ both contained in every $\Lag_s$, then $\abs{T} \geq
+N(S^L)\, N(S^R)$. When $S = \{(0, v) : v \in \Gamma\}$ for a subspace
+$\Gamma \subseteq \F_2^a$ (extended by zero on $R$), the nonzero sectors
+correspond to the classes $C$ of the equivalence relation $i \sim i'$
+on $L$ defined by $v_i = v_{i'}$ for all $v \in \Gamma$, and $\abs{T}
+\geq \sum_C \gamma(\abs{C}, b)$.
+\end{corollary}
+
+\begin{proof}
+With $S \subseteq \Lag_s$ we have $m_s = m$ and each term is present in
+one sector, so~\eqref{eq:summed} reads $\abs{T} \geq \sum_\sect
+\chi(\Pi_\sect \psi)$. Since $S$ acts on $L$, $\Pi_\sect \psi =
+(\Pi_\sect \delta_{a,1}) \otimes \delta_{b,1}$, and if $\Pi_\sect
+\delta_{a,1} \neq 0$, restricting $L$ to a point of its support leaves a
+nonzero multiple of $\delta_{b,1}$, so the rank is at least $\ceil{b/2}$
+(Note~0). For $S = S^L \oplus S^R$ the sectors are pairs $(\sect_L,
+\sect_R)$ and $\Pi_{(\sect_L, \sect_R)} \psi = (\Pi_{\sect_L}
+\delta_{a,1}) \otimes (\Pi_{\sect_R} \delta_{b,1})$, nonzero for $N(S^L)
+N(S^R)$ pairs, each needing at least one term. For $Z$-type $S$, the
+sector of a pattern consists of the strings $x$ with $(-1)^{\ip{v}{x}} =
+\sect(v)$ for all $v \in \Gamma$; it meets $\{e_1, \dots, e_a\}$ in a
+class $C$, and $\Pi_\sect \delta_{a,1} = \sum_{i \in C} \ket{e_i}$, so
+the sector's rank is $\chi(\delta_{C,1} \otimes \delta_{b,1}) =
+\gamma(\abs{C}, b)$.
+\end{proof}
+
+The pairing decomposition $\psi_{a,b} = \sum_{\{p,q\}, \{p',q'\}}
+(\ket{e_p} + \ket{e_q}) \otimes (\ket{f_{p'}} + \ket{f_{q'}})$ over
+perfect matchings of $L$ and of $R$ (with one singleton class when $a$
+or $b$ is odd) has $S^L_\cap = \{(0, v) : v \text{ constant on each
+class}\}$ and likewise on $R$; the classes have size one or two,
+$N(S^L_\cap) = \ceil{a/2}$, $N(S^R_\cap) = \ceil{b/2}$, and
+Corollary~\ref{cor:common} gives $\abs{T} \geq \ceil{a/2} \ceil{b/2}$
+with equality. So the corollary is exact on the pairing decomposition,
+and it says that among all decompositions whose terms are eigenvectors
+of $Z_p Z_q \otimes \I$ for every pair $\{p, q\}$ of a perfect matching of
+$L$ and of $\I \otimes Z_{p'} Z_{q'}$ for every pair of a perfect matching
+of $R$, the pairing decomposition is optimal. This class is larger than
+the junk-free class of Note~6c, Proposition~5: it contains terms of
+unbounded dimension with off-layer support, for instance $(\ket{e_p} +
+\ket{e_q}) \otimes (\ket{f_{p'}} + \ket{f_{q'}}) \otimes (\ket{00} +
+\ket{11})^{\otimes (b/2 - 1)}$ with the Bell pairs on the remaining pairs
+of $R$, whose support contains strings of every odd weight on $R$.
+
+\section{Where sector counting stops}
+
+\begin{proposition}
+\label{prop:stop}
+Let $S \subseteq \Pau_L$ be isotropic with $(0, \ind{L}) \in S$, let
+$\abs{S} = 2^m$, and let $T$ be a decomposition of $\psi_{a,b}$.
+\begin{enumerate}
+\item At most $2^{m-1}$ sectors have $\Pi_\sect \psi \neq 0$, and each
+nonzero $\Pi_\sect \psi$ is a Pauli projection of $\psi$, so $\sum_\sect
+\chi(\Pi_\sect \psi) \leq 2^{m - 1} \max_\sect \chi(\Pi_\sect \psi) \leq
+2^{m-1} \gamma(a, b)$.
+\item If some term $s \in T$ has $S_s = \Span\{(0, \ind{L})\}$, then
+the bound on $\abs{T}$ certified by~\eqref{eq:summed} is at most
+$\max_\sect \chi(\Pi_\sect \psi)$, the rank of a single Pauli projection
+of $\psi$.
+\item If every term has $m_s \geq m_0$, the certified bound is at most
+$2^{m_0 - 1} \max_\sect \chi(\Pi_\sect \psi)$; a certificate of
+$\abs{T} \geq c\, ab$ through~\eqref{eq:summed} therefore needs an $S$
+with $m_s \geq 2$ for every term and $\sum_\sect \chi(\Pi_\sect \psi)
+\geq c\, ab \max_s 2^{m - m_s}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Item~1: $Z_L \psi = -\psi$, so $\Pi_\sect \psi = 0$ whenever $\sect$
+assigns $+1$ to $Z_L$, which is half of the patterns; each $\Pi_\sect$ is
+a product of Pauli projectors, which do not increase $\chi$ (Note~0).
+Item~2: the term has $2^{m - m_s} = 2^{m-1}$, so the denominator
+in~\eqref{eq:summed} is $2^{m-1}$ and item~1 bounds the quotient.
+Item~3 is the same computation with $\max_s 2^{m - m_s} \leq 2^{m -
+m_0}$.
+\end{proof}
+
+Item~2 is the obstruction. The rank of a Pauli projection of $\psi$ is
+either known and linear, as for $Z$-type $S$ and for the sectors of
+$(0, \ind{L}), (e_p + e_q, 0)$, where $\max_\sect \chi(\Pi_\sect \psi)
+\leq \gamma(a - 2, b) + \ceil{b/2}$ by the computation of Note~6b,
+Proposition~3, or it is an unknown of the same kind as $\gamma(a, b)$:
+for $S = \Span\{(0, \ind{L})\}$ the certified bound is $\chi(\psi)$
+itself. In the first case sector counting is one step of the
+projection-separation induction, capped at linear growth by Note~3,
+Theorem~5; in the second case it restates the problem. The stored
+decompositions of Table~\ref{tab:data} all have $S^L_\cap = S^R_\cap =
+\Span\{Z_L\}$, respectively $\Span\{Z_R\}$, so Corollary~\ref{cor:common}
+certifies $\ceil{b/2}$ on each of them, and the proposition applies to
+every $S$ containing $Z_L$. A decomposition beating $ab/4$ by a constant
+factor, if one exists, is therefore not detected by any single group
+$S$ shared by all its terms; its terms would have to be grouped by
+their symmetries, with each group handled by a different $S$, and
+Theorem~\ref{thm:sector} does not add over groups.
+
+\begin{remark}
+The choice of $S$ must depend on the decomposition. For the pairing
+decomposition the group giving $ab/4$ is the pair-constant $Z$-type
+group. For the block decomposition $\psi_{3k,3l} = \frac{1}{2} \sum_{i,j}
+(u_{A_i} \otimes u_{B_j} + w_{A_i} \otimes w_{B_j}) - \sum_i \ket{e_{A_i}}
+\otimes \sum_j \ket{f_{B_j}}$ of Note~6b, Theorem~4, with the last
+product decomposed by pairing after the CNOT compression of that proof,
+the group $S = \{(0, v) : v \text{ constant on each triple } A_i\}$ lies
+in the Lagrangian of every $u$- and $w$-term, each pairing term of the
+compressed product is present in two of its sectors, and the $k$ nonzero
+sectors, one per triple $A_i$, have rank $\gamma(3, 3l)$ each;
+so~\eqref{eq:summed} certifies $\abs{T} \geq k\, \gamma(3, 3l)/2 \geq
+3kl/4 = ab/12$, against $\abs{T} = 2kl + \gamma(k, l)$. On the two
+three-term decompositions of $\psi_{3,3}$ no $S$ beyond $\Span\{Z_L\}$
+is common to all terms, and the certificate of
+Corollary~\ref{cor:common} is $\ceil{b/2} = 2$ against the value $3$.
+\end{remark}
+
+\section{The one-step reduction}
+
+The additive bound of Note~6e is the recursion $\gamma(a, b) \geq 1 +
+\gamma(a - 2, b)$, one term lost per two vertices. The pairing
+decomposition loses $b/2$ terms under the single projection $(\I - X_p
+X_q \otimes \I)/2$, and the quadratic conjecture $\gamma(a, b) \geq ab/4$
+is equivalent, up to constants, to this loss being forced.
+
+\begin{definition}
+\label{def:separable}
+Let $c > 0$. A decomposition $T$ of $\psi_{a,b}$ is $c$-separable if
+there are $(u, v) \in \F_2^{2n}$ and a sign $\epsilon$ such that, with
+$\Pi = (\I + \epsilon Q_{u,v})/2$, either
+\begin{enumerate}
+\item[(L)] $\abs{u_L} \geq 2$ and $\dim \Span\{\Pi s : s \in T\} \leq
+\abs{T} - c\, b$, or
+\item[(R)] $\abs{u_R} \geq 2$ and $\dim \Span\{\Pi s : s \in T\} \leq
+\abs{T} - c\, a$.
+\end{enumerate}
+The drop of $(u, v, \epsilon)$ on $T$ is $\abs{T} - \dim\Span\{\Pi s : s
+\in T\}$; it is at least the number of terms annihilated by $\Pi$, which
+is $\abs{\{s \in T : (u, v) \in \Lag_s,\ \eta_s(u,v) = -\epsilon\}}$.
+\end{definition}
+
+\begin{theorem}
+\label{thm:onestep}
+Suppose that for some $c > 0$ and $a_0 \geq 1$ every optimal
+decomposition of $\psi_{a,b}$ with $a, b \geq a_0$ is $c$-separable.
+Then for all $a, b \geq 1$,
+\begin{equation}
+    \label{eq:quadratic}
+    \gamma(a, b) \geq \frac{c}{2}\, ab - \frac{c\, a_0}{2} (a + b),
+    \qquad \text{in particular} \qquad \gamma(m, m) \geq \frac{c}{2} m^2 -
+    c\, a_0\, m .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Induction on $a + b$. If $a < a_0$ then $(c a_0/2)(a + b) > (c/2)ab$,
+so the right side of~\eqref{eq:quadratic} is negative and there is
+nothing to prove; likewise if $b < a_0$. Let $a, b \geq a_0$, let $T$ be
+an optimal decomposition, $r = \abs{T} = \gamma(a, b)$, and let $(u, v,
+\epsilon)$ witness $c$-separability, say of type (L); type (R) is
+symmetric. Pick $p \neq q$ in the support of $u_L$ and restrict $\Pi
+\psi = (\psi + \epsilon Q_{u,v} \psi)/2$ to $x_p = x_q = 0$. The vector
+$Q_{u,v} \psi$ is supported on $\Lambda + u$, and a point $x + u$ with $x
+\in \Lambda$ has $(x + u)_p = (x + u)_q = 0$ only if $x_p = x_q = 1$,
+impossible for $x \in \Lambda$; so the restriction of $Q_{u,v}\psi$
+vanishes and the restriction of $\Pi\psi$ is $\frac{1}{2} \psi_{a-2,b}$
+on the remaining qubits. Restricting each $\Pi s$ gives a stabilizer
+state or zero, and the restricted vectors span a space of dimension at
+most $\dim \Span\{\Pi s\} \leq r - cb$ containing $\frac{1}{2}
+\psi_{a-2,b}$. Hence $\gamma(a - 2, b) \leq \gamma(a, b) - cb$, and by
+induction
+\begin{equation}
+    \gamma(a, b) \geq cb + \frac{c}{2}(a - 2) b - \frac{c a_0}{2}(a - 2 +
+    b) = \frac{c}{2} ab - \frac{c a_0}{2}(a + b) + c a_0 ,
+\end{equation}
+which is more than required.
+\end{proof}
+
+\begin{proposition}
+\label{prop:evidence}
+The pairing decomposition of $\psi_{a,b}$ ($a, b$ even) is
+$\frac{1}{2}$-separable, with the drop $b/2$ attained by $(e_p + e_q, 0,
+-1)$ for any pair $\{p, q\}$ of the matching of $L$. The block
+decomposition of $\psi_{3k,3l}$ is $\frac{1}{3}$-separable, with drop at
+least $l = b/3$ attained by $(e_p + e_q, 0, -1)$ for $p, q$ in one
+triple. The stored decompositions of Table~\ref{tab:data} are
+$\frac{1}{3}$-separable, and those at $(3,3)$ and $(3,6)$ are not
+$c$-separable for any $c > 1/3$; on each of them the maximal drop under
+a projection of type (L) or (R) equals the maximal number of annihilated
+terms, so no projection of these types merges terms without annihilating
+them.
+\end{proposition}
+
+\begin{proof}
+In the pairing decomposition the $b/2$ terms $(\ket{e_p} + \ket{e_q})
+\otimes t$ satisfy $(X_p X_q \otimes \I) s = s$ and are annihilated by
+$(\I - X_pX_q \otimes \I)/2$. In the block decomposition the $l$ terms
+$u_{A_i} \otimes u_{B_j}$, $j \leq l$, satisfy $(X_p X_q \otimes \I) s =
+s$ for $p, q \in A_i$, since $u_{A_i}$ is the indicator of the odd
+strings supported in $A_i$. The statements about the stored
+decompositions are the computation of
+\texttt{quadratic\_weight2\_data/kstar\_table.py}, which for every $(u,
+v)$ with $u$ of even weight on each side and both signs computes the
+drop and the number of annihilated terms in floating point with the
+rank tolerance $10^{-8}$ on Gaussian-integer vectors; the results are in
+Table~\ref{tab:data}.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+cell & $r$ & $\dim S^L_\cap$, $\dim S^R_\cap$ & drop (L) & drop (R) &
+$\ceil{b/3}$, $\ceil{a/3}$ & largest $c$ \\
+\midrule
+$(3,3)$, optimal & $3$ & $1$, $1$ & $1$ & $1$ & $1$, $1$ & $1/3$ \\
+$(4,4)$, optimal & $4$ & $1$, $1$ & $2$ & $2$ & $2$, $2$ & $1/2$ \\
+$(3,6)$ & $5$ & $1$, $1$ & $2$ & $1$ & $2$, $1$ & $1/3$ \\
+$(4,6)$ & $6$ & $1$, $1$ & $2$ & $2$ & $2$, $2$ & $1/3$ \\
+$(5,5)$ & $7$ & $1$, $1$ & $2$ & $2$ & $2$, $2$ & $2/5$ \\
+\bottomrule
+\end{tabular}
+\caption{The stored decompositions of \texttt{proofs/w\_tensor\_w\_data}
+(the $(3,3)$ and $(4,4)$ ones are optimal by Note~6e; the others are the
+best known). The common marginal groups are $\Span\{Z_L\}$ and
+$\Span\{Z_R\}$ throughout. Drop (L) is the largest drop over projections
+with $\abs{u_L} \geq 2$ and drop (R) over those with $\abs{u_R} \geq 2$;
+the largest $c$ for which the decomposition is $c$-separable is
+$\max(\text{drop (L)}/b,\ \text{drop (R)}/a)$. It is exactly $1/3$ at
+$(3,3)$ and $(3,6)$.}
+\label{tab:data}
+\end{table}
+
+\begin{remark}
+Projections of other types have larger drops on the stored
+decompositions: on the seven-term decomposition of $\psi_{5,5}$ the
+$Z$-type projection $(\I + Z_A \otimes \I)/2$, with $A$ the triple of
+rows carrying its three block terms and $Z_A = \prod_{i \in A} Z_i$, has
+drop $4$, since those three terms and the point term $\ket{\ind{L}}
+\otimes \ket{\ind{R}}$ are annihilated. But a $Z$-type projection with
+$Z$-part $\ind{A}$, $A \subseteq L$, maps $\psi_{a,b}$ to $\delta_{A,1}
+\otimes \delta_{b,1}$ or to $\delta_{L \setminus A, 1} \otimes
+\delta_{b,1}$, so it removes
+$\abs{A}$ or $a - \abs{A}$ rows at once, and the recursion it yields is
+\begin{equation}
+    \gamma(a, b) \geq \gamma(\abs{A}, b) + \gamma(a - \abs{A}, b) -
+    r_0(A),
+\end{equation}
+where $r_0(A)$ is the number of terms that are not eigenvectors of
+$Z^{\ind{A}} \otimes \I$, that is, whose $L$-support meets both $\{x :
+\abs{x_A} \text{ odd}\}$ and its complement (Theorem~\ref{thm:sector}
+with $S = \Span\{(0, \ind{A})\}$ and both sectors). Under the conjecture
+$\gamma(a,b) \approx ab/4$ the right side is $ab/4 - r_0(A)$ for every
+$A$: the inequality is consistent with the conjecture for every value of
+$r_0$ and certifies nothing, and a $Z$-type cut cannot be iterated to a
+quadratic bound because it loses rows proportionally to the terms it
+removes.
+\end{remark}
+
+What Theorem~\ref{thm:onestep} reduces the problem to is a statement
+about every optimal decomposition at once: that some Pauli projection
+with a nonzero $X$-part on one side lowers the dimension of the span of
+the projected terms by a constant fraction of the other side. Every
+decomposition in hand satisfies it with $c = 1/3$
+(Proposition~\ref{prop:evidence}), and the drops on the stored
+decompositions are realized by annihilation alone. We have no argument
+for it. The counting of incidences between terms and Pauli operators is useless
+here: a term's Lagrangian has $2^n$ elements among $4^n$ operators, so a
+uniformly random Hermitian Pauli lies in $r 2^{-n}$ Lagrangians on
+average, and separability asserts a concentration that must come from
+the identity $\psi = \sum_s c_s s$ and not from counting.
+
+\section{The four angles}
+
+\subsection{The layer matrix and the parity structure}
+
+The brief asked for a bound on a rank or combinatorial complexity of the
+layer matrix $M_s(i, j) = s(e_i + f_j)$ of a term. Note~6c, Theorem~1,
+item~3, shows that $M_s$ ranges over a set containing $J$ (for $s =
+u_{a,1} \otimes u_{b,1}$) and every matrix unit, so no function of
+$M_s$ alone separates the target from one term; this closes the first
+half of angle~A and all of angle~D, whose block classification is
+Note~6c, Theorem~1, items~1 and~2. The second half of angle~A, the
+accounting through the $Z_L$, $Z_R$ eigenstructure, is exactly
+Corollary~\ref{cor:rows}, item~1: every term of an optimal decomposition
+lies in the $(-,-)$ sector of $\Span\{Z_L, Z_R\}$, the terms in other
+sectors do not exist (Note~6e, Corollary~2), and within the $(-,-)$
+sector the restriction of a term to the weight-one rows is its presence
+pattern $A^L_s \cap \{e_1, \dots, e_a\}$, which the row count charges.
+Proposition~\ref{prop:stop} says what this charging certifies.
+
+\subsection{Junk accounting}
+
+Write $d_s$ for the dimension of a term $s$ and $N_{11}(s) = \abs{\supp s
+\cap \Lambda}$ for its coverage. By Note~6c, Theorem~3, $N_{11}(s) \leq
+\floor{(d_s + 2)^2/4}$, and every layer point is covered, so
+\begin{equation}
+    \label{eq:coverage}
+    \sum_{s \in T} \Bigl\lfloor \frac{(d_s + 2)^2}{4} \Bigr\rfloor \geq
+    ab, \qquad \max_{s \in T} d_s \geq 2 \sqrt{ab / \abs{T}} - 2 .
+\end{equation}
+A decomposition with $o(ab)$ terms thus contains terms of unbounded
+dimension $d$, with $2^{d} - \floor{(d + 2)^2/4}$ junk points each, and
+the brief asked whether the cost of cancelling this junk can be charged
+to the coverage. The following proposition shows that the cost is a
+value of $\gamma$ at the block of the term, so that the charging scheme
+is the problem itself on a smaller cell.
+
+\begin{proposition}
+\label{prop:selfsimilar}
+Let $s$ be a stabilizer state on $L \cup R$ whose support meets $\Lambda$
+in a single block $I \times K$ (Note~6c, Theorem~1), with $p = \abs{I}$
+and $q = \abs{K}$, and let $\op{cost}(s)$ be the least number of terms
+of a decomposition of $\psi_{a,b}$ containing $s$, or $\infty$. Then
+\begin{equation}
+    \label{eq:cost}
+    \gamma(p, q) \leq \op{cost}(s),
+\end{equation}
+and for $s_0 = u_{I,1} \otimes u_{K,1} \otimes \ket{0}$, the indicator
+of the strings supported in $I \cup K$ with odd weight on $I$ and on
+$K$, which covers the whole block $I \times K$,
+\begin{equation}
+    \label{eq:cost0}
+    \op{cost}(s_0) \leq \gamma(p, q) + \gamma(p, b - q) + \gamma(a - p, b)
+    + 4,
+\end{equation}
+with the convention $\gamma(p, 0) = \gamma(0, q) = 0$.
+\end{proposition}
+
+\begin{proof}
+Let $P = \{x : \supp x \subseteq I \cup K,\ \abs{x_I}, \abs{x_K} \text{
+odd}\}$, a flat containing the block. Restricting the coordinates outside
+$I \cup K$ to $0$ and applying $(\I - Z_I)(\I - Z_K)/4$, where $Z_I =
+\prod_{i \in I} Z_i$, maps $\psi_{a,b}$ to $\psi_{p,q}$ and every term to
+a stabilizer state or zero (Note~0), and maps $s$ to a nonzero vector;
+so a decomposition containing $s$ restricts to one of $\psi_{p,q}$ with
+at most as many terms, which is~\eqref{eq:cost}. For~\eqref{eq:cost0},
+split $\psi_{a,b} = \delta_{I,1} \otimes \delta_{K,1} + \delta_{I,1}
+\otimes \delta_{R \setminus K, 1} + \delta_{L \setminus I, 1} \otimes
+\delta_{R,1}$, the three pieces living on disjoint sets of layer points
+and having ranks $\gamma(p, q)$, $\gamma(p, b - q)$, and $\gamma(a - p,
+b)$ after removing $\ket{0}$ factors. By Note~4, Proposition~3, on the
+odd strings supported in $I$ the function $\frac{1}{2}(u_{I,1} +
+w_{I,1})$ is the indicator of weight $\equiv 1$ and $\frac{1}{2}(u_{I,1}
+- w_{I,1})$ that of weight $\equiv 3$ modulo $4$, where $w_{I,1} =
+(-1)^{\binom{\abs{x}}{2}} u_{I,1}$; hence $\frac{1}{2}(u_{I,1} \otimes
+u_{K,1} + w_{I,1} \otimes w_{K,1})$ is the indicator of the strings of
+$P$ whose bidegree is congruent to $(1,1)$ or to $(3,3)$ modulo $4$, and
+\begin{equation}
+    \delta_{I,1} \otimes \delta_{K,1} = \frac{1}{2}\bigl( u_{I,1} \otimes
+    u_{K,1} + w_{I,1} \otimes w_{K,1} \bigr) - \phi,
+\end{equation}
+where $\phi$ is the indicator of the strings of $P$ of bidegree
+congruent to $(1,1)$ or $(3,3)$ modulo $4$ other than the layer points.
+By subadditivity $\chi(\phi) \leq \gamma(p, q) + 2$, and the
+decomposition consisting of $s_0$, $w_{I,1} \otimes w_{K,1} \otimes
+\ket{0}$, an optimal decomposition of $\phi$, and optimal decompositions
+of the two remaining pieces has at most $2 + \gamma(p,q) + 2 + \gamma(p,
+b - q) + \gamma(a - p, b)$ terms.
+\end{proof}
+
+So a term covering $pq$ layer points has junk whose removal costs between
+$\gamma(p, q)$ and $\gamma(p, q) + O(1)$ beyond the cost of the rest of
+the layer; the brief's inequality ``coverage at most $C(a + b)$ per term
+after paying for junk'' is, for $s_0$ with $p = a$ and $q = b$, the
+statement $\gamma(a, b) \geq ab/(C(a+b))$ itself. The charging route has
+no independent content.
+
+\subsection{Bilinear and spectral invariants}
+
+Since $\psi_{a,b}$ is a product vector across $L \mid R$, every matrix
+obtained by reshaping $\psi$ or $\psi \otimes \bar\psi$ along the cut has
+rank one, and bilinear invariants of the form $\sum_{s, s'} c_s \bar c_{s'}
+F(s, s')$ are not determined by $\psi$ unless $F$ is itself a function
+of $\ket{s}\bra{s'}$, in which case they are functions of $\psi
+\psi^{\dagger}$ and of its reshapings. The one invariant of
+$\psi\psi^\dagger$ that is additive over pairs of terms and sees the
+Lagrangians is the Pauli support.
+
+\begin{proposition}
+\label{prop:pauli}
+Let $N_P(\phi) = \abs{\{(u, v) : \braket{\phi}{Q_{u,v} \phi} \neq 0\}}$.
+Then, with $c_1(m) = 2^m - [m \text{ even}]\binom{m}{m/2}$ and $c_2(m) =
+\binom{m}{2} 2^{m-1}$,
+\begin{equation}
+    \label{eq:paulisupport}
+    N_P(\psi_{a,b}) = \bigl( c_1(a) + c_2(a) \bigr) \bigl( c_1(b) + c_2(b)
+    \bigr) \leq 2^{n} \Bigl( 1 + \frac{a^2}{4} \Bigr) \Bigl( 1 +
+    \frac{b^2}{4} \Bigr),
+\end{equation}
+and for stabilizer states $s, s'$ the number of $(u, v)$ with
+$\braket{s}{Q_{u,v} s'} \neq 0$ is $2^{2n - \dim(\Lag_s \cap
+\Lag_{s'})}$. Hence every decomposition satisfies $\sum_{s, s' \in T}
+2^{2n - \dim(\Lag_s \cap \Lag_{s'})} \geq N_P(\psi_{a,b})$, and this
+inequality is satisfied by any $T$ containing two terms $s, s'$ with
+$\Lag_s \cap \Lag_{s'} = G_\psi$, for all $a, b \geq 3$.
+\end{proposition}
+
+\begin{proof}
+$\braket{\psi}{X^u Z^v \psi} = \sum_{x \in \Lambda,\ x + u \in \Lambda}
+(-1)^{\ip{v}{x}}$ up to a unit scalar. The sum is empty unless $u \in
+\Lambda + \Lambda$, and $\Lambda + \Lambda$ consists of $0$, the strings
+$e_i + e_{i'}$, the strings $f_j + f_{j'}$, and the strings $e_i + e_{i'}
++ f_j + f_{j'}$. For $u = 0$ the sum factors as $(a - 2\abs{v_L})(b -
+2\abs{v_R})$, nonzero for $c_1(a) c_1(b)$ values of $v$. For $u = e_i +
+e_{i'}$ it is $((-1)^{v_i} + (-1)^{v_{i'}})(b - 2\abs{v_R})$, nonzero
+exactly when $v_i = v_{i'}$ and $2\abs{v_R} \neq b$: $\binom{a}{2}
+2^{a-1} c_1(b) = c_2(a) c_1(b)$ pairs $(u, v)$. The other two cases are
+symmetric, giving $c_1(a) c_2(b)$ and $c_2(a) c_2(b)$, and the four
+counts add to the product. For the bound, $c_1(m) + c_2(m) \leq 2^m(1 +
+m(m-1)/4) \leq 2^m(1 + m^2/4)$. For the pair count, $Q_{u,v} s'$ depends
+up to a unit scalar only on the coset of $(u, v)$ modulo $\Lag_{s'}$, the
+$2^n$ states so obtained have the Lagrangian $\Lag_{s'}$ as a set with
+varying signs, $\abs{\braket{s}{t}}^2 \in \{0, 2^{-(n - \dim(\Lag_s \cap
+\Lag_t))}\}$ for unit stabilizer states $s, t$, and $\sum_{(u,v)}
+\abs{\braket{s}{Q_{u,v} s'}}^2 = 2^n$ by the Pauli twirl $\sum_{(u,v)}
+Q_{u,v} \rho Q_{u,v} = 2^n \op{Tr}(\rho) \I$; so exactly $2^{n - d}$ of
+the $2^n$ cosets give a nonzero overlap, where $d = \dim(\Lag_s \cap
+\Lag_{s'})$, and each coset has $2^n$ elements. The inequality is the
+union bound applied to $\braket{\psi}{Q\psi} = \sum_{s,s'} \bar c_s c_{s'}
+\braket{s}{Q s'}$. Finally $\dim G_\psi = 2$, so a pair with $\Lag_s \cap
+\Lag_{s'} = G_\psi$ contributes $2^{2n - 2}$, and $2^{2n-2} \geq 2^n(1 +
+a^2/4)(1 + b^2/4)$ for $a, b \geq 3$ because $2^{m-1} \geq 1 + m^2/4$
+for $m \geq 3$.
+\end{proof}
+
+The Pauli support of the target is polynomial in $a, b$ times $2^n$,
+while a single pair of terms with Lagrangians meeting only in the
+symmetry group accounts for an exponentially larger count, so the
+inequality cannot bound $\abs{T}$ for $a, b \geq 3$. The other bilinear
+quantity, the Gram matrix of the terms, is the conditioning route of
+Note~8, Proposition~5, which is a correct reduction with no proof of
+its hypothesis.
+
+\section{Verification}
+
+The scripts and logs are in \texttt{proofs/quadratic\_weight2\_data}.
+\texttt{stabtools.py} recognizes a stabilizer vector exactly
+(flat support, $\integer_4$-quadratic phase), fits the coefficients of a
+decomposition over $\mathbb{Q}(i)$ by exact elimination, and computes
+slices; \texttt{show\_all.py} prints every stored decomposition of
+Table~\ref{tab:data} in the slice picture of Lemma~\ref{lem:slices}, and
+its log shows the row identities~\eqref{eq:rows}, the $L$-flats, and the
+Pauli-translate structure of the slices on each term;
+\texttt{sector\_stats.py} computes the Lagrangians, the marginal groups
+$S^L_s$, $S^R_s$ and their intersections, confirming $S^L_\cap = \Span\{Z_L\}$
+and $S^R_\cap = \Span\{Z_R\}$ in every stored case, and the largest number
+of terms sharing a Pauli operator with a weight-two $X$-part on one side
+with equal eigenvalue; \texttt{kstar\_table.py} computes the drops and
+annihilation counts of Table~\ref{tab:data} over all $(u, v, \epsilon)$
+with $u$ of even weight on each side, and checks the
+formula~\eqref{eq:paulisupport} against a direct count at $(3,3)$, $(3,4)$,
+and $(4,4)$ ($400$, $1160$, $3364$); \texttt{drop\_profile.py} records
+the full histogram of drops over all such projections (the only
+projections with drop $\abs{T}$ are the three elements of $G_\psi$ with
+the annihilating sign); \texttt{sector\_check.py} verifies the
+inequalities~\eqref{eq:persector} and~\eqref{eq:summed} on $200$ random
+isotropic groups $S$ of dimension at most four per stored decomposition,
+with $\chi(\Pi_\sect \psi)$ replaced by its lower bound $\ceil{b/2}$ for
+$S \subseteq \Pau_L$ and by $1$ otherwise, and reports the tightest
+ratio found ($1.000$ at $(3,3)$ with $m = 3$). The rank computations use
+floating point with tolerance $10^{-8}$ on vectors with entries in $\{0,
+\pm 1, \pm i\}$ and dimension at most $1024$, where the smallest nonzero
+singular value of a $1024 \times 7$ matrix of such vectors is far above
+the tolerance; all other decisions are exact.
+
+\section{What is proved, and what is open}
+
+Proved: the sector-counting inequalities (Theorem~\ref{thm:sector}),
+which contain projection separation, both row counts, and the
+common-symmetry bound of Corollary~\ref{cor:common}, the one bound in the
+series that is exact on the pairing decomposition and shows it optimal
+within the class of decompositions sharing its Pauli symmetries;
+the stopping theorem (Proposition~\ref{prop:stop}): one term without
+symmetries in common with $S$ reduces sector counting to the rank of a
+single Pauli projection of $\psi$; the one-step reduction
+(Theorem~\ref{thm:onestep}) with its evidence; and the closure of the
+four angles: no invariant of the layer matrix, junk charging equals the
+problem on the block, the Pauli support is saturated by one pair of
+terms, and block patterns are realized by one term. The guards of the
+brief hold: Corollary~\ref{cor:common} gives $\ceil{b/2} = 2$ on the
+stored optimal decompositions at $(3,3)$ and $(4,4)$, whose sizes are $3$
+and $4$, and $\ceil{a/2}\ceil{b/2}$ on the pairing decomposition, which
+has that many terms.
+
+Not proved: any bound on $\gamma(m, m)$ beyond the additive $m$ of
+Note~6e. The single statement that would settle the quadratic question
+by the methods of this note is the following.
+
+\begin{problem}
+\label{prob:open}
+Is there $c > 0$ such that every optimal decomposition of $\psi_{a,b}$,
+for all large $a$ and $b$, is $c$-separable (Definition~\ref{def:separable})?
+A positive answer gives $\gamma(m, m) \geq (c/2) m^2 - O(m)$ by
+Theorem~\ref{thm:onestep}. Every decomposition in hand is
+$\frac{1}{3}$-separable, with the drop realized by annihilation; a
+decomposition of some $\psi_{a,b}$ with fewer than $ab/4$ terms on which
+every projection with $\abs{u_L} \geq 2$ has drop below $b/3$ and every
+projection with $\abs{u_R} \geq 2$ has drop below $a/3$ would refute the
+value $1/3$, and one on which the drops are $o(b)$ and $o(a)$ would show
+that no proof can proceed two rows at a time.
+\end{problem}
+
+\end{document}

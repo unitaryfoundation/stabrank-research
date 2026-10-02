@@ -1,0 +1,1437 @@
+% Private working note, joint work in progress with Farrokh Labib. Not for
+% circulation. Conventions follow main.tex of the Dicke paper.
+\documentclass[11pt]{article}
+\usepackage{mathpazo}
+\usepackage[T1]{fontenc}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\hypersetup{pdfpagemode=UseNone}
+\frenchspacing
+\emergencystretch=1em
+\usepackage{amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{conjecture}{Conjecture}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{openstep}[theorem]{Open step}
+
+\newcommand{\op}[1]{\operatorname{#1}}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\newcommand{\ip}[2]{\langle #1 , #2\rangle}
+\newcommand{\ceil}[1]{\lceil #1 \rceil}
+\newcommand{\floor}[1]{\lfloor #1 \rfloor}
+\newcommand{\Bigceil}[1]{\Bigl\lceil #1 \Bigr\rceil}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+\newcommand{\bra}[1]{\langle #1 \rvert}
+\newcommand{\braket}[2]{\langle #1 | #2 \rangle}
+\newcommand{\I}{\mathbb{1}}
+\newcommand{\complex}{\mathbb{C}}
+\newcommand{\integer}{\mathbb{Z}}
+\newcommand{\F}[1]{\mathbb{F}_{#1}}
+\newcommand{\Stab}{\op{Stab}}
+\newcommand{\dk}[2]{d_{#1,#2}}
+\newcommand{\wst}[1]{w_{#1}}
+\newcommand{\ind}[1]{\mathbf{1}_{#1}}
+\newcommand{\Lam}[2]{\Lambda_{#1,#2}}
+\newcommand{\supp}{\op{supp}}
+\newcommand{\G}{\mathcal{G}}
+\newcommand{\Lag}{\mathcal{L}}
+\newcommand{\lay}{\Lambda}
+\newcommand{\proj}[2]{\Pi^{#1}_{#2}}
+
+\title{The stabilizer rank of $\wst{m} \otimes \wst{m}$:\\
+a linear lower bound, obstructions, and data}
+\author{Working note, 2026-09-30}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Question and verdict}
+\label{sec:verdict}
+
+Let $\wst{m} = m^{-1/2} \sum_{i \leq m} \ket{e_i}$ be the $W$ state and
+$\chi$ the exact stabilizer rank. Write $\gamma(a, b) = \chi(\wst{a}
+\otimes \wst{b})$ as in the Dicke paper, so that $c^{**} = \inf_{a,b}
+\gamma(a,b)/(ab)$ and $c^{**}/4 \leq c^{*} \leq c^{**}/2$ for the
+second-layer constant $c^{*} = \lim_n \chi(\dk{n}{2})/n^2$. The question
+was to prove one of
+\begin{itemize}
+\item[(A)] $\gamma(m, m) \geq c\, m^2$ for a constant $c > 0$, which gives
+$c^{*} > 0$; or
+\item[(B)] $\gamma(m, m) = o(m^2)$, which gives $c^{*} = 0$.
+\end{itemize}
+
+Neither is proved here. What is proved:
+\begin{enumerate}
+\item $\gamma(a, b) \geq \ceil{(a + b)/2} - 1$ for all $a, b \geq 1$
+(Theorem~\ref{thm:linear}), so $\gamma(m, m) \geq m - 1$. The previous
+bound was $\ceil{m/2}$. The bound is tight at $(2, b)$ for every $b$.
+\item No term of a minimal decomposition of $\wst{a} \otimes \wst{b}$ is
+stabilized by a Pauli operator whose $X$-part is a single vertex and
+whose $Z$-part lies on the same side as that vertex (so no term has a
+qubit in the state $\ket{\pm}$ or $\ket{\pm i}$), and no term is
+supported in the even-weight class of either side
+(Section~\ref{sec:free}).
+\item The projection-separation induction on the product certifies
+exactly one term per two vertices and cannot certify more: a Pauli
+projection exists whose image is a scaled copy of $\wst{a} \otimes
+\wst{b-2}$ (Proposition~\ref{prop:sharp}), and the exponent argument of
+the Dicke paper then caps every induction of this shape at a linear bound
+(Theorem~\ref{thm:cap}).
+\item The restriction of a stabilizer state to the bipartite layer is a
+block-diagonal matrix with rank-one phase structure on each block
+(Theorem~\ref{thm:layer}); the all-ones matrix is itself such a
+restriction, and any method that sees the terms only through a set of
+bidegree layers with no other $(\mathrm{odd}, \mathrm{odd})$ layer than
+$(1,1)$ certifies nothing (Theorem~\ref{thm:blind}); any method that sees
+only bidegrees with both weights at most $4$ certifies at most $4$
+(Theorem~\ref{thm:blind4}).
+\item $F(\wst{a} \otimes \wst{b}) = 81/(16ab)$ and $\xi(\wst{a} \otimes
+\wst{b}) \geq 16ab/81$ for $a, b \geq 3$, with equality given the cited
+$\xi(\wst{m}) = 4m/9$: the stabilizer extent is quadratic
+(Theorem~\ref{thm:extent}), and every $r$-term decomposition with
+coefficient vector $\alpha$ on unit terms has $r \norm{\alpha}_2^2 \geq
+16ab/81$.
+\item Decompositions whose terms have no support outside the layer need
+at least $ab/4$ terms, and those whose terms have dimension at most $d$
+need at least $4ab/(d+2)^2$ terms (Proposition~\ref{prop:junkfree}); so
+any construction toward (B) must use terms of unbounded dimension whose
+off-layer amplitudes cancel.
+\item Constructions: $\gamma(3k, 3l) \leq 2kl + \gamma(k, l)$ by a
+blockwise polarization (Theorem~\ref{thm:blocks}), so $\gamma(3^j, 3^j)
+\leq (9^j + 3)/4$, below the product bound at every odd multiple of $3$;
+and $\gamma(5,5) \leq 7$ against the product bound $9$
+(Theorem~\ref{thm:55}, found by the annealer, verified exactly). Every
+blockwise scheme we can build has asymptotic ratio exactly $1/4$, the
+constant of the pairing construction; no cell with $\gamma(a,b) < ab/4$
+was found.
+\item Data: Table~\ref{tab:data}. The only exact value beyond the trivial
+cells is $\gamma(3,3) = 3$; the rank-$3$ exclusions at $(3,4)$ and $(4,4)$
+were not achieved (Section~\ref{sec:data} explains why the iterated
+projection test is inconclusive there), so $\gamma(3,4), \gamma(4,4) \in
+\{3, 4\}$.
+\end{enumerate}
+
+The one-page verdict is Section~\ref{sec:conclusion}.
+
+\section{Notation}
+\label{sec:notation}
+
+We follow the Dicke paper. Vectors on $n$ qubits are functions on
+$\F{2}^n$; $\ket{x}$ is the point mass at $x$; $\ind{S}$ is the
+indicator of $S \subseteq \F{2}^n$; $\abs{x}$ is the Hamming weight. A
+stabilizer state is, up to a nonzero scalar, $s = \ind{A} i^{q}$ with $A$
+an affine subspace of $\F{2}^n$, the support, and $q$ a $\integer_4$-valued
+quadratic function in affine coordinates on $A$: $q(y) = \ip{l}{y} + 2
+\sum_{j<k} b_{jk} y_j y_k$ with $l \in \integer_4^{d}$, $b_{jk} \in \{0,1\}$,
+$d = \dim A$. The direction space of $s$ is $\vec{A} = A + A$. The
+Hermitian Pauli operator with phase-space point $(a, b) \in \F{2}^n \times
+\F{2}^n$ is $\sigma_{(a,b)} = i^{a \cdot b} X^a Z^b$, acting by
+\begin{equation}
+    \label{eq:pauli}
+    \sigma_{(a,b)} \ket{y} = i^{a \cdot b} (-1)^{b \cdot (y + a)} \ket{y + a},
+\end{equation}
+with $a \cdot b$ the integer inner product read modulo $4$ in the
+exponent of $i$. Its $X$-part is $a$. The Lagrangian of $s$ is $\Lag_s =
+\{(a,b) : \sigma_{(a,b)} s = \pm s\}$, an $n$-dimensional subspace of
+$\F{2}^{2n}$; the projection of $\Lag_s$ to the first factor is
+$\vec{A}$, since $\sigma_{(a,b)} s = \pm s$ forces $A + a = A$, and
+conversely every $a \in \vec{A}$ has some $b$ with $(a, b) \in \Lag_s$
+(the operator $X^a$ maps $s$ to a stabilizer state with the same support
+and a phase function differing from $q$ by an affine function, which a
+$Z^b$ and a scalar remove). The computational basis has Lagrangian
+$\Lag_Z = \{(0, b)\}$.
+
+For a Hermitian Pauli $Q$ and $\epsilon \in \{\pm 1\}$ let $\proj{\epsilon}{Q}
+= (\I + \epsilon Q)/2$. Restricting a coordinate $p$ to $\beta \in \{0,1\}$
+means applying $\proj{(-1)^\beta}{Z_p}$ and deleting the tensor factor
+$\ket{\beta}$. Pauli projections, restrictions, Clifford unitaries, and
+their compositions are stabilizer maps: they send every stabilizer state
+to a scalar multiple of a stabilizer state or to zero, hence do not
+increase $\chi$; and if $Q s_1 = -\epsilon s_1$ for a term $s_1$ of a
+decomposition $\psi = \sum_{j \leq r} c_j s_j$ then $\chi(\proj{\epsilon}{Q}
+\psi) \leq r - 1$ (the projection lemma of the Dicke paper). We
+use the projection-separation lemma of Labib's $W$-state paper in the
+following form.
+
+\begin{lemma}[projection-separation]
+\label{lem:projsep}
+Let $\psi \neq 0$ be an $n$-qubit vector and $\psi = \sum_{j \leq r} c_j
+s_j$ a decomposition with $r = \chi(\psi)$. Then either every $s_j$ is a
+computational basis vector, in which case $r \geq \abs{\supp \psi}$, or
+some $s_j$ has a Pauli stabilizer $\sigma_{(a,b)}$ with $a \neq 0$, and
+then there is a sign $\epsilon$ with $\chi(\proj{\epsilon}{\sigma_{(a,b)}}
+\psi) \leq r - 1$.
+\end{lemma}
+
+\begin{proof}
+If some $\Lag_{s_j} \neq \Lag_Z$ then, both being $n$-dimensional,
+$\Lag_{s_j} \not\subseteq \Lag_Z$, so $\Lag_{s_j}$ contains a point $(a,
+b)$ with $a \neq 0$; choose $\epsilon$ with $\sigma_{(a,b)} s_j = -\epsilon
+s_j$. Otherwise all terms are basis vectors and $r \geq \abs{\supp
+\psi}$.
+\end{proof}
+
+Throughout, $a, b \geq 1$ are the two side lengths, $L = \{1, \dots, a\}$
+and $R = \{a+1, \dots, a+b\}$ the two sets of qubits, $n = a + b$, and we
+write $e_i$ ($i \in L$) and $f_j$ ($j \in R$) for the unit vectors of
+$\F{2}^n$ on the two sides. A string $x \in \F{2}^n$ is written $(x_L,
+x_R)$, and its bidegree is $(\abs{x_L}, \abs{x_R})$. The target is
+\begin{equation}
+    \label{eq:target}
+    \psi_{a,b} = \delta_{a,1} \otimes \delta_{b,1} = \sum_{i \in L,\ j \in R}
+        \ket{e_i + f_j},
+\end{equation}
+the indicator of the layer $\lay = \lay_{a,b} = \{e_i + f_j\}$ of bidegree
+$(1,1)$, and $\gamma(a,b) = \chi(\psi_{a,b})$. The bidegree-$(k,l)$ layer
+is $\lay^{(k,l)} = \{x : \abs{x_L} = k,\ \abs{x_R} = l\}$. The known
+values are $\gamma(1, b) = \gamma(2, b) = \ceil{b/2}$, $\gamma(3,3) = 3$,
+and in general $\ceil{\max(a,b)/2} \leq \gamma(a,b) \leq \ceil{a/2}
+\ceil{b/2}$ (Dicke paper, Section~\emph{Reduction to} $\wst{m} \otimes
+\wst{m}$).
+
+\section{The linear bound}
+\label{sec:linear}
+
+\begin{definition}
+\label{def:class}
+For $a, b \geq 1$ let $\G_{a,b}$ be the set of nonzero vectors $\phi$ on
+the $a + b$ qubits $L \cup R$ such that
+\begin{enumerate}
+\item $\phi(x) = 0$ unless $\abs{x_L} \leq 1$ and $\abs{x_R} \leq 1$, and
+\item $\phi(e_i + f_j) \neq 0$ for every $i \in L$ and $j \in R$.
+\end{enumerate}
+Let $\mu(a, b) = \min \{\chi(\phi) : \phi \in \G_{a,b}\}$.
+\end{definition}
+
+The class contains $\psi_{a,b}$, and also $g_{a} \otimes g_{b}$ with $g_m
+= \ind{\{\abs{x} \leq 1\}}$, so $\mu(a,b) \leq \min(\gamma(a,b),
+\gamma(a+1, b+1))$, using $\chi(g_m) = \chi(\delta_{m+1,1})$, which follows
+from the CNOT identity~\eqref{eq:cnot} below. Amplitudes at
+the $a + b + 1$ points of bidegree $(1,0)$, $(0,1)$, and $(0,0)$ are
+unconstrained. Qubit permutations within $L$ and within $R$ preserve
+$\G_{a,b}$, exchanging the sides maps $\G_{a,b}$ to $\G_{b,a}$, and
+restricting a coordinate of $R$ to $0$ maps $\G_{a,b}$ into $\G_{a,b-1}$
+when $b \geq 2$ (the surviving layer points keep their amplitudes), and
+likewise on $L$.
+
+\begin{lemma}
+\label{lem:base}
+$\mu(a, b) \geq \ceil{\max(a, b)/2}$ for all $a, b \geq 1$.
+\end{lemma}
+
+\begin{proof}
+Let $\phi \in \G_{a,b}$ and restrict the coordinate $f_1$ to $1$. A
+surviving string $(x_L, x_R)$ has $x_R = f_1$, since $\abs{x_R} \leq 1$,
+so the restriction is the $a$-qubit vector $\phi(0, f_1) \ket{0} +
+\sum_{i \in L} \phi(e_i, f_1) \ket{e_i}$. Apply $\proj{-}{Z_L}$ with $Z_L =
+\prod_{i \in L} Z_i$, which keeps exactly the strings of odd weight: the
+result is $\sum_{i \in L} \phi(e_i, f_1) \ket{e_i}$, a weighted $W$ state
+with all $a$ coefficients nonzero. By the weighted form of the $W$-state
+theorem, $\chi(\sum_i \alpha_i \ket{e_i}) \geq \ceil{a/2}$ whenever all
+$\alpha_i \neq 0$, and neither the restriction nor the projection increases
+$\chi$. The same argument on $L$ gives $\ceil{b/2}$.
+\end{proof}
+
+\begin{lemma}[one projection costs at most two vertices]
+\label{lem:step}
+Let $a, b \geq 3$, $\phi \in \G_{a,b}$, and let $Q = \sigma_{(u, v)}$ be a
+Hermitian Pauli operator with $u \neq 0$, and $\epsilon \in \{\pm 1\}$.
+Then there are integers $i, j \geq 0$ with $i + j \leq 2$, and a vector
+$\phi' \in \G_{a-i, b-j}$, such that $\phi'$ is obtained from
+$\proj{\epsilon}{Q} \phi$ by a qubit permutation and the restriction of
+$i$ coordinates of $L$ and $j$ coordinates of $R$ to $0$; in particular
+$\chi(\phi') \leq \chi(\proj{\epsilon}{Q} \phi)$.
+\end{lemma}
+
+\begin{proof}
+Write $u = (u_L, u_R)$. By the symmetry of the statement under exchange
+of the sides we may assume that either $u_R \neq 0$, or $u_R = 0$ and $u_L
+\neq 0$; the second situation is the first with the sides exchanged, so we
+assume $u_R \neq 0$ and, after a permutation of $R$, that the last
+coordinate $p = f_b$ of $R$ satisfies $u_p = 1$. Write $u = (\bar u, 1)$
+with $\bar u = (u_L, \bar u_R)$, where $\bar u_R \in \F{2}^{b-1}$ is $u_R$
+with the coordinate $p$ deleted. For $z \in \F{2}^{n-1}$
+\eqref{eq:pauli} gives
+\begin{equation}
+    \label{eq:slice}
+    (\proj{\epsilon}{Q} \phi)(z, 0) = \frac{1}{2} \Bigl( \phi(z, 0)
+        + \epsilon\, \theta(z)\, \phi(z + \bar u, 1) \Bigr),
+    \qquad \abs{\theta(z)} = 1.
+\end{equation}
+The first term, $z \mapsto \phi(z, 0)$, is the restriction of $\phi$ to
+$x_p = 0$ and lies in $\G_{a, b-1}$. The second term is supported on the
+$z$ with $(z + \bar u, 1) \in \supp \phi$; such a point has right part of
+weight at most $1$ with $p$-th coordinate $1$, so its remaining right
+coordinates vanish, and its left part $x$ has $\abs{x} \leq 1$. Hence the
+second term is supported on the translate set
+\begin{equation}
+    \label{eq:translate}
+    T = \bigl\{ (u_L + x, \bar u_R) : x \in \F{2}^{a},\ \abs{x} \leq 1 \bigr\},
+\end{equation}
+whose $a + 1$ points all have right part $\bar u_R$. We now restrict, on
+the $(n-1)$-qubit vector~\eqref{eq:slice}, further coordinates to $0$ so
+that every point of $T$ is removed or lands at a point of bidegree $(1,0)$
+or $(0,0)$, and so that the result is in the class.
+
+\emph{Case $\abs{\bar u_R} \geq 2$.} Pick $q \in \supp \bar u_R$ and
+restrict $x_q = 0$. Every point of $T$ has $q$-th coordinate $1$, so the
+second term vanishes on the restriction, and the result is the
+restriction of $\phi(\cdot, 0)/2$ to $x_q = 0$, an element of
+$\G_{a, b-2}$. Cost $(i, j) = (0, 2)$.
+
+\emph{Case $\abs{\bar u_R} = 1$, $\bar u_R = f_q$.} Restrict $x_q = 0$.
+Again every point of $T$ has $q$-th coordinate $1$ and is removed, and
+the result is in $\G_{a, b-2}$. (Points of $T$ with $\abs{u_L + x} = 1$ lie
+in the layer, in the column $q$, and may have cancelled amplitudes there;
+the column is deleted.) Cost $(0, 2)$.
+
+\emph{Case $\bar u_R = 0$.} Now $T = \{(u_L + x, 0) : \abs{x} \leq 1\}$, all
+points of right part $0$.
+\begin{itemize}
+\item If $u_L = 0$, then $T$ consists of the origin and the points $(e_i,
+0)$, all of bidegree $(0,0)$ or $(1,0)$, where the class imposes no
+condition. The vector~\eqref{eq:slice} lies in $\G_{a, b-1}$: its layer
+amplitudes are $\phi(e_i + f_j)/2 \neq 0$ for $j \neq p$, and its support
+obeys the weight condition. Cost $(0, 1)$.
+\item If $u_L = e_k$, then $T = \{(e_k, 0), (0, 0)\} \cup \{(e_k + e_i, 0)
+: i \neq k\}$. Restrict $x_k = 0$: this removes $(e_k, 0)$ and every $(e_k
++ e_i, 0)$, and keeps the origin, where any amplitude is allowed. The
+result is in $\G_{a-1, b-1}$. Cost $(1, 1)$.
+\item If $u_L = e_k + e_{k'}$, then $T = \{(e_k + e_{k'}, 0), (e_{k'}, 0),
+(e_k, 0)\} \cup \{(e_k + e_{k'} + e_i, 0) : i \neq k, k'\}$. Restrict $x_k =
+0$: this removes every point of $T$ except $(e_{k'}, 0)$, which has
+bidegree $(1, 0)$ and is allowed. The result is in $\G_{a-1, b-1}$. Cost
+$(1, 1)$.
+\item If $\abs{u_L} \geq 3$, we do not use the slice along $p$ at all. Since
+$u_L \neq 0$, exchange the roles of the sides: slice along a coordinate $k
+\in \supp u_L$ instead. In the exchanged notation the same
+computation gives a translate set whose points all have left part $u_L +
+e_k$, of weight $\abs{u_L} - 1 \geq 2$, which is the first case with the
+sides exchanged: restricting one further coordinate $k' \in \supp(u_L +
+e_k)$ to $0$ removes the whole translate set and leaves an element of
+$\G_{a-2, b}$. Cost $(2, 0)$.
+\end{itemize}
+In every case $i + j \leq 2$, the number of restricted coordinates is $i$
+on $L$ and $j$ on $R$ including the sliced coordinate, and since $a, b
+\geq 3$ the resulting class $\G_{a-i, b-j}$ has both indices at least
+$1$. The resulting vector is nonzero because its layer amplitudes are
+nonzero. Every step is a stabilizer map, so $\chi(\phi') \leq
+\chi(\proj{\epsilon}{Q} \phi)$.
+\end{proof}
+
+\begin{theorem}
+\label{thm:linear}
+For all $a, b \geq 1$,
+\begin{equation}
+    \label{eq:linear}
+    \mu(a, b) \geq \Bigceil{\frac{a + b}{2}} - 1,
+    \qquad \text{hence} \qquad
+    \gamma(a, b) \geq \Bigceil{\frac{a + b}{2}} - 1
+    \quad \text{and} \quad \gamma(m, m) \geq m - 1 .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Induction on $a + b$. If $\min(a, b) \leq 2$, Lemma~\ref{lem:base} gives
+$\mu(a,b) \geq \ceil{\max(a,b)/2}$, and $\ceil{\max(a,b)/2} \geq \ceil{(a +
+b)/2} - 1$ holds when $\min(a,b) \leq 2$: with $\min = 2$ both sides are
+equal, and with $\min = 1$ the right side is $\ceil{(\max + 1)/2} - 1 \leq
+\ceil{\max/2}$. Let $a, b \geq 3$, let $\phi \in \G_{a,b}$ and $r =
+\chi(\phi)$, and apply Lemma~\ref{lem:projsep} to a minimal decomposition
+of $\phi$. In the first branch $r \geq \abs{\supp \phi} \geq ab \geq a + b
+\geq \ceil{(a+b)/2} - 1$. In the second branch there are $Q$ with nonzero
+$X$-part and $\epsilon$ with $\chi(\proj{\epsilon}{Q} \phi) \leq r - 1$, and
+Lemma~\ref{lem:step} gives $\phi' \in \G_{a-i, b-j}$ with $i + j \leq 2$
+and $\chi(\phi') \leq r - 1$. By induction $\chi(\phi') \geq \mu(a-i, b-j)
+\geq \ceil{(a + b - i - j)/2} - 1 \geq \ceil{(a+b)/2} - 2$, so $r \geq
+\ceil{(a+b)/2} - 1$. Since $\psi_{a,b} \in \G_{a,b}$ the bound for
+$\gamma$ follows.
+\end{proof}
+
+The bound is tight at $(2, b)$, where $\gamma(2, b) = \ceil{b/2} =
+\ceil{(b+2)/2} - 1$, and at $(1, b)$ for even $b$. At $(3,3)$ it gives
+$2$ against the true value $3$; at $(4,4)$ it gives $3$, and the annealer
+finds nothing below $4$. It doubles the constant of the
+previous bound $\gamma(m,m) \geq \ceil{m/2}$, which restricts one side
+to a single point, and it is the first bound on $\gamma$ that grows with
+both sides. Through $\chi(\dk{2m}{2}) \geq \gamma(m, m)$ it gives
+$\chi(\dk{n}{2}) \geq \floor{n/2} - 1$, which is weaker than the
+$\ceil{(n-1)/2}$ of the Dicke paper: on the second layer the direct
+restriction to a $W$ state is already as good as the product structure
+allows.
+
+\section{Free projections and the shape of minimal decompositions}
+\label{sec:free}
+
+\begin{lemma}[free projections]
+\label{lem:free}
+Let $\psi \neq 0$, let $Q$ be a Hermitian Pauli operator and $\epsilon$ a
+sign with $\chi(\proj{\epsilon}{Q} \psi) = \chi(\psi)$. Then no term $s$ of
+any minimal decomposition of $\psi$ satisfies $Q s = -\epsilon s$.
+\end{lemma}
+
+\begin{proof}
+If $Q s_1 = -\epsilon s_1$ for a term of $\psi = \sum_{j \leq r} c_j s_j$
+with $r = \chi(\psi)$, then $\proj{\epsilon}{Q}$ annihilates $s_1$ and maps
+each other term to a scalar multiple of a stabilizer state or to zero, so
+$\chi(\proj{\epsilon}{Q} \psi) \leq r - 1 < \chi(\psi)$.
+\end{proof}
+
+We call such a pair $(Q, \epsilon)$ free for $\psi$. Two families of free
+pairs for $\psi_{a,b}$ follow from its product structure.
+
+\begin{prop}
+\label{prop:free}
+Let $a, b \geq 1$ and $\psi = \psi_{a,b}$.
+\begin{enumerate}
+\item Let $Z_L = \prod_{i \in L} Z_i$ and $Z_R = \prod_{j \in R} Z_j$. Then
+$Z_L \psi = Z_R \psi = -\psi$, so $(Z_L, -1)$ and $(Z_R, -1)$ are free.
+\item Let $j \in R$ and $v \in \F{2}^n$ with $v_L = 0$, and $Q =
+\sigma_{(f_j, v)}$. Then for both signs $\epsilon$ there are a Clifford
+unitary $C$ acting on the qubits of $R$ and a nonzero scalar $\lambda$ with
+$(\I \otimes C) \proj{\epsilon}{Q} \psi = \lambda\, \delta_{a,1} \otimes
+g_{b-1} \otimes \ket{0}_j$, where $g_{b-1} = \ind{\{\abs{y} \leq 1\}}$ on
+the $b - 1$ qubits of $R \setminus \{j\}$. Hence $\chi(\proj{\epsilon}{Q}
+\psi) = \gamma(a, b)$, and $(Q, \epsilon)$ is free for both signs. The same
+holds with the sides exchanged, for $Q = \sigma_{(e_i, v)}$ with $v_R = 0$.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+Item 1: every layer point has odd weight on each side, so $Z_L \ket{e_i +
+f_j} = -\ket{e_i + f_j}$, and likewise for $Z_R$; thus
+$\proj{-}{Z_L} \psi = \psi$.
+
+Item 2. Since $v_L = 0$, $Q = \I_L \otimes Q_R$ with $Q_R = \sigma_{(f_j,
+v_R)}$ acting on $R$, and $\proj{\epsilon}{Q} \psi = \delta_{a,1} \otimes
+\proj{\epsilon}{Q_R} \delta_{b,1}$. By~\eqref{eq:pauli}, with $\theta =
+i^{v_j} (-1)^{v_j}$,
+\begin{equation*}
+    Q_R \ket{f_l} = \theta (-1)^{v_l} \ket{f_l + f_j} \quad (l \neq j),
+    \qquad
+    Q_R \ket{f_j} = \theta (-1)^{v_j} \ket{0},
+\end{equation*}
+so, writing $\omega = \epsilon \theta$ and separating the qubit $j$ from
+the other $b - 1$ qubits of $R$,
+\begin{equation*}
+    2 \proj{\epsilon}{Q_R} \delta_{b,1} = \sum_{l \neq j} \ket{f_l} \otimes
+    \bigl( \ket{0} + \omega (-1)^{v_l} \ket{1} \bigr)_j
+    + \ket{0} \otimes \bigl( \ket{1} + \omega (-1)^{v_j} \ket{0} \bigr)_j .
+\end{equation*}
+Apply $D = \prod_{l \neq j} CZ_{lj}^{v_l}$, which multiplies $\ket{f_l}
+\otimes \ket{1}_j$ by $(-1)^{v_l}$ and fixes every other term; the sum
+becomes $\bigl( \sum_{l \neq j} \ket{f_l} \bigr) \otimes (\ket{0} + \omega
+\ket{1})_j + \ket{0} \otimes (\ket{1} + \omega (-1)^{v_j} \ket{0})_j$. Now
+$\omega$ is a fourth root of unity, and $\omega^{-1} (-1)^{v_j} = \omega$ in
+every case: for $v_j = 0$, $\omega = \pm 1$ is real; for $v_j = 1$,
+$\omega = \pm i$ and $\omega^{-1} = -\omega$. Hence $\ket{1} + \omega
+(-1)^{v_j} \ket{0} = \omega (-1)^{v_j} (\ket{0} + \omega \ket{1})$, and the
+sum is
+\begin{equation*}
+    \Bigl( \sum_{l \neq j} \ket{f_l} + \omega (-1)^{v_j} \ket{0} \Bigr)
+    \otimes (\ket{0} + \omega \ket{1})_j .
+\end{equation*}
+Let $U_j$ be the single-qubit Clifford with $U_j (\ket{0} + \omega \ket{1})
+= \sqrt{2} \ket{0}$, and let $c = \omega (-1)^{v_j} \in \{\pm 1, \pm i\}$.
+The first factor is $\ind{E_{b-1}} + c\, \ket{0}$ with $E_{b-1}$ the set of
+unit vectors of $\F{2}^{b-1}$. If $c = \pm 1$, the diagonal Clifford
+$(Z^{\otimes (b-1)})^{(1-c)/2}$ maps it to $\pm g_{b-1}$; if $c = \pm i$,
+then $S^{\otimes (b-1)}$ or its inverse maps it to $c\, g_{b-1}$. In all
+cases $C = (\text{that Clifford}) \cdot U_j \cdot D$ gives $(\I \otimes C)
+\proj{\epsilon}{Q} \psi = \lambda\, \delta_{a,1} \otimes g_{b-1} \otimes
+\ket{0}_j$. Finally $\chi(\delta_{a,1} \otimes g_{b-1}) = \gamma(a, b)$.
+Let $V$ be the CNOT circuit on $b$ qubits acting on basis strings by
+\begin{equation}
+    \label{eq:cnot}
+    V \ket{y_1, \dots, y_b} = \ket{y_1, \dots, y_{b-1},\ y_b + y_1 + \dots +
+        y_{b-1}},
+\end{equation}
+a Clifford unitary. It maps $\ket{f_l}$ to $\ket{f_l} \otimes \ket{1}$
+(coordinates $1, \dots, b-1$, then the last) for $l < b$ and $\ket{f_b}$
+to $\ket{0^{b-1}} \otimes \ket{1}$, so $V \delta_{b,1} = g_{b-1} \otimes
+\ket{1}$ and $(\I \otimes V)(\delta_{a,1} \otimes \delta_{b,1}) = \delta_{a,1}
+\otimes g_{b-1} \otimes \ket{1}$. Clifford unitaries and tensor factors in
+a basis state preserve $\chi$, so $\chi(\delta_{a,1} \otimes g_{b-1}) =
+\chi(\delta_{a,1} \otimes \delta_{b,1}) = \gamma(a,b)$.
+\end{proof}
+
+\begin{cor}
+\label{cor:shape}
+Let $s$ be a term of a minimal decomposition of $\psi_{a,b}$, with support
+$A$ and Lagrangian $\Lag_s$. Then
+\begin{enumerate}
+\item $A$ is not contained in $\{x : \abs{x_L} \text{ even}\}$ nor in $\{x :
+\abs{x_R} \text{ even}\}$;
+\item $\Lag_s$ contains no point $(f_j, v)$ with $v_L = 0$ and no point
+$(e_i, v)$ with $v_R = 0$; in particular no qubit of $s$ is in a tensor
+factor $\ket{+}$, $\ket{-}$, $\ket{{+}i}$, or $\ket{{-}i}$.
+\end{enumerate}
+\end{cor}
+
+\begin{proof}
+If $A \subseteq \{\abs{x_L} \text{ even}\}$ then $Z_L s = s = -(-1) s$,
+contradicting Lemma~\ref{lem:free} with the free pair $(Z_L, -1)$. If
+$(f_j, v) \in \Lag_s$ with $v_L = 0$ then $\sigma_{(f_j,v)} s = \eta s$ for
+a sign $\eta$, and $(\sigma_{(f_j, v)}, -\eta)$ is free by
+Proposition~\ref{prop:free}, contradicting Lemma~\ref{lem:free}. A tensor
+factor $\ket{\pm}$ on qubit $j$ means $X_j s = \pm s$, that is $(f_j, 0)
+\in \Lag_s$; a factor $\ket{\pm i}$ means $Y_j s = \pm s$, that is $(f_j,
+f_j) \in \Lag_s$, and $f_j$ has zero $L$-part.
+\end{proof}
+
+The corollary says nothing about the direction $f_p + f_q$ (two qubits of
+the same side), which is where the induction of Section~\ref{sec:linear}
+pays two vertices; the next section shows that this price is exact.
+
+\section{Why projection-separation stops at linear}
+\label{sec:cap}
+
+\begin{prop}[the two-vertex step is exact]
+\label{prop:sharp}
+Let $b \geq 3$ and let $p \neq q$ in $R$, $Q = X_p X_q = \sigma_{(f_p +
+f_q, 0)}$. Then, after moving $p, q$ to the last two positions,
+\begin{align}
+    \label{eq:sharp}
+    \proj{-}{Q} \psi_{a,b} &= \frac{1}{2}\, \psi_{a,b-2} \otimes
+        \bigl( \ket{00} - \ket{11} \bigr), \\
+    \label{eq:sharp-plus}
+    \proj{+}{Q} \psi_{a,b} &= \delta_{a,1} \otimes \Bigl( \ket{0^{b-2}}
+        \otimes (\ket{10} + \ket{01}) + \frac{1}{2}\, \delta_{b-2,1} \otimes
+        (\ket{00} + \ket{11}) \Bigr),
+\end{align}
+so $\chi(\proj{-}{Q} \psi_{a,b}) = \gamma(a, b-2)$, while $\proj{+}{Q}
+\psi_{a,b}$ is, up to a Clifford unitary on the qubits $p, q$ and a tensor
+factor $\ket{0}$, the vector $\delta_{a,1} \otimes w'$ with $w' = \ket{f_q}
++ \frac{1}{2} \sum_{j \neq p, q} \ket{f_j}$ a weighted $W$ state on $b - 1$
+qubits, so that $\gamma(a, b-2) \leq \chi(\proj{+}{Q} \psi_{a,b}) \leq
+\ceil{a/2} \ceil{(b-1)/2}$.
+\end{prop}
+
+\begin{proof}
+$Q \ket{e_i + f_j} = \ket{e_i + f_j + f_p + f_q}$, which is $\ket{e_i +
+f_q}$ for $j = p$, $\ket{e_i + f_p}$ for $j = q$, and a string of
+bidegree $(1, 3)$ otherwise. Hence $Q \psi = \sum_i (\ket{e_i + f_p} +
+\ket{e_i + f_q}) + \sum_i \sum_{j \neq p, q} \ket{e_i + f_j + f_p + f_q}$,
+and $(\psi \mp Q\psi)/2$ are the two vectors in~\eqref{eq:sharp}. The first
+is $\psi_{a,b-2}$ tensored with a stabilizer state, of rank $\gamma(a,
+b-2)$. For the second, apply on the qubits $(p, q)$ the Clifford $H_p\,
+CNOT_{p \to q}$, which maps $\ket{00} + \ket{11} \mapsto \sqrt{2} \ket{00}$
+and $\ket{10} + \ket{01} \mapsto \sqrt{2} \ket{01}$; the right factor
+becomes $\sqrt{2}\, \ket{0}_p \otimes \bigl( \ket{0^{b-2}} \otimes \ket{1}_q
++ \frac{1}{2} \delta_{b-2,1} \otimes \ket{0}_q \bigr) = \sqrt{2}\, \ket{0}_p
+\otimes w'$. Restricting the coordinate $q$ to $0$ gives $\frac{1}{2}
+\psi_{a,b-2}$ up to the factor, so $\chi \geq \gamma(a, b-2)$; the upper
+bound is submultiplicativity with the weighted pairing decomposition of
+$w'$, which has $\ceil{(b-1)/2}$ terms.
+\end{proof}
+
+The sign matters: a term $s$ with $Q s = s$ (for instance the pair term
+$\ket{e_i} \otimes (\ket{f_p} + \ket{f_q})$ of the pairing decomposition)
+forces $\epsilon = -1$ in Lemma~\ref{lem:projsep}, and the projected
+target is then exactly $\psi_{a,b-2}$ up to a stabilizer factor: the
+inequality $\chi(\proj{-}{Q} \psi) \leq r - 1$ says $\gamma(a,b) \geq
+\gamma(a, b-2) + 1$ and nothing else, whatever further stabilizer maps
+are applied, since those cannot increase $\chi$. This is the sense in
+which the two-vertex cost of Lemma~\ref{lem:step} is exact.
+
+\begin{theorem}[cap]
+\label{thm:cap}
+Consider any lower-bound argument for $\gamma$ of the following shape: for
+every $a, b$ in some range and every minimal decomposition of $\psi_{a,b}$
+it produces a stabilizer map $\Pi$ that annihilates at least $\ell$ terms
+of the decomposition and maps $\psi_{a,b}$ to a nonzero multiple of
+$\psi_{a', b'} \otimes (\text{stabilizer state})$ with $a' + b' \leq a + b -
+1$, and it concludes by induction. Then the bound it certifies is at most
+$\ell (a + b) + O(1)$; it is at most $\ell (a+b)/2 + O(1)$ if the map
+always loses two vertices. In particular a bound $\Omega(ab)$ requires
+$\ell = \Omega(\min(a,b))$: the argument would have to certify the loss of
+a number of terms proportional to the side length for every decomposition
+at each step, and Lemma~\ref{lem:projsep} certifies $\ell = 1$.
+\end{theorem}
+
+\begin{proof}
+Let $\beta(a, b)$ be the bound certified. At each step the argument
+learns only that the decomposition has at least $\ell$ terms more than
+some decomposition of $\psi_{a',b'}$, so $\beta(a, b) \leq \ell +
+\beta(a', b')$ with $a' + b' \leq a + b - 1$ (respectively $\leq a + b -
+2$), and $\beta$ is bounded by the true value on the base cells, where
+$\gamma(a', b') \leq \ceil{a'/2} \ceil{b'/2}$ is bounded once $a' + b'$
+is. Iterating, $\beta(a, b) \leq \ell (a + b) + O(1)$ (respectively $\ell
+(a + b)/2 + O(1)$). A certified $\beta(a,b) \geq c\, ab$ therefore needs
+$\ell \geq c\, ab/(a + b) - O(1)$, which is $\Omega(\min(a,b))$.
+Lemma~\ref{lem:projsep} annihilates the one term whose Lagrangian
+supplied the Pauli operator; other terms are annihilated only if they
+happen to be $-\epsilon$ eigenvectors of the same operator, which the
+argument cannot guarantee for an arbitrary decomposition.
+\end{proof}
+
+This is the exponent obstruction of the Dicke paper
+(its exponent proposition) specialized to the product: with
+$\eta r = \ell$ terms lost per step and $\epsilon n \geq 1$ qubits lost
+per step the exponent $\ln(1-\eta)/\ln(1-\epsilon)$ is at most $1$. The
+product structure changes nothing here, because Proposition~\ref{prop:sharp}
+exhibits a Pauli operator that a legitimate term can supply and whose
+projection loses exactly two vertices of one side with no slack. A
+projection with $X$-part $f_p + f_q + e_i + e_k$ fares no better (it
+costs two vertices by Lemma~\ref{lem:step} and reduces to
+$\G_{a-2,b}$ or $\G_{a,b-2}$), and one with a unit-vector $X$-part on one
+side and $Z$-part on that side is never available
+(Corollary~\ref{cor:shape}).
+
+\section{Layer restrictions}
+\label{sec:layer}
+
+For an $n$-qubit vector $\phi$ let $M_\phi$ be the $a \times b$ matrix
+$M_\phi(i, j) = \phi(e_i + f_j)$, its restriction to the layer $\lay$. Then
+$M_{\psi_{a,b}} = J$, the all-ones matrix, and a decomposition $\psi =
+\sum_k c_k s_k$ gives $J = \sum_k c_k M_{s_k}$. A block of $L \times R$ is
+a set $I \times K$ with $\emptyset \neq I \subseteq L$ and $\emptyset \neq K
+\subseteq R$.
+
+\begin{theorem}
+\label{thm:layer}
+Let $s = \ind{A} i^{q}$ be a stabilizer state on $L \cup R$ with $\dim A =
+d$.
+\begin{enumerate}
+\item $A \cap \lay$ is a disjoint union of blocks $I_1 \times K_1, \dots,
+I_t \times K_t$ with the $I_k$ pairwise disjoint and the $K_k$ pairwise
+disjoint, and $\sum_{k \leq t} (\abs{I_k} + \abs{K_k} - 2) + (t - 1) \leq
+d$.
+\item On each block, $M_s(i, j) = \lambda\, i^{c_k}\, i^{\ell_k(i) +
+\ell'_k(j)} (-1)^{B_k(i,j)}$ for one global scalar $\lambda \neq 0$ (the
+scalar of $s$), constants $c_k \in \integer_4$, functions $\ell_k : I_k \to
+\integer_4$, $\ell'_k : K_k \to \integer_4$, and a matrix $B_k \in
+\F{2}^{I_k \times K_k}$; $M_s$ vanishes off the blocks. In particular all
+nonzero entries of $M_s$ have the same modulus, and the block scalars
+$i^{c_k}$ are fourth roots of unity.
+\item Conversely, for every family of blocks as in item 1 and every choice
+of $\lambda \neq 0$, $c_k$, $\ell_k$, $\ell'_k$, $B_k$ there is a stabilizer
+state $s$ with exactly this restriction $M_s$. In particular $M_s$ ranges over a
+set that contains $J$ (take $s = \ket{+}^{\otimes n}$, or $s = u_{a,1}
+\otimes u_{b,1}$ with $u_{m,1} = \ind{\{\abs{x} \text{ odd}\}}$) and spans
+every $a \times b$ matrix.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Item 1. Let $G$ be the bipartite graph on $L \sqcup R$ with an edge $ij$
+when $e_i + f_j \in A$. If $ij$, $ij'$, and $i'j$ are edges then $e_i + f_j
++ e_i + f_{j'} + e_{i'} + f_j = e_{i'} + f_{j'} \in A$, since an affine
+subspace over $\F{2}$ is closed under sums of three of its points; so
+$G$ is closed under completing a rectangle from three of its corners. In
+a connected component, two vertices $i \in L$ and $j' \in R$ at distance
+$3$ along a path $i - j - i' - j'$ are therefore adjacent, so all distances
+between opposite sides are $1$: every component is complete bipartite,
+which is the block decomposition. For the dimension, the direction space
+$\vec{A}$ contains $e_i + e_{i'}$ and $f_j + f_{j'}$ for $i, i'$ in a common
+$I_k$ and $j, j'$ in a common $K_k$, and it contains $e_{i_1} + f_{j_1} +
+e_{i_k} + f_{j_k}$ for representatives of the blocks $1$ and $k$. These
+$\sum_k (\abs{I_k} - 1 + \abs{K_k} - 1) + (t - 1)$ vectors are linearly
+independent: a vector in the span of the within-block vectors has even
+weight on each $I_k$ and each $K_k$, and the cross vector for block $k$ is
+the only generator with odd weight on $I_k$ for $k \geq 2$, so the
+coefficients of the cross vectors are determined by the parities, after
+which the within-block vectors are independent because they live on
+disjoint coordinate sets and form, within one block, the standard basis
+of the even-weight code on $I_k$ and on $K_k$.
+
+Item 2. Fix a block $I \times K$ with base point $e_{i_0} + f_{j_0}$. The
+sub-flat $A_0$ spanned by the block's points is $\{(x, y) : \supp x
+\subseteq I,\ \supp y \subseteq K,\ \abs{x}, \abs{y} \text{ odd}\}$, with
+affine coordinates $(u, v) \in \F{2}^{I \setminus i_0} \times \F{2}^{K
+\setminus j_0}$ (the coordinates of $x$ and $y$ away from $i_0$, $j_0$).
+Extend them to affine coordinates of $A$. In these coordinates $q$ is a
+quadratic function, and its restriction to $A_0$ is $q(u, v) = q_0 +
+\ip{l}{u} + \ip{l'}{v} + 2 \bigl( u^{T} B_{11} u + u^{T} B_{12} v + v^{T}
+B_{22} v \bigr)$ with $B_{11}, B_{22}$ strictly upper triangular. The point
+$e_i + f_j$ has coordinates $(u, v) = (\hat e_i, \hat e_j)$, a unit vector
+or zero in each factor, on which the pure quadratic terms $u^T B_{11} u$
+and $v^T B_{22} v$ vanish; so $q(e_i + f_j) = q_0 + l_i + l'_j + 2
+B_{12}(i,j)$, with $l_{i_0} = l'_{j_0} = 0$ and $B_{12}(i, j) = 0$ when $i =
+i_0$ or $j = j_0$. This is item 2 with $\lambda\, i^{c_k} = \lambda\,
+i^{q_0}$, the scalar
+$\lambda$ of $s$ times a fourth root of unity.
+
+Item 3. Given the data, let $A$ be the affine span of the blocks' points,
+of dimension exactly $\sum_k (\abs{I_k} + \abs{K_k} - 2) + t - 1$ by the
+independence shown in item 1; then $A \cap \lay$ is exactly the union of
+the blocks, since a layer point $e_i + f_j$ of $A$ lies in the graph $G$
+of $A$, whose components are the blocks. Choose affine coordinates of $A$
+adapted to the blocks: for the block $k$ take the coordinates $(u^{(k)},
+v^{(k)})$ as in item 2, and for $k \geq 2$ one further coordinate $z_k$
+that is $1$ exactly on the points of $A$ obtained with an odd number of
+cross vectors of block $k$; a point of block $k$ has $z_k = 1$ and $z_{k'}
+= 0$ for $k' \neq k$, and a point of block $1$ has all $z = 0$. Put
+\begin{equation*}
+    q = \sum_k \Bigl( \ip{l^{(k)}}{u^{(k)}} + \ip{l'^{(k)}}{v^{(k)}}
+        + 2\, u^{(k)T} B^{(k)} v^{(k)} \Bigr) + \sum_{k \geq 2} c_k z_k,
+\end{equation*}
+a quadratic function on $A$ (the coordinates $u^{(k)}$, $v^{(k)}$, $z_k$
+are among the affine coordinates, and the products are bilinear). On a
+point $e_i + f_j$ of block $k$ the other blocks' coordinates vanish, so
+$q(e_i + f_j) = l^{(k)}_i + l'^{(k)}_j + 2 B^{(k)}(i,j) + c_k$ with
+$l^{(k)}_{i_0}
+= l'^{(k)}_{j_0} = 0$. To realize an arbitrary prescribed $(\ell_k, \ell'_k,
+B_k, c_k)$: first, a pattern $(-1)^{B_k(i,j)}$ with $B_k$ arbitrary on
+$I_k \times K_k$ equals $(-1)^{\rho_i + \rho'_j} (-1)^{B'(i,j)}$ with $B'$
+vanishing on the row $i_0$ and the column $j_0$, namely $\rho_i = B_k(i,
+j_0) + B_k(i_0, j_0)$, $\rho'_j = B_k(i_0, j)$, $B' = B_k + \rho \ind{}^{T} +
+\ind{} \rho'^{T}$; absorb $(-1)^{\rho_i}$ into $\ell_k(i)$ and $(-1)^{\rho'_j}$
+into $\ell'_k(j)$, then absorb $\ell_k(i_0)$ and $\ell'_k(j_0)$ into $c_k$
+(and, for $k = 1$,
+into the global scalar); the remaining data are of the form produced by
+$q$, with the block constants $c_k$ for $k \geq 2$ supplied by the linear
+terms $c_k z_k$. For the last claim, $M_{\ket{+}^{\otimes n}} = 2^{-n/2}
+J$, $M_{u_{a,1} \otimes u_{b,1}} = J$, and every point mass $\ket{e_i +
+f_j}$ is a stabilizer state with $M = $ the matrix unit.
+\end{proof}
+
+\begin{cor}
+\label{cor:layer-dead}
+No invariant of the layer restriction alone gives a lower bound: for every
+function $\iota$ on $a \times b$ matrices, $\iota(J) \leq \max_{s \in \Stab}
+\iota(M_s)$, since $J = M_{u_{a,1} \otimes u_{b,1}}$. In particular the
+matrix rank does not work: the restriction of the graph-state-like term
+$\prod_{i,j} CZ_{ij}^{B(i,j)} \ket{+}^{\otimes n}$ is $2^{-n/2} (-1)^{B}$, of
+any rank up to $\min(a,b)$, while $J$ has rank $1$.
+\end{cor}
+
+The content of the problem is therefore entirely in the off-layer
+cancellation $\sum_k c_k s_k = 0$ on every bidegree other than $(1,1)$.
+The next two results bound how much of the off-layer structure a method
+must use.
+
+\begin{theorem}[blind sets of bidegrees]
+\label{thm:blind}
+Let $\lay' \ni (1,1)$ be a set of bidegrees $(k, l)$ with $0 \leq k \leq a$,
+$0 \leq l \leq b$, and let $\Phi_{\lay'}$ be the restriction of vectors to
+the strings whose bidegree lies in $\lay'$. Then the following are
+equivalent:
+\begin{enumerate}
+\item there is a stabilizer state $s$ and a scalar $c \neq 0$ with
+$\Phi_{\lay'}(s) = c\, \Phi_{\lay'}(\psi_{a,b})$;
+\item $\lay'$ contains no bidegree $(k, l) \neq (1,1)$ with $k$ and $l$
+both odd.
+\end{enumerate}
+Consequently, when item 2 holds, the restricted rank $\chi_{\lay'}(\psi) =
+\min\{r : \Phi_{\lay'}(\psi) \in \op{span} \Phi_{\lay'}(s_1, \dots, s_r)\}$
+equals $1$, and no lower-bound argument that uses only the amplitudes of
+the terms at bidegrees in $\lay'$ can certify $\chi(\psi_{a,b}) \geq 2$.
+\end{theorem}
+
+\begin{proof}
+If item 2 holds, $s = u_{a,1} \otimes u_{b,1}$ is nonzero exactly at the
+strings of bidegree $(\text{odd}, \text{odd})$, with amplitude $1$; on
+$\lay'$ this agrees with $\psi_{a,b}$. Conversely, let $(k, l) \in \lay'$
+with $k, l$ odd and $(k,l) \neq (1,1)$, and suppose $\Phi_{\lay'}(s) = c\,
+\Phi_{\lay'}(\psi)$. Then $s$ is nonzero at every layer point, so its
+support $A$ contains $\lay$ and hence the affine span of $\lay$, which is
+$\{(x, y) : \abs{x}, \abs{y} \text{ odd}\}$ (the direction space of the span
+contains all $e_i + e_{i'}$ and $f_j + f_{j'}$, hence the even-weight
+codes on both sides). So $s$ is nonzero at every string of bidegree $(k,
+l)$, where $\psi$ vanishes, contradicting the equation at those strings.
+The restricted rank is at most $1$ by item 1, and at least $1$ since
+$\Phi_{\lay'}(\psi) \neq 0$.
+\end{proof}
+
+\begin{theorem}[bounded bidegrees are blind up to rank four]
+\label{thm:blind4}
+Let $t_{m,1} = \ind{\{x : \abs{x} \equiv 1 \pmod 4\}}$ on $m$ qubits, a vector
+of stabilizer rank at most $2$ (the residue-class identity of the Dicke
+paper: $2 t_{m,1} = u_{m,1} - i\, v_{m,1}$ with $v_{m,1} = \sum_{\abs{x}
+\text{ odd}} i^{\abs{x}} \ket{x}$). Then $t_{a,1} \otimes t_{b,1}$ has rank at
+most $4$ and agrees with $\psi_{a,b}$ at every string whose bidegree $(k,
+l)$ is not congruent to $(1, 1)$ modulo $4$, and also at bidegree $(1,1)$.
+Hence, for every set $\lay'$ of bidegrees containing no $(k, l) \equiv
+(1,1) \pmod 4$ other than $(1,1)$, and in particular for every $\lay'
+\subseteq \{(k,l) : k \leq 4,\ l \leq 4\}$, the restricted rank satisfies
+$\chi_{\lay'}(\psi_{a,b}) \leq 4$.
+\end{theorem}
+
+\begin{proof}
+$t_{a,1} \otimes t_{b,1}$ is the indicator of the strings with $\abs{x}
+\equiv \abs{y} \equiv 1 \pmod 4$; it is $1$ on $\lay$ and $0$ at every
+bidegree not congruent to $(1,1)$, as is $\psi$. Its rank is at most $2
+\cdot 2$ by submultiplicativity. The restricted rank of $\psi$ is at most
+the rank of any vector with the same restriction.
+\end{proof}
+
+Theorems~\ref{thm:blind} and~\ref{thm:blind4} together locate the
+information that separates $\psi_{a,b}$ from vectors of bounded rank: it
+lies at the bidegrees $(4k+1, 4l+1) \neq (1,1)$, the first of which are
+$(5, 1)$ and $(1, 5)$, and a method must see the cancellation of the
+terms at strings of weight at least $5$ on one side.
+
+\section{Fidelity, extent, and the coefficient dichotomy}
+\label{sec:extent}
+
+For a unit vector $\phi$ let $F(\phi) = \max_{s} \abs{\braket{s}{\phi}}^2$
+over unit stabilizer states be the stabilizer fidelity and $\xi(\phi) =
+\min \{\norm{\alpha}_1^2 : \phi = \sum_k \alpha_k s_k,\ s_k \text{ unit
+stabilizer states}\}$ the stabilizer extent. Labib proved $F(\wst{m}) =
+9/(4m)$ and $\xi(\wst{m}) = 4m/9$ for $m \geq 3$.
+
+\begin{lemma}
+\label{lem:count}
+An affine subspace $A \subseteq \F{2}^{n}$ of dimension $d$ meets the layer
+$\lay_{a,b}$ in at most $\floor{(d+2)^2/4}$ points, with equality only
+for a single block $I \times K$ with $\abs{I} + \abs{K} = d + 2$.
+\end{lemma}
+
+\begin{proof}
+By Theorem~\ref{thm:layer}, $A \cap \lay$ is a union of $t \geq 1$ blocks
+with $d_k = \abs{I_k} + \abs{K_k} - 2 \geq 0$ and $\sum_k d_k \leq d - t +
+1$, and block $k$ has $\abs{I_k} \abs{K_k} \leq (d_k + 2)^2/4$ points. The
+function $x \mapsto (x+2)^2/4$ is convex, so for a fixed number $t$ of
+blocks the sum $\sum_k (d_k + 2)^2/4$ under $\sum_k d_k \leq d - t + 1$ is
+largest at an extreme point, $d_1 = d - t + 1$ and $d_k = 0$ for $k \geq
+2$, where it equals $h(t) = (d - t + 3)^2/4 + (t - 1)$. Now $h(t) - h(t+1)
+= (2(d - t) + 1)/4 > 0$ for $t \leq d$, and $t \leq d + 1$ always, so for
+$t \geq 2$ the count is at most $h(2) = (d+1)^2/4 + 1$, which is smaller
+than $(d+2)^2/4$ exactly when $2d + 3 > 4$, that is for $d \geq 1$; for $d
+= 0$ only $t = 1$ is possible. Hence the maximum is attained by a single
+block, $\abs{I} \abs{K} \leq \floor{(d+2)^2/4}$ with $\abs{I} + \abs{K} = d
++ 2$, and every configuration with $t \geq 2$ has strictly fewer points.
+\end{proof}
+
+\begin{theorem}
+\label{thm:extent}
+For $a, b \geq 3$,
+\begin{equation}
+    \label{eq:extent}
+    F(\wst{a} \otimes \wst{b}) = \frac{81}{16\, ab}, \qquad
+    \xi(\wst{a} \otimes \wst{b}) \geq \frac{16\, ab}{81},
+\end{equation}
+and the second is an equality, since $\xi(\wst{a} \otimes \wst{b}) \leq
+\xi(\wst{a}) \xi(\wst{b})$ and $\xi(\wst{m}) = 4m/9$ by the $W$-state paper;
+so both quantities are multiplicative on this family. Moreover, if
+$\wst{a} \otimes
+\wst{b} = \sum_{k \leq r} \alpha_k s_k$ with unit stabilizer states $s_k$,
+then
+\begin{equation}
+    \label{eq:dichotomy}
+    r\, \norm{\alpha}_2^2 \geq \frac{16\, ab}{81}
+    \qquad \text{and} \qquad
+    \norm{\alpha}_1^2 \geq \frac{16\, ab}{81}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Let $s = 2^{-d/2} \ind{A} i^{q}$ be a unit stabilizer state. By
+Lemma~\ref{lem:count},
+\begin{equation*}
+    \abs{\braket{s}{\wst{a} \otimes \wst{b}}}^2
+    = \frac{2^{-d}}{ab} \Bigl\lvert \sum_{x \in A \cap \lay} i^{-q(x)}
+        \Bigr\rvert^2
+    \leq \frac{2^{-d} \abs{A \cap \lay}^2}{ab}
+    \leq \frac{2^{-d} \floor{(d+2)^2/4}^2}{ab} .
+\end{equation*}
+The sequence $2^{-d} \floor{(d+2)^2/4}^2$ for $d = 0,
+1, \dots$ is $1, 2, 4, 9/2, 81/16, 9/2, 4, 25/8, \dots$ and decreases for
+$d \geq 4$: since $\floor{(d+2)^2/4} \geq ((d+2)^2 - 1)/4 = (d+1)(d+3)/4$,
+the ratio of consecutive terms is at most $(d+3)^4 / (2 (d+1)^2 (d+3)^2) =
+(d+3)^2 / (2 (d+1)^2)$, which is below $1$ for $d \geq 4$. So $F \leq
+81/(16ab)$. Equality is attained
+by $s = \tau \otimes \tau'$ with $\tau = \frac{1}{2} \ind{\{e_1, e_2, e_3,
+e_1 + e_2 + e_3\}}$ and $\tau'$ likewise on $R$ (the states attaining
+$F(\wst{m}) = 9/(4m)$ in the $W$-state paper), whose overlap with $\wst{a}
+\otimes \wst{b}$ is $(3/2)(3/2)/\sqrt{ab}$; this needs $a, b \geq 3$. For
+the extent, $\xi \geq 1/F$ holds for every state (Bravyi, Browne, Calpin,
+Campbell, Gosset, and Howard), which gives the inequality
+in~\eqref{eq:extent}; the reverse inequality is $\xi(\wst{a} \otimes
+\wst{b}) \leq \xi(\wst{a}) \xi(\wst{b})$, by tensoring two decompositions
+($\norm{\alpha \otimes \beta}_1 = \norm{\alpha}_1 \norm{\beta}_1$), with
+the cited value $\xi(\wst{m}) = 4m/9$.
+For~\eqref{eq:dichotomy}, with $\psi$ the unit target, $1 = \braket{\psi}{\psi}
+= \sum_k \bar{\alpha}_k \braket{s_k}{\psi} \leq \norm{\alpha}_2 \bigl( \sum_k
+\abs{\braket{s_k}{\psi}}^2 \bigr)^{1/2} \leq \norm{\alpha}_2 \sqrt{r F}$, and
+$1 \leq \norm{\alpha}_1 \max_k \abs{\braket{s_k}{\psi}} \leq \norm{\alpha}_1
+\sqrt{F}$.
+\end{proof}
+
+The extent of $\wst{a} \otimes \wst{b}$ is thus exactly quadratic while
+the rank is only known to be linear; \eqref{eq:dichotomy} says that a
+decomposition with $r = O(a + b)$ terms would need $\norm{\alpha}_2^2 =
+\Omega(ab/(a+b))$, coefficients of size $\Omega(\sqrt{m})$ on a unit
+target at $a = b = m$. On the three-term decomposition of $\wst{3} \otimes
+\wst{3}$ the coefficient vector on unit terms is $\frac{1}{3}(2, 2, -1)$,
+with $\norm{\alpha}_2^2 = 1$, and on the pairing decompositions
+$\norm{\alpha}_2 = 1$ as well.
+
+\begin{openstep}
+\label{open:conditioning}
+A bound $\norm{\alpha}_2^2 \leq C$ for some minimal decomposition of every
+$\wst{m} \otimes \wst{m}$ would give (A) with $c = 16/(81 C)$
+by~\eqref{eq:dichotomy}; more generally $\norm{\alpha}_2^2 \leq C r^{\beta}$
+gives $\gamma(m,m) = \Omega(m^{2/(1+\beta)})$, superlinear for $\beta < 1$.
+No such bound is known, and the following shows that it cannot come from
+the discreteness of stabilizer overlaps alone.
+\end{openstep}
+
+\begin{prop}
+\label{prop:gram}
+Let $s_1, \dots, s_r$ be linearly independent unit stabilizer states on $n$
+qubits, with Gram matrix $G$. Then $\lambda_{\min}(G) \geq 2^{-nr}
+r^{-(r-1)}$, which is all that the discreteness of the entries
+$\braket{s_k}{s_l} \in 2^{-(d_k + d_l)/2} \integer[i]$ gives without
+further structure; it yields $\norm{\alpha}_2^2 \leq r F(\psi) /
+\lambda_{\min}(G)^2 \leq 2^{2nr} r^{2r - 1} F(\psi)$, which is useless
+in~\eqref{eq:dichotomy}.
+\end{prop}
+
+\begin{proof}
+$2^{\sum_k d_k} \det G$ is a nonzero Gaussian integer (expand the
+determinant), so $\det G \geq 2^{-nr}$; since $\lambda_{\max}(G) \leq
+\op{tr} G = r$, $\lambda_{\min} \geq \det G / r^{r-1}$. For the coefficient
+bound, $\alpha = G^{-1} \beta$ with $\beta_k = \braket{s_k}{\psi}$, and
+$\norm{\beta}_2^2 \leq r F(\psi)$.
+\end{proof}
+
+\section{Constructions}
+\label{sec:constructions}
+
+\begin{prop}
+\label{prop:junkfree}
+Let $\psi_{a,b} = \sum_{k \leq r} c_k s_k$ with supports $A_k$.
+\begin{enumerate}
+\item If every $A_k$ is contained in the layer $\lay$, then every
+$\abs{A_k} \leq 4$ and $r \geq ab/4$.
+\item If every $A_k$ has dimension at most $d$, then $r \geq 4ab /
+(d+2)^2$.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+Every layer point lies in some $A_k$, since $\psi$ is nonzero there, so
+$\sum_k \abs{A_k \cap \lay} \geq ab$; item 2 follows from
+Lemma~\ref{lem:count}. For item 1, let $A \subseteq \lay$ be affine. If
+$A$ contains three points $e_i + f_j$, $e_{i'} + f_{j'}$, $e_{i''} + f_{j''}$,
+their sum $(e_i + e_{i'} + e_{i''},\, f_j + f_{j'} + f_{j''})$ lies in $A
+\subseteq \lay$, so two of $i, i', i''$ coincide and two of $j, j', j''$
+coincide. Hence $A \cap \lay = A$ is a union of blocks in which no three
+points have three distinct rows or three distinct columns: a single block
+$I \times K$ with $\abs{I}, \abs{K} \leq 2$, or two singleton blocks $\{(i,
+j), (i', j')\}$ with $i \neq i'$, $j \neq j'$ (three singleton blocks would
+have three distinct rows). In every case $\abs{A} \leq 4$.
+\end{proof}
+
+So the product bound $\ceil{a/2} \ceil{b/2}$ is optimal among
+decompositions without off-layer support (up to the parity of $a$ and
+$b$), and any decomposition beating $c^{**} = 1/4$ by a constant factor must
+contain terms of unbounded dimension whose off-layer amplitudes cancel.
+The known instance is the three-term identity at $(3,3)$; it is an
+instance of the following polarization identity.
+
+\begin{prop}[polarization]
+\label{prop:polar}
+For every $m \geq 1$, with $u = u_{m,1}$ and $v = v_{m,1}$ the odd-parity
+indicator and its $S^{\otimes m}$ image, and $t_{m,k} = \ind{\{\abs{x}
+\equiv k \pmod 4\}}$,
+\begin{equation}
+    \label{eq:polar}
+    t_{m,1} \otimes t_{m,1} + t_{m,3} \otimes t_{m,3} = \frac{1}{2} \bigl( u
+        \otimes u - v \otimes v \bigr).
+\end{equation}
+Consequently: at $m = 3$, $\psi_{3,3} = \frac{1}{2}(u \otimes u - v \otimes
+v) - \ket{1^3} \otimes \ket{1^3}$, three terms; at $m = 4$, $\psi_{4,4} +
+X^{\otimes 8} \psi_{4,4} = \frac{1}{2} (u \otimes u - v \otimes v)$ has rank
+exactly $2$; at $m = 5$, $\psi_{5,5} = \frac{1}{2}(u \otimes u - v \otimes
+v) - \delta_{5,3} \otimes \delta_{5,3} - t_{5,1} \otimes \ket{1^5} - \ket{1^5}
+\otimes \delta_{5,1}$, which gives only $\gamma(5,5) \leq 2 + 4 + 2 + 3 =
+11$, above the product bound $9$.
+\end{prop}
+
+\begin{proof}
+With $w = -i v$, both $u + w = 2 t_{m,1}$ and $u - w = 2 t_{m,3}$
+(the residue-class identity of the Dicke paper), and $(u+w) \otimes (u+w)
++ (u-w) \otimes (u-w) = 2 (u \otimes u + w \otimes w) = 2(u \otimes u - v
+\otimes v)$. For $m = 3$: $t_{3,1} = \delta_{3,1}$ and $t_{3,3} =
+\ket{111}$. For $m = 4$: $t_{4,1} = \delta_{4,1}$, $t_{4,3} = \delta_{4,3} =
+X^{\otimes 4} \delta_{4,1}$; the rank is at most $2$ by~\eqref{eq:polar} and
+at least $2$ because the support $\lay_{4,4} \cup (\lay_{4,4} + 1^8)$ is
+not affine: $(e_1 + f_1) + (e_2 + f_1) + (1^8 + e_1 + f_1) = 1^8 + e_2$ has
+bidegree $(3, 4)$. For $m = 5$: $t_{5,1} = \delta_{5,1} + \ket{1^5}$,
+$t_{5,3} = \delta_{5,3}$, so $t_{5,1} \otimes t_{5,1} = \psi_{5,5} +
+\delta_{5,1}
+\otimes \ket{1^5} + \ket{1^5} \otimes \delta_{5,1} + \ket{1^5 1^5}$, and
+$\delta_{5,1} \otimes \ket{1^5} + \ket{1^5 1^5} = t_{5,1} \otimes \ket{1^5}$
+has rank at most $2$; $\delta_{5,3} \otimes \delta_{5,3} = X^{\otimes 10}
+(\delta_{5,2} \otimes \delta_{5,2})$ has rank at most $\chi(\dk{5}{2})^2 = 4$.
+\end{proof}
+
+The identity~\eqref{eq:polar} isolates the residue class of the weight
+modulo $4$ on each side, and $\delta_{m,1}$ is a residue class exactly
+when $m \leq 4$. Applied blockwise, however, it gives a recursion that
+beats the product bound at infinitely many cells.
+
+\begin{theorem}[block recursion]
+\label{thm:blocks}
+For a set $A \subseteq L$ of three vertices let $u_A = \sum \ket{x}$ and
+$w_A = \sum (-1)^{[\abs{x} = 3]} \ket{x}$, both sums over the strings $x$
+supported in $A$ with $\abs{x}$ odd (and zero right part), and let
+$\delta_A = \sum_{i \in A} \ket{e_i}$ and $e_A = \sum_{i \in A} e_i$; define
+$u_B$, $w_B$, $\delta_B$, $f_B$ likewise for a set $B \subseteq R$ of three
+vertices. Then $u_A$, $w_A$ are stabilizer states, $u_A + w_A = 2
+\delta_A$, $u_A - w_A = 2 \ket{e_A}$, and
+\begin{equation}
+    \label{eq:block33}
+    \delta_A \otimes \delta_B = \frac{1}{2} \bigl( u_A \otimes u_B + w_A
+        \otimes w_B \bigr) - \ket{e_A} \otimes \ket{f_B}
+    = \frac{1}{2} \bigl( u_A \otimes w_B + w_A \otimes u_B \bigr) + \ket{e_A}
+        \otimes \ket{f_B} .
+\end{equation}
+Consequently, for all $k, l \geq 1$,
+\begin{equation}
+    \label{eq:recursion}
+    \gamma(3k, 3l) \leq 2kl + \gamma(k, l),
+    \qquad \text{and} \qquad
+    \gamma(3^{j}, 3^{j}) \leq \frac{9^{j} + 3}{4} \quad (j \geq 0).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The odd-weight strings supported in $A$ form the affine plane $e_{i_1} +
+\op{span}(e_{i_1} + e_{i_2}, e_{i_1} + e_{i_3})$, with coordinates $(y_1,
+y_2)$ in which the point $e_A$ is $(1,1)$, so $[\abs{x} = 3] = y_1 y_2$ is a
+quadratic form and both $u_A$ and $w_A$ are stabilizer states; the two
+identities for $u_A \pm w_A$ read off the phases. Then $(u_A + w_A)
+\otimes (u_B + w_B) \pm (u_A - w_A) \otimes (u_B - w_B)$ equals $2(u_A
+\otimes u_B + w_A \otimes w_B)$ for the sign $+$ and $2(u_A \otimes w_B +
+w_A \otimes u_B)$ for the sign $-$, and dividing by $4$
+gives~\eqref{eq:block33}. Now partition $L$ into triples $A_1, \dots, A_k$
+and $R$ into triples $B_1, \dots, B_l$; since $\psi_{3k,3l} = \sum_{i,j}
+\delta_{A_i} \otimes \delta_{B_j}$, the first form of~\eqref{eq:block33}
+gives
+\begin{equation*}
+    \psi_{3k, 3l} = \frac{1}{2} \sum_{i, j} \bigl( u_{A_i} \otimes u_{B_j}
+        + w_{A_i} \otimes w_{B_j} \bigr)
+    - \Bigl( \sum_{i} \ket{e_{A_i}} \Bigr) \otimes \Bigl( \sum_{j}
+        \ket{f_{B_j}} \Bigr) .
+\end{equation*}
+The first sum has $2kl$ stabilizer terms. For the second, the CNOT
+circuit that, within each triple, copies the first qubit onto the other
+two maps $\ket{e_{A_i}}$ to the unit vector of the first qubit of $A_i$
+and fixes $\ket{0}$, and likewise on $R$; it is a Clifford unitary
+carrying the second sum to $\psi_{k,l}$ tensored with $\ket{0}$ on the
+remaining qubits, so its rank is $\gamma(k,l)$. Subadditivity
+gives~\eqref{eq:recursion}; the closed form follows by induction from
+$\gamma(1,1) = 1$, since $2 \cdot 9^{j} + (9^{j} + 3)/4 = (9^{j+1} + 3)/4$.
+\end{proof}
+
+At $m = 3^{j}$ the bound $(m^2 + 3)/4$ improves the pairing bound $((m +
+1)/2)^2 = (m^2 + 2m + 1)/4$ by $(m - 1)/2$ terms; at $(9, 9)$ it gives
+$21$ against $25$, at $(15, 15)$ it gives $50 + \gamma(5,5) \leq 57$
+against $64$ (using Theorem~\ref{thm:55} below), and at $(3, 6)$ it gives
+$4 + \gamma(1, 2) = 5$ against $6$, which is the decomposition the
+annealer found. The ratio $\gamma(3k,3l)/(9kl)$ it certifies is
+$2/9 + \gamma(k,l)/(9kl)$, which tends to $1/4$ if $\gamma(k,l)/(kl)$
+does: the recursion reproduces the constant $1/4$ of the pairing
+construction exactly, and it lowers $c^{**}$ below $1/4$ if and only if
+some cell already has $\gamma(k, l) < kl/4$. The same accounting applies
+to the mixed blocks we tried (a triple against a pair costs one term $u_A
+\otimes (\ket{f_p} + \ket{f_q})$ and leaves the junk $\ket{e_A} \otimes
+(\ket{f_p} + \ket{f_q})$, two points that again cost $1/4$ each in the
+quotient), so every blockwise scheme built from these pieces has
+asymptotic ratio exactly $1/4$.
+
+\begin{theorem}
+\label{thm:55}
+$\gamma(5, 5) \leq 7$. Explicitly, with $A = \{1, 3, 4\}$, $P = \{2, 5\}$
+on the left and $B = \{1, 2, 5\}$, $Q = \{3, 4\}$ on the right, with $p_P =
+\ket{e_2} + \ket{e_5}$, $p_Q = \ket{f_3} + \ket{f_4}$, and with $t_{\pm}$
+the two stabilizer states on the four-dimensional flat $\{e_2, e_5, e_A,
+1^5\} \times \{f_3, f_4, f_B, 1^5\}$ whose phases in the affine coordinates
+$\alpha = [x \in \{e_A, 1^5\}]$, $\beta = [x \in \{e_5, 1^5\}]$, $\gamma' =
+[y \in \{f_B, 1^5\}]$, $\delta' = [y \in \{f_4, 1^5\}]$ are $t_+ =
+(-1)^{\alpha + \alpha\beta + \alpha\gamma'}$ and $t_- = (-1)^{\alpha +
+\alpha\gamma' + \gamma'\delta'}$,
+\begin{equation}
+    \label{eq:55}
+    \psi_{5,5} = \frac{1}{2} \bigl( u_A \otimes w_B + w_A \otimes u_B \bigr)
+    + p_P \otimes w_B + u_A \otimes p_Q + \frac{1}{2} \bigl( t_+ + t_- \bigr)
+    + \ket{1^5} \otimes \ket{1^5} .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+By~\eqref{eq:block33}, the first term is $\delta_A \otimes \delta_B -
+\ket{e_A} \otimes \ket{f_B}$. Since $w_B = \delta_B - \ket{f_B}$ and $u_A =
+\delta_A + \ket{e_A}$, the next two are $p_P \otimes \delta_B - p_P \otimes
+\ket{f_B}$ and $\delta_A \otimes p_Q + \ket{e_A} \otimes p_Q$. On the sixteen
+points of their flat the phases of $t_+$ and $t_-$ agree exactly where
+$\alpha \beta = \gamma' \delta'$, and there the common value is $(-1)^{\alpha
++ \alpha\gamma' + \alpha\beta}$. The points with $\alpha\beta = \gamma'\delta'
+= 0$ are $\{e_2, e_5, e_A\} \times \{f_3, f_4, f_B\}$, with value
+$(-1)^{\alpha(1 + \gamma')}$, which is $-1$ at $\{e_A\} \times \{f_3, f_4\}$
+and $+1$ elsewhere; the only point with $\alpha\beta = \gamma'\delta' = 1$ is
+$(1^5, 1^5)$, with value $(-1)^{3} = -1$. Hence
+\begin{equation*}
+    \frac{1}{2}(t_+ + t_-) = p_P \otimes p_Q + p_P \otimes \ket{f_B} -
+        \ket{e_A} \otimes p_Q + \ket{e_A} \otimes \ket{f_B} - \ket{1^5}
+        \otimes \ket{1^5} .
+\end{equation*}
+Adding the five contributions, the terms $\mp \ket{e_A} \otimes \ket{f_B}$,
+$\mp p_P \otimes \ket{f_B}$, $\pm \ket{e_A} \otimes p_Q$, and $\mp \ket{1^5}
+\otimes \ket{1^5}$ cancel in pairs, and $(\delta_A + p_P) \otimes (\delta_B +
+p_Q) = \delta_{5,1} \otimes \delta_{5,1}$ remains. The identity was found
+by the annealer as an eight-term decomposition whose eighth term, the
+uniform state on all $2^{10}$ strings, received the coefficient $0$; the
+seven-term identity was verified in exact arithmetic both from the
+annealed vectors (\texttt{w\_tensor\_w\_data/exact\_check.py} on
+\texttt{ww\_5\_5\_r7.npz}) and from the formula~\eqref{eq:55} as
+displayed.
+\end{proof}
+
+The identity~\eqref{eq:55} is the $3 + 2$ analogue of the block
+recursion: the $3 \times 3$ block costs two terms, the $3 \times 2$ and $2
+\times 3$ blocks one each, and the $2 \times 2$ block together with all
+the junk costs three, against nine for the pairing. Its ratio $7/25$ is
+above $1/4$; whether any cell has $\gamma(a,b) < ab/4$ is exactly the
+question whether $c^{**} < 1/4$.
+
+\begin{prop}
+\label{prop:symspan}
+Let $V^{\mathrm{sym}}_{a,b}$ be the span of the stabilizer states on $L
+\cup R$ that are invariant up to phase under the qubit permutations of
+$S_a \times S_b$. Then $\psi_{a,b} \in V^{\mathrm{sym}}_{a,b}$ if $a, b \leq 5$,
+and $\psi_{a,b} \notin V^{\mathrm{sym}}_{a,b}$ if $a \geq 6$ or $b \geq 6$.
+\end{prop}
+
+\begin{proof}
+For $a, b \leq 4$, $\psi_{a,b} = t_{a,1} \otimes t_{b,1}$ and the four
+products $u \otimes u$, $u \otimes v$, $v \otimes u$, $v \otimes v$ are
+symmetric stabilizer states. For $a = 5$ (and any $b \leq 5$), $t_{5,1} =
+\delta_{5,1} + \ket{1^5}$, so $\psi_{5,b} = t_{5,1} \otimes t_{b,1} - \ket{1^5}
+\otimes t_{b,1}$ (minus the analogous correction on the right when $b = 5$,
+plus $\ket{1^5 1^5}$), and $\ket{1^5} \otimes u_{b,1}$, $\ket{1^5} \otimes
+v_{b,1}$, $\ket{1^5 1^5}$ are symmetric stabilizer states.
+
+Let $a \geq 6$ and suppose $\psi_{a,b} = \sum_k c_k s_k$ with symmetric
+stabilizer states $s_k$. Fix a string $z$ of bidegree $(5, 1)$, say $z =
+e_1 + \dots + e_5 + f_1$. We claim that for every symmetric stabilizer
+state $s$ either $s(z) = s(e_1 + f_1) = 0$, or $s(z) = s(e_1 + f_1) \neq
+0$. Granting the claim, $0 = \psi(z) = \sum_k c_k s_k(z) = \sum_k c_k
+s_k(e_1 + f_1) = \psi(e_1 + f_1) = 1$, a contradiction. For the claim, let
+$s = \ind{A} i^{q}$ be symmetric with support $A$, which is invariant
+under $S_a \times S_b$. If $A$ contains a point of bidegree $(5,1)$, it
+contains the whole orbit, hence the differences $e_i + e_{i'}$ (two
+$(5,1)$-strings differing in one left coordinate each exist because $a
+\geq 6$) and $f_j + f_{j'}$; so $\vec{A}$ contains the even-weight codes of
+both sides and $A \supseteq z + (E_a \oplus E_b) = \{(x,y) : \abs{x},
+\abs{y} \text{ odd}\} \ni e_1 + f_1$. Symmetrically, if $A$ contains a layer
+point it contains all of $\lay$, hence again $\vec{A} \supseteq E_a
+\oplus E_b$ and $A \ni z$. So either $A$ contains both $z$ and $e_1 + f_1$
+or neither. In the former case consider the restriction $x \mapsto s(x,
+f_1)$ to the strings with right part $f_1$: it is a nonzero $a$-qubit
+stabilizer state (a restriction of $s$) whose support contains all $e_i$,
+and it is invariant under $S_a$ up to phase, since $S_a$ fixes $f_1$; by
+the classification argument for symmetric stabilizer states in the
+Dicke paper (a
+transposition fixing a point of the support forces the phase character to
+be trivial, and all transpositions are conjugate) its amplitude depends
+only on $\abs{x}$, its support is the odd parity class, and its amplitude
+there is $(-1)^{\alpha \binom{\abs{x}}{2}}$ times a constant. At $\abs{x} =
+5$ and $\abs{x} = 1$ the binomial coefficients $10$ and $0$ are even, so
+$s(z) = s(e_1 + f_1)$. The case $b \geq 6$ is symmetric.
+\end{proof}
+
+The decompositions of Theorems~\ref{thm:blocks} and~\ref{thm:55} are not
+symmetric: their terms single out triples and pairs of vertices, which is
+what the proposition says they must do once a side has six vertices.
+
+\section{Data}
+\label{sec:data}
+
+Data prove nothing about the growth of $\gamma$; the table records what
+the two finite tools say at $a + b \leq 12$, and what the block recursion
+gives at two larger cells.
+
+\paragraph{Exact exclusions.}
+A rank-$2$ exclusion is a single exhaustive pass of
+Lemma~\ref{lem:projsep}; we also tried to certify $\gamma(3,4) \geq 4$ by
+iterating it twice, which is sound but turned out to be inconclusive.
+
+For a nonzero vector $\phi$ let $G_\phi = \{Q : Q \phi = \pm \phi\}$ be
+its group of Pauli symmetries; it is abelian (two anticommuting elements
+would give $\phi = -\phi$), hence corresponds to an isotropic subspace of
+$\F{2}^{2n}$ of dimension at most $n$, with equality exactly when $\phi$
+is a stabilizer state. For $\phi = \psi_{a,b}$ the group $G_\phi$ consists
+of $Z$-type operators only, since $\supp \psi + a \neq \supp \psi$ for $a
+\neq 0$.
+
+\begin{lemma}
+\label{lem:excl}
+Let $\phi \neq 0$ be an $n$-qubit vector.
+\begin{enumerate}
+\item If $\chi(\phi) \leq 2$ then $\phi$ is a scalar multiple of a
+stabilizer state, or $\abs{\supp \phi} \leq 2$, or there are a Hermitian
+Pauli $Q'$ with nonzero $X$-part and $Q' \notin G_\phi$, and a sign
+$\epsilon'$, such that $\proj{\epsilon'}{Q'} \phi$ is a nonzero scalar
+multiple of a stabilizer state.
+\item If $\chi(\phi) \leq 3$ then $\abs{\supp \phi} \leq 3$, or there are
+$(Q, \epsilon)$ with nonzero $X$-part and $Q \notin G_\phi$ such that $v =
+\proj{\epsilon}{Q} \phi$ is nonzero and satisfies $\chi(v) \leq 2$.
+\end{enumerate}
+Hence, if $\abs{\supp \phi} > 3$ and for every $(Q, \epsilon)$ with $Q
+\notin G_\phi$ the vector $v = \proj{\epsilon}{Q} \phi$ fails all three
+alternatives of item 1, then $\chi(\phi) \geq 4$.
+\end{lemma}
+
+\begin{proof}
+Item 1. Let $\phi = c_1 s_1 + c_2 s_2$ be minimal with two terms, so $c_1
+c_2 \neq 0$ and $s_1, s_2$ are independent. If both are computational
+basis vectors, $\abs{\supp \phi} \leq 2$. Otherwise let $s_1$ have $\Lag_1
+\neq \Lag_Z$. A subspace contained in the union of two subspaces is
+contained in one of them (if $x \in V \setminus A$ and $y \in V \setminus
+B$ then $x + y \in V$ lies in neither), so if $\Lag_1 \subseteq \Lag_Z \cup
+G_\phi$ then $\Lag_1 = G_\phi$ by dimension, and $\phi$ is fixed up to
+sign by a full Lagrangian, hence is a stabilizer state. Otherwise pick
+$(a', b') \in \Lag_1 \setminus (\Lag_Z \cup G_\phi)$, so $Q' =
+\sigma_{(a',b')}$ has $a' \neq 0$, and $\epsilon'$ with $Q' s_1 = -\epsilon'
+s_1$. Then $\proj{\epsilon'}{Q'} \phi = c_2 \proj{\epsilon'}{Q'} s_2$, a
+scalar multiple of a stabilizer state or zero; it is zero only if $Q' s_2 =
+-\epsilon' s_2$ as well, in which case $Q' \phi = -\epsilon' \phi$ and $Q'
+\in G_\phi$, which was excluded. Item 2 is the same argument with three
+terms. If not all are basis vectors, some $\Lag_j \neq \Lag_Z$. If $\Lag_j
+\subseteq \Lag_Z \cup G_\phi$ then $\Lag_j = G_\phi$ and $\phi$ is a
+stabilizer state; then any $(Q, \epsilon)$ with nonzero $X$-part and $Q
+\notin G_\phi$ (such $Q$ exist, since $\Lag_Z \cup G_\phi$ is a union of
+two proper subspaces of $\F{2}^{2n}$) gives $v \neq 0$ with $\chi(v) \leq
+1$. Otherwise pick $Q \in \Lag_j \setminus (\Lag_Z \cup G_\phi)$ and the
+sign killing $s_j$; the projected vector is a combination of at most two
+stabilizer states and is nonzero because $Q \notin G_\phi$.
+\end{proof}
+
+The restriction $Q \notin G_\phi$ is essential for a computer test: the
+vector $v = \proj{\epsilon}{Q} \phi$ is always a $Q$-eigenvector, so
+$\proj{-\epsilon}{Q} v = 0$, and without the restriction item 1 would be
+satisfied by $Q' = Q$ for every $v$ and the test would certify nothing.
+(A first version of our script had this flaw; it reported ``not
+excluded'' for $\wst{7}$ at rank $3$, whose rank is $4$, and the corrected
+version excludes it.)
+
+The test runs over all $(2^n - 1) 2^n \cdot 2$ pairs $(Q', \epsilon')$ at
+the second level, skipping the pairs with $\proj{\epsilon'}{Q'} v \in \{0,
+v\}$ (exactly the symmetries $Q' \in G_v$), and at the first level over
+one representative per
+orbit of $(Q, \epsilon)$ under a group of Clifford symmetries of the
+target (qubit permutations within each side, the exchange of the sides
+when $a = b$, and the diagonal Cliffords $CZ_{ii'}$ and $CZ_{jj'}$ within
+a side, $S^{\otimes L}$, $S^{\otimes R}$, and $Z_i \prod_{j \in R} CZ_{ij}$,
+$Z_j \prod_{i \in L} CZ_{ij}$, each checked at run time to fix the target
+up to a phase); a symmetry $g$ with $g \psi = \lambda \psi$ maps
+$\proj{\epsilon}{Q} \psi$ to $\bar\lambda g \proj{\epsilon}{Q} g^{\dagger} g
+\psi$, which has the same rank, so one representative per orbit suffices.
+All amplitudes are dyadic Gaussian rationals and the stabilizer test
+(equal moduli on the support, support a power of two and closed under
+three-term sums, phases a $\integer_4$-quadratic function in affine
+coordinates) is exact. Controls: the one-level test excludes rank $2$ for
+$\wst{5}$
+and for $\wst{3} \otimes \wst{3}$ and does not exclude it for $\wst{4}$ or
+$\wst{2} \otimes \wst{3}$, in agreement with $\chi(\wst{n}) = \ceil{n/2}$
+and $\gamma(2,3) = 2$. The two-level test does not exclude rank $3$ for
+$\wst{6}$ or $\wst{3} \otimes \wst{3}$ (correct, both have rank $3$), but it
+also fails to exclude rank $3$ for $\wst{7}$, whose rank is $4$: for
+every first-level $(Q, \epsilon)$ the projected vector $v$, of rank at
+least $3$ by the two-qubit cost lemma of the $W$-state paper, admits some
+$Q' \notin G_v$ with
+$\proj{\epsilon'}{Q'} v$ a stabilizer state, that is, a projection losing
+two of its terms at once. Item 1 of Lemma~\ref{lem:excl} is only a
+necessary condition for rank $\leq 2$, and at the second level the
+condition is met by rank-$3$ vectors as well. The same happens at
+$\wst{3} \otimes \wst{4}$ ($12$ of $41$ first-level orbits survive) and
+$\wst{3} \otimes \wst{5}$ ($8$ of $46$), so these tests certify nothing
+beyond Theorem~\ref{thm:linear} there. A complete exclusion needs the
+slice-and-lift enumeration of every rank-$3$ decomposition of $\wst{3}
+\otimes \wst{3}$, which requires the six-qubit dictionary ($3.15 \cdot
+10^8$ states) or a case analysis over the five-qubit one; it was not run
+within the budget.
+
+\paragraph{Upper bounds.}
+The search is the repository annealer (\texttt{run\_sa\_pauli\_expansion},
+eight chains, $3000$ to $4000$ iterations per temperature, cooling
+$0.995$) on the unit target $\wst{a} \otimes \wst{b}$, at each rank below
+the product bound, several random seeds each; a hit is a residual below
+$10^{-9}$, and every hit was verified in exact arithmetic
+(\texttt{exact\_check.py}: terms canonicalized to Gaussian integers,
+coefficients fitted as rationals, identity checked entrywise). Hits below
+the product bound occurred at $(3,3)$ (three terms, in seconds from a
+random start), $(3,6)$ (five terms, the block recursion), and $(5,5)$
+(eight terms with one zero coefficient, Theorem~\ref{thm:55}); at $(4,4)$
+and $(4,6)$ the hits match the product bound.
+
+\paragraph{Loss profiles.}
+For each verified decomposition, \texttt{inspect\_dec.py} computes, for
+every Hermitian Pauli $Q$ whose $X$-part is $e_i + e_{i'}$ or $f_j +
+f_{j'}$ and every sign, the number of terms annihilated and the drop $r -
+\dim \op{span}\{\proj{\epsilon}{Q} s_k\}$. The largest drop is $2$ for
+each of the decompositions at $(4,4)$, $(5,5)$, $(3,6)$, and $(4,6)$,
+attained by killing two terms; for the pairing decomposition of
+$\psi_{a,b}$ it is $\ceil{a/2}$, attained by $\proj{-}{X_p X_q}$ on a paired
+column pair. So the decompositions with cancellation are, in this
+respect, harder for the projection method than the pairings.
+
+\begin{table}[htbp]
+\centering
+\caption{Bounds on $\gamma(a,b) = \chi(\wst{a} \otimes \wst{b})$ at $a +
+b \leq 12$. Lower bounds: Theorem~\ref{thm:linear} (``lin''), restriction
+to a smaller cell (``restr''), or exact (``exact''). Upper bounds: the
+product bound $\ceil{a/2}\ceil{b/2}$ (``prod''), the block recursion
+(``block''), subadditivity from a smaller cell (``sub''), or an annealed
+and exactly verified decomposition (``ann''). Annealing: the ranks below
+the best upper bound at which the search failed, with the number of
+seeds and the best residual. The ratio column is the best upper bound
+over $ab$; the conjectured limit is $1/4$.}
+\label{tab:data}
+\small
+\begin{tabular}{@{}ccllllc@{}}
+\toprule
+$(a,b)$ & $ab$ & lower & upper & annealing failed at & ratio & $\ceil{a/2}\ceil{b/2}$ \\
+\midrule
+$(2,b)$ & $2b$ & $\ceil{b/2}$ exact & $\ceil{b/2}$ & & $\to 1/4$ & \\
+$(3,3)$ & $9$ & $3$ exact & $3$ ann & (rank 2 excluded) & $0.333$ & $4$ \\
+$(3,4)$ & $12$ & $3$ lin & $4$ prod & $3$: 8 seeds, $0.331$ & $0.333$ & $4$ \\
+$(3,5)$ & $15$ & $3$ lin & $5$ restr & $3$: 4 seeds, $0.400$; $4$: 3 seeds, $0.217$ & $0.333$ & $6$ \\
+$(3,6)$ & $18$ & $4$ lin & $5$ ann, block & $4$: 6 seeds, $0.316$ & $0.278$ & $6$ \\
+$(3,7)$ & $21$ & $4$ lin & $7$ sub & $5$: 2 seeds, $0.324$ & $0.333$ & $8$ \\
+$(3,8)$ & $24$ & $5$ lin & $7$ sub & $5$: 2 seeds, $0.499$ & $0.292$ & $8$ \\
+$(4,4)$ & $16$ & $3$ lin & $4$ prod, ann & $3$: 6 seeds, $0.438$ & $0.250$ & $4$ \\
+$(4,5)$ & $20$ & $4$ lin & $6$ prod & $4$: 4 seeds, $0.383$; $5$: 5 seeds, $0.253$ & $0.300$ & $6$ \\
+$(4,6)$ & $24$ & $4$ lin & $6$ prod, ann & $5$: 3 seeds, $0.331$ & $0.250$ & $6$ \\
+$(5,5)$ & $25$ & $4$ lin & $7$ ann & $5$: 3, $0.393$; $6$: 6, $0.188$; $7$: 3, $0.153$ & $0.280$ & $9$ \\
+$(5,6)$ & $30$ & $5$ lin & $9$ prod & $7$: 2 seeds, $0.467$ & $0.300$ & $9$ \\
+$(5,7)$ & $35$ & $5$ lin & $10$ sub & $8$: 1 seed, $0.921$ (unconverged) & $0.286$ & $12$ \\
+$(6,6)$ & $36$ & $5$ lin & $9$ prod & $8$: 1 seed, $0.951$ (unconverged) & $0.250$ & $9$ \\
+$(9,9)$ & $81$ & $8$ lin & $21$ block & & $0.259$ & $25$ \\
+$(15,15)$ & $225$ & $14$ lin & $57$ block & & $0.253$ & $64$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The restriction entry is $\gamma(3,5) \leq \gamma(3,6) = 5$; the
+subadditive entries are $\gamma(3,7) \leq \gamma(3,6) + \gamma(3,1) = 7$,
+$\gamma(3,8) \leq \gamma(3,6) + \gamma(3,2) = 7$, and $\gamma(5,7) \leq
+\gamma(5,5) + \gamma(5,2) = 10$. The rank-$8$
+decomposition found at $(5,5)$ contained a term with coefficient zero,
+which is why the verified identity has seven terms. The unconverged runs
+at twelve qubits show the annealer at the edge of the fifteen-minute
+budget rather than any evidence about the cells.
+
+\section{Verdict}
+\label{sec:conclusion}
+
+\paragraph{Neither (A) nor (B) is proved.} The bounds stand at
+\begin{equation*}
+    m - 1 \leq \gamma(m, m) \leq \Bigl\lceil \frac{m}{2} \Bigr\rceil^{2},
+    \qquad
+    \gamma(3^{j}, 3^{j}) \leq \frac{9^{j} + 3}{4},
+    \qquad
+    \gamma(5, 5) \leq 7,
+\end{equation*}
+with the lower bound new (Theorem~\ref{thm:linear}) and the last two upper
+bounds new (Theorems~\ref{thm:blocks} and~\ref{thm:55}). The stabilizer
+extent is at least $16 m^2/81$ by Theorem~\ref{thm:extent}, and equal to it
+given the cited value $\xi(\wst{m}) = 4m/9$, so the question
+is whether rank and extent are within a constant of each other on this
+family, as they are on the $W$ states.
+
+\paragraph{What the constructions say.} Every scheme we can build has the
+same asymptotic ratio $1/4$: pairs of pairs, triples against triples with
+the junk handled recursively, triples against pairs, and their mixtures
+all give $\gamma(a,b)/(ab) \to 1/4$, and the saving of the block recursion
+is a lower-order $\Theta(m)$ term. The seven-term identity at $(5,5)$ has
+ratio $7/25$, the five-term one at $(3,6)$ has $5/18$, and no cell with
+$\gamma(a,b) < ab/4$ was found. We record the natural sharp statement:
+
+\begin{conjecture}
+\label{conj:quarter}
+$\gamma(a, b) \geq ab/4$ for all $a, b \geq 1$, with equality at $(2k,
+2l)$; equivalently $c^{**} = 1/4$, and then $1/16 \leq c^{*} \leq 3/32$ by
+the sandwich theorem of the Dicke paper.
+\end{conjecture}
+
+The conjecture is consistent with every value and bound in
+Table~\ref{tab:data}: $\gamma(3,3) = 3 \geq 9/4$, $\gamma(4,4) \leq 4 =
+16/4$, $\gamma(5,5) \leq 7$ against $25/4$, $\gamma(3,6) \leq 5$ against
+$9/2$, and $\gamma(2, b) = \ceil{b/2}$. It implies (A) with $c = 1/4$. The
+linear fidelity-rank relation $F \geq c'/\chi$, which holds on the $W$
+states with $c' = 9/8$, would give (A) with $c = 16 c'/81$ and is a weaker
+statement than the conjecture.
+
+\paragraph{Route 1 (data).} Exact: $\gamma(3,3) = 3$ only. Everything
+else in Table~\ref{tab:data} is a bracket; the two-level projection test
+that was to certify $\gamma(3,4) = 4$ is sound but inconclusive
+(Section~\ref{sec:data}), and the complete slice-and-lift enumeration was
+out of budget. Data prove nothing about growth.
+
+\paragraph{Route 2 (projection-separation on the product).} Proved: each
+projection costs at most two vertices in the class $\G_{a,b}$
+(Lemma~\ref{lem:step}), which gives the linear bound; this cost is exact,
+since $\proj{-}{X_p X_q}$ maps the target onto $\psi_{a,b-2}$ with nothing
+to spare (Proposition~\ref{prop:sharp}). Obstruction: an induction that
+certifies the loss of $\ell$ terms per step at a cost of at least one
+vertex certifies at most $\ell (a+b) + O(1)$ (Theorem~\ref{thm:cap}), and
+Lemma~\ref{lem:projsep} certifies $\ell = 1$. What (A) needs from this
+route is that for every minimal decomposition some projection with a
+same-side weight-two $X$-part reduces the dimension of the span of the
+projected terms by $\Omega(\min(a,b))$. On the decompositions we hold the
+largest such drop is $2$ at $(4,4)$, $(5,5)$, $(3,6)$, and $(4,6)$ (the
+loss profiles in Section~\ref{sec:data}), against $\ceil{a/2}$ for the
+pairing decomposition; nothing is known for an arbitrary decomposition.
+
+\paragraph{Route 3 (layer restriction).} Proved: the exact shape of the
+layer restriction of a stabilizer state (Theorem~\ref{thm:layer}).
+Obstruction: the all-ones matrix is the restriction of $u_{a,1} \otimes
+u_{b,1}$, so no invariant of the restriction separates the target from a
+single term (Corollary~\ref{cor:layer-dead}); more generally, no method
+that reads the terms only at bidegrees other than $(4k+1, 4l+1)$ with
+$(k,l) \neq (0,0)$ can certify more than rank $4$ (Theorems~\ref{thm:blind}
+and~\ref{thm:blind4}). A subadditive invariant would have to be evaluated
+on the amplitudes at weight $5$ and beyond on one side; we found none.
+
+\paragraph{Route 4 (coefficient norm).} Proved: $r \norm{\alpha}_2^2 \geq
+16ab/81$ (Theorem~\ref{thm:extent}), so (A) follows from a uniform bound
+$\norm{\alpha}_2 = O(1)$ on some minimal decomposition, and $O(r^{\beta/2})$
+with $\beta < 1$ gives a superlinear rank. The integrality of the Gram
+matrix gives only $\lambda_{\min} \geq 2^{-nr} r^{-(r-1)}$
+(Proposition~\ref{prop:gram}), which is worthless; the coefficients of the
+decompositions we hold are in $\{\pm 1, \pm 1/2\}$ with $\norm{\alpha}_2^2
+\leq 1$ on unit terms, but nothing forces this in general. Recorded as
+Open step~\ref{open:conditioning}.
+
+\paragraph{Route 5 (constructions toward (B)).} Proved: without off-layer
+support the product bound is optimal, and terms of dimension at most $d$
+need $4ab/(d+2)^2$ terms (Proposition~\ref{prop:junkfree}); the block
+recursion and the $(5,5)$ identity are the constructions with
+cancellation that we found, and both sit at ratio $1/4$ asymptotically;
+symmetric terms cannot span the target once a side has six vertices
+(Proposition~\ref{prop:symspan}). The annealer found nothing below $ab/4$
+at any cell tried. A construction toward (B) would have to be
+non-symmetric, of unbounded dimension, with cancellation at bidegrees
+$(4k+1, 4l+1)$, and would have to break the $1/4$ accounting that every
+blockwise scheme obeys; we have no candidate.
+
+\paragraph{Sharpest obstruction.} Theorem~\ref{thm:blind4}: the target
+agrees with the rank-four vector $t_{a,1} \otimes t_{b,1}$ at every string
+of bidegree $(k, l) \not\equiv (1,1) \pmod 4$, so every proof of (A) must
+use the amplitudes of the terms at strings of weight at least five on one
+side; and Theorem~\ref{thm:cap}: every one-term-per-projection induction
+is capped at linear. The family $\wst{m} \otimes \wst{m}$ is the smallest
+structured test of the linear fidelity-rank relation beyond the Pauli-sum
+class, with $F = 81/(16m^2)$ known exactly and $\chi$ between $m - 1$ and
+$(m^2 + 3)/4$.
+
+\end{document}

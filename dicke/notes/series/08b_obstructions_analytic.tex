@@ -1,0 +1,273 @@
+\input{preamble}
+
+\title{Obstructions to superlinear lower bounds at a fixed\\
+Dicke layer, II: the $\pi$-adic reduction and Gowers norms}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note treats two further routes to a lower bound on $\chi(\dk{n}{k})$
+for fixed $k$ and proves why each is capped. Reduction modulo $\pi = 1 +
+i$ turns a decomposition with $\pi$-integral coefficients into a sum of
+flat indicators over $\F_2$, but the second layer has decompositions of
+quadratic size with denominators only $2$, so valuation arguments have
+no fuel; and the Gowers norm of a stabilizer state is a function of its
+dimension alone for every order at least three, so Gowers-norm
+inequalities collapse to the coefficient-weighted triangle inequality
+in $L^2$. Nothing here proves a superlinear bound.
+
+\section{Setting}
+
+Notation is that of Note~0 and of Note~8: $\delta_{n,k} = \sum_{i \leq
+r} c_i s_i$ is a decomposition of the layer indicator into stabilizer
+states $s_i = \ind{A_i}\, i^{q_i}$, unnormalized with all amplitudes in
+$\{\pm 1, \pm i\}$ on the affine flat $A_i$ of dimension $d_i$, and
+$q_i$ is the $\integer_4$-valued quadratic phase of Note~0 in affine
+coordinates on $A_i$. For functions $f, g$ on $\F_2^n$ we use the
+expectation-normalized inner product $\ip{f}{g} = \E_x
+f(x)\overline{g(x)}$ and norms $\norm{f}_p = (\E_x \abs{f(x)}^p)^{1/p}$.
+
+\section{The \texorpdfstring{$\pi$}{pi}-adic reduction}
+
+Let $\pi = 1 + i$ and let $v_\pi$ be the $\pi$-adic valuation on $\Qi$,
+normalized by $v_\pi(\pi) = 1$, so that $v_\pi(2) = 2$. The residue
+ring of the valuation ring $R = \{z \in \Qi : v_\pi(z) \geq 0\}$ modulo
+$\pi R$ is $\F_2$, and $i \equiv 1$ modulo $\pi$ because $1 - i = -i
+\pi$.
+
+\begin{lemma}
+\label{lem:coeff}
+Let $\delta_{n,k} = \sum_{i \leq r} c_i s_i$ be a minimal
+decomposition. Then the $s_i$ are linearly independent, the
+coefficients are uniquely determined and lie in $\Qi$, and $v_\pi(c_i)
+\geq -r \log_2 r$ for every $i$.
+\end{lemma}
+
+\begin{proof}
+Independence and uniqueness are in Note~0. Independence gives points
+$x_1, \dots, x_r \in \F_2^n$ with $M = (s_i(x_j))_{j,i}$ invertible.
+The identity at these points reads $M c = b$ with $b \in \{0, 1\}^r$,
+so $c = M^{-1} b$, and since the entries of $M$ lie in $\{0, \pm 1, \pm
+i\} \subset \integer[i]$, Cramer's rule gives $(\det M) c_i \in
+\integer[i]$ with $\det M \in \integer[i] \setminus \{0\}$. Hadamard's
+inequality gives $\abs{\det M} \leq r^{r/2}$ because every row has
+Euclidean norm at most $\sqrt r$. For $z \in \integer[i] \setminus
+\{0\}$ the norm $\abs{z}^2$ is an integer divisible by $2^{v_\pi(z)}$,
+hence $v_\pi(z) \leq 2 \log_2 \abs{z}$, and $v_\pi(c_i) \geq -
+v_\pi(\det M) \geq -2 \log_2 (r^{r/2}) = -r \log_2 r$.
+\end{proof}
+
+Write $\rho_2(f)$, for a function $f \colon \F_2^n \to \F_2$, for the
+least number of affine flats whose indicators sum to $f$ over $\F_2$.
+
+\begin{proposition}
+\label{prop:pi}
+Let $\delta_{n,k} = \sum_{i \leq r} c_i s_i$ with all $c_i \in \Qi$, let
+$-V = \min_i v_\pi(c_i)$, and let $I = \{i : v_\pi(c_i) = -V\}$. If $V
+\leq 0$ then $\sum_{i \in I'} \ind{A_i} = \delta_{n,k}$ over $\F_2$ for
+the set $I'$ of indices with $v_\pi(c_i) = 0$, so $r \geq
+\rho_2(\delta_{n,k})$. If $V > 0$ then $\sum_{i \in I} \ind{A_i} = 0$
+over $\F_2$, so $\abs{I} \geq 2$ and the supports of the terms of least
+valuation carry an $\F_2$-linear relation.
+\end{proposition}
+
+\begin{proof}
+Since $s_i$ has entries in $\{0, \pm 1, \pm i\}$ and $\pm 1, \pm i
+\equiv 1$ modulo $\pi$, we have $s_i \equiv \ind{A_i}$ modulo $\pi$
+pointwise. If $V \leq 0$ all $c_i$ lie in $R$, and reducing the
+identity modulo $\pi$ gives $\sum_i \bar c_i \ind{A_i} = \delta_{n,k}$
+over $\F_2$ with $\bar c_i = 1$ exactly when $v_\pi(c_i) = 0$; the
+number of flats used is at most $r$. If $V > 0$, multiply the identity
+by $\pi^V$: all $\pi^V c_i$ lie in $R$, the residue of $\pi^V c_i$ is
+$1$ for $i \in I$ and $0$ otherwise, and the right side $\pi^V
+\delta_{n,k}$ reduces to $0$. A single flat indicator is nonzero, so
+$\abs{I} \geq 2$.
+\end{proof}
+
+\begin{proposition}
+\label{prop:rho2}
+$\ceil{(n-1)/2} \leq \rho_2(\delta_{n,2}) \leq n^2/8 + O(n \log n)$.
+\end{proposition}
+
+\begin{proof}
+Lower bound. Restricting to $\{x_1 = 1\}$ maps a flat indicator to a
+flat indicator or $0$ and maps $\delta_{n,2}$ to $\delta_{n-1,1}$ on the
+remaining coordinates, so $\rho_2(\delta_{n,2}) \geq
+\rho_2(\delta_{n-1,1})$, and $\rho_2(\delta_{m,1}) = \ceil{m/2}$ is
+proved in the companion paper~\cite{labib-inprep}.
+
+Upper bound. Split the coordinates into $A \sqcup B$ with $\abs{A} =
+\ceil{n/2}$ and $\abs{B} = \floor{n/2}$. The edges of $K_n$ are the
+edges inside $A$, the edges inside $B$, and the edges of the complete
+bipartite graph $K_{A,B}$; these three sets are disjoint, so
+$\delta_{n,2} = \delta_{A,2} \otimes \ket{0^B} + \ket{0^A} \otimes
+\delta_{B,2} + \ind{E(K_{A,B})}$ over $\F_2$, where $\delta_{A,2}$ is
+the weight-two indicator on the coordinates of $A$, and a flat in
+$\F_2^A$ times a point is a flat in $\F_2^n$. For $K_{a,b}$ with $a =
+2p$ and $b = 2q$ even, the $pq$ subgraphs $K_{2,2}$ on the pairs
+$\{a_{2u-1}, a_{2u}\}$ and $\{b_{2v-1}, b_{2v}\}$ are edge-disjoint and
+cover $K_{a,b}$, and each $K_{2,2}$ is a $4$-cycle $\{e_\alpha +
+e_\beta, e_\alpha + e_{\beta'}, e_{\alpha'} + e_\beta, e_{\alpha'} +
+e_{\beta'}\}$, an affine plane. If $a$ or $b$ is odd, remove one vertex
+on each odd side; its at most $a + b$ edges are covered by pairs of
+edges, each pair an affine line. Hence $\rho_2(\ind{E(K_{a,b})}) \leq
+ab/4 + (a + b)/2 + 2$, and with $T(n) = \rho_2(\delta_{n,2})$, $T(n)
+\leq T(\ceil{n/2}) + T(\floor{n/2}) + n^2/16 + n + 2$. Unrolling, $T(n)
+\leq (n^2/16)(1 + 1/2 + 1/4 + \cdots) + O(n \log n) = n^2/8 + O(n \log
+n)$.
+\end{proof}
+
+\begin{theorem}
+\label{thm:depth}
+For every $n$ there is a decomposition of $\delta_{n,2}$ with all
+coefficients equal to $1$, namely into its $\binom{n}{2}$ point masses,
+and for all sufficiently large $n$ there is one with at most $(3/32)
+n^2 + o(n^2)$ terms all of whose coefficients lie in $\{\pm 1, \pm
+1/2\}$, hence with $\min_i v_\pi(c_i) = -2$. Consequently no argument
+that bounds $r$ from below by the depth $V = -\min_i v_\pi(c_i)$ of a
+decomposition can certify more than what it certifies for depth $2$,
+and by Lemma~\ref{lem:coeff} the depth of a minimal decomposition is in
+any case at most $r \log_2 r$.
+\end{theorem}
+
+\begin{proof}
+The sixteen-edge tile of Note~6 writes the indicator of $K_6$ plus a
+pendant edge as $\frac{1}{2} \ind{A} - \frac{1}{2}
+(-1)^{\binom{\abs{x_S}}{2}} \ind{A} + (\ket{e_1 + e_7} -
+\ket{\ind{S}})$, and the tiling theorem of Note~6 writes $\delta_{n,2}$
+as a sum of edge-disjoint copies of this tile plus at most $\epsilon
+\binom{n}{2}$ point masses with coefficient $1$, with $(3/32) n^2 +
+o(n^2)$ terms in all. All coefficients are in $\{\pm 1, \pm 1/2\}$,
+and $v_\pi(1/2) = -2$.
+\end{proof}
+
+The $\pi$-adic route therefore reduces, for decompositions with
+$\pi$-integral coefficients, to the $\F_2$-question of the order of
+$\rho_2(\delta_{n,2})$, which is open between linear and quadratic, and
+says nothing about decompositions with denominators.
+
+\section{Gowers norms}
+
+For $k \geq 1$ and $f \colon \F_2^n \to \complex$ the Gowers norm is
+\begin{equation}
+    \label{eq:gowers}
+    \norm{f}_{U^k}^{2^k} = \E_{x, h_1, \dots, h_k \in \F_2^n}
+    \prod_{\omega \in \{0,1\}^k} \mathcal{C}^{\abs{\omega}}
+    f\bigl(x + \omega_1 h_1 + \cdots + \omega_k h_k\bigr),
+\end{equation}
+where $\mathcal{C}$ is complex conjugation; it is a norm for $k \geq
+2$~\cite{labib2022stabilizer}. Write $p_k = 2^k/(k + 1)$, so that $p_3
+= 2$.
+
+\begin{proposition}
+\label{prop:gowers-stab}
+Let $s = \ind{A}\, i^{q}$ be a stabilizer state of dimension $d$ on $n$
+qubits. Then for every $k \geq 3$
+\begin{equation}
+    \label{eq:gowers-stab}
+    \norm{s}_{U^k}^{2^k} = 2^{(k+1)(d - n)},
+    \qquad
+    \norm{s}_{U^k} = \norm{s}_{p_k} = 2^{(d - n)/p_k}.
+\end{equation}
+In particular $\norm{s}_{U^3} = \norm{s}_2$.
+\end{proposition}
+
+\begin{proof}
+Write $A = x_0 + V$. The product in~\eqref{eq:gowers} vanishes unless
+$x \in A$ and $h_1, \dots, h_k \in V$: if $x \in A$ then $x + h \in A$
+exactly when $h \in V$, and if $x \notin A$ the factor with $\omega = 0$
+vanishes. The probability of this event is $2^{(d-n)(k+1)}$. On the
+event, the product is $i^{e}$ with $e = \sum_\omega (-1)^{\abs{\omega}}
+q(y + \omega \cdot h)$ in $\integer_4$, where $y$ and $h_j$ are the
+affine coordinates of $x$ and of the $h_j$, and this alternating sum is
+$(-1)^k$ times the iterated difference $\Delta_{h_1} \cdots \Delta_{h_k}
+q(y)$ with $\Delta_h q(y) = q(y + h) - q(y)$. For $q$ of the form of
+Note~0, $q(y) = \sum_j l_j y_j + 2 \sum_{a < b} q_{ab} y_a y_b$ modulo
+$4$ with bits read as integers and $y + h$ the bitwise sum, the
+identity $(y \oplus h)_j = y_j + h_j - 2 y_j h_j$ gives
+\begin{equation}
+    \Delta_h q(y) = \sum_j l_j h_j + 2 \sum_{a < b} q_{ab} h_a h_b + 2
+    \sum_j \Bigl( l_j h_j + \sum_{b \neq j} q_{jb} h_b \Bigr) y_j
+    \pmod 4,
+\end{equation}
+where $q_{jb} = q_{bj}$; so $\Delta_h q$ is a constant plus $2$ times
+an $\F_2$-linear function of $y$, a second difference is a constant in
+$y$, and every third difference vanishes. Hence the product is $1$ on
+the event for $k \geq 3$, which gives the first formula; and
+$\norm{s}_p^p = \E_x \abs{s(x)}^p = 2^{d-n}$ for every $p$ gives the
+second.
+\end{proof}
+
+\begin{theorem}
+\label{thm:gowers-collapse}
+Let $\delta_{n,k} = \sum_{i \leq r} c_i s_i$ with $\dim s_i = d_i$.
+\begin{enumerate}
+\item The triangle inequality in $U^3$ gives $\sum_i \abs{c_i} 2^{(d_i
+- n)/2} \geq \norm{\delta_{n,k}}_{U^3}$, and this is implied by the
+triangle inequality in $L^2$, $\sum_i \abs{c_i} 2^{(d_i - n)/2} \geq
+\norm{\delta_{n,k}}_2 = \binom{n}{k}^{1/2} 2^{-n/2}$, because
+$\norm{\ind{S}}_{U^3} \leq \norm{\ind{S}}_2$ for every set $S \subseteq
+\F_2^n$.
+\item For every $j \geq 3$ the Gowers norm $\norm{s}_{U^j}$ of a
+stabilizer state is a function of its dimension alone, so every
+inequality built from the $U^j$ norms of the terms and of the target
+is the coefficient-weighted statement $\sum_i \abs{c_i} 2^{(d_i -
+n)/p_j} \geq \norm{\delta_{n,k}}_{U^j}$ or a consequence of it, and
+it is blind to the phases of the terms.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For an indicator, $2^{4n} \norm{\ind{S}}_{U^3}^8$ counts the quadruples
+$(x, h_1, h_2, h_3)$ with all eight points $x + \omega \cdot h$ in $S$;
+each such quadruple is determined by its four points $x, x + h_1, x +
+h_2, x + h_3 \in S$, so the count is at most $\abs{S}^4 = 2^{4n}
+\norm{\ind{S}}_2^8$. With $\norm{s_i}_{U^3} = 2^{(d_i - n)/2}$ from
+Proposition~\ref{prop:gowers-stab}, the $U^3$ triangle inequality reads
+as stated, and its right side is at most the right side of the $L^2$
+inequality. Item 2 is Proposition~\ref{prop:gowers-stab} together with
+the triangle inequality for the norm $\norm{\cdot}_{U^j}$.
+\end{proof}
+
+The cancellation between terms is invisible to the Gowers norms: they
+see $\sum_i \abs{c_i} \norm{s_i}$, never the phases. The inverse theorem
+for $U^3$, which converts a large $U^3$ norm into a large correlation
+with a quadratic phase and is the mechanism of the magic-state bound
+of~\cite{labib2022stabilizer}, has nothing to act on here: by item 1,
+$\norm{\delta_{n,k}}_{U^3} \leq \binom{n}{k}^{1/2} 2^{-n/2}$, which is
+exponentially small for the reason of sparsity alone. The largest
+correlation of the normalized target with a stabilizer state is the
+fidelity, and through the Cauchy--Schwarz inequality that is the
+coefficient-weighted bound of Note~7 again.
+
+
+\section{What it is for, and what is open}
+
+Both routes were candidates for a coefficient-free invariant, one
+additive over terms, bounded on every stabilizer state, and of order
+$n^2$ on $\delta_{n,2}$, which is what Note~8 identifies as the missing
+object. The $\pi$-adic reduction supplies such an invariant only for
+decompositions without denominators, where it is the $\F_2$ flat rank
+$\rho_2$, and Theorem~\ref{thm:depth} shows that denominators cannot be
+forced. The Gowers norms supply none: by
+Proposition~\ref{prop:gowers-stab} they cannot distinguish a stabilizer
+state from any other function of the same $L^{p_k}$ norm, so the phases,
+which carry the cancellation, are invisible to them.
+
+\begin{problem}
+\label{prob:rho2}
+Is $\rho_2(\delta_{n,2}) = \Theta(n^2)$? Known: $\ceil{(n-1)/2} \leq
+\rho_2(\delta_{n,2}) \leq n^2/8 + O(n \log n)$
+(Proposition~\ref{prop:rho2}), and $\rho_2(\delta_{n,2}) = 2, 2, 3$ for
+$n = 3, 4, 5$ by exhaustive computation, against $\chi(\dk{n}{2}) = 2, 2,
+2$. A proof of the quadratic order would give $\chi \geq \rho_2$ for
+decompositions with $\pi$-integral coefficients
+(Proposition~\ref{prop:pi}) and nothing for general ones.
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

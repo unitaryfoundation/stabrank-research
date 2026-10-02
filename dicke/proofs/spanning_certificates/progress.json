@@ -1,0 +1,7262 @@
+{
+  "project_1": {
+    "status": "completed; exact certificates through m=14 independently vetted in private Notes 2b and 2c",
+    "certified_bounds": {
+      "S(7)": 12,
+      "S(8)": 15,
+      "S(9)": 18,
+      "S(10)": 24,
+      "S(11)": 36,
+      "S(12)": 45,
+      "S(13)": 54,
+      "S(14)": 81
+    },
+    "certificates": [
+      "certificate_m7_r12_real.json",
+      "certificate_m8_r15_real.json",
+      "certificate_m9_r18_real.json",
+      "certificate_m10_r24_real.json",
+      "certificate_m11_r36_real.json",
+      "certificate_m12_r45_real.json",
+      "certificate_m13_r54_real.json",
+      "certificate_m14_r81_real.json"
+    ],
+    "verification": "Exact affine-support/quadratic-phase check; exact spanning identities on every physical coordinate; independent challenge-verifier reconstruction and symbolic matrix multiplication; adversarial rejection tests passed.",
+    "generic_verifier": "verify.py accepts exact dense Gaussian-rational vectors, sparse support/phase lists, or phase codes, and outputs exact spanning coefficients. The 14-qubit capacity test passed on all 16384 coordinates.",
+    "note": "notes/series/02b_spanning_certificates.tex",
+    "pdf": "notes/series/02b_spanning_certificates.pdf",
+    "build": "Notes 2b and 2c compile cleanly; paper/main.tex not modified by this work.",
+    "best_certified_exponent_from_these_lists": "log_2(54)/13",
+    "layer_decay_coefficient": "-log_2(54^(1/13)-1)",
+    "missing_lists": "The original author lists have not arrived. All listed bounds use independently reconstructed vector lists, not purported copies of his lists.",
+    "finite_improvements": {
+      "m=7": "12 versus reported 13",
+      "m=14": "81 versus reported 86"
+    },
+    "extension_note": "notes/series/02c_spanning_extension.tex",
+    "extension_pdf": "notes/series/02c_spanning_extension.pdf",
+    "latest_local_repairs": "1000 trials at m=13 and 500 trials at m=14 found no further reduction; these are search outcomes, not lower bounds.",
+    "additional_search": "Complex three-block dictionary implemented.500 completed local repairs at m13 (seeds11/12) and1000 at m14 (seed14), with no improvement to54 and81. The projection-score update was accelerated and checked against the original greedy choice on a control; all candidates still require exact verification."
+  },
+  "project_2": {
+    "status": "active; neither requested improved tile found",
+    "method": "Exact affine-cover reductions, binary-code enumeration with lift kernels, and ordinary quadratic-phase solves; all positives independently rebuilt as stabilizer vectors.",
+    "artifacts": "proofs/tile_pair_search/",
+    "positive_control": "All saved witnesses passed independent exact reconstruction and full-coordinate identity checks in audit_tiles.py.",
+    "completed_probes": "Expanded real and complex four-block dictionaries; full unions across vertex partitions; additional 9- and 10-vertex dictionaries; moving Boolean-target annealing on the exact 48-edge and 20-edge seeds. All completed target probes found no witness. Precise scopes and outcomes are in Note 6f and JSON reports.",
+    "next_action": "Finish accounting for the running profile batch, then seek a new geometry or encoding for the real(1,1,2,2)/2graph class or the11unfinished triple classes. No unchanged timeout retry. Positive witness remains the actual target.",
+    "methods": [
+      "exact cancellation between two independently varying real or complex stabilizer pairs",
+      "affine constant-weight encodings of rank-four products after Pauli parity projections",
+      "canonical RREF supports with simultaneous bounded real coefficients or separate exact coefficient cases",
+      "arbitrary complex phases at specified Gaussian coefficients",
+      "noninjective affine output maps followed by X postselection, requiring uniform nonempty target fibers",
+      "parity-forced support identities and exact Boolean-degree bounds in canonical SAT synthesis",
+      "direct dual-cover rank constraints for affine encodings",
+      "support-only XOR synthesis for odd real denominators"
+    ],
+    "positive_controls": [
+      "16 edges / 3 terms at weight 2",
+      "36 edges / 3 terms at weight 3",
+      "48 edges / 4 terms at weight 3",
+      "K6 / 3 terms in complex pair search"
+    ],
+    "note": "notes/series/06f_tile_search.tex",
+    "pdf": "notes/series/06f_tile_search.pdf",
+    "build": "Updated Note6f compiles cleanly and PDF copied; paper/main.tex unchanged.",
+    "verified_restricted_result": "On the odd-parity affine space of eight bits, an intersection of two binary quadrics contained in weight three has maximum size 48. CNF unsatisfiability at 49 is independently DRAT-checked; exact attainment is independently audited. This is not an unrestricted rank-four exclusion or a better layer constant.",
+    "restricted_certificate": "proofs/tile_pair_search/quadric_cap_certificate.json",
+    "sat_status": "Historical bounded SAT reports remain in remaining_search_cases.json. The n8 k3 (1,1,1,1)/2 and (1,1,1,2)/2 cases are now resolved by the exact structural/code arguments in Note6f, not by their older SAT timeouts. Other negative solver statuses remain unverified. No improved tile.",
+    "canonical_encoding_audit": "proofs/tile_pair_search/real_rank4_encoding_audit.json",
+    "new_positive_controls": "Eight canonical SAT witnesses independently audited, including an unpinned 48-edge rediscovery; a noninjective affine-image control reduces D(6,3)^2 to D(6,3) with uniform fiber multiplicity20 and two surviving terms.",
+    "affine_fiber_status": "Implemented affine maps with nontrivial kernels using exact fiber sums of stabilizer columns and uniform target fibers. All completed single-parity and random two-parity probes missed; diagnostic runs attained at most48 image edges. Includes necessary information-set rank cuts. No exclusion is claimed.",
+    "new_verified_search_reduction": "A nonzero Boolean function supported in weight<=k on d logical coordinates has degree>=d-k. On an affine support, an information set gives the same bound. Hence a nonempty two-quadric intersection contained in weight k has affine dimension<=k+4; the full parity space with n>k+5 is ruled out for that construction. Proof is in Note6f. General rank-four decompositions and proper affine supports are not excluded.",
+    "new_audits": [
+      "proofs/tile_pair_search/audit_parity_degree_controls.json",
+      "proofs/tile_pair_search/boolean_degree_audit.json",
+      "proofs/tile_pair_search/audit_span_and_support_controls.json",
+      "proofs/tile_pair_search/three_cover_reduction_audit.json",
+      "proofs/tile_pair_search/code_models_audit.json",
+      "proofs/tile_pair_search/paired_code_control_audit.json",
+      "proofs/tile_pair_search/three_cover_code_control_audit.json",
+      "proofs/tile_pair_search/split_cover_half_audit.json",
+      "proofs/tile_pair_search/half_pair_kernel_audit.json",
+      "proofs/tile_pair_search/outside_affine_pair_audit.json",
+      "proofs/tile_pair_search/gaussian_cramer_row_audit.json",
+      "proofs/tile_pair_search/gaussian_parity_audit.json",
+      "proofs/tile_pair_search/proper_three_cover_audit.json",
+      "proofs/tile_pair_search/gaussian_degree_audit.json",
+      "proofs/tile_pair_search/gaussian_degree_controls_audit.json",
+      "proofs/tile_pair_search/spanning_group_pipeline_audit.json",
+      "proofs/tile_pair_search/clifford_projection_audit.json",
+      "proofs/tile_pair_search/flat_span_audit.json",
+      "proofs/tile_pair_search/distance_encoding_audit.json",
+      "proofs/tile_pair_search/signed_quadric_one_point_audit.json",
+      "proofs/tile_pair_search/affine_capacity_dual_audit_n9_k3.json",
+      "proofs/tile_pair_search/gaussian_cover_audit.json"
+    ],
+    "direct_span_constraints": "Injective affine maps now have all dual-cover inequalities imposed directly. The48-edge control passes independent exact verification. New1000-sample projected-product probes and three explicit52/56/56-point quadric probes produced no improved tile. MILP negatives are not exclusions.",
+    "support_xor_status": "Separate support-only model implemented and16-edge control certified. n8 triple disjoint-link branch returned unchecked UNSAT; shared-link, n8 graph, and n9 triple instances timed out. A support XOR candidate alone is not a rank certificate.",
+    "code_models": {
+      "three_support_cover": "The full-hull (1,1,1,2)/2 model has maximum necessary parity size36 at k=3 and4 at k=2. Independent coefficient-row elimination reproduces all44 representative maxima. For k=3, a target of49 forces the first-three-support hull to be full, so this coefficient pattern is excluded at that threshold in the parity-supported real-ray model.",
+      "three_support_report": "proofs/tile_pair_search/three_cover_code_report_e49.json",
+      "graph_cover_report": "proofs/tile_pair_search/three_cover_code_report_n8_k2_e22.json",
+      "paired_model": "General paired half-coefficient code implemented with all lifts and a separate exact phase solve. Completed n8 graph A dimensions0..4 and B codimensions0..2 probes found no22-edge parity candidate. Known16-edge and36-triple controls recovered and independently verified.",
+      "patch_restriction": "For all10668 affine5-flats in the n8 odd-parity domain, quadratic evaluation on off-layer points outside the flat and on all points outside the flat both have rank28. Independently generated flats and exact row ranks certify this restricted patch statement.",
+      "half_pair_plus_two_flats": "High-dimensional A parity maxima remain20 graph /40 triple. The formerly omitted smaller A cases are now covered by exact outside-support bounds, independently replayed over all72 graph4-flat and28 triple5-flat orbits with all387987 other affine supports. Same upper bounds20/40.",
+      "proper_core_probe": "31 three-cover representatives on the even space of7 physical bits, with1 or2 off-layer errors, had maximum parity core size15. A specified finite probe, not a general proper-hull exclusion.",
+      "audit": "proofs/tile_pair_search/code_models_audit.json",
+      "audit_counts": {
+        "paired_support_cases": 2601,
+        "phase_cases": 2304,
+        "quadratic_patch_flats": 10668,
+        "triple_cover_representatives": 44,
+        "graph_cover_representatives": 44,
+        "half_pair_affine_pairs": 94249
+      }
+    },
+    "four_half_coefficients": {
+      "status": "Excluded at49 triples for four nonempty real rays with coefficient magnitudes1/2 in the eight-bit odd-parity space. Paired supports use the patch/capacity argument; nonpaired supports reduce to the two-hyperplane/two-half-flat geometry or an elementary capacity/degree exclusion. Proof is in Note6f.",
+      "negative_certificate": "proofs/tile_pair_search/split_cover_half_certificate.json",
+      "independent_audit": "proofs/tile_pair_search/split_cover_half_audit.json",
+      "support_geometries": 189,
+      "explicit_linear_contradictions": 9639,
+      "scope": "Specified coefficient pattern only; no unrestricted rank-four exclusion and no better layer constant."
+    },
+    "expanded_gaussian_search": {
+      "exact_coefficient_cases": 200,
+      "coefficient_audit": "gaussian_cramer_row_audit.json",
+      "extended_denominators": [
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "new_denominator_cases": 43,
+      "first_cramer_outcomes": {
+        "shared": {
+          "UNSAT_observed": 189,
+          "unfinished": 11
+        },
+        "disjoint": {
+          "UNSAT_observed": 188,
+          "unfinished": 12
+        }
+      },
+      "90_second_retry_outcomes": {
+        "shared": {
+          "UNSAT_observed": 11
+        },
+        "disjoint": {
+          "UNSAT_observed": 12
+        }
+      },
+      "scope": "No positive witness. All negative solver outputs remain unverified.",
+      "nine_vertex_first_pass": {
+        "graph": {
+          "UNSAT_observed": 34,
+          "unfinished": 35
+        },
+        "triples": {
+          "UNSAT_observed": 18,
+          "unfinished": 51
+        }
+      },
+      "nine_vertex_degree_retry": {
+        "graph": {
+          "UNSAT_observed": 15,
+          "unfinished": 20
+        },
+        "triples": {
+          "UNSAT_observed": 19,
+          "unfinished": 32
+        }
+      },
+      "nine_vertex_90_second_retry": {
+        "triples": {
+          "UNSAT_observed": 12,
+          "unfinished": 20
+        },
+        "report": "batch_complex_fixed_n9_k3_e49_seed14_retry_gparity_gdegree.json"
+      }
+    },
+    "larger_products": {
+      "targets": [
+        "W5*W5 (25 graph edges)",
+        "W4*W6 (24 graph edges)",
+        "W5*D5,2 (50 triples)",
+        "W4*D6,2 (60 triples)",
+        "W4^3 (64 triples)"
+      ],
+      "result": "Finite numerical probes missed; W4*D5,2 (40 triples) independently exact-verified as a control."
+    },
+    "nine_vertex_real_models": {
+      "paired_supports": "A dimension5, B codimension2;1740 support pairs survive union capacity49, maximum necessary parity size20; no hit.",
+      "proper_three_cover": "Four crossing-flat probes with core hull parity groups (2,0),(2,1),(3,1),(4,1). Independent row audit reproduces1777920 comparisons and a16-triple rank4 control. No49-triple candidate.",
+      "audit": "proofs/tile_pair_search/proper_three_cover_audit.json"
+    },
+    "gaussian_degree_pruning": {
+      "method": "Exact ANF of bit v2(D) of Re(S)+h Im(S), h=0,1,-1; degree bounds substitute affine-support codimensions and phase degrees2/1.",
+      "audit": "proofs/tile_pair_search/gaussian_degree_audit.json",
+      "exact_formal_input_comparisons": 3858432,
+      "controls": "36- and48-triple controls independently reconstructed exactly."
+    },
+    "spanning_group_sources": {
+      "method": "Proportional rows of exact spanning coefficient matrices give fixed <=4-term source states. Project onto affine7-flats inside term supports, remove a quadratic sign when possible, and search constant-weight affine embeddings.",
+      "random_m13_projections": 2600,
+      "random_m13_boolean_sources": 758,
+      "low_weight_equation_m13_projections": 11880,
+      "low_weight_equation_m13_boolean_sources": 702,
+      "additional_m10_m11_m12_projections": [
+        1000,
+        500,
+        1000
+      ],
+      "result": "No improved tile. The48-triple pipeline control is independently exact-verified.",
+      "audit": "proofs/tile_pair_search/spanning_group_pipeline_audit.json"
+    },
+    "clifford_projection": {
+      "method": "Gaussian-integer Clifford gates and computational postselection; quadratic phase correction and affine constant-weight embedding. Fixed product, spanning-group and two-quadric sources tested.",
+      "audit": "proofs/tile_pair_search/clifford_projection_audit.json",
+      "gate_comparisons": 2000,
+      "projected_rays": 393,
+      "control": "48 triples, exact full-coordinate identity; includes imaginary factor and retained S gate.",
+      "local_frame_probes": "Four specified CZ coupling choices, each 104976 local-frame/postselection choices; two60-point supports per case, no embedding found."
+    },
+    "coefficient_free_spans": {
+      "method": "Select an exact nonsingular minor of <=4 root/zero columns; enumerate all(5^r-1)/4 pivot assignments modulo global fourth root; certify completeness for each supplied span with exact adjugate identities.",
+      "audit": "proofs/tile_pair_search/flat_span_audit.json",
+      "independent_small_spans": 48,
+      "exact_rhs_comparisons": 9360,
+      "control": "48-triple control recovered without supplied coefficients.",
+      "completed_initial_spans": 85000,
+      "additional_certificate_spans": 20000,
+      "result": "No improved tile. All recorded embedding timeouts followed up;137 reconstructed source sets returned41 exact overlap obstructions and96 unchecked negative MILP observations. No embedding timeout remains in these finite recorded batches.",
+      "source": "proofs/tile_pair_search/flat_span_tiles.py",
+      "additional_product_resource_spans": 90000,
+      "completed_total_spans": 255000,
+      "completed_batches": 18,
+      "additional_larger_quadric_spans": 30000,
+      "additional_w8_spans": 30000
+    },
+    "distance_encoding": {
+      "method": "Exact parity and overlap distance bounds; numerical LP proposes an integer dual certificate bounding output-coordinate count, verified in integer arithmetic.",
+      "audit": "proofs/tile_pair_search/distance_encoding_audit.json",
+      "overlap_formula_comparisons": 2032,
+      "dual_certificates": 22,
+      "exact_dual_inequalities": 5610,
+      "control": "48-triple control independently exact-verified.",
+      "retry_7d": {
+        "cases": 21,
+        "exact_overlap_obstruction": 3,
+        "unchecked_MILP_negative": 18
+      },
+      "retry_8d": {
+        "cases": 30,
+        "exact_overlap_obstruction": 14,
+        "unchecked_MILP_negative": 16
+      },
+      "result": "No improved tile; solver negatives are not exclusion certificates.",
+      "completed_all_retries": {
+        "cases": 137,
+        "exact_overlap_obstruction": 41,
+        "unchecked_MILP_negative": 96,
+        "unfinished": 0,
+        "improved_tile": false
+      }
+    },
+    "one_negative_quadric": {
+      "scope": "A real signed quadratic indicator with exactly one negative point has affine ambient dimension<=4, support<=10. If its support size exceeds6, every other support point participates in a four-point relation through the negative point.",
+      "audit": "proofs/tile_pair_search/signed_quadric_one_point_audit.json",
+      "consequence": "For this particular correction, retaining all core edges gives at most20 graph edges for the K6-plus-weight6-junk core, or44 triples for the K7-plus-weight7-junk core. No unrestricted rank-four exclusion or improved tile."
+    },
+    "gaussian_cover_pruning": {
+      "method": "Exact target-row presence patterns yield specified denominator-six fractional covers and amplitude-capacity inequalities. Canonical support profiles failing a bound are cut. Optional full-target-hull submodel propagates mandatory supports and affine imaginary-phase relations.",
+      "capacities_n9_k3_by_dimension": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        20,
+        35,
+        56,
+        84
+      ],
+      "capacity_audit": "proofs/tile_pair_search/affine_capacity_dual_audit_n9_k3.json",
+      "affine_flats_independently_checked": 7866259,
+      "cover_audit": "proofs/tile_pair_search/gaussian_cover_audit.json",
+      "coefficient_cases": 69,
+      "exact_target_pattern_checks": 43125,
+      "exact_profile_comparisons": 452709,
+      "controls": "36 and48 triples, exact independently reconstructed physical identities.",
+      "full_hull_30_second_outcomes": {
+        "UNSAT_observed": 3,
+        "unfinished": 17
+      },
+      "scope": "Necessary cuts plus a stated full-hull submodel. No improved tile. Solver negatives are unverified."
+    },
+    "coefficient_catalogue": {
+      "cases": 64043,
+      "nonzero_rank_counts": {
+        "1": 1,
+        "2": 5,
+        "3": 115,
+        "4": 63922
+      },
+      "real_classes": 484,
+      "gauged_row_system_trials": 56775983,
+      "catalogue": "small_rank_coefficient_full.json",
+      "independent_audit": "small_rank_coefficient_full_audit.json",
+      "previous_coefficient_cases_checked": 753,
+      "scope": "Complete coefficient overapproximation for independent at-most-four root/zero columns and nonzero Boolean targets; no stabilizer realizability or tile claim.",
+      "additional_independent_audit": "small_rank_direct_audit.json; exhaustive one-, two-, and three-row systems recover all121 lower-rank classes."
+    },
+    "coefficient_hull_closure": {
+      "n8_k3": {
+        "excluded": 44307,
+        "survived": 19736,
+        "separating_equations": 175995,
+        "exact_gaussian_rank_checks": 20031
+      },
+      "n9_k3": {
+        "excluded": 44308,
+        "survived": 19735,
+        "separating_equations": 175996,
+        "exact_gaussian_rank_checks": 20030
+      },
+      "additional_odd_denominator_two_support_exclusions": 4928,
+      "audit_files": [
+        "coefficient_hull_filter_n8_k3_audit.json",
+        "coefficient_hull_filter_n9_k3_audit.json",
+        "catalogue_support_filters_audit.json"
+      ],
+      "scope": "Necessary conditions for full-affine-hull targets; minimal decompositions suffice because lower ranks are included in the catalogue.",
+      "n8_k2": {
+        "excluded": 44308,
+        "survived": 19735,
+        "audit": "coefficient_hull_filter_n8_k2_audit.json",
+        "method": "Exact equality to independently audited n9,k3 output with the same degree gap."
+      },
+      "cases_outside_all_older_lists": 14430
+    },
+    "hyperplane_reduction": "Any 49-triple target on eight vertices has full parity-space affine hull. On nine vertices any proper-hull 49-triple target fixes one physical coordinate to zero and hence is an eight-vertex target. Exact hyperplane enumeration independently audited.",
+    "new_catalogue_probes": {
+      "n8_initial": {
+        "cases": 240,
+        "status_counts": {
+          "UNSAT_observed": 223,
+          "unfinished": 17
+        },
+        "report": "batch_complex_fixed_n8_k3_e49_seed18_gparity_gdegree_gcover_fhull_hpatterns_new_catalogue_probes_n8_k3_seed20261001.json",
+        "seconds": 3,
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          }
+        ]
+      },
+      "n8_retry": {
+        "cases": 17,
+        "status_counts": {
+          "unfinished": 12,
+          "UNSAT_observed": 5
+        },
+        "report": "batch_complex_fixed_n8_k3_e49_seed20_retry_gparity_gdegree_gcover_fhull_hpatterns.json",
+        "seconds": 20,
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          }
+        ]
+      },
+      "n9_initial": {
+        "cases": 240,
+        "status_counts": {
+          "UNSAT_observed": 158,
+          "unfinished": 82
+        },
+        "report": "batch_complex_fixed_n9_k3_e49_seed19_gparity_gdegree_gcover_fhull_hpatterns_new_catalogue_probes_n9_k3_seed20261002.json",
+        "seconds": 5,
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "denominator": 3
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 3
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                6
+              ]
+            ],
+            "denominator": 5
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 6
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            "denominator": 10
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                6,
+                2
+              ]
+            ],
+            "denominator": 5
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            "denominator": 5
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                8,
+                6
+              ]
+            ],
+            "denominator": 10
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                8
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                8,
+                4
+              ]
+            ],
+            "denominator": 5
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                5,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            "denominator": 10
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                12,
+                6
+              ]
+            ],
+            "denominator": 20
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                2
+              ]
+            ],
+            "denominator": 4
+          }
+        ]
+      },
+      "n8_graph_initial": {
+        "cases": 120,
+        "status_counts": {
+          "UNSAT_observed": 105,
+          "unfinished": 15
+        },
+        "report": "batch_complex_fixed_n8_k2_e22_seed21_gparity_gdegree_gcover_fhull_hpatterns_new_catalogue_probes_n8_k2_seed20261003.json",
+        "seconds": 3,
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "denominator": 2
+          }
+        ]
+      },
+      "scope": "No improved tile. The initial selector omitted43 older extended-denominator cases, producing five repeated choices per sample; corrected novelty is235,235,115. Negative solver outputs have no independent UNSAT certificate."
+    },
+    "row_relation_probes": {
+      "22": {
+        "report": "batch_complex_fixed_n8_k3_e49_seed22_retry_gparity_gdegree_gcover_fhull_hpatterns_rowrel.json",
+        "cases": 12,
+        "status_counts": {
+          "unfinished": 11,
+          "UNSAT_observed": 1
+        },
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          }
+        ]
+      },
+      "23": {
+        "report": "batch_complex_fixed_n9_k3_e49_seed23_retry_gparity_gdegree_gcover_fhull_hpatterns_rowrel.json",
+        "cases": 82,
+        "status_counts": {
+          "unfinished": 46,
+          "UNSAT_observed": 36
+        },
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            "denominator": 10
+          }
+        ]
+      },
+      "24": {
+        "report": "batch_complex_fixed_n8_k2_e22_seed24_retry_gparity_gdegree_gcover_fhull_hpatterns_rowrel.json",
+        "cases": 15,
+        "status_counts": {
+          "unfinished": 11,
+          "UNSAT_observed": 4
+        },
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "denominator": 2
+          }
+        ]
+      }
+    },
+    "diagram_probes": {
+      "26": {
+        "report": "batch_complex_fixed_n8_k3_e49_seed26_retry_gparity_gdegree_gcover_fhull_hpatterns_rowrel_bdd.json",
+        "cases": 11,
+        "status_counts": {
+          "unfinished": 11
+        },
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          }
+        ]
+      },
+      "27": {
+        "report": "batch_complex_fixed_n9_k3_e49_seed27_retry_gparity_gdegree_gcover_fhull_hpatterns_rowrel_bdd.json",
+        "cases": 46,
+        "status_counts": {
+          "unfinished": 43,
+          "UNSAT_observed": 3
+        },
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 1
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            "denominator": 10
+          }
+        ]
+      },
+      "28": {
+        "report": "batch_complex_fixed_n8_k2_e22_seed28_retry_gparity_gdegree_gcover_fhull_hpatterns_rowrel_bdd.json",
+        "cases": 11,
+        "status_counts": {
+          "unfinished": 11
+        },
+        "unresolved": [
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "denominator": 2
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "denominator": 4
+          },
+          {
+            "coefficients": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "denominator": 2
+          }
+        ]
+      }
+    },
+    "row_relations": {
+      "source": "gaussian_row_relations.py",
+      "audit": "gaussian_row_relations_audit.json",
+      "coefficient_cases": 878,
+      "exact_amplitude_rows": 46059,
+      "phase_equations": 26840,
+      "affine_product_values": 149796,
+      "fixed_complex_models": 240,
+      "method": "Exact support equality/complementarity, quadratic phase relations on equal supports, and pointwise supported-phase XOR relations."
+    },
+    "amplitude_diagrams": {
+      "source": "amplitude_decision_diagram.py",
+      "audit": "amplitude_diagrams_audit.json",
+      "cases": 60,
+      "exact_truth_assignments": 737280,
+      "exact_cnf_gate_assignments": 2880,
+      "scope": "Equivalent encoding; controls36/48 independently verified. No new target restriction."
+    },
+    "overlapping_corrections": {
+      "report": "batch_overlapping_corrections_n8-11_seed25.json",
+      "audit": "overlapping_corrections_audit.json",
+      "coefficient_classes": 6,
+      "exact_ternary_systems": 3848,
+      "residual_cnf_comparisons": 2304,
+      "cases": 48,
+      "status_counts": {
+        "UNSAT_observed": 37,
+        "unfinished": 11
+      },
+      "scope": "Fixed small two-term core plus two arbitrary overlapping corrections; original core edges may be removed. No witness; unchecked solver negatives."
+    },
+    "pair_geometry_embeddings": {
+      "report": "batch_pair_geometry_first.json",
+      "source": "pair_geometry_embedding.py",
+      "controls": "pair_geometry_controls_audit.json",
+      "independent_sparse_verifier": "audit_sparse_tile.py",
+      "cases": 51,
+      "graph_geometries": 19,
+      "triple_geometries": 32,
+      "status_counts": {
+        "MILP_infeasible_observed": 51
+      },
+      "scope": "All intersecting affine support geometries in the stated bounds for real unit-coefficient correction pairs to the fixed core, with variable physical-coordinate multiplicities and joint quadratic phases. No witness. MILP negatives not certified."
+    },
+    "parity_block_domains": {
+      "report": "parity_block_domains_n10_k3.json",
+      "source": "parity_block_domains.py",
+      "n": 10,
+      "weight": 3,
+      "logical_dimension": 8,
+      "profiles_with_automatic_full_hull": [
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "total_triples": [
+        56,
+        56,
+        60,
+        64,
+        64,
+        56
+      ],
+      "max_hyperplane_triples": [
+        42,
+        40,
+        44,
+        46,
+        46,
+        42
+      ],
+      "scope": "Six specified physical parity domains and a selected Gaussian coefficient family. No improved tile. Negative solver observations are unverified.",
+      "search_model": "Implemented optional two-block affine embedding with separate logical and physical edge indices, arbitrary complex affine supports/quadratic phases, and generic witness pinning.",
+      "search_audit": "parity_block_search_audit.json",
+      "audited_complex_vectors": 96,
+      "audited_logical_amplitudes": 24576,
+      "capacity_bounds": "parity_domain_capacity_bounds_n10_k3.json",
+      "capacity_audit": "parity_domain_bounds_audit.json",
+      "codimension_two_maxima": [
+        35,
+        28,
+        31,
+        31,
+        31,
+        30
+      ],
+      "exact_codimension_two_cosets": 259080,
+      "anchor": "Missing-cross-triple pigeonhole argument fixes first-pair neighbor counts 5,5,4,3,3,2 at target49.",
+      "first_batch": "batch_parity_domains_seed30.json",
+      "first_batch_coefficients": 288,
+      "first_batch_cases": 1728,
+      "first_batch_status": "completed",
+      "first_batch_latest_counts": {
+        "unfinished": 602,
+        "UNSAT_observed": 1126
+      },
+      "first_batch_audit": "audit_batch_parity_domains_seed30.json",
+      "symmetry_source": "parity_domain_symmetry.py",
+      "symmetry_audit": "parity_domain_symmetry_audit.json",
+      "symmetry_exact_assignments": 3424,
+      "symmetry_exhaustive_small_orbits": 1024,
+      "real_ray_reduction": "For real coefficients, Re+Im maps i^(2q+ell) to (-1)^q on the same support and fixes the real target. Exact equivalent search, not an extra restriction.",
+      "real_ray_reduction_audit": "real_ray_reduction_audit.json",
+      "real_ray_reduction_rows": 123750,
+      "retry_batch": "batch_parity_domains_seed31.json",
+      "retry_cases": 602,
+      "retry_seconds": 10,
+      "retry_status": "completed",
+      "retry_completed_at_checkpoint": 602,
+      "retry_counts_at_checkpoint": {
+        "UNSAT_observed": 320,
+        "unfinished": 282
+      },
+      "retry_scope": "Unfinished first-batch cases with actual-domain affine capacities, guaranteed block-link anchor, anchor-preserving transposition lex constraints, and real representatives for real coefficients.",
+      "batch_auditor": "audit_parity_domain_batch.py",
+      "retry_audit": "audit_batch_parity_domains_seed31.json",
+      "unresolved_after_structural_argument": 260,
+      "unresolved_file": "parity_domain_unresolved_after_paired_proof.json",
+      "exact_all_dimension_capacities": "parity_domain_capacity_exact.json",
+      "exact_capacity_audit": "parity_domain_capacity_exact_audit.json",
+      "affine_flats_per_domain": 7866259,
+      "independently_checked_intersections": 47197554,
+      "exact_dimension4_capacity": 12,
+      "exact_dimension5_capacity": 20,
+      "unresolved_after_structural_arguments": 207
+    },
+    "three_support_layer_obstruction": {
+      "certificate": "three_support_layer_obstruction.json",
+      "selected_coefficient_classes": 51,
+      "selected_domain_cases": 306,
+      "first_batch_timeouts_resolved": 82,
+      "retry_timeouts_resolved": 22,
+      "additional_full_catalogue_classes_after_previous_filters": 1346,
+      "scope": "Three odd Gaussian coefficient residues with odd denominator in the six specified parity domains. An exact structural obstruction, not an unrestricted rank-four exclusion or an improved tile.",
+      "proof": "Odd denominator and exactly three odd Gaussian residues give a three-affine-support XOR. Degree>=5 forces one support of size<=8; any other support of dimension>=6 yields a five-flat with>=12 uncancelled off-layer points. The remaining supports each contain at most20 triples, hence at most48 target edges."
+    },
+    "parity_block_support_xor": {
+      "source": "sat_parity_block_xor.py",
+      "report": "batch_parity_block_xor_seed32.json",
+      "audit": "parity_block_xor_batch_audit.json",
+      "cases": 6,
+      "status_counts": {
+        "unfinished": 6
+      },
+      "seconds": 30,
+      "control": "28 triples, exactly checked ordinary four-term identity",
+      "scope": "Exactly four affine support indicators in six domains, with small-support degree constraint, exact capacity cuts, anchor and vertex symmetries. A parity candidate alone is not a rank witness. No candidate found.",
+      "later_resolution": "All six former seed32 timeouts are now resolved by the exact four-support cubic-moment/capacity proof in Note6f and triple_low_valuation_obstruction.json. Original solver outputs remain timeouts."
+    },
+    "additional_functional_degree_probe": {
+      "report": "gaussian_functional_degree_comparison.json",
+      "coefficient_cases": 288,
+      "additional_forbidden_profiles": 0,
+      "scope": "All odd-A integer functionals A Re+B Im modulo2^(v2(D)+1), compared exactly to existing three degree functionals. No model change needed."
+    },
+    "paired_parity_domains": {
+      "cached_engine": "fixed_b_parity_code.py",
+      "cache_audit": "fixed_b_parity_code_audit.json",
+      "audited_support_pairs": 360,
+      "audited_lifts": 1241,
+      "initial_search": "paired_parity_domains_first.json",
+      "initial_pairs": 6938,
+      "initial_maximum": 20,
+      "complete_search": "paired_parity_domains_sixflat_orbits.json",
+      "support_orbits": "parity_block_sixflat_orbits.json",
+      "orbit_audit": "sixflat_orbits_audit.json",
+      "sixflat_orbits_by_profile": [
+        109,
+        164,
+        142,
+        147,
+        109,
+        78
+      ],
+      "eligible_B_orbits": 7,
+      "eligible_A_B_pairs": 17,
+      "independent_union_capacity_checks": 5440680,
+      "independent_codewords_checked": 384,
+      "complete_audit": "paired_parity_domains_audit.json",
+      "result": "Paired-quadratic parity model e=A*u+B*v cannot reach49 triples in any of the six domains.",
+      "dimension_proof": "Degree>=5 forces dimA<=5. If dimB>=7, every point outsideA lies on a hyperplane ofB avoidingA; a layer-supported quadratic on that hyperplane has degree>=3 and must vanish. Then the target lies inA. If dimB<=5 union capacity<=40. Thus B6; A<=4 gives union<=47, so A5. Complete orbit and code audits handle A5/B6."
+    },
+    "odd_four_second_bit_obstruction": {
+      "certificate": "odd_four_second_bit_obstruction.json",
+      "catalogue_classes": 253,
+      "selected_classes": 18,
+      "additional_projection_selected_classes": 7,
+      "direct_timeouts_resolved": 35,
+      "projection_timeouts_resolved": 18,
+      "amplitude_rows_checked": 158125,
+      "scope": "D=2 mod4 and all Gaussian residues a+b odd; additionally odd real/diagonal numerators mapped by Re to at most four odd real rays. Six specified domains only.",
+      "proof": "Support XOR zero yields paired supports or a pairing with affine symmetric difference K. Full hull8 forces nonpaired supports to dimension>=6, so the second-bit target polynomial has degree<=4, contradiction. Paired supports are excluded by the complete paired-quadratic certificate. Zero projected rays are handled separately for one,two,three remaining supports."
+    },
+    "half_integer_parity": {
+      "engine": "sat_half_integer_parity.py",
+      "phase_engine": "half_integer_phases.py",
+      "phase_audit": "half_integer_phases_audit.json",
+      "structure_certificate": "half_integer_structure.json",
+      "batch_audit": "half_integer_batches_audit.json",
+      "seed35": "six small-core cases DRAT-verified UNSAT; six large-core timeouts",
+      "seed36": "all six core6 cases and three core7 cases DRAT-verified UNSAT; core7 blocks5,6,7 timeouts",
+      "seed37": "core7 block5 DRAT-verified UNSAT; blocks6,7 timeout at300seconds",
+      "remaining": "none in the six specified ten-vertex two-block domains",
+      "scope": "Necessary parity model for four real coefficients(1,1,2,2)/2 with arbitrary affine core/supports and quadratic activation; no improved tile.",
+      "moment_reports": [
+        "triple_correction_moments_block6.json",
+        "triple_correction_moments_block7.json",
+        "cubic_moment_pairs_block6.json",
+        "cubic_moment_pairs_block7.json",
+        "cubic_moment_core_lifts_block6.json"
+      ],
+      "moment_audits": [
+        "cubic_moments_audit_block6.json",
+        "cubic_moments_audit_block7.json",
+        "cubic_core_lifts_audit.json"
+      ],
+      "exact_new_result": "A7 with both correction supports<=3: block7 moment pairs maximum45. Block6 has21326 moment pairs reaching49; all409890 support lifts force an affine8-dimensional core. Independent enumeration and409890 explicit nine-point full-hull certificates. C>=4 excluded by single-correction moment maxima48/32. Resolves both remaining A7 cases.",
+      "seed50": "Both60sec SAT probes with the new C<=3 cut timed out; later exact moment/lift arguments supersede these timeouts."
+    },
+    "multiblock_targets": {
+      "domains": "multiblock_domains.json",
+      "audit": "multiblock_search_audit.json",
+      "targets": [
+        [
+          2,
+          2,
+          7
+        ],
+        [
+          2,
+          6,
+          3
+        ]
+      ],
+      "vertices": 11,
+      "triples_each": 49,
+      "seed38_report": "batch_multiblock_targets_seed38.json",
+      "seed38_counts": {
+        "UNSAT_observed": 538,
+        "unfinished": 38
+      },
+      "seed39_report": "batch_multiblock_targets_seed39.json",
+      "seed39_status": "completed:38 unchecked negative solver observations",
+      "sum_cut_audit": "gaussian_sum_cuts_audit.json",
+      "scope": "288 selected coefficient lists per target; arbitrary complex stabilizer supports/phases. Negative solver outputs unverified; positives require independent exact identity verification.",
+      "seed40_report": "batch_multiblock_targets_seed40.json",
+      "new_coefficient_lists": 359,
+      "seed40_counts": {
+        "UNSAT_observed": 714,
+        "unfinished": 4
+      },
+      "seed42_report": "batch_multiblock_targets_seed42.json",
+      "seed42_counts": {
+        "UNSAT_observed": 4
+      },
+      "batch_audit": "multiblock_batches_audit_38_39_40_42.json",
+      "remaining_timeouts": 0,
+      "result": "No witness among647 selected coefficient lists on each of the two complete49-triple targets. All negative solver outputs remain unverified; this is not a rank-four exclusion.",
+      "exact_resolution": "Both complete49-triple eleven-vertex targets now have rank at least5, by exact Clifford compression to excluded ten-vertex domains; this replaces prior unchecked solver negatives.",
+      "clifford_certificate": "multiblock_clifford_reductions.json"
+    },
+    "bipartite_targets": {
+      "domains": [
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "vertices": 10,
+      "weight": 2,
+      "minimum_edges": 22,
+      "engine": "sat_complex_fixed.py --anchor-bipartite-holes",
+      "domain_audit": "bipartite_domains_audit.json",
+      "hole_anchor_assignments": 2927,
+      "control": "K4,4 exact16-edge four-term identity, also with variable-cardinality Gaussian-sum guards",
+      "seed41_report": "batch_bipartite_targets_seed41.json",
+      "seed41_counts": {
+        "UNSAT_observed": 1260,
+        "unfinished": 34
+      },
+      "seed43_report": "batch_bipartite_targets_seed43.json",
+      "seed43_counts": {
+        "UNSAT_observed": 16,
+        "unfinished": 18
+      },
+      "batch_audit": "bipartite_batches_audit_41_43.json",
+      "capacity_certificate": "bipartite_capacities.json",
+      "capacity_vectors": [
+        [
+          1,
+          2,
+          4,
+          6,
+          9,
+          12,
+          16,
+          20,
+          24
+        ],
+        [
+          1,
+          2,
+          4,
+          6,
+          9,
+          12,
+          16,
+          20,
+          25
+        ]
+      ],
+      "exact_result": "Paired-quadratic and three-affine-XOR models have at most21 edges in these two domains. Odd-half real/diagonal Gaussian coefficient family also excluded; resolves6 of18 timeouts. Proof in Note6f, capacities checked by two distinct component-allocation enumerations.",
+      "remaining_cases": null,
+      "remaining_count": 0,
+      "scope": "Selected647 coefficient lists and two dense bipartite graph families. No improved tile. Solver negatives unverified except independent structural exclusions.",
+      "half_pair_certificate": "bipartite_half_integer_obstruction.json",
+      "half_pair_boundary_audit": "bipartite_boundary_derivatives_audit.json",
+      "half_pair_cases_resolved": 3,
+      "half_pair_result": "A*q XOR B XOR C has at most21 edges in both domains, with arbitrary affine supports and a quadratic onA. Complete capacity/intersection proof in Note6f; boundary one-point cases have1152 independent fourth-derivative certificates.",
+      "three_half_certificate": "bipartite_three_half_obstruction.json",
+      "three_half_cases_resolved": 5,
+      "additional_four_odd_cases_resolved": 2,
+      "three_half_result": "Three half supports with XORzero have codimension<=1 in their hullH, giving a cubic core H*v plus one affine correction. Capacities, degree, and hyperplane restriction rule out22. Audits cover94249 affine support pairs/13830 XOR-zero triples,5000 projection rows,625 direct four-odd rows.",
+      "previous_remaining_cases": "bipartite_unresolved_after_structural.json",
+      "pure_xor_certificate": "bipartite_xor_audit.json",
+      "pure_xor_result": "Both dense bipartite domains excluded at22 for an XOR of at most4 affine supports; saved CNFs and independent DRAT proofs.",
+      "denominator_filter": "bipartite_denominator_filter.json",
+      "denominator_result": "Odd and twice-odd common denominators excluded structurally;17308 of19735 full-hull coefficient classes removed.2427 higher-denominator cases remain,136 previously probed and2291 new.",
+      "higher_denominator_batch": "bipartite_batches_audit_45_48.json",
+      "higher_denominator_outcome": "4582 new probes:4579 unchecked negatives and3 timeouts initially; all3 retries unchecked negative. No witness. No timeout remains in this finite batch; negatives are not an unrestricted rank exclusion."
+    },
+    "gaussian_amplitude_sum_constraint": {
+      "engine": "gaussian_sum_cuts.py",
+      "phase_audit": "gaussian_sum_cuts_audit.json",
+      "phase_functions": 67732,
+      "guard_audit": "gaussian_sum_guards_audit.json",
+      "guard_assignments": 4368,
+      "lemma": "A Gaussian root-amplitude stabilizer ray on a d-flat has sum divisible by(1+i)^d. Therefore some term obeys support_dim+v_pi(N_j)<=v_pi(D*edge_count). Variable-cardinality model guards one disjunction per possible target size.",
+      "proof": "Norm-square Gauss-sum calculation via radical of the symmetric polar form; written in Note6f."
+    },
+    "graph_moments": {
+      "capacities": "full_graph_capacities.json",
+      "reduction": "graph_moment_reduction.json",
+      "audit": "graph_moment_targets_audit.json",
+      "result": "No>=22-edge graph on<=9 vertices is an XOR of<=4 affine supports. Exact capacity/moment reduction to4 line targets and checked DRAT proofs. Also3 prescribed plane-direction ten-vertex models excluded; no unrestricted rank-four claim.",
+      "controls": "Real integer phase solver independently audited on256 sign cases,49 phase problems/112657 assignments,1521 parameter checks and a16-edge exact K4,4 control.",
+      "phase_audit": "real_integer_phases_audit.json"
+    },
+    "new_higher_denominator_triple_batch": {
+      "report": "batch_parity_domains_seed51.json",
+      "session": null,
+      "profiles": [
+        6,
+        7
+      ],
+      "cases": 4582,
+      "family": "bipartite_high_valuation_coefficients.json",
+      "scope": "All cases completed; no witness. Negatives are not used without separate proofs. The later exact reduction and DRAT coverage resolve both domains.",
+      "status": "completed",
+      "counts": {
+        "UNSAT_observed": 4034,
+        "unfinished": 548
+      },
+      "audit": "audit_batch_parity_domains_seed51.json"
+    },
+    "triple_low_valuation_filter": {
+      "report": "triple_low_valuation_obstruction.json",
+      "scope": "All six even/odd ten-vertex triple domains, blocks3..8, threshold49. Odd or twice-odd common denominators excluded; no unrestricted rank-four bound.",
+      "four_XOR": "At least two small supports are excluded by capacity/intersection bounds, including the unique dense6-flat in block3. One small support uses cubic moments; block8 uses two eight-vertex graph slices.",
+      "cubic_plus_flat": "Cubic core H plus affine D excluded at49 by capacity, degree and single moments. Block8 uses graph cubic-plus-flat max21, audited at all71 boundary line cases.",
+      "single_correction_maxima": {
+        "3": 36,
+        "4": 24,
+        "5": 28,
+        "6": 48,
+        "7": 32,
+        "8": 56
+      },
+      "exception": "Block8 single correction reaches56; this is handled by graph slicing, never by an assumed uniform moment bound.",
+      "catalogue_excluded": 17308,
+      "catalogue_remaining": 2427,
+      "remaining_denominators": {
+        "4": 2017,
+        "8": 240,
+        "20": 170
+      },
+      "dense_six_flats_checked": 43180,
+      "unique_dense_first_profile": true,
+      "odd7_four_flats_checked": 2604,
+      "graph_boundary_line_pairs": 8128,
+      "graph_boundary_cases": 71
+    },
+    "higher_denominator_triple_completion": {
+      "seed52": {
+        "cases": 124,
+        "counts": {
+          "UNSAT_observed": 104,
+          "unfinished": 20
+        },
+        "audit": "audit_batch_parity_domains_seed52.json"
+      },
+      "real_projection": {
+        "source": "gaussian_real_projection_filter.json",
+        "audit": "gaussian_real_projection_audit.json",
+        "removed_classes": 20,
+        "remaining_classes": 2407
+      },
+      "support_marginals": {
+        "report": "support_marginal_filter_triple_higher_denominator_remaining.json",
+        "audit": "audit_support_marginal_filter_triple_higher_denominator_remaining.json",
+        "removed_classes": 2367,
+        "remaining_classes": 40,
+        "clipped_profiles_audited": 3119472,
+        "explicit_degree_separators": 5036637,
+        "marginal_constraints": 16859,
+        "exact_profile_domain_cases": 31584654
+      },
+      "seed53": {
+        "cases": 74,
+        "counts": {
+          "UNSAT_observed": 22,
+          "unfinished": 52
+        },
+        "audit": "audit_batch_parity_domains_seed53.json"
+      },
+      "relative_support_closure": {
+        "report": "relative_support_profiles.json",
+        "audit": "audit_relative_support_profiles.json",
+        "profiles_before": 778,
+        "relative_degree_removed": 188,
+        "dependent_profiles_removed": 408,
+        "remaining_profiles": 182,
+        "remaining_classes": 17,
+        "explicit_separators": 2856,
+        "rank_at_most_three_coverage": {
+          "full_hull": 87,
+          "low_denominator": 34
+        }
+      },
+      "profile_sat": {
+        "report": "batch_relative_profiles_seed54.json",
+        "audit": "audit_batch_relative_profiles_seed54.json",
+        "counts": {
+          "UNSAT_observed": 140,
+          "unfinished": 8
+        },
+        "control": "relative_profile_control32.log"
+      },
+      "cubic_reduction": {
+        "report": "profile_cubic_reduction.json",
+        "removed_profiles": 96,
+        "remaining_profiles": 86,
+        "remaining_classes": 11,
+        "exact_row_checks": 1536,
+        "timeouts_resolved": 8
+      },
+      "certified_final_cases": {
+        "report": "certified_relative_profiles_seed55.json",
+        "audit": "audit_certified_relative_profiles_seed55.json",
+        "profiles": 86,
+        "DRAT_verified": 86,
+        "retained_compressed_bytes": 288264241
+      },
+      "proved_result": "Every triple system with at least49 edges lying in the ten-vertex even/odd parity domain with block sizes(6,4) or(7,3) has exact stabilizer rank at least5. Proof uses complete coefficient coverage, exact structural reductions, and86 independently checked DRAT refutations. This is a restricted exclusion, not an improved tile.",
+      "positive_control": "32 triples,4 terms,full affine hull8; all1024 amplitudes independently checked, retained by new profile and relative-row constraints."
+    },
+    "expanded_triple_domains": {
+      "profiles": "expanded_triple_profiles.json",
+      "profile_audit": "audit_expanded_triple_profiles.json",
+      "profiles_by_block": {
+        "3": 58,
+        "4": 19,
+        "5": 39,
+        "8": 35
+      },
+      "coefficient_classes": 15,
+      "block3_profiles_reconsidered": 2062768,
+      "seed56": "151 unchecked negative outputs; no witness",
+      "certificates": "certified_expanded_profiles_seed57.json",
+      "audit": "audit_certified_expanded_profiles_seed57.json",
+      "DRAT_verified": 151,
+      "retained_compressed_bytes": 280160932,
+      "result": "Together with the earlier (6,4)/(7,3) proof, every triple system with at least49 edges contained in any ten-vertex even/odd domain with first block size3..8 has rank at least5."
+    },
+    "full_odd10_search": {
+      "capacities": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        20,
+        35,
+        56,
+        84,
+        120
+      ],
+      "capacity_audit": "audit_full_hull10_capacities.json",
+      "affine_flats_per_enumeration": 221472147,
+      "positive_control": "full_hull10_control32.json; full-target-hull9,32edges,4terms,independent exact1024-coordinate audit",
+      "seed58": {
+        "cases": 288,
+        "unchecked_negatives": 53,
+        "timeouts": 235,
+        "audit": "audit_batch_full_hull10_seed58.json"
+      },
+      "three_support_filter": "full_hull10_three_support_filter.json resolves47 timeouts exactly",
+      "seed59": {
+        "cases": 188,
+        "unchecked_negatives": 11,
+        "timeouts": 177,
+        "audit": "audit_batch_full_hull10_seed59.json"
+      },
+      "seed60": "full-hull four-support XOR model timed out at120sec; no candidate",
+      "seed61": "all four (5,5,4,d) boundary XOR profiles timed out at120sec; superseded by exact moment obstruction",
+      "overlapping_clique_targets": "overlapping_clique_targets.json:50edges/n9 and62edges/n10,3numerical probes each,no exact hit",
+      "no_improved_tile": true
+    },
+    "full_odd10_four_xor": {
+      "boundary_audit": "full_hull10_xor_boundary_audit.json",
+      "dense_six_flats_per_enumeration": 6304280,
+      "dense_six_flats": 120,
+      "boundary_patterns": [
+        [
+          5,
+          5,
+          4,
+          0
+        ],
+        [
+          5,
+          5,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4,
+          3
+        ]
+      ],
+      "moment_audit": "audit_small_flat_moments_full10.json",
+      "moment_sources": [
+        "small_flat_moments_full10.cpp",
+        "small_flat_moments_full10_types.cpp"
+      ],
+      "small_flats_by_dimension": [
+        512,
+        130816,
+        5559680,
+        50434240
+      ],
+      "decomposable_fourth_cubic_maxima": [
+        10,
+        12,
+        14,
+        16
+      ],
+      "independent_tensor_challenges": 32768,
+      "scalar_residue_checks": 160000,
+      "proved_result": "No>=49-triple system on<=10vertices is XOR of<=4 affine supports. Therefore no four-term root-amplitude stabilizer identity with odd common integer denominator. Does not exclude even denominators or unrestricted rank4.",
+      "seed59_timeouts_resolved": 13,
+      "seed59_even_denominator_timeouts_remaining": 164
+    },
+    "full_odd10_cubic_plus_flat": {
+      "audit": "audit_small_flat_cubic_core_full10.json",
+      "independent_sources": [
+        "small_flat_cubic_core_full10.cpp",
+        "small_flat_cubic_core_full10_rref.cpp"
+      ],
+      "core_hull_histograms_by_small_dimension": [
+        {
+          "8": 10
+        },
+        {
+          "8": 6735,
+          "9": 4210
+        },
+        {
+          "8": 335215,
+          "9": 1233910
+        },
+        {
+          "8": 3225600,
+          "9": 13384000
+        }
+      ],
+      "result": "No>=49-triple indicator in the odd ten-bit domain has form1_H*v XOR1_D with v cubic on affineH and D affine. Small-core case bounded47; large cores reduce to exact moments and affine-hull obstruction."
+    },
+    "full_odd10_profiles": {
+      "table": "full_hull10_support_profiles.json",
+      "audit": "audit_full_hull10_support_profiles.json",
+      "coefficient_cases": 164,
+      "exact_profiles_checked": 1640000,
+      "relative_profiles_replayed": 19363,
+      "polynomial_separators": 356012,
+      "affine_separators": 1492,
+      "initial_remaining_classes": 74,
+      "initial_remaining_profiles": 2711,
+      "first_cubic_reduction": "full_hull10_cubic_reduction.json",
+      "cubic_removed": 1239,
+      "remaining_classes_after_first_cubic": 50,
+      "remaining_profiles_after_first_cubic": 1472,
+      "first_cubic_truth_checks": 29024,
+      "seed62": {
+        "cases": 50,
+        "unchecked_negatives": 2,
+        "timeouts": 48,
+        "audit": "audit_batch_full_hull10_profiles_seed62.json"
+      },
+      "extra_cubic": "full_hull10_extra_cubic.json",
+      "extra_cubic_removed": 179,
+      "extra_cubic_truth_checks": 3023,
+      "structural_table": "full_hull10_structural_profiles.json",
+      "three_flat_hull_removed": 34,
+      "odd_denominator_column_reductions_removed": 20,
+      "odd_reduction_direct_Gaussian_checks": 272,
+      "remaining_classes": 32,
+      "remaining_profiles": 1239,
+      "remaining_dependent_profiles": 0,
+      "coefficient_permutation_orbits": 639,
+      "seed63": {
+        "report": "batch_full_hull10_pinned_seed63.json",
+        "audit": "audit_batch_full_hull10_pinned_seed63.json",
+        "status": "completed",
+        "cases": 639,
+        "seconds_per_case": 2,
+        "workers": 2,
+        "unchecked_negatives": 14,
+        "timeouts": 625,
+        "session": null,
+        "engine": "sat_complex_full_hull10_pinned.py",
+        "control": "full_hull10_pinned_control32.log",
+        "positive_tile_audits": []
+      }
+    },
+    "full_odd10_rank3": {
+      "certificate": "full_hull10_rank3_exclusion.json",
+      "profile_table": "full_hull10_rank3_profiles.json",
+      "audit": "audit_full_hull10_rank3_profiles.json",
+      "coefficient_classes": 121,
+      "closure_excluded": 87,
+      "odd_denominator_excluded": 18,
+      "remaining_classes": 16,
+      "cubic_profiles_excluded": 250,
+      "three_flat_hull_profiles_excluded": 10,
+      "direct_cubic_row_checks": 10867,
+      "proved_result": "Any>=49-triple target spanning the full nine-dimensional odd ten-bit domain has rank>=4. Does not exclude rank4.",
+      "real_projection_justification": "Induct on minimal rank1..3 to permit taking real parts of real-coefficient representations. For rank4 real coefficient cases a vanished real part would give rank<=3, now excluded. This resolves the zero-real-part caveat for the earlier real-ray profile restrictions."
+    },
+    "tripartite_graph_targets": {
+      "report": "tripartite_graph_targets.json",
+      "audit": "audit_tripartite_graph_targets.json",
+      "parts": [
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          2,
+          5
+        ],
+        [
+          2,
+          4,
+          4
+        ]
+      ],
+      "edges": [
+        27,
+        26,
+        24,
+        32
+      ],
+      "rank_target": 4,
+      "probes": 12,
+      "status": "completed, no exact witness",
+      "best_numerical_residuals": {
+        "3,3,3": 0.5590169943749477,
+        "2,3,4": 0.5468440925332015,
+        "2,2,5": 0.49843505093442136,
+        "2,4,4": 0.6327642728536431
+      },
+      "scope": "Four specified complete tripartite graphs; no bipartite gamma(3,b) or (7,2) work. Numerical misses are not rank exclusions."
+    },
+    "full_odd10_complete_catalogue": {
+      "hull_filter": "coefficient_hull_filter_n10_k3.json",
+      "hull_audit": "coefficient_hull_filter_n10_k3_audit.json",
+      "catalogue_classes": 64043,
+      "full_hull_survivors": 19735,
+      "initial_denominator_reductions": "Odd D excluded by four-XOR; D=2 mod4 with zero odd residues reduces to four affine subflats, with three odd residues to cubic-plus-flat. Rank<=3 excluded independently.",
+      "profile_table": "full_hull10_catalogue_profiles.json",
+      "profile_audit": "audit_full_hull10_catalogue_profiles.json",
+      "profile_cases": 4682,
+      "profile_tuples_checked": 46820000,
+      "initial_surviving_classes": 35,
+      "initial_surviving_profiles": 864,
+      "new_profile_search": {
+        "report": "batch_full_hull10_new_profiles_seed67.json",
+        "audit": "audit_batch_full_hull10_new_profiles_seed67.json",
+        "cases": 44,
+        "classes": 12,
+        "seconds": 15,
+        "timeouts": 37,
+        "unchecked_negatives": 7,
+        "witnesses": 0,
+        "status": "completed"
+      },
+      "subsequent_reductions": {
+        "second_bit": "full_hull10_second_bit_reduction.json",
+        "paired_identities": "full_hull10_paired_profile_reduction.json",
+        "high_core": "full_hull10_high_core_profiles.json",
+        "large_correction": "full_hull10_large_correction_profiles.json",
+        "audit": "audit_full_hull10_new_reductions.json",
+        "profile_counts": [
+          864,
+          625,
+          578,
+          513,
+          435
+        ],
+        "remaining_classes": 26,
+        "additional_row_checks": 3462
+      },
+      "current_table": "full_hull10_affine_background_profiles.json",
+      "remaining_profiles": 0,
+      "scope": "Complete rank<=4 exclusion for>=49 triple targets of full affine hull9 in odd ten bits. Smaller target hulls and more vertices are outside this conclusion. No improved tile.",
+      "remaining_classes": 0,
+      "final_certificate": "full_hull10_final_exclusion.json"
+    },
+    "full_odd10_paired_quadratics": {
+      "status": "proved Boolean-model exclusion at49 edges",
+      "audit": "audit_full10_paired_codes.json",
+      "orbits": "full10_dense_six_orbits.json",
+      "six_flat_orbits": 3,
+      "six_flat_triple_counts": [
+        30,
+        31,
+        35
+      ],
+      "six_flats_audited": 6304280,
+      "five_flats_per_orbit": 52955952,
+      "eligible_pairs": 49809,
+      "independent_codewords": 350446,
+      "maximum_code_dimension": 5,
+      "largest_eligible_pair_output": 20,
+      "coverage": "Independent normal-space and primal point-set enumerations; intrinsic row-kernel audit of every eligible pair. Dimension-reduction proof in Note6f. Applies also to lower target hulls in this domain."
+    },
+    "full_odd10_high_quadratic_core": {
+      "certificate": "full10_high_quadratic_core.json",
+      "proved_result": "A quadratic supported on an affine eight- or nine-flat plus two affine corrections cannot give49 triples. A seven-flat core is also excluded if a nonempty correction has dimension>=4.",
+      "quadratic_off_layer_lower_bounds": {
+        "dimension9": 72,
+        "dimension8_nondense": 29,
+        "dimension8_odd9": 19
+      },
+      "note": "Exact moment bounds plus quadratic normal-form weights; odd-nine triple restriction rank36 and minimum-distance argument are in Note6f."
+    },
+    "full_odd10_moment_search": {
+      "report": "batch_full_hull10_moments_seed68.json",
+      "model": "sat_complex_full_hull10_moments.py",
+      "helper": "full10_moment_constraints.py",
+      "model_audit": "audit_full10_moment_constraints.json",
+      "cases": 69,
+      "seconds_per_case": 15,
+      "workers": 2,
+      "seed": 68,
+      "completed_at_checkpoint": 69,
+      "counts_at_checkpoint": {
+        "unfinished": 52,
+        "UNSAT_observed": 17
+      },
+      "session": null,
+      "status": "completed; no witness",
+      "controls": [
+        40,
+        16
+      ],
+      "direct_moment_checks": 106920,
+      "scalar_checks": 331776,
+      "scope": "New cubic/quartic moment equations strengthen the remaining two-odd-residue cases with core dimensions6/7; positives require independent exact vector reconstruction, negatives remain unchecked without proofs.",
+      "audit": "audit_batch_full_hull10_moments_seed68.json"
+    },
+    "full_odd10_low_core": {
+      "certificate": "audit_full10_low_core.json",
+      "enumeration": "full10_dense_five_off.json",
+      "profiles": "full_hull10_low_core_profiles.json",
+      "profile_audit": "audit_full_hull10_low_profiles.json",
+      "proved_result": "No>=49-triple target of full affine hull9 in odd ten bits can be an arbitrary Boolean function on a flat H of dimension<=5, XOR two affine-flat indicators. Full hull hypothesis is essential.",
+      "dual_and_primal_five_flats_each": 52955952,
+      "capacity20_flats": 2730,
+      "off_layer_three_flats_per_support": 620,
+      "independent_subflat_checks": 1692600,
+      "maximum_off_layer_points_in_three_flat": 6,
+      "profiles_removed": 251,
+      "all_row_degree_checks": 5881,
+      "outside_row_checks": 1459,
+      "remaining_classes": 22,
+      "remaining_profiles": 184
+    },
+    "full_odd10_seven_core": {
+      "audit": "audit_full10_seven_core_pairs.json",
+      "core_capacities": [
+        56,
+        46,
+        44,
+        42,
+        42
+      ],
+      "all_affine_seven_flats": 173740,
+      "dense_orbit_counts": [
+        45,
+        840,
+        1260,
+        360,
+        360
+      ],
+      "small_affine_flats_by_dimension": [
+        512,
+        130816,
+        5559680,
+        50434240
+      ],
+      "parity_maxima": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "scope": "A seven-flat quadratic core plus any two affine corrections is excluded at49 triples in odd ten bits; combine small-correction enumeration with prior large-correction moment bound."
+    },
+    "full_odd10_explicit_moment_targets": {
+      "target_audit": "audit_full10_moment_target_coverage.json",
+      "offset_audit": "audit_full10_moment_targets.json",
+      "targets": 54,
+      "correction_variants": 102,
+      "numerical_probes": 61,
+      "numerical_hits": 0,
+      "fixed_models": 94,
+      "DRAT_verified": 94,
+      "proof_audit": "audit_certified_full10_fixed_moment_targets.json"
+    },
+    "full_odd10_ungated_phases": {
+      "table": "full_hull10_ungated_phase_profiles.json",
+      "audit": "audit_full10_ungated_phase_profiles.json",
+      "removed_profiles": 42,
+      "independent_assignment_checks": 13822,
+      "remaining_profiles": 142,
+      "remaining_classes": 16
+    },
+    "full_odd10_two_odd_completion": {
+      "table": "full_hull10_two_odd_completed_profiles.json",
+      "audit": "audit_full10_two_odd_completion.json",
+      "removed_profiles": 95,
+      "seven_core": 19,
+      "large_correction": 48,
+      "fixed_moment": 28,
+      "remaining_profiles": 47,
+      "remaining_classes": 11
+    },
+    "full_odd10_single_moment_flat": {
+      "table": "full_hull10_single_moment_reduction.json",
+      "generator": "full_hull10_single_moment_flat.py",
+      "audit": "audit_full10_single_moment_flat.py",
+      "identities": 20,
+      "independent_assignment_checks": 4935,
+      "empty_target_profiles": 9,
+      "fourth_moment_rejections": 45,
+      "fixed_profiles": 11,
+      "fixed_cases": 389,
+      "unconstrained_profiles": 27,
+      "remaining_profiles": 38,
+      "remaining_classes": 7
+    },
+    "full_odd10_fixed_intersections": {
+      "report": "batch_full10_fixed_intersections_seed74.json",
+      "engine": "sat_complex_full_hull10_fixed_intersection.py",
+      "status": "completed;all389 models DRAT-verified;no witness",
+      "cases": 389,
+      "seconds": 10,
+      "seed": 74,
+      "proof_seed": 75,
+      "workers": 2,
+      "completed_at_checkpoint": 389,
+      "counts_at_checkpoint": {
+        "DRAT_verified": 389
+      },
+      "session": null,
+      "control": "full10_fixed_intersection_control40.log",
+      "scope": "Specified new denominator4 fixed target/intersection models. No witness so far. DRAT archives retained for certified refutations; no unrestricted exclusion.",
+      "audit": "audit_batch_full10_fixed_intersections_seed74.json",
+      "proof_archived_compressed_bytes": 1494670943
+    },
+    "full_odd10_quadratic_arbitrary_patch": {
+      "certificate": "audit_full10_quadratic_arbitrary_patch.json",
+      "support_pairs": 49809,
+      "independent_ambient_layer_row_checks": 1662333,
+      "six_core_pair_maxima": [
+        20,
+        20,
+        20
+      ],
+      "extension": "Any core dimension>=7 is handled by a hyperplane disjoint from the patch:dimension>=6 forbids a nonzero layer-supported quadratic. Cores<=5 have union capacity<=40. Thus any-dimensional quadratic core plus arbitrary Boolean patch of dimension<=5 cannot give49 triples in odd ten bits."
+    },
+    "full_odd10_affine_background": {
+      "profiles": "full_hull10_affine_background_profiles.json",
+      "audit": "audit_full10_affine_background.json",
+      "removed_profiles": 23,
+      "independent_assignment_checks": 4608,
+      "proved_model": "e=1_A+1_B*q+f_C,dimA>=6,dimB<=7,dimC<=5,qquadratic,f_C arbitrary onC,excluded at49 triples. Off B union C forcesA contained inB union C;absorb background into quadratic and small patch using affine containment or complementary hyperplanes."
+    },
+    "full_odd10_final_exclusion": {
+      "certificate": "full_hull10_final_exclusion.json",
+      "sealing_script": "full_hull10_final_exclusion.py",
+      "status": "verified",
+      "coefficient_catalogue_classes": 64043,
+      "full_hull_classes": 19735,
+      "complete_profile_cases": 4682,
+      "profile_counts": [
+        864,
+        625,
+        578,
+        513,
+        435,
+        184,
+        142,
+        47,
+        38,
+        36,
+        34,
+        23,
+        0
+      ],
+      "new_DRAT_refutations": 483,
+      "audit_reports": 21,
+      "proved_theorem": "Every nonempty unsigned triple-layer indicator on ten physical bits with at least49 edges and full affine hull equal to the nine-dimensional odd-parity space has exact stabilizer rank at least5.",
+      "scope_limits": "The full target affine hull hypothesis is essential to this certificate chain. This does not exclude all ten-vertex targets of smaller hull, targets with more vertices, or graph tiles. It does not produce an improved tile and does not complete Project2."
+    },
+    "arbitrary_embedding_quadric_cap": {
+      "status": "verified",
+      "audit": "audit_arbitrary_quadric_cap.json",
+      "result": "At any physical vertex count, a product of two binary quadrics on an injectively embedded affine support has at most48 triples, attained, or at most21 graph edges.",
+      "proof": "Degree gives hull dimension<=7 for triples; an independent affine-form incidence argument forces any49-point candidate into the ordinary odd-eight space. Existing odd-eight DRAT cap rechecked independently. For graphs, a22-point candidate fills B2(F2^6), incompatible with any weight-two embedding.",
+      "joint_sat": "joint_quadric_embedding_e49_seed80.json",
+      "scope": "This closes the arbitrary-embedding two-quadric family only. No improved tile or general rank-four exclusion."
+    },
+    "twin_cross48_targets": {
+      "target_table": "twin_cross48_targets.json",
+      "targets": 14,
+      "subsets_covered": 255,
+      "target_audit": "audit_twin_cross48.json",
+      "numerical_probes": 28,
+      "witness": null,
+      "batch": "batch_twin_cross48_exact_seed78.json",
+      "audit": "audit_batch_twin_cross48_exact_seed78.json",
+      "cases": 266,
+      "coefficient_lists": 19,
+      "status_counts": {
+        "DRAT_verified": 209,
+        "unfinished": 57
+      },
+      "scope": "Specified coefficient lists, not a complete catalogue. Target Boolean degrees7/8 strengthen whole-target identities only; zero-row closure retains physical degree bound."
+    },
+    "joint_physical_embedding_probes": {
+      "engine": "joint_rank4_embedding.py",
+      "batch": "batch_joint_rank4_embedding_seed82.json",
+      "audit": "audit_batch_joint_rank4_embedding_seed82.json",
+      "domains": "Full affine target hull dimension8 at weight3 and7 at weight2; arbitrary affine coordinate multiplicities, at most27/16 active vertices.",
+      "batch_cases": 37,
+      "status_counts": {
+        "DRAT_verified": 4,
+        "unfinished": 33
+      },
+      "separate_probe": "1,1,2,2 over4 at dimension8:30seconds,unfinished.",
+      "control": "Independent sparse exact48-edge four-term audit passed.",
+      "scope": "No witness. Selected coefficients only. Do not repeat unchanged timeouts."
+    },
+    "parity_flag_targets": {
+      "target_table": "parity_flag_targets.json",
+      "edge_counts": [
+        49,
+        52,
+        49
+      ],
+      "numerical_probes": 6,
+      "exact_resolution": "All three have rank>=5: two CNOTs and a coordinate permutation give a zero ancilla and targets in the already excluded(8,2),(7,3),(6,4)ten-vertex parity domains.",
+      "audit": "audit_parity_flag_reductions.json",
+      "basis_states_checked": 6144,
+      "batch": "batch_parity_flag_exact_seed85.json",
+      "batch_status": "completed",
+      "batch_completed": 57,
+      "scope": "Geometric exclusion supersedes all finite numerical/SAT search outcomes. No further search of these targets is useful.",
+      "batch_status_counts": {
+        "DRAT_verified": 44,
+        "unfinished": 13
+      },
+      "batch_audit": "audit_batch_parity_flag_exact_seed85.json"
+    },
+    "signed_graph_gauge": {
+      "status": "verified",
+      "audit": "audit_signed_graph_gauge.json",
+      "result": "Any real signed graph is made unsigned by CZ gates; the first quadratic sign phase may be fixed to zero.",
+      "numerical_probes": 2,
+      "witness": null,
+      "batch_audit": "audit_signed_graph_batches.json",
+      "batch_counts": [
+        {
+          "DRAT_verified": 8,
+          "unfinished": 30
+        },
+        {
+          "unfinished": 30
+        },
+        {
+          "DRAT_verified": 6,
+          "unfinished": 24
+        }
+      ]
+    },
+    "graph_affine_capacities": {
+      "audit": "graph_affine_capacities_audit.json",
+      "formula": "K_d=max(binomial(d+1,2),floor((d+2)^2/4)); dimensions0,1,2 give1,2,4, and d>=3 gives binomial(d+1,2).",
+      "incidence_rank_graph_checks": 33861
+    },
+    "graph_signed_phase_profiles": {
+      "audit": "audit_signed_graph_phase_profiles.json",
+      "polynomial_certificates": 243,
+      "assignment_checks": 65852,
+      "excluded_grid_profiles": 42350
+    },
+    "graph8_four_divisible": {
+      "status": "verified",
+      "certificate": "signed_graph_four_divisible_exclusion.json",
+      "profile_audit": "audit_graph_catalogue_signed_profiles.json",
+      "classes": 2427,
+      "denominators": {
+        "4": 2017,
+        "8": 240,
+        "20": 170
+      },
+      "empty_profile_classes": 1926,
+      "surviving_classes": 501,
+      "profile_assignment_checks": 2533389,
+      "support_profiles_checked": 7938048,
+      "whole_class_DRAT": 500,
+      "last_class": 17153,
+      "last_class_profile_DRAT": 69,
+      "last_class_audit": "audit_signed_graph_final_profiles_seed95.json",
+      "batch_audits": [
+        "audit_signed_graph_catalogue_batch_seed92.json",
+        "audit_signed_graph_catalogue_batch_seed93.json",
+        "audit_signed_graph_catalogue_batch_seed94.json"
+      ]
+    },
+    "graph8_four_odd": {
+      "profile_audit": "audit_graph_catalogue_four_odd_profiles.json",
+      "classes": 253,
+      "profile_empty": 184,
+      "surviving_classes": 69,
+      "batch_audit": "audit_signed_graph_catalogue_batch_seed96.json",
+      "batch_counts": {
+        "DRAT_verified": 67,
+        "unfinished": 2
+      },
+      "timeouts_resolved_structurally": true,
+      "structural_audit": "audit_graph_paired_low_valuation.json",
+      "scope": "The two solver timeouts are not refutations; the separate paired/nonpaired degree argument excludes all253classes."
+    },
+    "graph8_low_valuation": {
+      "status": "verified",
+      "certificate": "graph8_low_valuation_exclusion.json",
+      "classes": 17308,
+      "new_high_core_audit": "audit_graph_high_half_pair.json",
+      "high_core_flats_covered": 10923,
+      "high_core_maximum": 20,
+      "empty_corrections_included": true,
+      "new_paired_audit": "audit_graph_paired_low_valuation.json",
+      "paired_capacity_checks": 3779520,
+      "eligible_paired_codes": 36,
+      "paired_maximum": 10
+    },
+    "graph8_rank4_exclusion": {
+      "status": "verified",
+      "certificate": "graph8_rank4_exclusion.json",
+      "sealing_script": "graph8_rank4_exclusion.py",
+      "coefficient_cases": 64043,
+      "coverage": [
+        44308,
+        17308,
+        2427
+      ],
+      "remaining_classes": 0,
+      "theorem": "Every uniform unsigned graph-layer state on eight vertices with at least22edges has exact stabilizer rank at least5.",
+      "scope_limits": "No improved tile; no layer-constant improvement; no result for arbitrary larger graph vertex counts. Project2 remains incomplete."
+    },
+    "graph_component_compression": {
+      "status": "verified",
+      "certificate": "graph_component_compression.json",
+      "checked_graphs": 33861,
+      "edge_images_checked": 251085,
+      "theorem": "Every graph-layer state is Clifford-equivalent, up to zero ancillas, to its component-root identification graph, preserving edge count. Any graph with>=22edges and affine hull dimension<=7 has rank>=5 at every vertex count.",
+      "dimension8_domains": [
+        "nine-vertex even parity",
+        "ten-vertex odd/odd blocks(4,6)",
+        "ten-vertex odd/odd blocks(5,5)"
+      ],
+      "explicit_control": "K7+disjointedge maps to K7+pendantedge on8vertices;all128component-parity points checked."
+    },
+    "graph_paired_arbitrary_cap": {
+      "status": "verified",
+      "certificate": "graph_paired_arbitrary_cap.json",
+      "theorem": "Any Boolean graph E=A*u XOR B*v, with affine supports and quadratic u,v, has at most21edges at arbitrary physical vertex count. Four odd Gaussian residues with v2(D)=1 are also excluded at22.",
+      "proof": "Degree forces small core dimension<=4. A5dimensional large core vanishes on each coordinate-one slice outside the small core active vertex set, which has size<=7. Larger cores vanish outside the small core by hyperplane avoidance."
+    },
+    "graph9_slice_search": {
+      "engine": "sat_signed_graph9_slices.py",
+      "slice_constraints": "graph9_slice_constraints.py",
+      "positive_control": "hit_graph9_slice_control20.json",
+      "control_log": "signed_graph9_slices_control.log",
+      "control_edges": 20,
+      "control_full_hull": 8,
+      "control_coordinates_checked": 512,
+      "profile_audit": "audit_graph9_signed_profiles.json",
+      "cases": 14,
+      "profiles": 6076,
+      "batch": "batch_signed_graph9_slices_seed98.json",
+      "batch_audit": "audit_signed_graph9_slices_seed98.json",
+      "counts": {
+        "DRAT_verified": 3,
+        "unfinished": 11
+      },
+      "structural_resolution_audit": "audit_graph9_structural_resolutions.json",
+      "resolved_timeouts": 4,
+      "unresolved_catalogue_indices": [
+        14924,
+        15359,
+        16488,
+        17153,
+        4363,
+        4577,
+        15116
+      ],
+      "scope": "No hit. Full affine hull is complete for nine-vertex candidates>=22edges by component compression. Coefficient lists are still restricted."
+    },
+    "graph9_complete_four_divisible_pass": {
+      "status": "independently verified",
+      "classes": 2427,
+      "excluded_by_profiles": 1832,
+      "surviving_classes": 595,
+      "surviving_profiles": 39142,
+      "audit": "proofs/tile_pair_search/audit_graph9_catalogue_signed_profiles.json",
+      "assignment_checks": 2600419,
+      "support_profiles_checked": 12715218
+    },
+    "graph9_catalogue_waves": {
+      "99": {
+        "audit": "proofs/tile_pair_search/audit_graph9_catalogue_seed99.json",
+        "status_counts": {
+          "DRAT_verified": 32
+        }
+      },
+      "100": {
+        "audit": "proofs/tile_pair_search/audit_graph9_catalogue_seed100.json",
+        "status_counts": {
+          "DRAT_verified": 117,
+          "unfinished": 2
+        }
+      },
+      "103": {
+        "audit": "proofs/tile_pair_search/audit_graph9_catalogue_seed103.json",
+        "status_counts": {
+          "DRAT_verified": 250,
+          "unfinished": 3
+        }
+      },
+      "104": {
+        "audit": "proofs/tile_pair_search/audit_graph9_catalogue_seed104.json",
+        "status_counts": {
+          "DRAT_verified": 179,
+          "unfinished": 2
+        }
+      }
+    },
+    "block2_free_target_search": {
+      "positive_control": "40edges, four terms, full hull8; all1024coordinates independently checked",
+      "unsigned_batch": {
+        "cases": 19,
+        "DRAT_verified": 1,
+        "unfinished": 18,
+        "audit": "proofs/tile_pair_search/audit_block2_general_seed102.json"
+      },
+      "quadratic_target_sign_batch": {
+        "cases": 18,
+        "DRAT_verified": 6,
+        "unfinished": 12,
+        "audit": "proofs/tile_pair_search/audit_quadratic_target_block2_seed106.json"
+      },
+      "profile_refined_batch": {
+        "cases": 12,
+        "DRAT_verified": 1,
+        "unfinished": 11,
+        "audit": "proofs/tile_pair_search/audit_quadratic_target_block2_profiles_seed110.json"
+      },
+      "scope": "Arbitrary49triple targets in the (2,8) physical parity domain, restricted to full affine hull dimension8; specified coefficient lists only. No hit."
+    },
+    "quadratic_target_sign_encoding": {
+      "audit": "proofs/tile_pair_search/audit_quadratic_target_encoding.json",
+      "amplitude_truth_table_checks": 389120,
+      "signed_amplitude_bit_checks": 116736,
+      "degree_profile_checks": 99,
+      "off_layer_degree4_matrix_rank": 163,
+      "signed_control_negative_edges": 1,
+      "mechanism": "Fix first quadratic sign phase to zero and require target sign to be an explicit global quadratic; Clifford correction and independent unsigned amplitude audit before any hit."
+    },
+    "triple_signed_support_profiles": {
+      "cases": 19,
+      "necessary_profiles": 5138,
+      "assignment_checks": 26364,
+      "support_profiles_checked": 124659,
+      "audit": "proofs/tile_pair_search/audit_triple_block2_viable_profiles.json"
+    },
+    "graph9_pinned_core_pair_completion": {
+      "classes": [
+        14924,
+        17153
+      ],
+      "profiles": 289,
+      "DRAT_verified": 273,
+      "structurally_refuted": 16,
+      "proof": "proofs/tile_pair_search/graph9_core_pair_hull.json",
+      "batch_audit": "proofs/tile_pair_search/audit_graph9_pinned_seed108.json",
+      "mechanism": "Two core supports coincide; half-correction supports have symmetric difference inside core. Full target hull forces equal corrections for small core. Either cubic minimum-weight or quadratic phase extension yields the already excluded paired-quadric form."
+    },
+    "graph9_remaining_core_pair_search": {
+      "classes": 9,
+      "new_profile_models": 483,
+      "completed_at_checkpoint": 483,
+      "batch": "proofs/tile_pair_search/batch_graph9_remaining_pinned_seed111.json",
+      "structural_reduction": "proofs/tile_pair_search/graph9_remaining_core_pair_profiles.json",
+      "audit_to_run": "proofs/tile_pair_search/audit_graph9_remaining_pinned.py",
+      "status": "completed; independently audited",
+      "scope": "New exact-profile instances after checked structural restrictions; whole-class timeouts are not rerun unchanged.",
+      "DRAT_verified": 483,
+      "audit": "proofs/tile_pair_search/audit_graph9_remaining_pinned_seed111.json"
+    },
+    "graph9_complex_half_core": {
+      "status": "verified exclusion of coefficient class15116",
+      "source": "proofs/tile_pair_search/graph9_complex_half_core.json",
+      "profiles": 80,
+      "large_correction_profiles_excluded": 62,
+      "small_correction_profiles_excluded": 18,
+      "phase_assignments": 276,
+      "large_line_degree_checks": 1983,
+      "mechanism": "B=A*(l0 XOR l1), and E XOR C=A*P with deg P<=3. A hyperplane-avoidance argument closes large C. Small C forces graph moment reconstruction; all large line candidates have off-layer endpoints forcing A full, contradicting their exact degree5."
+    },
+    "graph9_shared_core_compiler": {
+      "status": "exactly audited",
+      "source": "proofs/tile_pair_search/sat_graph9_shared_core.py",
+      "audit": "proofs/tile_pair_search/audit_graph9_shared_core.json",
+      "truth_table_checks": 3072,
+      "forced_common_support_phase_rows": 72,
+      "positive_controls": "full-hull20edge real and12edge complex; all512coordinates checked",
+      "batch_audit": "proofs/tile_pair_search/audit_graph9_shared_core_seed115.json",
+      "whole_class_4577": "DRAT_verified",
+      "whole_class_4363": "unfinished",
+      "scope": "These two selected coefficient classes only; no general nine-vertex rank-four exclusion."
+    },
+    "graph9_twice_odd_profile_search": {
+      "status": "running",
+      "batch": "proofs/tile_pair_search/batch_graph9_twice_odd_pinned_seed112.json",
+      "expected_profiles": 880,
+      "completed_at_checkpoint": 680,
+      "status_counts_at_checkpoint": {
+        "DRAT_verified": 453,
+        "unfinished": 227
+      },
+      "by_class": {
+        "4363": {
+          "DRAT_verified": 274,
+          "unfinished": 175
+        },
+        "4577": {
+          "DRAT_verified": 179,
+          "unfinished": 52
+        }
+      },
+      "audit_to_run": "proofs/tile_pair_search/audit_graph9_twice_odd_pinned.py",
+      "scope": "The4363class has all449profile probes complete, with274DRATrefutations and175timeouts. The4577class is already wholly refuted by the compiled model, regardless of unfinished old profile models."
+    }
+  },
+  "live_processes": [
+    {
+      "session": 88339,
+      "task": "Two selected twice-odd graph coefficient classes partitioned into880exact support profiles",
+      "command": "batch_graph9_twice_odd_pinned.py",
+      "index": "proofs/tile_pair_search/batch_graph9_twice_odd_pinned_seed112.json",
+      "log": "proofs/tile_pair_search/batch_graph9_twice_odd_pinned_seed112.log",
+      "last_confirmation": "write_stdin returned running session88339 before checkpoint"
+    }
+  ],
+  "goal_status": "active; spanning project complete, improved tile unresolved",
+  "superquadratic_return": "Deferred until the spanning-and-tiles goal is genuinely complete, as requested.",
+  "updated_utc": "2026-10-01T22:57:16.827843+00:00",
+  "current_turn_classification": "Progress:483new profile refutations independently verified, closing nine specified graph classes with the structural pruning; exact polynomial/moment proof closes class15116; a compiled common-core amplitude model passes two exact controls and refutes class4577 with DRAT. The real class4363 and eleven triple lists remain open. No improved tile; Note6f/PDF updated; paper unchanged.",
+  "next_actions": [
+    "Poll session88339 and run audit_graph9_twice_odd_pinned.py after completion. Do not restart any finished or currently running probes.",
+    "The only unresolved graph list among the nineteen selected representative probes is4363=(1,1,2,2)/2; this is not a complete arbitrary-coefficient graph9 exclusion.",
+    "Consider a Boolean support model E=A*u XOR B XOR C, where u is quadratic, as a necessary relaxation of4363. A BooleanSATcandidate is not a tile: complete its stabilizer phases and independently verify the unsigned identity before claiming a hit.",
+    "An exact phase completion can hold the Boolean candidate supports and core quadratic fixed in the shared-core model; negative completions need matching DRAT and positive completions need the existing independent audit.",
+    "Eleven(2,8)triple coefficient models remain unresolved in seed110. A new structural restriction or different mechanism is required before retrying.",
+    "All private; no paper edit or push; return to superquadratic lower bounds only after the actual spanning-and-tile goal is complete."
+  ],
+  "unvetted_research_observations": [
+    {
+      "status": "derived informally; not yet a certified result",
+      "topic": "real graph core plus two affine supports",
+      "details": "For4363=(1,1,2,2)/2 in the first-sign-zero gauge, shared support and imaginary phase imply E=A*(1+q1) XOR B XOR C overF2. This suggests an inexpensive Boolean support search followed by exact phase completion. A Boolean hit alone is not a rank-four witness."
+    },
+    {
+      "status": "proof sketch only; verify before pruning",
+      "topic": "large corrections in the Boolean graph core model",
+      "details": "If dimA<=4 and max(dimB,dimC)>=5, every hyperplane of the large correction avoiding A must lie in the other correction, else its complement contains a graph-only affine3flat. This appears to force B=C or a graph-only affine4flat, leaving<=10edges. Not implemented or claimed."
+    },
+    {
+      "status": "optional next model design",
+      "topic": "phase completion for a Boolean support candidate",
+      "details": "For real core P=A*u, choose B,C real quadratic phases qB,qC. Pair-overlap cancellation gives qB=1 onP\u2229B\\C, qC=1 onP\u2229C\\B, qB+qC=1 onB\u2229C\\P, and qB OR qC on the triple intersection. If solvable, the two core stabilizers plus these two signed flats give a signed graph; graph CZ correction yields an unsigned tile. The existing shared-core complex model with fixed supports/core phase can allow more completions."
+    }
+  ]
+}

@@ -27,6 +27,7 @@ Rebuild after editing cards: `uv run python ledger/build.py`
 | `writeup/` | paper drafts (`wstate/`, `dicke/`, `tclass/`, `paper/`). Some statements in older drafts are refuted or tainted; the ledger says which. |
 | `literature/`, `LITERATURE.md` | literature notes and scoreboard |
 | `scripts/` | verification scripts referenced by cards and papers |
+| `dicke/` | the Dicke-state program (Russo): `paper/` (results-first manuscript, current PDF in `drafts/`), `notes/series/` (one vetted note per result, with the index in its README), `proofs/` (source proofs, exact certificates, search records), `computations/private_dicke/` (the exclusion pipelines, the Lean library sources, design notes, records). `dicke/README.md` has the status. |
 
 Not in the repository: agent transcripts (`attacks/logs/`), third-party PDFs
 (`literature/sources/`), the C++ search toolchain (separate repo `stabrank`),

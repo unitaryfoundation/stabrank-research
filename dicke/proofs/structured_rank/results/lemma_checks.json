@@ -1,0 +1,1064 @@
+{
+ "decompositions": [
+  {
+   "label": "(3,3) census states [825, 16839, 22491]",
+   "a": 3,
+   "b": 3,
+   "r": 3,
+   "optimal_known": true,
+   "coefficients": [
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "-1",
+     "0"
+    ]
+   ],
+   "terms": [
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 0,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    }
+   ],
+   "compressed_sum_is_target": true,
+   "all_terms_in_D": true
+  },
+  {
+   "label": "(3,3) census states [8278, 22491, 26280]",
+   "a": 3,
+   "b": 3,
+   "r": 3,
+   "optimal_known": true,
+   "coefficients": [
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ]
+   ],
+   "terms": [
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 0,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    }
+   ],
+   "compressed_sum_is_target": true,
+   "all_terms_in_D": true
+  },
+  {
+   "label": "ww_3_3_r3_seed1.npz",
+   "a": 3,
+   "b": 3,
+   "r": 3,
+   "optimal_known": true,
+   "coefficients": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ]
+   ],
+   "terms": [
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 0,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 64,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    }
+   ],
+   "compressed_sum_is_target": true,
+   "all_terms_in_D": true
+  },
+  {
+   "label": "ww_4_4_r4_seed1.npz",
+   "a": 4,
+   "b": 4,
+   "r": 4,
+   "optimal_known": true,
+   "coefficients": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ]
+   ],
+   "terms": [
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 256,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 256,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 2,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 256,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 256,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    }
+   ],
+   "compressed_sum_is_target": true,
+   "all_terms_in_D": true
+  },
+  {
+   "label": "ww_3_6_r5_seed1.npz",
+   "a": 3,
+   "b": 6,
+   "r": 5,
+   "optimal_known": false,
+   "coefficients": [
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "-1",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ]
+   ],
+   "terms": [
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 512,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 512,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 1,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 512,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 512,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 512,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    }
+   ],
+   "compressed_sum_is_target": true,
+   "all_terms_in_D": true
+  },
+  {
+   "label": "ww_4_6_r6_seed1.npz",
+   "a": 4,
+   "b": 6,
+   "r": 6,
+   "optimal_known": false,
+   "coefficients": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-1",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-1",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ]
+   ],
+   "terms": [
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 2,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    }
+   ],
+   "compressed_sum_is_target": true,
+   "all_terms_in_D": true
+  },
+  {
+   "label": "ww_5_5_r7.npz",
+   "a": 5,
+   "b": 5,
+   "r": 7,
+   "optimal_known": false,
+   "coefficients": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ]
+   ],
+   "terms": [
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       5,
+       5
+      ]
+     ],
+     "dim": 0,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "dim": 3,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    },
+    {
+     "stabilizer": true,
+     "odd_odd_support": true,
+     "ZL_eigen_minus": true,
+     "ZR_eigen_minus": true,
+     "lagrangian_size": 1024,
+     "xparts_even": true,
+     "bidegrees": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "dim": 4,
+     "compressed_is_stabilizer": true,
+     "in_D": true
+    }
+   ],
+   "compressed_sum_is_target": true,
+   "all_terms_in_D": true
+  }
+ ],
+ "counts": [
+  {
+   "cell": [
+    2,
+    2
+   ],
+   "filtered": 60,
+   "formula": 60,
+   "full": 36720
+  },
+  {
+   "cell": [
+    2,
+    3
+   ],
+   "filtered": 1080,
+   "formula": 1080,
+   "full": 2423520
+  },
+  {
+   "cell": [
+    3,
+    2
+   ],
+   "filtered": 1080,
+   "formula": 1080,
+   "full": 2423520
+  }
+ ],
+ "sha256": "c3d5f95246e682beea926099c825070128871ddddfc0279051787e47fe8d1cf1"
+}

@@ -1,0 +1,17 @@
+{
+  "requested_on": "2026-09-30",
+  "privacy": "Private research. No push, publication, messages to others, or attribution trailers.",
+  "goal_registration": "Active: registered after Vincent cleared the previous goal on 2026-09-30.",
+  "priority_1": {
+    "targets": ["S(7) <= 13, block profile (5,2)", "S(8) <= 15, block profile (5,3)"],
+    "deliverables": ["explicit stabilizer vector lists", "exact spanning identities over Q(i)", "reusable exact verifier for incoming lists through m=14", "best certified c_sym and resulting layer-constant decay bound", "report any certified improvements to the requested sizes"]
+  },
+  "priority_2": {
+    "prerequisite": "Read proofs/cells_and_tiles.md; do not repeat its capped core-plus-corrections template.",
+    "targets": ["graph with at least 22 edges and an exact decomposition into at most 4 stabilizer terms", "3-uniform hypergraph with at least 49 edges and an exact decomposition into at most 4 stabilizer terms"],
+    "deliverables": ["explicit witness for any hit", "exact identity verification", "proved consequences for layer constants"]
+  },
+  "fence": ["Leave gamma(3,b) to Vincent's other agent", "Leave the (7,2) exclusion to Vincent's other agent", "Leave other workers' files untouched", "Verify every claimed result in exact arithmetic", "Put research results in notes/series/ using the existing note format and vet them before changing paper/main.tex", "Read the current paper before edits; no conditionals on unproved statements in the abstract"],
+  "known_update": "chi(D(8,2)) <= 6 is now proved and machine checked.",
+  "after_completion": "Create and pursue the prior unfinished goal again after this work is genuinely complete: prove chi(D_3^n)=omega(n^2) or chi(D_5^n)=omega(n^2) unconditionally. Vincent cleared its goal record to enable this replacement; the mathematical problem remains unproved."
+}

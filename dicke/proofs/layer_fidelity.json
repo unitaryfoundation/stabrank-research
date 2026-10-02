@@ -1,0 +1,632 @@
+{
+ "dicke_2_0": {
+  "n": 2,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_2_1": {
+  "n": 2,
+  "size": 2,
+  "dim": 1,
+  "count": 2,
+  "F_times_size": "2",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_2_2": {
+  "n": 2,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_1_1": {
+  "n": 2,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_3_0": {
+  "n": 3,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_3_1": {
+  "n": 3,
+  "size": 3,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "3/4",
+  "F_float": 0.75
+ },
+ "dicke_3_2": {
+  "n": 3,
+  "size": 3,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "3/4",
+  "F_float": 0.75
+ },
+ "dicke_3_3": {
+  "n": 3,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_1_2": {
+  "n": 3,
+  "size": 2,
+  "dim": 1,
+  "count": 2,
+  "F_times_size": "2",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_2_1": {
+  "n": 3,
+  "size": 2,
+  "dim": 1,
+  "count": 2,
+  "F_times_size": "2",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_4_0": {
+  "n": 4,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_4_1": {
+  "n": 4,
+  "size": 4,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/16",
+  "F_float": 0.5625
+ },
+ "dicke_4_2": {
+  "n": 4,
+  "size": 6,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "3/4",
+  "F_float": 0.75
+ },
+ "dicke_4_3": {
+  "n": 4,
+  "size": 4,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/16",
+  "F_float": 0.5625
+ },
+ "dicke_4_4": {
+  "n": 4,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_1_3": {
+  "n": 4,
+  "size": 3,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "3/4",
+  "F_float": 0.75
+ },
+ "bip_2_2": {
+  "n": 4,
+  "size": 4,
+  "dim": 2,
+  "count": 4,
+  "F_times_size": "4",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_3_1": {
+  "n": 4,
+  "size": 3,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "3/4",
+  "F_float": 0.75
+ },
+ "dicke_5_0": {
+  "n": 5,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_5_1": {
+  "n": 5,
+  "size": 5,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/20",
+  "F_float": 0.45
+ },
+ "dicke_5_2": {
+  "n": 5,
+  "size": 10,
+  "dim": 4,
+  "count": 10,
+  "F_times_size": "25/4",
+  "F": "5/8",
+  "F_float": 0.625
+ },
+ "dicke_5_3": {
+  "n": 5,
+  "size": 10,
+  "dim": 4,
+  "count": 10,
+  "F_times_size": "25/4",
+  "F": "5/8",
+  "F_float": 0.625
+ },
+ "dicke_5_4": {
+  "n": 5,
+  "size": 5,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/20",
+  "F_float": 0.45
+ },
+ "dicke_5_5": {
+  "n": 5,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_1_4": {
+  "n": 5,
+  "size": 4,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/16",
+  "F_float": 0.5625
+ },
+ "bip_2_3": {
+  "n": 5,
+  "size": 6,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "3/4",
+  "F_float": 0.75
+ },
+ "bip_3_2": {
+  "n": 5,
+  "size": 6,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "3/4",
+  "F_float": 0.75
+ },
+ "bip_4_1": {
+  "n": 5,
+  "size": 4,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/16",
+  "F_float": 0.5625
+ },
+ "dicke_6_0": {
+  "n": 6,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_6_1": {
+  "n": 6,
+  "size": 6,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "3/8",
+  "F_float": 0.375
+ },
+ "dicke_6_2": {
+  "n": 6,
+  "size": 15,
+  "dim": 5,
+  "count": 15,
+  "F_times_size": "225/32",
+  "F": "15/32",
+  "F_float": 0.46875
+ },
+ "dicke_6_3": {
+  "n": 6,
+  "size": 20,
+  "dim": 5,
+  "count": 20,
+  "F_times_size": "25/2",
+  "F": "5/8",
+  "F_float": 0.625
+ },
+ "dicke_6_4": {
+  "n": 6,
+  "size": 15,
+  "dim": 5,
+  "count": 15,
+  "F_times_size": "225/32",
+  "F": "15/32",
+  "F_float": 0.46875
+ },
+ "dicke_6_5": {
+  "n": 6,
+  "size": 6,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "3/8",
+  "F_float": 0.375
+ },
+ "dicke_6_6": {
+  "n": 6,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_1_5": {
+  "n": 6,
+  "size": 5,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/20",
+  "F_float": 0.45
+ },
+ "bip_2_4": {
+  "n": 6,
+  "size": 8,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "9/16",
+  "F_float": 0.5625
+ },
+ "bip_3_3": {
+  "n": 6,
+  "size": 9,
+  "dim": 4,
+  "count": 9,
+  "F_times_size": "81/16",
+  "F": "9/16",
+  "F_float": 0.5625
+ },
+ "bip_4_2": {
+  "n": 6,
+  "size": 8,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "9/16",
+  "F_float": 0.5625
+ },
+ "bip_5_1": {
+  "n": 6,
+  "size": 5,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/20",
+  "F_float": 0.45
+ },
+ "dicke_7_0": {
+  "n": 7,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_7_1": {
+  "n": 7,
+  "size": 7,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/28",
+  "F_float": 0.32142857142857145
+ },
+ "dicke_7_2": {
+  "n": 7,
+  "size": 21,
+  "dim": 5,
+  "count": 15,
+  "F_times_size": "225/32",
+  "F": "75/224",
+  "F_float": 0.33482142857142855
+ },
+ "dicke_7_3": {
+  "n": 7,
+  "size": 35,
+  "dim": 6,
+  "count": 35,
+  "F_times_size": "1225/64",
+  "F": "35/64",
+  "F_float": 0.546875
+ },
+ "dicke_7_4": {
+  "n": 7,
+  "size": 35,
+  "dim": 6,
+  "count": 35,
+  "F_times_size": "1225/64",
+  "F": "35/64",
+  "F_float": 0.546875
+ },
+ "dicke_7_5": {
+  "n": 7,
+  "size": 21,
+  "dim": 5,
+  "count": 15,
+  "F_times_size": "225/32",
+  "F": "75/224",
+  "F_float": 0.33482142857142855
+ },
+ "dicke_7_6": {
+  "n": 7,
+  "size": 7,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/28",
+  "F_float": 0.32142857142857145
+ },
+ "dicke_7_7": {
+  "n": 7,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_1_6": {
+  "n": 7,
+  "size": 6,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "3/8",
+  "F_float": 0.375
+ },
+ "bip_2_5": {
+  "n": 7,
+  "size": 10,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "9/20",
+  "F_float": 0.45
+ },
+ "bip_3_4": {
+  "n": 7,
+  "size": 12,
+  "dim": 4,
+  "count": 9,
+  "F_times_size": "81/16",
+  "F": "27/64",
+  "F_float": 0.421875
+ },
+ "bip_4_3": {
+  "n": 7,
+  "size": 12,
+  "dim": 4,
+  "count": 9,
+  "F_times_size": "81/16",
+  "F": "27/64",
+  "F_float": 0.421875
+ },
+ "bip_5_2": {
+  "n": 7,
+  "size": 10,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "9/20",
+  "F_float": 0.45
+ },
+ "bip_6_1": {
+  "n": 7,
+  "size": 6,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "3/8",
+  "F_float": 0.375
+ },
+ "dicke_8_0": {
+  "n": 8,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "dicke_8_1": {
+  "n": 8,
+  "size": 8,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/32",
+  "F_float": 0.28125
+ },
+ "dicke_8_2": {
+  "n": 8,
+  "size": 28,
+  "dim": 5,
+  "count": 15,
+  "F_times_size": "225/32",
+  "F": "225/896",
+  "F_float": 0.25111607142857145
+ },
+ "dicke_8_3": {
+  "n": 8,
+  "size": 56,
+  "dim": 7,
+  "count": 56,
+  "F_times_size": "49/2",
+  "F": "7/16",
+  "F_float": 0.4375
+ },
+ "dicke_8_4": {
+  "n": 8,
+  "size": 70,
+  "dim": 7,
+  "count": 70,
+  "F_times_size": "1225/32",
+  "F": "35/64",
+  "F_float": 0.546875
+ },
+ "dicke_8_5": {
+  "n": 8,
+  "size": 56,
+  "dim": 7,
+  "count": 56,
+  "F_times_size": "49/2",
+  "F": "7/16",
+  "F_float": 0.4375
+ },
+ "dicke_8_6": {
+  "n": 8,
+  "size": 28,
+  "dim": 5,
+  "count": 15,
+  "F_times_size": "225/32",
+  "F": "225/896",
+  "F_float": 0.25111607142857145
+ },
+ "dicke_8_7": {
+  "n": 8,
+  "size": 8,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/32",
+  "F_float": 0.28125
+ },
+ "dicke_8_8": {
+  "n": 8,
+  "size": 1,
+  "dim": 0,
+  "count": 1,
+  "F_times_size": "1",
+  "F": "1",
+  "F_float": 1.0
+ },
+ "bip_1_7": {
+  "n": 8,
+  "size": 7,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/28",
+  "F_float": 0.32142857142857145
+ },
+ "bip_2_6": {
+  "n": 8,
+  "size": 12,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "3/8",
+  "F_float": 0.375
+ },
+ "bip_3_5": {
+  "n": 8,
+  "size": 15,
+  "dim": 4,
+  "count": 9,
+  "F_times_size": "81/16",
+  "F": "27/80",
+  "F_float": 0.3375
+ },
+ "bip_4_4": {
+  "n": 8,
+  "size": 16,
+  "dim": 4,
+  "count": 9,
+  "F_times_size": "81/16",
+  "F": "81/256",
+  "F_float": 0.31640625
+ },
+ "bip_5_3": {
+  "n": 8,
+  "size": 15,
+  "dim": 4,
+  "count": 9,
+  "F_times_size": "81/16",
+  "F": "27/80",
+  "F_float": 0.3375
+ },
+ "bip_6_2": {
+  "n": 8,
+  "size": 12,
+  "dim": 3,
+  "count": 6,
+  "F_times_size": "9/2",
+  "F": "3/8",
+  "F_float": 0.375
+ },
+ "bip_7_1": {
+  "n": 8,
+  "size": 7,
+  "dim": 2,
+  "count": 3,
+  "F_times_size": "9/4",
+  "F": "9/28",
+  "F_float": 0.32142857142857145
+ }
+}

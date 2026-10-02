@@ -1,0 +1,596 @@
+{
+ "dchain": {
+  "D6_2": {
+   "lifts": 1,
+   "seconds": 4.7
+  },
+  "D7_2": {
+   "lifts": 0,
+   "seconds": 0.0
+  },
+  "D7_3": {
+   "lifts": 1,
+   "seconds": 0.0
+  },
+  "D8_3": {
+   "lifts": 0,
+   "seconds": 0.1
+  },
+  "D8_4": {
+   "lifts": 1,
+   "seconds": 0.1
+  },
+  "D9_4": {
+   "lifts": 0,
+   "seconds": 1.0
+  },
+  "W5_list": 102
+ },
+ "dict4": {
+  "all_stabilizer": true,
+  "distinct": true,
+  "formula": 36720,
+  "seconds": 3.5,
+  "states": 36720
+ },
+ "dict5": {
+  "all_stabilizer": true,
+  "distinct": true,
+  "formula": 2423520,
+  "seconds": 125.1,
+  "states": 2423520
+ },
+ "extras": {
+  "D5_2_pair_is_sym": true,
+  "D6_2": {
+   "all_terms_symmetric": 1,
+   "decompositions": 1,
+   "real_orbits": 1,
+   "real_representatives": 1,
+   "supports": {
+    "(1, 32, 32)": 1
+   },
+   "with_a_symmetric_term": 1
+  },
+  "D7_3": {
+   "all_terms_symmetric": 1,
+   "decompositions": 1,
+   "real_orbits": 1,
+   "real_representatives": 1,
+   "supports": {
+    "(1, 64, 64)": 1
+   },
+   "with_a_symmetric_term": 1
+  },
+  "D8_4": {
+   "all_terms_symmetric": 1,
+   "decompositions": 1,
+   "real_orbits": 1,
+   "real_representatives": 1,
+   "supports": {
+    "(2, 128, 128)": 1
+   },
+   "with_a_symmetric_term": 1
+  },
+  "W5": {
+   "all_terms_symmetric": 1,
+   "decompositions": 102,
+   "real_orbits": 102,
+   "real_representatives": 102,
+   "supports": {
+    "(1, 16, 16)": 32,
+    "(1, 2, 2)": 6,
+    "(1, 2, 4)": 15,
+    "(1, 4, 4)": 40,
+    "(1, 8, 8)": 5,
+    "(2, 4, 4)": 2,
+    "(4, 4, 4)": 2
+   },
+   "with_a_symmetric_term": 72
+  },
+  "W6": {
+   "all_terms_symmetric": 0,
+   "decompositions": 272,
+   "real_orbits": 272,
+   "real_representatives": 272,
+   "supports": {
+    "(2, 16, 16)": 72,
+    "(2, 2, 2)": 6,
+    "(2, 2, 4)": 39,
+    "(2, 4, 4)": 118,
+    "(2, 8, 8)": 13,
+    "(4, 8, 8)": 24
+   },
+   "with_a_symmetric_term": 0
+  }
+ },
+ "orbits": {
+  "G_W5": {
+   "generators": [
+    "swap01",
+    "cycle",
+    "S",
+    "K",
+    "CZ01",
+    "conj"
+   ],
+   "orbits": 366
+  },
+  "H": {
+   "generators": [
+    "swap01",
+    "cycle",
+    "S",
+    "K",
+    "conj"
+   ],
+   "orbits": 3175
+  },
+  "seconds": 56.4
+ },
+ "rank2": {
+  "D3_1": {
+   "list": [
+    [
+     40,
+     201
+    ],
+    [
+     80,
+     186
+    ],
+    [
+     91,
+     177
+    ],
+    [
+     242,
+     619
+    ],
+    [
+     242,
+     622
+    ],
+    [
+     619,
+     622
+    ]
+   ],
+   "pairs": 6,
+   "rank1": 0,
+   "seconds": 0.0
+  },
+  "D4_1": {
+   "list": [
+    [
+     519,
+     665
+    ],
+    [
+     543,
+     650
+    ],
+    [
+     553,
+     641
+    ],
+    [
+     3424,
+     10824
+    ],
+    [
+     3459,
+     3834
+    ],
+    [
+     3538,
+     10820
+    ],
+    [
+     3545,
+     3807
+    ],
+    [
+     3692,
+     10800
+    ],
+    [
+     3695,
+     3743
+    ],
+    [
+     3746,
+     4085
+    ],
+    [
+     4082,
+     10803
+    ],
+    [
+     15587,
+     26026
+    ],
+    [
+     15606,
+     15616
+    ],
+    [
+     15607,
+     15643
+    ],
+    [
+     15608,
+     15613
+    ]
+   ],
+   "pairs": 15,
+   "rank1": 0,
+   "seconds": 0.01
+  },
+  "D4_2": {
+   "list": [
+    [
+     167,
+     1285
+    ],
+    [
+     167,
+     21746
+    ],
+    [
+     1285,
+     21746
+    ],
+    [
+     3744,
+     10472
+    ],
+    [
+     3745,
+     10503
+    ],
+    [
+     3808,
+     10469
+    ]
+   ],
+   "pairs": 6,
+   "rank1": 0,
+   "seconds": 0.01
+  },
+  "D5_1": {
+   "list": [],
+   "pairs": 0,
+   "rank1": 0,
+   "seconds": 1.42
+  },
+  "D5_2": {
+   "list": [
+    [
+     37714,
+     1575961
+    ]
+   ],
+   "pairs": 1,
+   "rank1": 0,
+   "seconds": 1.11
+  }
+ },
+ "rank3": {
+  "0_366": {
+   "dependent_pairs": 1021140,
+   "pivots": [
+    0,
+    366
+   ],
+   "seconds": 1093.7,
+   "triples_new": 102
+  }
+ },
+ "sha256": {
+  "D8_2_rank7.json": "eccdeb6dc612f52278d9ecac0423ca2855c60d6a76d8966396f3a10536417771",
+  "D8_4_rank3.json": "35c1358d28cf0cc56e6d42e5774548bf3f336b0a760da24954d52de67db84bd9",
+  "anneal_D7_1_rank4_seed1.json": "4a2029a76de6ed869ceb1525c83b4c4e3076e8e627f1ef2e8c0fdcbc5db1b512",
+  "anneal_D7_2_rank6_seed1.json": "c4d44b0204dc119af944d339da7e267cf78991df036838354e43432c636fbbd5",
+  "census_D72_3.json": "6ad544c844a3180fc2ba7b95cc599e52cf0e031cb2e752b3d725796b10fa5ca2",
+  "census_D72_4_0_1.json": "ecdfe2da6284177570cf849788c16846ee40ed381c677412486400a0de949db0",
+  "census_D72_4_240_241.json": "3a44c6e9668633a27149502c9d8b751c667e5480813c244f26bbeae6a63a5676",
+  "census_D72_4_340_341.json": "45e5a53ef72bdd8d06cc53082addcfd30882171c09f12e1d3c7785e58040d79a",
+  "census_W7_3.json": "f57ea76037a46794c52fe36f5a41aa87704bffa14766a9b2fca8bfd9ed3c142f",
+  "census_W7_4_0_6.json": "f7036e01eb5b6cb837c641e117e645c31fe049f9ed51b78d1f2444c817a98acf",
+  "census_W7_4_120_121.json": "ff9b37cfc788780f38609edebf2478558f7b758783433d530aa3ebbadd9679e1",
+  "census_W7_4_80_81.json": "e1f09396a69f7a0f09ea1d58b30bcbdb24143f99bdea1d271b30047806c52782",
+  "constructions.json": "a2160e623ac186fd8aca66f692485f32e2eb062561685ef7554d97b83b8a653e",
+  "decs_D3_1_rank2.npz": "9ab32e005ed0518f31d4746654fca7131db607b702b321dc67f485d5190da752",
+  "decs_D4_1_rank2.npz": "f5e6dc15f7ce2f9a8447b524faca23c3db570e47977380e5ce062eef0959e388",
+  "decs_D4_2_rank2.npz": "9641515dc7e95e51239f1660de0bb28ce7586a9dfb1e4207ed038a80de2c356d",
+  "decs_D5_2_rank2.npz": "333559c831c8712e6ac12f87ef0fe0bcaf1444e6d85066f39701c427bce8070c",
+  "decs_D6_1_rank3_exact.npz": "d63b7b34ddce2c59c1e9e75bba6cda26face4d1f291772809e00f28d6d97283d",
+  "decs_D6_1_rank3_lifted.npz": "92774f1777c1af93558a29bf78ba6fc0609c4a5c3cd46442ceb55266edabd798",
+  "decs_D6_2_rank3_exact.npz": "1ad707d2b7fead5d61ea2a0064e0ded71e381b80003f6a60454f2861839d5661",
+  "decs_D6_2_rank3_lifted.npz": "383a1bf5cc76ada08b687b80f684c2cf71a5345e22d638b8fed66098fbabfbe1",
+  "decs_D7_3_rank3_exact.npz": "657179c04c06519b46f5b5b6fc1cf1597d2f174ad62296642ec58b43e051f441",
+  "decs_D7_3_rank3_lifted.npz": "e7f1b784cee6cfc00c94c989d36ed052082488a7f747fc5b6914ed5f2d974b1a",
+  "decs_D8_4_rank3_exact.npz": "d35f70927a27cee7461745a28c57d21e51950bac04d44a475115a8ba9811b84b",
+  "decs_D8_4_rank3_lifted.npz": "9e5ba7c63aec250aa6faadf30812ac4873eb064d4e6c1b1d4fecd014ba8e062d",
+  "decs_W5_rank3_exact.txt": "dd9cd782359db2e91f2173937167e0677a06cf58ebd6e46861c61b87c24fcfce",
+  "decs_W5_rank3_idx.txt": "c74e8589907e39aabd2a16f8040903492f9106982875b43a0faff790e3e776e0",
+  "degenerate_D72.json": "76a0652a4a6abbee7e83876e9d3b08c9e3dc64f66127df67ddd706b0b06503f5",
+  "degenerate_W7.json": "2ba4eda6551981b8671cae80bffd7c8c2dfae54d18cde13fe445871351656740",
+  "orbits_W5_G_W5.npz": "d821d5e09ba8b4ab6de839c1249fc0776c478200be82662142603f59aa43f476",
+  "orbits_W5_H.npz": "398db74a557f24da6aea01fe15644a565cf1c488a0d07c518948b6891a3a8e59",
+  "partition_D72.json": "7a49a2f4aaeb9a8bf6c6ae0d0c025640688005a719d9fbe8149a2a7068192bdd",
+  "partition_W7.json": "373db30bfdaaf602295d1a9701b6df45ce7d399a5ea8ec8233169c4217e87943",
+  "rates_D72.json": "5771ca6cbd6a6b3862bc80611e1300b8d09e77804954cfb0b286eb168af31cc2",
+  "rates_W7.json": "147675b66d3fc653ec5c79b71bfeb1722f2d9947379103b2f1aa7672e284e8cc",
+  "stage0_W7_0_272_p2_hits.json": "0e1449bd527121ce41d6dece64671b7efff7e310886301eabc4c472afbfdd7c2",
+  "step_a_results.json": "d9c8de77f4c66e294ea4d2cf59366fce020a5a3d4bbdff53c304278afc6f9451"
+ },
+ "sym": {
+  "D6_2": {
+   "generators": [
+    "swap01",
+    "cycle",
+    "S",
+    "K",
+    "conj",
+    "Z1Krest"
+   ],
+   "invariant": true,
+   "per_generator": {
+    "K": true,
+    "S": true,
+    "Z1Krest": true,
+    "conj": true,
+    "cycle": true,
+    "swap01": true
+   },
+   "supports": [
+    1,
+    32,
+    32
+   ]
+  },
+  "D7_3": {
+   "generators": [
+    "swap01",
+    "cycle",
+    "S",
+    "K",
+    "conj"
+   ],
+   "invariant": true,
+   "per_generator": {
+    "K": true,
+    "S": true,
+    "conj": true,
+    "cycle": true,
+    "swap01": true
+   },
+   "supports": [
+    1,
+    64,
+    64
+   ]
+  },
+  "D8_4": {
+   "generators": [
+    "swap01",
+    "cycle",
+    "S",
+    "K",
+    "conj",
+    "X"
+   ],
+   "invariant": true,
+   "per_generator": {
+    "K": true,
+    "S": true,
+    "X": true,
+    "conj": true,
+    "cycle": true,
+    "swap01": true
+   },
+   "supports": [
+    2,
+    128,
+    128
+   ]
+  }
+ },
+ "wchain": {
+  "W6": {
+   "lifts": 272,
+   "seconds": 0.5
+  },
+  "W7": {
+   "lifts": 0,
+   "seconds": 5.3
+  },
+  "control_D52": {
+   "base_pairs": 6,
+   "lifts": 1,
+   "seconds": 0.0
+  },
+  "control_W5": {
+   "base_pairs": 15,
+   "lifts": 0,
+   "seconds": 0.0
+  }
+ },
+ "witnesses": {
+  "D(4,2)": {
+   "coeffs": [
+    "2*sqrt(3)/3",
+    "-sqrt(3)/3"
+   ],
+   "k": 2,
+   "n": 4,
+   "seconds": 0.0,
+   "terms": 2
+  },
+  "D(5,2)": {
+   "coeffs": [
+    "sqrt(10)/5",
+    "-sqrt(10)/5"
+   ],
+   "k": 2,
+   "n": 5,
+   "seconds": 0.0,
+   "terms": 2
+  },
+  "D(6,2)": {
+   "coeffs": [
+    "2*sqrt(30)/15",
+    "-2*sqrt(30)/15",
+    "-sqrt(15)/15"
+   ],
+   "k": 2,
+   "n": 6,
+   "seconds": 0.01,
+   "terms": 3
+  },
+  "D(6,3)": {
+   "coeffs": [
+    "sqrt(10)/5",
+    "-sqrt(10)/5"
+   ],
+   "k": 3,
+   "n": 6,
+   "seconds": 0.0,
+   "terms": 2
+  },
+  "D(7,2)_6": {
+   "coeffs": [
+    "2*sqrt(42)/21",
+    "-2*sqrt(42)/21",
+    "-sqrt(21)/21",
+    "sqrt(42)/21",
+    "sqrt(42)/21",
+    "sqrt(42)/21"
+   ],
+   "k": 2,
+   "n": 7,
+   "seconds": 0.01,
+   "terms": 6
+  },
+  "D(7,3)": {
+   "coeffs": [
+    "4*sqrt(35)/35",
+    "-4*sqrt(35)/35",
+    "-sqrt(35)/35"
+   ],
+   "k": 3,
+   "n": 7,
+   "seconds": 0.01,
+   "terms": 3
+  },
+  "D(8,2)_7": {
+   "coeffs": [
+    "sqrt(14)/7",
+    "-sqrt(14)/7",
+    "-sqrt(7)/14",
+    "sqrt(7)/7",
+    "sqrt(7)/7",
+    "sqrt(7)/7",
+    "sqrt(7)/14"
+   ],
+   "k": 2,
+   "n": 8,
+   "seconds": 0.01,
+   "terms": 7
+  },
+  "D(8,3)": {
+   "coeffs": [
+    "2*sqrt(7)/7",
+    "-2*sqrt(7)/7",
+    "-sqrt(7)/14",
+    "-sqrt(7)/14",
+    "-sqrt(7)/14",
+    "-sqrt(7)/14"
+   ],
+   "k": 3,
+   "n": 8,
+   "seconds": 0.02,
+   "terms": 6
+  },
+  "D(8,4)_3": {
+   "coeffs": [
+    "-sqrt(35)/35",
+    "4*sqrt(35)/35",
+    "4*sqrt(35)/35"
+   ],
+   "k": 4,
+   "n": 8,
+   "seconds": 0.01,
+   "terms": 3
+  },
+  "W_4": {
+   "coeffs": [
+    "sqrt(2)/2",
+    "sqrt(2)/2"
+   ],
+   "k": 1,
+   "n": 4,
+   "seconds": 0.08,
+   "terms": 2
+  },
+  "W_5_pairs": {
+   "coeffs": [
+    "sqrt(10)/5",
+    "sqrt(10)/5",
+    "sqrt(5)/5"
+   ],
+   "k": 1,
+   "n": 5,
+   "seconds": 0.01,
+   "terms": 3
+  },
+  "W_5_sym": {
+   "coeffs": [
+    "2*sqrt(5)/5",
+    "2*sqrt(5)/5",
+    "-sqrt(5)/5"
+   ],
+   "k": 1,
+   "n": 5,
+   "seconds": 0.01,
+   "terms": 3
+  },
+  "W_6_pairs": {
+   "coeffs": [
+    "sqrt(3)/3",
+    "sqrt(3)/3",
+    "sqrt(3)/3"
+   ],
+   "k": 1,
+   "n": 6,
+   "seconds": 0.01,
+   "terms": 3
+  },
+  "W_7_pairs": {
+   "coeffs": [
+    "sqrt(14)/7",
+    "sqrt(14)/7",
+    "sqrt(14)/7",
+    "sqrt(7)/7"
+   ],
+   "k": 1,
+   "n": 7,
+   "seconds": 0.01,
+   "terms": 4
+  },
+  "W_8_pairs": {
+   "coeffs": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "k": 1,
+   "n": 8,
+   "seconds": 0.0,
+   "terms": 4
+  }
+ }
+}

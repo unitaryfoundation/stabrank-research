@@ -1,0 +1,326 @@
+\input{preamble}
+
+\title{Obstructions to superlinear lower bounds at a fixed\\
+Dicke layer, I: counting, pointwise, and conditioning routes}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note collects the negative results about lower bounds on
+$\chi(\dk{n}{k})$ for fixed $k$: each route that has been tried either
+ends in a proved statement that is linear or coefficient-weighted, or
+in a proved obstruction saying why it cannot certify more than a
+constant, a logarithm, or a linear function of $n$. This first part
+treats the projection-separation, pointwise, Gram-conditioning, dual,
+and magic-state-extraction routes; Note~8b treats the $\pi$-adic and
+Gowers-norm routes. Nothing in either part proves a superlinear bound at
+any layer $k \geq 2$, and nothing shows that one is false.
+
+\section{Setting}
+
+Notation is that of Note~0. Throughout, $\delta_{n,k} = \sum_{i \leq r}
+c_i s_i$ is a decomposition of the layer indicator into stabilizer
+states $s_i = \ind{A_i}\, i^{q_i}$, taken unnormalized with all
+amplitudes in $\{\pm 1, \pm i\}$ on the affine flat $A_i$ of dimension
+$d_i$; $\hat s_i = 2^{-d_i/2} s_i$ is the unit-norm version. The
+stabilizer fidelity $F(\psi) = \max_{s \in \Stab_n}
+\abs{\braket{s}{\psi}}^2$ satisfies $F(\dk{n}{k}) \leq C_k/\binom{n}{k}$
+with $C_k < \infty$ (Note~7). For a vector $a \in \complex^r$,
+$\norm{a}_2$ is its Euclidean norm.
+
+\section{Projection separation}
+
+Note~3 (Theorem~5) proves that an induction which removes a bounded
+number of terms of an arbitrary decomposition per bounded number of
+qubits certifies at most a linear bound, and that a superlinear bound
+by that mechanism at layer $k$ would need a stabilizer map losing an
+unbounded number of terms per qubit. No such map is known. This is the
+only obstruction in the series that is stated for the mechanism as a
+whole; the remaining sections treat the other routes one at a time.
+
+\section{Pointwise methods}
+
+\begin{proposition}
+\label{prop:cells}
+Let $\xi(x) = (s_1(x), \dots, s_r(x)) \in (\{0, \pm 1, \pm i\})^r$ be
+the vector of term values at $x$. Then $\delta_{n,k} \in \Span(s_1,
+\dots, s_r)$ if and only if there is $c \in \complex^r$ with $c \cdot
+\xi(x) = 0$ for every $x \notin \Lam{n}{k}$ and $c \cdot \xi(x) = 1$ for
+every $x \in \Lam{n}{k}$, where $c \cdot \xi = \sum_i c_i \xi_i$. In
+particular, in every decomposition $\delta_{n,k}(x) = \Phi(s_1(x),
+\dots, s_r(x))$ for the linear function $\Phi(\xi) = c \cdot \xi$.
+\end{proposition}
+
+\begin{proof}
+Both statements read the identity $\sum_i c_i s_i(x) = \delta_{n,k}(x)$
+pointwise.
+\end{proof}
+
+\begin{definition}
+The stabilizer function complexity $\op{sfc}(f)$ of a function $f$ on
+$\F_2^n$ is the least $m$ such that $f(x) = \Phi(t_1(x), \dots,
+t_m(x))$ for every $x$, for some stabilizer states $t_1, \dots, t_m$
+and some function $\Phi \colon \complex^m \to \complex$.
+\end{definition}
+
+By Proposition~\ref{prop:cells}, $\op{sfc}(\delta_{n,k}) \leq
+\chi(\dk{n}{k})$. A lower-bound argument that uses only the pointwise
+dependence of the target on the term values, that is, an argument valid
+for every representation $f = \Phi(t_1, \dots, t_r)$ with arbitrary
+$\Phi$, can therefore certify at most $r \geq \op{sfc}(f)$.
+
+\begin{theorem}
+\label{thm:sfc}
+Let $n \geq 2$ and $1 \leq k \leq n$. Then $\op{sfc}(\delta_{n,k}) \leq
+m$ for every integer $m > e (k + 2) \bigl( (k + 2) \ln n + \ln 2
+\bigr)$. Consequently every lower-bound argument whose only input is the
+pointwise dependence of Proposition~\ref{prop:cells} certifies at most
+$r = O_k(\log n)$.
+\end{theorem}
+
+\begin{proof}
+For $S \subseteq \{1, \dots, n\}$ let $u_S$ be the indicator of the
+coordinate subspace $\{x : x_j = 0 \text{ for all } j \in S\}$, a
+stabilizer state. Call a pair $(x, j)$ with $\abs{x} \leq k + 1$ and $j
+\notin \supp x$ separated by $S$ if $S \cap \supp x = \emptyset$ and $j
+\in S$. Choose $m$ random sets $S_1, \dots, S_m$, each containing every
+coordinate independently with probability $p = 1/(k + 2)$. A fixed pair
+is separated by a fixed $S_t$ with probability $(1 - p)^{\abs{x}} p \geq
+(1 - 1/(k+2))^{k+1}/(k + 2) \geq 1/(e(k + 2))$, using $(1 - 1/M)^{M -
+1} \geq e^{-1}$ for $M \geq 2$. The number of pairs is at most $n
+\sum_{w \leq k+1} \binom{n}{w} \leq n \sum_{w \leq k + 1} n^w / w! \leq
+2 n^{k+2}$, since $\sum_{w \leq t} n^w/w! \leq n^t \sum_{i \geq 0}
+2^{-i}$ for $n \geq 2$. So the probability that some pair is separated
+by none of the $S_t$ is at most $2 n^{k+2} (1 - 1/(e(k+2)))^m \leq
+\exp\bigl( (k + 2) \ln n + \ln 2 - m/(e(k+2)) \bigr)$, which is less
+than $1$ for the stated $m$. Fix such a family.
+
+Given $x$, let $Y(x)$ be the intersection of the sets $\{1, \dots, n\}
+\setminus S_t$ over those $t$ with $u_{S_t}(x) = 1$, with $Y(x) = \{1,
+\dots, n\}$ if there is no such $t$. Since $u_{S_t}(x) = 1$ means $\supp
+x \cap S_t = \emptyset$, we have $\supp x \subseteq Y(x)$ always. If
+$\abs{x} \leq k + 1$ and $j \notin \supp x$, some $S_t$ separates $(x,
+j)$, so $u_{S_t}(x) = 1$ and $j \notin Y(x)$; hence $Y(x) = \supp x$. If
+$\abs{x} \geq k + 2$ then $\abs{Y(x)} \geq \abs{x} \geq k + 2$.
+Therefore $\delta_{n,k}(x) = 1$ exactly when $\abs{Y(x)} = k$, and
+$Y(x)$ is a function of $(u_{S_1}(x), \dots, u_{S_m}(x))$. The
+consequence is immediate: an argument valid for every representation
+applies to this one.
+\end{proof}
+
+\begin{corollary}
+\label{cor:psv}
+The restriction argument of~\cite{peleg2022lower} derives its
+conclusion from two points of a common affine subspace of dimension at
+least $n - 3r$ at which every term takes the same value, using nothing
+about the target beyond the pointwise dependence of
+Proposition~\ref{prop:cells}. It therefore needs $r < n/3$ to start,
+certifies at most $r = \Omega(n)$ by construction, and by
+Theorem~\ref{thm:sfc} no refinement of it that keeps only the pointwise
+dependence certifies more than $O_k(\log n)$ at any layer.
+\end{corollary}
+
+Theorem~\ref{thm:sfc} also locates where the coefficients enter: the
+whole content of Proposition~\ref{prop:cells} beyond the pointwise
+dependence is that $\Phi$ is linear.
+
+\section{The Gram-conditioning criterion}
+
+Fix a decomposition $\dk{n}{k} = \sum_{i \leq r} a_i \hat s_i$ into
+unit-norm stabilizer states with $r = \chi(\dk{n}{k})$, so that the
+$\hat s_i$ are linearly independent. Let $G$ be the Gram matrix $G_{ij}
+= \braket{\hat s_i}{\hat s_j}$, positive definite, with least eigenvalue
+$\lambda_{\min}(G)$, and let $b_i = \braket{\hat s_i}{\dk{n}{k}}$.
+
+\begin{proposition}
+\label{prop:gram}
+Fix $k$, and suppose that for each sufficiently large $n$ some minimal
+decomposition of $\dk{n}{k}$ satisfies $\lambda_{\min}(G) \geq c\,
+r^{-\beta}$ for constants $c > 0$ and $\beta \geq 0$ independent of
+$n$. Then $\chi(\dk{n}{k}) = \Omega_k(n^{k/(1 + \beta)})$, which is
+superquadratic when $\beta < 1/2$ at $k = 3$ and when $\beta < 3/2$ at
+$k = 5$. The hypothesis is equivalent, up to constants, to $\norm{a}_2^2
+\leq c^{-2} r^{1 + 2\beta} F(\dk{n}{k})$, and its unconditional
+counterpart is the inequality $r \norm{a}_2^2 \geq \binom{n}{k}/C_k$ of
+Note~7.
+\end{proposition}
+
+\begin{proof}
+From $\dk{n}{k} = \sum_j a_j \hat s_j$ we get $b = G a$, so $a = G^{-1}
+b$ and
+\begin{equation}
+    1 = \norm{\dk{n}{k}}^2 = a^{*} G a = b^{*} G^{-1} b \leq
+    \frac{\norm{b}_2^2}{\lambda_{\min}(G)} \leq \frac{r
+    F(\dk{n}{k})}{\lambda_{\min}(G)} \leq \frac{C_k\, r^{1 +
+    \beta}}{c \binom{n}{k}},
+\end{equation}
+using $\abs{b_i}^2 \leq F(\dk{n}{k})$ for each $i$ and the bound of
+Note~7. Rearranging gives $r^{1 + \beta} \geq c \binom{n}{k}/C_k$, hence
+$r = \Omega_k(n^{k/(1+\beta)})$; and $k/(1 + \beta) > 2$ exactly when
+$\beta < k/2 - 1$. For the equivalence, $\norm{a}_2^2 = b^{*} G^{-2} b
+\leq r F(\dk{n}{k})/\lambda_{\min}(G)^2$, so the eigenvalue hypothesis
+gives the norm bound; conversely the norm bound inserted into $r
+\norm{a}_2^2 \geq 1/F$ (Note~7) gives $r^{2 + 2\beta} \geq c^2/F^2$,
+the same exponent.
+\end{proof}
+
+The hypothesis is the cancellation problem itself, not an intermediate
+lemma: it asserts that an optimal decomposition does not cancel more
+than polynomially, which is a statement about all $r$-tuples of
+stabilizer states whose span contains the target. Nothing proved in
+this series supports it or refutes it. The discreteness of stabilizer
+overlaps gives only $\lambda_{\min}(G) \geq 2^{-O(nr)}$: writing $G =
+V^{*} V$ with $V$ the matrix whose columns are the $\hat s_i$, the
+matrix $2^{\sum_i d_i} G$ has entries in $\integer[i]$ and is
+positive definite, so its determinant is a positive integer, whence
+$\det G \geq 2^{-nr}$ and $\lambda_{\min}(G) \geq \det G /
+\lambda_{\max}(G)^{r-1} \geq 2^{-nr} r^{-(r-1)}$, which is useless here.
+On the twenty-eight exact optimal decompositions of Notes~5 and~6 and
+of the magic state to six copies the least Gram eigenvalue is at least
+$0.28$; at ranks at most seven this is consistent with every $\beta
+\geq 0$ and is evidence of nothing asymptotic.
+
+\section{The dual method}
+
+A vector $\psi$ lies in $\Span(s_1, \dots, s_r)$ if and only if every
+linear functional vanishing on all $s_i$ vanishes on $\psi$. For a
+finite family $\mathcal{F}$ of nonzero vectors and a vector $v$ let
+$h_{\mathcal{F}}(v) = \abs{\{\tau \in \mathcal{F} : \braket{\tau}{v}
+\neq 0\}}$. If $\psi = \sum_{i \leq r} c_i s_i$ then every $\tau$
+orthogonal to all $s_i$ is orthogonal to $\psi$, so $h_{\mathcal{F}}
+(\psi) \leq \sum_i h_{\mathcal{F}}(s_i)$ and
+\begin{equation}
+    \label{eq:counting}
+    r \geq \frac{h_{\mathcal{F}}(\psi)}{\max_{s \in \Stab_n}
+    h_{\mathcal{F}}(s)} .
+\end{equation}
+
+\begin{theorem}
+\label{thm:design}
+For every $n \geq 1$, every finite family $\mathcal{F}$ of nonzero
+vectors in $\complex^{\F_2^n}$, and every nonzero $\psi$, the right
+side of~\eqref{eq:counting} is less than $2$.
+\end{theorem}
+
+\begin{proof}
+Let $s$ be a uniformly random element of $\Stab_n$ and $D = 2^n$. The
+unit stabilizer states form a complex projective
+$2$-design~\cite{gross2007evenly}, so for a fixed nonzero $\tau$ the
+random variable $X = \abs{\braket{\tau}{s}}^2$ has the Haar moments $\E
+X = \norm{\tau}^2/D$ and $\E X^2 = 2 \norm{\tau}^4/(D(D + 1))$, where
+$\norm{\tau}$ is the Euclidean norm. The Paley--Zygmund inequality
+$\Pr[X > 0] \geq (\E X)^2/\E X^2$ gives $\Pr[\braket{\tau}{s} \neq 0]
+\geq (D + 1)/(2D) > 1/2$. Summing over $\tau \in \mathcal{F}$, $\E_s
+h_{\mathcal{F}}(s) > \abs{\mathcal{F}}/2$, so some stabilizer state has
+$h_{\mathcal{F}}(s) > \abs{\mathcal{F}}/2 \geq h_{\mathcal{F}}(\psi)/2$.
+\end{proof}
+
+The weighted variants of the count, $\sum_\tau
+\abs{\braket{\tau}{v}}^2$ and the like, are Parseval-type quantities
+whose comparison between target and terms reintroduces the
+coefficients; they are the fidelity bound again.
+
+\begin{proposition}
+\label{prop:isotypic}
+For a linear map $L$ on $\complex^{\F_2^n}$ let $\chi_L(\psi)$ be the
+least number of stabilizer states $t_j$ with $L\psi \in \Span(L t_j)$,
+so that $\chi_L(\psi) \leq \chi(\psi)$. For the symmetrizer $P$, the
+average of the qubit permutations $P_\pi$ over all $\pi$, and for the
+restriction $R_k \colon \psi \mapsto \psi|_{\Lam{n}{k}}$, one has
+$\chi_P(\delta_{n,k}) = \chi_{R_k}(\delta_{n,k}) = 1$; more generally
+$\chi_L(\delta_{n,k}) = 1$ for every $L$ that maps some stabilizer
+state to a nonzero multiple of $L \delta_{n,k}$.
+\end{proposition}
+
+\begin{proof}
+$P \ket{x} = \binom{n}{k}^{-1} \delta_{n,k}$ for $\abs{x} = k$, and
+$R_k \ket{+}^{\otimes n} = R_k \delta_{n,k}$, the constant function $1$
+on the layer; both $\ket{x}$ and $\ket{+}^{\otimes n}$ are stabilizer
+states.
+\end{proof}
+
+The counting form of the dual method is thus dead by the $2$-design
+property, and the fixed-map form collapses on every permutation
+equivariant map because point masses are stabilizer states. What
+remains is the adapted form, a certificate vector in the orthogonal
+complement of the terms that is not orthogonal to the target;
+constructing it for an arbitrary set of terms is what the
+projection-separation induction does, with the linear ceiling of
+Note~3.
+
+\section{Extracting magic states}
+
+The lower bound $\chi(T^{\otimes m}) = \Omega(m^2/\log^2
+m)$~\cite{mehraban2024quadratic, gosset2026state} is a resource
+conversion: a generic state on $q$ qubits has rank $2^q$ by dimension,
+it is prepared to error $\epsilon$ by a Clifford circuit with
+$O(2^{q/2} \sqrt{\log(1/\epsilon)})$ gates $T$, and the rank of the output of
+such a circuit is at most that
+of the consumed magic states. Running this on a fixed Dicke layer is
+blocked in both directions.
+
+\begin{proposition}
+\label{prop:extract}
+Suppose $c_T > 0$. If a postselected map sends $\dk{n}{k}$ to a nonzero
+multiple of $T^{\otimes m}$, then $m \leq k \log_2 n / c_T$. Hence,
+under the magic-state conjecture in its weakest form, no
+Clifford-plus-postselection protocol extracts more than $O(\log n)$
+magic states from a Dicke state at a fixed layer, and the magic states
+extracted certify at most $\chi(T^{\otimes O(\log n)}) = O(\log^2 n)$.
+Unconditionally, every postselected image of $\dk{n}{2}$ has rank at
+most $(3/32) n^2 + o(n^2)$, so a generic image on $q$ qubits needs $q
+\leq 2 \log_2 n + O(1)$.
+\end{proposition}
+
+\begin{proof}
+By Note~0, $\chi(T^{\otimes m}) \geq 2^{c_T m}$, and by projection
+monotonicity $\chi(T^{\otimes m}) \leq \chi(\dk{n}{k}) \leq
+\binom{n}{k} \leq n^k$, the middle inequality because $\delta_{n,k}$ is
+a sum of $\binom{n}{k}$ point masses. So $c_T m \leq k \log_2 n$. The
+last claim is projection monotonicity with the bound of Note~6, and a
+generic state on $q$ qubits has rank $2^q$.
+\end{proof}
+
+The property of $T^{\otimes m}$ that the counting argument uses, a
+tensor power consumed one factor at a time with an exponential gap
+between the rank of the resource and the rank of what it prepares, is
+exactly what a single Dicke state of polynomial rank lacks; and the
+property the Dicke state has, an explicit sparse support with a
+combinatorial description, is used by no step of that argument.
+
+\section{What would be needed, and what is open}
+
+Every coefficient-free quantity examined above is either satisfied by
+a single full-support term or blind to phases. A superlinear bound
+needs an invariant that is additive or subadditive over terms, bounded
+on every stabilizer state including $\ket{+}^{\otimes n}$, the parity
+indicators, and the point masses, and of order $n^2$ on $\delta_{n,2}$;
+by subadditivity over the $\binom{n}{2}$ point masses such an invariant
+must be nearly additive on the layer, and it must assign to the
+sixteen-edge tile of Note~6 at most three times the value of a point
+mass although the tile is a sum of sixteen point masses. No candidate
+with these properties was found in the counting, dual, or constraint
+toolkits treated here or in the algebraic and analytic toolkits of
+Note~8b, and the theorems of both parts rule out the natural ones.
+The one route left standing is the conditioning route of
+Proposition~\ref{prop:gram}, which is a correct reduction to a
+quantitative statement about minimal decompositions, falsifiable cell
+by cell as the exact table of Note~5 grows, but not a proof.
+
+\begin{problem}
+\label{prob:open}
+Is the orthogonal complement of every finite set of stabilizer states
+spanned by the stabilizer states it contains? A positive answer says
+that non-membership of a target in a span always has a stabilizer-state
+certificate; it holds in every case tested on at most four qubits, and
+that is data, not a theorem. Is there any lower bound on
+$\lambda_{\min}(G)$, or upper bound on $\norm{a}_2$, for an arbitrary
+minimal decomposition of $\dk{n}{k}$?
+\end{problem}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

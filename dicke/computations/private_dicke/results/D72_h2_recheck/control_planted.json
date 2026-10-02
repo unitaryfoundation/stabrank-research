@@ -1,0 +1,202 @@
+{
+ "what": "planted cancelling-pair controls (h2_recheck.py --control --covers 0 --cap 300 --seed 7, one shape per process)",
+ "runs": [
+  {
+   "cover": [
+    167,
+    1285
+   ],
+   "shape": "line/point",
+   "orbit": 1382,
+   "state": 33511,
+   "states_carrying_planted_orbit": 1,
+   "planted_visible_state_survives": true,
+   "stage2": {
+    "flat_pairs": 23,
+    "assignments": 16673
+   },
+   "flats": [
+    [
+     2,
+     4
+    ],
+    [
+     4
+    ]
+   ],
+   "stage1_states": [
+    141,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "planted_orbit_survives": true,
+   "stage2_solutions": 34688,
+   "planted_pair_recovered": true,
+   "seconds_recheck": 220.4,
+   "hidden_matcher": {
+    "hits": 0,
+    "genuine": 0,
+    "planted_found": false,
+    "timed_out": true,
+    "seconds": 300.2,
+    "point_solutions": null,
+    "unborn_dropped": null,
+    "hit_kinds": []
+   }
+  },
+  {
+   "cover": [
+    167,
+    1285
+   ],
+   "shape": "plane/point",
+   "orbit": 1382,
+   "state": 33511,
+   "states_carrying_planted_orbit": 1,
+   "planted_visible_state_survives": true,
+   "stage2": {
+    "flat_pairs": 21,
+    "assignments": 156
+   },
+   "flats": [
+    [
+     1,
+     2,
+     4,
+     7
+    ],
+    [
+     4
+    ]
+   ],
+   "stage1_states": [
+    141,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "planted_orbit_survives": true,
+   "stage2_solutions": 12,
+   "planted_pair_recovered": true,
+   "seconds_recheck": 6.6,
+   "hidden_matcher": {
+    "hits": 0,
+    "genuine": 0,
+    "planted_found": false,
+    "timed_out": true,
+    "seconds": 300.2,
+    "point_solutions": null,
+    "unborn_dropped": null,
+    "hit_kinds": []
+   }
+  },
+  {
+   "cover": [
+    167,
+    1285
+   ],
+   "shape": "line/line2",
+   "orbit": 1382,
+   "state": 33511,
+   "states_carrying_planted_orbit": 1,
+   "planted_visible_state_survives": true,
+   "stage2": {
+    "flat_pairs": 23,
+    "assignments": 1703
+   },
+   "flats": [
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "stage1_states": [
+    141,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "planted_orbit_survives": true,
+   "stage2_solutions": 2452,
+   "planted_pair_recovered": true,
+   "seconds_recheck": 19.1,
+   "hidden_matcher": {
+    "hits": 0,
+    "genuine": 0,
+    "planted_found": false,
+    "timed_out": true,
+    "seconds": 300.2,
+    "point_solutions": null,
+    "unborn_dropped": null,
+    "hit_kinds": []
+   }
+  },
+  {
+   "cover": [
+    167,
+    1285
+   ],
+   "shape": "plane/plane",
+   "orbit": 1382,
+   "state": 33511,
+   "states_carrying_planted_orbit": 1,
+   "planted_visible_state_survives": true,
+   "stage2": {
+    "flat_pairs": 1,
+    "assignments": 128
+   },
+   "flats": [
+    [
+     1,
+     2,
+     4,
+     7
+    ],
+    [
+     1,
+     2,
+     4,
+     7
+    ]
+   ],
+   "stage1_states": [
+    141,
+    30,
+    57,
+    1,
+    1,
+    1,
+    1
+   ],
+   "planted_orbit_survives": true,
+   "stage2_solutions": 16,
+   "planted_pair_recovered": true,
+   "seconds_recheck": 5.9,
+   "hidden_matcher": {
+    "hits": 0,
+    "genuine": 0,
+    "planted_found": false,
+    "timed_out": true,
+    "seconds": 300.1,
+    "point_solutions": null,
+    "unborn_dropped": null,
+    "hit_kinds": []
+   }
+  }
+ ],
+ "sha256": "ffc2f2c2acedb6c914253c20d7f34e09dd156bf40ea5308c67c4cab09996e4f8"
+}

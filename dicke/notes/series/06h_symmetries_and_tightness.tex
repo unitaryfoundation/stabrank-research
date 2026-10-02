@@ -1,0 +1,263 @@
+\input{preamble}
+
+\newcommand{\Dec}{\mathcal{D}}
+\newcommand{\Cl}{\mathcal{G}}
+
+\title{Clifford symmetries act on optimal decompositions,\\ and where
+the linear lower bound is tight}
+\date{September 30, 2026. Private note for discussion; not for circulation.}
+
+\begin{document}
+\maketitle
+
+\noindent
+Note~6e proves that every Pauli symmetry of a target fixes, up to sign,
+every term of every optimal decomposition. This note records what a
+general Clifford symmetry does instead: it permutes the finite set of
+optimal decompositions, it fixes terms only when it is a Pauli or a
+square root of a Pauli, and the per-term statement fails already for a
+qubit transposition acting on $\wst{4}$; the unique optimal
+decompositions of Note~5 are therefore invariant under the whole
+Clifford symmetry group, and no per-term constraint beyond the Pauli
+ones is available for the $W$ product. The second half classifies the
+cells where the linear lower bound $\ceil{(n - k + 1)/2}$ of Note~3 is
+attained: at $k = 1$, at six cells with $n - k \leq 4$, and at no other
+cell with $n - k \leq 7$, the strictness at fifteen cells resting on the
+rank-$4$ exclusion at $(7, 2)$ of Note~5b.
+
+\section{Statement}
+
+Notation is that of Note~0 and Note~6e. For a nonzero vector $\phi$ on
+$n$ qubits, $G_\phi$ is the set of Hermitian Pauli operators $P$ with
+$P\phi = \pm\phi$, modulo phase; $\Cl_\phi$ is the group of Clifford
+unitaries $C$ with $C\phi \in \complex^{\times}\phi$, modulo phase, so
+that $G_\phi \subseteq \Cl_\phi$; and $\Dec(\phi)$ is the set of
+optimal decompositions of $\phi$, each recorded as the set of its terms
+up to nonzero scalars. Since the stabilizer states on $n$ qubits form a
+finite set up to scalars, $\Dec(\phi)$ is finite. From Note~5 we use
+$u_{n,\epsilon}$ and $v_{n,\epsilon}$, the indicator of the strings of
+weight $\equiv \epsilon$ modulo $2$ and its image under $S^{\otimes n}$,
+and $g_n = \ket{0^n} + \ket{1^n}$; from Note~0 the qubit permutations
+$P_\pi$, the phase gate $S$, and $K_n = \prod_{i < j} CZ_{ij}$. For
+Dicke states $L(n, k) = \ceil{(n - k + 1)/2}$ is the linear bound of
+Note~3, and $\psi_{a,b} = \wst{a} \otimes \wst{b}$ as in Note~6e.
+
+\begin{theorem}[the action on optimal decompositions]
+\label{thm:clifford}
+\begin{enumerate}
+\item $\Cl_\phi$ acts on $\Dec(\phi)$ by $\mathcal{T} \mapsto
+C\mathcal{T} = \{Cs : s \in \mathcal{T}\}$. If $\phi = \sum_{s \in
+\mathcal{T}} c_s s$ and $C\phi = \lambda\phi$, then $\phi =
+\lambda^{-1} \sum_s c_s Cs$.
+\item Every $P \in G_\phi$ acts trivially: $Ps \propto s$ for every
+term $s$ of every $\mathcal{T} \in \Dec(\phi)$. The same holds for
+every Clifford unitary of the form $C = (\I + iP)/\sqrt 2$ with $P$ a
+Hermitian Pauli: if $C \in \Cl_\phi$ then $P \in G_\phi$.
+\item If $\abs{\Dec(\phi)} = 1$ then the unique optimal decomposition
+is $\Cl_\phi$-invariant as a set of rays. In general $\Dec(\phi)$ is a
+disjoint union of $\Cl_\phi$-orbits, the orbit of $\mathcal{T}$ having
+$[\Cl_\phi : \Cl_{\phi, \mathcal{T}}]$ elements, where $\Cl_{\phi,
+\mathcal{T}}$ is the set-stabilizer of $\mathcal{T}$.
+\item The per-term statement fails for non-Pauli symmetries. For $\phi
+= \wst{4}$ the transposition $C = P_{(13)}$ lies in $\Cl_\phi$, the
+pairing $\mathcal{T} = \{(\ket{01} + \ket{10}) \otimes \ket{00},\
+\ket{00} \otimes (\ket{01} + \ket{10})\}$ is an optimal decomposition,
+and $Cs \not\propto s$ for both of its terms. More generally
+$\Dec(\wst{2m})$ contains the $(2m - 1)!!$ perfect matchings of the
+complete graph on $2m$ vertices as distinct optimal decompositions
+forming one $S_{2m}$-orbit, and $\Dec(\wst{3})$ contains the three
+matchings and the symmetric decomposition $\{u_{3,1}, \ket{111}\}$,
+which form two $S_3$-orbits.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}[Dicke states and the $W$ product]
+\label{cor:dicke}
+\begin{enumerate}
+\item For $0 < k < n$, $\Cl_{\delta_{n,k}}$ contains the qubit
+permutations, $S^{\otimes n}$, $K_n$, and $Z^{\otimes n}$, with
+eigenvalues $1$, $i^k$, $(-1)^{\binom{k}{2}}$, and $(-1)^k$, and
+$X^{\otimes n}$ when $k = n/2$. The unique optimal decompositions of
+$\delta_{5,2}$, $\delta_{6,2}$, $\delta_{7,3}$, and $\delta_{8,4}$
+(Note~5) are invariant under all of these.
+\item For $n \geq 5$ and $0 < k < n$, either every optimal
+decomposition of $\delta_{n,k}$ is invariant under the alternating
+group $A_n$, or $\abs{\Dec(\delta_{n,k})} \geq n$.
+\item $\Cl_{\psi_{a,b}}$ contains $S_a \times S_b$, the side swap when
+$a = b$, $S^{\otimes a} \otimes \I$, $\I \otimes S^{\otimes b}$, $K_a
+\otimes \I$, $\I \otimes K_b$, and the Pauli symmetries $Z_L =
+Z^{\otimes a} \otimes \I$ and $Z_R = \I \otimes Z^{\otimes b}$. Only
+$Z_L$ and $Z_R$ constrain individual terms (Note~6e, Corollary~2); the
+others permute $\Dec(\psi_{a,b})$. The two optimal decompositions of
+$\psi_{3,3}$ (Note~6e, Theorem~4) are each $S_3 \times S_3$-invariant.
+\end{enumerate}
+\end{corollary}
+
+\begin{theorem}[where the linear bound is tight]
+\label{thm:tight}
+Let $1 \leq k \leq n/2$.
+\begin{enumerate}
+\item $\chi(\dk{n}{k}) = L(n, k)$ for $k = 1$ and every $n$, and at
+$(4,2)$, $(5,2)$, $(6,2)$, $(6,3)$, $(7,3)$, $(8,4)$, by the
+decompositions
+\begin{align}
+    \delta_{4,2} &= u_{4,0} - g_4, &
+    \delta_{5,2} &= \frac{1}{2}(u_{5,0} - v_{5,0}), \nonumber \\
+    \delta_{6,2} &= \frac{1}{2}(u_{6,0} - v_{6,0}) - \ket{1^6}, &
+    \delta_{6,3} &= \frac{1}{2}(u_{6,1} + i v_{6,1}),
+    \label{eq:tightdec} \\
+    \delta_{7,3} &= \frac{1}{2}(u_{7,1} + i v_{7,1}) - \ket{1^7}, &
+    \delta_{8,4} &= \frac{1}{2}(u_{8,0} + v_{8,0}) - g_8. \nonumber
+\end{align}
+These are all the cells with $n - k \leq 4$, and among the cells with
+$n - k \leq 7$ they are exactly the cells of equality.
+\item $\chi(\dk{n}{k}) \geq 5 > L(n, k)$ at the fifteen cells with $k
+\geq 2$ and $5 \leq n - k \leq 7$: $(7,2)$, $(8,3)$, $(9,4)$, $(10,5)$,
+$(8,2)$, $(9,3)$, $(10,4)$, $(11,5)$, $(12,6)$, $(9,2)$, $(10,3)$,
+$(11,4)$, $(12,5)$, $(13,6)$, $(14,7)$; the excess over $L$ is $2$ when
+$n - k = 5$ and $1$ when $n - k \in \{6, 7\}$. This rests on
+$\chi(\dk{7}{2}) \geq 5$, the rank-$4$ exclusion of Note~5b.
+\end{enumerate}
+\end{theorem}
+
+\begin{problem}
+\label{prob:tight}
+Is $L(n, k)$ attained at any cell with $k \geq 2$ and $n - k \geq 8$?
+At such cells $L(n, k) \geq 5$, so the slice to $(7, 2)$ gives nothing
+beyond $L$, and no other lower bound in the series exceeds $L$ there;
+for $k \geq 5$ the first candidate cell is $(k + 8, k)$.
+\end{problem}
+
+\section{Proofs}
+
+\begin{proof}[Proof of Theorem~\ref{thm:clifford}]
+Item~1. A Clifford unitary maps stabilizer states to stabilizer states
+and is invertible, so $C\mathcal{T}$ is a set of $\chi(\phi)$
+stabilizer states whose span contains $C\phi \propto \phi$; hence
+$C\mathcal{T} \in \Dec(\phi)$, and applying $C$ to $\phi = \sum_s c_s
+s$ gives the coefficient formula. Since $(C_1 C_2)\mathcal{T} =
+C_1(C_2\mathcal{T})$ and phases do not change rays, this is a group
+action of $\Cl_\phi$.
+
+Item~2. The first statement is Lemma~1 of Note~6e. If $(\I + iP)\phi =
+\sqrt 2 \lambda \phi$ then $P\phi = -i(\sqrt 2 \lambda - 1)\phi$, so
+$\phi$ is an eigenvector of $P$; as $P^2 = \I$ the eigenvalue is $\pm
+1$, so $P \in G_\phi$, and the first statement applies.
+
+Item~3 is the orbit decomposition of a finite group action: the orbits
+partition $\Dec(\phi)$, and the orbit of $\mathcal{T}$ is in bijection
+with the cosets of its set-stabilizer. If $\abs{\Dec(\phi)} = 1$ the
+single element is fixed by every $C$.
+
+Item~4. $P_{(13)}$ permutes the strings of weight one, so it fixes
+$\wst{4}$. The pairing is the identity $\delta_{4,1} = (\ket{01} +
+\ket{10}) \otimes \ket{00} + \ket{00} \otimes (\ket{01} + \ket{10})$
+with two stabilizer terms, and it is optimal since $\chi(\wst{4}) = 2$
+(Note~3). The transposition sends the first term, supported on
+$\{1000, 0100\}$, to the vector supported on $\{0010, 0100\}$, and the
+second term, supported on $\{0010, 0001\}$, to the vector supported on
+$\{1000, 0001\}$; neither image is proportional to either term, as the
+supports differ. For $\wst{2m}$, each perfect matching $M$ of the
+complete graph on the $2m$ qubits gives $\delta_{2m,1} = \sum_{\{i,j\}
+\in M} (\ket{e_i} + \ket{e_j})$, a decomposition into $m =
+\chi(\wst{2m})$ stabilizer states, and distinct matchings give distinct
+term sets since the support of a term determines its edge; $S_{2m}$
+acts transitively on perfect matchings. For $\wst{3}$, $u_{3,1} =
+\delta_{3,1} + \ket{111}$, so $\{u_{3,1}, \ket{111}\}$ is a two-term
+decomposition, optimal since $\chi(\wst{3}) = 2$; both terms are
+permutation symmetric, so this decomposition is fixed by $S_3$, while
+the three matchings $\{\ket{e_i} + \ket{e_j}, \ket{e_l}\}$ are permuted
+transitively.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:dicke}]
+Item~1. Qubit permutations preserve weight; $S^{\otimes n}\ket{x} =
+i^{\abs{x}}\ket{x}$, $K_n\ket{x} = (-1)^{\binom{\abs{x}}{2}}\ket{x}$, and
+$Z^{\otimes n}\ket{x} = (-1)^{\abs{x}}\ket{x}$ are constant on the
+layer; $X^{\otimes n}$ maps $\Lam{n}{k}$ onto $\Lam{n}{n-k}$. The
+invariance of the unique decompositions is item~3 of
+Theorem~\ref{thm:clifford}. It can also be read off from the identities
+of Note~5, which are those of~\eqref{eq:tightdec}: $S^{\otimes n}$
+sends $u_{n,\epsilon}$ to $v_{n,\epsilon}$ by definition and
+$v_{n,\epsilon}$ to $Z^{\otimes n} u_{n,\epsilon} = (-1)^\epsilon
+u_{n,\epsilon}$, fixes $\ket{1^n}$ and $g_n$ up to scalars, and for $n =
+8$ the operator $X^{\otimes 8}$ fixes $u_{8,0}$ and $g_8$ and fixes
+$v_{8,0}$ because $i^{8 - \abs{x}} = i^{-\abs{x}} = i^{\abs{x}}$ for even
+$\abs{x}$.
+
+Item~2. Let $\Sigma \leq S_n$ be the set-stabilizer of one optimal
+decomposition $\mathcal{T}$ and suppose $[S_n : \Sigma] = m < n$. The
+action of $S_n$ on the cosets of $\Sigma$ is a homomorphism $S_n \to
+S_m$ whose kernel is a normal subgroup of $S_n$ contained in $\Sigma$;
+for $n \geq 5$ the normal subgroups are $1$, $A_n$, and $S_n$, and the
+kernel is not trivial since $n! > m!$, so $A_n \leq \Sigma$. Hence if
+some optimal decomposition is not $A_n$-invariant, its orbit has at
+least $n$ elements.
+
+Item~3. The listed unitaries multiply $\psi_{a,b}$ by $1$, $i$, or
+$-1$, since each side has weight one. That only $Z_L$ and $Z_R$ are
+Pauli symmetries is Note~6e, Corollary~2, and the others permute
+$\Dec(\psi_{a,b})$ by Theorem~\ref{thm:clifford}. The two three-term
+decompositions of $\psi_{3,3}$ are the two forms of the block identity
+of Note~6b, whose terms $u_A \otimes u_B$, $w_A \otimes w_B$, $\ket{111}
+\otimes \ket{111}$ and $u_A \otimes w_B$, $w_A \otimes u_B$, $\ket{111}
+\otimes \ket{111}$ are permutation symmetric within each side.
+\end{proof}
+
+For the $W$ product the conclusion is negative: a Clifford symmetry
+yields no constraint on an individual term beyond those of its Pauli
+part, so the additive bound of Note~6e cannot be sharpened by this
+route. What the Clifford group adds is the orbit structure of $\Dec$,
+which counts optimal decompositions and says nothing about their size.
+
+\begin{proof}[Proof of Theorem~\ref{thm:tight}]
+Item~1. For $k = 1$ equality is the $W$ theorem, $\chi(\wst{n}) =
+\ceil{n/2} = L(n, 1)$. The six identities are those of Note~5; each is
+verified by evaluating the right side at a string of weight $w$: with
+$v_{n,\epsilon}(x) = i^{\abs{x}}$ on the parity class, $(u_{n,0} -
+v_{n,0})/2$ is $1$ at $w \equiv 2$ and $0$ at $w \equiv 0$ modulo $4$,
+$(u_{n,1} + i v_{n,1})/2$ is $1$ at $w \equiv 3$ and $0$ at $w \equiv
+1$ modulo $4$, and $(u_{n,0} + v_{n,0})/2$ is $1$ at $w \equiv 0$ and
+$0$ at $w \equiv 2$ modulo $4$; the subtracted terms remove the weights
+other than $k$ in the range $0 \leq w \leq n$. Their term counts $2, 2,
+3, 2, 3, 3$ equal $L(n, k) = 2, 2, 3, 2, 3, 3$ at the six cells, and
+$L$ is a lower bound by Note~3. The cells with $1 \leq k \leq n/2$ and
+$n - k \leq 4$ are $(n, 1)$ for $n \leq 5$ and the six listed. With
+item~2 this classifies every cell with $n - k \leq 7$.
+
+Item~2. Let $k \geq 2$ and $n - k \geq 5$. Restricting $k - 2$
+coordinates to $1$ and $n - k - 5$ coordinates to $0$ maps
+$\delta_{n,k}$ to $\delta_{7,2}$ (Note~0), so $\chi(\dk{n}{k}) \geq
+\chi(\dk{7}{2}) \geq 5$ by Note~5b. This exceeds $L(n, k) = \ceil{(n -
+k + 1)/2}$ exactly when $n - k \leq 7$, where $L = 3, 4, 4$ for $n - k
+= 5, 6, 7$. The cells with $2 \leq k \leq n/2$ and $n - k = 5, 6, 7$
+are those with $2 \leq k \leq n - k$, which are the four, five, and six
+cells listed.
+\end{proof}
+
+\section{What it is for, and what is open}
+
+Theorem~\ref{thm:clifford} closes a route that the symmetry lemma of
+Note~6e suggested: the Pauli symmetries of $\psi_{a,b}$ are only $Z_L$
+and $Z_R$, and the larger Clifford symmetry group, although it includes
+$S_a \times S_b$, fixes no further structure of the terms. Its positive
+content is that the uniqueness computations of Note~5 come with
+symmetry for free, and that counting optimal decompositions is an orbit
+count under $S_n$, which gives the dichotomy of item~2 of
+Corollary~\ref{cor:dicke}. Theorem~\ref{thm:tight} says how far the
+linear bound of Note~3 can be improved by the slice to $(7, 2)$ alone:
+by one at twelve cells and by two at three cells, and nowhere else. The
+conjectured truth at the second layer is quadratic, $\chi(\dk{n}{2})
+\approx (3/32) n^2$, so the linear bound is expected to be far from
+tight for all $n \geq 7$; but at $(10, 2)$, for instance, the proved
+bounds are $5 \leq \chi(\dk{10}{2}) \leq 2\chi(\dk{5}{2}) + \gamma(5, 5)
+\leq 11$ (Note~6, Proposition~3, and Note~6b), and $5 = L(10, 2)$.
+
+Open is Problem~\ref{prob:tight}, and with it whether any layer $k \geq
+2$ attains the linear bound infinitely often, which would contradict
+$c^{*}_k > 0$ for that layer. The strictness at the fifteen cells of
+item~2 depends on the rank-$4$ exclusion at $(7, 2)$, a computation
+with stored certificates (Note~5b); the rest of this note is proved in
+prose.
+
+\end{document}

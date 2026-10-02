@@ -1,0 +1,121 @@
+{
+ "cell": [
+  3,
+  3
+ ],
+ "D_size": 36720,
+ "group_order": 36,
+ "orbits": 1763,
+ "classes": [
+  {
+   "cycle_type_L": [
+    3
+   ],
+   "cycle_type_R": [
+    3
+   ],
+   "class_size": 4,
+   "fixed": 27
+  },
+  {
+   "cycle_type_L": [
+    3
+   ],
+   "cycle_type_R": [
+    2,
+    1
+   ],
+   "class_size": 6,
+   "fixed": 48
+  },
+  {
+   "cycle_type_L": [
+    3
+   ],
+   "cycle_type_R": [
+    1,
+    1,
+    1
+   ],
+   "class_size": 2,
+   "fixed": 180
+  },
+  {
+   "cycle_type_L": [
+    2,
+    1
+   ],
+   "cycle_type_R": [
+    3
+   ],
+   "class_size": 6,
+   "fixed": 48
+  },
+  {
+   "cycle_type_L": [
+    2,
+    1
+   ],
+   "cycle_type_R": [
+    2,
+    1
+   ],
+   "class_size": 9,
+   "fixed": 736
+  },
+  {
+   "cycle_type_L": [
+    2,
+    1
+   ],
+   "cycle_type_R": [
+    1,
+    1,
+    1
+   ],
+   "class_size": 3,
+   "fixed": 3120
+  },
+  {
+   "cycle_type_L": [
+    1,
+    1,
+    1
+   ],
+   "cycle_type_R": [
+    3
+   ],
+   "class_size": 2,
+   "fixed": 180
+  },
+  {
+   "cycle_type_L": [
+    1,
+    1,
+    1
+   ],
+   "cycle_type_R": [
+    2,
+    1
+   ],
+   "class_size": 3,
+   "fixed": 3120
+  },
+  {
+   "cycle_type_L": [
+    1,
+    1,
+    1
+   ],
+   "cycle_type_R": [
+    1,
+    1,
+    1
+   ],
+   "class_size": 1,
+   "fixed": 36720
+  }
+ ],
+ "seconds": 0.0,
+ "sha256": "18e47f7bbef14239656c4b6c0931794847fe990c5076d58926a82318fb26d873"
+}
