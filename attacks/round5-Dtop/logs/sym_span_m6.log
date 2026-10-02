@@ -1,0 +1,36 @@
+=== S(6) analysis: 315057600 stabilizer states, chunk=131072
+  16786880/315057600 states, 12s
+  33564096/315057600 states, 25s
+  50423232/315057600 states, 39s
+  67200448/315057600 states, 59s
+  83977664/315057600 states, 78s
+  100754880/315057600 states, 99s
+  117532096/315057600 states, 120s
+  134309312/315057600 states, 142s
+  151086528/315057600 states, 165s
+  167863744/315057600 states, 188s
+  184640960/315057600 states, 214s
+  201418176/315057600 states, 245s
+  218195392/315057600 states, 288s
+  234972608/315057600 states, 338s
+  251749824/315057600 states, 384s
+  268527040/315057600 states, 430s
+  285304256/315057600 states, 471s
+  302081472/315057600 states, 513s
+enumerated 315057600 states in 553s; symmetric states: 18, dim V_m = 6
+V_m basis (Dicke coords, rounded):
+   [ 0.   +0.j     0.   +0.j     0.024+0.014j  0.99 +0.135j -0.   -0.j     0.   +0.j     0.031+0.018j]
+   [-0.   +0.j    -0.   +0.j     0.567+0.229j -0.045+0.j     0.   -0.j     0.   +0.j     0.732+0.295j]
+   [-0.791+0.j  0.   +0.j  0.   +0.j -0.   +0.j -0.612+0.j -0.   +0.j  0.   +0.j]
+   [-0.   +0.j    -0.633+0.314j  0.   +0.j     0.   -0.j     0.   +0.j    -0.633+0.314j -0.   -0.j   ]
+   [-0.612+0.j  0.   +0.j -0.   +0.j  0.   +0.j  0.791+0.j  0.   +0.j -0.   -0.j]
+   [ 0.   +0.j    -0.   +0.j    -0.686-0.393j -0.   +0.j     0.   -0.j     0.   +0.j     0.531+0.305j]
+nonzero rays: 314874522 distinct among 315057582 states; buckets with >=2 states: 179049; max bucket size 9
+states in colliding buckets: 362109
+buckets whose symmetric part completes V_m to Sym_m: 36
+RESULT: S(6) = 8.  bucket size 2, dim(span cap Sym) = 1
+  symmetric part, rows in Dicke coordinates (weight 0..m):
+   [ 0.   +0.j -0.707+0.j  0.   +0.j  0.   +0.j  0.   +0.j  0.707+0.j  0.   +0.j]
+  bucket members (support size, weight-histogram of support):
+   id=115155392 |supp|=32 hist=[0, 6, 0, 20, 0, 6, 0]
+   id=115451328 |supp|=32 hist=[0, 6, 0, 20, 0, 6, 0]

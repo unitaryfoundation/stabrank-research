@@ -1,0 +1,7 @@
+m=6 k=4 target=t: 26387 supports; dictionary size 315057600 (mod global phase)
+  restart 0 sweep 0: residual^2 = -1.5895e-08  [52s]
+FOUND rank-4 decomposition (residual 0.0e+00):
+   term 0: coeff (1+0j), support dim 2, pts [2, 4, 8, 14], phases [0, 0, 0, 0]
+   term 1: coeff (1+0j), support dim 2, pts [14, 16, 32, 62], phases [2, 0, 0, 0]
+   term 2: coeff (1+0j), support dim 1, pts [0, 1], phases [0, 0]
+   term 3: coeff (-1+0j), support dim 0, pts [62], phases [0]

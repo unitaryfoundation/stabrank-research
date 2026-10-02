@@ -1,0 +1,4 @@
+=== rank-2 test for 1_{|x|<=1} on 4 qubits; 36720 states
+enumerated in 0s
+distinct rays 36720, colliding buckets 0, max bucket 1
+RESULT: rank > 2 (no pair of stabilizer states spans the target)

@@ -1,0 +1,33 @@
+---
+id: S0141
+aliases: [S0141]
+kind: lemma
+title: minimality equals hereditary rigidity; closed under sub-web exchange
+status: proved
+priority: normal
+date: 2026-10-02
+round: attacks/round25-exchange
+uses: [S0001, S0041, S0140]
+related: [S0057]
+proofs: [attacks/round25-exchange/03-compression.md]
+referees: []
+superseded_by:
+tags: [exact, 2-adic, exchange]
+statement_sha: 2faa354e3b3680f9
+---
+
+## Statement
+
+A decomposition $t=\sum_{l\le M}b_ls_l$ is rank-attaining ($M=\chi(t)$) iff it is hereditarily rigid ([[S0140]]). If it is, then for every sub-web $W$ and every rank-attaining decomposition $w_W=\sum_{j\le|W|}\beta_jr_j$, the family $\{s_l\}_{l\notin W}\cup\{r_j\}_j$ with coefficients $(b|_{[M]\setminus W},\beta)$ is again a rank-attaining (hence independent, hereditarily rigid) decomposition of $t$, of depth $\max(e(b|_{[M]\setminus W}),e(\beta))$; and every sub-web with its coefficients is a rank-attaining decomposition of its own sum.
+
+## Description
+
+Lemma 1.2 of route 03. The proof is counting terms: a cheaper decomposition of a sub-sum would give fewer than $\chi(t)$ terms; the exchanged family has exactly $\chi(t)$ terms, so it is rank-attaining and independent, and coefficients are read blockwise. This is the formal basis of all exchange arguments: minimality is preserved by exchanging any sub-web for any rank-attaining decomposition of its sum, and depth is tracked blockwise.
+
+## Evidence
+
+`attacks/round25-exchange/03-compression.md` §1, Lemma 1.2.
+
+## History
+
+- 2026-10-02 created and proved in round 25 by agent 03.

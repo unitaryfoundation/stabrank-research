@@ -1,0 +1,14 @@
+m=5 blocks<=2: dictionary 3168 states (3s)
+restart 0: greedy+prune size 6
+restart 0: size 6 (best 6) 3s
+restart 1: greedy+prune size 8
+  improved to 7
+  improved to 6
+restart 1: size 6 (best 6) 3s
+RESULT m=5 target=sym: 6 states
+  blocks=[(0, 1, 2, 3, 4)] |supp|=32 hist=[1, 5, 10, 10, 5, 1]
+  blocks=[(0, 1, 2, 3, 4)] |supp|=16 hist=[1, 0, 10, 0, 5, 0]
+  blocks=[(0, 1, 2, 3, 4)] |supp|=16 hist=[1, 0, 10, 0, 5, 0]
+  blocks=[(0, 1, 2, 3, 4)] |supp|=1 hist=[1, 0, 0, 0, 0, 0]
+  blocks=[(0, 1, 2, 3, 4)] |supp|=2 hist=[1, 0, 0, 0, 0, 1]
+  blocks=[(0, 1, 2, 3, 4)] |supp|=32 hist=[1, 5, 10, 10, 5, 1]

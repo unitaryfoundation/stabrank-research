@@ -78,6 +78,69 @@ graph LR
   S0110["S0110 rank 2: exchange depth ≤ 2; depth 2 iff same flat and real ratio (-1)^q with q, q+1 neither affine nor a product of two affine functions (then rigid)"]:::refereed
   S0111["S0111 weakest exchange statement (W): one threshold T ≤ n^(3/5-eps), one rank-attaining decomposition with off-U depth ≤ (2/5)(T+1-a_N)-3, implies chi(D^n_5) ≥ n^(2+eps')"]:::refereed
   S0112["S0112 Conj 10.7a for e_min: e_min(1_{Lambda_5}) ≤ C M^theta, theta ‹ 3/10, M = chi(D^n_5)"]:::open
+  S0120["S0120 rigid span (exactly dim V stabilizer rays) and lattice-rigid basis"]:::refereed
+  S0121["S0121 stabilizer distance k(s,t) between two stabilizer states"]:::refereed
+  S0122["S0122 rays in the span of two stabilizer states: 6, 6, 3 or 2 by stabilizer distance"]:::proved
+  S0123["S0123 rigidity is multiplicative; stabilizer states of a rigid tensor product are product states"]:::proved
+  S0124["S0124 a_max and the stabilizer lattice are additive/multiplicative on products with a Pauli-pair-free factor"]:::proved
+  S0125["S0125 sieve tower: rigid spans of dimension M with a_max = 2 log2 M and an integral vector of exchange depth 2 log2 M"]:::proved
+  S0126["S0126 separation lemma: a piece that alone separates two points has valuation ≥ e-2 in any depth-e relation"]:::proved
+  S0127["S0127 single-flat families whose phases are not functions of each other have depth ≤ 2 (Kerdock clusters shallow)"]:::proved
+  S0128["S0128 atom count: a coherent family with as many atoms as pieces spans rho Q(i)^atoms and has every flat atom as a ray"]:::proved
+  S0129["S0129 halving-chain webs are coherent with atom count = piece count, hence never rigid, even when every pair is rigid"]:::proved
+  S0130["S0130 three real quadratic phases on one flat: rigid iff pairwise rigid when all four joint level cells are nonempty"]:::proved
+  S0131["S0131 Conj: rigid spans are logarithmically shallow, a_max(V) ≤ 2 log2 dim V"]:::open
+  S0132["S0132 Conj: sup of a_max over all stabilizer-spanned V of dimension M is Theta(log M) (implies the goal)"]:::open
+  S0133["S0133 a Pauli leaving a sub-web of a rigid span invariant fixes every piece up to sign; projections see rigid spans only through sub-sum minimality"]:::proved
+  S0134["S0134 Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}?"]:::open
+  S0135["S0135 single-flat families: a_max is the Smith exponent of the realised phase matrix, at most M log2 M - (M-1)"]:::proved
+  S0136["S0136 hereditary rigidity: sub-spans of a rigid span are rigid, have dominated exponents, and contain no Pauli pair"]:::proved
+  S0137["S0137 Q: rigidity and a_max of the E(6) gadget minus one phase, and functional dependence inside Kerdock sets"]:::open
+  S0140["S0140 hereditary rigidity (sub-sum form of minimality) and sub-webs"]:::refereed
+  S0141["S0141 minimality equals hereditary rigidity; closed under sub-web exchange"]:::proved
+  S0142["S0142 exchange principle in rank form: a sub-web is at most the dimension of any stabilizer-spanned space containing its sum"]:::proved
+  S0143["S0143 generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions"]:::proved
+  S0144["S0144 even cancellation: the number of pieces at the minimal valuation of a point is even"]:::proved
+  S0145["S0145 ratio flip: depth climbs by at most 2 per phase-ratio flip of a minimal pair"]:::proved
+  S0146["S0146 structure of deep webs of multiplicity at most 3: exact 2-cover top level, same-flat pairs on level sets"]:::proved
+  S0147["S0147 K ≤ 3 exchange lemma: hereditarily rigid deep webs of multiplicity 3 have bounded depth (quadric chains)"]:::open
+  S0148["S0148 a deep web with a single extra F2-dependence has a cyclic lattice quotient with the deepest level the unique even cover"]:::proved
+  S0149["S0149 do rank-attaining decompositions of a vector supported on a flat ever use pieces not contained in the flat?"]:::open
+  S0150["S0150 exchange-stable and totally deep rank-attaining decompositions; e_min of a sub-sum"]:::proved
+  S0151["S0151 exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span"]:::proved
+  S0152["S0152 reduction to totally deep webs: every e_min(t) is the depth of a totally deep exchange-stable web of a modified target"]:::proved
+  S0153["S0153 profile of a totally deep exchange-stable web (parity, even-cover top level, minors, test vector, no cheap sub-sum)"]:::proved
+  S0154["S0154 is the rigid tower hereditarily rigid, i.e. chi(t_1 tensor m) = 2^m and e_min(t_1 tensor m) = m?"]:::open
+  S0155["S0155 the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) ≤ f(chi(t)); polynomial f gives the goal, log f gives (n/log n)^5"]:::stated
+  S0156["S0156 universal exchange law, polynomial form: e_min(t) ≤ C chi(t)^theta with theta ‹ 3/10 for every integral t"]:::open
+  S0157["S0157 universal exchange law, log form: e_min(t) ≤ C(1 + log_2 chi(t)) for every integral t"]:::open
+  S0158["S0158 the deep web meets the cone of every deep point, but cone-local exchange hypotheses cannot bound depth"]:::proved
+  S0159["S0159 do hereditarily rigid uniformly deep webs with a single extra F2-dependence have depth at most 2?"]:::open
+  S0160["S0160 extra F2-dependence, odd cover, unit lift, height, socle filtration of the off-U system"]:::refereed
+  S0161["S0161 extra F2-dependences are the socle of the lattice gap; their number is rho - rho_2; height bounded by minors"]:::proved
+  S0162["S0162 the top valuation class of a minimal-depth solution is an extra F2-dependence generating the target's tower"]:::proved
+  S0163["S0163 digits 0, 1, 2 of a unit lift of an F2-dependence: odd cover, affine sub-flats, pairwise intersections plus quadric level sets"]:::proved
+  S0164["S0164 valuation classes W_j and carries c_j of an exact decomposition"]:::refereed
+  S0165["S0165 carry recursion; minimality is exactly that every carry is rank-attaining in its class"]:::proved
+  S0166["S0166 an extra dependence that is a valuation class is replaceable iff its carry has rank below the class size; the deep chain is replaceable at every level"]:::proved
+  S0167["S0167 same-flat real pairs: the carry has rank 1 iff the coefficients are equal up to sign and the surviving quadric level set is a flat; rigid pairs never"]:::proved
+  S0168["S0168 extra F2-dependences certify replaceability (REFUTED by the mod-4 sieve pair)"]:::refuted
+  S0169["S0169 in a lattice-maximal rank-attaining basis the depth is a nested chain of lattice gaps with rank-attaining non-stabilizer carries"]:::proved
+  S0170["S0170 quadric Hadamard towers: a single F2-dependence of 2^d same-flat pieces with height 2d = 2 log_2 |D|"]:::proved
+  S0171["S0171 logarithmic tower law: rank-attaining decompositions have depth e ≤ 2 log_2 |W_{e-1}|"]:::open
+  S0172["S0172 do hereditarily rigid tall towers exist (rank-attaining depth e with fewer than 2^(e/2) deep pieces)?"]:::open
+  S0173["S0173 two mechanisms of depth: free runs are bounded by the lattice gap of the class (first order), nesting adds extra dependences"]:::proved
+  S0174["S0174 a cheap decomposition's tower at scale T: a single class of lattice exponent › beta/kappa or kappa nested extra dependences with rank-attaining carries"]:::proved
+  S0175["S0175 shadow identity: the layer mod varpi is the depth-0 flats plus the top carry; cheap decompositions have a top carry of shadow rank Omega((n/log n)^5)"]:::proved
+  S0176["S0176 bounded-level carry shadows are polynomially cheap: quadric level sets have rho_2 ≤ r/2 + 2, so the shadow sees depth only at doubly exponential cost"]:::proved
+  S0180["S0180 rank-2 support lemma for unit-supported targets (distinct flats depth 0, same flat depth exactly 2)"]:::proved
+  S0181["S0181 rank 2 forced depth: e_min is 0 or 2 for unit-supported targets, and 2 when the support is 4 times any flat in it"]:::proved
+  S0182["S0182 e_min of the mod-4 indicator 1_{|x| = 1 mod 4} is 2 for n ≥ 7 and 0 for n ≤ 6"]:::proved
+  S0183["S0183 a_max(V) ≤ 2 for every stabilizer-spanned V of dimension ≤ 3; e_min(t) ≤ 2 for chi(t) ≤ 3"]:::proved
+  S0184["S0184 deep webs of size 3 are same-flat, nested, a split, or a triangle of cosets"]:::proved
+  S0185["S0185 depth of optimal decompositions of W_n: lossless restriction for even n, e_max(W_n) ≤ e_max(W_{n-2}) + 2, and ≤ 2 for n ≤ 6"]:::proved
+  S0186["S0186 Conj: every rank-attaining decomposition of W_n has 2-adic depth ≤ 2"]:::open
+  S0187["S0187 Q: least dimension of a stabilizer-spanned V with a_max(V) ≥ 3; is a_max ≤ floor(log2 dim V) + 1"]:::open
   S0200["S0200 termwise Pauli projection, induced decomposition, sub-web, P-invariant sub-web"]:::refereed
   S0201["S0201 three types of termwise projection, valuation shifts 0, -1, -2; Z-type is restriction"]:::proved
   S0202["S0202 killed-count bound: pieces fixed by a signed Pauli number at most chi(t) - chi(projection)"]:::proved
@@ -302,6 +365,488 @@ graph LR
   S0057 -.-> S0112
   S0111 -.-> S0112
   S0106 -.-> S0112
+  S0001 --> S0120
+  S0100 --> S0120
+  S0101 -.-> S0120
+  S0105 -.-> S0120
+  S0107 -.-> S0120
+  S0001 --> S0121
+  S0120 -.-> S0121
+  S0122 -.-> S0121
+  S0205 -.-> S0121
+  S0001 --> S0122
+  S0120 --> S0122
+  S0121 --> S0122
+  S0205 --> S0122
+  S0110 -.-> S0122
+  S0105 -.-> S0122
+  S0001 --> S0123
+  S0120 --> S0123
+  S0122 --> S0123
+  S0136 --> S0123
+  S0105 -.-> S0123
+  S0124 -.-> S0123
+  S0001 --> S0124
+  S0100 --> S0124
+  S0101 --> S0124
+  S0120 --> S0124
+  S0123 --> S0124
+  S0104 -.-> S0124
+  S0105 -.-> S0124
+  S0106 -.-> S0124
+  S0001 --> S0125
+  S0100 --> S0125
+  S0110 --> S0125
+  S0120 --> S0125
+  S0122 --> S0125
+  S0123 --> S0125
+  S0124 --> S0125
+  S0105 -.-> S0125
+  S0106 -.-> S0125
+  S0131 -.-> S0125
+  S0001 --> S0126
+  S0041 --> S0126
+  S0100 --> S0126
+  S0107 -.-> S0126
+  S0057 -.-> S0126
+  S0127 -.-> S0126
+  S0001 --> S0127
+  S0100 --> S0127
+  S0101 --> S0127
+  S0126 --> S0127
+  S0107 -.-> S0127
+  S0120 -.-> S0127
+  S0131 -.-> S0127
+  S0001 --> S0128
+  S0100 --> S0128
+  S0120 --> S0128
+  S0129 -.-> S0128
+  S0135 -.-> S0128
+  S0107 -.-> S0128
+  S0001 --> S0129
+  S0041 --> S0129
+  S0055 --> S0129
+  S0100 --> S0129
+  S0120 --> S0129
+  S0121 --> S0129
+  S0122 --> S0129
+  S0128 --> S0129
+  S0107 -.-> S0129
+  S0131 -.-> S0129
+  S0208 -.-> S0129
+  S0001 --> S0130
+  S0110 --> S0130
+  S0120 --> S0130
+  S0122 --> S0130
+  S0136 --> S0130
+  S0127 -.-> S0130
+  S0135 -.-> S0130
+  S0001 --> S0131
+  S0100 --> S0131
+  S0120 --> S0131
+  S0106 -.-> S0131
+  S0125 -.-> S0131
+  S0126 -.-> S0131
+  S0129 -.-> S0131
+  S0132 -.-> S0131
+  S0001 --> S0132
+  S0100 --> S0132
+  S0106 -.-> S0132
+  S0131 -.-> S0132
+  S0112 -.-> S0132
+  S0056 -.-> S0132
+  S0045 -.-> S0132
+  S0001 --> S0133
+  S0120 --> S0133
+  S0122 --> S0133
+  S0136 --> S0133
+  S0201 --> S0133
+  S0203 --> S0133
+  S0209 -.-> S0133
+  S0205 -.-> S0133
+  S0125 -.-> S0133
+  S0001 --> S0134
+  S0125 --> S0134
+  S0105 -.-> S0134
+  S0131 -.-> S0134
+  S0133 -.-> S0134
+  S0001 --> S0135
+  S0100 --> S0135
+  S0101 --> S0135
+  S0120 --> S0135
+  S0128 --> S0135
+  S0127 -.-> S0135
+  S0131 -.-> S0135
+  S0130 -.-> S0135
+  S0001 --> S0136
+  S0100 --> S0136
+  S0101 --> S0136
+  S0120 --> S0136
+  S0205 --> S0136
+  S0122 -.-> S0136
+  S0123 -.-> S0136
+  S0133 -.-> S0136
+  S0001 --> S0137
+  S0039 --> S0137
+  S0100 --> S0137
+  S0120 --> S0137
+  S0127 --> S0137
+  S0131 -.-> S0137
+  S0135 -.-> S0137
+  S0001 --> S0140
+  S0041 --> S0140
+  S0057 -.-> S0140
+  S0203 -.-> S0140
+  S0001 --> S0141
+  S0041 --> S0141
+  S0140 --> S0141
+  S0057 -.-> S0141
+  S0001 --> S0142
+  S0041 --> S0142
+  S0140 --> S0142
+  S0141 --> S0142
+  S0203 --> S0142
+  S0204 --> S0142
+  S0101 -.-> S0142
+  S0057 -.-> S0142
+  S0001 --> S0143
+  S0041 --> S0143
+  S0055 --> S0143
+  S0140 --> S0143
+  S0141 --> S0143
+  S0142 --> S0143
+  S0203 --> S0143
+  S0204 --> S0143
+  S0208 --> S0143
+  S0057 -.-> S0143
+  S0056 -.-> S0143
+  S0001 --> S0144
+  S0041 --> S0144
+  S0107 -.-> S0144
+  S0053 -.-> S0144
+  S0001 --> S0145
+  S0041 --> S0145
+  S0144 --> S0145
+  S0055 -.-> S0145
+  S0146 -.-> S0145
+  S0001 --> S0146
+  S0041 --> S0146
+  S0053 --> S0146
+  S0241 --> S0146
+  S0110 --> S0146
+  S0140 --> S0146
+  S0142 --> S0146
+  S0144 --> S0146
+  S0145 --> S0146
+  S0055 -.-> S0146
+  S0147 -.-> S0146
+  S0001 --> S0147
+  S0041 --> S0147
+  S0053 --> S0147
+  S0055 --> S0147
+  S0140 --> S0147
+  S0146 --> S0147
+  S0057 -.-> S0147
+  S0056 -.-> S0147
+  S0001 --> S0148
+  S0041 --> S0148
+  S0053 --> S0148
+  S0100 --> S0148
+  S0103 --> S0148
+  S0241 --> S0148
+  S0142 --> S0148
+  S0055 -.-> S0148
+  S0159 -.-> S0148
+  S0001 --> S0149
+  S0041 --> S0149
+  S0140 --> S0149
+  S0142 --> S0149
+  S0204 --> S0149
+  S0055 -.-> S0149
+  S0057 -.-> S0149
+  S0001 --> S0150
+  S0041 --> S0150
+  S0100 --> S0150
+  S0140 --> S0150
+  S0141 --> S0150
+  S0101 -.-> S0150
+  S0107 -.-> S0150
+  S0001 --> S0151
+  S0041 --> S0151
+  S0100 --> S0151
+  S0101 --> S0151
+  S0103 --> S0151
+  S0140 --> S0151
+  S0141 --> S0151
+  S0150 --> S0151
+  S0057 -.-> S0151
+  S0001 --> S0152
+  S0041 --> S0152
+  S0100 --> S0152
+  S0101 --> S0152
+  S0141 --> S0152
+  S0150 --> S0152
+  S0151 --> S0152
+  S0107 -.-> S0152
+  S0057 -.-> S0152
+  S0112 -.-> S0152
+  S0001 --> S0153
+  S0041 --> S0153
+  S0053 --> S0153
+  S0101 --> S0153
+  S0241 --> S0153
+  S0142 --> S0153
+  S0144 --> S0153
+  S0145 --> S0153
+  S0150 --> S0153
+  S0151 --> S0153
+  S0152 --> S0153
+  S0203 --> S0153
+  S0057 -.-> S0153
+  S0209 -.-> S0153
+  S0001 --> S0154
+  S0006 --> S0154
+  S0100 --> S0154
+  S0105 --> S0154
+  S0140 --> S0154
+  S0150 --> S0154
+  S0106 -.-> S0154
+  S0153 -.-> S0154
+  S0001 --> S0155
+  S0041 --> S0155
+  S0043 --> S0155
+  S0045 --> S0155
+  S0054 --> S0155
+  S0056 --> S0155
+  S0100 --> S0155
+  S0111 --> S0155
+  S0112 --> S0155
+  S0150 --> S0155
+  S0152 --> S0155
+  S0057 -.-> S0155
+  S0156 -.-> S0155
+  S0157 -.-> S0155
+  S0001 --> S0156
+  S0041 --> S0156
+  S0100 --> S0156
+  S0106 --> S0156
+  S0112 --> S0156
+  S0150 --> S0156
+  S0152 --> S0156
+  S0155 --> S0156
+  S0056 -.-> S0156
+  S0057 -.-> S0156
+  S0157 -.-> S0156
+  S0001 --> S0157
+  S0041 --> S0157
+  S0100 --> S0157
+  S0105 --> S0157
+  S0106 --> S0157
+  S0150 --> S0157
+  S0152 --> S0157
+  S0155 --> S0157
+  S0056 -.-> S0157
+  S0154 -.-> S0157
+  S0156 -.-> S0157
+  S0001 --> S0158
+  S0041 --> S0158
+  S0054 --> S0158
+  S0142 --> S0158
+  S0150 --> S0158
+  S0151 --> S0158
+  S0153 --> S0158
+  S0203 --> S0158
+  S0057 -.-> S0158
+  S0209 -.-> S0158
+  S0001 --> S0159
+  S0041 --> S0159
+  S0110 --> S0159
+  S0140 --> S0159
+  S0145 --> S0159
+  S0148 --> S0159
+  S0147 -.-> S0159
+  S0053 -.-> S0159
+  S0001 --> S0160
+  S0041 --> S0160
+  S0053 --> S0160
+  S0100 -.-> S0160
+  S0103 -.-> S0160
+  S0001 --> S0161
+  S0041 --> S0161
+  S0053 --> S0161
+  S0103 --> S0161
+  S0160 --> S0161
+  S0107 -.-> S0161
+  S0001 --> S0162
+  S0041 --> S0162
+  S0053 --> S0162
+  S0054 --> S0162
+  S0160 --> S0162
+  S0161 --> S0162
+  S0055 -.-> S0162
+  S0001 --> S0163
+  S0041 --> S0163
+  S0053 --> S0163
+  S0160 --> S0163
+  S0107 -.-> S0163
+  S0001 --> S0164
+  S0041 --> S0164
+  S0160 -.-> S0164
+  S0100 -.-> S0164
+  S0001 --> S0165
+  S0041 --> S0165
+  S0164 --> S0165
+  S0203 --> S0165
+  S0057 -.-> S0165
+  S0107 -.-> S0165
+  S0001 --> S0166
+  S0041 --> S0166
+  S0055 --> S0166
+  S0160 --> S0166
+  S0164 --> S0166
+  S0165 --> S0166
+  S0208 -.-> S0166
+  S0205 -.-> S0166
+  S0001 --> S0167
+  S0041 --> S0167
+  S0110 --> S0167
+  S0160 --> S0167
+  S0205 -.-> S0167
+  S0001 --> S0168
+  S0041 --> S0168
+  S0110 --> S0168
+  S0160 --> S0168
+  S0165 --> S0168
+  S0167 --> S0168
+  S0057 -.-> S0168
+  S0056 -.-> S0168
+  S0001 --> S0169
+  S0041 --> S0169
+  S0101 --> S0169
+  S0103 --> S0169
+  S0164 --> S0169
+  S0165 --> S0169
+  S0107 -.-> S0169
+  S0106 -.-> S0169
+  S0001 --> S0170
+  S0041 --> S0170
+  S0160 --> S0170
+  S0105 -.-> S0170
+  S0039 -.-> S0170
+  S0106 -.-> S0170
+  S0001 --> S0171
+  S0041 --> S0171
+  S0056 --> S0171
+  S0164 --> S0171
+  S0165 --> S0171
+  S0112 -.-> S0171
+  S0106 -.-> S0171
+  S0170 -.-> S0171
+  S0057 -.-> S0171
+  S0001 --> S0172
+  S0041 --> S0172
+  S0164 --> S0172
+  S0165 --> S0172
+  S0169 --> S0172
+  S0171 -.-> S0172
+  S0168 -.-> S0172
+  S0057 -.-> S0172
+  S0106 -.-> S0172
+  S0001 --> S0173
+  S0041 --> S0173
+  S0053 --> S0173
+  S0160 --> S0173
+  S0161 --> S0173
+  S0164 --> S0173
+  S0165 --> S0173
+  S0103 -.-> S0173
+  S0107 -.-> S0173
+  S0001 --> S0174
+  S0041 --> S0174
+  S0047 --> S0174
+  S0054 --> S0174
+  S0162 --> S0174
+  S0164 --> S0174
+  S0165 --> S0174
+  S0173 --> S0174
+  S0056 -.-> S0174
+  S0057 -.-> S0174
+  S0106 -.-> S0174
+  S0001 --> S0175
+  S0041 --> S0175
+  S0060 --> S0175
+  S0164 --> S0175
+  S0165 --> S0175
+  S0053 -.-> S0175
+  S0061 -.-> S0175
+  S0001 --> S0176
+  S0041 --> S0176
+  S0060 --> S0176
+  S0163 --> S0176
+  S0164 --> S0176
+  S0165 --> S0176
+  S0175 -.-> S0176
+  S0053 -.-> S0176
+  S0001 --> S0180
+  S0041 --> S0180
+  S0100 --> S0180
+  S0110 --> S0180
+  S0205 -.-> S0180
+  S0105 -.-> S0180
+  S0001 --> S0181
+  S0041 --> S0181
+  S0100 --> S0181
+  S0110 --> S0181
+  S0180 --> S0181
+  S0109 -.-> S0181
+  S0105 -.-> S0181
+  S0057 -.-> S0181
+  S0001 --> S0182
+  S0041 --> S0182
+  S0100 --> S0182
+  S0110 --> S0182
+  S0180 --> S0182
+  S0181 --> S0182
+  S0109 -.-> S0182
+  S0057 -.-> S0182
+  S0001 --> S0183
+  S0041 --> S0183
+  S0100 --> S0183
+  S0110 --> S0183
+  S0184 --> S0183
+  S0205 -.-> S0183
+  S0055 -.-> S0183
+  S0057 -.-> S0183
+  S0056 -.-> S0183
+  S0001 --> S0184
+  S0041 --> S0184
+  S0100 --> S0184
+  S0183 -.-> S0184
+  S0057 -.-> S0184
+  S0001 --> S0185
+  S0004 --> S0185
+  S0030 --> S0185
+  S0041 --> S0185
+  S0100 --> S0185
+  S0110 --> S0185
+  S0183 --> S0185
+  S0186 -.-> S0185
+  S0057 -.-> S0185
+  S0056 -.-> S0185
+  S0001 --> S0186
+  S0004 --> S0186
+  S0030 --> S0186
+  S0041 --> S0186
+  S0185 --> S0186
+  S0056 -.-> S0186
+  S0057 -.-> S0186
+  S0001 --> S0187
+  S0041 --> S0187
+  S0100 --> S0187
+  S0183 --> S0187
+  S0105 -.-> S0187
+  S0106 -.-> S0187
+  S0057 -.-> S0187
   S0001 --> S0200
   S0041 --> S0200
   S0003 -.-> S0200

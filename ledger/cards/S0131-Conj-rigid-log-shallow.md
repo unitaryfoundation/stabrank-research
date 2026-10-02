@@ -1,0 +1,33 @@
+---
+id: S0131
+aliases: [S0131]
+kind: conjecture
+title: Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V
+status: stated
+priority: normal
+date: 2026-10-02
+round: attacks/round25-exchange
+uses: [S0001, S0100, S0120]
+related: [S0106, S0125, S0126, S0129, S0132]
+proofs: []
+referees: []
+superseded_by:
+tags: [exact, 2-adic, exchange, rigid, open]
+statement_sha: 554a899a03ae67d1
+---
+
+## Statement
+
+For every rigid stabilizer-spanned $V$ ([[S0120]]) of dimension $M$: $a_{\max}(V)\le2\log_2M$, with equality for the sieve tower [[S0125]].
+
+## Description
+
+"Rigid $\Rightarrow$ shallow" in the only form compatible with the towers. Evidence: sharp at $M=2$ ([[S0110]], [[S0122]]); $M=3$ on one flat gives $\le3$ ([[S0135]]); the separation lemma [[S0126]] forces the unit level of a deep web to be pointwise determined by the rest; the only known super-logarithmic mechanism (halving chains) is never rigid ([[S0129]]); towers cannot beat the base ratio ([[S0124]]). Not proved: a proof must bound the Smith exponent of realised thin phase patterns ([[S0135]]). This conjecture does **not** by itself touch the goal [[S0045]], because rank-attaining spans of $\mathbf 1_{\Lambda_5}$ need not be rigid; the general form is [[S0132]].
+
+## Evidence
+
+`attacks/round25-exchange/02-rigid-spans.md` Conj 4.8 and §4.
+
+## History
+
+- 2026-10-02 created in round 25 by agent 02.

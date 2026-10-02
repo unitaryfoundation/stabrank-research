@@ -1,0 +1,26 @@
+=== S(4) analysis: 36720 stabilizer states, chunk=131072
+enumerated 36720 states in 0s; symmetric states: 18, dim V_m = 5
+V_m basis (Dicke coords, rounded):
+   [0.+0.j 0.+0.j 0.+1.j 0.+0.j 0.+0.j]
+   [-0.707+0.j  0.   +0.j  0.   +0.j  0.   +0.j -0.707-0.j]
+   [0.+0.j 0.+0.j 0.+0.j 0.+1.j 0.+0.j]
+   [ 0.707+0.j  0.   +0.j  0.   +0.j  0.   +0.j -0.707-0.j]
+   [-0.+0.j -0.+1.j  0.+0.j  0.+0.j -0.+0.j]
+nonzero rays: 28077 distinct among 36702 states; buckets with >=2 states: 6246; max bucket size 24
+states in colliding buckets: 14871
+buckets whose symmetric part completes V_m to Sym_m: 6246
+RESULT: S(4) = 6.  bucket size 2, dim(span cap Sym) = 1
+  symmetric part, rows in Dicke coordinates (weight 0..m):
+   [-0.25 +0.j  0.5  +0.j  0.612-0.j -0.5  +0.j -0.25 -0.j]
+  bucket members (support size, weight-histogram of support):
+   id=17087 |supp|=8 hist=[0, 3, 3, 1, 1]
+   id=29670 |supp|=16 hist=[1, 4, 6, 4, 1]
+=== S(4) analysis: 36720 stabilizer states, chunk=131072
+enumerated 36720 states in 0s; symmetric states: 18, dim V_m = 5
+V_m basis (Dicke coords, rounded):
+   [0.+0.j 0.+0.j 0.+1.j 0.+0.j 0.+0.j]
+   [-0.707+0.j  0.   +0.j  0.   +0.j  0.   +0.j -0.707-0.j]
+   [0.+0.j 0.+0.j 0.+0.j 0.+1.j 0.+0.j]
+   [ 0.707+0.j  0.   +0.j  0.   +0.j  0.   +0.j -0.707-0.j]
+   [-0.+0.j -0.+1.j  0.+0.j  0.+0.j -0.+0.j]
+RESULT: S(4) = 5 (symmetric stabilizer states span Sym_m)

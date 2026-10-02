@@ -1,0 +1,33 @@
+---
+id: S0134
+aliases: [S0134]
+kind: question
+title: Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}?
+status: stated
+priority: normal
+date: 2026-10-02
+round: attacks/round25-exchange
+uses: [S0001, S0125]
+related: [S0105, S0131, S0133]
+proofs: []
+referees: []
+superseded_by:
+tags: [exact, rigid, open, tensor]
+statement_sha: 12bb4b71c5c6637a
+---
+
+## Statement
+
+With $t_2=\mathbf 1_{\{|x|\equiv1\ (4)\}}$ on $n_0\ge4$ qubits ($\chi(t_2)=2$): is $\chi(t_2^{\otimes m})=2^m$ for all $m$, and more generally is every sub-sum of the product decomposition $t_2^{\otimes m}=2^{-m}\sum_{\epsilon}\bigotimes_j s_{\epsilon_j}$ ($s_0=\mathbf 1_{\mathrm{odd}}$, $s_1=(-1)^{e_2}\mathbf 1_{\mathrm{odd}}$) rank-attaining?
+
+## Description
+
+If yes, the rigid sieve tower [[S0125]] is a rank-attaining decomposition of depth $2\log_2M$ in which no exchange is possible and which termwise projections cannot see ([[S0133]]); its exchange-minimal depth over **other** optimal spans, $e^{\min}(t_2^{\otimes m})$, would still be open (round 25 route 01 Cor 5.2 shows the analogous drop at $M=2$ for a different vector). If no, minimality already excludes the simplest rigid deep span. The case $m=2$ is a finite computation for route 05 (ground truth); the general question is about multiplicativity of $\chi$ for a non-stabilizer vector with a rigid optimal span, where the usual failure of multiplicativity (QPG) comes from non-product optimal spans.
+
+## Evidence
+
+`attacks/round25-exchange/02-rigid-spans.md` Prop 5.1, Question 5.2.
+
+## History
+
+- 2026-10-02 created in round 25 by agent 02.

@@ -1,0 +1,33 @@
+---
+id: S0155
+aliases: [S0155]
+kind: theorem
+title: the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) <= f(chi(t)); polynomial f gives the goal, log f gives (n/log n)^5
+status: proved
+priority: high
+date: 2026-10-02
+round: attacks/round25-exchange
+uses: [S0001, S0041, S0043, S0045, S0054, S0056, S0100, S0111, S0112, S0150, S0152]
+related: [S0057, S0156, S0157]
+proofs: [attacks/round25-exchange/03-compression.md]
+referees: []
+superseded_by:
+tags: [exact, 2-adic, exchange, reduction]
+statement_sha: 25fa57c26fdcd24c
+---
+
+## Statement
+
+Let $f$ be nondecreasing and suppose (E$^\ast_f$): every totally deep exchange-stable rank-attaining decomposition $t^\ast=\sum_{l\in W}b_ls_l$ of an integral $t^\ast$ ([[S0150]]) has depth $\le f(|W|)$. Then $e^{\min}(t)\le f(\chi(t))$ for every integral $t$. In particular (E$^\ast_f$) with $f(m)=Cm^\theta$, $\theta<3/10$, implies [[S0112]] and hence $\chi(D^n_5)\ge n^{2+\epsilon}$ ([[S0045]]) and $\chi(T^{\otimes m})=\Omega(m^{2+\eta})$ ([[S0043]]); with $f(m)=C\log_2m+C'$ it implies $\chi(D^n_5)=\Omega((n/\log n)^5)$.
+
+## Description
+
+Prop 4.1 of route 03: [[S0152]] gives $e^{\min}(t)=e(b|_W)\le f(|W|)\le f(\chi(t))$; then route 01's Thm 6.2 / Cor 6.3 ([[S0111]], [[S0112]]) with the exact residual [[S0054]] and Prop 10.7b ([[S0056]]). The quantifiers are: one exchange-stable decomposition of $\mathbf 1_{\Lambda_5}$, its single deep sub-web (whose sum carries almost all layer points, so no "few layer points" hypothesis is available or needed), one threshold $T\le n^{3/5-\epsilon'}$, high depth only. Cone-local hypotheses cannot replace it ([[S0158]]). The layer enters only through the closure cost in [[S0054]], as the user's linear-horizon theorem requires.
+
+## Evidence
+
+`attacks/round25-exchange/03-compression.md` §4, Prop 4.1 and the quantifier discussion.
+
+## History
+
+- 2026-10-02 created and proved in round 25 by agent 03.

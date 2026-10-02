@@ -1,0 +1,24 @@
+m=7 blocks<=2: dictionary 17406 states (13s)
+restart 0: greedy+prune size 16
+restart 0: size 16 (best 16) 14s
+restart 1: greedy+prune size 13
+restart 1: size 13 (best 13) 16s
+restart 2: greedy+prune size 14
+restart 2: size 14 (best 13) 18s
+restart 3: greedy+prune size 17
+  improved to 16
+restart 3: size 16 (best 13) 21s
+RESULT m=7 target=sym: 13 states
+  blocks=[(2, 3, 5), (0, 1, 4, 6)] |supp|=16 hist=[1, 3, 3, 1, 1, 3, 3, 1]
+  blocks=[(1,), (0, 2, 3, 4, 5, 6)] |supp|=64 hist=[0, 1, 6, 15, 20, 15, 6, 1]
+  blocks=[(0, 1, 2, 3, 4, 5, 6)] |supp|=128 hist=[1, 7, 21, 35, 35, 21, 7, 1]
+  blocks=[(0, 1, 2, 3, 4, 5, 6)] |supp|=2 hist=[1, 0, 0, 0, 0, 0, 0, 1]
+  blocks=[(0, 1, 2, 3, 4, 5, 6)] |supp|=128 hist=[1, 7, 21, 35, 35, 21, 7, 1]
+  blocks=[(0, 1, 2, 3, 4, 5, 6)] |supp|=128 hist=[1, 7, 21, 35, 35, 21, 7, 1]
+  blocks=[(0, 1, 2, 3, 4, 5, 6)] |supp|=1 hist=[0, 0, 0, 0, 0, 0, 0, 1]
+  blocks=[(1,), (0, 2, 3, 4, 5, 6)] |supp|=128 hist=[1, 7, 21, 35, 35, 21, 7, 1]
+  blocks=[(2, 3, 5), (0, 1, 4, 6)] |supp|=32 hist=[1, 4, 6, 5, 5, 6, 4, 1]
+  blocks=[(2, 3, 5), (0, 1, 4, 6)] |supp|=128 hist=[1, 7, 21, 35, 35, 21, 7, 1]
+  blocks=[(2, 3, 5), (0, 1, 4, 6)] |supp|=64 hist=[0, 3, 12, 19, 16, 9, 4, 1]
+  blocks=[(2, 3, 5), (0, 1, 4, 6)] |supp|=16 hist=[1, 3, 3, 1, 1, 3, 3, 1]
+  blocks=[(2, 3, 5), (0, 1, 4, 6)] |supp|=64 hist=[1, 4, 9, 16, 19, 12, 3, 0]

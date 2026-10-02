@@ -1,0 +1,14 @@
+m=8 blocks<=2: dictionary 37164 states (14s)
+restart 0: greedy+prune size 3
+restart 0: size 3 (best 3) 18s
+restart 1: greedy+prune size 3
+restart 1: size 3 (best 3) 22s
+restart 2: greedy+prune size 3
+restart 2: size 3 (best 3) 26s
+restart 3: greedy+prune size 4
+  improved to 3
+restart 3: size 3 (best 3) 30s
+RESULT m=8 target=dicke 4: 3 states
+  blocks=[(0, 1, 2, 3, 4, 5, 6, 7)] |supp|=128 hist=[1, 0, 28, 0, 70, 0, 28, 0, 1]
+  blocks=[(0, 1, 2, 3, 4, 5, 6, 7)] |supp|=128 hist=[1, 0, 28, 0, 70, 0, 28, 0, 1]
+  blocks=[(0, 1, 2, 3, 4, 5, 6, 7)] |supp|=2 hist=[1, 0, 0, 0, 0, 0, 0, 0, 1]

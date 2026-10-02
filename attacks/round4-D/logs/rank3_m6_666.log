@@ -1,0 +1,5 @@
+m=6: 26387 affine subspaces, |G|=5040, 26450 raw triples, 120 up to symmetry
+    three_full: 2105089 candidates u1 with <= 3 values on C
+    three_full: 1095 candidates up to symmetry (|G| = 5040)
+  tuple 119 dims (6, 6, 6): none (unresolved 0)  [2551s]
+DONE m=6: 0/120 support tuples admit rank-3 decompositions; 0 decompositions in total; unresolved (capped) branches: 0  [2551s]

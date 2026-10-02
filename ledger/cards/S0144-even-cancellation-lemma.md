@@ -1,0 +1,33 @@
+---
+id: S0144
+aliases: [S0144]
+kind: lemma
+title: even cancellation: the number of pieces at the minimal valuation of a point is even
+status: proved
+priority: normal
+date: 2026-10-02
+round: attacks/round25-exchange
+uses: [S0001, S0041]
+related: [S0107, S0053]
+proofs: [attacks/round25-exchange/03-compression.md]
+referees: []
+superseded_by:
+tags: [exact, 2-adic, technique]
+statement_sha: b03cc4683a89f288
+---
+
+## Statement
+
+Let $t=\sum_lb_ls_l$ be any exact decomposition with $b_l\in\mathbb Q(i)$, $v=v_{1+i}$, $x\in\mathbb F_2^n$ and $m(x)=\min\{v(b_l):x\in A_l\}$. If $m(x)<v(t(x))$ (with $v(0)=\infty$), then $\#\{l:x\in A_l,\ v(b_l)=m(x)\}$ is even, in particular at least $2$.
+
+## Description
+
+Lemma 2.5 of route 03: divide by $\varpi^{m(x)}$ and reduce modulo $\varpi$; the residue field is $\mathbb F_2$, every unit reduces to $1$, the target and the deeper terms reduce to $0$. It sharpens "no private points" (01 Prop 3.1(2), [[S0107]]) to a parity statement at every point of a deep web, and with multiplicity $\le3$ it forces exactly two minimal pieces per point ([[S0146]]). Depth can only climb through points where the minimal pair is joined by a third piece one or two valuations higher ([[S0145]]) or through points where at least four pieces share the minimum.
+
+## Evidence
+
+`attacks/round25-exchange/03-compression.md` §2.2, Lemma 2.5.
+
+## History
+
+- 2026-10-02 created and proved in round 25 by agent 03.

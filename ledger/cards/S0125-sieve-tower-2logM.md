@@ -1,0 +1,33 @@
+---
+id: S0125
+aliases: [S0125]
+kind: proposition
+title: sieve tower: rigid spans of dimension M with a_max = 2 log2 M and an integral vector of exchange depth 2 log2 M
+status: proved
+priority: normal
+date: 2026-10-02
+round: attacks/round25-exchange
+uses: [S0001, S0100, S0110, S0120, S0122, S0123, S0124]
+related: [S0105, S0106, S0131]
+proofs: [attacks/round25-exchange/02-rigid-spans.md]
+referees: []
+superseded_by:
+tags: [exact, 2-adic, exchange, rigid, lower-bound]
+statement_sha: 6d358671a1767a50
+---
+
+## Statement
+
+Let $V_2=\mathrm{span}(\mathbf 1_{\mathrm{odd}},(-1)^{e_2}\mathbf 1_{\mathrm{odd}})\subseteq\mathbb Q(i)^{2^{n_0}}$, $n_0\ge4$, $e_2(x)=\sum_{i<j}x_ix_j$, and $t_2=\mathbf 1_{\{|x|\equiv1\ (4)\}}=\tfrac12(\mathbf 1_{\mathrm{odd}}+(-1)^{e_2}\mathbf 1_{\mathrm{odd}})$. For every $m\ge1$, $V_2^{\otimes m}$ is rigid of dimension $M=2^m$ with $a_{\max}(V_2^{\otimes m})=2m=2\log_2M$, and $t_2^{\otimes m}\in L_{V_2^{\otimes m}}$ has $e^{\min}(V_2^{\otimes m},t_2^{\otimes m})=2\log_2M$.
+
+## Description
+
+$V_2$ is rigid with $a_{\max}=2$ by [[S0110]] and [[S0122]] ($e_2$ on the odd hyperplane is neither affine nor a product of two affine functions for $n_0\ge4$); rigidity and $a_{\max}$ then multiply/add by [[S0123]], [[S0124]]. Doubles the record of [[S0105]] ($\log_2M$) for the exchange-minimal depth attainable in a rigid span, and is the sharp case of the conjecture [[S0131]]. Whether $V_2^{\otimes m}$ is rank-attaining for $t_2^{\otimes m}$ (multiplicativity of $\chi$) is [[S0134]].
+
+## Evidence
+
+`attacks/round25-exchange/02-rigid-spans.md` Cor 3.3; round 25 route 01 Prop 4.5, Cor 5.2.
+
+## History
+
+- 2026-10-02 created and proved in round 25 by agent 02.

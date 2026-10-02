@@ -1,0 +1,33 @@
+---
+id: S0172
+aliases: [S0172]
+kind: question
+title: do hereditarily rigid tall towers exist (rank-attaining depth e with fewer than 2^(e/2) deep pieces)?
+status: stated
+priority: high
+date: 2026-10-02
+round: attacks/round25-exchange
+uses: [S0001, S0041, S0164, S0165, S0169]
+related: [S0171, S0168, S0057, S0106]
+proofs: []
+referees: []
+superseded_by:
+tags: [exact, 2-adic, question, exchange]
+statement_sha: ad737e82b619aaaa
+---
+
+## Statement
+
+Is there, for arbitrarily large $e$, a rank-attaining exact decomposition of some integral target with 2-adic depth $e$ whose deep web has $|W_{e-1}|<2^{e/2}$ pieces (equivalently, a nested chain of classes with rank-attaining carries, [[S0169]], of length $e$ on fewer than $2^{e/2}$ pieces)?
+
+## Description
+
+The obstruction to an exchange lemma for [[S0057]]: extra $\mathbb F_2$-dependences do not certify replaceability ([[S0168]]), so the only remaining constraint is that every carry be rank-attaining in its class ([[S0165]]). A positive answer refutes the logarithmic tower law [[S0171]]; a negative answer proves it and hence the log form of Conj 10.7a. Candidates for "yes": nested rigid pairs with non-flat carries (the chain uses flat carries and fails); candidates for "no": a growth argument showing that a rank-attaining carry whose shadow is a sum of $|J_j|$ flats forces $|J_j|$ comparable to $|W_{j-1}|$.
+
+## Evidence
+
+`attacks/round25-exchange/04-F2-dependence.md` Question 3.9.
+
+## History
+
+- 2026-10-02 created in round 25 by agent 04.
