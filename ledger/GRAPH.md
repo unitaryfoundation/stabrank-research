@@ -158,6 +158,57 @@ graph LR
   S0240["S0240 dual characterisation of exchange depth (corrected S0102): relative-divisibility certificates; unit certificate iff t outside varpi L_V + (L_S : varpi^(a-1))"]:::proved
   S0241["S0241 anatomy of the deep web of a lattice-maximal basis (corrected S0107: relative test vector in item 5)"]:::proved
   S0242["S0242 mod-4 sieve span for n ≥ 5 (corrected range of S0109): twelve rays, L_V/L_S = (R/varpi^2)^2, exchange depth of every residue class exactly 2; at n = 4 class 0 is a line"]:::proved
+  S0300["S0300 spanning number S(U), S(m); exponents c_T, c_sym, c_psi"]:::refereed
+  S0301["S0301 layer constant c*_k, c* at k = 2, W product gamma(a,b), c**"]:::refereed
+  S0302["S0302 exact transfer, sharp constant: chi(D^n_k) ≤ chi(T^(4(n - h(n)))) ≤ chi(T^(4n-4)) for all 0 ≤ k ≤ n"]:::refereed
+  S0303["S0303 a bound Omega(n^alpha) at any fixed Dicke layer gives chi(T^m) = Omega(m^alpha), no log loss"]:::proved
+  S0304["S0304 c_T ≤ c_sym ≤ 4 c_T; chi(T^m) ≤ S(m) ≤ (m+1) chi(D^(2m)_m); middle layer exponential iff T^m is"]:::proved
+  S0305["S0305 converse transfer: chi(T^(2k+1)) ≤ 2 chi(psi^(6k)) for every non-stabilizer single-qubit psi"]:::refereed
+  S0306["S0306 two-sided transfer, one qubit: c_T/3 ≤ c_psi ≤ 4 c_T, chi(T^m) ≤ 2 chi(psi^(3m)), chi(psi^m) ≥ chi(T^floor(m/3))/2"]:::proved
+  S0307["S0307 all-states transfer: c_T/3 ≤ c_psi ≤ 4(2^d - 1) c_T for every non-stabilizer psi on d qubits"]:::proved
+  S0308["S0308 c_T › 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does"]:::proved
+  S0309["S0309 the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) ≥ c*_k C(n,k)"]:::proved
+  S0310["S0310 ceil((n-k+1)/2) ≤ chi(D^n_k) ≤ (c*_k + o(1)) C(n,k); c*_(k1+k2) ≤ c*_k1 c*_k2; c*_k ≤ 2^(-1.2716 k + O(log k))"]:::proved
+  S0311["S0311 chi(D^n_k) ≥ ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer"]:::proved
+  S0312["S0312 c*_1 = 1/2, c*_2 ≤ 3/16, c*_3 ≤ 1/12, c*_4 ≤ 9/256, c*_5 ≤ 1/64, c*_6 ≤ 27/4096"]:::proved
+  S0313["S0313 c*_k0 = 0 forces c*_k = 0 for all k ≥ k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum"]:::proved
+  S0314["S0314 slice monotonicity: chi(D^n_k) ≥ max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1)))"]:::refereed
+  S0315["S0315 D^n_k is not a stabilizer state for n ≥ 3, 0 ‹ k ‹ n; chi(D^n_k) ≥ 2"]:::refereed
+  S0316["S0316 Pauli symmetries of a target fix every term of every optimal decomposition up to sign"]:::proved
+  S0317["S0317 additive bound: chi(sum alpha |e_i1 + ... + e_ik›) ≥ sum ceil(m_j/2) - (k-1); gamma(a,b) ≥ ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W theorem"]:::proved
+  S0318["S0318 gamma(1,b) = gamma(2,b) = ceil(b/2); ceil(max(a,b)/2) ≤ gamma(a,b) ≤ ceil(a/2) ceil(b/2); gamma(3,3) ≤ 3"]:::proved
+  S0319["S0319 gamma(3k,3l) ≤ 2kl + gamma(k,l); gamma(3^j,3^j) ≤ (9^j + 3)/4; gamma(5,5) ≤ 7"]:::proved
+  S0320["S0320 c**/4 ≤ c* ≤ c**/2; chi(D^n_2) ≥ gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) ≤ 2 chi(D^m_2) + gamma(m,m)"]:::proved
+  S0321["S0321 gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions"]:::proved
+  S0322["S0322 gamma(3,4) = gamma(4,4) = 4"]:::proved
+  S0323["S0323 gamma(3,5) = gamma(3,6) = 5"]:::proved
+  S0324["S0324 gamma(4,5) ≥ 5, so gamma(4,5) in {5, 6}"]:::proved
+  S0325["S0325 complete lists of optimal decompositions: 2 at (3,3), 11,208 in 483 orbits at (3,4), 39,453 in 597 orbits at (4,4)"]:::proved
+  S0326["S0326 structured dictionary: rank of psi_{a,b} over the (odd, odd) stabilizer states equals gamma(a,b); parity compression onto the full dictionary on a + b - 2 qubits"]:::proved
+  S0327["S0327 exact chi(D^n_k) for n ≤ 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}"]:::proved
+  S0328["S0328 delta_{7,2} has no four-term decomposition: chi(D^7_2) ≥ 5, hence chi(D^8_2), chi(D^8_3), chi(D^9_4) ≥ 5"]:::proved
+  S0329["S0329 chi(D^8_2) ≤ 6: a six-term decomposition of delta_{8,2}"]:::refereed
+  S0330["S0330 five-qubit splitting of Sym: S(5a + q) ≤ 3^a S(a + q)"]:::proved
+  S0331["S0331 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4)"]:::proved
+  S0332["S0332 S(7..14) ≤ 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets"]:::proved
+  S0333["S0333 S(m) = m + 1 for 3 ≤ m ≤ 5 and S(6) = 8"]:::proved
+  S0334["S0334 c*_k ≤ min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))"]:::proved
+  S0335["S0335 S(U) = max_{psi in U} chi(psi); generic product states phi_z^m attain S(m)"]:::proved
+  S0336["S0336 is there c › 0 such that every optimal decomposition of psi_{a,b}, for all large a and b, is c-separable? (quadratic at weight 2)"]:::open
+  S0337["S0337 one-step reduction: if every optimal decomposition of psi_{a,b} (a, b ≥ a0) is c-separable then gamma(a,b) ≥ (c/2) ab - (c a0/2)(a + b)"]:::proved
+  S0338["S0338 c*_2 › 0: the second Dicke layer has quadratic rank (equivalently c** › 0, gamma(m,m) = Omega(m^2))"]:::open
+  S0339["S0339 gamma(a,b) ≥ ab/4 for all a, b ≥ 1 (verified for ab ≤ 20)"]:::open
+  S0340["S0340 closed route: arguments using only the pointwise dependence of delta_{n,k} on the term values certify at most O_k(log n); the PSV restriction is linear by construction"]:::proved
+  S0341["S0341 closed route: depth is not forced (a (3/32) n^2 decomposition of delta_{n,2} with coefficients in {+-1, +-1/2}); Gowers norms of stabilizer states depend on the dimension alone"]:::proved
+  S0342["S0342 F2 flat ranks: rho_2(delta_{n,2}) = 2, 2, 3, 4 (n = 3..6), in {6,7} at n = 7; rho_2(delta_{n,3}) = 3, 3, 5 (n = 5..7); kappa = 4 at (3,3), (3,4), (4,4); rho_2 › chi at five cells"]:::proved
+  S0343["S0343 closed route: the profile (weight-enumerator) rank of e_k is 1; Young-subgroup symmetrization over m blocks certifies at most C(m+k-1, k)"]:::proved
+  S0344["S0344 free layer weights: delta_{7,2} + |e_6 + e_7› has rank ≤ 5, so R_free(7,2) ≤ 5 ≤ chi(D^7_2)"]:::proved
+  S0345["S0345 F(D^n_2) = 225/(32 C(n,2)) for n ≥ 6; F(D^n_k) ≥ C(n,k)/2^(n-1); r ||a||^2 ≥ 32 C(n,2)/225"]:::proved
+  S0346["S0346 closed route: pi-adic level counting; depth ≤ 1 forces r ≥ rho_2, and at k = 2 the counting inequalities are met by r = n/2 + O(log n) at depth 2 or 3 and by O(n^(2^(1 - floor(D/2)))) at depth D"]:::proved
+  S0347["S0347 pair reduction: a depth-2 decomposition of delta_{n,k} with a level-zero pair has r ≥ 2 + rho_2(delta + 1_{A minus (Q_1 xor Q_2)}); at (7,2) r ≥ 6 (first kind) and r ≥ 7 (second kind)"]:::proved
+  S0348["S0348 block projection: chi(D^(km)_k) ≥ chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)"]:::proved
+  S0349["S0349 chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among n - k ≤ 7"]:::proved
+  S0350["S0350 slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 ≤ lambda(3) ≤ 5/6; gamma(3^j, t 3^j) ≤ ab/4 + 3t/4; gamma ≥ ab/4 at every cell with ab ≤ 20"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -955,6 +1006,292 @@ graph LR
   S0109 -.-> S0242
   S0054 -.-> S0242
   S0108 -.-> S0242
+  S0001 --> S0300
+  S0001 --> S0301
+  S0004 --> S0301
+  S0036 -.-> S0301
+  S0001 --> S0302
+  S0004 --> S0302
+  S0300 --> S0302
+  S0043 -.-> S0302
+  S0220 -.-> S0302
+  S0221 -.-> S0302
+  S0042 -.-> S0302
+  S0023 -.-> S0302
+  S0001 --> S0303
+  S0004 --> S0303
+  S0302 --> S0303
+  S0045 -.-> S0303
+  S0023 -.-> S0303
+  S0043 -.-> S0303
+  S0001 --> S0304
+  S0004 --> S0304
+  S0300 --> S0304
+  S0302 --> S0304
+  S0335 --> S0304
+  S0221 -.-> S0304
+  S0220 -.-> S0304
+  S0331 -.-> S0304
+  S0001 --> S0305
+  S0300 --> S0305
+  S0302 -.-> S0305
+  S0306 -.-> S0305
+  S0001 --> S0306
+  S0300 --> S0306
+  S0304 --> S0306
+  S0305 --> S0306
+  S0302 -.-> S0306
+  S0307 -.-> S0306
+  S0023 -.-> S0306
+  S0001 --> S0307
+  S0300 --> S0307
+  S0302 --> S0307
+  S0305 --> S0307
+  S0306 --> S0307
+  S0308 -.-> S0307
+  S0001 --> S0308
+  S0300 --> S0308
+  S0307 --> S0308
+  S0023 -.-> S0308
+  S0306 -.-> S0308
+  S0001 --> S0309
+  S0004 --> S0309
+  S0301 --> S0309
+  S0036 -.-> S0309
+  S0064 -.-> S0309
+  S0001 --> S0310
+  S0004 --> S0310
+  S0301 --> S0310
+  S0309 --> S0310
+  S0311 --> S0310
+  S0333 --> S0310
+  S0334 -.-> S0310
+  S0001 --> S0311
+  S0004 --> S0311
+  S0030 --> S0311
+  S0317 --> S0311
+  S0317 -.-> S0311
+  S0062 -.-> S0311
+  S0349 -.-> S0311
+  S0001 --> S0312
+  S0004 --> S0312
+  S0301 --> S0312
+  S0309 --> S0312
+  S0310 --> S0312
+  S0030 --> S0312
+  S0001 --> S0313
+  S0004 --> S0313
+  S0301 --> S0313
+  S0309 --> S0313
+  S0310 --> S0313
+  S0334 --> S0313
+  S0338 -.-> S0313
+  S0001 --> S0314
+  S0004 --> S0314
+  S0018 -.-> S0314
+  S0001 --> S0315
+  S0004 --> S0315
+  S0001 --> S0316
+  S0004 --> S0316
+  S0203 -.-> S0316
+  S0133 -.-> S0316
+  S0001 --> S0317
+  S0004 --> S0317
+  S0301 --> S0317
+  S0316 --> S0317
+  S0030 -.-> S0317
+  S0311 -.-> S0317
+  S0062 -.-> S0317
+  S0001 --> S0318
+  S0004 --> S0318
+  S0301 --> S0318
+  S0030 --> S0318
+  S0001 --> S0319
+  S0004 --> S0319
+  S0301 --> S0319
+  S0318 --> S0319
+  S0339 -.-> S0319
+  S0350 -.-> S0319
+  S0001 --> S0320
+  S0004 --> S0320
+  S0301 --> S0320
+  S0309 --> S0320
+  S0348 -.-> S0320
+  S0001 --> S0321
+  S0004 --> S0321
+  S0301 --> S0321
+  S0318 --> S0321
+  S0001 --> S0322
+  S0004 --> S0322
+  S0301 --> S0322
+  S0316 --> S0322
+  S0317 --> S0322
+  S0318 --> S0322
+  S0326 --> S0322
+  S0001 --> S0323
+  S0004 --> S0323
+  S0301 --> S0323
+  S0317 --> S0323
+  S0319 --> S0323
+  S0325 --> S0323
+  S0326 --> S0323
+  S0339 -.-> S0323
+  S0001 --> S0324
+  S0004 --> S0324
+  S0301 --> S0324
+  S0317 --> S0324
+  S0318 --> S0324
+  S0325 --> S0324
+  S0326 --> S0324
+  S0339 -.-> S0324
+  S0001 --> S0325
+  S0004 --> S0325
+  S0301 --> S0325
+  S0316 --> S0325
+  S0321 --> S0325
+  S0322 --> S0325
+  S0326 --> S0325
+  S0001 --> S0326
+  S0004 --> S0326
+  S0301 --> S0326
+  S0316 --> S0326
+  S0001 --> S0327
+  S0004 --> S0327
+  S0311 --> S0327
+  S0314 --> S0327
+  S0315 --> S0327
+  S0328 --> S0327
+  S0329 --> S0327
+  S0035 -.-> S0327
+  S0034 -.-> S0327
+  S0001 --> S0328
+  S0004 --> S0328
+  S0314 --> S0328
+  S0327 -.-> S0328
+  S0329 -.-> S0328
+  S0347 -.-> S0328
+  S0001 --> S0329
+  S0004 --> S0329
+  S0327 -.-> S0329
+  S0328 -.-> S0329
+  S0001 --> S0330
+  S0300 --> S0330
+  S0001 --> S0331
+  S0300 --> S0331
+  S0304 --> S0331
+  S0330 --> S0331
+  S0332 --> S0331
+  S0333 --> S0331
+  S0006 -.-> S0331
+  S0304 -.-> S0331
+  S0001 --> S0332
+  S0300 --> S0332
+  S0331 -.-> S0332
+  S0001 --> S0333
+  S0300 --> S0333
+  S0001 --> S0334
+  S0004 --> S0334
+  S0301 --> S0334
+  S0309 --> S0334
+  S0331 --> S0334
+  S0310 -.-> S0334
+  S0001 --> S0335
+  S0300 --> S0335
+  S0001 --> S0336
+  S0004 --> S0336
+  S0301 --> S0336
+  S0337 --> S0336
+  S0338 -.-> S0336
+  S0339 -.-> S0336
+  S0045 -.-> S0336
+  S0057 -.-> S0336
+  S0001 --> S0337
+  S0004 --> S0337
+  S0301 --> S0337
+  S0316 --> S0337
+  S0336 -.-> S0337
+  S0320 -.-> S0337
+  S0001 --> S0338
+  S0004 --> S0338
+  S0301 --> S0338
+  S0309 --> S0338
+  S0320 --> S0338
+  S0336 -.-> S0338
+  S0339 -.-> S0338
+  S0045 -.-> S0338
+  S0023 -.-> S0338
+  S0001 --> S0339
+  S0004 --> S0339
+  S0301 --> S0339
+  S0338 -.-> S0339
+  S0336 -.-> S0339
+  S0001 --> S0340
+  S0004 --> S0340
+  S0023 -.-> S0340
+  S0050 -.-> S0340
+  S0059 -.-> S0340
+  S0001 --> S0341
+  S0004 --> S0341
+  S0312 --> S0341
+  S0054 -.-> S0341
+  S0057 -.-> S0341
+  S0346 -.-> S0341
+  S0342 -.-> S0341
+  S0001 --> S0342
+  S0004 --> S0342
+  S0327 --> S0342
+  S0060 -.-> S0342
+  S0341 -.-> S0342
+  S0001 --> S0343
+  S0004 --> S0343
+  S0001 --> S0344
+  S0004 --> S0344
+  S0328 --> S0344
+  S0327 -.-> S0344
+  S0347 -.-> S0344
+  S0001 --> S0345
+  S0004 --> S0345
+  S0063 -.-> S0345
+  S0032 -.-> S0345
+  S0348 -.-> S0345
+  S0001 --> S0346
+  S0004 --> S0346
+  S0327 --> S0346
+  S0342 --> S0346
+  S0054 -.-> S0346
+  S0164 -.-> S0346
+  S0165 -.-> S0346
+  S0341 -.-> S0346
+  S0001 --> S0347
+  S0004 --> S0347
+  S0342 --> S0347
+  S0346 --> S0347
+  S0328 -.-> S0347
+  S0344 -.-> S0347
+  S0329 -.-> S0347
+  S0001 --> S0348
+  S0004 --> S0348
+  S0063 -.-> S0348
+  S0032 -.-> S0348
+  S0320 -.-> S0348
+  S0001 --> S0349
+  S0004 --> S0349
+  S0311 --> S0349
+  S0314 --> S0349
+  S0327 --> S0349
+  S0328 --> S0349
+  S0001 --> S0350
+  S0004 --> S0350
+  S0301 --> S0350
+  S0317 --> S0350
+  S0318 --> S0350
+  S0319 --> S0350
+  S0321 --> S0350
+  S0322 --> S0350
+  S0323 --> S0350
+  S0324 --> S0350
+  S0339 -.-> S0350
+  S0320 -.-> S0350
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

@@ -1,0 +1,32 @@
+---
+id: S0317
+aliases: [S0317]
+kind: theorem
+title: additive bound: chi(sum alpha |e_i1 + ... + e_ik>) >= sum ceil(m_j/2) - (k-1); gamma(a,b) >= ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W theorem
+status: proved
+date: 2026-10-02
+round: attacks/dicke-program
+uses: [S0001, S0004, S0301, S0316]
+related: [S0030, S0311, S0062]
+proofs: [writeup/series/06e_w_product_additive.tex, attacks/dicke-program/proofs/w_product_additive.tex]
+referees: []
+superseded_by:
+tags: [W-state, lower-bound]
+statement_sha: 24b78707b601c18b
+---
+
+## Statement
+
+Let $k\ge1$, let $\{1,\dots,n\}=B_1\sqcup\dots\sqcup B_k$ with $|B_j|=m_j\ge1$, and let $\phi=\sum\alpha_{i_1\cdots i_k}|e_{i_1}+\dots+e_{i_k}\rangle$ over $i_j\in B_j$ with every coefficient nonzero. Then $\chi(\phi)\ge\sum_{j=1}^k\lceil m_j/2\rceil-(k-1)$. In particular $\chi(W_{m_1}\otimes\dots\otimes W_{m_k})\ge\sum_j\lceil m_j/2\rceil-k+1$; $\gamma(a,b)\ge\lceil a/2\rceil+\lceil b/2\rceil-1$ for all $a,b\ge1$, also for $\sum_{i,j}\alpha_{ij}|e_i+f_j\rangle$ with nonzero weights; and for $k=1$, $\chi(\sum_{i\le m}\alpha_i|e_i\rangle)\ge\lceil m/2\rceil$ for nonzero $\alpha_i$.
+
+## Description
+
+Note 6e, Theorem 3. Proof in Note 6e, with [[S0316]] controlling the terms; the $k=1$ case reproves the weighted $W$ theorem of the companion paper ([[S0030]], Farrokh's $\chi(W_n)=\lceil n/2\rceil$) inside the series, so Note 3's citation is discharged. Exceeds Note 6b, Theorem 1 ($\lceil(a+b)/2\rceil-1$) by one when $a$ and $b$ are both odd. Tight at $(1,b)$, $(2,b)$, $(3,3)$ and strict from $(3,4)$ on ([[S0322]], [[S0323]], [[S0324]]). Through the block projection [[S0348]] the $k$-factor bound recovers exactly the linear bound [[S0311]] at the Dicke states and nothing more. Equivalently (Note 6g, Theorem 3, not carded) the weighted layer minimum $m_k(n)$ has its own constant $c^w_k\le c^*_k$.
+
+## Evidence
+
+`writeup/series/06e_w_product_additive.tex` (Theorem 3); source `attacks/dicke-program/proofs/w_product_additive.tex`.
+
+## History
+
+- 2026-10-02 card created from Note 6e of the Dicke series.

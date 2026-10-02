@@ -1,0 +1,32 @@
+---
+id: S0312
+aliases: [S0312]
+kind: theorem
+title: c*_1 = 1/2, c*_2 <= 3/16, c*_3 <= 1/12, c*_4 <= 9/256, c*_5 <= 1/64, c*_6 <= 27/4096
+status: proved
+date: 2026-10-02
+round: attacks/dicke-program
+uses: [S0001, S0004, S0301, S0309, S0310, S0030]
+related: []
+proofs: [writeup/series/06d_layer_constants.tex, writeup/series/06_second_layer.tex]
+referees: []
+superseded_by:
+tags: [Dicke, layer-constant, upper-bound, tiling]
+statement_sha: d056495936e893b9
+---
+
+## Statement
+
+$c^*_1=1/2$, $c^*_2\le3/16$ (equivalently $c^*\le3/32$), $c^*_3\le1/12$, $c^*_4\le9/256$, $c^*_5\le1/64$, $c^*_6\le27/4096$. The $k=2$ bound is the sixteen-edge tile $G=K_6$ plus a pendant edge with $\chi(G)=3$; the $k=3$ bound is the thirty-six-edge tile $K^{(3)}_7$ plus one edge through an eighth vertex with rank $3$: with $A=\{x\in\mathbb F_2^8:x_8=0,|x|\text{ odd}\}$ and $f=e_1+e_2+e_8$, $\mathbf 1_{E(K^{(3)}_7)}+|f\rangle=\frac12\mathbf 1_A-\frac12(-1)^{\binom{|x|}2}\mathbf 1_A+(|f\rangle-|1^70\rangle)$.
+
+## Description
+
+Note 6d, Theorem 3, and Note 6, Theorem 2. $c^*_1=1/2$ is the $W$ theorem ([[S0030]]). The two tiles are two-term parity-class identities plus a correction; $k=4,5,6$ are products of tiles by submultiplicativity ([[S0310]]). Note 6g, Theorem 2 (not carded) shows these are the best bounds available from the known ingredients for $k\le6$, and that from $k=7$ on a single spanning atom ($s\equiv1$ mod $4$, $\bar S(s)=6\times3^{(s-5)/4}$) is better, with rate tending to $1.6617$. Identities checked in exact arithmetic (`pipelines/merge_checks/tiles.py`).
+
+## Evidence
+
+`writeup/series/06d_layer_constants.tex` (Theorem 3), `writeup/series/06_second_layer.tex` (Theorem 2), `writeup/series/06g_layer_constants_more.tex` (Theorem 2, Table 1); tile records `attacks/dicke-program/proofs/tile_hit_ctrl_G16=K6+pend.json`, `attacks/dicke-program/proofs/tile_hit_ctrl_T36=K7^3+f.json`; best-bound table `attacks/dicke-program/proofs/spanning_vetting/best_bound_bk.json`.
+
+## History
+
+- 2026-10-02 card created from Notes 6 and 6d of the Dicke series.

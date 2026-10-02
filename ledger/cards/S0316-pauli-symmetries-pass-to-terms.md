@@ -1,0 +1,32 @@
+---
+id: S0316
+aliases: [S0316]
+kind: lemma
+title: Pauli symmetries of a target fix every term of every optimal decomposition up to sign
+status: proved
+date: 2026-10-02
+round: attacks/dicke-program
+uses: [S0001, S0004]
+related: [S0203, S0133]
+proofs: [writeup/series/06e_w_product_additive.tex, attacks/dicke-program/proofs/w_product_additive.tex]
+referees: []
+superseded_by:
+tags: [W-state, Dicke, symmetry, structure]
+statement_sha: cc5aa8727aacfba3
+---
+
+## Statement
+
+Let $\phi\ne0$, let $P$ be a Hermitian Pauli operator with $P\phi=\pm\phi$, and let $Q$ be a Hermitian Pauli operator anticommuting with $P$. Then $\chi(\Pi^\epsilon_Q\phi)=\chi(\phi)$ for both signs $\epsilon$, and every term $s$ of every optimal decomposition of $\phi$ satisfies $Ps=\pm s$. Consequently every term of an optimal decomposition of $\psi_{a,b}=W_a\otimes W_b$ is an eigenvector of $Z_L=\prod_{i\le a}Z_i$ and of $Z_R=\prod_{j>a}Z_j$ and is supported on the strings of bidegree (odd, odd); every term of an optimal decomposition of $\delta_{n,k}$, $0<k<n$, is supported on the strings of weight $\equiv k$ modulo $2$.
+
+## Description
+
+Note 6e, Lemma 1 and Corollary 2. $\Pi^\pm_Q$ maps the $P$-eigenspaces onto each other, so each half of an optimal decomposition would be an optimal decomposition of $\phi$; a term not fixed by $P$ would be split and counted twice. Optimality is needed: $|11\rangle=(|00\rangle+|11\rangle)-|00\rangle$ is a minimal decomposition whose first term is not a $Z_1$-eigenvector ([[S0326]]). The structural input of [[S0317]] and of every exact enumeration at the $W$-product cells; its Clifford extension (symmetries permute optimal decompositions without fixing terms) is Note 6h, Theorem 1 ([[S0349]], Description).
+
+## Evidence
+
+`writeup/series/06e_w_product_additive.tex` (Lemma 1, Corollary 2); source `attacks/dicke-program/proofs/w_product_additive.tex`.
+
+## History
+
+- 2026-10-02 card created from Note 6e of the Dicke series.

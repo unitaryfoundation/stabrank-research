@@ -21,6 +21,7 @@ Sorted by priority (goal, high, normal). Parked cards are listed at the end.
 - [[S0147-Conj-K3-exchange-lemma|S0147]] **K <= 3 exchange lemma: hereditarily rigid deep webs of multiplicity 3 have bounded depth (quadric chains)** (conjecture, `attacks/round25-exchange`) — priority high
 - [[S0172-Q-hereditarily-rigid-tall-towers|S0172]] **do hereditarily rigid tall towers exist (rank-attaining depth e with fewer than 2^(e/2) deep pieces)?** (question, `attacks/round25-exchange`) — priority high
 - [[S0209-Q-invariant-subwebs-exist|S0209]] **do rank-attaining decompositions always have a Pauli-invariant sub-web containing a deepest piece?** (question, `attacks/round25-exchange`) — priority high
+- [[S0336-Q-c-separability-of-optimal-decompositions|S0336]] **is there c > 0 such that every optimal decomposition of psi_{a,b}, for all large a and b, is c-separable? (quadratic at weight 2)** (question, `attacks/dicke-program`) — priority high
 - [[S0056-Conj-depth-of-optimal-decompositions|S0056]] **Conj 10.7a: rank-attaining decompositions have depth <= C M^theta, theta < 3/10** (conjecture, `attacks/round24-k5`) — priority normal
 - [[S0066-Conj-WHC|S0066]] **WHC (Conj 3.7): weighted restricted matrices have no tiny nonzero eigenvalue** (conjecture, `attacks/round24-k5`) — priority normal
 - [[S0067-Q-single-flat-point-capture|S0067]] **single-flat point capture, Conj 47.1(eps) for eps < 1/2** (question, `attacks/round23-capture`) — priority normal
@@ -34,6 +35,8 @@ Sorted by priority (goal, high, normal). Parked cards are listed at the end.
 - [[S0186-Conj-W-optimal-depth-le-2|S0186]] **Conj: every rank-attaining decomposition of W_n has 2-adic depth <= 2** (conjecture, `attacks/round25-exchange`) — priority normal
 - [[S0187-Q-least-dim-amax-3|S0187]] **Q: least dimension of a stabilizer-spanned V with a_max(V) >= 3; is a_max <= floor(log2 dim V) + 1** (question, `attacks/round25-exchange`) — priority normal
 - [[S0211-Q-strict-subadditivity-layer|S0211]] **is chi(D^n_5) < chi(D^(n-1)_5) + chi(D^(n-1)_4) for all large n?** (question, `attacks/round25-exchange`) — priority normal
+- [[S0338-Conj-second-layer-constant-positive|S0338]] **c*_2 > 0: the second Dicke layer has quadratic rank (equivalently c** > 0, gamma(m,m) = Omega(m^2))** (conjecture, `attacks/dicke-program`) — priority normal
+- [[S0339-Conj-gamma-ge-ab-over-4|S0339]] **gamma(a,b) >= ab/4 for all a, b >= 1 (verified for ab <= 20)** (conjecture, `attacks/dicke-program`) — priority normal
 
 ## Open but blocked: a dependency is itself unsettled
 
@@ -131,6 +134,47 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S0240-dual-characterisation-exchange-depth-corrected|S0240]] **dual characterisation of exchange depth (corrected S0102): relative-divisibility certificates; unit certificate iff t outside varpi L_V + (L_S : varpi^(a-1))** (proposition, `attacks/round25-exchange`) — declared proved
 - [[S0241-anatomy-of-the-deep-web-corrected|S0241]] **anatomy of the deep web of a lattice-maximal basis (corrected S0107: relative test vector in item 5)** (proposition, `attacks/round25-exchange`) — declared proved
 - [[S0242-mod-4-sieve-span-lattice-n-ge-5|S0242]] **mod-4 sieve span for n >= 5 (corrected range of S0109): twelve rays, L_V/L_S = (R/varpi^2)^2, exchange depth of every residue class exactly 2; at n = 4 class 0 is a line** (proposition, `attacks/round25-exchange`) — declared proved
+- [[S0303-polynomial-transfer-fixed-layer|S0303]] **a bound Omega(n^alpha) at any fixed Dicke layer gives chi(T^m) = Omega(m^alpha), no log loss** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0304-csym-sandwich-and-middle-layer|S0304]] **c_T <= c_sym <= 4 c_T; chi(T^m) <= S(m) <= (m+1) chi(D^(2m)_m); middle layer exponential iff T^m is** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0306-two-sided-transfer-single-qubit|S0306]] **two-sided transfer, one qubit: c_T/3 <= c_psi <= 4 c_T, chi(T^m) <= 2 chi(psi^(3m)), chi(psi^m) >= chi(T^floor(m/3))/2** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0307-two-sided-transfer-d-qubits|S0307]] **all-states transfer: c_T/3 <= c_psi <= 4(2^d - 1) c_T for every non-stabilizer psi on d qubits** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0308-universality-of-the-magic-state-exponent|S0308]] **c_T > 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0309-layer-constant-exists|S0309]] **the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) >= c*_k C(n,k)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0310-layer-constant-two-sided|S0310]] **ceil((n-k+1)/2) <= chi(D^n_k) <= (c*_k + o(1)) C(n,k); c*_(k1+k2) <= c*_k1 c*_k2; c*_k <= 2^(-1.2716 k + O(log k))** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0311-linear-lower-bound-dicke|S0311]] **chi(D^n_k) >= ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0312-layer-constant-records-small-k|S0312]] **c*_1 = 1/2, c*_2 <= 3/16, c*_3 <= 1/12, c*_4 <= 9/256, c*_5 <= 1/64, c*_6 <= 27/4096** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0313-positivity-propagation-and-decay-exponent|S0313]] **c*_k0 = 0 forces c*_k = 0 for all k >= k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0316-pauli-symmetries-pass-to-terms|S0316]] **Pauli symmetries of a target fix every term of every optimal decomposition up to sign** (lemma, `attacks/dicke-program`) — declared proved
+- [[S0317-additive-W-product-bound|S0317]] **additive bound: chi(sum alpha |e_i1 + ... + e_ik>) >= sum ceil(m_j/2) - (k-1); gamma(a,b) >= ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W theorem** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0318-gamma-small-values-and-product-bound|S0318]] **gamma(1,b) = gamma(2,b) = ceil(b/2); ceil(max(a,b)/2) <= gamma(a,b) <= ceil(a/2) ceil(b/2); gamma(3,3) <= 3** (proposition, `attacks/dicke-program`) — declared proved
+- [[S0319-gamma-block-constructions|S0319]] **gamma(3k,3l) <= 2kl + gamma(k,l); gamma(3^j,3^j) <= (9^j + 3)/4; gamma(5,5) <= 7** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0320-second-layer-sandwich-c-star-c-double-star|S0320]] **c**/4 <= c* <= c**/2; chi(D^n_2) >= gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) <= 2 chi(D^m_2) + gamma(m,m)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0321-gamma-3-3-equals-3|S0321]] **gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions** (computation, `attacks/dicke-program`) — declared proved
+- [[S0322-gamma-3-4-and-4-4-equal-4|S0322]] **gamma(3,4) = gamma(4,4) = 4** (computation, `attacks/dicke-program`) — declared proved
+- [[S0323-gamma-3-5-and-3-6-equal-5|S0323]] **gamma(3,5) = gamma(3,6) = 5** (computation, `attacks/dicke-program`) — declared proved
+- [[S0324-gamma-4-5-in-5-6|S0324]] **gamma(4,5) >= 5, so gamma(4,5) in {5, 6}** (computation, `attacks/dicke-program`) — declared proved
+- [[S0325-optimal-decomposition-lists-33-34-44|S0325]] **complete lists of optimal decompositions: 2 at (3,3), 11,208 in 483 orbits at (3,4), 39,453 in 597 orbits at (4,4)** (computation, `attacks/dicke-program`) — declared proved
+- [[S0326-structured-dictionary-parity-compression|S0326]] **structured dictionary: rank of psi_{a,b} over the (odd, odd) stabilizer states equals gamma(a,b); parity compression onto the full dictionary on a + b - 2 qubits** (lemma, `attacks/dicke-program`) — declared proved
+- [[S0327-exact-table-n-le-8|S0327]] **exact chi(D^n_k) for n <= 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}** (computation, `attacks/dicke-program`) — declared proved
+- [[S0328-D72-rank-4-exclusion|S0328]] **delta_{7,2} has no four-term decomposition: chi(D^7_2) >= 5, hence chi(D^8_2), chi(D^8_3), chi(D^9_4) >= 5** (computation, `attacks/dicke-program`) — declared proved
+- [[S0330-five-block-identity-and-lift|S0330]] **five-qubit splitting of Sym: S(5a + q) <= 3^a S(a + q)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0331-csym-le-log2-3-over-4|S0331]] **S(n) <= 4 * 3^((n-3)/4); c_T <= c_sym <= log2(3)/4 = 0.3962; every symmetric vector has rank <= 4 * 3^((n-3)/4)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0332-certified-spanning-sets-7-to-14|S0332]] **S(7..14) <= 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets** (computation, `attacks/dicke-program`) — declared proved
+- [[S0333-S-m-small-values|S0333]] **S(m) = m + 1 for 3 <= m <= 5 and S(6) = 8** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0334-layer-constant-decay-1-6617|S0334]] **c*_k <= min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0335-spanning-number-is-generic-rank|S0335]] **S(U) = max_{psi in U} chi(psi); generic product states phi_z^m attain S(m)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0337-one-step-reduction-c-separable|S0337]] **one-step reduction: if every optimal decomposition of psi_{a,b} (a, b >= a0) is c-separable then gamma(a,b) >= (c/2) ab - (c a0/2)(a + b)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0340-obstruction-pointwise-methods-log|S0340]] **closed route: arguments using only the pointwise dependence of delta_{n,k} on the term values certify at most O_k(log n); the PSV restriction is linear by construction** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0341-obstruction-depth-not-forced-gowers-collapse|S0341]] **closed route: depth is not forced (a (3/32) n^2 decomposition of delta_{n,2} with coefficients in {+-1, +-1/2}); Gowers norms of stabilizer states depend on the dimension alone** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0342-F2-flat-ranks-exact-values|S0342]] **F2 flat ranks: rho_2(delta_{n,2}) = 2, 2, 3, 4 (n = 3..6), in {6,7} at n = 7; rho_2(delta_{n,3}) = 3, 3, 5 (n = 5..7); kappa = 4 at (3,3), (3,4), (4,4); rho_2 > chi at five cells** (computation, `attacks/dicke-program`) — declared proved
+- [[S0343-obstruction-profile-rank-one|S0343]] **closed route: the profile (weight-enumerator) rank of e_k is 1; Young-subgroup symmetrization over m blocks certifies at most C(m+k-1, k)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0344-free-weights-R-free-7-2-le-5|S0344]] **free layer weights: delta_{7,2} + |e_6 + e_7> has rank <= 5, so R_free(7,2) <= 5 <= chi(D^7_2)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0345-fidelity-second-layer-225-over-32|S0345]] **F(D^n_2) = 225/(32 C(n,2)) for n >= 6; F(D^n_k) >= C(n,k)/2^(n-1); r ||a||^2 >= 32 C(n,2)/225** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0346-obstruction-level-counting-cap|S0346]] **closed route: pi-adic level counting; depth <= 1 forces r >= rho_2, and at k = 2 the counting inequalities are met by r = n/2 + O(log n) at depth 2 or 3 and by O(n^(2^(1 - floor(D/2)))) at depth D** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0347-pair-reduction-at-7-2|S0347]] **pair reduction: a depth-2 decomposition of delta_{n,k} with a level-zero pair has r >= 2 + rho_2(delta + 1_{A minus (Q_1 xor Q_2)}); at (7,2) r >= 6 (first kind) and r >= 7 (second kind)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0348-block-projection-to-W-powers|S0348]] **block projection: chi(D^(km)_k) >= chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0349-linear-bound-equality-cells|S0349]] **chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among n - k <= 7** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0350-slopes-of-the-W-product|S0350]] **slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 <= lambda(3) <= 5/6; gamma(3^j, t 3^j) <= ab/4 + 3t/4; gamma >= ab/4 at every cell with ab <= 20** (theorem, `attacks/dicke-program`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 
