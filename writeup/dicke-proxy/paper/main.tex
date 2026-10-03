@@ -82,38 +82,37 @@
 \maketitle
 
 \begin{abstract}
-The stabilizer rank of $n$ copies of a magic state sets the cost of
-simulating quantum circuits classically by stabilizer decompositions,
-and whether it grows exponentially is the central open question of the
-subject. We show that the question does not depend on the state: every
-non-stabilizer state on a fixed number of qubits has the same
-stabilizer-rank exponent as the magic state $T$ up to constants, so the
-near-quadratic lower bound for $T$ holds for all of them, and no
-resource state is cheaper to simulate by more than a constant in the
-exponent. Dicke states serve as the proxy for $T$: a lower bound on the
-rank of Dicke states of any fixed weight transfers to $T$, and the
-conjecture is equivalent to exponential growth of the rank of the Dicke
-state of $2m$ qubits and weight $m$. We also show that $n$ copies of
-any single-qubit state have a stabilizer decomposition with
-$2^{0.397\, n}$ terms, so the best known bound for the magic state
-holds for every single-qubit state. At fixed weight $k$ the Dicke rank
-is $(c^{*}_k + o(1))
-\binom{n}{k}$, where the constant $c^{*}_k$, possibly zero, is an
-infimum over $k$-uniform hypergraphs, so each weight is a finite
-combinatorial problem. We prove that the $W$ state on $n$ qubits has
-rank $\lceil n/2 \rceil$, so that $c^{*}_1 = 1/2$ and every Dicke state
-of weight $k$ has rank at least $\lceil (n - k + 1)/2 \rceil$; bound
-$c^{*}_2, \dots, c^{*}_6$; determine the rank of every Dicke state on at
-most eight qubits, three of them to within one; and place the rank of
-two tensored $W$ states between the sum of their ranks minus one and
-their product.
+The stabilizer rank of a vector is the least number of stabilizer states
+whose linear combination equals it. We prove that every non-stabilizer
+state on a fixed number of qubits has the same stabilizer-rank exponent
+as the magic state $T$ up to constant factors, so the near-quadratic
+lower bound known for $T$ holds for every such state. Dicke states serve
+as the proxy for $T$: a lower bound on the rank of Dicke states of any
+fixed weight transfers to $T$, and exponential growth of the rank of the
+Dicke state of $2m$ qubits and weight $m$ is equivalent to exponential
+growth for $T$. For every single-qubit state, $n$ copies have a
+stabilizer decomposition with at most $4 \times 3^{(n-3)/4}$ terms, so
+the exponent $\log_2(3)/4$ of the best known bound for the magic state
+holds for every single-qubit state. At fixed weight $k$ the rank of the
+Dicke state on $n$ qubits is $(c^{*}_k + o(1)) \binom{n}{k}$, where the
+constant $c^{*}_k$, possibly zero, is an infimum over $k$-uniform
+hypergraphs. The $W$ state on $n$ qubits has rank $\lceil n/2 \rceil$,
+so $c^{*}_1 = 1/2$ and every Dicke state of weight $k$ has rank at least
+$\lceil (n - k + 1)/2 \rceil$. We bound $c^{*}_2, \dots, c^{*}_6$,
+determine the rank of every Dicke state on at most eight qubits, three
+of them to within one, and show that the rank of $W_a \otimes W_b$ lies
+between $\lceil a/2 \rceil + \lceil b/2 \rceil - 1$ and $\lceil a/2
+\rceil \lceil b/2 \rceil$.
 \end{abstract}
 
 \section{Introduction}
 \label{sec:intro}
 
-A stabilizer state on $n$ qubits is a state of the form $C \ket{0^n}$
-with $C$ a Clifford unitary. The stabilizer rank $\chi(\psi)$ of a nonzero
+The stabilizer rank of $n$ copies of a magic state sets the cost of
+simulating quantum circuits classically by stabilizer decompositions,
+and whether it grows exponentially is the central open question of the
+subject. A stabilizer state on $n$ qubits is a state of the form $C
+\ket{0^n}$ with $C$ a Clifford unitary. The stabilizer rank $\chi(\psi)$ of a nonzero
 vector $\psi \in \complex^{2^n}$ is the least $r$ such that $\psi$ is a
 linear combination of $r$ stabilizer states~\cite{bravyi2016trading,
 bravyi2016improved}. It governs the cost of the best known classical
@@ -126,10 +125,12 @@ lower bounds at
 $\Omega(m)$ by several exact-rank methods~\cite{peleg2022lower,
 labib2022stabilizer, lovitz2022new} and at $\Omega(m^2 / \log^2 m)$ for
 the approximate rank at constant error, hence also for the exact
-rank~\cite{mehraban2024quadratic, gosset2026state}. Whether
-$\chi(T^{\otimes m})$ grows exponentially is the central open question
-of the subject, and no explicit state of any kind has a proved
-superquadratic exact stabilizer rank.
+rank~\cite{mehraban2024quadratic, gosset2026state}. No explicit state
+of any kind has a proved superquadratic exact stabilizer rank. The
+results of this paper show that the question does not depend on the
+state: no resource state is cheaper to simulate by stabilizer
+decompositions than the magic state by more than a constant in the
+exponent.
 
 This paper studies a family of states on which the same question can be
 posed one layer at a time. The Dicke state $\dk{n}{k}$, for $0 \leq k
@@ -928,19 +929,19 @@ $(a,b)$ & $ab$ & lower & upper & ratio \\
 $(2,b)$ & $2b$ & $\ceil{b/2}$, exact & $\ceil{b/2}$, exact & $\to 1/4$ \\
 $(3,3)$ & $9$ & $3$, exact & $3$, exact & $0.333$ \\
 $(3,4)$ & $12$ & $4$, exact certificate & $4$, product & $0.333$ \\
-$(3,5)$ & $15$ & $4$, Thm.~\ref{thm:wproduct} & $5$, restriction of $(3,6)$ & $0.333$ \\
-$(3,6)$ & $18$ & $4$, Thm.~\ref{thm:wproduct} & $5$, block; verified & $0.278$ \\
-$(3,7)$ & $21$ & $5$, Thm.~\ref{thm:wproduct} & $7$, $\gamma(3,6) + \gamma(3,1)$ & $0.333$ \\
-$(3,8)$ & $24$ & $5$, Thm.~\ref{thm:wproduct} & $7$, $\gamma(3,6) + \gamma(3,2)$ & $0.292$ \\
+$(3,5)$ & $15$ & $4$, Theorem~\ref{thm:wproduct} & $5$, restriction of $(3,6)$ & $0.333$ \\
+$(3,6)$ & $18$ & $4$, Theorem~\ref{thm:wproduct} & $5$, block; verified & $0.278$ \\
+$(3,7)$ & $21$ & $5$, Theorem~\ref{thm:wproduct} & $7$, $\gamma(3,6) + \gamma(3,1)$ & $0.333$ \\
+$(3,8)$ & $24$ & $5$, Theorem~\ref{thm:wproduct} & $7$, $\gamma(3,6) + \gamma(3,2)$ & $0.292$ \\
 $(4,4)$ & $16$ & $4$, exact certificate & $4$, product; verified & $0.250$ \\
-$(4,5)$ & $20$ & $4$, Thm.~\ref{thm:wproduct} & $6$, product & $0.300$ \\
-$(4,6)$ & $24$ & $4$, Thm.~\ref{thm:wproduct} & $6$, product; verified & $0.250$ \\
-$(5,5)$ & $25$ & $5$, Thm.~\ref{thm:wproduct} & $7$, Thm.~\ref{thm:wprod-more}; verified & $0.280$ \\
-$(5,6)$ & $30$ & $5$, Thm.~\ref{thm:wproduct} & $9$, product & $0.300$ \\
-$(5,7)$ & $35$ & $6$, Thm.~\ref{thm:wproduct} & $10$, $\gamma(5,5) + \gamma(5,2)$ & $0.286$ \\
-$(6,6)$ & $36$ & $5$, Thm.~\ref{thm:wproduct} & $9$, product & $0.250$ \\
-$(9,9)$ & $81$ & $9$, Thm.~\ref{thm:wproduct} & $21$, block & $0.259$ \\
-$(15,15)$ & $225$ & $15$, Thm.~\ref{thm:wproduct} & $57$, block & $0.253$ \\
+$(4,5)$ & $20$ & $4$, Theorem~\ref{thm:wproduct} & $6$, product & $0.300$ \\
+$(4,6)$ & $24$ & $4$, Theorem~\ref{thm:wproduct} & $6$, product; verified & $0.250$ \\
+$(5,5)$ & $25$ & $5$, Theorem~\ref{thm:wproduct} & $7$, Theorem~\ref{thm:wprod-more}; verified & $0.280$ \\
+$(5,6)$ & $30$ & $5$, Theorem~\ref{thm:wproduct} & $9$, product & $0.300$ \\
+$(5,7)$ & $35$ & $6$, Theorem~\ref{thm:wproduct} & $10$, $\gamma(5,5) + \gamma(5,2)$ & $0.286$ \\
+$(6,6)$ & $36$ & $5$, Theorem~\ref{thm:wproduct} & $9$, product & $0.250$ \\
+$(9,9)$ & $81$ & $9$, Theorem~\ref{thm:wproduct} & $21$, block & $0.259$ \\
+$(15,15)$ & $225$ & $15$, Theorem~\ref{thm:wproduct} & $57$, block & $0.253$ \\
 \bottomrule
 \end{tabular}
 \caption{Bounds on $\gamma(a, b) = \chi(\wst{a} \otimes \wst{b})$. The
@@ -1003,20 +1004,20 @@ Theorem~\ref{thm:d72} is Appendix~\ref{app:exclusion}.
 $n$ & $k$ & $\chi$ & lower bound & upper bound (witness) & witness
 checked & status \\
 \midrule
-4 & 1 & 2 & Cor.~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
-4 & 2 & 2 & Cor.~\ref{thm:linear} & \eqref{eq:rank2} & machine & exact \\
-5 & 1 & 3 & Cor.~\ref{thm:linear}; enumeration & \eqref{eq:W} & machine & exact \\
-5 & 2 & 2 & Cor.~\ref{thm:linear} & \eqref{eq:rank2} & machine & exact \\
-6 & 1 & 3 & Cor.~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
-6 & 2 & 3 & Cor.~\ref{thm:linear} & \eqref{eq:six} & machine & exact \\
-6 & 3 & 2 & Cor.~\ref{thm:linear} & \eqref{eq:six} & machine & exact \\
-7 & 1 & 4 & Cor.~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
-7 & 2 & $5$ or $6$ & Thm.~\ref{thm:d72} (exclusion) & \eqref{eq:d72} & machine & open \\
-7 & 3 & 3 & Cor.~\ref{thm:linear} & \eqref{eq:chain} & machine & exact \\
-8 & 1 & 4 & Cor.~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
-8 & 2 & $5$ or $6$ & Cor.~\ref{cor:propagate} (exclusion) & \eqref{eq:d82} & machine & open \\
-8 & 3 & $5$ or $6$ & Cor.~\ref{cor:propagate} (exclusion) & \eqref{eq:d83} & machine & open \\
-8 & 4 & 3 & Cor.~\ref{thm:linear} & \eqref{eq:chain} & machine & exact \\
+4 & 1 & 2 & Corollary~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
+4 & 2 & 2 & Corollary~\ref{thm:linear} & \eqref{eq:rank2} & machine & exact \\
+5 & 1 & 3 & Corollary~\ref{thm:linear}; enumeration & \eqref{eq:W} & machine & exact \\
+5 & 2 & 2 & Corollary~\ref{thm:linear} & \eqref{eq:rank2} & machine & exact \\
+6 & 1 & 3 & Corollary~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
+6 & 2 & 3 & Corollary~\ref{thm:linear} & \eqref{eq:six} & machine & exact \\
+6 & 3 & 2 & Corollary~\ref{thm:linear} & \eqref{eq:six} & machine & exact \\
+7 & 1 & 4 & Corollary~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
+7 & 2 & $5$ or $6$ & Theorem~\ref{thm:d72} (exclusion) & \eqref{eq:d72} & machine & open \\
+7 & 3 & 3 & Corollary~\ref{thm:linear} & \eqref{eq:chain} & machine & exact \\
+8 & 1 & 4 & Corollary~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
+8 & 2 & $5$ or $6$ & Corollary~\ref{cor:propagate} (exclusion) & \eqref{eq:d82} & machine & open \\
+8 & 3 & $5$ or $6$ & Corollary~\ref{cor:propagate} (exclusion) & \eqref{eq:d83} & machine & open \\
+8 & 4 & 3 & Corollary~\ref{thm:linear} & \eqref{eq:chain} & machine & exact \\
 \bottomrule
 \end{tabular}
 \caption{Stabilizer rank of $\dk{n}{k}$ for $n \leq 8$. Every upper
