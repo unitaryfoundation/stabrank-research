@@ -11,6 +11,10 @@ the states all of whose X-nonzero Lagrangian items lie in B, for B = the class-2
 the target (top level) and, per projection v, for B_v = the sub-items of class <= 1.
 
 Usage: itemdiag.py classes NAME [--workers W]   -> results/itemdiag_NAME.json
+       itemdiag.py coverage NAME K [--workers W] -> results/itemdiag_NAME_coverage_kK.json
+The coverage command counts the Pauli symmetry items of the level's target as skipped (nothing
+is listed at them), and enumerates directly every decomposition all of whose terms are covered
+states or basis vectors, which the item run adds back when it skips the classes.
 """
 import sys, os, time, json
 import numpy as np
@@ -160,6 +164,143 @@ def cmd_classes(name, workers=1):
     print(f"written results/itemdiag_{name}.json sha256 {out['sha256'][:16]}")
 
 
+
+# ----------------------------------------------------------------------------- coverage certificate
+
+def sym_items(P, v, n):
+    """Items (Q, eps) of g3b.items(n) with Pi^eps_Q v in {0, v} (Q a Pauli symmetry of v, or the
+    projection trivial): no decomposition of v is listed there, so they count as skipped."""
+    out = []
+    for kk, (a, b, eps) in enumerate(g3b.items(n)):
+        w = P.proj(a, b, eps, v)
+        if not (np.abs(w) > 1e-7).any() or np.max(np.abs(w - v)) < 1e-7:
+            out.append(kk)
+    return out
+
+
+def complement_decs(target, state_idx, k, n):
+    """All decompositions of target into k independent rays with nonzero coefficients whose terms
+    all lie in the given dictionary states (indices) or are basis vectors: float screen over the
+    k-subsets, exact confirmation (slicedec.solve_exact, Collector)."""
+    import itertools
+    N = 1 << n
+    vecs = [S.state_vec(n, int(i)) for i in state_idx]
+    keys = set(S.ray_key(v) for v in vecs)
+    for x in range(N):
+        e = np.zeros(N, dtype=complex); e[x] = 1
+        if S.ray_key(e) not in keys:
+            vecs.append(e); keys.add(S.ray_key(e))
+    M = len(vecs)
+    target = S.gint(target)
+    col = S.Collector(target, n)
+    if M < k:
+        return col, 0
+    A_all = np.array(vecs)                                     # (M, N)
+    combos = itertools.combinations(range(M), k)
+    tested = 0
+    while True:
+        chunk = list(itertools.islice(combos, 20000))
+        if not chunk:
+            break
+        tested += len(chunk)
+        C = np.array(chunk)                                    # (B, k)
+        A = A_all[C]                                           # (B, k, N)
+        G = np.einsum("bik,bjk->bij", A.conj(), A)             # (B, k, k)
+        rhs = np.einsum("bik,k->bi", A.conj(), target)          # (B, k)
+        det = np.abs(np.linalg.det(G))
+        ok = det > 1e-6
+        if not ok.any():
+            continue
+        c = np.linalg.solve(G[ok], rhs[ok][..., None])[..., 0]  # (B', k)
+        res = np.einsum("bi,bik->bk", c, A[ok]) - target[None, :]
+        good = (np.abs(res).max(axis=1) < 1e-6) & (np.abs(c).min(axis=1) > 1e-6)
+        for q in np.flatnonzero(good):
+            U = [vecs[i] for i in C[ok][q]]
+            sol = S.solve_exact(U, target)
+            if sol is None or sol[1]:
+                continue
+            c0 = sol[0]
+            den = S.common_denominator(c0)
+            Cc = S.frac_to_gint_scaled(c0, den)
+            col.add(den, [Cc[j] * U[j] for j in range(k)])
+    return col, tested
+
+
+def _cov_task(args):
+    """Sub-level coverage at one block-permutation representative: bad = class-1 sub-items u
+    symmetry sub-items of v; covered states; complement decompositions of v into k - 1 terms."""
+    name, k, rec = args
+    phi, n = g3b.target(name)
+    R = Rank3(n, S.get_dict(n))
+    a, b, eps = rec["item"]
+    v = R.P.proj(a, b, eps, phi)
+    v2 = S.gint(2 * v)                                         # integral target (2 Pi phi)
+    sym = sym_items(R.P, v, n)
+    bad1 = list(rec.get("sub_class1_items", []))
+    bad = set(bad1) | set(sym)
+    inlag, sign = _COV["inlag"], _COV["sign"]
+    cov, basis_like = covered_states(inlag, sign, bad, n)
+    out = {"k": rec["k"], "item": rec["item"], "exact_class": rec.get("exact_class"), "sym_subitems": sym,
+           "class1_subitems": bad1, "covered_states": [int(x) for x in cov], "basis_like": basis_like}
+    if bad1:
+        col, tested = complement_decs(v2, cov, k - 1, n)
+        decs = list(col.found.values())
+        out["complement_subsets_tested"] = tested
+        out["complement_decompositions"] = S.record(decs)
+        out["complement_count"] = len(decs)
+    return out
+
+
+_COV = {}
+
+
+def cmd_coverage(name, k, workers=1):
+    """The coverage certificate for the item run AllDec(name, k) with the class-2 items skipped
+    at the top level and the class-1 sub-items skipped at the sub-level (both with the symmetry
+    items counted as skipped): the covered states at each level, and the direct enumeration of
+    every decomposition all of whose terms are covered states or basis vectors (those are the
+    decompositions the skipped items could miss; the item run adds them back)."""
+    phi, n = g3b.target(name)
+    t0 = time.time()
+    diag = json.load(open(os.path.join(RESULTS, f"itemdiag_{name}.json")))
+    recs = diag["records"]
+    reps = g3b.orbit_representatives(name, n)
+    R = Rank3(n, S.get_dict(n))
+    inlag, sign = lagrangian_bits(n)
+    _COV["inlag"], _COV["sign"] = inlag, sign
+    print(f"Lagrangians of {len(inlag)} states computed ({time.time() - t0:.0f}s)", flush=True)
+    # top level: class-2 items and the symmetry items of phi
+    sym_top = sym_items(R.P, phi, n)
+    bad_top = sorted(set(kk for r in recs if r.get("exact_class") == 2 for kk in reps[r["k"]]) | set(sym_top))
+    cov_top, basis_like = covered_states(inlag, sign, set(bad_top), n)
+    col, tested = complement_decs(phi, cov_top, k, n)
+    top_decs = list(col.found.values())
+    print(f"top level: {len(bad_top)} skipped items ({len(sym_top)} symmetry items); covered states {len(cov_top)}; "
+          f"{tested} {k}-subsets of covered u basis tested, {len(top_decs)} decompositions of phi ({time.time() - t0:.0f}s)", flush=True)
+    # sub-level, at every block representative with class-1 sub-items (and the others for the record)
+    tasks = [(name, k, r) for r in recs if "sub_class1_items" in r]
+    if workers > 1:
+        import multiprocessing as mp
+        with mp.get_context("fork").Pool(workers) as pool:
+            subs = list(pool.imap_unordered(_cov_task, tasks))
+    else:
+        subs = [_cov_task(t) for t in tasks]
+    subs.sort(key=lambda r: r["k"])
+    worst = max((len(r["covered_states"]) for r in subs if r["class1_subitems"]), default=0)
+    ncomp = sum(r.get("complement_count", 0) for r in subs)
+    print(f"sub-level: {len(subs)} representatives, {sum(1 for r in subs if r['class1_subitems'])} with class-1 sub-items; "
+          f"covered states max {worst}; complement decompositions of v in total {ncomp} ({time.time() - t0:.0f}s)", flush=True)
+    out = {"target": name, "k": k, "diag_sha256": diag["sha256"], "top_skipped_items": bad_top, "top_sym_items": sym_top,
+           "top_covered_states": [int(x) for x in cov_top], "top_basis_like": basis_like,
+           "top_complement_subsets_tested": tested, "top_complement_decompositions": S.record(top_decs),
+           "top_complement_count": len(top_decs), "skipped_classes": [2], "skipped_subclasses": [1],
+           "sub": subs, "seconds": round(time.time() - t0, 1)}
+    out["sha256"] = sr.sha(out)
+    fn = os.path.join(RESULTS, f"itemdiag_{name}_coverage_k{k}.json")
+    with open(fn, "w") as f:
+        json.dump(out, f)
+    print(f"written results/{os.path.basename(fn)} sha256 {out['sha256'][:16]}")
+
 if __name__ == "__main__":
     workers = 1
     for a in sys.argv:
@@ -167,3 +308,5 @@ if __name__ == "__main__":
             workers = int(a.split("=")[1])
     if sys.argv[1] == "classes":
         cmd_classes(sys.argv[2], workers)
+    elif sys.argv[1] == "coverage":
+        cmd_coverage(sys.argv[2], int(sys.argv[3]), workers)

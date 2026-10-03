@@ -34,8 +34,10 @@ group S_a x S_b (fullsym.py) and the decompositions found are mapped across the 
 Everything is exact (Gaussian integers, exact ray test, exact linear algebra), and every
 decomposition is re-verified before it is recorded.
 
-CLI: run NAME K [--workers W] [--shard i/k] [--skip-classes 1,2] [--items k1,k2,...];
-merge NAME K k; planted NAME K SEED [COUNT]; selftest.
+CLI: run NAME K [--workers W] [--shard i/k] [--skip-classes 2] [--items k1,k2,...];
+runtop NAME K [--workers W] [--skip-classes 2] [--skip-subclasses 1] [--items ...] (the phased,
+checkpointed top-level run; skipping needs the coverage certificate of itemdiag.py, whose
+complement decompositions it adds back); planted NAME K SEED [COUNT].
 """
 import sys, os, time, json, itertools, math
 import numpy as np
@@ -50,7 +52,8 @@ from slicedec import (gint, is_ray, ray_key, vec_key, normalize_ray, dec_key, st
 RESULTS = S.RESULTS
 _WORKERS = 1
 _SHARD = None
-_SKIP = set()
+_SKIP = set()            # top-level item classes skipped (coverage certificate)
+_SUBSKIP = set()         # sub-level item classes skipped inside AllDec(v, 4) (coverage certificate)
 _ITEMS = None
 _POOL = {}
 _FIB = {}
@@ -406,7 +409,8 @@ def closure_U1(G, col, Phi):
 
 def item_task(args):
     """All decompositions found at one item (configurations plus U2 from the lower list)."""
-    phi, k, n, kidx, lower, label = args
+    phi, k, n, kidx, lower, label = args[:6]
+    skip = args[6] if len(args) > 6 else _SKIP
     a, b, eps = g3b.items(n)[kidx]
     G = ItemGeo(n, a, b, eps)
     Phi = 2 * phi
@@ -433,7 +437,7 @@ def item_task(args):
         bases[rho_p] = kept
     info["chi_v"] = cls
     info["bases"] = {r: len(bl) for r, bl in bases.items()}
-    if cls is not None and cls in _SKIP:
+    if cls is not None and cls in skip:
         info["status"] = f"skipped class {cls}"
         return kidx, [], info, time.time() - t0
     enum_item(G, Phi, v, k, bases, col.add, pidx)
@@ -455,7 +459,7 @@ def alldec_items(phi, k, n, label="", shard=None):
     key = (n, k, vec_key(phi))
     if key in _MEMO:
         return _MEMO[key]
-    rp = S.find_record(label, k) if label else None
+    rp = S.find_record(label, k) if (label and (label, k) != S._NO_RECORD) else None
     if rp:
         rec, decs = load_record(rp)
         assert rec.get("complete"), f"{rp} is not complete"
@@ -562,13 +566,14 @@ def _phase1_task(args):
     info = _CTX["reps"][r]
     v = info["v"]
     lower = S.alldec(v, 3, n)                  # cached in the forked parent's memo when present
-    kidx, decs, inf, secs = item_task((v, 4, n, kk, lower, ""))
+    kidx, decs, inf, secs = item_task((v, 4, n, kk, lower, "", _SUBSKIP))
     return r, kk, decs, inf, secs
 
 
 def _phase2_task(args):
     """One configuration source at the top level: ('enum', r, rho', base index) or ('u2', r, i)."""
     kind, r, x, y = args
+    tid = f"{kind}:{x}:{y}"
     phi, k, n = _CTX["phi"], _CTX["k"], _CTX["n"]
     a, b, eps = g3b.items(n)[r]
     G = ItemGeo(n, a, b, eps)
@@ -590,7 +595,7 @@ def _phase2_task(args):
     else:
         den, T = _CTX["lower_phi"][y]
         unmerge_U2_one(G, Phi, den, [2 * t for t in T], col.add)
-    return r, list(col.found.values()), time.time() - t0
+    return r, tid, list(col.found.values()), time.time() - t0
 
 
 def _closure_task(args):
@@ -630,6 +635,49 @@ def subdir(label, k):
     return d
 
 
+def decs_from_json(lst):
+    """Inverse of slicedec.record: [{terms, coefficients}] -> [(den, T)]."""
+    from fractions import Fraction
+    out = []
+    for d in lst:
+        fr = [(Fraction(cr), Fraction(ci)) for cr, ci in d["coefficients"]]
+        den = common_denominator(fr)
+        terms = [gint(complex(a * den, b * den) * (np.array(re_, dtype=float) + 1j * np.array(im_, dtype=float)))
+                 for (re_, im_), (a, b) in zip(d["terms"], fr)]
+        out.append((den, terms))
+    return out
+
+
+def ckpt_load(path):
+    """Finished tasks of a phase at one representative: {id: line dict} from a JSONL checkpoint
+    (a truncated last line is ignored)."""
+    done = {}
+    if os.path.exists(path):
+        with open(path) as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    d = json.loads(line)
+                except json.JSONDecodeError:
+                    break
+                done[d["id"]] = d
+    return done
+
+
+def ckpt_append(fh, d):
+    fh.write(json.dumps(d) + "\n")
+    fh.flush()
+
+
+def coverage_record(label, k):
+    """The coverage certificate itemdiag_<label>_coverage_k<k>.json (required when classes are
+    skipped): returns the loaded record or None."""
+    fn = os.path.join(RESULTS, f"itemdiag_{label}_coverage_k{k}.json")
+    return json.load(open(fn)) if os.path.exists(fn) else None
+
+
 def run_top(phi, k, n, label, shard=None):
     """The top-level item run of a gg target in phases, with the work split over (item,
     sub-item) and (item, base) tasks, checkpointed per representative under
@@ -645,6 +693,15 @@ def run_top(phi, k, n, label, shard=None):
         reps = [r for r in reps if r in _ITEMS]
     if shard:
         reps = reps[shard[0]::shard[1]]
+    cover = coverage_record(label, k)
+    if _SKIP or _SUBSKIP:
+        assert cover is not None, f"skipping classes needs results/itemdiag_{label}_coverage_k{k}.json"
+        assert set(cover["skipped_classes"]) >= _SKIP and set(cover["skipped_subclasses"]) >= _SUBSKIP, \
+            (cover["skipped_classes"], cover["skipped_subclasses"], _SKIP, _SUBSKIP)
+        cover_sub = {e["k"]: e for e in cover["sub"]}
+        log(f"coverage certificate sha256 {cover['sha256'][:16]}: top classes {sorted(_SKIP)} "
+            f"(covered states {len(cover['top_covered_states'])}, complement {cover['top_complement_count']}), "
+            f"sub-classes {sorted(_SUBSKIP)}")
     lower_phi = alldec_any(phi, k - 1, n, label)
     _CTX.update(dict(phi=phi, k=k, n=n, reps={}, lower_phi=lower_phi))
     log(f"top-level item run {label} k={k}: {len(reps)} representatives" + (f" (shard {shard})" if shard else "")
@@ -675,14 +732,33 @@ def run_top(phi, k, n, label, shard=None):
                 need.append(r)
         for r in need:
             S.alldec(_CTX["reps"][r]["v"], 3, n)          # warm the memo before forking
-        tasks = [(r, kk) for r in need for kk in range(len(g3b.items(n)))]
-        log(f"  phase 1: AllDec(v, 4) for {len(need)} representatives, {len(tasks)} sub-item tasks")
         per = {r: Collector(_CTX["reps"][r]["v"], n) for r in need}
         subinfo = {r: {} for r in need}
+        tasks = []
+        fhs = {}
+        for r in need:
+            if _SUBSKIP:
+                assert r in cover_sub, f"representative {r} has no sub-level coverage entry"
+                e = cover_sub[r]
+                for den, T in decs_from_json(e.get("complement_decompositions", [])):
+                    per[r].add(den, T)
+            done = ckpt_load(os.path.join(d, f"base4_rep_{r}.jsonl"))
+            for kk, line in done.items():
+                subinfo[r][kk] = line["info"]
+                for den, T in decs_from_json(line["decs"]):
+                    per[r].add(den, T)
+            tasks += [(r, kk) for kk in range(len(g3b.items(n))) if kk not in done]
+            fhs[r] = open(os.path.join(d, f"base4_rep_{r}.jsonl"), "a")
+            if done:
+                log(f"    rep {r}: {len(done)} sub-items resumed from the checkpoint")
+        log(f"  phase 1: AllDec(v, 4) for {len(need)} representatives, {len(tasks)} sub-item tasks")
         for r, kk, decs, inf, secs in _pool_map(_phase1_task, tasks, "phase 1", every=max(1, len(tasks) // 100)):
             for den, T in decs:
                 per[r].add(den, T)
             subinfo[r][kk] = dict(inf, seconds=round(secs, 1))
+            ckpt_append(fhs[r], {"id": kk, "info": subinfo[r][kk], "decs": S.record(decs)})
+        for fh in fhs.values():
+            fh.close()
         for r in need:
             v = _CTX["reps"][r]["v"]
             supp = np.flatnonzero(np.abs(v) > 0.5)
@@ -694,26 +770,39 @@ def run_top(phi, k, n, label, shard=None):
                     if all(int(i) in pkeys for i in S.ray_index(np.array([normalize_ray(t) for t in T0]), n))]
             _CTX["reps"][r]["bases"][4] = kept
             write_record(f"{label}_rep{r}_v", 4, n, kept, sum(x["seconds"] for x in subinfo[r].values()),
-                         {"all_decompositions_of_v": len(decs), "sub_items": subinfo[r]},
+                         {"all_decompositions_of_v": len(decs), "sub_items": subinfo[r],
+                          "skipped_subclasses": sorted(_SUBSKIP),
+                          "coverage_sha256": cover["sha256"] if (cover and _SUBSKIP) else None},
                          path=os.path.join(d, f"base4_rep_{r}.json"))
             log(f"    rep {r}: AllDec(v, 4) = {len(decs)}, {len(kept)} with all terms in the pool")
     # phase 2: configurations and U2 at every active representative, checkpointed
     tasks = []
     todo = []
+    per = {}
+    fhs = {}
     for r in active:
         fn = os.path.join(d, f"found_rep_{r}.json")
         if os.path.exists(fn):
             continue
         todo.append(r)
+        done = ckpt_load(os.path.join(d, f"found_rep_{r}.jsonl"))
+        per[r] = [dec for line in done.values() for dec in decs_from_json(line["decs"])]
+        fhs[r] = open(os.path.join(d, f"found_rep_{r}.jsonl"), "a")
+        if done:
+            log(f"    rep {r}: {len(done)} configuration tasks resumed from the checkpoint")
         for rho_p, bl in _CTX["reps"][r]["bases"].items():
             for y in range(len(bl)):
-                tasks.append(("enum", r, rho_p, y))
+                if f"enum:{rho_p}:{y}" not in done:
+                    tasks.append(("enum", r, rho_p, y))
         for y in range(len(lower_phi)):
-            tasks.append(("u2", r, None, y))
+            if f"u2:None:{y}" not in done:
+                tasks.append(("u2", r, None, y))
     log(f"  phase 2: {len(tasks)} configuration tasks at {len(todo)} representatives")
-    per = {r: [] for r in todo}
-    for r, decs, secs in _pool_map(_phase2_task, tasks, "phase 2"):
+    for r, tid, decs, secs in _pool_map(_phase2_task, tasks, "phase 2"):
         per[r].extend(decs)
+        ckpt_append(fhs[r], {"id": tid, "seconds": round(secs, 2), "decs": S.record(decs)})
+    for fh in fhs.values():
+        fh.close()
     log(f"  phase 2 done; U1 closures at {len(todo)} representatives")
     for r, decs in _pool_map(_closure_task, [(r, per[r]) for r in todo], "U1 closure", every=5):
         out = [(2 * den, T) for den, T in decs]        # sum T = den * 2 phi
@@ -723,6 +812,9 @@ def run_top(phi, k, n, label, shard=None):
     supp = np.flatnonzero(np.abs(phi) > 0.5)
     if len(supp) == k:
         col.add(1, [np.eye(1 << n, dtype=complex)[x] * phi[x] for x in supp])
+    if _SKIP:
+        for den, T in decs_from_json(cover["top_complement_decompositions"]):
+            col.add(den, T)
     for r in active:
         rec, decs = load_record(os.path.join(d, f"found_rep_{r}.json"))
         for den, T in decs:
@@ -732,7 +824,9 @@ def run_top(phi, k, n, label, shard=None):
                     col.add(den, [gint(fullsym.act_fast(t, idxmap, aa, bb)) for t in T])
     out = list(col.found.values())
     log(f"top-level item run {label} k={k}: {len(out)} decompositions ({time.time() - t0:.0f}s)")
-    return out, {"representatives": active, "skipped": skipped, "classes": chis}
+    return out, {"representatives": active, "skipped": skipped, "classes": chis,
+                 "skipped_subclasses": sorted(_SUBSKIP),
+                 "coverage_sha256": cover["sha256"] if (cover and (_SKIP or _SUBSKIP)) else None}
 
 
 # ----------------------------------------------------------------------------- controls
@@ -802,12 +896,15 @@ if __name__ == "__main__":
             _SHARD = (int(i), int(kk))
         if a.startswith("--skip-classes="):
             _SKIP = set(int(x) for x in a.split("=")[1].split(","))
+        if a.startswith("--skip-subclasses="):
+            _SUBSKIP = set(int(x) for x in a.split("=")[1].split(","))
         if a.startswith("--items="):
             _ITEMS = set(int(x) for x in a.split("=")[1].split(","))
     if cmd in ("run", "runtop"):
         name, k = args[0], int(args[1])
         phi, n = g3b.target(name)
         t0 = time.time()
+        S._NO_RECORD = (name, k)
         if cmd == "runtop":
             decs, meta = run_top(gint(phi), k, n, name, _SHARD)
         else:
@@ -817,7 +914,15 @@ if __name__ == "__main__":
         extra["method"] = "itemdec"
         extra.update(meta)
         extra["skipped_classes"] = sorted(_SKIP)
-        path = os.path.join(RESULTS, f"itemdec_{name}_k{k}" + (f"_shard_{_SHARD[0]}_of_{_SHARD[1]}" if _SHARD else "") + ".json")
+        suffix = ""
+        if _SHARD:
+            suffix = f"_shard_{_SHARD[0]}_of_{_SHARD[1]}"
+        if _ITEMS is not None:
+            suffix += "_items_" + "-".join(str(x) for x in sorted(_ITEMS))
+            extra["items"] = sorted(_ITEMS)
+        if suffix:
+            extra["complete"] = False                 # a partial run is never a complete record
+        path = os.path.join(RESULTS, f"itemdec_{name}_k{k}{suffix}.json")
         fn, out = write_record(name, k, n, decs, time.time() - t0, extra, path)
         print(f"{name} k={k}: {len(decs)} decompositions; written {os.path.basename(fn)} sha256 {out['sha256'][:16]} "
               f"({time.time() - t0:.0f}s)")

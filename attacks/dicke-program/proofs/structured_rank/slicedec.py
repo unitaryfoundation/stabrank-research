@@ -831,6 +831,7 @@ _VERBOSE = int(os.environ.get("SLICEDEC_VERBOSE", "1"))
 _WORKERS = 1
 _SHARD = None
 _SYM = False
+_NO_RECORD = None        # (label, k) of the target a `run` command computes: never loaded from a record
 
 
 def log(msg):
@@ -875,7 +876,7 @@ def alldec(phi, k, n, label=""):
     key = (n, k, vec_key(phi))
     if key in _MEMO:
         return _MEMO[key]
-    rp = find_record(label, k) if label else None
+    rp = find_record(label, k) if (label and (label, k) != _NO_RECORD) else None
     if rp:
         rec, decs = load_record(rp)
         assert rec.get("complete"), f"{rp} is not complete"
@@ -2008,6 +2009,7 @@ if __name__ == "__main__":
         name, k = args[0], int(args[1])
         phi, n = g3b.target(name)
         t0 = time.time()
+        _NO_RECORD = (name, k)
         decs = alldec(gint(phi), k, n, name) if not _SHARD else alldec_shard(gint(phi), k, n, name)
         extra = {"shard": list(_SHARD)} if _SHARD else None
         path = os.path.join(RESULTS, f"slicedec_{name}_k{k}_shard_{_SHARD[0]}_of_{_SHARD[1]}.json") if _SHARD else None
