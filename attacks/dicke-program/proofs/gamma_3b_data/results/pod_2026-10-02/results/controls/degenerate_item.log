@@ -1,0 +1,4 @@
+seed 1: base |supp| 15, rank 4, 29 degenerate planted items (6s)
+  item (1, 1, -1) class 2: 4070 decompositions, planted found, 313.49s, counts {'residuals': 104145426, 'dependent_quadruples': 0, 'rank2_residual_tests': 1089, 'ray_directions': 2, 'one_parameter_rows': 69696, 'three_term_decompositions_of_v': 3954, 'triples_outside_eigenspace': 1056, 'two_term_decompositions_of_v': 1, 'rank2_filter_survivors': 819}
+  item (2, 2, -1) class 2: 4042 decompositions, planted found, 325.76s, counts {'residuals': 104145426, 'dependent_quadruples': 0, 'rank2_residual_tests': 1089, 'ray_directions': 2, 'one_parameter_rows': 69696, 'three_term_decompositions_of_v': 3954, 'triples_outside_eigenspace': 1056, 'two_term_decompositions_of_v': 1, 'rank2_filter_survivors': 815}
+degenerate path control passed

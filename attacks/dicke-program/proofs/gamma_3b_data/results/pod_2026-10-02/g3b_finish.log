@@ -1,0 +1,47 @@
+G3B_FINISH_START 2026-10-01T22:09:17Z
+G3B_FINISH_START 2026-10-01T22:19:59Z
+relaunch item 135 22:19:59
+relaunch item 1728 22:19:59
+relaunch item 1729 22:19:59
+relaunch item 135.killed1790893199 00:20:00
+relaunch item 135.killed1790893199.killed1790900400 00:21:00
+relaunch item 135.killed1790893199.killed1790900400.killed1790900460 00:22:00
+relaunch item 135.killed1790893199.killed1790900400.killed1790900460.killed1790900520 00:23:00
+relaunch item 135.killed1790893199.killed1790900400.killed1790900460.killed1790900520.killed1790900580 00:24:00
+relaunch item 135.killed1790893199.killed1790900400.killed1790900460.killed1790900520.killed1790900580.killed1790900640 00:25:00
+relaunch item 135.killed1790893199.killed1790900400.killed1790900460.killed1790900520.killed1790900580.killed1790900640.killed1790900700 00:26:00
+G3B_FINISH_START 2026-10-02T00:26:25Z
+G3B_FINISH_START 2026-10-02T00:41:17Z
+G3B_FINISH_START 2026-10-02T00:42:56Z cap 6
+relaunch item 5 00:42:56
+G3B_FINISH_START 2026-10-02T01:56:56Z cap 5
+G3B_FINISH_START 2026-10-02T02:12:05Z cap 4
+relaunch item 5 03:23:05
+G3B_FINISH_START 2026-10-02T03:28:17Z cap 5
+relaunch item 193 03:28:17
+G3B_FINISH_START 2026-10-02T07:04:11Z cap 4
+G3B_FINISH_START 2026-10-02T08:44:42Z cap 3
+relaunch item 5 09:16:42
+relaunch item 193 09:33:42
+G3B_FINISH_START 2026-10-02T09:35:47Z cap 4
+relaunch item 209 09:35:47
+relaunch item 241 10:08:47
+relaunch item 705 14:11:49
+relaunch item 729 14:13:49
+relaunch item 737 14:52:49
+relaunch item 761 18:38:51
+relaunch item 1730 18:44:51
+relaunch item 1731 19:21:51
+relaunch item 1734 20:10:52
+relaunch item 1735 20:47:52
+relaunch item 1753 20:58:52
+G3B_ITEMS_DONE 2026-10-03T02:41:56Z results 376
+G3B_AGG_EXIT 0 2026-10-03T03:15:57Z
+G3B_LIFT35_EXIT 0 2026-10-03T03:36:49Z
+gg_2_4: 3103751650248 lift patterns, 0 four-term decompositions, 1246.9s
+CERTIFIED chi(gg_2_4) >= 5 (base digest 29930ae532d7b816, lift sha256 243d515e01784570)
+G3B_LIFT36_EXIT 0 2026-10-03T03:36:49Z
+the base slice has no four-term decomposition (its rank is at least 5), so a four-term decomposition of gg_2_5 would restrict to one at the base (Note 5, slice lemma): none exists
+CERTIFIED chi(gg_2_5) >= 5 (base list empty, lift sha256 2ef28b2d175472f0)
+G3B_SUMMARY gamma(3,5)=5 gamma(3,6)=5 aggregate_exit=0 2026-10-03T03:36:49Z
+G3B_CHAIN_DONE 2026-10-03T03:36:49Z

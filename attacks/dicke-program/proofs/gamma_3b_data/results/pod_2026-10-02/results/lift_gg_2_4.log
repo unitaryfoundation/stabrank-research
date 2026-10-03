@@ -1,0 +1,4 @@
+gg_2_4: base slice gg_2_3 with 11208 optimal decompositions (complete=True), other slice |supp| = 3
+  lift patterns checked: 3103751650248
+gg_2_4: 3103751650248 lift patterns, 0 four-term decompositions, 1246.9s
+CERTIFIED chi(gg_2_4) >= 5 (base digest 29930ae532d7b816, lift sha256 243d515e01784570)

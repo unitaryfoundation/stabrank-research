@@ -1,0 +1,25 @@
+dictionary: 36720 distinct four-qubit vectors with entries in {0, +-1, +-i} and first nonzero entry 1, all passing the exact stabilizer test; equal to the count 2^4 (3)(5)(9)(17) = 36720 (20.9s)
+  pivot 2000/36720: 1 candidate triples, 56s
+  pivot 4000/36720: 1 candidate triples, 110s
+  pivot 6000/36720: 1 candidate triples, 162s
+  pivot 8000/36720: 1 candidate triples, 209s
+  pivot 10000/36720: 2 candidate triples, 250s
+  pivot 12000/36720: 2 candidate triples, 289s
+  pivot 14000/36720: 2 candidate triples, 325s
+  pivot 16000/36720: 2 candidate triples, 357s
+  pivot 18000/36720: 2 candidate triples, 387s
+  pivot 20000/36720: 2 candidate triples, 412s
+  pivot 22000/36720: 2 candidate triples, 436s
+  pivot 24000/36720: 2 candidate triples, 457s
+  pivot 26000/36720: 2 candidate triples, 479s
+  pivot 28000/36720: 2 candidate triples, 497s
+  pivot 30000/36720: 2 candidate triples, 510s
+  pivot 32000/36720: 2 candidate triples, 520s
+  pivot 34000/36720: 2 candidate triples, 527s
+  pivot 36000/36720: 2 candidate triples, 530s
+census: 2 candidate triples from the modular hash (552s)
+exact verification: 2 three-term decompositions of g_2 (x) g_2 into independent stabilizer rays (552s)
+  states [825, 16839, 22491] supports [16, 16, 1] coefficients [['1/2', '0'], ['1/2', '0'], ['-1', '0']]
+  states [8278, 22491, 26280] supports [16, 1, 16] coefficients [['1/2', '0'], ['1', '0'], ['1/2', '0']]
+exact lift: 549250 lift patterns, 0 solutions of the slice equation (552s)
+CERTIFIED EXACT chi(gg_2_3) >= 4 (gamma(3,4) = 4): 2 base decompositions, 549250 lifts, record sha256 2372696030474083, 551.6s

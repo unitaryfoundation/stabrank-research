@@ -1,0 +1,4 @@
+gg_2_5: 0 four-term decompositions of the base slice (complete=True)
+gg_2_5: 0 lift patterns, 0 four-term decompositions (0s)
+the base slice has no four-term decomposition (its rank is at least 5), so a four-term decomposition of gg_2_5 would restrict to one at the base (Note 5, slice lemma): none exists
+CERTIFIED chi(gg_2_5) >= 5 (base list empty, lift sha256 2ef28b2d175472f0)

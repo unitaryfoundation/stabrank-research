@@ -1,0 +1,7 @@
+part3 seed 1: configuration after 1 draws, |supp phi| 16, chi(phi) = 4, chi(Pi phi) = 2 (2s)
+      degenerate: 0 triples, 1 pairs, part 1 done 0s
+      pair: part 2 done 3s, 5 found
+      pair: direction 3s, 5 found
+      pair: direction 7s, 15 found
+  item (1, 0, -1): 15 decompositions, planted found, 9.47s, counts {'residuals': 0, 'dependent_quadruples': 0, 'rank2_residual_tests': 1089, 'ray_directions': 2, 'one_parameter_rows': 69696, 'three_term_decompositions_of_v': 0, 'two_term_decompositions_of_v': 1, 'rank2_filter_survivors': 329}
+part3 control passed

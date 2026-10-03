@@ -1,0 +1,6 @@
+G3B_START 2026-10-01T13:59:06Z host ee4072210b09 workers 30
+selftest rc=0
+ctrl_34 rc=0
+part2 rc=0
+part3 rc=0
+degenerate_item rc=0

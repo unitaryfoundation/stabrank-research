@@ -1,0 +1,5 @@
+g_2 (x) g_2: 2 distinct three-term decompositions (3.8s)
+  supports [[15], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]]
+  supports [[15], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]]
+  lift patterns checked: 549250
+lifts to g_2 (x) g_3: 549250 patterns, 0 solutions -> chi(g_2 (x) g_3) >= 4: True (3.9s)
