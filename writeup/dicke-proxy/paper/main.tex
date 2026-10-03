@@ -111,10 +111,11 @@ between $\lceil a/2 \rceil + \lceil b/2 \rceil - 1$ and $\lceil a/2
 The stabilizer rank of $n$ copies of a magic state sets the cost of
 simulating quantum circuits classically by stabilizer decompositions,
 and whether it grows exponentially is the central open question of the
-subject. A stabilizer state on $n$ qubits is a state of the form $C
-\ket{0^n}$ with $C$ a Clifford unitary. The stabilizer rank $\chi(\psi)$ of a nonzero
-vector $\psi \in \complex^{2^n}$ is the least $r$ such that $\psi$ is a
-linear combination of $r$ stabilizer states~\cite{bravyi2016trading,
+subject~\cite{bravyi2016trading, bravyi2019simulation}. A stabilizer
+state on $n$ qubits is a state of the form $C \ket{0^n}$ with $C$ a
+Clifford unitary. The stabilizer rank $\chi(\psi)$ of a nonzero vector
+$\psi \in \complex^{2^n}$ is the least $r$ such that $\psi$ is a linear
+combination of $r$ stabilizer states~\cite{bravyi2016trading,
 bravyi2016improved}. It governs the cost of the best known classical
 simulation of Clifford$+T$ circuits: a circuit with $t$ gates of type $T$
 is simulated in time polynomial in $n$ times the approximate rank of
@@ -126,7 +127,8 @@ $\Omega(m)$ by several exact-rank methods~\cite{peleg2022lower,
 labib2022stabilizer, lovitz2022new} and at $\Omega(m^2 / \log^2 m)$ for
 the approximate rank at constant error, hence also for the exact
 rank~\cite{mehraban2024quadratic, gosset2026state}. No explicit state
-of any kind has a proved superquadratic exact stabilizer rank. The
+of any kind has a proved superquadratic exact stabilizer
+rank~\cite{mehraban2024quadratic, gosset2026state}. The
 results of this paper show that the question does not depend on the
 state: no resource state is cheaper to simulate by stabilizer
 decompositions than the magic state by more than a constant in the
@@ -162,8 +164,9 @@ The spanning number also bounds the rank of $n$ copies of any
 single-qubit state; we prove $S(5a + q) \leq 3^a S(a + q)$, hence $S(n)
 \leq 4 \times 3^{(n-3)/4}$, which gives every such tensor power a
 decomposition with fewer than $1.755 \times 2^{0.3963\, n}$ terms: the
-exponent $\log_2(3)/4$ known for the magic state holds for every
-single-qubit state. In the other direction, an exact postselected
+exponent $\log_2(3)/4$ known for the magic
+state~\cite{qassim2021improved} holds for every single-qubit state. In
+the other direction, an exact postselected
 preparation of $\dk{n}{k}$
 from $\ket{0^n}$ and magic states, which computes the Hamming weight
 with $n - h(n)$ Toffoli gates ($h(n)$ the number of ones in the binary
@@ -183,8 +186,9 @@ states, together with a reduction of any non-stabilizer state on $d$
 qubits to a non-stabilizer single-qubit state by a postselected map,
 shows that every non-stabilizer state on a fixed number of qubits has
 the same exponent as $T$ up to constant factors, so the lower bound
-$\Omega(m^2/\log^2 m)$ known for the magic state holds for all of their
-tensor powers.
+$\Omega(m^2/\log^2 m)$ known for the magic
+state~\cite{mehraban2024quadratic, gosset2026state} holds for all of
+their tensor powers.
 
 \paragraph{Prior work.}
 Dicke ranks appear in print only in the heuristic random-walk table
@@ -199,7 +203,8 @@ the $W$ states. The spanning number $S(m)$ is the generic stabilizer rank
 of~\cite{lovitz2022new}, defined there as the maximum rank of a
 single-qubit tensor power and shown to be attained off a finite set; the
 value $S(m) = m + 1$ for $m \leq 5$ is due to~\cite{bravyi2019simulation},
-by the stabilizer $3$-design property, and $S(m) = O(2^{m/2})$
+by the stabilizer $3$-design property~\cite{kueng2015qubit,
+webb2016clifford, zhu2017multiqubit}, and $S(m) = O(2^{m/2})$
 to~\cite{qassim2021improved, lovitz2022new}. The exponent
 $\log_2(3)/4$ for the magic state is proved in~\cite{qassim2021improved}
 from a decomposition of a six-copy cat state into three stabilizer
@@ -245,7 +250,8 @@ as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
 (so that $\chi(\dk{n}{k}) = \chi(\delta_{n,k})$), the symmetric subspace
 $\Sym_n$, the spanning number $S(U)$ of a subspace $U$, and the exponent
-$c_T = \lim_m m^{-1} \log_2 \chi(T^{\otimes m})$, which exists.
+$c_T = \lim_m m^{-1} \log_2 \chi(T^{\otimes m})$, which exists
+(Proposition~\ref{prop:cT}).
 
 \section{Results}
 \label{sec:results}
@@ -366,8 +372,9 @@ postselected Clifford circuit with $(2^d - 1)(m - h(m))$ Toffoli gates,
 not through a circuit that prepares $\psi$; for $d = 1$ this is the
 Dicke basis and Theorem~\ref{thm:transfer}. The lower bound reduces
 $\psi$ to a non-stabilizer single-qubit state by a postselected map,
-using the Pauli-spectrum characterization of stabilizer states and the
-fact that the stabilizer states form a complex projective
+using the Pauli-spectrum characterization of stabilizer
+states~\cite{gross2021schur} and the fact that the stabilizer states
+form a complex projective
 $3$-design~\cite{kueng2015qubit, webb2016clifford, zhu2017multiqubit},
 and then applies the six-copy postselected concentration
 of~\cite{rizzo2026universal}, which maps a single-qubit $\psi^{\otimes
@@ -606,7 +613,9 @@ The magic state is an exceptional point of the equality
 $\chi(\phi_z^{\otimes m}) = S(m)$ in Theorem~\ref{thm:equivalence}:
 $\chi(T^{\otimes 2}) = 2$~\cite{bravyi2016trading} gives
 $\chi(T^{\otimes 4}) \leq 4 < 5 = S(4)$, and every known efficient
-decomposition of $T^{\otimes m}$ uses $\omega^8 = 1$. The values $S(3),
+decomposition of $T^{\otimes m}$ uses $\omega^8 =
+1$~\cite{bravyi2016trading, bravyi2019simulation, qassim2021improved}.
+The values $S(3),
 \dots, S(6) = 4, 5, 6, 8$ give $m^{-1} \log_2 S(m) = 0.667$, $0.580$,
 $0.517$, $0.500$; the bounds of Corollary~\ref{cor:finite} give
 $0.512$, $0.488$, $0.463$, $0.459$, $0.470$, $0.458$, $0.443$, $0.441$
@@ -751,13 +760,14 @@ The same bound holds for $\sum_{\abs{x} = k} \alpha_x \ket{x}$ with all
 $\alpha_x$ nonzero.
 \end{corollary}
 
-For $k \geq 3$ the bound~\eqref{eq:linear} is the first linear lower
-bound we know of; it gives the exact value at every cell of
-Table~\ref{tab:values} that is not decided by the exclusion of
-Theorem~\ref{thm:d72}. Proved in Appendix~\ref{app:lower}; the case $k
-= 1$ of Theorem~\ref{thm:wproduct}, item 1, gives a second proof of the
-$W$ rank through a symmetry lemma, so the paper carries both the
-projection-separation proof and the symmetry-lemma proof.
+For $k \geq 3$ no linear lower bound precedes~\eqref{eq:linear} in the
+work surveyed in Section~\ref{sec:intro}; the bound gives the exact
+value at every cell of Table~\ref{tab:values} that is not decided by
+the exclusion of Theorem~\ref{thm:d72}. Proved in
+Appendix~\ref{app:lower}; the case $k = 1$ of Theorem~\ref{thm:wproduct},
+item 1, gives a second proof of the $W$ rank through a symmetry lemma,
+so the paper carries both the projection-separation proof and the
+symmetry-lemma proof.
 \todo{Labib's proof, ported from his manuscript; to be merged with his
 text and checked by him.}
 
@@ -767,8 +777,9 @@ text and checked by him.}
 This subsection bounds $c^{*}_2$ from above and shows that $c^{*}_2 >
 0$ is the same statement as quadratic growth of the rank of two copies
 of a $W$ state; at this layer the transfer to the magic state reaches
-only the quadratic rate already known, so the second layer is where the
-methods for positivity are tested.
+only the quadratic rate already known for
+$T$~\cite{mehraban2024quadratic, gosset2026state}, so the second layer
+is where the methods for positivity are tested.
 
 We identify an edge $\{i, j\}$ of a graph on the vertex set $\{1, \dots,
 v\}$ with the string $e_i + e_j$, and for a graph $G$ with edge set
@@ -1082,7 +1093,8 @@ integer $0 \leq \nu(\psi) \leq n$, the stabilizer nullity of
 $\psi$~\cite{beverland2020lower}. The nullity is $0$ exactly for
 stabilizer states, is $1$ for every non-stabilizer single-qubit vector,
 is additive under tensor products, is invariant under Clifford
-unitaries, and does not increase under postselected maps. For $d \geq
+unitaries, and does not increase under postselected maps
+(Appendix~\ref{app:constants}). For $d \geq
 1$ and $q = 2^d$, a vector on $md$ qubits is read as a string of $m$
 letters from $\F_2^d$; a letter count is a vector $\mu \in
 \integer_{\geq 0}^{\F_2^d}$ with entries summing to $m$, the set of
@@ -1219,10 +1231,10 @@ $\chi(H, \alpha) = \chi(\sum_{e \in E(H)} \alpha_e \ket{e})$.
 \begin{theorem}
 \label{thm:layers-more}
 \begin{enumerate}
-\item The limit of $(-\log_2 c^{*}_k)/k$ as $k \to \infty$ exists in
-$[\vartheta, \infty]$ and equals the supremum of $(-\log_2 c^{*}_k)/k$
-over $k \geq 1$, with $\vartheta = 1.6617\ldots$ as
-in~\eqref{eq:gammak}; we write $\rho$ for this limit, the decay
+\item The limit $\rho = \lim_{k \to \infty} (-\log_2 c^{*}_k)/k$
+exists, lies in $[\vartheta, \infty]$ for the constant $\vartheta =
+1.6617\ldots$ of~\eqref{eq:gammak}, and equals the supremum of
+$(-\log_2 c^{*}_k)/k$ over $k \geq 1$; we call $\rho$ the decay
 exponent of the layer constants. If $c^{*}_k = 0$ for some $k$ then
 $\rho = \infty$.
 \item For $1 \leq k \leq 6$,
@@ -1280,9 +1292,13 @@ the constant $c^{**}$ is determined by the slopes.
 and $\gamma(3^{j}, 3^{j}) \leq (9^{j} + 3)/4$ for $j \geq 0$.
 \item $\gamma(5, 5) \leq 7$.
 \item For fixed $a \geq 1$ the function $b \mapsto \gamma(a, b)$ is
-nondecreasing and subadditive, so the limit $\lambda(a) = \lim_{b \to
-\infty} \gamma(a, b)/b$ exists and equals $\inf_{b \geq 1} \gamma(a,
-b)/b$. Moreover
+nondecreasing and subadditive, so the slope
+\begin{equation}
+    \label{eq:slope}
+    \lambda(a) = \lim_{b \to \infty} \frac{\gamma(a, b)}{b}
+    = \inf_{b \geq 1} \frac{\gamma(a, b)}{b}
+\end{equation}
+exists. Moreover
 \begin{equation}
     \label{eq:slopes}
     c^{**} = \inf_{a \geq 1} \frac{\lambda(a)}{a}, \qquad
@@ -1480,7 +1496,8 @@ $\floor{(d + 2)^2/4}$ points.
 \end{theorem}
 
 The second inequality of~\eqref{eq:coeff} is the known bound on the
-stabilizer extent by the reciprocal of the fidelity; for the $W$ states
+stabilizer extent by the reciprocal of the
+fidelity~\cite{bravyi2019simulation}; for the $W$ states
 the pairing decompositions have $\norm{a}_2 = 1$ and $r = \ceil{n/2}$,
 so the first is tight up to the constant $9/8$ at $k = 1$. The extent of
 $\wst{a} \otimes \wst{b}$ is exactly $16ab/81$, by tensoring two
@@ -1516,7 +1533,8 @@ Is $c^{*} > 0$, that is, $\chi(\dk{n}{2}) = \Theta(n^2)$? By the
 inequalities $c^{**}/4 \leq c^{*} \leq c^{**}/2$ of
 Section~\ref{sec:second} this is equivalent to $\gamma(m, m) =
 \Theta(m^2)$, the multiplicative side of~\eqref{eq:twosided-gamma}.
-Known: $2\ceil{m/2} - 1 \leq \gamma(m, m) \leq \ceil{m/2}^2$,
+Known (Theorems~\ref{thm:wproduct} and~\ref{thm:wprod-more}):
+$2\ceil{m/2} - 1 \leq \gamma(m, m) \leq \ceil{m/2}^2$,
 $\gamma(3^j, 3^j) \leq (9^j + 3)/4$, $\gamma(5,5) \leq 7$, $\gamma(3,3)
 = 3$, and $\gamma(3,4) = \gamma(4,4) = 4$; the first open cells are
 $\gamma(3,5), \gamma(3,6) \in \{4, 5\}$, where by the
@@ -1604,9 +1622,10 @@ Theorem~\ref{thm:layerconst}.
 
 \begin{problem}
 \label{prob:spanning}
-Is $c_T = \csym$? Known: $c_T \leq \csym \leq \log_2(3)/4 =
-0.3962\ldots$, with strict inequality of the finite values at $m = 4$,
-and the record upper bound on $c_T$ is the same number. Is $\csym =
+Is $c_T = \csym$? Known (Corollary~\ref{cor:csym}): $c_T \leq \csym
+\leq \log_2(3)/4 = 0.3962\ldots$, with strict inequality of the finite
+values at $m = 4$, and the record upper bound on $c_T$ is the same
+number~\cite{qassim2021improved}. Is $\csym =
 \log_2(3)/4$? Is the growth rate of $\chi(\dk{2m}{m})$ per $m$ equal
 to $\csym$, to $2 \csym$, or strictly between? Determine $S(7) \in \{8,
 \dots, 12\}$. Along the lifts of Theorem~\ref{thm:lift} the ratio
@@ -1685,8 +1704,9 @@ throughout: stabilizer states as phased indicators of affine flats, the
 stabilizer rank, Dicke states and the symmetric subspace, the spanning
 number, projection monotonicity, and the exponents $c_T$ and $\csym$.
 Statements marked machine-checked are theorems verified by a proof
-assistant against the canonical-form definition of a stabilizer state
-below; exact computations are finite enumerations in integer arithmetic
+assistant, in the library of~\cite{stabrank-software}, against the
+canonical-form definition of a stabilizer state below; exact
+computations are finite enumerations in integer arithmetic
 with a stored record. The machine-checked statements are the explicit
 witnesses of Table~\ref{tab:values}, Proposition~\ref{thm:nonstab},
 Corollary~\ref{cor:pascal}, and the first inequality of
@@ -1977,9 +1997,10 @@ Restricting one factor of $T^{\otimes (m+1)}$ to $\ket{0}$ gives
 $T^{\otimes m}$, since $\braket{0}{T} = 1 \neq 0$, so
 Lemma~\ref{lem:projections} gives $\chi(T^{\otimes m}) \leq
 \chi(T^{\otimes (m+1)})$. Submultiplicativity is~\eqref{eq:subadd}.
-Fekete's lemma states that if $f \colon \{1, 2, \dots\} \to \mathbb{R}$
-satisfies $f(a + b) \leq f(a) + f(b)$ then $f(m)/m$ converges to
-$\inf_m f(m)/m$; apply it to $f(m) = \log_2 \chi(T^{\otimes m})$.
+Fekete's lemma~\cite{fekete1923verteilung} states that if $f \colon
+\{1, 2, \dots\} \to \mathbb{R}$ satisfies $f(a + b) \leq f(a) + f(b)$
+then $f(m)/m$ converges to $\inf_m f(m)/m$; apply it to $f(m) = \log_2
+\chi(T^{\otimes m})$.
 \end{proof}
 
 Throughout, $\chi(T^{\otimes 0}) = 1$: the empty tensor power is the
@@ -2143,6 +2164,10 @@ $\ell = \lceil \log_2 (n + 1) \rceil$ designated wires holding the binary
 digits of the Hamming weight $\abs{x}$ of the data, the remaining fresh
 wires holding arbitrary functions of $x$.
 \end{lemma}
+
+The adder chain is the one used in~\cite{boyar2008tight} to compute the
+Hamming weight with $n - h(n)$ multiplications over $\F_2$; here each
+AND gate is a Toffoli gate.
 
 \begin{proof}
 Copy $x$ into $n$ fresh wires by CNOTs. Maintain bags $B_j$ of wires
@@ -2786,8 +2811,12 @@ forms.
 If the support of $\psi$ lies in an affine subspace of $\F_2^d$ of
 dimension $d' < d$, a product of $X$ and CNOT gates maps it onto
 $\F_2^{d'} \times \{0^{d-d'}\}$, so $C\psi = \psi' \otimes \ket{0^{d-d'}}$
-and $c_\psi = c_{\psi'} \leq 4(2^{d'} - 1) c_T$. The Pauli test and the
-transitivity lemma are standard and proved here for completeness. Every
+and $c_\psi = c_{\psi'} \leq 4(2^{d'} - 1) c_T$. The Pauli test is the
+characterization of stabilizer states by their Pauli
+spectrum~\cite{gross2021schur}, and the transitivity lemma is the
+transitivity of the Clifford group on the nonidentity Pauli
+strings~\cite{dehaene2003clifford}; both are proved here for
+completeness. Every
 identity above was also checked numerically: the expansion and the
 count at $d \leq 3$, the injectivity of Lemma~\ref{lem:parity} at $d
 \leq 5$, the counting circuit as a classical reversible circuit on every
@@ -2861,8 +2890,9 @@ from~\cite{mehraban2024quadratic, gosset2026state}.
 \end{proof}
 
 \begin{remark}
-Lemma~\ref{lem:mono} is the postselected form of a standard
-monotonicity. The gadget identity of~\cite{bravyi2016improved} writes
+Lemma~\ref{lem:mono} is the postselected form of the monotonicity used
+in~\cite{bravyi2016improved, bravyi2019simulation,
+mehraban2024quadratic}. The gadget identity of~\cite{bravyi2016improved} writes
 the output of a Clifford circuit with $t$ gates $T$ as the image of
 $\ket{0^n} \otimes T^{\otimes t}$ under a Clifford unitary followed by
 the projection of $t$ ancillas onto $\ket{0}$, up to the scalar
@@ -3494,7 +3524,8 @@ Proposition~\ref{thm:generic} is their fact that all but finitely many
 single-qubit states maximize $\chi(\psi^{\otimes m})$, and the
 rationality half is the argument of their theorem on two-qubit tensor
 squares. The values $S(m) = m + 1$ for $m \leq 5$ are due
-to~\cite{bravyi2019simulation}, by the stabilizer $3$-design property;
+to~\cite{bravyi2019simulation}, by the stabilizer $3$-design
+property~\cite{kueng2015qubit, webb2016clifford, zhu2017multiqubit};
 the proof through the span of the symmetric stabilizer states is new,
 and so are $S(6) = 8$, the recursion~\eqref{eq:lift} with the
 bounds~\eqref{eq:s14}, the per-layer bound, and the middle-layer
