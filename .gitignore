@@ -43,3 +43,8 @@ ledger/handoff/
 
 # regenerable binary caches of the Dicke pipelines (dictionaries, decomposition lists)
 attacks/dicke-program/pipelines/data/*.npz
+attacks/dicke-program/pipelines/data/lists5_D72.json
+attacks/dicke-program/pipelines/data/census5_D72_4.json
+attacks/dicke-program/pipelines/data/lists5_parts/
+attacks/dicke-program/pipelines/data/census5_D72_5_*
+attacks/dicke-program/pipelines/cpp5/*.so
