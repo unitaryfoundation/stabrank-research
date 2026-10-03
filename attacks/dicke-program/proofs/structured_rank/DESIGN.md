@@ -444,9 +444,11 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59279948 sd-wprod-val-k4-22 | AllDec(gg_2_2, 4) by the slice engine vs the 16,080 | timed out at 30 min after the 2,750,436 three-qubit bases (8 min) in the Python pair configurations [0.5] |
 | 59281646 sd-wprod-val-k4-22b | the same, C++ kernel, 3 h | pending |
 | 59279949 sd-wprod-diag-23 | item classes and coverage scan of gg_2_3 | completed, see 7.3 [0.92] |
-| 59282847 sd-wprod-val-item-23 | AllDec(gg_2_3, 4) by the item engine (85 representatives) vs the 11,208 | running |
-| 59289461 sd-wprod-cover-23 | coverage certificate (7.3) | pending |
-| 59289462 sd-wprod-val-runtop-22 | `runtop gg_2_2 4` (phased run) vs the 16,080 | pending |
+| 59282847 sd-wprod-val-item-23 | AllDec(gg_2_3, 4) by the item engine (85 representatives) vs the 11,208 | timed out at 2 h: 74 of 85 done (chi(v) = 4 items 142 to 190 s, chi(v) = 3 items 142 to 2,090 s growing with the number of rank-3 bases), the 11 class-2 representatives unfinished (rank-3 lists of rank-2 projections, more than 7,000 s each); no record [2.0] |
+| 59289729 sd-wprod-val-item-23b | the same with class 2 skipped by the certificate, set comparison on exit | queued after cover-23 |
+| 59289730 sd-wprod-meas-23 | `runtop gg_2_3 5` at representatives 0 (chi(v) = 4) and 13 (chi(v) = 3): per-sub-item costs | queued after val-item-23b |
+| 59289728 sd-wprod-cover-23 | coverage certificates for k = 4 and 5 (7.3); 59289461 cancelled before start | pending |
+| 59289462 sd-wprod-val-runtop-22 | `runtop gg_2_2 4` (phased run) vs the 16,080 | 16,080, identical as sets (record sha256 eed96b12a68e4629); 1,204 s, almost all in phase 0 at the 8 class-2 representatives, phase 2 27 s [0.33] |
 
 ### 7.3 Item classes of gg_2_3 and the coverage certificate
 
