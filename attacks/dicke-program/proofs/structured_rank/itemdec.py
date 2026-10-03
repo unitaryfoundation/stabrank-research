@@ -427,6 +427,8 @@ def item_task(args):
     bases = {}
     cls = None
     for rho_p in range(1, k):
+        if cls is not None and cls in skip:
+            break                                     # skipped class: no further base lists
         decs = alldec_any(v, rho_p, n, "")
         if decs and cls is None:
             cls = rho_p
@@ -560,6 +562,8 @@ def _phase0_task(r):
     bases = {}
     chi = None
     for rho_p in range(1, min(k - 1, 3) + 1):
+        if chi is not None and chi in _SKIP:
+            break                                     # skipped class: no further base lists
         decs = S.alldec(v, rho_p, n)
         if decs and chi is None:
             chi = rho_p
