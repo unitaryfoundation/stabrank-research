@@ -312,3 +312,42 @@ cheap form of that block when the visible cover is small.
   item_4 648193ad0137431b, item_5 97242ad81a71a3b3.
 - `results/D72_h2_recheck/control_planted.json`: the planted controls
   (sha256 c8197b626fdebda8).
+
+## 9. The candidate memo of the hidden matcher (2026-10-03)
+
+A second gap of the hidden matcher, found by the planted controls of the
+rank-5 flat matcher (NOTES 8.15): `HiddenMatcher.solve_point_group` keeps
+the raw candidate lists of a point group in a memo keyed on the points,
+the born terms' option-code lists, and their pinned coefficients mod
+65521, but not on the born terms' base states. Option codes are relative
+to a term's base state, so two states of one run that differ only in the
+states born at an earlier point and happen to have equal pinned
+coefficients (two pair births from one residual with coefficients, say,
+(1, 1), or a different single birth with coefficient 1 after the same
+visible history) shared one candidate list; the exact restriction then
+rejected the foreign candidates, so no false hit was possible, but the
+true candidates of the second state were never generated, which loses
+solutions. The configuration needs several births from one visible
+history, so it can arise only in the two-hidden stage H2 (one visible
+history gives one birth state at H3 and none at A, B, C). Fixed in
+stabrank-research commit 9b74b78 (the key now carries each born term's
+base state and base point; `flat_match.py` has the same key).
+
+The six H2 items of the rank-4 run were re-run with the fixed matcher on
+Perlmutter (job 59276117, shared queue, `h2_rank4_recheck.py`, records
+in `results/D72_rank4_h2_rerun/item_{0..5}.json` with the job log):
+
+| item | cover | point solutions | hits | seconds | content sha256 | file sha256 |
+|---|---|---|---|---|---|---|
+| 0 | (167, 1285) | 21325, 15820, 0 | 0 | 397 | ffd79e3d508ec998 | 86b3482a3fda64a9 |
+| 1 | (167, 21746) | 21325, 15820, 0 | 0 | 399 | e36619cc06b90e49 | 888701c6c6d08a1d |
+| 2 | (1285, 21746) | 167833, 443002, 1752 | 0 | 5227 | 300064197074837a | e4b550258dffd002 |
+| 3 | (3744, 10472) | 55539, 86928, 0 | 0 | 953 | 1a9a7d3705cb8021 | 202748a23c98adda |
+| 4 | (3745, 10503) | 55539, 86928, 0 | 0 | 949 | 36ef0be05cc0876a | 9160648bc5ea540e |
+| 5 | (3808, 10469) | 55539, 86928, 0 | 0 | 940 | f019e5788d5d9cde | b242c39b081e11b7 |
+
+No hit on any item (the content hash covers the item, cover, hidden count,
+rank, hits, and decomposition count). Together with the orbit search of
+section 3 for the cancelling pair, the six H2 items are decided by two
+searches that do not share the defect, and the theorem chi(D(7,2)) >= 5
+stands.
