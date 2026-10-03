@@ -106,6 +106,7 @@ def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument("--cap", type=float, default=600.0)
     ap.add_argument("--triples", type=int, default=None, help="only the first T triples")
+    ap.add_argument("--part", default=None, help="i/n: the i-th of n interleaved slices of the triples")
     ap.add_argument("--only", default=None, help="only this class")
     ap.add_argument("--verbose", action="store_true")
     a = ap.parse_args(argv[1:])
@@ -123,6 +124,9 @@ def main(argv):
     FM = fm.FlatMatcher(E, verbose=a.verbose)
     signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(Timeout()))
     triples = list(itertools.combinations(range(7), 3))[:a.triples]
+    if a.part:
+        i, n = (int(v) for v in a.part.split("/"))
+        triples = triples[i::n]
     summary = {}
     for S in triples:
         pt = dc.permute_terms(terms, S, 7)

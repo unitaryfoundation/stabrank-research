@@ -1,0 +1,785 @@
+{
+ "stage": "H4",
+ "which": "D72",
+ "seed": 2,
+ "part": "21/24",
+ "n_items_stage": 416723,
+ "n_items_file": 416723,
+ "sampled": 4,
+ "cover_cap_s": 1500.0,
+ "config_cap_s": 600.0,
+ "first_cap_s": 120.0,
+ "second_cap_s": 300.0,
+ "matched": 4,
+ "refused": 0,
+ "hits": [],
+ "undecided": [],
+ "items": [
+  {
+   "stage": "H4",
+   "cover": [
+    768,
+    10472,
+    10687,
+    15186
+   ],
+   "hidden": 1,
+   "mode": null,
+   "configs": 12,
+   "matcher_used": "flat",
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 0.089,
+   "runs": [
+    {
+     "config": 0,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.06
+    },
+    {
+     "config": 1,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 2,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 3,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 4,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 5,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 6,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 7,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 8,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 9,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 10,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 11,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    }
+   ],
+   "index": 124360,
+   "note": null
+  },
+  {
+   "stage": "H4",
+   "cover": [
+    1285,
+    3744,
+    21638,
+    24780
+   ],
+   "hidden": 1,
+   "mode": null,
+   "configs": 12,
+   "matcher_used": "flat",
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 0.089,
+   "runs": [
+    {
+     "config": 0,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.054
+    },
+    {
+     "config": 1,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 2,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 3,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 4,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 5,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 6,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 7,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 8,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 9,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 10,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.004
+    },
+    {
+     "config": 11,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    }
+   ],
+   "index": 208042,
+   "note": null
+  },
+  {
+   "stage": "H4",
+   "cover": [
+    2546,
+    4842,
+    12919,
+    26888
+   ],
+   "hidden": 1,
+   "mode": null,
+   "configs": 12,
+   "matcher_used": "flat",
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 0.089,
+   "runs": [
+    {
+     "config": 0,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.056
+    },
+    {
+     "config": 1,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 2,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 3,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 4,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.004
+    },
+    {
+     "config": 5,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 6,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 7,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 8,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 9,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 10,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 11,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    }
+   ],
+   "index": 289077,
+   "note": null
+  },
+  {
+   "stage": "H4",
+   "cover": [
+    3745,
+    10503,
+    19097,
+    29904
+   ],
+   "hidden": 1,
+   "mode": null,
+   "configs": 12,
+   "matcher_used": "flat",
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 3.691,
+   "runs": [
+    {
+     "config": 0,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.344
+    },
+    {
+     "config": 1,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.273
+    },
+    {
+     "config": 2,
+     "solutions": [
+      8,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 8,
+     "seconds": 0.359
+    },
+    {
+     "config": 3,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.288
+    },
+    {
+     "config": 4,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.293
+    },
+    {
+     "config": 5,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.291
+    },
+    {
+     "config": 6,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.296
+    },
+    {
+     "config": 7,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.295
+    },
+    {
+     "config": 8,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.304
+    },
+    {
+     "config": 9,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.317
+    },
+    {
+     "config": 10,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.31
+    },
+    {
+     "config": 11,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.32
+    }
+   ],
+   "index": 403092,
+   "note": null
+  }
+ ],
+ "matcher_used": {
+  "flat": 4
+ },
+ "hit_count": 0,
+ "decompositions": 0,
+ "summary": {
+  "mean_s": 0.9894999999999999,
+  "median_s": 0.089,
+  "max_s": 3.691,
+  "undecided": 0,
+  "projected_cpu_h": 114.54094680555555,
+  "seconds": 13.076896905899048
+ }
+}

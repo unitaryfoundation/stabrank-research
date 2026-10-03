@@ -1,0 +1,2 @@
+D(7,2) along 3 qubits, base 000 -> D(4,2): 36720 states, 355 pivot orbits, kernel dicke_census/1, dictionary 44ce75fa5e4761d3; 21.3s
+  pivot 100: 29417 members, 254 partners, 7.377e+10 steps, 361310 survivors, 227336 discarded, 13967980 candidates, 1578.01s, 21.39 ns per step

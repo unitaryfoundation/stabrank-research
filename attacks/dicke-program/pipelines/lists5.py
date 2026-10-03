@@ -174,13 +174,40 @@ def enumerator(which):
 
 # -------------------------------------------------------------- routes ----
 
+def kernel():
+    try:
+        from stabrank import stabrank_core as core
+    except ImportError:
+        return None
+    return core if hasattr(core, "dicke_census_decide") else None
+
+
 def decide_dependent5(E, cands):
     """Exact decision of candidate 5-sets of distinct states: full dependent
-    covers with kappa = 5 - rank; returns {cover: kappa}."""
+    covers with kappa = 5 - rank; returns {cover: kappa}. With the census
+    kernel the candidates are decided in bulk (dicke_census_decide: span
+    and fullness over Z[i], independence), the Python decision otherwise."""
     out = {}
-    for ms in sorted(cands):
-        if len(set(ms)) != 5:
-            continue
+    cands = sorted(ms for ms in cands if len(set(ms)) == 5)
+    core = kernel()
+    if core is not None and cands:
+        codes = np.ascontiguousarray(E.codes, dtype=np.int8)
+        psi = np.ascontiguousarray(np.rint(E.psi.real).astype(np.int64))
+        for s0 in range(0, len(cands), 200000):
+            blk = cands[s0:s0 + 200000]
+            idx = np.ascontiguousarray(np.array(blk, dtype=np.int32))
+            val, flags = core.dicke_census_decide(codes, psi, idx)
+            # flags: [depth, independent, full (-1: undecided for a dependent set), spanning]
+            keep = (flags[:, 1] == 0) & (flags[:, 2] != 0) & (flags[:, 3] == 1)
+            for j in np.flatnonzero(keep).tolist():
+                ms = blk[j]
+                if flags[j, 2] == -1 and not E.is_full(ms):
+                    continue
+                rk = E.rank_mod2(ms, False)
+                assert rk < 5
+                out[ms] = 5 - rk
+        return out
+    for ms in cands:
         rk = E.rank_mod2(ms, False)
         if rk == 5:
             continue                                   # independent: class A, census
@@ -190,11 +217,25 @@ def decide_dependent5(E, cands):
     return out
 
 
+def independent_subset(E, T):
+    """A maximal independent subset of the states T (rank mod P2)."""
+    basis = []
+    for u in T:
+        if E.rank_mod2(tuple(basis) + (u,), False) > len(basis):
+            basis.append(u)
+    return tuple(basis)
+
+
 def route_R1(E, covers4, log):
-    """Independent 4-cover plus a state of its span."""
+    """Full 4-cover plus a state of its span (an independent basis of the
+    cover is passed to in_span; for a dependent cover the span is that of
+    its three independent states)."""
     cands, t0 = set(), time.time()
     for n, T in enumerate(covers4):
-        for x in E.in_span(tuple(T)):
+        basis = independent_subset(E, T)
+        for x in E.in_span(basis):
+            if x in T:
+                continue
             cands.add(tuple(sorted(tuple(T) + (x,))))
         if n % 5000 == 0 and n:
             log(f"  R1: {n}/{len(covers4)} covers, {len(cands)} candidates, {time.time() - t0:.0f}s")
@@ -208,7 +249,7 @@ def route_R2(E, covers3, log):
     cands, t0 = set(), time.time()
     for n, T in enumerate(covers3):
         rows = E.U1.copy()
-        for b in T:
+        for b in independent_subset(E, T):
             rows, _ = _reduce(F, rows, rows[b])
         Rc, has = _canon_rows(F, rows)
         ids = np.flatnonzero(has)
@@ -231,7 +272,7 @@ def dependent_triples(E, pivots, log):
     exactly by the rank mod P2."""
     F = E.F1
     out, t0 = [], time.time()
-    f = E.rng.integers(1, F.p, size=(2, E.U1.shape[1]))
+    f = E.rng.integers(1, F.p, size=(2, E.U1.shape[1] - 1))          # the reduction drops one coordinate
     for n, a in enumerate(pivots):
         rows, _ = _reduce(F, E.U1, E.U1[a])
         Rc, has = _canon_rows(F, rows)
@@ -422,8 +463,8 @@ def main(argv):
                     tr += [tuple(t) for t in json.load(open(os.path.join(PARTS, fn)))["triples"]]
             tr = sorted(set(tr))
             log(f"  {len(tr)} dependent triples")
-            res = route_R3(E, covers2, tr, log)
-            body = {"route": "R3", "part": None, "n_triples": len(tr), "covers": [list(k) for k in res],
+            res = route_R3(E, covers2, part_slice(tr, a.part), log)
+            body = {"route": "R3", "part": a.part, "n_triples": len(tr), "covers": [list(k) for k in res],
                     "kappa": list(res.values())}
         else:
             res = repeated5(E, covers4 + dep4, covers3 + dep3, covers2)

@@ -2108,3 +2108,67 @@ largest pivots are 9 to 16 h each and are split into partner chunks by
 `census5.py D72 ranges`. The cpu5c pod is gone; `pod/rank5_pod_setup.sh
 HOST PORT` and `pod/rank5_census_chain.sh` set up a fresh pod and run the
 census with markers C5_*.
+
+### 8.15. The rank-5 exclusion on Perlmutter (2026-10-03)
+
+Compute: NERSC Perlmutter CPU nodes (128 cores, 512 GB), project
+gen0030, directory `/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/`
+(repo/stabrank = the private-dicke worktree with this directory as
+research/private_dicke, venv-d72 with numpy 2.4.6 and the extension built
+by `nersc/build.sh`; jobs/d72, out/d72/CAMPAIGN.md, logs/d72). Budget 400
+node-hours. Every job is `-A gen0030 -C cpu --exclusive --cpus-per-task=256`,
+debug queue for probes (30 min), regular queue for runs (12 h,
+self-resubmitting; every unit or batch writes its own record and is skipped
+when its record exists, no wall-clock logic inside a matcher).
+
+Design changes against RANK5_DESIGN.md, made for soundness and reuse on
+a machine where compute is cheap:
+
+1. No compiled matchers beyond the census kernel. Stage A runs the hidden
+   matcher without hidden term (0.04 s per cover on the laptop, every
+   sampled cover dead at e_0); B and C run the slice matcher with the
+   coefficient family (kappa = 1 and 2 through `slice_cover._dense`, whose
+   Laplace features are generic in the number of parameters) and blocks,
+   with the hidden-matcher fallback of 8.4.
+2. Hidden flats as parameters (`flat_match.py`, after the public T^5 and
+   N^4 pipelines): `FlatMatcher.run(cover, flats)` enumerates the
+   decompositions whose hidden term j is present exactly on the flat
+   flats[j]; one flat multiset per orbit of the sliced-qubit permutations
+   (12 for H4, 145 pairs for H3, 1,509 triples for H2; 46 subspace pairs for P3 and 220 triples for P2; `lists5.flat_tables`).
+   Points are processed hidden-free first (jointly in the interleaved
+   groups when the family is pinned), then by the fewest fresh terms, so
+   two births at one point happen only for equal flats and three never
+   on these bases (three equal flats leave weight-2 points to the two
+   visible terms of an H2 base, which never solve them alone).
+3. Cancelling groups as ghosts, not lists. Two hidden terms cancelling at
+   their common first point, and the stage C classes T_3 + (b, b),
+   (a, a, c) + (b, b), T_2 + (b, b, b) at 000, are copies of one unknown
+   state born as a ghost; the first later point where the residual is
+   nonzero must expand to at most g nonzero coordinates in the orthogonal
+   translate basis of some Pauli orbit (all 2,295 orbits at once, mod
+   65521), and the copies are then instantiated over the 16 members of
+   the orbit, the class assignments, the phases, and the pending points,
+   every step an exact `Family.restrict`. The pair list over the 3-covers
+   would have been about 10^8 orbit representatives (the stabilizer of a
+   3-cover is small, so the 384-fold reduction of 6.3 does not apply);
+   the ghost search costs one run per subspace-pair orbit (46) per base.
+   The same block, with the same-support filter, is the restricted class
+   of filter F3 for the 1,906 low-depth H3 bases.
+4. Stage A reads the census unit files directly (`census5.py summary`
+   writes the per-unit content hashes and counts; the survivors are not
+   concatenated), the partition lists ranges of units, and the aggregate
+   checks that the ranges tile every unit.
+5. Dependent 5-covers by the four routes of RANK5_DESIGN 2.2 (`lists5.py`:
+   R1 over the 626,041 independent 4-covers, R1' over the 14,109
+   dependent ones, R2 over the 3,318 3-covers, R3 over the dependent
+   triples of distinct states and the six 2-covers), repeated multisets
+   by `ok`, every candidate decided exactly, parts hashed and merged.
+
+Controls: `flat_controls.py` (ten planted kinds: h4, h3, h3same, h3par,
+h3cancel, h3supp, p3, h2, h2cancel, p2), `abc_controls.py` (A, B1
+kappa = 1, B2 kappa = 2, C2111, C221, C311, C32, C41 through both legs),
+`witness_control.py` (the rank-6 witness with one term removed along
+every triple, routed to the class of the configuration), the census
+controls of 8.14 re-run on Perlmutter (PASSED, 106 s).
+
+Run log (UTC, job ids in out/d72/CAMPAIGN.md on Perlmutter):

@@ -56,6 +56,7 @@ import dicke_cover as dc  # noqa: E402
 import hidden_match as hm  # noqa: E402
 import pauli_match as pm  # noqa: E402
 import flat_match as fm  # noqa: E402
+import a5_match  # noqa: E402
 from slice_cover import UnpinnedFamily  # noqa: E402
 
 
@@ -86,6 +87,7 @@ class Matchers:
         self.PM = pm.PauliMatcher(E, verbose=verbose)
         self.SM = dc.DickeSliceMatcher(E, verbose=verbose)
         self.FM = fm.FlatMatcher(E, verbose=verbose)
+        self.A5 = a5_match.A5Matcher(self.HM)
 
 
 def run_abc(MS, stage, cover, cap, first_cap, second_cap, matcher, bc_matcher, rec, item):
@@ -96,8 +98,23 @@ def run_abc(MS, stage, cover, cap, first_cap, second_cap, matcher, bc_matcher, r
             alarm(cap)
             hits, st = MS.PM.run(cover, 0)
             return hits, st, "pauli", f"skeletons {st['skeletons']}"
+        if matcher == "hidden":
+            alarm(cap)
+            hits, st = MS.HM.run(cover, 0)
+            return hits, st, "hidden", ",".join(str(v) for v in st["point_solutions"])
+        # the vectorised all-visible matcher first (a5_match.py), then the rank-4 hybrid legs
         try:
-            alarm(min(cap, first_cap) if matcher == "hybrid" else cap)
+            alarm(min(cap, first_cap))
+            hits, st = MS.A5.run(cover, 0)
+            return hits, st, "a5", ",".join(str(v) for v in st["point_solutions"])
+        except CoverTimeout:
+            alarm(0)
+            item["fallbacks"].append(f"a5 over {first_cap:.0f}s")
+        try:
+            remaining = cap - (time.time() - t_item)
+            if remaining <= 0:
+                raise CoverTimeout("over the cover cap")
+            alarm(min(remaining, first_cap))
             hits, st = MS.HM.run(cover, 0)
             return hits, st, "hidden", ",".join(str(v) for v in st["point_solutions"])
         except CoverTimeout:
@@ -307,7 +324,8 @@ def main(argv):
     ap.add_argument("--config-cap", type=float, default=1800.0)
     ap.add_argument("--first-cap", type=float, default=120.0)
     ap.add_argument("--second-cap", type=float, default=300.0)
-    ap.add_argument("--matcher", choices=("hybrid", "pauli", "hidden"), default="hybrid")
+    ap.add_argument("--matcher", choices=("hybrid", "pauli", "hidden", "a5"), default="hybrid",
+                    help="stage A: hybrid = a5 then hidden then two-pass then hidden")
     ap.add_argument("--bc-matcher", choices=("hybrid", "slice", "hidden"), default="hybrid")
     ap.add_argument("--overrides", default=None)
     ap.add_argument("--verbose", action="store_true")

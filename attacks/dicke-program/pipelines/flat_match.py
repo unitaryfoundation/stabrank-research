@@ -84,7 +84,7 @@ from slice_cover import P1, P2, _canon_rows, patterns  # noqa: E402
 
 N2, DIM = 4, 16
 ORDER_INDEX = {x: k for k, x in enumerate(ALL_POINTS)}
-STATE_CAP = 2_000_000
+STATE_CAP = 200_000
 
 
 class Undecided(Exception):
@@ -210,7 +210,8 @@ class FlatMatcher(hm.HiddenMatcher):
 
     # -------------------------------------------------------------- order --
     def next_group(self, st, flats):
-        unb = [i for i in range(len(flats)) if st.terms[i + self.v] is None]
+        gslots = set(st.ghost.slots) if st.ghost is not None else set()
+        unb = [i for i in range(len(flats)) if st.terms[i + self.v] is None and (i + self.v) not in gslots]
         remaining = [x for x in ALL_POINTS if x not in st.done]
         cost = {}
         for x in remaining:
@@ -320,8 +321,9 @@ class FlatMatcher(hm.HiddenMatcher):
             return []
         born = [i for i, t in enumerate(terms) if t is not None]
         x0 = points[0]
-        fresh = [i for i in range(len(flats)) if terms[i + self.v] is None and x0 in flats[i]]
-        fresh = [i + self.v for i in fresh]
+        gslots = set(ghost.slots) if ghost is not None else set()
+        fresh = [i + self.v for i in range(len(flats))
+                 if terms[i + self.v] is None and x0 in flats[i] and (i + self.v) not in gslots]
         gp = ghost.present(x0) if ghost is not None else []
         k, g = len(fresh), len(gp)
         if len(points) > 1:
@@ -333,7 +335,10 @@ class FlatMatcher(hm.HiddenMatcher):
         if g == 0:
             if k == 3:
                 raise Undecided(f"three fresh hidden terms at point {x0}")
-            sig = (tuple(points), tuple((i, tuple(c for c, _ in jo)) for i, jo, *_ in opts),
+            # the memo key carries the born terms' base states and base points: option codes are relative
+            # to a term's base state, so two states with different hidden states and equal coefficients
+            # must not share a candidate list
+            sig = (tuple(points), tuple((i, terms[i].idx, terms[i].base, tuple(c for c, _ in jo)) for i, jo, *_ in opts),
                    tuple(int(d1[i]) for i in born) if pinned else None, k)
             if pinned and sig in self.memo:
                 cands, births = self.memo[sig]

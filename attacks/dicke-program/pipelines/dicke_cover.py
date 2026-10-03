@@ -368,6 +368,139 @@ def solve_slice(opts, blocks, fam, rhs, rng, max_cand=2_000_000, stats=None, log
 _sc.solve_slice = solve_slice
 
 
+_FIELD_P1 = Field(P1)
+
+
+def _dense_exact(popts, d0v, Kv, prhs, sides, rng, max_cand, p=P1):
+    """slice_cover._dense with an exact test on every candidate of the dense
+    product before it is kept: the Laplace-feature determinant test is only
+    necessary, and it is identically true on combinations where a family
+    direction is invisible (sum_i Kv_ij w_i = 0, for instance every state of
+    a dependency's support translated by the same Pauli; with two
+    parameters also when the two direction vectors are parallel), which on
+    five-term dependent and repeated bases are millions of combinations and
+    overflow the candidate cap. Here, per chunk of the product, u = sum d0v_i
+    w_i - rhs and v_j = sum Kv_ij w_i are formed mod p for the matching
+    pairs and u in span(v_1, ..., v_k) is decided exactly over F_p by
+    elimination on at most two pivot coordinates (k <= 2) or by a batched
+    rank test, so that only exact mod-p solutions are returned (still a
+    superset of the solutions over Q(i), decided by Family.restrict). The
+    cap then counts exact solutions."""
+    from slice_cover import _combos, _det_mod
+    k = Kv.shape[1]
+    n = k + 1
+    dim = prhs.shape[0]
+    f = rng.integers(1, p, size=(n, dim))
+    coef = np.column_stack([d0v, Kv]) % p
+    T = [(((o % p) @ f.T % p)[:, :, None] * coef[i][None, None, :]) % p for i, o in enumerate(popts)]
+    frhs = (f @ (prhs % p)) % p
+
+    def side(bl, left):
+        M = np.zeros((1, n, n), dtype=np.int64)
+        for i in bl:
+            M = (M[:, None, :, :] + T[i][None, :, :, :]).reshape(-1, n, n) % p
+        if left:
+            M[:, :, 0] = (M[:, :, 0] - frhs[None, :]) % p
+        return M, _combos([T[i].shape[0] for i in bl])
+
+    ML, idxL = side(sides[0], True)
+    MR, idxR = side(sides[1], False)
+    rows = list(range(n))
+    feats = [(S, C) for kk in range(n + 1) for S in itertools.combinations(rows, kk)
+             for C in itertools.combinations(rows, kk)]
+
+    def features(M, left):
+        F = np.empty((len(M), len(feats)), dtype=np.float64)
+        for t, (S, C) in enumerate(feats):
+            if left:
+                F[:, t] = _det_mod(M[:, list(S), :][:, :, list(C)], p)
+            else:
+                Sc = [a for a in rows if a not in S]
+                Cc = [a for a in rows if a not in C]
+                sg = -1 if (sum(S) + sum(C)) % 2 else 1
+                F[:, t] = (sg * _det_mod(M[:, Sc, :][:, :, Cc], p)) % p
+        return F
+
+    FL, FR = features(ML, True), features(MR, False)
+    r = len(popts)
+    P1opts = [np.asarray(o, dtype=np.int64) % p for o in popts]
+    inv_table = _FIELD_P1.inv_table if p == P1 else Field(p).inv_table
+
+    def exact_keep(combo_rows):
+        """combo_rows: (M, r) option indices; True where u in span(v_1..v_k) mod p."""
+        Mn = combo_rows.shape[0]
+        u = (-(prhs % p))[None, :].repeat(Mn, axis=0) % p
+        V = np.zeros((k, Mn, dim), dtype=np.int64)
+        for i in range(r):
+            W = P1opts[i][combo_rows[:, i]]
+            u = (u + int(d0v[i]) * W) % p
+            for j in range(k):
+                if int(Kv[i, j]) % p:
+                    V[j] = (V[j] + int(Kv[i, j]) * W) % p
+        if k == 1:
+            v = V[0]
+            nz = v != 0
+            has = nz.any(axis=1)
+            c = np.argmax(nz, axis=1)
+            t = (u[np.arange(Mn), c] * inv_table[v[np.arange(Mn), c]]) % p
+            fit = (t[:, None] * v) % p
+            ok = np.all(fit == u, axis=1)
+            return np.where(has, ok, ~u.any(axis=1))
+        # k == 2: pivot pair of coordinates with a nonzero 2 x 2 minor, else fall back to one vector
+        v1, v2 = V[0], V[1]
+        a, b = np.triu_indices(dim, 1)
+        minors = (v1[:, a] * v2[:, b] - v1[:, b] * v2[:, a]) % p            # (M, 120)
+        nzm = minors != 0
+        rank2 = nzm.any(axis=1)
+        j = np.argmax(nzm, axis=1)
+        ca, cb = a[j], b[j]
+        ar = np.arange(Mn)
+        det = minors[ar, j]
+        dinv = inv_table[det]
+        # solve t1 v1 + t2 v2 = u on coordinates (ca, cb)
+        u_a, u_b = u[ar, ca], u[ar, cb]
+        t1 = ((u_a * v2[ar, cb] - u_b * v2[ar, ca]) % p) * dinv % p
+        t2 = ((v1[ar, ca] * u_b - v1[ar, cb] * u_a) % p) * dinv % p
+        fit = (t1[:, None] * v1 + t2[:, None] * v2) % p
+        ok2 = np.all(fit == u, axis=1)
+        # rank <= 1: the nonzero vector among v1, v2 (if any) must carry u
+        w = np.where((v1 != 0).any(axis=1)[:, None], v1, v2)
+        nz = w != 0
+        has = nz.any(axis=1)
+        c = np.argmax(nz, axis=1)
+        t = (u[ar, c] * inv_table[w[ar, c]]) % p
+        fit1 = (t[:, None] * w) % p
+        ok1 = np.where(has, np.all(fit1 == u, axis=1), ~u.any(axis=1))
+        return np.where(rank2, ok2, ok1)
+
+    out = []
+    chunk = max(1, 20_000_000 // len(FR))
+    for s0 in range(0, len(FL), chunk):
+        Z = FL[s0:s0 + chunk] @ FR.T
+        ia, ib = np.nonzero(np.fmod(Z, p) == 0)
+        if len(ia) == 0:
+            continue
+        combo_rows = np.zeros((len(ia), r), dtype=np.int64)
+        for col, i in enumerate(sides[0]):
+            combo_rows[:, i] = idxL[s0 + ia, col]
+        for col, i in enumerate(sides[1]):
+            combo_rows[:, i] = idxR[ib, col]
+        if k <= 2:
+            for t0 in range(0, len(ia), 500_000):
+                keep = exact_keep(combo_rows[t0:t0 + 500_000])
+                for row in combo_rows[t0:t0 + 500_000][keep]:
+                    out.append(tuple(int(v) for v in row))
+        else:
+            for row in combo_rows:
+                out.append(tuple(int(v) for v in row))
+        if len(out) > max_cand:
+            raise AssertionError(f"{len(out)} slice candidates: structural degeneracy of the family")
+    return out
+
+
+_sc._dense = _dense_exact
+
+
 def unique_rows(M):
     """np.unique(M, axis=0) for an integer matrix, without the structured
     (void) view numpy builds for axis=0: rows sorted lexicographically by

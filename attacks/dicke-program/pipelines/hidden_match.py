@@ -330,9 +330,12 @@ class HiddenMatcher:
         out = []
         d1 = fam.parts[0][0]
         # the raw candidate lists depend only on the point group, the born
-        # terms' option codes and their pinned coefficients, so states that
-        # differ elsewhere share them (memo per run)
-        sig = (tuple(points), tuple((i, tuple(c for c, _ in jo)) for i, jo, *_ in opts),
+        # terms' base states, their option codes and their pinned
+        # coefficients, so states that differ elsewhere share them (memo per run)
+        # the key carries the born terms' base states and base points as well: option codes are relative to
+        # a term's base state, so two states with different hidden states and equal pinned coefficients
+        # (two pair births from one residual, say) must not share a candidate list (2026-10-03)
+        sig = (tuple(points), tuple((i, terms[i].idx, terms[i].base, tuple(c for c, _ in jo)) for i, jo, *_ in opts),
                tuple(int(d1[i]) for i in born) if pinned else None)
         plan = None
         if self.birth_plan is not None:

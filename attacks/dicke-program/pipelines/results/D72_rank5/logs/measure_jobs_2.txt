@@ -1,0 +1,3 @@
+H4 96 2 24 --cover-cap 1500 --config-cap 600
+H3 48 2 24 --cover-cap 1500 --config-cap 600
+P3 48 2 24 --cover-cap 1500 --config-cap 600

@@ -90,7 +90,7 @@ def main(argv):
     ap.add_argument("--count", type=int, default=4)
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--cap", type=float, default=600.0)
-    ap.add_argument("--matcher", default="both", choices=("slice", "hidden", "both"))
+    ap.add_argument("--matcher", default="both", choices=("slice", "hidden", "both", "a5"))
     ap.add_argument("--verbose", action="store_true")
     a = ap.parse_args(argv[1:])
     kinds = ["A", "B1", "B2", "C2111", "C221", "C311", "C32", "C41"] if a.kind == "all" else [a.kind]
@@ -99,6 +99,8 @@ def main(argv):
     E = dc.DickeCoverEnumerator(geom, 0, D=dl.load_dictionary(4))
     HM = hm.HiddenMatcher(E, verbose=a.verbose)
     SM = dc.DickeSliceMatcher(E, verbose=a.verbose)
+    import a5_match
+    A5 = a5_match.A5Matcher(HM)
     signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(Timeout()))
     t0 = time.time()
     problems = []
@@ -118,8 +120,11 @@ def main(argv):
             SM.geom = SimpleNamespace(full=target)
             SM.full2 = HM.confirm_helper.full2
             want = dc.dec_key([t.vector(4) for t in terms])
-            for name, run in (("slice", lambda: SM.run(cover, 0)), ("hidden", lambda: HM.run(cover, 0))):
-                if a.matcher != "both" and name != a.matcher:
+            for name, run in (("slice", lambda: SM.run(cover, 0)), ("hidden", lambda: HM.run(cover, 0)),
+                              ("a5", lambda: A5.run(cover, 0))):
+                if a.matcher == "both" and name == "a5":
+                    continue
+                if a.matcher not in ("both", name):
                     continue
                 signal.setitimer(signal.ITIMER_REAL, a.cap)
                 t = time.time()

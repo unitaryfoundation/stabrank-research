@@ -1,0 +1,20 @@
+D(7,2) along 3 qubits, base 000 -> D(4,2): 36720 states, 355 pivot orbits, kernel dicke_census/1, dictionary 44ce75fa5e4761d3; 21.3s
+  pivot 0 (state 0): 8 survivors, 0 discarded, 724 candidates, 0 triples, 0.0s
+  pivot 1 (state 1): 2 survivors, 0 discarded, 714 candidates, 0 triples, 0.0s
+  pivot 2 (state 6): 0 survivors, 0 discarded, 703 candidates, 0 triples, 0.1s
+  pivot 25 (state 298): 0 survivors, 0 discarded, 631 candidates, 0 triples, 0.2s
+  pivot 50 (state 800): 0 survivors, 0 discarded, 547 candidates, 0 triples, 0.1s
+  pivot 75 (state 1309): 1 survivors, 0 discarded, 479 candidates, 0 triples, 0.1s
+  pivot 100 (state 2083): 0 survivors, 0 discarded, 337 candidates, 0 triples, 0.0s
+  pivot 125 (state 2683): 0 survivors, 0 discarded, 332 candidates, 0 triples, 0.8s
+  pivot 150 (state 4195): 0 survivors, 0 discarded, 290 candidates, 0 triples, 0.4s
+  pivot 175 (state 5189): 0 survivors, 0 discarded, 204 candidates, 0 triples, 0.2s
+  pivot 200 (state 6329): 0 survivors, 0 discarded, 212 candidates, 0 triples, 0.2s
+  pivot 225 (state 7915): 0 survivors, 0 discarded, 181 candidates, 0 triples, 0.0s
+  pivot 250 (state 10508): 0 survivors, 0 discarded, 244 candidates, 0 triples, 0.0s
+  pivot 275 (state 13589): 0 survivors, 0 discarded, 96 candidates, 0 triples, 0.4s
+  pivot 300 (state 19093): 0 survivors, 0 discarded, 79 candidates, 0 triples, 0.1s
+  pivot 325 (state 24040): 0 survivors, 0 discarded, 10 candidates, 0 triples, 0.2s
+  pivot 350 (state 34367): 0 survivors, 0 discarded, 4 candidates, 0 triples, 0.0s
+D(7,2) full 3-covers of D(4,2), pivots 0..354 of 355: 3317 survivors at depth >= -1, 0 discarded, depth histogram {'0': 1061, '1': 845, '2': 1168, '3': 226, '4': 17}, 0 dependent, 100372 candidates, 76s; content sha256 cd7fb65d883d1aef; wrote /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/data/census5_D72_3.json
+total 97s
