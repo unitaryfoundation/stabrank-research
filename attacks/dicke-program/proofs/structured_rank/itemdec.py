@@ -231,6 +231,18 @@ def handle_param(G, Phi, k, U, Ls, c0, kernel, j, add):
     else:
         SRc, iR = np.zeros((1, N), dtype=complex), np.zeros((1, 0), dtype=np.int64)
         SRk = [np.zeros((1, N), dtype=complex) for p in range(f)]
+    if f == 1 and j == 0 and S._CPP:
+        for i, q in S._CPP.scan_prop(-SLc, SLk[0], target[None, :] - SRc, SRk[0]):
+            u = gint(target - SRc[q] - SLc[i]); d = gint(SLk[0][i] + SRk[0][q])
+            good, num, dnm = proportional_exact(u[None, :], d[None, :])
+            assert good[0]
+            a = num[0] * np.conj(dnm[0]); den2 = int(round((dnm[0] * np.conj(dnm[0])).real))
+            pat = list(iL[i]) + list(iR[q])
+            coeffs = [den2 * C0[t] + a * Kp[0][t] for t in range(m)]
+            if any(abs(c) < 0.5 for c in coeffs):
+                continue
+            add(den * den2, [coeffs[t] * full[t][pat[t]] for t in range(m)])
+        return
     for q in range(len(SRc)):
         u = target[None, :] - SRc[q][None, :] - SLc
         d = [SLk[p] + SRk[p][q][None, :] for p in range(f)]
@@ -443,11 +455,13 @@ def alldec_items(phi, k, n, label="", shard=None):
     key = (n, k, vec_key(phi))
     if key in _MEMO:
         return _MEMO[key]
-    if label and os.path.exists(record_path(label, k)):
-        rec, decs = load_record(record_path(label, k))
+    rp = S.find_record(label, k) if label else None
+    if rp:
+        rec, decs = load_record(rp)
+        assert rec.get("complete"), f"{rp} is not complete"
         out = verify_all(decs, phi, k, n)
         _MEMO[key] = out
-        log(f"alldec_items({label}, k={k}): {len(out)} loaded from the record")
+        log(f"alldec_items({label}, k={k}): {len(out)} loaded from {os.path.basename(rp)}")
         return out
     t0 = time.time()
     col = Collector(phi, n)
@@ -510,6 +524,215 @@ def alldec_items(phi, k, n, label="", shard=None):
 
 
 alldec_items.last_infos = {}
+
+
+# ----------------------------------------------------------------------------- two-phase parallel top-level run
+
+_CTX = {}
+
+
+def _phase0_task(r):
+    """Item representative r of the top target: v = 2 Pi phi, pool, the bases AllDec(v, rho') for
+    rho' <= 3 filtered to the pool, and chi(v) (the smallest rho' with a base)."""
+    phi, k, n = _CTX["phi"], _CTX["k"], _CTX["n"]
+    a, b, eps = g3b.items(n)[r]
+    G = ItemGeo(n, a, b, eps)
+    v = G.proj(phi)
+    if not (np.abs(v) > 0.5).any() or np.max(np.abs(v - 2 * phi)) < 0.5:
+        return r, None
+    pidx = pool(n, a, b, eps)
+    pkeys = set(int(i) for i in pidx)
+    bases = {}
+    chi = None
+    for rho_p in range(1, min(k - 1, 3) + 1):
+        decs = S.alldec(v, rho_p, n)
+        if decs and chi is None:
+            chi = rho_p
+        bases[rho_p] = [(d0, T0) for d0, T0 in decs
+                        if all(int(i) in pkeys for i in S.ray_index(np.array([normalize_ray(t) for t in T0]), n))]
+    if chi is None:
+        chi = 4
+    return r, {"v": v, "chi": chi, "bases": bases, "pool": pidx}
+
+
+def _phase1_task(args):
+    """Sub-item kk of the rank-4 enumeration of v (the base list rho' = 4 of representative r)."""
+    r, kk = args
+    n = _CTX["n"]
+    info = _CTX["reps"][r]
+    v = info["v"]
+    lower = S.alldec(v, 3, n)                  # cached in the forked parent's memo when present
+    kidx, decs, inf, secs = item_task((v, 4, n, kk, lower, ""))
+    return r, kk, decs, inf, secs
+
+
+def _phase2_task(args):
+    """One configuration source at the top level: ('enum', r, rho', base index) or ('u2', r, i)."""
+    kind, r, x, y = args
+    phi, k, n = _CTX["phi"], _CTX["k"], _CTX["n"]
+    a, b, eps = g3b.items(n)[r]
+    G = ItemGeo(n, a, b, eps)
+    Phi = 2 * phi
+    info = _CTX["reps"][r]
+    v = info["v"]
+    col = Collector(Phi, n)
+    t0 = time.time()
+    if kind == "enum":
+        den0, T0 = info["bases"][x][y]
+        U0 = [S.ray_coeff(T)[0] for T in T0]
+        rho_p = len(U0)
+        for nE in range(0, k - 1 - rho_p + 1):
+            for nW in range(0, k - 1 - rho_p - nE + 1):
+                if nE >= 1 and nW == 0:
+                    continue
+                for E, Wset in extra_configs(G, U0, nE, nW, info["pool"]):
+                    handle_config(G, Phi, v, k, U0 + E + Wset, col.add)
+    else:
+        den, T = _CTX["lower_phi"][y]
+        unmerge_U2_one(G, Phi, den, [2 * t for t in T], col.add)
+    return r, list(col.found.values()), time.time() - t0
+
+
+def _closure_task(args):
+    r, decs = args
+    phi, n = _CTX["phi"], _CTX["n"]
+    a, b, eps = g3b.items(n)[r]
+    G = ItemGeo(n, a, b, eps)
+    col = Collector(2 * phi, n)
+    for den, T in decs:
+        col.add(den, T)
+    closure_U1(G, col, 2 * phi)
+    return r, list(col.found.values())
+
+
+def _pool_map(fn, tasks, desc, every=None):
+    out = []
+    t0 = time.time()
+    every = every or max(1, len(tasks) // 50)
+    if _WORKERS > 1 and len(tasks) > 1:
+        import multiprocessing as mp
+        with mp.get_context("fork").Pool(_WORKERS) as pool_:
+            for i, res in enumerate(pool_.imap_unordered(fn, tasks)):
+                out.append(res)
+                if (i + 1) % every == 0 or i + 1 == len(tasks):
+                    log(f"    {desc}: {i + 1}/{len(tasks)} ({time.time() - t0:.0f}s)")
+    else:
+        for i, t in enumerate(tasks):
+            out.append(fn(t))
+            if (i + 1) % every == 0 or i + 1 == len(tasks):
+                log(f"    {desc}: {i + 1}/{len(tasks)} ({time.time() - t0:.0f}s)")
+    return out
+
+
+def subdir(label, k):
+    d = os.path.join(RESULTS, f"itemdec_{label}_k{k}_parts")
+    os.makedirs(d, exist_ok=True)
+    return d
+
+
+def run_top(phi, k, n, label, shard=None):
+    """The top-level item run of a gg target in phases, with the work split over (item,
+    sub-item) and (item, base) tasks, checkpointed per representative under
+    results/itemdec_<label>_k<k>_parts/."""
+    import fullsym
+    phi = gint(phi)
+    t0 = time.time()
+    orbits = fullsym.item_orbits(label)
+    reps = sorted(orbits)
+    _, A, B = label.split("_")
+    aa, bb = int(A) + 1, int(B) + 1
+    if _ITEMS is not None:
+        reps = [r for r in reps if r in _ITEMS]
+    if shard:
+        reps = reps[shard[0]::shard[1]]
+    lower_phi = alldec_any(phi, k - 1, n, label)
+    _CTX.update(dict(phi=phi, k=k, n=n, reps={}, lower_phi=lower_phi))
+    log(f"top-level item run {label} k={k}: {len(reps)} representatives" + (f" (shard {shard})" if shard else "")
+        + f", lower list {len(lower_phi)}")
+    d = subdir(label, k)
+    # phase 0
+    for r, info in _pool_map(_phase0_task, reps, "phase 0 (projections, bases rho' <= 3)", every=10):
+        if info is not None:
+            _CTX["reps"][r] = info
+    active = [r for r in reps if r in _CTX["reps"]]
+    chis = {}
+    for r in active:
+        chis[_CTX["reps"][r]["chi"]] = chis.get(_CTX["reps"][r]["chi"], 0) + 1
+    log(f"  classes chi(v) over the representatives: {chis}")
+    skipped = [r for r in active if _CTX["reps"][r]["chi"] in _SKIP]
+    active = [r for r in active if _CTX["reps"][r]["chi"] not in _SKIP]
+    if skipped:
+        log(f"  skipped {len(skipped)} representatives of classes {sorted(_SKIP)} (coverage argument)")
+    # phase 1: AllDec(v, 4) for every active representative, checkpointed
+    if k - 1 >= 4:
+        need = []
+        for r in active:
+            fn = os.path.join(d, f"base4_rep_{r}.json")
+            if os.path.exists(fn):
+                rec, decs = load_record(fn)
+                _CTX["reps"][r]["bases"][4] = decs
+            else:
+                need.append(r)
+        for r in need:
+            S.alldec(_CTX["reps"][r]["v"], 3, n)          # warm the memo before forking
+        tasks = [(r, kk) for r in need for kk in range(len(g3b.items(n)))]
+        log(f"  phase 1: AllDec(v, 4) for {len(need)} representatives, {len(tasks)} sub-item tasks")
+        per = {r: Collector(_CTX["reps"][r]["v"], n) for r in need}
+        subinfo = {r: {} for r in need}
+        for r, kk, decs, inf, secs in _pool_map(_phase1_task, tasks, "phase 1", every=max(1, len(tasks) // 100)):
+            for den, T in decs:
+                per[r].add(den, T)
+            subinfo[r][kk] = dict(inf, seconds=round(secs, 1))
+        for r in need:
+            v = _CTX["reps"][r]["v"]
+            supp = np.flatnonzero(np.abs(v) > 0.5)
+            if len(supp) == 4:
+                per[r].add(1, [np.eye(1 << n, dtype=complex)[x] * v[x] for x in supp])
+            decs = list(per[r].found.values())
+            pkeys = set(int(i) for i in _CTX["reps"][r]["pool"])
+            kept = [(d0, T0) for d0, T0 in decs
+                    if all(int(i) in pkeys for i in S.ray_index(np.array([normalize_ray(t) for t in T0]), n))]
+            _CTX["reps"][r]["bases"][4] = kept
+            write_record(f"{label}_rep{r}_v", 4, n, kept, sum(x["seconds"] for x in subinfo[r].values()),
+                         {"all_decompositions_of_v": len(decs), "sub_items": subinfo[r]},
+                         path=os.path.join(d, f"base4_rep_{r}.json"))
+            log(f"    rep {r}: AllDec(v, 4) = {len(decs)}, {len(kept)} with all terms in the pool")
+    # phase 2: configurations and U2 at every active representative, checkpointed
+    tasks = []
+    todo = []
+    for r in active:
+        fn = os.path.join(d, f"found_rep_{r}.json")
+        if os.path.exists(fn):
+            continue
+        todo.append(r)
+        for rho_p, bl in _CTX["reps"][r]["bases"].items():
+            for y in range(len(bl)):
+                tasks.append(("enum", r, rho_p, y))
+        for y in range(len(lower_phi)):
+            tasks.append(("u2", r, None, y))
+    log(f"  phase 2: {len(tasks)} configuration tasks at {len(todo)} representatives")
+    per = {r: [] for r in todo}
+    for r, decs, secs in _pool_map(_phase2_task, tasks, "phase 2"):
+        per[r].extend(decs)
+    log(f"  phase 2 done; U1 closures at {len(todo)} representatives")
+    for r, decs in _pool_map(_closure_task, [(r, per[r]) for r in todo], "U1 closure", every=5):
+        out = [(2 * den, T) for den, T in decs]        # sum T = den * 2 phi
+        write_record(f"{label}_rep{r}", k, n, out, 0.0, {"representative": r}, path=os.path.join(d, f"found_rep_{r}.json"))
+    # collect, map across orbits
+    col = Collector(phi, n)
+    supp = np.flatnonzero(np.abs(phi) > 0.5)
+    if len(supp) == k:
+        col.add(1, [np.eye(1 << n, dtype=complex)[x] * phi[x] for x in supp])
+    for r in active:
+        rec, decs = load_record(os.path.join(d, f"found_rep_{r}.json"))
+        for den, T in decs:
+            col.add(den, T)
+            for k2, idxmap in orbits[r]:
+                if idxmap is not None and k2 != r:
+                    col.add(den, [gint(fullsym.act_fast(t, idxmap, aa, bb)) for t in T])
+    out = list(col.found.values())
+    log(f"top-level item run {label} k={k}: {len(out)} decompositions ({time.time() - t0:.0f}s)")
+    return out, {"representatives": active, "skipped": skipped, "classes": chis}
 
 
 # ----------------------------------------------------------------------------- controls
@@ -581,14 +804,18 @@ if __name__ == "__main__":
             _SKIP = set(int(x) for x in a.split("=")[1].split(","))
         if a.startswith("--items="):
             _ITEMS = set(int(x) for x in a.split("=")[1].split(","))
-    if cmd == "run":
+    if cmd in ("run", "runtop"):
         name, k = args[0], int(args[1])
         phi, n = g3b.target(name)
         t0 = time.time()
-        decs = alldec_items(gint(phi), k, n, name, _SHARD)
+        if cmd == "runtop":
+            decs, meta = run_top(gint(phi), k, n, name, _SHARD)
+        else:
+            decs = alldec_items(gint(phi), k, n, name, _SHARD)
+            meta = {"item_infos": alldec_items.last_infos}
         extra = {"shard": list(_SHARD)} if _SHARD else {}
         extra["method"] = "itemdec"
-        extra["item_infos"] = alldec_items.last_infos
+        extra.update(meta)
         extra["skipped_classes"] = sorted(_SKIP)
         path = os.path.join(RESULTS, f"itemdec_{name}_k{k}" + (f"_shard_{_SHARD[0]}_of_{_SHARD[1]}" if _SHARD else "") + ".json")
         fn, out = write_record(name, k, n, decs, time.time() - t0, extra, path)

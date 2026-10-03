@@ -104,4 +104,46 @@ int64_t scan_triples(int N, const int64_t* tre, const int64_t* tim,
     return cnt;
 }
 
+
+// One-parameter proportionality scan (case B2 without invisible terms). Rows of the left
+// table: pairs (uL[i], dL[i]); rows of the right table: (uR[j], dR[j]). Reports every (i, j)
+// with u = uL[i] + uR[j] proportional to d = dL[i] + dR[j], d != 0, u != 0 (exact: cross
+// multiplication at the first nonzero entry of d). Gaussian integers as (re, im) int64.
+int64_t scan_prop(int N, int64_t LK, const int64_t* uLre, const int64_t* uLim, const int64_t* dLre, const int64_t* dLim,
+                  int64_t RK, const int64_t* uRre, const int64_t* uRim, const int64_t* dRre, const int64_t* dRim,
+                  int64_t max_out, int64_t* out_i, int64_t* out_j) {
+    int64_t cnt = 0;
+    int64_t ure[32], uim[32], dre[32], dim[32];
+    for (int64_t i = 0; i < LK; ++i) {
+        const int64_t* a_re = uLre + i * N; const int64_t* a_im = uLim + i * N;
+        const int64_t* b_re = dLre + i * N; const int64_t* b_im = dLim + i * N;
+        for (int64_t j = 0; j < RK; ++j) {
+            const int64_t* c_re = uRre + j * N; const int64_t* c_im = uRim + j * N;
+            const int64_t* e_re = dRre + j * N; const int64_t* e_im = dRim + j * N;
+            int f = -1;
+            for (int x = 0; x < N; ++x) {
+                dre[x] = b_re[x] + e_re[x]; dim[x] = b_im[x] + e_im[x];
+                if (f < 0 && (dre[x] != 0 || dim[x] != 0)) f = x;
+            }
+            if (f < 0) continue;
+            int64_t pr = dre[f], pi = dim[f];
+            int64_t ur0 = a_re[f] + c_re[f], ui0 = a_im[f] + c_im[f];
+            bool ok = true, nz = false;
+            for (int x = 0; x < N && ok; ++x) {
+                ure[x] = a_re[x] + c_re[x]; uim[x] = a_im[x] + c_im[x];
+                if (ure[x] != 0 || uim[x] != 0) nz = true;
+                // u[x] * d[f] == u[f] * d[x]
+                int64_t l_re = ure[x] * pr - uim[x] * pi, l_im = ure[x] * pi + uim[x] * pr;
+                int64_t r_re = ur0 * dre[x] - ui0 * dim[x], r_im = ur0 * dim[x] + ui0 * dre[x];
+                if (l_re != r_re || l_im != r_im) ok = false;
+            }
+            if (ok && nz) {
+                if (cnt < max_out) { out_i[cnt] = i; out_j[cnt] = j; }
+                ++cnt;
+            }
+        }
+    }
+    return cnt;
+}
+
 }

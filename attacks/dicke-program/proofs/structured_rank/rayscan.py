@@ -29,6 +29,9 @@ def lib():
         L.scan_triples.restype = ctypes.c_int64
         L.scan_triples.argtypes = [ctypes.c_int, i64, i64, ctypes.c_int64, i64, i64, ctypes.c_int64, i64, i64,
                                    ctypes.c_int64, i64, i64, u64, u64, u64, ctypes.c_int64, ctypes.c_int64, i64, i64, i64]
+        L.scan_prop.restype = ctypes.c_int64
+        L.scan_prop.argtypes = [ctypes.c_int, ctypes.c_int64, i64, i64, i64, i64, ctypes.c_int64, i64, i64, i64, i64,
+                                ctypes.c_int64, i64, i64]
         _LIB = L
     return _LIB
 
@@ -113,6 +116,32 @@ def scan_triples(target, F2, F3, F4, n, max_out=1 << 22):
     return list(zip(*[x[:cnt].tolist() for x in o]))
 
 
+def scan_prop(uL, dL, uR, dR, max_out=1 << 22):
+    """All (i, j) with uL[i] + uR[j] proportional to dL[i] + dR[j] (nonzero, exact)."""
+    L = lib()
+    i64 = ctypes.POINTER(ctypes.c_int64)
+    A = [_split(X) for X in (uL, dL, uR, dR)]
+    N = A[0][0].shape[1]
+    if L is None:
+        out = []
+        for i in range(len(A[0][0])):
+            u = (A[0][0][i] + A[2][0]) + 1j * (A[0][1][i] + A[2][1])
+            d = (A[1][0][i] + A[3][0]) + 1j * (A[1][1][i] + A[3][1])
+            good, _, _ = S.proportional_exact(u, d)
+            good &= (np.abs(u) > 0.5).any(axis=1)
+            for j in np.flatnonzero(good):
+                out.append((i, int(j)))
+        return out
+    oi = np.zeros(max_out, dtype=np.int64); oj = np.zeros(max_out, dtype=np.int64)
+    cnt = L.scan_prop(N, len(A[0][0]), A[0][0].ctypes.data_as(i64), A[0][1].ctypes.data_as(i64),
+                      A[1][0].ctypes.data_as(i64), A[1][1].ctypes.data_as(i64),
+                      len(A[2][0]), A[2][0].ctypes.data_as(i64), A[2][1].ctypes.data_as(i64),
+                      A[3][0].ctypes.data_as(i64), A[3][1].ctypes.data_as(i64),
+                      max_out, oi.ctypes.data_as(i64), oj.ctypes.data_as(i64))
+    assert cnt <= max_out, "scan_prop overflow"
+    return list(zip(oi[:cnt].tolist(), oj[:cnt].tolist()))
+
+
 if __name__ == "__main__":
     import time, sys
     sys.argv = ["x"]
@@ -141,3 +170,21 @@ if __name__ == "__main__":
         print(f"  scan_pairs: {len(p)} hits in {tp:.4f}s, agrees with numpy: {sorted(p) == sorted(ref)}")
         t = time.time(); q = scan_triples(target, A, B, A, n); tq = time.time() - t
         print(f"  scan_triples: {len(A) ** 2 * len(B)} residuals, {len(q)} hits, {tq:.3f}s = {len(A) ** 2 * len(B) / tq / 1e6:.1f} M tests/s")
+    # proportionality scan against numpy on planted rows
+    rng = np.random.default_rng(3)
+    N = 16
+    uL = rng.integers(-2, 3, size=(300, N)) + 1j * rng.integers(-2, 3, size=(300, N))
+    dL = rng.integers(-2, 3, size=(300, N)) + 1j * rng.integers(-2, 3, size=(300, N))
+    uR = rng.integers(-2, 3, size=(200, N)) + 1j * rng.integers(-2, 3, size=(200, N))
+    dR = rng.integers(-2, 3, size=(200, N)) + 1j * rng.integers(-2, 3, size=(200, N))
+    # plant: row 5 of the left and row 7 of the right proportional with ratio (2 - i)
+    dR[7] = -dL[5] + (1 + 1j) * uL[5] * 0 + rng.integers(-1, 2, size=N)
+    uR[7] = (2 - 1j) * (dL[5] + dR[7]) - uL[5]
+    t = time.time(); got = scan_prop(uL, dL, uR, dR); tg = time.time() - t
+    ref = []
+    for i in range(300):
+        u = uL[i][None, :] + uR; d = dL[i][None, :] + dR
+        good, _, _ = S.proportional_exact(u, d)
+        good &= (np.abs(u) > 0.5).any(axis=1)
+        ref += [(i, int(j)) for j in np.flatnonzero(good)]
+    print(f"scan_prop: {len(got)} hits in {tg:.4f}s, planted (5, 7) found: {(5, 7) in got}, agrees with numpy: {sorted(got) == sorted(ref)}")

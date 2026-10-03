@@ -855,6 +855,19 @@ def record_path(name, k):
     return os.path.join(RESULTS, f"slicedec_{name}_k{k}.json")
 
 
+KNOWN_RECORDS = {("gg_2_3", 4): "oneup_gg_2_3.json", ("gg_2_2", 4): "alldec4_gg_2_2.json",
+                 ("gg_2_2", 3): "list_gg_2_2_rank3.json", ("gg_3_3", 4): "avlift_oneup_gg_3_3.json"}
+
+
+def find_record(name, k):
+    """An existing complete record of AllDec(name, k): slicedec, itemdec, or a known record of
+    the project (returns the path or None)."""
+    for fn in (f"slicedec_{name}_k{k}.json", f"itemdec_{name}_k{k}.json", KNOWN_RECORDS.get((name, k))):
+        if fn and os.path.exists(os.path.join(RESULTS, fn)):
+            return os.path.join(RESULTS, fn)
+    return None
+
+
 def alldec(phi, k, n, label=""):
     """All decompositions of phi (Gaussian-integer vector on n qubits) into k independent rays
     with nonzero coefficients: list of (Delta, [T_1..T_k]) with sum T_j = Delta phi."""
@@ -862,14 +875,15 @@ def alldec(phi, k, n, label=""):
     key = (n, k, vec_key(phi))
     if key in _MEMO:
         return _MEMO[key]
-    if label and os.path.exists(record_path(label, k)):
-        rec, decs = load_record(record_path(label, k))
-        assert rec.get("complete"), f"{record_path(label, k)} is not complete"
+    rp = find_record(label, k) if label else None
+    if rp:
+        rec, decs = load_record(rp)
+        assert rec.get("complete"), f"{rp} is not complete"
         out = verify_all(decs, phi, k, n)
-        assert len(out) == rec["count"]
+        assert len(out) == len(decs)
         _MEMO[key] = out
-        log(f"alldec({label}, k={k}, n={n}): {len(out)} decompositions loaded from {os.path.basename(record_path(label, k))} "
-            f"(sha256 {rec['sha256'][:16]})")
+        log(f"alldec({label}, k={k}, n={n}): {len(out)} decompositions loaded from {os.path.basename(rp)} "
+            f"(sha256 {str(rec.get('sha256'))[:16]})")
         return out
     t0 = time.time()
     if not (np.abs(phi) > 0.5).any():
@@ -1261,6 +1275,20 @@ def handle_param(phi, phi1, k, n, U, Ls, c0, kernel, j, add):
     else:
         SRc, iR = np.zeros((1, N1), dtype=complex), np.zeros((1, 0), dtype=np.int64)
         SRk = [np.zeros((1, N1), dtype=complex) for p in range(f)]
+    if f == 1 and j == 0 and _CPP:
+        # u = alpha d with u = (target - SRc[q]) - SLc[i], d = SLk[i] + SRk[q]: left rows (-SLc, SLk),
+        # right rows (target - SRc, SRk)
+        for i, q in _CPP.scan_prop(-SLc, SLk[0], target[None, :] - SRc, SRk[0]):
+            u = gint(target - SRc[q] - SLc[i]); d = gint(SLk[0][i] + SRk[0][q])
+            good, num, dnm = proportional_exact(u[None, :], d[None, :])
+            assert good[0]
+            a = num[0] * np.conj(dnm[0]); den2 = int(round((dnm[0] * np.conj(dnm[0])).real))
+            pat = list(iL[i]) + list(iR[q])
+            coeffs = [den2 * C0[t] + a * Kp[0][t] for t in range(m)]
+            if any(abs(c) < 0.5 for c in coeffs):
+                continue
+            add(den * den2, [unslice_top(coeffs[t] * U[t], coeffs[t] * Ls[t][pat[t]]) for t in range(m)])
+        return
     for q in range(len(SRc)):
         u = target[None, :] - SRc[q][None, :] - SLc
         d = [SLk[p] + SRk[p][q][None, :] for p in range(f)]
