@@ -1,0 +1,58 @@
+W5x5 (W_5 tensor W_5, block qubit order) rank 6 strategy anneal {'iters': 3000, 'cooling': 0.99, 'temp': 1.0, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1} seeds from 24000001 budget 604800s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.998614, Error=0.998614
+  Temp=0.99: CurrentCost=0.996688, BestCost=0.990074
+  Temp=0.0991048: CurrentCost=0.996961, BestCost=0.987275
+  Temp=0.00992097: CurrentCost=0.996609, BestCost=0.987275
+W5x5 (W_5 tensor W_5, block qubit order) rank 6 strategy anneal {'iters': 3000, 'cooling': 0.99, 'temp': 1.0, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1} seeds from 24000001 budget 604800s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.997099, Error=0.997099
+  Temp=0.99: CurrentCost=0.996959, BestCost=0.99128
+  Temp=0.000993148: CurrentCost=0.984157, BestCost=0.97509
+Finished SA for k=6. Best cost: 0.361886, Best error: 0.361886
+W5x5 rank 6 anneal seed 24000001: residual 3.6189e-01 in 193s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=1, Error=1
+  Temp=0.99: CurrentCost=0.996914, BestCost=0.991354
+  Temp=0.0991048: CurrentCost=0.996257, BestCost=0.987908
+  Temp=0.00992097: CurrentCost=0.997617, BestCost=0.987908
+  Temp=0.000993148: CurrentCost=0.897813, BestCost=0.897786
+Finished SA for k=6. Best cost: 0.283295, Best error: 0.283295
+W5x5 rank 6 anneal seed 24000002: residual 2.8330e-01 in 167s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.99732, Error=0.99732
+  Temp=0.99: CurrentCost=0.995223, BestCost=0.983543
+  Temp=0.0991048: CurrentCost=0.997459, BestCost=0.983543
+  Temp=0.00992097: CurrentCost=0.996087, BestCost=0.983543
+  Temp=0.000993148: CurrentCost=0.890988, BestCost=0.883015
+Finished SA for k=6. Best cost: 0.283295, Best error: 0.283295
+W5x5 rank 6 anneal seed 24000003: residual 2.8330e-01 in 168s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.999276, Error=0.999276
+  Temp=0.99: CurrentCost=0.997738, BestCost=0.990367
+  Temp=0.0991048: CurrentCost=0.995383, BestCost=0.986939
+  Temp=0.00992097: CurrentCost=0.998125, BestCost=0.986147
+  Temp=0.000993148: CurrentCost=0.892321, BestCost=0.88392
+Finished SA for k=6. Best cost: 0.382971, Best error: 0.382971
+W5x5 rank 6 anneal seed 24000004: residual 3.8297e-01 in 169s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.998179, Error=0.998179
+  Temp=0.99: CurrentCost=0.995707, BestCost=0.991726
+  Temp=0.0991048: CurrentCost=0.992697, BestCost=0.987564
+  Temp=0.00992097: CurrentCost=0.998008, BestCost=0.987302
+  Temp=0.000993148: CurrentCost=0.891167, BestCost=0.879955
+Finished SA for k=6. Best cost: 0.382165, Best error: 0.382165
+W5x5 rank 6 anneal seed 24000005: residual 3.8217e-01 in 170s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.997793, Error=0.997793
+  Temp=0.99: CurrentCost=0.998909, BestCost=0.990884
+  Temp=0.0991048: CurrentCost=0.996138, BestCost=0.987574
+  Temp=0.00992097: CurrentCost=0.997373, BestCost=0.987493
+  Temp=0.000993148: CurrentCost=0.956065, BestCost=0.950974
+Finished SA for k=6. Best cost: 0.345686, Best error: 0.345686
+W5x5 rank 6 anneal seed 24000006: residual 3.4569e-01 in 173s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.973286, Error=0.973286
+  Temp=0.99: CurrentCost=0.996547, BestCost=0.973242
+  Temp=0.0991048: CurrentCost=0.995382, BestCost=0.973242
+  Temp=0.00992097: CurrentCost=0.997383, BestCost=0.973242
+  Temp=0.000993148: CurrentCost=0.954143, BestCost=0.94747
+Finished SA for k=6. Best cost: 0.283295, Best error: 0.283295
+W5x5 rank 6 anneal seed 24000007: residual 2.8330e-01 in 171s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.999391, Error=0.999391
+  Temp=0.99: CurrentCost=0.996989, BestCost=0.989904
+  Temp=0.0991048: CurrentCost=0.997489, BestCost=0.988332
+  Temp=0.00992097: CurrentCost=0.998166, BestCost=0.98722
+  Temp=0.000993148: CurrentCost=0.975399, BestCost=0.968017

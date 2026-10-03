@@ -1,0 +1,128 @@
+D8_2 (Dicke state D(8,2)) rank 5 strategy sym {'iters': 400, 'cooling': 0.999, 'temp': 0.5, 'min_temp': 0.0001, 'shift_unit': 2} seeds from 16000001 budget 604800s
+  T=0.0999633: current=0.975203, best=0.731406
+  T=0.00999067: current=0.730379, best=0.680074
+  T=0.0009995: current=0.680074, best=0.680074
+D8_2 rank 5 sym seed 16000001: residual 6.8007e-01 in 54s {'orbit_sizes': [4, 1]}
+  T=0.0999633: current=0.981011, best=0.770511
+  T=0.00999067: current=0.704511, best=0.612037
+  T=0.0009995: current=0.612037, best=0.612037
+D8_2 rank 5 sym seed 16000002: residual 6.1204e-01 in 41s {'orbit_sizes': [2, 2, 1]}
+  T=0.0999633: current=0.986718, best=0.759847
+  T=0.00999067: current=0.799083, best=0.681618
+  T=0.0009995: current=0.714599, best=0.681618
+D8_2 (Dicke state D(8,2)) rank 5 strategy sym {'iters': 400, 'cooling': 0.999, 'temp': 0.5, 'min_temp': 0.0001, 'shift_unit': 2} seeds from 16000001 budget 604800s
+D8_2 rank 5 sym seed 16000003: residual 6.6204e-01 in 44s {'orbit_sizes': [2, 1, 1, 1]}
+  T=0.0999633: current=0.975203, best=0.731406
+  T=0.0999633: current=0.974876, best=0.782889
+  T=0.00999067: current=0.874168, best=0.67644
+  T=0.0009995: current=0.677868, best=0.67644
+D8_2 rank 5 sym seed 16000004: residual 6.7644e-01 in 60s {'orbit_sizes': [1, 1, 1, 1, 1]}
+  T=0.0999633: current=0.99166, best=0.801784
+  T=0.00999067: current=0.654654, best=0.590097
+  T=0.0009995: current=0.590097, best=0.590097
+D8_2 rank 5 sym seed 16000005: residual 5.9010e-01 in 59s {'orbit_sizes': [4, 1]}
+  T=0.0999633: current=0.991455, best=0.756262
+  T=0.00999067: current=0.691825, best=0.625512
+  T=0.0009995: current=0.690716, best=0.625512
+D8_2 rank 5 sym seed 16000006: residual 6.2551e-01 in 42s {'orbit_sizes': [2, 2, 1]}
+  T=0.0999633: current=0.969194, best=0.75635
+  T=0.00999067: current=0.799769, best=0.66204
+  T=0.0009995: current=0.677284, best=0.66204
+D8_2 rank 5 sym seed 16000007: residual 6.6204e-01 in 40s {'orbit_sizes': [2, 1, 1, 1]}
+  T=0.0999633: current=0.930357, best=0.784203
+  T=0.00999067: current=0.750855, best=0.677295
+  T=0.0009995: current=0.677868, best=0.67644
+D8_2 rank 5 sym seed 16000008: residual 6.7644e-01 in 44s {'orbit_sizes': [1, 1, 1, 1, 1]}
+  T=0.0999633: current=0.953729, best=0.82298
+  T=0.00999067: current=0.707107, best=0.562713
+  T=0.0009995: current=0.658394, best=0.562713
+D8_2 rank 5 sym seed 16000009: residual 5.6271e-01 in 52s {'orbit_sizes': [4, 1]}
+  T=0.0999633: current=0.984476, best=0.750669
+  T=0.00999067: current=0.671941, best=0.625512
+  T=0.0009995: current=0.626584, best=0.625512
+D8_2 rank 5 sym seed 16000010: residual 6.2551e-01 in 40s {'orbit_sizes': [2, 2, 1]}
+  T=0.0999633: current=0.976048, best=0.733838
+  T=0.00999067: current=0.727825, best=0.674974
+  T=0.0009995: current=0.674974, best=0.666977
+D8_2 rank 5 sym seed 16000011: residual 6.6698e-01 in 39s {'orbit_sizes': [2, 1, 1, 1]}
+  T=0.0999633: current=0.89468, best=0.769027
+  T=0.00999067: current=0.773546, best=0.67644
+  T=0.0009995: current=0.679057, best=0.67644
+D8_2 rank 5 sym seed 16000012: residual 6.7644e-01 in 41s {'orbit_sizes': [1, 1, 1, 1, 1]}
+  T=0.0999633: current=0.993531, best=0.806718
+  T=0.00999067: current=0.662051, best=0.591895
+  T=0.0009995: current=0.591895, best=0.591895
+D8_2 rank 5 sym seed 16000013: residual 5.9190e-01 in 53s {'orbit_sizes': [4, 1]}
+  T=0.0999633: current=0.996314, best=0.767962
+  T=0.00999067: current=0.709504, best=0.612037
+  T=0.0009995: current=0.612037, best=0.612037
+D8_2 rank 5 sym seed 16000014: residual 6.1204e-01 in 39s {'orbit_sizes': [2, 2, 1]}
+  T=0.0999633: current=0.954492, best=0.761058
+  T=0.00999067: current=0.7028, best=0.659878
+  T=0.0009995: current=0.668707, best=0.659878
+D8_2 rank 5 sym seed 16000015: residual 6.5988e-01 in 38s {'orbit_sizes': [2, 1, 1, 1]}
+  T=0.0999633: current=0.967005, best=0.765688
+  T=0.00999067: current=0.836276, best=0.67644
+  T=0.0009995: current=0.678653, best=0.67644
+D8_2 rank 5 sym seed 16000016: residual 6.7644e-01 in 43s {'orbit_sizes': [1, 1, 1, 1, 1]}
+  T=0.0999633: current=0.952566, best=0.817502
+  T=0.00999067: current=0.636677, best=0.626052
+  T=0.0009995: current=0.636677, best=0.626052
+D8_2 rank 5 sym seed 16000017: residual 6.2605e-01 in 51s {'orbit_sizes': [4, 1]}
+  T=0.0999633: current=0.994803, best=0.763238
+  T=0.00999067: current=0.658565, best=0.658565
+  T=0.0009995: current=0.658565, best=0.656445
+D8_2 rank 5 sym seed 16000018: residual 6.5645e-01 in 40s {'orbit_sizes': [2, 2, 1]}
+  T=0.0999633: current=0.940029, best=0.758565
+  T=0.00999067: current=0.795057, best=0.699758
+  T=0.0009995: current=0.667057, best=0.666977
+D8_2 rank 5 sym seed 16000019: residual 6.6698e-01 in 39s {'orbit_sizes': [2, 1, 1, 1]}
+  T=0.0999633: current=0.939437, best=0.780528
+  T=0.00999067: current=0.766762, best=0.67644
+  T=0.0009995: current=0.67644, best=0.67644
+D8_2 rank 5 sym seed 16000020: residual 6.7644e-01 in 39s {'orbit_sizes': [1, 1, 1, 1, 1]}
+  T=0.0999633: current=0.931695, best=0.779194
+  T=0.00999067: current=0.639101, best=0.571429
+  T=0.0009995: current=0.571429, best=0.571429
+D8_2 rank 5 sym seed 16000021: residual 5.7143e-01 in 53s {'orbit_sizes': [4, 1]}
+  T=0.0999633: current=0.972194, best=0.745506
+  T=0.00999067: current=0.647543, best=0.625512
+  T=0.0009995: current=0.612037, best=0.612037
+D8_2 rank 5 sym seed 16000022: residual 6.1204e-01 in 41s {'orbit_sizes': [2, 2, 1]}
+  T=0.0999633: current=0.980611, best=0.722272
+  T=0.00999067: current=0.788195, best=0.66204
+  T=0.0009995: current=0.674974, best=0.66204
+D8_2 rank 5 sym seed 16000023: residual 6.6204e-01 in 40s {'orbit_sizes': [2, 1, 1, 1]}
+  T=0.0999633: current=0.951132, best=0.747703
+  T=0.00999067: current=0.864187, best=0.67644
+  T=0.0009995: current=0.677868, best=0.67644
+D8_2 rank 5 sym seed 16000024: residual 6.7644e-01 in 44s {'orbit_sizes': [1, 1, 1, 1, 1]}
+  T=0.0999633: current=0.9908, best=0.652947
+  T=0.00999067: current=0.562713, best=0.562713
+  T=0.0009995: current=0.562713, best=0.562713
+D8_2 rank 5 sym seed 16000025: residual 5.6271e-01 in 54s {'orbit_sizes': [4, 1]}
+  T=0.0999633: current=0.969746, best=0.733793
+  T=0.00999067: current=0.707003, best=0.612037
+  T=0.0009995: current=0.612037, best=0.612037
+D8_2 rank 5 sym seed 16000026: residual 6.1204e-01 in 41s {'orbit_sizes': [2, 2, 1]}
+  T=0.0999633: current=0.976452, best=0.7217
+  T=0.00999067: current=0.779781, best=0.673638
+  T=0.0009995: current=0.713884, best=0.673638
+D8_2 rank 5 sym seed 16000027: residual 6.7364e-01 in 38s {'orbit_sizes': [2, 1, 1, 1]}
+  T=0.0999633: current=0.982576, best=0.770079
+  T=0.00999067: current=0.68096, best=0.67644
+  T=0.0009995: current=0.679636, best=0.67644
+D8_2 rank 5 sym seed 16000028: residual 6.7644e-01 in 40s {'orbit_sizes': [1, 1, 1, 1, 1]}
+  T=0.0999633: current=0.983772, best=0.773443
+  T=0.00999067: current=0.562713, best=0.562713
+  T=0.0009995: current=0.562713, best=0.562713
+D8_2 rank 5 sym seed 16000029: residual 5.6271e-01 in 51s {'orbit_sizes': [4, 1]}
+  T=0.0999633: current=0.997439, best=0.766773
+  T=0.00999067: current=0.626323, best=0.625512
+  T=0.0009995: current=0.626323, best=0.625512
+D8_2 rank 5 sym seed 16000030: residual 6.2551e-01 in 39s {'orbit_sizes': [2, 2, 1]}
+  T=0.0999633: current=0.959901, best=0.747123
+  T=0.00999067: current=0.81025, best=0.681344
+  T=0.0009995: current=0.713884, best=0.681344
+D8_2 (Dicke state D(8,2)) rank 5 strategy hop {'iters': 3000, 'cooling': 0.99, 'temp': 0.3, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1, 'hop_replace': 2} seeds from 16000001 budget 604800s
+SA Pauli Expansion Initial (k=5): Temp=0.3, Cost=0.976472, Error=0.976472
