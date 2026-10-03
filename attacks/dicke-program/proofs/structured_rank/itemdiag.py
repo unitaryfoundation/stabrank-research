@@ -11,7 +11,7 @@ the states all of whose X-nonzero Lagrangian items lie in B, for B = the class-2
 the target (top level) and, per projection v, for B_v = the sub-items of class <= 1.
 
 Usage: itemdiag.py classes NAME [--workers W]   -> results/itemdiag_NAME.json
-       itemdiag.py coverage NAME K [--workers W] -> results/itemdiag_NAME_coverage_kK.json
+       itemdiag.py coverage NAME K1,K2 [--workers W] -> results/itemdiag_NAME_coverage_kK.json per K
 The coverage command counts the Pauli symmetry items of the level's target as skipped (nothing
 is listed at them), and enumerates directly every decomposition all of whose terms are covered
 states or basis vectors, which the item run adds back when it skips the classes.
@@ -254,7 +254,7 @@ def _cov_task(args):
 _COV = {}
 
 
-def cmd_coverage(name, k, workers=1):
+def cmd_coverage(name, ks, workers=1):
     """The coverage certificate for the item run AllDec(name, k) with the class-2 items skipped
     at the top level and the class-1 sub-items skipped at the sub-level (both with the symmetry
     items counted as skipped): the covered states at each level, and the direct enumeration of
@@ -273,33 +273,38 @@ def cmd_coverage(name, k, workers=1):
     sym_top = sym_items(R.P, phi, n)
     bad_top = sorted(set(kk for r in recs if r.get("exact_class") == 2 for kk in reps[r["k"]]) | set(sym_top))
     cov_top, basis_like = covered_states(inlag, sign, set(bad_top), n)
-    col, tested = complement_decs(phi, cov_top, k, n)
-    top_decs = list(col.found.values())
-    print(f"top level: {len(bad_top)} skipped items ({len(sym_top)} symmetry items); covered states {len(cov_top)}; "
-          f"{tested} {k}-subsets of covered u basis tested, {len(top_decs)} decompositions of phi ({time.time() - t0:.0f}s)", flush=True)
-    # sub-level, at every block representative with class-1 sub-items (and the others for the record)
-    tasks = [(name, k, r) for r in recs if "sub_class1_items" in r]
-    if workers > 1:
-        import multiprocessing as mp
-        with mp.get_context("fork").Pool(workers) as pool:
-            subs = list(pool.imap_unordered(_cov_task, tasks))
-    else:
-        subs = [_cov_task(t) for t in tasks]
-    subs.sort(key=lambda r: r["k"])
-    worst = max((len(r["covered_states"]) for r in subs if r["class1_subitems"]), default=0)
-    ncomp = sum(r.get("complement_count", 0) for r in subs)
-    print(f"sub-level: {len(subs)} representatives, {sum(1 for r in subs if r['class1_subitems'])} with class-1 sub-items; "
-          f"covered states max {worst}; complement decompositions of v in total {ncomp} ({time.time() - t0:.0f}s)", flush=True)
-    out = {"target": name, "k": k, "diag_sha256": diag["sha256"], "top_skipped_items": bad_top, "top_sym_items": sym_top,
-           "top_covered_states": [int(x) for x in cov_top], "top_basis_like": basis_like,
-           "top_complement_subsets_tested": tested, "top_complement_decompositions": S.record(top_decs),
-           "top_complement_count": len(top_decs), "skipped_classes": [2], "skipped_subclasses": [1],
-           "sub": subs, "seconds": round(time.time() - t0, 1)}
-    out["sha256"] = sr.sha(out)
-    fn = os.path.join(RESULTS, f"itemdiag_{name}_coverage_k{k}.json")
-    with open(fn, "w") as f:
-        json.dump(out, f)
-    print(f"written results/{os.path.basename(fn)} sha256 {out['sha256'][:16]}")
+    print(f"top level: {len(bad_top)} skipped items ({len(sym_top)} symmetry items); covered states {len(cov_top)} "
+          f"({time.time() - t0:.0f}s)", flush=True)
+    for k in ks:
+        tk = time.time()
+        col, tested = complement_decs(phi, cov_top, k, n)
+        top_decs = list(col.found.values())
+        print(f"k = {k}: {tested} {k}-subsets of covered u basis tested, {len(top_decs)} decompositions of phi "
+              f"({time.time() - tk:.0f}s)", flush=True)
+        # sub-level, at every block representative (the complement is enumerated where class-1 sub-items exist)
+        tasks = [(name, k, r) for r in recs if "sub_class1_items" in r]
+        if workers > 1:
+            import multiprocessing as mp
+            with mp.get_context("fork").Pool(workers) as pool:
+                subs = list(pool.imap_unordered(_cov_task, tasks))
+        else:
+            subs = [_cov_task(t) for t in tasks]
+        subs.sort(key=lambda r: r["k"])
+        worst = max((len(r["covered_states"]) for r in subs if r["class1_subitems"]), default=0)
+        ncomp = sum(r.get("complement_count", 0) for r in subs)
+        print(f"k = {k} sub-level: {len(subs)} representatives, {sum(1 for r in subs if r['class1_subitems'])} with class-1 "
+              f"sub-items; covered states max {worst}; complement decompositions of v in total {ncomp} "
+              f"({time.time() - tk:.0f}s)", flush=True)
+        out = {"target": name, "k": k, "diag_sha256": diag["sha256"], "top_skipped_items": bad_top, "top_sym_items": sym_top,
+               "top_covered_states": [int(x) for x in cov_top], "top_basis_like": basis_like,
+               "top_complement_subsets_tested": tested, "top_complement_decompositions": S.record(top_decs),
+               "top_complement_count": len(top_decs), "skipped_classes": [2], "skipped_subclasses": [1],
+               "sub": subs, "seconds": round(time.time() - t0, 1)}
+        out["sha256"] = sr.sha(out)
+        fn = os.path.join(RESULTS, f"itemdiag_{name}_coverage_k{k}.json")
+        with open(fn, "w") as f:
+            json.dump(out, f)
+        print(f"written results/{os.path.basename(fn)} sha256 {out['sha256'][:16]}", flush=True)
 
 if __name__ == "__main__":
     workers = 1
@@ -309,4 +314,4 @@ if __name__ == "__main__":
     if sys.argv[1] == "classes":
         cmd_classes(sys.argv[2], workers)
     elif sys.argv[1] == "coverage":
-        cmd_coverage(sys.argv[2], int(sys.argv[3]), workers)
+        cmd_coverage(sys.argv[2], [int(x) for x in sys.argv[3].split(",")], workers)

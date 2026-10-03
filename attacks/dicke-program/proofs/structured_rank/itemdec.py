@@ -55,6 +55,7 @@ _SHARD = None
 _SKIP = set()            # top-level item classes skipped (coverage certificate)
 _SUBSKIP = set()         # sub-level item classes skipped inside AllDec(v, 4) (coverage certificate)
 _ITEMS = None
+_COMPARE = None          # --compare=FILE: after a run, the list must equal that record's as sets of normalized term sets
 _POOL = {}
 _FIB = {}
 _MEMO = {}
@@ -472,6 +473,15 @@ def alldec_items(phi, k, n, label="", shard=None):
     supp = np.flatnonzero(np.abs(phi) > 0.5)
     if len(supp) == k:
         col.add(1, [np.eye(1 << n, dtype=complex)[x] * phi[x] for x in supp])
+    cover = None
+    if _SKIP and label:
+        cover = coverage_record(label, k)
+        assert cover is not None, f"skipping classes needs results/itemdiag_{label}_coverage_k{k}.json"
+        assert set(cover["skipped_classes"]) >= _SKIP, (cover["skipped_classes"], _SKIP)
+        for den, T in decs_from_json(cover["top_complement_decompositions"]):
+            col.add(den, T)
+        log(f"  coverage certificate sha256 {cover['sha256'][:16]}: classes {sorted(_SKIP)} skipped, "
+            f"{cover['top_complement_count']} complement decompositions added")
     lower = alldec_any(phi, k - 1, n, label) if k - 1 >= 1 else []
     its = g3b.items(n)
     if label and label.startswith("gg_"):
@@ -524,6 +534,7 @@ def alldec_items(phi, k, n, label="", shard=None):
     _MEMO[key] = out
     log(f"alldec_items({label or 'vec'}, k={k}, n={n}): {len(out)} decompositions ({time.time() - t0:.0f}s)")
     alldec_items.last_infos = infos
+    alldec_items.last_cover = cover["sha256"] if cover else None
     return out
 
 
@@ -900,6 +911,8 @@ if __name__ == "__main__":
             _SUBSKIP = set(int(x) for x in a.split("=")[1].split(","))
         if a.startswith("--items="):
             _ITEMS = set(int(x) for x in a.split("=")[1].split(","))
+        if a.startswith("--compare="):
+            _COMPARE = a.split("=", 1)[1]
     if cmd in ("run", "runtop"):
         name, k = args[0], int(args[1])
         phi, n = g3b.target(name)
@@ -909,7 +922,7 @@ if __name__ == "__main__":
             decs, meta = run_top(gint(phi), k, n, name, _SHARD)
         else:
             decs = alldec_items(gint(phi), k, n, name, _SHARD)
-            meta = {"item_infos": alldec_items.last_infos}
+            meta = {"item_infos": alldec_items.last_infos, "coverage_sha256": alldec_items.last_cover}
         extra = {"shard": list(_SHARD)} if _SHARD else {}
         extra["method"] = "itemdec"
         extra.update(meta)
@@ -925,7 +938,15 @@ if __name__ == "__main__":
         path = os.path.join(RESULTS, f"itemdec_{name}_k{k}{suffix}.json")
         fn, out = write_record(name, k, n, decs, time.time() - t0, extra, path)
         print(f"{name} k={k}: {len(decs)} decompositions; written {os.path.basename(fn)} sha256 {out['sha256'][:16]} "
-              f"({time.time() - t0:.0f}s)")
+              f"({time.time() - t0:.0f}s)", flush=True)
+        if _COMPARE:
+            rec2, decs2 = load_record(_COMPARE)
+            ka = set(dec_key([gint(t) for t in T]) for _, T in decs)
+            kb = set(dec_key([gint(t) for t in T]) for _, T in decs2)
+            print(f"compare with {os.path.basename(_COMPARE)} (sha256 {str(rec2.get('sha256'))[:16]}): {len(ka)} vs {len(kb)}; "
+                  f"common {len(ka & kb)}, only this run {len(ka - kb)}, only the record {len(kb - ka)}; "
+                  f"{'IDENTICAL' if ka == kb else 'DIFFERENT'}", flush=True)
+            raise SystemExit(0 if ka == kb else 1)
     elif cmd == "planted":
         raise SystemExit(cmd_planted(args[0], int(args[1]), int(args[2]), int(args[3]) if len(args) > 3 else 3))
     else:

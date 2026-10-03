@@ -441,5 +441,33 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59273275 sd-wprod-probe-k4-22 | superseded recursion | cancelled before start [0] |
 | 59273819 sd-wprod-probe-q5-21 | AllDec(gg_2_1, 5), Fractions quotient | timed out at 30 min, no output [0.5] |
 | 59278176 sd-wprod-probe-q5-21b | AllDec(gg_2_1, 5), finite-field quotient, 128 workers | pending at the time of writing |
-| 59279948 sd-wprod-val-k4-22 | AllDec(gg_2_2, 4) by the slice engine vs the 16,080 | pending |
-| 59279949 sd-wprod-diag-23 | item classes and coverage scan of gg_2_3 | pending |
+| 59279948 sd-wprod-val-k4-22 | AllDec(gg_2_2, 4) by the slice engine vs the 16,080 | timed out at 30 min after the 2,750,436 three-qubit bases (8 min) in the Python pair configurations [0.5] |
+| 59281646 sd-wprod-val-k4-22b | the same, C++ kernel, 3 h | pending |
+| 59279949 sd-wprod-diag-23 | item classes and coverage scan of gg_2_3 | completed, see 7.3 [0.92] |
+| 59282847 sd-wprod-val-item-23 | AllDec(gg_2_3, 4) by the item engine (85 representatives) vs the 11,208 | running |
+| 59289461 sd-wprod-cover-23 | coverage certificate (7.3) | pending |
+| 59289462 sd-wprod-val-runtop-22 | `runtop gg_2_2 4` (phased run) vs the 16,080 | pending |
+
+### 7.3 Item classes of gg_2_3 and the coverage certificate
+
+`itemdiag.py classes gg_2_3` (job 59279949, record `results/perlmutter/itemdiag_gg_2_3.json`,
+sha256 ebb6ca457210cbb0): of the 1,984 items, 998 have chi(Pi phi) = 4 (the precheck's
+class 3 is not exact there), 924 have chi(Pi phi) = 3, and 62 have chi(Pi phi) = 2. No item
+is a Pauli symmetry of phi. The sub-items of the projections v (1,984 each) have classes
+3 : 2 : 1 in the proportions 1,897 : 85 : 0 under the chi(v) = 4 items, 1,696 : 277 : 9
+under the chi(v) = 3 items, and 1,890 : 86 of classes 2 : 1 under the chi(v) = 2 items; one
+or four sub-items per v (seven for a few) are Pauli symmetries of v.
+
+Consequences for the item run AllDec(gg_2_3, 5). The chi(v) = 2 items are the excess-2 top
+level (five-term lists of a rank-2 projection); the class-1 sub-items are the excess-2
+sub-level. Both are skipped by the coverage argument of itemdiag.py, which needs two
+corrections to the first scan: (i) the Pauli symmetry items of the level's target count as
+skipped (nothing is listed at them), which the first scan ignored at the sub-level; (ii) the
+32 states found at the top level with every X-nonzero Lagrangian item in class 2 are not
+basis vectors, so a decomposition all of whose terms are among those 32 states or the 32
+basis vectors could be missed. `itemdiag.py coverage gg_2_3 5` (job 59289461) redoes both
+scans with the symmetry items included and enumerates directly, exactly, every five-term
+decomposition of phi inside the covered states plus basis vectors and, per representative,
+every four-term decomposition of v inside its covered set plus basis vectors; `runtop`
+refuses to skip without that record and adds its decompositions back.
+
