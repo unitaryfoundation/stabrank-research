@@ -1,7 +1,7 @@
 # Structured rank of W_a (x) W_b: design, counts, costs
 
 Status: 2026-10-01. Private. Companion to `structured_rank.tex` (statements and proofs)
-and `README.md` (code map). The one number marked TBD is the six-qubit timing C_3(6); see the "Records" section.
+and `README.md` (code map). All numbers are measured or marked as estimates; see the "Records" section for files and hashes.
 
 ## 1. Definition and what is proved
 
@@ -201,7 +201,7 @@ a 29-worker load from the gamma(3,5) chain, so pod times are 2 to 3 times laptop
 | one-up lift, case B1 (lift of 16,080 AllDec decompositions, 2.9e11 patterns) | 4 | 741 s pod | results/oneup_gg_2_3.json |
 | all-visible lift per base decomposition, 129 lifts (11,208 decs of gg_2_3 -> gg_3_3) | 5 | 0.44 s pod | avlift_oneup_gg_3_3 |
 | all-visible lift per base decomposition, 257 lifts (gg_3_3 -> gg_3_4) | 6 | 0.64 s pod | avlift_oneup_gg_3_4 shards |
-| C_3(6): enumerate_rank3_all on a six-qubit projection | 6 | pending (phase 2, after the chain) | results/time_rank3_6q_*.json |
+| C_3(6): enumerate_rank3_all on a six-qubit projection (item 0 of gg_3_3, class 3, support 24) | 6 | 1,267 s pod, 8.1e7 lookups; the double-hash table took 783 s to build and the process peaked at 16.9 GB RSS, above the 12 GB allowance (the pod's cgroup was at 18 GB in total at the time) | results/time_rank3_6q_gg_3_3_0.json |
 | Burnside pass over the dictionary                    | 5 | 4 s laptop     | orbits_3_4                 |
 | Burnside pass over the dictionary (25 and 21 classes) | 6 | 4,837 s and 3,401 s pod | orbits_4_4, orbits_3_5 |
 
@@ -287,9 +287,9 @@ Results:
 
 Notation: I(m) = 2 (2^m - 1) 2^m items on m qubits (480, 1,984, 8,064, 32,512 for
 m = 4, 5, 6, 7); reps(m) the orbit representatives (182, 376, about 250 to 700, about
-1,000 to 3,000); C_3(m) the rank-3 enumerator (3.4 s, 50 s, predicted 600 to 1,000 s at
-m = 6 by the 16^m scaling of lookups with a dictionary of 3.15e8 states, predicted 3e4 to
-1e5 s at m = 7 without a dictionary); L(m) = 1 + 4 2^m lifts per term.
+1,000 to 3,000); C_3(m) the rank-3 enumerator (3.4 s, 50 s, and 1,267 s measured at m = 4, 5, 6, the last
+with the double-hash six-qubit table, against 600 to 1,000 s predicted by the 16^m scaling of
+lookups; predicted 4e4 to 1.5e5 s at m = 7 without a dictionary); L(m) = 1 + 4 2^m lifts per term.
 
 - AllDec_opt(phi, 4) on m qubits ~ reps(m) (C_3(m) + fibers) + degenerate items.
   Measured at m = 5: the chain, 23 pod CPU-h for its 357 regular representatives, the 19
@@ -316,6 +316,12 @@ factor 10, so the totals are order-of-magnitude):
 The conjecture gamma(a,b) >= ab/4 predicts gamma(4,5) >= 5 and gamma(5,5) = 7. The first
 is the pilot; the second needs the rank-6 exclusion at (5,5), which this architecture
 does not reach at any scale considered below.
+
+Caveat on the six-qubit table: it is a probabilistic membership test built for the timing
+only. In its self-check against the direct stabilizer test on 200 random phased
+indicators, 199 agreed and one did not; the cause was not investigated (the pod was
+being shut down), and no exact result of this project uses that table. The exact
+exclusions use the five-qubit exact dictionary or the direct test.
 
 ### Frontier scale
 
@@ -355,4 +361,4 @@ All records live in `results/` with sha256 fields; logs in `results/logs/`.
 | avlift_oneup_gg_2_4.json | four-term decompositions of g_2 (x) g_4: none; gamma(3,5) = 5, gamma(3,6) = 5 | 6d2f7b8b56a388ef |
 | analysis_psi34.json | orbits, dimensions, separability drops of the (3,4) list | 83ae8488e970a90b |
 | analysis_psi44.json | the same for the (4,4) list, 597 orbits | e916ffceb34087b2 |
-| time_rank3_6q_gg_3_3_0.json | C_3(6) measurement | TBD |
+| time_rank3_6q_gg_3_3_0.json | C_3(6) = 1,267 s on one six-qubit projection | timing only |
