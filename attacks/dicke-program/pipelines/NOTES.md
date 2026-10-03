@@ -1917,6 +1917,11 @@ only arise in stage H2; the six H2 items were re-decided for every
 hidden pair in one Pauli orbit (`H2_SOUNDNESS.md`,
 `results/D72_h2_recheck/`, 2026-09-30) and carry no decomposition, so
 the certificate stands.
+A second defect of the hidden matcher, a candidate memo keyed without the
+born terms' base states (it can lose solutions, never add any, and only in
+stage H2), was fixed on 2026-10-03 (commit 9b74b78) and the six H2 items
+were re-run with the fix: no hit (`H2_SOUNDNESS.md` section 9,
+`results/D72_rank4_h2_rerun/`).
 
 ### 8.12 Cost of a rank-5 exclusion at D(7,2) (estimates, 2026-09-26)
 
