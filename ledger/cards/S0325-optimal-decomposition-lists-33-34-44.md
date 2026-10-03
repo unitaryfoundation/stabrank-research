@@ -8,10 +8,10 @@ date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0316, S0321, S0322, S0326]
 related: []
-proofs: [writeup/series/06i_w_products_exact_cells.tex, attacks/dicke-program/proofs/structured_rank/structured_rank.tex, attacks/dicke-program/proofs/structured_rank/DESIGN.md]
+proofs: [writeup/series/06i_w_products_exact_cells.tex, attacks/dicke-program/proofs/structured_rank/structured_rank.tex, attacks/dicke-program/proofs/structured_rank/DESIGN.md, attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/]
 referees: []
 superseded_by:
-tags: [W-state, exact-values, computation, cross-check-pending]
+tags: [W-state, exact-values, computation]
 statement_sha: e7f382a5e65187f9
 ---
 
@@ -21,12 +21,15 @@ The optimal decompositions of $\psi_{a,b}$ and their orbits under the qubit perm
 
 ## Description
 
-Note 6i, Proposition 7. The $(3,4)$ list is produced by the one-up route (every optimal decomposition of $\psi_{3,4}$ restricts to one of the $16{,}080$ minimal four-term decompositions of $g_2\otimes g_2$, enumerated by the item method; lift each); the $(4,4)$ list by the all-visible lift of the $(3,4)$ list. Checks: planted controls, seeded re-runs with content hashes, and closure of the lists under the full symmetry group. Completeness caveat: the $(3,4)$ list rests on the completeness of the item-method enumeration; an independent rank-$4$ enumeration at $(3,4)$ by the pod chain (`gamma_3b_data/pod_chain.sh`) is in progress and its list comparison is pending (`DESIGN.md`, Records). Everything in [[S0323]] and [[S0324]] inherits this caveat. Status is `proved` (attested by one method); it should move to `refereed` only when the independent list agrees.
+Note 6i, Proposition 7. The $(3,4)$ list is produced by the one-up route (every optimal decomposition of $\psi_{3,4}$ restricts to one of the $16{,}080$ minimal four-term decompositions of $g_2\otimes g_2$, enumerated by the item method; lift each); the $(4,4)$ list by the all-visible lift of the $(3,4)$ list. Checks: planted controls, seeded re-runs with content hashes, and closure of the lists under the full symmetry group. The $(3,4)$ list was obtained by two independent enumerations that agree exactly as sets: the one-up route above, and the direct rank-$4$ item-method enumeration of the pod chain (`gamma_3b_data/pod_chain.sh`), which shares no step with it beyond the five-qubit dictionary and the rank-$3$ enumerator of Note 6e (Evidence, 2026-10-03). [[S0323]] and [[S0324]] inherit this. Status is `proved` (two independent computations, no referee file).
 
 ## Evidence
 
-`writeup/series/06i_w_products_exact_cells.tex` (Proposition 7); lists and hashes `attacks/dicke-program/proofs/structured_rank/results/` (`orbits_3_3.json`, `orbits_3_4.json`, `orbits_4_4.json`, `analysis_psi*.json`, `alldec4_gg_2_2.json`, `avlift_oneup_gg_3_3.json`); design and cost records `attacks/dicke-program/proofs/structured_rank/DESIGN.md`; pending cross-check `attacks/dicke-program/proofs/gamma_3b_data/README.md`.
+`writeup/series/06i_w_products_exact_cells.tex` (Proposition 7); lists and hashes `attacks/dicke-program/proofs/structured_rank/results/` (`orbits_3_3.json`, `orbits_3_4.json`, `orbits_4_4.json`, `analysis_psi*.json`, `alldec4_gg_2_2.json`, `avlift_oneup_gg_3_3.json`); design and cost records `attacks/dicke-program/proofs/structured_rank/DESIGN.md`; the independent enumeration `attacks/dicke-program/proofs/gamma_3b_data/README.md` and its pod record `attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/README.md`.
+
+- 2026-10-03 Independent cross-check complete: the gamma(3,b) chain's item-method enumeration at rank 4 on $g_2\otimes g_3$ (`attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/`, content digest 29930ae532d7b816) agrees exactly as a set with the one-up list `attacks/dicke-program/proofs/structured_rank/results/oneup_gg_2_3.json` (sha256 7394285d29dec952): $11{,}208$ decompositions in each, $483$ orbits, none only in one of them; comparison log `attacks/dicke-program/proofs/structured_rank/results/logs/compare_gg_2_3.log`. The chain's own lifts certify $\chi(g_2\otimes g_4)\ge5$ (lift sha256 243d515e01784570) and $\chi(g_2\otimes g_5)\ge5$ (empty base list, sha256 2ef28b2d175472f0), a second certificate of $\gamma(3,5)=\gamma(3,6)=5$.
 
 ## History
 
 - 2026-10-02 card created from Note 6i of the Dicke series; independent cross-check of the (3,4) list pending (see Description).
+- 2026-10-03 the chain's independent item-method list (11,208 decompositions, 483 orbits) agrees exactly with the one-up list; `cross-check-pending` tag removed, chain record added as a second proof pointer.

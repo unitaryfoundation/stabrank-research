@@ -21,7 +21,7 @@ For fixed $a\ge1$, $b\mapsto\gamma(a,b)$ is nondecreasing and subadditive, so $\
 
 ## Description
 
-Note 6g, Theorem 4. Subadditivity in $b$ is the union of two $K_{a,b}$ patterns; the upper bounds on $\lambda$ are [[S0318]] and [[S0319]]; $\lambda(3)\ge1/2$ from [[S0317]]; the verified cells are [[S0321]] to [[S0324]] (the last three with the pending cross-check caveat). Problem 5 of the note: is $\lambda(a)=a/4$ for some even $a\ge4$?
+Note 6g, Theorem 4. Subadditivity in $b$ is the union of two $K_{a,b}$ patterns; the upper bounds on $\lambda$ are [[S0318]] and [[S0319]]; $\lambda(3)\ge1/2$ from [[S0317]]; the verified cells are [[S0321]] to [[S0324]]. Problem 5 of the note: is $\lambda(a)=a/4$ for some even $a\ge4$?
 
 ## Evidence
 
@@ -30,3 +30,4 @@ Note 6g, Theorem 4. Subadditivity in $b$ is the union of two $K_{a,b}$ patterns;
 ## History
 
 - 2026-10-02 card created from Note 6g of the Dicke series.
+- 2026-10-03 the cross-check caveat on [[S0323]] to [[S0325]] is discharged (two independent enumerations of the (3,4) list agree); Description updated.
