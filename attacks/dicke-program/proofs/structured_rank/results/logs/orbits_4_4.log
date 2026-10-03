@@ -1,0 +1,19 @@
+  (4,4): 16,786,880 states streamed, 169s
+  (4,4): 33,564,096 states streamed, 308s
+  (4,4): 50,816,448 states streamed, 471s
+  (4,4): 67,593,664 states streamed, 741s
+  (4,4): 84,370,880 states streamed, 1048s
+  (4,4): 101,148,096 states streamed, 1379s
+  (4,4): 117,925,312 states streamed, 1710s
+  (4,4): 134,702,528 states streamed, 2067s
+  (4,4): 151,479,744 states streamed, 2389s
+  (4,4): 168,256,960 states streamed, 2704s
+  (4,4): 185,034,176 states streamed, 2941s
+  (4,4): 201,811,392 states streamed, 3194s
+  (4,4): 218,588,608 states streamed, 3432s
+  (4,4): 235,365,824 states streamed, 3667s
+  (4,4): 252,143,040 states streamed, 3907s
+  (4,4): 268,920,256 states streamed, 4156s
+  (4,4): 285,697,472 states streamed, 4395s
+  (4,4): 302,474,688 states streamed, 4640s
+(4,4): |D| = 315,057,600, |S_a x S_b| = 576, orbits = 747,572 (|D|/|G| = 546,975.0), 4837s, sha256 0dfb963027b65613, six-qubit states on (odd,odd) for (3,3): 36720

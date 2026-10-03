@@ -1,8 +1,7 @@
 # Structured rank of W_a (x) W_b: design, counts, costs
 
 Status: 2026-10-01. Private. Companion to `structured_rank.tex` (statements and proofs)
-and `README.md` (code map). Numbers marked TBD depend on runs still pending on the pod
-(the chain's list comparison and the six-qubit timing); see the "Records" section.
+and `README.md` (code map). The one number marked TBD is the six-qubit timing C_3(6); see the "Records" section.
 
 ## 1. Definition and what is proved
 
@@ -210,7 +209,16 @@ Results:
 
 - Complete list of optimal decompositions of psi_{3,4}: 11,208 decompositions, 483 orbits
   under S_3 x S_4 (orbit sizes from 1 to 144). Obtained by the one-up lift from psi_{3,3}
-  (`oneup_gg_2_3.json`, sha256 7394285d29dec952): case A gives 114, case B2 gives 0 (the
+  (`oneup_gg_2_3.json`, sha256 7394285d29dec952), and independently by the chain's item
+  method at excess zero on gg_2_3 (all 1,984 items through 376 representatives, content
+  digest 29930ae532d7b816, `chain_decompositions_gg_2_3.json`, finished 2026-10-03 03:17 UTC
+  after its 19 OOM-killed degenerate items were rerun at about 12 h each). The two lists
+  agree exactly as sets of normalized term sets: 11,208 in common, none only in one of them
+  (`logs/compare_gg_2_3.log`, `oneup.py compare`). Since the two enumerations share only
+  the five-qubit dictionary and the rank-3 enumerator, the completeness caveat below is
+  discharged for the (3,4) list and everything built on it: the (4,4) list, gamma(3,5) =
+  gamma(3,6) = 5, and gamma(4,5) >= 5. The chain's own lifts give the same two
+  certificates for (3,5) and (3,6). Case A gives 114, case B2 gives 0 (the
   only rays in the span of either optimal decomposition of the base are its three terms),
   case B1 gives 11,094 from the 16,080 minimal four-term decompositions of g_2 (x) g_2
   (`alldec4_gg_2_2.json`, sha256 89c0e3c8fd75ef11; 182 representatives, 158 regular and 24
@@ -271,7 +279,7 @@ Results:
   gamma(3,5) = 5; so gamma(3,6) = 5 (Note 6e, Problem 1, settled). No lift to psi_{3,6}
   was needed. Both values rest on the completeness of the one-up list (the trichotomy,
   the all-visible lemma, and AllDec(g_2 x g_2, 4) by the item method at excess one);
-  the chain's independent list is the cross-check, compared by phase 2 when it lands.
+  the chain's independent list, now complete, agrees exactly (see the (3,4) item above).
   Consistency: the conjecture gamma >= ab/4 predicts >= 4 at (3,5) and >= 5 at (3,6);
   monotonicity gamma(4,5) >= gamma(3,5) = 5 agrees with the (4,5) exclusion above.
 
@@ -341,7 +349,7 @@ All records live in `results/` with sha256 fields; logs in `results/logs/`.
 | orbits_3_5.json | Burnside count 612,898 | b669bd9ffc35579f |
 | alldec4_gg_2_2.json | AllDec(g_2 (x) g_2, 4), complete, 16,080 decompositions | 89c0e3c8fd75ef11 |
 | oneup_gg_2_3.json | one-up list of four-term decompositions of g_2 (x) g_3, complete, 11,208 | 7394285d29dec952 |
-| chain_decompositions_gg_2_3.json | the chain's list (copied by phase 2 when it lands) | pending |
+| chain_decompositions_gg_2_3.json | the chain's item-method list, 11,208, identical to the one-up list | digest 29930ae532d7b816 |
 | avlift_oneup_gg_3_3.json | all 39,453 four-term decompositions of g_3 (x) g_3 = optimal decompositions of psi_{4,4} | 3749f9214c3bec7f |
 | avlift_oneup_gg_3_4.json | four-term decompositions of g_3 (x) g_4: none; gamma(4,5) >= 5 | 12cfd0fb9a68ef50 |
 | avlift_oneup_gg_2_4.json | four-term decompositions of g_2 (x) g_4: none; gamma(3,5) = 5, gamma(3,6) = 5 | 6d2f7b8b56a388ef |

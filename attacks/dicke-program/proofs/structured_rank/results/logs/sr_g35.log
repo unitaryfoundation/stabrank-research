@@ -1,0 +1,9 @@
+SR_G35_START 2026-10-02T09:46:36Z
+SR_G35_CONTROLS_EXIT 0 2026-10-02T09:46:37Z
+SR_G35_LIFT24_SHARD0_EXIT 0 2026-10-02T09:56:30Z
+SR_G35_LIFT24_SHARD1_EXIT 0 2026-10-02T09:57:42Z
+SR_G35_LIFT24_EXIT 0 2026-10-02T09:57:42Z
+gg_2_4: merged 2 shards, 3103751650248 lift patterns, 0 decompositions, 1260 s total; written avlift_oneup_gg_2_4.json sha256 6d2f7b8b56a388ef
+CERTIFIED chi(gg_2_4) >= 5 (base sha256 7394285d29dec952, lift sha256 6d2f7b8b56a388ef)
+gamma(3,5) >= 5 certified: the base slice gg_2_4 of gg_2_5 has rank 5, so no four-term decomposition of gg_2_5 exists (Note 5, Lemma 4); gamma(3,6) >= 5
+SR_G35_DONE 2026-10-02T09:57:42Z
