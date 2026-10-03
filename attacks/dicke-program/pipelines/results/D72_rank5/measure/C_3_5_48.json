@@ -1,0 +1,101 @@
+{
+ "stage": "C",
+ "which": "D72",
+ "seed": 3,
+ "part": "5/48",
+ "n_items_stage": 2580532,
+ "n_items_file": 2580532,
+ "sampled": 2,
+ "cover_cap_s": 1500.0,
+ "config_cap_s": 600.0,
+ "first_cap_s": 300.0,
+ "second_cap_s": 300.0,
+ "matched": 1,
+ "refused": 0,
+ "hits": [],
+ "undecided": [
+  {
+   "stage": "C",
+   "cover": [
+    1285,
+    3446,
+    3446,
+    3457,
+    12704
+   ],
+   "hidden": 0,
+   "reason": "CoverTimeout: over the cap",
+   "traceback": [
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/measure5.py\", line 119, in <lambda>",
+    "    signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(b5.CoverTimeout(\"over the cap\")))",
+    "                                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/measure5.py\", line 119, in <genexpr>",
+    "    signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(b5.CoverTimeout(\"over the cap\")))",
+    "batch5.CoverTimeout: over the cap"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "stage": "C",
+   "cover": [
+    26,
+    26,
+    9718,
+    17499,
+    26888
+   ],
+   "hidden": 0,
+   "mode": null,
+   "configs": 1,
+   "matcher_used": "slice",
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 0.267,
+   "runs": [
+    {
+     "solutions": "0",
+     "hits": 0,
+     "kappa": 0
+    }
+   ],
+   "index": 111224,
+   "note": "2,1,1,1"
+  },
+  {
+   "stage": "C",
+   "cover": [
+    1285,
+    3446,
+    3446,
+    3457,
+    12704
+   ],
+   "hidden": 0,
+   "mode": null,
+   "configs": 0,
+   "matcher_used": null,
+   "fallbacks": [
+    "slice: CoverTimeout: over the cap"
+   ],
+   "hits": 0,
+   "seconds": 1500.0575950145721,
+   "runs": [],
+   "index": 1510005,
+   "note": "2,1,1,1"
+  }
+ ],
+ "matcher_used": {
+  "slice": 1
+ },
+ "hit_count": 0,
+ "decompositions": 0,
+ "summary": {
+  "mean_s": 750.1622975072861,
+  "median_s": 750.1622975072861,
+  "max_s": 1500.0575950145721,
+  "undecided": 1,
+  "projected_cpu_h": 537727.1705308533,
+  "seconds": 1555.4051201343536
+ }
+}

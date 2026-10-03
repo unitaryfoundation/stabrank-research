@@ -135,6 +135,12 @@ def main(argv):
             t5 = [pt[i] for i in keep]
             c5 = [c[i] for i in keep]
             target = sum(ci * ti for ci, ti in zip(c5, t5))
+            # the matchers work over Z[i] modulo two primes: the control is valid only when the
+            # removed term's coefficient leaves a Gaussian-integer target (the witness has
+            # coefficients in Q(sqrt 2); three of its six terms qualify)
+            if np.max(np.abs(target - np.rint(target.real) - 1j * np.rint(target.imag))) > 1e-9:
+                summary.setdefault("irrational", []).append(("SKIP", 0.0))
+                continue
             cls, cover, flats, ghost, ss = classify(E, HM, t5, c5)
             if a.only and cls != a.only:
                 continue

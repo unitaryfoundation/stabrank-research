@@ -491,9 +491,11 @@ def _dense_exact(popts, d0v, Kv, prhs, sides, rng, max_cand, p=P1):
                 for row in combo_rows[t0:t0 + 500_000][keep]:
                     out.append(tuple(int(v) for v in row))
         else:
+            # three or more parameters (the (3, 2) and (4, 1) multisets through the hidden leg):
+            # no exact prefilter here; Family.restrict decides every candidate, under a wider cap
             for row in combo_rows:
                 out.append(tuple(int(v) for v in row))
-        if len(out) > max_cand:
+        if len(out) > (max_cand if k <= 2 else 10 * max_cand):
             raise AssertionError(f"{len(out)} slice candidates: structural degeneracy of the family")
     return out
 

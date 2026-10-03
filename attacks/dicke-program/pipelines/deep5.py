@@ -136,9 +136,12 @@ def configs_for(stage, mode, flats_table):
             out = [c for c in out if c["flats"][0] == c["flats"][1]]
         return out
     if stage == "P3":
-        return [{"flats": [], "ghost": e["flats"], "orbit": e["orbit"]} for e in flats_table["P3"]]
+        # two copies on the flat {000} are the same point term: a dependent term set, not a decomposition
+        return [{"flats": [], "ghost": e["flats"], "orbit": e["orbit"]} for e in flats_table["P3"]
+                if sum(1 for f in e["flats"] if f == [0]) < 2]
     if stage == "H2":
         return [{"flats": e["flats"], "ghost": None, "orbit": e["orbit"]} for e in flats_table["H2"]]
     if stage == "P2":
-        return [{"flats": [], "ghost": e["flats"], "orbit": e["orbit"]} for e in flats_table["P2"]]
+        return [{"flats": [], "ghost": e["flats"], "orbit": e["orbit"]} for e in flats_table["P2"]
+                if sum(1 for f in e["flats"] if f == [0]) < 2]
     raise ValueError(stage)
