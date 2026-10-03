@@ -362,3 +362,84 @@ All records live in `results/` with sha256 fields; logs in `results/logs/`.
 | analysis_psi34.json | orbits, dimensions, separability drops of the (3,4) list | 83ae8488e970a90b |
 | analysis_psi44.json | the same for the (4,4) list, 597 orbits | e916ffceb34087b2 |
 | time_rank3_6q_gg_3_3_0.json | C_3(6) = 1,267 s on one six-qubit projection | timing only |
+
+## 7. Rank-5 campaign on Perlmutter (2026-10-03, in progress)
+
+Targets: the rank-5 decision at (4,5) (gamma(4,5) in {5, 6}) and the rank-5 exclusions at
+(3,7), (3,8), (4,6). All four reduce to the complete list of five-term decompositions of
+gg_2_4 = g_2 (x) g_4 (the optimal decompositions of psi_{3,5}): (3,7) by two all-visible
+lifts (gg_2_4 -> gg_2_5 -> gg_2_6, both rank 5 along the slice since gamma(3,5) =
+gamma(3,6) = 5 and gamma(3,7) >= 5), (3,8) by one more lift or by restriction if (3,7) is
+excluded, (4,5) by the all-visible lift gg_2_4 -> gg_3_4 along a qubit of the g_3 factor
+(gamma(4,5) >= 5), and (4,6) by restriction if gamma(4,5) = 6, else by the lift of the
+(4,5) list. The list at gg_2_4 is the one-up from the 11,208 at gg_2_3 (rank 4 -> 5): case
+(A), one invisible term over the 11,208 bases (129^4 residual-ray tests each); case (B2),
+a fifth base ray in the span of a base decomposition; case (B1), the lift of the complete
+list AllDec(gg_2_3, 5) of minimal five-term decompositions of gg_2_3.
+
+### 7.1 The slice engine (`slicedec.py`) and what it can and cannot do
+
+`slicedec.py` is a general enumerator AllDec(phi, k) (all decompositions into k independent
+stabilizer rays with nonzero coefficients) by slicing along the top qubit, with the base
+configurations U = U_0 u E u W (U_0 an independent decomposition of the base slice, E new
+directions, W further rays in the span), exact Gaussian-integer arithmetic throughout, hash
+joins on exact keys, Lemma 7 for one free parameter, and the two unwritten primitives: P1
+(one parameter, residual of rank two, pinned by Lemma 6 and Lemma 7 at some projection) and
+P2 (two parameters, residual a ray, the intersection points of the constraint lines). Its
+self-test (`selftest`) passes: exact ray test against the dictionary on 3, 4, 5 qubits,
+the lift-difference lemma on 300 random lift pairs, Lemma 7, P2 and P1 on planted rows.
+
+Lift-difference lemma (new, used for repeats). If v, v' are two lifts of the same state u
+(v, v' in {0} u {mu P u}), then v' - v is zero or a stabilizer ray: v' - v = mu P (R - 1) u
+with R = conj(mu) mu' P P' a phased Pauli, and (R - 1) u is 0 or a multiple of u (R in
++-Lag), -2 Pi^{-+}_Q u (R = +-Q Hermitian), or the Clifford image -(1 -+ iQ) u (R = +-iQ).
+Hence two visible terms with the same base ray merge into one visible term plus an
+invisible term; all repeats reduce to repeat-free configurations with more invisible
+terms, and the inverse operations U1 (un-merge onto a visible ray) and U2 (un-merge onto a
+new ray with two lifts of opposite coefficients) generate them back. The same lemma holds
+for two elements of a fiber T(w, Q, eps) (two Pauli translates of w), so it applies to the
+item method as well, where proportional survivor projections play the role of repeats and
+killed terms the role of invisible terms.
+
+Three-qubit bottom, the quotient method. On three qubits the slice recursion is useless
+(a two-qubit base of dimension four contains every ray in its span), so AllDec(phi, k) on
+<= 3 qubits is computed directly: for every (k-2)-subset S of the 1,080 rays with
+S u {phi} independent, the two remaining rays t, t' of a decomposition satisfy
+c t + c' t' in W = span(S, phi), i.e. their images in the quotient C^8 / W are
+proportional, so they lie in one projective class modulo W; the pairs within a class are
+candidates, confirmed by an exact solve over Q(i). The linear algebra per subset runs in
+the field Z[i]/(p), p = 536870879 (3 mod 4, below 2^29), where proportionality over Q(i)
+implies proportionality modulo p (no pair is missed) and, by the Hadamard bound on the
+5 x 5 Gaussian-integer minors (below 56 < p), nonzero coefficients and independence are
+preserved; each k-set is produced once, from its k - 2 smallest indices. Cross-checks: the
+quotient method reproduces the rank-2 and rank-3 enumerations on g_2 (x) g_1 (6 and 3,720),
+on the all-ones state |+++> (46 and 2,448 decompositions of a stabilizer state), and on a
+random vector (1,944). Cost: 0.20 ms per triple on the laptop at k = 5 (2.1e8 triples,
+11.6 CPU-h; a first version with Fractions elimination per subset took 1 ms per triple and
+the 30-minute debug probe timed out).
+
+Measured counts, and the consequence. AllDec(g_2 (x) g_1, 4) = 2,750,436 (three qubits,
+excess 2; quotient method, 1,742 s on the laptop, `slicedec_gg_2_1_k4.json` + `.npz`,
+sha256 af21e32b028ea2a4). Minimal non-optimal decompositions proliferate with the excess:
+16,080 at (g_2 (x) g_2, 4) (excess 1, four qubits), 2.75e6 at (g_2 (x) g_1, 4) (excess 2,
+three qubits). The slice route to AllDec(gg_2_3, 5) needs, in its all-visible sub-case,
+AllDec(gg_2_2, 5) (excess 2 on four qubits), whose own sub-cases need AllDec(gg_2_1, 5)
+and the 2.75e6 four-term bases of gg_2_1 each with 33^4 to 33^5 lift patterns: far beyond
+any budget. The slice engine is therefore used only where the base has excess <= 1: the
+top level gg_2_3 -> gg_2_4 (cases A, B2, U1, U2) and the all-visible lifts. The minimal
+five-term list AllDec(gg_2_3, 5) (excess 1 on five qubits) needs the item method, which
+keeps the excess at one except at the items whose projection drops the rank by two or
+more; `itemdiag.py` measures that structure (exact classes of the 1,984 items of gg_2_3,
+the classes of their 1,984 sub-items each, and the Lagrangian coverage scan: an item class
+B can be skipped if no stabilizer state has all its X-nonzero Lagrangian items in B,
+since every decomposition is listed at every Lagrangian item of every non-basis term).
+
+### 7.2 Perlmutter log (node-hours charged in brackets)
+
+| job | what | result |
+|-----|------|--------|
+| 59273275 sd-wprod-probe-k4-22 | superseded recursion | cancelled before start [0] |
+| 59273819 sd-wprod-probe-q5-21 | AllDec(gg_2_1, 5), Fractions quotient | timed out at 30 min, no output [0.5] |
+| 59278176 sd-wprod-probe-q5-21b | AllDec(gg_2_1, 5), finite-field quotient, 128 workers | pending at the time of writing |
+| 59279948 sd-wprod-val-k4-22 | AllDec(gg_2_2, 4) by the slice engine vs the 16,080 | pending |
+| 59279949 sd-wprod-diag-23 | item classes and coverage scan of gg_2_3 | pending |
