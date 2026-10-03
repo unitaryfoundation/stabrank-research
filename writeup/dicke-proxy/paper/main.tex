@@ -919,14 +919,20 @@ latter two by an exhaustive exact computation with no floating-point
 step, confirmed by two earlier runs; hence $\gamma(a, b) \geq 4$ for
 all $a \geq 3$, $b \geq 4$. Moreover $\psi_{3,3}$ has exactly two
 decompositions with three terms, the two forms of~\eqref{eq:block33}.
+\item $\gamma(3, 5) = \gamma(3, 6) = 5$ and $5 \leq \gamma(4, 5) \leq
+6$, the lower bounds by an exhaustive exact computation over the
+complete lists of optimal decompositions at $(3, 4)$ and $(4, 4)$;
+hence $\gamma(a, b) \geq 5$ for all $a \geq 3$, $b \geq 5$.
 \end{enumerate}
 \end{theorem}
 
 The lower bound in~\eqref{eq:twosided-gamma} is additive in $a$ and $b$
 and the upper bound multiplicative; the lower bound is attained at $(1,
-b)$, $(2, b)$, and $(3, 3)$ and not at $(3, 4)$ and $(4, 4)$, where the
-product bound is the truth, and which of the two behaviors $\gamma(a,
-b)$ follows asymptotically is Problem~\ref{prob:gamma}.
+b)$, $(2, b)$, and $(3, 3)$, is strict by one at $(3, 4)$ and $(4, 4)$,
+where the product bound is the truth, and is strict by one at $(3, 5)$,
+$(3, 6)$, and $(4, 5)$, where at the first two cells the value also
+falls short of the product bound by one. Which of the two behaviors
+$\gamma(a, b)$ follows asymptotically is Problem~\ref{prob:gamma}.
 Table~\ref{tab:data} records the state of every cell with $a + b \leq
 12$ and two larger cells. Proved in Appendix~\ref{app:second}.
 
@@ -940,13 +946,13 @@ $(a,b)$ & $ab$ & lower & upper & ratio \\
 $(2,b)$ & $2b$ & $\ceil{b/2}$, exact & $\ceil{b/2}$, exact & $\to 1/4$ \\
 $(3,3)$ & $9$ & $3$, exact & $3$, exact & $0.333$ \\
 $(3,4)$ & $12$ & $4$, exact certificate & $4$, product & $0.333$ \\
-$(3,5)$ & $15$ & $4$, Theorem~\ref{thm:wproduct} & $5$, restriction of $(3,6)$ & $0.333$ \\
-$(3,6)$ & $18$ & $4$, Theorem~\ref{thm:wproduct} & $5$, block; verified & $0.278$ \\
+$(3,5)$ & $15$ & $5$, exact & $5$, restriction of $(3,6)$ & $0.333$ \\
+$(3,6)$ & $18$ & $5$, exact & $5$, block; verified & $0.278$ \\
 $(3,7)$ & $21$ & $5$, Theorem~\ref{thm:wproduct} & $7$, $\gamma(3,6) + \gamma(3,1)$ & $0.333$ \\
 $(3,8)$ & $24$ & $5$, Theorem~\ref{thm:wproduct} & $7$, $\gamma(3,6) + \gamma(3,2)$ & $0.292$ \\
 $(4,4)$ & $16$ & $4$, exact certificate & $4$, product; verified & $0.250$ \\
-$(4,5)$ & $20$ & $4$, Theorem~\ref{thm:wproduct} & $6$, product & $0.300$ \\
-$(4,6)$ & $24$ & $4$, Theorem~\ref{thm:wproduct} & $6$, product; verified & $0.250$ \\
+$(4,5)$ & $20$ & $5$, exact computation & $6$, product & $0.300$ \\
+$(4,6)$ & $24$ & $5$, monotonicity & $6$, product; verified & $0.250$ \\
 $(5,5)$ & $25$ & $5$, Theorem~\ref{thm:wproduct} & $7$, Theorem~\ref{thm:wprod-more}; verified & $0.280$ \\
 $(5,6)$ & $30$ & $5$, Theorem~\ref{thm:wproduct} & $9$, product & $0.300$ \\
 $(5,7)$ & $35$ & $6$, Theorem~\ref{thm:wproduct} & $10$, $\gamma(5,5) + \gamma(5,2)$ & $0.286$ \\
@@ -961,10 +967,13 @@ product bound $\ceil{a/2}\ceil{b/2}$, Theorem~\ref{thm:wprod-more}
 (block, and the cell $(5,5)$), restriction to a larger cell, or
 subadditivity from smaller cells; entries marked verified are
 decompositions found by an annealing search and re-verified in exact
-arithmetic. Lower bounds are the additive bound~\eqref{eq:twosided-gamma}
-or, where marked exact, Theorem~\ref{thm:wproduct}, item 3; the exact
+arithmetic. Lower bounds are the additive
+bound~\eqref{eq:twosided-gamma}, monotonicity from a smaller cell, or,
+where marked exact, Theorem~\ref{thm:wproduct}, items 3 and 4; the exact
 values at $(3,4)$ and $(4,4)$ rest on an exact rank-$3$ exclusion with
-no floating-point step, confirmed by two earlier runs.}
+no floating-point step, confirmed by two earlier runs, and those at
+$(3,5)$, $(3,6)$, and $(4,5)$ on exhaustive exact lifts of the complete
+lists of optimal decompositions at $(3,4)$ and $(4,4)$.}
 \label{tab:data}
 \end{table}
 
@@ -1313,20 +1322,21 @@ and for $a = 3^j$ and $b = t\, 3^j$ with $j \geq 0$ and $t \geq 1$,
     \lambda(3^j) \leq \frac{3^j}{4} + \frac{3}{4}\, 3^{-j}.
 \end{equation}
 The inequality $\gamma(a, b) \geq ab/4$ holds at every cell with
-$\min(a, b) \leq 2$ and at $(3,3)$, $(3,4)$, $(3,5)$, and $(4,4)$, which
-are all the cells with $ab \leq 17$. At $(3,6)$ the bounds are $4 \leq
-\gamma(3,6) \leq 5$ against $ab/4 = 9/2$, and at $(4,5)$ they are $4
-\leq \gamma(4,5) \leq 6$ against $5$. If $\gamma(3,6) = 4$ then $c^{**}
-\leq 2/9$, and if $\gamma(4,5) = 4$ then $c^{**} \leq 1/5$; the value
-$\gamma(3,6) = 5$ is consistent with $c^{**} = 1/4$.
+$\min(a, b) \leq 2$ and at $(3,3)$, $(3,4)$, $(3,5)$, $(3,6)$, $(4,4)$,
+and $(4,5)$, which are all the cells with $ab \leq 20$. The smallest
+cells at which it is open are $(3,7)$, where $5 \leq \gamma(3,7) \leq
+7$ against $ab/4 = 21/4$, and $(3,8)$ and $(4,6)$, where $5 \leq
+\gamma(3,8) \leq 7$ and $5 \leq \gamma(4,6) \leq 6$ against $6$. If
+$\gamma(3,7) = 5$ then $c^{**} \leq 5/21$, and if $\gamma(3,8) = 5$ or
+$\gamma(4,6) = 5$ then $c^{**} \leq 5/24$.
 \end{enumerate}
 \end{theorem}
 
 The excess $\gamma(a, b) - ab/4$ is at most $3b/(4a)$ along the cells
 $(3^j, t\, 3^j)$ by~\eqref{eq:threepower}, while at $a = 1$ it is $b/4
 + O(1)$. Item 1 at $(3, 6)$ gives $\gamma(3, 6) \leq 4 + \gamma(1, 2) =
-5$, against the product bound $6$. Proved in
-Appendix~\ref{app:second}.
+5$, the exact value of Theorem~\ref{thm:wproduct}, item 4, against the
+product bound $6$. Proved in Appendix~\ref{app:second}.
 
 \paragraph{Clifford symmetries and optimal decompositions.}
 The Pauli symmetries of a target constrain each term of an optimal
@@ -1536,17 +1546,18 @@ Section~\ref{sec:second} this is equivalent to $\gamma(m, m) =
 Known (Theorems~\ref{thm:wproduct} and~\ref{thm:wprod-more}):
 $2\ceil{m/2} - 1 \leq \gamma(m, m) \leq \ceil{m/2}^2$,
 $\gamma(3^j, 3^j) \leq (9^j + 3)/4$, $\gamma(5,5) \leq 7$, $\gamma(3,3)
-= 3$, and $\gamma(3,4) = \gamma(4,4) = 4$; the first open cells are
-$\gamma(3,5), \gamma(3,6) \in \{4, 5\}$, where by the
-reduction~\eqref{eq:reduce} a rank-$4$ exclusion of the six-qubit vector
-$g_2 \otimes g_4$ would give $\gamma(3,5) = 5$ and, by monotonicity,
-$\gamma(3,6) = 5$, and otherwise $\gamma(3,6)$ remains a seven-qubit
-question. By Theorem~\ref{thm:wprod-more} the cell $(3,6)$ decides
-whether Conjecture~\ref{conj:quarter} survives its first test:
-$\gamma(3,6) = 4$ gives $c^{**} \leq 2/9$, and $\gamma(3,6) = 5$ is
-consistent with $c^{**} = 1/4$. Is $\gamma(3,6) = 4$? Determine the
-slope $\lambda(4) \in [1/2, 1]$; $\gamma(4,5) = 4$ would give
-$\lambda(4) \leq 4/5$ and $c^{**} \leq 1/5$. Is $\lambda(a) = a/4$ for
+= 3$, $\gamma(3,4) = \gamma(4,4) = 4$, $\gamma(3,5) = \gamma(3,6) = 5$,
+and $\gamma(4,5) \in \{5, 6\}$. Is $\gamma(4,5) = 5$ or $6$? By the
+reduction~\eqref{eq:reduce} this is a rank-$5$ question about the
+seven-qubit vector $g_3 \otimes g_4$, and a rank-$5$ exclusion would
+give $\gamma(4,5) = 6$ and, by monotonicity, $\gamma(5,5) \geq 6$
+against the upper bound $7$. Beyond $(4,5)$ the smallest open cells are
+$(3,7)$, $(3,8)$, and $(4,6)$, where the lower bound $5$ stands against
+$7$, $7$, and $6$; by Theorem~\ref{thm:wprod-more} each of them can
+refute Conjecture~\ref{conj:quarter}, since $\gamma(3,7) = 5$ gives
+$c^{**} \leq 5/21$ and $\gamma(3,8) = 5$ or $\gamma(4,6) = 5$ gives
+$c^{**} \leq 5/24$. Determine the slope $\lambda(4) \in [1/2, 1]$. Is
+$\lambda(a) = a/4$ for
 some even $a \geq 4$? Is $\gamma(a, b) < ab/4$ for some $a, b$? Is
 there a graph $G$ with $\chi(G)/(2\abs{E(G)}) < 3/32$? More generally,
 by the product inequality of Theorem~\ref{thm:layerconst} the set of
@@ -1573,9 +1584,9 @@ $\gamma(a, b) \geq ab/4$ for all $a, b \geq 1$, with equality at $(2k,
 
 The conjecture is the statement $\lambda(a) \geq a/4$ for every $a$
 (Theorem~\ref{thm:wprod-more}), which holds for $a \leq 2$, and it holds
-at every cell with $ab \leq 17$; the first cell whose value decides it
-is $(3,6)$, where $\gamma(3,6) = 4$ would refute it
-(Problem~\ref{prob:gamma}). It is consistent with every entry of
+at every cell with $ab \leq 20$; the first cells whose values can refute
+it are $(3,7)$, $(3,8)$, and $(4,6)$, at each of which the lower bound
+$5$ would do so (Problem~\ref{prob:gamma}). It is consistent with every entry of
 Table~\ref{tab:data}, and every construction available has asymptotic
 ratio $1/4$; it would give $\chi(\dk{n}{2}) = \Theta(n^2)$ with $1/16
 \leq c^{*} \leq 3/32$. \todo{Labib's input on the two-copy $W$
@@ -4729,8 +4740,9 @@ The identity is the $3 + 2$ analogue of the block recursion: the $3
 \times 3$ block costs two terms, the $3 \times 2$ and $2 \times 3$ blocks
 one each, and the $2 \times 2$ block together with all the junk costs
 three, against nine for the pairing. The exact values in
-Table~\ref{tab:data} beyond $(2, b)$ are $\gamma(3, 3) = 3$ and
-$\gamma(3, 4) = \gamma(4, 4) = 4$, proved below.
+Table~\ref{tab:data} beyond $(2, b)$ are $\gamma(3, 3) = 3$, $\gamma(3,
+4) = \gamma(4, 4) = 4$, and $\gamma(3, 5) = \gamma(3, 6) = 5$, proved
+below.
 
 \subsection{The symmetry lemma and the additive bound}
 
@@ -4994,17 +5006,18 @@ bound on $\lambda(3^j)$.
 
 The cells. For $\min(a, b) \leq 2$, $\gamma(a, b) = \ceil{\max(a, b)/2}
 \geq \max(a, b)/2 \geq ab/4$. The exact values $\gamma(3,3) = 3$,
-$\gamma(3,4) = 4$, $\gamma(4,4) = 4$ and the lower bound $\gamma(3,5)
-\geq 4$ of Theorem~\ref{thm:wproduct}, item~3, exceed $9/4$, $3$, $4$,
-and $15/4$. These are all the cells with $a, b \geq 3$ and $ab \leq
-17$. At $(3,6)$ and $(4,5)$ the lower bound $4$ is the additive
-bound~\eqref{eq:twosided-gamma}, and the upper bounds $5$ and $6$ are
-item 1 and the product bound. Finally
-$\lambda(3) \leq \gamma(3, 6)/6$ and $\lambda(4) \leq \gamma(4, 5)/5$,
-so $\gamma(3,6) = 4$ gives $c^{**} \leq \lambda(3)/3 \leq 2/9$, and
-$\gamma(4,5) = 4$ gives $c^{**} \leq 1/5$; and $\gamma(3,6) = 5$ is
-consistent with $\gamma(a, b) \geq ab/4$ at every cell since $5 \geq
-9/2$.
+$\gamma(3,4) = 4$, $\gamma(4,4) = 4$, $\gamma(3,5) = 5$, and
+$\gamma(3,6) = 5$ and the lower bound $\gamma(4,5) \geq 5$ of
+Theorem~\ref{thm:wproduct}, items~3 and~4, are at least $9/4$, $3$,
+$4$, $15/4$, $9/2$, and $5$. These are all the cells with $a, b \geq 3$
+and $ab \leq 20$. At $(3,7)$, $(3,8)$, and $(4,6)$ the lower bound $5$
+is monotonicity from $(3,6)$ and $(4,5)$, and the upper bounds $7$,
+$7$, and $6$ are the subadditive bounds $\gamma(3,6) + \gamma(3,1)$ and
+$\gamma(3,6) + \gamma(3,2)$ and the product bound. Finally $\lambda(3)
+\leq \gamma(3, 7)/7$, $\lambda(3) \leq \gamma(3, 8)/8$, and $\lambda(4)
+\leq \gamma(4, 6)/6$, so $\gamma(3,7) = 5$ gives $c^{**} \leq
+\lambda(3)/3 \leq 5/21$, and $\gamma(3,8) = 5$ or $\gamma(4,6) = 5$
+gives $c^{**} \leq 5/24$.
 \end{proof}
 
 \subsection{The value \texorpdfstring{$\gamma(3,4) = 4$}{gamma(3,4) = 4}}
@@ -5187,7 +5200,7 @@ $\alpha$ in the candidate set or makes every value outside it work:
 step (iii).
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:wproduct}, items 2 and 3]
+\begin{proof}[Proof of Theorem~\ref{thm:wproduct}, items 2 to 4]
 The lower bound of item 2, in both its unweighted and weighted forms, is
 item 1 with $k = 2$, and $\ceil{a/2} + \ceil{b/2} \geq \ceil{(a +
 b)/2}$; the upper bound is Proposition~\ref{prop:gamma-small}. For
@@ -5226,6 +5239,78 @@ decompositions, whose exact lift also found none. Finally $\gamma(4,4)
 \gamma(3,4) = 4$ by restricting one coordinate of $L$ to $0$,
 $\gamma(4,4) \leq 4$ is the product bound, and monotonicity in each
 argument gives $\gamma(a,b) \geq 4$ for $a \geq 3$, $b \geq 4$.
+
+Item 4, the upper bounds. The bound $\gamma(3,6) \leq 5$ is
+Theorem~\ref{thm:wprod-more}, item 1, and is also attained by a stored
+five-term decomposition of $\psi_{3,6}$ found by an annealing search and
+re-verified in exact arithmetic; $\gamma(3,5) \leq \gamma(3,6)$ by
+restricting one coordinate of $R$ to $0$; and $\gamma(4,5) \leq 6$ is
+the product bound.
+
+Item 4, the lower bounds. These are exhaustive exact computations on
+$g_{a-1} \otimes g_{b-1}$, by~\eqref{eq:reduce}, organized by
+Lemma~\ref{lem:slice}. In the notation of that lemma a decomposition
+$t = \sum_j c_j s_j$ is sliced along one qubit, $t = \ket{0} \otimes a
++ \ket{1} \otimes b$ and $s_j = \ket{0} \otimes u_j + \ket{1} \otimes
+v_j$, and a term is visible at the slice when $u_j \neq 0$. Since
+$\gamma(3,4) = 4$, a four-term decomposition of $g_2 \otimes g_4$,
+sliced along a qubit of the second factor, would have all four terms
+visible and restrict to an optimal decomposition $\{u_j\}$ of $g_2
+\otimes g_3$ with the same coefficients (item~4 of the lemma), each
+$v_j$ being $0$ or one of the $128$ vectors $\mu P u_j$ of item~2, so it
+would be one of the $129^4$ lifts of a member of the complete list of
+optimal decompositions of $g_2 \otimes g_3$. Likewise, since
+$\gamma(4,4) = 4$, a four-term decomposition of $g_3 \otimes g_4$ would
+be one of the $257^4$ lifts of an optimal decomposition of $g_3 \otimes
+g_3$.
+
+The complete list at $(3,4)$, $11\,208$ optimal decompositions of $g_2
+\otimes g_3$ forming $483$ orbits under the qubit permutations $S_3
+\times S_4$, was obtained by two independent enumerations that agree
+exactly as sets of term sets. The first slices a four-term
+decomposition of $g_2 \otimes g_3$ along a qubit of the second factor
+and classifies its restriction to $g_2 \otimes g_2$ by the number of
+visible terms and the rank of their span: three visible terms give one
+of the two optimal decompositions of item 3, and four visible terms
+spanning four dimensions give a minimal four-term decomposition of $g_2
+\otimes g_2$, of which there are $16\,080$, enumerated by the
+projection search of Proposition~\ref{prop:search} run at rank $4$;
+every base is then lifted through all patterns of
+Lemma~\ref{lem:slice}. The second is the projection search of
+Proposition~\ref{prop:search} run at rank $4$ directly on $g_2 \otimes
+g_3$, which shares no step with the first beyond the five-qubit
+dictionary and the rank-$3$ enumerator. The complete list at $(4,4)$,
+$39\,453$ optimal decompositions of $g_3 \otimes g_3$ forming $597$
+orbits under $S_4 \times S_4$, is the lift of the $(3,4)$ list along a
+qubit of the first factor, every solution of the slice equation being a
+decomposition by item~3 of the lemma; and $\psi_{3,3}$ has exactly $2$
+optimal decompositions, by item 3.
+
+In every lift the slice equation $\sum_j c_j v_j = b$ was solved over
+all patterns by meeting in the middle: after scaling by the common
+denominator of the coefficients, the partial sums over the first two
+terms and the differences between $b$ and the partial sums over the
+last two are Gaussian-integer vectors, matched by exact hashing, so
+that no decision involves a floating-point operation. At $(3,5)$ the
+$11\,208 \times 129^4$ patterns and at $(4,5)$ the $39\,453 \times
+257^4$ patterns yield no solution. Hence $\chi(g_2 \otimes g_4) \geq
+5$ and $\chi(g_3 \otimes g_4) \geq 5$, that is, $\gamma(3,5) \geq 5$
+and $\gamma(4,5) \geq 5$; $\gamma(3,6) \geq \gamma(3,5)$ by
+restriction, and monotonicity in each argument gives $\gamma(a,b) \geq
+5$ for $a \geq 3$, $b \geq 5$. Controls: planted four-term
+decompositions on five qubits with one term invisible at the slice are
+recovered by the classification; the stored optimal decomposition of
+$\psi_{4,4}$ is recovered among the lifts of its restriction; planted
+lifts at $(3,5)$ and $(4,5)$ are recovered; each list is closed under
+the Clifford symmetries of its target and under complex conjugation;
+and every member of every list was re-verified independently of the
+code that produced it (stabilizer terms by the direct test, the
+identity over $\Qi$, linear independence). The lifts of the second
+enumeration's list to $g_2 \otimes g_4$ and to $g_2 \otimes g_5$
+certify $\gamma(3,5) \geq 5$ and $\gamma(3,6) \geq 5$ a second time.
+The lists, the lift records with their digests, and the comparison of
+the two enumerations are stored with the project's computational
+records.
 \end{proof}
 
 Controls of the computation: the search reports $\chi \leq 2$ for $g_3
@@ -5236,9 +5321,10 @@ random vectors built as combinations of two or three random four- and
 five-qubit stabilizer states with canceling coefficients it found a
 decomposition every time. The additive bound is the exact limit of the
 one-term-per-projection mechanism on this family: it is attained at
-$(1,b)$, $(2,b)$, and $(3,3)$ and strict by one at $(3,4)$ and $(4,4)$,
-where the product bound is the truth. The values $\gamma(4,4) = 4 =
-16/4$ and $\gamma(3,3) = 3 \geq 9/4$ are consistent with
+$(1,b)$, $(2,b)$, and $(3,3)$ and strict by one at $(3,4)$, $(4,4)$,
+$(3,5)$, $(3,6)$, and $(4,5)$. The values $\gamma(4,4) = 4 = 16/4$,
+$\gamma(3,3) = 3 \geq 9/4$, $\gamma(3,5) = 5 \geq 15/4$, $\gamma(3,6) =
+5 \geq 9/2$, and $\gamma(4,5) \geq 5 = 20/4$ are consistent with
 Conjecture~\ref{conj:quarter}.
 
 \subsection{Layer restrictions and blind bidegrees}
