@@ -257,8 +257,8 @@ Haar-random states~\cite{mehraban2024quadratic}. Its application to a
 Dicke layer, with an exact preparation whose garbage needs no
 uncomputation, is new.
 
-The transfer makes every fixed weight a proxy for the magic state, and
-at a fixed weight the rank problem has a finite form. The limit $c^{*}_k$
+The transfer makes every fixed layer a proxy for the magic state, and
+at a fixed layer the rank problem has a finite form. The limit $c^{*}_k$
 of $\chi(\dk{n}{k})/\binom{n}{k}$ exists for every $k$ and is the infimum
 of $\chi(\hyp)/\abs{E(\hyp)}$ over finite $k$-uniform hypergraphs
 $\hyp$ with edge set $E(\hyp)$, where $\chi(\hyp)$ is the rank of the
@@ -635,7 +635,7 @@ subsection are proved in Appendix~\ref{app:spanning}.
 
 The results of this subsection define the constant $c^{*}_k$ that
 every fixed-weight question is about, the limit of $\chi(\dk{n}{k})$
-divided by $\binom{n}{k}$, and show that the rank at every weight is
+divided by $\binom{n}{k}$, and show that the rank at every layer is
 $(c^{*}_k + o(1)) \binom{n}{k}$; through Theorem~\ref{thm:transfer},
 $c^{*}_k > 0$ at any $k \geq 3$ is a superquadratic lower bound for the
 magic state.
@@ -733,7 +733,7 @@ proved in Appendix~\ref{app:lower}.
 
 This subsection proves the one layer constant known to be positive,
 $c^{*}_1 = 1/2$, that is, the exact rank of the $W$ states, together
-with the linear lower bound at every weight that follows from it.
+with the linear lower bound at every layer that follows from it.
 
 \begin{theorem}
 \label{thm:W}
@@ -2146,17 +2146,19 @@ Let $D = 2^n$, and let $\Pi^{(3)}$ be the projector onto the symmetric
 subspace of $(\complex^D)^{\otimes 3}$, of dimension $D_3 =
 \binom{D+2}{3}$, namely $\Pi^{(3)} = \frac{1}{6} \sum_{\sigma \in S_3}
 W_\sigma$ with $W_\sigma$ permuting the three factors. The stabilizer
-states form a complex projective $3$-design, that is,
+states form a complex projective $3$-design, a theorem proved
+independently in~\cite{kueng2015qubit, webb2016clifford,
+zhu2017multiqubit}: with $\Stab_n$ the set of $N_n$ unit
+representatives of Appendix~\ref{app:conventions} and $N_n$ the count
+in Equation~\eqref{eq:count},
 \begin{equation}
     \label{eq:design}
     \sum_{s \in \Stab_n} \bigl( \ketbra{s}{s} \bigr)^{\otimes 3} =
     \frac{N_n}{D_3}\, \Pi^{(3)},
 \end{equation}
-where the sum runs over one unit vector per ray, $N_n$ is the count in
-Equation~\eqref{eq:count}, and the normalization is fixed by the trace
-of both sides; this is the theorem proved independently
-in~\cite{kueng2015qubit, webb2016clifford, zhu2017multiqubit}, and
-Equation~\eqref{eq:design} is the only form in which it is used.
+the normalization being fixed by the trace of both sides.
+Equation~\eqref{eq:design} is the only form in which the theorem is
+used.
 
 \begin{lemma}
 \label{lem:moments}
@@ -3783,11 +3785,11 @@ zero because $v \neq 0$.
 \item If $\Pi$ annihilates $t_2$ (or, symmetrically, $t_3$), then $v =
     c_3 \Pi t_3$ is a stabilizer state, $b' = c_3 t_3 \in \op{Fib}(v, Q,
     \epsilon)$, and $\psi - b' = c_1 t_1 + c_2 t_2$ has rank at most
-    $2$; this decomposition is found in step (i).
+    $2$. This decomposition is found in step (i).
 \item If $\Pi t_2$ and $\Pi t_3$ are nonzero and linearly independent,
     then $(c_2 \Pi t_2, c_3 \Pi t_3)$ is returned by $\op{Two}(v)$, $a =
     c_2 t_2$ and $b = c_3 t_3$ lie in the corresponding fibers, and
-    $\psi - a - b = c_1 t_1$; this decomposition is found in step (ii).
+    $\psi - a - b = c_1 t_1$. This decomposition is found in step (ii).
 \item If $\Pi t_2 = \lambda \Pi t_3$ with $\lambda \neq 0$, then $v =
     (c_2 \lambda + c_3) \Pi t_3$ is a stabilizer state; put
     \begin{equation*}
@@ -3806,7 +3808,7 @@ zero because $v \neq 0$.
     here $d = a' - b' \neq 0$ and $u = \psi - b'$ is not proportional to
     $d$, since otherwise $\psi \in \Span(a', b')$ would have rank at
     most $2$. Lemma~\ref{lem:param} puts $\alpha$ in the candidate set
-    or makes every value outside it work; this decomposition is found
+    or makes every value outside it work. This decomposition is found
     in step (iii).
 \end{enumerate}
 \end{proof}
@@ -3954,7 +3956,7 @@ with the project's computational records.
 \label{app:exclusion}
 
 This appendix describes the exhaustive computation that excludes a
-stabilizer decomposition of $\delta_{7,2}$ with four terms and so
+decomposition of $\delta_{7,2}$ with four terms and so
 completes the proof of Theorem~\ref{thm:d72}. Its inputs are
 Lemma~\ref{lem:slice}, the complete dictionary $\mathcal{S}_4$ of four-qubit
 stabilizer states and the six two-term decompositions of $\delta_{4,2}$
