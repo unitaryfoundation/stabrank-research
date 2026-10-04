@@ -355,9 +355,10 @@ Let $T = \ket{0} + e^{i\pi/4} \ket{1}$ be the magic state, let
 $\dk{n}{k}$ be the Dicke state, the normalized indicator of the strings
 of weight $k$ in $\F_2^n$, let $S(m)$ be the spanning number of $\Sym_m$,
 the least number of stabilizer states whose span contains $\Sym_m$, let
-$c_\psi = \lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$ be the exponent
-of a state $\psi$, with $c_T$ the case $\psi = T$, and let $\csym =
-\lim_m m^{-1} \log_2 S(m)$. The following are equivalent.
+$c_\psi$ be the stabilizer-rank exponent of a state $\psi$ as in
+Equation~\eqref{eq:exponent-def}, with $c_T$ the exponent of $T$, and
+let $\csym = \lim_{m \to \infty} m^{-1} \log_2 S(m)$ be the exponent of
+the spanning number. The following are equivalent.
 \begin{enumerate}
 \item[(a)] $\chi(T^{\otimes m}) = 2^{\Omega(m)}$, that is, $c_T > 0$
 (the magic-state conjecture).
@@ -466,11 +467,11 @@ Let $d \geq 1$, $q = 2^d$, and let $\psi$ be a state on $d$ qubits. Let
 $\ccz = \sum_{x \in \F_2^3} (-1)^{x_1 x_2 x_3} \ket{x}$ be the CCZ
 state, let $T = \ket{0} + e^{i\pi/4} \ket{1}$ be the magic state, let
 $\dk{n}{k}$ be the Dicke state of weight $k$ on $n$ qubits, let $h(n)$
-be the number of ones in the binary expansion of $n$, let $c_\psi =
-\lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$ be the exponent of $\psi$,
-with $c_T$ and $c_\ccz$ the cases $\psi = T$ and $\psi = \ccz$, and let
-$\csym$ be the exponent of the spanning number in
-Equation~\eqref{eq:csym}. For every $n \geq 1$, $0 \leq k \leq n$, and
+be the number of ones in the binary expansion of $n$, let $c_\psi$ be
+the stabilizer-rank exponent of $\psi$ as in
+Equation~\eqref{eq:exponent-def}, with $c_T$ and $c_\ccz$ the exponents
+of $T$ and of the CCZ state, and let $\csym$ be the exponent of the
+spanning number in Equation~\eqref{eq:csym}. For every $n \geq 1$, $0 \leq k \leq n$, and
 $m \geq 1$,
 \begin{equation}
     \label{eq:transfer-ccz}
