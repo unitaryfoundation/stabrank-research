@@ -1,0 +1,30 @@
+a2 = [(2, -2), (1, -1), (2, 0), (1, 0), (2, 0), (1, 0), (0, 0), (0, 0)]
+three-qubit base a2 has rank 4 [7s]
+  i1=0: 671 candidates, 601 found, 1s
+  i1=50: 6891 candidates, 4604 found, 29s
+  i1=100: 22817 candidates, 18441 found, 59s
+  i1=150: 32960 candidates, 26572 found, 86s
+  i1=200: 37741 candidates, 30076 found, 111s
+  i1=250: 43148 candidates, 34216 found, 134s
+  i1=300: 45655 candidates, 35189 found, 155s
+  i1=350: 48132 candidates, 36056 found, 175s
+  i1=400: 50526 candidates, 37019 found, 193s
+  i1=450: 52327 candidates, 37543 found, 210s
+  i1=500: 54054 candidates, 37938 found, 226s
+  i1=550: 57973 candidates, 40245 found, 241s
+  i1=600: 58954 candidates, 40745 found, 255s
+  i1=650: 59377 candidates, 40953 found, 266s
+  i1=700: 59679 candidates, 41052 found, 276s
+  i1=750: 59988 candidates, 41296 found, 285s
+  i1=800: 60037 candidates, 41329 found, 292s
+  i1=850: 60119 candidates, 41349 found, 298s
+  i1=900: 60145 candidates, 41349 found, 303s
+  i1=950: 60153 candidates, 41349 found, 307s
+  i1=1000: 60233 candidates, 41349 found, 309s
+  i1=1050: 60244 candidates, 41349 found, 310s
+optimal decompositions of a2: 41349 [317s]
+four-qubit list (optimal decompositions of a1): 11520 [331s]
+five-qubit list (four-term decompositions of the rotated g_2 (x) g_3): 11208 [368s]
+distinct decompositions of g_2 (x) g_3: 11208 genuine-check failures: 0 [381s]
+mine: 11208 stored: 11208 common: 11208 only mine: 0 only stored: 0
+record sha256 ac993d91271aa1cabf49c5745f0802405d16dcbe74d5afc7ccfb635f778cb02a
