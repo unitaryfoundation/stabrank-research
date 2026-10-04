@@ -1491,9 +1491,10 @@ it.
 \label{lem:projections}
 Let $s$ be an $n$-qubit stabilizer state.
 \begin{enumerate}
-\item For every Hermitian Pauli operator $Q$ and sign $\epsilon$, the
-vector $\Pi^{\epsilon}_{Q} s$ is a stabilizer state or zero, and it is
-zero exactly when $Q s = -\epsilon s$.
+\item For every Hermitian Pauli operator $Q$ and sign $\epsilon \in
+\{\pm 1\}$, the vector $\Pi^{\epsilon}_{Q} s = (\I + \epsilon Q) s / 2$
+is a stabilizer state or zero, and it is zero exactly when $Q s =
+-\epsilon s$.
 \item The restriction of $s$ to a coordinate hyperplane is a stabilizer
 state or zero.
 \item Consequently, if $\Pi$ is a Pauli projector, a restriction, a
@@ -1601,11 +1602,13 @@ indicator are Dicke indicators: $\delta_{n,k} = \ket{0} \otimes
 
 \begin{proposition}
 \label{prop:sym}
-For $0 \leq k \leq n$ the vector $t_{n,k} = (u_{n,k} + (-i)^k
-v_{n,k})/2$ is the indicator of the strings whose weight is congruent
-to $k$ modulo $4$, so $\chi(t_{n,k}) \leq 2$. Consequently, writing
-$\mathcal{R}_{n,k}$ for the set of $m \in \{0, \dots, n\}$ with $m \equiv k$
-modulo $4$ and $m \neq k$,
+For $0 \leq k \leq n$, with $u_{n,k}$ and $v_{n,k}$ the parity-class
+vectors of Equation~\eqref{eq:uv} for the parity of $k$, the vector
+$t_{n,k} = (u_{n,k} + (-i)^k v_{n,k})/2$ is the indicator of the strings
+whose weight is congruent to $k$ modulo $4$, so $\chi(t_{n,k}) \leq 2$.
+Consequently, for the Dicke states $\dk{n}{m}$ of
+Equation~\eqref{eq:dicke} and writing $\mathcal{R}_{n,k}$ for the set of
+$m \in \{0, \dots, n\}$ with $m \equiv k$ modulo $4$ and $m \neq k$,
 \begin{equation}
     \label{eq:sym-bound}
     \chi(\dk{n}{k}) \leq 2 + \sum_{m \in \mathcal{R}_{n,k}} \chi(\dk{n}{m}),
@@ -1664,7 +1667,7 @@ postselected map $\Pi$ with $\Pi\psi \neq 0$ and every $m \geq 1$,
     \chi\bigl((\Pi\psi)^{\otimes m}\bigr) \leq \chi(\psi^{\otimes m}),
 \end{equation}
 so that $c_{\Pi\psi} \leq c_\psi$. The exponent $c_T$ is the case $\psi
-= T$.
+= T = \ket{0} + e^{i\pi/4} \ket{1}$, the magic state.
 \end{proposition}
 
 \begin{proof}
@@ -1711,9 +1714,10 @@ by Lemma~\ref{lem:projections} they do not increase $\chi$.
 \begin{lemma}
 \label{lem:inject}
 Let $\psi$ be a vector on a register containing a qubit $a$, and adjoin
-a fresh qubit in the state $T$. The CNOT with control $a$ and target
-the fresh qubit, followed by the restriction of the fresh qubit to the
-value $0$, applies the $T$ gate to $a$, that is,
+a fresh qubit in the magic state $T = \ket{0} + \omega \ket{1}$, $\omega
+= e^{i\pi/4}$. The CNOT with control $a$ and target the fresh qubit,
+followed by the restriction of the fresh qubit to the value $0$,
+applies the $T$ gate $T_a = \op{diag}(1, \omega)$ to $a$, that is,
 \begin{equation}
     (\I \otimes \bra{0})\, \op{CNOT}\, (\psi \otimes T)
     = T_a \psi .
@@ -1757,11 +1761,12 @@ input. The outcome $-1$ would instead leave the phase $(-1)^{g(x)}$.
 \begin{lemma}
 \label{lem:toffoli}
 Let $\op{Toffoli}$ be the gate on three qubits $a, b, c$ that flips $c$
-when $a = b = 1$. There is a postselected map consuming four copies of
-$T$ that sends $\psi \otimes T^{\otimes 4}$, for every vector $\psi$ on
-$a, b, c$, to a nonzero multiple of $(\op{Toffoli}\,\psi) \otimes
-\ket{+}$ on the four qubits $a, b, c, g$, the three injection ancillas
-having been deleted by restriction.
+when $a = b = 1$, and let $T = \ket{0} + e^{i\pi/4} \ket{1}$ and
+$\ket{+} = \ket{0} + \ket{1}$. There is a postselected map consuming
+four copies of $T$ that sends $\psi \otimes T^{\otimes 4}$, for every
+vector $\psi$ on $a, b, c$, to a nonzero multiple of
+$(\op{Toffoli}\,\psi) \otimes \ket{+}$ on the four qubits $a, b, c, g$,
+the three injection ancillas having been deleted by restriction.
 \end{lemma}
 
 \begin{proof}
@@ -1780,7 +1785,8 @@ scalar, is machine-checked (Appendix~\ref{app:conventions}).
 \label{lem:weight}
 For every $n \geq 1$ there is a circuit of CNOT and Toffoli gates on
 $n$ data wires and $O(n)$ fresh wires initialized to $0$ that leaves the
-data wires unchanged, uses exactly $n - h(n)$ Toffoli gates, and leaves
+data wires unchanged, uses exactly $n - h(n)$ Toffoli gates, where
+$h(n)$ is the number of ones in the binary expansion of $n$, and leaves
 $\ell = \lceil \log_2 (n + 1) \rceil$ designated wires holding the binary
 digits of the Hamming weight $\abs{x}$ of the data, the remaining fresh
 wires holding arbitrary functions of $x$.
@@ -1879,8 +1885,10 @@ $\chi(\ccz) = 2$, and likewise $\chi(T) = 2$ since $\omega^4 = -1$.
 
 \begin{lemma}
 \label{lem:sector}
-Let $\psi = a\ket{0} + b\ket{1}$. The Hermitian Pauli operators
-$X^{\otimes 6}$ and $Z^{\otimes 6}$ commute, and
+Let $\psi = a\ket{0} + b\ket{1}$, let $f(a, b) = ab(a^4 - b^4)$ as in
+Equation~\eqref{eq:f}, and let $\delta_{6,k} = \sum_{\abs{x} = k}
+\ket{x}$ on six qubits. The Hermitian Pauli operators $X^{\otimes 6}$
+and $Z^{\otimes 6}$ commute, and
 \begin{equation}
     \label{eq:sector}
     \frac{\I - X^{\otimes 6}}{2}\, \frac{\I - Z^{\otimes 6}}{2}\,
@@ -1911,7 +1919,8 @@ $1$ and $2$ to the value $0$, applies $(\I + X)/2$ to qubit $3$ and then
 restricts qubit $3$ to the value $0$, relabels the remaining qubits $4,
 5, 6$ as $1, 2, 3$, and applies the Clifford unitary $H_1 \op{CNOT}(1,
 3) \op{CNOT}(1, 2)$ to them. Then $\Theta(\delta_{6,1} - \delta_{6,5}) =
-\ccz / (2 \sqrt 2)$.
+\ccz / (2 \sqrt 2)$, where $\delta_{6,k} = \sum_{\abs{x} = k} \ket{x}$
+on six qubits and $\ccz$ is the CCZ state of Equation~\eqref{eq:ccz}.
 \end{lemma}
 
 \begin{proof}
@@ -1957,8 +1966,8 @@ applies $S^{\dagger}_c$, then $H_g$, then $S^{\dagger}_g$, $H_g$,
 $\op{CNOT}(g, b)$, $\op{CNOT}(g, a)$, $\op{CNOT}(a, g)$, $\op{CNOT}(b,
 g)$, then $\op{CNOT}(g, c)$ followed by the restriction of $c$ to the
 value $0$, then $\op{CNOT}(b, g)$, $\op{CNOT}(a, g)$, and finally $S_a$
-and $S_b$. Then, for the CCZ state on $a, b, g$ and the catalyst $T$ on
-$c$,
+and $S_b$. Then, for the CCZ state $\ccz$ of Equation~\eqref{eq:ccz}
+on $a, b, g$ and the catalyst $T = \ket{0} + e^{i\pi/4} \ket{1}$ on $c$,
 \begin{equation}
     \label{eq:round}
     \Phi\bigl( \ccz \otimes T \bigr) = T \otimes T \otimes T ,
@@ -1982,7 +1991,10 @@ Equation~\eqref{eq:round} is machine-checked
 \begin{theorem}
 \label{thm:converse}
 Let $\psi = a\ket{0} + b\ket{1}$ be a non-stabilizer single-qubit
-vector. For every $k \geq 0$,
+vector, let $T = \ket{0} + e^{i\pi/4} \ket{1}$ be the magic state, let
+$\ccz$ be the CCZ state of Equation~\eqref{eq:ccz}, and let $c_\psi =
+\lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$ and $c_T$ be the exponents
+of $\psi$ and of $T$, Equation~\eqref{eq:cpsi}. For every $k \geq 0$,
 \begin{equation}
     \label{eq:converse-chain}
     \chi\bigl(T^{\otimes (2k + 1)}\bigr)
@@ -2081,7 +2093,17 @@ and $\mu \in \mathcal{M}_{m,d}$ write $\psi^\mu = \prod_y \psi(y)^{\mu_y}$.
 
 \begin{theorem}
 \label{thm:upper-d}
-Let $\psi$ be any vector on $d$ qubits and $m \geq 1$.
+Let $d \geq 1$, $q = 2^d$, let $\psi$ be any vector on $d$ qubits, and
+let $m \geq 1$. Let $\mathcal{M}_{m,d}$ be the set of letter counts,
+the vectors $\mu$ of nonnegative integers indexed by $\F_2^d$ with
+$\sum_y \mu_y = m$; for $\mu \in \mathcal{M}_{m,d}$ let $\delta_\mu$ be
+the indicator of the strings in $(\F_2^d)^m$ whose $m$ blocks contain
+each letter $y$ exactly $\mu_y$ times, and let $\psi^\mu = \prod_y
+\psi(y)^{\mu_y}$. Let $\Sym_m(\complex^q)$ be the space of vectors on
+$md$ qubits fixed by every permutation of the $m$ blocks, let $T =
+\ket{0} + e^{i\pi/4} \ket{1}$, let $h(m)$ be the number of ones in the
+binary expansion of $m$, and let $c_\psi$ and $c_T$ be the exponents
+of Equation~\eqref{eq:cpsi}.
 \begin{enumerate}
 \item The vectors $\delta_\mu$, $\mu \in \mathcal{M}_{m,d}$, are nonzero,
 pairwise orthogonal, and form a basis of $\Sym_m(\complex^q)$; their
@@ -2133,11 +2155,13 @@ For a nonempty $U \subseteq \{1, \dots, d\}$ and a letter $y \in \F_2^d$
 let $\pi_U(y) = \sum_{i \in U} y_i$ modulo $2$, read in $\{0, 1\}$, and
 extend $\pi_U$ to strings $x \in (\F_2^d)^m$ blockwise, so that $\pi_U(x)
 = (\pi_U(x_1), \dots, \pi_U(x_m)) \in \F_2^m$ is the parity column of
-$U$ and $\abs{\pi_U(x)}$ is its Hamming weight; for $\mu \in
-\mathcal{M}_{m,d}$ let $p_U(\mu) = \sum_y \mu_y \pi_U(y)$. Then
-$\abs{\pi_U(x)} = p_U(\mu(x))$, the map $\mu \mapsto (p_U(\mu))_{U \neq
-\emptyset}$ is injective on $\mathcal{M}_{m,d}$, and $L_\mu$ is the set
-of strings whose parity weights are those of $\mu$, that is,
+$U$ and $\abs{\pi_U(x)}$ is its Hamming weight; for a letter count $\mu
+\in \mathcal{M}_{m,d}$ let $p_U(\mu) = \sum_y \mu_y \pi_U(y)$. Then
+$\abs{\pi_U(x)} = p_U(\mu(x))$, where $\mu(x)$ is the letter count of
+$x$, the map $\mu \mapsto (p_U(\mu))_{U \neq \emptyset}$ is injective
+on $\mathcal{M}_{m,d}$, and the set $L_\mu = \{x : \mu(x) = \mu\}$ of
+strings with letter count $\mu$ is the set of strings whose parity
+weights are those of $\mu$, that is,
 \begin{equation}
     \label{eq:Lmu}
     L_\mu = \bigcap_{U \neq \emptyset} \bigl\{ x : \abs{\pi_U(x)} =
@@ -2229,7 +2253,8 @@ every operator $A$ on $n$ qubits is $A = 2^{-n} \sum_{P} \op{tr}(PA) P$.
 \begin{lemma}
 \label{lem:paulitest}
 A unit vector $\psi$ on $n$ qubits is a stabilizer state if and only if
-$\braket{\psi}{P\psi} \in \{-1, 0, 1\}$ for every $P \in \Paulis_n$. In
+$\braket{\psi}{P\psi} \in \{-1, 0, 1\}$ for every $P \in \Paulis_n =
+\{\I, X, Y, Z\}^{\otimes n}$. In
 particular, if $\psi$ is not a stabilizer state there is a $P \neq \I$
 with $0 < \abs{\braket{\psi}{P\psi}} < 1$.
 \end{lemma}
@@ -2249,7 +2274,8 @@ have modulus at most $1$ and $\braket{\psi}{\I\psi} = 1$.
 
 \begin{lemma}
 \label{lem:transitive}
-For every $P \in \Paulis_n$ with $P \neq \I$ there is a Clifford unitary
+For every $P \in \Paulis_n = \{\I, X, Y, Z\}^{\otimes n}$ with $P \neq
+\I$ there is a Clifford unitary
 $C$ with $C P C^\dagger = Z_1$, the $Z$ operator on the first qubit.
 \end{lemma}
 
@@ -2284,7 +2310,9 @@ used.
 
 \begin{lemma}
 \label{lem:moments}
-Let $\nu_n = 2N_n/(D(D+1)(D+2))$, and let $a, b \in \complex^D$ with
+Let $D = 2^n$, let $N_n = \abs{\Stab_n}$ be the number of $n$-qubit
+stabilizer states up to phase, let $\nu_n = 2N_n/(D(D+1)(D+2))$, and
+let $a, b \in \complex^D$ with
 $p_a = \norm{a}^2$, $p_b = \norm{b}^2$, and $p_{ab} =
 \abs{\braket{a}{b}}^2$.
 Then
