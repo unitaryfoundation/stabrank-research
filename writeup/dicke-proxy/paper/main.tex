@@ -1188,31 +1188,36 @@ are the following.
     \begin{equation*}
         \chi(T^{\otimes (2k+1)}) \leq 2 \chi(\psi^{\otimes 6k})
     \end{equation*}
-    of Theorem~\ref{thm:equivalence} for every $k$ and every
-    single-qubit $\psi = a\ket{0} + b\ket{1}$ with $f(a, b) \neq 0$: the
-    six-copy concentration map with symbolic amplitudes, one catalytic
-    round, and the induction over rounds.
+    for every $k \geq 0$ and every single-qubit vector $\psi = a\ket{0}
+    + b\ket{1}$ with $ab(a^4 - b^4) \neq 0$, which is the condition
+    that $\psi$ is not a stabilizer state; it is proved in
+    Appendix~\ref{app:transfer}, where the single-qubit lower bound of
+    Theorem~\ref{thm:universal} is derived from it. The formalization
+    covers the six-copy concentration map with symbolic amplitudes, one
+    catalytic round, and the induction over rounds.
 \end{enumerate}
 That formalization uses the specific gates of the circuits rather than
 the Clifford group, with the magic state in the form $\ket{0} + \omega
 \ket{1}$ shown to have the same rank as the $H$-type form used elsewhere
 in the library. The exponent statements ($c_T \leq 3 c_\psi$ and the
-two-sided bound) and the equivalence of $f(a, b) \neq 0$ with $\psi$
-being a non-stabilizer state are prose only.
+two-sided bound) and the equivalence of $ab(a^4 - b^4) \neq 0$ with
+$\psi$ being a non-stabilizer state are prose only.
 
 \subsection{Stabilizer states}
 
 Let $n$ be a positive integer. The space of $n$ qubits is
 $\complex^{\F_2^n}$, with standard basis $\{\ket{x} : x \in \F_2^n\}$.
 We identify a vector $\psi$ with the function $x \mapsto \psi(x) =
-\braket{x}{\psi}$ on $\F_2^n$, and for a set $L \subseteq \F_2^n$ we
-write $\ind{L} = \sum_{x \in L} \ket{x}$ for its indicator, so that
+\braket{x}{\psi}$ on $\F_2^n$, and for a set $A \subseteq \F_2^n$ we
+write $\ind{A} = \sum_{x \in A} \ket{x}$ for its indicator, so that
 $\ket{x} = \ind{\{x\}}$ is the point mass at $x$. Strings are indexed
 by the qubits $1, \dots, n$; $e_j$ is the string with a single $1$ in
-position $j$, $0^n$ and $1^n$ are the constant strings, $\abs{x}$ is
-the Hamming weight, and $\ip{z}{x} = \sum_j z_j x_j$ is the inner
-product over $\F_2$. When bits are added as integers rather than in
-$\F_2$ we say so.
+position $j$, $e_F = \sum_{j \in F} e_j$ is the string with ones exactly
+on a set $F$ of positions, $0^n$ and $1^n$ are the constant strings,
+$\abs{x}$ is the Hamming weight, and $\ip{z}{x} = \sum_j z_j x_j$ is the
+inner product over $\F_2$. When bits are added as integers rather than
+in $\F_2$ we say so. For a statement $\mathsf{P}$, the Iverson bracket
+$[\mathsf{P}]$ is $1$ if $\mathsf{P}$ holds and $0$ otherwise.
 
 The Pauli operators on $n$ qubits are, up to phase, the operators $X^a
 Z^z$ with $a, z \in \F_2^n$, acting by
@@ -1226,32 +1231,37 @@ Pauli operator is $\theta X^a Z^z$ with $\theta \in \{\pm 1, \pm i\}$
 chosen so that its square is $\I$; its eigenvalues are $\pm 1$.
 
 An $n$-qubit stabilizer state is a nonzero vector fixed, up to a phase,
-by an abelian group of $2^n$ Pauli operators. Every such vector is, up
-to a nonzero scalar, of the form
+by an abelian group of $2^n$ Pauli operators. Normalization is not part
+of the definition: every nonzero scalar multiple of a stabilizer state
+is a stabilizer state. Every stabilizer state is determined, up to a
+nonzero scalar, by an integer $d \in \{0, \dots, n\}$, a matrix $W \in
+\F_2^{n \times d}$ with linearly independent columns, a string $x_0 \in
+\F_2^n$, a quadratic form $q$ on $\F_2^d$, and a vector $l \in
+\integer_4^d$, through the canonical form
 \begin{equation}
     \label{eq:canonical}
     s = \sum_{y \in \F_2^d} i^{\ip{l}{y}} (-1)^{q(y)} \ket{x_0 + W y},
 \end{equation}
-where $d \in \{0, \dots, n\}$, $W \in \F_2^{n \times d}$ has rank $d$,
-$x_0 \in \F_2^n$, $q$ is a quadratic form on $\F_2^d$, and $l \in
-\integer_4^d$ gives the phase $\ip{l}{y} = \sum_j l_j y_j$ modulo $4$
-with $y$ read as a $0/1$ integer vector~\cite{dehaene2003clifford,
-vandennest2010classical}; conversely every vector of this form is a
-stabilizer state.
+in which the phase exponent $\ip{l}{y} = \sum_j l_j y_j$ is computed
+modulo $4$ with $y$ read as a $0/1$ integer
+vector~\cite{dehaene2003clifford, vandennest2010classical}; conversely
+every vector of this form is a stabilizer state.
 
 The affine subspace $A = x_0 + W \F_2^d$ is the support of $s$, its
-translate $W \F_2^d$ is the direction space, and $d = \dim A$ is the
-dimension of $s$. In the affine coordinates $y$ on $A$ the amplitude is
-$s(x_0 + Wy) = i^{r(y)}$ with
+translate $A_0 = W \F_2^d$ is the direction space, and $d = \dim A$ is
+the dimension of $s$. In the affine coordinates $y$ on $A$ the
+amplitude is $s(x_0 + Wy) = i^{r(y)}$ for the $\integer_4$-valued
+function
 \begin{equation}
     \label{eq:phase}
     r(y) = \sum_j l_j y_j + 2 \sum_{i < j} q_{ij} y_i y_j \pmod 4
 \end{equation}
-for some $l_j \in \integer_4$ and $q_{ij} \in \{0, 1\}$, the bits $y_j$
-read as integers. A stabilizer state is thus a phased indicator of an
-affine flat, the phase being a $\integer_4$-valued quadratic function
-of the affine coordinates; after one nonzero entry is normalized to
-$1$, all its entries lie in $\{0, \pm 1, \pm i\}$.
+of the bits $y_j$ read as integers, with coefficients $l_j \in
+\integer_4$ and $q_{ij} \in \{0, 1\}$. A stabilizer state is thus a
+phased indicator of an affine flat, the phase being a
+$\integer_4$-valued quadratic function of the affine coordinates; after
+one nonzero entry is normalized to $1$, all its entries lie in $\{0,
+\pm 1, \pm i\}$.
 
 Up to phase there are
 \begin{equation}
@@ -1260,7 +1270,8 @@ Up to phase there are
 \end{equation}
 stabilizer states on $n$ qubits~\cite{aaronson2004improved}, which is
 $36\,720$ at $n = 4$ and $2\,423\,520$ at $n = 5$; we write $\Stab_n$
-for the set of unit-norm ones.
+for a fixed set of $N_n$ unit-norm stabilizer states containing one
+representative of each.
 
 For a stabilizer state $s$ the set
 \begin{equation*}
@@ -1278,14 +1289,19 @@ z \in \F_2^n\}$, since a vector fixed up to phase by every $Z^z$ is
 supported on a single point.
 
 Clifford unitaries map stabilizer states to stabilizer states. The ones
-used here are the Hadamard gate $H$, the phase gate $S =
-\op{diag}(1, i)$, so that $S^{\otimes n} \ket{x} = i^{\abs{x}}
-\ket{x}$, the controlled-$Z$ gate $CZ_{ij} \ket{x} = (-1)^{x_i x_j}
-\ket{x}$ and its product $\Gamma_n = \prod_{i < j} CZ_{ij}$ with
-$\Gamma_n \ket{x} = (-1)^{\binom{\abs{x}}{2}} \ket{x}$, the controlled-NOT gate
-$\op{CNOT}$, and for a permutation $\pi$ of $\{1, \dots, n\}$ the
-qubit permutation $P_\pi \ket{x_1 \cdots x_n} = \ket{x_{\pi^{-1}(1)}
-\cdots x_{\pi^{-1}(n)}}$.
+used here are the Hadamard gate $H = (X + Z)/\sqrt 2$, always
+normalized, the phase gate $S = \op{diag}(1, i)$, so that $S^{\otimes
+n} \ket{x} = i^{\abs{x}} \ket{x}$, the controlled-$Z$ gate $CZ_{ij}
+\ket{x} = (-1)^{x_i x_j} \ket{x}$ and its product $\Gamma_n = \prod_{i <
+j} CZ_{ij}$ with $\Gamma_n \ket{x} = (-1)^{\binom{\abs{x}}{2}} \ket{x}$,
+the controlled-NOT gate $\op{CNOT}(a, g)$ with control $a$ and target
+$g$, and for a permutation $\pi$ of $\{1, \dots, n\}$ the qubit
+permutation $P_\pi \ket{x_1 \cdots x_n} = \ket{x_{\pi^{-1}(1)} \cdots
+x_{\pi^{-1}(n)}}$. A gate subscripted by a qubit label acts on that
+qubit, as in $H_g$ or $S_a$. The one non-Clifford gate is the $T$ gate
+$\op{diag}(1, \omega)$ with $\omega = e^{i\pi/4}$, which we always write
+with its qubit label, $T_a$, to keep it apart from the magic state
+$T$.
 
 Complex conjugation in the standard basis, written $\kappa$, also maps
 stabilizer states to stabilizer states: it replaces $l$ by $-l$ in
@@ -1293,15 +1309,15 @@ Equation~\eqref{eq:canonical}.
 
 \subsection{Stabilizer rank}
 
-The stabilizer rank of a nonzero vector $\psi$ is the least number of
-stabilizer states whose span contains $\psi$,
+The stabilizer rank of a nonzero vector $\psi$ on $n$ qubits is the
+least number of stabilizer states whose span contains $\psi$,
 \begin{equation}
     \label{eq:chi}
-    \chi(\psi) = \min \bigl\{ \abs{\mathcal{D}} : \mathcal{D} \subseteq
-\Stab_n,\ \psi \in
+    \chi(\psi) = \min \bigl\{ \abs{\mathcal{D}} : \psi \in
     \Span(\mathcal{D}) \bigr\},
 \end{equation}
-and $\chi(0) = 0$. The rank is invariant under nonzero scalars, so we
+the minimum over finite sets $\mathcal{D}$ of $n$-qubit stabilizer
+states, and $\chi(0) = 0$. The rank is invariant under nonzero scalars, so we
 work with unnormalized vectors whenever convenient, and $\chi(\psi) = 1$
 exactly when $\psi$ is a scalar multiple of a stabilizer state. These
 conventions extend to $n = 0$: the space of zero qubits is $\complex$,
@@ -1356,8 +1372,8 @@ Let $s$ be an $n$-qubit stabilizer state.
 \item For every Hermitian Pauli operator $Q$ and sign $\epsilon$, the
 vector $\Pi^{\epsilon}_{Q} s$ is a stabilizer state or zero, and it is
 zero exactly when $Q s = -\epsilon s$.
-\item The restriction of $s$ to a coordinate hyperplane is a nonzero
-scalar multiple of a stabilizer state or zero.
+\item The restriction of $s$ to a coordinate hyperplane is a stabilizer
+state or zero.
 \item Consequently, if $\Pi$ is a Pauli projector, a restriction, a
 Clifford unitary, or a composition of these, then $\chi(\Pi \psi)
 \leq \chi(\psi)$ for every $\psi$; and for a decomposition $\psi =
@@ -1386,7 +1402,8 @@ $\epsilon$ with $Q s_1 = -\epsilon s_1$.
 
 A postselected map is a composition of Clifford unitaries, tensor
 products with fixed stabilizer states, Pauli projectors, and
-restrictions; by the lemma, $\chi(\Pi \psi) \leq \chi(\psi)$ for every
+restrictions. By item 3 of the lemma and the second part of
+Equation~\eqref{eq:subadd}, $\chi(\Pi \psi) \leq \chi(\psi)$ for every
 postselected map $\Pi$. Tensoring with a stabilizer state $t$ preserves
 $\chi$: the bound $\chi(\psi \otimes t) \leq \chi(\psi)$ is the second
 part of Equation~\eqref{eq:subadd} with $\chi(t) = 1$, and for the
@@ -1518,9 +1535,14 @@ limit
 \end{equation}
 exists and equals $\inf_m m^{-1} \log_2 \chi(\psi^{\otimes m})$, it is
 invariant under Clifford unitaries and under tensoring with stabilizer
-states, it is $0$ when $\psi$ is a stabilizer state, and $c_{\Pi\psi}
-\leq c_\psi$ for every postselected map $\Pi$ with $\Pi\psi \neq 0$;
-$c_T$ is the case $\psi = T$.
+states, and it is $0$ when $\psi$ is a stabilizer state. For every
+postselected map $\Pi$ with $\Pi\psi \neq 0$ and every $m \geq 1$,
+\begin{equation}
+    \label{eq:cpsi-mono}
+    \chi\bigl((\Pi\psi)^{\otimes m}\bigr) \leq \chi(\psi^{\otimes m}),
+\end{equation}
+so that $c_{\Pi\psi} \leq c_\psi$. The exponent $c_T$ is the case $\psi
+= T$.
 \end{proposition}
 
 \begin{proof}
@@ -1548,11 +1570,9 @@ $\chi(\psi^{\otimes m}) = 1$ for all $m$.
 For a postselected map $\Pi$ on $d$ qubits, $\Pi^{\otimes m}$ is a
 postselected map on $md$ qubits, its constituents acting on disjoint
 qubits, and $\Pi^{\otimes m} \psi^{\otimes m} = (\Pi\psi)^{\otimes m}$,
-so
-\begin{equation*}
-    \chi\bigl((\Pi\psi)^{\otimes m}\bigr) \leq \chi(\psi^{\otimes m})
-\end{equation*}
-for every $m$.
+so Lemma~\ref{lem:projections} gives Equation~\eqref{eq:cpsi-mono};
+taking logarithms, dividing by $m$, and passing to the limit gives
+$c_{\Pi\psi} \leq c_\psi$.
 \end{proof}
 
 In particular $\chi(T^{\otimes m})$ is nondecreasing in $m$ and
@@ -1568,14 +1588,15 @@ by Lemma~\ref{lem:projections} they do not increase $\chi$.
 
 \begin{lemma}
 \label{lem:inject}
-For every vector $\psi$ on a register containing a qubit $a$, with $a$
-as control and a fresh qubit in the state $T$ as target,
+Let $\psi$ be a vector on a register containing a qubit $a$, and adjoin
+a fresh qubit in the state $T$. The CNOT with control $a$ and target
+the fresh qubit, followed by the restriction of the fresh qubit to the
+value $0$, applies the $T$ gate to $a$:
 \begin{equation}
     (\I \otimes \bra{0})\, \op{CNOT}\, (\psi \otimes T)
-    = T_a \psi ,
+    = T_a \psi .
 \end{equation}
-where $T_a = \op{diag}(1, \omega)$ acts on $a$. The resource $S^{\dagger}
-T$ gives $T_a^{\dagger}\psi$ in the same way.
+The resource $S^{\dagger} T$ gives $T_a^{\dagger}\psi$ in the same way.
 \end{lemma}
 
 \begin{proof}
@@ -1590,9 +1611,10 @@ coefficient is $\omega^{x_a}$. Since $S^{\dagger} T = \ket{0} +
 
 \begin{lemma}
 \label{lem:erase}
-Let $v = \sum_x \psi(x)\, \ket{o(x)} \otimes \ket{g(x)}$, where
-$g(x) \in \{0,1\}$ is the value of one wire and $o(x)$ collects the
-other wires, both arbitrary functions of $x$. Then
+Let $o$ and $g$ be arbitrary functions on $\F_2^n$, with $g(x) \in
+\{0,1\}$ the value of one wire and $o(x)$ the string of values of the
+other wires, and let $v = \sum_x \psi(x)\, \ket{o(x)} \otimes
+\ket{g(x)}$ for coefficients $\psi(x) \in \complex$. Then
 \begin{equation}
     \Bigl(\I \otimes \frac{\I + X}{2}\Bigr) v
     = \Bigl(\sum_x \psi(x)\ket{o(x)}\Bigr) \otimes
@@ -1601,7 +1623,8 @@ other wires, both arbitrary functions of $x$. Then
 \end{lemma}
 
 \begin{proof}
-$(\I + X)\ket{g}/2 = (\ket{0} + \ket{1})/2$ for both values of $g$.
+The identity $(\I + X)\ket{g}/2 = (\ket{0} + \ket{1})/2$ holds for both
+values of $g$.
 \end{proof}
 
 The lemma is the reason no uncomputation is needed below: in the
@@ -1666,28 +1689,30 @@ and its invariant are machine-checked (Appendix~\ref{app:conventions}).
 Start from $\ket{0}^{\otimes n}$ on the data wires, all fresh wires in
 $\ket{0}$, and $4(n - h(n))$ copies of $T$. Apply $H^{\otimes n}$
 to obtain $\sum_x \ket{x}$, then the circuit of Lemma~\ref{lem:weight}
-with each Toffoli realized by Lemma~\ref{lem:toffoli}. The result is a
-nonzero multiple of
+with each Toffoli realized by Lemma~\ref{lem:toffoli}. Write $\ket{G(x)}$
+for the state of the garbage wires, $\ket{\abs{x}}$ for the binary
+digits of the weight on the $\ell$ digit wires, and $\tau$ for the fixed
+stabilizer state left on the resource wires. The result is a nonzero
+multiple of
 \begin{equation*}
     \sum_x \ket{x} \otimes \ket{G(x)} \otimes \ket{\abs{x}} \otimes
-    \ket{\text{anc}},
+    \tau .
 \end{equation*}
-where $\abs{x}$ occupies the $\ell$ digit wires, $G(x)$ the garbage
-wires, and the ancillas are in fixed stabilizer states.
 
 Project the digit wires onto the binary digits of $k$ by $Z$
 projectors, which keeps exactly the strings of weight $k$, then project
 every garbage wire onto $\ket{+}$ by Lemma~\ref{lem:erase}. The output
-is a nonzero multiple of $\dk{n}{k} \otimes \ket{k} \otimes \ket{+
-\cdots +} \otimes \ket{\text{anc}}$. The whole map is postselected, so
-Lemma~\ref{lem:projections} gives
+is a nonzero multiple of $\dk{n}{k} \otimes \tau'$ with $\tau' = \ket{k}
+\otimes \ket{+ \cdots +} \otimes \tau$ a stabilizer state. The whole
+map is postselected, so Lemma~\ref{lem:projections} gives
 \begin{equation*}
-    \chi(\dk{n}{k} \otimes \text{stabilizer})
+    \chi(\dk{n}{k} \otimes \tau')
     \leq \chi(\ket{0 \cdots 0} \otimes T^{\otimes 4(n - h(n))})
     = \chi(T^{\otimes 4(n - h(n))}),
 \end{equation*}
-and restricting the ancilla coordinates to their basis values gives the
-first inequality of Equation~\eqref{eq:transfer}. Restricting one copy
+and tensoring with the stabilizer state $\tau'$ preserves $\chi$
+(Appendix~\ref{app:conventions}), which gives the first inequality of
+Equation~\eqref{eq:transfer}. Restricting one copy
 of $T$ to $\ket{0}$ shows that $\chi(T^{\otimes m})$ is nondecreasing in
 $m$, which with $h(n) \geq 1$ gives the second.
 
@@ -1720,16 +1745,15 @@ on three qubits is
     = \ket{+}^{\otimes 3} - 2 \ket{111}.
 \end{equation}
 The second form gives $\chi(\ccz) \leq 2$, and $\ccz$ is not a
-stabilizer state: a stabilizer state supported on the whole cube has
-amplitude $i^{r(x)}$ with $r$ as in Equation~\eqref{eq:phase}, and if
-$i^{r(x)} = (-1)^{x_1 x_2 x_3}$ then $r$ takes only even values, so all
-$l_j$ are even and $r/2$ modulo $2$ is a polynomial of degree at most
-$2$ over $\F_2$, while $x_1 x_2 x_3$ has degree $3$. Hence $\chi(\ccz) =
-2$, and likewise $\chi(T) = 2$ since $\omega^4 = -1$.
-
-In the rest of this appendix $H$ is the normalized Hadamard gate, $T_a
-= \op{diag}(1, \omega)$ is the $T$ gate on the qubit $a$, and
-$\op{CNOT}(a, g)$ has control $a$ and target $g$.
+stabilizer state. A stabilizer state supported on the whole cube
+$\F_2^3$ has $d = 3$ in Equation~\eqref{eq:canonical}, so $y \mapsto x_0
++ Wy$ is an affine bijection of $\F_2^3$, which preserves the degree of
+a polynomial over $\F_2$; its amplitude at $x = x_0 + Wy$ is $i^{r(y)}$
+with $r$ as in Equation~\eqref{eq:phase}. If $i^{r(y)} = (-1)^{x_1 x_2
+x_3}$, then $r$ takes only even values, so all $l_j$ are even and $r/2$
+modulo $2$ is a polynomial of degree at most $2$ in $y$, hence of degree
+at most $2$ in $x$, while $x_1 x_2 x_3$ has degree $3$. Hence
+$\chi(\ccz) = 2$, and likewise $\chi(T) = 2$ since $\omega^4 = -1$.
 
 \begin{lemma}
 \label{lem:sector}
@@ -1761,23 +1785,33 @@ and sends $\delta_{6,1}$ and $\delta_{6,5}$ to $\pm(\delta_{6,1} -
 \begin{lemma}
 \label{lem:toccz}
 Let $\Theta$ be the postselected map on six qubits that restricts qubits
-$1$ and $2$ to the value $0$, applies $(\I + X)/2$ to qubit $3$ and drops
-the fixed factor $(\ket{0} + \ket{1})/2$ it leaves there, and then
-applies the Clifford unitary $H_1 \op{CNOT}(1, 3) \op{CNOT}(1, 2)$ to
-the three remaining qubits. Then $\Theta(\delta_{6,1} - \delta_{6,5}) =
-\ccz / \sqrt 2$.
+$1$ and $2$ to the value $0$, applies $(\I + X)/2$ to qubit $3$ and then
+restricts qubit $3$ to the value $0$, relabels the remaining qubits $4,
+5, 6$ as $1, 2, 3$, and applies the Clifford unitary $H_1 \op{CNOT}(1,
+3) \op{CNOT}(1, 2)$ to them. Then $\Theta(\delta_{6,1} - \delta_{6,5}) =
+\ccz / (2 \sqrt 2)$.
 \end{lemma}
 
 \begin{proof}
 This is the second stage of the six-copy protocol
 of~\cite{rizzo2026universal}, with the outcomes $00$ on qubits $1, 2$
-and $+1$ on qubit $3$ kept: the restriction gives $\wst{4}$, since the
-weight-one strings with $x_1 = x_2 = 0$ are $e_3, \dots, e_6$ and no
-weight-five string qualifies; the $X$-projection gives $\ket{000} +
-\ket{100} + \ket{010} + \ket{001}$ by Lemma~\ref{lem:erase}, the
-dropped factor being a stabilizer state; and $\op{CNOT}(1, 2)$,
-$\op{CNOT}(1, 3)$, $H_1$ send this vector to $(\sum_x \ket{x} -
-2\ket{111})/\sqrt 2 = \ccz/\sqrt 2$.
+and $+1$ on qubit $3$ kept.
+\begin{enumerate}
+\item The restriction of qubits $1$ and $2$ gives $\delta_{4,1}$ on
+    qubits $3, \dots, 6$, since the weight-one strings with $x_1 = x_2
+    = 0$ are $e_3, \dots, e_6$ and no weight-five string has $x_1 = x_2
+    = 0$.
+\item The projector $(\I + X)/2$ on qubit $3$ gives $(\ket{000} +
+    \ket{100} + \ket{010} + \ket{001}) \otimes (\ket{0} + \ket{1})/2$ by
+    Lemma~\ref{lem:erase}, the first factor on qubits $4, 5, 6$, and the
+    restriction of qubit $3$ to $0$ keeps the coefficient $1/2$ of that
+    factor.
+\item The gates $\op{CNOT}(1, 2)$, $\op{CNOT}(1, 3)$, and $H_1$, on the
+    relabeled qubits, send $\ket{000} + \ket{100} + \ket{010} +
+    \ket{001}$ to $(\sum_x \ket{x} - 2\ket{111})/\sqrt 2 = \ccz/\sqrt
+    2$.
+\end{enumerate}
+Together, $\Theta(\delta_{6,1} - \delta_{6,5}) = \ccz / (2 \sqrt 2)$.
 \end{proof}
 
 Composing the two lemmas, the postselected map $\Xi = \Theta \circ (\I -
@@ -1785,7 +1819,7 @@ X^{\otimes 6})(\I - Z^{\otimes 6})/4$ satisfies, for every single-qubit
 vector $\psi = a\ket{0} + b\ket{1}$,
 \begin{equation}
     \label{eq:Xipsi}
-    \Xi\, \psi^{\otimes 6} = \frac{f(a, b)}{2\sqrt 2}\, \ccz .
+    \Xi\, \psi^{\otimes 6} = \frac{f(a, b)}{4\sqrt 2}\, \ccz .
 \end{equation}
 This is the six-copy protocol of~\cite{rizzo2026universal} with one
 accepted outcome pattern kept, $X^{\otimes 6} = Z^{\otimes 6} = -1$,
@@ -1805,9 +1839,10 @@ and $S_b$. Then, for the CCZ state on $a, b, g$ and the catalyst $T$ on
 $c$,
 \begin{equation}
     \label{eq:round}
-    \Phi\bigl( \ccz \otimes T_c \bigr) = T_a \otimes T_b \otimes T_g ,
+    \Phi\bigl( \ccz \otimes T \bigr) = T \otimes T \otimes T ,
 \end{equation}
-with no scalar, the qubit $c$ having been deleted.
+the output being three magic states on $a, b, g$, with no scalar, the
+qubit $c$ having been deleted.
 \end{lemma}
 
 \begin{proof}
@@ -1844,12 +1879,12 @@ $\ccz^{\otimes k} \otimes T$ by induction: $\Phi_0$ is the identity, and
 $\Phi_{k+1}$ applies $\Phi$ of Lemma~\ref{lem:round} to the last copy of
 $\ccz$ and the catalyst, producing three magic states, and then applies
 $\Phi_k$ to the first $k$ copies of $\ccz$ with the third of these magic
-states as catalyst. By Equation~\eqref{eq:round} and induction,
+states as catalyst. Each round consumes one $\ccz$ and one $T$ and produces three $T$, and
+the last round returns the catalyst, so Equation~\eqref{eq:round} and
+induction on $k$ give
 \begin{equation*}
-    \Phi_k(\ccz^{\otimes k} \otimes T) = T^{\otimes (2k+1)}:
-\end{equation*}
-each round consumes one $\ccz$ and one $T$ and produces three $T$, and
-the last round returns the catalyst. A composition of postselected maps
+    \Phi_k(\ccz^{\otimes k} \otimes T) = T^{\otimes (2k+1)}.
+\end{equation*} A composition of postselected maps
 is a postselected map, so Lemma~\ref{lem:projections} gives
 $\chi(T^{\otimes (2k+1)}) \leq \chi(\ccz^{\otimes k} \otimes T)$.
 
@@ -1860,7 +1895,7 @@ For the third, $\Xi^{\otimes k}$ is a postselected map, since its
 constituents act on disjoint qubits and a tensor product of Pauli
 projectors, Clifford unitaries, or restrictions on disjoint qubits is
 again one, and by Equation~\eqref{eq:Xipsi} it maps $\psi^{\otimes 6k}$
-to $(f(a, b)/2\sqrt 2)^k\, \ccz^{\otimes k}$ with $f(a, b) \neq 0$; so
+to $(f(a, b)/4\sqrt 2)^k\, \ccz^{\otimes k}$ with $f(a, b) \neq 0$; so
 $\chi(\ccz^{\otimes k}) \leq \chi(\psi^{\otimes 6k})$.
 
 Given $m \geq 1$ let $k = \ceil{(m-1)/2}$, so that $2k + 1 \geq m$ and
@@ -1972,38 +2007,39 @@ weights of parity columns, which CNOT gates compute.
 
 \begin{lemma}
 \label{lem:parity}
-For a nonempty $U \subseteq \{1, \dots, d\}$ and a letter $y$ let
-$\pi_U(y) = \sum_{i \in U} y_i$ modulo $2$, read in $\{0, 1\}$; for $x
-\in (\F_2^d)^m$ let $P_U(x) = \sum_{j \leq m} \pi_U(x_j)$, the Hamming
-weight of the parity column $(\pi_U(x_1), \dots, \pi_U(x_m))$; and for
-$\mu \in \mathcal{M}_{m,d}$ let $p_U(\mu) = \sum_y \mu_y \pi_U(y)$. Then
-$P_U(x) = p_U(\mu(x))$, the map $\mu \mapsto (p_U(\mu))_{U \neq
+For a nonempty $U \subseteq \{1, \dots, d\}$ and a letter $y \in \F_2^d$
+let $\pi_U(y) = \sum_{i \in U} y_i$ modulo $2$, read in $\{0, 1\}$, and
+extend $\pi_U$ to strings $x \in (\F_2^d)^m$ blockwise, so that $\pi_U(x)
+= (\pi_U(x_1), \dots, \pi_U(x_m)) \in \F_2^m$ is the parity column of
+$U$ and $\abs{\pi_U(x)}$ is its Hamming weight; for $\mu \in
+\mathcal{M}_{m,d}$ let $p_U(\mu) = \sum_y \mu_y \pi_U(y)$. Then
+$\abs{\pi_U(x)} = p_U(\mu(x))$, the map $\mu \mapsto (p_U(\mu))_{U \neq
 \emptyset}$ is injective on $\mathcal{M}_{m,d}$, and $L_\mu$ is the set
-of strings whose parity weights are those of $\mu$:
+of strings whose parity weights are those of $\mu$, that is,
 \begin{equation}
     \label{eq:Lmu}
-    L_\mu = \bigcap_{U \neq \emptyset} \bigl\{ x : P_U(x) = p_U(\mu)
-    \bigr\}.
+    L_\mu = \bigcap_{U \neq \emptyset} \bigl\{ x : \abs{\pi_U(x)} =
+    p_U(\mu) \bigr\}.
 \end{equation}
 \end{lemma}
 
 \begin{proof}
-Grouping the blocks by their letter gives $P_U(x) = \sum_y \mu_y(x)
-\pi_U(y)$. For $U \subseteq \{1, \dots, d\}$ let $\varkappa_U(y) =
-(-1)^{\pi_U(y)}$ be the Walsh function, with $\varkappa_\emptyset = 1$. Since
-$\varkappa_U \varkappa_V = \varkappa_{U \triangle V}$ and $\sum_y
-\varkappa_W(y) = 0$ for $W
-\neq \emptyset$, the $2^d$ Walsh functions are orthogonal for the
-pairing $\sum_y f(y) g(y)$, hence a basis of the space of rational
-functions on $\F_2^d$; as $\varkappa_U = 1 - 2\pi_U$ for $U \neq \emptyset$,
-the $2^d$ functions $1$ and $\pi_U$, $U \neq \emptyset$, span the same
-space and are a basis too.
+Grouping the blocks by their letter gives $\abs{\pi_U(x)} = \sum_y
+\mu_y(x) \pi_U(y)$. For $U \subseteq \{1, \dots, d\}$ let $\varkappa_U(y)
+= (-1)^{\pi_U(y)}$ be the Walsh function, with $\varkappa_\emptyset =
+1$. Since $\varkappa_U \varkappa_V = \varkappa_{U \triangle V}$ and
+$\sum_y \varkappa_W(y) = 0$ for $W \neq \emptyset$, the $2^d$ Walsh
+functions are orthogonal for the pairing $\sum_y f(y) g(y)$, hence a
+basis of the space of $\mathbb{Q}$-valued functions on $\F_2^d$; as
+$\varkappa_U = 1 - 2\pi_U$ for $U \neq \emptyset$, the $2^d$ functions
+$1$ and $\pi_U$, $U \neq \emptyset$, span the same space and are a basis
+too.
 
-If $p_U(\mu) = p_U(\mu')$ for every nonempty $U$, then $\nu = \mu -
-\mu'$ satisfies $\sum_y \nu_y f(y) = 0$ for $f = 1$, since both sum to
-$m$, and for every $f = \pi_U$, hence for every
-$f$, in particular for the point mass at each $z$; so $\nu = 0$.
-Equation~\eqref{eq:Lmu} restates the injectivity.
+If $p_U(\mu) = p_U(\mu')$ for every nonempty $U$, then $\sum_y (\mu_y -
+\mu'_y) f(y) = 0$ for $f = 1$, since both $\mu$ and $\mu'$ sum to $m$,
+and for every $f = \pi_U$, hence for every $f$, in particular for the
+point mass at each letter; so $\mu = \mu'$. Equation~\eqref{eq:Lmu}
+restates the injectivity.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:upper-d}, items 2 and 3]
@@ -2017,20 +2053,22 @@ which then holds $\pi_U(x_j)$; so $R_U$ holds the parity column of $U$.
 Apply to $R_U$ the carry-save weight circuit of Lemma~\ref{lem:weight},
 which uses exactly $m - h(m)$ Toffoli gates and further fresh wires,
 leaves $R_U$ unchanged, and leaves $\ell = \ceil{\log_2(m+1)}$ digit
-wires holding the binary digits of $P_U(x)$, the other wires it touched
+wires holding the binary digits of $\abs{\pi_U(x)}$, the other wires it
+touched
 holding arbitrary functions of $x$. Realize each Toffoli by the
 postselected Toffoli of Lemma~\ref{lem:toffoli}, which consumes four
 resource wires, multiplies by a nonzero scalar, and leaves the resource
 wires in fixed stabilizer states. In all $(2^d - 1)(m - h(m))$ Toffoli
 gates and $t(m, d)$ copies of $T$ are used, and since every gate
 permutes the basis strings of the data and fresh wires, the register
-holds a nonzero multiple of
+holds, with $G(x)$ the values of the remaining fresh wires,
+$\ket{\abs{\pi_U(x)}}$ the binary digits on the digit wires of $U$, and
+$\tau$ a fixed stabilizer state on the resource wires, a nonzero
+multiple of
 \begin{equation*}
-    \sum_x \ket{x} \otimes \ket{G(x)} \otimes \bigotimes_U \ket{P_U(x)}
-    \otimes \ket{\mathrm{anc}},
+    \sum_x \ket{x} \otimes \ket{G(x)} \otimes \bigotimes_U
+    \ket{\abs{\pi_U(x)}} \otimes \tau .
 \end{equation*}
-with $G(x)$ the values of the remaining fresh wires and
-$\ket{\mathrm{anc}}$ a fixed stabilizer state.
 
 Project each digit wire of each $U$ by $(\I \pm Z)/2$ onto the
 corresponding binary digit of $p_U(\mu)$, which is at most $m < 2^\ell$;
@@ -2038,10 +2076,10 @@ by Equation~\eqref{eq:Lmu} the surviving strings are exactly those of
 $L_\mu$. Then apply $(\I + X)/2$ to each wire of $G$ in turn; by
 Lemma~\ref{lem:erase} each application replaces that wire by the fixed
 factor $(\ket{0} + \ket{1})/2$ without changing the remaining sum. The
-result is a nonzero multiple of $\delta_\mu \otimes \tau$ with $\tau$ a
-stabilizer state, so Lemma~\ref{lem:projections} gives
+result is a nonzero multiple of $\delta_\mu \otimes \tau'$ with $\tau'$
+a stabilizer state, so Lemma~\ref{lem:projections} gives
 \begin{equation*}
-    \chi(\delta_\mu) = \chi(\delta_\mu \otimes \tau)
+    \chi(\delta_\mu) = \chi(\delta_\mu \otimes \tau')
     \leq \chi(\ket{0 \cdots 0} \otimes T^{\otimes t(m,d)})
     = \chi(T^{\otimes t(m,d)}),
 \end{equation*}
@@ -2208,17 +2246,20 @@ by the monotonicity of Proposition~\ref{prop:cpsi}.
 
 For the lower bound let $\Pi$ be the postselected map of
 Lemma~\ref{lem:reduction}, so $v = \Pi\psi$ is a non-stabilizer
-single-qubit vector. By Proposition~\ref{prop:cpsi},
-$\chi(\psi^{\otimes m}) \geq \chi(v^{\otimes m})$ for every $m$ and
-$c_\psi \geq c_v$. Theorem~\ref{thm:converse} gives $\chi(T^{\otimes m})
-\leq 2 \chi(v^{\otimes 3m})$, hence with $n = \floor{m/3}$ and the
-monotonicity of Proposition~\ref{prop:cpsi},
+single-qubit vector. By Equation~\eqref{eq:cpsi-mono},
+$\chi(\psi^{\otimes m}) \geq \chi(v^{\otimes m})$ for every $m$, and
+$c_\psi \geq c_v$. Let $n = \floor{m/3}$. For $m \in \{1, 2\}$, $n = 0$
+and Equation~\eqref{eq:lower-d} reads $\chi(\psi^{\otimes m}) \geq 1/2$,
+which holds because $\psi^{\otimes m} \neq 0$. For $m \geq 3$, $n \geq
+1$, and Theorem~\ref{thm:converse} with the monotonicity of
+Proposition~\ref{prop:cpsi} gives
 \begin{equation*}
     \chi(v^{\otimes m}) \geq \chi(v^{\otimes 3n}) \geq
-    \frac{\chi(T^{\otimes n})}{2},
+    \frac{\chi(T^{\otimes n})}{2}.
 \end{equation*}
-and $c_v \geq c_T/3$. For $d = 1$ the map $\Pi$ is the identity, which
-gives the single-qubit forms.
+Taking logarithms, dividing by $m$, and passing to the limit gives $c_v
+\geq c_T/3$. For $d = 1$ the map $\Pi$ is the identity, which gives the
+single-qubit forms.
 \end{proof}
 
 The identities above were also checked numerically: the expansion and
@@ -2233,9 +2274,9 @@ Lemma~\ref{lem:reduction} on random states and on the CCZ state.
 \begin{proof}[Proof of Theorem~\ref{thm:equivalence}]
 By Proposition~\ref{prop:cpsi}, $\chi(T^{\otimes m}) \geq 2^{c_T m}$ for
 every $m$, so $c_T > 0$ gives (a). Conversely, suppose that
-$\chi(T^{\otimes m}) \geq C 2^{\epsilon m}$ for constants $C, \epsilon >
-0$ and all large $m$; then $c_T$, the limit of $m^{-1} \log_2
-\chi(T^{\otimes m})$, is at least $\epsilon > 0$. So (a) is the
+$\chi(T^{\otimes m}) \geq K 2^{\alpha m}$ for constants $K, \alpha > 0$
+and all large $m$; then $c_T$, the limit of $m^{-1} \log_2
+\chi(T^{\otimes m})$, is at least $\alpha > 0$. So (a) is the
 statement $c_T > 0$. In the same way, Proposition~\ref{prop:submult}
 identifies $\csym$ with $\inf_m m^{-1} \log_2 S(m)$, so $S(m) \geq
 2^{\csym m}$ for every $m$, and (c) is the statement $\csym > 0$; and by
@@ -2255,22 +2296,22 @@ monotonicity of $\chi(T^{\otimes m})$ in $m$
 passing to the limit gives $\csym \leq 4 c_T$. Hence $c_T > 0$ if and
 only if $\csym > 0$, which is (a) $\Leftrightarrow$ (c).
 
-For (a) $\Leftrightarrow$ (b), suppose $\chi(T^{\otimes m}) \geq C
-2^{\epsilon m}$ for some $C, \epsilon > 0$ and all large $m$. Then
-$c_T \geq \epsilon$, so $\csym \geq c_T > 0$, and
+For (a) $\Leftrightarrow$ (b), suppose $\chi(T^{\otimes m}) \geq K
+2^{\alpha m}$ for some $K, \alpha > 0$ and all large $m$. Then $c_T
+\geq \alpha$, so $\csym \geq c_T > 0$, and
 Corollary~\ref{cor:middle} gives
 \begin{equation*}
     \chi(\dk{2m}{m}) \geq \frac{S(m)}{m + 1} \geq \frac{2^{\csym m}}{m +
     1},
 \end{equation*}
-which is $2^{\Omega(m)}$. Conversely suppose $\chi(\dk{2m}{m}) \geq C
-2^{\epsilon m}$ for all large $m$. Theorem~\ref{thm:transfer} with $n =
+which is $2^{\Omega(m)}$. Conversely suppose $\chi(\dk{2m}{m}) \geq K
+2^{\alpha m}$ for all large $m$. Theorem~\ref{thm:transfer} with $n =
 2m$ gives $\chi(T^{\otimes (8m - 4)}) \geq \chi(\dk{2m}{m})$; for a
 given $t$ let $m = \floor{(t + 4)/8}$, so that $8m - 4 \leq t$, and
 monotonicity gives
 \begin{equation*}
-    \chi(T^{\otimes t}) \geq \chi(T^{\otimes (8m - 4)}) \geq C
-    2^{\epsilon m} \geq C 2^{\epsilon (t - 4)/8},
+    \chi(T^{\otimes t}) \geq \chi(T^{\otimes (8m - 4)}) \geq K
+    2^{\alpha m} \geq K 2^{\alpha (t - 4)/8},
 \end{equation*}
 which is $2^{\Omega(t)}$.
 
@@ -2278,9 +2319,9 @@ For (a) $\Rightarrow$ (e): Theorem~\ref{thm:universal} gives $c_\psi
 \geq c_T/3 > 0$ for every non-stabilizer $\psi$ on any number of qubits.
 For (e) $\Rightarrow$ (d): $T$ is a non-stabilizer state. For (d)
 $\Rightarrow$ (a): if $\psi$ on $d$ qubits has $\chi(\psi^{\otimes m})
-\geq K 2^{\epsilon m}$ for all large $m$, then $\psi$ is not a
+\geq K 2^{\alpha m}$ for all large $m$, then $\psi$ is not a
 stabilizer state, since a tensor power of a stabilizer state has rank
-$1$, so $c_\psi \geq \epsilon$ and $c_T \geq c_\psi/(4(2^d - 1)) > 0$ by
+$1$, so $c_\psi \geq \alpha$ and $c_T \geq c_\psi/(4(2^d - 1)) > 0$ by
 Theorem~\ref{thm:universal}.
 
 For the quantitative statement, every single-qubit $\psi$ is
