@@ -2279,8 +2279,6 @@ gives $\max_{\psi \in U} \chi(\psi) \geq S(U)$ and shows that the
 maximum is attained off a finite union of proper subspaces.
 \end{proof}
 
-The only input is the finiteness of $\Stab_m$ up to scalars.
-
 \begin{proof}[Proof of Proposition~\ref{prop:submult}]
 Split the $a + b$ qubits into a block $B_1$ of size $a$ and a block
 $B_2$ of size $b$. A symmetric function of $x \in \F_2^{a+b}$ is a
@@ -2313,19 +2311,15 @@ gives
 and each summand is at most $\chi(\dk{2m}{m})$.
 \end{proof}
 
-The restriction to $\dk{2m}{m}$ alone is what pins the middle layer
-rather than some layer.
-
 \begin{proof}[Proof of Lemma~\ref{lem:small}]
-A set of vectors whose span contains $\Sym_m$ has at least $\dim \Sym_m
-= m + 1$ elements. For the upper bound, the vector $\phi_z^{\otimes m}
-= \sum_k z^k \delta_{m,k}$ has the coordinates $(1, z, \dots, z^m)$ in
-the basis $\delta_{m,0}, \dots, \delta_{m,m}$ of $\Sym_m$, so any $m +
-1$ of these vectors with distinct values of $z$ are linearly
-independent, by the Vandermonde determinant, and span $\Sym_m$. For
-each of the five values $z \in \{0, 1, i, -1, -i\}$ the vector $\phi_z$
-is a single-qubit stabilizer state, so $\phi_z^{\otimes m}$ is a
-stabilizer state, and $m + 1 \leq 5$.
+The lower bound is $\dim \Sym_m = m + 1$. For $z \in \{0, 1, i, -1,
+-i\}$ the vector $\phi_z$ is a single-qubit stabilizer state, so
+$\phi_z^{\otimes m} = \sum_k z^k \delta_{m,k}$ is a stabilizer state
+with coordinates $(1, z, \dots, z^m)$ in the Dicke basis of $\Sym_m$;
+for $m \leq 4$ any $m + 1$ of these five vectors are linearly
+independent by the Vandermonde determinant and span $\Sym_m$. The
+equality $S(m) = m + 1$ holds for all $m \leq 5$
+by~\cite{bravyi2019simulation}.
 \end{proof}
 
 \begin{proof}[Proof of Lemma~\ref{lem:fiveblock}]
@@ -2393,10 +2387,8 @@ $\delta_{5,5}$ are
 \end{equation*}
 This is $\phi_x^{\otimes 5} = \sum_j x^j \delta_{5,j}$.
 
-The identity is a finite polynomial identity in $x$, and it was also
-checked coefficient by coefficient over $\mathbb{Q}[x]$ on all $32$
-amplitudes, with $A_1$, $A_2$, $A_3$ built from the right sides of
-Equation~\eqref{eq:omegas}.
+The identity was also checked coefficient by coefficient over
+$\mathbb{Q}[x]$ on all $32$ amplitudes.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:lift}]
