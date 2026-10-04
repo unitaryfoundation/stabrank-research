@@ -2310,6 +2310,106 @@ $(2^d - 1)(m - h(m))$ at $d \leq 3$, Equation~\eqref{eq:design} at $n
 \leq 2$, Equation~\eqref{eq:moments} at $n \leq 3$, and
 Lemma~\ref{lem:reduction} on random states and on the CCZ state.
 
+\begin{proof}[Proof of Proposition~\ref{prop:ccz}]
+Let $\op{CCZ}_{abc}$ be the gate on three qubits $a, b, c$ with
+$\op{CCZ}_{abc} \ket{x} = (-1)^{x_a x_b x_c} \ket{x}$, so that
+$\op{Toffoli} = H_c\, \op{CCZ}_{abc}\, H_c$ and $\op{CCZ}_{abc}
+\ket{+}^{\otimes 3} = \ccz$, with $\ccz$ as in Equation~\eqref{eq:ccz}.
+Let $\psi$ be a vector on a register containing $a, b, c$, and adjoin a
+fresh register of three qubits in the state $\ccz$. The CNOT gates with
+controls $a, b, c$ and targets the three fresh qubits, followed by the
+restriction of the fresh register to $000$, apply the gate to $\psi$
+with no scalar,
+\begin{equation}
+    \label{eq:inject-ccz}
+    (\I \otimes \bra{000})\, \op{CNOT}(c, 3)\, \op{CNOT}(b, 2)\,
+    \op{CNOT}(a, 1)\, (\psi \otimes \ccz) = \op{CCZ}_{abc}\, \psi,
+\end{equation}
+since the CNOT gates send $\ket{x} \otimes \ket{y}$ to $\ket{x} \otimes
+\ket{y + (x_a, x_b, x_c)}$ and the restriction keeps the terms with $y =
+(x_a, x_b, x_c)$, whose coefficient in $\ccz$ is $(-1)^{x_a x_b x_c}$.
+Conjugating by $H_c$, one copy of $\ccz$, Clifford gates, and one
+restriction apply a Toffoli gate to any input exactly, in place of the
+four magic states of Lemma~\ref{lem:toffoli}.
+
+For the first inequality of Equation~\eqref{eq:transfer-ccz}, run the
+proof of Theorem~\ref{thm:transfer} with each of the $n - h(n)$ Toffoli
+gates of Lemma~\ref{lem:weight} realized by
+Equation~\eqref{eq:inject-ccz} instead of Lemma~\ref{lem:toffoli}. The
+composed map is postselected, the fresh registers are deleted by the
+restrictions, and the output is a nonzero multiple of $\dk{n}{k} \otimes
+\tau'$ with $\tau'$ a stabilizer state, so Lemma~\ref{lem:projections}
+and the invariance of $\chi$ under stabilizer tensor factors give
+$\chi(\dk{n}{k}) \leq \chi(\ket{0 \cdots 0} \otimes \ccz^{\otimes (n -
+h(n))}) = \chi(\ccz^{\otimes (n - h(n))})$. The second inequality is the
+same replacement in the proof of items~2 and~3 of
+Theorem~\ref{thm:upper-d}, whose circuit uses $(q - 1)(m - h(m))$
+Toffoli gates: it gives $\chi(\delta_\mu) \leq \chi(\ccz^{\otimes (q -
+1)(m - h(m))})$ for every $\mu \in \mathcal{M}_{m,d}$, and subadditivity
+over the $\binom{m + q - 1}{q - 1}$ terms of $\psi^{\otimes m} =
+\sum_\mu \psi^\mu \delta_\mu$ gives the bound.
+
+For $\chi(\ccz^{\otimes k}) \leq \chi(\psi^{\otimes 6k})$ let $\Pi$ be
+the postselected map of Lemma~\ref{lem:reduction}, so that $v = \Pi
+\psi$ is a non-stabilizer single-qubit vector. Equation~\eqref{eq:cpsi-mono}
+and the third inequality of Equation~\eqref{eq:converse-chain} give
+$\chi(\ccz^{\otimes k}) \leq \chi(v^{\otimes 6k}) \leq
+\chi(\psi^{\otimes 6k})$.
+
+For the exponents, $c_\ccz$ exists by Proposition~\ref{prop:cpsi}.
+Taking logarithms in $\chi(\ccz^{\otimes k}) \leq \chi(\psi^{\otimes
+6k})$ and dividing by $6k$ gives $c_\ccz \leq 6 c_\psi$. The first two
+inequalities of Equation~\eqref{eq:converse-chain} give $\chi(T^{\otimes
+(2k + 1)}) \leq 2 \chi(\ccz^{\otimes k})$, so
+\begin{equation*}
+    \frac{\log_2 \chi(T^{\otimes (2k + 1)})}{2k + 1}
+    \leq \frac{1}{2k + 1} + \frac{k}{2k + 1}\,
+    \frac{\log_2 \chi(\ccz^{\otimes k})}{k},
+\end{equation*}
+and letting $k \to \infty$ gives $2 c_T \leq c_\ccz$. For $c_\ccz \leq
+4 c_T$, the input $\ket{+} \otimes \ket{+} \otimes \ket{0}$ satisfies
+$\op{Toffoli}(\ket{+} \otimes \ket{+} \otimes \ket{0}) = H_c\, \ccz /
+\sqrt 2$, so Lemma~\ref{lem:toffoli} gives a postselected map sending
+$\ket{+} \otimes \ket{+} \otimes \ket{0} \otimes T^{\otimes 4}$ to a
+nonzero multiple of $H_c\, \ccz \otimes \ket{+}$; tensoring $k$ copies
+of this map, and using that Clifford unitaries and stabilizer tensor
+factors preserve $\chi$, gives $\chi(\ccz^{\otimes k}) \leq
+\chi(T^{\otimes 4k})$ for every $k \geq 0$, and taking logarithms and
+dividing by $4k$ gives $c_\ccz \leq 4 c_T$. The second inequality of
+Equation~\eqref{eq:transfer-ccz}, with $\binom{m + q - 1}{q - 1} \leq
+(m + 1)^{q - 1}$, $(q - 1)(m - h(m)) \leq (q - 1) m$, and the
+monotonicity of $\chi(\ccz^{\otimes n})$ in $n$
+(Proposition~\ref{prop:cpsi}), gives
+\begin{equation*}
+    \frac{\log_2 \chi(\psi^{\otimes m})}{m}
+    \leq \frac{(q - 1) \log_2 (m + 1)}{m}
+    + (q - 1)\, \frac{\log_2 \chi(\ccz^{\otimes (q - 1) m})}{(q - 1) m},
+\end{equation*}
+whose right side tends to $(q - 1)\, c_\ccz$. For the spanning number,
+$S(m) \leq \sum_k \chi(\dk{m}{k})$ by the chain of the proof of
+Corollary~\ref{cor:middle}, and the first inequality of
+Equation~\eqref{eq:transfer-ccz} with $n = m$, $h(m) \geq 1$, and
+monotonicity give $S(m) \leq (m + 1)\, \chi(\ccz^{\otimes (m - 1)})$, so
+$\csym \leq c_\ccz$. Since $T^{\otimes m} \in \Sym_m$, $\chi(T^{\otimes
+m}) \leq S(m)$ and $c_T \leq \csym$. For a single-qubit $\psi$, either
+$\psi$ is proportional to $\ket{1}$ and $\chi(\psi^{\otimes m}) = 1$, or
+$\psi^{\otimes m} \in \Sym_m$ and $\chi(\psi^{\otimes m}) \leq S(m)$;
+either way $c_\psi \leq \csym$, which with $c_\ccz / 6 \leq c_\psi$ and
+$\csym \leq c_\ccz$ gives the single-qubit chain.
+\end{proof}
+
+The lower bound in Equation~\eqref{eq:lower-d} holds with the same
+constant for non-stabilizer states $\psi_m$ on $d(m)$ qubits, whatever
+the growth of $d(m)$, because its proof has no $d$-dependence:
+Lemma~\ref{lem:reduction} produces a non-stabilizer single-qubit vector
+$v_m = \Pi_m \psi_m$ for every $d$, Equation~\eqref{eq:cpsi-mono} gives
+$\chi(\psi_m^{\otimes m}) \geq \chi(v_m^{\otimes m})$, and
+Theorem~\ref{thm:converse} with the monotonicity of
+Proposition~\ref{prop:cpsi} gives $\chi(v_m^{\otimes m}) \geq
+\chi(T^{\otimes \floor{m/3}}) / 2$ for $m \geq 3$, the cases $m \in \{1,
+2\}$ being trivial. Only the finite inequality is asserted, since a
+family on a growing number of qubits has no exponent.
+
 \subsection{The equivalence theorem}
 
 \begin{proof}[Proof of Theorem~\ref{thm:equivalence}]
