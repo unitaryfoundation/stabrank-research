@@ -525,8 +525,8 @@ string $y$, and $\phi_x^{\otimes (n + n')} = \phi_x^{\otimes n} \otimes
         o_3 &= \delta_{5,5},
     \end{aligned}
 \end{equation}
-and for $p = 1, 2, 3$ let $\Omega_p \colon \complex^2 \to \Sym_5$ be the
-linear map with $\Omega_p \ket{0} = e_p$ and $\Omega_p \ket{1} = o_p$;
+and for $p = 1, 2, 3$ let $A_p \colon \complex^2 \to \Sym_5$ be the
+linear map with $A_p \ket{0} = e_p$ and $A_p \ket{1} = o_p$;
 put $L_1 = X$, $L_2 = XZ$, and $L_3 = Z$. Let $V \colon \complex^2 \to
 (\complex^2)^{\otimes 5}$ be the isometry with $V \ket{\epsilon} =
 \ket{\epsilon \epsilon \epsilon \epsilon \epsilon}$ for $\epsilon \in
@@ -535,28 +535,28 @@ CZ_{ij}$ be the product of the ten controlled-$Z$ gates on five qubits.
 
 A Clifford isometry from one qubit to five is a map $v \mapsto C (v
 \otimes \ket{0000})$ with $C$ a Clifford unitary on five qubits; it maps
-stabilizer states to stabilizer states. When a map $A$ from one qubit to
-five is applied to the first qubit of a register, written $A \otimes
+stabilizer states to stabilizer states. When a map $M$ from one qubit to
+five is applied to the first qubit of a register, written $M \otimes
 \I$, the image register has four more qubits than the source.
 
 \begin{lemma}
 \label{lem:fiveblock}
 The six vectors in~\eqref{eq:slots} form a basis of $\Sym_5$, so that
-$\Sym_5 = \Omega_1 \complex^2 \oplus \Omega_2 \complex^2 \oplus
-\Omega_3 \complex^2$; the maps are
+$\Sym_5 = A_1 \complex^2 \oplus A_2 \complex^2 \oplus
+A_3 \complex^2$; the maps are
 \begin{equation}
     \label{eq:omegas}
-    \Omega_1 = 4 H^{\otimes 5} V H, \qquad
-    \Omega_2 = 4 K_5 H^{\otimes 5} V H, \qquad
-    \Omega_3 = V,
+    A_1 = 4 H^{\otimes 5} V H, \qquad
+    A_2 = 4 K_5 H^{\otimes 5} V H, \qquad
+    A_3 = V,
 \end{equation}
-so each $\Omega_p$ is a nonzero scalar times a Clifford isometry; and
+so each $A_p$ is a nonzero scalar times a Clifford isometry; and
 \begin{equation}
     \label{eq:fiveblock}
     \phi_x^{\otimes 5}
-    = \frac{x (1 + x^2)}{2}\, \Omega_1 X \phi_x
-    + \frac{x (1 - x^2)}{2}\, \Omega_2 X Z \phi_x
-    + (1 - x^4)\, \Omega_3 Z \phi_x .
+    = \frac{x (1 + x^2)}{2}\, A_1 X \phi_x
+    + \frac{x (1 - x^2)}{2}\, A_2 X Z \phi_x
+    + (1 - x^4)\, A_3 Z \phi_x .
 \end{equation}
 \end{lemma}
 
@@ -564,13 +564,13 @@ so each $\Omega_p$ is a nonzero scalar times a Clifford isometry; and
 \label{thm:lift}
 Let $a, q \geq 0$ with $a + q \geq 1$, and let $s_1, \dots, s_r$ be
 stabilizer states on $a + q$ qubits whose span contains $\Sym_{a+q}$.
-For $p = (p_1, \dots, p_a) \in \{1, 2, 3\}^a$ let $\Omega_p =
-\Omega_{p_1} \otimes \cdots \otimes \Omega_{p_a}$ and $L_p = L_{p_1}
+For $p = (p_1, \dots, p_a) \in \{1, 2, 3\}^a$ let $A_p =
+A_{p_1} \otimes \cdots \otimes A_{p_a}$ and $L_p = L_{p_1}
 \otimes \cdots \otimes L_{p_a}$ act on the first $a$ qubits, each
-$\Omega_{p_j}$ replacing its qubit by five. Then the $3^a r$ vectors
+$A_{p_j}$ replacing its qubit by five. Then the $3^a r$ vectors
 \begin{equation}
     \label{eq:lifted}
-    (\Omega_p L_p \otimes \I)\, s_i,
+    (A_p L_p \otimes \I)\, s_i,
 \end{equation}
 for $p \in \{1, 2, 3\}^a$ and $1 \leq i \leq r$, are nonzero scalar
 multiples of stabilizer states on $5a + q$ qubits whose span contains
@@ -639,7 +639,7 @@ $(c^{*}_k + o(1)) \binom{n}{k}$; through Theorem~\ref{thm:transfer},
 $c^{*}_k > 0$ at any $k \geq 3$ is a superquadratic lower bound for the
 magic state.
 
-\begin{corollary}
+\begin{proposition}
 \label{cor:pascal}
 For $1 \leq k \leq n - 1$,
 \begin{equation}
@@ -648,7 +648,11 @@ For $1 \leq k \leq n - 1$,
     \chi(\dk{n-1}{k-1}) \bigr\}.
 \end{equation}
 In particular $\chi(\dk{n}{k})$ is nondecreasing in $n$ for fixed $k$.
-\end{corollary}
+\end{proposition}
+
+Both slices of $\dk{n}{k}$ along one qubit are Dicke states and
+restriction does not increase the rank; proved in
+Appendix~\ref{app:lower}.
 
 For a $k$-uniform hypergraph $H$ on the vertex set $\{1, \dots, v\}$ we
 identify an edge $e \subseteq \{1, \dots, v\}$ with the string $\ind{e}
@@ -758,8 +762,6 @@ products of $W$ states in Section~\ref{sec:second} gives a second proof
 of the lower bound $\chi(\wst{n}) \geq \ceil{n/2}$ through a symmetry
 lemma, so the paper carries both the projection-separation proof and the
 symmetry-lemma proof of that bound.
-\todo{Labib's proof, ported from his manuscript and checked
-independently (review of 2026-10-04); to be merged with his text.}
 
 \subsection{The second layer and two copies of the \texorpdfstring{$W$}{W} state}
 \label{sec:second}
@@ -1039,7 +1041,7 @@ with $4 \leq n \leq 8$ are Table~\ref{tab:values}, reflected by
 $\chi(\dk{n}{k}) = \chi(\dk{n}{n-k})$; the cells $k = 1$ and $k = n -
 1$ are Theorem~\ref{thm:W}; the cells $k = 0$, $k = n$, and $\dk{2}{1}$
 are stabilizer states; and the row $n = 9$ shows the lower bounds that
-Corollary~\ref{cor:pascal} propagates from Theorem~\ref{thm:d72}, where
+Proposition~\ref{cor:pascal} propagates from Theorem~\ref{thm:d72}, where
 no upper bound is recorded. A heavy outline marks the cells at
 which the inequality~\eqref{eq:pascal} is strict, that is, the rank
 exceeds the rank of both cells above it.}
@@ -1147,7 +1149,7 @@ integer arithmetic with a stored record. The machine-checked statements
 are the following.
 \begin{enumerate}
 \item The explicit witnesses of Table~\ref{tab:values} and
-    Corollary~\ref{cor:pascal}.
+    Proposition~\ref{cor:pascal}.
 \item The first inequality of Theorem~\ref{thm:transfer} for every $n$
     and every $k \leq n$, with the exact count $n - h(n)$: the step
     lemmas (rank monotonicity under the gates and projectors the circuit
@@ -2568,7 +2570,7 @@ The pairs $\{e_1, e_2\}$ and $\{o_1, o_2\}$ span $\{\delta_{5,0} +
 \delta_{5,3}\}$; with $e_3 = \delta_{5,0}$ and $o_3 = \delta_{5,5}$ the
 six vectors span all of $\delta_{5,0}, \dots, \delta_{5,5}$, so they are
 a basis of the six-dimensional space $\Sym_5$, and $\Sym_5$ is the
-direct sum of the three two-dimensional images $\Omega_p \complex^2$.
+direct sum of the three two-dimensional images $A_p \complex^2$.
 
 For~\eqref{eq:omegas}: for $\epsilon \in \{0, 1\}$, $V H \ket{\epsilon}
 = (\ket{00000} + (-1)^\epsilon \ket{11111})/\sqrt 2$, and applying
@@ -2588,15 +2590,15 @@ The third is the definition of $V$.
 The isometry $V$ is $v \mapsto C_3 (v \otimes \ket{0000})$ for the
 product $C_3$ of the four
 controlled-NOT gates from the first qubit to the other four, so each
-$\Omega_p$ is a nonzero scalar times $v \mapsto C_p (v \otimes
+$A_p$ is a nonzero scalar times $v \mapsto C_p (v \otimes
 \ket{0000})$ with $C_p$ Clifford: $C_1 = H^{\otimes 5} C_3 (H \otimes
 \I)$ and $C_2 = K_5 C_1$. If $s$ is a stabilizer state on $1 + n$
 qubits and $L$ a Pauli operator on one qubit, then $(L \otimes \I) s$
 is a stabilizer state, so is $(L \otimes \I) s \otimes \ket{0000}$ after
 the qubit permutation that places the four ancilla qubits after the
 first qubit, and applying $C_p \otimes \I$ keeps it one; the result is
-$(\Omega_p L \otimes \I) s$ up to the scalar, and it is nonzero because
-$\Omega_p$ is injective.
+$(A_p L \otimes \I) s$ up to the scalar, and it is nonzero because
+$A_p$ is injective.
 
 For~\eqref{eq:fiveblock}, $X \phi_x = x \ket{0} + \ket{1}$, $X Z
 \phi_x = -x \ket{0} + \ket{1}$, and $Z \phi_x = \ket{0} - x \ket{1}$,
@@ -2629,8 +2631,8 @@ This is $\phi_x^{\otimes 5} = \sum_j x^j \delta_{5,j}$.
 
 The identity is a finite polynomial identity in $x$, and it was also
 checked coefficient by coefficient over
-$\mathbb{Q}[x]$ on all $32$ amplitudes, with $\Omega_1$, $\Omega_2$,
-$\Omega_3$ built from the right sides of~\eqref{eq:omegas}.
+$\mathbb{Q}[x]$ on all $32$ amplitudes, with $A_1$, $A_2$,
+$A_3$ built from the right sides of~\eqref{eq:omegas}.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:lift}]
@@ -2646,7 +2648,7 @@ and for $p \in \{1, 2, 3\}^a$ let $f_p = \prod_{j=1}^{a} f_{p_j}$, a
 polynomial with coefficients $f_{p,n}$, so that $f_p(x) = \sum_n
 f_{p,n} x^n$. Lemma~\ref{lem:fiveblock} reads
 \begin{equation*}
-    \phi_x^{\otimes 5} = \sum_{p=1}^{3} f_p(x)\, \Omega_p L_p \phi_x.
+    \phi_x^{\otimes 5} = \sum_{p=1}^{3} f_p(x)\, A_p L_p \phi_x.
 \end{equation*}
 Taking the tensor product of $a$ copies of this identity with
 $\phi_x^{\otimes q}$, and
@@ -2656,15 +2658,15 @@ using $\phi_x^{\otimes (5a + q)} = (\phi_x^{\otimes 5})^{\otimes a}
 \begin{equation}
     \label{eq:expanded}
     \phi_x^{\otimes (5a + q)} = \sum_{p \in \{1, 2, 3\}^a} f_p(x)\,
-    (\Omega_p L_p \otimes \I)\, \phi_x^{\otimes (a + q)}.
+    (A_p L_p \otimes \I)\, \phi_x^{\otimes (a + q)}.
 \end{equation}
-Both sides are vectors with polynomial entries, and the maps $\Omega_p
+Both sides are vectors with polynomial entries, and the maps $A_p
 L_p \otimes \I$ do not depend on $x$. Comparing the coefficients of
 $x^k$ on both sides of~\eqref{eq:expanded},
 \begin{equation}
     \label{eq:coefficient}
     \delta_{5a+q,k} = \sum_{p \in \{1, 2, 3\}^a} \sum_{i=0}^{a+q}
-    f_{p,k-i}\, (\Omega_p L_p \otimes \I)\, \delta_{a+q,i}
+    f_{p,k-i}\, (A_p L_p \otimes \I)\, \delta_{a+q,i}
 \end{equation}
 for every $0 \leq k \leq 5a + q$. Each $\delta_{a+q,i}$ lies in
 $\Sym_{a+q} \subseteq \Span(s_1, \dots, s_r)$, so each
@@ -2672,8 +2674,8 @@ $\delta_{5a+q,k}$ lies in the span of the vectors~\eqref{eq:lifted},
 and so does $\Sym_{5a+q}$.
 
 Each vector~\eqref{eq:lifted} is obtained
-from $s_i$ by applying $\Omega_{p_1} L_{p_1} \otimes \I, \dots,
-\Omega_{p_a} L_{p_a} \otimes \I$ in turn to the first $a$ qubits, each
+from $s_i$ by applying $A_{p_1} L_{p_1} \otimes \I, \dots,
+A_{p_a} L_{p_a} \otimes \I$ in turn to the first $a$ qubits, each
 application keeping a nonzero scalar multiple of a stabilizer state by
 Lemma~\ref{lem:fiveblock}. Taking $r = S(a + q)$
 gives~\eqref{eq:lift}; the last form is the substitution $m = 5a + q$,
@@ -2717,7 +2719,7 @@ semicontinuity of border rank on secant varieties, and the values $S(m)
 constants, linear bounds, and the \texorpdfstring{$W$}{W} theorem}
 \label{app:lower}
 
-\begin{proof}[Proof of Corollary~\ref{cor:pascal}]
+\begin{proof}[Proof of Proposition~\ref{cor:pascal}]
 The slices of $\delta_{n,k}$ along the first qubit are $\delta_{n-1,k}$
 and $\delta_{n-1,k-1}$ by~\eqref{eq:slices}, and slices are
 restrictions, so Lemma~\ref{lem:projections}, applied to any
@@ -2837,10 +2839,6 @@ translate meets the target in at most two points. At the second layer
 the translate meets the target in $\Theta(n)$ points.
 
 \subsection{The \texorpdfstring{$W$}{W} theorem}
-
-\todo{Labib's proof, ported from his manuscript into the notation of
-this paper and checked independently (review of 2026-10-04); to be
-merged with his text.}
 
 Write $g_n = \delta_{n,0} + \delta_{n,1} = \ind{\{x \in \F_2^n : \abs{x}
 \leq 1\}}$, so that $g_1 = \ket{0} + \ket{1}$, and put $\chi(g_0) = 1$
@@ -3309,7 +3307,7 @@ enumeration of lifts of the unique base decomposition is empty.
 
 \begin{proof}[Proof of Theorem~\ref{thm:d72}]
 Write $\delta_{7,2} = \ket{0} \otimes \delta_{6,2} + \ket{1} \otimes
-\delta_{6,1}$. Since $\chi(\dk{6}{2}) = 3$, Corollary~\ref{cor:pascal}
+\delta_{6,1}$. Since $\chi(\dk{6}{2}) = 3$, Proposition~\ref{cor:pascal}
 gives $\chi(\dk{7}{2}) \geq 3$. Suppose $\chi(\dk{7}{2}) = 3$. By
 Lemma~\ref{lem:slice}, item 4, a decomposition with three terms
 restricts on the slice $x_1 = 0$ to a three-term decomposition of
@@ -3334,7 +3332,7 @@ $\chi(\dk{7}{2}) \geq 5$.
 Theorem~\ref{thm:table}]
 Since $\dk{7}{2}$ is a slice of $\dk{8}{2}$ and of $\dk{8}{3}$, and
 $\dk{8}{3}$ is a slice of $\dk{9}{4}$,
-Corollary~\ref{cor:pascal} gives $\chi \geq 5$ at $(8,2)$, $(8,3)$, and
+Proposition~\ref{cor:pascal} gives $\chi \geq 5$ at $(8,2)$, $(8,3)$, and
 $(9,4)$. The table combines these lower bounds with the linear bound and
 the witnesses above, and the uniqueness statements are
 Proposition~\ref{prop:exact}(b) and (d), since the four states have
@@ -3343,7 +3341,7 @@ ones with two and three terms counted there.
 \end{proof}
 
 Certificates. The upper-bound witnesses are machine-checked, as are
-Corollary~\ref{cor:pascal} and the instances of
+Proposition~\ref{cor:pascal} and the instances of
 Theorem~\ref{thm:transfer} for $n \leq 8$. The lower bounds attributed
 to the linear bound rest on the prose of Appendix~\ref{app:lower},
 including the proof of Theorem~\ref{thm:W}. The uniqueness statements of
