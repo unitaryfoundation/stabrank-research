@@ -462,13 +462,12 @@ weight over $\F_2$~\cite{boyar2008tight}, so it is optimal for computing
 all digits of the weight; computing only the indicator of one layer
 might be cheaper.
 
-The Dicke preparation circuits in print,
-deterministic~\cite{bartschi2019dicke} or measurement-based and
-exact~\cite{yu2024efficient, luo2026constant}, are optimized for depth,
+The Dicke preparation circuits in print are optimized for depth,
 ancilla count, or total gate count rather than for the number of
-non-Clifford gates, and the Hamming-weight register
-of~\cite{gidney2018halving} is costed there at $4n$ gates $T$. Proved in
-Appendix~\ref{app:transfer}.
+non-Clifford gates, whether deterministic~\cite{bartschi2019dicke} or
+measurement-based and exact~\cite{yu2024efficient, luo2026constant},
+and the Hamming-weight register of~\cite{gidney2018halving} has
+$T$-count $4n$ there. Proved in Appendix~\ref{app:transfer}.
 
 \subsection{The spanning number and the middle layer}
 \label{sec:spanning}
@@ -1044,23 +1043,20 @@ with $4 \leq n \leq 8$ are Table~\ref{tab:values}, reflected by
 $\chi(\dk{n}{k}) = \chi(\dk{n}{n-k})$; the cells $k = 1$ and $k = n - 1$
 are Theorem~\ref{thm:W}; the cells $k = 0$, $k = n$, and $\dk{2}{1}$ are
 stabilizer states; and the row $n = 9$ shows the lower bounds that
-Proposition~\ref{cor:pascal} propagates from Theorem~\ref{thm:d72},
-where no upper bound is recorded. A heavy outline marks the cells at
+Proposition~\ref{cor:pascal} propagates from Theorem~\ref{thm:d72} and
+the upper bounds of the nine-qubit decompositions recorded in
+Appendix~\ref{app:exact}. A heavy outline marks the cells at
 which the inequality in Equation~\eqref{eq:pascal} is strict, that is,
 the rank exceeds the rank of both cells above it.}
 \label{fig:pascal}
 \end{figure}
 
 \todo{decide whether to run the rank-$5$ exclusion at $(7,2)$, which
-would settle $\chi(\dk{7}{2}) = \chi(\dk{8}{3}) = 6$. The absolute
-estimates
-(the costing note of 2026-09-30, after the filtration filters) are
-$31{,}000$ to $38{,}000$ CPU-hours with the present matchers, $3{,}400$
-to $5{,}800$ with the two compiled kernels (the earlier ``about
-$1{,}000$'' omitted two stages), and $1{,}500$ to $2{,}800$ with a third
-compiled path, four to seven days on a sixteen-core machine, against
-$217$ for the rank-$4$ run; all are estimates, and these figures stay
-out of the prose.}
+would settle $\chi(\dk{7}{2}) = \chi(\dk{8}{3}) = 6$. Estimate after the
+orbit reduction under the twisted symmetry group (costing of
+2026-10-04): $340$ to $450$ node-hours on Perlmutter; production is
+authorized up to $600$ once the measured rate confirms the estimate and
+the soundness lemma is written. These figures stay out of the prose.}
 
 \section{Concluding remarks}
 \label{sec:open}
@@ -1090,7 +1086,7 @@ $\gamma(a, b) \geq ab/4$ for all $a, b \geq 1$, with equality at $(2k,
 The conjecture holds at every cell with $ab \leq 20$
 (Proposition~\ref{prop:gamma-small} and Theorem~\ref{thm:wproduct}). The
 first cells whose values can refute it are $(3,7)$, $(3,8)$, and
-$(4,6)$, at each of which the lower bound $5$ would do so. It would give
+$(4,6)$, at each of which the value $5$ would refute it. It would give
 $\chi(\dk{n}{2}) = \Theta(n^2)$ with $1/16 \leq c^{*} \leq 3/32$.
 
 One route to the conjecture is separability. Call an optimal
@@ -1112,8 +1108,7 @@ b \geq a_0$ is $c$-separable, then
 for all $a, b \geq 1$. The reason is that a Pauli projector whose
 $X$-part has weight two on one side maps $\psi_{a,b}$ to a copy of
 $\psi_{a-2,b}$ or $\psi_{a,b-2}$ up to a stabilizer tensor factor, so
-a drop of $cb$ per two rows accumulates to $(c/2)\, ab$. Every optimal
-decomposition at $(3,3)$, $(3,4)$, and $(4,4)$ is $1/3$-separable. \todo{Labib's input on the two-copy $W$
+a drop of $cb$ per two rows accumulates to $(c/2)\, ab$. Every optimal decomposition at $(4,4)$ is $1/2$-separable. \todo{Labib's input on the two-copy $W$
 question: whether the projection-separation induction has a product
 version in which a projection kills a term while deleting a bounded
 number of edges of $K_{m,m}$ rather than a whole star, and whether
@@ -1842,9 +1837,12 @@ restriction sends $\delta_{6,1} - \delta_{6,5}$ to
     \wst{4} = \ket{1000} + \ket{0100} + \ket{0010} + \ket{0001}.
 \end{equation*}
 By Lemma~\ref{lem:erase}, applying $(\I + X)/2$ to the first qubit of a
-vector $\sum_x \phi(x) \ket{o(x)} \otimes \ket{g(x)}$ leaves $\bigl(
-\sum_x \phi(x) \ket{o(x)} \bigr) \otimes (\ket{0} + \ket{1})/2$. On
-$\wst{4}$ this gives
+vector $\sum_x \phi(x) \ket{o(x)} \otimes \ket{g(x)}$ leaves
+\begin{equation*}
+    \Bigl( \sum_x \phi(x) \ket{o(x)} \Bigr) \otimes
+    \frac{\ket{0} + \ket{1}}{2} .
+\end{equation*}
+On $\wst{4}$ this gives
 \begin{equation*}
     \upsilon_3 = \ket{000} + \ket{100} + \ket{010} + \ket{001}
 \end{equation*}
@@ -2370,7 +2368,8 @@ Equation~\eqref{eq:f}, and in each case $\abs{v_0}^2 \abs{v_1}^2
 (\abs{v_0}^2 - \abs{v_1}^2) = 0$.
 
 If every $v_s$ were zero or a stabilizer state, every summand on the
-left of Equation~\eqref{eq:moments} with $n = d - 1$ would vanish, while
+left of Equation~\eqref{eq:moments}, Lemma~\ref{lem:moments}, with $n
+= d - 1$ would vanish, while
 the right side is $\kappa_{d-1} (p_a - p_b)(p_a p_b + 2g) \neq 0$. So
 some $v_s$ is a non-stabilizer single-qubit vector. Writing $s =
 C'^\dagger \ket{0^{d-1}}$ up to phase for a Clifford $C'$, the map $\psi
@@ -3162,6 +3161,10 @@ Equations~\eqref{eq:rank2}, \eqref{eq:six}, \eqref{eq:chain},
 machine-checked against the canonical-form definition of a stabilizer
 state; an independent six-term decomposition of $\dk{8}{2}$ found by an
 annealing search is verified in exact arithmetic.
+On nine qubits, decompositions found by an annealing search and
+verified in exact arithmetic give $\chi(\dk{9}{2}) \leq 8$,
+$\chi(\dk{9}{3}) \leq 8$, and $\chi(\dk{9}{4}) \leq 6$; these are the
+upper bounds of the row $n = 9$ of Figure~\ref{fig:pascal}.
 
 \subsection{Lower bounds from the linear bound}
 
@@ -3565,10 +3568,15 @@ These sets partition $E(K_{m,m})$, so subadditivity gives
     \gamma(m, m) \leq q^2 \gamma(a, a) + 2r \Bigceil{\frac{m}{2}} \leq
     q^2 \gamma(a, a) + a(m + 1).
 \end{equation*}
-Dividing by $m^2$ and letting $m \to \infty$ gives $\limsup_m \gamma(m,
-m)/m^2 \leq \gamma(a, a)/a^2$ for every $a$, hence $\limsup_m \gamma(m,
-m)/m^2 \leq c^{**}$, while $\liminf_m \gamma(m, m)/m^2 \geq \inf_m
-\gamma(m, m)/m^2 = c^{**}$. So the limit exists and equals $c^{**}$,
+Dividing by $m^2$ and letting $m \to \infty$ gives, for every $a$,
+\begin{equation*}
+    \limsup_{m} \frac{\gamma(m, m)}{m^2} \leq \frac{\gamma(a, a)}{a^2},
+\end{equation*}
+hence $\limsup_m \gamma(m, m)/m^2 \leq c^{**}$, while
+\begin{equation*}
+    \liminf_{m} \frac{\gamma(m, m)}{m^2}
+    \geq \inf_{m} \frac{\gamma(m, m)}{m^2} = c^{**}.
+\end{equation*} So the limit exists and equals $c^{**}$,
 and $c^{**} = 0$ if and only if $\gamma(m, m) = o(m^2)$.
 \end{proof}
 
@@ -4128,6 +4136,10 @@ measured margin, and the survivors are decided exactly.
 \label{thm:rank4}
 $\delta_{7,2}$ has no decomposition with four terms.
 \end{theorem}
+\todo{certificate: the H3 stage is being re-run under the fixed candidate
+memo and the whole exclusion is being re-run from the regenerated census
+on Perlmutter (2026-10-04); remove this note when the records are
+committed.}
 
 \begin{proof}
 Suppose that $\delta_{7,2} = \sum_{j \leq 4} c_j s_j$ with stabilizer
