@@ -330,6 +330,11 @@ def build_d10_5():
 
 # ---------------------------------------------------------------- records --
 
+def sp_is_zero(c):
+    import sympy as sp
+    return sp.simplify(sp.sympify(c)) == 0
+
+
 def make_record(spec, terms, notes, method, extra=None):
     name, n, tvec, desc = parse_target(spec)
     k = int(spec.split(",")[1].rstrip(")"))
@@ -400,7 +405,8 @@ def verify_record(path):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("cmd", choices=["build", "verify", "from-hit", "d105-from-w1w9"])
+    ap.add_argument("cmd", choices=["build", "verify", "from-hit", "d105-from-w1w9",
+                                    "d104-from-d102"])
     ap.add_argument("files", nargs="*")
     ap.add_argument("--out", default=DEFAULT_OUT)
     ap.add_argument("--notes", default="")
@@ -430,12 +436,54 @@ def main():
             notes = a.notes or (f"Found by the annealing witness search on Perlmutter "
                                 f"({hit.get('when', '')}); every term verified to be a "
                                 f"stabilizer state and the identity verified exactly.")
-            rec = make_record(spec, vecs, notes, method,
-                              {"search": {k: hit[k] for k in ("strategy", "settings", "seed",
-                                                              "residual", "when") if k in hit}})
+            search = {"search": {k: hit[k] for k in ("strategy", "settings", "seed",
+                                                      "residual", "when") if k in hit}}
+            rec = make_record(spec, vecs, notes, method, search)
+            # a zero coefficient means the target lies in the span of the other
+            # terms: drop such terms and record the smaller decomposition
+            while True:
+                zero = [j for j, c in enumerate(rec["witness"]["coeffs"])
+                        if sp_is_zero(c)]
+                if not zero:
+                    break
+                vecs = [v for j, v in enumerate(vecs) if j not in zero]
+                search["search"]["dropped_zero_coefficient_terms"] = len(zero)
+                rec = make_record(spec, vecs, notes + (f" The search ran at rank {hit['rank']}; "
+                                  f"{len(zero)} term(s) had coefficient 0 in the exact fit and "
+                                  "were dropped."), method, search)
             name = spec.replace("(", "").replace(")", "").replace(",", "-")
             write_record(rec, a.out, f"{name}-upper-{rec['rank']}.json")
         return 0
+
+    if a.cmd == "d104-from-d102":
+        # D(10,4) = (u_{10,0} + v_{10,0})/2 - |0^10> - X^{(x)10} delta_{10,2}, with the
+        # D(10,2) witness of a record; the point |0^10> is added only if it is not
+        # already in the span of the images
+        rec102 = json.load(open(a.files[0]))
+        assert rec102["target"] == "D(10,2)"
+        vecs = []
+        for t in rec102["witness"]["terms"]:
+            re, im = term_int_vector(t, 10)
+            vecs.append(re.astype(complex) + 1j * im.astype(complex))
+        base = [u_par(10, 0), v_par(10, 0)] + [x_all(v, 10) for v in vecs]
+        r = rec102["rank"]
+        for terms, how in ((base, "lies in the span of those images, so no separate point "
+                                  "term is needed"),
+                           (base + [point(10, ())], "is removed by one further point term")):
+            try:
+                notes = ("chi(D(10,4)) <= %d: (u_{10,0} + v_{10,0})/2 is the indicator of the "
+                         "weights congruent to 0 mod 4, that is |0^10> + delta_{10,4} + "
+                         "delta_{10,8}; delta_{10,8} = X^{(x)10} delta_{10,2} is removed by the "
+                         "X^{(x)10}-images of the %d terms of the D(10,2) record %s, and the "
+                         "point |0^10> %s." % (len(terms), r, os.path.basename(a.files[0]), how))
+                rec = make_record("D(10,4)", terms, notes,
+                                  "construction (parity terms) plus the X-images of the D(10,2) "
+                                  "witness, verified exactly", {"from_record": os.path.basename(a.files[0])})
+                write_record(rec, a.out, f"D10-4-upper-{rec['rank']}.json")
+                return 0
+            except ValueError as exc:
+                print(f"{len(terms)} terms: {exc}")
+        return 1
 
     if a.cmd == "d105-from-w1w9":
         # D(10,5) = (u_{10,1} - i v_{10,1})/2 - (delta_{10,1} + delta_{10,9}), with the
