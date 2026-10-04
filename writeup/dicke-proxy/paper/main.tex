@@ -1139,28 +1139,36 @@ This appendix fixes the notation and the elementary facts used
 throughout: stabilizer states as phased indicators of affine flats, the
 stabilizer rank, Dicke states and the symmetric subspace, the spanning
 number, projection monotonicity, and the exponents $c_T$ and $\csym$.
+
 Statements marked machine-checked are theorems verified by a proof
 assistant (Lean 4 with Mathlib) against the canonical-form definition of
 a stabilizer state below; exact computations are finite enumerations in
 integer arithmetic with a stored record. The machine-checked statements
-are the explicit witnesses of Table~\ref{tab:values},
-Corollary~\ref{cor:pascal}, and the first inequality of
-Theorem~\ref{thm:transfer} for every $n$ and every $k \leq n$, with the
-exact count $n - h(n)$: the step lemmas (rank monotonicity under the
-gates and projectors the circuit uses, the injection identity, garbage
-erasure, and the four-$T$ Toffoli gadget), the carry-save circuit on a
-register of $3n$ wires with its level invariant, and the assembled
-circuit theorem; and the converse inequality $\chi(T^{\otimes (2k+1)})
-\leq 2 \chi(\psi^{\otimes 6k})$ of Theorem~\ref{thm:equivalence} for
-every $k$ and every single-qubit $\psi = a\ket{0} + b\ket{1}$ with $f(a,
-b) \neq 0$: the six-copy concentration map with symbolic amplitudes, one
-catalytic round, and the induction over rounds. That formalization uses
-the specific gates of the circuits rather than the Clifford group, with
-the magic state in the form $\ket{0} + \omega \ket{1}$ shown to have the
-same rank as the $H$-type form used elsewhere in the library. The
-exponent statements ($c_T \leq 3 c_\psi$ and the two-sided bound) and
-the equivalence of $f(a, b) \neq 0$ with $\psi$ being a non-stabilizer
-state are prose only.
+are the following.
+\begin{enumerate}
+\item The explicit witnesses of Table~\ref{tab:values} and
+    Corollary~\ref{cor:pascal}.
+\item The first inequality of Theorem~\ref{thm:transfer} for every $n$
+    and every $k \leq n$, with the exact count $n - h(n)$: the step
+    lemmas (rank monotonicity under the gates and projectors the circuit
+    uses, the injection identity, garbage erasure, and the four-$T$
+    Toffoli gadget), the carry-save circuit on a register of $3n$ wires
+    with its level invariant, and the assembled circuit theorem.
+\item The converse inequality
+    \begin{equation*}
+        \chi(T^{\otimes (2k+1)}) \leq 2 \chi(\psi^{\otimes 6k})
+    \end{equation*}
+    of Theorem~\ref{thm:equivalence} for every $k$ and every
+    single-qubit $\psi = a\ket{0} + b\ket{1}$ with $f(a, b) \neq 0$: the
+    six-copy concentration map with symbolic amplitudes, one catalytic
+    round, and the induction over rounds.
+\end{enumerate}
+That formalization uses the specific gates of the circuits rather than
+the Clifford group, with the magic state in the form $\ket{0} + \omega
+\ket{1}$ shown to have the same rank as the $H$-type form used elsewhere
+in the library. The exponent statements ($c_T \leq 3 c_\psi$ and the
+two-sided bound) and the equivalence of $f(a, b) \neq 0$ with $\psi$
+being a non-stabilizer state are prose only.
 
 \subsection{Stabilizer states}
 
@@ -1185,10 +1193,11 @@ Z^z$ with $a, z \in \F_2^n$, acting by
 we call $a$ the $X$-part and $z$ the $Z$-part. As functions on $\F_2^n$,
 $(X^a Z^z \psi)(x) = (-1)^{\ip{z}{x + a}}\, \psi(x + a)$. A Hermitian
 Pauli operator is $\theta X^a Z^z$ with $\theta \in \{\pm 1, \pm i\}$
-chosen so that its square is $\I$; its eigenvalues are $\pm 1$. An
-$n$-qubit stabilizer state is a nonzero
-vector fixed, up to a phase, by an abelian group of $2^n$ Pauli
-operators. Every such vector is, up to a nonzero scalar, of the form
+chosen so that its square is $\I$; its eigenvalues are $\pm 1$.
+
+An $n$-qubit stabilizer state is a nonzero vector fixed, up to a phase,
+by an abelian group of $2^n$ Pauli operators. Every such vector is, up
+to a nonzero scalar, of the form
 \begin{equation}
     \label{eq:canonical}
     s = \sum_{y \in \F_2^d} i^{\ip{l}{y}} (-1)^{q(y)} \ket{x_0 + W y},
@@ -1198,10 +1207,12 @@ $x_0 \in \F_2^n$, $q$ is a quadratic form on $\F_2^d$, and $l \in
 \integer_4^d$ gives the phase $\ip{l}{y} = \sum_j l_j y_j$ modulo $4$
 with $y$ read as a $0/1$ integer vector~\cite{dehaene2003clifford,
 vandennest2010classical}; conversely every vector of this form is a
-stabilizer state. The affine subspace $A = x_0 + W \F_2^d$ is the
-support of $s$, its translate $W \F_2^d$ is the direction space, and
-$d = \dim A$ is the dimension of $s$. In the affine coordinates $y$ on
-$A$ the amplitude is $s(x_0 + Wy) = i^{r(y)}$ with
+stabilizer state.
+
+The affine subspace $A = x_0 + W \F_2^d$ is the support of $s$, its
+translate $W \F_2^d$ is the direction space, and $d = \dim A$ is the
+dimension of $s$. In the affine coordinates $y$ on $A$ the amplitude is
+$s(x_0 + Wy) = i^{r(y)}$ with
 \begin{equation}
     \label{eq:phase}
     r(y) = \sum_j l_j y_j + 2 \sum_{i < j} q_{ij} y_i y_j \pmod 4
@@ -1210,18 +1221,24 @@ for some $l_j \in \integer_4$ and $q_{ij} \in \{0, 1\}$, the bits $y_j$
 read as integers. A stabilizer state is thus a phased indicator of an
 affine flat, the phase being a $\integer_4$-valued quadratic function
 of the affine coordinates; after one nonzero entry is normalized to
-$1$, all its entries lie in $\{0, \pm 1, \pm i\}$. Up to phase there
-are
+$1$, all its entries lie in $\{0, \pm 1, \pm i\}$.
+
+Up to phase there are
 \begin{equation}
     \label{eq:count}
     N_n = 2^n \prod_{j=1}^{n} (2^j + 1)
 \end{equation}
 stabilizer states on $n$ qubits~\cite{aaronson2004improved}, which is
 $36\,720$ at $n = 4$ and $2\,423\,520$ at $n = 5$; we write $\Stab_n$
-for the set of unit-norm ones. For a stabilizer state $s$ the set
-$\mathcal{L}_s$ of pairs $(a, z)$ with $X^a Z^z s \in \{\pm s, \pm i
-s\}$ is an $n$-dimensional subspace of $\F_2^{2n}$, the Lagrangian of
-$s$~\cite{aaronson2004improved}; the computational basis vectors are
+for the set of unit-norm ones.
+
+For a stabilizer state $s$ the set
+\begin{equation*}
+    \mathcal{L}_s = \bigl\{ (a, z) \in \F_2^{2n} : X^a Z^z s \in \{\pm
+    s, \pm i s\} \bigr\}
+\end{equation*}
+is an $n$-dimensional subspace of $\F_2^{2n}$, the Lagrangian of
+$s$~\cite{aaronson2004improved}. The computational basis vectors are
 the stabilizer states whose Lagrangian is $\{(0, z) : z \in \F_2^n\}$,
 since a vector fixed up to phase by every $Z^z$ is supported on a
 single point.
@@ -1234,7 +1251,9 @@ used here are the Hadamard gate $H$, the phase gate $S =
 \ket{x} = (-1)^{\binom{\abs{x}}{2}} \ket{x}$, the controlled-NOT gate
 $\op{CNOT}$, and for a permutation $\pi$ of $\{1, \dots, n\}$ the
 qubit permutation $P_\pi \ket{x_1 \cdots x_n} = \ket{x_{\pi^{-1}(1)}
-\cdots x_{\pi^{-1}(n)}}$. Complex conjugation in the standard basis,
+\cdots x_{\pi^{-1}(n)}}$.
+
+Complex conjugation in the standard basis,
 written $\kappa$, also maps stabilizer states to stabilizer states: it
 replaces $l$ by $-l$ in~\eqref{eq:canonical}. A vector $v$ is
 permutation-symmetric up to phase if $P_\pi v$ is a scalar multiple of
@@ -1255,7 +1274,9 @@ work with unnormalized vectors whenever convenient, and $\chi(\psi) = 1$
 exactly when $\psi$ is a scalar multiple of a stabilizer state. These
 conventions extend to $n = 0$: the space of zero qubits is $\complex$,
 its stabilizer states are the nonzero scalars, and $\chi(c) = 1$ for
-every $c \neq 0$. A decomposition of $\psi$ is a finite set
+every $c \neq 0$.
+
+A decomposition of $\psi$ is a finite set
 $\mathcal{D}$ of stabilizer states with $\psi \in \Span(\mathcal{D})$;
 it has $\abs{\mathcal{D}}$ terms, it is minimal if no proper subset of
 $\mathcal{D}$ spans $\psi$, and it is optimal if it has $\chi(\psi)$
@@ -1266,12 +1287,15 @@ are determined by $\mathcal{D}$ and all of them are nonzero. Two
 decompositions are the same when their terms agree as sets of vectors up
 to nonzero scalars.
 
-Three elementary facts are used throughout. If $v \in \Span(\mathcal{D})$ and $w
-\in \Span(\mathcal{D}')$ then $\alpha v + \beta w \in \Span(\mathcal{D} \cup
-\mathcal{D}')$, and $v
-\otimes w \in \Span\{s \otimes s' : s \in \mathcal{D},\ s' \in \mathcal{D}'\}$;
-and a tensor
-product of stabilizer states is a stabilizer state. Hence
+Three elementary facts are used throughout. If $v \in
+\Span(\mathcal{D})$ and $w \in \Span(\mathcal{D}')$ then
+\begin{equation*}
+    \alpha v + \beta w \in \Span(\mathcal{D} \cup \mathcal{D}'),
+    \qquad
+    v \otimes w \in \Span\{s \otimes s' : s \in \mathcal{D},\ s' \in
+    \mathcal{D}'\},
+\end{equation*}
+and a tensor product of stabilizer states is a stabilizer state. Hence
 \begin{equation}
     \label{eq:subadd}
     \chi(\alpha v + \beta w) \leq \chi(v) + \chi(w),
@@ -1318,21 +1342,27 @@ $G_0$ are exactly the elements of $G$, since a maximal abelian
 subgroup of the Pauli group modulo phases is its own commutant. If $Q
 \in G$ then $Q s = \pm s$, and $\Pi^\epsilon_Q s$ is $s$ or $0$
 according to the sign. Otherwise some $g \in G_0$ anticommutes with
-$Q$, so $\braket{s}{Q s} = \braket{g s}{Q g s} = - \braket{s}{Q s}$,
-hence $Q s \perp s$ and $\Pi^\epsilon_Q s \neq 0$; the operators of
+$Q$, so
+\begin{equation*}
+    \braket{s}{Q s} = \braket{g s}{Q g s} = - \braket{s}{Q s},
+\end{equation*}
+hence $Q s \perp s$ and $\Pi^\epsilon_Q s \neq 0$. The operators of
 $G_0$ commuting with $Q$ form a subgroup of index $2$, and together
 with $\epsilon Q$ they generate an abelian group of $2^n$ Pauli
 operators fixing $\Pi^\epsilon_Q s$, which is therefore a stabilizer
-state. Restriction to $\{x_p = \beta\}$ is $\Pi^{\pm}_{Z_p}$ followed
-by the removal of the tensor factor $\ket{\beta}$; the first step
-gives a stabilizer state or zero by item 1, and removing a factor
-$\ket{\beta}$ from a stabilizer state of the form $\ket{\beta}
-\otimes u$ leaves the stabilizer state $u$, because the Pauli
-operators fixing $\ket{\beta} \otimes u$ and acting trivially on the
-qubit $p$ form an abelian group of $2^{n-1}$ operators fixing $u$.
-Item 3: apply the map termwise to a decomposition; each term is mapped
-to a scalar multiple of a stabilizer state or to zero, so the image
-lies in the span of at most $r$ stabilizer states, and for the last
+state. This proves item 1.
+
+For item 2, restriction to $\{x_p = \beta\}$ is $\Pi^{\pm}_{Z_p}$
+followed by the removal of the tensor factor $\ket{\beta}$. The first
+step gives a stabilizer state or zero by item 1, and removing a factor
+$\ket{\beta}$ from a stabilizer state of the form $\ket{\beta} \otimes
+u$ leaves the stabilizer state $u$, because the Pauli operators fixing
+$\ket{\beta} \otimes u$ and acting trivially on the qubit $p$ form an
+abelian group of $2^{n-1}$ operators fixing $u$.
+
+For item 3, apply the map termwise to a decomposition. Each term is
+mapped to a scalar multiple of a stabilizer state or to zero, so the
+image lies in the span of at most $r$ stabilizer states. For the last
 claim choose $\epsilon$ with $Q s_1 = -\epsilon s_1$ so that the first
 term is annihilated.
 \end{proof}
@@ -1343,9 +1373,12 @@ restrictions; by the lemma, $\chi(\Pi \psi) \leq \chi(\psi)$ for every
 postselected map $\Pi$. Tensoring with a stabilizer state $t$
 preserves $\chi$: the bound $\chi(\psi \otimes t) \leq \chi(\psi)$ is
 the second part of~\eqref{eq:subadd} with $\chi(t) = 1$, and for the
-reverse write $t = C \ket{0 \cdots 0}$ with $C$ Clifford, so that $\psi
-= (\I \otimes \bra{0 \cdots 0})(\I \otimes C^{\dagger})(\psi \otimes
-t)$ is the image of $\psi \otimes t$ under a postselected map.
+reverse write $t = C \ket{0 \cdots 0}$ with $C$ Clifford, so that
+\begin{equation*}
+    \psi = (\I \otimes \bra{0 \cdots 0})(\I \otimes C^{\dagger})(\psi
+    \otimes t)
+\end{equation*}
+is the image of $\psi \otimes t$ under a postselected map.
 
 \subsection{Dicke states and the symmetric subspace}
 
@@ -1364,15 +1397,20 @@ $\dk{n}{k}$ is a statement about $\delta_{n,k}$. The $W$ state is
 $\wst{n} = \dk{n}{1}$. The map $X^{\otimes n}$ exchanges $\dk{n}{k}$
 with $\dk{n}{n-k}$, so $\chi(\dk{n}{k}) = \chi(\dk{n}{n-k})$ and it
 suffices to treat $k \leq n/2$. The states $\dk{n}{0} = \ket{0^n}$ and
-$\dk{n}{n} = \ket{1^n}$ are stabilizer states. The symmetric subspace
-$\Sym_n = \Span(\dk{n}{0}, \dots, \dk{n}{n})$ has dimension $n + 1$ and
-consists of the vectors whose amplitude depends only on the Hamming
-weight; a permutation-symmetric vector is the same thing as an element
-of $\Sym_n$. For $z \in \complex$ let $\phi_z = \ket{0} + z \ket{1}$,
-so that $\phi_z^{\otimes n}(x) = z^{\abs{x}}$ and $\phi_z^{\otimes n}
-= \sum_k z^k \delta_{n,k} \in \Sym_n$; the magic state is $T =
-\phi_{\omega}$ with $\omega = e^{i\pi/4}$, that is, $T = \ket{0} +
-\omega \ket{1}$, unnormalized.
+$\dk{n}{n} = \ket{1^n}$ are stabilizer states.
+
+The symmetric subspace $\Sym_n = \Span(\dk{n}{0}, \dots, \dk{n}{n})$
+has dimension $n + 1$ and consists of the vectors whose amplitude
+depends only on the Hamming weight; a permutation-symmetric vector is
+the same thing as an element of $\Sym_n$. For $z \in \complex$ let
+$\phi_z = \ket{0} + z \ket{1}$, so that
+\begin{equation*}
+    \phi_z^{\otimes n}(x) = z^{\abs{x}},
+    \qquad
+    \phi_z^{\otimes n} = \sum_k z^k \delta_{n,k} \in \Sym_n.
+\end{equation*}
+The magic state is $T = \phi_{\omega}$ with $\omega = e^{i\pi/4}$, that
+is, $T = \ket{0} + \omega \ket{1}$, unnormalized.
 
 Write $E_n$ for the set of strings of even Hamming weight, a linear
 subspace of $\F_2^n$ of codimension one, and for $\epsilon \in \{0,
@@ -1456,12 +1494,13 @@ $\dk{6}{2}$ and $\dk{7}{3}$ (the class also contains $n$), three terms
 for $\dk{8}{4}$ (the class $\{0, 4, 8\}$ with the merged endpoints), and
 $2 + \chi(\wst{8}) = 6$ terms for $\dk{8}{3}$, whose class $\{3, 7\}$
 contains the weight $7$ with $\delta_{8,7} = X^{\otimes 8}
-\delta_{8,1}$ of rank $\chi(\wst{8}) = 4$. The condition for two
-terms, that $k$ be alone in its class, says $k - 4 < 0$ and $k + 4 >
-n$, that is, $k \leq 3$ and $n \leq k + 3$; the condition $n \leq k +
-3$ alone is not sufficient, since for $k \geq 4$ the class of $k$
-contains the interior weight $k - 4$, and indeed $\chi(\dk{7}{4}) =
-\chi(\dk{7}{3}) = 3$.
+\delta_{8,1}$ of rank $\chi(\wst{8}) = 4$.
+
+The condition for two terms, that $k$ be alone in its class, says $k -
+4 < 0$ and $k + 4 > n$, that is, $k \leq 3$ and $n \leq k + 3$. The
+condition $n \leq k + 3$ alone is not sufficient, since for $k \geq 4$
+the class of $k$ contains the interior weight $k - 4$, and indeed
+$\chi(\dk{7}{4}) = \chi(\dk{7}{3}) = 3$.
 
 \subsection{Spanning numbers and exponents}
 
@@ -1493,22 +1532,33 @@ $c_T$ is the case $\psi = T$.
 \begin{proof}
 Choose a string $y \in \F_2^d$ with $\psi(y) \neq 0$; restricting the
 $d$ qubits of the last block of $\psi^{\otimes (m+1)}$ to the bits of
-$y$ gives $\psi(y)\, \psi^{\otimes m}$, so $\chi(\psi^{\otimes m}) \leq
-\chi(\psi^{\otimes (m+1)})$ by Lemma~\ref{lem:projections}.
-Submultiplicativity is~\eqref{eq:subadd}. Fekete's
-lemma~\cite{fekete1923verteilung} states that if $f \colon \{1, 2,
-\dots\} \to \mathbb{R}$ satisfies $f(a + b) \leq f(a) + f(b)$ then
-$f(m)/m$ converges to $\inf_m f(m)/m$; apply it to $f(m) = \log_2
-\chi(\psi^{\otimes m})$. Clifford unitaries preserve $\chi$ and
-$(C\psi)^{\otimes m} = C^{\otimes m} \psi^{\otimes m}$; tensoring with a
-stabilizer state $t$ preserves $\chi$, and $(\psi \otimes t)^{\otimes
-m}$ is a qubit permutation of $\psi^{\otimes m} \otimes t^{\otimes m}$.
-A tensor power of a stabilizer state is a stabilizer state, so then
-$\chi(\psi^{\otimes m}) = 1$ for all $m$. For a postselected map $\Pi$
-on $d$ qubits, $\Pi^{\otimes m}$ is a postselected map on $md$ qubits,
-its constituents acting on disjoint qubits, and $\Pi^{\otimes m}
-\psi^{\otimes m} = (\Pi\psi)^{\otimes m}$, so $\chi((\Pi\psi)^{\otimes
-m}) \leq \chi(\psi^{\otimes m})$ for every $m$.
+$y$ gives $\psi(y)\, \psi^{\otimes m}$, so
+\begin{equation*}
+    \chi(\psi^{\otimes m}) \leq \chi(\psi^{\otimes (m+1)})
+\end{equation*}
+by Lemma~\ref{lem:projections}. Submultiplicativity
+is~\eqref{eq:subadd}.
+
+Fekete's lemma~\cite{fekete1923verteilung} states that if $f \colon
+\{1, 2, \dots\} \to \mathbb{R}$ satisfies $f(a + b) \leq f(a) + f(b)$
+then $f(m)/m$ converges to $\inf_m f(m)/m$; apply it to $f(m) = \log_2
+\chi(\psi^{\otimes m})$.
+
+Clifford unitaries preserve $\chi$ and $(C\psi)^{\otimes m} =
+C^{\otimes m} \psi^{\otimes m}$; tensoring with a stabilizer state $t$
+preserves $\chi$, and $(\psi \otimes t)^{\otimes m}$ is a qubit
+permutation of $\psi^{\otimes m} \otimes t^{\otimes m}$. A tensor power
+of a stabilizer state is a stabilizer state, so then
+$\chi(\psi^{\otimes m}) = 1$ for all $m$.
+
+For a postselected map $\Pi$ on $d$ qubits, $\Pi^{\otimes m}$ is a
+postselected map on $md$ qubits, its constituents acting on disjoint
+qubits, and $\Pi^{\otimes m} \psi^{\otimes m} = (\Pi\psi)^{\otimes m}$,
+so
+\begin{equation*}
+    \chi\bigl((\Pi\psi)^{\otimes m}\bigr) \leq \chi(\psi^{\otimes m})
+\end{equation*}
+for every $m$.
 \end{proof}
 
 The exponent of the magic state is $c_T$, the case $\psi = T$; in
