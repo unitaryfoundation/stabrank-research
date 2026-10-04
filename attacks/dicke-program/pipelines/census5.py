@@ -300,7 +300,8 @@ def units(C, model, target_s, ns_per_step, overhead_s=0.5, r=5, log=print):
 
 def census5_files(which, r=5):
     import glob
-    return sorted(f for f in glob.glob(os.path.join(DATA, f"census5_{which}_{r}_*.json")) if "merged" not in f)
+    return sorted(f for f in glob.glob(os.path.join(DATA, f"census5_{which}_{r}_*.json"))
+                  if "merged" not in f and "summary" not in f)
 
 
 def merge(C, r=5, log=print):
@@ -384,47 +385,70 @@ def merge(C, r=5, log=print):
     return problems
 
 
-def summary(C, r=5, log=print):
+def _summary_file(args):
+    """The per-file facts of the summary (worker): name, problems, pivots,
+    partners, n_partners_total, content hash, counts, keys, depth histogram."""
+    fn, which, r = args
+    rec = json.load(open(fn))
+    name = os.path.basename(fn)
+    problems = []
+    if rec.get("which") != which or rec.get("r") != r:
+        return {"name": name, "problems": [f"{name}: not a {which} {r}-cover census"], "skip": True}
+    if sha256_json({k: rec[k] for k in CONTENT_KEYS}) != rec.get("content_sha256"):
+        problems.append(f"{name}: content hash does not match its content")
+    if len(rec["covers"]) != rec["survivors"]:
+        problems.append(f"{name}: survivors {rec['survivors']} but {len(rec['covers'])} covers listed")
+    return {"name": name, "problems": problems, "skip": False, "pivots": rec["pivots"], "partners": rec["partners"],
+            "n_partners_total": rec.get("n_partners_total"), "content_sha256": rec["content_sha256"],
+            "survivors": rec["survivors"], "discarded": rec["discarded"], "candidates": rec["candidates"],
+            "seconds": rec["seconds"], "dependent": len(rec["dependent_found_by_kernel"]),
+            "depth_hist": rec["depth_hist"], "keys": {k: json.dumps(rec.get(k)) for k in ("min_depth", "dictionary_sha256", "kernel", "N", "seed")}}
+
+
+def summary(C, r=5, log=print, procs=None):
     """The merge without the concatenated survivor list: checks the tiling
     of the unit files (pivots and partner chunks), their content hashes and
     common settings, sums the counts, and writes census5_<which>_<r>_summary.json
     with one line per unit (file, content hash, survivors), the depth
     histogram, and a content hash over the per-unit hashes. The survivor
     lists stay in the unit files, which the stage A batches read by name and
-    hash. Returns the problems (empty when the summary is complete)."""
+    hash. The per-file pass (42 GB of unit files at D(7,2)) runs in
+    `procs` processes (default 16). Returns the
+    problems (empty when the summary is complete)."""
     problems, units = [], []
     n_total = C.n_pivots()
     covered = {}
     keys = {"min_depth": set(), "dictionary_sha256": set(), "kernel": set(), "N": set(), "seed": set()}
     hist, discarded, cand, secs, survivors, dep = {}, 0, 0, 0.0, 0, 0
-    for fn in census5_files(C.which, r):
-        rec = json.load(open(fn))
-        name = os.path.basename(fn)
-        if rec.get("which") != C.which or rec.get("r") != r:
-            problems.append(f"{name}: not a {C.which} {r}-cover census")
+    files = census5_files(C.which, r)
+    procs = procs or min(16, os.cpu_count() or 1)      # the largest unit files parse to tens of GB each
+    if procs > 1 and len(files) > 1:
+        from multiprocessing import Pool
+        with Pool(procs) as pool:
+            facts = pool.map(_summary_file, [(fn, C.which, r) for fn in files], chunksize=1)
+    else:
+        facts = [_summary_file((fn, C.which, r)) for fn in files]
+    for f in facts:
+        problems += f["problems"]
+        if f["skip"]:
             continue
-        if sha256_json({k: rec[k] for k in CONTENT_KEYS}) != rec.get("content_sha256"):
-            problems.append(f"{name}: content hash does not match its content")
-        if len(rec["covers"]) != rec["survivors"]:
-            problems.append(f"{name}: survivors {rec['survivors']} but {len(rec['covers'])} covers listed")
-        lo, hi = rec["pivots"]
-        if rec["partners"] is None:
+        lo, hi = f["pivots"]
+        if f["partners"] is None:
             for p in range(lo, hi):
                 covered.setdefault(p, []).append("all")
         else:
-            covered.setdefault(lo, []).append(tuple(rec["partners"]) + (rec["n_partners_total"],))
+            covered.setdefault(lo, []).append(tuple(f["partners"]) + (f["n_partners_total"],))
         for k in keys:
-            keys[k].add(json.dumps(rec.get(k)))
-        for d, h in rec["depth_hist"].items():
+            keys[k].add(f["keys"][k])
+        for d, h in f["depth_hist"].items():
             hist[d] = hist.get(d, 0) + h
-        discarded += rec["discarded"]
-        cand += rec["candidates"]
-        secs += rec["seconds"]
-        survivors += rec["survivors"]
-        dep += len(rec["dependent_found_by_kernel"])
-        units.append({"file": name, "content_sha256": rec["content_sha256"], "survivors": rec["survivors"],
-                      "pivots": rec["pivots"], "partners": rec["partners"], "seconds": rec["seconds"]})
-        del rec
+        discarded += f["discarded"]
+        cand += f["candidates"]
+        secs += f["seconds"]
+        survivors += f["survivors"]
+        dep += f["dependent"]
+        units.append({"file": f["name"], "content_sha256": f["content_sha256"], "survivors": f["survivors"],
+                      "pivots": f["pivots"], "partners": f["partners"], "seconds": f["seconds"]})
     if not units:
         return ["no census files"]
     for p in range(n_total):

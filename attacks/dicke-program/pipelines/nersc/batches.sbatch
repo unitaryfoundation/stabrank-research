@@ -39,7 +39,7 @@ grep -l "DECOMPOSITION FOUND" $LOGS/batches/batch_*.log 2>/dev/null | head -3
 if [ "$LEFT" -gt 0 ]; then
   if [ "$RESUB" -lt "$MAXRESUB" ]; then
     echo "RESUBMIT range $RANGE part $PART resub $((RESUB + 1))"
-    sbatch --export=ALL,RANGE="$RANGE",PART="$PART",WORKERS="$WORKERS",FLAGS="$FLAGS",RESUB=$((RESUB + 1)),MAXRESUB="$MAXRESUB" $PD/nersc/batches.sbatch
+    sbatch -J "$SLURM_JOB_NAME" --export=ALL,RANGE="$RANGE",PART="$PART",WORKERS="$WORKERS",FLAGS="$FLAGS",RESUB=$((RESUB + 1)),MAXRESUB="$MAXRESUB" $PD/nersc/batches.sbatch
   else
     echo "RESUB_LIMIT reached"
   fi

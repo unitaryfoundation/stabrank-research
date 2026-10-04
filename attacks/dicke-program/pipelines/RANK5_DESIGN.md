@@ -639,7 +639,22 @@ Pauli translates composed with P^{|y|}. For class B and class C the item
 is the base cover alone (no hidden-flat data), so the item g(T) carries a
 rank-5 decomposition iff T does, and the decision of the matcher on an
 item, which is the exact enumeration of all decompositions with that
-base cover, is the same for T and for g(T) up to the bijection C. One
+base cover, is the same for T and for g(T) up to the bijection C. The
+matcher's objects are all carried along by C: the target delta_{7,2} is
+fixed exactly (lambda is chosen so, and the point 111 carries no
+equation); the slice targets delta_{4,2-|y|} are fixed up to the scalars
+mu_y, which the matcher never sees because it solves each slice equation
+over the dictionary up to the scalar of every term (the coefficient
+family absorbs it); the dictionary states are permuted (symmetry_perms
+checks that g maps the dictionary to itself); the option lists of a term
+(its 65 phased Pauli translates) are permuted by conjugation with
+P^{|y|} g, and the exact decision of a hit (span, rank, nonzero
+coefficients over Z[i] modulo two primes and numerically) is invariant
+under the unitary C and under conjugation. Every element type is
+covered by the one argument: the untwisted elements (G itself, P = I),
+the twisted ones (u != 0 or a != 0), and the antiunitary ones (kappa
+composed with any of them, which conjugates coefficients and fixes the
+real target). One
 item per G'-orbit therefore suffices, and a hit on a representative
 transports to a hit on every member. For the hidden classes the same
 holds for the pair (cover, flats) since the flats are preserved pointwise
