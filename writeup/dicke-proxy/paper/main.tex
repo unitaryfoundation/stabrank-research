@@ -197,50 +197,56 @@ Dicke ranks appear in print only in the heuristic random-walk table
 of~\cite{vinkhuijzen2023limdd}, which reports upper bounds for $n \leq
 8$ with the caveat that nothing can be said about scaling; the exact
 values of this paper improve six of its entries, three of them to exact
-values. The
-stabilizer extents of the
-six-qubit Dicke states are computed in~\cite{desilva2024bases}, the only
-other exact nonstabilizerness quantity in print for a Dicke state beyond
-the $W$ states. The spanning number $S(m)$ is the generic stabilizer rank
+values; its $W$ column agrees with $\ceil{n/2}$ for $3 \leq n \leq 8$,
+and the same paper notes the trivial bound $\chi(\wst{n}) \leq n$. The
+stabilizer extents of the six-qubit Dicke states are computed
+in~\cite{desilva2024bases}, and the stabilizer R\'enyi entropy has
+closed forms for the $W$ state~\cite{odavic2023complexity}, for the
+second and third layers~\cite{liu2026sre}, and for every
+layer~\cite{liu2026dicke}; no exact rank of a Dicke state is in print.
+The spanning number $S(m)$ is the generic stabilizer rank
 of~\cite{lovitz2022new}, defined there as the maximum rank of a
 single-qubit tensor power and shown to be attained off a finite set; the
-value $S(m) = m + 1$ for $m \leq 5$ is due to~\cite{bravyi2019simulation},
-by the stabilizer $3$-design property~\cite{kueng2015qubit,
-webb2016clifford, zhu2017multiqubit}, and $S(m) = O(2^{m/2})$
-to~\cite{qassim2021improved, lovitz2022new}. The exponent
-$\log_2(3)/4$ for the magic state is proved in~\cite{qassim2021improved}
-from a decomposition of a six-copy cat state into three stabilizer
-states that is specific to the states $T$ and $F$; for an arbitrary
-single-qubit state the same paper bounds the rank of $m$ copies by
-$O((m + 1) 2^{m/2})$, exponent $1/2$, through the spanning lemma
-of~\cite{watrous2018theory}, which was the state-independent bound
-before this work. Theorem~\ref{thm:lift} extends their mechanism to
-the whole symmetric subspace, so the exponent $\log_2(3)/4$ holds for
-every single-qubit tensor power. The inequality $\chi(\text{output})
-\leq \chi(T^{\otimes t})$ for a postselected Clifford circuit with $t$
-gates $T$ is stated in an appendix of~\cite{bravyi2016trading}, the
-paper that defines the stabilizer rank, for a $T$-count that allows
-postselected Pauli measurements and with the one-clause justification
-that such measurements and Clifford operations do not increase the rank;
-it is used there in the contrapositive, on a product state with many
-distinct amplitudes, to bound $\chi(T^{\otimes m})$ from below, and it
-is restated in the same form, with the same use,
-in~\cite{lovitz2022new}. The postselected gadget identity behind it is
-written out in~\cite{bravyi2016improved}, is stated
-in~\cite{bravyi2019simulation} as an equality that holds only as an
-inequality, and is proved as a lemma in~\cite{mehraban2024quadratic} for
-the approximate rank of unitary circuits; the monotonicity under Pauli
-projections and coordinate restrictions is used
-in~\cite{qassim2021improved} to pass between $T^{\otimes m}$, cat
-states, and code states. The four-$T$ Toffoli gadget is
-from~\cite{jones2013low} and is used in postselected form
-in~\cite{bravyi2016improved}. The targets to which the inequality has
-been applied are product states~\cite{bravyi2016trading, lovitz2022new},
-cat and code states~\cite{qassim2021improved}, and Haar-random
-states~\cite{mehraban2024quadratic}; its application to a Dicke layer,
-with an exact preparation whose garbage needs no uncomputation, is new.
-That $\dk{n}{k}$ is not a stabilizer state for $n \geq 3$ and $0 < k <
-n$ is noted in~\cite{keeler2023bounding, munizzi2023entropy}.
+value $S(m) = m + 1$ for $m \leq 5$ is due
+to~\cite{bravyi2019simulation}, by the stabilizer $3$-design
+property~\cite{kueng2015qubit, webb2016clifford, zhu2017multiqubit}, and
+$S(m) = O(2^{m/2})$ to~\cite{qassim2021improved, lovitz2022new}. The
+exponent $\log_2(3)/4$ for the magic state is proved
+in~\cite{qassim2021improved} from a decomposition of a six-copy cat
+state into three stabilizer states that is specific to the states $T$
+and $F$; for an arbitrary single-qubit state the same paper bounds the
+rank of $m$ copies by $O((m + 1) 2^{m/2})$, exponent $1/2$, through the
+spanning lemma of~\cite{watrous2018theory}, which was the
+state-independent bound before this work. Theorem~\ref{thm:lift} extends
+their mechanism to the whole symmetric subspace, so the exponent
+$\log_2(3)/4$ holds for every single-qubit tensor power, which improves
+the bound $O(2^{m/2})$ on the generic rank whose improvement is asked
+for in~\cite{lovitz2022new}. The inequality $\chi(\text{output}) \leq
+\chi(T^{\otimes t})$ for a postselected Clifford circuit with $t$ gates
+$T$ is stated in an appendix of~\cite{bravyi2016trading}, the paper that
+defines the stabilizer rank, for a $T$-count that allows postselected
+Pauli measurements and with the one-clause justification that such
+measurements and Clifford operations do not increase the rank; it is
+used there in the contrapositive, on a product state with many distinct
+amplitudes, to bound $\chi(T^{\otimes m})$ from below, and it is
+restated in the same form, with the same use, in~\cite{lovitz2022new}.
+The postselected gadget identity behind it is written out
+in~\cite{bravyi2016improved}, is stated in~\cite{bravyi2019simulation}
+as an equality that holds only as an inequality, and is proved as a
+lemma in~\cite{mehraban2024quadratic} for the approximate rank of
+unitary circuits; the monotonicity under Pauli projections and
+coordinate restrictions is used in~\cite{qassim2021improved} to pass
+between $T^{\otimes m}$, cat states, and code states. The four-$T$
+Toffoli gadget is from~\cite{jones2013low} and is used in postselected
+form in~\cite{bravyi2016improved}. The targets to which the inequality
+has been applied are product states~\cite{bravyi2016trading,
+lovitz2022new}, cat and code states~\cite{qassim2021improved}, and
+Haar-random states~\cite{mehraban2024quadratic}; its application to a
+Dicke layer, with an exact preparation whose garbage needs no
+uncomputation, is new. That $\dk{n}{k}$ is not a stabilizer state for $n
+\geq 3$ and $0 < k < n$ is noted for the $W$ state
+in~\cite{keeler2023bounding} and for every layer
+in~\cite{munizzi2023entropy}.
 
 The transfer makes every fixed weight a proxy for the magic state, and
 at a fixed weight the rank problem has a finite form. The limit $c^{*}_k$
@@ -373,9 +379,9 @@ permutation-symmetric family, and items (d) and (e) with
 Theorem~\ref{thm:universal} say that all non-stabilizer states on
 boundedly many qubits share the exponent of $T$ up to explicit constant
 factors, including states whose amplitudes lie outside the ring of
-Clifford$+T$ amplitudes, for which no gadget argument applies. The
-upper bound expands $\psi^{\otimes m}$ in the generalized Dicke basis of
-the symmetric subspace of $m$ copies of $\complex^{2^d}$, each of whose
+Clifford$+T$ amplitudes, for which no gadget argument applies. The upper
+bound expands $\psi^{\otimes m}$ in the generalized Dicke basis of the
+symmetric subspace of $m$ copies of $\complex^{2^d}$, each of whose
 $\binom{m + 2^d - 1}{2^d - 1}$ elements is prepared exactly by a
 postselected Clifford circuit with $(2^d - 1)(m - h(m))$ Toffoli gates,
 not through a circuit that prepares $\psi$; for $d = 1$ this is the
@@ -383,30 +389,39 @@ Dicke basis and Theorem~\ref{thm:transfer}. The lower bound reduces
 $\psi$ to a non-stabilizer single-qubit state by a postselected map,
 using the Pauli-spectrum characterization of stabilizer
 states~\cite{gross2021schur} and the fact that the stabilizer states
-form a complex projective
-$3$-design~\cite{kueng2015qubit, webb2016clifford, zhu2017multiqubit},
-and then applies the six-copy postselected concentration
-of~\cite{rizzo2026universal}, which maps a single-qubit $\psi^{\otimes
-6}$ to a CCZ state with a scalar that vanishes exactly when $\psi$ is a
-stabilizer state, followed by the catalyzed conversion of CCZ states
-into magic states of~\cite{gidney2019efficient}; all of these are
-recomputed below as explicit postselected Clifford maps, and the
-optimality claims of those papers are not used. The bound
-$\Omega(m^2/\log^2 m)$ of Corollary~\ref{cor:quadratic} was previously
-known only for $T$ and for
-the equivalent $H$ state~\cite{mehraban2024quadratic, gosset2026state},
-with linear bounds for two other single-qubit states
-in~\cite{peleg2022lower}. The closest statement in print to the
-equivalence is the remark in~\cite{kalra2025barnes} that lower bounds
-on the approximate stabilizer rank of arbitrary product states transfer
-to the $H$ state up to polylogarithmic factors, through approximate
-Clifford$+T$ preparation; Theorem~\ref{thm:universal} concerns the
-exact rank, with linear overhead, and covers amplitudes outside the
-Clifford$+T$ ring. The one inequality $\chi(T^{\otimes m}) \leq S(m)$ is
-in~\cite{lovitz2022new}, whose generic rank is the spanning number of
-the symmetric subspace; the other direction, the converse transfer, the
-extension to $d$ qubits, and the equivalence are new. Proved in
-Appendix~\ref{app:transfer}.
+form a complex projective $3$-design~\cite{kueng2015qubit,
+webb2016clifford, zhu2017multiqubit}, and then applies the six-copy
+postselected concentration of~\cite{rizzo2026universal}, which maps a
+single-qubit $\psi^{\otimes 6}$ to a CCZ state with a scalar that
+vanishes exactly when $\psi$ is a stabilizer state, followed by the
+catalyzed conversion of CCZ states into magic states
+of~\cite{gidney2019efficient}; all of these are recomputed below as
+explicit postselected Clifford maps, and the optimality claims of those
+papers are not used. The bound $\Omega(m^2/\log^2 m)$ of
+Corollary~\ref{cor:quadratic} was previously proved only for $T$ and for
+the equivalent $H$ state~\cite{mehraban2024quadratic, gosset2026state};
+it is asserted for every single-qubit magic state at $\delta = 0$ in a
+one-sentence remark of~\cite{mehraban2024quadratic}, without argument or
+constant. The lower bounds in print for other states are $\Omega(m)$ for
+the single-qubit state with Bloch vector $(1, 1, 1)/\sqrt{3}$
+in~\cite{peleg2022lower} and $\Omega(m/\log m)$ for every non-stabilizer
+single-qubit state in~\cite{lovitz2022new}, both by subset-sum arguments
+on the amplitudes. The closest statement in print to the equivalence is
+the remark in~\cite{kalra2025barnes} that lower bounds on the
+approximate stabilizer rank of arbitrary product states transfer to the
+$H$ state up to polylogarithmic factors, through approximate
+Clifford$+T$ preparation; Theorem~\ref{thm:universal} concerns the exact
+rank, with linear overhead, in both directions, and covers states on any
+fixed number of qubits and amplitudes outside the Clifford$+T$ ring. The
+same universality over all non-free states is proved for the fermionic
+and bosonic Gaussian rank in~\cite{wei2026gaussian}, by Gaussian
+postselection onto four modes followed by a transfer back to the tensor
+powers, with the remark that its techniques rest on constraints that
+stabilizer states do not satisfy. The one inequality $\chi(T^{\otimes
+m}) \leq S(m)$ is in~\cite{lovitz2022new}, whose generic rank is the
+spanning number of the symmetric subspace; the other direction, the
+converse transfer, the extension to $d$ qubits, and the equivalence are
+new. Proved in Appendix~\ref{app:transfer}.
 
 \begin{theorem}
 \label{thm:transfer}
@@ -432,8 +447,14 @@ $\chi(T^{\otimes m}) = 2^{\Omega(m)}$.
 
 The count $n - h(n)$ is the multiplicative complexity of the Hamming
 weight over $\F_2$~\cite{boyar2008tight}, so it is optimal for computing
-all digits of the weight; computing only the indicator of one layer might
-be cheaper. Proved in Appendix~\ref{app:transfer}.
+all digits of the weight; computing only the indicator of one layer
+might be cheaper. The Dicke preparation circuits in print,
+deterministic~\cite{bartschi2019dicke} or measurement-based and
+exact~\cite{yu2024efficient, luo2026constant}, are optimized for depth,
+ancilla count, or total gate count rather than for the number of
+non-Clifford gates, and the Hamming-weight register
+of~\cite{gidney2018halving} is costed there at $4n$ gates $T$. Proved in
+Appendix~\ref{app:transfer}.
 
 \subsection{The spanning number and the middle layer}
 \label{sec:spanning}
@@ -688,7 +709,10 @@ identify an edge $e \subseteq \{1, \dots, v\}$ with the string $\ind{e}
 vector on $v$ qubits supported in the weight-$k$ layer, and write
 $\eff_k(H) = \abs{E(H)}/\chi(H)$ for its efficiency; the complete
 $k$-uniform hypergraph $K^{(k)}_s$ on $s$ vertices has edge indicator
-$\delta_{s,k}$.
+$\delta_{s,k}$. The rank of the uniform superposition over a linear
+code, the case in which the support is a subspace rather than a layer,
+is raised as a question in~\cite{qassim2020thesis}, where the cat states
+are the repetition code.
 
 \begin{theorem}
 \label{thm:layerconst}
@@ -1524,8 +1548,9 @@ sides on the first $a$ and the last $b$ qubits.
 
 For a subspace $U \subseteq \complex^{\F_2^m}$ the spanning number
 $S(U)$ is the least $r$ such that $U \subseteq \Span(s_1, \dots, s_r)$
-for some stabilizer states $s_1, \dots, s_r$, and $S(m) = S(\Sym_m)$
-is the spanning number of the symmetric subspace.
+for some stabilizer states $s_1, \dots, s_r$, the stabilizer rank of a
+subspace in the terminology of~\cite{bravyi2019simulation}, and $S(m) =
+S(\Sym_m)$ is the spanning number of the symmetric subspace.
 Proposition~\ref{prop:submult} proves $S(a + b) \leq S(a) S(b)$ and
 defines from it the exponent $\csym$ of~\eqref{eq:csym}, whose
 existence is part of that proof. The exponent of the magic state is
@@ -4117,9 +4142,11 @@ outside the span of the symmetric six-qubit stabilizer states while
 $H^{\otimes n}$ lies in it for $n \leq 5$ is the same phenomenon as
 Proposition~\ref{thm:structure}; the local-unitary classification of
 symmetric states with infinite stabilizer in~\cite{cenci2010symmetric}
-includes the Dicke states, and the local Pauli stabilizers of symmetric
-hypergraph states are characterized in~\cite{lyons2017local}, but
-neither states the modulo-$4$ property.
+includes the Dicke states, the local Pauli stabilizers of symmetric
+hypergraph states are characterized in~\cite{lyons2017local}, and a
+graph state is permutation-symmetric exactly when its graph is
+complete~\cite{dejesus2026symmetric}, but none of these states the
+modulo-$4$ property.
 
 \subsection{Upper bounds: the witnesses}
 
