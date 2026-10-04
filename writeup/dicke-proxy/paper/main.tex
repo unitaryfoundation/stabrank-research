@@ -3317,11 +3317,15 @@ induced permutation is verified rather than assumed. Every element of
 $G_5$ fixes $\delta_{5,1}$ up to a fourth root of unity, so $G_5$ acts
 on the decompositions of $\wst{5}$.
 
-For each orbit representative $s_i$, every $s \in L_5$ is reduced
-modulo $\Span(\delta_{5,1}, s_i)$ by an exact $\integer[i]$-linear
-residue map built from Cramer's rule. Two states $s_j, s_k$ complete
-$s_i$ to a decomposition exactly when their residues are parallel and
-the exact solve of
+For each orbit representative $s_i$, every $s \in \mathcal{S}_5$ is
+reduced modulo $\Span(\delta_{5,1}, s_i)$ by an exact
+$\integer[i]$-linear residue map built from Cramer's rule. A zero
+residue would put $s$ in $\Span(\delta_{5,1}, s_i)$, so that $s$ is
+parallel to $s_i$ or $\{s_i, s\}$ is a two-term decomposition of
+$\wst{5}$, which does not exist by part (b); so every state other than
+$s_i$ has a nonzero residue. Two states $s_j, s_k$ complete $s_i$ to a
+decomposition exactly when their residues are parallel and the exact
+solve of
 \begin{equation*}
     \delta_{5,1} = c_i s_i + c_j s_j + c_k s_k
 \end{equation*}
