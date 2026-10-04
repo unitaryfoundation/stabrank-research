@@ -2262,3 +2262,24 @@ RANK5_DESIGN.md, section 9; records in results/D72_rank5/orbits/.
    for dead items); 24 of the 26 items containing u_{4,0} or v_{4,0}
    (1285, 21746) are alive against 27 of 68 others. The compiled
    first-point filter agrees with the records on alive/dead for all 94.
+5. Matcher cost on the representatives (measure5.py with MEASURE5_ORBITS,
+   24 per route tag, 1,500 s cap, 312 processes on a node): the kappa = 1
+   routes R1, R1 and R2, R2 (96 percent of the class-B orbits) decided
+   with 0 undecided at 160, 259, 481 s mean; R3 575 s with 5 of 24 over
+   the cap; the kappa = 2 orbits (1,398) and the class-C patterns with two
+   repeats mostly over the cap; (2,1,1,1) 153 s mean, 0 undecided. No hit
+   on 258 items. Estimate at 256 processes per node: B 150, C 60, the other
+   stages about 130 (NOTES 8.15), total about 340 node-hours, under the
+   600 node-hour cap set for production on 2026-10-04 (RANK5_DESIGN 9.6).
+6. Production plan: lists5_orbits.py writes data/lists5_D72_orbits_Gp.json
+   (the lists file with representatives in place of the class-B and
+   class-C lists and an orbit_reduction block), selected by LISTS5_FILE or
+   partition5 --lists and recorded in the partition; aggregate5 re-derives
+   the group and checks the representatives (check_orbit_reduction);
+   orbit_controls.py transports planted decompositions by random
+   twisted and antiunitary elements and recovers them at the image cover
+   (24 of 24 on the laptop). Launch: nersc/launch_prod.sh (census summary,
+   partition at 3,600 s batches, sd-d72-prod-<i> node jobs with the
+   production caps). The census chain of 8.15 had left 56 of 3,221 units
+   unrun (its todo file carried trailing blanks, which xargs -L joins into
+   the next line); they run as 233 finer sub-units.

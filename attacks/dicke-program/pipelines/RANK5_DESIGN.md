@@ -729,3 +729,87 @@ class-C estimate rises per item. The filter itself costs 15 s per item on
 a shared Perlmutter core (0.85 s on the laptop), which is why it is not
 used as a production pre-filter: the dead items cost the slice matcher
 about 20 s anyway.
+
+### 9.6 Matcher cost on the representatives and the production plan (measured, 2026-10-04)
+
+measure5.py with MEASURE5_ORBITS=Gp (job sd-d72b-measure-orb 59320504, 0.45
+node-hours; records `results/D72_rank5/measure/{B,C}_orbGp_7_*.json` and
+the two `_summary.json`): 24 representatives per route tag of class B and
+per pattern of class C (seed 7), the production matcher path of batch5
+(slice matcher under a 300 s first cap, then the hidden matcher without
+hidden term), cover cap 1,500 s, 312 processes on one node (so each
+process had about 0.8 of a hardware thread; the seconds below are wall
+seconds under that load, and a node processes about 256 such items at
+once in production).
+
+| class, route tag | orbits | sampled | undecided at 1,500 s | mean s | median s |
+|---|---|---|---|---|---|
+| B, R1 only | 280,782 | 24 | 0 | 160 | 54 |
+| B, R1 and R2 | 224,737 | 24 | 0 | 259 | 57 |
+| B, R2 only | 10,299 | 24 | 0 | 481 | 431 |
+| B, R3 only | 23,131 | 24 | 5 | 575 | 456 |
+| B, R1' (kappa = 2) | 1,160 | 24 | 5 | 944 | 1,040 |
+| B, R1' with R3 | 162 | 24 | 11 | 830 | 760 |
+| B, R1' with R2 and R3 | 68 | 24 | 24 | over the cap | |
+| B, R1' with R2 | 8 | 8 | 8 | over the cap | |
+| C, (2,1,1,1) | 295,965 | 24 | 0 | 153 | 0.5 |
+| C, (2,2,1) | 915 | 24 | 8 | 694 | 538 |
+| C, (3,1,1) | 915 | 24 | 9 | 583 | 38 |
+| C, (3,2) | 5 | 5 | 4 | over the cap | |
+| C, (4,1) | 5 | 5 | 3 | over the cap | |
+
+No hit on any of the 258 items. The 96 percent of the class-B orbits on
+the kappa = 1 routes R1, R1 and R2, and R2 are all decided within 1,500 s
+at 160 to 480 s; the representatives cost more than the pre-reduction
+items (190 s mean in NOTES 8.15, measured at one process per core) because
+the orbits with large stabilizers, which are over-represented among
+representatives, are the symmetric covers that are alive at the first
+point, and because of the load. The kappa = 2 orbits (1,398, all of R1')
+and the class-C patterns with two repeats are the slow classes: a cover
+cap of 14,400 s is set for them in production, and their total is
+bounded by 2,100 items at that cap, 33 node-hours.
+
+Estimate for production at 256 processes per node (node-hours = total
+seconds / 256 / 3,600), with the measured means, 900 s for R3 and the
+cap for the undecided classes:
+
+| stage | items | s per item | node-hours |
+|---|---|---|---|
+| census, remaining units | 56 of 3,221 | | 1 (3,186 units done under sd-d72, about 20) |
+| A | 1 to 2 x 10^8 covers | 0.3 | 25 |
+| B | 540,347 | 160 to 1,500 by route | 150 |
+| C | 297,805 | 153; two-repeat patterns at the cap | 60 |
+| H4 | 416,723 | 33 (NOTES 8.15) | 30 |
+| H3 | 3,330 | 168, wider caps | 30 |
+| P3 | 3,330 | 2,000 laptop-seconds per base | 30 |
+| H2, P2 | 6 + 6 | | 5 |
+| aggregate with 3 seeded re-runs per stage | | | 5 |
+| total | | | about 340 |
+
+Against the 600 node-hour cap of the production decision this fits with
+a margin of about 250, and against the 400 of the first brief it fits as
+a point estimate without margin for the slow classes. The plan:
+
+1. Lists: `data/lists5_D72_orbits_Gp.json` (lists5_orbits.py; sha256
+   f90cff07406213b6...) replaces the class-B and class-C lists by the
+   representatives and records the group, the generators' hash, the
+   representatives' hash, and the orbit sizes; the hidden-stage lists and
+   the flat tables are unchanged. The partition records the file name
+   and the orbit_reduction block; aggregate5 re-derives the group with
+   symmetry5.py, checks every representative is canonical, and
+   canonicalizes samples of the original route parts into the
+   representative set (check_orbit_reduction).
+2. Controls: orbit_controls.py (24 transport checks on planted B1, B2,
+   C2111, C221, C311 decompositions, random elements of G' with twists
+   and conjugation, the matcher at the image cover on the transported
+   target: ALL RECOVERED, laptop log in results/D72_rank5/orbits/), the
+   planted and witness controls of NOTES 8.15 unchanged.
+3. Partition: `partition5.py D72 --lists lists5_D72_orbits_Gp.json
+   --target-s 3600` once the census summary is complete; batches of
+   about one hour so that a batch lost to a job's end is cheap to redo.
+4. Production: nersc/batches.sbatch, 12 h regular jobs, 192 workers per
+   node, resume by batch record, self-resubmitting, job names
+   sd-d72-prod-<part>; flags --cover-cap 14400 --first-cap 600
+   --second-cap 600 --config-cap 3600; no wall-clock logic inside a
+   matcher. Then aggregate5 with 3 seeded re-runs per stage and
+   certificate5.

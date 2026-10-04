@@ -1,0 +1,58 @@
+{
+ "stage": "C",
+ "which": "D72",
+ "seed": 7,
+ "part": "62/120",
+ "n_items_stage": 297805,
+ "n_items_file": 297805,
+ "sampled": 1,
+ "cover_cap_s": 1500.0,
+ "config_cap_s": 600.0,
+ "first_cap_s": 300.0,
+ "second_cap_s": 300.0,
+ "matched": 1,
+ "refused": 0,
+ "hits": [],
+ "undecided": [],
+ "items": [
+  {
+   "stage": "C",
+   "cover": [
+    2546,
+    10472,
+    20135,
+    20135,
+    24388
+   ],
+   "hidden": 0,
+   "mode": null,
+   "configs": 1,
+   "matcher_used": "slice",
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 0.491,
+   "runs": [
+    {
+     "solutions": "0",
+     "hits": 0,
+     "kappa": 0
+    }
+   ],
+   "index": 244380,
+   "note": "2,1,1,1"
+  }
+ ],
+ "matcher_used": {
+  "slice": 1
+ },
+ "hit_count": 0,
+ "decompositions": 0,
+ "summary": {
+  "mean_s": 0.491,
+  "median_s": 0.491,
+  "max_s": 0.491,
+  "undecided": 0,
+  "projected_cpu_h": 40.61729305555556,
+  "seconds": 23.11256504058838
+ }
+}

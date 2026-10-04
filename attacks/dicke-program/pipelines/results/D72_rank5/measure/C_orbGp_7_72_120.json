@@ -1,0 +1,73 @@
+{
+ "stage": "C",
+ "which": "D72",
+ "seed": 7,
+ "part": "72/120",
+ "n_items_stage": 297805,
+ "n_items_file": 297805,
+ "sampled": 1,
+ "cover_cap_s": 1500.0,
+ "config_cap_s": 600.0,
+ "first_cap_s": 300.0,
+ "second_cap_s": 300.0,
+ "matched": 0,
+ "refused": 0,
+ "hits": [],
+ "undecided": [
+  {
+   "stage": "C",
+   "cover": [
+    3744,
+    10472,
+    10472,
+    10472,
+    10472
+   ],
+   "hidden": 0,
+   "reason": "AssertionError: 21733046 slice candidates: structural degeneracy of the family",
+   "traceback": [
+    "    cands = self._dense(opts, fam, born, [], rhs[0])",
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/hidden_match.py\", line 629, in _dense",
+    "    cands = _dense(popts, d0v, Kv, rhs1 % P1, sides, self.rng, self.max_cand)",
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/dicke_cover.py\", line 499, in _dense_exact",
+    "    raise AssertionError(f\"{len(out)} slice candidates: structural degeneracy of the family\")",
+    "AssertionError: 21733046 slice candidates: structural degeneracy of the family"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "stage": "C",
+   "cover": [
+    3744,
+    10472,
+    10472,
+    10472,
+    10472
+   ],
+   "hidden": 0,
+   "mode": null,
+   "configs": 0,
+   "matcher_used": null,
+   "fallbacks": [
+    "slice: CoverTimeout: over the cap"
+   ],
+   "hits": 0,
+   "seconds": 357.3408353328705,
+   "runs": [],
+   "index": 267601,
+   "note": "4,1"
+  }
+ ],
+ "matcher_used": {},
+ "hit_count": 0,
+ "decompositions": 0,
+ "summary": {
+  "mean_s": 357.3408353328705,
+  "median_s": 357.3408353328705,
+  "max_s": 357.3408353328705,
+  "undecided": 1,
+  "projected_cpu_h": 29560.52429619597,
+  "seconds": 383.4902014732361
+ }
+}
