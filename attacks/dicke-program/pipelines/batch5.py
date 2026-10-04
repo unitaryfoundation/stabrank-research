@@ -284,7 +284,7 @@ def run_batch(which, part, index, verbose, cap, config_cap, first_cap, second_ca
             # a range of one census unit file: every cover an item of its own; per-cover records are
             # summarised in the solution histogram (as in the rank-4 stage A)
             u, lo, hi = cover
-            covers = d5.load_unit({"units": part["census5_units"]}, u)[lo:hi]
+            covers = [tuple(int(x) for x in c) for c in d5.load_unit({"units": part["census5_units"]}, u)[lo:hi]]
             rec["units"].append({"unit": u, "file": part["census5_units"][u]["file"],
                                  "content_sha256": part["census5_units"][u]["content_sha256"], "range": [lo, hi],
                                  "covers": len(covers)})

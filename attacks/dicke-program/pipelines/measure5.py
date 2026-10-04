@@ -53,7 +53,7 @@ def items_for(stage, which="D72"):
             for u in sorted(picks.tolist()):
                 rows = d5.load_unit(cen, u)
                 take = rng0.choice(len(rows), size=min(200, len(rows)), replace=False)
-                covers += [rows[i] for i in sorted(take.tolist())]
+                covers += [tuple(int(x) for x in rows[i]) for i in sorted(take.tolist())]
             return [("A", c, 0, None) for c in covers], int(cen["survivors"])
         files = [f for f in glob.glob(os.path.join(DATA, f"census5_{which}_5_*.json")) if "merged" not in f and "summary" not in f]
         for fn in files:

@@ -99,13 +99,13 @@ def load_unit(census5, u):
     if os.path.exists(npy) and os.path.exists(sha) and open(sha).read().strip() == unit["content_sha256"]:
         arr = np.load(npy, mmap_mode="r")
         if len(arr) == unit["survivors"]:
-            return [tuple(int(x) for x in row) for row in arr]
+            return arr                                   # (survivors, 5) int32, memory-mapped: slice, then convert
     rec = json.load(open(path))
     if c5.sha256_json({k: rec[k] for k in c5.CONTENT_KEYS}) != rec["content_sha256"]:
         raise ValueError(f"{path}: content hash does not match its content")
     if rec["content_sha256"] != unit["content_sha256"] or len(rec["covers"]) != unit["survivors"]:
         raise ValueError(f"{path}: differs from the census summary")
-    return [tuple(int(v) for v in c) for c in rec["covers"]]
+    return np.array(rec["covers"], dtype=np.int32).reshape(-1, 5)
 
 
 def stage_items5(lists, census5, a_chunk=20000):
