@@ -724,8 +724,8 @@ For every fixed $k \geq 1$ the limit $c^{*}_k = \lim_{n \to \infty}
     = \inf_{v \geq k} \frac{\chi(\dk{v}{k})}{\binom{v}{k}},
 \end{equation}
 the first two over all finite $k$-uniform hypergraphs $\hyp$ with at
-least one edge; in particular $c^{*}_k = 0$ if and only if $\eff_k$ is
-unbounded. For every $n \geq k$, with an error term $o(1)$ that tends
+least one edge, with $1/\infty = 0$; in particular $c^{*}_k = 0$ if and
+only if $\eff_k$ is unbounded. For every $n \geq k$, with an error term $o(1)$ that tends
 to $0$ as $n \to \infty$ at fixed $k$,
 \begin{equation}
     \label{eq:layer-twosided}
@@ -2720,6 +2720,13 @@ every fixed $k$-uniform hypergraph $\hyp$ with at least one edge and
 every $\eta > 0$, for all sufficiently large $n$ the hypergraph
 $K^{(k)}_n$ contains edge-disjoint copies of $\hyp$ covering all but at
 most $\eta \binom{n}{k}$ of its edges~\cite{rodl1985packing, frankl1985near}.
+This is the near-perfect matching theorem for regular uniform
+hypergraphs with small codegrees~\cite{frankl1985near}, applied to the
+auxiliary hypergraph whose vertices are the $k$-subsets of $\{1, \dots,
+n\}$ and whose edges are the edge sets of the copies of $\hyp$ in
+$K^{(k)}_n$: a matching there is a packing of copies of $\hyp$, every
+$k$-subset lies in the same number of copies, and two $k$-subsets lie
+together in a vanishing fraction of them as $n \to \infty$.
 
 \begin{proof}[Proof of Theorem~\ref{thm:layerconst}, the limit]
 Placing a copy of $\hyp$ on a vertex subset of $\{1, \dots, n\}$ and padding
