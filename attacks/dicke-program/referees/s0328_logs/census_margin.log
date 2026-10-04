@@ -1,0 +1,5 @@
+pivot 340 (state 29651): 48 covers, 384 candidates; stored sample file has 48 covers, equal: True
+pivot 240 (state 10355): 86 covers, 1960089 candidates; stored sample file has 86 covers, equal: True
+pivot 0 (state 0): 8438 covers, 2620501 candidates; stored sample file has 8438 covers, equal: True
+margins: {'candidates': 4580974, 'res_gray': 0, 'sv_gray': 0, 'coef_gray': 0, 'res_max_accept': 3.141813465998138e-14, 'res_min_reject': 0.5487032611687342, 'sv_min_nonzero': 0.30519470591606623, 'coef_min_nonzero': 0.2499999999999996}
+[run_capped] done, peak RSS 1.04 GiB, exit 0

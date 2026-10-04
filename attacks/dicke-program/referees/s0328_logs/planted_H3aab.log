@@ -1,0 +1,7 @@
+  H3aab case 1 [hidden]: cover (167, 21746, 21746), hidden 1, coefficients [(-0-1j), -2, (-0-2j), (-1+1j)], flats [(0, [3, 5, 6]), (0, [1, 4, 5]), (0, [2, 4, 6]), (1, [6])]: over cap, 0 genuine hits, 150.7s
+  H3aab case 2 [hidden]: cover (167, 167, 1285), hidden 1, coefficients [(1-1j), (1+1j), 1, (1+1j)], flats [(0, [3, 5, 6]), (0, [1, 2, 3, 4, 5, 6, 7]), (0, [7]), (1, [])]: over cap, 0 genuine hits, 150.2s
+  H3aab case 3 [hidden]: cover (3744, 3744, 10472), hidden 1, coefficients [2, (-0-2j), -1, 1j], flats [(0, [3, 4, 7]), (0, [1, 4, 5]), (0, [4]), (4, [])]: over cap, 0 genuine hits, 150.1s
+planted H3aab: hidden over cap 3
+float gray zone: {'filter_candidates': 0, 'filter_gray': 0, 'solveC_calls': 164, 'solveC_gray': 0, 'solveC_max_accept': 6.114631631344406e-16, 'solveC_min_reject': inf}
+total 453s
+[run_capped] done, peak RSS 1.54 GiB, exit 0

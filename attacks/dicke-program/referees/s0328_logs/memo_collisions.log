@@ -1,0 +1,27 @@
+  cover (167, 7871, 8457): done, 0 hits, 62 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 1s
+  cover (167, 8287, 8466): done, 0 hits, 62 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 1s
+  cover (167, 11273, 25769): done, 0 hits, 46 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 0s
+  cover (167, 19341, 21562): done, 0 hits, 58 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 0s
+  cover (167, 21605, 31418): done, 0 hits, 58 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 0s
+  cover (848, 4308, 30209): done, 0 hits, 170 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 2s
+  cover (1285, 1330, 8435): done, 0 hits, 186 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 2s
+  cover (1285, 1344, 11397): done, 0 hits, 178 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 2s
+  cover (1285, 1747, 18664): done, 0 hits, 82 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 1s
+  cover (1285, 2266, 10802): done, 0 hits, 62 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 0s
+  cover (1285, 5024, 12244): over cap (memo so far), 0 hits, 23627 memo keys, 3425 old keys shared by several states' keys, 0 of them with different candidate lists, 40s
+  cover (1285, 8384, 8958): done, 0 hits, 82 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 1s
+  cover (1285, 8573, 25809): done, 0 hits, 7455 memo keys, 641 old keys shared by several states' keys, 0 of them with different candidate lists, 35s
+  cover (1285, 9233, 11697): done, 0 hits, 82 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 1s
+  cover (1285, 13244, 28735): done, 0 hits, 4524 memo keys, 252 old keys shared by several states' keys, 0 of them with different candidate lists, 28s
+  cover (1285, 19095, 20028): done, 0 hits, 7789 memo keys, 398 old keys shared by several states' keys, 0 of them with different candidate lists, 33s
+  cover (1285, 22911, 31727): done, 0 hits, 4524 memo keys, 252 old keys shared by several states' keys, 0 of them with different candidate lists, 28s
+  cover (1285, 30591, 31488): done, 0 hits, 4524 memo keys, 252 old keys shared by several states' keys, 0 of them with different candidate lists, 28s
+  cover (3743, 9306, 21434): done, 0 hits, 170 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 2s
+  cover (3744, 13183, 31115): done, 0 hits, 250 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 2s
+  cover (3744, 27328, 34688): done, 0 hits, 170 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 1s
+  cover (10469, 10503, 24635): done, 0 hits, 466 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 4s
+  cover (10469, 15385, 32335): done, 0 hits, 194 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 1s
+  cover (10469, 15716, 32124): done, 0 hits, 194 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 1s
+  cover (10469, 33422, 36224): done, 0 hits, 466 memo keys, 0 old keys shared by several states' keys, 0 of them with different candidate lists, 4s
+H3 sample: 25 items (24 finished), 55481 memo keys, 5220 old-key collisions, 0 items with a collision whose candidate lists differ
+[run_capped] done, peak RSS 0.85 GiB, exit 0

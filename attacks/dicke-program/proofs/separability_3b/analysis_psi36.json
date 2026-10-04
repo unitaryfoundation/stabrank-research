@@ -1,0 +1,207 @@
+{
+ "source": "list_psi36_partial.json",
+ "source_sha256": "23a3ed592b9c3dccc31cb4498db66a18b50f8ee0f25d76bab4d51c0ccd029860",
+ "cell": [
+  3,
+  6
+ ],
+ "complete": false,
+ "closure_reached": true,
+ "count": 40,
+ "orbits": 3,
+ "cap_drop_L": 2,
+ "cap_drop_R": 1,
+ "rows": [
+  {
+   "orbit": 0,
+   "size": 10,
+   "origin": "block",
+   "dims": [
+    1,
+    4,
+    4,
+    4,
+    4
+   ],
+   "bidegrees": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "coefficients": [
+    "-1",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "drops": {
+    "r": 5,
+    "drop_L": 2,
+    "killed_L": 2,
+    "drop_R": 1,
+    "killed_R": 1,
+    "largest_c": "1/3",
+    "at_L": [
+     3,
+     0,
+     -1
+    ],
+    "at_R": [
+     24,
+     0,
+     -1
+    ]
+   },
+   "structure": {
+    "L_point": 1,
+    "L_local_X": 4,
+    "L_entangled_no_local_X": 0,
+    "R_point": 0,
+    "R_local_X": 5,
+    "product": 5
+   }
+  },
+  {
+   "orbit": 1,
+   "size": 10,
+   "origin": "block",
+   "dims": [
+    1,
+    4,
+    4,
+    4,
+    4
+   ],
+   "bidegrees": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "coefficients": [
+    "1",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "drops": {
+    "r": 5,
+    "drop_L": 2,
+    "killed_L": 2,
+    "drop_R": 1,
+    "killed_R": 1,
+    "largest_c": "1/3",
+    "at_L": [
+     3,
+     0,
+     -1
+    ],
+    "at_R": [
+     24,
+     0,
+     -1
+    ]
+   },
+   "structure": {
+    "L_point": 1,
+    "L_local_X": 4,
+    "L_entangled_no_local_X": 0,
+    "R_point": 0,
+    "R_local_X": 5,
+    "product": 5
+   }
+  },
+  {
+   "orbit": 2,
+   "size": 20,
+   "origin": "lift",
+   "dims": [
+    1,
+    4,
+    4,
+    4,
+    4
+   ],
+   "bidegrees": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "coefficients": [
+    "-1",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "drops": {
+    "r": 5,
+    "drop_L": 2,
+    "killed_L": 2,
+    "drop_R": 1,
+    "killed_R": 1,
+    "largest_c": "1/3",
+    "at_L": [
+     3,
+     0,
+     -1
+    ],
+    "at_R": [
+     24,
+     0,
+     -1
+    ]
+   },
+   "structure": {
+    "L_point": 1,
+    "L_local_X": 4,
+    "L_entangled_no_local_X": 0,
+    "R_point": 0,
+    "R_local_X": 5,
+    "product": 5
+   }
+  }
+ ],
+ "seconds": 15.1,
+ "sha256": "482dd07f9abdd1a48a8a063884fbca1bd8a1984d26b29f56957ec2b2e6f3ed40"
+}
