@@ -1687,8 +1687,9 @@ $l_j$ are even and $r/2$ modulo $2$ is a polynomial of degree at most
 $2$ over $\F_2$, while $x_1 x_2 x_3$ has degree $3$. Hence $\chi(\ccz) =
 2$, and likewise $\chi(T) = 2$ since $\omega^4 = -1$.
 
-In the rest of this appendix $H$ is the normalized Hadamard gate, $T_a = \op{diag}(1, \omega)$ is the $T$ gate on the qubit
-$a$, and $\op{CNOT}(a, g)$ has control $a$ and target $g$.
+In the rest of this appendix $H$ is the normalized Hadamard gate, $T_a
+= \op{diag}(1, \omega)$ is the $T$ gate on the qubit $a$, and
+$\op{CNOT}(a, g)$ has control $a$ and target $g$.
 
 \begin{lemma}
 \label{lem:sector}
@@ -1958,8 +1959,9 @@ functions on $\F_2^d$; as $\varkappa_U = 1 - 2\pi_U$ for $U \neq \emptyset$,
 the $2^d$ functions $1$ and $\pi_U$, $U \neq \emptyset$, span the same
 space and are a basis too.
 
-If $p_U(\mu) = p_U(\mu')$ for every nonempty $U$, then $\nu = \mu - \mu'$ satisfies $\sum_y \nu_y f(y) = 0$ for $f =
-1$, since both sum to $m$, and for every $f = \pi_U$, hence for every
+If $p_U(\mu) = p_U(\mu')$ for every nonempty $U$, then $\nu = \mu -
+\mu'$ satisfies $\sum_y \nu_y f(y) = 0$ for $f = 1$, since both sum to
+$m$, and for every $f = \pi_U$, hence for every
 $f$, in particular for the point mass at each $z$; so $\nu = 0$.
 Equation~\eqref{eq:Lmu} restates the injectivity.
 \end{proof}
@@ -2580,9 +2582,6 @@ inequality:
 \end{equation*}
 \end{proof}
 
-The record at $k = 4$ improves the bound $c^{*}_4 \leq 3/70$ from the
-three-term decomposition of $\dk{8}{4}$ ($9/256$ against $3/70$).
-
 \subsection{Projection separation}
 
 The lower bound of Theorem~\ref{thm:W} rests on two lemmas. The first
@@ -2605,15 +2604,6 @@ with $a \neq 0$, so $X^a Z^b s_j$ is $s_j$ up to a fourth root of
 unity, a Hermitian scalar multiple $Q$ of $X^a Z^b$ satisfies $Q s_j =
 \pm s_j$, and Lemma~\ref{lem:projections}, item 3, gives the sign.
 \end{proof}
-
-The second lemma, the $X$-sparsity lemma for the $W$ state, says that
-for every $Q$ with nonzero $X$-part $a$, the projected vector
-$\Pi^\epsilon_Q \ind{\{\abs{x} \leq 1\}}$ is, after one coordinate
-restriction and one further restriction, half a copy of $\ind{\{\abs{x}
-\leq 1\}}$ on $n - 2$ qubits. The projector averages the target with its
-translate by $a$, and the two-step cost is possible because the
-translate meets the target in at most two points. At the second layer
-the translate meets the target in $\Theta(n)$ points.
 
 \subsection{The \texorpdfstring{$W$}{W} theorem}
 
@@ -2789,14 +2779,6 @@ $\wst{2}$, this yields $\mu(m) \geq \ceil{m/2}$, which is
 Equation~\eqref{eq:W-weighted}.
 \end{proof}
 
-The proof used neither the equality of the coefficients of $\wst{n}$
-nor the coordinates in which $\Lam{n}{1}$ is written, which is why the
-weighted form holds. In every optimal decomposition of $g_n$ with $n
-\geq 2$ some term is not a computational basis vector, and after
-removing it by a projection with nonzero $X$-part the images of the
-remaining $\floor{n/2}$ terms under the projection and two restrictions
-still sum to half a copy of $g_{n-2}$.
-
 \begin{proof}[Proof of Corollary~\ref{thm:linear}]
 Fix a set $S \subseteq \{1, \dots, n\}$ of size $k - 1$ and restrict the
 coordinates $x_p$ with $p \in S$ to $1$; by Lemma~\ref{lem:projections},
@@ -2806,12 +2788,6 @@ restricted vector is the $W$ state $\wst{n-k+1}$ on the remaining $n -
 k + 1$ qubits, or a weighted $W$ state with $n - k + 1$ nonzero
 coefficients in the weighted case. Theorem~\ref{thm:W} gives the bound.
 \end{proof}
-
-For $k = 1$ this is the exact value; for $k = 2$ it gives
-$\ceil{(n-1)/2}$. It gives $2$ at $(4,2)$, $(5,2)$, and $(6,3)$, and $3$
-at $(6,2)$, $(7,3)$, and $(8,4)$, which are the exact values; at
-$(7,2)$, $(8,2)$, $(8,3)$, and $(9,4)$ it gives $3$, $4$, $3$, and $3$,
-which the exclusion of Theorem~\ref{thm:d72} improves to $5$.
 
 \section{Proofs for Section~\ref{sec:exact}: exact values}
 \label{app:exact}
@@ -3230,9 +3206,7 @@ copies of the \texorpdfstring{$W$}{W} state}
 
 Throughout this appendix $a, b \geq 1$, $L$, $R$, $n = a + b$, $e_i$,
 $f_j$, $\Lambda$, and $\psi_{a,b}$ are as in Section~\ref{sec:second}.
-A string $x$ is written $(x_L, x_R)$, its bidegree is $(\abs{x_L},
-\abs{x_R})$, and $\Lambda^{(k,l)}$ is the set of strings of bidegree
-$(k, l)$, so that $\Lambda = \Lambda^{(1,1)}$. The Lagrangian
+The Lagrangian
 $\mathcal{L}_s$ of a stabilizer state $s$ is the set of $(u, v)$ with
 $X^u Z^v s \in \{\pm s, \pm i s\}$ (Appendix~\ref{app:conventions}).
 
@@ -3456,7 +3430,7 @@ annihilates $s_1$, and $\Pi^{-\eta}_Q \phi = \sum_{j \geq 2} c_j
 \phi) \leq r - 1 < \chi(\phi)$, which contradicts
 Equation~\eqref{eq:free}. So every element of $\mathcal{L}_{s_1}$
 commutes with $P$; since a Lagrangian is its own commutant among Pauli
-operators modulo phase (proof of Lemma~\ref{lem:projections}), $P \in
+operators modulo phase (Appendix~\ref{app:conventions}), $P \in
 \mathcal{L}_{s_1}$, and $Ps_1 = \pm s_1$ because $P$ is Hermitian.
 \end{proof}
 
