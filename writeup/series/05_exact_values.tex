@@ -14,9 +14,7 @@ two, with the explicit decompositions that give the upper bounds and
 the arguments that give the lower bounds. The one computational lower
 bound, the exclusion of rank $4$ at $\dk{7}{2}$, is described in full:
 the slice structure lemma, the enumeration classes, and the certificate
-policy. A final section records the ranges at nine and ten qubits, where
-the lower bound $5$ propagates from $\dk{7}{2}$ and the upper bounds are
-explicit identities.
+policy.
 
 \section{Statement}
 
@@ -406,149 +404,6 @@ Proposition~\ref{prop:exact}(b) and (d).
 \end{proof}
 
 
-\section{Nine and ten qubits}
-
-The lower bound $5$ propagates from $\dk{7}{2}$ to every cell of the
-rows $n = 9$ and $n = 10$ with $2 \leq k \leq n - 2$, since each such
-Dicke state has $\dk{8}{2}$ or $\dk{8}{3}$ as a slice. The upper bounds
-are witnesses: explicit identities where one is known, and otherwise
-decompositions found by an annealing search and then verified exactly,
-every term checked to be a stabilizer state in canonical form and the
-identity checked over $\Qi$. The reflection $\chi(\dk{n}{k}) =
-\chi(\dk{n}{n-k})$ carries the ranges to $k > n/2$.
-
-\begin{theorem}
-\label{thm:nine}
-$5 \leq \chi(\dk{9}{2}) \leq 8$, $5 \leq \chi(\dk{9}{3}) \leq 8$, and $5
-\leq \chi(\dk{9}{4}) \leq 6$.
-\end{theorem}
-
-\begin{theorem}
-\label{thm:ten}
-$5 \leq \chi(\dk{10}{2}) \leq 11$, $5 \leq \chi(\dk{10}{3}) \leq 11$, $5
-\leq \chi(\dk{10}{4}) \leq 13$, and $5 \leq \chi(\dk{10}{5}) \leq 6$.
-\end{theorem}
-
-\begin{proof}
-For a graph $G$ on the vertex set $\{1, \dots, n\}$ let $\ind{E(G)}$ be
-the indicator of its edge set, each edge $\{a, b\}$ read as the string
-$e_a + e_b$, so that $\delta_{n,2} = \ind{E(K_n)}$. The four edges of a
-$4$-cycle $C$ with vertices $a, b, c, d$ in cyclic order are $e_a + e_b$,
-$e_b + e_c$, $e_c + e_d$, and $e_d + e_a$, whose sum is zero, so they form
-an affine plane and $\ind{E(C)}$ is a stabilizer state. The complete
-graph $K_9$ is the edge-disjoint union of the nine $4$-cycles
-\begin{equation}
-    \label{eq:c4}
-    \begin{gathered}
-        1234, \quad 1356, \quad 1527, \quad 1829, \quad 2476, \\
-        3648, \quad 3759, \quad 4589, \quad 6879,
-    \end{gathered}
-\end{equation}
-each written by its vertices in cyclic order, so
-\begin{equation}
-    \label{eq:d92}
-    \delta_{9,2} = \sum_{C} \ind{E(C)}
-\end{equation}
-has nine terms, and since $(u_{9,1} + i v_{9,1})/2$ is the indicator of
-the weights $\{3, 7\}$ and $\delta_{9,7} = X^{\otimes 9} \delta_{9,2}$,
-\begin{equation}
-    \label{eq:d93}
-    \delta_{9,3} = \frac{1}{2} (u_{9,1} + i v_{9,1}) - \sum_{C}
-    X^{\otimes 9} \ind{E(C)}
-\end{equation}
-has eleven. The bounds $8$ at $(9,2)$ and $(9,3)$ are decompositions
-found by search: at $(9,2)$ eight terms with supports of sizes $4, 4, 8,
-8, 16, 16, 32, 32$, and at $(9,3)$ four terms of dimension $8$ and four
-of dimension $4$. For $(9,4)$, the vector $(u_{9,0} + v_{9,0})/2$ is the
-indicator of the weights $\{0, 4, 8\}$, so $\delta_{9,4} = (u_{9,0} +
-v_{9,0})/2 - \ket{0^9} - \delta_{9,8}$, and the ten-point vector
-$\ket{0^9} + \delta_{9,8}$ is a combination of four stabilizer states.
-Write $c_i = 1^8 + e_i \in \F_2^8$ for the complement of $e_i$ in the
-first eight coordinates, and write each nine-bit string as its first
-eight bits followed by the ninth. The four vectors
-\begin{equation}
-    \label{eq:lift94}
-    \begin{aligned}
-        s_1 &= \ket{c_1 1} + \ket{c_2 1} + \ket{0^8 0} + \ket{(e_1 + e_2)
-        0}, \\
-        s_2 &= \ket{c_3 1} + \ket{c_4 1} + \ket{1^8 0} + \ket{(1^8 + e_3 +
-        e_4) 0}, \\
-        s_3 &= \ket{c_5 1} + \ket{c_6 1} - \ket{(e_1 + e_2) 0} - \ket{(e_1
-        + e_2 + e_5 + e_6) 0}, \\
-        s_4 &= \ket{c_7 1} + \ket{c_8 1} - \ket{(1^8 + e_3 + e_4) 0} +
-        \ket{(e_1 + e_2 + e_5 + e_6) 0}
-    \end{aligned}
-\end{equation}
-are stabilizer states: the four points of each sum to zero, so each
-support is an affine plane, and the sign patterns $(+,+,+,+)$,
-$(+,+,-,-)$, and $(+,+,-,+)$ are respectively trivial, affine, and the
-quadratic form $(-1)^{y_1 y_2}$ in plane coordinates. Their sum is
-$\ket{0^9} + \delta_{9,8}$: on the slice $x_9 = 1$ the eight points
-$c_i$ are the weight-$8$ strings ending in $1$, and on the slice $x_9 =
-0$ the points $0^8$ and $1^8$ remain while the other four cancel in
-pairs. Hence
-\begin{equation}
-    \label{eq:d94}
-    \delta_{9,4} = \frac{1}{2} (u_{9,0} + v_{9,0}) - s_1 - s_2 - s_3 -
-    s_4,
-\end{equation}
-six terms. In the language of Lemma~\ref{lem:slice}, the $s_j$ lift
-the four-line pairing of $X^{\otimes 8} \delta_{8,1}$ on the slice $x_9 =
-1$ by Pauli-shifted lines on the slice $x_9 = 0$ that sum to $g_8$;
-equivalently, $\delta_{9,1} + \ket{1^9}$ has rank at most $4$ although
-$\chi(\wst{9}) = 5$.
-
-For $(10,2)$, the edges of $K_{10}$ split across the cut $\{1, \dots,
-5\} \mid \{6, \dots, 10\}$ into two copies of $K_5$ and $K_{5,5}$, so
-$\delta_{10,2} = \delta_{5,2} \otimes \ket{0^5} + \ket{0^5} \otimes
-\delta_{5,2} + \delta_{5,1} \otimes \delta_{5,1}$, with $2 + 2 + 7 = 11$
-terms by~\eqref{eq:rank2} and the seven-term identity $\gamma(5,5) \leq
-7$ of Note~6b. For $(10,3)$, write $\delta_{10,3} = \delta_{9,3} \otimes
-\ket{0} + \delta_{9,2} \otimes \ket{1}$. The two terms of $(u_{9,1} + i
-v_{9,1})/2 \otimes \ket{0}$ give $(\delta_{9,3} + \delta_{9,7}) \otimes
-\ket{0}$, and for each $4$-cycle $C$ of~\eqref{eq:c4} the eight strings
-$(e, 1)$ and $(1^9 + e, 0)$ with $e \in E(C)$ form an affine $3$-flat
-(the direction space of $E(C)$ extended by $(1^9, 1)$), on which the
-sign $+1$ at $x_{10} = 1$ and $-1$ at $x_{10} = 0$ is affine; so
-\begin{equation}
-    \label{eq:d103}
-    \delta_{10,3} = \frac{1}{2} (u_{9,1} + i v_{9,1}) \otimes \ket{0} +
-    \sum_{C} \sum_{e \in E(C)} \bigl( \ket{e\, 1} - \ket{(1^9 + e)\, 0}
-    \bigr)
-\end{equation}
-has $11$ terms. For $(10,4)$, $(u_{10,0} + v_{10,0})/2$ is the
-indicator of the weights $\{0, 4, 8\}$ and $\delta_{10,8} = X^{\otimes
-10} \delta_{10,2}$, so $\delta_{10,4} = (u_{10,0} + v_{10,0})/2 -
-\ket{0^{10}} - X^{\otimes 10} \delta_{10,2}$; the eleven terms of the
-$(10,2)$ identity include the point $\ket{1^5} \otimes \ket{1^5}$, whose
-image under $X^{\otimes 10}$ is $\ket{0^{10}}$, so the two removals
-share a term and the identity has $2 + 11 = 13$ terms. For $(10,5)$,
-$(u_{10,1} - i v_{10,1})/2$ is the indicator of the weights $\{1, 5,
-9\}$, and
-\begin{equation}
-    \label{eq:d105}
-    \delta_{10,1} + \delta_{10,9} = \sum_{j=1}^{5} b^{(j)} \otimes g_8,
-\end{equation}
-where $b^{(j)}$ acts on the qubit pair $(2j - 1, 2j)$ and $g_8$ on the
-other eight qubits, since $\ket{e_a} + \ket{e_b} + \ket{1^{10} + e_a} +
-\ket{1^{10} + e_b}$ is the product of $\ket{01} + \ket{10}$ on $\{a, b\}$
-with $\ket{0^8} + \ket{1^8}$ on the rest; this gives seven terms. The
-search found that the twenty-point vector $\delta_{10,1} +
-\delta_{10,9}$ is itself a combination of four stabilizer states, each
-supported on an affine $3$-flat (every one of ten random starts
-reached such a decomposition), which gives the six terms of
-Theorem~\ref{thm:ten}; by contrast $\chi(\wst{10}) = 5$. Every
-identity is verified by expanding both sides exactly, and each term is
-a stabilizer state as a phased indicator of a flat.
-\end{proof}
-
-At $(9,2)$ the search, with about $3{,}000$ random starts at rank $7$
-under several strategies, found no decomposition; its residual spectrum
-is discrete, as at $(8,2)$ in Note~5b. The same holds at $(9,3)$ for
-rank $7$ and at $(9,4)$ for rank $5$. The bounds $11$, $11$, and $13$ at
-$(10,2)$, $(10,3)$, and $(10,4)$ are product and tiling bounds and are
-not expected to be tight.
-
 \section{What it is for, and what is open}
 
 Certificates. The upper-bound witnesses \eqref{eq:W} for $n = 4, \dots,
@@ -568,11 +423,7 @@ decision is an integer equality or a rational linear solve, and the
 bound $\chi(\dk{7}{2}) \geq 5$ on the same kind of computation carried
 out offline in $429$ batches with the certificate policy of Note~5b.
 None of the lower bounds of this note beyond $\chi \geq 2$ is a Lean
-theorem. The nine- and ten-qubit witnesses of Theorems~\ref{thm:nine}
-and~\ref{thm:ten} are recorded as JSON witnesses, every term in canonical
-form and the identity checked exactly over $\Qi$, together with the
-search log, under \texttt{attacks/dicke-program/pipelines/results/witnesses/d9}
-of the research repository.
+theorem.
 
 The only previously published table of Dicke ranks, the heuristic
 random-walk table of~\cite{vinkhuijzen2023limdd}, agrees with the exact
