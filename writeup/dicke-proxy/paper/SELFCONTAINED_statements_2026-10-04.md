@@ -11,7 +11,7 @@ unitary, Hermitian Pauli operator, Lagrangian) are not symbols and were
 left as words.
 
 Every theorem-like environment in the file was checked (59). The
-following 48 were changed; the symbols listed are the ones now
+following 54 were changed; the symbols listed are the ones now
 introduced inside the statement. No mathematical content, hypothesis,
 constant, or label changed. Where a symbol is introduced "by
 Equation (N)", the statement names the display that defines it.
