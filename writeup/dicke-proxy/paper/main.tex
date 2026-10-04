@@ -309,8 +309,11 @@ is not a scalar multiple of a stabilizer state.
 
 \begin{theorem}
 \label{thm:universal}
-Let $d \geq 1$, $q = 2^d$, and let $\psi$ be a state on $d$ qubits. For
-every $m \geq 1$,
+Let $d \geq 1$, let $q = 2^d$, and let $\psi$ be a state on $d$ qubits.
+Let $T = \ket{0} + e^{i\pi/4} \ket{1}$ be the magic state, let $h(m)$
+be the number of ones in the binary expansion of $m$, and let $c_\psi =
+\lim_{m} m^{-1} \log_2 \chi(\psi^{\otimes m})$ and $c_T$ be the
+exponents of $\psi$ and of $T$. For every $m \geq 1$,
 \begin{equation}
     \label{eq:upper-d}
     \chi(\psi^{\otimes m}) \leq \binom{m + q - 1}{q - 1}\,
@@ -320,22 +323,25 @@ and if $\psi$ is a non-stabilizer state then also
 \begin{equation}
     \label{eq:lower-d}
     \chi(\psi^{\otimes m}) \geq \frac{1}{2}\,
-    \chi\bigl(T^{\otimes \floor{m/3}}\bigr),
+    \chi\bigl(T^{\otimes \floor{m/3}}\bigr).
 \end{equation}
-so that
+Consequently
 \begin{equation}
     \label{eq:lower-d-c}
     \frac{c_T}{3} \leq c_\psi \leq 4(2^d - 1)\, c_T .
 \end{equation}
+\end{theorem}
+
 For $d = 1$ the constants are $1/3$ and $4$: every single-qubit state
 satisfies $\chi(\psi^{\otimes m}) \leq (m + 1)\, \chi(T^{\otimes 4m})$,
 every non-stabilizer single-qubit state satisfies $\chi(T^{\otimes m})
 \leq 2\, \chi(\psi^{\otimes 3m})$, and $c_T/3 \leq c_\psi \leq 4 c_T$.
-\end{theorem}
-
-The single-qubit case is the one the rest of the paper uses. The lower
-constant $1/3$ does not depend on $d$, and the upper constant $4(2^d -
-1)$ is the cost of counting letters from an alphabet of size $2^d$.
+The lower constant $1/3$ does not depend on $d$, and the upper constant
+$4(2^d - 1)$ is the cost of counting letters from an alphabet of size
+$2^d$. The finite-$n$ results of this paper, the spanning number, the
+layer constants, and the exact table, concern Dicke states and tensor
+powers of single-qubit states, which is the case $d = 1$; the general
+case enters through the exponents alone.
 
 \begin{theorem}
 \label{thm:equivalence}
