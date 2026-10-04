@@ -9,3 +9,6 @@ symmetric codes: 3
   3 codes + 1 single: 0 frame tuples tested, 0 identities (0s)
   triples: 11536 (93s)
   3 triples: 360 anchor state sets with nu-span dimension in [1, 2] (93s)
+  3 triples: 360 candidate W, 0 subsets with Sym inside their span (5348s)
+  3 triples: 0 identities (5348s)
+wrote results_wsearch_3_3.json sha256 1d1fff23a6bcb6d3

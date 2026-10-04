@@ -1,0 +1,10 @@
+== wsearch profile [5, 4], r = 6, cases ['codes', 'codes_single'], 2026-10-04 14:36:56
+pencils: 6480 in 206s
+codes: 270 (207s)
+symmetric codes: 3
+  non-symmetric code orbit representatives: 31 (1s)
+  6 codes: 31 representatives, 0 code subsets with Sym inside their span (2s)
+  6 codes: 0 frame tuples tested, 0 identities (2s)
+  5 codes + 1 single: 31 representatives, 0 (codes, single) combinations (1s)
+  5 codes + 1 single: 0 frame tuples tested, 0 identities (1s)
+wrote results_wsearch_5_4.json sha256 7b927d8ac56d40a1

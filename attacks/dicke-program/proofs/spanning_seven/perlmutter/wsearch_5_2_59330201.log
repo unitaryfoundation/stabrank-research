@@ -1,0 +1,9 @@
+== wsearch profile [5, 2], r = 5, cases ['codes'], 2026-10-04 12:43:25
+== wsearch profile [5, 2], r = 5, cases ['codes'], 2026-10-04 12:45:59
+pencils: 6264 in 29s
+codes: 261 (30s)
+symmetric codes: 3
+  non-symmetric code orbit representatives: 28
+  5 codes: 63 candidate W, 0 code subsets with Sym inside their span (2s)
+  5 codes: 0 frame tuples tested, 0 identities (2s)
+wrote results_wsearch_5_2.json sha256 dfd35513bb66ed50

@@ -1,0 +1,23 @@
+== wsearch profile [5, 1], r = 4, cases ['triples'], 2026-10-04 12:45:14
+pencils: 2160 in 7s
+codes: 90 (7s)
+symmetric codes: 3
+  triples: 3344 (326s)
+  3 triples: 103 candidate W, 576 subsets with Sym inside their span (748s)
+  3 triples: 1 identities (748s)
+wrote results_wsearch_5_1.json sha256 eac29ddb0be5c939
+== wsearch profile [5, 1], r = 4, cases ['triples'], 2026-10-04 14:45:39
+pencils: 2160 in 1s
+codes: 90 (1s)
+symmetric codes: 3
+  triples: 3344 (13s)
+  3 triples: 360 anchor state sets with nu-span dimension in [1, 2] (13s)
+== wsearch profile [5, 1], r = 4, cases ['triples'], 2026-10-04 15:07:44
+pencils: 2160 in 1s
+codes: 90 (1s)
+symmetric codes: 3
+  triples: 3344 (3s)
+  3 triples: 360 anchor state sets with nu-span dimension in [1, 2] (3s)
+  3 triples: 360 candidate W, 576 subsets with Sym inside their span (126s)
+  3 triples: 1 identities (126s)
+wrote results_wsearch_5_1.json sha256 e209fe708c47f625
