@@ -472,8 +472,10 @@ the hash of canonical rows) generate supersets of the exact solutions and
 cannot lose one. Validation on the laptop before the launch: planted
 controls with 0 and 1 hidden terms recovered (3 of 3 each), with 2 hidden
 terms 1 of 3 recovered and 2 over a 600 s cap (the class the pod also
-needed thousands of seconds for); H3 items 5 and 3318 reproduce the
-point-solution counts, candidate counts, and 0 hits of section 10.
+needed thousands of seconds for); H3 items 5, 3318, and 3322 (the heaviest, 11,880,885 modular
+candidates) reproduce the point-solution counts, candidate counts, and 0
+hits of section 10, item 3322 in 1,786 s on the laptop against 4,302 s on
+Perlmutter under the old mode.
 
 Run: partition data/partition_D72.json (sha256 cb0d3a6a08640ac6; 429
 batches, 655,139 items, the pod's counts) over the kernel census
