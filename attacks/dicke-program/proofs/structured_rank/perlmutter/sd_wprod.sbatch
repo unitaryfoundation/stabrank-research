@@ -19,6 +19,8 @@ cd $BASE/repo/proofs/structured_rank || exit 1
 module load python/3.13-26.8.1
 source $BASE/venv/bin/activate 2>/dev/null || source /global/cfs/cdirs/gen0030/vrusso/venv/bin/activate
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+# CMDFILE=<file>: the command is read from that file (an --export value cannot contain commas)
+if [ -n "${CMDFILE:-}" ]; then CMD=$(cat "$CMDFILE"); fi
 : "${CMD:?}"
 echo "START $SLURM_JOB_NAME job $SLURM_JOB_ID node $(hostname) cpus $(nproc) $(date -u +%FT%TZ)"
 echo "CMD python $CMD"

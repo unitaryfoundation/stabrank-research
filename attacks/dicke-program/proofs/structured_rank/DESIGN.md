@@ -442,12 +442,14 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59273819 sd-wprod-probe-q5-21 | AllDec(gg_2_1, 5), Fractions quotient | timed out at 30 min, no output [0.5] |
 | 59278176 sd-wprod-probe-q5-21b | AllDec(gg_2_1, 5), finite-field quotient, 128 workers | pending at the time of writing |
 | 59279948 sd-wprod-val-k4-22 | AllDec(gg_2_2, 4) by the slice engine vs the 16,080 | timed out at 30 min after the 2,750,436 three-qubit bases (8 min) in the Python pair configurations [0.5] |
-| 59281646 sd-wprod-val-k4-22b | the same, C++ kernel, 3 h | pending |
+| 59281646 sd-wprod-val-k4-22b | the same, C++ kernel, 3 h | 16,080, identical as sets to alldec4_gg_2_2.json (record sha256 74388a489b68007a); 1,698 s, of which the 2.75M three-qubit bases 1,600 s and the slice level 216 s [0.47] |
 | 59279949 sd-wprod-diag-23 | item classes and coverage scan of gg_2_3 | completed, see 7.3 [0.92] |
 | 59282847 sd-wprod-val-item-23 | AllDec(gg_2_3, 4) by the item engine (85 representatives) vs the 11,208 | timed out at 2 h: 74 of 85 done (chi(v) = 4 items 142 to 190 s, chi(v) = 3 items 142 to 2,090 s growing with the number of rank-3 bases), the 11 class-2 representatives unfinished (rank-3 lists of rank-2 projections, more than 7,000 s each); no record [2.0] |
-| 59289729 sd-wprod-val-item-23b | the same with class 2 skipped by the certificate, set comparison on exit | queued after cover-23 |
-| 59289730 sd-wprod-meas-23 | `runtop gg_2_3 5` at representatives 0 (chi(v) = 4) and 13 (chi(v) = 3): per-sub-item costs | queued after val-item-23b |
-| 59289728 sd-wprod-cover-23 | coverage certificates for k = 4 and 5 (7.3); 59289461 cancelled before start | pending |
+| 59289729 sd-wprod-val-item-23b | the same with class 2 skipped by the certificate, set comparison on exit | 11,208, identical as sets to oneup_gg_2_3.json (record sha256 c1756dc10f24351f); 2,356 s [0.65] |
+| 59289730 sd-wprod-meas-23 | `runtop gg_2_3 5` at representatives 0 (chi(v) = 4) and 13 (chi(v) = 3): per-sub-item costs | failed after 5 s: no k = 5 certificate (the `--export` value was split at its comma, which also truncated `--items`); job commands now go through files [0] |
+| 59304863 sd-wprod-cover-23c | the k = 5 certificate | pending |
+| 59304864 sd-wprod-meas-23b | the measurement at representatives 0 and 13 | queued after cover-23c |
+| 59289728 sd-wprod-cover-23 | coverage certificate (7.3); 59289461 cancelled before start | k = 4 only (comma truncation), one worker, 2,489 s: 0 symmetry items at the top, 32 covered states, 0 four-term decompositions of phi inside covered u basis; sub-level: 147 of 376 representatives have class-1 sub-items, covered states up to 54 with the symmetry items counted, 55 complement decompositions; record sha256 9e0ffc96927bad75 [0.69] |
 | 59289462 sd-wprod-val-runtop-22 | `runtop gg_2_2 4` (phased run) vs the 16,080 | 16,080, identical as sets (record sha256 eed96b12a68e4629); 1,204 s, almost all in phase 0 at the 8 class-2 representatives, phase 2 27 s [0.33] |
 
 ### 7.3 Item classes of gg_2_3 and the coverage certificate
