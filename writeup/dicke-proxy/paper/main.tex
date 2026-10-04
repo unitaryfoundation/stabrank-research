@@ -345,7 +345,13 @@ case enters through the exponents alone.
 
 \begin{theorem}
 \label{thm:equivalence}
-The following are equivalent.
+Let $T = \ket{0} + e^{i\pi/4} \ket{1}$ be the magic state, let
+$\dk{n}{k}$ be the Dicke state, the normalized indicator of the strings
+of weight $k$ in $\F_2^n$, let $S(m)$ be the spanning number of $\Sym_m$,
+the least number of stabilizer states whose span contains $\Sym_m$, let
+$c_\psi = \lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$ be the exponent
+of a state $\psi$, with $c_T$ the case $\psi = T$, and let $\csym =
+\lim_m m^{-1} \log_2 S(m)$. The following are equivalent.
 \begin{enumerate}
 \item[(a)] $\chi(T^{\otimes m}) = 2^{\Omega(m)}$, that is, $c_T > 0$
 (the magic-state conjecture).
@@ -367,8 +373,8 @@ for every non-stabilizer single-qubit state $\psi$.
 
 \begin{corollary}
 \label{cor:quadratic}
-For every non-stabilizer state $\psi$ on a fixed number of qubits and
-every $m \geq 1$,
+For every non-stabilizer state $\psi$ on a fixed number of qubits, every
+$m \geq 1$, and the magic state $T = \ket{0} + e^{i\pi/4} \ket{1}$,
 \begin{equation}
     \label{eq:quadratic}
     \chi(\psi^{\otimes m}) \geq \frac{1}{2}\,
@@ -450,8 +456,16 @@ Equation~\eqref{eq:lower-d-c} halves.
 
 \begin{proposition}
 \label{prop:ccz}
-Let $d \geq 1$, $q = 2^d$, and let $\psi$ be a state on $d$ qubits. For
-every $n \geq 1$, $0 \leq k \leq n$, and $m \geq 1$,
+Let $d \geq 1$, $q = 2^d$, and let $\psi$ be a state on $d$ qubits. Let
+$\ccz = \sum_{x \in \F_2^3} (-1)^{x_1 x_2 x_3} \ket{x}$ be the CCZ
+state, let $T = \ket{0} + e^{i\pi/4} \ket{1}$ be the magic state, let
+$\dk{n}{k}$ be the Dicke state of weight $k$ on $n$ qubits, let $h(n)$
+be the number of ones in the binary expansion of $n$, let $c_\psi =
+\lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$ be the exponent of $\psi$,
+with $c_T$ and $c_\ccz$ the cases $\psi = T$ and $\psi = \ccz$, and let
+$\csym$ be the exponent of the spanning number in
+Equation~\eqref{eq:csym}. For every $n \geq 1$, $0 \leq k \leq n$, and
+$m \geq 1$,
 \begin{equation}
     \label{eq:transfer-ccz}
     \chi(\dk{n}{k}) \leq \chi\bigl(\ccz^{\otimes (n - h(n))}\bigr),
@@ -482,7 +496,10 @@ Appendix~\ref{app:transfer}.
 
 \begin{theorem}
 \label{thm:transfer}
-For every $n \geq 1$ and $0 \leq k \leq n$,
+Let $\dk{n}{k}$ be the Dicke state, the normalized indicator of the
+strings of weight $k$ in $\F_2^n$, let $T = \ket{0} + e^{i\pi/4}
+\ket{1}$ be the magic state, and let $h(n)$ be the number of ones in
+the binary expansion of $n$. For every $n \geq 1$ and $0 \leq k \leq n$,
 \begin{equation}
     \label{eq:transfer}
     \chi(\dk{n}{k}) \leq \chi\bigl(T^{\otimes 4(n - h(n))}\bigr)
@@ -492,8 +509,10 @@ For every $n \geq 1$ and $0 \leq k \leq n$,
 
 \begin{corollary}
 \label{cor:transfer}
-If $\chi(\dk{n}{k}) = \Omega(n^{\alpha})$ for some fixed $k$ and
-$\alpha > 0$, then $\chi(T^{\otimes m}) = \Omega(m^{\alpha})$. In
+If the Dicke state $\dk{n}{k}$ of weight $k$ on $n$ qubits satisfies
+$\chi(\dk{n}{k}) = \Omega(n^{\alpha})$ for some fixed $k$ and $\alpha >
+0$, then the magic state $T = \ket{0} + e^{i\pi/4} \ket{1}$ satisfies
+$\chi(T^{\otimes m}) = \Omega(m^{\alpha})$. In
 particular a bound $\omega(n^2)$ at any fixed layer gives $\omega(m^2)$
 for the magic state, with no logarithmic loss.
 \end{corollary}
@@ -523,7 +542,8 @@ the magic-state conjecture.
 \begin{theorem}
 \label{thm:spanning}
 For every subspace $U$ of the space $\complex^{\F_2^m}$ of $m$-qubit
-vectors,
+vectors, with $S(U)$ its spanning number, the least number of stabilizer
+states whose span contains $U$,
 \begin{equation}
     \label{eq:spanning}
     S(U) = \max_{\psi \in U} \chi(\psi),
@@ -534,14 +554,19 @@ proper subspaces of $U$.
 
 \begin{proposition}
 \label{prop:submult}
-For all positive integers $a$ and $b$, $S(a + b) \leq S(a) S(b)$;
+Let $S(m)$ be the spanning number of $\Sym_m$, the least number of
+stabilizer states whose span contains $\Sym_m$. For all positive
+integers $a$ and $b$, $S(a + b) \leq S(a) S(b)$;
 consequently the limit in Equation~\eqref{eq:csym} exists and equals the
 infimum of $m^{-1} \log_2 S(m)$ over $m \geq 1$.
 \end{proposition}
 
 \begin{corollary}
 \label{cor:middle}
-For every $0 \leq k \leq m$, $\chi(\dk{m}{k}) \leq \chi(\dk{2m}{m})$, and
+Let $\dk{n}{k}$ be the Dicke state of weight $k$ on $n$ qubits, let
+$S(m)$ be the spanning number of $\Sym_m$, and let $T = \ket{0} +
+e^{i\pi/4} \ket{1}$. For every $0 \leq k \leq m$, $\chi(\dk{m}{k}) \leq
+\chi(\dk{2m}{m})$, and
 \begin{equation}
     \label{eq:middle}
     \chi(T^{\otimes m}) \leq S(m) \leq (m + 1)\, \chi(\dk{2m}{m}).
@@ -550,7 +575,8 @@ For every $0 \leq k \leq m$, $\chi(\dk{m}{k}) \leq \chi(\dk{2m}{m})$, and
 
 \begin{lemma}
 \label{lem:small}
-The spanning number is $S(m) = m + 1$ for $1 \leq m \leq 4$.
+The spanning number $S(m)$ of $\Sym_m$, the least number of stabilizer
+states whose span contains $\Sym_m$, is $m + 1$ for $1 \leq m \leq 4$.
 \end{lemma}
 
 In this subsection $z$ is an indeterminate, so that the vector
@@ -586,9 +612,14 @@ five is applied to the first qubit of a register, written $M \otimes
 
 \begin{lemma}
 \label{lem:fiveblock}
-The six vectors in Equation~\eqref{eq:slots} form a basis of $\Sym_5$,
-so that $\Sym_5 = A_1 \complex^2 \oplus A_2 \complex^2 \oplus A_3
-\complex^2$; the maps are
+For $p = 1, 2, 3$ let $A_p \colon \complex^2 \to \Sym_5$ be the linear
+map with $A_p \ket{\beta} = y_{p,\beta}$, the vectors of
+Equation~\eqref{eq:slots}, let $V \ket{\beta} = \ket{\beta \beta \beta
+\beta \beta}$, let $M_5 = \prod_{i < j} CZ_{ij}$ on five qubits, and let
+$\phi_z = \ket{0} + z \ket{1}$. The six vectors in
+Equation~\eqref{eq:slots} form a basis of $\Sym_5$, so that $\Sym_5 =
+A_1 \complex^2 \oplus A_2 \complex^2 \oplus A_3 \complex^2$; the maps
+are
 \begin{equation}
     \label{eq:omegas}
     A_1 = 4 H^{\otimes 5} V H, \qquad
@@ -607,8 +638,10 @@ so each $A_p$ is a nonzero scalar times a Clifford isometry; and
 
 \begin{theorem}
 \label{thm:lift}
-Let $a, q \geq 0$ with $a + q \geq 1$, and let $s_1, \dots, s_r$ be
-stabilizer states on $a + q$ qubits whose span contains $\Sym_{a+q}$.
+Let $a, q \geq 0$ with $a + q \geq 1$, let $A_1, A_2, A_3$ be the maps
+of Equation~\eqref{eq:omegas}, let $J_1 = X$, $J_2 = XZ$, and $J_3 = Z$,
+and let $s_1, \dots, s_r$ be stabilizer states on $a + q$ qubits whose
+span contains $\Sym_{a+q}$.
 For $p = (p_1, \dots, p_a) \in \{1, 2, 3\}^a$ let $A_p =
 A_{p_1} \otimes \cdots \otimes A_{p_a}$ and $J_p = J_{p_1}
 \otimes \cdots \otimes J_{p_a}$ act on the first $a$ qubits, each
@@ -619,7 +652,9 @@ $A_{p_j}$ replacing its qubit by five. Then the $3^a r$ vectors
 \end{equation}
 for $p \in \{1, 2, 3\}^a$ and $1 \leq i \leq r$, are nonzero scalar
 multiples of stabilizer states on $5a + q$ qubits whose span contains
-$\Sym_{5a+q}$. In particular
+$\Sym_{5a+q}$. In particular the spanning number $S(m)$ of $\Sym_m$, the
+least number of stabilizer states whose span contains $\Sym_m$,
+satisfies
 \begin{equation}
     \label{eq:lift}
     S(5a + q) \leq 3^a S(a + q)
@@ -630,18 +665,23 @@ for all $a, q \geq 0$, that is, $S(m) \leq 3^a S(m - 4a)$ whenever $0
 
 \begin{corollary}
 \label{cor:finite}
-For every $n \geq 1$, $S(n) \leq 4 \times 3^{(n-3)/4}$.
+For every $n \geq 1$ the spanning number $S(n)$ of $\Sym_n$, the least
+number of stabilizer states whose span contains $\Sym_n$, satisfies
+$S(n) \leq 4 \times 3^{(n-3)/4}$.
 \end{corollary}
 
 \begin{corollary}
 \label{cor:csym}
-The exponent satisfies $\csym \leq \log_2(3)/4 = 0.3962\ldots$. Every
-permutation-symmetric
-vector $\psi$ on $n$ qubits, in particular every Dicke state
+The exponent $\csym = \lim_m m^{-1} \log_2 S(m)$ of the spanning number,
+Equation~\eqref{eq:csym}, satisfies $\csym \leq \log_2(3)/4 =
+0.3962\ldots$. Every permutation-symmetric vector $\psi$ on $n$ qubits,
+in particular every Dicke state
 $\dk{n}{k}$ and every tensor power $\phi^{\otimes n}$ of a single-qubit
 state $\phi$, satisfies $\chi(\psi) \leq 4 \times 3^{(n-3)/4} < 1.755
 \times 2^{0.3963\, n}$; the middle layer satisfies $\chi(\dk{2m}{m})
-\leq 4 \times 3^{(2m-3)/4}$; and $c_T \leq \csym \leq \log_2(3)/4$.
+\leq 4 \times 3^{(2m-3)/4}$; and the exponent $c_T = \lim_m m^{-1}
+\log_2 \chi(T^{\otimes m})$ of the magic state $T = \ket{0} +
+e^{i\pi/4} \ket{1}$ satisfies $c_T \leq \csym \leq \log_2(3)/4$.
 \end{corollary}
 
 If $\chi(\dk{2m}{m}) \leq 2^{e m}$ for some $e > 0$ and all sufficiently
@@ -686,7 +726,8 @@ magic state.
 
 \begin{proposition}
 \label{cor:pascal}
-For $1 \leq k \leq n - 1$,
+For $1 \leq k \leq n - 1$ the Dicke state $\dk{n}{k}$, the normalized
+indicator of the strings of weight $k$ in $\F_2^n$, satisfies
 \begin{equation}
     \label{eq:pascal}
     \chi(\dk{n}{k}) \geq \max\bigl\{ \chi(\dk{n-1}{k}),\
@@ -721,18 +762,22 @@ code.
 
 \begin{theorem}
 \label{thm:layerconst}
-For every fixed $k \geq 1$ the limit $c^{*}_k = \lim_{n \to \infty}
-\chi(\dk{n}{k}) / \binom{n}{k}$ exists, possibly zero, and
+Let $k \geq 1$ be fixed and let $\dk{n}{k}$ be the Dicke state of
+weight $k$ on $n$ qubits. The limit $c^{*}_k = \lim_{n \to \infty}
+\chi(\dk{n}{k}) / \binom{n}{k}$ exists, possibly zero, and, with $\hyp$
+ranging over the finite $k$-uniform hypergraphs with at least one edge,
+$E(\hyp)$ the edge set, $\chi(\hyp)$ the rank of its indicator
+$\ind{E(\hyp)}$, and $\eff_k(\hyp) = \abs{E(\hyp)} / \chi(\hyp)$ the
+efficiency,
 \begin{equation}
     \label{eq:layerconst}
     c^{*}_k = \inf_{\hyp} \frac{\chi(\hyp)}{\abs{E(\hyp)}}
     = \frac{1}{\sup_{\hyp} \eff_k(\hyp)}
     = \inf_{v \geq k} \frac{\chi(\dk{v}{k})}{\binom{v}{k}},
 \end{equation}
-the first two over all finite $k$-uniform hypergraphs $\hyp$ with at
-least one edge, with $1/\infty = 0$; in particular $c^{*}_k = 0$ if and
-only if $\eff_k$ is unbounded. For every $n \geq k$, with an error term $o(1)$ that tends
-to $0$ as $n \to \infty$ at fixed $k$,
+with $1/\infty = 0$; in particular $c^{*}_k = 0$ if and only if
+$\eff_k$ is unbounded. For every $n \geq k$, with an error term $o(1)$
+that tends to $0$ as $n \to \infty$ at fixed $k$,
 \begin{equation}
     \label{eq:layer-twosided}
     c^{*}_k \binom{n}{k} \leq \chi(\dk{n}{k}) \leq
@@ -744,12 +789,13 @@ k_2 \geq 1$.
 
 \begin{proposition}
 \label{prop:records}
-The first six layer constants satisfy $c^{*}_1 = 1/2$, proved in
-Appendix~\ref{app:lower}, $c^{*}_2 \leq 3/16$, $c^{*}_3 \leq 1/12$,
-$c^{*}_4 \leq 9/256$, $c^{*}_5 \leq 1/64$, and $c^{*}_6 \leq 27/4096$.
-The bound at $k = 3$ comes from a $3$-uniform hypergraph of $36$ edges
-and rank $3$, namely $K^{(3)}_7$ plus one edge through an eighth
-vertex.
+The first six layer constants $c^{*}_k$ of Equation~\eqref{eq:layerconst}
+satisfy $c^{*}_1 = 1/2$, proved in Appendix~\ref{app:lower}, $c^{*}_2
+\leq 3/16$, $c^{*}_3 \leq 1/12$, $c^{*}_4 \leq 9/256$, $c^{*}_5 \leq
+1/64$, and $c^{*}_6 \leq 27/4096$. The bound at $k = 3$ comes from a
+$3$-uniform hypergraph of $36$ edges and rank $3$, namely the complete
+$3$-uniform hypergraph $K^{(3)}_7$ on seven vertices plus one edge
+through an eighth vertex.
 \end{proposition}
 
 Theorem~\ref{thm:layerconst} is the general statement behind the exact
@@ -781,10 +827,12 @@ with the linear lower bound at every layer that follows from it.
 
 \begin{theorem}
 \label{thm:W}
-For every $n \geq 1$, $\chi(\wst{n}) = \ceil{n/2}$, so that $c^{*}_1 =
-1/2$ and the infimum over $v$ in Equation~\eqref{eq:layerconst} is
-attained at every even $v$. More generally, if $\alpha_1, \dots,
-\alpha_m$ are nonzero complex numbers and $\zeta \in \complex$, then
+For every $n \geq 1$ the $W$ state $\wst{n} = \dk{n}{1}$ satisfies
+$\chi(\wst{n}) = \ceil{n/2}$, so that the layer constant $c^{*}_1$ of
+Equation~\eqref{eq:layerconst} is $1/2$ and the infimum over $v$ there
+is attained at every even $v$. More generally, if $\alpha_1, \dots,
+\alpha_m$ are nonzero complex numbers and $\zeta \in \complex$, then,
+with $e_i \in \F_2^m$ the string with a single $1$ in position $i$,
 \begin{equation}
     \label{eq:W-weighted}
     \chi\Bigl( \zeta \ket{0^m} + \sum_{i \leq m} \alpha_i \ket{e_i}
@@ -794,7 +842,8 @@ attained at every even $v$. More generally, if $\alpha_1, \dots,
 
 \begin{corollary}
 \label{thm:linear}
-For every $n \geq k \geq 1$,
+For every $n \geq k \geq 1$ the Dicke state $\dk{n}{k}$, the normalized
+indicator of the strings of weight $k$ in $\F_2^n$, satisfies
 \begin{equation}
     \label{eq:linear}
     \chi(\dk{n}{k}) \geq \Bigceil{\frac{n - k + 1}{2}}.
@@ -854,19 +903,24 @@ $k = 2$, since $\binom{n}{2}/n^2$ tends to $1/2$.
 \label{thm:tile16}
 Let $G$ be the graph on $\{1, \dots, 7\}$ consisting of the complete
 graph $K_6$ on $S = \{2, \dots, 7\}$ together with the pendant edge
-$\{1, 7\}$, so $\abs{E(G)} = 16$. Then $\chi(G) = 3$. Explicitly, write
-$x_S$ for the restriction of a string $x \in \F_2^7$ to the coordinates
-in $S$, let $A = \{x \in \F_2^7 : x_1 = 0,\ \abs{x_S} \in 2\integer\}$,
-an affine subspace of dimension $5$, and let $\tau_A$ be the vector
-with amplitude $(-1)^{\binom{\abs{x_S}}{2}}$ at each $x \in A$ and $0$
-elsewhere; with $e_S = \sum_{i \in S} e_i$ the string with ones exactly
-on $S$,
+$\{1, 7\}$, so that its edge set $E(G)$ has $16$ elements, and let
+$\chi(G) = \chi(\ind{E(G)})$ be the rank of the indicator of $E(G)$,
+each edge $\{i, j\}$ read as the string $e_i + e_j \in \F_2^7$ with
+$e_i$ the unit string of position $i$. Then $\chi(G) = 3$. Explicitly,
+write $x_S$ for the restriction of a string $x \in \F_2^7$ to the
+coordinates in $S$, let $A = \{x \in \F_2^7 : x_1 = 0,\ \abs{x_S} \in
+2\integer\}$, an affine subspace of dimension $5$ with indicator
+$\ind{A}$, and let $\tau_A$ be the vector with amplitude
+$(-1)^{\binom{\abs{x_S}}{2}}$ at each $x \in A$ and $0$ elsewhere; with
+$e_S = \sum_{i \in S} e_i$ the string with ones exactly on $S$,
 \begin{equation}
     \label{eq:tile16}
     \ind{E(G)} = \frac{1}{2} \ind{A} - \frac{1}{2} \tau_A + \bigl(
     \ket{e_1 + e_7} - \ket{e_S} \bigr),
 \end{equation}
-and all three terms are stabilizer states. Consequently
+and all three terms are stabilizer states. Consequently the constant
+$c^{*} = \lim_n \chi(\dk{n}{2}) / n^2$ of Equation~\eqref{eq:tiling},
+with $\dk{n}{2}$ the Dicke state of weight two on $n$ qubits, satisfies
 \begin{equation}
     \label{eq:cstar-bound}
     c^{*} \leq \frac{3}{32},
@@ -883,10 +937,13 @@ search and is the record.
 
 \begin{proposition}
 \label{prop:gamma-small}
-For every $b \geq 1$, $\gamma(1, b) = \gamma(2, b) = \ceil{b/2}$, and in
-general $\ceil{\max(a, b)/2} \leq \gamma(a, b) \leq \ceil{a/2}
-\ceil{b/2}$. At $(3, 3)$ the product bound $4$ is not tight: with $u$
-the indicator of the four odd-weight strings of three bits and $v$ the
+Let $\gamma(a, b) = \chi(\wst{a} \otimes \wst{b})$ be the rank of two
+tensored $W$ states, as in Equation~\eqref{eq:gamma}. For every $b \geq
+1$, $\gamma(1, b) = \gamma(2, b) = \ceil{b/2}$, and in general
+$\ceil{\max(a, b)/2} \leq \gamma(a, b) \leq \ceil{a/2} \ceil{b/2}$. At
+$(3, 3)$ the product bound $4$ is not tight: with $\delta_{3,1} =
+\ket{100} + \ket{010} + \ket{001}$ the unnormalized $W$ state, $u$ the
+indicator of the four odd-weight strings of three bits, and $v$ the
 vector with amplitude $(-1)^{\binom{\abs{x}}{2}}$ at each such string
 $x$ and $0$ elsewhere,
 \begin{equation}
@@ -899,15 +956,21 @@ so $\gamma(3, 3) \leq 3$.
 
 \begin{proposition}
 \label{prop:bipartite}
-For every partition $\{1, \dots, n\} = A \sqcup B$ into nonempty sets,
-$\chi(\dk{n}{2}) \geq \gamma(\abs{A}, \abs{B})$. For every $m \geq 1$,
-$\chi(\dk{2m}{2}) \leq 2 \chi(\dk{m}{2}) + \gamma(m, m)$.
+Let $\dk{n}{2}$ be the Dicke state of weight two on $n$ qubits and let
+$\gamma(a, b) = \chi(\wst{a} \otimes \wst{b})$ as in
+Equation~\eqref{eq:gamma}. For every partition $\{1, \dots, n\} = A
+\sqcup B$ into nonempty sets, $\chi(\dk{n}{2}) \geq \gamma(\abs{A},
+\abs{B})$. For every $m \geq 1$, $\chi(\dk{2m}{2}) \leq 2
+\chi(\dk{m}{2}) + \gamma(m, m)$.
 \end{proposition}
 
 \begin{theorem}
 \label{thm:sandwich}
-The constants $c^{*}$ and $c^{**}$ satisfy $c^{**}/4 \leq c^{*} \leq
-c^{**}/2$. The limit of $\gamma(m, m)/m^2$ as $m$ grows exists and
+Let $\gamma(a, b) = \chi(\wst{a} \otimes \wst{b})$, let $c^{**} =
+\inf_{a, b \geq 1} \gamma(a, b)/ab$ as in Equation~\eqref{eq:gamma}, and
+let $c^{*} = \lim_n \chi(\dk{n}{2}) / n^2$ as in
+Equation~\eqref{eq:tiling}. Then $c^{**}/4 \leq c^{*} \leq c^{**}/2$.
+The limit of $\gamma(m, m)/m^2$ as $m$ grows exists and
 equals $c^{**}$. In particular $c^{*} = 0$ if and only if $c^{**} =
 0$, if and only if $\gamma(m, m) = o(m^2)$.
 \end{theorem}
@@ -931,7 +994,13 @@ with $\gamma(a, b) = \chi(\psi_{a,b})$.
 
 \begin{theorem}
 \label{thm:wproduct}
-The following statements hold.
+Let $\wst{n} = \dk{n}{1}$ be the $W$ state, let $\gamma(a, b) =
+\chi(\wst{a} \otimes \wst{b})$ as in Equation~\eqref{eq:gamma}, let
+$e_i$ be the string with a single $1$ in position $i$, and for $a, b
+\geq 1$ let $\psi_{a,b} = \sum_{i \leq a < j} \ket{e_i + e_j}$ on $a + b$
+qubits be the unnormalized $\wst{a} \otimes \wst{b}$ of
+Equation~\eqref{eq:target}, with $f_j = e_j$ for $a < j \leq a + b$. The
+following statements hold.
 \begin{enumerate}
 \item Let $k \geq 1$, let $\{1, \dots, n\} = B_1 \sqcup \cdots \sqcup
 B_k$ be a partition into blocks of sizes $m_1, \dots, m_k \geq 1$, and
@@ -953,8 +1022,8 @@ $\ket{0^m}$ term, if any, is removed by the odd-parity projection.
     \chi(\wst{a} \otimes \wst{b}) \leq \Bigceil{\frac{a}{2}}
     \Bigceil{\frac{b}{2}},
 \end{equation}
-and the lower bound holds for $\sum_{i,j} \alpha_{ij} \ket{e_i + f_j}$
-with all $\alpha_{ij}$ nonzero; in particular $\gamma(a, b) \geq
+and the lower bound holds for $\sum_{i \leq a < j} \alpha_{ij} \ket{e_i
++ f_j}$ with all $\alpha_{ij}$ nonzero; in particular $\gamma(a, b) \geq
 \ceil{(a + b)/2} - 1$.
 \item The values $\gamma(3, 3) = 3$ and $\gamma(3, 4) = \gamma(4, 4) =
 4$ hold, the value at $(3, 4)$ by an exhaustive exact computation with
@@ -1019,8 +1088,10 @@ against a linear bound of $3$.
 
 \begin{theorem}
 \label{thm:table}
-The stabilizer ranks of the Dicke states with $n \leq 8$ qubits and $1
-\leq k \leq n/2$ are as listed in Table~\ref{tab:values}. In particular
+The stabilizer ranks $\chi(\dk{n}{k})$ of the Dicke states $\dk{n}{k}$,
+the normalized indicators of the strings of weight $k$ in $\F_2^n$,
+with $n \leq 8$ and $1 \leq k \leq n/2$ are as listed in
+Table~\ref{tab:values}. In particular
 \begin{equation}
     \chi(\dk{4}{2}) = \chi(\dk{5}{2}) = \chi(\dk{6}{3}) = 2,
     \qquad
@@ -1034,14 +1105,16 @@ optimal decomposition.
 
 \begin{theorem}
 \label{thm:d72}
-The vector $\delta_{7,2}$ has no decomposition with at most four terms;
-hence $\chi(\dk{7}{2}) \geq 5$.
+The vector $\delta_{7,2} = \sum_{\abs{x} = 2} \ket{x}$ on seven qubits,
+the unnormalized Dicke state $\dk{7}{2}$, has no decomposition with at
+most four terms; hence $\chi(\dk{7}{2}) \geq 5$.
 \end{theorem}
 
 \begin{corollary}
 \label{cor:propagate}
-The ranks satisfy $\chi(\dk{8}{2}) \geq 5$, $\chi(\dk{8}{3}) \geq 5$,
-and $\chi(\dk{9}{4}) \geq 5$.
+The Dicke states $\dk{n}{k}$ of weight $k$ on $n$ qubits satisfy
+$\chi(\dk{8}{2}) \geq 5$, $\chi(\dk{8}{3}) \geq 5$, and $\chi(\dk{9}{4})
+\geq 5$.
 \end{corollary}
 
 These are proved in Appendix~\ref{app:exact}; the exclusion computation
@@ -1152,8 +1225,11 @@ Equation~\eqref{eq:twosided-gamma} as the expected answer.
 
 \begin{conjecture}
 \label{conj:quarter}
-For all $a, b \geq 1$, $\gamma(a, b) \geq ab/4$, with equality at $(2k,
-2l)$ for all $k, l \geq 1$; equivalently $c^{**} = 1/4$.
+For all $a, b \geq 1$ the rank $\gamma(a, b) = \chi(\wst{a} \otimes
+\wst{b})$ of two tensored $W$ states satisfies $\gamma(a, b) \geq ab/4$,
+with equality at $(2k, 2l)$ for all $k, l \geq 1$; equivalently the
+constant $c^{**} = \inf_{a, b} \gamma(a, b)/ab$ of
+Equation~\eqref{eq:gamma} is $1/4$.
 \end{conjecture}
 
 The conjecture holds at every cell with $ab \leq 20$
