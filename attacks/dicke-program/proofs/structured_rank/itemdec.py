@@ -35,9 +35,11 @@ Everything is exact (Gaussian integers, exact ray test, exact linear algebra), a
 decomposition is re-verified before it is recorded.
 
 CLI: run NAME K [--workers W] [--shard i/k] [--skip-classes 2] [--items k1,k2,...];
-runtop NAME K [--workers W] [--skip-classes 2] [--skip-subclasses 1] [--items ...] (the phased,
-checkpointed top-level run; skipping needs the coverage certificate of itemdiag.py, whose
-complement decompositions it adds back); planted NAME K SEED [COUNT].
+runtop NAME K [--workers W] [--skip-classes 2] [--skip-subclasses 1] [--items ...] [--no-subsym]
+[--phase1-only] [--only-classes 3] [--parts-suffix X] (the phased, checkpointed top-level run;
+skipping needs the coverage certificate of itemdiag.py, whose complement decompositions it adds
+back; the sub-items of each representative are reduced by the stabilizer of its projection in
+S_a x S_b unless --no-subsym); planted NAME K SEED [COUNT].
 """
 import sys, os, time, json, itertools, math
 import numpy as np
@@ -56,6 +58,10 @@ _SKIP = set()            # top-level item classes skipped (coverage certificate)
 _SUBSKIP = set()         # sub-level item classes skipped inside AllDec(v, 4) (coverage certificate)
 _ITEMS = None
 _COMPARE = None          # --compare=FILE: after a run, the list must equal that record's as sets of normalized term sets
+_SUBSYM = True           # reduce the sub-items of each representative by the stabilizer of its projection (--no-subsym)
+_PHASE1_ONLY = False     # stop runtop after phase 1 (validation of the sub-level)
+_ONLY = None             # --only-classes=3: run only the representatives of these classes
+_PARTS_SUFFIX = ""       # --parts-suffix=X: checkpoint directory itemdec_<label>_k<k>_parts_X
 _POOL = {}
 _FIB = {}
 _MEMO = {}
@@ -562,7 +568,7 @@ def _phase0_task(r):
     bases = {}
     chi = None
     for rho_p in range(1, min(k - 1, 3) + 1):
-        if chi is not None and chi in _SKIP:
+        if chi is not None and (chi in _SKIP or (_ONLY is not None and chi not in _ONLY)):
             break                                     # skipped class: no further base lists
         decs = S.alldec(v, rho_p, n)
         if decs and chi is None:
@@ -626,26 +632,26 @@ def _closure_task(args):
 
 
 def _pool_map(fn, tasks, desc, every=None):
-    out = []
+    """Results of fn over the tasks as they complete (a generator, so that the caller's
+    checkpoint writes happen during the phase, not after it)."""
     t0 = time.time()
     every = every or max(1, len(tasks) // 50)
     if _WORKERS > 1 and len(tasks) > 1:
         import multiprocessing as mp
         with mp.get_context("fork").Pool(_WORKERS) as pool_:
             for i, res in enumerate(pool_.imap_unordered(fn, tasks)):
-                out.append(res)
+                yield res
                 if (i + 1) % every == 0 or i + 1 == len(tasks):
                     log(f"    {desc}: {i + 1}/{len(tasks)} ({time.time() - t0:.0f}s)")
     else:
         for i, t in enumerate(tasks):
-            out.append(fn(t))
+            yield fn(t)
             if (i + 1) % every == 0 or i + 1 == len(tasks):
                 log(f"    {desc}: {i + 1}/{len(tasks)} ({time.time() - t0:.0f}s)")
-    return out
 
 
 def subdir(label, k):
-    d = os.path.join(RESULTS, f"itemdec_{label}_k{k}_parts")
+    d = os.path.join(RESULTS, f"itemdec_{label}_k{k}_parts" + (f"_{_PARTS_SUFFIX}" if _PARTS_SUFFIX else ""))
     os.makedirs(d, exist_ok=True)
     return d
 
@@ -735,6 +741,9 @@ def run_top(phi, k, n, label, shard=None):
     active = [r for r in active if _CTX["reps"][r]["chi"] not in _SKIP]
     if skipped:
         log(f"  skipped {len(skipped)} representatives of classes {sorted(_SKIP)} (coverage argument)")
+    if _ONLY is not None:
+        active = [r for r in active if _CTX["reps"][r]["chi"] in _ONLY]
+        log(f"  only classes {sorted(_ONLY)}: {len(active)} representatives")
     # phase 1: AllDec(v, 4) for every active representative, checkpointed
     if k - 1 >= 4:
         need = []
@@ -749,9 +758,30 @@ def run_top(phi, k, n, label, shard=None):
             S.alldec(_CTX["reps"][r]["v"], 3, n)          # warm the memo before forking
         per = {r: Collector(_CTX["reps"][r]["v"], n) for r in need}
         subinfo = {r: {} for r in need}
+        suborb = {}
+        symstat = {}
+        Gall = fullsym.group(aa, bb) if _SUBSYM else None
         tasks = []
         fhs = {}
+
+        def add_mapped(r, kk, decs):
+            """A list found at sub-item kk of representative r, and its images at the other
+            sub-items of the orbit of kk under the stabilizer of v."""
+            for den, T in decs:
+                per[r].add(den, T)
+                for kk2, idx in suborb[r][kk]:
+                    if idx is not None and kk2 != kk:
+                        per[r].add(den, [gint(fullsym.act_fast(t, idx, aa, bb)) for t in T])
+
         for r in need:
+            v = _CTX["reps"][r]["v"]
+            if _SUBSYM:
+                stab = fullsym.stabilizer(v, aa, bb, Gall)
+                suborb[r] = fullsym.sub_orbits(stab, aa, bb)
+                symstat[r] = {"stabilizer_order": len(stab), "sub_item_orbits": len(suborb[r])}
+            else:
+                suborb[r] = {kk: [(kk, None)] for kk in range(len(g3b.items(n)))}
+                symstat[r] = {"stabilizer_order": 1, "sub_item_orbits": len(suborb[r])}
             if _SUBSKIP:
                 assert r in cover_sub, f"representative {r} has no sub-level coverage entry"
                 e = cover_sub[r]
@@ -759,17 +789,16 @@ def run_top(phi, k, n, label, shard=None):
                     per[r].add(den, T)
             done = ckpt_load(os.path.join(d, f"base4_rep_{r}.jsonl"))
             for kk, line in done.items():
+                assert kk in suborb[r], f"checkpoint of rep {r} has sub-item {kk}, not a representative of the current reduction"
                 subinfo[r][kk] = line["info"]
-                for den, T in decs_from_json(line["decs"]):
-                    per[r].add(den, T)
-            tasks += [(r, kk) for kk in range(len(g3b.items(n))) if kk not in done]
+                add_mapped(r, kk, decs_from_json(line["decs"]))
+            tasks += [(r, kk) for kk in suborb[r] if kk not in done]
             fhs[r] = open(os.path.join(d, f"base4_rep_{r}.jsonl"), "a")
-            if done:
-                log(f"    rep {r}: {len(done)} sub-items resumed from the checkpoint")
+            log(f"    rep {r}: stabilizer of order {symstat[r]['stabilizer_order']}, {len(suborb[r])} sub-item orbits"
+                + (f", {len(done)} resumed from the checkpoint" if done else ""))
         log(f"  phase 1: AllDec(v, 4) for {len(need)} representatives, {len(tasks)} sub-item tasks")
         for r, kk, decs, inf, secs in _pool_map(_phase1_task, tasks, "phase 1", every=max(1, len(tasks) // 100)):
-            for den, T in decs:
-                per[r].add(den, T)
+            add_mapped(r, kk, decs)
             subinfo[r][kk] = dict(inf, seconds=round(secs, 1))
             ckpt_append(fhs[r], {"id": kk, "info": subinfo[r][kk], "decs": S.record(decs)})
         for fh in fhs.values():
@@ -786,10 +815,13 @@ def run_top(phi, k, n, label, shard=None):
             _CTX["reps"][r]["bases"][4] = kept
             write_record(f"{label}_rep{r}_v", 4, n, kept, sum(x["seconds"] for x in subinfo[r].values()),
                          {"all_decompositions_of_v": len(decs), "sub_items": subinfo[r],
-                          "skipped_subclasses": sorted(_SUBSKIP),
+                          "sub_symmetry": symstat[r], "skipped_subclasses": sorted(_SUBSKIP),
                           "coverage_sha256": cover["sha256"] if (cover and _SUBSKIP) else None},
                          path=os.path.join(d, f"base4_rep_{r}.json"))
             log(f"    rep {r}: AllDec(v, 4) = {len(decs)}, {len(kept)} with all terms in the pool")
+    if _PHASE1_ONLY:
+        log(f"top-level item run {label} k={k}: stopped after phase 1 ({time.time() - t0:.0f}s)")
+        return None, {"representatives": active, "skipped": skipped, "classes": chis, "phase1_only": True}
     # phase 2: configurations and U2 at every active representative, checkpointed
     tasks = []
     todo = []
@@ -917,6 +949,14 @@ if __name__ == "__main__":
             _ITEMS = set(int(x) for x in a.split("=")[1].split(","))
         if a.startswith("--compare="):
             _COMPARE = a.split("=", 1)[1]
+        if a == "--no-subsym":
+            _SUBSYM = False
+        if a == "--phase1-only":
+            _PHASE1_ONLY = True
+        if a.startswith("--only-classes="):
+            _ONLY = set(int(x) for x in a.split("=")[1].split(","))
+        if a.startswith("--parts-suffix="):
+            _PARTS_SUFFIX = a.split("=", 1)[1]
     if cmd in ("run", "runtop"):
         name, k = args[0], int(args[1])
         phi, n = g3b.target(name)
@@ -924,6 +964,9 @@ if __name__ == "__main__":
         S._NO_RECORD = (name, k)
         if cmd == "runtop":
             decs, meta = run_top(gint(phi), k, n, name, _SHARD)
+            if decs is None:
+                print(f"{name} k={k}: phase 1 only, per-representative records under {subdir(name, k)} ({time.time() - t0:.0f}s)")
+                raise SystemExit(0)
         else:
             decs = alldec_items(gint(phi), k, n, name, _SHARD)
             meta = {"item_infos": alldec_items.last_infos, "coverage_sha256": alldec_items.last_cover}
