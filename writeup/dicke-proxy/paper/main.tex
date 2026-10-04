@@ -351,17 +351,8 @@ $\chi(\psi^{\otimes m}) = S(m)$ for every $m$.
 
 \begin{corollary}
 \label{cor:quadratic}
-\begin{enumerate}
-\item If $\psi$ and $\phi$ are non-stabilizer states on $d$ and $d'$
-qubits, then $c_\phi \leq 12(2^{d'} - 1)\, c_\psi$; all non-stabilizer
-states on $d$ qubits have the same exponent up to the factor $12(2^d -
-1)$, and all non-stabilizer single-qubit states up to the factor $12$.
-In particular $c_\psi \geq c_T/3$ for every non-stabilizer state $\psi$
-on any number of qubits: no state is cheaper than $T$ to simulate by
-stabilizer decompositions of its tensor powers by more than the factor
-$3$ in the exponent.
-\item For every non-stabilizer state $\psi$ on a fixed number of qubits
-and every $m \geq 1$,
+For every non-stabilizer state $\psi$ on a fixed number of qubits and
+every $m \geq 1$,
 \begin{equation}
     \label{eq:quadratic}
     \chi(\psi^{\otimes m}) \geq \frac{1}{2}\,
@@ -370,7 +361,6 @@ and every $m \geq 1$,
 \end{equation}
 the last step by the magic-state bound of~\cite{mehraban2024quadratic,
 gosset2026state}.
-\end{enumerate}
 \end{corollary}
 
 Items (a) and (b) of Theorem~\ref{thm:equivalence} say that the
@@ -2459,9 +2449,7 @@ $\chi(\phi_z^{\otimes m}) = S(m)$ for every $m$.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:quadratic}]
-Item 1 is $c_\phi \leq 4(2^{d'} - 1) c_T \leq 12(2^{d'} - 1) c_\psi$ by
-the two halves of~\eqref{eq:lower-d-c}, and $c_\psi \geq c_T/3$ is the
-lower half. Item 2 is~\eqref{eq:lower-d} with
+This is~\eqref{eq:lower-d} with
 $\chi(T^{\otimes n}) = \Omega(n^2/\log^2 n)$
 from~\cite{mehraban2024quadratic, gosset2026state}.
 \end{proof}
