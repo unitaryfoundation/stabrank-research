@@ -428,14 +428,10 @@ For every $n \geq 1$ and $0 \leq k \leq n$,
 
 \begin{corollary}
 \label{cor:transfer}
-\begin{enumerate}
-\item If $\chi(\dk{n}{k}) = \Omega(n^{\alpha})$ for some fixed $k$ and
+If $\chi(\dk{n}{k}) = \Omega(n^{\alpha})$ for some fixed $k$ and
 $\alpha > 0$, then $\chi(T^{\otimes m}) = \Omega(m^{\alpha})$. In
 particular a bound $\omega(n^2)$ at any fixed layer gives $\omega(m^2)$
 for the magic state, with no logarithmic loss.
-\item $\chi(\dk{2m}{m}) = 2^{\Omega(m)}$ if and only if
-$\chi(T^{\otimes m}) = 2^{\Omega(m)}$.
-\end{enumerate}
 \end{corollary}
 
 The count $n - h(n)$ is the multiplicative complexity of the Hamming
@@ -2059,12 +2055,9 @@ Appendix~\ref{app:conventions}.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:transfer}]
-For item 1, given $m$ let $n = \lfloor m/4 \rfloor$; then $4n - 4 \leq
-m$ and monotonicity gives $\chi(T^{\otimes m}) \geq \chi(\dk{n}{k}) =
-\Omega(n^{\alpha}) = \Omega(m^{\alpha})$. For item 2, one direction is
-the bound $\chi(\dk{2m}{m}) \geq \chi(T^{\otimes m})/(m + 1)$ of
-Corollary~\ref{cor:middle}; the other is Theorem~\ref{thm:transfer}
-with $n = 2m$, which gives $\chi(\dk{2m}{m}) \leq \chi(T^{\otimes 8m})$.
+Given $m$ let $n = \lfloor m/4 \rfloor$; then $4n - 4 \leq m$ and
+monotonicity gives $\chi(T^{\otimes m}) \geq \chi(\dk{n}{k}) =
+\Omega(n^{\alpha}) = \Omega(m^{\alpha})$.
 \end{proof}
 
 \subsection{The converse transfer}
