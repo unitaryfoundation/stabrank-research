@@ -479,7 +479,8 @@ the magic-state conjecture.
 
 \begin{theorem}
 \label{thm:spanning}
-For every subspace $U \subseteq \complex^{\F_2^m}$,
+For every subspace $U$ of the space $\complex^{\F_2^m}$ of $m$-qubit
+vectors,
 \begin{equation}
     \label{eq:spanning}
     S(U) = \max_{\psi \in U} \chi(\psi),
@@ -1119,8 +1120,9 @@ $\chi(\dk{n}{2}) = \Theta(n^2)$ with $1/16 \leq c^{*} \leq 3/32$.
 
 One route to the conjecture is separability. For $c > 0$, call an
 optimal decomposition $\mathcal{D}$ of $\psi_{a,b}$ $c$-separable if
-some Pauli projector $\Pi$ whose $X$-part has weight at least two on one
-side satisfies, with $b'$ the number of qubits on the other side,
+some Pauli projector $\Pi = (\I \pm Q)/2$, with $Q$ a Hermitian Pauli
+operator acting as $X$ or $Y$ on at least two qubits of one side,
+satisfies, with $b'$ the number of qubits on the other side,
 \begin{equation}
     \label{eq:separable}
     \abs{\mathcal{D}} - \dim \Span\{\Pi s : s \in \mathcal{D}\}
@@ -1591,7 +1593,7 @@ by Lemma~\ref{lem:projections} they do not increase $\chi$.
 Let $\psi$ be a vector on a register containing a qubit $a$, and adjoin
 a fresh qubit in the state $T$. The CNOT with control $a$ and target
 the fresh qubit, followed by the restriction of the fresh qubit to the
-value $0$, applies the $T$ gate to $a$:
+value $0$, applies the $T$ gate to $a$, that is,
 \begin{equation}
     (\I \otimes \bra{0})\, \op{CNOT}\, (\psi \otimes T)
     = T_a \psi .
@@ -2296,9 +2298,9 @@ by the chain of the proof of Corollary~\ref{cor:middle} and the
 monotonicity of $\chi(T^{\otimes m})$ in $m$
 (Proposition~\ref{prop:cpsi}); taking logarithms, dividing by $m$, and
 passing to the limit gives $\csym \leq 4 c_T$. Hence $c_T > 0$ if and
-only if $\csym > 0$, which is (a) $\Leftrightarrow$ (c).
+only if $\csym > 0$, which is the equivalence of (a) and (c).
 
-For (a) $\Leftrightarrow$ (b), suppose $\chi(T^{\otimes m}) \geq K
+For the equivalence of (a) and (b), suppose $\chi(T^{\otimes m}) \geq K
 2^{\alpha m}$ for some $K, \alpha > 0$ and all large $m$. Then $c_T
 \geq \alpha$, so $\csym \geq c_T > 0$, and
 Corollary~\ref{cor:middle} gives
@@ -2317,10 +2319,11 @@ monotonicity gives
 \end{equation*}
 which is $2^{\Omega(t)}$.
 
-For (a) $\Rightarrow$ (e): Theorem~\ref{thm:universal} gives $c_\psi
-\geq c_T/3 > 0$ for every non-stabilizer $\psi$ on any number of qubits.
-For (e) $\Rightarrow$ (d): $T$ is a non-stabilizer state. For (d)
-$\Rightarrow$ (a): if $\psi$ on $d$ qubits has $\chi(\psi^{\otimes m})
+Statement (a) implies (e), since Theorem~\ref{thm:universal} gives
+$c_\psi \geq c_T/3 > 0$ for every non-stabilizer $\psi$ on any number
+of qubits. Statement (e) implies (d), since $T$ is a non-stabilizer
+state. Statement (d) implies (a): if $\psi$ on $d$ qubits has
+$\chi(\psi^{\otimes m})
 \geq K 2^{\alpha m}$ for all large $m$, then $\psi$ is not a
 stabilizer state, since a tensor power of a stabilizer state has rank
 $1$, so $c_\psi \geq \alpha$ and $c_T \geq c_\psi/(4(2^d - 1)) > 0$ by
@@ -2951,8 +2954,9 @@ has $2 + 4 = 6$ terms, the class $\{3, 7\}$ containing the weight $7$
 with $\delta_{8,7} = X^{\otimes 8} \delta_{8,1}$ removed by the
 four-term pairing of $\wst{8}$.
 
-For the six-term identity at $(8,2)$ let $A = \{x \in \F_2^8 : x_8 =
-0,\ \abs{x} \text{ even}\}$, a flat of dimension $6$, let $\tau_A$ be
+For the six-term identity at $(8,2)$ let $A$ be the set of strings $x
+\in \F_2^8$ with $x_8 = 0$ and $\abs{x}$ even, a flat of dimension $6$,
+let $\tau_A$ be
 the vector with amplitude $(-1)^{\binom{\abs{x}}{2}}$ at each $x \in
 A$, let $p_i = 1^7
 0 + e_i$ for $i \leq 7$ be the seven strings of weight $6$ with $x_8 =
