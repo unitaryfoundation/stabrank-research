@@ -6,7 +6,9 @@ path, item by item), before the partition.
 
 Items: A from the census5 unit files present in data/ (or, when none,
 from the kernel on a few late pivots at min_depth 2); B and C from
-data/lists5_parts (route files); H4, H3, P3, H2, P2 from the rank-4 lists
+data/lists5_parts (route files), or, with MEASURE5_ORBITS=Gp (or G) in the
+environment, from the orbit representatives data/orbits5_D72_Gp.npz of
+orbits5.py with --count representatives per route tag; H4, H3, P3, H2, P2 from the rank-4 lists
 (data/census5_D72_4.json with depths, data/degenerate_D72.json,
 data/census5_D72_3.json). K items are drawn by the seed (every item for
 H2 and P2). Each item runs exactly as in a batch (same caps, hybrids,
@@ -51,6 +53,20 @@ def items_for(stage, which="D72"):
                 idx, val, flags, st = C.pivot(p, 5, 2)
                 covers += [tuple(int(v) for v in row) for row in idx]
         return [("A", c, 0, None) for c in covers], None
+    if stage in ("B", "C") and os.environ.get("MEASURE5_ORBITS"):
+        # orbit representatives (orbits5.py), one item per orbit, tagged by route
+        from orbits5 import ROUTES
+        z = np.load(os.path.join(DATA, f"orbits5_{which}_{os.environ['MEASURE5_ORBITS']}.npz"))
+        reps, kap, rmask = z["reps"], z["kappa"], z["routes"]
+        out = []
+        for k in range(len(reps)):
+            isC = kap[k] >= 10
+            if (stage == "C") != bool(isC):
+                continue
+            route = "+".join(r for i, r in enumerate(ROUTES) if rmask[k] >> i & 1) if not isC else \
+                {11: "2,1,1,1", 12: "2,2,1", 13: "3,1,1", 14: "3,2", 15: "4,1"}[int(kap[k])]
+            out.append((stage, tuple(int(u) for u in reps[k]), 0, route))
+        return out, len(out)
     if stage in ("B", "C"):
         parts = os.path.join(DATA, "lists5_parts")
         out = []
@@ -102,8 +118,17 @@ def main(argv):
     if a.stage in ("A", "B", "C") and total is None:
         total = len(items)
     rng = np.random.default_rng(a.seed)
-    pick = sorted(rng.choice(len(items), size=min(a.count, len(items)), replace=False).tolist()) if a.count < len(items) \
-        else list(range(len(items)))
+    if os.environ.get("MEASURE5_ORBITS") and a.stage in ("B", "C"):
+        # --count representatives per route tag (R1, R1+R2, R2, R3, ... or the class-C pattern)
+        pick = []
+        tags = sorted({it[3] for it in items})
+        for tag in tags:
+            ids = [i for i, it in enumerate(items) if it[3] == tag]
+            pick += rng.choice(ids, size=min(a.count, len(ids)), replace=False).tolist()
+        pick = sorted(pick)
+    else:
+        pick = sorted(rng.choice(len(items), size=min(a.count, len(items)), replace=False).tolist()) if a.count < len(items) \
+            else list(range(len(items)))
     if a.part:
         i, n = (int(v) for v in a.part.split("/"))
         pick = pick[i::n]
@@ -138,7 +163,8 @@ def main(argv):
                       "max_s": float(np.max(secs)) if secs else 0.0, "undecided": len(rec["undecided"]),
                       "projected_cpu_h": float(np.mean(secs)) * total / 3600 if secs and total else None,
                       "seconds": time.time() - t0}
-    out = a.out or os.path.join(d5.RESULTS5, "measure", f"{a.stage}_{a.seed}" + (f"_{a.part.replace('/', '_')}" if a.part else "") + ".json")
+    tag = ("orb" + os.environ["MEASURE5_ORBITS"] + "_") if os.environ.get("MEASURE5_ORBITS") and a.stage in ("B", "C") else ""
+    out = a.out or os.path.join(d5.RESULTS5, "measure", f"{a.stage}_{tag}{a.seed}" + (f"_{a.part.replace('/', '_')}" if a.part else "") + ".json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w") as f:
         json.dump(rec, f, indent=1)

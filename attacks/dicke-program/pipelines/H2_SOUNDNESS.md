@@ -327,11 +327,22 @@ coefficients (two pair births from one residual with coefficients, say,
 visible history) shared one candidate list; the exact restriction then
 rejected the foreign candidates, so no false hit was possible, but the
 true candidates of the second state were never generated, which loses
-solutions. The configuration needs several births from one visible
-history, so it can arise only in the two-hidden stage H2 (one visible
-history gives one birth state at H3 and none at A, B, C). Fixed in
-stabrank-research commit 9b74b78 (the key now carries each born term's
-base state and base point; `flat_match.py` has the same key).
+solutions. The configuration needs two states of one run with equal
+old keys and different born states. At H2 this happens within one visible
+history (two pair births from one residual). At H3 it happens across
+visible histories: two different visible histories give two different
+single births, and the old key did not separate them whenever the visible
+terms' code lists at the later point do not record the difference (a
+visible term present at point 4 and absent at 2 offers only "absent" at
+6, whatever its code at 4; one present at both offers a list that depends
+only on the product of its two codes). So the defect is live at H3 as
+well, and absent only at A, B, and C (no births); the earlier version of
+this paragraph confined it to H2, which was wrong (referee report S0328,
+section 4.4, who measured 5,220 colliding old keys in 24 H3 items, every
+one with identical candidate lists). Fixed in stabrank-research commit
+9b74b78 (the key now carries each born term's base state and base point;
+`flat_match.py` has the same key). Section 10 records the re-run of the
+whole of stage H3 with the fixed matcher.
 
 The six H2 items of the rank-4 run were re-run with the fixed matcher on
 Perlmutter (job 59276117, shared queue, `h2_rank4_recheck.py`, records
@@ -351,3 +362,44 @@ rank, hits, and decomposition count). Together with the orbit search of
 section 3 for the cancelling pair, the six H2 items are decided by two
 searches that do not share the defect, and the theorem chi(D(7,2)) >= 5
 stands.
+
+
+## 10. Stage H3 under the corrected candidate memo (2026-10-04)
+
+Referee report S0328 (attacks/dicke-program/referees/referee-S0328.md),
+items F7 and F2: the 3,319 H3 items that the hidden matcher decided on the
+pod were decided with the old memo key, and the 8 (a, a, b) items of its
+section 4.3 rest on the two-pass matcher alone. All 3,330 H3 items (the
+3,317 independent full 3-covers, the dependent one, and the twelve
+(a, a, b) multisets, each with one hidden term) were re-run with the
+fixed hidden matcher on Perlmutter (`h3_rank4_rerun.py`, job
+sd-d72-h3rerun, one process per item, no cap, no second matcher; records
+`results/D72_rank4_h3_rerun/item_K.json` with a content hash over the
+item, cover, point-solution counts, hits, and decomposition count). The
+pod's H3 records (batches 353 to 410 of `results/D72/`) name no items;
+they carry per batch the histogram of point-solution strings over the
+batch's items, so the comparison is item by item on the hits (every pod
+batch has 0) and as a multiset over all 3,330 items on the point-solution
+strings (`h3_rank4_rerun.py compare`).
+
+RESULTS PENDING: filled in when the job completes (job id, node-hours,
+hits here and on the pod, the histogram comparison, and for each of the
+twelve (a, a, b) items the matcher that decided it here, with its
+point-solution counts, seconds, and memory).
+
+Artefacts the referee could not find (F1). The aggregate and certificate
+logs of the rank-4 run (`dicke_cert4_D72.log`, `dicke_agg4_D72.log`,
+`dicke_chain.log`) were committed to the private-dicke branch of the
+public repository on 2026-09-25 (commit 85ef0d1) and not carried into
+this repository; they are now in `results/D72_logs/` here. The pod's
+full partition (hash 6854a665, 429 batches, 655,139 items) and the
+eleven 4-cover census files of the pod run were never committed to any
+repository (the partition in `data/` is the partial one of 2026-09-23)
+and the pod cpu5c was returned on 2026-10-01: the stage-A item list of
+the rank-4 run as it was partitioned is not recoverable. The class-A
+cover list itself is reproducible: the 626,041 independent full 4-covers
+are the kernel census `census5.py D72 4` (data/census5_D72_4.json, 26 MB,
+content sha256 8806253e05101bfd..., regenerated on 2026-10-03 and used by
+the rank-5 lists), and a re-partition from it with partition.py gives the
+same item set in a new batch geometry (the partition hash includes its
+generation time, so 6854a665 cannot be reproduced bit for bit).

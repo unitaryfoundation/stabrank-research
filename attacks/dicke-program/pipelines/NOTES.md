@@ -2226,3 +2226,39 @@ Run log (UTC, job ids in out/d72/CAMPAIGN.md on Perlmutter):
   percent of B that is dead at the first point, and the survivors have thousands of first-point
   solutions each. STOPPED before any production matcher stage (2026-10-03 19:15 UTC); the census
   jobs were left in the queue. See the report of 2026-10-03.
+
+### 8.16. Orbit reduction of the rank-5 lists at D(7,2) (2026-10-04)
+
+Feasibility study after the stop of 8.15 (campaign sd-d72b on Perlmutter,
+about 5 node-hours in debug jobs; no production). Full account in
+RANK5_DESIGN.md, section 9; records in results/D72_rank5/orbits/.
+
+1. The class-B list (70,352,543 dependent five-covers) and the class-C
+   list (2,580,532 repeated multisets) of lists5.py were reduced by no
+   symmetry at the level of five-covers: the routes inherit a partial
+   G-reduction from the census 4- and 3-covers (R1, R1', R2), route R3
+   runs over the complete lists of six 2-covers and 8.7 M dependent
+   triples, and the merge deduplicates index tuples only. The union of
+   the G-orbits of the listed class-B covers has 131,539,872 five-covers
+   (the list is 53 percent of its class; R3 is complete under the group,
+   R1 and R2 are at 6 and 33 percent).
+2. The sliced problem admits a larger group than G of 05b (order 384):
+   the Clifford unitaries of block form sum_y |y><y| (x) lambda_y
+   P^{|y|} g with a Pauli twist P per sliced qubit (symmetry5.py), 12,288
+   maps g on the base qubits, order 24,576 on the dictionary with
+   conjugation, 146 state orbits against 355. Each lift is verified to be
+   a Clifford fixing delta_{7,2}; it preserves the visible sets and acts
+   on the base cover by g, so one item per G'-orbit suffices for classes
+   B and C (and for the hidden classes with the flats, which are
+   preserved pointwise).
+3. Orbit counts (orbits5.py, exact canonical forms on cosets, both
+   groups): class B 973,560 orbits under G (72x) and 540,347 under G'
+   (130x); class C 633,260 and 297,805 (4.1x and 8.7x). By route under
+   G': R1 505,519, R1' 1,398, R2 235,112, R3 23,176 (1,117x: the
+   unreduced route collapses); 224,737 orbits are produced by both R1
+   and R2. Stabilizer orders under G' peak at 1,024 (orbit size 24).
+4. Heavy items (the 94 measured R1/R2 items, 94 distinct orbits): alive
+   at the first point 54 percent on both routes (333 s mean against 20 s
+   for dead items); 24 of the 26 items containing u_{4,0} or v_{4,0}
+   (1285, 21746) are alive against 27 of 68 others. The compiled
+   first-point filter agrees with the records on alive/dead for all 94.

@@ -32,8 +32,9 @@ def main(argv):
     ap.add_argument("--max-items", type=int, default=None, help="per stage, for measurement partitions")
     ap.add_argument("--a-chunk", type=int, default=20000, help="covers per stage A item (a range of one census unit)")
     ap.add_argument("--out", default=None)
+    ap.add_argument("--lists", default=None, help="lists file name under data/ (default lists5_D72.json or $LISTS5_FILE)")
     a = ap.parse_args(argv[1:])
-    lists = d5.load_lists5(a.which)
+    lists = d5.load_lists5(a.which, name=a.lists)
     census5 = d5.load_census5(a.which)
     rates = json.load(open(a.rates or os.path.join(d5.DATA, f"rates5_{a.which}.json")))
     items = d5.stage_items5(lists, census5, a.a_chunk)
@@ -67,6 +68,8 @@ def main(argv):
            "covers_by_stage": {**{st: sum(1 for it in items if it[0] == st) for st in d5.STAGES if st != "A"},
                                "A": sum(it[1][2] - it[1][1] for it in items if it[0] == "A")},
            "lists5_sha256": lists["sha256"], "lists5_counts": lists["counts"],
+           "lists5_file": a.lists or os.environ.get("LISTS5_FILE") or f"lists5_{a.which}.json",
+           "orbit_reduction": lists.get("orbit_reduction"),
            "flats": lists["flats"],
            "items": [[st, list(c), h, m] for st, c, h, m in items],
            "items_by_stage": {st: sum(1 for it in items if it[0] == st) for st in d5.STAGES},

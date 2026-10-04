@@ -202,7 +202,7 @@ def check_inputs(which, part, reenumerate, problems):
             if pos != unit["survivors"]:
                 problems.append(f"census unit {u}: stage A ranges cover {pos} of {unit['survivors']} covers")
     try:
-        lists = d5.load_lists5(which, part["lists5_sha256"])
+        lists = d5.load_lists5(which, part["lists5_sha256"], name=part.get("lists5_file"))
     except (OSError, ValueError) as exc:
         problems.append(str(exc))
         return
@@ -227,6 +227,87 @@ def check_inputs(which, part, reenumerate, problems):
         if not ok:
             problems.append(f"lists5 check failed: {proc.stdout[-500:]} {proc.stderr[-300:]}")
         print(f"lists re-checked in {time.time() - t0:.0f}s: {'equal' if ok else 'DIFFERENT'}")
+        if lists.get("orbit_reduction"):
+            check_orbit_reduction(which, lists, problems)
+
+
+def check_orbit_reduction(which, lists, problems, sample=20000, seed=20261004):
+    """The orbit-reduced lists (lists5_orbits.py): the group's generators are
+    re-derived by symmetry5.py and must hash as recorded; every stored
+    class-B and class-C representative must be fixed by the canonical form
+    under the group closed from those generators (so the stored lists are
+    sets of canonical representatives); and random samples of the original
+    route parts (data/lists5_parts) and of the stored original list's
+    counts must canonicalize into the stored representative sets, with the
+    original list's sha256 as recorded. Completeness over the whole original
+    list is the content of the orbits5 run records
+    (results/D72_rank5/orbits/), whose representative hashes are compared."""
+    import glob
+    import hashlib
+    import numpy as np
+    import symmetry5
+    import orbits5
+    t0 = time.time()
+    red = lists["orbit_reduction"]
+    group = red["group"]
+    found = symmetry5.enumerate_group(verbose=False)
+    if 2 * len(found) != red["group_order"]:
+        problems.append(f"orbit reduction: symmetry5 finds {len(found)} maps, the lists record order {red['group_order']}")
+    sym = np.load(os.path.join(d5.DATA, f"symmetry5_{which}.npz"))
+    gens = sym["G_generators"] if group == "G" else sym["Gp_generators"]
+    if hashlib.sha256(np.ascontiguousarray(gens, dtype=np.int32).tobytes()).hexdigest() != red["generators_sha256"]:
+        problems.append("orbit reduction: the stored generators differ from the recorded hash")
+    G = orbits5.load_group(group)
+    if len(G) != red["group_order"]:
+        problems.append(f"orbit reduction: closure order {len(G)} differs from the recorded {red['group_order']}")
+    orbits5._init(G)
+    repsB = np.array(lists["B"]["covers"], dtype=np.int32)
+    repsC = np.array(lists["C"]["covers"], dtype=np.int32)
+    reps = np.concatenate([repsB, repsC])
+    if hashlib.sha256(np.ascontiguousarray(np.array(sorted(map(tuple, reps.tolist()))), dtype=np.int32).tobytes()).hexdigest() \
+            != red["representatives_sha256"] and hashlib.sha256(np.ascontiguousarray(reps, dtype=np.int32).tobytes()).hexdigest() \
+            != red["representatives_sha256"]:
+        # the npz stores the representatives sorted lexicographically over both classes
+        z = np.load(os.path.join(d5.DATA, f"orbits5_{which}_{group}.npz"))
+        if sorted(map(tuple, z["reps"].tolist())) != sorted(map(tuple, reps.tolist())):
+            problems.append("orbit reduction: the stored representatives differ from the orbits5 record")
+    keyset = set()
+    for s0 in range(0, len(reps), 50000):
+        blk = reps[s0:s0 + 50000]
+        hi, lo, st = orbits5.canon_chunk_coset(blk)
+        back = orbits5.decode(hi, lo)
+        if not (back == np.sort(blk, axis=1)).all():
+            problems.append("orbit reduction: a stored representative is not canonical under the group")
+            break
+        keyset.update(zip(hi.tolist(), lo.tolist()))
+    sizes = np.array(red["B_orbit_sizes"] + red["C_orbit_sizes"], dtype=np.int64)
+    if len(sizes) != len(reps):
+        problems.append("orbit reduction: orbit size list length differs from the representative count")
+    rng = np.random.default_rng(seed)
+    parts = sorted(glob.glob(os.path.join(d5.DATA, "lists5_parts", "*.json")))
+    picked = [f for f in parts if os.path.basename(f).split("_")[0] in ("R1", "R2", "R3", "R1p", "repeated")]
+    picked = [f for f in picked if os.path.basename(f).startswith(("R1p", "repeated"))] + \
+        [f for f in picked if os.path.basename(f).startswith(("R1_", "R2_", "R3_"))]
+    chosen = picked[:2] + [f for f in rng.choice(picked[2:], size=min(3, max(0, len(picked) - 2)), replace=False)] if picked else []
+    n_checked = 0
+    for fn in chosen:
+        route, covers, kap = orbits5.read_part(fn)
+        take = covers if len(covers) <= sample else covers[rng.choice(len(covers), size=sample, replace=False)]
+        hi, lo, st = orbits5.canon_chunk_coset(take)
+        missing = sum(1 for k in zip(hi.tolist(), lo.tolist()) if k not in keyset)
+        n_checked += len(take)
+        if missing:
+            problems.append(f"orbit reduction: {missing} of {len(take)} items of {os.path.basename(fn)} canonicalize "
+                            f"outside the stored representatives")
+    orig = lists["inputs"].get("original_lists5")
+    opath = os.path.join(d5.DATA, f"lists5_{which}.json")
+    if orig and os.path.exists(opath):
+        raw = open(opath, "rb").read()
+        m = raw.rfind(b'"sha256": "')
+        if raw[m + 11:m + 75].decode() != orig["sha256"]:
+            problems.append("orbit reduction: the original lists file differs from the recorded sha256")
+    print(f"orbit reduction re-checked in {time.time() - t0:.0f}s: group {group} order {len(G)}, {len(reps)} representatives "
+          f"canonical, {n_checked} sampled original items from {len(chosen)} part files inside the representative set")
 
 
 def main(argv):

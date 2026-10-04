@@ -11,14 +11,16 @@
 #SBATCH -o /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/logs/d72/firstpoint5-%j.out
 # First-point statistics (firstpoint5.py) on COUNT orbit representatives per
 # route of data/orbits5_D72_<GROUP>.npz, PARTS processes.
-#   sbatch --export=ALL,GROUP=Gp,COUNT=20000,PARTS=200 nersc/firstpoint5.sbatch
+#   sbatch --export=ALL,GROUP=Gp,COUNT=4000,PARTS=128,SKIPCHECK=1 nersc/firstpoint5.sbatch   (about 5 s per item on a shared core)
 source /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/nersc/env.sh
 GROUP=${GROUP:-Gp}; COUNT=${COUNT:-20000}; PARTS=${PARTS:-200}; SEED=${SEED:-1}
 cd $PD
 mkdir -p $LOGS/firstpoint
 echo "FIRSTPOINT_START $(date -u +%FT%TZ) $(hostname) group=$GROUP count=$COUNT parts=$PARTS"
 c++ -O3 -march=native -shared -fPIC -o cpp5/libpoint_filter.so cpp5/point_filter.cpp && echo "filter built"
-python firstpoint5.py D72 --check > $LOGS/firstpoint/check_$SLURM_JOB_ID.log 2>&1; echo "check rc=$? $(tail -1 $LOGS/firstpoint/check_$SLURM_JOB_ID.log)"
+if [ -z "${SKIPCHECK:-}" ]; then
+  python firstpoint5.py D72 --check > $LOGS/firstpoint/check_$SLURM_JOB_ID.log 2>&1; echo "check rc=$? $(tail -1 $LOGS/firstpoint/check_$SLURM_JOB_ID.log)"
+fi
 seq 0 $((PARTS - 1)) | xargs -P $PARTS -I{} sh -c 'python firstpoint5.py D72 --group '"$GROUP"' --count '"$COUNT"' --seed '"$SEED"' --part {}/'"$PARTS"' > '"$LOGS"'/firstpoint/part_{}.log 2>&1'
 python - <<EOF
 import json, glob, numpy as np

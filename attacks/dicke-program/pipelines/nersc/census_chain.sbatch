@@ -31,7 +31,7 @@ todo() {
   while read lo hi pa pb; do
     if [ -n "$pa" ]; then f="data/census5_D72_5_${lo}_${hi}_p${pa}_${pb}.json"; else f="data/census5_D72_5_${lo}_${hi}.json"; fi
     [ -s "$f" ] || echo "$lo $hi $pa $pb"
-  done < $LOGS/census/units_part_${I}_${NP}.txt
+  done < $LOGS/census/units_part_${I}_${NP}.txt | sed 's/ *$//'      # no trailing blanks: xargs -L joins such lines
 }
 todo > $LOGS/census/todo_${I}_${NP}_$SLURM_JOB_ID.txt
 echo "UNITS_TODO $(wc -l < $LOGS/census/todo_${I}_${NP}_$SLURM_JOB_ID.txt)"

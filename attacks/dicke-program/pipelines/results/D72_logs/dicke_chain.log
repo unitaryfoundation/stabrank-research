@@ -1,0 +1,70 @@
+waiting for the T5q aggregate 2026-09-24T13:56:18Z
+start 2026-09-24T13:56:18Z
+control v4 exit 0 14:02:42
+control v3 exit 0 14:22:17
+pod2 waiting for CENSUS_D72_DONE 2026-09-24T14:47:36Z
+/root/dicke_pod2.sh: 11: kill: Illegal number: -
+pod2 stopped chain 1 (pgid 81801); remaining private_dicke procs 10
+pod2 waiting for the D72 census marker 2026-09-24T14:48:43Z
+pod3 waiting for the D72 census marker 2026-09-24T16:00:57Z
+CENSUS_D72_DONE 2026-09-24T18:26:33Z files 7
+/root/dicke_pod3.sh: 13: kill: Illegal number: -
+pod3 stopped chain 1 (pgid 81801); remaining private_dicke procs 31
+pod3 missing census ranges: [|2 3|6 12|12 24|24 48]
+pod3 census rerun done 2026-09-24T19:21:58Z files 9/11
+pod3: census incomplete, aborting
+pod4 attempt 1 missing census ranges: [|6 12|24 48]
+range 6 12 exit 0
+range 24 48 exit 0
+pod4 census rerun done 2026-09-24T21:47:14Z files 11/11
+pod4 attempt 2 missing census ranges: []
+lists D72 exit 0
+partition D72 exit 0 batches 429
+D72 batches start 2026-09-24T21:48:18Z
+D72_BATCHES_DONE 2026-09-25T18:36:45Z
+AGG_D72_EXIT 1
+PROBLEM: batch 359: 1 undecided item(s)
+PROBLEM: batch 360: 1 undecided item(s)
+NOT PASSED: 14 batch(es) missing, first [144, 145, 362, 363, 364, 365, 366, 367, 368, 369]
+CERT_D72_EXIT 1
+NOT PASSED: 14 batch(es) missing, first [144, 145, 362, 363, 364, 365, 366, 367, 368, 369]
+NOT CERTIFIED: aggregate exit 1
+DICKE_CHAIN_DONE 2026-09-25T18:38:42Z
+rerun start 2026-09-25T18:40:22Z
+rerun batches: [144 145 294 296 297 300 302 309 310 312 315 317 318 331 347 349 352 359 360 362 363 364 365 366 367 368 369 370 371 372 373 ]
+RERUN_DONE 2026-09-25T21:01:24Z still undecided: 3, missing: 0
+AGG2_D72_EXIT 1
+PROBLEM: batch 310: 1 undecided item(s)
+PROBLEM: batch 369: 1 undecided item(s)
+PROBLEM: batch 370: 1 undecided item(s)
+NOT PASSED: 3 problem(s)
+CERT2_D72_EXIT 1
+NOT PASSED: 3 problem(s)
+NOT CERTIFIED: aggregate exit 1
+DICKE_FINAL_DONE 2026-09-25T21:03:22Z
+fix310 start 2026-09-25T21:04:27Z
+fix310 batches: [310 370 ]
+FIX310_RERUN_DONE 2026-09-25T22:13:29Z still undecided: 1, missing: 0
+FIX310_DONE 2026-09-25T22:13:29Z (batch 369 and the aggregate run in the fix369 step)
+fix369 start 2026-09-25T22:53:01Z overrides [{"cover": [1285, 1285, 21746], "hidden": 1, "matcher": "hidden", "cover_cap": 14400}, {"cover": [1285, 21746, 21746], "hidden": 1, "matcher": "hidden", "cover_cap": 14400}]
+FIX369_RERUN_DONE 2026-09-26T01:08:54Z still undecided: 0, missing: 0
+AGG3_D72_EXIT 1
+  batch 25: 269s, deterministic hash DIFFERS
+  batch 393: 720s, deterministic hash DIFFERS
+  batch 423: 2s, deterministic hash matches
+NOT PASSED: re-run mismatch on batch(es) [25, 393]
+CERT3_D72_EXIT 143
+DICKE_FIX_DONE 2026-09-26T01:28:03Z
+cert start 2026-09-26T01:35:24Z
+AGG4_D72_EXIT 0
+stage H3: 58 batches, 3330/3330 items, 0 hits, 30.73 CPU-h (33.22s per item, projected 30.7 CPU-h)
+seed: 20260923
+re-running 3 batch(es): [25, 393, 423] -> /tmp/dicke_D72_recheck_xd7jojfp
+recheck compares: batch geometry (index, stage, item ids); which, target, n1, rank, N; the partition and degenerate-list hashes; covers, matched, refused, hit_count, decompositions; the undecided list
+content hashes: 429 batches, digest over all bce7d65d494d552b; rechecked 25 5d0a0aa986652845, 393 d1eaa9ceec3253a5, 423 178bfe269f6fff64
+AGGREGATE PASSED D72
+CERT4_D72_EXIT 0
+  the re-run check compares the decision content only: batch geometry (index, stage, item ids); which, target, n1, rank, N; the partition and degenerate-list hashes; covers, matched, refused, hit_coun
+stage 0 for D(7,2): no decomposition with a coordinate fixed to 1 (step_i_stage0.py D72, 16,974,593 residuals, none a stabilizer state)
+CERTIFIED chi(D(7,2)) >= 5
+DICKE_CERT_DONE 2026-09-26T02:10:37Z

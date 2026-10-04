@@ -52,8 +52,13 @@ STAGE_DOC = {"A": "independent full 5-covers of depth >= 2 (census5, filter F1),
 MIN_DEPTH = 2
 
 
-def load_lists5(which="D72", expect_sha256=None):
-    path = os.path.join(DATA, f"lists5_{which}.json")
+def load_lists5(which="D72", expect_sha256=None, name=None):
+    """The item lists: data/lists5_<which>.json, or the file `name` (also
+    the environment variable LISTS5_FILE), e.g. the orbit-reduced lists
+    lists5_D72_orbits_Gp.json of lists5_orbits.py, whose class-B and
+    class-C lists hold one representative per orbit of the twisted group."""
+    name = name or os.environ.get("LISTS5_FILE") or f"lists5_{which}.json"
+    path = os.path.join(DATA, name)
     doc = json.load(open(path))
     body = {k: v for k, v in doc.items() if k not in ("sha256", "seconds")}
     if cm.sha256_json(body) != doc["sha256"]:
