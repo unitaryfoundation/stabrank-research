@@ -86,27 +86,29 @@
 \maketitle
 
 \begin{abstract}
-The stabilizer rank of a vector is the least number of stabilizer states
-whose linear combination equals it. We prove that every non-stabilizer
-state on a fixed number of qubits has the same stabilizer-rank exponent
-as the magic state $T$ up to constant factors, so the near-quadratic
-lower bound known for $T$ holds for every such state. Dicke states serve
-as the proxy for $T$: a lower bound on the rank of Dicke states of any
-fixed weight transfers to $T$, and exponential growth of the rank of the
-Dicke state of $2m$ qubits and weight $m$ is equivalent to exponential
-growth for $T$. For every single-qubit state, $n$ copies have a
-stabilizer decomposition with at most $4 \times 3^{(n-3)/4}$ terms, so
-the exponent $\log_2(3)/4$ of the best known bound for the magic state
-holds for every single-qubit state. At fixed weight $k$ the rank of the
-Dicke state on $n$ qubits is $(c^{*}_k + o(1)) \binom{n}{k}$, where the
-constant $c^{*}_k$, possibly zero, is an infimum over $k$-uniform
-hypergraphs. The $W$ state on $n$ qubits has rank $\lceil n/2 \rceil$,
-so $c^{*}_1 = 1/2$ and every Dicke state of weight $k$ has rank at least
-$\lceil (n - k + 1)/2 \rceil$. We bound $c^{*}_2, \dots, c^{*}_6$,
-determine the rank of every Dicke state on at most eight qubits, three
-of them to within one, and show that the rank of $W_a \otimes W_b$ lies
-between $\lceil a/2 \rceil + \lceil b/2 \rceil - 1$ and $\lceil a/2
-\rceil \lceil b/2 \rceil$.
+The stabilizer rank of a quantum state is the least number of stabilizer
+states whose linear combination equals it, and the growth of the
+stabilizer rank of many copies of the magic state $T$ sets the cost of
+the stabilizer-decomposition method of classical simulation. We prove
+that every non-stabilizer state on a fixed number of qubits has the same
+stabilizer-rank growth exponent as $T$, up to explicit constant factors.
+The conjecture that this exponent is positive is therefore a statement
+about every non-stabilizer state at once, and the lower bound known for
+$T$, quadratic up to logarithmic factors, holds for all of them. The
+proof passes through Dicke states, the uniform superpositions of the
+basis states of a fixed Hamming weight: a lower bound on the rank of
+Dicke states of any fixed weight transfers to $T$ with linear overhead,
+and the middle Dicke layer has exponential rank if and only if $T$ does.
+The same method gives the best known upper bound on the rank of $n$
+copies of any single-qubit state, with the exponent previously known
+only for the magic state. At fixed weight, the rank of a Dicke state is
+governed by a single constant defined by an extremal problem on
+hypergraphs, and positivity of that constant at weight three would be
+the first superquadratic lower bound for the magic state. We determine
+the constant at weight one, which is the exact rank of the $W$ state,
+bound it at weights two to six, determine the rank of every Dicke state
+on at most eight qubits, three of them to within one, and bound the rank
+of two tensored $W$ states, where quadratic growth is the open case.
 \end{abstract}
 
 \section{Introduction}
