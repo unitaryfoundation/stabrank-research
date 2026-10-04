@@ -311,9 +311,15 @@ is not a scalar multiple of a stabilizer state.
 \label{thm:universal}
 Let $d \geq 1$, let $q = 2^d$, and let $\psi$ be a state on $d$ qubits.
 Let $T = \ket{0} + e^{i\pi/4} \ket{1}$ be the magic state, let $h(m)$
-be the number of ones in the binary expansion of $m$, and let $c_\psi =
-\lim_{m} m^{-1} \log_2 \chi(\psi^{\otimes m})$ and $c_T$ be the
-exponents of $\psi$ and of $T$. For every $m \geq 1$,
+be the number of ones in the binary expansion of $m$. Let
+\begin{equation}
+    \label{eq:exponent-def}
+    c_\psi = \lim_{m \to \infty} \frac{1}{m} \log_2 \chi(\psi^{\otimes m})
+\end{equation}
+be the stabilizer-rank exponent of $\psi$, so that $\chi(\psi^{\otimes
+m})$ grows like $2^{c_\psi m}$, and let $c_T$ be the exponent of $T$;
+the limit exists by subadditivity (Appendix~\ref{app:conventions}). For
+every $m \geq 1$,
 \begin{equation}
     \label{eq:upper-d}
     \chi(\psi^{\otimes m}) \leq \binom{m + q - 1}{q - 1}\,
