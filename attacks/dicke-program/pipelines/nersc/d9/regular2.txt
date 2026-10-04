@@ -1,0 +1,129 @@
+# worker tag target ranks args
+1 d92w D(9,2) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_2_rank8_d92r8_seed501000001.json
+2 d92w D(9,2) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_2_rank8_d92r8_seed501000001.json
+3 d92w D(9,2) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_2_rank8_d92r8_seed501000001.json
+4 d92w D(9,2) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_2_rank8_d92r8_seed501000001.json
+5 d92w D(9,2) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_2_rank8_d92r8_seed501000001.json
+6 d92w D(9,2) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_2_rank8_d92r8_seed501000001.json
+7 d92w D(9,2) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_2_rank8_d92r8_seed501000001.json
+8 d92w D(9,2) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_2_rank8_d92r8_seed501000001.json
+9 d92h D(9,2) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+10 d92h D(9,2) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+11 d92h D(9,2) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+12 d92h D(9,2) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+13 d92h D(9,2) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+14 d92h D(9,2) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+15 d92h D(9,2) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+16 d92h D(9,2) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+17 d92d1 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,3,2
+18 d92d1 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,3,2
+19 d92d1 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,3,2
+20 d92d1 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,3,2
+21 d92d1 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,3,2
+22 d92d1 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,3,2
+23 d92d1 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,3,2
+24 d92d1 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,3,2
+25 d92d2 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,2,2
+26 d92d2 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,2,2
+27 d92d2 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,2,2
+28 d92d2 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,2,2
+29 d92d2 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,2,2
+30 d92d2 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,2,2
+31 d92d2 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,2,2
+32 d92d2 D(9,2) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 5,5,4,4,3,2,2
+33 d92s D(9,2) 7,6,5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+34 d92s D(9,2) 7,6,5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+35 d92s D(9,2) 7,6,5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+36 d92s D(9,2) 7,6,5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+37 d93w D(9,3) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_3_rank8_d93r8_seed558000001.json
+38 d93w D(9,3) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_3_rank8_d93r8_seed558000001.json
+39 d93w D(9,3) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_3_rank8_d93r8_seed558000001.json
+40 d93w D(9,3) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_3_rank8_d93r8_seed558000001.json
+41 d93w D(9,3) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_3_rank8_d93r8_seed558000001.json
+42 d93w D(9,3) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_3_rank8_d93r8_seed558000001.json
+43 d93w D(9,3) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_3_rank8_d93r8_seed558000001.json
+44 d93w D(9,3) 7,6,5 --strategy warm --iters 3000 --cooling 0.99 --warm-from /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/out/d9/search/hits/D9_3_rank8_d93r8_seed558000001.json
+45 d93h D(9,3) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+46 d93h D(9,3) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+47 d93h D(9,3) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+48 d93h D(9,3) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+49 d93h D(9,3) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+50 d93h D(9,3) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+51 d93h D(9,3) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+52 d93h D(9,3) 7,6,5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+53 d93d1 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,8,4,4,4
+54 d93d1 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,8,4,4,4
+55 d93d1 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,8,4,4,4
+56 d93d1 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,8,4,4,4
+57 d93d1 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,8,4,4,4
+58 d93d1 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,8,4,4,4
+59 d93d1 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,8,4,4,4
+60 d93d1 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,8,4,4,4
+61 d93d2 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,4,4,4,4
+62 d93d2 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,4,4,4,4
+63 d93d2 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,4,4,4,4
+64 d93d2 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,4,4,4,4
+65 d93d2 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,4,4,4,4
+66 d93d2 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,4,4,4,4
+67 d93d2 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,4,4,4,4
+68 d93d2 D(9,3) 7 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,8,4,4,4,4
+69 d93s D(9,3) 7,6,5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+70 d93s D(9,3) 7,6,5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+71 d93s D(9,3) 7,6,5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+72 d93s D(9,3) 7,6,5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+73 d94h D(9,4) 5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+74 d94h D(9,4) 5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+75 d94h D(9,4) 5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+76 d94h D(9,4) 5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+77 d94h D(9,4) 5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+78 d94h D(9,4) 5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+79 d94h D(9,4) 5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+80 d94h D(9,4) 5 --strategy hop --iters 3000 --cooling 0.99 --temp 0.3 --hop-replace 2
+81 d94s D(9,4) 5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+82 d94s D(9,4) 5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+83 d94s D(9,4) 5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+84 d94s D(9,4) 5 --strategy sym --shift-unit 1 --iters 400 --cooling 0.999
+85 d94d1 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,2,2,2
+86 d94d1 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,2,2,2
+87 d94d1 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,2,2,2
+88 d94d1 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,2,2,2
+89 d94d1 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,2,2,2
+90 d94d1 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,2,2,2
+91 d94d1 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,2,2,2
+92 d94d1 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,2,2,2
+93 d94d2 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,4,2,2
+94 d94d2 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,4,2,2
+95 d94d2 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,4,2,2
+96 d94d2 D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 8,8,4,2,2
+97 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+98 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+99 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+100 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+101 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+102 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+103 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+104 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+105 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+106 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+107 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+108 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+109 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+110 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+111 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+112 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+113 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+114 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+115 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+116 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+117 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+118 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+119 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+120 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+121 d104c D(10,4) 12,11,10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+122 d104c D(10,4) 12,11,10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+123 d104c D(10,4) 12,11,10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+124 d104c D(10,4) 12,11,10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+125 d105d D(10,5) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 9,9,3,3,3
+126 d105d D(10,5) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 9,9,3,3,3
+127 d105d D(10,5) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 9,9,3,3,3
+128 d105d D(10,5) 5 --strategy anneal --iters 3000 --cooling 0.99 --dims 9,9,3,3,3
