@@ -217,19 +217,30 @@ of~\cite{watrous2018theory}, which was the state-independent bound
 before this work. Theorem~\ref{thm:lift} extends their mechanism to
 the whole symmetric subspace, so the exponent $\log_2(3)/4$ holds for
 every single-qubit tensor power. The inequality $\chi(\text{output})
-\leq \chi(T^{\otimes t})$ for a Clifford circuit with $t$ gates $T$
-follows from the postselected gadget identity
-of~\cite{bravyi2016improved}, is stated in~\cite{bravyi2019simulation}
-as an equality that holds only as an inequality, and is proved as a
-lemma in~\cite{mehraban2024quadratic} for the approximate rank of
-unitary circuits; the four-$T$ Toffoli gadget is
+\leq \chi(T^{\otimes t})$ for a postselected Clifford circuit with $t$
+gates $T$ is stated in an appendix of~\cite{bravyi2016trading}, the
+paper that defines the stabilizer rank, for a $T$-count that allows
+postselected Pauli measurements and with the one-clause justification
+that such measurements and Clifford operations do not increase the rank;
+it is used there in the contrapositive, on a product state with many
+distinct amplitudes, to bound $\chi(T^{\otimes m})$ from below, and it
+is restated in the same form, with the same use,
+in~\cite{lovitz2022new}. The postselected gadget identity behind it is
+written out in~\cite{bravyi2016improved}, is stated
+in~\cite{bravyi2019simulation} as an equality that holds only as an
+inequality, and is proved as a lemma in~\cite{mehraban2024quadratic} for
+the approximate rank of unitary circuits; the monotonicity under Pauli
+projections and coordinate restrictions is used
+in~\cite{qassim2021improved} to pass between $T^{\otimes m}$, cat
+states, and code states. The four-$T$ Toffoli gadget is
 from~\cite{jones2013low} and is used in postselected form
-in~\cite{bravyi2016improved}. That $\dk{n}{k}$ is
-not a stabilizer state for $n \geq 3$ and $0 < k < n$ is noted
-in~\cite{keeler2023bounding, munizzi2023entropy}. \todo{literature check
-for the transfer principle's attribution: Mehraban and Tahmasbi is the
-lemma in print; confirm that no earlier paper states the postselected
-form or applies it to a structured target.}
+in~\cite{bravyi2016improved}. The targets to which the inequality has
+been applied are product states~\cite{bravyi2016trading, lovitz2022new},
+cat and code states~\cite{qassim2021improved}, and Haar-random
+states~\cite{mehraban2024quadratic}; its application to a Dicke layer,
+with an exact preparation whose garbage needs no uncomputation, is new.
+That $\dk{n}{k}$ is not a stabilizer state for $n \geq 3$ and $0 < k <
+n$ is noted in~\cite{keeler2023bounding, munizzi2023entropy}.
 
 The transfer makes every fixed weight a proxy for the magic state, and
 at a fixed weight the rank problem has a finite form. The limit $c^{*}_k$
@@ -2432,8 +2443,18 @@ from~\cite{mehraban2024quadratic, gosset2026state}.
 
 \begin{remark}
 Lemma~\ref{lem:mono} is the postselected form of the monotonicity used
-in~\cite{bravyi2016improved, bravyi2019simulation,
-mehraban2024quadratic}. The gadget identity of~\cite{bravyi2016improved} writes
+in~\cite{bravyi2016trading, bravyi2016improved, bravyi2019simulation,
+mehraban2024quadratic}. The inequality $\chi(\text{output}) \leq
+\chi(T^{\otimes t})$ itself appears in an appendix
+of~\cite{bravyi2016trading}, with $H$ in place of $T$, for a $T$-count
+defined with postselected Pauli measurements allowed and with the
+one-clause justification that such measurements and Clifford operations
+do not increase the rank; it is applied there to a product state with
+$2^n$ distinct amplitudes and $T$-count $O(n^2)$, which gives
+$\chi(T^{\otimes m}) = \Omega(\sqrt{m})$, and in~\cite{lovitz2022new} to
+a product state of $T$-count $n$ with no small subset-sum
+representation, which gives a linear bound. The gadget identity
+of~\cite{bravyi2016improved} writes
 the output of a Clifford circuit with $t$ gates $T$ as the image of
 $\ket{0^n} \otimes T^{\otimes t}$ under a Clifford unitary followed by
 the projection of $t$ ancillas onto $\ket{0}$, up to the scalar
@@ -2455,8 +2476,13 @@ in~\cite{mehraban2024quadratic} for the approximate rank at every
 precision $\delta$, so for the exact rank at $\delta = 0$, by replacing
 each gate $T$ with the teleportation gadget
 of~\cite{gottesman1999teleportation} and choosing, gadget by gadget,
-a measurement outcome that does not increase the rank. The Toffoli
-gadget with four gates $T$, two ancillas, and one measurement is
+a measurement outcome that does not increase the rank. Monotonicity
+under a Pauli projector and under coordinate restriction is used
+in~\cite{qassim2021improved} for the inequalities $\chi(T^{\otimes m})/2
+\leq \chi(\mathrm{cat}_m) \leq \chi(T^{\otimes m})$ between the magic
+state and the cat state $T^{\otimes m} + (ZT)^{\otimes m}$, and for the
+code states obtained from $T^{\otimes m}$ by Pauli projections. The
+Toffoli gadget with four gates $T$, two ancillas, and one measurement is
 from~\cite{jones2013low}; the simulation of~\cite{bravyi2016improved}
 replaces its measurement by postselection, which is the form used in
 Appendix~\ref{app:transfer}. The application to Dicke layers, the
