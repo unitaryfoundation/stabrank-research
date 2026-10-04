@@ -267,12 +267,6 @@ superquadratic lower bound for the magic state.
 
 Section~\ref{sec:results} states the results, and every proof is in
 an appendix. Section~\ref{sec:open} states the two open questions.
-Further results on the same objects (generic states, the decay exponent
-of the layer constants, Clifford symmetries of optimal decompositions,
-the cells where the linear bound is attained, stabilizer fidelity, and
-the complete lists of optimal decompositions of two tensored $W$
-states) appear in a companion document.\todo{companion document: the
-series notes 1d, 6b, 6c, 6g, 6h, 6i, 7, to be released with the paper.}
 Appendix~\ref{app:conventions} fixes conventions: stabilizer states
 as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
@@ -1419,39 +1413,6 @@ n$, that is, $k \leq 3$ and $n \leq k + 3$; the condition $n \leq k +
 contains the interior weight $k - 4$, and indeed $\chi(\dk{7}{4}) =
 \chi(\dk{7}{3}) = 3$.
 
-\begin{proposition}
-\label{prop:block}
-For positive integers $a$ and $b$ with $a + b = n$ and for $0 \leq k
-\leq n$,
-\begin{equation}
-    \label{eq:block}
-    \dk{n}{k} = \sum_{j} \sqrt{\frac{\binom{a}{j} \binom{b}{k-j}}
-        {\binom{n}{k}}}\, \dk{a}{j} \otimes \dk{b}{k-j},
-    \qquad
-    \chi(\dk{n}{k}) \leq \sum_{j} \chi(\dk{a}{j})\, \chi(\dk{b}{k-j}),
-\end{equation}
-both sums running over $\max(0, k - b) \leq j \leq \min(a, k)$.
-\end{proposition}
-
-\begin{proof}
-A string $x \in \F_2^n$ of weight $k$ is a pair $(x', x'')$ with $x'
-\in \F_2^a$ of some weight $j$ and $x'' \in \F_2^b$ of weight $k - j$,
-so $\delta_{n,k} = \sum_j \delta_{a,j} \otimes \delta_{b,k-j}$;
-dividing by $\binom{n}{k}^{1/2}$ and inserting the normalizations of
-the factors gives the identity. The bound follows from the
-submultiplicativity and subadditivity~\eqref{eq:subadd} of $\chi$.
-\end{proof}
-
-For $k = 1$ and $a = 2$ the identity is the recursion behind the
-pairing decomposition of $\wst{n}$, $\floor{n/2}$ Bell pairs on disjoint
-qubit pairs plus one basis state when $n$ is odd, which attains
-$\chi(\wst{n}) = \ceil{n/2}$. Outside the $W$ column the block
-bound is not tight at any exact cell of Table~\ref{tab:values}; with $a
-= 2$ it gives the seven-term block witness $\delta_{8,2} = \ket{00}
-\otimes \delta_{6,2} + (\ket{01} + \ket{10}) \otimes \delta_{6,1} +
-\ket{11} \otimes \ket{0^6}$ at $(8,2)$, which the six-term
-identity~\eqref{eq:d82} improves.
-
 \subsection{Spanning numbers and exponents}
 
 For a subspace $U \subseteq \complex^{\F_2^m}$ the spanning number
@@ -2468,21 +2429,12 @@ the definition of the spanning number, with $4 \times 3^{(n-3)/4} = 4
 Corollary~\ref{cor:middle}.
 \end{proof}
 
-Attribution. The quantity $S(m)$ is the generic stabilizer rank
-of~\cite{lovitz2022new}, defined there as the maximum of
-$\chi(\psi^{\otimes m})$ over single-qubit states $\psi$, shown to be
-attained off a finite set, and shown to equal the least number of
-stabilizer states whose span contains every single-qubit tensor power;
-the bounds $m + 1 \leq S(m) = O(2^{m/2})$ are due to them and
-to~\cite{qassim2021improved}. Theorem~\ref{thm:spanning} for $U =
-\Sym_m$ is their proposition that a set of $S(m)$ stabilizer states
-spans the symmetric subspace, proved there by the lower semicontinuity
-of border rank on secant varieties; the statement for an arbitrary
-subspace and the elementary proof are new. The values $S(m) = m + 1$
-for $m \leq 5$ are due to~\cite{bravyi2019simulation}, by the
-stabilizer $3$-design property~\cite{kueng2015qubit, webb2016clifford,
-zhu2017multiqubit}. The recursion~\eqref{eq:lift} and the middle-layer
-inequality~\eqref{eq:middle} are new.
+The statement of Theorem~\ref{thm:spanning} for an arbitrary subspace,
+its elementary proof, the recursion~\eqref{eq:lift}, and the
+middle-layer inequality~\eqref{eq:middle} are new. For $U = \Sym_m$
+the theorem is proved in~\cite{lovitz2022new} by the lower
+semicontinuity of border rank on secant varieties, and the values $S(m)
+= m + 1$ for $m \leq 5$ are due to~\cite{bravyi2019simulation}.
 
 \section{Proofs for Sections~\ref{sec:layers} and~\ref{sec:lower}: layer
 constants, linear bounds, and the \texorpdfstring{$W$}{W} theorem}
@@ -2865,8 +2817,7 @@ term is a stabilizer state as one of the vectors~\eqref{eq:uv}, as the
 indicator of one or two points, or as a phased indicator of a flat. The
 witnesses~\eqref{eq:W} for $n = 4, \dots, 8$ with the symmetric
 $\wst{5}$ decomposition, \eqref{eq:rank2}, \eqref{eq:six},
-\eqref{eq:chain}, \eqref{eq:d72}, \eqref{eq:d83}, and~\eqref{eq:d82},
-together with the seven-term block witness at $(8,2)$, are each
+\eqref{eq:chain}, \eqref{eq:d72}, \eqref{eq:d83}, and~\eqref{eq:d82} are each
 machine-checked against the canonical-form definition of a stabilizer
 state; an independent six-term decomposition of $\dk{8}{2}$ found by an
 annealing search is verified in exact arithmetic.
@@ -3317,31 +3268,6 @@ contradicts~\eqref{eq:free}. So every element of $\mathcal{L}_{s_1}$
 commutes with $P$; since a Lagrangian is its own commutant among Pauli
 operators modulo phase (proof of Lemma~\ref{lem:projections}), $P \in
 \mathcal{L}_{s_1}$, and $Ps_1 = \pm s_1$ because $P$ is Hermitian.
-\end{proof}
-
-\begin{corollary}
-\label{cor:parity}
-Every term of an optimal decomposition of $\psi_{a,b}$ is an eigenvector
-of $Z_L = \prod_{i \in L} Z_i$ and of $Z_R = \prod_{j \in R} Z_j$, is
-supported in the strings of bidegree $(\text{odd}, \text{odd})$, and has
-a Lagrangian all of whose $X$-parts have even weight on $L$ and on $R$.
-Every term of an optimal decomposition of $\delta_{n,k}$, $0 < k < n$,
-is supported in the strings of weight congruent to $k$ modulo $2$.
-\end{corollary}
-
-\begin{proof}
-The symmetry group of $\psi_{a,b}$ contains $Z_L$ and $Z_R$, since every
-layer point has odd weight on each side. By Lemma~\ref{lem:symmetry}
-each term $s_j$ is an eigenvector of both, so $(-1)^{\abs{x_L}}$ and
-$(-1)^{\abs{x_R}}$ are constant on its support, which therefore lies in
-one bidegree-parity class $C$; and the $X$-part $u$ of any element of
-$\mathcal{L}_{s_j}$ commutes with $Z_L$ and $Z_R$, that is, $\abs{u_L}$
-and $\abs{u_R}$ are even. The terms supported in a class $C \neq
-(\text{odd}, \text{odd})$ sum to the restriction of $\psi_{a,b}$ to $C$,
-which is zero; a vanishing combination with nonzero coefficients of
-linearly independent vectors is empty, so there are no such terms. For
-$\delta_{n,k}$ the symmetry $Z^{\otimes n}$ gives the same argument with
-the two weight parities.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:wproduct}, item 1]
