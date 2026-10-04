@@ -433,3 +433,55 @@ content sha256 8806253e05101bfd..., regenerated on 2026-10-03 and used by
 the rank-5 lists), and a re-partition from it with partition.py gives the
 same item set in a new batch geometry (the partition hash includes its
 generation time, so 6854a665 cannot be reproduced bit for bit).
+
+## 11. The full re-run with exact decisions (2026-10-04)
+
+Review issue 1 and the audit of Appendix G (writeup/dicke-proxy/paper/
+AUDIT_appDG_2026-10-04.md) ask for one re-run that closes F1, F2, and F7
+together and whose decisions are exact. The pod run decided items with
+three non-exact steps: a floating least-squares filter at tolerance 10^-6
+before the exact restriction (justified by a measured margin, not by a
+bound), a parallel classification of dictionary states on three random
+functionals in the two-hidden pair kernel (a non-parallel state with a
+vanishing triple was offered only as a repeated pair), and a complex
+affine solve inside `Family.restrict` that could reject a candidate before
+the second prime was consulted. hidden_match.py now has an exact mode
+(HIDDEN_MATCH_EXACT=1, the default):
+
+- `_exact_filter`: the residual must lie in the span of the birth states
+  modulo 2,013,265,921, by vectorized elimination; an exact solution
+  satisfies this, so the filter can only remove modular false positives.
+- `_birth2`: the reductions of the dictionary modulo the residual are
+  canonicalized on all 16 coordinates; parallel classes are exact, and the
+  two-functional hash that pairs them can only merge classes.
+- `ExactFamily.restrict`: the equations are imposed modulo 65,521 and
+  modulo 2,013,265,921 first; the complex solve only computes the
+  coefficients and raises ExactnessError (item undecided) if it fails
+  after both modular solves passed.
+- `ExactFamily.has_zero_coefficient`: deadness modulo 2,013,265,921, exact
+  because the family's entries are ratios of minors of the slice matrix
+  (at most 64 rows, entries in {0, +-1, +-i}, at most four columns), of
+  modulus at most 8^4 = 4,096 by Hadamard's inequality; the complex test
+  is compared and a disagreement raises.
+
+Classes B and C run through the same matcher (no slice matcher, whose
+coefficient tests are floating), classes A and H3 without the two-pass
+matcher, every item under a 36,000 s cover cap. The random functionals
+that remain (meet in the middle, the pencil birth, the dense family path,
+the hash of canonical rows) generate supersets of the exact solutions and
+cannot lose one. Validation on the laptop before the launch: planted
+controls with 0 and 1 hidden terms recovered (3 of 3 each), with 2 hidden
+terms 1 of 3 recovered and 2 over a 600 s cap (the class the pod also
+needed thousands of seconds for); H3 items 5 and 3318 reproduce the
+point-solution counts, candidate counts, and 0 hits of section 10.
+
+Run: partition data/partition_D72.json (sha256 cb0d3a6a08640ac6; 429
+batches, 655,139 items, the pod's counts) over the kernel census
+data/census_D72_4_0_355.json (626,041 class-A covers, content hash of the
+source census5_D72_4.json 8806253e05101bfd), records results/D72_rerun/,
+job sd-d72-rank4rerun on Perlmutter (resubmitted 2026-10-04 19:05 UTC
+after the exact mode replaced the job of 17:20 UTC, which had not
+started), then aggregate.py with three seeded re-runs.
+
+RESULTS PENDING: hits, undecided items, the comparison with the pod
+records batch by batch (decision content), node-hours.
