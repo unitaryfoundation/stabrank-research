@@ -4100,37 +4100,37 @@ The complete list at $(3,4)$ is obtained from a three-qubit base by
 two all-visible lifts. Number the qubits of $g_2 \otimes g_3$ so that
 $g_2$ occupies qubits $1, 2$ and $g_3$ occupies qubits $3, 4, 5$, let
 $V$ be the Clifford unitary that applies $H$ to qubit $2$ and $H
-S^{\dagger}$ to qubit $5$, and let $\xi_0 = V (g_2 \otimes g_3)$, whose
+S^{\dagger}$ to qubit $5$, and let $h_0 = V (g_2 \otimes g_3)$, whose
 four-term decompositions correspond to those of $g_2 \otimes g_3$. Up
 to the factors $1/\sqrt 2$ of the normalized Hadamard gate, the slice of
-$\xi_0$ at $0$ along qubit $5$ is $\xi_1 = (\sqrt 2 H_2 g_2) \otimes w'$
+$h_0$ at $0$ along qubit $5$ is $h_1 = (\sqrt 2 H_2 g_2) \otimes w'$
 with $w' = (1 - i)\ket{00} + \ket{01} + \ket{10}$, the contraction of
 $g_3$ with $\bra{0} - i\bra{1}$ on its last qubit, and the slice of
-$\xi_1$ at $0$ along qubit $2$ is
+$h_1$ at $0$ along qubit $2$ is
 \begin{equation}
     \label{eq:base34}
-    \xi_2 = \bigl( 2\ket{0} + \ket{1} \bigr) \otimes w' ;
+    h_2 = \bigl( 2\ket{0} + \ket{1} \bigr) \otimes w' ;
 \end{equation}
 scalar factors change neither ranks nor decompositions. The vector
-$\xi_2$ is not in $\mathcal{S}_3$, and the enumeration of
+$h_2$ is not in $\mathcal{S}_3$, and the enumeration of
 Lemma~\ref{lem:quotient} on it at $r = 2$ and $r = 3$ finds nothing, so
-$\chi(\xi_2) \geq 4$; slices do not increase $\chi$
-(Lemma~\ref{lem:projections}), so $\chi(\xi_2) \leq \chi(\xi_1) \leq
-\chi(\xi_0) = \gamma(3,4) = 4$, of which only the upper bound
+$\chi(h_2) \geq 4$; slices do not increase $\chi$
+(Lemma~\ref{lem:projections}), so $\chi(h_2) \leq \chi(h_1) \leq
+\chi(h_0) = \gamma(3,4) = 4$, of which only the upper bound
 $\gamma(3,4) \leq 4$ is used. Hence all three ranks equal $4$, and
 item~4 of Lemma~\ref{lem:slice}, applied twice, says that every
-four-term decomposition of $\xi_0$ restricts along qubit $5$ to an
-optimal decomposition of $\xi_1$ with all four terms visible, and every
-optimal decomposition of $\xi_1$ restricts along qubit $2$ to an
-optimal decomposition of $\xi_2$ with all four terms visible. The
+four-term decomposition of $h_0$ restricts along qubit $5$ to an
+optimal decomposition of $h_1$ with all four terms visible, and every
+optimal decomposition of $h_1$ restricts along qubit $2$ to an
+optimal decomposition of $h_2$ with all four terms visible. The
 enumeration of Lemma~\ref{lem:quotient} at $r = 4$ over $\mathcal{S}_3$
-gives the complete list of optimal decompositions of $\xi_2$, $41\,349$
+gives the complete list of optimal decompositions of $h_2$, $41\,349$
 of them. Lifting each through all $33^4$ patterns of
 Lemma~\ref{lem:slice} (a term on three qubits has $1 + 4 \times 2^3 =
 33$ options) gives the complete list of optimal decompositions of
-$\xi_1$, $11\,520$ of them, and lifting each of these through all $65^4$
+$h_1$, $11\,520$ of them, and lifting each of these through all $65^4$
 patterns gives the complete list of four-term decompositions of
-$\xi_0$. Transported back by $V^{\dagger}$, it consists of $11\,208$
+$h_0$. Transported back by $V^{\dagger}$, it consists of $11\,208$
 optimal decompositions of $g_2 \otimes g_3$, forming $483$ orbits under
 the group $S_3 \times S_4$ of qubit permutations of $\psi_{3,4}$ (the
 symmetric groups, not gates), which acts on $g_2 \otimes g_3$ by
