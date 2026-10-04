@@ -123,6 +123,11 @@ reuses left in place.
 | `G_\phi` | Pauli symmetry group | 3493 | App. F |
 | `\mathcal{W}(m)`, `\chi_{\mathcal{W}}(m)`, `\beta(m)` | block class, its minimum rank, additive target | 3539-3541 | thm:wproduct proof |
 | `\op{Fib}(w,Q,\epsilon)`, `\op{Two}(v)`, `\mathcal{K}` | fiber, two-term search, index-2 subgroup | 3627, 3704, lem:fiber proof | App. F.4 |
+| `\mathcal{B}`, `\mathcal{V}`, `\bar{v}` | $(r-2)$-subset of terms, `\Span(\mathcal{B} \cup \{\phi\})`, image modulo it | lem:quotient | App. F.4 (lem:quotient) |
+| `p = 10^9 + 9`, `p' = 2\,013\,265\,921` | primes of the modular candidate generation (quotient enumeration; gamma(3,4) census) | lem:quotient paragraph; item 3 proof | App. F.4 |
+| visible term | term of a sliced decomposition whose restriction to the slice is nonzero | item 3 proof (first use), item 4 | App. F.4 |
+| `V`, `\xi_0, \xi_1, \xi_2`, `w'` | Clifford `H_2 (H S^\dagger)_5`, `V(g_2 \otimes g_3)` and its slices along qubits 5 and 2, `(1-i)\ket{00} + \ket{01} + \ket{10}` | item 4 proof, eq:base34 | App. F.4 (3,4) list |
+| `S_3 \times S_4`, `S_4 \times S_4` | symmetric groups of qubit permutations (plain `S_n`, as `S_3` in App. B.2); gates always carry a qubit label (`S_a`) | item 4 proof | App. F.4 |
 | `u, d, S, x_0, \alpha` | parametrization data of lem:param | 3715 | lem:param, prop:search |
 | `s_y`, `F_j`, `P_\tau`, `\mu_\tau`, `z_\tau` | slices along three qubits and their transport | App. G (2) | App. G |
 | `J_4`, `\lambda_k`, `D_g` | symmetry group of order 384 and its lift | 4034-4040 | App. G |

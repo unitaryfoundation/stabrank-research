@@ -3969,45 +3969,51 @@ Proposition~\ref{prop:exact} at a general rank.
 \begin{lemma}
 \label{lem:quotient}
 Let $\phi$ be a vector on $m$ qubits with $\chi(\phi) = r \geq 2$, let
-$\{u_1, \dots, u_r\}$ be an optimal decomposition of $\phi$, and let $S
-= \{u_1, \dots, u_{r-2}\}$. Then $S \cup \{\phi\}$ is linearly
-independent, and the images of $u_{r-1}$ and $u_r$ in the quotient
-space $\complex^{\F_2^m} / \Span(S \cup \{\phi\})$ are nonzero and
-proportional. Consequently every optimal decomposition of $\phi$ is
-among the sets $S \cup \{u, u'\}$ formed from an $(r-2)$-element subset
-$S$ of $\Stab_m$ with $S \cup \{\phi\}$ independent and two further
-states $u \neq u'$ whose images modulo $\Span(S \cup \{\phi\})$ are
+$\{u_1, \dots, u_r\}$ be an optimal decomposition of $\phi$, and let
+$\mathcal{B} = \{u_1, \dots, u_{r-2}\}$. Then $\mathcal{B} \cup
+\{\phi\}$ is linearly independent, and the images of $u_{r-1}$ and
+$u_r$ in the quotient space $\complex^{\F_2^m} / \Span(\mathcal{B} \cup
+\{\phi\})$ are nonzero and proportional. Consequently every optimal
+decomposition of $\phi$ is among the sets $\mathcal{B} \cup \{u, u'\}$
+formed from an $(r-2)$-element subset $\mathcal{B}$ of $\Stab_m$ with
+$\mathcal{B} \cup \{\phi\}$ independent and two further states $u \neq
+u'$ whose images modulo $\Span(\mathcal{B} \cup \{\phi\})$ are
 proportional.
 \end{lemma}
 
 \begin{proof}
 Write $\phi = \sum_j c_j u_j$; the terms are independent and the
 coefficients nonzero, the decomposition being minimal. If $\phi$ were in
-$\Span(S)$ then $\chi(\phi) \leq r - 2$, so $S \cup \{\phi\}$ is
-independent. Let $W = \Span(S \cup \{\phi\})$ and write $\bar{v}$ for
-the image of a vector $v$ modulo $W$. Since $c_{r-1} u_{r-1} + c_r u_r
-= \phi - \sum_{j \leq r-2} c_j u_j$ lies in $W$, the images satisfy
-$c_{r-1} \bar{u}_{r-1} + c_r \bar{u}_r = 0$ and are proportional. If
-$\bar{u}_{r-1} = 0$ then $u_{r-1} \in W$, and as $u_{r-1} \notin
-\Span(S)$ this puts $\phi$ in $\Span(S \cup \{u_{r-1}\})$, so
-$\chi(\phi) \leq r - 1$; hence $\bar{u}_{r-1} \neq 0$, and likewise
-$\bar{u}_r \neq 0$.
+$\Span(\mathcal{B})$ then $\chi(\phi) \leq r - 2$, so $\mathcal{B} \cup
+\{\phi\}$ is independent. Let $\mathcal{V} = \Span(\mathcal{B} \cup
+\{\phi\})$ and write $\bar{v}$ for the image of a vector $v$ modulo
+$\mathcal{V}$. Since $c_{r-1} u_{r-1} + c_r u_r = \phi - \sum_{j \leq
+r-2} c_j u_j$ lies in $\mathcal{V}$, the images satisfy $c_{r-1}
+\bar{u}_{r-1} + c_r \bar{u}_r = 0$ and are proportional. If
+$\bar{u}_{r-1} = 0$ then $u_{r-1} \in \mathcal{V}$, and as $u_{r-1}
+\notin \Span(\mathcal{B})$ this puts $\phi$ in $\Span(\mathcal{B} \cup
+\{u_{r-1}\})$, so $\chi(\phi) \leq r - 1$; hence $\bar{u}_{r-1} \neq
+0$, and likewise $\bar{u}_r \neq 0$.
 \end{proof}
 
-The enumeration runs over the $(r-2)$-element subsets $S$ of
-$\mathcal{S}_m$ with $S \cup \{\phi\}$ independent, reduces every state
-of $\mathcal{S}_m$ modulo $\Span(S \cup \{\phi\})$, groups the states
-with proportional nonzero images, and solves $\phi = \sum_j c_j u_j$
-exactly over $\Qi$ for every candidate set $S \cup \{u, u'\}$, keeping
-the sets with independent terms and nonzero coefficients. The reductions
-and the grouping are done modulo the prime $p = 10^9 + 9 \equiv 1 \pmod
-4$, with $i$ sent to a square root of $-1$ modulo $p$. The ranks and
-proportionalities modulo $p$ agree with those over $\Qi$: every vector
-involved has Gaussian-integer entries of modulus at most $2\sqrt 2$, so
-by Hadamard's inequality every minor that decides one of them is a
-Gaussian integer of norm below $p$, which vanishes modulo $p$ only if it
-is zero. Hence no candidate is lost, and the exact solve rejects every
-spurious one.
+The enumeration runs over the $(r-2)$-element subsets $\mathcal{B}$ of
+$\mathcal{S}_m$ with $\mathcal{B} \cup \{\phi\}$ independent, reduces
+every state of $\mathcal{S}_m$ modulo $\Span(\mathcal{B} \cup
+\{\phi\})$, groups the states with proportional nonzero images, and
+solves $\phi = \sum_j c_j u_j$ exactly over $\Qi$ for every candidate
+set $\mathcal{B} \cup \{u, u'\}$, keeping the sets with independent
+terms and nonzero coefficients; a candidate whose terms are dependent,
+as when $u' \in \Span(\mathcal{B} \cup \{u\})$, is rejected by the
+exact solve and never enters the list. The reductions and the grouping
+are done modulo the prime $p = 10^9 + 9 \equiv 1 \pmod 4$, with $i$
+sent to a square root of $-1$ modulo $p$. In the two uses below, $m =
+3$ and $r \leq 4$, the ranks and proportionalities modulo $p$ agree
+with those over $\Qi$: every vector involved has Gaussian-integer
+entries of modulus at most $2\sqrt 2$, so by Hadamard's inequality
+every minor that decides one of them (of order at most $5$) is a
+Gaussian integer of norm below $p$, which vanishes modulo $p$ only if
+it is zero. Hence no candidate is lost, and the exact solve rejects
+every spurious one.
 
 \begin{proof}[Proof of Theorem~\ref{thm:wproduct}, items 2 to 4]
 Item 2. The lower bound, in both its unweighted and weighted forms, is
@@ -4024,21 +4030,23 @@ of record is an exact certificate with no floating-point operation in
 any decision. Slicing $g_2 \otimes g_3$ along the last qubit gives the
 slices $g_2 \otimes g_2$ at $0$ and $g_2 \otimes \ket{00}$ at $1$, and a
 three-term decomposition restricts at $0$ to a three-term decomposition
-of $g_2 \otimes g_2$ with all terms visible, since $\chi(g_2 \otimes
-g_2) = \gamma(3,3) = 3$ (Lemma~\ref{lem:slice}).
+of $g_2 \otimes g_2$ with all terms visible (a term of a sliced
+decomposition is visible at a slice when its restriction there is
+nonzero), since $\chi(g_2 \otimes g_2) = \gamma(3,3) = 3$
+(Lemma~\ref{lem:slice}).
 
 The $36\,720$ four-qubit stabilizer states of the dictionary $\mathcal{S}_4$
 (Proposition~\ref{prop:exact}) are re-verified by an integer test of the
 canonical form in Equation~\eqref{eq:canonical} and by their count. The
 three-term decompositions of $g_2 \otimes g_2$ are enumerated by exact
 pivot reduction over $\integer[i]$, proportionality of the residues
-being decided by projective hashing modulo the prime $p = 2\,013\,265\,921
-\equiv 1 \pmod 4$, with $i$ sent to a square root of $-1$ modulo $p$.
-This decision is exact: two residues with Gaussian-integer entries of
-modulus at most $8$ are proportional over $\Qi$ exactly when they are
-proportional modulo $p$, since each of their $2 \times 2$ minors is a
-Gaussian integer of norm at most $2^{14} < p$, which vanishes modulo $p$
-only if it is zero. The two candidate triples are confirmed by Gaussian
+being decided by projective hashing modulo the prime $p' =
+2\,013\,265\,921 \equiv 1 \pmod 4$, with $i$ sent to a square root of
+$-1$ modulo $p'$. This decision is exact: two residues with
+Gaussian-integer entries of modulus at most $8$ are proportional over
+$\Qi$ exactly when they are proportional modulo $p'$, since each of
+their $2 \times 2$ minors is a Gaussian integer of norm at most $2^{14}
+< p'$, which vanishes modulo $p'$ only if it is zero. The two candidate triples are confirmed by Gaussian
 elimination over $\Qi$: after the two factors $\ket{1}$ produced by $U_3
 \otimes U_3$ are dropped, they are the images of the two forms of the
 block identity in Equation~\eqref{eq:block33}, which gives the
@@ -4073,9 +4081,9 @@ the product bound.
 Item 4, the lower bounds. These are exhaustive exact computations on
 $g_{a-1} \otimes g_{b-1}$, by Equation~\eqref{eq:reduce}, organized by
 Lemma~\ref{lem:slice}. In the notation of that lemma a decomposition $t
-= \sum_j c_j s_j$ is sliced along one qubit, $t = \ket{0} \otimes a +
-\ket{1} \otimes b$ and $s_j = \ket{0} \otimes u_j + \ket{1} \otimes
-v_j$, and a term is visible at the slice when $u_j \neq 0$.
+= \sum_j c_j s_j$ is sliced along one qubit, each term being $s_j =
+\ket{0} \otimes u_j + \ket{1} \otimes v_j$, and $s_j$ is visible at the
+slice when $u_j \neq 0$.
 
 Since $\gamma(3,4) = 4$, a four-term decomposition of $g_2 \otimes g_4$,
 sliced along a qubit of the second factor, would have all four terms
@@ -4090,37 +4098,42 @@ g_3$.
 
 The complete list at $(3,4)$ is obtained from a three-qubit base by
 two all-visible lifts. Number the qubits of $g_2 \otimes g_3$ so that
-$g_2$ occupies qubits $1, 2$ and $g_3$ occupies qubits $3, 4, 5$, and
-let $\phi_0 = H_2 H_5 S_5^{\dagger} (g_2 \otimes g_3)$, a Clifford image
-whose four-term decompositions correspond to those of $g_2 \otimes g_3$.
-Its slice at $0$ along qubit $5$ is $\phi_1 = (H_2 g_2) \otimes w'$ with
-$w' = (1 - i)\ket{00} + \ket{01} + \ket{10}$, the contraction of $g_3$
-with $\bra{0} - i\bra{1}$ on its last qubit, and the slice of $\phi_1$
-at $0$ along qubit $2$ is
+$g_2$ occupies qubits $1, 2$ and $g_3$ occupies qubits $3, 4, 5$, let
+$V$ be the Clifford unitary that applies $H$ to qubit $2$ and $H
+S^{\dagger}$ to qubit $5$, and let $\xi_0 = V (g_2 \otimes g_3)$, whose
+four-term decompositions correspond to those of $g_2 \otimes g_3$. Up
+to the factors $1/\sqrt 2$ of the normalized Hadamard gate, the slice of
+$\xi_0$ at $0$ along qubit $5$ is $\xi_1 = (\sqrt 2 H_2 g_2) \otimes w'$
+with $w' = (1 - i)\ket{00} + \ket{01} + \ket{10}$, the contraction of
+$g_3$ with $\bra{0} - i\bra{1}$ on its last qubit, and the slice of
+$\xi_1$ at $0$ along qubit $2$ is
 \begin{equation}
     \label{eq:base34}
-    \phi_2 = \bigl( 2\ket{0} + \ket{1} \bigr) \otimes w' .
+    \xi_2 = \bigl( 2\ket{0} + \ket{1} \bigr) \otimes w' ;
 \end{equation}
-The vector $\phi_2$ is not in $\mathcal{S}_3$, and the enumeration of
+scalar factors change neither ranks nor decompositions. The vector
+$\xi_2$ is not in $\mathcal{S}_3$, and the enumeration of
 Lemma~\ref{lem:quotient} on it at $r = 2$ and $r = 3$ finds nothing, so
-$\chi(\phi_2) \geq 4$; slices do not increase $\chi$
-(Lemma~\ref{lem:projections}), so $\chi(\phi_2) \leq \chi(\phi_1) \leq
-\chi(\phi_0) = \gamma(3,4) = 4$. Hence all three ranks equal $4$, and
+$\chi(\xi_2) \geq 4$; slices do not increase $\chi$
+(Lemma~\ref{lem:projections}), so $\chi(\xi_2) \leq \chi(\xi_1) \leq
+\chi(\xi_0) = \gamma(3,4) = 4$, of which only the upper bound
+$\gamma(3,4) \leq 4$ is used. Hence all three ranks equal $4$, and
 item~4 of Lemma~\ref{lem:slice}, applied twice, says that every
-four-term decomposition of $\phi_0$ restricts along qubit $5$ to an
-optimal decomposition of $\phi_1$ with all four terms visible, and every
-optimal decomposition of $\phi_1$ restricts along qubit $2$ to an
-optimal decomposition of $\phi_2$ with all four terms visible. The
+four-term decomposition of $\xi_0$ restricts along qubit $5$ to an
+optimal decomposition of $\xi_1$ with all four terms visible, and every
+optimal decomposition of $\xi_1$ restricts along qubit $2$ to an
+optimal decomposition of $\xi_2$ with all four terms visible. The
 enumeration of Lemma~\ref{lem:quotient} at $r = 4$ over $\mathcal{S}_3$
-gives the complete list of optimal decompositions of $\phi_2$, $41\,349$ of
-them. Lifting each through all $33^4$ patterns of Lemma~\ref{lem:slice}
-(a term on three qubits has $1 + 4 \times 2^3 = 33$ options) gives the
-complete list of optimal decompositions of $\phi_1$, $11\,520$ of them, and
-lifting each of these through all $65^4$ patterns gives the complete
-list of four-term decompositions of $\phi_0$. Transported back by $S_5
-H_5 H_2$, it consists of $11\,208$ optimal decompositions of $g_2
-\otimes g_3$, forming $483$ orbits under the group $S_3 \times S_4$ of
-qubit permutations of $\psi_{3,4}$, which acts on $g_2 \otimes g_3$ by
+gives the complete list of optimal decompositions of $\xi_2$, $41\,349$
+of them. Lifting each through all $33^4$ patterns of
+Lemma~\ref{lem:slice} (a term on three qubits has $1 + 4 \times 2^3 =
+33$ options) gives the complete list of optimal decompositions of
+$\xi_1$, $11\,520$ of them, and lifting each of these through all $65^4$
+patterns gives the complete list of four-term decompositions of
+$\xi_0$. Transported back by $V^{\dagger}$, it consists of $11\,208$
+optimal decompositions of $g_2 \otimes g_3$, forming $483$ orbits under
+the group $S_3 \times S_4$ of qubit permutations of $\psi_{3,4}$ (the
+symmetric groups, not gates), which acts on $g_2 \otimes g_3$ by
 conjugation with $U_3 \otimes U_4$. Every lifted term is a stabilizer
 state by item~3 of Lemma~\ref{lem:slice}, and every listed decomposition
 is re-verified by an exact solve.
