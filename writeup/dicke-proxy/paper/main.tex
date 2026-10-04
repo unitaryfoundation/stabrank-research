@@ -3962,6 +3962,53 @@ zero because $v \neq 0$.
 \end{enumerate}
 \end{proof}
 
+The complete lists of optimal decompositions used below are produced
+by the following enumeration, the residue method of
+Proposition~\ref{prop:exact} at a general rank.
+
+\begin{lemma}
+\label{lem:quotient}
+Let $\phi$ be a vector on $m$ qubits with $\chi(\phi) = r \geq 2$, let
+$\{u_1, \dots, u_r\}$ be an optimal decomposition of $\phi$, and let $S
+= \{u_1, \dots, u_{r-2}\}$. Then $S \cup \{\phi\}$ is linearly
+independent, and the images of $u_{r-1}$ and $u_r$ in the quotient
+space $\complex^{\F_2^m} / \Span(S \cup \{\phi\})$ are nonzero and
+proportional. Consequently every optimal decomposition of $\phi$ is
+among the sets $S \cup \{u, u'\}$ formed from an $(r-2)$-element subset
+$S$ of $\Stab_m$ with $S \cup \{\phi\}$ independent and two further
+states $u \neq u'$ whose images modulo $\Span(S \cup \{\phi\})$ are
+proportional.
+\end{lemma}
+
+\begin{proof}
+Write $\phi = \sum_j c_j u_j$; the terms are independent and the
+coefficients nonzero, the decomposition being minimal. If $\phi$ were in
+$\Span(S)$ then $\chi(\phi) \leq r - 2$, so $S \cup \{\phi\}$ is
+independent. Let $W = \Span(S \cup \{\phi\})$ and write $\bar{v}$ for
+the image of a vector $v$ modulo $W$. Since $c_{r-1} u_{r-1} + c_r u_r
+= \phi - \sum_{j \leq r-2} c_j u_j$ lies in $W$, the images satisfy
+$c_{r-1} \bar{u}_{r-1} + c_r \bar{u}_r = 0$ and are proportional. If
+$\bar{u}_{r-1} = 0$ then $u_{r-1} \in W$, and as $u_{r-1} \notin
+\Span(S)$ this puts $\phi$ in $\Span(S \cup \{u_{r-1}\})$, so
+$\chi(\phi) \leq r - 1$; hence $\bar{u}_{r-1} \neq 0$, and likewise
+$\bar{u}_r \neq 0$.
+\end{proof}
+
+The enumeration runs over the $(r-2)$-element subsets $S$ of
+$\mathcal{S}_m$ with $S \cup \{\phi\}$ independent, reduces every state
+of $\mathcal{S}_m$ modulo $\Span(S \cup \{\phi\})$, groups the states
+with proportional nonzero images, and solves $\phi = \sum_j c_j u_j$
+exactly over $\Qi$ for every candidate set $S \cup \{u, u'\}$, keeping
+the sets with independent terms and nonzero coefficients. The reductions
+and the grouping are done modulo the prime $p = 10^9 + 9 \equiv 1 \pmod
+4$, with $i$ sent to a square root of $-1$ modulo $p$. The ranks and
+proportionalities modulo $p$ agree with those over $\Qi$: every vector
+involved has Gaussian-integer entries of modulus at most $2\sqrt 2$, so
+by Hadamard's inequality every minor that decides one of them is a
+Gaussian integer of norm below $p$, which vanishes modulo $p$ only if it
+is zero. Hence no candidate is lost, and the exact solve rejects every
+spurious one.
+
 \begin{proof}[Proof of Theorem~\ref{thm:wproduct}, items 2 to 4]
 Item 2. The lower bound, in both its unweighted and weighted forms, is
 item 1 with $k = 2$, and $\ceil{a/2} + \ceil{b/2} \geq \ceil{(a +
@@ -4041,49 +4088,55 @@ $\gamma(4,4) = 4$, a four-term decomposition of $g_3 \otimes g_4$ would
 be one of the $257^4$ lifts of an optimal decomposition of $g_3 \otimes
 g_3$.
 
-The complete list at $(3,4)$, $11\,208$ optimal decompositions of $g_2
-\otimes g_3$ forming $483$ orbits under the qubit permutations $S_3
-\times S_4$, was obtained by two independent enumerations that agree
-exactly as sets of term sets.
+The complete list at $(3,4)$ is obtained from a three-qubit base by
+two all-visible lifts. Number the qubits of $g_2 \otimes g_3$ so that
+$g_2$ occupies qubits $1, 2$ and $g_3$ occupies qubits $3, 4, 5$, and
+let $\phi_0 = H_2 H_5 S_5^{\dagger} (g_2 \otimes g_3)$, a Clifford image
+whose four-term decompositions correspond to those of $g_2 \otimes g_3$.
+Its slice at $0$ along qubit $5$ is $\phi_1 = (H_2 g_2) \otimes w'$ with
+$w' = (1 - i)\ket{00} + \ket{01} + \ket{10}$, the contraction of $g_3$
+with $\bra{0} - i\bra{1}$ on its last qubit, and the slice of $\phi_1$
+at $0$ along qubit $2$ is
+\begin{equation}
+    \label{eq:base34}
+    \phi_2 = \bigl( 2\ket{0} + \ket{1} \bigr) \otimes w' .
+\end{equation}
+The vector $\phi_2$ is not in $\mathcal{S}_3$, and the enumeration of
+Lemma~\ref{lem:quotient} on it at $r = 2$ and $r = 3$ finds nothing, so
+$\chi(\phi_2) \geq 4$; slices do not increase $\chi$
+(Lemma~\ref{lem:projections}), so $\chi(\phi_2) \leq \chi(\phi_1) \leq
+\chi(\phi_0) = \gamma(3,4) = 4$. Hence all three ranks equal $4$, and
+item~4 of Lemma~\ref{lem:slice}, applied twice, says that every
+four-term decomposition of $\phi_0$ restricts along qubit $5$ to an
+optimal decomposition of $\phi_1$ with all four terms visible, and every
+optimal decomposition of $\phi_1$ restricts along qubit $2$ to an
+optimal decomposition of $\phi_2$ with all four terms visible. The
+enumeration of Lemma~\ref{lem:quotient} at $r = 4$ over $\mathcal{S}_3$
+gives the complete list of optimal decompositions of $\phi_2$, $41\,349$ of
+them. Lifting each through all $33^4$ patterns of Lemma~\ref{lem:slice}
+(a term on three qubits has $1 + 4 \times 2^3 = 33$ options) gives the
+complete list of optimal decompositions of $\phi_1$, $11\,520$ of them, and
+lifting each of these through all $65^4$ patterns gives the complete
+list of four-term decompositions of $\phi_0$. Transported back by $S_5
+H_5 H_2$, it consists of $11\,208$ optimal decompositions of $g_2
+\otimes g_3$, forming $483$ orbits under the group $S_3 \times S_4$ of
+qubit permutations of $\psi_{3,4}$, which acts on $g_2 \otimes g_3$ by
+conjugation with $U_3 \otimes U_4$. Every lifted term is a stabilizer
+state by item~3 of Lemma~\ref{lem:slice}, and every listed decomposition
+is re-verified by an exact solve.
 
-The first enumeration slices a four-term decomposition of $g_2 \otimes
-g_3$ along a qubit of the second factor and classifies its restriction
-to $g_2 \otimes g_2$ by the number of visible terms and the rank of
-their span.
-\begin{enumerate}
-\item Three visible terms give one of the two optimal decompositions of
-    item 3.
-\item Four visible terms spanning three dimensions give one of these two
-    with a term repeated, since a scan of $\mathcal{S}_4$ finds no other
-    stabilizer state in the span of either.
-\item Four visible terms spanning four dimensions give a minimal
-    four-term decomposition of $g_2 \otimes g_2$, of which there are
-    $16\,080$, enumerated by the projection search of
-    Proposition~\ref{prop:search} run at rank $4$.
-\end{enumerate}
-In that search the projector that annihilates one term leaves three,
-and when the
-projected target has rank $2$ the three projected terms can still be
-linearly independent; the rank-$3$ search of
-Proposition~\ref{prop:search} applied to the projected target returns
-these, since its proof uses the hypotheses on the target only to make
-the three terms independent and one of them not a basis vector, and no
-projected term is a basis vector, each being an eigenvector of a Pauli
-operator with nonzero $X$-part. Every base is then lifted through all
-patterns of Lemma~\ref{lem:slice}, and no base with a repeated term
-lifts.
-
-The second enumeration is the projection search of
-Proposition~\ref{prop:search} run at rank $4$ directly on $g_2 \otimes
-g_3$, which shares no step with the first beyond the five-qubit
-dictionary and the rank-$3$ enumerator.
+Two earlier enumerations of the same list, one by the projection search
+of Proposition~\ref{prop:search} extended to four terms and one by
+lifting the minimal four-term decompositions of $g_2 \otimes g_2$ along
+a qubit of the second factor, agree with it exactly as sets of term
+sets; neither is part of the proof.
 
 The complete list at $(4,4)$, $39\,453$ optimal decompositions of $g_3
-\otimes g_3$ forming $597$
-orbits under $S_4 \times S_4$, is the lift of the $(3,4)$ list along a
-qubit of the first factor, every solution of the slice equation being a
-decomposition by item~3 of the lemma; and $\psi_{3,3}$ has exactly $2$
-optimal decompositions, by item 3.
+\otimes g_3$ forming $597$ orbits under $S_4 \times S_4$, acting in the
+same way, is the lift of the $(3,4)$ list along a qubit of the first
+factor, every solution of the slice equation being a decomposition by
+item~3 of the lemma; and $\psi_{3,3}$ has exactly $2$ optimal
+decompositions, by item 3.
 
 In every lift the slice equation $\sum_j c_j v_j = b$ was solved over
 all patterns by meeting in the middle: after scaling by the common
@@ -4099,11 +4152,11 @@ $\gamma(3,5) \geq 5$ and $\gamma(4,5) \geq 5$; $\gamma(3,6) \geq
 \gamma(3,5)$ by restriction, and monotonicity in each argument gives
 $\gamma(a,b) \geq 5$ for $a \geq 3$, $b \geq 5$.
 
-The lifts of the second enumeration's list to $g_2 \otimes
-g_4$ and to $g_2 \otimes g_5$ certify $\gamma(3,5) \geq 5$ and
-$\gamma(3,6) \geq 5$ a second time. The lists, the lift records with
-their digests, and the comparison of the two enumerations are stored
-with the project's computational records.
+The lifts of the earlier projection-search list to $g_2 \otimes g_4$
+and to $g_2 \otimes g_5$ certify $\gamma(3,5) \geq 5$ and $\gamma(3,6)
+\geq 5$ a second time. The lists, the lift records with their digests,
+and the comparisons of the enumerations are stored with the project's
+computational records.
 \end{proof}
 
 \section{The exclusion computation for \texorpdfstring{$\dk{7}{2}$}{D(7,2)}}
