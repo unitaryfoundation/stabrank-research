@@ -59,7 +59,9 @@ public stabrank repository, the public site, or any external service.
   lambda(a) = lim gamma(a,b)/b exist and c** = inf lambda(a)/a; gamma(3,6) = 4
   would give c** <= 2/9 and refute c** = 1/4. Pod chain for gamma(3,5),
   gamma(3,6) ready (proofs/gamma_3b_data/pod_chain.sh, 20 to 80 CPU-hours).
-- Paper: paper/main.tex, 47 pages (65 before the cut of 2026-10-03 to the
+- Paper: paper/main.tex, 39 pages after the cut of 2026-10-04 to six core
+  statements (paper/CHANGES_core_cut_2026-10-04.md); 47 after the cut of
+  2026-10-03, 65 before (the cut of 2026-10-03 was to the
   statements the abstract depends on), 7 TODOs (literature check, Labib's
   W-proof merge, rank-5 decision, Labib's input on two copies of W, the
   rank-5 cost estimates, the supplement). Moved to the supplement, which is
