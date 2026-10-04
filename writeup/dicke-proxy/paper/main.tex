@@ -1540,7 +1540,9 @@ where $T_a = \op{diag}(1, \omega)$ acts on $a$. The resource $S^{\dagger}
 \end{lemma}
 
 \begin{proof}
-Write $\psi = \sum_x \psi(x) \ket{x}$ and let $x_a$ be the bit on $a$.
+This is the state-injection gadget for the $T$ gate with the
+measurement outcome postselected~\cite{bravyi2016trading}. Write $\psi
+= \sum_x \psi(x) \ket{x}$ and let $x_a$ be the bit on $a$.
 Then $\op{CNOT}(\ket{x} \otimes \ket{t}) = \ket{x}\ket{t \oplus x_a}$,
 and $\bra{0}$ on the target keeps the terms with $t = x_a$, whose
 coefficient is $\omega^{x_a}$. Since $S^{\dagger}\ket{T} = \ket{0} +
@@ -1578,48 +1580,15 @@ three-qubit vector $\psi$, where $\op{Toffoli}$ flips $c$ when $a = b =
 \end{lemma}
 
 \begin{proof}
-Let $g$ be the first resource qubit, so that the input is
-\begin{equation}
-    \sum_{a,b,c,t} \psi(a,b,c)\, \omega^{t} \ket{a,b,c}\ket{t}_g .
-\end{equation}
-Apply
-$\op{CNOT}(a,g)$, $\op{CNOT}(b,g)$, $\op{CNOT}(g,a)$, $\op{CNOT}(g,b)$,
-in that order, with the first argument the control. Afterwards $g$
-holds $u = t \oplus a \oplus b$, $a$ holds $t \oplus b$, and $b$ holds
-$t \oplus a$. Apply $T^{\dagger}$ to $a$, $T^{\dagger}$ to $b$, and
-$T$ to $g$, each by Lemma~\ref{lem:inject} on one of the remaining
-three resource qubits; the phase acquired is
-\begin{equation*}
-    \omega^{-(t \oplus b) - (t \oplus a) + (t \oplus a \oplus b)}.
-\end{equation*}
-Apply $\op{CNOT}(g,a)$ and $\op{CNOT}(g,b)$, which restore $a$ and $b$.
-
-Using the integer identities
-\begin{equation*}
-    x \oplus y = x + y - 2xy,
-    \qquad
-    x \oplus y \oplus z = x + y + z - 2(xy + yz + xz) + 4xyz
-\end{equation*}
-on bits, the total exponent of $\omega$, including the resource's own
-$t$, is
-\begin{equation}
-    t - (t \oplus b) - (t \oplus a) + (t \oplus a \oplus b)
-    = -2ab + 4abt .
-\end{equation}
-So the state is
-\begin{equation*}
-    \sum \psi(a,b,c)\, i^{-ab} \ket{a,b,c} \otimes \sum_t (-1)^{abt}
-    \ket{t \oplus a \oplus b}_g .
-\end{equation*}
-If $ab = 1$ then $a = b = 1$ and $u = t$; if $ab = 0$ the sign is $1$.
-In both cases the $g$ factor is $\ket{0} + (-1)^{ab}\ket{1}$, which $H$
-maps to $\sqrt{2}\ket{ab}$, and $S$ on $g$ then contributes $i^{ab}$,
-canceling $i^{-ab}$.
-
-Apply $\op{CNOT}(g,c)$, which sends $c$ to $c \oplus ab$, and finally
-the projector $(\I + X)/2$ on $g$, which by Lemma~\ref{lem:erase} leaves
-$(\op{Toffoli}\,\psi) \otimes \ket{+}$ up to a nonzero scalar. The three
-injection ancillas end in $\ket{0}$.
+The map is the four-$T$ Toffoli construction of~\cite{jones2013low} in
+the form of the temporary logical AND of~\cite{gidney2018halving}: the
+product $ab$ is computed into the resource qubit $g$ by CNOT gates and
+three $T$ gates injected by Lemma~\ref{lem:inject}, with $H$ and $S$ on
+$g$, then copied onto $c$ by $\op{CNOT}(g, c)$, and $g$ is erased by
+Lemma~\ref{lem:erase}; the measurement outcomes that would call for a
+Clifford correction in~\cite{jones2013low, gidney2018halving} are
+postselected away, so no correction appears. The identity, with its
+scalar, is machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{lemma}
@@ -1632,43 +1601,25 @@ digits of the Hamming weight $\abs{x}$ of the data, the remaining fresh
 wires holding arbitrary functions of $x$.
 \end{lemma}
 
-The adder chain is the one used in~\cite{boyar2008tight} to compute the
-Hamming weight with $n - h(n)$ multiplications over $\F_2$; here each
-AND gate is a Toffoli gate.
-
 \begin{proof}
-Copy $x$ into $n$ fresh wires by CNOTs. Maintain bags $B_j$ of wires
-whose value currently carries weight $2^j$, with the invariant
-\begin{equation*}
-    \sum_j 2^j \sum_{w \in B_j} w = \abs{x};
-\end{equation*}
-initially $B_0$ holds the $n$ copies.
-
-A full adder on wires $a, b, c \in B_j$ and a fresh wire $d$ applies
-$\op{CNOT}(c,a)$, $\op{CNOT}(c,b)$, $\op{Toffoli}(a,b;d)$,
-$\op{CNOT}(c,d)$, $\op{CNOT}(a,c)$, $\op{CNOT}(b,c)$, leaving
-\begin{equation*}
-    (a \oplus c,\ b \oplus c,\ a \oplus b \oplus c,\ \op{MAJ}(a,b,c))
-\end{equation*}
-on $(a,b,c,d)$, as one checks on the eight input triples; $c$ stays in
-$B_j$, $d$ joins $B_{j+1}$, and $a, b$ become garbage. A half adder on
-$a, b \in B_j$ and fresh $d$ applies $\op{Toffoli}(a,b;d)$,
-$\op{CNOT}(a,b)$, leaving $(a,\ a \oplus b,\ ab)$; $b$ stays, $d$ joins
-$B_{j+1}$, $a$ is garbage.
-
-Process $j = 0, 1, \dots$ in order: at level $j$ apply full adders while
-$\abs{B_j} \geq 3$, then a half adder if $\abs{B_j} = 2$; the surviving
-wire of $B_j$ is the digit $2^j$. If $m_j = \abs{B_j}$ when level $j$
-starts, then level $j$ sends $\lfloor m_j/2 \rfloor$ carries up, so $m_j
-= \lfloor n / 2^j \rfloor$, the levels with $m_j \geq 1$ are $j < \ell$,
-and a half adder occurs at level $j$ exactly when the $j$-th binary
-digit of $n$ is $0$.
-
-A full adder lowers the number of wires held in the bags by one and a
-half adder leaves it unchanged; that number goes from $n$ to $\ell$, so
-there are $n - \ell$ full adders and $\ell - h(n)$ half adders, and $n -
-h(n)$ Toffolis in all. The invariant identifies the surviving wires as
-the digits of $\abs{x}$, and $\abs{x} \leq n < 2^{\ell}$.
+The multiplicative complexity of the Hamming weight over $\F_2$ is $n -
+h(n)$, attained by a carry-save chain of adders~\cite{boyar2008tight},
+and the circuit here is that chain with each AND gate a Toffoli gate.
+Copy $x$ into $n$ fresh wires by CNOT gates and keep bags $B_j$ of
+wires whose values carry weight $2^j$, with $\sum_j 2^j \sum_{w \in
+B_j} w = \abs{x}$. A full adder on three wires of $B_j$ and a fresh
+wire $d$, by CNOT gates and one $\op{Toffoli}$ onto $d$, leaves the
+parity of the three in one of them, which stays in $B_j$, and their
+majority in $d$, which joins $B_{j+1}$; a half adder on two wires does
+the same with one $\op{Toffoli}$. At level $j$ apply full adders while
+$\abs{B_j} \geq 3$ and a half adder if $\abs{B_j} = 2$; the surviving
+wire of $B_j$ is the digit $2^j$, and $\abs{B_j} = \floor{n / 2^j}$
+when level $j$ starts. A full adder lowers the number of wires in the
+bags by one and a half adder leaves it unchanged, that number goes from
+$n$ to $\ell$, and a half adder occurs at level $j$ exactly when the
+$j$-th binary digit of $n$ is $0$, so there are $n - \ell$ full adders,
+$\ell - h(n)$ half adders, and $n - h(n)$ Toffoli gates. The circuit
+and its invariant are machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:transfer}]
@@ -1755,22 +1706,15 @@ stabilizer state.
 
 \begin{proof}
 The operators commute because $X$ and $Z$ anticommute on each of an even
-number of qubits. Expanding,
-\begin{equation*}
-    \psi^{\otimes 6} = \sum_{j=0}^{6} a^{6-j} b^{j} \delta_{6,j}.
-\end{equation*}
-Since $Z^{\otimes 6} \delta_{6,j} = (-1)^j \delta_{6,j}$, the projector
-$(\I - Z^{\otimes 6})/2$ keeps the odd layers, giving
-\begin{equation*}
-    a^5 b\, \delta_{6,1} + a^3 b^3\, \delta_{6,3} + a b^5\, \delta_{6,5}.
-\end{equation*}
-Since $X^{\otimes 6}$ complements every string,
-$X^{\otimes 6} \delta_{6,j} = \delta_{6,6-j}$, so $(\I - X^{\otimes
-6})/2$ annihilates $\delta_{6,3}$, sends $\delta_{6,1}$ to $(\delta_{6,1}
-- \delta_{6,5})/2$, and sends $\delta_{6,5}$ to the negative of that.
-Collecting terms gives $(a^5 b - a b^5)(\delta_{6,1} - \delta_{6,5})/2$.
-The vector $\delta_{6,1} - \delta_{6,5}$ is nonzero, so the last claim
-is the characterization of $f(a, b) = 0$.
+number of qubits. Within $\Sym_6$ their joint $(-1, -1)$ eigenspace is
+spanned by $\delta_{6,1} - \delta_{6,5}$, and the overlap of
+$\psi^{\otimes 6} = \sum_j a^{6-j} b^j \delta_{6,j}$ with it is
+computed in~\cite{rizzo2026universal}: $(\I - Z^{\otimes 6})/2$ keeps
+the odd layers, and $(\I - X^{\otimes 6})/2$ annihilates $\delta_{6,3}$
+and sends $\delta_{6,1}$ and $\delta_{6,5}$ to $\pm(\delta_{6,1} -
+\delta_{6,5})/2$, leaving $(a^5 b - a b^5)(\delta_{6,1} -
+\delta_{6,5})/2$. The last claim is the characterization of $f(a, b) =
+0$.
 \end{proof}
 
 \begin{lemma}
@@ -1784,35 +1728,15 @@ the three remaining qubits. Then $\Theta(\delta_{6,1} - \delta_{6,5}) =
 \end{lemma}
 
 \begin{proof}
-The strings of weight $1$ with $x_1 = x_2 = 0$ are $e_3, \dots, e_6$,
-and no string of weight $5$ has $x_1 = x_2 = 0$; so the double
-restriction sends $\delta_{6,1} - \delta_{6,5}$ to
-\begin{equation*}
-    \wst{4} = \ket{1000} + \ket{0100} + \ket{0010} + \ket{0001}.
-\end{equation*}
-By Lemma~\ref{lem:erase}, applying $(\I + X)/2$ to the first qubit of a
-vector $\sum_x \phi(x) \ket{o(x)} \otimes \ket{g(x)}$ leaves
-\begin{equation*}
-    \Bigl( \sum_x \phi(x) \ket{o(x)} \Bigr) \otimes
-    \frac{\ket{0} + \ket{1}}{2} .
-\end{equation*}
-On $\wst{4}$ this gives
-\begin{equation*}
-    \upsilon_3 = \ket{000} + \ket{100} + \ket{010} + \ket{001}
-\end{equation*}
-on the last three qubits, and the dropped factor is a fixed stabilizer
-state, which does not change $\chi$ (Appendix~\ref{app:conventions}).
-
-Then $\op{CNOT}(1, 2)$ sends $\ket{100}$ to $\ket{110}$ and fixes the
-other three terms, and $\op{CNOT}(1, 3)$ sends $\ket{110}$ to
-$\ket{111}$. Finally $H_1$, with $\sqrt 2\, H\ket{0} = \ket{0} +
-\ket{1}$ and $\sqrt 2\, H\ket{1} = \ket{0} - \ket{1}$, sends
-\begin{equation*}
-    \ket{000} + \ket{111} + \ket{010} + \ket{001}
-    \quad\text{to}\quad
-    \frac{1}{\sqrt 2} \Bigl( \sum_x \ket{x} - 2\ket{111} \Bigr)
-    = \frac{\ccz}{\sqrt 2}.
-\end{equation*}
+This is the second stage of the six-copy protocol
+of~\cite{rizzo2026universal}, with the outcomes $00$ on qubits $1, 2$
+and $+1$ on qubit $3$ kept: the restriction gives $\wst{4}$, since the
+weight-one strings with $x_1 = x_2 = 0$ are $e_3, \dots, e_6$ and no
+weight-five string qualifies; the $X$-projection gives $\ket{000} +
+\ket{100} + \ket{010} + \ket{001}$ by Lemma~\ref{lem:erase}, the
+dropped factor being a stabilizer state; and $\op{CNOT}(1, 2)$,
+$\op{CNOT}(1, 3)$, $H_1$ send this vector to $(\sum_x \ket{x} -
+2\ket{111})/\sqrt 2 = \ccz/\sqrt 2$.
 \end{proof}
 
 Composing the two lemmas, the postselected map $\Xi = \Theta \circ (\I -
@@ -1828,68 +1752,6 @@ then $Z_1 = Z_2 = +1$, then $X_3 = +1$. The other accepted patterns give
 $\ccz$ up to a Pauli operator, which is why the protocol needs a
 correction to be deterministic on its accepted set; for a rank
 inequality one branch suffices and no correction is used.
-
-\begin{lemma}
-\label{lem:and}
-On three qubits $a, b, g$ let $V$ be the unitary that applies, in this
-order, $\op{CNOT}(a, g)$, $\op{CNOT}(b, g)$, $T_g$, $\op{CNOT}(b, g)$,
-$\op{CNOT}(a, g)$, $\op{CNOT}(g, a)$, $\op{CNOT}(g, b)$, $H_g$, and
-$S_g$. Then
-\begin{equation}
-    \label{eq:and}
-    V \bigl( S^{\dagger} T \otimes S^{\dagger} T \otimes T \bigr)
-    = \sqrt 2 \sum_{\alpha, \beta \in \F_2} \ket{\alpha, \beta,
-    \alpha\beta}
-    = H_g\, \ccz ,
-\end{equation}
-with $\ccz$ on the qubits $a, b, g$ in this order.
-\end{lemma}
-
-\begin{proof}
-Since $S^{\dagger} T = \ket{0} + \omega^{-1} \ket{1}$, the input is
-$\sum_{v, w, u} \omega^{u - v - w} \ket{v, w, u}$ with $v, w, u$ the bits
-on $a, b, g$. After $\op{CNOT}(a, g)$ and $\op{CNOT}(b, g)$ the qubit
-$g$ holds $u \oplus v \oplus w$, the gate $T_g$ multiplies the amplitude
-by $\omega^{u \oplus v \oplus w}$, and the next two gates restore $g$ to
-$u$. Then $\op{CNOT}(g, a)$ and $\op{CNOT}(g, b)$ replace $v$ by $\alpha
-= v \oplus u$ and $w$ by $\beta = w \oplus u$. In the new labels $v =
-u \oplus \alpha$ and $w = u \oplus \beta$, so the exponent of $\omega$
-is
-\begin{equation}
-    u - (u \oplus \alpha) - (u \oplus \beta) + (u \oplus \alpha \oplus
-    \beta) = -2\alpha\beta + 4\alpha\beta u,
-\end{equation}
-by the integer identities $x \oplus y = x + y - 2xy$ and $x \oplus y
-\oplus z = x + y + z - 2(xy + yz + xz) + 4xyz$ on bits.
-
-The state is thus
-\begin{equation*}
-    \sum_{\alpha, \beta} i^{-\alpha\beta} \ket{\alpha, \beta} \otimes
-    \sum_u (-1)^{\alpha\beta u} \ket{u}.
-\end{equation*}
-If $\alpha\beta = 0$ the factor on $g$ is $\ket{0} + \ket{1}$, which $H$
-maps to $\sqrt 2\, \ket{0}$ and $S$ fixes. If $\alpha\beta = 1$ the
-factor is $i^{-1}(\ket{0} - \ket{1})$, which $H$ maps to $\sqrt 2\,
-i^{-1} \ket{1}$ and $S$ to $\sqrt 2\, \ket{1}$. In both cases the result
-is $\sqrt 2\, \ket{\alpha, \beta, \alpha\beta}$.
-
-For the last equality,
-\begin{equation*}
-    H_g \ccz
-    = \sum_{\alpha, \beta} \ket{\alpha, \beta} \otimes H(\ket{0} +
-    (-1)^{\alpha\beta} \ket{1})
-    = \sqrt 2 \sum_{\alpha, \beta} \ket{\alpha, \beta, \alpha\beta}.
-\end{equation*}
-\end{proof}
-
-The circuit $V$ is the four-$T$ AND computation
-of~\cite{gidney2018halving}, equivalently the postselected Toffoli of
-Lemma~\ref{lem:toffoli} with three of its four $T$ gates moved onto the
-input states; the exponent computation is the one of that lemma. Read
-backwards, it is the conversion of a CCZ state into three magic states
-with Clifford gates and one $T$ gate described
-in~\cite{gidney2019efficient}, the $T$ gate being powered by a fourth
-magic state that is returned at the end.
 
 \begin{lemma}
 \label{lem:round}
@@ -1908,20 +1770,15 @@ with no scalar, the qubit $c$ having been deleted.
 \end{lemma}
 
 \begin{proof}
-After $S^{\dagger}_c$ the catalyst is $S^{\dagger} T$, and after $H_g$
-the register $a, b, g$ holds $H_g \ccz = V(S^{\dagger} T \otimes
-S^{\dagger} T \otimes T)$ by Lemma~\ref{lem:and}.
-
-The gates $S^{\dagger}_g$, $H_g$, $\op{CNOT}(g, b)$, $\op{CNOT}(g, a)$,
-$\op{CNOT}(a, g)$, $\op{CNOT}(b, g)$ are the inverses of the last six
-gates of $V$ in reverse order. The next gate of $V^{\dagger}$ is
-$T_g^{\dagger}$; by Lemma~\ref{lem:inject}, applying $\op{CNOT}(g, c)$
-with $c$ in the state $S^{\dagger} T$ and restricting $c$ to $0$ applies
-exactly $T_g^{\dagger}$ to the remaining register, with no scalar. The
-gates $\op{CNOT}(b, g)$ and $\op{CNOT}(a, g)$ complete $V^{\dagger}$, so
-the register now holds $S^{\dagger} T \otimes S^{\dagger} T \otimes T$,
-and $S_a$, $S_b$ turn the first two factors into $T$. Every step is a
-Clifford unitary or a restriction.
+The gate sequence is a postselected form of the circuit
+of~\cite{gidney2019efficient} that converts a CCZ state into three
+magic states with Clifford gates and a single $T$ gate, read with that
+gate powered by the catalyst: by Lemma~\ref{lem:inject}, the gate
+$\op{CNOT}(g, c)$ with $c$ in the state $S^\dagger T$ followed by the
+restriction of $c$ to $0$ applies $T^\dagger_g$ exactly and with no
+scalar, and every other step is a Clifford unitary.
+Equation~\eqref{eq:round} is machine-checked
+(Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{theorem}
@@ -1990,39 +1847,17 @@ a CCZ state per magic state under catalysis, and the factor $2$ in
 Equation~\eqref{eq:converse-chain} is the rank of the one catalyst $T$
 that the conversion never consumes.
 
-The vector through which every block $\psi^{\otimes 6}$ passes is
-\begin{equation*}
-    \delta_{6,1} - \delta_{6,5} = \wst{6} - X^{\otimes 6} \wst{6},
-\end{equation*}
-a difference of two Dicke indicators, and Lemma~\ref{lem:sector} gives
-$\chi(\wst{6} - X^{\otimes 6} \wst{6}) \leq \chi(\psi^{\otimes 6})$ for
-every non-stabilizer $\psi$. It is shown in~\cite{rizzo2026universal}
-that this is the only vector of the six-qubit symmetric subspace
-orthogonal to all six $s^{\otimes 6}$ with $s$ a single-qubit stabilizer
-state, and the present proof does not use that uniqueness.
-
-From~\cite{rizzo2026universal} the proof takes the identification of the
-$X^{\otimes 6} = Z^{\otimes 6} = -1$ sector of $\psi^{\otimes 6}$ and
-the two further measurements and the Clifford unitary that turn it into
-a CCZ state, which Lemmas~\ref{lem:sector} and~\ref{lem:toccz} recompute
-in full; its optimality statements (fewer than six copies cannot produce
-a fixed non-stabilizer state, six copies cannot produce two CCZ states,
-the acceptance probability is optimal) are not used.
-
-From~\cite{gidney2019efficient} it takes the catalytic principle and the
-rewriting of the four-$T$ AND computation into a three-input, one-$T$
-circuit, which Lemma~\ref{lem:and} derives directly. That an exact
-conversion of finitely many CCZ states into magic states is impossible
-without a catalyst is asserted in~\cite{rizzo2026universal} with a
-reference to~\cite{beverland2020lower}; it is not used, and it explains
-only why the factor $2$ in Equation~\eqref{eq:converse-chain} is
-present.
-
-Every identity of Lemmas~\ref{lem:sector} to~\ref{lem:round}, the composed
-map in Equation~\eqref{eq:Xipsi} with its exact scalar at five test points and its
-vanishing at the six stabilizer states, and the two- and three-round
-compositions of Lemma~\ref{lem:round} have also been checked in exact
-arithmetic over $\mathbb{Q}(\omega)$, with the scalars tracked exactly.
+The optimality statements of~\cite{rizzo2026universal} (fewer than six
+copies cannot produce a fixed non-stabilizer state, six copies cannot
+produce two CCZ states, the acceptance probability is optimal) and the
+impossibility of an exact uncatalyzed conversion of finitely many CCZ
+states into magic states, asserted there with reference
+to~\cite{beverland2020lower}, are not used; the latter explains only
+why the factor $2$ in Equation~\eqref{eq:converse-chain} is present.
+The identities of Lemmas~\ref{lem:sector} to~\ref{lem:round}, the map
+in Equation~\eqref{eq:Xipsi} with its scalar, and the two- and
+three-round compositions of Lemma~\ref{lem:round} have also been
+checked in exact arithmetic over $\mathbb{Q}(\omega)$.
 
 \subsection{Transfer for states on any fixed number of qubits}
 
@@ -2198,32 +2033,16 @@ with $0 < \abs{\braket{\psi}{P\psi}} < 1$.
 \end{lemma}
 
 \begin{proof}
-Let $\psi$ be a stabilizer state and $G$ the abelian group of $2^n$
-Pauli operators fixing it. Each $g \in G$ has $g^2 \psi = \psi$ with
-$g^2$ a scalar, so $g^2 = \I$ and $g = \pm P$ for a string $P$, and
-$\braket{\psi}{P\psi} = \pm 1$ for these $2^n$ distinct strings. Every
-other string anticommutes with some $g \in G$, since the Pauli operators
-commuting with all of $G$ are its elements up to phase (proof of
-Lemma~\ref{lem:projections}), and then $\braket{\psi}{P\psi} =
-\braket{g\psi}{P g\psi} = -\braket{\psi}{P\psi} = 0$.
-
-Conversely suppose every expectation lies in $\{-1, 0, 1\}$. Then
-\begin{equation*}
-    \ketbra{\psi}{\psi} = 2^{-n} \sum_P \braket{\psi}{P\psi} P,
-\end{equation*}
-and the trace of its square gives $1 = 2^{-n} \sum_P
-\braket{\psi}{P\psi}^2$, so exactly $2^n$ strings have
-$\braket{\psi}{P\psi} = \epsilon_P = \pm 1$, and for each of them
-equality in the Cauchy--Schwarz inequality gives $P\psi = \epsilon_P
-\psi$.
-
-Let $G$ be the set of these $2^n$ operators $\epsilon_P P$. For
-$g_1, g_2 \in G$, $g_1 g_2 \psi = \psi = g_2 g_1 \psi$ and $g_1 g_2 =
-\pm g_2 g_1$, so they commute; $g_1 g_2$ is $\pm$ a string $P_3$ with
-$P_3 \psi = \pm\psi$, hence $g_1 g_2 \in G$. So $G$ is an abelian group
-of $2^n$ Pauli operators fixing $\psi$, and $\psi$ is a stabilizer
-state. The last claim holds because all expectations have modulus at
-most $1$ and $\braket{\psi}{\I\psi} = 1$.
+This is the characterization of stabilizer states by their Pauli
+spectrum in~\cite{gross2021schur}: the characteristic distribution $P
+\mapsto 2^{-n} \braket{\psi}{P\psi}^2$ is a probability distribution on
+$\Paulis_n$ bounded by $2^{-n}$, and $\psi$ is a stabilizer state if and
+only if it is an eigenvector of every $P$ in the support of that
+distribution. Since $\abs{\braket{\psi}{P\psi}} = 1$ exactly when
+$P\psi = \pm\psi$, the condition that every expectation lies in $\{-1,
+0, 1\}$ says that the support has exactly $2^n$ elements and $\psi$ is
+an eigenvector of each. The last claim holds because all expectations
+have modulus at most $1$ and $\braket{\psi}{\I\psi} = 1$.
 \end{proof}
 
 \begin{lemma}
@@ -2359,24 +2178,12 @@ and $c_v \geq c_T/3$. For $d = 1$ the map $\Pi$ is the identity, which
 gives the single-qubit forms.
 \end{proof}
 
-If the support of $\psi$ lies in an affine subspace of $\F_2^d$ of
-dimension $d' < d$, a product of $X$ and CNOT gates maps it onto
-$\F_2^{d'} \times \{0^{d-d'}\}$, so $C\psi = \psi' \otimes
-\ket{0^{d-d'}}$ and $c_\psi = c_{\psi'} \leq 4(2^{d'} - 1) c_T$.
-
-The Pauli test is the characterization of stabilizer states by their
-Pauli spectrum~\cite{gross2021schur}, and the transitivity lemma is the
-transitivity of the Clifford group on the nonidentity Pauli
-strings~\cite{dehaene2003clifford}; both are proved here for
-completeness.
-
-Every identity above was also checked numerically: the
-expansion and the count at $d \leq 3$, the injectivity of
-Lemma~\ref{lem:parity} at $d \leq 5$, the counting circuit as a
-classical reversible circuit on every input with the Toffoli count $(2^d
-- 1)(m - h(m))$ at $d \leq 3$, Equation~\eqref{eq:design} at $n \leq 2$
-and Equation~\eqref{eq:moments} at $n \leq 3$, and Lemma~\ref{lem:reduction} on
-random states and on the CCZ state.
+The identities above were also checked numerically: the expansion and
+the count at $d \leq 3$, the injectivity of Lemma~\ref{lem:parity} at
+$d \leq 5$, the counting circuit on every input with the Toffoli count
+$(2^d - 1)(m - h(m))$ at $d \leq 3$, Equation~\eqref{eq:design} at $n
+\leq 2$, Equation~\eqref{eq:moments} at $n \leq 3$, and
+Lemma~\ref{lem:reduction} on random states and on the CCZ state.
 
 \subsection{The equivalence theorem}
 
