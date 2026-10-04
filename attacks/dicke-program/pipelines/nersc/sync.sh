@@ -30,7 +30,7 @@ rsync -az --delete -e ssh \
 # the pipeline directory, without deletion: files generated on Perlmutter (census unit files, lists parts,
 # partitions, records) stay; results/ is pulled back separately (nersc/pull.sh)
 rsync -az -e ssh --exclude __pycache__ --exclude lean --exclude paper --exclude 'data/dict_qubit_5.npz' \
-  --exclude 'results/' --exclude 'data/census5_D72_5_*' --exclude 'data/lists5_parts' \
+  --exclude 'results/' --exclude 'data/census5_D72_5_*' --exclude 'data/lists5_parts' --exclude 'data/lists5_D72.json' \
   "$PIPE/" "$NERSC:$DEST/research/private_dicke/"
 echo "SYNC_DONE $(date -u +%FT%TZ) research $RH worktree $WH"
 if [ "${1:-}" = "--build" ]; then

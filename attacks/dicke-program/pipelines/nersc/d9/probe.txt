@@ -1,4 +1,4 @@
-# worker tag args
+# worker tag target ranks args
 1 d92r8 D(9,2) 8 --strategy anneal --iters 3000 --cooling 0.99
 2 d92r8 D(9,2) 8 --strategy anneal --iters 3000 --cooling 0.99
 3 d92r8 D(9,2) 8 --strategy anneal --iters 3000 --cooling 0.99

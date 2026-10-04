@@ -400,7 +400,7 @@ def verify_record(path):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("cmd", choices=["build", "verify", "from-hit"])
+    ap.add_argument("cmd", choices=["build", "verify", "from-hit", "d105-from-w1w9"])
     ap.add_argument("files", nargs="*")
     ap.add_argument("--out", default=DEFAULT_OUT)
     ap.add_argument("--notes", default="")
@@ -434,7 +434,33 @@ def main():
                               {"search": {k: hit[k] for k in ("strategy", "settings", "seed",
                                                               "residual", "when") if k in hit}})
             name = spec.replace("(", "").replace(")", "").replace(",", "-")
-            write_record(rec, a.out, f"D{name}-upper-{rec['rank']}.json")
+            write_record(rec, a.out, f"{name}-upper-{rec['rank']}.json")
+        return 0
+
+    if a.cmd == "d105-from-w1w9":
+        # D(10,5) = (u_{10,1} - i v_{10,1})/2 - (delta_{10,1} + delta_{10,9}), with the
+        # 20-point vector taken from a verified rank-4 search hit on the target
+        # G(10:0,...,9,123456789,...,012345678)
+        hit = json.load(open(a.files[0]))
+        assert hit["n"] == 10 and hit["rank"] == 4
+        vecs = []
+        for t in hit["terms"]:
+            re, im = term_int_vector(t, 10)
+            vecs.append(re.astype(complex) + 1j * im.astype(complex))
+        terms = [u_par(10, 1), v_par(10, 1)] + vecs
+        notes = ("chi(D(10,5)) <= 6: (u_{10,1} - i v_{10,1})/2 is the indicator of the weights "
+                 "congruent to 1 mod 4, that is delta_{10,1} + delta_{10,5} + delta_{10,9}, and "
+                 "the 20-point vector delta_{10,1} + delta_{10,9} has stabilizer rank 4 "
+                 "(chi(W_10) = 5): the four terms are a verified hit of the annealing search on "
+                 f"that vector (seed {hit['seed']}, strategy {hit['strategy']}, settings "
+                 f"{json.dumps(hit['settings'], sort_keys=True)}); every one of ten probe seeds "
+                 "found such a decomposition. The product form sum_j b^(j) (x) g_8 has five terms.")
+        rec = make_record("D(10,5)", terms, notes,
+                          "construction (parity terms) plus search (witness_search.py) for the "
+                          "20-point remainder, verified exactly",
+                          {"search": {k: hit[k] for k in ("strategy", "settings", "seed",
+                                                          "residual", "when") if k in hit}})
+        write_record(rec, a.out, "D10-5-upper-6.json")
         return 0
 
     only = set(a.only.split(";")) if a.only else None

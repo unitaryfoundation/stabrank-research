@@ -7,10 +7,12 @@
 #SBATCH --exclusive
 #SBATCH -o /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/logs/d9/%x-%j.out
 # Witness search (upper bounds) on the nine- and ten-qubit Dicke states, one
-# full Perlmutter CPU node: one witness_search.py worker per line of LIST
-# (format: "worker tag args", 128 lines for 128 cores), each a single-chain
-# annealer at OMP_NUM_THREADS=1 with seeds disjoint by worker
-# (seed0 = 1 + 10^6 worker + SEEDBASE), stopping after BUDGET seconds.
+# full Perlmutter CPU node: one worker per line of LIST (format
+# "worker tag target ranks args", 128 lines for 128 cores; ranks is a
+# descending comma list, wit_chain.sh moves a worker down one rank after a
+# verified hit), each a single-chain annealer at OMP_NUM_THREADS=1 with seeds
+# disjoint by worker (seed0 = 1 + 10^6 worker + SEEDBASE), stopping after
+# BUDGET seconds from the job start.
 # Run records go to out/d9/search/runs_<tag>.jsonl, verified hits to
 # out/d9/search/hits/, best bases to out/d9/search/best/, worker logs to
 # logs/d9/workers/<jobid>/.
@@ -34,10 +36,12 @@ echo "$(date -u +%FT%TZ) job $SLURM_JOB_ID $SLURM_JOB_NAME start: list $(basenam
 N=0
 # process substitution, not a pipeline: the workers must be children of this
 # shell so that `wait` below waits for them
-while read -r w tag args; do
+DEADLINE=$((T0 + BUDGET))
+export PD
+while read -r w tag target ranks args; do
   seed0=$((1 + 1000000 * w + SEEDBASE))
   # shellcheck disable=SC2086
-  python -u $PD/witness_search.py $args --tag "$tag" --seed0 $seed0 --budget "$BUDGET" \
+  bash $PD/nersc/wit_chain.sh $DEADLINE "$target" "$ranks" $args --tag "$tag" --seed0 $seed0 \
       --out $OUT --worker "$w" > $LOGS/w$w.log 2>&1 &
   N=$((N + 1))
 done < <(grep -v '^#' "$LIST" | awk 'NF')
