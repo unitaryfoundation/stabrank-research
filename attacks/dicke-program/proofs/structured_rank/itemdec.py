@@ -41,7 +41,7 @@ skipping needs the coverage certificate of itemdiag.py, whose complement decompo
 back; the sub-items of each representative are reduced by the stabilizer of its projection in
 S_a x S_b unless --no-subsym); planted NAME K SEED [COUNT].
 """
-import sys, os, time, json, itertools, math
+import sys, os, time, json, itertools, math, hashlib
 import numpy as np
 import sr
 import g3b
@@ -594,14 +594,28 @@ def _phase0_task(r):
 
 
 def _phase1_task(args):
-    """Sub-item kk of the rank-4 enumeration of v (the base list rho' = 4 of representative r)."""
+    """Sub-item kk of the rank-4 enumeration of v (the base list rho' = 4 of representative r):
+    the list found at kk and its images at the other sub-items of the orbit of kk under the
+    stabilizer of v, as compact rows written to parts/rep_<r>/sub_<kk>.npz (the parent only
+    records the file)."""
     r, kk = args
     n = _CTX["n"]
-    info = _CTX["reps"][r]
-    v = info["v"]
+    aa, bb = _CTX["ab"]
+    v = _CTX["reps"][r]["v"]
     lower = S.alldec(v, 3, n)                  # cached in the forked parent's memo when present
     kidx, decs, inf, secs = item_task((v, 4, n, kk, lower, "", _SUBSKIP))
-    return r, kk, decs, inf, secs
+    t1 = time.time()
+    parts = [compact_rows(decs, n)]
+    for kk2, idx in _CTX["suborb"][r][kk]:
+        if idx is not None and kk2 != kk and decs:
+            img = [(den, [gint(fullsym.act_fast(t, idx, aa, bb)) for t in T]) for den, T in decs]
+            parts.append(compact_rows(img, n))
+    rows = unique_rows(*concat_rows(parts))
+    fn = os.path.join(_CTX["partsdir"], f"rep_{r}", f"sub_{kk}.npz")
+    np.savez_compressed(fn + ".tmp.npz", idx=rows[0], cre=rows[1], cim=rows[2], den=rows[3])
+    os.replace(fn + ".tmp.npz", fn)
+    inf = dict(inf, seconds=round(secs, 1), map_seconds=round(time.time() - t1, 1), found=len(decs), rows=int(len(rows[0])))
+    return r, kk, inf, fn
 
 
 def _phase2_task(args):
@@ -617,7 +631,10 @@ def _phase2_task(args):
     col = Collector(Phi, n)
     t0 = time.time()
     if kind == "enum":
-        den0, T0 = info["bases"][x][y]
+        if x == 4:
+            den0, T0 = expand_rows(*info["bases4"], n, which=[y])[0]
+        else:
+            den0, T0 = info["bases"][x][y]
         U0 = [S.ray_coeff(T)[0] for T in T0]
         rho_p = len(U0)
         for nE in range(0, k - 1 - rho_p + 1):
@@ -715,6 +732,88 @@ def coverage_record(label, k):
     return json.load(open(fn)) if os.path.exists(fn) else None
 
 
+# ----------------------------------------------------------------------------- compact rows (phase 1 data flow)
+
+def compact_rows(decs, n):
+    """Rows (idx, cre, cim, den) of a list of (den, T): dictionary indices of the k terms,
+    their coefficients den c_j as Gaussian integers (the dictionary rows have first nonzero
+    entry 1, so den c_j is the term's entry there), each row sorted by the term indices.
+    Independent terms determine the coefficients, so the sorted index tuple identifies the
+    decomposition."""
+    if not decs:
+        return (np.zeros((0, 0), dtype=np.int64), np.zeros((0, 0), dtype=np.int64),
+                np.zeros((0, 0), dtype=np.int64), np.zeros(0, dtype=np.int64))
+    k = len(decs[0][1])
+    T = np.array([gint(t) for _, T in decs for t in T])
+    idx = S.ray_index(T, n)
+    re, im = states(n)
+    rows = np.arange(len(T))
+    f = np.argmax((re[idx] != 0) | (im[idx] != 0), axis=1)
+    p = re[idx, f].astype(float) + 1j * im[idx, f].astype(float)
+    c = T[rows, f] / p
+    cre = np.rint(c.real).astype(np.int64); cim = np.rint(c.imag).astype(np.int64)
+    assert np.max(np.abs(c - (cre + 1j * cim))) < 1e-6
+    idx = idx.reshape(-1, k); cre = cre.reshape(-1, k); cim = cim.reshape(-1, k)
+    den = np.array([d for d, _ in decs], dtype=np.int64)
+    order = np.argsort(idx, axis=1)
+    return (np.take_along_axis(idx, order, 1), np.take_along_axis(cre, order, 1),
+            np.take_along_axis(cim, order, 1), den)
+
+
+def expand_rows(idx, cre, cim, den, n, which=None):
+    """The (den, T) list of compact rows (all, or the rows `which`)."""
+    re, im = states(n)
+    sel = range(len(idx)) if which is None else which
+    out = []
+    for q in sel:
+        T = [(re[i].astype(float) + 1j * im[i].astype(float)) * complex(cre[q, j], cim[q, j]) for j, i in enumerate(idx[q])]
+        out.append((int(den[q]), T))
+    return out
+
+
+def concat_rows(parts):
+    parts = [p for p in parts if len(p[0])]
+    if not parts:
+        return (np.zeros((0, 0), dtype=np.int64),) * 3 + (np.zeros(0, dtype=np.int64),)
+    return tuple(np.concatenate([p[i] for p in parts]) for i in range(4))
+
+
+def unique_rows(idx, cre, cim, den):
+    """Distinct decompositions by the sorted term-index key (first occurrence kept)."""
+    if len(idx) == 0:
+        return idx, cre, cim, den
+    _, first = np.unique(idx, axis=0, return_index=True)
+    first.sort()
+    return idx[first], cre[first], cim[first], den[first]
+
+
+def write_compact_record(name, k, n, rows, seconds, extra, path):
+    """A record in the compact format of slicedec.write_record (JSON header + .npz payload),
+    readable by load_record, without expanding the decompositions."""
+    idx, cre, cim, den = rows
+    out = {"target": name, "k": k, "n": n, "count": int(len(idx)), "complete": True, "method": "itemdec",
+           "seconds": round(seconds, 1)}
+    out.update(extra or {})
+    pz = path.replace(".json", ".npz")
+    np.savez_compressed(pz, idx=idx, cre=cre, cim=cim, den=den)
+    out["payload"] = os.path.basename(pz)
+    out["payload_sha256"] = hashlib.sha256(open(pz, "rb").read()).hexdigest()
+    out["decompositions"] = []
+    out["sha256"] = sr.sha(out)
+    with open(path, "w") as f:
+        json.dump(out, f)
+    return path, out
+
+
+def load_compact(path):
+    """(header, (idx, cre, cim, den)) of a compact record."""
+    rec = json.load(open(path))
+    pz = os.path.join(os.path.dirname(path), rec["payload"])
+    assert rec["payload_sha256"] == hashlib.sha256(open(pz, "rb").read()).hexdigest()
+    z = np.load(pz)
+    return rec, (z["idx"], z["cre"], z["cim"], z["den"])
+
+
 def run_top(phi, k, n, label, shard=None):
     """The top-level item run of a gg target in phases, with the work split over (item,
     sub-item) and (item, base) tasks, checkpointed per representative under
@@ -760,37 +859,29 @@ def run_top(phi, k, n, label, shard=None):
     if _ONLY is not None:
         active = [r for r in active if _CTX["reps"][r]["chi"] in _ONLY]
         log(f"  only classes {sorted(_ONLY)}: {len(active)} representatives")
-    # phase 1: AllDec(v, 4) for every active representative, checkpointed
+    # phase 1: AllDec(v, 4) for every active representative, checkpointed per sub-item orbit
+    _CTX["ab"] = (aa, bb)
+    _CTX["partsdir"] = d
     if k - 1 >= 4:
         need = []
         for r in active:
             fn = os.path.join(d, f"base4_rep_{r}.json")
             if os.path.exists(fn):
-                rec, decs = load_record(fn)
-                _CTX["reps"][r]["bases"][4] = decs
+                rec, rows = load_compact(fn)
+                _CTX["reps"][r]["bases4"] = rows
             else:
                 need.append(r)
         for r in need:
             S.alldec(_CTX["reps"][r]["v"], 3, n)          # warm the memo before forking
-        per = {r: Collector(_CTX["reps"][r]["v"], n) for r in need}
-        subinfo = {r: {} for r in need}
         suborb = {}
         symstat = {}
         Gall = fullsym.group(aa, bb) if _SUBSYM else None
         tasks = []
         fhs = {}
-
-        def add_mapped(r, kk, decs):
-            """A list found at sub-item kk of representative r, and its images at the other
-            sub-items of the orbit of kk under the stabilizer of v."""
-            for den, T in decs:
-                per[r].add(den, T)
-                for kk2, idx in suborb[r][kk]:
-                    if idx is not None and kk2 != kk:
-                        per[r].add(den, [gint(fullsym.act_fast(t, idx, aa, bb)) for t in T])
-
+        lines = {}
         for r in need:
             v = _CTX["reps"][r]["v"]
+            os.makedirs(os.path.join(d, f"rep_{r}"), exist_ok=True)
             if _SUBSYM:
                 stab = fullsym.stabilizer(v, aa, bb, Gall)
                 suborb[r] = fullsym.sub_orbits(stab, aa, bb)
@@ -798,43 +889,51 @@ def run_top(phi, k, n, label, shard=None):
             else:
                 suborb[r] = {kk: [(kk, None)] for kk in range(len(g3b.items(n)))}
                 symstat[r] = {"stabilizer_order": 1, "sub_item_orbits": len(suborb[r])}
-            if _SUBSKIP:
-                assert r in cover_sub, f"representative {r} has no sub-level coverage entry"
-                e = cover_sub[r]
-                for den, T in decs_from_json(e.get("complement_decompositions", [])):
-                    per[r].add(den, T)
             done = ckpt_load(os.path.join(d, f"base4_rep_{r}.jsonl"))
-            for kk, line in done.items():
+            done = {kk: line for kk, line in done.items() if os.path.exists(line["file"])}
+            for kk in done:
                 assert kk in suborb[r], f"checkpoint of rep {r} has sub-item {kk}, not a representative of the current reduction"
-                subinfo[r][kk] = line["info"]
-                add_mapped(r, kk, decs_from_json(line["decs"]))
+            lines[r] = done
             tasks += [(r, kk) for kk in suborb[r] if kk not in done]
             fhs[r] = open(os.path.join(d, f"base4_rep_{r}.jsonl"), "a")
             log(f"    rep {r}: stabilizer of order {symstat[r]['stabilizer_order']}, {len(suborb[r])} sub-item orbits"
                 + (f", {len(done)} resumed from the checkpoint" if done else ""))
+        _CTX["suborb"] = suborb
         log(f"  phase 1: AllDec(v, 4) for {len(need)} representatives, {len(tasks)} sub-item tasks")
-        for r, kk, decs, inf, secs in _pool_map(_phase1_task, tasks, "phase 1", every=max(1, len(tasks) // 100)):
-            add_mapped(r, kk, decs)
-            subinfo[r][kk] = dict(inf, seconds=round(secs, 1))
-            ckpt_append(fhs[r], {"id": kk, "info": subinfo[r][kk], "decs": S.record(decs)})
+        for r, kk, inf, fn in _pool_map(_phase1_task, tasks, "phase 1", every=max(1, len(tasks) // 100)):
+            lines[r][kk] = {"id": kk, "info": inf, "file": fn}
+            ckpt_append(fhs[r], lines[r][kk])
         for fh in fhs.values():
             fh.close()
         for r in need:
             v = _CTX["reps"][r]["v"]
+            t1 = time.time()
+            parts = []
+            for kk, line in sorted(lines[r].items()):
+                z = np.load(line["file"])
+                parts.append((z["idx"], z["cre"], z["cim"], z["den"]))
+            extra_decs = []
             supp = np.flatnonzero(np.abs(v) > 0.5)
             if len(supp) == 4:
-                per[r].add(1, [np.eye(1 << n, dtype=complex)[x] * v[x] for x in supp])
-            decs = list(per[r].found.values())
-            pkeys = set(int(i) for i in _CTX["reps"][r]["pool"])
-            kept = [(d0, T0) for d0, T0 in decs
-                    if all(int(i) in pkeys for i in S.ray_index(np.array([normalize_ray(t) for t in T0]), n))]
-            _CTX["reps"][r]["bases"][4] = kept
-            write_record(f"{label}_rep{r}_v", 4, n, kept, sum(x["seconds"] for x in subinfo[r].values()),
-                         {"all_decompositions_of_v": len(decs), "sub_items": subinfo[r],
-                          "sub_symmetry": symstat[r], "skipped_subclasses": sorted(_SUBSKIP),
-                          "coverage_sha256": cover["sha256"] if (cover and _SUBSKIP) else None},
-                         path=os.path.join(d, f"base4_rep_{r}.json"))
-            log(f"    rep {r}: AllDec(v, 4) = {len(decs)}, {len(kept)} with all terms in the pool")
+                extra_decs.append((1, [np.eye(1 << n, dtype=complex)[x] * v[x] for x in supp]))
+            if _SUBSKIP:
+                assert r in cover_sub, f"representative {r} has no sub-level coverage entry"
+                extra_decs += decs_from_json(cover_sub[r].get("complement_decompositions", []))
+            if extra_decs:
+                parts.append(compact_rows(verify_all(extra_decs, v, 4, n), n))
+            rows = unique_rows(*concat_rows(parts))
+            n_all = len(rows[0])
+            pk = np.isin(rows[0], _CTX["reps"][r]["pool"]).all(axis=1) if n_all else np.zeros(0, dtype=bool)
+            rows = tuple(x[pk] for x in rows)
+            _CTX["reps"][r]["bases4"] = rows
+            subinfo = {kk: line["info"] for kk, line in lines[r].items()}
+            write_compact_record(f"{label}_rep{r}_v", 4, n, rows, sum(x["seconds"] for x in subinfo.values()),
+                                 {"all_decompositions_of_v": int(n_all), "sub_items": subinfo,
+                                  "sub_symmetry": symstat[r], "skipped_subclasses": sorted(_SUBSKIP),
+                                  "coverage_sha256": cover["sha256"] if (cover and _SUBSKIP) else None,
+                                  "merge_seconds": round(time.time() - t1, 1)},
+                                 os.path.join(d, f"base4_rep_{r}.json"))
+            log(f"    rep {r}: AllDec(v, 4) = {n_all}, {len(rows[0])} with all terms in the pool ({time.time() - t1:.0f}s merge)")
     if _PHASE1_ONLY:
         log(f"top-level item run {label} k={k}: stopped after phase 1 ({time.time() - t0:.0f}s)")
         return None, {"representatives": active, "skipped": skipped, "classes": chis, "phase1_only": True}
@@ -853,8 +952,11 @@ def run_top(phi, k, n, label, shard=None):
         fhs[r] = open(os.path.join(d, f"found_rep_{r}.jsonl"), "a")
         if done:
             log(f"    rep {r}: {len(done)} configuration tasks resumed from the checkpoint")
-        for rho_p, bl in _CTX["reps"][r]["bases"].items():
-            for y in range(len(bl)):
+        nb = {rho_p: len(bl) for rho_p, bl in _CTX["reps"][r]["bases"].items()}
+        if "bases4" in _CTX["reps"][r]:
+            nb[4] = len(_CTX["reps"][r]["bases4"][0])
+        for rho_p, cnt in nb.items():
+            for y in range(cnt):
                 if f"enum:{rho_p}:{y}" not in done:
                     tasks.append(("enum", r, rho_p, y))
         for y in range((len(lower_phi) + U2_CHUNK - 1) // U2_CHUNK):
@@ -1014,6 +1116,29 @@ if __name__ == "__main__":
                   f"common {len(ka & kb)}, only this run {len(ka - kb)}, only the record {len(kb - ka)}; "
                   f"{'IDENTICAL' if ka == kb else 'DIFFERENT'}", flush=True)
             raise SystemExit(0 if ka == kb else 1)
+    elif cmd == "compare-parts":
+        # compare-parts DIR1 DIR2: the base4_rep_<r>.json records present in both directories must
+        # have identical term-index sets (exit 1 otherwise)
+        import glob
+        d1, d2 = args[0], args[1]
+        ok = True
+        n_cmp = 0
+        for f1 in sorted(glob.glob(os.path.join(d1, "base4_rep_*.json"))):
+            f2 = os.path.join(d2, os.path.basename(f1))
+            if not os.path.exists(f2):
+                print(f"{os.path.basename(f1)}: only in {d1}")
+                ok = False
+                continue
+            r1, rows1 = load_compact(f1); r2, rows2 = load_compact(f2)
+            k1 = set(map(tuple, rows1[0].tolist())); k2 = set(map(tuple, rows2[0].tolist()))
+            same = k1 == k2
+            ok &= same
+            n_cmp += 1
+            print(f"{os.path.basename(f1)}: {len(k1)} vs {len(k2)} (all decompositions {r1.get('all_decompositions_of_v')} vs "
+                  f"{r2.get('all_decompositions_of_v')}; sub-item orbits {r1.get('sub_symmetry')} vs {r2.get('sub_symmetry')}); "
+                  f"common {len(k1 & k2)}, only first {len(k1 - k2)}, only second {len(k2 - k1)}: {'IDENTICAL' if same else 'DIFFERENT'}", flush=True)
+        print(f"compare-parts: {n_cmp} records compared, {'all identical' if ok and n_cmp else 'DIFFERENCES or nothing compared'}")
+        raise SystemExit(0 if ok and n_cmp else 1)
     elif cmd == "planted":
         raise SystemExit(cmd_planted(args[0], int(args[1]), int(args[2]), int(args[3]) if len(args) > 3 else 3))
     else:
