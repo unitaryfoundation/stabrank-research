@@ -1230,10 +1230,14 @@ For a stabilizer state $s$ the set
     s, \pm i s\} \bigr\}
 \end{equation*}
 is an $n$-dimensional subspace of $\F_2^{2n}$, the Lagrangian of
-$s$~\cite{aaronson2004improved}. The computational basis vectors are
-the stabilizer states whose Lagrangian is $\{(0, z) : z \in \F_2^n\}$,
-since a vector fixed up to phase by every $Z^z$ is supported on a
-single point.
+$s$~\cite{aaronson2004improved}. A Lagrangian is its own commutant: the
+Pauli operators commuting with every $X^a Z^z$, $(a, z) \in
+\mathcal{L}_s$, are up to phase exactly those with $(a, z) \in
+\mathcal{L}_s$, since a maximal isotropic subspace of $\F_2^{2n}$ for
+the symplectic form is its own orthogonal complement. The computational
+basis vectors are the stabilizer states whose Lagrangian is $\{(0, z) :
+z \in \F_2^n\}$, since a vector fixed up to phase by every $Z^z$ is
+supported on a single point.
 
 Clifford unitaries map stabilizer states to stabilizer states. The ones
 used here are the Hadamard gate $H$, the phase gate $S =
@@ -1247,8 +1251,7 @@ qubit permutation $P_\pi \ket{x_1 \cdots x_n} = \ket{x_{\pi^{-1}(1)}
 
 Complex conjugation in the standard basis, written $\kappa$, also maps
 stabilizer states to stabilizer states: it replaces $l$ by $-l$ in
-Equation~\eqref{eq:canonical}. A vector $v$ is permutation-symmetric up
-to phase if $P_\pi v$ is a scalar multiple of $v$ for every $\pi$.
+Equation~\eqref{eq:canonical}.
 
 \subsection{Stabilizer rank}
 
@@ -1294,7 +1297,8 @@ and a tensor product of stabilizer states is a stabilizer state. Hence
     \chi(v \otimes w) \leq \chi(v)\, \chi(w).
 \end{equation}
 Clifford unitaries preserve $\chi$, since they and their inverses map
-stabilizer states to stabilizer states.
+stabilizer states to stabilizer states. These facts are
+standard~\cite{bravyi2016trading, qassim2020thesis}.
 
 \subsection{Projection monotonicity}
 
@@ -1326,36 +1330,20 @@ s_1 = \pm s_1$, there is a sign $\epsilon$ with $\chi(\Pi^\epsilon_Q
 \end{lemma}
 
 \begin{proof}
-Let $G_0$ be the group of the $2^n$ Pauli operators fixing $s$ exactly
-and let $G$ consist of the scalar multiples of elements of $G_0$ by
-$\pm 1, \pm i$; the Pauli operators commuting with every element of
-$G_0$ are exactly the elements of $G$, since a maximal abelian
-subgroup of the Pauli group modulo phases is its own commutant. If $Q
-\in G$ then $Q s = \pm s$, and $\Pi^\epsilon_Q s$ is $s$ or $0$
-according to the sign. Otherwise some $g \in G_0$ anticommutes with
-$Q$, so
-\begin{equation*}
-    \braket{s}{Q s} = \braket{g s}{Q g s} = - \braket{s}{Q s},
-\end{equation*}
-hence $Q s \perp s$ and $\Pi^\epsilon_Q s \neq 0$. The operators of
-$G_0$ commuting with $Q$ form a subgroup of index $2$, and together
-with $\epsilon Q$ they generate an abelian group of $2^n$ Pauli
-operators fixing $\Pi^\epsilon_Q s$, which is therefore a stabilizer
-state. This proves item 1.
-
-For item 2, restriction to $\{x_p = \beta\}$ is $\Pi^{\pm}_{Z_p}$
-followed by the removal of the tensor factor $\ket{\beta}$. The first
-step gives a stabilizer state or zero by item 1, and removing a factor
-$\ket{\beta}$ from a stabilizer state of the form $\ket{\beta} \otimes
-u$ leaves the stabilizer state $u$, because the Pauli operators fixing
-$\ket{\beta} \otimes u$ and acting trivially on the qubit $p$ form an
-abelian group of $2^{n-1}$ operators fixing $u$.
-
-For item 3, apply the map termwise to a decomposition. Each term is
-mapped to a scalar multiple of a stabilizer state or to zero, so the
-image lies in the span of at most $r$ stabilizer states. For the last
-claim choose $\epsilon$ with $Q s_1 = -\epsilon s_1$ so that the first
-term is annihilated.
+Item 1 is the measurement rule of the stabilizer
+formalism~\cite{aaronson2004improved}: if $Q$ lies in the Lagrangian of
+$s$ then $Q s = \pm s$, and $\Pi^\epsilon_Q s$ is $s$ or $0$ according
+to the sign; otherwise $Q$ anticommutes with some Pauli operator $g$
+fixing $s$, so $\braket{s}{Q s} = \braket{g s}{Q g s} = -\braket{s}{Q
+s}$ vanishes, $\Pi^\epsilon_Q s \neq 0$, and the stabilizers of $s$
+commuting with $Q$ together with $\epsilon Q$ generate an abelian group
+of $2^n$ Pauli operators fixing $\Pi^\epsilon_Q s$. Item 2 follows,
+since restriction to $\{x_p = \beta\}$ is $\Pi^{\pm}_{Z_p}$ followed by
+the removal of the tensor factor $\ket{\beta}$. Item 3 is the
+monotonicity of $\chi$ under Clifford unitaries and stabilizer-code
+projections~\cite{bravyi2016trading, qassim2020thesis}, obtained by
+applying the map termwise to a decomposition; for the last claim choose
+$\epsilon$ with $Q s_1 = -\epsilon s_1$.
 \end{proof}
 
 A postselected map is a composition of Clifford unitaries, tensor
@@ -1433,15 +1421,6 @@ restrictions to $\{x_1 = 0\}$ and $\{x_1 = 1\}$. The slices of a Dicke
 indicator are Dicke indicators: $\delta_{n,k} = \ket{0} \otimes
 \delta_{n-1,k} + \ket{1} \otimes \delta_{n-1,k-1}$.
 
-We identify an edge $\{i, j\}$ of a graph on the vertex set $\{1,
-\dots, v\}$ with the string $e_i + e_j \in \Lam{v}{2}$. For a graph $G$
-with edge set $E(G)$ we write $\chi(G) = \chi(\ind{E(G)})$ for the rank
-of the indicator of its edge set, a vector on $v$ qubits supported in
-$\Lam{v}{2}$. In this notation $\delta_{n,2} = \ind{E(K_n)}$ for the
-complete graph $K_n$, and $\ind{E(K_{a,b})} = \delta_{a,1} \otimes
-\delta_{b,1}$ for the complete bipartite graph $K_{a,b}$ with its two
-sides on the first $a$ and the last $b$ qubits.
-
 \begin{proposition}
 \label{prop:sym}
 For $0 \leq k \leq n$ the vector $t_{n,k} = (u_{n,k} + (-i)^k
@@ -1477,21 +1456,6 @@ When $M_{n,k} = \{0, n\}$ the two terms $\delta_{n,0} + \delta_{n,n} =
 \ket{0^n} + \ket{1^n}$ form one stabilizer state, the indicator of an
 affine line, so three terms suffice.
 \end{proof}
-
-The proposition gives every upper bound in Table~\ref{tab:values}
-outside the $W$ column: two terms for $\dk{4}{2}$, $\dk{5}{2}$, and
-$\dk{6}{3}$ (the weight is alone in its class), three terms for
-$\dk{6}{2}$ and $\dk{7}{3}$ (the class also contains $n$), three terms
-for $\dk{8}{4}$ (the class $\{0, 4, 8\}$ with the merged endpoints), and
-$2 + \chi(\wst{8}) = 6$ terms for $\dk{8}{3}$, whose class $\{3, 7\}$
-contains the weight $7$ with $\delta_{8,7} = X^{\otimes 8}
-\delta_{8,1}$ of rank $\chi(\wst{8}) = 4$.
-
-The condition for two terms, that $k$ be alone in its class, says $k -
-4 < 0$ and $k + 4 > n$, that is, $k \leq 3$ and $n \leq k + 3$. The
-condition $n \leq k + 3$ alone is not sufficient, since for $k \geq 4$
-the class of $k$ contains the interior weight $k - 4$, and indeed
-$\chi(\dk{7}{4}) = \chi(\dk{7}{3}) = 3$.
 
 \subsection{Spanning numbers and exponents}
 
@@ -1552,11 +1516,9 @@ so
 for every $m$.
 \end{proof}
 
-The exponent of the magic state is $c_T$, the case $\psi = T$; in
-particular $\chi(T^{\otimes m})$ is nondecreasing in $m$ and
-$\chi(T^{\otimes m}) \geq 2^{c_T m}$ for every $m$. Throughout,
-$\chi(T^{\otimes 0}) = 1$: the empty tensor power is the scalar $1$, a
-decomposition with one term, and the monotonicity starts there.
+In particular $\chi(T^{\otimes m})$ is nondecreasing in $m$ and
+$\chi(T^{\otimes m}) \geq 2^{c_T m}$ for every $m$, with
+$\chi(T^{\otimes 0}) = 1$ for the empty tensor power, the scalar $1$.
 
 \section{Proofs for Section~\ref{sec:transfer}: the exact transfer and
 the equivalence}
