@@ -450,6 +450,27 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59304863 sd-wprod-cover-23c | the k = 5 certificate | record sha256 7a95aff29a800916: 0 five-term decompositions of phi inside covered u basis (7,624,512 subsets), 418 four-term complement decompositions of v over the 147 representatives with class-1 sub-items; 1,384 s [0.38] |
 | 59304864 sd-wprod-meas-23b | the measurement at representatives 0 and 13 | cancelled at 4 h 52 min, see 7.4: 1,443 of the 3,968 sub-items in 14,937 s on 128 workers, about 1,325 CPU-s per sub-item; the per-sub-item checkpoints stayed empty (a defect, fixed), so nothing was kept [5.0] |
 | 59321529 / 59321530 sd-wprod-val-subsym-22(n) | phase 1 of `runtop gg_2_2 5` at four representatives with and without the stabilizer reduction of the sub-items | both timed out at 30 min with 238 of 710 and 892 of 1,920 sub-items done (comparison incomplete, checkpoints kept); the lists are large, see the end of 7.4 [1.0] |
+| 59323820 sd-wprod-val-rewrite | regression after the phase-1 rewrite (7.5): 16,080 and 11,208 as exact sets; item classes and k = 5 certificate of gg_2_2 | pending |
+| 59323823 sd-wprod-val-subsym-22b | phase 1 of gg_2_2 at k = 5 at representatives 0, 2, 8, 10 with and without the reduction; term-index sets must agree | queued after val-rewrite |
+| 59323824 sd-wprod-meas-23c | representative 13 of gg_2_3 through phase 2: size of AllDec(v, 4), phase-2 cost | queued after val-subsym-22b |
+
+### 7.5 Phase-1 data flow (rewritten 2026-10-04)
+
+Each phase-1 worker handles one sub-item orbit of a representative: it runs the item
+enumeration at the orbit representative, maps the list across the orbit by the stabilizer
+elements (exact basis permutations of the compressed space), and writes the union as compact
+rows to `parts/rep_<r>/sub_<kk>.npz`: the dictionary indices of the four terms (sorted), the
+coefficients den c_j as Gaussian integers (the dictionary rows have first nonzero entry 1, so
+den c_j is the term's entry there), and den. The parent records the file in the JSONL
+checkpoint and, after the phase, merges the files of a representative by the sorted
+term-index key (independent terms determine the coefficients, so the key identifies the
+decomposition), adds the certificate's complement decompositions and the all-basis
+decomposition, filters to the pool, and writes a compact record `base4_rep_<r>.json`
+(JSON header with sha256 plus `.npz` payload, readable by `load_record`). Phase 2 keeps the
+rank-4 bases compact and expands one base per task. Nothing is re-verified in the parent: the
+lists are verified in the workers' collectors, and their images under the stabilizer are
+decompositions of v by construction (`compare-parts` checks the with/without equality).
+
 
 ### 7.4 Cost of the item run and the decision
 
