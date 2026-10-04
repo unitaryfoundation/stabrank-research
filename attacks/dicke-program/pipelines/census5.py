@@ -12,6 +12,7 @@ depth filter (RANK5_DESIGN.md, sections 3 and 4; kernel cpp/src/dicke_census.cpp
     python census5.py D72 ranges --target-s S --ns-per-step NS   # work units of about S seconds for the pod chain
     python census5.py D72 merge                            # tile check, merged survivors -> data/census5_D72_5_merged.json
     python census5.py D72 summary                          # tile check and counts without the survivor list -> census5_D72_5_summary.json
+    python census5.py D72 cache                            # per-unit cover caches data/census5_cache/<unit>.npy (+ .sha) for the stage A batches
     python census5.py D72 recheck --recheck K --recheck-seed S   # re-run K units and compare content hashes
 
 The enumeration is the pivot/partner loop of step_l_census.py (one pivot per
@@ -405,6 +406,49 @@ def _summary_file(args):
             "depth_hist": rec["depth_hist"], "keys": {k: json.dumps(rec.get(k)) for k in ("min_depth", "dictionary_sha256", "kernel", "N", "seed")}}
 
 
+CACHE = os.path.join(DATA, "census5_cache")
+
+
+def _cache_file(args):
+    """Worker: the covers of one unit file as data/census5_cache/<name>.npy
+    (int32, survivors x r) with the sidecar <name>.sha holding the verified
+    content hash; skipped when the sidecar already holds the file's hash."""
+    fn, r = args
+    name = os.path.basename(fn)
+    npy, sha = os.path.join(CACHE, name + ".npy"), os.path.join(CACHE, name + ".sha")
+    rec = json.load(open(fn))
+    if sha256_json({k: rec[k] for k in CONTENT_KEYS}) != rec.get("content_sha256"):
+        return name, "content hash does not match"
+    if os.path.exists(sha) and open(sha).read().strip() == rec["content_sha256"] and os.path.exists(npy):
+        return name, "present"
+    arr = np.array(rec["covers"], dtype=np.int32).reshape(-1, r)
+    if len(arr) != rec["survivors"]:
+        return name, f"survivors {rec['survivors']} but {len(arr)} covers"
+    np.save(npy + ".tmp.npy", arr)
+    os.replace(npy + ".tmp.npy", npy)
+    with open(sha, "w") as f:
+        f.write(rec["content_sha256"] + "\n")
+    return name, f"cached {len(arr)}"
+
+
+def cache(C, r=5, log=print, procs=None):
+    """Build the per-unit cover caches (deep5.load_unit reads them by memory
+    map, so a stage A batch reads its 20,000 covers instead of parsing a
+    unit file of up to 2.7 GB); parallel over files. Returns the problems."""
+    os.makedirs(CACHE, exist_ok=True)
+    files = census5_files(C.which, r)
+    procs = procs or min(16, os.cpu_count() or 1)
+    from multiprocessing import Pool
+    with Pool(procs) as pool:
+        out = pool.map(_cache_file, [(fn, r) for fn in files], chunksize=1)
+    problems = [f"{n}: {m}" for n, m in out if not (m == "present" or m.startswith("cached"))]
+    log(f"cache: {sum(1 for _, m in out if m.startswith('cached'))} units written, "
+        f"{sum(1 for _, m in out if m == 'present')} present, {len(problems)} problems")
+    for pr in problems:
+        log("  " + pr)
+    return problems
+
+
 def summary(C, r=5, log=print, procs=None):
     """The merge without the concatenated survivor list: checks the tiling
     of the unit files (pivots and partner chunks), their content hashes and
@@ -661,6 +705,8 @@ def main(argv):
         return 1 if merge(C, a.r) else 0
     if a.mode == "summary":
         return 1 if summary(C, a.r) else 0
+    if a.mode == "cache":
+        return 1 if cache(C, a.r) else 0
     if a.mode == "recheck":
         return 1 if recheck(C, a.recheck, a.recheck_seed, a.r) else 0
     if a.mode == "ranges":

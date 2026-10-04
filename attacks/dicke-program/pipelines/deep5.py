@@ -31,6 +31,7 @@ Records go to results/D72_rank5/batch_<K>.json.
 from __future__ import annotations
 
 import json
+import numpy as np
 import os
 import sys
 
@@ -88,10 +89,17 @@ def load_census5(which="D72", expect_sha256=None, require_complete=True):
 
 def load_unit(census5, u):
     """The covers of census unit u (index into the summary's units), with the
-    file's content hash checked against the summary."""
+    file's content hash checked against the summary: from the memory-mapped
+    cache data/census5_cache/<file>.npy when its sidecar holds the summary's
+    content hash (census5.py D72 cache), else from the unit file itself."""
     import census5 as c5
     unit = census5["units"][u]
     path = os.path.join(DATA, unit["file"])
+    npy, sha = os.path.join(c5.CACHE, unit["file"] + ".npy"), os.path.join(c5.CACHE, unit["file"] + ".sha")
+    if os.path.exists(npy) and os.path.exists(sha) and open(sha).read().strip() == unit["content_sha256"]:
+        arr = np.load(npy, mmap_mode="r")
+        if len(arr) == unit["survivors"]:
+            return [tuple(int(x) for x in row) for row in arr]
     rec = json.load(open(path))
     if c5.sha256_json({k: rec[k] for k in c5.CONTENT_KEYS}) != rec["content_sha256"]:
         raise ValueError(f"{path}: content hash does not match its content")

@@ -42,8 +42,20 @@ def items_for(stage, which="D72"):
     """(items, total count of the stage) from the files present."""
     DATA = d5.DATA
     if stage == "A":
-        files = [f for f in glob.glob(os.path.join(DATA, f"census5_{which}_5_*.json")) if "merged" not in f]
         covers = []
+        summary_path = os.path.join(DATA, f"census5_{which}_5_summary.json")
+        if os.path.exists(summary_path):
+            # a sample of units of the complete census (weighted by survivors), read through load_unit (cache)
+            cen = json.load(open(summary_path))
+            rng0 = np.random.default_rng(int(os.environ.get("MEASURE5_A_SEED", "1")))
+            w = np.array([u["survivors"] for u in cen["units"]], dtype=float)
+            picks = rng0.choice(len(w), size=min(40, int((w > 0).sum())), replace=False, p=w / w.sum())
+            for u in sorted(picks.tolist()):
+                rows = d5.load_unit(cen, u)
+                take = rng0.choice(len(rows), size=min(200, len(rows)), replace=False)
+                covers += [rows[i] for i in sorted(take.tolist())]
+            return [("A", c, 0, None) for c in covers], int(cen["survivors"])
+        files = [f for f in glob.glob(os.path.join(DATA, f"census5_{which}_5_*.json")) if "merged" not in f and "summary" not in f]
         for fn in files:
             covers += [tuple(c) for c in json.load(open(fn))["covers"]]
         if not covers:
