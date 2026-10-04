@@ -447,8 +447,44 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59282847 sd-wprod-val-item-23 | AllDec(gg_2_3, 4) by the item engine (85 representatives) vs the 11,208 | timed out at 2 h: 74 of 85 done (chi(v) = 4 items 142 to 190 s, chi(v) = 3 items 142 to 2,090 s growing with the number of rank-3 bases), the 11 class-2 representatives unfinished (rank-3 lists of rank-2 projections, more than 7,000 s each); no record [2.0] |
 | 59289729 sd-wprod-val-item-23b | the same with class 2 skipped by the certificate, set comparison on exit | 11,208, identical as sets to oneup_gg_2_3.json (record sha256 c1756dc10f24351f); 2,356 s [0.65] |
 | 59289730 sd-wprod-meas-23 | `runtop gg_2_3 5` at representatives 0 (chi(v) = 4) and 13 (chi(v) = 3): per-sub-item costs | failed after 5 s: no k = 5 certificate (the `--export` value was split at its comma, which also truncated `--items`); job commands now go through files [0] |
-| 59304863 sd-wprod-cover-23c | the k = 5 certificate | pending |
-| 59304864 sd-wprod-meas-23b | the measurement at representatives 0 and 13 | queued after cover-23c |
+| 59304863 sd-wprod-cover-23c | the k = 5 certificate | record sha256 7a95aff29a800916: 0 five-term decompositions of phi inside covered u basis (7,624,512 subsets), 418 four-term complement decompositions of v over the 147 representatives with class-1 sub-items; 1,384 s [0.38] |
+| 59304864 sd-wprod-meas-23b | the measurement at representatives 0 and 13 | cancelled at 4 h 52 min, see 7.4: 1,443 of the 3,968 sub-items in 14,937 s on 128 workers, about 1,325 CPU-s per sub-item; the per-sub-item checkpoints stayed empty (a defect, fixed), so nothing was kept [5.0] |
+| 59321529 / 59321530 sd-wprod-val-subsym-22(n) | phase 1 of `runtop gg_2_2 5` at four representatives with and without the stabilizer reduction of the sub-items | pending |
+
+### 7.4 Cost of the item run and the decision
+
+Measured (job 59304864, representatives 0 with chi(v) = 4 and 13 with chi(v) = 3, 128
+workers): phase 0 (projections, rank-3 lists) 1,075 s; phase 1, the AllDec(v, 4) enumeration
+over the 1,984 sub-items of a representative, 1,443 sub-items of representative 0 (1,820 of
+class 3 and 162 of class 2) in 14,937 s, i.e. about 1,325 CPU-s per sub-item. This is the
+same computation as one item of the validated run AllDec(gg_2_3, 4) (142 to 2,090 s per item
+there, growing with the number of rank-3 bases), so the figure is credible as a mean over
+sub-items of mixed base counts; the class-2 sub-items (14 to 22 percent at the chi(v) = 3
+representatives) are expected above it.
+
+Without further symmetry the production run has 146,816 sub-items over the 74 active
+representatives (132,482 of class 3, 13,794 of class 2, the 392 of class 1 skipped by the
+certificate), at least 53,800 CPU-h = 420 node-hours for phase 1 alone against about 480
+node-hours left of the 500 cap: no-go as the code stood.
+
+Sub-level symmetry. The projection v of a representative is fixed by the stabilizer of its
+item in S_3 x S_4 (orders 1 to 48; orbit sizes 3 to 144), a subgroup of compressed
+permutation Cliffords that permutes the sub-items and the decompositions of v exactly, so the
+sub-items of each representative reduce to orbit representatives and the lists found there
+map across the orbit, exactly as at the top level. Below the top level the items must be
+permuted as items (A Pi_Q A^{-1} = Pi_{Q'} with Q' read off from the conjugated Pauli), not
+identified by their projections: distinct sub-items share a projection of v, since Q itself
+is a Pauli symmetry of v (pairs of sub-items with equal projection: 480 of 1,984 at item 0);
+at the top level the buckets are singletons, phi having no Pauli symmetry. Exact counts over
+the 74 active representatives: 43,406 sub-item orbits (factor 3.38; the projection-bucket
+count 33,214 undercounts). Phase-1 estimate at the measured mean: 43,406 x 1,325 CPU-s =
+16,000 CPU-h = 125 node-hours, plus phase 2 (configurations over the rank-3 and rank-4 base
+lists, U2 from the 11,208, U1 closures), which was negligible at k = 4 and is unmeasured at
+k = 5. Decision: go for the production run AllDec(gg_2_3, 5) with the reduction, once the
+with/without comparison at gg_2_2 (jobs 59321529/59321530) is identical, in resumable jobs
+with per-sub-item checkpoints (the measurement job's checkpoints stayed empty because
+`_pool_map` returned a list after the phase; it is now a generator).
+
 | 59289728 sd-wprod-cover-23 | coverage certificate (7.3); 59289461 cancelled before start | k = 4 only (comma truncation), one worker, 2,489 s: 0 symmetry items at the top, 32 covered states, 0 four-term decompositions of phi inside covered u basis; sub-level: 147 of 376 representatives have class-1 sub-items, covered states up to 54 with the symmetry items counted, 55 complement decompositions; record sha256 9e0ffc96927bad75 [0.69] |
 | 59289462 sd-wprod-val-runtop-22 | `runtop gg_2_2 4` (phased run) vs the 16,080 | 16,080, identical as sets (record sha256 eed96b12a68e4629); 1,204 s, almost all in phase 0 at the 8 class-2 representatives, phase 2 27 s [0.33] |
 
