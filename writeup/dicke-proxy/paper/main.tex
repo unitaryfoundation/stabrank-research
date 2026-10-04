@@ -2496,8 +2496,10 @@ from~\cite{mehraban2024quadratic, gosset2026state}.
 \begin{proof}[Proof of Theorem~\ref{thm:spanning}]
 The set $\Stab_m$ is finite up to scalars. If $U \subseteq W =
 \Span(s_1, \dots, s_r)$ then every $\psi \in U$ has $\chi(\psi) \leq r$,
-so the maximum is at most $S(U)$. For the converse let $\mathcal{W}_r$
-be the finite set of spans of $r$-element subsets of $\Stab_m$, so that
+so the maximum is at most $S(U)$.
+
+For the converse let $\mathcal{W}_r$ be the finite set of spans of
+$r$-element subsets of $\Stab_m$, so that
 $\chi(\psi) \leq r$ if and only if $\psi \in W$ for some $W \in
 \mathcal{W}_r$. Fix $r < S(U)$. For each $W \in \mathcal{W}_r$ we have
 $U \not\subseteq W$, so $W \cap U$ is a proper subspace of $U$. Hence
@@ -2522,8 +2524,10 @@ of the pair $(\abs{x_{B_1}}, \abs{x_{B_2}})$, and so lies in $\Sym_a
 \otimes \Sym_b$, which is spanned by the products $\delta_{a,j} \otimes
 \delta_{b,l}$. If $\Sym_a \subseteq \Span(s_i)$ and $\Sym_b \subseteq
 \Span(t_j)$ then $\Sym_a \otimes \Sym_b \subseteq \Span(s_i \otimes
-t_j)$, a family of $S(a) S(b)$ stabilizer states. Submultiplicativity of
-$S$ makes $m \mapsto \log_2 S(m)$ subadditive, and Fekete's lemma (as in
+t_j)$, a family of $S(a) S(b)$ stabilizer states.
+
+Submultiplicativity of $S$ makes $m \mapsto \log_2 S(m)$ subadditive,
+and Fekete's lemma (as in
 the proof of Proposition~\ref{prop:cpsi}) gives the limit and its
 identification with the infimum.
 \end{proof}
@@ -2536,8 +2540,11 @@ and to $x_p = 0$ for $p$ in a further set of size $k$: the surviving
 strings are the strings of weight $k$ on the remaining $m$ coordinates,
 so the restriction is $\delta_{m,k}$, and restrictions do not increase
 $\chi$ (Lemma~\ref{lem:projections}). As $\Sym_m$ is spanned by the $m
-+ 1$ vectors $\delta_{m,k}$, subadditivity gives $S(m) \leq \sum_k
-\chi(\dk{m}{k})$, and each summand is at most $\chi(\dk{2m}{m})$.
++ 1$ vectors $\delta_{m,k}$, subadditivity gives
+\begin{equation*}
+    S(m) \leq \sum_k \chi(\dk{m}{k}),
+\end{equation*}
+and each summand is at most $\chi(\dk{2m}{m})$.
 \end{proof}
 
 The restriction to $\dk{2m}{m}$ alone is what pins the middle layer
@@ -2565,16 +2572,21 @@ direct sum of the three two-dimensional images $\Omega_p \complex^2$.
 
 For~\eqref{eq:omegas}: for $\epsilon \in \{0, 1\}$, $V H \ket{\epsilon}
 = (\ket{00000} + (-1)^\epsilon \ket{11111})/\sqrt 2$, and applying
-$H^{\otimes 5}$ gives $2^{-3} \sum_x (1 + (-1)^{\epsilon + \abs{x}})
-\ket{x} = \frac{1}{4} \sum_{\abs{x} \equiv \epsilon} \ket{x}$, the sum
-over the strings whose weight is congruent to $\epsilon$ modulo $2$.
-For $\epsilon = 0$ this is $e_1/4$ and for $\epsilon = 1$ it is
+$H^{\otimes 5}$ gives
+\begin{equation*}
+    2^{-3} \sum_x (1 + (-1)^{\epsilon + \abs{x}}) \ket{x}
+    = \frac{1}{4} \sum_{\abs{x} \equiv \epsilon} \ket{x},
+\end{equation*}
+the sum over the strings whose weight is congruent to $\epsilon$ modulo
+$2$. For $\epsilon = 0$ this is $e_1/4$ and for $\epsilon = 1$ it is
 $o_1/4$, which is the first identity. The gate $K_5$ multiplies
 $\ket{x}$ by $(-1)^{\sum_{i < j} x_i x_j} = (-1)^{\binom{\abs{x}}{2}}$,
 and $\binom{w}{2}$ is even for $w = 0, 1, 4, 5$ and odd for $w = 2, 3$;
 so $K_5 e_1 = e_2$ and $K_5 o_1 = o_2$, which is the second identity.
-The third is the definition of $V$. The isometry $V$ is $v \mapsto
-C_3 (v \otimes \ket{0000})$ for the product $C_3$ of the four
+The third is the definition of $V$.
+
+The isometry $V$ is $v \mapsto C_3 (v \otimes \ket{0000})$ for the
+product $C_3$ of the four
 controlled-NOT gates from the first qubit to the other four, so each
 $\Omega_p$ is a nonzero scalar times $v \mapsto C_p (v \otimes
 \ket{0000})$ with $C_p$ Clifford: $C_1 = H^{\otimes 5} C_3 (H \otimes
@@ -2594,26 +2606,50 @@ so the right side is
     + \frac{x^4 - x^2}{2}\, e_2 + \frac{x - x^3}{2}\, o_2
     + (1 - x^4)\, e_3 + (x^5 - x)\, o_3 .
 \end{equation}
-Collecting the coefficient of each $\delta_{5,j}$ from~\eqref{eq:slots}:
-at $\delta_{5,0}$ it is $(x^2 + x^4)/2 + (x^4 - x^2)/2 + 1 - x^4 = 1$;
-at $\delta_{5,2}$ it is $(x^2 + x^4)/2 - (x^4 - x^2)/2 = x^2$; at
-$\delta_{5,4}$ it is $(x^2 + x^4)/2 + (x^4 - x^2)/2 = x^4$; at
-$\delta_{5,1}$ it is $(x + x^3)/2 + (x - x^3)/2 = x$; at $\delta_{5,3}$
-it is $(x + x^3)/2 - (x - x^3)/2 = x^3$; and at $\delta_{5,5}$ it is $(x
-+ x^3)/2 + (x - x^3)/2 + x^5 - x = x^5$. This is $\phi_x^{\otimes 5} =
-\sum_j x^j \delta_{5,j}$. The identity is a finite polynomial identity
-in $x$, and it was also checked coefficient by coefficient over
+Collecting the coefficient of each $\delta_{5,j}$
+from~\eqref{eq:slots}, the coefficients at $\delta_{5,0}$,
+$\delta_{5,2}$, and $\delta_{5,4}$ are
+\begin{equation*}
+    \begin{aligned}
+        \frac{x^2 + x^4}{2} + \frac{x^4 - x^2}{2} + 1 - x^4 &= 1, \\
+        \frac{x^2 + x^4}{2} - \frac{x^4 - x^2}{2} &= x^2, \\
+        \frac{x^2 + x^4}{2} + \frac{x^4 - x^2}{2} &= x^4,
+    \end{aligned}
+\end{equation*}
+and the coefficients at $\delta_{5,1}$, $\delta_{5,3}$, and
+$\delta_{5,5}$ are
+\begin{equation*}
+    \begin{aligned}
+        \frac{x + x^3}{2} + \frac{x - x^3}{2} &= x, \\
+        \frac{x + x^3}{2} - \frac{x - x^3}{2} &= x^3, \\
+        \frac{x + x^3}{2} + \frac{x - x^3}{2} + x^5 - x &= x^5.
+    \end{aligned}
+\end{equation*}
+This is $\phi_x^{\otimes 5} = \sum_j x^j \delta_{5,j}$.
+
+The identity is a finite polynomial identity in $x$, and it was also
+checked coefficient by coefficient over
 $\mathbb{Q}[x]$ on all $32$ amplitudes, with $\Omega_1$, $\Omega_2$,
 $\Omega_3$ built from the right sides of~\eqref{eq:omegas}.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:lift}]
-Let $f_1 = x (1 + x^2)/2$, $f_2 = x (1 - x^2)/2$, and $f_3 = 1 - x^4$,
+Let
+\begin{equation*}
+    f_1 = \frac{x (1 + x^2)}{2},
+    \qquad
+    f_2 = \frac{x (1 - x^2)}{2},
+    \qquad
+    f_3 = 1 - x^4,
+\end{equation*}
 and for $p \in \{1, 2, 3\}^a$ let $f_p = \prod_{j=1}^{a} f_{p_j}$, a
 polynomial with coefficients $f_{p,n}$, so that $f_p(x) = \sum_n
-f_{p,n} x^n$. Lemma~\ref{lem:fiveblock} reads $\phi_x^{\otimes 5} =
-\sum_{p=1}^{3} f_p(x)\, \Omega_p L_p \phi_x$. Taking the tensor
-product of $a$ copies of this identity with $\phi_x^{\otimes q}$, and
+f_{p,n} x^n$. Lemma~\ref{lem:fiveblock} reads
+\begin{equation*}
+    \phi_x^{\otimes 5} = \sum_{p=1}^{3} f_p(x)\, \Omega_p L_p \phi_x.
+\end{equation*}
+Taking the tensor product of $a$ copies of this identity with
+$\phi_x^{\otimes q}$, and
 using $\phi_x^{\otimes (5a + q)} = (\phi_x^{\otimes 5})^{\otimes a}
 \otimes \phi_x^{\otimes q}$ and $\phi_x^{\otimes (a + q)} =
 \phi_x^{\otimes a} \otimes \phi_x^{\otimes q}$,
@@ -2633,7 +2669,9 @@ $x^k$ on both sides of~\eqref{eq:expanded},
 for every $0 \leq k \leq 5a + q$. Each $\delta_{a+q,i}$ lies in
 $\Sym_{a+q} \subseteq \Span(s_1, \dots, s_r)$, so each
 $\delta_{5a+q,k}$ lies in the span of the vectors~\eqref{eq:lifted},
-and so does $\Sym_{5a+q}$. Each vector~\eqref{eq:lifted} is obtained
+and so does $\Sym_{5a+q}$.
+
+Each vector~\eqref{eq:lifted} is obtained
 from $s_i$ by applying $\Omega_{p_1} L_{p_1} \otimes \I, \dots,
 \Omega_{p_a} L_{p_a} \otimes \I$ in turn to the first $a$ qubits, each
 application keeping a nonzero scalar multiple of a stabilizer state by
@@ -2652,14 +2690,20 @@ $S(n) \leq 4 \times 3^{(n-3)/4}$ for all $n \geq 1$.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:csym}]
-By Corollary~\ref{cor:finite}, $n^{-1} \log_2 S(n) \leq n^{-1} (2 +
-\frac{n - 3}{4} \log_2 3)$, which tends to $\log_2(3)/4$, and $\csym$
-is the infimum of the left side by Proposition~\ref{prop:submult}. The
-rank bounds are $\chi(\psi) \leq S(n)$ for $\psi \in \Sym_n$, which is
-the definition of the spanning number, with $4 \times 3^{(n-3)/4} = 4
-\times 3^{-3/4} \times 2^{n \log_2(3)/4}$ and $4 \times 3^{-3/4} =
-1.7547\ldots$; the inequality $c_T \leq \csym$ is
-Corollary~\ref{cor:middle}.
+By Corollary~\ref{cor:finite},
+\begin{equation*}
+    \frac{\log_2 S(n)}{n} \leq \frac{1}{n} \Bigl( 2 + \frac{n - 3}{4}
+    \log_2 3 \Bigr),
+\end{equation*}
+which tends to $\log_2(3)/4$, and $\csym$ is the infimum of the left
+side by Proposition~\ref{prop:submult}. The rank bounds are $\chi(\psi)
+\leq S(n)$ for $\psi \in \Sym_n$, which is the definition of the
+spanning number, with
+\begin{equation*}
+    4 \times 3^{(n-3)/4} = 4 \times 3^{-3/4} \times 2^{n \log_2(3)/4}
+\end{equation*}
+and $4 \times 3^{-3/4} = 1.7547\ldots$; the inequality $c_T \leq \csym$
+is Corollary~\ref{cor:middle}.
 \end{proof}
 
 The statement of Theorem~\ref{thm:spanning} for an arbitrary subspace,
