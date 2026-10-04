@@ -459,7 +459,9 @@ for the magic state, with no logarithmic loss.
 The count $n - h(n)$ is the multiplicative complexity of the Hamming
 weight over $\F_2$~\cite{boyar2008tight}, so it is optimal for computing
 all digits of the weight; computing only the indicator of one layer
-might be cheaper. The Dicke preparation circuits in print,
+might be cheaper.
+
+The Dicke preparation circuits in print,
 deterministic~\cite{bartschi2019dicke} or measurement-based and
 exact~\cite{yu2024efficient, luo2026constant}, are optimized for depth,
 ancilla count, or total gate count rather than for the number of
@@ -530,6 +532,7 @@ put $L_1 = X$, $L_2 = XZ$, and $L_3 = Z$. Let $V \colon \complex^2 \to
 \ket{\epsilon \epsilon \epsilon \epsilon \epsilon}$ for $\epsilon \in
 \{0, 1\}$, let $H$ be the Hadamard gate, and let $K_5 = \prod_{i < j}
 CZ_{ij}$ be the product of the ten controlled-$Z$ gates on five qubits.
+
 A Clifford isometry from one qubit to five is a map $v \mapsto C (v
 \otimes \ket{0000})$ with $C$ a Clifford unitary on five qubits; it maps
 stabilizer states to stabilizer states. When a map $A$ from one qubit to
@@ -604,23 +607,27 @@ record upper bound for the magic state.
 The exponent $\log_2(3)/4$ is the one proved
 in~\cite{qassim2021improved} for the magic state $T$ and the face state
 $F$, by a decomposition of a six-copy cat state into three stabilizer
-states that uses $\omega^8 = 1$; for an arbitrary single-qubit state the
+states that uses $\omega^8 = 1$. For an arbitrary single-qubit state the
 argument there gives $O((m + 1) 2^{m/2})$, exponent $1/2$, through the
-spanning lemma of~\cite{watrous2018theory}. The three species of
-stabilizer state in that decomposition are the three pairs
-in~\eqref{eq:slots}: parity indicators, parity indicators twisted by the
-controlled-$Z$ gates, and the two constant strings.
+spanning lemma of~\cite{watrous2018theory}.
+
+The three species of stabilizer state in that decomposition are the
+three pairs in~\eqref{eq:slots}: parity indicators, parity indicators
+twisted by the controlled-$Z$ gates, and the two constant strings.
 Lemma~\ref{lem:fiveblock} keeps each pair as the image of a single qubit
 under a fixed Clifford isometry, with the state dependence carried by
 $\phi_x$ itself, and Theorem~\ref{thm:lift} recurses on the smaller
-symmetric subspace; so the exponent known for the magic state holds for
+symmetric subspace. So the exponent known for the magic state holds for
 every permutation-symmetric vector. The value of the exponent is theirs;
-the recursion~\eqref{eq:lift} is new. For $T$ itself the finite values
-$\chi(T^{\otimes (4\ell + 2)}) \leq 2 \times 3^\ell$
-of~\cite{qassim2021improved} lie below the bound of
-Corollary~\ref{cor:finite} at $n = 4\ell + 2$.
+the recursion~\eqref{eq:lift} is new.
 
-Proved in Appendix~\ref{app:spanning}.
+For $T$ itself the finite values
+\begin{equation*}
+    \chi(T^{\otimes (4\ell + 2)}) \leq 2 \times 3^\ell
+\end{equation*}
+of~\cite{qassim2021improved} lie below the bound of
+Corollary~\ref{cor:finite} at $n = 4\ell + 2$. The results of this
+subsection are proved in Appendix~\ref{app:spanning}.
 
 \subsection{The layer constants}
 \label{sec:layers}
@@ -645,10 +652,14 @@ In particular $\chi(\dk{n}{k})$ is nondecreasing in $n$ for fixed $k$.
 
 For a $k$-uniform hypergraph $H$ on the vertex set $\{1, \dots, v\}$ we
 identify an edge $e \subseteq \{1, \dots, v\}$ with the string $\ind{e}
-\in \Lam{v}{k}$, the weight-$k$ layer of $\F_2^v$, write $\chi(H) =
-\chi(\ind{E(H)})$ for the rank of the indicator of its edge set, a
-vector on $v$ qubits supported in the weight-$k$ layer, and write
-$\eff_k(H) = \abs{E(H)}/\chi(H)$ for its efficiency; the complete
+\in \Lam{v}{k}$, the weight-$k$ layer of $\F_2^v$, and write
+\begin{equation*}
+    \chi(H) = \chi(\ind{E(H)}),
+    \qquad
+    \eff_k(H) = \frac{\abs{E(H)}}{\chi(H)}
+\end{equation*}
+for the rank of the indicator of its edge set, a vector on $v$ qubits
+supported in the weight-$k$ layer, and for its efficiency. The complete
 $k$-uniform hypergraph $K^{(k)}_s$ on $s$ vertices has edge indicator
 $\delta_{s,k}$. The rank of the uniform superposition over a linear
 code, the case in which the support is a subspace rather than a layer,
@@ -692,13 +703,18 @@ in~\eqref{eq:layerconst}. By Corollary~\ref{cor:transfer}, $c^{*}_3 >
 0$ would give the first superquadratic lower bound for the magic state,
 so the rest of this section reduces that problem to the positivity of
 one explicit hypergraph constant; whether any $c^{*}_k$ with $k \geq 2$
-is positive is open (Section~\ref{sec:open}). The product inequality makes
-positivity a single threshold in the weight: if $c^{*}_{k_0} = 0$ then
-$c^{*}_k \leq c^{*}_{k_0} c^{*}_{k - k_0} = 0$ for every $k > k_0$, so
-the set of $k \geq 1$ with $c^{*}_k > 0$ is either all of $\{1, 2,
-\dots\}$ or an initial segment $\{1, \dots, K\}$ with $K \geq 1$; in
-particular $c^{*}_3 > 0$ implies $c^{*}_2 > 0$. Theorem~\ref{thm:layerconst}
-and Proposition~\ref{prop:records} are proved in Appendix~\ref{app:lower}.
+is positive is open (Section~\ref{sec:open}).
+
+The product inequality makes positivity a single threshold in the
+weight. If $c^{*}_{k_0} = 0$ then
+\begin{equation*}
+    c^{*}_k \leq c^{*}_{k_0} c^{*}_{k - k_0} = 0
+\end{equation*}
+for every $k > k_0$, so the set of $k \geq 1$ with $c^{*}_k > 0$ is
+either all of $\{1, 2, \dots\}$ or an initial segment $\{1, \dots, K\}$
+with $K \geq 1$; in particular $c^{*}_3 > 0$ implies $c^{*}_2 > 0$.
+Theorem~\ref{thm:layerconst} and Proposition~\ref{prop:records} are
+proved in Appendix~\ref{app:lower}.
 
 \subsection{The first layer: \texorpdfstring{$c^{*}_1 = 1/2$}{c*_1 = 1/2}}
 \label{sec:lower}
@@ -734,8 +750,10 @@ $\alpha_x$ nonzero.
 For $k \geq 3$ no linear lower bound precedes~\eqref{eq:linear} in the
 work surveyed in Section~\ref{sec:intro}; the bound gives the exact
 value at every cell of Table~\ref{tab:values} that is not decided by the
-exclusion computation at $\dk{7}{2}$ of Section~\ref{sec:exact}. Proved
-in Appendix~\ref{app:lower}; the case $k = 1$ of the additive bound for
+exclusion computation at $\dk{7}{2}$ of Section~\ref{sec:exact}.
+
+Theorem~\ref{thm:W} and Corollary~\ref{thm:linear} are proved in
+Appendix~\ref{app:lower}. The case $k = 1$ of the additive bound for
 products of $W$ states in Section~\ref{sec:second} gives a second proof
 of the lower bound $\chi(\wst{n}) \geq \ceil{n/2}$ through a symmetry
 lemma, so the paper carries both the projection-separation proof and the
@@ -893,14 +911,14 @@ hence $\gamma(a, b) \geq 5$ for all $a \geq 3$, $b \geq 5$.
 \end{theorem}
 
 The lower bound in~\eqref{eq:twosided-gamma} is additive in $a$ and $b$
-and the upper bound multiplicative; the lower bound is attained at $(1,
-b)$, $(2, b)$, and $(3, 3)$, is strict by one at $(3, 4)$ and $(4, 4)$,
-where the product bound is the truth, and is strict by one at $(3, 5)$,
-$(3, 6)$, and $(4, 5)$, where at the first two cells the value also
+and the upper bound multiplicative. The lower bound is attained at $(1,
+b)$, $(2, b)$, and $(3, 3)$. It is strict by one at $(3, 4)$ and $(4,
+4)$, where the product bound is the truth, and is strict by one at $(3,
+5)$, $(3, 6)$, and $(4, 5)$, where at the first two cells the value also
 falls short of the product bound by one. Which of the two behaviors
 $\gamma(a, b)$ follows asymptotically is open (Section~\ref{sec:open}).
-Table~\ref{tab:gamma} lists the exact values. Proved in
-Appendix~\ref{app:second}.
+Table~\ref{tab:gamma} lists the exact values. The results of this
+subsection are proved in Appendix~\ref{app:second}.
 
 \begin{table}[ht]
 \centering
