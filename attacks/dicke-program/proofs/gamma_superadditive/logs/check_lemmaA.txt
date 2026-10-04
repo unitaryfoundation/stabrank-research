@@ -1,0 +1,5 @@
+(3,3): Lemma A identity holds for 384 (p,q,z,eta) cases (192 with theta = i); type-B identity holds for 180 cases
+(3,4): Lemma A identity holds for 768 (p,q,z,eta) cases (384 with theta = i); type-B identity holds for 684 cases
+(4,4): Lemma A identity holds for 3072 (p,q,z,eta) cases (1536 with theta = i); type-B identity holds for 2664 cases
+(4,5): Lemma A identity holds for 6144 (p,q,z,eta) cases (3072 with theta = i); type-B identity holds for 8880 cases
+(5,5): Lemma A identity holds for 20480 (p,q,z,eta) cases (10240 with theta = i); type-B identity holds for 29400 cases

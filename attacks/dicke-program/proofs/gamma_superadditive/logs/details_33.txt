@@ -1,0 +1,7 @@
+(3,3): typeA Paulis (reps) 24, theta imaginary 0, fixed subset of J- always: True
+  (side, |block cols|, |J-fixed|, min|J-| over coset) -> weighted count:
+    ('L', 3, 3, 3) 12
+    ('R', 3, 3, 3) 12
+  double kills (uL,uR,killed) weighted: []
+  double kills (uL,uR,dims of killed terms) weighted: []
+  decompositions whose best single kill keeps ab/2 edges (orbit,size,dims,minJL,minJR,maxkillL,maxkillR):
