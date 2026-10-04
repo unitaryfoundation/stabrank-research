@@ -4,7 +4,7 @@
 % Structure: abstract, introduction, a Results section with the statements
 % the abstract depends on and no proofs, a closing subsection naming the
 % results that moved to the supplement (the vetted notes in ../../series/),
-% a section of open problems, and appendices carrying every proof in full.
+% a section of concluding remarks, and appendices carrying every proof in full.
 % Open points are marked in the source with \todo{...} and render in red in
 % the PDF; grep for \todo to list them.
 %
@@ -142,7 +142,7 @@ basis states $\ket{x}$ over the strings $x \in \F_2^n$ of Hamming weight
 $k$. The Dicke states form a basis of the symmetric subspace,
 $\dk{n}{0}$ and $\dk{n}{n}$ are stabilizer states, and $\wst{n} =
 \dk{n}{1}$ is the $W$ state. The layers differ in difficulty. The
-first layer is settled in Theorem~\ref{thm:W}: $\chi(\wst{n}) =
+first layer is settled in Section~\ref{sec:lower}: $\chi(\wst{n}) =
 \ceil{n/2}$, by an induction that removes one term of a decomposition
 per step through a Pauli
 projection and recovers a copy of the target on two fewer qubits. The
@@ -217,9 +217,10 @@ state into three stabilizer states that is specific to the states $T$
 and $F$; for an arbitrary single-qubit state the same paper bounds the
 rank of $m$ copies by $O((m + 1) 2^{m/2})$, exponent $1/2$, through the
 spanning lemma of~\cite{watrous2018theory}, which was the
-state-independent bound before this work. Theorem~\ref{thm:lift} extends
-their mechanism to the whole symmetric subspace, so the exponent
-$\log_2(3)/4$ holds for every single-qubit tensor power, which improves
+state-independent bound before this work. The lifting theorem of
+Section~\ref{sec:spanning} extends their mechanism to the whole symmetric
+subspace, so the exponent $\log_2(3)/4$ holds for every single-qubit
+tensor power, which improves
 the bound $O(2^{m/2})$ on the generic rank whose improvement is asked
 for in~\cite{lovitz2022new}. The inequality $\chi(\text{output}) \leq
 \chi(T^{\otimes t})$ for a postselected Clifford circuit with $t$ gates
@@ -263,7 +264,7 @@ so do all constants of higher weight; positivity at $k = 3$ would be a
 superquadratic lower bound for the magic state.
 
 Section~\ref{sec:results} states the results, and every proof is in
-an appendix. Section~\ref{sec:open} states the open problems.
+an appendix. Section~\ref{sec:open} states the two open questions.
 Appendix~\ref{app:conventions} fixes conventions: stabilizer states
 as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
@@ -288,12 +289,14 @@ $\ket{1}$. The exponent of the spanning number is
     \label{eq:csym}
     \csym = \lim_{m \to \infty} \frac{\log_2 S(m)}{m},
 \end{equation}
-whose existence is part of Proposition~\ref{prop:submult}, and for a
-nonzero vector $\psi$ on any fixed number of qubits the exponent
-$c_\psi = \lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$ exists and equals
-the infimum of the sequence (Proposition~\ref{prop:cpsi}); $c_T$ is the
-case $\psi = T$. A state is a non-stabilizer state if it is not a scalar
-multiple of a stabilizer state.
+and for a nonzero vector $\psi$ on any fixed number of qubits the
+exponent is $c_\psi = \lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$, with
+$c_T$ the case $\psi = T$. Both limits exist and equal the infimum of
+their sequences, by Fekete's lemma, since $S(a + b) \leq S(a)\, S(b)$,
+proved in Appendix~\ref{app:spanning}, and $\chi(\psi^{\otimes (a +
+b)}) \leq \chi(\psi^{\otimes a})\, \chi(\psi^{\otimes b})$, proved in
+Appendix~\ref{app:conventions}. A state is a non-stabilizer state if it
+is not a scalar multiple of a stabilizer state.
 
 \begin{theorem}
 \label{thm:universal}
@@ -375,7 +378,7 @@ symmetric subspace of $m$ copies of $\complex^{2^d}$, each of whose
 $\binom{m + 2^d - 1}{2^d - 1}$ elements is prepared exactly by a
 postselected Clifford circuit with $(2^d - 1)(m - h(m))$ Toffoli gates,
 not through a circuit that prepares $\psi$; for $d = 1$ this is the
-Dicke basis and Theorem~\ref{thm:transfer}. The lower bound reduces
+Dicke basis and gives~\eqref{eq:transfer-intro}. The lower bound reduces
 $\psi$ to a non-stabilizer single-qubit state by a postselected map,
 using the Pauli-spectrum characterization of stabilizer
 states~\cite{gross2021schur} and the fact that the stabilizer states
@@ -644,8 +647,8 @@ $0.432$, $0.431$, $0.439$, $0.433$ for $m = 15, \dots, 20$. Along the
 lifts $S(n + 4a) \leq 3^a S(n)$ the ratio $m^{-1} \log_2 S(m)$
 decreases strictly to $\log_2(3)/4$ for every fixed $n$ and never
 reaches it. The lower bounds for $m \geq 7$ are $S(m) \geq m + 1$ and
-$S(7) \geq S(6) = 8$, so $S(7) \in \{8, \dots, 12\}$
-(Problem~\ref{prob:spanning}).
+$S(7) \geq S(6) = 8$, so $S(7) \in \{8, \dots, 12\}$, and the value of
+$S(7)$ is open.
 
 A vector on $m$ qubits is symmetric on a set $B$ of qubits if it is
 invariant up to a nonzero scalar under every permutation of $B$. The
@@ -731,11 +734,11 @@ where $o(1)$ refers to $n \to \infty$ at fixed $k$. Moreover $c^{*}_{k_1
     \vartheta = -\log_2 \bigl( 3^{1/4} - 1 \bigr) = 1.6617\ldots,
 \end{equation}
 so $c^{*}_k$ decays exponentially in $k$. The records at small $k$ are
-$c^{*}_1 = 1/2$ by Theorem~\ref{thm:W}, $c^{*}_2 \leq 3/16$, $c^{*}_3
-\leq 1/12$, $c^{*}_4 \leq 9/256$, $c^{*}_5 \leq 1/64$, and $c^{*}_6 \leq
-27/4096$; the bound at $k = 3$ comes from a $3$-uniform hypergraph of
-$36$ edges and rank $3$,
-namely $K^{(3)}_7$ plus one edge through an eighth vertex.
+$c^{*}_1 = 1/2$ by the $W$ rank $\chi(\wst{n}) = \ceil{n/2}$ of
+Section~\ref{sec:lower}, $c^{*}_2 \leq 3/16$, $c^{*}_3 \leq 1/12$,
+$c^{*}_4 \leq 9/256$, $c^{*}_5 \leq 1/64$, and $c^{*}_6 \leq 27/4096$;
+the bound at $k = 3$ comes from a $3$-uniform hypergraph of $36$ edges
+and rank $3$, namely $K^{(3)}_7$ plus one edge through an eighth vertex.
 \end{theorem}
 
 Theorem~\ref{thm:layerconst} is the general statement behind the exact
@@ -745,7 +748,7 @@ in~\eqref{eq:layerconst}. By Corollary~\ref{cor:transfer}, $c^{*}_3 >
 0$ would give the first superquadratic lower bound for the magic state,
 so the rest of this section reduces that problem to the positivity of
 one explicit hypergraph constant; whether any $c^{*}_k$ with $k \geq 2$
-is positive is Problem~\ref{prob:gamma}. The product inequality makes
+is positive is open (Section~\ref{sec:open}). The product inequality makes
 positivity a single threshold in the weight: if $c^{*}_{k_0} = 0$ then
 $c^{*}_k \leq c^{*}_{k_0} c^{*}_{k - k_0} = 0$ for every $k > k_0$, so
 the set of $k \geq 1$ with $c^{*}_k > 0$ is either all of $\{1, 2,
@@ -762,9 +765,9 @@ with the linear lower bound at every weight that follows from it.
 
 \begin{theorem}
 \label{thm:W}
-$\chi(\wst{n}) = \ceil{n/2}$ for every $n \geq 1$; equivalently $c^{*}_1
-= 1/2$, and the infimum in~\eqref{eq:layerconst} is attained at every
-even $s$. More generally, if $\alpha_1, \dots, \alpha_m$ are nonzero
+$\chi(\wst{n}) = \ceil{n/2}$ for every $n \geq 1$, so that $c^{*}_1 =
+1/2$ and the infimum over $s$ in~\eqref{eq:layerconst} is attained at
+every even $s$. More generally, if $\alpha_1, \dots, \alpha_m$ are nonzero
 complex numbers and $\zeta \in \complex$, then
 \begin{equation}
     \label{eq:W-weighted}
@@ -787,13 +790,14 @@ $\alpha_x$ nonzero.
 For $k \geq 3$ no linear lower bound precedes~\eqref{eq:linear} in the
 work surveyed in Section~\ref{sec:intro}; the bound gives the exact
 value at every cell of Table~\ref{tab:values} that is not decided by
-the exclusion of Theorem~\ref{thm:d72}. Proved in
-Appendix~\ref{app:lower}; the case $k = 1$ of Theorem~\ref{thm:wproduct},
-item 1, gives a second proof of the $W$ rank through a symmetry lemma,
+the exclusion computation at $\dk{7}{2}$ of Section~\ref{sec:exact}.
+Proved in Appendix~\ref{app:lower}; the case $k = 1$ of the additive
+bound for products of $W$ states in Section~\ref{sec:second} gives a
+second proof of the $W$ rank through a symmetry lemma,
 so the paper carries both the projection-separation proof and the
 symmetry-lemma proof.
-\todo{Labib's proof, ported from his manuscript; to be merged with his
-text and checked by him.}
+\todo{Labib's proof, ported from his manuscript and checked
+independently (review of 2026-10-04); to be merged with his text.}
 
 \subsection{The second layer and two copies of the \texorpdfstring{$W$}{W} state}
 \label{sec:second}
@@ -956,7 +960,7 @@ b)$, $(2, b)$, and $(3, 3)$, is strict by one at $(3, 4)$ and $(4, 4)$,
 where the product bound is the truth, and is strict by one at $(3, 5)$,
 $(3, 6)$, and $(4, 5)$, where at the first two cells the value also
 falls short of the product bound by one. Which of the two behaviors
-$\gamma(a, b)$ follows asymptotically is Problem~\ref{prob:gamma}.
+$\gamma(a, b)$ follows asymptotically is open (Section~\ref{sec:open}).
 Proved in Appendix~\ref{app:second}.
 
 \subsection{Exact values to eight qubits}
@@ -1152,51 +1156,24 @@ decompositions of $\psi_{3,4}$, and $1/2$ the largest constant at every
 decomposition of $\psi_{4,4}$. \todo{supplement: the series notes 1d,
 6b, 6c, 6g, 6h, 6i, 7, to be released as a companion document.}
 
-\section{Open problems}
+\section{Concluding remarks}
 \label{sec:open}
 
-\begin{problem}
-\label{prob:superquadratic}
-Is $\chi(\dk{n}{k}) = \omega(n^2)$ for some fixed $k \geq 3$? By
-Corollary~\ref{cor:transfer} any such bound gives a superquadratic
-exact-rank lower bound for the magic state with no logarithmic loss, and
-it would be the first for any explicit state. The layer must be at least
-$3$: $\chi(\wst{n}) = \ceil{n/2}$, and $\chi(\dk{n}{2}) \leq (3/32) n^2 +
-o(n^2)$. By Theorem~\ref{thm:layerconst}, $c^{*}_k > 0$ for any $k \geq
-3$ would be such a bound, and proving it means proving that the
-efficiency of $k$-uniform hypergraphs is bounded; by the product
-inequality of that theorem, $c^{*}_3 > 0$ implies $c^{*}_2 > 0$, which is
-Problem~\ref{prob:gamma}.
-\end{problem}
+Two questions remain open. The first is whether $c^{*}_3 > 0$, that
+is, whether $\chi(\dk{n}{3}) = \Omega(n^3)$. By
+Theorem~\ref{thm:layerconst} this asks whether the efficiency of
+$3$-uniform hypergraphs is bounded, and by Corollary~\ref{cor:transfer}
+a positive answer would be the first superquadratic lower bound on the
+exact stabilizer rank of the magic state, with no logarithmic loss. By
+the product inequality of Theorem~\ref{thm:layerconst}, $c^{*}_3 > 0$
+implies $c^{*}_2 > 0$.
 
-\begin{problem}
-\label{prob:gamma}
-Is $c^{*} > 0$, that is, $\chi(\dk{n}{2}) = \Theta(n^2)$? By the
-inequalities $c^{**}/4 \leq c^{*} \leq c^{**}/2$ of
-Section~\ref{sec:second} this is equivalent to $\gamma(m, m) =
-\Theta(m^2)$, the multiplicative side of~\eqref{eq:twosided-gamma}.
-Known (Theorem~\ref{thm:wproduct}): $2\ceil{m/2} - 1 \leq \gamma(m, m)
-\leq \ceil{m/2}^2$, $\gamma(3,3) = 3$, $\gamma(3,4) = \gamma(4,4) = 4$,
-$\gamma(3,5) = \gamma(3,6) = 5$, and $\gamma(4,5) \in \{5, 6\}$. One
-route is separability: if for some $c > 0$ and $a_0 \geq 1$ every
-optimal decomposition of $\psi_{a,b}$ with $a, b \geq a_0$ is
-$c$-separable in the sense of Section~\ref{sec:supplement}, then
-$\gamma(a, b) \geq (c/2)\, ab - (c a_0/2)(a + b)$ for all $a, b \geq
-1$, since a Pauli projector whose $X$-part has weight two on one side
-maps $\psi_{a,b}$ to a copy of $\psi_{a-2,b}$ or $\psi_{a,b-2}$ up to a
-stabilizer tensor factor and a drop of $cb$ per two rows accumulates to
-$(c/2)\, ab$; every optimal decomposition at $(3,3)$, $(3,4)$, and
-$(4,4)$ is $1/3$-separable, and whether some $c > 0$ works for all
-large $a$ and $b$ is open. Is $\gamma(4,5) = 5$ or $6$? By the
-reduction~\eqref{eq:reduce} this is a rank-$5$ question about the
-seven-qubit vector $g_3 \otimes g_4$, and a rank-$5$ exclusion would
-give $\gamma(4,5) = 6$ and, by monotonicity, $\gamma(5,5) \geq 6$.
-Beyond $(4,5)$ the smallest open cells are $(3,7)$, $(3,8)$, and
-$(4,6)$, where the lower bound $5$ of Theorem~\ref{thm:wproduct} stands
-against the upper bounds $7$, $7$, and $6$, the first two by
-subadditivity~\eqref{eq:subadd} from $(3,6)$ and $(3,1)$ and from
-$(3,6)$ and $(3,2)$, the third the product bound.
-\end{problem}
+The second is whether $c^{*}_2 > 0$, that is, whether $\chi(\dk{n}{2})
+= \Theta(n^2)$. By the inequalities $c^{**}/4 \leq c^{*} \leq c^{**}/2$
+of Section~\ref{sec:second} this is equivalent to $\gamma(m, m) =
+\Theta(m^2)$, the question whether two tensored $W$ states have
+quadratic rank, with the multiplicative side
+of~\eqref{eq:twosided-gamma} as the expected answer.
 
 \begin{conjecture}
 \label{conj:quarter}
@@ -1205,46 +1182,25 @@ $\gamma(a, b) \geq ab/4$ for all $a, b \geq 1$, with equality at $(2k,
 \end{conjecture}
 
 The conjecture holds at every cell with $ab \leq 20$
-(Proposition~\ref{prop:gamma-small} and Theorem~\ref{thm:wproduct}), and
-the first cells whose values can refute it are $(3,7)$, $(3,8)$, and
-$(4,6)$, at each of which the lower bound $5$ would do so
-(Problem~\ref{prob:gamma}). Every construction available has asymptotic
-ratio $1/4$, and the conjecture would give $\chi(\dk{n}{2}) =
-\Theta(n^2)$ with $1/16 \leq c^{*} \leq 3/32$. \todo{Labib's input on
-the two-copy $W$ question: whether the projection-separation induction
-has a product version in which a projection kills a term while deleting
-a bounded number of edges of $K_{m,m}$ rather than a whole star, and
-whether cancellation in an optimal decomposition of $\wst{m} \otimes
-\wst{m}$ can be controlled using the bounded block structure of the
-layer restriction of a stabilizer state.}
-
-\begin{problem}
-\label{prob:cells}
-Determine $\chi(\dk{7}{2})$, $\chi(\dk{8}{2})$, and $\chi(\dk{8}{3})$,
-each in $\{5, 6\}$. Since $\dk{7}{2}$ is a slice of both eight-qubit
-states, a rank-$5$ exclusion at $(7,2)$ would settle all three cells at
-$6$ and complete Table~\ref{tab:values}. The design of
-Appendix~\ref{app:exclusion} applies at rank $5$ with five-term base
-covers and up to three hidden terms; by estimate the base slice has on
-the order of $10^7$ to $10^8$ independent five-term covers, and three
-item classes new at rank $5$ need matchers that do not yet exist.
-\end{problem}
-
-\begin{problem}
-\label{prob:spanning}
-Is $c_T = \csym$? Known (Corollary~\ref{cor:csym}): $c_T \leq \csym
-\leq \log_2(3)/4 = 0.3962\ldots$, with strict inequality of the finite
-values at $m = 4$, and the record upper bound on $c_T$ is the same
-number~\cite{qassim2021improved}. Is $\csym = \log_2(3)/4$? Along the
-lifts of Theorem~\ref{thm:lift} the ratio $m^{-1} \log_2 S(m)$
-decreases strictly to $\log_2(3)/4$ and never reaches it: is the
-infimum attained at a finite $m$, and does any spanning set have
-$m^{-1} \log_2 S(m) < \log_2(3)/4$? Is the growth rate of
-$\chi(\dk{2m}{m})$ per $m$ equal to $\csym$, to $2 \csym$, or strictly
-between? Determine $S(7) \in \{8, \dots, 12\}$. By
-Theorem~\ref{thm:equivalence} each value of $S(m)$ is the exact rank of
-one explicit vector $\phi_z^{\otimes m}$ with $z$ transcendental.
-\end{problem}
+(Proposition~\ref{prop:gamma-small} and Theorem~\ref{thm:wproduct}), the
+first cells whose values can refute it are $(3,7)$, $(3,8)$, and
+$(4,6)$, at each of which the lower bound $5$ would do so, and it would
+give $\chi(\dk{n}{2}) = \Theta(n^2)$ with $1/16 \leq c^{*} \leq 3/32$.
+One route is separability: if for some $c > 0$ and $a_0 \geq 1$ every
+optimal decomposition of $\psi_{a,b}$ with $a, b \geq a_0$ is
+$c$-separable in the sense of Section~\ref{sec:supplement}, then
+$\gamma(a, b) \geq (c/2)\, ab - (c a_0/2)(a + b)$ for all $a, b \geq
+1$, since a Pauli projector whose $X$-part has weight two on one side
+maps $\psi_{a,b}$ to a copy of $\psi_{a-2,b}$ or $\psi_{a,b-2}$ up to a
+stabilizer tensor factor, and a drop of $cb$ per two rows accumulates
+to $(c/2)\, ab$; every optimal decomposition at $(3,3)$, $(3,4)$, and
+$(4,4)$ is $1/3$-separable. \todo{Labib's input on the two-copy $W$
+question: whether the projection-separation induction has a product
+version in which a projection kills a term while deleting a bounded
+number of edges of $K_{m,m}$ rather than a whole star, and whether
+cancellation in an optimal decomposition of $\wst{m} \otimes \wst{m}$
+can be controlled using the bounded block structure of the layer
+restriction of a stabilizer state.}
 
 \section*{Acknowledgments}
 
@@ -1267,15 +1223,17 @@ ALCC-ERCAP0040673.
 
 This appendix fixes the notation and the elementary facts used
 throughout: stabilizer states as phased indicators of affine flats, the
-stabilizer rank, Dicke states and the symmetric subspace, the spanning
-number, projection monotonicity, and the exponents $c_T$ and $\csym$.
+stabilizer rank, Dicke states and the symmetric subspace, the
+permutation-symmetric stabilizer states, the spanning number, projection
+monotonicity, and the exponents $c_T$ and $\csym$.
 Statements marked machine-checked are theorems verified by a proof
 assistant (Lean 4 with Mathlib) against the canonical-form definition of
 a stabilizer state below; exact computations are finite enumerations in
 integer arithmetic
 with a stored record. The machine-checked statements are the explicit
-witnesses of Table~\ref{tab:values}, Proposition~\ref{thm:nonstab},
-Corollary~\ref{cor:pascal}, and the first inequality of
+witnesses of Table~\ref{tab:values}, the statement that no $\dk{n}{k}$
+with $n \geq 3$ and $0 < k < n$ is a scalar multiple of a stabilizer
+state, Corollary~\ref{cor:pascal}, and the first inequality of
 Theorem~\ref{thm:transfer} for every $n$ and every $k \leq n$, with the
 exact count $n - h(n)$: the step lemmas (rank monotonicity under the
 gates and projectors the circuit uses, the injection identity, garbage
@@ -1313,7 +1271,11 @@ Z^z$ with $a, z \in \F_2^n$, acting by
     \label{eq:pauli}
     X^a Z^z \ket{x} = (-1)^{\ip{z}{x}} \ket{x + a};
 \end{equation}
-we call $a$ the $X$-part. An $n$-qubit stabilizer state is a nonzero
+we call $a$ the $X$-part and $z$ the $Z$-part. As functions on $\F_2^n$,
+$(X^a Z^z \psi)(x) = (-1)^{\ip{z}{x + a}}\, \psi(x + a)$. A Hermitian
+Pauli operator is $\theta X^a Z^z$ with $\theta \in \{\pm 1, \pm i\}$
+chosen so that its square is $\I$; its eigenvalues are $\pm 1$. An
+$n$-qubit stabilizer state is a nonzero
 vector fixed, up to a phase, by an abelian group of $2^n$ Pauli
 operators. Every such vector is, up to a nonzero scalar, of the form
 \begin{equation}
@@ -1379,7 +1341,10 @@ stabilizer states whose span contains $\psi$,
 \end{equation}
 and $\chi(0) = 0$. The rank is invariant under nonzero scalars, so we
 work with unnormalized vectors whenever convenient, and $\chi(\psi) =
-1$ exactly when $\psi$ is a scalar multiple of a stabilizer state. A
+1$ exactly when $\psi$ is a scalar multiple of a stabilizer state. These
+conventions extend to $n = 0$: the space of zero qubits is $\complex$,
+its stabilizer states are the nonzero scalars, and $\chi(c) = 1$ for
+every $c \neq 0$. A
 decomposition of $\psi$ is a finite set $\mathcal{D}$ of stabilizer states with
 $\psi \in \Span(\mathcal{D})$; it is minimal if no proper subset of
 $\mathcal{D}$ spans
@@ -1412,7 +1377,8 @@ let $\Pi^{\epsilon}_{Q} = (\I + \epsilon Q)/2$ be the projector onto
 the $\epsilon$-eigenspace of $Q$. The restriction of an $n$-qubit
 vector $\psi$ to the hyperplane $\{x_p = \beta\}$ is the
 $(n-1)$-qubit vector $y \mapsto \psi(y_1, \dots, y_{p-1}, \beta, y_p,
-\dots, y_{n-1})$, obtained by freezing the coordinate $p$ and deleting
+\dots, y_{n-1})$, a scalar when $n = 1$, obtained by freezing the
+coordinate $p$ and deleting
 it.
 
 \begin{lemma}
@@ -1497,6 +1463,29 @@ so that $\phi_z^{\otimes n}(x) = z^{\abs{x}}$ and $\phi_z^{\otimes n}
 \phi_{\omega}$ with $\omega = e^{i\pi/4}$, that is, $T = \ket{0} +
 \omega \ket{1}$, unnormalized.
 
+\begin{proposition}
+\label{thm:nonstab}
+Let $n \geq 3$ and $0 < k < n$. Then $\dk{n}{k}$ is not a scalar
+multiple of a stabilizer state, and $\chi(\dk{n}{k}) \geq 2$.
+\end{proposition}
+
+\begin{proof}
+The support of a stabilizer state is an affine subspace of $\F_2^n$,
+hence closed under $x \mapsto x + y + z$ for any three of its points.
+Suppose first $k \leq n - 2$. Choose a set $A \subseteq \{4, \dots, n\}$
+of size $k - 1$, which is possible because $n - 3 \geq k - 1$, and let
+$x$, $y$, $z$ be the indicators of $A \cup \{1\}$, $A \cup \{2\}$, and
+$A \cup \{3\}$. All three have weight $k$, and $x + y + z$ is the
+indicator of $A \cup \{1, 2, 3\}$, of weight $k + 2$, which is outside
+the support of $\dk{n}{k}$. If $k = n - 1$, let $x$, $y$, $z$ be the
+complements of $e_1$, $e_2$, and $e_3$; they have weight $n - 1$ and
+their sum is the complement of $e_1 + e_2 + e_3$, of weight $n - 3 \neq
+n - 1$. In both cases the support of $\dk{n}{k}$ is not affine, so
+$\dk{n}{k}$ is not a scalar multiple of a stabilizer state, and a
+decomposition with one term is impossible. This statement is
+machine-checked.
+\end{proof}
+
 Write $E_n$ for the set of strings of even Hamming weight, a linear
 subspace of $\F_2^n$ of codimension one, and for $\epsilon \in \{0,
 1\}$ let $P_{n,\epsilon}$ be the set of strings $x \in \F_2^n$ with
@@ -1508,11 +1497,13 @@ $\abs{x} \equiv \epsilon$ modulo $2$, so that $P_{n,0} = E_n$. Let
     v_{n,\epsilon} = \sum_{x \in P_{n,\epsilon}} i^{\abs{x}} \ket{x}
 \end{equation}
 be the unnormalized indicator of the parity class and its image under
-$S^{\otimes n}$; both are stabilizer states
-(Proposition~\ref{thm:structure}). For an integer $k$ we write
-$u_{n,k}$ and $v_{n,k}$ for the vectors with $\epsilon \equiv k$ modulo
-$2$. We also write $\ket{+} = \ket{0} + \ket{1}$, unnormalized, and use
-that $\binom{m}{2}$ modulo $2$ depends only on $m$ modulo $4$.
+$S^{\otimes n}$; both are stabilizer states, $u_{n,\epsilon}$ as the
+indicator of the affine hyperplane $P_{n,\epsilon}$ and $v_{n,\epsilon}$
+as its image under the Clifford unitary $S^{\otimes n}$. For an integer
+$k$ we write $u_{n,k}$ and $v_{n,k}$ for the vectors with $\epsilon
+\equiv k$ modulo $2$. We also write $\ket{+} = \ket{0} + \ket{1}$,
+unnormalized, and use that $\binom{m}{2}$ modulo $2$ depends only on $m$
+modulo $4$.
 
 For an $n$-qubit vector $t$ there are unique $(n-1)$-qubit vectors $a$
 and $b$ with
@@ -1533,6 +1524,286 @@ $\Lam{v}{2}$. In this notation $\delta_{n,2} = \ind{E(K_n)}$ for the
 complete graph $K_n$, and $\ind{E(K_{a,b})} = \delta_{a,1} \otimes
 \delta_{b,1}$ for the complete bipartite graph $K_{a,b}$ with its two
 sides on the first $a$ and the last $b$ qubits.
+
+\subsection{Permutation-symmetric stabilizer states}
+
+\begin{proposition}
+\label{thm:structure}
+Let $n \geq 3$ and let $s$ be an $n$-qubit stabilizer state that is
+permutation-symmetric up to phase. Then the support of $s$ is one of
+the six sets $\{0^n\}$, $\{1^n\}$, $\{0^n, 1^n\}$, $E_n$, $\F_2^n
+\setminus E_n$, and $\F_2^n$, and the amplitude $s(x)$ depends only on
+$\abs{x}$. Up to a global scalar, the amplitude on the support is as
+follows.
+\begin{enumerate}
+\item If the support is $\F_2^n$, there are $c \in \integer_4$ and $a
+\in \{0, 1\}$ with
+\begin{equation}
+    \label{eq:sym-amplitude}
+    s(x) = i^{c \abs{x}} (-1)^{a \binom{\abs{x}}{2}}
+\end{equation}
+for every $x$; these are the eight states $K_n^{a} (S^{\otimes n})^{c}
+\ket{+}^{\otimes n}$.
+\item If the support is a parity class, there is $a \in \{0, 1\}$ with
+$s(x) = (-1)^{a \binom{\abs{x}}{2}}$ on the class; these are the four
+restrictions of the states of item 1 to a parity class.
+\item If the support is $\{0^n, 1^n\}$, then $s = \ket{0^n} + i^{c}
+\ket{1^n}$ for some $c \in \integer_4$.
+\item If the support is a point, $s$ is $\ket{0^n}$ or $\ket{1^n}$.
+\end{enumerate}
+Conversely each of these eighteen vectors is a stabilizer state that is
+permutation-symmetric up to phase.
+\end{proposition}
+
+\begin{proof}
+Let $A$ be the support of $s$, an affine subspace by the canonical
+form~\eqref{eq:canonical}, and let $V$ be its direction space. Since
+$P_\pi s$ is a scalar multiple of $s$ for every $\pi$, the sets $A$ and
+$V$ are invariant under every permutation of coordinates.
+
+We first show that $V$ is one of $\{0\}$, $\langle 1^n \rangle$, $E_n$,
+and $\F_2^n$. If every vector of $V$ is constant, then $V \subseteq
+\{0^n, 1^n\}$ and $V$ is $\{0\}$ or $\langle 1^n \rangle$. Otherwise
+$V$ contains a vector $v$ with $v_i = 1$ and $v_j = 0$ for some $i \neq
+j$; if $\tau$ is the transposition of $i$ and $j$ then $v + \tau v =
+e_i + e_j$ lies in $V$, and applying all permutations shows that every
+$e_a + e_b$ lies in $V$. These vectors span $E_n$, which has
+codimension one, so $V$ is $E_n$ or $\F_2^n$.
+
+Next, $A = x_0 + V$ is an invariant coset. If $V = \F_2^n$ then $A =
+\F_2^n$. If $V = E_n$ then $A$ is one of the two parity classes, both
+of which are invariant. If $V = \langle 1^n \rangle$ then $A = \{x_0,
+x_0 + 1^n\}$; if $x_0$ had both a $0$ and a $1$, the transposition
+exchanging them would map $x_0$ to a string at Hamming distance $2$
+from $x_0$, which is neither $x_0$ nor its complement (at distance $n
+\geq 3$), so $A$ would not be invariant; hence $x_0 \in \{0^n, 1^n\}$
+and $A = \{0^n, 1^n\}$. If $V = \{0\}$ then $A = \{x_0\}$ with $x_0$
+fixed by every permutation, so $x_0 \in \{0^n, 1^n\}$. This gives the
+six supports.
+
+For the dependence on the weight, write $P_\pi s = \lambda_\pi s$.
+Since $\pi \mapsto P_\pi$ is a group action and $s \neq 0$, the map
+$\pi \mapsto \lambda_\pi$ is a homomorphism from the symmetric group to
+$\complex^{\times}$, hence trivial or the sign character. For $n \geq
+3$ every string $x$ has two equal bits, so $x$ is fixed by a
+transposition $\tau$; evaluating $P_\tau s = \lambda_\tau s$ at a
+string $x$ of the support fixed by $\tau$ gives $s(x) = \lambda_\tau
+s(x)$ with $s(x) \neq 0$, so $\lambda_\tau = 1$. All transpositions are
+conjugate, so $\lambda$ is trivial and $s(\pi x) = s(x)$ for every
+permutation, that is, $s(x)$ depends only on $\abs{x}$.
+
+Items 3 and 4 follow: on a point the amplitude is a constant, and on
+$\{0^n, 1^n\}$ the canonical form with $d = 1$ gives the amplitude $1$
+at $0^n$ and $i^{l_1}$ at $1^n$, with $l_1 \in \integer_4$ arbitrary.
+
+Suppose $A = \F_2^n$. Taking $y = x$ in the canonical form, the phase
+is $s(x) = i^{\varphi(x)}$ with
+\begin{equation}
+    \label{eq:full-phase}
+    \varphi(x) = \sum_j c_j x_j + 2 \sum_{i < j} a_{ij} x_i x_j
+\end{equation}
+modulo $4$, for some $c_j \in \integer_4$ and $a_{ij} \in \{0, 1\}$,
+the bits $x_j$ read as integers. Evaluating at $e_j$ gives
+$\varphi(e_j) = c_j$, and since all $e_j$ have weight $1$, $c_j = c$
+for a single $c$. Evaluating at $e_i + e_j$ gives $2c + 2 a_{ij}$, and
+since all these strings have weight $2$, $a_{ij} = a$ for a single $a$.
+Hence $\varphi(x) = c \abs{x} + 2a \binom{\abs{x}}{2}$, which
+is~\eqref{eq:sym-amplitude}. The vector $\ket{+}^{\otimes n}$ has
+constant amplitude on $\F_2^n$, $S^{\otimes n}$ multiplies the
+amplitude at $x$ by $i^{\abs{x}}$, and $K_n$ multiplies it by
+$(-1)^{\binom{\abs{x}}{2}}$, so~\eqref{eq:sym-amplitude} is the
+amplitude of $K_n^a (S^{\otimes n})^c \ket{+}^{\otimes n}$; the eight
+pairs $(c, a)$ give eight distinct vectors, since $c$ is read off at
+weight $1$ and then $a$ at weight $2$.
+
+Suppose $A = E_n$. The first $n - 1$ bits are affine coordinates on
+$A$, so $s(x) = i^{\varphi(x)}$ with $\varphi(x) = \sum_{j < n} c_j x_j
++ 2 \sum_{i < j < n} a_{ij} x_i x_j$ modulo $4$. The strings $e_j +
+e_n$ for $j < n$ all have weight $2$ and coordinates $y = e_j$, so $c_j
+= c$ for all $j < n$; the strings $e_i + e_j$ with $i < j < n$ also
+have weight $2$ and coordinates $y = e_i + e_j$, so $2c + 2a_{ij}
+\equiv c$ modulo $4$, that is, $c$ is even and $a_{ij} = c/2 =: a$ for
+all $i < j < n$. Writing $m' = \abs{(x_1, \dots, x_{n-1})}$ we get
+$\varphi(x) = 2a m' + 2a \binom{m'}{2} = 2a \binom{m' + 1}{2}$. If $x_n
+= 0$ then $m' = \abs{x}$ is even and $\binom{m' + 1}{2} - \binom{m'}{2}
+= m'$ is even; if $x_n = 1$ then $m' + 1 = \abs{x}$. In both cases
+$\varphi(x) \equiv 2a \binom{\abs{x}}{2}$ modulo $4$. The odd class $A
+= e_n + E_n$ is handled in the same coordinates with base point $e_n$,
+so that $x_n = 1 + m'$ modulo $2$: the strings $e_n$ and $e_j$ for $j <
+n$ have weight $1$ and coordinates $y = 0$ and $y = e_j$, which forces
+$c_j = \varphi(e_j) = \varphi(0) = 0$; the strings $e_i + e_j + e_n$
+with $i < j < n$ have weight $3$ and coordinates $e_i + e_j$, which
+forces $a_{ij} = a$ for a single $a$; hence $\varphi(x) = 2a
+\binom{m'}{2}$. If $x_n = 0$ then $m' = \abs{x}$; if $x_n = 1$ then
+$m'$ is even and $\abs{x} = m' + 1$, so $\binom{\abs{x}}{2} =
+\binom{m'}{2} + m' \equiv \binom{m'}{2}$ modulo $2$. Either way
+$\varphi(x) \equiv 2a \binom{\abs{x}}{2}$ modulo $4$. These restricted
+vectors are $\pi_A K_n^a \ket{+}^{\otimes n}$ for the projector $\pi_A$
+onto the class, and they are stabilizer states: $\ket{+}^{\otimes n}
+\pm \ket{-}^{\otimes n}$ are the two parity indicators up to scalars,
+both stabilizer states as Hadamard images of $\ket{0^n} \pm \ket{1^n}$,
+and $K_n$ is Clifford. The restrictions of the eight full-support
+states to a class collapse to two per class because on a parity class
+$i^{c\abs{x}}$ is a constant times $(-1)^{c \binom{\abs{x}}{2}}$: for
+$\abs{x}$ even, $i^{\abs{x}} = (-1)^{\abs{x}/2} =
+(-1)^{\binom{\abs{x}}{2}}$, and for $\abs{x}$ odd, $i^{\abs{x}} = i
+(-1)^{(\abs{x}-1)/2} = i (-1)^{\binom{\abs{x}}{2}}$.
+
+For the converse, the states of items 1 and 2 were just shown to be
+stabilizer states, and $\ket{0^n} + i^c \ket{1^n}$ has the canonical
+form with $d = 1$, $W = 1^n$, and $l = c$. Every listed vector has an
+amplitude depending only on the weight, so it is fixed by every
+$P_\pi$.
+\end{proof}
+
+\begin{proposition}
+\label{prop:sym}
+For $0 \leq k \leq n$ the vector $t_{n,k} = (u_{n,k} + (-i)^k
+v_{n,k})/2$ is the indicator of the strings whose weight is congruent
+to $k$ modulo $4$, so $\chi(t_{n,k}) \leq 2$. Consequently, writing
+$M_{n,k}$ for the set of $m \in \{0, \dots, n\}$ with $m \equiv k$
+modulo $4$ and $m \neq k$,
+\begin{equation}
+    \label{eq:sym-bound}
+    \chi(\dk{n}{k}) \leq 2 + \sum_{m \in M_{n,k}} \chi(\dk{n}{m}),
+\end{equation}
+and when $M_{n,k} = \{0, n\}$ the two endpoint terms merge into the
+single stabilizer state $\ket{0^n} + \ket{1^n}$, so that
+$\chi(\dk{n}{k}) \leq 3$.
+\end{proposition}
+
+\begin{proof}
+Every $x$ in the parity class of $k$ has $\abs{x} = k + 2j$ for an
+integer $j$, so $i^{\abs{x}} = i^k (-1)^j$ and $(-i)^k v_{n,k} =
+\sum_x (-1)^{j} \ket{x}$ over the class. Adding $u_{n,k}$ and halving
+leaves at $x$ the coefficient $(1 + (-1)^j)/2$, which is $1$ when $j$
+is even, that is, when $\abs{x} \equiv k$ modulo $4$, and $0$
+otherwise. For the bound, $t_{n,k} = \delta_{n,k} + \sum_{m \in
+M_{n,k}} \delta_{n,m}$, so
+\begin{equation}
+    \label{eq:sym-solve}
+    \delta_{n,k} = t_{n,k} - \sum_{m \in M_{n,k}} \delta_{n,m}.
+\end{equation}
+The vector $t_{n,k}$ is in the span of the two stabilizer states
+$u_{n,k}$ and $v_{n,k}$, each $\delta_{n,m}$ has rank $\chi(\dk{n}{m})$,
+and $\chi$ is subadditive; this gives~\eqref{eq:sym-bound}. When
+$M_{n,k} = \{0, n\}$ the two terms $\delta_{n,0} + \delta_{n,n} =
+\ket{0^n} + \ket{1^n}$ form one stabilizer state
+(Proposition~\ref{thm:structure}, item 3), so three terms suffice.
+\end{proof}
+
+The proposition gives every upper bound in Table~\ref{tab:values}
+outside the $W$ column: two terms for $\dk{4}{2}$, $\dk{5}{2}$, and
+$\dk{6}{3}$ (the weight is alone in its class), three terms for
+$\dk{6}{2}$ and $\dk{7}{3}$ (the class also contains $n$), three terms
+for $\dk{8}{4}$ (the class $\{0, 4, 8\}$ with the merged endpoints), and
+$2 + \chi(\wst{8}) = 6$ terms for $\dk{8}{3}$, whose class $\{3, 7\}$
+contains the weight $7$ with $\delta_{8,7} = X^{\otimes 8}
+\delta_{8,1}$ of rank $\chi(\wst{8}) = 4$. The condition for two
+terms, that $k$ be alone in its class, says $k - 4 < 0$ and $k + 4 >
+n$, that is, $k \leq 3$ and $n \leq k + 3$; the condition $n \leq k +
+3$ alone is not sufficient, since for $k \geq 4$ the class of $k$
+contains the interior weight $k - 4$, and indeed $\chi(\dk{7}{4}) =
+\chi(\dk{7}{3}) = 3$.
+
+Let $V_n \subseteq \Sym_n$ denote the span of the permutation-symmetric
+stabilizer states. Since the amplitude of a symmetric vector is a
+function $g$ of the weight $m \in \{0, \dots, n\}$,
+Proposition~\ref{thm:structure} describes $V_n$ as a space of functions
+on $\{0, \dots, n\}$.
+
+\begin{corollary}
+\label{cor:span}
+Let $n \geq 3$. The space $V_n$ consists of the functions $g$ on $\{0,
+\dots, n\}$ with $g(m) = g(m + 4)$ whenever $1 \leq m < m + 4 \leq n -
+1$, and $\dim V_n = \min(n + 1, 6)$. For $0 < k < n$, the Dicke state
+$\dk{n}{k}$ lies in $V_n$ if and only if every weight $m \in \{0,
+\dots, n\}$ with $m \equiv k$ modulo $4$ and $m \neq k$ lies in $\{0,
+n\}$. When this holds, $\chi(\dk{n}{k}) = 2$ if $k$ is alone in its
+residue class within $\{0, \dots, n\}$, and $\chi(\dk{n}{k}) \leq 3$
+otherwise.
+\end{corollary}
+
+\begin{proof}
+We work in the space $\complex^{\{0, \dots, n\}}$ of functions of the
+weight. Let $Q$ be the subspace of functions of $m$ modulo $4$ and let
+$\Delta = \Span(\ket{0}, \ket{n})$ be spanned by the point masses at
+$0$ and $n$. By Proposition~\ref{thm:structure}, the symmetric stabilizer
+states span exactly $Q + \Delta$: the four characters $m \mapsto
+i^{cm}$ are the states of item 1 with $a = 0$ and they span $Q$
+(Fourier analysis on $\integer_4$); the remaining states of items 1
+and 2 are functions of $m$ modulo $4$ times parity indicators, which
+lie in $Q$; and the states of items 3 and 4 lie in $\Delta$. A function
+$g$ lies in $Q + \Delta$ exactly when it is a function of $m$ modulo
+$4$ on the interior $\{1, \dots, n - 1\}$, which is the stated
+description. The dimension is $4 + 2 = 6$ once $Q \cap \Delta = 0$,
+which holds for $n \geq 5$ because a function of $m$ modulo $4$
+supported on $\{0, n\}$ vanishes at the interior points $4$ and $n - 4$
+of the same classes; for $n = 3, 4$ every function on $\{0, \dots, n\}$
+satisfies the description and $\dim V_n = n + 1$.
+
+Now let $f = g + \alpha \ket{0} + \beta \ket{n}$ with $g \in Q$. If $m
+\equiv k$ modulo $4$ with $m \notin \{0, n\}$ then $f(m) = g(m) = g(k)
+= f(k)$, using $k \notin \{0, n\}$; so if such an $m \neq k$ exists,
+the point mass $\ket{k}$ is not in $Q + \Delta$. Conversely, if no such
+$m$ exists, let $g$ be the indicator of the residue class of $k$ modulo
+$4$, an element of $Q$; then $\ket{k} = g - [0 \equiv k]\, \ket{0} - [n
+\equiv k]\, \ket{n}$ lies in $Q + \Delta$, where $[0 \equiv k]$ and $[n
+\equiv k]$ are $1$ or $0$ according to whether the congruence modulo
+$4$ holds. The rank statements are Proposition~\ref{prop:sym} together
+with $\chi(\dk{n}{k}) \geq 2$ from Proposition~\ref{thm:nonstab}.
+\end{proof}
+
+For $\wst{n}$ the condition of the corollary holds exactly for $n \leq
+5$, matching the observation of~\cite{bravyi2016trading} for
+$H^{\otimes n}$, and every minimal decomposition of $\wst{6}$ and
+$\wst{7}$ uses non-symmetric terms. Any lower bound above $3$ for a
+Dicke state must therefore argue about non-symmetric terms, which is
+what the enumerations of Appendix~\ref{app:exact} do.
+
+\begin{proposition}
+\label{prop:block}
+For positive integers $a$ and $b$ with $a + b = n$ and for $0 \leq k
+\leq n$,
+\begin{equation}
+    \label{eq:block}
+    \dk{n}{k} = \sum_{j} \sqrt{\frac{\binom{a}{j} \binom{b}{k-j}}
+        {\binom{n}{k}}}\, \dk{a}{j} \otimes \dk{b}{k-j},
+    \qquad
+    \chi(\dk{n}{k}) \leq \sum_{j} \chi(\dk{a}{j})\, \chi(\dk{b}{k-j}),
+\end{equation}
+both sums running over $\max(0, k - b) \leq j \leq \min(a, k)$.
+\end{proposition}
+
+\begin{proof}
+A string $x \in \F_2^n$ of weight $k$ is a pair $(x', x'')$ with $x'
+\in \F_2^a$ of some weight $j$ and $x'' \in \F_2^b$ of weight $k - j$,
+so $\delta_{n,k} = \sum_j \delta_{a,j} \otimes \delta_{b,k-j}$;
+dividing by $\binom{n}{k}^{1/2}$ and inserting the normalizations of
+the factors gives the identity. The bound follows from the
+submultiplicativity and subadditivity~\eqref{eq:subadd} of $\chi$.
+\end{proof}
+
+For $k = 1$ and $a = 2$ the identity is the recursion behind the
+pairing decomposition of $\wst{n}$, $\floor{n/2}$ Bell pairs on disjoint
+qubit pairs plus one basis state when $n$ is odd, which attains
+$\chi(\wst{n}) = \ceil{n/2}$. Outside the $W$ column the block
+bound is not tight at any exact cell of Table~\ref{tab:values}; with $a
+= 2$ it gives the seven-term block witness $\delta_{8,2} = \ket{00}
+\otimes \delta_{6,2} + (\ket{01} + \ket{10}) \otimes \delta_{6,1} +
+\ket{11} \otimes \ket{0^6}$ at $(8,2)$, which the six-term
+identity~\eqref{eq:d82} improves.
+
+The observation of~\cite{bravyi2016trading} that $H^{\otimes 6}$ lies
+outside the span of the symmetric six-qubit stabilizer states while
+$H^{\otimes n}$ lies in it for $n \leq 5$ is the same phenomenon as
+Proposition~\ref{thm:structure}; the local-unitary classification of
+symmetric states with infinite stabilizer in~\cite{cenci2010symmetric}
+includes the Dicke states, the local Pauli stabilizers of symmetric
+hypergraph states are characterized in~\cite{lyons2017local}, and a
+graph state is permutation-symmetric exactly when its graph is
+complete~\cite{dejesus2026symmetric}, but none of these states the
+modulo-$4$ property.
 
 \subsection{Spanning numbers and exponents}
 
@@ -2444,8 +2715,9 @@ $\phi_z$, with $\psi^{\otimes m} \in \Sym_m$, so $\chi(\psi^{\otimes m})
 dividing by $m$, and passing to the limit gives $c_\psi \leq \csym$, and
 $c_T \leq \csym \leq 4 c_T$ was shown above; the lower bound
 $c_T/3 \leq c_\psi$ is Theorem~\ref{thm:universal}. Finally, for $z$
-transcendental over $\Qi$, Proposition~\ref{thm:generic} gives
-$\chi(\phi_z^{\otimes m}) = S(m)$ for every $m$.
+transcendental over $\Qi$, $\chi(\phi_z^{\otimes m}) = S(m)$ for every
+$m$, the equality case of the generic-rank statement proved in
+Appendix~\ref{app:spanning}.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:quadratic}]
@@ -2917,29 +3189,6 @@ inequality~\eqref{eq:middle}.
 constants, linear bounds, and the \texorpdfstring{$W$}{W} theorem}
 \label{app:lower}
 
-\begin{proposition}
-\label{thm:nonstab}
-Let $n \geq 3$ and $0 < k < n$. Then $\dk{n}{k}$ is not a scalar
-multiple of a stabilizer state, and $\chi(\dk{n}{k}) \geq 2$.
-\end{proposition}
-
-\begin{proof}
-The support of a stabilizer state is an affine subspace of $\F_2^n$,
-hence closed under $x \mapsto x + y + z$ for any three of its points.
-Suppose first $k \leq n - 2$. Choose a set $A \subseteq \{4, \dots, n\}$
-of size $k - 1$, which is possible because $n - 3 \geq k - 1$, and let
-$x$, $y$, $z$ be the indicators of $A \cup \{1\}$, $A \cup \{2\}$, and
-$A \cup \{3\}$. All three have weight $k$, and $x + y + z$ is the
-indicator of $A \cup \{1, 2, 3\}$, of weight $k + 2$, which is outside
-the support of $\dk{n}{k}$. If $k = n - 1$, let $x$, $y$, $z$ be the
-complements of $e_1$, $e_2$, and $e_3$; they have weight $n - 1$ and
-their sum is the complement of $e_1 + e_2 + e_3$, of weight $n - 3 \neq
-n - 1$. In both cases the support of $\dk{n}{k}$ is not affine, so
-$\dk{n}{k}$ is not a scalar multiple of a stabilizer state, and a
-decomposition with one term is impossible. This statement is
-machine-checked.
-\end{proof}
-
 \begin{proof}[Proof of Corollary~\ref{cor:pascal}]
 The slices of $\delta_{n,k}$ along the first qubit are $\delta_{n-1,k}$
 and $\delta_{n-1,k-1}$ by~\eqref{eq:slices}, and slices are
@@ -3065,17 +3314,86 @@ its exponent $\vartheta = \max_\sigma (\sigma H(1/\sigma) - \beta
 (\sigma - 1) = 2^{\beta}$, increases under any improvement of the
 exponent $\beta$.
 
+\subsection{Projection separation}
+
+The lower bound of Theorem~\ref{thm:W} rests on two lemmas. The first
+is target-independent.
+
+\begin{lemma}
+\label{lem:projsep}
+Let $\psi$ be a nonzero vector on $n$ qubits. Then either $\chi(\psi)
+\geq \abs{\supp \psi}$, or there are a Hermitian Pauli operator $Q$
+whose $X$-part is nonzero and a sign $\epsilon$ with
+$\chi(\Pi^\epsilon_Q \psi) \leq \chi(\psi) - 1$.
+\end{lemma}
+
+\begin{proof}
+Let $\psi = \sum_{j \leq r} c_j s_j$ with $r = \chi(\psi)$. If every
+$s_j$ is a computational basis vector then $r \geq \abs{\supp \psi}$.
+Otherwise some $s_j$ has a Lagrangian different from $\{(0, z)\}$; as
+both are $n$-dimensional, that Lagrangian contains a point $(a, b)$
+with $a \neq 0$, so $X^a Z^b s_j$ is $s_j$ up to a fourth root of
+unity, a Hermitian scalar multiple $Q$ of $X^a Z^b$ satisfies $Q s_j =
+\pm s_j$, and Lemma~\ref{lem:projections}, item 3, gives the sign.
+\end{proof}
+
+The second lemma, the $X$-sparsity lemma for the $W$ state, says that
+for every $Q$ with nonzero $X$-part $a$, the projected vector
+$\Pi^\epsilon_Q \ind{\{\abs{x} \leq 1\}}$ is, after one coordinate
+restriction and one further restriction, half a copy of
+$\ind{\{\abs{x} \leq 1\}}$ on $n - 2$ qubits. The projector averages
+the target with its translate by $a$, and the two-step cost is possible
+because the translate meets the target in at most two points. At the
+second layer the translate meets the target in $\Theta(n)$ points. The
+counting fact behind both statements is the following.
+
+\begin{lemma}
+\label{lem:overlap}
+Let $a \in \F_2^n$ be nonzero. Then $\abs{(\Lam{n}{1} + a) \cap
+\Lam{n}{1}}$ is $2$ if $\abs{a} = 2$ and $0$ otherwise, while
+$\abs{(\Lam{n}{2} + a) \cap \Lam{n}{2}}$ is $2(n - 2)$ if $\abs{a} =
+2$, $6$ if $\abs{a} = 4$, and $0$ otherwise. For $a = e_i + e_j$ and
+$Q = X_i X_j$, the vector $\Pi^{-}_{Q} \delta_{n,2}$ vanishes at every
+string of weight $2$ that meets $\{i, j\}$ in exactly one point, and
+equals $1/2$ at $e_i + e_j$.
+\end{lemma}
+
+\begin{proof}
+If $x$ and $x + a$ both have weight $k$ then $\abs{a} = 2 \abs{\supp a
+\setminus \supp x}$ is even, at most $2k$, and $x$ contains exactly
+half of the support of $a$. For $k = 1$ this forces $\abs{a} = 2$ and
+$x \in \{e_i, e_j\}$ where $a = e_i + e_j$. For $k = 2$ and $\abs{a} =
+2$, $x$ contains exactly one of $i, j$ and one further coordinate,
+which gives the $2(n-2)$ strings $e_i + e_l$ and $e_j + e_l$ with $l
+\notin \{i, j\}$; for $\abs{a} = 4$, $x$ is one of the $\binom{4}{2} =
+6$ pairs inside $\supp a$; and $\abs{a} \geq 6$ or $\abs{a}$ odd gives
+nothing. For the last claim, $Q \ket{x} = \ket{x + a}$, so $Q
+\delta_{n,2}$ has amplitude $1$ at every string of $\Lam{n}{2} + a$;
+at the $2(n-2)$ strings of weight two meeting $\{i, j\}$ in exactly one
+point both $\delta_{n,2}$ and $Q \delta_{n,2}$ have amplitude $1$, and
+$\Pi^{-}_Q = (\I - Q)/2$ cancels them; at $e_i + e_j$ the amplitude of
+$Q \delta_{n,2}$ is $\delta_{n,2}(0^n) = 0$, so the projection leaves
+$1/2$.
+\end{proof}
+
+A single projection can therefore erase $2n - 4$ of the $2n - 3$ edges
+at two vertices from the target, all but the edge joining them, and the
+$W$ lemma has no counterpart: the
+projected vector is not a scaled copy of a smaller target. What
+survives is the top layer away from the support of $a$.
+
 \subsection{The \texorpdfstring{$W$}{W} theorem}
 
 \todo{Labib's proof, ported from his manuscript into the notation of
-this paper; to be merged with his text and checked by him.}
+this paper and checked independently (review of 2026-10-04); to be
+merged with his text.}
 
 Write $g_n = \delta_{n,0} + \delta_{n,1} = \ind{\{x \in \F_2^n : \abs{x}
 \leq 1\}}$, so that $g_1 = \ket{0} + \ket{1}$, and put $\chi(g_0) = 1$
 for the empty register. The lower bound is proved for $g_n$ rather than
 for $\delta_{n,1}$, because the induction creates a point mass at the
-origin and must run in a class containing one;
-Lemma~\ref{lem:oddhyper} passes between the two.
+origin and must run in a class containing one; the two are related by
+$\chi(\wst{n}) = \chi(g_{n-1})$.
 
 \begin{lemma}
 \label{lem:pairing}
@@ -3117,11 +3435,6 @@ $\delta_{n,1} = U^{-1}(g_{n-1} \otimes \ket{1})$ gives equality for
 $\zeta = 0$.
 \end{proof}
 
-The parameter $\zeta$ is there because the point mass created at the
-origin by the induction, the branch $\bar a = 0$ of
-Lemma~\ref{lem:xsparse}, has coefficient $1 + \epsilon\theta$, which may
-vanish.
-
 \begin{lemma}
 \label{lem:xsparse}
 Let $n \geq 2$, let $Q$ be a Hermitian Pauli operator with $X$-part $a
@@ -3135,16 +3448,18 @@ $\Pi^\epsilon_Q g_n$ to $\{x_n = 0\}$ is
 \end{equation}
 for a fourth root of unity $\theta$, and a further coordinate
 restriction, or the restriction of Lemma~\ref{lem:oddhyper}, maps this
-vector to $\frac{1}{2} g_{n-2}$ up to a Clifford unitary and a
-stabilizer tensor factor.
+vector to $\frac{1}{2} g_{n-2}$, in the branch $\bar a = 0$ up to the
+CNOT circuit of Lemma~\ref{lem:oddhyper} and a tensor factor $\ket{1}$.
 \end{lemma}
 
 \begin{proof}
 Since $g_n$ is invariant under permutations of the coordinates and
 permutations conjugate $Q$ to a Pauli operator with the same $X$-weight,
-we may assume $a_n = 1$. By the Pauli action~\eqref{eq:pauli}, $(Q
-g_n)(x) = \theta(x)\, g_n(x + a)$ with $\theta(x)$ a fourth root of
-unity depending on $x$ only through a character $(-1)^{\ip{b}{x}}$. For
+we may assume $a_n = 1$. Write $Q = \lambda X^a Z^b$ with $\lambda \in
+\{\pm 1, \pm i\}$. By the Pauli action~\eqref{eq:pauli} in its function
+form, $(Q g_n)(x) = \theta(x)\, g_n(x + a)$ with $\theta(x) = \lambda
+(-1)^{\ip{b}{x + a}}$, a fourth root of unity depending on $x$ only
+through the character $(-1)^{\ip{b}{x}}$. For
 $x = (y, 0)$ with $y \in \F_2^{n-1}$ this is $\theta(y, 0)\, g_n(y +
 \bar a, 1)$; the only point of $\supp g_n$ with last coordinate $1$ is
 $e_n$, so $g_n(y + \bar a, 1) = [y = \bar a]$, and $(Q g_n)(y, 0) =
@@ -3161,12 +3476,20 @@ $\frac{1}{2} g_{n-2}$. By Lemma~\ref{lem:projections} none of these
 steps increases $\chi$.
 \end{proof}
 
+The parameter $\zeta$ of Lemma~\ref{lem:oddhyper} is there because the
+point mass created at the origin by the induction, the branch $\bar a =
+0$ of Lemma~\ref{lem:xsparse}, has coefficient $1 + \epsilon\theta$,
+which may vanish.
+
 \begin{proof}[Proof of Theorem~\ref{thm:W}]
 Apply Lemma~\ref{lem:projsep} to $g_n$ with $n \geq 2$: its support has
 $n + 1$ points, and in the second branch there is a Hermitian Pauli
 operator $Q$ with nonzero $X$-part and a sign $\epsilon$ with
 $\chi(\Pi^\epsilon_Q g_n) \leq \chi(g_n) - 1$, so Lemma~\ref{lem:xsparse}
-gives $\chi(g_n) \geq 1 + \chi(g_{n-2})$. Hence
+gives $\chi(g_n) \geq 1 + \chi(g_{n-2})$. The term removed, and with it
+$Q$ and $\epsilon$, is dictated by the decomposition, which is why
+Lemma~\ref{lem:xsparse} is needed uniformly over every $Q$ with nonzero
+$X$-part and both signs. Hence
 \begin{equation}
     \chi(g_n) \geq \min\bigl( n + 1,\ \chi(g_{n-2}) + 1 \bigr)
 \end{equation}
@@ -3207,8 +3530,9 @@ The proof used neither the equality of the coefficients of $\wst{n}$
 nor the coordinates in which $\Lam{n}{1}$ is written, which is why the
 weighted form holds. In every optimal decomposition of $g_n$ with $n
 \geq 2$ some term is not a computational basis vector, and after
-removing it by a projection with nonzero $X$-part the remaining
-$\floor{n/2}$ terms still represent a copy of $g_{n-2}$.
+removing it by a projection with nonzero $X$-part the images of the
+remaining $\floor{n/2}$ terms under the projection and two restrictions
+still sum to half a copy of $g_{n-2}$.
 
 \begin{proof}[Proof of Corollary~\ref{thm:linear}]
 Fix a set $S \subseteq \{1, \dots, n\}$ of size $k - 1$ and restrict the
@@ -3226,68 +3550,356 @@ at $(6,2)$, $(7,3)$, and $(8,4)$, which are the exact values; at
 $(7,2)$, $(8,2)$, $(8,3)$, and $(9,4)$ it gives $3$, $4$, $3$, and $3$,
 which the exclusion of Theorem~\ref{thm:d72} improves to $5$.
 
-\subsection{Projection separation}
+\section{Proofs for Section~\ref{sec:exact}: exact values}
+\label{app:exact}
 
-The lower bound of Theorem~\ref{thm:W} rests on two lemmas. The first
-is target-independent.
+\subsection{Upper bounds: the witnesses}
+
+We write $z_n = \ket{0^n} + \ket{1^n}$ and, on $n$ qubits, $b^{(j)}$ for
+the vector $\ket{01} + \ket{10}$ on the qubit pair $(2j - 1, 2j)$
+tensored with $\ket{0}$ on the remaining qubits. All identities are
+written for the unnormalized indicators $\delta_{n,k}$, and each
+exhibits $\chi(\dk{n}{k}) \leq$ (number of stabilizer terms). The
+pairing decompositions of the $W$ states (Lemma~\ref{lem:pairing}) are
+\begin{equation}
+    \label{eq:W}
+    \delta_{2m,1} = \sum_{j=1}^{m} b^{(j)},
+    \qquad
+    \delta_{2m+1,1} = \sum_{j=1}^{m} b^{(j)} + \ket{0^{2m} 1},
+\end{equation}
+with $m$, $m$, $m + 1$ terms: ranks $2, 3, 3, 4, 4$ at $n = 4, \dots,
+8$. A second three-term decomposition of $\wst{5}$ is the symmetric one,
+$\delta_{5,1} = (u_{5,1} - i v_{5,1})/2 - \ket{1^5}$, from
+Proposition~\ref{prop:sym} with the residue class $\{1, 5\}$. The
+two-term decompositions
+\begin{equation}
+    \label{eq:rank2}
+    \delta_{4,2} = u_{4,0} - z_4,
+    \qquad
+    \delta_{5,2} = \frac{1}{2} (u_{5,0} - v_{5,0})
+\end{equation}
+remove the endpoints of the even class from the even-weight indicator,
+and select the class of $2$ modulo $4$ in $\{0, \dots, 5\}$, which is
+$\{2\}$ alone. The six-qubit identities
+\begin{equation}
+    \label{eq:six}
+    \delta_{6,2} = \frac{1}{2} (u_{6,0} - v_{6,0}) - \ket{1^6},
+    \qquad
+    \delta_{6,3} = \frac{1}{2} (u_{6,1} + i v_{6,1})
+\end{equation}
+have three and two terms, the classes being $\{2, 6\}$ and $\{3\}$. The
+chain
+\begin{equation}
+    \label{eq:chain}
+    \delta_{7,3} = \frac{1}{2} (u_{7,1} + i v_{7,1}) - \ket{1^7},
+    \qquad
+    \delta_{8,4} = \frac{1}{2} (u_{8,0} + v_{8,0}) - z_8
+\end{equation}
+has three terms each, the classes being $\{3, 7\}$ and $\{0, 4, 8\}$
+with the endpoints merged into $z_8$. The slice witness
+\begin{equation}
+    \label{eq:d72}
+    \delta_{7,2} = \ket{0} \otimes \delta_{6,2} + \ket{1} \otimes
+    \delta_{6,1}
+\end{equation}
+has $3 + 3 = 6$ terms by~\eqref{eq:six} and~\eqref{eq:W}. The identity
+\begin{equation}
+    \label{eq:d83}
+    \delta_{8,3} = \frac{1}{2} (u_{8,1} + i v_{8,1}) - X^{\otimes 8}
+    \delta_{8,1}
+\end{equation}
+has $2 + 4 = 6$ terms, the class $\{3, 7\}$ containing the weight $7$
+with $\delta_{8,7} = X^{\otimes 8} \delta_{8,1}$ removed by the
+four-term pairing of $\wst{8}$.
+
+For the six-term identity at $(8,2)$ let $A = \{x \in \F_2^8 : x_8 =
+0,\ \abs{x} \text{ even}\}$, a flat of dimension $6$, let $\tau_A$ be
+the vector with amplitude $(-1)^{\binom{\abs{x}}{2}}$ at each $x \in
+A$, let $p_i = 1^7
+0 + e_i$ for $i \leq 7$ be the seven strings of weight $6$ with $x_8 =
+0$, and let $t_{ij} = \ket{e_i + e_8} + \ket{e_j + e_8} - \ket{p_i} -
+\ket{p_j}$. Then
+\begin{equation}
+    \label{eq:d82}
+    \delta_{8,2} = \frac{1}{2} \bigl( \ind{A} - \tau_A \bigr) + t_{12} + t_{34}
+    + t_{56} + \bigl( \ket{e_7 + e_8} - \ket{p_7} \bigr),
+\end{equation}
+six terms. Indeed, by Proposition~\ref{prop:sym} on the first seven
+coordinates, $(\ind{A} - \tau_A)/2$ is the indicator of the strings of $A$
+whose weight is congruent to $2$ modulo $4$, namely the $21$ edges of
+$K_7$ and the seven points $p_i$; the four points of $t_{ij}$ form an
+affine plane, since $p_i + p_j = e_i + e_j = (e_i + e_8) + (e_j + e_8)$,
+on which the phase is $-1$ on the two points with $x_8 = 0$ and $+1$ on
+the two with $x_8 = 1$, an affine function of the coordinates, so
+$t_{ij}$ is a stabilizer state, and the last term is a line; adding,
+the seven points $p_i$ cancel and the seven edges at the vertex $8$ are
+added. Every identity is verified by expanding both sides; the ones
+of~\eqref{eq:rank2}, \eqref{eq:six}, \eqref{eq:chain}, and~\eqref{eq:d83}
+are instances of Proposition~\ref{prop:sym}, and each term is a
+stabilizer state by Proposition~\ref{thm:structure} or as a phased indicator
+of a flat. The witnesses~\eqref{eq:W} for $n = 4, \dots, 8$ with the
+symmetric $\wst{5}$ decomposition, \eqref{eq:rank2}, \eqref{eq:six},
+\eqref{eq:chain}, \eqref{eq:d72}, \eqref{eq:d83}, and~\eqref{eq:d82},
+together with the seven-term block witness at $(8,2)$, are each
+machine-checked against the canonical-form definition of a stabilizer
+state; an independent six-term decomposition of $\dk{8}{2}$ found by an
+annealing search is verified in exact arithmetic.
+
+\subsection{Lower bounds from the linear bound}
+
+Corollary~\ref{thm:linear} gives $\chi(\dk{n}{k}) \geq \ceil{(n - k +
+1)/2}$, which is the stated lower bound in every row of
+Table~\ref{tab:values} except $(7,2)$, $(8,2)$, and $(8,3)$, and which
+gives $3$ at $(9,4)$. In the rows with equal lower and upper bounds the
+value follows.
+
+\subsection{Slices and lifts}
 
 \begin{lemma}
-\label{lem:projsep}
-Let $\psi$ be a nonzero vector on $n$ qubits. Then either $\chi(\psi)
-\geq \abs{\supp \psi}$, or there are a Hermitian Pauli operator $Q$
-whose $X$-part is nonzero and a sign $\epsilon$ with
-$\chi(\Pi^\epsilon_Q \psi) \leq \chi(\psi) - 1$.
+\label{lem:slice}
+Let $t = \ket{0} \otimes a + \ket{1} \otimes b$ be an $n$-qubit vector
+with slices $a$ and $b$, and let $s = \ket{0} \otimes u + \ket{1}
+\otimes v$ be an $n$-qubit stabilizer state with slices $u$ and $v$.
+\begin{enumerate}
+\item Each of $u$ and $v$ is zero or a nonzero scalar multiple of a
+stabilizer state.
+\item If $u \neq 0$ then $v = 0$ or $v = \mu P u$ for a Pauli operator
+$P = X^{\alpha} Z^{z}$ on $n - 1$ qubits and a fourth root of unity
+$\mu$.
+\item Conversely, for every stabilizer state $u$ on $n - 1$ qubits,
+every Pauli operator $P$, and every fourth root of unity $\mu$, the
+vectors $\ket{0} \otimes u$ and $\ket{0} \otimes u + \ket{1} \otimes
+\mu P u$ are stabilizer states.
+\item Suppose $\chi(a) = r$ and $t = \sum_{j=1}^{r} c_j s_j$ with
+stabilizer states $s_j = \ket{0} \otimes u_j + \ket{1} \otimes v_j$.
+Then every $u_j$ is nonzero, $\{u_1, \dots, u_r\}$ is a minimal
+decomposition of $a$ with $a = \sum_j c_j u_j$, and for every $j$ either
+$v_j = 0$ or $v_j = \mu_j P_j u_j$ as in item 2, with $\sum_j c_j v_j =
+b$. Consequently $\chi(t) = r$ if and only if some minimal
+decomposition $\{u_j\}$ of $a$, with coefficients $c_j$ determined by
+$a = \sum_j c_j u_j$, admits $\mu_j \in \{0, 1, i, -1, -i\}$ and Pauli
+operators $P_j$ with $\sum_j c_j \mu_j P_j u_j = b$.
+\end{enumerate}
+The same statements hold with the roles of the two slices exchanged.
 \end{lemma}
 
 \begin{proof}
-Let $\psi = \sum_{j \leq r} c_j s_j$ with $r = \chi(\psi)$. If every
-$s_j$ is a computational basis vector then $r \geq \abs{\supp \psi}$.
-Otherwise some $s_j$ has a Lagrangian different from $\{(0, z)\}$; as
-both are $n$-dimensional, that Lagrangian contains a point $(a, b)$
-with $a \neq 0$, so $X^a Z^b s_j$ is $s_j$ up to a fourth root of
-unity, a Hermitian scalar multiple $Q$ of $X^a Z^b$ satisfies $Q s_j =
-\pm s_j$, and Lemma~\ref{lem:projections}, item 3, gives the sign.
+Item 1 is Lemma~\ref{lem:projections}, item 2, since the slices are the
+restrictions of $s$ to $\{x_1 = 0\}$ and $\{x_1 = 1\}$.
+
+Item 2. Let $A$ be the support of $s$ and $V$ its direction space. The
+operator $Z^z$ fixes $s$ up to a sign exactly when $(-1)^{\ip{z}{x}}$
+is constant on $A$, that is, when $z$ is orthogonal to $V$; so the
+elements of the Lagrangian $\mathcal{L}_s$ with zero $X$-part form a
+subspace of dimension $n - \dim V$. Since $\dim \mathcal{L}_s = n$, the
+$X$-parts of the elements of $\mathcal{L}_s$ form a subspace of
+dimension $\dim V$, and it is contained in $V$ because $X^{\tau} Z^{z}
+s \in \{\pm s, \pm i s\}$ forces $A + \tau = A$. So for every $\tau \in
+V$ there are $z \in \F_2^n$ and a scalar $\mu_0$ with $X^{\tau} Z^{z} s
+= \mu_0 s$, and $\mu_0$ is a fourth root of unity because $(X^\tau
+Z^z)^2 = \pm \I$. If $u \neq 0$ and $v \neq 0$ then $A$ meets both
+hyperplanes $\{x_1 = 0\}$ and $\{x_1 = 1\}$, so $V$ contains a vector
+$\tau = (1, \alpha)$ with $\alpha \in \F_2^{n-1}$. Write $z = (z_1,
+z')$. By the Pauli action~\eqref{eq:pauli}, $(X^{\tau} Z^{z} s)(y) =
+(-1)^{\ip{z}{y + \tau}} s(y + \tau)$ for every $y$, so the identity
+$X^\tau Z^z s = \mu_0 s$ at $y = (0, x')$ reads
+\begin{equation}
+    \label{eq:slice-shift}
+    (-1)^{z_1 + \ip{z'}{x' + \alpha}}\, v(x' + \alpha) = \mu_0\, u(x')
+\end{equation}
+for every $x' \in \F_2^{n-1}$. Hence $v(x' + \alpha) = \mu
+(-1)^{\ip{z'}{x'}} u(x')$ with $\mu = \mu_0 (-1)^{z_1 +
+\ip{z'}{\alpha}}$, which says $v = \mu X^{\alpha} Z^{z'} u$.
+
+Item 3. The vector $\ket{0} \otimes u$ is a tensor product of
+stabilizer states. Let $C_P = \ketbra{0}{0} \otimes \I + \ketbra{1}{1}
+\otimes P$ be the controlled Pauli, a product of controlled-$X$ and
+controlled-$Z$ gates and hence a Clifford unitary; then $C_P \bigl(
+(\ket{0} + \mu \ket{1}) \otimes u \bigr) = \ket{0} \otimes u + \ket{1}
+\otimes \mu P u$, and $\ket{0} + \mu \ket{1}$ is a stabilizer state for
+every fourth root of unity $\mu$ (an eigenvector of $X$ or of $Y$).
+
+Item 4. Taking the first slice of $t = \sum_j c_j s_j$ gives $a =
+\sum_j c_j u_j$ and the second gives $b = \sum_j c_j v_j$. By item 1
+each $u_j$ is zero or a scalar multiple of a stabilizer state; if some
+$u_j$ were zero, $a$ would lie in the span of at most $r - 1$
+stabilizer states, contradicting $\chi(a) = r$. So all $u_j$ are
+nonzero and $\{u_j\}$ is a decomposition of $a$ with $r = \chi(a)$
+terms, hence minimal. Item 2 gives the form of $v_j$. For the
+equivalence, $\chi(t) \geq \chi(a) = r$ by item 1 applied to any
+decomposition of $t$, and $\chi(t) = r$ holds exactly when a
+decomposition with $r$ terms exists; by what was just shown such a
+decomposition is a lift of a minimal decomposition of $a$, and by item
+3 every choice of $\mu_j$ and $P_j$ with $\sum_j c_j \mu_j P_j u_j = b$
+defines stabilizer states $s_j = \ket{0} \otimes u_j + \ket{1} \otimes
+\mu_j P_j u_j$ with $\sum_j c_j s_j = t$. The last sentence follows by
+applying $X \otimes \I$.
 \end{proof}
 
-The second lemma is specific to the $W$ state: for every $Q$ with
-nonzero $X$-part $a$, the projected vector $\Pi^\epsilon_Q
-\ind{\{\abs{x} \leq 1\}}$ is, after the restriction of at most two
-coordinates, half a copy of $\ind{\{\abs{x} \leq 1\}}$ on $n - 2$
-qubits. The projector averages the target with its translate by $a$,
-and the two-coordinate cost is possible because the translate meets
-the target in at most two points. At the second layer the translate
-meets the target in $\Theta(n)$ points.
+The lemma turns the question whether $\chi(t) = \chi(a)$ into a finite
+matching problem over the $(1 + 4 \times 2^{n-1})^r$ assignments of a
+phase and a Pauli class to each term of each minimal decomposition of
+$a$, the Pauli operators being taken modulo the stabilizer group of
+$u_j$, which leaves $2^{n-1}$ classes with distinct images $P u_j$ up
+to phase.
 
-\begin{lemma}
-\label{lem:overlap}
-Let $a \in \F_2^n$ be nonzero. Then $\abs{(\Lam{n}{1} + a) \cap
-\Lam{n}{1}}$ is $2$ if $\abs{a} = 2$ and $0$ otherwise, while
-$\abs{(\Lam{n}{2} + a) \cap \Lam{n}{2}}$ is $2(n - 2)$ if $\abs{a} =
-2$, $6$ if $\abs{a} = 4$, and $0$ otherwise. For $a = e_i + e_j$ and
-$Q = X_i X_j$, the vector $\Pi^{-}_{Q} \delta_{n,2}$ vanishes at every
-string of weight $2$ that meets $\{i, j\}$.
-\end{lemma}
+\subsection{Uniqueness by exact computation}
 
-\begin{proof}
-If $x$ and $x + a$ both have weight $k$ then $\abs{a} = 2 \abs{\supp a
-\setminus \supp x}$ is even, at most $2k$, and $x$ contains exactly
-half of the support of $a$. For $k = 1$ this forces $\abs{a} = 2$ and
-$x \in \{e_i, e_j\}$ where $a = e_i + e_j$. For $k = 2$ and $\abs{a} =
-2$, $x$ contains exactly one of $i, j$ and one further coordinate,
-which gives the $2(n-2)$ strings $e_i + e_l$ and $e_j + e_l$ with $l
-\notin \{i, j\}$; for $\abs{a} = 4$, $x$ is one of the $\binom{4}{2} =
-6$ pairs inside $\supp a$; and $\abs{a} \geq 6$ or $\abs{a}$ odd gives
-nothing. For the last claim, $Q \ket{x} = \ket{x + a}$, so $Q
-\delta_{n,2}$ has amplitude $1$ at every string of $\Lam{n}{2} + a$;
-at the $2(n-2)$ strings of weight two meeting $\{i, j\}$ both
-$\delta_{n,2}$ and $Q \delta_{n,2}$ have amplitude $1$, and $\Pi^{-}_Q
-= (\I - Q)/2$ cancels them.
+Every vector handled in the computations below is a Gaussian-integer
+vector, and every decision is an equality of such vectors or an exact
+linear solve over $\Qi$. Hashing enters in one place: to group equal
+vectors among millions, each vector is mapped to two $64$-bit integers
+by fixed integer linear functionals, and the groups of equal hashes are
+then split by comparing the vectors themselves, so a wrong hash can
+cost time but never a candidate.
+
+\begin{proposition}
+\label{prop:exact}
+\begin{enumerate}
+\item[(a)] For $n \in \{3, 4, 5\}$ a list $L_n$ of $N_n$ pairwise
+non-parallel stabilizer states is held as Gaussian-integer vectors,
+where $N_n = 2^n \prod_{j \leq n} (2^j + 1)$ is the number of $n$-qubit
+stabilizer states up to phase; $L_n$ is therefore the complete list.
+\item[(b)] The complete lists of decompositions with two terms are: $6$
+for $\wst{3}$, $15$ for $\wst{4}$, $6$ for $\dk{4}{2}$, and exactly one
+for $\dk{5}{2}$, namely~\eqref{eq:rank2}; $\wst{5}$ has none, so
+$\chi(\wst{5}) \geq 3$.
+\item[(c)] Let $G_5$ be the group of maps on five qubits generated by
+the qubit permutations, $S^{\otimes 5}$, $K_5$, $CZ_{12}$, and complex
+conjugation $\kappa$. It permutes $L_5$ in $366$ orbits, and every
+decomposition of $\wst{5}$ with three terms is the image under $G_5$ of
+one of $102$ listed decompositions.
+\item[(d)] Each of $\dk{6}{2}$, $\dk{7}{3}$, and $\dk{8}{4}$ has exactly
+one decomposition with three terms, namely the one
+of~\eqref{eq:six} or~\eqref{eq:chain}. Neither $\dk{8}{3}$ nor
+$\dk{9}{4}$ has a decomposition with three terms.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}[Proof of Proposition~\ref{prop:exact} (description of the
+computation)]
+(a) The list is produced by closing the orbit of $\ket{0^n}$ under the
+Clifford generators in floating point and rounding, which is exact
+because every entry of a stabilizer state divided by its first nonzero
+entry is one of $0, \pm 1, \pm i$. None of this is trusted: the
+certificate rechecks the count against $N_n$, pairwise non-parallelism
+by comparing canonical projective representatives (each vector
+multiplied by the conjugate of its first nonzero entry and divided by
+the greatest common divisor of its real and imaginary parts), and
+membership in $\Stab_n$ by recovering the parametrization
+\eqref{eq:canonical} from the support, which must be an affine subspace
+of size $2^d$, and from the phases at the coordinate points and their
+pairwise sums, which are then checked at every point.
+
+(b) Fix a target $\delta = \delta_{n,k}$ and a support point $p_0$ of
+$\delta$. The $\integer[i]$-linear map $\rho(s)_x = s_x - \delta_x
+s_{p_0}$ has kernel exactly the multiples of $\delta$. For two
+non-parallel stabilizer states $s$ and $s'$, $\delta \in \Span(s, s')$
+if and only if $\rho(s)$ and $\rho(s')$ are parallel: if $\lambda s +
+\lambda' s' = \delta$ with $\lambda \neq 0$ then $\rho(s) =
+-(\lambda'/\lambda) \rho(s')$, and conversely $\rho(s) = \lambda
+\rho(s')$ means $s - \lambda s' = \mu \delta$ with $\mu \neq 0$ because
+$s$ and $s'$ are not parallel. The computation evaluates $\rho$ on
+$L_n$, groups canonical representatives of the nonzero residues, lists
+every pair inside a group, and re-solves each pair exactly over $\Qi$.
+
+(c) Each generator of $G_5$ acts on $\integer[i]^{32}$ by a signed
+permutation of coordinates, a diagonal fourth-root scaling, or
+conjugation; the computation applies each generator to every element
+of $L_5$ and locates the image in $L_5$, so the induced permutation is
+verified rather than assumed. Every element of $G_5$ fixes
+$\delta_{5,1}$ up to a fourth root of unity, so $G_5$ acts on the
+decompositions of $\wst{5}$. For each orbit representative $s_i$,
+every $s \in L_5$ is reduced modulo $\Span(\delta_{5,1}, s_i)$ by an
+exact $\integer[i]$-linear residue map built from Cramer's rule; two
+states $s_j, s_k$ complete $s_i$ to a decomposition exactly when their
+residues are parallel and the exact solve of $\delta_{5,1} = c_i s_i +
+c_j s_j + c_k s_k$ has $c_i \neq 0$, and every decomposition contains
+an image of some representative, so the $102$ triples are complete up
+to $G_5$.
+
+(d) Write $\delta_{6,2} = \ket{0} \otimes \delta_{5,2} + \ket{1}
+\otimes \delta_{5,1}$. Since $\chi(\wst{5}) = 3$ by (b)
+and~\eqref{eq:W}, Lemma~\ref{lem:slice}, item 4, with the slices
+exchanged says that every three-term decomposition of $\delta_{6,2}$ is
+a lift of a minimal decomposition $\{u_j\}$ of $\delta_{5,1}$ along
+$x_1 = 1$, and by (c) $\{u_j\} = g d$ with $d$ among the $102$
+and $g \in G_5$. The subgroup $H_5$ generated by the permutations,
+$S^{\otimes 5}$, $K_5$, and $\kappa$ multiplies $\delta_{5,2}$ and
+$\delta_{5,1}$ by scalars whose ratio is a fourth root of unity ($1$,
+$-i$, $-1$, $1$ for the four generators, the scalar on $\delta_{5,1}$
+divided by that on $\delta_{5,2}$), so each $h \in H_5$ extends,
+by a power of $S$ on the first qubit, to a Clifford or antiunitary
+Clifford map fixing $\delta_{6,2}$ and carrying lifts to lifts. The
+gates $CZ_{ij}$ generate an elementary abelian normal subgroup $N_5$ of
+order $2^{10}$ of diagonal maps fixing $\delta_{5,1}$, and $G_5 = H_5
+N_5$. It therefore suffices to enumerate the lifts of $\nu d$
+for $d$ among the $102$ and $\nu \in N_5$; conjugating the Pauli
+operators by $\nu$ turns the lift equation into $\sum_j c_j \mu_j P'_j
+u_j = \nu \delta_{5,2}$, so one table of the $1 + 4 \times 2^5$ options
+per term serves all $2^{10}$ twists. The equation is solved exactly for
+every $(d, \nu)$ by meet in the middle on the integer hashes, every
+match re-checked by summing the option vectors, every solution mapped
+back by $\I \otimes \nu$ and re-verified. Exactly one term set results;
+it is checked to be~\eqref{eq:six} and to be invariant under the
+extensions of the generators of $H_5$. The same procedure with base
+slice $\delta_{6,2}$ at $x_1 = 1$ in $\delta_{7,3} = \ket{0} \otimes
+\delta_{6,3} + \ket{1} \otimes \delta_{6,2}$ gives exactly one term set
+for $\dk{7}{3}$, identified with~\eqref{eq:chain}; with base slice
+$\delta_{7,3}$ it gives exactly one for $\dk{8}{4}$; and for
+$\delta_{8,3} = \ket{0} \otimes \delta_{7,3} + \ket{1} \otimes
+\delta_{7,2}$ and $\delta_{9,4} = \ket{0} \otimes \delta_{8,4} +
+\ket{1} \otimes \delta_{8,3}$ the enumeration of lifts of the unique
+base decomposition is empty.
 \end{proof}
 
-A single projection can therefore erase all $2n - 3$ edges at two
-vertices from the target, and the $W$ lemma has no counterpart: the
-projected vector is not a scaled copy of a smaller target. What
-survives is the top layer away from the support of $a$.
+\subsection{The lower bound at \texorpdfstring{$(7,2)$}{(7,2)}}
+
+\begin{proof}[Proof of Theorem~\ref{thm:d72}]
+Write $\delta_{7,2} = \ket{0} \otimes \delta_{6,2} + \ket{1} \otimes
+\delta_{6,1}$. Since $\chi(\dk{6}{2}) = 3$, Corollary~\ref{cor:pascal}
+gives $\chi(\dk{7}{2}) \geq 3$. Suppose $\chi(\dk{7}{2}) = 3$. By
+Lemma~\ref{lem:slice}, item 4, a decomposition with three terms
+restricts on the slice $x_1 = 0$ to a three-term decomposition of
+$\delta_{6,2}$, which by Proposition~\ref{prop:exact}(d) is $\{u_{6,0},
+v_{6,0}, \ket{1^6}\}$ with the coefficients $c = (1/2, -1/2, -1)$
+of~\eqref{eq:six}, and the other slice satisfies $\sum_j c_j \mu_j P_j
+u_j = \delta_{6,1}$ for some $\mu_j \in \{0, 1, i, -1, -i\}$ and Pauli
+operators $P_j$ on six qubits. The computation enumerates the $(1 + 4
+\times 2^6)^3$ assignments exactly and finds no solution. Hence
+$\chi(\dk{7}{2}) \geq 4$. Rank $4$ is excluded by the exhaustive
+enumeration of Appendix~\ref{app:exclusion}, whose inputs are
+Lemma~\ref{lem:slice}, Proposition~\ref{prop:exact}, and $\chi(\dk{4}{2})
+= 2$: every four-term decomposition of $\delta_{7,2}$ is sliced along
+three qubits onto a decomposition of $\delta_{4,2}$ at the base point,
+the finitely many base covers are enumerated up to a symmetry group of
+order $384$, and the slice equations at the remaining seven points are
+solved exactly for each, with no solution. Hence $\chi(\dk{7}{2}) \geq
+5$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:propagate} and
+Theorem~\ref{thm:table}]
+Since $\dk{7}{2}$ is a slice of $\dk{8}{2}$ and of $\dk{8}{3}$, and
+$\dk{8}{3}$ is a slice of $\dk{9}{4}$, Corollary~\ref{cor:pascal} gives
+$\chi \geq 5$ at $(8,2)$, $(8,3)$, and $(9,4)$. The table combines these
+lower bounds with the linear bound and the witnesses above, and the
+uniqueness statements are Proposition~\ref{prop:exact}(b) and (d).
+\end{proof}
+
+Certificates. The upper-bound witnesses are machine-checked, as are
+Proposition~\ref{thm:nonstab}, Corollary~\ref{cor:pascal}, and the
+instances of Theorem~\ref{thm:transfer} for $n \leq 8$. The lower
+bounds attributed to the linear bound rest on the prose of
+Appendix~\ref{app:lower}, including the proof of Theorem~\ref{thm:W}.
+The uniqueness statements of Proposition~\ref{prop:exact} and the bound
+$\chi(\dk{7}{2}) \geq 4$ rest on exact computations whose every
+decision is an integer equality or a rational linear solve, with a
+stored record of counts and hashes. The bound $\chi(\dk{7}{2}) \geq 5$
+rests on the same kind of computation carried out in batches, with the
+certificate policy of Appendix~\ref{app:exclusion}; its consequences at
+$(8,2)$, $(8,3)$, and $(9,4)$ add only slice monotonicity. None of the
+lower bounds beyond $\chi \geq 2$ is machine-checked.
 
 \section{Proofs for Section~\ref{sec:second}: the second layer and two
 copies of the \texorpdfstring{$W$}{W} state}
@@ -3297,12 +3909,9 @@ Throughout this appendix $a, b \geq 1$, $L$, $R$, $n = a + b$, $e_i$,
 $f_j$, $\Lambda$, and $\psi_{a,b}$ are as in Section~\ref{sec:second}.
 A string $x$ is written $(x_L, x_R)$, its bidegree is $(\abs{x_L},
 \abs{x_R})$, and $\Lambda^{(k,l)}$ is the set of strings of bidegree
-$(k, l)$, so that $\Lambda = \Lambda^{(1,1)}$. For $u, v \in \F_2^n$ a
-Hermitian Pauli operator with $X$-part $u$ and $Z$-part $v$ is $\theta
-X^u Z^v$ with $\theta \in \{\pm 1, \pm i\}$ chosen so that the square
-is $\I$. The Lagrangian $\mathcal{L}_s$ of a stabilizer state $s$ is
-the set of $(u, v)$ with $X^u Z^v s \in \{\pm s, \pm i s\}$
-(Appendix~\ref{app:conventions}).
+$(k, l)$, so that $\Lambda = \Lambda^{(1,1)}$. The Lagrangian
+$\mathcal{L}_s$ of a stabilizer state $s$ is the set of $(u, v)$ with
+$X^u Z^v s \in \{\pm s, \pm i s\}$ (Appendix~\ref{app:conventions}).
 
 \subsection{The tiling constant}
 
@@ -3852,637 +4461,6 @@ $(3,6)$, and $(4,5)$. The values $\gamma(4,4) = 4 = 16/4$,
 $\gamma(3,3) = 3 \geq 9/4$, $\gamma(3,5) = 5 \geq 15/4$, $\gamma(3,6) =
 5 \geq 9/2$, and $\gamma(4,5) \geq 5 = 20/4$ are consistent with
 Conjecture~\ref{conj:quarter}.
-
-\section{Proofs for Section~\ref{sec:exact}: symmetric stabilizer states
-and exact values}
-\label{app:exact}
-
-\subsection{Permutation-symmetric stabilizer states}
-
-\begin{proposition}
-\label{thm:structure}
-Let $n \geq 3$ and let $s$ be an $n$-qubit stabilizer state that is
-permutation-symmetric up to phase. Then the support of $s$ is one of
-the six sets $\{0^n\}$, $\{1^n\}$, $\{0^n, 1^n\}$, $E_n$, $\F_2^n
-\setminus E_n$, and $\F_2^n$, and the amplitude $s(x)$ depends only on
-$\abs{x}$. Up to a global scalar, the amplitude on the support is as
-follows.
-\begin{enumerate}
-\item If the support is $\F_2^n$, there are $c \in \integer_4$ and $a
-\in \{0, 1\}$ with
-\begin{equation}
-    \label{eq:sym-amplitude}
-    s(x) = i^{c \abs{x}} (-1)^{a \binom{\abs{x}}{2}}
-\end{equation}
-for every $x$; these are the eight states $K_n^{a} (S^{\otimes n})^{c}
-\ket{+}^{\otimes n}$.
-\item If the support is a parity class, there is $a \in \{0, 1\}$ with
-$s(x) = (-1)^{a \binom{\abs{x}}{2}}$ on the class; these are the four
-restrictions of the states of item 1 to a parity class.
-\item If the support is $\{0^n, 1^n\}$, then $s = \ket{0^n} + i^{c}
-\ket{1^n}$ for some $c \in \integer_4$.
-\item If the support is a point, $s$ is $\ket{0^n}$ or $\ket{1^n}$.
-\end{enumerate}
-Conversely each of these eighteen vectors is a stabilizer state that is
-permutation-symmetric up to phase.
-\end{proposition}
-
-\begin{proof}
-Let $A$ be the support of $s$, an affine subspace by the canonical
-form~\eqref{eq:canonical}, and let $V$ be its direction space. Since
-$P_\pi s$ is a scalar multiple of $s$ for every $\pi$, the sets $A$ and
-$V$ are invariant under every permutation of coordinates.
-
-We first show that $V$ is one of $\{0\}$, $\langle 1^n \rangle$, $E_n$,
-and $\F_2^n$. If every vector of $V$ is constant, then $V \subseteq
-\{0^n, 1^n\}$ and $V$ is $\{0\}$ or $\langle 1^n \rangle$. Otherwise
-$V$ contains a vector $v$ with $v_i = 1$ and $v_j = 0$ for some $i \neq
-j$; if $\tau$ is the transposition of $i$ and $j$ then $v + \tau v =
-e_i + e_j$ lies in $V$, and applying all permutations shows that every
-$e_a + e_b$ lies in $V$. These vectors span $E_n$, which has
-codimension one, so $V$ is $E_n$ or $\F_2^n$.
-
-Next, $A = x_0 + V$ is an invariant coset. If $V = \F_2^n$ then $A =
-\F_2^n$. If $V = E_n$ then $A$ is one of the two parity classes, both
-of which are invariant. If $V = \langle 1^n \rangle$ then $A = \{x_0,
-x_0 + 1^n\}$; if $x_0$ had both a $0$ and a $1$, the transposition
-exchanging them would map $x_0$ to a string at Hamming distance $2$
-from $x_0$, which is neither $x_0$ nor its complement (at distance $n
-\geq 3$), so $A$ would not be invariant; hence $x_0 \in \{0^n, 1^n\}$
-and $A = \{0^n, 1^n\}$. If $V = \{0\}$ then $A = \{x_0\}$ with $x_0$
-fixed by every permutation, so $x_0 \in \{0^n, 1^n\}$. This gives the
-six supports.
-
-For the dependence on the weight, write $P_\pi s = \lambda_\pi s$.
-Since $\pi \mapsto P_\pi$ is a group action and $s \neq 0$, the map
-$\pi \mapsto \lambda_\pi$ is a homomorphism from the symmetric group to
-$\complex^{\times}$, hence trivial or the sign character. For $n \geq
-3$ every string $x$ has two equal bits, so $x$ is fixed by a
-transposition $\tau$; evaluating $P_\tau s = \lambda_\tau s$ at a
-string $x$ of the support fixed by $\tau$ gives $s(x) = \lambda_\tau
-s(x)$ with $s(x) \neq 0$, so $\lambda_\tau = 1$. All transpositions are
-conjugate, so $\lambda$ is trivial and $s(\pi x) = s(x)$ for every
-permutation, that is, $s(x)$ depends only on $\abs{x}$.
-
-Items 3 and 4 follow: on a point the amplitude is a constant, and on
-$\{0^n, 1^n\}$ the canonical form with $d = 1$ gives the amplitude $1$
-at $0^n$ and $i^{l_1}$ at $1^n$, with $l_1 \in \integer_4$ arbitrary.
-
-Suppose $A = \F_2^n$. Taking $y = x$ in the canonical form, the phase
-is $s(x) = i^{\varphi(x)}$ with
-\begin{equation}
-    \label{eq:full-phase}
-    \varphi(x) = \sum_j c_j x_j + 2 \sum_{i < j} a_{ij} x_i x_j
-\end{equation}
-modulo $4$, for some $c_j \in \integer_4$ and $a_{ij} \in \{0, 1\}$,
-the bits $x_j$ read as integers. Evaluating at $e_j$ gives
-$\varphi(e_j) = c_j$, and since all $e_j$ have weight $1$, $c_j = c$
-for a single $c$. Evaluating at $e_i + e_j$ gives $2c + 2 a_{ij}$, and
-since all these strings have weight $2$, $a_{ij} = a$ for a single $a$.
-Hence $\varphi(x) = c \abs{x} + 2a \binom{\abs{x}}{2}$, which
-is~\eqref{eq:sym-amplitude}. The vector $\ket{+}^{\otimes n}$ has
-constant amplitude on $\F_2^n$, $S^{\otimes n}$ multiplies the
-amplitude at $x$ by $i^{\abs{x}}$, and $K_n$ multiplies it by
-$(-1)^{\binom{\abs{x}}{2}}$, so~\eqref{eq:sym-amplitude} is the
-amplitude of $K_n^a (S^{\otimes n})^c \ket{+}^{\otimes n}$; the eight
-pairs $(c, a)$ give eight distinct vectors, since $c$ is read off at
-weight $1$ and then $a$ at weight $2$.
-
-Suppose $A = E_n$. The first $n - 1$ bits are affine coordinates on
-$A$, so $s(x) = i^{\varphi(x)}$ with $\varphi(x) = \sum_{j < n} c_j x_j
-+ 2 \sum_{i < j < n} a_{ij} x_i x_j$ modulo $4$. The strings $e_j +
-e_n$ for $j < n$ all have weight $2$ and coordinates $y = e_j$, so $c_j
-= c$ for all $j < n$; the strings $e_i + e_j$ with $i < j < n$ also
-have weight $2$ and coordinates $y = e_i + e_j$, so $2c + 2a_{ij}
-\equiv c$ modulo $4$, that is, $c$ is even and $a_{ij} = c/2 =: a$ for
-all $i < j < n$. Writing $m' = \abs{(x_1, \dots, x_{n-1})}$ we get
-$\varphi(x) = 2a m' + 2a \binom{m'}{2} = 2a \binom{m' + 1}{2}$. If $x_n
-= 0$ then $m' = \abs{x}$ is even and $\binom{m' + 1}{2} - \binom{m'}{2}
-= m'$ is even; if $x_n = 1$ then $m' + 1 = \abs{x}$. In both cases
-$\varphi(x) \equiv 2a \binom{\abs{x}}{2}$ modulo $4$. The odd class $A
-= e_n + E_n$ is handled in the same coordinates with base point $e_n$,
-so that $x_n = 1 + m'$ modulo $2$: the strings $e_n$ and $e_j$ for $j <
-n$ have weight $1$ and coordinates $y = 0$ and $y = e_j$, which forces
-$c_j = \varphi(e_j) = \varphi(0) = 0$; the strings $e_i + e_j + e_n$
-with $i < j < n$ have weight $3$ and coordinates $e_i + e_j$, which
-forces $a_{ij} = a$ for a single $a$; hence $\varphi(x) = 2a
-\binom{m'}{2}$. If $x_n = 0$ then $m' = \abs{x}$; if $x_n = 1$ then
-$m'$ is even and $\abs{x} = m' + 1$, so $\binom{\abs{x}}{2} =
-\binom{m'}{2} + m' \equiv \binom{m'}{2}$ modulo $2$. Either way
-$\varphi(x) \equiv 2a \binom{\abs{x}}{2}$ modulo $4$. These restricted
-vectors are $\pi_A K_n^a \ket{+}^{\otimes n}$ for the projector $\pi_A$
-onto the class, and they are stabilizer states: $\ket{+}^{\otimes n}
-\pm \ket{-}^{\otimes n}$ are the two parity indicators up to scalars,
-both stabilizer states as Hadamard images of $\ket{0^n} \pm \ket{1^n}$,
-and $K_n$ is Clifford. The restrictions of the eight full-support
-states to a class collapse to two per class because on a parity class
-$i^{c\abs{x}}$ is a constant times $(-1)^{c \binom{\abs{x}}{2}}$: for
-$\abs{x}$ even, $i^{\abs{x}} = (-1)^{\abs{x}/2} =
-(-1)^{\binom{\abs{x}}{2}}$, and for $\abs{x}$ odd, $i^{\abs{x}} = i
-(-1)^{(\abs{x}-1)/2} = i (-1)^{\binom{\abs{x}}{2}}$.
-
-For the converse, the states of items 1 and 2 were just shown to be
-stabilizer states, and $\ket{0^n} + i^c \ket{1^n}$ has the canonical
-form with $d = 1$, $W = 1^n$, and $l = c$. Every listed vector has an
-amplitude depending only on the weight, so it is fixed by every
-$P_\pi$.
-\end{proof}
-
-Let $V_n \subseteq \Sym_n$ denote the span of the permutation-symmetric
-stabilizer states. Since the amplitude of a symmetric vector is a
-function $g$ of the weight $m \in \{0, \dots, n\}$, the proposition
-describes $V_n$ as a space of functions on $\{0, \dots, n\}$.
-
-\begin{corollary}
-\label{cor:span}
-Let $n \geq 3$. The space $V_n$ consists of the functions $g$ on $\{0,
-\dots, n\}$ with $g(m) = g(m + 4)$ whenever $1 \leq m < m + 4 \leq n -
-1$, and $\dim V_n = \min(n + 1, 6)$. For $0 < k < n$, the Dicke state
-$\dk{n}{k}$ lies in $V_n$ if and only if every weight $m \in \{0,
-\dots, n\}$ with $m \equiv k$ modulo $4$ and $m \neq k$ lies in $\{0,
-n\}$. When this holds, $\chi(\dk{n}{k}) = 2$ if $k$ is alone in its
-residue class within $\{0, \dots, n\}$, and $\chi(\dk{n}{k}) \leq 3$
-otherwise.
-\end{corollary}
-
-\begin{proof}
-We work in the space $\complex^{\{0, \dots, n\}}$ of functions of the
-weight. Let $Q$ be the subspace of functions of $m$ modulo $4$ and let
-$\Delta = \Span(\ket{0}, \ket{n})$ be spanned by the point masses at
-$0$ and $n$. By Proposition~\ref{thm:structure}, the symmetric stabilizer
-states span exactly $Q + \Delta$: the four characters $m \mapsto
-i^{cm}$ are the states of item 1 with $a = 0$ and they span $Q$
-(Fourier analysis on $\integer_4$); the remaining states of items 1
-and 2 are functions of $m$ modulo $4$ times parity indicators, which
-lie in $Q$; and the states of items 3 and 4 lie in $\Delta$. A function
-$g$ lies in $Q + \Delta$ exactly when it is a function of $m$ modulo
-$4$ on the interior $\{1, \dots, n - 1\}$, which is the stated
-description. The dimension is $4 + 2 = 6$ once $Q \cap \Delta = 0$,
-which holds for $n \geq 5$ because a function of $m$ modulo $4$
-supported on $\{0, n\}$ vanishes at the interior points $4$ and $n - 4$
-of the same classes; for $n = 3, 4$ every function on $\{0, \dots, n\}$
-satisfies the description and $\dim V_n = n + 1$.
-
-Now let $f = g + \alpha \ket{0} + \beta \ket{n}$ with $g \in Q$. If $m
-\equiv k$ modulo $4$ with $m \notin \{0, n\}$ then $f(m) = g(m) = g(k)
-= f(k)$, using $k \notin \{0, n\}$; so if such an $m \neq k$ exists,
-the point mass $\ket{k}$ is not in $Q + \Delta$. Conversely, if no such
-$m$ exists, let $g$ be the indicator of the residue class of $k$ modulo
-$4$, an element of $Q$; then $\ket{k} = g - [0 \equiv k]\, \ket{0} - [n
-\equiv k]\, \ket{n}$ lies in $Q + \Delta$, where $[0 \equiv k]$ and $[n
-\equiv k]$ are $1$ or $0$ according to whether the congruence modulo
-$4$ holds. The rank statements are Proposition~\ref{prop:sym} together
-with $\chi(\dk{n}{k}) \geq 2$ from Proposition~\ref{thm:nonstab}.
-\end{proof}
-
-For $\wst{n}$ the condition of the corollary holds exactly for $n \leq
-5$, matching the observation of~\cite{bravyi2016trading} for
-$H^{\otimes n}$, and every minimal decomposition of $\wst{6}$ and
-$\wst{7}$ uses non-symmetric terms. Any lower bound above $3$ for a
-Dicke state must therefore argue about non-symmetric terms, which is
-what the enumerations below do.
-
-\begin{proposition}
-\label{prop:sym}
-For $0 \leq k \leq n$ the vector $t_{n,k} = (u_{n,k} + (-i)^k
-v_{n,k})/2$ is the indicator of the strings whose weight is congruent
-to $k$ modulo $4$, so $\chi(t_{n,k}) \leq 2$. Consequently, writing
-$M_{n,k}$ for the set of $m \in \{0, \dots, n\}$ with $m \equiv k$
-modulo $4$ and $m \neq k$,
-\begin{equation}
-    \label{eq:sym-bound}
-    \chi(\dk{n}{k}) \leq 2 + \sum_{m \in M_{n,k}} \chi(\dk{n}{m}),
-\end{equation}
-and when $M_{n,k} = \{0, n\}$ the two endpoint terms merge into the
-single stabilizer state $\ket{0^n} + \ket{1^n}$, so that
-$\chi(\dk{n}{k}) \leq 3$.
-\end{proposition}
-
-\begin{proof}
-Every $x$ in the parity class of $k$ has $\abs{x} = k + 2j$ for an
-integer $j$, so $i^{\abs{x}} = i^k (-1)^j$ and $(-i)^k v_{n,k} =
-\sum_x (-1)^{j} \ket{x}$ over the class. Adding $u_{n,k}$ and halving
-leaves at $x$ the coefficient $(1 + (-1)^j)/2$, which is $1$ when $j$
-is even, that is, when $\abs{x} \equiv k$ modulo $4$, and $0$
-otherwise. For the bound, $t_{n,k} = \delta_{n,k} + \sum_{m \in
-M_{n,k}} \delta_{n,m}$, so
-\begin{equation}
-    \label{eq:sym-solve}
-    \delta_{n,k} = t_{n,k} - \sum_{m \in M_{n,k}} \delta_{n,m}.
-\end{equation}
-The vector $t_{n,k}$ is in the span of the two stabilizer states
-$u_{n,k}$ and $v_{n,k}$, each $\delta_{n,m}$ has rank $\chi(\dk{n}{m})$,
-and $\chi$ is subadditive; this gives~\eqref{eq:sym-bound}. When
-$M_{n,k} = \{0, n\}$ the two terms $\delta_{n,0} + \delta_{n,n} =
-\ket{0^n} + \ket{1^n}$ form one stabilizer state
-(Proposition~\ref{thm:structure}, item 3), so three terms suffice.
-\end{proof}
-
-The proposition gives every upper bound in Table~\ref{tab:values}
-outside the $W$ column: two terms for $\dk{4}{2}$, $\dk{5}{2}$, and
-$\dk{6}{3}$ (the weight is alone in its class), three terms for
-$\dk{6}{2}$ and $\dk{7}{3}$ (the class also contains $n$), three terms
-for $\dk{8}{4}$ (the class $\{0, 4, 8\}$ with the merged endpoints), and
-$2 + \chi(\wst{8}) = 6$ terms for $\dk{8}{3}$, whose class $\{3, 7\}$
-contains the weight $7$ with $\delta_{8,7} = X^{\otimes 8}
-\delta_{8,1}$ of rank $\chi(\wst{8}) = 4$. The condition for two
-terms, that $k$ be alone in its class, says $k - 4 < 0$ and $k + 4 >
-n$, that is, $k \leq 3$ and $n \leq k + 3$; the condition $n \leq k +
-3$ alone is not sufficient, since for $k \geq 4$ the class of $k$
-contains the interior weight $k - 4$, and indeed $\chi(\dk{7}{4}) =
-\chi(\dk{7}{3}) = 3$.
-
-\begin{proposition}
-\label{prop:block}
-For positive integers $a$ and $b$ with $a + b = n$ and for $0 \leq k
-\leq n$,
-\begin{equation}
-    \label{eq:block}
-    \dk{n}{k} = \sum_{j} \sqrt{\frac{\binom{a}{j} \binom{b}{k-j}}
-        {\binom{n}{k}}}\, \dk{a}{j} \otimes \dk{b}{k-j},
-    \qquad
-    \chi(\dk{n}{k}) \leq \sum_{j} \chi(\dk{a}{j})\, \chi(\dk{b}{k-j}),
-\end{equation}
-both sums running over $\max(0, k - b) \leq j \leq \min(a, k)$.
-\end{proposition}
-
-\begin{proof}
-A string $x \in \F_2^n$ of weight $k$ is a pair $(x', x'')$ with $x'
-\in \F_2^a$ of some weight $j$ and $x'' \in \F_2^b$ of weight $k - j$,
-so $\delta_{n,k} = \sum_j \delta_{a,j} \otimes \delta_{b,k-j}$;
-dividing by $\binom{n}{k}^{1/2}$ and inserting the normalizations of
-the factors gives the identity. The bound follows from the
-submultiplicativity and subadditivity~\eqref{eq:subadd} of $\chi$.
-\end{proof}
-
-For $k = 1$ and $a = 2$ the identity is the recursion behind the
-pairing decomposition of Lemma~\ref{lem:pairing}, $\floor{n/2}$ Bell pairs
-on disjoint qubit pairs plus one basis state when $n$ is odd, which
-attains $\chi(\wst{n}) = \ceil{n/2}$. Outside the $W$ column the block
-bound is not tight at any exact cell of Table~\ref{tab:values}; with $a
-= 2$ it gives the seven-term block witness $\delta_{8,2} = \ket{00}
-\otimes \delta_{6,2} + (\ket{01} + \ket{10}) \otimes \delta_{6,1} +
-\ket{11} \otimes \ket{0^6}$ at $(8,2)$, which the six-term
-identity~\eqref{eq:d82} improves.
-
-The observation of~\cite{bravyi2016trading} that $H^{\otimes 6}$ lies
-outside the span of the symmetric six-qubit stabilizer states while
-$H^{\otimes n}$ lies in it for $n \leq 5$ is the same phenomenon as
-Proposition~\ref{thm:structure}; the local-unitary classification of
-symmetric states with infinite stabilizer in~\cite{cenci2010symmetric}
-includes the Dicke states, the local Pauli stabilizers of symmetric
-hypergraph states are characterized in~\cite{lyons2017local}, and a
-graph state is permutation-symmetric exactly when its graph is
-complete~\cite{dejesus2026symmetric}, but none of these states the
-modulo-$4$ property.
-
-\subsection{Upper bounds: the witnesses}
-
-We write $z_n = \ket{0^n} + \ket{1^n}$ and, on $n$ qubits, $b^{(j)}$ for
-the vector $\ket{01} + \ket{10}$ on the qubit pair $(2j - 1, 2j)$
-tensored with $\ket{0}$ on the remaining qubits. All identities are
-written for the unnormalized indicators $\delta_{n,k}$, and each
-exhibits $\chi(\dk{n}{k}) \leq$ (number of stabilizer terms). The
-pairing decompositions of the $W$ states (Lemma~\ref{lem:pairing}) are
-\begin{equation}
-    \label{eq:W}
-    \delta_{2m,1} = \sum_{j=1}^{m} b^{(j)},
-    \qquad
-    \delta_{2m+1,1} = \sum_{j=1}^{m} b^{(j)} + \ket{0^{2m} 1},
-\end{equation}
-with $m$, $m$, $m + 1$ terms: ranks $2, 3, 3, 4, 4$ at $n = 4, \dots,
-8$. A second three-term decomposition of $\wst{5}$ is the symmetric one,
-$\delta_{5,1} = (u_{5,1} - i v_{5,1})/2 - \ket{1^5}$, from
-Proposition~\ref{prop:sym} with the residue class $\{1, 5\}$. The
-two-term decompositions
-\begin{equation}
-    \label{eq:rank2}
-    \delta_{4,2} = u_{4,0} - z_4,
-    \qquad
-    \delta_{5,2} = \frac{1}{2} (u_{5,0} - v_{5,0})
-\end{equation}
-remove the endpoints of the even class from the even-weight indicator,
-and select the class of $2$ modulo $4$ in $\{0, \dots, 5\}$, which is
-$\{2\}$ alone. The six-qubit identities
-\begin{equation}
-    \label{eq:six}
-    \delta_{6,2} = \frac{1}{2} (u_{6,0} - v_{6,0}) - \ket{1^6},
-    \qquad
-    \delta_{6,3} = \frac{1}{2} (u_{6,1} + i v_{6,1})
-\end{equation}
-have three and two terms, the classes being $\{2, 6\}$ and $\{3\}$. The
-chain
-\begin{equation}
-    \label{eq:chain}
-    \delta_{7,3} = \frac{1}{2} (u_{7,1} + i v_{7,1}) - \ket{1^7},
-    \qquad
-    \delta_{8,4} = \frac{1}{2} (u_{8,0} + v_{8,0}) - z_8
-\end{equation}
-has three terms each, the classes being $\{3, 7\}$ and $\{0, 4, 8\}$
-with the endpoints merged into $z_8$. The slice witness
-\begin{equation}
-    \label{eq:d72}
-    \delta_{7,2} = \ket{0} \otimes \delta_{6,2} + \ket{1} \otimes
-    \delta_{6,1}
-\end{equation}
-has $3 + 3 = 6$ terms by~\eqref{eq:six} and~\eqref{eq:W}. The identity
-\begin{equation}
-    \label{eq:d83}
-    \delta_{8,3} = \frac{1}{2} (u_{8,1} + i v_{8,1}) - X^{\otimes 8}
-    \delta_{8,1}
-\end{equation}
-has $2 + 4 = 6$ terms, the class $\{3, 7\}$ containing the weight $7$
-with $\delta_{8,7} = X^{\otimes 8} \delta_{8,1}$ removed by the
-four-term pairing of $\wst{8}$.
-
-For the six-term identity at $(8,2)$ let $A = \{x \in \F_2^8 : x_8 =
-0,\ \abs{x} \text{ even}\}$, a flat of dimension $6$, let $\tau_A$ be
-the vector with amplitude $(-1)^{\binom{\abs{x}}{2}}$ at each $x \in
-A$, let $p_i = 1^7
-0 + e_i$ for $i \leq 7$ be the seven strings of weight $6$ with $x_8 =
-0$, and let $t_{ij} = \ket{e_i + e_8} + \ket{e_j + e_8} - \ket{p_i} -
-\ket{p_j}$. Then
-\begin{equation}
-    \label{eq:d82}
-    \delta_{8,2} = \frac{1}{2} \bigl( \ind{A} - \tau_A \bigr) + t_{12} + t_{34}
-    + t_{56} + \bigl( \ket{e_7 + e_8} - \ket{p_7} \bigr),
-\end{equation}
-six terms. Indeed, by Proposition~\ref{prop:sym} on the first seven
-coordinates, $(\ind{A} - \tau_A)/2$ is the indicator of the strings of $A$
-whose weight is congruent to $2$ modulo $4$, namely the $21$ edges of
-$K_7$ and the seven points $p_i$; the four points of $t_{ij}$ form an
-affine plane, since $p_i + p_j = e_i + e_j = (e_i + e_8) + (e_j + e_8)$,
-on which the phase is $-1$ on the two points with $x_8 = 0$ and $+1$ on
-the two with $x_8 = 1$, an affine function of the coordinates, so
-$t_{ij}$ is a stabilizer state, and the last term is a line; adding,
-the seven points $p_i$ cancel and the seven edges at the vertex $8$ are
-added. Every identity is verified by expanding both sides; the ones
-of~\eqref{eq:rank2}, \eqref{eq:six}, \eqref{eq:chain}, and~\eqref{eq:d83}
-are instances of Proposition~\ref{prop:sym}, and each term is a
-stabilizer state by Proposition~\ref{thm:structure} or as a phased indicator
-of a flat. The witnesses~\eqref{eq:W} for $n = 4, \dots, 8$ with the
-symmetric $\wst{5}$ decomposition, \eqref{eq:rank2}, \eqref{eq:six},
-\eqref{eq:chain}, \eqref{eq:d72}, \eqref{eq:d83}, and~\eqref{eq:d82},
-together with the seven-term block witness at $(8,2)$, are each
-machine-checked against the canonical-form definition of a stabilizer
-state; an independent six-term decomposition of $\dk{8}{2}$ found by an
-annealing search is verified in exact arithmetic.
-
-\subsection{Lower bounds from the linear bound}
-
-Corollary~\ref{thm:linear} gives $\chi(\dk{n}{k}) \geq \ceil{(n - k +
-1)/2}$, which is the stated lower bound in every row of
-Table~\ref{tab:values} except $(7,2)$, $(8,2)$, and $(8,3)$, and which
-gives $3$ at $(9,4)$. In the rows with equal lower and upper bounds the
-value follows.
-
-\subsection{Slices and lifts}
-
-\begin{lemma}
-\label{lem:slice}
-Let $t = \ket{0} \otimes a + \ket{1} \otimes b$ be an $n$-qubit vector
-with slices $a$ and $b$, and let $s = \ket{0} \otimes u + \ket{1}
-\otimes v$ be an $n$-qubit stabilizer state with slices $u$ and $v$.
-\begin{enumerate}
-\item Each of $u$ and $v$ is zero or a nonzero scalar multiple of a
-stabilizer state.
-\item If $u \neq 0$ then $v = 0$ or $v = \mu P u$ for a Pauli operator
-$P = X^{\alpha} Z^{z}$ on $n - 1$ qubits and a fourth root of unity
-$\mu$.
-\item Conversely, for every stabilizer state $u$ on $n - 1$ qubits,
-every Pauli operator $P$, and every fourth root of unity $\mu$, the
-vectors $\ket{0} \otimes u$ and $\ket{0} \otimes u + \ket{1} \otimes
-\mu P u$ are stabilizer states.
-\item Suppose $\chi(a) = r$ and $t = \sum_{j=1}^{r} c_j s_j$ with
-stabilizer states $s_j = \ket{0} \otimes u_j + \ket{1} \otimes v_j$.
-Then every $u_j$ is nonzero, $\{u_1, \dots, u_r\}$ is a minimal
-decomposition of $a$ with $a = \sum_j c_j u_j$, and for every $j$ either
-$v_j = 0$ or $v_j = \mu_j P_j u_j$ as in item 2, with $\sum_j c_j v_j =
-b$. Consequently $\chi(t) = r$ if and only if some minimal
-decomposition $\{u_j\}$ of $a$, with coefficients $c_j$ determined by
-$a = \sum_j c_j u_j$, admits $\mu_j \in \{0, 1, i, -1, -i\}$ and Pauli
-operators $P_j$ with $\sum_j c_j \mu_j P_j u_j = b$.
-\end{enumerate}
-The same statements hold with the roles of the two slices exchanged.
-\end{lemma}
-
-\begin{proof}
-Item 1 is Lemma~\ref{lem:projections}, item 2, since the slices are the
-restrictions of $s$ to $\{x_1 = 0\}$ and $\{x_1 = 1\}$.
-
-Item 2. Let $A$ be the support of $s$ and $V$ its direction space. The
-operator $Z^z$ fixes $s$ up to a sign exactly when $(-1)^{\ip{z}{x}}$
-is constant on $A$, that is, when $z$ is orthogonal to $V$; so the
-elements of the Lagrangian $\mathcal{L}_s$ with zero $X$-part form a
-subspace of dimension $n - \dim V$. Since $\dim \mathcal{L}_s = n$, the
-$X$-parts of the elements of $\mathcal{L}_s$ form a subspace of
-dimension $\dim V$, and it is contained in $V$ because $X^{\tau} Z^{z}
-s \in \{\pm s, \pm i s\}$ forces $A + \tau = A$. So for every $\tau \in
-V$ there are $z \in \F_2^n$ and a scalar $\mu_0$ with $X^{\tau} Z^{z} s
-= \mu_0 s$, and $\mu_0$ is a fourth root of unity because $(X^\tau
-Z^z)^2 = \pm \I$. If $u \neq 0$ and $v \neq 0$ then $A$ meets both
-hyperplanes $\{x_1 = 0\}$ and $\{x_1 = 1\}$, so $V$ contains a vector
-$\tau = (1, \alpha)$ with $\alpha \in \F_2^{n-1}$. Write $z = (z_1,
-z')$. By the Pauli action~\eqref{eq:pauli}, $(X^{\tau} Z^{z} s)(y) =
-(-1)^{\ip{z}{y + \tau}} s(y + \tau)$ for every $y$, so the identity
-$X^\tau Z^z s = \mu_0 s$ at $y = (0, x')$ reads
-\begin{equation}
-    \label{eq:slice-shift}
-    (-1)^{z_1 + \ip{z'}{x' + \alpha}}\, v(x' + \alpha) = \mu_0\, u(x')
-\end{equation}
-for every $x' \in \F_2^{n-1}$. Hence $v(x' + \alpha) = \mu
-(-1)^{\ip{z'}{x'}} u(x')$ with $\mu = \mu_0 (-1)^{z_1 +
-\ip{z'}{\alpha}}$, which says $v = \mu X^{\alpha} Z^{z'} u$.
-
-Item 3. The vector $\ket{0} \otimes u$ is a tensor product of
-stabilizer states. Let $C_P = \ketbra{0}{0} \otimes \I + \ketbra{1}{1}
-\otimes P$ be the controlled Pauli, a product of controlled-$X$ and
-controlled-$Z$ gates and hence a Clifford unitary; then $C_P \bigl(
-(\ket{0} + \mu \ket{1}) \otimes u \bigr) = \ket{0} \otimes u + \ket{1}
-\otimes \mu P u$, and $\ket{0} + \mu \ket{1}$ is a stabilizer state for
-every fourth root of unity $\mu$ (an eigenvector of $X$ or of $Y$).
-
-Item 4. Taking the first slice of $t = \sum_j c_j s_j$ gives $a =
-\sum_j c_j u_j$ and the second gives $b = \sum_j c_j v_j$. By item 1
-each $u_j$ is zero or a scalar multiple of a stabilizer state; if some
-$u_j$ were zero, $a$ would lie in the span of at most $r - 1$
-stabilizer states, contradicting $\chi(a) = r$. So all $u_j$ are
-nonzero and $\{u_j\}$ is a decomposition of $a$ with $r = \chi(a)$
-terms, hence minimal. Item 2 gives the form of $v_j$. For the
-equivalence, $\chi(t) \geq \chi(a) = r$ by item 1 applied to any
-decomposition of $t$, and $\chi(t) = r$ holds exactly when a
-decomposition with $r$ terms exists; by what was just shown such a
-decomposition is a lift of a minimal decomposition of $a$, and by item
-3 every choice of $\mu_j$ and $P_j$ with $\sum_j c_j \mu_j P_j u_j = b$
-defines stabilizer states $s_j = \ket{0} \otimes u_j + \ket{1} \otimes
-\mu_j P_j u_j$ with $\sum_j c_j s_j = t$. The last sentence follows by
-applying $X \otimes \I$.
-\end{proof}
-
-The lemma turns the question whether $\chi(t) = \chi(a)$ into a finite
-matching problem over the $(1 + 4 \times 2^{n-1})^r$ assignments of a
-phase and a Pauli class to each term of each minimal decomposition of
-$a$, the Pauli operators being taken modulo the stabilizer group of
-$u_j$, which leaves $2^{n-1}$ classes with distinct images $P u_j$ up
-to phase.
-
-\subsection{Uniqueness by exact computation}
-
-Every vector handled in the computations below is a Gaussian-integer
-vector, and every decision is an equality of such vectors or an exact
-linear solve over $\Qi$. Hashing enters in one place: to group equal
-vectors among millions, each vector is mapped to two $64$-bit integers
-by fixed integer linear functionals, and the groups of equal hashes are
-then split by comparing the vectors themselves, so a wrong hash can
-cost time but never a candidate.
-
-\begin{proposition}
-\label{prop:exact}
-\begin{enumerate}
-\item[(a)] For $n \in \{3, 4, 5\}$ a list $L_n$ of $N_n$ pairwise
-non-parallel stabilizer states is held as Gaussian-integer vectors,
-where $N_n = 2^n \prod_{j \leq n} (2^j + 1)$ is the number of $n$-qubit
-stabilizer states up to phase; $L_n$ is therefore the complete list.
-\item[(b)] The complete lists of decompositions with two terms are: $6$
-for $\wst{3}$, $15$ for $\wst{4}$, $6$ for $\dk{4}{2}$, and exactly one
-for $\dk{5}{2}$, namely~\eqref{eq:rank2}; $\wst{5}$ has none, so
-$\chi(\wst{5}) \geq 3$.
-\item[(c)] Let $G_5$ be the group of maps on five qubits generated by
-the qubit permutations, $S^{\otimes 5}$, $K_5$, $CZ_{12}$, and complex
-conjugation $\kappa$. It permutes $L_5$ in $366$ orbits, and every
-decomposition of $\wst{5}$ with three terms is the image under $G_5$ of
-one of $102$ listed decompositions.
-\item[(d)] Each of $\dk{6}{2}$, $\dk{7}{3}$, and $\dk{8}{4}$ has exactly
-one decomposition with three terms, namely the one
-of~\eqref{eq:six} or~\eqref{eq:chain}. Neither $\dk{8}{3}$ nor
-$\dk{9}{4}$ has a decomposition with three terms.
-\end{enumerate}
-\end{proposition}
-
-\begin{proof}[Proof of Proposition~\ref{prop:exact} (description of the
-computation)]
-(a) The list is produced by closing the orbit of $\ket{0^n}$ under the
-Clifford generators in floating point and rounding, which is exact
-because every entry of a stabilizer state divided by its first nonzero
-entry is one of $0, \pm 1, \pm i$. None of this is trusted: the
-certificate rechecks the count against $N_n$, pairwise non-parallelism
-by comparing canonical projective representatives (each vector
-multiplied by the conjugate of its first nonzero entry and divided by
-the greatest common divisor of its real and imaginary parts), and
-membership in $\Stab_n$ by recovering the parametrization
-\eqref{eq:canonical} from the support, which must be an affine subspace
-of size $2^d$, and from the phases at the coordinate points and their
-pairwise sums, which are then checked at every point.
-
-(b) Fix a target $\delta = \delta_{n,k}$ and a support point $p_0$ of
-$\delta$. The $\integer[i]$-linear map $\rho(s)_x = s_x - \delta_x
-s_{p_0}$ has kernel exactly the multiples of $\delta$. For two
-non-parallel stabilizer states $s$ and $s'$, $\delta \in \Span(s, s')$
-if and only if $\rho(s)$ and $\rho(s')$ are parallel: if $\lambda s +
-\lambda' s' = \delta$ with $\lambda \neq 0$ then $\rho(s) =
--(\lambda'/\lambda) \rho(s')$, and conversely $\rho(s) = \lambda
-\rho(s')$ means $s - \lambda s' = \mu \delta$ with $\mu \neq 0$ because
-$s$ and $s'$ are not parallel. The computation evaluates $\rho$ on
-$L_n$, groups canonical representatives of the nonzero residues, lists
-every pair inside a group, and re-solves each pair exactly over $\Qi$.
-
-(c) Each generator of $G_5$ acts on $\integer[i]^{32}$ by a signed
-permutation of coordinates, a diagonal fourth-root scaling, or
-conjugation; the computation applies each generator to every element
-of $L_5$ and locates the image in $L_5$, so the induced permutation is
-verified rather than assumed. Every element of $G_5$ fixes
-$\delta_{5,1}$ up to a fourth root of unity, so $G_5$ acts on the
-decompositions of $\wst{5}$. For each orbit representative $s_i$,
-every $s \in L_5$ is reduced modulo $\Span(\delta_{5,1}, s_i)$ by an
-exact $\integer[i]$-linear residue map built from Cramer's rule; two
-states $s_j, s_k$ complete $s_i$ to a decomposition exactly when their
-residues are parallel and the exact solve of $\delta_{5,1} = c_i s_i +
-c_j s_j + c_k s_k$ has $c_i \neq 0$, and every decomposition contains
-an image of some representative, so the $102$ triples are complete up
-to $G_5$.
-
-(d) Write $\delta_{6,2} = \ket{0} \otimes \delta_{5,2} + \ket{1}
-\otimes \delta_{5,1}$. Since $\chi(\wst{5}) = 3$ by (b)
-and~\eqref{eq:W}, Lemma~\ref{lem:slice}, item 4, with the slices
-exchanged says that every three-term decomposition of $\delta_{6,2}$ is
-a lift of a minimal decomposition $\{u_j\}$ of $\delta_{5,1}$ along
-$x_1 = 1$, and by (c) $\{u_j\} = g d$ with $d$ among the $102$
-and $g \in G_5$. The subgroup $H_5$ generated by the permutations,
-$S^{\otimes 5}$, $K_5$, and $\kappa$ multiplies $\delta_{5,2}$ and
-$\delta_{5,1}$ by scalars whose ratio is a fourth root of unity ($1$,
-$-i$, $-1$, $1$ for the four generators, the scalar on $\delta_{5,1}$
-divided by that on $\delta_{5,2}$), so each $h \in H_5$ extends,
-by a power of $S$ on the first qubit, to a Clifford or antiunitary
-Clifford map fixing $\delta_{6,2}$ and carrying lifts to lifts. The
-gates $CZ_{ij}$ generate an elementary abelian normal subgroup $N_5$ of
-order $2^{10}$ of diagonal maps fixing $\delta_{5,1}$, and $G_5 = H_5
-N_5$. It therefore suffices to enumerate the lifts of $\nu d$
-for $d$ among the $102$ and $\nu \in N_5$; conjugating the Pauli
-operators by $\nu$ turns the lift equation into $\sum_j c_j \mu_j P'_j
-u_j = \nu \delta_{5,2}$, so one table of the $1 + 4 \times 2^5$ options
-per term serves all $2^{10}$ twists. The equation is solved exactly for
-every $(d, \nu)$ by meet in the middle on the integer hashes, every
-match re-checked by summing the option vectors, every solution mapped
-back by $\I \otimes \nu$ and re-verified. Exactly one term set results;
-it is checked to be~\eqref{eq:six} and to be invariant under the
-extensions of the generators of $H_5$. The same procedure with base
-slice $\delta_{6,2}$ at $x_1 = 1$ in $\delta_{7,3} = \ket{0} \otimes
-\delta_{6,3} + \ket{1} \otimes \delta_{6,2}$ gives exactly one term set
-for $\dk{7}{3}$, identified with~\eqref{eq:chain}; with base slice
-$\delta_{7,3}$ it gives exactly one for $\dk{8}{4}$; and for
-$\delta_{8,3} = \ket{0} \otimes \delta_{7,3} + \ket{1} \otimes
-\delta_{7,2}$ and $\delta_{9,4} = \ket{0} \otimes \delta_{8,4} +
-\ket{1} \otimes \delta_{8,3}$ the enumeration of lifts of the unique
-base decomposition is empty.
-\end{proof}
-
-\subsection{The lower bound at \texorpdfstring{$(7,2)$}{(7,2)}}
-
-\begin{proof}[Proof of Theorem~\ref{thm:d72}]
-Write $\delta_{7,2} = \ket{0} \otimes \delta_{6,2} + \ket{1} \otimes
-\delta_{6,1}$. Since $\chi(\dk{6}{2}) = 3$, Corollary~\ref{cor:pascal}
-gives $\chi(\dk{7}{2}) \geq 3$. Suppose $\chi(\dk{7}{2}) = 3$. By
-Lemma~\ref{lem:slice}, item 4, a decomposition with three terms
-restricts on the slice $x_1 = 0$ to a three-term decomposition of
-$\delta_{6,2}$, which by Proposition~\ref{prop:exact}(d) is $\{u_{6,0},
-v_{6,0}, \ket{1^6}\}$ with the coefficients $c = (1/2, -1/2, -1)$
-of~\eqref{eq:six}, and the other slice satisfies $\sum_j c_j \mu_j P_j
-u_j = \delta_{6,1}$ for some $\mu_j \in \{0, 1, i, -1, -i\}$ and Pauli
-operators $P_j$ on six qubits. The computation enumerates the $(1 + 4
-\times 2^6)^3$ assignments exactly and finds no solution. Hence
-$\chi(\dk{7}{2}) \geq 4$. Rank $4$ is excluded by the exhaustive
-enumeration of Appendix~\ref{app:exclusion}, whose inputs are
-Lemma~\ref{lem:slice}, Proposition~\ref{prop:exact}, and $\chi(\dk{4}{2})
-= 2$: every four-term decomposition of $\delta_{7,2}$ is sliced along
-three qubits onto a decomposition of $\delta_{4,2}$ at the base point,
-the finitely many base covers are enumerated up to a symmetry group of
-order $384$, and the slice equations at the remaining seven points are
-solved exactly for each, with no solution. Hence $\chi(\dk{7}{2}) \geq
-5$.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:propagate} and
-Theorem~\ref{thm:table}]
-Since $\dk{7}{2}$ is a slice of $\dk{8}{2}$ and of $\dk{8}{3}$, and
-$\dk{8}{3}$ is a slice of $\dk{9}{4}$, Corollary~\ref{cor:pascal} gives
-$\chi \geq 5$ at $(8,2)$, $(8,3)$, and $(9,4)$. The table combines these
-lower bounds with the linear bound and the witnesses above, and the
-uniqueness statements are Proposition~\ref{prop:exact}(b) and (d).
-\end{proof}
-
-Certificates. The upper-bound witnesses are machine-checked, as are
-Proposition~\ref{thm:nonstab}, Corollary~\ref{cor:pascal}, and the
-instances of Theorem~\ref{thm:transfer} for $n \leq 8$. The lower
-bounds attributed to the linear bound rest on the prose of
-Appendix~\ref{app:lower}, including the proof of Theorem~\ref{thm:W}.
-The uniqueness statements of Proposition~\ref{prop:exact} and the bound
-$\chi(\dk{7}{2}) \geq 4$ rest on exact computations whose every
-decision is an integer equality or a rational linear solve, with a
-stored record of counts and hashes. The bound $\chi(\dk{7}{2}) \geq 5$
-rests on the same kind of computation carried out in batches, with the
-certificate policy of Appendix~\ref{app:exclusion}; its consequences at
-$(8,2)$, $(8,3)$, and $(9,4)$ add only slice monotonicity. None of the
-lower bounds beyond $\chi \geq 2$ is machine-checked.
 
 \section{The exclusion computation for \texorpdfstring{$\dk{7}{2}$}{D(7,2)}}
 \label{app:exclusion}
