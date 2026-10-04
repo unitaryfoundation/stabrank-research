@@ -596,20 +596,11 @@ state $\phi$, satisfies $\chi(\psi) \leq 4 \times 3^{(n-3)/4} < 1.755
 \leq 4 \times 3^{(2m-3)/4}$; and $c_T \leq \csym \leq \log_2(3)/4$.
 \end{corollary}
 
-\begin{theorem}
-\label{thm:middle}
-The growth rate of the middle layer satisfies
-\begin{equation}
-    \label{eq:middle-sandwich}
-    \csym \leq \liminf_{m \to \infty} \frac{\log_2 \chi(\dk{2m}{m})}{m}
-    \leq \limsup_{m \to \infty} \frac{\log_2 \chi(\dk{2m}{m})}{m}
-    \leq 2 \csym.
-\end{equation}
-If $\chi(\dk{2m}{m}) \leq 2^{e m}$ for some $e > 0$ and all
-sufficiently large $m$, then $\chi(T^{\otimes m}) \leq (m + 1) 2^{e m}$
-for the same $m$, so any such $e < 0.3963$ would improve the record
-upper bound for the magic state.
-\end{theorem}
+If $\chi(\dk{2m}{m}) \leq 2^{e m}$ for some $e > 0$ and all sufficiently
+large $m$, then $\chi(T^{\otimes m}) \leq (m + 1) 2^{e m}$ for the same
+$m$ by~\eqref{eq:middle}, so any such $e < 0.3963$ would improve the
+record upper bound for the magic state; the growth rate of the middle
+layer per $m$ lies between $\csym$ and $2 \csym$ (Section~\ref{sec:supplement}).
 
 The exponent $\log_2(3)/4$ is the one proved in~\cite{qassim2021improved}
 for the magic state $T$ and the face state $F$, by a decomposition of
@@ -653,12 +644,6 @@ block of a partition of the $m$ qubits into blocks of at most five, and
 the lifted vectors~\eqref{eq:lifted} are symmetric on each of the $a$
 five-qubit blocks. Five is the largest block size available.
 
-\begin{proposition}
-\label{prop:sixblock}
-Let $B$ be a set of $b \geq 6$ qubits among $m$, and let $s_1, \dots,
-s_r$ be stabilizer states on $m$ qubits, each symmetric on $B$. Then
-$\Sym_m \not\subseteq \Span(s_1, \dots, s_r)$.
-\end{proposition}
 
 Proved in Appendix~\ref{app:spanning}.
 
@@ -1065,6 +1050,10 @@ exceeds the rank of both cells above it.}
 \subsection{Supplementary results}
 \label{sec:supplement}
 
+The growth rate of the middle layer per $m$ lies between $\csym$ and
+$2 \csym$, and no spanning set of the symmetric subspace consists of
+states symmetric on a block of six or more qubits, so five is the
+largest block size the lifting theorem can use.
 The companion supplement proves the following results, none of which is
 used above. A state $\psi$ on $d$ qubits whose $2^d - 1$ amplitude
 ratios are algebraically independent over $\Qi$ has $\chi(\psi^{\otimes
@@ -3018,7 +3007,8 @@ in which $q = m - 5a \geq 0$ and $a + q = m - 4a$.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:finite}]
-For the uniform bound, $S(1), S(2), S(3), S(4) = 2, 3, 4, 5$ are at
+For the uniform bound, $S(1), S(2), S(3), S(4) = 2, 3, 4, 5$
+(Proposition~\ref{prop:s6} and $S(1) = 2$, $S(2) = 3$) are at
 most $4 \times 3^{-1/2} = 2.309\ldots$, $4 \times 3^{-1/4} =
 3.039\ldots$, $4$, and $4 \times 3^{1/4} = 5.264\ldots$, and
 \eqref{eq:lift} with $a = 1$ and $q = n - 1$ gives $S(n + 4) \leq 3
@@ -3129,32 +3119,7 @@ the definition of the spanning number, with $4 \times 3^{(n-3)/4} = 4
 Corollary~\ref{cor:middle}.
 \end{proof}
 
-\begin{proof}[Proof of Proposition~\ref{prop:sixblock}]
-Let $V_b$ be the span of the symmetric stabilizer states on $b$
-qubits; $\dim V_b = 6$ for $b \geq 5$ by Corollary~\ref{cor:span}. For
-a string $y$ on the complement of $B$, the slice $(\I_B \otimes
-\bra{y}) s_i$ is zero or a nonzero multiple of a stabilizer state on
-$B$ (Lemma~\ref{lem:projections}), and it is symmetric on $B$, so it
-lies in $V_b$; hence $s_i \in V_b \otimes (\complex^2)^{\otimes (m -
-b)}$, and so does every vector in the span. The slice of
-$\delta_{m,k}$ at $y = 0^{m-b}$ is $\delta_{b,k}$ for $0 \leq k \leq
-b$, so if $\Sym_m$ lay in the span then $\Sym_b$, of dimension $b + 1
-\geq 7$, would lie in $V_b$, which is impossible.
-\end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:middle}]
-For the first inequality
-of~\eqref{eq:middle-sandwich}, \eqref{eq:middle} gives $m^{-1} \log_2
-\chi(\dk{2m}{m}) \geq m^{-1} \log_2 S(m) - m^{-1} \log_2 (m + 1)$, whose
-right side tends to $\csym$. For the last inequality, $\dk{2m}{m} \in
-\Sym_{2m}$ gives $\chi(\dk{2m}{m}) \leq S(2m)$, and $m^{-1} \log_2
-S(2m)$ tends to $2 \csym$. The remaining claim is~\eqref{eq:middle}
-again.
-\end{proof}
-
-Measured per qubit rather than per $m$, the growth rate of the middle
-layer lies between $\csym/2$ and $\csym$; the per-$m$ normalization is
-the one that compares with $T^{\otimes m}$.
 
 Attribution. The quantity $S(m)$ is the generic stabilizer rank
 of~\cite{lovitz2022new}, defined there as the maximum of
