@@ -121,9 +121,10 @@ state~\cite{bravyi2016improved, bravyi2019simulation}. Upper bounds on
 $\chi(T^{\otimes m})$ stand at $2^{0.3963 m}$~\cite{qassim2021improved},
 lower bounds at
 $\Omega(m)$ by several exact-rank methods~\cite{peleg2022lower,
-labib2022stabilizer, lovitz2022new} and at $\Omega(m^2 / \log^2 m)$ for
-the approximate rank at constant error, hence also for the exact
-rank~\cite{mehraban2024quadratic, gosset2026state}. No explicit state
+labib2022stabilizer, lovitz2022new} and, for the approximate rank at
+constant error and hence also for the exact rank, at $\Omega(m^2 /
+\op{polylog} m)$~\cite{mehraban2024quadratic}, sharpened to $\Omega(m^2
+/ \log^2 m)$ in~\cite{gosset2026state}. No explicit state
 of any kind has a proved superquadratic exact stabilizer
 rank~\cite{mehraban2024quadratic, gosset2026state}. The
 results of this paper show that the question does not depend on the
@@ -231,8 +232,9 @@ $\log_2(3)/4$ holds for every single-qubit tensor power. This improves
 the bound $O(2^{m/2})$ on the generic rank whose improvement is asked
 for in~\cite{lovitz2022new}.
 
-The inequality $\chi(\text{output}) \leq \chi(T^{\otimes t})$ for a
-postselected Clifford circuit with $t$ gates $T$ is stated in an
+The inequality bounding the rank of the output of a postselected
+Clifford circuit with $t$ gates $T$ by $\chi(T^{\otimes t})$ is stated
+in an
 appendix of~\cite{bravyi2016trading}, the paper that defines the
 stabilizer rank, for a $T$-count that allows postselected Pauli
 measurements and with the one-clause justification that such
@@ -407,7 +409,8 @@ of the papers cited are not used.
 The bound $\Omega(m^2/\log^2 m)$ of Corollary~\ref{cor:quadratic} was
 previously proved only for $T$ and for the equivalent $H$
 state~\cite{mehraban2024quadratic, gosset2026state}. It is asserted for
-every single-qubit magic state at $\delta = 0$ in a one-sentence remark
+every single-qubit magic state, for the exact rank, in a one-sentence
+remark
 of~\cite{mehraban2024quadratic}, without argument or constant. The lower
 bounds in print for other states are $\Omega(m)$ for the single-qubit
 state with Bloch vector $(1, 1, 1)/\sqrt{3}$~\cite{peleg2022lower} and
@@ -431,7 +434,8 @@ stabilizer states do not satisfy.
 The inequality $\chi(T^{\otimes m}) \leq S(m)$ is in~\cite{lovitz2022new},
 whose generic rank is the spanning number of the symmetric subspace.
 The other direction, the converse transfer, the extension to $d$ qubits,
-and the equivalence are new. Proved in Appendix~\ref{app:transfer}.
+and the equivalence are new; they are proved in
+Appendix~\ref{app:transfer}.
 
 \begin{theorem}
 \label{thm:transfer}
@@ -461,7 +465,8 @@ ancilla count, or total gate count rather than for the number of
 non-Clifford gates, whether deterministic~\cite{bartschi2019dicke} or
 measurement-based and exact~\cite{yu2024efficient, luo2026constant},
 and the Hamming-weight register of~\cite{gidney2018halving} has
-$T$-count $4n$ there. Proved in Appendix~\ref{app:transfer}.
+$T$-count $4n$ there. Theorem~\ref{thm:transfer} and
+Corollary~\ref{cor:transfer} are proved in Appendix~\ref{app:transfer}.
 
 \subsection{The spanning number and the middle layer}
 \label{sec:spanning}
@@ -485,14 +490,14 @@ proper subspaces of $U$.
 
 \begin{proposition}
 \label{prop:submult}
-$S(a + b) \leq S(a) S(b)$ for all positive integers $a$ and $b$;
+For all positive integers $a$ and $b$, $S(a + b) \leq S(a) S(b)$;
 consequently the limit in Equation~\eqref{eq:csym} exists and equals the
 infimum of $m^{-1} \log_2 S(m)$ over $m \geq 1$.
 \end{proposition}
 
 \begin{corollary}
 \label{cor:middle}
-$\chi(\dk{m}{k}) \leq \chi(\dk{2m}{m})$ for every $0 \leq k \leq m$, and
+For every $0 \leq k \leq m$, $\chi(\dk{m}{k}) \leq \chi(\dk{2m}{m})$, and
 \begin{equation}
     \label{eq:middle}
     \chi(T^{\otimes m}) \leq S(m) \leq (m + 1)\, \chi(\dk{2m}{m}).
@@ -581,12 +586,13 @@ for all $a, q \geq 0$, that is, $S(m) \leq 3^a S(m - 4a)$ whenever $0
 
 \begin{corollary}
 \label{cor:finite}
-$S(n) \leq 4 \times 3^{(n-3)/4}$ for every $n \geq 1$.
+For every $n \geq 1$, $S(n) \leq 4 \times 3^{(n-3)/4}$.
 \end{corollary}
 
 \begin{corollary}
 \label{cor:csym}
-$\csym \leq \log_2(3)/4 = 0.3962\ldots$. Every permutation-symmetric
+The exponent satisfies $\csym \leq \log_2(3)/4 = 0.3962\ldots$. Every
+permutation-symmetric
 vector $\psi$ on $n$ qubits, in particular every Dicke state
 $\dk{n}{k}$ and every tensor power $\phi^{\otimes n}$ of a single-qubit
 state $\phi$, satisfies $\chi(\psi) \leq 4 \times 3^{(n-3)/4} < 1.755
@@ -598,7 +604,6 @@ If $\chi(\dk{2m}{m}) \leq 2^{e m}$ for some $e > 0$ and all sufficiently
 large $m$, then $\chi(T^{\otimes m}) \leq (m + 1) 2^{e m}$ for the same
 $m$ by Equation~\eqref{eq:middle}, so any such $e < 0.3963$ would
 improve the record upper bound for the magic state.
-
 
 The exponent $\log_2(3)/4$ is the one proved
 in~\cite{qassim2021improved} for the magic state $T$ and the face state
@@ -664,10 +669,11 @@ the weight-$k$ layer, and we write
     \eff_k(\hyp) = \frac{\abs{E(\hyp)}}{\chi(\hyp)}
 \end{equation*}
 for its rank and its efficiency. The complete $k$-uniform hypergraph
-$K^{(k)}_v$ on $v$ vertices has edge indicator $\delta_{v,k}$. The rank of the uniform superposition over a linear
-code, the case in which the support is a subspace rather than a layer,
-is raised as a question in~\cite{qassim2020thesis}, where the cat states
-are the repetition code.
+$K^{(k)}_v$ on $v$ vertices has edge indicator $\delta_{v,k}$. The rank
+of the uniform superposition over a linear code, the case in which the
+support is a subspace rather than a layer, is raised as a question
+in~\cite{qassim2020thesis}, where the cat states are the repetition
+code.
 
 \begin{theorem}
 \label{thm:layerconst}
@@ -694,11 +700,12 @@ k_2 \geq 1$.
 
 \begin{proposition}
 \label{prop:records}
-$c^{*}_1 = 1/2$ (Section~\ref{sec:lower}), $c^{*}_2 \leq 3/16$,
-$c^{*}_3 \leq 1/12$, $c^{*}_4 \leq 9/256$, $c^{*}_5 \leq 1/64$, and
-$c^{*}_6 \leq 27/4096$. The bound at $k = 3$ comes from a $3$-uniform
-hypergraph of $36$ edges and rank $3$, namely $K^{(3)}_7$ plus one edge
-through an eighth vertex.
+The first six layer constants satisfy $c^{*}_1 = 1/2$, proved in
+Appendix~\ref{app:lower}, $c^{*}_2 \leq 3/16$, $c^{*}_3 \leq 1/12$,
+$c^{*}_4 \leq 9/256$, $c^{*}_5 \leq 1/64$, and $c^{*}_6 \leq 27/4096$.
+The bound at $k = 3$ comes from a $3$-uniform hypergraph of $36$ edges
+and rank $3$, namely $K^{(3)}_7$ plus one edge through an eighth
+vertex.
 \end{proposition}
 
 Theorem~\ref{thm:layerconst} is the general statement behind the exact
@@ -730,7 +737,7 @@ with the linear lower bound at every weight that follows from it.
 
 \begin{theorem}
 \label{thm:W}
-$\chi(\wst{n}) = \ceil{n/2}$ for every $n \geq 1$, so that $c^{*}_1 =
+For every $n \geq 1$, $\chi(\wst{n}) = \ceil{n/2}$, so that $c^{*}_1 =
 1/2$ and the infimum over $v$ in Equation~\eqref{eq:layerconst} is
 attained at every even $v$. More generally, if $\alpha_1, \dots,
 \alpha_m$ are nonzero complex numbers and $\zeta \in \complex$, then
@@ -764,7 +771,8 @@ of the lower bound $\chi(\wst{n}) \geq \ceil{n/2}$ through a symmetry
 lemma, so the paper carries both the projection-separation proof and the
 symmetry-lemma proof of that bound.
 
-\subsection{The second layer and two copies of the \texorpdfstring{$W$}{W} state}
+\subsection{The second layer and two copies of the
+\texorpdfstring{$W$}{W} state}
 \label{sec:second}
 
 This subsection bounds $c^{*}_2$ from above and shows that $c^{*}_2 >
@@ -802,13 +810,13 @@ $k = 2$, since $\binom{n}{2}/n^2$ tends to $1/2$.
 \label{thm:tile16}
 Let $G$ be the graph on $\{1, \dots, 7\}$ consisting of the complete
 graph $K_6$ on $S = \{2, \dots, 7\}$ together with the pendant edge
-$\{1, 7\}$, so $\abs{E(G)} = 16$. Then $\chi(G) = 3$. Explicitly, let $A
-= \{x \in \F_2^7 : x_1 = 0,\ \abs{x_S} \in 2\integer\}$, an affine
-subspace of dimension $5$, where $x_S$ is the restriction of $x$ to the
-coordinates in $S$, let $\tau_A$ be the vector with amplitude
-$(-1)^{\binom{\abs{x_S}}{2}}$ at each $x \in A$ and $0$ elsewhere, and
-recall that $e_S = \sum_{i \in S} e_i$ is the string with ones exactly
-on $S$; then
+$\{1, 7\}$, so $\abs{E(G)} = 16$. Then $\chi(G) = 3$. Explicitly, write
+$x_S$ for the restriction of a string $x \in \F_2^7$ to the coordinates
+in $S$, let $A = \{x \in \F_2^7 : x_1 = 0,\ \abs{x_S} \in 2\integer\}$,
+an affine subspace of dimension $5$, and let $\tau_A$ be the vector
+with amplitude $(-1)^{\binom{\abs{x_S}}{2}}$ at each $x \in A$ and $0$
+elsewhere; with $e_S = \sum_{i \in S} e_i$ the string with ones exactly
+on $S$,
 \begin{equation}
     \label{eq:tile16}
     \ind{E(G)} = \frac{1}{2} \ind{A} - \frac{1}{2} \tau_A + \bigl(
@@ -831,11 +839,12 @@ search and is the record.
 
 \begin{proposition}
 \label{prop:gamma-small}
-$\gamma(1, b) = \gamma(2, b) = \ceil{b/2}$, and in general
-$\ceil{\max(a, b)/2} \leq \gamma(a, b) \leq \ceil{a/2} \ceil{b/2}$. At
-$(3, 3)$ the product bound $4$ is not tight: with $u = u_{3,1}$ the
-indicator of the odd-weight strings of three bits and $v$ the vector
-with amplitude $(-1)^{\binom{\abs{x}}{2}}$ on those strings,
+For every $b \geq 1$, $\gamma(1, b) = \gamma(2, b) = \ceil{b/2}$, and in
+general $\ceil{\max(a, b)/2} \leq \gamma(a, b) \leq \ceil{a/2}
+\ceil{b/2}$. At $(3, 3)$ the product bound $4$ is not tight: with $u$
+the indicator of the four odd-weight strings of three bits and $v$ the
+vector with amplitude $(-1)^{\binom{\abs{x}}{2}}$ at each such string
+$x$ and $0$ elsewhere,
 \begin{equation}
     \label{eq:w3w3}
     \delta_{3,1} \otimes \delta_{3,1} = \frac{1}{2} \bigl( u \otimes u +
@@ -878,6 +887,7 @@ with $\gamma(a, b) = \chi(\psi_{a,b})$.
 
 \begin{theorem}
 \label{thm:wproduct}
+The following statements hold.
 \begin{enumerate}
 \item Let $k \geq 1$, let $\{1, \dots, n\} = B_1 \sqcup \cdots \sqcup
 B_k$ be a partition into blocks of sizes $m_1, \dots, m_k \geq 1$, and
@@ -902,16 +912,17 @@ $\ket{0^m}$ term, if any, is removed by the odd-parity projection.
 and the lower bound holds for $\sum_{i,j} \alpha_{ij} \ket{e_i + f_j}$
 with all $\alpha_{ij}$ nonzero; in particular $\gamma(a, b) \geq
 \ceil{(a + b)/2} - 1$.
-\item $\gamma(3, 3) = 3$, and $\gamma(3, 4) = \gamma(4, 4) = 4$, the
-latter two by an exhaustive exact computation with no floating-point
-step, confirmed by two earlier runs; hence $\gamma(a, b) \geq 4$ for all
-$a \geq 3$, $b \geq 4$. Moreover $\psi_{3,3}$ has exactly two
-decompositions with three terms, the two forms of
+\item The values $\gamma(3, 3) = 3$ and $\gamma(3, 4) = \gamma(4, 4) =
+4$ hold, the latter two by an exhaustive exact computation with no
+floating-point step, confirmed by two earlier runs; hence $\gamma(a, b)
+\geq 4$ for all $a \geq 3$ and $b \geq 4$. Moreover $\psi_{3,3}$ has
+exactly two decompositions with three terms, the two forms of
 Equation~\eqref{eq:block33}.
-\item $\gamma(3, 5) = \gamma(3, 6) = 5$ and $5 \leq \gamma(4, 5) \leq
-6$, the lower bounds by an exhaustive exact computation over the
-complete lists of optimal decompositions at $(3, 4)$ and $(4, 4)$;
-hence $\gamma(a, b) \geq 5$ for all $a \geq 3$, $b \geq 5$.
+\item The values $\gamma(3, 5) = \gamma(3, 6) = 5$ and the bounds $5
+\leq \gamma(4, 5) \leq 6$ hold, the lower bounds by an exhaustive exact
+computation over the complete lists of optimal decompositions at $(3,
+4)$ and $(4, 4)$; hence $\gamma(a, b) \geq 5$ for all $a \geq 3$ and $b
+\geq 5$.
 \end{enumerate}
 \end{theorem}
 
@@ -978,47 +989,62 @@ optimal decomposition.
 
 \begin{theorem}
 \label{thm:d72}
-$\delta_{7,2}$ has no decomposition with at most four terms; hence
-$\chi(\dk{7}{2}) \geq 5$.
+The vector $\delta_{7,2}$ has no decomposition with at most four terms;
+hence $\chi(\dk{7}{2}) \geq 5$.
 \end{theorem}
 
 \begin{corollary}
 \label{cor:propagate}
-$\chi(\dk{8}{2}) \geq 5$, $\chi(\dk{8}{3}) \geq 5$, and $\chi(\dk{9}{4})
-\geq 5$.
+The ranks satisfy $\chi(\dk{8}{2}) \geq 5$, $\chi(\dk{8}{3}) \geq 5$,
+and $\chi(\dk{9}{4}) \geq 5$.
 \end{corollary}
 
-Proved in Appendix~\ref{app:exact}; the exclusion behind
-Theorem~\ref{thm:d72} is Appendix~\ref{app:exclusion}.
+These are proved in Appendix~\ref{app:exact}; the exclusion computation
+behind Theorem~\ref{thm:d72} is described in
+Appendix~\ref{app:exclusion}.
 
 \begin{table}[ht]
 \centering
 \small
-\begin{tabular}{@{}rrcllcl@{}}
+\begin{tabular}{@{}rrclll@{}}
 \toprule
-$n$ & $k$ & $\chi$ & lower bound & upper bound (witness) & witness
-checked & status \\
+$n$ & $k$ & $\chi$ & lower bound & upper bound (witness) & status \\
 \midrule
-4 & 1 & 2 & Corollary~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
-4 & 2 & 2 & Corollary~\ref{thm:linear} & \eqref{eq:rank2} & machine & exact \\
-5 & 1 & 3 & Corollary~\ref{thm:linear}; enumeration & \eqref{eq:W} & machine & exact \\
-5 & 2 & 2 & Corollary~\ref{thm:linear} & \eqref{eq:rank2} & machine & exact \\
-6 & 1 & 3 & Corollary~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
-6 & 2 & 3 & Corollary~\ref{thm:linear} & \eqref{eq:six} & machine & exact \\
-6 & 3 & 2 & Corollary~\ref{thm:linear} & \eqref{eq:six} & machine & exact \\
-7 & 1 & 4 & Corollary~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
-7 & 2 & $5$ or $6$ & Theorem~\ref{thm:d72} (exclusion) & \eqref{eq:d72} & machine & open \\
-7 & 3 & 3 & Corollary~\ref{thm:linear} & \eqref{eq:chain} & machine & exact \\
-8 & 1 & 4 & Corollary~\ref{thm:linear} & \eqref{eq:W} & machine & exact \\
-8 & 2 & $5$ or $6$ & Corollary~\ref{cor:propagate} (exclusion) & \eqref{eq:d82} & machine & open \\
-8 & 3 & $5$ or $6$ & Corollary~\ref{cor:propagate} (exclusion) & \eqref{eq:d83} & machine & open \\
-8 & 4 & 3 & Corollary~\ref{thm:linear} & \eqref{eq:chain} & machine & exact \\
+4 & 1 & 2 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:W} & exact \\
+4 & 2 & 2 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:rank2} & exact \\
+5 & 1 & 3 & Corollary~\ref{thm:linear}; enumeration
+  & Equation~\eqref{eq:W} & exact \\
+5 & 2 & 2 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:rank2} & exact \\
+6 & 1 & 3 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:W} & exact \\
+6 & 2 & 3 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:six} & exact \\
+6 & 3 & 2 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:six} & exact \\
+7 & 1 & 4 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:W} & exact \\
+7 & 2 & $5$ or $6$ & Theorem~\ref{thm:d72} (exclusion)
+  & Equation~\eqref{eq:d72} & open \\
+7 & 3 & 3 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:chain} & exact \\
+8 & 1 & 4 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:W} & exact \\
+8 & 2 & $5$ or $6$ & Corollary~\ref{cor:propagate} (exclusion)
+  & Equation~\eqref{eq:d82} & open \\
+8 & 3 & $5$ or $6$ & Corollary~\ref{cor:propagate} (exclusion)
+  & Equation~\eqref{eq:d83} & open \\
+8 & 4 & 3 & Corollary~\ref{thm:linear}
+  & Equation~\eqref{eq:chain} & exact \\
 \bottomrule
 \end{tabular}
 \caption{Stabilizer rank of $\dk{n}{k}$ for $n \leq 8$. Every upper
-bound is an explicit identity of Appendix~\ref{app:exact}, each
-machine-checked against the canonical-form definition of a stabilizer
-state. Lower bounds marked exclusion rest on the exact computation
+bound is an explicit identity of Appendix~\ref{app:exact}, and every
+witness is machine-checked against the canonical-form definition of a
+stabilizer state. Lower bounds marked exclusion rest on the exact
+computation
 of Appendix~\ref{app:exclusion}; where enumeration
 is listed, the exhaustive search of Appendix~\ref{app:exact}
 reproduces the linear bound independently of Theorem~\ref{thm:W}. The
@@ -1081,8 +1107,8 @@ Equation~\eqref{eq:twosided-gamma} as the expected answer.
 
 \begin{conjecture}
 \label{conj:quarter}
-$\gamma(a, b) \geq ab/4$ for all $a, b \geq 1$, with equality at $(2k,
-2l)$; equivalently $c^{**} = 1/4$.
+For all $a, b \geq 1$, $\gamma(a, b) \geq ab/4$, with equality at $(2k,
+2l)$ for all $k, l \geq 1$; equivalently $c^{**} = 1/4$.
 \end{conjecture}
 
 The conjecture holds at every cell with $ab \leq 20$
@@ -1091,16 +1117,16 @@ first cells whose values can refute it are $(3,7)$, $(3,8)$, and
 $(4,6)$, at each of which the value $5$ would refute it. It would give
 $\chi(\dk{n}{2}) = \Theta(n^2)$ with $1/16 \leq c^{*} \leq 3/32$.
 
-One route to the conjecture is separability. Call an optimal
-decomposition $\mathcal{D}$ of $\psi_{a,b}$ $c$-separable if some
-Pauli projector $\Pi$ whose $X$-part has weight at least two on one
-side satisfies
+One route to the conjecture is separability. For $c > 0$, call an
+optimal decomposition $\mathcal{D}$ of $\psi_{a,b}$ $c$-separable if
+some Pauli projector $\Pi$ whose $X$-part has weight at least two on one
+side satisfies, with $b'$ the number of qubits on the other side,
 \begin{equation}
     \label{eq:separable}
     \abs{\mathcal{D}} - \dim \Span\{\Pi s : s \in \mathcal{D}\}
-    \geq c\, b'
+    \geq c\, b' .
 \end{equation}
-with $b'$ the number of qubits on the other side. If for some $c > 0$
+If for some $c > 0$
 and $a_0 \geq 1$ every optimal decomposition of $\psi_{a,b}$ with $a,
 b \geq a_0$ is $c$-separable, then
 \begin{equation}
@@ -1110,8 +1136,10 @@ b \geq a_0$ is $c$-separable, then
 for all $a, b \geq 1$. The reason is that a Pauli projector whose
 $X$-part has weight two on one side maps $\psi_{a,b}$ to a copy of
 $\psi_{a-2,b}$ or $\psi_{a,b-2}$ up to a stabilizer tensor factor, so
-a drop of $cb$ per two rows accumulates to $(c/2)\, ab$. Every optimal decomposition at $(4,4)$ is $1/2$-separable. \todo{Labib's input on the two-copy $W$
-question: whether the projection-separation induction has a product
+a drop of $cb$ per two rows accumulates to $(c/2)\, ab$. Every optimal
+decomposition at $(4,4)$ is $1/2$-separable. \todo{Labib's input on the
+two-copy $W$ question: whether the projection-separation induction has a
+product
 version in which a projection kills a term while deleting a bounded
 number of edges of $K_{m,m}$ rather than a whole star, and whether
 cancellation in an optimal decomposition of $\wst{m} \otimes \wst{m}$
