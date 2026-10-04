@@ -2,14 +2,14 @@
 id: S0317
 aliases: [S0317]
 kind: theorem
-title: additive bound: chi(sum alpha |e_i1 + ... + e_ik>) >= sum ceil(m_j/2) - (k-1); gamma(a,b) >= ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W theorem
-status: proved
+title: additive bound: chi(sum alpha |e_i1 + ... + e_ik>) >= sum ceil(m_j/2) - (k-1); gamma(a,b) >= ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W lower bound without a |0^m> term
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0316]
 related: [S0030, S0311, S0062]
 proofs: [writeup/series/06e_w_product_additive.tex, attacks/dicke-program/proofs/w_product_additive.tex]
-referees: []
+referees: [attacks/dicke-program/referees/referee-S0316-S0317.md]
 superseded_by:
 tags: [W-state, lower-bound]
 statement_sha: 24b78707b601c18b
@@ -30,3 +30,4 @@ Note 6e, Theorem 3. Proof in Note 6e, with [[S0316]] controlling the terms; the 
 ## History
 
 - 2026-10-02 card created from Note 6e of the Dicke series.
+- 2026-10-03 refereed Correct (`attacks/dicke-program/referees/referee-S0316-S0317.md`): status `proved` -> `refereed`. Fixes outside the Statement: F1 the title and Description claimed the weighted W theorem at $k=1$, but only the lower bound without a $|0^m\rangle$ component is proved here (title reworded; the form with a $|0^m\rangle$ term follows by the odd projector and has no card yet); F2 the result reproves only the lower bound of [[S0030]]; F3 the two proof pointers differ, the series file being the complete one. F4 (both cards): `uses` omits the Pauli projection lemma of Note 0 (Lemma 1), which has no card; the referee file reproves it.

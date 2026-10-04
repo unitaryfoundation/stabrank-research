@@ -31,3 +31,4 @@ The tower form of Conj 10.7a ([[S0056]]) with an explicit constant: by Prop 10.7
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-03 the implication to [[S0045]] is carded as [[S0358]].

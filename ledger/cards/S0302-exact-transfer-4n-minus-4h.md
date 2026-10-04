@@ -33,3 +33,4 @@ Prose: `writeup/series/01_transfer.tex` (Theorem 1, Lemmas 3 to 7). Source notes
 ## History
 
 - 2026-10-02 card created from Note 1 of the Dicke series; status `refereed` on the strength of the Lean kernel check (see Description).
+- 2026-10-03 [[S0043]] and [[S0220]] deprecated in favour of this card; their dependents [[S0111]], [[S0155]], [[S0221]] now use it.

@@ -9,8 +9,9 @@ of new cards (writes statement_sha into the frontmatter), computes the
 *effective* status of every card from the dependency DAG, and regenerates
 
     ledger/INDEX.md     one row per card, declared vs effective status
-    ledger/FRONTIER.md  errors, tainted cards, what is ready to attack, what
-                        awaits a referee
+    ledger/FRONTIER.md  errors, tainted cards, weights (which open cards reach
+                        the goal through reduction cards), what is ready to
+                        attack, what awaits a referee
     ledger/GRAPH.md     the DAG as a Mermaid diagram (renders in Obsidian)
     ledger/graph.dot    the same for Graphviz
 
@@ -197,7 +198,8 @@ def load_cards():
             title=as_str(fm.get("title")), uses=as_list(fm.get("uses")),
             related=as_list(fm.get("related")), round=as_str(fm.get("round")),
             date=as_str(fm.get("date")), superseded_by=as_str(fm.get("superseded_by")),
-            tags=as_list(fm.get("tags")))
+            tags=as_list(fm.get("tags")),
+            assumes=as_list(fm.get("assumes")), concludes=as_list(fm.get("concludes")))
     for c in cards.values():
         for d in c["uses"] + c["related"]:
             if d not in cards:
@@ -206,7 +208,36 @@ def load_cards():
             errors.append(f"{c['file']}: superseded_by unknown card {c['superseded_by']}")
         if c["id"] in c["uses"]:
             errors.append(f"{c['file']}: uses itself")
+        check_reduction(c, cards, errors)
     return cards, errors, warnings, sealed
+
+
+def check_reduction(c, cards, errors):
+    """A reduction card: a theorem-kind card stating 'assumes (jointly) imply concludes'."""
+    A, C = c["assumes"], c["concludes"]
+    if not A and not C:
+        return
+    f = c["file"]
+    if not A or not C:
+        errors.append(f"{f}: 'assumes' and 'concludes' must both be given")
+    if c["kind"] in OPEN_KINDS or c["kind"] == "definition":
+        errors.append(f"{f}: a {c['kind']} cannot carry assumes/concludes; make a theorem card")
+    for d in A + C:
+        if d not in cards:
+            errors.append(f"{f}: assumes/concludes unknown card {d}")
+        elif d == c["id"]:
+            errors.append(f"{f}: assumes/concludes itself")
+        elif d in c["uses"]:
+            errors.append(f"{f}: {d} is in assumes/concludes and in uses; a hypothesis or "
+                          "conclusion of a reduction is not a dependency of its proof")
+    for d in A:
+        if d in cards and cards[d]["kind"] not in OPEN_KINDS:
+            errors.append(f"{f}: assumes {d}, which is not a conjecture or question")
+        if d in C:
+            errors.append(f"{f}: {d} is both assumed and concluded")
+    for d in C:
+        if d in cards and cards[d]["kind"] == "definition":
+            errors.append(f"{f}: concludes {d}, which is a definition")
 
 
 # --------------------------------------------------------------------------
@@ -302,6 +333,111 @@ def write_index(cards, eff):
     (ROOT / "INDEX.md").write_text("".join(out), encoding="utf-8")
 
 
+def is_open(c):
+    return c["kind"] in OPEN_KINDS and c["status"] in ("stated", "claimed")
+
+
+def reduction_edges(cards, eff, settled_only):
+    """hypothesis -> [(conclusion, reduction card)], over reduction cards that are not
+    tainted; with settled_only, over those whose effective status is proved or refereed."""
+    out = {}
+    for rid, r in cards.items():
+        if not r["assumes"] or eff[rid][0] in BAD:
+            continue
+        if settled_only and rank_of(eff[rid][0]) < SETTLED:
+            continue
+        for a in r["assumes"]:
+            for c in r["concludes"]:
+                if a in cards and c in cards:
+                    out.setdefault(a, []).append((c, rid))
+    return out
+
+
+def bfs(edges, src):
+    """Shortest reduction paths from src: target -> [(reduction, conclusion), ...]."""
+    paths, queue = {src: []}, [src]
+    while queue:
+        x = queue.pop(0)
+        for c, rid in edges.get(x, []):
+            if c not in paths:
+                paths[c] = paths[x] + [(rid, c)]
+                queue.append(c)
+    return paths
+
+
+def compute_weights(cards, eff):
+    """One record per open non-parked card: its reduction chain to a goal card and the
+    open cards it would settle.  A goal card that itself reaches another goal card is an
+    intermediate; chains are measured to the goal cards that reach no other."""
+    strong, weak = reduction_edges(cards, eff, True), reduction_edges(cards, eff, False)
+    goals = [cid for cid, c in cards.items() if c["priority"] == "goal"]
+    reach = {g: bfs(weak, g) for g in goals}
+    final = [g for g in goals if not any(h != g and h in reach[g] for h in goals)]
+    rows = []
+    for cid, c in cards.items():
+        if not is_open(c) or c["priority"] == "parked":
+            continue
+        ps, pw = bfs(strong, cid), bfs(weak, cid)
+        path, settled = None, False
+        if cid in final:
+            path, settled = [], True
+        else:
+            for paths, flag in ((ps, True), (pw, False)):
+                hits = sorted((len(paths[g]), g) for g in final if g in paths)
+                if hits:
+                    path, settled = paths[hits[0][1]], flag
+                    break
+        settles = [(d, d in ps) for d in pw if d != cid and is_open(cards[d])]
+        rows.append(dict(id=cid, path=path, settled=settled, settles=sorted(settles)))
+    for r in rows:                         # open cards that would settle this one
+        r["implied_by"] = sorted(q["id"] for q in rows if r["id"] in [d for d, _ in q["settles"]])
+    order = {p: i for i, p in enumerate(PRIORITIES)}
+    rows.sort(key=lambda r: (r["path"] is None, not r["settled"],
+                             len(r["path"] or []), order[cards[r["id"]]["priority"]],
+                             -len(r["settles"]), r["id"]))
+    return rows
+
+
+def write_weights(out, cards, eff):
+    out.append("## Weights\n\n")
+    out.append("Open non-parked cards ranked by their reduction chain to a `priority: goal` card. "
+               "A chain is a sequence of reduction cards (`assumes`/`concludes`), written "
+               "`reduction (effective status) -> conclusion`; hops counts the reduction cards. "
+               "Order: chains whose reductions are all proved or refereed, shortest first; then "
+               "chains through a reduction that is only stated or claimed; then cards with no chain. "
+               "Under 'would settle', `*` marks a card reached only through a reduction that is not proved. "
+               "'Implied by' lists the open cards that would settle this one: a card with no chain "
+               "that is implied by a card with a chain is necessary for that route.\n\n")
+    rows = compute_weights(cards, eff)
+    if not rows:
+        out.append("_none_\n\n")
+        return
+    for r in rows:
+        c, path = cards[r["id"]], r["path"]
+        s = f"{wl(c)} **{c['title']}** (priority {c['priority']}): "
+        if path is None:
+            s += "no chain to a goal"
+        elif not path:
+            s += "goal, 0 hops"
+        else:
+            steps, prev = [], r["id"]
+            for rid, concl in path:
+                others = [a for a in cards[rid]["assumes"] if a != prev and a in cards]
+                joint = (", jointly with " + " ".join(wl(cards[a]) for a in others)) if others else ""
+                steps.append(f"{wl(cards[rid])} ({eff[rid][0]}{joint}) -> {wl(cards[concl])}")
+                prev = concl
+            weakest = min((eff[rid][0] for rid, _ in path), key=rank_of)
+            s += (f"{len(path)} hop{'s' if len(path) > 1 else ''} to {wl(cards[path[-1][1]])}, "
+                  f"weakest reduction {weakest}: " + "; ".join(steps))
+        if r["settles"]:
+            s += ". Would settle: " + " ".join(wl(cards[d]) + ("" if ok else "*")
+                                               for d, ok in r["settles"])
+        if r["implied_by"]:
+            s += ". Implied by: " + " ".join(wl(cards[d]) for d in r["implied_by"])
+        out.append(f"- {s}\n")
+    out.append("\n")
+
+
 def write_frontier(cards, eff, errors, warnings):
     out = [header("Frontier")]
 
@@ -328,6 +464,8 @@ def write_frontier(cards, eff, errors, warnings):
                for cid, c in cards.items() if eff[cid][0] == "tainted"]
     block("Tainted: depends on something refuted or deprecated", tainted,
           "Repair the chain (new card for the dependency) or deprecate these.")
+
+    write_weights(out, cards, eff)
 
     def deps_settled(c):
         return all(d in cards and eff[d][0] not in BAD and
@@ -413,6 +551,8 @@ def write_graph(cards, eff):
     out = [header("Dependency graph")]
     out.append("Arrows point from a card to the cards whose proofs use it. "
                "Dotted arrows are `related:` (no logical dependency). "
+               "Thick arrows are reductions: hypothesis to reduction card to conclusion "
+               "(`assumes`/`concludes`; purple and bold in `graph.dot`). "
                "Colour = effective status: green refereed, blue proved, yellow claimed, "
                "grey stated, white open, orange tainted, red refuted/deprecated.\n\n")
     out.append("```mermaid\ngraph LR\n")
@@ -425,6 +565,12 @@ def write_graph(cards, eff):
         for d in c["related"]:
             if d in cards:
                 out.append(f"  {d} -.-> {cid}\n")
+        for d in c["assumes"]:
+            if d in cards:
+                out.append(f"  {d} ==> {cid}\n")
+        for d in c["concludes"]:
+            if d in cards:
+                out.append(f"  {cid} ==> {d}\n")
     for label, (fill, stroke) in COLORS.items():
         out.append(f"  classDef {label} fill:{fill},stroke:{stroke},color:#000\n")
     out.append("```\n")
@@ -442,6 +588,12 @@ def write_graph(cards, eff):
         for d in c["related"]:
             if d in cards:
                 dot.append(f"  {d} -> {cid} [style=dotted, arrowhead=none];\n")
+        for d in c["assumes"]:
+            if d in cards:
+                dot.append(f'  {d} -> {cid} [style=bold, color="#6a1b9a"];\n')
+        for d in c["concludes"]:
+            if d in cards:
+                dot.append(f'  {cid} -> {d} [style=bold, color="#6a1b9a"];\n')
     dot.append("}\n")
     (ROOT / "graph.dot").write_text("".join(dot), encoding="utf-8")
 
@@ -469,7 +621,8 @@ def handoff(cards, eff, out_dir):
         if cid in cone or cid not in cards:
             return
         cone.add(cid)
-        for d in cards[cid]["uses"] + cards[cid]["related"]:
+        for d in cards[cid]["uses"] + cards[cid]["related"] + cards[cid]["assumes"] \
+                + cards[cid]["concludes"]:
             dfs(d)
         order.append(cid)
 
@@ -477,7 +630,7 @@ def handoff(cards, eff, out_dir):
                     if cards[s]["priority"] in ("goal", "high", "normal") else 9):
         dfs(s)
     for cid, c in cards.items():          # definitions are always cheap to include
-        if c["kind"] == "definition":
+        if c["kind"] == "definition" or c["assumes"]:   # and so are the reduction cards
             dfs(cid)
 
     files, rounds = set(), set()

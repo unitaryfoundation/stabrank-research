@@ -30,3 +30,4 @@ Note 5b. Structure (Lemmas 3 to 6, prose): a four-term decomposition restricts a
 ## History
 
 - 2026-10-02 card created from Note 5b of the Dicke series.
+- 2026-10-04 referee report `attacks/dicke-program/referees/referee-S0328.md`: verdict Not established; no error found and the case split is exhaustive, but completeness evidence is short in three places. F7: the candidate-memo defect fixed in 9b74b78 for H2 is also live at H3 (5,220 old-key collisions measured on 25 H3 items, none changing a candidate list); the 3,319 hidden-matcher H3 items need a re-run with the fixed matcher. F2: eight $(a,a,b)$ H3 items rest on the two-pass matcher alone. F1: the pod partition, the 4-cover census files and the certificate logs are not in this repository. Text fixes F3 to F6 in the report ($\chi(D^7_2)\ge4$ is used but has no card). Status left at `proved`; not to move to `refereed` until F1, F2, F7 are closed.

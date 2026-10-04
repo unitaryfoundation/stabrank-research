@@ -28,3 +28,4 @@ WHC implies the goal. Coordinator's caution: like round 23's Conj 2.3 it is clos
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-03 the implication to the goal is carded as [[S0361]], status `stated`: route 05's Theorem 3.1 is unrefereed.

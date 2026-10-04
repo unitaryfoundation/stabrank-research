@@ -29,3 +29,4 @@ The project's goal. Best known: $\Omega(n)$ exact (Peleg–Shpilka–Volk; Labib
 
 - 2026-10-02 card created (seed).
 - 2026-10-02 working reduction recorded: exact $\chi(D^n_5)\ge n^{2+\epsilon}$ ([[S0045]]) suffices via the exact transfer [[S0043]].
+- 2026-10-03 reduction cards wired (`assumes`/`concludes`): [[S0354]] from [[S0045]] (replaces the prose pointer to the deprecated [[S0043]]), [[S0352]] from [[S0351]], [[S0042]] from [[S0046]], [[S0361]] from [[S0066]] (stated only). See Weights in `FRONTIER.md`.

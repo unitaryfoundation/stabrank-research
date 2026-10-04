@@ -16,7 +16,7 @@ ledger/
   build.py       uv run python ledger/build.py
   cards/         one file per statement, S0001-slug.md
   INDEX.md       generated: every card, declared vs effective status
-  FRONTIER.md    generated: errors, tainted chains, what to attack, what needs a referee
+  FRONTIER.md    generated: errors, tainted chains, weights, what to attack, what needs a referee
   GRAPH.md       generated: Mermaid DAG (renders in Obsidian)
   graph.dot      generated: Graphviz
 ```
@@ -34,6 +34,8 @@ priority: normal            # goal | high | normal | parked (optional; parked = 
 date: 2026-09-19
 round: attacks/round16-ideas
 uses: [S0012, S0016]        # cards the PROOF (or, for a conjecture, the statement) depends on
+assumes: []                 # reduction cards only: open cards taken (jointly) as hypotheses
+concludes: []               # reduction cards only: cards that follow from the hypotheses
 related: [S0013]            # context links, not logical dependencies
 proofs: [attacks/round16-ideas/README.md]   # paths (optionally #anchor) or "literature: ..."
 referees: []                # referee files; required for status refereed
@@ -80,8 +82,36 @@ So "Proved modulo round-23 lemmas" stops being a phrase: the card is declared
 `proved`, its effective status shows `stated`, and FRONTIER lists it under
 *Conditional* with the exact card it rests on. When the Dicke draft's Prop 4.5
 was refuted ([[S0034-dicke-prop45-REFUTED|S0034]]), everything that used it
-turned orange ([[S0036-dicke-prop415-cstar-k|S0036]]) instead of staying
-"proved" in a PDF.
+turned orange ([[S0036-dicke-prop415-cstar-k|S0036]], since deprecated in
+favour of S0312) instead of staying "proved" in a PDF.
+
+### Reductions between open statements
+
+`uses` records what a proof depends on; it cannot say "conjecture A implies
+conjecture B". A reduction card does: a theorem-kind card whose Statement is the
+implication, with `assumes: [A]` and `concludes: [B]`.
+
+- `assumes` lists conjectures or questions (a question means its positive
+  answer), taken jointly. Two alternative hypotheses are two cards.
+- `concludes` lists the cards that follow. Give both fields or neither.
+- Neither field affects the card's effective status. Do not repeat the ids in
+  `uses`: a hypothesis is not a dependency of the proof, and listing an open
+  card there makes the reduction show as conditional on it.
+- The reduction has a status like any theorem. A two-line combination of carded
+  results may be `proved`, with the proof in the Description and `proofs`
+  pointing at the sources of the ingredients. If more is needed, leave it
+  `stated` and say what is missing.
+- An existing theorem whose Statement, possibly at a fixed parameter, is the
+  implication may carry the fields itself (frontmatter is not sealed).
+
+`build.py` validates the ids and writes *Weights* in `FRONTIER.md`: for every
+open non-parked card, the shortest chain of reduction cards to a
+`priority: goal` card (a goal card that reaches another goal card counts as an
+intermediate), the hop count, the effective status of each reduction on the
+chain, the open cards it would settle, and the open cards that imply it. Chains
+whose reductions are all proved or refereed sort first; tainted reductions are
+ignored. In `GRAPH.md` reduction edges are thick arrows; in `graph.dot` they are
+bold and purple.
 
 ## Rules
 
@@ -122,8 +152,8 @@ Referees read a card's Statement + proof pointer and write
 the proof, is at fault) and write the counterexample into `Evidence`.
 
 The coordinator runs `uv run python ledger/build.py` at the end and reads
-`FRONTIER.md`: errors first, then tainted chains, then the ready-to-attack list,
-which is the input for the next brief.
+`FRONTIER.md`: errors first, then tainted chains, then the weights and the
+ready-to-attack list, which are the input for the next brief.
 
 ## Sharing with a collaborator
 

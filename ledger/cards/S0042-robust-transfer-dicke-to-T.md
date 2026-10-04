@@ -7,6 +7,8 @@ status: proved
 date: 2026-09-13
 round: writeup/dicke
 uses: [S0001, S0004, S0040]
+assumes: [S0046]
+concludes: [S0023]
 proofs: [writeup/dicke/main.tex]
 tags: [Dicke, transfer, T-state]
 statement_sha: e6de865366c1731b
@@ -27,3 +29,4 @@ The transfer section of the Dicke draft (tier-1 result of the 2026-09-14 branch 
 ## History
 
 - 2026-10-02 card created (backfill).
+- 2026-10-03 reduction fields added: at $k=5$, $\beta=2+\epsilon$ the Statement is [[S0046]] implies $\chi(T^{\otimes m})=\tilde\Omega(m^{2+\epsilon})$, the exact form of [[S0023]].

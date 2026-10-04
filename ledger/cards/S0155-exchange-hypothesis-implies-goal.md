@@ -7,8 +7,10 @@ status: proved
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0043, S0045, S0054, S0056, S0100, S0111, S0112, S0150, S0152]
-related: [S0057, S0156, S0157]
+uses: [S0001, S0041, S0302, S0054, S0357, S0100, S0111, S0150, S0152]
+assumes: [S0156]
+concludes: [S0112]
+related: [S0057, S0157, S0045, S0056, S0359]
 proofs: [attacks/round25-exchange/03-compression.md]
 referees: []
 superseded_by:
@@ -31,3 +33,5 @@ Prop 4.1 of route 03: [[S0152]] gives $e^{\min}(t)=e(b|_W)\le f(|W|)\le f(\chi(t
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 03.
+- 2026-10-03 `uses` corrected. [[S0045]] and [[S0112]] removed: they are conclusions of this card, not dependencies of its proof, and listing them made the card show as conditional on the goal. [[S0056]] replaced by [[S0357]], the proved Proposition 10.7b that the proof cites. [[S0043]] re-pointed to [[S0302]] (S0043 deprecated; only $m=O(n)$ is needed).
+- 2026-10-03 Reduction fields added: [[S0156]] is the conclusion $e^{\min}(t)\le f(\chi(t))$ with $f(m)=Cm^\theta$, so the last clause of the Statement gives [[S0156]] implies [[S0112]]. The log clause is carded as [[S0359]].

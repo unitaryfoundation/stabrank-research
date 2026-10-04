@@ -31,3 +31,4 @@ The general (non-rigid) form of [[S0131]], the "log" answer to [[S0106]]. Lower 
 ## History
 
 - 2026-10-02 created in round 25 by agent 02.
+- 2026-10-03 the implication to [[S0045]] is carded as [[S0360]].

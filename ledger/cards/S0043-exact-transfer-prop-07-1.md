@@ -3,12 +3,13 @@ id: S0043
 aliases: [S0043]
 kind: theorem
 title: exact transfer (Prop 07.1): chi(D^n_5) <= chi(T^m), m = O(n)
-status: refereed
+status: deprecated
 date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0001, S0004]
 proofs: [attacks/round24-k5/07-referee-04.md, attacks/round24-k5/REPORT.md]
 referees: [attacks/round25-exchange/07-referee-S0043.md]
+superseded_by: S0302
 tags: [Dicke, transfer, T-state, exact]
 statement_sha: 80e4559de412a471
 ---
@@ -31,3 +32,4 @@ Referee (round 25, `attacks/round25-exchange/07-referee-S0043.md`): full re-deri
 
 - 2026-10-02 card created (backfill of round 24).
 - 2026-10-02 refereed Correct by round-25 agent 07 (`attacks/round25-exchange/07-referee-S0043.md`): status `proved` -> `refereed`; explicit constant $m\le28n$; cosmetic fixes F1--F5 in Evidence; general-$k$ version is [[S0220]].
+- 2026-10-03 deprecated, superseded by [[S0302]]: the statement is correct and was refereed, but it is the case $k=5$, $m=4n-4$ of S0302 (all layers, sharp constant, machine-checked). Dependents [[S0111]] and [[S0155]] re-pointed to S0302. The implication to the goal is the reduction card [[S0354]].
