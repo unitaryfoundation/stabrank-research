@@ -449,7 +449,7 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59289730 sd-wprod-meas-23 | `runtop gg_2_3 5` at representatives 0 (chi(v) = 4) and 13 (chi(v) = 3): per-sub-item costs | failed after 5 s: no k = 5 certificate (the `--export` value was split at its comma, which also truncated `--items`); job commands now go through files [0] |
 | 59304863 sd-wprod-cover-23c | the k = 5 certificate | record sha256 7a95aff29a800916: 0 five-term decompositions of phi inside covered u basis (7,624,512 subsets), 418 four-term complement decompositions of v over the 147 representatives with class-1 sub-items; 1,384 s [0.38] |
 | 59304864 sd-wprod-meas-23b | the measurement at representatives 0 and 13 | cancelled at 4 h 52 min, see 7.4: 1,443 of the 3,968 sub-items in 14,937 s on 128 workers, about 1,325 CPU-s per sub-item; the per-sub-item checkpoints stayed empty (a defect, fixed), so nothing was kept [5.0] |
-| 59321529 / 59321530 sd-wprod-val-subsym-22(n) | phase 1 of `runtop gg_2_2 5` at four representatives with and without the stabilizer reduction of the sub-items | pending |
+| 59321529 / 59321530 sd-wprod-val-subsym-22(n) | phase 1 of `runtop gg_2_2 5` at four representatives with and without the stabilizer reduction of the sub-items | both timed out at 30 min with 238 of 710 and 892 of 1,920 sub-items done (comparison incomplete, checkpoints kept); the lists are large, see the end of 7.4 [1.0] |
 
 ### 7.4 Cost of the item run and the decision
 
@@ -484,6 +484,21 @@ k = 5. Decision: go for the production run AllDec(gg_2_3, 5) with the reduction,
 with/without comparison at gg_2_2 (jobs 59321529/59321530) is identical, in resumable jobs
 with per-sub-item checkpoints (the measurement job's checkpoints stayed empty because
 `_pool_map` returned a list after the phase; it is now a generator).
+
+Verdict of 2026-10-04 (after the gg_2_2 comparison jobs): no-go in the present layout. At
+four qubits one sub-item of a representative of gg_2_2 yields up to 25,656 four-term
+decompositions of v (rep 8, sub-item 107; 9,955 at a class-2 sub-item of rep 0), the JSON
+checkpoints reached 317 MB for 63 sub-items, and the parent process, which re-verifies every
+orbit image of every decomposition and serializes the lists, is the bottleneck (the two debug
+jobs completed 238 and 892 sub-items in 28 minutes on 128 workers). Two consequences: phase 1
+needs worker-side compact checkpoints (ray indices and Gaussian-integer coefficients, the
+orbit images computed in the workers, the merge by the sorted term-index key, since independent
+terms determine the coefficients), and the rank-4 base lists AllDec(v, 4) of the 74
+representatives, which drive phase 2, are unmeasured at five qubits and may reach 1e5 to 1e7
+each. Charged so far on sd-wprod: 12.9 node-hours. Order of the next steps, if the campaign
+continues: the phase-1 rewrite; the completed with/without comparison at gg_2_2 in a 2 h
+regular job; one full representative of gg_2_3 through phase 2 (checkpointed, about 5
+node-hours) to measure the base-list sizes; only then the full submission.
 
 | 59289728 sd-wprod-cover-23 | coverage certificate (7.3); 59289461 cancelled before start | k = 4 only (comma truncation), one worker, 2,489 s: 0 symmetry items at the top, 32 covered states, 0 four-term decompositions of phi inside covered u basis; sub-level: 147 of 376 representatives have class-1 sub-items, covered states up to 54 with the symmetry items counted, 55 complement decompositions; record sha256 9e0ffc96927bad75 [0.69] |
 | 59289462 sd-wprod-val-runtop-22 | `runtop gg_2_2 4` (phased run) vs the 16,080 | 16,080, identical as sets (record sha256 eed96b12a68e4629); 1,204 s, almost all in phase 0 at the 8 class-2 representatives, phase 2 27 s [0.33] |

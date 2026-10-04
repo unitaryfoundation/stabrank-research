@@ -155,6 +155,19 @@ class ItemGeo:
         return u, gint(gint(a) - u), kappa
 
 
+_GEO = {}
+
+
+def get_geo(n, a, b, eps):
+    """ItemGeo per item, cached in the process (workers keep it across tasks)."""
+    key = (n, a, b, eps)
+    if key not in _GEO:
+        if len(_GEO) > 64:
+            _GEO.clear()
+        _GEO[key] = ItemGeo(n, a, b, eps)
+    return _GEO[key]
+
+
 class SliceGeo:
     """The slice geometry of slicedec.py in the same interface (used by the controls)."""
 
@@ -419,7 +432,7 @@ def item_task(args):
     phi, k, n, kidx, lower, label = args[:6]
     skip = args[6] if len(args) > 6 else _SKIP
     a, b, eps = g3b.items(n)[kidx]
-    G = ItemGeo(n, a, b, eps)
+    G = get_geo(n, a, b, eps)
     Phi = 2 * phi
     v = G.proj(phi)                                   # 2 Pi phi
     col = Collector(Phi, n)
@@ -559,7 +572,7 @@ def _phase0_task(r):
     rho' <= 3 filtered to the pool, and chi(v) (the smallest rho' with a base)."""
     phi, k, n = _CTX["phi"], _CTX["k"], _CTX["n"]
     a, b, eps = g3b.items(n)[r]
-    G = ItemGeo(n, a, b, eps)
+    G = get_geo(n, a, b, eps)
     v = G.proj(phi)
     if not (np.abs(v) > 0.5).any() or np.max(np.abs(v - 2 * phi)) < 0.5:
         return r, None
@@ -597,7 +610,7 @@ def _phase2_task(args):
     tid = f"{kind}:{x}:{y}"
     phi, k, n = _CTX["phi"], _CTX["k"], _CTX["n"]
     a, b, eps = g3b.items(n)[r]
-    G = ItemGeo(n, a, b, eps)
+    G = get_geo(n, a, b, eps)
     Phi = 2 * phi
     info = _CTX["reps"][r]
     v = info["v"]
@@ -613,17 +626,20 @@ def _phase2_task(args):
                     continue
                 for E, Wset in extra_configs(G, U0, nE, nW, info["pool"]):
                     handle_config(G, Phi, v, k, U0 + E + Wset, col.add)
-    else:
-        den, T = _CTX["lower_phi"][y]
-        unmerge_U2_one(G, Phi, den, [2 * t for t in T], col.add)
+    else:                                            # U2 from a chunk of the lower list
+        for den, T in _CTX["lower_phi"][y * U2_CHUNK:(y + 1) * U2_CHUNK]:
+            unmerge_U2_one(G, Phi, den, [2 * t for t in T], col.add)
     return r, tid, list(col.found.values()), time.time() - t0
+
+
+U2_CHUNK = 64
 
 
 def _closure_task(args):
     r, decs = args
     phi, n = _CTX["phi"], _CTX["n"]
     a, b, eps = g3b.items(n)[r]
-    G = ItemGeo(n, a, b, eps)
+    G = get_geo(n, a, b, eps)
     col = Collector(2 * phi, n)
     for den, T in decs:
         col.add(den, T)
@@ -841,7 +857,7 @@ def run_top(phi, k, n, label, shard=None):
             for y in range(len(bl)):
                 if f"enum:{rho_p}:{y}" not in done:
                     tasks.append(("enum", r, rho_p, y))
-        for y in range(len(lower_phi)):
+        for y in range((len(lower_phi) + U2_CHUNK - 1) // U2_CHUNK):
             if f"u2:None:{y}" not in done:
                 tasks.append(("u2", r, None, y))
     log(f"  phase 2: {len(tasks)} configuration tasks at {len(todo)} representatives")
@@ -961,6 +977,10 @@ if __name__ == "__main__":
         name, k = args[0], int(args[1])
         phi, n = g3b.target(name)
         t0 = time.time()
+        final = os.path.join(RESULTS, f"itemdec_{name}_k{k}.json")
+        if cmd == "runtop" and _ITEMS is None and not _SHARD and os.path.exists(final) and json.load(open(final)).get("complete"):
+            print(f"{os.path.basename(final)} exists and is complete; nothing to do")
+            raise SystemExit(0)
         S._NO_RECORD = (name, k)
         if cmd == "runtop":
             decs, meta = run_top(gint(phi), k, n, name, _SHARD)
