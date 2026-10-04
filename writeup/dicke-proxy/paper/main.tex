@@ -512,27 +512,27 @@ The spanning number is $S(m) = m + 1$ for $1 \leq m \leq 4$.
 
 In this subsection $z$ is an indeterminate, so that the vector
 $\phi_z^{\otimes n} = \sum_{k=0}^{n} z^k \delta_{n,k}$ has polynomial
-entries, namely $z^{\abs{y}}$ at the string $y$, and $\phi_z^{\otimes
+entries, namely $z^{\abs{x}}$ at the string $x$, and $\phi_z^{\otimes
 (n + n')} = \phi_z^{\otimes n} \otimes \phi_z^{\otimes n'}$. On five
 qubits let
 \begin{equation}
     \label{eq:slots}
     \begin{aligned}
-        \xi_{1,0} &= \delta_{5,0} + \delta_{5,2} + \delta_{5,4}, &
-        \xi_{1,1} &= \delta_{5,1} + \delta_{5,3} + \delta_{5,5}, \\
-        \xi_{2,0} &= \delta_{5,0} - \delta_{5,2} + \delta_{5,4}, &
-        \xi_{2,1} &= \delta_{5,1} - \delta_{5,3} + \delta_{5,5}, \\
-        \xi_{3,0} &= \delta_{5,0}, &
-        \xi_{3,1} &= \delta_{5,5},
+        y_{1,0} &= \delta_{5,0} + \delta_{5,2} + \delta_{5,4}, &
+        y_{1,1} &= \delta_{5,1} + \delta_{5,3} + \delta_{5,5}, \\
+        y_{2,0} &= \delta_{5,0} - \delta_{5,2} + \delta_{5,4}, &
+        y_{2,1} &= \delta_{5,1} - \delta_{5,3} + \delta_{5,5}, \\
+        y_{3,0} &= \delta_{5,0}, &
+        y_{3,1} &= \delta_{5,5},
     \end{aligned}
 \end{equation}
 and for $p = 1, 2, 3$ let $A_p \colon \complex^2 \to \Sym_5$ be the
-linear map with $A_p \ket{0} = \xi_{p,0}$ and $A_p \ket{1} =
-\xi_{p,1}$; put $J_1 = X$, $J_2 = XZ$, and $J_3 = Z$. Let $V \colon
+linear map with $A_p \ket{0} = y_{p,0}$ and $A_p \ket{1} =
+y_{p,1}$; put $J_1 = X$, $J_2 = XZ$, and $J_3 = Z$. Let $V \colon
 \complex^2 \to (\complex^2)^{\otimes 5}$ be the isometry with $V
 \ket{\beta} = \ket{\beta \beta \beta \beta \beta}$ for $\beta \in
 \{0, 1\}$, let $H = (X + Z)/\sqrt 2$ be the Hadamard gate, and let
-$\Gamma_5 = \prod_{i < j} CZ_{ij}$ be the product of the ten
+$M_5 = \prod_{i < j} CZ_{ij}$ be the product of the ten
 controlled-$Z$ gates on five qubits.
 
 A Clifford isometry from one qubit to five is a map $v \mapsto C (v
@@ -549,7 +549,7 @@ so that $\Sym_5 = A_1 \complex^2 \oplus A_2 \complex^2 \oplus A_3
 \begin{equation}
     \label{eq:omegas}
     A_1 = 4 H^{\otimes 5} V H, \qquad
-    A_2 = 4 \Gamma_5 H^{\otimes 5} V H, \qquad
+    A_2 = 4 M_5 H^{\otimes 5} V H, \qquad
     A_3 = V,
 \end{equation}
 so each $A_p$ is a nonzero scalar times a Clifford isometry; and
@@ -1294,8 +1294,8 @@ Clifford unitaries map stabilizer states to stabilizer states. The ones
 used here are the Hadamard gate $H = (X + Z)/\sqrt 2$, always
 normalized, the phase gate $S = \op{diag}(1, i)$, so that $S^{\otimes
 n} \ket{x} = i^{\abs{x}} \ket{x}$, the controlled-$Z$ gate $CZ_{ij}
-\ket{x} = (-1)^{x_i x_j} \ket{x}$ and its product $\Gamma_n = \prod_{i <
-j} CZ_{ij}$ with $\Gamma_n \ket{x} = (-1)^{\binom{\abs{x}}{2}} \ket{x}$,
+\ket{x} = (-1)^{x_i x_j} \ket{x}$ and its product $M_n = \prod_{i <
+j} CZ_{ij}$ with $M_n \ket{x} = (-1)^{\binom{\abs{x}}{2}} \ket{x}$,
 the controlled-NOT gate $\op{CNOT}(a, g)$ with control $a$ and target
 $g$, and for a permutation $\pi$ of $\{1, \dots, n\}$ the qubit
 permutation $P_\pi \ket{x_1 \cdots x_n} = \ket{x_{\pi^{-1}(1)} \cdots
@@ -1484,13 +1484,13 @@ indicator are Dicke indicators: $\delta_{n,k} = \ket{0} \otimes
 For $0 \leq k \leq n$ the vector $t_{n,k} = (u_{n,k} + (-i)^k
 v_{n,k})/2$ is the indicator of the strings whose weight is congruent
 to $k$ modulo $4$, so $\chi(t_{n,k}) \leq 2$. Consequently, writing
-$M_{n,k}$ for the set of $m \in \{0, \dots, n\}$ with $m \equiv k$
+$\mathcal{R}_{n,k}$ for the set of $m \in \{0, \dots, n\}$ with $m \equiv k$
 modulo $4$ and $m \neq k$,
 \begin{equation}
     \label{eq:sym-bound}
-    \chi(\dk{n}{k}) \leq 2 + \sum_{m \in M_{n,k}} \chi(\dk{n}{m}),
+    \chi(\dk{n}{k}) \leq 2 + \sum_{m \in \mathcal{R}_{n,k}} \chi(\dk{n}{m}),
 \end{equation}
-and when $M_{n,k} = \{0, n\}$ the two endpoint terms merge into the
+and when $\mathcal{R}_{n,k} = \{0, n\}$ the two endpoint terms merge into the
 single stabilizer state $\ket{0^n} + \ket{1^n}$, so that
 $\chi(\dk{n}{k}) \leq 3$.
 \end{proposition}
@@ -1502,15 +1502,15 @@ integer $j$, so $i^{\abs{x}} = i^k (-1)^j$ and $(-i)^k v_{n,k} =
 leaves at $x$ the coefficient $(1 + (-1)^j)/2$, which is $1$ when $j$
 is even, that is, when $\abs{x} \equiv k$ modulo $4$, and $0$
 otherwise. For the bound, $t_{n,k} = \delta_{n,k} + \sum_{m \in
-M_{n,k}} \delta_{n,m}$, so
+\mathcal{R}_{n,k}} \delta_{n,m}$, so
 \begin{equation}
     \label{eq:sym-solve}
-    \delta_{n,k} = t_{n,k} - \sum_{m \in M_{n,k}} \delta_{n,m}.
+    \delta_{n,k} = t_{n,k} - \sum_{m \in \mathcal{R}_{n,k}} \delta_{n,m}.
 \end{equation}
 The vector $t_{n,k}$ is in the span of the two stabilizer states
 $u_{n,k}$ and $v_{n,k}$, each $\delta_{n,m}$ has rank $\chi(\dk{n}{m})$,
 and $\chi$ is subadditive; this gives Equation~\eqref{eq:sym-bound}.
-When $M_{n,k} = \{0, n\}$ the two terms $\delta_{n,0} + \delta_{n,n} =
+When $\mathcal{R}_{n,k} = \{0, n\}$ the two terms $\delta_{n,0} + \delta_{n,n} =
 \ket{0^n} + \ket{1^n}$ form one stabilizer state, the indicator of an
 affine line, so three terms suffice.
 \end{proof}
@@ -2412,10 +2412,10 @@ by~\cite{bravyi2019simulation}.
 \end{proof}
 
 \begin{proof}[Proof of Lemma~\ref{lem:fiveblock}]
-The pairs $\{\xi_{1,0}, \xi_{2,0}\}$ and $\{\xi_{1,1}, \xi_{2,1}\}$ span
+The pairs $\{y_{1,0}, y_{2,0}\}$ and $\{y_{1,1}, y_{2,1}\}$ span
 $\{\delta_{5,0} + \delta_{5,4}, \delta_{5,2}\}$ and $\{\delta_{5,1} +
-\delta_{5,5}, \delta_{5,3}\}$; with $\xi_{3,0} = \delta_{5,0}$ and
-$\xi_{3,1} = \delta_{5,5}$ the six vectors span all of $\delta_{5,0},
+\delta_{5,5}, \delta_{5,3}\}$; with $y_{3,0} = \delta_{5,0}$ and
+$y_{3,1} = \delta_{5,5}$ the six vectors span all of $\delta_{5,0},
 \dots, \delta_{5,5}$, so they are
 a basis of the six-dimensional space $\Sym_5$, and $\Sym_5$ is the
 direct sum of the three two-dimensional images $A_p \complex^2$.
@@ -2428,11 +2428,11 @@ applying $H^{\otimes 5}$ gives
     = \frac{1}{4} \sum_{\abs{x} \equiv \beta} \ket{x},
 \end{equation*}
 the sum over the strings whose weight is congruent to $\beta$ modulo
-$2$. For $\beta = 0$ this is $\xi_{1,0}/4$ and for $\beta = 1$ it is
-$\xi_{1,1}/4$, which is the first identity. The gate $\Gamma_5$ multiplies
+$2$. For $\beta = 0$ this is $y_{1,0}/4$ and for $\beta = 1$ it is
+$y_{1,1}/4$, which is the first identity. The gate $M_5$ multiplies
 $\ket{x}$ by $(-1)^{\sum_{i < j} x_i x_j} = (-1)^{\binom{\abs{x}}{2}}$,
 and $\binom{w}{2}$ is even for $w = 0, 1, 4, 5$ and odd for $w = 2, 3$;
-so $\Gamma_5 \xi_{1,0} = \xi_{2,0}$ and $\Gamma_5 \xi_{1,1} = \xi_{2,1}$,
+so $M_5 y_{1,0} = y_{2,0}$ and $M_5 y_{1,1} = y_{2,1}$,
 which is the second identity.
 The third is the definition of $V$.
 
@@ -2441,7 +2441,7 @@ product $C_3$ of the four controlled-NOT gates from the first qubit to
 the other four, so each
 $A_p$ is a nonzero scalar times $v \mapsto C_p (v \otimes
 \ket{0000})$ with $C_p$ Clifford: $C_1 = H^{\otimes 5} C_3 (H \otimes
-\I)$ and $C_2 = \Gamma_5 C_1$. If $s$ is a stabilizer state on $1 + n$
+\I)$ and $C_2 = M_5 C_1$. If $s$ is a stabilizer state on $1 + n$
 qubits and $J$ a Pauli operator on one qubit, then $(J \otimes \I) s$
 is a stabilizer state, so is $(J \otimes \I) s \otimes \ket{0000}$ after
 the qubit permutation that places the four ancilla qubits after the
@@ -2453,9 +2453,9 @@ For Equation~\eqref{eq:fiveblock}, $X \phi_z = z \ket{0} + \ket{1}$, $X
 Z \phi_z = -z \ket{0} + \ket{1}$, and $Z \phi_z = \ket{0} - z \ket{1}$,
 so the right side is
 \begin{equation}
-    \frac{z^2 + z^4}{2}\, \xi_{1,0} + \frac{z + z^3}{2}\, \xi_{1,1}
-    + \frac{z^4 - z^2}{2}\, \xi_{2,0} + \frac{z - z^3}{2}\, \xi_{2,1}
-    + (1 - z^4)\, \xi_{3,0} + (z^5 - z)\, \xi_{3,1} .
+    \frac{z^2 + z^4}{2}\, y_{1,0} + \frac{z + z^3}{2}\, y_{1,1}
+    + \frac{z^4 - z^2}{2}\, y_{2,0} + \frac{z - z^3}{2}\, y_{2,1}
+    + (1 - z^4)\, y_{3,0} + (z^5 - z)\, y_{3,1} .
 \end{equation}
 Collecting the coefficient of each $\delta_{5,j}$ from
 Equation~\eqref{eq:slots}, the coefficients at $\delta_{5,0}$,
@@ -3120,7 +3120,7 @@ for $\wst{3}$, $15$ for $\wst{4}$, $6$ for $\dk{4}{2}$, and exactly one
 for $\dk{5}{2}$, namely Equation~\eqref{eq:rank2}; $\wst{5}$ has none,
 so $\chi(\wst{5}) \geq 3$.
 \item[(c)] Let $G_5$ be the group of maps on five qubits generated by
-the qubit permutations, $S^{\otimes 5}$, $\Gamma_5$, $CZ_{12}$, and complex
+the qubit permutations, $S^{\otimes 5}$, $M_5$, $CZ_{12}$, and complex
 conjugation $\kappa$. It permutes $\mathcal{S}_5$ in $366$ orbits, and every
 decomposition of $\wst{5}$ with three terms is the image under $G_5$ of
 one of $102$ listed decompositions.
@@ -3197,7 +3197,7 @@ $\{u_j\} = g \mathcal{D}'$ with $\mathcal{D}'$ among the $102$ and $g
 \in G_5$.
 
 The subgroup $J_5$ generated by the permutations, $S^{\otimes 5}$,
-$\Gamma_5$, and $\kappa$ multiplies $\delta_{5,2}$ and $\delta_{5,1}$ by
+$M_5$, and $\kappa$ multiplies $\delta_{5,2}$ and $\delta_{5,1}$ by
 scalars whose ratio is a fourth root of unity ($1$, $-i$, $-1$, $1$ for
 the four generators, the scalar on $\delta_{5,1}$ divided by that on
 $\delta_{5,2}$), so each $h \in J_5$ extends, by a power of $S$ on the
@@ -3421,7 +3421,7 @@ the lower bound restricts one coordinate on the smaller side to $1$,
 which leaves $\wst{b}$ on the other side.
 
 For Equation~\eqref{eq:w3w3}, both $u$ and $v$ are stabilizer states,
-$u$ by Equation~\eqref{eq:uv} and $v = \Gamma_3 u$ as its image under a
+$u$ by Equation~\eqref{eq:uv} and $v = M_3 u$ as its image under a
 Clifford unitary, and
 \begin{equation*}
     u + v = 2 \delta_{3,1},
@@ -4036,13 +4036,13 @@ set, and every such point or pair has a coordinate equal to $1$
 throughout, contradicting part (1).
 
 (3) Symmetry. Let $J_4$ be the group of maps on $R$ generated by the
-qubit permutations of $R$, $S^{\otimes 4}$, $\Gamma_4$, and $\kappa$; it has
+qubit permutations of $R$, $S^{\otimes 4}$, $M_4$, and $\kappa$; it has
 order $384$. A generator $g$ multiplies $\delta_{4,k}$ by a scalar
 $\lambda_k$, which is $1$ for the permutations and $\kappa$, $i^k$ for
-$S^{\otimes 4}$, and $(-1)^{\binom{k}{2}}$ for $\Gamma_4$.
+$S^{\otimes 4}$, and $(-1)^{\binom{k}{2}}$ for $M_4$.
 
 Let $D_g$ be the diagonal Clifford unitary on the qubits $1, 2, 3$
-equal to $\I$, $-S^{\otimes 3}$, and $-Z^{\otimes 3} \Gamma_3$ in the
+equal to $\I$, $-S^{\otimes 3}$, and $-Z^{\otimes 3} M_3$ in the
 three cases; its entry at $y$ is $\lambda_{2 - \abs{y}}^{-1}$ whenever
 $\abs{y} \leq 2$. Then
 $D_g \otimes g$ fixes $\delta_{7,2}$, maps stabilizer states to stabilizer

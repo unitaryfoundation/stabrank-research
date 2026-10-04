@@ -16,9 +16,9 @@ reuses left in place.
   is never written `\ket{T}`.
 - Identity: `\I` (`\mathbb{1}`) everywhere; no bare `I`.
 - Linear maps and channels: capital Latin for operators and gates (`X`,
-  `Z`, `H`, `S`, `Q`, `P`, `C`, `V`, `A_p`, `J_p`, `\Gamma_n`), capital
+  `Z`, `H`, `S`, `Q`, `P`, `C`, `V`, `A_p`, `J_p`, `M_n`), capital
   Greek only for postselected maps and projectors (`\Pi`, `\Theta`,
-  `\Xi`, `\Phi`, `\Gamma_n`); no capital Greek names a vector, state,
+  `\Xi`, `\Phi`, `M_n`); no capital Greek names a vector, state,
   set, or scalar (`\Lambda` for a set of strings and `\Omega`, `\Theta`
   in asymptotics excepted; little `\omega(\cdot)` in the asymptotic
   sense occurs in the introduction and cor:transfer beside `\omega =
@@ -56,11 +56,11 @@ reuses left in place.
 | `\phi_z` | `\ket0 + z\ket1` | 293, 1441 | global; `z` indeterminate in 2.2 and App. C (513) |
 | `c_\psi`, `c_T` | rank exponent of `\psi^{\otimes m}` | 302, 1533 (eq:cpsi) | global |
 | `\Sym_n` | symmetric subspace | 294, 1436 | global |
-| `\xi_{p,\beta}` | slot vectors of eq:slots | 518 | 2.2, App. C |
-| `A_p` | map `\complex^2 \to \Sym_5`, `A_p\ket\beta = \xi_{p,\beta}` | 528 | 2.2, App. C |
+| `y_{p,\beta}` | slot vectors of eq:slots | 518 | 2.2, App. C |
+| `A_p` | map `\complex^2 \to \Sym_5`, `A_p\ket\beta = y_{p,\beta}` | 528 | 2.2, App. C |
 | `J_p` | `J_1 = X`, `J_2 = XZ`, `J_3 = Z` | 530 | 2.2, App. C |
 | `V` | isometry `\ket\beta \mapsto \ket{\beta^5}` | 530 | 2.2, App. C |
-| `\Gamma_n` | product of all `CZ_{ij}` | 534, 1292 | global |
+| `M_n` | product of all `CZ_{ij}` | 534, 1292 | global |
 | `H` | Hadamard gate, normalized | 534, 1292 | global |
 | `\hyp`, `E(\hyp)`, `\chi(\hyp)`, `\eff_k` | hypergraph, edge set, rank of its edge indicator, efficiency | 661-669 | 2.3, App. D |
 | `e_i`, `e_F` | unit string, indicator string of a set of positions | 658-660, 1214 | global |
@@ -92,7 +92,7 @@ reuses left in place.
 | `E_{n,\beta}`, `u_{n,\beta}`, `v_{n,\beta}` | parity class, its indicator, image under `S^{\otimes n}` | 1447-1455 (eq:uv) | global |
 | `\ket +` | `\ket0 + \ket1`, unnormalized | 1463, 1742 | global |
 | slices `a, b` of `t` | `t = \ket0 \otimes a + \ket1 \otimes b` | 1472 (eq:slices) | global |
-| `t_{n,k}`, `M_{n,k}` | residue-class indicator, residue set | 1482-1489 | prop:sym |
+| `t_{n,k}`, `\mathcal{R}_{n,k}` | residue-class indicator, residue set | 1482-1489 | prop:sym |
 | `f(a,b)` | `ab(a^4 - b^4)` | 1734 (eq:f) | App. B |
 | `\ccz` | CCZ state | 1743 (eq:ccz) | App. B |
 | `\Theta`, `\Xi`, `\Phi`, `\Phi_k` | postselected maps of the converse | 1787, 1817, 1833, 1871 | App. B |
@@ -132,9 +132,9 @@ reuses left in place.
 
 | before | after | why |
 |---|---|---|
-| `e_1, e_2, e_3` slot vectors vs unit strings `e_j` | `\xi_{p,0}, \xi_{p,1}` | same symbol, both global |
+| `e_1, e_2, e_3` slot vectors vs unit strings `e_j` | `y_{p,0}, y_{p,1}` (lowercase Latin, as Watrous uses for vectors; `y` as a generic string letter stays) | same symbol, both global |
 | `L_p` Paulis vs `L_n` dictionary (`L_3` ambiguous) vs `L` side vs `L_\mu` | `J_p`; dictionary `\mathcal{S}_n` | `L_3` meant two things |
-| `K_5` CZ product vs `K_6` complete graph | `\Gamma_n` for the CZ product | both in Section 2 |
+| `K_5` CZ product vs `K_6` complete graph | `M_n` for the CZ product | both in Section 2 |
 | `H` hypergraph vs `H` Hadamard | `\hyp` | both in Section 2 |
 | `H` hyperplane (lem:oddhyper) | `E_{n,1}` | already defined in Appendix A |
 | `H` subgroup (lem:fiber), `H_5`, `N_5` group vs `N_5` count, `G` group vs `G` graph | `\mathcal{K}`, `J_5`, `D_5`, `J_4` | `N_5 = 2\,423\,520` and the group `N_5` met in Appendix F |
