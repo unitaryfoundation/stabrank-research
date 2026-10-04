@@ -6,7 +6,7 @@ title: closed route: pi-adic level counting; depth <= 1 forces r >= rho_2, and a
 status: proved
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0327, S0342]
+uses: [S0001, S0004, S0371, S0342]
 related: [S0054, S0164, S0165, S0341]
 proofs: [writeup/series/08f_filtration.tex, attacks/dicke-program/proofs/free_weights_and_filtration.tex, attacks/dicke-program/proofs/filtration_levels.py]
 referees: []
@@ -30,3 +30,4 @@ Note 8f, Lemma 1, Theorem 2 (the level relations at levels $0$, $1$, $2$ with th
 ## History
 
 - 2026-10-02 card created from Note 8f of the Dicke series (closed route).
+- 2026-10-04 `uses`: [[S0327]] replaced by [[S0371]] (S0327 deprecated and superseded by S0371 after the paper review of issue 1; the facts used here are unchanged).

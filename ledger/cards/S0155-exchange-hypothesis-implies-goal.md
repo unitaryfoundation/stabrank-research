@@ -9,7 +9,7 @@ date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0302, S0054, S0357, S0100, S0111, S0150, S0152]
 assumes: [S0156]
-concludes: [S0112]
+concludes: [S0112, S0045]
 related: [S0057, S0157, S0045, S0056, S0359]
 proofs: [attacks/round25-exchange/03-compression.md]
 referees: []
@@ -35,3 +35,4 @@ Prop 4.1 of route 03: [[S0152]] gives $e^{\min}(t)=e(b|_W)\le f(|W|)\le f(\chi(t
 - 2026-10-02 created and proved in round 25 by agent 03.
 - 2026-10-03 `uses` corrected. [[S0045]] and [[S0112]] removed: they are conclusions of this card, not dependencies of its proof, and listing them made the card show as conditional on the goal. [[S0056]] replaced by [[S0357]], the proved Proposition 10.7b that the proof cites. [[S0043]] re-pointed to [[S0302]] (S0043 deprecated; only $m=O(n)$ is needed).
 - 2026-10-03 Reduction fields added: [[S0156]] is the conclusion $e^{\min}(t)\le f(\chi(t))$ with $f(m)=Cm^\theta$, so the last clause of the Statement gives [[S0156]] implies [[S0112]]. The log clause is carded as [[S0359]].
+- 2026-10-04 Checked the removal of [[S0045]] and [[S0112]] from `uses` in 099bc4b (flagged in issue 1 as making the card read as proved rather than conditional). The removal is correct. The Statement is the implication (E$^\ast_f$) implies $e^{\min}(t)\le f(\chi(t))$, and in particular [[S0112]] and hence [[S0045]]; S0112 and S0045 are its conclusions, not inputs to its proof. `ledger/README.md` (Reductions) says a hypothesis or conclusion is not a dependency and must not be listed in `uses`, and `build.py` rejects an id that is in both `concludes` and `uses`. The card is a proved implication; the conditional standing of its conclusions is carried by `assumes`/`concludes` and shown in the Weights section of FRONTIER.md. Everything the proof does invoke stays in `uses` and is proved or refereed ([[S0152]], [[S0111]], [[S0054]], [[S0357]], [[S0302]]). Since the Statement concludes [[S0045]] as well as [[S0112]], `concludes` now lists both. The hypothesis (E$^\ast_f$) has no card of its own; [[S0156]] stands in for it as the intermediate conclusion, and a card for (E$^\ast_f$) would be the exact `assumes` entry.

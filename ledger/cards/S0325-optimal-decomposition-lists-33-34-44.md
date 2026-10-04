@@ -6,7 +6,7 @@ title: complete lists of optimal decompositions: 2 at (3,3), 11,208 in 483 orbit
 status: proved
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0301, S0316, S0321, S0322, S0326]
+uses: [S0001, S0004, S0301, S0316, S0321, S0372, S0326]
 related: []
 proofs: [writeup/series/06i_w_products_exact_cells.tex, attacks/dicke-program/proofs/structured_rank/structured_rank.tex, attacks/dicke-program/proofs/structured_rank/DESIGN.md, attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/]
 referees: []
@@ -33,3 +33,4 @@ Note 6i, Proposition 7. The $(3,4)$ list is produced by the one-up route (every 
 
 - 2026-10-02 card created from Note 6i of the Dicke series; independent cross-check of the (3,4) list pending (see Description).
 - 2026-10-03 the chain's independent item-method list (11,208 decompositions, 483 orbits) agrees exactly with the one-up list; `cross-check-pending` tag removed, chain record added as a second proof pointer.
+- 2026-10-04 `uses`: [[S0322]] replaced by [[S0372]] (S0322 deprecated and superseded by S0372 after the paper review of issue 1; the facts used here are unchanged).

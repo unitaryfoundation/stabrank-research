@@ -6,7 +6,7 @@ title: chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5
 status: proved
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0311, S0314, S0327, S0328]
+uses: [S0001, S0004, S0311, S0314, S0371, S0328]
 related: []
 proofs: [writeup/series/06h_symmetries_and_tightness.tex, attacks/dicke-program/proofs/strengthenings.tex]
 referees: []
@@ -30,3 +30,4 @@ Note 6h, Theorem 3. The strict cells slice down to $(7,2)$, where [[S0328]] give
 ## History
 
 - 2026-10-02 card created from Note 6h of the Dicke series.
+- 2026-10-04 `uses`: [[S0327]] replaced by [[S0371]] (S0327 deprecated and superseded by S0371 after the paper review of issue 1; the facts used here are unchanged).

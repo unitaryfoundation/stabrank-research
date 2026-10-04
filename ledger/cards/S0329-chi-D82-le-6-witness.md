@@ -7,7 +7,7 @@ status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004]
-related: [S0327, S0328]
+related: [S0371, S0328]
 proofs: [writeup/series/05_exact_values.tex, attacks/dicke-program/proofs/d82_rank6_witness.json, attacks/dicke-program/proofs/d82_rank6_witness.py]
 referees: [attacks/dicke-program/pipelines/lean/Dicke/DickeD82Rank6.lean, attacks/dicke-program/pipelines/lean/status.json]
 superseded_by:

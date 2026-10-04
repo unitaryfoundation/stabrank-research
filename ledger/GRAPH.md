@@ -180,12 +180,12 @@ graph LR
   S0319["S0319 gamma(3k,3l) ≤ 2kl + gamma(k,l); gamma(3^j,3^j) ≤ (9^j + 3)/4; gamma(5,5) ≤ 7"]:::proved
   S0320["S0320 c**/4 ≤ c* ≤ c**/2; chi(D^n_2) ≥ gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) ≤ 2 chi(D^m_2) + gamma(m,m)"]:::proved
   S0321["S0321 gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions"]:::proved
-  S0322["S0322 gamma(3,4) = gamma(4,4) = 4"]:::proved
+  S0322["S0322 gamma(3,4) = gamma(4,4) = 4"]:::deprecated
   S0323["S0323 gamma(3,5) = gamma(3,6) = 5"]:::proved
   S0324["S0324 gamma(4,5) ≥ 5, so gamma(4,5) in {5, 6}"]:::proved
   S0325["S0325 complete lists of optimal decompositions: 2 at (3,3), 11,208 in 483 orbits at (3,4), 39,453 in 597 orbits at (4,4)"]:::proved
   S0326["S0326 structured dictionary: rank of psi_{a,b} over the (odd, odd) stabilizer states equals gamma(a,b); parity compression onto the full dictionary on a + b - 2 qubits"]:::proved
-  S0327["S0327 exact chi(D^n_k) for n ≤ 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}"]:::proved
+  S0327["S0327 exact chi(D^n_k) for n ≤ 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}"]:::deprecated
   S0328["S0328 delta_{7,2} has no four-term decomposition: chi(D^7_2) ≥ 5, hence chi(D^8_2), chi(D^8_3), chi(D^9_4) ≥ 5"]:::proved
   S0329["S0329 chi(D^8_2) ≤ 6: a six-term decomposition of delta_{8,2}"]:::refereed
   S0330["S0330 five-qubit splitting of Sym: S(5a + q) ≤ 3^a S(a + q)"]:::proved
@@ -229,6 +229,8 @@ graph LR
   S0368["S0368 do optimal decompositions of psi_{3,b} have at most (1/2 - eps) b terms entangled across L | R without L-local X-symmetry? (would give lambda(3) › 1/2)"]:::open
   S0369["S0369 partial lists of optimal decompositions: 3,792 in 124 orbits at (3,5), 40 in 3 orbits at (3,6), with separability drops"]:::proved
   S0370["S0370 upper bounds at n = 9, 10: chi(D^9_k) ≤ 8, 8, 6 (k = 2, 3, 4) and chi(D^10_k) ≤ 11, 11, 13, 6 (k = 2..5), by exactly verified witnesses"]:::proved
+  S0371["S0371 exact chi(D^n_k) for n ≤ 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}; D^5_2, D^6_2, D^7_3, D^8_4 have exactly one optimal decomposition"]:::proved
+  S0372["S0372 gamma(3,4) = gamma(4,4) = 4, by one exact slice-and-lift certificate at (3,4)"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -703,6 +705,7 @@ graph LR
   S0359 -.-> S0155
   S0156 ==> S0155
   S0155 ==> S0112
+  S0155 ==> S0045
   S0001 --> S0156
   S0041 --> S0156
   S0100 --> S0156
@@ -1177,7 +1180,7 @@ graph LR
   S0301 --> S0325
   S0316 --> S0325
   S0321 --> S0325
-  S0322 --> S0325
+  S0372 --> S0325
   S0326 --> S0325
   S0001 --> S0326
   S0004 --> S0326
@@ -1195,12 +1198,12 @@ graph LR
   S0001 --> S0328
   S0004 --> S0328
   S0314 --> S0328
-  S0327 -.-> S0328
+  S0371 -.-> S0328
   S0329 -.-> S0328
   S0347 -.-> S0328
   S0001 --> S0329
   S0004 --> S0329
-  S0327 -.-> S0329
+  S0371 -.-> S0329
   S0328 -.-> S0329
   S0001 --> S0330
   S0300 --> S0330
@@ -1267,7 +1270,7 @@ graph LR
   S0342 -.-> S0341
   S0001 --> S0342
   S0004 --> S0342
-  S0327 --> S0342
+  S0371 --> S0342
   S0060 -.-> S0342
   S0341 -.-> S0342
   S0001 --> S0343
@@ -1275,7 +1278,7 @@ graph LR
   S0001 --> S0344
   S0004 --> S0344
   S0328 --> S0344
-  S0327 -.-> S0344
+  S0371 -.-> S0344
   S0347 -.-> S0344
   S0001 --> S0345
   S0004 --> S0345
@@ -1284,7 +1287,7 @@ graph LR
   S0348 -.-> S0345
   S0001 --> S0346
   S0004 --> S0346
-  S0327 --> S0346
+  S0371 --> S0346
   S0342 --> S0346
   S0054 -.-> S0346
   S0164 -.-> S0346
@@ -1306,7 +1309,7 @@ graph LR
   S0004 --> S0349
   S0311 --> S0349
   S0314 --> S0349
-  S0327 --> S0349
+  S0371 --> S0349
   S0328 --> S0349
   S0001 --> S0350
   S0004 --> S0350
@@ -1315,7 +1318,7 @@ graph LR
   S0318 --> S0350
   S0319 --> S0350
   S0321 --> S0350
-  S0322 --> S0350
+  S0372 --> S0350
   S0323 --> S0350
   S0324 --> S0350
   S0339 -.-> S0350
@@ -1436,7 +1439,7 @@ graph LR
   S0336 -.-> S0364
   S0301 --> S0365
   S0337 --> S0365
-  S0322 --> S0365
+  S0372 --> S0365
   S0323 --> S0365
   S0363 --> S0365
   S0364 --> S0365
@@ -1473,9 +1476,34 @@ graph LR
   S0365 -.-> S0369
   S0001 --> S0370
   S0004 --> S0370
-  S0327 -.-> S0370
+  S0371 -.-> S0370
   S0328 -.-> S0370
   S0329 -.-> S0370
+  S0001 --> S0371
+  S0004 --> S0371
+  S0311 --> S0371
+  S0314 --> S0371
+  S0315 --> S0371
+  S0328 --> S0371
+  S0329 --> S0371
+  S0035 -.-> S0371
+  S0034 -.-> S0371
+  S0349 -.-> S0371
+  S0346 -.-> S0371
+  S0347 -.-> S0371
+  S0326 -.-> S0371
+  S0001 --> S0372
+  S0004 --> S0372
+  S0301 --> S0372
+  S0316 --> S0372
+  S0317 --> S0372
+  S0318 --> S0372
+  S0321 --> S0372
+  S0326 --> S0372
+  S0323 -.-> S0372
+  S0324 -.-> S0372
+  S0325 -.-> S0372
+  S0350 -.-> S0372
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

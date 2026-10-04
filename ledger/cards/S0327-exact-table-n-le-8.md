@@ -3,14 +3,14 @@ id: S0327
 aliases: [S0327]
 kind: computation
 title: exact chi(D^n_k) for n <= 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}
-status: proved
+status: deprecated
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0311, S0314, S0315, S0328, S0329]
 related: [S0035, S0034]
 proofs: [writeup/series/05_exact_values.tex, attacks/dicke-program/pipelines/lean/status.json]
 referees: []
-superseded_by:
+superseded_by: S0371
 tags: [Dicke, exact-values, computation]
 statement_sha: 6ba6b284be6226af
 ---
@@ -30,3 +30,4 @@ Note 5, Theorem 1 and Corollary 3. Upper bounds: explicit decompositions, all ma
 ## History
 
 - 2026-10-02 card created from Note 5 of the Dicke series.
+- 2026-10-04 deprecated (paper review, issue 1): the last sentence of the Statement claims that the minimal decompositions of $D^5_2$, $D^6_2$, $D^7_3$, and $D^8_4$ are unique, while the paper (`writeup/dicke-proxy/paper/main.tex`, `thm:table` and `prop:exact`, appendix "Uniqueness by exact computation") proves uniqueness of the optimal decompositions, those with $\chi$ terms; minimality is a weaker property and no list of minimal decompositions is computed. Superseded by [[S0371]], same values, uniqueness clause corrected.

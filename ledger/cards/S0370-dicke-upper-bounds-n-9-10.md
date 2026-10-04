@@ -8,7 +8,7 @@ priority: normal
 date: 2026-10-04
 round: attacks/dicke-program
 uses: [S0001, S0004]
-related: [S0327, S0328, S0329]
+related: [S0371, S0328, S0329]
 proofs: [attacks/dicke-program/pipelines/results/witnesses/d9/SEARCH_LOG_d9.md, attacks/dicke-program/pipelines/d9_baselines.py, attacks/dicke-program/pipelines/results/witnesses/d9]
 referees: []
 superseded_by:

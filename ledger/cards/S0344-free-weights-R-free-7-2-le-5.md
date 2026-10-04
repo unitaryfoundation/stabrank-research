@@ -7,7 +7,7 @@ status: proved
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0328]
-related: [S0327, S0347]
+related: [S0371, S0347]
 proofs: [writeup/series/08e_free_weights_norms.tex, attacks/dicke-program/proofs/free_weights_and_filtration.tex, attacks/dicke-program/proofs/verify_free_hit.py]
 referees: []
 superseded_by:
