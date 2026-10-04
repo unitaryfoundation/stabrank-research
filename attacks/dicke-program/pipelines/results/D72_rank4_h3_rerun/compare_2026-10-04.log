@@ -1,0 +1,18 @@
+records: 3330 of 3330 items (0 missing); hits here 0, rank-4 decompositions 0; seconds total 51869, max 4302
+pod batches 353 to 410: 3330 covers, 0 hits, matchers {'hidden': 3182, 'pauli': 11, 'hidden->pauli->hidden': 137}; 3319 items with a hidden-matcher point-solution string, 11 two-pass-only ('skeletons' strings)
+point-solution histograms: 83 distinct strings here, 79 on the pod; strings here not on the pod (or with a larger count): 11; on the pod not here: 0
+  here only: {'3468,13248': 3, '880,5280': 3, '340,860': 2, '3190,25580,0': 1, '2754,24846,0': 2}
+  pod only: {}
+  (a,a,b) item 3318 (167, 167, 1285) [two-pass only on the pod]: hidden here: point solutions [340, 860], 0 hits, 568s, 2266 MB
+  (a,a,b) item 3319 (167, 167, 21746) [two-pass only on the pod]: hidden here: point solutions [340, 860], 0 hits, 599s, 2277 MB
+  (a,a,b) item 3320 (167, 1285, 1285) [hidden on the pod]: hidden here: point solutions [5424, 32020, 0], 0 hits, 873s, 2900 MB
+  (a,a,b) item 3321 (167, 21746, 21746) [hidden on the pod]: hidden here: point solutions [5424, 32020, 0], 0 hits, 929s, 2904 MB
+  (a,a,b) item 3322 (1285, 1285, 21746) [hidden on the pod]: hidden here: point solutions [4841, 41500, 26], 0 hits, 4302s, 3489 MB
+  (a,a,b) item 3323 (1285, 21746, 21746) [hidden on the pod]: hidden here: point solutions [4841, 41500, 26], 0 hits, 4225s, 3548 MB
+  (a,a,b) item 3324 (3744, 3744, 10472) [two-pass only on the pod]: hidden here: point solutions [880, 5280], 0 hits, 604s, 2272 MB
+  (a,a,b) item 3325 (3744, 10472, 10472) [two-pass only on the pod]: hidden here: point solutions [3468, 13248], 0 hits, 667s, 2285 MB
+  (a,a,b) item 3326 (3745, 3745, 10503) [two-pass only on the pod]: hidden here: point solutions [880, 5280], 0 hits, 618s, 2257 MB
+  (a,a,b) item 3327 (3745, 10503, 10503) [two-pass only on the pod]: hidden here: point solutions [3468, 13248], 0 hits, 638s, 2288 MB
+  (a,a,b) item 3328 (3808, 3808, 10469) [two-pass only on the pod]: hidden here: point solutions [880, 5280], 0 hits, 607s, 2264 MB
+  (a,a,b) item 3329 (3808, 10469, 10469) [two-pass only on the pod]: hidden here: point solutions [3468, 13248], 0 hits, 643s, 2290 MB
+H3 RERUN SEE ABOVE

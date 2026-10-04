@@ -382,10 +382,40 @@ batch's items, so the comparison is item by item on the hits (every pod
 batch has 0) and as a multiset over all 3,330 items on the point-solution
 strings (`h3_rank4_rerun.py compare`).
 
-RESULTS PENDING: filled in when the job completes (job id, node-hours,
-hits here and on the pod, the histogram comparison, and for each of the
-twelve (a, a, b) items the matcher that decided it here, with its
-point-solution counts, seconds, and memory).
+Results (job 59321103, one node, 73 minutes, 1.2 node-hours; 51,869
+CPU-seconds over the items, the longest 4,302 s). Every one of the 3,330
+items was decided by the hidden matcher alone: 0 hits, 0 decompositions.
+The multiset of point-solution strings over the 3,319 items that the pod
+decided with the hidden matcher is identical to the union of the pod's
+batch histograms (79 distinct strings, every count equal; no string on
+the pod side is unmatched), so on none of these items did the corrected
+memo generate a candidate list that changed the solution counts, and the
+F7 question is closed by computation. The 11 items the pod decided with
+the two-pass matcher alone (the 8 (a, a, b) items of referee section 4.3
+and the 3 distinct-cover items it re-decided) are now decided by the
+hidden matcher as well (F2):
+
+| item | cover | point solutions | hits | seconds | peak memory |
+|---|---|---|---|---|---|
+| 3318 | (167, 167, 1285) | 340, 860 | 0 | 568 | 2.3 GB |
+| 3319 | (167, 167, 21746) | 340, 860 | 0 | 599 | 2.3 GB |
+| 3324 | (3744, 3744, 10472) | 880, 5280 | 0 | 604 | 2.3 GB |
+| 3325 | (3744, 10472, 10472) | 3468, 13248 | 0 | 667 | 2.3 GB |
+| 3326 | (3745, 3745, 10503) | 880, 5280 | 0 | 618 | 2.3 GB |
+| 3327 | (3745, 10503, 10503) | 3468, 13248 | 0 | 638 | 2.3 GB |
+| 3328 | (3808, 3808, 10469) | 880, 5280 | 0 | 607 | 2.3 GB |
+| 3329 | (3808, 10469, 10469) | 3468, 13248 | 0 | 643 | 2.3 GB |
+| (2035, 2040, 3808), (2035, 2042, 3913), (2035, 2060, 2069) | distinct covers | 3190, 25580, 0 and 2754, 24846, 0 (twice) | 0 | | |
+
+The other four (a, a, b) items, which the pod decided with the hidden
+matcher, reproduce their pod strings: (167, 1285, 1285) and (167, 21746,
+21746) give 5424, 32020, 0 (873 and 929 s), and (1285, 1285, 21746) and
+(1285, 21746, 21746) give 4841, 41500, 26 (4,302 and 4,225 s, 3.5 GB;
+7,777 s on the pod). The eight items the referee could not re-decide
+within 2 GiB need 2.3 GB. No item changed its verdict (0 hits everywhere)
+and no item changed its solution counts. Comparison log:
+`results/D72_rank4_h3_rerun/compare_2026-10-04.log`; per-item records
+with content hashes in the same directory.
 
 Artefacts the referee could not find (F1). The aggregate and certificate
 logs of the rank-4 run (`dicke_cert4_D72.log`, `dicke_agg4_D72.log`,

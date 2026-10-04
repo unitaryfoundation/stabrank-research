@@ -1,0 +1,23 @@
+{
+ "item": 2815,
+ "cover": [
+  3744,
+  22176,
+  32447
+ ],
+ "hidden": 1,
+ "rank": 4,
+ "matcher": "hidden (memo fix of 2026-10-03)",
+ "point_solutions": [
+  168,
+  0
+ ],
+ "candidates": 169,
+ "final_states": 0,
+ "hits": [],
+ "decompositions": 0,
+ "seconds": 2.2294368743896484,
+ "max_rss_mb": 219.48828125,
+ "git": null,
+ "content_sha256": "431e987f6272a36febbe60bf6882dae5bd89b41058a800e428c7b91f486b57bb"
+}
