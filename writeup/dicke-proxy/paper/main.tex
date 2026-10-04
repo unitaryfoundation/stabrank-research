@@ -3599,10 +3599,11 @@ been checked in exact arithmetic.
 
 For a set $A \subseteq L$ of three vertices let $r_A = \sum \ket{x}$ and
 $w_A = \sum (-1)^{[\abs{x} = 3]} \ket{x}$, both sums over the four
-strings $x$ supported in $A$ with $\abs{x}$ odd and zero right part, and
-let $\delta_A = \sum_{i \in A} \ket{e_i}$ and $e_A = \sum_{i \in A} e_i$;
-define $r_B$, $w_B$, $\delta_B$, and $f_B$ likewise for a set $B
-\subseteq R$ of three vertices.
+strings $x \in \F_2^{a}$ supported in $A$ with $\abs{x}$ odd, and let
+$\delta_A = \sum_{i \in A} \ket{e_i}$ and $e_A = \sum_{i \in A} e_i$,
+all on the $a$ qubits of $L$; define $r_B$, $w_B$, $\delta_B$, and
+$f_B$ likewise on the $b$ qubits of $R$ for a set $B \subseteq R$ of
+three vertices.
 
 \begin{lemma}
 \label{lem:block33}
@@ -3706,11 +3707,10 @@ There are four cases.
 \item If $k \geq 2$ and some $m_j \leq 2$, pick $p \in B_j$ and restrict
     $x_p = 1$ and the other coordinates of $B_j$ to $0$. The surviving
     points are the $e_{i_1} + \cdots + e_{i_k}$ with $i_j = p$, whose
-    coefficients are nonzero, so the result is a vector of
-    $\mathcal{W}(m')$ on the other blocks, with $m'$ the tuple $m$ with
-    $m_j$ deleted, tensored with a basis vector on $B_j$. Restrictions
-    do not increase $\chi$ and stabilizer tensor factors do not change
-    it (Appendix~\ref{app:conventions}), so $r \geq
+    coefficients are nonzero, so the restriction, a vector on the
+    other blocks, lies in $\mathcal{W}(m')$ with $m'$ the tuple $m$
+    with $m_j$ deleted. Restrictions do not increase $\chi$
+    (Lemma~\ref{lem:projections}), so $r \geq
     \chi_{\mathcal{W}}(m') \geq \beta(m') = \beta(m) - \ceil{m_j/2} + 1
     = \beta(m)$.
 \item If every $m_j \geq 3$ and every term $s_l$ is a computational
@@ -3867,11 +3867,10 @@ stabilizer states is returned.
 Let $u, d$ be vectors with $d \neq 0$ and $u$ not proportional to $d$,
 let $S = \supp u \cup \supp d$, and let $x_0$ be the first element of
 $S$. If $u - \alpha d$ is a stabilizer state for some $\alpha \in
-\complex$, then either $\alpha$ lies in the finite set of the ratios
+\complex$, then $\alpha$ lies in the finite set of the ratios
 $u(x)/d(x)$, $x \in \supp d$, and the numbers $(u(x_0) - \theta u(y)) /
 (d(x_0) - \theta d(y))$ for $y \in S \setminus \{x_0\}$ and $\theta \in
-\{\pm 1, \pm i\}$ with nonzero denominator, or $u - \alpha' d$ is a
-stabilizer state for every $\alpha'$ outside that set.
+\{\pm 1, \pm i\}$ with nonzero denominator.
 \end{lemma}
 
 \begin{proof}
@@ -3887,11 +3886,10 @@ with $u(x_0) - \alpha d(x_0) = \theta_y (u(y) - \alpha d(y))$. If some
 denominator $d(x_0) - \theta_y d(y)$ is nonzero, $\alpha$ is one of the
 listed numbers. Otherwise $d(x_0) = \theta_y d(y)$ and hence $u(x_0) =
 \theta_y u(y)$ for every $y$, so $u$ and $d$ are both proportional on
-$S$ to the phased indicator $\sum_y \theta_y^{-1} \ket{y}$ with
-$\theta_{x_0} = 1$, and $u - \alpha' d$ is a nonzero multiple of it for
-every $\alpha'$ outside the ratios, a stabilizer state exactly when that
-indicator is. If $\abs{S} = 1$, $u - \alpha' d$ is a point mass for
-every $\alpha'$ outside the ratios.
+$S$, hence everywhere, to the phased indicator $\sum_y \theta_y^{-1}
+\ket{y}$ with $\theta_{x_0} = 1$, and so to each other, contrary to the
+hypothesis. If $\abs{S} = 1$ then $u$ and $d$ are both multiples of the
+point mass at $x_0$, again contrary to the hypothesis.
 \end{proof}
 
 \begin{proposition}
@@ -3912,8 +3910,7 @@ whether $\psi - a - b$ is a stabilizer state.
 \item[(iii)] If $v$ is a stabilizer state: for every ordered pair $a' \neq
 b'$ in $\op{Fib}(v, Q, \epsilon)$, test whether $(\psi - b') - \alpha(a' - b')$
 is a stabilizer state for some $\alpha \notin \{0, 1\}$ in the candidate
-set of Lemma~\ref{lem:param} for $u = \psi - b'$, $d = a' - b'$, or for
-one number outside it.
+set of Lemma~\ref{lem:param} for $u = \psi - b'$, $d = a' - b'$.
 \end{enumerate}
 Every decomposition found is a genuine one; the content is that none is
 missed.
@@ -3959,9 +3956,8 @@ zero because $v \neq 0$.
     \end{equation*}
     here $d = a' - b' \neq 0$ and $u = \psi - b'$ is not proportional to
     $d$, since otherwise $\psi \in \Span(a', b')$ would have rank at
-    most $2$. Lemma~\ref{lem:param} puts $\alpha$ in the candidate set
-    or makes every value outside it work. This decomposition is found
-    in step (iii).
+    most $2$. Lemma~\ref{lem:param} puts $\alpha$ in the candidate set. This
+    decomposition is found in step (iii).
 \end{enumerate}
 \end{proof}
 
@@ -3988,12 +3984,17 @@ The $36\,720$ four-qubit stabilizer states of the dictionary $\mathcal{S}_4$
 canonical form in Equation~\eqref{eq:canonical} and by their count. The
 three-term decompositions of $g_2 \otimes g_2$ are enumerated by exact
 pivot reduction over $\integer[i]$, proportionality of the residues
-being decided by projective hashing modulo the prime $2\,013\,265\,921$,
-which is exact for entries of modulus at most $8$, and the two candidate
-triples are confirmed by Gaussian elimination over $\Qi$: they are the
-images under $U_3 \otimes U_3$ of the two forms of the block identity in
-Equation~\eqref{eq:block33}, which gives the uniqueness statement for
-$\psi_{3,3}$.
+being decided by projective hashing modulo the prime $p = 2\,013\,265\,921
+\equiv 1 \pmod 4$, with $i$ sent to a square root of $-1$ modulo $p$.
+This decision is exact: two residues with Gaussian-integer entries of
+modulus at most $8$ are proportional over $\Qi$ exactly when they are
+proportional modulo $p$, since each of their $2 \times 2$ minors is a
+Gaussian integer of norm at most $2^{14} < p$, which vanishes modulo $p$
+only if it is zero. The two candidate triples are confirmed by Gaussian
+elimination over $\Qi$: after the two factors $\ket{1}$ produced by $U_3
+\otimes U_3$ are dropped, they are the images of the two forms of the
+block identity in Equation~\eqref{eq:block33}, which gives the
+uniqueness statement for $\psi_{3,3}$.
 
 By Lemma~\ref{lem:slice} the slice at $1$ of each lifted term is $0$ or
 a fourth root of unity times a Pauli translate of its slice at $0$, $65$
