@@ -2283,3 +2283,12 @@ RANK5_DESIGN.md, section 9; records in results/D72_rank5/orbits/.
    production caps). The census chain of 8.15 had left 56 of 3,221 units
    unrun (its todo file carried trailing blanks, which xargs -L joins into
    the next line); they run as 233 finer sub-units.
+7. Census complete (3,404 unit files, 810,769,657 class-A covers at depth
+   >= 2) and production launched 2026-10-04 17:16 UTC: partition5
+   2cfbfd66 (1,303,816 items, 167,745 batches of about 3,600 s), eight
+   self-resubmitting 12 h node jobs sd-d72-prod-0..7 (59324902 to 59324909,
+   192 workers, MAXRESUB 5), released at 18:05 UTC after the class-A rate
+   measurement (0.127 s per cover through a5 on 8,000 survivors). Revised
+   estimate about 500 node-hours (A 150 to 220, B 150 to 190, C 60, hidden
+   stages about 95, aggregate 10), cap 600, chain cap 576. Campaign log
+   out/d72b/CAMPAIGN.md on Perlmutter; RANK5_DESIGN 9.6.

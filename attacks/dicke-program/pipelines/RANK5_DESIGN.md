@@ -790,8 +790,8 @@ cap for the undecided classes:
 
 | stage | items | s per item | node-hours |
 |---|---|---|---|
-| census, remaining units | 56 of 3,221 | | 1 (3,186 units done under sd-d72, about 20) |
-| A | 1 to 2 x 10^8 covers | 0.3 | 25 |
+| census, remaining units | 56 of 3,221 | | 1.2 (3,186 units done under sd-d72, about 20) |
+| A | 810,769,657 covers (measured: the complete census, depth >= 2) | 0.127 (measured on 8,000 survivors through a5, 64 processes; median 0.072, max 7.0) | 150 to 220 |
 | B | 540,347 | 160 to 1,500 by route | 150 |
 | C | 297,805 | 153; two-repeat patterns at the cap | 60 |
 | H4 | 416,723 | 33 (NOTES 8.15) | 30 |
@@ -799,11 +799,17 @@ cap for the undecided classes:
 | P3 | 3,330 | 2,000 laptop-seconds per base | 30 |
 | H2, P2 | 6 + 6 | | 5 |
 | aggregate with 3 seeded re-runs per stage | | | 5 |
-| total | | | about 340 |
+| total | | | about 470 to 580 |
 
-Against the 600 node-hour cap of the production decision this fits with
-a margin of about 250, and against the 400 of the first brief it fits as
-a point estimate without margin for the slow classes. The plan:
+The census came out at 8.1 x 10^8 class-A covers at depth >= 2 (the 8.15
+guess was 1 to 2 x 10^8; depth histogram 0: 9.2e7, 1: 2.1e8, 2: 4.3e8,
+3: 3.2e8, 4: 5.2e7, 5: 4.0e6, 6: 2.5e5, 7: 4,170; 3.1e8 discarded at
+depth <= 1), so stage A is the largest stage after all. Against the 600
+node-hour cap of the production decision the point estimate (about 500)
+fits with a margin of about 100; the production chain is capped at 576
+node-hours by its resubmission limit (8 nodes, 6 jobs of 12 h each), so
+an overrun ends in an incomplete run, not in an overspent budget. The
+plan:
 
 1. Lists: `data/lists5_D72_orbits_Gp.json` (lists5_orbits.py; sha256
    f90cff07406213b6...) replaces the class-B and class-C lists by the
@@ -827,4 +833,11 @@ a point estimate without margin for the slow classes. The plan:
    sd-d72-prod-<part>; flags --cover-cap 14400 --first-cap 600
    --second-cap 600 --config-cap 3600; no wall-clock logic inside a
    matcher. Then aggregate5 with 3 seeded re-runs per stage and
-   certificate5.
+   certificate5. Launched 2026-10-04 17:16 UTC (jobs 59324902 to
+   59324909, held until the class-A rate was measured, released 18:05
+   UTC): partition5 sha256 2cfbfd66098e62b6 (1,303,816 items, 167,745
+   batches), census summary content sha256 1720664ed3e1d178 (3,404 unit
+   files after the quarantine of 21 bogus records of the old chain's
+   merged unit lines). The stage A batches read their 20,000 covers from
+   memory-mapped per-unit caches (census5.py D72 cache; deep5.load_unit),
+   not from the 42 GB of unit files.
