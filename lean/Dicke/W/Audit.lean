@@ -1,7 +1,7 @@
 /-
 Axiom audit of the W-theorem modules: every theorem below should depend
-only on `propext`, `Classical.choice`, and `Quot.sound`; the two open
-statements of `Statement.lean` additionally report `sorryAx` until they are
+only on `propext`, `Classical.choice`, and `Quot.sound`; the two previously open
+statements of `Statement.lean` no longer report `sorryAx`; all are
 proved.
 -/
 import Dicke.W.Pairing
