@@ -71,3 +71,7 @@ Dicke.Sym.Gamma
 Dicke.Sym.Parity
 Dicke.Sym.Bipartite
 Dicke.Sym.Audit
+Dicke.UpperD.Letters
+Dicke.UpperD.Shift
+Dicke.UpperD.Transfer
+Dicke.UpperD.Audit

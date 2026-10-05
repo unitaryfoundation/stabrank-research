@@ -55,6 +55,10 @@ import Dicke.Slice.Pauli
 import Dicke.Slice.Controlled
 import Dicke.Slice.Optimal
 import Dicke.Slice.Audit
+import Dicke.UpperD.Letters
+import Dicke.UpperD.Shift
+import Dicke.UpperD.Transfer
+import Dicke.UpperD.Audit
 import Dicke.Common.SpanRank
 import Dicke.Span.Sym
 import Dicke.Span.Spanning
