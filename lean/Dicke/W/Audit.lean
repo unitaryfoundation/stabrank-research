@@ -5,7 +5,7 @@ statements of `Statement.lean` additionally report `sorryAx` until they are
 proved.
 -/
 import Dicke.W.Statement
-import Dicke.W.PauliBase
+import Dicke.W.PauliProj
 
 namespace StabRank
 
@@ -26,5 +26,8 @@ namespace StabRank
 #print axioms IsHermPauli.czgate
 #print axioms pauliProj_stab_single
 #print axioms pauliProj_stab_zero_zero
+#print axioms IsStabP.pauliProj
+#print axioms stabRankP_pauliProj_le
+#print axioms stabRankP_pauliProj_add_one_le
 
 end StabRank
