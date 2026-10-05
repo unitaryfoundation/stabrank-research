@@ -1,0 +1,30 @@
+/-
+Axiom audit of the W-theorem modules: every theorem below should depend
+only on `propext`, `Classical.choice`, and `Quot.sound`; the two open
+statements of `Statement.lean` additionally report `sorryAx` until they are
+proved.
+-/
+import Dicke.W.Statement
+import Dicke.W.PauliBase
+
+namespace StabRank
+
+#print axioms wVec_wLike
+#print axioms dicke_linear_lower
+#print axioms w_theorem
+#print axioms IsStabP.pauliVec
+#print axioms pauliVec_pauliVec
+#print axioms stabRankP_pauliVec_eq
+#print axioms pauliProj_pauliProj
+#print axioms stabRank_le_of_linearMap_kill
+#print axioms permVec_pauliProj
+#print axioms cnot_pauliProj
+#print axioms permVec_swapLast_pauliProj
+#print axioms sgate_pauliProj
+#print axioms czgate_pauliProj
+#print axioms IsHermPauli.sgate
+#print axioms IsHermPauli.czgate
+#print axioms pauliProj_stab_single
+#print axioms pauliProj_stab_zero_zero
+
+end StabRank

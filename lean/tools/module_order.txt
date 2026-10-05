@@ -38,3 +38,9 @@ Dicke.Catalysis
 Dicke.Concentration
 Dicke.Converse
 Dicke.Audit
+Dicke.W.Statement
+Dicke.W.Pauli
+Dicke.W.PauliConj
+Dicke.W.PauliPhase
+Dicke.W.PauliBase
+Dicke.W.Audit

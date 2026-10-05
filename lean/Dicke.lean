@@ -39,3 +39,8 @@ import Dicke.Concentration
 import Dicke.Converse
 import Dicke.Audit
 import Dicke.W.Statement
+import Dicke.W.Pauli
+import Dicke.W.PauliConj
+import Dicke.W.PauliPhase
+import Dicke.W.PauliBase
+import Dicke.W.Audit

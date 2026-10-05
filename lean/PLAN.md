@@ -160,3 +160,23 @@ dependency (`../../stabrank/lean_proofs`) and sharing its Mathlib through
 the `.lake/packages` symlink; see `README.md` for the pinned commit and the
 build command. One module at a time, `LEAN_NUM_THREADS=2`, `nice -n 19`
 (`tools/build_all.sh`). Nothing of this goes to the public remote.
+
+## Status
+
+2026-10-05 (first session, about six hours including the inventory and the
+project setup). Modules under `Dicke/W/`, all building against the public
+library at the commit named in `README.md`; axioms checked in
+`Dicke/W/Audit.lean`.
+
+| module | content | sorry |
+|---|---|---|
+| `Statement` (W0) | `wVec`, `WLike`, `wVec_wLike`, `w_weighted_lower` (open), `w_upper` (open), `w_lower`, `w_theorem`, `dicke_linear_lower` | 2 (the two open theorems) |
+| `Pauli` (P1) | `zdot`, `pauliVec`, `pauliLin`, `IsStabP.pauliVec`, `pauliVec_pauliVec`, `stabRankP_pauliVec_eq`, `IsHermPauli`, `pauliProj`, `pauliProjLin`, `pauliProj_eq_zero_iff`, `pauliProj_eq_self_iff`, `pauliProj_pauliProj`, `stabRankP_pauliProj_le_of`, `stabRank_le_of_linearMap_kill`, `stabRankP_pauliProj_add_one_le_of` | 0 |
+| `PauliConj` (P2, permutations) | `IsParityTranspose`, `permVec_pauliVec`, `permVec_pauliProj`, `IsHermPauli.conj`, `pauliProj_eq_conj`, `pauliProj_stab_of_conj`, `pauliProj_stab_of_permVec`, wire permutations (`permVec_wireEquiv_pauliProj`, `permVec_swapLast_pauliProj`), `CNOT` (`cnot_pauliVec`, `cnot_pauliProj`) | 0 |
+| `PauliPhase` (P2, diagonal gates) | `sgate_pauliVec`, `sgate_pauliProj`, `IsHermPauli.sgate`, `sgate_sgate_three`, `pauliProj_stab_of_sgate`; `czgate`, `czgate_pauliVec`, `czgate_pauliProj`, `IsHermPauli.czgate`, `czgate_czgate`, `pauliProj_stab_of_czgate` | 0 |
+| `PauliBase` (P3, base cases) | `pauliProj_stab_zero_zero` (`Q = 1`), `pauliProj_single_one` (`(1 + X_i)/2 = xproj i / 2`), `pauliProj_stab_single` (`(1 ± X_i)/2`) | 0 |
+
+P2 is complete. Left on the critical path: the induction of P3 (reduce
+`(a, z)` with `a ≠ 0` to `(e_i, 0)` by `cnot`, `czgate`, `sgate`; reduce
+`(0, z)` with `z ≠ 0` to `zproj`), then P4, P5, W1, W2, W3 as planned
+(about four agent-days).
