@@ -165,7 +165,7 @@ graph LR
   S0304["S0304 c_T ≤ c_sym ≤ 4 c_T; chi(T^m) ≤ S(m) ≤ (m+1) chi(D^(2m)_m); middle layer exponential iff T^m is [Lean partial]"]:::proved
   S0305["S0305 converse transfer: chi(T^(2k+1)) ≤ 2 chi(psi^(6k)) for every non-stabilizer single-qubit psi [Lean partial]"]:::refereed
   S0306["S0306 two-sided transfer, one qubit: c_T/3 ≤ c_psi ≤ 4 c_T, chi(T^m) ≤ 2 chi(psi^(3m)), chi(psi^m) ≥ chi(T^floor(m/3))/2"]:::proved
-  S0307["S0307 all-states transfer: c_T/3 ≤ c_psi ≤ 4(2^d - 1) c_T for every non-stabilizer psi on d qubits"]:::proved
+  S0307["S0307 all-states transfer: c_T/3 ≤ c_psi ≤ 4(2^d - 1) c_T for every non-stabilizer psi on d qubits [Lean partial]"]:::proved
   S0308["S0308 c_T › 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does"]:::proved
   S0309["S0309 the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) ≥ c*_k C(n,k) [Lean partial]"]:::proved
   S0310["S0310 ceil((n-k+1)/2) ≤ chi(D^n_k) ≤ (c*_k + o(1)) C(n,k); c*_(k1+k2) ≤ c*_k1 c*_k2; c*_k ≤ 2^(-1.2716 k + O(log k)) [Lean partial]"]:::proved
