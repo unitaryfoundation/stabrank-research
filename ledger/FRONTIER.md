@@ -242,7 +242,7 @@ Kept so nobody re-discovers them; see each card's History for why.
 
 ## Formalized
 
-Cards whose `lean:` field names a kernel-checked declaration of the private Lean project `lean/` (axioms audited in `lean/Dicke/Audit.lean` and `lean/Dicke/W/Audit.lean`: only propext, Classical.choice, Quot.sound) or of the public library (`LeanProofs`). `proved`: the Statement is the theorem's conclusion. `partial`: only the part in parentheses is formalized. `defined`: the Lean counterpart of a definition. The field does not change a card's status; a Lean module may also be cited under `referees:` (the kernel as referee). Lean: proved 5, partial 14, defined 3.
+Cards whose `lean:` field names a kernel-checked declaration of the private Lean project `lean/` (axioms audited in `lean/Dicke/Audit.lean` and `lean/Dicke/W/Audit.lean`: only propext, Classical.choice, Quot.sound) or of the public library (`LeanProofs`). `proved`: the Statement is the theorem's conclusion. `partial`: only the part in parentheses is formalized. `defined`: the Lean counterpart of a definition. The field does not change a card's status; a Lean module may also be cited under `referees:` (the kernel as referee). Lean: proved 6, partial 14, defined 3.
 
 ### Proved in Lean
 
@@ -251,6 +251,7 @@ Cards whose `lean:` field names a kernel-checked declaration of the private Lean
 - [[S0314-slice-monotonicity|S0314]] **slice monotonicity: chi(D^n_k) >= max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1)))**: `Dicke.DickeShared.stabRankP_dickeVec_ge_max`
 - [[S0315-dicke-not-stabilizer-rank-ge-2|S0315]] **D^n_k is not a stabilizer state for n >= 3, 0 < k < n; chi(D^n_k) >= 2**: `Dicke.DickeGeneral.dickeVec_stabRankP_gt_one`, `Dicke.DickeGeneral.dickeVec_not_isStabP`
 - [[S0329-chi-D82-le-6-witness|S0329]] **chi(D^8_2) <= 6: a six-term decomposition of delta_{8,2}**: `Dicke.DickeD82Rank6.dicke_8_2_stabRankP_le_six`
+- [[S0373-slice-lemma|S0373]] **slice lemma: the two slices of a stabilizer state, their Pauli relation, the lifts, and the restriction of optimal decompositions**: `Dicke.Slice.Basic.slice_item1`, `Dicke.Slice.Basic.slice_decomp`, `Dicke.Slice.Basic.stabRankP_slices_le`, `Dicke.Slice.Pauli.IsStabP.sliceP_one_eq_pauli`, `Dicke.Slice.Pauli.IsStabP.sliceP_zero_eq_pauli`, `Dicke.Slice.Controlled.isStabP_glueP_zero`, `Dicke.Slice.Controlled.isStabP_glueP_pauli`, `Dicke.Slice.Optimal.slice_item4`, `Dicke.Slice.Optimal.slice_item4_exchanged`, `Dicke.Slice.Optimal.stabRankP_glueP_eq_iff`, `Dicke.Slice.Optimal.stabRankP_glueP_eq_iff'`
 
 ### Partially formalized
 

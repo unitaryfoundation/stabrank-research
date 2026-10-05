@@ -6,7 +6,7 @@ title: complete lists of optimal decompositions: 2 at (3,3), 11,208 in 483 orbit
 status: proved
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0301, S0316, S0321, S0372, S0326]
+uses: [S0001, S0004, S0301, S0316, S0321, S0372, S0326, S0373]
 related: []
 proofs: [writeup/series/06i_w_products_exact_cells.tex, attacks/dicke-program/proofs/structured_rank/structured_rank.tex, attacks/dicke-program/proofs/structured_rank/DESIGN.md, attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/]
 referees: []
@@ -35,3 +35,4 @@ Note 6i, Proposition 7. The $(3,4)$ list is produced by the one-up route (every 
 - 2026-10-03 the chain's independent item-method list (11,208 decompositions, 483 orbits) agrees exactly with the one-up list; `cross-check-pending` tag removed, chain record added as a second proof pointer.
 - 2026-10-04 `uses`: [[S0322]] replaced by [[S0372]] (S0322 deprecated and superseded by S0372 after the paper review of issue 1; the facts used here are unchanged).
 - 2026-10-04 third enumeration of the (3,4) list, complete by the slice lemma alone (two all-visible lifts from a rank-4 three-qubit base, `attacks/dicke-program/proofs/wproduct_chain/`, record sha256 4931962e713c510d...): 11,208, identical as a set to the two earlier lists; the paper's proof of completeness now rests on it. The 16,080 minimal four-term decompositions of g_2 (x) g_2 were re-derived independently there as well (record sha256 30ea1d0e7bf86e3b...).
+- 2026-10-05 `uses` gains [[S0373]] (the slice lemma `lem:slice`, which this proof invokes; now machine-checked).

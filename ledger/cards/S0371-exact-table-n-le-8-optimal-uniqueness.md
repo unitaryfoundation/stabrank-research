@@ -6,7 +6,7 @@ title: exact chi(D^n_k) for n <= 8: all cells except (7,2), (8,2), (8,3), which 
 status: proved
 date: 2026-10-04
 round: attacks/dicke-program
-uses: [S0001, S0004, S0311, S0314, S0315, S0328, S0329]
+uses: [S0001, S0004, S0311, S0314, S0315, S0328, S0329, S0373]
 related: [S0035, S0034, S0349, S0346, S0347, S0326]
 proofs: [writeup/dicke-proxy/paper/main.tex, writeup/series/05_exact_values.tex, lean/status.json, attacks/dicke-program/pipelines/exact_certify.py, attacks/dicke-program/pipelines/results/exact_certificate.json]
 referees: []
@@ -36,3 +36,4 @@ Lean (2026-10-05): with `Dicke.W.Pairing.w_theorem` and `Dicke.W.Lower.dicke_lin
 
 - 2026-10-04 created as the replacement of [[S0327]] after the paper review of issue 1: the uniqueness clause now says optimal, as the paper proves; the values are unchanged.
 - 2026-10-05 `lean:` field added (partial); Lean pointers moved from `attacks/dicke-program/pipelines/lean/` to `lean/`, the modules' tracked home since 2026-10-05.
+- 2026-10-05 `uses` gains [[S0373]] (the slice lemma `lem:slice`, which this proof invokes; now machine-checked).

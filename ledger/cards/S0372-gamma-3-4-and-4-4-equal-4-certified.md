@@ -6,7 +6,7 @@ title: gamma(3,4) = gamma(4,4) = 4, by one exact slice-and-lift certificate at (
 status: proved
 date: 2026-10-04
 round: attacks/dicke-program
-uses: [S0001, S0004, S0301, S0316, S0317, S0318, S0321, S0326]
+uses: [S0001, S0004, S0301, S0316, S0317, S0318, S0321, S0326, S0373]
 related: [S0323, S0324, S0325, S0350]
 proofs: [writeup/dicke-proxy/paper/main.tex, writeup/series/06e_w_product_additive.tex, attacks/dicke-program/proofs/gamma_3b_data/exact_rank3_34.py, attacks/dicke-program/proofs/gamma_3b_data/results/exact_rank3_gg_2_3.json]
 referees: []
@@ -40,3 +40,4 @@ Not an input to this card: the complete list of $11{,}208$ optimal (four-term) d
 ## History
 
 - 2026-10-04 created as the replacement of [[S0322]] after the paper review of issue 1: one exact certificate of record at $(3,4)$, two confirming runs, and the $11{,}208$ list named as not an input.
+- 2026-10-05 `uses` gains [[S0373]] (the slice lemma `lem:slice`, which this proof invokes; now machine-checked).

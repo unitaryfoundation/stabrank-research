@@ -231,6 +231,7 @@ graph LR
   S0370["S0370 upper bounds at n = 9, 10: chi(D^9_k) ≤ 8, 8, 6 (k = 2, 3, 4) and chi(D^10_k) ≤ 11, 11, 13, 6 (k = 2..5), by exactly verified witnesses"]:::proved
   S0371["S0371 exact chi(D^n_k) for n ≤ 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}; D^5_2, D^6_2, D^7_3, D^8_4 have exactly one optimal decomposition [Lean partial]"]:::proved
   S0372["S0372 gamma(3,4) = gamma(4,4) = 4, by one exact slice-and-lift certificate at (3,4)"]:::proved
+  S0373["S0373 slice lemma: the two slices of a stabilizer state, their Pauli relation, the lifts, and the restriction of optimal decompositions [Lean]"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -1182,6 +1183,7 @@ graph LR
   S0321 --> S0325
   S0372 --> S0325
   S0326 --> S0325
+  S0373 --> S0325
   S0001 --> S0326
   S0004 --> S0326
   S0301 --> S0326
@@ -1198,6 +1200,7 @@ graph LR
   S0001 --> S0328
   S0004 --> S0328
   S0314 --> S0328
+  S0373 --> S0328
   S0371 -.-> S0328
   S0329 -.-> S0328
   S0347 -.-> S0328
@@ -1486,6 +1489,7 @@ graph LR
   S0315 --> S0371
   S0328 --> S0371
   S0329 --> S0371
+  S0373 --> S0371
   S0035 -.-> S0371
   S0034 -.-> S0371
   S0349 -.-> S0371
@@ -1500,10 +1504,16 @@ graph LR
   S0318 --> S0372
   S0321 --> S0372
   S0326 --> S0372
+  S0373 --> S0372
   S0323 -.-> S0372
   S0324 -.-> S0372
   S0325 -.-> S0372
   S0350 -.-> S0372
+  S0001 --> S0373
+  S0314 -.-> S0373
+  S0316 -.-> S0373
+  S0328 -.-> S0373
+  S0372 -.-> S0373
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
