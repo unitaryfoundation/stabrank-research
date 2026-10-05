@@ -159,7 +159,7 @@ graph LR
   S0241["S0241 anatomy of the deep web of a lattice-maximal basis (corrected S0107: relative test vector in item 5)"]:::proved
   S0242["S0242 mod-4 sieve span for n ≥ 5 (corrected range of S0109): twelve rays, L_V/L_S = (R/varpi^2)^2, exchange depth of every residue class exactly 2; at n = 4 class 0 is a line"]:::proved
   S0300["S0300 spanning number S(U), S(m); exponents c_T, c_sym, c_psi [Lean]"]:::refereed
-  S0301["S0301 layer constant c*_k, c* at k = 2, W product gamma(a,b), c**"]:::refereed
+  S0301["S0301 layer constant c*_k, c* at k = 2, W product gamma(a,b), c** [Lean]"]:::refereed
   S0302["S0302 exact transfer, sharp constant: chi(D^n_k) ≤ chi(T^(4(n - h(n)))) ≤ chi(T^(4n-4)) for all 0 ≤ k ≤ n [Lean]"]:::refereed
   S0303["S0303 a bound Omega(n^alpha) at any fixed Dicke layer gives chi(T^m) = Omega(m^alpha), no log loss"]:::proved
   S0304["S0304 c_T ≤ c_sym ≤ 4 c_T; chi(T^m) ≤ S(m) ≤ (m+1) chi(D^(2m)_m); middle layer exponential iff T^m is [Lean partial]"]:::proved
@@ -175,7 +175,7 @@ graph LR
   S0314["S0314 slice monotonicity: chi(D^n_k) ≥ max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1))) [Lean]"]:::refereed
   S0315["S0315 D^n_k is not a stabilizer state for n ≥ 3, 0 ‹ k ‹ n; chi(D^n_k) ≥ 2 [Lean]"]:::refereed
   S0316["S0316 Pauli symmetries of a target fix every term of every optimal decomposition up to sign [Lean partial]"]:::refereed
-  S0317["S0317 additive bound: chi(sum alpha |e_i1 + ... + e_ik›) ≥ sum ceil(m_j/2) - (k-1); gamma(a,b) ≥ ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W lower bound without a |0^m› term [Lean partial]"]:::refereed
+  S0317["S0317 additive bound: chi(sum alpha |e_i1 + ... + e_ik›) ≥ sum ceil(m_j/2) - (k-1); gamma(a,b) ≥ ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W lower bound without a |0^m› term [Lean]"]:::refereed
   S0318["S0318 gamma(1,b) = gamma(2,b) = ceil(b/2); ceil(max(a,b)/2) ≤ gamma(a,b) ≤ ceil(a/2) ceil(b/2); gamma(3,3) ≤ 3"]:::proved
   S0319["S0319 gamma(3k,3l) ≤ 2kl + gamma(k,l); gamma(3^j,3^j) ≤ (9^j + 3)/4; gamma(5,5) ≤ 7"]:::proved
   S0320["S0320 c**/4 ≤ c* ≤ c**/2; chi(D^n_2) ≥ gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) ≤ 2 chi(D^m_2) + gamma(m,m)"]:::proved

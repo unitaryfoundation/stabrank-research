@@ -5,13 +5,15 @@ and none on `sorryAx`. The modules are `Hypergraph` (edge indicators, the
 padding map, the tiling and packing inequalities), `Restrict` (coordinate
 restriction and slice monotonicity), `Product` (the join of two hypergraphs
 and the product inequality), `Tile16` (the sixteen-edge tile of rank three),
-and `Tile36` (the thirty-six-edge tile of rank three).
+`Tile36` (the thirty-six-edge tile of rank three), and `Records` (the
+`k = 4, 5, 6` records as joins of the tiles).
 -/
 import Dicke.Layer.Hypergraph
 import Dicke.Layer.Restrict
 import Dicke.Layer.Product
 import Dicke.Layer.Tile16
 import Dicke.Layer.Tile36
+import Dicke.Layer.Records
 
 namespace StabRank
 
@@ -60,5 +62,16 @@ namespace StabRank
 #print axioms tile36_sliceP_zero
 #print axioms three_le_tile36_stabRankP
 #print axioms tile36_stabRankP_eq_three
+
+-- Records
+#print axioms tile4Edges_card
+#print axioms tile4Edges_subset_layer
+#print axioms tile_4_stabRankP_le
+#print axioms tile5Edges_card
+#print axioms tile5Edges_subset_layer
+#print axioms tile_5_stabRankP_le
+#print axioms tile6Edges_card
+#print axioms tile6Edges_subset_layer
+#print axioms tile_6_stabRankP_le
 
 end StabRank

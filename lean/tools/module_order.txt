@@ -55,6 +55,7 @@ Dicke.Layer.Restrict
 Dicke.Layer.Product
 Dicke.Layer.Tile16
 Dicke.Layer.Tile36
+Dicke.Layer.Records
 Dicke.Layer.Audit
 Dicke.Slice.Basic
 Dicke.Slice.Pauli

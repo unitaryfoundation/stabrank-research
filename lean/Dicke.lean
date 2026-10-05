@@ -67,4 +67,5 @@ import Dicke.Layer.Restrict
 import Dicke.Layer.Product
 import Dicke.Layer.Tile16
 import Dicke.Layer.Tile36
+import Dicke.Layer.Records
 import Dicke.Layer.Audit

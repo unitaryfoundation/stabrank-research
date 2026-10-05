@@ -12,7 +12,7 @@ proofs: [writeup/series/06d_layer_constants.tex, writeup/series/06_second_layer.
 referees: []
 superseded_by:
 tags: [Dicke, layer-constant, upper-bound, tiling]
-lean: partial: Dicke.Layer.Tile16.tile16_stabRankP_eq_three, Dicke.Layer.Tile16.tile16Edges_card, Dicke.Layer.Tile36.tile36_stabRankP_eq_three, Dicke.Layer.Tile36.tile36Edges_card, Dicke.W.Pairing.w_theorem (the finite statements: the sixteen-edge tile K_6 plus a pendant edge has rank exactly 3 and the thirty-six-edge tile K^(3)_7 plus one edge through an eighth vertex has rank exactly 3, each by its explicit three-term decomposition checked by the kernel and a slice lower bound, and chi(W_n) = ceil(n/2); the passage to c*_k through the limit of S0309 and the products for k = 4, 5, 6 are not formalized)
+lean: partial: Dicke.Layer.Tile16.tile16_stabRankP_eq_three, Dicke.Layer.Tile16.tile16Edges_card, Dicke.Layer.Tile36.tile36_stabRankP_eq_three, Dicke.Layer.Tile36.tile36Edges_card, Dicke.Layer.Records.tile_4_stabRankP_le, Dicke.Layer.Records.tile4Edges_card, Dicke.Layer.Records.tile_5_stabRankP_le, Dicke.Layer.Records.tile5Edges_card, Dicke.Layer.Records.tile_6_stabRankP_le, Dicke.Layer.Records.tile6Edges_card, Dicke.W.Pairing.w_theorem (the finite statements behind every value: the sixteen-edge tile has rank exactly 3 and the thirty-six-edge tile rank exactly 3, each by its explicit three-term decomposition checked by the kernel and a slice lower bound; the k = 4, 5, 6 records tile16 * tile16, tile16 * tile36, tile16 * tile16 * tile16 are 4-, 5-, 6-uniform with 256, 576, 4096 edges and rank at most 9, 9, 27 by the product inequality; and chi(W_n) = ceil(n/2); the passage to c*_k through the limit of S0309 is not formalized)
 statement_sha: d056495936e893b9
 ---
 
@@ -32,3 +32,4 @@ Note 6d, Theorem 3, and Note 6, Theorem 2. $c^*_1=1/2$ is the $W$ theorem ([[S00
 
 - 2026-10-02 card created from Notes 6 and 6d of the Dicke series.
 - 2026-10-05 `lean:` field added (partial): the two tiles as witnesses, `lean/Dicke/Layer/Tile16.lean` and `lean/Dicke/Layer/Tile36.lean` (rank exactly 3 each, edge counts 16 and 36, axioms audited in `lean/Dicke/Layer/Audit.lean`).
+- 2026-10-05 `lean:` field extended: the k = 4, 5, 6 records as joins of the tiles, `lean/Dicke/Layer/Records.lean` (edge counts and rank bounds, through the product inequality of `lean/Dicke/Layer/Product.lean`).

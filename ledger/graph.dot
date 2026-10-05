@@ -153,7 +153,7 @@ digraph ledger {
   S0241 [label="S0241\nanatomy of the deep web of a lattice-maximal basis (corrected S0107: relative test vector in item 5)", fillcolor="#bcd8f5", color="#1565c0"];
   S0242 [label="S0242\nmod-4 sieve span for n >= 5 (corrected range of S0109): twelve rays, L_V/L_S = (R/varpi^2)^2, exchange depth of every residue class exactly 2; at n = 4 class 0 is a line", fillcolor="#bcd8f5", color="#1565c0"];
   S0300 [label="S0300\nspanning number S(U), S(m); exponents c_T, c_sym, c_psi [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
-  S0301 [label="S0301\nlayer constant c*_k, c* at k = 2, W product gamma(a,b), c**", fillcolor="#b7e4b7", color="#2e7d32"];
+  S0301 [label="S0301\nlayer constant c*_k, c* at k = 2, W product gamma(a,b), c** [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
   S0302 [label="S0302\nexact transfer, sharp constant: chi(D^n_k) <= chi(T^(4(n - h(n)))) <= chi(T^(4n-4)) for all 0 <= k <= n [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
   S0303 [label="S0303\na bound Omega(n^alpha) at any fixed Dicke layer gives chi(T^m) = Omega(m^alpha), no log loss", fillcolor="#bcd8f5", color="#1565c0"];
   S0304 [label="S0304\nc_T <= c_sym <= 4 c_T; chi(T^m) <= S(m) <= (m+1) chi(D^(2m)_m); middle layer exponential iff T^m is [Lean partial]", fillcolor="#bcd8f5", color="#1565c0", peripheries=2];
@@ -169,7 +169,7 @@ digraph ledger {
   S0314 [label="S0314\nslice monotonicity: chi(D^n_k) >= max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1))) [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
   S0315 [label="S0315\nD^n_k is not a stabilizer state for n >= 3, 0 < k < n; chi(D^n_k) >= 2 [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
   S0316 [label="S0316\nPauli symmetries of a target fix every term of every optimal decomposition up to sign [Lean partial]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
-  S0317 [label="S0317\nadditive bound: chi(sum alpha |e_i1 + ... + e_ik>) >= sum ceil(m_j/2) - (k-1); gamma(a,b) >= ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W lower bound without a |0^m> term [Lean partial]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
+  S0317 [label="S0317\nadditive bound: chi(sum alpha |e_i1 + ... + e_ik>) >= sum ceil(m_j/2) - (k-1); gamma(a,b) >= ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W lower bound without a |0^m> term [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
   S0318 [label="S0318\ngamma(1,b) = gamma(2,b) = ceil(b/2); ceil(max(a,b)/2) <= gamma(a,b) <= ceil(a/2) ceil(b/2); gamma(3,3) <= 3", fillcolor="#bcd8f5", color="#1565c0"];
   S0319 [label="S0319\ngamma(3k,3l) <= 2kl + gamma(k,l); gamma(3^j,3^j) <= (9^j + 3)/4; gamma(5,5) <= 7", fillcolor="#bcd8f5", color="#1565c0"];
   S0320 [label="S0320\nc**/4 <= c* <= c**/2; chi(D^n_2) >= gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) <= 2 chi(D^m_2) + gamma(m,m)", fillcolor="#bcd8f5", color="#1565c0"];
