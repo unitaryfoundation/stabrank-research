@@ -1318,39 +1318,18 @@ throughout: stabilizer states as phased indicators of affine flats, the
 stabilizer rank, Dicke states and the symmetric subspace, the spanning
 number, projection monotonicity, and the exponents $c_T$ and $\csym$.
 
-Statements marked machine-checked are theorems verified by a proof
-assistant (Lean 4 with Mathlib), in the library
-of~\cite{labib2026stabilizer, stabrank-software}, against the canonical-form definition of
-a stabilizer state below; exact computations are finite enumerations in
-integer arithmetic with a stored record. The machine-checked statements
-are the following.
-\begin{enumerate}
-\item The explicit witnesses of Table~\ref{tab:values} and
-    Proposition~\ref{cor:pascal}.
-\item The first inequality of Theorem~\ref{thm:transfer} for every $n$
-    and every $k \leq n$, with the exact count $n - h(n)$: the step
-    lemmas (rank monotonicity under the gates and projectors the circuit
-    uses, the injection identity, garbage erasure, and the four-$T$
-    Toffoli gadget), the carry-save circuit on a register of $3n$ wires
-    with its level invariant, and the assembled circuit theorem.
-\item The converse inequality
-    \begin{equation*}
-        \chi(T^{\otimes (2k+1)}) \leq 2 \chi(\psi^{\otimes 6k})
-    \end{equation*}
-    for every $k \geq 0$ and every single-qubit vector $\psi = a\ket{0}
-    + b\ket{1}$ with $ab(a^4 - b^4) \neq 0$, which is the condition
-    that $\psi$ is not a stabilizer state; it is proved in
-    Appendix~\ref{app:transfer}, where the single-qubit lower bound of
-    Theorem~\ref{thm:universal} is derived from it. The formalization
-    covers the six-copy concentration map with symbolic amplitudes, one
-    catalytic round, and the induction over rounds.
-\end{enumerate}
-That formalization uses the specific gates of the circuits rather than
-the Clifford group, with the magic state in the form $\ket{0} + \omega
-\ket{1}$ shown to have the same rank as the $H$-type form used elsewhere
-in the library. The exponent statements ($c_T \leq 3 c_\psi$ and the
-two-sided bound) and the equivalence of $ab(a^4 - b^4) \neq 0$ with
-$\psi$ being a non-stabilizer state are prose only.
+Statements marked machine-checked are verified in Lean 4 with Mathlib,
+in the library of~\cite{labib2026stabilizer, stabrank-software},
+against the canonical-form definition of a stabilizer state below: the
+explicit witnesses of Table~\ref{tab:values} and
+Proposition~\ref{cor:pascal}, the first inequality of
+Theorem~\ref{thm:transfer} with its count $n - h(n)$, and the converse
+inequality $\chi(T^{\otimes (2k+1)}) \leq 2 \chi(\psi^{\otimes 6k})$ for
+every $k \geq 0$ and every non-stabilizer single-qubit $\psi$, from
+which the single-qubit lower bound of Theorem~\ref{thm:universal}
+follows in Appendix~\ref{app:transfer}. The exponent statements are
+prose only. Exact computations are finite enumerations in integer
+arithmetic with a stored record.
 
 \subsection{Stabilizer states}
 
