@@ -1,0 +1,290 @@
+{
+ "batch": {
+  "index": 252,
+  "stage": "B",
+  "item_ids": [
+   626188,
+   626377,
+   626566,
+   626755,
+   626944,
+   627133,
+   627322,
+   627511,
+   627700,
+   627889,
+   628078,
+   628267,
+   628456,
+   628645,
+   628834,
+   629023,
+   629212,
+   629401,
+   629590,
+   629779,
+   629968,
+   630157,
+   630346,
+   630535,
+   630724,
+   630913,
+   631102,
+   631291,
+   631480,
+   631669,
+   631858,
+   632047,
+   632236,
+   632425,
+   632614,
+   632803,
+   632992,
+   633181,
+   633370,
+   633559,
+   633748,
+   633937,
+   634126,
+   634315,
+   634504,
+   634693,
+   634882,
+   635071,
+   635260,
+   635449,
+   635638,
+   635827,
+   636016,
+   636205,
+   636394,
+   636583,
+   636772,
+   636961,
+   637150,
+   637339,
+   637528,
+   637717,
+   637906,
+   638095,
+   638284,
+   638473,
+   638662,
+   638851,
+   639040,
+   639229,
+   639418,
+   639607,
+   639796,
+   639985
+  ],
+  "n_items": 74
+ },
+ "which": "D72",
+ "target": "D(7,2)",
+ "n1": 3,
+ "rank": 4,
+ "N": 36720,
+ "matcher": "hidden",
+ "bc_matcher": "hidden",
+ "first_cap_s": 36000.0,
+ "second_cap_s": 0.0,
+ "matcher_used": {
+  "hidden": 74
+ },
+ "partition_sha256": "cb0d3a6a08640ac6364fe624788036630b67bedaad04e5769d850466ae007e99",
+ "degenerate_sha256": "356b835ac3f3b9ce2a09dd1c3ca04b0b7c9c65fb79b7b52b35e7ed0238e15b97",
+ "covers": 74,
+ "matched": 74,
+ "refused": 0,
+ "solution_hist": {
+  "0": 53,
+  "60,120": 1,
+  "36,0": 1,
+  "40,0": 4,
+  "32,0": 3,
+  "12,0": 1,
+  "43,172": 5,
+  "67,268": 1,
+  "9,9": 1,
+  "235,470": 1,
+  "85,340": 1,
+  "4,0": 1,
+  "23,0": 1
+ },
+ "hits": [],
+ "hit_count": 0,
+ "decompositions": 0,
+ "undecided": [],
+ "fallbacks": [],
+ "deterministic_sha256": "725467846454956fca77cc39fc57f3d36a39992a9a5476b2db7943e2870c838f",
+ "wall_s": 144.54676628112793,
+ "cpu_s": 146.08,
+ "started": "2026-10-05T05:32:28+00:00",
+ "ended": "2026-10-05T05:34:53+00:00",
+ "hostname": "nid006621",
+ "git_commit": null,
+ "cover_cap_s": 36000.0,
+ "kernel_version": "Linux 6.4.0-150600.23.125_15.0.29-cray_shasta_c",
+ "machine": "x86_64",
+ "python": "3.13.15",
+ "numpy": "2.5.3",
+ "hit_numerics": [],
+ "overrides": {
+  "file": "research/private_dicke/data/overrides_D72_rerun.json",
+  "entries": [
+   {
+    "cover": [
+     167,
+     167,
+     1285
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     167,
+     167,
+     21746
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     167,
+     1285,
+     1285
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     167,
+     21746,
+     21746
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     1285,
+     1285,
+     21746
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 14400
+   },
+   {
+    "cover": [
+     1285,
+     21746,
+     21746
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 14400
+   },
+   {
+    "cover": [
+     3744,
+     3744,
+     10472
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     3744,
+     10472,
+     10472
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     3745,
+     3745,
+     10503
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     3745,
+     10503,
+     10503
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     3808,
+     3808,
+     10469
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   },
+   {
+    "cover": [
+     3808,
+     10469,
+     10469
+    ],
+    "hidden": 1,
+    "matcher": "hidden",
+    "cover_cap": 36000,
+    "first_cap": 36000,
+    "second_cap": 0,
+    "note": "H3 (a,a,b) base: the hidden matcher alone with a long cap (referee S0328 item F2); the two-pass matcher is not used"
+   }
+  ],
+  "applied": []
+ },
+ "sha256": "809dc6da4954755b674e991ca3a73e55d4a89f17232b657c61b7b35bbdbb8ff5"
+}

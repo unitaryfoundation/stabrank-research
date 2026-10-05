@@ -495,5 +495,30 @@ job sd-d72-rank4rerun on Perlmutter (resubmitted 2026-10-04 19:05 UTC
 after the exact mode replaced the job of 17:20 UTC, which had not
 started), then aggregate.py with three seeded re-runs.
 
-RESULTS PENDING: hits, undecided items, the comparison with the pod
-records batch by batch (decision content), node-hours.
+Results (jobs 59329297, 1 h 34 min, and 59366694 for batch 326 and the
+aggregate, 1 h 04 min; 2.64 node-hours; 56.1 CPU-hours over the items).
+429 batches, 655,139 items (A 626,041, B 14,109, C 11,653, H3 3,330, H2
+6), every item decided by the hidden matcher alone in its exact mode: 0
+hits, 0 undecided, 0 refused. The first pass left one item undecided
+(batch 326, the deadness disagreement above); batch 326 was re-decided
+with the modular test deciding, 197 items, 0 hits. `aggregate.py D72
+--results-dir results/D72_rerun --recheck 3 --recheck-seed 20261004`:
+AGGREGATE PASSED; the partition's hash and completeness, the census file
+hash, the degenerate lists re-enumerated, every record's two hashes,
+every undecided list empty; the three seeded re-runs (batches 20, 181,
+186) match their stored content hashes (e15f984ad66c8e14,
+3677e5af9f02a08b, 39651fc107f87ea8); digest over the 429 content hashes
+579889ee22c23b78, over the 429 file hashes ceea982604f849b5. Per-stage
+CPU-hours from the aggregate: B 7.1 (1.8 s per item), C 20.3 (6.3 s),
+H3 15.2 (16.4 s), H2 2.7 (1,618 s), A the rest. Against the pod run:
+the same item set (the pod's 655,139 items by stage), 0 hits there and
+here; the pod records name no items, so the comparison is per stage and
+on the certificate, not item by item. Records
+`results/D72_rerun/batch_*.json` (9.9 MB, committed), logs
+`results/D72_rerun_logs/` (the two job logs and both aggregate logs),
+partition `data/partition_D72.json` (cb0d3a6a08640ac6), census
+`data/census_D72_4_0_355.json`. Together with sections 1 to 8 (the
+canceling hidden pairs, decided separately by the orbit search) this is
+the certificate of chi(D(7,2)) >= 5 that Appendix G of the paper
+describes; items F1, F2, and F7 of referee report S0328 are closed by
+it.

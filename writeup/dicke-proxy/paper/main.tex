@@ -4359,10 +4359,6 @@ The vector $\delta_{7,2} = \sum_{\abs{x} = 2} \ket{x}$ on seven qubits,
 the unnormalized Dicke state $\dk{7}{2}$, has no decomposition with
 four terms.
 \end{theorem}
-\todo{certificate: the whole exclusion is being re-run with the exact
-decisions described in part (5) from the regenerated census on
-Perlmutter (2026-10-04); the records \texttt{results/D72\_rerun} are not
-yet committed; remove this note when they are.}
 
 \begin{proof}
 Suppose that $\delta_{7,2} = \sum_{j \leq 4} c_j s_j$ with stabilizer
@@ -4588,7 +4584,9 @@ five classes exactly once, re-enumerates the lists of classes B, C, H3,
 and H2 and compares them with the stored ones, verifies the stored
 digests and counts of every batch record, and re-runs three batches
 drawn by a fixed seed, which agree with the stored records. The records
-are in \texttt{results/D72\_rerun} and, for the canceling hidden pairs,
+are in \texttt{results/D72\_rerun} (the $429$ batch records, with the
+digest 579889ee22c23b78 over their content hashes, and the aggregate
+log) and, for the canceling hidden pairs,
 \texttt{results/D72\_h2\_recheck} in the pipeline directory of the
 project repository. This excludes every decomposition with four terms.
 \end{proof}
