@@ -12,6 +12,7 @@ proofs: []
 referees: []
 superseded_by:
 tags: [definition, Dicke, W-state, layer-constant]
+lean: defined: Dicke.Sym.Gamma.gamma
 statement_sha: 6ef2e5c17fb2099c
 ---
 
@@ -30,3 +31,4 @@ Conventions of Notes 6, 6b, and 6d of the Dicke series. [[S0309]] shows that the
 ## History
 
 - 2026-10-02 card created from the Dicke series (Notes 6, 6b, 6d).
+- 2026-10-05 `lean:` field added: `gamma a b` is `Dicke.Sym.Gamma.gamma`, the stabilizer rank of `tensorP 2 (wVec a) (wVec b)`.
