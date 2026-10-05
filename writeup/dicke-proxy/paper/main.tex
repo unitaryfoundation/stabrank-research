@@ -764,7 +764,7 @@ Corollary~\ref{cor:middle} is proved in Appendix~\ref{app:spanning}.
 \begin{lemma}
 \label{lem:small}
 The spanning number $\spn{m}$ of $\Sym_m$, the least number of stabilizer
-states whose span contains $\Sym_m$, is $m + 1$ for $1 \leq m \leq 4$.
+states whose span contains $\Sym_m$, is $m + 1$ for $1 \leq m \leq 5$.
 \end{lemma}
 
 Lemma~\ref{lem:small} is proved in Appendix~\ref{app:spanning}.
@@ -894,7 +894,10 @@ $\delta_{5,5}$ are
 This is $\phi_z^{\otimes 5} = \sum_j z^j \delta_{5,j}$.
 
 The identity was also checked coefficient by coefficient over
-$\mathbb{Q}[z]$ on all $32$ amplitudes.
+$\mathbb{Q}[z]$ on all $32$ amplitudes. The basis property,
+Equation~\eqref{eq:fiveblock}, and the fact that each $A_p J_p$ maps
+stabilizer states to stabilizer states are machine-checked
+(Appendix~\ref{app:conventions}). Equation~\eqref{eq:omegas} is not.
 \end{proof}
 
 The lifting theorem applies the five-block identity to $a$ qubits at
@@ -973,7 +976,9 @@ in turn to the first $a$ qubits, each application keeping a nonzero
 scalar multiple of a stabilizer state by Lemma~\ref{lem:fiveblock}.
 Taking $r = \spn{a + q}$ gives Equation~\eqref{eq:lift}; the last form is
 the substitution $m = 5a + q$, in which $q = m - 5a \geq 0$ and $a + q =
-m - 4a$.
+m - 4a$. Equation~\eqref{eq:lift} and the one-block case of the span
+statement, with the lifted vectors stabilizer states, are machine-checked
+(Appendix~\ref{app:conventions}).
 \end{proof}
 
 \subsection{Consequences for the exponent}
@@ -1877,18 +1882,47 @@ stabilizer rank, Dicke states and the symmetric subspace, the spanning
 number, projection monotonicity, and the exponents $c_T$ and $\csym$.
 
 Statements marked machine-checked are verified in Lean 4 with Mathlib,
-in the library of~\cite{labib2026stabilizer, stabrank-software},
-against the canonical-form definition of a stabilizer state below: the
-explicit witnesses of Table~\ref{tab:values} and
-Proposition~\ref{cor:pascal}, the first inequality of
-Theorem~\ref{thm:transfer} with its count $n - h(n)$, and the converse
-inequality $\chi(T^{\otimes (2k+1)}) \leq 2 \chi(\psi^{\otimes 6k})$ for
-every $k \geq 0$ and every non-stabilizer single-qubit $\psi$, from
-which the single-qubit lower bound of Theorem~\ref{thm:universal}
-follows in Appendix~\ref{app:transfer}, and Theorem~\ref{thm:W} with
-Corollary~\ref{thm:linear}, including the weighted form. The exponent
-statements and the other lower bounds are prose only. Exact computations are finite enumerations in integer
-arithmetic with a stored record.
+in the library of~\cite{labib2026stabilizer, stabrank-software}, against
+the canonical-form definition of a stabilizer state below. For the
+transfer, the checked statements are the explicit witnesses of
+Table~\ref{tab:values} and Proposition~\ref{cor:pascal}, the first
+inequality of Theorem~\ref{thm:transfer} with its count $n - h(n)$, the
+upper bound of Theorem~\ref{thm:universal}, Equation~\eqref{eq:upper-d},
+for every $d$ (items 2 and 3 of Theorem~\ref{thm:upper-d} with
+Lemma~\ref{lem:parity}, the formal object being the blockwise tensor
+power on $md$ qubits), and the converse inequality $\chi(T^{\otimes
+(2k+1)}) \leq 2 \chi(\psi^{\otimes 6k})$ for every $k \geq 0$ and every
+non-stabilizer single-qubit $\psi$, from which the single-qubit case of
+the lower bound of Theorem~\ref{thm:universal} follows in
+Appendix~\ref{app:transfer}. For the spanning number, they are
+Theorem~\ref{thm:spanning} in both directions,
+Proposition~\ref{prop:submult}, Corollary~\ref{cor:middle},
+Lemma~\ref{lem:small}, Lemma~\ref{lem:fiveblock}, Theorem~\ref{thm:lift},
+and Corollary~\ref{cor:finite} in the integer form $\spn{4a + q} \leq
+3^a \spn{q}$ for $q \geq 1$ and in the real form, with the value $\spn{5}
+= 6$ and the bounds $\spn{n} \leq 9, 12, 15, 18, 27, 36, 45, 54, 81$ for
+$n = 6, \dots, 14$. For the layers, they are Lemma~\ref{lem:slice} in
+all its items, Theorem~\ref{thm:W} with Corollary~\ref{thm:linear}
+including the weighted form, Lemma~\ref{lem:symmetry} and item 1 of
+Theorem~\ref{thm:wproduct}, together with the consequence that every
+term of an optimal decomposition of $\dk{n}{k}$ vanishes off the strings
+of weight congruent to $k$ modulo $2$, the finite part of
+Theorem~\ref{thm:layerconst}, namely the tiling inequality $\chi(\dk{n}{k})
+\leq b\, \chi(\hyp) + \abs{R}$ when the weight-$k$ layer is the disjoint
+union of $b$ copies of a hypergraph $\hyp$ and a set $R$ of uncovered
+edges, the product inequality $\chi(\hyp_1 * \hyp_2) \leq \chi(\hyp_1)\,
+\chi(\hyp_2)$ for the join $\hyp_1 * \hyp_2$ of two hypergraphs on
+disjoint vertex sets, whose edges are the unions of an edge of each, and
+the equality $\chi(\hyp') = \chi(\hyp)$ for a copy $\hyp'$ of $\hyp$ on
+another set of coordinates, the tiles of Proposition~\ref{prop:records}
+with their edge counts and ranks, and the two inequalities of
+Proposition~\ref{prop:bipartite}, the first for the partition into the
+first $a$ and the last $b$ coordinates. The exponent and limit
+statements, the reduction of Theorem~\ref{thm:universal} from $d$ qubits
+to one and its lower bound beyond the single-qubit case,
+Theorem~\ref{thm:equivalence}, and the exclusion and uniqueness
+computations are prose only. Exact computations are finite enumerations
+in integer arithmetic with a stored record.
 
 \subsection{Stabilizer states}
 
@@ -2736,7 +2770,8 @@ If $p_U(\mu) = p_U(\mu')$ for every nonempty $U$, then $\sum_y (\mu_y -
 \mu'_y) f(y) = 0$ for $f = 1$, since both $\mu$ and $\mu'$ sum to $m$,
 and for every $f = \pi_U$, hence for every $f$, in particular for the
 point mass at each letter; so $\mu = \mu'$. Equation~\eqref{eq:Lmu}
-restates the injectivity.
+restates the injectivity. The injectivity is machine-checked
+(Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:upper-d}, items 2 and 3]
@@ -2792,7 +2827,10 @@ dividing by $m$,
     \leq \frac{(q-1) \log_2(m+1)}{m}
     + 4(q-1)\, \frac{\log_2 \chi(T^{\otimes 4(q-1)m})}{4(q-1)m},
 \end{equation*}
-whose right side tends to $4(q - 1)\, c_T$.
+whose right side tends to $4(q - 1)\, c_T$. Item 2 and the first
+inequality of Equation~\eqref{eq:upper-d-full} are machine-checked for
+every $d$, the formal object being the blockwise tensor power
+$\psi^{\otimes m}$ on $md$ qubits (Appendix~\ref{app:conventions}).
 \end{proof}
 
 Let $\Paulis_n = \{\I, X, Y, Z\}^{\otimes n}$ be the $4^n$ Hermitian
@@ -2960,7 +2998,8 @@ Proposition~\ref{prop:cpsi} gives
 \end{equation*}
 Taking logarithms, dividing by $m$, and passing to the limit gives $c_v
 \geq c_T/3$. For $d = 1$ the map $\Pi$ is the identity, which gives the
-single-qubit forms.
+single-qubit forms. The upper bound is machine-checked for every $d$, the
+lower bound for $d = 1$ (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Proposition~\ref{prop:ccz}]
@@ -3159,7 +3198,8 @@ is a finite union of proper subspaces of $U$, and a vector space over
 an infinite field is not a finite union of proper subspaces. Any $\psi
 \in U$ outside that union has $\chi(\psi) > r$. Taking $r = \chi(U) - 1$
 gives $\max_{\psi \in U} \chi(\psi) \geq \chi(U)$ and shows that the
-maximum is attained off a finite union of proper subspaces.
+maximum is attained off a finite union of proper subspaces. Both
+directions are machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Proposition~\ref{prop:submult}]
@@ -3175,7 +3215,8 @@ t_j)$, a family of $\spn{a} \spn{b}$ stabilizer states.
 This submultiplicativity makes $m \mapsto \log_2 \spn{m}$ subadditive,
 and Fekete's lemma (as in
 the proof of Proposition~\ref{prop:cpsi}) gives the limit and its
-identification with the infimum.
+identification with the infimum. The inequality $\spn{a + b} \leq \spn{a}
+\spn{b}$ is machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:middle}]
@@ -3191,7 +3232,8 @@ gives
 \begin{equation*}
     \spn{m} \leq \sum_k \chi(\dk{m}{k}),
 \end{equation*}
-and each summand is at most $\chi(\dk{2m}{m})$.
+and each summand is at most $\chi(\dk{2m}{m})$. The corollary is
+machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Lemma~\ref{lem:small}]
@@ -3200,9 +3242,11 @@ The lower bound is $\dim \Sym_m = m + 1$. For $z \in \{0, 1, i, -1,
 $\phi_z^{\otimes m} = \sum_k z^k \delta_{m,k}$ is a stabilizer state
 with coordinates $(1, z, \dots, z^m)$ in the Dicke basis of $\Sym_m$;
 for $m \leq 4$ any $m + 1$ of these five vectors are linearly
-independent by the Vandermonde determinant and span $\Sym_m$. The
-equality $\spn{m} = m + 1$ holds for all $m \leq 5$
-by~\cite{bravyi2019simulation}.
+independent by the Vandermonde determinant and span $\Sym_m$. For $m =
+5$, Equation~\eqref{eq:lift} with $a = 1$ and $q = 0$ gives $\spn{5} \leq
+3 \spn{1} = 6$, and the lower bound is again the dimension. The value
+$\spn{5} = 6$ is also in~\cite{bravyi2019simulation}. The lemma is
+machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:finite}]
@@ -3211,7 +3255,11 @@ By Lemma~\ref{lem:small}, the values $\spn{1}, \spn{2}, \spn{3}, \spn{4} = 2, 3,
 3.039\ldots$, $4$, and $4 \times 3^{1/4} = 5.264\ldots$, and
 Equation~\eqref{eq:lift} with $a = 1$ and $q = n - 1$ gives $\spn{n + 4} \leq 3
 \spn{n}$ for every $n \geq 1$; induction on $n$ in steps of four gives $\spn{n}
-\leq 4 \times 3^{(n-3)/4}$ for all $n \geq 1$.
+\leq 4 \times 3^{(n-3)/4}$ for all $n \geq 1$. The corollary is
+machine-checked, in the integer form $\spn{4a + q} \leq 3^a \spn{q}$ for
+$q \geq 1$ and in the real form, with $\spn{5} = 6$ and $\spn{n} \leq 9,
+12, 15, 18, 27, 36, 45, 54, 81$ for $n = 6, \dots, 14$
+(Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:csym}]
@@ -3318,7 +3366,11 @@ so $\chi(\hyp_1 * \hyp_2) \leq \chi(\hyp_1)\, \chi(\hyp_2)$ by the
 product bound in
 Equation~\eqref{eq:subadd}, and taking infima in
 Equation~\eqref{eq:layerconst} gives $c^{*}_{k_1 + k_2} \leq c^{*}_{k_1}
-c^{*}_{k_2}$.
+c^{*}_{k_2}$. The product inequality for hypergraph ranks, the tiling
+inequality $\chi(\dk{n}{k}) \leq b\, \chi(\hyp) + \abs{R}$ of the proof
+of the limit for a set $R$ of uncovered edges, and the invariance of the
+rank under placing a copy of $\hyp$ on another vertex set are
+machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Proposition~\ref{prop:records}]
@@ -3357,6 +3409,10 @@ product inequality,
     \qquad
     c^{*}_6 \leq (c^{*}_2)^3.
 \end{equation*}
+The two tiles, with their edge counts $16$ and $36$ and ranks exactly
+$3$, and the three joins for $k = 4, 5, 6$, with $256$, $576$, and $4096$
+edges and ranks at most $9$, $9$, and $27$, are machine-checked
+(Appendix~\ref{app:conventions}).
 \end{proof}
 
 \section{Proofs for Section~\ref{sec:exact}: exact values}
@@ -3555,7 +3611,9 @@ shown such a decomposition is a lift of an optimal decomposition of $a$,
 and by item 3 every choice of $\mu_j$ and $P_j$ with $\sum_j c_j \mu_j
 P_j u_j = b$ defines stabilizer states $s_j = \ket{0} \otimes u_j +
 \ket{1} \otimes \mu_j P_j u_j$ with $\sum_j c_j s_j = t$. The last
-sentence follows by applying $X \otimes \I$.
+sentence follows by applying $X \otimes \I$. The lemma is machine-checked
+in all its items, with the slices exchanged
+(Appendix~\ref{app:conventions}).
 \end{proof}
 
 The lemma turns the question whether $\chi(t) = \chi(a)$ into a finite
@@ -3805,7 +3863,8 @@ remaining coordinates, of rank $3$ by Theorem~\ref{thm:W}, and
 restrictions do not increase $\chi$ (Lemma~\ref{lem:projections}). The
 bound in Equation~\eqref{eq:cstar-bound} is Equation~\eqref{eq:tiling}.
 Equation~\eqref{eq:tile16} has also been checked term by term in exact
-arithmetic.
+arithmetic. The value $\chi(G) = 3$ and the edge count are
+machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Proposition~\ref{prop:bipartite}]
@@ -3830,7 +3889,9 @@ the two sets, so
     \delta_{2m,2} = \delta_{m,2} \otimes \ket{0^m} + \ket{0^m} \otimes
     \delta_{m,2} + \delta_{m,1} \otimes \delta_{m,1},
 \end{equation*}
-and subadditivity gives the bound.
+and subadditivity gives the bound. Both inequalities are machine-checked,
+the first for the partition into the first $a$ and the last $b$
+coordinates (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:sandwich}]
@@ -4018,7 +4079,8 @@ annihilates $s_1$, and $\Pi^{-\eta}_Q \phi = \sum_{j \geq 2} c_j
 Equation~\eqref{eq:free}. So every element of $\mathcal{L}_{s_1}$
 commutes with $P$; since a Lagrangian is its own commutant among Pauli
 operators modulo phase (Appendix~\ref{app:conventions}), $P \in
-\mathcal{L}_{s_1}$, and $Ps_1 = \pm s_1$ because $P$ is Hermitian.
+\mathcal{L}_{s_1}$, and $Ps_1 = \pm s_1$ because $P$ is Hermitian. The
+lemma is machine-checked (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:wproduct}, item 1]
@@ -4089,7 +4151,8 @@ $\zeta = 0$; for $\zeta \neq 0$, the odd-parity projector
 $\Pi^{-}_{Z^{\otimes m}}$ of Lemma~\ref{lem:oddhyper} maps $\zeta
 \ket{0^m} + \sum_i \alpha_i \ket{e_i}$ to $\sum_i \alpha_i \ket{e_i}$
 without increasing $\chi$ (Lemma~\ref{lem:projections}), so the bound
-$\ceil{m/2}$ holds for every $\zeta$.
+$\ceil{m/2}$ holds for every $\zeta$. Item 1 is machine-checked for every
+number of blocks (Appendix~\ref{app:conventions}).
 \end{proof}
 
 \subsection{The value \texorpdfstring{$\gamma(3,4) = 4$}{gamma(3,4) = 4}}
