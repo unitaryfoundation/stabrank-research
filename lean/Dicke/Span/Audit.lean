@@ -6,6 +6,7 @@ import Dicke.Span.Spanning
 import Dicke.Span.Submult
 import Dicke.Span.Middle
 import Dicke.Span.Small
+import Dicke.Span.Generic
 
 namespace StabRank
 
@@ -24,5 +25,8 @@ namespace StabRank
 #print axioms stabRankP_magicT_le_stabRankSub_symSpace
 #print axioms middle_layer
 #print axioms stabRankSub_symSpace_small
+#print axioms stabLines_finite
+#print axioms isGreatest_stabRankSub
+#print axioms thm_spanning_generic
 
 end StabRank
