@@ -133,25 +133,34 @@ class ExactnessError(Exception):
     decision that must be exact; the item is recorded as undecided."""
 
 
+DISAGREEMENTS = {"deadness": 0, "complex_solve": 0}
+
+
 class ExactFamily(Family):
     """Family whose decisions are modular (exact) and whose complex part is
-    only computed, never used to reject (2026-10-04, review of Appendix G).
+    only computed, never used to decide (2026-10-04, review of Appendix G).
 
     restrict: the equations are imposed modulo 65521, then modulo
     2013265921; an exact solution over Z[i] is a solution modulo every
     prime, so a candidate is dropped only when it has no exact solution.
-    The complex subfamily is then solved for the coefficients; if the
-    complex solve fails although both modular ones passed, ExactnessError
-    is raised (the floating solve is the one that may be wrong).
+    The complex subfamily is then computed by least squares with the
+    kernel dimension of the modular family (the exact dimension: the
+    system's rank modulo 2013265921 equals its rank over Q(i), see
+    has_zero_coefficient), so the complex part can neither reject a
+    candidate nor change the family's dimension; a complex residual above
+    the tolerance is counted in DISAGREEMENTS["complex_solve"].
 
     has_zero_coefficient: a coefficient is dead when it vanishes on the
     whole family modulo 2013265921. The affine family modulo that prime is
-    the reduction of the exact family (its dimension equals the complex
-    one, checked in Family.__init__), its entries are ratios of minors of
-    the 16 x r integer matrix of the states with the 0/1 target, of modulus
-    at most 4^r <= 1024 by Hadamard's bound for r <= 5, so a nonzero entry
-    stays nonzero modulo the prime, and the modular test is exact. The
-    complex test is compared with it and a disagreement raises."""
+    the reduction of the exact family: its entries, and the pivots of the
+    elimination, are ratios of minors of the matrix of the slices (at
+    most 64 rows, entries in {0, +-1, +-i}, at most five columns), of
+    modulus at most 8^5 by Hadamard's bound, far below the prime, so no
+    pivot vanishes modulo the prime, the rank is the exact one, and a
+    nonzero entry stays nonzero. The complex test is compared and a
+    disagreement is counted in DISAGREEMENTS["deadness"] (the floating
+    family can drift on repeated states whose copies share an option; the
+    modular decision stands)."""
 
     def restrict(self, Ws, rhss):
         new = [None, None, None]
@@ -162,11 +171,17 @@ class ExactFamily(Family):
                 return None
             l0, N = sol
             new[fld] = ((d0 + _mm(K, l0[:, None], p)[:, 0]) % p, _mm(K, N, p))
+        kdim = new[1][1].shape[1]
         (d0, K), W, rhs = self.parts[2], Ws[2], rhss[2]
-        sol = _affine_solve_C(W @ K, rhs - W @ d0)
-        if sol is None:
-            raise ExactnessError("the complex restriction fails on a candidate that is consistent modulo both primes")
-        l0, N = sol
+        A, b = W @ K, rhs - W @ d0
+        if K.shape[1] == 0:
+            l0, N = np.zeros(0, dtype=complex), np.zeros((0, 0), dtype=complex)
+        else:
+            l0, *_ = np.linalg.lstsq(A, b, rcond=None)
+            if np.linalg.norm(A @ l0 - b) > 1e-7 * max(1.0, np.linalg.norm(b)):
+                DISAGREEMENTS["complex_solve"] += 1
+            _, _, vh = np.linalg.svd(A)
+            N = vh[K.shape[1] - kdim:].conj().T if kdim else np.zeros((K.shape[1], 0), dtype=complex)
         new[2] = (d0 + K @ l0, K @ N)
         return ExactFamily(new)
 
@@ -183,7 +198,7 @@ class ExactFamily(Family):
             dead[list(exempt)] = False
             deadC[list(exempt)] = False
         if np.any(dead != deadC):
-            raise ExactnessError("the complex and the modular deadness tests disagree")
+            DISAGREEMENTS["deadness"] += 1
         return bool(np.any(dead))
 
 
@@ -747,6 +762,7 @@ class HiddenMatcher:
                  "point_solutions": [], "candidates": 0, "zero_coefficient": 0, "births": 0,
                  "joint_groups": 0, "final_states": 0, "unborn_dropped": 0, "hits": 0, "seconds": 0.0}
         self.memo = {}
+        DISAGREEMENTS["deadness"] = DISAGREEMENTS["complex_solve"] = 0
         if fam is None:
             fam = self.initial_family(cover, hidden)
         if fam is None or fam.has_zero_coefficient(exempt=list(range(len(cover), len(cover) + hidden))):
@@ -789,6 +805,7 @@ class HiddenMatcher:
                 break
         hits = []
         stats["final_states"] = len(states)
+        stats["disagreements"] = dict(DISAGREEMENTS)
         for terms_, fam_, unborn_, born_at in states:
             if unborn_:
                 stats["unborn_dropped"] += 1

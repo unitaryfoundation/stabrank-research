@@ -4563,8 +4563,10 @@ points solved so far, a matrix with at most $64$ rows, entries in $\{0,
 every minor has modulus at most $8^4 = 4\,096$, far below the prime, and
 a nonzero entry stays nonzero modulo it while the reduction of the family
 modulo the prime is the family of the reduced system. The complex
-coefficients are computed alongside for the record; a floating-point
-result that disagrees with the modular one makes the item undecided.
+coefficients are computed alongside, with the dimension of the modular
+family, for the record and for the final check; they decide nothing on
+the way (on a few items with a repeated slice the floating family drifts
+from the modular one, and the modular one stands).
 
 A solution at all seven points is confirmed against $\delta_{7,2}$: the
 terms are independent, the target lies in their span, and the

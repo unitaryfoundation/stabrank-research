@@ -455,14 +455,24 @@ the second prime was consulted. hidden_match.py now has an exact mode
   canonicalized on all 16 coordinates; parallel classes are exact, and the
   two-functional hash that pairs them can only merge classes.
 - `ExactFamily.restrict`: the equations are imposed modulo 65,521 and
-  modulo 2,013,265,921 first; the complex solve only computes the
-  coefficients and raises ExactnessError (item undecided) if it fails
-  after both modular solves passed.
+  modulo 2,013,265,921 first; the complex part is then computed by least
+  squares with the kernel dimension of the modular family, so it can
+  neither reject a candidate nor change the dimension; a complex residual
+  above the tolerance is only counted (stats "disagreements").
 - `ExactFamily.has_zero_coefficient`: deadness modulo 2,013,265,921, exact
-  because the family's entries are ratios of minors of the slice matrix
-  (at most 64 rows, entries in {0, +-1, +-i}, at most four columns), of
-  modulus at most 8^4 = 4,096 by Hadamard's inequality; the complex test
-  is compared and a disagreement raises.
+  because the family's entries and the elimination's pivots are ratios of
+  minors of the slice matrix (at most 64 rows, entries in {0, +-1, +-i},
+  at most five columns), of modulus at most 8^5 by Hadamard's inequality,
+  so the modular rank is the exact rank and a nonzero entry stays nonzero;
+  the complex test is compared and a disagreement is counted. The first
+  exact mode raised on a disagreement, which left one item undecided in
+  the run of 05:27 UTC: the class-C item (848, 848, 1285, 21746), where
+  the modular family pins both copies of 848 to coefficient 0 (the branch
+  is the two-term cover, correctly dropped) while the floating family
+  carries a least-squares split (e, -e) of the copies; 3,972 branches of
+  that item disagree in this way, all on the copies' coefficients, and
+  the item decides with 0 hits (289, 18793, 0 point solutions, 54 s on
+  the laptop).
 
 Classes B and C run through the same matcher (no slice matcher, whose
 coefficient tests are floating), classes A and H3 without the two-pass
