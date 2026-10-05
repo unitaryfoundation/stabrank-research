@@ -23,9 +23,21 @@ source /global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/pr
 WORKERS=${WORKERS:-128}; RESUB=${RESUB:-0}; MAXRESUB=${MAXRESUB:-8}; FLAGS=${FLAGS:-}
 I=${PART%/*}; NP=${PART#*/}; LO=${RANGE%-*}; HI=${RANGE#*-}
 cd $PD
+# the slow set (RANK5_DESIGN 9.6, split of 2026-10-05): batches listed in data/batches5_slow.txt are skipped by the
+# chain (SKIPFILE, default that file when present) and run by their own job set (ONLYFILE); the chain's
+# resubmission limit is capped by the number in data/prod_maxresub when that file exists
+SKIPFILE=${SKIPFILE:-$PD/data/batches5_slow.txt}
+[ -s "$PD/data/prod_maxresub" ] && { m=$(cat $PD/data/prod_maxresub); [ "$MAXRESUB" -gt "$m" ] && MAXRESUB=$m; }
 mkdir -p $LOGS/batches results/D72_rank5
-echo "BATCHES_START $(date -u +%FT%TZ) job $SLURM_JOB_ID range $RANGE part $PART resub $RESUB node $(hostname) flags '$FLAGS'"
-todo() { for k in $(seq $LO $HI); do [ $((k % NP)) -eq $I ] || continue; [ -s results/D72_rank5/batch_$k.json ] || echo $k; done; }
+echo "BATCHES_START $(date -u +%FT%TZ) job $SLURM_JOB_ID range $RANGE part $PART resub $RESUB maxresub $MAXRESUB node $(hostname) flags '$FLAGS' only '${ONLYFILE:-}' skip '$SKIPFILE'"
+todo() {
+  if [ -n "${ONLYFILE:-}" ]; then
+    while read k; do [ $((k % NP)) -eq $I ] || continue; [ -s results/D72_rank5/batch_$k.json ] || echo $k; done < $ONLYFILE
+  else
+    for k in $(seq $LO $HI); do [ $((k % NP)) -eq $I ] || continue; [ -s results/D72_rank5/batch_$k.json ] || echo $k; done \
+      | { if [ -s "$SKIPFILE" ]; then grep -vxFf "$SKIPFILE"; else cat; fi; }
+  fi
+}
 todo > $LOGS/batches/todo_${LO}_${HI}_${I}_${NP}_$SLURM_JOB_ID.txt
 echo "BATCHES_TODO $(wc -l < $LOGS/batches/todo_${LO}_${HI}_${I}_${NP}_$SLURM_JOB_ID.txt)"
 timeout -k 120 40800 bash -c '
@@ -39,7 +51,7 @@ grep -l "DECOMPOSITION FOUND" $LOGS/batches/batch_*.log 2>/dev/null | head -3
 if [ "$LEFT" -gt 0 ]; then
   if [ "$RESUB" -lt "$MAXRESUB" ]; then
     echo "RESUBMIT range $RANGE part $PART resub $((RESUB + 1))"
-    sbatch -J "$SLURM_JOB_NAME" --export=ALL,RANGE="$RANGE",PART="$PART",WORKERS="$WORKERS",FLAGS="$FLAGS",RESUB=$((RESUB + 1)),MAXRESUB="$MAXRESUB" $PD/nersc/batches.sbatch
+    sbatch -J "$SLURM_JOB_NAME" --export=ALL,RANGE="$RANGE",PART="$PART",WORKERS="$WORKERS",FLAGS="$FLAGS",RESUB=$((RESUB + 1)),MAXRESUB="$MAXRESUB",ONLYFILE="${ONLYFILE:-}",SKIPFILE="$SKIPFILE" $PD/nersc/batches.sbatch
   else
     echo "RESUB_LIMIT reached"
   fi
