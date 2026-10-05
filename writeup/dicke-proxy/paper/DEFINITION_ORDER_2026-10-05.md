@@ -128,6 +128,9 @@ Total: 43 violations fixed.
 Renamed (later use renamed):
 
 - `S`: phase gate versus spanning number `S(m)`; gate is now `\Ph`.
+- Decision 2026-10-05: the phase gate keeps its letter `S` (`\Ph` expands
+  to `S`), and the spanning number is the stabilizer rank extended to
+  subspaces, `\chi(U)`, written `\chi(\Sym_m)` (macro `\spn{m}`).
 - `Theta`: asymptotic notation (Sections 1, 2.5, 3) versus the
   postselected map `Theta` of Appendix B; the notation is gone.
 - `V`: isometry of Section 2.2 versus a Clifford unitary in Appendix F;

@@ -78,6 +78,7 @@
 \newcommand{\Paulis}{\mathcal{P}}
 \newcommand{\hyp}{\mathcal{H}}
 \newcommand{\Ph}{S}
+\newcommand{\spn}[1]{\chi(\Sym_{#1})}
 
 \emergencystretch=1em
 
@@ -170,20 +171,20 @@ places the rank between $\ceil{a/2} + \ceil{b/2} - 1$ and $\ceil{a/2}
 
 The middle layer, the Dicke state $\dk{2m}{m}$ of $2m$ qubits and weight
 $m$, is at least as hard as the magic state (Section~\ref{sec:spanning}).
-With $S(m)$ the least number of stabilizer states whose span contains
-the symmetric subspace of $m$ qubits,
+With $\spn{m}$ the least number of stabilizer states whose span
+contains the symmetric subspace $\Sym_m$ of $m$ qubits,
 \begin{equation}
     \label{eq:middle-intro}
-    \chi(T^{\otimes m}) \leq S(m) \leq (m + 1)\, \chi(\dk{2m}{m}).
+    \chi(T^{\otimes m}) \leq \spn{m} \leq (m + 1)\, \chi(\dk{2m}{m}).
 \end{equation}
 The spanning number also bounds the rank of $n$ copies of any
 single-qubit state. Section~\ref{sec:spanning} proves, for all integers
 $a, q \geq 0$ with $a + q \geq 1$,
 \begin{equation}
     \label{eq:lift-intro}
-    S(5a + q) \leq 3^a S(a + q),
+    \spn{5a + q} \leq 3^a \spn{a + q},
 \end{equation}
-hence $S(n) \leq 4 \times 3^{(n-3)/4}$, which gives every such tensor
+hence $\spn{n} \leq 4 \times 3^{(n-3)/4}$, which gives every such tensor
 power a decomposition with fewer than $1.755 \times 2^{0.3963\, n}$
 terms. The exponent $\log_2(3)/4$ known for the magic
 state~\cite{qassim2021improved} therefore holds for every single-qubit
@@ -235,12 +236,12 @@ That $\dk{n}{k}$ is not a stabilizer state for $n \geq 3$ and $0 < k <
 n$ is noted for the $W$ state in~\cite{keeler2023bounding} and for every
 layer in~\cite{munizzi2023entropy}.
 
-The spanning number $S(m)$ is the generic stabilizer rank
+The spanning number $\spn{m}$ is the generic stabilizer rank
 of~\cite{lovitz2022new}, defined there as the maximum rank of a
 single-qubit tensor power and shown to be attained off a finite set. The
-value $S(m) = m + 1$ for $m \leq 5$ is due to~\cite{bravyi2019simulation},
+value $\spn{m} = m + 1$ for $m \leq 5$ is due to~\cite{bravyi2019simulation},
 by the stabilizer $3$-design property~\cite{kueng2015qubit,
-webb2016clifford, zhu2017multiqubit}, and $S(m) = O(2^{m/2})$
+webb2016clifford, zhu2017multiqubit}, and $\spn{m} = O(2^{m/2})$
 to~\cite{qassim2021improved, lovitz2022new}. The exponent $\log_2(3)/4$
 for the magic state is proved in~\cite{qassim2021improved} from a
 decomposition of a six-copy cat state into three stabilizer states that
@@ -311,7 +312,7 @@ Appendix~\ref{app:conventions} fixes conventions: stabilizer states
 as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
 (so that $\chi(\dk{n}{k}) = \chi(\delta_{n,k})$), the symmetric subspace
-$\Sym_n$ of permutation-invariant vectors, the spanning number $S(U)$
+$\Sym_n$ of permutation-invariant vectors, the spanning number $\chi(U)$
 of a subspace $U$, and the exponent
 $c_T = \lim_m m^{-1} \log_2 \chi(T^{\otimes m})$, whose existence
 is proved there by subadditivity.
@@ -338,13 +339,13 @@ states whose span contains $\psi$, and it is optimal if it has
 $\chi(\psi)$ elements. The exponent of the spanning number is
 \begin{equation}
     \label{eq:csym}
-    \csym = \lim_{m \to \infty} \frac{\log_2 S(m)}{m},
+    \csym = \lim_{m \to \infty} \frac{\log_2 \spn{m}}{m},
 \end{equation}
 and for a nonzero vector $\psi$ on any fixed number of qubits the
 exponent is $c_\psi = \lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$, with
 $c_T$ the case $\psi = T$. Both limits exist and equal the infimum of
 their sequences, by Fekete's lemma~\cite{fekete1923verteilung}, since
-$S(a + b) \leq S(a)\, S(b)$,
+$\spn{a + b} \leq \spn{a}\, \spn{b}$,
 proved in Appendix~\ref{app:spanning}, and $\chi(\psi^{\otimes (a +
 b)}) \leq \chi(\psi^{\otimes a})\, \chi(\psi^{\otimes b})$, proved in
 Appendix~\ref{app:conventions}. A state is a non-stabilizer state if it
@@ -396,24 +397,24 @@ case enters through the exponents alone.
 \label{thm:equivalence}
 Let $T = \ket{0} + e^{i\pi/4} \ket{1}$ be the magic state, let
 $\dk{n}{k}$ be the Dicke state, the normalized indicator of the strings
-of weight $k$ in $\F_2^n$, let $S(m)$ be the spanning number of $\Sym_m$,
+of weight $k$ in $\F_2^n$, let $\spn{m}$ be the spanning number of $\Sym_m$,
 the least number of stabilizer states whose span contains $\Sym_m$, let
 $c_\psi$ be the stabilizer-rank exponent of a state $\psi$ as in
 Equation~\eqref{eq:exponent-def}, with $c_T$ the exponent of $T$, and
-let $\csym = \lim_{m \to \infty} m^{-1} \log_2 S(m)$ be the exponent of
+let $\csym = \lim_{m \to \infty} m^{-1} \log_2 \spn{m}$ be the exponent of
 the spanning number. The following are equivalent.
 \begin{enumerate}
 \item[(a)] $\chi(T^{\otimes m}) = 2^{\Omega(m)}$, that is, $c_T > 0$
 (the magic-state conjecture).
 \item[(b)] $\chi(\dk{2m}{m}) = 2^{\Omega(m)}$.
-\item[(c)] $S(m) = 2^{\Omega(m)}$, that is, $\csym > 0$.
+\item[(c)] $\spn{m} = 2^{\Omega(m)}$, that is, $\csym > 0$.
 \item[(d)] Some state $\psi$ on some number $d$ of qubits satisfies
 $\chi(\psi^{\otimes m}) = 2^{\Omega(m)}$.
 \item[(e)] Every non-stabilizer state $\psi$ on every number of qubits
 satisfies $\chi(\psi^{\otimes m}) = 2^{\Omega(m)}$.
 \end{enumerate}
 Quantitatively, $c_T \leq \csym \leq 4 c_T$, and every single-qubit
-state $\psi$ satisfies $\chi(\psi^{\otimes m}) \leq S(m)$, so
+state $\psi$ satisfies $\chi(\psi^{\otimes m}) \leq \spn{m}$, so
 \begin{equation}
     \label{eq:hardest}
     \frac{c_T}{3} \leq c_\psi \leq \csym \leq 4 c_T
@@ -501,7 +502,7 @@ postselection onto four modes followed by a transfer back to the tensor
 powers, with the remark that its techniques rest on constraints that
 stabilizer states do not satisfy.
 
-The inequality $\chi(T^{\otimes m}) \leq S(m)$ is in~\cite{lovitz2022new},
+The inequality $\chi(T^{\otimes m}) \leq \spn{m}$ is in~\cite{lovitz2022new},
 whose generic rank is the spanning number of the symmetric subspace.
 The other direction, the converse transfer, the extension to $d$ qubits,
 and the equivalence are new; they are proved in
@@ -743,25 +744,27 @@ $T$-count $4n$ there.
 \subsection{The spanning number and the middle layer}
 \label{sec:spanning}
 
-This subsection identifies the spanning number $S(m)$ as the largest
-rank in the symmetric subspace and proves the recursion $S(5a + q) \leq
-3^a S(a + q)$ with its consequence $\csym \leq \log_2(3)/4$; by
-Theorem~\ref{thm:equivalence}, exponential growth of the middle layer is
-the magic-state conjecture. The five-block identity and the lifting
-theorem are proved here, with the conventions of
-Appendix~\ref{app:conventions}: the layer indicators $\delta_{m,k}$ as
-a basis of $\Sym_m$, and the fact that Pauli operators and Clifford
-unitaries map stabilizer states to stabilizer states. The remaining
+This subsection extends the stabilizer rank to subspaces: for a subspace $U$ of
+$\complex^{\F_2^m}$, $\chi(U)$ is the least number of stabilizer states whose
+span contains $U$, which agrees with $\chi(\psi)$ when $U$ is the line through
+$\psi$. It identifies the spanning number $\spn{m}$ as the largest rank in the
+symmetric subspace and proves the recursion $\spn{5a + q} \leq 3^a \spn{a + q}$
+with its consequence $\csym \leq \log_2(3)/4$; by Theorem~\ref{thm:equivalence},
+exponential growth of the middle layer is the magic-state conjecture. The
+five-block identity and the lifting theorem are proved here, with the
+conventions of Appendix~\ref{app:conventions}: the layer indicators
+$\delta_{m,k}$ as a basis of $\Sym_m$, and the fact that Pauli operators and
+Clifford unitaries map stabilizer states to stabilizer states. The remaining
 proofs of this subsection are in Appendix~\ref{app:spanning}.
 
 \begin{theorem}
 \label{thm:spanning}
 For every subspace $U$ of the space $\complex^{\F_2^m}$ of $m$-qubit
-vectors, with $S(U)$ its spanning number, the least number of stabilizer
+vectors, with $\chi(U)$ its spanning number, the least number of stabilizer
 states whose span contains $U$,
 \begin{equation}
     \label{eq:spanning}
-    S(U) = \max_{\psi \in U} \chi(\psi),
+    \chi(U) = \max_{\psi \in U} \chi(\psi),
 \end{equation}
 and the maximum is attained on the complement of a finite union of
 proper subspaces of $U$.
@@ -769,28 +772,28 @@ proper subspaces of $U$.
 
 \begin{proposition}
 \label{prop:submult}
-Let $S(m)$ be the spanning number of $\Sym_m$, the least number of
+Let $\spn{m}$ be the spanning number of $\Sym_m$, the least number of
 stabilizer states whose span contains $\Sym_m$. For all positive
-integers $a$ and $b$, $S(a + b) \leq S(a) S(b)$;
+integers $a$ and $b$, $\spn{a + b} \leq \spn{a} \spn{b}$;
 consequently the limit in Equation~\eqref{eq:csym} exists and equals the
-infimum of $m^{-1} \log_2 S(m)$ over $m \geq 1$.
+infimum of $m^{-1} \log_2 \spn{m}$ over $m \geq 1$.
 \end{proposition}
 
 \begin{corollary}
 \label{cor:middle}
 Let $\dk{n}{k}$ be the Dicke state of weight $k$ on $n$ qubits, let
-$S(m)$ be the spanning number of $\Sym_m$, and let $T = \ket{0} +
+$\spn{m}$ be the spanning number of $\Sym_m$, and let $T = \ket{0} +
 e^{i\pi/4} \ket{1}$. For every $0 \leq k \leq m$, $\chi(\dk{m}{k}) \leq
 \chi(\dk{2m}{m})$, and
 \begin{equation}
     \label{eq:middle}
-    \chi(T^{\otimes m}) \leq S(m) \leq (m + 1)\, \chi(\dk{2m}{m}).
+    \chi(T^{\otimes m}) \leq \spn{m} \leq (m + 1)\, \chi(\dk{2m}{m}).
 \end{equation}
 \end{corollary}
 
 \begin{lemma}
 \label{lem:small}
-The spanning number $S(m)$ of $\Sym_m$, the least number of stabilizer
+The spanning number $\spn{m}$ of $\Sym_m$, the least number of stabilizer
 states whose span contains $\Sym_m$, is $m + 1$ for $1 \leq m \leq 4$.
 \end{lemma}
 
@@ -938,14 +941,14 @@ $A_{p_j}$ replacing its qubit by five. Then the $3^a r$ vectors
 \end{equation}
 for $p \in \{1, 2, 3\}^a$ and $1 \leq i \leq r$, are nonzero scalar
 multiples of stabilizer states on $5a + q$ qubits whose span contains
-$\Sym_{5a+q}$. In particular the spanning number $S(m)$ of $\Sym_m$, the
+$\Sym_{5a+q}$. In particular the spanning number $\spn{m}$ of $\Sym_m$, the
 least number of stabilizer states whose span contains $\Sym_m$,
 satisfies
 \begin{equation}
     \label{eq:lift}
-    S(5a + q) \leq 3^a S(a + q)
+    \spn{5a + q} \leq 3^a \spn{a + q}
 \end{equation}
-for all $a, q \geq 0$, that is, $S(m) \leq 3^a S(m - 4a)$ whenever $0
+for all $a, q \geq 0$, that is, $\spn{m} \leq 3^a \spn{m - 4a}$ whenever $0
 \leq a \leq m/5$.
 \end{theorem}
 
@@ -993,21 +996,21 @@ Each vector in Equation~\eqref{eq:lifted} is obtained from $s_i$ by
 applying $A_{p_1} J_{p_1} \otimes \I, \dots, A_{p_a} J_{p_a} \otimes \I$
 in turn to the first $a$ qubits, each application keeping a nonzero
 scalar multiple of a stabilizer state by Lemma~\ref{lem:fiveblock}.
-Taking $r = S(a + q)$ gives Equation~\eqref{eq:lift}; the last form is
+Taking $r = \spn{a + q}$ gives Equation~\eqref{eq:lift}; the last form is
 the substitution $m = 5a + q$, in which $q = m - 5a \geq 0$ and $a + q =
 m - 4a$.
 \end{proof}
 
 \begin{corollary}
 \label{cor:finite}
-For every $n \geq 1$ the spanning number $S(n)$ of $\Sym_n$, the least
+For every $n \geq 1$ the spanning number $\spn{n}$ of $\Sym_n$, the least
 number of stabilizer states whose span contains $\Sym_n$, satisfies
-$S(n) \leq 4 \times 3^{(n-3)/4}$.
+$\spn{n} \leq 4 \times 3^{(n-3)/4}$.
 \end{corollary}
 
 \begin{corollary}
 \label{cor:csym}
-The exponent $\csym = \lim_m m^{-1} \log_2 S(m)$ of the spanning number,
+The exponent $\csym = \lim_m m^{-1} \log_2 \spn{m}$ of the spanning number,
 Equation~\eqref{eq:csym}, satisfies $\csym \leq \log_2(3)/4 =
 0.3962\ldots$. Every permutation-symmetric vector $\psi$ on $n$ qubits,
 in particular every Dicke state
@@ -2203,14 +2206,22 @@ affine line, so three terms suffice.
 
 \subsection{Spanning numbers and exponents}
 
-For a subspace $U \subseteq \complex^{\F_2^m}$ the spanning number
-$S(U)$ is the least $r$ such that $U \subseteq \Span(s_1, \dots, s_r)$
-for some stabilizer states $s_1, \dots, s_r$, the stabilizer rank of a
-subspace in the terminology of~\cite{bravyi2019simulation}, and $S(m) =
-S(\Sym_m)$ is the spanning number of the symmetric subspace.
-Proposition~\ref{prop:submult} proves $S(a + b) \leq S(a) S(b)$ and
-defines from it the exponent $\csym$ of Equation~\eqref{eq:csym}, whose
-existence is part of that proof.
+For a subspace $U \subseteq \complex^{\F_2^m}$ the stabilizer rank
+extends to
+\begin{equation*}
+    \chi(U) = \min \bigl\{ \abs{\mathcal{D}} : U \subseteq
+    \Span(\mathcal{D}) \bigr\},
+\end{equation*}
+the minimum over finite sets $\mathcal{D}$ of $m$-qubit stabilizer
+states, so that $\chi(U)$ is the least number of stabilizer states whose
+span contains $U$ and agrees with $\chi(\psi)$ of
+Equation~\eqref{eq:chi} when $U$ is the line through a nonzero vector
+$\psi$. This is the stabilizer rank of a subspace in the terminology
+of~\cite{bravyi2019simulation}; we call $\chi(U)$ the spanning number
+of $U$, and $\spn{m}$ is the spanning number of the symmetric subspace.
+Proposition~\ref{prop:submult} proves $\spn{a + b} \leq \spn{a}
+\spn{b}$ and defines from it the exponent $\csym$ of
+Equation~\eqref{eq:csym}, whose existence is part of that proof.
 
 \begin{proposition}
 \label{prop:cpsi}
@@ -2925,14 +2936,14 @@ monotonicity of $\chi(\ccz^{\otimes n})$ in $n$
     + (q - 1)\, \frac{\log_2 \chi(\ccz^{\otimes (q - 1) m})}{(q - 1) m},
 \end{equation*}
 whose right side tends to $(q - 1)\, c_\ccz$. For the spanning number,
-$S(m) \leq \sum_k \chi(\dk{m}{k})$ by the chain of the proof of
+$\spn{m} \leq \sum_k \chi(\dk{m}{k})$ by the chain of the proof of
 Corollary~\ref{cor:middle}, and the first inequality of
 Equation~\eqref{eq:transfer-ccz} with $n = m$, $h(m) \geq 1$, and
-monotonicity give $S(m) \leq (m + 1)\, \chi(\ccz^{\otimes (m - 1)})$, so
+monotonicity give $\spn{m} \leq (m + 1)\, \chi(\ccz^{\otimes (m - 1)})$, so
 $\csym \leq c_\ccz$. Since $T^{\otimes m} \in \Sym_m$, $\chi(T^{\otimes
-m}) \leq S(m)$ and $c_T \leq \csym$. For a single-qubit $\psi$, either
+m}) \leq \spn{m}$ and $c_T \leq \csym$. For a single-qubit $\psi$, either
 $\psi$ is proportional to $\ket{1}$ and $\chi(\psi^{\otimes m}) = 1$, or
-$\psi^{\otimes m} \in \Sym_m$ and $\chi(\psi^{\otimes m}) \leq S(m)$;
+$\psi^{\otimes m} \in \Sym_m$ and $\chi(\psi^{\otimes m}) \leq \spn{m}$;
 either way $c_\psi \leq \csym$, which with $c_\ccz / 6 \leq c_\psi$ and
 $\csym \leq c_\ccz$ gives the single-qubit chain.
 \end{proof}
@@ -2958,17 +2969,17 @@ $\chi(T^{\otimes m}) \geq K 2^{\alpha m}$ for constants $K, \alpha > 0$
 and all large $m$; then $c_T$, the limit of $m^{-1} \log_2
 \chi(T^{\otimes m})$, is at least $\alpha > 0$. So (a) is the
 statement $c_T > 0$. In the same way, Proposition~\ref{prop:submult}
-identifies $\csym$ with $\inf_m m^{-1} \log_2 S(m)$, so $S(m) \geq
+identifies $\csym$ with $\inf_m m^{-1} \log_2 \spn{m}$, so $\spn{m} \geq
 2^{\csym m}$ for every $m$, and (c) is the statement $\csym > 0$; and by
 Proposition~\ref{prop:cpsi}, $\chi(\psi^{\otimes m}) = 2^{\Omega(m)}$ is
 the statement $c_\psi > 0$ for each $\psi$.
 
-The inequality $c_T \leq \csym$ is $\chi(T^{\otimes m}) \leq S(m)$,
+The inequality $c_T \leq \csym$ is $\chi(T^{\otimes m}) \leq \spn{m}$,
 since $T^{\otimes m} \in \Sym_m$. For $\csym \leq 4 c_T$,
 Theorem~\ref{thm:transfer} gives $\chi(\dk{m}{k}) \leq \chi(T^{\otimes
 (4m - 4)})$ for every $k$ and $m \geq 1$, so
 \begin{equation*}
-    S(m) \leq \sum_k \chi(\dk{m}{k}) \leq (m + 1)\, \chi(T^{\otimes 4m})
+    \spn{m} \leq \sum_k \chi(\dk{m}{k}) \leq (m + 1)\, \chi(T^{\otimes 4m})
 \end{equation*}
 by the chain of the proof of Corollary~\ref{cor:middle} and the
 monotonicity of $\chi(T^{\otimes m})$ in $m$
@@ -2981,7 +2992,7 @@ For the equivalence of (a) and (b), suppose $\chi(T^{\otimes m}) \geq K
 \geq \alpha$, so $\csym \geq c_T > 0$, and
 Corollary~\ref{cor:middle} gives
 \begin{equation*}
-    \chi(\dk{2m}{m}) \geq \frac{S(m)}{m + 1} \geq \frac{2^{\csym m}}{m +
+    \chi(\dk{2m}{m}) \geq \frac{\spn{m}}{m + 1} \geq \frac{2^{\csym m}}{m +
     1},
 \end{equation*}
 which is $2^{\Omega(m)}$. Conversely suppose $\chi(\dk{2m}{m}) \geq K
@@ -3008,7 +3019,7 @@ Theorem~\ref{thm:universal}.
 For the quantitative statement, every single-qubit $\psi$ is
 proportional to $\ket{1}$, with $\chi(\psi^{\otimes m}) = 1$, or to some
 $\phi_z$, with $\psi^{\otimes m} \in \Sym_m$, so $\chi(\psi^{\otimes m})
-\leq S(m)$ by the definition of the spanning number; taking logarithms,
+\leq \spn{m}$ by the definition of the spanning number; taking logarithms,
 dividing by $m$, and passing to the limit gives $c_\psi \leq \csym$, and
 $c_T \leq \csym \leq 4 c_T$ was shown above; the lower bound $c_T/3 \leq
 c_\psi$ is Theorem~\ref{thm:universal}.
@@ -3030,12 +3041,12 @@ of that subsection.
 \begin{proof}[Proof of Theorem~\ref{thm:spanning}]
 The set $\Stab_m$ is finite up to scalars. If $U \subseteq W =
 \Span(s_1, \dots, s_r)$ then every $\psi \in U$ has $\chi(\psi) \leq r$,
-so the maximum is at most $S(U)$.
+so the maximum is at most $\chi(U)$.
 
 For the converse let $\mathcal{W}_r$ be the finite set of spans of
 $r$-element subsets of $\Stab_m$, so that
 $\chi(\psi) \leq r$ if and only if $\psi \in W$ for some $W \in
-\mathcal{W}_r$. Fix $r < S(U)$. For each $W \in \mathcal{W}_r$ we have
+\mathcal{W}_r$. Fix $r < \chi(U)$. For each $W \in \mathcal{W}_r$ we have
 $U \not\subseteq W$, so $W \cap U$ is a proper subspace of $U$. Hence
 \begin{equation}
     \{\psi \in U : \chi(\psi) \leq r\} = \bigcup_{W \in \mathcal{W}_r}
@@ -3043,8 +3054,8 @@ $U \not\subseteq W$, so $W \cap U$ is a proper subspace of $U$. Hence
 \end{equation}
 is a finite union of proper subspaces of $U$, and a vector space over
 an infinite field is not a finite union of proper subspaces. Any $\psi
-\in U$ outside that union has $\chi(\psi) > r$. Taking $r = S(U) - 1$
-gives $\max_{\psi \in U} \chi(\psi) \geq S(U)$ and shows that the
+\in U$ outside that union has $\chi(\psi) > r$. Taking $r = \chi(U) - 1$
+gives $\max_{\psi \in U} \chi(\psi) \geq \chi(U)$ and shows that the
 maximum is attained off a finite union of proper subspaces.
 \end{proof}
 
@@ -3056,9 +3067,9 @@ of the pair $(\abs{x_{B_1}}, \abs{x_{B_2}})$, and so lies in $\Sym_a
 \otimes \Sym_b$, which is spanned by the products $\delta_{a,j} \otimes
 \delta_{b,l}$. If $\Sym_a \subseteq \Span(s_i)$ and $\Sym_b \subseteq
 \Span(t_j)$ then $\Sym_a \otimes \Sym_b \subseteq \Span(s_i \otimes
-t_j)$, a family of $S(a) S(b)$ stabilizer states.
+t_j)$, a family of $\spn{a} \spn{b}$ stabilizer states.
 
-Submultiplicativity of $S$ makes $m \mapsto \log_2 S(m)$ subadditive,
+This submultiplicativity makes $m \mapsto \log_2 \spn{m}$ subadditive,
 and Fekete's lemma (as in
 the proof of Proposition~\ref{prop:cpsi}) gives the limit and its
 identification with the infimum.
@@ -3075,7 +3086,7 @@ restrictions do not increase $\chi$ (Lemma~\ref{lem:projections}). As
 $\Sym_m$ is spanned by the $m + 1$ vectors $\delta_{m,k}$, subadditivity
 gives
 \begin{equation*}
-    S(m) \leq \sum_k \chi(\dk{m}{k}),
+    \spn{m} \leq \sum_k \chi(\dk{m}{k}),
 \end{equation*}
 and each summand is at most $\chi(\dk{2m}{m})$.
 \end{proof}
@@ -3087,28 +3098,28 @@ $\phi_z^{\otimes m} = \sum_k z^k \delta_{m,k}$ is a stabilizer state
 with coordinates $(1, z, \dots, z^m)$ in the Dicke basis of $\Sym_m$;
 for $m \leq 4$ any $m + 1$ of these five vectors are linearly
 independent by the Vandermonde determinant and span $\Sym_m$. The
-equality $S(m) = m + 1$ holds for all $m \leq 5$
+equality $\spn{m} = m + 1$ holds for all $m \leq 5$
 by~\cite{bravyi2019simulation}.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:finite}]
-By Lemma~\ref{lem:small}, the values $S(1), S(2), S(3), S(4) = 2, 3, 4,
-5$ are at most $4 \times 3^{-1/2} = 2.309\ldots$, $4 \times 3^{-1/4} =
+By Lemma~\ref{lem:small}, the values $\spn{1}, \spn{2}, \spn{3}, \spn{4} = 2, 3,
+4, 5$ are at most $4 \times 3^{-1/2} = 2.309\ldots$, $4 \times 3^{-1/4} =
 3.039\ldots$, $4$, and $4 \times 3^{1/4} = 5.264\ldots$, and
-Equation~\eqref{eq:lift} with $a = 1$ and $q = n - 1$ gives $S(n + 4)
-\leq 3 S(n)$ for every $n \geq 1$; induction on $n$ in steps of four
-gives $S(n) \leq 4 \times 3^{(n-3)/4}$ for all $n \geq 1$.
+Equation~\eqref{eq:lift} with $a = 1$ and $q = n - 1$ gives $\spn{n + 4} \leq 3
+\spn{n}$ for every $n \geq 1$; induction on $n$ in steps of four gives $\spn{n}
+\leq 4 \times 3^{(n-3)/4}$ for all $n \geq 1$.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:csym}]
 By Corollary~\ref{cor:finite},
 \begin{equation*}
-    \frac{\log_2 S(n)}{n} \leq \frac{1}{n} \Bigl( 2 + \frac{n - 3}{4}
+    \frac{\log_2 \spn{n}}{n} \leq \frac{1}{n} \Bigl( 2 + \frac{n - 3}{4}
     \log_2 3 \Bigr),
 \end{equation*}
 which tends to $\log_2(3)/4$, and $\csym$ is the infimum of the left
 side by Proposition~\ref{prop:submult}. The rank bounds are $\chi(\psi)
-\leq S(n)$ for $\psi \in \Sym_n$, which is the definition of the
+\leq \spn{n}$ for $\psi \in \Sym_n$, which is the definition of the
 spanning number, with
 \begin{equation*}
     4 \times 3^{(n-3)/4} = 4 \times 3^{-3/4} \times 2^{n \log_2(3)/4}
@@ -3121,7 +3132,7 @@ The statement of Theorem~\ref{thm:spanning} for an arbitrary subspace,
 its elementary proof, the recursion in Equation~\eqref{eq:lift}, and the
 middle-layer inequality in Equation~\eqref{eq:middle} are new. For $U =
 \Sym_m$ the theorem is proved in~\cite{lovitz2022new} by the lower
-semicontinuity of border rank on secant varieties, and the values $S(m)
+semicontinuity of border rank on secant varieties, and the values $\spn{m}
 = m + 1$ for $m \leq 5$ are due to~\cite{bravyi2019simulation}.
 
 \section{Proofs for Section~\ref{sec:layers}: the layer constants}
