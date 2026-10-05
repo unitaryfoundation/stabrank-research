@@ -46,6 +46,7 @@ import numpy as np
 import sr
 import g3b
 import slicedec as S
+import fullsym
 from slicedec import (gint, is_ray, ray_key, vec_key, normalize_ray, dec_key, states, state_vec, solve_exact,
                       common_denominator, frac_to_gint_scaled, annihilator, project_states, proportional_exact,
                       lemma7_batch, p1_batch, p2_batch, allsums, hash_join, split_inner, CZERO, Collector, log,
@@ -62,6 +63,7 @@ _SUBSYM = True           # reduce the sub-items of each representative by the st
 _PHASE1_ONLY = False     # stop runtop after phase 1 (validation of the sub-level)
 _ONLY = None             # --only-classes=3: run only the representatives of these classes
 _PARTS_SUFFIX = ""       # --parts-suffix=X: checkpoint directory itemdec_<label>_k<k>_parts_X
+_SUBITEMS = None         # --sub-items=k1,k2: phase 1 only at these sub-item orbit representatives (smoke tests; records incomplete)
 _POOL = {}
 _FIB = {}
 _MEMO = {}
@@ -894,7 +896,7 @@ def run_top(phi, k, n, label, shard=None):
             for kk in done:
                 assert kk in suborb[r], f"checkpoint of rep {r} has sub-item {kk}, not a representative of the current reduction"
             lines[r] = done
-            tasks += [(r, kk) for kk in suborb[r] if kk not in done]
+            tasks += [(r, kk) for kk in suborb[r] if kk not in done and (_SUBITEMS is None or kk in _SUBITEMS)]
             fhs[r] = open(os.path.join(d, f"base4_rep_{r}.jsonl"), "a")
             log(f"    rep {r}: stabilizer of order {symstat[r]['stabilizer_order']}, {len(suborb[r])} sub-item orbits"
                 + (f", {len(done)} resumed from the checkpoint" if done else ""))
@@ -931,7 +933,8 @@ def run_top(phi, k, n, label, shard=None):
                                  {"all_decompositions_of_v": int(n_all), "sub_items": subinfo,
                                   "sub_symmetry": symstat[r], "skipped_subclasses": sorted(_SUBSKIP),
                                   "coverage_sha256": cover["sha256"] if (cover and _SUBSKIP) else None,
-                                  "merge_seconds": round(time.time() - t1, 1)},
+                                  "merge_seconds": round(time.time() - t1, 1),
+                                  "complete": _SUBITEMS is None},
                                  os.path.join(d, f"base4_rep_{r}.json"))
             log(f"    rep {r}: AllDec(v, 4) = {n_all}, {len(rows[0])} with all terms in the pool ({time.time() - t1:.0f}s merge)")
     if _PHASE1_ONLY:
@@ -1075,6 +1078,8 @@ if __name__ == "__main__":
             _ONLY = set(int(x) for x in a.split("=")[1].split(","))
         if a.startswith("--parts-suffix="):
             _PARTS_SUFFIX = a.split("=", 1)[1]
+        if a.startswith("--sub-items="):
+            _SUBITEMS = set(int(x) for x in a.split("=")[1].split(","))
     if cmd in ("run", "runtop"):
         name, k = args[0], int(args[1])
         phi, n = g3b.target(name)
