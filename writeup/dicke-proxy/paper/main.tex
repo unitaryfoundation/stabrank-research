@@ -91,8 +91,8 @@
 \begin{abstract}
 The stabilizer rank of a quantum state is the least number of stabilizer
 states whose linear combination equals it, and its growth over many
-copies of the magic state $T$ sets the cost of classical simulation by
-stabilizer decompositions. We prove that every non-stabilizer state on a
+copies of the magic state $T = \ket{0} + e^{i\pi/4} \ket{1}$ sets the
+cost of classical simulation by stabilizer decompositions. We prove that every non-stabilizer state on a
 fixed number of qubits has the same stabilizer-rank growth exponent as
 $T$, up to explicit constant factors. The conjecture that this exponent
 is positive is therefore a statement about every non-stabilizer state at
@@ -112,13 +112,16 @@ simulating quantum circuits classically by stabilizer decompositions,
 and whether it grows exponentially is the central open question of the
 subject~\cite{bravyi2016trading, bravyi2019simulation}. A stabilizer
 state on $n$ qubits is a state of the form $C \ket{0^n}$ with $C$ a
-Clifford unitary. The stabilizer rank $\chi(\psi)$ of a nonzero vector
+Clifford unitary (Appendix~\ref{app:conventions} recalls the Pauli
+operators, the Clifford unitaries, and the stabilizer states in the
+form used here). The stabilizer rank $\chi(\psi)$ of a nonzero vector
 $\psi \in \complex^{2^n}$ is the least $r$ such that $\psi$ is a linear
 combination of $r$ stabilizer states~\cite{bravyi2016trading,
 bravyi2016improved}. It governs the cost of the best known classical
 simulation of Clifford$+T$ circuits: a circuit with $t$ gates of type $T$
 is simulated in time polynomial in $n$ times the approximate rank of
-$T^{\otimes t}$, where $T = \ket{0} + e^{i\pi/4} \ket{1}$ is the magic
+$T^{\otimes t}$, the least rank of a vector within a fixed small
+distance of it, where $T = \ket{0} + e^{i\pi/4} \ket{1}$ is the magic
 state~\cite{bravyi2016improved, bravyi2019simulation}. Upper bounds on
 $\chi(T^{\otimes m})$ stand at $2^{0.3963 m}$~\cite{qassim2021improved},
 lower bounds at
@@ -154,8 +157,9 @@ that removes one term of a decomposition per step through a Pauli
 projection and recovers a copy of the target on two fewer qubits. The
 second layer $\dk{n}{2}$ is the first at which that induction stops. The
 projection still removes a term, but the target and its translate by the
-bit-flip pattern of the Pauli operator now overlap in $\Theta(n)$ points
-rather than two, so the recursion certifies only a linear bound, while
+bit-flip pattern of the Pauli operator now overlap in a number of
+points proportional to $n$ rather than in two, so the recursion
+certifies only a linear bound, while
 the rank is expected to be quadratic. Whether it is quadratic is the
 same question as whether two copies of a $W$ state have quadratic rank.
 For two $W$ states on $a$ and $b$ qubits, Section~\ref{sec:second}
@@ -171,7 +175,8 @@ the symmetric subspace of $m$ qubits,
     \chi(T^{\otimes m}) \leq S(m) \leq (m + 1)\, \chi(\dk{2m}{m}).
 \end{equation}
 The spanning number also bounds the rank of $n$ copies of any
-single-qubit state. Section~\ref{sec:spanning} proves
+single-qubit state. Section~\ref{sec:spanning} proves, for all integers
+$a, q \geq 0$ with $a + q \geq 1$,
 \begin{equation}
     \label{eq:lift-intro}
     S(5a + q) \leq 3^a S(a + q),
@@ -184,7 +189,9 @@ state.
 
 In the other direction (Section~\ref{sec:transfer}), an exact
 postselected preparation of $\dk{n}{k}$ from $\ket{0^n}$ and magic
-states computes the Hamming
+states, a Clifford circuit followed by Pauli projections and
+coordinate restrictions (postselected maps are defined in
+Appendix~\ref{app:conventions}), computes the Hamming
 weight with $n - h(n)$ Toffoli gates, where $h(n)$ is the number of
 ones in the binary expansion of $n$, and postselects the weight
 register on $k$. It gives
@@ -203,7 +210,8 @@ A converse transfer, also in Section~\ref{sec:transfer}, shows that
 every non-stabilizer state on a fixed number of qubits has the same
 exponent as $T$ up to constant factors.
 It composes the six-copy concentration of a single-qubit state into a
-CCZ state, the catalyzed conversion of CCZ states into magic states,
+CCZ state, the three-qubit state $\sum_{x \in \F_2^3} (-1)^{x_1 x_2
+x_3} \ket{x}$, the catalyzed conversion of CCZ states into magic states,
 and a reduction of any non-stabilizer state on $d$ qubits to a
 non-stabilizer single-qubit state by a postselected map. The lower
 bound $\Omega(m^2/\log^2 m)$ known for the magic
@@ -234,7 +242,8 @@ webb2016clifford, zhu2017multiqubit}, and $S(m) = O(2^{m/2})$
 to~\cite{qassim2021improved, lovitz2022new}. The exponent $\log_2(3)/4$
 for the magic state is proved in~\cite{qassim2021improved} from a
 decomposition of a six-copy cat state into three stabilizer states that
-is specific to the states $T$ and $F$; a closed-form decomposition of
+is specific to the states $T$ and $F$, the latter the face state with
+Bloch vector $(1, 1, 1)/\sqrt{3}$; a closed-form decomposition of
 four copies of $T$ with the same exponent, by a direct algebraic
 identity, is given in~\cite{labib2026stabilizer}. For an arbitrary
 single-qubit state the same paper bounds the rank of $m$ copies by $O((m + 1)
@@ -277,7 +286,8 @@ at a fixed layer the rank problem has a finite form
 of $\chi(\dk{n}{k})/\binom{n}{k}$ exists for every $k$ and is the infimum
 of $\chi(\hyp)/\abs{E(\hyp)}$ over finite $k$-uniform hypergraphs
 $\hyp$ with edge set $E(\hyp)$, where $\chi(\hyp)$ is the rank of the
-indicator of the edge set. An upper
+indicator of the edge set, the vector with one qubit per vertex and
+amplitude $1$ at the characteristic string of each edge. An upper
 bound on $c^{*}_k$ is therefore a single hypergraph with a good
 decomposition, and a positive lower bound is a statement about every
 $k$-uniform hypergraph. We compute the first constant exactly, $c^{*}_1
@@ -299,7 +309,8 @@ Appendix~\ref{app:conventions} fixes conventions: stabilizer states
 as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
 (so that $\chi(\dk{n}{k}) = \chi(\delta_{n,k})$), the symmetric subspace
-$\Sym_n$, the spanning number $S(U)$ of a subspace $U$, and the exponent
+$\Sym_n$ of permutation-invariant vectors, the spanning number $S(U)$
+of a subspace $U$, and the exponent
 $c_T = \lim_m m^{-1} \log_2 \chi(T^{\otimes m})$, whose existence
 is proved there by subadditivity.
 
