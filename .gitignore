@@ -48,3 +48,7 @@ attacks/dicke-program/pipelines/data/census5_D72_4.json
 attacks/dicke-program/pipelines/data/lists5_parts/
 attacks/dicke-program/pipelines/data/census5_D72_5_*
 attacks/dicke-program/pipelines/cpp5/*.so
+
+# Lean build outputs of lean/ (Mathlib is shared through the .lake/packages symlink)
+lean/.lake/
+lean/build/
