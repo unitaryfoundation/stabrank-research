@@ -133,10 +133,16 @@ decompositions than the magic state by more than a constant in the
 exponent.
 
 This paper studies a family of states on which the same question can be
-posed one layer at a time. The Dicke state $\dk{n}{k}$, for $0 \leq k
-\leq n$, is the unit vector proportional to the sum of the computational
-basis states $\ket{x}$ over the strings $x \in \F_2^n$ of Hamming weight
-$k$. The Dicke states form a basis of the symmetric subspace,
+posed one layer at a time. The Dicke state of $n$ qubits and weight
+$k$, for $0 \leq k \leq n$, is the unit vector
+\begin{equation}
+    \label{eq:dicke-def}
+    \dk{n}{k} = \binom{n}{k}^{-1/2} \sum_{\substack{x \in \F_2^n \\
+    \abs{x} = k}} \ket{x},
+\end{equation}
+the normalized sum of the computational basis states over the strings
+of Hamming weight $k$. The Dicke states form a basis of the symmetric
+subspace,
 $\dk{n}{0}$ and $\dk{n}{n}$ are stabilizer states, and $\wst{n} =
 \dk{n}{1}$ is the $W$ state.
 
@@ -1307,7 +1313,7 @@ number, projection monotonicity, and the exponents $c_T$ and $\csym$.
 
 Statements marked machine-checked are theorems verified by a proof
 assistant (Lean 4 with Mathlib), in the library
-of~\cite{labib2026stabilizer}, against the canonical-form definition of
+of~\cite{labib2026stabilizer, stabrank-software}, against the canonical-form definition of
 a stabilizer state below; exact computations are finite enumerations in
 integer arithmetic with a stored record. The machine-checked statements
 are the following.
