@@ -162,7 +162,7 @@ digraph ledger {
   S0307 [label="S0307\nall-states transfer: c_T/3 <= c_psi <= 4(2^d - 1) c_T for every non-stabilizer psi on d qubits", fillcolor="#bcd8f5", color="#1565c0"];
   S0308 [label="S0308\nc_T > 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does", fillcolor="#bcd8f5", color="#1565c0"];
   S0309 [label="S0309\nthe layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) >= c*_k C(n,k) [Lean partial]", fillcolor="#bcd8f5", color="#1565c0", peripheries=2];
-  S0310 [label="S0310\nceil((n-k+1)/2) <= chi(D^n_k) <= (c*_k + o(1)) C(n,k); c*_(k1+k2) <= c*_k1 c*_k2; c*_k <= 2^(-1.2716 k + O(log k))", fillcolor="#bcd8f5", color="#1565c0"];
+  S0310 [label="S0310\nceil((n-k+1)/2) <= chi(D^n_k) <= (c*_k + o(1)) C(n,k); c*_(k1+k2) <= c*_k1 c*_k2; c*_k <= 2^(-1.2716 k + O(log k)) [Lean partial]", fillcolor="#bcd8f5", color="#1565c0", peripheries=2];
   S0311 [label="S0311\nchi(D^n_k) >= ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer [Lean partial]", fillcolor="#bcd8f5", color="#1565c0", peripheries=2];
   S0312 [label="S0312\nc*_1 = 1/2, c*_2 <= 3/16, c*_3 <= 1/12, c*_4 <= 9/256, c*_5 <= 1/64, c*_6 <= 27/4096 [Lean partial]", fillcolor="#bcd8f5", color="#1565c0", peripheries=2];
   S0313 [label="S0313\nc*_k0 = 0 forces c*_k = 0 for all k >= k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum", fillcolor="#bcd8f5", color="#1565c0"];

@@ -168,7 +168,7 @@ graph LR
   S0307["S0307 all-states transfer: c_T/3 ≤ c_psi ≤ 4(2^d - 1) c_T for every non-stabilizer psi on d qubits"]:::proved
   S0308["S0308 c_T › 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does"]:::proved
   S0309["S0309 the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) ≥ c*_k C(n,k) [Lean partial]"]:::proved
-  S0310["S0310 ceil((n-k+1)/2) ≤ chi(D^n_k) ≤ (c*_k + o(1)) C(n,k); c*_(k1+k2) ≤ c*_k1 c*_k2; c*_k ≤ 2^(-1.2716 k + O(log k))"]:::proved
+  S0310["S0310 ceil((n-k+1)/2) ≤ chi(D^n_k) ≤ (c*_k + o(1)) C(n,k); c*_(k1+k2) ≤ c*_k1 c*_k2; c*_k ≤ 2^(-1.2716 k + O(log k)) [Lean partial]"]:::proved
   S0311["S0311 chi(D^n_k) ≥ ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer [Lean partial]"]:::proved
   S0312["S0312 c*_1 = 1/2, c*_2 ≤ 3/16, c*_3 ≤ 1/12, c*_4 ≤ 9/256, c*_5 ≤ 1/64, c*_6 ≤ 27/4096 [Lean partial]"]:::proved
   S0313["S0313 c*_k0 = 0 forces c*_k = 0 for all k ≥ k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum"]:::proved

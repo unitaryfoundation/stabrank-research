@@ -62,6 +62,44 @@ theorem dickeVec_eq_edgeInd (n k : ℕ) : dickeVec n k = edgeInd n (layer n k) :
   funext idx
   simp [dickeVec, edgeInd, layer]
 
+/-- The weight-`k` layer has `C(n, k)` strings: `x ↦ {i : x_i = 1}` is a
+    bijection onto the `k`-subsets of `Fin n`. -/
+theorem layer_card (n k : ℕ) : (layer n k).card = n.choose k := by
+  classical
+  have h := Finset.card_powersetCard k (Finset.univ : Finset (Fin n))
+  rw [Finset.card_univ, Fintype.card_fin] at h
+  rw [← h]
+  refine Finset.card_bij (fun x _ => Finset.univ.filter fun i => x i = 1) ?_ ?_ ?_
+  · intro x hx
+    rw [mem_layer, hammingWeight_eq_card] at hx
+    exact Finset.mem_powersetCard.mpr ⟨Finset.subset_univ _, hx⟩
+  · intro x _ y _ hxy
+    funext i
+    have := Finset.ext_iff.mp hxy i
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and] at this
+    rcases zmod2_cases (x i) with hx | hx <;> rcases zmod2_cases (y i) with hy | hy
+    · rw [hx, hy]
+    · rw [hx] at this ⊢
+      exact absurd (this.mpr hy) zero_ne_one
+    · rw [hy] at this ⊢
+      exact absurd (this.mp hx) zero_ne_one
+    · rw [hx, hy]
+  · intro s hs
+    obtain ⟨-, hs⟩ := Finset.mem_powersetCard.mp hs
+    refine ⟨fun i => if i ∈ s then 1 else 0, ?_, ?_⟩
+    · rw [mem_layer, hammingWeight_eq_card, ← hs]
+      congr 1
+      ext i
+      simp only [Finset.mem_filter, Finset.mem_univ, true_and]
+      split_ifs with h
+      · simp [h]
+      · simp [h]
+    · ext i
+      simp only [Finset.mem_filter, Finset.mem_univ, true_and]
+      split_ifs with h
+      · simp [h]
+      · simp [h]
+
 /-! ### Subadditivity over a finite sum, and one point mass per edge -/
 
 theorem stabRankP_sum_le {n : ℕ} {ι : Type*} (s : Finset ι) (f : ι → Fin (2 ^ n) → ℂ) :

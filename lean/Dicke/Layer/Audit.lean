@@ -3,11 +3,13 @@ Axiom audit of the layer-constant modules `Dicke/Layer/`: every theorem
 below should depend only on `propext`, `Classical.choice`, and `Quot.sound`,
 and none on `sorryAx`. The modules are `Hypergraph` (edge indicators, the
 padding map, the tiling and packing inequalities), `Restrict` (coordinate
-restriction and slice monotonicity), `Tile16` (the sixteen-edge tile of
-rank three), and `Tile36` (the thirty-six-edge tile of rank three).
+restriction and slice monotonicity), `Product` (the join of two hypergraphs
+and the product inequality), `Tile16` (the sixteen-edge tile of rank three),
+and `Tile36` (the thirty-six-edge tile of rank three).
 -/
 import Dicke.Layer.Hypergraph
 import Dicke.Layer.Restrict
+import Dicke.Layer.Product
 import Dicke.Layer.Tile16
 import Dicke.Layer.Tile36
 
@@ -15,6 +17,7 @@ namespace StabRank
 
 -- Hypergraph
 #print axioms dickeVec_eq_edgeInd
+#print axioms layer_card
 #print axioms stabRankP_sum_le
 #print axioms edgeInd_biUnion
 #print axioms stabRankP_edgeInd_biUnion_le
@@ -35,6 +38,12 @@ namespace StabRank
 #print axioms stabRankP_edgeRestrictMany_le
 #print axioms edgeRestrictMany_layer
 #print axioms stabRankP_dickeVec_le_of_restrict
+
+-- Product
+#print axioms edgeJoin_card
+#print axioms edgeInd_edgeJoin
+#print axioms stabRankP_edgeJoin_le
+#print axioms edgeJoin_layer_subset
 
 -- Tile16
 #print axioms tile16Edges_card

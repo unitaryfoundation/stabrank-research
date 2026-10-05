@@ -64,6 +64,7 @@ import Dicke.Span.Small
 import Dicke.Span.Audit
 import Dicke.Layer.Hypergraph
 import Dicke.Layer.Restrict
+import Dicke.Layer.Product
 import Dicke.Layer.Tile16
 import Dicke.Layer.Tile36
 import Dicke.Layer.Audit

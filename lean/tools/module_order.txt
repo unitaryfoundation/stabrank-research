@@ -52,6 +52,7 @@ Dicke.W.Pairing
 Dicke.W.Audit
 Dicke.Layer.Hypergraph
 Dicke.Layer.Restrict
+Dicke.Layer.Product
 Dicke.Layer.Tile16
 Dicke.Layer.Tile36
 Dicke.Layer.Audit
