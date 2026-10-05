@@ -2561,19 +2561,13 @@ x_m) \in (\F_2^d)^m$, the $j$-th block $x_j$ occupying the qubits $(j-1)d
 + 1, \dots, jd$; the elements of $\F_2^d$ are called letters. The letter
 count of $x$ is the vector $\mu(x) \in \integer^{\F_2^d}$ with entries
 $\mu_y(x) = \abs{\{j : x_j = y\}}$, and $\mathcal{M}_{m,d}$ is the set of
-vectors $\mu \in \integer_{\geq 0}^{\F_2^d}$ with $\sum_y \mu_y = m$.
-
-For $\mu \in \mathcal{M}_{m,d}$ let
-\begin{equation*}
-    L_\mu = \{x : \mu(x) = \mu\},
-    \qquad
-    \delta_\mu = \ind{L_\mu},
-\end{equation*}
-the generalized Dicke indicator; for $d = 1$ and $\mu = (m - k, k)$ it
-is $\delta_{m,k}$. A block permutation
-permutes the $m$ blocks as wholes, and $\Sym_m(\complex^q)$ is the set of
-vectors fixed by every block permutation. For a $d$-qubit vector $\psi$
-and $\mu \in \mathcal{M}_{m,d}$ write $\psi^\mu = \prod_y \psi(y)^{\mu_y}$.
+vectors $\mu \in \integer_{\geq 0}^{\F_2^d}$ with $\sum_y \mu_y = m$. For
+$\mu \in \mathcal{M}_{m,d}$ let $L_\mu = \{x : \mu(x) = \mu\}$ and
+$\delta_\mu = \ind{L_\mu}$, the generalized Dicke indicator, which for
+$d = 1$ and $\mu = (m - k, k)$ is $\delta_{m,k}$. A block permutation
+permutes the $m$ blocks as wholes, $\Sym_m(\complex^q)$ is the set of
+vectors fixed by every block permutation, and for a $d$-qubit vector
+$\psi$ we write $\psi^\mu = \prod_y \psi(y)^{\mu_y}$.
 
 \begin{theorem}
 \label{thm:upper-d}
@@ -2607,8 +2601,7 @@ and $c_\psi \leq 4(2^d - 1)\, c_T$.
 \end{theorem}
 
 For $d = 1$ the letter counts are the weights, $t(m, 1) = 4(m - h(m))$,
-and the constant is $4$: items~2 and~3 reduce to
-Theorem~\ref{thm:transfer}.
+and items~2 and~3 reduce to Theorem~\ref{thm:transfer}.
 
 \begin{proof}[Proof of Theorem~\ref{thm:upper-d}, item 1]
 Every $x$ has one letter count, and every $\mu \in \mathcal{M}_{m,d}$ is the
@@ -2628,9 +2621,7 @@ integers is $\binom{m + q - 1}{q - 1}$, and $\mu \mapsto (\mu_y)_{y \neq
 depends only on $\mu(x)$.
 \end{proof}
 
-Isolating the strings of letter count $\mu$ by counting each letter
-separately would cost an AND of $d$ literals per block and letter. The
-following lemma replaces the $q$ letter counts by $q - 1$ Hamming
+The following lemma replaces the $q$ letter counts by $q - 1$ Hamming
 weights of parity columns, which CNOT gates compute.
 
 \begin{lemma}
@@ -2684,21 +2675,20 @@ Apply to $R_U$ the carry-save weight circuit of Lemma~\ref{lem:weight},
 which uses exactly $m - h(m)$ Toffoli gates and further fresh wires,
 leaves $R_U$ unchanged, and leaves $\ell = \ceil{\log_2(m+1)}$ digit
 wires holding the binary digits of $\abs{\pi_U(x)}$, the other wires it
-touched
-holding arbitrary functions of $x$. Realize each Toffoli by the
+touched holding arbitrary functions of $x$. Realize each Toffoli by the
 postselected Toffoli of Lemma~\ref{lem:toffoli}, which consumes four
 resource wires, multiplies by a nonzero scalar, and leaves the resource
 wires in fixed stabilizer states. In all $(2^d - 1)(m - h(m))$ Toffoli
-gates and $t(m, d)$ copies of $T$ are used, and since every gate
-permutes the basis strings of the data and fresh wires, the register
-holds, with $G(x)$ the values of the remaining fresh wires,
-$\ket{\abs{\pi_U(x)}}$ the binary digits on the digit wires of $U$, and
-$\tau$ a fixed stabilizer state on the resource wires, a nonzero
-multiple of
+gates and $t(m, d)$ copies of $T$ are used. Every gate permutes the
+basis strings of the data and fresh wires, so the register holds a
+nonzero multiple of
 \begin{equation*}
     \sum_x \ket{x} \otimes \ket{G(x)} \otimes \bigotimes_U
-    \ket{\abs{\pi_U(x)}} \otimes \tau .
+    \ket{\abs{\pi_U(x)}} \otimes \tau ,
 \end{equation*}
+with $G(x)$ the values of the remaining fresh wires,
+$\ket{\abs{\pi_U(x)}}$ the binary digits on the digit wires of $U$, and
+$\tau$ a fixed stabilizer state on the resource wires.
 
 Project each digit wire of each $U$ by $(\I \pm Z)/2$ onto the
 corresponding binary digit of $p_U(\mu)$, which is at most $m < 2^\ell$;
@@ -2827,8 +2817,6 @@ p_b p_{ab})$. The difference is $(N_n/3D_3)(p_a - p_b)(p_a p_b + 2
 p_{ab})$, and $6 D_3 = D(D+1)(D+2)$.
 \end{proof}
 
-The values are $\nu_1 = 1/2$, $\nu_2 = 1$, and $\nu_3 = 3$.
-
 \begin{lemma}
 \label{lem:reduction}
 Let $\psi$ be a non-stabilizer vector on $d$ qubits. There are a Clifford
@@ -2841,7 +2829,7 @@ vector; the map $\psi \mapsto v$ is a postselected map.
 \begin{proof}
 Normalize $\psi$. If $d = 1$ take $C = \I$ and no projection. Let $d
 \geq 2$. Lemma~\ref{lem:paulitest} gives $P \neq \I$ with $0 <
-\abs{\braket{\psi}{P\psi}} < 1$, and Lemma~\ref{lem:transitive} a
+\abs{\braket{\psi}{P\psi}} < 1$, and Lemma~\ref{lem:transitive} gives a
 Clifford $C$ with $C P C^\dagger = Z_1$. Write $\phi = C\psi = \ket{0}
 \otimes a + \ket{1} \otimes b$ with $a, b$ on $d - 1$ qubits, $p_a =
 \norm{a}^2$, $p_b = \norm{b}^2$. Then $p_a + p_b = 1$ and $p_a - p_b =
@@ -2860,10 +2848,9 @@ Equation~\eqref{eq:f}, and in each case $\abs{v_0}^2 \abs{v_1}^2
 (\abs{v_0}^2 - \abs{v_1}^2) = 0$.
 
 If every $v_s$ were zero or a stabilizer state, every summand on the
-left of Equation~\eqref{eq:moments}, Lemma~\ref{lem:moments}, with $n
-= d - 1$ would vanish, while
-the right side is $\nu_{d-1} (p_a - p_b)(p_a p_b + 2 p_{ab}) \neq 0$. So
-some $v_s$ is a non-stabilizer single-qubit vector. Writing $s =
+left of Equation~\eqref{eq:moments} with $n = d - 1$ would vanish,
+while the right side is $\nu_{d-1} (p_a - p_b)(p_a p_b + 2 p_{ab}) \neq
+0$. So some $v_s$ is a non-stabilizer single-qubit vector. Writing $s =
 C'^\dagger \ket{0^{d-1}}$ up to phase for a Clifford $C'$, the map $\psi
 \mapsto v_s$ is the Clifford $(\I \otimes C') C$ followed by the
 restriction of the last $d - 1$ qubits to $0$.
@@ -2899,13 +2886,6 @@ Taking logarithms, dividing by $m$, and passing to the limit gives $c_v
 \geq c_T/3$. For $d = 1$ the map $\Pi$ is the identity, which gives the
 single-qubit forms.
 \end{proof}
-
-The identities above were also checked numerically: the expansion and
-the count at $d \leq 3$, the injectivity of Lemma~\ref{lem:parity} at
-$d \leq 5$, the counting circuit on every input with the Toffoli count
-$(2^d - 1)(m - h(m))$ at $d \leq 3$, Equation~\eqref{eq:design} at $n
-\leq 2$, Equation~\eqref{eq:moments} at $n \leq 3$, and
-Lemma~\ref{lem:reduction} on random states and on the CCZ state.
 
 \begin{proof}[Proof of Proposition~\ref{prop:ccz}]
 Let $\op{CCZ}_{abc}$ be the gate on three qubits $a, b, c$ with
@@ -2998,7 +2978,7 @@ $\csym \leq c_\ccz$ gives the single-qubit chain.
 The lower bound in Equation~\eqref{eq:lower-d} holds with the same
 constant for non-stabilizer states $\psi_m$ on $d(m)$ qubits, whatever
 the growth of $d(m)$, because its proof has no $d$-dependence:
-Lemma~\ref{lem:reduction} produces a non-stabilizer single-qubit vector
+Lemma~\ref{lem:reduction} gives a non-stabilizer single-qubit vector
 $v_m = \Pi_m \psi_m$ for every $d$, Equation~\eqref{eq:cpsi-mono} gives
 $\chi(\psi_m^{\otimes m}) \geq \chi(v_m^{\otimes m})$, and
 Theorem~\ref{thm:converse} with the monotonicity of
