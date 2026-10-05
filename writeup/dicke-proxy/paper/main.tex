@@ -3380,14 +3380,11 @@ Equations~\eqref{eq:rank2}, \eqref{eq:six}, \eqref{eq:chain}, and
 Equation~\eqref{eq:d83} are instances of Proposition~\ref{prop:sym}, and
 each term is a stabilizer state as one of the vectors in
 Equation~\eqref{eq:uv}, as the indicator of one or two points, or as a
-phased indicator of a flat. The witnesses in Equation~\eqref{eq:W} for
-$n = 4, \dots, 8$ with the symmetric $\wst{5}$ decomposition, and
-Equations~\eqref{eq:rank2}, \eqref{eq:six}, \eqref{eq:chain},
-\eqref{eq:d72}, \eqref{eq:d83}, and Equation~\eqref{eq:d82} are each
-machine-checked against the canonical-form definition of a stabilizer
-state; an independent six-term decomposition of $\dk{8}{2}$ found by an
-annealing search is verified in exact arithmetic.
-On nine qubits, decompositions found by an annealing search and
+phased indicator of a flat. Every witness above, the symmetric
+$\wst{5}$ decomposition included, is machine-checked against the
+canonical-form definition of a stabilizer state, and an independent
+six-term decomposition of $\dk{8}{2}$ found by an annealing search is
+verified in exact arithmetic. On nine qubits, decompositions found by an annealing search and
 verified in exact arithmetic give $\chi(\dk{9}{2}) \leq 8$,
 $\chi(\dk{9}{3}) \leq 8$, and $\chi(\dk{9}{4}) \leq 6$; these are the
 upper bounds of the row $n = 9$ of Figure~\ref{fig:pascal}.
@@ -3533,17 +3530,15 @@ computation)]
 (a) The list is produced by closing the orbit of $\ket{0^n}$ under the
 Clifford generators in floating point and rounding, which is exact
 because every entry of a stabilizer state divided by its first nonzero
-entry is one of $0, \pm 1, \pm i$.
-
-None of this is trusted: the certificate rechecks the count against
-$N_n$, pairwise non-parallelism by comparing canonical projective
-representatives (each vector
+entry is one of $0, \pm 1, \pm i$. None of this is trusted: the
+certificate rechecks the count against $N_n$, pairwise non-parallelism
+by comparing canonical projective representatives (each vector
 multiplied by the conjugate of its first nonzero entry and divided by
 the greatest common divisor of its real and imaginary parts), and
 membership in $\Stab_n$ by recovering the parametrization in
-Equation~\eqref{eq:canonical} from the support, which must be an affine subspace
-of size $2^d$, and from the phases at the coordinate points and their
-pairwise sums, which are then checked at every point.
+Equation~\eqref{eq:canonical} from the support, which must be an affine
+subspace of size $2^d$, and from the phases at the coordinate points and
+their pairwise sums, which are then checked at every point.
 
 (b) Fix a target $\delta = \delta_{n,k}$ and a support point $p_0$ of
 $\delta$. The $\integer[i]$-linear map
@@ -3558,9 +3553,9 @@ if $\rho(s)$ and $\rho(s')$ are parallel: if $\lambda s + \lambda' s' =
 \lambda s' = \mu \delta$ with $\mu \neq 0$ because $s$ and $s'$ are not
 parallel.
 
-The computation evaluates $\rho$ on
-$\mathcal{S}_n$, groups canonical representatives of the nonzero residues, lists
-every pair inside a group, and re-solves each pair exactly over $\Qi$.
+The computation evaluates $\rho$ on $\mathcal{S}_n$, groups canonical
+representatives of the nonzero residues, lists every pair inside a
+group, and re-solves each pair exactly over $\Qi$.
 
 (c) Each generator of $G_5$ acts on $\integer[i]^{32}$ by a signed
 permutation of coordinates, a diagonal fourth-root scaling, or
@@ -3615,10 +3610,8 @@ operators by $\nu$ turns the lift equation into
 \end{equation*}
 so one table of the $1 + 4 \times 2^5$ options per term serves all
 $2^{10}$ twists. The equation is solved exactly for every
-$(\mathcal{D}', \nu)$ by
-meet in the middle on the integer hashes, every match re-checked by
-summing the option vectors, every solution mapped back by $\I \otimes
-\nu$ and re-verified. Exactly one term set results; it is checked to be
+$(\mathcal{D}', \nu)$, every solution mapped back by $\I \otimes \nu$
+and re-verified. Exactly one term set results; it is checked to be
 Equation~\eqref{eq:six} and to be invariant under the extensions of the
 generators of $J_5$.
 
@@ -3698,13 +3691,11 @@ The uniqueness statements of Proposition~\ref{prop:exact} and the bound
 $\chi(\dk{7}{2}) \geq 4$ rest on exact computations whose every decision
 is an integer equality or a rational linear solve, with a stored record
 of counts and hashes. The bound $\chi(\dk{7}{2}) \geq 5$ rests on the
-batched computation of
-Appendix~\ref{app:exclusion}, in which candidates are generated modulo a
-prime, filtered in floating point with a measured margin, and decided
-exactly if they survive, with the certificate policy stated there; its
-consequences at $(8,2)$, $(8,3)$, and $(9,4)$ add only slice
-monotonicity. No lower bound other than $\chi \geq 2$ and the linear
-bound is machine-checked.
+batched computation of Appendix~\ref{app:exclusion}, in which
+candidates are generated modulo a prime and decided exactly, with the
+certificate policy stated there; its consequences at $(8,2)$, $(8,3)$,
+and $(9,4)$ add only slice monotonicity. No lower bound other than
+$\chi \geq 2$ and the linear bound is machine-checked.
 
 \section{Proofs for Section~\ref{sec:second}: the second layer and two
 copies of the \texorpdfstring{$W$}{W} state}
