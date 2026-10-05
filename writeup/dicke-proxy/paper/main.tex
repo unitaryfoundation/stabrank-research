@@ -1018,10 +1018,11 @@ state $\phi$, satisfies $\chi(\psi) \leq 4 \times 3^{(n-3)/4} < 1.755
 e^{i\pi/4} \ket{1}$ satisfies $c_T \leq \csym \leq \log_2(3)/4$.
 \end{corollary}
 
-If $\chi(\dk{2m}{m}) \leq 2^{e m}$ for some $e > 0$ and all sufficiently
-large $m$, then $\chi(T^{\otimes m}) \leq (m + 1) 2^{e m}$ for the same
-$m$ by Equation~\eqref{eq:middle}, so any such $e < 0.3963$ would
-improve the record upper bound for the magic state.
+If $\chi(\dk{2m}{m}) \leq 2^{\alpha m}$ for some $\alpha > 0$ and all
+sufficiently large $m$, then $\chi(T^{\otimes m}) \leq (m + 1)
+2^{\alpha m}$ for the same $m$ by Equation~\eqref{eq:middle}, so any
+such $\alpha < 0.3963$ would improve the record upper bound for the
+magic state.
 
 The exponent $\log_2(3)/4$ is the one proved
 in~\cite{qassim2021improved} for the magic state $T$ and the face state
@@ -1163,9 +1164,16 @@ This subsection proves the one layer constant known to be positive,
 $c^{*}_1 = 1/2$, that is, the exact rank of the $W$ states, together
 with the linear lower bound at every layer that follows from it. The
 proofs use the conventions of Appendix~\ref{app:conventions}: the
-function form of the Pauli action, Equation~\eqref{eq:pauli}, the
-projector $\Pi^{\epsilon}_{Q} = (\I + \epsilon Q)/2$ onto the
-$\epsilon$-eigenspace of a Hermitian Pauli operator $Q$, and
+Pauli operators $X^a Z^b$ with $X$-part $a \in \F_2^n$ and $Z$-part $b
+\in \F_2^n$ and the function form of their action,
+Equation~\eqref{eq:pauli}, which involves the inner product $\ip{z}{x}
+= \sum_i z_i x_i$ over $\F_2$; the Lagrangian $\mathcal{L}_s$ of a
+stabilizer state $s$, the $n$-dimensional subspace of the pairs $(a, b)
+\in \F_2^{2n}$ for which $X^a Z^b s$ is a scalar multiple of $s$; the
+Iverson bracket $[\mathsf{P}]$, equal to $1$ if the statement
+$\mathsf{P}$ holds and to $0$ otherwise; the projector
+$\Pi^{\epsilon}_{Q} = (\I + \epsilon Q)/2$ onto the
+$\epsilon$-eigenspace of a Hermitian Pauli operator $Q$; and
 Lemma~\ref{lem:projections}, by which neither a Pauli projector nor a
 coordinate restriction increases the stabilizer rank $\chi$.
 
@@ -1409,10 +1417,10 @@ $\alpha_x$ nonzero.
 \end{corollary}
 
 \begin{proof}[Proof of Corollary~\ref{thm:linear}]
-Fix a set $S \subseteq \{1, \dots, n\}$ of size $k - 1$ and restrict the
-coordinates $x_p$ with $p \in S$ to $1$; by Lemma~\ref{lem:projections},
+Fix a set $B \subseteq \{1, \dots, n\}$ of size $k - 1$ and restrict the
+coordinates $x_p$ with $p \in B$ to $1$; by Lemma~\ref{lem:projections},
 this does not increase $\chi$. The strings of weight $k$ that survive
-are exactly the indicators of $S \cup \{p\}$ with $p \notin S$, so the
+are exactly the indicators of $B \cup \{p\}$ with $p \notin B$, so the
 restricted vector is the $W$ state $\wst{n-k+1}$ on the remaining $n -
 k + 1$ qubits, or a weighted $W$ state with $n - k + 1$ nonzero
 coefficients in the weighted case. Theorem~\ref{thm:W} gives the bound.
@@ -1446,8 +1454,10 @@ We identify an edge $\{i, j\}$ of a graph on the vertex set $\{1, \dots,
 v\}$ with the string $e_i + e_j$, and for a graph $G$ with edge set
 $E(G)$ write $\chi(G) = \chi(\ind{E(G)})$ for the rank of the indicator
 of its edge set, a vector on $v$ qubits supported in the weight-two
-layer; thus $\delta_{n,2} = \ind{E(K_n)}$ and $\ind{E(K_{a,b})} =
-\delta_{a,1} \otimes \delta_{b,1}$. Write
+layer; thus $\delta_{n,2} = \ind{E(K_n)}$ for the complete graph $K_n$
+and $\ind{E(K_{a,b})} = \delta_{a,1} \otimes \delta_{b,1}$ for the
+complete bipartite graph $K_{a,b}$ with sides $\{1, \dots, a\}$ and
+$\{a + 1, \dots, a + b\}$. Write
 \begin{equation}
     \label{eq:gamma}
     \gamma(a, b) = \chi(\wst{a} \otimes \wst{b}),
@@ -1469,21 +1479,21 @@ $k = 2$, since $\binom{n}{2}/n^2$ tends to $1/2$.
 \begin{theorem}
 \label{thm:tile16}
 Let $G$ be the graph on $\{1, \dots, 7\}$ consisting of the complete
-graph $K_6$ on $S = \{2, \dots, 7\}$ together with the pendant edge
+graph $K_6$ on $B = \{2, \dots, 7\}$ together with the pendant edge
 $\{1, 7\}$, so that its edge set $E(G)$ has $16$ elements, and let
 $\chi(G) = \chi(\ind{E(G)})$ be the rank of the indicator of $E(G)$,
 each edge $\{i, j\}$ read as the string $e_i + e_j \in \F_2^7$ with
 $e_i$ the unit string of position $i$. Then $\chi(G) = 3$. Explicitly,
-write $x_S$ for the restriction of a string $x \in \F_2^7$ to the
-coordinates in $S$, let $A = \{x \in \F_2^7 : x_1 = 0,\ \abs{x_S} \in
+write $x_B$ for the restriction of a string $x \in \F_2^7$ to the
+coordinates in $B$, let $A = \{x \in \F_2^7 : x_1 = 0,\ \abs{x_B} \in
 2\integer\}$, an affine subspace of dimension $5$ with indicator
 $\ind{A}$, and let $\tau_A$ be the vector with amplitude
-$(-1)^{\binom{\abs{x_S}}{2}}$ at each $x \in A$ and $0$ elsewhere; with
-$e_S = \sum_{i \in S} e_i$ the string with ones exactly on $S$,
+$(-1)^{\binom{\abs{x_B}}{2}}$ at each $x \in A$ and $0$ elsewhere; with
+$e_B = \sum_{i \in B} e_i$ the string with ones exactly on $B$,
 \begin{equation}
     \label{eq:tile16}
     \ind{E(G)} = \frac{1}{2} \ind{A} - \frac{1}{2} \tau_A + \bigl(
-    \ket{e_1 + e_7} - \ket{e_S} \bigr),
+    \ket{e_1 + e_7} - \ket{e_B} \bigr),
 \end{equation}
 and all three terms are stabilizer states. Consequently the constant
 $c^{*} = \lim_n \chi(\dk{n}{2}) / n^2$ of Equation~\eqref{eq:tiling},
@@ -1492,8 +1502,10 @@ with $\dk{n}{2}$ the Dicke state of weight two on $n$ qubits, satisfies
     \label{eq:cstar-bound}
     c^{*} \leq \frac{3}{32},
     \qquad
-    \chi(\dk{n}{2}) \leq \frac{3}{32} n^2 + o(n^2).
+    \chi(\dk{n}{2}) \leq \frac{3}{32} n^2 + o(n^2),
 \end{equation}
+where $o(n^2)$ is a term whose ratio to $n^2$ tends to $0$ as $n \to
+\infty$.
 \end{theorem}
 
 In the normalization by $\binom{n}{2}$ the bound $c^{*} \leq 3/32$ is
@@ -1543,9 +1555,10 @@ equals $c^{**}$. In particular $c^{*} = 0$ if and only if $c^{**} =
 \end{theorem}
 
 By Theorem~\ref{thm:sandwich}, $c^{*} > 0$ if and only if $\gamma(m, m)
-= \Theta(m^2)$: positivity at the second layer is the question whether
-two copies of a $W$ state have quadratic rank, and the rest of this
-subsection concerns $\wst{a} \otimes \wst{b}$.
+= \Omega(m^2)$, and since $\gamma(m, m) \leq m^2$ always, positivity at
+the second layer is the question whether two copies of a $W$ state have
+quadratic rank; the rest of this subsection concerns $\wst{a} \otimes
+\wst{b}$.
 
 For the rest of this subsection $a, b \geq 1$, $L = \{1, \dots, a\}$ and
 $R = \{a + 1, \dots, a + b\}$ are the two sets of qubits, $n = a + b$,
@@ -1728,7 +1741,8 @@ $n$ & $k$ & $\chi$ & lower bound & upper bound (witness) & status \\
 \caption{Stabilizer rank of $\dk{n}{k}$ for $n \leq 8$. Every upper
 bound is an explicit identity of Appendix~\ref{app:exact}, and every
 witness is machine-checked against the canonical-form definition of a
-stabilizer state. Lower bounds marked exclusion rest on the exact
+stabilizer state (Appendix~\ref{app:conventions}). Lower bounds marked
+exclusion rest on the exact
 computation
 of Appendix~\ref{app:exclusion}; where enumeration
 is listed, the exhaustive search of Appendix~\ref{app:exact}
@@ -1783,9 +1797,9 @@ the product inequality of Theorem~\ref{thm:layerconst}, $c^{*}_3 > 0$
 implies $c^{*}_2 > 0$.
 
 The second is whether $c^{*}_2 > 0$, that is, whether $\chi(\dk{n}{2}) =
-\Theta(n^2)$. By the inequalities $c^{**}/4 \leq c^{*} \leq c^{**}/2$ of
+\Omega(n^2)$. By the inequalities $c^{**}/4 \leq c^{*} \leq c^{**}/2$ of
 Section~\ref{sec:second} this is equivalent to $\gamma(m, m) =
-\Theta(m^2)$, the question whether two tensored $W$ states have
+\Omega(m^2)$, the question whether two tensored $W$ states have
 quadratic rank, with the multiplicative side of
 Equation~\eqref{eq:twosided-gamma} as the expected answer.
 
@@ -1802,7 +1816,8 @@ The conjecture holds at every cell with $ab \leq 20$
 (Proposition~\ref{prop:gamma-small} and Theorem~\ref{thm:wproduct}). The
 first cells whose values can refute it are $(3,7)$, $(3,8)$, and
 $(4,6)$, at each of which the value $5$ would refute it. It would give
-$\chi(\dk{n}{2}) = \Theta(n^2)$ with $1/16 \leq c^{*} \leq 3/32$.
+$1/16 \leq c^{*} \leq 3/32$, so the rank of $\dk{n}{2}$ would be
+quadratic in $n$.
 
 One route to the conjecture is separability. For $c > 0$, call an
 optimal decomposition $\mathcal{D}$ of $\psi_{a,b}$ $c$-separable if
@@ -3662,16 +3677,16 @@ with $X^a Z^z s \in \{\pm s, \pm i s\}$ (Appendix~\ref{app:conventions}).
 
 \begin{proof}[Proof of Theorem~\ref{thm:tile16}]
 The first two terms have affine support $A$ and phases $1$ and
-$(-1)^{\binom{\abs{x_S}}{2}}$, the latter an $\F_2$-quadratic form in
-the coordinates since $\binom{\abs{x_S}}{2} \equiv \sum_{i < j \in S}
+$(-1)^{\binom{\abs{x_B}}{2}}$, the latter an $\F_2$-quadratic form in
+the coordinates since $\binom{\abs{x_B}}{2} \equiv \sum_{i < j \in B}
 x_i x_j$ modulo $2$, so they are stabilizer states. By
-Proposition~\ref{prop:sym} applied on the six coordinates of $S$, their
-sum is the indicator of $\{x : x_1 = 0,\ \abs{x_S} \equiv 2 \pmod 4\}$;
-inside $S$ the weights congruent to $2$ modulo $4$ are $2$ and $6$, so
-this is $\ind{E(K_6)} + \ket{e_S}$. The third term is supported on
-the two-point set $\{e_1 + e_7, e_S\}$, an affine line, with the
+Proposition~\ref{prop:sym} applied on the six coordinates of $B$, their
+sum is the indicator of $\{x : x_1 = 0,\ \abs{x_B} \equiv 2 \pmod 4\}$;
+inside $B$ the weights congruent to $2$ modulo $4$ are $2$ and $6$, so
+this is $\ind{E(K_6)} + \ket{e_B}$. The third term is supported on
+the two-point set $\{e_1 + e_7, e_B\}$, an affine line, with the
 phase $(+1, -1)$, so it is a stabilizer state. Adding, the terms at
-$e_S$ cancel and $\ind{E(K_6)} + \ket{e_1 + e_7} = \ind{E(G)}$
+$e_B$ cancel and $\ind{E(K_6)} + \ket{e_1 + e_7} = \ind{E(G)}$
 remains, so $\chi(G) \leq 3$.
 
 For the lower bound, restrict $x_7 = 1$: the surviving edges are the six
