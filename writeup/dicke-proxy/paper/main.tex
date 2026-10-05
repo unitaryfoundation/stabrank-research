@@ -2297,8 +2297,9 @@ on three qubits is
 \end{equation}
 The second form gives $\chi(\ccz) \leq 2$, and $\ccz$ is not a
 stabilizer state. A stabilizer state supported on the whole cube
-$\F_2^3$ has $d = 3$ in Equation~\eqref{eq:canonical}, so $y \mapsto x_0
-+ Wy$ is an affine bijection of $\F_2^3$, which preserves the degree of
+$\F_2^3$ has dimension $3$ in the canonical form of
+Equation~\eqref{eq:canonical}, so $y \mapsto x_0 + Wy$ there is an
+affine bijection of $\F_2^3$, which preserves the degree of
 a polynomial over $\F_2$; its amplitude at $x = x_0 + Wy$ is $i^{r(y)}$
 with $r$ as in Equation~\eqref{eq:phase}. If $i^{r(y)} = (-1)^{x_1 x_2
 x_3}$, then $r$ takes only even values, so all $l_j$ are even and $r/2$
@@ -2376,8 +2377,9 @@ vector $\psi = a\ket{0} + b\ket{1}$,
     \Xi\, \psi^{\otimes 6} = \frac{f(a, b)}{4\sqrt 2}\, \ccz .
 \end{equation}
 This is the six-copy protocol of~\cite{rizzo2026universal} with one
-accepted outcome pattern kept, $X^{\otimes 6} = Z^{\otimes 6} = -1$,
-then $Z_1 = Z_2 = +1$, then $X_3 = +1$. The other accepted patterns give
+accepted outcome pattern kept: the eigenvalue $-1$ for both $X^{\otimes
+6}$ and $Z^{\otimes 6}$, then $+1$ for $Z_1$ and $Z_2$, then $+1$ for
+$X_3$. The other accepted patterns give
 $\ccz$ up to a Pauli operator, which is why the protocol needs a
 correction to be deterministic on its accepted set; for a rank
 inequality one branch suffices and no correction is used.
@@ -2715,8 +2717,10 @@ with no sign.
 
 Let $D = 2^n$, and let $\Pi^{(3)}$ be the projector onto the symmetric
 subspace of $(\complex^D)^{\otimes 3}$, of dimension $D_3 =
-\binom{D+2}{3}$, namely $\Pi^{(3)} = \frac{1}{6} \sum_{\sigma \in S_3}
-W_\sigma$ with $W_\sigma$ permuting the three factors. The stabilizer
+\binom{D+2}{3}$, namely $\Pi^{(3)} = \frac{1}{6} \sum_{\sigma}
+W_\sigma$, the sum over the six permutations $\sigma$ of three
+elements, with $W_\sigma$ the unitary permuting the three factors
+according to $\sigma$. The stabilizer
 states form a complex projective $3$-design, a theorem proved
 independently in~\cite{kueng2015qubit, webb2016clifford,
 zhu2017multiqubit}: with $\Stab_n$ the set of $N_n$ unit
