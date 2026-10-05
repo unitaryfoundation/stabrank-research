@@ -1950,9 +1950,8 @@ by the qubits $1, \dots, n$; $e_j$ is the string with a single $1$ in
 position $j$, $e_F = \sum_{j \in F} e_j$ is the string with ones exactly
 on a set $F$ of positions, $0^n$ and $1^n$ are the constant strings,
 $\abs{x}$ is the Hamming weight, and $\ip{z}{x} = \sum_j z_j x_j$ is the
-inner product over $\F_2$. When bits are added as integers rather than
-in $\F_2$ we say so. For a statement $\mathsf{P}$, the Iverson bracket
-$[\mathsf{P}]$ is $1$ if $\mathsf{P}$ holds and $0$ otherwise.
+inner product over $\F_2$. For a statement $\mathsf{P}$, the Iverson
+bracket $[\mathsf{P}]$ is $1$ if $\mathsf{P}$ holds and $0$ otherwise.
 
 The Pauli operators on $n$ qubits are, up to phase, the operators $X^a
 Z^z$ with $a, z \in \F_2^n$, acting by
@@ -2014,14 +2013,14 @@ For a stabilizer state $s$ the set
     s, \pm i s\} \bigr\}
 \end{equation*}
 is an $n$-dimensional subspace of $\F_2^{2n}$, the Lagrangian of
-$s$~\cite{aaronson2004improved}. A Lagrangian is its own commutant: the
-Pauli operators commuting with every $X^a Z^z$, $(a, z) \in
-\mathcal{L}_s$, are up to phase exactly those with $(a, z) \in
-\mathcal{L}_s$, since a maximal isotropic subspace of $\F_2^{2n}$ for
-the symplectic form is its own orthogonal complement. The computational
-basis vectors are the stabilizer states whose Lagrangian is $\{(0, z) :
-z \in \F_2^n\}$, since a vector fixed up to phase by every $Z^z$ is
-supported on a single point.
+$s$~\cite{aaronson2004improved}. A Lagrangian is its own commutant,
+since a maximal isotropic subspace of $\F_2^{2n}$ for the symplectic
+form is its own orthogonal complement: the Pauli operators commuting
+with every $X^a Z^z$, $(a, z) \in \mathcal{L}_s$, are up to phase
+exactly those with $(a, z) \in \mathcal{L}_s$. The computational basis
+vectors are the stabilizer states whose Lagrangian is $\{(0, z) : z \in
+\F_2^n\}$, since a vector fixed up to phase by every $Z^z$ is supported
+on a single point.
 
 Clifford unitaries map stabilizer states to stabilizer states. The ones
 used here are the Hadamard gate $H = (X + Z)/\sqrt 2$, always
@@ -2052,12 +2051,11 @@ least number of stabilizer states whose span contains $\psi$,
     \Span(\mathcal{D}) \bigr\},
 \end{equation}
 the minimum over finite sets $\mathcal{D}$ of $n$-qubit stabilizer
-states, and $\chi(0) = 0$. The rank is invariant under nonzero scalars, so we
-work with unnormalized vectors whenever convenient, and $\chi(\psi) = 1$
-exactly when $\psi$ is a scalar multiple of a stabilizer state. These
-conventions extend to $n = 0$: the space of zero qubits is $\complex$,
-its stabilizer states are the nonzero scalars, and $\chi(c) = 1$ for
-every $c \neq 0$.
+states, and $\chi(0) = 0$. The rank is invariant under nonzero scalars,
+so we work with unnormalized vectors whenever convenient, and
+$\chi(\psi) = 1$ exactly when $\psi$ is a scalar multiple of a
+stabilizer state. For $n = 0$ the space is $\complex$, its stabilizer
+states are the nonzero scalars, and $\chi(c) = 1$ for every $c \neq 0$.
 
 A decomposition of $\psi$ is a finite set
 $\mathcal{D}$ of stabilizer states with $\psi \in \Span(\mathcal{D})$;
@@ -2170,9 +2168,9 @@ suffices to treat $k \leq n/2$. The states $\dk{n}{0} = \ket{0^n}$ and
 $\dk{n}{n} = \ket{1^n}$ are stabilizer states.
 
 The symmetric subspace $\Sym_n = \Span(\dk{n}{0}, \dots, \dk{n}{n})$
-has dimension $n + 1$ and consists of the vectors whose amplitude
-depends only on the Hamming weight; a permutation-symmetric vector is
-the same thing as an element of $\Sym_n$. For $z \in \complex$ let
+has dimension $n + 1$ and consists of the permutation-symmetric
+vectors, those whose amplitude depends only on the Hamming weight. For
+$z \in \complex$ let
 $\phi_z = \ket{0} + z \ket{1}$, so that
 \begin{equation*}
     \phi_z^{\otimes n}(x) = z^{\abs{x}},
@@ -2260,12 +2258,11 @@ extends to
     \Span(\mathcal{D}) \bigr\},
 \end{equation*}
 the minimum over finite sets $\mathcal{D}$ of $m$-qubit stabilizer
-states, so that $\chi(U)$ is the least number of stabilizer states whose
-span contains $U$ and agrees with $\chi(\psi)$ of
-Equation~\eqref{eq:chi} when $U$ is the line through a nonzero vector
-$\psi$. This is the stabilizer rank of a subspace in the terminology
-of~\cite{bravyi2019simulation}; we call $\chi(U)$ the spanning number
-of $U$, and $\spn{m}$ is the spanning number of the symmetric subspace.
+states, which agrees with $\chi(\psi)$ of Equation~\eqref{eq:chi} when
+$U$ is the line through a nonzero vector $\psi$. This is the stabilizer
+rank of a subspace in the terminology of~\cite{bravyi2019simulation};
+we call $\chi(U)$ the spanning number of $U$, and $\spn{m}$ is the
+spanning number of the symmetric subspace.
 Proposition~\ref{prop:submult} proves $\spn{a + b} \leq \spn{a}
 \spn{b}$ and defines from it the exponent $\csym$ of
 Equation~\eqref{eq:csym}, whose existence is part of that proof.
