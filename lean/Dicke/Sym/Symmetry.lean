@@ -94,6 +94,24 @@ theorem symmetry_terms {n : ℕ} {a z : Fin n → ZMod 2} {μ : ℂ} (hμ : IsHe
     rw [stabRankP_pauliProj_eq_of_anticomm hμ hφ hμ' hanti, hopt] at h1
     omega
 
+/-- **The sign is the sign of `φ`**: if `μ X^a Z^z φ = φ`, every term of an
+    optimal decomposition satisfies `μ X^a Z^z s = s` (the sign `-` is
+    excluded, since the projector `(1 + μ X^a Z^z)/2` fixes `φ` and would
+    kill `s`). -/
+theorem symmetry_terms_eq {n : ℕ} {a z : Fin n → ZMod 2} {μ : ℂ} (hμ : IsHermPauli a z μ)
+    {φ : Fin (2 ^ n) → ℂ} (hφ : μ • pauliVec a z φ = φ)
+    (S : Finset (Fin (2 ^ n) → ℂ)) (hS : ∀ σ ∈ S, IsStabP 2 σ)
+    (hspan : φ ∈ Submodule.span ℂ (S : Set (Fin (2 ^ n) → ℂ))) (hopt : S.card = stabRankP 2 φ) :
+    ∀ s ∈ S, μ • pauliVec a z s = s := by
+  intro s hs
+  rcases symmetry_terms hμ (Or.inl hφ) S hS hspan hopt s hs with h | h
+  · exact h
+  · exfalso
+    have hkill : pauliProj a z μ s = 0 := (pauliProj_eq_zero_iff _ _ _ _).mpr h
+    have h1 := stabRankP_pauliProj_add_one_le hμ φ S hS hspan hs hkill
+    rw [(pauliProj_eq_self_iff _ _ _ _).mpr hφ] at h1
+    omega
+
 /-- The symmetry lemma in eigenvector form: every term of an optimal
     decomposition is an eigenvector of `X^a Z^z`. -/
 theorem symmetry_terms_eigen {n : ℕ} {a z : Fin n → ZMod 2} {μ : ℂ} (hμ : IsHermPauli a z μ)

@@ -78,6 +78,8 @@ import Dicke.Sym.Commutant
 import Dicke.Sym.Symmetry
 import Dicke.Sym.Block
 import Dicke.Sym.Gamma
+import Dicke.Sym.Parity
+import Dicke.Sym.Bipartite
 import Dicke.Sym.Audit
 import Dicke.Lift.Phi
 import Dicke.Lift.FiveBlock

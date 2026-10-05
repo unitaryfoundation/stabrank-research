@@ -174,6 +174,54 @@ theorem tensorP_wVec_terms_zsym (a b : ℕ) (ha : 1 ≤ a) (hb : 1 ≤ b)
   rw [one_smul] at h1 h2
   exact ⟨h1, h2⟩
 
+/-- **Every term of an optimal decomposition of `W_a ⊗ W_b` is supported on
+    the strings of bidegree (odd, odd)** (the consequence of Lemma
+    `lem:symmetry` stated in the paper): `Z_L s = -s`, `Z_R s = -s`, and
+    `s(x) ≠ 0` forces `|x_L|` and `|x_R|` odd. -/
+theorem tensorP_wVec_terms_odd_odd (a b : ℕ) (ha : 1 ≤ a) (hb : 1 ≤ b)
+    (S : Finset (Fin (2 ^ (a + b)) → ℂ)) (hS : ∀ σ ∈ S, IsStabP 2 σ)
+    (hspan : tensorP 2 (wVec a) (wVec b) ∈ Submodule.span ℂ (S : Set (Fin (2 ^ (a + b)) → ℂ)))
+    (hopt : S.card = gamma a b) :
+    ∀ s ∈ S, pauliVec 0 (indic (leftBlock a b)) s = -s
+      ∧ pauliVec 0 (indic (rightBlock a b)) s = -s
+      ∧ ∀ x, s ((digitsP 2 (a + b)).symm x) ≠ 0 →
+          Odd (hammingWeight (splitLP x)) ∧ Odd (hammingWeight (splitRP x)) := by
+  intro s hs
+  have h := wBlock_tensorP_wVec a b ha hb
+  have hL := h.zsym_block 0
+  have hR := h.zsym_block 1
+  simp only [Matrix.cons_val_zero, Matrix.cons_val_one] at hL hR
+  have hherm : ∀ w : Fin (a + b) → ZMod 2, IsHermPauli 0 w (-1) := by
+    intro w
+    unfold IsHermPauli
+    rw [zdot_zero_right, pow_zero, mul_one, neg_one_sq]
+  have h1 := symmetry_terms_eq (hherm (indic (leftBlock a b)))
+    (by rw [hL, smul_smul, neg_one_mul, neg_neg, one_smul]) S hS hspan hopt s hs
+  have h2 := symmetry_terms_eq (hherm (indic (rightBlock a b)))
+    (by rw [hR, smul_smul, neg_one_mul, neg_neg, one_smul]) S hS hspan hopt s hs
+  have hodd : ∀ w : Fin (a + b) → ZMod 2, (-1 : ℂ) • pauliVec 0 w s = s →
+      ∀ x, s ((digitsP 2 (a + b)).symm x) ≠ 0 → Odd (zdot w x) := by
+    intro w hw x hx
+    have h' := congrFun hw ((digitsP 2 (a + b)).symm x)
+    rw [Pi.smul_apply, pauliVec_zero_apply, smul_eq_mul] at h'
+    rcases Nat.even_or_odd (zdot w x) with he | ho
+    · rw [he.neg_one_pow] at h'
+      exact absurd (by linear_combination -h' / 2) hx
+    · exact ho
+  have hneg : ∀ w : Fin (a + b) → ZMod 2, (-1 : ℂ) • pauliVec 0 w s = s →
+      pauliVec 0 w s = -s := by
+    intro w hw
+    have := congrArg (fun v => (-1 : ℂ) • v) hw
+    simp only at this
+    rw [smul_smul, neg_one_mul, neg_neg, one_smul, neg_one_smul] at this
+    exact this
+  refine ⟨hneg _ h1, hneg _ h2, fun x hx => ?_⟩
+  · have hx1 := hodd _ h1 x hx
+    have hx2 := hodd _ h2 x hx
+    rw [zdot_indic, card_filter_leftBlock] at hx1
+    rw [zdot_indic, card_filter_rightBlock] at hx2
+    exact ⟨hx1, hx2⟩
+
 /-- `γ(a, b) ≥ ⌈(a + b)/2⌉ - 1`. -/
 theorem gamma_ge_half_sum (a b : ℕ) (ha : 1 ≤ a) (hb : 1 ≤ b) :
     (a + b + 1) / 2 - 1 ≤ gamma a b := by

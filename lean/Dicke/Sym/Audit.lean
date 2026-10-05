@@ -3,7 +3,7 @@ Axiom audit of the symmetry layer `Dicke/Sym/`: every theorem below should
 depend only on `propext`, `Classical.choice`, and `Quot.sound`, and on no
 other axiom.
 -/
-import Dicke.Sym.Gamma
+import Dicke.Sym.Bipartite
 
 namespace StabRank
 
@@ -19,6 +19,7 @@ namespace StabRank
 #print axioms stabRankP_pauliProj_eq_of_anticomm
 #print axioms symmetry_terms
 #print axioms symmetry_terms_eigen
+#print axioms symmetry_terms_eq
 #print axioms symmetry_comm
 #print axioms WBlock.restrict
 #print axioms WBlock.prod_card_le_suppCard
@@ -29,6 +30,13 @@ namespace StabRank
 #print axioms two_block_lower
 #print axioms gamma_additive_lower
 #print axioms tensorP_wVec_terms_zsym
+#print axioms tensorP_wVec_terms_odd_odd
 #print axioms gamma_ge_half_sum
+#print axioms pauliVec_one_dickeVec
+#print axioms dicke_terms_parity
+#print axioms proj_proj_dickeVec_two
+#print axioms gamma_le_dicke_two
+#print axioms dickeVec_two_split
+#print axioms dicke_two_double_le
 
 end StabRank

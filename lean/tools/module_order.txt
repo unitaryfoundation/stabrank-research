@@ -68,4 +68,6 @@ Dicke.Sym.Commutant
 Dicke.Sym.Symmetry
 Dicke.Sym.Block
 Dicke.Sym.Gamma
+Dicke.Sym.Parity
+Dicke.Sym.Bipartite
 Dicke.Sym.Audit
