@@ -130,7 +130,7 @@ theorem isStabP_phiPow_of_one {z : ℂ} (hz : IsStabP 2 (phiPow z 1)) (m : ℕ) 
     rw [h]
     exact isStabP_single 2 0 _
   | succ m ih =>
-    show IsStabP 2 (powVecP 2 _ (m + 1))
+    change IsStabP 2 (powVecP 2 _ (m + 1))
     rw [← tensorP_powVecP]
     exact ih.tensor hz
 
