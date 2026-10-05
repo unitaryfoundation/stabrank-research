@@ -77,6 +77,7 @@
 \newcommand{\eff}{\op{eff}}
 \newcommand{\Paulis}{\mathcal{P}}
 \newcommand{\hyp}{\mathcal{H}}
+\newcommand{\Ph}{\op{Ph}}
 
 \emergencystretch=1em
 
@@ -325,7 +326,15 @@ unnormalized, and $h(n)$ is the number of ones in the binary expansion of
 $n$. For $z \in \complex$ let $\phi_z = \ket{0} + z \ket{1}$, so that $T
 = \phi_\omega$ and $\phi_z^{\otimes m} = \sum_k z^k \delta_{m,k} \in
 \Sym_m$; every single-qubit state is proportional to some $\phi_z$ or to
-$\ket{1}$. The exponent of the spanning number is
+$\ket{1}$. The symbols $X$, $Y$, and $Z$ are the Pauli matrices, $\I$
+is the identity, $H = (X + Z)/\sqrt{2}$ is the Hadamard gate, $\Ph =
+\op{diag}(1, i)$ is the phase gate, $\op{CNOT}(a, g)$ is the
+controlled-NOT gate with control $a$ and target $g$, and $\op{Toffoli}$
+is the gate on three qubits that flips the third when the first two are
+$1$; a gate subscripted by a qubit label acts on that qubit. A
+decomposition of a nonzero vector $\psi$ is a finite set of stabilizer
+states whose span contains $\psi$, and it is optimal if it has
+$\chi(\psi)$ elements. The exponent of the spanning number is
 \begin{equation}
     \label{eq:csym}
     \csym = \lim_{m \to \infty} \frac{\log_2 S(m)}{m},
@@ -333,7 +342,8 @@ $\ket{1}$. The exponent of the spanning number is
 and for a nonzero vector $\psi$ on any fixed number of qubits the
 exponent is $c_\psi = \lim_m m^{-1} \log_2 \chi(\psi^{\otimes m})$, with
 $c_T$ the case $\psi = T$. Both limits exist and equal the infimum of
-their sequences, by Fekete's lemma, since $S(a + b) \leq S(a)\, S(b)$,
+their sequences, by Fekete's lemma~\cite{fekete1923verteilung}, since
+$S(a + b) \leq S(a)\, S(b)$,
 proved in Appendix~\ref{app:spanning}, and $\chi(\psi^{\otimes (a +
 b)}) \leq \chi(\psi^{\otimes a})\, \chi(\psi^{\otimes b})$, proved in
 Appendix~\ref{app:conventions}. A state is a non-stabilizer state if it
@@ -429,15 +439,19 @@ magic-state conjecture is a statement about one explicit
 permutation-symmetric family. Items (d) and (e), with
 Theorem~\ref{thm:universal}, say that all non-stabilizer states on
 boundedly many qubits share the exponent of $T$ up to explicit constant
-factors. This includes states whose amplitudes lie outside the ring of
-Clifford$+T$ amplitudes, for which no gadget argument applies. The
+factors. This includes states whose amplitudes lie outside the ring
+$\integer[1/\sqrt{2}, i]$ of Clifford$+T$ amplitudes, for which no
+gadget argument applies. The
 statement is about exponents: at small tensor powers, distinct Clifford
 orbits of magic states have different ranks~\cite{labib2026stabilizer}.
 
 The upper bound of Theorem~\ref{thm:universal} expands $\psi^{\otimes
 m}$ in the generalized Dicke basis of the symmetric subspace of $m$
-copies of $\complex^{2^d}$. That basis has $\binom{m + 2^d - 1}{2^d -
-1}$ elements, and each is prepared exactly by a postselected Clifford
+copies of $\complex^{2^d}$: the indicators of the sets of strings in
+$(\F_2^d)^m$ with a prescribed number of occurrences of each of the
+$2^d$ letters of $\F_2^d$ (Appendix~\ref{app:transfer}). That basis has
+$\binom{m + 2^d - 1}{2^d - 1}$ elements, and each is prepared exactly
+by a postselected Clifford
 circuit with $(2^d - 1)(m - h(m))$ Toffoli gates. No circuit preparing
 $\psi$ is involved. For $d = 1$ the basis is the Dicke basis and the
 bound is Equation~\eqref{eq:transfer-intro}.
@@ -460,8 +474,9 @@ of the papers cited are not used.
 \end{enumerate}
 
 The bound $\Omega(m^2/\log^2 m)$ of Corollary~\ref{cor:quadratic} was
-previously proved only for $T$ and for the equivalent $H$
-state~\cite{mehraban2024quadratic, gosset2026state}. It is asserted for
+previously proved only for $T$ and for its Clifford image
+$\cos(\pi/8) \ket{0} + \sin(\pi/8) \ket{1}$, the $H$ state of those
+papers~\cite{mehraban2024quadratic, gosset2026state}. It is asserted for
 every single-qubit magic state, for the exact rank, in a one-sentence
 remark
 of~\cite{mehraban2024quadratic}, without argument or constant. The lower
@@ -586,7 +601,7 @@ applies the $T$ gate $T_a = \op{diag}(1, \omega)$ to $a$, that is,
     (\I \otimes \bra{0})\, \op{CNOT}\, (\psi \otimes T)
     = T_a \psi .
 \end{equation*}
-The resource $S^{\dagger} T$ gives $T_a^{\dagger}\psi$ in the same way.
+The resource $\Ph^{\dagger} T$ gives $T_a^{\dagger}\psi$ in the same way.
 \end{lemma}
 
 \begin{proof}
@@ -595,7 +610,7 @@ measurement outcome postselected~\cite{bravyi2016trading}. Write $\psi
 = \sum_x \psi(x) \ket{x}$ and let $x_a$ be the bit on $a$.
 Then $\op{CNOT}(\ket{x} \otimes \ket{t}) = \ket{x}\ket{t \oplus x_a}$,
 and $\bra{0}$ on the target keeps the terms with $t = x_a$, whose
-coefficient is $\omega^{x_a}$. Since $S^{\dagger} T = \ket{0} +
+coefficient is $\omega^{x_a}$. Since $\Ph^{\dagger} T = \ket{0} +
 \omega^{-1}\ket{1}$, the second claim is the same computation.
 \end{proof}
 
@@ -637,7 +652,7 @@ the three injection ancillas having been deleted by restriction.
 The map is the four-$T$ Toffoli construction of~\cite{jones2013low} in
 the form of the temporary logical AND of~\cite{gidney2018halving}: the
 product $ab$ is computed into the resource qubit $g$ by CNOT gates and
-three $T$ gates injected by Lemma~\ref{lem:inject}, with $H$ and $S$ on
+three $T$ gates injected by Lemma~\ref{lem:inject}, with $H$ and $\Ph$ on
 $g$, then copied onto $c$ by $\op{CNOT}(g, c)$, and $g$ is erased by
 Lemma~\ref{lem:erase}; the measurement outcomes that would call for a
 Clifford correction in~\cite{jones2013low, gidney2018halving} are
@@ -1944,7 +1959,7 @@ supported on a single point.
 
 Clifford unitaries map stabilizer states to stabilizer states. The ones
 used here are the Hadamard gate $H = (X + Z)/\sqrt 2$, always
-normalized, the phase gate $S = \op{diag}(1, i)$, so that $S^{\otimes
+normalized, the phase gate $\Ph = \op{diag}(1, i)$, so that $\Ph^{\otimes
 n} \ket{x} = i^{\abs{x}} \ket{x}$, the controlled-$Z$ gate $CZ_{ij}
 \ket{x} = (-1)^{x_i x_j} \ket{x}$ and its product $M_n = \prod_{i <
 j} CZ_{ij}$ with $M_n \ket{x} = (-1)^{\binom{\abs{x}}{2}} \ket{x}$,
@@ -1952,7 +1967,7 @@ the controlled-NOT gate $\op{CNOT}(a, g)$ with control $a$ and target
 $g$, and for a permutation $\pi$ of $\{1, \dots, n\}$ the qubit
 permutation $P_\pi \ket{x_1 \cdots x_n} = \ket{x_{\pi^{-1}(1)} \cdots
 x_{\pi^{-1}(n)}}$. A gate subscripted by a qubit label acts on that
-qubit, as in $H_g$ or $S_a$. The one non-Clifford gate is the $T$ gate
+qubit, as in $H_g$ or $\Ph_a$. The one non-Clifford gate is the $T$ gate
 $\op{diag}(1, \omega)$ with $\omega = e^{i\pi/4}$, which we always write
 with its qubit label, $T_a$, to keep it apart from the magic state
 $T$.
@@ -2113,9 +2128,9 @@ are affine hyperplanes. Let
     v_{n,\beta} = \sum_{x \in E_{n,\beta}} i^{\abs{x}} \ket{x}
 \end{equation}
 be the unnormalized indicator of the parity class and its image under
-$S^{\otimes n}$; both are stabilizer states, $u_{n,\beta}$ as the
+$\Ph^{\otimes n}$; both are stabilizer states, $u_{n,\beta}$ as the
 indicator of the affine hyperplane $E_{n,\beta}$ and $v_{n,\beta}$ as
-its image under the Clifford unitary $S^{\otimes n}$. For an integer $k$
+its image under the Clifford unitary $\Ph^{\otimes n}$. For an integer $k$
 we write $u_{n,k}$ and $v_{n,k}$ for the vectors with $\beta \equiv k$
 modulo $2$. We also write $\ket{+} = \ket{0} + \ket{1}$,
 unnormalized, and use that $\binom{m}{2}$ modulo $2$ depends only on $m$
@@ -2355,11 +2370,11 @@ inequality one branch suffices and no correction is used.
 \begin{lemma}
 \label{lem:round}
 Let $\Phi$ be the postselected map on four qubits $a, b, g, c$ that
-applies $S^{\dagger}_c$, then $H_g$, then $S^{\dagger}_g$, $H_g$,
+applies $\Ph^{\dagger}_c$, then $H_g$, then $\Ph^{\dagger}_g$, $H_g$,
 $\op{CNOT}(g, b)$, $\op{CNOT}(g, a)$, $\op{CNOT}(a, g)$, $\op{CNOT}(b,
 g)$, then $\op{CNOT}(g, c)$ followed by the restriction of $c$ to the
-value $0$, then $\op{CNOT}(b, g)$, $\op{CNOT}(a, g)$, and finally $S_a$
-and $S_b$. Then, for the CCZ state $\ccz$ of Equation~\eqref{eq:ccz}
+value $0$, then $\op{CNOT}(b, g)$, $\op{CNOT}(a, g)$, and finally $\Ph_a$
+and $\Ph_b$. Then, for the CCZ state $\ccz$ of Equation~\eqref{eq:ccz}
 on $a, b, g$ and the catalyst $T = \ket{0} + e^{i\pi/4} \ket{1}$ on $c$,
 \begin{equation}
     \label{eq:round}
@@ -2374,7 +2389,7 @@ The gate sequence is a postselected form of the circuit
 of~\cite{gidney2019efficient} that converts a CCZ state into three
 magic states with Clifford gates and a single $T$ gate, read with that
 gate powered by the catalyst: by Lemma~\ref{lem:inject}, the gate
-$\op{CNOT}(g, c)$ with $c$ in the state $S^\dagger T$ followed by the
+$\op{CNOT}(g, c)$ with $c$ in the state $\Ph^\dagger T$ followed by the
 restriction of $c$ to $0$ applies $T^\dagger_g$ exactly and with no
 scalar, and every other step is a Clifford unitary.
 Equation~\eqref{eq:round} is machine-checked
@@ -2674,8 +2689,8 @@ $C$ with $C P C^\dagger = Z_1$, the $Z$ operator on the first qubit.
 
 \begin{proof}
 Let $A$ be the set of qubits where $P$ is not $\I$. On each $i \in A$
-apply $H$ if $P_i = X$ and $H S^\dagger$ if $P_i = Y$, using $HXH = Z$
-and $S^\dagger Y S = X$; the string is now $Z$ on $A$. Fix $i_0 \in A$
+apply $H$ if $P_i = X$ and $H \Ph^\dagger$ if $P_i = Y$, using $HXH = Z$
+and $\Ph^\dagger Y \Ph = X$; the string is now $Z$ on $A$. Fix $i_0 \in A$
 and for each $i \in A \setminus \{i_0\}$ apply the CNOT with control $i$
 and target $i_0$, which conjugates $Z_{i_0}$ to $Z_i Z_{i_0}$ and fixes
 every other $Z_j$, so $Z_i Z_{i_0}$ becomes $Z_{i_0}$; the string is now
@@ -3443,7 +3458,7 @@ for $\wst{3}$, $15$ for $\wst{4}$, $6$ for $\dk{4}{2}$, and exactly one
 for $\dk{5}{2}$, namely Equation~\eqref{eq:rank2}; $\wst{5}$ has none,
 so $\chi(\wst{5}) \geq 3$.
 \item[(c)] Let $G_5$ be the group of maps on five qubits generated by
-the qubit permutations, $S^{\otimes 5}$, the product $M_5$ of the ten
+the qubit permutations, $\Ph^{\otimes 5}$, the product $M_5$ of the ten
 controlled-$Z$ gates $CZ_{ij}$, the single gate $CZ_{12}$, and complex
 conjugation $\kappa$. It permutes $\mathcal{S}_5$ in $366$ orbits, and every
 decomposition of $\wst{5}$ with three terms is the image under $G_5$ of
@@ -3524,11 +3539,11 @@ decomposition $\{u_j\}$ of $\delta_{5,1}$ along $x_1 = 1$, and by (c)
 $\{u_j\} = g \mathcal{D}'$ with $\mathcal{D}'$ among the $102$ and $g
 \in G_5$.
 
-The subgroup $J_5$ generated by the permutations, $S^{\otimes 5}$,
+The subgroup $J_5$ generated by the permutations, $\Ph^{\otimes 5}$,
 $M_5$, and $\kappa$ multiplies $\delta_{5,2}$ and $\delta_{5,1}$ by
 scalars whose ratio is a fourth root of unity ($1$, $-i$, $-1$, $1$ for
 the four generators, the scalar on $\delta_{5,1}$ divided by that on
-$\delta_{5,2}$), so each $h \in J_5$ extends, by a power of $S$ on the
+$\delta_{5,2}$), so each $h \in J_5$ extends, by a power of $\Ph$ on the
 first qubit, to a Clifford or antiunitary Clifford map fixing
 $\delta_{6,2}$ and carrying lifts to lifts. The gates $CZ_{ij}$ generate
 an elementary abelian normal subgroup $D_5$ of order $2^{10}$ of
@@ -4301,7 +4316,7 @@ The complete list at $(3,4)$ is obtained from a three-qubit base by
 two all-visible lifts. Number the qubits of $g_2 \otimes g_3$ so that
 $g_2$ occupies qubits $1, 2$ and $g_3$ occupies qubits $3, 4, 5$, let
 $V$ be the Clifford unitary that applies $H$ to qubit $2$ and $H
-S^{\dagger}$ to qubit $5$, and let $h_0 = V (g_2 \otimes g_3)$, whose
+\Ph^{\dagger}$ to qubit $5$, and let $h_0 = V (g_2 \otimes g_3)$, whose
 four-term decompositions correspond to those of $g_2 \otimes g_3$. Up
 to the factors $1/\sqrt 2$ of the normalized Hadamard gate, the slice of
 $h_0$ at $0$ along qubit $5$ is $h_1 = (\sqrt 2 H_2 g_2) \otimes w'$
@@ -4453,13 +4468,13 @@ set, and every such point or pair has a coordinate equal to $1$
 throughout, contradicting part (1).
 
 (3) Symmetry. Let $J_4$ be the group of maps on $R$ generated by the
-qubit permutations of $R$, $S^{\otimes 4}$, $M_4$, and $\kappa$; it has
+qubit permutations of $R$, $\Ph^{\otimes 4}$, $M_4$, and $\kappa$; it has
 order $384$. A generator $g$ multiplies $\delta_{4,k}$ by a scalar
 $\lambda_k$, which is $1$ for the permutations and $\kappa$, $i^k$ for
-$S^{\otimes 4}$, and $(-1)^{\binom{k}{2}}$ for $M_4$.
+$\Ph^{\otimes 4}$, and $(-1)^{\binom{k}{2}}$ for $M_4$.
 
 Let $D_g$ be the diagonal Clifford unitary on the qubits $1, 2, 3$
-equal to $\I$, $-S^{\otimes 3}$, and $-Z^{\otimes 3} M_3$ in the
+equal to $\I$, $-\Ph^{\otimes 3}$, and $-Z^{\otimes 3} M_3$ in the
 three cases; its entry at $y$ is $\lambda_{2 - \abs{y}}^{-1}$ whenever
 $\abs{y} \leq 2$. Then
 $D_g \otimes g$ fixes $\delta_{7,2}$, maps stabilizer states to stabilizer
