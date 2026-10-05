@@ -13,6 +13,7 @@ referees: []
 superseded_by:
 tags: [spanning, T-state, upper-bound, exponent]
 statement_sha: 17e597cc997d5b08
+lean: partial: Dicke.Span.Bound.stabRankSub_symSpace_le_real, Dicke.Span.Bound.stabRankP_le_real, Dicke.Span.Bound.stabRankP_dickeVec_middle_le_real, Dicke.Span.Bound.stabRankP_magicT_le_real, Dicke.Span.Bound.stabRankSub_symSpace_le_finiteBound (S(n) <= 4 * 3^((n-3)/4) for n >= 1, the same bound for every symmetric vector, every Dicke state, phi^n, and the middle layer, and the integer form S(n) <= 3^floor((n-1)/4) ((n-1) mod 4 + 2); the exponent statements c_sym <= log2(3)/4 and c_T <= c_sym are not formalized)
 ---
 
 ## Statement

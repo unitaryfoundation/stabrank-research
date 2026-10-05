@@ -13,6 +13,7 @@ referees: []
 superseded_by:
 tags: [spanning, computation, upper-bound]
 statement_sha: 2d2d11d0d25cbc3e
+lean: partial: Dicke.Span.Bound.stabRankSub_symSpace_seven_le, Dicke.Span.Bound.stabRankSub_symSpace_eight_le, Dicke.Span.Bound.stabRankSub_symSpace_nine_le, Dicke.Span.Bound.stabRankSub_symSpace_eleven_le, Dicke.Span.Bound.stabRankSub_symSpace_twelve_le, Dicke.Span.Bound.stabRankSub_symSpace_thirteen_le, Dicke.Span.Bound.stabRankSub_symSpace_fourteen_le (the inequalities S(7), S(8), S(9), S(11), S(12), S(13), S(14) <= 12, 15, 18, 36, 45, 54, 81, obtained from the lift and the small values rather than from the certified sets; S(10) <= 24 is not formalized, the lift gives 27)
 ---
 
 ## Statement

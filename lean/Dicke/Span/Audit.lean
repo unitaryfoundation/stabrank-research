@@ -8,6 +8,7 @@ import Dicke.Span.Middle
 import Dicke.Span.Small
 import Dicke.Span.Generic
 import Dicke.Span.Finite
+import Dicke.Span.Bound
 
 namespace StabRank
 
@@ -32,5 +33,14 @@ namespace StabRank
 #print axioms stabRankSub_symSpace_le_finiteBound_of
 #print axioms finiteBound_le_real
 #print axioms stabRankSub_symSpace_le_real_of
+#print axioms liftStep
+#print axioms stabRankSub_symSpace_lift
+#print axioms stabRankSub_symSpace_le_finiteBound
+#print axioms stabRankSub_symSpace_le_real
+#print axioms stabRankP_le_real
+#print axioms stabRankP_dickeVec_middle_le_real
+#print axioms stabRankP_magicT_le_real
+#print axioms stabRankSub_symSpace_five
+#print axioms stabRankSub_symSpace_fourteen_le
 
 end StabRank

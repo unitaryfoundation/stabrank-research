@@ -63,6 +63,7 @@ import Dicke.Span.Middle
 import Dicke.Span.Small
 import Dicke.Span.Generic
 import Dicke.Span.Finite
+import Dicke.Span.Bound
 import Dicke.Span.Audit
 import Dicke.Layer.Hypergraph
 import Dicke.Layer.Restrict

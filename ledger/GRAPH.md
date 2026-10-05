@@ -190,7 +190,7 @@ graph LR
   S0329["S0329 chi(D^8_2) ≤ 6: a six-term decomposition of delta_{8,2} [Lean]"]:::refereed
   S0330["S0330 five-qubit splitting of Sym: S(5a + q) ≤ 3^a S(a + q) [Lean partial]"]:::proved
   S0331["S0331 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4)"]:::deprecated
-  S0332["S0332 S(7..14) ≤ 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets"]:::proved
+  S0332["S0332 S(7..14) ≤ 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets [Lean partial]"]:::proved
   S0333["S0333 S(m) = m + 1 for 3 ≤ m ≤ 5 and S(6) = 8 [Lean partial]"]:::proved
   S0334["S0334 c*_k ≤ min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))"]:::proved
   S0335["S0335 S(U) = max_{psi in U} chi(psi); generic product states phi_z^m attain S(m) [Lean partial]"]:::proved
@@ -220,7 +220,7 @@ graph LR
   S0359["S0359 the universal exchange law in log form (S0157) gives chi(D^n_5) = Omega((n/log n)^5)"]:::proved
   S0360["S0360 a_max(V) ≤ C log2 dim V for all stabilizer-spanned V (S0132) gives chi(D^n_5) ≥ n^(2+eps)"]:::proved
   S0361["S0361 WHC (S0066) gives chi_delta(D^n_5) › n^(2+eps) for constant delta ‹ 1, hence the goal up to logs"]:::stated
-  S0362["S0362 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4)"]:::proved
+  S0362["S0362 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4) [Lean partial]"]:::proved
   S0363["S0363 drop cap: a projection with |u_L| ≥ 2 has drop at most |T| - gamma(a-2,b) on any decomposition T of psi_{a,b}"]:::proved
   S0364["S0364 drop floor: every optimal decomposition of psi_{a,b}, b ≥ 2, has a term annihilated by a projection with |u_R| ≥ 2"]:::proved
   S0365["S0365 every optimal decomposition of psi_{3,6} has largest separability constant exactly 1/3, with drop (R) equal to 1 and drop (L) at most 2"]:::proved
