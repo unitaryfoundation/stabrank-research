@@ -122,6 +122,13 @@ private modules, public dependencies already built) took 365 s on the
 login node and 237 s in a shared-queue job (728 s on the login node when
 the build directory was still on CFS).
 
+## Consolidated audit
+
+`AUDIT_2026-10-05.md` lists every declaration printed by the eight
+`Dicke.*.Audit` modules in a clean root build of the committed tree on
+2026-10-05, with its module and the paper label it serves; all depend only
+on `propext`, `Classical.choice`, and `Quot.sound`.
+
 ## Status of the W theorem
 
 Complete as of 2026-10-05: see the status table at the end of `PLAN.md`
