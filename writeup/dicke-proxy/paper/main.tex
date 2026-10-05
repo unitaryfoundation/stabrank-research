@@ -1,12 +1,11 @@
 % Results-first draft of the Dicke stabilizer-rank paper, 2026-09-30.
 % Private, joint work in progress with Farrokh Labib; embargoed.
 %
-% Structure: abstract, introduction, a Results section with the statements
-% the abstract depends on and no proofs, a closing subsection naming the
-% results that moved to the supplement (the vetted notes in ../../series/),
-% a section of concluding remarks, and appendices carrying the remaining
-% proofs in full (the transfer, the lifting theorem, and the W theorem are
-% proved in the Results section).
+% Structure: abstract, introduction, six results sections (one per core
+% statement; the transfer, the lifting theorem, and the W theorem are
+% proved in place, the other statements carry no proofs), a section of
+% concluding remarks, and appendices carrying the remaining proofs in
+% full. The vetted notes in ../../series/ are the supplement.
 % Open points are marked in the source with \todo{...} and render in red in
 % the PDF; grep for \todo to list them.
 %
@@ -303,7 +302,7 @@ $c^{*}_k$ with $k \geq 2$ is positive is open, and if one vanishes then
 so do all constants of higher weight; positivity at $k = 3$ would be a
 superquadratic lower bound for the magic state.
 
-Section~\ref{sec:results} states the results.
+Sections~\ref{sec:transfer} through~\ref{sec:exact} state the results.
 Sections~\ref{sec:transfer}, \ref{sec:spanning}, and~\ref{sec:lower}
 carry the proofs of the transfer, the lifting theorem, and the $W$
 theorem, and the remaining proofs are in the appendices.
@@ -317,10 +316,7 @@ of a subspace $U$, and the exponent
 $c_T = \lim_m m^{-1} \log_2 \chi(T^{\otimes m})$, whose existence
 is proved there by subadditivity.
 
-\section{Results}
-\label{sec:results}
-
-\subsection{The equivalence theorem and the exact transfer}
+\section{The equivalence theorem and the exact transfer}
 \label{sec:transfer}
 
 Throughout, $T = \ket{0} + \omega \ket{1}$ with $\omega = e^{i\pi/4}$,
@@ -350,6 +346,9 @@ proved in Appendix~\ref{app:spanning}, and $\chi(\psi^{\otimes (a +
 b)}) \leq \chi(\psi^{\otimes a})\, \chi(\psi^{\otimes b})$, proved in
 Appendix~\ref{app:conventions}. A state is a non-stabilizer state if it
 is not a scalar multiple of a stabilizer state.
+
+\subsection{Universality and the equivalence theorem}
+\label{sec:universality}
 
 \begin{theorem}
 \label{thm:universal}
@@ -508,6 +507,9 @@ The other direction, the converse transfer, the extension to $d$ qubits,
 and the equivalence are new; they are proved in
 Appendix~\ref{app:transfer}.
 
+\subsection{The CCZ form}
+\label{sec:ccz}
+
 The CCZ state is $\ccz = \sum_{x \in \F_2^3} (-1)^{x_1 x_2 x_3}
 \ket{x}$, and $c_\ccz$ is its exponent, the case $\psi = \ccz$ of
 $c_\psi$. With the CCZ state as the reference, the two-sided gap of
@@ -552,6 +554,9 @@ on $d(m)$ qubits with $d(m)$ growing at any rate: $\chi(\psi_m^{\otimes
 m}) \geq \chi(T^{\otimes \floor{m/3}}) / 2$ for every $m \geq 1$.
 Proposition~\ref{prop:ccz} and this statement are proved in
 Appendix~\ref{app:transfer}.
+
+\subsection{The exact transfer}
+\label{sec:exact-transfer}
 
 The exact transfer is a postselected Clifford circuit that computes
 the Hamming weight with $n - h(n)$ Toffoli gates, each realized from
@@ -741,10 +746,10 @@ measurement-based and exact~\cite{yu2024efficient, luo2026constant},
 and the Hamming-weight register of~\cite{gidney2018halving} has
 $T$-count $4n$ there.
 
-\subsection{The spanning number and the middle layer}
+\section{The spanning number and the middle layer}
 \label{sec:spanning}
 
-This subsection extends the stabilizer rank to subspaces: for a subspace $U$ of
+This section extends the stabilizer rank to subspaces: for a subspace $U$ of
 $\complex^{\F_2^m}$, $\chi(U)$ is the least number of stabilizer states whose
 span contains $U$, which agrees with $\chi(\psi)$ when $U$ is the line through
 $\psi$. It identifies the spanning number $\spn{m}$ as the largest rank in the
@@ -755,7 +760,10 @@ five-block identity and the lifting theorem are proved here, with the
 conventions of Appendix~\ref{app:conventions}: the layer indicators
 $\delta_{m,k}$ as a basis of $\Sym_m$, and the fact that Pauli operators and
 Clifford unitaries map stabilizer states to stabilizer states. The remaining
-proofs of this subsection are in Appendix~\ref{app:spanning}.
+proofs of this section are in Appendix~\ref{app:spanning}.
+
+\subsection{The spanning number and the lifting theorem}
+\label{sec:lifting}
 
 \begin{theorem}
 \label{thm:spanning}
@@ -1001,6 +1009,9 @@ the substitution $m = 5a + q$, in which $q = m - 5a \geq 0$ and $a + q =
 m - 4a$.
 \end{proof}
 
+\subsection{Consequences for the exponent}
+\label{sec:exponent}
+
 \begin{corollary}
 \label{cor:finite}
 For every $n \geq 1$ the spanning number $\spn{n}$ of $\Sym_n$, the least
@@ -1057,10 +1068,10 @@ Corollary~\ref{cor:middle}, Lemma~\ref{lem:small},
 Corollary~\ref{cor:finite}, and Corollary~\ref{cor:csym} are proved in
 Appendix~\ref{app:spanning}.
 
-\subsection{The layer constants}
+\section{The layer constants}
 \label{sec:layers}
 
-The results of this subsection define the constant $c^{*}_k$ that
+The results of this section define the constant $c^{*}_k$ that
 every fixed-weight question is about, the limit of $\chi(\dk{n}{k})$
 divided by $\binom{n}{k}$, and show that the rank at every layer is
 $(c^{*}_k + o(1)) \binom{n}{k}$; through Theorem~\ref{thm:transfer},
@@ -1161,10 +1172,10 @@ with $K \geq 1$; in particular $c^{*}_3 > 0$ implies $c^{*}_2 > 0$.
 Theorem~\ref{thm:layerconst} and Proposition~\ref{prop:records} are
 proved in Appendix~\ref{app:lower}.
 
-\subsection{The first layer: \texorpdfstring{$c^{*}_1 = 1/2$}{c*_1 = 1/2}}
+\section{The first layer: \texorpdfstring{$c^{*}_1 = 1/2$}{c*_1 = 1/2}}
 \label{sec:lower}
 
-This subsection proves the one layer constant known to be positive,
+This section proves the one layer constant known to be positive,
 $c^{*}_1 = 1/2$, that is, the exact rank of the $W$ states, together
 with the linear lower bound at every layer that follows from it. The
 proofs use the conventions of Appendix~\ref{app:conventions}: the
@@ -1443,16 +1454,19 @@ $\chi(\wst{n}) \geq \ceil{n/2}$ through a symmetry lemma, so the paper
 carries both the projection-separation proof above and the
 symmetry-lemma proof of that bound.
 
-\subsection{The second layer and two copies of the
+\section{The second layer and two copies of the
 \texorpdfstring{$W$}{W} state}
 \label{sec:second}
 
-This subsection bounds $c^{*}_2$ from above and shows that $c^{*}_2 >
+This section bounds $c^{*}_2$ from above and shows that $c^{*}_2 >
 0$ is the same statement as quadratic growth of the rank of two copies
 of a $W$ state; at this layer the transfer to the magic state reaches
 only the quadratic rate already known for
 $T$~\cite{mehraban2024quadratic, gosset2026state}, so the second layer
 is where the methods for positivity are tested.
+
+\subsection{The sixteen-edge tile and the bipartite comparison}
+\label{sec:tile}
 
 We identify an edge $\{i, j\}$ of a graph on the vertex set $\{1, \dots,
 v\}$ with the string $e_i + e_j$, and for a graph $G$ with edge set
@@ -1561,10 +1575,13 @@ equals $c^{**}$. In particular $c^{*} = 0$ if and only if $c^{**} =
 By Theorem~\ref{thm:sandwich}, $c^{*} > 0$ if and only if $\gamma(m, m)
 = \Omega(m^2)$, and since $\gamma(m, m) \leq m^2$ always, positivity at
 the second layer is the question whether two copies of a $W$ state have
-quadratic rank; the rest of this subsection concerns $\wst{a} \otimes
+quadratic rank; the rest of this section concerns $\wst{a} \otimes
 \wst{b}$.
 
-For the rest of this subsection $a, b \geq 1$, $L = \{1, \dots, a\}$ and
+\subsection{Two copies of the \texorpdfstring{$W$}{W} state}
+\label{sec:twocopies}
+
+Throughout this subsection $a, b \geq 1$, $L = \{1, \dots, a\}$ and
 $R = \{a + 1, \dots, a + b\}$ are the two sets of qubits, $n = a + b$,
 and $e_i$ for $i \in L$ and $f_j$ for $j \in R$ are the unit strings of
 $\F_2^n$. The target is
@@ -1632,7 +1649,7 @@ $(3, 5)$, $(3, 6)$, and $(4, 5)$, where at the first two cells the value
 also falls short of the product bound by one. Which of the two behaviors
 $\gamma(a, b)$ follows asymptotically is open (Section~\ref{sec:open}).
 Table~\ref{tab:gamma} lists the exact values. The results of this
-subsection are proved in Appendix~\ref{app:second}.
+section are proved in Appendix~\ref{app:second}.
 
 \begin{table}[ht]
 \centering
@@ -1660,7 +1677,7 @@ rest on exhaustive exact computations.}
 \label{tab:gamma}
 \end{table}
 
-\subsection{Exact values to eight qubits}
+\section{Exact values to eight qubits}
 \label{sec:exact}
 
 The exact values pin the constants from above, since each cell gives
@@ -3036,7 +3053,7 @@ gosset2026state}.
 
 Lemma~\ref{lem:fiveblock} and Theorem~\ref{thm:lift} are proved in
 Section~\ref{sec:spanning}. This appendix proves the remaining results
-of that subsection.
+of that section.
 
 \begin{proof}[Proof of Theorem~\ref{thm:spanning}]
 The set $\Stab_m$ is finite up to scalars. If $U \subseteq W =
