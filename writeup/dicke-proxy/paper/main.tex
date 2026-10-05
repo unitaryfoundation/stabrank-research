@@ -1327,8 +1327,9 @@ Theorem~\ref{thm:transfer} with its count $n - h(n)$, and the converse
 inequality $\chi(T^{\otimes (2k+1)}) \leq 2 \chi(\psi^{\otimes 6k})$ for
 every $k \geq 0$ and every non-stabilizer single-qubit $\psi$, from
 which the single-qubit lower bound of Theorem~\ref{thm:universal}
-follows in Appendix~\ref{app:transfer}. The exponent statements are
-prose only. Exact computations are finite enumerations in integer
+follows in Appendix~\ref{app:transfer}, and Theorem~\ref{thm:W} with
+Corollary~\ref{thm:linear}, including the weighted form. The exponent
+statements and the other lower bounds are prose only. Exact computations are finite enumerations in integer
 arithmetic with a stored record.
 
 \subsection{Stabilizer states}
@@ -3148,6 +3149,9 @@ $\chi_{\mathcal{F}}(m) \geq \ceil{m/2}$, which is
 Equation~\eqref{eq:W-weighted}.
 \end{proof}
 
+Theorem~\ref{thm:W} and Corollary~\ref{thm:linear} are machine-checked,
+including the weighted form (Appendix~\ref{app:conventions}).
+
 \begin{proof}[Proof of Corollary~\ref{thm:linear}]
 Fix a set $S \subseteq \{1, \dots, n\}$ of size $k - 1$ and restrict the
 coordinates $x_p$ with $p \in S$ to $1$; by Lemma~\ref{lem:projections},
@@ -3565,9 +3569,9 @@ ones with two and three terms counted there.
 
 The upper-bound witnesses are machine-checked, as are
 Proposition~\ref{cor:pascal} and the instances of
-Theorem~\ref{thm:transfer} for $n \leq 8$. The lower bounds attributed
-to the linear bound rest on the prose of Appendix~\ref{app:lower},
-including the proof of Theorem~\ref{thm:W}.
+Theorem~\ref{thm:transfer} for $n \leq 8$, and the lower bounds
+attributed to the linear bound, through the machine-checked
+Theorem~\ref{thm:W} and Corollary~\ref{thm:linear}.
 
 The uniqueness statements of Proposition~\ref{prop:exact} and the bound
 $\chi(\dk{7}{2}) \geq 4$ rest on exact computations whose every decision
@@ -3578,8 +3582,8 @@ Appendix~\ref{app:exclusion}, in which candidates are generated modulo a
 prime, filtered in floating point with a measured margin, and decided
 exactly if they survive, with the certificate policy stated there; its
 consequences at $(8,2)$, $(8,3)$, and $(9,4)$ add only slice
-monotonicity. None of the lower bounds beyond $\chi \geq 2$ is
-machine-checked.
+monotonicity. No lower bound other than $\chi \geq 2$ and the linear
+bound is machine-checked.
 
 \section{Proofs for Section~\ref{sec:second}: the second layer and two
 copies of the \texorpdfstring{$W$}{W} state}
