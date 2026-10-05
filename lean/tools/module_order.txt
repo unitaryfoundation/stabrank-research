@@ -55,3 +55,8 @@ Dicke.Layer.Restrict
 Dicke.Layer.Tile16
 Dicke.Layer.Tile36
 Dicke.Layer.Audit
+Dicke.Slice.Basic
+Dicke.Slice.Pauli
+Dicke.Slice.Controlled
+Dicke.Slice.Optimal
+Dicke.Slice.Audit
