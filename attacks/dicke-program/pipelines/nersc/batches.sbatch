@@ -32,7 +32,8 @@ mkdir -p $LOGS/batches results/D72_rank5
 echo "BATCHES_START $(date -u +%FT%TZ) job $SLURM_JOB_ID range $RANGE part $PART resub $RESUB maxresub $MAXRESUB node $(hostname) flags '$FLAGS' only '${ONLYFILE:-}' skip '$SKIPFILE'"
 todo() {
   if [ -n "${ONLYFILE:-}" ]; then
-    while read k; do [ $((k % NP)) -eq $I ] || continue; [ -s results/D72_rank5/batch_$k.json ] || echo $k; done < $ONLYFILE
+    # FORCEALL=1: the listed batches run again although their records exist (the third decision set)
+    while read k; do [ $((k % NP)) -eq $I ] || continue; { [ -n "${FORCEALL:-}" ] || [ ! -s results/D72_rank5/batch_$k.json ]; } && echo $k; done < $ONLYFILE
   else
     for k in $(seq $LO $HI); do [ $((k % NP)) -eq $I ] || continue; [ -s results/D72_rank5/batch_$k.json ] || echo $k; done \
       | { if [ -s "$SKIPFILE" ]; then grep -vxFf "$SKIPFILE"; else cat; fi; }
@@ -51,7 +52,7 @@ grep -l "DECOMPOSITION FOUND" $LOGS/batches/batch_*.log 2>/dev/null | head -3
 if [ "$LEFT" -gt 0 ]; then
   if [ "$RESUB" -lt "$MAXRESUB" ]; then
     echo "RESUBMIT range $RANGE part $PART resub $((RESUB + 1))"
-    sbatch -J "$SLURM_JOB_NAME" --export=ALL,RANGE="$RANGE",PART="$PART",WORKERS="$WORKERS",FLAGS="$FLAGS",RESUB=$((RESUB + 1)),MAXRESUB="$MAXRESUB",ONLYFILE="${ONLYFILE:-}",SKIPFILE="$SKIPFILE" $PD/nersc/batches.sbatch
+    sbatch -J "$SLURM_JOB_NAME" --export=ALL,RANGE="$RANGE",PART="$PART",WORKERS="$WORKERS",FLAGS="$FLAGS",RESUB=$((RESUB + 1)),MAXRESUB="$MAXRESUB",ONLYFILE="${ONLYFILE:-}",SKIPFILE="$SKIPFILE",FORCEALL="${FORCEALL:-}" $PD/nersc/batches.sbatch
   else
     echo "RESUB_LIMIT reached"
   fi
