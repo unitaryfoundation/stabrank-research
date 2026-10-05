@@ -450,9 +450,11 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59304863 sd-wprod-cover-23c | the k = 5 certificate | record sha256 7a95aff29a800916: 0 five-term decompositions of phi inside covered u basis (7,624,512 subsets), 418 four-term complement decompositions of v over the 147 representatives with class-1 sub-items; 1,384 s [0.38] |
 | 59304864 sd-wprod-meas-23b | the measurement at representatives 0 and 13 | cancelled at 4 h 52 min, see 7.4: 1,443 of the 3,968 sub-items in 14,937 s on 128 workers, about 1,325 CPU-s per sub-item; the per-sub-item checkpoints stayed empty (a defect, fixed), so nothing was kept [5.0] |
 | 59321529 / 59321530 sd-wprod-val-subsym-22(n) | phase 1 of `runtop gg_2_2 5` at four representatives with and without the stabilizer reduction of the sub-items | both timed out at 30 min with 238 of 710 and 892 of 1,920 sub-items done (comparison incomplete, checkpoints kept); the lists are large, see the end of 7.4 [1.0] |
-| 59323820 sd-wprod-val-rewrite | regression after the phase-1 rewrite (7.5): 16,080 and 11,208 as exact sets; item classes and k = 5 certificate of gg_2_2 | pending |
-| 59323823 sd-wprod-val-subsym-22b | phase 1 of gg_2_2 at k = 5 at representatives 0, 2, 8, 10 with and without the reduction; term-index sets must agree | queued after val-rewrite |
-| 59323824 sd-wprod-meas-23c | representative 13 of gg_2_3 through phase 2: size of AllDec(v, 4), phase-2 cost | queued after val-subsym-22b |
+| 59323820 sd-wprod-val-rewrite | regression after the phase-1 rewrite (7.5): 16,080 and 11,208 as exact sets; item classes and k = 5 certificate of gg_2_2 | 16,080 IDENTICAL (record sha256 9bb252df6b6b7d70; phase 2 resumed from the earlier checkpoints, so rerun clean in 59367098) and 11,208 IDENTICAL (sha256 4ff7a81dfde7944b); gg_2_2 certificate k = 5 sha256 7e8ee3e5b8bd5444 (4 covered top states, 4 five-term complements of phi, 144 sub-level complements) [1.0] |
+| 59323823 sd-wprod-val-subsym-22b | phase 1 of gg_2_2 at k = 5 at representatives 0, 2, 8, 10 with and without the reduction; term-index sets must agree | failed after 161 s: `fullsym` was not bound in the forked worker (imported inside `run_top` only); module-level import, smoke run with 2 workers on a login node (28,518 worker rows re-verified) [0.05] |
+| 59367098 sd-wprod-val-subsym-22c | the same, preceded by a clean-directory `runtop gg_2_2 4` regression | pending |
+| 59323824 sd-wprod-meas-23c | representative 13 of gg_2_3 through phase 2: size of AllDec(v, 4), phase-2 cost | cancelled (dependency never satisfied) [0] |
+| 59367099 sd-wprod-meas-23d | the same | queued after val-subsym-22c |
 
 ### 7.5 Phase-1 data flow (rewritten 2026-10-04)
 
