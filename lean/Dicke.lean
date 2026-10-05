@@ -71,3 +71,9 @@ import Dicke.Layer.Tile36
 import Dicke.Layer.Records
 import Dicke.Layer.Copy
 import Dicke.Layer.Audit
+import Dicke.Sym.PauliAlg
+import Dicke.Sym.Commutant
+import Dicke.Sym.Symmetry
+import Dicke.Sym.Block
+import Dicke.Sym.Gamma
+import Dicke.Sym.Audit

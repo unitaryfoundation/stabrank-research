@@ -63,3 +63,9 @@ Dicke.Slice.Pauli
 Dicke.Slice.Controlled
 Dicke.Slice.Optimal
 Dicke.Slice.Audit
+Dicke.Sym.PauliAlg
+Dicke.Sym.Commutant
+Dicke.Sym.Symmetry
+Dicke.Sym.Block
+Dicke.Sym.Gamma
+Dicke.Sym.Audit
