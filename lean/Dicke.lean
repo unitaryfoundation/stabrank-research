@@ -48,4 +48,5 @@ import Dicke.W.Lagrangian
 import Dicke.W.ProjSep
 import Dicke.W.Slice
 import Dicke.W.Lower
+import Dicke.W.Pairing
 import Dicke.W.Audit

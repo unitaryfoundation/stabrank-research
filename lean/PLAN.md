@@ -172,6 +172,7 @@ library at the commit named in `README.md`; axioms checked in
 |---|---|---|
 | `Statement` (W0) | `wVec`, `WLike`, `wVec_wLike` | 0 |
 | `Slice` (W1) | `WBump` (the class with one extra point mass), `WLike.wBump`, `WBump.wLike_of_zero`, `WBump.swapLast`, `WLike.swapLast`, `WBump.sliceP_zero` (slice at `x_last = 0` with `b_last = 1`), `WLike.sliceP_zero`, `WLike.slice_pauliProj` (Equation (xsparse)), **`WLike.exists_wLike_le`** (`a ≠ 0` gives `φ ∈ WLike m` with `χ(φ) ≤ χ(Π ψ)`) | 0 |
+| `Pairing` (W3) | `stabRankP_zero'`, `stabRankP_add_le` (subadditivity), `dickeVec_eq_single_of`, `isStabP_dickeVec_zero`, `twoPoint`, `isStabP_twoPoint` (a two-point indicator is a `stabTerm` with one generator), `isStabP_dickeVec_two_one`, `wVec_succ_succ` (`W_{n+2} = W_n ⊗ |00⟩ + |0^n⟩ ⊗ (|01⟩ + |10⟩)`), **`w_upper`**, **`w_theorem`** (`χ(W_n) = ⌈n/2⌉`) | 0 |
 | `Lower` (W2) | `WLike.le_suppCard`, **`w_weighted_lower`** (`⌈m/2⌉ ≤ χ(ψ)` for `ψ ∈ WLike m`), **`w_lower`**, **`dicke_linear_lower`** (`⌈(n-k+1)/2⌉ ≤ χ(D(n,k))`) | 0 |
 | `Pauli` (P1) | `zdot`, `pauliVec`, `pauliLin`, `IsStabP.pauliVec`, `pauliVec_pauliVec`, `stabRankP_pauliVec_eq`, `IsHermPauli`, `pauliProj`, `pauliProjLin`, `pauliProj_eq_zero_iff`, `pauliProj_eq_self_iff`, `pauliProj_pauliProj`, `stabRankP_pauliProj_le_of`, `stabRank_le_of_linearMap_kill`, `stabRankP_pauliProj_add_one_le_of` | 0 |
 | `PauliConj` (P2, permutations) | `IsParityTranspose`, `permVec_pauliVec`, `permVec_pauliProj`, `IsHermPauli.conj`, `pauliProj_eq_conj`, `pauliProj_stab_of_conj`, `pauliProj_stab_of_permVec`, wire permutations (`permVec_wireEquiv_pauliProj`, `permVec_swapLast_pauliProj`), `CNOT` (`cnot_pauliVec`, `cnot_pauliProj`) | 0 |
@@ -181,7 +182,18 @@ library at the commit named in `README.md`; axioms checked in
 | `ProjSep` (P5) | `suppCard`, `suppCard_point_le`, `apply_eq_zero_of_span`, `suppCard_le_card_of_points`, **`projsep`** (the dichotomy `|supp ψ| ≤ χ(ψ)` or a Hermitian `Π` with `a ≠ 0` and `χ(Π ψ) + 1 ≤ χ(ψ)`) | 0 |
 | `PauliProj` (P3) | `stabProj_of_descent` (strong induction along a measure), the three descents (`stabProj_of_apply_one` by `CNOT`, `stabProj_single` by `CZ` and `S`, `stabProj_zero_of_apply_one` by `CNOT`), `pauliProj_zero_single_one/neg_one` (`(1 ± Z_i)/2 = zproj i`), **`IsStabP.pauliProj`**, `stabRankP_pauliProj_le`, `stabRankP_pauliProj_add_one_le` | 0 |
 
-P1 to P5, W1, and W2 are complete (second session, 2026-10-05): the lower
-bound `χ(W_n) ≥ ⌈n/2⌉`, its weighted form, and the Dicke corollary are
-proved. Left: W3, the pairing upper bound `χ(W_n) ≤ ⌈n/2⌉`, and with it
-`w_theorem` (module `Pairing`).
+Every node is complete (two sessions, 2026-10-05): `w_theorem`
+(`χ(W_n) = ⌈n/2⌉`), `w_weighted_lower` (the weighted form), and
+`dicke_linear_lower` (`χ(D(n, k)) ≥ ⌈(n - k + 1)/2⌉`) are proved against
+`IsStabP 2` and `stabRankP 2` with no `sorry`, and `Dicke/W/Audit.lean`
+reports only `propext`, `Classical.choice`, and `Quot.sound` for every
+theorem of `Dicke/W/`. The estimate of 5.5 agent-days was high: the
+reusable layer took one session and the W-specific layer most of a second,
+because the Clifford-reduction route to the projector lemma needed no
+Lagrangian data and the weighted induction needed no `g_n`.
+
+Open follow-ups, none needed for the theorem: a bridge
+`wVec n = dickeVec n 1` is definitional (`wVec` is defined as
+`dickeVec n 1`), so the witness modules and the lower bound already live in
+one framework; `stabRankP_add_le` and `IsStabP.pauliProj` are general and
+could move to the public library once the W theorem is public.

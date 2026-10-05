@@ -13,7 +13,7 @@ new W-theorem modules under `Dicke/W/` (plan in `PLAN.md`). The
 | path | content |
 |---|---|
 | `Dicke/*.lean` | migrated modules: `DickeShared` (the target `dickeVec n k`, slices, rank at least two), `Dicke*Rank*` (witness upper bounds), `PostSel`, `PlusSlice`, `WireOps`, `Injection`, `Erasure`, `Toffoli`, `Circuit`, `TransferN*`, `CarrySave`, `TransferGeneral`, `TransferCount`, `Bridge`, `Spectator`, `Catalysis`, `Concentration`, `Converse`, `Audit` (`#print axioms` of every final theorem) |
-| `Dicke/W/*.lean` | the W theorem: `Statement` (the target theorems, two still `sorry`), the reusable Pauli layer `Pauli`, `PauliConj`, `PauliPhase`, `PauliBase` (no `sorry`), and `Audit` (`#print axioms`); the remaining modules of `PLAN.md` as they are built |
+| `Dicke/W/*.lean` | the W theorem `χ(W_n) = ⌈n/2⌉` (`w_theorem` in `Pairing`), its weighted form (`w_weighted_lower` in `Lower`), and the Dicke corollary (`dicke_linear_lower` in `Lower`): `Statement` (`wVec`, the class `WLike`), the reusable Pauli layer `Pauli`, `PauliConj`, `PauliPhase`, `PauliBase`, `PauliProj` (the projector lemma), `Lagrangian` (the killing projector of a non-point term), `ProjSep` (projection separation), the W layer `Slice`, `Lower`, `Pairing`, and `Audit` (`#print axioms`); no `sorry` anywhere; plan and status in `PLAN.md` |
 | `Dicke.lean` | root importing every module, so that `lake build Dicke` builds all |
 | `TRANSFER_PLAN.md`, `status.json` | the plan and the per-module status of the transfer modules, as migrated; `status.json`'s `how_compiled` describes the old raw-`lean` compilation and is superseded by this README |
 | `tools/` | `build_all.sh` (sequential build, see below), `module_order.txt` (import order), `gen_dicke_lean.py` and `gen_weight_circuit.py` (generators of the witness and weight-circuit modules), `compile_legacy.sh` (the old `LEAN_PATH` compiler, kept for reference, not used) |
@@ -55,6 +55,7 @@ the packages symlink or the manifest is wrong.
 
 ## Status of the W theorem
 
-See the status table at the end of `PLAN.md` (per-module `sorry` counts)
-and `Dicke/W/Audit.lean`. A theorem is claimed only when its module has no `sorry`
+Complete as of 2026-10-05: see the status table at the end of `PLAN.md`
+and `Dicke/W/Audit.lean` (every theorem depends only on `propext`,
+`Classical.choice`, `Quot.sound`). A theorem is claimed only when its module has no `sorry`
 and `Dicke/Audit.lean` lists its axioms.

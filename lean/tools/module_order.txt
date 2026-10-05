@@ -48,4 +48,5 @@ Dicke.W.Lagrangian
 Dicke.W.ProjSep
 Dicke.W.Slice
 Dicke.W.Lower
+Dicke.W.Pairing
 Dicke.W.Audit

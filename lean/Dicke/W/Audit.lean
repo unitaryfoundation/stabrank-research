@@ -4,7 +4,7 @@ only on `propext`, `Classical.choice`, and `Quot.sound`; the two open
 statements of `Statement.lean` additionally report `sorryAx` until they are
 proved.
 -/
-import Dicke.W.Lower
+import Dicke.W.Pairing
 
 namespace StabRank
 
@@ -37,5 +37,8 @@ namespace StabRank
 #print axioms w_weighted_lower
 #print axioms w_lower
 #print axioms dicke_linear_lower
+#print axioms isStabP_twoPoint
+#print axioms w_upper
+#print axioms w_theorem
 
 end StabRank
