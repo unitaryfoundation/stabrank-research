@@ -156,19 +156,20 @@ bit-flip pattern of the Pauli operator now overlap in $\Theta(n)$ points
 rather than two, so the recursion certifies only a linear bound, while
 the rank is expected to be quadratic. Whether it is quadratic is the
 same question as whether two copies of a $W$ state have quadratic rank.
-For two $W$ states on $a$ and $b$ qubits we place the rank between
-$\ceil{a/2} + \ceil{b/2} - 1$ and $\ceil{a/2} \ceil{b/2}$.
+For two $W$ states on $a$ and $b$ qubits, Section~\ref{sec:second}
+places the rank between $\ceil{a/2} + \ceil{b/2} - 1$ and $\ceil{a/2}
+\ceil{b/2}$.
 
 The middle layer, the Dicke state $\dk{2m}{m}$ of $2m$ qubits and weight
-$m$, is at least as hard as the magic state. With $S(m)$ the least
-number of stabilizer states whose span contains the symmetric subspace
-of $m$ qubits,
+$m$, is at least as hard as the magic state (Section~\ref{sec:spanning}).
+With $S(m)$ the least number of stabilizer states whose span contains
+the symmetric subspace of $m$ qubits,
 \begin{equation}
     \label{eq:middle-intro}
     \chi(T^{\otimes m}) \leq S(m) \leq (m + 1)\, \chi(\dk{2m}{m}).
 \end{equation}
 The spanning number also bounds the rank of $n$ copies of any
-single-qubit state. We prove
+single-qubit state. Section~\ref{sec:spanning} proves
 \begin{equation}
     \label{eq:lift-intro}
     S(5a + q) \leq 3^a S(a + q),
@@ -179,8 +180,9 @@ terms. The exponent $\log_2(3)/4$ known for the magic
 state~\cite{qassim2021improved} therefore holds for every single-qubit
 state.
 
-In the other direction, an exact postselected preparation of
-$\dk{n}{k}$ from $\ket{0^n}$ and magic states computes the Hamming
+In the other direction (Section~\ref{sec:transfer}), an exact
+postselected preparation of $\dk{n}{k}$ from $\ket{0^n}$ and magic
+states computes the Hamming
 weight with $n - h(n)$ Toffoli gates, where $h(n)$ is the number of
 ones in the binary expansion of $n$, and postselects the weight
 register on $k$. It gives
@@ -194,8 +196,9 @@ $k$ gives $\chi(T^{\otimes m}) = \omega(m^2)$ for the exact rank, with
 no robustness hypothesis and no logarithmic loss, and the middle layer
 has exponential rank if and only if the magic state does.
 
-A converse transfer shows that every non-stabilizer state on a fixed
-number of qubits has the same exponent as $T$ up to constant factors.
+A converse transfer, also in Section~\ref{sec:transfer}, shows that
+every non-stabilizer state on a fixed number of qubits has the same
+exponent as $T$ up to constant factors.
 It composes the six-copy concentration of a single-qubit state into a
 CCZ state, the catalyzed conversion of CCZ states into magic states,
 and a reduction of any non-stabilizer state on $d$ qubits to a
@@ -266,7 +269,8 @@ Dicke layer, with an exact preparation whose garbage needs no
 uncomputation, is new.
 
 The transfer makes every fixed layer a proxy for the magic state, and
-at a fixed layer the rank problem has a finite form. The limit $c^{*}_k$
+at a fixed layer the rank problem has a finite form
+(Section~\ref{sec:layers}). The limit $c^{*}_k$
 of $\chi(\dk{n}{k})/\binom{n}{k}$ exists for every $k$ and is the infimum
 of $\chi(\hyp)/\abs{E(\hyp)}$ over finite $k$-uniform hypergraphs
 $\hyp$ with edge set $E(\hyp)$, where $\chi(\hyp)$ is the rank of the
@@ -274,8 +278,11 @@ indicator of the edge set. An upper
 bound on $c^{*}_k$ is therefore a single hypergraph with a good
 decomposition, and a positive lower bound is a statement about every
 $k$-uniform hypergraph. We compute the first constant exactly, $c^{*}_1
-= 1/2$, which is the $W$-state rank $\chi(\wst{n}) = \ceil{n/2}$, and
-bound the next five from above by explicit decompositions. Whether any
+= 1/2$, which is the $W$-state rank $\chi(\wst{n}) = \ceil{n/2}$
+(Section~\ref{sec:lower}), bound the next five from above by explicit
+decompositions (Section~\ref{sec:layers}), and determine the rank of
+every Dicke state on at most eight qubits, three of them to within one
+(Section~\ref{sec:exact}). Whether any
 $c^{*}_k$ with $k \geq 2$ is positive is open, and if one vanishes then
 so do all constants of higher weight; positivity at $k = 3$ would be a
 superquadratic lower bound for the magic state.
