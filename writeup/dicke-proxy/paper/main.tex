@@ -114,9 +114,7 @@ simulating quantum circuits classically by stabilizer decompositions,
 and whether it grows exponentially is the central open question of the
 subject~\cite{bravyi2016trading, bravyi2019simulation}. A stabilizer
 state on $n$ qubits is a state of the form $C \ket{0^n}$ with $C$ a
-Clifford unitary (Appendix~\ref{app:conventions} recalls the Pauli
-operators, the Clifford unitaries, and the stabilizer states in the
-form used here). The stabilizer rank $\chi(\psi)$ of a nonzero vector
+Clifford unitary. The stabilizer rank $\chi(\psi)$ of a nonzero vector
 $\psi \in \complex^{2^n}$ is the least $r$ such that $\psi$ is a linear
 combination of $r$ stabilizer states~\cite{bravyi2016trading,
 bravyi2016improved}. It governs the cost of the best known classical
@@ -156,14 +154,15 @@ $\dk{n}{0}$ and $\dk{n}{n}$ are stabilizer states, and $\wst{n} =
 The layers differ in difficulty. The first layer is settled in
 Section~\ref{sec:lower}: $\chi(\wst{n}) = \ceil{n/2}$, by an induction
 that removes one term of a decomposition per step through a Pauli
-projection and recovers a copy of the target on two fewer qubits. The
-second layer $\dk{n}{2}$ is the first at which that induction stops. The
-projection still removes a term, but the target and its translate by the
-bit-flip pattern of the Pauli operator now overlap in a number of
-points proportional to $n$ rather than in two, so the recursion
-certifies only a linear bound, while
-the rank is expected to be quadratic. Whether it is quadratic is the
-same question as whether two copies of a $W$ state have quadratic rank.
+projection, a projector $(\I \pm Q)/2$ onto an eigenspace of a
+Hermitian Pauli operator $Q$, and recovers a copy of the target on two
+fewer qubits. The second layer $\dk{n}{2}$ is the first at which that
+induction stops. The projection still removes a term, but the target
+and its translate by the bit-flip pattern of the Pauli operator now
+overlap in a number of points proportional to $n$ rather than in two,
+so the recursion certifies only a linear bound, while the rank is
+expected to be quadratic. Whether it is quadratic is the same question
+as whether two copies of a $W$ state have quadratic rank.
 For two $W$ states on $a$ and $b$ qubits, Section~\ref{sec:second}
 places the rank between $\ceil{a/2} + \ceil{b/2} - 1$ and $\ceil{a/2}
 \ceil{b/2}$.
@@ -176,8 +175,8 @@ The symmetric subspace of $m$ qubits is the span of the Dicke states,
     \Sym_m = \Span(\dk{m}{0}, \dots, \dk{m}{m}),
 \end{equation}
 the $(m + 1)$-dimensional space of vectors invariant under every
-permutation of the qubits. With $\spn{m}$ the least number of
-stabilizer states whose span contains $\Sym_m$,
+permutation of the qubits. The spanning number $\spn{m}$ of $\Sym_m$ is
+the least number of stabilizer states whose span contains $\Sym_m$, and
 \begin{equation}
     \label{eq:middle-intro}
     \chi(T^{\otimes m}) \leq \spn{m} \leq (m + 1)\, \chi(\dk{2m}{m}).
@@ -195,14 +194,22 @@ terms. The exponent $\log_2(3)/4$ known for the magic
 state~\cite{qassim2021improved} therefore holds for every single-qubit
 state.
 
-In the other direction (Section~\ref{sec:transfer}), an exact
-postselected preparation of $\dk{n}{k}$ from $\ket{0^n}$ and magic
-states, a Clifford circuit followed by Pauli projections and
-coordinate restrictions (postselected maps are defined in
-Appendix~\ref{app:conventions}), computes the Hamming
-weight with $n - h(n)$ Toffoli gates, where $h(n)$ is the number of
-ones in the binary expansion of $n$, and postselects the weight
-register on $k$. It gives
+In the other direction (Section~\ref{sec:transfer}), the preparation
+of $\dk{n}{k}$ from $\ket{0^n}$ and magic states is exact and
+postselected. A postselected map is a composition of Clifford
+unitaries, tensor products with fixed stabilizer states, Pauli
+projectors, and coordinate restrictions, a coordinate restriction
+being the map that sends an $n$-qubit vector to the $(n-1)$-qubit
+vector obtained by fixing one coordinate $x_p$ to a value $\beta \in
+\{0, 1\}$ and deleting it; an exact postselected preparation of a
+state $\phi$ from $\ket{0^n}$ and $t$ magic states is a postselected
+map that sends $\ket{0^n} \otimes T^{\otimes t}$ to a nonzero multiple
+of $\phi$ tensored with a stabilizer state, and no postselected map
+increases the stabilizer rank~\cite{bravyi2016trading}. The
+preparation here computes the Hamming weight with $n - h(n)$ Toffoli
+gates, where $h(n)$ is the number of ones in the binary expansion of
+$n$, each Toffoli gate realized from four magic states, and postselects
+the weight register on $k$. It gives
 \begin{equation}
     \label{eq:transfer-intro}
     \chi(\dk{n}{k}) \leq \chi\bigl(T^{\otimes 4(n - h(n))}\bigr)
@@ -318,9 +325,9 @@ as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
 (so that $\chi(\dk{n}{k}) = \chi(\delta_{n,k})$), the symmetric subspace
 $\Sym_n$ of Equation~\eqref{eq:sym-def}, the spanning number $\chi(U)$
-of a subspace $U$, and the exponent
-$c_T = \lim_m m^{-1} \log_2 \chi(T^{\otimes m})$, whose existence
-is proved there by subadditivity.
+of a subspace $U$, the least number of stabilizer states whose span
+contains $U$, and the exponent $c_T = \lim_m m^{-1} \log_2
+\chi(T^{\otimes m})$, whose existence is proved there by subadditivity.
 
 \section{The equivalence theorem and the exact transfer}
 \label{sec:transfer}
@@ -337,8 +344,10 @@ controlled-NOT gate with control $a$ and target $g$, and $\op{Toffoli}$
 is the gate on three qubits that flips the third when the first two are
 $1$; a gate subscripted by a qubit label acts on that qubit. A
 decomposition of a nonzero vector $\psi$ is a finite set of stabilizer
-states whose span contains $\psi$, and it is optimal if it has
-$\chi(\psi)$ elements. The exponent of the spanning number is
+states whose span contains $\psi$, it is optimal if it has
+$\chi(\psi)$ elements, and two decompositions are the same when their
+terms agree as sets of vectors up to nonzero scalars. The exponent of
+the spanning number is
 \begin{equation}
     \label{eq:csym}
     \csym = \lim_{m \to \infty} \frac{\log_2 \spn{m}}{m},
@@ -393,8 +402,9 @@ satisfies $\chi(\psi^{\otimes m}) \leq (m + 1)\, \chi(T^{\otimes 4m})$,
 every non-stabilizer single-qubit state satisfies $\chi(T^{\otimes m})
 \leq 2\, \chi(\psi^{\otimes 3m})$, and $c_T/3 \leq c_\psi \leq 4 c_T$.
 The lower constant does not depend on $d$; the upper constant $4(2^d -
-1)$ is the cost of counting letters from an alphabet of size $2^d$. The
-finite-$n$ results of this paper concern Dicke states and tensor powers
+1)$ is the cost of counting the occurrences of each of the $2^d$
+elements of $\F_2^d$ among the $m$ tensor factors. The finite-$n$
+results of this paper concern Dicke states and tensor powers
 of single-qubit states, the case $d = 1$; the general case enters
 through the exponents alone.
 
@@ -456,15 +466,23 @@ statement is about exponents: at small tensor powers, distinct Clifford
 orbits of magic states have different ranks~\cite{labib2026stabilizer}.
 
 The upper bound of Theorem~\ref{thm:universal} expands $\psi^{\otimes
-m}$ in the generalized Dicke basis of the symmetric subspace of $m$
-copies of $\complex^{2^d}$: the indicators of the sets of strings in
-$(\F_2^d)^m$ with a prescribed number of occurrences of each of the
-$2^d$ letters of $\F_2^d$ (Appendix~\ref{app:transfer}). That basis has
-$\binom{m + 2^d - 1}{2^d - 1}$ elements, and each is prepared exactly
-by a postselected Clifford
-circuit with $(2^d - 1)(m - h(m))$ Toffoli gates. No circuit preparing
-$\psi$ is involved. For $d = 1$ the basis is the Dicke basis and the
-bound is Equation~\eqref{eq:transfer-intro}.
+m}$ in the generalized Dicke basis. A vector on $md$ qubits is indexed
+by strings $x = (x_1, \dots, x_m) \in (\F_2^d)^m$, the elements of
+$\F_2^d$ are called letters, and the letter count of $x$ is the vector
+$\mu(x) \in \integer^{\F_2^d}$ with entries $\mu_y(x) = \abs{\{j : x_j
+= y\}}$. For a vector $\mu$ of nonnegative integers indexed by $\F_2^d$
+with $\sum_y \mu_y = m$, the generalized Dicke indicator is
+\begin{equation*}
+    \delta_\mu = \sum_{x \in (\F_2^d)^m,\ \mu(x) = \mu} \ket{x},
+\end{equation*}
+which for $d = 1$ and $\mu = (m - k, k)$ is $\delta_{m,k}$. The
+$\binom{m + 2^d - 1}{2^d - 1}$ vectors $\delta_\mu$ form a basis of the
+symmetric subspace of $m$ copies of $\complex^{2^d}$, the space of
+vectors on $md$ qubits fixed by every permutation of the $m$ blocks
+$x_j$, and each is prepared exactly by a postselected Clifford circuit
+with $(2^d - 1)(m - h(m))$ Toffoli gates (Appendix~\ref{app:transfer}).
+No circuit preparing $\psi$ is involved. For $d = 1$ the basis is the
+Dicke basis and the bound is Equation~\eqref{eq:transfer-intro}.
 
 The lower bound is a composition of three postselected Clifford maps,
 each recomputed in Appendix~\ref{app:transfer}; the optimality claims
@@ -562,9 +580,9 @@ Appendix~\ref{app:transfer}.
 The exact transfer is a postselected Clifford circuit that computes
 the Hamming weight with $n - h(n)$ Toffoli gates, each realized from
 four magic states, and postselects the weight register on $k$.
-Postselected maps and coordinate restrictions are defined in
-Appendix~\ref{app:conventions}, and by Lemma~\ref{lem:projections}
-they do not increase $\chi$.
+Postselected maps and coordinate restrictions are as in
+Section~\ref{sec:intro}, and by Lemma~\ref{lem:projections} they do not
+increase $\chi$.
 
 \begin{theorem}
 \label{thm:transfer}
@@ -616,8 +634,13 @@ $\bigl(\sum_x \psi(x) \ket{o(x)}\bigr) \otimes (\ket{0} + \ket{1})/2$.
 \end{lemma}
 
 Lemma~\ref{lem:circuit} is proved in Appendix~\ref{app:transfer}, where
-it is assembled from the Hamming-weight counting circuit, the injection
-and erasure identities, and the four-$T$ Toffoli gadget.
+it is assembled from the Hamming-weight counting circuit $C$, the
+injection identity, by which a CNOT gate from a qubit $a$ to a fresh
+qubit in the state $T$, followed by the restriction of the fresh qubit
+to $0$, applies the gate $\op{diag}(1, e^{i\pi/4})$ to $a$, the
+four-$T$ Toffoli gadget, which realizes a Toffoli gate from four copies
+of $T$ by a postselected map, and the erasure identity, which is the
+last clause of the lemma.
 
 \begin{proof}[Proof of Theorem~\ref{thm:transfer}]
 Start from $\ket{0}^{\otimes n}$ on the data wires, all fresh wires in
@@ -625,7 +648,8 @@ $\ket{0}$, and $4(n - h(n))$ copies of $T$. Apply $H^{\otimes n}$
 to obtain $\sum_x \ket{x}$, then the postselected map of
 Lemma~\ref{lem:circuit}, which applies the counting circuit $C$ and
 leaves the stabilizer state $\tau = \ket{+}^{\otimes (n - h(n))}$ on
-the resource wires. Write $\ket{G(x)}$ for the state of the garbage
+the resource wires, the wires of the copies of $T$ that the map does
+not delete. Write $\ket{G(x)}$ for the state of the garbage
 wires and $\ket{\abs{x}}$ for the binary digits of the weight on the
 $\ell$ digit wires, as in the lemma. The result is a nonzero multiple
 of
@@ -686,7 +710,9 @@ $\psi$. It identifies the spanning number $\spn{m}$ as the largest rank in the
 symmetric subspace and proves the recursion $\spn{5a + q} \leq 3^a \spn{a + q}$
 with its consequence $\csym \leq \log_2(3)/4$; by Theorem~\ref{thm:equivalence},
 exponential growth of the middle layer is the magic-state conjecture. The
-five-block identity and the lifting theorem are proved here, with the
+five-block identity, a decomposition of $\phi_z^{\otimes 5}$ into three
+images of a single qubit under fixed Clifford isometries, and the
+lifting theorem, the recursion built on it, are proved here, with the
 conventions of Appendix~\ref{app:conventions}: the layer indicators
 $\delta_{m,k}$ as a basis of $\Sym_m$, and the fact that Pauli operators and
 Clifford unitaries map stabilizer states to stabilizer states. The remaining
@@ -789,7 +815,8 @@ are
     A_2 = 4 M_5 H^{\otimes 5} V H, \qquad
     A_3 = V,
 \end{equation}
-so each $A_p$ is a nonzero scalar times a Clifford isometry; and
+so each $A_p$ is a nonzero scalar times a Clifford isometry; and the
+five-block identity holds,
 \begin{equation}
     \label{eq:fiveblock}
     \phi_z^{\otimes 5}
@@ -869,6 +896,9 @@ This is $\phi_z^{\otimes 5} = \sum_j z^j \delta_{5,j}$.
 The identity was also checked coefficient by coefficient over
 $\mathbb{Q}[z]$ on all $32$ amplitudes.
 \end{proof}
+
+The lifting theorem applies the five-block identity to $a$ qubits at
+once and recurses on the smaller symmetric subspace.
 
 \begin{theorem}
 \label{thm:lift}
@@ -1011,7 +1041,7 @@ Appendix~\ref{app:spanning}.
 \section{The layer constants}
 \label{sec:layers}
 
-The results of this section define the constant $c^{*}_k$ that
+The results of this section define the layer constant $c^{*}_k$ that
 every fixed-weight question is about, the limit of $\chi(\dk{n}{k})$
 divided by $\binom{n}{k}$, and show that the rank at every layer is
 $(c^{*}_k + o(1)) \binom{n}{k}$; through Theorem~\ref{thm:transfer},
@@ -1058,7 +1088,8 @@ code.
 \label{thm:layerconst}
 Let $k \geq 1$ be fixed and let $\dk{n}{k}$ be the Dicke state of
 weight $k$ on $n$ qubits. The limit $c^{*}_k = \lim_{n \to \infty}
-\chi(\dk{n}{k}) / \binom{n}{k}$ exists, possibly zero, and, with $\hyp$
+\chi(\dk{n}{k}) / \binom{n}{k}$, the layer constant of weight $k$,
+exists, possibly zero, and, with $\hyp$
 ranging over the finite $k$-uniform hypergraphs with at least one edge,
 $E(\hyp)$ the edge set, $\chi(\hyp)$ the rank of its indicator
 $\ind{E(\hyp)}$, and $\eff_k(\hyp) = \abs{E(\hyp)} / \chi(\hyp)$ the
@@ -1207,7 +1238,8 @@ $\chi(\wst{n}) = \chi(g_{n-1})$.
 \begin{proof}
 The odd parity class $E_{n,1}$, the set of strings of odd weight,
 contains $\Lam{n}{1}$ and not $0^n$, and restriction to $E_{n,1}$ is the
-Pauli projector $\Pi^{-}_{Z^{\otimes n}}$. The CNOT circuit $U \colon x
+Pauli projector $\Pi^{-}_{Z^{\otimes n}}$, the odd-parity projection.
+The CNOT circuit $U \colon x
 \mapsto (x_1, \dots, x_{n-1}, x_n + \sum_{i < n} x_i)$ is a Clifford
 unitary that maps $E_{n,1}$ onto $\{x_n = 1\}$ and $\Lam{n}{1}$ onto
 $(\Lam{n-1}{1} \times \{1\}) \cup \{(0^{n-1}, 1)\}$, so
@@ -1385,15 +1417,19 @@ coefficients in the weighted case. Theorem~\ref{thm:W} gives the bound.
 For $k \geq 3$ no linear lower bound precedes Equation~\eqref{eq:linear}
 in the work surveyed in Section~\ref{sec:intro}; the bound gives the
 exact value at every cell of Table~\ref{tab:values} that is not decided
-by the exclusion computation at $\dk{7}{2}$ of Section~\ref{sec:exact}.
+by the exhaustive computation of Section~\ref{sec:exact}, which rules
+out a four-term decomposition of $\dk{7}{2}$.
 
 Theorem~\ref{thm:W} and Corollary~\ref{thm:linear} are machine-checked,
 including the weighted form (Appendix~\ref{app:conventions}). The case
 $k = 1$ of the additive bound for products of $W$ states in
 Section~\ref{sec:second} gives a second proof of the lower bound
-$\chi(\wst{n}) \geq \ceil{n/2}$ through a symmetry lemma, so the paper
-carries both the projection-separation proof above and the
-symmetry-lemma proof of that bound.
+$\chi(\wst{n}) \geq \ceil{n/2}$ through a symmetry lemma, by which
+every Hermitian Pauli operator $P$ with $P \phi = \pm \phi$ lies in the
+Lagrangian of every term of every optimal decomposition of $\phi$
+(Appendix~\ref{app:second}), so the paper carries both the
+projection-separation proof above and the symmetry-lemma proof of that
+bound.
 
 \section{The second layer and two copies of the
 \texorpdfstring{$W$}{W} state}
@@ -1469,10 +1505,13 @@ where $o(n^2)$ is a term whose ratio to $n^2$ tends to $0$ as $n \to
 
 Theorem~\ref{thm:tile16} is proved in Appendix~\ref{app:second}.
 In the normalization by $\binom{n}{2}$ the bound $c^{*} \leq 3/32$ is
-$c^{*}_2 \leq 3/16$. The tile of Theorem~\ref{thm:tile16} is the
-three-term decomposition of $\dk{6}{2}$ with the endpoint term
-$\ket{1^6}$ replaced by a two-point stabilizer state; it was found by
-search and is the record.
+$c^{*}_2 \leq 3/16$. A tile is a graph $G$ entered into the infimum of
+Equation~\eqref{eq:tiling}, which gives $c^{*} \leq \chi(G) / (2
+\abs{E(G)})$; the tile of Theorem~\ref{thm:tile16} is the sixteen-edge
+graph $G$ there, with Equation~\eqref{eq:tile16} as its decomposition.
+That decomposition is the three-term decomposition of $\dk{6}{2}$ with
+the endpoint term $\ket{1^6}$ replaced by a two-point stabilizer state;
+it was found by search and is the record.
 
 \begin{proposition}
 \label{prop:gamma-small}
@@ -1480,7 +1519,8 @@ Let $\gamma(a, b) = \chi(\wst{a} \otimes \wst{b})$ be the rank of two
 tensored $W$ states, as in Equation~\eqref{eq:gamma}. For every $b \geq
 1$, $\gamma(1, b) = \gamma(2, b) = \ceil{b/2}$, and in general
 $\ceil{\max(a, b)/2} \leq \gamma(a, b) \leq \ceil{a/2} \ceil{b/2}$. At
-$(3, 3)$ the product bound $4$ is not tight: with $\delta_{3,1} =
+$(3, 3)$ the product bound, the upper bound $\ceil{a/2} \ceil{b/2} =
+4$, is not tight: with $\delta_{3,1} =
 \ket{100} + \ket{010} + \ket{001}$ the unnormalized $W$ state, $u$ the
 indicator of the four odd-weight strings of three bits, and $v$ the
 vector with amplitude $(-1)^{\binom{\abs{x}}{2}}$ at each such string
@@ -1668,7 +1708,8 @@ $\chi(\dk{8}{2}) \geq 5$, $\chi(\dk{8}{3}) \geq 5$, and $\chi(\dk{9}{4})
 \end{corollary}
 
 These are proved in Appendix~\ref{app:exact}; the exclusion computation
-behind Theorem~\ref{thm:d72} is described in
+behind Theorem~\ref{thm:d72}, the exhaustive exact computation that
+rules out a four-term decomposition of $\delta_{7,2}$, is described in
 Appendix~\ref{app:exclusion}.
 
 \begin{table}[ht]
@@ -1709,9 +1750,10 @@ $n$ & $k$ & $\chi$ & lower bound & upper bound (witness) & status \\
 \bottomrule
 \end{tabular}
 \caption{Stabilizer rank of $\dk{n}{k}$ for $n \leq 8$. Every upper
-bound is an explicit identity of Appendix~\ref{app:exact}, and every
-witness is machine-checked against the canonical-form definition of a
-stabilizer state (Appendix~\ref{app:conventions}). Lower bounds marked
+bound is an explicit identity of Appendix~\ref{app:exact}, the witness
+listed in its column, and every witness is machine-checked against the
+canonical-form definition of a stabilizer state
+(Appendix~\ref{app:conventions}). Lower bounds marked
 exclusion rest on the exact
 computation
 of Appendix~\ref{app:exclusion}; where enumeration
@@ -1974,9 +2016,9 @@ $\mathcal{D}$ spans $\psi$, and it is optimal if it has $\chi(\psi)$
 terms. An optimal decomposition is minimal. The terms of a minimal
 decomposition are linearly independent, since a dependent term could be
 dropped, so the coefficients in $\psi = \sum_{s \in \mathcal{D}} c_s s$
-are determined by $\mathcal{D}$ and all of them are nonzero. Two
-decompositions are the same when their terms agree as sets of vectors up
-to nonzero scalars.
+are determined by $\mathcal{D}$ and all of them are nonzero. As in
+Section~\ref{sec:transfer}, two decompositions are the same when their
+terms agree as sets of vectors up to nonzero scalars.
 
 Three elementary facts are used throughout. If $v \in
 \Span(\mathcal{D})$ and $w \in \Span(\mathcal{D}')$ then
@@ -2044,9 +2086,10 @@ applying the map termwise to a decomposition; for the last claim choose
 $\epsilon$ with $Q s_1 = -\epsilon s_1$.
 \end{proof}
 
-A postselected map is a composition of Clifford unitaries, tensor
-products with fixed stabilizer states, Pauli projectors, and
-restrictions. By item 3 of the lemma and the second part of
+A postselected map is, as in Section~\ref{sec:intro}, a composition of
+Clifford unitaries, tensor products with fixed stabilizer states, Pauli
+projectors, and restrictions. By item 3 of the lemma and the second part
+of
 Equation~\eqref{eq:subadd}, $\chi(\Pi \psi) \leq \chi(\psi)$ for every
 postselected map $\Pi$. Tensoring with a stabilizer state $t$ preserves
 $\chi$: the bound $\chi(\psi \otimes t) \leq \chi(\psi)$ is the second
@@ -2595,8 +2638,9 @@ count of $x$ is the vector $\mu(x) \in \integer^{\F_2^d}$ with entries
 $\mu_y(x) = \abs{\{j : x_j = y\}}$, and $\mathcal{M}_{m,d}$ is the set of
 vectors $\mu \in \integer_{\geq 0}^{\F_2^d}$ with $\sum_y \mu_y = m$. For
 $\mu \in \mathcal{M}_{m,d}$ let $L_\mu = \{x : \mu(x) = \mu\}$ and
-$\delta_\mu = \ind{L_\mu}$, the generalized Dicke indicator, which for
-$d = 1$ and $\mu = (m - k, k)$ is $\delta_{m,k}$. A block permutation
+$\delta_\mu = \ind{L_\mu}$, the generalized Dicke indicator of
+Section~\ref{sec:universality}, which for $d = 1$ and $\mu = (m - k,
+k)$ is $\delta_{m,k}$. A block permutation
 permutes the $m$ blocks as wholes, $\Sym_m(\complex^q)$ is the set of
 vectors fixed by every block permutation, and for a $d$-qubit vector
 $\psi$ we write $\psi^\mu = \prod_y \psi(y)^{\mu_y}$.
