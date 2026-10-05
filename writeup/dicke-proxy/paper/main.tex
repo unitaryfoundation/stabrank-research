@@ -381,6 +381,8 @@ Consequently
 \end{equation}
 \end{theorem}
 
+Theorem~\ref{thm:universal} is proved in Appendix~\ref{app:transfer}.
+
 For $d = 1$ the constants are $1/3$ and $4$: every single-qubit state
 satisfies $\chi(\psi^{\otimes m}) \leq (m + 1)\, \chi(T^{\otimes 4m})$,
 every non-stabilizer single-qubit state satisfies $\chi(T^{\otimes m})
@@ -421,6 +423,8 @@ state $\psi$ satisfies $\chi(\psi^{\otimes m}) \leq \spn{m}$, so
 for every non-stabilizer single-qubit state $\psi$.
 \end{theorem}
 
+Theorem~\ref{thm:equivalence} is proved in Appendix~\ref{app:transfer}.
+
 \begin{corollary}
 \label{cor:quadratic}
 For every non-stabilizer state $\psi$ on a fixed number of qubits, every
@@ -434,6 +438,8 @@ $m \geq 1$, and the magic state $T = \ket{0} + e^{i\pi/4} \ket{1}$,
 the last step by the magic-state bound of~\cite{mehraban2024quadratic,
 gosset2026state}.
 \end{corollary}
+
+Corollary~\ref{cor:quadratic} is proved in Appendix~\ref{app:transfer}.
 
 Items (a) and (b) of Theorem~\ref{thm:equivalence} say that the
 magic-state conjecture is a statement about one explicit
@@ -778,6 +784,8 @@ and the maximum is attained on the complement of a finite union of
 proper subspaces of $U$.
 \end{theorem}
 
+Theorem~\ref{thm:spanning} is proved in Appendix~\ref{app:spanning}.
+
 \begin{proposition}
 \label{prop:submult}
 Let $\spn{m}$ be the spanning number of $\Sym_m$, the least number of
@@ -786,6 +794,8 @@ integers $a$ and $b$, $\spn{a + b} \leq \spn{a} \spn{b}$;
 consequently the limit in Equation~\eqref{eq:csym} exists and equals the
 infimum of $m^{-1} \log_2 \spn{m}$ over $m \geq 1$.
 \end{proposition}
+
+Proposition~\ref{prop:submult} is proved in Appendix~\ref{app:spanning}.
 
 \begin{corollary}
 \label{cor:middle}
@@ -799,11 +809,15 @@ e^{i\pi/4} \ket{1}$. For every $0 \leq k \leq m$, $\chi(\dk{m}{k}) \leq
 \end{equation}
 \end{corollary}
 
+Corollary~\ref{cor:middle} is proved in Appendix~\ref{app:spanning}.
+
 \begin{lemma}
 \label{lem:small}
 The spanning number $\spn{m}$ of $\Sym_m$, the least number of stabilizer
 states whose span contains $\Sym_m$, is $m + 1$ for $1 \leq m \leq 4$.
 \end{lemma}
+
+Lemma~\ref{lem:small} is proved in Appendix~\ref{app:spanning}.
 
 In this subsection $z$ is an indeterminate, so that the vector
 $\phi_z^{\otimes n} = \sum_{k=0}^{n} z^k \delta_{n,k}$ has polynomial
@@ -1019,6 +1033,8 @@ number of stabilizer states whose span contains $\Sym_n$, satisfies
 $\spn{n} \leq 4 \times 3^{(n-3)/4}$.
 \end{corollary}
 
+Corollary~\ref{cor:finite} is proved in Appendix~\ref{app:spanning}.
+
 \begin{corollary}
 \label{cor:csym}
 The exponent $\csym = \lim_m m^{-1} \log_2 \spn{m}$ of the spanning number,
@@ -1032,6 +1048,8 @@ state $\phi$, satisfies $\chi(\psi) \leq 4 \times 3^{(n-3)/4} < 1.755
 \log_2 \chi(T^{\otimes m})$ of the magic state $T = \ket{0} +
 e^{i\pi/4} \ket{1}$ satisfies $c_T \leq \csym \leq \log_2(3)/4$.
 \end{corollary}
+
+Corollary~\ref{cor:csym} is proved in Appendix~\ref{app:spanning}.
 
 If $\chi(\dk{2m}{m}) \leq 2^{\alpha m}$ for some $\alpha > 0$ and all
 sufficiently large $m$, then $\chi(T^{\otimes m}) \leq (m + 1)
@@ -1151,6 +1169,8 @@ $3$-uniform hypergraph of $36$ edges and rank $3$, namely the complete
 $3$-uniform hypergraph $K^{(3)}_7$ on seven vertices plus one edge
 through an eighth vertex.
 \end{proposition}
+
+Proposition~\ref{prop:records} is proved in Appendix~\ref{app:lower}.
 
 Theorem~\ref{thm:layerconst} is the general statement behind the exact
 values of Section~\ref{sec:exact}: every cell of Table~\ref{tab:values}
@@ -1526,6 +1546,8 @@ where $o(n^2)$ is a term whose ratio to $n^2$ tends to $0$ as $n \to
 \infty$.
 \end{theorem}
 
+Theorem~\ref{thm:tile16} is proved in Appendix~\ref{app:second}.
+
 In the normalization by $\binom{n}{2}$ the bound $c^{*} \leq 3/32$ is
 $c^{*}_2 \leq 3/16$. The tile of Theorem~\ref{thm:tile16} is the
 three-term decomposition of $\dk{6}{2}$ with the endpoint term
@@ -1551,6 +1573,8 @@ $x$ and $0$ elsewhere,
 so $\gamma(3, 3) \leq 3$.
 \end{proposition}
 
+Proposition~\ref{prop:gamma-small} is proved in Appendix~\ref{app:second}.
+
 \begin{proposition}
 \label{prop:bipartite}
 Let $\dk{n}{2}$ be the Dicke state of weight two on $n$ qubits and let
@@ -1560,6 +1584,8 @@ Equation~\eqref{eq:gamma}. For every partition $\{1, \dots, n\} = A
 \abs{B})$. For every $m \geq 1$, $\chi(\dk{2m}{2}) \leq 2
 \chi(\dk{m}{2}) + \gamma(m, m)$.
 \end{proposition}
+
+Proposition~\ref{prop:bipartite} is proved in Appendix~\ref{app:second}.
 
 \begin{theorem}
 \label{thm:sandwich}
@@ -1571,6 +1597,8 @@ The limit of $\gamma(m, m)/m^2$ as $m$ grows exists and
 equals $c^{**}$. In particular $c^{*} = 0$ if and only if $c^{**} =
 0$, if and only if $\gamma(m, m) = o(m^2)$.
 \end{theorem}
+
+Theorem~\ref{thm:sandwich} is proved in Appendix~\ref{app:second}.
 
 By Theorem~\ref{thm:sandwich}, $c^{*} > 0$ if and only if $\gamma(m, m)
 = \Omega(m^2)$, and since $\gamma(m, m) \leq m^2$ always, positivity at
@@ -1703,6 +1731,8 @@ and $5 \leq \chi(\dk{7}{2}) \leq 6$, $5 \leq \chi(\dk{8}{2}) \leq 6$, $5
 $\dk{5}{2}$, $\dk{6}{2}$, $\dk{7}{3}$, and $\dk{8}{4}$ has exactly one
 optimal decomposition.
 \end{theorem}
+
+Theorem~\ref{thm:table} is proved in Appendix~\ref{app:exact}.
 
 \begin{theorem}
 \label{thm:d72}
