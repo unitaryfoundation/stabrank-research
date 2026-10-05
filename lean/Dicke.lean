@@ -50,3 +50,4 @@ import Dicke.W.Slice
 import Dicke.W.Lower
 import Dicke.W.Pairing
 import Dicke.W.Audit
+import Dicke.Common.SpanRank
