@@ -16,7 +16,7 @@ new W-theorem modules under `Dicke/W/` (plan in `PLAN.md`). The
 | `Dicke/W/*.lean` | the W theorem `χ(W_n) = ⌈n/2⌉` (`w_theorem` in `Pairing`), its weighted form (`w_weighted_lower` in `Lower`), and the Dicke corollary (`dicke_linear_lower` in `Lower`): `Statement` (`wVec`, the class `WLike`), the reusable Pauli layer `Pauli`, `PauliConj`, `PauliPhase`, `PauliBase`, `PauliProj` (the projector lemma), `Lagrangian` (the killing projector of a non-point term), `ProjSep` (projection separation), the W layer `Slice`, `Lower`, `Pairing`, and `Audit` (`#print axioms`); no `sorry` anywhere; plan and status in `PLAN.md` |
 | `Dicke.lean` | root importing every module, so that `lake build Dicke` builds all |
 | `TRANSFER_PLAN.md`, `status.json` | the plan and the per-module status of the transfer modules, as migrated; `status.json`'s `how_compiled` describes the old raw-`lean` compilation and is superseded by this README |
-| `tools/` | `build_all.sh` (sequential build, see below), `module_order.txt` (import order), `gen_dicke_lean.py` and `gen_weight_circuit.py` (generators of the witness and weight-circuit modules), `compile_legacy.sh` (the old `LEAN_PATH` compiler, kept for reference, not used) |
+| `tools/` | `remote_sync.sh`, `remote_build.sh`, `remote_pull.sh`, `remote_env.sh` (builds on Perlmutter, see below), `build_all.sh` (sequential local build, legacy), `module_order.txt` (import order), `gen_dicke_lean.py` and `gen_weight_circuit.py` (generators of the witness and weight-circuit modules), `compile_legacy.sh` (the old `LEAN_PATH` compiler, kept for reference, not used) |
 
 ## Dependency on the public library
 
@@ -41,17 +41,79 @@ git.
 
 ## Building
 
-One module at a time, two Lean threads, nice 19, so that the machine stays
-responsive:
+Builds run on Perlmutter (NERSC project gen0030), not on the laptop. The
+rule for agents: edit locally, sync, build remotely, and never run
+`lake build` on the laptop except for a single module under nice 19
+(`LEAN_NUM_THREADS=2 nice -n 19 lake build --no-cache Dicke.W.Statement`).
 
-    LEAN_NUM_THREADS=2 nice -n 19 lake build --no-cache Dicke.W.Statement
+### Remote layout
 
-or `tools/build_all.sh` for the modules of `tools/module_order.txt` (the
-whole migrated set builds in under five minutes; the log is
-`build/build.log`). Lake 5 has no `-j` option; concurrency is limited by
-`LEAN_NUM_THREADS` and by building modules sequentially. If a build ever
-starts compiling `Mathlib.*` modules instead of replaying them, stop it:
-the packages symlink or the manifest is wrong.
+`/global/cfs/cdirs/gen0030/vrusso/lean/` on Perlmutter (CFS) holds the
+sources and bookkeeping: `stabrank/` (the public checkout at the commit
+above), `stabrank-research/` (a checkout of this repository, the workspace
+`main`), `ws/<name>/` (further workspaces, each a checkout of this
+repository), `env.sh` (sourced before any Lean command there), `jobs/`,
+`logs/`, and `LOG.md` (one row per build, with node-hours). The private
+repository reaches Perlmutter only by `git bundle` over scp (no GitHub
+credentials there). The toolchain (elan, user-local, Lean `v4.29.1`) is in
+`/global/common/software/gen0030/vrusso/lean/elan`, the project software
+area, which compute nodes mount with client caching; a toolchain on CFS
+pages through DVS uncached and ran about 15 times slower in a queue job.
+
+Lake runs in rsync copies of these projects under `$PSCRATCH/lean/`
+(Lustre), laid out the same way (`stabrank/lean_proofs`,
+`stabrank-research/lean`, `ws/<name>/...`), because Lake locks its build
+directory and the DVS mount of CFS on compute nodes refuses file locks
+(`lake` fails at once with error 524). The Mathlib cache lives there, in
+`stabrank/lean_proofs/.lake`, fetched by `lake exe cache get`, never
+compiled; the public library builds in place next to it, shared by every
+workspace. Scratch is purged after eight weeks without access:
+`remote_sync.sh` recreates the copies from the CFS checkouts on every run
+and refetches the Mathlib cache when it is missing (about five minutes).
+Nothing of value lives only on scratch; edits made there are brought back
+to the checkout by `remote_pull.sh` (which copies files newer on scratch
+into the checkout first), and `remote_sync.sh` refuses to overwrite them
+until then.
+
+### Commands
+
+From anywhere in this repository (ssh to `perlmutter.nersc.gov` must work
+without a prompt):
+
+    lean/tools/remote_build.sh Dicke.W.Audit          # sync, then build
+    lean/tools/remote_build.sh --clean Dicke.W.Audit  # from a clean lean/.lake/build
+    lean/tools/remote_build.sh --queue Dicke         # shared queue directly
+    lean/tools/remote_sync.sh                         # sync only
+    lean/tools/remote_pull.sh                         # bring remote edits back
+
+`remote_sync.sh` mirrors the local HEAD and the local working tree of
+`lean/` to the remote workspace (commits by incremental bundle, uncommitted
+changes by patch) and is idempotent. It refuses to overwrite edits made on
+Perlmutter since the last sync; `remote_pull.sh` copies such edits back
+(and fetches remote commits to `refs/remotes/perlmutter/<workspace>`),
+after which the sync goes through; `--force` discards them instead.
+
+`remote_build.sh` builds on the login node with `LEAN_NUM_THREADS=4` at
+nice 19 under a 20-minute wall limit; if the limit is hit, the same build
+continues in the shared queue (`-A gen0030 -C cpu -q shared`, 16 physical
+cores, 32 GB, 4 hours by default, `--time` to change) with the job output
+streamed back. `--login` and `--queue` force one leg. Lake is incremental
+across the two legs. A shared-queue hour costs 32/256 of a node-hour.
+
+Several agents build in parallel by using separate workspaces, one
+`lake build` per workspace at a time:
+
+    STABRANK_REMOTE_WS=w-lower lean/tools/remote_build.sh Dicke.W.Lower
+
+A workspace is created on first sync (about 60 MB) and reuses the shared
+Mathlib and public-library builds. Two concurrent `lake build` runs in the
+same workspace race on `lean/.lake/build`; two workspaces that both need
+an unbuilt public module race on the shared public build, which only
+happens after the public library changes (build any module once in one
+workspace first). Measured on 2026-10-05: `Dicke.W.Audit` from a clean `.lake/build` (16
+private modules, public dependencies already built) took 365 s on the
+login node and 237 s in a shared-queue job (728 s on the login node when
+the build directory was still on CFS).
 
 ## Status of the W theorem
 
