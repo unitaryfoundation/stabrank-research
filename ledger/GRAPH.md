@@ -188,7 +188,7 @@ graph LR
   S0327["S0327 exact chi(D^n_k) for n ≤ 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}"]:::deprecated
   S0328["S0328 delta_{7,2} has no four-term decomposition: chi(D^7_2) ≥ 5, hence chi(D^8_2), chi(D^8_3), chi(D^9_4) ≥ 5"]:::proved
   S0329["S0329 chi(D^8_2) ≤ 6: a six-term decomposition of delta_{8,2} [Lean]"]:::refereed
-  S0330["S0330 five-qubit splitting of Sym: S(5a + q) ≤ 3^a S(a + q)"]:::proved
+  S0330["S0330 five-qubit splitting of Sym: S(5a + q) ≤ 3^a S(a + q) [Lean partial]"]:::proved
   S0331["S0331 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4)"]:::deprecated
   S0332["S0332 S(7..14) ≤ 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets"]:::proved
   S0333["S0333 S(m) = m + 1 for 3 ≤ m ≤ 5 and S(6) = 8 [Lean partial]"]:::proved

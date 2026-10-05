@@ -13,6 +13,7 @@ referees: []
 superseded_by:
 tags: [spanning, upper-bound]
 statement_sha: 875c957a52907099
+lean: partial: Dicke.Lift.FiveBlock.fiveblock, Dicke.Lift.LiftMap.isStabP_blockMap_pauliJ, Dicke.Lift.Lift.symSub_le_span_liftSet, Dicke.Lift.Lift.symSpan_lift (the identity, the stabilizer images of A_p J_p, the one-block span statement, and S(5a + q) <= 3^a S(a + q); not the basis property of the six vectors nor the forms 4 H^5 V H and 4 K_5 H^5 V H)
 ---
 
 ## Statement
