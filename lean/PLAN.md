@@ -175,8 +175,10 @@ library at the commit named in `README.md`; axioms checked in
 | `PauliConj` (P2, permutations) | `IsParityTranspose`, `permVec_pauliVec`, `permVec_pauliProj`, `IsHermPauli.conj`, `pauliProj_eq_conj`, `pauliProj_stab_of_conj`, `pauliProj_stab_of_permVec`, wire permutations (`permVec_wireEquiv_pauliProj`, `permVec_swapLast_pauliProj`), `CNOT` (`cnot_pauliVec`, `cnot_pauliProj`) | 0 |
 | `PauliPhase` (P2, diagonal gates) | `sgate_pauliVec`, `sgate_pauliProj`, `IsHermPauli.sgate`, `sgate_sgate_three`, `pauliProj_stab_of_sgate`; `czgate`, `czgate_pauliVec`, `czgate_pauliProj`, `IsHermPauli.czgate`, `czgate_czgate`, `pauliProj_stab_of_czgate` | 0 |
 | `PauliBase` (P3, base cases) | `pauliProj_stab_zero_zero` (`Q = 1`), `pauliProj_single_one` (`(1 + X_i)/2 = xproj i / 2`), `pauliProj_stab_single` (`(1 ± X_i)/2`) | 0 |
+| `Lagrangian` (P4) | `zeta_pow_quadPhaseP_add_single` (phase change under `y ↦ y + e_j`), `rowComb`, `linForm`, `exists_dual_vector` (dual map of an injective map is surjective), `exists_pauli_eigen_of_stabVecP` (`X^a Z^z s = θ s` with `a = W 0 ≠ 0`), `IsStabP.point_or_eigen`, **`IsStabP.exists_killing_proj`** (Hermitian `μ = -θ⁻¹`, `Π s = 0`) | 0 |
 | `PauliProj` (P3) | `stabProj_of_descent` (strong induction along a measure), the three descents (`stabProj_of_apply_one` by `CNOT`, `stabProj_single` by `CZ` and `S`, `stabProj_zero_of_apply_one` by `CNOT`), `pauliProj_zero_single_one/neg_one` (`(1 ± Z_i)/2 = zproj i`), **`IsStabP.pauliProj`**, `stabRankP_pauliProj_le`, `stabRankP_pauliProj_add_one_le` | 0 |
 
-P1, P2, P3 are complete (second session, 2026-10-05): the general Pauli
-projector lemma `IsStabP.pauliProj` is proved. Left on the critical path:
-P4, P5, W1, W2, W3 as planned.
+P1 to P4 are complete (second session, 2026-10-05): the general Pauli
+projector lemma `IsStabP.pauliProj` and the killing projector of a
+non-point term `IsStabP.exists_killing_proj` are proved. Left on the
+critical path: P5, W1, W2, W3 as planned.

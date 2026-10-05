@@ -44,4 +44,5 @@ import Dicke.W.PauliConj
 import Dicke.W.PauliPhase
 import Dicke.W.PauliBase
 import Dicke.W.PauliProj
+import Dicke.W.Lagrangian
 import Dicke.W.Audit

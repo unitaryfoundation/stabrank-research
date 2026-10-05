@@ -44,4 +44,5 @@ Dicke.W.PauliConj
 Dicke.W.PauliPhase
 Dicke.W.PauliBase
 Dicke.W.PauliProj
+Dicke.W.Lagrangian
 Dicke.W.Audit
