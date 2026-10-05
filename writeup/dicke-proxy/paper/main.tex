@@ -5,7 +5,8 @@
 % the abstract depends on and no proofs, a closing subsection naming the
 % results that moved to the supplement (the vetted notes in ../../series/),
 % a section of concluding remarks, and appendices carrying the remaining
-% proofs in full (the W theorem is proved in the Results section).
+% proofs in full (the transfer, the lifting theorem, and the W theorem are
+% proved in the Results section).
 % Open points are marked in the source with \todo{...} and render in red in
 % the PDF; grep for \todo to list them.
 %
@@ -288,9 +289,11 @@ $c^{*}_k$ with $k \geq 2$ is positive is open, and if one vanishes then
 so do all constants of higher weight; positivity at $k = 3$ would be a
 superquadratic lower bound for the magic state.
 
-Section~\ref{sec:results} states the results. The $W$ theorem is proved
-in Section~\ref{sec:lower}, and the remaining proofs are in the
-appendices. Section~\ref{sec:open} states the two open questions.
+Section~\ref{sec:results} states the results.
+Sections~\ref{sec:transfer}, \ref{sec:spanning}, and~\ref{sec:lower}
+carry the proofs of the transfer, the lifting theorem, and the $W$
+theorem, and the remaining proofs are in the appendices.
+Section~\ref{sec:open} states the two open questions.
 Appendix~\ref{app:conventions} fixes conventions: stabilizer states
 as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
@@ -521,6 +524,115 @@ m}) \geq \chi(T^{\otimes \floor{m/3}}) / 2$ for every $m \geq 1$.
 Proposition~\ref{prop:ccz} and this statement are proved in
 Appendix~\ref{app:transfer}.
 
+The exact transfer is a postselected Clifford circuit that computes
+the Hamming weight with $n - h(n)$ Toffoli gates, each realized from
+four magic states, and postselects the weight register on $k$.
+Postselected maps and coordinate restrictions are defined in
+Appendix~\ref{app:conventions}, and by Lemma~\ref{lem:projections}
+they do not increase $\chi$.
+
+\begin{lemma}
+\label{lem:weight}
+For every $n \geq 1$ there is a circuit of CNOT and Toffoli gates on
+$n$ data wires and $O(n)$ fresh wires initialized to $0$ that leaves the
+data wires unchanged, uses exactly $n - h(n)$ Toffoli gates, where
+$h(n)$ is the number of ones in the binary expansion of $n$, and leaves
+$\ell = \lceil \log_2 (n + 1) \rceil$ designated wires holding the binary
+digits of the Hamming weight $\abs{x}$ of the data, the remaining fresh
+wires holding arbitrary functions of $x$.
+\end{lemma}
+
+\begin{proof}
+The multiplicative complexity of the Hamming weight over $\F_2$ is $n -
+h(n)$, attained by a carry-save chain of adders~\cite{boyar2008tight},
+and the circuit here is that chain with each AND gate a Toffoli gate.
+Copy $x$ into $n$ fresh wires by CNOT gates and keep bags $B_j$ of
+wires whose values carry weight $2^j$, with $\sum_j 2^j \sum_{w \in
+B_j} w = \abs{x}$. A full adder on three wires of $B_j$ and a fresh
+wire $d$, by CNOT gates and one $\op{Toffoli}$ onto $d$, leaves the
+parity of the three in one of them, which stays in $B_j$, and their
+majority in $d$, which joins $B_{j+1}$; a half adder on two wires does
+the same with one $\op{Toffoli}$. At level $j$ apply full adders while
+$\abs{B_j} \geq 3$ and a half adder if $\abs{B_j} = 2$; the surviving
+wire of $B_j$ is the digit $2^j$, and $\abs{B_j} = \floor{n / 2^j}$
+when level $j$ starts. A full adder lowers the number of wires in the
+bags by one and a half adder leaves it unchanged, that number goes from
+$n$ to $\ell$, and a half adder occurs at level $j$ exactly when the
+$j$-th binary digit of $n$ is $0$, so there are $n - \ell$ full adders,
+$\ell - h(n)$ half adders, and $n - h(n)$ Toffoli gates. The circuit
+and its invariant are machine-checked (Appendix~\ref{app:conventions}).
+\end{proof}
+
+\begin{lemma}
+\label{lem:inject}
+Let $\psi$ be a vector on a register containing a qubit $a$, and adjoin
+a fresh qubit in the magic state $T = \ket{0} + \omega \ket{1}$, $\omega
+= e^{i\pi/4}$. The CNOT with control $a$ and target the fresh qubit,
+followed by the restriction of the fresh qubit to the value $0$,
+applies the $T$ gate $T_a = \op{diag}(1, \omega)$ to $a$, that is,
+\begin{equation*}
+    (\I \otimes \bra{0})\, \op{CNOT}\, (\psi \otimes T)
+    = T_a \psi .
+\end{equation*}
+The resource $S^{\dagger} T$ gives $T_a^{\dagger}\psi$ in the same way.
+\end{lemma}
+
+\begin{proof}
+This is the state-injection gadget for the $T$ gate with the
+measurement outcome postselected~\cite{bravyi2016trading}. Write $\psi
+= \sum_x \psi(x) \ket{x}$ and let $x_a$ be the bit on $a$.
+Then $\op{CNOT}(\ket{x} \otimes \ket{t}) = \ket{x}\ket{t \oplus x_a}$,
+and $\bra{0}$ on the target keeps the terms with $t = x_a$, whose
+coefficient is $\omega^{x_a}$. Since $S^{\dagger} T = \ket{0} +
+\omega^{-1}\ket{1}$, the second claim is the same computation.
+\end{proof}
+
+\begin{lemma}
+\label{lem:erase}
+Let $o$ and $g$ be arbitrary functions on $\F_2^n$, with $g(x) \in
+\{0,1\}$ the value of one wire and $o(x)$ the string of values of the
+other wires, and let $v = \sum_x \psi(x)\, \ket{o(x)} \otimes
+\ket{g(x)}$ for coefficients $\psi(x) \in \complex$. Then
+\begin{equation*}
+    \Bigl(\I \otimes \frac{\I + X}{2}\Bigr) v
+    = \Bigl(\sum_x \psi(x)\ket{o(x)}\Bigr) \otimes
+      \frac{\ket{0} + \ket{1}}{2} .
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+The identity $(\I + X)\ket{g}/2 = (\ket{0} + \ket{1})/2$ holds for both
+values of $g$.
+\end{proof}
+
+The lemma is the reason no uncomputation is needed below: in the
+unitary model a garbage wire entangled with the data must be
+uncomputed, while a postselected $X$ measurement erases it for any
+input. The outcome $-1$ would instead leave the phase $(-1)^{g(x)}$.
+
+\begin{lemma}
+\label{lem:toffoli}
+Let $\op{Toffoli}$ be the gate on three qubits $a, b, c$ that flips $c$
+when $a = b = 1$, and let $T = \ket{0} + e^{i\pi/4} \ket{1}$ and
+$\ket{+} = \ket{0} + \ket{1}$. There is a postselected map consuming
+four copies of $T$ that sends $\psi \otimes T^{\otimes 4}$, for every
+vector $\psi$ on $a, b, c$, to a nonzero multiple of
+$(\op{Toffoli}\,\psi) \otimes \ket{+}$ on the four qubits $a, b, c, g$,
+the three injection ancillas having been deleted by restriction.
+\end{lemma}
+
+\begin{proof}
+The map is the four-$T$ Toffoli construction of~\cite{jones2013low} in
+the form of the temporary logical AND of~\cite{gidney2018halving}: the
+product $ab$ is computed into the resource qubit $g$ by CNOT gates and
+three $T$ gates injected by Lemma~\ref{lem:inject}, with $H$ and $S$ on
+$g$, then copied onto $c$ by $\op{CNOT}(g, c)$, and $g$ is erased by
+Lemma~\ref{lem:erase}; the measurement outcomes that would call for a
+Clifford correction in~\cite{jones2013low, gidney2018halving} are
+postselected away, so no correction appears. The identity, with its
+scalar, is machine-checked (Appendix~\ref{app:conventions}).
+\end{proof}
+
 \begin{theorem}
 \label{thm:transfer}
 Let $\dk{n}{k}$ be the Dicke state, the normalized indicator of the
@@ -534,6 +646,38 @@ the binary expansion of $n$. For every $n \geq 1$ and $0 \leq k \leq n$,
 \end{equation}
 \end{theorem}
 
+\begin{proof}
+Start from $\ket{0}^{\otimes n}$ on the data wires, all fresh wires in
+$\ket{0}$, and $4(n - h(n))$ copies of $T$. Apply $H^{\otimes n}$
+to obtain $\sum_x \ket{x}$, then the circuit of Lemma~\ref{lem:weight}
+with each Toffoli realized by Lemma~\ref{lem:toffoli}. Write $\ket{G(x)}$
+for the state of the garbage wires, $\ket{\abs{x}}$ for the binary
+digits of the weight on the $\ell$ digit wires, and $\tau$ for the fixed
+stabilizer state left on the resource wires. The result is a nonzero
+multiple of
+\begin{equation*}
+    \sum_x \ket{x} \otimes \ket{G(x)} \otimes \ket{\abs{x}} \otimes
+    \tau .
+\end{equation*}
+
+Project the digit wires onto the binary digits of $k$ by $Z$
+projectors, which keeps exactly the strings of weight $k$, then project
+every garbage wire onto $\ket{+}$ by Lemma~\ref{lem:erase}. The output
+is a nonzero multiple of $\dk{n}{k} \otimes \tau'$ with $\tau' = \ket{k}
+\otimes \ket{+ \cdots +} \otimes \tau$ a stabilizer state. The whole
+map is postselected, so Lemma~\ref{lem:projections} gives
+\begin{equation*}
+    \chi(\dk{n}{k} \otimes \tau')
+    \leq \chi(\ket{0 \cdots 0} \otimes T^{\otimes 4(n - h(n))})
+    = \chi(T^{\otimes 4(n - h(n))}),
+\end{equation*}
+and tensoring with the stabilizer state $\tau'$ preserves $\chi$
+(Appendix~\ref{app:conventions}), which gives the first inequality of
+Equation~\eqref{eq:transfer}. Restricting one copy
+of $T$ to $\ket{0}$ shows that $\chi(T^{\otimes m})$ is nondecreasing in
+$m$, which with $h(n) \geq 1$ gives the second.
+\end{proof}
+
 \begin{corollary}
 \label{cor:transfer}
 If the Dicke state $\dk{n}{k}$ of weight $k$ on $n$ qubits satisfies
@@ -543,6 +687,17 @@ $\chi(T^{\otimes m}) = \Omega(m^{\alpha})$. In
 particular a bound $\omega(n^2)$ at any fixed layer gives $\omega(m^2)$
 for the magic state, with no logarithmic loss.
 \end{corollary}
+
+\begin{proof}
+Given $m$ let $n = \lfloor m/4 \rfloor$; then $4n - 4 \leq m$ and
+monotonicity gives $\chi(T^{\otimes m}) \geq \chi(\dk{n}{k}) =
+\Omega(n^{\alpha}) = \Omega(m^{\alpha})$.
+\end{proof}
+
+The first inequality of Equation~\eqref{eq:transfer} is machine-checked
+for every $n$ and every $k \leq n$, step lemmas, carry-save circuit, and
+assembly alike, with the scope stated in
+Appendix~\ref{app:conventions}.
 
 The count $n - h(n)$ is the multiplicative complexity of the Hamming
 weight over $\F_2$~\cite{boyar2008tight}, so it is optimal for computing
@@ -554,8 +709,7 @@ ancilla count, or total gate count rather than for the number of
 non-Clifford gates, whether deterministic~\cite{bartschi2019dicke} or
 measurement-based and exact~\cite{yu2024efficient, luo2026constant},
 and the Hamming-weight register of~\cite{gidney2018halving} has
-$T$-count $4n$ there. Theorem~\ref{thm:transfer} and
-Corollary~\ref{cor:transfer} are proved in Appendix~\ref{app:transfer}.
+$T$-count $4n$ there.
 
 \subsection{The spanning number and the middle layer}
 \label{sec:spanning}
@@ -2069,156 +2223,17 @@ In particular $\chi(T^{\otimes m})$ is nondecreasing in $m$ and
 $\chi(T^{\otimes m}) \geq 2^{c_T m}$ for every $m$, with
 $\chi(T^{\otimes 0}) = 1$ for the empty tensor power, the scalar $1$.
 
-\section{Proofs for Section~\ref{sec:transfer}: the exact transfer and
-the equivalence}
+\section{Proofs for Section~\ref{sec:transfer}: the converse transfer
+and the equivalence}
 \label{app:transfer}
 
+Theorem~\ref{thm:transfer} and Corollary~\ref{cor:transfer} are proved
+in Section~\ref{sec:transfer}. This appendix proves the converse
+transfer, Theorem~\ref{thm:universal} and Proposition~\ref{prop:ccz}
+with the transfer for states on any fixed number of qubits, and
+Theorem~\ref{thm:equivalence} with Corollary~\ref{cor:quadratic}.
 Postselected maps are defined in Appendix~\ref{app:conventions}, and
 by Lemma~\ref{lem:projections} they do not increase $\chi$.
-
-\begin{lemma}
-\label{lem:inject}
-Let $\psi$ be a vector on a register containing a qubit $a$, and adjoin
-a fresh qubit in the magic state $T = \ket{0} + \omega \ket{1}$, $\omega
-= e^{i\pi/4}$. The CNOT with control $a$ and target the fresh qubit,
-followed by the restriction of the fresh qubit to the value $0$,
-applies the $T$ gate $T_a = \op{diag}(1, \omega)$ to $a$, that is,
-\begin{equation}
-    (\I \otimes \bra{0})\, \op{CNOT}\, (\psi \otimes T)
-    = T_a \psi .
-\end{equation}
-The resource $S^{\dagger} T$ gives $T_a^{\dagger}\psi$ in the same way.
-\end{lemma}
-
-\begin{proof}
-This is the state-injection gadget for the $T$ gate with the
-measurement outcome postselected~\cite{bravyi2016trading}. Write $\psi
-= \sum_x \psi(x) \ket{x}$ and let $x_a$ be the bit on $a$.
-Then $\op{CNOT}(\ket{x} \otimes \ket{t}) = \ket{x}\ket{t \oplus x_a}$,
-and $\bra{0}$ on the target keeps the terms with $t = x_a$, whose
-coefficient is $\omega^{x_a}$. Since $S^{\dagger} T = \ket{0} +
-\omega^{-1}\ket{1}$, the second claim is the same computation.
-\end{proof}
-
-\begin{lemma}
-\label{lem:erase}
-Let $o$ and $g$ be arbitrary functions on $\F_2^n$, with $g(x) \in
-\{0,1\}$ the value of one wire and $o(x)$ the string of values of the
-other wires, and let $v = \sum_x \psi(x)\, \ket{o(x)} \otimes
-\ket{g(x)}$ for coefficients $\psi(x) \in \complex$. Then
-\begin{equation}
-    \Bigl(\I \otimes \frac{\I + X}{2}\Bigr) v
-    = \Bigl(\sum_x \psi(x)\ket{o(x)}\Bigr) \otimes
-      \frac{\ket{0} + \ket{1}}{2} .
-\end{equation}
-\end{lemma}
-
-\begin{proof}
-The identity $(\I + X)\ket{g}/2 = (\ket{0} + \ket{1})/2$ holds for both
-values of $g$.
-\end{proof}
-
-The lemma is the reason no uncomputation is needed below: in the
-unitary model a garbage wire entangled with the data must be
-uncomputed, while a postselected $X$ measurement erases it for any
-input. The outcome $-1$ would instead leave the phase $(-1)^{g(x)}$.
-
-\begin{lemma}
-\label{lem:toffoli}
-Let $\op{Toffoli}$ be the gate on three qubits $a, b, c$ that flips $c$
-when $a = b = 1$, and let $T = \ket{0} + e^{i\pi/4} \ket{1}$ and
-$\ket{+} = \ket{0} + \ket{1}$. There is a postselected map consuming
-four copies of $T$ that sends $\psi \otimes T^{\otimes 4}$, for every
-vector $\psi$ on $a, b, c$, to a nonzero multiple of
-$(\op{Toffoli}\,\psi) \otimes \ket{+}$ on the four qubits $a, b, c, g$,
-the three injection ancillas having been deleted by restriction.
-\end{lemma}
-
-\begin{proof}
-The map is the four-$T$ Toffoli construction of~\cite{jones2013low} in
-the form of the temporary logical AND of~\cite{gidney2018halving}: the
-product $ab$ is computed into the resource qubit $g$ by CNOT gates and
-three $T$ gates injected by Lemma~\ref{lem:inject}, with $H$ and $S$ on
-$g$, then copied onto $c$ by $\op{CNOT}(g, c)$, and $g$ is erased by
-Lemma~\ref{lem:erase}; the measurement outcomes that would call for a
-Clifford correction in~\cite{jones2013low, gidney2018halving} are
-postselected away, so no correction appears. The identity, with its
-scalar, is machine-checked (Appendix~\ref{app:conventions}).
-\end{proof}
-
-\begin{lemma}
-\label{lem:weight}
-For every $n \geq 1$ there is a circuit of CNOT and Toffoli gates on
-$n$ data wires and $O(n)$ fresh wires initialized to $0$ that leaves the
-data wires unchanged, uses exactly $n - h(n)$ Toffoli gates, where
-$h(n)$ is the number of ones in the binary expansion of $n$, and leaves
-$\ell = \lceil \log_2 (n + 1) \rceil$ designated wires holding the binary
-digits of the Hamming weight $\abs{x}$ of the data, the remaining fresh
-wires holding arbitrary functions of $x$.
-\end{lemma}
-
-\begin{proof}
-The multiplicative complexity of the Hamming weight over $\F_2$ is $n -
-h(n)$, attained by a carry-save chain of adders~\cite{boyar2008tight},
-and the circuit here is that chain with each AND gate a Toffoli gate.
-Copy $x$ into $n$ fresh wires by CNOT gates and keep bags $B_j$ of
-wires whose values carry weight $2^j$, with $\sum_j 2^j \sum_{w \in
-B_j} w = \abs{x}$. A full adder on three wires of $B_j$ and a fresh
-wire $d$, by CNOT gates and one $\op{Toffoli}$ onto $d$, leaves the
-parity of the three in one of them, which stays in $B_j$, and their
-majority in $d$, which joins $B_{j+1}$; a half adder on two wires does
-the same with one $\op{Toffoli}$. At level $j$ apply full adders while
-$\abs{B_j} \geq 3$ and a half adder if $\abs{B_j} = 2$; the surviving
-wire of $B_j$ is the digit $2^j$, and $\abs{B_j} = \floor{n / 2^j}$
-when level $j$ starts. A full adder lowers the number of wires in the
-bags by one and a half adder leaves it unchanged, that number goes from
-$n$ to $\ell$, and a half adder occurs at level $j$ exactly when the
-$j$-th binary digit of $n$ is $0$, so there are $n - \ell$ full adders,
-$\ell - h(n)$ half adders, and $n - h(n)$ Toffoli gates. The circuit
-and its invariant are machine-checked (Appendix~\ref{app:conventions}).
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:transfer}]
-Start from $\ket{0}^{\otimes n}$ on the data wires, all fresh wires in
-$\ket{0}$, and $4(n - h(n))$ copies of $T$. Apply $H^{\otimes n}$
-to obtain $\sum_x \ket{x}$, then the circuit of Lemma~\ref{lem:weight}
-with each Toffoli realized by Lemma~\ref{lem:toffoli}. Write $\ket{G(x)}$
-for the state of the garbage wires, $\ket{\abs{x}}$ for the binary
-digits of the weight on the $\ell$ digit wires, and $\tau$ for the fixed
-stabilizer state left on the resource wires. The result is a nonzero
-multiple of
-\begin{equation*}
-    \sum_x \ket{x} \otimes \ket{G(x)} \otimes \ket{\abs{x}} \otimes
-    \tau .
-\end{equation*}
-
-Project the digit wires onto the binary digits of $k$ by $Z$
-projectors, which keeps exactly the strings of weight $k$, then project
-every garbage wire onto $\ket{+}$ by Lemma~\ref{lem:erase}. The output
-is a nonzero multiple of $\dk{n}{k} \otimes \tau'$ with $\tau' = \ket{k}
-\otimes \ket{+ \cdots +} \otimes \tau$ a stabilizer state. The whole
-map is postselected, so Lemma~\ref{lem:projections} gives
-\begin{equation*}
-    \chi(\dk{n}{k} \otimes \tau')
-    \leq \chi(\ket{0 \cdots 0} \otimes T^{\otimes 4(n - h(n))})
-    = \chi(T^{\otimes 4(n - h(n))}),
-\end{equation*}
-and tensoring with the stabilizer state $\tau'$ preserves $\chi$
-(Appendix~\ref{app:conventions}), which gives the first inequality of
-Equation~\eqref{eq:transfer}. Restricting one copy
-of $T$ to $\ket{0}$ shows that $\chi(T^{\otimes m})$ is nondecreasing in
-$m$, which with $h(n) \geq 1$ gives the second.
-
-The first inequality is machine-checked for every $n$ and every $k \leq
-n$, step lemmas, carry-save circuit, and assembly alike, with the scope
-stated in Appendix~\ref{app:conventions}.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:transfer}]
-Given $m$ let $n = \lfloor m/4 \rfloor$; then $4n - 4 \leq m$ and
-monotonicity gives $\chi(T^{\otimes m}) \geq \chi(\dk{n}{k}) =
-\Omega(n^{\alpha}) = \Omega(m^{\alpha})$.
-\end{proof}
 
 \subsection{The converse transfer}
 
