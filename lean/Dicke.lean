@@ -45,4 +45,5 @@ import Dicke.W.PauliPhase
 import Dicke.W.PauliBase
 import Dicke.W.PauliProj
 import Dicke.W.Lagrangian
+import Dicke.W.ProjSep
 import Dicke.W.Audit

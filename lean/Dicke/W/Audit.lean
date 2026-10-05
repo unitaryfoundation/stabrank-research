@@ -5,7 +5,7 @@ statements of `Statement.lean` additionally report `sorryAx` until they are
 proved.
 -/
 import Dicke.W.Statement
-import Dicke.W.Lagrangian
+import Dicke.W.ProjSep
 
 namespace StabRank
 
@@ -33,5 +33,7 @@ namespace StabRank
 #print axioms exists_pauli_eigen_of_stabVecP
 #print axioms IsStabP.point_or_eigen
 #print axioms IsStabP.exists_killing_proj
+#print axioms suppCard_le_card_of_points
+#print axioms projsep
 
 end StabRank
