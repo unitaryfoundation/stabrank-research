@@ -27,12 +27,14 @@ Sorted by priority (goal, high, normal). Parked cards are listed at the end.
 - [[S0186-Conj-W-optimal-depth-le-2|S0186]] **Conj: every rank-attaining decomposition of W_n has 2-adic depth <= 2** (conjecture, `attacks/round25-exchange`) — priority normal
 - [[S0338-Conj-second-layer-constant-positive|S0338]] **c*_2 > 0: the second Dicke layer has quadratic rank (equivalently c** > 0, gamma(m,m) = Omega(m^2))** (conjecture, `attacks/dicke-program`) — priority normal
 - [[S0339-Conj-gamma-ge-ab-over-4|S0339]] **gamma(a,b) >= ab/4 for all a, b >= 1 (verified for ab <= 20)** (conjecture, `attacks/dicke-program`) — priority normal
+- [[S0388-K--3-lattice-lemma|S0388]] **K <= 3 lattice lemma** (conjecture, `attacks/round26-towers`) — priority normal
 - [[S0407-Q-layer-nontrivial-invariant-subweb|S0407]] **does some minimal-depth rank-attaining decomposition of the layer have a non-trivially Pauli-invariant deep sub-web?** (question, `attacks/round26-towers`) — priority normal
 
 ## Open but blocked: a dependency is itself unsettled
 
 - [[S0156-Conj-universal-exchange-law-polynomial|S0156]] **universal exchange law, polynomial form: e_min(t) <= C chi(t)^theta with theta < 3/10 for every integral t** (conjecture, `attacks/round25-exchange`) — waiting on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open), [[S0112-Conj-e-min-of-layer-sublinear|S0112]] (open)
 - [[S0157-Conj-universal-exchange-law-log|S0157]] **universal exchange law, log form: e_min(t) <= C(1 + log_2 chi(t)) for every integral t** (conjecture, `attacks/round25-exchange`) — waiting on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
+- [[S0386-target-relative-exchange-law-(0-1-targets)|S0386]] **target-relative exchange law (0/1 targets)** (question, `attacks/round26-towers`) — waiting on [[S0112-Conj-e-min-of-layer-sublinear|S0112]] (open)
 - [[S0426-Conj-A-of-M-le-2log2M|S0426]] **Conj - sharp logarithmic law A(M) <= 2 log2 M for every M >= 2** (conjecture, `attacks/round26-towers`) — waiting on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
 
 ## Statements without a proof (the `sorry` list)
@@ -46,7 +48,6 @@ Theorem-kind cards whose proof has not been attached.
 - [[S0106-Q-growth-of-max-exchange-depth|S0106]] **growth of sup{a_max(V) : dim V = M} over stabilizer-spanned spaces: log M, M^theta, or M?** (question, `attacks/round25-exchange`)
 - [[S0131-Conj-rigid-log-shallow|S0131]] **Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V** (conjecture, `attacks/round25-exchange`)
 - [[S0134-Q-chi-multiplicative-sieve-vector|S0134]] **Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}?** (question, `attacks/round25-exchange`)
-- [[S0154-Q-rigid-tower-hereditarily-rigid|S0154]] **is the rigid tower hereditarily rigid, i.e. chi(t_1 tensor m) = 2^m and e_min(t_1 tensor m) = m?** (question, `attacks/round25-exchange`)
 - [[S0211-Q-strict-subadditivity-layer|S0211]] **is chi(D^n_5) < chi(D^(n-1)_5) + chi(D^(n-1)_4) for all large n?** (question, `attacks/round25-exchange`)
 
 ## Conditional: declared proved, but a dependency is only stated/claimed
@@ -164,8 +165,17 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S0348-block-projection-to-W-powers|S0348]] **block projection: chi(D^(km)_k) >= chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)** (theorem, `attacks/dicke-program`) — declared proved
 - [[S0349-linear-bound-equality-cells|S0349]] **chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among n - k <= 7** (theorem, `attacks/dicke-program`) — declared proved
 - [[S0350-slopes-of-the-W-product|S0350]] **slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 <= lambda(3) <= 5/6; gamma(3^j, t 3^j) <= ab/4 + 3t/4; gamma >= ab/4 at every cell with ab <= 20** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0360-symmetric-square-nonrigid-span|S0360]] **symmetric square - a vector in a non-rigid 2-dim stabilizer span has chi(psi tensor psi) at most 3** (lemma, `attacks/round26-towers`) — declared proved
+- [[S0361-rigid-tower-not-rank-attaining|S0361]] **the rigid tower is not rank-attaining - chi(t_1 tensor m) < 2^m for every m >= 2** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0362-product-pieces-need-3-ray-spans|S0362]] **three product pieces for psi tensor psi' force both factors into 3-ray spans** (lemma, `attacks/round26-towers`) — declared proved
+- [[S0363-rigid-span-generic-multiplicativity|S0363]] **rigid 2-dim spans are generically multiplicative - chi(psi tensor psi) = 4 for all but finitely many rays psi of V** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0364-sieve-tower-restriction-chain|S0364]] **restriction chain for the sieve tower - chi(t_2^(n0) tensor m) >= chi(u tensor m) >= chi(u' tensor m)** (lemma, `attacks/round26-towers`) — declared proved
 - [[S0380-rank-attainment-generic-in-span|S0380]] **rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)** (theorem, `attacks/round26-towers`) — declared proved
 - [[S0383-perturbed-deep-chain-rank-attaining|S0383]] **perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0385-reformulations-of-the-K3-lattice-lemma|S0385]] **reformulations of the K<=3 lattice lemma** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0387-single-protrusion-quadric-chains-have-lattice-depth--2|S0387]] **single-protrusion quadric chains have lattice depth <= 2** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0389-properties-of-single-class-unit-lifts-(parity,-connected-graphs)|S0389]] **properties of single-class unit lifts (parity, connected graphs)** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0390-single-class-law-is-2-log-J|S0390]] **single-class law is 2 log J** (theorem, `attacks/round26-towers`) — declared proved
 - [[S0400-pauli-symmetric-targets-trivial-invariance|S0400]] **Pauli-symmetric targets - every sub-web is trivially invariant and S0203 gives nothing** (proposition, `attacks/round26-towers`) — declared proved
 - [[S0401-pieces-inside-affine-hull-of-support|S0401]] **pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no)** (proposition, `attacks/round26-towers`) — declared proved
 - [[S0402-bent-quadric-no-invariant-subweb|S0402]] **bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)** (theorem, `attacks/round26-towers`) — declared proved

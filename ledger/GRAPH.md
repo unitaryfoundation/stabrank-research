@@ -110,7 +110,7 @@ graph LR
   S0151["S0151 exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span"]:::refereed
   S0152["S0152 reduction to totally deep webs: every e_min(t) is the depth of a totally deep exchange-stable web of a modified target"]:::refereed
   S0153["S0153 profile of a totally deep exchange-stable web (parity, even-cover top level, minors, test vector, no cheap sub-sum)"]:::deprecated
-  S0154["S0154 is the rigid tower hereditarily rigid, i.e. chi(t_1 tensor m) = 2^m and e_min(t_1 tensor m) = m?"]:::open
+  S0154["S0154 is the rigid tower hereditarily rigid, i.e. chi(t_1 tensor m) = 2^m and e_min(t_1 tensor m) = m?"]:::refuted
   S0155["S0155 the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) ≤ f(chi(t)); polynomial f gives the goal, log f gives (n/log n)^5"]:::refereed
   S0156["S0156 universal exchange law, polynomial form: e_min(t) ≤ C chi(t)^theta with theta ‹ 3/10 for every integral t"]:::open
   S0157["S0157 universal exchange law, log form: e_min(t) ≤ C(1 + log_2 chi(t)) for every integral t"]:::open
@@ -209,11 +209,22 @@ graph LR
   S0348["S0348 block projection: chi(D^(km)_k) ≥ chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)"]:::proved
   S0349["S0349 chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among n - k ≤ 7"]:::proved
   S0350["S0350 slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 ≤ lambda(3) ≤ 5/6; gamma(3^j, t 3^j) ≤ ab/4 + 3t/4; gamma ≥ ab/4 at every cell with ab ≤ 20"]:::proved
+  S0360["S0360 symmetric square - a vector in a non-rigid 2-dim stabilizer span has chi(psi tensor psi) at most 3"]:::proved
+  S0361["S0361 the rigid tower is not rank-attaining - chi(t_1 tensor m) ‹ 2^m for every m ≥ 2"]:::proved
+  S0362["S0362 three product pieces for psi tensor psi' force both factors into 3-ray spans"]:::proved
+  S0363["S0363 rigid 2-dim spans are generically multiplicative - chi(psi tensor psi) = 4 for all but finitely many rays psi of V"]:::proved
+  S0364["S0364 restriction chain for the sieve tower - chi(t_2^(n0) tensor m) ≥ chi(u tensor m) ≥ chi(u' tensor m)"]:::proved
   S0380["S0380 rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)"]:::proved
   S0381["S0381 worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)"]:::stated
   S0382["S0382 the universal exchange laws S0156 and S0157 and hypothesis E-star are equivalent to growth bounds on A(M)"]:::stated
   S0383["S0383 perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)"]:::proved
   S0384["S0384 the exchange-stable tower law e ≤ 2 log2 |W_(e-1)| is equivalent to A(M) ≤ 2 log2 M"]:::stated
+  S0385["S0385 reformulations of the K≤3 lattice lemma"]:::proved
+  S0386["S0386 target-relative exchange law (0/1 targets)"]:::open
+  S0387["S0387 single-protrusion quadric chains have lattice depth ≤ 2"]:::proved
+  S0388["S0388 K ≤ 3 lattice lemma"]:::open
+  S0389["S0389 properties of single-class unit lifts (parity, connected graphs)"]:::proved
+  S0390["S0390 single-class law is 2 log J"]:::proved
   S0400["S0400 Pauli-symmetric targets - every sub-web is trivially invariant and S0203 gives nothing"]:::proved
   S0401["S0401 pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no)"]:::proved
   S0402["S0402 bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)"]:::proved
@@ -1324,6 +1335,42 @@ graph LR
   S0324 --> S0350
   S0339 -.-> S0350
   S0320 -.-> S0350
+  S0001 --> S0360
+  S0122 --> S0360
+  S0006 -.-> S0360
+  S0105 -.-> S0360
+  S0120 -.-> S0360
+  S0154 -.-> S0360
+  S0361 -.-> S0360
+  S0363 -.-> S0360
+  S0001 --> S0361
+  S0105 --> S0361
+  S0360 --> S0361
+  S0154 -.-> S0361
+  S0104 -.-> S0361
+  S0140 -.-> S0361
+  S0141 -.-> S0361
+  S0380 -.-> S0361
+  S0381 -.-> S0361
+  S0001 --> S0362
+  S0360 -.-> S0362
+  S0363 -.-> S0362
+  S0123 -.-> S0362
+  S0134 -.-> S0362
+  S0001 --> S0363
+  S0120 --> S0363
+  S0123 --> S0363
+  S0360 -.-> S0363
+  S0362 -.-> S0363
+  S0134 -.-> S0363
+  S0380 -.-> S0363
+  S0001 --> S0364
+  S0125 --> S0364
+  S0134 -.-> S0364
+  S0170 -.-> S0364
+  S0182 -.-> S0364
+  S0362 -.-> S0364
+  S0363 -.-> S0364
   S0001 --> S0380
   S0041 --> S0380
   S0100 --> S0380
@@ -1379,6 +1426,11 @@ graph LR
   S0132 -.-> S0384
   S0187 -.-> S0384
   S0125 -.-> S0384
+  S0141 --> S0385
+  S0151 --> S0385
+  S0112 --> S0386
+  S0144 --> S0389
+  S0389 --> S0390
   S0001 --> S0400
   S0041 --> S0400
   S0203 --> S0400
