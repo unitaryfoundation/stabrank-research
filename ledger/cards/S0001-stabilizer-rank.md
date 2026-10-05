@@ -8,6 +8,7 @@ date: 2026-09-05
 round: attacks/00-brief.md
 uses: []
 tags: [definition, T-state]
+lean: defined: LeanProofs.Stabilizer.IsStabP.stabRankP, LeanProofs.Stabilizer.IsStabP.IsStabP, Dicke.Injection.magicT
 statement_sha: eaf9f6b8fe355149
 ---
 
@@ -23,6 +24,9 @@ The central quantity of the project. Everything about $T^{\otimes n}$, cat state
 
 Problem brief: `attacks/00-brief.md`.
 
+Lean: `stabRankP 2` and `IsStabP 2` in the public library (`LeanProofs/Stabilizer/IsStabP.lean`; `IsStabP` includes nonzero scalar multiples), and `magicT m` = `|T>^{(x) m}` with `|T> = |0> + omega |1>` in `lean/Dicke/Injection.lean`.
+
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-05 `lean:` field added (defined).

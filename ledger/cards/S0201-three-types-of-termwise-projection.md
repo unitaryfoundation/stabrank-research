@@ -13,6 +13,7 @@ proofs: [attacks/round25-exchange/06-projections.md]
 referees: []
 superseded_by:
 tags: [exact, projection, 2-adic, technique]
+lean: partial: Dicke.W.PauliProj.IsStabP.pauliProj, Dicke.W.PauliProj.stabRankP_pauliProj_le (only that Pi_{+-P} s is zero or a scalar multiple of a stabilizer state, hence that the induced decomposition has at most M - #killed terms and chi(Pi psi) <= chi(psi); the three types D, H, T and their valuation shifts are not formalized)
 statement_sha: 9f3cac45495f8e61
 ---
 
@@ -28,6 +29,9 @@ The exact 2-adic bookkeeping of the "three-types lemma" of round 13. Depth never
 
 `attacks/round25-exchange/06-projections.md` Lemma 1.1, Cor 1.2, Lemma 1.3.
 
+Lean (2026-10-05): `Dicke.W.PauliProj.IsStabP.pauliProj` (`pauliProj a z mu s = 0 or IsStabP 2 (pauliProj a z mu s)` for a Hermitian Pauli projector and `IsStabP 2 s`) and `stabRankP_pauliProj_le`; axioms audited in `lean/Dicke/W/Audit.lean` (propext, Classical.choice, Quot.sound only).
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 06.
+- 2026-10-05 `lean:` field added (partial).

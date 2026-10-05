@@ -8,7 +8,7 @@ date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0311, S0314, S0315, S0328, S0329]
 related: [S0035, S0034]
-proofs: [writeup/series/05_exact_values.tex, attacks/dicke-program/pipelines/lean/status.json]
+proofs: [writeup/series/05_exact_values.tex, lean/status.json]
 referees: []
 superseded_by: S0371
 tags: [Dicke, exact-values, computation]
@@ -25,9 +25,10 @@ Note 5, Theorem 1 and Corollary 3. Upper bounds: explicit decompositions, all ma
 
 ## Evidence
 
-`writeup/series/05_exact_values.tex` (Theorem 1, Table 1, Proposition 5); Lean cell modules in `attacks/dicke-program/pipelines/lean/Dicke/` with the table in `attacks/dicke-program/pipelines/lean/status.json`; pipelines `attacks/dicke-program/pipelines/exact_certify.py`, `attacks/dicke-program/pipelines/results/exact_certificate.json`.
+`writeup/series/05_exact_values.tex` (Theorem 1, Table 1, Proposition 5); Lean cell modules in `lean/Dicke/` with the table in `lean/status.json`; pipelines `attacks/dicke-program/pipelines/exact_certify.py`, `attacks/dicke-program/pipelines/results/exact_certificate.json`.
 
 ## History
 
 - 2026-10-02 card created from Note 5 of the Dicke series.
 - 2026-10-04 deprecated (paper review, issue 1): the last sentence of the Statement claims that the minimal decompositions of $D^5_2$, $D^6_2$, $D^7_3$, and $D^8_4$ are unique, while the paper (`writeup/dicke-proxy/paper/main.tex`, `thm:table` and `prop:exact`, appendix "Uniqueness by exact computation") proves uniqueness of the optimal decompositions, those with $\chi$ terms; minimality is a weaker property and no list of minimal decompositions is computed. Superseded by [[S0371]], same values, uniqueness clause corrected.
+- 2026-10-05 Lean pointers moved from `attacks/dicke-program/pipelines/lean/` to `lean/`, the modules' tracked home since 2026-10-05; no `lean:` field, the card is deprecated in favor of [[S0371]].

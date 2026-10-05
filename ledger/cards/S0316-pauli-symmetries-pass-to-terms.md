@@ -12,6 +12,7 @@ proofs: [writeup/series/06e_w_product_additive.tex, attacks/dicke-program/proofs
 referees: [attacks/dicke-program/referees/referee-S0316-S0317.md]
 superseded_by:
 tags: [W-state, Dicke, symmetry, structure]
+lean: partial: Dicke.W.PauliProj.stabRankP_pauliProj_le (only the inequality chi(Pi^eps_Q phi) <= chi(phi) for a Hermitian Pauli projector; the equality under a symmetry P and the statement about the terms are not formalized)
 statement_sha: cc5aa8727aacfba3
 ---
 
@@ -27,7 +28,10 @@ Note 6e, Lemma 1 and Corollary 2. $\Pi^\pm_Q$ maps the $P$-eigenspaces onto each
 
 `writeup/series/06e_w_product_additive.tex` (Lemma 1, Corollary 2); source `attacks/dicke-program/proofs/w_product_additive.tex`.
 
+Lean (2026-10-05): `Dicke.W.PauliProj.stabRankP_pauliProj_le`; axioms audited in `lean/Dicke/W/Audit.lean` (propext, Classical.choice, Quot.sound only).
+
 ## History
 
 - 2026-10-02 card created from Note 6e of the Dicke series.
 - 2026-10-03 refereed Correct (`attacks/dicke-program/referees/referee-S0316-S0317.md`): status `proved` -> `refereed`. F4 (both cards): `uses` omits the Pauli projection lemma of Note 0 (Lemma 1), which has no card; the referee file reproves it.
+- 2026-10-05 `lean:` field added (partial).

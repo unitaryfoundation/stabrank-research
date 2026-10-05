@@ -8,10 +8,11 @@ date: 2026-10-04
 round: attacks/dicke-program
 uses: [S0001, S0004, S0311, S0314, S0315, S0328, S0329]
 related: [S0035, S0034, S0349, S0346, S0347, S0326]
-proofs: [writeup/dicke-proxy/paper/main.tex, writeup/series/05_exact_values.tex, attacks/dicke-program/pipelines/lean/status.json, attacks/dicke-program/pipelines/exact_certify.py, attacks/dicke-program/pipelines/results/exact_certificate.json]
+proofs: [writeup/dicke-proxy/paper/main.tex, writeup/series/05_exact_values.tex, lean/status.json, attacks/dicke-program/pipelines/exact_certify.py, attacks/dicke-program/pipelines/results/exact_certificate.json]
 referees: []
 superseded_by:
 tags: [Dicke, exact-values, computation]
+lean: partial: Dicke.W.Pairing.w_theorem, Dicke.W.Lower.dicke_linear_lower, Dicke.DickeD42Rank2.dicke_4_2_stabRankP_le_two, Dicke.DickeD52Rank2.dicke_5_2_stabRankP_le_two, Dicke.DickeD63Rank2.dicke_6_3_stabRankP_le_two, Dicke.DickeD62Rank3.dicke_6_2_stabRankP_le_three, Dicke.DickeD73Rank3.dicke_7_3_stabRankP_le_three, Dicke.DickeD84Rank3.dicke_8_4_stabRankP_le_three, Dicke.DickeD72Rank6.dicke_7_2_stabRankP_le_six, Dicke.DickeD82Rank6.dicke_8_2_stabRankP_le_six, Dicke.DickeD83Rank6.dicke_8_3_stabRankP_le_six (the row chi(D^n_1) = ceil(n/2), the six exact cells with values 2 and 3, and the upper bounds 6 at (7,2), (8,2), (8,3); the lower bounds 5 at those three cells and at (9,4), from S0328, and the uniqueness of the four optimal decompositions are not formalized)
 statement_sha: 99e9e9db7330cbd2
 ---
 
@@ -27,8 +28,11 @@ Values: upper bounds are explicit decompositions, machine-checked in Lean (modul
 
 ## Evidence
 
-`writeup/dicke-proxy/paper/main.tex` (`thm:table`, `prop:exact`, proof of `cor:propagate` and `thm:table`, the Certificates paragraph of the appendix on exact values); `writeup/series/05_exact_values.tex` (Theorem 1, Table 1, Proposition 5); Lean cell modules in `attacks/dicke-program/pipelines/lean/Dicke/` with the table in `attacks/dicke-program/pipelines/lean/status.json`; `attacks/dicke-program/pipelines/exact_certify.py` and its record `attacks/dicke-program/pipelines/results/exact_certificate.json`.
+`writeup/dicke-proxy/paper/main.tex` (`thm:table`, `prop:exact`, proof of `cor:propagate` and `thm:table`, the Certificates paragraph of the appendix on exact values); `writeup/series/05_exact_values.tex` (Theorem 1, Table 1, Proposition 5); Lean cell modules in `lean/Dicke/` with the table in `lean/status.json`; `attacks/dicke-program/pipelines/exact_certify.py` and its record `attacks/dicke-program/pipelines/results/exact_certificate.json`.
+
+Lean (2026-10-05): with `Dicke.W.Pairing.w_theorem` and `Dicke.W.Lower.dicke_linear_lower` (`lean/Dicke/W/`) the lower bounds of the exact cells are now in Lean too, so every value of the table other than the three cells in {5, 6} is kernel-checked; the witness modules are at `lean/Dicke/Dicke*Rank*.lean` (table `lean/status.json`); axioms audited in `lean/Dicke/W/Audit.lean` (propext, Classical.choice, Quot.sound only), axioms audited in `lean/Dicke/Audit.lean` (propext, Classical.choice, Quot.sound only).
 
 ## History
 
 - 2026-10-04 created as the replacement of [[S0327]] after the paper review of issue 1: the uniqueness clause now says optimal, as the paper proves; the values are unchanged.
+- 2026-10-05 `lean:` field added (partial); Lean pointers moved from `attacks/dicke-program/pipelines/lean/` to `lean/`, the modules' tracked home since 2026-10-05.

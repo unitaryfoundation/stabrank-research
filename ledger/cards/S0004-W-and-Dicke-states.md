@@ -8,6 +8,7 @@ date: 2026-09-08
 round: attacks/round3-W
 uses: [S0001]
 tags: [definition, W-state, Dicke]
+lean: defined: Dicke.DickeShared.dickeVec, Dicke.W.Statement.wVec
 statement_sha: 61e27c5fe0d7a0f0
 ---
 
@@ -23,6 +24,9 @@ Test family for the fidelity–rank question: $W_n$ has linear rank ([[S0030]]),
 
 `attacks/round3-W/00-brief.md`, `attacks/round4-D/00-brief.md`.
 
+Lean: `dickeVec n k` (the unnormalized layer indicator) in `lean/Dicke/DickeShared.lean`; `wVec n = dickeVec n 1` in `lean/Dicke/W/Statement.lean`.
+
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-05 `lean:` field added (defined).
