@@ -193,9 +193,10 @@ register on $k$. It gives
     \chi(\dk{n}{k}) \leq \chi\bigl(T^{\otimes 4(n - h(n))}\bigr)
 \end{equation}
 at every layer. So every fixed layer is a proxy for the magic state with
-linear overhead. A bound $\chi(\dk{n}{k}) = \omega(n^2)$ at any fixed
-$k$ gives $\chi(T^{\otimes m}) = \omega(m^2)$ for the exact rank, with
-no robustness hypothesis and no logarithmic loss, and the middle layer
+linear overhead. A superquadratic lower bound on $\chi(\dk{n}{k})$ at
+any fixed $k$ gives a superquadratic lower bound on $\chi(T^{\otimes
+m})$ for the exact rank, with no robustness hypothesis and no
+logarithmic loss, and the middle layer
 has exponential rank if and only if the magic state does.
 
 A converse transfer, also in Section~\ref{sec:transfer}, shows that
@@ -684,8 +685,9 @@ If the Dicke state $\dk{n}{k}$ of weight $k$ on $n$ qubits satisfies
 $\chi(\dk{n}{k}) = \Omega(n^{\alpha})$ for some fixed $k$ and $\alpha >
 0$, then the magic state $T = \ket{0} + e^{i\pi/4} \ket{1}$ satisfies
 $\chi(T^{\otimes m}) = \Omega(m^{\alpha})$. In
-particular a bound $\omega(n^2)$ at any fixed layer gives $\omega(m^2)$
-for the magic state, with no logarithmic loss.
+particular a superquadratic lower bound at any fixed layer gives a
+superquadratic lower bound for the magic state, with no logarithmic
+loss.
 \end{corollary}
 
 \begin{proof}
