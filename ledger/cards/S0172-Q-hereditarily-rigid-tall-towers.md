@@ -3,7 +3,7 @@ id: S0172
 aliases: [S0172]
 kind: question
 title: do hereditarily rigid tall towers exist (rank-attaining depth e with fewer than 2^(e/2) deep pieces)?
-status: stated
+status: claimed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ The obstruction to an exchange lemma for [[S0057]]: extra $\mathbb F_2$-dependen
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-05 claimed by round 26 route 02 (`attacks/round26-towers/00-brief.md`).

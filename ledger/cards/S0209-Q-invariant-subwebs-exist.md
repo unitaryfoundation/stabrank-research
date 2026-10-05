@@ -3,7 +3,7 @@ id: S0209
 aliases: [S0209]
 kind: question
 title: do rank-attaining decompositions always have a Pauli-invariant sub-web containing a deepest piece?
-status: stated
+status: claimed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ The crux of route 06: exchange through a projection ([[S0203]]) needs an invaria
 ## History
 
 - 2026-10-02 created in round 25 by agent 06.
+- 2026-10-05 claimed by round 26 route 03 (`attacks/round26-towers/00-brief.md`).

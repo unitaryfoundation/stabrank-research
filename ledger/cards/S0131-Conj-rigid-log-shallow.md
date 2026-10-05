@@ -3,7 +3,7 @@ id: S0131
 aliases: [S0131]
 kind: conjecture
 title: Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V
-status: stated
+status: claimed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ For every rigid stabilizer-spanned $V$ ([[S0120]]) of dimension $M$: $a_{\max}(V
 ## History
 
 - 2026-10-02 created in round 25 by agent 02.
+- 2026-10-05 claimed by round 26 route 04 (`attacks/round26-towers/00-brief.md`).

@@ -3,7 +3,7 @@ id: S0187
 aliases: [S0187]
 kind: question
 title: Q: least dimension of a stabilizer-spanned V with a_max(V) >= 3; is a_max <= floor(log2 dim V) + 1
-status: stated
+status: claimed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ The small-rank exchange lemma says depth is a lattice phenomenon up to dimension
 ## History
 
 - 2026-10-02 created in round 25 by agent 05.
+- 2026-10-05 claimed by round 26 route 04 (`attacks/round26-towers/00-brief.md`).

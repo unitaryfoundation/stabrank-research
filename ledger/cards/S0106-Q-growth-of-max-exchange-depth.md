@@ -3,7 +3,7 @@ id: S0106
 aliases: [S0106]
 kind: question
 title: growth of sup{a_max(V) : dim V = M} over stabilizer-spanned spaces: log M, M^theta, or M?
-status: stated
+status: claimed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ The universal form of the exchange question. A super-logarithmic example must be
 ## History
 
 - 2026-10-02 created in round 25 by agent 01.
+- 2026-10-05 claimed by round 26 route 04 (`attacks/round26-towers/00-brief.md`).

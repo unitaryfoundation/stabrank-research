@@ -3,7 +3,7 @@ id: S0149
 aliases: [S0149]
 kind: question
 title: do rank-attaining decompositions of a vector supported on a flat ever use pieces not contained in the flat?
-status: stated
+status: claimed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ Question 2.14 of route 03. By [[S0142]](c) ([[S0204]]) the restrictions of the p
 ## History
 
 - 2026-10-02 created in round 25 by agent 03.
+- 2026-10-05 claimed by round 26 route 03 (`attacks/round26-towers/00-brief.md`).

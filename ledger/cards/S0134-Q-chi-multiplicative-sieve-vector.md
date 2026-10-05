@@ -3,7 +3,7 @@ id: S0134
 aliases: [S0134]
 kind: question
 title: Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}?
-status: stated
+status: claimed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ If yes, the rigid sieve tower [[S0125]] is a rank-attaining decomposition of dep
 ## History
 
 - 2026-10-02 created in round 25 by agent 02.
+- 2026-10-05 claimed by round 26 route 01 (`attacks/round26-towers/00-brief.md`).

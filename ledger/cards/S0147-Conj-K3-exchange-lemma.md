@@ -3,7 +3,7 @@ id: S0147
 aliases: [S0147]
 kind: conjecture
 title: K <= 3 exchange lemma: hereditarily rigid deep webs of multiplicity 3 have bounded depth (quadric chains)
-status: stated
+status: claimed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ Conjecture 2.9 of route 03. Known: $C=2$ when $\mu_W\le2$ without any minimality
 ## History
 
 - 2026-10-02 created in round 25 by agent 03.
+- 2026-10-05 claimed by round 26 route 02 (`attacks/round26-towers/00-brief.md`).

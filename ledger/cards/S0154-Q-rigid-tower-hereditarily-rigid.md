@@ -3,7 +3,7 @@ id: S0154
 aliases: [S0154]
 kind: question
 title: is the rigid tower hereditarily rigid, i.e. chi(t_1 tensor m) = 2^m and e_min(t_1 tensor m) = m?
-status: stated
+status: claimed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -31,3 +31,4 @@ Question 3.6 of route 03. The tower is the only known uniformly deep web with ri
 ## History
 
 - 2026-10-02 created in round 25 by agent 03.
+- 2026-10-05 claimed by round 26 route 01 (`attacks/round26-towers/00-brief.md`).
