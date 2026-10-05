@@ -170,8 +170,14 @@ places the rank between $\ceil{a/2} + \ceil{b/2} - 1$ and $\ceil{a/2}
 
 The middle layer, the Dicke state $\dk{2m}{m}$ of $2m$ qubits and weight
 $m$, is at least as hard as the magic state (Section~\ref{sec:spanning}).
-With $\spn{m}$ the least number of stabilizer states whose span
-contains the symmetric subspace $\Sym_m$ of $m$ qubits,
+The symmetric subspace of $m$ qubits is the span of the Dicke states,
+\begin{equation}
+    \label{eq:sym-def}
+    \Sym_m = \Span(\dk{m}{0}, \dots, \dk{m}{m}),
+\end{equation}
+the $(m + 1)$-dimensional space of vectors invariant under every
+permutation of the qubits. With $\spn{m}$ the least number of
+stabilizer states whose span contains $\Sym_m$,
 \begin{equation}
     \label{eq:middle-intro}
     \chi(T^{\otimes m}) \leq \spn{m} \leq (m + 1)\, \chi(\dk{2m}{m}).
@@ -311,7 +317,7 @@ Appendix~\ref{app:conventions} fixes conventions: stabilizer states
 as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
 (so that $\chi(\dk{n}{k}) = \chi(\delta_{n,k})$), the symmetric subspace
-$\Sym_n$ of permutation-invariant vectors, the spanning number $\chi(U)$
+$\Sym_n$ of Equation~\eqref{eq:sym-def}, the spanning number $\chi(U)$
 of a subspace $U$, and the exponent
 $c_T = \lim_m m^{-1} \log_2 \chi(T^{\otimes m})$, whose existence
 is proved there by subadditivity.
@@ -2071,10 +2077,10 @@ with $\dk{n}{n-k}$, so $\chi(\dk{n}{k}) = \chi(\dk{n}{n-k})$ and it
 suffices to treat $k \leq n/2$. The states $\dk{n}{0} = \ket{0^n}$ and
 $\dk{n}{n} = \ket{1^n}$ are stabilizer states.
 
-The symmetric subspace is $\Sym_n = \Span(\dk{n}{0}, \dots,
-\dk{n}{n})$; it has dimension $n + 1$ and consists of the
-permutation-symmetric vectors, those whose amplitude depends only on
-the Hamming weight. For $z \in \complex$ let
+The symmetric subspace $\Sym_n = \Span(\dk{n}{0}, \dots, \dk{n}{n})$
+of Equation~\eqref{eq:sym-def} has dimension $n + 1$ and consists of
+the permutation-symmetric vectors, those whose amplitude depends only
+on the Hamming weight. For $z \in \complex$ let
 $\phi_z = \ket{0} + z \ket{1}$, so that
 \begin{equation*}
     \phi_z^{\otimes n}(x) = z^{\abs{x}},
