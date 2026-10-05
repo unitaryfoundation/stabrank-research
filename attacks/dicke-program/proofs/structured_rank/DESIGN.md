@@ -452,9 +452,11 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59321529 / 59321530 sd-wprod-val-subsym-22(n) | phase 1 of `runtop gg_2_2 5` at four representatives with and without the stabilizer reduction of the sub-items | both timed out at 30 min with 238 of 710 and 892 of 1,920 sub-items done (comparison incomplete, checkpoints kept); the lists are large, see the end of 7.4 [1.0] |
 | 59323820 sd-wprod-val-rewrite | regression after the phase-1 rewrite (7.5): 16,080 and 11,208 as exact sets; item classes and k = 5 certificate of gg_2_2 | 16,080 IDENTICAL (record sha256 9bb252df6b6b7d70; phase 2 resumed from the earlier checkpoints, so rerun clean in 59367098) and 11,208 IDENTICAL (sha256 4ff7a81dfde7944b); gg_2_2 certificate k = 5 sha256 7e8ee3e5b8bd5444 (4 covered top states, 4 five-term complements of phi, 144 sub-level complements) [1.0] |
 | 59323823 sd-wprod-val-subsym-22b | phase 1 of gg_2_2 at k = 5 at representatives 0, 2, 8, 10 with and without the reduction; term-index sets must agree | failed after 161 s: `fullsym` was not bound in the forked worker (imported inside `run_top` only); module-level import, smoke run with 2 workers on a login node (28,518 worker rows re-verified) [0.05] |
-| 59367098 sd-wprod-val-subsym-22c | the same, preceded by a clean-directory `runtop gg_2_2 4` regression | pending |
+| 59367098 sd-wprod-val-subsym-22c | the same, preceded by a clean-directory `runtop gg_2_2 4` regression | timed out at 2 h: the clean regression gave 16,080 IDENTICAL (record sha256 6b88adad50867344, 1,202 s, the rewritten phase 2 exercised); the reduced leg finished (710 orbit tasks in 3,449 s, about 620 CPU-s per orbit representative; AllDec(v, 4) = 19,773 / 45,768 / 217,350 / 37,435 at representatives 0 / 2 / 8 / 10, merges 18 to 33 s); the unreduced leg reached 1,254 of 1,920 (1.9 s wall per sub-item so far, the class-2 sub-items last) [2.0] |
+| 59379892 sd-wprod-val-subsym-22d | resume of the unreduced leg (666 sub-items) and `compare-parts`, 6 h | pending |
 | 59323824 sd-wprod-meas-23c | representative 13 of gg_2_3 through phase 2: size of AllDec(v, 4), phase-2 cost | cancelled (dependency never satisfied) [0] |
-| 59367099 sd-wprod-meas-23d | the same | queued after val-subsym-22c |
+| 59367099 sd-wprod-meas-23d | the same | cancelled (dependency) [0] |
+| 59379893 sd-wprod-meas-23e | the same, 6 h | queued after val-subsym-22d |
 
 ### 7.5 Phase-1 data flow (rewritten 2026-10-04)
 
