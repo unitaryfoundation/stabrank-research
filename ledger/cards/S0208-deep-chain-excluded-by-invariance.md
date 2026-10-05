@@ -3,14 +3,14 @@ id: S0208
 aliases: [S0208]
 kind: proposition
 title: the deep chain is Z^(c_0)-invariant with vanishing minus-projection, hence excluded from rank-attaining decompositions
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0041, S0055, S0200, S0201, S0203, S0204]
 related: [S0057, S0056]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: []
+referees: [attacks/round26-towers/06-referee-r25-06-A.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, barrier]
 statement_sha: d41be9ac835342ef

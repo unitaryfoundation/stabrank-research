@@ -3,14 +3,14 @@ id: S0204
 aliases: [S0204]
 kind: lemma
 title: fixed-web / support lemma: a sub-web whose sum lies in a flat F restricts injectively to F
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0200, S0201]
 related: [S0203, S0057]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: []
+referees: [attacks/round26-towers/06-referee-r25-06-B.md]
 superseded_by:
 tags: [exact, projection, exchange, rigidity]
 statement_sha: 0e5778172f9443f8

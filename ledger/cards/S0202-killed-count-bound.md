@@ -3,14 +3,14 @@ id: S0202
 aliases: [S0202]
 kind: lemma
 title: killed-count bound: pieces fixed by a signed Pauli number at most chi(t) - chi(projection)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0200, S0201]
 related: [S0003, S0031]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: []
+referees: [attacks/round26-towers/06-referee-r25-06-B.md]
 superseded_by:
 tags: [exact, projection, lower-bound, technique]
 statement_sha: bbfc27f1ec82b0b4

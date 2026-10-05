@@ -3,14 +3,14 @@ id: S0205
 aliases: [S0205]
 kind: proposition
 title: pair exchange along a Pauli: six rays, three axis bases, smallest supports never deeper, others within 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0200, S0201]
 related: [S0203]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: []
+referees: [attacks/round26-towers/06-referee-r25-06-C.md]
 superseded_by:
 tags: [exact, exchange, 2-adic, rank-2]
 statement_sha: 9dd39b599cc51762

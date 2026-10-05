@@ -3,14 +3,14 @@ id: S0207
 aliases: [S0207]
 kind: proposition
 title: termwise projection never contradicts minimality by counting; dependences are hidden eigenvectors
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0200, S0201]
 related: [S0203, S0031]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: []
+referees: [attacks/round26-towers/06-referee-r25-06-C.md]
 superseded_by:
 tags: [exact, projection, barrier]
 statement_sha: af2fb357903fc587

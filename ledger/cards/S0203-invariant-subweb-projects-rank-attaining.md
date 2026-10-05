@@ -3,14 +3,14 @@ id: S0203
 aliases: [S0203]
 kind: theorem
 title: P-invariant sub-webs of rank-attaining decompositions project to rank-attaining decompositions (exchange through a projection)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0200, S0201]
 related: [S0057, S0056, S0031]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: []
+referees: [attacks/round26-towers/06-referee-r25-06-A.md]
 superseded_by:
 tags: [exact, projection, exchange, 2-adic]
 statement_sha: c289534802216942

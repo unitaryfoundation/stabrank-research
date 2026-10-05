@@ -3,14 +3,14 @@ id: S0201
 aliases: [S0201]
 kind: lemma
 title: three types of termwise projection, valuation shifts 0, -1, -2; Z-type is restriction
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0200]
 related: [S0003]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: []
+referees: [attacks/round26-towers/06-referee-r25-06-B.md]
 superseded_by:
 tags: [exact, projection, 2-adic, technique]
 statement_sha: 9f3cac45495f8e61

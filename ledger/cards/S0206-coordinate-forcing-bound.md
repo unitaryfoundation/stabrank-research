@@ -3,14 +3,14 @@ id: S0206
 aliases: [S0206]
 kind: proposition
 title: coordinate forcing: pieces inside {x_i=1} number at most chi(D^n_5) - chi(D^(n-1)_5)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0004, S0041, S0200, S0201, S0202]
 related: [S0018]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: []
+referees: [attacks/round26-towers/06-referee-r25-06-C.md]
 superseded_by:
 tags: [exact, Dicke, projection, structure]
 statement_sha: 6b3bf03caae1806d
