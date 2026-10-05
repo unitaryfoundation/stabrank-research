@@ -387,12 +387,11 @@ For $d = 1$ the constants are $1/3$ and $4$: every single-qubit state
 satisfies $\chi(\psi^{\otimes m}) \leq (m + 1)\, \chi(T^{\otimes 4m})$,
 every non-stabilizer single-qubit state satisfies $\chi(T^{\otimes m})
 \leq 2\, \chi(\psi^{\otimes 3m})$, and $c_T/3 \leq c_\psi \leq 4 c_T$.
-The lower constant $1/3$ does not depend on $d$, and the upper constant
-$4(2^d - 1)$ is the cost of counting letters from an alphabet of size
-$2^d$. The finite-$n$ results of this paper, the spanning number, the
-layer constants, and the exact table, concern Dicke states and tensor
-powers of single-qubit states, which is the case $d = 1$; the general
-case enters through the exponents alone.
+The lower constant does not depend on $d$; the upper constant $4(2^d -
+1)$ is the cost of counting letters from an alphabet of size $2^d$. The
+finite-$n$ results of this paper concern Dicke states and tensor powers
+of single-qubit states, the case $d = 1$; the general case enters
+through the exponents alone.
 
 \begin{theorem}
 \label{thm:equivalence}
@@ -481,37 +480,29 @@ of the papers cited are not used.
 \end{enumerate}
 
 The bound $\Omega(m^2/\log^2 m)$ of Corollary~\ref{cor:quadratic} was
-previously proved only for $T$ and for its Clifford image
-$\cos(\pi/8) \ket{0} + \sin(\pi/8) \ket{1}$, the $H$ state of those
-papers~\cite{mehraban2024quadratic, gosset2026state}. It is asserted for
-every single-qubit magic state, for the exact rank, in a one-sentence
-remark
-of~\cite{mehraban2024quadratic}, without argument or constant. The lower
-bounds previously known for other states are $\Omega(m)$ for the single-qubit
-state with Bloch vector $(1, 1, 1)/\sqrt{3}$~\cite{peleg2022lower} and
+previously proved only for $T$ and its Clifford image $\cos(\pi/8)
+\ket{0} + \sin(\pi/8) \ket{1}$, the $H$ state~\cite{mehraban2024quadratic,
+gosset2026state}, and is asserted for every single-qubit magic state,
+for the exact rank, in a one-sentence remark
+of~\cite{mehraban2024quadratic}, without argument or constant. For other
+states the known bounds are $\Omega(m)$ for the single-qubit state with
+Bloch vector $(1, 1, 1)/\sqrt{3}$~\cite{peleg2022lower} and
 $\Omega(m/\log m)$ for every non-stabilizer single-qubit
 state~\cite{lovitz2022new}, both by subset-sum arguments on the
 amplitudes, and $\Omega(m/\log m)$ for the qutrit Hadamard-eigenstate
-and Norrell orbits~\cite{labib2026stabilizer}.
-
-The closest previous statement to the equivalence is the remark
-in~\cite{kalra2025barnes} that lower bounds on the approximate
-stabilizer rank of arbitrary product states transfer to the $H$ state
-up to polylogarithmic factors, through approximate Clifford$+T$
-preparation. Theorem~\ref{thm:universal} concerns the exact rank, with
-linear overhead, in both directions, and covers states on any fixed
-number of qubits and amplitudes outside the Clifford$+T$ ring. The same
-universality over all non-free states is proved for the fermionic and
-bosonic Gaussian rank in~\cite{wei2026gaussian}, by Gaussian
-postselection onto four modes followed by a transfer back to the tensor
-powers, with the remark that its techniques rest on constraints that
-stabilizer states do not satisfy.
-
-The inequality $\chi(T^{\otimes m}) \leq \spn{m}$ is in~\cite{lovitz2022new},
-whose generic rank is the spanning number of the symmetric subspace.
-The other direction, the converse transfer, the extension to $d$ qubits,
-and the equivalence are new; they are proved in
-Appendix~\ref{app:transfer}.
+and Norrell orbits~\cite{labib2026stabilizer}. The closest previous
+statement to the equivalence is the remark in~\cite{kalra2025barnes}
+that lower bounds on the approximate stabilizer rank of arbitrary
+product states transfer to the $H$ state up to polylogarithmic factors,
+through approximate Clifford$+T$ preparation; Theorem~\ref{thm:universal}
+concerns the exact rank, with linear overhead, in both directions, for
+states on any fixed number of qubits. The same universality over all
+non-free states is proved for the fermionic and bosonic Gaussian rank
+in~\cite{wei2026gaussian}, by Gaussian postselection onto four modes
+and a transfer back to the tensor powers. The inequality
+$\chi(T^{\otimes m}) \leq \spn{m}$ is in~\cite{lovitz2022new}; the
+converse transfer, the extension to $d$ qubits, and the equivalence are
+new, and are proved in Appendix~\ref{app:transfer}.
 
 \subsection{The CCZ form}
 \label{sec:ccz}
