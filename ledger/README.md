@@ -41,6 +41,7 @@ proofs: [attacks/round16-ideas/README.md]   # paths (optionally #anchor) or "lit
 referees: []                # referee files; required for status refereed
 superseded_by:              # required for status deprecated
 tags: [T-state, lower-bound]
+lean: proved: Dicke.W.Pairing.w_theorem   # optional: Lean declarations discharging the Statement (see Formalization)
 ---
 
 ## Statement
@@ -112,6 +113,39 @@ chain, the open cards it would settle, and the open cards that imply it. Chains
 whose reductions are all proved or refereed sort first; tainted reductions are
 ignored. In `GRAPH.md` reduction edges are thick arrows; in `graph.dot` they are
 bold and purple.
+
+### Formalization
+
+The optional field `lean:` makes the formalization DAG readable off the
+ledger. One entry per line (a scalar, or a `- ` block list for several):
+
+```
+lean: proved: Dicke.W.Pairing.w_theorem
+lean: partial: Dicke.W.Lower.dicke_linear_lower, Dicke.W.Lower.w_weighted_lower (the unweighted bound; weighted only at k = 1)
+lean: defined: Dicke.DickeShared.dickeVec, Dicke.W.Statement.wVec
+```
+
+- `proved`: the Statement is the conclusion of the named theorem(s), checked
+  by the Lean kernel in the private project `lean/` (axioms audited in
+  `lean/Dicke/Audit.lean` and `lean/Dicke/W/Audit.lean`: only `propext`,
+  `Classical.choice`, `Quot.sound`). The card must be `proved` or `refereed`.
+- `partial`: only the part named in the parenthesis is formalized; the
+  parenthesis is required and says which part.
+- `defined`: definition cards only; the Lean counterpart of the object.
+- Names are `Module.declaration` with the module path as in `lean/`
+  (`Dicke.W.Pairing.w_theorem` is `theorem w_theorem` in
+  `lean/Dicke/W/Pairing.lean`); the prefix `LeanProofs` refers to the public
+  library in the sibling checkout `../stabrank/lean_proofs`. The builder
+  resolves every name to its module file and declaration and errors when
+  either is missing (warns for the public library).
+- The field never changes a card's status. It is frontmatter, so adding it
+  does not touch `statement_sha`. The existing convention of citing the Lean
+  module under `referees:` (the kernel as referee, status `refereed`) stays;
+  `lean:` adds the exact theorem name. A formalization is not a new card: the
+  card is the statement, and the Lean theorem is one more proof of it.
+- `INDEX.md` has a `lean` column, `FRONTIER.md` a *Formalized* section
+  (proved / partial / defined, with the parts), and the graphs mark the nodes
+  (`[Lean]`, `[Lean partial]`; double border in `graph.dot`).
 
 ## Rules
 

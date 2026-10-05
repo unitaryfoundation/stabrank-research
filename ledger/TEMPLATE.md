@@ -15,6 +15,7 @@ proofs: []
 referees: []
 superseded_by:
 tags: []
+lean:
 ---
 
 ## Statement
