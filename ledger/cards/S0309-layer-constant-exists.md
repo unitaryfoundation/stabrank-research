@@ -12,6 +12,7 @@ proofs: [writeup/series/06d_layer_constants.tex, "literature: Rodl 1985; Frankl 
 referees: []
 superseded_by:
 tags: [Dicke, layer-constant, tiling]
+lean: partial: Dicke.Layer.Hypergraph.dicke_tiling_le, Dicke.Layer.Hypergraph.dicke_packing_le, Dicke.Layer.Hypergraph.stabRankP_edgeInd_image_le, Dicke.Layer.Restrict.stabRankP_edgeRestrictMany_le (the finite inequalities behind the limit: if the weight-k layer of n coordinates is the disjoint union of b copies of H and a leftover set R then chi(D^n_k) <= b chi(H) + |R|, a copy of H under a coordinate injection has at most the rank of H, and every coordinate restriction of an edge set has at most its rank; the near-perfect packing theorem, the existence of the limit, and the equality with the infimum are not formalized)
 statement_sha: 2a72250c4e042e3e
 ---
 
@@ -30,3 +31,4 @@ Note 6d, Theorem 1 (the $k=2$ case is Note 6, Theorem 1, normalized by $n^2$). L
 ## History
 
 - 2026-10-02 card created from Notes 6 and 6d of the Dicke series.
+- 2026-10-05 `lean:` field added (partial): the finite tiling and packing inequalities and slice monotonicity for hypergraph ranks, `lean/Dicke/Layer/Hypergraph.lean` and `lean/Dicke/Layer/Restrict.lean`; the limit stays prose.

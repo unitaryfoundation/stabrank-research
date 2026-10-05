@@ -13,6 +13,7 @@ referees: []
 superseded_by:
 tags: [Dicke, transfer, T-state, spanning, exponent]
 statement_sha: 12d388a8dada7e4d
+lean: partial: Dicke.Span.Middle.middle_layer, Dicke.Span.Middle.stabRankP_dickeVec_le_middle (chi(T^m) <= S(m) <= (m+1) chi(D^(2m)_m) and chi(D^m_k) <= chi(D^(2m)_m) for every m and k; the exponent consequences and the upper half c_sym <= 4 c_T are not formalized)
 ---
 
 ## Statement

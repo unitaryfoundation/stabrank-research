@@ -37,3 +37,4 @@ Lean module now at `lean/Dicke/DickeShared.lean` (`stabRankP_dickeVec_ge_max`, f
 
 - 2026-10-02 card created from Note 3 of the Dicke series; status `refereed` on the strength of the Lean kernel check.
 - 2026-10-05 `lean:` field added (proved); Lean pointers moved from `attacks/dicke-program/pipelines/lean/` to `lean/`, the modules' tracked home since 2026-10-05.
+- 2026-10-05 hypergraph generalization in Lean: `Dicke.Layer.Restrict.stabRankP_edgeRestrictMany_le` (any edge set, any pattern on the last m coordinates) and its Dicke instance `Dicke.Layer.Restrict.stabRankP_dickeVec_le_of_restrict` (chi(D^n_(k-w)) <= chi(D^(n+m)_k) for a pattern of weight w <= k).

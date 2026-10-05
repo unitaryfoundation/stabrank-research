@@ -158,19 +158,19 @@ graph LR
   S0240["S0240 dual characterisation of exchange depth (corrected S0102): relative-divisibility certificates; unit certificate iff t outside varpi L_V + (L_S : varpi^(a-1))"]:::proved
   S0241["S0241 anatomy of the deep web of a lattice-maximal basis (corrected S0107: relative test vector in item 5)"]:::proved
   S0242["S0242 mod-4 sieve span for n ≥ 5 (corrected range of S0109): twelve rays, L_V/L_S = (R/varpi^2)^2, exchange depth of every residue class exactly 2; at n = 4 class 0 is a line"]:::proved
-  S0300["S0300 spanning number S(U), S(m); exponents c_T, c_sym, c_psi"]:::refereed
+  S0300["S0300 spanning number S(U), S(m); exponents c_T, c_sym, c_psi [Lean]"]:::refereed
   S0301["S0301 layer constant c*_k, c* at k = 2, W product gamma(a,b), c**"]:::refereed
   S0302["S0302 exact transfer, sharp constant: chi(D^n_k) ≤ chi(T^(4(n - h(n)))) ≤ chi(T^(4n-4)) for all 0 ≤ k ≤ n [Lean]"]:::refereed
   S0303["S0303 a bound Omega(n^alpha) at any fixed Dicke layer gives chi(T^m) = Omega(m^alpha), no log loss"]:::proved
-  S0304["S0304 c_T ≤ c_sym ≤ 4 c_T; chi(T^m) ≤ S(m) ≤ (m+1) chi(D^(2m)_m); middle layer exponential iff T^m is"]:::proved
+  S0304["S0304 c_T ≤ c_sym ≤ 4 c_T; chi(T^m) ≤ S(m) ≤ (m+1) chi(D^(2m)_m); middle layer exponential iff T^m is [Lean partial]"]:::proved
   S0305["S0305 converse transfer: chi(T^(2k+1)) ≤ 2 chi(psi^(6k)) for every non-stabilizer single-qubit psi [Lean partial]"]:::refereed
   S0306["S0306 two-sided transfer, one qubit: c_T/3 ≤ c_psi ≤ 4 c_T, chi(T^m) ≤ 2 chi(psi^(3m)), chi(psi^m) ≥ chi(T^floor(m/3))/2"]:::proved
   S0307["S0307 all-states transfer: c_T/3 ≤ c_psi ≤ 4(2^d - 1) c_T for every non-stabilizer psi on d qubits"]:::proved
   S0308["S0308 c_T › 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does"]:::proved
-  S0309["S0309 the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) ≥ c*_k C(n,k)"]:::proved
+  S0309["S0309 the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) ≥ c*_k C(n,k) [Lean partial]"]:::proved
   S0310["S0310 ceil((n-k+1)/2) ≤ chi(D^n_k) ≤ (c*_k + o(1)) C(n,k); c*_(k1+k2) ≤ c*_k1 c*_k2; c*_k ≤ 2^(-1.2716 k + O(log k))"]:::proved
   S0311["S0311 chi(D^n_k) ≥ ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer [Lean partial]"]:::proved
-  S0312["S0312 c*_1 = 1/2, c*_2 ≤ 3/16, c*_3 ≤ 1/12, c*_4 ≤ 9/256, c*_5 ≤ 1/64, c*_6 ≤ 27/4096"]:::proved
+  S0312["S0312 c*_1 = 1/2, c*_2 ≤ 3/16, c*_3 ≤ 1/12, c*_4 ≤ 9/256, c*_5 ≤ 1/64, c*_6 ≤ 27/4096 [Lean partial]"]:::proved
   S0313["S0313 c*_k0 = 0 forces c*_k = 0 for all k ≥ k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum"]:::proved
   S0314["S0314 slice monotonicity: chi(D^n_k) ≥ max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1))) [Lean]"]:::refereed
   S0315["S0315 D^n_k is not a stabilizer state for n ≥ 3, 0 ‹ k ‹ n; chi(D^n_k) ≥ 2 [Lean]"]:::refereed
@@ -191,9 +191,9 @@ graph LR
   S0330["S0330 five-qubit splitting of Sym: S(5a + q) ≤ 3^a S(a + q)"]:::proved
   S0331["S0331 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4)"]:::deprecated
   S0332["S0332 S(7..14) ≤ 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets"]:::proved
-  S0333["S0333 S(m) = m + 1 for 3 ≤ m ≤ 5 and S(6) = 8"]:::proved
+  S0333["S0333 S(m) = m + 1 for 3 ≤ m ≤ 5 and S(6) = 8 [Lean partial]"]:::proved
   S0334["S0334 c*_k ≤ min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))"]:::proved
-  S0335["S0335 S(U) = max_{psi in U} chi(psi); generic product states phi_z^m attain S(m)"]:::proved
+  S0335["S0335 S(U) = max_{psi in U} chi(psi); generic product states phi_z^m attain S(m) [Lean partial]"]:::proved
   S0336["S0336 is there c › 0 such that every optimal decomposition of psi_{a,b}, for all large a and b, is c-separable? (quadratic at weight 2)"]:::open
   S0337["S0337 one-step reduction: if every optimal decomposition of psi_{a,b} (a, b ≥ a0) is c-separable then gamma(a,b) ≥ (c/2) ab - (c a0/2)(a + b)"]:::proved
   S0338["S0338 c*_2 › 0: the second Dicke layer has quadratic rank (equivalently c** › 0, gamma(m,m) = Omega(m^2))"]:::open

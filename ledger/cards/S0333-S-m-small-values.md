@@ -13,6 +13,7 @@ referees: []
 superseded_by:
 tags: [spanning, exact-values]
 statement_sha: 8bf55c3c182443b5
+lean: partial: Dicke.Span.Small.stabRankSub_symSpace_small (S(m) = m + 1 for m <= 4; m = 5 and S(6) = 8 are not formalized)
 ---
 
 ## Statement

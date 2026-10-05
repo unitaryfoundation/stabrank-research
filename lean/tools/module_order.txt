@@ -50,3 +50,8 @@ Dicke.W.Slice
 Dicke.W.Lower
 Dicke.W.Pairing
 Dicke.W.Audit
+Dicke.Layer.Hypergraph
+Dicke.Layer.Restrict
+Dicke.Layer.Tile16
+Dicke.Layer.Tile36
+Dicke.Layer.Audit

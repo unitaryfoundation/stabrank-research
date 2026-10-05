@@ -12,6 +12,7 @@ proofs: [writeup/series/06d_layer_constants.tex, writeup/series/06_second_layer.
 referees: []
 superseded_by:
 tags: [Dicke, layer-constant, upper-bound, tiling]
+lean: partial: Dicke.Layer.Tile16.tile16_stabRankP_eq_three, Dicke.Layer.Tile16.tile16Edges_card, Dicke.Layer.Tile36.tile36_stabRankP_eq_three, Dicke.Layer.Tile36.tile36Edges_card, Dicke.W.Pairing.w_theorem (the finite statements: the sixteen-edge tile K_6 plus a pendant edge has rank exactly 3 and the thirty-six-edge tile K^(3)_7 plus one edge through an eighth vertex has rank exactly 3, each by its explicit three-term decomposition checked by the kernel and a slice lower bound, and chi(W_n) = ceil(n/2); the passage to c*_k through the limit of S0309 and the products for k = 4, 5, 6 are not formalized)
 statement_sha: d056495936e893b9
 ---
 
@@ -30,3 +31,4 @@ Note 6d, Theorem 3, and Note 6, Theorem 2. $c^*_1=1/2$ is the $W$ theorem ([[S00
 ## History
 
 - 2026-10-02 card created from Notes 6 and 6d of the Dicke series.
+- 2026-10-05 `lean:` field added (partial): the two tiles as witnesses, `lean/Dicke/Layer/Tile16.lean` and `lean/Dicke/Layer/Tile36.lean` (rank exactly 3 each, edge counts 16 and 36, axioms audited in `lean/Dicke/Layer/Audit.lean`).

@@ -1,0 +1,55 @@
+/-
+Axiom audit of the layer-constant modules `Dicke/Layer/`: every theorem
+below should depend only on `propext`, `Classical.choice`, and `Quot.sound`,
+and none on `sorryAx`. The modules are `Hypergraph` (edge indicators, the
+padding map, the tiling and packing inequalities), `Restrict` (coordinate
+restriction and slice monotonicity), `Tile16` (the sixteen-edge tile of
+rank three), and `Tile36` (the thirty-six-edge tile of rank three).
+-/
+import Dicke.Layer.Hypergraph
+import Dicke.Layer.Restrict
+import Dicke.Layer.Tile16
+import Dicke.Layer.Tile36
+
+namespace StabRank
+
+-- Hypergraph
+#print axioms dickeVec_eq_edgeInd
+#print axioms stabRankP_sum_le
+#print axioms edgeInd_biUnion
+#print axioms stabRankP_edgeInd_biUnion_le
+#print axioms stabRankP_edgeInd_le_card
+#print axioms extLin_injective
+#print axioms affinePtP_extLin
+#print axioms IsStabP.padVec
+#print axioms stabRankP_padVec_le
+#print axioms edgeInd_image_eq_padVec
+#print axioms stabRankP_edgeInd_image_le
+#print axioms dicke_packing_le
+#print axioms dicke_tiling_le
+
+-- Restrict
+#print axioms sliceP_edgeInd
+#print axioms stabRankP_edgeRestrict_le
+#print axioms mem_edgeRestrictMany
+#print axioms stabRankP_edgeRestrictMany_le
+#print axioms edgeRestrictMany_layer
+#print axioms stabRankP_dickeVec_le_of_restrict
+
+-- Tile16
+#print axioms tile16Edges_card
+#print axioms Tile16.target_eq
+#print axioms tile16_stabRankP_le_three
+#print axioms tile16_sliceP_one
+#print axioms three_le_tile16_stabRankP
+#print axioms tile16_stabRankP_eq_three
+
+-- Tile36
+#print axioms tile36Edges_card
+#print axioms Tile36.target_eq
+#print axioms tile36_stabRankP_le_three
+#print axioms tile36_sliceP_zero
+#print axioms three_le_tile36_stabRankP
+#print axioms tile36_stabRankP_eq_three
+
+end StabRank
