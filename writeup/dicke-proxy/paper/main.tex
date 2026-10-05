@@ -3737,8 +3737,8 @@ Subadditivity gives $\gamma(ab, ab) \leq ab\, \gamma(a, b)$, that is,
     \frac{\gamma(ab, ab)}{(ab)^2} \leq \frac{\gamma(a, b)}{ab},
 \end{equation*}
 and taking the infimum over $a$ and $b$ gives $\inf_m \gamma(m, m)/m^2
-= c^{**}$. Since $K_{m,m}$ is an admissible
-graph with $m^2$ edges, Equation~\eqref{eq:tiling} gives $c^{*} \leq \inf_m
+= c^{**}$. Since $K_{m,m}$ is a finite graph with $m^2 \geq 1$
+edges, Equation~\eqref{eq:tiling} gives $c^{*} \leq \inf_m
 \gamma(m, m)/(2m^2) = c^{**}/2$. Conversely
 Proposition~\ref{prop:bipartite} gives
 \begin{equation*}
@@ -4031,8 +4031,9 @@ $Q$ and $\lambda \in \{\pm 1\}$; it is finite.
 Let $P$ anticommute with $Q$ and $t = w + \lambda Pw$. Then $QPw =
 -PQw = -\epsilon Pw$, so $\Pi^\epsilon_Q t = \frac{1}{2}(w + \lambda Pw
 + w - \lambda Pw) = w$. Moreover $Pt = Pw + \lambda w = \lambda t$, and
-every $h \in \mathcal{L}_w$ commuting with $P$ fixes $t$ up to the phase
-it gives $w$; the elements of $\mathcal{L}_w$ commuting with $P$ form a
+every $P' \in \mathcal{L}_w$ commuting with $P$ fixes $t$ up to the
+phase it gives $w$; the elements of $\mathcal{L}_w$ commuting with $P$
+form a
 subgroup of index $2$, since $Q \in \mathcal{L}_w$ anticommutes with
 $P$, and together with $P$ they generate a commuting group of $2^n$
 Pauli operators fixing $t$ up to phase. Finally $t \neq 0$, because
@@ -4096,30 +4097,30 @@ stabilizer states is returned.
 \begin{lemma}
 \label{lem:param}
 Let $u, d$ be vectors with $d \neq 0$ and $u$ not proportional to $d$,
-let $S = \supp u \cup \supp d$ be the union of their supports, and let
-$x_0$ be the first element of $S$. If $u - \alpha d$ is a stabilizer
+let $N = \supp u \cup \supp d$ be the union of their supports, and let
+$x_0$ be the first element of $N$. If $u - \alpha d$ is a stabilizer
 state for some $\alpha \in \complex$, then $\alpha$ lies in the finite
 set of the ratios $u(x)/d(x)$, $x \in \supp d$, and the numbers $(u(x_0)
-- \theta u(y)) / (d(x_0) - \theta d(y))$ for $y \in S \setminus \{x_0\}$
+- \theta u(y)) / (d(x_0) - \theta d(y))$ for $y \in N \setminus \{x_0\}$
 and $\theta \in \{\pm 1, \pm i\}$ with nonzero denominator.
 \end{lemma}
 
 \begin{proof}
-Let $t = u - \alpha d$ be a stabilizer state with support $S_\alpha
-\subseteq S$. If some $x \in S \setminus S_\alpha$ has $d(x) \neq 0$
+Let $t = u - \alpha d$ be a stabilizer state with support $N_\alpha
+\subseteq N$. If some $x \in N \setminus N_\alpha$ has $d(x) \neq 0$
 then $\alpha = u(x)/d(x)$; if $d(x) = 0$ then $u(x) \neq 0$ and $x \in
-S_\alpha$; so $S_\alpha = S$ whenever $\alpha$ is not a ratio.
+N_\alpha$; so $N_\alpha = N$ whenever $\alpha$ is not a ratio.
 
-Assume $S_\alpha = S$ and $\abs{S} \geq 2$. The entries of $t$ on $S$ have
+Assume $N_\alpha = N$ and $\abs{N} \geq 2$. The entries of $t$ on $N$ have
 equal modulus and phases that are fourth roots of unity relative to one
-another, so for each $y \in S \setminus \{x_0\}$ there is $\theta_y$
+another, so for each $y \in N \setminus \{x_0\}$ there is $\theta_y$
 with $u(x_0) - \alpha d(x_0) = \theta_y (u(y) - \alpha d(y))$. If some
 denominator $d(x_0) - \theta_y d(y)$ is nonzero, $\alpha$ is one of the
 listed numbers. Otherwise $d(x_0) = \theta_y d(y)$ and hence $u(x_0) =
 \theta_y u(y)$ for every $y$, so $u$ and $d$ are both proportional on
-$S$, hence everywhere, to the phased indicator $\sum_y \theta_y^{-1}
+$N$, hence everywhere, to the phased indicator $\sum_y \theta_y^{-1}
 \ket{y}$ with $\theta_{x_0} = 1$, and so to each other, contrary to the
-hypothesis. If $\abs{S} = 1$ then $u$ and $d$ are both multiples of the
+hypothesis. If $\abs{N} = 1$ then $u$ and $d$ are both multiples of the
 point mass at $x_0$, again contrary to the hypothesis.
 \end{proof}
 
@@ -4260,7 +4261,8 @@ Equation~\eqref{eq:w3w3} and $\gamma(3,3) \geq 2 + 2 - 1 = 3$ is item 2.
 
 Item 3, the value $\gamma(3,4)$. By Equation~\eqref{eq:reduce},
 $\gamma(3,4) = \chi(g_2 \otimes g_3)$; this vector is not a stabilizer
-ray, has support of size $12$, and has $\chi > 2$ by item 2. The proof
+ray (a scalar multiple of a stabilizer state), has support of size
+$12$, and has $\chi > 2$ by item 2. The proof
 of record is an exact certificate with no floating-point operation in
 any decision. Slicing $g_2 \otimes g_3$ along the last qubit gives the
 slices $g_2 \otimes g_2$ at $0$ and $g_2 \otimes \ket{00}$ at $1$, and a
@@ -4334,41 +4336,42 @@ g_3$.
 The complete list at $(3,4)$ is obtained from a three-qubit base by
 two all-visible lifts. Number the qubits of $g_2 \otimes g_3$ so that
 $g_2$ occupies qubits $1, 2$ and $g_3$ occupies qubits $3, 4, 5$, let
-$V$ be the Clifford unitary that applies $H$ to qubit $2$ and $H
-\Ph^{\dagger}$ to qubit $5$, and let $h_0 = V (g_2 \otimes g_3)$, whose
+$C_0$ be the Clifford unitary that applies $H$ to qubit $2$ and $H
+\Ph^{\dagger}$ to qubit $5$, and let $\phi_0 = C_0 (g_2 \otimes g_3)$, whose
 four-term decompositions correspond to those of $g_2 \otimes g_3$. Up
 to the factors $1/\sqrt 2$ of the normalized Hadamard gate, the slice of
-$h_0$ at $0$ along qubit $5$ is $h_1 = (\sqrt 2 H_2 g_2) \otimes w'$
+$\phi_0$ at $0$ along qubit $5$ is $\phi_1 = (\sqrt 2 H_2 g_2) \otimes w'$
 with $w' = (1 - i)\ket{00} + \ket{01} + \ket{10}$, the contraction of
 $g_3$ with $\bra{0} - i\bra{1}$ on its last qubit, and the slice of
-$h_1$ at $0$ along qubit $2$ is
+$\phi_1$ at $0$ along qubit $2$ is
 \begin{equation}
     \label{eq:base34}
-    h_2 = \bigl( 2\ket{0} + \ket{1} \bigr) \otimes w' ;
+    \phi_2 = \bigl( 2\ket{0} + \ket{1} \bigr) \otimes w' ;
 \end{equation}
 scalar factors change neither ranks nor decompositions. The vector
-$h_2$ is not in $\mathcal{S}_3$, and the enumeration of
+$\phi_2$ is not in $\mathcal{S}_3$, and the enumeration of
 Lemma~\ref{lem:quotient} on it at $r = 2$ and $r = 3$ finds nothing, so
-$\chi(h_2) \geq 4$; slices do not increase $\chi$
-(Lemma~\ref{lem:projections}), so $\chi(h_2) \leq \chi(h_1) \leq
-\chi(h_0) = \gamma(3,4) = 4$, of which only the upper bound
+$\chi(\phi_2) \geq 4$; slices do not increase $\chi$
+(Lemma~\ref{lem:projections}), so $\chi(\phi_2) \leq \chi(\phi_1) \leq
+\chi(\phi_0) = \gamma(3,4) = 4$, of which only the upper bound
 $\gamma(3,4) \leq 4$ is used. Hence all three ranks equal $4$, and
 item~4 of Lemma~\ref{lem:slice}, applied twice, says that every
-four-term decomposition of $h_0$ restricts along qubit $5$ to an
-optimal decomposition of $h_1$ with all four terms visible, and every
-optimal decomposition of $h_1$ restricts along qubit $2$ to an
-optimal decomposition of $h_2$ with all four terms visible. The
+four-term decomposition of $\phi_0$ restricts along qubit $5$ to an
+optimal decomposition of $\phi_1$ with all four terms visible, and every
+optimal decomposition of $\phi_1$ restricts along qubit $2$ to an
+optimal decomposition of $\phi_2$ with all four terms visible. The
 enumeration of Lemma~\ref{lem:quotient} at $r = 4$ over $\mathcal{S}_3$
-gives the complete list of optimal decompositions of $h_2$, $41\,349$
+gives the complete list of optimal decompositions of $\phi_2$, $41\,349$
 of them. Lifting each through all $33^4$ patterns of
 Lemma~\ref{lem:slice} (a term on three qubits has $1 + 4 \times 2^3 =
 33$ options) gives the complete list of optimal decompositions of
-$h_1$, $11\,520$ of them, and lifting each of these through all $65^4$
+$\phi_1$, $11\,520$ of them, and lifting each of these through all $65^4$
 patterns gives the complete list of four-term decompositions of
-$h_0$. Transported back by $V^{\dagger}$, it consists of $11\,208$
+$\phi_0$. Transported back by $C_0^{\dagger}$, it consists of $11\,208$
 optimal decompositions of $g_2 \otimes g_3$, forming $483$ orbits under
 the group $S_3 \times S_4$ of qubit permutations of $\psi_{3,4}$ (the
-symmetric groups, not gates), which acts on $g_2 \otimes g_3$ by
+symmetric groups on three and four letters), which acts on $g_2 \otimes
+g_3$ by
 conjugation with $U_3 \otimes U_4$. Every lifted term is a stabilizer
 state by item~3 of Lemma~\ref{lem:slice}, and every listed decomposition
 is re-verified by an exact solve.
