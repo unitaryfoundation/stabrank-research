@@ -4,7 +4,8 @@
 % Structure: abstract, introduction, a Results section with the statements
 % the abstract depends on and no proofs, a closing subsection naming the
 % results that moved to the supplement (the vetted notes in ../../series/),
-% a section of concluding remarks, and appendices carrying every proof in full.
+% a section of concluding remarks, and appendices carrying the remaining
+% proofs in full (the W theorem is proved in the Results section).
 % Open points are marked in the source with \todo{...} and render in red in
 % the PDF; grep for \todo to list them.
 %
@@ -287,8 +288,9 @@ $c^{*}_k$ with $k \geq 2$ is positive is open, and if one vanishes then
 so do all constants of higher weight; positivity at $k = 3$ would be a
 superquadratic lower bound for the magic state.
 
-Section~\ref{sec:results} states the results, and every proof is in
-an appendix. Section~\ref{sec:open} states the two open questions.
+Section~\ref{sec:results} states the results. The $W$ theorem is proved
+in Section~\ref{sec:lower}, and the remaining proofs are in the
+appendices. Section~\ref{sec:open} states the two open questions.
 Appendix~\ref{app:conventions} fixes conventions: stabilizer states
 as phased indicators of affine flats, the stabilizer rank $\chi$, the
 unnormalized layer indicator $\delta_{n,k} = \sum_{\abs{x} = k} \ket{x}$
@@ -816,7 +818,7 @@ k_2 \geq 1$.
 \begin{proposition}
 \label{prop:records}
 The first six layer constants $c^{*}_k$ of Equation~\eqref{eq:layerconst}
-satisfy $c^{*}_1 = 1/2$, proved in Appendix~\ref{app:lower}, $c^{*}_2
+satisfy $c^{*}_1 = 1/2$, proved in Section~\ref{sec:lower}, $c^{*}_2
 \leq 3/16$, $c^{*}_3 \leq 1/12$, $c^{*}_4 \leq 9/256$, $c^{*}_5 \leq
 1/64$, and $c^{*}_6 \leq 27/4096$. The bound at $k = 3$ comes from a
 $3$-uniform hypergraph of $36$ edges and rank $3$, namely the complete
@@ -873,7 +875,9 @@ $\mathcal{F}_m$ to itself and preserves $\chi$, and restricting a vector
 of $\mathcal{F}_m$ to $\{x_m = 0\}$ gives a vector of
 $\mathcal{F}_{m-1}$.
 
-The lower bound rests on two lemmas. The first is target-independent.
+The lower bound rests on two lemmas, the first of which is
+target-independent; between them come the pairing upper bound and the
+relation $\chi(\wst{n}) = \chi(g_{n-1})$.
 
 \begin{lemma}
 \label{lem:projsep}
@@ -3046,8 +3050,7 @@ middle-layer inequality in Equation~\eqref{eq:middle} are new. For $U =
 semicontinuity of border rank on secant varieties, and the values $S(m)
 = m + 1$ for $m \leq 5$ are due to~\cite{bravyi2019simulation}.
 
-\section{Proofs for Sections~\ref{sec:layers} and~\ref{sec:lower}: layer
-constants, linear bounds, and the \texorpdfstring{$W$}{W} theorem}
+\section{Proofs for Section~\ref{sec:layers}: the layer constants}
 \label{app:lower}
 
 \begin{proof}[Proof of Proposition~\ref{cor:pascal}]
@@ -3913,7 +3916,7 @@ $\ceil{m/2}$ holds for every $\zeta$.
 \subsection{The value \texorpdfstring{$\gamma(3,4) = 4$}{gamma(3,4) = 4}}
 
 For $m \geq 1$ let $g_m = \ind{\{y \in \F_2^m : \abs{y} \leq 1\}}$, as
-in Appendix~\ref{app:lower}. For a string $y \in \F_2^m$ write $y'$ for
+in Section~\ref{sec:lower}. For a string $y \in \F_2^m$ write $y'$ for
 its first $m - 1$ bits. The CNOT circuit $U_m = \prod_{l < m}
 \op{CNOT}(l, m)$ maps $\ket{y}$ to $\ket{y'} \otimes \ket{\abs{y} \bmod
 2}$, so $U_m \delta_{m,1} = g_{m-1} \otimes \ket{1}$ and
