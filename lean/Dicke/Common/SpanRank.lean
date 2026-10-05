@@ -34,6 +34,7 @@ noncomputable def stabRankSub (p : ℕ) [Fact p.Prime] {n : ℕ}
     (U : Submodule ℂ (Fin (p ^ n) → ℂ)) : ℕ :=
   sInf (spanCards p U)
 
+omit [Fact p.Prime] in
 /-- Every vector lies in the span of the computational basis. -/
 theorem mem_span_singles {n : ℕ} (ψ : Fin (p ^ n) → ℂ) :
     ψ ∈ Submodule.span ℂ
