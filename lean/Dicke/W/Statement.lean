@@ -9,12 +9,11 @@ library's `IsStabP 2`; its weighted form says that every vector of the class
 `ζ`, has rank at least `⌈m/2⌉`; and the corollary for Dicke states says
 `stabRankP 2 (dickeVec n k) ≥ ⌈(n - k + 1)/2⌉` for `1 ≤ k ≤ n`.
 
-This module fixes the statements. `w_weighted_lower` and `w_upper` are the
-two results still to be proved (`sorry`); everything else here is proved
-from them: the lower bound for `wVec n` is the weighted bound at
-`ζ = 0`, `α = 1` (`wVec_wLike`), and the Dicke corollary is the slice
-monotonicity `sliceP_dickeVec_one` of `DickeShared` iterated `k - 1` times.
-The plan for the two open results is `PLAN.md`.
+This module fixes the definitions and shows `wVec n ∈ WLike n`
+(`wVec_wLike`). The theorems are stated and proved in `Dicke.W.Lower`
+(the weighted lower bound, by the induction of the paper, and the Dicke
+corollary) and `Dicke.W.Pairing` (the upper bound); `w_theorem` is in
+`Dicke.W.Pairing`. The plan is `PLAN.md`.
 -/
 import Dicke.DickeShared
 
@@ -115,47 +114,5 @@ theorem wVec_wLike (n : ℕ) : WLike n (wVec n) := by
   refine ⟨0, fun _ => 1, fun _ => one_ne_zero, fun x => ?_⟩
   rw [wVec_apply, sum_ite_eq_single]
   simp [hammingWeight_eq_one_iff]
-
-/-! ### The theorems -/
-
-/-- **The weighted W bound** (Theorem `thm:W`, Equation (W-weighted)):
-    every `ζ |0^m⟩ + Σ_i α_i |e_i⟩` with all `α_i ≠ 0` has rank at least
-    `⌈m/2⌉`. Open: proved in `PLAN.md`'s modules W1, W2. -/
-theorem w_weighted_lower {m : ℕ} {ψ : Fin (2 ^ m) → ℂ} (h : WLike m ψ) :
-    (m + 1) / 2 ≤ stabRankP 2 ψ := by
-  sorry
-
-/-- `χ(W_n) ≥ ⌈n/2⌉`. -/
-theorem w_lower (n : ℕ) : (n + 1) / 2 ≤ stabRankP 2 (wVec n) :=
-  w_weighted_lower (wVec_wLike n)
-
-/-- `χ(W_n) ≤ ⌈n/2⌉` by pairing the weight-one strings (Lemma
-    `lem:pairing`). Open: `PLAN.md`, module W3. -/
-theorem w_upper (n : ℕ) : stabRankP 2 (wVec n) ≤ (n + 1) / 2 := by
-  sorry
-
-/-- **The W theorem**: `χ(W_n) = ⌈n/2⌉` for every `n`. -/
-theorem w_theorem (n : ℕ) : stabRankP 2 (wVec n) = (n + 1) / 2 :=
-  le_antisymm (w_upper n) (w_lower n)
-
-/-- **The linear lower bound for Dicke states** (Corollary `thm:linear`):
-    `χ(D(n, k)) ≥ ⌈(n - k + 1)/2⌉` for `1 ≤ k ≤ n`, by slicing `k - 1`
-    coordinates to `1`. -/
-theorem dicke_linear_lower (n k : ℕ) (hk : 1 ≤ k) (hkn : k ≤ n) :
-    (n - k + 2) / 2 ≤ stabRankP 2 (dickeVec n k) := by
-  induction k generalizing n with
-  | zero => exact absurd hk (by norm_num)
-  | succ k ih =>
-    rcases Nat.eq_zero_or_pos k with rfl | hkpos
-    · have h := w_lower n
-      rw [wVec] at h
-      rw [show n - (0 + 1) + 2 = n + 1 by omega]
-      exact h
-    · obtain ⟨n', rfl⟩ : ∃ n', n = n' + 1 := ⟨n - 1, by omega⟩
-      have h1 := ih n' hkpos (by omega)
-      have h2 := stabRankP_dickeVec_le_succ_right n' k
-      calc (n' + 1 - (k + 1) + 2) / 2 = (n' - k + 2) / 2 := by congr 1; omega
-        _ ≤ stabRankP 2 (dickeVec n' k) := h1
-        _ ≤ stabRankP 2 (dickeVec (n' + 1) (k + 1)) := h2
 
 end StabRank

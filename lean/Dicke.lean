@@ -46,4 +46,6 @@ import Dicke.W.PauliBase
 import Dicke.W.PauliProj
 import Dicke.W.Lagrangian
 import Dicke.W.ProjSep
+import Dicke.W.Slice
+import Dicke.W.Lower
 import Dicke.W.Audit

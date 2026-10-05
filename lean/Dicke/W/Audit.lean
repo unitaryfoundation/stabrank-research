@@ -4,14 +4,11 @@ only on `propext`, `Classical.choice`, and `Quot.sound`; the two open
 statements of `Statement.lean` additionally report `sorryAx` until they are
 proved.
 -/
-import Dicke.W.Statement
-import Dicke.W.ProjSep
+import Dicke.W.Lower
 
 namespace StabRank
 
 #print axioms wVec_wLike
-#print axioms dicke_linear_lower
-#print axioms w_theorem
 #print axioms IsStabP.pauliVec
 #print axioms pauliVec_pauliVec
 #print axioms stabRankP_pauliVec_eq
@@ -35,5 +32,10 @@ namespace StabRank
 #print axioms IsStabP.exists_killing_proj
 #print axioms suppCard_le_card_of_points
 #print axioms projsep
+#print axioms WLike.slice_pauliProj
+#print axioms WLike.exists_wLike_le
+#print axioms w_weighted_lower
+#print axioms w_lower
+#print axioms dicke_linear_lower
 
 end StabRank

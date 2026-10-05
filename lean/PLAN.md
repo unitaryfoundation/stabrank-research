@@ -170,7 +170,9 @@ library at the commit named in `README.md`; axioms checked in
 
 | module | content | sorry |
 |---|---|---|
-| `Statement` (W0) | `wVec`, `WLike`, `wVec_wLike`, `w_weighted_lower` (open), `w_upper` (open), `w_lower`, `w_theorem`, `dicke_linear_lower` | 2 (the two open theorems) |
+| `Statement` (W0) | `wVec`, `WLike`, `wVec_wLike` | 0 |
+| `Slice` (W1) | `WBump` (the class with one extra point mass), `WLike.wBump`, `WBump.wLike_of_zero`, `WBump.swapLast`, `WLike.swapLast`, `WBump.sliceP_zero` (slice at `x_last = 0` with `b_last = 1`), `WLike.sliceP_zero`, `WLike.slice_pauliProj` (Equation (xsparse)), **`WLike.exists_wLike_le`** (`a ≠ 0` gives `φ ∈ WLike m` with `χ(φ) ≤ χ(Π ψ)`) | 0 |
+| `Lower` (W2) | `WLike.le_suppCard`, **`w_weighted_lower`** (`⌈m/2⌉ ≤ χ(ψ)` for `ψ ∈ WLike m`), **`w_lower`**, **`dicke_linear_lower`** (`⌈(n-k+1)/2⌉ ≤ χ(D(n,k))`) | 0 |
 | `Pauli` (P1) | `zdot`, `pauliVec`, `pauliLin`, `IsStabP.pauliVec`, `pauliVec_pauliVec`, `stabRankP_pauliVec_eq`, `IsHermPauli`, `pauliProj`, `pauliProjLin`, `pauliProj_eq_zero_iff`, `pauliProj_eq_self_iff`, `pauliProj_pauliProj`, `stabRankP_pauliProj_le_of`, `stabRank_le_of_linearMap_kill`, `stabRankP_pauliProj_add_one_le_of` | 0 |
 | `PauliConj` (P2, permutations) | `IsParityTranspose`, `permVec_pauliVec`, `permVec_pauliProj`, `IsHermPauli.conj`, `pauliProj_eq_conj`, `pauliProj_stab_of_conj`, `pauliProj_stab_of_permVec`, wire permutations (`permVec_wireEquiv_pauliProj`, `permVec_swapLast_pauliProj`), `CNOT` (`cnot_pauliVec`, `cnot_pauliProj`) | 0 |
 | `PauliPhase` (P2, diagonal gates) | `sgate_pauliVec`, `sgate_pauliProj`, `IsHermPauli.sgate`, `sgate_sgate_three`, `pauliProj_stab_of_sgate`; `czgate`, `czgate_pauliVec`, `czgate_pauliProj`, `IsHermPauli.czgate`, `czgate_czgate`, `pauliProj_stab_of_czgate` | 0 |
@@ -179,7 +181,7 @@ library at the commit named in `README.md`; axioms checked in
 | `ProjSep` (P5) | `suppCard`, `suppCard_point_le`, `apply_eq_zero_of_span`, `suppCard_le_card_of_points`, **`projsep`** (the dichotomy `|supp ψ| ≤ χ(ψ)` or a Hermitian `Π` with `a ≠ 0` and `χ(Π ψ) + 1 ≤ χ(ψ)`) | 0 |
 | `PauliProj` (P3) | `stabProj_of_descent` (strong induction along a measure), the three descents (`stabProj_of_apply_one` by `CNOT`, `stabProj_single` by `CZ` and `S`, `stabProj_zero_of_apply_one` by `CNOT`), `pauliProj_zero_single_one/neg_one` (`(1 ± Z_i)/2 = zproj i`), **`IsStabP.pauliProj`**, `stabRankP_pauliProj_le`, `stabRankP_pauliProj_add_one_le` | 0 |
 
-P1 to P5 are complete (second session, 2026-10-05): the reusable layer is
-done, through the projection-separation dichotomy `projsep`. Left: the
-W-specific layer W1 (slice computations in the class `WLike`), W2 (the
-induction), W3 (the pairing upper bound).
+P1 to P5, W1, and W2 are complete (second session, 2026-10-05): the lower
+bound `χ(W_n) ≥ ⌈n/2⌉`, its weighted form, and the Dicke corollary are
+proved. Left: W3, the pairing upper bound `χ(W_n) ≤ ⌈n/2⌉`, and with it
+`w_theorem` (module `Pairing`).
