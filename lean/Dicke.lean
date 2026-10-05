@@ -85,4 +85,5 @@ import Dicke.Lift.Phi
 import Dicke.Lift.FiveBlock
 import Dicke.Lift.LiftMap
 import Dicke.Lift.Lift
+import Dicke.Lift.Basis
 import Dicke.Lift.Audit
