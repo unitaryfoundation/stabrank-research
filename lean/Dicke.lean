@@ -61,6 +61,7 @@ import Dicke.Span.Spanning
 import Dicke.Span.Submult
 import Dicke.Span.Middle
 import Dicke.Span.Small
+import Dicke.Span.Generic
 import Dicke.Span.Audit
 import Dicke.Layer.Hypergraph
 import Dicke.Layer.Restrict
@@ -68,4 +69,5 @@ import Dicke.Layer.Product
 import Dicke.Layer.Tile16
 import Dicke.Layer.Tile36
 import Dicke.Layer.Records
+import Dicke.Layer.Copy
 import Dicke.Layer.Audit
