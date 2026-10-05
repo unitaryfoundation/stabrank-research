@@ -1841,17 +1841,15 @@ Figure~\ref{fig:pascal} when it ends.}
 Two questions remain open. The first is whether $c^{*}_3 > 0$, that
 is, whether $\chi(\dk{n}{3}) = \Omega(n^3)$. By
 Theorem~\ref{thm:layerconst} this asks whether the efficiency of
-$3$-uniform hypergraphs is bounded, and by Corollary~\ref{cor:transfer}
-a positive answer would be the first superquadratic lower bound on the
-exact stabilizer rank of the magic state, with no logarithmic loss. By
-the product inequality of Theorem~\ref{thm:layerconst}, $c^{*}_3 > 0$
-implies $c^{*}_2 > 0$.
-
-The second is whether $c^{*}_2 > 0$, that is, whether $\chi(\dk{n}{2}) =
-\Omega(n^2)$. By the inequalities $c^{**}/4 \leq c^{*} \leq c^{**}/2$ of
-Section~\ref{sec:second} this is equivalent to $\gamma(m, m) =
-\Omega(m^2)$, the question whether two tensored $W$ states have
-quadratic rank, with the multiplicative side of
+$3$-uniform hypergraphs is bounded, by Corollary~\ref{cor:transfer} a
+positive answer would be the first superquadratic lower bound on the
+exact stabilizer rank of the magic state, with no logarithmic loss, and
+by the product inequality of Theorem~\ref{thm:layerconst} it would
+imply $c^{*}_2 > 0$. The second is whether $c^{*}_2 > 0$, that is,
+whether $\chi(\dk{n}{2}) = \Omega(n^2)$. By the inequalities $c^{**}/4
+\leq c^{*} \leq c^{**}/2$ of Section~\ref{sec:second} this is equivalent
+to $\gamma(m, m) = \Omega(m^2)$, the question whether two tensored $W$
+states have quadratic rank, with the multiplicative side of
 Equation~\eqref{eq:twosided-gamma} as the expected answer.
 
 \begin{conjecture}
@@ -1864,34 +1862,27 @@ Equation~\eqref{eq:gamma} is $1/4$.
 \end{conjecture}
 
 The conjecture holds at every cell with $ab \leq 20$
-(Proposition~\ref{prop:gamma-small} and Theorem~\ref{thm:wproduct}). The
+(Proposition~\ref{prop:gamma-small} and Theorem~\ref{thm:wproduct}), the
 first cells whose values can refute it are $(3,7)$, $(3,8)$, and
-$(4,6)$, at each of which the value $5$ would refute it. It would give
-$1/16 \leq c^{*} \leq 3/32$, so the rank of $\dk{n}{2}$ would be
-quadratic in $n$.
-
-One route to the conjecture is separability. For $c > 0$, call an
-optimal decomposition $\mathcal{D}$ of $\psi_{a,b}$ $c$-separable if
+$(4,6)$, at each of which the value $5$ would refute it, and it would
+give $1/16 \leq c^{*} \leq 3/32$, so that the rank of $\dk{n}{2}$ would
+be quadratic in $n$. One route to it is separability. For $c > 0$, call
+an optimal decomposition $\mathcal{D}$ of $\psi_{a,b}$ $c$-separable if
 some Pauli projector $\Pi = (\I \pm Q)/2$, with $Q$ a Hermitian Pauli
-operator acting as $X$ or $Y$ on at least two qubits of one side,
-satisfies, with $b'$ the number of qubits on the other side,
-\begin{equation}
-    \label{eq:separable}
-    \abs{\mathcal{D}} - \dim \Span\{\Pi s : s \in \mathcal{D}\}
-    \geq c\, b' .
-\end{equation}
-If for some $c > 0$
-and $a_0 \geq 1$ every optimal decomposition of $\psi_{a,b}$ with $a,
-b \geq a_0$ is $c$-separable, then
+operator acting as $X$ or $Y$ on at least two qubits of one side and
+$b'$ the number of qubits on the other side, satisfies
+$\abs{\mathcal{D}} - \dim \Span\{\Pi s : s \in \mathcal{D}\} \geq c\,
+b'$. If for some $c > 0$ and $a_0 \geq 1$ every optimal decomposition of
+$\psi_{a,b}$ with $a, b \geq a_0$ is $c$-separable, then
 \begin{equation}
     \label{eq:separable-bound}
     \gamma(a, b) \geq \frac{c}{2}\, ab - \frac{c a_0}{2}\, (a + b)
 \end{equation}
-for all $a, b \geq 1$. The reason is that a Pauli projector whose
-$X$-part has weight two on one side maps $\psi_{a,b}$ to a copy of
-$\psi_{a-2,b}$ or $\psi_{a,b-2}$ up to a stabilizer tensor factor, so
-a drop of $cb$ per two rows accumulates to $(c/2)\, ab$. Every optimal
-decomposition at $(4,4)$ is $1/2$-separable. \todo{Labib's input on the
+for all $a, b \geq 1$, because a Pauli projector whose $X$-part has
+weight two on one side maps $\psi_{a,b}$ to a copy of $\psi_{a-2,b}$ or
+$\psi_{a,b-2}$ up to a stabilizer tensor factor, so a drop of $cb$ per
+two rows accumulates to $(c/2)\, ab$. Every optimal decomposition at
+$(4,4)$ is $1/2$-separable. \todo{Labib's input on the
 two-copy $W$ question: whether the projection-separation induction has a
 product
 version in which a projection kills a term while deleting a bounded
