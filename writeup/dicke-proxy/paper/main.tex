@@ -849,7 +849,164 @@ proved in Appendix~\ref{app:lower}.
 
 This subsection proves the one layer constant known to be positive,
 $c^{*}_1 = 1/2$, that is, the exact rank of the $W$ states, together
-with the linear lower bound at every layer that follows from it.
+with the linear lower bound at every layer that follows from it. The
+proofs use the conventions of Appendix~\ref{app:conventions}: the
+function form of the Pauli action, Equation~\eqref{eq:pauli}, the
+projector $\Pi^{\epsilon}_{Q} = (\I + \epsilon Q)/2$ onto the
+$\epsilon$-eigenspace of a Hermitian Pauli operator $Q$, and
+Lemma~\ref{lem:projections}, by which neither a Pauli projector nor a
+coordinate restriction increases the stabilizer rank $\chi$.
+
+Write $g_n = \delta_{n,0} + \delta_{n,1} = \ind{\{x \in \F_2^n : \abs{x}
+\leq 1\}}$ for the indicator of the strings of weight at most one, so
+that $g_1 = \ket{0} + \ket{1}$, and put $\chi(g_0) = 1$ for the empty
+register. The lower bound is proved for $g_n$ rather than for
+$\delta_{n,1}$, because the induction creates a point mass at the
+origin and must run in a class containing one; the two are related by
+$\chi(\wst{n}) = \chi(g_{n-1})$. For the weighted form, for $m \geq 1$
+let $\mathcal{F}_m$ be the set of vectors $\zeta \ket{0^m} + \sum_{i
+\leq m} \alpha_i \ket{e_i}$ with $\zeta \in \complex$ and all $\alpha_i
+\neq 0$, where $e_i \in \F_2^m$ is the string with a single $1$ in
+position $i$, and let $\chi_{\mathcal{F}}(m) = \min_{\psi \in
+\mathcal{F}_m} \chi(\psi)$. Permuting the coordinates maps
+$\mathcal{F}_m$ to itself and preserves $\chi$, and restricting a vector
+of $\mathcal{F}_m$ to $\{x_m = 0\}$ gives a vector of
+$\mathcal{F}_{m-1}$.
+
+The lower bound rests on two lemmas. The first is target-independent.
+
+\begin{lemma}
+\label{lem:projsep}
+Let $\psi$ be a nonzero vector on $n$ qubits. Then either $\chi(\psi)
+\geq \abs{\supp \psi}$, the number of nonzero entries of $\psi$, or
+there are a Hermitian Pauli operator $Q$ whose $X$-part is nonzero and
+a sign $\epsilon \in \{\pm 1\}$ with $\chi(\Pi^\epsilon_Q \psi) \leq
+\chi(\psi) - 1$, where $\Pi^\epsilon_Q = (\I + \epsilon Q)/2$.
+\end{lemma}
+
+\begin{proof}
+Let $\psi = \sum_{j \leq r} c_j s_j$ with $r = \chi(\psi)$. If every
+$s_j$ is a computational basis vector then $r \geq \abs{\supp \psi}$.
+Otherwise some $s_j$ has a Lagrangian different from $\{(0, z)\}$; as
+both are $n$-dimensional, that Lagrangian contains a point $(a, b)$
+with $a \neq 0$, so $X^a Z^b s_j$ is $s_j$ up to a fourth root of
+unity, a Hermitian scalar multiple $Q$ of $X^a Z^b$ satisfies $Q s_j =
+\pm s_j$, and Lemma~\ref{lem:projections}, item 3, gives the sign.
+\end{proof}
+
+\begin{lemma}
+\label{lem:pairing}
+For every $n \geq 1$ the $W$ state $\wst{n} = \dk{n}{1}$ and the vector
+$g_n = \delta_{n,0} + \delta_{n,1}$, the indicator of the strings of
+weight at most one, satisfy $\chi(\wst{n}) \leq \ceil{n/2}$ and
+$\chi(g_n) \leq \floor{n/2} + 1$.
+\end{lemma}
+
+\begin{proof}
+Any two points $p \neq q$ of $\F_2^n$ form an affine line $\{p, q\} = p
++ \langle p + q \rangle$, so $\ind{\{p, q\}}$ has affine support and
+constant phase and is a stabilizer state; so is a single point mass.
+Pairing off the $n$ points of $\Lam{n}{1}$ gives
+\begin{equation*}
+    \delta_{n,1} = \sum_{k \leq \floor{n/2}} \ind{\{e_{2k-1}, e_{2k}\}}
+    + [2 \nmid n]\, \ket{e_n},
+\end{equation*}
+a sum of $\ceil{n/2}$ stabilizer states with disjoint supports, written
+out qubit by qubit as Equation~\eqref{eq:W} of Appendix~\ref{app:exact}.
+The support of $g_n$ has $n + 1$ points, and any pairing of them gives
+$\ceil{(n + 1)/2} = \floor{n/2} + 1$ terms.
+\end{proof}
+
+\begin{lemma}
+\label{lem:oddhyper}
+For every $n \geq 1$ and $\zeta \in \complex$, with $\delta_{n,1} =
+\sum_{i \leq n} \ket{e_i}$ the unnormalized $W$ state $\wst{n}$ and
+$g_{n-1} = \delta_{n-1,0} + \delta_{n-1,1}$, $\chi(\delta_{n,1} + \zeta
+\ket{0^n}) \geq \chi(g_{n-1})$, with equality for $\zeta = 0$:
+$\chi(\wst{n}) = \chi(g_{n-1})$.
+\end{lemma}
+
+\begin{proof}
+The odd parity class $E_{n,1}$, the set of strings of odd weight,
+contains $\Lam{n}{1}$ and not $0^n$, and restriction to $E_{n,1}$ is the
+Pauli projector $\Pi^{-}_{Z^{\otimes n}}$. The CNOT circuit $U \colon x
+\mapsto (x_1, \dots, x_{n-1}, x_n + \sum_{i < n} x_i)$ is a Clifford
+unitary that maps $E_{n,1}$ onto $\{x_n = 1\}$ and $\Lam{n}{1}$ onto
+$(\Lam{n-1}{1} \times \{1\}) \cup \{(0^{n-1}, 1)\}$, so
+\begin{equation*}
+    U \Pi^{-}_{Z^{\otimes n}} (\delta_{n,1} + \zeta \ket{0^n}) = U
+    \delta_{n,1} = g_{n-1} \otimes \ket{1}.
+\end{equation*}
+By Lemma~\ref{lem:projections} and the invariance of $\chi$ under
+tensoring with a stabilizer state (Appendix~\ref{app:conventions}),
+\begin{equation*}
+    \chi(\delta_{n,1} + \zeta \ket{0^n}) \geq \chi(g_{n-1} \otimes
+    \ket{1}) = \chi(g_{n-1}),
+\end{equation*}
+and $\delta_{n,1} = U^{-1}(g_{n-1} \otimes \ket{1})$ gives equality for
+$\zeta = 0$.
+\end{proof}
+
+\begin{lemma}
+\label{lem:xsparse}
+Let $n \geq 2$, let $Q$ be a Hermitian Pauli operator with $X$-part $a
+\neq 0$, let $\epsilon \in \{\pm 1\}$, and let $g_n = \delta_{n,0} +
+\delta_{n,1}$ be the indicator of the strings of weight at most one.
+Then $\chi(\Pi^\epsilon_Q g_n) \geq \chi(g_{n-2})$, where
+$\Pi^\epsilon_Q = (\I + \epsilon Q)/2$. More precisely, if $a_n = 1$
+and $a = (\bar a, 1)$ with $\bar a \in \F_2^{n-1}$, then the
+restriction of $\Pi^\epsilon_Q g_n$ to $\{x_n = 0\}$ is
+\begin{equation}
+    \label{eq:xsparse}
+    \frac{1}{2} \bigl( g_{n-1} + \epsilon \theta\, \ket{\bar a} \bigr)
+\end{equation}
+for a fourth root of unity $\theta$, and a further coordinate
+restriction, or the restriction of Lemma~\ref{lem:oddhyper}, maps this
+vector to $\frac{1}{2} g_{n-2}$, in the branch $\bar a = 0$ up to the
+CNOT circuit of Lemma~\ref{lem:oddhyper} and a tensor factor $\ket{1}$.
+\end{lemma}
+
+\begin{proof}
+Since $g_n$ is invariant under permutations of the coordinates and
+permutations conjugate $Q$ to a Pauli operator with the same $X$-weight,
+we may assume $a_n = 1$. Write $Q = \lambda X^a Z^z$ with $\lambda \in
+\{\pm 1, \pm i\}$ and $z \in \F_2^n$. By the function form of the Pauli
+action, Equation~\eqref{eq:pauli},
+\begin{equation*}
+    (Q g_n)(x) = \theta(x)\, g_n(x + a),
+    \qquad
+    \theta(x) = \lambda (-1)^{\ip{z}{x + a}},
+\end{equation*}
+a fourth root of unity depending on $x$ only through the character
+$(-1)^{\ip{z}{x}}$. For $x = (y, 0)$ with $y \in \F_2^{n-1}$ this is
+$\theta(y, 0)\, g_n(y + \bar a, 1)$; the only point of $\supp g_n$ with
+last coordinate $1$ is $e_n$, so $g_n(y + \bar a, 1) = [y = \bar a]$,
+and $(Q g_n)(y, 0) = \theta\, [y = \bar a]$ with $\theta = \theta(\bar
+a, 0)$ a fixed fourth root of unity. Together with $g_n(y, 0) =
+g_{n-1}(y)$ this gives Equation~\eqref{eq:xsparse}.
+
+The second restriction depends on $\bar a$.
+\begin{enumerate}
+\item If $\bar a = 0$, the vector is
+    \begin{equation*}
+        \frac{1}{2} \bigl( (1 + \epsilon\theta) \ket{0^{n-1}} +
+        \delta_{n-1,1} \bigr),
+    \end{equation*}
+    and Lemma~\ref{lem:oddhyper} gives $\chi \geq \chi(g_{n-2})$.
+\item If $\bar a = e_k$, restricting to $x_k = 0$ removes $e_k$,
+    whatever its coefficient, which may have canceled, and leaves
+    $\frac{1}{2} g_{n-2}$.
+\item If $\abs{\bar a} \geq 2$, pick $p$ with $\bar a_p = 1$;
+    restricting to $x_p = 0$ removes $e_p$ and $\bar a$ and leaves
+    $\frac{1}{2} g_{n-2}$.
+\end{enumerate}
+By Lemma~\ref{lem:projections} none of these steps increases $\chi$.
+\end{proof}
+
+The parameter $\zeta$ of Lemma~\ref{lem:oddhyper} is there because the
+point mass created at the origin by the induction, the branch $\bar a =
+0$ of Lemma~\ref{lem:xsparse}, has coefficient $1 + \epsilon\theta$,
+which may vanish.
 
 \begin{theorem}
 \label{thm:W}
@@ -866,6 +1023,65 @@ with $e_i \in \F_2^m$ the string with a single $1$ in position $i$,
 \end{equation}
 \end{theorem}
 
+\begin{proof}
+Apply Lemma~\ref{lem:projsep} to $g_n$ with $n \geq 2$: its support has
+$n + 1$ points, and in the second branch there is a Hermitian Pauli
+operator $Q$ with nonzero $X$-part and a sign $\epsilon$ with
+$\chi(\Pi^\epsilon_Q g_n) \leq \chi(g_n) - 1$, so Lemma~\ref{lem:xsparse}
+gives $\chi(g_n) \geq 1 + \chi(g_{n-2})$. The term removed, and with it
+$Q$ and $\epsilon$, is dictated by the decomposition, which is why
+Lemma~\ref{lem:xsparse} is needed uniformly over every $Q$ with nonzero
+$X$-part and both signs. Hence
+\begin{equation*}
+    \chi(g_n) \geq \min\bigl( n + 1,\ \chi(g_{n-2}) + 1 \bigr)
+\end{equation*}
+for $n \geq 2$. With $\chi(g_0) = \chi(g_1) = 1$, induction gives
+\begin{equation*}
+    \chi(g_n) \geq \min(n + 1, \floor{n/2} + 1) = \floor{n/2} + 1.
+\end{equation*}
+
+Lemma~\ref{lem:pairing} gives the matching upper bound, and
+Lemma~\ref{lem:oddhyper} gives $\chi(\wst{n}) = \chi(g_{n-1}) =
+\ceil{n/2}$. Then $\chi(\wst{n})/n \to 1/2$ and $\ceil{v/2}/v = 1/2$ at
+every even $v$, which with Theorem~\ref{thm:layerconst} is $c^{*}_1 =
+1/2$ with the infimum attained at even $v$.
+
+For the weighted form, the upper bound $\chi_{\mathcal{F}}(m) \leq
+\ceil{m/2}$ is $\wst{m} \in \mathcal{F}_m$. For the lower bound, let
+$\psi \in \mathcal{F}_m$ and repeat the proof of
+Lemma~\ref{lem:xsparse}: for $Q$ with $X$-part $a \neq 0$ we may assume
+$a_m = 1$ and $a = (\bar a, 1)$, and with $\psi' = \zeta \ket{0^{m-1}}
++ \sum_{i < m} \alpha_i \ket{e_i} \in \mathcal{F}_{m-1}$ the
+restriction of $\Pi^\epsilon_Q \psi$ to $\{x_m = 0\}$ is
+\begin{equation*}
+    \frac{1}{2} \bigl( \psi' + \epsilon \theta \alpha_m \ket{\bar
+    a} \bigr).
+\end{equation*}
+\begin{enumerate}
+\item If $\bar a = 0$ the vector lies in $\mathcal{F}_{m-1}$, with a
+    new $\zeta$, and restricting it to $x_{m-1} = 0$ lands in
+    $\mathcal{F}_{m-2}$.
+\item If $\bar a = e_k$, restrict to $x_k = 0$ (the coefficient of
+    $e_k$ may have canceled, which is why it is not kept) to land in
+    $\mathcal{F}_{m-2}$.
+\item If $\abs{\bar a} \geq 2$, restrict to $x_p = 0$ for some $p$ with
+    $\bar a_p = 1$ to land in $\mathcal{F}_{m-2}$.
+\end{enumerate}
+None of these restrictions increases $\chi$, so in all cases
+$\chi(\Pi^\epsilon_Q \psi) \geq \chi_{\mathcal{F}}(m - 2)$.
+
+The support of $\psi$ has at least $m$ points, so
+Lemma~\ref{lem:projsep} gives
+\begin{equation*}
+    \chi_{\mathcal{F}}(m) \geq \min\bigl(m, \chi_{\mathcal{F}}(m - 2) +
+    1\bigr)
+\end{equation*}
+for $m \geq 3$; with $\chi_{\mathcal{F}}(1) = \chi_{\mathcal{F}}(2) =
+1$, attained by $\wst{1}$ and $\wst{2}$, this yields
+$\chi_{\mathcal{F}}(m) \geq \ceil{m/2}$, which is
+Equation~\eqref{eq:W-weighted}.
+\end{proof}
+
 \begin{corollary}
 \label{thm:linear}
 For every $n \geq k \geq 1$ the Dicke state $\dk{n}{k}$, the normalized
@@ -878,16 +1094,27 @@ The same bound holds for $\sum_{\abs{x} = k} \alpha_x \ket{x}$ with all
 $\alpha_x$ nonzero.
 \end{corollary}
 
+\begin{proof}[Proof of Corollary~\ref{thm:linear}]
+Fix a set $S \subseteq \{1, \dots, n\}$ of size $k - 1$ and restrict the
+coordinates $x_p$ with $p \in S$ to $1$; by Lemma~\ref{lem:projections},
+this does not increase $\chi$. The strings of weight $k$ that survive
+are exactly the indicators of $S \cup \{p\}$ with $p \notin S$, so the
+restricted vector is the $W$ state $\wst{n-k+1}$ on the remaining $n -
+k + 1$ qubits, or a weighted $W$ state with $n - k + 1$ nonzero
+coefficients in the weighted case. Theorem~\ref{thm:W} gives the bound.
+\end{proof}
+
 For $k \geq 3$ no linear lower bound precedes Equation~\eqref{eq:linear}
 in the work surveyed in Section~\ref{sec:intro}; the bound gives the
 exact value at every cell of Table~\ref{tab:values} that is not decided
 by the exclusion computation at $\dk{7}{2}$ of Section~\ref{sec:exact}.
 
-Theorem~\ref{thm:W} and Corollary~\ref{thm:linear} are proved in
-Appendix~\ref{app:lower}. The case $k = 1$ of the additive bound for
-products of $W$ states in Section~\ref{sec:second} gives a second proof
-of the lower bound $\chi(\wst{n}) \geq \ceil{n/2}$ through a symmetry
-lemma, so the paper carries both the projection-separation proof and the
+Theorem~\ref{thm:W} and Corollary~\ref{thm:linear} are machine-checked,
+including the weighted form (Appendix~\ref{app:conventions}). The case
+$k = 1$ of the additive bound for products of $W$ states in
+Section~\ref{sec:second} gives a second proof of the lower bound
+$\chi(\wst{n}) \geq \ceil{n/2}$ through a symmetry lemma, so the paper
+carries both the projection-separation proof above and the
 symmetry-lemma proof of that bound.
 
 \subsection{The second layer and two copies of the
@@ -2939,227 +3166,6 @@ product inequality,
     \qquad
     c^{*}_6 \leq (c^{*}_2)^3.
 \end{equation*}
-\end{proof}
-
-\subsection{Projection separation}
-
-The lower bound of Theorem~\ref{thm:W} rests on two lemmas. The first
-is target-independent.
-
-\begin{lemma}
-\label{lem:projsep}
-Let $\psi$ be a nonzero vector on $n$ qubits. Then either $\chi(\psi)
-\geq \abs{\supp \psi}$, the number of nonzero entries of $\psi$, or
-there are a Hermitian Pauli operator $Q$ whose $X$-part is nonzero and
-a sign $\epsilon \in \{\pm 1\}$ with $\chi(\Pi^\epsilon_Q \psi) \leq
-\chi(\psi) - 1$, where $\Pi^\epsilon_Q = (\I + \epsilon Q)/2$.
-\end{lemma}
-
-\begin{proof}
-Let $\psi = \sum_{j \leq r} c_j s_j$ with $r = \chi(\psi)$. If every
-$s_j$ is a computational basis vector then $r \geq \abs{\supp \psi}$.
-Otherwise some $s_j$ has a Lagrangian different from $\{(0, z)\}$; as
-both are $n$-dimensional, that Lagrangian contains a point $(a, b)$
-with $a \neq 0$, so $X^a Z^b s_j$ is $s_j$ up to a fourth root of
-unity, a Hermitian scalar multiple $Q$ of $X^a Z^b$ satisfies $Q s_j =
-\pm s_j$, and Lemma~\ref{lem:projections}, item 3, gives the sign.
-\end{proof}
-
-\subsection{The \texorpdfstring{$W$}{W} theorem}
-
-Write $g_n = \delta_{n,0} + \delta_{n,1} = \ind{\{x \in \F_2^n : \abs{x}
-\leq 1\}}$, so that $g_1 = \ket{0} + \ket{1}$, and put $\chi(g_0) = 1$
-for the empty register. The lower bound is proved for $g_n$ rather than
-for $\delta_{n,1}$, because the induction creates a point mass at the
-origin and must run in a class containing one; the two are related by
-$\chi(\wst{n}) = \chi(g_{n-1})$.
-
-\begin{lemma}
-\label{lem:pairing}
-For every $n \geq 1$ the $W$ state $\wst{n} = \dk{n}{1}$ and the vector
-$g_n = \delta_{n,0} + \delta_{n,1}$, the indicator of the strings of
-weight at most one, satisfy $\chi(\wst{n}) \leq \ceil{n/2}$ and
-$\chi(g_n) \leq \floor{n/2} + 1$.
-\end{lemma}
-
-\begin{proof}
-Any two points $p \neq q$ of $\F_2^n$ form an affine line $\{p, q\} = p
-+ \langle p + q \rangle$, so $\ind{\{p, q\}}$ has affine support and
-constant phase and is a stabilizer state; so is a single point mass.
-Pairing off the $n$ points of $\Lam{n}{1}$ gives
-\begin{equation*}
-    \delta_{n,1} = \sum_{k \leq \floor{n/2}} \ind{\{e_{2k-1}, e_{2k}\}}
-    + [2 \nmid n]\, \ket{e_n},
-\end{equation*}
-a sum of $\ceil{n/2}$ stabilizer states with disjoint supports, which is
-Equation~\eqref{eq:W}. The support of $g_n$ has $n + 1$ points, and any
-pairing of them gives $\ceil{(n + 1)/2} = \floor{n/2} + 1$ terms.
-\end{proof}
-
-\begin{lemma}
-\label{lem:oddhyper}
-For every $n \geq 1$ and $\zeta \in \complex$, with $\delta_{n,1} =
-\sum_{i \leq n} \ket{e_i}$ the unnormalized $W$ state $\wst{n}$ and
-$g_{n-1} = \delta_{n-1,0} + \delta_{n-1,1}$, $\chi(\delta_{n,1} + \zeta
-\ket{0^n}) \geq \chi(g_{n-1})$, with equality for $\zeta = 0$:
-$\chi(\wst{n}) = \chi(g_{n-1})$.
-\end{lemma}
-
-\begin{proof}
-The odd parity class $E_{n,1}$ contains $\Lam{n}{1}$ and not $0^n$,
-and restriction to $E_{n,1}$ is the Pauli projector
-$\Pi^{-}_{Z^{\otimes n}}$. The CNOT circuit $U \colon x \mapsto (x_1,
-\dots, x_{n-1}, x_n + \sum_{i < n} x_i)$ is a Clifford unitary that maps
-$E_{n,1}$ onto $\{x_n = 1\}$ and $\Lam{n}{1}$ onto
-$(\Lam{n-1}{1} \times \{1\}) \cup \{(0^{n-1}, 1)\}$, so
-\begin{equation*}
-    U \Pi^{-}_{Z^{\otimes n}} (\delta_{n,1} + \zeta \ket{0^n}) = U
-    \delta_{n,1} = g_{n-1} \otimes \ket{1}.
-\end{equation*}
-By Lemma~\ref{lem:projections} and the invariance of $\chi$ under
-tensoring with a stabilizer state (Appendix~\ref{app:conventions}),
-\begin{equation*}
-    \chi(\delta_{n,1} + \zeta \ket{0^n}) \geq \chi(g_{n-1} \otimes
-    \ket{1}) = \chi(g_{n-1}),
-\end{equation*}
-and $\delta_{n,1} = U^{-1}(g_{n-1} \otimes \ket{1})$ gives equality for
-$\zeta = 0$.
-\end{proof}
-
-\begin{lemma}
-\label{lem:xsparse}
-Let $n \geq 2$, let $Q$ be a Hermitian Pauli operator with $X$-part $a
-\neq 0$, let $\epsilon \in \{\pm 1\}$, and let $g_n = \delta_{n,0} +
-\delta_{n,1}$ be the indicator of the strings of weight at most one.
-Then $\chi(\Pi^\epsilon_Q g_n) \geq \chi(g_{n-2})$, where
-$\Pi^\epsilon_Q = (\I + \epsilon Q)/2$. More precisely, if $a_n = 1$
-and $a = (\bar a,
-1)$ with $\bar a \in \F_2^{n-1}$, then the restriction of
-$\Pi^\epsilon_Q g_n$ to $\{x_n = 0\}$ is
-\begin{equation}
-    \label{eq:xsparse}
-    \frac{1}{2} \bigl( g_{n-1} + \epsilon \theta\, \ket{\bar a} \bigr)
-\end{equation}
-for a fourth root of unity $\theta$, and a further coordinate
-restriction, or the restriction of Lemma~\ref{lem:oddhyper}, maps this
-vector to $\frac{1}{2} g_{n-2}$, in the branch $\bar a = 0$ up to the
-CNOT circuit of Lemma~\ref{lem:oddhyper} and a tensor factor $\ket{1}$.
-\end{lemma}
-
-\begin{proof}
-Since $g_n$ is invariant under permutations of the coordinates and
-permutations conjugate $Q$ to a Pauli operator with the same $X$-weight,
-we may assume $a_n = 1$. Write $Q = \lambda X^a Z^z$ with $\lambda \in
-\{\pm 1, \pm i\}$ and $z \in \F_2^n$. By the function form of the Pauli
-action, Equation~\eqref{eq:pauli},
-\begin{equation*}
-    (Q g_n)(x) = \theta(x)\, g_n(x + a),
-    \qquad
-    \theta(x) = \lambda (-1)^{\ip{z}{x + a}},
-\end{equation*}
-a fourth root of unity depending on $x$ only through the character
-$(-1)^{\ip{z}{x}}$. For $x = (y, 0)$ with $y \in \F_2^{n-1}$ this is
-$\theta(y, 0)\, g_n(y + \bar a, 1)$; the only point of $\supp g_n$ with
-last coordinate $1$ is $e_n$, so $g_n(y + \bar a, 1) = [y = \bar a]$,
-and $(Q g_n)(y, 0) = \theta\, [y = \bar a]$ with $\theta = \theta(\bar
-a, 0)$ a fixed fourth root of unity. Together with $g_n(y, 0) =
-g_{n-1}(y)$ this gives Equation~\eqref{eq:xsparse}.
-
-The second restriction depends on $\bar a$.
-\begin{enumerate}
-\item If $\bar a = 0$, the vector is
-    \begin{equation*}
-        \frac{1}{2} \bigl( (1 + \epsilon\theta) \ket{0^{n-1}} +
-        \delta_{n-1,1} \bigr),
-    \end{equation*}
-    and Lemma~\ref{lem:oddhyper} gives $\chi \geq \chi(g_{n-2})$.
-\item If $\bar a = e_k$, restricting to $x_k = 0$ removes $e_k$,
-    whatever its coefficient, which may have canceled, and leaves
-    $\frac{1}{2} g_{n-2}$.
-\item If $\abs{\bar a} \geq 2$, pick $p$ with $\bar a_p = 1$;
-    restricting to $x_p = 0$ removes $e_p$ and $\bar a$ and leaves
-    $\frac{1}{2} g_{n-2}$.
-\end{enumerate}
-By Lemma~\ref{lem:projections} none of these steps increases $\chi$.
-\end{proof}
-
-The parameter $\zeta$ of Lemma~\ref{lem:oddhyper} is there because the
-point mass created at the origin by the induction, the branch $\bar a =
-0$ of Lemma~\ref{lem:xsparse}, has coefficient $1 + \epsilon\theta$,
-which may vanish.
-
-\begin{proof}[Proof of Theorem~\ref{thm:W}]
-Apply Lemma~\ref{lem:projsep} to $g_n$ with $n \geq 2$: its support has
-$n + 1$ points, and in the second branch there is a Hermitian Pauli
-operator $Q$ with nonzero $X$-part and a sign $\epsilon$ with
-$\chi(\Pi^\epsilon_Q g_n) \leq \chi(g_n) - 1$, so Lemma~\ref{lem:xsparse}
-gives $\chi(g_n) \geq 1 + \chi(g_{n-2})$. The term removed, and with it
-$Q$ and $\epsilon$, is dictated by the decomposition, which is why
-Lemma~\ref{lem:xsparse} is needed uniformly over every $Q$ with nonzero
-$X$-part and both signs. Hence
-\begin{equation}
-    \chi(g_n) \geq \min\bigl( n + 1,\ \chi(g_{n-2}) + 1 \bigr)
-\end{equation}
-for $n \geq 2$. With $\chi(g_0) = \chi(g_1) = 1$, induction gives
-\begin{equation*}
-    \chi(g_n) \geq \min(n + 1, \floor{n/2} + 1) = \floor{n/2} + 1.
-\end{equation*}
-
-Lemma~\ref{lem:pairing} gives the matching upper bound, and
-Lemma~\ref{lem:oddhyper} gives $\chi(\wst{n}) = \chi(g_{n-1}) =
-\ceil{n/2}$. Then $\chi(\wst{n})/n \to 1/2$ and $\ceil{v/2}/v = 1/2$ at
-every even $v$, which with Theorem~\ref{thm:layerconst} is $c^{*}_1 =
-1/2$ with the infimum attained at even $v$.
-
-For the weighted form, for $m \geq 1$ let $\mathcal{F}_m$ be the set of
-vectors $\zeta \ket{0^m} + \sum_{i \leq m} \alpha_i \ket{e_i}$ with
-$\zeta \in \complex$ and all $\alpha_i \neq 0$, and let
-$\chi_{\mathcal{F}}(m) = \min_{\psi \in \mathcal{F}_m} \chi(\psi)$. The
-upper bound $\chi_{\mathcal{F}}(m) \leq \ceil{m/2}$ is $\wst{m} \in
-\mathcal{F}_m$.
-
-For the lower bound, let $\psi \in \mathcal{F}_m$ and repeat the proof
-of Lemma~\ref{lem:xsparse}: permuting coordinates maps $\mathcal{F}_m$
-to itself and preserves $\chi$, so for $Q$ with $X$-part $a \neq 0$ we
-may assume $a_m = 1$ and $a = (\bar a, 1)$; with $\psi' = \zeta
-\ket{0^{m-1}} + \sum_{i < m} \alpha_i \ket{e_i} \in \mathcal{F}_{m-1}$,
-the restriction of $\Pi^\epsilon_Q \psi$ to $\{x_m = 0\}$ is then
-\begin{equation*}
-    \frac{1}{2} \bigl( \psi' + \epsilon \theta \alpha_m \ket{\bar
-    a} \bigr).
-\end{equation*}
-If $\bar a = 0$ the vector lies in $\mathcal{F}_{m-1}$, with a new
-$\zeta$. If $\bar a = e_k$, restrict to $x_k = 0$ (the coefficient of
-$e_k$ may have canceled, which is why it is not kept) to land in
-$\mathcal{F}_{m-2}$. If $\abs{\bar a} \geq 2$, restrict to $x_p = 0$ for
-some $p$ with $\bar a_p = 1$ to land in $\mathcal{F}_{m-2}$. Since
-$\mathcal{F}_{m-1}$ restricts to $\mathcal{F}_{m-2}$ under $x_{m-1} =
-0$, in all cases $\chi(\Pi^\epsilon_Q \psi) \geq \chi_{\mathcal{F}}(m -
-2)$.
-
-The support of $\psi$ has at least $m$ points, so
-Lemma~\ref{lem:projsep} gives
-\begin{equation*}
-    \chi_{\mathcal{F}}(m) \geq \min\bigl(m, \chi_{\mathcal{F}}(m - 2) +
-    1\bigr)
-\end{equation*}
-for $m \geq 3$; with $\chi_{\mathcal{F}}(1) = \chi_{\mathcal{F}}(2) =
-1$, attained by $\wst{1}$ and $\wst{2}$, this yields
-$\chi_{\mathcal{F}}(m) \geq \ceil{m/2}$, which is
-Equation~\eqref{eq:W-weighted}.
-\end{proof}
-
-Theorem~\ref{thm:W} and Corollary~\ref{thm:linear} are machine-checked,
-including the weighted form (Appendix~\ref{app:conventions}).
-
-\begin{proof}[Proof of Corollary~\ref{thm:linear}]
-Fix a set $S \subseteq \{1, \dots, n\}$ of size $k - 1$ and restrict the
-coordinates $x_p$ with $p \in S$ to $1$; by Lemma~\ref{lem:projections},
-this does not increase $\chi$. The strings of weight $k$ that survive
-are exactly the indicators of $S \cup \{p\}$ with $p \notin S$, so the
-restricted vector is the $W$ state $\wst{n-k+1}$ on the remaining $n -
-k + 1$ qubits, or a weighted $W$ state with $n - k + 1$ nonzero
-coefficients in the weighted case. Theorem~\ref{thm:W} gives the bound.
 \end{proof}
 
 \section{Proofs for Section~\ref{sec:exact}: exact values}
