@@ -222,8 +222,10 @@ webb2016clifford, zhu2017multiqubit}, and $S(m) = O(2^{m/2})$
 to~\cite{qassim2021improved, lovitz2022new}. The exponent $\log_2(3)/4$
 for the magic state is proved in~\cite{qassim2021improved} from a
 decomposition of a six-copy cat state into three stabilizer states that
-is specific to the states $T$ and $F$. For an arbitrary single-qubit
-state the same paper bounds the rank of $m$ copies by $O((m + 1)
+is specific to the states $T$ and $F$; a closed-form decomposition of
+four copies of $T$ with the same exponent, by a direct algebraic
+identity, is given in~\cite{labib2026stabilizer}. For an arbitrary
+single-qubit state the same paper bounds the rank of $m$ copies by $O((m + 1)
 2^{m/2})$, exponent $1/2$, through the spanning lemma
 of~\cite{watrous2018theory}, which was the state-independent bound
 before this work. The lifting theorem of Section~\ref{sec:spanning}
@@ -398,7 +400,9 @@ permutation-symmetric family. Items (d) and (e), with
 Theorem~\ref{thm:universal}, say that all non-stabilizer states on
 boundedly many qubits share the exponent of $T$ up to explicit constant
 factors. This includes states whose amplitudes lie outside the ring of
-Clifford$+T$ amplitudes, for which no gadget argument applies.
+Clifford$+T$ amplitudes, for which no gadget argument applies. The
+statement is about exponents: at small tensor powers, distinct Clifford
+orbits of magic states have different ranks~\cite{labib2026stabilizer}.
 
 The upper bound of Theorem~\ref{thm:universal} expands $\psi^{\otimes
 m}$ in the generalized Dicke basis of the symmetric subspace of $m$
@@ -435,7 +439,8 @@ bounds in print for other states are $\Omega(m)$ for the single-qubit
 state with Bloch vector $(1, 1, 1)/\sqrt{3}$~\cite{peleg2022lower} and
 $\Omega(m/\log m)$ for every non-stabilizer single-qubit
 state~\cite{lovitz2022new}, both by subset-sum arguments on the
-amplitudes.
+amplitudes, and $\Omega(m/\log m)$ for the qutrit Hadamard-eigenstate
+and Norrell orbits~\cite{labib2026stabilizer}.
 
 The closest statement in print to the equivalence is the remark
 in~\cite{kalra2025barnes} that lower bounds on the approximate
@@ -699,8 +704,9 @@ improve the record upper bound for the magic state.
 The exponent $\log_2(3)/4$ is the one proved
 in~\cite{qassim2021improved} for the magic state $T$ and the face state
 $F$, by a decomposition of a six-copy cat state into three stabilizer
-states that uses $\omega^8 = 1$. For an arbitrary single-qubit state the
-argument there gives $O((m + 1) 2^{m/2})$, exponent $1/2$, through the
+states that uses $\omega^8 = 1$, and a four-copy decomposition of $T$
+with the same exponent is given in~\cite{labib2026stabilizer}. For an
+arbitrary single-qubit state the argument there gives $O((m + 1) 2^{m/2})$, exponent $1/2$, through the
 spanning lemma of~\cite{watrous2018theory}.
 
 The three species of stabilizer state in that decomposition are the
@@ -1300,7 +1306,8 @@ stabilizer rank, Dicke states and the symmetric subspace, the spanning
 number, projection monotonicity, and the exponents $c_T$ and $\csym$.
 
 Statements marked machine-checked are theorems verified by a proof
-assistant (Lean 4 with Mathlib) against the canonical-form definition of
+assistant (Lean 4 with Mathlib), in the library
+of~\cite{labib2026stabilizer}, against the canonical-form definition of
 a stabilizer state below; exact computations are finite enumerations in
 integer arithmetic with a stored record. The machine-checked statements
 are the following.
