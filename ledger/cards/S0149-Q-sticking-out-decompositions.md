@@ -3,13 +3,13 @@ id: S0149
 aliases: [S0149]
 kind: question
 title: do rank-attaining decompositions of a vector supported on a flat ever use pieces not contained in the flat?
-status: claimed
+status: refuted
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0140, S0142, S0204]
-related: [S0055, S0057]
-proofs: []
+related: [S0055, S0057, S0401]
+proofs: [attacks/round26-towers/03-invariant-subwebs.md]
 referees: []
 superseded_by:
 tags: [exact, exchange, open, ground-truth]
@@ -28,7 +28,10 @@ Question 2.14 of route 03. By [[S0142]](c) ([[S0204]]) the restrictions of the p
 
 `attacks/round25-exchange/03-compression.md` §2.4, Question 2.14.
 
+Answered 2026-10-05 (round 26 route 03, `attacks/round26-towers/03-invariant-subwebs.md` Cor 1.3): **no such $f$ exists** ([[S0401]]). If $f\ne0$ is supported in a flat $F$, then $Z^bf=\pm f$ for every hyperplane $\{b\cdot x=c\}\supseteq F$, and Pauli symmetries pass to every piece of every rank-attaining decomposition with the same sign ([[S0400]], from [[S0316]]); so every piece lies in $F$. Integrality is not needed. Status `refuted` records that the existence asked for never occurs.
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 03.
 - 2026-10-05 claimed by round 26 route 03 (`attacks/round26-towers/00-brief.md`).
+- 2026-10-05 answered (no) by S0401, round 26 route 03; status set to refuted.

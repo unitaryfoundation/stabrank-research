@@ -3,14 +3,14 @@ id: S0142
 aliases: [S0142]
 kind: lemma
 title: exchange principle in rank form: a sub-web is at most the dimension of any stabilizer-spanned space containing its sum
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0140, S0141, S0203, S0204]
 related: [S0101, S0057]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: []
+referees: [attacks/round26-towers/05-referee-r25-03.md]
 superseded_by:
 tags: [exact, 2-adic, exchange]
 statement_sha: e6754ebdfa33e37b
@@ -28,6 +28,9 @@ Lemma 1.3 of route 03: every known exchange mechanism (lattice re-basing inside 
 
 `attacks/round25-exchange/03-compression.md` §1, Lemma 1.3.
 
+Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §6: Correct; item (d) is a citation of S0203 (route 06, unrefereed at the time).
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 03.
+- 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).

@@ -1,0 +1,33 @@
+---
+id: S0426
+aliases: [S0426]
+kind: conjecture
+title: Conj - sharp logarithmic law A(M) <= 2 log2 M for every M >= 2
+status: stated
+priority: high
+date: 2026-10-05
+round: attacks/round26-towers
+uses: [S0100, S0106]
+related: [S0132, S0131, S0384, S0381, S0382, S0421, S0424, S0425, S0125]
+proofs: []
+referees: []
+superseded_by:
+tags: [exact, 2-adic, exchange, lattice, open, log-law]
+statement_sha: ad57238e88ff4e54
+---
+
+## Statement
+
+For every $M\ge2$ and every stabilizer-spanned $V$ with $\dim V=M$: $a_{\max}(V)\le2\log_2M$. Equivalently $A(M)\le2\log_2M$ ([[S0106]]), with equality at every power of $2$.
+
+## Description
+
+The sharp form of [[S0132]] and the right replacement for the refuted second clause of [[S0187]] ([[S0421]]). By [[S0381]]/[[S0384]] it is equivalent to the exchange-stable tower law and implies the log exchange law [[S0157]] (hence $\Omega((n/\log n)^5)$ via [[S0382]]), so it is at least as hard as those. Evidence: exact at $M=2,3$ ($A=2$, [[S0183]], [[S0421]]); equality at $M=2^m$ by the sieve tower [[S0125]]; true for every single-flat span with $M\le4$ and real single-flat spans with $M=5$ ([[S0425]]); true for all full-image character families up to rounding ([[S0424]]: $2\lceil\log_2M\rceil$); randomized exact searches over spans with $n\le7$, $M\le8$ (route 04 of round 26, section 4) never exceeded it. The only known mechanism with linear depth (halving chains, [[S0055]]) is killed by its own extra rays (round 25 route 02 Prop 4.5). Danger zone: thin realised phase patterns, which pass the matrix ceiling already at $M=6$ (route file Computation 3.1) but collapse in the only realisations found.
+
+## Evidence
+
+`attacks/round26-towers/04-exchange-depth-growth.md` sections 1 to 4.
+
+## History
+
+- 2026-10-05 created in round 26 by agent 04 (route 04).

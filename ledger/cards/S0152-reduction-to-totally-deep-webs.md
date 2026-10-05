@@ -3,14 +3,14 @@ id: S0152
 aliases: [S0152]
 kind: theorem
 title: reduction to totally deep webs: every e_min(t) is the depth of a totally deep exchange-stable web of a modified target
-status: proved
+status: refereed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100, S0101, S0141, S0150, S0151]
 related: [S0107, S0057, S0112]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: []
+referees: [attacks/round26-towers/05-referee-r25-03.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, reduction]
 statement_sha: a4877852fb11a677
@@ -28,6 +28,9 @@ Thm 3.3 of route 03: take an exchange-stable decomposition of $t$ ([[S0151]]), l
 
 `attacks/round25-exchange/03-compression.md` §3.1, Thm 3.3.
 
+Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §2: Correct. Note: $t^\ast$ is $R$-integral (odd denominators possible); multiplying by an odd unit makes it $\mathbb Z[i]$-integral without changing rank-attainment, exchange-stability or valuations. Referee note (§13): by route 02's S0381, (E$^\ast_f$) for nondecreasing $f\ge0$ is equivalent to $A(M)\le f(M)$; the class of totally deep exchange-stable webs of modified targets is, for depth versus size, exactly the class of lattice-deep vectors of arbitrary spans, so this reduction does not convert the question into one where minimality can help (the Description's emphasis on minimality is overstated; the statement is unaffected).
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 03.
+- 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).

@@ -3,14 +3,14 @@ id: S0151
 aliases: [S0151]
 kind: theorem
 title: exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100, S0101, S0103, S0140, S0141, S0150]
 related: [S0057]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: []
+referees: [attacks/round26-towers/05-referee-r25-03.md]
 superseded_by:
 tags: [exact, 2-adic, exchange]
 statement_sha: d4755eaab480c26a
@@ -28,6 +28,9 @@ Thm 3.2 of route 03. Depths of rank-attaining decompositions are bounded by $M\l
 
 `attacks/round25-exchange/03-compression.md` §3.1, Thm 3.2.
 
+Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §1: Correct. Cosmetic: existence of a lex-minimal depth vector follows from finiteness of the set of stabilizer rays (the M log M Cramer bound is unnecessary and applies only to integral targets); valuations require $t\in\mathbb Q(i)^{2^n}$, automatic for integral $t$ and for sub-sums. S0101/S0103 are not needed by the proof.
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 03.
+- 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).

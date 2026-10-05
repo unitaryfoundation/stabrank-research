@@ -1,0 +1,33 @@
+---
+id: S0425
+aliases: [S0425]
+kind: theorem
+title: single-flat spans of dimension <= 4 have a_max <= 4, and real single-flat spans of dimension 5 have a_max <= 4
+status: proved
+priority: normal
+date: 2026-10-05
+round: attacks/round26-towers
+uses: [S0100, S0101, S0135, S0420, S0183]
+related: [S0131, S0106, S0125, S0421, S0424]
+proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
+referees: []
+superseded_by:
+tags: [exact, 2-adic, single-flat, computer-assisted, small-rank]
+statement_sha: 8d68a118aef9f48d
+---
+
+## Statement
+
+Let $V$ be spanned by $M$ independent Clifford phases ($\mu_4$-valued) on one flat. If $M\le4$ then $a_{\max}(V)\le4$; if $M=5$ and all phase ratios are real then $a_{\max}(V)\le4$. Hence $a_{\max}(V)\le2\log_2\dim V$ for all such $V$ (rigid or not), with equality at $M=4$ for the sieve tower square. In particular [[S0131]] holds for single-flat spans of dimension $\le4$ and for real single-flat spans of dimension $5$.
+
+## Description
+
+Computer-assisted, exact. $a_{\max}(V)\le\epsilon(P)$, the exponent of the realised phase matrix ([[S0135]], [[S0420]]). Real: exhaustive Smith forms of normalised $\pm1$ matrices of orders 4 and 5 give largest exponent $4$. $\mu_4$, $M=4$: the matrix ceiling is $5$ (Smith form $(0,1,1,5)$); all $159$ pattern sets $P\ni0$ with $\epsilon(P)\ge5$ were enumerated, and realisability (the reduction mod 2 of Clifford exponents is affine, so $P\bmod2$ must be an affine subspace) leaves $48$, each with $|P|=4$ and injective reduction, whose atoms are therefore flats, so $V=\tau_1\cdot\{\text{atom-constant functions}\}$ contains $\tau_1\mathbf 1_{\text{atom}}$ and $a_{\max}(V)=0$. For $M=3$ the general bound $2$ is [[S0183]]. The method fails at real $M=6$: thin pattern sets with $\epsilon=6>2\log_26$ exist (route file Computation 3.1), so the next case needs the realisation constraint, not matrix theory.
+
+## Evidence
+
+`attacks/round26-towers/04-exchange-depth-growth.md` Theorem 2.3, Computation 2.4; scripts `scripts/r26_04_hmatrix.py`, `scripts/r26_04_mu4_M4.py` (exact Smith forms over $\mathbb Z[i]_{(1+i)}$, library `scripts/r26_04_amax.py`).
+
+## History
+
+- 2026-10-05 created in round 26 by agent 04 (route 04).

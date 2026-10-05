@@ -97,21 +97,21 @@ graph LR
   S0136["S0136 hereditary rigidity: sub-spans of a rigid span are rigid, have dominated exponents, and contain no Pauli pair"]:::proved
   S0137["S0137 Q: rigidity and a_max of the E(6) gadget minus one phase, and functional dependence inside Kerdock sets"]:::open
   S0140["S0140 hereditary rigidity (sub-sum form of minimality) and sub-webs"]:::refereed
-  S0141["S0141 minimality equals hereditary rigidity; closed under sub-web exchange"]:::proved
+  S0141["S0141 minimality equals hereditary rigidity; closed under sub-web exchange"]:::refereed
   S0142["S0142 exchange principle in rank form: a sub-web is at most the dimension of any stabilizer-spanned space containing its sum"]:::proved
   S0143["S0143 generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions"]:::proved
-  S0144["S0144 even cancellation: the number of pieces at the minimal valuation of a point is even"]:::proved
-  S0145["S0145 ratio flip: depth climbs by at most 2 per phase-ratio flip of a minimal pair"]:::proved
-  S0146["S0146 structure of deep webs of multiplicity at most 3: exact 2-cover top level, same-flat pairs on level sets"]:::proved
-  S0147["S0147 K ≤ 3 exchange lemma: hereditarily rigid deep webs of multiplicity 3 have bounded depth (quadric chains)"]:::open
-  S0148["S0148 a deep web with a single extra F2-dependence has a cyclic lattice quotient with the deepest level the unique even cover"]:::proved
-  S0149["S0149 do rank-attaining decompositions of a vector supported on a flat ever use pieces not contained in the flat?"]:::open
-  S0150["S0150 exchange-stable and totally deep rank-attaining decompositions; e_min of a sub-sum"]:::proved
-  S0151["S0151 exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span"]:::proved
-  S0152["S0152 reduction to totally deep webs: every e_min(t) is the depth of a totally deep exchange-stable web of a modified target"]:::proved
-  S0153["S0153 profile of a totally deep exchange-stable web (parity, even-cover top level, minors, test vector, no cheap sub-sum)"]:::proved
+  S0144["S0144 even cancellation: the number of pieces at the minimal valuation of a point is even"]:::refereed
+  S0145["S0145 ratio flip: depth climbs by at most 2 per phase-ratio flip of a minimal pair"]:::deprecated
+  S0146["S0146 structure of deep webs of multiplicity at most 3: exact 2-cover top level, same-flat pairs on level sets"]:::deprecated
+  S0147["S0147 K ≤ 3 exchange lemma: hereditarily rigid deep webs of multiplicity 3 have bounded depth (quadric chains)"]:::refuted
+  S0148["S0148 a deep web with a single extra F2-dependence has a cyclic lattice quotient with the deepest level the unique even cover"]:::deprecated
+  S0149["S0149 do rank-attaining decompositions of a vector supported on a flat ever use pieces not contained in the flat?"]:::refuted
+  S0150["S0150 exchange-stable and totally deep rank-attaining decompositions; e_min of a sub-sum"]:::refereed
+  S0151["S0151 exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span"]:::refereed
+  S0152["S0152 reduction to totally deep webs: every e_min(t) is the depth of a totally deep exchange-stable web of a modified target"]:::refereed
+  S0153["S0153 profile of a totally deep exchange-stable web (parity, even-cover top level, minors, test vector, no cheap sub-sum)"]:::deprecated
   S0154["S0154 is the rigid tower hereditarily rigid, i.e. chi(t_1 tensor m) = 2^m and e_min(t_1 tensor m) = m?"]:::open
-  S0155["S0155 the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) ≤ f(chi(t)); polynomial f gives the goal, log f gives (n/log n)^5"]:::stated
+  S0155["S0155 the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) ≤ f(chi(t)); polynomial f gives the goal, log f gives (n/log n)^5"]:::refereed
   S0156["S0156 universal exchange law, polynomial form: e_min(t) ≤ C chi(t)^theta with theta ‹ 3/10 for every integral t"]:::open
   S0157["S0157 universal exchange law, log form: e_min(t) ≤ C(1 + log_2 chi(t)) for every integral t"]:::open
   S0158["S0158 the deep web meets the cone of every deep point, but cone-local exchange hypotheses cannot bound depth"]:::proved
@@ -127,8 +127,8 @@ graph LR
   S0168["S0168 extra F2-dependences certify replaceability (REFUTED by the mod-4 sieve pair)"]:::refuted
   S0169["S0169 in a lattice-maximal rank-attaining basis the depth is a nested chain of lattice gaps with rank-attaining non-stabilizer carries"]:::proved
   S0170["S0170 quadric Hadamard towers: a single F2-dependence of 2^d same-flat pieces with height 2d = 2 log_2 |D|"]:::proved
-  S0171["S0171 logarithmic tower law: rank-attaining decompositions have depth e ≤ 2 log_2 |W_{e-1}|"]:::open
-  S0172["S0172 do hereditarily rigid tall towers exist (rank-attaining depth e with fewer than 2^(e/2) deep pieces)?"]:::open
+  S0171["S0171 logarithmic tower law: rank-attaining decompositions have depth e ≤ 2 log_2 |W_{e-1}|"]:::refuted
+  S0172["S0172 do hereditarily rigid tall towers exist (rank-attaining depth e with fewer than 2^(e/2) deep pieces)?"]:::deprecated
   S0173["S0173 two mechanisms of depth: free runs are bounded by the lattice gap of the class (first order), nesting adds extra dependences"]:::proved
   S0174["S0174 a cheap decomposition's tower at scale T: a single class of lattice exponent › beta/kappa or kappa nested extra dependences with rank-attaining carries"]:::proved
   S0175["S0175 shadow identity: the layer mod varpi is the depth-0 flats plus the top carry; cheap decompositions have a top carry of shadow rank Omega((n/log n)^5)"]:::proved
@@ -140,7 +140,7 @@ graph LR
   S0184["S0184 deep webs of size 3 are same-flat, nested, a split, or a triangle of cosets"]:::proved
   S0185["S0185 depth of optimal decompositions of W_n: lossless restriction for even n, e_max(W_n) ≤ e_max(W_{n-2}) + 2, and ≤ 2 for n ≤ 6"]:::proved
   S0186["S0186 Conj: every rank-attaining decomposition of W_n has 2-adic depth ≤ 2"]:::open
-  S0187["S0187 Q: least dimension of a stabilizer-spanned V with a_max(V) ≥ 3; is a_max ≤ floor(log2 dim V) + 1"]:::open
+  S0187["S0187 Q: least dimension of a stabilizer-spanned V with a_max(V) ≥ 3; is a_max ≤ floor(log2 dim V) + 1"]:::deprecated
   S0200["S0200 termwise Pauli projection, induced decomposition, sub-web, P-invariant sub-web"]:::refereed
   S0201["S0201 three types of termwise projection, valuation shifts 0, -1, -2; Z-type is restriction"]:::proved
   S0202["S0202 killed-count bound: pieces fixed by a signed Pauli number at most chi(t) - chi(projection)"]:::proved
@@ -150,7 +150,7 @@ graph LR
   S0206["S0206 coordinate forcing: pieces inside {x_i=1} number at most chi(D^n_5) - chi(D^(n-1)_5)"]:::proved
   S0207["S0207 termwise projection never contradicts minimality by counting; dependences are hidden eigenvectors"]:::proved
   S0208["S0208 the deep chain is Z^(c_0)-invariant with vanishing minus-projection, hence excluded from rank-attaining decompositions"]:::proved
-  S0209["S0209 do rank-attaining decompositions always have a Pauli-invariant sub-web containing a deepest piece?"]:::open
+  S0209["S0209 do rank-attaining decompositions always have a Pauli-invariant sub-web containing a deepest piece?"]:::refuted
   S0210["S0210 Z_i dichotomy: a rank-attaining decomposition of the layer with Z_i-invariant span exists iff chi(D^n_5) = chi(D^(n-1)_5) + chi(D^(n-1)_4)"]:::proved
   S0211["S0211 is chi(D^n_5) ‹ chi(D^(n-1)_5) + chi(D^(n-1)_4) for all large n?"]:::open
   S0220["S0220 exact transfer for every layer: chi(D^n_k) ≤ chi(T^(28n)) for all 0 ≤ k ≤ n"]:::proved
@@ -209,6 +209,31 @@ graph LR
   S0348["S0348 block projection: chi(D^(km)_k) ≥ chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)"]:::proved
   S0349["S0349 chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among n - k ≤ 7"]:::proved
   S0350["S0350 slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 ≤ lambda(3) ≤ 5/6; gamma(3^j, t 3^j) ≤ ab/4 + 3t/4; gamma ≥ ab/4 at every cell with ab ≤ 20"]:::proved
+  S0380["S0380 rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)"]:::proved
+  S0381["S0381 worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)"]:::stated
+  S0382["S0382 the universal exchange laws S0156 and S0157 and hypothesis E-star are equivalent to growth bounds on A(M)"]:::stated
+  S0383["S0383 perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)"]:::proved
+  S0384["S0384 the exchange-stable tower law e ≤ 2 log2 |W_(e-1)| is equivalent to A(M) ≤ 2 log2 M"]:::stated
+  S0400["S0400 Pauli-symmetric targets - every sub-web is trivially invariant and S0203 gives nothing"]:::proved
+  S0401["S0401 pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no)"]:::proved
+  S0402["S0402 bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)"]:::proved
+  S0403["S0403 for n ≥ 7 every rank-attaining decomposition of 1_{|x| = 1 mod 4} is the sieve pair up to a diagonal Clifford"]:::proved
+  S0404["S0404 the sieve target has a whole-web Pauli split iff n = 0 mod 4 (n ≥ 7)"]:::proved
+  S0405["S0405 split-tree recursion - e_min(f) ≤ 2 N(f), N = non-Z steps of a hereditary whole-web Pauli split"]:::proved
+  S0406["S0406 for k ≥ 2 and large n the layer 1_{Lambda_k} has no split tree with only Z-type steps"]:::proved
+  S0407["S0407 does some minimal-depth rank-attaining decomposition of the layer have a non-trivially Pauli-invariant deep sub-web?"]:::open
+  S0408["S0408 Pascal defect inequality for Dicke ranks - two consecutive tight steps force chi(D^(n-1)_(k-1)) = chi(D^(n-2)_(k-2))"]:::proved
+  S0420["S0420 single-flat Smith bound corrected - a_max ≤ v(det N') - (M-2) for mu4 phases and v(det N') - 2(M-2) for real phases"]:::proved
+  S0421["S0421 answer to S0187 - the least dimension with a_max ≥ 3 is 4, and a_max ≤ floor(log2 dim V) + 1 is false"]:::stated
+  S0422["S0422 A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)"]:::stated
+  S0423["S0423 separating configurations - a 2^k-point configuration on which all phase ratios to tau_l are characters bounds the depth of tau_l by 2k"]:::proved
+  S0424["S0424 full-image character families on one flat have a_max ≤ 2 ceil(log2 M), tight for the sieve tower"]:::proved
+  S0425["S0425 single-flat spans of dimension ≤ 4 have a_max ≤ 4, and real single-flat spans of dimension 5 have a_max ≤ 4"]:::proved
+  S0426["S0426 Conj - sharp logarithmic law A(M) ≤ 2 log2 M for every M ≥ 2"]:::open
+  S0440["S0440 profile of a totally deep exchange-stable web, corrected (relative test vector, flip may be absorbed by the target)"]:::proved
+  S0441["S0441 ratio flip, corrected: a flip deficit is absorbed by the target or by third pieces of valuation m+1 to m+delta"]:::proved
+  S0442["S0442 structure of deep webs of multiplicity at most 3, corrected: exact 2-cover top level, same-flat pairs, compressibility of pairs"]:::proved
+  S0443["S0443 a deep web with a single extra F2-dependence has a cyclic lattice quotient; independent uniformly deep triangles have depth at most 2 (corrected)"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -596,7 +621,7 @@ graph LR
   S0053 --> S0147
   S0055 --> S0147
   S0140 --> S0147
-  S0146 --> S0147
+  S0442 --> S0147
   S0057 -.-> S0147
   S0056 -.-> S0147
   S0001 --> S0148
@@ -615,6 +640,7 @@ graph LR
   S0204 --> S0149
   S0055 -.-> S0149
   S0057 -.-> S0149
+  S0401 -.-> S0149
   S0001 --> S0150
   S0041 --> S0150
   S0100 --> S0150
@@ -666,17 +692,20 @@ graph LR
   S0001 --> S0155
   S0041 --> S0155
   S0043 --> S0155
-  S0045 --> S0155
+  S0052 --> S0155
   S0054 --> S0155
-  S0056 --> S0155
   S0100 --> S0155
   S0111 --> S0155
-  S0112 --> S0155
   S0150 --> S0155
+  S0151 --> S0155
   S0152 --> S0155
   S0057 -.-> S0155
   S0156 -.-> S0155
   S0157 -.-> S0155
+  S0045 -.-> S0155
+  S0056 -.-> S0155
+  S0112 -.-> S0155
+  S0381 -.-> S0155
   S0001 --> S0156
   S0041 --> S0156
   S0100 --> S0156
@@ -705,7 +734,7 @@ graph LR
   S0142 --> S0158
   S0150 --> S0158
   S0151 --> S0158
-  S0153 --> S0158
+  S0440 --> S0158
   S0203 --> S0158
   S0057 -.-> S0158
   S0209 -.-> S0158
@@ -713,8 +742,8 @@ graph LR
   S0041 --> S0159
   S0110 --> S0159
   S0140 --> S0159
-  S0145 --> S0159
-  S0148 --> S0159
+  S0441 --> S0159
+  S0443 --> S0159
   S0147 -.-> S0159
   S0053 -.-> S0159
   S0001 --> S0160
@@ -957,6 +986,9 @@ graph LR
   S0056 -.-> S0209
   S0205 -.-> S0209
   S0207 -.-> S0209
+  S0400 -.-> S0209
+  S0402 -.-> S0209
+  S0405 -.-> S0209
   S0001 --> S0210
   S0004 --> S0210
   S0041 --> S0210
@@ -1292,6 +1324,243 @@ graph LR
   S0324 --> S0350
   S0339 -.-> S0350
   S0320 -.-> S0350
+  S0001 --> S0380
+  S0041 --> S0380
+  S0100 --> S0380
+  S0101 --> S0380
+  S0141 --> S0380
+  S0171 -.-> S0380
+  S0172 -.-> S0380
+  S0147 -.-> S0380
+  S0165 -.-> S0380
+  S0169 -.-> S0380
+  S0159 -.-> S0380
+  S0208 -.-> S0380
+  S0143 -.-> S0380
+  S0100 --> S0381
+  S0101 --> S0381
+  S0103 --> S0381
+  S0106 --> S0381
+  S0380 --> S0381
+  S0156 -.-> S0381
+  S0157 -.-> S0381
+  S0132 -.-> S0381
+  S0131 -.-> S0381
+  S0155 -.-> S0381
+  S0105 -.-> S0381
+  S0125 -.-> S0381
+  S0381 --> S0382
+  S0151 --> S0382
+  S0152 --> S0382
+  S0155 --> S0382
+  S0156 --> S0382
+  S0157 --> S0382
+  S0105 --> S0382
+  S0106 -.-> S0382
+  S0132 -.-> S0382
+  S0125 -.-> S0382
+  S0055 --> S0383
+  S0380 --> S0383
+  S0141 --> S0383
+  S0108 --> S0383
+  S0171 -.-> S0383
+  S0172 -.-> S0383
+  S0147 -.-> S0383
+  S0208 -.-> S0383
+  S0143 -.-> S0383
+  S0146 -.-> S0383
+  S0381 --> S0384
+  S0150 --> S0384
+  S0151 --> S0384
+  S0144 --> S0384
+  S0164 --> S0384
+  S0171 -.-> S0384
+  S0131 -.-> S0384
+  S0132 -.-> S0384
+  S0187 -.-> S0384
+  S0125 -.-> S0384
+  S0001 --> S0400
+  S0041 --> S0400
+  S0203 --> S0400
+  S0316 --> S0400
+  S0209 -.-> S0400
+  S0133 -.-> S0400
+  S0204 -.-> S0400
+  S0001 --> S0401
+  S0041 --> S0401
+  S0400 --> S0401
+  S0149 -.-> S0401
+  S0204 -.-> S0401
+  S0316 -.-> S0401
+  S0001 --> S0402
+  S0041 --> S0402
+  S0100 --> S0402
+  S0209 -.-> S0402
+  S0203 -.-> S0402
+  S0133 -.-> S0402
+  S0110 -.-> S0402
+  S0181 -.-> S0402
+  S0121 -.-> S0402
+  S0168 -.-> S0402
+  S0001 --> S0403
+  S0041 --> S0403
+  S0100 --> S0403
+  S0110 --> S0403
+  S0133 --> S0403
+  S0182 -.-> S0403
+  S0168 -.-> S0403
+  S0125 -.-> S0403
+  S0402 -.-> S0403
+  S0209 -.-> S0403
+  S0001 --> S0404
+  S0041 --> S0404
+  S0203 --> S0404
+  S0403 --> S0404
+  S0209 -.-> S0404
+  S0405 -.-> S0404
+  S0182 -.-> S0404
+  S0001 --> S0405
+  S0041 --> S0405
+  S0100 --> S0405
+  S0141 --> S0405
+  S0203 --> S0405
+  S0400 --> S0405
+  S0209 -.-> S0405
+  S0210 -.-> S0405
+  S0201 -.-> S0405
+  S0185 -.-> S0405
+  S0001 --> S0406
+  S0004 --> S0406
+  S0310 --> S0406
+  S0312 --> S0406
+  S0405 --> S0406
+  S0210 -.-> S0406
+  S0211 -.-> S0406
+  S0209 -.-> S0406
+  S0001 --> S0407
+  S0004 --> S0407
+  S0041 --> S0407
+  S0100 --> S0407
+  S0209 -.-> S0407
+  S0402 -.-> S0407
+  S0400 -.-> S0407
+  S0205 -.-> S0407
+  S0203 -.-> S0407
+  S0316 -.-> S0407
+  S0001 --> S0408
+  S0004 --> S0408
+  S0314 --> S0408
+  S0211 -.-> S0408
+  S0210 -.-> S0408
+  S0406 -.-> S0408
+  S0100 --> S0420
+  S0101 --> S0420
+  S0135 --> S0420
+  S0125 -.-> S0420
+  S0131 -.-> S0420
+  S0106 -.-> S0420
+  S0103 -.-> S0420
+  S0100 --> S0421
+  S0183 --> S0421
+  S0125 --> S0421
+  S0123 --> S0421
+  S0124 --> S0421
+  S0110 --> S0421
+  S0122 --> S0421
+  S0422 --> S0421
+  S0187 -.-> S0421
+  S0106 -.-> S0421
+  S0384 -.-> S0421
+  S0105 -.-> S0421
+  S0100 --> S0422
+  S0106 --> S0422
+  S0421 -.-> S0422
+  S0381 -.-> S0422
+  S0100 --> S0423
+  S0101 --> S0423
+  S0120 --> S0423
+  S0126 -.-> S0423
+  S0127 -.-> S0423
+  S0240 -.-> S0423
+  S0424 -.-> S0423
+  S0131 -.-> S0423
+  S0100 --> S0424
+  S0101 --> S0424
+  S0423 --> S0424
+  S0125 -.-> S0424
+  S0131 -.-> S0424
+  S0106 -.-> S0424
+  S0127 -.-> S0424
+  S0135 -.-> S0424
+  S0384 -.-> S0424
+  S0100 --> S0425
+  S0101 --> S0425
+  S0135 --> S0425
+  S0420 --> S0425
+  S0183 --> S0425
+  S0131 -.-> S0425
+  S0106 -.-> S0425
+  S0125 -.-> S0425
+  S0421 -.-> S0425
+  S0424 -.-> S0425
+  S0100 --> S0426
+  S0106 --> S0426
+  S0132 -.-> S0426
+  S0131 -.-> S0426
+  S0384 -.-> S0426
+  S0381 -.-> S0426
+  S0382 -.-> S0426
+  S0421 -.-> S0426
+  S0424 -.-> S0426
+  S0425 -.-> S0426
+  S0125 -.-> S0426
+  S0001 --> S0440
+  S0041 --> S0440
+  S0053 --> S0440
+  S0101 --> S0440
+  S0103 --> S0440
+  S0240 --> S0440
+  S0241 --> S0440
+  S0141 --> S0440
+  S0142 --> S0440
+  S0143 --> S0440
+  S0144 --> S0440
+  S0441 --> S0440
+  S0150 --> S0440
+  S0151 --> S0440
+  S0152 --> S0440
+  S0203 --> S0440
+  S0153 -.-> S0440
+  S0181 -.-> S0440
+  S0381 -.-> S0440
+  S0057 -.-> S0440
+  S0001 --> S0441
+  S0041 --> S0441
+  S0144 --> S0441
+  S0145 -.-> S0441
+  S0055 -.-> S0441
+  S0146 -.-> S0441
+  S0001 --> S0442
+  S0041 --> S0442
+  S0053 --> S0442
+  S0110 --> S0442
+  S0140 --> S0442
+  S0142 --> S0442
+  S0144 --> S0442
+  S0441 --> S0442
+  S0146 -.-> S0442
+  S0147 -.-> S0442
+  S0383 -.-> S0442
+  S0055 -.-> S0442
+  S0001 --> S0443
+  S0041 --> S0443
+  S0100 --> S0443
+  S0103 --> S0443
+  S0141 --> S0443
+  S0148 -.-> S0443
+  S0159 -.-> S0443
+  S0053 -.-> S0443
+  S0055 -.-> S0443
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

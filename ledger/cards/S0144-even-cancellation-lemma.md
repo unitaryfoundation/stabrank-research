@@ -3,14 +3,14 @@ id: S0144
 aliases: [S0144]
 kind: lemma
 title: even cancellation: the number of pieces at the minimal valuation of a point is even
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041]
 related: [S0107, S0053]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: []
+referees: [attacks/round26-towers/05-referee-r25-03.md]
 superseded_by:
 tags: [exact, 2-adic, technique]
 statement_sha: b03cc4683a89f288
@@ -28,6 +28,9 @@ Lemma 2.5 of route 03: divide by $\varpi^{m(x)}$ and reduce modulo $\varpi$; the
 
 `attacks/round25-exchange/03-compression.md` §2.2, Lemma 2.5.
 
+Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §7: Correct (re-derived; no independence, minimality or integrality used).
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 03.
+- 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).

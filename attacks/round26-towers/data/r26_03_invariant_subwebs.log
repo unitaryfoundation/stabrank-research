@@ -1,0 +1,35 @@
+=== Part A: bent pair, n=6, q=x1x2+x3x4+x5x6, S={q=0}
+|S| = 36  (power of 2?) False
+dim aff(S) = 6
+largest flat inside S has dim 3 ; flats per dim [36, 630, 945, 135]
+depth-0 needs a flat of size >= |S|/4 = 9.0 ; largest is 8
+Paulis X^a Z^b with P V0 = V0: [(0, 0)]
+=== Part B: bent pair, n=4, t=1_{x1x2+x3x4=1}
+t == (-1)^{x3x4} 1_{x1=x2=1} + 1_{x3=x4=1}: True
+|supp t| = 6
+=== Part D: sieve pair eigen-signs under X^(n)
+n=4: X^(n) s1: +, X^(n) s2: -, <s1,s2> = 0
+n=5: X^(n) s1: none, X^(n) s2: none, <s1,s2> = -4
+n=6: X^(n) s1: +, X^(n) s2: +, <s1,s2> = -8
+n=7: X^(n) s1: none, X^(n) s2: none, <s1,s2> = -8
+n=8: X^(n) s1: +, X^(n) s2: -, <s1,s2> = 0
+n=9: X^(n) s1: none, X^(n) s2: none, <s1,s2> = 16
+n=10: X^(n) s1: +, X^(n) s2: +, <s1,s2> = 32
+n=11: X^(n) s1: none, X^(n) s2: none, <s1,s2> = 32
+n=12: X^(n) s1: +, X^(n) s2: -, <s1,s2> = 0
+=== Part E: largest flat inside S = {|x| = 1 mod 4}
+n=5: |S|=6, largest flat dim 1 (isotropic bound 2); two flats can cover S only if |S| <= 4
+n=6: |S|=12, largest flat dim 2 (isotropic bound 3); two flats can cover S only if |S| <= 8
+n=7: |S|=28, largest flat dim 2 (isotropic bound 3); two flats can cover S only if |S| <= 8
+n=8: |S|=64, largest flat dim 3 (isotropic bound 4); two flats can cover S only if |S| <= 16
+=== Part C: splits of the sieve target t2 = 1_{|x|=1 mod 4}
+n=4: |S|=4, special even a = [15], searched all Paulis; splits found: 28 e.g. [(0, 3, 0), (0, 3, 2), (0, 5, 0), (0, 5, 2)]
+n=5: |S|=6, special even a = [], searched all Paulis; splits found: 0 
+n=6: |S|=12, special even a = [63], searched all Paulis; splits found: 0 
+n=7: |S|=28, special even a = [], searched all Paulis; splits found: 0 
+n=8: |S|=64, special even a = [255], searched all Paulis; splits found: 4 e.g. [(255, 0, 0), (255, 0, 2), (255, 255, 0), (255, 255, 2)]
+n=9: |S|=136, special even a = [], searched a in {0} + special even + 4 odd; splits found: 0 
+n=10: |S|=272, special even a = [1023], searched a in {0} + special even + 4 odd; splits found: 0 
+n=11: |S|=528, special even a = [], searched a in {0} + special even + 4 odd; splits found: 0 
+n=12: |S|=1024, special even a = [4095], searched a in {0} + special even + 4 odd; splits found: 4 e.g. [(4095, 0, 0), (4095, 0, 2), (4095, 4095, 0), (4095, 4095, 2)]
+python3 scripts/r26_03_invariant_subwebs.py  934.44s user 2.90s system 99% cpu 15:46.35 total

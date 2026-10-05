@@ -7,7 +7,7 @@ status: stated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0110, S0140, S0145, S0148]
+uses: [S0001, S0041, S0110, S0140, S0441, S0443]
 related: [S0147, S0053]
 proofs: []
 referees: []
@@ -31,3 +31,4 @@ Question 2.12 of route 03. True for $|W|=2$ ([[S0110]]) and for the triangle ([[
 ## History
 
 - 2026-10-02 created in round 25 by agent 03.
+- 2026-10-05 coordinator: uses re-pointed (S0145 -> S0441, S0148 -> S0443) after round 26 referee 05 deprecated the old cards (`attacks/round26-towers/05-referee-r25-03.md`).

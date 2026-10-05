@@ -27,12 +27,13 @@ Sorted by priority (goal, high, normal). Parked cards are listed at the end.
 - [[S0186-Conj-W-optimal-depth-le-2|S0186]] **Conj: every rank-attaining decomposition of W_n has 2-adic depth <= 2** (conjecture, `attacks/round25-exchange`) — priority normal
 - [[S0338-Conj-second-layer-constant-positive|S0338]] **c*_2 > 0: the second Dicke layer has quadratic rank (equivalently c** > 0, gamma(m,m) = Omega(m^2))** (conjecture, `attacks/dicke-program`) — priority normal
 - [[S0339-Conj-gamma-ge-ab-over-4|S0339]] **gamma(a,b) >= ab/4 for all a, b >= 1 (verified for ab <= 20)** (conjecture, `attacks/dicke-program`) — priority normal
+- [[S0407-Q-layer-nontrivial-invariant-subweb|S0407]] **does some minimal-depth rank-attaining decomposition of the layer have a non-trivially Pauli-invariant deep sub-web?** (question, `attacks/round26-towers`) — priority normal
 
 ## Open but blocked: a dependency is itself unsettled
 
-- [[S0156-Conj-universal-exchange-law-polynomial|S0156]] **universal exchange law, polynomial form: e_min(t) <= C chi(t)^theta with theta < 3/10 for every integral t** (conjecture, `attacks/round25-exchange`) — waiting on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open), [[S0112-Conj-e-min-of-layer-sublinear|S0112]] (open), [[S0155-exchange-hypothesis-implies-goal|S0155]] (stated)
-- [[S0157-Conj-universal-exchange-law-log|S0157]] **universal exchange law, log form: e_min(t) <= C(1 + log_2 chi(t)) for every integral t** (conjecture, `attacks/round25-exchange`) — waiting on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open), [[S0155-exchange-hypothesis-implies-goal|S0155]] (stated)
-- [[S0171-Conj-logarithmic-tower-law|S0171]] **logarithmic tower law: rank-attaining decompositions have depth e <= 2 log_2 |W_{e-1}|** (conjecture, `attacks/round25-exchange`) — waiting on [[S0056-Conj-depth-of-optimal-decompositions|S0056]] (open)
+- [[S0156-Conj-universal-exchange-law-polynomial|S0156]] **universal exchange law, polynomial form: e_min(t) <= C chi(t)^theta with theta < 3/10 for every integral t** (conjecture, `attacks/round25-exchange`) — waiting on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open), [[S0112-Conj-e-min-of-layer-sublinear|S0112]] (open)
+- [[S0157-Conj-universal-exchange-law-log|S0157]] **universal exchange law, log form: e_min(t) <= C(1 + log_2 chi(t)) for every integral t** (conjecture, `attacks/round25-exchange`) — waiting on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
+- [[S0426-Conj-A-of-M-le-2log2M|S0426]] **Conj - sharp logarithmic law A(M) <= 2 log2 M for every M >= 2** (conjecture, `attacks/round26-towers`) — waiting on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
 
 ## Statements without a proof (the `sorry` list)
 
@@ -45,19 +46,18 @@ Theorem-kind cards whose proof has not been attached.
 - [[S0106-Q-growth-of-max-exchange-depth|S0106]] **growth of sup{a_max(V) : dim V = M} over stabilizer-spanned spaces: log M, M^theta, or M?** (question, `attacks/round25-exchange`)
 - [[S0131-Conj-rigid-log-shallow|S0131]] **Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V** (conjecture, `attacks/round25-exchange`)
 - [[S0134-Q-chi-multiplicative-sieve-vector|S0134]] **Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}?** (question, `attacks/round25-exchange`)
-- [[S0147-Conj-K3-exchange-lemma|S0147]] **K <= 3 exchange lemma: hereditarily rigid deep webs of multiplicity 3 have bounded depth (quadric chains)** (conjecture, `attacks/round25-exchange`)
-- [[S0149-Q-sticking-out-decompositions|S0149]] **do rank-attaining decompositions of a vector supported on a flat ever use pieces not contained in the flat?** (question, `attacks/round25-exchange`)
 - [[S0154-Q-rigid-tower-hereditarily-rigid|S0154]] **is the rigid tower hereditarily rigid, i.e. chi(t_1 tensor m) = 2^m and e_min(t_1 tensor m) = m?** (question, `attacks/round25-exchange`)
-- [[S0172-Q-hereditarily-rigid-tall-towers|S0172]] **do hereditarily rigid tall towers exist (rank-attaining depth e with fewer than 2^(e/2) deep pieces)?** (question, `attacks/round25-exchange`)
-- [[S0187-Q-least-dim-amax-3|S0187]] **Q: least dimension of a stabilizer-spanned V with a_max(V) >= 3; is a_max <= floor(log2 dim V) + 1** (question, `attacks/round25-exchange`)
-- [[S0209-Q-invariant-subwebs-exist|S0209]] **do rank-attaining decompositions always have a Pauli-invariant sub-web containing a deepest piece?** (question, `attacks/round25-exchange`)
 - [[S0211-Q-strict-subadditivity-layer|S0211]] **is chi(D^n_5) < chi(D^(n-1)_5) + chi(D^(n-1)_4) for all large n?** (question, `attacks/round25-exchange`)
 
 ## Conditional: declared proved, but a dependency is only stated/claimed
 
 These are 'proved modulo X'. They become unconditional when X does.
 
-- [[S0155-exchange-hypothesis-implies-goal|S0155]] **the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) <= f(chi(t)); polynomial f gives the goal, log f gives (n/log n)^5** (theorem, `attacks/round25-exchange`) — rests on [[S0045-Conj-exact-D5-superquadratic|S0045]] (open)
+- [[S0381-worst-exchange-depth-equals-A-of-M|S0381]] **worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)** (theorem, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
+- [[S0382-exchange-laws-equivalent-to-A-of-M|S0382]] **the universal exchange laws S0156 and S0157 and hypothesis E-star are equivalent to growth bounds on A(M)** (proposition, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
+- [[S0384-exchange-stable-tower-law-iff-A-le-2log|S0384]] **the exchange-stable tower law e <= 2 log2 |W_(e-1)| is equivalent to A(M) <= 2 log2 M** (proposition, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
+- [[S0421-least-dim-amax-3-is-4|S0421]] **answer to S0187 - the least dimension with a_max >= 3 is 4, and a_max <= floor(log2 dim V) + 1 is false** (theorem, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
+- [[S0422-A-of-M-nondecreasing|S0422]] **A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)** (lemma, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
 
 ## Proved, awaiting a referee
 
@@ -90,16 +90,6 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S0133-invariant-subwebs-rigid-trivial|S0133]] **a Pauli leaving a sub-web of a rigid span invariant fixes every piece up to sign; projections see rigid spans only through sub-sum minimality** (theorem, `attacks/round25-exchange`) — declared proved
 - [[S0135-single-flat-smith|S0135]] **single-flat families: a_max is the Smith exponent of the realised phase matrix, at most M log2 M - (M-1)** (proposition, `attacks/round25-exchange`) — declared proved
 - [[S0136-hereditary-rigidity|S0136]] **hereditary rigidity: sub-spans of a rigid span are rigid, have dominated exponents, and contain no Pauli pair** (lemma, `attacks/round25-exchange`) — declared proved
-- [[S0141-minimality-is-hereditary-rigidity|S0141]] **minimality equals hereditary rigidity; closed under sub-web exchange** (lemma, `attacks/round25-exchange`) — declared proved
-- [[S0142-exchange-principle-rank-form|S0142]] **exchange principle in rank form: a sub-web is at most the dimension of any stabilizer-spanned space containing its sum** (lemma, `attacks/round25-exchange`) — declared proved
-- [[S0143-generalised-deep-chains-absent|S0143]] **generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions** (proposition, `attacks/round25-exchange`) — declared proved
-- [[S0144-even-cancellation-lemma|S0144]] **even cancellation: the number of pieces at the minimal valuation of a point is even** (lemma, `attacks/round25-exchange`) — declared proved
-- [[S0145-ratio-flip-lemma|S0145]] **ratio flip: depth climbs by at most 2 per phase-ratio flip of a minimal pair** (lemma, `attacks/round25-exchange`) — declared proved
-- [[S0146-deep-webs-multiplicity-3-structure|S0146]] **structure of deep webs of multiplicity at most 3: exact 2-cover top level, same-flat pairs on level sets** (proposition, `attacks/round25-exchange`) — declared proved
-- [[S0148-single-F2-dependence-cyclic|S0148]] **a deep web with a single extra F2-dependence has a cyclic lattice quotient with the deepest level the unique even cover** (proposition, `attacks/round25-exchange`) — declared proved
-- [[S0151-exchange-stable-exist|S0151]] **exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span** (theorem, `attacks/round25-exchange`) — declared proved
-- [[S0152-reduction-to-totally-deep-webs|S0152]] **reduction to totally deep webs: every e_min(t) is the depth of a totally deep exchange-stable web of a modified target** (theorem, `attacks/round25-exchange`) — declared proved
-- [[S0153-profile-totally-deep-exchange-stable|S0153]] **profile of a totally deep exchange-stable web (parity, even-cover top level, minors, test vector, no cheap sub-sum)** (proposition, `attacks/round25-exchange`) — declared proved
 - [[S0158-cone-local-hypotheses-insufficient|S0158]] **the deep web meets the cone of every deep point, but cone-local exchange hypotheses cannot bound depth** (proposition, `attacks/round25-exchange`) — declared proved
 - [[S0161-extra-dependences-are-the-socle|S0161]] **extra F2-dependences are the socle of the lattice gap; their number is rho - rho_2; height bounded by minors** (lemma, `attacks/round25-exchange`) — declared proved
 - [[S0162-top-class-is-extra-dependence|S0162]] **the top valuation class of a minimal-depth solution is an extra F2-dependence generating the target's tower** (lemma, `attacks/round25-exchange`) — declared proved
@@ -174,10 +164,29 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S0348-block-projection-to-W-powers|S0348]] **block projection: chi(D^(km)_k) >= chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)** (theorem, `attacks/dicke-program`) — declared proved
 - [[S0349-linear-bound-equality-cells|S0349]] **chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among n - k <= 7** (theorem, `attacks/dicke-program`) — declared proved
 - [[S0350-slopes-of-the-W-product|S0350]] **slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 <= lambda(3) <= 5/6; gamma(3^j, t 3^j) <= ab/4 + 3t/4; gamma >= ab/4 at every cell with ab <= 20** (theorem, `attacks/dicke-program`) — declared proved
+- [[S0380-rank-attainment-generic-in-span|S0380]] **rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0383-perturbed-deep-chain-rank-attaining|S0383]] **perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0400-pauli-symmetric-targets-trivial-invariance|S0400]] **Pauli-symmetric targets - every sub-web is trivially invariant and S0203 gives nothing** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0401-pieces-inside-affine-hull-of-support|S0401]] **pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no)** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0402-bent-quadric-no-invariant-subweb|S0402]] **bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0403-sieve-target-all-decompositions-sieve-pair|S0403]] **for n >= 7 every rank-attaining decomposition of 1_{|x| = 1 mod 4} is the sieve pair up to a diagonal Clifford** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0404-sieve-target-split-iff-4-divides-n|S0404]] **the sieve target has a whole-web Pauli split iff n = 0 mod 4 (n >= 7)** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0405-split-tree-recursion|S0405]] **split-tree recursion - e_min(f) <= 2 N(f), N = non-Z steps of a hereditary whole-web Pauli split** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0406-layer-no-Z-only-split-tree|S0406]] **for k >= 2 and large n the layer 1_{Lambda_k} has no split tree with only Z-type steps** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0408-pascal-defect-inequality|S0408]] **Pascal defect inequality for Dicke ranks - two consecutive tight steps force chi(D^(n-1)_(k-1)) = chi(D^(n-2)_(k-2))** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0420-single-flat-smith-bound-corrected|S0420]] **single-flat Smith bound corrected - a_max <= v(det N') - (M-2) for mu4 phases and v(det N') - 2(M-2) for real phases** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0423-separating-configurations|S0423]] **separating configurations - a 2^k-point configuration on which all phase ratios to tau_l are characters bounds the depth of tau_l by 2k** (lemma, `attacks/round26-towers`) — declared proved
+- [[S0424-full-image-character-families-log-shallow|S0424]] **full-image character families on one flat have a_max <= 2 ceil(log2 M), tight for the sieve tower** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0425-single-flat-dim-le-4-amax-le-4|S0425]] **single-flat spans of dimension <= 4 have a_max <= 4, and real single-flat spans of dimension 5 have a_max <= 4** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0440-profile-totally-deep-exchange-stable-corrected|S0440]] **profile of a totally deep exchange-stable web, corrected (relative test vector, flip may be absorbed by the target)** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0441-ratio-flip-lemma-corrected|S0441]] **ratio flip, corrected: a flip deficit is absorbed by the target or by third pieces of valuation m+1 to m+delta** (lemma, `attacks/round26-towers`) — declared proved
+- [[S0442-deep-webs-multiplicity-3-structure-corrected|S0442]] **structure of deep webs of multiplicity at most 3, corrected: exact 2-cover top level, same-flat pairs, compressibility of pairs** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0443-single-F2-dependence-cyclic-corrected|S0443]] **a deep web with a single extra F2-dependence has a cyclic lattice quotient; independent uniformly deep triangles have depth at most 2 (corrected)** (proposition, `attacks/round26-towers`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 
-_none_
+- [[S0142-exchange-principle-rank-form|S0142]] **exchange principle in rank form: a sub-web is at most the dimension of any stabilizer-spanned space containing its sum** (lemma, `attacks/round25-exchange`) — declared refereed, effective proved via [[S0203-invariant-subweb-projects-rank-attaining|S0203]]
+- [[S0143-generalised-deep-chains-absent|S0143]] **generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions** (proposition, `attacks/round25-exchange`) — declared refereed, effective proved via [[S0203-invariant-subweb-projects-rank-attaining|S0203]]
 
 ## Parked: open, but deliberately not on the frontier
 

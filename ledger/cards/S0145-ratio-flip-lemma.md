@@ -3,7 +3,7 @@ id: S0145
 aliases: [S0145]
 kind: lemma
 title: ratio flip: depth climbs by at most 2 per phase-ratio flip of a minimal pair
-status: proved
+status: deprecated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -11,7 +11,7 @@ uses: [S0001, S0041, S0144]
 related: [S0055, S0146]
 proofs: [attacks/round25-exchange/03-compression.md]
 referees: []
-superseded_by:
+superseded_by: S0441
 tags: [exact, 2-adic, technique]
 statement_sha: 4ad047a636680c52
 ---
@@ -28,6 +28,9 @@ Lemma 2.6 of route 03. Two elements of $\mu_4$ congruent modulo $\varpi^3$ are e
 
 `attacks/round25-exchange/03-compression.md` §2.2, Lemma 2.6.
 
+Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §8: last clause Wrong. Counterexample (independent pieces on $\mathbb F_2^2$): pieces $\mathbf 1,(-1)^{x_1},\delta_{(1,0)},\mathbf 1_{\{x_2=0\}}$ with coefficients $\varpi^{-3},-\varpi^{-3},-\varpi^{-2},i\varpi^{-2}$; at $x_0=(0,0)$: $\delta=\infty$; at $x=(1,0)$: $\rho=-1$, $m=-3$, $\delta=2$, $t(x)=0$, third pieces both at valuation $-2$, none at $-1=m+\delta$. An integral-target variant on $\mathbb F_2^3$ is in `scripts/r26_05_counterexamples.py` Part B2. Correct form: some third piece with valuation in $\{m+1,\dots,m+\delta\}$; exactly $m+\delta$ if at most one third piece contains $x$. First part Correct.
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 03.
+- 2026-10-05 deprecated by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md), superseded by S0441 (last clause corrected).

@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0054, S0142, S0150, S0151, S0153, S0203]
+uses: [S0001, S0041, S0054, S0142, S0150, S0151, S0440, S0203]
 related: [S0057, S0209]
 proofs: [attacks/round25-exchange/03-compression.md]
 referees: []
@@ -28,6 +28,10 @@ Prop 4.2 of route 03, from route 06's cone reduction (Prop 4.1, Remarks 4.3–4.
 
 `attacks/round25-exchange/03-compression.md` §4, Prop 4.2; `06-projections.md` §4.
 
+Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §12: Gap. The inequality and the parenthetical (no low piece meets $C_y$ gives a piece of valuation $\le4-T$) are Correct; "so the deep web meets $C_y$" does not follow from the inequality when a low piece meets $C_y$ in a point with integral coefficient (an argument via $\nu_T(y)$ / route 10 Prop 10.9 would be needed); the "However" part is a heuristic remark, not a proved statement. Recommend re-kind as remark or restate. Dependency S0153 is deprecated; re-point to S0440 (item (5) unchanged).
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 03.
+- 2026-10-05 refereed Gap by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md); status unchanged.
+- 2026-10-05 coordinator: uses re-pointed (S0153 -> S0440) after round 26 referee 05 deprecated the old cards (`attacks/round26-towers/05-referee-r25-03.md`).

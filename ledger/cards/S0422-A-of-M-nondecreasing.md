@@ -1,0 +1,33 @@
+---
+id: S0422
+aliases: [S0422]
+kind: lemma
+title: A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)
+status: proved
+priority: normal
+date: 2026-10-05
+round: attacks/round26-towers
+uses: [S0100, S0106]
+related: [S0421, S0381]
+proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
+referees: []
+superseded_by:
+tags: [exact, 2-adic, lattice]
+statement_sha: f20a87831aa0acfa
+---
+
+## Statement
+
+For a stabilizer-spanned $V\subseteq\mathbb Q(i)^{2^n}$ let $V'=(V\otimes\delta_0)\oplus\mathbb Q(i)\,\delta_{0^n}\otimes\delta_1\subseteq\mathbb Q(i)^{2^{n+1}}$. Then $\dim V'=\dim V+1$, $L_S(V')=(L_S(V)\otimes\delta_0)\oplus R\,\delta_{0^n}\otimes\delta_1$, $L_{V'}=(L_V\otimes\delta_0)\oplus R\,\delta_{0^n}\otimes\delta_1$, so $L_{V'}/L_S(V')\cong L_V/L_S(V)$. In particular $A(M+1)\ge A(M)$ for all $M$.
+
+## Description
+
+A stabilizer state restricted to a coordinate hyperplane is a stabilizer state or $0$ (flats meet hyperplanes in flats), so every stabilizer ray of $V'$ splits into a stabilizer ray of $V$ (or $0$) on $x_{n+1}=0$ and a multiple of the point state on $x_{n+1}=1$. Used to fill in $A(3)\ge A(2)=2$ in [[S0421]]; makes statements "$A(M)\ge f(M)$ at $M=2^m$" valid for all $M$ with $f(2^{\lfloor\log_2M\rfloor})$.
+
+## Evidence
+
+`attacks/round26-towers/04-exchange-depth-growth.md` Lemma 1.1a.
+
+## History
+
+- 2026-10-05 created in round 26 by agent 04 (route 04).

@@ -1,0 +1,33 @@
+---
+id: S0384
+aliases: [S0384]
+kind: proposition
+title: the exchange-stable tower law e <= 2 log2 |W_(e-1)| is equivalent to A(M) <= 2 log2 M
+status: proved
+priority: normal
+date: 2026-10-05
+round: attacks/round26-towers
+uses: [S0381, S0150, S0151, S0144, S0164]
+related: [S0171, S0131, S0132, S0187, S0125]
+proofs: [attacks/round26-towers/02-tall-towers.md]
+referees: []
+superseded_by:
+tags: [exact, 2-adic, exchange, lattice]
+statement_sha: d25d006729d22c75
+---
+
+## Statement
+
+The following are equivalent: (i) every exchange-stable ([[S0150]]) rank-attaining decomposition of an integral vector with depth $e\ge1$ satisfies $e\le2\log_2|W_{e-1}|$ ($W_{e-1}$ the deep web, [[S0164]]); (ii) $A(M)\le2\log_2M$ for every $M\ge2$.
+
+## Description
+
+The corrected ($e^{\min}$) form of [[S0171]], whose literal form is refuted by [[S0383]]. (ii)$\Rightarrow$(i) by [[S0151]] (the deep web of an exchange-stable decomposition is exchange-stable for its sum, with depth equal to its own lattice depth); (i)$\Rightarrow$(ii) by [[S0381]]. With [[S0125]] (sieve tower, unrefereed) the constant 2 cannot be lowered. Note that the second clause of [[S0187]] ($a_{\max}\le\lfloor\log_2\dim V\rfloor+1$) contradicts [[S0125]] at $m=2$ ($\dim4$, $a_{\max}=4$) if [[S0125]] is correct.
+
+## Evidence
+
+`attacks/round26-towers/02-tall-towers.md` §2, Proposition 2.3.
+
+## History
+
+- 2026-10-05 created in round 26 by agent 02.

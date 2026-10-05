@@ -3,13 +3,13 @@ id: S0209
 aliases: [S0209]
 kind: question
 title: do rank-attaining decompositions always have a Pauli-invariant sub-web containing a deepest piece?
-status: claimed
+status: refuted
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0200, S0203]
-related: [S0057, S0056, S0205, S0207]
-proofs: []
+related: [S0057, S0056, S0205, S0207, S0400, S0402, S0405]
+proofs: [attacks/round26-towers/03-invariant-subwebs.md]
 referees: []
 superseded_by:
 tags: [exact, exchange, open, 2-adic]
@@ -28,7 +28,10 @@ The crux of route 06: exchange through a projection ([[S0203]]) needs an invaria
 
 `attacks/round25-exchange/06-projections.md` Q 6.1.
 
+Answered 2026-10-05 (round 26 route 03, `attacks/round26-towers/03-invariant-subwebs.md`). **First clause: no.** Counterexample ([[S0402]]): $t=\mathbf 1_{\{x_1x_2+x_3x_4+x_5x_6=0\}}$ on 6 qubits, $\chi(t)=2$, $e^{\min}(t)=2$; every rank-attaining decomposition is a full-support pair with ratio $\pm(-1)^q$ (depth 2), and no non-identity Pauli preserves its span. It fails for every rank-attaining decomposition, so the minimal-depth and "after exchange" forms fail too. Where the first clause holds it is often trivial: for any target with a Pauli symmetry (including $\mathbf 1_{\Lambda_5}$, via $Z^{\otimes n}$) every sub-web is invariant and [[S0203]] gives nothing ([[S0400]]). **Second clause: yes, in whole-web form** ([[S0405]]): for split trees, $e^{\min}(t)\le2N(t)$, with path length at most $n$; for proper sub-webs the clause has no content. The sieve target splits iff $4\mid n$ ([[S0404]]); the layer has no $Z$-only split tree ([[S0406]]); the target-relative non-trivial form for the layer is [[S0407]].
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 06.
 - 2026-10-05 claimed by round 26 route 03 (`attacks/round26-towers/00-brief.md`).
+- 2026-10-05 answered by S0402 (first clause refuted) and S0405 (second clause, whole-web form), round 26 route 03; status set to refuted.

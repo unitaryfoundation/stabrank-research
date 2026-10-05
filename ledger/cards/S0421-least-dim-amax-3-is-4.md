@@ -1,0 +1,33 @@
+---
+id: S0421
+aliases: [S0421]
+kind: theorem
+title: answer to S0187 - the least dimension with a_max >= 3 is 4, and a_max <= floor(log2 dim V) + 1 is false
+status: proved
+priority: normal
+date: 2026-10-05
+round: attacks/round26-towers
+uses: [S0100, S0183, S0125, S0123, S0124, S0110, S0122, S0422]
+related: [S0187, S0106, S0384, S0105]
+proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
+referees: []
+superseded_by:
+tags: [exact, 2-adic, exchange, lattice, small-rank]
+statement_sha: fc801e2a2057eb6f
+---
+
+## Statement
+
+The least $M$ such that some stabilizer-spanned $V$ with $\dim V=M$ has $a_{\max}(V)\ge3$ is $M=4$, and at $M=4$ the value $a_{\max}=4$ occurs ($V=V_2^{\otimes2}$, the sieve tower square of [[S0125]], on $8$ qubits; also $a_{\max}=3$ for $V_1\otimes V_2$ on $6$ qubits). Hence $a_{\max}(V)\le\lfloor\log_2\dim V\rfloor+1$ is false, already at $\dim V=4$, and fails by $m-1$ at every $\dim V=2^m$, $m\ge2$. With $A(M)$ as in [[S0106]]: $A(1)=0$, $A(2)=A(3)=2$, $A(4)\ge4$.
+
+## Description
+
+Answers both clauses of [[S0187]]. $M\ge4$ is [[S0183]]; the sieve tower ([[S0125]], via [[S0123]]/[[S0124]], base $a_{\max}(V_2)=2$ from [[S0110]]/[[S0122]]) gives $a_{\max}(V_2^{\otimes m})=2m$ at $\dim2^m$. $A(3)\ge2$ uses monotonicity [[S0422]]. The values at $M=4$ were recomputed independently of [[S0123]]/[[S0124]] by enumerating all stabilizer rays of the product spans exactly. The correct logarithmic question is whether $A(M)\le2\log_2M$ (equivalent to the exchange-stable tower law, [[S0384]]); route 05 of round 25 posed S0187 in parallel with route 02's sieve tower, which is why the ledger already contained the answer.
+
+## Evidence
+
+`attacks/round26-towers/04-exchange-depth-growth.md` Theorem 1.1, Computation 1.2; `scripts/r26_04_s0187.py` (library `scripts/r26_04_amax.py`): $V_2^{\otimes2}$ has exactly $4$ stabilizer rays and $L_V/L_S\cong R/\varpi^2\oplus R/\varpi^2\oplus R/\varpi^4$; $V_1\otimes V_2$: $4$ rays, exponents $[0,1,2,3]$.
+
+## History
+
+- 2026-10-05 created in round 26 by agent 04 (route 04).

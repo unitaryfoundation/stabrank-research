@@ -3,14 +3,14 @@ id: S0141
 aliases: [S0141]
 kind: lemma
 title: minimality equals hereditary rigidity; closed under sub-web exchange
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0140]
 related: [S0057]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: []
+referees: [attacks/round26-towers/05-referee-r25-03.md]
 superseded_by:
 tags: [exact, 2-adic, exchange]
 statement_sha: 2faa354e3b3680f9
@@ -28,6 +28,9 @@ Lemma 1.2 of route 03. The proof is counting terms: a cheaper decomposition of a
 
 `attacks/round25-exchange/03-compression.md` §1, Lemma 1.2.
 
+Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §10: Correct (re-derived).
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 03.
+- 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).

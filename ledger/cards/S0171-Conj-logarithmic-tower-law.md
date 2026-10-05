@@ -3,13 +3,13 @@ id: S0171
 aliases: [S0171]
 kind: conjecture
 title: logarithmic tower law: rank-attaining decompositions have depth e <= 2 log_2 |W_{e-1}|
-status: stated
+status: refuted
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0056, S0164, S0165]
 related: [S0112, S0106, S0170, S0057]
-proofs: []
+proofs: [attacks/round26-towers/02-tall-towers.md]
 referees: []
 superseded_by:
 tags: [exact, 2-adic, conjecture, exchange]
@@ -28,6 +28,9 @@ The tower form of Conj 10.7a ([[S0056]]) with an explicit constant: by Prop 10.7
 
 `attacks/round25-exchange/04-F2-dependence.md` Conj 3.9a.
 
+Refuted in its literal (presented-depth) form by [[S0383]] (round 26 route 02, §2 Prop 2.1/Cor 2.2): the perturbed deep chain $t=\mathbf 1_{H_0}+\sum k_ls_l$ ($k$ integral, from [[S0380]]) has a rank-attaining decomposition of depth $e=2L$ with $|W_{e-1}|=2L$, and $2L>2\log_2(2L)$ for $L\ge3$. Its $e^{\min}$ is $0$ ($\mathbf 1_{H_0}\in L_S(V)$), so only the every-presented-decomposition form fails. The corrected (exchange-stable, $e^{\min}$) form is equivalent to $A(M)\le2\log_2M$: [[S0384]].
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-05 refuted (literal form) by S0383, round 26 route 02; corrected exchange-stable form is S0384.
