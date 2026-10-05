@@ -6,8 +6,7 @@ The layer indicators `δ_{5,k}` are explicit combinations of the slot
 vectors (`dickeVec_five_*_eq`), so the slots span `Sym_5`
 (`span_slotFam_eq`), and six vectors spanning the six-dimensional `Sym_5`
 (`finrank_symSpace` of `Dicke.Span.Sym`) are linearly independent
-(`slotFam_linearIndependent`). `symSub` of `Dicke.Lift.Phi` and `symSpace`
-of `Dicke.Span.Sym` are the same subspace (`symSub_eq_symSpace`).
+(`slotFam_linearIndependent`).
 -/
 import Dicke.Lift.LiftMap
 import Dicke.Span.Sym
@@ -16,15 +15,6 @@ import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 namespace StabRank.Lift
 
 open Stabilizer
-
-theorem symSub_eq_symSpace (m : ℕ) : symSub m = symSpace m := by
-  apply le_antisymm
-  · rw [symSub_le_iff]
-    intro k
-    exact dickeVec_mem_symSpace m k
-  · rw [symSpace_le_iff]
-    intro k
-    exact dickeVec_mem_symSub m k
 
 /-- The six vectors `y_{p,β}` as one family. -/
 noncomputable def slotFam (pb : Fin 3 × ZMod 2) : Fin (2 ^ 5) → ℂ := slot pb.1 pb.2
@@ -68,8 +58,8 @@ theorem dickeVec_five_one_eq :
   ring
 
 /-- The slots span `Sym_5`. -/
-theorem symSub_five_le_span_slotFam : symSub 5 ≤ Submodule.span ℂ (Set.range slotFam) := by
-  rw [symSub_le_iff]
+theorem symSpace_five_le_span_slotFam : symSpace 5 ≤ Submodule.span ℂ (Set.range slotFam) := by
+  rw [symSpace_le_iff_nat]
   intro k
   have hm := slot_mem_span
   by_cases hk : k ≤ 5
@@ -92,8 +82,8 @@ theorem symSub_five_le_span_slotFam : symSub 5 ≤ Submodule.span ℂ (Set.range
     exact Submodule.zero_mem _
 
 /-- Each slot lies in `Sym_5`. -/
-theorem slot_mem_symSub (p : Fin 3) (β : ZMod 2) : slot p β ∈ symSub 5 := by
-  have h := dickeVec_mem_symSub 5
+theorem slot_mem_symSpace (p : Fin 3) (β : ZMod 2) : slot p β ∈ symSpace 5 := by
+  have h := dickeVec_mem_symSpace 5
   rcases zmod2_cases β with rfl | rfl
   · rw [slot_zero]
     match p with
@@ -107,13 +97,14 @@ theorem slot_mem_symSub (p : Fin 3) (β : ZMod 2) : slot p β ∈ symSub 5 := by
     | 2 => exact h 5
 
 /-- **The slots span exactly `Sym_5`.** -/
-theorem span_slotFam_eq : Submodule.span ℂ (Set.range slotFam) = symSub 5 :=
-  le_antisymm (Submodule.span_le.mpr (Set.range_subset_iff.mpr fun pb => slot_mem_symSub pb.1 pb.2))
-    symSub_five_le_span_slotFam
+theorem span_slotFam_eq : Submodule.span ℂ (Set.range slotFam) = symSpace 5 :=
+  le_antisymm
+    (Submodule.span_le.mpr (Set.range_subset_iff.mpr fun pb => slot_mem_symSpace pb.1 pb.2))
+    symSpace_five_le_span_slotFam
 
 /-- **The six slots are linearly independent**, hence a basis of `Sym_5`. -/
 theorem slotFam_linearIndependent : LinearIndependent ℂ slotFam := by
-  rw [linearIndependent_iff_card_eq_finrank_span, Set.finrank, span_slotFam_eq, symSub_eq_symSpace,
+  rw [linearIndependent_iff_card_eq_finrank_span, Set.finrank, span_slotFam_eq,
     finrank_symSpace]
   simp [Fintype.card_prod, ZMod.card]
 

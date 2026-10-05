@@ -4,9 +4,7 @@ for every `n ≥ 1`, in the integer form `S(4a + q) ≤ 3^a S(q)` with the small
 values `S(q) = q + 1`, `q ≤ 4`.
 
 The one-step lift `S(q + 5) ≤ 3 S(q + 1)` is `stabRankSub_symSub_add_five_le`
-of `Dicke.Lift.Lift` (Theorem `thm:lift` with `a = 1`), stated for the
-symmetric subspace `Lift.symSub`, which equals `symSpace` (`symSub_eq_symSpace`).
-This discharges `LiftStep` of `Dicke.Span.Finite` and specializes its bounds:
+of `Dicke.Lift.Lift` (Theorem `thm:lift` with `a = 1`). This discharges `LiftStep` of `Dicke.Span.Finite` and specializes its bounds:
 the spanning number, every symmetric vector, the middle layer `δ_{2m,m}`, and
 `T^{⊗ m}`. The exact value `S(5) = 6` follows (`stabRankSub_symSpace_five`),
 and the integer bound gives `S(6) ≤ 9`, `S(7) ≤ 12`, `S(8) ≤ 15`, `S(9) ≤ 18`,
@@ -20,22 +18,11 @@ namespace StabRank
 
 open Stabilizer
 
-theorem symSub_eq_symSpace (n : ℕ) : Lift.symSub n = symSpace n := by
-  apply le_antisymm
-  · rw [Lift.symSub, Submodule.span_le]
-    rintro _ ⟨k, rfl⟩
-    exact dickeVec_mem_symSpace n k
-  · rw [symSpace_le_iff]
-    intro k
-    exact Lift.dickeVec_mem_symSub n k
-
 /-- The one-step lift `S(n + 4) ≤ 3 S(n)`, `n ≥ 1`, from Theorem `thm:lift`. -/
 theorem liftStep : LiftStep := by
   intro n hn
   obtain ⟨q, rfl⟩ : ∃ q, n = q + 1 := ⟨n - 1, by omega⟩
-  have h := Lift.stabRankSub_symSub_add_five_le q
-  rw [symSub_eq_symSpace, symSub_eq_symSpace] at h
-  exact h
+  exact Lift.stabRankSub_symSub_add_five_le q
 
 /-- `S(4a + q) ≤ 3^a S(q)` for `q ≥ 1`. -/
 theorem stabRankSub_symSpace_lift (a q : ℕ) (hq : 1 ≤ q) :

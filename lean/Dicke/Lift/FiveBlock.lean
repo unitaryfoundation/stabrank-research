@@ -161,7 +161,7 @@ theorem fiveblock (z : ℂ) :
   rw [Fin.sum_univ_three, blockMap_pauliJ_zero, blockMap_pauliJ_one, blockMap_pauliJ_two]
   funext idx
   have hw := hammingWeight_le (digitsP 2 5 idx)
-  simp only [phiPow, Pi.add_apply, Pi.smul_apply, Pi.sub_apply, smul_eq_mul, slot0_zero,
+  simp only [phiPow_apply, Pi.add_apply, Pi.smul_apply, Pi.sub_apply, smul_eq_mul, slot0_zero,
     slot0_one, slot0_two, slot1_zero, slot1_one, slot1_two, sigma_zero, sigma_one, sigma_two,
     dickeVec_apply']
   generalize hammingWeight (digitsP 2 5 idx) = w at hw ⊢

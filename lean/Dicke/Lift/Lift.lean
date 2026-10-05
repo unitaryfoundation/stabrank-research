@@ -64,26 +64,26 @@ theorem liftLast_mem_span_liftSet {q : ℕ} (p : Fin 3) {S : Finset (Fin (2 ^ (q
 /-- **The one-block lift**: if `Sym_{q+1} ≤ span S`, then
     `Sym_{q+5} ≤ span (liftSet S)`. -/
 theorem symSub_le_span_liftSet {q : ℕ} {S : Finset (Fin (2 ^ (q + 1)) → ℂ)}
-    (hS : symSub (q + 1) ≤ Submodule.span ℂ (S : Set (Fin (2 ^ (q + 1)) → ℂ))) :
-    symSub (q + 5) ≤ Submodule.span ℂ (liftSet S : Set (Fin (2 ^ (q + 5)) → ℂ)) := by
+    (hS : symSpace (q + 1) ≤ Submodule.span ℂ (S : Set (Fin (2 ^ (q + 1)) → ℂ))) :
+    symSpace (q + 5) ≤ Submodule.span ℂ (liftSet S : Set (Fin (2 ^ (q + 5)) → ℂ)) := by
   apply symSub_le_of_forall_phiPow_mem
   intro z
   rw [phiPow_eq_sum_liftLast]
   refine Submodule.sum_mem _ fun p _ => Submodule.smul_mem _ _ ?_
-  exact liftLast_mem_span_liftSet p (hS (phiPow_mem_symSub z (q + 1)))
+  exact liftLast_mem_span_liftSet p (hS (phiPow_mem_symSpace z (q + 1)))
 
 /-! ### The spanning number of `Sym_m` -/
 
 /-- `χ(Sym_{q+5}) ≤ 3 χ(Sym_{q+1})`. -/
 theorem stabRankSub_symSub_add_five_le (q : ℕ) :
-    stabRankSub 2 (symSub (q + 5)) ≤ 3 * stabRankSub 2 (symSub (q + 1)) := by
-  obtain ⟨S, hcard, hstab, hspan⟩ := exists_span_of_stabRankSub (p := 2) (symSub (q + 1))
+    stabRankSub 2 (symSpace (q + 5)) ≤ 3 * stabRankSub 2 (symSpace (q + 1)) := by
+  obtain ⟨S, hcard, hstab, hspan⟩ := exists_span_of_stabRankSub (p := 2) (symSpace (q + 1))
   rw [← hcard]
   exact le_trans (stabRankSub_le_of_span (liftSet_isStabP hstab) (symSub_le_span_liftSet hspan))
     (liftSet_card_le S)
 
 /-- The spanning number `S(m) = χ(Sym_m)` of the paper. -/
-noncomputable def symSpan (m : ℕ) : ℕ := stabRankSub 2 (symSub m)
+noncomputable def symSpan (m : ℕ) : ℕ := stabRankSub 2 (symSpace m)
 
 theorem symSpan_add_five_le (q : ℕ) : symSpan (q + 5) ≤ 3 * symSpan (q + 1) :=
   stabRankSub_symSub_add_five_le q

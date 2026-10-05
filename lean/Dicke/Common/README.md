@@ -12,6 +12,7 @@ cases `isStabP_phiPow_zero/one/neg_one/I` in `Dicke/Span/Small.lean`) and
 `StabRank.symSpace m` (the span of `dickeVec m k`, `k ≤ m`, with
 `symSpace_le_iff`, `dickeVec_mem_symSpace`, `finrank_symSpace`, and
 `succ_le_stabRankSub_symSpace`). Import `Dicke.Span.Sym` and use these
-names rather than redefining them (`Dicke/Lift/Phi.lean` currently has its
-own `StabRank.Lift.phiPow` and `symSub`); `hammingWeight_le`, `wtStr`, and
+names rather than redefining them (`Dicke/Lift/Phi.lean` imports them and
+adds `phiPow_eq_sum_range`, `phiPow_add`, `sliceP_phiPow`, and
+`symSpace_le_iff_nat`); `hammingWeight_le`, `wtStr`, and
 `dickeVec_eq_zero_of_lt` are there too.
