@@ -62,6 +62,7 @@ import Dicke.Span.Submult
 import Dicke.Span.Middle
 import Dicke.Span.Small
 import Dicke.Span.Generic
+import Dicke.Span.Finite
 import Dicke.Span.Audit
 import Dicke.Layer.Hypergraph
 import Dicke.Layer.Restrict
@@ -77,3 +78,8 @@ import Dicke.Sym.Symmetry
 import Dicke.Sym.Block
 import Dicke.Sym.Gamma
 import Dicke.Sym.Audit
+import Dicke.Lift.Phi
+import Dicke.Lift.FiveBlock
+import Dicke.Lift.LiftMap
+import Dicke.Lift.Lift
+import Dicke.Lift.Audit

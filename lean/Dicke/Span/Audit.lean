@@ -7,6 +7,7 @@ import Dicke.Span.Submult
 import Dicke.Span.Middle
 import Dicke.Span.Small
 import Dicke.Span.Generic
+import Dicke.Span.Finite
 
 namespace StabRank
 
@@ -28,5 +29,8 @@ namespace StabRank
 #print axioms stabLines_finite
 #print axioms isGreatest_stabRankSub
 #print axioms thm_spanning_generic
+#print axioms stabRankSub_symSpace_le_finiteBound_of
+#print axioms finiteBound_le_real
+#print axioms stabRankSub_symSpace_le_real_of
 
 end StabRank
