@@ -174,11 +174,11 @@ graph LR
   S0313["S0313 c*_k0 = 0 forces c*_k = 0 for all k ≥ k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum"]:::proved
   S0314["S0314 slice monotonicity: chi(D^n_k) ≥ max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1))) [Lean]"]:::refereed
   S0315["S0315 D^n_k is not a stabilizer state for n ≥ 3, 0 ‹ k ‹ n; chi(D^n_k) ≥ 2 [Lean]"]:::refereed
-  S0316["S0316 Pauli symmetries of a target fix every term of every optimal decomposition up to sign [Lean partial]"]:::refereed
+  S0316["S0316 Pauli symmetries of a target fix every term of every optimal decomposition up to sign [Lean]"]:::refereed
   S0317["S0317 additive bound: chi(sum alpha |e_i1 + ... + e_ik›) ≥ sum ceil(m_j/2) - (k-1); gamma(a,b) ≥ ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W lower bound without a |0^m› term [Lean]"]:::refereed
   S0318["S0318 gamma(1,b) = gamma(2,b) = ceil(b/2); ceil(max(a,b)/2) ≤ gamma(a,b) ≤ ceil(a/2) ceil(b/2); gamma(3,3) ≤ 3"]:::proved
   S0319["S0319 gamma(3k,3l) ≤ 2kl + gamma(k,l); gamma(3^j,3^j) ≤ (9^j + 3)/4; gamma(5,5) ≤ 7"]:::proved
-  S0320["S0320 c**/4 ≤ c* ≤ c**/2; chi(D^n_2) ≥ gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) ≤ 2 chi(D^m_2) + gamma(m,m)"]:::proved
+  S0320["S0320 c**/4 ≤ c* ≤ c**/2; chi(D^n_2) ≥ gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) ≤ 2 chi(D^m_2) + gamma(m,m) [Lean partial]"]:::proved
   S0321["S0321 gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions"]:::proved
   S0322["S0322 gamma(3,4) = gamma(4,4) = 4"]:::deprecated
   S0323["S0323 gamma(3,5) = gamma(3,6) = 5"]:::proved

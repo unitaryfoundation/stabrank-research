@@ -12,7 +12,7 @@ proofs: [writeup/series/06e_w_product_additive.tex, attacks/dicke-program/proofs
 referees: [attacks/dicke-program/referees/referee-S0316-S0317.md]
 superseded_by:
 tags: [W-state, Dicke, symmetry, structure]
-lean: partial: Dicke.Sym.Symmetry.stabRankP_pauliProj_eq_of_anticomm, Dicke.Sym.Symmetry.symmetry_terms, Dicke.Sym.Commutant.IsStabP.eigen_or_anticomm_kill (the lemma proper: chi(Pi^eps_Q phi) = chi(phi) for both signs, and P s = +-s for every term s of every optimal decomposition; the two consequences for W_a (x) W_b and for delta_{n,k} are not stated separately)
+lean: proved: Dicke.Sym.Symmetry.stabRankP_pauliProj_eq_of_anticomm, Dicke.Sym.Symmetry.symmetry_terms, Dicke.Sym.Symmetry.symmetry_terms_eq, Dicke.Sym.Gamma.tensorP_wVec_terms_odd_odd, Dicke.Sym.Parity.dicke_terms_parity
 statement_sha: cc5aa8727aacfba3
 ---
 
@@ -36,3 +36,4 @@ Lean (2026-10-05): `Dicke.W.PauliProj.stabRankP_pauliProj_le`; axioms audited in
 - 2026-10-03 refereed Correct (`attacks/dicke-program/referees/referee-S0316-S0317.md`): status `proved` -> `refereed`. F4 (both cards): `uses` omits the Pauli projection lemma of Note 0 (Lemma 1), which has no card; the referee file reproves it.
 - 2026-10-05 `lean:` field added (partial).
 - 2026-10-05 Lean (`lean/Dicke/Sym/`): the lemma proper is formalized, `stabRankP_pauliProj_eq_of_anticomm` (the equality) and `symmetry_terms` (every term of an optimal decomposition is a `+-1`-eigenvector of `mu X^a Z^z`), from the commutant lemma `IsStabP.eigen_or_anticomm_kill` (a Hermitian Pauli either has a stabilizer state as a `+-1`-eigenvector or anticommutes with a Lagrangian element of it); axioms audited in `lean/Dicke/Sym/Audit.lean`. `lean:` field updated.
+- 2026-10-05 Lean, the consequences: `tensorP_wVec_terms_odd_odd` (every term of an optimal decomposition of `W_a (x) W_b` is a `-1`-eigenvector of `Z_L` and `Z_R` and vanishes off the bidegree (odd, odd) strings) and `dicke_terms_parity` (every term of an optimal decomposition of `delta_{n,k}`, any `k`, vanishes off the strings of weight `== k mod 2`), both through `symmetry_terms_eq` (the sign of a term is the sign of the target). `lean:` field: partial -> proved.

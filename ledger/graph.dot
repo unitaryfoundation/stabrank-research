@@ -168,11 +168,11 @@ digraph ledger {
   S0313 [label="S0313\nc*_k0 = 0 forces c*_k = 0 for all k >= k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum", fillcolor="#bcd8f5", color="#1565c0"];
   S0314 [label="S0314\nslice monotonicity: chi(D^n_k) >= max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1))) [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
   S0315 [label="S0315\nD^n_k is not a stabilizer state for n >= 3, 0 < k < n; chi(D^n_k) >= 2 [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
-  S0316 [label="S0316\nPauli symmetries of a target fix every term of every optimal decomposition up to sign [Lean partial]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
+  S0316 [label="S0316\nPauli symmetries of a target fix every term of every optimal decomposition up to sign [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
   S0317 [label="S0317\nadditive bound: chi(sum alpha |e_i1 + ... + e_ik>) >= sum ceil(m_j/2) - (k-1); gamma(a,b) >= ceil(a/2) + ceil(b/2) - 1; k = 1 is the weighted W lower bound without a |0^m> term [Lean]", fillcolor="#b7e4b7", color="#2e7d32", peripheries=2];
   S0318 [label="S0318\ngamma(1,b) = gamma(2,b) = ceil(b/2); ceil(max(a,b)/2) <= gamma(a,b) <= ceil(a/2) ceil(b/2); gamma(3,3) <= 3", fillcolor="#bcd8f5", color="#1565c0"];
   S0319 [label="S0319\ngamma(3k,3l) <= 2kl + gamma(k,l); gamma(3^j,3^j) <= (9^j + 3)/4; gamma(5,5) <= 7", fillcolor="#bcd8f5", color="#1565c0"];
-  S0320 [label="S0320\nc**/4 <= c* <= c**/2; chi(D^n_2) >= gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) <= 2 chi(D^m_2) + gamma(m,m)", fillcolor="#bcd8f5", color="#1565c0"];
+  S0320 [label="S0320\nc**/4 <= c* <= c**/2; chi(D^n_2) >= gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) <= 2 chi(D^m_2) + gamma(m,m) [Lean partial]", fillcolor="#bcd8f5", color="#1565c0", peripheries=2];
   S0321 [label="S0321\ngamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions", fillcolor="#bcd8f5", color="#1565c0"];
   S0322 [label="S0322\ngamma(3,4) = gamma(4,4) = 4", fillcolor="#f5b7b1", color="#b71c1c"];
   S0323 [label="S0323\ngamma(3,5) = gamma(3,6) = 5", fillcolor="#bcd8f5", color="#1565c0"];
