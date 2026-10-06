@@ -3,14 +3,14 @@ id: S0381
 aliases: [S0381]
 kind: theorem
 title: worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0100, S0101, S0103, S0106, S0380]
-related: [S0156, S0157, S0132, S0131, S0155, S0105, S0125]
+uses: [S0100, S0101, S0103, S0380, S0392]
+related: [S0156, S0157, S0132, S0131, S0155, S0105, S0125, S0106]
 proofs: [attacks/round26-towers/02-tall-towers.md]
-referees: []
+referees: [attacks/round27-genericity/01-referee-A.md, attacks/round27-genericity/02-referee-B.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, lattice]
 statement_sha: 75035be32c0734d8
@@ -28,6 +28,10 @@ $\le$: $e^{\min}(t)$ is a minimum over rank-attaining spans $V'$ of $e^{\min}(V'
 
 `attacks/round26-towers/02-tall-towers.md` §1, Theorem 1.4. Coordinator re-checked (2026-10-05 message).
 
+Refereed 2026-10-06 by two independent referees (round 27, `attacks/round27-genericity/01-referee-A.md`, `02-referee-B.md`): **Correct** in both directions, including the "more precisely" clause (stated here without the route's "$t-ut_0\in L_S(V)$ for an odd integer $u$", which is also proved). Notes: any stabilizer basis of $V$ works in the ($\ge$) direction (lattice-maximality is harmless but unnecessary); the odd integer $u=\prod_xN(b_x)$ clears denominators and is a unit of $R$; the ($\le$) direction is [[S0100]]'s definition plus [[S0103]] on each rank-attaining span. Adversaries S0105, the deep chain (S0055/S0108), the sieve pair (S0182) and S0183 versus S0421 are all consistent (the theorems speak about perturbed targets, the adversaries about given ones).
+
 ## History
 
 - 2026-10-05 created in round 26 by agent 02.
+- 2026-10-06 round 27: `uses:` re-pointed from the question S0106 to the definition card S0392 (only the notation A(M) is used); S0106 kept in related.
+- 2026-10-06 refereed Correct by referees A and B of round 27; status set to refereed.

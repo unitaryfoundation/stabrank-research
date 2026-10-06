@@ -3,14 +3,14 @@ id: S0380
 aliases: [S0380]
 kind: theorem
 title: rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0100, S0101, S0141]
 related: [S0171, S0172, S0147, S0165, S0169, S0159, S0208, S0143]
 proofs: [attacks/round26-towers/02-tall-towers.md]
-referees: []
+referees: [attacks/round27-genericity/01-referee-A.md, attacks/round27-genericity/02-referee-B.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, genericity]
 statement_sha: 032f3935c48dd25a
@@ -28,6 +28,9 @@ For fixed $n$ there are finitely many stabilizer rays, so the vectors of $V$ of 
 
 `attacks/round26-towers/02-tall-towers.md` §1, Lemma 1.1 and Theorem 1.2. Coordinator re-checked the grid lemma (2026-10-05 message).
 
+Refereed 2026-10-06 by two independent referees (round 27, `attacks/round27-genericity/01-referee-A.md`, `02-referee-B.md`): **Correct**, full re-derivations of Lemma 1.1 and items (1) to (4). Notes recorded there, no statement change: in the basis variant "integral" means $R$-integral unless the basis lies in $\mathbb Z[i]^{2^n}$ (stabilizer bases do); the independence of the terms of a rank-attaining decomposition in (2) is immediate and does not need [[S0141]], which is used only for "hereditarily rigid" in (1); the perturbation preserves only the negative valuations (depth, deep web, classes $J_j$ for $j<e$), not shallow coefficients or carries; for full valuation profiles below $2m$ the same proof works with the grid $2^m\{0,\dots,K\}^M$.
+
 ## History
 
 - 2026-10-05 created in round 26 by agent 02.
+- 2026-10-06 refereed Correct by referees A and B of round 27; status set to refereed.

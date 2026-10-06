@@ -55,11 +55,7 @@ Theorem-kind cards whose proof has not been attached.
 
 These are 'proved modulo X'. They become unconditional when X does.
 
-- [[S0381-worst-exchange-depth-equals-A-of-M|S0381]] **worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)** (theorem, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
-- [[S0382-exchange-laws-equivalent-to-A-of-M|S0382]] **the universal exchange laws S0156 and S0157 and hypothesis E-star are equivalent to growth bounds on A(M)** (proposition, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
-- [[S0384-exchange-stable-tower-law-iff-A-le-2log|S0384]] **the exchange-stable tower law e <= 2 log2 |W_(e-1)| is equivalent to A(M) <= 2 log2 M** (proposition, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
-- [[S0421-least-dim-amax-3-is-4|S0421]] **answer to S0187 - the least dimension with a_max >= 3 is 4, and a_max <= floor(log2 dim V) + 1 is false** (theorem, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
-- [[S0422-A-of-M-nondecreasing|S0422]] **A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)** (lemma, `attacks/round26-towers`) — rests on [[S0106-Q-growth-of-max-exchange-depth|S0106]] (open)
+- [[S0382-exchange-laws-equivalent-to-A-of-M|S0382]] **the universal exchange laws S0156 and S0157 and hypothesis E-star are equivalent to growth bounds on A(M)** (proposition, `attacks/round26-towers`) — rests on [[S0156-Conj-universal-exchange-law-polynomial|S0156]] (open)
 
 ## Proved, awaiting a referee
 
@@ -161,8 +157,8 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S0362-product-pieces-need-3-ray-spans|S0362]] **three product pieces for psi tensor psi' force both factors into 3-ray spans** (lemma, `attacks/round26-towers`) — declared proved
 - [[S0363-rigid-span-generic-multiplicativity|S0363]] **rigid 2-dim spans are generically multiplicative - chi(psi tensor psi) = 4 for all but finitely many rays psi of V** (theorem, `attacks/round26-towers`) — declared proved
 - [[S0364-sieve-tower-restriction-chain|S0364]] **restriction chain for the sieve tower - chi(t_2^(n0) tensor m) >= chi(u tensor m) >= chi(u' tensor m)** (lemma, `attacks/round26-towers`) — declared proved
-- [[S0380-rank-attainment-generic-in-span|S0380]] **rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)** (theorem, `attacks/round26-towers`) — declared proved
 - [[S0383-perturbed-deep-chain-rank-attaining|S0383]] **perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0384-exchange-stable-tower-law-iff-A-le-2log|S0384]] **the exchange-stable tower law e <= 2 log2 |W_(e-1)| is equivalent to A(M) <= 2 log2 M** (proposition, `attacks/round26-towers`) — declared proved
 - [[S0385-reformulations-of-the-K3-lattice-lemma|S0385]] **reformulations of the K<=3 lattice lemma** (theorem, `attacks/round26-towers`) — declared proved
 - [[S0387-single-protrusion-quadric-chains-have-lattice-depth--2|S0387]] **single-protrusion quadric chains have lattice depth <= 2** (theorem, `attacks/round26-towers`) — declared proved
 - [[S0391-single-class-unit-lifts-restated|S0391]] **single-class unit lifts - minimality-free reformulation, parity, 2-point graph and component bounds** (theorem, `attacks/round26-towers`) — declared proved
@@ -175,6 +171,8 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S0406-layer-no-Z-only-split-tree|S0406]] **for k >= 2 and large n the layer 1_{Lambda_k} has no split tree with only Z-type steps** (proposition, `attacks/round26-towers`) — declared proved
 - [[S0408-pascal-defect-inequality|S0408]] **Pascal defect inequality for Dicke ranks - two consecutive tight steps force chi(D^(n-1)_(k-1)) = chi(D^(n-2)_(k-2))** (proposition, `attacks/round26-towers`) — declared proved
 - [[S0420-single-flat-smith-bound-corrected|S0420]] **single-flat Smith bound corrected - a_max <= v(det N') - (M-2) for mu4 phases and v(det N') - 2(M-2) for real phases** (proposition, `attacks/round26-towers`) — declared proved
+- [[S0421-least-dim-amax-3-is-4|S0421]] **answer to S0187 - the least dimension with a_max >= 3 is 4, and a_max <= floor(log2 dim V) + 1 is false** (theorem, `attacks/round26-towers`) — declared proved
+- [[S0422-A-of-M-nondecreasing|S0422]] **A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)** (lemma, `attacks/round26-towers`) — declared proved
 - [[S0423-separating-configurations|S0423]] **separating configurations - a 2^k-point configuration on which all phase ratios to tau_l are characters bounds the depth of tau_l by 2k** (lemma, `attacks/round26-towers`) — declared proved
 - [[S0424-full-image-character-families-log-shallow|S0424]] **full-image character families on one flat have a_max <= 2 ceil(log2 M), tight for the sieve tower** (theorem, `attacks/round26-towers`) — declared proved
 - [[S0425-single-flat-dim-le-4-amax-le-4|S0425]] **single-flat spans of dimension <= 4 have a_max <= 4, and real single-flat spans of dimension 5 have a_max <= 4** (theorem, `attacks/round26-towers`) — declared proved

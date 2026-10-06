@@ -7,8 +7,8 @@ status: proved
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0100, S0106]
-related: [S0421, S0381]
+uses: [S0100, S0392]
+related: [S0421, S0381, S0106]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
 referees: []
 superseded_by:
@@ -31,3 +31,4 @@ A stabilizer state restricted to a coordinate hyperplane is a stabilizer state o
 ## History
 
 - 2026-10-05 created in round 26 by agent 04 (route 04).
+- 2026-10-06 round 27: `uses:` re-pointed from the question S0106 to the definition card S0392 (only the notation A(M) is used); S0106 kept in related.

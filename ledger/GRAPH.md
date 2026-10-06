@@ -214,11 +214,11 @@ graph LR
   S0362["S0362 three product pieces for psi tensor psi' force both factors into 3-ray spans"]:::proved
   S0363["S0363 rigid 2-dim spans are generically multiplicative - chi(psi tensor psi) = 4 for all but finitely many rays psi of V"]:::proved
   S0364["S0364 restriction chain for the sieve tower - chi(t_2^(n0) tensor m) ≥ chi(u tensor m) ≥ chi(u' tensor m)"]:::proved
-  S0380["S0380 rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)"]:::proved
-  S0381["S0381 worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)"]:::stated
+  S0380["S0380 rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)"]:::refereed
+  S0381["S0381 worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)"]:::refereed
   S0382["S0382 the universal exchange laws S0156 and S0157 and hypothesis E-star are equivalent to growth bounds on A(M)"]:::stated
   S0383["S0383 perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)"]:::proved
-  S0384["S0384 the exchange-stable tower law e ≤ 2 log2 |W_(e-1)| is equivalent to A(M) ≤ 2 log2 M"]:::stated
+  S0384["S0384 the exchange-stable tower law e ≤ 2 log2 |W_(e-1)| is equivalent to A(M) ≤ 2 log2 M"]:::proved
   S0385["S0385 reformulations of the K≤3 lattice lemma"]:::proved
   S0386["S0386 target-relative exchange law (0/1 targets)"]:::open
   S0387["S0387 single-protrusion quadric chains have lattice depth ≤ 2"]:::proved
@@ -226,6 +226,7 @@ graph LR
   S0389["S0389 properties of single-class unit lifts (parity, connected graphs)"]:::deprecated
   S0390["S0390 Conj - single-class law - every unit lift has height at most 2 log2 J"]:::open
   S0391["S0391 single-class unit lifts - minimality-free reformulation, parity, 2-point graph and component bounds"]:::proved
+  S0392["S0392 A(M) - the worst lattice exponent over stabilizer spans of dimension M"]:::refereed
   S0400["S0400 Pauli-symmetric targets - every sub-web is trivially invariant and S0203 gives nothing"]:::proved
   S0401["S0401 pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no)"]:::proved
   S0402["S0402 bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)"]:::proved
@@ -236,8 +237,8 @@ graph LR
   S0407["S0407 does some minimal-depth rank-attaining decomposition of the layer have a non-trivially Pauli-invariant deep sub-web?"]:::open
   S0408["S0408 Pascal defect inequality for Dicke ranks - two consecutive tight steps force chi(D^(n-1)_(k-1)) = chi(D^(n-2)_(k-2))"]:::proved
   S0420["S0420 single-flat Smith bound corrected - a_max ≤ v(det N') - (M-2) for mu4 phases and v(det N') - 2(M-2) for real phases"]:::proved
-  S0421["S0421 answer to S0187 - the least dimension with a_max ≥ 3 is 4, and a_max ≤ floor(log2 dim V) + 1 is false"]:::stated
-  S0422["S0422 A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)"]:::stated
+  S0421["S0421 answer to S0187 - the least dimension with a_max ≥ 3 is 4, and a_max ≤ floor(log2 dim V) + 1 is false"]:::proved
+  S0422["S0422 A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)"]:::proved
   S0423["S0423 separating configurations - a 2^k-point configuration on which all phase ratios to tau_l are characters bounds the depth of tau_l by 2k"]:::proved
   S0424["S0424 full-image character families on one flat have a_max ≤ 2 ceil(log2 M), tight for the sieve tower"]:::proved
   S0425["S0425 single-flat spans of dimension ≤ 4 have a_max ≤ 4, and real single-flat spans of dimension 5 have a_max ≤ 4"]:::proved
@@ -1388,8 +1389,8 @@ graph LR
   S0100 --> S0381
   S0101 --> S0381
   S0103 --> S0381
-  S0106 --> S0381
   S0380 --> S0381
+  S0392 --> S0381
   S0156 -.-> S0381
   S0157 -.-> S0381
   S0132 -.-> S0381
@@ -1397,6 +1398,7 @@ graph LR
   S0155 -.-> S0381
   S0105 -.-> S0381
   S0125 -.-> S0381
+  S0106 -.-> S0381
   S0381 --> S0382
   S0151 --> S0382
   S0152 --> S0382
@@ -1477,6 +1479,15 @@ graph LR
   S0148 -.-> S0391
   S0110 -.-> S0391
   S0171 -.-> S0391
+  S0100 --> S0392
+  S0103 --> S0392
+  S0106 -.-> S0392
+  S0381 -.-> S0392
+  S0382 -.-> S0392
+  S0384 -.-> S0392
+  S0421 -.-> S0392
+  S0422 -.-> S0392
+  S0426 -.-> S0392
   S0001 --> S0400
   S0041 --> S0400
   S0203 --> S0400
@@ -1571,9 +1582,10 @@ graph LR
   S0384 -.-> S0421
   S0105 -.-> S0421
   S0100 --> S0422
-  S0106 --> S0422
+  S0392 --> S0422
   S0421 -.-> S0422
   S0381 -.-> S0422
+  S0106 -.-> S0422
   S0100 --> S0423
   S0101 --> S0423
   S0120 --> S0423
