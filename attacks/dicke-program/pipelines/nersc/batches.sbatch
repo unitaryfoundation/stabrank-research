@@ -41,14 +41,18 @@ todo() {
 }
 todo > $LOGS/batches/todo_${LO}_${HI}_${I}_${NP}_$SLURM_JOB_ID.txt
 echo "BATCHES_TODO $(wc -l < $LOGS/batches/todo_${LO}_${HI}_${I}_${NP}_$SLURM_JOB_ID.txt)"
-timeout -k 120 40800 bash -c '
+# 11 h of batches, then at most one hour of housekeeping and the resubmission (part 6's first wave lost its
+# resubmission on 2026-10-05: the recount over all indices and a grep over every batch log on CFS outgrew
+# the 40 minutes left after an 11.3 h loop)
+timeout -k 120 39600 bash -c '
   cat '"$LOGS/batches/todo_${LO}_${HI}_${I}_${NP}_$SLURM_JOB_ID.txt"' | xargs -P '"$WORKERS"' -I{} sh -c '"'"'
     python batch5.py D72 {} '"$FLAGS"' > '"$LOGS"'/batches/batch_{}.log 2>&1; rc=$?; [ $rc -eq 0 ] || echo "batch {} rc=$rc"
   '"'"''
 echo "LOOP_EXIT $? $(date -u +%FT%TZ)"
-LEFT=$(todo | wc -l)
-echo "BATCHES_LEFT $LEFT records $(ls results/D72_rank5/batch_*.json 2>/dev/null | wc -l)"
-grep -l "DECOMPOSITION FOUND" $LOGS/batches/batch_*.log 2>/dev/null | head -3
+TODO=$LOGS/batches/todo_${LO}_${HI}_${I}_${NP}_$SLURM_JOB_ID.txt
+LEFT=$(while read k; do [ -s results/D72_rank5/batch_$k.json ] || echo $k; done < $TODO | wc -l)
+echo "BATCHES_LEFT $LEFT of $(wc -l < $TODO) in this job's list"
+while read k; do grep -l "DECOMPOSITION FOUND" $LOGS/batches/batch_$k.log 2>/dev/null; done < $TODO | head -3
 if [ "$LEFT" -gt 0 ]; then
   if [ "$RESUB" -lt "$MAXRESUB" ]; then
     echo "RESUBMIT range $RANGE part $PART resub $((RESUB + 1))"
