@@ -363,7 +363,7 @@ All records live in `results/` with sha256 fields; logs in `results/logs/`.
 | analysis_psi44.json | the same for the (4,4) list, 597 orbits | e916ffceb34087b2 |
 | time_rank3_6q_gg_3_3_0.json | C_3(6) = 1,267 s on one six-qubit projection | timing only |
 
-## 7. Rank-5 campaign on Perlmutter (2026-10-03, in progress)
+## 7. Rank-5 campaign on Perlmutter (2026-10-03 to 2026-10-05, stopped at the measurement stage)
 
 Targets: the rank-5 decision at (4,5) (gamma(4,5) in {5, 6}) and the rank-5 exclusions at
 (3,7), (3,8), (4,6). All four reduce to the complete list of five-term decompositions of
@@ -453,10 +453,10 @@ since every decomposition is listed at every Lagrangian item of every non-basis 
 | 59323820 sd-wprod-val-rewrite | regression after the phase-1 rewrite (7.5): 16,080 and 11,208 as exact sets; item classes and k = 5 certificate of gg_2_2 | 16,080 IDENTICAL (record sha256 9bb252df6b6b7d70; phase 2 resumed from the earlier checkpoints, so rerun clean in 59367098) and 11,208 IDENTICAL (sha256 4ff7a81dfde7944b); gg_2_2 certificate k = 5 sha256 7e8ee3e5b8bd5444 (4 covered top states, 4 five-term complements of phi, 144 sub-level complements) [1.0] |
 | 59323823 sd-wprod-val-subsym-22b | phase 1 of gg_2_2 at k = 5 at representatives 0, 2, 8, 10 with and without the reduction; term-index sets must agree | failed after 161 s: `fullsym` was not bound in the forked worker (imported inside `run_top` only); module-level import, smoke run with 2 workers on a login node (28,518 worker rows re-verified) [0.05] |
 | 59367098 sd-wprod-val-subsym-22c | the same, preceded by a clean-directory `runtop gg_2_2 4` regression | timed out at 2 h: the clean regression gave 16,080 IDENTICAL (record sha256 6b88adad50867344, 1,202 s, the rewritten phase 2 exercised); the reduced leg finished (710 orbit tasks in 3,449 s, about 620 CPU-s per orbit representative; AllDec(v, 4) = 19,773 / 45,768 / 217,350 / 37,435 at representatives 0 / 2 / 8 / 10, merges 18 to 33 s); the unreduced leg reached 1,254 of 1,920 (1.9 s wall per sub-item so far, the class-2 sub-items last) [2.0] |
-| 59379892 sd-wprod-val-subsym-22d | resume of the unreduced leg (666 sub-items) and `compare-parts`, 6 h | pending |
+| 59379892 sd-wprod-val-subsym-22d | resume of the unreduced leg (666 sub-items) and `compare-parts`, 6 h | IDENTICAL at all four representatives (pool bases 16,605 / 42,600 / 106,246 / 34,267): the sub-level reduction is validated exactly; the unreduced 1,920 sub-items cost about 400 CPU-s each at four qubits [1.02] |
 | 59323824 sd-wprod-meas-23c | representative 13 of gg_2_3 through phase 2: size of AllDec(v, 4), phase-2 cost | cancelled (dependency never satisfied) [0] |
 | 59367099 sd-wprod-meas-23d | the same | cancelled (dependency) [0] |
-| 59379893 sd-wprod-meas-23e | the same, 6 h | queued after val-subsym-22d |
+| 59379893 sd-wprod-meas-23e | the same, 6 h | timed out with 7 OOM kills (peak 476 GiB at 128 workers): 323 of 376 sub-item orbits of phase 1 done, see the end of 7.4 [6.0] |
 
 ### 7.5 Phase-1 data flow (rewritten 2026-10-04)
 
@@ -524,6 +524,29 @@ each. Charged so far on sd-wprod: 12.9 node-hours. Order of the next steps, if t
 continues: the phase-1 rewrite; the completed with/without comparison at gg_2_2 in a 2 h
 regular job; one full representative of gg_2_3 through phase 2 (checkpointed, about 5
 node-hours) to measure the base-list sizes; only then the full submission.
+
+Measurement of 2026-10-05 (job 59379893, representative 13 of gg_2_3, chi(v) = 3, stabilizer
+of order 12, 376 sub-item orbits, 128 workers, 6 h, rewritten data flow of 7.5). Per sub-item
+orbit: class 3 (276 done) 1,530 to 2,971 CPU-s, mean 2,180, with 110,614 to 169,953 four-term
+decompositions of v found at each and up to 1,004,721 rows after the orbit mapping; class 2
+(40 done) 10,815 to 11,760 CPU-s, mean 11,260, with 395,122 found at each and up to 2,172,968
+rows; the 5 class-1 sub-items skipped by the certificate cost about 50 s each for their
+classification. The 323 finished orbits took 292 CPU-h; the 53 left are the heavy tail, so
+phase 1 of this one representative is about 450 CPU-h = 3.5 node-hours, and the node ran out
+of memory at 128 workers (peak 476 GiB, 7 workers killed), so a run needs 64 workers or
+less per node at the same node-hours. Full-run estimate for AllDec(gg_2_3, 5): phase 1 from
+285 node-hours (class-weighted: 39,200 class-3 and 4,080 class-2 orbits at the reduction
+factor 3.38) to 405 node-hours (the per-orbit mean of representative 13 times 43,406
+orbits); phase 2 unmeasured, over rank-4 base lists of order 1e7 or more per representative
+(177M rows before the union at 323 orbits of representative 13), 50 to 250 node-hours at
+30 ms per base; in total 340 to 650 node-hours, before the one-up lift to gg_2_4 and the
+all-visible lift to gg_3_4 that the gamma(4,5) decision still needs. Charged on the campaign:
+23.0 node-hours; remaining under the 500 cap: 477. Verdict: no-go for gamma(4,5) by this
+route within the cap, and therefore for (3,7), (3,8), and (4,6), which need the same list.
+What is in hand: both engines validated at (g_2 x g_2, 4) and the item engine at
+(g_2 x g_3, 4) in the production configuration, the coverage certificates, the exact
+sub-level reduction validated with and without at four representatives, and the measured
+unit costs above.
 
 | 59289728 sd-wprod-cover-23 | coverage certificate (7.3); 59289461 cancelled before start | k = 4 only (comma truncation), one worker, 2,489 s: 0 symmetry items at the top, 32 covered states, 0 four-term decompositions of phi inside covered u basis; sub-level: 147 of 376 representatives have class-1 sub-items, covered states up to 54 with the symmetry items counted, 55 complement decompositions; record sha256 9e0ffc96927bad75 [0.69] |
 | 59289462 sd-wprod-val-runtop-22 | `runtop gg_2_2 4` (phased run) vs the 16,080 | 16,080, identical as sets (record sha256 eed96b12a68e4629); 1,204 s, almost all in phase 0 at the 8 class-2 representatives, phase 2 27 s [0.33] |
