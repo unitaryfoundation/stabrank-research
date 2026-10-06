@@ -1,6 +1,6 @@
 % Private working note. Not for circulation. Conventions follow Note 0 of the
-% series (notes/series); the preamble is that of the series.
-\input{../../notes/series/preamble}
+% series (writeup/series in stabrank-research); the preamble is that of the series.
+\input{../../../../writeup/series/preamble}
 
 \newcommand{\Lag}{\mathcal{L}}
 \newcommand{\Dict}{\mathcal{D}}
@@ -253,8 +253,17 @@ soundness argument of Note~6e, Proposition~8, extended to non-optimal
 decompositions as described in \texttt{alldec.py}, with the branches
 needed at each item determined by the precheck. The independent
 enumeration of the same list by the chain of
-\texttt{proofs/gamma\_3b\_data} (item method at excess zero) is the
-cross-check, compared when that chain completes.
+\texttt{proofs/gamma\_3b\_data} (item method at excess zero on $g_2
+\otimes g_3$, all $1\,984$ items through $376$ orbit representatives,
+content digest \texttt{29930ae532d7b816}) completed on October 3 and
+agrees with the one-up list exactly: $11\,208$ decompositions in each,
+$11\,208$ in common as sets of normalized term sets, none only in one of
+them (\texttt{results/logs/compare\_gg\_2\_3.log}). The two enumerations
+share no step beyond the five-qubit dictionary and the rank-$3$
+enumerator of Note~6e, so the completeness of the $(3,4)$ list, and with
+it of the $(4,4)$ list and of the exclusions at $(3,5)$ and $(4,5)$, rests
+on two independent computations. The chain's own lifts certify
+$\chi(g_2 \otimes g_4) \geq 5$ and $\chi(g_2 \otimes g_5) \geq 5$ as well.
 
 \section{Proofs}
 

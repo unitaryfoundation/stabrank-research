@@ -11,6 +11,8 @@ depth filter (RANK5_DESIGN.md, sections 3 and 4; kernel cpp/src/dicke_census.cpp
     python census5.py D72 work                             # per-pivot work model -> data/pivot_work_D72.json
     python census5.py D72 ranges --target-s S --ns-per-step NS   # work units of about S seconds for the pod chain
     python census5.py D72 merge                            # tile check, merged survivors -> data/census5_D72_5_merged.json
+    python census5.py D72 summary                          # tile check and counts without the survivor list -> census5_D72_5_summary.json
+    python census5.py D72 cache                            # per-unit cover caches data/census5_cache/<unit>.npy (+ .sha) for the stage A batches
     python census5.py D72 recheck --recheck K --recheck-seed S   # re-run K units and compare content hashes
 
 The enumeration is the pivot/partner loop of step_l_census.py (one pivot per
@@ -299,7 +301,8 @@ def units(C, model, target_s, ns_per_step, overhead_s=0.5, r=5, log=print):
 
 def census5_files(which, r=5):
     import glob
-    return sorted(f for f in glob.glob(os.path.join(DATA, f"census5_{which}_{r}_*.json")) if "merged" not in f)
+    return sorted(f for f in glob.glob(os.path.join(DATA, f"census5_{which}_{r}_*.json"))
+                  if "merged" not in f and "summary" not in f)
 
 
 def merge(C, r=5, log=print):
@@ -379,6 +382,151 @@ def merge(C, r=5, log=print):
         f"depth histogram {out['depth_hist']}, {len(dep)} dependent, {cand} candidates, {secs / 3600:.1f} CPU-h; "
         f"{'complete' if not problems else 'INCOMPLETE'}; content sha256 {out['content_sha256'][:16]}; wrote {path}")
     for p in problems:
+        log("  " + p)
+    return problems
+
+
+def _summary_file(args):
+    """The per-file facts of the summary (worker): name, problems, pivots,
+    partners, n_partners_total, content hash, counts, keys, depth histogram."""
+    fn, which, r = args
+    rec = json.load(open(fn))
+    name = os.path.basename(fn)
+    problems = []
+    if rec.get("which") != which or rec.get("r") != r:
+        return {"name": name, "problems": [f"{name}: not a {which} {r}-cover census"], "skip": True}
+    if sha256_json({k: rec[k] for k in CONTENT_KEYS}) != rec.get("content_sha256"):
+        problems.append(f"{name}: content hash does not match its content")
+    if len(rec["covers"]) != rec["survivors"]:
+        problems.append(f"{name}: survivors {rec['survivors']} but {len(rec['covers'])} covers listed")
+    return {"name": name, "problems": problems, "skip": False, "pivots": rec["pivots"], "partners": rec["partners"],
+            "n_partners_total": rec.get("n_partners_total"), "content_sha256": rec["content_sha256"],
+            "survivors": rec["survivors"], "discarded": rec["discarded"], "candidates": rec["candidates"],
+            "seconds": rec["seconds"], "dependent": len(rec["dependent_found_by_kernel"]),
+            "depth_hist": rec["depth_hist"], "keys": {k: json.dumps(rec.get(k)) for k in ("min_depth", "dictionary_sha256", "kernel", "N", "seed")}}
+
+
+CACHE = os.path.join(DATA, "census5_cache")
+
+
+def _cache_file(args):
+    """Worker: the covers of one unit file as data/census5_cache/<name>.npy
+    (int32, survivors x r) with the sidecar <name>.sha holding the verified
+    content hash; skipped when the sidecar already holds the file's hash."""
+    fn, r = args
+    name = os.path.basename(fn)
+    npy, sha = os.path.join(CACHE, name + ".npy"), os.path.join(CACHE, name + ".sha")
+    rec = json.load(open(fn))
+    if sha256_json({k: rec[k] for k in CONTENT_KEYS}) != rec.get("content_sha256"):
+        return name, "content hash does not match"
+    if os.path.exists(sha) and open(sha).read().strip() == rec["content_sha256"] and os.path.exists(npy):
+        return name, "present"
+    arr = np.array(rec["covers"], dtype=np.int32).reshape(-1, r)
+    if len(arr) != rec["survivors"]:
+        return name, f"survivors {rec['survivors']} but {len(arr)} covers"
+    np.save(npy + ".tmp.npy", arr)
+    os.replace(npy + ".tmp.npy", npy)
+    with open(sha, "w") as f:
+        f.write(rec["content_sha256"] + "\n")
+    return name, f"cached {len(arr)}"
+
+
+def cache(C, r=5, log=print, procs=None):
+    """Build the per-unit cover caches (deep5.load_unit reads them by memory
+    map, so a stage A batch reads its 20,000 covers instead of parsing a
+    unit file of up to 2.7 GB); parallel over files. Returns the problems."""
+    os.makedirs(CACHE, exist_ok=True)
+    files = census5_files(C.which, r)
+    procs = procs or min(16, os.cpu_count() or 1)
+    from multiprocessing import Pool
+    with Pool(procs) as pool:
+        out = pool.map(_cache_file, [(fn, r) for fn in files], chunksize=1)
+    problems = [f"{n}: {m}" for n, m in out if not (m == "present" or m.startswith("cached"))]
+    log(f"cache: {sum(1 for _, m in out if m.startswith('cached'))} units written, "
+        f"{sum(1 for _, m in out if m == 'present')} present, {len(problems)} problems")
+    for pr in problems:
+        log("  " + pr)
+    return problems
+
+
+def summary(C, r=5, log=print, procs=None):
+    """The merge without the concatenated survivor list: checks the tiling
+    of the unit files (pivots and partner chunks), their content hashes and
+    common settings, sums the counts, and writes census5_<which>_<r>_summary.json
+    with one line per unit (file, content hash, survivors), the depth
+    histogram, and a content hash over the per-unit hashes. The survivor
+    lists stay in the unit files, which the stage A batches read by name and
+    hash. The per-file pass (42 GB of unit files at D(7,2)) runs in
+    `procs` processes (default 16). Returns the
+    problems (empty when the summary is complete)."""
+    problems, units = [], []
+    n_total = C.n_pivots()
+    covered = {}
+    keys = {"min_depth": set(), "dictionary_sha256": set(), "kernel": set(), "N": set(), "seed": set()}
+    hist, discarded, cand, secs, survivors, dep = {}, 0, 0, 0.0, 0, 0
+    files = census5_files(C.which, r)
+    procs = procs or min(16, os.cpu_count() or 1)      # the largest unit files parse to tens of GB each
+    if procs > 1 and len(files) > 1:
+        from multiprocessing import Pool
+        with Pool(procs) as pool:
+            facts = pool.map(_summary_file, [(fn, C.which, r) for fn in files], chunksize=1)
+    else:
+        facts = [_summary_file((fn, C.which, r)) for fn in files]
+    for f in facts:
+        problems += f["problems"]
+        if f["skip"]:
+            continue
+        lo, hi = f["pivots"]
+        if f["partners"] is None:
+            for p in range(lo, hi):
+                covered.setdefault(p, []).append("all")
+        else:
+            covered.setdefault(lo, []).append(tuple(f["partners"]) + (f["n_partners_total"],))
+        for k in keys:
+            keys[k].add(f["keys"][k])
+        for d, h in f["depth_hist"].items():
+            hist[d] = hist.get(d, 0) + h
+        discarded += f["discarded"]
+        cand += f["candidates"]
+        secs += f["seconds"]
+        survivors += f["survivors"]
+        dep += f["dependent"]
+        units.append({"file": f["name"], "content_sha256": f["content_sha256"], "survivors": f["survivors"],
+                      "pivots": f["pivots"], "partners": f["partners"], "seconds": f["seconds"]})
+    if not units:
+        return ["no census files"]
+    for p in range(n_total):
+        parts = covered.get(p)
+        if not parts:
+            problems.append(f"pivot {p} missing")
+        elif parts == ["all"]:
+            continue
+        elif "all" in parts:
+            problems.append(f"pivot {p} covered twice")
+        else:
+            chunks = sorted(parts)
+            n_part = {c[2] for c in chunks}
+            if len(n_part) != 1 or [c[0] for c in chunks] != [0] + [c[1] for c in chunks[:-1]] or chunks[-1][1] != n_part.pop():
+                problems.append(f"pivot {p}: partner chunks {chunks} do not tile its partner list")
+    for k, v in keys.items():
+        if len(v) != 1:
+            problems.append(f"{k} differs across files: {sorted(v)}")
+    units.sort(key=lambda u: u["file"])
+    out = {"which": C.which, "r": r, "n_pivots_total": n_total, "min_depth": json.loads(sorted(keys["min_depth"])[0]),
+           "N": C.N, "dictionary_sha256": C.dictionary_sha256, "kernel": json.loads(sorted(keys["kernel"])[0]),
+           "complete": not problems, "units": units, "n_units": len(units), "survivors": survivors,
+           "discarded": discarded, "dependent_found_by_kernel": dep, "depth_hist": dict(sorted(hist.items())),
+           "candidates": cand, "cpu_seconds": secs, "problems": problems}
+    out["content_sha256"] = sha256_json({k: out[k] for k in ("which", "r", "n_pivots_total", "min_depth", "N",
+                                                              "dictionary_sha256", "units", "survivors", "discarded",
+                                                              "depth_hist", "complete")})
+    path = os.path.join(DATA, f"census5_{C.which}_{r}_summary.json")
+    with open(path, "w") as f:
+        json.dump(out, f)
+    log(f"summary of {len(units)} unit files: {survivors} survivors at depth >= {out['min_depth']}, {discarded} discarded, "
+        f"depth histogram {out['depth_hist']}, {dep} dependent, {cand} candidates, {secs / 3600:.1f} CPU-h; "
+        f"{'complete' if not problems else 'INCOMPLETE'}; content sha256 {out['content_sha256'][:16]}; wrote {path}")
+    for p in problems[:20]:
         log("  " + p)
     return problems
 
@@ -555,6 +703,10 @@ def main(argv):
         return 0
     if a.mode == "merge":
         return 1 if merge(C, a.r) else 0
+    if a.mode == "summary":
+        return 1 if summary(C, a.r) else 0
+    if a.mode == "cache":
+        return 1 if cache(C, a.r) else 0
     if a.mode == "recheck":
         return 1 if recheck(C, a.recheck, a.recheck_seed, a.r) else 0
     if a.mode == "ranges":

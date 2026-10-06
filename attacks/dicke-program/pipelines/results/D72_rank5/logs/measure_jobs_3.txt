@@ -1,0 +1,4 @@
+B 96 3 48 --cover-cap 1500 --first-cap 300
+C 96 3 48 --cover-cap 1500 --first-cap 300
+H2 6 3 6 --cover-cap 1700 --config-cap 200
+P2 6 3 6 --cover-cap 1700 --config-cap 200

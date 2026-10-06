@@ -3,7 +3,8 @@
 Values: Theorem thm:W for k = 1 and k = n - 1 (chi(W_n) = ceil(n/2)),
 Table tab:values for 4 <= n <= 8, Corollary cor:propagate and
 Theorem thm:tight (every cell with k >= 2 and n - k >= 5 has rank at
-least 5) for n = 9, and the symmetry chi(D(n, k)) = chi(D(n, n - k)).
+least 5) and the exactly verified nine-qubit witnesses (upper bounds 8,
+8, 6 at k = 2, 3, 4) for n = 9, and the symmetry chi(D(n, k)) = chi(D(n, n - k)).
 The cells of rank 1 (k = 0, k = n, and the Bell state D(2, 1)) are
 stabilizer states. A heavy outline marks
 the cells at which the slice inequality of Corollary cor:pascal is
@@ -30,8 +31,7 @@ HALF = {
     (6, 1): (3, 3), (6, 2): (3, 3), (6, 3): (2, 2),
     (7, 1): (4, 4), (7, 2): (5, 6), (7, 3): (3, 3),
     (8, 1): (4, 4), (8, 2): (5, 6), (8, 3): (5, 6), (8, 4): (3, 3),
-    (9, 1): (5, 5), (9, 2): (5, None), (9, 3): (5, None),
-    (9, 4): (5, None),
+    (9, 1): (5, 5), (9, 2): (5, 8), (9, 3): (5, 8), (9, 4): (5, 6),
 }
 
 
@@ -48,7 +48,9 @@ def status(n, k):
         return "stabilizer"
     if hi is None:
         return "lower"
-    return "exact" if lo == hi else "within"
+    if lo == hi:
+        return "exact"
+    return "within" if hi - lo == 1 else "range"
 
 
 def text(n, k):
@@ -57,7 +59,9 @@ def text(n, k):
         return r"$\geq$" + str(lo)
     if lo == hi:
         return str(lo)
-    return f"{lo} or {hi}"
+    if hi - lo == 1:
+        return f"{lo} or {hi}"
+    return f"{lo} to {hi}"
 
 
 def strict(n, k):
@@ -76,6 +80,7 @@ FILL = {
     "exact": (style.BLUE, style.TINT_ALPHA),
     "within": (style.ORANGE, style.TINT_ALPHA),
     "lower": (style.AQUA, style.TINT_ALPHA),
+    "range": (style.AQUA, style.TINT_ALPHA),
 }
 
 PITCH_X = 1.0
@@ -118,7 +123,7 @@ handles = [
           edgecolor=style.MUTED, linewidth=style.LINE_WIDTH,
           label="within one"),
     Patch(facecolor=style.AQUA, alpha=style.TINT_ALPHA, edgecolor=style.MUTED,
-          linewidth=style.LINE_WIDTH, label="lower bound only"),
+          linewidth=style.LINE_WIDTH, label="bounds only"),
     Patch(facecolor=style.LIGHT, edgecolor=style.MUTED,
           linewidth=style.LINE_WIDTH, label="stabilizer state"),
     Patch(facecolor="white", edgecolor=style.INK, linewidth=style.RULE_WIDTH,

@@ -1,0 +1,8 @@
+2026-10-04T11:28:21Z job 59315799 sd-d9-probe start: list probe.txt budget 1380 seedbase 500000000
+2026-10-04T11:28:21Z job 59315799 sd-d9-probe end: elapsed 0 s = 0.0 node-hours, hits on disk 0
+2026-10-04T11:30:36Z job 59315816 sd-d9-probe start: list probe.txt budget 1380 seedbase 500000000
+2026-10-04T11:58:44Z job 59315816 sd-d9-probe end: elapsed 1688 s = 0.469 node-hours, hits on disk 46
+2026-10-04T13:31:17Z job 59315907 sd-d9-reg1 start: list regular1.txt budget 20700 seedbase 600000000
+2026-10-04T15:11:56Z job 59319947 sd-d9-reg2 start: list regular2.txt budget 20700 seedbase 700000000
+2026-10-04T19:23:30Z job 59315907 sd-d9-reg1 end: elapsed 21132 s = 5.87 node-hours, hits on disk 63
+2026-10-04T21:04:03Z job 59319947 sd-d9-reg2 end: elapsed 21126 s = 5.868 node-hours, hits on disk 67

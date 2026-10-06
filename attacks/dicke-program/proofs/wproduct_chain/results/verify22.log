@@ -1,0 +1,33 @@
+S_3 1080
+base a: rank 3, optimal decompositions: 2 [7s]
+case A: 192 [7s]
+case C multisets: 6 [(7, 7, 568, 580), (7, 7, 572, 576), (7, 568, 568, 580), (7, 568, 580, 580), (7, 572, 572, 576), (7, 572, 576, 576)]
+case C solutions (with repeats across multisets): 72 distinct so far: 228 [8s]
+  i1=0: 2458 candidates, 2386 found, 1s
+  i1=50: 28146 candidates, 23705 found, 34s
+  i1=100: 33192 candidates, 26662 found, 62s
+  i1=150: 39629 candidates, 31087 found, 88s
+  i1=200: 42752 candidates, 32933 found, 111s
+  i1=250: 44951 candidates, 33865 found, 133s
+  i1=300: 47532 candidates, 34912 found, 155s
+  i1=350: 50120 candidates, 35890 found, 174s
+  i1=400: 53932 candidates, 38271 found, 193s
+  i1=450: 56843 candidates, 39905 found, 210s
+  i1=500: 59285 candidates, 41015 found, 226s
+  i1=550: 61759 candidates, 41877 found, 241s
+  i1=600: 62898 candidates, 42535 found, 254s
+  i1=650: 63138 candidates, 42560 found, 265s
+  i1=700: 63364 candidates, 42583 found, 275s
+  i1=750: 63444 candidates, 42598 found, 284s
+  i1=800: 63462 candidates, 42600 found, 291s
+  i1=850: 63524 candidates, 42600 found, 297s
+  i1=900: 63550 candidates, 42600 found, 302s
+  i1=950: 63558 candidates, 42600 found, 305s
+  i1=1000: 63638 candidates, 42600 found, 308s
+  i1=1050: 63649 candidates, 42600 found, 309s
+case B bases (independent four-term decompositions of a): 42600 [318s]
+case B solutions: 15852 distinct total: 16080 [334s]
+by case: Counter({'B': 15852, 'A': 192, 'C': 36})
+mine: 16080 stored: 16080 common: 16080 only mine: 0 only stored: 0
+genuine check failures: 0
+record sha256 4574f1c02140331cfd7894394d67108fe588c1d85824f9061ff0b810fb5e50f0 [345s]

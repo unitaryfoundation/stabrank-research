@@ -30,3 +30,4 @@ Note 6b, Problem 9. Holds at every cell with $\min(a,b)\le2$ and at $(3,3)$, $(3
 ## History
 
 - 2026-10-02 card created from Note 6b of the Dicke series.
+- 2026-10-03 the implication to [[S0338]] is carded as [[S0356]].

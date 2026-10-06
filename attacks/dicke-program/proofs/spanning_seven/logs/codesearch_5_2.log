@@ -1,0 +1,19 @@
+== profile [5, 2], r = 5, cases ['codes', 'codes_single', 'triples'], 2026-10-04 15:23:34
+== profile [5, 2], r = 5, cases ['codes', 'codes_single', 'triples'], 2026-10-04 15:23:49
+pencils: 6264 in 61s
+codes: 261
+  5 codes: 0 code subsets pass the span pruning (10s)
+  5 codes: 0 vertex assignments pass the endpoint filters, 0 identities (10s)
+  4 codes + 1 single: 0 code subsets pass the span pruning (0s)
+  4 codes + 1 single: 0 (codes, single) combinations, 0 endpoint survivors, 0 identities (0s)
+== profile [5, 2], r = 5, cases ['codes', 'codes_single', 'triples'], 2026-10-04 15:39:16
+pencils: 6264 in 66s
+codes: 261
+  5 codes: 0 code subsets pass the span pruning (10s)
+  5 codes: 0 frame tuples tested after the six-point decomposition filter, 0 identities (10s)
+  4 codes + 1 single: 0 code subsets pass the span pruning (0s)
+  4 codes + 1 single: 0 (codes, single) combinations, 0 endpoint survivors, 0 identities (0s)
+  triples: 11388 (1136s)
+  3 triples: 0 subsets pass the span pruning (1181s)
+  3 triples: 0 identities (1181s)
+wrote results_codesearch_5_2.json sha256 bffecdf8165915d5

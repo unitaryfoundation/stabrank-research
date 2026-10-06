@@ -12,6 +12,7 @@ proofs: [writeup/series/06d_layer_constants.tex]
 referees: []
 superseded_by:
 tags: [Dicke, layer-constant, upper-bound]
+lean: partial: Dicke.W.Lower.dicke_linear_lower, Dicke.Layer.Product.stabRankP_edgeJoin_le, Dicke.Layer.Product.edgeJoin_card, Dicke.Layer.Hypergraph.layer_card (the lower bound ceil((n-k+1)/2) <= chi(D^n_k), and the finite product inequality behind c*_(k1+k2) <= c*_k1 c*_k2: the join H1 * H2 on disjoint vertex sets has chi(H1 * H2) <= chi(H1) chi(H2) and |E(H1 * H2)| = |E(H1)| |E(H2)|, and |E(K^(k)_n)| = C(n,k); the upper bound (c*_k + o(1)) C(n,k), the limit, and the decay bound are not formalized)
 statement_sha: d39ba41cf8620b7c
 ---
 
@@ -30,3 +31,4 @@ Note 6d, Theorem 2. The upper bound is [[S0309]]; the exponential decay uses the
 ## History
 
 - 2026-10-02 card created from Note 6d of the Dicke series.
+- 2026-10-05 `lean:` field added (partial): the linear lower bound and the finite product inequality for hypergraph ranks, `lean/Dicke/W/Lower.lean` and `lean/Dicke/Layer/Product.lean`; the asymptotic parts stay prose.

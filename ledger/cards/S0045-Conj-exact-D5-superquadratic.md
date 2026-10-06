@@ -28,3 +28,4 @@ By the exact transfer [[S0043]] this implies the project goal [[S0023]]. Referee
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-03 the implication to [[S0023]] is the reduction card [[S0354]] (via [[S0303]], [[S0302]]); [[S0043]] is deprecated. Reductions into this card: [[S0111]] from [[S0112]], [[S0357]] from [[S0056]], [[S0358]] from [[S0171]], [[S0359]] from [[S0157]], [[S0360]] from [[S0132]].

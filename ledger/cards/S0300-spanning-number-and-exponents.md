@@ -13,6 +13,7 @@ referees: []
 superseded_by:
 tags: [definition, Dicke, T-state, spanning]
 statement_sha: 3f2dd8455e8cc067
+lean: defined: Dicke.Common.SpanRank.stabRankSub, Dicke.Span.Sym.symSpace
 ---
 
 ## Statement

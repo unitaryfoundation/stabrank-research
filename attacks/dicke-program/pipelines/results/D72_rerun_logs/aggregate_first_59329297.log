@@ -1,0 +1,10 @@
+partition research/private_dicke/data/partition_D72.json: D(7,2), 429 batches, 655139 items {'A': 626041, 'B': 14109, 'C': 11653, 'H3': 3330, 'H2': 6}, sha256 cb0d3a6a08640ac6
+degenerate lists re-enumerated in 101s: equal to the stored list
+batches present 429/429
+stage A: 105 batches, 626041/626041 items, 0 hits, 10.48 CPU-h (0.06s per item, projected 10.5 CPU-h)
+stage B: 189 batches, 14109/14109 items, 0 hits, 7.08 CPU-h (1.81s per item, projected 7.1 CPU-h)
+stage C: 59 batches, 11653/11653 items, 0 hits, 20.45 CPU-h (6.32s per item, projected 20.4 CPU-h)
+stage H2: 18 batches, 6/6 items, 0 hits, 2.70 CPU-h (1617.99s per item, projected 2.7 CPU-h)
+stage H3: 58 batches, 3330/3330 items, 0 hits, 15.19 CPU-h (16.42s per item, projected 15.2 CPU-h)
+PROBLEM: batch 326: 1 undecided item(s)
+NOT PASSED: 1 problem(s)

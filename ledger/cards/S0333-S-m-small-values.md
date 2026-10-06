@@ -13,6 +13,7 @@ referees: []
 superseded_by:
 tags: [spanning, exact-values]
 statement_sha: 8bf55c3c182443b5
+lean: partial: Dicke.Span.Bound.stabRankSub_symSpace_le_five, Dicke.Span.Bound.stabRankSub_symSpace_five (S(m) = m + 1 for m <= 5; S(6) = 8 is not formalized, the Lean bound at m = 6 is S(6) <= 9)
 ---
 
 ## Statement

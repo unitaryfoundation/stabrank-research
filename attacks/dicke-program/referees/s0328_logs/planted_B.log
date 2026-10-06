@@ -1,0 +1,10 @@
+  B case 1 [slice]: cover (167, 2146, 3469, 21746), hidden 0, coefficients [-2, (-0-2j), (-1+1j), 1], flats [(0, [3, 5, 6]), (0, [1, 4, 5]), (0, [2, 4, 6]), (0, [1, 2, 3, 4, 5, 6, 7])]: RECOVERED, 1 genuine hits, 2.4s
+  B case 1 [hidden]: cover (167, 2146, 3469, 21746), hidden 0, coefficients [-2, (-0-2j), (-1+1j), 1], flats [(0, [3, 5, 6]), (0, [1, 4, 5]), (0, [2, 4, 6]), (0, [1, 2, 3, 4, 5, 6, 7])]: RECOVERED, 1 genuine hits, 2.5s
+  B case 2 [slice]: cover (1285, 6758, 16513, 21746), hidden 0, coefficients [2j, -2, 2j, -1], flats [(0, [1, 2, 3, 4, 5, 6, 7]), (0, [2, 5, 7]), (0, [1, 2, 3, 4, 5, 6, 7]), (0, [1, 2, 3, 4, 5, 6, 7])]: RECOVERED, 1 genuine hits, 1.1s
+  B case 2 [hidden]: cover (1285, 6758, 16513, 21746), hidden 0, coefficients [2j, -2, 2j, -1], flats [(0, [1, 2, 3, 4, 5, 6, 7]), (0, [2, 5, 7]), (0, [1, 2, 3, 4, 5, 6, 7]), (0, [1, 2, 3, 4, 5, 6, 7])]: RECOVERED, 1 genuine hits, 1.1s
+  B case 3 [slice]: cover (167, 887, 1285, 9795), hidden 0, coefficients [-2, (-0-2j), (1-1j), 2j], flats [(0, [1, 2, 3, 4, 5, 6, 7]), (0, []), (0, []), (0, [1, 2, 3, 4, 5, 6, 7])]: RECOVERED, 1 genuine hits, 2.2s
+  B case 3 [hidden]: cover (167, 887, 1285, 9795), hidden 0, coefficients [-2, (-0-2j), (1-1j), 2j], flats [(0, [1, 2, 3, 4, 5, 6, 7]), (0, []), (0, []), (0, [1, 2, 3, 4, 5, 6, 7])]: RECOVERED, 1 genuine hits, 0.8s
+planted B: hidden recovered 3, slice recovered 3
+float gray zone: {'filter_candidates': 6, 'filter_gray': 0, 'solveC_calls': 131, 'solveC_gray': 0, 'solveC_max_accept': 1.3666815125186881e-14, 'solveC_min_reject': inf}
+total 12s
+[run_capped] done, peak RSS 0.44 GiB, exit 0

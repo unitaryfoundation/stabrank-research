@@ -1,0 +1,1708 @@
+{
+ "stage": "H3",
+ "which": "D72",
+ "seed": 2,
+ "part": "4/24",
+ "n_items_stage": 3330,
+ "n_items_file": 3330,
+ "sampled": 2,
+ "cover_cap_s": 1500.0,
+ "config_cap_s": 600.0,
+ "first_cap_s": 120.0,
+ "second_cap_s": 300.0,
+ "matched": 1,
+ "refused": 0,
+ "hits": [],
+ "undecided": [
+  {
+   "stage": "H3",
+   "cover": [
+    1285,
+    15290,
+    31936
+   ],
+   "hidden": 2,
+   "reason": "CoverTimeout: over the cap",
+   "traceback": [
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/measure5.py\", line 119, in <lambda>",
+    "    signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(b5.CoverTimeout(\"over the cap\")))",
+    "                                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/measure5.py\", line 119, in <genexpr>",
+    "    signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(b5.CoverTimeout(\"over the cap\")))",
+    "batch5.CoverTimeout: over the cap"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "stage": "H3",
+   "cover": [
+    167,
+    3465,
+    26165
+   ],
+   "hidden": 2,
+   "mode": "same_support",
+   "configs": 12,
+   "matcher_used": "flat",
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 0.059,
+   "runs": [
+    {
+     "config": 0,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.04
+    },
+    {
+     "config": 1,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 2,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 3,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 4,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 5,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 6,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 7,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 8,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 9,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 10,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 11,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    }
+   ],
+   "index": 496,
+   "note": null
+  },
+  {
+   "stage": "H3",
+   "cover": [
+    1285,
+    15290,
+    31936
+   ],
+   "hidden": 2,
+   "mode": null,
+   "configs": 97,
+   "matcher_used": null,
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 744.1360683441162,
+   "runs": [
+    {
+     "config": 0,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.061
+    },
+    {
+     "config": 1,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 2,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 3,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 4,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 5,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 6,
+     "solutions": [
+      4,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.968
+    },
+    {
+     "config": 7,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.029
+    },
+    {
+     "config": 8,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 9,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.009
+    },
+    {
+     "config": 10,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 11,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 12,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 13,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 14,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 49.849
+    },
+    {
+     "config": 15,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.024
+    },
+    {
+     "config": 16,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.026
+    },
+    {
+     "config": 17,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.026
+    },
+    {
+     "config": 18,
+     "solutions": [
+      4,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.096
+    },
+    {
+     "config": 19,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 20,
+     "solutions": [
+      4,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.952
+    },
+    {
+     "config": 21,
+     "solutions": [
+      4,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.511
+    },
+    {
+     "config": 22,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.027
+    },
+    {
+     "config": 23,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 24,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 25,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 26,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 27,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 2.736
+    },
+    {
+     "config": 28,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.013
+    },
+    {
+     "config": 29,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 30,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.009
+    },
+    {
+     "config": 31,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 43.837
+    },
+    {
+     "config": 32,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.016
+    },
+    {
+     "config": 33,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 34,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 35,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 36,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 37,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 38,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 39,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 40,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 41,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 42,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 43,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 44,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 45,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 46,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 47,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 48,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 2.08
+    },
+    {
+     "config": 49,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 50,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 51,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 52,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 53,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 54,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.026
+    },
+    {
+     "config": 55,
+     "solutions": [
+      4,
+      4,
+      4772,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4772,
+     "seconds": 8.967
+    },
+    {
+     "config": 56,
+     "solutions": [
+      1,
+      1193,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 1193,
+     "seconds": 1.047
+    },
+    {
+     "config": 57,
+     "solutions": [
+      4,
+      4772,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4772,
+     "seconds": 4.42
+    },
+    {
+     "config": 58,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.037
+    },
+    {
+     "config": 59,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 60,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 61,
+     "solutions": [
+      4,
+      4,
+      4772,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4772,
+     "seconds": 4.457
+    },
+    {
+     "config": 62,
+     "solutions": [
+      1,
+      1193,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 1193,
+     "seconds": 1.075
+    },
+    {
+     "config": 63,
+     "solutions": [
+      4,
+      4,
+      4772,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4772,
+     "seconds": 4.429
+    },
+    {
+     "config": 64,
+     "solutions": [
+      4,
+      4772,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4772,
+     "seconds": 4.443
+    },
+    {
+     "config": 65,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 1.95
+    },
+    {
+     "config": 66,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.003
+    },
+    {
+     "config": 67,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 68,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.026
+    },
+    {
+     "config": 69,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.027
+    },
+    {
+     "config": 70,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 71,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 72,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 73,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 74,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 75,
+     "solutions": [
+      4,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.095
+    },
+    {
+     "config": 76,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 77,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 78,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 79,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.008
+    },
+    {
+     "config": 80,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 2.724
+    },
+    {
+     "config": 81,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.009
+    },
+    {
+     "config": 82,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 83,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 1.843
+    },
+    {
+     "config": 84,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.026
+    },
+    {
+     "config": 85,
+     "solutions": [
+      4,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.096
+    },
+    {
+     "config": 86,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.026
+    },
+    {
+     "config": 87,
+     "solutions": [
+      4,
+      4772,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4772,
+     "seconds": 4.452
+    },
+    {
+     "config": 88,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.038
+    },
+    {
+     "config": 89,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 1.902
+    },
+    {
+     "config": 90,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 91,
+     "solutions": [
+      4,
+      16,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.04
+    },
+    {
+     "config": 92,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.026
+    },
+    {
+     "config": 93,
+     "solutions": [
+      4,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.094
+    },
+    {
+     "config": 94,
+     "solutions": [
+      4,
+      16,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 16,
+     "seconds": 0.034
+    },
+    {
+     "config": 95,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    },
+    {
+     "config": 96,
+     "solutions": [
+      4,
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 4,
+     "seconds": 0.025
+    }
+   ],
+   "index": 2170,
+   "note": null
+  }
+ ],
+ "matcher_used": {
+  "flat": 1
+ },
+ "hit_count": 0,
+ "decompositions": 0,
+ "summary": {
+  "mean_s": 372.0975341720581,
+  "median_s": 372.0975341720581,
+  "max_s": 744.1360683441162,
+  "undecided": 1,
+  "projected_cpu_h": 344.1902191091537,
+  "seconds": 752.7760655879974
+ }
+}

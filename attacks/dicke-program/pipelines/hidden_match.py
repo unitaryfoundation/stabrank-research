@@ -125,6 +125,83 @@ def _span_map(basis):
     return out
 
 
+EXACT = os.environ.get("HIDDEN_MATCH_EXACT", "1") != "0"
+
+
+class ExactnessError(Exception):
+    """A floating-point computation disagrees with the exact modular one on a
+    decision that must be exact; the item is recorded as undecided."""
+
+
+DISAGREEMENTS = {"deadness": 0, "complex_solve": 0}
+
+
+class ExactFamily(Family):
+    """Family whose decisions are modular (exact) and whose complex part is
+    only computed, never used to decide (2026-10-04, review of Appendix G).
+
+    restrict: the equations are imposed modulo 65521, then modulo
+    2013265921; an exact solution over Z[i] is a solution modulo every
+    prime, so a candidate is dropped only when it has no exact solution.
+    The complex subfamily is then computed by least squares with the
+    kernel dimension of the modular family (the exact dimension: the
+    system's rank modulo 2013265921 equals its rank over Q(i), see
+    has_zero_coefficient), so the complex part can neither reject a
+    candidate nor change the family's dimension; a complex residual above
+    the tolerance is counted in DISAGREEMENTS["complex_solve"].
+
+    has_zero_coefficient: a coefficient is dead when it vanishes on the
+    whole family modulo 2013265921. The affine family modulo that prime is
+    the reduction of the exact family: its entries, and the pivots of the
+    elimination, are ratios of minors of the matrix of the slices (at
+    most 64 rows, entries in {0, +-1, +-i}, at most five columns), of
+    modulus at most 8^5 by Hadamard's bound, far below the prime, so no
+    pivot vanishes modulo the prime, the rank is the exact one, and a
+    nonzero entry stays nonzero. The complex test is compared and a
+    disagreement is counted in DISAGREEMENTS["deadness"] (the floating
+    family can drift on repeated states whose copies share an option; the
+    modular decision stands)."""
+
+    def restrict(self, Ws, rhss):
+        new = [None, None, None]
+        for fld, p in ((0, P1), (1, P2)):
+            (d0, K), W, rhs = self.parts[fld], Ws[fld], rhss[fld]
+            sol = _affine_solve_mod(_mm(W, K, p), (rhs - _mm(W, d0[:, None], p)[:, 0]) % p, p)
+            if sol is None:
+                return None
+            l0, N = sol
+            new[fld] = ((d0 + _mm(K, l0[:, None], p)[:, 0]) % p, _mm(K, N, p))
+        kdim = new[1][1].shape[1]
+        (d0, K), W, rhs = self.parts[2], Ws[2], rhss[2]
+        A, b = W @ K, rhs - W @ d0
+        if K.shape[1] == 0:
+            l0, N = np.zeros(0, dtype=complex), np.zeros((0, 0), dtype=complex)
+        else:
+            l0, *_ = np.linalg.lstsq(A, b, rcond=None)
+            if np.linalg.norm(A @ l0 - b) > 1e-7 * max(1.0, np.linalg.norm(b)):
+                DISAGREEMENTS["complex_solve"] += 1
+            _, _, vh = np.linalg.svd(A)
+            N = vh[K.shape[1] - kdim:].conj().T if kdim else np.zeros((K.shape[1], 0), dtype=complex)
+        new[2] = (d0 + K @ l0, K @ N)
+        return ExactFamily(new)
+
+    def has_zero_coefficient(self, exempt=()):
+        d2, K2 = self.parts[1]
+        dead = (d2 % P2) == 0
+        if K2.shape[1]:
+            dead &= ~np.any(K2 % P2, axis=1)
+        dC, KC = self.parts[2]
+        deadC = np.abs(dC) < 1e-9
+        if KC.shape[1]:
+            deadC &= np.abs(KC).sum(axis=1) < 1e-9
+        if len(exempt):
+            dead[list(exempt)] = False
+            deadC[list(exempt)] = False
+        if np.any(dead != deadC):
+            DISAGREEMENTS["deadness"] += 1
+        return bool(np.any(dead))
+
+
 class Term:
     """One term of a state; immutable, copied on every branch."""
 
@@ -285,7 +362,7 @@ class HiddenMatcher:
             for j in range(hidden):
                 Ke[v + j, K.shape[1] + j] = 1
             out.append((d0e, Ke))
-        return Family(out)
+        return ExactFamily(out) if EXACT else Family(out)
 
     @staticmethod
     def pinned_mod1(fam, cols):
@@ -330,9 +407,12 @@ class HiddenMatcher:
         out = []
         d1 = fam.parts[0][0]
         # the raw candidate lists depend only on the point group, the born
-        # terms' option codes and their pinned coefficients, so states that
-        # differ elsewhere share them (memo per run)
-        sig = (tuple(points), tuple((i, tuple(c for c, _ in jo)) for i, jo, *_ in opts),
+        # terms' base states, their option codes and their pinned
+        # coefficients, so states that differ elsewhere share them (memo per run)
+        # the key carries the born terms' base states and base points as well: option codes are relative to
+        # a term's base state, so two states with different hidden states and equal pinned coefficients
+        # (two pair births from one residual, say) must not share a candidate list (2026-10-03)
+        sig = (tuple(points), tuple((i, terms[i].idx, terms[i].base, tuple(c for c, _ in jo)) for i, jo, *_ in opts),
                tuple(int(d1[i]) for i in born) if pinned else None)
         plan = None
         if self.birth_plan is not None:
@@ -373,7 +453,8 @@ class HiddenMatcher:
             stats["memo_hits"] = len(self.memo)
             stats["candidates"] += len(cands)
             if pinned and cands:
-                keep = self._numeric_filter(opts, fam, born, cands, births, rhs[2])
+                keep = self._exact_filter(opts, fam, cands, births, rhs[1]) if EXACT else \
+                    self._numeric_filter(opts, fam, born, cands, births, rhs[2])
                 cands = [c for c, kp in zip(cands, keep) if kp]
                 births = [b for b, kp in zip(births, keep) if kp]
             for combo, bth in zip(cands, births):
@@ -396,6 +477,47 @@ class HiddenMatcher:
                     continue
                 out.append((tuple(new_terms), f2, unborn - len(bth), born_at + [(points[0], int(v)) for v in bth]))
         return out
+
+    def _exact_filter(self, opts, fam, cands, births, rhs2):
+        """Exact counterpart of _numeric_filter modulo P2 = 2013265921 (pinned
+        born coefficients): the residual rhs - sum d_i w_i must lie in the
+        span of the birth states modulo P2. An exact solution over Z[i]
+        satisfies this, so nothing is lost; the survivors go to the exact
+        restriction, which decides them. Vectorized Gaussian elimination
+        on the (k + 1) columns per candidate, products reduced after every
+        multiplication (values below 2^31)."""
+        p = P2
+        d2 = fam.parts[1][0]
+        Cm = np.array(cands, dtype=np.int64)
+        R = np.repeat((rhs2 % p)[None, :], len(Cm), axis=0)
+        for j, (i, _, _, r2, _) in enumerate(opts):
+            R = (R - (int(d2[i]) % p) * (r2[Cm[:, j]] % p)) % p
+        k = len(births[0]) if births else 0
+        if k == 0:
+            return ~R.any(axis=1)
+        B = np.array([[int(v) for v in b] for b in births], dtype=np.int64)
+        dim = R.shape[1]
+        nrep = dim // self.dim
+        U2 = self.E.U2 % p
+
+        def reduce_by(X, V):
+            """X - (X_c / V_c) V for c the first nonzero coordinate of each row of V (rows with V = 0 unchanged)."""
+            nzV = V != 0
+            hasV = nzV.any(axis=1)
+            c = np.argmax(nzV, axis=1)
+            Vc = V[np.arange(len(V)), c]
+            inv = np.where(hasV, self.F2.inv(np.where(hasV, Vc, 1)), 0)
+            Xc = X[np.arange(len(X)), c]
+            f = (Xc * inv) % p
+            return (X - f[:, None] * V) % p
+
+        V1 = np.tile(U2[B[:, 0]], (1, nrep))
+        R1 = reduce_by(R, V1)
+        if k == 1:
+            return ~R1.any(axis=1)
+        V2 = reduce_by(np.tile(U2[B[:, 1]], (1, nrep)), V1)
+        R2 = reduce_by(R1, V2)
+        return ~R2.any(axis=1)
 
     def _numeric_filter(self, opts, fam, born, cands, births, rhsC, tol=1e-6):
         """Complex least-squares check of every candidate at once (pinned born
@@ -509,33 +631,33 @@ class HiddenMatcher:
                 births.append((v,))
         return cands, births
 
-    def _birth2(self, opts, d1, rhs1, chunk=64):
+    def _birth2(self, opts, d1, rhs1, chunk=16):
         """Pairs {a, b} of dictionary states (a = b allowed) with the residual
-        in their span, per combo, by the pair kernel mod P1 on three random
-        functionals: u_a and u_b reduced modulo R are parallel iff their
-        functional triples are, so equal projective keys (the triple scaled
-        to leading entry 1) are the candidates; a zero triple marks a state
-        parallel to R (the pair (a, a)). Superset of the exact solutions,
-        decided by Family.restrict."""
+        in their span, per combo, by the pair kernel mod P1: u_a and u_b
+        reduced modulo R are parallel iff their reductions have the same
+        canonical row (first nonzero entry scaled to 1), computed on all
+        coordinates, and a zero reduction marks a state parallel to R (the
+        pair (a, a)). The parallel classes are exact; the pairing inside a
+        class goes through a two-functional hash of the canonical rows,
+        which can only merge classes (false candidates, decided by the
+        exact restriction), never split one. Superset of the exact
+        solutions. Until 2026-10-04 the reductions were compared on three
+        random functionals, which could classify a non-parallel state as
+        parallel to R and lose it as a partner (Appendix G review)."""
         R, sizes = self._residuals(opts, d1, rhs1)
         ids = np.flatnonzero(R.any(axis=1))
-        f = self.rng.integers(1, P1, size=(3, self.dim))
-        FU = (self.E.U1 @ f.T) % P1                                    # (N, 3)
+        N = self.E.N
         cands, births = [], []
         for s in range(0, len(ids), chunk):
             blk = ids[s:s + chunk]
             Rb = R[blk]
             c = np.argmax(Rb != 0, axis=1)
             inv = self.F1.inv(Rb[np.arange(len(blk)), c])
-            fac = (self.E.U1[:, c].T * inv[:, None]) % P1              # (B, N)
-            fR = (Rb @ f.T) % P1                                        # (B, 3)
-            G = (FU[None, :, :] - fac[:, :, None] * fR[:, None, :]) % P1   # (B, N, 3)
-            nz = G != 0
-            par = ~nz.any(axis=2)
-            lead = np.take_along_axis(G, np.argmax(nz, axis=2)[:, :, None], axis=2)[:, :, 0]
-            sc = np.where(par, 0, self.F1.inv(lead))
-            G = (G * sc[:, :, None]) % P1
-            key = G[:, :, 0] + P1 * G[:, :, 1] + P1 * P1 * G[:, :, 2]
+            fac = (self.E.U1[:, c].T * inv[:, None]) % P1                          # (B, N)
+            G = (self.E.U1[None, :, :] - fac[:, :, None] * Rb[:, None, :]) % P1    # (B, N, dim)
+            Gc, has = _canon_rows(self.F1, G.reshape(-1, G.shape[2]))
+            par = ~has.reshape(len(blk), N)
+            key = self._keys2(Gc).reshape(len(blk), N)
             key = np.where(par, -1, key)
             order = np.argsort(key, axis=1, kind="stable")
             sk = np.take_along_axis(key, order, axis=1)
@@ -636,9 +758,11 @@ class HiddenMatcher:
         cover's coefficient family (a branch with its parameter pinned)."""
         t0 = time.time()
         stats = {"cover": tuple(int(c) for c in cover), "hidden": hidden, "kappa": None, "refused": False,
+                 "exact_decisions": EXACT,
                  "point_solutions": [], "candidates": 0, "zero_coefficient": 0, "births": 0,
                  "joint_groups": 0, "final_states": 0, "unborn_dropped": 0, "hits": 0, "seconds": 0.0}
         self.memo = {}
+        DISAGREEMENTS["deadness"] = DISAGREEMENTS["complex_solve"] = 0
         if fam is None:
             fam = self.initial_family(cover, hidden)
         if fam is None or fam.has_zero_coefficient(exempt=list(range(len(cover), len(cover) + hidden))):
@@ -681,6 +805,7 @@ class HiddenMatcher:
                 break
         hits = []
         stats["final_states"] = len(states)
+        stats["disagreements"] = dict(DISAGREEMENTS)
         for terms_, fam_, unborn_, born_at in states:
             if unborn_:
                 stats["unborn_dropped"] += 1

@@ -59,8 +59,21 @@ public stabrank repository, the public site, or any external service.
   lambda(a) = lim gamma(a,b)/b exist and c** = inf lambda(a)/a; gamma(3,6) = 4
   would give c** <= 2/9 and refute c** = 1/4. Pod chain for gamma(3,5),
   gamma(3,6) ready (proofs/gamma_3b_data/pod_chain.sh, 20 to 80 CPU-hours).
-- Paper: paper/main.tex, 59 pages, 12 TODOs (authors, Labib's W-proof merge,
-  two figures, attribution check, rank-5 decision).
+- Paper: paper/main.tex, 39 pages after the cut of 2026-10-04 to six core
+  statements (paper/CHANGES_core_cut_2026-10-04.md); 47 after the cut of
+  2026-10-03, 65 before (the cut of 2026-10-03 was to the
+  statements the abstract depends on), 7 TODOs (literature check, Labib's
+  W-proof merge, rank-5 decision, Labib's input on two copies of W, the
+  rank-5 cost estimates, the supplement). Moved to the supplement, which is
+  the series Notes 1d, 6b, 6c, 6g, 6h, 6i, and 7, and named in one sentence
+  each in Section 2.7: the transfer constants (generic states, nullity,
+  six-copy minimum), the decay exponent rho and the best bound b(k),
+  weighted layers, Clifford symmetries of optimal decompositions, where the
+  linear bound is attained, fidelity and block projection, the block
+  recursion with gamma(5,5) <= 7 and the slopes lambda(a), the proof of
+  c**/4 <= c* <= c**/2, layer restrictions and blind bidegrees, the
+  separability data of the complete decomposition lists, and the open
+  problems that concerned only these.
 - Open target (Farrokh): a superquadratic lower bound at a fixed layer
   k >= 3; parked, see `proofs/` and the series Notes 8 to 8f for the closed
   routes.

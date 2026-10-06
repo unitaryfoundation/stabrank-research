@@ -1917,6 +1917,11 @@ only arise in stage H2; the six H2 items were re-decided for every
 hidden pair in one Pauli orbit (`H2_SOUNDNESS.md`,
 `results/D72_h2_recheck/`, 2026-09-30) and carry no decomposition, so
 the certificate stands.
+A second defect of the hidden matcher, a candidate memo keyed without the
+born terms' base states (it can lose solutions, never add any, and only in
+stage H2), was fixed on 2026-10-03 (commit 9b74b78) and the six H2 items
+were re-run with the fix: no hit (`H2_SOUNDNESS.md` section 9,
+`results/D72_rank4_h2_rerun/`).
 
 ### 8.12 Cost of a rank-5 exclusion at D(7,2) (estimates, 2026-09-26)
 
@@ -2108,3 +2113,182 @@ largest pivots are 9 to 16 h each and are split into partner chunks by
 `census5.py D72 ranges`. The cpu5c pod is gone; `pod/rank5_pod_setup.sh
 HOST PORT` and `pod/rank5_census_chain.sh` set up a fresh pod and run the
 census with markers C5_*.
+
+### 8.15. The rank-5 exclusion on Perlmutter (2026-10-03)
+
+Compute: NERSC Perlmutter CPU nodes (128 cores, 512 GB), project
+gen0030, directory `/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/`
+(repo/stabrank = the private-dicke worktree with this directory as
+research/private_dicke, venv-d72 with numpy 2.4.6 and the extension built
+by `nersc/build.sh`; jobs/d72, out/d72/CAMPAIGN.md, logs/d72). Budget 400
+node-hours. Every job is `-A gen0030 -C cpu --exclusive --cpus-per-task=256`,
+debug queue for probes (30 min), regular queue for runs (12 h,
+self-resubmitting; every unit or batch writes its own record and is skipped
+when its record exists, no wall-clock logic inside a matcher).
+
+Design changes against RANK5_DESIGN.md, made for soundness and reuse on
+a machine where compute is cheap:
+
+1. No compiled matchers beyond the census kernel. Stage A runs the hidden
+   matcher without hidden term (0.04 s per cover on the laptop, every
+   sampled cover dead at e_0); B and C run the slice matcher with the
+   coefficient family (kappa = 1 and 2 through `slice_cover._dense`, whose
+   Laplace features are generic in the number of parameters) and blocks,
+   with the hidden-matcher fallback of 8.4.
+2. Hidden flats as parameters (`flat_match.py`, after the public T^5 and
+   N^4 pipelines): `FlatMatcher.run(cover, flats)` enumerates the
+   decompositions whose hidden term j is present exactly on the flat
+   flats[j]; one flat multiset per orbit of the sliced-qubit permutations
+   (12 for H4, 145 pairs for H3, 1,509 triples for H2; 46 subspace pairs for P3 and 220 triples for P2; `lists5.flat_tables`).
+   Points are processed hidden-free first (jointly in the interleaved
+   groups when the family is pinned), then by the fewest fresh terms, so
+   two births at one point happen only for equal flats and three never
+   on these bases (three equal flats leave weight-2 points to the two
+   visible terms of an H2 base, which never solve them alone).
+3. Cancelling groups as ghosts, not lists. Two hidden terms cancelling at
+   their common first point, and the stage C classes T_3 + (b, b),
+   (a, a, c) + (b, b), T_2 + (b, b, b) at 000, are copies of one unknown
+   state born as a ghost; the first later point where the residual is
+   nonzero must expand to at most g nonzero coordinates in the orthogonal
+   translate basis of some Pauli orbit (all 2,295 orbits at once, mod
+   65521), and the copies are then instantiated over the 16 members of
+   the orbit, the class assignments, the phases, and the pending points,
+   every step an exact `Family.restrict`. The pair list over the 3-covers
+   would have been about 10^8 orbit representatives (the stabilizer of a
+   3-cover is small, so the 384-fold reduction of 6.3 does not apply);
+   the ghost search costs one run per subspace-pair orbit (46) per base.
+   The same block, with the same-support filter, is the restricted class
+   of filter F3 for the 1,906 low-depth H3 bases.
+4. Stage A reads the census unit files directly (`census5.py summary`
+   writes the per-unit content hashes and counts; the survivors are not
+   concatenated), the partition lists ranges of units, and the aggregate
+   checks that the ranges tile every unit.
+5. Dependent 5-covers by the four routes of RANK5_DESIGN 2.2 (`lists5.py`:
+   R1 over the 626,041 independent 4-covers, R1' over the 14,109
+   dependent ones, R2 over the 3,318 3-covers, R3 over the dependent
+   triples of distinct states and the six 2-covers), repeated multisets
+   by `ok`, every candidate decided exactly, parts hashed and merged.
+
+Controls: `flat_controls.py` (ten planted kinds: h4, h3, h3same, h3par,
+h3cancel, h3supp, p3, h2, h2cancel, p2), `abc_controls.py` (A, B1
+kappa = 1, B2 kappa = 2, C2111, C221, C311, C32, C41 through both legs),
+`witness_control.py` (the rank-6 witness with one term removed along
+every triple, routed to the class of the configuration), the census
+controls of 8.14 re-run on Perlmutter (PASSED, 106 s).
+
+Run log (UTC, job ids in out/d72/CAMPAIGN.md on Perlmutter):
+
+- 2026-10-03 16:27 UTC: venv-d72, extension built (gcc 14, kernel dicke_census/1), kernel tests pass.
+- 16:42 UTC, job 59271117 (debug, 0.5 node-h): census controls PASSED (106 s); bench 20.4 ns per
+  inner step (laptop 7.8), full census 1,543 CPU-h; r = 3 census 3,317 (content cd7fb65d883d1aef);
+  the r = 4 census (626,041, content as pushed from the laptop) did not finish in 30 min there.
+- 16:5x UTC, jobs 59271920 and 59271921 (regular, 2 nodes, 12 h, self-resubmitting): the five-cover
+  census at min_depth 2, 3,221 units of about 1,800 s (34 pivot ranges, 3,187 partner chunks over
+  234 split pivots), 192 workers per node. Still pending in the regular queue at 19:10 UTC.
+- 17:13 to 19:00 UTC, debug jobs 59271817, 59272540, 59271818, 59273635, 59274730, 59274731,
+  59275388, 59276165 (about 4 node-h in all): planted controls, item lists, rate measurements.
+  Bugs found and fixed by the controls: the ghost's slots counted as fresh terms at later points
+  (flat_match.next_group/solve_group); the candidate memo of solve_point_group keyed without the
+  born terms' base states (hidden_match.py too: two pair births from one residual with equal
+  coefficients shared a candidate list, which can only lose solutions; the six rank-4 H2 items
+  were re-run with the fix, job 59276117: items 0, 1, 3, 4, 5 again 0 hits, item 2 running);
+  the kappa = 2 dense solve and the hidden leg on repeated bases hit the 2e6 candidate cap through
+  invisible family directions (dicke_cover._dense_exact now decides u in span(v) exactly mod p
+  inside the product); lists5 route R2 on the dependent 3-cover and the triples functional width.
+- Controls after the fixes (Perlmutter, 6 cases per kind and seed, 600 s cap): h4 18/18, h3
+  18/18, h2 18/18, h3par 15/18 (3 over cap), h3same 9/12 (3 over cap), h3supp 14/18 (4 over cap),
+  h3cancel 10/12 (2 over cap), h2cancel 15/18 (3 raised: a fresh term meeting the ghost at one
+  point, a configuration with the third flat inside the pair's flat, which on the real target dies
+  at a hidden-free weight-two point before the ghost point), p3 and p2 recovered; abc: A, B1, B2,
+  C2111, C221, C311 recovered through both legs, C32 and C41 through the slice leg (the hidden
+  leg has kappa = 3 and hits the cap); no planted decomposition was missed by a finished run.
+  Over-cap cases are planted plane configurations with full-support random visible terms.
+- Item counts (lists5, Perlmutter, final merge 19:19 UTC, sha256 9a7e664c8fa0dc91): class B
+  70,352,543 (R1 4,805,521, R1' 13,442, R2 15,323,249, R3 52,133,883 over 8.7 million dependent
+  triples; kappa 1 for all but the 13,442 of R1', kappa 2); class C
+  2,580,532 ((2,1,1,1) 2,560,600; (2,2,1) 9,954; (3,1,1) 9,954; (3,2) 12; (4,1) 12); H4 416,723
+  after filter F2 (390,961 independent of depth >= 2 plus 25,762); H3 3,330 (1,411 of depth >= 2);
+  flat orbits H4 12, H3 145, H2 1,509, P3 46, P2 220.
+- Measured rates (Perlmutter, one process per item, real items): A 2.79 s mean with the hidden
+  matcher (median 0.04 s; 27 percent of covers have 16 to 268 first-point solutions and cost 10 to
+  50 s in the joint second group) and 0.05 to 0.3 s with a5_match.py (identical results on 18
+  covers); B 190 s mean (94 items; median 30 s; 54 percent have a first-point solution, typically
+  1,000 to 34,000 of them; the dead ones cost 20 s in the dense solve); C 115 s mean (86 items;
+  median 0.3 s; 27 percent survive the first point and cost 90 to 1,200 s); H4 33 s mean (one
+  over the 1,500 s cap in 96); H3 168 s mean with 10 of 48 over the 600 s config cap (the
+  equal-flat plane configurations); P3 about 2,000 laptop-seconds per 3-cover (the configurations
+  with a full plane copy, about 300 s each); H2 about 2,500 to 5,000 s per 2-cover (1,509
+  configurations); the compiled first-point filter (cpp5/point_filter.cpp) 0.78 laptop-seconds per
+  kappa = 1 cover, agreeing with Python on nine covers.
+- Projection at these rates: census 15 to 25 node-h; A about 25 (a5); H4 30; H3 30 with wider
+  caps; P3 30; H2 and P2 under 5; B 29,000 (70 M items at 190 s); C 640. Total about 30,000 node-hours, 75 times the
+  budget, 99 percent of it in classes B and C; the compiled first-point filter removes only the 46
+  percent of B that is dead at the first point, and the survivors have thousands of first-point
+  solutions each. STOPPED before any production matcher stage (2026-10-03 19:15 UTC); the census
+  jobs were left in the queue. See the report of 2026-10-03.
+
+### 8.16. Orbit reduction of the rank-5 lists at D(7,2) (2026-10-04)
+
+Feasibility study after the stop of 8.15 (campaign sd-d72b on Perlmutter,
+about 5 node-hours in debug jobs; no production). Full account in
+RANK5_DESIGN.md, section 9; records in results/D72_rank5/orbits/.
+
+1. The class-B list (70,352,543 dependent five-covers) and the class-C
+   list (2,580,532 repeated multisets) of lists5.py were reduced by no
+   symmetry at the level of five-covers: the routes inherit a partial
+   G-reduction from the census 4- and 3-covers (R1, R1', R2), route R3
+   runs over the complete lists of six 2-covers and 8.7 M dependent
+   triples, and the merge deduplicates index tuples only. The union of
+   the G-orbits of the listed class-B covers has 131,539,872 five-covers
+   (the list is 53 percent of its class; R3 is complete under the group,
+   R1 and R2 are at 6 and 33 percent).
+2. The sliced problem admits a larger group than G of 05b (order 384):
+   the Clifford unitaries of block form sum_y |y><y| (x) lambda_y
+   P^{|y|} g with a Pauli twist P per sliced qubit (symmetry5.py), 12,288
+   maps g on the base qubits, order 24,576 on the dictionary with
+   conjugation, 146 state orbits against 355. Each lift is verified to be
+   a Clifford fixing delta_{7,2}; it preserves the visible sets and acts
+   on the base cover by g, so one item per G'-orbit suffices for classes
+   B and C (and for the hidden classes with the flats, which are
+   preserved pointwise).
+3. Orbit counts (orbits5.py, exact canonical forms on cosets, both
+   groups): class B 973,560 orbits under G (72x) and 540,347 under G'
+   (130x); class C 633,260 and 297,805 (4.1x and 8.7x). By route under
+   G': R1 505,519, R1' 1,398, R2 235,112, R3 23,176 (1,117x: the
+   unreduced route collapses); 224,737 orbits are produced by both R1
+   and R2. Stabilizer orders under G' peak at 1,024 (orbit size 24).
+4. Heavy items (the 94 measured R1/R2 items, 94 distinct orbits): alive
+   at the first point 54 percent on both routes (333 s mean against 20 s
+   for dead items); 24 of the 26 items containing u_{4,0} or v_{4,0}
+   (1285, 21746) are alive against 27 of 68 others. The compiled
+   first-point filter agrees with the records on alive/dead for all 94.
+5. Matcher cost on the representatives (measure5.py with MEASURE5_ORBITS,
+   24 per route tag, 1,500 s cap, 312 processes on a node): the kappa = 1
+   routes R1, R1 and R2, R2 (96 percent of the class-B orbits) decided
+   with 0 undecided at 160, 259, 481 s mean; R3 575 s with 5 of 24 over
+   the cap; the kappa = 2 orbits (1,398) and the class-C patterns with two
+   repeats mostly over the cap; (2,1,1,1) 153 s mean, 0 undecided. No hit
+   on 258 items. Estimate at 256 processes per node: B 150, C 60, the other
+   stages about 130 (NOTES 8.15), total about 340 node-hours, under the
+   600 node-hour cap set for production on 2026-10-04 (RANK5_DESIGN 9.6).
+6. Production plan: lists5_orbits.py writes data/lists5_D72_orbits_Gp.json
+   (the lists file with representatives in place of the class-B and
+   class-C lists and an orbit_reduction block), selected by LISTS5_FILE or
+   partition5 --lists and recorded in the partition; aggregate5 re-derives
+   the group and checks the representatives (check_orbit_reduction);
+   orbit_controls.py transports planted decompositions by random
+   twisted and antiunitary elements and recovers them at the image cover
+   (24 of 24 on the laptop). Launch: nersc/launch_prod.sh (census summary,
+   partition at 3,600 s batches, sd-d72-prod-<i> node jobs with the
+   production caps). The census chain of 8.15 had left 56 of 3,221 units
+   unrun (its todo file carried trailing blanks, which xargs -L joins into
+   the next line); they run as 233 finer sub-units.
+7. Census complete (3,404 unit files, 810,769,657 class-A covers at depth
+   >= 2) and production launched 2026-10-04 17:16 UTC: partition5
+   2cfbfd66 (1,303,816 items, 167,745 batches of about 3,600 s), eight
+   self-resubmitting 12 h node jobs sd-d72-prod-0..7 (59324902 to 59324909,
+   192 workers, MAXRESUB 5), released at 18:05 UTC after the class-A rate
+   measurement (0.127 s per cover through a5 on 8,000 survivors). Revised
+   estimate about 500 node-hours (A 150 to 220, B 150 to 190, C 60, hidden
+   stages about 95, aggregate 10), cap 600, chain cap 576. Campaign log
+   out/d72b/CAMPAIGN.md on Perlmutter; RANK5_DESIGN 9.6.

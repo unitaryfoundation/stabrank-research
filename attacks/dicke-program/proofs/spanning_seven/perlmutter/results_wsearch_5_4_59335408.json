@@ -1,0 +1,25 @@
+{
+ "profile": [
+  5,
+  4
+ ],
+ "states": 540,
+ "pencils": 6480,
+ "codes": 270,
+ "symmetric_codes": 3,
+ "r": 6,
+ "cases": {
+  "6_codes": {
+   "representatives": 31,
+   "code_subsets": 0,
+   "frame_tuples": 0,
+   "hits": []
+  },
+  "5_codes_1_single": {
+   "representatives": 31,
+   "combinations": 0,
+   "frame_tuples": 0,
+   "hits": []
+  }
+ }
+}

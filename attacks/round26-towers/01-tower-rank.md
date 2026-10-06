@@ -1,8 +1,8 @@
 # Round 26 route 01: are the known log towers rank-attaining?
 
-**Status (2026-10-06, closed by the coordinator): DONE for S0154, PARTIAL for S0134 and S0170.** S0154 refuted in both clauses (Theorem 2.2, Prop 1.3, card [[S0361]]): $\chi(t_1^{\otimes2})=3$, so the rigid tower is never rank-attaining for $m\ge2$. Symmetric-square lemma [[S0360]], product-piece converse [[S0362]], generic multiplicativity of rigid spans [[S0363]], restriction chain [[S0364]]. S0134 (sieve tower) stays open: every optimal span of $t_2$ is rigid, so the $m=2$ decision $\chi(u\otimes u)\overset?=4$ needs a 6-qubit computation that was not run. S0170's open clause reduces to the same vector for the tensor family (Lemma 4.1). The agent's session ended before a hand-back section was written; §5 below was added at review.
+**Status (2026-10-06, closed by the coordinator): DONE for S0154, PARTIAL for S0134 and S0170.** S0154 refuted in both clauses (Theorem 2.2, Prop 1.3, card [[S0375]]): $\chi(t_1^{\otimes2})=3$, so the rigid tower is never rank-attaining for $m\ge2$. Symmetric-square lemma [[S0374]], product-piece converse [[S0376]], generic multiplicativity of rigid spans [[S0377]], restriction chain [[S0378]]. S0134 (sieve tower) stays open: every optimal span of $t_2$ is rigid, so the $m=2$ decision $\chi(u\otimes u)\overset?=4$ needs a 6-qubit computation that was not run. S0170's open clause reduces to the same vector for the tensor family (Lemma 4.1). The agent's session ended before a hand-back section was written; §5 below was added at review.
 
-Targets: S0154 (rigid tower $t_1^{\otimes m}$), S0134 (sieve tower $t_2^{\otimes m}$), open clause of S0170 ($\chi(s|_{q=0})=2^d$). Id block S0360 to S0379.
+Targets: S0154 (rigid tower $t_1^{\otimes m}$), S0134 (sieve tower $t_2^{\otimes m}$), open clause of S0170 ($\chi(s|_{q=0})=2^d$). Id block S0374 to S0379.
 
 ## 0. Conventions
 
@@ -87,7 +87,7 @@ So for $u$ (all optimal spans rigid) every $3$-term decomposition of $u\otimes u
 
 **Lemma 4.1 (the tensor family restricts to the sieve generators). Proved.** Let $q$ be a quadric on $\mathbb F_2^{2k}$, $k\ge2$, with alternating rank $2k$, in the hyperbolic normal form $q=\sum_{i\le k}x_{2i-1}x_{2i}$. Then $\mathbf 1_{\{q=0\}}$ restricts to $u$ on the $3$-flat spanned by $b_1=e_1$, $b_2=e_2$, $b_3=e_1+e_2+e_3+e_4$, and to $u'$ on the $2$-flat spanned by $e_1,e_2$. Hence for the tensor family $Q_d=\bigotimes_{j\le d}\mathbf 1_{\{q_j=0\}}$ of Lemma 1.2 ($k=d+1$; S0170 hypothesis satisfied) and every $a+b=d$: $\chi(Q_d)\ge\chi(u'^{\otimes a}\otimes u^{\otimes b})$; in particular $\chi(Q_d)\ge\chi(u^{\otimes d})=\chi((t_2^{(4)})^{\otimes d})$.
 
-*Proof.* $q(\sum y_ib_i)=\sum_{i<j}y_iy_jB(b_i,b_j)+\sum_iy_iq(b_i)$ with $B$ the polar form. Here $q(b_1)=q(b_2)=0$, $q(b_3)=1+1=0$, $B(b_1,b_2)=B(b_1,b_3)=B(b_2,b_3)=1$, so $q|_F=e_2(y)$ and $\{q=0\}\cap F=\{|y|\le1\}=P$. On $\mathrm{span}(e_1,e_2)$, $q=x_1x_2$. Then restrict factorwise (S0364). $\square$
+*Proof.* $q(\sum y_ib_i)=\sum_{i<j}y_iy_jB(b_i,b_j)+\sum_iy_iq(b_i)$ with $B$ the polar form. Here $q(b_1)=q(b_2)=0$, $q(b_3)=1+1=0$, $B(b_1,b_2)=B(b_1,b_3)=B(b_2,b_3)=1$, so $q|_F=e_2(y)$ and $\{q=0\}\cap F=\{|y|\le1\}=P$. On $\mathrm{span}(e_1,e_2)$, $q=x_1x_2$. Then restrict factorwise (S0378). $\square$
 
 So the sieve tower at $n_0=4$ and the tensor quadric family are governed by the same vectors, and a positive answer to S0134 at $n_0=4$ gives $\chi(Q_d)=2^d$ for the tensor family. The general high-rank systems at the smallest flat dimension ($d=2$, $d'=6$, a pencil $q_1,q_2,q_1+q_2$ of alternating rank $6$ on $\mathbb F_2^6$, $|Z|\in\{10,14,18,22\}$ by the Fourier count of Prop 3.8 of round 25 route 04) are not tensor products and need a 6-qubit decision.
 
@@ -97,7 +97,7 @@ So the sieve tower at $n_0=4$ and the tensor quadric family are governed by the 
 
 ## 5. Hand-back (written by the coordinator at review, 2026-10-06)
 
-**Main results.** Proved: Lemma 2.1 ([[S0360]]), Theorem 2.2 ([[S0361]], refutes [[S0154]]), Prop 3.1 ([[S0362]]), Theorem 3.2 ([[S0363]], rests on unrefereed [[S0123]]), Lemma 1.1 / Lemma 4.1 ([[S0364]]). Computed and independently re-run on the laptop on 2026-10-06 (`scripts/r26_01_rank2spans.py`, `scripts/r26_01_m2.py both`): identical output to §2, in particular `t1 (x)2: ... 0 -> chi >= 3` and the witnesses `(7040, 28692, 36646)`, `(8608, 8641, 36719)`; the displayed identities of Theorem 2.2 and Cor 2.3 were also checked exactly by hand.
+**Main results.** Proved: Lemma 2.1 ([[S0374]]), Theorem 2.2 ([[S0375]], refutes [[S0154]]), Prop 3.1 ([[S0376]]), Theorem 3.2 ([[S0377]], rests on unrefereed [[S0123]]), Lemma 1.1 / Lemma 4.1 ([[S0378]]). Computed and independently re-run on the laptop on 2026-10-06 (`scripts/r26_01_rank2spans.py`, `scripts/r26_01_m2.py both`): identical output to §2, in particular `t1 (x)2: ... 0 -> chi >= 3` and the witnesses `(7040, 28692, 36646)`, `(8608, 8641, 36719)`; the displayed identities of Theorem 2.2 and Cor 2.3 were also checked exactly by hand.
 
 **Missing logs.** The box logs cited in §4 (`r26_01_restrict4.py`, `r26_01_qsearch.py`) were never copied back to `data/` and the box `stabrank-r26` was unreachable on 2026-10-06; the two §4 "Computed" paragraphs therefore rest on the agent's quoted output only and should be re-run before being cited elsewhere.
 

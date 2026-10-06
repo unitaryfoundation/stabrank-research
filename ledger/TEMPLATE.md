@@ -8,11 +8,14 @@ priority: normal
 date: 2026-01-01
 round: attacks/roundNN
 uses: []
+assumes: []
+concludes: []
 related: []
 proofs: []
 referees: []
 superseded_by:
 tags: []
+lean:
 ---
 
 ## Statement
@@ -26,6 +29,8 @@ What it says in words, why it matters, the proof idea, what it connects to. Writ
 ## Evidence
 
 Pointers: route files, logs, scripts, paper sections. Appendable.
+
+Reduction cards only (Statement of the form "A implies B"): fill `assumes` with the open cards taken as hypotheses and `concludes` with the cards that follow, and keep both out of `uses`. Otherwise delete the two fields or leave them empty.
 
 ## History
 

@@ -33,4 +33,5 @@ Refuted in its literal (presented-depth) form by [[S0383]] (round 26 route 02, Â
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-03 the implication to [[S0045]] is carded as [[S0358]].
 - 2026-10-05 refuted (literal form) by S0383, round 26 route 02; corrected exchange-stable form is S0384.

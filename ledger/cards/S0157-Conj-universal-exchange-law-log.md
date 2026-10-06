@@ -31,3 +31,4 @@ Conjecture 4.4 (log form) of route 03. By [[S0155]] it implies $\chi(D^n_5)=\Ome
 ## History
 
 - 2026-10-02 created in round 25 by agent 03.
+- 2026-10-03 the implication to [[S0045]] is carded as [[S0359]].

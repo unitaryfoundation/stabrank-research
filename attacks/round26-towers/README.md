@@ -9,7 +9,7 @@ Started 2026-10-05 on branch `round26-towers`. Executes round 25's resume list (
 ## Agents (wave 1, launched 2026-10-05)
 | # | file | route | ids | status |
 |---|---|---|---|---|
-| 01 | `01-tower-rank.md` | are the known log towers rank-attaining? (S0134, S0154, S0170) | S0360 to S0379 | done for S0154 (refuted, S0361); S0134, S0170 open; box logs lost |
+| 01 | `01-tower-rank.md` | are the known log towers rank-attaining? (S0134, S0154, S0170) | S0360 to S0379 (cards renumbered to S0374 to S0378 at merge, see REPORT) | done for S0154 (refuted, S0375); S0134, S0170 open; box logs lost |
 | 02 | `02-tall-towers.md` | single-class log tower law; quadric chain; K <= 3 (S0171, S0172, S0147) | S0380 to S0399 | done (S0380 to S0390; S0390 downgraded to conjecture at review) |
 | 03 | `03-invariant-subwebs.md` | Pauli-invariant sub-webs (S0209, S0149, S0211) | S0400 to S0419 | done (S0400 to S0408; S0209 refuted, S0149 answered no) |
 | 04 | `04-exchange-depth-growth.md` | growth of a_max (S0187, S0131, S0106) | S0420 to S0439 | done (S0420 to S0426; S0187 answered, S0135 deprecated) |

@@ -1,0 +1,11 @@
+D(7,2) along 3 qubits, base 000 -> D(4,2): 36720 states, 355 pivot orbits, kernel dicke_census/1, dictionary 44ce75fa5e4761d3; 21.3s
+r = 3, all 355 pivots: 3317 independent + 0 dependent full 3-covers in 75.9s; stored 3317 (3317 independent); depth histogram {'0': 1061, '1': 845, '2': 1168, '3': 226, '4': 17}
+r = 4, pivots 0..0: 8438 independent full 4-covers in 1.8s (stored 8438, Python 24s), 250266 candidates; depth histogram {'0': 4072, '1': 1999, '2': 2251, '3': 101, '4': 15}
+r = 4, pivots 240..240: 86 independent full 4-covers in 6.7s (stored 86, Python 27s), 493724 candidates; depth histogram {'0': 8, '1': 37, '2': 41}
+r = 4, pivots 340..340: 48 independent full 4-covers in 0.1s (stored 48, Python 0s), 219 candidates; depth histogram {'3': 48}
+r = 4 depth histogram over pivots 0, 1, 240, 340: {'0': 4080, '1': 2036, '2': 2292, '3': 149, '4': 15} (costing counts {'0': 4080, '1': 2036, '2': 2292, '3': 149, '4': 15}; survivors 2456 of 8,572 expected 2,456)
+r = 5, pivot 340: 1103 independent full 5-covers in 0.33s (NOTES 8.12: 1,103 in 30.8 s of Python), 16400 candidates, 23534 triples; depth histogram {'1': 384, '3': 623, '4': 96}
+r = 5, pivots 337..354: 23072 covers in 14.7s, depth histogram {'1': 11516, '2': 9141, '3': 2206, '4': 201, '5': 8}, 11556 of depth >= 2 (costing counts: 23,072 and 11,556)
+r = 5, pivot 320 with the filter at depth 2: 586 survivors, 0 discarded in 6.4s (costing counts: 586, all of depth 2)
+valuations of 60 covers against the Fraction reference: 0 disagreements
+controls finished in 106s: PASSED

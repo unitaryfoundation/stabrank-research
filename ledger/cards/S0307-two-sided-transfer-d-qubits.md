@@ -12,6 +12,7 @@ proofs: [writeup/series/01c_all_states_transfer.tex, attacks/dicke-program/proof
 referees: []
 superseded_by:
 tags: [T-state, transfer, converse, exponent]
+lean: partial: Dicke.UpperD.Transfer.upper_d, Dicke.UpperD.Transfer.stabRankP_deltaMu_le, Dicke.UpperD.Letters.eq_of_par_sums (the first inequality, the upper bound chi(psi^m) <= binom(m+q-1, q-1) chi(T^(4(q-1)(m-h(m)))) for every vector psi on d qubits and every m >= 1, with the counting circuit and lem:parity; the second inequality, the lower bound, and the exponent statement are not formalized)
 statement_sha: d9bb68c5127052a8
 ---
 
@@ -30,3 +31,4 @@ Note 1c, Theorems 2 and 4. Upper half: the generalized Dicke indicators $\delta_
 ## History
 
 - 2026-10-02 card created from Note 1c of the Dicke series.
+- 2026-10-05 `lean:` field added (partial): the upper bound `thm:upper-d` is machine-checked for every `d` in `lean/Dicke/UpperD/` (`upper_d`), axioms audited in `lean/Dicke/UpperD/Audit.lean`.

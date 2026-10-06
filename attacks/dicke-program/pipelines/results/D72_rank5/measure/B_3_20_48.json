@@ -1,0 +1,87 @@
+{
+ "stage": "B",
+ "which": "D72",
+ "seed": 3,
+ "part": "20/48",
+ "n_items_stage": 21594862,
+ "n_items_file": 21594862,
+ "sampled": 2,
+ "cover_cap_s": 1500.0,
+ "config_cap_s": 600.0,
+ "first_cap_s": 300.0,
+ "second_cap_s": 300.0,
+ "matched": 2,
+ "refused": 0,
+ "hits": [],
+ "undecided": [],
+ "items": [
+  {
+   "stage": "B",
+   "cover": [
+    3744,
+    5015,
+    19463,
+    24388,
+    29306
+   ],
+   "hidden": 0,
+   "mode": null,
+   "configs": 1,
+   "matcher_used": "slice->hidden",
+   "fallbacks": [
+    "slice: CoverTimeout: over the cap"
+   ],
+   "hits": 0,
+   "seconds": 341.05,
+   "runs": [
+    {
+     "solutions": "64,0",
+     "hits": 0,
+     "kappa": 1
+    }
+   ],
+   "index": 4861317,
+   "note": "R1"
+  },
+  {
+   "stage": "B",
+   "cover": [
+    3744,
+    5188,
+    7811,
+    24454,
+    24550
+   ],
+   "hidden": 0,
+   "mode": null,
+   "configs": 1,
+   "matcher_used": "slice",
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 18.572,
+   "runs": [
+    {
+     "solutions": "0",
+     "hits": 0,
+     "kappa": 1
+    }
+   ],
+   "index": 15034647,
+   "note": "R2"
+  }
+ ],
+ "matcher_used": {
+  "slice->hidden": 1,
+  "slice": 1
+ },
+ "hit_count": 0,
+ "decompositions": 0,
+ "summary": {
+  "mean_s": 179.811,
+  "median_s": 179.811,
+  "max_s": 341.05,
+  "undecided": 0,
+  "projected_cpu_h": 1078609.369745,
+  "seconds": 428.22107005119324
+ }
+}

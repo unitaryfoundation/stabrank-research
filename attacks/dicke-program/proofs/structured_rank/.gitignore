@@ -1,0 +1,4 @@
+librayscan.so
+results/slicedec_gg_2_1_k4.npz
+results/slicedec_gg_2_1_k4.json
+results/logs/chain_small*.log

@@ -3,14 +3,14 @@ id: S0331
 aliases: [S0331]
 kind: theorem
 title: S(n) <= 4 * 3^((n-3)/4); c_T <= c_sym <= log2(3)/4 = 0.3962; every symmetric vector has rank <= 4 * 3^((n-3)/4)
-status: proved
+status: deprecated
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0300, S0304, S0330, S0332, S0333]
 related: [S0006, S0304]
 proofs: [writeup/series/02e_spanning_beyond_13.tex, attacks/dicke-program/proofs/spanning_search/RESULTS.md]
 referees: []
-superseded_by:
+superseded_by: S0362
 tags: [spanning, T-state, upper-bound, exponent]
 statement_sha: fdd1f93474bc0343
 ---
@@ -30,3 +30,4 @@ Note 2e, Corollaries 4 and 5: iterate the lift [[S0330]] from the base cases [[S
 ## History
 
 - 2026-10-02 card created from Note 2e of the Dicke series.
+- 2026-10-03 deprecated: the clause $<1.755\times2^{0.39624n}$ is false for large $n$ (the exponent $\log_2(3)/4=0.3962406\ldots$ exceeds the rounded $0.39624$; found while drafting the transfer paper). Superseded by [[S0362]], which drops that clause.

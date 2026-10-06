@@ -3,14 +3,14 @@ id: S0322
 aliases: [S0322]
 kind: computation
 title: gamma(3,4) = gamma(4,4) = 4
-status: proved
+status: deprecated
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0316, S0317, S0318, S0326]
 related: []
 proofs: [writeup/series/06e_w_product_additive.tex, attacks/dicke-program/proofs/w_product_additive.tex, attacks/dicke-program/proofs/gamma_3b_data/exact_rank3_34.py, attacks/dicke-program/proofs/w_product_additive_data/slicelift.py]
 referees: []
-superseded_by:
+superseded_by: S0372
 tags: [W-state, exact-values, computation]
 statement_sha: e346b5b8611c70fc
 ---
@@ -30,3 +30,4 @@ Note 6e, Theorem 4. Upper bounds are the product bound [[S0318]]. The rank-$3$ e
 ## History
 
 - 2026-10-02 card created from Note 6e of the Dicke series.
+- 2026-10-04 deprecated (paper review, issue 1): the Description claims two independent certificates of $\gamma(3,4)\ge4$; the proof as written (`writeup/dicke-proxy/paper/main.tex`, proof of the $W$-product theorem, item 3) has one certificate of record, the exact slice-and-lift `gamma_3b_data/exact_rank3_34.py`, with the five-qubit projection search as a confirming run that rounds in floating point before its exact recheck. Superseded by [[S0372]], which states what is certified and by which artifacts.

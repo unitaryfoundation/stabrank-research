@@ -6,7 +6,7 @@ title: c*_k <= min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))
 status: proved
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0301, S0309, S0331]
+uses: [S0001, S0004, S0301, S0309, S0362]
 related: [S0310]
 proofs: [writeup/series/02e_spanning_beyond_13.tex]
 referees: []
@@ -30,3 +30,4 @@ Note 2e, Corollary 6: the complete layer $K^{(k)}_s$ is a tile of rank at most $
 ## History
 
 - 2026-10-02 card created from Note 2e of the Dicke series.
+- 2026-10-03 `uses` re-pointed from the deprecated [[S0331]] to [[S0362]].

@@ -1,0 +1,35 @@
+---
+id: S0361
+aliases: [S0361]
+kind: proposition
+title: WHC (S0066) gives chi_delta(D^n_5) > n^(2+eps) for constant delta < 1, hence the goal up to logs
+status: stated
+priority: normal
+date: 2026-10-03
+round: attacks/round24-k5
+uses: [S0001, S0004, S0040, S0042]
+assumes: [S0066]
+concludes: [S0023]
+related: [S0046, S0059]
+proofs: []
+referees: []
+superseded_by:
+tags: [approximate, Dicke, reduction]
+statement_sha: 4af7ab3de720a350
+---
+
+## Statement
+
+If WHC ([[S0066]]) holds with some $\epsilon>0$, then $\chi_\delta(D^n_5)>n^{2+\epsilon}$ for every constant $\delta<1$ and all large $n$, hence $\chi(T^{\otimes m})=\tilde\Omega(m^{2+\epsilon})$, which gives the exact form of [[S0023]].
+
+## Description
+
+Reduction card, not proved to ledger standard. Route 05 of round 24 states it as Proposition 3.8 with a three-line proof from its Theorem 3.1 and Corollary 3.2 (the weighted restricted spectral frame) and the robust transfer [[S0042]]. Missing: Theorem 3.1 is rated Plausible and unrefereed in the round-24 report, and it has no card. To move this card to `proved`, card and referee Theorem 3.1 and Corollary 3.2 of route 05 and add them to `uses`.
+
+## Evidence
+
+`attacks/round24-k5/05-straighten.md` (Theorem 3.1, Corollary 3.2, Conjecture 3.7, Proposition 3.8); `attacks/round24-k5/REPORT.md` (Route 05 hand-back).
+
+## History
+
+- 2026-10-03 card created as `stated`: the source proof rests on an unrefereed theorem without a card.

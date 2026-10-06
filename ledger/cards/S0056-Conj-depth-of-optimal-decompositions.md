@@ -28,3 +28,4 @@ With [[S0054]] this implies the goal [[S0045]]. Coordinator's caution: it is as 
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-03 Proposition 10.7b, the implication to [[S0045]], is carded as [[S0357]] (refereed).

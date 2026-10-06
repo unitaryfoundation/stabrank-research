@@ -1,0 +1,2 @@
+[w6 x T -> T^4 x stab_3] n=7 target T^4 x stab_3: 8184 candidate projections, 0 spectrum matches, 1.4s
+[w6 x T^2 -> T^5 x stab_3] n=8 target T^5 x stab_3: 32760 candidate projections, 0 spectrum matches, 29.2s

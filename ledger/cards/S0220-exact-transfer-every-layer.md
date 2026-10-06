@@ -3,7 +3,7 @@ id: S0220
 aliases: [S0220]
 kind: theorem
 title: exact transfer for every layer: chi(D^n_k) <= chi(T^(28n)) for all 0 <= k <= n
-status: proved
+status: deprecated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -11,7 +11,7 @@ uses: [S0001, S0004]
 related: [S0043, S0042, S0023, S0045]
 proofs: [attacks/round25-exchange/07-referee-S0043.md]
 referees: []
-superseded_by:
+superseded_by: S0302
 tags: [Dicke, transfer, T-state, exact]
 statement_sha: 2b222a406434e7ab
 ---
@@ -33,3 +33,4 @@ Why it matters: an exact super-quadratic bound at any layer, fixed or growing wi
 ## History
 
 - 2026-10-02 created in round 25 by agent 07 (referee of S0043), with a full proof in the referee file.
+- 2026-10-03 deprecated, superseded by [[S0302]]: the statement is correct, and follows from S0302 ($4n-4\le28n$ and monotonicity of $\chi(T^{\otimes m})$ in $m$). Dependent [[S0221]] re-pointed to S0302.

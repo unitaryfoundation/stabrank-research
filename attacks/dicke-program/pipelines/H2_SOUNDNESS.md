@@ -312,3 +312,213 @@ cheap form of that block when the visible cover is small.
   item_4 648193ad0137431b, item_5 97242ad81a71a3b3.
 - `results/D72_h2_recheck/control_planted.json`: the planted controls
   (sha256 c8197b626fdebda8).
+
+## 9. The candidate memo of the hidden matcher (2026-10-03)
+
+A second gap of the hidden matcher, found by the planted controls of the
+rank-5 flat matcher (NOTES 8.15): `HiddenMatcher.solve_point_group` keeps
+the raw candidate lists of a point group in a memo keyed on the points,
+the born terms' option-code lists, and their pinned coefficients mod
+65521, but not on the born terms' base states. Option codes are relative
+to a term's base state, so two states of one run that differ only in the
+states born at an earlier point and happen to have equal pinned
+coefficients (two pair births from one residual with coefficients, say,
+(1, 1), or a different single birth with coefficient 1 after the same
+visible history) shared one candidate list; the exact restriction then
+rejected the foreign candidates, so no false hit was possible, but the
+true candidates of the second state were never generated, which loses
+solutions. The configuration needs two states of one run with equal
+old keys and different born states. At H2 this happens within one visible
+history (two pair births from one residual). At H3 it happens across
+visible histories: two different visible histories give two different
+single births, and the old key did not separate them whenever the visible
+terms' code lists at the later point do not record the difference (a
+visible term present at point 4 and absent at 2 offers only "absent" at
+6, whatever its code at 4; one present at both offers a list that depends
+only on the product of its two codes). So the defect is live at H3 as
+well, and absent only at A, B, and C (no births); the earlier version of
+this paragraph confined it to H2, which was wrong (referee report S0328,
+section 4.4, who measured 5,220 colliding old keys in 24 H3 items, every
+one with identical candidate lists). Fixed in stabrank-research commit
+9b74b78 (the key now carries each born term's base state and base point;
+`flat_match.py` has the same key). Section 10 records the re-run of the
+whole of stage H3 with the fixed matcher.
+
+The six H2 items of the rank-4 run were re-run with the fixed matcher on
+Perlmutter (job 59276117, shared queue, `h2_rank4_recheck.py`, records
+in `results/D72_rank4_h2_rerun/item_{0..5}.json` with the job log):
+
+| item | cover | point solutions | hits | seconds | content sha256 | file sha256 |
+|---|---|---|---|---|---|---|
+| 0 | (167, 1285) | 21325, 15820, 0 | 0 | 397 | ffd79e3d508ec998 | 86b3482a3fda64a9 |
+| 1 | (167, 21746) | 21325, 15820, 0 | 0 | 399 | e36619cc06b90e49 | 888701c6c6d08a1d |
+| 2 | (1285, 21746) | 167833, 443002, 1752 | 0 | 5227 | 300064197074837a | e4b550258dffd002 |
+| 3 | (3744, 10472) | 55539, 86928, 0 | 0 | 953 | 1a9a7d3705cb8021 | 202748a23c98adda |
+| 4 | (3745, 10503) | 55539, 86928, 0 | 0 | 949 | 36ef0be05cc0876a | 9160648bc5ea540e |
+| 5 | (3808, 10469) | 55539, 86928, 0 | 0 | 940 | f019e5788d5d9cde | b242c39b081e11b7 |
+
+No hit on any item (the content hash covers the item, cover, hidden count,
+rank, hits, and decomposition count). Together with the orbit search of
+section 3 for the cancelling pair, the six H2 items are decided by two
+searches that do not share the defect, and the theorem chi(D(7,2)) >= 5
+stands.
+
+
+## 10. Stage H3 under the corrected candidate memo (2026-10-04)
+
+Referee report S0328 (attacks/dicke-program/referees/referee-S0328.md),
+items F7 and F2: the 3,319 H3 items that the hidden matcher decided on the
+pod were decided with the old memo key, and the 8 (a, a, b) items of its
+section 4.3 rest on the two-pass matcher alone. All 3,330 H3 items (the
+3,317 independent full 3-covers, the dependent one, and the twelve
+(a, a, b) multisets, each with one hidden term) were re-run with the
+fixed hidden matcher on Perlmutter (`h3_rank4_rerun.py`, job
+sd-d72-h3rerun, one process per item, no cap, no second matcher; records
+`results/D72_rank4_h3_rerun/item_K.json` with a content hash over the
+item, cover, point-solution counts, hits, and decomposition count). The
+pod's H3 records (batches 353 to 410 of `results/D72/`) name no items;
+they carry per batch the histogram of point-solution strings over the
+batch's items, so the comparison is item by item on the hits (every pod
+batch has 0) and as a multiset over all 3,330 items on the point-solution
+strings (`h3_rank4_rerun.py compare`).
+
+Results (job 59321103, one node, 73 minutes, 1.2 node-hours; 51,869
+CPU-seconds over the items, the longest 4,302 s). Every one of the 3,330
+items was decided by the hidden matcher alone: 0 hits, 0 decompositions.
+The multiset of point-solution strings over the 3,319 items that the pod
+decided with the hidden matcher is identical to the union of the pod's
+batch histograms (79 distinct strings, every count equal; no string on
+the pod side is unmatched), so on none of these items did the corrected
+memo generate a candidate list that changed the solution counts, and the
+F7 question is closed by computation. The 11 items the pod decided with
+the two-pass matcher alone (the 8 (a, a, b) items of referee section 4.3
+and the 3 distinct-cover items it re-decided) are now decided by the
+hidden matcher as well (F2):
+
+| item | cover | point solutions | hits | seconds | peak memory |
+|---|---|---|---|---|---|
+| 3318 | (167, 167, 1285) | 340, 860 | 0 | 568 | 2.3 GB |
+| 3319 | (167, 167, 21746) | 340, 860 | 0 | 599 | 2.3 GB |
+| 3324 | (3744, 3744, 10472) | 880, 5280 | 0 | 604 | 2.3 GB |
+| 3325 | (3744, 10472, 10472) | 3468, 13248 | 0 | 667 | 2.3 GB |
+| 3326 | (3745, 3745, 10503) | 880, 5280 | 0 | 618 | 2.3 GB |
+| 3327 | (3745, 10503, 10503) | 3468, 13248 | 0 | 638 | 2.3 GB |
+| 3328 | (3808, 3808, 10469) | 880, 5280 | 0 | 607 | 2.3 GB |
+| 3329 | (3808, 10469, 10469) | 3468, 13248 | 0 | 643 | 2.3 GB |
+| (2035, 2040, 3808), (2035, 2042, 3913), (2035, 2060, 2069) | distinct covers | 3190, 25580, 0 and 2754, 24846, 0 (twice) | 0 | | |
+
+The other four (a, a, b) items, which the pod decided with the hidden
+matcher, reproduce their pod strings: (167, 1285, 1285) and (167, 21746,
+21746) give 5424, 32020, 0 (873 and 929 s), and (1285, 1285, 21746) and
+(1285, 21746, 21746) give 4841, 41500, 26 (4,302 and 4,225 s, 3.5 GB;
+7,777 s on the pod). The eight items the referee could not re-decide
+within 2 GiB need 2.3 GB. No item changed its verdict (0 hits everywhere)
+and no item changed its solution counts. Comparison log:
+`results/D72_rank4_h3_rerun/compare_2026-10-04.log`; per-item records
+with content hashes in the same directory.
+
+Artefacts the referee could not find (F1). The aggregate and certificate
+logs of the rank-4 run (`dicke_cert4_D72.log`, `dicke_agg4_D72.log`,
+`dicke_chain.log`) were committed to the private-dicke branch of the
+public repository on 2026-09-25 (commit 85ef0d1) and not carried into
+this repository; they are now in `results/D72_logs/` here. The pod's
+full partition (hash 6854a665, 429 batches, 655,139 items) and the
+eleven 4-cover census files of the pod run were never committed to any
+repository (the partition in `data/` is the partial one of 2026-09-23)
+and the pod cpu5c was returned on 2026-10-01: the stage-A item list of
+the rank-4 run as it was partitioned is not recoverable. The class-A
+cover list itself is reproducible: the 626,041 independent full 4-covers
+are the kernel census `census5.py D72 4` (data/census5_D72_4.json, 26 MB,
+content sha256 8806253e05101bfd..., regenerated on 2026-10-03 and used by
+the rank-5 lists), and a re-partition from it with partition.py gives the
+same item set in a new batch geometry (the partition hash includes its
+generation time, so 6854a665 cannot be reproduced bit for bit).
+
+## 11. The full re-run with exact decisions (2026-10-04)
+
+Review issue 1 and the audit of Appendix G (writeup/dicke-proxy/paper/
+AUDIT_appDG_2026-10-04.md) ask for one re-run that closes F1, F2, and F7
+together and whose decisions are exact. The pod run decided items with
+three non-exact steps: a floating least-squares filter at tolerance 10^-6
+before the exact restriction (justified by a measured margin, not by a
+bound), a parallel classification of dictionary states on three random
+functionals in the two-hidden pair kernel (a non-parallel state with a
+vanishing triple was offered only as a repeated pair), and a complex
+affine solve inside `Family.restrict` that could reject a candidate before
+the second prime was consulted. hidden_match.py now has an exact mode
+(HIDDEN_MATCH_EXACT=1, the default):
+
+- `_exact_filter`: the residual must lie in the span of the birth states
+  modulo 2,013,265,921, by vectorized elimination; an exact solution
+  satisfies this, so the filter can only remove modular false positives.
+- `_birth2`: the reductions of the dictionary modulo the residual are
+  canonicalized on all 16 coordinates; parallel classes are exact, and the
+  two-functional hash that pairs them can only merge classes.
+- `ExactFamily.restrict`: the equations are imposed modulo 65,521 and
+  modulo 2,013,265,921 first; the complex part is then computed by least
+  squares with the kernel dimension of the modular family, so it can
+  neither reject a candidate nor change the dimension; a complex residual
+  above the tolerance is only counted (stats "disagreements").
+- `ExactFamily.has_zero_coefficient`: deadness modulo 2,013,265,921, exact
+  because the family's entries and the elimination's pivots are ratios of
+  minors of the slice matrix (at most 64 rows, entries in {0, +-1, +-i},
+  at most five columns), of modulus at most 8^5 by Hadamard's inequality,
+  so the modular rank is the exact rank and a nonzero entry stays nonzero;
+  the complex test is compared and a disagreement is counted. The first
+  exact mode raised on a disagreement, which left one item undecided in
+  the run of 05:27 UTC: the class-C item (848, 848, 1285, 21746), where
+  the modular family pins both copies of 848 to coefficient 0 (the branch
+  is the two-term cover, correctly dropped) while the floating family
+  carries a least-squares split (e, -e) of the copies; 3,972 branches of
+  that item disagree in this way, all on the copies' coefficients, and
+  the item decides with 0 hits (289, 18793, 0 point solutions, 54 s on
+  the laptop).
+
+Classes B and C run through the same matcher (no slice matcher, whose
+coefficient tests are floating), classes A and H3 without the two-pass
+matcher, every item under a 36,000 s cover cap. The random functionals
+that remain (meet in the middle, the pencil birth, the dense family path,
+the hash of canonical rows) generate supersets of the exact solutions and
+cannot lose one. Validation on the laptop before the launch: planted
+controls with 0 and 1 hidden terms recovered (3 of 3 each), with 2 hidden
+terms 1 of 3 recovered and 2 over a 600 s cap (the class the pod also
+needed thousands of seconds for); H3 items 5, 3318, and 3322 (the heaviest, 11,880,885 modular
+candidates) reproduce the point-solution counts, candidate counts, and 0
+hits of section 10, item 3322 in 1,786 s on the laptop against 4,302 s on
+Perlmutter under the old mode.
+
+Run: partition data/partition_D72.json (sha256 cb0d3a6a08640ac6; 429
+batches, 655,139 items, the pod's counts) over the kernel census
+data/census_D72_4_0_355.json (626,041 class-A covers, content hash of the
+source census5_D72_4.json 8806253e05101bfd), records results/D72_rerun/,
+job sd-d72-rank4rerun on Perlmutter (resubmitted 2026-10-04 19:05 UTC
+after the exact mode replaced the job of 17:20 UTC, which had not
+started), then aggregate.py with three seeded re-runs.
+
+Results (jobs 59329297, 1 h 34 min, and 59366694 for batch 326 and the
+aggregate, 1 h 04 min; 2.64 node-hours; 56.1 CPU-hours over the items).
+429 batches, 655,139 items (A 626,041, B 14,109, C 11,653, H3 3,330, H2
+6), every item decided by the hidden matcher alone in its exact mode: 0
+hits, 0 undecided, 0 refused. The first pass left one item undecided
+(batch 326, the deadness disagreement above); batch 326 was re-decided
+with the modular test deciding, 197 items, 0 hits. `aggregate.py D72
+--results-dir results/D72_rerun --recheck 3 --recheck-seed 20261004`:
+AGGREGATE PASSED; the partition's hash and completeness, the census file
+hash, the degenerate lists re-enumerated, every record's two hashes,
+every undecided list empty; the three seeded re-runs (batches 20, 181,
+186) match their stored content hashes (e15f984ad66c8e14,
+3677e5af9f02a08b, 39651fc107f87ea8); digest over the 429 content hashes
+579889ee22c23b78, over the 429 file hashes ceea982604f849b5. Per-stage
+CPU-hours from the aggregate: B 7.1 (1.8 s per item), C 20.3 (6.3 s),
+H3 15.2 (16.4 s), H2 2.7 (1,618 s), A the rest. Against the pod run:
+the same item set (the pod's 655,139 items by stage), 0 hits there and
+here; the pod records name no items, so the comparison is per stage and
+on the certificate, not item by item. Records
+`results/D72_rerun/batch_*.json` (9.9 MB, committed), logs
+`results/D72_rerun_logs/` (the two job logs and both aggregate logs),
+partition `data/partition_D72.json` (cb0d3a6a08640ac6), census
+`data/census_D72_4_0_355.json`. Together with sections 1 to 8 (the
+canceling hidden pairs, decided separately by the orbit search) this is
+the certificate of chi(D(7,2)) >= 5 that Appendix G of the paper
+describes; items F1, F2, and F7 of referee report S0328 are closed by
+it.

@@ -1,0 +1,73 @@
+{
+ "stage": "C",
+ "which": "D72",
+ "seed": 7,
+ "part": "52/120",
+ "n_items_stage": 297805,
+ "n_items_file": 297805,
+ "sampled": 1,
+ "cover_cap_s": 1500.0,
+ "config_cap_s": 600.0,
+ "first_cap_s": 300.0,
+ "second_cap_s": 300.0,
+ "matched": 0,
+ "refused": 0,
+ "hits": [],
+ "undecided": [
+  {
+   "stage": "C",
+   "cover": [
+    1285,
+    5172,
+    5172,
+    12284,
+    12284
+   ],
+   "hidden": 0,
+   "reason": "CoverTimeout: over the cap",
+   "traceback": [
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/measure5.py\", line 144, in <lambda>",
+    "    signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(b5.CoverTimeout(\"over the cap\")))",
+    "                                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/measure5.py\", line 144, in <genexpr>",
+    "    signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(b5.CoverTimeout(\"over the cap\")))",
+    "batch5.CoverTimeout: over the cap"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "stage": "C",
+   "cover": [
+    1285,
+    5172,
+    5172,
+    12284,
+    12284
+   ],
+   "hidden": 0,
+   "mode": null,
+   "configs": 0,
+   "matcher_used": null,
+   "fallbacks": [
+    "slice: CoverTimeout: over the cap"
+   ],
+   "hits": 0,
+   "seconds": 1500.0108840465546,
+   "runs": [],
+   "index": 202592,
+   "note": "2,2,1"
+  }
+ ],
+ "matcher_used": {},
+ "hit_count": 0,
+ "decompositions": 0,
+ "summary": {
+  "mean_s": 1500.0108840465546,
+  "median_s": 1500.0108840465546,
+  "max_s": 1500.0108840465546,
+  "undecided": 1,
+  "projected_cpu_h": 124086.31703430116,
+  "seconds": 1542.9730937480927
+ }
+}

@@ -6,7 +6,7 @@ title: F2 flat ranks: rho_2(delta_{n,2}) = 2, 2, 3, 4 (n = 3..6), in {6,7} at n 
 status: proved
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0327]
+uses: [S0001, S0004, S0371]
 related: [S0060, S0341]
 proofs: [writeup/series/08c_obstructions_f2_flat_rank.tex, attacks/dicke-program/proofs/f2_and_profiles.tex, attacks/dicke-program/proofs/f2_flatrank_sat.py]
 referees: []
@@ -30,3 +30,4 @@ Note 8c, Theorems 5 and 6 (route record). Lower bounds are unsatisfiability resu
 ## History
 
 - 2026-10-02 card created from Note 8c of the Dicke series (closed route, exact values kept).
+- 2026-10-04 `uses`: [[S0327]] replaced by [[S0371]] (S0327 deprecated and superseded by S0371 after the paper review of issue 1; the facts used here are unchanged).

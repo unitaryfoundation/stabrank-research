@@ -1,0 +1,129 @@
+# worker tag target ranks args
+1 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+2 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+3 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+4 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+5 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+6 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+7 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+8 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+9 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+10 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+11 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+12 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+13 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+14 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+15 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+16 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+17 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+18 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+19 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+20 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+21 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+22 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+23 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+24 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+25 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+26 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+27 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+28 d92c D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+29 d92c_long D(9,2) 7,6,5 --strategy anneal --iters 8000 --cooling 0.995
+30 d92c_long D(9,2) 7,6,5 --strategy anneal --iters 8000 --cooling 0.995
+31 d92c_long D(9,2) 7,6,5 --strategy anneal --iters 8000 --cooling 0.995
+32 d92c_long D(9,2) 7,6,5 --strategy anneal --iters 8000 --cooling 0.995
+33 d92c_real D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99 --real
+34 d92c_real D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99 --real
+35 d92c_real D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99 --real
+36 d92c_real D(9,2) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99 --real
+37 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+38 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+39 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+40 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+41 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+42 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+43 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+44 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+45 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+46 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+47 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+48 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+49 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+50 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+51 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+52 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+53 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+54 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+55 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+56 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+57 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+58 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+59 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+60 d93c D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+61 d93c_long D(9,3) 7,6,5 --strategy anneal --iters 8000 --cooling 0.995
+62 d93c_long D(9,3) 7,6,5 --strategy anneal --iters 8000 --cooling 0.995
+63 d93c_long D(9,3) 7,6,5 --strategy anneal --iters 8000 --cooling 0.995
+64 d93c_long D(9,3) 7,6,5 --strategy anneal --iters 8000 --cooling 0.995
+65 d93c_real D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99 --real
+66 d93c_real D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99 --real
+67 d93c_real D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99 --real
+68 d93c_real D(9,3) 7,6,5 --strategy anneal --iters 3000 --cooling 0.99 --real
+69 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+70 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+71 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+72 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+73 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+74 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+75 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+76 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+77 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+78 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+79 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+80 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+81 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+82 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+83 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+84 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+85 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+86 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+87 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+88 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+89 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+90 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+91 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+92 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+93 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+94 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+95 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+96 d94c D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99
+97 d94c_long D(9,4) 5 --strategy anneal --iters 8000 --cooling 0.995
+98 d94c_long D(9,4) 5 --strategy anneal --iters 8000 --cooling 0.995
+99 d94c_long D(9,4) 5 --strategy anneal --iters 8000 --cooling 0.995
+100 d94c_long D(9,4) 5 --strategy anneal --iters 8000 --cooling 0.995
+101 d94c_real D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --real
+102 d94c_real D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --real
+103 d94c_real D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --real
+104 d94c_real D(9,4) 5 --strategy anneal --iters 3000 --cooling 0.99 --real
+105 d105c D(10,5) 6,5 --strategy anneal --iters 3000 --cooling 0.99
+106 d105c D(10,5) 6,5 --strategy anneal --iters 3000 --cooling 0.99
+107 d105c D(10,5) 6,5 --strategy anneal --iters 3000 --cooling 0.99
+108 d105c D(10,5) 6,5 --strategy anneal --iters 3000 --cooling 0.99
+109 d105c D(10,5) 6,5 --strategy anneal --iters 3000 --cooling 0.99
+110 d105c D(10,5) 6,5 --strategy anneal --iters 3000 --cooling 0.99
+111 d105c D(10,5) 6,5 --strategy anneal --iters 3000 --cooling 0.99
+112 d105c D(10,5) 6,5 --strategy anneal --iters 3000 --cooling 0.99
+113 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+114 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+115 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+116 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+117 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+118 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+119 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+120 d102c D(10,2) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+121 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+122 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+123 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+124 d103c D(10,3) 10,9,8,7,6,5 --strategy anneal --iters 3000 --cooling 0.99
+125 w1w9c G(10:0,1,2,3,4,5,6,7,8,9,123456789,023456789,013456789,012456789,012356789,012346789,012345789,012345689,012345679,012345678) 4 --strategy anneal --iters 3000 --cooling 0.99
+126 w1w9c G(10:0,1,2,3,4,5,6,7,8,9,123456789,023456789,013456789,012456789,012356789,012346789,012345789,012345689,012345679,012345678) 4 --strategy anneal --iters 3000 --cooling 0.99
+127 w1w9c G(10:0,1,2,3,4,5,6,7,8,9,123456789,023456789,013456789,012456789,012356789,012346789,012345789,012345689,012345679,012345678) 4 --strategy anneal --iters 3000 --cooling 0.99
+128 w1w9c G(10:0,1,2,3,4,5,6,7,8,9,123456789,023456789,013456789,012456789,012356789,012346789,012345789,012345689,012345679,012345678) 4 --strategy anneal --iters 3000 --cooling 0.99

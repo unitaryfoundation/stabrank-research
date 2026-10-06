@@ -1,0 +1,18 @@
+D9_3 (Dicke state D(9,3)) rank 6 strategy anneal {'iters': 3000, 'cooling': 0.99, 'temp': 1.0, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1} seeds from 33000001 budget 604800s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.992705, Error=0.992705
+  Temp=0.99: CurrentCost=0.994866, BestCost=0.983336
+  Temp=0.0991048: CurrentCost=0.991678, BestCost=0.976126
+  Temp=0.00992097: CurrentCost=0.989983, BestCost=0.97255
+  Temp=0.000993148: CurrentCost=0.500436, BestCost=0.493759
+Finished SA for k=6. Best cost: 0.285801, Best error: 0.285801
+D9_3 rank 6 anneal seed 33000001: residual 2.8580e-01 in 100s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.984898, Error=0.984898
+  Temp=0.99: CurrentCost=0.995666, BestCost=0.979973
+  Temp=0.0991048: CurrentCost=0.998039, BestCost=0.97163
+  Temp=0.00992097: CurrentCost=0.991129, BestCost=0.97163
+  Temp=0.000993148: CurrentCost=0.54393, BestCost=0.526023
+Finished SA for k=6. Best cost: 0.263335, Best error: 0.263335
+D9_3 rank 6 anneal seed 33000002: residual 2.6333e-01 in 97s
+SA Pauli Expansion Initial (k=6): Temp=1, Cost=0.992175, Error=0.992175
+  Temp=0.99: CurrentCost=0.996841, BestCost=0.982709
+  Temp=0.0991048: CurrentCost=0.99124, BestCost=0.973874

@@ -1,0 +1,68 @@
+{
+ "target": "gg_2_3",
+ "base": "gg_2_2",
+ "dictionary_size": 36720,
+ "candidate_triples": 2,
+ "base_decompositions": [
+  {
+   "states": [
+    825,
+    16839,
+    22491
+   ],
+   "coefficients": [
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "-1",
+     "0"
+    ]
+   ],
+   "lift_sizes": [
+    65,
+    65,
+    65
+   ],
+   "denominator": 2
+  },
+  {
+   "states": [
+    8278,
+    22491,
+    26280
+   ],
+   "coefficients": [
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "1/2",
+     "0"
+    ]
+   ],
+   "lift_sizes": [
+    65,
+    65,
+    65
+   ],
+   "denominator": 2
+  }
+ ],
+ "lift_patterns": 549250,
+ "lift_solutions": 0,
+ "prime": 2013265921,
+ "sqrt_minus_one_mod_p": 1728404513,
+ "sha256": "2372696030474083645196913c1deadda848c2acc6d23f5d2d8a43750416a4af",
+ "seconds": 551.6
+}

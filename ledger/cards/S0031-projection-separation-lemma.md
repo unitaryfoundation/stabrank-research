@@ -10,6 +10,7 @@ uses: [S0001]
 proofs: [attacks/round3-W/01-restriction-linear.md, writeup/wstate/main.tex]
 referees: [attacks/round3-W/REPORT.md]
 tags: [W-state, lower-bound, technique]
+lean: partial: Dicke.W.ProjSep.projsep (the case L_0 = <Z_1, ..., Z_n>: either |supp psi| <= chi(psi) or some Hermitian Pauli projector Pi with nonzero X-part has chi(Pi psi) + 1 <= chi(psi); a general Lagrangian L_0 is not formalized)
 statement_sha: ad09924fb97db9aa
 ---
 
@@ -27,6 +28,9 @@ The one lower-bound tool of the project that uses linearity exactly once (a non-
 
 `attacks/round3-W/01-restriction-linear.md`; `writeup/wstate/main.tex`.
 
+Lean (2026-10-05): `Dicke.W.ProjSep.projsep` is the dichotomy for the computational-basis Lagrangian, built on `Dicke.W.PauliProj.IsStabP.pauliProj` (a Hermitian Pauli projector sends a stabilizer state to zero or a stabilizer state), `Dicke.W.PauliProj.stabRankP_pauliProj_add_one_le` (one killed term), and `Dicke.W.Lagrangian.IsStabP.exists_killing_proj` (every non-point stabilizer state is killed by a Pauli projector with nonzero X-part); axioms audited in `lean/Dicke/W/Audit.lean` (propext, Classical.choice, Quot.sound only).
+
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-05 `lean:` field added (partial).

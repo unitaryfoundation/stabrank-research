@@ -1,0 +1,8 @@
+one level down: 114 case-A decompositions of gg_2_3, recorded 114, equal as sets: True
+planted control 0: 1 candidates, 1 decompositions, planted recovered: True (2s)
+planted control 1: 8 candidates, 1 decompositions, planted recovered: True (3s)
+planted control 2: 35 candidates, 1 decompositions, planted recovered: True (2s)
+planted control 3: 2 candidates, 1 decompositions, planted recovered: True (2s)
+planted control 4: 577 candidates, 1 decompositions, planted recovered: True (2s)
+controls passed
+[run_capped] done, peak RSS 0.33 GiB, exit 0

@@ -1,0 +1,108 @@
+{
+ "stage": "P2",
+ "which": "D72",
+ "seed": 3,
+ "part": "3/6",
+ "n_items_stage": 6,
+ "n_items_file": 6,
+ "sampled": 1,
+ "cover_cap_s": 1700.0,
+ "config_cap_s": 200.0,
+ "first_cap_s": 120.0,
+ "second_cap_s": 300.0,
+ "matched": 0,
+ "refused": 0,
+ "hits": [],
+ "undecided": [
+  {
+   "stage": "P2",
+   "cover": [
+    3744,
+    10472
+   ],
+   "hidden": 0,
+   "reason": "CoverTimeout: over the cap",
+   "traceback": [
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/measure5.py\", line 119, in <lambda>",
+    "    signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(b5.CoverTimeout(\"over the cap\")))",
+    "                                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/global/cfs/cdirs/gen0030/vrusso/stabrank-dicke/repo/stabrank/research/private_dicke/measure5.py\", line 119, in <genexpr>",
+    "    signal.signal(signal.SIGALRM, lambda s, f: (_ for _ in ()).throw(b5.CoverTimeout(\"over the cap\")))",
+    "batch5.CoverTimeout: over the cap"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "stage": "P2",
+   "cover": [
+    3744,
+    10472
+   ],
+   "hidden": 0,
+   "mode": "ghost_triple",
+   "configs": 3,
+   "matcher_used": null,
+   "fallbacks": [],
+   "hits": 0,
+   "seconds": 200.04297590255737,
+   "runs": [
+    {
+     "config": 0,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.036
+    },
+    {
+     "config": 1,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    },
+    {
+     "config": 2,
+     "solutions": [
+      0
+     ],
+     "hits": 0,
+     "ghost": [
+      0,
+      0,
+      0
+     ],
+     "max_states": 0,
+     "seconds": 0.002
+    }
+   ],
+   "index": 3,
+   "note": null
+  }
+ ],
+ "matcher_used": {},
+ "hit_count": 0,
+ "decompositions": 0,
+ "summary": {
+  "mean_s": 200.04297590255737,
+  "median_s": 200.04297590255737,
+  "max_s": 200.04297590255737,
+  "undecided": 1,
+  "projected_cpu_h": 0.3334049598375956,
+  "seconds": 207.99371671676636
+ }
+}

@@ -6,7 +6,7 @@ title: slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 <
 status: proved
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0301, S0317, S0318, S0319, S0321, S0322, S0323, S0324]
+uses: [S0001, S0004, S0301, S0317, S0318, S0319, S0321, S0372, S0323, S0324]
 related: [S0339, S0320]
 proofs: [writeup/series/06g_layer_constants_more.tex, attacks/dicke-program/proofs/strengthenings.tex]
 referees: []
@@ -21,7 +21,7 @@ For fixed $a\ge1$, $b\mapsto\gamma(a,b)$ is nondecreasing and subadditive, so $\
 
 ## Description
 
-Note 6g, Theorem 4. Subadditivity in $b$ is the union of two $K_{a,b}$ patterns; the upper bounds on $\lambda$ are [[S0318]] and [[S0319]]; $\lambda(3)\ge1/2$ from [[S0317]]; the verified cells are [[S0321]] to [[S0324]] (the last three with the pending cross-check caveat). Problem 5 of the note: is $\lambda(a)=a/4$ for some even $a\ge4$?
+Note 6g, Theorem 4. Subadditivity in $b$ is the union of two $K_{a,b}$ patterns; the upper bounds on $\lambda$ are [[S0318]] and [[S0319]]; $\lambda(3)\ge1/2$ from [[S0317]]; the verified cells are [[S0321]] to [[S0324]]. Problem 5 of the note: is $\lambda(a)=a/4$ for some even $a\ge4$?
 
 ## Evidence
 
@@ -30,3 +30,5 @@ Note 6g, Theorem 4. Subadditivity in $b$ is the union of two $K_{a,b}$ patterns;
 ## History
 
 - 2026-10-02 card created from Note 6g of the Dicke series.
+- 2026-10-03 the cross-check caveat on [[S0323]] to [[S0325]] is discharged (two independent enumerations of the (3,4) list agree); Description updated.
+- 2026-10-04 `uses`: [[S0322]] replaced by [[S0372]] (S0322 deprecated and superseded by S0372 after the paper review of issue 1; the facts used here are unchanged).

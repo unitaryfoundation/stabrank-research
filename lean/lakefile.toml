@@ -1,0 +1,21 @@
+# Private Lean project of the Dicke program. It depends on the public
+# stabrank library (lean_proofs) as a path dependency and reuses its built
+# Mathlib through the .lake/packages symlink (see README.md). Never run
+# `lake update` here: it would refetch Mathlib into the shared packages
+# directory.
+name = "dicke_private"
+version = "0.1.0"
+defaultTargets = ["Dicke"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "lean_proofs"
+path = "../../stabrank/lean_proofs"
+
+[[lean_lib]]
+name = "Dicke"

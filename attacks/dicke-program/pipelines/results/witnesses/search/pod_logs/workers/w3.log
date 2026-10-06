@@ -1,0 +1,1444 @@
+D8_2 (Dicke state D(8,2)) rank 5 strategy anneal {'iters': 3000, 'cooling': 0.99, 'temp': 1.0, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1} seeds from 3000001 budget 604800s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993054, Error=0.993054
+  Temp=0.99: CurrentCost=0.99402, BestCost=0.968418
+  Temp=0.0991048: CurrentCost=0.99154, BestCost=0.951543
+  Temp=0.00992097: CurrentCost=0.984073, BestCost=0.950307
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000001: residual 2.2314e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996291, Error=0.996291
+  Temp=0.99: CurrentCost=0.991017, BestCost=0.963222
+  Temp=0.0991048: CurrentCost=0.993588, BestCost=0.95
+  Temp=0.00992097: CurrentCost=0.988605, BestCost=0.94546
+  Temp=0.000993148: CurrentCost=0.222101, BestCost=0.222101
+Finished SA for k=5. Best cost: 0.222101, Best error: 0.222101
+D8_2 rank 5 anneal seed 3000002: residual 2.2210e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.956066, Error=0.956066
+  Temp=0.99: CurrentCost=0.995143, BestCost=0.950484
+  Temp=0.0991048: CurrentCost=0.986922, BestCost=0.938042
+  Temp=0.00992097: CurrentCost=0.983952, BestCost=0.938042
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000003: residual 2.2293e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.983941, Error=0.983941
+  Temp=0.99: CurrentCost=0.988412, BestCost=0.96194
+D8_2 (Dicke state D(8,2)) rank 5 strategy anneal {'iters': 3000, 'cooling': 0.99, 'temp': 1.0, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1} seeds from 3000001 budget 604800s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988145, Error=0.988145
+  Temp=0.99: CurrentCost=0.987799, BestCost=0.967156
+  Temp=0.0991048: CurrentCost=0.992339, BestCost=0.945206
+  Temp=0.00992097: CurrentCost=0.986493, BestCost=0.933181
+  Temp=0.000993148: CurrentCost=0.222101, BestCost=0.222101
+Finished SA for k=5. Best cost: 0.222101, Best error: 0.222101
+D8_2 rank 5 anneal seed 3000004: residual 2.2210e-01 in 69s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990393, Error=0.990393
+  Temp=0.99: CurrentCost=0.986297, BestCost=0.965793
+  Temp=0.0991048: CurrentCost=0.986765, BestCost=0.956292
+  Temp=0.00992097: CurrentCost=0.991743, BestCost=0.933514
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000005: residual 2.2293e-01 in 53s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995284, Error=0.995284
+  Temp=0.99: CurrentCost=0.991517, BestCost=0.962048
+  Temp=0.0991048: CurrentCost=0.986064, BestCost=0.957438
+  Temp=0.00992097: CurrentCost=0.983175, BestCost=0.917979
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000006: residual 2.2293e-01 in 49s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993425, Error=0.993425
+  Temp=0.99: CurrentCost=0.991188, BestCost=0.968309
+  Temp=0.0991048: CurrentCost=0.993521, BestCost=0.952823
+  Temp=0.00992097: CurrentCost=0.980561, BestCost=0.950795
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000007: residual 2.2293e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.989039, Error=0.989039
+  Temp=0.99: CurrentCost=0.996445, BestCost=0.965741
+  Temp=0.0991048: CurrentCost=0.990438, BestCost=0.952179
+  Temp=0.00992097: CurrentCost=0.990329, BestCost=0.949306
+  Temp=0.000993148: CurrentCost=0.24948, BestCost=0.24948
+Finished SA for k=5. Best cost: 0.24948, Best error: 0.24948
+D8_2 rank 5 anneal seed 3000008: residual 2.4948e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993164, Error=0.993164
+  Temp=0.99: CurrentCost=0.990607, BestCost=0.96391
+  Temp=0.0991048: CurrentCost=0.997615, BestCost=0.955731
+  Temp=0.00992097: CurrentCost=0.9866, BestCost=0.94601
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000009: residual 2.1777e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.986535, Error=0.986535
+  Temp=0.99: CurrentCost=0.993572, BestCost=0.963763
+  Temp=0.0991048: CurrentCost=0.98027, BestCost=0.949946
+  Temp=0.00992097: CurrentCost=0.98441, BestCost=0.949946
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000010: residual 2.2293e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.986033, Error=0.986033
+  Temp=0.99: CurrentCost=0.992083, BestCost=0.967608
+  Temp=0.0991048: CurrentCost=0.980291, BestCost=0.952519
+  Temp=0.00992097: CurrentCost=0.994314, BestCost=0.950609
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000011: residual 2.2293e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98629, Error=0.98629
+  Temp=0.99: CurrentCost=0.989277, BestCost=0.966281
+  Temp=0.0991048: CurrentCost=0.985107, BestCost=0.954296
+  Temp=0.00992097: CurrentCost=0.984545, BestCost=0.943874
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000012: residual 2.2293e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.983289, Error=0.983289
+  Temp=0.99: CurrentCost=0.989345, BestCost=0.966892
+  Temp=0.0991048: CurrentCost=0.991758, BestCost=0.95503
+  Temp=0.00992097: CurrentCost=0.997584, BestCost=0.950878
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000013: residual 2.2293e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99066, Error=0.99066
+  Temp=0.99: CurrentCost=0.981444, BestCost=0.967536
+  Temp=0.0991048: CurrentCost=0.988526, BestCost=0.954168
+  Temp=0.00992097: CurrentCost=0.986239, BestCost=0.951649
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000014: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992958, Error=0.992958
+  Temp=0.99: CurrentCost=0.984465, BestCost=0.967087
+  Temp=0.0991048: CurrentCost=0.986817, BestCost=0.950031
+  Temp=0.00992097: CurrentCost=0.982503, BestCost=0.947767
+  Temp=0.000993148: CurrentCost=0.250268, BestCost=0.250268
+Finished SA for k=5. Best cost: 0.250268, Best error: 0.250268
+D8_2 rank 5 anneal seed 3000015: residual 2.5027e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.991637, Error=0.991637
+  Temp=0.99: CurrentCost=0.992164, BestCost=0.966695
+  Temp=0.0991048: CurrentCost=0.995532, BestCost=0.953329
+  Temp=0.00992097: CurrentCost=0.996843, BestCost=0.950267
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000016: residual 2.2293e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.984789, Error=0.984789
+  Temp=0.99: CurrentCost=0.994904, BestCost=0.965615
+  Temp=0.0991048: CurrentCost=0.996, BestCost=0.952893
+  Temp=0.00992097: CurrentCost=0.989991, BestCost=0.935431
+  Temp=0.000993148: CurrentCost=0.224067, BestCost=0.224067
+Finished SA for k=5. Best cost: 0.224067, Best error: 0.224067
+D8_2 rank 5 anneal seed 3000017: residual 2.2407e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.986241, Error=0.986241
+  Temp=0.99: CurrentCost=0.989867, BestCost=0.960546
+  Temp=0.0991048: CurrentCost=0.990488, BestCost=0.946467
+  Temp=0.00992097: CurrentCost=0.980324, BestCost=0.945822
+  Temp=0.000993148: CurrentCost=0.422787, BestCost=0.422787
+Finished SA for k=5. Best cost: 0.422787, Best error: 0.422787
+D8_2 rank 5 anneal seed 3000018: residual 4.2279e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98027, Error=0.98027
+  Temp=0.99: CurrentCost=0.994239, BestCost=0.967836
+  Temp=0.0991048: CurrentCost=0.984513, BestCost=0.939106
+  Temp=0.00992097: CurrentCost=0.991101, BestCost=0.939106
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000019: residual 2.1777e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994295, Error=0.994295
+  Temp=0.99: CurrentCost=0.973578, BestCost=0.965613
+  Temp=0.0991048: CurrentCost=0.991953, BestCost=0.949832
+  Temp=0.00992097: CurrentCost=0.978344, BestCost=0.949832
+  Temp=0.000993148: CurrentCost=0.245225, BestCost=0.245225
+Finished SA for k=5. Best cost: 0.245225, Best error: 0.245225
+D8_2 rank 5 anneal seed 3000020: residual 2.4522e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.991503, Error=0.991503
+  Temp=0.99: CurrentCost=0.993217, BestCost=0.969887
+  Temp=0.0991048: CurrentCost=0.991436, BestCost=0.951251
+  Temp=0.00992097: CurrentCost=0.986907, BestCost=0.951251
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000021: residual 2.2314e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98231, Error=0.98231
+  Temp=0.99: CurrentCost=0.987418, BestCost=0.965482
+  Temp=0.0991048: CurrentCost=0.989648, BestCost=0.95299
+  Temp=0.00992097: CurrentCost=0.991038, BestCost=0.948661
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000022: residual 2.1777e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988039, Error=0.988039
+  Temp=0.99: CurrentCost=0.988668, BestCost=0.970006
+  Temp=0.0991048: CurrentCost=0.988943, BestCost=0.952126
+  Temp=0.00992097: CurrentCost=0.993627, BestCost=0.933686
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000023: residual 2.2293e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.976577, Error=0.976577
+  Temp=0.99: CurrentCost=0.987667, BestCost=0.964414
+  Temp=0.0991048: CurrentCost=0.989057, BestCost=0.953246
+  Temp=0.00992097: CurrentCost=0.984538, BestCost=0.951566
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000024: residual 2.1777e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.9842, Error=0.9842
+  Temp=0.99: CurrentCost=0.991085, BestCost=0.962692
+  Temp=0.0991048: CurrentCost=0.992595, BestCost=0.944706
+  Temp=0.00992097: CurrentCost=0.992938, BestCost=0.944706
+  Temp=0.000993148: CurrentCost=0.222101, BestCost=0.222101
+Finished SA for k=5. Best cost: 0.222101, Best error: 0.222101
+D8_2 rank 5 anneal seed 3000025: residual 2.2210e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992555, Error=0.992555
+  Temp=0.99: CurrentCost=0.990138, BestCost=0.958088
+  Temp=0.0991048: CurrentCost=0.989132, BestCost=0.952652
+  Temp=0.00992097: CurrentCost=0.996277, BestCost=0.945051
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000026: residual 2.2293e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998121, Error=0.998121
+  Temp=0.99: CurrentCost=0.991529, BestCost=0.969259
+  Temp=0.0991048: CurrentCost=0.984075, BestCost=0.947149
+  Temp=0.00992097: CurrentCost=0.994219, BestCost=0.947149
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000027: residual 2.2293e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998245, Error=0.998245
+  Temp=0.99: CurrentCost=0.989212, BestCost=0.967021
+  Temp=0.0991048: CurrentCost=0.985625, BestCost=0.954441
+  Temp=0.00992097: CurrentCost=0.995776, BestCost=0.937259
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000028: residual 2.1777e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990691, Error=0.990691
+  Temp=0.99: CurrentCost=0.993737, BestCost=0.962339
+  Temp=0.0991048: CurrentCost=0.988602, BestCost=0.954269
+  Temp=0.00992097: CurrentCost=0.991921, BestCost=0.94059
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000029: residual 2.2293e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992643, Error=0.992643
+  Temp=0.99: CurrentCost=0.985841, BestCost=0.964954
+  Temp=0.0991048: CurrentCost=0.992311, BestCost=0.948894
+  Temp=0.00992097: CurrentCost=0.988811, BestCost=0.947086
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000030: residual 2.2314e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.980967, Error=0.980967
+  Temp=0.99: CurrentCost=0.991859, BestCost=0.965473
+  Temp=0.0991048: CurrentCost=0.980063, BestCost=0.951425
+  Temp=0.00992097: CurrentCost=0.98639, BestCost=0.948781
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000031: residual 2.2293e-01 in 10138s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.972721, Error=0.972721
+  Temp=0.99: CurrentCost=0.981049, BestCost=0.972721
+  Temp=0.0991048: CurrentCost=0.99113, BestCost=0.953636
+  Temp=0.00992097: CurrentCost=0.992849, BestCost=0.940467
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000032: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.999159, Error=0.999159
+  Temp=0.99: CurrentCost=0.991548, BestCost=0.972276
+  Temp=0.0991048: CurrentCost=0.989973, BestCost=0.952016
+  Temp=0.00992097: CurrentCost=0.991675, BestCost=0.940349
+  Temp=0.000993148: CurrentCost=0.24948, BestCost=0.24948
+Finished SA for k=5. Best cost: 0.24948, Best error: 0.24948
+D8_2 rank 5 anneal seed 3000033: residual 2.4948e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.991741, Error=0.991741
+  Temp=0.99: CurrentCost=0.978647, BestCost=0.962743
+  Temp=0.0991048: CurrentCost=0.994578, BestCost=0.952419
+  Temp=0.00992097: CurrentCost=0.981364, BestCost=0.946262
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000034: residual 2.2293e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998806, Error=0.998806
+  Temp=0.99: CurrentCost=0.989567, BestCost=0.966496
+  Temp=0.0991048: CurrentCost=0.987975, BestCost=0.951576
+  Temp=0.00992097: CurrentCost=0.993666, BestCost=0.946127
+  Temp=0.000993148: CurrentCost=0.218036, BestCost=0.218036
+Finished SA for k=5. Best cost: 0.218036, Best error: 0.218036
+D8_2 rank 5 anneal seed 3000035: residual 2.1804e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.976853, Error=0.976853
+  Temp=0.99: CurrentCost=0.992931, BestCost=0.946679
+  Temp=0.0991048: CurrentCost=0.988126, BestCost=0.946679
+  Temp=0.00992097: CurrentCost=0.990417, BestCost=0.932098
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000036: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990388, Error=0.990388
+  Temp=0.99: CurrentCost=0.993896, BestCost=0.96974
+  Temp=0.0991048: CurrentCost=0.988366, BestCost=0.943432
+  Temp=0.00992097: CurrentCost=0.990621, BestCost=0.943432
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000037: residual 2.1777e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996361, Error=0.996361
+  Temp=0.99: CurrentCost=0.993958, BestCost=0.968906
+  Temp=0.0991048: CurrentCost=0.990791, BestCost=0.955326
+  Temp=0.00992097: CurrentCost=0.975246, BestCost=0.9475
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000038: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.989982, Error=0.989982
+  Temp=0.99: CurrentCost=0.993748, BestCost=0.965565
+  Temp=0.0991048: CurrentCost=0.994684, BestCost=0.947248
+  Temp=0.00992097: CurrentCost=0.987937, BestCost=0.947248
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000039: residual 2.2293e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997748, Error=0.997748
+  Temp=0.99: CurrentCost=0.995217, BestCost=0.967757
+  Temp=0.0991048: CurrentCost=0.996117, BestCost=0.953575
+  Temp=0.00992097: CurrentCost=0.992409, BestCost=0.952453
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000040: residual 2.1777e-01 in 39s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.9952, Error=0.9952
+  Temp=0.99: CurrentCost=0.986881, BestCost=0.964134
+  Temp=0.0991048: CurrentCost=0.990326, BestCost=0.943698
+  Temp=0.00992097: CurrentCost=0.992164, BestCost=0.943698
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000041: residual 2.1777e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98566, Error=0.98566
+  Temp=0.99: CurrentCost=0.994374, BestCost=0.965735
+  Temp=0.0991048: CurrentCost=0.99359, BestCost=0.947482
+  Temp=0.00992097: CurrentCost=0.98481, BestCost=0.910559
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000042: residual 2.2293e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.987343, Error=0.987343
+  Temp=0.99: CurrentCost=0.989938, BestCost=0.96968
+  Temp=0.0991048: CurrentCost=0.989429, BestCost=0.948073
+  Temp=0.00992097: CurrentCost=0.992206, BestCost=0.940607
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000043: residual 2.1777e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996588, Error=0.996588
+  Temp=0.99: CurrentCost=0.987232, BestCost=0.966427
+  Temp=0.0991048: CurrentCost=0.991844, BestCost=0.954175
+  Temp=0.00992097: CurrentCost=0.98873, BestCost=0.947598
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000044: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993653, Error=0.993653
+  Temp=0.99: CurrentCost=0.989571, BestCost=0.963583
+  Temp=0.0991048: CurrentCost=0.989407, BestCost=0.957217
+  Temp=0.00992097: CurrentCost=0.997974, BestCost=0.942414
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000045: residual 2.2293e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.978487, Error=0.978487
+  Temp=0.99: CurrentCost=0.991926, BestCost=0.967793
+  Temp=0.0991048: CurrentCost=0.994351, BestCost=0.953672
+  Temp=0.00992097: CurrentCost=0.987542, BestCost=0.94802
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000046: residual 2.2293e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996067, Error=0.996067
+  Temp=0.99: CurrentCost=0.991496, BestCost=0.966056
+  Temp=0.0991048: CurrentCost=0.988091, BestCost=0.954268
+  Temp=0.00992097: CurrentCost=0.984031, BestCost=0.952635
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000047: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988776, Error=0.988776
+  Temp=0.99: CurrentCost=0.992738, BestCost=0.970461
+  Temp=0.0991048: CurrentCost=0.987936, BestCost=0.94929
+  Temp=0.00992097: CurrentCost=0.995092, BestCost=0.94929
+  Temp=0.000993148: CurrentCost=0.252626, BestCost=0.252626
+Finished SA for k=5. Best cost: 0.252626, Best error: 0.252626
+D8_2 rank 5 anneal seed 3000048: residual 2.5263e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995155, Error=0.995155
+  Temp=0.99: CurrentCost=0.996018, BestCost=0.970552
+  Temp=0.0991048: CurrentCost=0.992135, BestCost=0.945275
+  Temp=0.00992097: CurrentCost=0.987691, BestCost=0.945275
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000049: residual 2.2293e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990539, Error=0.990539
+  Temp=0.99: CurrentCost=0.994898, BestCost=0.96159
+  Temp=0.0991048: CurrentCost=0.992123, BestCost=0.953918
+  Temp=0.00992097: CurrentCost=0.991096, BestCost=0.948729
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000050: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992956, Error=0.992956
+  Temp=0.99: CurrentCost=0.984508, BestCost=0.967814
+  Temp=0.0991048: CurrentCost=0.994928, BestCost=0.950839
+  Temp=0.00992097: CurrentCost=0.98681, BestCost=0.942217
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000051: residual 2.1777e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993889, Error=0.993889
+  Temp=0.99: CurrentCost=0.986558, BestCost=0.966439
+  Temp=0.0991048: CurrentCost=0.983966, BestCost=0.943058
+  Temp=0.00992097: CurrentCost=0.988359, BestCost=0.943058
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000052: residual 2.2293e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.982814, Error=0.982814
+  Temp=0.99: CurrentCost=0.98915, BestCost=0.964813
+  Temp=0.0991048: CurrentCost=0.991269, BestCost=0.944368
+  Temp=0.00992097: CurrentCost=0.974972, BestCost=0.93915
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000053: residual 2.1777e-01 in 39s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997483, Error=0.997483
+  Temp=0.99: CurrentCost=0.990615, BestCost=0.968548
+  Temp=0.0991048: CurrentCost=0.991568, BestCost=0.946844
+  Temp=0.00992097: CurrentCost=0.985579, BestCost=0.945082
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000054: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994824, Error=0.994824
+  Temp=0.99: CurrentCost=0.986991, BestCost=0.966338
+  Temp=0.0991048: CurrentCost=0.99256, BestCost=0.954901
+  Temp=0.00992097: CurrentCost=0.98344, BestCost=0.949582
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000055: residual 2.2140e-01 in 39s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992953, Error=0.992953
+  Temp=0.99: CurrentCost=0.992044, BestCost=0.964588
+  Temp=0.0991048: CurrentCost=0.991501, BestCost=0.953136
+  Temp=0.00992097: CurrentCost=0.992309, BestCost=0.944582
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000056: residual 2.1777e-01 in 39s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997693, Error=0.997693
+  Temp=0.99: CurrentCost=0.984468, BestCost=0.96533
+  Temp=0.0991048: CurrentCost=0.992892, BestCost=0.948015
+  Temp=0.00992097: CurrentCost=0.983972, BestCost=0.948015
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000057: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988929, Error=0.988929
+  Temp=0.99: CurrentCost=0.990767, BestCost=0.958948
+  Temp=0.0991048: CurrentCost=0.995976, BestCost=0.951466
+  Temp=0.00992097: CurrentCost=0.974407, BestCost=0.951138
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000058: residual 2.2293e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.981371, Error=0.981371
+  Temp=0.99: CurrentCost=0.981701, BestCost=0.968787
+  Temp=0.0991048: CurrentCost=0.992266, BestCost=0.95548
+  Temp=0.00992097: CurrentCost=0.990604, BestCost=0.950682
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000059: residual 2.2293e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994377, Error=0.994377
+  Temp=0.99: CurrentCost=0.99044, BestCost=0.964609
+  Temp=0.0991048: CurrentCost=0.983848, BestCost=0.944434
+  Temp=0.00992097: CurrentCost=0.990579, BestCost=0.944434
+  Temp=0.000993148: CurrentCost=0.374226, BestCost=0.374226
+Finished SA for k=5. Best cost: 0.374226, Best error: 0.374226
+D8_2 rank 5 anneal seed 3000060: residual 3.7423e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993715, Error=0.993715
+  Temp=0.99: CurrentCost=0.995286, BestCost=0.960616
+  Temp=0.0991048: CurrentCost=0.989212, BestCost=0.949897
+  Temp=0.00992097: CurrentCost=0.99037, BestCost=0.931256
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000061: residual 2.2293e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992523, Error=0.992523
+  Temp=0.99: CurrentCost=0.993875, BestCost=0.964335
+  Temp=0.0991048: CurrentCost=0.993162, BestCost=0.954817
+  Temp=0.00992097: CurrentCost=0.988404, BestCost=0.943332
+  Temp=0.000993148: CurrentCost=0.225688, BestCost=0.225688
+Finished SA for k=5. Best cost: 0.225688, Best error: 0.225688
+D8_2 rank 5 anneal seed 3000062: residual 2.2569e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988444, Error=0.988444
+  Temp=0.99: CurrentCost=0.982998, BestCost=0.970907
+  Temp=0.0991048: CurrentCost=0.981042, BestCost=0.939125
+  Temp=0.00992097: CurrentCost=0.989627, BestCost=0.939125
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000063: residual 2.1777e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.985352, Error=0.985352
+  Temp=0.99: CurrentCost=0.993452, BestCost=0.966105
+  Temp=0.0991048: CurrentCost=0.996895, BestCost=0.9558
+  Temp=0.00992097: CurrentCost=0.983917, BestCost=0.945805
+  Temp=0.000993148: CurrentCost=0.247716, BestCost=0.247716
+Finished SA for k=5. Best cost: 0.247716, Best error: 0.247716
+D8_2 rank 5 anneal seed 3000064: residual 2.4772e-01 in 45s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.980443, Error=0.980443
+  Temp=0.99: CurrentCost=0.993926, BestCost=0.963887
+  Temp=0.0991048: CurrentCost=0.98889, BestCost=0.955796
+  Temp=0.00992097: CurrentCost=0.984718, BestCost=0.938216
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000065: residual 2.1777e-01 in 44s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.979333, Error=0.979333
+  Temp=0.99: CurrentCost=0.993998, BestCost=0.957468
+  Temp=0.0991048: CurrentCost=0.992665, BestCost=0.948082
+  Temp=0.00992097: CurrentCost=0.976887, BestCost=0.946792
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000066: residual 2.1777e-01 in 49s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.975953, Error=0.975953
+  Temp=0.99: CurrentCost=0.99281, BestCost=0.964751
+  Temp=0.0991048: CurrentCost=0.985447, BestCost=0.949118
+  Temp=0.00992097: CurrentCost=0.99111, BestCost=0.933189
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000067: residual 2.2293e-01 in 38s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990838, Error=0.990838
+  Temp=0.99: CurrentCost=0.994816, BestCost=0.969688
+  Temp=0.0991048: CurrentCost=0.984762, BestCost=0.955549
+  Temp=0.00992097: CurrentCost=0.993666, BestCost=0.949452
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000068: residual 2.2314e-01 in 38s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99185, Error=0.99185
+  Temp=0.99: CurrentCost=0.99477, BestCost=0.969007
+  Temp=0.0991048: CurrentCost=0.98847, BestCost=0.945641
+  Temp=0.00992097: CurrentCost=0.9964, BestCost=0.945213
+  Temp=0.000993148: CurrentCost=0.225688, BestCost=0.225688
+Finished SA for k=5. Best cost: 0.225688, Best error: 0.225688
+D8_2 rank 5 anneal seed 3000069: residual 2.2569e-01 in 38s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99872, Error=0.99872
+  Temp=0.99: CurrentCost=0.985122, BestCost=0.970327
+  Temp=0.0991048: CurrentCost=0.990384, BestCost=0.950296
+  Temp=0.00992097: CurrentCost=0.99148, BestCost=0.944121
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000070: residual 2.2293e-01 in 39s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993681, Error=0.993681
+  Temp=0.99: CurrentCost=0.983674, BestCost=0.963155
+  Temp=0.0991048: CurrentCost=0.987586, BestCost=0.957235
+  Temp=0.00992097: CurrentCost=0.99197, BestCost=0.946264
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000071: residual 2.2140e-01 in 39s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.985086, Error=0.985086
+  Temp=0.99: CurrentCost=0.991222, BestCost=0.971005
+  Temp=0.0991048: CurrentCost=0.986663, BestCost=0.952144
+  Temp=0.00992097: CurrentCost=0.979451, BestCost=0.941163
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000072: residual 2.2293e-01 in 72s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.984714, Error=0.984714
+  Temp=0.99: CurrentCost=0.997321, BestCost=0.967411
+  Temp=0.0991048: CurrentCost=0.966403, BestCost=0.954155
+  Temp=0.00992097: CurrentCost=0.981998, BestCost=0.937736
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000073: residual 2.2314e-01 in 39s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.991031, Error=0.991031
+  Temp=0.99: CurrentCost=0.977444, BestCost=0.971104
+  Temp=0.0991048: CurrentCost=0.990236, BestCost=0.953111
+  Temp=0.00992097: CurrentCost=0.981912, BestCost=0.93979
+  Temp=0.000993148: CurrentCost=0.263052, BestCost=0.263052
+Finished SA for k=5. Best cost: 0.239543, Best error: 0.239543
+D8_2 rank 5 anneal seed 3000074: residual 2.3954e-01 in 39s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993961, Error=0.993961
+  Temp=0.99: CurrentCost=0.988258, BestCost=0.951789
+  Temp=0.0991048: CurrentCost=0.980392, BestCost=0.947031
+  Temp=0.00992097: CurrentCost=0.987664, BestCost=0.947031
+  Temp=0.000993148: CurrentCost=0.252739, BestCost=0.252739
+Finished SA for k=5. Best cost: 0.252739, Best error: 0.252739
+D8_2 rank 5 anneal seed 3000075: residual 2.5274e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992535, Error=0.992535
+  Temp=0.99: CurrentCost=0.993858, BestCost=0.96555
+  Temp=0.0991048: CurrentCost=0.994127, BestCost=0.952722
+  Temp=0.00992097: CurrentCost=0.991038, BestCost=0.951806
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000076: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997164, Error=0.997164
+  Temp=0.99: CurrentCost=0.991566, BestCost=0.972586
+  Temp=0.0991048: CurrentCost=0.988636, BestCost=0.949091
+  Temp=0.00992097: CurrentCost=0.982759, BestCost=0.946109
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000077: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995917, Error=0.995917
+  Temp=0.99: CurrentCost=0.996426, BestCost=0.966811
+  Temp=0.0991048: CurrentCost=0.985494, BestCost=0.946221
+  Temp=0.00992097: CurrentCost=0.970402, BestCost=0.921313
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000078: residual 2.2293e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.976076, Error=0.976076
+  Temp=0.99: CurrentCost=0.993454, BestCost=0.962396
+  Temp=0.0991048: CurrentCost=0.990574, BestCost=0.951663
+  Temp=0.00992097: CurrentCost=0.98578, BestCost=0.944639
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000079: residual 2.2293e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.983879, Error=0.983879
+  Temp=0.99: CurrentCost=0.985446, BestCost=0.954776
+  Temp=0.0991048: CurrentCost=0.98535, BestCost=0.948291
+  Temp=0.00992097: CurrentCost=0.984499, BestCost=0.946813
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000080: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.991284, Error=0.991284
+  Temp=0.99: CurrentCost=0.993963, BestCost=0.965635
+  Temp=0.0991048: CurrentCost=0.9977, BestCost=0.951273
+  Temp=0.00992097: CurrentCost=0.989429, BestCost=0.95033
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000081: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.989431, Error=0.989431
+  Temp=0.99: CurrentCost=0.987778, BestCost=0.966153
+  Temp=0.0991048: CurrentCost=0.989091, BestCost=0.957235
+  Temp=0.00992097: CurrentCost=0.984435, BestCost=0.940384
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000082: residual 2.2314e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995526, Error=0.995526
+  Temp=0.99: CurrentCost=0.982664, BestCost=0.965701
+  Temp=0.0991048: CurrentCost=0.990976, BestCost=0.952856
+  Temp=0.00992097: CurrentCost=0.989737, BestCost=0.939051
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000083: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990683, Error=0.990683
+  Temp=0.99: CurrentCost=0.992487, BestCost=0.962647
+  Temp=0.0991048: CurrentCost=0.991333, BestCost=0.957468
+  Temp=0.00992097: CurrentCost=0.977539, BestCost=0.942525
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000084: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.985875, Error=0.985875
+  Temp=0.99: CurrentCost=0.986174, BestCost=0.965676
+  Temp=0.0991048: CurrentCost=0.983391, BestCost=0.952524
+  Temp=0.00992097: CurrentCost=0.986469, BestCost=0.950892
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000085: residual 2.2293e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994911, Error=0.994911
+  Temp=0.99: CurrentCost=0.987845, BestCost=0.96807
+  Temp=0.0991048: CurrentCost=0.982964, BestCost=0.953617
+  Temp=0.00992097: CurrentCost=0.993693, BestCost=0.919826
+  Temp=0.000993148: CurrentCost=0.225688, BestCost=0.225688
+Finished SA for k=5. Best cost: 0.225688, Best error: 0.225688
+D8_2 rank 5 anneal seed 3000086: residual 2.2569e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995348, Error=0.995348
+  Temp=0.99: CurrentCost=0.991116, BestCost=0.96981
+  Temp=0.0991048: CurrentCost=0.993077, BestCost=0.955513
+  Temp=0.00992097: CurrentCost=0.986903, BestCost=0.946557
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000087: residual 2.2314e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99369, Error=0.99369
+  Temp=0.99: CurrentCost=0.993329, BestCost=0.967108
+  Temp=0.0991048: CurrentCost=0.992568, BestCost=0.945883
+  Temp=0.00992097: CurrentCost=0.986002, BestCost=0.945883
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000088: residual 2.2293e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.989425, Error=0.989425
+  Temp=0.99: CurrentCost=0.992072, BestCost=0.964586
+  Temp=0.0991048: CurrentCost=0.988497, BestCost=0.951848
+  Temp=0.00992097: CurrentCost=0.990398, BestCost=0.929762
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000089: residual 2.2293e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992474, Error=0.992474
+  Temp=0.99: CurrentCost=0.989351, BestCost=0.96486
+  Temp=0.0991048: CurrentCost=0.995253, BestCost=0.952957
+  Temp=0.00992097: CurrentCost=0.990046, BestCost=0.947452
+  Temp=0.000993148: CurrentCost=0.251716, BestCost=0.251716
+Finished SA for k=5. Best cost: 0.251716, Best error: 0.251716
+D8_2 rank 5 anneal seed 3000090: residual 2.5172e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996237, Error=0.996237
+  Temp=0.99: CurrentCost=0.989906, BestCost=0.969534
+  Temp=0.0991048: CurrentCost=0.985291, BestCost=0.947346
+  Temp=0.00992097: CurrentCost=0.989109, BestCost=0.935054
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000091: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988732, Error=0.988732
+  Temp=0.99: CurrentCost=0.991876, BestCost=0.961494
+  Temp=0.0991048: CurrentCost=0.988312, BestCost=0.955773
+  Temp=0.00992097: CurrentCost=0.987147, BestCost=0.949196
+  Temp=0.000993148: CurrentCost=0.361765, BestCost=0.361765
+Finished SA for k=5. Best cost: 0.361765, Best error: 0.361765
+D8_2 rank 5 anneal seed 3000092: residual 3.6176e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993281, Error=0.993281
+  Temp=0.99: CurrentCost=0.982717, BestCost=0.969358
+  Temp=0.0991048: CurrentCost=0.985041, BestCost=0.951223
+  Temp=0.00992097: CurrentCost=0.982248, BestCost=0.944787
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000093: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.985819, Error=0.985819
+  Temp=0.99: CurrentCost=0.982128, BestCost=0.969071
+  Temp=0.0991048: CurrentCost=0.98577, BestCost=0.956198
+  Temp=0.00992097: CurrentCost=0.991767, BestCost=0.952131
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000094: residual 2.2314e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997265, Error=0.997265
+  Temp=0.99: CurrentCost=0.99344, BestCost=0.970804
+  Temp=0.0991048: CurrentCost=0.991333, BestCost=0.946304
+  Temp=0.00992097: CurrentCost=0.986764, BestCost=0.946304
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000095: residual 2.1777e-01 in 43s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994354, Error=0.994354
+  Temp=0.99: CurrentCost=0.992026, BestCost=0.967573
+  Temp=0.0991048: CurrentCost=0.985334, BestCost=0.952569
+  Temp=0.00992097: CurrentCost=0.996332, BestCost=0.936016
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000096: residual 2.1777e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98935, Error=0.98935
+  Temp=0.99: CurrentCost=0.985212, BestCost=0.966532
+  Temp=0.0991048: CurrentCost=0.986273, BestCost=0.952214
+  Temp=0.00992097: CurrentCost=0.989801, BestCost=0.944634
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000097: residual 2.2293e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.983707, Error=0.983707
+  Temp=0.99: CurrentCost=0.983204, BestCost=0.963293
+  Temp=0.0991048: CurrentCost=0.989712, BestCost=0.9435
+  Temp=0.00992097: CurrentCost=0.991588, BestCost=0.915675
+  Temp=0.000993148: CurrentCost=0.224974, BestCost=0.222101
+Finished SA for k=5. Best cost: 0.222101, Best error: 0.222101
+D8_2 rank 5 anneal seed 3000098: residual 2.2210e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993552, Error=0.993552
+  Temp=0.99: CurrentCost=0.984167, BestCost=0.961784
+  Temp=0.0991048: CurrentCost=0.996542, BestCost=0.954346
+  Temp=0.00992097: CurrentCost=0.993149, BestCost=0.937181
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000099: residual 2.2293e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996104, Error=0.996104
+  Temp=0.99: CurrentCost=0.99303, BestCost=0.968192
+  Temp=0.0991048: CurrentCost=0.990136, BestCost=0.95357
+  Temp=0.00992097: CurrentCost=0.990847, BestCost=0.948584
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000100: residual 2.2140e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.985058, Error=0.985058
+  Temp=0.99: CurrentCost=0.988372, BestCost=0.969332
+  Temp=0.0991048: CurrentCost=0.989188, BestCost=0.946589
+  Temp=0.00992097: CurrentCost=0.985857, BestCost=0.940523
+  Temp=0.000993148: CurrentCost=0.247716, BestCost=0.247716
+Finished SA for k=5. Best cost: 0.247716, Best error: 0.247716
+D8_2 rank 5 anneal seed 3000101: residual 2.4772e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990327, Error=0.990327
+  Temp=0.99: CurrentCost=0.9885, BestCost=0.960817
+  Temp=0.0991048: CurrentCost=0.991464, BestCost=0.949301
+  Temp=0.00992097: CurrentCost=0.990506, BestCost=0.949301
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000102: residual 2.2293e-01 in 40s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.991031, Error=0.991031
+  Temp=0.99: CurrentCost=0.988898, BestCost=0.965065
+  Temp=0.0991048: CurrentCost=0.992856, BestCost=0.941908
+  Temp=0.00992097: CurrentCost=0.994124, BestCost=0.941908
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000103: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997446, Error=0.997446
+  Temp=0.99: CurrentCost=0.991008, BestCost=0.968547
+  Temp=0.0991048: CurrentCost=0.989955, BestCost=0.953336
+  Temp=0.00992097: CurrentCost=0.99412, BestCost=0.936137
+  Temp=0.000993148: CurrentCost=0.225688, BestCost=0.225688
+Finished SA for k=5. Best cost: 0.225688, Best error: 0.225688
+D8_2 rank 5 anneal seed 3000104: residual 2.2569e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99325, Error=0.99325
+  Temp=0.99: CurrentCost=0.990741, BestCost=0.960423
+  Temp=0.0991048: CurrentCost=0.980095, BestCost=0.941376
+  Temp=0.00992097: CurrentCost=0.981758, BestCost=0.940438
+  Temp=0.000993148: CurrentCost=0.249166, BestCost=0.249166
+Finished SA for k=5. Best cost: 0.249166, Best error: 0.249166
+D8_2 rank 5 anneal seed 3000105: residual 2.4917e-01 in 42s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995283, Error=0.995283
+  Temp=0.99: CurrentCost=0.994164, BestCost=0.961944
+  Temp=0.0991048: CurrentCost=0.98985, BestCost=0.956871
+  Temp=0.00992097: CurrentCost=0.989806, BestCost=0.949744
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000106: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993269, Error=0.993269
+  Temp=0.99: CurrentCost=0.988683, BestCost=0.967505
+  Temp=0.0991048: CurrentCost=0.995567, BestCost=0.951832
+  Temp=0.00992097: CurrentCost=0.981806, BestCost=0.948422
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000107: residual 2.2293e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99547, Error=0.99547
+  Temp=0.99: CurrentCost=0.992808, BestCost=0.966299
+  Temp=0.0991048: CurrentCost=0.984502, BestCost=0.953291
+  Temp=0.00992097: CurrentCost=0.989037, BestCost=0.938155
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000108: residual 2.1777e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.977287, Error=0.977287
+  Temp=0.99: CurrentCost=0.994142, BestCost=0.96856
+  Temp=0.0991048: CurrentCost=0.989367, BestCost=0.94932
+  Temp=0.00992097: CurrentCost=0.98936, BestCost=0.942288
+  Temp=0.000993148: CurrentCost=0.250268, BestCost=0.250268
+Finished SA for k=5. Best cost: 0.250268, Best error: 0.250268
+D8_2 rank 5 anneal seed 3000109: residual 2.5027e-01 in 41s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998176, Error=0.998176
+  Temp=0.99: CurrentCost=0.984131, BestCost=0.967625
+  Temp=0.0991048: CurrentCost=0.980928, BestCost=0.955847
+  Temp=0.00992097: CurrentCost=0.977197, BestCost=0.940207
+  Temp=0.000993148: CurrentCost=0.245063, BestCost=0.245063
+Finished SA for k=5. Best cost: 0.245063, Best error: 0.245063
+D8_2 rank 5 anneal seed 3000110: residual 2.4506e-01 in 37s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99864, Error=0.99864
+  Temp=0.99: CurrentCost=0.992478, BestCost=0.966428
+  Temp=0.0991048: CurrentCost=0.980019, BestCost=0.954552
+  Temp=0.00992097: CurrentCost=0.987773, BestCost=0.951656
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000111: residual 2.2293e-01 in 119942s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992409, Error=0.992409
+  Temp=0.99: CurrentCost=0.992989, BestCost=0.970798
+  Temp=0.0991048: CurrentCost=0.986545, BestCost=0.948437
+  Temp=0.00992097: CurrentCost=0.988193, BestCost=0.948437
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000112: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99297, Error=0.99297
+  Temp=0.99: CurrentCost=0.993438, BestCost=0.969174
+  Temp=0.0991048: CurrentCost=0.994767, BestCost=0.951818
+  Temp=0.00992097: CurrentCost=0.992362, BestCost=0.94516
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000113: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994885, Error=0.994885
+  Temp=0.99: CurrentCost=0.994182, BestCost=0.964473
+  Temp=0.0991048: CurrentCost=0.994432, BestCost=0.948257
+  Temp=0.00992097: CurrentCost=0.986469, BestCost=0.946798
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000114: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997534, Error=0.997534
+  Temp=0.99: CurrentCost=0.985808, BestCost=0.961527
+  Temp=0.0991048: CurrentCost=0.986464, BestCost=0.955699
+  Temp=0.00992097: CurrentCost=0.983874, BestCost=0.951113
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000115: residual 2.1777e-01 in 32s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994781, Error=0.994781
+  Temp=0.99: CurrentCost=0.990498, BestCost=0.964668
+  Temp=0.0991048: CurrentCost=0.996474, BestCost=0.952304
+  Temp=0.00992097: CurrentCost=0.992142, BestCost=0.943361
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000116: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.984612, Error=0.984612
+  Temp=0.99: CurrentCost=0.996452, BestCost=0.966696
+  Temp=0.0991048: CurrentCost=0.991738, BestCost=0.952656
+  Temp=0.00992097: CurrentCost=0.994684, BestCost=0.947532
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000117: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98326, Error=0.98326
+  Temp=0.99: CurrentCost=0.984772, BestCost=0.963375
+  Temp=0.0991048: CurrentCost=0.990318, BestCost=0.955023
+  Temp=0.00992097: CurrentCost=0.982005, BestCost=0.937179
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000118: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992512, Error=0.992512
+  Temp=0.99: CurrentCost=0.993711, BestCost=0.968693
+  Temp=0.0991048: CurrentCost=0.985529, BestCost=0.953455
+  Temp=0.00992097: CurrentCost=0.983765, BestCost=0.938405
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000119: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.978719, Error=0.978719
+  Temp=0.99: CurrentCost=0.991987, BestCost=0.964803
+  Temp=0.0991048: CurrentCost=0.987466, BestCost=0.953339
+  Temp=0.00992097: CurrentCost=0.989708, BestCost=0.920256
+  Temp=0.000993148: CurrentCost=0.252626, BestCost=0.252626
+Finished SA for k=5. Best cost: 0.252626, Best error: 0.252626
+D8_2 rank 5 anneal seed 3000120: residual 2.5263e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998038, Error=0.998038
+  Temp=0.99: CurrentCost=0.990921, BestCost=0.969714
+  Temp=0.0991048: CurrentCost=0.993995, BestCost=0.948085
+  Temp=0.00992097: CurrentCost=0.989374, BestCost=0.940913
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000121: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997367, Error=0.997367
+  Temp=0.99: CurrentCost=0.991173, BestCost=0.966714
+  Temp=0.0991048: CurrentCost=0.993949, BestCost=0.944253
+  Temp=0.00992097: CurrentCost=0.983706, BestCost=0.944253
+  Temp=0.000993148: CurrentCost=0.222101, BestCost=0.222101
+Finished SA for k=5. Best cost: 0.222101, Best error: 0.222101
+D8_2 rank 5 anneal seed 3000122: residual 2.2210e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.981577, Error=0.981577
+  Temp=0.99: CurrentCost=0.995436, BestCost=0.963513
+  Temp=0.0991048: CurrentCost=0.982275, BestCost=0.947797
+  Temp=0.00992097: CurrentCost=0.993686, BestCost=0.944022
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000123: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98569, Error=0.98569
+  Temp=0.99: CurrentCost=0.992337, BestCost=0.967424
+  Temp=0.0991048: CurrentCost=0.986347, BestCost=0.953624
+  Temp=0.00992097: CurrentCost=0.990836, BestCost=0.942605
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000124: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988067, Error=0.988067
+  Temp=0.99: CurrentCost=0.986908, BestCost=0.973293
+  Temp=0.0991048: CurrentCost=0.988998, BestCost=0.948976
+  Temp=0.00992097: CurrentCost=0.988618, BestCost=0.946959
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000125: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998883, Error=0.998883
+  Temp=0.99: CurrentCost=0.992573, BestCost=0.969774
+  Temp=0.0991048: CurrentCost=0.995095, BestCost=0.950501
+  Temp=0.00992097: CurrentCost=0.98496, BestCost=0.946614
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000126: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995737, Error=0.995737
+  Temp=0.99: CurrentCost=0.993241, BestCost=0.969259
+  Temp=0.0991048: CurrentCost=0.996828, BestCost=0.938738
+  Temp=0.00992097: CurrentCost=0.991264, BestCost=0.938738
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000127: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.986104, Error=0.986104
+  Temp=0.99: CurrentCost=0.996, BestCost=0.96866
+  Temp=0.0991048: CurrentCost=0.99466, BestCost=0.952813
+  Temp=0.00992097: CurrentCost=0.993413, BestCost=0.937965
+  Temp=0.000993148: CurrentCost=0.224748, BestCost=0.224748
+Finished SA for k=5. Best cost: 0.224748, Best error: 0.224748
+D8_2 rank 5 anneal seed 3000128: residual 2.2475e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.989157, Error=0.989157
+  Temp=0.99: CurrentCost=0.976869, BestCost=0.9673
+  Temp=0.0991048: CurrentCost=0.990799, BestCost=0.95508
+  Temp=0.00992097: CurrentCost=0.992618, BestCost=0.94002
+  Temp=0.000993148: CurrentCost=0.247716, BestCost=0.247716
+Finished SA for k=5. Best cost: 0.247716, Best error: 0.247716
+D8_2 rank 5 anneal seed 3000129: residual 2.4772e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988612, Error=0.988612
+  Temp=0.99: CurrentCost=0.992025, BestCost=0.968608
+  Temp=0.0991048: CurrentCost=0.996864, BestCost=0.954551
+  Temp=0.00992097: CurrentCost=0.990771, BestCost=0.943275
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000130: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988578, Error=0.988578
+  Temp=0.99: CurrentCost=0.985746, BestCost=0.968626
+  Temp=0.0991048: CurrentCost=0.995159, BestCost=0.950232
+  Temp=0.00992097: CurrentCost=0.988767, BestCost=0.920406
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000131: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996474, Error=0.996474
+  Temp=0.99: CurrentCost=0.993175, BestCost=0.96409
+  Temp=0.0991048: CurrentCost=0.987767, BestCost=0.953182
+  Temp=0.00992097: CurrentCost=0.995388, BestCost=0.924024
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000132: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998145, Error=0.998145
+  Temp=0.99: CurrentCost=0.99268, BestCost=0.969008
+  Temp=0.0991048: CurrentCost=0.988941, BestCost=0.93052
+  Temp=0.00992097: CurrentCost=0.980344, BestCost=0.93052
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000133: residual 2.2314e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.978139, Error=0.978139
+  Temp=0.99: CurrentCost=0.989582, BestCost=0.971532
+  Temp=0.0991048: CurrentCost=0.989873, BestCost=0.953525
+  Temp=0.00992097: CurrentCost=0.988779, BestCost=0.922965
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000134: residual 2.2140e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994323, Error=0.994323
+  Temp=0.99: CurrentCost=0.990547, BestCost=0.968985
+  Temp=0.0991048: CurrentCost=0.992615, BestCost=0.952872
+  Temp=0.00992097: CurrentCost=0.984886, BestCost=0.91397
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000135: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.986042, Error=0.986042
+  Temp=0.99: CurrentCost=0.980803, BestCost=0.964555
+  Temp=0.0991048: CurrentCost=0.992932, BestCost=0.949637
+  Temp=0.00992097: CurrentCost=0.989095, BestCost=0.946928
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000136: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992876, Error=0.992876
+  Temp=0.99: CurrentCost=0.994502, BestCost=0.959718
+  Temp=0.0991048: CurrentCost=0.993913, BestCost=0.951214
+  Temp=0.00992097: CurrentCost=0.992058, BestCost=0.893251
+  Temp=0.000993148: CurrentCost=0.225688, BestCost=0.225688
+Finished SA for k=5. Best cost: 0.225688, Best error: 0.225688
+D8_2 rank 5 anneal seed 3000137: residual 2.2569e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.991144, Error=0.991144
+  Temp=0.99: CurrentCost=0.989681, BestCost=0.96461
+  Temp=0.0991048: CurrentCost=0.991793, BestCost=0.946145
+  Temp=0.00992097: CurrentCost=0.990261, BestCost=0.946145
+  Temp=0.000993148: CurrentCost=0.250275, BestCost=0.250275
+Finished SA for k=5. Best cost: 0.250275, Best error: 0.250275
+D8_2 rank 5 anneal seed 3000138: residual 2.5027e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994246, Error=0.994246
+  Temp=0.99: CurrentCost=0.98338, BestCost=0.969035
+  Temp=0.0991048: CurrentCost=0.99133, BestCost=0.951322
+  Temp=0.00992097: CurrentCost=0.996727, BestCost=0.949669
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000139: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.983058, Error=0.983058
+  Temp=0.99: CurrentCost=0.995117, BestCost=0.965591
+  Temp=0.0991048: CurrentCost=0.99181, BestCost=0.953952
+  Temp=0.00992097: CurrentCost=0.99299, BestCost=0.953952
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000140: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995225, Error=0.995225
+  Temp=0.99: CurrentCost=0.992092, BestCost=0.970128
+  Temp=0.0991048: CurrentCost=0.993474, BestCost=0.948734
+  Temp=0.00992097: CurrentCost=0.982292, BestCost=0.948734
+  Temp=0.000993148: CurrentCost=0.263052, BestCost=0.263052
+Finished SA for k=5. Best cost: 0.263052, Best error: 0.263052
+D8_2 rank 5 anneal seed 3000141: residual 2.6305e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996628, Error=0.996628
+  Temp=0.99: CurrentCost=0.987293, BestCost=0.972908
+  Temp=0.0991048: CurrentCost=0.991397, BestCost=0.947659
+  Temp=0.00992097: CurrentCost=0.986676, BestCost=0.918513
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000142: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.988776, Error=0.988776
+  Temp=0.99: CurrentCost=0.993253, BestCost=0.967566
+  Temp=0.0991048: CurrentCost=0.989778, BestCost=0.952697
+  Temp=0.00992097: CurrentCost=0.975909, BestCost=0.947195
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000143: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990468, Error=0.990468
+  Temp=0.99: CurrentCost=0.993086, BestCost=0.97096
+  Temp=0.0991048: CurrentCost=0.990637, BestCost=0.955864
+  Temp=0.00992097: CurrentCost=0.995149, BestCost=0.950093
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000144: residual 2.1777e-01 in 32s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.984333, Error=0.984333
+  Temp=0.99: CurrentCost=0.99265, BestCost=0.967231
+  Temp=0.0991048: CurrentCost=0.988909, BestCost=0.942134
+  Temp=0.00992097: CurrentCost=0.989523, BestCost=0.942134
+  Temp=0.000993148: CurrentCost=0.245225, BestCost=0.245225
+Finished SA for k=5. Best cost: 0.245225, Best error: 0.245225
+D8_2 rank 5 anneal seed 3000145: residual 2.4522e-01 in 32s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.987468, Error=0.987468
+  Temp=0.99: CurrentCost=0.991846, BestCost=0.962211
+  Temp=0.0991048: CurrentCost=0.993895, BestCost=0.95161
+  Temp=0.00992097: CurrentCost=0.990641, BestCost=0.945453
+  Temp=0.000993148: CurrentCost=0.384687, BestCost=0.384687
+Finished SA for k=5. Best cost: 0.384687, Best error: 0.384687
+D8_2 rank 5 anneal seed 3000146: residual 3.8469e-01 in 32s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99097, Error=0.99097
+  Temp=0.99: CurrentCost=0.997959, BestCost=0.968705
+  Temp=0.0991048: CurrentCost=0.987107, BestCost=0.954846
+  Temp=0.00992097: CurrentCost=0.978925, BestCost=0.944705
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000147: residual 2.2314e-01 in 32s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992144, Error=0.992144
+  Temp=0.99: CurrentCost=0.992604, BestCost=0.970547
+  Temp=0.0991048: CurrentCost=0.996544, BestCost=0.94807
+  Temp=0.00992097: CurrentCost=0.992674, BestCost=0.94807
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000148: residual 2.2140e-01 in 32s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994669, Error=0.994669
+  Temp=0.99: CurrentCost=0.988212, BestCost=0.964393
+  Temp=0.0991048: CurrentCost=0.988574, BestCost=0.949146
+  Temp=0.00992097: CurrentCost=0.96689, BestCost=0.946435
+  Temp=0.000993148: CurrentCost=0.251716, BestCost=0.251716
+Finished SA for k=5. Best cost: 0.251716, Best error: 0.251716
+D8_2 rank 5 anneal seed 3000149: residual 2.5172e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.986516, Error=0.986516
+  Temp=0.99: CurrentCost=0.992836, BestCost=0.967072
+  Temp=0.0991048: CurrentCost=0.988773, BestCost=0.950504
+  Temp=0.00992097: CurrentCost=0.989134, BestCost=0.947006
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000150: residual 2.2293e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.987937, Error=0.987937
+  Temp=0.99: CurrentCost=0.984416, BestCost=0.96785
+  Temp=0.0991048: CurrentCost=0.987689, BestCost=0.956148
+  Temp=0.00992097: CurrentCost=0.991843, BestCost=0.925167
+  Temp=0.000993148: CurrentCost=0.222101, BestCost=0.222101
+Finished SA for k=5. Best cost: 0.222101, Best error: 0.222101
+D8_2 rank 5 anneal seed 3000151: residual 2.2210e-01 in 32s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.999427, Error=0.999427
+  Temp=0.99: CurrentCost=0.989667, BestCost=0.962335
+  Temp=0.0991048: CurrentCost=0.993, BestCost=0.952238
+  Temp=0.00992097: CurrentCost=0.987065, BestCost=0.946493
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000152: residual 2.2293e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992641, Error=0.992641
+  Temp=0.99: CurrentCost=0.988619, BestCost=0.970785
+  Temp=0.0991048: CurrentCost=0.983238, BestCost=0.955748
+  Temp=0.00992097: CurrentCost=0.989329, BestCost=0.94527
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000153: residual 2.2140e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.977257, Error=0.977257
+  Temp=0.99: CurrentCost=0.988545, BestCost=0.966433
+  Temp=0.0991048: CurrentCost=0.984378, BestCost=0.948213
+  Temp=0.00992097: CurrentCost=0.975006, BestCost=0.944854
+  Temp=0.000993148: CurrentCost=0.218036, BestCost=0.218036
+Finished SA for k=5. Best cost: 0.218036, Best error: 0.218036
+D8_2 rank 5 anneal seed 3000154: residual 2.1804e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998856, Error=0.998856
+  Temp=0.99: CurrentCost=0.988435, BestCost=0.96791
+  Temp=0.0991048: CurrentCost=0.988138, BestCost=0.95602
+  Temp=0.00992097: CurrentCost=0.962997, BestCost=0.936134
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000155: residual 2.2314e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99752, Error=0.99752
+  Temp=0.99: CurrentCost=0.985579, BestCost=0.96646
+  Temp=0.0991048: CurrentCost=0.993843, BestCost=0.943746
+  Temp=0.00992097: CurrentCost=0.983367, BestCost=0.943746
+  Temp=0.000993148: CurrentCost=0.251716, BestCost=0.251716
+Finished SA for k=5. Best cost: 0.251716, Best error: 0.251716
+D8_2 rank 5 anneal seed 3000156: residual 2.5172e-01 in 29s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.978488, Error=0.978488
+  Temp=0.99: CurrentCost=0.988413, BestCost=0.968251
+  Temp=0.0991048: CurrentCost=0.996094, BestCost=0.946049
+  Temp=0.00992097: CurrentCost=0.981131, BestCost=0.923614
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000157: residual 2.1777e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997212, Error=0.997212
+  Temp=0.99: CurrentCost=0.988158, BestCost=0.967498
+  Temp=0.0991048: CurrentCost=0.990593, BestCost=0.952362
+  Temp=0.00992097: CurrentCost=0.993653, BestCost=0.952362
+  Temp=0.000993148: CurrentCost=0.218036, BestCost=0.218036
+Finished SA for k=5. Best cost: 0.218036, Best error: 0.218036
+D8_2 rank 5 anneal seed 3000158: residual 2.1804e-01 in 32s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.997981, Error=0.997981
+  Temp=0.99: CurrentCost=0.992643, BestCost=0.965675
+  Temp=0.0991048: CurrentCost=0.988996, BestCost=0.954488
+  Temp=0.00992097: CurrentCost=0.990825, BestCost=0.945103
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000159: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996663, Error=0.996663
+  Temp=0.99: CurrentCost=0.988994, BestCost=0.965754
+  Temp=0.0991048: CurrentCost=0.988301, BestCost=0.947519
+  Temp=0.00992097: CurrentCost=0.996189, BestCost=0.947519
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000160: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993701, Error=0.993701
+  Temp=0.99: CurrentCost=0.993809, BestCost=0.957914
+  Temp=0.0991048: CurrentCost=0.993294, BestCost=0.940815
+  Temp=0.00992097: CurrentCost=0.983017, BestCost=0.93742
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000161: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.984224, Error=0.984224
+  Temp=0.99: CurrentCost=0.993738, BestCost=0.968922
+  Temp=0.0991048: CurrentCost=0.994051, BestCost=0.942654
+  Temp=0.00992097: CurrentCost=0.992034, BestCost=0.942654
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000162: residual 2.1777e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992857, Error=0.992857
+  Temp=0.99: CurrentCost=0.991413, BestCost=0.967102
+  Temp=0.0991048: CurrentCost=0.9962, BestCost=0.953475
+  Temp=0.00992097: CurrentCost=0.992231, BestCost=0.945717
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000163: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990664, Error=0.990664
+  Temp=0.99: CurrentCost=0.995678, BestCost=0.967926
+  Temp=0.0991048: CurrentCost=0.989216, BestCost=0.94837
+  Temp=0.00992097: CurrentCost=0.98663, BestCost=0.94837
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000164: residual 2.1777e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.985562, Error=0.985562
+  Temp=0.99: CurrentCost=0.987081, BestCost=0.968999
+  Temp=0.0991048: CurrentCost=0.992927, BestCost=0.948435
+  Temp=0.00992097: CurrentCost=0.991663, BestCost=0.946584
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000165: residual 2.2140e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995426, Error=0.995426
+  Temp=0.99: CurrentCost=0.990674, BestCost=0.965384
+  Temp=0.0991048: CurrentCost=0.990375, BestCost=0.957772
+  Temp=0.00992097: CurrentCost=0.986901, BestCost=0.941377
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000166: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.97551, Error=0.97551
+  Temp=0.99: CurrentCost=0.995841, BestCost=0.968343
+  Temp=0.0991048: CurrentCost=0.993205, BestCost=0.954814
+  Temp=0.00992097: CurrentCost=0.986304, BestCost=0.94848
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000167: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990814, Error=0.990814
+  Temp=0.99: CurrentCost=0.991634, BestCost=0.964866
+  Temp=0.0991048: CurrentCost=0.994303, BestCost=0.938489
+  Temp=0.00992097: CurrentCost=0.9889, BestCost=0.936513
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000168: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.979514, Error=0.979514
+  Temp=0.99: CurrentCost=0.993077, BestCost=0.961631
+  Temp=0.0991048: CurrentCost=0.986946, BestCost=0.952083
+  Temp=0.00992097: CurrentCost=0.993736, BestCost=0.948693
+  Temp=0.000993148: CurrentCost=0.227319, BestCost=0.227319
+Finished SA for k=5. Best cost: 0.227319, Best error: 0.227319
+D8_2 rank 5 anneal seed 3000169: residual 2.2732e-01 in 35s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.984638, Error=0.984638
+  Temp=0.99: CurrentCost=0.992959, BestCost=0.966608
+  Temp=0.0991048: CurrentCost=0.995228, BestCost=0.957574
+  Temp=0.00992097: CurrentCost=0.97129, BestCost=0.95133
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000170: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995156, Error=0.995156
+  Temp=0.99: CurrentCost=0.993131, BestCost=0.967748
+  Temp=0.0991048: CurrentCost=0.987721, BestCost=0.950044
+  Temp=0.00992097: CurrentCost=0.99453, BestCost=0.944671
+  Temp=0.000993148: CurrentCost=0.247716, BestCost=0.247716
+Finished SA for k=5. Best cost: 0.247716, Best error: 0.247716
+D8_2 rank 5 anneal seed 3000171: residual 2.4772e-01 in 35s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994705, Error=0.994705
+  Temp=0.99: CurrentCost=0.98265, BestCost=0.970589
+  Temp=0.0991048: CurrentCost=0.989936, BestCost=0.94297
+  Temp=0.00992097: CurrentCost=0.993996, BestCost=0.94297
+  Temp=0.000993148: CurrentCost=0.263052, BestCost=0.263052
+Finished SA for k=5. Best cost: 0.263052, Best error: 0.263052
+D8_2 rank 5 anneal seed 3000172: residual 2.6305e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98285, Error=0.98285
+  Temp=0.99: CurrentCost=0.992244, BestCost=0.970217
+  Temp=0.0991048: CurrentCost=0.990409, BestCost=0.948641
+  Temp=0.00992097: CurrentCost=0.989757, BestCost=0.938799
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000173: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.987407, Error=0.987407
+  Temp=0.99: CurrentCost=0.997683, BestCost=0.972716
+  Temp=0.0991048: CurrentCost=0.982368, BestCost=0.952781
+  Temp=0.00992097: CurrentCost=0.991283, BestCost=0.943888
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000174: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.987935, Error=0.987935
+  Temp=0.99: CurrentCost=0.989773, BestCost=0.967317
+  Temp=0.0991048: CurrentCost=0.988588, BestCost=0.957732
+  Temp=0.00992097: CurrentCost=0.983171, BestCost=0.944353
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000175: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.989606, Error=0.989606
+  Temp=0.99: CurrentCost=0.997844, BestCost=0.966498
+  Temp=0.0991048: CurrentCost=0.995859, BestCost=0.951709
+  Temp=0.00992097: CurrentCost=0.988847, BestCost=0.946713
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000176: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.99817, Error=0.99817
+  Temp=0.99: CurrentCost=0.987909, BestCost=0.965732
+  Temp=0.0991048: CurrentCost=0.984918, BestCost=0.950859
+  Temp=0.00992097: CurrentCost=0.983195, BestCost=0.935691
+  Temp=0.000993148: CurrentCost=0.250268, BestCost=0.250268
+Finished SA for k=5. Best cost: 0.250268, Best error: 0.250268
+D8_2 rank 5 anneal seed 3000177: residual 2.5027e-01 in 35s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998856, Error=0.998856
+  Temp=0.99: CurrentCost=0.983395, BestCost=0.970207
+  Temp=0.0991048: CurrentCost=0.987955, BestCost=0.955812
+  Temp=0.00992097: CurrentCost=0.965465, BestCost=0.946102
+  Temp=0.000993148: CurrentCost=0.227319, BestCost=0.227319
+Finished SA for k=5. Best cost: 0.227319, Best error: 0.227319
+D8_2 rank 5 anneal seed 3000178: residual 2.2732e-01 in 35s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.985714, Error=0.985714
+  Temp=0.99: CurrentCost=0.988174, BestCost=0.971555
+  Temp=0.0991048: CurrentCost=0.989224, BestCost=0.956414
+  Temp=0.00992097: CurrentCost=0.991635, BestCost=0.951765
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000179: residual 2.2140e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992178, Error=0.992178
+  Temp=0.99: CurrentCost=0.990024, BestCost=0.962656
+  Temp=0.0991048: CurrentCost=0.983508, BestCost=0.943813
+  Temp=0.00992097: CurrentCost=0.994555, BestCost=0.940606
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000180: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.987254, Error=0.987254
+  Temp=0.99: CurrentCost=0.983972, BestCost=0.971597
+  Temp=0.0991048: CurrentCost=0.997246, BestCost=0.947641
+  Temp=0.00992097: CurrentCost=0.989738, BestCost=0.94459
+  Temp=0.000993148: CurrentCost=0.244645, BestCost=0.244645
+Finished SA for k=5. Best cost: 0.244645, Best error: 0.244645
+D8_2 rank 5 anneal seed 3000181: residual 2.4465e-01 in 35s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996615, Error=0.996615
+  Temp=0.99: CurrentCost=0.987978, BestCost=0.961991
+  Temp=0.0991048: CurrentCost=0.983609, BestCost=0.958255
+  Temp=0.00992097: CurrentCost=0.990271, BestCost=0.942199
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000182: residual 2.1777e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.980272, Error=0.980272
+  Temp=0.99: CurrentCost=0.986802, BestCost=0.962427
+  Temp=0.0991048: CurrentCost=0.993427, BestCost=0.948083
+  Temp=0.00992097: CurrentCost=0.987035, BestCost=0.948083
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000183: residual 2.1777e-01 in 30s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990219, Error=0.990219
+  Temp=0.99: CurrentCost=0.996149, BestCost=0.968057
+  Temp=0.0991048: CurrentCost=0.997312, BestCost=0.948743
+  Temp=0.00992097: CurrentCost=0.984417, BestCost=0.948743
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000184: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.998794, Error=0.998794
+  Temp=0.99: CurrentCost=0.989175, BestCost=0.966226
+  Temp=0.0991048: CurrentCost=0.98544, BestCost=0.956678
+  Temp=0.00992097: CurrentCost=0.97541, BestCost=0.948431
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000185: residual 2.1777e-01 in 35s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.991882, Error=0.991882
+  Temp=0.99: CurrentCost=0.992963, BestCost=0.964273
+  Temp=0.0991048: CurrentCost=0.986012, BestCost=0.948277
+  Temp=0.00992097: CurrentCost=0.991185, BestCost=0.945029
+  Temp=0.000993148: CurrentCost=0.225688, BestCost=0.225688
+Finished SA for k=5. Best cost: 0.225688, Best error: 0.225688
+D8_2 rank 5 anneal seed 3000186: residual 2.2569e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.990804, Error=0.990804
+  Temp=0.99: CurrentCost=0.988759, BestCost=0.969543
+  Temp=0.0991048: CurrentCost=0.982907, BestCost=0.954757
+  Temp=0.00992097: CurrentCost=0.97735, BestCost=0.947562
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000187: residual 2.2140e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98994, Error=0.98994
+  Temp=0.99: CurrentCost=0.987748, BestCost=0.955805
+  Temp=0.0991048: CurrentCost=0.985076, BestCost=0.954375
+  Temp=0.00992097: CurrentCost=0.993093, BestCost=0.949473
+  Temp=0.000993148: CurrentCost=0.225688, BestCost=0.225688
+Finished SA for k=5. Best cost: 0.225688, Best error: 0.225688
+D8_2 rank 5 anneal seed 3000188: residual 2.2569e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.993372, Error=0.993372
+  Temp=0.99: CurrentCost=0.992788, BestCost=0.961825
+  Temp=0.0991048: CurrentCost=0.989066, BestCost=0.95644
+  Temp=0.00992097: CurrentCost=0.99612, BestCost=0.952787
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000189: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.989597, Error=0.989597
+  Temp=0.99: CurrentCost=0.978877, BestCost=0.965863
+  Temp=0.0991048: CurrentCost=0.98408, BestCost=0.955553
+  Temp=0.00992097: CurrentCost=0.9794, BestCost=0.950502
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000190: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992397, Error=0.992397
+  Temp=0.99: CurrentCost=0.995689, BestCost=0.968458
+  Temp=0.0991048: CurrentCost=0.992277, BestCost=0.952157
+  Temp=0.00992097: CurrentCost=0.984936, BestCost=0.950376
+  Temp=0.000993148: CurrentCost=0.226779, BestCost=0.226779
+Finished SA for k=5. Best cost: 0.226779, Best error: 0.226779
+D8_2 rank 5 anneal seed 3000191: residual 2.2678e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.989621, Error=0.989621
+  Temp=0.99: CurrentCost=0.99283, BestCost=0.963369
+  Temp=0.0991048: CurrentCost=0.995854, BestCost=0.948857
+  Temp=0.00992097: CurrentCost=0.986798, BestCost=0.942615
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000192: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.985788, Error=0.985788
+  Temp=0.99: CurrentCost=0.991889, BestCost=0.967708
+  Temp=0.0991048: CurrentCost=0.979066, BestCost=0.955554
+  Temp=0.00992097: CurrentCost=0.991518, BestCost=0.941541
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000193: residual 2.2140e-01 in 31s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995834, Error=0.995834
+  Temp=0.99: CurrentCost=0.992846, BestCost=0.964506
+  Temp=0.0991048: CurrentCost=0.985004, BestCost=0.949981
+  Temp=0.00992097: CurrentCost=0.985561, BestCost=0.949981
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000194: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.98812, Error=0.98812
+  Temp=0.99: CurrentCost=0.989889, BestCost=0.966796
+  Temp=0.0991048: CurrentCost=0.992598, BestCost=0.952366
+  Temp=0.00992097: CurrentCost=0.993927, BestCost=0.950971
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000195: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.996479, Error=0.996479
+  Temp=0.99: CurrentCost=0.993333, BestCost=0.962816
+  Temp=0.0991048: CurrentCost=0.993969, BestCost=0.957677
+  Temp=0.00992097: CurrentCost=0.987844, BestCost=0.939264
+  Temp=0.000993148: CurrentCost=0.227578, BestCost=0.227578
+Finished SA for k=5. Best cost: 0.227578, Best error: 0.227578
+D8_2 rank 5 anneal seed 3000196: residual 2.2758e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994295, Error=0.994295
+  Temp=0.99: CurrentCost=0.988021, BestCost=0.971169
+  Temp=0.0991048: CurrentCost=0.987249, BestCost=0.947342
+  Temp=0.00992097: CurrentCost=0.98266, BestCost=0.9415
+  Temp=0.000993148: CurrentCost=0.2214, BestCost=0.2214
+Finished SA for k=5. Best cost: 0.2214, Best error: 0.2214
+D8_2 rank 5 anneal seed 3000197: residual 2.2140e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995249, Error=0.995249
+  Temp=0.99: CurrentCost=0.992115, BestCost=0.962551
+  Temp=0.0991048: CurrentCost=0.989982, BestCost=0.949797
+  Temp=0.00992097: CurrentCost=0.993766, BestCost=0.945787
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000198: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.995372, Error=0.995372
+  Temp=0.99: CurrentCost=0.991804, BestCost=0.965812
+  Temp=0.0991048: CurrentCost=0.987181, BestCost=0.93814
+  Temp=0.00992097: CurrentCost=0.981471, BestCost=0.93814
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000199: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994804, Error=0.994804
+  Temp=0.99: CurrentCost=0.992274, BestCost=0.959193
+  Temp=0.0991048: CurrentCost=0.983824, BestCost=0.955849
+  Temp=0.00992097: CurrentCost=0.991199, BestCost=0.950719
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000200: residual 2.1777e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.974684, Error=0.974684
+  Temp=0.99: CurrentCost=0.990262, BestCost=0.963488
+  Temp=0.0991048: CurrentCost=0.989411, BestCost=0.94989
+  Temp=0.00992097: CurrentCost=0.993157, BestCost=0.942093
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000201: residual 2.2293e-01 in 29s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994443, Error=0.994443
+  Temp=0.99: CurrentCost=0.992313, BestCost=0.969044
+  Temp=0.0991048: CurrentCost=0.9887, BestCost=0.951317
+  Temp=0.00992097: CurrentCost=0.99587, BestCost=0.947281
+  Temp=0.000993148: CurrentCost=0.217772, BestCost=0.217772
+Finished SA for k=5. Best cost: 0.217772, Best error: 0.217772
+D8_2 rank 5 anneal seed 3000202: residual 2.1777e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994555, Error=0.994555
+  Temp=0.99: CurrentCost=0.980176, BestCost=0.969783
+  Temp=0.0991048: CurrentCost=0.995083, BestCost=0.952491
+  Temp=0.00992097: CurrentCost=0.983424, BestCost=0.949366
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000203: residual 2.2293e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.992693, Error=0.992693
+  Temp=0.99: CurrentCost=0.990185, BestCost=0.969852
+  Temp=0.0991048: CurrentCost=0.987775, BestCost=0.954384
+  Temp=0.00992097: CurrentCost=0.991251, BestCost=0.931835
+  Temp=0.000993148: CurrentCost=0.222925, BestCost=0.222925
+Finished SA for k=5. Best cost: 0.222925, Best error: 0.222925
+D8_2 rank 5 anneal seed 3000204: residual 2.2293e-01 in 34s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.987501, Error=0.987501
+  Temp=0.99: CurrentCost=0.984269, BestCost=0.962627
+  Temp=0.0991048: CurrentCost=0.984943, BestCost=0.950651
+  Temp=0.00992097: CurrentCost=0.988412, BestCost=0.940131
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137
+Finished SA for k=5. Best cost: 0.223137, Best error: 0.223137
+D8_2 rank 5 anneal seed 3000205: residual 2.2314e-01 in 33s
+SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994636, Error=0.994636
+  Temp=0.99: CurrentCost=0.98507, BestCost=0.967654
+  Temp=0.0991048: CurrentCost=0.985507, BestCost=0.954327
+  Temp=0.00992097: CurrentCost=0.986184, BestCost=0.926122
+  Temp=0.000993148: CurrentCost=0.223137, BestCost=0.223137

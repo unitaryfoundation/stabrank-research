@@ -549,3 +549,295 @@ runs concurrently because its lists size every later phase; phases 4 and
 5 are the two large kernels and can be built in either order, 4 first
 because B and C are the largest cost without a kernel; phases 6 and 7 are
 smaller; phase 8 assembles.
+
+## 9. Perlmutter route (2026-10-04): the orbit reduction of classes B and C
+
+Written after the measurement of NOTES 8.15 stopped the campaign at
+about 30,000 node-hours, 29,000 of them in class B (70,352,543 dependent
+five-covers at 190 s each) and 640 in class C. This section records what
+symmetry the lists of lists5.py were reduced by, the larger group that
+the sliced problem admits, the exact orbit counts under both, the
+soundness argument, the first-point statistics on the representatives,
+and the resulting plan. Numbers marked "measured" are from the records in
+`results/D72_rank5/orbits/` (orbits5.py) and `results/D72_rank5/measure/`
+(measure5.py); the rest are estimates.
+
+### 9.1 What the class-B list was reduced by
+
+Nothing, at the level of five-covers. Route R1 runs over the 626,041
+census 4-covers (one per pivot/partner class, a partial G-reduction of
+the 4-covers, section 2.1) and adds a state of the span; route R1' over
+the 14,109 dependent 4-covers likewise; route R2 over the 3,317 + 1
+census 3-covers and the pairs parallel modulo them; route R3 over the SIX
+full 2-covers (the complete list, no reduction at all) and all 8.7
+million dependent triples. The merge of lists5.py deduplicates sorted
+index tuples only. So a five-cover is listed once per sub-cover route
+that produces it, and its G-images are listed whenever their own
+sub-covers are census representatives. Measured (orbits5.py, the full
+orbits of every listed cover): the 70,352,543 listed class-B covers lie
+in orbits whose union has 131,539,872 distinct five-covers under G and
+the same number under G' below (the two canonicalizations agree on this
+total, a check of both); the list holds 53 percent of the class, with
+R3 complete (its 52,133,883 covers are 52,133,800 plus 83 orbit members,
+that is, every G'-image of an R3 cover is itself in the R3 list, as it
+must be since the six 2-covers and the triples are complete lists) and
+R1 and R2 at 6 and 33 percent of their orbit unions. The class-C list
+(repeated multisets, 2,580,532) is likewise unreduced; its orbit union
+has 97,932,654 multisets.
+
+### 9.2 The twisted symmetry group G'
+
+G of 05b (Lemma basesym, order 384: the 24 qubit permutations of R,
+S^{(x)4}, K_4, and complex conjugation) consists of the maps g on the
+four base qubits such that D_g (x) g is a symmetry of delta_{7,2} with
+D_g diagonal on the sliced qubits, so that g acts on every slice. The
+sliced problem admits more (symmetry5.py): a Clifford unitary of the
+block form
+
+    C = sum_{y in F_2^3} |y><y| (x) lambda_y P^{|y|} g,
+
+with g a Clifford on R, P a Hermitian Pauli on R, and lambda a diagonal
+Clifford phase pattern on S (lambda_111 free, the slice there is zero),
+is a product of three controlled-Paulis (one per sliced qubit), a
+diagonal Clifford on S, and g, hence Clifford, and it fixes delta_{7,2} =
+sum_y |y> (x) delta_{4,2-|y|} exactly when g delta_{4,2} = mu_000
+delta_{4,2}, P g delta_{4,1} = mu_y delta_{4,1} at the three points of
+weight one, g |0000> = mu_y |0000> at the three points of weight two,
+and lambda_y = 1/mu_y extends to a diagonal Clifford pattern. Which g
+qualify: g fixes |0000> up to phase, so it is a diagonal Clifford times a
+linear map x -> Mx of the basis, and it preserves the weight-2 strings up
+to phase, which forces M = pi + parity(x) u with pi a qubit permutation
+and u of even weight (192 maps) and the diagonal phase i^{l.x}
+(-1)^{q(x)} constant on the weight-2 strings (64 patterns); the twist P =
+X^u Z^a exists exactly when the phases of g delta_{4,1} on u + W_1 are
+real multiples of one another. symmetry5.py enumerates the 12,288 such
+g, verifies on a sample (and on every generator used) that the lift C
+conjugates the fourteen Pauli generators to Paulis and fixes
+delta_{7,2}, and closes the induced permutations of the 36,720-state
+dictionary: G' has order 24,576 = 64 x 384 on the dictionary (12,288
+maps times conjugation), contains G, and has 146 orbits on the
+dictionary against 355 for G. (This is the full group of Clifford
+symmetries of delta_{7,2} that preserve the slice decomposition along S
+up to permuting the sliced qubits: such a symmetry must map |y> (x) v to
+|Ay> (x) U_y v with A a permutation of S, because a Clifford cannot carry
+the W-state slice to the stabilizer-state slice, and the U_y are then
+Pauli twists of U_000 = g by the Clifford condition on the controlled
+structure. The permutations of S themselves fix every base cover.)
+
+Soundness of the orbit reduction. Let C be such a lift of g in G' (or
+kappa times one). C maps a decomposition delta_{7,2} = sum_j c_j s_j
+with five terms to delta_{7,2} = sum_j c_j' C s_j with five stabilizer
+terms (C is Clifford or antiunitary Clifford; c_j' = c_j or its
+conjugate), and the slice of C s_j at y is lambda_y P^{|y|} g (s_j)_y, a
+nonzero multiple of a Pauli translate of g (s_j)_y. Hence (i) the set
+F_j of points where a term is visible is preserved; (ii) the base cover
+at 000 of the image decomposition is g applied to the base cover (same
+multiset structure: distinct states stay distinct, a dependency stays a
+dependency with the same kappa, repeats stay repeats); (iii) the slice
+structure lemma (05b, multislice) holds for the image terms with the
+Pauli translates composed with P^{|y|}. For class B and class C the item
+is the base cover alone (no hidden-flat data), so the item g(T) carries a
+rank-5 decomposition iff T does, and the decision of the matcher on an
+item, which is the exact enumeration of all decompositions with that
+base cover, is the same for T and for g(T) up to the bijection C. The
+matcher's objects are all carried along by C: the target delta_{7,2} is
+fixed exactly (lambda is chosen so, and the point 111 carries no
+equation); the slice targets delta_{4,2-|y|} are fixed up to the scalars
+mu_y, which the matcher never sees because it solves each slice equation
+over the dictionary up to the scalar of every term (the coefficient
+family absorbs it); the dictionary states are permuted (symmetry_perms
+checks that g maps the dictionary to itself); the option lists of a term
+(its 65 phased Pauli translates) are permuted by conjugation with
+P^{|y|} g, and the exact decision of a hit (span, rank, nonzero
+coefficients over Z[i] modulo two primes and numerically) is invariant
+under the unitary C and under conjugation. Every element type is
+covered by the one argument: the untwisted elements (G itself, P = I),
+the twisted ones (u != 0 or a != 0), and the antiunitary ones (kappa
+composed with any of them, which conjugates coefficients and fixes the
+real target). One
+item per G'-orbit therefore suffices, and a hit on a representative
+transports to a hit on every member. For the hidden classes the same
+holds for the pair (cover, flats) since the flats are preserved pointwise
+by every C (A = identity), and the permutations of S act on the flats as
+lists5.flat_tables already uses.
+
+### 9.3 Orbit counts (measured)
+
+orbits5.py canonicalizes every listed item under a permutation group of
+the dictionary (the least sorted image, computed on the cosets Stab(a0)
+o g_t over the members t in the lowest state orbit a0, which is exact)
+and counts the stabilizer of each item; per-route records in
+`results/D72_rank5/orbits/orbits5_D72_<group>_<route>.json`, the unions
+in `orbits5_D72_Gp.json` and `orbits5_D72_G.json`, representatives in
+`data/orbits5_D72_<group>.npz` (sha256 of the representatives in the
+json). Perlmutter, debug queue, jobs sd-d72b-orbits-* (about 4.5
+node-hours including three timed-out attempts whose code pickled or
+gathered the group per worker).
+
+| list | listed | distinct | orbits under G (384) | orbits under G' (24,576) |
+|---|---|---|---|---|
+| R1 | 7,123,864 | 4,805,521 | 763,929 | 505,519 |
+| R1' | 13,442 | 13,442 | 1,456 | 1,398 |
+| R2 | 16,562,349 | 15,323,249 | 399,672 | 235,112 |
+| R3 | 52,133,883 | 52,133,883 | 185,974 | 23,176 |
+| class B (union) | | 70,352,543 | 973,560 | 540,347 |
+| class C (repeated) | 2,580,532 | 2,580,532 | 633,260 | 297,805 |
+
+Reduction factors for class B: 72 under G, 130 under G'; the gain of G'
+over G is 1.8 overall (1.5 on R1, 1.7 on R2, 8.0 on R3, 2.1 on class C).
+R3, the 74 percent of the list, collapses to 4 percent of the orbits;
+R1 and R2 overlap heavily (224,737 of the 540,347 class-B orbits come
+from both). kappa = 2 orbits: 1,398 (all of R1'). Stabilizer orders of
+the class-B orbits under G': the mode is 1,024 (273,018 orbits, orbit
+size 24), then 512 (95,858), 256 (40,161), 2,048 (34,736); only 2,059
+orbits have stabilizer at most 2. Under G the mode is 16 (280,037) and
+178,034 orbits have trivial stabilizer. Class C under G': 295,965 of
+pattern (2,1,1,1), 915 each of (2,2,1) and (3,1,1), 5 each of (3,2) and
+(4,1).
+
+### 9.4 Heavy items
+
+The 94 measured class-B items of NOTES 8.15 (R1 and R2 only; R3 was
+listed after the measurement) lie in 94 distinct orbits under both
+groups, so the sample is not inflated by repeats. 54 percent have a
+solution at the first processed point (the weight-one point 100): those
+cost 333 s on average (R1 308 s, R2 346 s), the dead ones 20 s (R1 22 s,
+R2 18 s). The alive fraction is the same on both routes (R1 18 of 34, R2
+33 of 60). It is strongly tied to the base states: of the 26 measured
+items containing u_{4,0} or v_{4,0} (dictionary indices 1285 and 21746,
+the states of the depth-2 pair), 24 are alive (92 percent, mean 327 s);
+of the other 68, 27 are alive (40 percent, mean 137 s). By stabilizer
+order under G' the alive fraction is 100 percent at order 512 (6 items),
+83 percent at 256 (6), 31 percent at 1,024 (13), 20 percent at 64 (10);
+with 94 items these are indications only. The compiled first-point
+filter (cpp5/point_filter.cpp, 0.85 s per cover on the laptop) agrees
+with the records on which items are dead (94 of 94) and on the count for
+the dead ones; for alive items it counts option combinations mod 65521
+(hundreds to tens of thousands) where the matcher records distinct
+solutions, so only the alive/dead decision is used. First-point
+statistics on the orbit representatives themselves (firstpoint5.py,
+job sd-d72b-firstpoint) are in 9.5.
+
+### 9.5 First-point statistics on the representatives (measured)
+
+firstpoint5.py (job sd-d72b-firstpoint 59320270, 0.4 node-hours): the
+compiled first-point filter on 992 representatives per route under G',
+drawn by seed 1 from `data/orbits5_D72_Gp.npz`; record
+`results/D72_rank5/orbits/firstpoint5_D72_Gp_1_summary.json`.
+
+| route | representatives | alive at the first point | alive fraction | median count (alive) |
+|---|---|---|---|---|
+| R1 | 992 of 505,519 | 529 | 0.53 | 384 |
+| R1' | 992 of 1,398 | 707 | 0.71 | 14,490 |
+| R2 | 992 of 235,112 | 585 | 0.59 | 384 |
+| R3 | 992 of 23,176 | 537 | 0.54 | 892 |
+| repeated (class C) | 992 of 297,805 | 439 | 0.44 | 824 |
+
+The alive fraction of the representatives (0.53 to 0.59 on the kappa = 1
+routes, 0.71 on the 1,398 kappa = 2 orbits of R1') equals the 0.54 of the
+pre-reduction sample: the heavy items do not concentrate in a route and
+do not thin out under the reduction, so the per-orbit cost is the
+pre-reduction mean to within the sampling error, and the saving is the
+orbit count alone. For class C the representatives are alive more often
+(0.44) than the items of the measured sample (0.27, NOTES 8.15), so the
+class-C estimate rises per item. The filter itself costs 15 s per item on
+a shared Perlmutter core (0.85 s on the laptop), which is why it is not
+used as a production pre-filter: the dead items cost the slice matcher
+about 20 s anyway.
+
+### 9.6 Matcher cost on the representatives and the production plan (measured, 2026-10-04)
+
+measure5.py with MEASURE5_ORBITS=Gp (job sd-d72b-measure-orb 59320504, 0.45
+node-hours; records `results/D72_rank5/measure/{B,C}_orbGp_7_*.json` and
+the two `_summary.json`): 24 representatives per route tag of class B and
+per pattern of class C (seed 7), the production matcher path of batch5
+(slice matcher under a 300 s first cap, then the hidden matcher without
+hidden term), cover cap 1,500 s, 312 processes on one node (so each
+process had about 0.8 of a hardware thread; the seconds below are wall
+seconds under that load, and a node processes about 256 such items at
+once in production).
+
+| class, route tag | orbits | sampled | undecided at 1,500 s | mean s | median s |
+|---|---|---|---|---|---|
+| B, R1 only | 280,782 | 24 | 0 | 160 | 54 |
+| B, R1 and R2 | 224,737 | 24 | 0 | 259 | 57 |
+| B, R2 only | 10,299 | 24 | 0 | 481 | 431 |
+| B, R3 only | 23,131 | 24 | 5 | 575 | 456 |
+| B, R1' (kappa = 2) | 1,160 | 24 | 5 | 944 | 1,040 |
+| B, R1' with R3 | 162 | 24 | 11 | 830 | 760 |
+| B, R1' with R2 and R3 | 68 | 24 | 24 | over the cap | |
+| B, R1' with R2 | 8 | 8 | 8 | over the cap | |
+| C, (2,1,1,1) | 295,965 | 24 | 0 | 153 | 0.5 |
+| C, (2,2,1) | 915 | 24 | 8 | 694 | 538 |
+| C, (3,1,1) | 915 | 24 | 9 | 583 | 38 |
+| C, (3,2) | 5 | 5 | 4 | over the cap | |
+| C, (4,1) | 5 | 5 | 3 | over the cap | |
+
+No hit on any of the 258 items. The 96 percent of the class-B orbits on
+the kappa = 1 routes R1, R1 and R2, and R2 are all decided within 1,500 s
+at 160 to 480 s; the representatives cost more than the pre-reduction
+items (190 s mean in NOTES 8.15, measured at one process per core) because
+the orbits with large stabilizers, which are over-represented among
+representatives, are the symmetric covers that are alive at the first
+point, and because of the load. The kappa = 2 orbits (1,398, all of R1')
+and the class-C patterns with two repeats are the slow classes: a cover
+cap of 14,400 s is set for them in production, and their total is
+bounded by 2,100 items at that cap, 33 node-hours.
+
+Estimate for production at 256 processes per node (node-hours = total
+seconds / 256 / 3,600), with the measured means, 900 s for R3 and the
+cap for the undecided classes:
+
+| stage | items | s per item | node-hours |
+|---|---|---|---|
+| census, remaining units | 56 of 3,221 | | 1.2 (3,186 units done under sd-d72, about 20) |
+| A | 810,769,657 covers (measured: the complete census, depth >= 2) | 0.127 (measured on 8,000 survivors through a5, 64 processes; median 0.072, max 7.0) | 150 to 220 |
+| B | 540,347 | 160 to 1,500 by route | 150 |
+| C | 297,805 | 153; two-repeat patterns at the cap | 60 |
+| H4 | 416,723 | 33 (NOTES 8.15) | 30 |
+| H3 | 3,330 | 168, wider caps | 30 |
+| P3 | 3,330 | 2,000 laptop-seconds per base | 30 |
+| H2, P2 | 6 + 6 | | 5 |
+| aggregate with 3 seeded re-runs per stage | | | 5 |
+| total | | | about 470 to 580 |
+
+The census came out at 8.1 x 10^8 class-A covers at depth >= 2 (the 8.15
+guess was 1 to 2 x 10^8; depth histogram 0: 9.2e7, 1: 2.1e8, 2: 4.3e8,
+3: 3.2e8, 4: 5.2e7, 5: 4.0e6, 6: 2.5e5, 7: 4,170; 3.1e8 discarded at
+depth <= 1), so stage A is the largest stage after all. Against the 600
+node-hour cap of the production decision the point estimate (about 500)
+fits with a margin of about 100; the production chain is capped at 576
+node-hours by its resubmission limit (8 nodes, 6 jobs of 12 h each), so
+an overrun ends in an incomplete run, not in an overspent budget. The
+plan:
+
+1. Lists: `data/lists5_D72_orbits_Gp.json` (lists5_orbits.py; sha256
+   f90cff07406213b6...) replaces the class-B and class-C lists by the
+   representatives and records the group, the generators' hash, the
+   representatives' hash, and the orbit sizes; the hidden-stage lists and
+   the flat tables are unchanged. The partition records the file name
+   and the orbit_reduction block; aggregate5 re-derives the group with
+   symmetry5.py, checks every representative is canonical, and
+   canonicalizes samples of the original route parts into the
+   representative set (check_orbit_reduction).
+2. Controls: orbit_controls.py (24 transport checks on planted B1, B2,
+   C2111, C221, C311 decompositions, random elements of G' with twists
+   and conjugation, the matcher at the image cover on the transported
+   target: ALL RECOVERED, laptop log in results/D72_rank5/orbits/), the
+   planted and witness controls of NOTES 8.15 unchanged.
+3. Partition: `partition5.py D72 --lists lists5_D72_orbits_Gp.json
+   --target-s 3600` once the census summary is complete; batches of
+   about one hour so that a batch lost to a job's end is cheap to redo.
+4. Production: nersc/batches.sbatch, 12 h regular jobs, 192 workers per
+   node, resume by batch record, self-resubmitting, job names
+   sd-d72-prod-<part>; flags --cover-cap 14400 --first-cap 600
+   --second-cap 600 --config-cap 3600; no wall-clock logic inside a
+   matcher. Then aggregate5 with 3 seeded re-runs per stage and
+   certificate5. Launched 2026-10-04 17:16 UTC (jobs 59324902 to
+   59324909, held until the class-A rate was measured, released 18:05
+   UTC): partition5 sha256 2cfbfd66098e62b6 (1,303,816 items, 167,745
+   batches), census summary content sha256 1720664ed3e1d178 (3,404 unit
+   files after the quarantine of 21 bogus records of the old chain's
+   merged unit lines). The stage A batches read their 20,000 covers from
+   memory-mapped per-unit caches (census5.py D72 cache; deep5.load_unit),
+   not from the 42 GB of unit files.

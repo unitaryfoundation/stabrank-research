@@ -1,0 +1,306 @@
+\input{preamble}
+
+\title{The rank-5 exclusion for $\dk{7}{2}$}
+\date{October 2026. Private note for discussion; not for circulation. DRAFT, NOT A RESULT: the run was stopped at the measurement stage (classes B and C exceed the budget); every count marked [..] is unfilled.}
+
+\begin{document}
+\maketitle
+
+\noindent
+This note describes the exhaustive exact computation that excludes a
+stabilizer decomposition of the Dicke state $\dk{7}{2}$ with five terms,
+and hence gives $\chi(\dk{7}{2}) = 6$ together with the six-term witness
+of Note~5. It continues Note~5b (the rank-4 exclusion): the slice
+structure lemma, the symmetry group of the base slice, and the
+certificate policy are those of Note~5b, and the enumeration classes
+are the five-term versions of its classes with two additions, the
+hidden flats taken as parameters of the search and the cancelling
+groups of copies of one unknown state. The depth theorem of Note~8f
+removes part of the enumeration. As in Note~5b, every decision is an
+integer equality or an exact linear solve over $\Qi$; hashing modulo
+primes groups candidates and every candidate is re-decided exactly.
+
+\section{Statement}
+
+Notation is that of Notes~0 and~5b. From Note~5 we use the dictionary
+$L_4$ of the $36\,720$ four-qubit stabilizer states, the six two-term
+decompositions of $\delta_{4,2}$, and the witness $\chi(\dk{7}{2}) \leq
+6$; from Note~5b the bound $\chi(\dk{7}{2}) \geq 5$ (Theorem~1 there),
+the slice structure lemma (Lemma~1), the symmetry lemma (Lemma~4), and
+the censuses of the four-term and three-term base covers; from Note~8f
+the depth statements (Corollary~5 and Lemma~3).
+
+\begin{theorem}
+\label{thm:rank5}
+$\delta_{7,2}$ has no decomposition with five terms.
+\end{theorem}
+
+\begin{corollary}
+\label{cor:six}
+$\chi(\dk{7}{2}) = 6$, and by slice monotonicity (Note~3, Corollary~4)
+together with the six-term witnesses of Note~5, $\chi(\dk{8}{2}) =
+\chi(\dk{8}{3}) = 6$. The exact table of Dicke ranks is complete to eight
+qubits.
+\end{corollary}
+
+\section{Proof}
+
+Throughout, let $\delta_{7,2} = \sum_{j=1}^{5} c_j s_j$ be a hypothetical
+decomposition into five stabilizer states. It is minimal by Note~5b, so
+the $s_j$ are linearly independent, the $c_j$ are nonzero, and by
+Note~8f (Lemma~1) the $c_j$ lie in $\Qi$ once each $s_j$ is scaled to
+have entries in $\{0, \pm 1, \pm i\}$. Fix $S = \{1, 2, 3\}$ and $R =
+\{4, \dots, 7\}$ and slice along $S$ as in Note~5b: the slice of
+$\delta_{7,2}$ at $y \in \F_2^3$ is $\delta_{4, 2 - \abs{y}}$, and by
+the slice structure lemma every term $s_j$ is visible exactly on an
+affine flat $F_j \subseteq \F_2^3$, its slices on $F_j$ are phased Pauli
+translates of one another with one sign character per direction, and
+each slice is a scalar multiple of a state of $L_4$. Points of $\F_2^3$
+are written as integers with the first sliced qubit the most significant
+bit, so the coordinate points are $4, 2, 1$, and the processing order
+of Note~5b is $4, 2, 6, 1, 5, 3, 7$.
+
+Let $V = \{j : 000 \in F_j\}$, $v = \abs{V}$. The base slices
+$(s_j)_{000}$, $j \in V$, form a full $v$-cover of $\delta_{4,2}$, so $v
+\geq 2$. The symmetry lemma of Note~5b reduces the base cover to one
+representative per orbit of the group $G$ of order $384$, and the
+permutations of the three sliced qubits, which fix $000$, every slice
+target, and every base cover, act on the flats of the hidden terms.
+The hyperplane lemma of Note~5b (no term supported in $\{x_q = 1\}$)
+is not available at five terms and is not used: a hidden term may have
+any of the $35$ affine flats missing $000$.
+
+\subsection{The classes}
+
+The base cover is a multiset of $v$ states of $L_4$; merging equal
+states, let $m$ be the number of distinct states with nonzero merged
+coefficient. The merged equation is a full $m$-cover of $\delta_{4,2}$,
+so $m \in \{2, 3, 4, 5\}$, and a state whose merged coefficient vanishes
+occurs at least twice (a cancelling group).
+
+\begin{lemma}
+\label{lem:classes}
+Every five-term decomposition belongs to exactly one of the following
+classes, determined by its base cover at $000$.
+\begin{enumerate}
+\item[A] $v = 5$, five distinct linearly independent states.
+\item[B] $v = 5$, five distinct dependent states (coefficients a family
+  with $\kappa = 5 - \op{rank} \in \{1, 2, 3\}$ parameters).
+\item[C] $v = 5$, a repeated state, every merged coefficient nonzero:
+  multiplicity patterns $(2,1,1,1)$ over a full $4$-cover, $(2,2,1)$ and
+  $(3,1,1)$ over a full $3$-cover, $(3,2)$ and $(4,1)$ over a full
+  $2$-cover.
+\item[P3] $v = 5$, a cancelling pair $(b, b)$ and a remainder of three
+  terms whose merged equation is a full $3$-cover or a multiset $(a, a,
+  c)$ with nonzero merged coefficients.
+\item[P2] $v = 5$, a cancelling triple $(b, b, b)$ and a full $2$-cover.
+\item[H4] $v = 4$ and one hidden term.
+\item[H3] $v = 3$ and two hidden terms.
+\item[H2] $v = 2$ and three hidden terms.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+With $v = 5$ and no cancelling group the distinct states form a full
+$m$-cover with multiplicities summing to five: $m = 5$ gives A or B,
+$m = 4$ the pattern $(2,1,1,1)$, $m = 3$ the patterns $(2,2,1)$ and
+$(3,1,1)$, $m = 2$ the patterns $(3,2)$ and $(4,1)$. A cancelling group
+has at least two copies; a pair leaves three terms, which carry the
+merged equation (a full $3$-cover of distinct states, or $(a, a, c)$ with
+nonzero merged coefficients, since a second cancelling group needs two
+more copies); a triple leaves a full $2$-cover; four cancelling copies
+leave one term, impossible since $\chi(\dk{4}{2}) = 2$. With $v < 5$ the
+$5 - v$ hidden terms have flats missing $000$, and $v \geq 2$.
+\end{proof}
+
+\begin{lemma}
+\label{lem:dependent}
+Every base cover of class B arises by one of four routes: an independent
+full $4$-cover $T_4$ plus a state of $\Span(T_4) \cap L_4$ (R1); a
+dependent full $4$-cover plus a state of its span (R1$'$); a full
+$3$-cover $T_3$ plus a pair $(a, b)$ of states outside $\Span(T_3)$ with
+$k_a a + k_b b \in \Span(T_3)$ for some nonzero $k_a, k_b$ (R2); a full
+$2$-cover plus three distinct states $a, b, c$ with $k_a a + k_b b + k_c
+c = 0$ for nonzero $k_a, k_b, k_c$ (R3).
+\end{lemma}
+
+\begin{proof}
+Let $\sum_j k_j u_j = 0$ be a dependency among the five states and $c$ a
+member of the coefficient family with every $c_j \neq 0$; the ratios
+$r_j = c_j / k_j$ on $\supp(k)$ partition it into classes of equal
+ratio, and $c - r k$ is a member in which exactly the class of ratio $r$
+is killed. A singleton class $\{x\}$ leaves four states with nonzero
+coefficients spanning the target, a full $4$-cover with $x$ in its span
+by the dependency: R1 or R1$'$. If no class is a singleton, the pattern
+of class sizes on $\supp(k)$ is $(2,2)$, $(3,2)$, $(3)$, $(4)$, $(5)$, or
+$(2)$. Killing a pair of $(2,2)$ or $(3,2)$ leaves three states with
+nonzero coefficients spanning the target and a killed pair whose
+combination $k_a a + k_b b$ lies in the span of the other states of
+$\supp(k)$, hence of the remaining three: R2. The pattern $(3)$ has
+$\supp(k) = \{a, b, c\}$, a dependent triple, and the two remaining
+states form a full $2$-cover: R3. The patterns $(4)$ and $(5)$ leave at
+most one state spanning $\delta_{4,2}$, impossible, and $(2)$ makes two
+distinct states of $L_4$ parallel, impossible.
+\end{proof}
+
+The lists of classes B and C were generated by these routes and
+patterns from the censuses of Note~5b (the $626\,041$ independent and
+$14\,109$ dependent full $4$-covers, the $3\,317$ independent and one
+dependent full $3$-covers, the six $2$-covers) and the dependent triples
+of $L_4$ (every pair of states parallel modulo a third, by a residue
+kernel), every candidate decided exactly for span and fullness, the
+routes merged and deduplicated: [$n_B$] covers of class B ([$n_{\kappa=1}$]
+with $\kappa = 1$, [$n_{\kappa=2}$] with $\kappa = 2$, [$n_{\kappa=3}$] with
+$\kappa = 3$) and [$n_C$] multisets of class C. The classes P3 and P2
+are not lists: the pairs $(T_3, b)$ alone number about $10^8$ orbit
+representatives, since the stabilizer in $G$ of a $3$-cover is small.
+They are searched by the ghost mechanism below, one run per orbit of
+pairs (triples) of subspaces of $\F_2^3$ through $000$ under the
+sliced-qubit permutations, for every $3$-term base (respectively every
+$2$-cover).
+
+\subsection{The depth filters}
+
+Write $D = -\min_j v_\pi(c_j)$ for the depth of the decomposition and
+$D_{\mathrm{base}}$ for the depth of the base coefficients of the
+visible terms, which are determined when the visible states are
+independent and equal the $c_j$ of the visible terms (the base slice of
+a primitive term is primitive). By Note~8f, Corollary~5, $D \geq 2$, and
+the terms of valuation $-D$ (the level-$0$ set $I_0$) have supports
+summing to zero over $\F_2$, so $\abs{I_0} \geq 2$ and, when
+$\abs{I_0} = 2$, the two supports coincide (Note~8f, Lemma~3).
+
+\begin{lemma}
+\label{lem:filters}
+\begin{enumerate}
+\item[F1] A base cover of class A with $D_{\mathrm{base}} \leq 1$ carries
+  no decomposition.
+\item[F2] A base cover of class H4 whose four visible states are
+  independent with $D_{\mathrm{base}} \leq 1$ carries no decomposition.
+\item[F3] A base cover of class H3 whose three visible states are
+  independent with $D_{\mathrm{base}} \leq 1$ carries a decomposition
+  only if the two hidden terms have the same support in $\F_2^7$, hence
+  the same flat and the same support at every point of it.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+In class A all terms are visible, so $D = D_{\mathrm{base}}$. In class
+H4 the hidden term $s_h$ is alone at the first point $y$ of its flat,
+where $c_h (s_h)_y = \delta_y - \sum_{j \in V} c_j (s_j)_y$ with
+$\delta_y$ integral and every $(s_j)_y$ primitive or zero; every entry
+of the right side has valuation at least $-D_{\mathrm{base}}$ and
+$(s_h)_y$ has an entry of valuation $0$, so $v_\pi(c_h) \geq
+-D_{\mathrm{base}}$ and again $D = D_{\mathrm{base}}$. In both cases
+$D \geq 2$ forces $D_{\mathrm{base}} \geq 2$. In class H3 with
+$D_{\mathrm{base}} \leq 1$ the level-$0$ terms have valuation $-D \leq
+-2$, so they are hidden; as $\abs{I_0} \geq 2$, both hidden terms are at
+level $0$ and Lemma~3 of Note~8f gives equal supports.
+\end{proof}
+
+The census of class A was run with F1 inside the kernel ([$n_A$]
+survivors of depth at least $2$ out of [$n_{A,\mathrm{all}}$] independent
+full $5$-covers; the discarded count and the depth histogram are in the
+record). F2 removes [$n_{H4,\mathrm{filtered}}$] of the $626\,041$
+independent $4$-covers. F3 restricts [$1\,906$] of the $3\,317$
+independent $3$-covers to the same-support class.
+
+\subsection{The matchers}
+
+Classes A, B, and C are run as in Note~5b, with five terms: the slice
+equations at the seven points $y \neq 000$ in the interleaved order,
+the coefficient family carried through the joins ($\kappa \leq 2$ by
+the generic Laplace-feature solve), repeated states as blocks with the
+reconstruction of the copies, and the hidden-term matcher without hidden
+term as the second leg of every hybrid.
+
+The hidden classes take the flats of the hidden terms as parameters.
+
+\begin{lemma}
+\label{lem:flats}
+Fix a base cover of class H$v$ and, for each hidden term, a flat $F$
+missing $000$. The decompositions with that base and those flats are
+found by processing the points of $\F_2^3 \setminus \{000\}$ in any
+order in which every hidden term is born at the first processed point
+of its flat, provided that at a point with one fresh term the residual
+is a state of $L_4$ (times its coefficient), at a point with two fresh
+terms it lies in the span of two states of $L_4$ or vanishes, and the
+born terms continue by the slice structure lemma on their flats. One
+flat multiset per orbit of the sliced-qubit permutations suffices.
+\end{lemma}
+
+\begin{proof}
+A hidden term is nonzero at every point of its flat and zero elsewhere,
+so at the first processed point of its flat it is present with a slice
+in $L_4$ up to scalar, and at every later point of the flat its slice is
+a phased Pauli translate of that one, determined by the structure
+lemma; at points outside the flat it contributes nothing. A permutation
+of the sliced qubits maps a decomposition with flats $(F_j)$ to one
+with the same base cover and flats $(\sigma F_j)$, so the flat multisets
+in one orbit carry the same decompositions up to that symmetry.
+\end{proof}
+
+The order used processes first the points at which no hidden term and
+no ghost copy is present (jointly in the groups $\{4\}$, $\{2, 6\}$,
+$\{1, 5, 3, 7\}$ when the family is pinned), then the point with the
+fewest fresh terms. Two terms are fresh at one point only when their
+flats coincide on the unprocessed points, three only when the three
+flats are equal; the latter never arises on the bases of this run
+(three equal flats leave at least one weight-two point to the visible
+terms alone, and no visible pair of the six $2$-covers solves a
+weight-two equation by itself, Note~5b).
+
+\begin{lemma}
+\label{lem:ghost}
+Let two (or three) terms of the decomposition have parallel slices at
+their common first point $y$ with contributions summing to zero there
+(a cancelling pair or triple). Then all their slices at every point are
+phased Pauli translates of one state $b \in L_4$, and at the first
+later point $x$ at which their joint contribution is nonzero, the
+residual of the other terms at $x$ has at most two (three) nonzero
+coordinates in the orthogonal basis of the $16$ Pauli translates of $b$.
+Conversely, given the orbit of $b$, the copies are determined at $x$ by
+a member $b$ of the orbit, a Pauli class per copy present, and a phase
+per copy, and at every earlier point where they cancelled by equal
+classes with phases whose weighted sum vanishes.
+\end{lemma}
+
+\begin{proof}
+Parallel slices at $y$ are the same state of $L_4$ up to a unit, and
+the structure lemma propagates the translate relation to every point.
+The translates of a stabilizer state by the $16$ Pauli classes modulo
+its stabilizer are pairwise orthogonal (distinct classes contain an
+anticommuting element of the stabilizer), so they form an orthogonal
+basis of $\complex^{16}$, in which a sum of $g$ translates has at most
+$g$ nonzero coordinates. The converse is the statement that the slices
+of the copies at $x$ are phased translates of $b$ and that cancellation
+at an earlier point means equal classes there (distinct classes are
+orthogonal) with the phase sum zero.
+\end{proof}
+
+The ghost search decides, for each residual, all $2\,295$ Pauli orbits
+of $L_4$ at once from the inner products modulo $65\,521$ (a nonzero
+coordinate that vanishes modulo the prime only enlarges the candidate
+set), instantiates the copies over the $16$ members of each candidate
+orbit, every class assignment in which each class with a nonzero
+coordinate receives a copy and a class with zero coordinate receives
+two or more, and every phase, and imposes the slice equation at $x$ and
+the cancellation at every pending point as exact restrictions of the
+coefficient family. A ghost never revealed is a group of identical
+copies, a dependent term set, and is dropped. The same mechanism with
+$y = 000$ decides the classes P3 and P2.
+
+\subsection{Controls}
+
+[The control table: planted kinds h4, h3, h3same, h3par, h3cancel,
+h3supp, p3, h2, h2cancel, p2 (flat matcher); A, B1, B2, C2111, C221,
+C311, C32, C41 (slice and hidden matchers); the rank-6 witness with one
+term removed along the 35 triples, by class; the census controls.]
+
+\subsection{The run}
+
+[Per class: items, batches, CPU-hours, seconds per item, matchers used,
+undecided (none), hits (none); the aggregate's checks; the re-run of
+three batches by seed; the content digest.]
+
+\end{document}

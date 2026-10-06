@@ -1,0 +1,25 @@
+gg_2_3: n=5, |supp|=12, Pauli symmetries (nontrivial): []
+  100/400 items, 6s, classes {'3': 96, '2': 4}
+  200/400 items, 11s, classes {'3': 193, '2': 7}
+  300/400 items, 16s, classes {'3': 290, '2': 10}
+  400/400 items, 18s, classes {'3': 390, '2': 10}
+gg_2_3 precheck items 0..400: classes {'3': 390, '2': 10}, 18.0s, 1289520 lookups
+gg_2_3: n=5, |supp|=12, Pauli symmetries (nontrivial): []
+  100/800 items, 6s, classes {'3': 96, '2': 4}
+  200/800 items, 8s, classes {'3': 196, '2': 4}
+  300/800 items, 10s, classes {'3': 296, '2': 4}
+  400/800 items, 16s, classes {'3': 392, '2': 8}
+  500/800 items, 19s, classes {'3': 492, '2': 8}
+  600/800 items, 24s, classes {'3': 588, '2': 12}
+  700/800 items, 27s, classes {'3': 688, '2': 12}
+  800/800 items, 29s, classes {'3': 788, '2': 12}
+gg_2_3 precheck items 400..1200: classes {'3': 788, '2': 12}, 29.2s, 2254560 lookups
+gg_2_3: n=5, |supp|=12, Pauli symmetries (nontrivial): []
+  100/784 items, 5s, classes {'3': 96, '2': 4}
+  200/784 items, 8s, classes {'3': 196, '2': 4}
+  300/784 items, 12s, classes {'3': 294, '2': 6}
+  400/784 items, 16s, classes {'3': 392, '2': 8}
+  500/784 items, 19s, classes {'3': 492, '2': 8}
+  600/784 items, 29s, classes {'3': 560, '2': 40}
+  700/784 items, 32s, classes {'3': 660, '2': 40}
+gg_2_3 precheck items 1200..1984: classes {'3': 744, '2': 40}, 34.3s, 2402784 lookups

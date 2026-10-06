@@ -9,10 +9,17 @@ of new cards (writes statement_sha into the frontmatter), computes the
 *effective* status of every card from the dependency DAG, and regenerates
 
     ledger/INDEX.md     one row per card, declared vs effective status
-    ledger/FRONTIER.md  errors, tainted cards, what is ready to attack, what
-                        awaits a referee
+    ledger/FRONTIER.md  errors, tainted cards, weights (which open cards reach
+                        the goal through reduction cards), what is ready to
+                        attack, what awaits a referee
     ledger/GRAPH.md     the DAG as a Mermaid diagram (renders in Obsidian)
     ledger/graph.dot    the same for Graphviz
+
+The optional frontmatter field `lean:` records which Lean declarations of the
+private project `lean/` (or of the public library, prefix `LeanProofs`)
+discharge a card's Statement; the builder resolves every name to its module
+file and declaration, and reports them in INDEX.md, FRONTIER.md
+("Formalized"), and the graphs.  It never changes a card's status.
 
 Exit status is 1 when any error was found.  Never edit the generated files.
 """
@@ -37,6 +44,16 @@ REQUIRED = ["id", "kind", "title", "status", "uses"]
 PRIORITIES = ["goal", "high", "normal", "parked"]   # parked = kept, but never offered as frontier
 ID_RE = re.compile(r"^S\d{4}$")
 EXTERNAL_PREFIXES = ("literature:", "memory:", "user:", "http://", "https://")
+
+# lean: field.  Entry grammar:  <verdict>: <Module.decl>[, <Module.decl> ...] [(which part)]
+#   proved   the Statement is the conclusion of the named theorem(s)
+#   partial  only the part named in the parenthesis is formalized (parenthesis required)
+#   defined  definition cards: the Lean counterpart of the object
+LEAN_ROOT = REPO / "lean"                                        # private Lean project
+LEAN_PUBLIC = {"LeanProofs": REPO.parent / "stabrank" / "lean_proofs"}   # public library (sibling checkout)
+LEAN_VERDICTS = ("proved", "partial", "defined")
+LEAN_ENTRY_RE = re.compile(r"^(proved|partial|defined):\s*([^()]*?)\s*(?:\((.*)\))?$", re.S)
+LEAN_DECL_RE = r"(?:theorem|lemma|def|abbrev|structure|class|inductive|instance|opaque)\s+{}(?![\w'.])"
 
 # --------------------------------------------------------------------------
 # frontmatter (YAML subset: scalars, [a, b] lists, "- item" block lists)
@@ -197,8 +214,10 @@ def load_cards():
             title=as_str(fm.get("title")), uses=as_list(fm.get("uses")),
             related=as_list(fm.get("related")), round=as_str(fm.get("round")),
             date=as_str(fm.get("date")), superseded_by=as_str(fm.get("superseded_by")),
-            tags=as_list(fm.get("tags")))
+            tags=as_list(fm.get("tags")),
+            assumes=as_list(fm.get("assumes")), concludes=as_list(fm.get("concludes")))
     for c in cards.values():
+        check_lean(c, errors, warnings)
         for d in c["uses"] + c["related"]:
             if d not in cards:
                 errors.append(f"{c['file']}: references unknown card {d}")
@@ -206,7 +225,85 @@ def load_cards():
             errors.append(f"{c['file']}: superseded_by unknown card {c['superseded_by']}")
         if c["id"] in c["uses"]:
             errors.append(f"{c['file']}: uses itself")
+        check_reduction(c, cards, errors)
     return cards, errors, warnings, sealed
+
+
+def resolve_lean(name):
+    """'Dicke.W.Pairing.w_theorem' -> (module file or None, declaration, is_public).
+    The module is the longest prefix of the dotted name that is a .lean file."""
+    parts = name.split(".")
+    public = parts[0] in LEAN_PUBLIC
+    root = LEAN_PUBLIC[parts[0]] if public else LEAN_ROOT
+    for i in range(len(parts) - 1, 0, -1):
+        f = root.joinpath(*parts[:i]).with_suffix(".lean")
+        if f.is_file():
+            return f, ".".join(parts[i:]), public
+    return None, name, public
+
+
+def check_lean(c, errors, warnings):
+    """Parse and validate the `lean:` field; store entries on the card."""
+    f, entries = c["file"], []
+    for raw in as_list(c["fm"].get("lean")):
+        m = LEAN_ENTRY_RE.match(raw.strip())
+        names = [x.strip() for x in m.group(2).split(",") if x.strip()] if m else []
+        if not m or not names:
+            errors.append(f"{f}: bad lean entry '{raw}' (want 'proved|partial|defined: "
+                          "Module.decl[, Module.decl] (which part)')")
+            continue
+        verdict, note = m.group(1), (m.group(3) or "").strip()
+        if (verdict == "defined") != (c["kind"] == "definition"):
+            errors.append(f"{f}: lean '{verdict}' on a {c['kind']} card "
+                          "(definitions take 'defined', theorem-kinds 'proved' or 'partial')")
+        if verdict == "partial" and not note:
+            errors.append(f"{f}: lean 'partial' must say which part, in parentheses")
+        if verdict == "proved" and c["status"] not in ("proved", "refereed"):
+            errors.append(f"{f}: lean 'proved' but status {c['status']}; attach the proof and set proved")
+        files = []
+        for name in names:
+            mod, decl, public = resolve_lean(name)
+            report = warnings if public else errors
+            if mod is None:
+                report.append(f"{f}: lean module of '{name}' not found under "
+                              f"{'the public library' if public else 'lean/'}")
+                continue
+            if not re.search(LEAN_DECL_RE.format(re.escape(decl)), mod.read_text(encoding="utf-8")):
+                report.append(f"{f}: lean declaration '{decl}' not found in {mod.name} (from '{name}')")
+            if not public:
+                files.append(mod.relative_to(REPO).as_posix())
+        entries.append(dict(verdict=verdict, names=names, note=note, files=files))
+    c["lean"] = entries
+    verdicts = [e["verdict"] for e in entries]
+    c["lean_verdict"] = next((v for v in LEAN_VERDICTS if v in verdicts), "")
+
+
+def check_reduction(c, cards, errors):
+    """A reduction card: a theorem-kind card stating 'assumes (jointly) imply concludes'."""
+    A, C = c["assumes"], c["concludes"]
+    if not A and not C:
+        return
+    f = c["file"]
+    if not A or not C:
+        errors.append(f"{f}: 'assumes' and 'concludes' must both be given")
+    if c["kind"] in OPEN_KINDS or c["kind"] == "definition":
+        errors.append(f"{f}: a {c['kind']} cannot carry assumes/concludes; make a theorem card")
+    for d in A + C:
+        if d not in cards:
+            errors.append(f"{f}: assumes/concludes unknown card {d}")
+        elif d == c["id"]:
+            errors.append(f"{f}: assumes/concludes itself")
+        elif d in c["uses"]:
+            errors.append(f"{f}: {d} is in assumes/concludes and in uses; a hypothesis or "
+                          "conclusion of a reduction is not a dependency of its proof")
+    for d in A:
+        if d in cards and cards[d]["kind"] not in OPEN_KINDS:
+            errors.append(f"{f}: assumes {d}, which is not a conjecture or question")
+        if d in C:
+            errors.append(f"{f}: {d} is both assumed and concluded")
+    for d in C:
+        if d in cards and cards[d]["kind"] == "definition":
+            errors.append(f"{f}: concludes {d}, which is a definition")
 
 
 # --------------------------------------------------------------------------
@@ -289,17 +386,162 @@ def write_index(cards, eff):
     for cid in cards:
         counts[eff[cid][0]] = counts.get(eff[cid][0], 0) + 1
     out.append(f"{len(cards)} cards. Effective status: " +
-               ", ".join(f"{k} {v}" for k, v in sorted(counts.items())) + ".\n\n")
-    out.append("| id | kind | title | declared | effective | priority | weakest link | uses | where |\n")
-    out.append("|---|---|---|---|---|---|---|---|---|\n")
+               ", ".join(f"{k} {v}" for k, v in sorted(counts.items())) + ". " +
+               lean_summary(cards) + "\n\n")
+    out.append("| id | kind | title | declared | effective | priority | lean | weakest link | uses | where |\n")
+    out.append("|---|---|---|---|---|---|---|---|---|---|\n")
     for cid, c in cards.items():
         label, link = eff[cid]
         weak = "" if link == cid else wl(cards[link])
         uses = " ".join(wl(cards[d]) for d in c["uses"] if d in cards)
         pri = "" if c["priority"] == "normal" else c["priority"]
         out.append(f"| {wl(c)} | {c['kind']} | {c['title']} | {c['status']} | "
-                   f"**{label}** | {pri} | {weak} | {uses} | `{c['round']}` |\n")
+                   f"**{label}** | {pri} | {lean_cell(c)} | {weak} | {uses} | `{c['round']}` |\n")
     (ROOT / "INDEX.md").write_text("".join(out), encoding="utf-8")
+
+
+def lean_names(c):
+    return " ".join(f"`{n}`" for e in c["lean"] for n in e["names"])
+
+
+def lean_cell(c):
+    return f"{c['lean_verdict']} {lean_names(c)}" if c["lean_verdict"] else ""
+
+
+def lean_summary(cards):
+    n = {v: sum(1 for c in cards.values() if c["lean_verdict"] == v) for v in LEAN_VERDICTS}
+    return f"Lean: proved {n['proved']}, partial {n['partial']}, defined {n['defined']}."
+
+
+def write_formalized(out, cards):
+    out.append("## Formalized\n\n")
+    out.append("Cards whose `lean:` field names a kernel-checked declaration of the private Lean "
+               "project `lean/` (axioms audited in `lean/Dicke/Audit.lean` and "
+               "`lean/Dicke/W/Audit.lean`: only propext, Classical.choice, Quot.sound) or of the "
+               "public library (`LeanProofs`). `proved`: the Statement is the theorem's conclusion. "
+               "`partial`: only the part in parentheses is formalized. `defined`: the Lean "
+               "counterpart of a definition. The field does not change a card's status; a Lean "
+               "module may also be cited under `referees:` (the kernel as referee). "
+               + lean_summary(cards) + "\n\n")
+    for verdict, title in (("proved", "Proved in Lean"), ("partial", "Partially formalized"),
+                           ("defined", "Definitions with a Lean counterpart")):
+        out.append(f"### {title}\n\n")
+        rows = []
+        for c in cards.values():
+            for e in c["lean"]:
+                if e["verdict"] != verdict:
+                    continue
+                s = f"{wl(c)} **{c['title']}**: " + ", ".join(f"`{n}`" for n in e["names"])
+                if e["note"]:
+                    s += f" ({e['note']})"
+                rows.append(s)
+        out.extend(f"- {r}\n" for r in rows) if rows else out.append("_none_\n")
+        out.append("\n")
+
+
+def is_open(c):
+    return c["kind"] in OPEN_KINDS and c["status"] in ("stated", "claimed")
+
+
+def reduction_edges(cards, eff, settled_only):
+    """hypothesis -> [(conclusion, reduction card)], over reduction cards that are not
+    tainted; with settled_only, over those whose effective status is proved or refereed."""
+    out = {}
+    for rid, r in cards.items():
+        if not r["assumes"] or eff[rid][0] in BAD:
+            continue
+        if settled_only and rank_of(eff[rid][0]) < SETTLED:
+            continue
+        for a in r["assumes"]:
+            for c in r["concludes"]:
+                if a in cards and c in cards:
+                    out.setdefault(a, []).append((c, rid))
+    return out
+
+
+def bfs(edges, src):
+    """Shortest reduction paths from src: target -> [(reduction, conclusion), ...]."""
+    paths, queue = {src: []}, [src]
+    while queue:
+        x = queue.pop(0)
+        for c, rid in edges.get(x, []):
+            if c not in paths:
+                paths[c] = paths[x] + [(rid, c)]
+                queue.append(c)
+    return paths
+
+
+def compute_weights(cards, eff):
+    """One record per open non-parked card: its reduction chain to a goal card and the
+    open cards it would settle.  A goal card that itself reaches another goal card is an
+    intermediate; chains are measured to the goal cards that reach no other."""
+    strong, weak = reduction_edges(cards, eff, True), reduction_edges(cards, eff, False)
+    goals = [cid for cid, c in cards.items() if c["priority"] == "goal"]
+    reach = {g: bfs(weak, g) for g in goals}
+    final = [g for g in goals if not any(h != g and h in reach[g] for h in goals)]
+    rows = []
+    for cid, c in cards.items():
+        if not is_open(c) or c["priority"] == "parked":
+            continue
+        ps, pw = bfs(strong, cid), bfs(weak, cid)
+        path, settled = None, False
+        if cid in final:
+            path, settled = [], True
+        else:
+            for paths, flag in ((ps, True), (pw, False)):
+                hits = sorted((len(paths[g]), g) for g in final if g in paths)
+                if hits:
+                    path, settled = paths[hits[0][1]], flag
+                    break
+        settles = [(d, d in ps) for d in pw if d != cid and is_open(cards[d])]
+        rows.append(dict(id=cid, path=path, settled=settled, settles=sorted(settles)))
+    for r in rows:                         # open cards that would settle this one
+        r["implied_by"] = sorted(q["id"] for q in rows if r["id"] in [d for d, _ in q["settles"]])
+    order = {p: i for i, p in enumerate(PRIORITIES)}
+    rows.sort(key=lambda r: (r["path"] is None, not r["settled"],
+                             len(r["path"] or []), order[cards[r["id"]]["priority"]],
+                             -len(r["settles"]), r["id"]))
+    return rows
+
+
+def write_weights(out, cards, eff):
+    out.append("## Weights\n\n")
+    out.append("Open non-parked cards ranked by their reduction chain to a `priority: goal` card. "
+               "A chain is a sequence of reduction cards (`assumes`/`concludes`), written "
+               "`reduction (effective status) -> conclusion`; hops counts the reduction cards. "
+               "Order: chains whose reductions are all proved or refereed, shortest first; then "
+               "chains through a reduction that is only stated or claimed; then cards with no chain. "
+               "Under 'would settle', `*` marks a card reached only through a reduction that is not proved. "
+               "'Implied by' lists the open cards that would settle this one: a card with no chain "
+               "that is implied by a card with a chain is necessary for that route.\n\n")
+    rows = compute_weights(cards, eff)
+    if not rows:
+        out.append("_none_\n\n")
+        return
+    for r in rows:
+        c, path = cards[r["id"]], r["path"]
+        s = f"{wl(c)} **{c['title']}** (priority {c['priority']}): "
+        if path is None:
+            s += "no chain to a goal"
+        elif not path:
+            s += "goal, 0 hops"
+        else:
+            steps, prev = [], r["id"]
+            for rid, concl in path:
+                others = [a for a in cards[rid]["assumes"] if a != prev and a in cards]
+                joint = (", jointly with " + " ".join(wl(cards[a]) for a in others)) if others else ""
+                steps.append(f"{wl(cards[rid])} ({eff[rid][0]}{joint}) -> {wl(cards[concl])}")
+                prev = concl
+            weakest = min((eff[rid][0] for rid, _ in path), key=rank_of)
+            s += (f"{len(path)} hop{'s' if len(path) > 1 else ''} to {wl(cards[path[-1][1]])}, "
+                  f"weakest reduction {weakest}: " + "; ".join(steps))
+        if r["settles"]:
+            s += ". Would settle: " + " ".join(wl(cards[d]) + ("" if ok else "*")
+                                               for d, ok in r["settles"])
+        if r["implied_by"]:
+            s += ". Implied by: " + " ".join(wl(cards[d]) for d in r["implied_by"])
+        out.append(f"- {s}\n")
+    out.append("\n")
 
 
 def write_frontier(cards, eff, errors, warnings):
@@ -328,6 +570,8 @@ def write_frontier(cards, eff, errors, warnings):
                for cid, c in cards.items() if eff[cid][0] == "tainted"]
     block("Tainted: depends on something refuted or deprecated", tainted,
           "Repair the chain (new card for the dependency) or deprecate these.")
+
+    write_weights(out, cards, eff)
 
     def deps_settled(c):
         return all(d in cards and eff[d][0] not in BAD and
@@ -387,6 +631,8 @@ def write_frontier(cards, eff, errors, warnings):
     block("Parked: open, but deliberately not on the frontier", parked,
           "Kept so nobody re-discovers them; see each card's History for why.")
 
+    write_formalized(out, cards)
+
     (ROOT / "FRONTIER.md").write_text("".join(out), encoding="utf-8")
 
 
@@ -403,18 +649,28 @@ COLORS = {  # effective status -> (fill, stroke)
 }
 
 
+def lean_mark(c):
+    """Suffix for graph labels: [Lean] for proved/defined, [Lean partial] for partial."""
+    v = c["lean_verdict"]
+    return "" if not v else (" [Lean partial]" if v == "partial" else " [Lean]")
+
+
 def mermaid_label(c):
     t = (c["title"].replace('"', "'").replace("<=", "≤").replace(">=", "≥")
          .replace("<", "‹").replace(">", "›").replace("#", ""))
-    return f'{c["id"]}["{c["id"]} {t}"]'
+    return f'{c["id"]}["{c["id"]} {t}{lean_mark(c)}"]'
 
 
 def write_graph(cards, eff):
     out = [header("Dependency graph")]
     out.append("Arrows point from a card to the cards whose proofs use it. "
                "Dotted arrows are `related:` (no logical dependency). "
+               "Thick arrows are reductions: hypothesis to reduction card to conclusion "
+               "(`assumes`/`concludes`; purple and bold in `graph.dot`). "
                "Colour = effective status: green refereed, blue proved, yellow claimed, "
-               "grey stated, white open, orange tainted, red refuted/deprecated.\n\n")
+               "grey stated, white open, orange tainted, red refuted/deprecated. "
+               "A label ending in [Lean] has its Statement kernel-checked (field `lean:`), "
+               "[Lean partial] a part of it; in `graph.dot` these nodes have a double border.\n\n")
     out.append("```mermaid\ngraph LR\n")
     for cid, c in cards.items():
         out.append(f"  {mermaid_label(c)}:::{eff[cid][0]}\n")
@@ -425,6 +681,12 @@ def write_graph(cards, eff):
         for d in c["related"]:
             if d in cards:
                 out.append(f"  {d} -.-> {cid}\n")
+        for d in c["assumes"]:
+            if d in cards:
+                out.append(f"  {d} ==> {cid}\n")
+        for d in c["concludes"]:
+            if d in cards:
+                out.append(f"  {cid} ==> {d}\n")
     for label, (fill, stroke) in COLORS.items():
         out.append(f"  classDef {label} fill:{fill},stroke:{stroke},color:#000\n")
     out.append("```\n")
@@ -433,8 +695,9 @@ def write_graph(cards, eff):
     dot = ["digraph ledger {\n  rankdir=LR; node [shape=box, style=filled, fontname=Helvetica];\n"]
     for cid, c in cards.items():
         fill, stroke = COLORS[eff[cid][0]]
-        t = c["title"].replace('"', "'")
-        dot.append(f'  {cid} [label="{cid}\\n{t}", fillcolor="{fill}", color="{stroke}"];\n')
+        t = c["title"].replace('"', "'") + lean_mark(c)
+        per = ", peripheries=2" if c["lean_verdict"] else ""
+        dot.append(f'  {cid} [label="{cid}\\n{t}", fillcolor="{fill}", color="{stroke}"{per}];\n')
     for cid, c in cards.items():
         for d in c["uses"]:
             if d in cards:
@@ -442,6 +705,12 @@ def write_graph(cards, eff):
         for d in c["related"]:
             if d in cards:
                 dot.append(f"  {d} -> {cid} [style=dotted, arrowhead=none];\n")
+        for d in c["assumes"]:
+            if d in cards:
+                dot.append(f'  {d} -> {cid} [style=bold, color="#6a1b9a"];\n')
+        for d in c["concludes"]:
+            if d in cards:
+                dot.append(f'  {cid} -> {d} [style=bold, color="#6a1b9a"];\n')
     dot.append("}\n")
     (ROOT / "graph.dot").write_text("".join(dot), encoding="utf-8")
 
@@ -469,7 +738,8 @@ def handoff(cards, eff, out_dir):
         if cid in cone or cid not in cards:
             return
         cone.add(cid)
-        for d in cards[cid]["uses"] + cards[cid]["related"]:
+        for d in cards[cid]["uses"] + cards[cid]["related"] + cards[cid]["assumes"] \
+                + cards[cid]["concludes"]:
             dfs(d)
         order.append(cid)
 
@@ -477,7 +747,7 @@ def handoff(cards, eff, out_dir):
                     if cards[s]["priority"] in ("goal", "high", "normal") else 9):
         dfs(s)
     for cid, c in cards.items():          # definitions are always cheap to include
-        if c["kind"] == "definition":
+        if c["kind"] == "definition" or c["assumes"]:   # and so are the reduction cards
             dfs(cid)
 
     files, rounds = set(), set()
@@ -493,6 +763,8 @@ def handoff(cards, eff, out_dir):
                     pdf = rel[:-4] + ".pdf"
                     if (REPO / pdf).is_file():
                         files.add(pdf)
+        for e in cards[cid]["lean"]:       # the Lean modules named by lean:
+            files.update(e["files"])
         r = cards[cid]["round"]
         if r and (REPO / r).is_dir():
             rounds.add(r)

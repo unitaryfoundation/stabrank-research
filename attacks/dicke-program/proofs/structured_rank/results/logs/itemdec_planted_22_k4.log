@@ -1,0 +1,105 @@
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 61 done chi(v)=3 bases={1: 0, 2: 0, 3: 121} found=1 (21s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (22s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 74 done chi(v)=3 bases={1: 0, 2: 0, 3: 35} found=1 (19s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (19s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 184 done chi(v)=3 bases={1: 0, 2: 0, 3: 125} found=1 (24s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (24s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 217 done chi(v)=3 bases={1: 0, 2: 0, 3: 63} found=1 (21s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (21s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 232 done chi(v)=3 bases={1: 0, 2: 0, 3: 199} found=1 (27s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (27s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 247 done chi(v)=3 bases={1: 0, 2: 0, 3: 2} found=1 (3s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (3s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 296 done chi(v)=3 bases={1: 0, 2: 0, 3: 63} found=1 (21s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (21s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 317 done chi(v)=3 bases={1: 0, 2: 0, 3: 3} found=1 (4s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (4s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 381 done chi(v)=3 bases={1: 0, 2: 0, 3: 47} found=1 (20s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (20s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 383 done chi(v)=3 bases={1: 0, 2: 0, 3: 207} found=1 (25s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (25s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 393 done chi(v)=3 bases={1: 0, 2: 0, 3: 3} found=1 (5s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (5s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 479 done chi(v)=3 bases={1: 0, 2: 0, 3: 26} found=1 (9s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (9s)
+  planted item control 0 (seed 11): 57 Lagrangian items of the planted terms, 12 run, planted missing at 0; 200s; recovered at every item: True
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 12 done chi(v)=3 bases={1: 0, 2: 0, 3: 3} found=1 (4s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (5s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 64 done chi(v)=3 bases={1: 0, 2: 0, 3: 27} found=1 (9s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (9s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 98 done chi(v)=3 bases={1: 0, 2: 0, 3: 25} found=1 (10s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (10s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 151 done chi(v)=3 bases={1: 0, 2: 0, 3: 8} found=1 (8s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (8s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 247 done chi(v)=3 bases={1: 0, 2: 0, 3: 24} found=1 (7s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (7s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 250 done chi(v)=3 bases={1: 0, 2: 0, 3: 48} found=1 (13s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (13s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 315 done chi(v)=3 bases={1: 0, 2: 0, 3: 303} found=1 (32s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (32s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 343 done chi(v)=3 bases={1: 0, 2: 0, 3: 2} found=1 (7s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (7s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 363 done chi(v)=2 bases={1: 0, 2: 1, 3: 742} found=1 (108s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (108s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 409 done chi(v)=3 bases={1: 0, 2: 0, 3: 48} found=1 (18s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (18s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 410 done chi(v)=3 bases={1: 0, 2: 0, 3: 112} found=1 (20s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (20s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 427 done chi(v)=3 bases={1: 0, 2: 0, 3: 55} found=1 (13s) [1/1]
+alldec_items(vec, k=4, n=4): 1 decompositions (13s)
+  planted item control 1 (seed 11): 55 Lagrangian items of the planted terms, 12 run, planted missing at 0; 251s; recovered at every item: True
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 28 done chi(v)=3 bases={1: 0, 2: 0, 3: 140} found=111 (23s) [1/1]
+alldec_items(vec, k=4, n=4): 111 decompositions (24s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 94 done chi(v)=2 bases={1: 0, 2: 1, 3: 742} found=111 (101s) [1/1]
+alldec_items(vec, k=4, n=4): 111 decompositions (101s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 133 done chi(v)=3 bases={1: 0, 2: 0, 3: 13} found=11 (11s) [1/1]
+alldec_items(vec, k=4, n=4): 11 decompositions (11s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 166 done chi(v)=3 bases={1: 0, 2: 0, 3: 1} found=12 (3s) [1/1]
+alldec_items(vec, k=4, n=4): 12 decompositions (3s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 266 done chi(v)=3 bases={1: 0, 2: 0, 3: 3} found=18 (10s) [1/1]
+alldec_items(vec, k=4, n=4): 18 decompositions (10s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 292 done chi(v)=3 bases={1: 0, 2: 0, 3: 2} found=10 (4s) [1/1]
+alldec_items(vec, k=4, n=4): 10 decompositions (4s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 313 done chi(v)=3 bases={1: 0, 2: 0, 3: 35} found=32 (19s) [1/1]
+alldec_items(vec, k=4, n=4): 32 decompositions (19s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 364 done chi(v)=2 bases={1: 0, 2: 3, 3: 1935} found=112 (202s) [1/1]
+alldec_items(vec, k=4, n=4): 112 decompositions (202s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 372 done chi(v)=3 bases={1: 0, 2: 0, 3: 1} found=10 (3s) [1/1]
+alldec_items(vec, k=4, n=4): 10 decompositions (3s)
+  items vec k=4 n=4: 480 items, 1 representatives to run
+    item 380 done chi(v)=3 bases={1: 0, 2: 0, 3: 47} found=31 (18s) [1/1]
+alldec_items(vec, k=4, n=4): 31 decompositions (18s)
+  items vec k=4 n=4: 480 items, 1 representatives to run

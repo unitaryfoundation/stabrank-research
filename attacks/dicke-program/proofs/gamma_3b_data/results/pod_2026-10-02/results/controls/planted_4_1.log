@@ -1,0 +1,2 @@
+planted control nbase=4 seed=1: base |supp| 15, rank 4 after 1 draws; planted base terms supports [16, 8, 8, 8], lifts nonzero [True, True, True, True]
+    item 73 class 3: 453 decompositions, planted found, 18.4s, counts {'residuals': 2228094, 'dependent_quadruples': 0, 'rank2_residual_tests': 0, 'ray_directions': 0, 'one_parameter_rows': 0, 'three_term_decompositions_of_v': 62}

@@ -13,6 +13,7 @@ proofs: [attacks/round25-exchange/06-projections.md]
 referees: [attacks/round26-towers/06-referee-r25-06.md]
 superseded_by:
 tags: [exact, projection, lower-bound, technique]
+lean: partial: Dicke.W.PauliProj.stabRankP_pauliProj_add_one_le (one killed term: a decomposition S of psi into stabilizer states with one term annihilated by Pi gives chi(Pi psi) + 1 <= |S|; the count of several killed terms is not formalized)
 statement_sha: bbfc27f1ec82b0b4
 ---
 
@@ -30,7 +31,10 @@ The stabilizer-piece form of the unit-projection lemma of round 13 ([[S0003]]): 
 
 `attacks/round25-exchange/06-projections.md` Prop 2.1.
 
+Lean (2026-10-05): `Dicke.W.PauliProj.stabRankP_pauliProj_add_one_le`, from the generic `Dicke.W.Pauli.stabRank_le_of_linearMap_kill`; axioms audited in `lean/Dicke/W/Audit.lean` (propext, Classical.choice, Quot.sound only).
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 06.
+- 2026-10-05 `lean:` field added (partial).
 - 2026-10-06 coordinator review (round 26 close): referee pointer corrected to the merged file `06-referee-r25-06.md` (the A/B/C parts were concatenated into it). Note: that referee report was produced with sub-agents, against the brief; treat as a lighter referee.

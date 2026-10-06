@@ -1,0 +1,2 @@
+gg_2_4: merged 2 shards, 3103751650248 lift patterns, 0 decompositions, 1260 s total; written avlift_oneup_gg_2_4.json sha256 6d2f7b8b56a388ef
+CERTIFIED chi(gg_2_4) >= 5 (base sha256 7394285d29dec952, lift sha256 6d2f7b8b56a388ef)

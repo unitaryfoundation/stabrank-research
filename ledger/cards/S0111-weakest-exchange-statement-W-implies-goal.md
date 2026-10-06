@@ -7,7 +7,9 @@ status: refereed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0041, S0054, S0100, S0101, S0043]
+uses: [S0041, S0054, S0100, S0101, S0302]
+assumes: [S0112]
+concludes: [S0045]
 related: [S0045, S0056, S0057, S0112]
 proofs: [attacks/round25-exchange/01-basis-exchange.md]
 referees: [attacks/round25-exchange/08-referee-01.md]
@@ -32,3 +34,4 @@ Prop 10.7b ([[S0056]]) in its weakest form: one threshold, one decomposition, de
 
 - 2026-10-02 created and proved in round 25 by agent 01.
 - 2026-10-02 refereed by agent 08 (`attacks/round25-exchange/08-referee-01.md` §10): Correct (contrapositive of Cor 10.2 with Lemma 10.0(b); the sufficient forms S1--S3 checked). Coordinator had verified independently. Status set to refereed.
+- 2026-10-03 `uses` re-pointed from [[S0043]] to [[S0302]] (S0043 deprecated; the proof needs only $\chi(D^n_5)\le\chi(T^{\otimes m})$ with $m=O(n)$, which S0302 gives with $m=4n-4$). Reduction fields added: the second sufficient form is [[S0112]] implies [[S0045]].

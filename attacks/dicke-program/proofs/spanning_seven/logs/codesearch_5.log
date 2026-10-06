@@ -1,0 +1,12 @@
+== profile [5], r = 3, cases ['codes'], 2026-10-04 15:34:49
+pencils: 72 in 0s
+codes: 3
+  3 codes: 1 code subsets pass the span pruning (0s)
+  3 codes: 0 frame tuples tested after the six-point decomposition filter, 0 identities (0s)
+wrote results_codesearch_5.json sha256 6ca2160799b3ebfc
+== profile [5], r = 3, cases ['codes'], 2026-10-04 15:36:29
+pencils: 72 in 0s
+codes: 3
+  3 codes: 1 code subsets pass the span pruning (0s)
+  3 codes: 64 frame tuples tested after the six-point decomposition filter, 1 identities (0s)
+wrote results_codesearch_5.json sha256 cd3cb935770ad50b

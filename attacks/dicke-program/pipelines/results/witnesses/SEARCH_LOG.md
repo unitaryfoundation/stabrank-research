@@ -151,3 +151,40 @@ anneals (workers 1 to 6) were killed, freeing about 3.6 GB; two run, four
 stand by (0.68 GB total). `wit_launch.sh` takes SEED_BASE for a relaunch
 with unrepeated seeds. Chain state: gamma 6 processes, h3m4 23, cgroup
 29 GB.
+
+## 2026-10-03 04:30 UTC: final (pod coming down)
+
+The gamma chain's G3B_CHAIN_DONE was first seen by the loop at
+2026-10-03T03:37:07Z; the cap then lifted (allowed 27 to 28) but
+only the six kept D(8,2) short-anneal workers existed, so six ran from
+then until the stop at 04:29 UTC. Memory pause (56 GB rule) triggered on
+76 ticks. All workers and the loop were killed at 04:29:5x UTC; nothing
+of this search remains on the pod. Totals: 9,893 seeds, 90.2 CPU-hours,
+no verified hit, no residual below 1e-9 at any target.
+
+| target | rank | strategy | seeds | CPU-h | best | plateaus (value x count) |
+|---|---|---|---|---|---|---|
+| D(8,2) | 5 | anneal 3000/0.99 | 9,256 | 77.6 | 0.2151 | 0.2229x3502, 0.2178x2079, 0.2214x365, 0.2180x360, 0.2151x33 |
+| D(8,2) | 5 | anneal 8000/0.995 | 78 | 4.3 | 0.2178 | 0.2229x29, 0.2178x15 |
+| D(8,2) | 5 | anneal real moves | 142 | 2.0 | 0.2180 | 0.2273x21, 0.2276x12, 0.4001x9 |
+| D(8,2) | 5 | anneal hot (T0 = 2) | 8 | 0.3 | 0.2178 | |
+| D(8,2) | 5 | warm from witness A / B | 37 / 36 | 1.1 | 0.2178 | 0.2229, 0.2178 |
+| D(8,2) | 5 | hop (2 terms) | 17 | 0.2 | 0.2178 | |
+| D(8,2) | 5 | symmetric ansatz | 41 | 0.7 | 0.5627 | |
+| D(7,2) | 5 | anneal 3000/0.99 | 178 | 1.1 | 0.1562 | 0.1772x61, 0.1796x24 |
+| D(7,2) | 5 | anneal 8000/0.995 | 22 | 0.7 | 0.1744 | |
+| D(7,2) | 5 | anneal real moves | 45 | 0.4 | 0.1562 | 0.1828x11 |
+| W5 x W5 | 6 | anneal | 16 | 0.9 | 0.2833 | 0.2833x4 |
+| W5 x W5 | 6 | symmetric | 4 | 0.3 | 0.4082 | |
+| W5 x W5 | 5 | anneal / symmetric | 9 | 0.4 | 0.3933 | |
+| D(9,2) / D(9,3) | 6 | anneal | 2 / 2 | 0.1 | 0.3652 / 0.2633 | |
+| W3 x W5, W3 x W6 | 4 | anneal | 0 | 0 | no seed completed (paused, then killed) | |
+| tiles (priority 5) | | | 0 | 0 | not reached | |
+
+D(8,2) rank 5: the residual spectrum over 9,256 random-start seeds is
+discrete, with 0.2151 (33 times, the lowest, and the same value as the
+lowest of the six prior seeds), 0.2163 (4), 0.2178 (2,119), 0.2180 (372),
+0.2214 (376), 0.2221 (187), 0.2229 (3,575), 0.2231 (355). No seed went
+below 0.2151 under any strategy. The lowest-residual final bases are in
+results/witnesses/search/best/ (one per worker). Worker logs are in
+results/witnesses/search/pod_logs/workers/.

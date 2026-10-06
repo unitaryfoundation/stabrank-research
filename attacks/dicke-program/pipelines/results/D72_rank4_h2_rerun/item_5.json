@@ -1,0 +1,21 @@
+{
+ "item": 5,
+ "cover": [
+  3808,
+  10469
+ ],
+ "hidden": 2,
+ "rank": 4,
+ "point_solutions": [
+  55539,
+  86928,
+  0
+ ],
+ "candidates": 180012,
+ "final_states": 0,
+ "hits": [],
+ "decompositions": 0,
+ "seconds": 939.7561190128326,
+ "git": null,
+ "content_sha256": "f019e5788d5d9cdea8e68b6d5361f558992563e193b564d6d2b8781906e265f8"
+}

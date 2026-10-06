@@ -7,7 +7,8 @@
 \title{The structured dictionary of $\wst{a} \otimes \wst{b}$,\\
 the optimal decompositions at $(3,3)$, $(3,4)$, and $(4,4)$,\\
 and the bound $\gamma(4,5) \geq 5$}
-\date{October 1, 2026. Private note for discussion; not for circulation.}
+\date{October 1, 2026; revised October 3, 2026. Private note for
+discussion; not for circulation.}
 
 \begin{document}
 \maketitle
@@ -568,14 +569,18 @@ against $6$.
 
 The count $11\,208$, and with it the $(4,4)$ list and
 Theorems~\ref{thm:45} and~\ref{thm:3536}, rests on the completeness of
-the item-method enumeration of the $16\,080$ minimal four-term
-decompositions of $g_2 \otimes g_2$, whose soundness is the case
-analysis in the proof; the
-controls are the planted recoveries, the agreement of the seeded
-re-runs, and the closure of the resulting lists under the full Clifford
-symmetry group. An enumeration of the four-term decompositions of $g_2
-\otimes g_3$ by the item method directly at rank $4$, independent of the
-one-up lift, is in progress and is to be compared with the list.
+the $(3,4)$ list, which two independent enumerations establish: the
+one-up lift of the proof, through the $16\,080$ minimal four-term
+decompositions of $g_2 \otimes g_2$, and a direct enumeration of the
+four-term decompositions of $g_2 \otimes g_3$ by the item method at rank
+$4$, which shares no step with the lift beyond the five-qubit dictionary
+and the rank-$3$ enumerator of Note~6e. The two lists agree exactly as
+sets of term sets: $11\,208$ decompositions in each, none in only one
+of them. The further controls are the planted recoveries, the agreement
+of the seeded re-runs, and the closure of the lists under the full
+Clifford symmetry group. The lifts of the direct enumeration's own list
+give $\chi(g_2 \otimes g_4) \geq 5$ and $\chi(g_2 \otimes g_5) \geq 5$,
+a second certificate of the lower bounds of Theorem~\ref{thm:3536}.
 
 What is open. A rank-$5$ exclusion at $(4,5)$ would give $\gamma(4,5) =
 6$, the product bound, and by monotonicity $\gamma(5,5) \geq 6$ against
@@ -617,8 +622,13 @@ beginning \texttt{12cfd0fb9a68ef50}, and the lift of
 Theorem~\ref{thm:3536}, \texttt{avlift\_oneup\_gg\_2\_4}, with sha256
 beginning \texttt{6d2f7b8b56a388ef}, each with its two shards; the
 per-term checks of the stored decompositions, \texttt{lemma\_checks}; and
-the
-independent re-verification of the lists, \texttt{vet\_lists.log}.
+the independent re-verification of the lists, \texttt{vet\_lists.log}.
+The two enumerations of the $(3,4)$ list are the record
+\texttt{oneup\_gg\_2\_3}, with sha256 beginning
+\texttt{7394285d29dec952}, and the item-method list of
+\texttt{proofs/gamma\_3b\_data/results/pod\_2026-10-02}, with content
+digest beginning \texttt{29930ae532d7b816}; their comparison is
+\texttt{logs/compare\_gg\_2\_3.log}.
 \end{sloppypar}
 
 \end{document}

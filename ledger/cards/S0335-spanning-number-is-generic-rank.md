@@ -13,6 +13,7 @@ referees: []
 superseded_by:
 tags: [spanning, T-state]
 statement_sha: c739b23a11746ab9
+lean: partial: Dicke.Span.Generic.isGreatest_stabRankSub, Dicke.Span.Generic.thm_spanning_generic, Dicke.Span.Middle.stabRankP_magicT_le_stabRankSub_symSpace (S(U) = max_{psi in U} chi(psi), attained off a finite union of proper subspaces of U, and chi(T^m) <= S(m); the statements about phi_z^m for generic and transcendental z are not formalized)
 ---
 
 ## Statement

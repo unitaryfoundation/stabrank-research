@@ -12,6 +12,7 @@ proofs: [writeup/series/03_linear_lower_bound.tex]
 referees: []
 superseded_by:
 tags: [Dicke, lower-bound, W-state]
+lean: partial: Dicke.W.Lower.dicke_linear_lower, Dicke.W.Lower.w_weighted_lower (the unweighted bound chi(D^n_k) >= ceil((n - k + 1)/2) for every n >= k >= 1, and the weighted bound at k = 1; the weighted bound for k >= 2 is not formalized)
 statement_sha: 7deb386c00c21f8e
 ---
 
@@ -27,6 +28,9 @@ Note 3, Theorem 3: restrict $k-1$ coordinates to $1$, which leaves a nowhere-zer
 
 `writeup/series/03_linear_lower_bound.tex` (Theorem 3, Theorem 5, Propositions 8 and 9).
 
+Lean (2026-10-05): `Dicke.W.Lower.dicke_linear_lower` proves `(n - k + 2) / 2 <= stabRankP 2 (dickeVec n k)` for `1 <= k <= n` by induction on `k` from `w_lower` and slice monotonicity (`stabRankP_dickeVec_le_succ_right`); `Dicke.W.Lower.w_weighted_lower` proves `(m + 1) / 2 <= stabRankP 2 psi` for every `psi = zeta |0^m> + sum_i alpha_i |e_i>` with all `alpha_i != 0` (the class `WLike`); axioms audited in `lean/Dicke/W/Audit.lean` (propext, Classical.choice, Quot.sound only).
+
 ## History
 
 - 2026-10-02 card created from Note 3 of the Dicke series.
+- 2026-10-05 `lean:` field added (partial).

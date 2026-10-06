@@ -1,0 +1,3 @@
+D72 (D(4,2)): 6 full 2-covers, 3317 independent full 3-covers (one per orbit), 1 dependent 3-covers; v = 4 degenerate: 14109 dependent, 9972 repeated with nonzero merged coefficients, 1681 cancelling-pair representatives from 220305 (T2, b) pairs; v = 3 repeated (a, a, b): 12; 477s; sha256 356b835ac3f3b9ce
+  multiplicity patterns of the repeated lists: {(2, 1, 1): 11635, (3, 1): 12, (2, 2): 6}
+[run_capped] done, peak RSS 0.19 GiB, exit 0
