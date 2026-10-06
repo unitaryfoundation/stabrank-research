@@ -3,7 +3,7 @@ id: S0149
 aliases: [S0149]
 kind: question
 title: do rank-attaining decompositions of a vector supported on a flat ever use pieces not contained in the flat?
-status: refuted
+status: deprecated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -11,7 +11,7 @@ uses: [S0001, S0041, S0140, S0142, S0204]
 related: [S0055, S0057, S0401]
 proofs: [attacks/round26-towers/03-invariant-subwebs.md]
 referees: []
-superseded_by:
+superseded_by: S0401
 tags: [exact, exchange, open, ground-truth]
 statement_sha: 4909b2d7faa4cffb
 ---
@@ -35,3 +35,4 @@ Answered 2026-10-05 (round 26 route 03, `attacks/round26-towers/03-invariant-sub
 - 2026-10-02 created in round 25 by agent 03.
 - 2026-10-05 claimed by round 26 route 03 (`attacks/round26-towers/00-brief.md`).
 - 2026-10-05 answered (no) by S0401, round 26 route 03; status set to refuted.
+- 2026-10-06 coordinator review (round 26 close): status changed from `refuted` to `deprecated`, `superseded_by: S0401`, following the round-26 brief's convention for answered questions (as for S0187 -> S0421).

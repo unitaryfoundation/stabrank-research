@@ -8,11 +8,11 @@ priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0112]
-related: []
-proofs: [attacks/round26-towers/02-tall-towers.md]
+related: [S0045, S0106, S0134, S0182, S0381]
+proofs: []
 referees: []
 superseded_by:
-tags: []
+tags: [exact, 2-adic, exchange, open, target-relative]
 statement_sha: 29d011a4363c3715
 ---
 
@@ -26,8 +26,9 @@ If $A_{01}(M) < A(M)$, the 0/1 constraint is a genuine lever for S0112. If $A_{0
 
 ## Evidence
 
-See route 02 of round 26.
+`attacks/round26-towers/02-tall-towers.md` §5, Question 5.1. Known: $A_{01}(2)=2=A(2)$ ([[S0182]]).
 
 ## History
 
 - 2026-10-05 created in round 26 by agent 02.
+- 2026-10-06 coordinator review (round 26 close): proofs pointer removed from a question card; related and tags filled in.

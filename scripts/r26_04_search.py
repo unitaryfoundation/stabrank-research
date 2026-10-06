@@ -98,6 +98,7 @@ def search(n, M, iters, seed, singleflat=False):
                 best_overall = (sc, list(cand), r)
                 print("it %d: a_max=%d ell=%d |Sigma|=%d exps=%s exps_B=%s" %
                       (it, sc[0], sc[1], r["nsigma"], r["exps"], r["exps_B"]), flush=True)
+                print("   STATES", [(f[0], list(f[1]), list(ph[0]), sorted(k for k, v in ph[1].items() if v)) for (f, ph) in cand], flush=True)
     return best_overall
 
 

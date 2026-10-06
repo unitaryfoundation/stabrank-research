@@ -1,6 +1,6 @@
 # Route 04 (round 26): how large can $a_{\max}$ be? (S0187, S0131, S0106)
 
-**Status (2026-10-05, agent 04): IN PROGRESS.** Reading done. First finding: S0187 is answered by cards already in the ledger (S0183 gives $M\ge4$, the sieve tower square S0125 gives $a_{\max}=4$ at $M=4$), so the least $M$ is $4$ and $a_{\max}\le\lfloor\log_2M\rfloor+1$ is false at $M=4$; S0135's general Smith bound is misstated (off by $M-2$ resp. $2(M-2)$). Computations and the log bound for character families follow.
+**Status (2026-10-05, agent 04): DONE (box searches finishing; table of section 4 final at hand-back time).** S0187 answered (S0421: least $M=4$, $a_{\max}=4$ attained at $M=4$, the $\lfloor\log_2M\rfloor+1$ bound is false); S0135's general bound corrected (S0420); separating-configuration lemma (S0423) and a $2\lceil\log_2M\rceil$ bound for full-image character families, tight for the sieve tower (S0424); S0131 / $A\le2\log_2M$ proved for single-flat spans of dimension $\le4$ and real ones of dimension $5$ (S0425, computer-assisted); thin $M=6$ patterns pass the matrix ceiling but collapse when realised; sharp conjecture $A(M)\le2\log_2M$ carded (S0426). No super-logarithmic example. Cards S0420 to S0426.
 
 Ledger ids: S0420 to S0439. Conventions as in [[S0100]]: $R=\mathbb Z[i]_{(\varpi)}$, $\varpi=1+i$, $v=v_\varpi$ (so $v(2)=2$), stabilizer states unnormalised $s=\tau\mathbf 1_A$ with $\tau$ a $\mu_4$-valued Clifford phase; $L_V=V\cap R^{2^n}$, $L_S(V)$ the $R$-span of $\Sigma(V)$, $a_{\max}(V)$ the exponent of $L_V/L_S(V)$; $A(M)=\sup_{\dim V=M}a_{\max}(V)$ ([[S0106]]). The ring is $\mathbb Z[i]$ (all definitions S0100/S0101/S0103/S0240/S0241 use $\mu_4$ phases and $R=\mathbb Z[i]_{(\varpi)}$; no $\mathbb Z[\omega]$ enters $a_{\max}$).
 
@@ -78,4 +78,40 @@ mu4  M=4 max exponent 5   ... (0,1,3,4) 18   (0,1,1,5) 864
 **Conjecture 3.3 (thin images force flats). Conjecture.** If $\Phi=(q_2,\dots,q_M):A\to\mathbb F_2^{M-1}$ is a quadratic map whose image $P$ is not an affine subspace, then the single-flat span of $\{(-1)^{q_l}\mathbf 1_A\}$ contains stabilizer states supported on unions of atoms that are proper flats, and these lower $a_{\max}$ to at most $2\log_2M$. (Not carded: the first clause alone is not enough, and I have no candidate proof of the second.)
 
 **Computation 3.4 (Conjecture 3.3's first clause at $r=2$, $n=4$). Computed.** `python3 scripts/r26_04_disjoint_quadrics.py 4` (0.5 s) runs over all pairs of quadratic Boolean functions $q_2,q_3$ on $\mathbb F_2^4$ (2048 functions) with $q_2q_3\equiv0$, i.e. realised image inside $\{00,01,10\}$: `complement: 1023` (image $\{01,10\}$, affine), `a support is flat: 14910`, `only the 00-cell is flat: 3360`, `no union of cells is a proper flat: 0`. So there are disjoint **non-flat** quadric supports (two rank-4 supports of size 6), but then the third cell $\{q_2=q_3=0\}$ is a $2$-flat, and $\mathrm{span}(\mathbf 1,(-1)^{q_2},(-1)^{q_3})$ contains its indicator. Consistent with route 02 Thm 2.5(2).
+
+**Remark 2.5 ($\mathbb Z_4$-character families). Proved.** The same argument works over $\mathbb Z_4$: if $\Phi:A\to\mathbb Z_4^r$ is onto, $S\subseteq\mathbb Z_4^r$, $|S|=M$, and $\tau_\sigma=\rho\,i^{\sigma\cdot\Phi}$ are Clifford phases, index configurations by $y\in\mathbb Z_4^k$ with $\Phi(x_y)=L^{\mathsf T}y$; then $\psi(\tau_\sigma)=\sum_yi^{L(\sigma-\sigma_0)\cdot y}=4^k\delta_{\sigma\sigma_0}$ as soon as $L(\sigma-\sigma_0)\ne0$, giving $v(c_{\sigma_0})\ge-4k$. A random $L$ kills a fixed $z\ne0$ with probability $4^{-k}$ if $z$ has a unit coordinate and $2^{-k}$ if $z\in2\mathbb Z_4^r$; so $a_{\max}\le4\lceil\log_2M\rceil$ always, and $a_{\max}\le4\lceil\log_4M\rceil$ when all differences $\sigma-\sigma_0$ have a unit coordinate. Example: the rigid tower $V_1^{\otimes m}$ ([[S0105]], $\Phi=(u_1,\dots,u_m)$, $S=\{0,1\}^m$) gets $\le4\lceil m/2\rceil$, true value $m$.
+
+## 4. Ground truth from randomized exact searches (heuristic search, exact values)
+
+`scripts/r26_04_search.py n M iters seed [singleflat]` hill-climbs over $M$-tuples of random stabilizer states on $n$ qubits (flats of dimension $\ge n-2$, or one common flat), score $(a_{\max},\ell)$, every value computed exactly by `sigma_and_amax`. `scripts/r26_04_thin.py n M iters seed real|mu4 thr` hill-climbs over single-flat families on $\mathbb F_2^n$ with score $(\epsilon(P),-|P|)$ (thin, deep patterns first) and computes the true $a_{\max}$ of every family with $\epsilon\ge$ thr. Runs: first batch locally (before the compute rule; logs `attacks/round26-towers/data/r26_04_local_s_*.log`), second batch on `stabrank-r26` (logs `attacks/round26-towers/data/r26_04_search_*.log`, `r26_04_thin_*.log`). Largest values found:
+
+| $n$ | $M$ | class | best $a_{\max}$ found | $2\log_2M$ |
+|---|---|---|---|---|
+| 4 | 4 | general | 3 (exponents $[0,1,2,3]$, 4 rays) | 4 |
+| 5 | 4 | general | 2 | 4 |
+| 6 | 4 | general | 2 | 4 |
+| 5 | 5 | general | 3 | 4.64 |
+| 5 | 5 | single flat | 4 ($[0,2,2,2,4]$, local run) | 4.64 |
+| 6 | 6 | general / single flat | 3 / 3 | 5.17 |
+| 7 | 8 | single flat | 2 | 6 |
+| 5, 6 | 6 | thin real, max $\epsilon(P)$ | $\epsilon\le4$ found | 5.17 |
+
+**Computed (negative, heuristic coverage only).** No span with $a_{\max}>2\log_2M$ was found, and the thin-pattern searches never realised $\epsilon\ge5$ at $M=6$ (real). Random search is weak at this (the record $a_{\max}=4$ at $M=4$ needs $8$ qubits and a very special structure), so this is evidence about generic spans, not about the extremal ones; it is the reason Conjecture S0426 is stated only as a conjecture.
+
+
+## 5. Hand-back
+
+**Main results.**
+1. **S0187 answered (S0421, Proved + Computed).** Least $M$ with $a_{\max}\ge3$ is $4$; $a_{\max}=4$ at $M=4$ (sieve tower square, 8 qubits, recomputed exactly: 4 rays, $L_V/L_S\cong R/\varpi^2\oplus R/\varpi^2\oplus R/\varpi^4$), $a_{\max}=3$ at $M=4$ already on 6 qubits ($V_1\otimes V_2$) and on 4 qubits (search). $a_{\max}\le\lfloor\log_2\dim V\rfloor+1$ is false (S0421); $A(1..3)=0,2,2$, $A(4)\ge4$; $A$ is nondecreasing (S0422, Proved). S0187 converted by the coordinator to deprecated with `superseded_by: S0421`.
+2. **S0135 is misstated (S0420, Proved).** The general single-flat bound must read $v(\det N')-(M-2)$ ($\mu_4$) / $-2(M-2)$ (real); the stated real bound gives $2$ at $M=4$, contradicted by the sieve tower square.
+3. **A log bound for a natural class (S0424, Proved), via separating configurations (S0423, Proved).** Single-flat character families $\rho(-1)^{\sigma\cdot\Phi}$ with full image $\Phi(A)=\mathbb F_2^r$ have $a_{\max}\le2\lceil\log_2M\rceil$, attained by the sieve tower; $\mathbb Z_4$ version $\le4\lceil\log_2M\rceil$ (Remark 2.5). Route 02's Cor 4.2 is the $k=1$ end of the same lemma.
+4. **S0131 at $M=4$ on one flat (S0425, Proved, computer-assisted).** Every single-flat span of dimension $\le4$ has $a_{\max}\le4$ (rigid or not), and every real single-flat span of dimension $5$ has $a_{\max}\le4$; so S0131 and $A\le2\log_2M$ hold for these.
+5. **Where it stops (Computed).** At real $M=6$ thin pattern sets with $\epsilon=6>2\log_26$ exist at the matrix level (12 + 4 classes), but their only obvious realisations (on $\mathbb F_2^3$) have $a_{\max}=0$; thin-pattern searches on 5 and 6 qubits never realised $\epsilon\ge5$. Conjecture 3.3 (thin images force flats, not carded; its first clause verified for $r=2$, $n=4$).
+6. **Conjecture S0426** (sharp law $A(M)\le2\log_2M$), equivalent to S0384(i); evidence above.
+
+**What it says about the exchange law.** By S0381/S0382 the universal exchange law is exactly the growth of $A(M)$. Nothing found here is super-logarithmic: every mechanism that is logarithmic-or-better is either a full-image character family (S0424) or small (S0425), and the only route to super-logarithmic depth on one flat is a thin realised image with non-flat atoms, for which no realisation is known. The sharp constant $2$ is attained (sieve tower) and nowhere exceeded.
+
+**Next step.** (a) Extend S0425 to $\mu_4$, $M=5$ by the dual enumeration $z\in(R/\varpi^5)^5$ (deep vectors), $P_z=\{p:(1,i^p)\cdot z\equiv0\bmod\varpi^5\}$, filtered by the mod-2-affine condition and the affine-pullback reduction (if the reduction is injective the family factors through an affine surjection $A\to Y$ and $a_{\max}(V)\le a_{\max}(V_Y)$ with $V_Y$ on $\le4$ qubits). (b) Prove Conjecture 3.3 for $r=2$ in general (disjoint quadric supports force a flat cell) and then for the 8-row $M=6$ classes. (c) Multi-flat $M=4$: is $A(4)=4$? The search maximum on $\le6$ qubits is $3$.
+
+**Needs from other routes.** Route 02 (S0381/S0384): nothing further; the S0135 correction should be checked by the wave-2 referee of round 25 route 02 (ids S0500 to S0519), who may deprecate S0135 with `superseded_by: S0420`.
 

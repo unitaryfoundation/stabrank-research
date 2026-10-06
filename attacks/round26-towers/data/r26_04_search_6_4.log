@@ -1,0 +1,4 @@
+it 1: a_max=1 ell=2 |Sigma|=4 exps=[0, 0, 1, 1] exps_B=[0, 0, 1, 1]
+it 9: a_max=2 ell=3 |Sigma|=4 exps=[0, 0, 1, 2] exps_B=[0, 0, 1, 2]
+it 14: a_max=2 ell=4 |Sigma|=4 exps=[0, 1, 1, 2] exps_B=[0, 1, 1, 2]
+it 607: a_max=2 ell=5 |Sigma|=4 exps=[0, 1, 2, 2] exps_B=[0, 1, 2, 2]

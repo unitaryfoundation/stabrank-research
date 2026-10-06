@@ -3,7 +3,7 @@ id: S0209
 aliases: [S0209]
 kind: question
 title: do rank-attaining decompositions always have a Pauli-invariant sub-web containing a deepest piece?
-status: refuted
+status: deprecated
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -11,7 +11,7 @@ uses: [S0001, S0041, S0200, S0203]
 related: [S0057, S0056, S0205, S0207, S0400, S0402, S0405]
 proofs: [attacks/round26-towers/03-invariant-subwebs.md]
 referees: []
-superseded_by:
+superseded_by: S0402
 tags: [exact, exchange, open, 2-adic]
 statement_sha: 257b44d225bfad04
 ---
@@ -35,3 +35,4 @@ Answered 2026-10-05 (round 26 route 03, `attacks/round26-towers/03-invariant-sub
 - 2026-10-02 created in round 25 by agent 06.
 - 2026-10-05 claimed by round 26 route 03 (`attacks/round26-towers/00-brief.md`).
 - 2026-10-05 answered by S0402 (first clause refuted) and S0405 (second clause, whole-web form), round 26 route 03; status set to refuted.
+- 2026-10-06 coordinator review (round 26 close): status changed from `refuted` to `deprecated`, `superseded_by: S0402`, following the round-26 brief's convention for answered questions (as for S0187 -> S0421).

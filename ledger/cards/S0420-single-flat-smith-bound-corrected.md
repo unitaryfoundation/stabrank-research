@@ -7,8 +7,8 @@ status: proved
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0100, S0101, S0135]
-related: [S0125, S0131, S0106, S0103]
+uses: [S0100, S0101]
+related: [S0125, S0131, S0106, S0103, S0135]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
 referees: []
 superseded_by:
@@ -30,6 +30,9 @@ Correction of the general inequality in [[S0135]] (round 25 route 02 Prop 4.6), 
 
 `attacks/round26-towers/04-exchange-depth-growth.md` Remark 1.3; the counterexample to the old bound is $V_2^{\otimes2}$ ([[S0125]]), checked exactly by `scripts/r26_04_s0187.py` (single flat $\mathrm{odd}\times\mathrm{odd}$, four real phases, $L_V/L_S\cong R/\varpi^2\oplus R/\varpi^2\oplus R/\varpi^4$).
 
+Review note 2026-10-06: [[S0135]] is deprecated (its displayed bound is wrong) and moved to `related`; only its first clause, the Smith reformulation $L_V/L_B\cong\mathrm{tors}(R^{\mathcal A}/NR^M)$ with $a_{\max}$ the largest elementary-divisor exponent for lattice-rigid $B$, is used, and it is re-derived in `attacks/round26-towers/04-exchange-depth-growth.md` §1.
+
 ## History
 
 - 2026-10-05 created in round 26 by agent 04 (route 04). The coordinator / route 02 referee should decide whether [[S0135]] is to be deprecated with `superseded_by: S0420`.
+- 2026-10-06 coordinator review (round 26 close): S0135 moved from uses to related to avoid tainting by a deprecated card; the used clause is re-derived in the route file.

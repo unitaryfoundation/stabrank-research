@@ -28,6 +28,9 @@ Answers both clauses of [[S0187]]. $M\ge4$ is [[S0183]]; the sieve tower ([[S012
 
 `attacks/round26-towers/04-exchange-depth-growth.md` Theorem 1.1, Computation 1.2; `scripts/r26_04_s0187.py` (library `scripts/r26_04_amax.py`): $V_2^{\otimes2}$ has exactly $4$ stabilizer rays and $L_V/L_S\cong R/\varpi^2\oplus R/\varpi^2\oplus R/\varpi^4$; $V_1\otimes V_2$: $4$ rays, exponents $[0,1,2,3]$.
 
+Review note 2026-10-06: the value $a_{\max}=4$ at $M=4$ is machine-verified (`scripts/r26_04_s0187.py`, 8 qubits). The lower clause "least $M$ is 4" rests on [[S0183]] and the general-$m$ clause on [[S0123]], [[S0124]], all `proved` but unrefereed (round 25 wave 2).
+
 ## History
 
 - 2026-10-05 created in round 26 by agent 04 (route 04).
+- 2026-10-06 coordinator review (round 26 close): evidence note on unrefereed dependencies added.

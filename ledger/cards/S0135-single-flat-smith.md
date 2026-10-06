@@ -3,7 +3,7 @@ id: S0135
 aliases: [S0135]
 kind: proposition
 title: single-flat families: a_max is the Smith exponent of the realised phase matrix, at most M log2 M - (M-1)
-status: proved
+status: deprecated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -11,7 +11,7 @@ uses: [S0001, S0100, S0101, S0120, S0128]
 related: [S0127, S0131, S0130]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
 referees: []
-superseded_by:
+superseded_by: S0420
 tags: [exact, 2-adic, single-flat, smith]
 statement_sha: f82e2db85b9d6579
 ---
@@ -28,6 +28,9 @@ Reduces single-flat depth to a question about $\pm1$ / $\mu_4$ matrices whose ro
 
 `attacks/round25-exchange/02-rigid-spans.md` Prop 4.6.
 
+Correction 2026-10-05 (round 26 route 04, [[S0420]]): the displayed general bounds are wrong by $M-2$ ($\mu_4$) and $2(M-2)$ (real): since $d_M$ is itself one of the $M-1$ non-unit elementary divisors, $v(d_M)\le v(\det N')-(M-2)$, resp. $-2(M-2)$. The stated real bound gives $2$ at $M=4$, contradicted by the sieve tower square ($a_{\max}=4$, [[S0421]]). The Smith reformulation and the $M=3$ values survive and are restated in [[S0420]].
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-06 coordinator review (round 26 close): deprecated, superseded by S0420 (general bound off by M-2 / 2(M-2)).

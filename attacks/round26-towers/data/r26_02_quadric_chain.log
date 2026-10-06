@@ -1,0 +1,7 @@
+max multiplicity 3 | target integral: True | target values: [('-1', '0'), ('0', '0')]
+rank 7 of 7 | pivot points [0, 1, 3, 4, 5, 64, 74]
+stabilizer rays in V: 14
+elementary divisors of E (L_V/L_B): [0, 0, 0, 0, 0, 0, 4]
+SNF valuations of L_S basis (negative = L_S bigger than L_B): [-2, 0, 0, 0, 0, 0, 0]
+presented depth: 4 | e_min(V,t) = 2
+a_max(V) = 2
