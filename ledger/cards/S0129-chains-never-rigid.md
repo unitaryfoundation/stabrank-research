@@ -3,7 +3,7 @@ id: S0129
 aliases: [S0129]
 kind: proposition
 title: halving-chain webs are coherent with atom count = piece count, hence never rigid, even when every pair is rigid
-status: proved
+status: deprecated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -11,7 +11,7 @@ uses: [S0001, S0041, S0055, S0100, S0120, S0121, S0122, S0128]
 related: [S0107, S0131, S0208]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
 referees: []
-superseded_by:
+superseded_by: S0501
 tags: [exact, 2-adic, rigid, deep-chain, barrier]
 statement_sha: 739f9f494bf23871
 ---
@@ -28,6 +28,9 @@ Kills the brief's candidate "modified deep chain with the extra rays removed": t
 
 `attacks/round25-exchange/02-rigid-spans.md` Prop 4.5, Prop 4.7(1).
 
+Counterexample to the last clause (round 28 route 04): for depth $2L$ with integral target, $P_L=Q_L$ as sets (a private point of the unit piece $P_L$ forces depth $0$), and the ratio $\bar\tau_{P_L}\tau_{Q_L}$ is constant on $X_L$ and on $Q_L\setminus X_L$ with distinct values, so $\tau_{P_L}\mathbf 1_{X_L}\in\mathrm{span}(P_L,Q_L)$: the top pair is never rigid (three rays for the codimension-2 phase, six for S0055's). Verified at $L=1$ on 4 qubits by `scripts/r28_04_chain_atoms.py` (top pair 3 rays, the other two pairs 2 rays). Clauses (i)-(iii) are correct given the chain's cover structure and are restated in S0501.
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Wrong in the last clause ("every pair can be made rigid"), round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`); also depended on the deprecated S0128. Deprecated, superseded by S0501.

@@ -3,14 +3,14 @@ id: S0162
 aliases: [S0162]
 kind: lemma
 title: the top valuation class of a minimal-depth solution is an extra F2-dependence generating the target's tower
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0053, S0054, S0160, S0161]
 related: [S0055]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: []
+referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by:
 tags: [exact, 2-adic, F2-dependence]
 statement_sha: 068725f092b39525
@@ -31,3 +31,4 @@ Cor 10.6(1) of route 10 in tower language: the forced $\mathbb F_2$-dependence o
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 refereed Correct, round 28 route 05.

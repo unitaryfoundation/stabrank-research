@@ -37,3 +37,4 @@ Referee fixes (08, §9), none changing the title claim:
 
 - 2026-10-02 created and proved in round 25 by agent 01.
 - 2026-10-02 refereed by agent 08 (`attacks/round25-exchange/08-referee-01.md` §9): Correct after fixes F1--F3 recorded in Evidence (a missing trivial case, a complement typo in a parenthetical clause, a skipped $\mu_4$ step). Status set to refereed.
+- 2026-10-07 note from the round 28 referee of round 25 route 04 (`attacks/round28-amax/05-referee-r25-04.md`): the gloss in (iii) "a level set $\{q=c\}$ is a flat iff $q+c$ is a product of two affine functions" is off by one; the correct condition is that $q+c+1$ is such a product (counterexample $q=x_1x_2$). The conclusions of (iii) are symmetric in $c$ and unaffected; S0167 had the same gloss and was deprecated in favour of S0481. Statement unchanged.

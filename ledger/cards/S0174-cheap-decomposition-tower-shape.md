@@ -28,6 +28,9 @@ What Cor 10.6 ([[S0053]]) and the pointwise closure ([[S0054]]) say about the sh
 
 `attacks/round25-exchange/04-F2-dependence.md` Cor 4.2 and the reading after it.
 
+Referee (round 28 route 05, `attacks/round28-amax/05-referee-r25-04.md` Section 12): **Gap.** The clause "each between a non-stabilizer carry and fresh high pieces, each carry rank-attaining in its class" is asserted for the classes of a minimal-depth solution of the off-$U$ system, but rank-attainment ([[S0165]](2)) and the non-stabilizer property ([[S0169]]) are proved for the sub-sums of the actual decomposition; the two coincide only when the actual restricted coefficients $\varpi^{e_H}b_H$ are themselves a minimal-depth solution, which can fail when $\ker E\ne0$ (two high pieces agreeing off $U$ with equal deepest coefficients make the actual top class non-extra). Also the dichotomy is vacuous: its first alternative holds trivially at the last nonempty level ($a_{\max}(E_{W_{e^*-1}})\ge e^*>\beta\ge\beta/\kappa$); the informative inequality is $\kappa(1+\max\text{run})\ge e^*>\beta$. The first and last clauses are correct. Repaired full-cube form with lattice-maximal basis: [[S0480]].
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 referee verdict Gap (round 28 route 05): rank-attainment of carries is claimed for the minimal-depth off-$U$ solution but proved only for the actual decomposition; status left as declared; corrected form S0480.

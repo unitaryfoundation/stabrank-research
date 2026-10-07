@@ -3,14 +3,14 @@ id: S0133
 aliases: [S0133]
 kind: theorem
 title: a Pauli leaving a sub-web of a rigid span invariant fixes every piece up to sign; projections see rigid spans only through sub-sum minimality
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0120, S0122, S0136, S0201, S0203]
 related: [S0209, S0205, S0125]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: []
+referees: [attacks/round28-amax/04-referee-r25-02.md]
 superseded_by:
 tags: [exact, rigid, projection, minimality]
 statement_sha: 1a614f0a801e69ea
@@ -31,3 +31,4 @@ $P$ is a Clifford unitary preserving $V_W$, hence permuting its rays $\Sigma(V_W
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`).

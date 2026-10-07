@@ -1,0 +1,27 @@
+   job done (24s), running max a_max None
+   job done (53s), running max a_max 0
+   job done (76s), running max a_max 0
+   job done (102s), running max a_max 0
+   job done (127s), running max a_max 0
+   job done (153s), running max a_max 0
+   job done (453s), running max a_max 2
+   job done (4277s), running max a_max 2
+   job done (4451s), running max a_max 2
+   job done (4476s), running max a_max 2
+   job done (4529s), running max a_max 2
+   job done (4584s), running max a_max 2
+   job done (4834s), running max a_max 2
+   job done (4838s), running max a_max 2
+   job done (4859s), running max a_max 2
+   job done (4863s), running max a_max 2
+   job done (4883s), running max a_max 2
+   job done (5209s), running max a_max 2
+   job done (5577s), running max a_max 2
+   job done (8378s), running max a_max 2
+   class J a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=27 : 11712
+   class J a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=111 : 20544
+   class J a_max=2 exps=[0, 0, 0, 0, 0, 2] |Sigma|=94 : 53136
+   class K a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=27 : 11712
+   class K a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=111 : 20544
+   class K a_max=2 exps=[0, 0, 0, 0, 0, 2] |Sigma|=94 : 53136
+n=5 done 8378s; max a_max 2

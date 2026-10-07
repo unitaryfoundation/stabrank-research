@@ -24,6 +24,8 @@ For an exact decomposition $t=\sum_{l\le M}b_ls_l$ ($b_l\in\mathbb Q(i)$, $s_l$ 
 
 The valuation filtration of a decomposition. Each $c_j$ is integral and $w_{W_j}=\sum_{W_j}b_ls_l=\varpi^{j+1-e}c_j$, so the sub-sums of the deepest classes are the carries up to scale; minimality (sub-sum form) is a statement about the ranks of the carries ([[S0165]]). A level $j$ with $J_j=\emptyset$ is called free ($c_j=c_{j-1}/\varpi$).
 
+Referee note (round 28 route 05): the carries are integral iff $t$ is integral ($c_{e-1}=t-\sum_{v(b_l)\ge0}b_ls_l$, then downward induction on $c_{j-1}=\varpi c_j-\sum_{J_j}g'_ls_l$). The shadow statements of [[S0165]], [[S0173]], [[S0175]], [[S0176]] presuppose integral $t$, as in the setting of [[S0041]] ($t=\mathbf 1_{\Lambda_k}$).
+
 ## Evidence
 
 `attacks/round25-exchange/04-F2-dependence.md` Def 3.0.
@@ -31,3 +33,4 @@ The valuation filtration of a decomposition. Each $c_j$ is integral and $w_{W_j}
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 integrality remark added by the referee of round 28 route 05 (definition unchanged).

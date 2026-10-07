@@ -3,14 +3,14 @@ id: S0173
 aliases: [S0173]
 kind: proposition
 title: two mechanisms of depth: free runs are bounded by the lattice gap of the class (first order), nesting adds extra dependences
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0053, S0160, S0161, S0164, S0165]
 related: [S0103, S0107]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: []
+referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by:
 tags: [exact, 2-adic, Smith, barrier]
 statement_sha: cca81d2c9af47efb
@@ -24,6 +24,8 @@ For a minimal-depth solution of the off-$U$ system with classes $J_j$, $W_j$ and
 
 Every bound of the form $\sum a_i\le v(\det)\le\sum\log_2\mu$ is linear in the number of pieces and holds for all independent families, so Smith patterns cannot distinguish cheap from expensive decompositions (the linear horizon of the user's unrefereed `stabrank_research/paper/twoadic-note.tex`: every $\pm1$ $N\times N$ matrix has $v_2(\det)\ge N-1$). The only superlinear input is the closure cost of $U$ ([[S0054]]). The deep chain is pure nesting (classes of size 2, free runs of length 1); the quadric Hadamard towers are pure free runs.
 
+Referee note (round 28 route 05): $a_{\max}(E_W)$ denotes the largest elementary divisor exponent of the off-$U$ column sub-matrix $E_W$ (Smith form over $R$); it coincides with [[S0103]]'s $a_{\max}$ of the span when $W$ is a lattice-maximal basis on the full cube. The free-run bound uses that $J_0$ is extra ([[S0162]]), which is where minimality of the depth enters. (2) is [[S0162]] applied to the augmented system $[c_{j-1}\,|\,E]$ with target $t_X$, whose minimal depth is $e^*-j$.
+
 ## Evidence
 
 `attacks/round25-exchange/04-F2-dependence.md` Prop 4.1.
@@ -31,3 +33,4 @@ Every bound of the form $\sum a_i\le v(\det)\le\sum\log_2\mu$ is linear in the n
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 refereed Correct (after fixes: the symbol $a_{\max}(E_W)$ defined above), round 28 route 05.

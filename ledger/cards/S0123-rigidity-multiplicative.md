@@ -3,14 +3,14 @@ id: S0123
 aliases: [S0123]
 kind: theorem
 title: rigidity is multiplicative; stabilizer states of a rigid tensor product are product states
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0120, S0122, S0136]
 related: [S0105, S0124]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: []
+referees: [attacks/round28-amax/04-referee-r25-02.md]
 superseded_by:
 tags: [exact, rigid, tensor]
 statement_sha: 65264da57f018c86
@@ -31,3 +31,4 @@ A stabilizer state $w\in V\otimes V'$ has, across the cut, Schmidt vectors that 
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`: full re-derivation of the Schmidt argument; four-qubit enumeration `scripts/r28_04_product_rays.py` confirms ray counts of products).

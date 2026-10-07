@@ -32,3 +32,5 @@ If $A_{01}(M) < A(M)$, the 0/1 constraint is a genuine lever for S0112. If $A_{0
 
 - 2026-10-05 created in round 26 by agent 02.
 - 2026-10-06 coordinator review (round 26 close): proofs pointer removed from a question card; related and tags filled in.
+- 2026-10-06 claimed by round 28 route 03 (attacks/round28-amax/00-brief.md)
+- 2026-10-07 round 28 closed: definition card S0585 for $A_{01}(M)$; $A_{01}(M)=A(M)$ for $M\le3$ (S0584, S0589); first possible gap at $M=4$, decided by S0588; the first question implies S0112 (reduction S0587). Both questions open, back to `stated`.

@@ -31,3 +31,5 @@ The sharp form of [[S0132]] and the right replacement for the refuted second cla
 ## History
 
 - 2026-10-05 created in round 26 by agent 04 (route 04).
+- 2026-10-06 claimed by round 28 route 01 (attacks/round28-amax/00-brief.md)
+- 2026-10-07 round 28 closed without a refutation: no exact value above $2\log_2M$ found at $M=5,6$ on $\le5$ qubits (S0546 beam search, S0545 thin patterns, S0542 sieve square plus one state; sign chains S0560/S0561 give $A(6)\ge4$, $A(12)\ge6$). Mechanisms closed: products/sums (S0543, S0104), adjunction outside the atom algebra (S0541). Open route recorded in `attacks/round28-amax/01-adversary.md` Hand-back and REPORT.md. Back to `stated`.

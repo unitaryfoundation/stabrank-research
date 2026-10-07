@@ -3,14 +3,14 @@ id: S0165
 aliases: [S0165]
 kind: proposition
 title: carry recursion; minimality is exactly that every carry is rank-attaining in its class
-status: proved
+status: refereed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0164, S0203]
 related: [S0057, S0107]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: []
+referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by:
 tags: [exact, 2-adic, minimality, exchange]
 statement_sha: 16b28299cca51c4f
@@ -24,6 +24,8 @@ With the notation of [[S0164]]: (1) $\varpi c_j=c_{j-1}+\sum_{h\in J_j}g'_hs_h$ 
 
 Minimality in sub-sum form ([[S0203]], route 06) applied to the valuation filtration. It converts the exchange question [[S0057]] into a statement about carries: a deep sub-web is replaceable iff some carry has rank below its class size. The deep chain's carries are flat indicators (rank 1) and it fails at every level; the mod-4 sieve pair's carry is $2\mathbf 1_{\{|x|\equiv1(4)\}}$ (rank 2) and it survives ([[S0168]]).
 
+Referee note (round 28 route 05): part (1) needs the target $t$ **integral** (the setting of [[S0041]], $t=\mathbf 1_{\Lambda_k}$); for non-integral $t$ the carries are not integral and $J_0$ need not be a dependence ($t=\frac12(s_1+s_2)$ with $A_1\ne A_2$). Part (2) holds for any $t$. "$\rho_2(\bar c_{j-1})$" is the shadow rank of [[S0060]] (least number of flat indicators).
+
 ## Evidence
 
 `attacks/round25-exchange/04-F2-dependence.md` Prop 3.1.
@@ -31,3 +33,4 @@ Minimality in sub-sum form ([[S0203]], route 06) applied to the valuation filtra
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 refereed Correct (after fixes: integrality of $t$ made explicit above), round 28 route 05.

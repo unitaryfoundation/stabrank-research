@@ -3,14 +3,14 @@ id: S0175
 aliases: [S0175]
 kind: proposition
 title: shadow identity: the layer mod varpi is the depth-0 flats plus the top carry; cheap decompositions have a top carry of shadow rank Omega((n/log n)^5)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0060, S0164, S0165]
 related: [S0053, S0061]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: []
+referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by:
 tags: [exact, 2-adic, F2-shadow, Dicke]
 statement_sha: 06c5a76ebc5d785b
@@ -31,3 +31,4 @@ Prop 10.11(1) combined with the $\mathbb F_2$ shadow theorem [[S0060]]: at depth
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 refereed Correct, round 28 route 05.

@@ -3,14 +3,14 @@ id: S0130
 aliases: [S0130]
 kind: theorem
 title: three real quadratic phases on one flat: rigid iff pairwise rigid when all four joint level cells are nonempty
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0110, S0120, S0122, S0136]
 related: [S0127, S0135]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: []
+referees: [attacks/round28-amax/04-referee-r25-02.md]
 superseded_by:
 tags: [exact, rigid, rank-3, single-flat]
 statement_sha: a9ae51546f65fa3a
@@ -31,3 +31,4 @@ Complete rank-$3$ rigidity criterion for real phases on one flat. Proof: a full 
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`; exhaustive check of all 1953 triples on $\mathbb F_2^3$ in `scripts/r28_04_chain_atoms.py`, zero mismatches).

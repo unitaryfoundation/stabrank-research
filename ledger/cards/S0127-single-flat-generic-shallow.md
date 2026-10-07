@@ -3,14 +3,14 @@ id: S0127
 aliases: [S0127]
 kind: proposition
 title: single-flat families whose phases are not functions of each other have depth <= 2 (Kerdock clusters shallow)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0100, S0101, S0126]
 related: [S0107, S0120, S0131]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: []
+referees: [attacks/round28-amax/04-referee-r25-02.md]
 superseded_by:
 tags: [exact, 2-adic, depth, single-flat, kerdock]
 statement_sha: e782c557a293fb29
@@ -31,3 +31,4 @@ Direct consequence of the separation lemma [[S0126]]: a point pair in a common f
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`).

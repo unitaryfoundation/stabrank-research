@@ -3,14 +3,14 @@ id: S0125
 aliases: [S0125]
 kind: proposition
 title: sieve tower: rigid spans of dimension M with a_max = 2 log2 M and an integral vector of exchange depth 2 log2 M
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0100, S0110, S0120, S0122, S0123, S0124]
 related: [S0105, S0106, S0131]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: []
+referees: [attacks/round28-amax/04-referee-r25-02.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rigid, lower-bound]
 statement_sha: 6d358671a1767a50
@@ -31,3 +31,4 @@ $V_2$ is rigid with $a_{\max}=2$ by [[S0110]] and [[S0122]] ($e_2$ on the odd hy
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`: level sets of $e_2$ on the odd hyperplane are non-flats for $n_0\ge4$, S0110(iii) gives rigidity and $a_{\max}=2$, S0123/S0124 give the tower; $n_0=4$ values confirmed by `scripts/r28_04_product_rays.py`).

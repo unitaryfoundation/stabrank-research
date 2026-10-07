@@ -1,0 +1,8 @@
+4-qubit rays: 36720 time 0s
+|Stab(supp a4)| = 72 ray orbits 957 s1 reps 935
+3-dim spans containing u'(x)u': 2 up to symmetry, 2 after orbit expansion time 48s
+  |Sigma(V)| distribution: [(3, 2)]
+3-term decompositions of u'(x)u': 2 time 48s
+STAGE 1: 3-term decompositions of u'(x)u (5 qubits): 0 time 48s
+RESULT: chi(u'(x)u) = 4, hence chi(u(x)u) = 4 (S0378 restriction + product bound)
+[run_capped] done, peak RSS 0.20 GiB, exit 0

@@ -3,14 +3,14 @@ id: S0163
 aliases: [S0163]
 kind: proposition
 title: digits 0, 1, 2 of a unit lift of an F2-dependence: odd cover, affine sub-flats, pairwise intersections plus quadric level sets
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0053, S0160]
 related: [S0107]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: []
+referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by:
 tags: [exact, 2-adic, F2-dependence, Reed-Muller]
 statement_sha: 64a52960679f6bfa
@@ -32,3 +32,4 @@ Makes Prop 10.11 of route 10 explicit for one dependence and pushes it to digit 
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 refereed Correct, round 28 route 05 (digit identity re-derived and machine-checked, `scripts/r28_05_checks.py` check A, 4902 points, 0 violations).

@@ -1,0 +1,10 @@
+pattern sets with exponent >= 6: 921 (translation closure 4592) 5s
+5-subsets 7028847, with deep image 10416 (26s)
+   |P|=6 a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=78 : 6048 families
+   |P|=6 a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=111 : 336 families
+   |P|=6 a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=162 : 1512 families
+   |P|=8 a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=27 : 1344 families
+   |P|=8 a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=55 : 1008 families
+   |P|=8 a_max=0 exps=[0, 0, 0, 0, 0, 0] |Sigma|=111 : 168 families
+max a_max over all deep realisations: 0 185s
+[run_capped] done, peak RSS 0.05 GiB, exit 0

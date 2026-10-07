@@ -1,0 +1,66 @@
+rays 36720 |AGL(4,2)| 322560 time 3s
+S=[0, 1, 2, 4, 8] |S|=5 |Stab|=120 ray orbits=710 s1 reps meeting S=678 time 5s
+  M=3: spans found 37, time 36s
+  chi=3 e_min(t)=0 max_V e=2  (|Sigma|,a_max,e) found: [((3, 0, 0), 19), ((3, 2, 2), 12), ((4, 0, 0), 6)]
+   witness (4, 0, 0) exps [0, 0, 0] rays [0, 1, 5601, 36719]
+   witness (3, 0, 0) exps [0, 0, 0] rays [2304, 36313, 36705]
+   witness (3, 2, 2) exps [0, 0, 2] rays [2912, 2919, 36705]
+S=[0, 1, 2, 3, 4, 5, 8] |S|=7 |Stab|=48 ray orbits=1812 s1 reps meeting S=1754 time 36s
+  M=3: spans found 24, time 116s
+  chi=3 e_min(t)=0 max_V e=2  (|Sigma|,a_max,e) found: [((3, 0, 0), 14), ((3, 2, 2), 5), ((4, 0, 0), 5)]
+   witness (4, 0, 0) exps [0, 0, 0] rays [192, 193, 36032, 36713]
+   witness (3, 0, 0) exps [0, 0, 0] rays [2448, 36032, 36709]
+   witness (3, 2, 2) exps [0, 0, 2] rays [8608, 8615, 36713]
+S=[0, 1, 2, 4, 6, 8, 9] |S|=7 |Stab|=72 ray orbits=957 s1 reps meeting S=940 time 117s
+  M=3: spans found 39, time 159s
+  chi=3 e_min(t)=0 max_V e=2  (|Sigma|,a_max,e) found: [((3, 0, 0), 22), ((3, 2, 2), 16), ((5, 0, 0), 1)]
+   witness (3, 0, 0) exps [0, 0, 0] rays [32, 26209, 36704]
+   witness (5, 0, 0) exps [0, 0, 0] rays [2304, 2311, 30240, 30247, 36704]
+   witness (3, 2, 2) exps [0, 0, 2] rays [8608, 9580, 36704]
+S=[0, 1, 2, 3, 4, 6, 8, 9] |S|=8 |Stab|=32 ray orbits=2126 s1 reps meeting S=2084 time 160s
+  M=3: spans found 211, time 259s
+  chi=3 e_min(t)=0 max_V e=2  (|Sigma|,a_max,e) found: [((3, 0, 0), 85), ((3, 2, 2), 116), ((4, 0, 0), 6), ((4, 2, 2), 4)]
+   witness (3, 0, 0) exps [0, 0, 0] rays [32, 5536, 26209]
+   witness (4, 0, 0) exps [0, 0, 0] rays [192, 5545, 27746, 27753]
+   witness (3, 2, 2) exps [0, 0, 2] rays [256, 769, 8626]
+   witness (4, 2, 2) exps [0, 0, 2] rays [6912, 6955, 27746, 30625]
+S=[0, 1, 2, 3, 4, 5, 6, 8, 9] |S|=9 |Stab|=48 ray orbits=1812 s1 reps meeting S=1790 time 259s
+  M=3: spans found 18, time 340s
+  chi=3 e_min(t)=0 max_V e=2  (|Sigma|,a_max,e) found: [((3, 0, 0), 12), ((3, 2, 2), 4), ((4, 0, 0), 2)]
+   witness (3, 0, 0) exps [0, 0, 0] rays [192, 36032, 36710]
+   witness (3, 2, 2) exps [0, 0, 2] rays [8608, 8615, 36710]
+   witness (4, 0, 0) exps [0, 0, 0] rays [27744, 30594, 30597, 36710]
+S=[0, 1, 2, 4, 5, 6, 8, 9, 10] |S|=9 |Stab|=72 ray orbits=957 s1 reps meeting S=935 time 341s
+  M=3: spans found 2, time 383s
+  chi=3 e_min(t)=2 max_V e=2  (|Sigma|,a_max,e) found: [((3, 2, 2), 2)]
+   witness (3, 2, 2) exps [0, 0, 2] rays [8608, 8641, 36719]
+S=[0, 1, 2, 3, 4, 5, 6, 8, 9, 10] |S|=10 |Stab|=48 ray orbits=1634 s1 reps meeting S=1616 time 384s
+  M=3: spans found 76, time 457s
+  chi=3 e_min(t)=0 max_V e=2  (|Sigma|,a_max,e) found: [((3, 0, 0), 37), ((3, 2, 2), 36), ((4, 0, 0), 2), ((4, 2, 2), 1)]
+   witness (3, 0, 0) exps [0, 0, 0] rays [192, 2456, 36032]
+   witness (3, 2, 2) exps [0, 0, 2] rays [2432, 8609, 9630]
+   witness (4, 0, 0) exps [0, 0, 0] rays [2460, 6912, 6916, 36032]
+   witness (4, 2, 2) exps [0, 0, 2] rays [6916, 6920, 27744, 30624]
+S=[0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12] |S|=11 |Stab|=120 ray orbits=710 s1 reps meeting S=706 time 459s
+  M=3: spans found 1, time 490s
+  chi=3 e_min(t)=2 max_V e=2  (|Sigma|,a_max,e) found: [((3, 2, 2), 1)]
+   witness (3, 2, 2) exps [0, 0, 2] rays [8608, 9631, 36704]
+S=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] |S|=11 |Stab|=192 ray orbits=801 s1 reps meeting S=786 time 493s
+  M=3: spans found 6, time 528s
+  chi=3 e_min(t)=0 max_V e=0  (|Sigma|,a_max,e) found: [((3, 0, 0), 4), ((4, 0, 0), 2)]
+   witness (3, 0, 0) exps [0, 0, 0] rays [5556, 27744, 36712]
+   witness (4, 0, 0) exps [0, 0, 0] rays [8608, 8609, 36128, 36715]
+S=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12] |S|=12 |Stab|=192 ray orbits=682 s1 reps meeting S=678 time 530s
+  M=3: spans found 42, time 561s
+  chi=3 e_min(t)=0 max_V e=2  (|Sigma|,a_max,e) found: [((3, 0, 0), 21), ((3, 2, 2), 16), ((4, 0, 0), 4), ((7, 2, 2), 1)]
+   witness (3, 0, 0) exps [0, 0, 0] rays [768, 5568, 8465]
+   witness (3, 2, 2) exps [0, 0, 2] rays [1281, 1794, 8608]
+   witness (4, 0, 0) exps [0, 0, 0] rays [2400, 8469, 8608, 8616]
+   witness (7, 2, 2) exps [0, 0, 2] rays [8608, 8672, 9632, 9696, 27744, 28256]
+S=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] |S|=13 |Stab|=576 ray orbits=394 s1 reps meeting S=390 time 567s
+  M=3: spans found 7, time 585s
+  chi=3 e_min(t)=0 max_V e=0  (|Sigma|,a_max,e) found: [((3, 0, 0), 6), ((5, 0, 0), 1)]
+   witness (3, 0, 0) exps [0, 0, 0] rays [6912, 36032, 36716]
+   witness (5, 0, 0) exps [0, 0, 0] rays [8608, 8609, 36128, 36135, 36716]
+
+[run_capped] KILLED: RSS 4.47 GiB > cap 4.0 GiB

@@ -3,14 +3,14 @@ id: S0176
 aliases: [S0176]
 kind: proposition
 title: bounded-level carry shadows are polynomially cheap: quadric level sets have rho_2 <= r/2 + 2, so the shadow sees depth only at doubly exponential cost
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0060, S0163, S0164, S0165]
 related: [S0175, S0053]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: []
+referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by:
 tags: [exact, 2-adic, F2-shadow, barrier]
 statement_sha: de186cbfe1fa91f3
@@ -31,3 +31,4 @@ Combined with [[S0175]] ($\rho_2(\bar c_{e-1})\ge\rho_2(\mathbf 1_\Lambda)-M$) t
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 refereed Correct, round 28 route 05 (the digit-2 formula of S0163 holds at every even point, which is what (2) needs).

@@ -1,0 +1,18 @@
+rays: 1080
+AGL(3,2)-classes of subsets: 10
+S=[0] |S|=1 chi=1 (stabilizer state)
+S=[0, 1] |S|=2 chi=1 (stabilizer state)
+S=[0, 1, 2] |S|=3 chi=2 spans=4 e_min(t)=0 max_V e=0 a_max in [0] |Sigma| in [2, 3]
+   (|Sigma|,a_max,e): [((2, 0, 0), 3), ((3, 0, 0), 1)] time 1s
+S=[0, 1, 2, 3] |S|=4 chi=1 (stabilizer state)
+S=[0, 1, 2, 4] |S|=4 chi=2 spans=15 e_min(t)=0 max_V e=2 a_max in [0, 2] |Sigma| in [2]
+   (|Sigma|,a_max,e): [((2, 0, 0), 11), ((2, 2, 2), 4)] time 2s
+S=[0, 1, 2, 3, 4] |S|=5 chi=2 spans=1 e_min(t)=0 max_V e=0 a_max in [0] |Sigma| in [2]
+   (|Sigma|,a_max,e): [((2, 0, 0), 1)] time 3s
+S=[0, 1, 2, 3, 4, 5] |S|=6 chi=2 spans=4 e_min(t)=0 max_V e=0 a_max in [0] |Sigma| in [2, 3]
+   (|Sigma|,a_max,e): [((2, 0, 0), 3), ((3, 0, 0), 1)] time 4s
+S=[0, 1, 2, 3, 4, 5, 6] |S|=7 chi=2 spans=1 e_min(t)=0 max_V e=0 a_max in [0] |Sigma| in [2]
+   (|Sigma|,a_max,e): [((2, 0, 0), 1)] time 5s
+S=[0, 1, 2, 3, 4, 5, 6, 7] |S|=8 chi=1 (stabilizer state)
+done, time 5s
+[run_capped] done, peak RSS 0.04 GiB, exit 0

@@ -1,0 +1,18 @@
+rays: 2423520 time 8s
+generators: 34
+orbits: 3034 reps meeting supp t: 2922 time 287s
+  done 200 / 2922 time 629s
+  done 400 / 2922 time 936s
+  done 600 / 2922 time 1207s
+  done 800 / 2922 time 1484s
+  done 1000 / 2922 time 1740s
+  done 1200 / 2922 time 2012s
+  done 1400 / 2922 time 2281s
+  done 1600 / 2922 time 2581s
+  done 1800 / 2922 time 2837s
+  done 2000 / 2922 time 3101s
+  done 2200 / 2922 time 3348s
+  done 2400 / 2922 time 3608s
+  done 2600 / 2922 time 3869s
+  done 2800 / 2922 time 4115s
+RESULT: no witness: chi(t) >= 4 time 4270s

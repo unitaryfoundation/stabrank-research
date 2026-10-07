@@ -3,14 +3,14 @@ id: S0124
 aliases: [S0124]
 kind: theorem
 title: a_max and the stabilizer lattice are additive/multiplicative on products with a Pauli-pair-free factor
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0100, S0101, S0120, S0123]
 related: [S0104, S0105, S0106]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: []
+referees: [attacks/round28-amax/04-referee-r25-02.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, tensor]
 statement_sha: 071d775b21f74e25
@@ -31,3 +31,4 @@ Makes the sub-additivity of round 25 route 01 (Prop 2.2, [[S0104]]) an equality 
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`: re-derived product property, $L_{V\otimes V'}=L_V\otimes L_{V'}$ via saturation, Smith bases, depth formula; `scripts/r28_04_product_rays.py` confirms additivity on $V_1\otimes V_1$, $V_1\otimes W$, $W\otimes W$ and the failure mode $P\otimes P$ with 24 entangled rays).

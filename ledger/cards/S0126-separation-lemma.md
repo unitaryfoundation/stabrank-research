@@ -3,14 +3,14 @@ id: S0126
 aliases: [S0126]
 kind: theorem
 title: separation lemma: a piece that alone separates two points has valuation >= e-2 in any depth-e relation
-status: proved
+status: refereed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100]
 related: [S0107, S0057, S0127]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: []
+referees: [attacks/round28-amax/04-referee-r25-02.md]
 superseded_by:
 tags: [exact, 2-adic, depth, pointwise, exchange]
 statement_sha: 735189b13a77d802
@@ -31,3 +31,4 @@ A pointwise, basis-free necessary condition for depth, generalising "no private 
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`).

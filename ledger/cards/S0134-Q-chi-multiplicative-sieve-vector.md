@@ -28,7 +28,10 @@ If yes, the rigid sieve tower [[S0125]] is a rank-attaining decomposition of dep
 
 `attacks/round25-exchange/02-rigid-spans.md` Prop 5.1, Question 5.2.
 
+- 2026-10-06 round 28 route 03: the case $m=2$ is answered **yes** for every $n_0\ge4$: $\chi(t_2^{\otimes2})=4$ ([[S0581]], via $\chi(u'\otimes u)=4$, [[S0580]], slice lemma [[S0373]] plus the two rank-attaining spans of $u'\otimes u'$, [[S0583]]). So the sieve tower square is rank-attaining; its exchange-minimal depth over other optimal spans is $0$ for $n_0\le6$ and open for $n_0\ge7$ ([[S0588]]). The general $m$ and the sub-sum clause stay open. `attacks/round28-amax/03-target-relative.md` §3.
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 02.
 - 2026-10-05 claimed by round 26 route 01 (`attacks/round26-towers/00-brief.md`).
+- 2026-10-06 $m=2$ answered yes by S0581 (round 28 route 03); question kept open for $m\ge3$ and for the sub-sum clause.

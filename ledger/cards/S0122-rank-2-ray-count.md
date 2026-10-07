@@ -3,14 +3,14 @@ id: S0122
 aliases: [S0122]
 kind: theorem
 title: rays in the span of two stabilizer states: 6, 6, 3 or 2 by stabilizer distance
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0120, S0121, S0205]
 related: [S0110, S0105]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: []
+referees: [attacks/round28-amax/04-referee-r25-02.md]
 superseded_by:
 tags: [exact, rigid, overlap, rank-2]
 statement_sha: aba94adc8a104bf8
@@ -31,3 +31,4 @@ Complete classification of rank-$2$ spans by number of stabilizer rays. The non-
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
+- 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`: normal forms re-derived, the $d\ge3$ exclusion via $Q(e_1+e_2+e_3)$, orthogonal case via the three-point flat test; ray counts 6/6/3/2/2 re-enumerated in `scripts/r28_04_product_rays.py`).

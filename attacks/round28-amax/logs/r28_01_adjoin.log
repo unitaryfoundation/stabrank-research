@@ -1,0 +1,27 @@
+states inside odd: 1080, two-qubit states: 60 (1s)
+(a) V2xV2 + s1 x s2 (both inside odd): tested 3000 (24s)
+    a_max=4 exps=[0, 2, 2, 2, 4] |Sigma|=5 : 7
+    a_max=4 exps=[0, 1, 2, 2, 4] |Sigma|=5 : 693
+    a_max=4 exps=[0, 0, 2, 2, 4] |Sigma|=9 : 1
+    a_max=4 exps=[0, 0, 2, 2, 4] |Sigma|=6 : 12
+    a_max=4 exps=[0, 0, 2, 2, 4] |Sigma|=5 : 2286
+    a_max=4 exps=[0, 0, 0, 2, 4] |Sigma|=10 : 1
+(a') V2xV2 + i^lambda(-1)^q 1_{odd x odd}, lambda non-constant: tested 3000 (48s)
+    a_max=4 exps=[0, 1, 2, 2, 4] |Sigma|=5 : 2998
+    a_max=4 exps=[0, 0, 2, 2, 4] |Sigma|=6 : 2
+(b) V1xV2 + s1 x s2: tested 3000 (58s)
+    a_max=3 exps=[0, 1, 2, 2, 3] |Sigma|=5 : 38
+    a_max=3 exps=[0, 1, 1, 2, 3] |Sigma|=5 : 649
+    a_max=3 exps=[0, 0, 2, 2, 3] |Sigma|=6 : 5
+    a_max=3 exps=[0, 0, 2, 2, 3] |Sigma|=5 : 187
+    a_max=3 exps=[0, 0, 1, 2, 3] |Sigma|=9 : 9
+    a_max=3 exps=[0, 0, 1, 2, 3] |Sigma|=6 : 92
+(c) V2 x span(1,(-1)^y1,(-1)^y2) M=6 a_max=2 exps=[0, 0, 0, 2, 2, 2] |Sigma|=30 K=9
+(c) V2 x span(1,i^y1(-1)^y2,(-1)^y1) M=6 a_max=2 exps=[0, 0, 0, 2, 2, 2] |Sigma|=30 K=9
+(c) V2 x Q(i)^4 M=8 a_max=2 exps=[0, 0, 0, 0, 2, 2, 2, 2] |Sigma|=120 K=9
+(d) sieve cube minus (7,): M=7 K=9 |Sigma|=7 exps=[0, 2, 2, 2, 4, 4, 4] a_max=4
+(d) sieve cube minus (0,): M=7 K=9 |Sigma|=7 exps=[0, 2, 2, 2, 4, 4, 4] a_max=4
+(d) sieve cube minus (6, 7): M=6 K=9 |Sigma|=6 exps=[0, 2, 2, 2, 4, 4] a_max=4
+(d) sieve cube minus (5, 6, 7): M=5 K=9 |Sigma|=5 exps=[0, 2, 2, 2, 4] a_max=4
+done 61s
+[run_capped] done, peak RSS 0.15 GiB, exit 0

@@ -1,0 +1,19 @@
+flats: 307 (expect 307); rays: 36720 (expect 36720)
+rank-2 exclusion: 0 collision classes mod P, exact 2-spans containing a: 0
+chi(a) >= 3: True
+rays covering 0000: 25245
+3-dimensional stabilizer-spanned spaces containing a: 2
+  Sigma(V) = (0, 17119, 17681)
+      ...............0
+      0000000000000000
+      0002000200022220
+  Sigma(V) = (0, 17120, 17680)
+      ...............0
+      0000000000002222
+      0002000200020002
+  span 1: coefficients [-1. +0.j  0.5+0.j  0.5+0.j]
+  twist set sizes [64, 64, 64] (+ zero each)
+  positive controls pass: True; lifts to b = u' x delta_00: 0
+  span 2: coefficients [1. +0.j 0.5+0.j 0.5+0.j]
+  twist set sizes [64, 64, 64] (+ zero each)
+  positive controls pass: True; lifts to b = u' x delta_00: 0

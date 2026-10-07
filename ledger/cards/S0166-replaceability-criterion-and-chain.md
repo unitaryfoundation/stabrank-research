@@ -3,14 +3,14 @@ id: S0166
 aliases: [S0166]
 kind: proposition
 title: an extra dependence that is a valuation class is replaceable iff its carry has rank below the class size; the deep chain is replaceable at every level
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0055, S0160, S0164, S0165]
 related: [S0208, S0205]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: []
+referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, deep-chain]
 statement_sha: 34758f3e86c37913
@@ -31,3 +31,4 @@ The precise form in which an extra $\mathbb F_2$-dependence certifies replaceabi
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 refereed Correct, round 28 route 05 (chain carries recomputed from Prop 10.7's cover table).

@@ -3,14 +3,14 @@ id: S0169
 aliases: [S0169]
 kind: theorem
 title: in a lattice-maximal rank-attaining basis the depth is a nested chain of lattice gaps with rank-attaining non-stabilizer carries
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0101, S0103, S0164, S0165]
 related: [S0107, S0106]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: []
+referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, lattice]
 statement_sha: 7912a20093bf269f
@@ -31,3 +31,4 @@ Combines route 01's hereditary lattice-maximality with the carry recursion: afte
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
+- 2026-10-07 refereed Correct, round 28 route 05.
