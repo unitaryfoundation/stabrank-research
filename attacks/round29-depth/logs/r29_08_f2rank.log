@@ -1,0 +1,6 @@
+target layer [7, 3]: |support| = 35, point = None
+  r = 1: UNSAT  0.0s
+  r = 2: UNSAT  0.1s
+  r = 3: UNSAT  0.4s
+  r = 4: UNSAT  122.9s
+[run_capped] done, peak RSS 0.03 GiB, exit 0

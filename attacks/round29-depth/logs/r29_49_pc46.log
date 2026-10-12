@@ -1,0 +1,4 @@
+base ['x0', 'x1', 'y0', 'y1', 'y2', 'y3', 'y4', 'y5', 'x2'] decompositions 45
+level (4,6): decompositions 366 distinct 366 spans 366 | inputs lifting 45, hash false matches 0, 19 s
+CHAIN DONE
+[run_capped] done, peak RSS 0.04 GiB, exit 0

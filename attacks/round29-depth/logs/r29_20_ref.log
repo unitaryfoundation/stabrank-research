@@ -1,0 +1,13 @@
+L=3 signs=rand m=6 n=8 M=14 dimV=14 atoms K=15 |Sigma| (S0663) = 18
+cross-check r29_02_rays: |Sigma| = 18 a_max = 8
+0/1 vectors in V: 1495; depth -> max UB: {0: 8, 2: 7, 4: 8, 6: 8, 8: 8}; max UB = 8 (claimed 2L+2 = 8; S0921 bound 2L+2 for 0/1); max depth = 8 (a_max 2L+2 = 8)
+deep example: atoms [1, 2, 3, 4, 5, 7, 8, 11, 12], e_min(V,t) = 8, 8 terms (< M = 14), exact sum check True
+   -1 * stab on block G0 with cell values [1, 0, 0]
+   1 * stab on block G0 with cell values [1, 1, 1]
+   1 * stab on block T1_0 with cell values [1, 1]
+   1 * stab on block T1_1 with cell values [1, 0]
+   1 * stab on block T2_0 with cell values [1, 0]
+   1 * stab on block T2_1 with cell values [1, 0]
+   1 * stab on block T3_0 with cell values [1, 0]
+   1 * stab on block T3_1 with cell values [1, 0]
+[run_capped] done, peak RSS 0.04 GiB, exit 0

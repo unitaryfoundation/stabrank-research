@@ -3,7 +3,7 @@ id: S0388
 aliases: [S0388]
 kind: conjecture
 title: K <= 3 lattice lemma
-status: stated
+status: refuted
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
@@ -36,4 +36,5 @@ Round 28 route 02 (`attacks/round28-amax/02-bounds.md` Section 2): exact multipl
 - 2026-10-06 coordinator review (round 26 close): proofs pointer removed from a conjecture card; related and tags filled in.
 - 2026-10-06 claimed by round 28 route 02 (attacks/round28-amax/00-brief.md)
 - 2026-10-07 round 28 closed: the parenthetical $C=2$ is refuted and $C\ge6$ (S0560, S0561, sign chains S0562); the existence of some constant $C$ remains open (505 exact four- and five-level chains never exceeded $6$). Statement unchanged, back to `stated`.
+- 2026-10-10 **refuted** for every constant $C$ in round 29 route 03 (referee route 12): two-strand sign chains are independent multiplicity-$3$ families with $a_{\max}=2(L+1)$ for every $L\ge1$ ([[S0663]], [[S0666]]); route 02's random chains alone give $C\ge18$ (`attacks/round29-depth/02-sign-chains.md`).
 - 2026-10-06 round 28 route 02: the parenthetical "possibly $C=2$" is refuted and any $C\le5$ is excluded by exact multiplicity-3 spans with $a_{\max}=4$ ([[S0560]], $M=6$) and $a_{\max}=6$ ([[S0561]], $M=12$, three-level sign chain [[S0562]]); the existence of some constant stays open (four- and five-level chains never exceeded $6$ in $347+158$ exact trials). Status left at `claimed`; see `attacks/round28-amax/02-bounds.md` Section 2.

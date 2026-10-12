@@ -1,0 +1,35 @@
+---
+id: S0664
+aliases: [S0664]
+kind: theorem
+title: A(M) >= 2 floor((M-2)/4) + 2 >= M/2 - 1, so A(14) >= 8 > 2 log2 14 and the log law S0426 is false
+status: refereed
+priority: high
+date: 2026-10-10
+round: attacks/round29-depth
+uses: [S0392, S0421, S0422, S0663]
+assumes: []
+concludes: []
+related: [S0426, S0132, S0106, S0103, S0668]
+proofs: [attacks/round29-depth/03-catch-up.md]
+referees: [attacks/round29-depth/12-referee-03.md]
+superseded_by:
+tags: [a-max, lattice, counterexample, round29]
+---
+
+## Statement
+
+For every $M\ge2$, $A(M)\ge2\lfloor(M-2)/4\rfloor+2\ge M/2-1$. In particular $A(14)\ge8>2\log_214$, so $A(M)\le2\log_2M$ fails at $M=14$, and no bound $A(M)\le C\log_2M$ or $A(M)\le CM^\theta$ with $\theta<1$ holds.
+
+## Description
+
+Two-strand chains ([[S0663]], $L\ge1$) give $A(4L+2)\ge2L+2$ for $M\ge6$; for $2\le M\le5$ the bound reads $A(M)\ge2$, which is $A(2)=2$ ([[S0421]]); $A$ is nondecreasing ([[S0422]]). S0426 fails at $M=14,15$ and at every $M\ge18$. With the known upper bound $A(M)\le M\log_2M$ ([[S0103]]) the growth of $A$ ([[S0106]]) is now pinned between $M/2-1$ and $M\log_2M$. This settles S0426 and S0132 negatively (see `cards-03/SETTLES.md`). The $M=14$ case is also an exact computation on $8$ qubits ([[S0668]]).
+
+## Evidence
+
+- `attacks/round29-depth/03-catch-up.md` Corollary 3.4 (1).
+
+## History
+
+- 2026-10-10 created in round 29 by route 03.
+- 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build): S0421 added to uses for $M\le5$.

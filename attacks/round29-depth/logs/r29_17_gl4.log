@@ -1,0 +1,29 @@
+no injective 3-projection: ['00000', '00011', '00101', '01001', '10001', '11110'] reference change to J: True
+class ['00000', '00011', '00101', '01010', '01100', '01111', '10110', '11001']: 6696 realisations with q_a in missed orbits (91s)
+class ['00000', '00011', '00101', '01010', '01100', '10110', '11001']: 0 realisations with q_a in missed orbits (91s)
+class ['00000', '00011', '00101', '01010', '01111', '10110', '11001']: 3018 realisations with q_a in missed orbits (136s)
+class ['00000', '00011', '00101', '01010', '10110', '11001']: 0 realisations with q_a in missed orbits (136s)
+class ['00000', '00011', '00101', '01110', '10110', '11000']: 0 realisations with q_a in missed orbits (136s)
+class ['00000', '00011', '00101', '01110', '10110', '11000', '11011']: 0 realisations with q_a in missed orbits (137s)
+class ['00000', '00011', '00101', '01110', '10110', '11000', '11011', '11101']: 0 realisations with q_a in missed orbits (140s)
+class ['00000', '00011', '00101', '01110', '10110', '11011']: 0 realisations with q_a in missed orbits (140s)
+class ['00000', '00011', '00101', '01110', '10110', '11011', '11101']: 0 realisations with q_a in missed orbits (143s)
+class ['00000', '00011', '00101', '01110', '10111', '11001']: 684 realisations with q_a in missed orbits (162s)
+class ['00000', '00011', '01100', '01111', '10101', '10110', '11011']: 3018 realisations with q_a in missed orbits (208s)
+class ['00000', '00011', '01100', '10101', '10110', '11011']: 0 realisations with q_a in missed orbits (208s)
+class ['00000', '00011', '01101', '01110', '10101', '10110', '11001']: 3018 realisations with q_a in missed orbits (253s)
+class ['00000', '00011', '01101', '01110', '10101', '10110', '11001', '11010']: 6696 realisations with q_a in missed orbits (332s)
+class ['00000', '00011', '01101', '01110', '10101', '11001']: 684 realisations with q_a in missed orbits (349s)
+class ['00000', '00011', '01101', '01110', '10101', '11010']: 0 realisations with q_a in missed orbits (349s)
+class ['00000', '00011', '01101', '01110', '10111', '11011']: 684 realisations with q_a in missed orbits (366s)
+class ['00000', '00011', '01101', '10101', '11011', '11110']: 0 realisations with q_a in missed orbits (367s)
+class ['00000', '00111', '01011', '01101', '10011', '10101', '11001', '11110']: 6696 realisations with q_a in missed orbits (447s)
+class ['00000', '00111', '01011', '01101', '10011', '10101', '11110']: 3018 realisations with q_a in missed orbits (492s)
+class ['00000', '00111', '01011', '01101', '10011', '11110']: 684 realisations with q_a in missed orbits (508s)
+   |P|=6 a_max=0 exps=(0, 0, 0, 0, 0, 0) : 2736
+   |P|=7 a_max=0 exps=(0, 0, 0, 0, 0, 0) : 11232
+   |P|=7 a_max=2 exps=(0, 0, 0, 0, 0, 2) : 840
+   |P|=8 a_max=0 exps=(0, 0, 0, 0, 0, 0) : 10368
+   |P|=8 a_max=2 exps=(0, 0, 0, 0, 0, 2) : 9720
+total 34896, max a_max 2, done 508s
+[run_capped] done, peak RSS 0.96 GiB, exit 0

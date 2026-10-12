@@ -3,14 +3,14 @@ id: S0184
 aliases: [S0184]
 kind: lemma
 title: deep webs of size 3 are same-flat, nested, a split, or a triangle of cosets
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100]
-related: [S0183, S0057]
+related: [S0183, S0185, S0057]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
-referees: []
+referees: [attacks/round29-depth/24-referee-r25-05.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rank-3, geometry]
 statement_sha: 6536e1e0dd59e2ed
@@ -28,6 +28,9 @@ A point covered by exactly one support forces that coefficient to be integral, s
 
 `attacks/round25-exchange/05-small-rank-ground-truth.md` Lemma 2.0.
 
+Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0184). Exhaustive check of the combinatorial core (every multiset of three nonempty flats with no private point is one of the four shapes): `uv run --with numpy python scripts/r29_24_flats.py 3` gives `{'c': 51, 'H': 77, "b'": 246, 'Delta': 84}`, 0 unclassified; $n=4$ (log `attacks/round29-depth/logs/r29_24_flats4.log`) gives `{'c': 307, 'H': 765, "b'": 3446, 'Delta': 1540}`, 0 unclassified.
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 05.
+- 2026-10-10 refereed Correct by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): no-private-point property, the two-subflat union fact and the case split re-derived; shapes exhaustive and mutually exclusive, checked exhaustively on $\mathbb F_2^3$ and $\mathbb F_2^4$. Statement unchanged. Status set to refereed.

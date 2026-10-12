@@ -3,16 +3,16 @@ id: S0540
 aliases: [S0540]
 kind: lemma
 title: adjoining a stabilizer state - a_max(V + Q(i)s) <= a_max(V) + k_0(V,s), the congruence depth of s against L_V
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0103]
 assumes: []
 concludes: []
-related: [S0422, S0392, S0426, S0541]
+related: [S0422, S0392, S0426, S0541, S0701, S0703]
 proofs: [attacks/round28-amax/01-adversary.md#lemma-31]
-referees: []
+referees: [attacks/round29-depth/17-referee-r28-01.md]
 superseded_by:
 tags: [exchange-depth, lattice, a-max, round28]
 lean:
@@ -37,3 +37,4 @@ Every $(M+1)$-dimensional stabilizer span is $V+\mathbb Q(i)s$ for an $M$-dimens
 ## History
 
 - 2026-10-06 created in round 28 by route 01 (adversary).
+- 2026-10-10 refereed Correct by round 29 route 17 (`attacks/round29-depth/17-referee-r28-01.md` Section 2): finiteness of $k_0$ via $R^{2^n}=L_V\oplus C$ (saturation), the inclusion $\varpi^{k_0}L_{V'}\subseteq L_V\oplus Rs$, and the quotient step re-derived; consistent with the refereed glue form [[S0701]], [[S0703]](i) ($\gamma=k_0$). Status set to refereed.

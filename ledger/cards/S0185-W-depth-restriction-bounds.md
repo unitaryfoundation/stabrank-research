@@ -3,14 +3,14 @@ id: S0185
 aliases: [S0185]
 kind: proposition
 title: depth of optimal decompositions of W_n: lossless restriction for even n, e_max(W_n) <= e_max(W_{n-2}) + 2, and <= 2 for n <= 6
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0004, S0030, S0041, S0100, S0110, S0183]
-related: [S0186, S0057, S0056]
+uses: [S0001, S0004, S0030, S0041, S0100, S0110, S0180, S0183, S0184]
+related: [S0186, S0057, S0056, S0031]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
-referees: []
+referees: [attacks/round29-depth/24-referee-r25-05.md]
 superseded_by:
 tags: [W-state, exact, 2-adic, exchange]
 statement_sha: 6fed904e37f80db9
@@ -24,10 +24,15 @@ Let $e_{\max}(W_n)$ be the largest 2-adic depth of a rank-attaining decompositio
 
 Ground truth for [[S0056]]/[[S0057]] on the one family whose rank is known exactly ([[S0030]]). (ii),(iii) are counting of restricted pieces ($Z$-restrictions keep coefficients); (iv) is the $X$-projection of round 3 (Lemma A/B) with the projection factors of route 06, lossy by $2$ because the projected target carries a factor $\frac12$; (v) uses [[S0183]] and the fact that the exceptional rank-3 configurations need $E_n$ to be a level set of a quadratic on a flat of dimension $\ge n-2$, which the sizes of such level sets exclude. The conjecture that $2$ is the bound for all $n$ is [[S0186]].
 
+Referee notes (round 29 route 24). (i) For $n=3$ the depth-$2$ rank-attaining decomposition is the sieve pair $W_3=\frac12(1+(-1)^{e_2})\mathbf 1_{O_3}$; the $W_4$ block applies for $n\ge4$. (iv) is for $n\ge3$ ($e_{\max}(W_1)=e_{\max}(W_2)=0$); it uses round 3 Lemma B ([[S0030]]'s proof) with $u_l\in\mu_4\cdot\{1,\frac{1+i}2,\frac12\}$, and when only one piece has positive dimension the other coefficients are integral (not necessarily units). (v) uses [[S0180]] for $n=3,4$, the shapes of [[S0184]], and the finer case list in the proof of [[S0183]] (presented depth $\ge3$ only in (b') with ratio constant off $A_3$, (T1), (T2)), which is recorded in S0183's Description but not in its Statement.
+
 ## Evidence
 
 `attacks/round25-exchange/05-small-rank-ground-truth.md` section 4 (4.1, Props 4.2-4.4).
 
+Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0185).
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 05.
+- 2026-10-10 refereed Correct after fixes by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): (i)-(v) re-derived, including the $X$-projection step of (iv) and the level-set size count of (v). Fixes: `uses` gains S0180, S0184; Description notes on the $n=3$ example, the range $n\ge3$ of (iv), and the dependence of (v) on the proof of S0183. Statement unchanged. Status set to refereed.

@@ -4,7 +4,7 @@ aliases: [S0407]
 kind: question
 title: does some minimal-depth rank-attaining decomposition of the layer have a non-trivially Pauli-invariant deep sub-web?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0004, S0041, S0100]
@@ -31,3 +31,4 @@ Route 03 of round 26, Question 4.5: the target-relative, non-trivial form of [[S
 ## History
 
 - 2026-10-05 created in round 26 by route 03.
+- 2026-10-12 parked by the coordinator (ledger review): the invariant-sub-web route gave only negative results at the layer ([[S0400]], [[S0406]]) and no open card depends on this question.

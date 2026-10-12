@@ -1,0 +1,7 @@
+seed 1 trial 1: 4096 distinct common twists (as option tuples)
+ NON-TWIST: c=[(0, 0), (1, 0), (0, 0), (1, 0), (2, 0), (3, 0), (4, 0)] depth=4 sols=128 twists=64 example=(np.int64(1), np.int64(1), np.int64(1), np.int64(17), np.int64(1), np.int64(3))
+ ..1 vectors (last: integral solutions 128, all twists False), 1 with non-twists, 2s
+ NON-TWIST: c=[(0, 0), (3, 0), (0, 0), (3, 0), (4, 0), (3, 0), (4, 0)] depth=4 sols=128 twists=64 example=(np.int64(1), np.int64(1), np.int64(1), np.int64(17), np.int64(1), np.int64(3))
+ NON-TWIST: c=[(0, 0), (4, 0), (3, 0), (4, 0), (0, 0), (1, 0), (3, 0)] depth=4 sols=320 twists=64 example=(np.int64(1), np.int64(1), np.int64(1), np.int64(17), np.int64(1), np.int64(3))
+DONE 3 deep vectors tested, 3 with non-twist integral solutions
+[run_capped] done, peak RSS 1.10 GiB, exit 0

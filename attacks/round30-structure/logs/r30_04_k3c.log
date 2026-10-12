@@ -1,0 +1,20 @@
+[route 04 note] Validation run of scripts/r30_04_k3c.py 1 1 "0,0,0,0,0,1,1;0,1,0,0,0,1,1" (deep 0/1
+vectors, which have the trivial 3-ancilla lift c (x) delta_0).  Its raw output (every lift found, 8+ MB)
+was replaced by this summary; the job was stopped with scripts/r30_04_stop.py during the first vector.
+First lines of the raw output:
+c=[0, 0, 0, 0, 0, 1, 1]: |Sol|=416, plane triples 71680 (357s)
+  k=3 LIFT tau={1: 125, 2: 176, 3: 365, 4: 0, 5: 125, 6: 176, 7: 365}
+  k=3 LIFT tau={1: 125, 2: 176, 3: 365, 4: 3, 5: 126, 6: 170, 7: 377}
+  ... (many more k=3 LIFT lines for the same vector)
+So the 3-ancilla assembly does find lifts where they exist (validation passed).
+
+Production run (same script) on the 8 plane-test survivors of chain 1 (UB 6), recorded in
+attacks/round30-structure/04-mixed-lifts.md Section 5:
+c=[4, 0, 4, 4, 3, 4, 3]: |Sol|=416, plane triples 6144; k=3 lifts in V found: 0
+c=[4, 0, 4, 4, 4, 3, 3]: |Sol|=416, plane triples 6144; k=3 lifts in V found: 0
+c=[4, 0, 4, 3, 3, 4, 4]: |Sol|=416, plane triples 6144; k=3 lifts in V found: 0
+c=[4, 0, 4, 3, 4, 3, 4]: |Sol|=416, plane triples 6144; k=3 lifts in V found: 0
+c=[4, 0, 4, 3, 2, 3, 2]: |Sol|=160, plane triples 6144; k=3 lifts in V found: 0
+c=[4, 0, 4, 3, 3, 2, 2]: |Sol|=160, plane triples 6144; k=3 lifts in V found: 0
+c=[4, 0, 4, 2, 2, 3, 3]: |Sol|=160, plane triples 6144; k=3 lifts in V found: 0
+c=[4, 0, 4, 2, 3, 2, 3]: |Sol|=160, plane triples 6144; k=3 lifts in V found: 0

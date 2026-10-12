@@ -4,7 +4,7 @@ aliases: [S0066]
 kind: conjecture
 title: WHC (Conj 3.7): weighted restricted matrices have no tiny nonzero eigenvalue
 status: stated
-priority: normal
+priority: parked
 date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0040, S0041]
@@ -29,3 +29,4 @@ WHC implies the goal. Coordinator's caution: like round 23's Conj 2.3 it is clos
 
 - 2026-10-02 card created (backfill of round 24).
 - 2026-10-03 the implication to the goal is carded as [[S0361]], status `stated`: route 05's Theorem 3.1 is unrefereed.
+- 2026-10-12 parked by the coordinator (ledger review), together with [[S0361]]: its only link to the goal is the unproved reduction S0361, and no round since the Dicke draft has worked on WHC. Unpark if S0361 is proved.

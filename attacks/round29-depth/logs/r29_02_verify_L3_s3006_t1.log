@@ -1,0 +1,9 @@
+chain: levels 4 m 5 n 7 M 14 structure [('T', 0, [32], 24), ('F', 0, [8, 16]), ('T', 1, [8, 16], 12), ('F', 1, [4, 8]), ('T', 2, [4, 8], 6), ('F', 2, [2, 4]), ('T', 3, [2, 4], 3)]
+multiplicity 3; target integral True, |supp t| 3, values [-1, 1]
+(A') mu_4 atom-constant vectors of V_F rejected by is_stabilizer: 4; accepted by the referee's Clifford test: 0; rays re-accepted by the referee's test: 23 of 23
+(A) rays: |Sigma|=23 exps=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6] a_max=6 exps_B=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8] stats={'closed': 55, 'nonzero': 29, 'maxd': 3, 'nodes': 36}  e_min(t)=[6]  0.0s
+(C) referee lattice on the rays of (A): {'dimQi': 14, 'z2_invariants': [3, 3], 'length': 6, 'a_max': 6, 'e_min': [6]}  0.1s
+n=7 M=14 multiplicity=3 |U|=74 flats inside U: 17609
+|Sigma(V)| = 23; Z_2-invariants [3, 3] length 6 a_max = 6; e_min(V,t) = 6
+(E) referee sigma_of + lattice_data: |Sigma|=23 a_max=6 e_min(t)=[6] z2=[3, 3]  8.6s
+[run_capped] done, peak RSS 0.04 GiB, exit 0

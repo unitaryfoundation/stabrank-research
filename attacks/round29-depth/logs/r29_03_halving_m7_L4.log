@@ -1,0 +1,4 @@
+trial 0: levels (k,|G_k|,|Z_k|) [(0, 128, 64), (1, 64, 32), (2, 32, 16), (3, 16, 8), (4, 8, 4)] n=10 {'M': 18, 'amax': 10, 'nsigma': 24, 'exps': [0, 0, 10], 'exps_B': [0, 10], 'e_min(t_k)': [2, 4, 6, 8, 10]}
+trial 1: levels (k,|G_k|,|Z_k|) [(0, 128, 64), (1, 64, 32), (2, 32, 16), (3, 16, 8), (4, 8, 4)] n=10 {'M': 18, 'amax': 10, 'nsigma': 24, 'exps': [0, 0, 10], 'exps_B': [0, 10], 'e_min(t_k)': [2, 4, 6, 8, 10]}
+histogram a_max: {10: 2} presented depth 10
+[run_capped] done, peak RSS 0.20 GiB, exit 0

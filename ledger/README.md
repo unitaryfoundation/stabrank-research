@@ -30,7 +30,7 @@ aliases: [S0017]            # so [[S0017]] resolves in Obsidian
 kind: theorem               # definition | lemma | proposition | theorem | computation | conjecture | question
 title: chi(T^7) >= 7        # plain ASCII, no $..$ (used in tables and graphs)
 status: proved              # stated | claimed | proved | refereed | refuted | deprecated
-priority: normal            # goal | high | normal | parked (optional; parked = kept but never offered as frontier)
+priority: normal            # goal | high | normal | parked | archived (optional; parked = open card kept but never offered as frontier; archived = true result on an abandoned route)
 date: 2026-09-19
 round: attacks/round16-ideas
 uses: [S0012, S0016]        # cards the PROOF (or, for a conjecture, the statement) depends on

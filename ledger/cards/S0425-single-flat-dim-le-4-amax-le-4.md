@@ -3,14 +3,14 @@ id: S0425
 aliases: [S0425]
 kind: theorem
 title: single-flat spans of dimension <= 4 have a_max <= 4, and real single-flat spans of dimension 5 have a_max <= 4
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0100, S0101, S0420]
-related: [S0131, S0106, S0125, S0421, S0424, S0183, S0135]
+uses: [S0100, S0101, S0420, S0125]
+related: [S0131, S0106, S0421, S0424, S0183, S0135]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
-referees: []
+referees: [attacks/round29-depth/25-referee-wave.md]
 superseded_by:
 tags: [exact, 2-adic, single-flat, computer-assisted, small-rank]
 statement_sha: 8d68a118aef9f48d
@@ -37,3 +37,4 @@ Review note 2026-10-06: [[S0135]] is deprecated (its displayed bound is wrong) a
 - 2026-10-05 created in round 26 by agent 04 (route 04).
 - 2026-10-06 coordinator review (round 26 close): S0183 moved from uses to related (not needed).
 - 2026-10-06 coordinator review (round 26 close): S0135 moved from uses to related to avoid tainting by a deprecated card; the used clause is re-derived in the route file.
+- 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 3). Real part proved by hand ($2^{M-1}\mid\det$, $|\det|\le M^{M/2}<2^{M+1}$ at $M=4,5$, so $v_2(d_M)\le2$) and re-enumerated (max exponent $4$ at orders $4$, $5$). $\mu_4$ part re-run with independent code (`scripts/r29_25_mu4.py`, batched determinantal divisors): max exponent $5$; $144$ seeds, $159$ sets, $48$ affine mod $2$, all of size $4$ with injective reduction, as in the route file; completeness (seed-and-extend) and the affine-image realisability constraint re-derived, both independent of $n$ and $\dim A$. $M\le3$ follows from [[S0420]] with Hadamard ($\le2$, $\le3$). [[S0125]] (refereed) moved from `related` to `uses` for the equality clause. Status set to refereed.

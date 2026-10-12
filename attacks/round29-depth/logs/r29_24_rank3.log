@@ -1,0 +1,27 @@
+presented depth >= 3 occurrences by exceptional shape: {'T1': 416, 'T2': 465, "b'": 11}
+n=3 mode=0 spans=224 max a_max=2 max presented=2 presented hist={0: 181, 1: 41, 2: 2}
+n=3 mode=1 spans=166 max a_max=2 max presented=3 presented hist={1: 84, 2: 78, 3: 4}
+n=3 mode=2 spans=98 max a_max=2 max presented=3 presented hist={3: 98}
+n=3 mode=3 spans=142 max a_max=2 max presented=3 presented hist={3: 142}
+n=3 mode=4 spans=66 max a_max=1 max presented=4 presented hist={1: 42, 2: 18, 3: 5, 4: 1}
+n=3 mode=5 spans=158 max a_max=2 max presented=2 presented hist={1: 140, 2: 18}
+n=3 mode=6 spans=143 max a_max=1 max presented=2 presented hist={1: 113, 2: 30}
+n=3 mode=7 spans=141 max a_max=2 max presented=2 presented hist={0: 106, 1: 28, 2: 7}
+n=4 mode=0 spans=250 max a_max=2 max presented=2 presented hist={0: 215, 1: 33, 2: 2}
+n=4 mode=1 spans=192 max a_max=2 max presented=3 presented hist={1: 116, 2: 71, 3: 5}
+n=4 mode=2 spans=152 max a_max=2 max presented=3 presented hist={3: 152}
+n=4 mode=3 spans=172 max a_max=2 max presented=3 presented hist={3: 172}
+n=4 mode=4 spans=72 max a_max=2 max presented=3 presented hist={1: 51, 2: 18, 3: 3}
+n=4 mode=5 spans=181 max a_max=2 max presented=2 presented hist={1: 164, 2: 17}
+n=4 mode=6 spans=165 max a_max=2 max presented=2 presented hist={1: 136, 2: 29}
+n=4 mode=7 spans=190 max a_max=2 max presented=2 presented hist={0: 153, 1: 27, 2: 10}
+n=5 mode=0 spans=223 max a_max=2 max presented=2 presented hist={0: 206, 1: 16, 2: 1}
+n=5 mode=1 spans=211 max a_max=2 max presented=3 presented hist={1: 153, 2: 56, 3: 2}
+n=5 mode=2 spans=157 max a_max=2 max presented=3 presented hist={3: 157}
+n=5 mode=3 spans=149 max a_max=2 max presented=3 presented hist={3: 149}
+n=5 mode=4 spans=75 max a_max=2 max presented=3 presented hist={1: 62, 2: 12, 3: 1}
+n=5 mode=5 spans=197 max a_max=2 max presented=2 presented hist={1: 185, 2: 12}
+n=5 mode=6 spans=203 max a_max=2 max presented=2 presented hist={1: 185, 2: 18}
+n=5 mode=7 spans=195 max a_max=2 max presented=3 presented hist={0: 161, 1: 23, 2: 10, 3: 1}
+total spans: 3922  max a_max overall: 2
+[run_capped] done, peak RSS 0.03 GiB, exit 0

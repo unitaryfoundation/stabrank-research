@@ -7,7 +7,7 @@ status: proved
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0371]
-related: [S0060, S0341]
+related: [S0060, S0341, S0761, S0762, S0766]
 proofs: [writeup/series/08c_obstructions_f2_flat_rank.tex, attacks/dicke-program/proofs/f2_and_profiles.tex, attacks/dicke-program/proofs/f2_flatrank_sat.py]
 referees: []
 superseded_by:
@@ -31,3 +31,4 @@ Note 8c, Theorems 5 and 6 (route record). Lower bounds are unsatisfiability resu
 
 - 2026-10-02 card created from Note 8c of the Dicke series (closed route, exact values kept).
 - 2026-10-04 `uses`: [[S0327]] replaced by [[S0371]] (S0327 deprecated and superseded by S0371 after the paper review of issue 1; the facts used here are unchanged).
+- 2026-10-10 round 29 route 08 (referee route 21): the open value is settled, $\rho_2(\delta_{7,2})=7$ ([[S0766]], complete pivot search on the equivalent target on $\mathbb F_2^6$, re-run without symmetry reduction by the referee); $\rho_2(\delta_{7,3})=5$ re-proved by an independent SAT encoding; new value $\rho_2(\delta_{8,4})=5$ ([[S0761]], [[S0762]]). So $\rho_2>\chi$ also at $(7,2)$ and $(8,4)$.

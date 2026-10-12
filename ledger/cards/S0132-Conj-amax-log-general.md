@@ -3,7 +3,7 @@ id: S0132
 aliases: [S0132]
 kind: conjecture
 title: Conj: sup of a_max over all stabilizer-spanned V of dimension M is Theta(log M) (implies the goal)
-status: stated
+status: refuted
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -28,7 +28,10 @@ The general (non-rigid) form of [[S0131]], the "log" answer to [[S0106]]. Lower 
 
 `attacks/round25-exchange/02-rigid-spans.md` Conj 4.9 and the status of S0106 in §4.3.
 
+Counterexample (2026-10-10): two-strand sign chains ([[S0662]], [[S0663]], refereed) give $A(M)\ge M/2-1$ ([[S0664]]), so no $C\log_2M$ bound exists; exact values $a_{\max}=6,8,10,12$ at $M=10,14,18,22$ (`attacks/round29-depth/12-referee-03.md`).
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 02.
 - 2026-10-03 the implication to [[S0045]] is carded as [[S0360]].
+- 2026-10-10 **refuted** in round 29 route 03 (referee route 12): $A(M)\ge M/2-1$ ([[S0664]]). The reduction [[S0360]] stands but its hypothesis is false.

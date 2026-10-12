@@ -1,0 +1,21 @@
+trial 1 phi [0, 1, 2, 3] emax 1: |V cap D|=88208, selected 5184 (depth>=3, UB>=6), den 4
+ ..20 classes 39s [((4, 6), [640, 0, 0])]
+ ..40 classes 77s [((4, 6), [1088, 0, 0])]
+ ..60 classes 115s [((4, 6), [1280, 0, 0])]
+ ..80 classes 151s [((4, 6), [1440, 0, 0])]
+ ..100 classes 188s [((4, 6), [1660, 0, 0])]
+ ..120 classes 224s [((4, 6), [1928, 0, 0])]
+ ..140 classes 260s [((4, 6), [2196, 0, 0])]
+ ..160 classes 297s [((4, 6), [2420, 0, 0])]
+ ..180 classes 334s [((4, 6), [2688, 0, 0])]
+ ..200 classes 368s [((4, 6), [3152, 0, 0])]
+ ..220 classes 402s [((4, 6), [3560, 0, 0])]
+ ..240 classes 436s [((4, 6), [3888, 0, 0])]
+ ..260 classes 469s [((4, 6), [4064, 0, 0])]
+ ..280 classes 503s [((4, 6), [4240, 0, 0])]
+ ..300 classes 537s [((4, 6), [4416, 0, 0])]
+ ..320 classes 571s [((4, 6), [4704, 0, 0])]
+ ..340 classes 605s [((4, 6), [4960, 0, 0])]
+class (|T|, #common twists, #with a zero option) histogram: [((128, 64, 0), 352)]
+DONE 352 classes; (depth, UB) -> [count, all z nonempty, lift in V]: [((4, 6), [5184, 0, 0])]; 625s
+[run_capped] done, peak RSS 0.36 GiB, exit 0

@@ -1,0 +1,3 @@
+n=9 M=30 target support 3 integral=True values=[(Fraction(1, 1), Fraction(0, 1))]
+{'M': 30, 'K': 35, 'nsigma': 70, 'amax': 10, 'nflats_checked': 206} exps_top [0, 0, 10] exps_B_top [0, 12]
+[run_capped] done, peak RSS 0.06 GiB, exit 0

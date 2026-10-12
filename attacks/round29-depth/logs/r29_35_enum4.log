@@ -1,0 +1,34 @@
+states 36720 signed-Pauli classes 18
+Q=IIIX eps=+1: triples 16, pairs 0, new W 8 (25s)
+Q=IIIX eps=-1: triples 16, pairs 0, new W 0 (24s)
+Q=IIIZ eps=+1: triples 16, pairs 0, new W 0 (26s)
+Q=IIXX eps=+1: triples 0, pairs 0, new W 0 (19s)
+Q=IIXX eps=-1: triples 1060, pairs 1, new W 121 (574s)
+Q=IIXZ eps=+1: triples 0, pairs 0, new W 0 (19s)
+Q=IIZZ eps=+1: triples 1060, pairs 1, new W 60 (573s)
+Q=IXXX eps=+1: triples 2, pairs 0, new W 0 (20s)
+Q=IXXX eps=-1: triples 2, pairs 0, new W 0 (20s)
+Q=IXXZ eps=+1: triples 0, pairs 0, new W 0 (18s)
+Q=IXZZ eps=+1: triples 0, pairs 0, new W 0 (18s)
+Q=IZZZ eps=+1: triples 0, pairs 0, new W 0 (18s)
+Q=XXXX eps=+1: triples 38, pairs 0, new W 0 (37s)
+Q=XXXX eps=-1: triples 604, pairs 1, new W 24 (331s)
+Q=XXXZ eps=+1: triples 2, pairs 0, new W 0 (19s)
+Q=XXZZ eps=+1: triples 20, pairs 0, new W 8 (28s)
+Q=XZZZ eps=+1: triples 16, pairs 0, new W 0 (26s)
+Q=ZZZZ eps=+1: triples 9072, pairs 15, new W 4 (4380s)
+subspaces before closure: 225  time 6175
+spans containing T^4: 225 in 9 orbits; sizes [3, 6, 16, 16, 24, 32, 32, 48, 48]
+rays per span: {4: 209, 8: 16}
+orbit 0 size 3: {(4, (0, 0, 0, 0), 0, (0,), (0, 0)): 3}  decompositions (d,e+,e-): {(0, 0, 0): 3}
+orbit 1 size 6: {(4, (0, 0, 0, 0), 0, (0,), (0, 0)): 6}  decompositions (d,e+,e-): {(0, 0, 0): 6}
+orbit 2 size 16: {(8, (0, 0, 0, 2), 2, (2,), (0, 1)): 8, (8, (0, 0, 0, 2), 2, (2,), (1, 0)): 8}  decompositions (d,e+,e-): {(4, 1, 2): 32, (6, 2, 3): 16, (2, 0, 1): 72, (4, 2, 1): 32, (6, 3, 2): 16, (2, 1, 0): 72}
+orbit 3 size 16: {(4, (0, 0, 2, 2), 2, (2,), (1, 1)): 16}  decompositions (d,e+,e-): {(2, 1, 1): 16}
+orbit 4 size 24: {(4, (0, 0, 0, 2), 2, (2,), (1, 0)): 12, (4, (0, 0, 0, 2), 2, (2,), (0, 1)): 12}  decompositions (d,e+,e-): {(2, 1, 0): 12, (2, 0, 1): 12}
+orbit 5 size 32: {(4, (0, 0, 0, 0), 0, (0,), (0, 0)): 32}  decompositions (d,e+,e-): {(0, 0, 0): 32}
+orbit 6 size 32: {(4, (0, 0, 0, 0), 0, (0,), (0, 0)): 32}  decompositions (d,e+,e-): {(0, 0, 0): 32}
+orbit 7 size 48: {(4, (0, 0, 0, 0), 0, (0,), (0, 0)): 48}  decompositions (d,e+,e-): {(0, 0, 0): 48}
+orbit 8 size 48: {(4, (0, 0, 0, 2), 2, (2,), (0, 1)): 24, (4, (0, 0, 0, 2), 2, (2,), (1, 0)): 24}  decompositions (d,e+,e-): {(2, 0, 1): 24, (2, 1, 0): 24}
+optimal decompositions: 449  pi-depth distribution: {0: 121, 4: 64, 6: 32, 2: 232}
+e_min_pi(V,t) over the spans: {0: 121, 2: 104}  => e_min_pi(t_4) = 0
+[run_capped] done, peak RSS 0.21 GiB, exit 0

@@ -1,0 +1,9 @@
+J = ['00000', '01111', '10111', '11011', '11101', '11110']: maps F_2^4 -> P onto, Phi(0)=0: 309120
+   GL(4,2)-reduced (column 0 = least element of its orbit): 5352
+   sampled 5352: a_max histogram {0: 3456, 2: 1896}
+   example a_max=2: q_1..q_5 (values at x=0..15) ['0000111111110000', '0001111011101110', '0001110111011110', '0001101110111110', '0001011101111110']; atom sizes over P [4, 2, 2, 2, 2, 4]; exps [0, 0, 0, 0, 0, 2] |Sigma| 94
+K = ['00000', '00011', '00101', '01001', '10001', '11110']: maps F_2^4 -> P onto, Phi(0)=0: 309120
+   GL(4,2)-reduced (column 0 = least element of its orbit): 5352
+   sampled 5352: a_max histogram {0: 3456, 2: 1896}
+   example a_max=2: q_1..q_5 (values at x=0..15) ['0000111111110000', '0001100010001110', '0001010001001110', '0001001000101110', '0001000100011110']; atom sizes over P [4, 2, 2, 2, 2, 4]; exps [0, 0, 0, 0, 0, 2] |Sigma| 94
+[run_capped] done, peak RSS 0.17 GiB, exit 0

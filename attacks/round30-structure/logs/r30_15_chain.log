@@ -1,0 +1,5 @@
+L=3 n=8 M=14 mu=3 N=39  e_B=8  e_cell(|T|<=2)=2 (52)  e_cell=2 (26)
+L=3 n=8 M=14 mu=3 N=39  e_B=8  e_cell(|T|<=2)=2 (52)  e_cell=2 (26)
+L=3 n=8 M=14 mu=3 N=39  e_B=8  e_cell(|T|<=2)=2 (52)  e_cell=2 (26)
+L=3 n=8 M=14 mu=3 N=39  e_B=8  e_cell(|T|<=2)=2 (52)  e_cell=2 (26)
+[run_capped] done, peak RSS 0.04 GiB, exit 0

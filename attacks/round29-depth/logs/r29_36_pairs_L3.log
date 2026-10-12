@@ -1,0 +1,7 @@
+m=6 L=3 seed=1 M=14 a_max=8 atoms=15 0/1 vectors=1023
+compatible (pair, phi1): 34941  all coefficients nonzero: 1568  UB >= M: 0
+  (depth, UB): count   {(7, 2): 12, (7, 3): 12, (7, 4): 188, (7, 5): 228, (7, 6): 480, (7, 7): 408, (7, 8): 240}
+m=6 L=3 seed=2 M=14 a_max=8 atoms=15 0/1 vectors=325
+compatible (pair, phi1): 3678  all coefficients nonzero: 480  UB >= M: 0
+  (depth, UB): count   {(7, 5): 240, (7, 6): 240}
+[run_capped] done, peak RSS 0.04 GiB, exit 0

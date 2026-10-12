@@ -1,0 +1,17 @@
+n=1: 6 states, max fidelity 0.933013, F^n 0.933013, ratio 1.000000, attained on support size 2
+n=2: 60 states, max fidelity 0.870513, F^n 0.870513, ratio 1.000000, attained on support size 4
+n=3: 1080 states, max fidelity 0.812199, F^n 0.812199, ratio 1.000000, attained on support size 8
+n=4: 36720 states, max fidelity 0.757792, F^n 0.757792, ratio 1.000000, attained on support size 16
+n=5 j=0: L_mu(t_3j) >= 0.4088
+n=5 j=1: L_mu(t_3j) >= 0.3716
+n=5 j=2: L_mu(t_3j) >= 0.4088
+n=10 j=0: L_mu(t_3j) >= 0.4710
+n=10 j=1: L_mu(t_3j) >= 0.4710
+n=10 j=2: L_mu(t_3j) >= 0.4724
+n=20 j=0: L_mu(t_3j) >= 0.6668
+n=20 j=1: L_mu(t_3j) >= 0.6668
+n=20 j=2: L_mu(t_3j) >= 0.6668
+n=40 j=0: L_mu(t_3j) >= 1.3339
+n=40 j=1: L_mu(t_3j) >= 1.3339
+n=40 j=2: L_mu(t_3j) >= 1.3339
+[run_capped] done, peak RSS 0.07 GiB, exit 0

@@ -4,7 +4,7 @@ aliases: [S0057]
 kind: question
 title: exchange / optimality lemma for rank-attaining exact decompositions
 status: stated
-priority: high
+priority: parked
 date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0041, S0054, S0055]
@@ -28,3 +28,4 @@ The "Next if resumed" item of round 24 and the only concrete handle on the exact
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-12 parked by the coordinator (ledger review): not a well-posed statement ("find a structural constraint"); its content is carried by the sharp open forms [[S0925]], [[S0727]] and [[S1726]].

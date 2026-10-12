@@ -1,0 +1,6 @@
+trial 0: levels (k,|G_k|,|Z_k|) [(0, 64, 32), (1, 32, 16), (2, 16, 8), (3, 8, 4)] n=8 {'M': 14, 'amax': 8, 'nsigma': 18, 'exps': [0, 0, 8], 'exps_B': [0, 8], 'e_min(t_k)': [2, 4, 6, 8]}
+trial 1: levels (k,|G_k|,|Z_k|) [(0, 64, 32), (1, 32, 16), (2, 16, 8), (3, 8, 4)] n=8 {'M': 14, 'amax': 8, 'nsigma': 18, 'exps': [0, 0, 8], 'exps_B': [0, 8], 'e_min(t_k)': [2, 4, 6, 8]}
+trial 2: levels (k,|G_k|,|Z_k|) [(0, 64, 32), (1, 32, 16), (2, 16, 8), (3, 8, 4)] n=8 {'M': 14, 'amax': 8, 'nsigma': 18, 'exps': [0, 0, 8], 'exps_B': [0, 8], 'e_min(t_k)': [2, 4, 6, 8]}
+trial 3: levels (k,|G_k|,|Z_k|) [(0, 64, 32), (1, 32, 16), (2, 16, 8), (3, 8, 4)] n=8 {'M': 14, 'amax': 8, 'nsigma': 18, 'exps': [0, 0, 8], 'exps_B': [0, 8], 'e_min(t_k)': [2, 4, 6, 8]}
+histogram a_max: {8: 4} presented depth 8
+[run_capped] done, peak RSS 0.06 GiB, exit 0

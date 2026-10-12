@@ -1,0 +1,33 @@
+---
+id: S0720
+aliases: [S0720]
+kind: theorem
+title: e_min(1_{Lambda_2}) = 0 on F_2^4
+status: proved
+priority: normal
+date: 2026-10-10
+round: attacks/round29-depth
+uses: [S0004, S0041, S0100, S0349]
+related: [S0181, S0726]
+proofs: [attacks/round29-depth/06-layer-depth.md, scripts/r29_06_layer.py]
+referees: []
+superseded_by:
+tags: [Dicke, exact, 2-adic, exchange, rank-2]
+lean:
+---
+
+## Statement
+
+On $\mathbb F_2^4$, $e^{\min}(\mathbf 1_{\Lambda_2})=0$: $\mathbf 1_{\Lambda_2}=\mathbf 1_{A}-\mathbf 1_{B}$ for a $3$-flat $A$ and a $1$-flat $B\subset A$, a rank-attaining decomposition ($\chi(D^4_2)=2$) with integral coefficients.
+
+## Description
+
+The only cell with $k\ge2$ and $n\le8$ at which the layer has exchange depth $0$. The witness is the Lean module `DickeD42Rank2`; its span has three rays, exponents $[0,0]$. Consistent with [[S0181]] (type (N), nested flats) and with $\rho_2(\delta_{4,2})=2=\chi$ ([[S0342]]).
+
+## Evidence
+
+Route file Section 3 (Computed 3.1, Proved 3.2); `uv run --with numpy python scripts/r29_06_layer.py D42`.
+
+## History
+
+- 2026-10-10 created in round 29 by route 06.

@@ -1,0 +1,7 @@
+trial 2 phi [0, 0, 0, 0] emax 2: |V cap D|=47420, selected 14280 (depth>=3, UB>=6), den 4
+ ..20 classes 36s [((4, 6), [3772, 68, 0]), ((4, 7), [1292, 0, 0])]
+ ..40 classes 70s [((4, 6), [6928, 108, 0]), ((4, 7), [2228, 0, 0])]
+ ..60 classes 105s [((4, 6), [9700, 148, 0]), ((4, 7), [3076, 0, 0])]
+class (|T|, #common twists, #with a zero option) histogram: [((128, 64, 0), 32), ((256, 64, 0), 8), ((320, 64, 64), 16), ((416, 64, 160), 8)]
+DONE 64 classes; (depth, UB) -> [count, all z nonempty, lift in V]: [((4, 6), [10700, 180, 0]), ((4, 7), [3580, 8, 0])]; 113s
+[run_capped] done, peak RSS 0.46 GiB, exit 0

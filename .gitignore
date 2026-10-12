@@ -52,3 +52,6 @@ attacks/dicke-program/pipelines/cpp5/*.so
 # Lean build outputs of lean/ (Mathlib is shared through the .lake/packages symlink)
 lean/.lake/
 lean/build/
+
+# regenerable 60 MB search input of round 29 route 22 (how it is built: attacks/round29-depth/22-A01-four.md)
+attacks/round29-depth/data/r29_22_u4_input.txt

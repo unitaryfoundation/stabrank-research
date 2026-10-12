@@ -8,7 +8,7 @@ priority: normal
 date: 2026-10-04
 round: attacks/dicke-program
 uses: [S0001, S0004]
-related: [S0371, S0328, S0329]
+related: [S0371, S0328, S0329, S0760]
 proofs: [attacks/dicke-program/pipelines/results/witnesses/d9/SEARCH_LOG_d9.md, attacks/dicke-program/pipelines/d9_baselines.py, attacks/dicke-program/pipelines/results/witnesses/d9]
 referees: []
 superseded_by:
@@ -31,3 +31,4 @@ Records `D9-2-upper-8.json`, `D9-3-upper-8.json`, `D9-4-upper-6.json`, `D10-2-up
 ## History
 
 - 2026-10-04 card created from commits 6075f78 and 96d66d6.
+- 2026-10-10 round 29 route 08 (referee route 21): the bound $\chi(D^{10}_2)\le11$ (and by reflection at $(10,8)$) is superseded by [[S0760]] ($\le9$, record `D10-2-upper-9.json` in the same witness folder, re-verified exactly by `scripts/r29_06_layer.py`, `scripts/r29_08_verify.py` and the referee's own verifier). The other cells of the Statement are unchanged.

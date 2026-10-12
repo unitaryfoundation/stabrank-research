@@ -1,0 +1,8 @@
+states 36720 distinct 36720 ; is_stab on 4000 random 3-qubit full-support mu4 patterns: 135 (expect about 4000/32 = 125)
+product seeds: 3  X-lift decompositions: 195  (18s)
+distinct seed spans: 11
+orbits: [3, 16]  spans: 19
+orbit size 3: (nrays, pi-exps, emin) {(4, (0, 0, 0, 0), 0): 3}; bases (d,e+,e-,delta) {(0, 0, 0, 0): 3}
+orbit size 16: (nrays, pi-exps, emin) {(8, (0, 0, 0, 4), 2): 16}; bases (d,e+,e-,delta) {(2, 0, 1, 0): 72, (4, 1, 2, 0): 32, (6, 2, 3, 0): 16, (2, 1, 0, 0): 72, (4, 2, 1, 0): 32, (6, 3, 2, 0): 16}
+decompositions in sample: 243 {0: 3, 2: 144, 4: 64, 6: 32}  e_min over spans: {0: 3, 2: 16}  time 20s
+[run_capped] done, peak RSS 0.13 GiB, exit 0

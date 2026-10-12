@@ -28,3 +28,4 @@ The reduction that defines the current frontier: [[S0045]] is equivalent to show
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-10 reading note (round 30 routes 02 and 09, `attacks/round30-structure/09-referee-02.md` item 7): "covered only through pieces whose coefficients have large negative valuation" is to be read through the definition of $\mathrm{Deep}_T$ in `10-exact.md` Cor 10.2, i.e. $\nu_T(y)>\frac2k(T+1-a_N)-3$, a property of the whole off-$U$ system at $y$ (every exact high web vanishing off $U\cup\Lambda$ has large valuation at $y$); the proof does not give that each individual piece through $y$ has a deep coefficient. Arguments that need a pointwise even cover of the layer by deep pieces must add that hypothesis (cf. [[S1644]]).

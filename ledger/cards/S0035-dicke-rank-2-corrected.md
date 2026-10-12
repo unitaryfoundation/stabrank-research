@@ -3,7 +3,8 @@ id: S0035
 aliases: [S0035]
 kind: proposition
 title: chi(D^n_k) <= 2 for k <= 3 and n-k <= 3 (corrected Prop 4.5)
-status: stated
+status: deprecated
+superseded_by: S0371
 date: 2026-09-14
 round: writeup/dicke
 uses: [S0001, S0004]
@@ -27,3 +28,4 @@ None attached.
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-12 deprecated by the coordinator (ledger review): implied by the exact table [[S0371]] together with $\chi(D^n_k)=\chi(D^n_{n-k})$ (the cells with $k\le n/2$ are $(n,1)$ for $n\le4$, $(4,2)$, $(5,2)$ and $(6,3)$, all of rank $\le2$ there).

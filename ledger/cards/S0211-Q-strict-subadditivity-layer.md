@@ -3,7 +3,7 @@ id: S0211
 aliases: [S0211]
 kind: question
 title: is chi(D^n_5) < chi(D^(n-1)_5) + chi(D^(n-1)_4) for all large n?
-status: claimed
+status: stated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -32,3 +32,4 @@ Subadditivity $\chi(D^n_5)\le\chi(D^{n-1}_5)+\chi(D^{n-1}_4)$ is the trivial lif
 
 - 2026-10-02 created in round 25 by agent 06.
 - 2026-10-05 claimed by round 26 route 03 (`attacks/round26-towers/00-brief.md`).
+- 2026-10-12 coordinator (ledger review): the round-26 claim lapsed (no route has worked on it since 2026-10-06); status reset to stated.

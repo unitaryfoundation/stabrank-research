@@ -41,7 +41,9 @@ STATUSES = ["refuted", "deprecated", "stated", "claimed", "proved", "refereed"]
 RANK = {s: i for i, s in enumerate(STATUSES)}
 SETTLED = RANK["proved"]
 REQUIRED = ["id", "kind", "title", "status", "uses"]
-PRIORITIES = ["goal", "high", "normal", "parked"]   # parked = kept, but never offered as frontier
+PRIORITIES = ["goal", "high", "normal", "parked", "archived"]
+# parked = an open card kept but never offered as frontier;
+# archived = a true result kept for the record whose route is abandoned (results only)
 ID_RE = re.compile(r"^S\d{4}$")
 EXTERNAL_PREFIXES = ("literature:", "memory:", "user:", "http://", "https://")
 
@@ -209,6 +211,8 @@ def load_cards():
         priority = as_str(fm.get("priority")) or "normal"
         if priority not in PRIORITIES:
             errors.append(f"{rel}: unknown priority '{priority}' (want {'/'.join(PRIORITIES)})")
+        if priority == "archived" and kind in OPEN_KINDS:
+            errors.append(f"{rel}: an open {kind} cannot be archived; use priority parked")
         cards[cid] = dict(
             id=cid, file=rel, stem=p.stem, fm=fm, kind=kind, status=status, priority=priority,
             title=as_str(fm.get("title")), uses=as_list(fm.get("uses")),
@@ -616,7 +620,7 @@ def write_frontier(cards, eff, errors, warnings):
                       if eff[cid][1] != cid else "declared proved")
                for cid, c in cards.items()
                if c["kind"] != "definition" and c["status"] == "proved"
-               and eff[cid][0] == "proved"]
+               and eff[cid][0] == "proved" and c["priority"] != "archived"]
     block("Proved, awaiting a referee", referee,
           "A referee file in `referees:` and status `refereed` close these.")
 
@@ -630,6 +634,12 @@ def write_frontier(cards, eff, errors, warnings):
               if c["priority"] == "parked" and c["status"] in ("stated", "claimed")]
     block("Parked: open, but deliberately not on the frontier", parked,
           "Kept so nobody re-discovers them; see each card's History for why.")
+
+    archived = [row(c) for cid, c in sorted(cards.items())
+                if c["priority"] == "archived" and c["status"] not in ("refuted", "deprecated")]
+    block("Archived: true results on an abandoned route", archived,
+          "Correct and kept for the record, but their route is closed (see each card's History). "
+          "Cite them freely; they are not offered for refereeing or extension.")
 
     write_formalized(out, cards)
 

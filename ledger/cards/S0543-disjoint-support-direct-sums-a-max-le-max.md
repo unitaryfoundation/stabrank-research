@@ -3,16 +3,16 @@ id: S0543
 aliases: [S0543]
 kind: lemma
 title: disjoint-support direct sums - a_max(V' + V'') <= max(a_max(V'), a_max(V'')), with equality across a coordinate hyperplane
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0422]
 assumes: []
 concludes: []
-related: [S0104, S0124, S0426]
+related: [S0104, S0124, S0426, S0701, S0703]
 proofs: [attacks/round28-amax/01-adversary.md#lemma-30]
-referees: []
+referees: [attacks/round29-depth/17-referee-r28-01.md]
 superseded_by:
 tags: [exchange-depth, a-max, direct-sum, round28]
 lean:
@@ -34,3 +34,4 @@ Direct sums never beat the law $A(M)\le2\log_2M$ ([[S0426]]): $\max(a',a'')\le2\
 ## History
 
 - 2026-10-06 created in round 28 by route 01 (adversary).
+- 2026-10-10 refereed Correct by round 29 route 17 (`attacks/round29-depth/17-referee-r28-01.md` Section 2): $L_V=L_{V'}\oplus L_{V''}$ coordinatewise, inclusion of stabilizer lattices, and the equality case (each half of a ray across a coordinate hyperplane is a ray or $0$ of the corresponding summand) re-derived; any affine separating hyperplane works after a monomial change of coordinates. It is the case $\gamma=0$ of the refereed glue lemma ([[S0701]], [[S0703]](iii)). Status set to refereed.

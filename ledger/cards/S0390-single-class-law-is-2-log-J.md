@@ -4,7 +4,7 @@ aliases: [S0390]
 kind: conjecture
 title: Conj - single-class law - every unit lift has height at most 2 log2 J
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0100, S0144, S0164, S0391]
@@ -32,3 +32,4 @@ Conjecture (SC') of `attacks/round26-towers/02-tall-towers.md` §3. By [[S0391]]
 
 - 2026-10-05 created in round 26 by agent 02.
 - 2026-10-06 coordinator review (round 26 close): downgraded from `proved` theorem to `stated` conjecture; the route proves only the connected / bounded-components cases ([[S0391]]).
+- 2026-10-12 parked by the coordinator (ledger review): a single-class analogue of the refuted log law [[S0426]], kept open but off the frontier; no open card depends on it.

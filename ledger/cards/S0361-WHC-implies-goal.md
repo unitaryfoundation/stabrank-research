@@ -4,7 +4,7 @@ aliases: [S0361]
 kind: proposition
 title: WHC (S0066) gives chi_delta(D^n_5) > n^(2+eps) for constant delta < 1, hence the goal up to logs
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-03
 round: attacks/round24-k5
 uses: [S0001, S0004, S0040, S0042]
@@ -33,3 +33,4 @@ Reduction card, not proved to ledger standard. Route 05 of round 24 states it as
 ## History
 
 - 2026-10-03 card created as `stated`: the source proof rests on an unrefereed theorem without a card.
+- 2026-10-12 parked by the coordinator (ledger review), together with [[S0066]]: the reduction has no proof attached; unpark when one is written.

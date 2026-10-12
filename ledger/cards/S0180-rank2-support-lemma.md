@@ -3,14 +3,14 @@ id: S0180
 aliases: [S0180]
 kind: lemma
 title: rank-2 support lemma for unit-supported targets (distinct flats depth 0, same flat depth exactly 2)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100, S0110]
-related: [S0205, S0105]
+related: [S0205, S0105, S0181]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
-referees: []
+referees: [attacks/round29-depth/24-referee-r25-05.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rank-2]
 statement_sha: a5076df9dbb5a84d
@@ -24,10 +24,15 @@ Let $t$ be a vector with $|t(x)|=1$ on its support $S$ and $S$ not an affine fla
 
 The unit-support hypothesis is what makes rank-2 depth rigid: on a point covered by one flat the coefficient is a unit; on a point covered by both, a sum of two elements of $\mu_4$ never has modulus $1$, so double-covered points are off the support (case X) or the whole target is a scalar times $\tau_1\mathbf 1_S$ with $(-1)^{\mathbf 1_S}$ a Clifford phase (same flat). Depth $1$ never occurs. Route 01's rigid vector $t_1$ ([[S0105]]) escapes because it carries the non-unit value $i-1$. This is Lemma 1.1 and Lemma 1.2 of the route file; it reconciles [[S0110]] with the six-ray pair spans of [[S0205]].
 
+Scope (referee, round 29 route 24): $t$ and the coefficients live in $\mathbb Q(i)$, as in [[S0100]]. The key step is that $|1+u|=1$ with $|u|=1$ forces $u=e^{\pm2\pi i/3}$, which is not in $\mathbb Q(i)$; so a doubly covered point of a distinct-flat pair carries $0$ (and then $c_2/c_1\in\mu_4$). Over $\mathbb C$ the lemma fails: $\mathbf 1_{A_1}+\omega\mathbf 1_{A_2}$ is unit-supported on $A_1\cup A_2$. A coefficient $c\in\mathbb Q(i)$ with $|c|=1$ is a unit since $v(\bar c)=v(c)$. Case (N) is stated after relabeling ($A_2\subsetneq A_1$ is symmetric).
+
 ## Evidence
 
 `attacks/round25-exchange/05-small-rank-ground-truth.md` section 1.2.
 
+Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0180). Random check `uv run --with numpy python scripts/r29_24_rank2.py 3000 5`: 3482 distinct-flat and 228 same-flat unit-supported non-flat combinations on 3 and 4 qubits, shapes and valuations as stated, no violation.
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 05.
+- 2026-10-10 refereed Correct after fixes by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): proof re-derived; the route's step "a sum of two $\mu_4$ elements never has modulus 1" assumed $c_2/c_1\in\mu_4$ before it was known and is replaced by the cube-root argument over $\mathbb Q(i)$ (Description). Statement unchanged. Status set to refereed.

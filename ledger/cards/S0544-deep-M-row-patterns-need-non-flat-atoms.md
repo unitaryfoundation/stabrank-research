@@ -3,16 +3,16 @@ id: S0544
 aliases: [S0544]
 kind: lemma
 title: a single-flat family with as many atoms as phases has depth only from non-flat atoms, so 2^dim A >= 3M for a deep M-row pattern
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0500]
 assumes: []
 concludes: []
-related: [S0425, S0420, S0426]
+related: [S0425, S0420, S0426, S0128]
 proofs: [attacks/round28-amax/01-adversary.md#lemma-34]
-referees: []
+referees: [attacks/round29-depth/17-referee-r28-01.md]
 superseded_by:
 tags: [exchange-depth, a-max, single-flat, thin-patterns, round28]
 lean:
@@ -35,3 +35,4 @@ For the $J-2I$ pattern a realisation is a partition $A=F_0\sqcup F_1\sqcup\dots\
 ## History
 
 - 2026-10-06 created in round 28 by route 01 (adversary).
+- 2026-10-10 refereed Correct by round 29 route 17 (`attacks/round29-depth/17-referee-r28-01.md` Section 2): (a) by dimension count, the same as [[S0500]](a) with $\rho=\tau_1$ (the Statement's pointer [[S0128]] is to the deprecated predecessor; `uses` already points to S0500, which is right); (b) a flat atom gives the ray $\tau_1\mathbf 1_F$; (c) sets of size $\le2$ are flats; (d) own Smith form of $N_P$ for the $J-2I$ pattern gives $\varpi$-exponents $[0,2,2,2,2,6]$ ($\epsilon=6$, $\det=-128$), the identities $(-1)^{q_l}=-1+2\mathbf 1_{F_0}+2\mathbf 1_{F_l}$ and the two-step argument $2\mathbf 1_F\in L_S$ re-derived (`scripts/r29_17_v4.py`). The $\mathbb F_2^5$ count in Evidence was read from the log, not rerun. Status set to refereed.

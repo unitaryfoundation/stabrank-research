@@ -1,0 +1,7 @@
+twist perms 2s
+ c=[(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 1), (0, 1)] |old|=416 |fast|=416 equal=True |G_c|=64 times 1.9s / 2.7s
+ c=[(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (1, 0), (1, 0)] |old|=416 |fast|=416 equal=True |G_c|=64 times 2.0s / 2.6s
+ c=[(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (1, 1), (1, 1)] |old|=832 |fast|=832 equal=True |G_c|=128 times 2.0s / 2.6s
+ c=[(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (1, 2), (1, 2)] |old|=416 |fast|=416 equal=True |G_c|=64 times 1.9s / 2.6s
+ c=[(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (2, 1), (2, 1)] |old|=416 |fast|=416 equal=True |G_c|=64 times 1.9s / 2.7s
+[run_capped] done, peak RSS 1.60 GiB, exit 0

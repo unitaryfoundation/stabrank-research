@@ -31,3 +31,4 @@ Note 8f, Lemma 1, Theorem 2 (the level relations at levels $0$, $1$, $2$ with th
 
 - 2026-10-02 card created from Note 8f of the Dicke series (closed route).
 - 2026-10-04 `uses`: [[S0327]] replaced by [[S0371]] (S0327 deprecated and superseded by S0371 after the paper review of issue 1; the facts used here are unchanged).
+- 2026-10-10 round 29: the last clause ("at $(7,2)$ every decomposition with at most five terms has depth $\ge2$") is extended to six terms by [[S0767]] (via $\rho_2(\delta_{7,2})=7$, [[S0766]]) and sharpened to depth $\ge3$ for at most five terms by [[S1180]]; item 3 holds for every $0/1$ target and feeds the MOD$_3$ level counting [[S1346]] (referee route 40 re-checked the carry lemma).

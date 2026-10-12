@@ -1,0 +1,13 @@
+terms: dims [5, 0, 5, 5, 6, 6, 6, 6, 5] coeffs ['1/2', '1', '1/2', '-1/2', '1/2', '-1/2', '1/2', '1/2', '1/2'] imag parts zero: True phases real: True
+F2 relations among supports (basis): [[2, 3], [0, 4, 5, 6, 7, 8]]
+  relation [2, 3] dims [5, 5] : (1/2) sum (2c_j) T_j has values ['-1', '0', '1'] |support| = 16 support is a flat: False
+    coverage multiplicity histogram {2: 32} ; pairwise |A_i cap A_j|: [[32, 32], [32, 32]] ; triple intersections nonempty: 0
+    common direction space dim 5 ; each T_j U-periodic up to a character: [True, False]
+  relation [0, 4, 5, 6, 7, 8] dims [5, 6, 6, 6, 6, 5] : (1/2) sum (2c_j) T_j has values ['0', '1'] |support| = 40 support is a flat: False
+    coverage multiplicity histogram {2: 160} ; pairwise |A_i cap A_j|: [[32, 0, 16, 16, 0, 0], [0, 64, 16, 32, 0, 16], [16, 16, 64, 0, 32, 0], [16, 32, 0, 64, 16, 0], [0, 0, 32, 16, 64, 16], [0, 16, 0, 0, 16, 32]] ; triple intersections nonempty: 0
+    common direction space dim 4 ; each T_j U-periodic up to a character: [False, True, False, False, True, True]
+deep subsets: 134 ; inclusion-minimal:
+   [2, 3] dims [5, 5] |Sigma| = 2 exps [0, 2]
+   [0, 4, 5, 6, 7, 8] dims [5, 6, 6, 6, 6, 5] |Sigma| = 6 exps [0, 0, 0, 0, 0, 2]
+subsets with two exponent-2 divisors (minimal): [([0, 2, 3, 4, 5, 6, 7, 8], [0, 0, 0, 0, 0, 0, 2, 2])]
+[run_capped] done, peak RSS 0.19 GiB, exit 0

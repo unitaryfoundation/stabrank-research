@@ -1,0 +1,217 @@
+n=4 S=[0] chi=1 decs=1  0s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 6677
+  rep 400/2475: found3 so far 12019
+  rep 600/2475: found3 so far 15697
+  rep 800/2475: found3 so far 19077
+  rep 1000/2475: found3 so far 22631
+  rep 1200/2475: found3 so far 25831
+  rep 1400/2475: found3 so far 29459
+  rep 1600/2475: found3 so far 35372
+  rep 1800/2475: found3 so far 38392
+  rep 2000/2475: found3 so far 41428
+  rep 2200/2475: found3 so far 44490
+  rep 2400/2475: found3 so far 47691
+n=4 S=[1] chi=2 decs=15  91s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 3869
+  rep 400/2475: found3 so far 6402
+  rep 600/2475: found3 so far 7634
+  rep 800/2475: found3 so far 8930
+  rep 1000/2475: found3 so far 10325
+  rep 1200/2475: found3 so far 11626
+  rep 1400/2475: found3 so far 15420
+  rep 1600/2475: found3 so far 16879
+  rep 1800/2475: found3 so far 18079
+  rep 2000/2475: found3 so far 19279
+  rep 2200/2475: found3 so far 20479
+  rep 2400/2475: found3 so far 21700
+n=4 S=[2] chi=2 decs=6  181s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 125
+  rep 400/2475: found3 so far 134
+  rep 600/2475: found3 so far 136
+  rep 800/2475: found3 so far 136
+  rep 1000/2475: found3 so far 136
+  rep 1200/2475: found3 so far 136
+  rep 1400/2475: found3 so far 136
+  rep 1600/2475: found3 so far 136
+  rep 1800/2475: found3 so far 136
+  rep 2000/2475: found3 so far 136
+  rep 2200/2475: found3 so far 136
+  rep 2400/2475: found3 so far 136
+n=4 S=[0, 1] chi=3 decs=197  272s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 1115
+  rep 400/2475: found3 so far 1394
+  rep 600/2475: found3 so far 1604
+  rep 800/2475: found3 so far 1804
+  rep 1000/2475: found3 so far 2004
+  rep 1200/2475: found3 so far 2204
+  rep 1400/2475: found3 so far 3075
+  rep 1600/2475: found3 so far 3275
+  rep 1800/2475: found3 so far 3475
+  rep 2000/2475: found3 so far 3675
+  rep 2200/2475: found3 so far 3875
+  rep 2400/2475: found3 so far 4075
+n=4 S=[0, 2] chi=2 decs=1  368s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 117
+  rep 400/2475: found3 so far 135
+  rep 600/2475: found3 so far 135
+  rep 800/2475: found3 so far 135
+  rep 1000/2475: found3 so far 135
+  rep 1200/2475: found3 so far 135
+  rep 1400/2475: found3 so far 135
+  rep 1600/2475: found3 so far 135
+  rep 1800/2475: found3 so far 135
+  rep 2000/2475: found3 so far 135
+  rep 2200/2475: found3 so far 135
+  rep 2400/2475: found3 so far 135
+n=4 S=[0, 3] chi=3 decs=197  463s
+n=4 S=[0, 4] chi=1 decs=1  463s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 340
+  rep 400/2475: found3 so far 765
+  rep 600/2475: found3 so far 1122
+  rep 800/2475: found3 so far 1348
+  rep 1000/2475: found3 so far 1636
+  rep 1200/2475: found3 so far 1863
+  rep 1400/2475: found3 so far 2215
+  rep 1600/2475: found3 so far 3956
+  rep 1800/2475: found3 so far 4156
+  rep 2000/2475: found3 so far 4356
+  rep 2200/2475: found3 so far 4556
+  rep 2400/2475: found3 so far 4756
+n=4 S=[1, 2] chi=2 decs=1  554s
+n=4 S=[1, 3] chi=1 decs=1  554s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 1
+  rep 400/2475: found3 so far 1
+  rep 600/2475: found3 so far 1
+  rep 800/2475: found3 so far 1
+  rep 1000/2475: found3 so far 1
+  rep 1200/2475: found3 so far 1
+  rep 1400/2475: found3 so far 1
+  rep 1600/2475: found3 so far 1
+  rep 1800/2475: found3 so far 1
+  rep 2000/2475: found3 so far 1
+  rep 2200/2475: found3 so far 1
+  rep 2400/2475: found3 so far 1
+n=4 S=[0, 1, 2] chi=3 decs=1  645s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 989
+  rep 400/2475: found3 so far 1233
+  rep 600/2475: found3 so far 1436
+  rep 800/2475: found3 so far 1636
+  rep 1000/2475: found3 so far 1836
+  rep 1200/2475: found3 so far 2036
+  rep 1400/2475: found3 so far 2236
+  rep 1600/2475: found3 so far 3018
+  rep 1800/2475: found3 so far 3218
+  rep 2000/2475: found3 so far 3418
+  rep 2200/2475: found3 so far 3618
+  rep 2400/2475: found3 so far 3818
+n=4 S=[0, 1, 3] chi=2 decs=1  736s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 10832
+  rep 400/2475: found3 so far 22513
+  rep 600/2475: found3 so far 33253
+  rep 800/2475: found3 so far 42313
+  rep 1000/2475: found3 so far 50976
+  rep 1200/2475: found3 so far 58399
+  rep 1400/2475: found3 so far 67017
+  rep 1600/2475: found3 so far 80819
+  rep 1800/2475: found3 so far 88356
+  rep 2000/2475: found3 so far 97181
+  rep 2200/2475: found3 so far 104708
+  rep 2400/2475: found3 so far 112950
+n=4 S=[0, 1, 4] chi=2 decs=36  829s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 1
+  rep 400/2475: found3 so far 1
+  rep 600/2475: found3 so far 1
+  rep 800/2475: found3 so far 1
+  rep 1000/2475: found3 so far 1
+  rep 1200/2475: found3 so far 1
+  rep 1400/2475: found3 so far 1
+  rep 1600/2475: found3 so far 1
+  rep 1800/2475: found3 so far 1
+  rep 2000/2475: found3 so far 1
+  rep 2200/2475: found3 so far 1
+  rep 2400/2475: found3 so far 1
+n=4 S=[0, 2, 3] chi=3 decs=1  924s
+n=4 S=[0, 2, 4] chi=1 decs=1  924s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 1073
+  rep 400/2475: found3 so far 1355
+  rep 600/2475: found3 so far 1555
+  rep 800/2475: found3 so far 1785
+  rep 1000/2475: found3 so far 2027
+  rep 1200/2475: found3 so far 2227
+  rep 1400/2475: found3 so far 2446
+  rep 1600/2475: found3 so far 3286
+  rep 1800/2475: found3 so far 3486
+  rep 2000/2475: found3 so far 3686
+  rep 2200/2475: found3 so far 3886
+  rep 2400/2475: found3 so far 4086
+n=4 S=[1, 2, 3] chi=2 decs=1  1018s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 1016
+  rep 400/2475: found3 so far 1259
+  rep 600/2475: found3 so far 1471
+  rep 800/2475: found3 so far 1671
+  rep 1000/2475: found3 so far 1871
+  rep 1200/2475: found3 so far 2071
+  rep 1400/2475: found3 so far 2271
+  rep 1600/2475: found3 so far 3098
+  rep 1800/2475: found3 so far 3298
+  rep 2000/2475: found3 so far 3498
+  rep 2200/2475: found3 so far 3698
+  rep 2400/2475: found3 so far 3898
+n=4 S=[0, 1, 2, 3] chi=2 decs=1  1115s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 12
+  rep 400/2475: found3 so far 19
+  rep 600/2475: found3 so far 19
+  rep 800/2475: found3 so far 20
+  rep 1000/2475: found3 so far 20
+  rep 1200/2475: found3 so far 20
+  rep 1400/2475: found3 so far 35
+  rep 1600/2475: found3 so far 64
+  rep 1800/2475: found3 so far 64
+  rep 2000/2475: found3 so far 64
+  rep 2200/2475: found3 so far 64
+  rep 2400/2475: found3 so far 64
+n=4 S=[0, 1, 2, 4] chi=3 decs=69  1212s
+36720 states, 2475 orbit representatives
+  rep 0/2475: found3 so far 0
+  rep 200/2475: found3 so far 1042
+  rep 400/2475: found3 so far 1322
+  rep 600/2475: found3 so far 1522
+  rep 800/2475: found3 so far 1757
+  rep 1000/2475: found3 so far 2001
+  rep 1200/2475: found3 so far 2201
+  rep 1400/2475: found3 so far 2438
+  rep 1600/2475: found3 so far 3259
+  rep 1800/2475: found3 so far 3459
+  rep 2000/2475: found3 so far 3659
+  rep 2200/2475: found3 so far 3859
+  rep 2400/2475: found3 so far 4062
+n=4 S=[0, 1, 3, 4] chi=2 decs=1  1304s
+n=4 S=[0, 1, 2, 3, 4] chi=1 decs=1  1304s
+wrote attacks/round30-structure/logs/r30_08_base4.pkl
+[run_capped] done, peak RSS 0.16 GiB, exit 0

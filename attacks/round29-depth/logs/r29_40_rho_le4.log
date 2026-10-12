@@ -1,0 +1,8 @@
+n=6 flats=26387
+    |G|=720 orbits=68
+  mod3_0@4: rho_2<=4: True witness_ok=True terms=4
+    |G|=12 orbits=348
+  ring@4: rho_2<=4: True witness_ok=True terms=4
+    |G|=36 orbits=291
+  maj@4: rho_2<=4: False witness_ok=None terms=None
+[run_capped] done, peak RSS 0.05 GiB, exit 0

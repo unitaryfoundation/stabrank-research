@@ -4,7 +4,7 @@ aliases: [S0159]
 kind: question
 title: do hereditarily rigid uniformly deep webs with a single extra F2-dependence have depth at most 2?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0110, S0140, S0441, S0443]
@@ -32,3 +32,4 @@ Question 2.12 of route 03. True for $|W|=2$ ([[S0110]]) and for the triangle ([[
 
 - 2026-10-02 created in round 25 by agent 03.
 - 2026-10-05 coordinator: uses re-pointed (S0145 -> S0441, S0148 -> S0443) after round 26 referee 05 deprecated the old cards (`attacks/round26-towers/05-referee-r25-03.md`).
+- 2026-10-12 parked by the coordinator (ledger review): a question of the round-25 exchange programme, whose aim, the universal exchange law, is refuted ([[S0664]]); no open card depends on it.

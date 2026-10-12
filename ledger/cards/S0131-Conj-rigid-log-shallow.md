@@ -3,7 +3,7 @@ id: S0131
 aliases: [S0131]
 kind: conjecture
 title: Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V
-status: claimed
+status: stated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -32,3 +32,4 @@ For every rigid stabilizer-spanned $V$ ([[S0120]]) of dimension $M$: $a_{\max}(V
 
 - 2026-10-02 created in round 25 by agent 02.
 - 2026-10-05 claimed by round 26 route 04 (`attacks/round26-towers/00-brief.md`).
+- 2026-10-12 coordinator (ledger review): the round-26 claim lapsed (no route has worked on it since 2026-10-06); status reset to stated. Still open: the two-strand chains of [[S0663]] that refute [[S0426]] are not rigid, since they carry $|\Sigma(V)|=6L>4L+2=\dim V$ stabilizer rays for $L\ge2$ ([[S0641]]).

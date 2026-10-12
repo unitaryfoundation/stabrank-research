@@ -31,3 +31,4 @@ The telescoping identity $c_k(w_{k-1}+\sum_au'^k_a)=2c_k\epsilon_k\mathbf 1_{Z_k
 ## History
 
 - 2026-10-06 created in round 28 by route 02.
+- 2026-10-10 round 29: the round-28 "catch-up" is explained ([[S0660]]: level $0$ resets under an $\epsilon$-matching $q_0$, and $\mathbb F_2^5$ has room for only three halvings); two-strand chains keep the full presented depth $2(L+1)$ ([[S0662]], [[S0663]], refereed), so sign chains give $A(M)\ge M/2-1$ ([[S0664]]) and refute [[S0426]], [[S0132]], [[S0156]], [[S0157]], [[S0388]]. Route 02's half-flip and random chains reach $a_{\max}=16$ at $M=34$ (`attacks/round29-depth/02-sign-chains.md`).

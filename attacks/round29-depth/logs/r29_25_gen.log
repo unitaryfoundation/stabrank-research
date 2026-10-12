@@ -1,0 +1,6 @@
+t1 (x) t1 (control, expect rank 3): rank<=2 spans 0; rank-3 decompositions found 1 (after 96 first pieces) witness (635, 4915, 1275) coef [-1.-1.j -1.+0.j -1.-1.j] (2s)
+random psi in span(h2,h3), 3 rays (control, expect rank 3): rank<=2 spans 0; rank-3 decompositions found 1 (after 606 first pieces) witness (2675, 4931, 4211) coef [ 0.313946+0.419889j -0.754909+1.075486j -0.137639-0.419889j] (14s)
+random psi 0 in rigid V1 = span(1, i^x1 (-1)^x2): rank<=2 spans 0; rank-3 decompositions found 0 (after 25245 first pieces) witness None coef None (507s)
+random psi 1 in rigid V1 = span(1, i^x1 (-1)^x2): rank<=2 spans 0; rank-3 decompositions found 0 (after 25245 first pieces) witness None coef None (981s)
+done 981s
+[run_capped] done, peak RSS 0.10 GiB, exit 0

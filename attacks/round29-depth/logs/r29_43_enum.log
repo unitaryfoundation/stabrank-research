@@ -1,0 +1,5 @@
+n=4 mod 0: 36720 states (BFS), 2475 S_n-orbit reps
+rank-2: 0 decompositions (orbit-weighted count 0/2 = 0.0); depth counts {}
+rank-3: 197 decompositions (orbit-weighted count 591/3 = 197.0); depth counts {0: 115, 2: 82}
+wrote attacks/round29-depth/data/r29_43_enum_n4_mod0.json
+[run_capped] done, peak RSS 0.14 GiB, exit 0

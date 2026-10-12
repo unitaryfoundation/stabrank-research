@@ -3,14 +3,14 @@ id: S0422
 aliases: [S0422]
 kind: lemma
 title: A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0100, S0392]
 related: [S0421, S0381, S0106]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
-referees: []
+referees: [attacks/round29-depth/25-referee-wave.md]
 superseded_by:
 tags: [exact, 2-adic, lattice]
 statement_sha: f20a87831aa0acfa
@@ -32,3 +32,4 @@ A stabilizer state restricted to a coordinate hyperplane is a stabilizer state o
 
 - 2026-10-05 created in round 26 by agent 04 (route 04).
 - 2026-10-06 round 27: `uses:` re-pointed from the question S0106 to the definition card S0392 (only the notation A(M) is used); S0106 kept in related.
+- 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 3): slice argument for $L_S(V')$ and coordinatewise integrality for $L_{V'}$ re-derived; checked exactly on $V_2$ ($[0,2]\to[0,0,2]$) and $V_1\otimes V_2$ ($[0,1,2,3]\to[0,0,1,2,3]$) by `scripts/r29_25_amax.py`. Status set to refereed.

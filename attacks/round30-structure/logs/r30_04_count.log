@@ -1,0 +1,2 @@
+phi=phi:0,0,1,3 deep vectors 56880, classes 24128; with UB >= 6: 17248 vectors, 7176 classes, 4536 up to c -> i c
+[run_capped] done, peak RSS 0.04 GiB, exit 0

@@ -1,0 +1,9 @@
+  delta_{7,2}, r = 6, point of weight 0: TIMEOUT  2400.0s
+  delta_{7,2}, r = 6, point of weight 1: UNSAT  2300.2s
+  delta_{7,2}, r = 6, point of weight 2: TIMEOUT  2400.0s
+  delta_{7,2}, r = 6, point of weight 3: TIMEOUT  2400.0s
+  delta_{7,2}, r = 6, point of weight 4: TIMEOUT  2400.0s
+  delta_{7,2}, r = 6, point of weight 5: TIMEOUT  2400.0s
+  delta_{7,2}, r = 6, point of weight 6: TIMEOUT  2400.0s
+  delta_{7,2}, r = 6, point of weight 7: TIMEOUT  2400.0s
+[run_capped] done, peak RSS 0.03 GiB, exit 0

@@ -1,0 +1,33 @@
+---
+id: S0723
+aliases: [S0723]
+kind: theorem
+title: e_min(1_{Lambda_3}) = 2 on F_2^6
+status: proved
+priority: normal
+date: 2026-10-10
+round: attacks/round29-depth
+uses: [S0004, S0041, S0100, S0101, S0181, S0342, S0346, S0349]
+related: [S0182, S0726]
+proofs: [attacks/round29-depth/06-layer-depth.md, attacks/round25-exchange/05-small-rank-ground-truth.md, scripts/r29_06_layer.py]
+referees: []
+superseded_by:
+tags: [Dicke, exact, 2-adic, exchange, rank-2]
+lean:
+---
+
+## Statement
+
+On $\mathbb F_2^6$, $e^{\min}(\mathbf 1_{\Lambda_3})=2$.
+
+## Description
+
+Cards round 25 Prop 5.1 (every rank-2 decomposition of $D^6_3$ is the same-flat pair $\frac12(\mathbf 1_{O_6}-(-1)^{e_2}\mathbf 1_{O_6})$, depth exactly $2$), which was never carded. Independent lower bound: [[S0346]](1) with $\rho_2(\delta_{6,3})=3>2=\chi$ ([[S0342]]). Exact computation of the Lean witness span `DickeD63Rank2`: $\lvert\Sigma(V)\rvert=2$, exponents $[0,2]$, $e^{\min}(V,t)=2$. This is the mechanism of [[S0181]] and [[S0182]].
+
+## Evidence
+
+Route file Section 3; round 25 route 05 Prop 5.1; `uv run --with numpy python scripts/r29_06_layer.py D63`.
+
+## History
+
+- 2026-10-10 created in round 29 by route 06.

@@ -3,14 +3,14 @@ id: S0182
 aliases: [S0182]
 kind: theorem
 title: e_min of the mod-4 indicator 1_{|x| = 1 mod 4} is 2 for n >= 7 and 0 for n <= 6
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100, S0110, S0180, S0181]
-related: [S0109, S0057]
+related: [S0109, S0242, S0403, S0824, S0057]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
-referees: []
+referees: [attacks/round29-depth/24-referee-r25-05.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rank-2, sieve]
 statement_sha: 9a9a2a3223da3f20
@@ -28,6 +28,9 @@ Settles route 01's conjecture (Cor 5.2 of `01-basis-exchange.md`, [[S0109]]): tr
 
 `attacks/round25-exchange/05-small-rank-ground-truth.md` section 3 (Lemma 3.0, Theorem 3.1).
 
+Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0182). Exact check `uv run --with numpy python scripts/r29_24_mod4.py`: the four decompositions for $n=3..6$ are sums of two stabilizer pieces with coefficients $1$ equal to $\mathbf 1_{S_n}$; largest flats inside $S_n$ have dimension $m=1,1,1,2,2,3$ for $n=3..8$, so $|S_n|\ge2^{m+2}$ exactly from $n=7$ ($28\ge16$, $64\ge32$). At $n=7$ the bound $m\le\lfloor n/2\rfloor=3$ alone would not suffice ($32>28$); $m(S_7)=2$ is needed and holds. Consistent with [[S0403]] (the sieve pair is the only rank-attaining decomposition for $n\ge7$) and [[S0242]] (the fixed sieve span has $e^{\min}(V,\cdot)=2$ for every $n\ge5$, compatible with $e^{\min}=0$ over other spans at $n\le6$).
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 05.
+- 2026-10-10 refereed Correct by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): isotropy bound, counting for $n\ge7$, the $n\le6$ decompositions and $m(S_7)=2$ re-derived and checked exactly. Statement unchanged. Status set to refereed.

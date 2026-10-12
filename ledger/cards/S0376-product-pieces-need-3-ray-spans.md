@@ -3,14 +3,14 @@ id: S0376
 aliases: [S0376]
 kind: lemma
 title: three product pieces for psi tensor psi' force both factors into 3-ray spans
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001]
 related: [S0374, S0377, S0123, S0134]
 proofs: [attacks/round26-towers/01-tower-rank.md]
-referees: []
+referees: [attacks/round29-depth/25-referee-wave.md]
 superseded_by:
 tags: [exact, tensor, multiplicativity, rigid]
 statement_sha: 6bb98dd651d647a3
@@ -32,3 +32,4 @@ The converse of the symmetric-square lemma [[S0374]] for product pieces. Proof (
 
 - 2026-10-05 created and proved in round 26 by agent 01.
 - 2026-10-06 renumbered from S0362 to S0376 at the merge with origin/main, whose Dicke reduction cards already occupy S0350 to S0373.
+- 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 2): proof re-derived; one compressed step made explicit there: $\alpha_1\propto\alpha_2$ is excluded by the first part of the argument with the two registers exchanged (two terms with independent $\alpha$'s force $\psi'\propto\beta_3$ or $c_3=0$). Status set to refereed.

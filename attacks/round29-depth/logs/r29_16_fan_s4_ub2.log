@@ -1,0 +1,4 @@
+fan m=7 L=2 s=4 rand trial 0 M=22 K=29 a_max=6 |Sigma|=70 n01=1295 (checked 1295) blocks=ok pred=19 maxUB=19 max_emin=6 emin->maxUB={0: 9, 2: 8, 4: 9, 6: 19} notExcluded=0 maxemin_notExcl=None 1.6s
+fan m=7 L=2 s=4 rand trial 1 M=22 K=29 a_max=6 |Sigma|=70 n01=2495 (checked 2495) blocks=ok pred=19 maxUB=20 max_emin=6 emin->maxUB={0: 10, 2: 9, 4: 8, 6: 20} notExcluded=0 maxemin_notExcl=None 2.8s
+fan m=7 L=2 s=4 rand trial 2 M=22 K=29 a_max=6 |Sigma|=70 n01=1423 (checked 1423) blocks=ok pred=19 maxUB=19 max_emin=6 emin->maxUB={0: 10, 2: 9, 4: 10, 6: 19} notExcluded=0 maxemin_notExcl=None 1.8s
+[run_capped] done, peak RSS 0.05 GiB, exit 0

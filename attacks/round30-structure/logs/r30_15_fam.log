@@ -1,0 +1,22 @@
+trial   0  M=10 mu=4 N= 51  e_B=2  e_cell=2 (116)  e_half=2 (232)  2ceil(log2 mu)=4
+trial   1  M=10 mu=4 N= 77  e_B=1  e_cell=1 (186)  e_half=1 (168)  2ceil(log2 mu)=4
+trial   2  M=10 mu=4 N= 67  e_B=2  e_cell=2 (155)  e_half=2 (132)  2ceil(log2 mu)=4
+trial   3  M=10 mu=4 N= 64  e_B=1  e_cell=1 (147)  e_half=1 (133)  2ceil(log2 mu)=4
+trial   4  M=10 mu=4 N= 49  e_B=2  e_cell=2 (111)  e_half=2 (95)  2ceil(log2 mu)=4
+trial   5  M=10 mu=4 N= 75  e_B=2  e_cell=2 (188)  e_half=2 (172)  2ceil(log2 mu)=4
+trial   6  M=10 mu=4 N= 71  e_B=0  e_cell=0 (167)  e_half=0 (136)  2ceil(log2 mu)=4
+trial   7  M=10 mu=4 N= 74  e_B=1  e_cell=1 (181)  e_half=1 (169)  2ceil(log2 mu)=4
+trial   8  M=10 mu=4 N= 73  e_B=2  e_cell=2 (179)  e_half=2 (191)  2ceil(log2 mu)=4
+trial   9  M=10 mu=4 N= 89  e_B=0  e_cell=0 (225)  e_half=0 (223)  2ceil(log2 mu)=4
+trial  10  M=10 mu=4 N= 84  e_B=0  e_cell=0 (210)  e_half=0 (274)  2ceil(log2 mu)=4
+trial  11  M=10 mu=4 N= 76  e_B=1  e_cell=1 (186)  e_half=0 (173)  2ceil(log2 mu)=4
+trial  12  M=10 mu=4 N= 83  e_B=2  e_cell=2 (202)  e_half=2 (194)  2ceil(log2 mu)=4
+trial  13  M=10 mu=4 N= 62  e_B=2  e_cell=2 (143)  e_half=2 (122)  2ceil(log2 mu)=4
+trial  14  M=10 mu=4 N= 89  e_B=1  e_cell=0 (227)  e_half=0 (257)  2ceil(log2 mu)=4
+trial  15  M=10 mu=4 N= 79  e_B=0  e_cell=0 (194)  e_half=0 (308)  2ceil(log2 mu)=4
+trial  16  M=10 mu=4 N= 61  e_B=2  e_cell=2 (144)  e_half=2 (91)  2ceil(log2 mu)=4
+trial  17  M=10 mu=4 N= 77  e_B=2  e_cell=2 (187)  e_half=2 (90)  2ceil(log2 mu)=4
+trial  18  M=10 mu=4 N= 44  e_B=1  e_cell=1 (95)  e_half=1 (64)  2ceil(log2 mu)=4
+trial  19  M=10 mu=4 N= 79  e_B=1  e_cell=1 (200)  e_half=1 (324)  2ceil(log2 mu)=4
+mu=4: max e_B=2, max e_cell=2, max e_half=2
+[run_capped] done, peak RSS 0.04 GiB, exit 0

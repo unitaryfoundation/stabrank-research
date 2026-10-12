@@ -3,7 +3,7 @@ id: S0157
 aliases: [S0157]
 kind: conjecture
 title: universal exchange law, log form: e_min(t) <= C(1 + log_2 chi(t)) for every integral t
-status: stated
+status: refuted
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -28,7 +28,10 @@ Conjecture 4.4 (log form) of route 03. By [[S0155]] it implies $\chi(D^n_5)=\Ome
 
 `attacks/round25-exchange/03-compression.md` §3.2 (Remark 3.8) and §4.
 
+Counterexample (2026-10-10): integral $t$ with $\chi(t)=4L+2$ and $e^{\min}(t)=2L+2$ for every $L\ge1$ ([[S0665]], from the two-strand chains [[S0663]] through [[S0381]]).
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 03.
 - 2026-10-03 the implication to [[S0045]] is carded as [[S0359]].
+- 2026-10-10 **refuted** in round 29 route 03 (referee route 12): [[S0665]]. The reductions [[S0359]], [[S0633]] stand with a false hypothesis; the $0/1$ log form ($A_{01}(M)\le C\log M$) is untouched.
