@@ -1,0 +1,47 @@
+---
+id: S2962
+aliases: [S2962]
+kind: theorem
+title: "Unconditional arbitrary-mu0 hybrid downward-induction swap and kernel pruning sharpening S2763"
+status: proved
+priority: high
+created: 2026-10-22
+date: 2026-10-22
+round: attacks/round31-argon
+uses: [S0001, S2142, S2240, S2303, S2341, S2420, S2421, S2422, S2545, S2560, S2620, S2621, S2622, S2760, S2761, S2762, S2763, S2781, S2782, S2783, S2960, S2961]
+assumes: []
+concludes: []
+related: [S0023, S0045, S0351, S0622, S2149, S2963, S2964, S2965]
+proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
+referees: []
+tags: [dicke, downward-induction, swap-heavy-branch, arbitrary-mu0, sinha-lovitz, reed-muller, column-classes]
+---
+
+## Statement
+
+In the setting of `S2961`, fix any integer $\mu_0 \ge 1$ and define recursively from $m = \mu_0 + 1$ down to $m = 1$:
+$$d_{\mathrm{cut}}^{\mathrm{SL-RM}}(\mu_0 + 1) := T_*, \qquad d_{\mathrm{cut}}^{\mathrm{SL-RM}}(m) := d_{\mathrm{cut}}^{\mathrm{SL-RM}}(m + 1) + \lceil b^*(m) \rceil + \lceil \log_2 M \rceil + 1 \quad (1 \le m \le \mu_0),$$
+so that explicitly
+$$d_{\mathrm{cut}}^{\mathrm{SL-RM}}(m) = T_* + \sum_{j=m}^{\mu_0} \lceil b^*(j) \rceil + (\mu_0 - m + 1)\big(\lceil \log_2 M \rceil + 1\big),$$
+where $\lceil b^*(1) \rceil = 0$, $\lceil b^*(2) \rceil = 2$, and $\lceil b^*(j) \rceil = \min(3(j-1), \lceil 12\sqrt{j\log_2(2j)} \rceil)$ for $j \ge 3$ (so $\sum_{j=1}^{\mu_0} \lceil b^*(j) \rceil = 0, 2, 8, 17, 29, 83$ for $\mu_0 = 1, 2, 3, 4, 5, 8$ vs. $3, 9, 18, 30, 45, 108$ in `S2763`, and $O(\mu_0^{3/2}\sqrt{\log \mu_0})$ asymptotically). Let $T \subseteq H$ ($1 \le |T| \le \mu_0$) be a flat-closed active subset with $x_0 \in (C_T^H \setminus U_{\le T_*}) \cap \Lambda_k$, and suppose every proper flat-closed superset $T' \supsetneq T$ meeting $E_{\ker}^{(0)}(x_0) \setminus U_{\le T_*}$ satisfies $\dim(E_{\ker}^{(0)}(x_0) \cap A_{T'}) \le d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T| + 1)$ (which holds unconditionally whenever $\dim A_{T'} \le d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T| + 1)$ under `S2783(2)` / `S2622(2)`, or by direct downward induction inside $E_{\ker}^{(0)}(x_0)$ via `S2961(2)` whenever $E_{\ker}^{(0)}(x_0) \setminus U_{\le T_*}$ avoids $\mathrm{Ov}_{\mu_0+1}(H)$ and all active $T' \supsetneq T$ on $E_{\ker}^{(0)}(x_0) \setminus U_{\le T_*}$ satisfy $g_{T'}^H|_{E_{T'}} \not\equiv 0$ or $P_{T', E_{T'}}^{\mathrm{bad}} \not\equiv 0$). Then:
+
+1. **(Pointwise Zero-Support Kernel and Swap-Dimension Cap Without Binomial Threshold):** At every active in-layer point $x_0 \in (C_T^H \setminus U_{\le T_*}) \cap \Lambda_k$, the upward zero-support kernel subflat $E_{\ker}^{(0)}(x_0) \subseteq A_T$ and zero-support even-swap subflat $E_{\mathrm{pair}}^{(0)}(x_0) \subseteq A_T$ satisfy
+   $$\dim E_{\mathrm{pair}}^{(0)}(x_0) \le \dim E_{\ker}^{(0)}(x_0) \le d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T| + 1) + \lceil b^*(T, E_0) \rceil + \lceil \log_2 M \rceil \le d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T|) - 1 < d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T|),$$
+   requiring zero $2^{d - b^*(|T|) - 1} > D_k(d)$ threshold on $E_{\ker}^{(0)}(x_0)$.
+
+2. **(Unconditional Cap on $s_0(A_T)$, $d_{\mathrm{pair}}(A_T)$, $s_{\max}(A_T)$, and Minimum Non-Zero Column-Class Count $|\mathcal{V}_{\mathrm{nz}}(A_T)|$):** Whenever $(C_T^H \setminus U_{\le T_*}) \cap \Lambda_k \ne \emptyset$, the intersection flat $A_T$ satisfies
+   $$d_{\ker}(A_T) = s_0(A_T) + d_{\mathrm{pair}}(A_T) \le d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T|) + k - 1, \qquad d_{\mathrm{pair}}(A_T) \le d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T|) + k - 1, \qquad s_{\max}(A_T) \le d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T|) + k,$$
+   and the number of distinct non-zero column equivalence classes of $A_T$ satisfies
+   $$|\mathcal{V}_{\mathrm{nz}}(A_T)| = n - d_{\ker}(A_T) \ge n - d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T|) - k + 1.$$
+
+## Description
+
+Upgrades `S2763` by replacing `S2142`/`S2422`'s $3m$ degree bound with the valuation-free relative-phase / Sinha-Lovitz hybrid exponent $b^*(m)$ (`S2620`, `S2782`, `S2783`) and the deeper-subflat zero-$\Lambda_k$-overhead law (`S2961`). This completely removes the $\mu_0 \le 6$ restriction from `S2763`, saves $7, 10, 13, 16, 25$ dimensions in the cutoff $d_{\mathrm{cut}}^{\mathrm{SL-RM}}(1)$ at $\mu_0 = 2, 3, 4, 5, 8$, and establishes a universal lower bound $|\mathcal{V}_{\mathrm{nz}}(A_T)| \ge n - d_{\mathrm{cut}}^{\mathrm{SL-RM}}(|T|) - k + 1$ on the number of distinct non-zero column classes of every active cell flat $A_T$.
+
+## Evidence
+
+Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Section 3, Theorem 3.1) and verified in `scripts/r31_34_singleton_pinning_cascade_check.py`.
+
+## History
+
+- 2026-10-22: Created and proved in Round 31 Wave 3 by Agent 34.

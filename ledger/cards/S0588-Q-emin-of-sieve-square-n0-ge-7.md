@@ -3,15 +3,15 @@ id: S0588
 aliases: [S0588]
 kind: question
 title: Q - is e_min(t_2 tensor t_2) = 4 for n0 >= 7, i.e. is A_01(4) >= 4?
-status: stated
+status: deprecated
 priority: high
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0125, S0182, S0581, S0585]
 related: [S0386, S0421, S0426, S0373, S0583, S0586]
-proofs: []
+proofs: [attacks/round29-depth/22-A01-four.md]
 referees: []
-superseded_by:
+superseded_by: S1040
 tags: [question, exchange, 0/1-target, sieve, tensor]
 statement_sha: 5c1e9a77f2f33905
 ---
@@ -31,3 +31,4 @@ The first value of $M$ at which $A_{01}(M)<A(M)$ is possible is $M=4$ ($A_{01}(2
 ## History
 
 - 2026-10-06 created in round 28 route 03.
+- 2026-10-10 answered yes by round 29 route 22 ([[S1040]], refereed by route 49): e_min(t_2 tensor t_2) = 4 for n0 >= 7 and A_01(4) >= 4 ([[S1041]]); status deprecated with superseded_by S1040.

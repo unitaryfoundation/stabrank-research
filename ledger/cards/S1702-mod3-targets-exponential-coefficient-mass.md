@@ -2,17 +2,20 @@
 id: S1702
 aliases: [S1702]
 kind: proposition
-title: every decomposition of the MOD_3 targets has coefficient mass L >= L_mu >= delta (sqrt 6 - sqrt 2)^n, exponential in n
+title: "every decomposition of the MOD_3 targets has coefficient mass L >= L_mu >= delta (sqrt 6 - sqrt 2)^n, exponential in n"
 status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S1340, S1701]
-related: [S1483, S1700, S1703, S1704, S1421]
+assumes: []
+concludes: []
+related: [S1483, S1700, S1703, S1704, S1421, S2301, S2304, S2305]
 proofs: [attacks/round30-structure/05-approx-degree-linear.md]
 referees: [attacks/round30-structure/11-referee-05.md]
-superseded_by:
+superseded_by: 
 tags: [coefficients, extent, MOD3, obstruction, round30]
+lean:
 statement_sha: 454f6e3f1c223fa9
 ---
 

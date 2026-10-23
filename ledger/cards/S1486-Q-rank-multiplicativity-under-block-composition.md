@@ -3,15 +3,15 @@ id: S1486
 aliases: [S1486]
 kind: question
 title: rank under block composition - is chi(F o g) >= (chi(F) chi(g))^c for 0/1 functions F, g, the one test case for S1425
-status: stated
+status: deprecated
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0314]
-related: [S1425, S1423]
-proofs: []
+related: [S1425, S1423, S1960, S1964, S1966]
+proofs: [attacks/round30-structure/18-block-composition.md]
 referees: [attacks/round29-depth/45-referee-44.md]
-superseded_by:
+superseded_by: S1960
 tags: [question, composition, approximate-degree, round29]
 lean:
 statement_sha: 8f7737d0d06f800f

@@ -3,7 +3,7 @@ id: S0589
 aliases: [S0589]
 kind: computation
 title: 0/1 targets on at most 4 qubits - chi <= 3 always; e_min = 2 exactly for u' tensor u' and 1_{|x|<=2}, else 0
-status: refereed
+status: deprecated
 priority: normal
 date: 2026-10-06
 round: attacks/round28-amax
@@ -11,7 +11,7 @@ uses: [S0001, S0100, S0101, S0180, S0181]
 related: [S0183, S0583, S0584, S0585, S0588]
 proofs: [attacks/round28-amax/03-target-relative.md]
 referees: [attacks/round28-amax/06-referee-r28.md]
-superseded_by:
+superseded_by: S1860
 tags: [exact, computation, 0/1-target, exchange, classification]
 statement_sha: 694ad0aac5380959
 ---
@@ -32,3 +32,4 @@ Exact enumeration: $\chi\le2$ by the combinatorial criterion of [[S0180]]/[[S018
 
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): independent classification (`scripts/r28_06_classify.py`, log `attacks/round28-amax/data/r28_06_classify.log`): 32 $AGL(4,2)$-orbits, $\chi$ of every class decided exactly without the combinatorial criterion, all $3$-spans of the 11 classes with $\chi=3$ enumerated without symmetry reduction; exactly $u'\otimes u'$ and $\{|x|\le2\}$ have $e^{\min}=2$, all spans have depth $\le2$; 3-qubit clause checked by hand.
+- 2026-10-10 deprecated and superseded by [[S1860]] (round 30 routes 08 and 13): the chi=2 class of the 10-point quadric 1_{Lambda_2 u Lambda_3} on F_2^4 also has e_min = 2 ([[S1760]]), giving three classes with e_min = 2 instead of two.

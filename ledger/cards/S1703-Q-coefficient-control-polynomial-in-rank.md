@@ -2,17 +2,20 @@
 id: S1703
 aliases: [S1703]
 kind: question
-title: coefficient control - does every 0/1 vector have a decomposition with measure-weighted mass L_mu <= C chi^gamma
+title: "coefficient control - does every 0/1 vector have a decomposition with measure-weighted mass L_mu <= C chi^gamma"
 status: stated
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001]
-related: [S1700, S1702, S1704, S1483, S1425, S0340, S0180]
+assumes: []
+concludes: []
+related: [S1700, S1702, S1704, S1483, S1425, S0340, S0180, S2301, S2304, S2305]
 proofs: []
 referees: [attacks/round30-structure/11-referee-05.md]
-superseded_by:
+superseded_by: 
 tags: [question, coefficients, extent, round30]
+lean:
 statement_sha: 950c750154bbe8b1
 ---
 

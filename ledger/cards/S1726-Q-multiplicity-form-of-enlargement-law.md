@@ -36,3 +36,4 @@ Interpolates between what is proved and what is conjectured. Since $\mu(V)\le M$
   - $\mu(V)=M$ for towers of half-rank $\ge2$, with the slice argument (every stabilizer state of the span has full support).
 
   Stays stated.
+- 2026-10-10 round 30 route 15 (refereed by route 21): proved on quadric towers with C=1, C0=2 ([[S1904]]), on products of bounded-multiplicity factors in terms of mu_B ([[S1903]]), and under full local ratio images ([[S1905]]); reduced to cell closure [[S1908]] and tower multiplicity [[S1907]] under [[S1906]].

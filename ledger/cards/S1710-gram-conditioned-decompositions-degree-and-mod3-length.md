@@ -2,17 +2,20 @@
 id: S1710
 aliases: [S1710]
 kind: proposition
-title: Gram-conditioned decompositions - extent <= r/lambda_min, so deg_eps = O(sqrt(r/lambda) log); MOD_3 needs r >= lambda delta (8 - 4 sqrt 3)^n
+title: "Gram-conditioned decompositions - extent <= r/lambda_min, so deg_eps = O(sqrt(r/lambda) log); MOD_3 needs r >= lambda delta (8 - 4 sqrt 3)^n"
 status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S1700, S1702]
-related: [S0340, S1421, S1425, S1703, S1704, S1420]
+assumes: []
+concludes: []
+related: [S0340, S1421, S1425, S1703, S1704, S1420, S2300, S2301, S2304]
 proofs: [attacks/round30-structure/05-approx-degree-linear.md]
 referees: [attacks/round30-structure/11-referee-05.md]
-superseded_by:
+superseded_by: 
 tags: [gram, conditioning, approximate-degree, MOD3, extent, round30]
+lean:
 statement_sha: e1acaa51dca22610
 ---
 

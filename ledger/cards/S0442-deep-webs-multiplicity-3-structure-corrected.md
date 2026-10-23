@@ -36,3 +36,4 @@ Corrected successor of [[S0146]] (round 25 route 03, Prop 2.7). Items (1), (2), 
 ## History
 
 - 2026-10-05 created in round 26 by route 05 (referee of round 25 route 03), superseding S0146.
+- 2026-10-10 item (5) independently re-proved and refereed in two forms in round 30: [[S1920]] (local deep-web form) and [[S1900]] (basis form).

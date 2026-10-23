@@ -2,8 +2,8 @@
 id: S0354
 aliases: [S0354]
 kind: theorem
-title: exact chi(D^n_5) >= n^(2+eps) gives chi(T^m) = Omega(m^(2+eps)), the goal
-status: proved
+title: "exact chi(D^n_5) >= n^(2+eps) gives chi(T^m) = Omega(m^(2+eps)), the goal"
+status: refereed
 priority: normal
 date: 2026-10-03
 round: attacks/dicke-program
@@ -12,9 +12,10 @@ assumes: [S0045]
 concludes: [S0023]
 related: [S0302, S0043, S0352]
 proofs: [writeup/series/01_transfer.tex]
-referees: []
-superseded_by:
+referees: [attacks/round29-depth/09-referee-01.md, attacks/round31-argon/15-referee-round30-waves22-31.md]
+superseded_by: 
 tags: [Dicke, transfer, T-state, exact, reduction]
+lean:
 statement_sha: f798ea3f85447175
 ---
 

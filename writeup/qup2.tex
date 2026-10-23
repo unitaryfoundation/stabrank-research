@@ -34,7 +34,7 @@
 \maketitle
 
 \begin{abstract}
-A \emph{quadratic phase} on $\F_2^n$ is a function $i^{a(x)}$ with $a(x) = m\cdot x+2q(x)\in\Z_4$, $m\in\Z_4^n$, $q$ a quadratic polynomial; these are the amplitude functions of full-support stabilizer states. The classical uncertainty principle says that a nonzero combination of $s$ characters is nonzero on at least a $1/s$ fraction of $\F_2^n$. We prove that a nonzero combination $g$ of $s$ quadratic phases satisfies $\abs{g(x)}^2\le 2^{2d+\ell'}\E\abs g^2$ for every $x$, where $d\le s-1$ is the number of independent bilinear forms and $\ell'$ the number of independent characters among the $\Z_4$-relations of the phases; in particular $g$ is nonzero on at least a $2^{-3(s-1)}$ fraction of $\F_2^n$ ($2^{-2(s-1)}$ for real phases), independently of $n$, and on at least a $1/(2s)$ fraction whenever the relations have high rank. The example $\mathbf 1[x = 0] = \prod_{i}\tfrac12\big(1+(-1)^{x_{2i-1}\vee x_{2i}}\big)$ shows that the fraction can be as small as $s^{-2}$ and that the parameters $d,\ell'$ are sharp. On $\mathbf 1[x=0]$ the theorem reproduces the Chevalley--Warning bound $n/2$ of Williams for the quadratic sparsity of AND; a polynomial bound $s^{-O(1)}$ would prove the quadratic uncertainty conjecture of Filmus et al.\ and Williams.
+A \emph{quadratic phase} on $\F_2^n$ is a function $i^{a(x)}$ with $a(x) = m\cdot x+2q(x)\in\Z_4$, $m\in\Z_4^n$, $q$ a quadratic polynomial; these are the amplitude functions of full-support stabilizer states. The classical uncertainty principle says that a nonzero combination of $s$ characters is nonzero on at least a $1/s$ fraction of $\F_2^n$. We prove that a nonzero combination $g$ of $s$ quadratic phases satisfies $\abs{g(x)}^2\le 2^{2d+\ell'}\E\abs g^2$ for every $x$, where $d\le s-1$ is the number of independent bilinear forms and $\ell'$ the number of independent characters among the $\Z_4$-relations of the phases; in particular $g$ is nonzero on at least a $2^{-3(s-1)}$ fraction of $\F_2^n$ ($2^{-2(s-1)}$ for real phases), independently of $n$, and on at least a $1/(2s)$ fraction whenever the relations have high rank. The example $\mathbf 1[x = 0] = \prod_{i}\tfrac12\big(1+(-1)^{x_{2i-1}\vee x_{2i}}\big)$ shows that the fraction can be as small as $s^{-2}$ and that the parameters $d,\ell'$ are sharp. On $\mathbf 1[x=0]$ the fibre bound alone reproduces the Chevalley--Warning bound $n/2$ of Williams for the quadratic sparsity of AND, while combining with the recent subexponential Clifford rank--norm inequality of Sinha and Lovitz (\texttt{arXiv:2610.06819}) replaces $2^{2d+\ell'}$ by $\min(2^{2d+\ell'},2^{12\sqrt{s\log_2(2s)}})$ and yields $\fs(\lvert0^n\rangle),\fs^{\mathrm{real}}(\lvert0^n\rangle)=\Omega(n^2/\log n)$; a polynomial bound $s^{-O(1)}$ would prove the exponential quadratic uncertainty conjecture of Filmus et al.\ and Williams.
 \end{abstract}
 
 \section{Setting}
@@ -166,10 +166,24 @@ Theorem~\ref{thm:main}(ii) with $\Pr[g\ne0] = 2^{-n}$ and Lemma~\ref{lem:params}
 
 The real-phase bound is Williams' $n/2$ \cite{Williams}, obtained there from the Chevalley--Warning theorem; its generalisation to nonclassical polynomials of higher degree is Theorem~6.2 of \cite{Labib}. The conjecture that $\fs^{\mathrm{real}}(\lvert0^n\rangle)\ge 2^{\Omega(n)}$ (equivalently, that AND needs exponentially many quadratic phases) is the ``quadratic uncertainty principle'' of \cite{FHHMOSWW,Williams}; see also \cite{PSV,Labib}. Since $\mathbf 1[x=0]$ is a combination of quadratic phases with support density $2^{-n}$, any uncertainty principle of the form $\Pr[g\ne0]\ge\phi(s)$ gives $\fs(\lvert0^n\rangle)\ge\phi^{-1}(2^{-n})$. Therefore:
 \begin{itemize}[nosep]
-\item Theorem~\ref{thm:main}(ii) is, on $\mathbf 1[x=0]$, exactly the state of the art (linear in $n$).
-\item A bound $\Pr[g\ne0]\ge 2^{-o(s)}$ would give a super-linear lower bound for the quadratic sparsity of AND, open since 2014.
+\item Theorem~\ref{thm:main}(ii) is, on $\mathbf 1[x=0]$, the sharp fibre bound (linear in $n$).
+\item A bound $\Pr[g\ne0]\ge 2^{-o(s)}$ gives a super-linear lower bound for the quadratic sparsity of AND (open since 2014 until \cite{SL26}; see Theorem~\ref{thm:sl} below).
 \item A polynomial bound $\Pr[g\ne0]\ge s^{-C}$ would give $\fs(\lvert0^n\rangle)\ge 2^{n/C}$, i.e.\ the conjecture of \cite{FHHMOSWW,Williams} (for real and for $\Z_4$ phases).
 \end{itemize}
+
+\begin{theorem}[Sinha--Lovitz \cite{SL26}, extended to $\Z_4$-quadratic phases]\label{thm:sl}
+Let $g(x) = \sum_{j=1}^s c_j i^{a_j(x)}$ be a nonzero combination of $s\ge 1$ $\Z_4$-quadratic phases on $\F_2^n$. Then for every $x_0\in\F_2^n$,
+\[
+\abs{g(x_0)}^2\ \le\ \min\Bigl\{\,2^{2d+\ell'},\ \mathcal{B}_\ast(s)\,\Bigr\}\,\E_x\abs{g(x)}^2\ \le\ 2^{12\sqrt{s\log_2(2s)}}\,\E_x\abs{g(x)}^2,
+\]
+where $\mathcal{B}_\ast(s) := \min\bigl\{\tfrac{4^s-1}{3},\min_{2\le r\le s}(2s)^{4r}\tfrac{4^{\lfloor s/r\rfloor+1}-1}{3}\bigr\}\le 2^{12\sqrt{s\log_2(2s)}}$. Consequently $\Pr_x[g(x)\ne 0]\ge \max\{2^{-(2d+\ell')},2^{-12\sqrt{s\log_2(2s)}}\}$, and
+\[
+\fs^{\mathrm{real}}(\lvert0^n\rangle)\ \ge\ \fs(\lvert0^n\rangle)\ \ge\ \frac{n^2}{288\log_2 n+O(1)}\ =\ \Omega\Bigl(\frac{n^2}{\log n}\Bigr).
+\]
+\end{theorem}
+\begin{proof}
+Each $\Z_4$-quadratic phase $i^{a_j(x)}$ ($a_j(x)=m_j\cdot x+2q_j(x)\bmod 4$) is the diagonal of a diagonal Clifford unitary $D_j\in\mathrm{Cliff}_n$ generated by $S$, $Z$, and $CZ$. Thus $D_g := \operatorname{diag}(g(x)) = \sum_{j=1}^s c_j D_j$ has Clifford rank $\chi_{\mathrm C}(D_g)\le s$, $\norm{D_g}_{\mathrm{op}} = \norm g_\infty$, and $2^{-n}\norm{D_g}_F^2 = \E_x\abs{g(x)}^2$. By the Clifford rank--coefficient norm inequality of Sinha and Lovitz \cite[Theorem~4.7 and Corollary~4.9]{SL26} (proved by stabilizer code merging and Pauli block elimination while tracking the entanglement deficit across the $n:n$ Choi cut, or intrinsically on $n$ qubits by tracking computational support codimension $t(\lvert s\rangle)=\log_2\abs{G_s\cap\mathcal{Z}_n}$ under Weyl postselection $Q_g = \tfrac{I-g}{2}$), $\abs{g(x_0)}^2 \le \norm{D_g}_{\mathrm{op}}^2 \le \Lambda_{\mathrm C}(D_g)^2 \le \mathcal{B}_\ast(s)\,2^{-n}\norm{D_g}_F^2 = \mathcal{B}_\ast(s)\,\E_x\abs{g(x)}^2$. Combining with Theorem~\ref{thm:main}(ii) and setting $g(x)=\mathbf 1[x=0]$ ($\Pr[g\ne 0]=2^{-n}$) gives $12\sqrt{s\log_2(2s)}\ge n$ and hence $s=\Omega(n^2/\log n)$.
+\end{proof}
 
 \begin{conjecture}[quadratic uncertainty principle, QUP$_2$]
 If $g\ne 0$ is a combination of $s$ quadratic phases then $\Pr[g\ne0]\ge s^{-2}$.
@@ -185,6 +199,7 @@ Theorem~\ref{thm:main}(ii) is Conjecture~\ref{conj:lev} with $2^{2d+\ell'}$ in p
 \bibitem{FHHMOSWW} Y.~Filmus, H.~Hatami, S.~Heilman, E.~Mossel, R.~O'Donnell, S.~Sachdeva, A.~Wan, K.~Wimmer, \emph{Real analysis in computer science: a collection of open problems}, Simons Institute, 2014.
 \bibitem{Labib} F.~Labib, \emph{Stabilizer rank and higher-order Fourier analysis}, Quantum 6 (2022), 645.
 \bibitem{PSV} S.~Peleg, A.~Shpilka, B.~L.~Volk, \emph{Lower bounds on stabilizer rank}, Quantum 6 (2022), 652.
+\bibitem{SL26} P.~Sinha, B.~Lovitz, \emph{Improved bounds on stabilizer extent and Clifford rank}, arXiv:2610.06819 (October 2026).
 \bibitem{Warning} E.~Warning, \emph{Bemerkung zur vorstehenden Arbeit von Herrn Chevalley}, Abh. Math. Sem. Univ. Hamburg 11 (1935), 76--83. See also P.~L.~Clark, A.~Forrow, J.~R.~Schmitt, \emph{Warning's second theorem with restricted variables}, Combinatorica 37 (2017), 397--417.
 \bibitem{Williams} R.~R.~Williams, \emph{Limits on representing Boolean functions by linear combinations of simple functions: thresholds, ReLUs, and low-degree polynomials}, CCC 2018.
 \end{thebibliography}

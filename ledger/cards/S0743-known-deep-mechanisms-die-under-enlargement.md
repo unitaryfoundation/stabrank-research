@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0001, S0100, S0101, S0741, S0562, S0125, S0940, S0583, S0589]
+uses: [S0001, S0100, S0101, S0741, S0562, S0125, S0940, S0583, S1860]
 related: [S0380, S0381, S0124, S0560, S0561, S0584, S0588, S0055, S0746, S0546]
 proofs: [attacks/round29-depth/07-target-lever.md]
 referees: [attacks/round29-depth/10-referee-07.md]
@@ -38,3 +38,4 @@ Consequence: suppose sign chains do gain depth $2$ per level (routes 02 and 03).
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): `uses` now include the data cards S0125, S0546, S0583, S0589 (S0380 moved to related); Description restricted to chain targets (full $L_V$ open).
+- 2026-10-14 uses updated from S0589 to its replacement [[S1860]].

@@ -10,7 +10,7 @@ round: attacks/round29-depth
 uses: [S0001, S0100, S1320, S1321]
 assumes: []
 concludes: []
-related: [S0925, S0627, S0585, S0381, S0663, S1323, S1324, S1330, S1325, S1326]
+related: [S0925, S0627, S0585, S0381, S0663, S1323, S1324, S1330, S1325, S1326, S2280, S2281, S2282, S2283]
 proofs: []
 referees: [attacks/round29-depth/46-referee-36.md]
 superseded_by:
@@ -35,3 +35,4 @@ The lift form of the $0/1$ log law. For $k=0$ ($\varphi=1$, $c=\tilde t$) it is 
 
 - 2026-10-10 created in round 29 by route 36.
 - 2026-10-10 refereed by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 3): well-posed, stays `stated`; Description records that it is equivalent to the log form of $A_{01}$, and the evidence sentence is sharpened by route 46's $V_4$ check. Statement unchanged.
+- 2026-10-14 progress in round 30 route 31 (S2280-S2283): universal mod-varpi valuation-tower cascade and direction-space decoupling eliminate off-support Walsh shifts on two-strand chains.
