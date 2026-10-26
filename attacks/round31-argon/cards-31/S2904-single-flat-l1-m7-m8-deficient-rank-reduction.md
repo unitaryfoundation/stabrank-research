@@ -1,0 +1,28 @@
+---
+id: S2904
+kind: theorem
+title: "Single-flat log law at M=7 and M=8 via mod-2 fibre rank and nullspace reduction"
+status: proved
+priority: high
+created: 2026-10-22
+date: 2026-10-22
+round: attacks/round31-argon
+uses: [S0100, S0425, S0500, S0544, S2162, S2221, S2460, S2461, S2462, S2464, S2465, S2466, S2900, S2901, S2902, S2903]
+assumes: []
+concludes: []
+related: [S2107]
+proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md]
+referees: []
+tags: [single-flat, log-law, deficient-rank-fibre, nullspace-elimination, m7, m8]
+---
+
+## Statement
+
+Let $V = \mathrm{span}_{\mathbb{Q}(i)}(\tau_1, \dots, \tau_M)$ be a single-flat $\mu_4$ quadratic phase family on $A \cong \mathbb{F}_2^d$ with $M \in \{7, 8\}$ and maximum mod-2 fibre rank $\rho_{\max} := \max_{a \in W} \rho_a$.
+1. **(Full-Rank Fibre Regime $\rho_{\max} = M$):** By `S2902`, $a_{\max}(V) \le 6 = 2\lceil\log_2 M\rceil$ unconditionally.
+2. **(Corank-1 Deficient-Rank Fibre Elimination $\rho_0 = M - 1$):** Suppose $F_0 = K$ has rank $\rho_0 = M - 1$, with 1D primitive integer nullspace $\ker_{\mathbb{Q}}(N_{F_0}^{\mathbb{R}}) = \mathbb{Q} w_0$ ($w_0 \in \mathbb{Z}^M$, $\gcd(w_0) = 1$, $\sum_{l=1}^M (w_0)_l = 0$) and cross-fibre vanishing combination $S(x) := \sum_{l=1}^M (w_0)_l \tau_l(x)$ ($S|_K \equiv 0$, $S \not\equiv 0$ on $A$). Choosing $l_* \in [M]$ with $(w_0)_{l_*} = \pm 1$ and setting $c' := c - \frac{c_{l_*}}{(w_0)_{l_*}} w_0$ ($c'_{l_*} = 0$), subflat character-ray reduction on $A_{M-1} = N_{F_0, -l_*}^{\mathbb{R}}$ (`S2162`, `S2900`, `S2901`, since $\epsilon_{\mathrm{char}}(P_z) = 4$ across all 8 maximal rank-6 sets at $k = 3$ and all 37 maximal rank-7 sets at $k = 4$) yields $\varpi^4 c' \in L_{\mathrm{char}}(V) \subseteq L_S(V)$ and $\varpi^4 c_{l_*} S(x) \in R$ for all $x \in A$. In particular, for every weight-2 duplicate relation $w_0 = e_j - e_k$ and every weight-4 Hadamard relation $w_0 = e_{j_1} - e_{j_2} - e_{j_3} + e_{j_4}$ on $K$, $\varpi^6 t \in L_S(V)$ and $a_{\max}(V) \le 6$.
+3. **(Low-Rank Fibre Regime $\rho_{\max} \le 5$ and Code-Merging Reductions):** When $\rho_{\max} \le 5$, `S2903`(1) gives $4 \overline{\Lambda}_a \subseteq \Lambda_a$ ($\varpi^4$) on every fibre $F_a$ and $2 \overline{\Lambda}_a \subseteq \Lambda_a$ ($\varpi^2$) on every non-$H_4$ fibre (`S2464`), while Zero-Loss $r_{12} = 0$ hyperplane splits (`S2460`) and isotropic coset cluster decoupling (`S2461`, `S2466`) yield $a_{\max}(V) \le 6$.
+
+## Proof
+
+Claim (1) is `S2902`. For (2), on $F_0 = K$ we have $S|_K \equiv 0$, so $t|_K = A_{M-1} c'_{-l_*} \in R^K$. By `S2162` and `S2901`, all 8 maximal rank-6 dual sets at $k = 3$ and all 37 maximal rank-7 dual sets at $k = 4$ satisfy $\epsilon_{\mathrm{char}}(P_z) = 4$ with subflat atoms in $K$, so by `S2900`(3) subtracting a subflat character ray in $D_0^{-1} L_{\mathrm{char}}^{\mathrm{sub}}(\tilde{V}_0) \subseteq L_{\mathrm{char}}(V)$ clears $\varpi^4 c'$ into $R^M$, leaving $\varpi^4 c_{l_*} S(x) \in R$ on $A$. For $w_0 = e_j - e_k$, $\min_{x : S(x) \ne 0} v_\varpi(\tau_j(x) - \tau_k(x)) \in \{1, 2\} \le 2$, giving $\varpi^6 c_j \in R$. For $w_0 = e_{j_1} - e_{j_2} - e_{j_3} + e_{j_4}$, either $\min_{x : S(x) \ne 0} v_\varpi(S(x)) \le 2$ or $S(x) \in \{0, \pm 4, \pm 4i\}$ on $A$, where $\psi = \frac{1}{4} S \in S(V)$ absorbs $\varpi^4$ exactly as in `S2465` Subcase 2c. Claim (3) follows from `S2903`(1), `S2460`, `S2461`, and `S2464`. $\blacksquare$

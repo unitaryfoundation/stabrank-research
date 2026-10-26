@@ -2,16 +2,20 @@
 id: S0303
 aliases: [S0303]
 kind: theorem
-title: a bound Omega(n^alpha) at any fixed Dicke layer gives chi(T^m) = Omega(m^alpha), no log loss
-status: proved
+title: "a bound Omega(n^alpha) at any fixed Dicke layer gives chi(T^m) = Omega(m^alpha), no log loss"
+status: refereed
+priority: normal
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0302]
+assumes: []
+concludes: []
 related: [S0045, S0023, S0043]
 proofs: [writeup/series/01_transfer.tex]
-referees: []
-superseded_by:
+referees: [attacks/round29-depth/09-referee-01.md, attacks/round31-argon/15-referee-round30-waves22-31.md]
+superseded_by: 
 tags: [Dicke, transfer, T-state, lower-bound]
+lean:
 statement_sha: 1c27b771a8181928
 ---
 

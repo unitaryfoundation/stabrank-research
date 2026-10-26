@@ -2,17 +2,20 @@
 id: S0500
 aliases: [S0500]
 kind: proposition
-title: atom count (corrected): a coherent family with as many atoms as pieces spans rho Q(i)^atoms; rays are twisted flat unions of atoms; L_V/L_B is the cokernel of the atom-value matrix
-status: proved
+title: "atom count (corrected): a coherent family with as many atoms as pieces spans rho Q(i)^atoms; rays are twisted flat unions of atoms; L_V/L_B is the cokernel of the atom-value matrix"
+status: refereed
 priority: normal
 date: 2026-10-07
 round: attacks/round28-amax
 uses: [S0001, S0100, S0101, S0120]
+assumes: []
+concludes: []
 related: [S0128, S0129, S0501, S0420, S0544]
 proofs: [attacks/round28-amax/04-referee-r25-02.md#s0128]
-referees: []
-superseded_by:
+referees: [attacks/round29-depth/17-referee-r28-01.md, attacks/round31-argon/15-referee-round30-waves22-31.md]
+superseded_by: 
 tags: [exact, rigid, structure]
+lean:
 statement_sha: dfbbb626673d9876
 ---
 

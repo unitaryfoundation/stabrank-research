@@ -2,13 +2,20 @@
 id: S0059
 aliases: [S0059]
 kind: proposition
-title: Lambda+ (straightening) route is Bravyi-Gosset-hard, even target-relative
+title: "Lambda+ (straightening) route is Bravyi-Gosset-hard, even target-relative"
 status: proved
+priority: normal
 date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0001, S0004]
+assumes: []
+concludes: []
+related: [S2300, S2301]
 proofs: [attacks/round24-k5/05-straighten.md]
+referees: []
+superseded_by: 
 tags: [barrier, Dicke]
+lean:
 statement_sha: faccba1d9e56d346
 ---
 

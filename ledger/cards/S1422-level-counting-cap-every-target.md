@@ -2,16 +2,18 @@
 id: S1422
 aliases: [S1422]
 kind: proposition
-title: the top-level counting relation of S0346(3) is satisfiable for every 0/1 target with log2 r <= n/2^floor(D/2) + D, and with r <= (n+1)/4 + 1 once 2^floor(D/2) >= n
+title: "the top-level counting relation of S0346(3) is satisfiable for every 0/1 target with log2 r <= n/2^floor(D/2) + D, and with r <= (n+1)/4 + 1 once 2^floor(D/2) >= n"
 status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0346, S1349]
-related: [S1346, S1348, S0341]
+assumes: []
+concludes: []
+related: [S1346, S1348, S0341, S2301, S2304]
 proofs: [attacks/round29-depth/41-mod3-target.md]
 referees: [attacks/round29-depth/43-referee-41.md]
-superseded_by:
+superseded_by: 
 tags: [obstruction, level-counting, targets, MOD3, round29]
 lean:
 statement_sha: e6bd171ab1a12869

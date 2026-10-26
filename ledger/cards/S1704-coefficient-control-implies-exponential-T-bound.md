@@ -2,7 +2,7 @@
 id: S1704
 aliases: [S1704]
 kind: theorem
-title: coefficient control S1703 at any rate gamma > 0 implies chi(T^m) >= 2^(c m / gamma), so the mass route to S1425 is exponential-strength
+title: "coefficient control S1703 at any rate gamma > 0 implies chi(T^m) >= 2^(c m / gamma), so the mass route to S1425 is exponential-strength"
 status: refereed
 priority: high
 date: 2026-10-10
@@ -10,11 +10,12 @@ round: attacks/round30-structure
 uses: [S0001, S0302, S1420, S1702]
 assumes: [S1703]
 concludes: [S0023]
-related: [S1483, S1700, S1425, S1426]
+related: [S1483, S1700, S1425, S1426, S2301, S2304]
 proofs: [attacks/round30-structure/05-approx-degree-linear.md]
 referees: [attacks/round30-structure/11-referee-05.md]
-superseded_by:
+superseded_by: 
 tags: [reduction, coefficients, MOD3, obstruction, round30]
+lean:
 statement_sha: 57affa7e9a34f5ca
 ---
 
