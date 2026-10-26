@@ -11,7 +11,7 @@ uses: [S0001]
 assumes: []
 concludes: []
 related: [S1702, S1703, S1710, S0059]
-proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, 2610.06819v1.pdf, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, literature/2610.06819v1.pdf, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
 tags: [extent, code-merging, clustering, Sinha-Lovitz, round31]
@@ -29,7 +29,7 @@ Sinha and Lovitz (`arXiv:2610.06819v1`, Lemmas 3.1, 3.2, and 3.3). (1) Extend th
 
 ## Evidence
 
-`2610.06819v1.pdf` Section 3.1–3.2 (Lemmas 3.1, 3.2, 3.3); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 1 (Lemmas 1.1, 1.2, 1.3).
+`literature/2610.06819v1.pdf` Section 3.1–3.2 (Lemmas 3.1, 3.2, 3.3); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 1 (Lemmas 1.1, 1.2, 1.3).
 
 ## History
 

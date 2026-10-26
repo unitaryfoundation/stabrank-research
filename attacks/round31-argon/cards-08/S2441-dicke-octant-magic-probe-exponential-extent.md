@@ -11,7 +11,7 @@ uses: [S0001, S0004, S0040, S2440]
 assumes: []
 concludes: []
 related: [S1701, S1702, S2301, S2305]
-proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, 2610.06819v1.pdf]
+proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf]
 referees: []
 superseded_by:
 tags: [Dicke, extent, magic-states, product-probes, round31]
@@ -33,7 +33,7 @@ Determines $\log_2\xi(|D^n_k\rangle)$ up to universal constant factors across th
 
 ## Evidence
 
-`attacks/round31-argon/08-dicke-extent-subcube-projections.md` Section 2 (Theorem 2.1); `2610.06819v1.pdf` Lemma 2.13 and Proposition 6.3; verified numerically in `scripts/r31_08_dicke_extent_check.py`.
+`attacks/round31-argon/08-dicke-extent-subcube-projections.md` Section 2 (Theorem 2.1); `literature/2610.06819v1.pdf` Lemma 2.13 and Proposition 6.3; verified numerically in `scripts/r31_08_dicke_extent_check.py`.
 
 ## History
 

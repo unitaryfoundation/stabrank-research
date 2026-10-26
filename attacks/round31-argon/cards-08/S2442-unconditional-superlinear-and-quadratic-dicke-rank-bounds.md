@@ -11,7 +11,7 @@ uses: [S0001, S0004, S0040, S0311, S0314, S2440, S2441]
 assumes: []
 concludes: []
 related: [S0023, S0042, S0302, S0304, S2301, S2305]
-proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, 2610.06819v1.pdf]
+proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf]
 referees: []
 superseded_by:
 tags: [Dicke, lower-bound, exact, approximate-rank, Sinha-Lovitz, round31]
@@ -35,7 +35,7 @@ Combines the Dicke fidelity phase-transition theorem [[S2440]] and the two-param
 
 ## Evidence
 
-`attacks/round31-argon/08-dicke-extent-subcube-projections.md` Section 3 (Theorem 3.1); `2610.06819v1.pdf` Corollary 3.6, Theorem 6.1, Corollary 6.2.
+`attacks/round31-argon/08-dicke-extent-subcube-projections.md` Section 3 (Theorem 3.1); `literature/2610.06819v1.pdf` Corollary 3.6, Theorem 6.1, Corollary 6.2.
 
 ## History
 

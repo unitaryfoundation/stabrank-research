@@ -11,7 +11,7 @@ uses: [S0001, S2300]
 assumes: []
 concludes: []
 related: [S2301, S2303, S2306]
-proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, 2610.06819v1.pdf, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, literature/2610.06819v1.pdf, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
 tags: [Clifford-rank, coefficient-norm, entanglement-deficit, Sinha-Lovitz, round31]
@@ -31,7 +31,7 @@ Sinha and Lovitz (`arXiv:2610.06819v1`, Theorem 1.2, Lemmas 4.2–4.6, Theorem 4
 
 ## Evidence
 
-`2610.06819v1.pdf` Section 4 (Lemmas 4.2–4.6, Theorem 4.7, Corollary 4.9) and Appendix C.1; self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 3 (Theorem 3.1).
+`literature/2610.06819v1.pdf` Section 4 (Lemmas 4.2–4.6, Theorem 4.7, Corollary 4.9) and Appendix C.1; self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 3 (Theorem 3.1).
 
 ## History
 

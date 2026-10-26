@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-We synthesize the Fourier/algebraic machinery of `writeup/qup2.tex` (the relation-bias parameter $\Sigma$, the relation subgroup $\Lambda \le \mathbb{Z}_4^{s-1}$, and the Chevalley–Warning fibre bound $2^{2d+\ell'}$) with the code-merging and randomized Pauli block-elimination machinery of Sinha–Lovitz (`2610.06819v1.pdf`, Sections 3–5 and Appendix A–B). Our investigation establishes six rigorous theorems/propositions (`S2380`–`S2385`):
+We synthesize the Fourier/algebraic machinery of `writeup/qup2.tex` (the relation-bias parameter $\Sigma$, the relation subgroup $\Lambda \le \mathbb{Z}_4^{s-1}$, and the Chevalley–Warning fibre bound $2^{2d+\ell'}$) with the code-merging and randomized Pauli block-elimination machinery of Sinha–Lovitz (`literature/2610.06819v1.pdf`, Sections 3–5 and Appendix A–B). Our investigation establishes six rigorous theorems/propositions (`S2380`–`S2385`):
 
 1. **Exact Weyl-Action and Three-Regime Postselection Formula (`S2380`)**:
    For any full-support quadratic phases $|\phi_1\rangle, |\phi_\ell\rangle$ on $\mathbb{F}_2^n$ with $\mathbb{Z}_4$-phases $a_1, a_\ell$ ($a_j(x) = m_j \cdot x + 2q_j(x) \pmod 4$) and bilinear forms $B_1, B_\ell$, any signed stabilizer operator $g = \epsilon(u) X^u Z^{B_1 u} \in H_{\phi_1}$ acts **diagonally** on $|\phi_\ell\rangle$ as a pure-$Z$ operator:

@@ -11,7 +11,7 @@ uses: [S0001, S1421]
 assumes: []
 concludes: []
 related: [S1425, S1481, S1483, S1700, S2521]
-proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, 2610.06819v1.pdf]
+proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
 referees: []
 superseded_by:
 tags: [approximate-degree, stabilizer-codes, quadratic-forms, feature-clustering, Sinha-Lovitz, round31]
@@ -30,7 +30,7 @@ for a function $\Psi_v:\{0,1\}^\ell\to\mathbb C$.
 
 ## Description
 
-Inside any stabilizer code $\mathcal C$ of dimension $d=2^\ell$, the orthonormal stabilizer basis obtained by Pauli translations of a reference state $|u_0\rangle\in\mathcal C$ (as in Lemma 3.1 and Lemma 4.4 of `2610.06819v1.pdf`) does not introduce new quadratic forms or unrelated support flats: because a shift $x\mapsto x\oplus a(y)$ changes a quadratic form $q_0(x)$ over $\mathbb F_2$ only by the bilinear polarization $B_0(x,a(y))$ (which is linear in $x$ and linear in $y$) and changes $\ell_0(x)\bmod4$ only by $(\gamma_0\cdot a(y))(1+2\ell_0(x))\bmod4$, all $2^\ell$ basis states share the single quadratic phase $\tau_0(x)=i^{\ell_0(x)}(-1)^{q_0(x)}$. Their supports are parallel cosets of $V_0$ inside the master flat $A_{\mathcal C}=A_0+W_X$, distinguished by $\ell_X$ defining linear equations of $A_0$ inside $A_{\mathcal C}$, while the remaining $\ell-\ell_X$ dimensions of $\mathcal C$ contribute $\ell-\ell_X$ linear character forms. Consequently, after factoring out $\tau_0(x)$, any vector $v\in\mathcal C$ depends on one master flat indicator $\mathbf 1_{A_{\mathcal C}}(x)$ and at most $\ell=\log_2(\dim\mathcal C)$ linear forms. Feeds the code-cluster approximate-degree bound [[S2521]].
+Inside any stabilizer code $\mathcal C$ of dimension $d=2^\ell$, the orthonormal stabilizer basis obtained by Pauli translations of a reference state $|u_0\rangle\in\mathcal C$ (as in Lemma 3.1 and Lemma 4.4 of `literature/2610.06819v1.pdf`) does not introduce new quadratic forms or unrelated support flats: because a shift $x\mapsto x\oplus a(y)$ changes a quadratic form $q_0(x)$ over $\mathbb F_2$ only by the bilinear polarization $B_0(x,a(y))$ (which is linear in $x$ and linear in $y$) and changes $\ell_0(x)\bmod4$ only by $(\gamma_0\cdot a(y))(1+2\ell_0(x))\bmod4$, all $2^\ell$ basis states share the single quadratic phase $\tau_0(x)=i^{\ell_0(x)}(-1)^{q_0(x)}$. Their supports are parallel cosets of $V_0$ inside the master flat $A_{\mathcal C}=A_0+W_X$, distinguished by $\ell_X$ defining linear equations of $A_0$ inside $A_{\mathcal C}$, while the remaining $\ell-\ell_X$ dimensions of $\mathcal C$ contribute $\ell-\ell_X$ linear character forms. Consequently, after factoring out $\tau_0(x)$, any vector $v\in\mathcal C$ depends on one master flat indicator $\mathbf 1_{A_{\mathcal C}}(x)$ and at most $\ell=\log_2(\dim\mathcal C)$ linear forms. Feeds the code-cluster approximate-degree bound [[S2521]].
 
 ## Evidence
 

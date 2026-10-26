@@ -4,7 +4,7 @@ Detailed per-paper notes live in `literature/`:
 - `01-stabilizer-rank-lower-bounds.md` — every lower-bound paper with exact theorem statements and stated barriers.
 - `02-analytic-rank-and-hofa.md` — analytic/partition rank, inverse theorems over $\mathbb{F}_2$, and the explicit bridges to stabilizer rank.
 - `03-upper-bounds-barriers-analogs.md` — upper bounds, small-n data, complexity consequences, monotones, analogous rank problems.
-- `sources/txt/` — text extractions of ~27 primary papers (by arXiv id); `sources/pdf/` — the PDFs; `2610.06819v1.pdf` (Sinha–Lovitz, Oct 2026).
+- `sources/txt/` — text extractions of ~27 primary papers (by arXiv id); `sources/pdf/` — the PDFs; `literature/2610.06819v1.pdf` (Sinha–Lovitz, Oct 2026).
 - `scripts/check_tstate_cubic.py` — numerical sanity checks for the derivative/bias facts in §3 below (`uv run python scripts/check_tstate_cubic.py`).
 
 Naming: $|T\rangle$ below is the edge/H-type state $(|0\rangle + e^{i\pi/4}|1\rangle)/\sqrt{2}$, called $|H\rangle$ by PSV and BSS. $\chi$ = exact rank, $\chi_\delta$ = $\ell_2$-approximate rank.
@@ -114,7 +114,7 @@ Added by route R13 (`attacks/round6/13-literature-check.md`), which contains the
 
 ## 9. Round-31 update (Oct 2026) — Sinha & Lovitz (`arXiv:2610.06819v1`)
 
-Added by Round 31 Route 01 (`attacks/round31-argon/01-sinha-lovitz-mod3-lit.md`, cards `S2300`–`S2306`). Primary text: Pulkit Sinha and Benjamin Lovitz, *"Improved bounds on stabilizer extent and Clifford rank"*, `arXiv:2610.06819v1` (5 Oct 2026; local copy `2610.06819v1.pdf`).
+Added by Round 31 Route 01 (`attacks/round31-argon/01-sinha-lovitz-mod3-lit.md`, cards `S2300`–`S2306`). Primary text: Pulkit Sinha and Benjamin Lovitz, *"Improved bounds on stabilizer extent and Clifford rank"*, `arXiv:2610.06819v1` (5 Oct 2026; local copy `literature/2610.06819v1.pdf`).
 
 1. **Code Merging and State Clustering Dichotomy (`S2300`, SL Lemmas 3.1–3.3):**
    - A $d$-dimensional stabilizer code $\mathcal{C}$ has an orthonormal basis of $d$ stabilizer states, so $\xi(|v\rangle) = \Lambda_S(|v\rangle)^2 \le d\||v\rangle\|^2$ for all $|v\rangle\in\mathcal{C}$ (Lemma 3.1).

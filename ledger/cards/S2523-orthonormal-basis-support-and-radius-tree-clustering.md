@@ -11,7 +11,7 @@ uses: [S0001, S2522]
 assumes: []
 concludes: []
 related: [S1700, S1703, S1710, S2520, S2524]
-proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, 2610.06819v1.pdf]
+proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
 referees: []
 superseded_by:
 tags: [extent, clustering, stabilizer-codes, tree-radius, Sinha-Lovitz, round31]
@@ -30,7 +30,7 @@ $$\xi(|v_T\rangle)=\Lambda_S(|v_T\rangle)^2\le\left(\sum_{i\in T}M^{\mathrm{dist
 
 ## Description
 
-Replaces the exponential-in-cluster-size code dimension bound $M^{|T|-1}$ of Sinha-Lovitz Lemma 3.3 (`2610.06819v1.pdf`) with the radius-controlled bound $|T|M^\Delta$. The reason a containing stabilizer code $\mathcal C\supseteq\{|s_i\rangle:i\in T\}$ has dimension up to $M^{|T|-1}$ is that $\mathcal C$ corresponds to the affine span of $\bigcup_{i\in T}S(s_i)$ in $\mathbb F_2^n$ (sum of subspaces), whereas the vector $|v_T\rangle=\sum_{i\in T}c_i|s_i\rangle$ is supported on the set union $\bigcup_{i\in T}S(s_i)$ inside the single ambient orthonormal stabilizer basis $\{|u_y\rangle:y\in\mathbb F_2^n\}$ of $G_{s_*}$. Since every $|u_y\rangle$ is already a normalized stabilizer state and the basis is orthonormal, Cauchy-Schwarz over $y\in\bigcup_{i\in T}S(s_i)$ bounds $\xi(|v_T\rangle)$ by $|\bigcup_{i\in T}S(s_i)|\le\sum_{i\in T}|S(s_i)|\le|T|M^\Delta$ without ever forming the containing code of dimension $M^{|T|-1}$. For a star cluster ($\Delta=1$) at the Sinha-Lovitz threshold $M=(2K)^2$, this gives $\xi(|v_T\rangle)\le 4|T|K^2\||v_T\rangle\|_2^2\le 4K^3\||v_T\rangle\|_2^2$ for any cluster size $|T|\le K$.
+Replaces the exponential-in-cluster-size code dimension bound $M^{|T|-1}$ of Sinha-Lovitz Lemma 3.3 (`literature/2610.06819v1.pdf`) with the radius-controlled bound $|T|M^\Delta$. The reason a containing stabilizer code $\mathcal C\supseteq\{|s_i\rangle:i\in T\}$ has dimension up to $M^{|T|-1}$ is that $\mathcal C$ corresponds to the affine span of $\bigcup_{i\in T}S(s_i)$ in $\mathbb F_2^n$ (sum of subspaces), whereas the vector $|v_T\rangle=\sum_{i\in T}c_i|s_i\rangle$ is supported on the set union $\bigcup_{i\in T}S(s_i)$ inside the single ambient orthonormal stabilizer basis $\{|u_y\rangle:y\in\mathbb F_2^n\}$ of $G_{s_*}$. Since every $|u_y\rangle$ is already a normalized stabilizer state and the basis is orthonormal, Cauchy-Schwarz over $y\in\bigcup_{i\in T}S(s_i)$ bounds $\xi(|v_T\rangle)$ by $|\bigcup_{i\in T}S(s_i)|\le\sum_{i\in T}|S(s_i)|\le|T|M^\Delta$ without ever forming the containing code of dimension $M^{|T|-1}$. For a star cluster ($\Delta=1$) at the Sinha-Lovitz threshold $M=(2K)^2$, this gives $\xi(|v_T\rangle)\le 4|T|K^2\||v_T\rangle\|_2^2\le 4K^3\||v_T\rangle\|_2^2$ for any cluster size $|T|\le K$.
 
 ## Evidence
 

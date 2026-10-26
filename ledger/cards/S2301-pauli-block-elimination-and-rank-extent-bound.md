@@ -11,7 +11,7 @@ uses: [S0001, S2300]
 assumes: []
 concludes: []
 related: [S1700, S1702, S1703, S1704, S1422, S0059]
-proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, 2610.06819v1.pdf, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, literature/2610.06819v1.pdf, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
 tags: [extent, block-elimination, rank-extent, Sinha-Lovitz, round31]
@@ -31,7 +31,7 @@ Sinha and Lovitz (`arXiv:2610.06819v1`, Theorem 1.1, Lemma 3.4, Theorem 3.5, and
 
 ## Evidence
 
-`2610.06819v1.pdf` Section 3.2 (Lemma 3.4, Theorem 3.5, Corollary 3.6) and Appendix C.1; self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 2 (Lemma 2.1, Theorem 2.2).
+`literature/2610.06819v1.pdf` Section 3.2 (Lemma 3.4, Theorem 3.5, Corollary 3.6) and Appendix C.1; self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 2 (Lemma 2.1, Theorem 2.2).
 
 ## History
 

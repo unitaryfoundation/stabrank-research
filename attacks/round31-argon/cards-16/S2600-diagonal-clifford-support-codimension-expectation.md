@@ -25,7 +25,7 @@ Consequently, for any $k \ge 1$ stabilizer states $|s_1\rangle, \dots, |s_k\rang
 
 ## Description
 
-Refines Proposition B.1 and Lemma A.2 of Sinha-Lovitz (`2610.06819v1.pdf`) by replacing a uniformly random full Clifford unitary $F \in \mathrm{Cliff}_n$ with a structured diagonal-Clifford-plus-Hadamard operator $F = H^{\otimes n}D_B$ ($B \in \mathrm{Sym}_n(\mathbb{F}_2)$). In symplectic coordinates, $2^{t(H^{\otimes n}D_B|s\rangle)} = |\{u \in U : Bu \in v_s(u) + U^\perp\}|$. Since $B \mapsto Bu$ is surjective onto $\mathbb{F}_2^n$ for every $u \in U \setminus \{0\}$, each non-zero $u \in U$ contributes $|U^\perp|/2^n = 2^{t_0 - n}$ in expectation, giving $1 + (2^{n-t_0}-1)2^{t_0-n} = 2 - 2^{t_0-n}$, which is strictly smaller than the full-Clifford average $\frac{2^{n+1}}{2^n+1}$ whenever $t_0 \ge 1$.
+Refines Proposition B.1 and Lemma A.2 of Sinha-Lovitz (`literature/2610.06819v1.pdf`) by replacing a uniformly random full Clifford unitary $F \in \mathrm{Cliff}_n$ with a structured diagonal-Clifford-plus-Hadamard operator $F = H^{\otimes n}D_B$ ($B \in \mathrm{Sym}_n(\mathbb{F}_2)$). In symplectic coordinates, $2^{t(H^{\otimes n}D_B|s\rangle)} = |\{u \in U : Bu \in v_s(u) + U^\perp\}|$. Since $B \mapsto Bu$ is surjective onto $\mathbb{F}_2^n$ for every $u \in U \setminus \{0\}$, each non-zero $u \in U$ contributes $|U^\perp|/2^n = 2^{t_0 - n}$ in expectation, giving $1 + (2^{n-t_0}-1)2^{t_0-n} = 2 - 2^{t_0-n}$, which is strictly smaller than the full-Clifford average $\frac{2^{n+1}}{2^n+1}$ whenever $t_0 \ge 1$.
 
 ## Evidence
 

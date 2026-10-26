@@ -1,7 +1,7 @@
 # Round 31 (Branch `argon`) — Sinha–Lovitz Integration & Super-Quadratic Lower Bound via Dicke States
 
 ## Objective
-1. **Integrate Sinha–Lovitz (`2610.06819v1.pdf`)** into the codebase (`LITERATURE.md`, `ledger/cards/`, `writeup/qup2.tex`):
+1. **Integrate Sinha–Lovitz (`literature/2610.06819v1.pdf`)** into the codebase (`LITERATURE.md`, `ledger/cards/`, `writeup/qup2.tex`):
    - State Rank–Extent bound $\xi(|v\rangle) \le (2k)^{4r}(2^{\lfloor k/r\rfloor+1}-1)\||v\rangle\|^2 \le 2^{12\sqrt{k\log_2(2k)}}\||v\rangle\|^2$ (Thm 1.1 / Thm 3.5 / Cor 3.6).
    - Clifford Rank–Norm & Stable-Rank Uncertainty bound $\Lambda_C(A)^2 \le 2^{12\sqrt{k\log_2(2k)}} 2^{-n}\|A\|_F^2$ and $\mathrm{sr}(A) \ge 2^n / \mathcal{B}(k)$ (Thm 1.2 / Thm 4.7 / Thm 5.2 / Cor 5.4).
    - Unconditional $\Omega(n^2/\log n)$ stabilizer rank and approximate stabilizer rank lower bounds for $\mathrm{MOD}_3$ and its Fourier transform (`S1702` + Sinha–Lovitz Cor 6.4/6.5).

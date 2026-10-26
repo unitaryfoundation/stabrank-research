@@ -9,7 +9,7 @@
 ## Executive Summary
 
 1. **Diagonal-Clifford Simultaneous Full-Support Reduction (`S2321`, `S2322`):**
-   In Appendix B of Sinha–Lovitz (`2610.06819v1.pdf`, Proposition B.1 and Theorem B.2, carded in [[S2320]]), a uniformly random **full** Clifford unitary $F \in \mathcal{C}_n$ is used to rotate any $k$ stabilizer states $|s_1\rangle, \dots, |s_k\rangle$ so that their computational support codimensions $t_i(F) = \mathrm{codim}(\mathrm{supp}(F|s_i\rangle))$ satisfy $\mathbb{E}_F[\sum_{i=1}^k 2^{t_i(F)}] = k \frac{2^{n+1}}{2^n + 1} < 2k$, hence $\sum_{i=1}^k 2^{t_i(F)} \le 2k - 1$ for some $F \in \mathcal{C}_n$.
+   In Appendix B of Sinha–Lovitz (`literature/2610.06819v1.pdf`, Proposition B.1 and Theorem B.2, carded in [[S2320]]), a uniformly random **full** Clifford unitary $F \in \mathcal{C}_n$ is used to rotate any $k$ stabilizer states $|s_1\rangle, \dots, |s_k\rangle$ so that their computational support codimensions $t_i(F) = \mathrm{codim}(\mathrm{supp}(F|s_i\rangle))$ satisfy $\mathbb{E}_F[\sum_{i=1}^k 2^{t_i(F)}] = k \frac{2^{n+1}}{2^n + 1} < 2k$, hence $\sum_{i=1}^k 2^{t_i(F)} \le 2k - 1$ for some $F \in \mathcal{C}_n$.
    We prove a strictly stronger structural refinement ([[S2322]]): it suffices to take
    $$F = H^{\otimes n} D_B, \qquad D_B = \prod_{j=1}^n S_j^{B_{j,j}} \prod_{1 \le j < \ell \le n} CZ_{j,\ell}^{B_{j,\ell}},$$
    where $D_B$ is sampled uniformly from the finite family $\mathcal{Q}_n \cong \mathrm{Sym}_n(\mathbb{F}_2)$ of $2^{\binom{n+1}{2}}$ canonical diagonal Clifford quadratic-phase gates ($D_B|x\rangle = i^{x^T B x}|x\rangle$).

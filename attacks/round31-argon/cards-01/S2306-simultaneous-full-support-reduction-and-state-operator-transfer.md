@@ -11,7 +11,7 @@ uses: [S0001, S2302]
 assumes: []
 concludes: []
 related: [S2301, S2303, S1421]
-proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, 2610.06819v1.pdf]
+proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, literature/2610.06819v1.pdf]
 referees: []
 superseded_by:
 tags: [full-support, Clifford-rank, extent, reduction, Sinha-Lovitz, round31]
@@ -28,7 +28,7 @@ Sinha and Lovitz (`arXiv:2610.06819v1`, Lemma A.1, Lemma A.2, Proposition B.1, a
 
 ## Evidence
 
-`2610.06819v1.pdf` Appendices A and B (Lemmas A.1–A.2, Proposition B.1, Theorem B.2); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 5 (Proposition 5.2).
+`literature/2610.06819v1.pdf` Appendices A and B (Lemmas A.1–A.2, Proposition B.1, Theorem B.2); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 5 (Proposition 5.2).
 
 ## History
 

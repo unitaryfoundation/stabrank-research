@@ -1,14 +1,14 @@
 # Round 31 — Agent 09: Single-Flat Log Law (`S2107`) at $M=6,7,8$ via Code Merging, Isotropic Coset Decomposition, and Mod-2 Fibre Rank Reduction
 
 **Agent:** 09 (Round 31, branch `argon`)  
-**Target:** `S2107` (Conjecture L1 — Single-Flat Log Law: $a_{\max}(V) \le 2\lceil\log_2 M\rceil$ for $M$ full-support quadratic phase states on a single flat $A \cong \mathbb{F}_2^d$), specifically $\mu_4$ single-flat $M=6$ ($a_{\max}(V) \le 6$), $M=7,8$, and general $M$ via Sinha–Lovitz Code Merging (`2610.06819v1.pdf`), `writeup/qup2.tex` (Theorem 2.1 / Warning fibre bound), box/shift-difference operators (`S2160`, `S2161`), and isotropic coset / mod-2 fibre decomposition (`S2164`, `S2262`, `S0544`).
+**Target:** `S2107` (Conjecture L1 — Single-Flat Log Law: $a_{\max}(V) \le 2\lceil\log_2 M\rceil$ for $M$ full-support quadratic phase states on a single flat $A \cong \mathbb{F}_2^d$), specifically $\mu_4$ single-flat $M=6$ ($a_{\max}(V) \le 6$), $M=7,8$, and general $M$ via Sinha–Lovitz Code Merging (`literature/2610.06819v1.pdf`), `writeup/qup2.tex` (Theorem 2.1 / Warning fibre bound), box/shift-difference operators (`S2160`, `S2161`), and isotropic coset / mod-2 fibre decomposition (`S2164`, `S2262`, `S0544`).
 
 ---
 
 ## Executive Summary
 
 1. **Single-Flat Stabilizer Code Merging & Exact Subgroup-Sum Gauss Valuation Dictionary (`S2460`):**
-   We translate Sinha–Lovitz Code Merging (`2610.06819v1.pdf`, Lemmas 3.1–3.4) from $\mathbb{F}_p^n$ ($p$ odd) to $\varpi$-adic valuations ($\varpi = 1+i$, $R = \mathbb{Z}[i]$) for $M$ full-support quadratic phase states $\tau_l(x) = \zeta_l i^{\ell_l(x)}(-1)^{q_l(x)}$ on a single flat $A = \mathbb{F}_2^d$. For each $\tau_l$, its signed Pauli stabilizer group $H_{\tau_l} = \{P_{l,y} = \tau_l(y)^{-1} Z^{B_l(\cdot,y)} X^y : y \in \mathbb{F}_2^d\}$ acts diagonally on every $\tau_j$ by the phase-ratio/commutator character
+   We translate Sinha–Lovitz Code Merging (`literature/2610.06819v1.pdf`, Lemmas 3.1–3.4) from $\mathbb{F}_p^n$ ($p$ odd) to $\varpi$-adic valuations ($\varpi = 1+i$, $R = \mathbb{Z}[i]$) for $M$ full-support quadratic phase states $\tau_l(x) = \zeta_l i^{\ell_l(x)}(-1)^{q_l(x)}$ on a single flat $A = \mathbb{F}_2^d$. For each $\tau_l$, its signed Pauli stabilizer group $H_{\tau_l} = \{P_{l,y} = \tau_l(y)^{-1} Z^{B_l(\cdot,y)} X^y : y \in \mathbb{F}_2^d\}$ acts diagonally on every $\tau_j$ by the phase-ratio/commutator character
    $$(P_{l,y}\tau_j)(x) = \frac{\tau_j(y)}{\tau_l(y)}(-1)^{(B_j - B_l)(x,y)}\tau_j(x), \qquad B_l(x,y) = B_{q_l}(x,y) \oplus \ell_l(x)\ell_l(y).$$
    For any subgroup $U \le \mathbb{F}_2^d$ ($\dim U = k$), the subgroup-sum operator $S_{l,U} = \sum_{y \in U} P_{l,y}$ satisfies $S_{l,U}\tau_l = 2^k \tau_l$ and maps each $\tau_j$ either to $0$ or to a single subflat stabilizer state supported on a translate of $U \cap \mathrm{rad}(B_j - B_l|_U)^\perp$ with exact $\varpi$-valuation $2k - d_{j,l}(U)$ ($d_{j,l}(U) \in \{0,1,\dots,k\}$). As special cases, this yields:
    - the **Zero-Loss $r_{12} = 0$ Hyperplane Split**: if $B_1 = B_2$ ($\tau_2 = \zeta (-1)^{\ell(x)} \tau_1$, $\ell \ne 0$) and $\tau_1, \tau_3, \dots, \tau_M$ remain linearly independent on at least one of the two hyperplanes $\{\ell = 0\}, \{\ell = 1\}$, then $a_{\max}(V) \le \bar{e}_B(M-1)$ (closing $M=6$ immediately via $\bar{e}_B(5) = 6$, `S2161`);
@@ -48,7 +48,7 @@ Then:
 1. $P_{l,y} P_{l,z} = P_{l, y+z}$, so $H_{\tau_l} := \{P_{l,y} : y \in \mathbb{F}_2^d\} \cong \mathbb{F}_2^d$ is an abelian group of $R$-automorphisms of $R^{\mathbb{F}_2^d}$ fixing $\tau_l$ pointwise ($P_{l,y}\tau_l = \tau_l$) and preserving $S(V)$ and $L_S(V)$.
 2. Every $P_{l,y} \in H_{\tau_l}$ acts diagonally in the basis $\{\tau_1, \dots, \tau_M\}$:
    $$(P_{l,y}\tau_j)(x) = \frac{\tau_j(y)}{\tau_l(y)} (-1)^{(B_j - B_l)(x,y)} \tau_j(x).$$
-3. The pairwise intersection $H_{\tau_l} \cap H_{\tau_j}$ (Sinha–Lovitz Code Merging, `2610.06819v1.pdf` Lemma 3.2) is indexed by the subgroup
+3. The pairwise intersection $H_{\tau_l} \cap H_{\tau_j}$ (Sinha–Lovitz Code Merging, `literature/2610.06819v1.pdf` Lemma 3.2) is indexed by the subgroup
    $$U_{\{l,j\}} := \left\{y \in \ker(B_j - B_l) : \tau_j(y) = \tau_l(y)\right\} \le \mathbb{F}_2^d$$
    of codimension $r_{j,l} + \epsilon_{j,l}$, where $r_{j,l} := \mathrm{rank}(B_j - B_l)$ and $\epsilon_{j,l} \in \{0, 1, 2\}$ (since $y \mapsto \tau_j(y)/\tau_l(y)$ is a character of $\ker(B_j - B_l)$ into $\{\pm 1, \pm i\}$).
 

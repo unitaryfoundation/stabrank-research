@@ -9,7 +9,7 @@
 
 ## 0. Executive Summary
 
-Sinha and Lovitz (*"Improved bounds on stabilizer extent and Clifford rank"*, `arXiv:2610.06819v1`, 5 Oct 2026; `2610.06819v1.pdf`) prove two foundational subexponential rank-to-norm inequalities:
+Sinha and Lovitz (*"Improved bounds on stabilizer extent and Clifford rank"*, `arXiv:2610.06819v1`, 5 Oct 2026; `literature/2610.06819v1.pdf`) prove two foundational subexponential rank-to-norm inequalities:
 1. **Stabilizer Rank–Extent Bound (Theorem 1.1 / Theorem 3.5 / Corollary 3.6, carded as `S2300`–`S2301`)**: For every $n\ge 1$, $k\ge 1$, and $n$-qubit vector $|v\rangle$ with $\chi(|v\rangle)\le k$,
    $$\xi(|v\rangle) = \Lambda_S(|v\rangle)^2 \le (2k)^{4r}\bigl(2^{\lfloor k/r\rfloor+1}-1\bigr)\||v\rangle\|^2 \le 2^{12\sqrt{k\log_2(2k)}}\||v\rangle\|^2.$$
    This improves Kalra–Sinha's Barnes–Wall lattice bound $\xi(|v\rangle)\le 2^{O(k\log(k+1))}\||v\rangle\|^2$ (`arXiv:2503.04101`) and Dutt's simultaneous bound $\xi(|v\rangle)\le 2^{O(k)}\||v\rangle\|^2$ (`arXiv:2610.03658`) by a square-root factor in the exponent. Crucially, the decomposition achieving this bound replaces clusters of the original stabilizer states with orthonormal stabilizer bases of containing stabilizer codes.

@@ -4,7 +4,7 @@
 
 We analyze the **telescoping orthogonal Pauli block elimination** identity
 $$I - P_{\mathcal{C}} = \sum_{j=1}^m \Pi_j(\mathbf{g}), \qquad \Pi_j(\mathbf{g}) := \left(\prod_{i=1}^{j-1} P_{g_i}\right) Q_{g_j}, \qquad P_{g_i} = \frac{I+g_i}{2}, \quad Q_{g_j} = \frac{I-g_j}{2},$$
-for a stabilizer code $\mathcal{C} \subseteq \mathcal{H}_n$ of dimension $d = 2^{n-m}$ (stabilizer group $H_{\mathcal{C}} = \langle g_1, \dots, g_m\rangle \cong \mathbb{Z}_2^m$), compare it against the uniform Pauli projection average $I - P_{\mathcal{C}} = 2\,\mathbb{E}_{g \in H_{\mathcal{C}}} Q_g$ in Sinha–Lovitz (`2610.06819v1.pdf`, Lemma 3.4 & Theorem 3.5), and apply both non-diagonal Pauli block elimination and diagonal flat-complement telescoping (`S0543`) to Dicke targets $|D^n_k\rangle$ / $\mathbf{1}_{\Lambda_k}$ (`S0745`, `S0712`, `S2149`, `S2240`–`S2244`).
+for a stabilizer code $\mathcal{C} \subseteq \mathcal{H}_n$ of dimension $d = 2^{n-m}$ (stabilizer group $H_{\mathcal{C}} = \langle g_1, \dots, g_m\rangle \cong \mathbb{Z}_2^m$), compare it against the uniform Pauli projection average $I - P_{\mathcal{C}} = 2\,\mathbb{E}_{g \in H_{\mathcal{C}}} Q_g$ in Sinha–Lovitz (`literature/2610.06819v1.pdf`, Lemma 3.4 & Theorem 3.5), and apply both non-diagonal Pauli block elimination and diagonal flat-complement telescoping (`S0543`) to Dicke targets $|D^n_k\rangle$ / $\mathbf{1}_{\Lambda_k}$ (`S0745`, `S0712`, `S2149`, `S2240`–`S2244`).
 
 ### Main Results Proved in This Report (Cards `S2360`–`S2365`)
 

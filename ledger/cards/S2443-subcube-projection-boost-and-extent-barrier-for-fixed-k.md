@@ -11,7 +11,7 @@ uses: [S0001, S0004, S0314, S1120, S2440, S2441, S2442]
 assumes: []
 concludes: []
 related: [S0045, S0622, S0023, S1121, S2301]
-proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, 2610.06819v1.pdf]
+proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf]
 referees: []
 superseded_by:
 tags: [Dicke, subcube-projection, barrier, extent, round31]

@@ -11,7 +11,7 @@ uses: [S0001, S0040, S2301]
 assumes: []
 concludes: []
 related: [S2304, S1701, S1702, S1703, S0032, S0345]
-proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, 2610.06819v1.pdf]
+proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, literature/2610.06819v1.pdf]
 referees: []
 superseded_by:
 tags: [capture, fidelity, approximate-rank, magic-states, Sinha-Lovitz, round31]
@@ -28,7 +28,7 @@ Sinha and Lovitz (`arXiv:2610.06819v1`, Theorem 6.1 and Corollaries 6.2, 6.4, 6.
 
 ## Evidence
 
-`2610.06819v1.pdf` Section 6 (Theorem 6.1, Corollaries 6.2–6.6); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 5 (Theorem 5.1).
+`literature/2610.06819v1.pdf` Section 6 (Theorem 6.1, Corollaries 6.2–6.6); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 5 (Theorem 5.1).
 
 ## History
 

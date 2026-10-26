@@ -11,7 +11,7 @@ uses: [S0001]
 assumes: []
 concludes: []
 related: [S1421, S1425, S2520, S2521]
-proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, 2610.06819v1.pdf]
+proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
 referees: []
 superseded_by:
 tags: [approximate-degree, block-elimination, decision-tree, telescoping, Sinha-Lovitz, round31]
@@ -33,7 +33,7 @@ $$\deg_\epsilon(f)\le\max_{L\in\mathrm{Leaves}(T)}\bigl(d_L+\deg_\epsilon(f|_L)\
 
 ## Description
 
-Analyzes the effect of Sinha-Lovitz Pauli block elimination (`2610.06819v1.pdf`, Lemma 3.4) directly on $\mathbb F_2$-approximate degree when the eliminating stabilizers lie in the pure-$Z$ subgroup $\mathcal Z_n$ or the pure-$X$ subgroup $\mathcal X_n$. (1) On a parity decision tree $T$, the leaf indicators $\mathbf 1_L(x)$ are pairwise disjoint with $\deg_{\mathbb F_2}(\mathbf 1_L)=d_L$ and measure $2^{-d_L}$ summing to $1$, so $p(x)=\sum_L\mathbf 1_L(x)p_L(x)\bmod2$ has error $\sum_L 2^{-d_L}\epsilon=\epsilon$ with no union-bound degradation and additive degree overhead $d_L$. (2) When $r$ terms share $m=\min(\ell_Z,s)$ defining equations $b_1\cdot x=c_1,\dots,b_m\cdot x=c_m$, the telescoping flats $B_j=\{b_1\cdot x=c_1,\dots,b_{j-1}\cdot x=c_{j-1},b_j\cdot x=c_j\oplus1\}$ ($1\le j\le m$, corresponding to $\Pi_j=Q_{g_j}\prod_{i<j}P_{g_i}$ for $g_i=(-1)^{c_i}Z^{b_i}$) eliminate all $r$ terms simultaneously on every $B_j$; if $\ell_Z\ge s$, the remaining flat $A'_s$ has measure $2^{-s}\le\delta$ and is approximated by $0$, so all $r$ terms are eliminated at an additive degree cost of only $+s$. (3) For a pure-$X$ Pauli $g=(-1)^cX^a$, $Q_g$ is a finite-difference operator that preserves real polynomial degree and reduces mod $2$ to the directional derivative $\Delta_a$.
+Analyzes the effect of Sinha-Lovitz Pauli block elimination (`literature/2610.06819v1.pdf`, Lemma 3.4) directly on $\mathbb F_2$-approximate degree when the eliminating stabilizers lie in the pure-$Z$ subgroup $\mathcal Z_n$ or the pure-$X$ subgroup $\mathcal X_n$. (1) On a parity decision tree $T$, the leaf indicators $\mathbf 1_L(x)$ are pairwise disjoint with $\deg_{\mathbb F_2}(\mathbf 1_L)=d_L$ and measure $2^{-d_L}$ summing to $1$, so $p(x)=\sum_L\mathbf 1_L(x)p_L(x)\bmod2$ has error $\sum_L 2^{-d_L}\epsilon=\epsilon$ with no union-bound degradation and additive degree overhead $d_L$. (2) When $r$ terms share $m=\min(\ell_Z,s)$ defining equations $b_1\cdot x=c_1,\dots,b_m\cdot x=c_m$, the telescoping flats $B_j=\{b_1\cdot x=c_1,\dots,b_{j-1}\cdot x=c_{j-1},b_j\cdot x=c_j\oplus1\}$ ($1\le j\le m$, corresponding to $\Pi_j=Q_{g_j}\prod_{i<j}P_{g_i}$ for $g_i=(-1)^{c_i}Z^{b_i}$) eliminate all $r$ terms simultaneously on every $B_j$; if $\ell_Z\ge s$, the remaining flat $A'_s$ has measure $2^{-s}\le\delta$ and is approximated by $0$, so all $r$ terms are eliminated at an additive degree cost of only $+s$. (3) For a pure-$X$ Pauli $g=(-1)^cX^a$, $Q_g$ is a finite-difference operator that preserves real polynomial degree and reduces mod $2$ to the directional derivative $\Delta_a$.
 
 ## Evidence
 

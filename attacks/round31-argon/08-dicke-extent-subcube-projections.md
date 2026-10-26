@@ -3,7 +3,7 @@
 **Agent**: 08  
 **Assigned ID Block**: `S2440`–`S2459` (used: `S2440`–`S2443`)  
 **Date**: 2026-10-22  
-**Dependencies**: `S0001`, `S0004`, `S0040`, `S0311`, `S0314`, `S0345`, `S0348`, `S1120` (and Sinha–Lovitz `2610.06819v1.pdf`, carded in `S2301`, `S2305`).
+**Dependencies**: `S0001`, `S0004`, `S0040`, `S0311`, `S0314`, `S0345`, `S0348`, `S1120` (and Sinha–Lovitz `literature/2610.06819v1.pdf`, carded in `S2301`, `S2305`).
 
 ---
 
@@ -11,7 +11,7 @@
 
 Prior to Round 31, the only unconditional lower bound on the exact stabilizer rank of Dicke states $|D^n_k\rangle = \binom{n}{k}^{-1/2} \sum_{|x|=k} |x\rangle$ recorded in the ledger was the linear bound $\chi(|D^n_k\rangle) \ge \lceil (n - \min(k, n-k) + 1)/2 \rceil$ (`S0311`), and no unconditional superlinear lower bound was proved for any Dicke state $|D^n_k\rangle$—not even at linear weight $k = \Theta(n)$ or at the middle layer $k = \lfloor n/2 \rfloor$ (where the symmetric-subspace sandwich $\chi(T^{\otimes m}) \le S(m) \le (m+1)\chi(D^{2m}_m)$ in `S0304` loses a factor of $m+1$, reducing an $\Omega(m^2/\log m)$ bound on $T^{\otimes m}$ to $\Omega(m/\log m)$).
 
-In this report, we combine the Sinha–Lovitz stabilizer rank–extent and rank–fidelity inequalities (`2610.06819v1.pdf`, Theorems 1.1, 3.5, 6.1 and Corollaries 3.6, 6.2, 6.5) with three new structural theorems on Dicke states to obtain **unconditional superlinear and nearly quadratic $\Omega(n^2/\log n)$ lower bounds on both the exact and approximate stabilizer rank of $|D^n_k\rangle$**:
+In this report, we combine the Sinha–Lovitz stabilizer rank–extent and rank–fidelity inequalities (`literature/2610.06819v1.pdf`, Theorems 1.1, 3.5, 6.1 and Corollaries 3.6, 6.2, 6.5) with three new structural theorems on Dicke states to obtain **unconditional superlinear and nearly quadratic $\Omega(n^2/\log n)$ lower bounds on both the exact and approximate stabilizer rank of $|D^n_k\rangle$**:
 
 1. **Universal Pivot-Coordinate Bound $C_k \le (3 + 2\sqrt{2})^k$ and the Exact Stabilizer Fidelity Phase Transition (`S2440`)**:
    - By `S0345` and `S0348` (`writeup/series/07_fidelity_and_blocks.tex`, `08e_free_weights_norms.tex`), the stabilizer fidelity of $|D^n_k\rangle$ is
@@ -172,17 +172,17 @@ Combining Theorems 1.1 and 2.1 with Sinha–Lovitz Corollary 3.6 and Theorem 6.1
    $$\chi_\delta(|D^n_{\lfloor n/2 \rfloor}\rangle) = \Omega\left(\frac{n^2}{\log n}\right).$$
 
 *Proof*.
-**(1)** The linear lower bound $\chi(|D^n_k\rangle) = \chi(|D^n_{k_*}\rangle) \ge \lceil(n - k_* + 1)/2\rceil$ is `S0311`. For the second bound, let $r = \chi(|D^n_k\rangle) \ge 2$ (by `S0315` for $n \ge 3$; for $n=2, k=1$, $r=2$). By Sinha–Lovitz Corollary 3.6 (`2610.06819v1.pdf`, card `S2301`),
+**(1)** The linear lower bound $\chi(|D^n_k\rangle) = \chi(|D^n_{k_*}\rangle) \ge \lceil(n - k_* + 1)/2\rceil$ is `S0311`. For the second bound, let $r = \chi(|D^n_k\rangle) \ge 2$ (by `S0315` for $n \ge 3$; for $n=2, k=1$, $r=2$). By Sinha–Lovitz Corollary 3.6 (`literature/2610.06819v1.pdf`, card `S2301`),
 $$\log_2 \xi(|D^n_k\rangle) \le 12 \sqrt{r \log_2(2r)}.$$
 By Theorem 2.1(3), $\log_2 \xi(|D^n_k\rangle) \ge c_1 L$ where $L := k_* \log_2(2n/k_*) \ge 1$ and $c_1 > 0$ is an absolute constant. Thus $r \log_2(2r) \ge \frac{c_1^2}{144} L^2$. Applying logarithmic inversion (Sinha–Lovitz Lemma 5.5) yields $r \ge c_0 \frac{L^2}{\log_2(2 + L)}$.
 
-**(2)** For $1 \le k_* \le (1-\varepsilon)n/2$, Theorem 1.1(1) gives $F_S(|D^n_k\rangle) \le (3+2\sqrt{2})^{k_*}/\binom{n}{k_*} \le \left(\frac{3+2\sqrt{2}}{n/k_*}\right)^{k_*}$ when $k_* \le n/12$ (so $-\log_2 F_S(|D^n_k\rangle) \ge \frac{1}{4} k_* \log_2(2n/k_*)$), while for $\frac{n}{12} \le k_* \le (1-\varepsilon)\frac{n}{2}$, Theorem 1.1(3) gives $-\log_2 F_S(|D^n_k\rangle) \ge \gamma((1-\varepsilon)/2) n - O(\log n) = \Omega_\varepsilon(k_* \log_2(2n/k_*))$. Applying Sinha–Lovitz Theorem 6.1 / Corollary 6.2 (`2610.06819v1.pdf`, card `S2305`):
+**(2)** For $1 \le k_* \le (1-\varepsilon)n/2$, Theorem 1.1(1) gives $F_S(|D^n_k\rangle) \le (3+2\sqrt{2})^{k_*}/\binom{n}{k_*} \le \left(\frac{3+2\sqrt{2}}{n/k_*}\right)^{k_*}$ when $k_* \le n/12$ (so $-\log_2 F_S(|D^n_k\rangle) \ge \frac{1}{4} k_* \log_2(2n/k_*)$), while for $\frac{n}{12} \le k_* \le (1-\varepsilon)\frac{n}{2}$, Theorem 1.1(3) gives $-\log_2 F_S(|D^n_k\rangle) \ge \gamma((1-\varepsilon)/2) n - O(\log n) = \Omega_\varepsilon(k_* \log_2(2n/k_*))$. Applying Sinha–Lovitz Theorem 6.1 / Corollary 6.2 (`literature/2610.06819v1.pdf`, card `S2305`):
 $$\chi_\delta(|D^n_k\rangle) \ge c \, \frac{L_\delta^2}{\log_2(1 + L_\delta)}, \qquad L_\delta = \log_2 \frac{1 - \delta^2}{F_S(|D^n_k\rangle)} = \Omega_{\varepsilon, \delta}\left(k_* \log_2(2n/k_*)\right),$$
 proves (2).
 
 **(3)** At $k = \lfloor n/2 \rfloor$, let $\alpha_0 := |\langle T^{\otimes n} | D^n_{\lfloor n/2 \rfloor} \rangle|^2 = 2^{-n}\binom{n}{\lfloor n/2 \rfloor} \ge \frac{1}{\sqrt{2n}}$. For any vector $|v\rangle$ with $\||v\rangle - |D^n_{\lfloor n/2 \rfloor}\rangle\|_2 \le \delta \le \frac{1}{2}\sqrt{\alpha_0}$ and $r = \chi(|v\rangle)$, let $V = \mathrm{span}(|s_1\rangle, \dots, |s_r\rangle)$ be a stabilizer span containing $|v\rangle$. Since the orthogonal projection $P_V |D^n_{\lfloor n/2 \rfloor}\rangle$ is at least as close to $|D^n_{\lfloor n/2 \rfloor}\rangle$ as $|v\rangle$, we have $\|(I - P_V)|D^n_{\lfloor n/2 \rfloor}\rangle\|_2 \le \delta$, so by Cauchy–Schwarz:
 $$\|P_V |T\rangle^{\otimes n}\|_2 \ge |\langle T^{\otimes n} | P_V | D^n_{\lfloor n/2 \rfloor} \rangle| \ge |\langle T^{\otimes n} | D^n_{\lfloor n/2 \rfloor} \rangle| - \|(I - P_V)|D^n_{\lfloor n/2 \rfloor}\rangle\|_2 \ge \sqrt{\alpha_0} - \delta \ge \frac{1}{2}\sqrt{\alpha_0}.$$
-By Sinha–Lovitz Theorem 6.1(1) (`2610.06819v1.pdf`, equation (6.1)),
+By Sinha–Lovitz Theorem 6.1(1) (`literature/2610.06819v1.pdf`, equation (6.1)),
 $$\frac{\alpha_0}{4} \le \|P_V |T\rangle^{\otimes n}\|_2^2 \le \mathcal{S}(r) F_S(|T\rangle^{\otimes n}) = 2^{12\sqrt{r\log_2(2r)}} \cos^{2n}(\pi/8).$$
 Taking base-2 logarithms gives $12\sqrt{r\log_2(2r)} \ge n\log_2\frac{1}{\cos^2(\pi/8)} - \frac{1}{2}\log_2(32n) = \Omega(n)$, so $r = \Omega(n^2/\log n)$. $\blacksquare$
 

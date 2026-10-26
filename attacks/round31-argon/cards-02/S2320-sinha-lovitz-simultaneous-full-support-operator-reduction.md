@@ -32,7 +32,7 @@ In [[S2322]], we prove a stronger structural refinement of (1): it suffices to t
 
 ## Evidence
 
-- `2610.06819v1.pdf` Appendix A–B (Lemma A.1, Lemma A.2, Proposition B.1, Theorem B.2, pages 28–30).
+- `literature/2610.06819v1.pdf` Appendix A–B (Lemma A.1, Lemma A.2, Proposition B.1, Theorem B.2, pages 28–30).
 - `attacks/round31-argon/02-diagonal-clifford-full-support.md` Section 1.
 
 ## History
