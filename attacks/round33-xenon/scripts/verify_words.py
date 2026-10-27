@@ -2,7 +2,8 @@
 
 Usage: verify_words.py file.json ...   (keys: k, words over '01+-ij', coefs [[re,im],...])
 For each file: rank of the word matrix, least-squares residual of u^{(x)k}, E_k, O_k
-in the span, and the residual of the stored coefficients.
+in the span, and the residual of the stored coefficients. A file passes only if all
+four residuals are below 1e-9; the process exits 1 if any file fails.
 """
 import json
 import sys
@@ -36,16 +37,19 @@ def main():
         def res(t):
             c = np.linalg.lstsq(A, t, rcond=None)[0]
             return np.linalg.norm(A @ c - t) / np.linalg.norm(t)
-        stored = float("nan")
+        # the stored coefficients must reproduce u^{(x)k} too; a missing or
+        # mismatched coefficient list is a failure, not a NaN to ignore
+        stored = float("inf")
         if "coefs" in rec and len(rec["coefs"]) == len(words):
             c = np.array([complex(a, b) for a, b in rec["coefs"]])
             stored = np.linalg.norm(A @ c - u) / np.linalg.norm(u)
-        ok = res(u) < 1e-9 and res(E) < 1e-9 and res(O) < 1e-9
+        ok = res(u) < 1e-9 and res(E) < 1e-9 and res(O) < 1e-9 and stored < 1e-9
         allok &= ok
         print(f"{path.split('/')[-1]}: k={k} words={len(words)} distinct={len(set(words))} "
               f"rank={np.linalg.matrix_rank(A)} res(u)={res(u):.1e} res(E)={res(E):.1e} "
               f"res(O)={res(O):.1e} stored={stored:.1e} {'OK' if ok else 'FAIL'}")
     print("ALL OK" if allok else "SOME FAILED")
+    sys.exit(0 if allok else 1)
 
 
 if __name__ == "__main__":
