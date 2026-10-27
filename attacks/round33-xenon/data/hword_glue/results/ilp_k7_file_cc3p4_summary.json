@@ -1,0 +1,13 @@
+{
+ "k": 7,
+ "spec": "file:results/pools/tensor_k7_cc3_pure4.json",
+ "pool_size": 144,
+ "status": "Time limit reached",
+ "n_words": 16,
+ "dual_bound": 12.000000000013902,
+ "wall": 1800.1054821014404,
+ "info": {
+  "nodes": 42184,
+  "gap": 0.24999999999913097
+ }
+}

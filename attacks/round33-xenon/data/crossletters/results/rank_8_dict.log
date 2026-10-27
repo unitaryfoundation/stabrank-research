@@ -1,0 +1,22 @@
+[dict] n=8 |L|=88 target=H: solving (M=16.0) ...
+[dict] target=H: rank 15 optimal (proved), rows 16, 191.4s, max|coef| 2.000
+[dict] exact re-fit: PASS (12.1s)
+[dict] n=8 |L|=88 target=E: solving (M=16.0) ...
+[dict] target=E: rank 8 optimal (proved), rows 16, 3.2s, max|coef| 2.000
+[dict] n=8 |L|=88 target=O: solving (M=16.0) ...
+[dict] target=O: rank 7 optimal (proved), rows 16, 0.4s, max|coef| 1.000
+written experiments/crossletters/results/rank_8_dict.json
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

@@ -1,0 +1,7 @@
+case 10 set dict: 1 E-supports (rank 9, complete=True), 1 O-supports (rank 9, complete=True)
+  pair search over 1 pairs in 0.0s: best union 18, histogram {18: 1}
+  union of size 18: exact re-fit PASS
+  restricted joint MILP over the 18 letters used by any support ...
+  restricted MILP: rank 18 proved over the restricted set (dual bound 18.0), 0.0s
+  restricted MILP solution: exact re-fit PASS
+  written /home/ubuntu/stabrank/experiments/crossletters/results/joint_10_dict.json

@@ -1,0 +1,99 @@
+{
+ "target": {
+  "name": "T1pline",
+  "description": "edge target |00> + w|10>, only the 6 letters of edge {1,2}",
+  "parts": [
+   [
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "letter_names": [
+   "1",
+   "2",
+   "12+1",
+   "12-1",
+   "12+i",
+   "12-i"
+  ]
+ },
+ "k": 1,
+ "n_words": 6,
+ "dim": 3,
+ "big_m": 8.0,
+ "milp_status": 0,
+ "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "mip_gap": 0.0,
+ "mip_dual_bound": 2.0,
+ "build_seconds": 0.001432657241821289,
+ "solve_seconds": 0.007497310638427734,
+ "wall_seconds": 0.008943796157836914,
+ "proven_optimal": true,
+ "rank": 2,
+ "objective": 2.0,
+ "lstsq_residual": 7.259024953699689e-16,
+ "max_abs_coef": 0.49999999999999983,
+ "words": [
+  "12-1",
+  "12+i"
+ ],
+ "part_coefs": [
+  [
+   [
+    0.4999999999999996,
+    0.4999999999999996
+   ],
+   [
+    0.4999999999999998,
+    -0.4999999999999998
+   ]
+  ],
+  [
+   [
+    -0.49999999999999967,
+    0.0
+   ],
+   [
+    0.49999999999999983,
+    5.551115123125783e-17
+   ]
+  ]
+ ],
+ "coefs": [
+  [
+   -0.20710678118654752,
+   0.4999999999999996
+  ],
+  [
+   1.207106781186547,
+   -0.4999999999999997
+  ]
+ ],
+ "words_outside_target_support": [],
+ "verified_1e-10": true,
+ "verify_error": 7.259024953699689e-16
+}

@@ -1,0 +1,12 @@
+W_k5.json: k=5 words=6 distinct=6 rank=6 res(u)=9.0e-16 res(E)=1.2e-15 res(O)=9.6e-16 stored=9.0e-16 OK
+W_k6.json: k=6 words=12 distinct=12 rank=12 res(u)=1.3e-15 res(E)=1.9e-15 res(O)=9.2e-16 stored=1.3e-15 OK
+W_k7.json: k=7 words=18 distinct=18 rank=18 res(u)=1.7e-15 res(E)=2.0e-15 res(O)=2.1e-15 stored=1.7e-15 OK
+W_k8.json: k=8 words=24 distinct=24 rank=24 res(u)=2.4e-15 res(E)=2.6e-15 res(O)=2.7e-15 stored=2.4e-15 OK
+best_k6.json: k=6 words=12 distinct=12 rank=12 res(u)=1.8e-15 res(E)=2.2e-15 res(O)=1.8e-15 stored=1.4e-15 OK
+best_k7.json: k=7 words=18 distinct=18 rank=18 res(u)=2.4e-15 res(E)=2.5e-15 res(O)=2.4e-15 stored=1.6e-15 OK
+best_k8.json: k=8 words=24 distinct=24 rank=24 res(u)=2.4e-15 res(E)=2.9e-15 res(O)=2.6e-15 stored=2.4e-15 OK
+ilp_blocks_k7_3_4_16w.json: k=7 words=16 distinct=16 rank=16 res(u)=2.1e-15 res(E)=2.1e-15 res(O)=2.6e-15 stored=1.7e-15 OK
+ilp_k8_file_p2.json: k=8 words=22 distinct=22 rank=22 res(u)=4.5e-15 res(E)=8.3e-15 res(O)=3.7e-15 stored=1.8e-14 OK
+ilp_k10_file_p2.json: k=10 words=36 distinct=36 rank=36 res(u)=2.0e-14 res(E)=2.1e-14 res(O)=1.0e-14 stored=1.4e-14 OK
+ALL OK
+[run_capped] done, peak RSS 0.00 GiB, exit 0

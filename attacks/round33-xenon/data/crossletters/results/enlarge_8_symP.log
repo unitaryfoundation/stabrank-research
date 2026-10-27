@@ -1,0 +1,3 @@
+case 8 set sym: 540 letters, span dim 25
+  partition closure: 18288 letters, span dim 256 (16.9s)
+  written /home/ubuntu/stabrank/experiments/crossletters/results/letters_8_symP.npz

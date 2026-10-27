@@ -1,0 +1,134 @@
+{
+ "target": {
+  "name": "T3",
+  "description": "irrational full-triangle target |00> + i|10> + sqrt2 i|11>",
+  "parts": [
+   [
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ]
+  ],
+  "letter_names": [
+   "1",
+   "2",
+   "3",
+   "12+1",
+   "12-1",
+   "12+i",
+   "12-i",
+   "13+1",
+   "13-1",
+   "13+i",
+   "13-i",
+   "23+1",
+   "23-1",
+   "23+i",
+   "23-i"
+  ]
+ },
+ "k": 2,
+ "n_words": 225,
+ "dim": 9,
+ "big_m": 8.0,
+ "milp_status": 1,
+ "milp_message": "MIP stopped by hand: incumbent 5, dual bound 2.9985; record holds the product decomposition R_1 x R_1 = 4 instead",
+ "mip_gap": null,
+ "mip_dual_bound": 2.9985,
+ "build_seconds": 0.0,
+ "solve_seconds": 1350.0,
+ "wall_seconds": 1350.0,
+ "proven_optimal": false,
+ "rank": 4,
+ "objective": 4.0,
+ "lstsq_residual": 4.440892098500626e-16,
+ "max_abs_coef": 2.0,
+ "words": [
+  "12+i,12+i",
+  "3,3",
+  "12+i,3",
+  "3,12+i"
+ ],
+ "part_coefs": [
+  [
+   [
+    1.0,
+    -0.0
+   ],
+   [
+    -2.0,
+    -0.0
+   ],
+   [
+    0.0,
+    -0.0
+   ],
+   [
+    0.0,
+    -0.0
+   ]
+  ],
+  [
+   [
+    -0.0,
+    0.0
+   ],
+   [
+    -0.0,
+    0.0
+   ],
+   [
+    -0.0,
+    0.9999999999999998
+   ],
+   [
+    -0.0,
+    0.9999999999999998
+   ]
+  ]
+ ],
+ "coefs": [
+  [
+   1.0,
+   0.0
+  ],
+  [
+   -2.0,
+   0.0
+  ],
+  [
+   0.0,
+   1.414213562373095
+  ],
+  [
+   0.0,
+   1.414213562373095
+  ]
+ ],
+ "words_outside_target_support": [],
+ "verified_1e-10": true,
+ "verify_error": 6.280369834735101e-16
+}

@@ -1,0 +1,13 @@
+{
+ "k": 7,
+ "spec": "file:results/pools/blocks_k7_3_4.json",
+ "pool_size": 36,
+ "status": "Time limit reached",
+ "n_words": 16,
+ "dual_bound": 13.0,
+ "wall": 3600.1035537719727,
+ "info": {
+  "nodes": 1462882,
+  "gap": 0.18749999999979225
+ }
+}

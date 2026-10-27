@@ -1,0 +1,13 @@
+{
+ "k": 10,
+ "spec": "file:results/pools/periodic_k10_p2.json",
+ "pool_size": 36,
+ "status": "Optimal",
+ "n_words": 36,
+ "dual_bound": 36.0,
+ "wall": 0.13791513442993164,
+ "info": {
+  "nodes": 1,
+  "gap": 0.0
+ }
+}

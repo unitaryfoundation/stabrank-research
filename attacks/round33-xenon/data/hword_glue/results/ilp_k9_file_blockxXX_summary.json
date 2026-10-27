@@ -1,0 +1,13 @@
+{
+ "k": 9,
+ "spec": "file:results/pools/block_xXX_m3_mixed.json",
+ "pool_size": 216,
+ "status": "Time limit reached",
+ "n_words": 54,
+ "dual_bound": 18.000000000000057,
+ "wall": 1800.1300356388092,
+ "info": {
+  "nodes": 14312,
+  "gap": 0.6666666666666456
+ }
+}

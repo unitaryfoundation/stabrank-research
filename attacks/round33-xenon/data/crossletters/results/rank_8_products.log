@@ -1,0 +1,11 @@
+[products] n=8 |L|=64 target=H: solving (M=16.0) ...
+[products] target=H: rank 15 optimal (proved), rows 16, 42.8s, max|coef| 2.000
+[products] exact re-fit: PASS (28.8s)
+[products] n=8 |L|=64 target=E: solving (M=16.0) ...
+[products] target=E: rank 8 optimal (proved), rows 16, 5.5s, max|coef| 2.000
+[products] n=8 |L|=64 target=O: solving (M=16.0) ...
+[products] target=O: rank 8 optimal (proved), rows 16, 0.6s, max|coef| 1.000
+written experiments/crossletters/results/rank_8_products.json
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

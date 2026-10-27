@@ -1,0 +1,13 @@
+{
+ "k": 6,
+ "spec": "free1",
+ "pool_size": 576,
+ "status": "Time limit reached",
+ "n_words": 12,
+ "dual_bound": 8.0,
+ "wall": 1800.1060404777527,
+ "info": {
+  "nodes": 1866,
+  "gap": 0.3333333333333333
+ }
+}

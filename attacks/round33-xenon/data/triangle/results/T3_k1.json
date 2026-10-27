@@ -1,0 +1,108 @@
+{
+ "target": {
+  "name": "T3",
+  "description": "irrational full-triangle target |00> + i|10> + sqrt2 i|11>",
+  "parts": [
+   [
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ]
+  ],
+  "letter_names": [
+   "1",
+   "2",
+   "3",
+   "12+1",
+   "12-1",
+   "12+i",
+   "12-i",
+   "13+1",
+   "13-1",
+   "13+i",
+   "13-i",
+   "23+1",
+   "23-1",
+   "23+i",
+   "23-i"
+  ]
+ },
+ "k": 1,
+ "n_words": 15,
+ "dim": 3,
+ "big_m": 8.0,
+ "milp_status": 0,
+ "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "mip_gap": 0.0,
+ "mip_dual_bound": 2.0,
+ "build_seconds": 0.001390695571899414,
+ "solve_seconds": 0.08012509346008301,
+ "wall_seconds": 0.08153390884399414,
+ "proven_optimal": true,
+ "rank": 2,
+ "objective": 2.0,
+ "lstsq_residual": 3.1401849173675503e-16,
+ "max_abs_coef": 1.0,
+ "words": [
+  "3",
+  "12+i"
+ ],
+ "part_coefs": [
+  [
+   [
+    0.0,
+    -0.0
+   ],
+   [
+    0.9999999999999998,
+    -0.0
+   ]
+  ],
+  [
+   [
+    -0.0,
+    1.0
+   ],
+   [
+    -0.0,
+    0.0
+   ]
+  ]
+ ],
+ "coefs": [
+  [
+   0.0,
+   1.4142135623730951
+  ],
+  [
+   0.9999999999999998,
+   0.0
+  ]
+ ],
+ "words_outside_target_support": [],
+ "verified_1e-10": true,
+ "verify_error": 3.1401849173675503e-16
+}

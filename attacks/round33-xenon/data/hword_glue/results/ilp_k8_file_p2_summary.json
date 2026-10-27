@@ -1,0 +1,13 @@
+{
+ "k": 8,
+ "spec": "file:results/pools/periodic_k8_p2.json",
+ "pool_size": 36,
+ "status": "Time limit reached",
+ "n_words": 22,
+ "dual_bound": 15.000000000000144,
+ "wall": 900.0581452846527,
+ "info": {
+  "nodes": 430140,
+  "gap": 0.3181818181816347
+ }
+}

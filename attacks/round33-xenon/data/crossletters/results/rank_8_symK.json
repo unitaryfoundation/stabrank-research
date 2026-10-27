@@ -1,0 +1,19 @@
+[
+ {
+  "case": "8",
+  "n": 8,
+  "set": "letters_8_symK.npz",
+  "n_letters": 34560,
+  "H": {
+   "status": 1,
+   "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "wall_s": 20203.6,
+   "rows": 256,
+   "n_letters": 34560,
+   "M": 16.0,
+   "dual_bound": null,
+   "proved": false,
+   "letters": []
+  }
+ }
+]

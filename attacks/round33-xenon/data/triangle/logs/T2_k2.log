@@ -1,0 +1,58 @@
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 918 rows; 675 cols; 3258 nonzeros; 225 integer variables (225 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 8e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 8e+00]
+  RHS     [1e+00, 2e+00]
+Presolving model
+918 rows, 675 cols, 3258 nonzeros  0s
+918 rows, 675 cols, 3258 nonzeros  0s
+Presolve reductions: rows 918(-0); columns 675(-0); nonzeros 3258(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   918 rows
+   675 cols (225 binary, 0 integer, 0 implied int., 450 continuous, 0 domain fixed)
+   3258 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            223                Large        0      0      0         0     0.0s
+ S       0       0         0   0.00%   0               5                100.00%        0      0      0         0     0.0s
+         0       0         0   0.00%   0.3125          5                 93.75%        0      0      9       888     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ L     100       0        17  75.00%   2.25            3                 25.00%     1359     35   7700     59810     2.8s
+       101       0        17 100.00%   3               3                  0.00%     1359     35   7700     61745     2.8s
+
+Solving report
+  Status            Optimal
+  Primal bound      3
+  Dual bound        3
+  Gap               0% (tolerance: 0.0001%)
+  P-D integral      1.57085028194
+  Solution status   feasible
+                    3 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            2.78
+  Max sub-MIP depth 5
+  Nodes             101
+  Repair LPs        0
+  LP iterations     61745
+                    28218 (strong br.)
+                    1787 (separation)
+                    14774 (heuristics)
+T2 k=2: R_k=3 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) dual_bound=3.0 gap=0.0 build=0.0s solve=2.8s maxcoef=1.0000000000000004 resid=1.231296898486158e-15 verified=True
+  words: ['12+1,12+1', '13+i,13+i', '23-i,23-i']
+  wrote /Users/farrokhlabib/Documents/github/stabrank/.claude/worktrees/agent-a6ceafd9db9ae07b0/experiments/triangle/results/T2_k2.json

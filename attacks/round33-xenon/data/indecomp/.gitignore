@@ -1,0 +1,6 @@
+cache_*
+results/m4_dim4.json
+results/m4_dim5.json
+results/m4_dim6.json
+results/*.log
+__pycache__/

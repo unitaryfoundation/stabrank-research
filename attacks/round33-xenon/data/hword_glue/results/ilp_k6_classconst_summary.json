@@ -1,0 +1,13 @@
+{
+ "k": 6,
+ "spec": "classconst",
+ "pool_size": 192,
+ "status": "Time limit reached",
+ "n_words": 12,
+ "dual_bound": 8.000000000000032,
+ "wall": 600.0469686985016,
+ "info": {
+  "nodes": 3566,
+  "gap": 0.33333333333284987
+ }
+}

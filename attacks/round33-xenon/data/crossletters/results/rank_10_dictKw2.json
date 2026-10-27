@@ -1,0 +1,19 @@
+[
+ {
+  "case": "10",
+  "n": 10,
+  "set": "letters_10_dictKw2.npz",
+  "n_letters": 30240,
+  "H": {
+   "status": 1,
+   "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "wall_s": 19749.1,
+   "rows": 604,
+   "n_letters": 30240,
+   "M": 16.0,
+   "dual_bound": null,
+   "proved": false,
+   "letters": []
+  }
+ }
+]
