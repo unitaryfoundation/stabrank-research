@@ -523,16 +523,10 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S3245-comp-sunflower-isomorphism-codim2-hull-puncture|S3245]] **Numerical verification of sunflower-to-Lambda_1 isomorphism and codimension-2 hull puncture law** (computation, `attacks/round31-argon`) — declared proved
 - [[S3246-universal-4formula-3cell-coefficient-locking|S3246]] **Universal 4-formula 3-cell coefficient locking modulo varpi^-(e_3-2) and zero-sum phantom cluster deletion** (lemma, `attacks/round31-argon`) — declared proved
 - [[S3247-comp-4formula-3cell-locking-phantom-cluster|S3247]] **Exhaustive mod-varpi^5 verification of 4-formula 3-cell coefficient locking and phantom cluster deletion** (computation, `attacks/round31-argon`) — declared proved
-- [[S3601-galois-parity-splitting-for-T-powers|S3601]] **Galois parity splitting - stabilizer states span T^n iff they span both parity halves E_n and O_n; chi(T^n) is the spanning number of the plane span(E_n, O_n)** (theorem, `attacks/round33-xenon`) — declared proved
-- [[S3602-direct-sum-floor-for-word-dictionaries|S3602]] **direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k >= s^k** (theorem, `attacks/round33-xenon`) — declared proved
-- [[S3603-hyperplane-cover-floor-for-word-dictionaries|S3603]] **hyperplane-cover (restriction) floor - letters covered by t hyperplanes avoiding v give R_k >= t/(t-1) R_(k-1); for the six-ray line W_k >= W_(k-1) + 1 and rho >= 6/5** (theorem, `attacks/round33-xenon`) — declared proved
-- [[S3604-product-stabilizer-rank-of-T-k-equals-k-plus-1-for-k-le-5|S3604]] **product-stabilizer rank W_k(T^k) = k + 1 for 1 <= k <= 5; hence 6/5 <= rho <= 6^(1/5)** (theorem, `attacks/round33-xenon`) — declared proved
 - [[S3605-comp-product-stabilizer-rank-of-T-k-for-6-le-k-le-10|S3605]] **product-stabilizer rank of T^k for 6 <= k <= 10 - W_6 in [10,12], W_7 in [12,16], W_8 in [15,22], W_9 in [18,30], W_10 in [22,36]** (computation, `attacks/round33-xenon`) — declared proved
-- [[S3607-substitution-lemma-rho-le-c-to-1-over-j-minus-1-and-pair-bound|S3607]] **substitution lemma - order j and cost c give W_(k+j-1) <= c W_k and rho <= c^(1/(j-1)); conversely c >= ceil(W_j / 2)** (lemma, `attacks/round33-xenon`) — declared proved
 - [[S3610-comp-two-qubit-stabilizer-plane-census-only-face-centre-has-overcomplete-plane|S3610]] **two-qubit stabilizer plane census - planes hold 2, 3 or 6 rays; psi x psi lies in a plane with 3 rays only for the eight face-centre states; the pi/8 plane span(E_2, O_2) holds 2** (computation, `attacks/round33-xenon`) — declared proved
 - [[S3612-bevins-face-centre-exponent-le-3-over-8|S3612]] **Bevins 2026 - c_F <= 3/8 for the face-centre state via a 3-letter two-qubit dictionary and an order-5 substitution of cost 8** (theorem, `attacks/round33-xenon`) — declared proved
 - [[S3613-face-centre-chi-F-10-le-15|S3613]] **chi(F^10) <= 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)** (theorem, `attacks/round33-xenon`) — declared proved
-- [[S3614-no-single-postselected-clifford-transfer-between-F-and-T-powers|S3614]] **no postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))** (lemma, `attacks/round33-xenon`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 
@@ -629,6 +623,7 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S3223-unified-outside-layer-subflat-obstruction-theorem|S3223]] **Unified multi-pronged outside-layer subflat obstruction theorem across free-cone, swap-coset, and hull-pivot branches** (theorem, `attacks/round31-argon`) — declared refereed, effective proved via [[S2360-telescoping-pauli-block-elimination-and-greedy-majorization|S2360]]
 - [[S3224-referee-synthesis-single-flat-l1-and-punctured-cell-l2-mu8|S3224]] **Referee synthesis of single-flat log law S2107 and punctured-cell S2108/S1908 at mu0 = 7, 8 and unconditional V^acell slicing** (theorem, `attacks/round31-argon`) — declared refereed, effective proved via [[S2460-single-flat-code-merging-subgroup-sum|S2460]]
 - [[S3225-four-equivalent-routes-to-superquadratic-dicke-rank|S3225]] **Four equivalent structural routes to S0351, S0045, and S0622 implies S0023 via Wave 2 flagships** (theorem, `attacks/round31-argon`) — declared refereed, effective proved via [[S2500-even-top-multiplicity-law-deep-cells|S2500]]
+- [[S3608-no-substitution-of-order-le-9-beats-QPG-on-six-ray-line|S3608]] **no substitution of order 2 to 9 on the six-ray line beats QPG - every such Phi has c^(1/(j-1)) >= 3^(1/4), equality only possible at j = 9, c = 9** (theorem, `attacks/round33-xenon`) — declared refereed, effective proved via [[S3605-comp-product-stabilizer-rank-of-T-k-for-6-le-k-le-10|S3605]]
 
 ## Parked: open, but deliberately not on the frontier
 

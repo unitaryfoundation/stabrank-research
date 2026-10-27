@@ -42,7 +42,7 @@ For the six-ray line each letter spans a hyperplane (a line) avoiding $u$, so $t
 
 *Proof.* $W_1=2$: $u$ is not a stabilizer state and any two distinct rays span $\mathbb C^2$. Lower bound: $W_k\ge W_{k-1}+1$ (Section 3). Upper bound: the six $k$-th powers $d^{\otimes k}$ lie in $\mathrm{Sym}^k(\mathbb C^2)$, of dimension $k+1$, and any $k+1$ of them have distinct slopes, so they are linearly independent (Vandermonde) and span $\mathrm{Sym}^k(\mathbb C^2)\ni u^{\otimes k}$ as long as $k+1\le6$. The window: $\rho\ge6/5$ from the floor, $\rho=\inf_kW_k^{1/k}\le W_5^{1/5}$. $\square$
 
-Note $W_4=5>4=\chi(T^{\otimes4})$: the product restriction already costs at $k=4$.
+Note $W_k=\chi(T^{\otimes k})+1$ for $k=2,3,4$ ($\chi(T^{\otimes k})=2,3,4$ by S0005 and S0010): the product restriction costs one term at each of $k=2,3,4$, and nothing at $k=5$.
 
 **Computation (external, not re-run here).** $W_6\ge10$: no 8-word and no 9-word product decomposition of $T^{\otimes6}$ exists. The argument is in `data/hword/README.md` (section "W_6"): an 8-word solution has a doubled letter whose removal leaves the unique minimal 5-qubit solution (the Vandermonde set), and the forced remainder never has word rank $\le2$ (`extend_search.py`, 3 x 8100 cases); a 9-word solution falls into three cases (tripled letter; all multiplicities $\le2$ with seven distinct tails; two coincident tails), each decided exactly (`rank3.py`, `results/t7_sets.json`, `pencil.py`). The README marks an independent brute-force re-check of the 8-word case as pending (its JSON is not in the copied tree). The classification of minimal solutions for $k\le5$ (`results/latin_solutions.json`: 10, 9, 3, 1 classes up to symmetry for $k=2,\dots,5$, the Vandermonde set unique at $k=5$) is also external.
 
@@ -60,7 +60,7 @@ With $W_6\ge10$ the floor gives $W_7\ge12$, $W_8\ge15$, $W_9\ge18$, $W_{10}\ge22
 
 **Theorem (no substitution of order at most 9 beats QPG).** For $2\le j\le9$ every substitution of order $j$ has $c^{1/(j-1)}\ge3^{1/4}$, with equality possible only at $j=9$, $c=9$.
 
-*Proof.* Beating needs $c<3^{(j-1)/4}$, i.e. $c\le2,2,3,3,5,6,8$ for $j=3,\dots,9$ and $c\le1$ for $j=2$. The pair bound $c\ge\lceil W_j/2\rceil$ with $W_2,\dots,W_5=3,4,5,6$ and $W_6,\dots,W_9\ge10,12,15,18$ gives $c\ge2,2,3,3,5,6,8,9$ for $j=2,\dots,9$. This settles every order except $j=5$ ($c=3$ would tie) and $j=9$ ($c=9$ ties exactly, $9^{1/8}=3^{1/4}$); at $j=5$ the computation gives $c\ge4$. $\square$
+*Proof.* Beating needs $c<3^{(j-1)/4}$, i.e. $c\le1,1,2,2,3,5,6,8$ for $j=2,\dots,9$ (the thresholds $3^{(j-1)/4}$ are $1.316,1.732,2.280,3,3.948,5.196,6.839,9$). The pair bound $c\ge\lceil W_j/2\rceil$ with $W_2,\dots,W_5=3,4,5,6$ and $W_6,\dots,W_9\ge10,12,15,18$ gives $c\ge2,2,3,3,5,6,8,9$ for $j=2,\dots,9$. The pair bound exceeds this threshold at every $j$, so no order $\le9$ beats QPG; equality $c^{1/(j-1)}=3^{1/4}$ is only possible where $3^{(j-1)/4}$ is an integer, $j=5$ ($c=3$) and $j=9$ ($c=9$), and at $j=5$ the computation gives $c\ge4$. $\square$
 
 So the mechanism behind Bevins's $3/8$ for the face-centre state (an order-5 substitution of cost 8 on a 2-qubit dictionary) has no analogue on the six-ray line below order 10, and order 10 would need $W_{10}=22$ exactly together with a cost-11 substitution.
 

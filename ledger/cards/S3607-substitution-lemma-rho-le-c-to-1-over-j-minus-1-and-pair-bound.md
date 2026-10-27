@@ -3,7 +3,7 @@ id: S3607
 aliases: [S3607]
 kind: lemma
 title: substitution lemma - order j and cost c give W_(k+j-1) <= c W_k and rho <= c^(1/(j-1)); conversely c >= ceil(W_j / 2)
-status: proved
+status: refereed
 priority: normal
 created: 2026-10-27
 date: 2026-10-27
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S3608]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#5-substitutions-s3606s3609]
-referees: []
+referees: [attacks/round33-xenon/02-referee-01.md]
 superseded_by:
 tags: [word-dictionary, substitution, upper-bound, lower-bound, round33, xenon]
 statement_sha: 5c4a5ff6d6b53a50
@@ -34,3 +34,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 5 (proof); attacks/round
 ## History
 
 - 2026-10-27 created in round 33 (xenon); proof written by the coordinator.
+- 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct); status set to refereed.

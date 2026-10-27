@@ -3,7 +3,7 @@ id: S3602
 aliases: [S3602]
 kind: theorem
 title: direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k >= s^k
-status: proved
+status: refereed
 priority: normal
 created: 2026-10-27
 date: 2026-10-27
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S3603, S0006]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#3-two-floors-for-word-dictionaries-s3602-s3603]
-referees: []
+referees: [attacks/round33-xenon/02-referee-01.md]
 superseded_by:
 tags: [word-dictionary, lower-bound, barrier, round33, xenon]
 statement_sha: 021f517ab587aeae
@@ -34,3 +34,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 3 (proof); attacks/round
 ## History
 
 - 2026-10-27 created in round 33 (xenon), transcribed from the sibling repository's wiki page of 2026-10-16 (Section 8.2, "direct-sum floor").
+- 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct); status set to refereed.

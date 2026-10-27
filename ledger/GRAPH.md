@@ -1037,20 +1037,20 @@ graph LR
   S3246["S3246 Universal 4-formula 3-cell coefficient locking modulo varpi^-(e_3-2) and zero-sum phantom cluster deletion"]:::proved
   S3247["S3247 Exhaustive mod-varpi^5 verification of 4-formula 3-cell coefficient locking and phantom cluster deletion"]:::proved
   S3600["S3600 word dictionary, letters, word rank R_k, dictionary exponent; the six-ray line and the product-stabilizer rank W_k of T^k"]:::refereed
-  S3601["S3601 Galois parity splitting - stabilizer states span T^n iff they span both parity halves E_n and O_n; chi(T^n) is the spanning number of the plane span(E_n, O_n)"]:::proved
-  S3602["S3602 direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k ≥ s^k"]:::proved
-  S3603["S3603 hyperplane-cover (restriction) floor - letters covered by t hyperplanes avoiding v give R_k ≥ t/(t-1) R_(k-1); for the six-ray line W_k ≥ W_(k-1) + 1 and rho ≥ 6/5"]:::proved
-  S3604["S3604 product-stabilizer rank W_k(T^k) = k + 1 for 1 ≤ k ≤ 5; hence 6/5 ≤ rho ≤ 6^(1/5)"]:::proved
+  S3601["S3601 Galois parity splitting - stabilizer states span T^n iff they span both parity halves E_n and O_n; chi(T^n) is the spanning number of the plane span(E_n, O_n)"]:::refereed
+  S3602["S3602 direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k ≥ s^k"]:::refereed
+  S3603["S3603 hyperplane-cover (restriction) floor - letters covered by t hyperplanes avoiding v give R_k ≥ t/(t-1) R_(k-1); for the six-ray line W_k ≥ W_(k-1) + 1 and rho ≥ 6/5"]:::refereed
+  S3604["S3604 product-stabilizer rank W_k(T^k) = k + 1 for 1 ≤ k ≤ 5; hence 6/5 ≤ rho ≤ 6^(1/5)"]:::refereed
   S3605["S3605 product-stabilizer rank of T^k for 6 ≤ k ≤ 10 - W_6 in [10,12], W_7 in [12,16], W_8 in [15,22], W_9 in [18,30], W_10 in [22,36]"]:::proved
   S3606["S3606 substitution of order j for the six-ray line and its cost c (Bevins recursion, abstract form)"]:::refereed
-  S3607["S3607 substitution lemma - order j and cost c give W_(k+j-1) ≤ c W_k and rho ≤ c^(1/(j-1)); conversely c ≥ ceil(W_j / 2)"]:::proved
+  S3607["S3607 substitution lemma - order j and cost c give W_(k+j-1) ≤ c W_k and rho ≤ c^(1/(j-1)); conversely c ≥ ceil(W_j / 2)"]:::refereed
   S3608["S3608 no substitution of order 2 to 9 on the six-ray line beats QPG - every such Phi has c^(1/(j-1)) ≥ 3^(1/4), equality only possible at j = 9, c = 9"]:::proved
   S3609["S3609 every order-5 substitution on the six-ray line has cost ≥ 4; the minimal costs at orders 2 and 3 are 2 and 3"]:::proved
   S3610["S3610 two-qubit stabilizer plane census - planes hold 2, 3 or 6 rays; psi x psi lies in a plane with 3 rays only for the eight face-centre states; the pi/8 plane span(E_2, O_2) holds 2"]:::proved
   S3611["S3611 the face-centre magic state F (Bloch vector (1,1,1)/sqrt3, eigenvector of the order-3 Clifford SH) and its exponent c_F"]:::refereed
   S3612["S3612 Bevins 2026 - c_F ≤ 3/8 for the face-centre state via a 3-letter two-qubit dictionary and an order-5 substitution of cost 8"]:::proved
   S3613["S3613 chi(F^10) ≤ 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)"]:::proved
-  S3614["S3614 no postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))"]:::proved
+  S3614["S3614 no postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))"]:::refereed
   S3615["S3615 over the 540 block-symmetric stabilizer states at 8 and 10 qubits, no stabilizer state is shared between optimal E- and O-decompositions - joint rank 13 = 7 + 6 at n = 8 (restricted), 18 = 9 + 9 at n = 10"]:::proved
   S0001 --> S0002
   S0001 --> S0003
@@ -12239,6 +12239,7 @@ graph LR
   S3600 --> S3607
   S3606 --> S3607
   S3608 -.-> S3607
+  S0006 --> S3608
   S3600 --> S3608
   S3604 --> S3608
   S3605 --> S3608

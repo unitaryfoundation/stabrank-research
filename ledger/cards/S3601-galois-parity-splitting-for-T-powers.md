@@ -3,7 +3,7 @@ id: S3601
 aliases: [S3601]
 kind: theorem
 title: Galois parity splitting - stabilizer states span T^n iff they span both parity halves E_n and O_n; chi(T^n) is the spanning number of the plane span(E_n, O_n)
-status: proved
+status: refereed
 priority: normal
 created: 2026-10-27
 date: 2026-10-27
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S0016, S0018]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#2-galois-parity-splitting-s3601]
-referees: []
+referees: [attacks/round33-xenon/02-referee-01.md]
 superseded_by:
 tags: [T-state, cat-state, Galois, parity, spanning-number, round33, xenon]
 statement_sha: ba1e1209a709a9db
@@ -36,3 +36,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 2 (proof); attacks/round
 ## History
 
 - 2026-10-27 created in round 33 (xenon); statement and proof transcribed from the sibling repository's wiki page of 2026-10-16 (there called the Galois parity-splitting theorem for $|H\rangle$).
+- 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct); status set to refereed.

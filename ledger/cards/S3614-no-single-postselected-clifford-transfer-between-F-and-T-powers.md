@@ -3,7 +3,7 @@ id: S3614
 aliases: [S3614]
 kind: lemma
 title: no postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))
-status: proved
+status: refereed
 priority: normal
 created: 2026-10-27
 date: 2026-10-27
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S3612, S3613, S0302, S0304]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#8-the-face-centre-state-s3611s3614]
-referees: []
+referees: [attacks/round33-xenon/02-referee-01.md]
 superseded_by:
 tags: [face-centre, T-state, Galois, transfer, barrier, round33, xenon]
 statement_sha: 3d05f6aadef2451c
@@ -34,3 +34,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 8 (proof); attacks/round
 ## History
 
 - 2026-10-27 created in round 33 (xenon); proof written by the coordinator.
+- 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct); status set to refereed.
