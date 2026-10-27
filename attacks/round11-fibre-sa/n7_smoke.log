@@ -1,4 +1,0 @@
-stage 1 seed 0: ok (0s)
-frozen-fibre k=6: ok=True resid 0.000 its 4064 9s
-frozen-fibre k=6: ok=True resid 0.000 its 4425 10s
-frozen-fibre k=6: ok=True resid 0.000 its 4136 9s

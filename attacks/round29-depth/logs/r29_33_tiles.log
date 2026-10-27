@@ -1,5 +1,0 @@
-G16 x G16: n=14 pieces=9 target_points=256 mismatches=0 presented_depth=4
-   K=17 |Sigma|=9 exps=[0, 0, 0, 0, 2, 2, 2, 2, 4] exps_B=[0, 0, 0, 0, 2, 2, 2, 2, 4] e_min(brute, 1 bases)=4
-G16 x G36: n=15 pieces=9 target_points=576 mismatches=0 presented_depth=4
-   K=17 |Sigma|=9 exps=[0, 0, 0, 0, 2, 2, 2, 2, 4] exps_B=[0, 0, 0, 0, 2, 2, 2, 2, 4] e_min(brute, 1 bases)=4
-[run_capped] done, peak RSS 0.04 GiB, exit 0

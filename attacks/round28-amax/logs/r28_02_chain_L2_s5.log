@@ -1,2 +1,0 @@
-histogram (M, a_max): {(6, 0): 4, (8, 0): 10, (9, 0): 3}
-[run_capped] done, peak RSS 0.62 GiB, exit 0

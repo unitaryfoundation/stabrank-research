@@ -1,5 +1,0 @@
-gg_2_3 sliced at bit 4: base |supp| 9 with 2 optimal (three-term) decompositions, other slice |supp| 3 (7.7s)
-  case A: 549250 patterns, 114 decompositions (13.1s)
-  case B2: rays in span per base decomposition [3, 3], 107103750 patterns, 0 new decompositions (55.1s)
-  case B1: 16080 independent four-term decompositions of the base, 287038050000 patterns, 11094 new decompositions (740.9s)
-gg_2_3: 11208 distinct four-term decompositions, by first-found case {'A': 114, 'B1': 11094}; complete=True; written oneup_gg_2_3.json sha256 7394285d29dec952 (875.8s)

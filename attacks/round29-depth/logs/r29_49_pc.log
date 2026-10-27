@@ -1,7 +1,0 @@
-base ['x0', 'x1', 'y0', 'y1', 'y2'] decompositions 90
-level (2,4): decompositions 720 distinct 720 spans 648 | inputs lifting 90, hash false matches 0, 0 s
-level (2,5): decompositions 720 distinct 720 spans 648 | inputs lifting 720, hash false matches 0, 1 s
-level (2,6): decompositions 6 distinct 6 spans 4 | inputs lifting 6, hash false matches 0, 6 s
-level (3,6): decompositions 45 distinct 45 spans 45 | inputs lifting 6, hash false matches 0, 0 s
-CHAIN DONE
-[run_capped] done, peak RSS 0.05 GiB, exit 0

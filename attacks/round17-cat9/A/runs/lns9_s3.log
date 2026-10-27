@@ -1,6 +1,0 @@
- chain 0: best residual 0.000000 (recomputed 2.20e-15) after 470980 moves (72s)
- HIT saved runs/lns9_s3_c0.bin
- chain 1: best residual 0.000000 (recomputed 2.74e-15) after 413171 moves (131s)
- HIT saved runs/lns9_s3_c1.bin
- chain 2: best residual 0.349445 (recomputed 3.49e-01) after 640000 moves (229s)
-RESULT HB g_8 (cat_9) r=9 real(mu_8): hits 2/3, floor 0.000000, 229s

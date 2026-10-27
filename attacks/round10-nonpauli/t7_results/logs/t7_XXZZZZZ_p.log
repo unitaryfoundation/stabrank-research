@@ -1,6 +1,0 @@
-=== XXZZZZZ 1 start Thu Sep 17 08:39:13 UTC 2026
-[t7_XXZZZZZ_p] A: ||A||^2=0.5000
-[t7_XXZZZZZ_p] class orbit size 168, Schreier generators 400
-[t7_XXZZZZZ_p] transported to 6 qubits: 400 generators
-[t7_XXZZZZZ_p] orbits of signed 6-qubit Paulis: 73
-[t7_XXZZZZZ_p] stage B: 73 representatives to decide, 30 workers, cap 600s per m

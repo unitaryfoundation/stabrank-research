@@ -1,7 +1,0 @@
-mode=unfiltered forbidden=0
-seed 0: best_error=6.651e-02  (4s)  running best 6.651e-02
-seed 1: best_error=6.596e-02  (4s)  running best 6.596e-02
-seed 2: best_error=6.596e-02  (4s)  running best 6.596e-02
-seed 3: best_error=6.651e-02  (4s)  running best 6.596e-02
-seed 4: best_error=6.651e-02  (4s)  running best 6.596e-02
-seed 5: best_error=6.651e-02  (4s)  running best 6.596e-02

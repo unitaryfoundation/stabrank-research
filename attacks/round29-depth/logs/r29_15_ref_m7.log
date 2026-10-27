@@ -1,6 +1,0 @@
-[L6 s2903 t1954 m7 fc0] n=10 m=7 levels=7 M=40; target: integral=True |supp|=5 values=[(-1, 0), (1, 0)]
-[L6 s2903 t1954 m7 fc0] Def 2.3 of S0562: errors=none multiplicity=3 #u0=1 #u'=20 #B=19
-[L6 s2903 t1954 m7 fc0] structure [('T', 0, [128], 96), ('F', 0, [32, 64]), ('T', 1, [32, 64], 48), ('F', 1, [16, 32]), ('T', 2, [16, 32], 32), ('F', 2, [8, 8, 16]), ('T', 3, [8, 8, 16], 18), ('F', 3, [2, 4, 4, 8]), ('T', 4, [2, 4, 4, 8], 12), ('F', 4, [2, 2, 4, 4]), ('T', 5, [2, 2, 4, 4], 9), ('F', 5, [1, 2, 2, 4]), ('T', 6, [1, 2, 2, 4], 5)]
-[L6 s2903 t1954 m7 fc0] rank(pieces)=40 K=44 codim=4 subspaces D=29212 atom-union flats=207 dmax=3 mu4 candidates=716 rejected-by-Clifford=196 pieces-found=40/40
-[L6 s2903 t1954 m7 fc0] |Sigma|=130 exps(L_V/L_S)={0: 39, 12: 1} a_max=12 exps_B max=14 (sum 16) t in V=True e_min(t)=12  1.1s
-[run_capped] done, peak RSS 0.04 GiB, exit 0

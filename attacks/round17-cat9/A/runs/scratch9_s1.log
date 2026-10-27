@@ -1,6 +1,0 @@
- chain 0: best residual 0.000000 (recomputed 9.88e-16) after 35630 moves (5s)
- HIT saved runs/scratch9_s1_c0.bin
- chain 1: best residual 0.353184 (recomputed 3.53e-01) after 60000 moves (15s)
- chain 2: best residual 0.353184 (recomputed 3.53e-01) after 60000 moves (24s)
- chain 3: best residual 0.349445 (recomputed 3.49e-01) after 60000 moves (33s)
-RESULT HB g_8 (cat_9) r=9 real(mu_8): hits 1/4, floor 0.000000, 33s

@@ -1,3 +1,0 @@
-pair table n=3: 16201 keys
-    [n=4 k=2] cheap set 0 signed Paulis, vocabulary 0 rays (0 singletons) (0.0s)
-T^4 as <= 2 Pauli pairs: False (0.0s)

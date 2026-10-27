@@ -1,6 +1,0 @@
-== profile [3], r = 2, cases ['codes'], 2026-10-04 15:36:29
-pencils: 72 in 0s
-codes: 3
-  2 codes: 3 code subsets pass the span pruning (0s)
-  2 codes: 3 frame tuples tested after the six-point decomposition filter, 3 identities (0s)
-wrote results_codesearch_3.json sha256 52531104b7f588e7

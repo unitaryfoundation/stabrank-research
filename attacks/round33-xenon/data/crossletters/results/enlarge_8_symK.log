@@ -1,3 +1,0 @@
-case 8 set sym: 540 letters, span dim 25
-  K closure: 34560 letters, span dim 256 (8.5s)
-  written /home/ubuntu/stabrank/experiments/crossletters/results/letters_8_symK.npz

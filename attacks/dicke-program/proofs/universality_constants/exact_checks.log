@@ -1,9 +1,0 @@
-Installed 2 packages in 13ms
-CCZ injection identity: exact, scalar 1, for symbolic three-qubit psi
-T spectrum: {1: 1, 0: 1, 1/2: 2}
-ccz spectrum: {1: 1, 0: 35, 1/4: 28}
-w6 spectrum: {1: 4, 0: 3552, 1/9: 540}
-T^2 spectrum: {1: 1, 0: 7, 1/2: 4, 1/4: 4}
-mod-8 Fourier identity d_{n,k} = (1/8) sum_l w^{-lk} phi_{w^l}^{(x)n}: exact for n <= 7
-|Stab(w6)| = 4, nullity = 4
-|Stab(ccz)| = 1, nullity = 3

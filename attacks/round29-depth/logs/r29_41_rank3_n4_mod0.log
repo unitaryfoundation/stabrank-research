@@ -1,4 +1,0 @@
-rank-2 decompositions: 0 (candidates 0); depth profile []
-rank-3 decompositions: 197 (candidates 8690597); depth profile [0, 2]
-wrote attacks/round29-depth/data/r29_41_rank3_n4_mod0.json
-[run_capped] done, peak RSS 1.94 GiB, exit 0

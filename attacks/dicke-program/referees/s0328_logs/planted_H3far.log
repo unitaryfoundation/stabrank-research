@@ -1,7 +1,0 @@
-  H3far case 1 [hidden]: cover (10101, 17961, 34065), hidden 1, coefficients [1, -2, (1-1j), 2], flats [(0, [1, 2, 3, 4, 5, 6, 7]), (0, [2, 4, 6]), (0, [1, 2, 3, 4, 5, 6, 7]), (6, [3])]: RECOVERED, 1 genuine hits, 18.5s
-  H3far case 2 [hidden]: cover (1925, 24598, 25457), hidden 1, coefficients [(-1-1j), -1, (1-1j), (1+1j)], flats [(0, [7]), (0, [1, 4, 5]), (0, [3]), (7, [])]: over cap, 0 genuine hits, 150.1s
-  H3far case 3 [hidden]: cover (1899, 18609, 25991), hidden 1, coefficients [(1-1j), -2, 2, 2], flats [(0, [1, 2, 3, 4, 5, 6, 7]), (0, [4]), (0, []), (6, [])]: RECOVERED, 5 genuine hits, 40.3s
-planted H3far: hidden over cap 1, hidden recovered 2
-float gray zone: {'filter_candidates': 3409, 'filter_gray': 0, 'solveC_calls': 3271, 'solveC_gray': 0, 'solveC_max_accept': 6.779969603760085e-15, 'solveC_min_reject': inf}
-total 211s
-[run_capped] done, peak RSS 0.58 GiB, exit 0

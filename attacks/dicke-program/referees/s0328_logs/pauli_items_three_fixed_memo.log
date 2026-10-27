@@ -1,7 +1,0 @@
-H3 batches with a two-pass-only decision: [353, 354, 356, 365, 366, 371, 372, 373, 374, 375, 376] (11 items)
-candidates: 3
-  batch -1 item -1 cover (2035, 2040, 3808): hidden matcher decided, 0 hits, refused False, point solutions [3190, 25580, 0], 91s
-  batch -1 item -1 cover (2035, 2042, 3913): hidden matcher decided, 0 hits, refused False, point solutions [2754, 24846, 0], 87s
-  batch -1 item -1 cover (2035, 2060, 2069): hidden matcher decided, 0 hits, refused False, point solutions [2754, 24846, 0], 86s
-total hits 0
-[run_capped] done, peak RSS 0.88 GiB, exit 0
