@@ -1046,6 +1046,7 @@ digraph ledger {
   S3613 [label="S3613\nchi(F^10) <= 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)", fillcolor="#bcd8f5", color="#1565c0"];
   S3614 [label="S3614\nno postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))", fillcolor="#b7e4b7", color="#2e7d32"];
   S3615 [label="S3615\nover the 540 block-symmetric stabilizer states at 8 and 10 qubits, no stabilizer state is shared between optimal E- and O-decompositions - joint rank 13 = 7 + 6 at n = 8 (restricted), 18 = 9 + 9 at n = 10", fillcolor="#bcd8f5", color="#1565c0"];
+  S3616 [label="S3616\nchi(D^10_3) <= 8 and chi(D^10_4) <= 11 by exactly verified witnesses (improving S0370's 11 and 13)", fillcolor="#bcd8f5", color="#1565c0"];
   S0001 -> S0002;
   S0001 -> S0003;
   S0001 -> S0004;
@@ -12279,4 +12280,9 @@ digraph ledger {
   S1661 -> S3615 [style=dotted, arrowhead=none];
   S0006 -> S3615 [style=dotted, arrowhead=none];
   S3602 -> S3615 [style=dotted, arrowhead=none];
+  S0001 -> S3616;
+  S0004 -> S3616;
+  S0370 -> S3616 [style=dotted, arrowhead=none];
+  S0760 -> S3616 [style=dotted, arrowhead=none];
+  S0328 -> S3616 [style=dotted, arrowhead=none];
 }

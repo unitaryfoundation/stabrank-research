@@ -527,6 +527,7 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S3610-comp-two-qubit-stabilizer-plane-census-only-face-centre-has-overcomplete-plane|S3610]] **two-qubit stabilizer plane census - planes hold 2, 3 or 6 rays; psi x psi lies in a plane with 3 rays only for the eight face-centre states; the pi/8 plane span(E_2, O_2) holds 2** (computation, `attacks/round33-xenon`) — declared proved
 - [[S3612-bevins-face-centre-exponent-le-3-over-8|S3612]] **Bevins 2026 - c_F <= 3/8 for the face-centre state via a 3-letter two-qubit dictionary and an order-5 substitution of cost 8** (theorem, `attacks/round33-xenon`) — declared proved
 - [[S3613-face-centre-chi-F-10-le-15|S3613]] **chi(F^10) <= 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)** (theorem, `attacks/round33-xenon`) — declared proved
+- [[S3616-dicke-upper-bounds-D10-3-le-8-and-D10-4-le-11|S3616]] **chi(D^10_3) <= 8 and chi(D^10_4) <= 11 by exactly verified witnesses (improving S0370's 11 and 13)** (computation, `attacks/dicke-program`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 
