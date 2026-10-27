@@ -1,0 +1,11 @@
+case 10: n=10, blocks=[[0, 1, 2, 3, 4], [5, 6, 7, 8, 9]], 8 generators, 36 orbits on basis states
+  all 18 single-block letters confirmed stabilizer
+  dictionary subspace dim 36, 324 product letters
+  20 invariant subspaces (0.4s): dims [0, 1, 1, 1, 2, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 8, 9, 9, 9, 10]
+  44 invariant flats
+  540 G-invariant-up-to-phase stabilizer states (23.3s); by k: {0: 4, 1: 24, 2: 32, 4: 16, 5: 96, 6: 128, 8: 16, 9: 96, 10: 128}
+  540 exactly invariant (in Sym^5 (x) Sym^5), of which 324 products
+  540 inside the dictionary subspace, of which 324 products and 216 cross letters
+  cross-check: all 324 product letters found and flagged
+  cross-check: 612 nonzero parity projections (I +/- Z^n)/2 of products are stabilizer states; 612 found in the census, 612 in the dictionary
+  written /home/ubuntu/stabrank/experiments/crossletters/results/census_10.json

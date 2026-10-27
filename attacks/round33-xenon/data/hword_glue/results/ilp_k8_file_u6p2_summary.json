@@ -1,0 +1,13 @@
+{
+ "k": 8,
+ "spec": "file:results/pools/tensor_k8_fileresultspoolsunion_k6_pure2.json",
+ "pool_size": 1752,
+ "status": "Time limit reached",
+ "n_words": 36,
+ "dual_bound": 15.0,
+ "wall": 1802.0286524295807,
+ "info": {
+  "nodes": 0,
+  "gap": 0.5833333333333334
+ }
+}

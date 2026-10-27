@@ -1,0 +1,5 @@
+# final overlap search: all enumerated E-supports (optimal, s0) against the
+# O-supports of size 6 and 7 (s1), plus the slack-2 files; short restricted MILPs
+jointf_8_sym|.venv/bin/python -u experiments/crossletters/joint.py --case 8 --set sym --e-file results/eo_8_sym_E_s0.json --o-file results/eo_8_sym_O_s1.json --threshold 12 --restricted-time-limit 900 --out results/joint_8_sym_s1.json
+jointf_8_sym_s2|.venv/bin/python -u experiments/crossletters/joint.py --case 8 --set sym --e-file results/eo_8_sym_E_s2.json --o-file results/eo_8_sym_O_s2.json --threshold 12 --no-restricted --out results/joint_8_sym_s2.json
+jointf_10_dict|.venv/bin/python -u experiments/crossletters/joint.py --case 10 --set dict --e-file results/eo_10_dict_E_s1.json --o-file results/eo_10_dict_O_s1.json --threshold 18 --restricted-time-limit 600 --out results/joint_10_dict_s1.json

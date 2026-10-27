@@ -1,0 +1,11 @@
+case 10 set dict (540 letters) target E
+  generator swap: closed; E -> E, O -> O
+  generator Sconj: closed; E -> E, O -> O
+  generator Zall: closed; E -> E, O -> O
+  generator K_B1: closed; E -> O, O -> E
+  generator K_B2: closed; E -> O, O -> E
+  class-preserving group of order 8; class swapper: K_B1
+  rank(E) = 9 (proved), 46.5s
+  orbit 1: size 1 (support size 9), 1 solutions so far, 46.5s
+  enumeration ends: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+  1 solutions in 1 orbits, by size {9: 1}, complete=True; written /home/ubuntu/stabrank/experiments/crossletters/results/eo_10_dict_E_s0.json

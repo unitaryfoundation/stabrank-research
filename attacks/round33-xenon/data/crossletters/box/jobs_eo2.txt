@@ -1,0 +1,6 @@
+# second wave: near-minimal supports (slack 1 and 2) for the joint overlap search
+eo_10_dict_E_s1|.venv/bin/python -u experiments/crossletters/eo_enum.py --case 10 --set dict --target E --slack 1 --budget 7000 --time-limit 3600
+eo_10_dict_O_s1|.venv/bin/python -u experiments/crossletters/eo_enum.py --case 10 --set dict --target O --slack 1 --budget 7000 --time-limit 3600
+eo_10_dict_E_s2|.venv/bin/python -u experiments/crossletters/eo_enum.py --case 10 --set dict --target E --slack 2 --budget 7000 --time-limit 3600
+eo_8_sym_E_s2|.venv/bin/python -u experiments/crossletters/eo_enum.py --case 8 --set sym --target E --slack 2 --budget 7000 --time-limit 3600
+eo_8_sym_O_s2|.venv/bin/python -u experiments/crossletters/eo_enum.py --case 8 --set sym --target O --slack 2 --budget 7000 --time-limit 3600

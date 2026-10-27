@@ -1,0 +1,14 @@
+{
+ "k": 7,
+ "gens": [
+  "shift",
+  "rev",
+  "Kall"
+ ],
+ "order": 28,
+ "n_orbits": 10323,
+ "status": "Time limit reached",
+ "n_words": 76,
+ "dual_bound": 14.00000000000006,
+ "wall": 3600.1656239032745
+}

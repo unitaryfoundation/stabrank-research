@@ -1,0 +1,57 @@
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 60 rows; 30 cols; 136 nonzeros; 6 integer variables (6 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 8e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 8e+00]
+  RHS     [5e-01, 1e+00]
+Presolving model
+56 rows, 30 cols, 136 nonzeros  0s
+48 rows, 22 cols, 144 nonzeros  0s
+48 rows, 22 cols, 144 nonzeros  0s
+Presolve reductions: rows 48(-12); columns 22(-8); nonzeros 144(+8) 
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   48 rows
+   22 cols (6 binary, 0 integer, 0 implied int., 16 continuous, 0 domain fixed)
+   144 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            6                  Large        0      0      0         0     0.0s
+ S       0       0         0   0.00%   0               4                100.00%        0      0      0         0     0.0s
+ R       0       0         0   0.00%   0.125           3                 95.83%        0      0      0        26     0.0s
+ S       0       0         0   0.00%   1               2                 50.00%       82      3      0        35     0.0s
+
+16.7% inactive integer columns, restarting
+         0       0         0   0.00%   2               2                  0.00%        0      4      0        38     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      2
+  Dual bound        2
+  Gap               0% (tolerance: 0.0001%)
+  P-D integral      0.00155602897576
+  Solution status   feasible
+                    2 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.01
+  Max sub-MIP depth 1
+  Nodes             0
+  Repair LPs        0
+  LP iterations     38
+                    0 (strong br.)
+                    12 (separation)
+                    0 (heuristics)
+T1pline k=1: R_k=2 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) dual_bound=2.0 gap=0.0 build=0.0s solve=0.0s maxcoef=0.49999999999999983 resid=7.259024953699689e-16 verified=True
+  words: ['12-1', '12+i']
+  wrote /Users/farrokhlabib/Documents/github/stabrank/.claude/worktrees/agent-a6ceafd9db9ae07b0/experiments/triangle/results/T1pline_k1.json

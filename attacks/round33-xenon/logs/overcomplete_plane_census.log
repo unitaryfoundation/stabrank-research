@@ -1,0 +1,14 @@
+two-qubit stabilizer rays: 60
+planes by number of stabilizer rays they contain: {2: 360, 3: 320, 6: 30}
+non-stabilizer psi with psi(x)psi inside a plane holding >= 3 stabilizer rays (Bloch vector: #planes):
+   (np.float64(-0.57735), np.float64(-0.57735), np.float64(-0.57735)) 1
+   (np.float64(-0.57735), np.float64(-0.57735), np.float64(0.57735)) 1
+   (np.float64(-0.57735), np.float64(0.57735), np.float64(-0.57735)) 1
+   (np.float64(-0.57735), np.float64(0.57735), np.float64(0.57735)) 1
+   (np.float64(0.57735), np.float64(-0.57735), np.float64(-0.57735)) 1
+   (np.float64(0.57735), np.float64(-0.57735), np.float64(0.57735)) 1
+   (np.float64(0.57735), np.float64(0.57735), np.float64(-0.57735)) 1
+   (np.float64(0.57735), np.float64(0.57735), np.float64(0.57735)) 1
+stabilizer rays in the plane of the pi/8 state's two copies, span(E_2, O_2): 2
+max number of stabilizer rays in a plane containing the face-centre state's two copies: 3
+[run_capped] done, peak RSS 0.03 GiB, exit 0

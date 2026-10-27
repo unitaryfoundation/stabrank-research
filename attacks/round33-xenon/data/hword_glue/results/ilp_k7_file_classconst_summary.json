@@ -1,0 +1,13 @@
+{
+ "k": 7,
+ "spec": "file:results/pools/classconst_k7.json",
+ "pool_size": 384,
+ "status": "Time limit reached",
+ "n_words": 37,
+ "dual_bound": 12.000000000000004,
+ "wall": 1800.1009969711304,
+ "info": {
+  "nodes": 1547,
+  "gap": 0.6756756756756751
+ }
+}

@@ -1,0 +1,25 @@
+case 8 set sym (540 letters) target E
+  generator swap: closed; E -> E, O -> O
+  generator Sconj: closed; E -> E, O -> O
+  generator Zall: closed; E -> E, O -> O
+  generator K_B1: closed; E -> E, O -> O
+  generator K_B2: closed; E -> E, O -> O
+  class-preserving group of order 32; class swapper: None
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  rank(E) = 7 (proved), 223.5s
+  orbit 1: size 8 (support size 7), 8 solutions so far, 223.5s
+  orbit 2: size 8 (support size 7), 16 solutions so far, 66.1s
+  orbit 3: size 8 (support size 7), 24 solutions so far, 87.9s
+  orbit 4: size 8 (support size 7), 32 solutions so far, 122.0s
+  orbit 5: size 16 (support size 7), 48 solutions so far, 179.4s
+  orbit 6: size 16 (support size 7), 64 solutions so far, 96.0s
+  orbit 7: size 8 (support size 7), 72 solutions so far, 174.8s
+  orbit 8: size 16 (support size 7), 88 solutions so far, 238.9s
+  orbit 9: size 4 (support size 7), 92 solutions so far, 175.2s
+  orbit 10: size 4 (support size 7), 96 solutions so far, 214.7s
+  orbit 11: size 4 (support size 7), 100 solutions so far, 240.6s
+  orbit 12: size 8 (support size 7), 108 solutions so far, 132.5s
+  orbit 13: size 8 (support size 7), 116 solutions so far, 189.1s
+  orbit 14: size 8 (support size 7), 124 solutions so far, 325.2s
+  enumeration ends: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+  124 solutions in 14 orbits, by size {7: 124}, complete=True; written /home/ubuntu/stabrank/experiments/crossletters/results/eo_8_sym_E_s0.json

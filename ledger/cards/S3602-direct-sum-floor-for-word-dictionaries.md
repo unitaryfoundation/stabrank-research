@@ -1,0 +1,36 @@
+---
+id: S3602
+aliases: [S3602]
+kind: theorem
+title: direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k >= s^k
+status: proved
+priority: normal
+created: 2026-10-27
+date: 2026-10-27
+round: attacks/round33-xenon
+uses: [S3600]
+assumes: []
+concludes: []
+related: [S3603, S0006]
+proofs: [attacks/round33-xenon/01-hword-dictionaries.md#3-two-floors-for-word-dictionaries-s3602-s3603]
+referees: []
+superseded_by:
+tags: [word-dictionary, lower-bound, barrier, round33, xenon]
+statement_sha: 021f517ab587aeae
+---
+
+## Statement
+
+Let $(V,v)$ be a word dictionary with $V=V_1\oplus\cdots\oplus V_s$ such that every letter of $L(V)$ lies in one of the summands, and $v=v_1+\cdots+v_s$ with $v_i\in V_i$ and $v_i\ne0$ for every $i$. Then $R_k(V,v)\ge s^k$ for all $k\ge1$, hence $\gamma(V,v)\ge\log_2(s)/m$.
+
+## Description
+
+Project each summand to one coordinate with a functional that is $1$ on $v_i$: every word becomes a monomial (a multiple of one standard basis vector of $(\mathbb C^s)^{\otimes k}$) while $v^{\otimes k}$ becomes the all-ones tensor, which needs all $s^k$ monomials. The number $s$ is the number of connected components of the linear matroid of the letters that carry a component of $v$. For the $\pi/8$ state every dictionary found in the sibling repository's campaign has $s\ge3$ on blocks of $m=4$ or $5$ qubits (the 8-letter 4-qubit dictionary, the 18-letter symmetric 5-qubit dictionary), so their exponents are at least $\log_2(3)/4$ and $\log_2(3)/5$ respectively, and the 4-qubit one is capped exactly at the QPG value: this is why those dictionaries reproduce QPG and cannot beat it.
+
+## Evidence
+
+attacks/round33-xenon/01-hword-dictionaries.md, Section 3 (proof); attacks/round33-xenon/data/wiki-page-2026-10-16.md, Sections 4.2 and 8.2 (source, with the table of floors per dictionary).
+
+## History
+
+- 2026-10-27 created in round 33 (xenon), transcribed from the sibling repository's wiki page of 2026-10-16 (Section 8.2, "direct-sum floor").

@@ -1,0 +1,4 @@
+case 8 set dict: 88 letters, span dim 16
+  partition closure: 2876 letters, span dim 249 (2.6s)
+  K closure: 11172 letters, span dim 256 (8.3s)
+  written /home/ubuntu/stabrank/experiments/crossletters/results/letters_8_dictKPb.npz

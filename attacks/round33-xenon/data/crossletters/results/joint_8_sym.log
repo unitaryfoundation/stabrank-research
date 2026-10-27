@@ -1,0 +1,25 @@
+case 8 set sym: 32 E-supports (rank 7, complete=False), 2 O-supports (rank 6, complete=True)
+  pair search over 64 pairs in 0.0s: best union 13, histogram {13: 64}
+  union of size 13: exact re-fit PASS
+  union of size 13: exact re-fit PASS
+  union of size 13: exact re-fit PASS
+  union of size 13: exact re-fit PASS
+  union of size 13: exact re-fit PASS
+  restricted joint MILP over the 108 letters used by any support ...
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  restricted MILP: rank 13 proved over the restricted set (dual bound 12.999999999999993), 1684.7s
+  restricted MILP solution: exact re-fit PASS
+  written /home/ubuntu/stabrank/experiments/crossletters/results/joint_8_sym.json

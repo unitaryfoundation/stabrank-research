@@ -1,0 +1,4 @@
+# joint pair search + restricted joint MILP, from the eo_*.json enumerations
+joint_10_dict|.venv/bin/python -u experiments/crossletters/joint.py --case 10 --set dict --e-file results/eo_10_dict_E_s0.json --o-file results/eo_10_dict_O_s0.json --threshold 18 --restricted-time-limit 3600
+joint_8_dict|.venv/bin/python -u experiments/crossletters/joint.py --case 8 --set dict --e-file results/eo_8_dict_E_s0.json --o-file results/eo_8_dict_O_s0.json --threshold 12 --restricted-time-limit 3600
+joint_8_sym|.venv/bin/python -u experiments/crossletters/joint.py --case 8 --set sym --e-file results/eo_8_sym_E_s0.json --o-file results/eo_8_sym_O_s0.json --threshold 12 --restricted-time-limit 3600
