@@ -1,2 +1,0 @@
-W5x5 (W_5 tensor W_5, block qubit order) rank 6 strategy hop {'iters': 3000, 'cooling': 0.99, 'temp': 0.3, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1, 'hop_replace': 2} seeds from 38000001 budget 604800s
-SA Pauli Expansion Initial (k=6): Temp=0.3, Cost=0.998364, Error=0.998364

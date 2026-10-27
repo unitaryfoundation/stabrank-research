@@ -1,9 +1,0 @@
-D(7,2) along 3 qubits, base 000 -> D(4,2): 36720 states, 355 pivot orbits, kernel dicke_census/1, dictionary 44ce75fa5e4761d3; 21.3s
-  pivot 300: 3777 members, 835 partners, 3.067e+09 steps, 82361 survivors, 87812 discarded, 485534 candidates, 63.15s, 20.59 ns per step
-  pivot 301: 3729 members, 271 partners, 1.112e+09 steps, 120461 survivors, 92627 discarded, 924337 candidates, 27.23s, 24.48 ns per step
-  pivot 302: 3717 members, 1040 partners, 3.699e+09 steps, 4078 survivors, 1399 discarded, 99607 candidates, 71.62s, 19.36 ns per step
-  pivot 303: 3621 members, 251 partners, 9.977e+08 steps, 5722 survivors, 3276 discarded, 47087 candidates, 20.34s, 20.39 ns per step
-  pivot 304: 3609 members, 786 partners, 2.815e+09 steps, 714 survivors, 240 discarded, 75087 candidates, 55.64s, 19.77 ns per step
-  pivot 305: 3561 members, 602 partners, 1.884e+09 steps, 50658 survivors, 1509 discarded, 298642 candidates, 38.38s, 20.37 ns per step
-pivots 300..305 at r = 5: 276.4s over 1.357e+10 steps, 20.36 ns per step; full census 2.729e+14 steps -> 1543.5 CPU-h at this rate
-  largest pivots: 28 (40.6 h), 55 (34.9 h), 36 (25.9 h), 11 (25.5 h), 26 (23.8 h)

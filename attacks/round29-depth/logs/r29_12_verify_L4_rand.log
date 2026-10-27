@@ -1,5 +1,0 @@
-trial 0 L=4 rand: {'M': 18, 'n': 10, 'K': 19, 'mult': 3, 'ident': '+', 'nflat': 41, 'maxp': 3, 'nsigma': 24, 'pieces': 18, 'sigmas': 6, 'other': 0, 'amax': 10, 'exps_top': [0, 0, 10], 'exps_B_top': [0, 10], 'emin_tk': [2, 4, 6, 8, 10], 'v_f_on_rays_min': 0, 'v_allcoords_rays_min': 0, 'v_f_tL': -10}
-   predicted: M=18 nsigma=6L=24 amax=2(L+1)=10 emin_tk=[2, 4, 6, 8, 10]
-trial 1 L=4 rand: {'M': 18, 'n': 10, 'K': 19, 'mult': 3, 'ident': '+', 'nflat': 41, 'maxp': 3, 'nsigma': 24, 'pieces': 18, 'sigmas': 6, 'other': 0, 'amax': 10, 'exps_top': [0, 0, 10], 'exps_B_top': [0, 10], 'emin_tk': [2, 4, 6, 8, 10], 'v_f_on_rays_min': 0, 'v_allcoords_rays_min': 0, 'v_f_tL': -10}
-   predicted: M=18 nsigma=6L=24 amax=2(L+1)=10 emin_tk=[2, 4, 6, 8, 10]
-[run_capped] done, peak RSS 0.04 GiB, exit 0

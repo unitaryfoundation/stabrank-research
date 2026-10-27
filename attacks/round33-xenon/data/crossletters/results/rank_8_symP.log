@@ -1,3 +1,0 @@
-[letters_8_symP.npz] n=8 |L|=18288 target=H: solving (M=16.0) ...
-[letters_8_symP.npz] target=H: rank None Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) (dual bound None), rows 256, 19827.2s, max|coef| 0.000
-written experiments/crossletters/results/rank_8_symP.json

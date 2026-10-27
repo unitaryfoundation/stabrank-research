@@ -1,7 +1,0 @@
-target |c|^2 pattern [0.0126 0.0732 0.0732 0.1464 0.1464 0.4268]
-[family k=4 rank 10] 20 decompositions in the family (incl. the hit's own), 4 chains x 200000 moves (84s)
-[family k=4 rank 10] 3/20 lift (own decomposition: no), 3 verified hits; lowest residuals [0.0416 0.0681 0.0798 0.0849 0.0852 0.0865]; 382s
-target |c|^2 pattern [0.0126 0.0732 0.0732 0.1464 0.1464 0.4268]
-[family k=3 rank 9] 20 decompositions in the family (incl. the hit's own), 8 chains x 300000 moves (44s)
-[family k=3 rank 9] 0/20 lift (own decomposition: no), 0 verified hits; lowest residuals [0.0767 0.0767 0.0767 0.0767 0.0767 0.078 ]; 842s
-ALLDONE

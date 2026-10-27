@@ -1,6 +1,0 @@
-L=2 n=7 M=10: telescoping sum = +-t_L True; nonzero atoms 11 (M+1=11); non-flat 1, = N_0 True; t_L atom-constant True
-   Smith exps of {flat atoms, u^0} in atom coords: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (rank 11)
-   exps of L_V/L_B: [0, 0, 0, 0, 0, 0, 0, 0, 0, 6]
-   supp t_L flat? False; t_L = sum of two signed flat states H^L_a: True
-   sigma_and_amax: |Sigma|=12 exps=[0, 0, 0, 0, 0, 0, 0, 0, 0, 6] a_max=6
-[run_capped] done, peak RSS 1.02 GiB, exit 0

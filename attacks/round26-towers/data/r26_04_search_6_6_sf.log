@@ -1,5 +1,0 @@
-it 0: a_max=1 ell=5 |Sigma|=6 exps=[0, 1, 1, 1, 1, 1] exps_B=[0, 1, 1, 1, 1, 1]
-it 3: a_max=2 ell=6 |Sigma|=6 exps=[0, 1, 1, 1, 1, 2] exps_B=[0, 1, 1, 1, 1, 2]
-it 26: a_max=2 ell=7 |Sigma|=6 exps=[0, 1, 1, 1, 2, 2] exps_B=[0, 1, 1, 1, 2, 2]
-it 145: a_max=2 ell=8 |Sigma|=6 exps=[0, 1, 1, 2, 2, 2] exps_B=[0, 1, 1, 2, 2, 2]
-it 323: a_max=2 ell=9 |Sigma|=6 exps=[0, 1, 2, 2, 2, 2] exps_B=[0, 1, 2, 2, 2, 2]

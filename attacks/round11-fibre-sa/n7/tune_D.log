@@ -1,6 +1,0 @@
-[tuneD] (8,1,6) chains 2 cfg {"cooling_rate": 0.999, "num_iterations_at_temp": 2000, "clifford_ratio": 0.6}
-[tuneD] seed 0: err 1.453e-01 (204s)
-[tuneD] seed 1: err 1.718e-01 (257s)
-[tuneD] seed 2: err 2.088e-01 (315s)
-[tuneD] seed 3: err 1.011e-01 (266s)
-[tuneD] done: 0/4 hits; min err 1.011e-01; median 1.586e-01

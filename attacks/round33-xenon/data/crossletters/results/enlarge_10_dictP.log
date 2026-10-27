@@ -1,3 +1,0 @@
-case 10 set dict: 540 letters, span dim 36
-  partition closure: 65790 letters, span dim 1024 (116.0s)
-  written /home/ubuntu/stabrank/experiments/crossletters/results/letters_10_dictP.npz

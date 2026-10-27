@@ -1,5 +1,0 @@
-n=6 flats=26387
-  mod3_0: |supp|=22 rho_2<=2: False  rho_2<=3: False
-  maj: |supp|=42 rho_2<=2: False  rho_2<=3: False
-  ring: |supp|=46 rho_2<=2: False  rho_2<=3: False
-[run_capped] done, peak RSS 0.04 GiB, exit 0

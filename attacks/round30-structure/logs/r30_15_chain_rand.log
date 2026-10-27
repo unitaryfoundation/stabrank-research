@@ -1,5 +1,0 @@
-L=2 n=7 M=10 mu=3 N=27  e_B=6  e_cell(|T|<=2)=2 (36)  e_cell=2 (18)
-L=2 n=7 M=10 mu=3 N=27  e_B=6  e_cell(|T|<=2)=2 (36)  e_cell=2 (18)
-L=2 n=7 M=10 mu=3 N=27  e_B=6  e_cell(|T|<=2)=2 (36)  e_cell=2 (18)
-L=2 n=7 M=10 mu=3 N=27  e_B=6  e_cell(|T|<=2)=2 (36)  e_cell=2 (18)
-[run_capped] done, peak RSS 0.04 GiB, exit 0

@@ -1,8 +1,0 @@
-exact ranks of 5-qubit projections: {'+_X_X_X': 4, '+__X_XZ': None, '+___X_X': None, '+_____X': None, '-_____X': 3, '+_____Z': 3, '+____XZ': None, '+____Z_': 3, '-_X_X_X': 4}
-known ranks: 9 of 12; unknown classes are treated as cheap (conservative)
-dict5 built
-rank-4 table: 5740 forbidden signed 6-qubit Paulis from 6 expensive classes
--_____X: 16 3-dim subspaces, 16 bases, fibre product 0 of 3.43e+07, hits 0  (7s)
-+_____Z: 16 3-dim subspaces, 16 bases, fibre product 0 of 3.43e+07, hits 0  (7s)
-+____Z_: 16 3-dim subspaces, 16 bases, fibre product 0 of 3.43e+07, hits 0  (8s)
-rank-4 decompositions of cat_7 found: 0

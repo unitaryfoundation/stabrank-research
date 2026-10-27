@@ -1,5 +1,0 @@
-[S5] B on 6 qubits, fold 1 -> T^5, k=3: would give chi(T^(n+4)) <= 3 chi(T^n), exponent 0.3962
-  dim V_T = 12, orbits 223, invariant Lagrangians 45, vocabulary 180 (0s)
-  folded vocabulary spans 6 dims; T^5 in span: True
-  [S5] k=3: HIT; best residual^2 2.776e-17 (0s)
-  *** saved pairsym_hit_N6_k3_S5.npy

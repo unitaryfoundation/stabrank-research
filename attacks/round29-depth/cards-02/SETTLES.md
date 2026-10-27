@@ -1,7 +1,0 @@
-# Route 02 (round 29): cards settled
-
-- **S0426** (Conj $A(M)\le2\log_2M$) -> `refuted`. History line: "2026-10-10 refuted in round 29: $A(22)\ge10>2\log_222$ by an exact half-flip sign chain on 10 qubits (S0640, three independent checks), and $A(14)\ge8$ by route 03's two-strand chains (S0663, S0664; values re-computed independently in S0641)." (Route 03's SETTLES.md also refutes it; either card suffices.)
-- **S0669** (route 03's room law $a_{\max}\le2(m-2)$, proposed this round) -> `refuted` by S0642 ($a_{\max}=10$ on base $\mathbb F_2^6$, $12$ on $\mathbb F_2^7$). If the coordinator prefers not to card a conjecture that is refuted in the same round, keep S0669 with status `refuted` so the record shows why the law fails.
-- **S0388** ($K\le3$ lattice lemma, bounded constant): refuted by route 03's proof of unboundedness (S0663, S0666). Route 02's data alone only give $C\ge18$ (S0640, $L=9$, multiplicity $3$); a finite computation cannot refute an unspecified constant.
-- **S0663** (route 03 Theorem 3.2): no status change (not a referee report), but add to its Evidence: "independent exact re-computation for $L=2,\dots,8$ in S0641".
-- **S0106** (growth of $A(M)$): no status change; add History: "round 29: $A(M)\ge2\lfloor(M-2)/4\rfloor+2$ (S0664, proved by route 03), and exact $A(4L+2)\ge2L+2$ for $L\le8$ (S0641), $A(4L+2)\ge2L$ for $L\le9$ (S0640); with S0103, $A(M)$ is between linear and $M\log_2M$."

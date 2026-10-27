@@ -1,3 +1,0 @@
-case 10 set dict: 540 letters, span dim 36
-  K closure: 30240 letters, span dim 604 (107.8s)
-  written /home/ubuntu/stabrank/experiments/crossletters/results/letters_10_dictKw2.npz

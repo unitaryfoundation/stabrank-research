@@ -1,3 +1,0 @@
-D7_2 (Dicke state D(7,2)) rank 5 strategy anneal {'iters': 4000, 'cooling': 0.99, 'temp': 1.0, 'min_temp': 0.00025, 'real': True, 'clifford': 0.5, 'chains': 1} seeds from 37000001 budget 604800s
-SA Pauli Expansion Initial (k=5): Temp=1, Cost=0.994427, Error=0.994427
-  Temp=0.99: CurrentCost=0.98708, BestCost=0.927189

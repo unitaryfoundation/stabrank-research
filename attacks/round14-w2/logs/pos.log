@@ -1,3 +1,0 @@
-w=2 unit rays: 66 on 1 qubit, 3300 on 2 qubits  (0s)
-POSITIVE CONTROL T^5, k=3: cheap classes ['-IIIIZ', '-IIIZZ', '-IIZZZ', '-IZZZZ', '+IIIIX', '-IIIIX', '-IIZZX', '+IIIXX', '-IZZXX', '+IIXXX', '-IIXXX', '+IXXXX', '-IXXXX'] (800 signed Paulis); subgroup of dim 3 exists: True   [7s]
-POSITIVE CONTROL T^6, k=3: cheap classes ['-IIIIZZ', '-IIZZZZ', '+IIIIXX', '+IIXXXX'] (360 signed Paulis); subgroup of dim 4 exists: True   [14s]
