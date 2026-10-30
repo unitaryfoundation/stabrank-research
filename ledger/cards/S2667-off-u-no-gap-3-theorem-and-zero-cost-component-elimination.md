@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S0164, S0165, S2240, S2342, S2506, S2660, S2661, S2662, S2666]
+uses: [S0001, S0041, S0164, S0165, S2240, S2342, S2660, S2661, S2662, S2666]
 assumes: []
 concludes: []
 related: [S2343, S2401, S2502, S2663, S2664, S2665]
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 8 
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: its proof redoes the S2506(2) argument in place and does not cite it as a step.

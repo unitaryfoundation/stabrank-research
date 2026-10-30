@@ -2,14 +2,15 @@
 id: S2983
 title: Hull-level active-cell Kraft law, double codimension drop along hull chains, and downward induction on hull dimension
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [project-b, s0045, s0351, s2149, s2842, s2621, kraft-inequality, downward-induction, codim-2, hull-chains]
-uses: [S0001, S0004, S0041, S0052, S0065, S0420, S0425, S2100, S2101, S2102, S2140, S2142, S2240, S2341, S2420, S2421, S2422, S2484, S2620, S2621, S2622, S2780, S2784, S2801, S2825, S2842, S2980, S2981, S2982]
+uses: [S0001, S0004, S0041, S0052, S0065, S0420, S0425, S2100, S2101, S2102, S2140, S2142, S2240, S2341, S2420, S2421, S2422, S2484, S2620, S2621, S2622, S2780, S2784, S2801, S2825, S2842, S2980, S2982, S3760, S3764, S3765, S3768, S3770, S3772, S3773]
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2984, S2985, S2986]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3863
 statement_sha: b2f335877d9e31a8
 ---
 
@@ -52,3 +53,13 @@ Let $T \subseteq H$ be an active cell with $\Omega_T^\circ \ne \emptyset$, and l
 3. At $|T| = \mu_0$, any $x \in F_*(T) \cap U_T^H$ would lie in $A_T \cap A_{l'} = A_{T \cup \{l'\}}$ for some $l' \in H \setminus T$, contradicting maximality of $\mu_0$ once deeper cells are empty; hence $F_*(T) = \Omega_T^\circ$ and `S2980`(3) forces $d_*(T) \le d_0^*(D_{\mathrm{eff}}^*(T), k) - 1$. The degree sum $0 + 2 + 2 = 4$ at $\mu_0 \le 3$ follows directly from `S2981`.
 
 Full details are given in Theorem 4.1 of `attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R11.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Wrong. Clauses 1, 2 hold. Clause 3 is false: $\lvert T\rvert=\mu_0$ gives neither $U_T^H=\emptyset$ nor $\Omega_T^\circ=F_*(T)=A_T$. Its $\Delta_r$ bound has no proof anywhere. |
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: $D_{\mathrm{eff}}$ values $0,2,2$ and degree-0 regimes re-pointed; S3773 needed, the sealed text has no depth hypothesis on $T_3$; own status governed by R11 Wrong.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: Wrong (R11); clause 3's $\Omega_T^\circ=F_*(T)=A_T$ false; successors S3863, S3865, S3866, S3867; the bound on $\Delta_r$ has no proof and no successor.

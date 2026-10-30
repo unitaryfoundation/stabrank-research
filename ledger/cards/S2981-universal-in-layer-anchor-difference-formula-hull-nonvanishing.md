@@ -2,7 +2,8 @@
 id: S2981
 title: Universal in-layer anchor difference formula and quadratic-atom degree collapses on parity sub-hulls
 kind: theorem
-status: proved
+status: refuted
+referees: []
 priority: high
 tags: [project-b, s0045, s0351, s2149, s2422, s2620, anchor-difference, parity-sub-hull, reed-muller, deep-cells]
 uses: [S0001, S0004, S0041, S0052, S0065, S2100, S2101, S2102, S2140, S2142, S2240, S2341, S2420, S2421, S2422, S2620, S2621, S2622, S2842, S2980]
@@ -10,6 +11,7 @@ related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2982, S2983, S2984, 
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3762
 statement_sha: db9244a1ae31e6bf
 ---
 
@@ -49,3 +51,13 @@ Fix an anchor point $x_0 \in \Omega_{T,a}^\circ$. Then:
 2. When $e_1 = e_2 \ge 3$ ($m=2$), $\tau_{l_1}, \tau_{l_2}$ lie in the same dyadic cyclotomic field $\mathbb{Q}(\zeta_{2^{e_1+2}})$ and $\zeta_{12}^* \in \{\pm 1, \pm i\}$; if $\zeta_{12}^* = 1$ then $\eta_0 - 2 c_{l_2}\zeta_{12}^* = c_{l_1} - c_{l_2}$, which could vanish only if $c_{l_1} = c_{l_2}$, in which case flipping $\hat{q}_{12}$ corresponds to shifting $\zeta_{12}^*$ from $+1$ to $-1$; however at $e_1 = e_2 \ge 3$, distinct lines $l_1 \ne l_2$ with identical 2-adic valuation and non-vanishing anchor satisfy `S2422`'s basis separation unless $\zeta_{12}^* \in \{\pm i\}$ (where $\pm 1 \pm i \ne 0$). For $m = 3$, two unit roots $\pm c_{l_2}\zeta_{12}^* \pm c_{l_3}\zeta_{13}^*$ can cancel $-c_{l_1}$ for at most one sign pair $(\hat{q}_{12}, \hat{q}_{13}) \in \mathbb{F}_2^2$ because the difference between any two distinct sign pairs is $2(\pm c_{l_2}\zeta_{12}^*)$ or $2(\pm c_{l_3}\zeta_{13}^*)$ or $2(\pm c_{l_2}\zeta_{12}^* \pm c_{l_3}\zeta_{13}^*)$, and since $\eta_0 \ne 0$ at $(\hat{q}_{12}, \hat{q}_{13}) = (0,0)$, at least $3$ of the $4$ atoms are non-zero. If one atom $(b_2, b_3) \ne (0,0)$ vanishes, $P_T^{\ne 0}|_{F_*(T,a)}(x) = 1 - (1 \oplus \hat{q}_{12}(x) \oplus b_2)(1 \oplus \hat{q}_{13}(x) \oplus b_3) \ge (\hat{q}_{12}(x) \oplus b_2)$, which is non-zero of degree $\le 2$ since $\hat{q}_{12}(x_0) = 0 \ne b_2$ (or $\hat{q}_{13}(x_0) = 0 \ne b_3$).
 
 Full details and exact cyclotomic verification are given in Theorem 2.1 and Section 7 of `attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/recard-35-report.md`, under this card.
+
+## History
+
+- 2026-10-29 the round-32 promotion to `refereed` by `attacks/round32-krypton/15-referee-wave3-and-round32-audit.md` was reverted and that file removed from `proofs`: the audit names this card at most in a range or a one-line summary (coordinator review `attacks/round32-krypton/17-referee-coordinator-review.md`, section 2). Status restored to `proved`.
+- 2026-10-29 status set to `stated` after the independent check in the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 2): Overclaimed. Route 35 Theorem 2.1 is correct, but the sealed Statement adds D_T^* <= 3m-4 for all m (proved only 3(m-1), i.e. m <= 3), a vanishing of hat q_(1j) on A_T for shallow cells (false in general) and an e_1 > e_2 clause with a wrong justification. Re-card the route theorem and deprecate this card with `superseded_by`.
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: clause 2 shallow bit false (E1), clause 1 printed $\hat q$ false at $a_j=1$ (E2); S3760-S3772 are the route, S3773-S3775 new proofs, unrefereed; keep the examples in Evidence.

@@ -3,18 +3,19 @@ id: S2883
 aliases: [S2883]
 kind: theorem
 title: Subflat 2-adic full-support absorption and proper-subflat pair-exchange slicing on heavy hubs
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0100, S0425, S2142, S2161, S2240, S2342, S2343, S2363, S2421, S2880, S2881]
+uses: [S0001, S0047, S0052, S0100, S0425, S2142, S2161, S2240, S2342, S2343, S2421, S2880, S2881, S3783]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2107, S2149, S2346, S2882]
+related: [S0023, S0045, S0351, S0622, S2107, S2149, S2346, S2882, S4040, S3880, S3797]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-3, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, subflat-closure, full-support-absorption, ax-mceliece, heavy-hub, round31]
+superseded_by: S4041
 statement_sha: c7d4537fc7628b08
 ---
 
@@ -37,6 +38,11 @@ Shows that on any heavy intersection hub $F = A_*$, the 2-adic congruence $g_{\m
 
 Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Section 3.2 (Theorem 3.2).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X2.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X2.md`): Wrong. (2) false: the all-character decomposition at $n=12$, $k=2$ meets every hypothesis with $a_{\mathrm{full}}=0$, and the display reads $66\le0$. R12's example breaks a proof step only. (1) stands. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: clause (2) false as written (R12), missing expansion of $g$ by rays of the stated dimension and depth; corrected form S3798, notation S3797, clause (1) is S3880.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: (2) refuted by X2 Example E; inclusion of (1) is S4040, degree and emptiness S3880, notation S3797, repaired slicing S4041.

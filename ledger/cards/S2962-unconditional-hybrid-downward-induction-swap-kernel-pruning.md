@@ -3,17 +3,17 @@ id: S2962
 aliases: [S2962]
 kind: theorem
 title: "Unconditional arbitrary-mu0 hybrid downward-induction swap and kernel pruning sharpening S2763"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2142, S2240, S2303, S2341, S2420, S2421, S2422, S2545, S2560, S2620, S2621, S2622, S2760, S2761, S2762, S2763, S2781, S2782, S2783, S2960, S2961]
+uses: [S0001, S2142, S2240, S2303, S2341, S2420, S2421, S2422, S2545, S2560, S2620, S2621, S2760, S2761, S2762, S2763, S2781, S2782, S2783, S2960, S3854, S3855]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2963, S2964, S2965]
+related: [S0023, S0045, S0351, S0622, S2149, S2963, S2964, S2965, S4031]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
-referees: []
+referees: [attacks/round35-repair/referee-R10.md]
 tags: [dicke, downward-induction, swap-heavy-branch, arbitrary-mu0, sinha-lovitz, reed-muller, column-classes]
 statement_sha: e7f0ed0e280eca23
 ---
@@ -46,3 +46,6 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 ## History
 
 - 2026-10-22: Created and proved in Round 31 Wave 3 by Agent 34.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Minor. Main bound needs only S2961(1), which holds. Branch (ii) of the parenthetical cites false S2961(2); repaired by summing over $H\setminus T'$. Needs re-pointing or it is tainted. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 re-pointed; main bound needs clause 1, branch (ii) needs corrected clause 2; R10's slip 2 ($x_0$ bound twice) stays as a reading note.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: S2622(2) appears only in parenthetical branch (i), which is monotonicity of dimension; no proof step invokes it.

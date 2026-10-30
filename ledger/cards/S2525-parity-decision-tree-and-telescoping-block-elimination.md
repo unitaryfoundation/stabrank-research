@@ -3,7 +3,7 @@ id: S2525
 aliases: [S2525]
 kind: proposition
 title: parity decision tree subadditivity and telescoping pure-Z and pure-X block elimination for approximate degree
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1421, S1425, S2520, S2521]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
-referees: []
+referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
 tags: [approximate-degree, block-elimination, decision-tree, telescoping, Sinha-Lovitz, round31]
 lean:
@@ -42,3 +42,4 @@ Analyzes the effect of Sinha-Lovitz Pauli block elimination (`literature/2610.06
 ## History
 
 - 2026-10-22 created in round 31 by agent 12.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Correct. Clause 1 is the leaf-measure sum; clause 2 follows with $2^{-s}\le\delta$; clause 3 uses Lemma 2.9 of the pointer and the derivative drop. Every inequality rechecked. |

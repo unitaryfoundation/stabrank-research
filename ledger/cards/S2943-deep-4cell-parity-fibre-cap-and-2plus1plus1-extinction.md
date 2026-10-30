@@ -4,17 +4,17 @@ aliases: [S2943]
 slug: deep-4cell-parity-fibre-cap-and-2plus1plus1-extinction
 kind: theorem
 title: Parity-fibre cap <= 4 on all deep 4-cells and delta >= 3 extinction of coherent (2+1+1) 4-cells
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2342, S2344, S2400, S2401, S2404, S2680, S2682, S2683, S2940]
+uses: [S0001, S2240, S2342, S2400, S2401, S2404, S2680, S2682, S2683, S2940]
 assumes: []
 concludes: []
 related: [S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
-referees: []
+referees: [attacks/round35-repair/referee-R08.md]
 tags: [deep-4-cell, parity-fibre-cap, 2plus1plus1-extinction, valuation-hierarchy, round31, wave3]
 statement_sha: c0613460a1854550
 ---
@@ -48,3 +48,5 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Minor. (1)-(3) check. Last bullet of (2) cites S2683(3b), which needs $e_3\ge e_{\mathrm{sh}}+3$; sealed $e_3\ge e_{\mathrm{sh}}+2$ follows by reducing mod $\varpi^2$ after $\tau_{l_2}=-\tau_{l_1}$. |
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: the sealed S2344(1) is the even-leader law, which stands and is S2400(1), already in uses.

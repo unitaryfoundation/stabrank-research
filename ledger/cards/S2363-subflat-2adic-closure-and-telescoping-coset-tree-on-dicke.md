@@ -2,7 +2,7 @@
 id: S2363
 kind: theorem
 title: "Subflat 2-adic Closure and Telescoping Coset Tree on Dicke Targets"
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,6 +13,7 @@ related: [S2140, S2149, S2240, S2244, S2361, S2362, S2364, S0712, S0745, S1124]
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md]
 referees: []
 tags: [dicke-states, 2-adic, affine-flats, telescoping-tree, stabilizer-rank]
+superseded_by: S3783
 statement_sha: 3d80a0a81c61e721
 ---
 
@@ -46,3 +47,12 @@ Let $R = \mathbb{Z}[\zeta_8]$, $\varpi = 1 - \zeta_8$, and let $\sum_{l=1}^r c_l
 
 - Part (1) resolves the `S0745` Fiber Dilution Obstruction for $2$-adic closure (`S0740`, `S1120`): while the global polynomial method (`S0712`) loses $k$ degree units per hyperplane cut unless variables are eliminated by $0$-fixing (`S0023`), the $2$-adic congruence $\sum_{l \in L_E(F)} \mathbf{1}_{A_l \cap F} \equiv 0 \pmod 2$ is purely pointwise and holds intrinsically on any subflat $F$ of any codimension.
 - Part (2) shows that replacing the $2^{m_*}$ overlapping Pauli branches of Sinha--Lovitz Theorem 3.5 by the $m_* + 1$ disjoint telescoping flat branches of `S2360(1)` reduces the per-step branching factor from exponential ($2^{m_*}$) to linear ($m_* + 1$) in the code codimension $m_*$.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R01.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R01.md`): Wrong. Part 1 false: $n=7$, $k=2$, $\frac12u-\frac12v-\sum_{\vert x\vert=6}\vert x\rangle$ has $\dim6>4$; sieve pair refutes "Moreover". Route never proves Part 1. Part 2 holds for $M_0>I_*$. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: Part 1 false and not in the route; S3783 is route Theorem 4.1(1) with an exceptional set, S3784 is Part 2 with $M_0>I_*$; Evidence in attacks/round35-repair/referee-R01.md.

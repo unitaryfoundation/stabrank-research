@@ -3,17 +3,17 @@ id: S3022
 aliases: [S3022]
 kind: theorem
 title: Iterated phantom-hub stepping-stone chain and forced zero-sum termination on heavy intersection flats
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2363, S2420, S2620, S2621, S2622, S2881, S2882, S2888, S3020, S3021]
+uses: [S0001, S2420, S2620, S2621, S2881, S2882, S2888, S3020, S3021]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
-referees: []
+referees: [attacks/round35-repair/referee-R12.md]
 tags: [dicke, stepping-stone-chain, phantom-hub, core-refinement, telescoping-split, round31]
 statement_sha: 7230b044ca7f2621
 ---
@@ -39,3 +39,6 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 2.2 
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Correct. Budget induction checked with skipped $s$ values and overshoot $s_r>\mu_{\max}$; forced Outcome (a) uses $2^{\dim F_r}>M2^{T_*}$, which the hypothesis gives; outer-coset bookkeeping holds. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: budget induction on S3020, S3021, S2881; no closure step.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 37 Theorem 2.2 uses S3020, S3021, S2881 only; S2622 is not invoked.

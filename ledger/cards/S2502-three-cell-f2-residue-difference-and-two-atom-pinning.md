@@ -3,17 +3,17 @@ id: S2502
 aliases: [S2502]
 kind: theorem
 title: "3-Cell Depth-Step Dichotomy and Two-Atom Pinning Theorem via F2-residue differences"
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0100, S2100, S2120, S2122, S2500, S2501]
 assumes: []
 concludes: []
-related: [S0925, S2124, S2126, S2201, S2503, S2505, S2506]
+related: [S0925, S2124, S2126, S2201, S2503, S2505, S2506, S3808]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
 referees: []
-superseded_by:
+superseded_by: S3809
 tags: [three-way-cell, depth-step-dichotomy, two-atom-pinning, phase-atom, f2-residue, round31]
 statement_sha: 142d0d94106a9372
 ---
@@ -43,6 +43,10 @@ Lemma 2.1 and Theorem 2.2 of `attacks/round31-argon/11-loopy-hypergraph-01-depth
 
 - `attacks/round31-argon/11-loopy-hypergraph-01-depth.md` §2.1 (Lemma 2.1, Theorem 2.2).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R04.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Wrong. Clause 2, third disjunct ($e_i>e_k\ge1$ real-phase) fails at $e_k=1$: $n=2$, $\chi_{10},1,\chi_{01}$ with $c=(\tfrac12,\tfrac i2,\tfrac{1-i}2)$. The route derives it only for $e_k\ge2$. All other clau
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: real-phase disjunct false at $e_k=1$, corrected to $e_k\ge2$ in S3809; clause 1 is true, S3808.

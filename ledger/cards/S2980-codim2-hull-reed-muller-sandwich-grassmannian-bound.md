@@ -2,14 +2,15 @@
 id: S2980
 title: In-layer hull Reed-Muller sandwich, point-anchored Grassmannian bound, and unconditional codim-2 hull closure
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 tags: [project-b, s0045, s0351, s2149, s2842, s2620, reed-muller, affine-hull, codim-2, grassmannian, fixed-k]
-uses: [S0001, S0004, S0041, S0052, S0065, S0420, S0425, S2100, S2101, S2102, S2140, S2142, S2240, S2341, S2420, S2421, S2422, S2484, S2620, S2621, S2622, S2780, S2784, S2801, S2825, S2842]
+uses: [S0001, S0004, S0041, S0052, S0065, S0420, S0425, S2100, S2101, S2102, S2140, S2142, S2240, S2341, S2420, S2421, S2422, S2620, S2621, S2622, S2780, S2784, S2801, S2825, S2842, S3800]
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2981, S2982, S2983, S2984, S2985, S2986]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3861
 statement_sha: a604051f5d5deb77
 ---
 
@@ -77,3 +78,9 @@ Whenever $\Omega_T^\circ \ne \emptyset$, the following hold simultaneously:
 3. On $F \subseteq F_*(T)$ with $x_0 \in F \cap \Omega_T^\circ$ and $\dim F = d \ge d_0 := d_0^*(D_T(F), k)$, every $d_0$-dimensional affine subflat $W \subseteq F$ through $x_0$ satisfies $P_T^{\ne 0}(x_0) = 1$, so $|\operatorname{supp}(P_T^{\ne 0}|_W)| \ge 2^{d_0 - D_T(F)} > D_k(d_0) \ge |W \cap \Omega_T^\circ|$. Every point in $\operatorname{supp}(P_T^{\ne 0}|_W) \setminus \Omega_T^\circ$ lies in $E \setminus \{x_0\}$ where $E := (F \cap U_{\le T_*}) \cup (F \cap U_T^H)$. Double-counting over the $\left[\begin{smallmatrix} d \\ d_0 \end{smallmatrix}\right]_2$ subspaces of $V = F - x_0$ of dimension $d_0$, in which each nonzero vector of $E - x_0$ lies in $\left[\begin{smallmatrix} d-1 \\ d_0-1 \end{smallmatrix}\right]_2$ subspaces, yields $|E| \ge \left\lceil (2^d - 1)/(2^{d_0} - 1) \right\rceil$.
 
 Full details are given in Theorem 1.1 of `attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md`.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Overclaimed. Sealed $\Omega_T^\circ$ drops $\cap\Lambda_k$, `disp` is undefined, no decomposition is stated; clause 1 is false as written. Route Thm 1.1 is sound; clauses 2, 3 and all table numbers check. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: route Thm 1.1(c), hull law on $\Omega_T^\circ$; S2980 itself is with W2-E.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: Overclaimed; sealed setting void, $h_S(k)\le k$ for every $S$ is unsatisfiable; route Thm 1.1 sound; successors S3860, S3861, S3862, clause 2 is S2842(2).

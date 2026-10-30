@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S0921, S2122, S2126, S2200, S2201, S2202, S2204, S2502, S2503, S2508]
+uses: [S0001, S0100, S0921, S2122, S2126, S2200, S2201, S2202, S2204, S2508, S3809, S3815]
 assumes: []
 concludes: []
 related: [S0925, S2203, S2205, S2507, S2510]
@@ -40,3 +40,4 @@ Theorem 4.2 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Generali
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 needs disjunct (b), $e_k\ge1$, gap $\ge2$; S2503 to S3815.

@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0041, S0100, S2142, S2303, S2341, S2420, S2421, S2483, S2545, S2780, S2781]
+uses: [S0041, S0100, S2142, S2303, S2341, S2420, S2421, S2545, S2780, S2781, S3805, S3806]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0338, S0351, S0622, S1125, S2149, S2422, S2486, S2783, S2784]
@@ -44,3 +44,4 @@ Unifies the Local Single-Flat Sinha–Lovitz Uncertainty Bound (`S2545`), Relati
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: route 25 Thm 3.2(3), anchored at $x_0$, bound $\ge c_l-r_{\mathrm{low}}$ on meeting punctures.

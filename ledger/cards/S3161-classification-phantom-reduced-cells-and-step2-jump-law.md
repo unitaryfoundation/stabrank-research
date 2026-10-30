@@ -3,7 +3,7 @@ id: S3161
 aliases: [S3161]
 kind: theorem
 title: Classification of phantom-reduced cells at effective rank 0, 1, 2 and step-at-least-2 jump law between phantom clusters
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: []
-superseded_by:
+superseded_by: S3978
 tags: [dicke, phantom-cluster, effective-rank, step-2-jump-law, quarter-support-law, round31]
 statement_sha: 02f9f3ab79b88053
 ---
@@ -40,6 +40,10 @@ Classifies high-multiplicity cells $T \subseteq H$ whose phantom-reduced core $T
 
 Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (Section 2, Theorem 2.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R17.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 Wave 3 by Agent 44.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Wrong. (3): anti-alignment false below depth $e_{\mathrm{sh}}+3$: explicit $n=5$ decomposition, $e=1$, $\tau_1+\tau_2=2$ at $0$. S2342(2) needs that hypothesis. (1), (2) hold; last clause of (3) has a gap. |
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: the anti-alignment in (3) below depth $e_{\mathrm{sh}}+3$ is false (R17's $n=5$ example); successors S3975, S3976, S3977, S3978.

@@ -3,17 +3,17 @@ id: S2484
 aliases: [S2484]
 kind: theorem
 title: Affine-hull codimension-1 puncture elimination and multiplicity-Kraft sum rule
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0100, S2100, S2480, S2483]
 assumes: []
 concludes: []
-related: [S2108, S2165, S2220, S2240, S2481, S2485, S2486]
+related: [S2108, S2165, S2220, S2240, S2481, S2485, S2486, S3800, S3802, S3803, S3804]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
 referees: []
-superseded_by:
+superseded_by: S3801
 tags: [cells, affine-hull, codimension-1, kraft-sum-rule, multiplicity, S2108, round31]
 statement_sha: 46ad85b09a56252d
 ---
@@ -43,6 +43,10 @@ Proves two fundamental structural properties of punctured cells over $\mathbb{F}
 
 - Proved in `attacks/round31-argon/10-punctured-cell-l2-kraft.md` Section 4.1 (Theorem 4.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R03.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Wrong. Rank clause false: $\tau_1=1$, $\tau_2=(-1)^{x_1x_2}$ on a plane punctured at $11$ have rank $1$ on $\Omega_T$, $2$ on $F_*$. Also $<\mu-|T|$ fails at $|T|=\mu$. Other clauses proved. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: rank clause false when $\rho_T<|T|$, unused, no successor; strict bounds need $|T|<\mu$; other clauses are true, one card each: S3801, S3800, S3802, S3803, S3804.

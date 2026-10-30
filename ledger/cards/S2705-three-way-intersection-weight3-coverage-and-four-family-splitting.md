@@ -2,17 +2,18 @@
 id: S2705
 aliases: [S2705]
 kind: theorem
-status: proved
+status: refereed
 priority: high
 title: "Three-way intersection weight-3 coverage bound and four-family splitting of Ov_3(H_deep) at k = 3"
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-21
-uses: [S0001, S0047, S0052, S2240, S2343, S2344, S2345, S2401, S2560, S2567, S2700, S2702, S2704]
+uses: [S0001, S0047, S0052, S2240, S2343, S2401, S2560, S2567, S2700, S2702, S2704, S2400, S4060]
 related: [S0351, S0622, S2149, S2346, S2708]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, high-deep-locus, three-way-intersection, multiplicity-coverage]
+referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: 3ab201422d9c3473
 ---
 
@@ -43,3 +44,6 @@ Proved in Theorem 4.2 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Minor. Clause 1 needs S2345(1), not sealed S2343 alone; $P \le \frac{s_{\max}}{2} d_{\mathrm{red}}$ is unproved in the route; the $H_{\max}$ equality needs S2344(1), not (2). Each repair is one line. |
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: clause 3 needs the profile, S2401(1), and the $H_{\max}$ equality, S2400(1) (R05). The sealed S2344(3) citation means the first sentence, which stands.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 1 needs the closure off low flats and $E_{\mathrm{hi}}$ (R05); S4060 at $e=2$ with $E_{\mathrm{hi}}\subseteq\mathbb F_2^n$ does it.

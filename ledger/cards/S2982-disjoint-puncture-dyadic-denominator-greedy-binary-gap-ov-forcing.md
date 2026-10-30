@@ -2,14 +2,15 @@
 id: S2982
 title: Disjoint-puncture dyadic denominator law and greedy binary gap under overlap cap
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [project-b, s0045, s0351, s2149, s2842, s2801, kraft-inequality, dyadic-fractions, overlap-pruning, codim-2]
-uses: [S0001, S0004, S2100, S2142, S2240, S2484, S2780, S2784, S2801, S2842, S2980]
-related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2981, S2983, S2984, S2985, S2986]
+uses: [S0001, S0004, S2100, S2142, S2240, S2780, S2784, S2842]
+related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2981, S2983, S2984, S2985, S2986, S2801]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md]
 created: 2026-10-22
 date: 2026-10-22
+referees: [attacks/round35-repair/referee-R11.md]
 statement_sha: 0bd35ddddb0ec746
 ---
 
@@ -79,3 +80,10 @@ Then:
 3. Contrapositive of (2a), (2c), and (2d).
 
 Full details are given in Theorem 3.1 of `attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md`.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Minor. Thm 3.1 proves 1, 2a, 2c, 2d. Clauses 2b and 3 are not in the route but follow in two lines. "Equivalently" needs $T\subseteq H$. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: route Thm 3.1 takes $c_j\ge2$ from S2842(2), S2801(1).
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 entry dropped; text never cites S2980, its codimension input is S2842(2).
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; $c_j\ge2$ is S2842(2) for $E$ in layer, as route Thm 3.1 has it; clause 2 is a disjoint count.

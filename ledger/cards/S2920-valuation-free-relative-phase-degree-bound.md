@@ -3,7 +3,7 @@ id: S2920
 aliases: [S2920]
 kind: lemma
 title: Valuation-free degree-3(|T|-1) bound for non-vanishing and non-integrality cell indicators
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S2149]
 proofs: [attacks/round31-argon/32-computational-wave2-dicke-ov3.md#sec-1]
-referees: []
+referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
 tags: [dicke, cell-polynomial, relative-phase, reed-muller, degree-bound, round31-wave2]
 statement_sha: ca950f1784863177
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 1
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 32.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Relative-phase factorization, atom-degree count and atom partition checked; $\rho_T,r_\lambda$ from S2142 carry to $\mathbb{C}$ coefficients. |

@@ -2,7 +2,7 @@
 id: S2900
 kind: lemma
 title: "Real-imaginary mod-2 fibre decoupling and subflat character-ray transfer"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -10,10 +10,11 @@ round: attacks/round31-argon
 uses: [S0100, S0500, S0544, S2160, S2462]
 assumes: []
 concludes: []
-related: [S2107]
+related: [S2107, S4071]
 proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [single-flat, mod2-fibre, real-imaginary-decoupling, character-rays]
+superseded_by: S4070
 statement_sha: d4e3df55b6c89fab
 ---
 
@@ -35,3 +36,11 @@ For any $t = \sum_{l=1}^M c_l \tau_l \in L_V = V \cap R^A$ ($c \in \mathbb{Q}(i)
 2. Follows directly from $\tau_l(x_a) = i^{a_l}(-1)^{q_l(x_a)} = i^{a_l} s_l(a)$.
 3. Since $K = \ker L \le A$ is a linear subspace, any affine subflat $F' \subseteq K$ translates to an affine subflat $x_a + F' \subseteq F_a \subseteq A$, where $\tau_l(x_a + z) = \tau_l(x_a)\tilde{\tau}_{a, l}(z)$. Thus multiplying by $D_a^{-1} \in \mathrm{GL}_M(R)$ maps $R^M$ to $R^M$ and maps every subflat character ray on $F' \subseteq K$ to a subflat character ray on $x_a + F' \subseteq A$.
 4. Using $b_1 + b_2 = (b_1 \oplus b_2) + 2 b_1 b_2$ for $b_1, b_2 \in \{0, 1\}$, any $\mathbb{Z}_4$-linear combination $\sum_{l=2}^M \tilde{\alpha}_l (\ell_l(x) + 2 q_l(x)) \pmod 4$ has $\mathbb{F}_2$-linear mod-2 part $\bigoplus_{l=2}^M (\tilde{\alpha}_l \bmod 2)\ell_l(x)$ and mod-4 carry equal to $2$ times a degree-2 quadratic boolean form on $A$. Since $L : A \to W$ is linear, $u^* g_{\bar{s}, \tilde{\alpha}} \in \Sigma(A) \cap V = \Sigma(V)$. $\blacksquare$
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/W3-E-report.md`, under this card.
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: clause (3) false: $M=2$, $\tau_2=i^x(-1)^y$, $v=(\frac12,\frac12)$ gives $\frac12(\tau_1+\tau_2)\notin R^A$; clauses (1), (2) are S4070, (4) is S4071.

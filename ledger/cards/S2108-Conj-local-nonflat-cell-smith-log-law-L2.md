@@ -38,3 +38,4 @@ Known cases (all proved in [[S2101]]): holds unconditionally for all $\mu\le5$ w
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 checked by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): well-posed non-flat exact-region bound (L2); subflat-puncture cases proved in S2165 and S2220. Stays stated in general.
+- 2026-10-30 round 35 flag, not independently checked: attacks/round35-repair/referee-X3.md reports this false at $\mu=8$ by its Example E. No card uses it.

@@ -3,7 +3,7 @@ id: S2645
 aliases: [S2645]
 kind: theorem
 title: "Fixed-k (k = 3, 5) near-dimension Dicke stabilizer rank bound via shifted-cutoff component collapse"
-status: refereed
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -11,10 +11,11 @@ round: attacks/round31-argon
 uses: [S0001, S0047, S0052, S0065, S0623, S2140, S2142, S2240, S2342, S2343, S2345, S2401, S2402, S2422, S2643, S2644]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S4062]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke-state, stabilizer-rank, fixed-k, k3, k5, shifted-cutoff, round31]
+superseded_by: S4062
 statement_sha: 6b8dd7fedb5e573c
 ---
 
@@ -43,3 +44,4 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 18.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: $D_k(T_*)=\Theta((\log n)^{\lfloor k/2\rfloor})$ is false for S0041's $D_k$. Real loss: the sealed rates and S0351. S2643(3) holds clause 1; S4062 holds clause 2 at rate $(n/\log n)^k$.

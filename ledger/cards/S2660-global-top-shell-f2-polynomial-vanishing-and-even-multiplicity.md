@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S0164, S0165, S2240, S2344, S2400, S2500]
+uses: [S0001, S0041, S0164, S0165, S2240, S2400, S2500]
 assumes: []
 concludes: []
 related: [S0045, S0351, S0622, S2342, S2343, S2506, S2661, S2662]
@@ -44,3 +44,4 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 1 
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 19 never names S2344 for this theorem; even multiplicity is S2400, already in uses.

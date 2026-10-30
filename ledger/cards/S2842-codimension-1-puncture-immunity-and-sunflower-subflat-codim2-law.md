@@ -9,7 +9,7 @@ created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 agent: 28
-uses: [S0001, S2240, S2483, S2484, S2840, S2841]
+uses: [S0001, S2240, S2840, S2841]
 assumes: []
 concludes: []
 related: [S0351, S0622, S2108, S2149]
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md` Sec
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (branch `argon`) by Agent 28.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: route 28 Thm 3.1 proves (2) directly, with no citation of S2484; S2483 is not in route 28.

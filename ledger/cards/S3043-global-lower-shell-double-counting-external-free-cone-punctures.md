@@ -3,7 +3,7 @@ id: S3043
 aliases: [S3043]
 kind: theorem
 title: "Global Lambda_0, Lambda_1, and Lambda_2 double-counting of external free-cone punctures across origin-containing cells"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0047, S2140, S2420, S2540, S2560, S2561, S2720, S2721, S2724, S2725, S27
 related: [S0023, S0351, S0622, S2149, S2726, S3041, S3044]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
 tags: [dicke, lower-shell-double-counting, origin-singularity, weight-1-shell, weight-2-shell, free-cone, round31]
+referees: [attacks/round35-repair/referee-R13.md]
 statement_sha: 9d173d889e47cc3a
 ---
 
@@ -45,3 +46,4 @@ Proved in `attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md`
 ## History
 
 - 2026-10-22 created and proved in Round 31 Wave 3 by Agent 38.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Correct. Every identity, union bound and boundary count re-derived from S2560, S2721, S2725, S2743. |

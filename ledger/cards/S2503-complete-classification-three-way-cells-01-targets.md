@@ -3,17 +3,17 @@ id: S2503
 aliases: [S2503]
 kind: theorem
 title: "Complete classification of 3-way overlap cells for 0/1 targets at depth >= 1"
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S2100, S2120, S2121, S2122, S2500, S2501, S2502]
+uses: [S0001, S0100, S2100, S2120, S2121, S2122, S2500, S2501, S3808, S3809]
 assumes: []
 concludes: []
 related: [S0925, S2123, S2124, S2126, S2201, S2505]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
 referees: []
-superseded_by:
+superseded_by: S3815
 tags: [three-way-cell, cell-classification, zero-one-target, local-rank, valuation-pinning, round31]
 statement_sha: cf908900601ef0ce
 ---
@@ -45,6 +45,9 @@ Theorem 2.3 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Extends 
 
 - `attacks/round31-argon/11-loopy-hypergraph-01-depth.md` §2.2 (Theorem 2.3).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/W2-B-report.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: Regime II fails at $c_i\zeta_{ij}+c_j=0$ (note N3), on its own account, not from S2502; everything else true, S3815.

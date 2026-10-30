@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2242, S2342, S2400, S2401, S2403, S2420, S2421, S2422, S2641, S2643]
+uses: [S0001, S2240, S2242, S2342, S2400, S2401, S2403, S2420, S2421, S2422, S2643, S4026]
 assumes: []
 concludes: []
 related: [S2405, S2645]
@@ -41,3 +41,4 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 18.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: the proof uses clause 1 of S2641, $v_\varpi(c_{l_1}-c_{l_2})=-e_3$, now S4026.

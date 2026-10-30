@@ -2,14 +2,15 @@
 id: S2984
 title: Point-anchored hyperplane peeling inside the cell hull and M-free Multiplicity-Kraft inheritance
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [project-b, s0045, s0351, s2149, s2780, s2784, s2842, hyperplane-peeling, multiplicity-kraft, m-free]
-uses: [S0001, S0004, S0041, S0420, S0425, S2100, S2142, S2240, S2484, S2620, S2780, S2784, S2801, S2825, S2842, S2980, S2981, S2982, S2983]
+uses: [S0001, S0004, S0041, S0420, S0425, S2100, S2142, S2240, S2484, S2620, S2780, S2784, S2801, S2825, S2842, S2980, S2982, S2983, S3760]
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2985, S2986]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3868
 statement_sha: 6f24f05846bdc8ab
 ---
 
@@ -47,3 +48,13 @@ Let $F \subseteq F_*(T)$ be an in-layer hull or parity sub-hull of dimension $d 
 2. Under $F_J \cap \operatorname{Ov}_{|T|+\mu+1}(H) = \emptyset$, no point of $F_J$ can belong to $\mu + 1$ distinct external flats $A_{l'}$ ($l' \in H \setminus T$), since their intersection with $A_T$ would belong to $\operatorname{Ov}_{|T|+\mu+1}(H)$. Applying point-multiplicity double counting (`S2780`, `S2784`) on $F_J$ yields the two-sided Multiplicity-Kraft sandwich and the $M$-free cap $\le \mu \cdot 2^c (1 - |F_J \cap \Omega_T^\circ|/2^{d_J}) < \mu \cdot 2^c$.
 
 Full details are given in Theorem 5.1 of `attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R11.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Wrong. $\gamma=\alpha_{l',1}\oplus\alpha_{l',2}$ vanishes on the envelope, so $F_J\supseteq F\cap A_{l'}\ne\emptyset$, against the claimed $F_J\cap A_{l'}=\emptyset$. Everything else holds once that option i
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: notation only, route section 5 never cites S2981; own status governed by R11 Wrong.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: Wrong; third option $\gamma=\alpha_{l',1}\oplus\alpha_{l',2}$ vanishes on the envelope; S3868 keeps forms with value 1 on $F\cap A_{l'}$, S3869 is clause 2.

@@ -3,7 +3,7 @@ id: S2961
 aliases: [S2961]
 kind: theorem
 title: "Deeper-subflat zero-Lambda_k-obstruction Reed-Muller law and phantom-vacuum degree drop inside E_ker^(0)(x_0)"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2962, S2963, S2964, S2965]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
 referees: []
 tags: [dicke, singleton-pinning, deeper-subflat, phantom-cluster, reed-muller, sinha-lovitz, kraft-inequality]
+superseded_by: S3854
 statement_sha: 5b58b5839e3fb6eb
 ---
 
@@ -46,6 +47,10 @@ Chains singleton Dicke-layer pinning on $E_{\ker}^{(0)}(x_0)$ (`S2761`) and the 
 
 Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Section 2, Theorem 2.1) and verified in `scripts/r31_34_singleton_pinning_cascade_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R10.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created and proved in Round 31 Wave 3 by Agent 34.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Wrong. Clause 2 and the 3(b) Kraft lines are false: $E_{T'}$ can meet pieces outside $\mathrm{Ref}_H(A_{T'},x_0)$. Counterexample $n=2$, $k=1$ gives $0\ge\tfrac14$. Clauses 1 and 3(a) hold. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Wrong; successors S3854, S3855, S3856; $\mathrm{Ref}_H$ kept only at base level, deeper levels sum over $H\setminus T'$; complex $|T|=2$ uses R10's repair of S2781.

@@ -2,11 +2,11 @@
 id: S2364
 kind: theorem
 title: "Depth-2 Pair-Web Reduction via Single-Atom Confinement"
-status: proved
+status: stated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0420, S0425, S0620, S0623, S2240, S2241, S2242, S2243, S2244, S2260, S2262, S2263]
+uses: [S0420, S0425, S0620, S0623, S2240, S2241, S2242, S2243, S2260, S2262, S2263]
 assumes: []
 concludes: []
 related: [S1120, S1124, S2140, S2362, S2363, S0622, S2149]
@@ -51,3 +51,7 @@ Let $\sum_{l=1}^r c_l \tau_l \mathbf{1}_{A_l} = \mathbf{1}_{\Lambda_k(\mathbb{F}
 
 - This theorem resolves why the $+2$ Smith normal form penalty of `S0425` was over-counted in the $4$-layer window of `S2243`: `S0425` applies to an isolated pair in vacuum, whereas on the non-trapped core $C_P^{\mathrm{deep}} \setminus U_{\le T_*}$ the pair sum $S_P(x)$ is already pinned to shallow depth $\le e_{\mathrm{sh}}$ by Single-Atom Confinement (`S2242(2)`).
 - Lowering the trapping threshold from $a_N + \lceil 7k/2 \rceil$ ($24$ layers at $k=6$) to $a_N + \lceil 5k/2 \rceil$ ($18$ layers at $k=6$) removes $k = 6$ full layers from the 24-layer protrusion bottleneck analyzed in Round 30 (`29-referee-24-layer-protrusion.md`).
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: missing step: (H-surv), (H-pair) and the degree-deficit balance exist in no sealed card, and $a_N<2k$ is the reading S3261 failed on. Route 04 Thm 5.1 is another statement.

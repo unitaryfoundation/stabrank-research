@@ -3,7 +3,7 @@ id: S2501
 aliases: [S2501]
 kind: theorem
 title: "Iterated residue-parity law and effective pair-collapse on general m-cells"
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0925, S2502, S2503, S2504]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
 tags: [residue-parity, pair-collapse, effective-cell, three-way-cell, valuation-tying, round31]
 statement_sha: db619af8d463d921
@@ -39,3 +39,4 @@ Theorem 1.2 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Shows th
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Correct. Clause 1 is unit plus unit mod $\varpi$; clause 2 is S2500's pointwise argument on the collapsed sum; clause 3 covers both $e_k\ge1$ and $e_k\le0$. |

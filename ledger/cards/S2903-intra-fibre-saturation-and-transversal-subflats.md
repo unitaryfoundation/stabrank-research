@@ -7,7 +7,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S0425, S0500, S0544, S2162, S2462, S2464]
+uses: [S0100, S0425, S0500, S0544, S2162, S2462, S3790]
 assumes: []
 concludes: []
 related: [S2107]
@@ -32,3 +32,7 @@ be its saturation in $R^M$ of rank $\rho_a = \mathrm{rank}(N_{F_a})$.
 
 1. Coordinate projection $\pi_{I_a} : \mathbb{Z}_{(2)}^M \to \mathbb{Z}_{(2)}^{I_a}$ is injective on $\overline{\Lambda}_a^{\mathbb{R}}$ because $\mathrm{rank}(N_{F_a, I_a}^{\mathbb{R}}) = \rho_a = \mathrm{rank}(\overline{\Lambda}_a^{\mathbb{R}})$. Since $2^{\epsilon_a} \mathbb{Z}_{(2)}^{I_a} \subseteq \mathrm{rowspace}_{\mathbb{Z}_{(2)}}(N_{F_a, I_a}^{\mathbb{R}}) = \pi_{I_a}(\Lambda_a^{\mathbb{R}})$, we have $\pi_{I_a}(2^{\epsilon_a} \overline{\Lambda}_a^{\mathbb{R}}) \subseteq 2^{\epsilon_a} \mathbb{Z}_{(2)}^{I_a} \subseteq \pi_{I_a}(\Lambda_a^{\mathbb{R}})$, so injectivity of $\pi_{I_a}$ on $\overline{\Lambda}_a^{\mathbb{R}}$ gives $2^{\epsilon_a} \overline{\Lambda}_a^{\mathbb{R}} \subseteq \Lambda_a^{\mathbb{R}}$. Multiplying on the right by $D_a \in \mathrm{GL}_M(R)$ yields $2^{\epsilon_a} \overline{\Lambda}_a \subseteq \Lambda_a$.
 2. For each $z \in K$ and $x_a \in U_W$, $L(z + x_a) = L(x_a) = a$, so $A_z \cap F_a = \{z + x_a\}$ has size $1$. For $r_L \le 3$, $\dim A_z \le 3$ and `S0500` gives $a_{\max}(V|_{A_z}) \le 6$. $\blacksquare$
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: needs $2^{\epsilon_a}\le2$ at $\rho_a\le3$, the first alternative of S3790.

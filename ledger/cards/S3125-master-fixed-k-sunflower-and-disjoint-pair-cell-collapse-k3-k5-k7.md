@@ -3,7 +3,7 @@ id: S3125
 aliases: [S3125]
 kind: theorem
 title: "Master fixed-k sunflower and disjoint-pair cell collapse synthesis with zero-crosstalk 3-cell pruning at k = 3, 5, 7"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -16,6 +16,7 @@ related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-61]
 referees: []
 tags: [dicke, fixed-k, zero-crosstalk, sunflower-collapse, disjoint-pair-slicing, third-layer, fifth-layer, seventh-layer, round31]
+superseded_by: S3957
 statement_sha: 125be3f7c9cdf3a5
 ---
 
@@ -39,6 +40,10 @@ Synthesizes the Sunflower-to-$\Lambda_1(\mathbb{F}_2^p)$ isomorphism and codimen
 
 Proved in `attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md` Section 6 (Theorem 6.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R16.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 (branch `argon`) by Agent 42.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Wrong. (2) refuted by Ex B: cube minus decision-tree subcubes, $T=\{l\}$, no $(\mu_0+1)$-cells, $p_{\max}\ge n-k+1\gg O(\log nM)$. Induction confuses $p_{\max}$ with $\dim(A_{T'}\cap F_p)$. (1) sum drops off
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: clause (2) refuted by R16 Ex B and the sum in (1) has no proof (in-layer counts); only the per-cell minimum survives, in S3957.

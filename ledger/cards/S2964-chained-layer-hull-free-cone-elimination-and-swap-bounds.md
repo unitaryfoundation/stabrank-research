@@ -3,17 +3,17 @@ id: S2964
 aliases: [S2964]
 kind: theorem
 title: "Chained layer-hull and cell-hull free-cone elimination and swap-capped capacity bounds for all mu0"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0740, S1640, S2420, S2484, S2541, S2560, S2561, S2562, S2567, S2620, S2622, S2761, S2763, S2783, S2801, S2820, S2821, S2842, S2960, S2961, S2962]
+uses: [S0001, S0047, S0740, S1640, S2420, S2541, S2560, S2561, S2562, S2567, S2620, S2761, S2763, S2783, S2820, S2821, S2842, S2960, S2962]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2826, S2963, S2965]
+related: [S0023, S0045, S0351, S0622, S2149, S2826, S2963, S2965, S2801]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
-referees: []
+referees: [attacks/round35-repair/referee-R10.md]
 tags: [dicke, layer-hull, cell-hull, free-cone-vanishing, swap-heavy-branch, distance-4-code, arbitrary-mu0]
 statement_sha: aeee568a5de30750
 ---
@@ -50,3 +50,8 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 ## History
 
 - 2026-10-22: Created and proved in Round 31 Wave 3 by Agent 34.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Minor. Follows from S2962(2), S2821, S2842. (2c) for $\Omega_T^\circ$ needs cases $r_1^*\ge1$, repaired; $1/(k-r_1)$ undefined at $r_1=k$. Rests on S2962 only. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: not in route 34; codimension is cited to S2801, S2842.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 entry dropped; rests on S2962(2) only (R10).
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 34 section 5 does not cite S2622; the card rests on S2962(2).
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; the codimension clause cited to it is S2842(2) with $E=\Omega_T^\circ$, already in `uses`.

@@ -4,7 +4,7 @@ aliases: [S2945]
 slug: parity-hull-degree-2m-minus-2-collapse-and-slice-vanishing
 kind: theorem
 title: Parity-hull Reed-Muller degree 2(m-1) collapse and point-anchored slice vanishing for general m-cells
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -16,6 +16,7 @@ related: [S2108, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [reed-muller, degree-collapse, parity-hull, slice-vanishing, general-m, round31, wave3]
+superseded_by: S3841
 statement_sha: cb7d0a148f72cff6
 ---
 
@@ -44,6 +45,10 @@ Combines `S2620` with the parity-subflat real-phase factorization `S2940`(4) to 
 
 Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Section 4, Theorem 4.2) and verified in `scripts/r31_33_zero_crosstalk_4cell_verify.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R08.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Wrong. (2) fails at $k=3$: $W$ three antidiagonal pairs, $\rho=1$, $2^3>D_3(3)=4$, yet $g\equiv1$ on $W$. The sealed $D_k$ formula is not in S2140 and is no slice bound. (1) is correct. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Wrong; clause 1 is S3841, clause 2 false (R08); its correct form has a one-line proof and no user, so no card.

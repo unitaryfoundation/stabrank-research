@@ -2,15 +2,16 @@
 id: S3093
 title: "Pruned Shifted-Cutoff Septic Dicke Reduction at k = 7 via Cutoff e_cut = 2"
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, k7, septic-dicke-reduction, shifted-cutoff, shell-stratified-slicing]
-uses: [S0001, S0041, S0164, S2142, S2260, S2422, S2643, S2669, S2802, S3080, S3081, S3085, S3086, S3087, S3089, S3090]
+uses: [S0001, S0041, S0164, S2142, S2260, S2422, S2643, S2669, S3085, S3086, S3087, S3089, S3090, S3921, S3922, S3750, S3923]
 related: [S0023, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove the first explicit shifted-cutoff shell-stratified layer-slicing reduction for k = 7 by choosing e_cut = 2 so deg_{F_2}(P_{T, 4}) <= 6 < 7."}
+superseded_by: S3934
 statement_sha: ccc653be3fd3220a
 ---
 
@@ -42,3 +43,13 @@ Apply Theorem `S3080` and Theorem `S3090` with $k = 7$ and $e_{\mathrm{cut}} = 2
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3093).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R15.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Wrong. CE-A at $k=7$ refutes clause 2. Clause 1's display is false: the max is 16, not 6; $4\cdot\mathbf 1\equiv0$ mod $\varpi^4$; S2668(2) stops at depth 2. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong by CE-A at $k=7$; carry degree false; $H_{\ge3}$ pairs with $a_\#+24$; S3934 is a conditional $n^{7/3}$ bound.

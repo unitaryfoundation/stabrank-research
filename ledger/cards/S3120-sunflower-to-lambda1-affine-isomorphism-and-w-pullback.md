@@ -3,7 +3,7 @@ id: S3120
 aliases: [S3120]
 kind: theorem
 title: "Sunflower-to-Lambda1(F2^p) affine isomorphism theorem and odd-hyperplane W-state pullback on Dicke cells"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -16,6 +16,7 @@ related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-11]
 referees: []
 tags: [dicke, sunflower-subflat, W-state-pullback, affine-isomorphism, outside-layer-subflat, round31]
+superseded_by: S3950
 statement_sha: f9035689595282ec
 ---
 
@@ -41,3 +42,5 @@ Proved in `attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md` Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 (branch `argon`) by Agent 42.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Overclaimed. (1), (2) correct. On the deep branch a shallow piece can contain $x_i$ (Ex A), so $W_{l'}\cap\Lambda_1\ne\emptyset$. $F_*(T)\subseteq A_T^{(k)}$ is false. $C_T^H$ branch otherwise Correct. |
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: (3) is false on the deep branch; (1), (2) are already in S3360, S2841, S2822, and S3950 holds the cell content.

@@ -4,18 +4,19 @@ aliases: [S2955]
 slug: master-fixed-k7-cubic-and-quartic-superquadratic-dicke-reduction
 kind: theorem
 title: Master fixed k=7 layer slicing and superquadratic Dicke lower bound under Ov4 or Ov5 control
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0623, S2140, S2343, S2345, S2346, S2802, S2805, S2940, S2941, S2943, S2947, S2952]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0623, S2140, S2343, S2345, S2346, S2805, S2940, S2941, S2943, S2952, S3844]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0622, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [dicke-k7, superquadratic-bound, cubic-bound, zero-crosstalk, ov4, ov5, round31, wave3]
+superseded_by: S3852
 statement_sha: 8a6e978e6c0788e1
 ---
 
@@ -44,3 +45,6 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Overclaimed. "$\Omega_\delta(n^{7/3}/\log n)=\Omega_\delta(n^{2.333\dots})$" drops a log the proof keeps. Clause 1 inequality correct (route 26 Thm 3.1(2)); clause 2 has S2954's paired-cell $\delta=2$ gap. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Overclaimed, unproved not refuted; sealed $D_7=\Theta(T^3)$ is no capacity, proved rate $n^{7/3}/(\log n)^{7/3}$ (S3852, S3853); S2947 re-pointed, containment only.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.

@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0052, S0425, S0623, S2240, S2342, S2343, S2344, S2345, S2346, S2401, S2403, S2420, S2421, S2620, S2622, S2624]
+uses: [S0001, S0004, S0041, S0052, S0425, S0623, S2240, S2342, S2343, S2401, S2403, S2420, S2421, S2620, S2624, S4031, S4061, S4062]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2150, S2405]
@@ -47,3 +47,5 @@ Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Secti
 ## History
 
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: $d_{\mathrm{cut}}(3)$ in (1c) is the recursion, S4031. S2344(3) profile and the gap $\ge3$ lock in (1a),(1b) are S2401(1),(2), already in uses.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 2 uses the spanning-tree drop, S4061. Clause 3 at $\mu_0=2$ is S4062; its rate $(n/\log n)^k$ was already the correct one.

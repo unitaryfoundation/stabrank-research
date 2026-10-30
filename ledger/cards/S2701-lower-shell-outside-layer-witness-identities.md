@@ -2,7 +2,7 @@
 id: S2701
 aliases: [S2701]
 kind: lemma
-status: proved
+status: refereed
 priority: high
 title: "Lower-shell outside-layer witness identities for free-touching weight-3 and weight-k flat sections"
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0001, S2540, S2560, S2700]
 related: [S0351, S2141, S2568, S2704, S2705]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, outside-layer-protrusion, lower-weight-shells, free-subcube]
+referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: 5d8b9fcc4c5ad5bc
 ---
 
@@ -43,3 +44,4 @@ Proved in Lemma 2.1 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`. 
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Correct. The incidence bijection gives the equality chain; the lower-shell formulas and $\binom{s_0}{2} - s_0^2 \le 0$ check at $k = 3$. |

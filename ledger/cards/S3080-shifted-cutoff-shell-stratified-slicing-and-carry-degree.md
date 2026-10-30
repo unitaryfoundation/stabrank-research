@@ -2,7 +2,7 @@
 id: S3080
 title: "Unified Shifted-Cutoff Shell-Stratified Layer Slicing and Binary Carry-Degree Threshold Law"
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, shifted-cutoff, shell-stratified-slicing, lucas-theorem, carry-degree]
 uses: [S0001, S0041, S0047, S0164, S2142, S2260, S2420, S2422, S2643, S2669, S2670, S2671]
@@ -11,6 +11,7 @@ proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove unified shifted-cutoff shell-stratified layer slicing for general k >= 2 and e_cut >= 0, together with the binary carry-degree threshold law deg_{F_2}(P_{T, e_cut+2}) <= e_cut + 4."}
+superseded_by: S3922
 statement_sha: 9508f0e449bac7a0
 ---
 
@@ -41,3 +42,12 @@ Multiply the pointwise norm identity $\mathbf{1}_{\Lambda_k}(x) = |\sum_l c_l\ta
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3080).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R14.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Wrong. "$2^{e_{\mathrm{cut}}}2+e_{\mathrm{cut}}+2=e_{\mathrm{cut}}+4$" false at 1, 2; S2668(2) only $e\le2$; clause 3 not the route's and fails at $k=5$, $n=10$ ($252\le221$) unless vacuous. Clause 1 true. |
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong; clause 1 true and unused, carry degree false or unproved and unused, clause 3 is CE-A; web and inequality restated at a dimension cutoff in S3921, S3922.

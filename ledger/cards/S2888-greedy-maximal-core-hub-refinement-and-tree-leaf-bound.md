@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2142, S2363, S2421, S2881, S2883, S2887]
+uses: [S0001, S2142, S2421, S2881, S3797, S3880, S3887, S4040]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2422]
@@ -40,3 +40,5 @@ Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Sectio
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: needs S2883(1) only, now S3797, S3880; (2) is a path count of its own.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: only the tree definition of S2887, now S3887; (1) also needs the inclusion of S2883(1), which S3880 does not state, now S4040.

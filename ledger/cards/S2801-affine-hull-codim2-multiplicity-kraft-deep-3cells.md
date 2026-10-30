@@ -3,15 +3,16 @@ id: S2801
 slug: affine-hull-codim2-multiplicity-kraft-deep-3cells
 title: Affine-hull codimension-2 puncture law and multiplicity-Kraft budget on deep 3-cells
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [k-general, carry, 2-adic, affine-hull, kraft-inequality, ov3, punctures]
-uses: [S0425, S2401, S2420, S2480, S2483, S2484, S2486]
-related: [S2108]
+uses: [S0425, S2401, S2420, S2480, S2486, S3800]
+related: [S2108, S3801, S3802, S3803, S3804]
 proofs: [attacks/round31-argon/26-point-anchored-hyperplane-ov3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3800
 statement_sha: 6d461f481aa6af74
 ---
 
@@ -37,3 +38,13 @@ be the affine hull of the realized layer points of $T$. For each $l \in H_{\math
 (1) If $c^*_l(T) = 0$, then $F_*(T) \subseteq B_l$, so $\Omega_T^\circ \subseteq B_l$, contradicting $\Omega_T^\circ \subseteq C_T^{\mathrm{deep}}$. If $c^*_l(T) = 1$, `S2484(1)` shows $\Omega_T^\circ \subseteq F_*(T) \setminus P^*_l(T)$, which is a single complement affine hyperplane of $F_*(T)$, contradicting $F_*(T) = \mathrm{aff}_{\mathbb{F}_2}(\Omega_T^\circ)$. Since $\Omega_T^\circ \subseteq H_{12}^{\mathrm{par}}$ (`S2401`) and $H_{12}^{\mathrm{par}}$ is an affine flat over $\mathbb{F}_2$, $F_*(T) = \mathrm{aff}_{\mathbb{F}_2}(\Omega_T^\circ) \subseteq H_{12}^{\mathrm{par}}$.
 (2) By `S2486(1)`, $\sum_{l \notin T} \mathbf{1}_{B_l \cap F}(x) = |T_{\mathrm{deep}}(x)| - 3$ on $F$; summing over $x \in F$ and dividing by $|F|$ gives the identity since $|B_l \cap F|/|F| = 2^{-\mathrm{codim}_F(B_l \cap F)}$.
 (3) When $r=4$, at most one $l \notin T$ can contain any $x \in F_*(T)$, so the punctures $P^*_l(T)$ are pairwise disjoint and at most $3$ can have size $2^{d_*(T)-2}$ since $\Omega_T^\circ \ne \emptyset$. Full details in `attacks/round31-argon/26-point-anchored-hyperplane-ov3.md`, Section 2.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X1.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X1.md`): Wrong. Last clause of (3) is false: two disjoint codimension-2 punctures lie in no common hyperplane (E3). The lock in (1) needs $\Omega_T^\circ$ off $U_{\le T_*}$. Hull law, identity and budget hold. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 on in-layer $\Omega_T^\circ$; F1: last clause of (3), the unpunctured subflat of codimension at most 1, is in no proof: a gap, not a refutation.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: refuted per attacks/round35-repair/referee-X1.md; hull law is S3800, S3801, identity S3802, budget S3803, S3804; last clause of (3) false, no user; lock is S2401 off $U_{\le T_*}$.

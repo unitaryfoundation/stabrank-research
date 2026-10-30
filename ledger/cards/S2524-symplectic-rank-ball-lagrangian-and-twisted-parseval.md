@@ -3,7 +3,7 @@ id: S2524
 aliases: [S2524]
 kind: theorem
 title: symplectic-rank ball theorem - Lagrangian subflat splitting and twisted-Parseval extent and degree bounds
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1425, S1481, S1485, S1700, S2522, S2523]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md]
-referees: []
+referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
 tags: [approximate-degree, quadratic-forms, symplectic-rank, extent, Lagrangian, round31]
 lean:
@@ -37,3 +37,4 @@ Exploits symplectic-rank proximity of the quadratic forms $q_i$ in the computati
 ## History
 
 - 2026-10-22 created in round 31 by agent 12.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Minor. Clauses 1, 2 verified. Route omits the one line for $\xi$; card's "$L(f)=L_\mu(f)$" is true only as the mass of this decomposition ($\kappa_i=0$), false for infima. |

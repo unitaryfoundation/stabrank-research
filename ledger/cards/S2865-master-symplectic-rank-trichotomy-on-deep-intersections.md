@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0065, S2140, S2240, S2242, S2340, S2341, S2342, S2345, S2400, S2401, S2402, S2403, S2420, S2520, S2524, S2860, S2861, S2862, S2863, S2864]
+uses: [S0001, S0065, S2140, S2240, S2242, S2340, S2341, S2342, S2400, S2401, S2402, S2403, S2420, S2524, S2860, S2861, S2862, S2863, S2864, S4061]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346]
@@ -42,3 +42,5 @@ Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Sect
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 29.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: route 29 names S2520 only in its focus line; proofs use S2340, S2522, S2524.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: route 29 Thm 5.2 names only the spanning-tree drop of S2345, which is S4061.

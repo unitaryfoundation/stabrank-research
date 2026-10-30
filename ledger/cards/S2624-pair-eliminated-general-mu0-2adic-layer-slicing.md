@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0052, S0420, S0425, S2102, S2161, S2162, S2221, S2240, S2260, S2261, S2342, S2343, S2345, S2420, S2424, S2580]
+uses: [S0001, S0004, S0041, S0052, S0420, S0425, S2102, S2161, S2162, S2221, S2240, S2260, S2261, S2342, S2343, S2420, S2424, S2580, S4060]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2150, S2346, S2405]
@@ -46,3 +46,4 @@ Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Secti
 ## History
 
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: Thm 5.1(2) closes off $U$, low flats and a cover; that step is S4060. Route 17 never invokes S2345(1) as sealed.

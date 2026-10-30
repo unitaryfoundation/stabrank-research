@@ -2,15 +2,16 @@
 id: S3083
 title: "Universal Mixed-Layer Extinction for All Pure 3-Cells of Minimum Depth at Least 3"
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, 3-cells, mixed-layer-extinction, phase-locking]
-uses: [S0001, S0041, S0164, S2342, S2346, S2401, S2402, S2681, S2682, S2683, S3081]
+uses: [S0001, S0041, S0164, S2342, S2346, S2401, S2402, S2681, S2682, S2683, S3750, S3923]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove that every pure 3-cell core of minimum depth e_3 >= 3 decomposes into branch slices that are individually strictly weight-pure or strictly weight-avoiding, removing the co-locked leaders hypothesis of S2346."}
+superseded_by: S3925
 statement_sha: 8962afd1a58d4197
 ---
 
@@ -31,3 +32,13 @@ Apply Theorem `S3081` with $e_{\mathrm{sh}} = 0$ ($e_3 \ge 3$). If $\Omega_{T, b
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3083).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R14.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Wrong. Clause 1 proved. Clause 2 says outside-layer only at $\delta\ge2$; false: $c=(\varpi^{-6},\varpi^{-6}(1+\varpi^3-\varpi^6),\varpi^{-3})$ gives a pure in-layer point in branch 1. Route keeps that case.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: clause 1 needs only S3750; the card stays Wrong on clause 2.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong; clause 2 false by R14's pure in-layer point; S3925 keeps the branchwise dichotomy on the full-web cell $C_T^H$.

@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2820, S2821, S3140, S3141, S3142, S3143]
+uses: [S2820, S2821, S3142, S3751, S3752, S3958, S3959, S3961, S3962, S3964, S3965]
 related: [S0351, S2709, S2766, S2827, S3144, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 tags: [dicke, computation, layer-hull, distance-4-code, steiner-system, rref-bound]
@@ -35,3 +35,6 @@ Script `scripts/r31_43_distance4_hull_quotient_check.py` and report `attacks/rou
 ## History
 
 - 2026-10-22 created in Round 31 Wave 3 by Agent 43.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Overclaimed. Free-cone test is weaker than S3140(3) (accepts $s_0=1$ as a single class); S3141(2) last link never asserted; 631 counts min(S3141, S3140). Rest tested. Output pasted in route section 6, no log. |
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: same replacement as S3142 where the card uses only those clauses.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: clause 1 tested a weaker statement than sealed S3140(3), the corrected S3960 was not what the script asserted either, and the link in clause 2 was never asserted.

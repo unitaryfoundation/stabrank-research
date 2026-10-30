@@ -3,15 +3,16 @@ id: S2802
 slug: zero-crosstalk-high-3cell-elimination-s2346
 title: Zero-crosstalk 3-cell residual pruning and elimination of high-dimension 3-cells in S2346
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [k-general, carry, 2-adic, pair-web, ov3, ov4, spanning-tree, closure]
-uses: [S0047, S0052, S0065, S2241, S2341, S2342, S2343, S2344, S2345, S2346, S2401, S2484, S2800, S2801]
+uses: [S0047, S0052, S0065, S2241, S2341, S2342, S2343, S2344, S2345, S2346, S2401, S2800, S2801]
 related: [S2108]
 proofs: [attacks/round31-argon/26-point-anchored-hyperplane-ov3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3879
 statement_sha: 7756b8aac718c24b
 ---
 
@@ -35,3 +36,13 @@ Let $n \ge k \ge 2$, let $f = \sum_{l=1}^M c_l \phi_l$ satisfy $f|_{\Lambda_k} =
 ## Proof Sketch
 
 On $F_*(T,a)$, by `S2800(1)` and `S2801(1)`, all three characters $\tilde{\phi}_{l_r}|_{F_*(T,a)}$ ($r=1,2,3$) share a common $\mu_4$ factor $\zeta_a$ and reduce to real signs $(-1)^{q_r(x)}$ on the entire affine hull $F_*(T,a)$. Adding the shallow truncation $G_{\mathrm{sh}}^{\mathrm{trunc}}|_{F_*(T,a)}$ shifts the effective unit depth by at most $e_{\mathrm{sh}} = \max(0, T_* - e_3)$ (`S2343(2)`), so the non-zero values of $V_{F_*(T,a)}$ on $F_*(T,a)$ have valuation at most $e_{\mathrm{sh}} + s_{\mathbb{R}}(3) = e_{\mathrm{sh}} + 2$ (`S0047`). On $\Omega_{T,a}^\circ \subseteq C_T^{\mathrm{deep}} \cap (\Lambda_k \setminus \{0^n\})$, no 4th deep state is active, so $V_{F_*(T,a)}(x) \equiv 0 \pmod{2^{e_1}}$. If $d_*(T,a) > T_*$, `S0052` forces $V_{F_*(T,a)} \equiv 0$ on an affine subflat of $F_*(T,a)$ containing $\Omega_{T,a}^\circ$, contradicting `S2344`. Full details in `attacks/round31-argon/26-point-anchored-hyperplane-ov3.md`, Section 3.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X1.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X1.md`): Wrong. W2-E's null relation is legal on every reading: a realized deep 3-cell with in-layer hull of dimension $\ge n-2$. Clauses 2, 3 and the first sentence of 1 fail. Only the support bullets stand. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: not cited in route 26 Section 3 or the card; codimension reaches it through S2801.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: Wrong on re-referee; clauses 2, 3 false by an explicit null-relation example; route 26 Thm 3.1 sound, successors S3878, S3879; emptiness of high hulls has no replacement.

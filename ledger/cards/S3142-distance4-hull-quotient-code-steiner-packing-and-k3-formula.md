@@ -3,15 +3,16 @@ id: S3142
 aliases: [S3142]
 kind: theorem
 title: "Distance-4 hull quotient code partial Steiner r-system packing, cross-layer support exclusion, and quadratic k = 3 hull bounds"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0065, S0740, S1640, S2560, S2561, S2703, S2820, S2821, S3140, S3141]
+uses: [S0001, S0065, S0740, S1640, S2560, S2561, S2703, S2820, S2821, S3751, S3752]
 related: [S0351, S0622, S2149, S3144, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 tags: [dicke, layer-hull, distance-4-code, steiner-system, third-layer, cross-layer-exclusion]
+referees: [attacks/round35-repair/referee-R17.md]
 statement_sha: 667f4bc4255fa270
 ---
 
@@ -47,3 +48,6 @@ Proved in `attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md` (§3
 ## History
 
 - 2026-10-22 created in Round 31 Wave 3 by Agent 43.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Minor. Every clause proved. One chain link at $k=3$ is cited to S3140(2), which does not give it; repaired below in three lines. |
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: S3140, S3141 replaced by S3751, S3752; the card then stands (R17 Minor, yes).
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: S3141 is not invoked in route section 3, and the one S3140 citation is replaced by R17's repair, so both leave `uses`.

@@ -3,7 +3,7 @@ id: S3166
 aliases: [S3166]
 kind: theorem
 title: Phantom-collapsed and rank-truncated 2-adic layer slicing beyond combinatorial multiplicity mu0
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S1908, S2107, S2108, S2149]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: []
-superseded_by:
+superseded_by: S3985
 tags: [dicke, pair-exchange, residual-phantom-cluster, effective-phase-rank, 2-adic-slicing, round31]
 statement_sha: 3dffc9294aef8f9a
 ---
@@ -42,6 +42,10 @@ Applies Phantom Cluster Deletion (`S3160`–`S3161`) to the pair-collapsed resid
 
 Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (Section 6, Theorem 6.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R18.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 Wave 3 by Agent 44.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Wrong. (2c): at $e_{\mathcal K}=e_{\mathrm{sh}}+4$, $\tau_1=\tau_2$ is allowed; explicit $n=14$, $k=2$ decomposition has a point of $\Delta_3$ in the cell. Also $s_{\mathbb R}\le6$ contradicts $s_{\mathbb R}
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: (2c) second half is false at $e=e_{\mathrm{sh}}+4$ (R18's $n=14$ example), as is $s_{\mathbb R}\le6$ in (3); successors S3983, S3984, S3985.

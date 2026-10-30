@@ -3,14 +3,15 @@ id: S3000
 slug: ambient-subflat-zero-crosstalk-ov3
 title: Ambient relative-phase subflat zero-crosstalk elimination of high-dimension deep 3-cells closing the low-hull high-flat gap
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [dicke, fixed-k, 3-overlap, zero-crosstalk, ambient-subflat, smith-normal-form, round31]
-uses: [S0001, S0047, S0052, S0100, S0420, S2240, S2260, S2343, S2346, S2401, S2801, S2802]
-related: [S0023, S0045, S0351, S0622, S2803, S2804, S2805]
+uses: [S0001, S0047, S0052, S0100, S0420, S2240, S2260, S2343, S2401, S4060]
+related: [S0023, S0045, S0351, S0622, S2803, S2804, S2805, S2801]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]
 created: 2026-10-22
 date: 2026-10-22
+referees: [attacks/round35-repair/referee-R11.md]
 statement_sha: 1b1c9980022cbdc4
 ---
 
@@ -28,3 +29,11 @@ Then:
 ## Proof Summary
 
 Because $A_{T,(b,a)} \subseteq A_T$, any $x \in A_{T,(b,a)} \setminus (U_{\le T_*} \cup \mathrm{Ov}_4(H_{\mathrm{deep}}))$ has $T \subseteq T_{\mathrm{deep}}(x)$ and $|T_{\mathrm{deep}}(x)| \le 3$, forcing $T_{\mathrm{deep}}(x) = T$ and $x \in \Omega_{T,(b,a)}^\circ$. Supporting $\tilde{h}_{T,a}^{\mathrm{amb}}$ on $A_{T,a}$ instead of $F_*(T,a)$ therefore introduces zero crosstalk outside $U_{\le T_*} \cup \mathrm{Ov}_4(H_{\mathrm{deep}})$, while `S0420` ($s_{\mathbb{R}}(3) = 2$) bounds the coefficients in $\varpi^{-(e_{\mathrm{sh}}+2)} R$ and `S0052` annihilates all pieces with $\dim A_{T,a} > T_*$. See Theorem 2.1 of `attacks/round31-argon/36-leader-pair-absorption-k3-k5.md`.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Minor. Thm 2.1 proves every clause with route's $\Omega_T^\circ=C_T^{\mathrm{deep}}\setminus U_{\le T_*}$, which the card omits. Passes the S0052 pairing; no S3261 defect. `uses: S2802` is not a real depende
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry dropped, edge only per R11; must be done first, since S3876-S3879 rest on S3000.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S2802 entry dropped, R11 says it is no real dependency; S3908, S3912 rest on S3000(2) and would taint.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; $b_{12}$ is S2401 on $C_T^{\mathrm{deep}}\setminus U_{\le T_*}$, the route's $\Omega_T^\circ$ (R11, S3870); on S2801's in-layer set the lock is false (X1, E6).
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: route 36 never names S2346; clause 3 closes the ambient web off the covers in $\mathbb F_2^n$ (R11), which is S4060 at $e=e_{\mathrm{sh}}+2$.

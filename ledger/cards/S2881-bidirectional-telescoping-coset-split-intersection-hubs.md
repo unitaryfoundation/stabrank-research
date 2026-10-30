@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0543, S2242, S2342, S2360, S2363, S2525]
+uses: [S0001, S0543, S2242, S2342, S2360, S2525]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346, S2880]
@@ -39,3 +39,4 @@ Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Sectio
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: the zero-loss clause is the multiplication by $\mathbf 1_{A_*}$ in its own proof of (1).

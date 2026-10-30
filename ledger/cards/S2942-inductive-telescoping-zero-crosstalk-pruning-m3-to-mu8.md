@@ -4,18 +4,19 @@ aliases: [S2942]
 slug: inductive-telescoping-zero-crosstalk-pruning-m3-to-mu8
 kind: theorem
 title: Inductive telescoping zero-crosstalk high-cell elimination from m=3 to mu0=8 without flat blowup
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0065, S0420, S0425, S2161, S2162, S2221, S2240, S2260, S2343, S2345, S2462, S2802, S2902, S2904, S2905, S2906, S2940, S2941]
+uses: [S0001, S0047, S0052, S0065, S0420, S0425, S2161, S2162, S2221, S2240, S2260, S2343, S2345, S2462, S2902, S2904, S2905, S2906, S2940, S2941]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S1908, S2107, S2108, S2149, S2624]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [zero-crosstalk, inductive-telescoping, general-mu0, mu8, high-cell-elimination, layer-slicing, round31, wave3]
+superseded_by: S3840
 statement_sha: c132e8477ab825aa
 ---
 
@@ -51,3 +52,6 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Overclaimed. Proved for $\mu_0\le6$. For $\mu_0\in\{7,8\}$, $f$ at depth $e_{\mathrm{sh}}+6$ exists only in the S2902/S2904/S2905 regime; cited ceilings give 8 at $m=7$, 10 at $m=8$. "Unconditional" unproved. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Overclaimed; ceiling becomes a parameter $\bar e$ with hypothesis (R), so $\mu_0\le6$ is S2942 verbatim and $\mu_0\in\{7,8\}$ hold with ceilings 8, 10; the unconditional 6 is gone.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.

@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S0420, S0425, S0623, S2102, S2240, S2243, S2244, S2260, S2420]
+uses: [S0052, S0420, S0425, S0623, S2102, S2240, S2243, S2260, S2420]
 assumes: []
 concludes: []
-related: [S2104, S2106, S2146, S2148, S2149, S2150, S2263]
+related: [S2104, S2106, S2146, S2148, S2149, S2150, S2263, S4063]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#thm-51, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/07-repair-s2144-outside-layer-carry.md` (Sectio
 ## History
 
 - 2026-10-22 created in round 31 by Agent 07.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: S2244 is the template only; $a_N$ here is layer-size. Clause 3 is the correct Hilbert reduction at general $\mu_0$; it does not repair S2150 as sealed.

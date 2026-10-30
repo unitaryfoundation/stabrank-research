@@ -3,7 +3,7 @@ id: S3004
 slug: additive-hub-absorption-leader-pairs
 title: Outer-branch-free additive hub coverage over core-regular leader-pair flats and quadratic pair collapse
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke, fixed-k, leader-pair, hub-absorption, additive-coverage, round31]
 uses: [S0001, S0047, S0052, S0100, S2240, S2345, S2803, S2883, S2889, S3000, S3002]
@@ -11,6 +11,7 @@ related: [S0023, S0045, S0351, S0622, S2805]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3875
 statement_sha: 4dd68aa5f1992db1
 ---
 
@@ -25,3 +26,12 @@ Let $\mathbf{1}_{\Lambda_k} = \sum_{l=1}^M c_l \tau_l \mathbf{1}_{A_l}$ on $\mat
 ## Proof Summary
 
 By `S3002(3)`, every surviving ambient-low 3-cell on $F_q$ has $\dim(A_{l_3} \cap F_q) \le T_* + 2 \le T_*^{\mathrm{sub}}$, hence lies in $U_{\le T_*^{\mathrm{sub}}}(F_q)$. Since $F_{\mathrm{full}}^{\mathrm{deep}}(F_q) = \{l_{1,q}, l_{2,q}\}$, $F_q \cap \mathrm{Ov}_4(H_{\mathrm{deep}}) \subseteq U_{\le T_*^{\mathrm{sub}}}(F_q)$ implies $\mathrm{Ov}_2(F_{\mathrm{prop}}^{\mathrm{deep}}(F_q)) \setminus U_{\le T_*^{\mathrm{sub}}}(F_q) = \emptyset$, so `S2883(2)` and `S2889(1)` absorb $\{l_{1,q}, l_{2,q}\}$ and annihilate all 1-cells of $F_{\mathrm{prop}}^{\mathrm{deep}}(F_q)$ on $F_q$. See Theorem 6.1 of `attacks/round31-argon/36-leader-pair-absorption-k3-k5.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R12.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Wrong. Clause 1 correct. Clause 2 false under S2883(2) core-regularity: phantom hub with $U(F)=\emptyset$, $F\cap\Lambda_k\ne\emptyset$. The parenthetical sufficient condition is false too (3-term null relat
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: Wrong; clause 1 is S3002(3); S3875 assumes integrality and the 4-overlap containment, and loses the cutoff $T_*^{\mathrm{sub}}$ and the closure form.

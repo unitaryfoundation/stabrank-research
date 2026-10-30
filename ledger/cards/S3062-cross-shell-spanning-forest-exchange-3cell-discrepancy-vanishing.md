@@ -3,7 +3,7 @@ id: S3062
 slug: cross-shell-spanning-forest-exchange-3cell-discrepancy-vanishing
 title: Cross-Shell Spanning-Forest Collapse via Exchange 3-Cell Discrepancy Vanishing
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, spanning-forest, exchange-3cell, cross-shell-collapse]
 uses: [S0001, S0065, S0420, S0425, S2340, S2341, S2342, S2344, S2345, S2621, S2622, S2863, S2865, S3060, S3061]
@@ -11,6 +11,7 @@ related: [S0023, S2346, S2802]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3901
 statement_sha: 9d629b77b4a023b3
 ---
 
@@ -29,3 +30,8 @@ Fix odd $k \in \{3, 5, 7\}$. In the 2-cell pure-locus adjacency graph $\mathcal{
 ## Proof
 
 See Section 2 (Theorem 2.2) of `attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md`.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Overclaimed. $\mathcal G_2(k)$, $\Delta_e$, path formula absent from S2621, S2622 and route; route Thm 2.2 is 2-adic on $\mathcal G_{2,3}$. Rests on S3060, S3061; two-value collapse ignores point-dependent phases.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; holonomy survives, proved directly in S3901; undirected forest bullet false by E1, rooted form S3902.

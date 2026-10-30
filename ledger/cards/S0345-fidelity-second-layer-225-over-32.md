@@ -3,13 +3,13 @@ id: S0345
 aliases: [S0345]
 kind: theorem
 title: F(D^n_2) = 225/(32 C(n,2)) for n >= 6; F(D^n_k) >= C(n,k)/2^(n-1); r ||a||^2 >= 32 C(n,2)/225
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004]
 related: [S0063, S0032, S0348]
 proofs: [writeup/series/08e_free_weights_norms.tex, attacks/dicke-program/proofs/free_weights_and_filtration.tex, attacks/dicke-program/proofs/layer_fidelity.py]
-referees: []
+referees: [attacks/round35-repair/referee-R01.md]
 superseded_by:
 tags: [Dicke, fidelity]
 statement_sha: a9902171101909d0
@@ -30,3 +30,4 @@ Note 8e, Theorem 4. By exact enumeration of all flats the parity-class value is 
 ## History
 
 - 2026-10-02 card created from Note 8e of the Dicke series.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R01.md`): Minor. All clauses hold. Repairs: edge bound $\mu(d)$ and Note 7 Prop 3 absent from `uses`; proof omits the whole-cube flat at $n=4,5$. |

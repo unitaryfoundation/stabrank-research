@@ -4,17 +4,17 @@ aliases: [S2944]
 slug: general-m-affine-hull-codim2-multiplicity-kraft-law
 kind: theorem
 title: General-m affine-hull codimension-2 puncture law and multiplicity-Kraft identity on parity hulls
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0425, S2420, S2480, S2483, S2484, S2486, S2801, S2940]
+uses: [S0425, S2420, S2480, S2486, S2940, S3800]
 assumes: []
 concludes: []
-related: [S2108, S2149]
+related: [S2108, S2149, S2801]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
-referees: []
+referees: [attacks/round35-repair/referee-R08.md]
 tags: [affine-hull, codimension-2, multiplicity-kraft, general-m, punctures, parity-hull, round31, wave3]
 statement_sha: fd46fe9c78bf38cc
 ---
@@ -45,3 +45,6 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Minor. (1) is only a codimension-$\ge2$ puncture law; route omits the bound $\dim F-T_*$, immediate from $\dim A_{l'}\le T_*$. (2), (3) are exact double counting. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 on $\Omega_T^\circ$, $\Omega_{T,a}^\circ$ with $G=B_l,D_{l'}$; (2), (3) self-contained; S2483 is not in route 33.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; clause 1 is S3800, already in `uses`; clauses 2, 3 are self-contained double counts.

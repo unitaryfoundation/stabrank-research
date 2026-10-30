@@ -3,18 +3,19 @@ id: S3023
 aliases: [S3023]
 kind: theorem
 title: Upgraded subflat 2-adic full-support absorption through multiplicity 8 via degree 3(s-1) and relative-fibre characters
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0100, S0183, S0421, S0425, S2161, S2162, S2221, S2240, S2342, S2343, S2363, S2421, S2465, S2620, S2880, S2883, S2900, S2902, S2904]
+uses: [S0001, S0047, S0052, S0100, S0183, S0421, S0425, S2161, S2162, S2221, S2240, S2342, S2343, S2421, S2465, S2620, S2880, S2883, S2900, S2902, S2904, S3783]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149, S2346]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: []
 tags: [dicke, subflat-closure, full-support-absorption, multiplicity-8, relative-fibre, ax-mceliece, round31]
+superseded_by: S3881
 statement_sha: d715ba202ae351d6
 ---
 
@@ -42,3 +43,6 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 3.1 
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Gap. Clauses (1), (2a), (2c) hold. (2b): $a_{\max}$ is measured against $L_S(V)$, whose rays may be proper subflats, so "rays of dimension $d$ and depth $\le e_{\mathrm{sh}}+a_{\mathrm{full}}(F)$" fails; e
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: (2a), (2c) use the closure on $F$; W2-F supersedes the card by S3880-S3882, which use no S2465.
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: Gap; clauses (1), (2a), (2c) become S3880, S3881, S3882, with $k\ge3$ in the unsplit branch and (2c); (2b) has no successor, stays unproved, not refuted.

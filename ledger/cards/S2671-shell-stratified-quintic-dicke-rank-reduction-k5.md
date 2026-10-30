@@ -3,7 +3,7 @@ id: S2671
 aliases: [S2671]
 kind: theorem
 title: "Shell-stratified quintic Dicke stabilizer rank reduction at k = 5 via top-shell valuation induction"
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-22
 created: 2026-10-22
@@ -11,10 +11,10 @@ round: attacks/round31-argon
 uses: [S0001, S0041, S0047, S0052, S2140, S2343, S2345, S2660, S2661, S2662, S2663, S2664, S2665, S2668, S2669]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0622, S2149, S2346, S2670]
+related: [S0023, S0045, S0622, S2149, S2346, S2670, S4065]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4065
 tags: [dicke-k5, quintic-lower-bound, shell-stratified-slicing, valuation-induction, round31]
 statement_sha: 0b520ea97621af4e
 ---
@@ -37,3 +37,4 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 10
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: sealed $D_5$ of degree 2 in $T$ is no capacity. Real loss: display and rate $n^5/\log^2n$ unproved, truth unknown. S4065 gives $(n/\log n)^5$.

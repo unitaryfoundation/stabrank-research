@@ -3,7 +3,7 @@ id: S2360
 slug: telescoping-pauli-block-elimination-and-greedy-majorization
 title: Telescoping Pauli Block Elimination and Greedy Flag Majorization
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags:
   - stabilizer-extent
@@ -34,6 +34,7 @@ updated: 2026-04-19
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md]
 round: attacks/round31-argon
 date: 2026-10-22
+referees: [attacks/round35-repair/referee-R01.md]
 statement_sha: fa91c0bd9f6a23ef
 ---
 
@@ -85,3 +86,7 @@ with the convention $\prod_{i=1}^0 P_{g_i} = I$. Then:
 
 - Part (3) explains why telescoping Pauli block elimination avoids the exponential $2^m - 1$ branch blowup of uniform Pauli averaging while paying at most a universal constant factor $C_m^2 < 3 + 2\sqrt{2} \approx 5.8284$ in the squared extent recurrence (and $C_1^2 = 1$, $C_2^2 = \frac{3+2\sqrt{2}}{3} \approx 1.9428$ for small codimensions).
 - Part (1) establishes the exact bridge between Sinha--Lovitz code projection and the disjoint affine coset tree of `S0543`: when $H_{\mathcal{C}} \le \mathcal{Z}_n$, the telescoping projectors $\Pi_j(\mathbf{g})$ are $0/1$ flat indicators with zero $2$-adic denominator growth.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R01.md`): Minor. Route proof correct. Code extent bound is S2300(1), not the mis-cited S0303; card's inline Part 3 has two cancelling sign slips; S0543 attribution stale. |

@@ -3,7 +3,7 @@ id: S2604
 aliases: [S2604]
 kind: lemma
 title: Column-class graph decomposition of A cap Lambda_2 and exact universal weight-2 intersection cap
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0338, S0351, S1125, S2149, S2240, S2605, S2606]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-4, scripts/round31_argon_audit.py]
-referees: []
+referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
 tags: [dicke, layer-2, affine-flat, column-multiplicity, graph-decomposition, protrusion]
 statement_sha: 9132895697029f3f
@@ -36,3 +36,4 @@ Proved in `attacks/round31-argon/16-computational-audit-dicke-sl.md` (Section 4.
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 16 (Route 16).
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Minor. All clauses proved. Route's extremal class needs $r\ge1$; $r=0$ gives $\binom{d}{2}$. Task 4 checks graph and "Moreover", not the $\binom{d+1}{2}$ cap; no log or table. |

@@ -3,14 +3,15 @@ id: S3064
 slug: symplectic-tree-code-merging-and-lagrangian-subflat-decomposition
 title: Symplectic Tree-Code Merging and Isotropic Lagrangian Subflat Decomposition
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, symplectic-isotropy, tree-code-merging, lagrangian-subflat]
-uses: [S0001, S0065, S0420, S2140, S2161, S2260, S2300, S2303, S2400, S2401, S2402, S2403, S2860, S2861, S2863, S2865, S3060, S3063]
+uses: [S0001, S0065, S0420, S2140, S2161, S2260, S2300, S2303, S2400, S2401, S2402, S2403, S2860, S2861, S2863, S2865, S3060]
 related: [S0023, S2803]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3904
 statement_sha: 5b8e48ae9362378c
 ---
 
@@ -29,3 +30,12 @@ Fix odd $k \in \{3, 5, 7\}$. Let $\mathcal{F}_{\mathrm{top}}$ be a cluster of ac
 ## Proof
 
 See Section 4 (Theorem 4.1) of `attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R14.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Wrong. Route Thm 4.1 is about code dimension and common isotropic subspaces; clause 1 ($\Delta q_{ab}\equiv0$, universal form) fails on X3, clause 2 on X2; neither is in the route. |
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Wrong; middle display false by E3, final tree bound true with a new proof (S3904), route 4.1(2) is S3905; S3063 entry dropped.

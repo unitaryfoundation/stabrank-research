@@ -3,7 +3,7 @@ id: S2960
 aliases: [S2960]
 kind: theorem
 title: "Zero-support kernel refinement law, non-refining flat disjointness, and monotone column-class growth"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S2149, S2762, S2763, S2961, S2962, S2963, S2964, S2965]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
-referees: []
+referees: [attacks/round35-repair/referee-R10.md]
 tags: [dicke, affine-flats, zero-support-kernel, column-classes, refinement-law, codimension]
 statement_sha: 7ab060fe7c004629
 ---
@@ -46,3 +46,4 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 ## History
 
 - 2026-10-22: Created and proved in Round 31 Wave 3 by Agent 34.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Minor. Rank formula, sandwich and disjointness all check. Inclusion $\mathrm{Ref}_H(A_T,x_0)\subseteq\mathrm{Ref}_H(A_T)$ is unargued but follows from clause 2's class count. |

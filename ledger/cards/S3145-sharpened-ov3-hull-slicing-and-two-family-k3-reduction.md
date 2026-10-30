@@ -3,15 +3,16 @@ id: S3145
 aliases: [S3145]
 kind: theorem
 title: "Sharpened hull-compressed Ov_3(H_deep) slicing at k in {3, 5, 7} and universal two-family reduction of S2708 at k = 3"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S2343, S2345, S2346, S2401, S2700, S2704, S2705, S2708, S2801, S2802, S2820, S2821, S2826, S3140, S3141, S3142, S3143, S3144]
+uses: [S0001, S0047, S0052, S2343, S2345, S2346, S2401, S2700, S2704, S2705, S2708, S2801, S2802, S2820, S2821, S2826, S3142, S3143, S3144, S3751, S3752]
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 tags: [dicke, third-layer, fifth-layer, seventh-layer, component-collapse, ov3, layer-hull]
+superseded_by: S3963
 statement_sha: 9e5e0072b4a6827f
 ---
 
@@ -36,6 +37,11 @@ Synthesizes `S2346`, `S2802`, `S2826`, `S2705`, and `S2708` with the hull degree
 
 Proved in `attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md` (§5, Theorem 5.2).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R17.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in Round 31 Wave 3 by Agent 43.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Wrong. (2): second term of the min needs $r_1=0$. Two points differing by a swap give $2\le2/3$; one point gives $1\le0$. "Consequently" inherits this. (1) holds for $r_1^*<k$. |
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: same replacement as S3142 where the card uses only those clauses; it is Wrong on its own account.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: the minimum fails for $r_1 > 0$; true parts are S3959, S3963; slicing and "Consequently" have a real gap (off-layer points), no user, no successor.

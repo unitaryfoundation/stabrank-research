@@ -3,7 +3,7 @@ id: S2344
 slug: deep-cell-valuation-parity-law-and-odd-cell-emptiness
 title: Deep cell valuation parity law and emptiness of odd-multiplicity cells on the deepest shell
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [padic-valuation, parity-law, odd-multiplicity, 3-cell-obstruction, deepest-shell]
@@ -14,6 +14,8 @@ updated: 2026-04-13
 proofs: [attacks/round31-argon/03-dicke-code-merging-multiplicity.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 date: 2026-10-22
+superseded_by: S2401
+related: [S2400]
 statement_sha: 7aa0efa4c21e5deb
 ---
 
@@ -70,3 +72,12 @@ Thus $1 + \tau_{l_2}(x)/\tau_{l_1}(x) \in \varpi^{\min(3, e_{l_1} - e_{l_3})} R$
 ## Obstructions / Notes
 
 - This parity law reveals a structural hierarchy across valuation shells: the deepest shell $H_{\max}$ cannot terminate in 3-cells by itself; any 3-cell involving two pieces from $H_{\max}$ requires a third piece from a strictly shallower shell $e_{l_3} < e_{\max}$ to absorb their $\varpi$-adic residual, and when $e_{\max} - e_{l_3} \ge 2$, the two deepest pieces still satisfy the exact anti-alignment $\tau_{l_2}(x) = -\tau_{l_1}(x)$ even inside the 3-cell.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X4.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X4.md`): Wrong. Clause 3, second bullet is false: gap 1 gives $\pm i$, gap 2 gives $+1$. Explicit decompositions below. Clauses 1, 2, and 3 up to the $\delta\ge3$ bullet stand. |
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: the second bullet of clause 3 is false (X4). True clauses are S2400(1),(2) and S2401(1),(2); all live users re-pointed.

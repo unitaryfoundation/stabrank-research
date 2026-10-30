@@ -4,18 +4,19 @@ aliases: [S2954]
 slug: master-fixed-k5-zero-crosstalk-slicing-and-superquadratic-reduction
 kind: theorem
 title: Master fixed k=5 layer slicing inequality with zero-cost high 3-cell and 4-cell elimination
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0623, S2140, S2343, S2345, S2346, S2802, S2803, S2805, S2940, S2941, S2943, S2947, S2949, S2952]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0623, S2140, S2343, S2345, S2346, S2803, S2805, S2940, S2941, S2943, S2947, S2949, S2952]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0622, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [dicke-k5, layer-slicing, zero-crosstalk, superquadratic-bound, ov4, ov5, round31, wave3]
+superseded_by: S3850
 statement_sha: 86cec5be223fee84
 ---
 
@@ -40,6 +41,11 @@ Synthesizes the zero-crosstalk 3-cell (`S2802`) and 4-cell (`S2941`) high-hull e
 
 Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Section 7, Theorem 7.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R09.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Wrong. Sealed closed form of $D_5$ is false: $D_5(6)=36$, not $31$. Also a gap: high 3-cell corrections need not vanish on paired $\delta=2$ 4-cells, so the "unpaired" exemption is unproved. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Wrong; clause 1 is S3846 at $k=5$, $\mu_0=4$, $\bar e=4$, $T_*=a_N+17$; successors S3850, S3851; the false identity $D_5(6)=31$ is gone.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.

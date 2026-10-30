@@ -2,7 +2,7 @@
 id: S2704
 aliases: [S2704]
 kind: lemma
-status: proved
+status: refereed
 priority: high
 title: "Three-way intersection swap-graph, lower-shell, and column-class meet law on A_123"
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0001, S1640, S2540, S2560, S2700, S2701, S2702, S2703]
 related: [S0351, S2149, S2567, S2705, S2708]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, three-way-intersection, column-classes, swap-graph, biclique]
+referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: c8b2a3a18927c2c8
 ---
 
@@ -45,3 +46,4 @@ Proved in Lemma 4.1 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`. 
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Minor. Meet laws and dichotomy hold. The first term of the min for $N_3^{\mathrm{odd}}$ is not in the three results the route cites; S2561(2) at $r = 3$ gives it. |

@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S1421, S2520]
+uses: [S0001, S1421, S3814]
 assumes: []
 concludes: []
 related: [S1423, S1425, S1480, S1483, S1700, S2526]
@@ -36,3 +36,4 @@ Strictly sharpens the pointwise feature bound [[S1421]] (which is the singleton 
 ## History
 
 - 2026-10-22 created in round 31 by agent 12.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: needs $\deg q\le2$, unit modulus, $\ell_j$ forms, all hold for $q_0'$; sealed bound stands (note N2).

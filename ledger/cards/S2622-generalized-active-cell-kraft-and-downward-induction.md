@@ -3,7 +3,7 @@ id: S2622
 aliases: [S2622]
 kind: theorem
 title: Generalized active-cell Kraft sum rule, unconditional arbitrary-mu0 downward induction, and phantom cluster cancellation
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
@@ -11,10 +11,10 @@ round: attacks/round31-argon
 uses: [S0001, S0004, S0041, S2240, S2344, S2420, S2421, S2422, S2620, S2621]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S1908, S2107, S2149]
+related: [S0023, S0045, S0351, S0622, S1908, S2107, S2149, S4030, S4031, S3971]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4031
 tags: [dicke, kraft-sum-rule, downward-induction, arbitrary-mu0, phantom-cluster, zero-vanishing, round31]
 statement_sha: 086a0654167e73da
 ---
@@ -45,6 +45,10 @@ Extends the single-flat Kraft covering sum rule (`S2240(3)`, $m=1$) and the down
 
 Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Section 3, Theorem 3.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X4.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X4.md`): Wrong. The closed form for $d_{\mathrm{cut}}(m)$ is false for $2\le m\le\mu_0$: at $\mu_0=m=2$ it is 3 too small. The recursion and clauses 1, 2, 3 are correct. |
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: only the closed form in clause 2 is false (X4). Clause 1 is S4030, clause 2 with the recursion is S4031, clause 3 is S3971.

@@ -2,17 +2,18 @@
 id: S2346
 kind: theorem
 title: "Conditional near-dimension stabilizer rank lower bound for all k >= 3 under S2149 at mu_0 = 2"
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0047, S0052, S0065, S0620, S1620, S1920, S2102, S2140, S2142, S2241, S2242, S2243, S2244, S2342, S2343, S2345]
 assumes: [S2149]
 concludes: [S0622, S0023]
-related: []
+related: [S4062, S4063]
 proofs: [attacks/round31-argon/03-dicke-code-merging-multiplicity.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke-state, stabilizer-rank, conditional-reduction, S2149, near-dimension-bound]
+superseded_by: S4062
 statement_sha: b2b19403a57908a5
 ---
 
@@ -59,3 +60,8 @@ $$
 ## Obstructions / Notes
 
 - **Major improvement over S2244:** In S2244, replacing the deep sum on 2-cells introduced $\binom{|H_{\mathrm{deep}}|}{2} \le r^2/2$ pairwise intersection pieces, which turned the linear inequality in $r$ into a quadratic inequality $\binom{n}{k} \le (r + r^2/2) D_k(T_*) + h_{E_{\mathrm{ov}}}(k)$ (giving only $\sqrt{n^k / (\log n)^{\lfloor k/2 \rfloor}}$ and leaving $A_l \cap A_{l'}$ of uncontrolled dimension). Because S2343 eliminates the $\binom{m}{2}$ blowup completely, the linear dependence on $|L| \le r$ is preserved intact, yielding the full $n^k / (\log n)^{\lfloor k/2 \rfloor}$ lower bound for **every** $k \ge 3$ directly from the $\mu_0 = 2$ case of S2149.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X4.md`): Overclaimed. The proof gives S0041's $D_k$, Hilbert $h$, rate $(n/\log n)^k$. The sealed $D_k$ and the rate $(\log n)^{\lfloor k/2\rfloor}$ are extra. S2149 does not imply the sealed hypothesis. |
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: Overclaimed (X4). Correct form S4062, rate $(n/\log n)^k$. S2149 does not imply its hypothesis, so the reduction lapses; S4063 with S3221 replaces it.

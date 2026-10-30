@@ -3,7 +3,7 @@ id: S2480
 aliases: [S2480]
 kind: lemma
 title: Universal direction subflat-slicing probability law and Kraft subcritical threshold
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2108, S2165, S2220, S2240, S2481, S2483, S2484]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
-referees: []
+referees: [attacks/round35-repair/referee-R03.md]
 superseded_by:
 tags: [cells, punctured-flat, kraft-inequality, subflat-slicing, round31]
 statement_sha: 6c8fda570e5ff61f
@@ -40,3 +40,4 @@ Establishes the exact coset-avoidance probability law for slicing an unpunctured
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Minor. Clauses 1-2 correct. Route gets clause 3 for one variable at a time; sealed text wants one $W$ for both. Repair: $X(W)=\sum_l|W\cap B_l|$ dominates both and has mean $<K$. |

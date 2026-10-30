@@ -3,17 +3,17 @@ id: S3025
 aliases: [S3025]
 kind: theorem
 title: Heavy pair hub (A12 to Ov5) and heavy triple hub (A123 to Ov6) absorption eliminating 3-cells and 4-cells
-status: proved
+status: stated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0183, S0421, S0425, S2240, S2342, S2343, S2363, S2620, S2803, S2805, S2880, S2883, S3020, S3021, S3023, S3024]
+uses: [S0001, S0047, S0052, S0183, S0421, S0425, S2240, S2342, S2343, S2620, S2880, S3020, S3021, S3024, S3881, S3882, S3797, S3880, S4040, S3870]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S2803, S2805]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
-referees: []
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 tags: [dicke, pair-hub, triple-hub, ov3-to-ov5, ov3-to-ov6, leader-pair, round31]
 statement_sha: 895bae56dea189a4
 ---
@@ -40,3 +40,10 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 4.2 
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-29 the round-32 promotion to `refereed` by `attacks/round32-krypton/15-referee-wave3-and-round32-audit.md` was reverted and that file removed from `proofs`: the audit names this card at most in a range or a one-line summary (coordinator review `attacks/round32-krypton/17-referee-coordinator-review.md`, section 2). Status restored to `proved`.
+- 2026-10-29 refereed Correct by the independent check in the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 2): route 37 Theorem 4.1 matches the card; cell count and the part (3) dichotomy verified; substance rests on S3021, S3023, S2880.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X2.md`): Gap. Hub-regular admits S3023(2b) and the $k=2$ thresholds, where no slicing proof exists. $\rho\le8$ blocks the all-character example; no counterexample found. (3) needs a repair at $s_{\mathrm{deep}}=3$,
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: goes through S3021, S3023, S3024; W2-F demotes it for S3023(2b).
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: demoted; hub-regular admits S3023(2b), missing step is slicing at the (2b) threshold; S3885 holds the proved regimes but is not a full successor.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: notation and the bad-locus inclusion and degree only; stays stated for the (2b) and $k=2$ regimes (X2).
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: both only name $\mathcal P_{\mathrm{lead}}$; read as leader pairs of S3870 with $\mathcal T_3\ne\emptyset$; clause 3 uses neither inequality (X2). Stays stated.

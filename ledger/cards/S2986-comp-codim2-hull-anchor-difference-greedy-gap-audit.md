@@ -2,14 +2,15 @@
 id: S2986
 title: Computational verification of codim-2 hull closure, anchor difference degree collapses, greedy dyadic gap, and fixed-k thresholds
 kind: computation
-status: proved
+status: refuted
 priority: high
 tags: [project-b, s0045, s0351, s2149, s2842, s2620, computation, verification, cyclotomic, fixed-k]
-uses: [S2422, S2620, S2621, S2622, S2780, S2801, S2842, S2980, S2981, S2982, S2983, S2984, S2985]
+uses: [S2422, S2620, S2621, S2622, S2780, S2801, S2842, S2980, S2982, S2983, S2984, S2985]
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md, scripts/r31_35_codim2_hull_kraft_check.py]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3860
 statement_sha: 95f72a877248c514
 ---
 
@@ -42,3 +43,13 @@ uv run --with numpy python -u scripts/run_capped.py --gib 4 --floor 6 python -u 
 ```
 
 The script completes in $< 1$ second with peak RSS $0.00\text{ GiB}$ and exit code $0$. Full output and analysis are recorded in Section 7 of `attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R11.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Wrong. Sealed $d_0^*(1,k)=7,11,14$ are false (true: $8,12,16$); the script has no $D=1$. Items 2-4 state ranges, counts and checks the script does not contain. |
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: item 2 reports an S2981 audit the script does not run (floats, $e_1=e_2$ only, other counts); no successor can cover a computation that was not run.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: Wrong (R11); $d_0^*(1,k)=8,12,16$, not $7,11,14$; only item 1 has a successor, items 2-4 describe checks the script does not contain.

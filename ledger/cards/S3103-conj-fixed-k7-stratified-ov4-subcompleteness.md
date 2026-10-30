@@ -3,17 +3,18 @@ id: S3103
 aliases: [S3103]
 kind: conjecture
 title: "Fixed-k = 7 stratified 4-overlap subcompleteness conjecture"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0052, S2343, S2643, S2669, S2802, S3101, S3102]
+uses: [S0001, S0004, S0041, S0052, S2343, S2643, S2669, S3101, S3102]
 assumes: []
 concludes: []
 related: [S0622, S0023, S0623]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
 tags: [conjecture, dicke-layer, k-7, 4-overlap, super-quadratic]
+superseded_by: S3910
 statement_sha: a693c5e2d0f0bcd1
 ---
 
@@ -31,3 +32,9 @@ Formulates the single remaining geometric obstruction at $k = 7$ after all 1-cel
 ## Evidence
 
 Stated in `attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md` (Section 5, Conjecture 5.1).
+
+## History
+
+- 2026-10-29 note (coordinator): the purely combinatorial jump-cell part of this conjecture cannot be closed by counting. [[S3569]] shows that $O(n^2\log n)$ coordinate subcubes of dimension about $3n/4$ form jump 4-cells (all triples of dimension about $n/4$, every core a single point) whose cores exhaust $\Lambda_7$, far below $n^{7/3}$. Any proof must charge the fourth piece arithmetically (valuation shells, the web condition, protrusion and Kraft rules of S2240, or leader-pair absorption S3106), or show such families cannot be deep-hub supports.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry unclear in the text.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: stated, gap source; layer count does not feed closure (S3909); S3910 restates it with $h$ of S0047 on $\mathcal E^{\ge7}$ and implies it.

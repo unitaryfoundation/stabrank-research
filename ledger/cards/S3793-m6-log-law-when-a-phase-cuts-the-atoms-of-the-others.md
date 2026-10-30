@@ -1,0 +1,39 @@
+---
+id: S3793
+aliases: [S3793]
+kind: proposition
+title: Single-flat log law at M=6 when one phase ratio cuts the atoms of the other five phases
+status: proved
+priority: normal
+date: 2026-10-30
+round: attacks/round35-repair
+uses: [S0100, S0540, S0541, S2161]
+assumes: []
+concludes: []
+related: [S2465, S2107, S3792]
+proofs: [attacks/round35-repair/W2-A-note.md#sec-9]
+referees: []
+superseded_by:
+tags: [round35, single-flat, m6, log-law, atoms]
+lean:
+statement_sha: 52cde5edb0a4e180
+---
+
+## Statement
+
+Let $V$ be the span of $6$ independent Clifford phases $\tau_1,\dots,\tau_6$ on a single flat $A$. Suppose there are $j\ne l$ such that $\tau_l/\tau_j$ is not constant on some level set of $x\mapsto(\tau_m(x)/\tau_j(x))_{m\ne j,l}$. Then $a_{\max}(V)\le6$.
+
+## Description
+
+Together with S3792 this confines the open part of S2465 to the families with $\rho_{\max}\le4$ in which every ratio $\tau_l/\tau_j$ is a function of the other four ratios. Noted by R02 under S2465.
+
+Proof: multiply by $\bar\tau_j$, which preserves $R^A$ and stabilizer states on $A$. The five phases other than $\tau_l$ span $V_5$ with $a_{\max}(V_5)\le4$ (S2161). The sixth is not constant on an atom of $V_5$, so its congruence depth is at most 2 (S0541), and S0540 adds it.
+
+## Evidence
+
+- `attacks/round35-repair/W2-A-note.md`, section 9.
+- `attacks/round35-repair/referee-R02.md`, S2465, last note.
+
+## History
+
+- 2026-10-30 created in round 35 by agent W2-A, partial successor of S2465.

@@ -3,17 +3,17 @@ id: S2922
 aliases: [S2922]
 kind: lemma
 title: Universal mod-varpi-cubed shell coefficient collapse and delta-1 3-cell parity-hyperplane confinement
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2342, S2400, S2401, S2602]
+uses: [S0001, S2240, S2342, S2400, S2401]
 assumes: []
 concludes: []
 related: [S2149, S2346, S2404]
 proofs: [attacks/round31-argon/32-computational-wave2-dicke-ov3.md#sec-2]
-referees: []
+referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
 tags: [padic-valuation, shell-collapse, 3-cell, parity-hyperplane, round31-wave2]
 statement_sha: 525db93cf2274dea
@@ -40,3 +40,5 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 2
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 32.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Both clauses proved from S2240(1) and the normalization. Proof never invokes S2602; remove it from `uses`. |
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: S2602 entry dropped; route 32 never cites S2602, the proof is S2240(1) and the normalization (R07).

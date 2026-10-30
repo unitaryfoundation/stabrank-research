@@ -3,17 +3,17 @@ id: S3021
 aliases: [S3021]
 kind: theorem
 title: Zero-penalty phantom-hub slicing at the ambient threshold T* and incremental degree reset on descendant subflats
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0065, S2342, S2343, S2363, S2420, S2620, S2621, S2622, S2624, S2643, S2669, S2880, S2882, S2883, S3020]
+uses: [S0001, S0047, S0052, S0065, S2342, S2343, S2420, S2620, S2621, S2624, S2643, S2669, S2880, S2882, S3020, S3783, S3971, S3797]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
-referees: []
+referees: [attacks/round35-repair/referee-R12.md]
 tags: [dicke, phantom-hub, zero-penalty-slicing, degree-reset, subflat-closure, round31]
 statement_sha: dd46afc31140bc16
 ---
@@ -46,3 +46,7 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 2.1 
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Minor. Clauses correct. For $\dim F\le T_*$ read $L(F)$ as $\mathcal{A}(F)\setminus F_{\mathrm{full}}^H(F)$, or $\lvert L(F)\rvert+\lvert F_{\mathrm{prop}}^H\rvert\le M-s$ fails. Slicing on $F$ needs S0052 f
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: (2) applies S0052 on $F$ to $F\cap\Lambda_k$ at ambient $a_N$, which only the flat form states; keeps R12 verdict Minor.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: the cancellation in clause 1 is S2622(3), held by S3971(3) with $T$ the full-support set and $F$ the flat.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: notation only; route 37 Theorem 2.1 names S2883(2) as motivation and never invokes it, since $g\equiv0$ needs no exchange.

@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S2100, S2483, S2486]
+uses: [S0001, S0100, S2100, S2486]
 assumes: []
 concludes: []
 related: [S2108, S2149, S2240, S2484]
@@ -38,3 +38,4 @@ Applies Sinha–Lovitz code merging and state clustering (`literature/2610.06819
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.

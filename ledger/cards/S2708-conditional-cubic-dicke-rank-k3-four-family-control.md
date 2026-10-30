@@ -2,7 +2,7 @@
 id: S2708
 aliases: [S2708]
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 title: "Conditional cubic Dicke rank lower bound at k = 3 via four-family three-way intersection control"
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0001, S0047, S0052, S2343, S2345, S2346, S2422, S2700, S2704, S2705]
 related: [S0023, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, conditional-reduction, three-way-intersection, cubic-lower-bound]
+superseded_by: S3834
 statement_sha: c6ddf38469d5af23
 ---
 
@@ -34,3 +35,5 @@ Proved in Theorem 5.3 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Gap. S2705(1) needs $E_{\mathrm{hi}}$ to cover off-layer points of $\mathrm{Ov}_3$; the hypothesis covers only $\Lambda_3$ and charges $|A_T \cap \Lambda_3|$. S2422 does not give the claimed off-layer vani
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: Gap (R05); S3834 keeps the cover on $\Lambda_3$ and adds $h_{E_{\mathrm{off}}}(3)$ to the hypothesis, a real loss in strength.

@@ -3,14 +3,15 @@ id: S3063
 slug: elimination-of-high-dimension-isotropic-3cells-and-phantom-dichotomy
 title: Elimination of High-Dimension Isotropic 3-Cells and the Phantom-vs-4-Cell Dichotomy
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, symplectic-isotropy, zero-crosstalk, phantom-3cell]
-uses: [S0001, S0065, S0420, S0425, S2340, S2420, S2421, S2422, S2680, S2802, S2860, S2862, S2863, S2864, S2865, S3060]
+uses: [S0001, S0065, S0420, S0425, S2340, S2420, S2421, S2422, S2680, S2860, S2862, S2863, S2864, S2865, S3060]
 related: [S0023, S2803]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3903
 statement_sha: 3fbeb9a0e5b15559
 ---
 
@@ -32,3 +33,13 @@ Fix odd $k \in \{3, 5, 7\}$ and consider an active top-shell 2-cell $A_{12} = u_
 ## Proof
 
 See Section 3 (Theorem 3.1) of `attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R14.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Wrong. Route Thm 3.1 proves only outside-layer density and flat dichotomy; no optimality in text; X1/X2 give 20 points of non-empty pure locus, with $\tilde c_3\ne0$. If optimality intended: Overclaimed, unk
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 is cited for a Parseval identity the card does not contain.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Wrong; only route Thm 3.1(2) is true (S3903); 3.1(1),(3) false by E2.

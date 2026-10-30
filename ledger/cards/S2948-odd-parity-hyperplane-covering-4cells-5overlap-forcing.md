@@ -4,17 +4,17 @@ aliases: [S2948]
 slug: odd-parity-hyperplane-covering-4cells-5overlap-forcing
 kind: theorem
 title: Odd-parity hyperplane covering on deep 4-cells and 5-overlap density forcing
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S2240, S2342, S2404, S2683, S2804, S2941, S2943]
+uses: [S0052, S2240, S2342, S2404, S2683, S2941, S2943]
 assumes: []
 concludes: []
-related: [S2108, S2149]
+related: [S2108, S2149, S2804]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
-referees: []
+referees: [attacks/round35-repair/referee-R08.md]
 tags: [odd-parity-hyperplane, deep-4-cell, ov5, ov6, density-forcing, round31, wave3]
 statement_sha: 90ab239dc98d0f71
 ---
@@ -46,3 +46,5 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Correct. (1) is S2683(1) plus the ultrametric; (2) rechecked directly: $U$ covers under $\frac18$ of $H_T^{\mathrm{odd}}$, then every remaining point off $\mathrm{Ov}_6$ lies in some $S_{l_5}$. |
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2804 edge dropped; (1) is S2683(1) and S2240(1) off $U$; (2) is R08's direct count, with $|L|$ in the hypothesis, so X1's E4 does not reach it.

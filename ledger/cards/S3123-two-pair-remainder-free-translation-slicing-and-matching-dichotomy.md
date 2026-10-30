@@ -3,7 +3,7 @@ id: S3123
 aliases: [S3123]
 kind: theorem
 title: "Two-pair remainder-free translation reflection slicing and matching-depth layer-drop dichotomy on deep cells"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -16,6 +16,7 @@ related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-41]
 referees: []
 tags: [dicke, disjoint-pair-reflection, matching-number, remainder-free-slicing, deep-cell, round31]
+superseded_by: S3956
 statement_sha: 576363eba21c3ea5
 ---
 
@@ -41,3 +42,5 @@ Proved in `attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md` Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 (branch `argon`) by Agent 42.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Overclaimed. (1), (3) and the covering in (2) correct. Codimension $\ge2$ for $l'\in H\setminus T$ fails for shallow $l'$ on the deep branch (Ex A, codimension 0); S2844 has $H_{\mathrm{deep}}\setminus T$. |
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: index set of (2) corrected to that of S2844, and (1) stated for any subset of the layer; successors S3955, S3956.

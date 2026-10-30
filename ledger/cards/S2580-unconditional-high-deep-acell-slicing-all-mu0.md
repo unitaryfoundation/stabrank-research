@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0004, S0041, S0052, S0420, S0425, S0623, S2100, S2102, S2161, S2162, S2221, S2240, S2243, S2244, S2260]
+uses: [S0004, S0041, S0052, S0420, S0425, S0623, S2100, S2102, S2161, S2162, S2221, S2240, S2243, S2260]
 assumes: []
 concludes: []
-related: [S2104, S2105, S2106, S2149, S2150, S2263]
+related: [S2104, S2105, S2106, S2149, S2150, S2263, S4063]
 proofs: [attacks/round31-argon/15-referee-round30-waves22-31.md#4-general-mu_0-high-deep-slicing-theorem-s2580]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
 superseded_by:
@@ -50,3 +50,4 @@ Why the outside-layer obstruction of `S2144(3)` does not arise: instead of attem
 ## History
 
 - 2026-10-22 created in round 31 by agent 15 to provide the explicit general-$\mu_0$ high-deep slicing bridge for [[S2150]], extending [[S2243]] and [[S2244]] from $\mu_0=2$ to all $\mu_0 \ge 1$.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: S2244 is the template only; $a_N$ here is layer-size. The display stands.

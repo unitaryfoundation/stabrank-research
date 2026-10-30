@@ -3,17 +3,17 @@ id: S2483
 aliases: [S2483]
 kind: theorem
 title: Point-anchored hyperplane-coset puncture elimination and mixed low-high Kraft slicing
-status: proved
+status: deprecated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0100, S2100, S2143, S2480, S2481]
 assumes: []
 concludes: []
-related: [S2108, S2165, S2220, S2240, S2484, S2485, S2486]
+related: [S2108, S2165, S2220, S2240, S2484, S2485, S2486, S3806, S3807]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
 referees: []
-superseded_by:
+superseded_by: S3805
 tags: [cells, punctured-flat, hyperplane-cut, kraft-inequality, S2108, round31]
 statement_sha: 91dda5d2aa140257
 ---
@@ -41,3 +41,5 @@ Combines deterministic hyperplane-coset elimination for low-codimension puncture
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Overclaimed. Slicing conclusion correct. Three side clauses fail with explicit examples: $r_{\mathrm{low}}\le$ distinct $B_l$ (free choices), $c_l(F)\le c_l$ at $c_l(F)=\infty$, $c_l(F)\ge1$ for the alternative an
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: three side clauses false, none used; conclusion true, restated for any ambient flat as S3805, S3806, S3807.

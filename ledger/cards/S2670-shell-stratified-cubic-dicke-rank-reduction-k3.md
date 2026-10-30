@@ -3,7 +3,7 @@ id: S2670
 aliases: [S2670]
 kind: theorem
 title: "Shell-stratified cubic Dicke stabilizer rank reduction at k = 3 via top-shell valuation induction"
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-22
 created: 2026-10-22
@@ -11,10 +11,10 @@ round: attacks/round31-argon
 uses: [S0001, S0041, S0047, S0052, S2140, S2343, S2345, S2660, S2661, S2662, S2663, S2664, S2665, S2668, S2669]
 assumes: []
 concludes: []
-related: [S0023, S0351, S0622, S2149, S2346, S2671]
+related: [S0023, S0351, S0622, S2149, S2346, S2671, S4065]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4065
 tags: [dicke-k3, cubic-lower-bound, shell-stratified-slicing, valuation-induction, round31]
 statement_sha: 3b113d2df4463043
 ---
@@ -37,3 +37,4 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 10
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: $D_3(T)=1+3(T-2)$ is no capacity, as in S2956. Real loss: display and rate $n^3/\log n$ unproved, truth unknown. S4065 gives $(n/\log n)^3$.

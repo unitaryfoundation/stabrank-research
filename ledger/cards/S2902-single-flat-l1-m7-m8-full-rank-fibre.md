@@ -7,7 +7,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S0425, S0500, S0544, S2160, S2162, S2221, S2462, S2900, S2901]
+uses: [S0100, S0425, S0500, S0544, S2160, S2162, S2221, S2462, S2901, S4070, S4071]
 assumes: []
 concludes: []
 related: [S2107]
@@ -28,3 +28,8 @@ Translate $0 \in A$ to a full-rank fibre $F_a$ so that $\rho_0 = \mathrm{rank}(N
 - If $r_L = 0$ ($F_0 = K = A$), then `S2162` ($M = 7$) and `S2221` ($M = 8$) give $\varpi^6 x, \varpi^6 y \in L_{\mathrm{char}}(V) \subseteq L_S(V)$, so $\varpi^6 c = \varpi^6 x + i(\varpi^6 y) \in L_{\mathrm{char}}(V) \subseteq L_S(V)$.
 - If $r_L \ge 1$ and $\epsilon(N_{F_0}^{\mathbb{R}}) \le 6$, then `S2462` gives $\varpi^6 c \in R^M \subseteq L_S(V)$ directly.
 - If $r_L \ge 1$ and $\epsilon(N_{F_0}^{\mathbb{R}}) \ge 8$, then $Q_0 = \Phi_0(K) \subseteq P_z$ for one of the $37$ ($M = 7, k = 4$) or $454$ ($M = 8, k = 4$) maximal dual sets. By `S2901`(2), $v_2(d_{M-1}(N_{F_0}^{\mathbb{R}})) \le 2$ ($\varpi^4$), so $4c = \beta z + r_0$ ($r_0 \in R^M$) along the unique primitive dual vector $z \in \mathbb{Z}^M$. On any non-zero fibre $F_a$ ($0 \ne a \in W$), the partition $[M] = J_0(a) \sqcup J_1(a)$ ($\min(|J_0(a)|, |J_1(a)|) \le \lfloor M/2 \rfloor \le 4$) splits $\Sigma_z(x_a + y) = \Sigma_{z, 0}(a, y) + i \Sigma_{z, 1}(a, y)$ into decoupled real and imaginary integer sums, while on $F_0 = K$ the atoms of $\Phi_0$ are affine subflats (`S2901`(1)) and the smaller side of $(J_0(a), J_1(a))$ has real Smith ceiling $s_{\mathbb{R}}(\le 4) \le 4$ (`S0425`), forcing $\varpi^6 c \in L_S(V)$. $\blacksquare$
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: S2900(1) to S4070, (4) to S4071; clause (3) is not invoked, Case A has $K=A$.
+- 2026-10-30 round 35 flag, not independently checked: attacks/round35-repair/referee-X3.md and attacks/round35-repair/W3-E-report.md say Case C at $M=8$ needs its own referee.

@@ -3,7 +3,7 @@ id: S3164
 aliases: [S3164]
 kind: theorem
 title: Unit-modulus indicator immunity to phantom subflats and phantom-immune downward induction
-status: proved
+status: deprecated
 priority: high
 date: 2026-10-22
 created: 2026-10-22
@@ -11,10 +11,10 @@ round: attacks/round31-argon
 uses: [S0001, S0004, S0041, S2420, S2620, S2621, S2622, S3160, S3161, S3163]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149]
+related: [S0023, S0045, S0351, S0622, S2149, S3980, S3981]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: []
-superseded_by:
+superseded_by: S3982
 tags: [dicke, unit-modulus-indicator, phantom-immunity, downward-induction, reed-muller, round31]
 statement_sha: f48159e92108c71f
 ---
@@ -45,3 +45,5 @@ Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (
 ## History
 
 - 2026-10-22 created in round 31 Wave 3 by Agent 44.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Overclaimed. (1), (2), support bound in (3) proved. Final $\dim A_T$ bound drops the route's hypothesis $2^{T_*-2}>D_k(d_{\mathrm{cut}}(1)+1)$, without which $D_k(d)$ is not absorbed. |
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: clauses (1), (2) and the two-sided bound in (3) are true; the final dimension bound drops a hypothesis of route Theorem 5.1(3), restored in S3982(2).

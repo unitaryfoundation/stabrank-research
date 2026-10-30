@@ -3,17 +3,18 @@ id: S3106
 aliases: [S3106]
 kind: theorem
 title: "Leader-pair absorption at k = 7 boosts conditional Dicke stabilizer rank to n^(7/2)"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S2241, S2343, S2346, S2401, S2800, S2802, S2803, S2805, S3100, S3101]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S2241, S2343, S2346, S2401, S2800, S2803, S2805, S3100, S3101]
 assumes: []
 concludes: []
 related: [S0622, S0023, S3103, S3104]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
 tags: [dicke-layer, k-7, leader-pair-absorption, super-cubic]
+superseded_by: S3912
 statement_sha: e437f98f0d80a0cd
 ---
 
@@ -36,3 +37,9 @@ Specializes `S2803` and `S2805(2)` to $k = 7$ with the redundant tower cutoff hy
 ## Evidence
 
 Proved in `attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md` (Section 7, Theorem 7.1).
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Overclaimed. $H_{\mathrm{deep}}$ undefined. Route's $H_{\ge3}$ at $a_N+17$ leaves defects with shallow third pieces uncovered; S2803/S2805 give only $H_{\mathrm{deep}}=\{v_\varpi\le-1\}$, where Part 1 holds. Part 
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; with $H_{\mathrm{deep}}=H_{\ge3}$ defined and the S3000 web, Part 1 holds at $T\ge31$; Part 2 is arithmetic.

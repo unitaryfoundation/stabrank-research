@@ -3,7 +3,7 @@ id: S3187
 aliases: [S3187]
 kind: theorem
 title: Master fixed-k super-quadratic Dicke reduction via free-cone and three-regime slicing
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-8]
 referees: []
 tags: [dicke, round31, subcube-self-reduction, three-regime-slicing, super-quadratic, conditional-transfer]
+superseded_by: S4047
 statement_sha: dc987fa3a9ff1af3
 ---
 
@@ -51,3 +52,9 @@ Fix $k \in \{3, 5, 7\}$, an arbitrary depth integer $R \ge 1$, and a constant $\
 ## Proof Sketch
 
 Full proof in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md` (`#sec-8`, Theorem 8.1). Run `S3184` with $t = 1$ and $\alpha = (3\delta_0 / M)^{1/k}$. At termination step $r \le R$, every $l \in F_{\mathrm{prop}}^{H_r}(\mathcal{Q}_r)$ has $s_0^{\mathcal{Q}_r}(W_l) < \alpha n_r$. Since $\binom{s_0}{k} \le (s_0 / n_r)^k \binom{n_r}{k} < \alpha^k \binom{n_r}{k}$ for $s_0 < \alpha n_r$, `S3182`(3) gives $|\mathrm{Ov}_3^{\mathrm{cone}}| \le \frac{M}{3} \alpha^k \binom{n_r}{k} = \delta_0 \binom{n_r}{k}$. Combining this with the Regime II + III bound $(1 - 2\delta_0)\binom{n_r}{k}$ via the exact partition $\mathrm{Ov}_3 = \mathrm{Ov}_3^{\mathrm{cone}} \sqcup \mathrm{Ov}_3^{(1)} \sqcup \mathrm{Ov}_3^{(\ge 2)}$ (`S3182`(1)) shows $|\mathrm{Ov}_3(F_{\mathrm{prop}}^{H_r}(\mathcal{Q}_r))| \le (1 - \delta_0)\binom{n_r}{k}$, leaving $\ge \delta_0 \binom{n_r}{k}$ weight-$k$ vertices of $\mathcal{Q}_r$ uncovered by $\ge 3$ proper subflats. Since $F_{\mathrm{full}}(\mathcal{Q}_r)$ is a zero-sum phantom cluster on those vertices after degree-$\le 2$ hub elimination (`S2622`), the residual weight-$k$ vertices cannot all be supported, forcing $M > 3\delta_0 (n / \Theta(\log n))^{k / (R+1)}$.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Overclaimed. Route Thm 8.1 assumes core-regularity and bounds the outside-layer shadow; the card drops both and adds termination at $r \le R$, which nothing proves. S3115 is not a card. |
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: carded route Thm 8.1(1),(2) with core-regularity and shadow term; "Terminates at $r \le R$" dropped as unproved; successors S4006, S4007.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: successor changes from S4007, refuted, to S4047.

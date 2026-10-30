@@ -3,14 +3,15 @@ id: S3060
 slug: universal-3cell-coefficient-locking-and-single-sign-confinement
 title: Universal 3-Cell Coefficient Locking and Defect-1 Single-Sign Confinement
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, symplectic-isotropy, 3cell-locking, defect-1-confinement]
-uses: [S0001, S0065, S0420, S0425, S2340, S2341, S2342, S2520, S2522, S2524, S2620, S2861, S2863, S2865]
+uses: [S0001, S0065, S0420, S0425, S2340, S2341, S2342, S2522, S2524, S2620, S2861, S2863, S2865]
 related: [S0023, S2343, S2422, S2802]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3750
 statement_sha: af1c655b1b806d76
 ---
 
@@ -30,3 +31,9 @@ Fix odd $k \in \{3, 5, 7\}$. In any optimal stabilizer decomposition $\ket{D^n_k
 ## Proof
 
 See Section 1 (Theorem 1.1) of `attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md`.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Overclaimed. Route Thm 1.1 is 2-adic locking mod $\varpi^{-e_{\rm sh}}R$; no card clause occurs there. S2861, S2863, S0425, S2340 say nothing attributed. Scalar equation drops a unit; signs are per cell. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: not in route 39 or the card; R13 faults stand separately.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; route Thm 1.1 is the four-branch lock, held by S3750, S3923, S3924, no new card; sealed clause 3 contradicts its preamble.

@@ -3,7 +3,7 @@ id: S3200
 slug: k-independent-point-indicator-grassmannian-slicing-obstruction
 title: k-Independent Point-Indicator Grassmannian Slicing Obstruction on Singleton-Pinned Subflats
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [round-31, wave-3, grassmannian-slicing, point-indicator, singleton-pinned-subflat, layer-cell-hull, k-independent, multi-overlap]
 uses: [S0001, S0004, S0052, S0065, S2240, S2422, S2760, S2761, S2762, S2780, S2781, S2782, S2783, S2801, S2820, S2821, S2824, S2842, S2882]
@@ -12,6 +12,7 @@ proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md
 scripts: [scripts/r31_46_grassmannian_ov4_elimination_verify.py]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S4012
 statement_sha: 66f4395a0a435d86
 ---
 
@@ -81,3 +82,12 @@ Then:
 ## Proof
 
 See Section 1 (Theorem 1.1) of `attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md`. Verified symbolically and exhaustively in `scripts/r31_46_grassmannian_ov4_elimination_verify.py` (Suite 1).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R19.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Wrong. Clause 4 fails at $k=1$, $n=5$, $T$ = full cube, singleton punctures: a hitting $U$ need not have $\dim(U \cap L_l) \ge c_l$, and punctures with $c_l > d_0$ are dropped. Clauses 1-3 need $W \subseteq 
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: clause 4 is false ($d_0=1$ example) and clauses 1-3 need $W$ inside the cell; route Thm 1.1 is sound; successors S4011, S4012, S4013.

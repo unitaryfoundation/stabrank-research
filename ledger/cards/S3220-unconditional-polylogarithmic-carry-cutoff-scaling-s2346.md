@@ -7,7 +7,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0047, S0052, S0065, S0623, S2140, S2342, S2343, S2346, S2820, S2880]
+uses: [S0001, S0004, S0047, S0052, S0065, S0623, S2140, S2342, S2343, S2820, S2880]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
@@ -35,3 +35,7 @@ Let $k \ge 2$ be any fixed integer, let $n \ge k$, and let $\mathbf{1}_{\Lambda_
 ## Proof
 
 For all $1 \le k \le n$, $\binom{n}{k} \le n^k / k! \le n^k$, so $a_N = \lceil \log_2 \binom{n}{k} \rceil \le \lceil k \log_2 n \rceil \le k \lceil \log_2 n \rceil = O_k(\log n)$. Substituting this into $T_* = a_N - 1 + \lceil 5k/2 \rceil$ gives $T_* = \Theta_k(\log n)$ and $D_k(T_*) = \sum_{j=0}^k \binom{T_*}{j} = \Theta_k((\log n)^k)$ unconditionally for fixed $k$. Claim (2) then follows directly from `S2343`(2) and `S2880`(3) at $e_{\mathrm{sh}} = 0$. $\blacksquare$
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: the proof of clause 2 is S2880(3); S2346 is only a name in the preamble. Clause 2 is the true form at $e_{\mathrm{sh}}=0$.

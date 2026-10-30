@@ -2,15 +2,16 @@
 id: S3088
 title: "Exact Four-Atom Partition of the Shifted-Cutoff Defect Locus on Leader Pairs"
 kind: proposition
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, four-atom-partition, leader-pair, defect-locus]
-uses: [S0001, S0041, S0164, S2342, S2343, S2401, S2402, S2681, S2682, S2683, S3080, S3081, S3082]
+uses: [S0001, S0041, S0164, S2342, S2343, S2401, S2402, S2681, S2682, S2683, S3082, S3921, S3922, S3750, S3923]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove the exact four-atom partition of A_12 cap E_{e_cut+2} into weight-pure atoms, pure 2-cell collapsed atoms, 3-cell branch atoms, and >=4-overlap cells."}
+superseded_by: S3927
 statement_sha: 2ad4e7db82fa98f7
 ---
 
@@ -32,3 +33,12 @@ Combine the Four-Branch Decomposition (`S2401`, `S2402`) with Theorems `S3081` a
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Proposition S3088).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R15.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Wrong. Clause 1: $v_\varpi(c_{l_1}+c_{l_2})=-(e_1-2)$, and 3-cells on $Q_{12}(+1)$ have $\delta=2$ (S2403, route 9.1(2)); explicit example below. Atoms are quadrics, not flats. |
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong; $\zeta=+1$ has gap 2 and atoms are not flats; S3927 extends the pointwise classification to boundary shells, rest of route 9.1 already carded.

@@ -3,18 +3,19 @@ id: S2887
 aliases: [S2887]
 kind: theorem
 title: Global telescoping hub-elimination tree and additive layer slicing law bypassing outside-layer closure loss
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0065, S0543, S2360, S2363, S2880, S2881, S2883]
+uses: [S0001, S0065, S0543, S2360, S2880, S2881, S2883]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346, S2525, S2888, S2889]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S2525, S2888, S2889, S4043]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-5, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, telescoping-tree, hub-elimination, additive-slicing, outside-layer-bypass, round31]
+superseded_by: S3887
 statement_sha: 4bb83de9c901f182
 ---
 
@@ -35,6 +36,11 @@ Resolves the outside-layer hub excision bottleneck on $\mathbb{F}_2^n$: instead 
 
 Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Section 5.1 (Theorem 5.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X2.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X2.md`): Wrong. (2) false: one-node tree at $n=12$, or a real split at $n=14$ giving $91\le0$. Last sentence of (1) also false for a non-adapted equation basis. First sentence of (1) stands. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: clause (2) inherits S2883(2) at leaves, clause (1) stands; replacements S3798, S3887; proof goes through S2881, S2883, S0065 only.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: first display of (2) false; S3887 is the display under a leaf hypothesis, S4043 the bound on $M$. First sentence of (1) is S2881(2), (3).

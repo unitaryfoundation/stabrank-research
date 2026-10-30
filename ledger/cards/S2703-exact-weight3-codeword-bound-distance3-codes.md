@@ -2,7 +2,7 @@
 id: S2703
 aliases: [S2703]
 kind: lemma
-status: proved
+status: refereed
 priority: high
 title: "Exact weight-3 codeword bound for distance-3 linear codes and affine cosets"
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0001, S0065, S0740, S1640, S2560, S2561, S2702]
 related: [S0351, S2562, S2700, S2704]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, distance-3-code, quotient-code, steiner-triples]
+referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: 8e59ab141164511f
 ---
 
@@ -41,3 +42,4 @@ Proved in Lemma 3.2 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`. 
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Minor. Clause 1 and the coset bounds are proved. The route never proves the closing "for any affine flat" sentence; S2560(1) gives it in two lines. |

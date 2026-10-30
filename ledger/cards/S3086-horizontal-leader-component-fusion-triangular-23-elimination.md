@@ -2,15 +2,16 @@
 id: S3086
 title: "Horizontal Leader-Component Fusion and General Triangular 2-3 Hypergraph Elimination"
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [dicke-state, stabilizer-rank, component-collapse, leader-component-fusion, triangular-hypergraph]
-uses: [S0001, S0041, S0164, S2401, S2402, S2643, S2681, S2682, S2683, S3081, S3085]
+uses: [S0001, S0041, S0164, S2401, S2402, S2643, S2681, S2682, S2683, S3085, S2342, S3750, S3926]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove horizontal leader-component fusion and general triangular 2-3 hypergraph pivot elimination with unit pivots."}
+referees: [attacks/round35-repair/referee-R15.md]
 statement_sha: 624715d9c0525a0b
 ---
 
@@ -33,3 +34,9 @@ Because $\zeta_b, \eta_b \in \mu_4 \subset R^\times$ are Gaussian units on all f
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3086).
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Minor. Both clauses are unit-coefficient algebra, checked directly. Route 7.1(2) is narrower than sealed clause 2; repair: set extra fresh pieces to $c'=0$ and read $e_{\mathrm{sh}}=e_{\mathrm{cut}}$. |
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: S3081 replaced by S3750, S2342 (R15), so the card escapes the taint of S3081.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: re-pointed (R15 Minor, yes), S3085 stays; shifts use $c'=c+d$, opposite to S3920, admissible wherever $d$ is constant on 2-cell edges.

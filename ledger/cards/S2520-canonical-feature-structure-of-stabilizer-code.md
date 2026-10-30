@@ -3,17 +3,17 @@ id: S2520
 aliases: [S2520]
 kind: lemma
 title: canonical feature structure of a stabilizer code - shared quadratic form and master flat
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S1421]
 assumes: []
 concludes: []
-related: [S1425, S1481, S1483, S1700, S2521]
+related: [S1425, S1481, S1483, S1700, S2521, S3813]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
 referees: []
-superseded_by:
+superseded_by: S3814
 tags: [approximate-degree, stabilizer-codes, quadratic-forms, feature-clustering, Sinha-Lovitz, round31]
 lean:
 statement_sha: 0d4664b338c7ace3
@@ -36,6 +36,10 @@ Inside any stabilizer code $\mathcal C$ of dimension $d=2^\ell$, the orthonormal
 
 `attacks/round31-argon/12-approx-degree-feature-clustering.md` Section 2, Lemma 2.1.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R04.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 12.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Wrong. Clause 1 holds. Clause 2 fails for fixed $\tau_0$: $C$ the $+1$ space of $-YY$, $q_0=\ell_0=0$; $|01\rangle-|10\rangle$ takes three values, one affine form gives two. Route's span step is false. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: fixed $\tau_0$ with $\ell$ forms false; true after re-extending $q_0$ off $A_0$, S3814, proof in note N2; clause 1 is S3813.

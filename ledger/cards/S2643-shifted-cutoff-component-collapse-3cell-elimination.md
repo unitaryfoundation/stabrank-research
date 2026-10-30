@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0065, S2140, S2142, S2240, S2241, S2242, S2342, S2343, S2344, S2345, S2400, S2401, S2402, S2640, S2641, S2642]
+uses: [S0001, S0047, S0052, S0065, S2140, S2142, S2240, S2241, S2242, S2342, S2343, S2400, S2401, S2402, S2640, S2642, S4060]
 assumes: []
 concludes: []
 related: [S2346, S2403, S2405, S2644, S2645]
@@ -45,3 +45,6 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 18.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: the proof invokes S2342, S2343, S2402(3), S0052 only.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 18 never names S2344; parity is S2400, already in uses.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 3 closes the exchanged web off $U\cup E_{\mathrm{ov}}$, which is S4060 at $e=e_{\mathrm{cut}}+2$. Read $a_{N_{\mathrm{eff}}}$ as $a_N$; the index has no definition.

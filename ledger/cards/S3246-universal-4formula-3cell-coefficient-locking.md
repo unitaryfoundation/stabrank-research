@@ -3,7 +3,7 @@ id: S3246
 aliases: [S3246]
 kind: lemma
 title: "Universal 4-formula 3-cell coefficient locking modulo varpi^-(e_3-2) and zero-sum phantom cluster deletion"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0351, S0622, S2149, S3247]
 proofs: [attacks/round31-argon/48-computational-wave3-chained-pipeline.md]
 referees: []
 tags: [deep-3-cell, coefficient-locking, valuation-gap, phantom-cluster, downward-induction, round31, wave3]
+superseded_by: S4029
 statement_sha: 9817ec3bf595fb1e
 ---
 
@@ -43,6 +44,10 @@ Combines [[S2401]] and [[S2641]] to show that across all valuation gaps $\delta 
 
 Proved in `attacks/round31-argon/48-computational-wave3-chained-pipeline.md`, Section 4.1 (Lemma 4.1), and verified numerically in [[S3247]].
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R20.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by agent 48.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Wrong. Clause 2 drops `S2622(2)` superset hypothesis; explicit counterexample with $g_{T'}^H=x_2$. Clause 1 holds only conditionally; alignment not from `S2641`; `S2641(2)` itself fails. |
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: the four-set omits two values, the alignment hypothesis is unsupplied, and clause 2 dropped the superset hypothesis; clause 2 is S2622(2)-(3).

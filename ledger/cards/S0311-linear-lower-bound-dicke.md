@@ -3,13 +3,13 @@ id: S0311
 aliases: [S0311]
 kind: theorem
 title: chi(D^n_k) >= ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0030, S0317]
 related: [S0317, S0062, S0349]
 proofs: [writeup/series/03_linear_lower_bound.tex]
-referees: []
+referees: [attacks/round35-repair/referee-R01.md]
 superseded_by:
 tags: [Dicke, lower-bound, W-state]
 lean: partial: Dicke.W.Lower.dicke_linear_lower, Dicke.W.Lower.w_weighted_lower (the unweighted bound chi(D^n_k) >= ceil((n - k + 1)/2) for every n >= k >= 1, and the weighted bound at k = 1; the weighted bound for k >= 2 is not formalized)
@@ -34,3 +34,4 @@ Lean (2026-10-05): `Dicke.W.Lower.dicke_linear_lower` proves `(n - k + 2) / 2 <=
 
 - 2026-10-02 card created from Note 3 of the Dicke series.
 - 2026-10-05 `lean:` field added (partial).
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R01.md`): Correct. Restriction to a weighted W state with S0030 and S0317 ($k=1$) proves both clauses for all $n\ge k\ge1$. |

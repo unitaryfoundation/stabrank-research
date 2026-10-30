@@ -3,17 +3,17 @@ id: S3242
 aliases: [S3242]
 kind: proposition
 title: "Partial Steiner triple system property of reduced weight-3 layer hulls and linear-smax layer bound"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0065, S1640, S2140, S2560, S2561, S2562, S2605, S2722, S2723, S2820, S2821]
+uses: [S0001, S0065, S1640, S2140, S2560, S2561, S2562, S2605, S2722, S2820, S2821]
 assumes: []
 concludes: []
 related: [S0351, S0622, S2149, S2822, S3243]
 proofs: [attacks/round31-argon/48-computational-wave3-chained-pipeline.md]
-referees: []
+referees: [attacks/round35-repair/referee-R20.md]
 tags: [layer-hull, steiner-triple-system, minimum-distance-4, weight-3-layer-bound, swap-classes, round31, wave3]
 statement_sha: b52bdb7df8a5eed9
 ---
@@ -45,3 +45,5 @@ Proved in `attacks/round31-argon/48-computational-wave3-chained-pipeline.md`, Se
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by agent 48.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Minor. Proof assumes $r_1=0$ and fumbles $|V_{\mathrm{var}}|>3(d+1)$. Repairs: $r_1\ge1$ trivial; affine basis of $d+1$ weight-3 points gives $|V_{\mathrm{var}}|\le3(d+1)$. |
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: S2723 entry dropped; step (3) is S2605 with $m_0=0$, already in uses; the route's S2723(1) is a mis-citation for the case $0\notin A$.

@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0001, S0004, S0041, S2240, S2243]
 assumes: []
 concludes: []
-related: [S0023, S0622, S0745, S1927, S2146, S2150, S2240, S2241, S2242, S2243, S2244, S2342, S2343, S2346, S2400, S2401, S2403, S2405, S2422, S2424, S2562, S2580]
+related: [S0023, S0622, S0745, S1927, S2146, S2150, S2240, S2241, S2242, S2243, S2244, S2342, S2343, S2346, S2400, S2401, S2403, S2405, S2422, S2424, S2562, S2580, S4063]
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#conj-51]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md]
 superseded_by: 
@@ -41,3 +41,4 @@ Formulated and analyzed in `attacks/round30-structure/24-layer-cell-pruning.md` 
 
 - 2026-04-14 created in round 30 by Agent 3 (Route 24).
 - 2026-10-14 checked by round 30 route 29 (attacks/round30-structure/29-referee-24-layer-protrusion.md Section 1.3): clarified E_low = U_{<= T_*} and established deep 1-cell emptiness and 2-cell single-atom confinement in S2240-S2242.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: the implication to S0622 is unproved. Layer multiplicity does not bound the Hilbert function of the overlap. S2150 is stated, S2346 withdrawn, S3221 re-pointed to S4063.

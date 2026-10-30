@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0041, S2242, S2303, S2341, S2420, S2421, S2422, S2483, S2545, S2780, S2781, S2782]
+uses: [S0041, S2242, S2303, S2341, S2420, S2421, S2422, S2545, S2780, S2781, S2782]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0338, S0351, S0622, S2149, S2784]
@@ -43,3 +43,4 @@ Generalizes `S2545`(3) from unpunctured flats ($B = \emptyset$) to punctured cel
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs; it gets it through S2782.

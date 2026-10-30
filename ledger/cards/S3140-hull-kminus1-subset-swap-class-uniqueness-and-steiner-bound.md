@@ -3,7 +3,7 @@ id: S3140
 aliases: [S3140]
 kind: lemma
 title: "Hull (k-1)-subset swap-class uniqueness law, variable-support Steiner degree-drop bound, and ambient free-cone structure"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -12,6 +12,7 @@ uses: [S0001, S2420, S2541, S2560, S2820, S2821]
 related: [S0351, S0622, S2149, S2702, S3141, S3142, S3143]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 tags: [dicke, layer-hull, swap-classes, steiner-bound, degree-drop, free-cone]
+superseded_by: S3959
 statement_sha: 4144725a96eb16de
 ---
 
@@ -41,6 +42,10 @@ Proves that any two weight-$k'$ vectors in the reduced $k$-layer hull $\widetild
 
 Proved in `attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md` (§1, Lemma 1.1) and verified computationally in `scripts/r31_43_distance4_hull_quotient_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R17.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in Round 31 Wave 3 by Agent 43.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Wrong. (1), (2) proved. (3) second bullet false: $k=2$, $A=\mathbb{F}_2\times\{110,001\}$ has $s_0=1$; $k=3$, $A=\mathbb{F}_2^3\times\{000,111\}$ has $s_0=3$. "Even" does not follow. |
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: only "even" in (3) is false; (1), (2) and corrected (3) are S3958, S3959, S3960.

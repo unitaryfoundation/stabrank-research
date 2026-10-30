@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S2240, S2342, S2400, S2401, S2404, S2501, S2504, S2680]
+uses: [S2240, S2342, S2400, S2401, S2404, S2501, S2680]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2405, S2684, S2686, S2687]
@@ -44,3 +44,4 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: route 20 names only the range S2500-S2507 as background; the proof is a direct reduction mod $\varpi^3$.

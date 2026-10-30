@@ -2,15 +2,16 @@
 id: S3081
 title: "Universal Four-Branch 3-Cell Phase and Coefficient Locking Law"
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, 3-cells, phase-locking, coefficient-locking, four-branch-decomposition]
-uses: [S0001, S0041, S0164, S2342, S2343, S2401, S2402, S2641, S2681, S2682, S2683, S3080]
+uses: [S0001, S0041, S0164, S2342, S2343, S2401, S2402, S2681, S2682, S2683, S3921, S3922]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove the universal four-branch 3-cell phase and coefficient locking law across all four branches b in {1, 2, 3, 4} for deep 3-cells with e_1 = e_2 > e_3 >= e_sh + 3."}
+superseded_by: S3750
 statement_sha: 7624d02cde3e400c
 ---
 
@@ -46,3 +47,13 @@ On $\Omega_{T, b}^\circ$, substituting $\tau_{l_2}(x) = \zeta_b\tau_{l_1}(x)$ in
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3081).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R14.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Wrong. Clause 2: $u=(1,-1+2i,1)$ has $\eta_3=+1$, card says $-i$; branch table misses $\delta=2$, $\Phi=+1$. Clauses 1, 3, 4 hold; route Thm 2.1 is the correct form. |
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong; clauses 1, 3, 4 are S3750; false table replaced by S3923 under $\varpi^3$ normalization; S3080 mapped to S3921, S3922.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: the branch list is S2401, so S2641 leaves `uses`.

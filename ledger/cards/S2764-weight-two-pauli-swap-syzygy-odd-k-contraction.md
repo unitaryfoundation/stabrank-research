@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S0420, S2361, S2362, S2560, S2568]
+uses: [S0001, S0041, S0420, S2560, S2568, S3781, S3782]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2760, S2765, S2766]
@@ -50,3 +50,4 @@ Proved in `attacks/round31-argon/24-swap-pair-subcube-protrusion.md` (Section 5,
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 24.
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: route 24 Theorem 5.1 never invokes S2361; (1) needs the $\gamma$ list on a coordinate fibre over the route's ring, (2) needs the contraction identity.

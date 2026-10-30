@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0041, S2240, S2242, S2341, S2342, S2344, S2420, S2483, S2484, S2602, S2780, S2781]
+uses: [S0041, S2240, S2242, S2341, S2342, S2420, S2780, S2781, S3800, S2401]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0338, S0351, S0622, S2149, S2346, S2782, S2783]
@@ -43,3 +43,6 @@ Proves two structural properties for fixed-$k$ cells and deep 3-cells: (1) any $
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 with $E=C_T^H\setminus U_{\le T_*}$, $G=A_l$; S2483 is cited only in route 25 Sections 0, 3, for S2782, not in Theorem 5.1.
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: S2602 entry dropped; route 25 names it once beside S2344(3) for the profile, and the gap-1 lock is proved directly.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: only the profile of S2344(3) is cited, which is S2401(1); the gap locks are proved directly (W2-C).

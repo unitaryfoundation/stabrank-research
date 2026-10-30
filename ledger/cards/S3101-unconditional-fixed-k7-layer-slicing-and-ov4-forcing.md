@@ -3,17 +3,18 @@ id: S3101
 aliases: [S3101]
 kind: theorem
 title: "Unconditional fixed-k = 7 layer slicing inequality and 4-overlap density forcing"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S2240, S2343, S2345, S2346, S2640, S2800, S2801, S2802, S2805, S3100]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S2240, S2343, S2345, S2346, S2640, S2800, S2801, S2805, S3100]
 assumes: []
 concludes: []
 related: [S0622, S0023, S0623]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
 tags: [dicke-layer, k-7, super-quadratic, zero-crosstalk, 4-overlap-forcing]
+superseded_by: S3908
 statement_sha: f5b67dc85d72f3b7
 ---
 
@@ -44,3 +45,9 @@ Demonstrates the key fixed-$k = 7$ advantage over $k \in \{3, 5\}$: because $\bi
 ## Evidence
 
 Proved in `attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md` (Section 3, Theorem 3.1).
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Overclaimed. The source gives $H_{\ge1}$ at $T_*=a_N+17$, or $H_{\ge3}$ at $a_N+24$; the seal mixes $H_{\ge3}$ with $a_N+17$. Clause 3's "$=\Omega_\delta(n^{2.333\dots})$" is false as written. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; $H_{\ge3}$ at $a_N+17$ is proved for $n\ge16$ through S3621, $n=14,15$ open; clause 3 drops a logarithm.

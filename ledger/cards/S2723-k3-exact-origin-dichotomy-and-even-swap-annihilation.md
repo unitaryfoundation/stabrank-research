@@ -2,7 +2,7 @@
 id: S2723
 aliases: [S2723]
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke, layer-3, affine-flats, origin-dichotomy, even-swap-annihilation, column-multiplicity]
 uses: [S0001, S2140, S2560, S2561, S2604, S2605, S2720, S2721, S2722]
@@ -14,6 +14,7 @@ round: attacks/round31-argon
 author: round31-argon-22
 title: "Exact weight-3 layer identities for origin-containing versus origin-avoiding flats and even-swap annihilation for w_min >= 2"
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
+superseded_by: S3825
 statement_sha: f69e613ef751ddfe
 ---
 
@@ -38,6 +39,10 @@ Specializes the $(j, p, r)$ decomposition [[S2561]] and [[S2605]] to $k = 3$ und
 
 Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` (Section 4, Theorem 4.1) and verified with $0$ errors across $1{,}556$ flats ($499$ with $w_{\min}(A) \ge 2$) in `scripts/r31_22_origin_dichotomy_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R06.md`, under this card.
+
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Wrong. Clause 1 $|\Lambda_3^{(2)}(A)| = 0$ fails at $A = \{000,110,001,111\}$; clause 3 link $\le \frac38 s_{\max}\binom n2$ fails at $n=4$, $s_0=1$; route's algebra has a sign error. |
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: Wrong (R06); clause 1 has a false index, second link of the clause 3 chain false; identities are S2700, successors S3825-S3828.

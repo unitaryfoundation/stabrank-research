@@ -3,7 +3,7 @@ id: S3182
 aliases: [S3182]
 kind: theorem
 title: Exact three-regime cone, shifted-cone, and weight-at-least-2 rest overlap decomposition on subcubes
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2346, S2886]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-3]
 referees: []
 tags: [dicke, free-cone, shifted-cone, overlap-decomposition, non-free-rest, round31]
+superseded_by: S3994
 statement_sha: 52e4df7a360abf4d
 ---
 
@@ -42,6 +43,10 @@ Establishes the exact set-theoretic meet/union identities $\Lambda_k^{(0)}(W_T) 
 
 Proved in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md` Section 3 (Theorem 3.1) and verified across 2,400 triples and 2,509 active $\mathrm{Ov}_3$ points in `scripts/r31_45_subcube_self_reduction_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R18.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 45.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Wrong. Regime III first term $\frac1\mu\sum_l|\Lambda_k^{(\ge1)}(W_l)|$ is false and unproved: $k=2$, $s_0=4$, $\mu=3$ example gives $3\le1$. Clause (1), Regimes I, II and other terms hold. |
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: the Regime III first term is false (R18 example) and dropped; everything else is kept, with $U$ arbitrary, in S3992, S3993, S3994.

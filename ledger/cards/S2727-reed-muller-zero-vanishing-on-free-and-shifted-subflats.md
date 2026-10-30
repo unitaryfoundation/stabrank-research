@@ -2,7 +2,7 @@
 id: S2727
 aliases: [S2727]
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [dicke, reed-muller, outside-layer-vanishing, free-subcube, shifted-subcube, venn-cell]
 uses: [S0420, S0425, S2142, S2240, S2420, S2421, S2422, S2560, S2720, S2721]
@@ -14,6 +14,7 @@ round: attacks/round31-argon
 author: round31-argon-22
 title: "Reed-Muller outside-layer cell zero-vanishing on canonical free subcubes Q_0(A_T) and shifted free-odd subflats Q_1(A_T)"
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
+referees: [attacks/round35-repair/referee-R06.md]
 statement_sha: 5c83e62e1874131b
 ---
 
@@ -40,3 +41,4 @@ Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` 
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Correct. Support bound plus Reed-Muller distance on $Q_0$, $Q_{1,i_*}$ is valid; degree $\le 3|T|$ comes from the route's own level-set argument, not from S2142(2) as cited. |

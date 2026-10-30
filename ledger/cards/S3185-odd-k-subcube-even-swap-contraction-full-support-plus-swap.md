@@ -3,7 +3,7 @@ id: S3185
 aliases: [S3185]
 kind: theorem
 title: Odd-k subcube even-swap contraction on full-support plus swap-containing pieces
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-6]
 referees: []
 tags: [dicke, round31, subcube-self-reduction, even-swap-contraction, odd-k, directional-derivative]
+superseded_by: S4001
 statement_sha: b8e37b1d0e2f4fd6
 ---
 
@@ -41,3 +42,12 @@ Suppose there is a piece $l' \in F_{\mathrm{prop}}^H(\mathcal{Q})$ (or a subset 
 ## Proof Sketch
 
 Full proof in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md` (`#sec-6`, Theorem 6.1). Because $k$ is odd, $k + 1$ is even, so $g = \mathbf{1}_J$ has even weight $k + 1$ and belongs to $\mathrm{Even}(C) \subseteq \mathrm{dir}(W_l)$ for every $l \in F_{\mathrm{full}}(\mathcal{Q}) \cup L_{\mathrm{code}}$. On $D^n_k$, $\langle 0_J | D^n_k = D^{n-(k+1)}_k$, whereas $\langle 0_J | X^g | D^n_k \rangle = \langle \mathbf{1}_J | D^n_k \rangle = 0$ because every computational basis word in $D^n_k$ has Hamming weight $k < k + 1 = |J|$. (If one instead projects onto weight $k$ via `S2763`, $\langle 0_J | X^g$ produces $|0_{n-(k+1)}\rangle$ up to a singleton rank-1 shift.) On each $l \in F_{\mathrm{full}}(\mathcal{Q}) \cup L_{\mathrm{code}}$, $X^g$ preserves $W_l$ and multiplies amplitudes by $(-1)^{\Delta_g q_l(x)}$ where $\Delta_g q_l(x)$ is affine-linear on $W_l$, so $1 + \varepsilon(-1)^{\Delta_g q_l(x)}$ restricts support to the affine hyperplane $\{\Delta_g q_l(x) \equiv (1-\varepsilon)/2 \pmod 2\}$.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R19.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Wrong. $\langle 0_J \vert X^{\mathbf{1}_J} \vert D^n_k\rangle = 0$, not $\vert 0\rangle$, since $\vert J\vert = k+1$. Clause 3 dichotomy fails ($\tau_l \equiv 1$, $\varepsilon = 1$ stays full support). Route
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: carded route Thm 6.1, a different text; $\langle 0_J|X^g|D\rangle = 0$, not $|0\rangle$, and the clause 3 dichotomy is false; successors S4000-S4003.

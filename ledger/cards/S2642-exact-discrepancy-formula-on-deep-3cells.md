@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2242, S2342, S2343, S2401, S2640, S2641]
+uses: [S0001, S2240, S2242, S2342, S2343, S2401, S2640]
 assumes: []
 concludes: []
 related: [S2402, S2403, S2643]
@@ -39,3 +39,4 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 18.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: "setting of S2641" is the normalization; phases come from S2401, already in `uses`.

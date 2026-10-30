@@ -3,16 +3,17 @@ id: S3041
 aliases: [S3041]
 kind: theorem
 title: "Universal odd-k directional star reconstruction, origin-free k = 7 lower-shell pinning, and unconditional free-cone puncture bounds"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-38
-uses: [S0047, S2241, S2402, S2560, S2562, S2568, S2724, S2740, S2741, S2742, S3040]
+uses: [S0047, S2241, S2402, S2560, S2562, S2568, S2724, S2740, S2741, S2742]
 related: [S0023, S0351, S0622, S2149, S3042, S3043, S3044, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
 tags: [dicke, z4-quadratic-phase, directional-star, origin-free-pinning, layer-3, layer-5, layer-7, round31]
+referees: [attacks/round35-repair/referee-R13.md]
 statement_sha: a21a9da43174778f
 ---
 
@@ -49,3 +50,5 @@ Proved in `attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md`
 ## History
 
 - 2026-10-22 created and proved in Round 31 Wave 3 by Agent 38.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Minor. All clauses re-derived, including both S2741 branches and the $k=7$ sign table. Only slip: "$k\ge1$" lists $k=1$, excluded by the preamble $k+1\ge4$. |
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: S3040 entry dropped; route Theorem 2.1 rests on S2740, S2741, S2742, Lemma 1.1 is not invoked.

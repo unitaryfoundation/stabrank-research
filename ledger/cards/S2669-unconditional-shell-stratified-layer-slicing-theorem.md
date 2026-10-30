@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S0047, S0052, S2140, S2240, S2342, S2343, S2345, S2400, S2660, S2661, S2662, S2663, S2664, S2665]
+uses: [S0001, S0041, S0047, S0052, S2140, S2240, S2342, S2343, S2400, S2660, S2661, S2662, S2663, S2664, S2665, S4060]
 assumes: []
 concludes: []
 related: [S0045, S0351, S0622, S2346, S2666, S2667, S2668, S2670, S2671]
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 10
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 2 is S4060 at $e=2$ with $\mathcal F=\{A_l\}_{l\in L}$, $E=\mathcal E_2$. Read $a_2$ as $a_N$ (S3906).

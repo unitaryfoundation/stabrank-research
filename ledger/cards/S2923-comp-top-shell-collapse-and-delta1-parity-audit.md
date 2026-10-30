@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2342, S2400, S2401, S2602, S2922]
+uses: [S0001, S2342, S2400, S2401, S2922]
 assumes: []
 concludes: []
 related: [S2149, S2346]
@@ -34,3 +34,5 @@ Verified in `scripts/round31_wave2_dicke_ov3.py` (Experiment 2A–2B) and docume
 ## History
 
 - 2026-10-22 created and verified in round 31 wave 2 by Agent 32.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Overclaimed. Only deep pieces built; shallow and low are a comment. Mod-$\varpi$ ANF argument shows no completion exists for 10 of 12; other 2 have $T_*<k$. Checks true by construction. "Mod $\varpi^5$" is $v\ge3$
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: S2602 entry dropped; computation on S2922, not on S2602; stays Overclaimed with its History note, no successor.

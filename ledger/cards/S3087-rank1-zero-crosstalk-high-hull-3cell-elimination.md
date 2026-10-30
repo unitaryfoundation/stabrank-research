@@ -2,15 +2,16 @@
 id: S3087
 title: "Universal Rank-One Zero-Crosstalk Elimination of Residual High-Hull 3-Cells"
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 tags: [dicke-state, stabilizer-rank, 3-cells, zero-crosstalk, high-hull-elimination, rank-one-replacement]
-uses: [S0001, S0041, S0164, S2401, S2402, S2643, S2681, S2682, S2683, S2802, S3080, S3081, S3085, S3086]
+uses: [S0001, S0041, S0164, S2401, S2402, S2643, S2681, S2682, S2683, S3085, S3086, S3921, S3922, S3750, S3923]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Upgrade S2802 to eliminate residual cycle-obstructed high-hull 3-cells across all shells e_3 >= e_cut + 1, collapsing them into a single rank-1 stabilizer piece of depth <= e_cut whenever e_3 >= e_cut + 3."}
+superseded_by: S3931
 statement_sha: ab1438407a19349d
 ---
 
@@ -32,3 +33,9 @@ Because $F_*(T, b) \subset \Omega_T^\circ = (A_{l_1} \cap A_{l_2} \cap A_{l_3}) 
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3087).
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Overclaimed. Clause 1 holds when the slice is a flat. Clause 2's disjointness of $F_*(T)$ from every other $A_l$ means $\Omega_T^\circ$ is a flat; S2802 and route 8.1(2) give disjointness only outside $\mathrm{Ov}
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Overclaimed; sealed flat hypothesis and disjointness not proved; S3929, S3930, S3931 hold the rank-one formula, parity separation and zero-cost correction in corrected form.

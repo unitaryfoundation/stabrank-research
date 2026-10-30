@@ -2,7 +2,7 @@
 id: S2362
 kind: theorem
 title: "Unnormalized Pauli Annihilation and Exact Dicke Contraction"
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,6 +13,7 @@ related: [S0425, S0543, S0712, S0713, S0745, S1120, S1124, S2360, S2363, S2364, 
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md]
 referees: []
 tags: [dicke-states, stabilizer-rank, pauli-annihilation, 2-adic, support-dimension]
+superseded_by: S3781
 statement_sha: 59d237b72de11f89
 ---
 
@@ -49,3 +50,12 @@ Let $R = \mathbb{Z}[\zeta_8]$, $\varpi = 1 - \zeta_8$, and let $\sum_{l=1}^r c_l
 
 - Part (1) resolves why naive projector application $Q_g = \frac{1}{2}(I-g)$ degrades $2$-adic valuation by $v_\varpi(2) = 4$ (`S0420`), whereas the unnormalized operator $I - g$ never degrades $2$-adic valuation (`S0348`) and never increases support flat dimension upon restricting at least one coordinate in $\operatorname{supp}(a)$.
 - Part (3) yields an exact structural win on $\mathbf{1}_{\Lambda_k}$ whenever $r \ge 2$ stabilizer pieces of high support dimension $\dim A_{l_i} \ge \ell + k + 1$ merge into an $[n, n-\ell]$ stabilizer code $\mathcal{C}$: a single contraction $\langle 0_J | (I - g)$ eliminates all $r$ pieces at the cost of $k+1$ qubits (`S0023`), beating one-by-one coordinate zeroing whenever $r \ge k + 2$.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R01.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R01.md`): Wrong. Over $\mathbb Z[\zeta_8]$, $\gamma=1+i$ (for $g=Y$) has valuation 2, not an associate of $\varpi$; $g=-Z$ gives support $H_l$, not $A_l\setminus H_l$. Parts 2, 3 hold. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: re-sealed route Theorem 3.1 over $\mathbb Z[\zeta_8]$, where $1+i$ has valuation 2; S3781 is the theorem over the ring of S0100, S3782 re-cards parts 2, 3; Evidence in attacks/round35-repair/referee-R01.md.

@@ -3,17 +3,18 @@ id: S3105
 aliases: [S3105]
 kind: theorem
 title: "General-mu0 pair-eliminated and zero-crosstalk layer slicing for all 3 <= mu0 <= 8 and fixed k > 2 mu0"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0425, S0623, S2102, S2221, S2240, S2260, S2343, S2345, S2580, S2622, S2623, S2624, S2640, S2802, S2902, S2904, S2905, S2906, S3100, S3101]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0425, S0623, S2102, S2221, S2240, S2260, S2343, S2345, S2580, S2622, S2623, S2624, S2640, S2902, S2904, S2905, S2906, S3100, S3101]
 assumes: []
 concludes: []
 related: [S0622, S0023]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
 tags: [dicke-layer, general-mu0, pair-eliminated-slicing, affine-phase-cell, k-9, super-quadratic]
+superseded_by: S3913
 statement_sha: 7bb0563ae5cd0c19
 ---
 
@@ -44,3 +45,9 @@ Combines Agent 17's Pair-Eliminated General-$\mu_0$ Slicing (`S2624`) and Direct
 ## Evidence
 
 Proved in `attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md` (Section 6, Theorem 6.1).
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Overclaimed. S2624 at threshold $5+\bar e$ gives $\mathrm{Ov}_{\mu_0+1}(v_\varpi\le-1)$, not $H_{\ge3}$; $\bar e_{\mathrm{acell}}(7)\le6$ contradicts S2260 (8); removing $2^{j-1}$ via S2623(1) is a non sequitur. P
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; S2624 at $e_{\mathrm{sh}}=2$ gives $7+s_{\mathbb R}(\mu_0)$ with $H_{\ge3}$; second inequality dropped, $\bar e=s_{\mathbb R}(\mu_0)$.

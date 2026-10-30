@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2960, S2961, S2962, S2963, S2964]
+uses: [S2960, S2962, S2963, S2964]
 assumes: []
 concludes: []
 related: [S2766, S2785, S2827]
@@ -41,3 +41,5 @@ Script `scripts/r31_34_singleton_pinning_cascade_check.py` and Section 6 of `att
 ## History
 
 - 2026-10-22: Created and verified in Round 31 Wave 3 by Agent 34.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Overclaimed. Clause 1: external flats contain $x_0$ and $c_{E_0}\ge1$ is never asserted. Clause 2: tautology, no decomposition. Clauses 3 and 4 are tested as claimed. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 entry dropped; computation, Overclaimed, no successor; script invokes nothing of S2961, its Kraft lines were never tested.

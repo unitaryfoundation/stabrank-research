@@ -3,7 +3,7 @@ id: S2641
 aliases: [S2641]
 kind: theorem
 title: "Exact action of varpi-cubed normalized shell-constant and component collapse on deep 3-cells across gap regimes delta = e_1 - e_3"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S2343, S2402, S2642, S2643]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [deep-3-cell, valuation-gap, shell-sum, component-collapse, phase-atom, round31]
+superseded_by: S4027
 statement_sha: 73782e1061aeb07e
 ---
 
@@ -44,6 +45,10 @@ Classifies the exact algebraic effect of shell-constant and component-root subtr
 
 Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Section 2 (Theorem 2.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X4.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 18.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X4.md`): Wrong. Clause 2: $\tau_{l_3}\in\{\pm i\tau_{l_1}\}$ and its display fail when $r_{l_1}\not\equiv r_{l_2}\pmod\varpi$; exact example confirmed. Clauses 1, 3 stand. |
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: clause 2 fails when $r_{l_1}\not\equiv r_{l_2}\pmod\varpi$; clauses 1, 3 are correct; successors S4026, S4027, S4028.

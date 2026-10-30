@@ -3,7 +3,7 @@ id: S3186
 aliases: [S3186]
 kind: theorem
 title: Inductive self-reduction and bidirectional subcube-swap cascade
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-7]
 referees: []
 tags: [dicke, round31, subcube-self-reduction, bidirectional-cascade, induction]
+superseded_by: S4004
 statement_sha: a4ea950952f8c510
 ---
 
@@ -48,3 +49,12 @@ Then for every $l \in F_{\mathrm{prop}}^{H_r}(\mathcal{Q}_r)$ of relative codime
 ## Proof Sketch
 
 Full proof in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md` (`#sec-7`, Theorem 7.1). Branch A follows by combining `S3182` (the exact three-regime overlap partition $\mathrm{Ov}_3 = \mathrm{Ov}_3^{\mathrm{cone}} \sqcup \mathrm{Ov}_3^{(1)} \sqcup \mathrm{Ov}_3^{(\ge 2)}$), `S2620` ($d_{\mathrm{rel}} \le 6$ on triples), `S2422` (identically zero on cells of dimension $d \ge 6$), and `S2722` (non-free coordinate layer bound). Branch B follows directly from `S3180`(5) applied to $s_0^{\mathcal{Q}_r}(W_l) \le s_* - 1$, together with the swap-pair subcube pruning of `S3183`(3) and the odd-$k$ $(k+1)$-qubit even-swap contraction of `S3185`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R19.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Wrong. Route Thm 7.1 is a different theorem. $\binom{5}{5} = 1 \ne 0$; the bound $n_r\binom{s_*-1}{k-1}$ fails for origin-avoiding $l_*$ ($k=3$, $n_r=6$: $10 > 6$); S3180(5), S3183(3) do not exist. |
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: carded route Thm 7.1, a different text; sealed branches are false and cite S3180(5), S3183(3), which do not exist; successors S4004, S4005.

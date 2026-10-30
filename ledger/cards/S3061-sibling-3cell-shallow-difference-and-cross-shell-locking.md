@@ -3,7 +3,7 @@ id: S3061
 slug: sibling-3cell-shallow-difference-and-cross-shell-locking
 title: Sibling 3-Cell Shallow-Difference Law and Cross-Shell Coefficient Locking
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, symplectic-isotropy, shallow-difference, cross-shell-locking]
 uses: [S0001, S0065, S0420, S0425, S2340, S2341, S2344, S2345, S2621, S2622, S2863, S2865, S3060]
@@ -11,6 +11,7 @@ related: [S0023, S2346, S2802]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3900
 statement_sha: 4ef4327498ce379a
 ---
 
@@ -29,3 +30,8 @@ Fix odd $k \in \{3, 5, 7\}$. Under the hypotheses of `S3060`, let $A_{12} = u_0 
 ## Proof
 
 See Section 2 (Theorem 2.1) of `attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md`.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Overclaimed. Route proves congruences with two sign classes; card claims exact $\tilde c_3=\tilde c_4$ for all siblings. Signs on $A_{123}$, $A_{124}$ unrelated, so no cancellation. Sealed text contains "Wait:". |
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; sealed text is amplitude equalities with Wait:, the route proves congruences; sibling law is S3926, coherent-pair law is S3900.

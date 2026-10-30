@@ -3,16 +3,17 @@ id: S3042
 aliases: [S3042]
 kind: theorem
 title: "Upward zero-support free-cone subcube singleton pinning, automatic superset-cone disjointness, and degree-2 free-cone pruning"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-38
-uses: [S0001, S0047, S2142, S2240, S2303, S2420, S2421, S2422, S2545, S2560, S2568, S2620, S2621, S2622, S2727, S2742, S2761, S2763, S2824, S2882]
+uses: [S0001, S0047, S2142, S2240, S2303, S2420, S2421, S2422, S2545, S2560, S2568, S2620, S2621, S2727, S2742, S2761, S2763, S2824, S2882]
 related: [S0023, S0045, S0351, S0622, S2149, S3040, S3041, S3044, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
 tags: [dicke, upward-free-cone-subcube, singleton-pinning, degree-2-polynomial, downward-induction, round31]
+referees: [attacks/round35-repair/referee-R13.md]
 statement_sha: af302953ef76cda6
 ---
 
@@ -50,3 +51,5 @@ Proved in `attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md`
 ## History
 
 - 2026-10-22 created and proved in Round 31 Wave 3 by Agent 38.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Minor. Clauses 1, 3 correct. "Moreover" for $|T|\ge4$ has no proof in the route; top-monomial plus RM and S2545(3) on $Q^+$ repairs it in three lines. |
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 38 Theorem 3.1 proves its induction directly from S2621(1) and clause 2; S2622 appears only in the route summary.

@@ -5,7 +5,7 @@ status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [dicke, high-deep-locus, pair-web, two-scale-slicing, affine-flats, column-multiplicity]
-uses: [S0047, S2140, S2141, S2242, S2243, S2244, S2560, S2562]
+uses: [S0047, S2140, S2141, S2242, S2243, S2560, S2562]
 related: [S0023, S0622, S2149, S2561, S2566, S2567]
 created: 2026-10-22
 updated: 2026-10-22
@@ -39,3 +39,7 @@ In the setting of [[S2140]] and [[S2244]], let $U = \mathrm{Supp}(\Phi) \subsete
 - **(Case C: $d_{12} - d_{123} \ge T_1 + 1$ and $d_{l_1} - d_{12} \le T_1$):** Applying [[S2243]] and [[S2244]] to the pair $(A_{12}, A_{l_3})$ with $d_{12} \ge D - T_1$ and relative drop $d_{12} - d_{123} \ge T_1 + 1$ bounds the unabsorbed triple intersection on $\Lambda_k$ by $D_k(D + 2T_1)$. Summing over $|I_{\ge D}|\binom{r - 1}{2}$ triples and dividing by $\binom{M - 1}{2}$ yields $\frac{|I_{\ge D}|\binom{r - 1}{2}}{\binom{M - 1}{2}} D_k(D + 2T_1)$.
 
 **Part 2:** Immediate from [[S2560]](2) and [[S2562]](1). $\blacksquare$
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: a counting statement on flat capacities; S2244 is cited for setting and absorption language only, and no inequality of it is used.

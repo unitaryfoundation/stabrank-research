@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S0710, S2100, S2101, S2160, S2161, S2480, S2481, S2483, S2484]
+uses: [S0100, S0710, S2100, S2101, S2160, S2161, S2480, S2481, S3805, S3807]
 assumes: []
 concludes: []
 related: [S1908, S2107, S2108, S2109, S2260, S2485]
@@ -37,3 +37,4 @@ Shows that whenever a non-flat cell $\Omega_T$ contains an unpunctured $d_{\math
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: uses only the definition of $F_*$, no codimension or rank fact; point-anchored coset and slicing inside $F_*$ come from S3805, S3807.
