@@ -2,7 +2,7 @@
 id: S2722
 aliases: [S2722]
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [dicke, affine-flats, layer-bound, origin-dichotomy, free-subcube, swap-class]
 uses: [S0047, S0740, S1640, S2140, S2560, S2561, S2562, S2604, S2720, S2721]
@@ -14,6 +14,7 @@ round: attacks/round31-argon
 author: round31-argon-22
 title: "Non-free coordinate degree-drop layer bound and refined S2562 origin-dichotomy inequality"
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
+referees: [attacks/round35-repair/referee-R06.md]
 statement_sha: 97ab888aeff525f1
 ---
 
@@ -43,3 +44,4 @@ Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` 
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Minor. Clause 3 invokes S1640(b) at layers $m > d - s_0$, outside its hypothesis $d \ge k$; there $|A_{\mathrm{rest}}| = 2^{d-s_0}$ already bounds the layer. |

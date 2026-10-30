@@ -3,16 +3,17 @@ id: S2826
 aliases: [S2826]
 kind: theorem
 title: "Hull-compressed component-collapsed deep-pair elimination and swap-multiplicity dichotomy for Ov_3(H_deep) at k = 3 and k = 5"
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0052, S2343, S2345, S2346, S2543, S2544, S2567, S2820, S2821, S2823, S2824, S2825]
-related: [S0023, S0045, S0351, S0622, S2149]
+related: [S0023, S0045, S0351, S0622, S2149, S4066]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, third-layer, fifth-layer, component-collapse, layer-hull, 3-overlap]
+superseded_by: S4066
 statement_sha: 4a39486b74885f48
 ---
 
@@ -37,6 +38,10 @@ Combines the component-collapsed deep-pair elimination theorem (`S2343` / `S2345
 
 Proved in `attacks/round31-argon/27-layer-hull-compression-k2-k3.md` (§5, Theorem 5.2).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X4.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in Round 31 Wave 2 by Agent 27.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X4.md`): Wrong. (1) reads $\binom nk\le0$ on the S2345 example: the proof replaces the Hilbert function of $\mathrm{Ov}_3$ by layer counts. (2) stands, with $I_+$ existential in its last bullet. |
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 1 false (X4 Example E); S4066 is the display plus the off-layer term $h_{Y_{\mathrm{off}}}(k)$. Clause 2 stands, is S2820, S2821, S2824, S2825, and has no live user.

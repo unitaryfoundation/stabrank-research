@@ -3,16 +3,16 @@ id: S2485
 aliases: [S2485]
 kind: theorem
 title: Punctured-cell density and Kraft thresholds for S2108 at mu = 6 and real mu = 8
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S2100, S2161, S2162, S2165, S2221, S2260, S2262, S2481, S2484]
+uses: [S0100, S2100, S2161, S2162, S2165, S2221, S2260, S2262, S2481, S3801]
 assumes: []
 concludes: []
 related: [S1908, S2108, S2220, S2483, S2488]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
-referees: []
+referees: [attacks/round35-repair/referee-R03.md]
 superseded_by:
 tags: [cells, punctured-flat, S2108, mu6, mu8, dual-residue, kraft-inequality, round31]
 statement_sha: 4d5fb88fc1bbcca1
@@ -45,3 +45,5 @@ Combines `S2484` with exhaustive dual residue classifications at the two frontie
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Minor. Holds given computed data of `S2161`, `S2162`. Route's $|W|=8$ step is unsound and its 3-flat check is not in the script; repaired by hull-size cases and minimum-weight words of $RM(2,m)$. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: needs only $c^*_l\ge2$ and the set identity; rank is its own hypothesis (R03).

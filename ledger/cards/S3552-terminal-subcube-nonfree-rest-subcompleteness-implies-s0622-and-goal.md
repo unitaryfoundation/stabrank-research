@@ -2,18 +2,19 @@
 id: S3552
 kind: theorem
 title: "Terminal subcube non-free rest sub-completeness implies S0622 and S0023"
-status: refuted
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S0623, S2346, S3104, S3105, S3220, S3246, S3547, S3548]
+uses: [S0623, S2346, S3104, S3105, S3220, S3547, S3548]
 assumes: [S3551]
 concludes: [S0622, S0023]
-related: [S0023, S0045, S0351, S0622, S2149, S3103, S3551, S0001, S0004]
+related: [S0023, S0045, S0351, S0622, S2149, S3103, S3551, S0001, S0004, S3744, S3745]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [reduction, dicke, subcube-decoupling, adaptive-cascade, super-quadratic, s3551, s0622, s0023]
+superseded_by: S3746
 statement_sha: ae55a4df1a3d033c
 ---
 
@@ -29,6 +30,10 @@ Assume for contradiction that $M = \chi(D^n_k) \le n^{2.1}$. By `S3246` and `S35
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): final contradiction fails for $r\ge1$ ($\binom{n_r}{k-r}\le n^{1.2}$ does not contradict $M\le n^{2.1}$)
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-13-15-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: implication not shown false, proof fails at $r\ge1$; route 45 Thm 8.1 is the true form; S3746 is the proved reduction.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: the card cites S3246 for a "coordinate-pinning cascade", which it is not.

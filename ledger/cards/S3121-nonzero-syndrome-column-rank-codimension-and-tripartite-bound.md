@@ -3,19 +3,20 @@ id: S3121
 aliases: [S3121]
 kind: theorem
 title: "Non-zero syndrome column-rank codimension law and tripartite outside-layer coverage bounds on sunflower subflats"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 agent: 42
-uses: [S0001, S2240, S2484, S2822, S2841, S2842, S3120]
+uses: [S0001, S2240, S2822, S2841, S2842, S3120]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2108, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-21]
 referees: []
 tags: [dicke, sunflower-subflat, syndrome-rank, codimension-2-law, tripartite-bound, round31]
+superseded_by: S3951
 statement_sha: 9f4b5d68bfecd942
 ---
 
@@ -42,3 +43,6 @@ Proved in `attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md` Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 (branch `argon`) by Agent 42.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Overclaimed. $u_i\ne0$ fails for shallow $l'$ on the deep branch; strict $<\binom p3$ fails at $p=3$. $C_T^H$ branch true; route's tripartite proof unjustified, repaired here. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: not in route 42; $\rho_{l'}\ge2$ comes from S2842.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: law restated for any flat missing the petals; tripartite proof replaced; $p \ge 4$ for strictness; successors S3951, S3952.

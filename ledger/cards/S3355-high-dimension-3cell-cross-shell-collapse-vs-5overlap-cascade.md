@@ -2,11 +2,11 @@
 id: S3355
 title: High-Dimension 3-Cell Cross-Shell Collapse vs 5-Overlap Cascade
 kind: theorem
-status: stated
+status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, symplectic-geometry, 3-overlap, 4-overlap, 5-overlap, leapfrog-cascade]
-uses: [S2680, S2683, S2860, S2941, S2942, S3064, S3065, S3340, S3342, S3343, S3346, S3351, S3353]
+uses: [S2680, S2683, S2860, S2941, S3346, S3353, S3681, S3683, S3840, S3904, S3905]
 related: [S0023, S0045, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -36,6 +36,14 @@ Then $T_3$ obeys the following exact dichotomy:
 
 By `S3345` applied to $m=3$, $\Omega_{T_3}^\circ \neq \emptyset$ requires $c_{l_1} + \zeta_2 c_{l_2} + \zeta_3 c_{l_3} \in \varpi^{-e_{\mathrm{sh}}} R$ on $Q_{T_3}^{\mathrm{act}}$; if this fails, $\Omega_{T_3}^\circ = \emptyset$, proving (1). When the 3-term lock holds, `S3346`(4) ($m=3$) guarantees $\Omega_{\{l_1, l_2, l_3, l_4\}}^\circ \cap Q_{T_3}^{\mathrm{act}} = \emptyset$ for every $l_4$, so all residual points on $Q_{T_3}^{\mathrm{act}}$ leapfrog to $\mathrm{Ov}_5(H_{\mathrm{deep}})$, while `S3351`(3) absorbs the 3-term sum via the pairwise flats $B_{l_1 l_2}(\zeta_2)$ and $B_{l_1 l_3}(\zeta_3)$ with zero 3-way flat cost. On the complement $A_{123} \setminus Q_{T_3}^{\mathrm{act}}$, any 4-way intersection $A_{1234}$ with $\mathrm{codim}_{A_{12}}(A_{1234}) < r_{12}$ falls into Regime I of `S3353`.
 
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05a-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): verdict Overclaimed: absorption rests on S3351; codim-1 hypothesis never used
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: preamble and forbidden-slice bullet false at $e_1=e_{\mathrm{sh}}+2$: S3689 $m=3$ has codimension 1, $\Omega^\circ$ fills $A_{123}$ and leaves $Q^{\mathrm{act}}$ on $\{q=1\}$.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: clause 2 absorption with no 3-way flat is S3351(3), false; the use of S3343 through S3353 Regime I cites S3683 at $m=4$ directly.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S3064 re-pointed to S3904, S3905; S3065 entry dropped, nothing new survives.

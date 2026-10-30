@@ -3,7 +3,7 @@ id: S2481
 aliases: [S2481]
 kind: theorem
 title: Kraft subflat-slicing zero-overhead theorem for non-flat cells
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1905, S1908, S2107, S2108, S2260, S2262, S2482, S2483, S2484, S2485, S2488]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
-referees: []
+referees: [attacks/round35-repair/referee-R03.md]
 superseded_by:
 tags: [cells, punctured-flat, kraft-inequality, zero-overhead, S2108, round31]
 statement_sha: 16a464e01039bf00
@@ -41,3 +41,4 @@ Resolves `S2108` (`L2`) in the Kraft subcritical regime: because character separ
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Minor. All three clauses hold. Repairs: $I(T)$ is a basis on $\Omega_T$ via the separating functionals; `S2220` applied by restriction to $W$. "Separating" is per-$j_0$ in (2), pairwise in (3). |

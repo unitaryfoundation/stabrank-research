@@ -2,11 +2,11 @@
 id: S3353
 title: Master Symplectic Rank Trichotomy on 4-Way Intersections
 kind: theorem
-status: stated
+status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, symplectic-geometry, rank-trichotomy, 4-overlap, 5-overlap, spanning-forest]
-uses: [S2680, S2683, S2860, S2941, S2942, S3060, S3061, S3340, S3341, S3343, S3346, S3348, S3350, S3351, S3352]
+uses: [S2680, S2683, S2860, S2941, S3346, S3350, S3352, S3681, S3683, S3690, S3840, S3750, S3926]
 related: [S0023, S0045, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -32,6 +32,14 @@ Fix $k \ge 3$. Every $4$-tuple $T_4 = \{l_1, l_2, l_3, l_4\} \in \binom{H_{\math
 
 Every 4-way intersection $A_{1234}$ either has $\mathrm{rank}(\omega_{12}|_{V_{1234} \cap \ker \ell_{12}}) = 2r^{(4)} \ge 2$ (Regime I) or $\mathrm{rank}(\omega_{12}|_{V_{1234} \cap \ker \ell_{12}}) = 0$, in which case `S3350`(1) forces $\mathrm{codim}_{A_{12}}(A_{1234}) \ge r_{12}$. In the isotropic case, `S3349`(1) makes $Q_{T_4}^{\mathrm{act}}$ an affine subspace on which the relative phase tuple $\boldsymbol{\zeta}$ is constant; depending on whether $\sum_{j=1}^4 \zeta_j c_{l_j} \in \varpi^{-e_{\mathrm{sh}}} R$ fails or holds, `S3350`(2) and `S3350`(3)/`S3351` yield Regime II and Regime III respectively.
 
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05a-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): verdict Overclaimed: "exactly one regime per $T_4$" false (lock is per atom); inherits S3343(2)
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: Regime I false at $e_3=e_{\mathrm{sh}}+1$ (S3689 $m=4$), exactly one regime false as the lock is per atom; regimes II, III rest on S3350, S3351.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: Regime I bullets go to S3683 and the weaker S3690, but Regime III's vanishing discrepancy and absorption are S3348(3) and S3351, both false.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 re-pointed to S3750, S3061 to S3926, which hold the four-branch lock and the sibling law.

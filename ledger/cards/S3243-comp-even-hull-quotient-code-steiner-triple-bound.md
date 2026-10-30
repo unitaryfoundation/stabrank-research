@@ -36,3 +36,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by agent 48.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Minor. Genuine test of real hulls, no log, counts not rerun. "Non-trivial" false: $d=0$ included; ratio $0.3333$ is the singleton with patched $s_{\mathrm{eff}}=1$. |

@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S0921, S2122, S2126, S2200, S2201, S2202, S2203, S2204, S2205, S2500, S2502, S2503, S2505, S2507, S2508, S2509]
+uses: [S0001, S0100, S0921, S2122, S2126, S2200, S2201, S2202, S2203, S2204, S2205, S2500, S2505, S2507, S2508, S2509, S3808, S3815]
 assumes: []
 concludes: []
 related: [S0627, S0925, S2206, S2506]
@@ -42,3 +42,4 @@ Theorem 4.3 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Establis
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: step at most 2 is S3808(1); S2503 to S3815.

@@ -6,8 +6,8 @@ status: stated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus1plus1, mixed-layer-extinction, clifford-hierarchy]
-uses: [S2953, S3084, S3320, S3321]
-related: [S3325, S3333]
+uses: [S3321, S3660, S3926]
+related: [S3325, S3333, S3673]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -29,3 +29,6 @@ and **no mixed layers** ($0 < |\tilde{c}_{1234}^{(b)}| \notin \{0,1\}$ or $x$-de
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Overclaimed: constancy on branch slices right; undefined $c_0(x)$, vacuous case formula, S2953 cited for a nonexistent periodicity
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; $c_0(x)$ undefined and S2953 has no such periodicity; true core is S3673.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3084 to S3926.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: S2953 dropped, it holds no such periodicity and route 04's proof uses S3320, S3321 only. Stays stated; true core is S3673.

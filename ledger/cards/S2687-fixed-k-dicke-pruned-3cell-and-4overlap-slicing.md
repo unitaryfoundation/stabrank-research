@@ -3,17 +3,17 @@ id: S2687
 aliases: [S2687]
 kind: theorem
 title: Fixed-k Dicke pruned 3-cell and 4-overlap layer-slicing reduction combining component collapse and self-puncture
-status: refereed
+status: proved
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0047, S0052, S0065, S2140, S2142, S2240, S2242, S2342, S2343, S2346, S2400, S2401, S2420, S2421, S2422, S2680, S2681, S2682, S2685]
+uses: [S0047, S0052, S0065, S2140, S2142, S2240, S2242, S2342, S2343, S2400, S2401, S2420, S2421, S2422, S2680, S2681, S2682, S2685, S3000]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2683, S2684, S2686]
-proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round35-repair/W3-D-note.md#sec-5]
+referees: []
 superseded_by:
 tags: [dicke, fixed-k, k3, k5, layer-slicing, 3-cell-pruning, component-collapse, outside-layer-vanishing, round31, wave2]
 statement_sha: f74957c953a5fd5a
@@ -44,3 +44,5 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: route 20 used an in-layer cover in S2346, which is invalid. The display of clause 2 follows from S3000(3) and clause 1; proof in attacks/round35-repair/W3-D-note.md section 5.
+- 2026-10-30 round 35 (attacks/round35-repair/W3-D-report.md): the route's in-layer cover step was invalid; the display now follows from S3000(3) with the proof in attacks/round35-repair/W3-D-note.md section 5. Referee 47 never saw this proof, so the status returns to proved.

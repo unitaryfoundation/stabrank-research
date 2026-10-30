@@ -3,14 +3,15 @@ id: S3001
 slug: phase-atom-two-term-collapse-all-shells
 title: Universal 2-term phase-atom collapse and parity locking of deep 3-cells across all shells delta >= 1
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke, fixed-k, 3-overlap, phase-atom, two-term-collapse, parity-locking, round31]
-uses: [S0001, S0047, S0100, S2240, S2242, S2341, S2342, S2343, S2401, S2403, S2641, S2643, S2644, S2681, S2682, S2801, S2880, S3000]
+uses: [S0001, S0047, S0100, S2240, S2242, S2341, S2342, S2343, S2401, S2403, S2643, S2644, S2681, S2682, S2801, S2880, S3000]
 related: [S0023, S0045, S0351, S0622, S2803, S2804, S2805]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3872
 statement_sha: 7745232a91cd4e52
 ---
 
@@ -29,3 +30,13 @@ Let $\{l_1, l_2\} \in \binom{H_{\mathrm{deep}}}{2}$ be an equal-valuation leader
 ## Proof Summary
 
 On $Q_{12}(\zeta)$, $\tau_{l_2}(x) = \zeta\tau_{l_1}(x)$ holds by definition, collapsing the 3-cell sum to the 2-term relation $\hat{c}_{12}(\zeta)\tau_{l_1}(x) + c_{l_3}\tau_{l_3}(x) \in \varpi^{-e_{\mathrm{sh}}} R$. Ultrametricity and `S2342(2)` lock the parity mod $\varpi$ and the full phase mod $\varpi^2$, while `S2682` and `S2880` yield the $\delta \ge 3$ trichotomy. See Theorem 3.1 of `attacks/round31-argon/36-leader-pair-absorption-k3-k5.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R11.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Wrong. $\mu_4$ is trivial mod $\varpi$, so the parity lock needs $e_3\ge e_{\mathrm{sh}}+2$ and the phase lock $e_3\ge e_{\mathrm{sh}}+3$. Explicit counterexamples at the sealed boundaries. Clause 2 holds. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: Wrong; parity threshold rises to $e_3\ge e_{\mathrm{sh}}+2$, phase to $e_3\ge e_{\mathrm{sh}}+3$, sharp by R11's gadgets; successors S3871, S3872, S3873.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: prose mention of S2641; phases are S2401.

@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 234-hypergraph, k5, quintic-dicke, stabilizer-rank]
-uses: [S2683, S2952, S3091, S3330, S3331, S3335]
+uses: [S2683, S2952, S3331, S3335, S3670, S3671, S3932]
 related: [S3337, S3338]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
@@ -27,3 +27,5 @@ Let $k = 5$ ($e_{\max} = 4$) and let $\psi \in \mathcal{D}_5(\mathbb{F}_2^n)$ ha
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Unverifiable: "Type (3+1)" cells impossible; route Thm 5.2(2) breaches S3080's degree condition
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; Type (3+1) cells empty, rests on S3335.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3091 to S3932.

@@ -11,6 +11,7 @@ tags: [dicke, k7, ambient-subflat, shell-stratified, shifted-cutoff, 4-cells]
 uses: [S0052, S0620, S0740, S2260, S3004, S3260, S3261, S3262, S3264, S3265, S3266, S3267, S3271]
 related: [S0622, S3103, S3273]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3625
 statement_sha: 3550b8944d8d0a7f
 ---
 
@@ -30,6 +31,9 @@ In `S3262` and `S3263`, the telescoping definition of $\widetilde{D}_{T,a}^{(4)}
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): $T_*^{(4)}(e_{\mathrm{sh}})$ formula wrong for odd $e_{\mathrm{sh}}$; absorption condition fails when $\Delta_3>\Delta_4+3$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-01-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: ceiling $T_*$ replaces the floor formula and S3625 takes $d\ge\max(T_3+2,T_4+3)$, repairing absorption for $\Delta_3>\Delta_4+3$.

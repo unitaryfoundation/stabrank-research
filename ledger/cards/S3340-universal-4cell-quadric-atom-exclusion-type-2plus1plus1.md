@@ -2,15 +2,16 @@
 id: S3340
 title: Universal 4-Cell Quadric-Atom Exclusion on Type 2+1+1 Cells
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [gaussian-integers, symplectic-geometry, quadric-atoms, 4-overlap, bent-cover, valuation-stratification]
-uses: [S2680, S2683, S2860, S2861, S2941, S2942]
+uses: [S2680, S2683, S2860, S2861, S2941, S3840]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3681
 statement_sha: 717720c61c29928e
 ---
 
@@ -46,3 +47,5 @@ Multiplying the deep/shallow balance identity $\sum_{j=1}^4 \varpi^{e_1 - e_j} u
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): verdict Overclaimed: parts 1,3 and half of 2 correct; $\gamma_{12}$ "$\varpi^3$-lift" unproved with wrong valuation
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: parts 1, 2 first sentence and 3 are S3681 at $m=4$, true as sealed; only the ill-defined $\gamma_{12}$ clause fails.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

@@ -6,7 +6,7 @@ status: proved
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["step-digraph", "dag", "unit-holonomy", "phantom-collapsible", "01-depth"]
-uses: [S2505, S2506, S2507, S3523, S3524, S3525]
+uses: [S2505, S2507, S3525, S2204, S3726]
 title: Unit-holonomy DAG theorem for phantom-reduced m-cell depth-step digraphs
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
 statement_sha: b27529ff1fe43aa5
@@ -30,3 +30,5 @@ After recursive local phantom-pair collapse (`S3524`), every effective 2-cell en
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Minor: DAG claim tautological; cite S2204 Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: step bound comes from termination of S3726, not from the false $\delta_{34}$ clause.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: per-edge $\delta\in\{1,2\}$ is not in S2506; it comes from phantom reduction.

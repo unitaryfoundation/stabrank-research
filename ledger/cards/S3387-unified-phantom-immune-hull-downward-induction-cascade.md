@@ -3,11 +3,11 @@ id: S3387
 aliases: [S3387]
 kind: theorem
 title: Unified phantom-immune hull downward-induction cascade with double codimension drop and collapsed degree overhead
-status: stated
+status: refuted
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2422, S2783, S2983, S3160, S3164, S3204, S3380, S3381, S3382, S3383, S3384, S3385, S3386]
+uses: [S2422, S2783, S3381, S3382, S3383, S3384, S3385, S3386, S3866, S3970, S3971, S3981, S3982, S3987, S4022, S4023]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103]
@@ -56,7 +56,13 @@ Synthesizes Agent 35's Hull-Level Active-Cell Kraft Law and Double Codimension D
 
 Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md` (Section 8, Theorem 8.1) and verified in `scripts/r32_07_unit_modulus_cascade_verify.py` (Suite 5).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-07-report.md`, under this card.
+
 ## History
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07): verdict Gap: proof is "combine"; inherits S3384; Branch A on $F_*$ possible
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: clause (1) excludes all type-S3384 supersets, but Lemma 0 with deep $T$ and E1 puts them in $\mathcal{N}_{\mathrm{vis}}$; clause (3) has only a combine proof.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2983 re-pointed to S3866; cites clause 2 only.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: route line 366 cites only $g_T^H\equiv g_{T_{\mathrm{red}}}^H$ and the support inequality S3982(1); refuted on its own account (succ-07).
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: S3204 maps to S4022, S4023.

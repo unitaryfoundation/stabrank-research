@@ -3,7 +3,7 @@ id: S3026
 aliases: [S3026]
 kind: theorem
 title: Multi-level outer-branch-free recursive additive hub-absorption tree and multiplicity escalation
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2346]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: []
 tags: [dicke, recursive-hub-tree, additive-hub-bound, multiplicity-escalation, outside-layer, round31]
+superseded_by: S3883
 statement_sha: a1cc8664b7886ce5
 ---
 
@@ -36,6 +37,10 @@ Generalizes [[S2889]] from a 1-level list of $B$ hubs to a multi-level recursive
 
 Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 4.3 (Theorem 4.2).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R12.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Wrong. Clauses (1), (2) correct with root convention $F_{\mathrm{prop}}^{\mathrm{deep}}(F_{\mathrm{root}})=H_{\mathrm{deep}}$. Clause (3) false: $g_J\equiv0$ does not remove discrepancy; a 3-term null relati
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: Wrong; clause (3) false by R12's counterexample, no successor; clause (1) is S3883 with the slicing inequality as hypothesis, clause (2) is S3884 for non-root nodes.

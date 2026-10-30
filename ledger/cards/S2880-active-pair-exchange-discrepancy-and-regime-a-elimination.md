@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S2240, S2242, S2342, S2343, S2344, S2401]
+uses: [S0001, S0047, S0052, S2240, S2242, S2342, S2343, S2401, S0041]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346]
@@ -38,3 +38,4 @@ Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Sectio
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: the Type II step cites S2344(3) and S2401(2) at gap $\ge3$; S2401(2) suffices and is already in uses.

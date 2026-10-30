@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [round32, unit-pivot, 234-hypergraph, forest-collapse, congruence-fusion, triangular-elimination]
-uses: [S3085, S3089, S3323, S3324, S3328]
+uses: [S3085, S3323, S3324, S3328, S3928, S3664, S3667]
 related: [S3331, S3335]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3670
 statement_sha: 43141835a9f75e37
 ---
 
@@ -37,6 +38,10 @@ Let $\mathcal{F}_{234} \subset \mathcal{E}_{234}$ be any maximal sub-hypergraph 
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): $d_u\in\varpi^{-e_{\mathrm{sh}}}R$ inconsistent with root-deep shifts; hyperedges lack branch labels
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-04-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: literal text vacuous and intended reading false; S3670 states the intended theorem with branch-labelled edges and an explicit triangular condition.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3089 to S3928, S3664, S3667.

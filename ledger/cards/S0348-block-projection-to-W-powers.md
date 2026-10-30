@@ -3,14 +3,14 @@ id: S0348
 aliases: [S0348]
 kind: theorem
 title: block projection: chi(D^(km)_k) >= chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)
-status: proved
+status: deprecated
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004]
 related: [S0063, S0032, S0320]
 proofs: [writeup/series/07_fidelity_and_blocks.tex]
 referees: []
-superseded_by:
+superseded_by: S3796
 tags: [Dicke, W-state, fidelity]
 statement_sha: 963c55c71ac67d01
 ---
@@ -30,3 +30,5 @@ Note 7, Theorems 1 and 4, Corollary 2, Proposition 3. A postselected map sends $
 ## History
 
 - 2026-10-02 card created from Note 7 of the Dicke series.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R01.md`): Overclaimed. $F(W_n)=9/(4n)$ sealed without range; false at $n=1,2$, where $F=1$. Proof gives $n\ge3$ (S0032). All other clauses proved. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: Overclaimed by a missing range only; S3796 has $n\ge3$ on $F(W_n)$; compound form kept so S2440, S3426 re-point with no other change.

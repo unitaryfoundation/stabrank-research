@@ -4,7 +4,7 @@ aliases: [S2946]
 slug: parity-hull-active-cell-kraft-and-sharpened-downward-induction
 kind: theorem
 title: Parity-hull active-cell Kraft inequality and 2(m-1)-step downward induction for arbitrary mu0
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -16,6 +16,7 @@ related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [downward-induction, active-cell-kraft, parity-hull, degree-2m-minus-2, arbitrary-mu0, round31, wave3]
+superseded_by: S3843
 statement_sha: 9f2dc11ae0530658
 ---
 
@@ -43,6 +44,10 @@ Sharpens the arbitrary-$\mu_0$ active-cell Kraft inequality and downward inducti
 
 Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Section 4, Theorem 4.3).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R08.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Wrong. Closed form for $d_{\mathrm{cut}}^{\mathrm{par}}(m)$ is false: at $\mu_0=m=2$ recursion gives $T_*+\lceil\log_2M\rceil+4$, closed form $T_*+\lceil\log_2M\rceil+2$. (1) and the recursive bound are prov
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Wrong; false closed form corrected to $(\mu_0-m+1)(\mu_0+m-2)$, successors S3842, S3843; recursion and Kraft clause were sound.

@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2242, S2341, S2342, S2400, S2420, S2620, S2621, S2781, S2842, S2980, S2981, S3160, S3161, S3164, S3380]
+uses: [S2242, S2341, S2342, S2400, S2420, S2620, S2621, S2781, S2842, S3761, S3762, S3767, S3760, S3861, S3970, S3971, S3987]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041]
@@ -50,3 +50,6 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07); every step checked. Remark: all valuations check; (2) cites S2242(2) outside its range, true by direct check
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: shallow clause not used; S3767 repairs the S2242(2) citation; refereed stands.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 re-pointed to S3760, S3861; uses edge only, no citation in text.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: "or phantom-reduced core" needs the deletion identity only, $\rho_{\mathrm{eff}}$ in Branch B is the definition, and the route proof does not invoke S3161.

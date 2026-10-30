@@ -4,17 +4,17 @@ aliases: [S2958]
 slug: hybrid-acell-and-relative-phase-mobius-pruning-comparison
 kind: proposition
 title: Hybrid comparison of 2-adic zero-crosstalk pruning and valuation-free parity-hull Boolean Mobius pruning
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S2140, S2420, S2423, S2620, S2621, S2623, S2940, S2942, S2945]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S2140, S2420, S2423, S2620, S2621, S2623, S2940, S3840, S3841]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
-referees: []
+referees: [attacks/round35-repair/referee-R09.md]
 tags: [boolean-mobius-pruning, valuation-free, parity-hull, degree-2m-minus-2, hybrid-comparison, round31, wave3]
 statement_sha: baf01ae02bae4e47
 ---
@@ -41,3 +41,5 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Minor. Route 17's proof of `S2623`(2) reruns on parity subflats via `S2945`(1), `S2940`(3). Clause 2 matches `S2942` only at $e_{\mathrm{sh}}=0$, $a_{N_{\mathrm{eff}}}=a_N$. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: S2942, S2945 re-pointed; clause 1 needs S2945(1) only, clause 2 is a comparison, at $\mu_0=7,8$ read the S3840 ceiling.

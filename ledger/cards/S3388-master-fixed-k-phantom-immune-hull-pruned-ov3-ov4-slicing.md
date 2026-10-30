@@ -7,10 +7,10 @@ status: stated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2802, S2805, S2985, S3160, S3164, S3166, S3167, S3205, S3380, S3381, S3382, S3383, S3384, S3385, S3386, S3387]
+uses: [S3381, S3382, S3383, S3385, S3700, S3701, S3702, S3864, S3970, S3981, S3987, S4018, S4021, S4024, S3878, S3983, S3984, S3985]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103]
+related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S2802, S2805]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
 superseded_by:
@@ -61,3 +61,9 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07): verdict Unverifiable: no proof; two different $T_*$ definitions; $M$-free bound needs an unstated basis choice
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: stays stated, no proof exists; missing an $M$-free bound, one $T_*$ and the basis choice; S3386, S3387 keep it tainted.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2985 re-pointed to S3864; card already stated, generic citation.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: stays stated: clause 2 needs single-component cores at every depth and S3985 gives depth $\ge e_{\mathrm{sh}}+5$ only; missing depths $e_{\mathrm{sh}}+3$, $e_{\mathrm{sh}}+4$.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: S3205 maps to S4024, and the $b^*$ on $F_*(T)$ cited to S3205 is S4018, S4021.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2802 bullet is S3878, since a high in-layer hull lies in the full hull; S2805 is only in the Description. Stays stated.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: S3166 to S3983, S3984, S3985; S3386, S3387 dropped, refuted with no successor. Stays stated: the dimension bounds of (1), (2) have no proof; depths $e_{\mathrm{sh}}+3$, $+4$ missing.

@@ -14,6 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S3549, S0001, S0004]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [reduction, dicke, quintic-dicke, super-quadratic, s3549, s0045, s0622, s0023]
+superseded_by: S3743
 statement_sha: 8668340530023bcd
 ---
 
@@ -33,6 +34,9 @@ Applying Conjecture [[S3549]] yields $M_{\mathrm{mod}} \cdot D_5(T_*) \ge \delta
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): "$\min\{n^2,\dots\}=\Omega(n^5/\log^5n)$" impossible; proof gives only $\chi>n^2$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-13-15-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: $\min\{n^2,\dots\}=\Omega(n^5/\log^5n)$ is false; S3743 is the correct min, Hilbert measure, tied cutoff.

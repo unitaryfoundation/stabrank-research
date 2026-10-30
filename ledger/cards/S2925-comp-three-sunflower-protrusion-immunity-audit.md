@@ -3,7 +3,7 @@ id: S2925
 aliases: [S2925]
 kind: computation
 title: Computational verification of 3-sunflower protrusion and codimension-1 puncture immunity for k in 2, 3, 5
-status: proved
+status: refereed
 priority: normal
 created: 2026-10-22
 date: 2026-10-22
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S0338, S0351, S2149]
 proofs: [attacks/round31-argon/32-computational-wave2-dicke-ov3.md#sec-3, scripts/round31_wave2_dicke_ov3.py]
-referees: []
+referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
 tags: [computation, sunflower, protrusion, puncture-immunity, round31-wave2]
 statement_sha: 88a6adbdeaef4d5b
@@ -34,3 +34,4 @@ Verified in `scripts/round31_wave2_dicke_ov3.py` (Experiment 3) and documented i
 ## History
 
 - 2026-10-22 created and verified in round 31 wave 2 by Agent 32.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Minor. Script tests the card; 0 exceptions entailed by S2924. 5,040 planted triples counted twice, so 42,770 is instances. Totals not re-run; route has totals and a row subset, no log. |

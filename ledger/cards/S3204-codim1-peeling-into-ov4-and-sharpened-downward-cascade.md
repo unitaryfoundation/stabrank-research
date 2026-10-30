@@ -3,7 +3,7 @@ id: S3204
 slug: codim1-peeling-into-ov4-and-sharpened-downward-cascade
 title: Codimension-1 Hyperplane Peeling into Deeper Overlaps and Sharpened Downward Overlap Cascade
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [round-31, wave-3, codim1-peeling, downward-induction, multi-overlap, layer-cell-hull, grassmannian-slicing]
 uses: [S0001, S0004, S0052, S0065, S2240, S2422, S2760, S2761, S2780, S2781, S2782, S2783, S2784, S2801, S2821, S2842, S3200, S3201, S3202, S3203]
@@ -12,6 +12,7 @@ proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md
 scripts: [scripts/r31_46_grassmannian_ov4_elimination_verify.py]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S4022
 statement_sha: f783192ea21221b4
 ---
 
@@ -46,3 +47,12 @@ Then:
 ## Proof
 
 See Section 5 (Theorem 5.1) of `attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md`. Verified in `scripts/r31_46_grassmannian_ov4_elimination_verify.py` (Suite 5).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R19.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Wrong. Clause 1 "contradicting $\Lambda_k$-capture" is false: survivors may lie in $U_{\le T_*}$ (explicit decomposition). Clause 2 sums are right given the route's $b_{\mathrm{deep}}^*$; S2783(4) does not e
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: clause 1 bullet 3 is false; clause 2 sums rest on S3202, S3203 and on a nonexistent S2783(4); successors S4022, S4023.

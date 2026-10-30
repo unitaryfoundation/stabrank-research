@@ -2,15 +2,16 @@
 id: S3092
 title: "Pruned Shell-Stratified Cubic Dicke Reduction at k = 3"
 kind: proposition
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, k3, cubic-dicke-reduction, shell-stratified-slicing, component-collapse]
-uses: [S0001, S0041, S0164, S2260, S2643, S2669, S2671, S2802, S3080, S3081, S3085, S3086, S3087, S3089, S3090]
+uses: [S0001, S0041, S0164, S2260, S2643, S2669, S2671, S3085, S3086, S3087, S3089, S3090, S3921, S3922, S3750, S3923]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Specialize the pruned 2-3 forest layer-slicing reduction to k = 3, sharpening S2671."}
+superseded_by: S3933
 statement_sha: beb0c234e8ea44ed
 ---
 
@@ -33,3 +34,13 @@ Combine the cubic shell-stratified layer slicing theorem (`S2671`) with the 2–
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Corollary S3092).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R15.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Wrong. CE-A at $k=3$ refutes clause 1. Also $\mathcal E_1^{\mathrm{pruned}}$ is undefined, S2671 is the $k=5$ card, and carry degree 4 exceeds $k-1=2$. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong by CE-A at $k=3$; S3931 has no degree hypothesis, so S3933 is an instance.

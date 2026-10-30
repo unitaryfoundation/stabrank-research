@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2341, S2342, S2400, S2420, S2620, S2621, S2683, S2801, S2842, S2906, S2980, S2981, S3160, S3164, S3203, S3380, S3381]
+uses: [S2341, S2342, S2400, S2420, S2620, S2621, S2683, S2842, S3381, S3761, S3762, S3760, S3861, S3970, S3971, S3987, S4019, S4020]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041]
@@ -47,3 +47,9 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07): verdict Minor: hierarchies checked; undefined symbols; (4) "$\le5$" transferred without argument Status unchanged.
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: valuation arguments on $\Sigma_T$; no $m\le3$ clause of S2981 used.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 re-pointed to S3760, S3861; uses edge only, no citation in text.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: the parenthesis needs the deletion identity only, no rank clause is used, and S3164 gives the indicator definition only.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: (3)(a) needs S4019; sealed (4) has no proof against sealed S3203, and means route 46 Thm 4.2(2), which holds with the $\Phi_T$ of S4020.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; neither the card nor route 07's proof of it cites S2801.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 07 never cites S2906; edge dropped, status unchanged.

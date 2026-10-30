@@ -2,14 +2,14 @@
 id: S2544
 kind: theorem
 title: "Pair-Web Slicing Specialization for Dicke Layers k = 2 and k = 3"
-status: refereed
+status: stated
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2243, S2244, S2543]
+uses: [S2243, S2543]
 assumes: []
 concludes: []
-related: [S0338, S0351, S1125]
+related: [S0338, S0351, S1125, S3832]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, second-layer, third-layer, pair-web-slicing, superlinear-lower-bound]
@@ -29,3 +29,7 @@ Let $D^n_k = \sum_{l=1}^M \tau_l \mathbf{1}_{A_l}$ be an exact stabilizer decomp
 
 ## Description
 By `S2543`, any piece with $d_l^{(k)} \le T_*$ is covered on $\Lambda_k$ by $A_l^{(k)}$ of capacity $\le D_k(T_*)$, and any shallow high piece with $d_l^{(k)} > T_*$ and $\delta_l(T_*-k) \le 2$ has capacity $\le D_k(T_*-2+2) = D_k(T_*)$. For the remaining deep pieces $l \in H_{\mathrm{deep}}$, `S2243` and `S2244` show that every point of $(A_l \cap \Lambda_k) \setminus (U_{\le T_*} \cup E_{\mathrm{ov}}^{(k)})$ lies in a 2-cell slice $(A_l \cap A_{l'}) \cap \Lambda_k$ for some $l' \in H_{\mathrm{deep}}\setminus\{l\}$ with $\dim(A_l \cap A_{l'}) \le T_*$ (or in the zero-containing defect bounded by $D_{k-1}(n)$). Summing capacities gives the two displayed inequalities. At $k=3$, $\binom{|H_{\mathrm{deep}}|}{2} \le M^2/2$ and $\binom{n}{3} - D_2(n) = (\frac{1}{6}-o(1))n^3$, so $(M + M^2/2)D_3(T_*) \ge (\eta-o(1))\binom{n}{3}$ forces $M = \Omega(\sqrt{\eta} n^{3/2}/\log^{3/2} n)$. At $k=2$, $|H_{\mathrm{deep}}| \le \sqrt{\eta}n/(T_*+2)$ implies $\binom{|H_{\mathrm{deep}}|}{2}D_2(T_*) \le (\frac{\eta}{4}+o(1))\binom{n}{2}$, leaving $M \cdot D_2(T_*) \ge (\frac{3\eta}{4}-o(1))\binom{n}{2}$. $\square$
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: missing step: $a_N\approx\log_2n$ is below the S0052 threshold $\log_2\binom nk$, and deep is by $\delta_l$, not valuation. S3832 is the proved form at layer-size threshold.

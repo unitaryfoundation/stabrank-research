@@ -11,6 +11,7 @@ related: [S0045, S2149, S3481, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/12-writeup-dicke-hull-codes-and-sunflowers.md, writeup/dicke_hull_codes_and_sunflowers.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S2560
 statement_sha: b3dd787ff00cf4fc
 ---
 
@@ -58,6 +59,9 @@ Full self-contained proofs of all four parts are given in Section 2 (Definitions
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): $B_\alpha\in V^\perp$ fails for odd swap classes; rigidity "iff" false ($A=\mathrm{span}(e_1+e_2,e_3+e_4)$, $k=2$)
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-10-12-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: no successor; true clauses are S2560, S2720, S2722 and the S2564 proof; coset Parseval true but unused.

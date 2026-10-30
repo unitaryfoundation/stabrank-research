@@ -1,7 +1,7 @@
 ---
 id: S3307
 kind: computation
-status: stated
+status: deprecated
 referees: []
 title: "Computational Verification of Origin-Avoiding Free-Cone Drop-Out, Shifted-Cone Hull Swap Compression, and k=7 Pruned 4-Cell Synthesis (Round 31 Argon, Agent 48)"
 tags:
@@ -28,6 +28,7 @@ related:
   - S3305
   - S3306
 proofs: [attacks/round32-krypton/03-three-regime-cone-swap-rest-on-ov4-k7.md]
+superseded_by: S3650
 statement_sha: 0ab05cb12a8d6ba5
 ---
 
@@ -47,3 +48,4 @@ Verified all algebraic identities, exact $\mathbb{F}_2$ hull swap-compression la
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Overclaimed: script tests S3260-S3266 trivial identities, not S3300-S3306; `uses` backwards
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: tests 3, 4 are arithmetic, tests 1, 2 are sanity checks of S3647, S3650; script ids S3260-S3266 are stale names for S3300-S3306.

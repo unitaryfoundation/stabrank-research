@@ -1,7 +1,7 @@
 ---
 id: S3283
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: Two-Level Pair-to-Triple Stepping-Stone Cascade (A12 -> A123 -> Fr -> Ov5 / Ov6)
 tags:
@@ -20,6 +20,7 @@ uses:
   - S3281
   - S3282
 proofs: [attacks/round32-krypton/02-hub-absorption-on-k7-pruned-ov4.md]
+superseded_by: S3025
 statement_sha: 9e919c19d41736e0
 ---
 
@@ -47,3 +48,4 @@ Combines `S3020(2)`, `S3022(2)`, `S3024` (non-accumulating base threshold $a_N +
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: per-step codimension bound holds only at $s=2$; non-accumulation needs a hypothesis false on non-hub flats
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: (2) is S3025(3)(b), (3) fails past $s=2$, and the card has no use.

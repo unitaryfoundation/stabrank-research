@@ -6,7 +6,7 @@ status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 priority: high
 tags: [single-flat-log-law, mod-2-fibres, quadratic-forms, parity-character, xor-law]
-uses: [S2162, S2462, S2900]
+uses: [S2162, S2462]
 related: [S1908, S2107, S0100]
 proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md]
 date: 2026-10-26
@@ -36,3 +36,4 @@ Substitute $(-1)^{q_l(y)} = 1 - 2 q_l(y)$ into $\sum_l (w_0)_l (-1)^{q_l(y)} = 0
 ## History
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08); every step checked. Remark: every step checked; notational slip
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 08 never cites S2900 in a proof; the fibre identities are S2462; edge dropped, status unchanged.

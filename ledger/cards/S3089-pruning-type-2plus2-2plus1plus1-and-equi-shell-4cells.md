@@ -2,15 +2,16 @@
 id: S3089
 title: "Exact Pruning of Type 2+2, Type 2+1+1, and Equi-Shell 4-Cells in the Shifted-Cutoff Defect Locus"
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, 4-cells, defect-pruning, component-collapse]
-uses: [S0001, S0041, S0164, S2342, S2343, S2401, S2403, S2643, S2644, S3080, S3081, S3085, S3086]
+uses: [S0001, S0041, S0164, S2342, S2343, S2401, S2403, S2643, S2644, S3085, S3086, S3921, S3922, S3750, S3923]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove exact pruning of component-linked Type (2+2), Type (2+1+1), and Type (4) 4-cells from the shifted-cutoff defect locus E_{e_cut+2}."}
+superseded_by: S3928
 statement_sha: bdc066582a3f5992
 ---
 
@@ -38,3 +39,12 @@ For Type $(2+2)$, when $\{l_1, l_2\}$ and $\{l_3, l_4\}$ are each component-lock
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3089).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R15.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Wrong. Clause 2 omits the $+1$ atom of depth $e_1-2$: explicit pure-core point off $\Lambda_k$ at depths $(6,6,4,1)$. Clause 3 fails at $\varpi^{-e}(-3,1,1,1)$ with equal phases. Clause 1(b) contradicts itse
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong; clauses 2, 3 false by R15; Type 2+1+1 lock is S3928, Type 2+2 and Type 4 are succ-04's S3664, S3667.

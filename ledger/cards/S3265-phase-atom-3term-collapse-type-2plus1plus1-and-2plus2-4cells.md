@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, 4-cells, duplicate-hubs, parity-locking, codimension-1]
-uses: [S2801, S2940, S2943, S2944, S3001, S3260, S3261, S3263, S3264]
+uses: [S2940, S2943, S2944, S3260, S3621, S3623, S3626, S3872]
 related: [S0622, S2107, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: 2964ff054bcc6e10
@@ -30,3 +30,6 @@ When $[v_1] = [v_2]$, $q_1 \equiv q_2 \pmod 2$ on $A_{12}$, locking $z_2(x) = b_
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Gap: types by projective class vs S2943 by valuation; S3001(1) misapplied; S2683(3b) hypothesis wrong
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: stays stated; $[v_l]$ undefined and $r_{\mathrm{lock}}\ge2$ unproved, S3001's locks false as sealed; depth clause is the constant-$D$ form.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S3001 re-pointed to S3872; card already stated; one parity per atom only from depth $e_{\mathrm{sh}}+2$, so it must add that hypothesis.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; S2801(1) is a 3-cell lock and never covered this step. Stays stated, missing step: a lock of $z_2$ on a 4-cell off $U_{\le T_*}$.

@@ -2,7 +2,7 @@
 id: S3264
 title: Reduced-Equation Ambient Subflats and Universal Codimension-2 4-Cell Elimination
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 date: 2026-10-26
@@ -11,6 +11,7 @@ tags: [dicke, general-k, ambient-subflat, 4-cells, parity-locking, codimension-2
 uses: [S0052, S2801, S2940, S2943, S2944, S3260, S3261, S3262, S3263]
 related: [S0622, S2107, S3101, S3102, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3626
 statement_sha: 336fd3263aa2d2f9
 ---
 
@@ -33,3 +34,4 @@ When $L_{\mathrm{lock}}(x)$ is non-constant on $A_{1234}$, the 3-equation subfla
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Gap: (1) OK modulo S3261; (2) non-$H_4$ depth bound uncarded, Statement/proof name different pieces
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: threshold $T_*(e_{\mathrm{sh}}+3)$ unavailable since Hadamard atoms carry $e_{\mathrm{sh}}+4$ (S3622); the web is that of S3262.

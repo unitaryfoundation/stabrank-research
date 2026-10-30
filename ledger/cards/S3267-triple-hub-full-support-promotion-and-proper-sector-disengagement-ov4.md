@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, triple-hub, leader-triple, full-support-promotion, 4-cells]
-uses: [S0620, S2940, S2947, S3002, S3025, S3262, S3264, S3266]
+uses: [S0620, S2940, S3002, S3025, S3623, S3626, S3844]
 related: [S0622, S2107, S3103, S3105]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: 9f55170fb89d22dd
@@ -35,3 +35,5 @@ Part (1) follows from $\Omega_T^\circ \subseteq A_T \subseteq A_S$ (`S2947(2)`) 
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Gap: (1) correct; (2) "in exact analogy with S3002/S3025"
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: stays stated; clause 1 is inside S3625, and clause 2's promotion sentence has no proof and its cap needs S3626.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: S2947 re-pointed to S3844, since S3267 needs $\Omega_T^\circ\subseteq A_S$.

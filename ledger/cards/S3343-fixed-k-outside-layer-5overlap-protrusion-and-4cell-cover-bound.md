@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, symplectic-geometry, quadric-atoms, 4-overlap, 5-overlap, bent-cover, tree-surgery]
-uses: [S2680, S2683, S2860, S2861, S2941, S2942, S2943, S3340, S3341, S3342]
+uses: [S2680, S2683, S2860, S2861, S2941, S2943, S3340, S3341, S3342, S3840]
 related: [S0023, S0045, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3690
 statement_sha: db62077b4320f640
 ---
 
@@ -49,6 +50,10 @@ By `S3340` and `S3341`, $\Omega_T^\circ$ is confined to a single quadratic level
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): part 2 cover count fails when $\Omega_T^\circ$ is a point
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05b-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: part 2 count fails for a point and for a full slice, the +1 is false, part 3 vacuous under $U$, part 1 needs $e_1\ge e_{\mathrm{sh}}+3$.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

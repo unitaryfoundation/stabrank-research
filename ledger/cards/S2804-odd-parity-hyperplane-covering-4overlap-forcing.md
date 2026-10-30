@@ -3,7 +3,7 @@ id: S2804
 slug: odd-parity-hyperplane-covering-4overlap-forcing
 title: Odd-parity hyperplane covering on leader-pair flats and 4-overlap density forcing
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [k-general, carry, 2-adic, pair-web, ov3, ov4, odd-parity-hyperplane]
@@ -12,6 +12,7 @@ related: [S2108]
 proofs: [attacks/round31-argon/26-point-anchored-hyperplane-ov3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3874
 statement_sha: 1fab7a9a51df435c
 ---
 
@@ -33,3 +34,12 @@ $$H_{12}^{\mathrm{odd}} := \{x \in A_{12} : \lambda_{l_1}(x) - \lambda_{l_2}(x) 
 ## Proof Sketch
 
 On $H_{12}^{\mathrm{odd}}$, $\lambda_{l_1}(x) - \lambda_{l_2}(x) \equiv \pm 1 \pmod 4$, so $i^{\lambda_{l_1}(x)}\alpha_{l_1} + i^{\lambda_{l_2}(x)}\alpha_{l_2} = i^{\lambda_{l_1}(x)}(\alpha_{l_1} \pm i\alpha_{l_2})$ has 2-adic valuation $\frac{1}{2}$ everywhere on $H_{12}^{\mathrm{odd}}$. By `S2403(1)`, in a 3-cell $T = \{l_1, l_2, l_3\}$ with $e_1 = e_2 > e_3$, this half-integral valuation (corresponding to $2^{2e_1}|g_{12}(x)|^2 \equiv 2 \pmod 4$) can only be compensated by a third state $l_3$ if $\delta = e_1 - e_3 = 1$, i.e., $e_{l_3} = e_1 - 1$ (or $e_{l_3} = e_1$). Outside $Z_{12}^{\mathrm{odd}}$ (which has measure $\le \frac{1}{2}|H_{12}^{\mathrm{odd}}|$), `S0052` prohibits unpunctured points of $H_{12}^{\mathrm{odd}}$, so every point of $H_{12}^{\mathrm{odd}} \setminus Z_{12}^{\mathrm{odd}}$ is covered by $\bigcup_{l_3 \in H_{=e_1-1}\cup H_{=e_1}} (H_{12}^{\mathrm{odd}} \cap B_{l_3})$ or by states from other shelves (which must be further punctured into $\mathrm{Ov}_4(H_{\mathrm{deep}})$ to survive on $\Lambda_k$). Full details in `attacks/round31-argon/26-point-anchored-hyperplane-ov3.md`, Section 5.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X1.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X1.md`): Wrong. Clause 2 dropped $U_{\le T_*}$ and the bound on $\lvert L\rvert$: E4 has no third piece and no $\mathrm{Ov}_4$. W2-E's gadget breaks the hull tail. Clause 1's bullets need $\setminus U_{\le T_*}$. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: strong form S2804(2) falls to the twisted example $c-c\,i^{x_1}-c(1-i)\mathbf 1_{\{x_1=1\}}\equiv0$; S2804(1) is true but unused alone; successor S3874.

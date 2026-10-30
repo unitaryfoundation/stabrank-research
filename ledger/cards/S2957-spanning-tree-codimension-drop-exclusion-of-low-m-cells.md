@@ -4,17 +4,17 @@ aliases: [S2957]
 slug: spanning-tree-codimension-drop-exclusion-of-low-m-cells
 kind: theorem
 title: Spanning-tree codimension drop and pairwise-disjoint Kraft cap excluding low-dimension m-cells
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2345, S2484, S2801, S2940, S2942, S2944]
+uses: [S0001, S2940, S2944, S3840, S4061]
 assumes: []
 concludes: []
 related: [S2108, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
-referees: []
+referees: [attacks/round35-repair/referee-R09.md]
 tags: [spanning-tree, codimension-drop, branching-cap, pairwise-disjoint-punctures, general-m, round31, wave3]
 statement_sha: 02635f48fab291a0
 ---
@@ -38,3 +38,8 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Minor. Clause 1 is `S2345`(2) plus fibre dimension, reading $r_{\lambda,\mathrm{rel}}(T)$ as $\mathrm{rank}\,\Lambda_T^{\mathrm{rel}}$; clause 2 is `S2944`(3) at $m-1$. Both re-derived. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: comes through S2944(3) and S2345(2).
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; clause 2 comes through S2944(3), clause 1 through S2345(2) (R09).
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 1 cites S2345(2) by name, which stands and is S4061.

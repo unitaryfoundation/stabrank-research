@@ -2,12 +2,12 @@
 id: S2904
 kind: theorem
 title: "Single-flat log law at M=7 and M=8 via mod-2 fibre rank and nullspace reduction"
-status: refereed
+status: stated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S0425, S0500, S0544, S2162, S2221, S2460, S2461, S2462, S2464, S2465, S2466, S2900, S2901, S2902, S2903]
+uses: [S0100, S0425, S0500, S0544, S2162, S2221, S2462, S2901, S2902, S2903, S3786, S3787, S3790, S3795, S4070]
 assumes: []
 concludes: []
 related: [S2107]
@@ -27,3 +27,9 @@ Let $V = \mathrm{span}_{\mathbb{Q}(i)}(\tau_1, \dots, \tau_M)$ be a single-flat 
 ## Proof
 
 Claim (1) is `S2902`. For (2), on $F_0 = K$ we have $S|_K \equiv 0$, so $t|_K = A_{M-1} c'_{-l_*} \in R^K$. By `S2162` and `S2901`, all 8 maximal rank-6 dual sets at $k = 3$ and all 37 maximal rank-7 dual sets at $k = 4$ satisfy $\epsilon_{\mathrm{char}}(P_z) = 4$ with subflat atoms in $K$, so by `S2900`(3) subtracting a subflat character ray in $D_0^{-1} L_{\mathrm{char}}^{\mathrm{sub}}(\tilde{V}_0) \subseteq L_{\mathrm{char}}(V)$ clears $\varpi^4 c'$ into $R^M$, leaving $\varpi^4 c_{l_*} S(x) \in R$ on $A$. For $w_0 = e_j - e_k$, $\min_{x : S(x) \ne 0} v_\varpi(\tau_j(x) - \tau_k(x)) \in \{1, 2\} \le 2$, giving $\varpi^6 c_j \in R$. For $w_0 = e_{j_1} - e_{j_2} - e_{j_3} + e_{j_4}$, either $\min_{x : S(x) \ne 0} v_\varpi(S(x)) \le 2$ or $S(x) \in \{0, \pm 4, \pm 4i\}$ on $A$, where $\psi = \frac{1}{4} S \in S(V)$ absorbs $\varpi^4$ exactly as in `S2465` Subcase 2c. Claim (3) follows from `S2903`(1), `S2460`, `S2461`, and `S2464`. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X3.md`): Gap. (2) at $\varepsilon(A_{M-1})\ge6$ rests on S2900(3), false as sealed; the $\varpi^4$ claim at $M=8$ would force $a_{\max}\le4$ on real $M=7$, in no card. (3) has no proof. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: (2) weight-4 and (3) unproved; S3795 is weaker than the cited Subcase 2c, S3787 adds (H); clause (1) is S2902, weight-2 is S3794.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: S2900(1) to S4070. Stays stated: the step of (2) that cites S2900(3) has no replacement, rays on $K$ need not lift to $A$.

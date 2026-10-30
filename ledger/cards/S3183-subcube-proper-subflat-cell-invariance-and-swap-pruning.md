@@ -3,7 +3,7 @@ id: S3183
 aliases: [S3183]
 kind: theorem
 title: Proper-subflat cell invariance and singleton-pinning swap-dimension pruning on coordinate subcubes
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-4]
 referees: []
 tags: [dicke, coordinate-subcube, singleton-pinning, swap-dimension-pruning, downward-induction, round31]
+superseded_by: S3996
 statement_sha: 41d232d7fdd32e67
 ---
 
@@ -37,6 +38,10 @@ Transfers [[S2761]]–[[S2763]] to any coordinate subcube $\mathcal{Q} \cong \ma
 
 Proved in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md` Section 4 (Theorem 4.1) and verified across 2,509 active $\mathrm{Ov}_3$ cell points in `scripts/r31_45_subcube_self_reduction_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R18.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 45.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Wrong. (1) and the $g_{\mathrm{full}}\equiv0$, $r_{\mathrm{eff}}=r$ cases proved. Deep-web $r_{\mathrm{eff}}=0$ case false: phantom deep pair on $B$, $n=30$, gives $\dim E_{\ker}=27>15$. |
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: the deep-web case of $r_{\mathrm{eff}} = 0$ is false ($n = 30$ example) and dropped, with no deep successor; successors S3995, S3996.

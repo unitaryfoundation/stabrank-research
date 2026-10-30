@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S2100, S2480, S2483]
+uses: [S0100, S2100, S2480]
 assumes: []
 concludes: []
 related: [S2108, S2149, S2481, S2484, S2545, S2781, S2782]
@@ -41,3 +41,4 @@ Establishes the point-anchored counterpart of `S2480`: instead of fixing a direc
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.

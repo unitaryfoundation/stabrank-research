@@ -1,0 +1,38 @@
+---
+id: S3708
+aliases: [S3708]
+kind: theorem
+title: Factor-M-free Erdos-Rado bound on the non-vanishing part of a hub
+status: proved
+priority: normal
+date: 2026-10-30
+round: attacks/round35-repair
+uses: [S3124, S3703, S3707]
+assumes: []
+concludes: []
+related: [S3367, S3369, S3706]
+proofs: [attacks/round35-repair/succ-07-note.md#sec-6]
+referees: []
+superseded_by:
+tags: [round35, dicke, multi-cell-sunflower, erdos-rado, factor-M-free]
+lean:
+statement_sha: c1281309b2487f57
+---
+
+## Statement
+
+In the setting of [[S3707]], let $A_{T_0}^{(k)} := \mathrm{aff}_{\mathbb{F}_2}(A_{T_0} \cap \Lambda_k)$ and $d := \max_{l' \in H \setminus T_0} \dim(A_{T_0}^{(k)} \cap A_{l'})$ (with $\dim\emptyset = -1$ and $d := -1$ if $H = T_0$). Let $E \subseteq A_{T_0} \cap \Lambda_k$ be such that $g_{T_0}^H|_{\mathrm{aff}_{\mathbb{F}_2}(\mathcal{X})} \not\equiv 0$ for every sunflower $\mathcal{X} \subseteq E$ of size at least $3$, and put
+$$B := \max(T_*, d) + 3(m_0 - 1) + \lceil\log_2 M\rceil + 3.$$
+Then $E$ contains no sunflower of size $B + 1$, and $|E| \le k!\, B^k$.
+
+## Description
+
+Successor of S3367(3), with $\psi_*(m_0)$ replaced by $3(m_0 - 1)$ for the reason given in S3707. The set $E$ need not avoid $U_{\le T_*}$ or lie in a $\mu$-overlap; the sealed $E^{\mathrm{np}}(A_{T_0}, \mu)$ is the special case. There is no factor $|H \setminus T_0|$: a sunflower may have its petals in different cells, and the single flat $l^*$ of S3707 bounds them all. This is the form S3369 sums over hubs.
+
+## Evidence
+
+Proof in `attacks/round35-repair/succ-07-note.md` Section 6.
+
+## History
+
+- 2026-10-30 created in round 35 by agent succ-07.

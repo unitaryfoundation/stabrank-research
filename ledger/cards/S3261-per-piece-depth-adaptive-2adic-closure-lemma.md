@@ -11,6 +11,7 @@ tags: [dicke, general-k, 2-adic, flat-closure, per-piece-threshold, multi-depth-
 uses: [S0052, S0425, S2464, S2683, S2944]
 related: [S0622, S2107, S3101, S3105]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3621
 statement_sha: eb1561fe3c11a1f6
 ---
 
@@ -35,6 +36,10 @@ In the $\varpi^{e_{\max}}$-scaled pairing $\varpi^{e_{\max}} \widetilde{G}_{\mat
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): $a_N:=v_2(\chi_{\mathrm{odd}})$ where S0052/S0620 need $\lceil\log_2|\Lambda\setminus U|\rceil$; "Consequently" clause refuted by $\tilde G=\mathbf 1_{x\supseteq x_*}$, $U_{\mathrm{lo}}=\emptyset$ (pairing needs $\tilde G=0$ off $S_t$, violated by every correction flat); (2) cites S2944(1), a puncture law
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-01-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: exactness, threshold and clause (2) all fail; per-piece closure is now S3620, S3621 and the per-atom depth law S3622.
+- 2026-10-30 round 35: a second counterexample, on the threshold, at $k=3$, $n=7$, is in attacks/round35-repair/succ-01-note.md section 2.

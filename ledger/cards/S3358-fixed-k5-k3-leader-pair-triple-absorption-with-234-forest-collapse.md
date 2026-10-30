@@ -6,7 +6,7 @@ status: refuted
 referees: []
 priority: normal
 tags: [gaussian-integers, symplectic-geometry, k5-frontier, k3-frontier, spanning-forest, 4-overlap]
-uses: [S2680, S2683, S2860, S2941, S2942, S3060, S3061, S3062, S3346, S3348, S3351, S3356]
+uses: [S2680, S2683, S2860, S2941, S3060, S3061, S3062, S3346, S3348, S3351, S3356, S3840]
 related: [S0023, S0045, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -28,6 +28,10 @@ At $k=3$, $2k = 6$, so $\dim(V_{12}) \le 4$ and $\dim(\ker \ell_{12}) \le 3$, fo
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): same toy model
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05b-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: toy ranges, $r_{12}\le2$ false by S3689 with $r=3$; true content is S3346; no successor.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

@@ -3,7 +3,7 @@ id: S3205
 slug: fixed-k-ov3-ov4-elimination-master-slicing-k3-k5-k7
 title: Master Point-Anchored Grassmannian Slicing and Ov3/Ov4 Elimination Table for Fixed k in {3, 5, 7}
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [round-31, wave-3, fixed-k, k3, k5, k7, ov3-elimination, ov4-elimination, grassmannian-slicing, layer-cell-hull]
 uses: [S0001, S0004, S0052, S0065, S2240, S2422, S2760, S2761, S2780, S2781, S2782, S2783, S2784, S2801, S2821, S2824, S2842, S3200, S3201, S3202, S3203, S3204]
@@ -12,6 +12,7 @@ proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md
 scripts: [scripts/r31_46_grassmannian_ov4_elimination_verify.py]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S4024
 statement_sha: 2eda9cf6bcc06da6
 ---
 
@@ -48,3 +49,12 @@ Let $n \ge 5$ and let $A$ be a gap-free canonical hyperplane realization over $\
 ## Proof
 
 See Section 6 (Theorem 6.1) of `attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md`. Verified in `scripts/r31_46_grassmannian_ov4_elimination_verify.py` (Suite 5).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R20.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Wrong. Clause 2: 2-cell on $\mathrm{Odd}(\mathbb{F}_2^6)\times\{0\}$, $k=3$, $d_*=5=d_{\mathrm{tr}}$, $r_1=0$, $g=e_2$, unpunctured. Theorem 6.1 is a different theorem; $d_{\mathrm{tr}}$ undefined anywhere. 
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: a different theorem from route Thm 6.1, clause 2 false, $d_{\mathrm{tr}}$ undefined; successors S4024, S4025, (2)(c) is in S4013, (1) is S3879.

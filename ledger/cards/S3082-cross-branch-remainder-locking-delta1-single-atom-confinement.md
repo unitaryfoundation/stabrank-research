@@ -2,15 +2,16 @@
 id: S3082
 title: "Cross-Branch Remainder Locking and Single-Atom Confinement for Gap-One 3-Cells"
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, 3-cells, gap-one, cross-branch-locking, atom-confinement]
-uses: [S0001, S0041, S0164, S2343, S2401, S2402, S2682, S2683, S3081]
+uses: [S0001, S0041, S0164, S2343, S2401, S2402, S2682, S2683, S3750, S3923]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove cross-branch remainder locking on delta = 1 3-cells between Q_12(+i) and Q_12(-i), establishing either extra leader congruence modulo varpi^{-(e_sh+1)} R or single-atom confinement."}
+superseded_by: S3924
 statement_sha: 366f55d41ae2eb74
 ---
 
@@ -37,3 +38,12 @@ From Theorem `S3081`(2), $\eta_3 = -(-1)^{\varepsilon_1}i^{s_{12}}$ and $\eta_4 
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3082).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R14.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Wrong. Residue bullet false ($c_1=c_2=\varpi^{-4}+1$, $c_3=\varpi c_1$: $g_1=1$, $g_3=\varpi$); clause 2 fails for unnormalized third piece; sketch's $\eta$ algebra false. True under route normalization. |
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong; residue bullet false, unnormalized third piece fails; S3924 has the difference formula and leader congruence; route's moreover $\epsilon_{12}=0$ dropped, exponent one short.

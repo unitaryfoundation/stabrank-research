@@ -3,18 +3,19 @@ id: S2889
 aliases: [S2889]
 kind: theorem
 title: Outer-branch-free additive hub-coverage decomposition and outside-layer discrepancy confinement
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S2363, S2422, S2880, S2882, S2883]
+uses: [S0001, S0047, S2422, S2880, S2882, S2883]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346, S2887, S2888, S2890]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S2887, S2888, S2890, S4044]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-5, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, additive-hub-bound, discrepancy-splitting, outside-layer, round31]
+superseded_by: S3883
 statement_sha: f73629539e40ac93
 ---
 
@@ -36,6 +37,11 @@ Demonstrates that because $h_S(k) = |S|$ for $S \subseteq \Lambda_k$, the in-lay
 
 Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Section 5.3 (Theorem 5.3).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X2.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X2.md`): Wrong. (3) false: R12's example holds at $n=64$, $k=2$: $E_0\setminus\Lambda_2\subseteq\Delta_3^{\mathrm{out}}$, dimension 62 against cutoff 37. (2) false by the $n=12$ example. (1) stands. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: clause (3) false, R12's S3026 example, $E_0\setminus\Lambda_k\subseteq\Delta_3^{\mathrm{out}}$ on a flat of dimension $n-2$; clause (2) inherits S2883(2); Evidence in attacks/round35-repair/referee-R12.md.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: keeps superseded_by S3883; S4044 is the form with $(B+1)M$; (1) has no user left, so no card.

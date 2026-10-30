@@ -2,13 +2,14 @@
 id: S3524
 slug: recursive-phantom-pair-collapse-and-no-gap-ge-3-theorem-m-cells
 kind: theorem
-status: proved
+status: refuted
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["m-cells", "phantom-collapse", "no-gap-3", "parity", "01-depth"]
-uses: [S2502, S3521, S3523]
+uses: [S3521, S3523, S2501]
 title: Recursive phantom-pair collapse and No-Gap->=3 theorem on m-cell hypergraphs
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S3726
 statement_sha: 9c699dcdc8a6f128
 related: [S0925]
 ---
@@ -27,6 +28,12 @@ Part (1) follows by multiplying $\sum_{l \in T_{\mathrm{red}}} c_l s_l(x) \in \{
 ## Source
 - `attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md`, Theorem 1.5.
 
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Minor: uses only the $d=3$ instance of S3521(3); stopping rule inconsistent but conclusion holds Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: sealed clause 2 states the conclusion on $W_T$, which Example E refutes (depths $(4,4,1,1)$, ratio $(-1)^{q_0}$ on $W_T$); clauses 1, 3 hold; successor S3726.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 is S2501(2); otherwise with succ-14.

@@ -13,6 +13,7 @@ tags:
   - k7
 uses: [S2140, S3104, S3282, S3283, S3284]
 proofs: [attacks/round32-krypton/02-hub-absorption-on-k7-pruned-ov4.md]
+superseded_by: S3643
 statement_sha: 35ab59c6b40edc92
 related: [S0023, S0622, S3103]
 ---
@@ -38,6 +39,9 @@ By `S2140`, $D_7(d_3^*) = \Theta((\log n)^3)$. Substituting the hypothesis into 
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): "S3103 holds" does not follow from a bound on a smaller pruned set; sharpening is the false $D_7$; hypothesis uncarded (needs `assumes`)
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-0203-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: S3103 holds is dropped, rate is $(\log n)^{7/3}$, hypothesis is now the Hilbert-count conjecture S3642, reaching S0622 by S3643, not S3103.

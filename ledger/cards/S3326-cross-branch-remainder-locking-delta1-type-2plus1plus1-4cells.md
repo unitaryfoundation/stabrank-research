@@ -2,15 +2,16 @@
 id: S3326
 title: Cross-Branch Remainder Locking at Valuation Gap Delta Equal to 1 for Type 2+1+1 4-Cells
 kind: lemma
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus1plus1, cross-branch-locking]
-uses: [S3088, S3320, S3324, S3325]
+uses: [S3320, S3324, S3325, S3927]
 related: [S3330, S3331]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3674
 statement_sha: f0b0f1cd42c83357
 ---
 
@@ -25,3 +26,5 @@ and is eliminated with zero crosstalk by a single rank-1 piece $g_{T,b'}(x)$ of 
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Gap: identity trivial under its hypothesis; $b''$ clause unproved; route Lemma 1.3 has a sign error
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: hypothesis $\eta_{b'}=i\eta_b$ contradicts S3661, so the card is vacuous; S3674 is the sign-corrected Lemma 1.3.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3088 to S3927.

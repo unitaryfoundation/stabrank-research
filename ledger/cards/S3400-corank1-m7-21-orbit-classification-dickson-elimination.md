@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [single-flat-log-law, mod-2-fibres, nullspace-classification, dickson-theorem, M7]
-uses: [S0500, S2462, S2463, S2904, S3224]
+uses: [S0500, S2462, S2904, S3788, S3789]
 related: [S1908, S2107, S0100]
 proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md]
 date: 2026-10-26
@@ -32,3 +32,5 @@ Verified exhaustively over $\binom{63}{5}$ 6-row subsets and verified per-orbit 
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08): verdict Wrong: "21 $\mathrm{Sym}_7$-orbits" conflates abs-profiles with orbits (profile $(0,1,1,1,1,2,2)$ holds two inequivalent classes); the $\binom{63}5$ enumeration never ran; (2) proved on $\mathbb F_2^3$ only
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: S2463 re-pointed to S3788, S3789.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 08 names S3224 only as the source of the open regime; no step invokes it; stays stated.

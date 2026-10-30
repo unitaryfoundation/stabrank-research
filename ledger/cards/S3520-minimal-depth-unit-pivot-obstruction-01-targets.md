@@ -6,7 +6,7 @@ status: proved
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["01-depth", "unit-pivot-shift", "loopy-hypergraph", "shell-subtraction", "minimal-depth"]
-uses: [S2204, S2505, S2506, S2507, S2640, S3085, S3086]
+uses: [S2204, S2505, S2507, S2640, S3085, S3086]
 title: Minimal-depth unit-pivot obstruction and zero-discrepancy mode prohibition for 0/1 targets
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
 statement_sha: 0f0539f7f0a899c8
@@ -31,3 +31,4 @@ By `S2640`, on any 2-cell $\Omega_{\{l_1, l_2\}}$ at shell $e \ge 3$, $c_{l_1}s_
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Minor: S2506(2)'s argument plus an (O3) clause for $\ge4$-cells; mod-$\varpi^3$ injectivity checked; S3085/S3086/S2640 cited for things they do not state Status unchanged.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: its proof redoes the S2506(2) argument in place and does not cite it as a step.

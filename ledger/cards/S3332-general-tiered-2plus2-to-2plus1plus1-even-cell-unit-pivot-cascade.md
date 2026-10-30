@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [round32, unit-pivot, even-cell-cascade, 6-cell, phase-locking, clifford-hierarchy]
-uses: [S3002, S3320, S3324, S3327, S3328]
+uses: [S3002, S3660, S3662, S3664, S3668]
 related: [S3330, S3335]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
@@ -27,3 +27,4 @@ Then:
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Unverifiable: cascade Types A/B are not route Thm 4.3
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; cascade Types A/B are not route Thm 4.3 and no induction exists.

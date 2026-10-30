@@ -1,0 +1,39 @@
+---
+id: S3986
+aliases: [S3986]
+kind: proposition
+title: Phantom-reduced layer count over active cells with hull dimensions
+status: proved
+priority: normal
+date: 2026-10-30
+round: attacks/round35-repair
+uses: [S2420, S2621, S3970, S3971]
+assumes: []
+concludes: []
+related: [S3167, S2623]
+proofs: [attacks/round35-repair/W2-J-note.md#sec-7]
+referees: []
+superseded_by:
+tags: [round35, dicke, phantom-cluster, layer-count]
+lean:
+statement_sha: 2abd47a602716684
+---
+
+## Statement
+
+In the setting of [[S3970]], call $T\subseteq H$ active if $\Omega_T^\circ:=(C_T^H\setminus U_{\le T_*})\cap\Lambda_k\ne\emptyset$, and for active $T$ fix a phantom-reduced set $T_{\mathrm{red}}$ on $A_T$ and put $F_*(T):=\mathrm{aff}_{\mathbb F_2}(\Omega_T^\circ)$. Then $|T_{\mathrm{red}}|\ge1$ for every active $T$, and for every integer $\mu_0\ge1$,
+$$\binom nk\le|L|\,D_k(T_*)+\sum_{\substack{T\text{ active}\\|T_{\mathrm{red}}|\le\mu_0}}D_k(\dim F_*(T))+\sum_{\substack{T\text{ active}\\|T_{\mathrm{red}}|>\mu_0}}|\Omega_T^\circ|.$$
+
+## Description
+
+The second inequality of [[S3167]](1), the only part of that card with a proof. Its last term is the card's $|(\mathrm{Ov}_{\mu_0+1}^{\mathrm{red}}(H)\setminus U_{\le T_*})\cap\Lambda_k|$, a symbol the sealed card does not define. It is a pure count: the sets $\Omega_T^\circ$ partition $\Lambda_k\setminus U_{\le T_*}$, and [[S2420]](1) bounds each on its hull.
+
+The first inequality of S3167(1) is false (referee R18: Fourier expansion on hyperplanes $a^\perp$ gives $\binom{20}{3}\le0$), and clause (2) has no proof. Neither gets a successor.
+
+## Evidence
+
+`attacks/round35-repair/W2-J-note.md` Section 7.
+
+## History
+
+- 2026-10-30 created in round 35 by agent W2-J as successor of the second inequality of S3167(1).

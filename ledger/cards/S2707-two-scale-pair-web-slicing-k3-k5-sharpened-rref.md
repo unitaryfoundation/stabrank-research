@@ -2,7 +2,7 @@
 id: S2707
 aliases: [S2707]
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 title: "Two-scale pair-web slicing at k = 3 and k = 5 with sharpened RREF reduced-flat bounds"
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0047, S2243, S2244, S2544, S2560, S2562, S2565, S2702]
 related: [S0023, S0045, S0351, S0622, S2149, S2705]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, fifth-layer, two-scale-slicing, pair-web, rref-bound]
+superseded_by: S3832
 statement_sha: 542823b5989e7dea
 ---
 
@@ -39,3 +40,5 @@ Proved in Theorem 5.2 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Gap. Sealed S2565 is not the inequality cited (route 14 Thm 5.1 is); S0052 is not in `uses`; the $a_N$ inherited from S2244 is $M$-based and can sit below the S0052 threshold. Clause 2 is fine. |
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: Gap (R05); threshold now $\lceil\log_2\binom nk\rceil$, inequality carded as S3832, $k=3$ forcing S3833; clause 2 is S2702(2), last line.

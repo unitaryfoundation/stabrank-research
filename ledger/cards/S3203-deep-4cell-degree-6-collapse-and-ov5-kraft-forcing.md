@@ -3,7 +3,7 @@ id: S3203
 slug: deep-4cell-degree-6-collapse-and-ov5-kraft-forcing
 title: Universal Degree-6 Non-Vanishing Collapse on Hull Subflats of Deep 4-Cells and Ov5 Kraft Forcing
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [round-31, wave-3, deep-4-cell, degree-collapse, layer-cell-hull, ov4-elimination, grassmannian-slicing]
 uses: [S0001, S0004, S0052, S0065, S2240, S2422, S2760, S2782, S2783, S2801, S2841, S2842, S2906, S3200, S3201, S3202]
@@ -12,6 +12,7 @@ proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md
 scripts: [scripts/r31_46_grassmannian_ov4_elimination_verify.py]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S4020
 statement_sha: 156a741959202bca
 ---
 
@@ -43,3 +44,12 @@ Then:
 ## Proof
 
 See Section 4 (Theorem 4.1) of `attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md`. Verified across all three deep 4-cell hierarchies ($2+1+1, 2+2, 4+0$) in `scripts/r31_46_grassmannian_ov4_elimination_verify.py` (Suite 4).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R19.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Wrong. Clause 2: sealed $\Phi_T$ is not the route's and fails at $e = (4,4,2,1)$. Clause 1 even weight contradicts its own "Moreover". Clause 3: $\mathrm{Ov}_5(H) = \emptyset$ example, threshold $k+4$ fails 
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: the sealed card rests on objects that exist nowhere; $\Phi_T$ recomputed modulo $\varpi^3$ with corrected constants; successors S4019, S4020, S4021.

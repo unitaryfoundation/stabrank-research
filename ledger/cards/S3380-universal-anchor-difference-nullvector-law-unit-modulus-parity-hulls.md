@@ -3,17 +3,17 @@ id: S3380
 aliases: [S3380]
 kind: theorem
 title: Universal in-layer anchor-difference nullvector law and quadratic degree bound for unit-modulus indicators on parity sub-hulls
-status: proved
+status: deprecated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2101, S2142, S2341, S2420, S2620, S2621, S2622, S2842, S2980, S2981, S3160, S3163, S3164, S3165]
+uses: [S2101, S2142, S2341, S2420, S2620, S2621, S2622, S2842, S3165, S3761, S3762, S3763, S3760, S3861, S3970, S3971, S3987]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
-superseded_by:
+superseded_by: S3987
 tags: [dicke, anchor-difference, nullvector-law, unit-modulus-indicator, parity-sub-hull, phantom-immunity, round32]
 statement_sha: 41da2eb94a74fda2
 ---
@@ -46,3 +46,6 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07): verdict Minor: explicit set $U(\eta_0)$ wrong ($\pm i\varpi^{-1}$ swapped), misquotes S3160(2); valuation claims correct Status unchanged.
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: $\hat q_{1j}$ here is the polynomial of S3761; the formula printed in S2981(1) omits $a_j(\lambda_{l_1}\oplus\lambda_{l_1}(x_0))$; the reduced basis goes via S3761.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 re-pointed to S3760, S3861; uses edge only, no citation in text.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: quotes false $I\subseteq T_{\mathrm{red}}$ and writes $c_{l_j}$ for $\hat c$; the route proof works for any expansion, so S3987 restates it.

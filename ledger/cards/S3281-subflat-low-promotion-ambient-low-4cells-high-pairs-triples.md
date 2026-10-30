@@ -1,7 +1,7 @@
 ---
 id: S3281
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: Subflat Low-Dimension Promotion and Classification of Ambient-Low 4-Cells on High Pairs and High Triples
 tags:
@@ -17,6 +17,7 @@ uses:
   - S3002
   - S3280
 proofs: [attacks/round32-krypton/02-hub-absorption-on-k7-pruned-ov4.md]
+superseded_by: S3641
 statement_sha: 683c33ffbd72c9f6
 ---
 
@@ -46,3 +47,4 @@ Extends `S3002` from 3-cells on high pairs to 4-cells on high triples and high p
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: dimension bookkeeping fine; "+2" rests on a misreading of S2943(2); cost uses the false $D_k$
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: (1),(2) are two lines of dimension count, the coupled-fibre bound misreads S2943(2), (3) cost false; remark in S3641.

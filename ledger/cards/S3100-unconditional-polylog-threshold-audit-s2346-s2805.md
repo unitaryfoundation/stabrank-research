@@ -3,17 +3,18 @@ id: S3100
 aliases: [S3100]
 kind: lemma
 title: "Unconditional polylogarithmic threshold audit for S2346, S2802, and S2805"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0620, S2343, S2345, S2346, S2640, S2669, S2800, S2802, S2803, S2805]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0620, S2343, S2345, S2346, S2640, S2669, S2800, S2803, S2805]
 assumes: []
 concludes: []
 related: [S0622, S0023]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
 tags: [dicke-layer, 2-adic-closure, threshold-audit, pair-web-exchange, zero-crosstalk]
+superseded_by: S3906
 statement_sha: 7e7088d9eeb204d9
 ---
 
@@ -39,3 +40,9 @@ Audits the notation $a_2$ in `S2345`, `S2346`, `S2802`, and `S2805`, confirming 
 ## Evidence
 
 Proved in `attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md` (Section 2, Lemma 2.1).
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Overclaimed. Clauses 1, 2 and the polylog bounds hold. Last sentence fails: with $a_2=a_N$ the cutoff $a_2\le C_k$ is unsatisfiable, not vacuous, and S2805(3)'s $O_k(1)$ factor and $\Omega(n^{k/3})$ lose a polylog
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; last sentence false as written; successor S3906.

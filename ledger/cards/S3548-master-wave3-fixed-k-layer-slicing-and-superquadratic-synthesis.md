@@ -2,7 +2,7 @@
 id: S3548
 kind: theorem
 title: "Master Wave 3 fixed-k layer-slicing and six-route super-quadratic synthesis"
-status: refuted
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
@@ -10,10 +10,11 @@ round: attacks/round32-krypton
 uses: [S0623, S2346, S3220, S3221, S3222, S3225, S3540, S3541, S3542, S3543, S3544, S3545, S3546, S3547]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004]
+related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004, S2880, S2886, S3106, S3743, S3744, S3746]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, super-quadratic, referee-synthesis, six-routes, wave3-closure]
+superseded_by: S3225
 statement_sha: 19d8c8bfff31075a
 ---
 
@@ -46,6 +47,9 @@ Combine `S2346` and `S3220` with `S3540`, `S3541`, and `S3546` for the pruned sh
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): "$O(M^2)=O(n^2)$" needs $M=O(n)$; condition (1) gives $M\ge n^{k/2}$, not $n^3$; six uncarded hypotheses (a reduction without `assumes`)
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-13-15-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: no clause shown false, unjustified and self-defeating: $O(M^2)=O(n^2)$ gives $M=O(n)$ against $M\ge n^{2+\epsilon}$; six conditions map to S3221, S3225, S3743, S3744.

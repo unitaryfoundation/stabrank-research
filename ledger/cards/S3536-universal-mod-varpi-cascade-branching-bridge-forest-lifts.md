@@ -7,7 +7,7 @@ referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["lossless-lifts", "bridge-forest", "valuation-tower", "reed-muller", "S1322"]
-uses: [S2280, S2281, S2282, S2620, S3531, S3533]
+uses: [S2280, S2281, S2282, S2620, S3729]
 title: Universal mod-varpi valuation-tower cascade and direction-space decoupling for general branching bridge-forest lifts
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
 statement_sha: 44af72a99d60d1a4
@@ -31,3 +31,4 @@ At the root cluster $C_0$, `S3531` prevents any non-zero shift $a_0(z) \notin W_
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Gap: relies on S3531 at every cluster
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: S3729 is the two-strand case only, general bridge forests remain open; missing: control of lower pieces, whose slices shift too.

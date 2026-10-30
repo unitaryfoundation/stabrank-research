@@ -2,7 +2,7 @@
 id: S2720
 aliases: [S2720]
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [dicke, affine-flats, coordinate-symmetry-subgroup, coset-partition, weight-enumerator, column-classes]
 uses: [S0047, S1640, S2140, S2560, S2561]
@@ -14,6 +14,7 @@ round: attacks/round31-argon
 author: round31-argon-22
 title: "Coordinate-symmetry subgroup quotient decomposition, exact coset layer generating function, and free-swap dimension sum inequality"
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
+referees: [attacks/round35-repair/referee-R06.md]
 statement_sha: 5b9982fd549376d6
 ---
 
@@ -45,3 +46,4 @@ Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` 
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Correct. Clauses 1-3 follow from S2560 and the block-parity map; the route's shaky "weight at least 4" tail of Thm 1.1(3) is not in the sealed text. |

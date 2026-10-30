@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 234-hypergraph, zero-crosstalk, rank-1-elimination, telescoping-sum]
-uses: [S3087, S3090, S3325, S3329, S3330]
+uses: [S3325, S3669, S3670, S3671, S3672, S3929, S3930, S3931]
 related: [S3334, S3335]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
@@ -38,3 +38,5 @@ In particular, when $\beta_1(\mathcal{H}_{234}) = 0$ and there are no boundary-s
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Gap: undefined $c_0(x)$; mod $\varpi^3$ where route is exact; residual loci omitted
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; undefined $c_0(x)$, residual loci omitted, telescoping not supplied.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3087 to S3929, S3930, S3931, S3090 to S3931.

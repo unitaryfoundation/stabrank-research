@@ -3,7 +3,7 @@ id: S2500
 aliases: [S2500]
 kind: theorem
 title: "Even-Top-Multiplicity Law on all deep cells of an integral or 0/1 target"
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0925, S2124, S2125, S2501, S2502, S2503]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
 tags: [residue-parity, deep-cell, even-multiplicity, three-way-cell, valuation-tying, zero-one-target, round31]
 statement_sha: 4d9248de4fd95383
@@ -41,3 +41,4 @@ Theorem 1.1 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Proved b
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Correct. Pointwise reduction mod $\varpi$ at one $x\in\Omega_T$ proves the parity law; clauses 1-3 are the case check $|T|\le3$. |

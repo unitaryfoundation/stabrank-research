@@ -3,17 +3,17 @@ id: S3244
 aliases: [S3244]
 kind: lemma
 title: "Sunflower odd-weight isomorphism to Lambda_1(F_2^p) and codimension-2 hull puncture law"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S2140, S2420, S2421, S2800, S2801, S2802, S2840, S2841, S2842]
+uses: [S0001, S0004, S0041, S2140, S2420, S2421, S2800, S2840, S2841, S2842]
 assumes: []
 concludes: []
-related: [S0351, S0622, S2149, S3245]
+related: [S0351, S0622, S2149, S3245, S2801]
 proofs: [attacks/round31-argon/48-computational-wave3-chained-pipeline.md]
-referees: []
+referees: [attacks/round35-repair/referee-R20.md]
 tags: [sunflower, odd-weight-isomorphism, hull-puncture, codimension-2, round31, wave3]
 statement_sha: 4c40a6f2762f760c
 ---
@@ -47,3 +47,6 @@ Proved in `attacks/round31-argon/48-computational-wave3-chained-pipeline.md`, Se
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by agent 48.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Correct. $\iota$ bijection, weight law and both codimension claims checked line by line; self-contained. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry unclear in the text.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; it gives setting only, the Statement defines $\Omega_T^\circ$ itself, and clause 2 is self-contained (R20).

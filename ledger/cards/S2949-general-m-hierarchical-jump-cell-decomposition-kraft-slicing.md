@@ -4,18 +4,19 @@ aliases: [S2949]
 slug: general-m-hierarchical-jump-cell-decomposition-kraft-slicing
 kind: theorem
 title: General-m hierarchical jump-cell decomposition and Kraft subcriticality across levels 2 to mu0
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S0065, S2140, S2343, S2345, S2803, S2805, S2940, S2941, S2942, S2947]
+uses: [S0052, S0065, S2140, S2343, S2345, S2803, S2805, S2940, S2941, S2947, S3845, S3846]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [hierarchical-absorption, jump-cells, kraft-subcriticality, general-mu0, layer-slicing, round31, wave3]
+superseded_by: S3846
 statement_sha: 318f07268a966a85
 ---
 
@@ -43,3 +44,5 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Overclaimed. (2) and the dichotomy hold; the inequality in (1) rests on S2942(2) and is unproved for $\mu_0\in\{7,8\}$ outside the regime, despite "unconditionally". Proved for $\mu_0\le6$. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Overclaimed; same range fix as S3840, unpaired becomes not zero-residual, clause 2 is S3845; sealed unconditionally unproved at $\mu_0=7,8$.

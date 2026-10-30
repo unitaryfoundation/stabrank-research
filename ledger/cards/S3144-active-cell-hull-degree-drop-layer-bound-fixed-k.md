@@ -3,15 +3,16 @@ id: S3144
 aliases: [S3144]
 kind: theorem
 title: "Active-cell hull degree-drop bound |A_T cap Lambda_k| <= O(log n) D_{k-1}(d^(k)(A_T)) and free-cone-free cell capacity at fixed k in {3, 5, 7}"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2142, S2240, S2420, S2421, S2422, S2560, S2620, S2622, S2761, S2763, S2820, S2821, S2824, S2825, S3140, S3141, S3142, S3143]
+uses: [S0001, S2142, S2240, S2420, S2421, S2422, S2560, S2620, S2622, S2761, S2763, S2820, S2821, S2824, S2825, S3142, S3143, S3751, S3752]
 related: [S0023, S0045, S0351, S0622, S2149, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 tags: [dicke, active-cell, layer-hull, degree-drop, swap-multiplicity, downward-induction]
+superseded_by: S3967
 statement_sha: ae13df1568438a9e
 ---
 
@@ -37,8 +38,13 @@ Combines the hull degree-drop bounds (`S3140`, `S3141`, `S3142`) with the zero-s
 
 Proved in `attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md` (§5, Theorem 5.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R17.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in Round 31 Wave 3 by Agent 43.
 - 2026-10-29 the round-32 promotion to `refereed` by `attacks/round32-krypton/15-referee-wave3-and-round32-audit.md` was reverted and that file removed from `proofs`: the audit names this card at most in a range or a one-line summary (coordinator review `attacks/round32-krypton/17-referee-coordinator-review.md`, section 2). Status restored to `proved`.
 - 2026-10-29 independent check in the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 2): Minor. Part (1) correct; part (2) cutoff formula omits 3(m-1) (same slip in S3143); the O(log nM) conclusion is unaffected. Status stays `proved`.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Wrong. Same example breaks (1): display gives 14, count is 16. (2): $n=23$, $|T|=\mu_0=16$, $d=20>18$. Both hold with cutoff raised by $3(m-1)$. |
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: same replacement as S3142 where the card uses only those clauses; it is Wrong on its own account.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: inherits the cutoff of S3143; both clauses hold with the raise, with $r_1 < k$ added, in S3967, S3968.

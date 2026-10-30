@@ -3,7 +3,7 @@ id: S2602
 aliases: [S2602]
 kind: lemma
 title: Even top-valuation multiplicity law and deep 3-cell relative phase-atom locking over Z_(2)[i]
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S2149, S2243, S2244]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-2, scripts/round31_argon_audit.py]
 referees: []
-superseded_by:
+superseded_by: S3820
 tags: [2-adic, top-multiplicity, parity-law, 3-cell, phase-locking, outside-layer]
 statement_sha: f8867fcc3859936f
 ---
@@ -33,6 +33,10 @@ Extends the deep 1-cell emptiness (`S2240`) and deep 2-cell co-level/single-atom
 
 Proved in `attacks/round31-argon/16-computational-audit-dicke-sl.md` (Section 2.1, Lemma 2.1) and exhaustively verified over all unit residue classes in $(R/\varpi^4 R)^\times$ and $\mu_4$ phases in `scripts/round31_argon_audit.py` (Task 2A–2B).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R07.md`, under this card.
+
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 16 (Route 16).
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Wrong. Clause 1 false: $\Delta=1$ forces valuation exactly 1, so $\zeta_{12}\in\{\pm i\zeta_0\}$. Counterexample $n=2,k=1$, $c=\varpi^{-3},\varpi^{-3}(-2-i),\varpi^{-2}$ on $\mathbb{F}_2^2$. Contradicts S240
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: Wrong (R07); clause 1 false since $\Delta=1$ forces $\zeta_{12}\in\{\pm i\zeta_0\}$; S3820 states all three gaps for general units.

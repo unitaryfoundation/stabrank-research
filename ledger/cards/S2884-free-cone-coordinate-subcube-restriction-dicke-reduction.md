@@ -3,18 +3,19 @@ id: S2884
 aliases: [S2884]
 kind: theorem
 title: Free-cone coordinate subcube restriction and exact Dicke self-reduction on Q_T = F_2^{C_0(A_T)} x {0}
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S1640, S2363, S2560, S2562, S2568, S2881, S2882, S2883]
+uses: [S0001, S0004, S1640, S2560, S2562, S2568, S2881, S2882, S2883]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2567]
+related: [S0023, S0045, S0351, S0622, S2149, S2567, S3888, S4045]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-4, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, free-cone, coordinate-subcube, self-reduction, full-support-promotion, round31]
+superseded_by: S4042
 statement_sha: 74e5d79874eb5297
 ---
 
@@ -39,6 +40,11 @@ Proves that restricting an ambient Dicke decomposition to the free-cone coordina
 
 Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Section 4.1 (Theorem 4.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X2.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X2.md`): Wrong. (3) false: same decomposition, $\mathcal{Q}_T=\mathbb{F}_2^{12}$, $66\le0$. (1), (2) stand; (2) reads $M=\chi(D^n_k)$ as a convention. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: clause (3) inherits S2883(2), clauses (1), (2) stand; replacements S3798, S3888; proof goes through S2882, S2883 only.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: (1) is S4042, (2) is S3888 in sharper form, (3) false; the bound on $M$ is S4045.

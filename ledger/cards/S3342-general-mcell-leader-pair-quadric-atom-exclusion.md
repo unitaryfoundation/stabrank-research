@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, symplectic-geometry, quadric-atoms, overlap-stratification, bent-cover, 5-overlap]
-uses: [S2680, S2683, S2860, S2861, S2941, S2942, S3340, S3341]
+uses: [S2680, S2683, S2860, S2861, S2941, S3340, S3341, S3840]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3681
 statement_sha: bc26711492d4c60d
 ---
 
@@ -37,6 +38,10 @@ Dividing the $m$-term deep/shallow balance congruence by $u_{l_1}(x)$ and reduci
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): counterexample at $e_1=e_{\mathrm{sh}}+2$, phases $(1,i,i)$; "density 1/4" unproved
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05a-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: lock false at $e_1=e_{\mathrm{sh}}+2$, holds at $+3$ for every $m_1$, linear part at $+2$; density 1/4 replaced by forcing inside $A_T$.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

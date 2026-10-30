@@ -5,9 +5,9 @@ kind: theorem
 status: proved
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus1plus1, parity-injectivity, affine-subflat]
-uses: [S3000, S3002, S3081, S3320]
+uses: [S2342, S2680, S2940, S3660, S3661]
 related: [S3322, S3325]
-proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
+proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md, attacks/round35-repair/succ-04-note.md#sec-2]
 date: 2026-10-26
 round: attacks/round32-krypton
 statement_sha: c63dd67a4e3e79ca
@@ -28,3 +28,5 @@ Moreover, the map $b \mapsto a(b) := \bigl(a_1(b), a_2(b), a_3(b)\bigr) \bmod 2 
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Minor: route Thm 1.2 checked; Statement defines branches "from S3320" and cites S3002 instead of S3082/S2240 Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: read branches from S3320 as realized branches of S3660; injectivity holds at every gap, proof in attacks/round35-repair/succ-04-note.md section 2, which invokes none of S3000, S3002, S3081.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: re-pointed as in attacks/round35-repair/succ-04-report.md, uses becomes S2342, S2680, S2940, S3660, S3661; note section 2 replaces S3081(1).

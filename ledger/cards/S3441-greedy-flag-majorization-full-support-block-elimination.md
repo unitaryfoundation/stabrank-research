@@ -10,6 +10,7 @@ uses: [S2360, S2380, S2382, S2384, S3440]
 proofs: [attacks/round32-krypton/10-writeup-diagonal-clifford-and-intrinsic-qup.md, writeup/diagonal_clifford_intrinsic_qup.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S2360
 statement_sha: ede5f26c9584fecb
 related: [S0001]
 ---
@@ -39,6 +40,9 @@ by Cauchy--Schwarz on $(\sqrt{D}, 2^{t_*/2}C_m\sqrt{b}) \cdot (\sqrt{p}, \sqrt{1
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): Statement's $C_m$ is not S2360's; false at $m=1$; part 2 incoherent; manuscript's version is conditional
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-10-12-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: right $C_m$ is S2360(3); recurrence dominated by S2360(2), exponent by S3442; no successor.

@@ -6,7 +6,7 @@ status: proved
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["2-3-forest", "unit-pivot-shift", "cycle-chord", "phantom-collapsible", "01-depth"]
-uses: [S2505, S2507, S3085, S3086, S3520, S3523, S3524]
+uses: [S2505, S2507, S3085, S3086, S3520, S3720, S3721, S3726]
 title: Triangular 2-3 forest pivot elimination and cycle-chord reduction of the deep 0/1 valuation tower
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
 statement_sha: 2ad3fa4320e169ec
@@ -30,3 +30,4 @@ On a phantom-collapsible configuration, every boundary cell above shell $2$ redu
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Minor: definition embedded in a theorem card; (1) vague Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: proof needs only collapse on $\Omega_T$, so S3523, S3524 are replaced by S3726; review Minor stands.

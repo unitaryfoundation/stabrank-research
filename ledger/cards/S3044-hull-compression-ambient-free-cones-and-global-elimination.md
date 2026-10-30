@@ -3,7 +3,7 @@ id: S3044
 aliases: [S3044]
 kind: theorem
 title: "Hull compression of ambient free cones into hull swap classes and global elimination of the free-cone branch across H_deep"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0047, S0052, S1640, S2140, S2240, S2343, S2345, S2346, S2401, S2420, S25
 related: [S0023, S0045, S0351, S0622, S2149, S3040, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
 tags: [dicke, layer-hull, free-cone-elimination, hull-swap-class, component-collapse, ov3, round31]
+superseded_by: S3899
 statement_sha: 98e3414f80d1010d
 ---
 
@@ -43,6 +44,10 @@ Synthesizes [[S2820]]–[[S2821]] (layer-hull free-cone vanishing), [[S2761]]–
 
 Proved in `attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md` Section 5 (Theorem 5.1) and verified in `scripts/r31_38_free_cone_global_elimination_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R13.md`, under this card.
+
 ## History
 
 - 2026-10-22 created and proved in Round 31 Wave 3 by Agent 38.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Wrong. Clause 3(i), (iii) fail for cells with shallow pieces: explicit decomposition has $s_0=n$, $|\Omega|=1$, all $W_w=0$, right side $O_k(\log n)$. Clause 2's fc-bound and $O(\log nM)$ also unproved. Clau
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: Wrong; clauses (3)(i), (iii) false for cells with shallow pieces (R13), no successor; (3)(ii) is S2821(3); clause (1) is S3898, clause (2) is S3899.

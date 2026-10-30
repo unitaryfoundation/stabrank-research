@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus1plus1, zero-crosstalk, rank-1-elimination]
-uses: [S3000, S3001, S3087, S3320, S3321, S3324]
+uses: [S3000, S3321, S3660, S3661, S3662, S3929, S3930, S3931]
 related: [S3326, S3331]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
@@ -34,3 +34,6 @@ where $A_{T,a(b)} \subset \mathbb{F}_2^n$ is the ambient codimension-3 affine su
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Overclaimed: boundary regimes $e_4\le e_{\mathrm{sh}}+2$ have no $\tau_4$ lock; zero crosstalk at $\delta_{34}=1$ unproved
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; no $\tau_{l_4}$ lock at $e_4\le e_{\mathrm{sh}}+2$, so the sealed formula is meaningless there; deep regime is S3672.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3087 to S3929, S3930, S3931.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 04 never cites S3001; edge dropped; stays stated.

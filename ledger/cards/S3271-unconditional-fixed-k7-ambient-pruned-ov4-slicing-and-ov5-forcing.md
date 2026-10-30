@@ -2,15 +2,16 @@
 id: S3271
 title: Unconditional Fixed k=7 Ambient-Pruned Ov_4 Slicing and Ov_5 Forcing
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, k7, ambient-subflat, zero-crosstalk, 4-cells, ov5-forcing, superquadratic]
-uses: [S0052, S0620, S2940, S2947, S3101, S3102, S3260, S3261, S3262, S3264, S3265, S3266, S3267]
+uses: [S0052, S0620, S2940, S3101, S3102, S3260, S3261, S3262, S3264, S3265, S3266, S3267, S3844]
 related: [S0023, S0622, S3103, S3273]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3625
 statement_sha: 583f8e6f73ad3577
 ---
 
@@ -35,3 +36,5 @@ Specialize `S3261`, `S3262`, `S3264`, `S3265`, `S3266`, and `S3267` to $k=7, e_{
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Overclaimed: 3-cell cap $a_N+18$ (route $+19$, correct $T_*^{(3)}+2$); case split omits $\delta=1$ non-$H_4$ and $d_1\le4$ $H_4$ cells, so the three residual sets do not exhaust $S_t$; inherits S3261
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: $\equiv1$ mod $\varpi$ on $S_t$ is the wrong exactness and $H_{\ge3}$ at $e_{\mathrm{sh}}=0$ mismatches; S3625 exhausts by construction.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2947 re-pointed to S3844.

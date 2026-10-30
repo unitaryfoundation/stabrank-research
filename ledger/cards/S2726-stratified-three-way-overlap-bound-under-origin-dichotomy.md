@@ -2,10 +2,10 @@
 id: S2726
 aliases: [S2726]
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 tags: [dicke, high-deep-locus, 3-overlap, origin-dichotomy, component-collapse, layer-3, layer-5]
-uses: [S0047, S0052, S2140, S2240, S2343, S2345, S2346, S2400, S2401, S2560, S2562, S2567, S2720, S2721, S2722, S2723, S2724, S2725]
+uses: [S0047, S0052, S2140, S2240, S2343, S2345, S2346, S2400, S2401, S2560, S2562, S2567, S2720, S2721, S2722, S2724, S2725, S2700, S3828, S3829]
 related: [S0023, S0351, S0622, S2149, S2727, S2728]
 created: 2026-10-22
 updated: 2026-10-22
@@ -14,6 +14,7 @@ round: attacks/round31-argon
 author: round31-argon-22
 title: "Stratified t-wise overlap bound on Ov_mu(H_deep) under the three-part (M^(0), M^(1), M^(>=2)) dichotomy at k = 3 and k = 5"
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
+superseded_by: S3829
 statement_sha: 45526cbffe9b66ac
 ---
 
@@ -45,3 +46,5 @@ Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` 
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Overclaimed. (2): the $\frac38$ bound uses S2723(3) on $\mathcal{T}_3^{(1)}$, where $s_1 \ge 1$. (3): S2346 needs $k \ge 3$ and a rank-attaining decomposition; the card has neither. |
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: Overclaimed (R06); successors S3829, S3830, S3831, last sentence of clause 2 is S3828; S2723 edge re-pointed to what those successors carry.

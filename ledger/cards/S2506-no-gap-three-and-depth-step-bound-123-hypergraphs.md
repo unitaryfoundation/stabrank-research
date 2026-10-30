@@ -3,17 +3,17 @@ id: S2506
 aliases: [S2506]
 kind: theorem
 title: "Top-Slice Degree-2 Law, No-Gap->=3 Theorem, and 2 Delta + 2 depth bound on 1-2-3 cell hypergraphs"
-status: proved
+status: deprecated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S0164, S0165, S2100, S2120, S2204, S2500, S2501, S2502]
+uses: [S0001, S0100, S0164, S0165, S2100, S2120, S2204, S2500, S2501]
 assumes: []
 concludes: []
-related: [S0925, S2124, S2125, S2206, S2505, S2507, S2510]
+related: [S0925, S2124, S2125, S2206, S2505, S2507, S2510, S3811]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
 referees: []
-superseded_by:
+superseded_by: S3812
 tags: [hypergraph-depth, top-slice, no-gap-theorem, depth-step-chain, three-way-cell, mode-fusion, round31]
 statement_sha: f1ddda7037db2cd1
 ---
@@ -45,3 +45,5 @@ Theorem 3.2 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Combines
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Overclaimed. Clauses 1, 2 Correct. Clause 3: hypothesis defined nowhere, no $E_{\max}\ge3$ premise ($\Delta\ge1$ impossible when $U_{\ge3}=\emptyset$), and clause 2 is invoked at sub-levels where it does not apply
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: clauses 1, 2 true, S3811, S3812; clause 3 undefined, unproved, no real use, no successor; S2502 dropped, the clause 2 proof is direct mod $\varpi^3$.

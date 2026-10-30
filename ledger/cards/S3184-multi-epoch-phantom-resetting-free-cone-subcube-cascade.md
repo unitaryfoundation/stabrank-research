@@ -3,7 +3,7 @@ id: S3184
 aliases: [S3184]
 kind: theorem
 title: Multi-epoch phantom-resetting free-cone subcube cascade and adaptive ratio stepping law
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2890]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-5]
 referees: []
 tags: [dicke, subcube-cascade, phantom-reset, adaptive-stepping, free-cone-depletion, round31]
+superseded_by: S3998
 statement_sha: 93e79e2703abeede
 ---
 
@@ -39,3 +40,5 @@ Proved in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.m
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 45.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Overclaimed. Proof is sound for $n_R > T_*$. The card dropped the $n_{j+1} > T_*$ of S2886; at $n_R \le T_*$ the second display of clause 1 fails (30-piece example). Clauses 2, 3 hold. |
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: $n_R > T_*$ added to clause 1, the construction made a definition, clauses 2, 3 restated for subfamilies; successors S3997, S3998, S3999.

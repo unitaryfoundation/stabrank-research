@@ -4,7 +4,7 @@ aliases: [S2951]
 slug: zero-crosstalk-icell-isotropic-coset-pruning-arbitrary-mu0
 kind: theorem
 title: Zero-crosstalk isotropic-coset high-cell pruning achieving depth e_sh + 2 ceil(log2 mu0) for all mu0
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -16,6 +16,7 @@ related: [S1908, S2107, S2108, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [isotropic-coset, zero-crosstalk, arbitrary-mu0, log-ceiling, high-cell-pruning, round31, wave3]
+superseded_by: S3847
 statement_sha: 6029e7846849274e
 ---
 
@@ -39,3 +40,5 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Overclaimed. Clause 1 correct. Clause 2 prunes every high coset hull, but the depth is shown only under clause 1's separating-subflat hypothesis, and $U_{T,a}$ are not compatible across levels, so no telescoping. 
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Overclaimed; clause 1 true (S3847), pruned at zero closure cost unproved, no cross-level compatibility of $U_{T,a}$; cross-level isotropic web left open.

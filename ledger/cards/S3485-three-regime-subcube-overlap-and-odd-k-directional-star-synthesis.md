@@ -11,6 +11,7 @@ related: [S0045, S2149, S3480, S3481, S3483, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/12-writeup-dicke-hull-codes-and-sunflowers.md, writeup/dicke_hull_codes_and_sunflowers.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S2722
 statement_sha: 69576713a6fc4d10
 ---
 
@@ -56,6 +57,9 @@ Full self-contained proofs of all four parts are given in Section 6 (Theorems 6.
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): pairing identity off by a factor $\Delta_v(0)$; parts 1, 3 correct
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-10-12-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: no successor; parts 1, 3 are S2722(1), S2740(1); part 4 is S3041; part 2 unproved.

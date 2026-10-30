@@ -3,7 +3,7 @@ id: S2927
 aliases: [S2927]
 kind: computation
 title: Computational verification of symplectic rank obstruction and minimum atom density on 3-cell subflats
-status: proved
+status: refereed
 priority: normal
 created: 2026-10-22
 date: 2026-10-22
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S2149, S2346]
 proofs: [attacks/round31-argon/32-computational-wave2-dicke-ov3.md#sec-4, scripts/round31_wave2_dicke_ov3.py]
-referees: []
+referees: [attacks/round35-repair/referee-R10.md]
 superseded_by:
 tags: [computation, symplectic-rank, quadric-atom, 3-cell, round31-wave2]
 statement_sha: b79ad057e707170d
@@ -34,3 +34,4 @@ Verified in `scripts/round31_wave2_dicke_ov3.py` (Experiment 4) and documented i
 ## History
 
 - 2026-10-22 created and verified in round 31 wave 2 by Agent 32.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Correct. Script tests the card: $5{,}400$ trials confirmed by count, zero avoidance and density bound asserted, minima printed in the table. Read, not run. |

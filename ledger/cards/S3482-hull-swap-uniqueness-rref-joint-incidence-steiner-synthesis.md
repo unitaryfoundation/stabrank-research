@@ -11,6 +11,7 @@ related: [S0045, S2149, S3480, S3481, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/12-writeup-dicke-hull-codes-and-sunflowers.md, writeup/dicke_hull_codes_and_sunflowers.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3751
 statement_sha: 525b46a9b9e93228
 ---
 
@@ -46,6 +47,9 @@ Full self-contained proofs of all three parts are given in Section 3.2 (Theorems
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): "Moreover" clause false (explicit 2-flat); cross-layer exclusion uses $r-1$ where S3142 has $r-2$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-10-12-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: S3751, S3752 carry the true clauses because S3140, S3141 are Wrong elsewhere; the 'Moreover' of clause 1 is false; Steiner clause is S3142.

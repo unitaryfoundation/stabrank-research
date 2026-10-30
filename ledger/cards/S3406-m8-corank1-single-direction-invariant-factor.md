@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [single-flat-log-law, mod-2-fibres, corank-1, smith-normal-form, M8]
-uses: [S2162, S2462, S2901, S3224, S3402, S3403]
+uses: [S2162, S2462, S2901, S3402, S3403]
 related: [S1908, S2107, S2108, S0100]
 proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md]
 date: 2026-10-26
@@ -31,3 +31,5 @@ Let $M = 8$ and suppose $\rho_{\max} = \rho_0 = 7$ on $F_0 = K$, with primitive 
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08): verdict Overclaimed: restates S2901(1); $\varepsilon_{\mathrm{char}}(A_7)\le4$ unsupported when $\varepsilon(A_7)=6$
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 08 names S3224 only as the source of the open regime; no step invokes it; stays stated.
+- 2026-10-30 round 35 flag: attacks/round35-repair/W3-E-report.md says clause (2) makes the same failed lift as S2900(3).

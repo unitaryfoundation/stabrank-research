@@ -9,7 +9,7 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S0425, S2142, S2240, S2303, S2545, S2620, S2621, S2622, S2882, S3120, S3122, S3124, S3360, S3362, S3365]
+uses: [S0425, S2142, S2240, S2303, S2545, S2620, S2621, S2882, S3124, S3360, S3365, S3703, S2822]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
@@ -39,3 +39,6 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06): verdict Gap: (2) needs $d'\ge\deg+\delta$; the Sinha-Lovitz branch of $\psi_*$ not covered; S2882(1) is for $g_{\mathrm{full}}$
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: the cited step is Theorem 2.1(1), so re-pointed to S3703; stays `stated` for its own review Gap.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: the step cites the outside subflat, which is S2822(2) with S3360(1), so S3120 goes to S2822 and S3122 is dropped.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 06 Theorem 3.2 never cites S2622; the phantom reset is subtraction. Card stays stated for its own Gap.

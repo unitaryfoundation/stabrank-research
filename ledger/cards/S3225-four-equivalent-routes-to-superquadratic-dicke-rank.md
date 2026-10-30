@@ -2,12 +2,12 @@
 id: S3225
 kind: theorem
 title: "Four equivalent structural routes to S0351, S0045, and S0622 implies S0023 via Wave 2 flagships"
-status: refereed
+status: stated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0303, S0623, S2343, S2346, S2643, S2665, S2669, S2670, S2671, S2687, S2805, S2825, S2826, S2865, S2884, S2886, S2887, S2889, S2890, S3220, S3222]
+uses: [S0001, S0004, S0303, S0623, S2343, S2643, S2665, S2669, S2687, S2825, S2865, S2890, S3220, S3222, S4043, S4044, S4045, S4066]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
@@ -34,3 +34,9 @@ Fix $k \in \{3, 5\}$, set $e_{\mathrm{sh}} = 0$ and $T_* = a_N - 1 + \lceil 5k/2
 ## Proof
 
 Route A follows from `S3220` and `S3222` combined with `S2687`(2) and `S2825`–`S2826`. Route B follows from `S2669`–`S2671` and `S3220`. Routes C and D follow from `S2887`, `S2889`, and `S2890` combined with `S3220`. $\blacksquare$
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: Routes C, D rest on S2890, now stated; proved at $a_{\mathrm{full}}\le2$ by S4043, S4044, S4045. Routes A, B are W3-C and W3-D's.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2805 edge dropped; route 47 Thm 4.5 never invokes it; its routes go through S3220, S3222, S2669-S2671, S2887, S2889, S2890.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: Route A in hull capacities needs S2826(1), false. It holds with dimensions (S2687(2)) or with the term of S4066. Route B needs S2669 only.

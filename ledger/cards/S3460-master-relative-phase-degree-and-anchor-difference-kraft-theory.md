@@ -5,8 +5,8 @@ kind: theorem
 status: proved
 priority: high
 tags: [2-adic, flat-web, relative-phase, degree-bound, reed-muller, kraft-inequality, anchor-difference, writeup]
-uses: [S0047, S0052, S2240, S2620, S2621, S2622, S2623, S2624, S2980, S2981]
-related: [S0622, S0023]
+uses: [S0047, S0052, S2240, S2620, S2621, S2623, S2624, S3761, S3762, S3765, S3768, S3770, S3772, S3760, S3861]
+related: [S0622, S0023, S4030]
 proofs: [attacks/round32-krypton/11-writeup-2adic-flat-web-and-single-flat-log-law.md, writeup/flat_web_slicing_and_log_law.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -39,3 +39,6 @@ Synthesized with complete self-contained proofs in Section 2 (Theorems 2.1–2.6
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): verdict Minor: faithful to S2620 and the Kraft chain; compound Status unchanged.
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: sealed clause 3 is the route's form; 'unique' means the relation of S3761, not the displayed formula alone.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 re-pointed to S3760, S3861; uses edge only, no citation in text.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: clause 2 has no thresholds and is S2621(2) plus a union bound; the sealed citation of S2622 is not needed.

@@ -10,6 +10,7 @@ tags: ["lossless-lifts", "ancilla-subspace", "fiber-alignment", "two-strand-chai
 uses: [S2281, S2282, S2502, S2506, S3530, S3532]
 title: General ancilla-subspace cascade, level-0 carry propagation, and footprint fiber alignment for k-ancilla lifts
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S3729
 statement_sha: 505cbff198a37cd2
 related: [S1322]
 ---
@@ -31,6 +32,9 @@ If $z \notin U_{u^0}$ had a non-empty active set $J_z$, the piece(s) in $J_z$ at
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): "all fibres are cosets of size $2^{d_0}$" false for quadratic phases
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: clause 1 is S3729, the case $d_0>0$ does not occur by S2282(1); clause 2 fails on the same lift; the alignment survives as S3731.

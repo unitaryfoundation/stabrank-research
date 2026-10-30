@@ -2,7 +2,7 @@
 id: S2906
 kind: theorem
 title: "Affine-phase-cell closure and general-mu0 high-deep layer slicing through mu0=8"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -14,6 +14,7 @@ related: [S1908, S2105, S2107, S2108]
 proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [cell-closure, affine-phase-cell, layer-slicing, multiplicity-8]
+superseded_by: S2580
 statement_sha: a2d019035c09cea5
 ---
 
@@ -33,3 +34,12 @@ statement_sha: a2d019035c09cea5
 
 1. Follows directly from `S2103`, `S2221`, `S2109`, `S2465`, `S2902`, `S2904`, and `S2905`.
 2. In `S2102` and `S2580`, each nonempty intersection flat $A_T$ ($|T| \le \mu_0$) contributes $|T|$ generators to $V^{\mathrm{cell}}$ and at most $|T| \cdot |\mathrm{im}(\Lambda_T)| \le \mu_0 2^{\mu_0}$ real phase-cell generators to $V^{\mathrm{acell}}$ (`S2103`). By `S2221`, every realised flat or non-flat phase-cell $(T, a)$ with $|T| \le 8$ has real Smith/single-flat exponent at most $2\lceil\log_2 \mu_0\rceil \le 6$ (since non-flat phase-cells have $|T| \le 7$ and $s_{\mathbb{R}}(7) = 8$, or $\le 6$ for $|T| \le 6$ and flat $|T| \le 8$). Substituting this $n$-free generator count into `S2104`, `S2106`, and `S2580` proves (2). $\blacksquare$
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X3.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X3.md`): Wrong. (2) parenthesis: $|H|>M2^{d_*}$ gives $\chi\le M<|H|2^{-d_*}$, the opposite of the claimed bound ($n=4$, $k=2$). (1) at $\mu_0=8$ and the display at $\mu_0=7,8$ are unproved. |
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: true display is S2580(3) with exponent $s_{\mathbb R}(\mu_0)$; closure bounds are S2103, S2163, S2221(3); parenthesis of (2) false (attacks/round35-repair/referee-X3.md).

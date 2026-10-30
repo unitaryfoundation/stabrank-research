@@ -9,7 +9,7 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S0425, S2822, S2824, S2841, S3120, S3122, S3360, S3362]
+uses: [S0425, S2822, S2824, S2841, S3360, S3703]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103]
@@ -40,3 +40,5 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06): verdict Minor: RM minimum-weight step cited as S0425; should be S2620(3) Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: the step cites Theorem 2.1(1), affine independence of petals, so re-pointed to S3703; stays `proved`.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: S3122 is cited as motivation only; the steps use S3360(1), S3703.

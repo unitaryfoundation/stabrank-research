@@ -3,11 +3,11 @@ id: S3386
 aliases: [S3386]
 kind: theorem
 title: Phantom-immune disjoint-puncture dyadic denominator and greedy binary gap forcing on parity sub-hulls
-status: stated
+status: refuted
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2842, S2982, S3160, S3164, S3380, S3381, S3382, S3383, S3384]
+uses: [S2842, S2982, S3381, S3382, S3383, S3384, S3970, S3981, S3987]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103]
@@ -44,7 +44,11 @@ Combines Agent 35's Disjoint-Puncture Dyadic Denominator Law and Greedy Binary G
 
 Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md` (Section 7, Theorem 7.1) and verified in `scripts/r32_07_unit_modulus_cascade_verify.py` (Suite 5).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-07-report.md`, under this card.
+
 ## History
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07): verdict Gap: (3) under its own thresholds $\beta_{\mathrm{vis}}\ge7/64<1/8$; (2) inequality false for proper $E$
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: clause (2) false for proper $E$, four coplanar layer points give $\beta_{\mathrm{vis}}=0<1/4$ (note section 7), independent of S3384; also a $7/64$ gap in (3).
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: the statement has no $T_{\mathrm{red}}$, so S3160 is dropped; S3970, S3981 give the immunity types; refuted on its own account (succ-07).

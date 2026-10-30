@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: normal
 tags: [gaussian-integers, symplectic-geometry, quadric-atoms, 4-overlap, valuation-stratification]
-uses: [S2680, S2683, S2860, S2861, S2941, S2942, S3060, S3340, S3341]
+uses: [S2680, S2683, S2860, S2861, S2941, S3060, S3340, S3341, S3840]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3686
 statement_sha: 206cb0f93f57b088
 ---
 
@@ -38,6 +39,10 @@ Dividing the 4-term equi-valuation congruence $\sum_{j=1}^4 u_{l_j}(x) \equiv 0 
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): lock $\beta_{12}\oplus\beta_{34}\oplus\ell_{13}=0$ false ($\tau=(1,-1,i,-i)$); route Thm 2.2 has $\beta_{12}\oplus\beta_{34}=0$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05a-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: Branch A has a spurious $\ell_{13}$, Branch B constant should be $0$, and depth must be $+3$.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

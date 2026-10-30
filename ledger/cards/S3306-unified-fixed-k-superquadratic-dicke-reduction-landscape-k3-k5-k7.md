@@ -1,7 +1,7 @@
 ---
 id: S3306
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: "Unified Fixed-k Super-Quadratic Dicke Reduction Landscape across k in {3, 5, 7} (Round 31 Argon, Agent 48)"
 tags:
@@ -25,6 +25,7 @@ related:
   - S0622
   - S3103
 proofs: [attacks/round32-krypton/03-three-regime-cone-swap-rest-on-ov4-k7.md]
+superseded_by: S3641
 statement_sha: d018aac23a0c836a
 ---
 
@@ -48,3 +49,4 @@ Across all three fixed odd weights $k \in \{3, 5, 7\}$, the Wave 4 synthesis (`S
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Overclaimed: a landscape table, conditional column presented as established
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: landscape restating S3302-S3305, conditional column not established, and Stage 2 unconditional needs the $s_1$ cap, which has no source.

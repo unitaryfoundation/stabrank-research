@@ -7,7 +7,7 @@ referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["lossless-lifts", "logarithmic-depth", "phantom-collapsible", "cnot-compatible", "S1322"]
-uses: [S3525, S3528, S3530, S3534]
+uses: [S3525, S3534, S3727]
 title: Unconditional logarithmic depth bound e_min(c) <= 2 log_2 chi(c) + 2 for CNOT-compatible lifts on phantom-collapsible hypergraphs
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
 statement_sha: 9f4db835698310fc
@@ -35,3 +35,4 @@ Pulling back $\tilde{t}(x, y)$ along the affine graph section $x \mapsto (x, y_{
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Gap: bounds a given basis's depth by S3528's $e^{\min}$ bound; imports S3530
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: missing a log bound for the pullback $t^{(0)}$, a case of S0925, needing rank attainment.

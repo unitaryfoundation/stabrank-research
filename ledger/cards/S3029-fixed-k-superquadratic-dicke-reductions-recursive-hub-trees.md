@@ -3,7 +3,7 @@ id: S3029
 aliases: [S3029]
 kind: theorem
 title: Fixed-k (k = 3, 5, 7) super-quadratic Dicke rank reductions via recursive Ov3/Ov4 hub-absorption trees
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2346]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: []
 tags: [dicke, fixed-k, k3, k5, k7, superquadratic-reduction, recursive-hub-tree, ov5-jump, round31]
+superseded_by: S3891
 statement_sha: c17912020a0fb831
 ---
 
@@ -40,6 +41,10 @@ Upgrades [[S2890]] to fixed $k \in \{3, 5, 7\}$ using multi-level outer-branch-f
 
 Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 6.1 (Theorem 6.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R13.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Wrong. Preamble $D_k(T_*)=O_k(\log^{\lfloor k/2\rfloor}n)$ false: $D_k=\sum_{j\le k}\binom dj$ gives $\Theta_k(\log^k n)$; S2140 irrelevant. Every stated rate inherits it. Inequalities hold; only polylog exp
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: Wrong; preamble $D_k(T_*)=O_k((\log n)^{\lfloor k/2\rfloor})$ false, it is $\Theta_k((\log n)^k)$; inequalities survive in S3891-S3894, only polylog exponents change, all conditional.

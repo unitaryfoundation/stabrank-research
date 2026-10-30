@@ -1,7 +1,7 @@
 ---
 id: S3301
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: "Shifted-Cone Hull Swap Compression and Subcube Hull Steiner Degree-Drop Bound (Round 31 Argon, Agent 48)"
 tags:
@@ -24,6 +24,7 @@ related:
   - S0622
   - S3103
 proofs: [attacks/round32-krypton/03-three-regime-cone-swap-rest-on-ov4-k7.md]
+superseded_by: S3650
 statement_sha: 5f8730348ae71b88
 ---
 
@@ -46,3 +47,4 @@ Let $\mathcal{Q} = \mathbb{F}_2^S \times \{0\} \cong \mathbb{F}_2^{s_0}$ ($s_0 \
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: (1) correct (every step checked); (2) needs $d_{\min}\ge4$ hypothesis absent from Statement
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: (1) is S3650; (2) needs $d_{\min}\ge4$, has undefined $r_1,m_2$, and has no use.

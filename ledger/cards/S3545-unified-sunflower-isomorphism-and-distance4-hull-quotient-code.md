@@ -2,18 +2,19 @@
 id: S3545
 kind: theorem
 title: "Unified sunflower-isomorphism rigidity and distance-4 hull quotient code on deep 3-cells"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2342, S2820, S2821, S2840, S2841, S2842, S2844, S3080, S3081, S3082, S3083, S3084, S3085, S3086, S3087, S3088, S3089, S3090, S3091, S3092, S3093]
+uses: [S2342, S2820, S2821, S2840, S2841, S2842, S2844, S3085, S3086, S3921, S3922, S3750, S3923, S3924, S3925, S3926, S3927, S3928, S3664, S3667, S3929, S3930, S3931, S3932, S3933, S3934]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004]
+related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2822, S3142]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, sunflower-isomorphism, distance-4-code, hull-quotient, referee-synthesis]
+superseded_by: S2841
 statement_sha: 5631c502f8c8f413
 ---
 
@@ -35,3 +36,5 @@ Combine `S3080`–`S3085` for (1), `S3086`–`S3091` for (2), and `S3092`–`S30
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): verdict Unverifiable: sealed Statements are not the file's Theorems 4.1-4.9; cited ranges are on unrelated topics (route numbers permuted)
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: no proof of the sealed text; clauses map to existing cards; closest to a restatement, constants not checked line by line.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: root list re-pointed by the report's mapping table.

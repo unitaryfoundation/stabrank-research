@@ -3,10 +3,10 @@ id: S3066
 slug: master-symplectic-isotropy-and-cross-shell-tree-merging-slicing
 title: Master Symplectic Isotropy, 3-Cell Coefficient Locking, and Cross-Shell Slicing Theorem
 kind: theorem
-status: proved
+status: stated
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, symplectic-isotropy, master-theorem, cross-shell-slicing]
-uses: [S0001, S0065, S0420, S0425, S2340, S2341, S2342, S2344, S2345, S2422, S2522, S2524, S2621, S2622, S2802, S2860, S2861, S2862, S2863, S2864, S2865, S2880, S2881, S2882, S2883, S3060, S3061, S3062, S3063, S3064, S3065]
+uses: [S0001, S0065, S0420, S0425, S2340, S2341, S2342, S2422, S2522, S2524, S2621, S2860, S2861, S2862, S2863, S2864, S2865, S2880, S2881, S2882, S3971, S3750, S3900, S3901, S3902, S3903, S3904, S3905, S3924, S3926]
 related: [S0023, S2803]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
@@ -26,3 +26,13 @@ Fix odd $k \in \{3, 5, 7\}$ and $n \ge 2k + 2$. Combining the Symplectic Quadric
 ## Proof
 
 See Section 5 (Theorem 5.2) of `attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md`.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Overclaimed. Route Thm 5.2 is a slicing bound; none of the four laws appears. They restate S3060-S3065; optimality is never used, no proof for optimal decompositions. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry unclear in the text.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; no proof of any of the four laws for optimal decompositions, route 5.2 is another theorem whose true form is S3693 with S3902; tainted anyway through S3063-S3065.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 39 uses S2622(3) on a subflat, S3971(3). S2344 is a range citation only; the route never names it. Card stays stated.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: range citation only; the card has no proof of its four laws (R14), so no step invokes S2883.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: range citation S2340-S2345 only; route 39 never names S2345. Card stays stated.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: S3060 to S3750, S3924; S3061, S3065 to S3900, S3926; S3062 to S3901, S3902; S3063 to S3903; S3064 to S3904, S3905. Stays stated: no proof for optimal decompositions.

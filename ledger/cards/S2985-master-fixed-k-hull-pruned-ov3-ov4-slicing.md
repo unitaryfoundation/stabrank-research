@@ -2,14 +2,15 @@
 id: S2985
 title: Master fixed-k hull-pruned Ov3 and Ov4 slicing theorem for k in 3, 5, 7
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [project-b, s0045, s0351, s2149, s2842, s2620, ov3, ov4, fixed-k, slicing]
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0420, S0425, S0623, S2100, S2101, S2102, S2140, S2142, S2240, S2241, S2242, S2341, S2342, S2343, S2344, S2345, S2346, S2400, S2401, S2402, S2420, S2421, S2422, S2480, S2483, S2484, S2486, S2620, S2621, S2622, S2623, S2624, S2780, S2784, S2800, S2801, S2802, S2805, S2824, S2825, S2842, S2906, S2980, S2981, S2982, S2983, S2984]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0420, S0425, S0623, S2100, S2101, S2102, S2140, S2142, S2240, S2241, S2242, S2341, S2342, S2343, S2344, S2345, S2346, S2400, S2401, S2402, S2420, S2421, S2422, S2480, S2483, S2484, S2486, S2620, S2621, S2622, S2623, S2624, S2780, S2784, S2800, S2801, S2802, S2805, S2824, S2825, S2842, S2906, S2980, S2982, S2983, S2984, S3760, S3764, S3765, S3768, S3770, S3772, S3773, S3775]
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2986]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3864
 statement_sha: 478869ef91384f5f
 ---
 
@@ -48,3 +49,13 @@ Fix $k \in \{3, 5, 7\}$ and let $H \subseteq \mathcal{L}$ be a $k$-dispersion-bo
 Combine `S2980` (Hull Reed--Muller Sandwich and Point-Anchored Grassmannian Bound), `S2981` (Universal Anchor Difference Formula and degree collapses $D_{\mathrm{eff}}^*(T,a) \in \{0, 2\}$ on active deep 2-cells and 3-cells), `S2982` (Disjoint-Puncture Dyadic Denominator Law and Greedy Binary Gap at $|T| = \mu_0 - 1$), `S2983` (Double Codimension Drop and Downward Induction on $d_*(T)$), and `S2984` (Point-Anchored Hyperplane Peeling and $M$-free Multiplicity-Kraft cap $< \mu \cdot 2^c$).
 
 Full details are given in Theorem 6.1 of `attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R11.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Wrong. Clauses 2, 3(a), 3(b) drop $U_{\le T_*}$ from the escape set; one high piece plus point pieces refutes them. Clause 1's $D_T^*\le3m-4$ is unproved for $m\ge4$. |
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: the clause $e_1>e_2$ is vacuous and needs no card; $3m-4$ comes only by S3775; own status governed by R11 Wrong.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: Wrong; clause 1 is S3864; clauses 2, 3(a), 3(b) drop $U_{\le T_*}$ from the escape set and are false; repaired forms S3862, S3863, S3869 need $F\cap U_{\le T_*}=\emptyset$.

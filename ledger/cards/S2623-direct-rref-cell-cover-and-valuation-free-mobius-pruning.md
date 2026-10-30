@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0065, S2140, S2142, S2420, S2422, S2423, S2620, S2621, S2622]
+uses: [S0001, S0004, S0041, S0047, S0065, S2140, S2142, S2420, S2422, S2423, S2620, S2621, S4031]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
@@ -44,3 +44,4 @@ Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Secti
 ## History
 
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: S2622(2) in the sealed text is notation for the recursion of $d_{\mathrm{cut}}$, now S4031; the proof is a union bound.

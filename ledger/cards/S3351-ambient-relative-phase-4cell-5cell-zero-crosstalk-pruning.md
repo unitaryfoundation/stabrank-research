@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, zero-crosstalk, ambient-pruning, 4-overlap, 5-overlap, spanning-forest]
-uses: [S2680, S2683, S2860, S2941, S2943, S2955, S3060, S3061, S3062, S3346, S3348, S3350]
+uses: [S2680, S2683, S2860, S2941, S2943, S3060, S3061, S3062, S3346, S3348, S3350]
 related: [S0023, S0045, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3693
 statement_sha: 13c6f866aa814090
 ---
 
@@ -36,6 +37,10 @@ On $Q_{T_m}(\boldsymbol{\zeta}) = \bigcap_{j=2}^m B_{l_1 l_j}(\zeta_j)$, every $
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): surgery creates crosstalk on pure 2-cells inside $B_{l_1l_j}\setminus Q$; "1-flat" undefined
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05b-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: crosstalk on $B_{l_1l_j}\setminus Q$ and a deep term on $Q$, both realised; clauses 1, 2 true and unused.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2955 in uses with no mention in the text, likely drop.

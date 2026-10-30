@@ -37,3 +37,4 @@ Proof: `attacks/round34-jump-cells/01-jump-cell-covering-construction.md` (Secti
 ## History
 
 - 2026-10-29 created and proved by the coordinator (Claude) at Farrokh's request, answering S3568 on the day it was stated; id S3569 is the next free id (S3600-S3615 are taken by round 33 on `main`).
+- 2026-10-30 round 35: the phrase 'residual of S3271' in the Description now reads the jump atoms $\mathcal J$ of S3625 (attacks/round35-repair/succ-01-report.md).

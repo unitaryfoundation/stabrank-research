@@ -3,12 +3,12 @@ id: S3565
 aliases: [S3565]
 kind: computation
 title: "Numerical verification of 4-term unit-pivot 4-cell shift and corank-1 directional-derivative annihilation at M = 7, 8"
-status: proved
+status: stated
 priority: normal
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2904, S3085, S3086, S3089, S3224, S3564]
+uses: [S2904, S3085, S3086, S3564, S3660]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149]
@@ -37,3 +37,5 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 
 - 2026-10-26 created in round 32 by agent 16.
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 16, Agent 16): verdict Overclaimed: 3A re-derives its input; 3B $d=4$ only, nine hand-built families Status unchanged.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: S3089 re-pointed to S3660; computation, Overclaimed, no successor; S3089(2) supplies only the branch set-up; stays stated through S3564.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 16 never cites S3224; edge dropped; stays stated.

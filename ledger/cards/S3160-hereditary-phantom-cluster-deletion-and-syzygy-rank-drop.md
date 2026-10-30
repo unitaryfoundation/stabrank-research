@@ -3,7 +3,7 @@ id: S3160
 aliases: [S3160]
 kind: theorem
 title: Hereditary phantom cluster deletion, effective multiplicity drop, and phantom syzygy reduction on intersection flats
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: []
-superseded_by:
+superseded_by: S3972
 tags: [dicke, phantom-cluster, effective-multiplicity, local-phase-rank, syzygy-reduction, round31]
 statement_sha: 26decc0c7e774d99
 ---
@@ -40,6 +40,10 @@ Exploits `S2622(3)` to show that any Phantom Cluster $P \subseteq H$ ($g_P^H \eq
 
 Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (Section 1, Theorem 1.2).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R17.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 Wave 3 by Agent 44.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Wrong. (2): $I_F(T)\subseteq T_{\mathrm{red}}$ of size $\rho_{\mathrm{eff}}$ need not exist: four pieces on a line, $T_{\mathrm{red}}=\{3,4\}$, $\rho_{\mathrm{eff}}=1$ via $S=\{1\}$. (1), (3), the rank chain
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: the first bullet of (2), $I_F(T)\subseteq T_{\mathrm{red}}$ with $|I_F(T)|=\rho_{\mathrm{eff}}$, is false (R17's line example); everything else is true, in S3970-S3974.

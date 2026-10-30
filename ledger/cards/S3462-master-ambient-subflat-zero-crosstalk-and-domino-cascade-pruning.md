@@ -2,14 +2,15 @@
 id: S3462
 title: Master Ambient Relative-Phase Subflat Lattice, Inductive Zero-Crosstalk m-Cell Elimination, and Even-Cell Domino Cascade
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [2-adic, ambient-subflat, zero-crosstalk, telescoping-inversion, domino-cascade, layer-slicing, writeup]
-uses: [S0052, S2343, S2802, S2940, S2941, S2942, S2952, S2953, S3000, S3461]
+uses: [S0052, S2343, S2940, S2941, S2942, S2952, S2953, S3000, S3461]
 related: [S0622, S0023]
 proofs: [attacks/round32-krypton/11-writeup-2adic-flat-web-and-single-flat-log-law.md, writeup/flat_web_slicing_and_log_law.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S2940
 statement_sha: 4d2eade0ce1371db
 ---
 
@@ -32,6 +33,13 @@ $$
 
 Synthesized with complete self-contained proofs in Section 4 (Theorem 4.1, Lemma 4.2, and Theorems 4.3–4.4) of `writeup/flat_web_slicing_and_log_law.tex`.
 
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-10-12-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): verdict Minor: parts 1-2 restate S2940/S3000/S2942; part 3 drops S2953's hypotheses Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: overturns the review's Minor: parity claim false at $\delta=1$ (E1), last clause of 3 false (E2), clause 2 proved only for $\mu_0\le6$.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: refuted as decided by succ-10-12 (E1, E2); clause 2 is S3840, last sentence of clause 3 is S3849 with its gap hypothesis dropped, false at gap 2.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.

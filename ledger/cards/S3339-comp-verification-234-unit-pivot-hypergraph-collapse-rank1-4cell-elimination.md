@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: normal
 tags: [round32, unit-pivot, 234-hypergraph, 4-cell, computation, verification]
-uses: [S3092, S3320, S3321, S3322, S3324, S3325, S3327, S3328, S3329, S3330, S3335, S3336, S3337, S3338]
+uses: [S3321, S3322, S3325, S3335, S3336, S3337, S3660, S3661, S3662, S3664, S3665, S3666, S3667, S3668, S3669, S3670, S3671, S3672, S3933]
 related: []
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
@@ -26,3 +26,5 @@ The capped verification script `scripts/r32_04_unit_pivot_234_hypergraph_verify.
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Overclaimed: profiles listed are not in the script; $c_4$ built from the lock (tautology); no log
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; tautological check, no log; `uses` mapped by the report's table and S3338 dropped.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3092 to S3933.

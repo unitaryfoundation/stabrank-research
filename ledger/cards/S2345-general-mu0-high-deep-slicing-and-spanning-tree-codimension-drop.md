@@ -3,7 +3,7 @@ id: S2345
 slug: general-mu0-high-deep-slicing-and-spanning-tree-codimension-drop
 title: General-mu0 high-deep slicing inequality and spanning-tree codimension drop
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [dicke-state, multiplicity-truncation, slicing-inequality, spanning-tree, codimension-drop]
@@ -14,6 +14,8 @@ updated: 2026-04-13
 proofs: [attacks/round31-argon/03-dicke-code-merging-multiplicity.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 date: 2026-10-22
+superseded_by: S4060
+related: [S4060, S4061]
 statement_sha: 5f88e546ba09b8ae
 ---
 
@@ -55,3 +57,12 @@ where $\dim\bigl((W_u^\perp + W_v^\perp)/W_u^\perp\bigr) = \dim(W_u \cap W_v)^\p
 
 - When $\mu_0 = 2$, S2343 proves that $\mathcal{F}_{\mathrm{lo}}^{\max}(H_{\mathrm{deep}}, 2, T_*) = \emptyset$ (zero low intersection flats are created!), so the first term is simply $|L| D_k(T_*)$.
 - For $\mu_0 \ge 3$, Part 2 shows that any low intersection flat in $\mathcal{F}_{\mathrm{lo}}^{\max}(H_{\mathrm{deep}}, \mu_0, T_*)$ must come from a tuple $T$ whose spanning-tree codimension drop exceeds $\dim A_{l_1} - T_*$.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X4.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X4.md`): Wrong. (1) reads $\binom nk\le0$ on an explicit decomposition, because $h$ is an in-layer count. Its $D_k$ is no slice maximum, and shallow high flats have no dimension hypothesis. (2) stands. |
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 1 false in-layer (X4 Example E); true form is S4060 with S0041's $D_k$, Hilbert $h$, every high piece above threshold. Clause 2 stands, recarded as S4061.

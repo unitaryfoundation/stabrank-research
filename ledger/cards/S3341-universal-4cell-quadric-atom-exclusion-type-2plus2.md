@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, symplectic-geometry, quadric-atoms, 4-overlap, bent-cover, valuation-stratification]
-uses: [S2680, S2683, S2860, S2861, S2941, S2942, S3340]
+uses: [S2680, S2683, S2860, S2861, S2941, S3340, S3840]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3682
 statement_sha: ea74df42ca3e7180
 ---
 
@@ -44,6 +45,10 @@ Dividing the 4-term deep/shallow congruence by $u_{l_1}(x)$ and grouping both th
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): drops $e_1\ge e_{\mathrm{sh}}+3$; counterexample at $e_3=e_4=e_{\mathrm{sh}}+1$ ($\omega=1,1,1$)
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05a-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: $\delta=1$ lock false at $e_3=e_{\mathrm{sh}}+1$ (S3689); $\gamma_{12}$ clauses ill-defined, replaced by the constant bit $\rho_{12}$ at $e_3\ge e_{\mathrm{sh}}+3$.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

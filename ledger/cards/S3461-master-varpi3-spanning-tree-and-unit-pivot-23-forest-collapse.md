@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [2-adic, spanning-tree, pair-web, 3-cell-atoms, unit-pivot, 2-3-forest, gain-cycle, writeup]
-uses: [S2240, S2342, S2343, S2400, S2401, S2402, S2640, S2641, S2642, S2643, S2680, S2681, S2682, S2683, S3081, S3082, S3083, S3085, S3086]
+uses: [S2240, S2342, S2343, S2400, S2401, S2402, S2640, S2641, S2642, S2643, S2680, S2681, S2682, S2683, S3085, S3086, S3750, S3923, S3924, S3925]
 related: [S0622, S0023]
 proofs: [attacks/round32-krypton/11-writeup-2adic-flat-web-and-single-flat-log-law.md, writeup/flat_web_slicing_and_log_law.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3750
 statement_sha: 33ba159d408973ac
 ---
 
@@ -33,6 +34,10 @@ Synthesized with complete self-contained proofs in Section 3 (Lemma 3.1 and Theo
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): $\delta=2$ atom "$\tau_{l_2}=-\tau_{l_1}$, $c_{l_1}-c_{l_2}\pm ic_{l_3}$" impossible under $\varpi^3$-normalisation and contradicts S3081's table; 6-step gain cycle unsupported
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-10-12-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: clause 2 false (E1, E3): $\delta=2$ atom has $\tau_{l_2}=+\tau_{l_1}$, parity fails at $\delta=1$, $\delta\in\{1,2\}$ needs the co-lock; S3750 carries the coefficient lock.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3081 to S3750, S3923, S3082 to S3924, S3083 to S3925.

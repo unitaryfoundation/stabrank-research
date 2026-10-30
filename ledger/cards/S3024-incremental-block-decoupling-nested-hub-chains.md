@@ -3,17 +3,17 @@ id: S3024
 aliases: [S3024]
 kind: theorem
 title: Incremental block decoupling along nested core-regular hub chains with non-accumulating degree and exchange depth
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0052, S0100, S0183, S0425, S2161, S2221, S2363, S2465, S2620, S2880, S2883, S2900, S2902, S2904, S3023]
+uses: [S0001, S0052, S0100, S0183, S0425, S2161, S2221, S2620, S2880, S2902, S2904, S3881, S3797, S4040]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
-referees: []
+referees: [attacks/round35-repair/referee-R12.md]
 tags: [dicke, incremental-block-decoupling, hub-chain, degree-reset, exchange-depth, round31]
 statement_sha: 601970e8aca5392e
 ---
@@ -41,3 +41,8 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 3.2 
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Correct. (1) is S2620(1) plus S2883(1); (2) is induction on $j$, then a lattice statement per block; the $\Delta\rho_j\le3$ slicing uses only the rays of S3023(2a), not the faulty (2b). |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: goes through S3023, closure not invoked directly; $a_{\mathrm{full}}(\Delta\rho)$ is notation there and R12 passes it without S2465.
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: S3023 re-pointed to S3881; slicing uses only rank at most 3 rays, the depth display is S0100, no support dimension.
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: (1) uses the inclusion of S2883(1), now S4040; the rest is notation, now S3797.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: no step invokes S2900 (R12 reads the proof as S2620(1), S2883(1), S3023(2a)); edge dropped, status unchanged.

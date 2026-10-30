@@ -7,9 +7,10 @@ referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["4-cell", "01-depth", "unit-pivot-shift", "boundary-classification", "phantom-pairs"]
-uses: [S2502, S2506, S3089, S3520, S3521, S3522]
+uses: [S2502, S2506, S3520, S3521, S3522, S3928, S3664, S3667]
 title: Complete classification and unit-pivot pruning of deep 4-cell boundary obstructions for 0/1 targets
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S3723
 statement_sha: 3df805da04e6ef6d
 related: [S0925]
 ---
@@ -37,6 +38,10 @@ Follows from $\varpi$-adic parity and `S3521`(3): on Type $(3+1)$, multiplying b
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): (1) $\delta_{34}\in\{1,2\}$ not forced; (4) units $\{1,1,i,i\}$ refute the pairing
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: $\delta_{34}\in\{1,2\}$ not forced and 'on $W_T$' false; successors S3723, S3724, S3725; clause 3 is S2500.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3089 to S3928, S3664, S3667.

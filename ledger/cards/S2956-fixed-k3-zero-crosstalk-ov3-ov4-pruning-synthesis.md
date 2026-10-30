@@ -4,18 +4,19 @@ aliases: [S2956]
 slug: fixed-k3-zero-crosstalk-ov3-ov4-pruning-synthesis
 kind: theorem
 title: Fixed k=3 zero-crosstalk 3-cell and 4-cell pruning synthesis and near-cubic Dicke reduction
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0623, S2140, S2343, S2345, S2346, S2802, S2805, S2941, S2943, S2947, S2949, S2952]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0623, S2140, S2343, S2345, S2346, S2805, S2941, S2943, S2952, S3844, S3846]
 assumes: []
 concludes: []
 related: [S0023, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [dicke-k3, near-cubic-bound, zero-crosstalk, ov3, ov4, ov5, round31, wave3]
+superseded_by: S3851
 statement_sha: 38add36fd065aad3
 ---
 
@@ -37,3 +38,6 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Overclaimed. "Settling S0351" does not follow: `S0351` asks $\Omega(n^3)$, the conclusion is $\Omega_\delta(n^3/\log n)$. The display also has S2954's paired-cell $\delta=2$ gap. |
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Overclaimed, unproved not refuted; $D_3=3T-5$ is no capacity, proved rate $n^3/(\log n)^3$, S0351 not settled; S2947, S2949 re-pointed to S3844, S3846.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.

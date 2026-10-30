@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2362, S2560, S2568, S2760, S2761, S2762, S2763, S2764]
+uses: [S2560, S2568, S2760, S2761, S2762, S2763, S2764]
 assumes: []
 concludes: []
 related: [S2765]
@@ -36,3 +36,4 @@ Script `scripts/r31_24_swap_protrusion_check.py` and log output in `attacks/roun
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 24.
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: computation checks identities numerically; S2764 stays in uses.

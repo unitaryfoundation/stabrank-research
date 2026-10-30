@@ -27,6 +27,7 @@ related:
   - S0622
   - S3103
 proofs: [attacks/round32-krypton/03-three-regime-cone-swap-rest-on-ov4-k7.md]
+superseded_by: S3640
 statement_sha: d240abbcc9a459da
 ---
 
@@ -47,6 +48,9 @@ At $k = 7$ with codimension threshold $c_* = 7 \log_2 n$ and lifted pairwise dif
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): (4) $O(M^3\log^7n)=o\binom n7$ fails at $M=n^{7/3}/\log n$; $H_{\le2}$ defined by codimension where S3093/S3102 use valuation
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-0203-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: clause 4 display false at $M=n^{7/3}/\log n$; clauses 1, 3 rest on Wrong cards; S3640 implies clause 2, S3641 is clause 4, S3651 remains of clause 3.

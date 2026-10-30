@@ -14,6 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, phantom-clusters, unit-modulus-exchange, pair-web-exchange, referee-synthesis]
+superseded_by: S3164
 statement_sha: 14548d19e5472400
 ---
 
@@ -34,6 +35,9 @@ Combine `S3180`–`S3188` for (1) and `S2948` with `S3200`–`S3206` for (2). $\
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): (2) $|-1+\varpi^3z|^2=1+4t+8t^2$ equals 1 only at $t\in\{0,-1/2\}$; "$|w|=1$ whenever $\mathrm{Re}\,z=0$" false
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-13-15-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: $|w|=1$ clause false, the locus is a circle, not $\mathrm{Re}\,z=0$; $\frac85M^2$, $w_{l_1,l_2}$, $A_{\mathrm{piv}}$ have no proof; no successor.

@@ -3,7 +3,7 @@ id: S3167
 aliases: [S3167]
 kind: theorem
 title: Fixed-k (k in {3,5,7}) super-quadratic Dicke stabilizer rank bounds via phantom-reduced discrepancy slicing
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2150]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: []
-superseded_by:
+superseded_by: S3986
 tags: [dicke, fixed-k, super-quadratic, phantom-reduced-discrepancy, k3-k5-k7, round31]
 statement_sha: a21db23759002df9
 ---
@@ -46,6 +46,10 @@ Synthesizes `S3160`–`S3166` with `S2624`, `S2625`, `S2880`, and `S2906` at fix
 
 Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (Section 6, Theorem 6.2).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R18.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 Wave 3 by Agent 44.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Wrong. First inequality of (1) false: Fourier expansion on hyperplanes $a^\perp$ has constant phases, so $\Delta^{\mathrm{red}}=\mathcal F^{\mathrm{red}}=\emptyset$, $L=\emptyset$; gives $\binom{20}{3}\le0$.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: first inequality of (1) is false (R18: $\binom{20}{3}\le0$) and (2) has no proof; only the second inequality of (1) survives, as S3986.

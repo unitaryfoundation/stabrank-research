@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S0047, S0052, S0065, S0425, S2240, S2260, S2343, S2345, S2462, S2802, S2940, S2941, S2942, S3000]
+uses: [S0047, S0052, S0065, S0425, S2240, S2260, S2343, S2462, S2940, S2941, S3000, S3840]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S3561, S0001]
@@ -47,3 +47,6 @@ Proved in `attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.
 
 - 2026-10-26 created in round 32 by agent 16.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 16, Agent 16): verdict Gap: (1)-(2) restate S2940/S3000; (3) "zero dilution" for general $m$ unproved
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: route 16 never names S2345; no step of the card invokes it. Card stays stated.

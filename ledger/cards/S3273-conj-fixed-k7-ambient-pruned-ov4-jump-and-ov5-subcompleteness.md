@@ -2,7 +2,7 @@
 id: S3273
 title: Fixed k=7 Ambient-Pruned Jump-Ov_4 and Ov_5 Subcompleteness Conjecture
 kind: conjecture
-status: stated
+status: deprecated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -10,6 +10,7 @@ tags: [dicke, k7, conjecture, ambient-subflat, jump-4cells, ov5-subcompleteness]
 uses: [S0620, S3101, S3102, S3260, S3264, S3266, S3267, S3271]
 related: [S0023, S0622, S3103, S3274]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3627
 statement_sha: 6a4c3e2ae936b2b0
 ---
 
@@ -33,3 +34,4 @@ This conjecture strictly weakens the Round 31 frontier hypothesis `S3103` in thr
 
 - 2026-10-29 note (coordinator): the purely combinatorial jump-cell part of this conjecture cannot be closed by counting. [[S3569]] shows that $O(n^2\log n)$ coordinate subcubes of dimension about $3n/4$ form jump 4-cells (all triples of dimension about $n/4$, every core a single point) whose cores exhaust $\Lambda_7$, far below $n^{7/3}$. Any proof must charge the fourth piece arithmetically (valuation shells, the web condition, protrusion and Kraft rules of S2240, or leader-pair absorption S3106), or show such families cannot be deep-hub supports.
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Minor: conjecture properly stated, not proved; "balanced", "witness component", $C$ undefined Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: an in-layer point off $E$ contradicts nothing, since closure is not containment; symbols undefined; S3569 excludes support-level proofs.

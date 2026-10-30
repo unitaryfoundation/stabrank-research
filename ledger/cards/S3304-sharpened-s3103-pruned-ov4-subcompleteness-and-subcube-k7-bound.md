@@ -13,6 +13,7 @@ tags:
 uses: [S3104, S3184, S3300, S3301, S3302, S3303]
 related: [S0023, S0622, S3103]
 proofs: [attacks/round32-krypton/03-three-regime-cone-swap-rest-on-ov4-k7.md]
+superseded_by: S3642
 statement_sha: 8b05eb5a81086a62
 ---
 
@@ -34,6 +35,9 @@ statement_sha: 8b05eb5a81086a62
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): inclusion $\mathcal E_4^{\mathrm{strat}}\subseteq\mathcal E_4^{\mathrm{cut}}\cap\dots$ is backwards (S3102(2)); treats "eliminated at zero cost" as "empty"
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-0203-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: clause 1 inclusion is backwards; the route to S0622 is S3642, S3643; Regimes I, II are S3649 with the $s_1$ hypothesis visible and a factor $\mu$ restored.

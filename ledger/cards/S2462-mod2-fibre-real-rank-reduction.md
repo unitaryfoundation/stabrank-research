@@ -2,7 +2,7 @@
 id: S2462
 kind: theorem
 title: "Mod-2 fibre factorization and real-rank Smith reduction on a single flat"
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -11,7 +11,7 @@ assumes: []
 concludes: []
 related: [S2107]
 proofs: [attacks/round31-argon/09-single-flat-l1-code-merging.md]
-referees: []
+referees: [attacks/round35-repair/referee-R02.md]
 tags: [single-flat, mod2-fibre, real-rank, smith-bound]
 statement_sha: dc0dfb17be8388a8
 ---
@@ -35,3 +35,7 @@ Let $\tau_1, \dots, \tau_M$ be $M$ linearly independent full-support quadratic p
 1. For any $z \in K = \ker L$, $\ell_l(z) = 0$ for all $l = 1, \dots, M$. Hence $\ell_l(x_a + z) = \ell_l(x_a) \oplus \ell_l(z) = \ell_l(x_a)$ and $q_l(x_a + z) = q_l(x_a) \oplus B_{q_l}(x_a, z) \oplus q_l(z)$, so $\tau_l(x_a + z) = i^{\ell_l(x_a)}(-1)^{q_l(x_a)} (-1)^{B_{q_l}(x_a, z) \oplus q_l(z)} = \tau_l(x_a) N_{F_a}^{\mathbb{R}}(z, l)$. Since $\tau_l(x_a) \in \{\pm 1, \pm i\} = R^\times$, $D_a \in \mathrm{GL}_M(R)$ and $\mathrm{rank}(N_{F_a}) = \mathrm{rank}(N_{F_a}^{\mathbb{R}}) = \rho_a$.
 2. On $F_a$, $N_{F_a} c = N_{F_a}^{\mathbb{R}}(D_a c) \in R^{F_a}$. Let $J_a \subset \{1, \dots, M\}$ ($|J_a| = \rho_a$) be a set of $\rho_a$ linearly independent columns of $N_{F_a}^{\mathbb{R}}$. Subtracting a vector $v_a \in V_a$ from $c$ so that $c' := c - v_a$ is supported on $J_a$, we have $N_{F_a, J_a}^{\mathbb{R}}(D_{a, J_a} c'_{J_a}) = N_{F_a} c \in R^{F_a}$. Since $N_{F_a, J_a}^{\mathbb{R}}$ is a real $\{\pm 1\}$-matrix of full column rank $\rho_a$, by definition of $s_{\mathbb{R}}(\rho_a)$ (`S0544`) we have $\varpi^{s_{\mathbb{R}}(\rho_a)} D_{a, J_a} c'_{J_a} \in R^{\rho_a}$. Since $D_a \in \mathrm{GL}_M(R)$, $\varpi^{s_{\mathbb{R}}(\rho_a)} c' \in R^M$, so $\varpi^{s_{\mathbb{R}}(\rho_a)} c \in V_a + R^M$.
 3. If $\rho_a = M$, then $V_a = \{0\}$, so (2) gives $\varpi^{s_{\mathbb{R}}(M)} c \in R^M$, meaning $a_{\max}(V) \le e_B(V) \le s_{\mathbb{R}}(M)$. For $M = 6$, `S0544` gives $s_{\mathbb{R}}(6) = 6$. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R02.md`): Minor. All three clauses check. Only slip: neither $s_{\mathbb R}$ nor $s_{\mathbb R}(6)=6$ is in S0544 (they are in S2100); three-line derivation below. |

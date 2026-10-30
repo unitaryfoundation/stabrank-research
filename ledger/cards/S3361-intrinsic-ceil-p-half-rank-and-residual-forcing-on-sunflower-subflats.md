@@ -9,7 +9,7 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S0030, S0031, S2622, S3120, S3360]
+uses: [S0030, S0031, S3360]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004]
@@ -40,3 +40,5 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06); every step checked. Remark: $\chi(g_{p-1})=\chi(W_p)$ is not in S0030's Statement; cite the route
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: no step of Theorem 1.2 invokes S3120.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 06 Theorem 1.2 never cites S2622; the phantom clause is subadditivity of rank with one summand zero.

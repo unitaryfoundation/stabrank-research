@@ -9,7 +9,7 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S2240, S2484, S2560, S2820, S2841, S2842, S3120, S3121, S3360, S3362]
+uses: [S2240, S2560, S2820, S2841, S2842, S3360, S3703, S3951]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
@@ -42,3 +42,6 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06); every step checked. Remark: syndrome equation exact for all $s_l$
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: uses at most the setting and clause (1) of S3362, so re-pointed to S3703; status `refereed` unaffected.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: not in krypton route 06; uses S3121 and S2842.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: only the case $s_l = 0$ is used, so S3120 is dropped and S3121 goes to S3951.

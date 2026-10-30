@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, zero-crosstalk, m-cells, reduced-equation, parity-locking]
-uses: [S0740, S2260, S2801, S2940, S2943, S3000]
+uses: [S0740, S2260, S2940, S2943, S3000]
 related: [S0622, S2107, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: 8383ca7640e47ab7
@@ -38,3 +38,4 @@ For (1), $\Omega_{T,a}^\circ \subseteq A_{T,a} \setminus (U_{\le T_*} \cup \math
 ## History
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01); every step checked. Remark: set-theoretic; cited cards say what is used
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; Lemma 2.1 is set theory and clause 2 takes the lock as a hypothesis.

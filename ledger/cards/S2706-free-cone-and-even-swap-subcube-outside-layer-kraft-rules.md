@@ -2,7 +2,7 @@
 id: S2706
 aliases: [S2706]
 kind: theorem
-status: proved
+status: refuted
 priority: high
 title: "Free-cone and even-swap subcube outside-layer Kraft sum rules on high-deep flats and intersections"
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0001, S2141, S2240, S2242, S2560, S2566, S2568]
 related: [S0045, S0351, S2149, S2704, S2705]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, outside-layer-protrusion, kraft-inequality, free-subcube, parity-subcube]
+superseded_by: S3822
 statement_sha: 8b77cf6e56f4028d
 ---
 
@@ -40,6 +41,10 @@ Proved in Theorem 5.1 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`
 
 - Proof: `attacks/round31-argon/21-column-class-meet-3way-k3.md` (§5, Theorem 5.1).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R05.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Wrong. Route's $\binom{s_0}{k} \le 2^{s_0}/16$ is false at $s_0 = 2k+3$, and both final "$\ge 1/16$" steps fail. Explicit decomposition: $k = 3$, $n = 9$, $T_* = 6$, $|L| = 1$, $s_0 = 9$, middle term $-5/128
+- 2026-10-30 attacks/round35-repair/W2-C-report.md: Wrong (R05); chain to $\frac1{16}$ false, second bullets of clauses 1, 2 fail; successors S3821, S3822 hold the sum bound with no layer term.

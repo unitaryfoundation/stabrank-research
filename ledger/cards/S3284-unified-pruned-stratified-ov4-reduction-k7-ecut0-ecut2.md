@@ -28,6 +28,7 @@ uses:
   - S3281
   - S3282
 proofs: [attacks/round32-krypton/02-hub-absorption-on-k7-pruned-ov4.md]
+superseded_by: S3640
 statement_sha: 211e23d81b8d134f
 ---
 
@@ -58,6 +59,9 @@ Unifies `S3101`–`S3102` ($e_{\mathrm{cut}}=0$), `S3088`–`S3093` ($e_{\mathrm
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): $T_*(2)$ misread as a closure threshold; $D_7(d)=\Theta(d^3)$ "by S2140" false; coexistence of four mechanisms never checked
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-0203-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: budget is $M^3(\log n)^7$ by S0041; clause 1, hub and $e_{\mathrm{cut}}=2$ conditions dropped; domino survives only as S3651.

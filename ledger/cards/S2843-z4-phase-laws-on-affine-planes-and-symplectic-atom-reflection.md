@@ -9,7 +9,7 @@ created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 agent: 28
-uses: [S0001, S2240, S2242, S2400, S2401, S2403, S2484, S2840, S2842]
+uses: [S0001, S2240, S2242, S2400, S2401, S2403, S2840, S2842, S3801, S3802]
 assumes: []
 concludes: []
 related: [S0351, S0622, S2149]
@@ -46,3 +46,4 @@ Proved in `attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md` Sec
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (branch `argon`) by Agent 28.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: hull punctures of codimension $\ge2$, and Kraft sum $\ge\frac14$ from the identity on $F_*$.

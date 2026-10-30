@@ -3,7 +3,7 @@ id: S3201
 slug: layer-cell-hull-grassmannian-slicing-and-codim2-kraft-obstruction
 title: Layer-Cell Hull Grassmannian Slicing and Codimension-2 Dual-Cone Separating Hyperplanes
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [round-31, wave-3, layer-cell-hull, grassmannian-slicing, dual-cone, separating-hyperplane, multi-overlap]
 uses: [S0001, S0004, S0052, S0065, S2240, S2422, S2760, S2761, S2780, S2781, S2782, S2783, S2800, S2801, S2805, S2821, S2824, S2840, S2841, S2842, S2882]
@@ -12,6 +12,7 @@ proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md
 scripts: [scripts/r31_46_grassmannian_ov4_elimination_verify.py]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S4015
 statement_sha: 8bb5b3a1d5663032
 ---
 
@@ -44,3 +45,12 @@ Then:
 ## Proof
 
 See Section 2 (Theorem 2.1) of `attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md`. Verified in `scripts/r31_46_grassmannian_ov4_elimination_verify.py` (Suite 2).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R19.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Wrong. Clause 2: an unpunctured $(k+2)$-flat inside $F_*(T)$ of a 2-cell (E1), Kraft sums empty. $d_{\mathrm{tr}}$ is defined nowhere. Clause 4 flat has the wrong codimension. Clauses 1, 3 are correct. |
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: clause 2 false on E1, $d_{\mathrm{tr}}$ undefined, clause 4 wrong codimension; successors S4014, S4015, S4016, and the last bullet of Thm 2.1(2) is in S4013.

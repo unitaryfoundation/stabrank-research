@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus2, type-4, shift-identity, congruence-fusion]
-uses: [S3085, S3089, S3324, S3327]
+uses: [S3085, S3324, S3327, S3928, S3664, S3667]
 related: [S3329, S3330]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3668
 statement_sha: f69dbfe19ee2d24b
 ---
 
@@ -41,6 +42,10 @@ Let $T = \{l_1, l_2, l_3, l_4\}$ be a Type $(2+2)$ or Type $(4)$ deep 4-cell ($e
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): 2b fails for $\zeta=+1$ (route restricts to $\zeta=-1$)
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-04-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: clause 2b fails at $\zeta=+1$, since $l_1\equiv_{\mathrm{sh}}l_2$ is compatible with a coupled branch.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3089 to S3928, S3664, S3667.

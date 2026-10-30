@@ -3,17 +3,17 @@ id: S3165
 aliases: [S3165]
 kind: theorem
 title: Layer-cell hull codimension-2 puncture law and telescoping coset elimination of phantom subflats
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0543, S2360, S2420, S2483, S2620, S2621, S2623, S2801, S2842, S2881, S3163, S3164]
+uses: [S0001, S0543, S2360, S2420, S2620, S2621, S2623, S2842, S2881, S3163, S3805, S3970]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2108, S2149]
+related: [S0023, S0045, S0351, S0622, S2108, S2149, S2801]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
-referees: []
+referees: [attacks/round35-repair/referee-R18.md]
 superseded_by:
 tags: [dicke, layer-cell-hull, codimension-2-puncture, telescoping-coset, phantom-subflat, round31]
 statement_sha: 1b47634c80ad1575
@@ -45,3 +45,7 @@ Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (
 ## History
 
 - 2026-10-22 created in round 31 Wave 3 by Agent 44.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Correct. Every clause checked; hull codim $\ge2$, telescoping partition, anchor hyperplane are elementary and follow from S2420, S2842, S2881, S2483, S3163. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: one hyperplane through $x_0$ missing $A_{T'}$.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: uses only the indicator definition; degrees come from S3163.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; route 44 proof takes the codimension from S2842(2) with $E=\Omega_T^\circ$ alone.

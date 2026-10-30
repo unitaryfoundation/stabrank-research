@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus2, type-4, zero-crosstalk, rank-1-elimination]
-uses: [S3000, S3003, S3087, S3327, S3328]
+uses: [S3000, S3003, S3327, S3328, S3929, S3930, S3931]
 related: [S3331, S3334]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3672
 statement_sha: 6244b21d40b977c9
 ---
 
@@ -32,6 +33,10 @@ Let $T = \{l_1, l_2, l_3, l_4\} \subset [L]$ be any high-hull ($\dim W_T = 4$) T
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): codim-2 parity subflat cannot separate $\pm i$ atoms; ambient identity claimed for Type (4), route only (2+2)
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-04-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: codim-2 flat cannot separate atoms, Type (4) has no ambient subflat, and the boundary keeps only the depth bound.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3087 to S3929, S3930, S3931.

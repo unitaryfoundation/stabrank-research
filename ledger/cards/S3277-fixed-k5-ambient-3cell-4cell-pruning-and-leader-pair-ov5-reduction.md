@@ -2,12 +2,12 @@
 id: S3277
 title: Fixed k=5 Ambient 3-Cell and 4-Cell Pruning and Leader-Pair Ov_5 Reduction
 kind: theorem
-status: proved
+status: stated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, k5, ambient-subflat, leader-pair, 4-cells, ov5-reduction, beyond-quadratic]
-uses: [S0052, S0620, S2940, S2947, S2954, S3000, S3005, S3260, S3261, S3262, S3264, S3265, S3266]
+uses: [S0052, S0620, S2940, S3000, S3260, S3265, S3621, S3623, S3626, S3844]
 related: [S0023, S2107]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: 443bf070ded73e47
@@ -31,3 +31,6 @@ Apply `S3261`, `S3262`, `S3264`, `S3265`, and `S3266` at $k=5$ to eliminate all 
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Minor: thresholds verified; 3-cell cap off by one Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: proved to stated; 3-cell cap off by one, constant-$D$ web, in-layer residual; clause 2 is S2947 and true.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: S2947 re-pointed to S3844, step is $A_T\subseteq A_{l_il_j}$; S2954 dropped, context only; route's $\binom{d_2^*}5$ is exactly $D_5(d_2^*)$, off by lower-order terms.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S3005 entry dropped; uses edge only.

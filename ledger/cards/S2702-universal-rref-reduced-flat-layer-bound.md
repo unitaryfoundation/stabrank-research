@@ -2,7 +2,7 @@
 id: S2702
 aliases: [S2702]
 kind: theorem
-status: proved
+status: refereed
 priority: high
 title: "Universal RREF information-set layer bound on reduced flats and sharpened decoupled split bound for all k"
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0001, S0065, S1640, S2420, S2560, S2562, S2700]
 related: [S0045, S0351, S0622, S2149, S2567, S2703, S2705, S2707]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, affine-flats, rref-information-set, column-multiplicity, layer-bound]
+referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: a3e268fbe6d91c66
 ---
 
@@ -47,3 +48,4 @@ Proved in Theorem 3.1 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Minor. Route's Vandermonde line has a spurious $+1$; the exact value is $D_{k-1}(d) - D_{k-1}(s_0)$, as sealed. Sealed second inequality of clause 3 at $0 \in A$ is not in the route; clause 1 at $m = 2$ give

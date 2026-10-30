@@ -9,7 +9,7 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S3120, S3121, S3126, S3360, S3362, S3363, S3364, S3365, S3368]
+uses: [S3126, S3360, S3363, S3364, S3365, S3368, S3703, S3704, S3951, S3952]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S3366, S3367, S3369]
@@ -39,3 +39,5 @@ Verified by `scripts/r32_06_sunflower_ov4_w_pullback_check.py` (Section 7 of `at
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06): verdict Wrong (counts): script sound, but Statement says 45/450/13,200 where the loops give 60/600/12,480
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: tests clause (1) and the end bound $s_l\le\dim W_l+1$, both true; stays `stated`, counts wrong in the review.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: computation listing; S3120 is dropped and S3121 goes to S3951, S3952.

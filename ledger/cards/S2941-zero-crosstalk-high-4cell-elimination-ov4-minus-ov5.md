@@ -4,17 +4,17 @@ aliases: [S2941]
 slug: zero-crosstalk-high-4cell-elimination-ov4-minus-ov5
 kind: theorem
 title: Zero-crosstalk 4-cell residual pruning and elimination of high-dimension deep 4-cells on Ov4 minus Ov5
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0065, S0425, S2240, S2260, S2343, S2345, S2462, S2464, S2802, S2903, S2940]
+uses: [S0001, S0047, S0052, S0065, S0425, S2240, S2260, S2343, S2462, S2903, S2940, S3790, S0041, S4060]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2108, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
-referees: []
+referees: [attacks/round35-repair/referee-R08.md]
 tags: [zero-crosstalk, deep-4-cell, ov4, ov5, high-cell-elimination, layer-slicing, round31, wave3]
 statement_sha: 4203bcee13cf6883
 ---
@@ -47,3 +47,8 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Minor. Is the $\mu_0=4$ case of Thm 2.2; rank and non-$H_4$ depths follow from S2462(2), S2464(2). Slips: 3-cell $f_{l,S,b}$ undefined on the card, $a_3$ written for $a_N$. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: non-$H_4$ depth $e_{\mathrm{sh}}+2$ on a 4-column punctured fibre; S3790 has no all-ones-row hypothesis; keeps R08 verdict Minor.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: $D_k$ citations should become S0041 (R08).
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: route 33 Thm 2.2(3) applies S0052 / S2345(1) with an exception set; that is S4060. $D_k$ is S0041's (R08).

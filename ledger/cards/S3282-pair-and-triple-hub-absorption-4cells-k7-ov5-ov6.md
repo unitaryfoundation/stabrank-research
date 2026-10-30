@@ -1,7 +1,7 @@
 ---
 id: S3282
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: Pair-Hub (A12 -> Ov5) and Triple-Hub (A123 -> Ov6) Absorption of 4-Cells at k = 7
 tags:
@@ -20,6 +20,7 @@ uses:
   - S3280
   - S3281
 proofs: [attacks/round32-krypton/02-hub-absorption-on-k7-pruned-ov4.md]
+superseded_by: S3025
 statement_sha: ec0c335b243434ef
 ---
 
@@ -47,3 +48,4 @@ Combines `S3025(1)-(2)` at depths $s = 2$ and $s = 3$ with `S3280` (ambient-high
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: restates S3025 at a different threshold; "core-regular" (S2888) not in uses; cost exponent false
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: (1),(2) restate S3025(1),(2) at another threshold, core-regular is undefined here, and the cost is false.

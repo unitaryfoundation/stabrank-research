@@ -4,7 +4,7 @@ aliases: [S2953]
 slug: congruence-class-pair-web-domino-cascade-even-cells
 kind: theorem
 title: General-2m domino cascade absorption of tiered (2+2+...+2) deep cells and (2m+1)-cell extinction
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -16,6 +16,7 @@ related: [S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [domino-cascade, even-cells, odd-cell-extinction, congruence-class-exchange, round31, wave3]
+superseded_by: S3848
 statement_sha: 89c80ddf2bffba22
 ---
 
@@ -38,6 +39,10 @@ Generalizes `S2952` and `S2943`(3) by induction on the number of valuation tiers
 
 Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Section 6, Theorem 6.4).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R09.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Wrong. Clause 2 fails at $\delta_m=2$: $\varpi^{-3}\cdot 1+\varpi^{-3}(-1)^{x_1}+\varpi^{-1}i\,\mathbf{1}_{x_1=0}=0$ has $\Omega_T^\circ\ne\emptyset$, $e=(3,3,1)$, $l_1\equiv_{\mathrm{sh}}l_2$. Clause 1 pare
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Wrong; parenthetical of (1) false, (2) false at gap 2 and true at bottom gap $\ge3$; successors S3848, S3849.

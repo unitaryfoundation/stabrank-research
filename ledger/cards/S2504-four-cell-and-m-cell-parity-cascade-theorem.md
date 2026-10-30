@@ -3,7 +3,7 @@ id: S2504
 aliases: [S2504]
 kind: proposition
 title: "4-cell and m-cell residue-parity cascade under constant-ratio pair collapse"
-status: proved
+status: refuted
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S0925, S2503]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
 referees: []
-superseded_by:
+superseded_by: S3810
 tags: [four-way-cell, m-way-cell, parity-cascade, pair-collapse, residue-parity, round31]
 statement_sha: 03fdff52cad0e9ed
 ---
@@ -35,6 +35,10 @@ Proposition 2.4 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Appl
 
 - `attacks/round31-argon/11-loopy-hypergraph-01-depth.md` §2.3 (Proposition 2.4).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R04.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Wrong. Clause 1 holds. Clause 2: a lower layer can tie with an earlier layer's residual. Five pieces, depths $7,7,4,4,1$, $t=0$: $|L_3|=1$. If $L_s$ is also paired the clause is a tautology. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 2 false, no use, repair is a tautology, so no successor; clause 1 is true, S3810.

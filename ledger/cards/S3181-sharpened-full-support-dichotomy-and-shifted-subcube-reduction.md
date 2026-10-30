@@ -3,7 +3,7 @@ id: S3181
 aliases: [S3181]
 kind: theorem
 title: Sharpened full-support sector dichotomy on Q_T with degree-3(r-1) vanishing and shifted-subcube (k-1)-Dicke reduction
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2885, S2886]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-2]
 referees: []
 tags: [dicke, full-support-sector, coordinate-subcube, shifted-subcube, self-reduction, sinha-lovitz, round31]
+superseded_by: S3990
 statement_sha: 860feb7b8165bdbd
 ---
 
@@ -45,3 +46,5 @@ Proved in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.m
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 45.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Overclaimed. Dichotomy and branches proved. "$\chi(D^n_k)=M$" and the B2 bound on $\chi$ need $M=\chi(D^n_k)$, not assumed; $n=14$ example with $\pm\mathbf 1_{\mathcal Q}$ fails. Proof gives the bound for $M$. |
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: $M$ in place of $\chi(D^n_k)$ and containment in place of $|F_{\mathrm{full}}^H(\mathcal{Q}')| \ge r+1$; clause 1 is S3020(1); successors S3990, S3991.

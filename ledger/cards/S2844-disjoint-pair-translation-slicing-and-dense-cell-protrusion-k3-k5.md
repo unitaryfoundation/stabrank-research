@@ -9,7 +9,7 @@ created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 agent: 28
-uses: [S0001, S2140, S2240, S2241, S2346, S2401, S2402, S2420, S2422, S2484, S2840, S2841, S2842]
+uses: [S0001, S2140, S2240, S2241, S2401, S2402, S2420, S2422, S2840, S2841, S2842]
 assumes: []
 concludes: []
 related: [S0351, S0622, S2149]
@@ -42,3 +42,5 @@ Proved in `attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md` Sec
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (branch `argon`) by Agent 28.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: codimension law comes from S2842(2), already in uses.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: route 28 names S2346 in its preamble only; the card has no slicing inequality.

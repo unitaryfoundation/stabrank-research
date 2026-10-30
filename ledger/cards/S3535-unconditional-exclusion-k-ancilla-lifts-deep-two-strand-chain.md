@@ -10,6 +10,7 @@ tags: ["lossless-lifts", "two-strand-chain", "no-deep-lifts", "S1322", "S1546"]
 uses: [S2282, S3528, S3532, S3533, S3534]
 title: Unconditional exclusion / lossiness of k-ancilla lifts of deep two-strand chain targets in the non-degenerate cascade regime
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S3732
 statement_sha: 6acdecd9af5a63da
 related: [S1322, S1546, S2508]
 ---
@@ -34,6 +35,9 @@ By `S2282` and `S3533`, under Regime A or Regime B every piece $l \in \mathcal{B
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): $M=2L+1$ or $2L+3$ vs S2280's $4L+2$; applies S3528 without rank attainment
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: $M=4L+2$, not $2L+1$ or $2L+3$; its proof applies S3528 to a pullback, which fails; what survives is S3732, S3733 (partial).

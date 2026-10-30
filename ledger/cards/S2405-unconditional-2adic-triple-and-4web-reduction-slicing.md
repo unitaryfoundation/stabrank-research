@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S0420, S0425, S0623, S2100, S2102, S2103, S2122, S2240, S2243, S2244, S2260, S2400, S2401]
+uses: [S0052, S0420, S0425, S0623, S2100, S2102, S2103, S2122, S2240, S2243, S2260, S2400, S2401]
 assumes: []
 concludes: []
 related: [S0023, S0622, S1908, S2144, S2148, S2149, S2150, S2261, S2263, S2403, S2404]
@@ -41,3 +41,4 @@ Proved in `attacks/round31-argon/06-outside-layer-3cell-protrusion.md` Section 6
 ## History
 
 - 2026-10-22 created in round 31 by agent 06.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: S2244 is the template only; the proof applies S0052 itself. Read $a_N=\lceil\log_2\binom nk\rceil$: the route's $M$-based $a_N$ has the S2244 gap. Clause 3 assumes the Hilbert form.

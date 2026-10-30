@@ -9,7 +9,7 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S0052, S2343, S2346, S2620, S2622, S2802, S2905, S2906, S3000, S3005, S3025, S3091, S3093, S3101, S3102, S3105, S3124, S3125, S3360, S3362, S3365, S3366, S3367, S3368]
+uses: [S0052, S2343, S2620, S3000, S3025, S3124, S3360, S3365, S3366, S3368, S3703, S3706, S3708, S3876, S3877, S3907, S3908, S3913, S3932, S3934]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
@@ -42,3 +42,11 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06): verdict Overclaimed: (1) fails for a 4th piece of depth 1 or 2; $d_{\max}$ range narrowed from $H$ to $H_{\ge1}$ silently; compound
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: used at $m_0\in\{2,3,4\}$, deep hubs, $3(m_0-1)=\psi_*(m_0)$; stays `stated`: 4th piece of depth 1, 2 and the narrowed $d_{\max}$ remain.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S3005 re-pointed to S3876, S3877, generic citation, card already stated; S2802 entry unclear in the text.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S3101 re-pointed to S3908, S3102 to S3907, S3105 to S3913; card stays Overclaimed.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3091 to S3932, S3093 to S3934.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: S3125 is named in a preamble only; no step uses S3125(2).
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 06 Theorem 6.1 is a sum of S3367(3) with no use of S2622. Card stays stated for its own reasons.
+- 2026-10-30 attacks/round35-repair/W3-D-report.md: route 06 never names S2346. Card stays stated.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 06 never cites S2905, S2906; the S3362 step is S3703, already in `uses`; stays stated.

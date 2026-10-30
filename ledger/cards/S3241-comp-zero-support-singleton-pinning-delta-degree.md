@@ -36,3 +36,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by agent 48.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Overclaimed. No log. Experiment 1 has no cell, no web, no $W$; 1B draws random phases on $\mathbb{F}_2^{d_0}$; degree checks tautological. Mathematics true by S3240, not tested. |

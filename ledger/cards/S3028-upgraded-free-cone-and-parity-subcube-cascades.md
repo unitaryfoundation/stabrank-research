@@ -3,7 +3,7 @@ id: S3028
 aliases: [S3028]
 kind: theorem
 title: Upgraded free-cone coordinate subcube and parity subcube cascades with degree-3(s-1) and incremental block reset
-status: proved
+status: refuted
 priority: normal
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2346]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: []
 tags: [dicke, free-cone-subcube, parity-subcube, subcube-cascade, degree-reset, round31]
+superseded_by: S3889
 statement_sha: 4b2f2f9e0689ee21
 ---
 
@@ -34,6 +35,10 @@ Upgrades [[S2884]], [[S2885]], and [[S2886]] by substituting the sharpened degre
 
 Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 5.2 (Theorem 5.2).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R12.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Wrong. (1), (3) correct. (2) false as sealed: $\Delta F_1$ omits $F_{\mathrm{full}}^{\mathrm{deep}}(\mathcal{Q}_0)$; all-character decomposition plus a null pair gives $\binom{n_1}{k}\le0$. Definition slip: 
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: Wrong; clause (2) false as sealed, $\Delta F_1$ omitted $F_{\mathrm{full}}^{\mathrm{deep}}(\mathcal{Q}_0)$ (R12); successors S3888, S3889, S3890.

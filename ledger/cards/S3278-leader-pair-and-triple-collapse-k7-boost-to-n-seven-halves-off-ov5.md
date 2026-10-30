@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, k7, ambient-subflat, leader-pair, leader-triple, superquadratic]
-uses: [S0052, S0620, S2947, S3101, S3261, S3262, S3264, S3266, S3267, S3269, S3271]
+uses: [S0052, S0620, S3267, S3269, S3621, S3623, S3625, S3626, S3844]
 related: [S0023, S0622, S3103, S3273]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: 4641437be9207f2c
@@ -29,3 +29,6 @@ Every surviving 3-cell or 4-cell $T$ containing a pair $\{l_i, l_j\}$ with $\dim
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Gap: hypotheses are prose; must be a reduction card
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: stays stated; prose hypotheses, needs a reduction card with Hilbert $h_{\mathrm{Ov}_5}$, and rests on S3269 and on S3271's residual.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2947 re-pointed to S3844.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 01 Theorem 7.4 is a count over pair flats and does not invoke S3101; edge dropped; stays stated.

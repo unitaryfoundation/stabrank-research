@@ -2,18 +2,19 @@
 id: S3542
 kind: theorem
 title: "Unified k-independent point-indicator Grassmannian slicing and universal codimension-2 hull drop"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2342, S2620, S2820, S2821, S2824, S2825, S3000, S3001, S3002, S3003, S3004, S3005, S3140, S3141, S3142, S3143, S3144, S3145, S3146]
+uses: [S2342, S2620, S2820, S2821, S2824, S2825, S3000, S3001, S3002, S3003, S3004, S3751, S3752, S3876, S3877]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004]
+related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2944, S2963, S3222, S3240]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, grassmannian-slicing, point-indicator, layer-hull, codimension-2, referee-synthesis]
+superseded_by: S2825
 statement_sha: fd7f532072cad465
 ---
 
@@ -38,3 +39,7 @@ Combine `S3000`–`S3005` for (1) and `S3140`–`S3146` for (2)–(3). $\blacksq
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): verdict Unverifiable: sealed Statements are not the file's Theorems 4.1-4.9; cited ranges are on unrelated topics (route numbers permuted)
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: no proof of the sealed text; clauses map to existing cards; the $k$-free cutoff $d_{\mathrm{cut}}^{\mathrm{pt}}$ and the 2-flag cutoff have no card.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: same replacement as S3142 where the card uses only those clauses.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S3005 re-pointed to S3876, S3877; card already stated, generic citation.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: proof withdrawn; the card cites the range S3140-S3146 with no step, verdict Unverifiable in the review.

@@ -3,7 +3,7 @@ id: S2926
 aliases: [S2926]
 kind: lemma
 title: Symplectic rank subflat-avoidance obstruction and minimum quadric-atom density on 3-way intersections
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S2149, S2346]
 proofs: [attacks/round31-argon/32-computational-wave2-dicke-ov3.md#sec-4]
-referees: []
+referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
 tags: [symplectic-rank, quadric-atom, subflat-obstruction, 3-cell, dickson-theorem, round31-wave2]
 statement_sha: c2442748312b43b0
@@ -38,3 +38,4 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 4
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 32.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Radical grows by at most $c$; classical Dickson sum gives the density bound. |

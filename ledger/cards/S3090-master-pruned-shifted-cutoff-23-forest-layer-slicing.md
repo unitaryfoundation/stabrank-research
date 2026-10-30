@@ -2,15 +2,16 @@
 id: S3090
 title: "Master Pruned Shifted-Cutoff 2-3 Forest Layer-Slicing Theorem"
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, shifted-cutoff, layer-slicing, 2-3-forest, pruned-defect-locus]
-uses: [S0001, S0041, S0164, S2142, S2260, S2401, S2402, S2403, S2643, S2644, S2669, S2670, S2671, S2681, S2682, S2683, S2802, S3080, S3081, S3082, S3083, S3084, S3085, S3086, S3087, S3088, S3089]
+uses: [S0001, S0041, S0164, S2142, S2260, S2401, S2402, S2403, S2643, S2644, S2669, S2670, S2671, S2681, S2682, S2683, S3082, S3083, S3084, S3085, S3086, S3087, S3088, S3089, S3921, S3922, S3750, S3923]
 related: [S0023, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove the master pruned shifted-cutoff 2-3 forest layer-slicing theorem combining S2643, S2669-S2671, S2802, and the 4-branch 3-cell locking and collapse theory."}
+superseded_by: S3931
 statement_sha: 36ff15e4a4c1026e
 ---
 
@@ -40,3 +41,13 @@ Combine Theorem `S3080` with the zero-discrepancy shift propagation across the m
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3090).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R15.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Wrong. With the card's hull $T_*$ and $L$ all pieces, CE-A gives $\binom nk\le\binom nk-1$. Route 11.1 is a different theorem (threshold $T_*$, low $L$); the sealed 4-cell list also rests on S3089's false pr
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong by CE-A; S3931 has a dimension cutoff, any admissible shift, and a 4-overlap term keeping points on corrected hulls.

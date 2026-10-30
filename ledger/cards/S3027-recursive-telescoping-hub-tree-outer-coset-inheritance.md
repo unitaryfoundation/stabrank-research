@@ -3,18 +3,19 @@ id: S3027
 aliases: [S3027]
 kind: theorem
 title: Recursive telescoping coset hub-elimination tree with outer-coset inheritance of phantom and block regularity
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0065, S0543, S2360, S2363, S2669, S2880, S2881, S2883, S2887, S2888, S3020, S3021, S3022, S3023, S3024]
+uses: [S0001, S0065, S0543, S2360, S2669, S2880, S2881, S2883, S2887, S2888, S3020, S3021, S3022, S3023, S3024]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346, S2525]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: []
 tags: [dicke, telescoping-tree, outer-coset-inheritance, phantom-hub, incremental-block, round31]
+superseded_by: S3886
 statement_sha: 4a507dfaf2cac063
 ---
 
@@ -39,3 +40,6 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 5.1 
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Overclaimed. Inheritance and clause (2) correct. The threshold formula in $a_{\mathrm{full}}(\Delta\rho_i)$ goes beyond S3024(2), which gives slicing only for $\Delta\rho_i\le3$, and "which is $T_*+3$" does not ma
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: inheritance plus S2887(2); W2-F deprecates it.
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: Overclaimed; threshold formula in $a_{\mathrm{full}}(\Delta\rho_i)$ dropped, S3886 states the proved parenthetical thresholds, clause (2) is S3887, first bullet of clause (1) is S3021(3).

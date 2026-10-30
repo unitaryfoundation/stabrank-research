@@ -2,7 +2,7 @@
 id: S3279
 title: Computational Audit of Ambient Subflat 4-Cell Zero-Crosstalk and k=7, 9 Thresholds
 kind: computation
-status: stated
+status: deprecated
 referees: []
 priority: normal
 date: 2026-10-26
@@ -11,6 +11,7 @@ tags: [dicke, computation, verification, ambient-subflat, zero-crosstalk, 4-cell
 uses: [S3260, S3261, S3262, S3263, S3264, S3265, S3268, S3271, S3275, S3276, S3277]
 related: [S0622, S2107, S3103, S3273]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md, scripts/r32_01_ambient_subflat_4cell_verify.py]
+superseded_by: S3623
 statement_sha: e9fb85093c44c578
 ---
 
@@ -32,3 +33,4 @@ uv run --with numpy python -u scripts/run_capped.py --gib 4 --floor 6 scripts/r3
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Overclaimed: script exists; outputs not in route; test 2 does not test the claimed depth, test 1 tautological
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: audits the constant-$D$ web and the $\mathbb P^2$ table; outputs unrecorded; no surviving card rests on it.

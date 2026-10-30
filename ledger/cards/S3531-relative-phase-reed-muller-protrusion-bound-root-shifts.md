@@ -32,6 +32,9 @@ By `S2620`, the indicator of the relative-phase non-cancellation locus for $|T_0
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): for $|T_0|=2$ the locus "$v=-E_{\max}$" is empty
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: no successor, the correct count is S2620(3); clause 2's proof ignores that lower pieces shift with $z$ and can cancel the protrusion.

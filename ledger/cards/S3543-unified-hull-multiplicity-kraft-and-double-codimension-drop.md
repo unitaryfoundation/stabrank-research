@@ -2,18 +2,19 @@
 id: S3543
 kind: theorem
 title: "Unified hull-multiplicity Kraft conservation and double codimension drop along deep overlap chains"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2342, S2820, S2821, S3040, S3041, S3042, S3043, S3044, S3045, S3120, S3121, S3122, S3123, S3124, S3125, S3126]
+uses: [S2342, S2820, S2821, S3041, S3042, S3043, S3045]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004]
+related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2825, S2983, S3225]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, hull-multiplicity, kraft-inequality, double-codimension-drop, referee-synthesis]
+superseded_by: S2944
 statement_sha: b1c33cfac45d8a3f
 ---
 
@@ -36,3 +37,6 @@ Combine `S3040`–`S3045` for (1) and `S3120`–`S3126` for (2)–(3). $\blacksq
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): verdict Unverifiable: sealed Statements are not the file's Theorems 4.1-4.9; cited ranges are on unrelated topics (route numbers permuted)
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: no proof of the sealed text; clauses map to existing cards; $m_{\mathrm{hull}}$ and its Kraft bound are on no other card.
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: S3040, S3044 entries dropped; range citation only, the hull drop of clause 1 is in none of S3040-S3045; stays stated.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: proof withdrawn; the card cites the range S3120-S3126 with no step, verdict Unverifiable in the review.

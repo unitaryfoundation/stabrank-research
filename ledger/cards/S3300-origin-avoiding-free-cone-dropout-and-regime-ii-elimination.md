@@ -1,7 +1,7 @@
 ---
 id: S3300
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: "Origin-Avoiding Parallel-Coset Free-Cone Drop-Out Law and Simultaneous Regime I + II Subcube Elimination (Round 31 Argon, Agent 48)"
 tags:
@@ -25,6 +25,7 @@ related:
   - S0622
   - S3103
 proofs: [attacks/round32-krypton/03-three-regime-cone-swap-rest-on-ov4-k7.md]
+superseded_by: S3649
 statement_sha: 1759287731b2bf5d
 ---
 
@@ -52,3 +53,4 @@ Let $\mathcal{Q} = \mathbb{F}_2^S \times \{0\}^{[n]\setminus S} \cong \mathbb{F}
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: (1) coset disjointness correct; (2) cites S3180 for a bound it does not contain; (3) $\alpha$ unspecified, "pinning by S3163" wrong card
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: split into S3647 for (1) in the subset form, S3648 for (2), and S3649 for (3) by a direct proof.

@@ -3,17 +3,18 @@ id: S3102
 aliases: [S3102]
 kind: theorem
 title: "Shifted-cutoff and shell-stratified zero-crosstalk 3-cell elimination at k = 7"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0425, S2240, S2241, S2343, S2344, S2400, S2401, S2640, S2641, S2642, S2643, S2660, S2663, S2664, S2665, S2668, S2669, S2800, S2801, S2802, S2805, S3100, S3101]
+uses: [S0001, S0004, S0041, S0047, S0052, S0065, S0425, S2240, S2241, S2343, S2344, S2400, S2401, S2640, S2642, S2643, S2660, S2663, S2664, S2665, S2668, S2669, S2800, S2801, S2805, S3100, S3101]
 assumes: []
 concludes: []
 related: [S0622, S0023]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
 tags: [dicke-layer, k-7, shifted-cutoff, shell-stratified, zero-crosstalk, carry-degree]
+superseded_by: S3907
 statement_sha: 37b708c691628b06
 ---
 
@@ -40,3 +41,10 @@ Combines `S2669` (Top-Shell Valuation Induction) and `S2643` (Shifted-Cutoff Com
 ## Evidence
 
 Proved in `attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md` (Section 4, Theorem 4.1).
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Overclaimed. "Any threshold $T$" is false (2-point flats, $T=0$); proved only at $T=T_*$, $T_*^{(2)}$ with Hilbert $h$, by repair via route 26 Thm 3.1. Route's $\Delta_T$ step and S2668 citation fail. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Overclaimed; Any $T$ false, route's step fails, repaired at $T\ge24$, $T\ge31$ with Hilbert $h$ above the layer; successors S3907, S3908; carry-degree clause dropped.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: route 41 line 241 has the phase lock via S2241, S2401, so S2641 leaves `uses`.

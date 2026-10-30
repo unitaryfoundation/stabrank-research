@@ -2,15 +2,16 @@
 id: S3266
 title: Single-Flat Covering of Surviving Ambient-Low 3-Cells and 4-Cells
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, single-flat-cover, 3-cells, 4-cells]
-uses: [S0620, S2942, S2943, S3000, S3001, S3262, S3264, S3265]
+uses: [S0620, S2943, S3000, S3262, S3264, S3265, S3840, S3872]
 related: [S0622, S2107, S3103, S3105]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3626
 statement_sha: 451ab27d8e9715e0
 ---
 
@@ -32,3 +33,6 @@ By `S3000` and `S3001`, any 3-cell $S$ has $\Omega_S^\circ \subseteq H_S^{\mathr
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Overclaimed: 3-cell cap $T_*^{(3)}+1$ contradicts its own proof, S3000(2) and S3272 ($+2$)
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: cap $T^{(3)}+1$ wrong for these webs, true cap $+2$; single-flat covering is inside the proof of S3625.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S3001 re-pointed to S3872; card already stated; one parity per atom only from depth $e_{\mathrm{sh}}+2$, so it must add that hypothesis.

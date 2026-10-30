@@ -30,6 +30,9 @@ Consequently, the **exact remaining open frontier for `S0925`** consists strictl
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): drops S3528's lineage hypothesis and S0925's rank attainment; two-strand chain 0/1 vectors (S0924) refute it; route table says "Open"
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: no successor, the true part is empty and the frontier claim has no proof; counterexample is $t_L$ of S0663 at $L=5$, not S0924 alone.

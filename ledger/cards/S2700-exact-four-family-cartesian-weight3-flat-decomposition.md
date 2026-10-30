@@ -2,7 +2,7 @@
 id: S2700
 aliases: [S2700]
 kind: theorem
-status: proved
+status: refereed
 priority: high
 title: "Exact four-family Cartesian weight-3 decomposition of affine flats meeting the third Dicke layer"
 date: 2026-10-22
@@ -13,6 +13,7 @@ uses: [S0001, S1640, S2560, S2561]
 related: [S0351, S2562, S2701, S2702, S2704, S2705]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, affine-flats, column-classes, free-subcube, exact-decomposition]
+referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: 28f2a55d20f6490d
 ---
 
@@ -48,3 +49,4 @@ Proved in Theorem 1.1 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`
 ## History
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Correct. The case analysis of $A_{\mathrm{red}} \cap \Lambda_j$, $j \le 3$, is complete in both regimes; every set, size and sum checks, including three equal classes and $b \notin \mathcal{V}_{\mathrm{nz}}$. 

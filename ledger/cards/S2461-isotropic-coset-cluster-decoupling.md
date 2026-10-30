@@ -2,13 +2,14 @@
 id: S2461
 title: "Single-flat isotropic coset cluster decoupling and two-stage Smith bound"
 kind: proposition
-status: proved
+status: refuted
 priority: high
 tags: [single-flat, isotropic-coset, cluster-decoupling, smith-bound]
 uses: [S0420, S0424, S2164, S2262]
 round: attacks/round31-argon
 proofs: [attacks/round31-argon/09-single-flat-l1-code-merging.md]
 date: 2026-10-22
+superseded_by: S3787
 statement_sha: 330867553926a951
 ---
 
@@ -27,3 +28,12 @@ $$\tau_l(x_C + z) = \tau_l(x_C) \chi_{l, C}(z), \qquad \chi_{l, C}(z) := (-1)^{B
 
 1. On $C_0 = x_{C_0} + U$, $t(x_{C_0} + z) = \sum_{\alpha=1}^s \left(\sum_{l \in I_\alpha} c_l \tau_l(x_{C_0})\right) \chi_\alpha(z) = \sum_{\alpha=1}^s \Sigma_\alpha(x_{C_0}) \chi_\alpha(z) \in R$ for all $z \in U$. Since $\chi_1, \dots, \chi_s$ are $s$ distinct characters on $U$, `S0424` gives $\varpi^{2\lceil\log_2 s\rceil} \Sigma_\alpha(x_{C_0}) \in R$ for every $\alpha = 1, \dots, s$.
 2. If $(B_l - B_{l'})(x_C, z) = 0$ for all $x_C \in \mathbb{F}_2^d$, $z \in U$, and $l, l' \in I_\alpha$, then $\chi_{l, C}(z) = (-1)^{B_l(x_C, z)}\tau_l(z)$ depends only on $\alpha$ for every coset $C$, and the $s$ characters $\{\chi_{\alpha, C}\}_{\alpha=1}^s$ remain distinct on every coset $C$. Applying (1) on each coset $C$ gives $\varpi^{e_U} \sum_{l \in I_\alpha} c_l \tau_l(x_C) \in R$ for all $C$, which means $\varpi^{e_U} t_\alpha(x) \in R$ for all $x \in A$, where $t_\alpha := \sum_{l \in I_\alpha} c_l \tau_l \in V_\alpha$. The bounds on $e_B(V)$ and $a_{\max}(V)$ follow immediately. $\blacksquare$
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R02.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R02.md`): Wrong. Explicit $d=3$, $M=4$: clusters $\{1,2\},\{3,4\}$ merge on another coset, so "characters remain distinct" fails; the display of clause 2 fails and $e_B(V)=4>3$. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: clause 2 needs the characters distinct on every coset, added as (H) in S3787; the $a_{\max}$ form without (H) is open; Evidence in attacks/round35-repair/referee-R02.md.

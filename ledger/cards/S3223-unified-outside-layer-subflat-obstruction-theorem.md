@@ -7,7 +7,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S2560, S2562, S2568, S2620, S2740, S2743, S2744, S2760, S2761, S2762, S2763, S2781, S2824, S2825, S2882, S2884]
+uses: [S0001, S0004, S2560, S2562, S2568, S2620, S2740, S2743, S2744, S2760, S2761, S2762, S2763, S2781, S2824, S2825, S2882, S4042]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
@@ -31,3 +31,7 @@ Let $\mathbf{1}_{\Lambda_k} = \sum_{l=1}^M c_l \tau_l \mathbf{1}_{A_l}$ on $\mat
 ## Proof
 
 Part (1) combines `S2824` and `S2825` with the sharpened relative-phase degree bound $\deg_{\mathbb{F}_2}(P_T^{\ne 0}) \le 3(m-1)$ of `S2620`/`S2781`. Part (2) combines `S2760`, `S2761`, and `S2762` with `S2620` on $E_{\mathrm{pair}}^{(0)}(x_0)$. Part (3) combines `S2740`, `S2743`, `S2744`, `S2882`, and `S2884` on $\mathcal{Q}_T \cong \mathbb{F}_2^{s_0}$. $\blacksquare$
+
+## History
+
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: clause (3) uses S2884(1) only, now S4042; the forcing step is S2882(2).

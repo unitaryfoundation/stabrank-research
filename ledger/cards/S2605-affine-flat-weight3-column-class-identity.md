@@ -3,7 +3,7 @@ id: S2605
 aliases: [S2605]
 kind: lemma
 title: Exact column-class decomposition identity for weight-3 intersections A cap Lambda_3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0351, S2149, S2240, S2606]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-4, scripts/round31_argon_audit.py]
-referees: []
+referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
 tags: [dicke, layer-3, affine-flat, column-multiplicity, hypergraph]
 statement_sha: f716fab46a192d92
@@ -34,3 +34,4 @@ Proved in `attacks/round31-argon/16-computational-audit-dicke-sl.md` (Section 4.
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 16 (Route 16).
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Three-way partition by distinct column classes gives the three terms exactly. Task 4 compares the formula to enumeration; no log or table. |

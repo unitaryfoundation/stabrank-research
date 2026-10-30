@@ -2,15 +2,16 @@
 id: S3263
 title: Inductive Telescoping Ambient Subflat Web Pruning from m=3 to mu_0<=8
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, zero-crosstalk, inductive-telescoping, zero-dilution]
-uses: [S0052, S2940, S2942, S2944, S3260, S3261, S3262]
+uses: [S0052, S2940, S2944, S3260, S3261, S3262, S3840]
 related: [S0045, S0622, S3105]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3623
 statement_sha: 5201ebacb8dcb97b
 ---
 
@@ -32,3 +33,5 @@ By `S2944(2)`, $c_{T,a}^{(2)} \in \mathbb{Z}[\varpi] \cdot \varpi^{-(e_{\mathrm{
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Gap: (2),(3) correct; (1) denominators attributed to S2944(2) (Kraft sum rule), unproved for $m\ge4$
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: same web as S3262; depth $e_{\mathrm{sh}}+m-1$ unproved because S2944(2) is a Kraft rule; S3623 gives the Smith depth.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

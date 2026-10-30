@@ -9,7 +9,7 @@ created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 agent: 42
-uses: [S0001, S2420, S2801, S2841, S2842, S3120, S3121, S3122, S3123]
+uses: [S0001, S2420, S2841, S2842, S3950, S3952, S3955]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
@@ -41,3 +41,6 @@ Proved in `attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md` Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 (branch `argon`) by Agent 42.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Minor. (1), (3) correct, Erdos-Rado proof checked. In (2) the link $9(p-1)(p-2)/(2p^2)\ge3$ is false for $5\le p\le8$; $N_{\mathrm{ext}}\ge3$ holds by integrality. |
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: re-pointed so that S3957 and S3708 do not taint; the link in (2) is false at $5 \le p \le 8$, and nobody uses that clause.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; only the unsealed tail of route 42 Thm 5.1(2) cites S2801(2b), and no sealed clause uses it.

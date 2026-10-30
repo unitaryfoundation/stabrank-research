@@ -3,19 +3,20 @@ id: S3362
 aliases: [S3362]
 kind: theorem
 title: "Universal sub-sunflower full-support law, affinely-independent linear intersection bound, and core free-cone dichotomy"
-status: stated
+status: refuted
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S2140, S2541, S2560, S2562, S2820, S2822, S2841, S3120, S3360]
+uses: [S2140, S2541, S2560, S2562, S2820, S2822, S2841, S3360]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-21]
 referees: []
 tags: [dicke, sub-sunflower, full-support-law, linear-intersection-bound, free-cone-dichotomy, round32]
+superseded_by: S3704
 statement_sha: 0d2d92219f37dc5b
 ---
 
@@ -38,7 +39,11 @@ Establishes that because the petals $x_1, \dots, x_p$ of any $p$-sunflower in $\
 
 Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md` Section 2 (Theorem 2.1) and verified in `scripts/r32_06_sunflower_ov4_w_pullback_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-07-report.md`, under this card.
+
 ## History
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06): verdict Wrong: (2) $\dim(A\cap F_p)\le\dim A^{(k)}$ false: $A=\{x_1,x_1+x_2+x_3\}$; (1),(3) and the end bounds correct, and downstream cards use only those
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: clauses (1), (3) true as S3703, S3705, but the link $\dim(A\cap F_p)\le\dim A^{(k)}$ in clause (2) is false; the corrected chain is S3704.
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: the step cites S2841(1) as well, so S3120 leaves `uses`.

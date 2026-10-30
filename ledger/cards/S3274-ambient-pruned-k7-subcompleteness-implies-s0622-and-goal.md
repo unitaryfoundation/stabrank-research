@@ -2,17 +2,18 @@
 id: S3274
 title: Ambient-Pruned k=7 Subcompleteness Implies S3103, S0622, and Goal S0023
 kind: theorem
-status: stated
+status: deprecated
 referees: []
-priority: goal
+priority: normal
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, k7, goal-reduction, superquadratic, ambient-subflat]
 uses: [S0052, S0620, S3101, S3102, S3104, S3260, S3261, S3262, S3264, S3266, S3267, S3271]
-assumes: [S3273]
-concludes: [S3103, S0622, S0023]
+assumes: []
+concludes: []
 related: [S0023, S0622, S3103, S3273]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3628
 statement_sha: f548432fa5c71367
 ---
 
@@ -31,3 +32,4 @@ Suppose $\chi_{\mathrm{odd}}(\mathcal{D}_n^7) = R \le n^{7/3} / (\log n)^{10}$. 
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Overclaimed: reduction fields correct, but "S3103 holds" has no argument (the route calls S3273 strictly weaker) and S0023 is concluded without the transfer S0623/S0302
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: rests on the false Consequently, since S3273 gives no contradiction; concludes S0622 only, through S3627.

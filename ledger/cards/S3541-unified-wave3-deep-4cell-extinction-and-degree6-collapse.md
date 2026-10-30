@@ -2,18 +2,19 @@
 id: S3541
 kind: theorem
 title: "Unified Wave 3 deep 4-cell extinction, degree-6 polynomial collapse, and punctured 4-cell dichotomy"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2342, S2620, S2643, S2880, S2940, S2941, S2942, S2943, S2944, S2945, S2946, S2950, S2951, S2952, S2953, S2954, S2955, S2956, S2960, S2961, S2962, S2963, S2980, S2981, S2982, S2984, S2985, S3020, S3021, S3022, S3023, S3024, S3025, S3026, S3027, S3028, S3029]
+uses: [S2342, S2620, S2643, S2880, S2940, S2941, S2943, S2944, S2945, S2946, S2950, S2951, S2952, S2953, S2954, S2955, S2956, S2960, S2961, S2962, S2963, S2980, S2982, S2985, S3020, S3021, S3022, S3024, S3025, S3840]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004]
+related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2404, S3203]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, deep-4cells, degree-6-collapse, punctured-4cells, carry-cutoff, referee-synthesis]
+superseded_by: S2683
 statement_sha: a147c8e41cfa9ba9
 ---
 
@@ -37,3 +38,8 @@ Combine `S2940`–`S2946`, `S2950`, `S2954`, and `S2980`–`S2985` for (1); `S29
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): verdict Unverifiable: sealed Statements are not the file's Theorems 4.1-4.9; cited ranges are on unrelated topics (route numbers permuted)
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: no proof of the sealed text; clauses map to existing cards; threshold drop to $T_*$ and all of clause (4) have no card.
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: range citation only, 4-cells are not in Theorem 2.1; edge deleted, no successor.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2984 entry dropped; card already stated, range citation about 4-cells.
+- 2026-10-30 attacks/round35-repair/W2-F-report.md: S3023, S3026-S3029 entries dropped; range citation only, clause 4 is on 4-cells, not in S3020-S3029; stays stated.

@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2242, S2340, S2341, S2342, S2403, S2520, S2522, S2860]
+uses: [S0001, S2240, S2242, S2340, S2341, S2342, S2403, S2522, S2860]
 assumes: []
 concludes: []
 related: [S2149, S2343, S2566]
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Sect
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 29.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: route 29 names S2520 only in its focus line; proofs use S2340, S2522, S2524.

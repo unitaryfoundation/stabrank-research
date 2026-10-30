@@ -2,7 +2,7 @@
 id: S2725
 aliases: [S2725]
 kind: proposition
-status: proved
+status: refereed
 priority: high
 tags: [dicke, affine-flats, intersection-flat, meet-law, shifted-cone, double-counting]
 uses: [S2140, S2560, S2720, S2721]
@@ -14,6 +14,7 @@ round: attacks/round31-argon
 author: round31-argon-22
 title: "Shifted-cone meet law under flat intersections and exact Lambda_1 incidence double-counting identities"
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
+referees: [attacks/round35-repair/referee-R06.md]
 statement_sha: 5696e3e465a16930
 ---
 
@@ -40,3 +41,4 @@ Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` 
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Minor. Meet law and identities are correct double counts; the final inequality is asserted without argument, repaired by $\binom{a_i}{t} \le \frac{a_i}{t}\binom{a}{t-1}$. |

@@ -3,7 +3,7 @@ id: S3143
 aliases: [S3143]
 kind: theorem
 title: "Hull zero-support even-swap subflat chain, multi-way hull meet monotonicity, and relative-phase degree-3(m-1) swap-multiplicity pruning"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -12,6 +12,7 @@ uses: [S0001, S2142, S2240, S2303, S2420, S2421, S2422, S2545, S2560, S2568, S26
 related: [S0023, S0045, S0351, S0622, S2149, S3140, S3144, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 tags: [dicke, layer-hull, zero-support-even-swap, singleton-pinning, downward-induction, relative-phase]
+superseded_by: S3966
 statement_sha: 62fcdb64cb23ed23
 ---
 
@@ -47,6 +48,10 @@ Connects the 2-part hull swap decomposition (`S2821`) directly to Agent 24's zer
 
 Proved in `attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md` (§4, Theorem 4.1) and verified in `scripts/r31_43_distance4_hull_quotient_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R17.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in Round 31 Wave 3 by Agent 43.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Wrong. (1), (2), Kraft hold. Cutoff in (3) false at $|T|=\mu_0$: formula omits $3(m-1)$. Explicit $n=18$ decomposition: $\dim E_0=14>12$, $s_{\max}=16>14$. |
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: the cutoff omits $3(m-1)$; S3966 has the correct recursion, and the true Kraft display is unused and gets no card.

@@ -25,6 +25,7 @@ uses:
   - S3282
   - S3284
 proofs: [attacks/round32-krypton/02-hub-absorption-on-k7-pruned-ov4.md]
+superseded_by: S3644
 statement_sha: 664640ecf01c74bb
 ---
 
@@ -51,6 +52,9 @@ Synthesizes `S3000`, `S3001(2)`, `S3003`, `S3004`, `S3005`, `S3025(1)`, `S3090`,
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): omits the cubic hub-pair and low-triple costs S3284 itself charges; $(\log n)^{3/4}$ is an arithmetic error
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-0203-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: cubic costs moved into the remainder, $k=5$ reduces to S0045, $k=7$ clause dropped as useless, rates lose the false $D_k$.

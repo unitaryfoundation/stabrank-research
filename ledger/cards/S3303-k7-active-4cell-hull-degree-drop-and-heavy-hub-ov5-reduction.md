@@ -10,15 +10,7 @@ tags:
   - hub-absorption
   - steiner-degree-drop
   - wave4-synthesis
-uses:
-  - S3025
-  - S3042
-  - S3044
-  - S3142
-  - S3144
-  - S3163
-  - S3301
-  - S3302
+uses: [S3025, S3042, S3142, S3163, S3650, S3898, S3899, S3967]
 related:
   - S0023
   - S0622
@@ -42,3 +34,5 @@ At $k = 7$ under the pruned 4-cell stratification of `S3302`:
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: mechanism attributed to S3025 absent there; (2) needs $r_1+3m_2=O(\log n)$, unproved
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: stays stated, S3302 is notation only so the edge is dropped; no $\sigma_2$ step in S3025 and no cap on $r_1+3m_2$.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: S3044 to S3898, S3899; S3144 to S3967; S3301 to S3650. Stays stated: no $\sigma_2$ step, no cap on $r_1+3m_2$.

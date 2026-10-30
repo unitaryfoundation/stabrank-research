@@ -4,7 +4,7 @@ title: Sharpened 1/64 full-support stabilizer rank and local-on-flat bounds for 
 kind: theorem
 status: proved
 priority: high
-uses: [S0348, S2303, S2545, S3421]
+uses: [S2303, S2545, S3421, S3796]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -34,3 +34,4 @@ Applying the sharpened quadratic-phase uncertainty principle $|\mathrm{supp}(g)|
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: $=$ S2545 with $12\to4\sqrt2$; valid only for $n\ge k\log_2n$, card says $n\ge2k$ Status unchanged.
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: S0348 re-pointed to S3796, where only the range changes, to $n\ge3$.

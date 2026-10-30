@@ -3,7 +3,7 @@ id: S3202
 slug: deep-3cell-degree-3-and-2-collapse-on-hull-subflats
 title: Universal Degree-3 and Degree-2 Non-Vanishing Collapse on Hull Subflats of Deep 3-Cells
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [round-31, wave-3, deep-3-cell, degree-collapse, layer-cell-hull, ov3-elimination, grassmannian-slicing]
 uses: [S0001, S0004, S0052, S0065, S2240, S2422, S2760, S2782, S2783, S2801, S2841, S2842, S2905, S3200, S3201]
@@ -12,6 +12,7 @@ proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md
 scripts: [scripts/r31_46_grassmannian_ov4_elimination_verify.py]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S4017
 statement_sha: 6d9de13262281287
 ---
 
@@ -67,3 +68,12 @@ Then:
 ## Proof
 
 See Section 3 (Theorem 3.1) of `attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md`. Verified exhaustively across all $2^4 = 16$ bit configurations and all $64$ affine parameterizations in `scripts/r31_46_grassmannian_ov4_elimination_verify.py` (Suite 3).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R19.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Wrong. $\delta = 2$ Branch B: $P \equiv 1$ is false ($T$ = 1/4, 1/4, $-\frac12(-1)^Q$, $P = Q$). $\delta = 1$ formula for $P\vert_F$ false. Thresholds $k+3$, $k+2$ contradict route and E1. Route degree bound
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: the sealed card rests on objects that exist nowhere, while route Thm 3.1 is sound in the $C_T^H$ setting; successors S4017, S4018.

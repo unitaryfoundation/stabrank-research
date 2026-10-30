@@ -61,3 +61,4 @@ Applying `S2100`, `S2101`, and `S2103` completes the proof. $\square$
 ## History
 
 - 2026-04-16: Created in Round 30 Route 28 (`attacks/round30-structure/28-referee25-general-mu-cells.md`).
+- 2026-10-30 round 35 flag, not independently checked: attacks/round35-repair/referee-X3.md reports an arithmetic slip $8=2\lceil\log_28\rceil$ in clause 3, the source of the $\mu_0=8$ claims.

@@ -2,7 +2,7 @@
 id: S3539
 slug: synthesis-s0925-and-s1322-reductions-and-degenerate-divisibility-cnot-holonomy-frontier
 kind: theorem
-status: stated
+status: refuted
 referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
@@ -31,6 +31,11 @@ Combining the Round 32 advances on `S0925` (`S3520`–`S3529`) and `S1322` (`S35
 ## Source
 - `attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md`, Theorem 2.6(4).
 
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Overclaimed: frontier summary presented as a theorem; route table says "Open"
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: clause 1 fails on the $L=5$ chain, $M=22$, depth 12; clause 2 rests on refuted S3535; frontier summary, no proof; Evidence from note Section 7.

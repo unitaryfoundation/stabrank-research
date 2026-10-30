@@ -2,13 +2,14 @@
 id: S2464
 title: "Cramer/Hadamard det = +-16 collapse for rank-5 fibres and parity-lattice dichotomy for rank-4 fibres"
 kind: lemma
-status: proved
+status: refuted
 priority: high
 tags: [single-flat, m6, cramer-rule, hadamard-bound, parity-lattice, smith-normal-form]
 uses: [S0544, S2462, S2463]
 round: attacks/round31-argon
 proofs: [attacks/round31-argon/09-single-flat-l1-code-merging.md]
 date: 2026-10-22
+superseded_by: S3790
 statement_sha: 6051be364388cae9
 ---
 
@@ -34,3 +35,12 @@ Let $N_{F_a}^{\mathbb{R}} \in \{\pm 1\}^{F_a \times 6}$ be the real $\{\pm 1\}$-
 
 1. For any $5 \times 5$ $\{\pm 1\}$-matrix $A_5$, subtracting the first column from columns $2,3,4,5$ factors out $2^4 = 16$ from $\det(A_5)$, so $16 \mid \det(A_5)$. By Hadamard's inequality, $|\det(A_5)| \le 5^{5/2} < 56$, so $|\det(A_5)| \in \{0, 16, 32, 48\}$. Since $M_0 w_0 = 0$ and $\mathrm{rank}(M_0) = 5$, the vector of signed $5 \times 5$ minors $(m_1, \dots, m_6)$ lies in $\ker_{\mathbb{Q}}(M_0) = \mathbb{Q}w_0$. Since $16 \mid m_l$ for all $l$ and $\gcd(w_0) = 1$, $(m_1, \dots, m_6) = 16 k w_0$ for an integer $k \ge 1$. When $\max_l |(w_0)_l| = 2$, $32 k \le \max_l |m_l| \le 48 \implies k = 1$. For any coordinate $l_*$ with $|(w_0)_{l_*}| = 1$, $|\det(M_{0, -l_*})| = 16 k = 16$. Since every $4 \times 4$ minor of $M_{0, -l_*}$ is a $4 \times 4$ $\{\pm 1\}$-determinant, it is divisible by $2^3 = 8$, so $\mathrm{adj}(M_{0, -l_*}) \in 8 \mathbb{Z}^{5 \times 5}$ and $2(M_{0, -l_*})^{-1} = \frac{2}{16}\mathrm{adj}(M_{0, -l_*}) \in \mathbb{Z}^{5 \times 5}$. The `Profile (1,1,1,1,1,1)` and `Profile (0,0,1,1,1,1)` assertions are verified across all subsets of $Q_{w_0}$ in `scripts/r31_09_check_eps_rank5.py` and `scripts/r31_09_check_det32.py`.
 2. Every vector in $\{1\} \times \{\pm 1\}^{\rho - 1}$ belongs to the parity lattice $L_\rho = \{x \in \mathbb{Z}^\rho : x_1 \equiv \dots \equiv x_\rho \pmod 2\}$, which has index $2^{\rho - 1}$ in $\mathbb{Z}^\rho$. Thus any $\rho \times \rho$ submatrix $B$ with entries in $\{1\} \times \{\pm 1\}^{\rho - 1}$ and $|\det(B)| = 2^{\rho - 1}$ has columns forming a $\mathbb{Z}$-basis of $L_\rho$, which forces $B^{-1} v \in \mathbb{Z}^\rho$ for every $v \in L_\rho$ and $2 B^{-1} \in \mathbb{Z}^{\rho \times \rho}$ (since $2 \mathbb{Z}^\rho \subset L_\rho$). For $\rho \in \{1, 2, 3\}$, every rank-$\rho$ subset contains a $\rho \times \rho$ submatrix with $|\det(B)| = 2^{\rho - 1}$; for $\rho = 4$, 92 of the 93 rank-4 subsets of $\{1\} \times \{\pm 1\}^3$ containing $(1,1,1,1)$ have a $4 \times 4$ submatrix with $|\det(B)| = 8 = 2^3$, and the unique remaining subset of size 4 is the Hadamard matrix $H_4$ (`scripts/r31_09_check_rank4_fibres.py`). If $N_{F_a}^{\mathbb{R}}$ has $\rho_a = 4$ and no $|\det| = 8$ submatrix, then its 4 distinct rows form $H_4$, and any 5th or 6th column in $\{1\} \times \{\pm 1\}^3$ not duplicating a column of $H_4$ would have inner product $\pm 2$ with the columns of $H_4$, creating a $4 \times 4$ minor of determinant $\pm 8$; hence columns 5 and 6 must duplicate two columns of $H_4$. $\blacksquare$
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R02.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R02.md`): Wrong. The fixed vector $w'_H$ is false: a realised rank-5 $Q$ with $k=2$ has $4c'\equiv(1,0,1,0,1,1)$ mod 2. Every other clause checks. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: S3790 is clause 2 generalised to 4-column punctured fibres; S3791 is clause 1 with $w'_H$ replaced by even weight depending on $Q$; Evidence in attacks/round35-repair/referee-R02.md.

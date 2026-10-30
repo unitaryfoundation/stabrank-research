@@ -3,10 +3,10 @@ id: S3206
 slug: comp-point-anchored-grassmannian-ov4-elimination-audit
 title: Exact Symbolic and Exhaustive Verification of Point-Anchored Grassmannian Slicing and Deep 3/4-Cell Degree Collapse
 kind: computation
-status: proved
+status: refuted
 priority: normal
 tags: [round-31, wave-3, computation, verification, grassmannian-slicing, deep-3-cell, deep-4-cell]
-uses: [S2422, S2780, S2782, S2783, S2801, S2821, S2842, S3200, S3201, S3202, S3203, S3204, S3205]
+uses: [S2422, S2780, S2782, S2783, S2821, S2842, S3200, S3201, S3202, S3203, S3204, S3205]
 related: [S0045, S0622, S2149]
 proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md]
 scripts: [scripts/r31_46_grassmannian_ov4_elimination_verify.py]
@@ -28,3 +28,13 @@ The standalone verification script `scripts/r31_46_grassmannian_ov4_elimination_
 ## Proof
 
 Run `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floor 6 scripts/r31_46_grassmannian_ov4_elimination_verify.py`. See Section 7 of `attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R20.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Overclaimed. Script exists, no log. Suites 2, 5 absent; 3, 4 degree checks tautological, no $g_T^H$; Suite 1 range wrong; Schubert size false; S3205 false. |
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; it is in neither the Statement nor a suite. The S3200-S3205 edges are not touched here.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: Suite 2 size is false: $(d,c,d_0)=(4,2,2)$ has 22 hitting planes, formula 1; Suites 2, 5 absent (R20); S3205 false. All users are deprecated or refuted.

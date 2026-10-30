@@ -2,18 +2,19 @@
 id: S3547
 kind: theorem
 title: "Unified three-regime subcube decoupling and adaptive coordinate-pinning cascade"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2342, S2346, S2820, S2821, S3100, S3101, S3102, S3104, S3105, S3106, S3240, S3241, S3242, S3243, S3244, S3245, S3246, S3247]
+uses: [S2342, S2346, S2820, S2821, S3100, S3101, S3102, S3104, S3105, S3106, S3240, S3241, S3242, S3243, S3244, S3245, S3247]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004]
+related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004, S3182, S3184, S3744]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, subcube-decoupling, adaptive-cascade, nonfree-rest, referee-synthesis]
+superseded_by: S2886
 statement_sha: 134475bd2b01ab98
 ---
 
@@ -36,3 +37,5 @@ Combine `S3100`–`S3102` and `S3104`–`S3106` for (1), and `S3240`–`S3247` f
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): verdict Unverifiable: sealed Statements are not the file's Theorems 4.1-4.9; cited ranges are on unrelated topics (route numbers permuted)
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: no proof of the sealed text; clauses map to existing cards; free-degree regimes, heavy-coordinate pinning and $n_r=\Omega_k(n/M^{1/(k-2)})$ are on no other card.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: the card cites S3246 for a "coordinate-pinning cascade", which it is not.

@@ -3,17 +3,17 @@ id: S2963
 aliases: [S2963]
 kind: theorem
 title: "Point-anchored hyperplane slicing and k-independent unpunctured subflat obstruction inside E_ker^(0)(x_0)"
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S2303, S2341, S2483, S2545, S2620, S2760, S2761, S2780, S2781, S2782, S2784, S2960, S2961]
+uses: [S0001, S0041, S2303, S2341, S2545, S2620, S2760, S2761, S2780, S2781, S2782, S2784, S2960, S3805, S3806, S3854]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2962, S2964, S2965]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
-referees: []
+referees: [attacks/round35-repair/referee-R10.md]
 tags: [dicke, point-anchored-slicing, singleton-pinning, zero-support-kernel, kraft-inequality, column-splitting]
 statement_sha: 3a071e449613f005
 ---
@@ -48,3 +48,6 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 ## History
 
 - 2026-10-22: Created and proved in Round 31 Wave 3 by Agent 34.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Minor. All three clauses check. $b^*(T,W)\le b^*(T,E_0)$ is unargued; repaired by restricting degree. Needs only S2961(1); same re-pointing. |
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: same use as S2782, inside $E_0$.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 re-pointed to S3854; needs clause 1 only.

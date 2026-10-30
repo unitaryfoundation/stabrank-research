@@ -3,14 +3,15 @@ id: S3065
 slug: high-dimension-leader-pair-cross-shell-collapse-vs-4overlap-cascade
 title: High-Dimension Leader-Pair Cross-Shell Collapse vs 4-Overlap Cascade Theorem
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, leader-pair, 4overlap-cascade, cross-shell-collapse]
-uses: [S0001, S0065, S0420, S0425, S2340, S2422, S2522, S2524, S2621, S2622, S2802, S2860, S2861, S2862, S2863, S2864, S2865, S2880, S2881, S2882, S2883, S3060, S3061, S3062, S3063, S3064]
+uses: [S0001, S0065, S0420, S0425, S2340, S2422, S2522, S2524, S2621, S2622, S2860, S2861, S2862, S2863, S2864, S2865, S2880, S2881, S2882, S2883, S3060, S3061, S3062, S3064]
 related: [S0023, S2803]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3900
 statement_sha: c704154e7934c49d
 ---
 
@@ -31,3 +32,13 @@ Fix odd $k \in \{3, 5, 7\}$ and $n \ge 2k + 2$. In any stabilizer decomposition 
 ## Proof
 
 See Section 5 (Theorem 5.1) of `attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R14.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Wrong. "Any stabilizer decomposition": X1, X2 ($n=14$, $k=3$, $d_{\max}=8$) contradict clauses 1 and 2; route Thm 5.1 is a density count that never claims them. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: Wrong; route 5.1(2) false by E2, bullet 3 rests on 3.1(3); true bullets are S2682(2), S3900, nothing new survives; S3063 entry dropped.

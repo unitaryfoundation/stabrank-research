@@ -3,7 +3,7 @@ id: S2522
 aliases: [S2522]
 kind: proposition
 title: exact symplectic index formula for phase-free stabilizer intersection and orthogonal code merging
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1421, S1425, S2520, S2521, S2523, S2524]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
-referees: []
+referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
 tags: [stabilizer-codes, code-merging, symplectic, quadratic-forms, Sinha-Lovitz, round31]
 lean:
@@ -39,3 +39,4 @@ Translates Sinha-Lovitz code merging (`literature/2610.06819v1.pdf`, Lemma 3.2) 
 ## History
 
 - 2026-10-22 created in round 31 by agent 12.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Minor. All three clauses verified. Clause 2's last sentence needs $H_1\cap H_2=G_1\cap G_2$ from S2300's proof, and S2300 is absent from `uses`; repaired in two lines. |

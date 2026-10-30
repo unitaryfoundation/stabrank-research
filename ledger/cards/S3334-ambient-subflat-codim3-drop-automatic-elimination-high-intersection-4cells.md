@@ -11,6 +11,7 @@ related: [S3331, S3335]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3672
 statement_sha: b653cad3c3ab289f
 ---
 
@@ -25,6 +26,9 @@ Let $T = \{l_1, l_2, l_3, l_4\} \subset [L]$ be any deep 4-cell of Type $(2+1+1)
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): non-ledger objects (hyperplanes $W_l$, $I_T$); $\dim A_{T,a(b)}=n-3$ contradicts $A_{T,a(b)}\subseteq A_T$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-04-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: $\dim A_{T,a(b)}=n-3$ contradicts $A_{T,a(b)}\subseteq A_T$, with non-ledger objects; S3672 keeps the codimension drop and the local rank-1 piece.

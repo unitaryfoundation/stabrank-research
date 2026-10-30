@@ -2,15 +2,16 @@
 id: S3085
 title: "Exact Unit-Pivot 3-Cell Shift Identity and Downward 2-3 Forest Component Collapse"
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [dicke-state, stabilizer-rank, component-collapse, 3-cells, downward-forest-shift, zero-valuation-loss]
-uses: [S0001, S0041, S0164, S2343, S2401, S2402, S2643, S2681, S2682, S2683, S3080, S3081, S3084]
+uses: [S0001, S0041, S0164, S2343, S2401, S2402, S2643, S2681, S2682, S2683, S2342, S3750, S3926]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Prove the exact unit-pivot 3-cell shift identity and downward 2-3 forest component collapse with zero valuation loss across arbitrarily many shells."}
+referees: [attacks/round35-repair/referee-R14.md]
 statement_sha: 136f6bc99ee5c8c7
 ---
 
@@ -42,3 +43,9 @@ On $\Omega_{T, b}^\circ$, substituting $\tau_{l_1}(x) = \overline{\eta_b}\tau_{l
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3085).
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R14.md`): Minor. (6.1)-(6.3) and the induction check. Setup's threshold $e_{\mathrm{cut}}+2$ and $\varpi^{-(e_{\mathrm{cut}}+1)}R$ are wrong, unused: forest pieces have depth $\ge e_{\mathrm{cut}}+3$, S2342(3) applies
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: S3081, S3084, S3080 replaced by S3750, S2342 (R14), so the card escapes the taint of S3081.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: re-pointed (R14 Minor, yes); read $\mathcal S_b$ as S3926's star; shifts use $c'=c+d$, opposite to S3920, admissible wherever $d$ is constant on 2-cell edges.

@@ -3,7 +3,7 @@ id: S3188
 aliases: [S3188]
 kind: computation
 title: Computational verification of subcube self-reduction and three-regime split
-status: proved
+status: refuted
 priority: normal
 created: 2026-10-22
 date: 2026-10-22
@@ -38,3 +38,12 @@ The standalone verification script `scripts/r31_45_subcube_self_reduction_check.
 ## Proof Sketch
 
 Full verification details and summary output table in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md` (`#sec-9`) and `scripts/r31_45_subcube_self_reduction_check.py`.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R19.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R19.md`): Wrong. Script exists, no log; output only quoted in route 45 section 9. Test 3 absent, parameters of Tests 1, 2, 4 differ, several bullets never computed, and line 329 asserts the opposite of the Test 4 iden
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: the Test 4 identity is false and the script has no log; no valid use, nothing to carry, no successor.

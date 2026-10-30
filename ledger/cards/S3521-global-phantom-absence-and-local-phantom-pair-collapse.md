@@ -10,6 +10,7 @@ tags: ["phantom-clusters", "01-depth", "m-cells", "stabilizer-rank", "local-canc
 uses: [S0203, S2502, S2504, S3160, S3162]
 title: Global phantom cluster absence in rank-attaining spans and local phantom pair collapse on deep m-cells
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S3720
 statement_sha: be500edf5a24f4e1
 related: [S0925]
 ---
@@ -32,6 +33,9 @@ Part (1) follows from `S0203` and linear independence. For Parts (2)–(3), on $
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): part 3 false at $d=2$ ($1=-1\bmod2$); true for $d\ge3$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: clause 3 false at $d=2$ and, in the words 'on $W_T$', for every $d$ (Example E); S3720 is the true case, S3721 clause 2, S3722 clause 1.

@@ -7,13 +7,13 @@ status: refuted
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2242, S2342, S2620, S2621, S2622, S2880, S3160, S3161, S3164, S3380, S3381]
+uses: [S2242, S2342, S2620, S2621, S2622, S2880, S3160, S3161, S3164, S3381, S3987]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
-superseded_by:
+superseded_by: S3701
 tags: [dicke, phantom-immunity, unit-modulus-indicator, 2-step-extension, 3-step-extension, valuation-mismatch, round32]
 statement_sha: 7f8ca677c25a8087
 ---
@@ -43,7 +43,11 @@ Extends Agent 44's phantom-subflat immunity theorem (`S3164(2)`) from single-ste
 Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md` (Section 5, Theorem 5.1) and verified exhaustively across $208$ 2-step and $1{,}728$ 3-step deep phantom extensions in `scripts/r32_07_unit_modulus_cascade_verify.py` (Suite 5).
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07): (2) counterexample $e'=(5,5,3)$, $c_3=\varpi^{-3}+1$, $\tau=(1,1,i)$ gives $g_S=i\in\mu_4$; (1) "in particular" clause false at $e'=4$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-07-report.md`, under this card.
+
 ## History
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: false as sealed, Lemma 0 embeds the review's counterexamples in an exact decomposition; even bullet of (2) fails at gaps 1, 2, and (1) has two false items.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: already refuted; S3380 goes to S3987 across S3381-S3389 when S3380 is deprecated.

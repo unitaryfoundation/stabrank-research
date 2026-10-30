@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0040, S0345, S0348]
+uses: [S0001, S0004, S0040, S0345, S3796]
 assumes: []
 concludes: []
 related: [S0032, S0063, S0310, S2301, S2305]
@@ -37,3 +37,4 @@ Establishes the universal closed-form upper bound $C_k\le(3+2\sqrt2)^k$ on the D
 ## History
 
 - 2026-10-22 created in round 31 by agent 08.
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: S0348 re-pointed to S3796, where only the range changes, to $n\ge3$.

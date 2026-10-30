@@ -4,18 +4,19 @@ aliases: [S2950]
 slug: single-flat-and-punctured-cell-mu8-integration-into-zero-crosstalk
 kind: theorem
 title: Integration of S2902-S2905 single-flat and punctured-cell mu0=8 ceilings into zero-crosstalk m-cell pruning
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0052, S0100, S0425, S2161, S2162, S2165, S2220, S2221, S2260, S2343, S2465, S2484, S2485, S2900, S2901, S2902, S2903, S2904, S2905, S2906, S2940, S2942]
+uses: [S0001, S0052, S0100, S0425, S2161, S2162, S2165, S2220, S2221, S2260, S2343, S2465, S2485, S2900, S2901, S2902, S2903, S2904, S2905, S2906, S2940, S2942]
 assumes: []
 concludes: []
 related: [S1908, S2107, S2108, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
 tags: [single-flat-mu8, punctured-cell, zero-crosstalk, cell-closure, m7, m8, round31, wave3]
+superseded_by: S3840
 statement_sha: 846e84ddd6bb578a
 ---
 
@@ -43,3 +44,6 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Overclaimed. At $m \in \{7,8\}$ the hypotheses omit the `S2902`/`S2904` regime (`S2107` open); "unconditional" depth $e_{\mathrm{sh}}+8$ misses punctured 8-cells ($s_{\mathbb{R}}(8)=10$); hybrid telescoping and co
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: not cited in route 33 Theorem 6.1, Kraft input is S2905; R09 faults stand separately.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: Overclaimed; hybrid web and 1 flat claim have no proof, no fix in reach; S3840 carries the parity-hull branch at depth $e_{\mathrm{sh}}+8$, $e_{\mathrm{sh}}+10$ for $\mu_0=7,8$.

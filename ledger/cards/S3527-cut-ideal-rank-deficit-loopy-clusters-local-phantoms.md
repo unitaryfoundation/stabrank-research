@@ -7,7 +7,7 @@ referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["cut-ideal", "rank-deficit", "loopy-hypergraph", "phantom-pairs", "stabilizer-rank"]
-uses: [S2202, S2203, S2509, S3521, S3525]
+uses: [S2202, S2203, S2509, S3525, S3721]
 title: Cut-ideal rank-deficit theorem for loopy cluster hypergraphs with local phantom multiplicity
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
 statement_sha: fcc9ef51c663c2a5
@@ -30,3 +30,4 @@ On each incident bridge cell $\Omega_b$, the $s_b$ exact local phantom pairs sum
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Gap: "S2202/S2509 apply verbatim" without their hypotheses
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: uses clause 2 only, now S3721; its own gap stands, hypotheses of S2202, S2509 unchecked.

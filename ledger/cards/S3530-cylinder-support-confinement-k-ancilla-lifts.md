@@ -10,6 +10,7 @@ tags: ["lossless-lifts", "walsh-hadamard", "cylinder-support", "ancilla-lifts", 
 uses: [S2180, S2280, S2282]
 title: Cylinder support confinement of k-ancilla lifts under full Walsh support preservation
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S3727
 statement_sha: 3700caa708966d00
 related: [S1322, S1546]
 ---
@@ -33,6 +34,9 @@ By character orthogonality on $\mathbb{F}_2^k$ and $|\varphi(y)| = 1$, $\tilde{s
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): (2) false for quadratic ancilla phases ($\tilde s=s(x)(-1)^{y_1y_2}$); contradicts S2180's referee note
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: clause 1 true (S3727); clause 2 false, $U=\mathbb F_2^k$ means $h=d$, not $d=0$ (S3728).

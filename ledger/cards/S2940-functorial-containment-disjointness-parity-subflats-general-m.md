@@ -4,17 +4,17 @@ aliases: [S2940]
 slug: functorial-containment-disjointness-parity-subflats-general-m
 kind: lemma
 title: Functorial containment and disjointness law for relative affine-phase subflats and hulls across general cell multiplicities
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S2103, S2260, S2462, S2801, S2802, S2900]
+uses: [S0001, S0041, S2103, S2260, S2462]
 assumes: []
 concludes: []
 related: [S2107, S2108]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
-referees: []
+referees: [attacks/round35-repair/referee-R08.md]
 tags: [zero-crosstalk, parity-fibre, affine-hull, functorial-containment, general-m, round31, wave3]
 statement_sha: 1582cf313fec9c1a
 ---
@@ -52,3 +52,7 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Correct. All four clauses follow from the definitions; (4) checked by hand: on $A_{T,a}$ the integer $\lambda_l-\lambda_{l_1}$ has constant parity, so it is a constant plus twice an affine form. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry unclear in the text.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; Lemma 1.1 is set theory plus S2462, S2900 and never invokes S2801 (R08).
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 33 proves clause 4 directly; S2900 is not invoked; edge dropped, status unchanged.

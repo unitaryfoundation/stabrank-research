@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2101, S2420, S2560, S2561, S2620, S2621, S2622, S2720, S2721, S2722, S2981, S3164, S3182]
+uses: [S2101, S2420, S2560, S2561, S2620, S2621, S2720, S2721, S2722, S3761, S3763, S3992]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3563, S0001, S0004, S0041]
@@ -45,3 +45,7 @@ Proved in `attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.
 
 - 2026-10-26 created in round 32 by agent 16.
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 16, Agent 16); every step checked. Remark: every step checked; $R_k(A_T)$ undefined; $\mu_4$ only; compound
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: $\hat q_{1j}$ is the polynomial of S3761, with exponent $\lambda_{l_1}+a_j+2q_j$ as an integer on $F_*(T,a)$; under the S2620 normal form the printed display is false at $a_j=1$.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: clause 2 uses S2621 and S3761 only, so S3164 leaves `uses`.
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: S3182 here means S3182(1), now S3992.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 16 Lemma 2.1 never cites S2622; clause 2 uses S2621 and S3761 only.

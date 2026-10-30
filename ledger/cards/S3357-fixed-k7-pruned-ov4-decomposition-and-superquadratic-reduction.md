@@ -6,7 +6,7 @@ status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, symplectic-geometry, k7-frontier, 4-overlap, 5-overlap, spanning-forest]
-uses: [S2680, S2683, S2860, S2863, S2864, S2865, S2941, S2942, S2948, S2951, S2952, S2953, S3000, S3063, S3066, S3081, S3085, S3089, S3101, S3104, S3346, S3348, S3351, S3353, S3356]
+uses: [S2680, S2683, S2860, S2863, S2864, S2865, S2941, S2948, S2951, S2952, S3000, S3063, S3066, S3085, S3101, S3104, S3346, S3348, S3351, S3353, S3356, S3840, S3848, S3750, S3923, S3928, S3664, S3667]
 related: [S0023, S0045, S0351, S0622, S1908, S2107, S2108, S2149, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -36,6 +36,11 @@ At $k=7$, $\dim_{\mathbb{F}_2}(A_{12}) \ge 14 - 4 = 10$ and $\dim_{\mathbb{F}_2}
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): toy model: "ambient dimension $2k=14$", "$M\le6$"
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05b-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: toy $2k=14$, $M\le6$, and $r_{12}\le5$ false by S3689 with $r=6$; true clauses are S3683, S3694, S3346; no successor.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840, S2953 to S3848 for absorption.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3081 to S3750, S3923, S3089 to S3928, S3664, S3667.

@@ -2,7 +2,7 @@
 id: S2721
 aliases: [S2721]
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [dicke, affine-flats, origin-avoiding, shifted-subflat, matching-bound, column-multiplicity]
 uses: [S0047, S1640, S2140, S2560, S2561, S2604, S2720]
@@ -14,6 +14,7 @@ round: attacks/round31-argon
 author: round31-argon-22
 title: "Minimum-weight shift decomposition of origin-avoiding flats, shifted free-odd subflat Q_1(A), and matching rank bound on weight-2 coset words"
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
+referees: [attacks/round35-repair/referee-R06.md]
 statement_sha: 77c68c1578455f9b
 ---
 
@@ -42,3 +43,4 @@ Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` 
 ## History
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Correct. Classification, $Q_1(A)$ counts, matching independence and all three bounds on $N_2^{\mathrm{odd}}$ check; S2604(2) applied to $A_{\mathrm{rest}}$ rechecked independently. |

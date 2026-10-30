@@ -169,7 +169,7 @@ graph LR
   S0308["S0308 c_T › 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does"]:::proved
   S0309["S0309 the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) ≥ c*_k C(n,k) [Lean partial]"]:::proved
   S0310["S0310 ceil((n-k+1)/2) ≤ chi(D^n_k) ≤ (c*_k + o(1)) C(n,k); c*_(k1+k2) ≤ c*_k1 c*_k2; c*_k ≤ 2^(-1.2716 k + O(log k)) [Lean partial]"]:::proved
-  S0311["S0311 chi(D^n_k) ≥ ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer [Lean partial]"]:::proved
+  S0311["S0311 chi(D^n_k) ≥ ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer [Lean partial]"]:::refereed
   S0312["S0312 c*_1 = 1/2, c*_2 ≤ 3/16, c*_3 ≤ 1/12, c*_4 ≤ 9/256, c*_5 ≤ 1/64, c*_6 ≤ 27/4096 [Lean partial]"]:::proved
   S0313["S0313 c*_k0 = 0 forces c*_k = 0 for all k ≥ k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum"]:::proved
   S0314["S0314 slice monotonicity: chi(D^n_k) ≥ max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1))) [Lean]"]:::refereed
@@ -203,10 +203,10 @@ graph LR
   S0342["S0342 F2 flat ranks: rho_2(delta_{n,2}) = 2, 2, 3, 4 (n = 3..6), in {6,7} at n = 7; rho_2(delta_{n,3}) = 3, 3, 5 (n = 5..7); kappa = 4 at (3,3), (3,4), (4,4); rho_2 › chi at five cells"]:::proved
   S0343["S0343 closed route: the profile (weight-enumerator) rank of e_k is 1; Young-subgroup symmetrization over m blocks certifies at most C(m+k-1, k)"]:::proved
   S0344["S0344 free layer weights: delta_{7,2} + |e_6 + e_7› has rank ≤ 5, so R_free(7,2) ≤ 5 ≤ chi(D^7_2)"]:::proved
-  S0345["S0345 F(D^n_2) = 225/(32 C(n,2)) for n ≥ 6; F(D^n_k) ≥ C(n,k)/2^(n-1); r ||a||^2 ≥ 32 C(n,2)/225"]:::proved
+  S0345["S0345 F(D^n_2) = 225/(32 C(n,2)) for n ≥ 6; F(D^n_k) ≥ C(n,k)/2^(n-1); r ||a||^2 ≥ 32 C(n,2)/225"]:::refereed
   S0346["S0346 closed route: pi-adic level counting; depth ≤ 1 forces r ≥ rho_2, and at k = 2 the counting inequalities are met by r = n/2 + O(log n) at depth 2 or 3 and by O(n^(2^(1 - floor(D/2)))) at depth D"]:::proved
   S0347["S0347 pair reduction: a depth-2 decomposition of delta_{n,k} with a level-zero pair has r ≥ 2 + rho_2(delta + 1_{A minus (Q_1 xor Q_2)}); at (7,2) r ≥ 6 (first kind) and r ≥ 7 (second kind)"]:::proved
-  S0348["S0348 block projection: chi(D^(km)_k) ≥ chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)"]:::proved
+  S0348["S0348 block projection: chi(D^(km)_k) ≥ chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k)"]:::deprecated
   S0349["S0349 chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among n - k ≤ 7 [Lean partial]"]:::proved
   S0350["S0350 slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 ≤ lambda(3) ≤ 5/6; gamma(3^j, t 3^j) ≤ ab/4 + 3t/4; gamma ≥ ab/4 at every cell with ab ≤ 20"]:::proved
   S0351["S0351 c*_3 › 0: the third Dicke layer has cubic rank, chi(D^n_3) = Omega(n^3)"]:::open
@@ -640,7 +640,7 @@ graph LR
   S2147["S2147 Codimension pruning of ultra-high deep pieces on a Dicke layer"]:::deprecated
   S2148["S2148 2-adic truncated cell-closure representation of Dicke states and bridge to S0745"]:::deprecated
   S2149["S2149 Bounded high-deep layer multiplicity at k greater than 2 mu0"]:::open
-  S2150["S2150 S2149 implies S0622 and super-quadratic Dicke stabilizer rank S0023"]:::refereed
+  S2150["S2150 S2149 implies S0622 and super-quadratic Dicke stabilizer rank S0023"]:::stated
   S2160["S2160 Singleton fibre theorem and universal sub-ray monotonicity on single-flat spans"]:::refereed
   S2161["S2161 Exact resolution of mu_4 single-flat M = 5: a_max ≤ 4 and cell-closure S1908 at mu = 5"]:::refereed
   S2162["S2162 Real single-flat character sub-ray theorem: S0131 at M = 6 and S1908 at real mu = 7"]:::refereed
@@ -664,7 +664,7 @@ graph LR
   S2241["S2241 Outside-Layer 2-Cell Phase-Ratio Locking, Mixed-Layer Valuation Cap, and Deep 2-Cell Layer Confinement"]:::refereed
   S2242["S2242 Deep 2-Cell Co-Level Locking, Single-Atom Confinement, and 3-Overlap Hyperplane/Quadric Forcing"]:::refereed
   S2243["S2243 Unconditional Exact 2-Adic Pair-Web Reduction at mu_0 = 2 Off U_{≤T_*} U Ov_3(H_deep)"]:::refereed
-  S2244["S2244 Unconditional Repair of S2148 and S2150 via Pair-Web Slicing at mu_0 = 2"]:::refereed
+  S2244["S2244 Unconditional Repair of S2148 and S2150 via Pair-Web Slicing at mu_0 = 2"]:::deprecated
   S2260["S2260 truncated affine-phase-cell closure V_mu^acell(W) and deep-web pruning up to mu = 7"]:::refereed
   S2261["S2261 strict log ceiling r(V, V^acell) ≤ 4 at mu = 6 and sharpened tensor-product enlargement up to mu_0 = 7"]:::refereed
   S2262["S2262 truncated isotropic-coset closure V_mu^icell(W), exponent-0 isotropic-atom closure V_mu^iatom(W), and 4^mu functorial half-sum closure"]:::refereed
@@ -689,14 +689,14 @@ graph LR
   S2341["S2341 Deep 2-cell quantum overlap bound and code-merging dichotomy on H_deep"]:::refereed
   S2342["S2342 Modulo-varpi-cubed phase normalization and exact 2-cell coefficient-difference collapse"]:::refereed
   S2343["S2343 Spanning-tree pair-web coefficient exchange eliminating the quadratic piece blowup in S2243"]:::refereed
-  S2344["S2344 Deep cell valuation parity law and emptiness of odd-multiplicity cells on the deepest shell"]:::refereed
-  S2345["S2345 General-mu0 high-deep slicing inequality and spanning-tree codimension drop"]:::refereed
-  S2346["S2346 Conditional near-dimension stabilizer rank lower bound for all k ≥ 3 under S2149 at mu_0 = 2"]:::refereed
-  S2360["S2360 Telescoping Pauli Block Elimination and Greedy Flag Majorization"]:::proved
-  S2361["S2361 Symplectic Phase-Free Code Merging for Orthogonal Stabilizer Subspaces"]:::proved
-  S2362["S2362 Unnormalized Pauli Annihilation and Exact Dicke Contraction"]:::proved
-  S2363["S2363 Subflat 2-adic Closure and Telescoping Coset Tree on Dicke Targets"]:::proved
-  S2364["S2364 Depth-2 Pair-Web Reduction via Single-Atom Confinement"]:::proved
+  S2344["S2344 Deep cell valuation parity law and emptiness of odd-multiplicity cells on the deepest shell"]:::refuted
+  S2345["S2345 General-mu0 high-deep slicing inequality and spanning-tree codimension drop"]:::refuted
+  S2346["S2346 Conditional near-dimension stabilizer rank lower bound for all k ≥ 3 under S2149 at mu_0 = 2"]:::deprecated
+  S2360["S2360 Telescoping Pauli Block Elimination and Greedy Flag Majorization"]:::refereed
+  S2361["S2361 Symplectic Phase-Free Code Merging for Orthogonal Stabilizer Subspaces"]:::refuted
+  S2362["S2362 Unnormalized Pauli Annihilation and Exact Dicke Contraction"]:::refuted
+  S2363["S2363 Subflat 2-adic Closure and Telescoping Coset Tree on Dicke Targets"]:::refuted
+  S2364["S2364 Depth-2 Pair-Web Reduction via Single-Atom Confinement"]:::stated
   S2365["S2365 Dicke Code Projection Fidelity and Krawtchouk Overlap Bound"]:::proved
   S2380["S2380 Explicit Weyl action and three-regime Pauli postselection on full-support quadratic phases"]:::proved
   S2381["S2381 Abelian kernel intersection and single-phase character-coset basis for merged full-support codes"]:::proved
@@ -719,46 +719,46 @@ graph LR
   S2441["S2441 octant magic-state probes and exact two-parameter asymptotic law log2 xi(D^n_k) = Theta(min(k, n-k) log2(2n / min(k, n-k))) for Dicke stabilizer extent"]:::proved
   S2442["S2442 unconditional Omega(k_*^2 log^2(2n/k_*) / log n) exact and robust approximate stabilizer rank lower bounds for Dicke states D^n_k across all regimes"]:::proved
   S2443["S2443 weight-shifted subcube projection boost at k = n/2 without magic-state multiplicativity, and the log2 xi(D^n_k) ≤ k log2(en/k) barrier for pure extent methods at fixed k"]:::proved
-  S2460["S2460 Single-flat stabilizer code merging, subgroup-sum Gauss valuation formula, and zero-loss r=0 hyperplane split"]:::proved
-  S2461["S2461 Single-flat isotropic coset cluster decoupling and two-stage Smith bound"]:::proved
-  S2462["S2462 Mod-2 fibre factorization and real-rank Smith reduction on a single flat"]:::proved
-  S2463["S2463 Classification of rank-5 realisable fibre nullspaces at M=6 and Dickson elimination of weight-3 profiles"]:::proved
-  S2464["S2464 Cramer/Hadamard det = +-16 collapse for rank-5 fibres and parity-lattice dichotomy for rank-4 fibres"]:::proved
-  S2465["S2465 Single-flat log law L1 for mu_4 quadratic phase states at M=6"]:::proved
-  S2466["S2466 Single-flat code-merging, full-rank mod-2 fibre, and isotropic coset reductions at M=7, 8"]:::proved
-  S2480["S2480 Universal direction subflat-slicing probability law and Kraft subcritical threshold"]:::proved
-  S2481["S2481 Kraft subflat-slicing zero-overhead theorem for non-flat cells"]:::proved
+  S2460["S2460 Single-flat stabilizer code merging, subgroup-sum Gauss valuation formula, and zero-loss r=0 hyperplane split"]:::refuted
+  S2461["S2461 Single-flat isotropic coset cluster decoupling and two-stage Smith bound"]:::refuted
+  S2462["S2462 Mod-2 fibre factorization and real-rank Smith reduction on a single flat"]:::refereed
+  S2463["S2463 Classification of rank-5 realisable fibre nullspaces at M=6 and Dickson elimination of weight-3 profiles"]:::refuted
+  S2464["S2464 Cramer/Hadamard det = +-16 collapse for rank-5 fibres and parity-lattice dichotomy for rank-4 fibres"]:::refuted
+  S2465["S2465 Single-flat log law L1 for mu_4 quadratic phase states at M=6"]:::stated
+  S2466["S2466 Single-flat code-merging, full-rank mod-2 fibre, and isotropic coset reductions at M=7, 8"]:::refuted
+  S2480["S2480 Universal direction subflat-slicing probability law and Kraft subcritical threshold"]:::refereed
+  S2481["S2481 Kraft subflat-slicing zero-overhead theorem for non-flat cells"]:::refereed
   S2482["S2482 Multi-subflat block-Walsh puncture theorem and transverse odd-coset zero-loss law"]:::proved
-  S2483["S2483 Point-anchored hyperplane-coset puncture elimination and mixed low-high Kraft slicing"]:::proved
-  S2484["S2484 Affine-hull codimension-1 puncture elimination and multiplicity-Kraft sum rule"]:::proved
+  S2483["S2483 Point-anchored hyperplane-coset puncture elimination and mixed low-high Kraft slicing"]:::deprecated
+  S2484["S2484 Affine-hull codimension-1 puncture elimination and multiplicity-Kraft sum rule"]:::refuted
   S2485["S2485 Punctured-cell density and Kraft thresholds for S2108 at mu = 6 and real mu = 8"]:::proved
   S2486["S2486 Outside-layer deep-cell Kraft slicing and low-codimension overlap dichotomy"]:::proved
   S2487["S2487 Sinha-Lovitz code merging on low-codimension cell punctures"]:::proved
   S2488["S2488 Pattern-complete and Kraft-slicable cells reduce L2 bound S2108 to single-flat law S2107"]:::proved
-  S2500["S2500 Even-Top-Multiplicity Law on all deep cells of an integral or 0/1 target"]:::proved
-  S2501["S2501 Iterated residue-parity law and effective pair-collapse on general m-cells"]:::proved
-  S2502["S2502 3-Cell Depth-Step Dichotomy and Two-Atom Pinning Theorem via F2-residue differences"]:::proved
-  S2503["S2503 Complete classification of 3-way overlap cells for 0/1 targets at depth ≥ 1"]:::proved
-  S2504["S2504 4-cell and m-cell residue-parity cascade under constant-ratio pair collapse"]:::proved
+  S2500["S2500 Even-Top-Multiplicity Law on all deep cells of an integral or 0/1 target"]:::refereed
+  S2501["S2501 Iterated residue-parity law and effective pair-collapse on general m-cells"]:::refereed
+  S2502["S2502 3-Cell Depth-Step Dichotomy and Two-Atom Pinning Theorem via F2-residue differences"]:::refuted
+  S2503["S2503 Complete classification of 3-way overlap cells for 0/1 targets at depth ≥ 1"]:::refuted
+  S2504["S2504 4-cell and m-cell residue-parity cascade under constant-ratio pair collapse"]:::refuted
   S2505["S2505 2-Cell / 3-Cell Holonomy Step Dichotomy: trivial holonomy pins k while non-trivial holonomy halves"]:::proved
-  S2506["S2506 Top-Slice Degree-2 Law, No-Gap-≥3 Theorem, and 2 Delta + 2 depth bound on 1-2-3 cell hypergraphs"]:::proved
+  S2506["S2506 Top-Slice Degree-2 Law, No-Gap-≥3 Theorem, and 2 Delta + 2 depth bound on 1-2-3 cell hypergraphs"]:::deprecated
   S2507["S2507 3-Cell Directed Cycle Unit-Holonomy Pinning Theorem: deep step digraphs are DAGs"]:::proved
   S2508["S2508 Loopy cluster bridge hypergraphs in F_2^n"]:::refereed
   S2509["S2509 Loopy Cluster Cut-Ideal Rank-Deficit and Cycle-Cutting Theorem"]:::proved
   S2510["S2510 Logarithmic 0/1 Depth Theorem for loopy cluster 1-2-3 cell hypergraphs (S0925)"]:::proved
-  S2520["S2520 canonical feature structure of a stabilizer code - shared quadratic form and master flat"]:::proved
+  S2520["S2520 canonical feature structure of a stabilizer code - shared quadratic form and master flat"]:::refuted
   S2521["S2521 code-cluster feature degree bound - deg_eps(f) ≤ C(ceil(log2(C/eps)) + 3) + sum log2(d_j) - 2"]:::proved
-  S2522["S2522 exact symplectic index formula for phase-free stabilizer intersection and orthogonal code merging"]:::proved
+  S2522["S2522 exact symplectic index formula for phase-free stabilizer intersection and orthogonal code merging"]:::refereed
   S2523["S2523 orthonormal stabilizer basis support bound and radius-controlled tree clustering"]:::proved
-  S2524["S2524 symplectic-rank ball theorem - Lagrangian subflat splitting and twisted-Parseval extent and degree bounds"]:::proved
-  S2525["S2525 parity decision tree subadditivity and telescoping pure-Z and pure-X block elimination for approximate degree"]:::proved
+  S2524["S2524 symplectic-rank ball theorem - Lagrangian subflat splitting and twisted-Parseval extent and degree bounds"]:::refereed
+  S2525["S2525 parity decision tree subadditivity and telescoping pure-Z and pure-X block elimination for approximate degree"]:::refereed
   S2526["S2526 hybrid clustering-sampling approximate degree law for nearly-orthogonal code decompositions"]:::proved
   S2527["S2527 unconditional density-extent approximate degree bound via Sinha-Lovitz rank-extent inequality"]:::proved
   S2540["S2540 Quotient-Syndrome Clique-Biclique Classification of Second-Layer Sections A cap Lambda_2"]:::refereed
   S2541["S2541 Exact Layer-Hull Dimension d^(2)(A) and Active-Support Compression on Dicke Layers"]:::refereed
   S2542["S2542 Three-Edge Affine-Plane Protrusion Law and Exact Third-Layer Hypergraph Formula"]:::refereed
   S2543["S2543 Hull-Dimension Refinement of the Per-Piece Depth-Energy Inequality Eliminating S1142 Phantom Pieces"]:::refereed
-  S2544["S2544 Pair-Web Slicing Specialization for Dicke Layers k = 2 and k = 3"]:::refereed
+  S2544["S2544 Pair-Web Slicing Specialization for Dicke Layers k = 2 and k = 3"]:::stated
   S2545["S2545 Sinha-Lovitz Full-Support and Local Flat Cluster Lower Bounds on Fixed-Weight Dicke Layers"]:::refereed
   S2560["S2560 Canonical three-part direction decomposition of affine flats and column-class meet law under intersections"]:::refereed
   S2561["S2561 Exact injective (j,p,r) column-multiplicity layer bound for affine flats meeting a Dicke layer"]:::refereed
@@ -773,61 +773,61 @@ graph LR
   S2580["S2580 unconditional high-deep truncated cell and affine-phase-cell layer slicing for all mu_0 ≥ 1"]:::refereed
   S2600["S2600 Exact expectation of support codimension factor under random diagonal Clifford and Hadamard"]:::proved
   S2601["S2601 Computational verification of diagonal-Clifford simultaneous full-support reduction for n up to 8"]:::proved
-  S2602["S2602 Even top-valuation multiplicity law and deep 3-cell relative phase-atom locking over Z_(2)[i]"]:::proved
+  S2602["S2602 Even top-valuation multiplicity law and deep 3-cell relative phase-atom locking over Z_(2)[i]"]:::refuted
   S2603["S2603 Exact product-state stabilizer extent lower bound for Dicke states at the magic crossover angle"]:::proved
-  S2604["S2604 Column-class graph decomposition of A cap Lambda_2 and exact universal weight-2 intersection cap"]:::proved
-  S2605["S2605 Exact column-class decomposition identity for weight-3 intersections A cap Lambda_3"]:::proved
+  S2604["S2604 Column-class graph decomposition of A cap Lambda_2 and exact universal weight-2 intersection cap"]:::refereed
+  S2605["S2605 Exact column-class decomposition identity for weight-3 intersections A cap Lambda_3"]:::refereed
   S2606["S2606 Computational audit of column-class graph decompositions and outside-layer protrusion on n = 5, 6, 7"]:::proved
   S2620["S2620 Unconditional relative-phase degree 3(m-1) bound for zero-locus and valuation-locus indicators on affine flats"]:::refereed
   S2621["S2621 Exact outside-layer zero-vanishing and fundamental active-cell Reed-Muller inequality on the full high web"]:::refereed
-  S2622["S2622 Generalized active-cell Kraft sum rule, unconditional arbitrary-mu0 downward induction, and phantom cluster cancellation"]:::refereed
-  S2623["S2623 Direct RREF low-dimension cell cover and valuation-free full-web Boolean Mobius pruning at T0 = 3(mu0-1) + k + aN"]:::refereed
-  S2624["S2624 Pair-eliminated general-mu0 2-adic layer slicing theorem starting at multiplicity 3"]:::refereed
-  S2625["S2625 Low-dimension intersection cell counting via component disjointness and codimension drop at fixed k in {3,4,5,7}"]:::refereed
+  S2622["S2622 Generalized active-cell Kraft sum rule, unconditional arbitrary-mu0 downward induction, and phantom cluster cancellation"]:::refuted
+  S2623["S2623 Direct RREF low-dimension cell cover and valuation-free full-web Boolean Mobius pruning at T0 = 3(mu0-1) + k + aN"]:::proved
+  S2624["S2624 Pair-eliminated general-mu0 2-adic layer slicing theorem starting at multiplicity 3"]:::proved
+  S2625["S2625 Low-dimension intersection cell counting via component disjointness and codimension drop at fixed k in {3,4,5,7}"]:::proved
   S2640["S2640 Universal shell-wide varpi-cubed canonical reference subtraction and tree-free iterated 3-step valuation descent off Ov_3(H_deep)"]:::refereed
-  S2641["S2641 Exact action of varpi-cubed normalized shell-constant and component collapse on deep 3-cells across gap regimes delta = e_1 - e_3"]:::refereed
+  S2641["S2641 Exact action of varpi-cubed normalized shell-constant and component collapse on deep 3-cells across gap regimes delta = e_1 - e_3"]:::refuted
   S2642["S2642 Exact discrepancy formula on deep 3-cells under 2-cell-preserving coefficient replacements"]:::refereed
-  S2643["S2643 Shifted-cutoff component collapse eliminating all shallow-e_3 3-cells and mixed-layer 3-cells with zero auxiliary flats"]:::refereed
-  S2644["S2644 Leader-pair three-shell restriction, equal-valuation pair subsumption, and high-dimension carry pruning on deep 3-cells"]:::refereed
-  S2645["S2645 Fixed-k (k = 3, 5) near-dimension Dicke stabilizer rank bound via shifted-cutoff component collapse"]:::refereed
-  S2660["S2660 Global top-shell F2-polynomial vanishing and even active multiplicity on F2^n \\ U_≤T* including Lambda_k \\ U_≤T*"]:::proved
-  S2661["S2661 Coupled top-three-shell modulo-varpi^2 and modulo-varpi^3 identities and parity-transfer law on F2^n \\ U_≤T*"]:::proved
-  S2662["S2662 Exact top-shell pair-vanishing criterion and three-branch classification of |T_max(x)| = 2 off U_≤T*"]:::proved
-  S2663["S2663 One-step top-shell coefficient shift c_l -› c_l - varpi^-E_max and depth-3 collapse on original high flats"]:::proved
-  S2664["S2664 Iterated top-shell valuation induction from E_max down to e_sh and cumulative shell-defect formula"]:::proved
-  S2665["S2665 Stratified inter-shell transfer inclusion E_{e_sh+2} subseteq Ov_3(H_deep) \\ U_≤T* and shell decomposition"]:::proved
-  S2666["S2666 Component-wise root-shift top-shell induction preserving original shells and eliminating gap ≥ 3 cells"]:::proved
-  S2667["S2667 Off-U_≤T* No-Gap-≥3 Theorem and zero-cost elimination of defect-free top-shell components"]:::proved
-  S2668["S2668 Small-E_max direct 2-adic closure and F2-polynomial carry-degree bound at fixed k = 3 and k = 5"]:::proved
+  S2643["S2643 Shifted-cutoff component collapse eliminating all shallow-e_3 3-cells and mixed-layer 3-cells with zero auxiliary flats"]:::proved
+  S2644["S2644 Leader-pair three-shell restriction, equal-valuation pair subsumption, and high-dimension carry pruning on deep 3-cells"]:::proved
+  S2645["S2645 Fixed-k (k = 3, 5) near-dimension Dicke stabilizer rank bound via shifted-cutoff component collapse"]:::deprecated
+  S2660["S2660 Global top-shell F2-polynomial vanishing and even active multiplicity on F2^n \\ U_≤T* including Lambda_k \\ U_≤T*"]:::refereed
+  S2661["S2661 Coupled top-three-shell modulo-varpi^2 and modulo-varpi^3 identities and parity-transfer law on F2^n \\ U_≤T*"]:::refereed
+  S2662["S2662 Exact top-shell pair-vanishing criterion and three-branch classification of |T_max(x)| = 2 off U_≤T*"]:::refereed
+  S2663["S2663 One-step top-shell coefficient shift c_l -› c_l - varpi^-E_max and depth-3 collapse on original high flats"]:::refereed
+  S2664["S2664 Iterated top-shell valuation induction from E_max down to e_sh and cumulative shell-defect formula"]:::refereed
+  S2665["S2665 Stratified inter-shell transfer inclusion E_{e_sh+2} subseteq Ov_3(H_deep) \\ U_≤T* and shell decomposition"]:::refereed
+  S2666["S2666 Component-wise root-shift top-shell induction preserving original shells and eliminating gap ≥ 3 cells"]:::refereed
+  S2667["S2667 Off-U_≤T* No-Gap-≥3 Theorem and zero-cost elimination of defect-free top-shell components"]:::refereed
+  S2668["S2668 Small-E_max direct 2-adic closure and F2-polynomial carry-degree bound at fixed k = 3 and k = 5"]:::refereed
   S2669["S2669 Unconditional shell-stratified layer slicing theorem via top-shell valuation induction eliminating pure depth-≤2 overlaps"]:::proved
-  S2670["S2670 Shell-stratified cubic Dicke stabilizer rank reduction at k = 3 via top-shell valuation induction"]:::proved
-  S2671["S2671 Shell-stratified quintic Dicke stabilizer rank reduction at k = 5 via top-shell valuation induction"]:::proved
+  S2670["S2670 Shell-stratified cubic Dicke stabilizer rank reduction at k = 3 via top-shell valuation induction"]:::deprecated
+  S2671["S2671 Shell-stratified quintic Dicke stabilizer rank reduction at k = 5 via top-shell valuation induction"]:::deprecated
   S2680["S2680 Universal top-shell 3-layer modulo-varpi^3 congruence and 4-atom shell-multiplicity transition law off U_≤T*"]:::refereed
   S2681["S2681 Delta-1 parity-hyperplane confinement, complementary-hyperplane self-puncture, and Kraft 4-overlap law on deep 3-cells"]:::refereed
   S2682["S2682 Delta-2 single-atom confinement, three-atom self-puncture, and global extinction of delta-ge-3 and coherent-pair 3-cells"]:::refereed
-  S2683["S2683 Modulo-varpi^3 deep 4-cell classification with simultaneous linear and quadratic parity laws and 2+2 hierarchy splitting"]:::proved
+  S2683["S2683 Modulo-varpi^3 deep 4-cell classification with simultaneous linear and quadratic parity laws and 2+2 hierarchy splitting"]:::refereed
   S2684["S2684 Global top-shell varpi^3-leader subtraction and 3-step depth reduction without flat blowup"]:::refereed
   S2685["S2685 Subflat dimension and codimension-drop dichotomy for gap-1 and gap-2 3-cells via parity-hyperplane self-puncture"]:::refereed
-  S2686["S2686 Equi-valuation 4-cell self-puncture, lower-shell parity locking, and Kraft 5-overlap forcing on the top shell"]:::proved
-  S2687["S2687 Fixed-k Dicke pruned 3-cell and 4-overlap layer-slicing reduction combining component collapse and self-puncture"]:::refereed
-  S2700["S2700 Exact four-family Cartesian weight-3 decomposition of affine flats meeting the third Dicke layer"]:::proved
-  S2701["S2701 Lower-shell outside-layer witness identities for free-touching weight-3 and weight-k flat sections"]:::proved
-  S2702["S2702 Universal RREF information-set layer bound on reduced flats and sharpened decoupled split bound for all k"]:::proved
-  S2703["S2703 Exact weight-3 codeword bound for distance-3 linear codes and affine cosets"]:::proved
-  S2704["S2704 Three-way intersection swap-graph, lower-shell, and column-class meet law on A_123"]:::proved
+  S2686["S2686 Equi-valuation 4-cell self-puncture, lower-shell parity locking, and Kraft 5-overlap forcing on the top shell"]:::refereed
+  S2687["S2687 Fixed-k Dicke pruned 3-cell and 4-overlap layer-slicing reduction combining component collapse and self-puncture"]:::proved
+  S2700["S2700 Exact four-family Cartesian weight-3 decomposition of affine flats meeting the third Dicke layer"]:::refereed
+  S2701["S2701 Lower-shell outside-layer witness identities for free-touching weight-3 and weight-k flat sections"]:::refereed
+  S2702["S2702 Universal RREF information-set layer bound on reduced flats and sharpened decoupled split bound for all k"]:::refereed
+  S2703["S2703 Exact weight-3 codeword bound for distance-3 linear codes and affine cosets"]:::refereed
+  S2704["S2704 Three-way intersection swap-graph, lower-shell, and column-class meet law on A_123"]:::refereed
   S2705["S2705 Three-way intersection weight-3 coverage bound and four-family splitting of Ov_3(H_deep) at k = 3"]:::proved
-  S2706["S2706 Free-cone and even-swap subcube outside-layer Kraft sum rules on high-deep flats and intersections"]:::proved
-  S2707["S2707 Two-scale pair-web slicing at k = 3 and k = 5 with sharpened RREF reduced-flat bounds"]:::proved
-  S2708["S2708 Conditional cubic Dicke rank lower bound at k = 3 via four-family three-way intersection control"]:::proved
-  S2709["S2709 Exact numerical verification of four-family weight-3 decomposition, RREF reduced-flat bound, and 3-way meet law"]:::proved
-  S2720["S2720 Coordinate-symmetry subgroup quotient decomposition, exact coset layer generating function, and free-swap dimension sum inequality"]:::proved
-  S2721["S2721 Minimum-weight shift decomposition of origin-avoiding flats, shifted free-odd subflat Q_1(A), and matching rank bound on weight-2 coset words"]:::proved
-  S2722["S2722 Non-free coordinate degree-drop layer bound and refined S2562 origin-dichotomy inequality"]:::proved
-  S2723["S2723 Exact weight-3 layer identities for origin-containing versus origin-avoiding flats and even-swap annihilation for w_min ≥ 2"]:::proved
-  S2724["S2724 Outside-layer valuation parity pinning of origin-containing and weight-1 shifted flats on Lambda_0 and Lambda_1"]:::proved
-  S2725["S2725 Shifted-cone meet law under flat intersections and exact Lambda_1 incidence double-counting identities"]:::proved
-  S2726["S2726 Stratified t-wise overlap bound on Ov_mu(H_deep) under the three-part (M^(0), M^(1), M^(≥2)) dichotomy at k = 3 and k = 5"]:::proved
-  S2727["S2727 Reed-Muller outside-layer cell zero-vanishing on canonical free subcubes Q_0(A_T) and shifted free-odd subflats Q_1(A_T)"]:::proved
+  S2706["S2706 Free-cone and even-swap subcube outside-layer Kraft sum rules on high-deep flats and intersections"]:::refuted
+  S2707["S2707 Two-scale pair-web slicing at k = 3 and k = 5 with sharpened RREF reduced-flat bounds"]:::deprecated
+  S2708["S2708 Conditional cubic Dicke rank lower bound at k = 3 via four-family three-way intersection control"]:::deprecated
+  S2709["S2709 Exact numerical verification of four-family weight-3 decomposition, RREF reduced-flat bound, and 3-way meet law"]:::refereed
+  S2720["S2720 Coordinate-symmetry subgroup quotient decomposition, exact coset layer generating function, and free-swap dimension sum inequality"]:::refereed
+  S2721["S2721 Minimum-weight shift decomposition of origin-avoiding flats, shifted free-odd subflat Q_1(A), and matching rank bound on weight-2 coset words"]:::refereed
+  S2722["S2722 Non-free coordinate degree-drop layer bound and refined S2562 origin-dichotomy inequality"]:::refereed
+  S2723["S2723 Exact weight-3 layer identities for origin-containing versus origin-avoiding flats and even-swap annihilation for w_min ≥ 2"]:::refuted
+  S2724["S2724 Outside-layer valuation parity pinning of origin-containing and weight-1 shifted flats on Lambda_0 and Lambda_1"]:::refereed
+  S2725["S2725 Shifted-cone meet law under flat intersections and exact Lambda_1 incidence double-counting identities"]:::refereed
+  S2726["S2726 Stratified t-wise overlap bound on Ov_mu(H_deep) under the three-part (M^(0), M^(1), M^(≥2)) dichotomy at k = 3 and k = 5"]:::deprecated
+  S2727["S2727 Reed-Muller outside-layer cell zero-vanishing on canonical free subcubes Q_0(A_T) and shifted free-odd subflats Q_1(A_T)"]:::refereed
   S2728["S2728 Exact numerical verification of Quotient-by-G_sym(A) partition, Q_1(A) layer counts, N_2(bar{A}) matching rank bound, and k = 3 swap annihilation"]:::proved
   S2740["S2740 Exact Z4-quadratic phase reconstruction on downward coordinate subcubes from lower Hamming shells and origin-free constant-phase propagation at k = 5"]:::refereed
   S2741["S2741 Exact classification of three-term Z4-quadratic phase vanishings and lower-shell pinning on downward k-subcubes for k = 3 and k = 5"]:::refereed
@@ -843,299 +843,299 @@ graph LR
   S2764["S2764 Weight-two Pauli swap-derivative syzygy and odd-k even-swap (k+1)-qubit Dicke contraction"]:::proved
   S2765["S2765 Disjoint even-swap coset union and quadratic outside-layer amplification into Lambda_{k+2}"]:::refereed
   S2766["S2766 Numerical verification of column-class refinement, zero-support even-swap pinning, and Pauli swap contraction"]:::proved
-  S2780["S2780 Point-anchored Grassmannian subflat-slicing probability law and strict Kraft threshold"]:::proved
+  S2780["S2780 Point-anchored Grassmannian subflat-slicing probability law and strict Kraft threshold"]:::refereed
   S2781["S2781 Relative-phase ANF degree reduction and two-cell quarter-support law on affine flats"]:::refereed
   S2782["S2782 Point-anchored hybrid Sinha-Lovitz and Reed-Muller punctured-cell obstruction theorem"]:::proved
   S2783["S2783 Punctured-flat local Sinha-Lovitz cluster lower bound and sharpened downward-induction cell pruning"]:::proved
   S2784["S2784 Affine-hull codimension-1 peeling, codimension-1 intersection forcing, and deep 3-cell top-pair phase locking"]:::proved
   S2785["S2785 Computational verification of point-anchored Grassmannian slicing, relative-phase ANF degree reduction, and 3-cell phase locking"]:::proved
   S2800["S2800 Point-anchored in-layer slice vanishing and degree-6 collapse on deep 3-cells"]:::refereed
-  S2801["S2801 Affine-hull codimension-2 puncture law and multiplicity-Kraft budget on deep 3-cells"]:::proved
-  S2802["S2802 Zero-crosstalk 3-cell residual pruning and elimination of high-dimension 3-cells in S2346"]:::proved
-  S2803["S2803 Leader-pair flat decomposition and Kraft exclusion of low 3-cells on high-dimension pair flats"]:::proved
-  S2804["S2804 Odd-parity hyperplane covering on leader-pair flats and 4-overlap density forcing"]:::proved
-  S2805["S2805 Master fixed-k layer slicing inequality with zero-cost high-3-cell elimination"]:::proved
+  S2801["S2801 Affine-hull codimension-2 puncture law and multiplicity-Kraft budget on deep 3-cells"]:::refuted
+  S2802["S2802 Zero-crosstalk 3-cell residual pruning and elimination of high-dimension 3-cells in S2346"]:::refuted
+  S2803["S2803 Leader-pair flat decomposition and Kraft exclusion of low 3-cells on high-dimension pair flats"]:::refuted
+  S2804["S2804 Odd-parity hyperplane covering on leader-pair flats and 4-overlap density forcing"]:::refuted
+  S2805["S2805 Master fixed-k layer slicing inequality with zero-cost high-3-cell elimination"]:::refuted
   S2820["S2820 Universal parity-hyperplane confinement, free-cone vanishing, and core-pinned active-coordinate compression of Dicke layer hulls"]:::refereed
   S2821["S2821 Two-part swap-code decomposition of Dicke layer hulls, distance-4 even quotient code, and free-cone-free hull layer bounds"]:::refereed
   S2822["S2822 Exact Hamming weight law on anchored sunflowers in Dicke layer hulls and 100-percent outside-layer sunflower subflats"]:::refereed
   S2823["S2823 Disjoint hull-swap subcubes and 100-percent outside-layer swap subflats in Dicke layer hulls"]:::refereed
   S2824["S2824 Universal codimension-(k+1) pivot-pinned outside-layer subflats in Dicke layer hulls and maximal-monomial restriction lemma"]:::refereed
   S2825["S2825 Hull-subflat Kraft inequality, Sinha-Lovitz outside-subflat sparsity, and downward-induction hull pruning without exponential side conditions"]:::refereed
-  S2826["S2826 Hull-compressed component-collapsed deep-pair elimination and swap-multiplicity dichotomy for Ov_3(H_deep) at k = 3 and k = 5"]:::refereed
+  S2826["S2826 Hull-compressed component-collapsed deep-pair elimination and swap-multiplicity dichotomy for Ov_3(H_deep) at k = 3 and k = 5"]:::refuted
   S2827["S2827 Capped numerical verification of layer-hull parity, free-cone vanishing, distance-4 quotient code, sunflower weight law, and pivot-pinned outside subflats"]:::refereed
   S2840["S2840 Majority-Support Three-Point Affine Sum Weight Identity and Disjoint-Pair Translation Bijection on Dicke Layers"]:::refereed
   S2841["S2841 Sunflower Subflat Outside-Layer Protrusion Law and Cubic Supersaturation Multiplicity Bound"]:::refereed
-  S2842["S2842 Codimension-1 Puncture Immunity of Odd Affine Sums and Codimension-2 Law on Sunflower Subflats"]:::proved
+  S2842["S2842 Codimension-1 Puncture Immunity of Odd Affine Sums and Codimension-2 Law on Sunflower Subflats"]:::refereed
   S2843["S2843 Z4-Quadratic Phase Laws on Affine Planes and Cubes and Symplectic Phase-Atom Reflection on Deep Cells"]:::proved
-  S2844["S2844 Disjoint-Pair Translation Reflection Slicing and Outside-Layer Forcing on Deep Cells at k = 3 and k = 5"]:::proved
+  S2844["S2844 Disjoint-Pair Translation Reflection Slicing and Outside-Layer Forcing on Deep Cells at k = 3 and k = 5"]:::refereed
   S2845["S2845 Computational Verification of Sunflower Subflat Protrusion, Codimension-1 Immunity, and Z4 Phase Laws at k = 3 and k = 5"]:::proved
-  S2860["S2860 Phase-ratio quadric geometry, symplectic rank drop, and isotropy codimension bound on flat intersections"]:::proved
-  S2861["S2861 Universal 3-cell quadric-atom exclusion and symplectic rank obstruction on 3-way intersections"]:::proved
-  S2862["S2862 Fixed-k outside-layer protrusion and symplectic isotropy dimension-drop dichotomy on 3-cells"]:::proved
-  S2863["S2863 Exponential subflat-cover lower bound for non-flat quadric complements on deep intersections"]:::proved
-  S2864["S2864 Zero symplectic rank affine-coset decomposition and coherent code merging on deep pair intersections"]:::proved
+  S2860["S2860 Phase-ratio quadric geometry, symplectic rank drop, and isotropy codimension bound on flat intersections"]:::refereed
+  S2861["S2861 Universal 3-cell quadric-atom exclusion and symplectic rank obstruction on 3-way intersections"]:::refereed
+  S2862["S2862 Fixed-k outside-layer protrusion and symplectic isotropy dimension-drop dichotomy on 3-cells"]:::refereed
+  S2863["S2863 Exponential subflat-cover lower bound for non-flat quadric complements on deep intersections"]:::refereed
+  S2864["S2864 Zero symplectic rank affine-coset decomposition and coherent code merging on deep pair intersections"]:::refereed
   S2865["S2865 Master symplectic-rank trichotomy on deep intersections for fixed-k Dicke states"]:::proved
   S2880["S2880 Active pair-exchange discrepancy formula and automatic Regime-A 3-cell elimination off U_≤T*"]:::refereed
-  S2881["S2881 Bidirectional telescoping coset split on intersection hubs - outer tuple annihilation and inner full-support collapse"]:::proved
-  S2882["S2882 Hybrid Reed-Muller and Sinha-Lovitz support lower bound and full-support sector vanishing on subflats"]:::proved
-  S2883["S2883 Subflat 2-adic full-support absorption and proper-subflat pair-exchange slicing on heavy hubs"]:::proved
-  S2884["S2884 Free-cone coordinate subcube restriction and exact Dicke self-reduction on Q_T = F_2^{C_0(A_T)} x {0}"]:::proved
-  S2885["S2885 Even-swap parity subcube restriction and full-support promotion on large column equivalence classes"]:::proved
-  S2886["S2886 Iterated free-cone subcube cascade and monotonic full-support sector accumulation on Dicke layers"]:::proved
-  S2887["S2887 Global telescoping hub-elimination tree and additive layer slicing law bypassing outside-layer closure loss"]:::proved
+  S2881["S2881 Bidirectional telescoping coset split on intersection hubs - outer tuple annihilation and inner full-support collapse"]:::refereed
+  S2882["S2882 Hybrid Reed-Muller and Sinha-Lovitz support lower bound and full-support sector vanishing on subflats"]:::refereed
+  S2883["S2883 Subflat 2-adic full-support absorption and proper-subflat pair-exchange slicing on heavy hubs"]:::refuted
+  S2884["S2884 Free-cone coordinate subcube restriction and exact Dicke self-reduction on Q_T = F_2^{C_0(A_T)} x {0}"]:::refuted
+  S2885["S2885 Even-swap parity subcube restriction and full-support promotion on large column equivalence classes"]:::refereed
+  S2886["S2886 Iterated free-cone subcube cascade and monotonic full-support sector accumulation on Dicke layers"]:::refuted
+  S2887["S2887 Global telescoping hub-elimination tree and additive layer slicing law bypassing outside-layer closure loss"]:::refuted
   S2888["S2888 Greedy maximal-core hub refinement and polynomial-in-codimension leaf bound for telescoping hub trees"]:::proved
-  S2889["S2889 Outer-branch-free additive hub-coverage decomposition and outside-layer discrepancy confinement"]:::proved
-  S2890["S2890 Fixed-k (k = 3, 5) super-quadratic Dicke rank reductions via telescoping hub trees and free-cone subcube cascades"]:::proved
-  S2900["S2900 Real-imaginary mod-2 fibre decoupling and subflat character-ray transfer"]:::proved
+  S2889["S2889 Outer-branch-free additive hub-coverage decomposition and outside-layer discrepancy confinement"]:::refuted
+  S2890["S2890 Fixed-k (k = 3, 5) super-quadratic Dicke rank reductions via telescoping hub trees and free-cone subcube cascades"]:::stated
+  S2900["S2900 Real-imaginary mod-2 fibre decoupling and subflat character-ray transfer"]:::refuted
   S2901["S2901 Quadratic realisability obstruction at M=7, k=4 and M=8, k=5 forces subflat atoms"]:::refereed
   S2902["S2902 Single-flat log law at M=7 and M=8 in the full-rank mod-2 fibre regime"]:::proved
   S2903["S2903 Intra-fibre saturation exponent bound and transversal singleton-fibre subflats"]:::proved
-  S2904["S2904 Single-flat log law at M=7 and M=8 via mod-2 fibre rank and nullspace reduction"]:::proved
-  S2905["S2905 Punctured-cell L2 slicing and Kraft-sum thresholds upgraded to multiplicity 8"]:::proved
-  S2906["S2906 Affine-phase-cell closure and general-mu0 high-deep layer slicing through mu0=8"]:::proved
-  S2920["S2920 Valuation-free degree-3(|T|-1) bound for non-vanishing and non-integrality cell indicators"]:::proved
+  S2904["S2904 Single-flat log law at M=7 and M=8 via mod-2 fibre rank and nullspace reduction"]:::stated
+  S2905["S2905 Punctured-cell L2 slicing and Kraft-sum thresholds upgraded to multiplicity 8"]:::refuted
+  S2906["S2906 Affine-phase-cell closure and general-mu0 high-deep layer slicing through mu0=8"]:::refuted
+  S2920["S2920 Valuation-free degree-3(|T|-1) bound for non-vanishing and non-integrality cell indicators"]:::refereed
   S2921["S2921 Computational verification of exact F2-degree bounds for cell indicators across valuation depths up to 50"]:::proved
-  S2922["S2922 Universal mod-varpi-cubed shell coefficient collapse and delta-1 3-cell parity-hyperplane confinement"]:::proved
+  S2922["S2922 Universal mod-varpi-cubed shell coefficient collapse and delta-1 3-cell parity-hyperplane confinement"]:::refereed
   S2923["S2923 Computational verification of top-shell even multiplicity, mod-varpi-cubed collapse, and delta-1 parity confinement on Dicke layers"]:::proved
-  S2924["S2924 Three-sunflower outside-layer protrusion law and universal codimension-1 puncture immunity"]:::proved
-  S2925["S2925 Computational verification of 3-sunflower protrusion and codimension-1 puncture immunity for k in 2, 3, 5"]:::proved
-  S2926["S2926 Symplectic rank subflat-avoidance obstruction and minimum quadric-atom density on 3-way intersections"]:::proved
-  S2927["S2927 Computational verification of symplectic rank obstruction and minimum atom density on 3-cell subflats"]:::proved
-  S2940["S2940 Functorial containment and disjointness law for relative affine-phase subflats and hulls across general cell multiplicities"]:::proved
+  S2924["S2924 Three-sunflower outside-layer protrusion law and universal codimension-1 puncture immunity"]:::refereed
+  S2925["S2925 Computational verification of 3-sunflower protrusion and codimension-1 puncture immunity for k in 2, 3, 5"]:::refereed
+  S2926["S2926 Symplectic rank subflat-avoidance obstruction and minimum quadric-atom density on 3-way intersections"]:::refereed
+  S2927["S2927 Computational verification of symplectic rank obstruction and minimum atom density on 3-cell subflats"]:::refereed
+  S2940["S2940 Functorial containment and disjointness law for relative affine-phase subflats and hulls across general cell multiplicities"]:::refereed
   S2941["S2941 Zero-crosstalk 4-cell residual pruning and elimination of high-dimension deep 4-cells on Ov4 minus Ov5"]:::proved
-  S2942["S2942 Inductive telescoping zero-crosstalk high-cell elimination from m=3 to mu0=8 without flat blowup"]:::proved
-  S2943["S2943 Parity-fibre cap ≤ 4 on all deep 4-cells and delta ≥ 3 extinction of coherent (2+1+1) 4-cells"]:::proved
+  S2942["S2942 Inductive telescoping zero-crosstalk high-cell elimination from m=3 to mu0=8 without flat blowup"]:::deprecated
+  S2943["S2943 Parity-fibre cap ≤ 4 on all deep 4-cells and delta ≥ 3 extinction of coherent (2+1+1) 4-cells"]:::refereed
   S2944["S2944 General-m affine-hull codimension-2 puncture law and multiplicity-Kraft identity on parity hulls"]:::proved
-  S2945["S2945 Parity-hull Reed-Muller degree 2(m-1) collapse and point-anchored slice vanishing for general m-cells"]:::proved
-  S2946["S2946 Parity-hull active-cell Kraft inequality and 2(m-1)-step downward induction for arbitrary mu0"]:::proved
-  S2947["S2947 Hierarchical leader-pair and triple absorption of low-dimension 4-cells and high-triple Kraft exclusion"]:::proved
+  S2945["S2945 Parity-hull Reed-Muller degree 2(m-1) collapse and point-anchored slice vanishing for general m-cells"]:::refuted
+  S2946["S2946 Parity-hull active-cell Kraft inequality and 2(m-1)-step downward induction for arbitrary mu0"]:::refuted
+  S2947["S2947 Hierarchical leader-pair and triple absorption of low-dimension 4-cells and high-triple Kraft exclusion"]:::refuted
   S2948["S2948 Odd-parity hyperplane covering on deep 4-cells and 5-overlap density forcing"]:::proved
-  S2949["S2949 General-m hierarchical jump-cell decomposition and Kraft subcriticality across levels 2 to mu0"]:::proved
-  S2950["S2950 Integration of S2902-S2905 single-flat and punctured-cell mu0=8 ceilings into zero-crosstalk m-cell pruning"]:::proved
-  S2951["S2951 Zero-crosstalk isotropic-coset high-cell pruning achieving depth e_sh + 2 ceil(log2 mu0) for all mu0"]:::proved
+  S2949["S2949 General-m hierarchical jump-cell decomposition and Kraft subcriticality across levels 2 to mu0"]:::deprecated
+  S2950["S2950 Integration of S2902-S2905 single-flat and punctured-cell mu0=8 ceilings into zero-crosstalk m-cell pruning"]:::deprecated
+  S2951["S2951 Zero-crosstalk isotropic-coset high-cell pruning achieving depth e_sh + 2 ceil(log2 mu0) for all mu0"]:::deprecated
   S2952["S2952 Congruence-class pair-web upgrade and exact zero-residual absorption of paired deep 4-cells"]:::proved
-  S2953["S2953 General-2m domino cascade absorption of tiered (2+2+...+2) deep cells and (2m+1)-cell extinction"]:::proved
-  S2954["S2954 Master fixed k=5 layer slicing inequality with zero-cost high 3-cell and 4-cell elimination"]:::proved
-  S2955["S2955 Master fixed k=7 layer slicing and superquadratic Dicke lower bound under Ov4 or Ov5 control"]:::proved
-  S2956["S2956 Fixed k=3 zero-crosstalk 3-cell and 4-cell pruning synthesis and near-cubic Dicke reduction"]:::proved
+  S2953["S2953 General-2m domino cascade absorption of tiered (2+2+...+2) deep cells and (2m+1)-cell extinction"]:::refuted
+  S2954["S2954 Master fixed k=5 layer slicing inequality with zero-cost high 3-cell and 4-cell elimination"]:::refuted
+  S2955["S2955 Master fixed k=7 layer slicing and superquadratic Dicke lower bound under Ov4 or Ov5 control"]:::deprecated
+  S2956["S2956 Fixed k=3 zero-crosstalk 3-cell and 4-cell pruning synthesis and near-cubic Dicke reduction"]:::deprecated
   S2957["S2957 Spanning-tree codimension drop and pairwise-disjoint Kraft cap excluding low-dimension m-cells"]:::proved
   S2958["S2958 Hybrid comparison of 2-adic zero-crosstalk pruning and valuation-free parity-hull Boolean Mobius pruning"]:::proved
   S2959["S2959 Computational verification of zero-crosstalk m-cell telescoping, parity-fibre caps, and k=3,5,7 thresholds"]:::proved
-  S2960["S2960 Zero-support kernel refinement law, non-refining flat disjointness, and monotone column-class growth"]:::proved
-  S2961["S2961 Deeper-subflat zero-Lambda_k-obstruction Reed-Muller law and phantom-vacuum degree drop inside E_ker^(0)(x_0)"]:::proved
+  S2960["S2960 Zero-support kernel refinement law, non-refining flat disjointness, and monotone column-class growth"]:::refereed
+  S2961["S2961 Deeper-subflat zero-Lambda_k-obstruction Reed-Muller law and phantom-vacuum degree drop inside E_ker^(0)(x_0)"]:::refuted
   S2962["S2962 Unconditional arbitrary-mu0 hybrid downward-induction swap and kernel pruning sharpening S2763"]:::proved
   S2963["S2963 Point-anchored hyperplane slicing and k-independent unpunctured subflat obstruction inside E_ker^(0)(x_0)"]:::proved
   S2964["S2964 Chained layer-hull and cell-hull free-cone elimination and swap-capped capacity bounds for all mu0"]:::proved
   S2965["S2965 Capped numerical verification of zero-support kernel refinement, phantom-vacuum degree drop, and hull swap embedding"]:::proved
-  S2980["S2980 In-layer hull Reed-Muller sandwich, point-anchored Grassmannian bound, and unconditional codim-2 hull closure"]:::proved
-  S2981["S2981 Universal in-layer anchor difference formula and quadratic-atom degree collapses on parity sub-hulls"]:::stated
+  S2980["S2980 In-layer hull Reed-Muller sandwich, point-anchored Grassmannian bound, and unconditional codim-2 hull closure"]:::deprecated
+  S2981["S2981 Universal in-layer anchor difference formula and quadratic-atom degree collapses on parity sub-hulls"]:::refuted
   S2982["S2982 Disjoint-puncture dyadic denominator law and greedy binary gap under overlap cap"]:::proved
-  S2983["S2983 Hull-level active-cell Kraft law, double codimension drop along hull chains, and downward induction on hull dimension"]:::stated
-  S2984["S2984 Point-anchored hyperplane peeling inside the cell hull and M-free Multiplicity-Kraft inheritance"]:::stated
-  S2985["S2985 Master fixed-k hull-pruned Ov3 and Ov4 slicing theorem for k in 3, 5, 7"]:::stated
-  S2986["S2986 Computational verification of codim-2 hull closure, anchor difference degree collapses, greedy dyadic gap, and fixed-k thresholds"]:::stated
+  S2983["S2983 Hull-level active-cell Kraft law, double codimension drop along hull chains, and downward induction on hull dimension"]:::refuted
+  S2984["S2984 Point-anchored hyperplane peeling inside the cell hull and M-free Multiplicity-Kraft inheritance"]:::refuted
+  S2985["S2985 Master fixed-k hull-pruned Ov3 and Ov4 slicing theorem for k in 3, 5, 7"]:::refuted
+  S2986["S2986 Computational verification of codim-2 hull closure, anchor difference degree collapses, greedy dyadic gap, and fixed-k thresholds"]:::refuted
   S3000["S3000 Ambient relative-phase subflat zero-crosstalk elimination of high-dimension deep 3-cells closing the low-hull high-flat gap"]:::proved
-  S3001["S3001 Universal 2-term phase-atom collapse and parity locking of deep 3-cells across all shells delta ≥ 1"]:::proved
+  S3001["S3001 Universal 2-term phase-atom collapse and parity locking of deep 3-cells across all shells delta ≥ 1"]:::refuted
   S3002["S3002 Subflat full-support promotion and proper-sector disengagement of ambient-low 3-cells on high leader-pair hubs"]:::proved
-  S3003["S3003 High-dimension leader-pair closure-gap elimination and 4-overlap density forcing on delta in {1, 2, ≥3}"]:::proved
-  S3004["S3004 Outer-branch-free additive hub coverage over core-regular leader-pair flats and quadratic pair collapse"]:::proved
-  S3005["S3005 Master fixed-k layer slicing theorem at k = 3, 5, 7 with ambient-high 3-cell elimination and leader-pair hub absorption"]:::proved
+  S3003["S3003 High-dimension leader-pair closure-gap elimination and 4-overlap density forcing on delta in {1, 2, ≥3}"]:::refuted
+  S3004["S3004 Outer-branch-free additive hub coverage over core-regular leader-pair flats and quadratic pair collapse"]:::refuted
+  S3005["S3005 Master fixed-k layer slicing theorem at k = 3, 5, 7 with ambient-high 3-cell elimination and leader-pair hub absorption"]:::deprecated
   S3020["S3020 Degree-3(s-1) hybrid Reed-Muller and Sinha-Lovitz support lower bound and full-support vanishing on subflats"]:::proved
   S3021["S3021 Zero-penalty phantom-hub slicing at the ambient threshold T* and incremental degree reset on descendant subflats"]:::proved
   S3022["S3022 Iterated phantom-hub stepping-stone chain and forced zero-sum termination on heavy intersection flats"]:::proved
-  S3023["S3023 Upgraded subflat 2-adic full-support absorption through multiplicity 8 via degree 3(s-1) and relative-fibre characters"]:::proved
-  S3024["S3024 Incremental block decoupling along nested core-regular hub chains with non-accumulating degree and exchange depth"]:::proved
-  S3025["S3025 Heavy pair hub (A12 to Ov5) and heavy triple hub (A123 to Ov6) absorption eliminating 3-cells and 4-cells"]:::proved
-  S3026["S3026 Multi-level outer-branch-free recursive additive hub-absorption tree and multiplicity escalation"]:::proved
-  S3027["S3027 Recursive telescoping coset hub-elimination tree with outer-coset inheritance of phantom and block regularity"]:::proved
-  S3028["S3028 Upgraded free-cone coordinate subcube and parity subcube cascades with degree-3(s-1) and incremental block reset"]:::proved
-  S3029["S3029 Fixed-k (k = 3, 5, 7) super-quadratic Dicke rank reductions via recursive Ov3/Ov4 hub-absorption trees"]:::proved
-  S3040["S3040 Downward k-subcube point-indicator degree law, Lucas free-cone subcube degree, and lower-shell Reed-Muller puncture bound"]:::proved
-  S3041["S3041 Universal odd-k directional star reconstruction, origin-free k = 7 lower-shell pinning, and unconditional free-cone puncture bounds"]:::proved
-  S3042["S3042 Upward zero-support free-cone subcube singleton pinning, automatic superset-cone disjointness, and degree-2 free-cone pruning"]:::proved
-  S3043["S3043 Global Lambda_0, Lambda_1, and Lambda_2 double-counting of external free-cone punctures across origin-containing cells"]:::proved
-  S3044["S3044 Hull compression of ambient free cones into hull swap classes and global elimination of the free-cone branch across H_deep"]:::proved
+  S3023["S3023 Upgraded subflat 2-adic full-support absorption through multiplicity 8 via degree 3(s-1) and relative-fibre characters"]:::deprecated
+  S3024["S3024 Incremental block decoupling along nested core-regular hub chains with non-accumulating degree and exchange depth"]:::stated
+  S3025["S3025 Heavy pair hub (A12 to Ov5) and heavy triple hub (A123 to Ov6) absorption eliminating 3-cells and 4-cells"]:::stated
+  S3026["S3026 Multi-level outer-branch-free recursive additive hub-absorption tree and multiplicity escalation"]:::refuted
+  S3027["S3027 Recursive telescoping coset hub-elimination tree with outer-coset inheritance of phantom and block regularity"]:::deprecated
+  S3028["S3028 Upgraded free-cone coordinate subcube and parity subcube cascades with degree-3(s-1) and incremental block reset"]:::refuted
+  S3029["S3029 Fixed-k (k = 3, 5, 7) super-quadratic Dicke rank reductions via recursive Ov3/Ov4 hub-absorption trees"]:::refuted
+  S3040["S3040 Downward k-subcube point-indicator degree law, Lucas free-cone subcube degree, and lower-shell Reed-Muller puncture bound"]:::deprecated
+  S3041["S3041 Universal odd-k directional star reconstruction, origin-free k = 7 lower-shell pinning, and unconditional free-cone puncture bounds"]:::refereed
+  S3042["S3042 Upward zero-support free-cone subcube singleton pinning, automatic superset-cone disjointness, and degree-2 free-cone pruning"]:::refereed
+  S3043["S3043 Global Lambda_0, Lambda_1, and Lambda_2 double-counting of external free-cone punctures across origin-containing cells"]:::refereed
+  S3044["S3044 Hull compression of ambient free cones into hull swap classes and global elimination of the free-cone branch across H_deep"]:::refuted
   S3045["S3045 Exact computational verification of odd-k directional star reconstruction, k = 7 lower-shell pinning, Lucas degree law, and free-cone hull swap compression"]:::proved
-  S3060["S3060 Universal 3-Cell Coefficient Locking and Defect-1 Single-Sign Confinement"]:::proved
-  S3061["S3061 Sibling 3-Cell Shallow-Difference Law and Cross-Shell Coefficient Locking"]:::proved
-  S3062["S3062 Cross-Shell Spanning-Forest Collapse via Exchange 3-Cell Discrepancy Vanishing"]:::proved
-  S3063["S3063 Elimination of High-Dimension Isotropic 3-Cells and the Phantom-vs-4-Cell Dichotomy"]:::proved
-  S3064["S3064 Symplectic Tree-Code Merging and Isotropic Lagrangian Subflat Decomposition"]:::proved
-  S3065["S3065 High-Dimension Leader-Pair Cross-Shell Collapse vs 4-Overlap Cascade Theorem"]:::proved
-  S3066["S3066 Master Symplectic Isotropy, 3-Cell Coefficient Locking, and Cross-Shell Slicing Theorem"]:::proved
-  S3080["S3080 Unified Shifted-Cutoff Shell-Stratified Layer Slicing and Binary Carry-Degree Threshold Law"]:::proved
-  S3081["S3081 Universal Four-Branch 3-Cell Phase and Coefficient Locking Law"]:::proved
-  S3082["S3082 Cross-Branch Remainder Locking and Single-Atom Confinement for Gap-One 3-Cells"]:::proved
-  S3083["S3083 Universal Mixed-Layer Extinction for All Pure 3-Cells of Minimum Depth at Least 3"]:::proved
-  S3084["S3084 Branch-Star Third-Piece Mutual Coefficient Collapse"]:::proved
+  S3060["S3060 Universal 3-Cell Coefficient Locking and Defect-1 Single-Sign Confinement"]:::deprecated
+  S3061["S3061 Sibling 3-Cell Shallow-Difference Law and Cross-Shell Coefficient Locking"]:::deprecated
+  S3062["S3062 Cross-Shell Spanning-Forest Collapse via Exchange 3-Cell Discrepancy Vanishing"]:::deprecated
+  S3063["S3063 Elimination of High-Dimension Isotropic 3-Cells and the Phantom-vs-4-Cell Dichotomy"]:::refuted
+  S3064["S3064 Symplectic Tree-Code Merging and Isotropic Lagrangian Subflat Decomposition"]:::refuted
+  S3065["S3065 High-Dimension Leader-Pair Cross-Shell Collapse vs 4-Overlap Cascade Theorem"]:::refuted
+  S3066["S3066 Master Symplectic Isotropy, 3-Cell Coefficient Locking, and Cross-Shell Slicing Theorem"]:::stated
+  S3080["S3080 Unified Shifted-Cutoff Shell-Stratified Layer Slicing and Binary Carry-Degree Threshold Law"]:::refuted
+  S3081["S3081 Universal Four-Branch 3-Cell Phase and Coefficient Locking Law"]:::refuted
+  S3082["S3082 Cross-Branch Remainder Locking and Single-Atom Confinement for Gap-One 3-Cells"]:::refuted
+  S3083["S3083 Universal Mixed-Layer Extinction for All Pure 3-Cells of Minimum Depth at Least 3"]:::refuted
+  S3084["S3084 Branch-Star Third-Piece Mutual Coefficient Collapse"]:::refuted
   S3085["S3085 Exact Unit-Pivot 3-Cell Shift Identity and Downward 2-3 Forest Component Collapse"]:::proved
   S3086["S3086 Horizontal Leader-Component Fusion and General Triangular 2-3 Hypergraph Elimination"]:::proved
-  S3087["S3087 Universal Rank-One Zero-Crosstalk Elimination of Residual High-Hull 3-Cells"]:::proved
-  S3088["S3088 Exact Four-Atom Partition of the Shifted-Cutoff Defect Locus on Leader Pairs"]:::proved
-  S3089["S3089 Exact Pruning of Type 2+2, Type 2+1+1, and Equi-Shell 4-Cells in the Shifted-Cutoff Defect Locus"]:::proved
-  S3090["S3090 Master Pruned Shifted-Cutoff 2-3 Forest Layer-Slicing Theorem"]:::proved
-  S3091["S3091 Pruned Shell-Stratified Quintic Dicke Reduction at k = 5"]:::proved
-  S3092["S3092 Pruned Shell-Stratified Cubic Dicke Reduction at k = 3"]:::proved
-  S3093["S3093 Pruned Shifted-Cutoff Septic Dicke Reduction at k = 7 via Cutoff e_cut = 2"]:::proved
-  S3100["S3100 Unconditional polylogarithmic threshold audit for S2346, S2802, and S2805"]:::proved
-  S3101["S3101 Unconditional fixed-k = 7 layer slicing inequality and 4-overlap density forcing"]:::proved
-  S3102["S3102 Shifted-cutoff and shell-stratified zero-crosstalk 3-cell elimination at k = 7"]:::proved
-  S3103["S3103 Fixed-k = 7 stratified 4-overlap subcompleteness conjecture"]:::open
-  S3104["S3104 S3103 (fixed-k = 7 stratified 4-overlap subcompleteness) implies S0622 and the goal S0023"]:::proved
-  S3105["S3105 General-mu0 pair-eliminated and zero-crosstalk layer slicing for all 3 ≤ mu0 ≤ 8 and fixed k › 2 mu0"]:::proved
-  S3106["S3106 Leader-pair absorption at k = 7 boosts conditional Dicke stabilizer rank to n^(7/2)"]:::proved
-  S3120["S3120 Sunflower-to-Lambda1(F2^p) affine isomorphism theorem and odd-hyperplane W-state pullback on Dicke cells"]:::proved
-  S3121["S3121 Non-zero syndrome column-rank codimension law and tripartite outside-layer coverage bounds on sunflower subflats"]:::proved
-  S3122["S3122 Codimension-2 outside-subflat maximal-monomial restriction, sunflower Kraft inequality, and sunflower dimension ceiling"]:::proved
-  S3123["S3123 Two-pair remainder-free translation reflection slicing and matching-depth layer-drop dichotomy on deep cells"]:::proved
+  S3087["S3087 Universal Rank-One Zero-Crosstalk Elimination of Residual High-Hull 3-Cells"]:::deprecated
+  S3088["S3088 Exact Four-Atom Partition of the Shifted-Cutoff Defect Locus on Leader Pairs"]:::refuted
+  S3089["S3089 Exact Pruning of Type 2+2, Type 2+1+1, and Equi-Shell 4-Cells in the Shifted-Cutoff Defect Locus"]:::refuted
+  S3090["S3090 Master Pruned Shifted-Cutoff 2-3 Forest Layer-Slicing Theorem"]:::refuted
+  S3091["S3091 Pruned Shell-Stratified Quintic Dicke Reduction at k = 5"]:::refuted
+  S3092["S3092 Pruned Shell-Stratified Cubic Dicke Reduction at k = 3"]:::refuted
+  S3093["S3093 Pruned Shifted-Cutoff Septic Dicke Reduction at k = 7 via Cutoff e_cut = 2"]:::refuted
+  S3100["S3100 Unconditional polylogarithmic threshold audit for S2346, S2802, and S2805"]:::deprecated
+  S3101["S3101 Unconditional fixed-k = 7 layer slicing inequality and 4-overlap density forcing"]:::deprecated
+  S3102["S3102 Shifted-cutoff and shell-stratified zero-crosstalk 3-cell elimination at k = 7"]:::deprecated
+  S3103["S3103 Fixed-k = 7 stratified 4-overlap subcompleteness conjecture"]:::deprecated
+  S3104["S3104 S3103 (fixed-k = 7 stratified 4-overlap subcompleteness) implies S0622 and the goal S0023"]:::deprecated
+  S3105["S3105 General-mu0 pair-eliminated and zero-crosstalk layer slicing for all 3 ≤ mu0 ≤ 8 and fixed k › 2 mu0"]:::deprecated
+  S3106["S3106 Leader-pair absorption at k = 7 boosts conditional Dicke stabilizer rank to n^(7/2)"]:::deprecated
+  S3120["S3120 Sunflower-to-Lambda1(F2^p) affine isomorphism theorem and odd-hyperplane W-state pullback on Dicke cells"]:::deprecated
+  S3121["S3121 Non-zero syndrome column-rank codimension law and tripartite outside-layer coverage bounds on sunflower subflats"]:::deprecated
+  S3122["S3122 Codimension-2 outside-subflat maximal-monomial restriction, sunflower Kraft inequality, and sunflower dimension ceiling"]:::deprecated
+  S3123["S3123 Two-pair remainder-free translation reflection slicing and matching-depth layer-drop dichotomy on deep cells"]:::deprecated
   S3124["S3124 Direct tower-free cell cardinality and layer-drop capacity bounds via Erdos-Rado sunflower collapse"]:::proved
-  S3125["S3125 Master fixed-k sunflower and disjoint-pair cell collapse synthesis with zero-crosstalk 3-cell pruning at k = 3, 5, 7"]:::proved
+  S3125["S3125 Master fixed-k sunflower and disjoint-pair cell collapse synthesis with zero-crosstalk 3-cell pruning at k = 3, 5, 7"]:::refuted
   S3126["S3126 Capped verification of the sunflower-to-Lambda1 isomorphism, non-zero syndrome column-rank law, and tripartite coverage bounds"]:::proved
-  S3140["S3140 Hull (k-1)-subset swap-class uniqueness law, variable-support Steiner degree-drop bound, and ambient free-cone structure"]:::proved
-  S3141["S3141 Hull RREF information-set joint incidence law and sharpened free-cone-free layer bound for all k"]:::proved
+  S3140["S3140 Hull (k-1)-subset swap-class uniqueness law, variable-support Steiner degree-drop bound, and ambient free-cone structure"]:::refuted
+  S3141["S3141 Hull RREF information-set joint incidence law and sharpened free-cone-free layer bound for all k"]:::refuted
   S3142["S3142 Distance-4 hull quotient code partial Steiner r-system packing, cross-layer support exclusion, and quadratic k = 3 hull bounds"]:::proved
-  S3143["S3143 Hull zero-support even-swap subflat chain, multi-way hull meet monotonicity, and relative-phase degree-3(m-1) swap-multiplicity pruning"]:::proved
-  S3144["S3144 Active-cell hull degree-drop bound |A_T cap Lambda_k| ≤ O(log n) D_{k-1}(d^(k)(A_T)) and free-cone-free cell capacity at fixed k in {3, 5, 7}"]:::proved
-  S3145["S3145 Sharpened hull-compressed Ov_3(H_deep) slicing at k in {3, 5, 7} and universal two-family reduction of S2708 at k = 3"]:::proved
+  S3143["S3143 Hull zero-support even-swap subflat chain, multi-way hull meet monotonicity, and relative-phase degree-3(m-1) swap-multiplicity pruning"]:::refuted
+  S3144["S3144 Active-cell hull degree-drop bound |A_T cap Lambda_k| ≤ O(log n) D_{k-1}(d^(k)(A_T)) and free-cone-free cell capacity at fixed k in {3, 5, 7}"]:::refuted
+  S3145["S3145 Sharpened hull-compressed Ov_3(H_deep) slicing at k in {3, 5, 7} and universal two-family reduction of S2708 at k = 3"]:::refuted
   S3146["S3146 Capped computational verification of hull (k-1)-subset swap-class uniqueness, RREF joint incidence bounds, and distance-4 quotient code packing at k = 2, 3, 5, 7"]:::proved
-  S3160["S3160 Hereditary phantom cluster deletion, effective multiplicity drop, and phantom syzygy reduction on intersection flats"]:::proved
-  S3161["S3161 Classification of phantom-reduced cells at effective rank 0, 1, 2 and step-at-least-2 jump law between phantom clusters"]:::proved
-  S3162["S3162 Two-circle geometry and exact classification of 3-term phantom clusters on affine flats"]:::proved
+  S3160["S3160 Hereditary phantom cluster deletion, effective multiplicity drop, and phantom syzygy reduction on intersection flats"]:::refuted
+  S3161["S3161 Classification of phantom-reduced cells at effective rank 0, 1, 2 and step-at-least-2 jump law between phantom clusters"]:::refuted
+  S3162["S3162 Two-circle geometry and exact classification of 3-term phantom clusters on affine flats"]:::refuted
   S3163["S3163 Rank-controlled active-cell Reed-Muller and Sinha-Lovitz support inequality and subflat phase-rank monotonicity"]:::proved
-  S3164["S3164 Unit-modulus indicator immunity to phantom subflats and phantom-immune downward induction"]:::proved
+  S3164["S3164 Unit-modulus indicator immunity to phantom subflats and phantom-immune downward induction"]:::deprecated
   S3165["S3165 Layer-cell hull codimension-2 puncture law and telescoping coset elimination of phantom subflats"]:::proved
-  S3166["S3166 Phantom-collapsed and rank-truncated 2-adic layer slicing beyond combinatorial multiplicity mu0"]:::proved
-  S3167["S3167 Fixed-k (k in {3,5,7}) super-quadratic Dicke stabilizer rank bounds via phantom-reduced discrepancy slicing"]:::proved
-  S3180["S3180 Codimension-c subflat column-class partition, symmetry-dimension identity, and free-cone versus swap-class dichotomy"]:::proved
-  S3181["S3181 Sharpened full-support sector dichotomy on Q_T with degree-3(r-1) vanishing and shifted-subcube (k-1)-Dicke reduction"]:::proved
-  S3182["S3182 Exact three-regime cone, shifted-cone, and weight-at-least-2 rest overlap decomposition on subcubes"]:::proved
-  S3183["S3183 Proper-subflat cell invariance and singleton-pinning swap-dimension pruning on coordinate subcubes"]:::proved
-  S3184["S3184 Multi-epoch phantom-resetting free-cone subcube cascade and adaptive ratio stepping law"]:::proved
-  S3185["S3185 Odd-k subcube even-swap contraction on full-support plus swap-containing pieces"]:::proved
-  S3186["S3186 Inductive self-reduction and bidirectional subcube-swap cascade"]:::proved
-  S3187["S3187 Master fixed-k super-quadratic Dicke reduction via free-cone and three-regime slicing"]:::proved
-  S3188["S3188 Computational verification of subcube self-reduction and three-regime split"]:::proved
-  S3200["S3200 k-Independent Point-Indicator Grassmannian Slicing Obstruction on Singleton-Pinned Subflats"]:::proved
-  S3201["S3201 Layer-Cell Hull Grassmannian Slicing and Codimension-2 Dual-Cone Separating Hyperplanes"]:::proved
-  S3202["S3202 Universal Degree-3 and Degree-2 Non-Vanishing Collapse on Hull Subflats of Deep 3-Cells"]:::proved
-  S3203["S3203 Universal Degree-6 Non-Vanishing Collapse on Hull Subflats of Deep 4-Cells and Ov5 Kraft Forcing"]:::proved
-  S3204["S3204 Codimension-1 Hyperplane Peeling into Deeper Overlaps and Sharpened Downward Overlap Cascade"]:::proved
-  S3205["S3205 Master Point-Anchored Grassmannian Slicing and Ov3/Ov4 Elimination Table for Fixed k in {3, 5, 7}"]:::proved
-  S3206["S3206 Exact Symbolic and Exhaustive Verification of Point-Anchored Grassmannian Slicing and Deep 3/4-Cell Degree Collapse"]:::proved
+  S3166["S3166 Phantom-collapsed and rank-truncated 2-adic layer slicing beyond combinatorial multiplicity mu0"]:::refuted
+  S3167["S3167 Fixed-k (k in {3,5,7}) super-quadratic Dicke stabilizer rank bounds via phantom-reduced discrepancy slicing"]:::refuted
+  S3180["S3180 Codimension-c subflat column-class partition, symmetry-dimension identity, and free-cone versus swap-class dichotomy"]:::refereed
+  S3181["S3181 Sharpened full-support sector dichotomy on Q_T with degree-3(r-1) vanishing and shifted-subcube (k-1)-Dicke reduction"]:::deprecated
+  S3182["S3182 Exact three-regime cone, shifted-cone, and weight-at-least-2 rest overlap decomposition on subcubes"]:::refuted
+  S3183["S3183 Proper-subflat cell invariance and singleton-pinning swap-dimension pruning on coordinate subcubes"]:::refuted
+  S3184["S3184 Multi-epoch phantom-resetting free-cone subcube cascade and adaptive ratio stepping law"]:::deprecated
+  S3185["S3185 Odd-k subcube even-swap contraction on full-support plus swap-containing pieces"]:::refuted
+  S3186["S3186 Inductive self-reduction and bidirectional subcube-swap cascade"]:::refuted
+  S3187["S3187 Master fixed-k super-quadratic Dicke reduction via free-cone and three-regime slicing"]:::deprecated
+  S3188["S3188 Computational verification of subcube self-reduction and three-regime split"]:::refuted
+  S3200["S3200 k-Independent Point-Indicator Grassmannian Slicing Obstruction on Singleton-Pinned Subflats"]:::refuted
+  S3201["S3201 Layer-Cell Hull Grassmannian Slicing and Codimension-2 Dual-Cone Separating Hyperplanes"]:::refuted
+  S3202["S3202 Universal Degree-3 and Degree-2 Non-Vanishing Collapse on Hull Subflats of Deep 3-Cells"]:::refuted
+  S3203["S3203 Universal Degree-6 Non-Vanishing Collapse on Hull Subflats of Deep 4-Cells and Ov5 Kraft Forcing"]:::refuted
+  S3204["S3204 Codimension-1 Hyperplane Peeling into Deeper Overlaps and Sharpened Downward Overlap Cascade"]:::refuted
+  S3205["S3205 Master Point-Anchored Grassmannian Slicing and Ov3/Ov4 Elimination Table for Fixed k in {3, 5, 7}"]:::refuted
+  S3206["S3206 Exact Symbolic and Exhaustive Verification of Point-Anchored Grassmannian Slicing and Deep 3/4-Cell Degree Collapse"]:::refuted
   S3220["S3220 Unconditional polylogarithmic carry-cutoff scaling D_k(T_*) = O_k((log n)^k) in component-collapsed deep-pair elimination"]:::refereed
   S3221["S3221 Direct reduction of S0622 and S0023 to S2149 at mu0 = 2 via component-collapsed deep-pair elimination"]:::refereed
   S3222["S3222 Master 3-cell extinction and hull-compressed layer-slicing synthesis on Ov_3(H_deep) at fixed k ≥ 3"]:::proved
   S3223["S3223 Unified multi-pronged outside-layer subflat obstruction theorem across free-cone, swap-coset, and hull-pivot branches"]:::proved
-  S3224["S3224 Referee synthesis of single-flat log law S2107 and punctured-cell S2108/S1908 at mu0 = 7, 8 and unconditional V^acell slicing"]:::proved
-  S3225["S3225 Four equivalent structural routes to S0351, S0045, and S0622 implies S0023 via Wave 2 flagships"]:::proved
-  S3240["S3240 Zero-support singleton pinning and point-indicator Kronecker delta degree collapse on unpunctured subflats"]:::proved
+  S3224["S3224 Referee synthesis of single-flat log law S2107 and punctured-cell S2108/S1908 at mu0 = 7, 8 and unconditional V^acell slicing"]:::refuted
+  S3225["S3225 Four equivalent structural routes to S0351, S0045, and S0622 implies S0023 via Wave 2 flagships"]:::stated
+  S3240["S3240 Zero-support singleton pinning and point-indicator Kronecker delta degree collapse on unpunctured subflats"]:::refereed
   S3241["S3241 Numerical verification of zero-support singleton pinning and point-indicator delta degree collapse on n = 7..10"]:::proved
-  S3242["S3242 Partial Steiner triple system property of reduced weight-3 layer hulls and linear-smax layer bound"]:::proved
+  S3242["S3242 Partial Steiner triple system property of reduced weight-3 layer hulls and linear-smax layer bound"]:::refereed
   S3243["S3243 Numerical verification of distance-4 even hull quotient code and partial Steiner triple system bound on n = 7..10"]:::proved
-  S3244["S3244 Sunflower odd-weight isomorphism to Lambda_1(F_2^p) and codimension-2 hull puncture law"]:::proved
+  S3244["S3244 Sunflower odd-weight isomorphism to Lambda_1(F_2^p) and codimension-2 hull puncture law"]:::refereed
   S3245["S3245 Numerical verification of sunflower-to-Lambda_1 isomorphism and codimension-2 hull puncture law"]:::proved
-  S3246["S3246 Universal 4-formula 3-cell coefficient locking modulo varpi^-(e_3-2) and zero-sum phantom cluster deletion"]:::proved
-  S3247["S3247 Exhaustive mod-varpi^5 verification of 4-formula 3-cell coefficient locking and phantom cluster deletion"]:::proved
+  S3246["S3246 Universal 4-formula 3-cell coefficient locking modulo varpi^-(e_3-2) and zero-sum phantom cluster deletion"]:::refuted
+  S3247["S3247 Exhaustive mod-varpi^5 verification of 4-formula 3-cell coefficient locking and phantom cluster deletion"]:::stated
   S3260["S3260 Universal Ambient Relative-Phase Subflat and Reduced-Equation Set Identity for General m-Cells"]:::proved
   S3261["S3261 Per-Piece Depth-Adaptive 2-Adic Flat Closure Lemma for Multi-Depth Webs"]:::refuted
-  S3262["S3262 Ambient Subflat Zero-Crosstalk Elimination of High 4-Cells"]:::tainted
-  S3263["S3263 Inductive Telescoping Ambient Subflat Web Pruning from m=3 to mu_0≤8"]:::tainted
-  S3264["S3264 Reduced-Equation Ambient Subflats and Universal Codimension-2 4-Cell Elimination"]:::tainted
-  S3265["S3265 3-Term Phase-Atom Collapse and Codimension-1 Elimination for Type (2+1+1) and Type (2+2) 4-Cells"]:::tainted
-  S3266["S3266 Single-Flat Covering of Surviving Ambient-Low 3-Cells and 4-Cells"]:::tainted
-  S3267["S3267 Low-Triple 4-Cell Absorption and Triple-Hub Full-Support Promotion on Ov_4"]:::tainted
-  S3268["S3268 High-Triple Hub Kraft Subcriticality and Ov_5 Density Forcing"]:::tainted
-  S3269["S3269 Core-Regular Triple-Hub Additive Absorption Eliminating Jump 4-Cells"]:::tainted
+  S3262["S3262 Ambient Subflat Zero-Crosstalk Elimination of High 4-Cells"]:::deprecated
+  S3263["S3263 Inductive Telescoping Ambient Subflat Web Pruning from m=3 to mu_0≤8"]:::deprecated
+  S3264["S3264 Reduced-Equation Ambient Subflats and Universal Codimension-2 4-Cell Elimination"]:::deprecated
+  S3265["S3265 3-Term Phase-Atom Collapse and Codimension-1 Elimination for Type (2+1+1) and Type (2+2) 4-Cells"]:::stated
+  S3266["S3266 Single-Flat Covering of Surviving Ambient-Low 3-Cells and 4-Cells"]:::deprecated
+  S3267["S3267 Low-Triple 4-Cell Absorption and Triple-Hub Full-Support Promotion on Ov_4"]:::stated
+  S3268["S3268 High-Triple Hub Kraft Subcriticality and Ov_5 Density Forcing"]:::proved
+  S3269["S3269 Core-Regular Triple-Hub Additive Absorption Eliminating Jump 4-Cells"]:::stated
   S3270["S3270 Ambient Parity-Subflat Reed-Muller Degree Bound and Kraft Forcing on Hub Subflats"]:::refuted
-  S3271["S3271 Unconditional Fixed k=7 Ambient-Pruned Ov_4 Slicing and Ov_5 Forcing"]:::tainted
+  S3271["S3271 Unconditional Fixed k=7 Ambient-Pruned Ov_4 Slicing and Ov_5 Forcing"]:::deprecated
   S3272["S3272 Shell-Stratified and Shifted-Cutoff Ambient 4-Cell Elimination at k=7"]:::refuted
-  S3273["S3273 Fixed k=7 Ambient-Pruned Jump-Ov_4 and Ov_5 Subcompleteness Conjecture"]:::tainted
-  S3274["S3274 Ambient-Pruned k=7 Subcompleteness Implies S3103, S0622, and Goal S0023"]:::tainted
-  S3275["S3275 Fixed k=9 Ambient 3-Cell and 4-Cell Cascade and Cubic Ov_5 Reduction"]:::tainted
-  S3276["S3276 General mu_0-Level Ambient Zero-Dilution Slicing for All Odd k › 2 mu_0"]:::tainted
-  S3277["S3277 Fixed k=5 Ambient 3-Cell and 4-Cell Pruning and Leader-Pair Ov_5 Reduction"]:::tainted
-  S3278["S3278 Leader-Pair and Leader-Triple Collapse at k=7 Boosting Rank to n^(7/2) Off Ov_5"]:::tainted
-  S3279["S3279 Computational Audit of Ambient Subflat 4-Cell Zero-Crosstalk and k=7, 9 Thresholds"]:::tainted
-  S3280["S3280 Ambient-Subflat Zero-Crosstalk 4-Cell Elimination Closing the Low-Hull / High-Flat Gap on Ov4 \ Ov5"]:::stated
-  S3281["S3281 Subflat Low-Dimension Promotion and Classification of Ambient-Low 4-Cells on High Pairs and High Triples"]:::stated
-  S3282["S3282 Pair-Hub (A12 -› Ov5) and Triple-Hub (A123 -› Ov6) Absorption of 4-Cells at k = 7"]:::stated
-  S3283["S3283 Two-Level Pair-to-Triple Stepping-Stone Cascade (A12 -› A123 -› Fr -› Ov5 / Ov6)"]:::stated
+  S3273["S3273 Fixed k=7 Ambient-Pruned Jump-Ov_4 and Ov_5 Subcompleteness Conjecture"]:::deprecated
+  S3274["S3274 Ambient-Pruned k=7 Subcompleteness Implies S3103, S0622, and Goal S0023"]:::deprecated
+  S3275["S3275 Fixed k=9 Ambient 3-Cell and 4-Cell Cascade and Cubic Ov_5 Reduction"]:::stated
+  S3276["S3276 General mu_0-Level Ambient Zero-Dilution Slicing for All Odd k › 2 mu_0"]:::stated
+  S3277["S3277 Fixed k=5 Ambient 3-Cell and 4-Cell Pruning and Leader-Pair Ov_5 Reduction"]:::stated
+  S3278["S3278 Leader-Pair and Leader-Triple Collapse at k=7 Boosting Rank to n^(7/2) Off Ov_5"]:::stated
+  S3279["S3279 Computational Audit of Ambient Subflat 4-Cell Zero-Crosstalk and k=7, 9 Thresholds"]:::deprecated
+  S3280["S3280 Ambient-Subflat Zero-Crosstalk 4-Cell Elimination Closing the Low-Hull / High-Flat Gap on Ov4 \ Ov5"]:::deprecated
+  S3281["S3281 Subflat Low-Dimension Promotion and Classification of Ambient-Low 4-Cells on High Pairs and High Triples"]:::deprecated
+  S3282["S3282 Pair-Hub (A12 -› Ov5) and Triple-Hub (A123 -› Ov6) Absorption of 4-Cells at k = 7"]:::deprecated
+  S3283["S3283 Two-Level Pair-to-Triple Stepping-Stone Cascade (A12 -› A123 -› Fr -› Ov5 / Ov6)"]:::deprecated
   S3284["S3284 Unified Pruned Stratified 4-Overlap Reduction at k = 7 Combining e_cut in {0, 2} 2-3 Forest Collapse and Domino Pruning"]:::refuted
   S3285["S3285 Pruned Non-Hub Reduction of S3103 Settling S0622 and S0023 at chi(D^n_7) = Omega(n^(7/3) / log n)"]:::refuted
   S3286["S3286 Unified Leader-Pair and Hub-Absorption Boost to chi(D^n_7) = Omega(n^(7/2) / (log n)^(3/2))"]:::refuted
-  S3300["S3300 Origin-Avoiding Parallel-Coset Free-Cone Drop-Out Law and Simultaneous Regime I + II Subcube Elimination (Round 31 Argon, Agent 48)"]:::stated
-  S3301["S3301 Shifted-Cone Hull Swap Compression and Subcube Hull Steiner Degree-Drop Bound (Round 31 Argon, Agent 48)"]:::stated
+  S3300["S3300 Origin-Avoiding Parallel-Coset Free-Cone Drop-Out Law and Simultaneous Regime I + II Subcube Elimination (Round 31 Argon, Agent 48)"]:::deprecated
+  S3301["S3301 Shifted-Cone Hull Swap Compression and Subcube Hull Steiner Degree-Drop Bound (Round 31 Argon, Agent 48)"]:::deprecated
   S3302["S3302 Fixed-k=7 Pruned 4-Cell Stratification: Shifted Cutoff e_cut=2, Zero-Crosstalk High-Hull 4-Cells, Domino Collapse, and Low-Triple Absorption (Round 31 Argon, Agent 48)"]:::refuted
-  S3303["S3303 Fixed-k=7 Active 4-Cell Hull Steiner Degree-Drop and Heavy Hub Ov_5/Ov_6 Absorption (Round 31 Argon, Agent 48)"]:::tainted
+  S3303["S3303 Fixed-k=7 Active 4-Cell Hull Steiner Degree-Drop and Heavy Hub Ov_5/Ov_6 Absorption (Round 31 Argon, Agent 48)"]:::stated
   S3304["S3304 Sharpened Pruned Reduction of S3103 and R≤2 Subcube Cascade Synthesis for k=7 (Round 31 Argon, Agent 48)"]:::refuted
-  S3305["S3305 Master Wave 4 Synthesis for k=5 (S0045) and k=3 (S0351): Simultaneous Regime I + II Elimination and Hull/Grassmannian Regime-III Reduction (Round 31 Argon, Agent 48)"]:::stated
-  S3306["S3306 Unified Fixed-k Super-Quadratic Dicke Reduction Landscape across k in {3, 5, 7} (Round 31 Argon, Agent 48)"]:::tainted
-  S3307["S3307 Computational Verification of Origin-Avoiding Free-Cone Drop-Out, Shifted-Cone Hull Swap Compression, and k=7 Pruned 4-Cell Synthesis (Round 31 Argon, Agent 48)"]:::tainted
+  S3305["S3305 Master Wave 4 Synthesis for k=5 (S0045) and k=3 (S0351): Simultaneous Regime I + II Elimination and Hull/Grassmannian Regime-III Reduction (Round 31 Argon, Agent 48)"]:::deprecated
+  S3306["S3306 Unified Fixed-k Super-Quadratic Dicke Reduction Landscape across k in {3, 5, 7} (Round 31 Argon, Agent 48)"]:::deprecated
+  S3307["S3307 Computational Verification of Origin-Avoiding Free-Cone Drop-Out, Shifted-Cone Hull Swap Compression, and k=7 Pruned 4-Cell Synthesis (Round 31 Argon, Agent 48)"]:::deprecated
   S3320["S3320 Two-Stage Branch Phase and Coefficient Locking for Type 2+1+1 Deep 4-Cells"]:::refuted
-  S3321["S3321 Injective Linear-Parity Separation of Branches for Type 2+1+1 Deep 4-Cells"]:::tainted
-  S3322["S3322 Universal Mixed-Layer Extinction on Type 2+1+1 Deep 4-Cells with e4 at Least 3"]:::tainted
-  S3323["S3323 Mutual Exclusivity of Pure 3-Cells and Type 2+1+1 4-Cells and Fourth-Piece Star Collapse"]:::tainted
+  S3321["S3321 Injective Linear-Parity Separation of Branches for Type 2+1+1 Deep 4-Cells"]:::proved
+  S3322["S3322 Universal Mixed-Layer Extinction on Type 2+1+1 Deep 4-Cells with e4 at Least 3"]:::stated
+  S3323["S3323 Mutual Exclusivity of Pure 3-Cells and Type 2+1+1 4-Cells and Fourth-Piece Star Collapse"]:::stated
   S3324["S3324 Exact 4-Term Unit-Pivot Shift Identity for Type 2+1+1 Deep 4-Cells"]:::refuted
-  S3325["S3325 Universal Rank-1 Zero-Crosstalk Elimination of High-Hull Type 2+1+1 Deep 4-Cells"]:::tainted
-  S3326["S3326 Cross-Branch Remainder Locking at Valuation Gap Delta Equal to 1 for Type 2+1+1 4-Cells"]:::tainted
+  S3325["S3325 Universal Rank-1 Zero-Crosstalk Elimination of High-Hull Type 2+1+1 Deep 4-Cells"]:::stated
+  S3326["S3326 Cross-Branch Remainder Locking at Valuation Gap Delta Equal to 1 for Type 2+1+1 4-Cells"]:::deprecated
   S3327["S3327 Two-Component Effective Pair Reduction and Inter-Pair Locking for Type 2+2 and Type 4 Deep 4-Cells"]:::refuted
   S3328["S3328 Exact 4-Term Unit-Pivot Shift Identity and Congruence-Class Fusion for Type 2+2 and Type 4 4-Cells"]:::refuted
   S3329["S3329 Depth e_sh+2 Zero-Crosstalk Elimination of High-Hull Type 2+2 and Type 4 Deep 4-Cells"]:::refuted
   S3330["S3330 Unified Triangular 2-3-4 Congruence-Class Hypergraph Forest Collapse"]:::refuted
-  S3331["S3331 Telescoping Rank-1 Zero-Crosstalk High-Hull 3-Cell and 4-Cell Elimination at Depth e_sh+2"]:::tainted
-  S3332["S3332 General Tiered 2+2 to 2+1+1 Even-Cell Unit-Pivot Cascade"]:::tainted
-  S3333["S3333 Reed-Muller Degree-Zero Collapse on Deep 3-Cell and 4-Cell Branches"]:::tainted
+  S3331["S3331 Telescoping Rank-1 Zero-Crosstalk High-Hull 3-Cell and 4-Cell Elimination at Depth e_sh+2"]:::stated
+  S3332["S3332 General Tiered 2+2 to 2+1+1 Even-Cell Unit-Pivot Cascade"]:::stated
+  S3333["S3333 Reed-Muller Degree-Zero Collapse on Deep 3-Cell and 4-Cell Branches"]:::stated
   S3334["S3334 Ambient Subflat Codimension-3 Drop and Automatic Elimination of High-Intersection 4-Cells"]:::refuted
-  S3335["S3335 Master Pruned Shifted-Cutoff 2-3-4 Hypergraph Layer-Slicing Theorem"]:::tainted
-  S3336["S3336 Pruned 2-3-4 Hypergraph Quintic Dicke Reduction at k=5"]:::tainted
-  S3337["S3337 Pruned 2-3-4 Hypergraph Septic Dicke Reduction at k=7"]:::tainted
+  S3335["S3335 Master Pruned Shifted-Cutoff 2-3-4 Hypergraph Layer-Slicing Theorem"]:::stated
+  S3336["S3336 Pruned 2-3-4 Hypergraph Quintic Dicke Reduction at k=5"]:::stated
+  S3337["S3337 Pruned 2-3-4 Hypergraph Septic Dicke Reduction at k=7"]:::stated
   S3338["S3338 Pruned 2-3-4 Hypergraph Cubic Dicke Reduction at k=3"]:::refuted
-  S3339["S3339 Computational Verification of 2-3-4 Unit-Pivot Hypergraph Collapse and Rank-1 4-Cell Elimination"]:::tainted
-  S3340["S3340 Universal 4-Cell Quadric-Atom Exclusion on Type 2+1+1 Cells"]:::stated
+  S3339["S3339 Computational Verification of 2-3-4 Unit-Pivot Hypergraph Collapse and Rank-1 4-Cell Elimination"]:::stated
+  S3340["S3340 Universal 4-Cell Quadric-Atom Exclusion on Type 2+1+1 Cells"]:::deprecated
   S3341["S3341 Universal 4-Cell Quadric-Atom Exclusion on Type 2+2 Cells"]:::refuted
   S3342["S3342 General m-Cell Leader-Pair Quadric-Atom Exclusion and Sub-Quadric Slicing"]:::refuted
   S3343["S3343 Fixed-k Outside-Layer 5-Overlap Protrusion and 4-Cell Cover Bound"]:::refuted
   S3344["S3344 Equi-Valuation Type 4 4-Cell Pairing and Symplectic Obstruction"]:::refuted
-  S3345["S3345 Universal 4-Cell Coefficient Locking and Single-Sign Confinement"]:::tainted
-  S3346["S3346 Universal m-Cell Locked-Atom Leapfrog and 4-Cell Extinction Theorem"]:::tainted
-  S3347["S3347 Sibling 4-Cell Shallow Difference and Multi-Tier Root Locking"]:::tainted
+  S3345["S3345 Universal 4-Cell Coefficient Locking and Single-Sign Confinement"]:::stated
+  S3346["S3346 Universal m-Cell Locked-Atom Leapfrog and 4-Cell Extinction Theorem"]:::proved
+  S3347["S3347 Sibling 4-Cell Shallow Difference and Multi-Tier Root Locking"]:::refereed
   S3348["S3348 Cross-Shell 2-3-4 Spanning-Forest Exchange and 4-Cell Discrepancy Vanishing"]:::refuted
-  S3349["S3349 Pure Isotropic 4-Cell and 5-Cell Locking and Sibling Parity Obstruction"]:::tainted
-  S3350["S3350 Elimination of High-Dimension Isotropic 4-Cells and Phantom Dichotomy"]:::tainted
+  S3349["S3349 Pure Isotropic 4-Cell and 5-Cell Locking and Sibling Parity Obstruction"]:::refuted
+  S3350["S3350 Elimination of High-Dimension Isotropic 4-Cells and Phantom Dichotomy"]:::refuted
   S3351["S3351 Ambient Relative-Phase 4-Cell and 5-Cell Zero-Crosstalk Pruning"]:::refuted
-  S3352["S3352 Multi-Step Symplectic Rank Drop and Iterated Ov2 to Ov5 Cascade"]:::tainted
-  S3353["S3353 Master Symplectic Rank Trichotomy on 4-Way Intersections"]:::tainted
-  S3354["S3354 Symplectic Tree-Code Merging on 4-Cell and 5-Cell Clusters"]:::tainted
-  S3355["S3355 High-Dimension 3-Cell Cross-Shell Collapse vs 5-Overlap Cascade"]:::tainted
+  S3352["S3352 Multi-Step Symplectic Rank Drop and Iterated Ov2 to Ov5 Cascade"]:::refuted
+  S3353["S3353 Master Symplectic Rank Trichotomy on 4-Way Intersections"]:::refuted
+  S3354["S3354 Symplectic Tree-Code Merging on 4-Cell and 5-Cell Clusters"]:::stated
+  S3355["S3355 High-Dimension 3-Cell Cross-Shell Collapse vs 5-Overlap Cascade"]:::refuted
   S3356["S3356 Master Symplectic Isotropy and 2-3-4 Forest Slicing Theorem off Ov5"]:::refuted
   S3357["S3357 Fixed k=7 Pruned Ov4 Decomposition and Super-Quadratic Reduction"]:::refuted
   S3358["S3358 Fixed k=5 and k=3 Leader-Pair Triple Absorption with 2-3-4 Forest Collapse"]:::refuted
   S3359["S3359 Computational Verification of the 4-Cell and 5-Cell Symplectic Cascade"]:::refuted
   S3360["S3360 Global ambient sunflower-to-Wp exact stabilizer pullback theorem on F2^p and Odd(F2^p)"]:::proved
   S3361["S3361 Intrinsic ceil(p/2) stabilizer-rank lower bound and residual piece forcing on sunflower subflats"]:::proved
-  S3362["S3362 Universal sub-sunflower full-support law, affinely-independent linear intersection bound, and core free-cone dichotomy"]:::stated
-  S3363["S3363 General multi-cell syndrome-rank direct-product decomposition on sunflower subflats"]:::stated
-  S3364["S3364 Exact codimension-1 odd-hit hyperplane classification and generalized weight-3 shell coverage law on sunflower subflats"]:::stated
-  S3365["S3365 Universal Lambda_le_1 confinement of all sunflower subflats and codimension-at-most-2 outside-layer monomial restriction"]:::stated
+  S3362["S3362 Universal sub-sunflower full-support law, affinely-independent linear intersection bound, and core free-cone dichotomy"]:::refuted
+  S3363["S3363 General multi-cell syndrome-rank direct-product decomposition on sunflower subflats"]:::proved
+  S3364["S3364 Exact codimension-1 odd-hit hyperplane classification and generalized weight-3 shell coverage law on sunflower subflats"]:::proved
+  S3365["S3365 Universal Lambda_le_1 confinement of all sunflower subflats and codimension-at-most-2 outside-layer monomial restriction"]:::proved
   S3366["S3366 Unconditional single-flat pair-intersection sunflower bound and multi-cell sunflower downward induction with phantom reset"]:::stated
-  S3367["S3367 Multi-cell hub-to-overlap sunflower collapse on pair hubs A12 and triple hubs A123 without factor-M blowup"]:::stated
+  S3367["S3367 Multi-cell hub-to-overlap sunflower collapse on pair hubs A12 and triple hubs A123 without factor-M blowup"]:::deprecated
   S3368["S3368 Multi-cell same-cell disjoint-pair codimension-1 immunity and codimension-at-least-2 translation slicing"]:::proved
   S3369["S3369 Master multi-cell sunflower and Erdos-Rado collapse synthesis on Ov4 at k = 7, Ov3 at k = 5, and Ov5 at k = 9"]:::stated
   S3370["S3370 Capped verification of ambient sunflower-to-Wp pullback, general syndrome-rank decomposition, and multi-cell immunity"]:::stated
-  S3380["S3380 Universal in-layer anchor-difference nullvector law and quadratic degree bound for unit-modulus indicators on parity sub-hulls"]:::stated
-  S3381["S3381 Ultrametric top-pair quadratic bit locking and single-atom unit-modulus collapse on deep 2-cells and top-pair m-cells"]:::stated
-  S3382["S3382 Automatic full-hull parity coherence at gap at least 2 and universal degree-2 unit-modulus collapse on deep 3-cells"]:::stated
-  S3383["S3383 Anchor-difference nullvector classification and degree-2 and degree-4 unit-modulus collapse on deep 4-cells"]:::stated
+  S3380["S3380 Universal in-layer anchor-difference nullvector law and quadratic degree bound for unit-modulus indicators on parity sub-hulls"]:::deprecated
+  S3381["S3381 Ultrametric top-pair quadratic bit locking and single-atom unit-modulus collapse on deep 2-cells and top-pair m-cells"]:::proved
+  S3382["S3382 Automatic full-hull parity coherence at gap at least 2 and universal degree-2 unit-modulus collapse on deep 3-cells"]:::proved
+  S3383["S3383 Anchor-difference nullvector classification and degree-2 and degree-4 unit-modulus collapse on deep 4-cells"]:::proved
   S3384["S3384 Extended unit-modulus phantom-subflat immunity for 2-step and 3-step deep extensions and valuation-mismatch exclusion"]:::refuted
-  S3385["S3385 Phantom-immune k-independent point-indicator Grassmannian slicing on singleton-pinned hull and parity subflats"]:::tainted
-  S3386["S3386 Phantom-immune disjoint-puncture dyadic denominator and greedy binary gap forcing on parity sub-hulls"]:::tainted
-  S3387["S3387 Unified phantom-immune hull downward-induction cascade with double codimension drop and collapsed degree overhead"]:::tainted
-  S3388["S3388 Master fixed-k phantom-immune hull-pruned Ov3 and Ov4 slicing theorem at k in {3, 5, 7}"]:::tainted
-  S3389["S3389 Computational verification of anchor-difference nullvector law, gap-at-least-2 parity coherence, and unit-modulus degree collapse"]:::tainted
+  S3385["S3385 Phantom-immune k-independent point-indicator Grassmannian slicing on singleton-pinned hull and parity subflats"]:::stated
+  S3386["S3386 Phantom-immune disjoint-puncture dyadic denominator and greedy binary gap forcing on parity sub-hulls"]:::refuted
+  S3387["S3387 Unified phantom-immune hull downward-induction cascade with double codimension drop and collapsed degree overhead"]:::refuted
+  S3388["S3388 Master fixed-k phantom-immune hull-pruned Ov3 and Ov4 slicing theorem at k in {3, 5, 7}"]:::stated
+  S3389["S3389 Computational verification of anchor-difference nullvector law, gap-at-least-2 parity coherence, and unit-modulus degree collapse"]:::stated
   S3400["S3400 Complete 21-Orbit Corank-1 Nullspace Classification and Dickson Elimination at M = 7, rho_0 = 6"]:::stated
   S3401["S3401 Cramer-Williamson det = +-32 Collapse Theorem for Class II Corank-1 Fibres at M = 7"]:::stated
-  S3402["S3402 Mod-2 Odd-Support Parity and Quadratic XOR Law for Real Fibre Nullvectors"]:::proved
-  S3403["S3403 Universal Cross-Fibre (varpi^1 Bonus) and Intra-Fibre Difference (varpi^2 Bonus) Congruence Lemmas"]:::proved
+  S3402["S3402 Mod-2 Odd-Support Parity and Quadratic XOR Law for Real Fibre Nullvectors"]:::refereed
+  S3403["S3403 Universal Cross-Fibre (varpi^1 Bonus) and Intra-Fibre Difference (varpi^2 Bonus) Congruence Lemmas"]:::refereed
   S3404["S3404 Class II Corank-1 Closure Theorem at M = 7 via varpi^1 Bonus and L1 ≤ 14 Bound"]:::stated
   S3405["S3405 Class III Corank-1 Closure Theorem at M = 7 via Intra-Fibre varpi^2 Bonus and L1 in {6, 8}"]:::stated
   S3406["S3406 M = 8 Corank-1 (rho_0 = 7) Single-Direction Invariant Factor and Congruence Reduction"]:::stated
@@ -1152,11 +1152,11 @@ graph LR
   S3442["S3442 Unconditional 4 sqrt 2 universal exponent constant for full-support extent, Clifford norm, and QUP"]:::proved
   S3443["S3443 Unconditional constant 4 for state extent and Regime II QUP, and tree-attachment constants"]:::stated
   S3444["S3444 Sharpened master QUP and ninefold improved AND quadratic-exponential sparsity lower bound"]:::stated
-  S3460["S3460 Master Relative-Phase Degree Bound, Universal In-Layer Anchor Difference Formula, and Active-Cell Kraft Downward Induction"]:::stated
+  S3460["S3460 Master Relative-Phase Degree Bound, Universal In-Layer Anchor Difference Formula, and Active-Cell Kraft Downward Induction"]:::proved
   S3461["S3461 Master Modulo-varpi^3 Spanning-Tree Pair-Web Exchange, 3-Cell Dual-Atom Classification, and Unit-Pivot 2-3 Forest Collapse"]:::refuted
-  S3462["S3462 Master Ambient Relative-Phase Subflat Lattice, Inductive Zero-Crosstalk m-Cell Elimination, and Even-Cell Domino Cascade"]:::tainted
+  S3462["S3462 Master Ambient Relative-Phase Subflat Lattice, Inductive Zero-Crosstalk m-Cell Elimination, and Even-Cell Domino Cascade"]:::refuted
   S3463["S3463 Master Single-Flat Logarithmic Valuation Law Through M = 8 over Z_(2) and Z_(2)[i]"]:::stated
-  S3464["S3464 Master Unconditional Fixed-k Dicke Layer-Slicing Hierarchy and Break-Even Threshold k_crit(mu_0) = 2 mu_0 + 1"]:::tainted
+  S3464["S3464 Master Unconditional Fixed-k Dicke Layer-Slicing Hierarchy and Break-Even Threshold k_crit(mu_0) = 2 mu_0 + 1"]:::deprecated
   S3480["S3480 Canonical three-part flat decomposition, G_sym coset enumerator, and Krawtchouk spectral rigidity synthesis"]:::refuted
   S3481["S3481 Layer-hull compression, parity confinement, and distance-4 even hull quotient code synthesis"]:::refuted
   S3482["S3482 Hull swap-class uniqueness, partial Steiner packing, and RREF joint incidence synthesis"]:::refuted
@@ -1185,46 +1185,46 @@ graph LR
   S3519["S3519 Exact crossover analysis of the Walsh-domain full-support Dicke pipeline"]:::stated
   S3520["S3520 Minimal-depth unit-pivot obstruction and zero-discrepancy mode prohibition for 0/1 targets"]:::proved
   S3521["S3521 Global phantom cluster absence in rank-attaining spans and local phantom pair collapse on deep m-cells"]:::refuted
-  S3522["S3522 Two-circle valuation-step dichotomy for 3-term local phantom clusters in deep towers"]:::tainted
+  S3522["S3522 Two-circle valuation-step dichotomy for 3-term local phantom clusters in deep towers"]:::proved
   S3523["S3523 Complete classification and unit-pivot pruning of deep 4-cell boundary obstructions for 0/1 targets"]:::refuted
-  S3524["S3524 Recursive phantom-pair collapse and No-Gap-≥3 theorem on m-cell hypergraphs"]:::tainted
-  S3525["S3525 Triangular 2-3 forest pivot elimination and cycle-chord reduction of the deep 0/1 valuation tower"]:::tainted
-  S3526["S3526 Unit-holonomy DAG theorem for phantom-reduced m-cell depth-step digraphs"]:::tainted
-  S3527["S3527 Cut-ideal rank-deficit theorem for loopy cluster hypergraphs with local phantom multiplicity"]:::tainted
-  S3528["S3528 Unconditional logarithmic 0/1 depth bound e_min(V,t) ≤ 2 log_2 M + 2 on phantom-collapsible loopy poset hypergraphs"]:::tainted
+  S3524["S3524 Recursive phantom-pair collapse and No-Gap-≥3 theorem on m-cell hypergraphs"]:::refuted
+  S3525["S3525 Triangular 2-3 forest pivot elimination and cycle-chord reduction of the deep 0/1 valuation tower"]:::proved
+  S3526["S3526 Unit-holonomy DAG theorem for phantom-reduced m-cell depth-step digraphs"]:::proved
+  S3527["S3527 Cut-ideal rank-deficit theorem for loopy cluster hypergraphs with local phantom multiplicity"]:::stated
+  S3528["S3528 Unconditional logarithmic 0/1 depth bound e_min(V,t) ≤ 2 log_2 M + 2 on phantom-collapsible loopy poset hypergraphs"]:::refuted
   S3529["S3529 Exact characterization of the irreducible non-phantom ≥4-cell frontier for S0925"]:::refuted
   S3530["S3530 Cylinder support confinement of k-ancilla lifts under full Walsh support preservation"]:::refuted
   S3531["S3531 Relative-phase Reed-Muller protrusion bound (via S2620) eliminating root level shifts on general bridge-forest lifts"]:::refuted
   S3532["S3532 Single-point vertical fiber collapse and constant-flat fiber law on complement atoms of deep chain lifts"]:::refuted
   S3533["S3533 General ancilla-subspace cascade, level-0 carry propagation, and footprint fiber alignment for k-ancilla lifts"]:::refuted
-  S3534["S3534 Global CNOT fiber-trivialization and cylinder bridge-forest rank-deficit theorem for k-ancilla lifts"]:::tainted
+  S3534["S3534 Global CNOT fiber-trivialization and cylinder bridge-forest rank-deficit theorem for k-ancilla lifts"]:::stated
   S3535["S3535 Unconditional exclusion / lossiness of k-ancilla lifts of deep two-strand chain targets in the non-degenerate cascade regime"]:::refuted
-  S3536["S3536 Universal mod-varpi valuation-tower cascade and direction-space decoupling for general branching bridge-forest lifts"]:::tainted
-  S3537["S3537 Unit-pivot 2-3 shift descent on lifted Walsh slices b_z and exclusion of unpinned deep lift modes"]:::tainted
-  S3538["S3538 Unconditional logarithmic depth bound e_min(c) ≤ 2 log_2 chi(c) + 2 for CNOT-compatible lifts on phantom-collapsible hypergraphs"]:::tainted
-  S3539["S3539 Synthesis of the S0925 and S1322 reductions and exact conditions for the degenerate divisibility / CNOT-holonomy frontier"]:::tainted
-  S3540["S3540 Master Wave 3 deep 3-cell extinction, degree-4 odd phase collapse, and ambient subflat elimination"]:::stated
-  S3541["S3541 Unified Wave 3 deep 4-cell extinction, degree-6 polynomial collapse, and punctured 4-cell dichotomy"]:::stated
-  S3542["S3542 Unified k-independent point-indicator Grassmannian slicing and universal codimension-2 hull drop"]:::stated
-  S3543["S3543 Unified hull-multiplicity Kraft conservation and double codimension drop along deep overlap chains"]:::stated
-  S3544["S3544 Unified leader-pair absorption and relative-fibre hub slicing across deep 3-cell stars"]:::stated
-  S3545["S3545 Unified sunflower-isomorphism rigidity and distance-4 hull quotient code on deep 3-cells"]:::stated
+  S3536["S3536 Universal mod-varpi valuation-tower cascade and direction-space decoupling for general branching bridge-forest lifts"]:::stated
+  S3537["S3537 Unit-pivot 2-3 shift descent on lifted Walsh slices b_z and exclusion of unpinned deep lift modes"]:::stated
+  S3538["S3538 Unconditional logarithmic depth bound e_min(c) ≤ 2 log_2 chi(c) + 2 for CNOT-compatible lifts on phantom-collapsible hypergraphs"]:::stated
+  S3539["S3539 Synthesis of the S0925 and S1322 reductions and exact conditions for the degenerate divisibility / CNOT-holonomy frontier"]:::refuted
+  S3540["S3540 Master Wave 3 deep 3-cell extinction, degree-4 odd phase collapse, and ambient subflat elimination"]:::deprecated
+  S3541["S3541 Unified Wave 3 deep 4-cell extinction, degree-6 polynomial collapse, and punctured 4-cell dichotomy"]:::deprecated
+  S3542["S3542 Unified k-independent point-indicator Grassmannian slicing and universal codimension-2 hull drop"]:::deprecated
+  S3543["S3543 Unified hull-multiplicity Kraft conservation and double codimension drop along deep overlap chains"]:::deprecated
+  S3544["S3544 Unified leader-pair absorption and relative-fibre hub slicing across deep 3-cell stars"]:::deprecated
+  S3545["S3545 Unified sunflower-isomorphism rigidity and distance-4 hull quotient code on deep 3-cells"]:::deprecated
   S3546["S3546 Unified phantom cluster deletion and unit-modulus pair-exchange immunity at O(n^2) cost"]:::refuted
-  S3547["S3547 Unified three-regime subcube decoupling and adaptive coordinate-pinning cascade"]:::stated
-  S3548["S3548 Master Wave 3 fixed-k layer-slicing and six-route super-quadratic synthesis"]:::refuted
-  S3549["S3549 Sub-completeness of the phantom-free shifted-cutoff deep 3-overlap shadow at k = 5"]:::open
+  S3547["S3547 Unified three-regime subcube decoupling and adaptive coordinate-pinning cascade"]:::deprecated
+  S3548["S3548 Master Wave 3 fixed-k layer-slicing and six-route super-quadratic synthesis"]:::deprecated
+  S3549["S3549 Sub-completeness of the phantom-free shifted-cutoff deep 3-overlap shadow at k = 5"]:::deprecated
   S3550["S3550 Pruned shifted-cutoff quintic Dicke deep-shadow sub-completeness implies S0045, S0622, and S0023"]:::refuted
-  S3551["S3551 Terminal subcube non-free rest sub-completeness for fixed-weight Dicke states at k in {5, 7}"]:::open
-  S3552["S3552 Terminal subcube non-free rest sub-completeness implies S0622 and S0023"]:::refuted
-  S3553["S3553 Programmatic audit of Wave 3 referee closure and zero-weakened-card verification for Round 31"]:::tainted
+  S3551["S3551 Terminal subcube non-free rest sub-completeness for fixed-weight Dicke states at k in {5, 7}"]:::deprecated
+  S3552["S3552 Terminal subcube non-free rest sub-completeness implies S0622 and S0023"]:::deprecated
+  S3553["S3553 Programmatic audit of Wave 3 referee closure and zero-weakened-card verification for Round 31"]:::deprecated
   S3560["S3560 Ambient relative-phase subflat zero-crosstalk identity and low-hull gap elimination for 4-cells and general m"]:::stated
   S3561["S3561 Numerical verification of ambient relative-phase subflat zero-crosstalk identity for 3-cells and 4-cells on n = 7..10"]:::stated
-  S3562["S3562 Intersection-level three-regime shared non-free coordinate pinning and in-layer anchor-difference nullvector law"]:::stated
-  S3563["S3563 Numerical verification of intersection-level three-regime coordinate pinning and anchor-difference nullvector law"]:::stated
+  S3562["S3562 Intersection-level three-regime shared non-free coordinate pinning and in-layer anchor-difference nullvector law"]:::proved
+  S3563["S3563 Numerical verification of intersection-level three-regime coordinate pinning and anchor-difference nullvector law"]:::proved
   S3564["S3564 Exact 4-term unit-pivot shift on Type 2+1+1 4-cells and directional-derivative annihilation of corank-1 relations"]:::stated
   S3565["S3565 Numerical verification of 4-term unit-pivot 4-cell shift and corank-1 directional-derivative annihilation at M = 7, 8"]:::stated
   S3566["S3566 Exact degree-k multilinear expansion of diagonal-Clifford Walsh Dicke transform and pure-CZ expectation dichotomy"]:::deprecated
-  S3567["S3567 Numerical verification of diagonal-Clifford Walsh Dicke degree-k expansion and pure-CZ full-support expectation law"]:::tainted
+  S3567["S3567 Numerical verification of diagonal-Clifford Walsh Dicke degree-k expansion and pure-CZ full-support expectation law"]:::deprecated
   S3568["S3568 Q - jump 4-cell covering number J_k(n, delta) of the Dicke layer; is J_7 at least n^(7/3 + eps)?"]:::deprecated
   S3569["S3569 jump 4-cell covering number J_k(n, delta) is O(log(1/delta) n^ceil(k/4)); J_7 = O(n^2 log(1/delta)), so the answer to S3568 is no"]:::proved
   S3600["S3600 word dictionary, letters, word rank R_k, dictionary exponent; the six-ray line and the product-stabilizer rank W_k of T^k"]:::refereed
@@ -1243,6 +1243,339 @@ graph LR
   S3613["S3613 chi(F^10) ≤ 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)"]:::proved
   S3614["S3614 no postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))"]:::refereed
   S3615["S3615 over the 540 block-symmetric stabilizer states at 8 and 10 qubits, no stabilizer state is shared between optimal E- and O-decompositions - joint rank 13 = 7 + 6 at n = 8 (restricted), 18 = 9 + 9 at n = 10"]:::proved
+  S3620["S3620 Local per-piece 2-adic closure - pieces large inside a flat W through y, congruence on W off E"]:::proved
+  S3621["S3621 Per-piece closure for a web congruent to the layer off E, threshold a = min(k, ceil log2 |Lambda minus E|)"]:::proved
+  S3622["S3622 Local coefficient replacement on a full phase atom - depth e_sh+2 except on Hadamard 4-atoms, e_sh+4 there"]:::proved
+  S3623["S3623 Ambient phase web at levels 3 to mu_0 equals the layer on all of F_2^n off the residual, for every atom selection"]:::proved
+  S3624["S3624 Ambient slicing inequality - per-atom thresholds, residual atoms, Ov_(mu_0+1), all as Hilbert functions"]:::proved
+  S3625["S3625 Low-triple residual inequality - low flats, M^3 triple flats, jump 4-atoms, Ov_5, at every k"]:::proved
+  S3626["S3626 Dimension caps of cells with an unselected atom - T_3+2 at 3-cells, T_4+3 at 4-cells"]:::proved
+  S3627["S3627 Conj - at k=7 the jump 4-atoms and Ov_5 have Hilbert function at most (1-delta) C(n,7) for every decomposition of rank n^(2+eps)"]:::open
+  S3628["S3628 S3627 implies S0622 at k=7"]:::proved
+  S3629["S3629 Extension subflats have degree at most c_j+1 on a hub subflat, hence the Reed-Muller count on disjoint extensions"]:::proved
+  S3630["S3630 Kraft sum on a hub subflat with multiplicity - excess paid by |T_deep(x)| - m on Ov_(m+1)"]:::proved
+  S3631["S3631 Layer depth inequality with threshold k-1+ceil((k/2)(e+3)) - no log n in S0620"]:::proved
+  S3640["S3640 Ambient-high 3-cell and 4-cell elimination, closure of the layer off the ambient-low locus and Ov5"]:::proved
+  S3641["S3641 Cubic-budget ambient-pruned closure inequality with the jump 4-cell and Ov5 remainder"]:::proved
+  S3642["S3642 Hilbert subcompleteness of the ambient-pruned jump and Ov5 remainder at k = 7"]:::open
+  S3643["S3643 S3642 implies S0622 at k = 7"]:::proved
+  S3644["S3644 Quadratic-budget ambient-pruned closure inequality with high-pair 3-cell, 4-cell and Ov5 remainder"]:::proved
+  S3645["S3645 Hilbert subcompleteness of the quadratic-budget ambient-pruned remainder at k = 5"]:::open
+  S3646["S3646 S3645 implies S0045"]:::proved
+  S3647["S3647 An origin-avoiding flat is disjoint from the coordinate subcube of any subset of its free cone"]:::proved
+  S3648["S3648 Origin-avoiding drop-out self-reduction chi(D^s_k) ≤ M - number of dropped pieces"]:::proved
+  S3649["S3649 Direct counting bounds on the cone and shifted-cone mu-overlaps of a flat family"]:::proved
+  S3650["S3650 Shifted-cone hull compression, even vectors of the free cone and of the 1-shift set lie in the hull direction"]:::proved
+  S3651["S3651 Paired 4-cell fibres without a realized 3-subcell leave the ambient-low remainder"]:::proved
+  S3660["S3660 Phase and coefficient lock on Type 2+1+1 deep 4-cells at e_4 ≥ e_sh + 3"]:::proved
+  S3661["S3661 Branch enumeration and multiplicity cap on Type 2+1+1 deep 4-cells"]:::proved
+  S3662["S3662 Unit-pivot shift identity on realized Type 2+1+1 branches at e_4 ≥ e_sh + 3"]:::proved
+  S3663["S3663 Fourth-piece star collapse on Type 2+1+1 branches"]:::proved
+  S3664["S3664 Pair reduction and effective depth matching on Type 2+2 and Type 4 deep 4-cells"]:::proved
+  S3665["S3665 Inter-pair phase and coefficient lock on Type 2+2 and Type 4 branches with e_eff ≥ e_sh + 3"]:::proved
+  S3666["S3666 Linear-parity separation of coupled Type 2+2 branches with e_eff ≥ e_sh + 3"]:::proved
+  S3667["S3667 Zero shift discrepancy on doubly coherent Type 2+2 and Type 4 slices"]:::proved
+  S3668["S3668 Unit-pivot shift identity on coupled Type 2+2 and Type 4 branches with e_eff ≥ e_sh + 3"]:::proved
+  S3669["S3669 Pair-shift depth bound on Type 2+2 and Type 4 slices with e_eff ≤ e_sh + 2"]:::proved
+  S3670["S3670 Triangular congruence-class pivots give shallow shifted coefficients on H at depth ≥ e_sh + 3"]:::proved
+  S3671["S3671 Class-pivot shifts reproduce the layer indicator on 2-cells, pivoted slices, stars and coherent slices"]:::proved
+  S3672["S3672 Ambient rank-one piece and codimension-3 drop on deep Type 2+1+1 and coupled Type 2+2 branches"]:::proved
+  S3673["S3673 Layer indicator is constant on full-web slices of deep 4-cell branches at e_sh = 0"]:::proved
+  S3674["S3674 Cross-branch remainder lock at e_3 - e_4 = 1 on Type 2+1+1 deep 4-cells"]:::proved
+  S3680["S3680 Linear parity lock on leader-pair m-cells at depth e_sh + 2"]:::proved
+  S3681["S3681 Shifted-quadric lock on leader-pair m-cells at depth e_sh + 3 for every m_1"]:::proved
+  S3682["S3682 Type 2+2 top-pair lock at depth e_sh + 3"]:::proved
+  S3683["S3683 Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank"]:::proved
+  S3684["S3684 Almost pure leader-pair m-cells are isotropic with codimension at least r_12"]:::proved
+  S3685["S3685 Type 2+2 gap-one secondary lock by the coefficient bit at e_3 ≥ e_sh + 3"]:::proved
+  S3686["S3686 Type 4 pairing lock at depth e_sh + 3"]:::proved
+  S3687["S3687 Forcing into U or Ov_5 on Type 4 cells of positive quartet rank"]:::proved
+  S3688["S3688 Realization lemma for deep patterns off the layer"]:::proved
+  S3689["S3689 Quadric locks and forcing fail at depth e_sh + 2"]:::proved
+  S3690["S3690 Volume bound for flats inside one quadric slice of a subflat of A_12"]:::proved
+  S3691["S3691 Exact Z[i] phase identity on branch 2 of gap-1 type 2+2 cells at depth e_sh+5"]:::proved
+  S3692["S3692 Exact Z[i] phase identity on coefficient-linked type 2+1+1 cells"]:::proved
+  S3693["S3693 Coefficient-shift web and discrepancy-locus layer slicing"]:::proved
+  S3694["S3694 Phase-atom coefficient lock at every multiplicity"]:::proved
+  S3695["S3695 Exact contents of the round 32 route 05 verification script"]:::proved
+  S3700["S3700 Two-step equal-depth phantom-subflat immunity with the exact condition on the coefficient difference"]:::proved
+  S3701["S3701 Three-step phantom-subflat immunity for a top pair at gap at least 3 over the third piece"]:::proved
+  S3702["S3702 Branch-A valuation-mismatch exclusion of the top-pair bit on phantom subflats"]:::proved
+  S3703["S3703 Sub-sunflower full-support law for an affine flat"]:::proved
+  S3704["S3704 Linear bound on the number of sunflower petals in an affine flat"]:::proved
+  S3705["S3705 Core-containing free-cone versus origin-avoiding dichotomy for a flat on the sunflower cube"]:::proved
+  S3706["S3706 Off low flats a deep hub with shallow sum never has exactly one further deep piece"]:::proved
+  S3707["S3707 A non-vanishing sunflower hull on a hub forces a single large further intersection flat"]:::proved
+  S3708["S3708 Factor-M-free Erdos-Rado bound on the non-vanishing part of a hub"]:::proved
+  S3720["S3720 a pair of equal-valuation terms cancelling mod varpi^3 on a set has constant phase ratio on that set"]:::proved
+  S3721["S3721 disjoint exact local phantom subsets delete from the cell equation"]:::proved
+  S3722["S3722 every sub-sum of a rank-attaining decomposition attains its own rank, so no global phantom cluster exists"]:::proved
+  S3723["S3723 Type (2+1+1) 4-cell with gap at least 3 - top pair has constant ratio on the cell, effective shell e_3, pivot shift cancels"]:::proved
+  S3724["S3724 Type (2+2) 4-cell with step at least 2 - top pair has constant ratio on the cell and the pivot shift cancels"]:::proved
+  S3725["S3725 flat Type (4) cell at depth at least 3 - the four leading units lie in one of four orbits, two of them without opposite pairs"]:::proved
+  S3726["S3726 recursive gap-at-least-3 pair collapse on a cell terminates with step 1 or 2, an even flat top, or shallow terms"]:::proved
+  S3727["S3727 Walsh inversion - if all twisted Walsh slices vanish off A then the function vanishes off the cylinder over A"]:::proved
+  S3728["S3728 vertical fibres of a cylinder-confined lifted stabilizer state are parallel cosets, and dim U = k + d - h with d ≤ h ≤ 2d"]:::proved
+  S3729["S3729 cylinder confinement of all pieces of a deep two-strand lift in V in the regimes of S2281 and S2282"]:::proved
+  S3730["S3730 fibre size law on the atoms of a deep two-strand lift - the fibre over N_0 has size |gamma|^2"]:::proved
+  S3731["S3731 fibre alignment of deep two-strand lifts - all pieces through a point share one vertical fibre, with common size 2^d = |sigma_l|^2"]:::proved
+  S3732["S3732 a deep two-strand lift in V in regime (R) with gamma a unit is unit-scalar, so chi(c) ≤ 2L+3"]:::proved
+  S3733["S3733 a deep two-strand vector with nonzero gamma and a lift in V through the all-ones functional has gamma = 1 and chi(c) ≤ 2L+3"]:::proved
+  S3740["S3740 Rank of the difference of Walsh bilinear forms with the radical terms t_1(B) + t_2(B)"]:::proved
+  S3741["S3741 Overlap of two full-support quadratic phases is 0 or 2^(-r/2) with r the rank of the form difference"]:::proved
+  S3742["S3742 A nonzero form difference of rank below 2s forces the QUP bias Sigma above 1/2"]:::proved
+  S3743["S3743 A deep-shadow hypothesis capped at B pieces gives chi(D^n_k) ≥ min(B+1, delta C(n,k) / D_k(T_*))"]:::proved
+  S3744["S3744 Terminal coordinate subcube with shallow free cones gives M D_k(T_*) ≥ delta_0 C(n', k)"]:::proved
+  S3745["S3745 Rank-attaining decompositions below n^2.1 admit a terminal subcube meeting the hypotheses of S3744 at (k, R) = (5, 1) or (7, 2)"]:::open
+  S3746["S3746 S3745 (terminal subcube form) implies chi(D^n_k) › n^2.1, S0622 and S0023"]:::proved
+  S3747["S3747 Experiment 4 as scripted - random Walsh-Dicke expansion checks, Alt_5 enumeration on 8 configurations, N_iso counts on 32"]:::proved
+  S3750["S3750 Four-branch phase and coefficient lock on varpi^3-normalized pure deep 3-cells"]:::proved
+  S3751["S3751 Hull (k'-1)-subset swap-class uniqueness and variable-support degree-drop bound"]:::proved
+  S3752["S3752 Hull RREF information-set joint incidence law and two free-cone-free layer bounds"]:::proved
+  S3760["S3760 in-layer set, parity strata, parity sub-hulls and anchor data of an active cell"]:::refereed
+  S3761["S3761 relative phase on a parity sub-hull is an anchored quadratic sign"]:::proved
+  S3762["S3762 universal in-layer anchor difference formula on parity sub-hulls"]:::proved
+  S3763["S3763 value of the anchor sum at punctured-cell points of a parity sub-hull"]:::proved
+  S3764["S3764 nonvanishing indicator on a parity sub-hull has degree at most 2(m-1)"]:::proved
+  S3765["S3765 full nonvanishing on parity sub-hulls of shallow cells of any size"]:::proved
+  S3766["S3766 off-layer points of a nonvanishing set of a cell lie in low flats or the next overlap"]:::proved
+  S3767["S3767 an active deep 2-cell has one parity sub-hull and full-hull degree at most 2"]:::proved
+  S3768["S3768 full-hull nonvanishing on active deep 2-cells of depth at least 3"]:::proved
+  S3769["S3769 an active deep 3-cell has at most two parity sub-hulls and full-hull degree at most 5"]:::proved
+  S3770["S3770 full nonvanishing on parity sub-hulls of active deep 3-cells with depths other than 2"]:::proved
+  S3771["S3771 at most one of the four anchor atoms of a deep 3-cell vanishes, with its location"]:::proved
+  S3772["S3772 quarter-hull nonvanishing on every parity sub-hull of an active deep 3-cell"]:::proved
+  S3773["S3773 quarter-hull support on parity sub-hulls of every active 3-cell without valuations"]:::proved
+  S3774["S3774 an active cell either has no zero on A_T or carries an even parity relation on its hull"]:::proved
+  S3775["S3775 nonvanishing indicator on the full hull of an active m-cell has degree at most 3m-4"]:::proved
+  S3780["S3780 Phase-free code merging - sign-ratio homomorphism and merged code dimension"]:::proved
+  S3781["S3781 Unnormalized Pauli image of a unit-entry stabilizer state over the ring Z[i] localized at 2"]:::proved
+  S3782["S3782 X-projection bound for a code holding pieces, and the exact (k+1)-qubit Dicke contraction"]:::proved
+  S3783["S3783 2-adic closure on an affine flat with an exceptional set"]:::proved
+  S3784["S3784 Leaf, piece and codimension bounds for a telescoping flat-complement tree"]:::proved
+  S3785["S3785 Signed Pauli stabilizers of a full-support phase, action on another phase, subgroup-sum valuation"]:::proved
+  S3786["S3786 Zero-loss hyperplane split for two phases with equal bilinear form"]:::proved
+  S3787["S3787 Isotropic coset cluster decoupling when the cluster characters stay distinct on every coset"]:::proved
+  S3788["S3788 Classification of primitive nullvectors of rank-5 sign sets at M=6"]:::proved
+  S3789["S3789 Weight-3 profiles of S3788 have no quadratic realisation"]:::proved
+  S3790["S3790 Parity-lattice dichotomy for sign matrices of rank at most 4"]:::proved
+  S3791["S3791 Cramer and Smith form of the 5x5 minors of a rank-5 sign fibre at M=6"]:::proved
+  S3792["S3792 Single-flat log law at M=6 when some mod-2 fibre has rank at least 5"]:::proved
+  S3793["S3793 Single-flat log law at M=6 when one phase ratio cuts the atoms of the other five phases"]:::proved
+  S3794["S3794 Corank-1 fibre with a weight-2 relation gives a_max at most 6"]:::proved
+  S3795["S3795 Corank-1 fibre with a weight-4 relation and integral remainder gives a_max at most 6"]:::proved
+  S3796["S3796 block projection chi(D^(km)_k) ≥ chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k), F(W_n) = 9/(4n) for n ≥ 3"]:::proved
+  S3797["S3797 Sectors of a layer decomposition on an affine flat"]:::refereed
+  S3798["S3798 Subflat slicing from an admissible expansion of the full-support sector"]:::proved
+  S3800["S3800 affine-hull puncture law - a flat missing a set meets its affine hull in codimension at least 2"]:::proved
+  S3801["S3801 a realised cell on its affine hull - same punctures, all of codimension at least 2"]:::proved
+  S3802["S3802 multiplicity-Kraft identity on a subflat of a realised cell flat"]:::proved
+  S3803["S3803 multiplicity-Kraft cap on a subflat, independent of M and n, strict below the top multiplicity"]:::proved
+  S3804["S3804 punctures of a cell of size mu - 1 are pairwise disjoint, with Kraft sum below 1 on the hull"]:::proved
+  S3805["S3805 point-anchored hyperplane elimination of punctures of an affine flat"]:::proved
+  S3806["S3806 codimension transfer - a subflat of codimension c meets a slice of codimension r in codimension at least c - r"]:::proved
+  S3807["S3807 Kraft slicing inside a subflat - every direction has an unpunctured translate"]:::proved
+  S3808["S3808 two-atom pinning on a 3-cell via F2-residue differences"]:::proved
+  S3809["S3809 single-atom forcing on a 3-cell under a depth gap, corrected real-phase range"]:::proved
+  S3810["S3810 4-cell parity dichotomy under top-pair collapse across a gap of at least 3"]:::proved
+  S3811["S3811 top-slice intersection law - cells of size at most 3 meet the top depth slice in exactly two pieces"]:::proved
+  S3812["S3812 no-gap-3 theorem on every top-depth component of a linearly independent tuple"]:::proved
+  S3813["S3813 Pauli-translate orthonormal basis of a stabilizer code shares the quadratic phase of its reference state"]:::proved
+  S3814["S3814 master flat and ell affine forms of a stabilizer code, after re-extending the quadratic phase off the reference flat"]:::proved
+  S3815["S3815 classification of 3-way cells at depth at least 1 for 0/1 targets, with the degenerate coefficients of Regime II"]:::proved
+  S3820["S3820 Deep 3-cell relative phase lock at every gap with general units - gap 1 forces plus or minus i zeta_0"]:::proved
+  S3821["S3821 Kraft rule on any affine subflat of a deep piece"]:::proved
+  S3822["S3822 Kraft rule on affine subflats of a deep pair intersection where the ratio leaves the locked atom"]:::proved
+  S3825["S3825 Even-swap annihilation on weight-3 layer points of flats avoiding Lambda_0 and Lambda_1"]:::proved
+  S3826["S3826 Counting bound s_max (n - s_0)(n + 2 s_0 - 1) / 6 on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1"]:::proved
+  S3827["S3827 Code-dimension bound on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1"]:::proved
+  S3828["S3828 Quadratic cap 3/8 s_max C(n,2) on s_0 N_2 + N_3 for every origin-avoiding flat"]:::proved
+  S3829["S3829 Stratified t-wise overlap inequality on Ov_mu(H_deep) cap Lambda_k under the three-part origin dichotomy"]:::proved
+  S3830["S3830 k = 3 stratified 3-overlap bound by the exact layer identities"]:::proved
+  S3831["S3831 Stratified overlap bound plus an off-layer Hilbert term gives a low-piece and rank lower bound"]:::proved
+  S3832["S3832 Two-scale pair-web slicing inequality with the layer-size threshold a_N = ceil(log_2 C(n,k))"]:::proved
+  S3833["S3833 Below n^(3/2 - eps) pieces at k = 3, every cover of the two-scale 3-overlap has Hilbert function at least 3/4 C(n,3)"]:::proved
+  S3834["S3834 Conditional cubic Dicke rank bound at k = 3 with an off-layer Hilbert term in the hypothesis"]:::proved
+  S3840["S3840 Telescoping zero-crosstalk high-cell web with explicit depth ceiling, m=3 to mu0=8"]:::proved
+  S3841["S3841 Reed-Muller degree 2(rho-1) of phase-sum predicates on subflats of a relative affine-phase flat"]:::proved
+  S3842["S3842 Parity-hull active-cell Kraft inequality and partner forcing on the full web"]:::proved
+  S3843["S3843 Parity-hull 2(m-1)-step downward induction with corrected closed form"]:::proved
+  S3844["S3844 A low ancestor flat A_S absorbs every cell above S at capacity D_k(dim A_S)"]:::proved
+  S3845["S3845 Kraft density of low-dimension m-cell parity hulls inside a high (m-1)-flat"]:::proved
+  S3846["S3846 Hierarchical low-fibre slicing inequality with zero-residual exemption, mu0 at most 8"]:::proved
+  S3847["S3847 Depth 2 ceil(log2 m) on isotropic coset hulls with a separating subflat"]:::proved
+  S3848["S3848 Tiered domino absorption of (2+2+...+2) deep cells by the congruence-class pair web"]:::proved
+  S3849["S3849 Extinction of tiered (2+...+2+1) and (2+...+2+1+1) deep cells at bottom gap at least 3"]:::proved
+  S3850["S3850 Fixed k=5 conditional bound M ›› n^(5/2)/(log n)^(5/2) off low triples, jump fibres and Ov5"]:::proved
+  S3851["S3851 Near-dimension conditional bound |L| ≥ delta C(n,k)/D_k(T_*) off the residual low locus"]:::proved
+  S3852["S3852 Fixed k=7 cubic-in-M slicing off Ov4 and conditional bound M ›› n^(7/3)/(log n)^(7/3)"]:::proved
+  S3853["S3853 Fixed k=7 quartic-to-cubic low-triple collapse off Ov5 with Hilbert capacity"]:::proved
+  S3854["S3854 Base-level forced non-vanishing and singleton-overhead Kraft law on the zero-support kernel subflat"]:::proved
+  S3855["S3855 Deeper-subflat zero-layer Kraft law summed over all further high pieces"]:::proved
+  S3856["S3856 Phantom-vacuum cancellation and reduced exponent on deeper subflats of the zero-support kernel"]:::proved
+  S3860["S3860 Reed-Muller crossover dimension d_0^*(D,k), persistence, and values for k = 3, 5, 7"]:::proved
+  S3861["S3861 Reed-Muller sandwich and layer capacity on the in-layer hull of an active cell"]:::proved
+  S3862["S3862 point-anchored Grassmannian escape bound on a flat through an in-layer cell point"]:::proved
+  S3863["S3863 a flat in a cell missing the low flats and the next overlap has dimension below the crossover"]:::proved
+  S3864["S3864 fixed-k escape thresholds on parity sub-hulls for k = 3, 5, 7"]:::proved
+  S3865["S3865 hull-level Kraft inequality for external high flats, with a partner of bounded codimension"]:::proved
+  S3866["S3866 double codimension drop along chains of cell hulls"]:::proved
+  S3867["S3867 hull-level downward induction step through bounded external slices"]:::proved
+  S3868["S3868 point-anchored hyperplane peeling inside a cell hull"]:::proved
+  S3869["S3869 M-free multiplicity-Kraft bound on peeled slices of a cell hull"]:::proved
+  S3870["S3870 punctured deep cell in all of F_2^n, ambient-low locus, and phase atoms of a leader pair"]:::proved
+  S3871["S3871 two-term collapse of a leader pair on each phase atom, with exact valuations"]:::proved
+  S3872["S3872 2-term cell congruence on a phase atom, parity lock at depth e_sh+2, phase lock at depth e_sh+3"]:::proved
+  S3873["S3873 gap-3 third pieces of a leader pair, extinction and two-cell emptiness on the leader atom"]:::proved
+  S3874["S3874 ambient-low subcriticality and phase-atom dichotomy on high-dimension leader pairs"]:::proved
+  S3875["S3875 additive layer capacity over pair hubs with integral full sum and 4-overlap inside the low slices"]:::proved
+  S3876["S3876 ambient-refined layer slicing inequality with pair and hull covers"]:::proved
+  S3877["S3877 conditional fixed-k lower bounds from ambient-refined layer slicing"]:::proved
+  S3878["S3878 zero-crosstalk web correcting deep 3-cells on high parity hulls"]:::proved
+  S3879["S3879 hull-form layer slicing inequality off high parity hulls"]:::proved
+  S3880["S3880 Deep bad-locus degree 2(rho-1)+r on a flat and its emptiness below the proper-subflat cutoff"]:::proved
+  S3881["S3881 Subflat slicing inequality for full-support rank at most 3 on a core-regular flat"]:::proved
+  S3882["S3882 Subflat slicing inequality by relative-fibre characters for full-support rank at most 8"]:::proved
+  S3883["S3883 Additive outer-branch-free slicing inequality over a rooted tree of flats satisfying subflat slicing"]:::proved
+  S3884["S3884 Deep multiplicity escalation along root-to-node paths of an intersection hub tree"]:::proved
+  S3885["S3885 Proved regimes of subflat slicing on a flat and the overlap containment of its discrepancy locus"]:::proved
+  S3886["S3886 Incremental block congruences inherited on a subflat give slicing for block rank at most 3"]:::proved
+  S3887["S3887 Additive layer slicing on a telescoping coset tree with leaves satisfying subflat slicing"]:::proved
+  S3888["S3888 Free-cone subcube full-support drop-out and zero-penalty slicing at degree function psi-star"]:::proved
+  S3889["S3889 Terminal subcube slicing on a free-cone cascade with incremental blocks counted from the first subcube"]:::proved
+  S3890["S3890 Parity subcube dichotomy at degree function psi-star"]:::proved
+  S3891["S3891 Additive hub-tree rank criterion for fixed k in 3, 5, 7 with polylog exponent k"]:::proved
+  S3892["S3892 Telescoping-tree rank criterion for fixed k in 3, 5, 7 with polylog exponent k"]:::proved
+  S3893["S3893 Pair-hub absorption inequality at k = 7 and the conditional rank bound (n/log n)^(7/3)"]:::proved
+  S3894["S3894 Conditional rank bound at k = 5 for a hub tree of budget M^(3/2 - eps)"]:::proved
+  S3895["S3895 Point-indicator degree k on downward coordinate k-subcubes of the free cone"]:::proved
+  S3896["S3896 Lower-shell Reed-Muller puncture bound on a downward coordinate k-subcube"]:::proved
+  S3897["S3897 Lucas degree law for the layer indicator on free-cone coordinate subcubes"]:::proved
+  S3898["S3898 Affine hull of the free-cone layer is the parity subflat and the free cone is one hull swap class"]:::proved
+  S3899["S3899 Free-cone-free layer bound on an active cell under the zero-support kernel cutoff"]:::proved
+  S3900["S3900 Coherent leader pair - third piece coefficient and exact phase identity at gap 1 and 2"]:::proved
+  S3901["S3901 Cross-shell edge holonomy of component roots at gap 1 and 2"]:::proved
+  S3902["S3902 Rooted cross-shell forest shift has shallow remainders and vanishes on tree 3-cells"]:::proved
+  S3903["S3903 Three pieces with constant relative phases on a set - fourth piece or scalar value"]:::proved
+  S3904["S3904 Spanning-tree bound on the dimension of the merged stabilizer code of a cluster"]:::proved
+  S3905["S3905 Common isotropic subspace of a cluster and partition into constant relative phase subflats"]:::proved
+  S3906["S3906 Reading of a_2 as a_N and logarithmic size of the closure thresholds"]:::proved
+  S3907["S3907 Shell-stratified layer slicing at k = 7 with the Hilbert count above the layer"]:::proved
+  S3908["S3908 Layer slicing at k = 7 on pieces of depth at least 3 with the 4-overlap residual"]:::proved
+  S3909["S3909 The layer count does not bound the Hilbert count on the 4-overlap locus"]:::proved
+  S3910["S3910 Fixed k = 7 stratified 4-overlap subcompleteness in Hilbert form"]:::open
+  S3911["S3911 S3910 implies chi(D^n_7) ≥ c (n / log n)^(7/3), hence S0622 and S0023"]:::proved
+  S3912["S3912 Leader-pair layer slicing at k = 7 on pieces of depth at least 3"]:::proved
+  S3913["S3913 Conditional rank bound from pair-eliminated slicing with Ov_mu+1 of depth at least 3"]:::proved
+  S3920["S3920 Shifted-cutoff setting - closure threshold, admissible shift, defect locus, 3-cell branches and hulls"]:::refereed
+  S3921["S3921 Component root shift is admissible and every admissible defect locus lies in Ov2(H_top) and Ov3(H_deep)"]:::proved
+  S3922["S3922 Layer-slicing inequality for an admissible shift at the dimension cutoff T_flat"]:::proved
+  S3923["S3923 Explicit third-piece phase constants eta at gap 1 and gap 2 under varpi^3 normalization"]:::proved
+  S3924["S3924 Cross-branch coefficient difference at gap 1 and leader congruence for a cell on both odd branches"]:::proved
+  S3925["S3925 Layer indicator is constant on each branch of a full-web 3-cell with third depth at least 3"]:::proved
+  S3926["S3926 Third pieces of one branch star have equal depth and are congruent modulo the shallow module"]:::proved
+  S3927["S3927 Atom and shell classification of pure deep 3-cells at every gap, boundary shells included"]:::proved
+  S3928["S3928 Atom and shell lock of Type 2+1+1 deep 4-cells for every fourth depth, with extinction at gap at least 3 on linked leaders"]:::proved
+  S3929["S3929 The discrepancy of an admissible shift on a 3-cell branch is a single stabilizer term of depth at most e_cut+2"]:::proved
+  S3930["S3930 Hulls of the two odd branches of a gap-one 3-cell are disjoint, separated by the parity of the third phase"]:::proved
+  S3931["S3931 Master layer-slicing inequality for an admissible shift with high-hull 3-cell branches corrected at zero cost"]:::proved
+  S3932["S3932 Pruned slicing at k = 5 with cutoffs a_sharp+12 and a_sharp+17, and the conditional rank bound"]:::proved
+  S3933["S3933 Pruned slicing at k = 3 with cutoffs a_sharp+7 and a_sharp+10, and the conditional rank bound"]:::proved
+  S3934["S3934 Pruned slicing at k = 7 and e_cut = 2 with cutoff a_sharp+24, cubic ceiling, conditional n^(7/3) rank bound"]:::proved
+  S3950["S3950 A sunflower in a punctured cell spans a subflat of the cell layer hull, and external pieces miss its petals"]:::proved
+  S3951["S3951 Syndrome rank gives the exact codimension in a sunflower subflat of a flat missing all petals"]:::proved
+  S3952["S3952 A flat missing all petals meets the weight-3 shell of a sunflower subflat in at most max abc points"]:::proved
+  S3953["S3953 Support of the cell polynomial on a sunflower subflat and on its codimension-2 outside subflats"]:::proved
+  S3954["S3954 Sunflower dimension ceiling, one downward step, with supersets bounded by some d at least T_*"]:::proved
+  S3955["S3955 A subset of the layer with matching number nu has size at most k nu D_{k-1} of its hull dimension"]:::proved
+  S3956["S3956 Two disjoint pairs cover a cell by translates of codimension-2 punctures from the external index set"]:::proved
+  S3957["S3957 Cell capacity bounded by the minimum of the hull, swap, matching and Erdos-Rado bounds"]:::proved
+  S3958["S3958 Completions of a (k'-1)-subset in the reduced layer hull form one hull swap class minus the subset"]:::proved
+  S3959["S3959 Variable-support Steiner degree-drop bound for the k-layer of an affine flat"]:::proved
+  S3960["S3960 The ambient free cone on the layer hull is one swap class or splits into singletons"]:::proved
+  S3961["S3961 RREF information-set joint incidence law on the top two slices of the reduced layer hull"]:::proved
+  S3962["S3962 Free-cone-free hull layer bound in reduced form D_{k'-1}(d) + (s_max - 1)/k' binom(d, k'-1)"]:::proved
+  S3963["S3963 Free-cone-free hull layer bound in outer form D_{k-1}(d) + (s_max - 1)/k binom(d, k-1)"]:::proved
+  S3964["S3964 Multi-way hull meet monotonicity for active cells"]:::proved
+  S3965["S3965 Hull zero-support even-swap subflat chain and singleton layer pinning"]:::proved
+  S3966["S3966 Swap-multiplicity cap for active cells with the relative-phase cutoff raised by 3(m-1)"]:::proved
+  S3967["S3967 Active-cell degree-drop bound on A_T cap Lambda_k and on the in-layer cell hull under the swap cap"]:::proved
+  S3968["S3968 Downward-induction hull dimension cutoff with relative-phase degree, raised by 3(m-1)"]:::proved
+  S3970["S3970 phantom clusters, phantom-reduced sets, effective local phase rank and unit indicators"]:::refereed
+  S3971["S3971 Disjoint phantom subcluster deletion on a subflat of an intersection flat"]:::proved
+  S3972["S3972 Effective phase-rank basis inside the cell with non-zero coefficients"]:::proved
+  S3973["S3973 Effective phase rank chain of bounds and zero criterion"]:::proved
+  S3974["S3974 Greedy decomposition of a cell into global phantom clusters and a globally phantom-free core"]:::proved
+  S3975["S3975 Extinction of cells of effective phase rank 0 and 1"]:::proved
+  S3976["S3976 Nested global phantom clusters differ by at least two pieces with even top shell"]:::proved
+  S3977["S3977 Support law for effective phase rank 1 and 2 on any subflat with complex coefficients"]:::proved
+  S3978["S3978 Deep pair lock on a phantom-reduced two-element core at depth e_sh + 3"]:::proved
+  S3979["S3979 Two-circle classification of three-term phantom relations on an affine flat with corrected coefficient lock"]:::proved
+  S3980["S3980 Unit-modulus and unit-valuation indicators have relative-phase degree and agree with the layer on the punctured cell"]:::proved
+  S3981["S3981 Unit-modulus indicator vanishes on phantom subflats of single-step, phantom-difference and odd-top-shell type"]:::proved
+  S3982["S3982 Phantom-immune active-cell support bound and dimension bound under the T* hypothesis of downward induction"]:::proved
+  S3983["S3983 Residual phantom deletion in the pair-collapsed deep web and discrepancy drop-out"]:::proved
+  S3984["S3984 A residual phantom-reduced core of size one empties the punctured deep cell"]:::proved
+  S3985["S3985 Residual phantom-reduced core of size two forces equal depth, and anti-alignment from depth e_sh + 5"]:::proved
+  S3986["S3986 Phantom-reduced layer count over active cells with hull dimensions"]:::proved
+  S3987["S3987 Anchor nullvector law and unit indicators on a parity sub-hull for an arbitrary expansion of the cell sum"]:::proved
+  S3990["S3990 Full-support vanishing or a forced low-codimension proper subflat on a coordinate subcube"]:::proved
+  S3991["S3991 Three-way split of a proper subflat of a coordinate subcube"]:::proved
+  S3992["S3992 Free-cone and non-free slice identities on intersection flats of a coordinate subcube"]:::proved
+  S3993["S3993 Three-regime partition of an overlap set and the free-cone overlap bound on a coordinate subcube"]:::proved
+  S3994["S3994 Shifted-cone and weight-at-least-2 rest overlap bounds on a coordinate subcube"]:::proved
+  S3995["S3995 Proper-subflat cell invariance and zero-support kernel on a coordinate subcube"]:::proved
+  S3996["S3996 Downward-induction swap-dimension and free-cone cap on a coordinate subcube"]:::proved
+  S3997["S3997 Phantom-resetting free-cone subcube cascade"]:::refereed
+  S3998["S3998 Cascade exactness and deletion banking above the threshold"]:::proved
+  S3999["S3999 Terminal free-cone depletion and adaptive ratio law for the subcube cascade"]:::proved
+  S4000["S4000 Pauli contraction of the Dicke layer and of a unit-entry stabilizer vector"]:::proved
+  S4001["S4001 Odd-k single-piece even-swap contraction on a coordinate subcube"]:::proved
+  S4002["S4002 Odd-k code-cluster even-swap contraction on a coordinate subcube"]:::proved
+  S4003["S4003 Affine directional derivative of a Pauli contraction on a full-support phase"]:::proved
+  S4004["S4004 Bidirectional self-reduction recurrence for Dicke decompositions"]:::proved
+  S4005["S4005 Swap-contraction trigger from a small free cone on a low-codimension subflat"]:::proved
+  S4006["S4006 Three-regime slicing inequality on a core-regular coordinate subcube"]:::refuted
+  S4007["S4007 Terminal-subcube rank inequality for the adaptive cascade under a non-free rest bound"]:::refuted
+  S4010["S4010 Layer-cell setting - puncture union, upward flat, cell exponent, half-density threshold"]:::refereed
+  S4011["S4011 Hybrid support bound on every flat of a cell and b*(T,F) as cell exponent"]:::proved
+  S4012["S4012 k-independent puncture bound and no unpunctured subflat above the exponent on singleton-pinned flats"]:::proved
+  S4013["S4013 Forced low-codimension cut rank on a flat of a cell under a small layer section"]:::proved
+  S4014["S4014 Punctures of the layer-cell hull have codimension at least 2 and a dual flat of separating hyperplanes"]:::proved
+  S4015["S4015 Kraft bound on subflats of the layer-cell hull with core-reduced layer term"]:::proved
+  S4016["S4016 Pivot-pinned outside-layer subflat of the hull carrying the full cell support"]:::proved
+  S4017["S4017 Deep 3-cell Phi_123 vanishing at zeros of the cell sum and dichotomy on hull subflats"]:::proved
+  S4018["S4018 Deep 3-cell support exponents 3 at gap 1 and 2 at gap at least 2 on hull subflats"]:::proved
+  S4019["S4019 Deep 4-cell hierarchies and linear parity lock on the layer-cell hull"]:::proved
+  S4020["S4020 Deep 4-cell Phi_T with corrected constants and degree 6 or 5 dichotomy on hull subflats"]:::proved
+  S4021["S4021 Deep 4-cell support exponents 6, 5 and 0 on hull subflats"]:::proved
+  S4022["S4022 Downward cutoffs with deep exponents and hull-dimension pruning of deep cells"]:::proved
+  S4023["S4023 k-independent dimension pruning of singleton-pinned hull flats and hull bound without D_k"]:::proved
+  S4024["S4024 Terminal cell cap on a flat punctured only by low pieces"]:::proved
+  S4025["S4025 Punctures of an overlap-clean hull are pairwise disjoint with Kraft sum below 1"]:::proved
+  S4026["S4026 Gap at least 3 on a deep 3-cell - antialigned leader pair and exact depth of the coefficient difference"]:::proved
+  S4027["S4027 Gap 2 on a deep 3-cell - the third phase class is decided by r_1 minus r_2 modulo varpi"]:::proved
+  S4028["S4028 Gap 1 on a deep 3-cell - shell sum formula and third phase lock modulo varpi squared"]:::proved
+  S4029["S4029 Six-formula lock of the third coefficient on deep 3-cells modulo varpi to the power minus e_3 plus 2"]:::proved
+  S4030["S4030 Active-cell Kraft covering law and low-codimension partner on flat-closed cells"]:::proved
+  S4031["S4031 Arbitrary-mu0 downward induction on flat-closed cells with corrected closed form"]:::proved
+  S4040["S4040 Bad locus of the full-support deep sum lies in the low and proper pieces on a flat"]:::proved
+  S4041["S4041 Subflat slicing with the full-support sector paid at one low flat per rank"]:::proved
+  S4042["S4042 Free-cone coordinate subcube carries the exact smaller Dicke layer and promotes its closure to full support"]:::proved
+  S4043["S4043 Additive layer bound on a telescoping tree whose leaves pay M at cost D_k(T*)"]:::proved
+  S4044["S4044 Additive outer-branch-free bound over a tree of flats whose nodes pay M at cost D_k(T*)"]:::proved
+  S4045["S4045 Coordinate subcube with congruent full sector of depth at most 2 forces M ≥ delta C(n_Q, k) / D_k(T*)"]:::proved
+  S4046["S4046 Three-regime slicing on a coordinate subcube with the full-support sector paid"]:::proved
+  S4047["S4047 Terminal-subcube rank inequality for the adaptive cascade with the full-support sector paid"]:::proved
+  S4060["S4060 Web closure slicing - a high web equal to the layer off low flats and E gives C(n,k) ≤ sum D_k(dim F) + h_E(k)"]:::proved
+  S4061["S4061 Spanning-tree codimension drop for an intersection of affine flats"]:::proved
+  S4062["S4062 Conditional near-dimension bound from a Hilbert bound on the deep 3-overlap, rate (n/log n)^k"]:::proved
+  S4063["S4063 Conj - after modifying an optimal decomposition by O(n^2) states, the deep 3-overlap has Hilbert function at most (1 - delta) C(n,k)"]:::open
+  S4064["S4064 Pair-web slicing with an overlap cover at any threshold up to a_N + ceil(7k/2), and the k = 5 conditional"]:::proved
+  S4065["S4065 Shell-stratified conditional bound |L| ≥ delta C(n,k) / D_k(T_*) with the capacity of S0041"]:::proved
+  S4066["S4066 Hull-compressed 3-overlap slicing with the off-layer Hilbert term paid"]:::proved
+  S4070["S4070 Real and imaginary parts decouple on a mod-2 fibre of a single flat"]:::proved
+  S4071["S4071 Z4-character pullback of a stabilizer state on the mod-2 image is a stabilizer state on the flat"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -6555,12 +6888,13 @@ graph LR
   S2424 -.-> S2149
   S2562 -.-> S2149
   S2580 -.-> S2149
+  S4063 -.-> S2149
   S0052 --> S2150
   S0623 --> S2150
   S2243 --> S2150
-  S2244 --> S2150
   S2240 --> S2150
   S2580 --> S2150
+  S4064 --> S2150
   S1926 -.-> S2150
   S1927 -.-> S2150
   S2146 -.-> S2150
@@ -6570,6 +6904,7 @@ graph LR
   S2148 -.-> S2150
   S2260 -.-> S2150
   S2263 -.-> S2150
+  S4063 -.-> S2150
   S2149 ==> S2150
   S2150 ==> S0622
   S2150 ==> S0023
@@ -6816,6 +7151,8 @@ graph LR
   S0425 --> S2244
   S2240 --> S2244
   S2243 --> S2244
+  S3832 -.-> S2244
+  S4064 -.-> S2244
   S0100 --> S2260
   S0101 --> S2260
   S0420 --> S2260
@@ -7096,6 +7433,7 @@ graph LR
   S0065 --> S2344
   S2142 --> S2344
   S2241 --> S2344
+  S2400 -.-> S2344
   S0001 --> S2345
   S0041 --> S2345
   S0047 --> S2345
@@ -7107,6 +7445,8 @@ graph LR
   S2102 --> S2345
   S2140 --> S2345
   S2142 --> S2345
+  S4060 -.-> S2345
+  S4061 -.-> S2345
   S0001 --> S2346
   S0047 --> S2346
   S0052 --> S2346
@@ -7124,6 +7464,8 @@ graph LR
   S2342 --> S2346
   S2343 --> S2346
   S2345 --> S2346
+  S4062 -.-> S2346
+  S4063 -.-> S2346
   S2149 ==> S2346
   S2346 ==> S0622
   S2346 ==> S0023
@@ -7192,7 +7534,6 @@ graph LR
   S2241 --> S2364
   S2242 --> S2364
   S2243 --> S2364
-  S2244 --> S2364
   S2260 --> S2364
   S2262 --> S2364
   S2263 --> S2364
@@ -7305,7 +7646,6 @@ graph LR
   S2122 --> S2405
   S2240 --> S2405
   S2243 --> S2405
-  S2244 --> S2405
   S2260 --> S2405
   S2400 --> S2405
   S2401 --> S2405
@@ -7370,7 +7710,6 @@ graph LR
   S2102 --> S2424
   S2240 --> S2424
   S2243 --> S2424
-  S2244 --> S2424
   S2260 --> S2424
   S2420 --> S2424
   S2104 -.-> S2424
@@ -7380,11 +7719,12 @@ graph LR
   S2149 -.-> S2424
   S2150 -.-> S2424
   S2263 -.-> S2424
+  S4063 -.-> S2424
   S0001 --> S2440
   S0004 --> S2440
   S0040 --> S2440
   S0345 --> S2440
-  S0348 --> S2440
+  S3796 --> S2440
   S0032 -.-> S2440
   S0063 -.-> S2440
   S0310 -.-> S2440
@@ -7447,10 +7787,11 @@ graph LR
   S0544 --> S2465
   S0940 --> S2465
   S2161 --> S2465
-  S2460 --> S2465
   S2462 --> S2465
-  S2463 --> S2465
-  S2464 --> S2465
+  S3788 --> S2465
+  S3789 --> S2465
+  S3790 --> S2465
+  S3791 --> S2465
   S0546 -.-> S2465
   S2107 -.-> S2465
   S0425 --> S2466
@@ -7517,6 +7858,8 @@ graph LR
   S2484 -.-> S2483
   S2485 -.-> S2483
   S2486 -.-> S2483
+  S3806 -.-> S2483
+  S3807 -.-> S2483
   S0100 --> S2484
   S2100 --> S2484
   S2480 --> S2484
@@ -7528,6 +7871,10 @@ graph LR
   S2481 -.-> S2484
   S2485 -.-> S2484
   S2486 -.-> S2484
+  S3800 -.-> S2484
+  S3802 -.-> S2484
+  S3803 -.-> S2484
+  S3804 -.-> S2484
   S0100 --> S2485
   S2100 --> S2485
   S2161 --> S2485
@@ -7537,7 +7884,7 @@ graph LR
   S2260 --> S2485
   S2262 --> S2485
   S2481 --> S2485
-  S2484 --> S2485
+  S3801 --> S2485
   S1908 -.-> S2485
   S2108 -.-> S2485
   S2220 -.-> S2485
@@ -7549,8 +7896,8 @@ graph LR
   S2240 --> S2486
   S2480 --> S2486
   S2481 --> S2486
-  S2483 --> S2486
-  S2484 --> S2486
+  S3805 --> S2486
+  S3806 --> S2486
   S2108 -.-> S2486
   S2149 -.-> S2486
   S2241 -.-> S2486
@@ -7561,7 +7908,6 @@ graph LR
   S0001 --> S2487
   S0100 --> S2487
   S2100 --> S2487
-  S2483 --> S2487
   S2486 --> S2487
   S2108 -.-> S2487
   S2149 -.-> S2487
@@ -7575,8 +7921,8 @@ graph LR
   S2161 --> S2488
   S2480 --> S2488
   S2481 --> S2488
-  S2483 --> S2488
-  S2484 --> S2488
+  S3805 --> S2488
+  S3807 --> S2488
   S1908 -.-> S2488
   S2107 -.-> S2488
   S2108 -.-> S2488
@@ -7619,6 +7965,7 @@ graph LR
   S2503 -.-> S2502
   S2505 -.-> S2502
   S2506 -.-> S2502
+  S3808 -.-> S2502
   S0001 --> S2503
   S0100 --> S2503
   S2100 --> S2503
@@ -7627,7 +7974,8 @@ graph LR
   S2122 --> S2503
   S2500 --> S2503
   S2501 --> S2503
-  S2502 --> S2503
+  S3808 --> S2503
+  S3809 --> S2503
   S0925 -.-> S2503
   S2123 -.-> S2503
   S2124 -.-> S2503
@@ -7651,8 +7999,7 @@ graph LR
   S2204 --> S2505
   S2500 --> S2505
   S2501 --> S2505
-  S2502 --> S2505
-  S2503 --> S2505
+  S3815 --> S2505
   S0925 -.-> S2505
   S2126 -.-> S2505
   S2201 -.-> S2505
@@ -7669,7 +8016,6 @@ graph LR
   S2204 --> S2506
   S2500 --> S2506
   S2501 --> S2506
-  S2502 --> S2506
   S0925 -.-> S2506
   S2124 -.-> S2506
   S2125 -.-> S2506
@@ -7677,15 +8023,15 @@ graph LR
   S2505 -.-> S2506
   S2507 -.-> S2506
   S2510 -.-> S2506
+  S3811 -.-> S2506
   S0001 --> S2507
   S0100 --> S2507
   S2122 --> S2507
   S2204 --> S2507
   S2205 --> S2507
   S2500 --> S2507
-  S2502 --> S2507
-  S2503 --> S2507
   S2505 --> S2507
+  S3815 --> S2507
   S0925 -.-> S2507
   S2206 -.-> S2507
   S2506 -.-> S2507
@@ -7712,9 +8058,9 @@ graph LR
   S2201 --> S2509
   S2202 --> S2509
   S2204 --> S2509
-  S2502 --> S2509
-  S2503 --> S2509
   S2508 --> S2509
+  S3809 --> S2509
+  S3815 --> S2509
   S0925 -.-> S2509
   S2203 -.-> S2509
   S2205 -.-> S2509
@@ -7732,12 +8078,12 @@ graph LR
   S2204 --> S2510
   S2205 --> S2510
   S2500 --> S2510
-  S2502 --> S2510
-  S2503 --> S2510
   S2505 --> S2510
   S2507 --> S2510
   S2508 --> S2510
   S2509 --> S2510
+  S3808 --> S2510
+  S3815 --> S2510
   S0627 -.-> S2510
   S0925 -.-> S2510
   S2206 -.-> S2510
@@ -7749,9 +8095,10 @@ graph LR
   S1483 -.-> S2520
   S1700 -.-> S2520
   S2521 -.-> S2520
+  S3813 -.-> S2520
   S0001 --> S2521
   S1421 --> S2521
-  S2520 --> S2521
+  S3814 --> S2521
   S1423 -.-> S2521
   S1425 -.-> S2521
   S1480 -.-> S2521
@@ -7818,11 +8165,11 @@ graph LR
   S1142 --> S2543
   S2541 --> S2543
   S2243 --> S2544
-  S2244 --> S2544
   S2543 --> S2544
   S0338 -.-> S2544
   S0351 -.-> S2544
   S1125 -.-> S2544
+  S3832 -.-> S2544
   S0047 --> S2545
   S2301 --> S2545
   S2303 --> S2545
@@ -7874,7 +8221,6 @@ graph LR
   S2141 --> S2565
   S2242 --> S2565
   S2243 --> S2565
-  S2244 --> S2565
   S2560 --> S2565
   S2562 --> S2565
   S0023 -.-> S2565
@@ -7887,7 +8233,6 @@ graph LR
   S0065 --> S2566
   S0425 --> S2566
   S2140 --> S2566
-  S2150 --> S2566
   S2260 --> S2566
   S2263 --> S2566
   S0023 -.-> S2566
@@ -7936,7 +8281,6 @@ graph LR
   S2221 --> S2580
   S2240 --> S2580
   S2243 --> S2580
-  S2244 --> S2580
   S2260 --> S2580
   S2104 -.-> S2580
   S2105 -.-> S2580
@@ -7944,6 +8288,7 @@ graph LR
   S2149 -.-> S2580
   S2150 -.-> S2580
   S2263 -.-> S2580
+  S4063 -.-> S2580
   S0001 --> S2600
   S0685 -.-> S2600
   S1485 -.-> S2600
@@ -8034,6 +8379,9 @@ graph LR
   S1908 -.-> S2622
   S2107 -.-> S2622
   S2149 -.-> S2622
+  S4030 -.-> S2622
+  S4031 -.-> S2622
+  S3971 -.-> S2622
   S0001 --> S2623
   S0004 --> S2623
   S0041 --> S2623
@@ -8046,7 +8394,7 @@ graph LR
   S2423 --> S2623
   S2620 --> S2623
   S2621 --> S2623
-  S2622 --> S2623
+  S4031 --> S2623
   S0023 -.-> S2623
   S0045 -.-> S2623
   S0351 -.-> S2623
@@ -8067,10 +8415,10 @@ graph LR
   S2261 --> S2624
   S2342 --> S2624
   S2343 --> S2624
-  S2345 --> S2624
   S2420 --> S2624
   S2424 --> S2624
   S2580 --> S2624
+  S4060 --> S2624
   S0023 -.-> S2624
   S0045 -.-> S2624
   S0351 -.-> S2624
@@ -8088,16 +8436,15 @@ graph LR
   S2240 --> S2625
   S2342 --> S2625
   S2343 --> S2625
-  S2344 --> S2625
-  S2345 --> S2625
-  S2346 --> S2625
   S2401 --> S2625
   S2403 --> S2625
   S2420 --> S2625
   S2421 --> S2625
   S2620 --> S2625
-  S2622 --> S2625
   S2624 --> S2625
+  S4031 --> S2625
+  S4061 --> S2625
+  S4062 --> S2625
   S0023 -.-> S2625
   S0045 -.-> S2625
   S0351 -.-> S2625
@@ -8140,7 +8487,6 @@ graph LR
   S2343 --> S2642
   S2401 --> S2642
   S2640 --> S2642
-  S2641 --> S2642
   S2402 -.-> S2642
   S2403 -.-> S2642
   S2643 -.-> S2642
@@ -8155,14 +8501,12 @@ graph LR
   S2242 --> S2643
   S2342 --> S2643
   S2343 --> S2643
-  S2344 --> S2643
-  S2345 --> S2643
   S2400 --> S2643
   S2401 --> S2643
   S2402 --> S2643
   S2640 --> S2643
-  S2641 --> S2643
   S2642 --> S2643
+  S4060 --> S2643
   S2346 -.-> S2643
   S2403 -.-> S2643
   S2405 -.-> S2643
@@ -8178,8 +8522,8 @@ graph LR
   S2420 --> S2644
   S2421 --> S2644
   S2422 --> S2644
-  S2641 --> S2644
   S2643 --> S2644
+  S4026 --> S2644
   S2405 -.-> S2644
   S2645 -.-> S2644
   S0001 --> S2645
@@ -8204,12 +8548,12 @@ graph LR
   S0622 -.-> S2645
   S2149 -.-> S2645
   S2346 -.-> S2645
+  S4062 -.-> S2645
   S0001 --> S2660
   S0041 --> S2660
   S0164 --> S2660
   S0165 --> S2660
   S2240 --> S2660
-  S2344 --> S2660
   S2400 --> S2660
   S2500 --> S2660
   S0045 -.-> S2660
@@ -8310,7 +8654,6 @@ graph LR
   S0165 --> S2667
   S2240 --> S2667
   S2342 --> S2667
-  S2506 --> S2667
   S2660 --> S2667
   S2661 --> S2667
   S2662 --> S2667
@@ -8346,7 +8689,6 @@ graph LR
   S2240 --> S2669
   S2342 --> S2669
   S2343 --> S2669
-  S2345 --> S2669
   S2400 --> S2669
   S2660 --> S2669
   S2661 --> S2669
@@ -8354,6 +8696,7 @@ graph LR
   S2663 --> S2669
   S2664 --> S2669
   S2665 --> S2669
+  S4060 --> S2669
   S0045 -.-> S2669
   S0351 -.-> S2669
   S0622 -.-> S2669
@@ -8384,6 +8727,7 @@ graph LR
   S2149 -.-> S2670
   S2346 -.-> S2670
   S2671 -.-> S2670
+  S4065 -.-> S2670
   S0001 --> S2671
   S0041 --> S2671
   S0047 --> S2671
@@ -8405,12 +8749,12 @@ graph LR
   S2149 -.-> S2671
   S2346 -.-> S2671
   S2670 -.-> S2671
+  S4065 -.-> S2671
   S0052 --> S2680
   S2140 --> S2680
   S2240 --> S2680
   S2242 --> S2680
   S2342 --> S2680
-  S2344 --> S2680
   S2400 --> S2680
   S2401 --> S2680
   S0023 -.-> S2680
@@ -8467,7 +8811,6 @@ graph LR
   S2401 --> S2683
   S2404 --> S2683
   S2501 --> S2683
-  S2504 --> S2683
   S2680 --> S2683
   S0023 -.-> S2683
   S0045 -.-> S2683
@@ -8482,7 +8825,6 @@ graph LR
   S2240 --> S2684
   S2342 --> S2684
   S2343 --> S2684
-  S2344 --> S2684
   S2400 --> S2684
   S2680 --> S2684
   S2681 --> S2684
@@ -8537,7 +8879,6 @@ graph LR
   S2242 --> S2687
   S2342 --> S2687
   S2343 --> S2687
-  S2346 --> S2687
   S2400 --> S2687
   S2401 --> S2687
   S2420 --> S2687
@@ -8547,6 +8888,7 @@ graph LR
   S2681 --> S2687
   S2682 --> S2687
   S2685 --> S2687
+  S3000 --> S2687
   S0023 -.-> S2687
   S0045 -.-> S2687
   S0351 -.-> S2687
@@ -8618,14 +8960,14 @@ graph LR
   S0052 --> S2705
   S2240 --> S2705
   S2343 --> S2705
-  S2344 --> S2705
-  S2345 --> S2705
   S2401 --> S2705
   S2560 --> S2705
   S2567 --> S2705
   S2700 --> S2705
   S2702 --> S2705
   S2704 --> S2705
+  S2400 --> S2705
+  S4060 --> S2705
   S0351 -.-> S2705
   S0622 -.-> S2705
   S2149 -.-> S2705
@@ -8775,9 +9117,11 @@ graph LR
   S2720 --> S2726
   S2721 --> S2726
   S2722 --> S2726
-  S2723 --> S2726
   S2724 --> S2726
   S2725 --> S2726
+  S2700 --> S2726
+  S3828 --> S2726
+  S3829 --> S2726
   S0023 -.-> S2726
   S0351 -.-> S2726
   S0622 -.-> S2726
@@ -8808,8 +9152,11 @@ graph LR
   S2720 --> S2728
   S2721 --> S2728
   S2722 --> S2728
-  S2723 --> S2728
   S2725 --> S2728
+  S2700 --> S2728
+  S3825 --> S2728
+  S3826 --> S2728
+  S3828 --> S2728
   S2569 -.-> S2728
   S2606 -.-> S2728
   S2724 -.-> S2728
@@ -8938,10 +9285,10 @@ graph LR
   S0001 --> S2764
   S0041 --> S2764
   S0420 --> S2764
-  S2361 --> S2764
-  S2362 --> S2764
   S2560 --> S2764
   S2568 --> S2764
+  S3781 --> S2764
+  S3782 --> S2764
   S0023 -.-> S2764
   S0045 -.-> S2764
   S0351 -.-> S2764
@@ -8958,7 +9305,6 @@ graph LR
   S2761 -.-> S2765
   S2762 -.-> S2765
   S2764 -.-> S2765
-  S2362 --> S2766
   S2560 --> S2766
   S2568 --> S2766
   S2760 --> S2766
@@ -8970,7 +9316,6 @@ graph LR
   S0100 --> S2780
   S2100 --> S2780
   S2480 --> S2780
-  S2483 --> S2780
   S2108 -.-> S2780
   S2149 -.-> S2780
   S2481 -.-> S2780
@@ -8998,10 +9343,11 @@ graph LR
   S2341 --> S2782
   S2420 --> S2782
   S2421 --> S2782
-  S2483 --> S2782
   S2545 --> S2782
   S2780 --> S2782
   S2781 --> S2782
+  S3805 --> S2782
+  S3806 --> S2782
   S0023 -.-> S2782
   S0045 -.-> S2782
   S0338 -.-> S2782
@@ -9020,7 +9366,6 @@ graph LR
   S2420 --> S2783
   S2421 --> S2783
   S2422 --> S2783
-  S2483 --> S2783
   S2545 --> S2783
   S2780 --> S2783
   S2781 --> S2783
@@ -9037,13 +9382,11 @@ graph LR
   S2242 --> S2784
   S2341 --> S2784
   S2342 --> S2784
-  S2344 --> S2784
   S2420 --> S2784
-  S2483 --> S2784
-  S2484 --> S2784
-  S2602 --> S2784
   S2780 --> S2784
   S2781 --> S2784
+  S3800 --> S2784
+  S2401 --> S2784
   S0023 -.-> S2784
   S0045 -.-> S2784
   S0338 -.-> S2784
@@ -9076,10 +9419,13 @@ graph LR
   S2401 --> S2801
   S2420 --> S2801
   S2480 --> S2801
-  S2483 --> S2801
-  S2484 --> S2801
   S2486 --> S2801
+  S3800 --> S2801
   S2108 -.-> S2801
+  S3801 -.-> S2801
+  S3802 -.-> S2801
+  S3803 -.-> S2801
+  S3804 -.-> S2801
   S0047 --> S2802
   S0052 --> S2802
   S0065 --> S2802
@@ -9091,7 +9437,6 @@ graph LR
   S2345 --> S2802
   S2346 --> S2802
   S2401 --> S2802
-  S2484 --> S2802
   S2800 --> S2802
   S2801 --> S2802
   S2108 -.-> S2802
@@ -9209,6 +9554,7 @@ graph LR
   S0351 -.-> S2826
   S0622 -.-> S2826
   S2149 -.-> S2826
+  S4066 -.-> S2826
   S2820 --> S2827
   S2821 --> S2827
   S2822 --> S2827
@@ -9236,8 +9582,6 @@ graph LR
   S2149 -.-> S2841
   S0001 --> S2842
   S2240 --> S2842
-  S2483 --> S2842
-  S2484 --> S2842
   S2840 --> S2842
   S2841 --> S2842
   S0351 -.-> S2842
@@ -9250,9 +9594,10 @@ graph LR
   S2400 --> S2843
   S2401 --> S2843
   S2403 --> S2843
-  S2484 --> S2843
   S2840 --> S2843
   S2842 --> S2843
+  S3801 --> S2843
+  S3802 --> S2843
   S0351 -.-> S2843
   S0622 -.-> S2843
   S2149 -.-> S2843
@@ -9260,12 +9605,10 @@ graph LR
   S2140 --> S2844
   S2240 --> S2844
   S2241 --> S2844
-  S2346 --> S2844
   S2401 --> S2844
   S2402 --> S2844
   S2420 --> S2844
   S2422 --> S2844
-  S2484 --> S2844
   S2840 --> S2844
   S2841 --> S2844
   S2842 --> S2844
@@ -9283,7 +9626,6 @@ graph LR
   S2240 --> S2860
   S2340 --> S2860
   S2341 --> S2860
-  S2520 --> S2860
   S2522 --> S2860
   S2524 --> S2860
   S2149 -.-> S2860
@@ -9350,7 +9692,6 @@ graph LR
   S2341 --> S2864
   S2342 --> S2864
   S2403 --> S2864
-  S2520 --> S2864
   S2522 --> S2864
   S2860 --> S2864
   S2149 -.-> S2864
@@ -9364,19 +9705,18 @@ graph LR
   S2340 --> S2865
   S2341 --> S2865
   S2342 --> S2865
-  S2345 --> S2865
   S2400 --> S2865
   S2401 --> S2865
   S2402 --> S2865
   S2403 --> S2865
   S2420 --> S2865
-  S2520 --> S2865
   S2524 --> S2865
   S2860 --> S2865
   S2861 --> S2865
   S2862 --> S2865
   S2863 --> S2865
   S2864 --> S2865
+  S4061 --> S2865
   S0023 -.-> S2865
   S0045 -.-> S2865
   S0351 -.-> S2865
@@ -9390,8 +9730,8 @@ graph LR
   S2242 --> S2880
   S2342 --> S2880
   S2343 --> S2880
-  S2344 --> S2880
   S2401 --> S2880
+  S0041 --> S2880
   S0023 -.-> S2880
   S0045 -.-> S2880
   S0351 -.-> S2880
@@ -9403,7 +9743,6 @@ graph LR
   S2242 --> S2881
   S2342 --> S2881
   S2360 --> S2881
-  S2363 --> S2881
   S2525 --> S2881
   S0023 -.-> S2881
   S0045 -.-> S2881
@@ -9438,10 +9777,10 @@ graph LR
   S2240 --> S2883
   S2342 --> S2883
   S2343 --> S2883
-  S2363 --> S2883
   S2421 --> S2883
   S2880 --> S2883
   S2881 --> S2883
+  S3783 --> S2883
   S0023 -.-> S2883
   S0045 -.-> S2883
   S0351 -.-> S2883
@@ -9450,10 +9789,12 @@ graph LR
   S2149 -.-> S2883
   S2346 -.-> S2883
   S2882 -.-> S2883
+  S4040 -.-> S2883
+  S3880 -.-> S2883
+  S3797 -.-> S2883
   S0001 --> S2884
   S0004 --> S2884
   S1640 --> S2884
-  S2363 --> S2884
   S2560 --> S2884
   S2562 --> S2884
   S2568 --> S2884
@@ -9466,6 +9807,8 @@ graph LR
   S0622 -.-> S2884
   S2149 -.-> S2884
   S2567 -.-> S2884
+  S3888 -.-> S2884
+  S4045 -.-> S2884
   S0001 --> S2885
   S1640 --> S2885
   S2560 --> S2885
@@ -9495,11 +9838,12 @@ graph LR
   S0622 -.-> S2886
   S2149 -.-> S2886
   S2567 -.-> S2886
+  S3889 -.-> S2886
+  S3998 -.-> S2886
   S0001 --> S2887
   S0065 --> S2887
   S0543 --> S2887
   S2360 --> S2887
-  S2363 --> S2887
   S2880 --> S2887
   S2881 --> S2887
   S2883 --> S2887
@@ -9512,13 +9856,15 @@ graph LR
   S2525 -.-> S2887
   S2888 -.-> S2887
   S2889 -.-> S2887
+  S4043 -.-> S2887
   S0001 --> S2888
   S2142 --> S2888
-  S2363 --> S2888
   S2421 --> S2888
   S2881 --> S2888
-  S2883 --> S2888
-  S2887 --> S2888
+  S3797 --> S2888
+  S3880 --> S2888
+  S3887 --> S2888
+  S4040 --> S2888
   S0023 -.-> S2888
   S0045 -.-> S2888
   S0351 -.-> S2888
@@ -9527,7 +9873,6 @@ graph LR
   S2422 -.-> S2888
   S0001 --> S2889
   S0047 --> S2889
-  S2363 --> S2889
   S2422 --> S2889
   S2880 --> S2889
   S2882 --> S2889
@@ -9541,29 +9886,32 @@ graph LR
   S2887 -.-> S2889
   S2888 -.-> S2889
   S2890 -.-> S2889
+  S4044 -.-> S2889
   S0001 --> S2890
   S0004 --> S2890
   S0303 --> S2890
   S0623 --> S2890
   S2140 --> S2890
-  S2345 --> S2890
   S2880 --> S2890
-  S2884 --> S2890
-  S2886 --> S2890
-  S2887 --> S2890
-  S2889 --> S2890
+  S4043 --> S2890
+  S4044 --> S2890
+  S4045 --> S2890
+  S0041 --> S2890
   S0023 -.-> S2890
   S0045 -.-> S2890
   S0351 -.-> S2890
   S0622 -.-> S2890
   S2149 -.-> S2890
   S2346 -.-> S2890
+  S3891 -.-> S2890
+  S3892 -.-> S2890
   S0100 --> S2900
   S0500 --> S2900
   S0544 --> S2900
   S2160 --> S2900
   S2462 --> S2900
   S2107 -.-> S2900
+  S4071 -.-> S2900
   S0500 --> S2901
   S0544 --> S2901
   S2162 --> S2901
@@ -9577,8 +9925,9 @@ graph LR
   S2162 --> S2902
   S2221 --> S2902
   S2462 --> S2902
-  S2900 --> S2902
   S2901 --> S2902
+  S4070 --> S2902
+  S4071 --> S2902
   S2107 -.-> S2902
   S0100 --> S2903
   S0425 --> S2903
@@ -9586,7 +9935,7 @@ graph LR
   S0544 --> S2903
   S2162 --> S2903
   S2462 --> S2903
-  S2464 --> S2903
+  S3790 --> S2903
   S2107 -.-> S2903
   S0100 --> S2904
   S0425 --> S2904
@@ -9594,25 +9943,24 @@ graph LR
   S0544 --> S2904
   S2162 --> S2904
   S2221 --> S2904
-  S2460 --> S2904
-  S2461 --> S2904
   S2462 --> S2904
-  S2464 --> S2904
-  S2465 --> S2904
-  S2466 --> S2904
-  S2900 --> S2904
   S2901 --> S2904
   S2902 --> S2904
   S2903 --> S2904
+  S3786 --> S2904
+  S3787 --> S2904
+  S3790 --> S2904
+  S3795 --> S2904
+  S4070 --> S2904
   S2107 -.-> S2904
   S0100 --> S2905
   S0425 --> S2905
   S2165 --> S2905
   S2220 --> S2905
-  S2484 --> S2905
   S2485 --> S2905
   S2902 --> S2905
   S2904 --> S2905
+  S3805 --> S2905
   S1908 -.-> S2905
   S2107 -.-> S2905
   S2108 -.-> S2905
@@ -9655,7 +10003,6 @@ graph LR
   S2342 --> S2922
   S2400 --> S2922
   S2401 --> S2922
-  S2602 --> S2922
   S2149 -.-> S2922
   S2346 -.-> S2922
   S2404 -.-> S2922
@@ -9663,7 +10010,6 @@ graph LR
   S2342 --> S2923
   S2400 --> S2923
   S2401 --> S2923
-  S2602 --> S2923
   S2922 --> S2923
   S2149 -.-> S2923
   S2346 -.-> S2923
@@ -9698,9 +10044,6 @@ graph LR
   S2103 --> S2940
   S2260 --> S2940
   S2462 --> S2940
-  S2801 --> S2940
-  S2802 --> S2940
-  S2900 --> S2940
   S2107 -.-> S2940
   S2108 -.-> S2940
   S0001 --> S2941
@@ -9711,12 +10054,12 @@ graph LR
   S2240 --> S2941
   S2260 --> S2941
   S2343 --> S2941
-  S2345 --> S2941
   S2462 --> S2941
-  S2464 --> S2941
-  S2802 --> S2941
   S2903 --> S2941
   S2940 --> S2941
+  S3790 --> S2941
+  S0041 --> S2941
+  S4060 --> S2941
   S0023 -.-> S2941
   S0045 -.-> S2941
   S0351 -.-> S2941
@@ -9737,7 +10080,6 @@ graph LR
   S2343 --> S2942
   S2345 --> S2942
   S2462 --> S2942
-  S2802 --> S2942
   S2902 --> S2942
   S2904 --> S2942
   S2905 --> S2942
@@ -9756,7 +10098,6 @@ graph LR
   S0001 --> S2943
   S2240 --> S2943
   S2342 --> S2943
-  S2344 --> S2943
   S2400 --> S2943
   S2401 --> S2943
   S2404 --> S2943
@@ -9768,13 +10109,12 @@ graph LR
   S0425 --> S2944
   S2420 --> S2944
   S2480 --> S2944
-  S2483 --> S2944
-  S2484 --> S2944
   S2486 --> S2944
-  S2801 --> S2944
   S2940 --> S2944
+  S3800 --> S2944
   S2108 -.-> S2944
   S2149 -.-> S2944
+  S2801 -.-> S2944
   S0001 --> S2945
   S2140 --> S2945
   S2142 --> S2945
@@ -9809,7 +10149,6 @@ graph LR
   S2140 --> S2947
   S2343 --> S2947
   S2345 --> S2947
-  S2802 --> S2947
   S2803 --> S2947
   S2940 --> S2947
   S2941 --> S2947
@@ -9825,11 +10164,11 @@ graph LR
   S2342 --> S2948
   S2404 --> S2948
   S2683 --> S2948
-  S2804 --> S2948
   S2941 --> S2948
   S2943 --> S2948
   S2108 -.-> S2948
   S2149 -.-> S2948
+  S2804 -.-> S2948
   S0052 --> S2949
   S0065 --> S2949
   S2140 --> S2949
@@ -9839,8 +10178,9 @@ graph LR
   S2805 --> S2949
   S2940 --> S2949
   S2941 --> S2949
-  S2942 --> S2949
   S2947 --> S2949
+  S3845 --> S2949
+  S3846 --> S2949
   S0023 -.-> S2949
   S0045 -.-> S2949
   S0351 -.-> S2949
@@ -9858,7 +10198,6 @@ graph LR
   S2260 --> S2950
   S2343 --> S2950
   S2465 --> S2950
-  S2484 --> S2950
   S2485 --> S2950
   S2900 --> S2950
   S2901 --> S2950
@@ -9894,11 +10233,11 @@ graph LR
   S2241 --> S2952
   S2342 --> S2952
   S2343 --> S2952
-  S2344 --> S2952
   S2683 --> S2952
   S2940 --> S2952
   S2941 --> S2952
   S2943 --> S2952
+  S2400 --> S2952
   S0023 -.-> S2952
   S0045 -.-> S2952
   S0351 -.-> S2952
@@ -9925,7 +10264,6 @@ graph LR
   S2343 --> S2954
   S2345 --> S2954
   S2346 --> S2954
-  S2802 --> S2954
   S2803 --> S2954
   S2805 --> S2954
   S2940 --> S2954
@@ -9949,13 +10287,12 @@ graph LR
   S2343 --> S2955
   S2345 --> S2955
   S2346 --> S2955
-  S2802 --> S2955
   S2805 --> S2955
   S2940 --> S2955
   S2941 --> S2955
   S2943 --> S2955
-  S2947 --> S2955
   S2952 --> S2955
+  S3844 --> S2955
   S0023 -.-> S2955
   S0045 -.-> S2955
   S0622 -.-> S2955
@@ -9971,24 +10308,21 @@ graph LR
   S2343 --> S2956
   S2345 --> S2956
   S2346 --> S2956
-  S2802 --> S2956
   S2805 --> S2956
   S2941 --> S2956
   S2943 --> S2956
-  S2947 --> S2956
-  S2949 --> S2956
   S2952 --> S2956
+  S3844 --> S2956
+  S3846 --> S2956
   S0023 -.-> S2956
   S0351 -.-> S2956
   S0622 -.-> S2956
   S2149 -.-> S2956
   S0001 --> S2957
-  S2345 --> S2957
-  S2484 --> S2957
-  S2801 --> S2957
   S2940 --> S2957
-  S2942 --> S2957
   S2944 --> S2957
+  S3840 --> S2957
+  S4061 --> S2957
   S2108 -.-> S2957
   S2149 -.-> S2957
   S0001 --> S2958
@@ -10004,8 +10338,8 @@ graph LR
   S2621 --> S2958
   S2623 --> S2958
   S2940 --> S2958
-  S2942 --> S2958
-  S2945 --> S2958
+  S3840 --> S2958
+  S3841 --> S2958
   S0023 -.-> S2958
   S0045 -.-> S2958
   S0351 -.-> S2958
@@ -10014,12 +10348,9 @@ graph LR
   S2140 --> S2959
   S2420 --> S2959
   S2683 --> S2959
-  S2802 --> S2959
   S2940 --> S2959
   S2941 --> S2959
-  S2942 --> S2959
   S2943 --> S2959
-  S2945 --> S2959
   S2952 --> S2959
   S0023 -.-> S2959
   S0045 -.-> S2959
@@ -10078,7 +10409,6 @@ graph LR
   S2560 --> S2962
   S2620 --> S2962
   S2621 --> S2962
-  S2622 --> S2962
   S2760 --> S2962
   S2761 --> S2962
   S2762 --> S2962
@@ -10087,7 +10417,8 @@ graph LR
   S2782 --> S2962
   S2783 --> S2962
   S2960 --> S2962
-  S2961 --> S2962
+  S3854 --> S2962
+  S3855 --> S2962
   S0023 -.-> S2962
   S0045 -.-> S2962
   S0351 -.-> S2962
@@ -10096,11 +10427,11 @@ graph LR
   S2963 -.-> S2962
   S2964 -.-> S2962
   S2965 -.-> S2962
+  S4031 -.-> S2962
   S0001 --> S2963
   S0041 --> S2963
   S2303 --> S2963
   S2341 --> S2963
-  S2483 --> S2963
   S2545 --> S2963
   S2620 --> S2963
   S2760 --> S2963
@@ -10110,7 +10441,9 @@ graph LR
   S2782 --> S2963
   S2784 --> S2963
   S2960 --> S2963
-  S2961 --> S2963
+  S3805 --> S2963
+  S3806 --> S2963
+  S3854 --> S2963
   S0023 -.-> S2963
   S0045 -.-> S2963
   S0351 -.-> S2963
@@ -10124,23 +10457,19 @@ graph LR
   S0740 --> S2964
   S1640 --> S2964
   S2420 --> S2964
-  S2484 --> S2964
   S2541 --> S2964
   S2560 --> S2964
   S2561 --> S2964
   S2562 --> S2964
   S2567 --> S2964
   S2620 --> S2964
-  S2622 --> S2964
   S2761 --> S2964
   S2763 --> S2964
   S2783 --> S2964
-  S2801 --> S2964
   S2820 --> S2964
   S2821 --> S2964
   S2842 --> S2964
   S2960 --> S2964
-  S2961 --> S2964
   S2962 --> S2964
   S0023 -.-> S2964
   S0045 -.-> S2964
@@ -10150,8 +10479,8 @@ graph LR
   S2826 -.-> S2964
   S2963 -.-> S2964
   S2965 -.-> S2964
+  S2801 -.-> S2964
   S2960 --> S2965
-  S2961 --> S2965
   S2962 --> S2965
   S2963 --> S2965
   S2964 --> S2965
@@ -10175,7 +10504,6 @@ graph LR
   S2420 --> S2980
   S2421 --> S2980
   S2422 --> S2980
-  S2484 --> S2980
   S2620 --> S2980
   S2621 --> S2980
   S2622 --> S2980
@@ -10184,6 +10512,7 @@ graph LR
   S2801 --> S2980
   S2825 --> S2980
   S2842 --> S2980
+  S3800 --> S2980
   S0023 -.-> S2980
   S0045 -.-> S2980
   S0351 -.-> S2980
@@ -10234,12 +10563,9 @@ graph LR
   S2100 --> S2982
   S2142 --> S2982
   S2240 --> S2982
-  S2484 --> S2982
   S2780 --> S2982
   S2784 --> S2982
-  S2801 --> S2982
   S2842 --> S2982
-  S2980 --> S2982
   S0023 -.-> S2982
   S0045 -.-> S2982
   S0351 -.-> S2982
@@ -10252,6 +10578,7 @@ graph LR
   S2984 -.-> S2982
   S2985 -.-> S2982
   S2986 -.-> S2982
+  S2801 -.-> S2982
   S0001 --> S2983
   S0004 --> S2983
   S0041 --> S2983
@@ -10279,8 +10606,14 @@ graph LR
   S2825 --> S2983
   S2842 --> S2983
   S2980 --> S2983
-  S2981 --> S2983
   S2982 --> S2983
+  S3760 --> S2983
+  S3764 --> S2983
+  S3765 --> S2983
+  S3768 --> S2983
+  S3770 --> S2983
+  S3772 --> S2983
+  S3773 --> S2983
   S0023 -.-> S2983
   S0045 -.-> S2983
   S0351 -.-> S2983
@@ -10307,9 +10640,9 @@ graph LR
   S2825 --> S2984
   S2842 --> S2984
   S2980 --> S2984
-  S2981 --> S2984
   S2982 --> S2984
   S2983 --> S2984
+  S3760 --> S2984
   S0023 -.-> S2984
   S0045 -.-> S2984
   S0351 -.-> S2984
@@ -10368,10 +10701,17 @@ graph LR
   S2842 --> S2985
   S2906 --> S2985
   S2980 --> S2985
-  S2981 --> S2985
   S2982 --> S2985
   S2983 --> S2985
   S2984 --> S2985
+  S3760 --> S2985
+  S3764 --> S2985
+  S3765 --> S2985
+  S3768 --> S2985
+  S3770 --> S2985
+  S3772 --> S2985
+  S3773 --> S2985
+  S3775 --> S2985
   S0023 -.-> S2985
   S0045 -.-> S2985
   S0351 -.-> S2985
@@ -10388,7 +10728,6 @@ graph LR
   S2801 --> S2986
   S2842 --> S2986
   S2980 --> S2986
-  S2981 --> S2986
   S2982 --> S2986
   S2983 --> S2986
   S2984 --> S2986
@@ -10408,10 +10747,8 @@ graph LR
   S2240 --> S3000
   S2260 --> S3000
   S2343 --> S3000
-  S2346 --> S3000
   S2401 --> S3000
-  S2801 --> S3000
-  S2802 --> S3000
+  S4060 --> S3000
   S0023 -.-> S3000
   S0045 -.-> S3000
   S0351 -.-> S3000
@@ -10419,6 +10756,7 @@ graph LR
   S2803 -.-> S3000
   S2804 -.-> S3000
   S2805 -.-> S3000
+  S2801 -.-> S3000
   S0001 --> S3001
   S0047 --> S3001
   S0100 --> S3001
@@ -10429,7 +10767,6 @@ graph LR
   S2343 --> S3001
   S2401 --> S3001
   S2403 --> S3001
-  S2641 --> S3001
   S2643 --> S3001
   S2644 --> S3001
   S2681 --> S3001
@@ -10449,10 +10786,8 @@ graph LR
   S0052 --> S3002
   S0100 --> S3002
   S2240 --> S3002
-  S2802 --> S3002
-  S2803 --> S3002
-  S2883 --> S3002
   S3000 --> S3002
+  S3797 --> S3002
   S0023 -.-> S3002
   S0045 -.-> S3002
   S0351 -.-> S3002
@@ -10518,7 +10853,6 @@ graph LR
   S3000 --> S3005
   S3001 --> S3005
   S3002 --> S3005
-  S3003 --> S3005
   S3004 --> S3005
   S0023 -.-> S3005
   S0045 -.-> S3005
@@ -10535,9 +10869,10 @@ graph LR
   S2545 --> S3020
   S2620 --> S3020
   S2621 --> S3020
-  S2622 --> S3020
   S2881 --> S3020
   S2882 --> S3020
+  S4031 --> S3020
+  S3971 --> S3020
   S0023 -.-> S3020
   S0045 -.-> S3020
   S0351 -.-> S3020
@@ -10550,18 +10885,18 @@ graph LR
   S0065 --> S3021
   S2342 --> S3021
   S2343 --> S3021
-  S2363 --> S3021
   S2420 --> S3021
   S2620 --> S3021
   S2621 --> S3021
-  S2622 --> S3021
   S2624 --> S3021
   S2643 --> S3021
   S2669 --> S3021
   S2880 --> S3021
   S2882 --> S3021
-  S2883 --> S3021
   S3020 --> S3021
+  S3783 --> S3021
+  S3971 --> S3021
+  S3797 --> S3021
   S0023 -.-> S3021
   S0045 -.-> S3021
   S0351 -.-> S3021
@@ -10569,11 +10904,9 @@ graph LR
   S2149 -.-> S3021
   S2346 -.-> S3021
   S0001 --> S3022
-  S2363 --> S3022
   S2420 --> S3022
   S2620 --> S3022
   S2621 --> S3022
-  S2622 --> S3022
   S2881 --> S3022
   S2882 --> S3022
   S2888 --> S3022
@@ -10597,7 +10930,6 @@ graph LR
   S2240 --> S3023
   S2342 --> S3023
   S2343 --> S3023
-  S2363 --> S3023
   S2421 --> S3023
   S2465 --> S3023
   S2620 --> S3023
@@ -10606,6 +10938,7 @@ graph LR
   S2900 --> S3023
   S2902 --> S3023
   S2904 --> S3023
+  S3783 --> S3023
   S0023 -.-> S3023
   S0045 -.-> S3023
   S0351 -.-> S3023
@@ -10620,15 +10953,13 @@ graph LR
   S0425 --> S3024
   S2161 --> S3024
   S2221 --> S3024
-  S2363 --> S3024
-  S2465 --> S3024
   S2620 --> S3024
   S2880 --> S3024
-  S2883 --> S3024
-  S2900 --> S3024
   S2902 --> S3024
   S2904 --> S3024
-  S3023 --> S3024
+  S3881 --> S3024
+  S3797 --> S3024
+  S4040 --> S3024
   S0023 -.-> S3024
   S0045 -.-> S3024
   S0351 -.-> S3024
@@ -10644,22 +10975,25 @@ graph LR
   S2240 --> S3025
   S2342 --> S3025
   S2343 --> S3025
-  S2363 --> S3025
   S2620 --> S3025
-  S2803 --> S3025
-  S2805 --> S3025
   S2880 --> S3025
-  S2883 --> S3025
   S3020 --> S3025
   S3021 --> S3025
-  S3023 --> S3025
   S3024 --> S3025
+  S3881 --> S3025
+  S3882 --> S3025
+  S3797 --> S3025
+  S3880 --> S3025
+  S4040 --> S3025
+  S3870 --> S3025
   S0023 -.-> S3025
   S0045 -.-> S3025
   S0351 -.-> S3025
   S0622 -.-> S3025
   S2149 -.-> S3025
   S2346 -.-> S3025
+  S2803 -.-> S3025
+  S2805 -.-> S3025
   S0001 --> S3026
   S0047 --> S3026
   S2363 --> S3026
@@ -10684,7 +11018,6 @@ graph LR
   S0065 --> S3027
   S0543 --> S3027
   S2360 --> S3027
-  S2363 --> S3027
   S2669 --> S3027
   S2880 --> S3027
   S2881 --> S3027
@@ -10785,7 +11118,6 @@ graph LR
   S2740 --> S3041
   S2741 --> S3041
   S2742 --> S3041
-  S3040 --> S3041
   S0023 -.-> S3041
   S0351 -.-> S3041
   S0622 -.-> S3041
@@ -10807,7 +11139,6 @@ graph LR
   S2568 --> S3042
   S2620 --> S3042
   S2621 --> S3042
-  S2622 --> S3042
   S2727 --> S3042
   S2742 --> S3042
   S2761 --> S3042
@@ -10879,10 +11210,11 @@ graph LR
   S2742 --> S3045
   S2820 --> S3045
   S2821 --> S3045
-  S3040 --> S3045
   S3041 --> S3045
   S3042 --> S3045
-  S3044 --> S3045
+  S3896 --> S3045
+  S3897 --> S3045
+  S3898 --> S3045
   S0023 -.-> S3045
   S0351 -.-> S3045
   S0622 -.-> S3045
@@ -10896,7 +11228,6 @@ graph LR
   S2340 --> S3060
   S2341 --> S3060
   S2342 --> S3060
-  S2520 --> S3060
   S2522 --> S3060
   S2524 --> S3060
   S2620 --> S3060
@@ -10950,7 +11281,6 @@ graph LR
   S2421 --> S3063
   S2422 --> S3063
   S2680 --> S3063
-  S2802 --> S3063
   S2860 --> S3063
   S2862 --> S3063
   S2863 --> S3063
@@ -10976,7 +11306,6 @@ graph LR
   S2863 --> S3064
   S2865 --> S3064
   S3060 --> S3064
-  S3063 --> S3064
   S0023 -.-> S3064
   S2803 -.-> S3064
   S0001 --> S3065
@@ -10989,7 +11318,6 @@ graph LR
   S2524 --> S3065
   S2621 --> S3065
   S2622 --> S3065
-  S2802 --> S3065
   S2860 --> S3065
   S2861 --> S3065
   S2862 --> S3065
@@ -11003,7 +11331,6 @@ graph LR
   S3060 --> S3065
   S3061 --> S3065
   S3062 --> S3065
-  S3063 --> S3065
   S3064 --> S3065
   S0023 -.-> S3065
   S2803 -.-> S3065
@@ -11014,14 +11341,10 @@ graph LR
   S2340 --> S3066
   S2341 --> S3066
   S2342 --> S3066
-  S2344 --> S3066
-  S2345 --> S3066
   S2422 --> S3066
   S2522 --> S3066
   S2524 --> S3066
   S2621 --> S3066
-  S2622 --> S3066
-  S2802 --> S3066
   S2860 --> S3066
   S2861 --> S3066
   S2862 --> S3066
@@ -11031,13 +11354,16 @@ graph LR
   S2880 --> S3066
   S2881 --> S3066
   S2882 --> S3066
-  S2883 --> S3066
-  S3060 --> S3066
-  S3061 --> S3066
-  S3062 --> S3066
-  S3063 --> S3066
-  S3064 --> S3066
-  S3065 --> S3066
+  S3971 --> S3066
+  S3750 --> S3066
+  S3900 --> S3066
+  S3901 --> S3066
+  S3902 --> S3066
+  S3903 --> S3066
+  S3904 --> S3066
+  S3905 --> S3066
+  S3924 --> S3066
+  S3926 --> S3066
   S0023 -.-> S3066
   S2803 -.-> S3066
   S0001 --> S3080
@@ -11063,11 +11389,11 @@ graph LR
   S2343 --> S3081
   S2401 --> S3081
   S2402 --> S3081
-  S2641 --> S3081
   S2681 --> S3081
   S2682 --> S3081
   S2683 --> S3081
-  S3080 --> S3081
+  S3921 --> S3081
+  S3922 --> S3081
   S0023 -.-> S3081
   S0351 -.-> S3081
   S0622 -.-> S3081
@@ -11079,7 +11405,8 @@ graph LR
   S2402 --> S3082
   S2682 --> S3082
   S2683 --> S3082
-  S3081 --> S3082
+  S3750 --> S3082
+  S3923 --> S3082
   S0023 -.-> S3082
   S0351 -.-> S3082
   S0622 -.-> S3082
@@ -11093,7 +11420,8 @@ graph LR
   S2681 --> S3083
   S2682 --> S3083
   S2683 --> S3083
-  S3081 --> S3083
+  S3750 --> S3083
+  S3923 --> S3083
   S0023 -.-> S3083
   S0351 -.-> S3083
   S0622 -.-> S3083
@@ -11106,7 +11434,8 @@ graph LR
   S2681 --> S3084
   S2682 --> S3084
   S2683 --> S3084
-  S3081 --> S3084
+  S3750 --> S3084
+  S3923 --> S3084
   S0023 -.-> S3084
   S0351 -.-> S3084
   S0622 -.-> S3084
@@ -11120,9 +11449,9 @@ graph LR
   S2681 --> S3085
   S2682 --> S3085
   S2683 --> S3085
-  S3080 --> S3085
-  S3081 --> S3085
-  S3084 --> S3085
+  S2342 --> S3085
+  S3750 --> S3085
+  S3926 --> S3085
   S0023 -.-> S3085
   S0351 -.-> S3085
   S0622 -.-> S3085
@@ -11135,8 +11464,10 @@ graph LR
   S2681 --> S3086
   S2682 --> S3086
   S2683 --> S3086
-  S3081 --> S3086
   S3085 --> S3086
+  S2342 --> S3086
+  S3750 --> S3086
+  S3926 --> S3086
   S0023 -.-> S3086
   S0351 -.-> S3086
   S0622 -.-> S3086
@@ -11149,11 +11480,12 @@ graph LR
   S2681 --> S3087
   S2682 --> S3087
   S2683 --> S3087
-  S2802 --> S3087
-  S3080 --> S3087
-  S3081 --> S3087
   S3085 --> S3087
   S3086 --> S3087
+  S3921 --> S3087
+  S3922 --> S3087
+  S3750 --> S3087
+  S3923 --> S3087
   S0023 -.-> S3087
   S0351 -.-> S3087
   S0622 -.-> S3087
@@ -11167,9 +11499,11 @@ graph LR
   S2681 --> S3088
   S2682 --> S3088
   S2683 --> S3088
-  S3080 --> S3088
-  S3081 --> S3088
   S3082 --> S3088
+  S3921 --> S3088
+  S3922 --> S3088
+  S3750 --> S3088
+  S3923 --> S3088
   S0023 -.-> S3088
   S0351 -.-> S3088
   S0622 -.-> S3088
@@ -11182,10 +11516,12 @@ graph LR
   S2403 --> S3089
   S2643 --> S3089
   S2644 --> S3089
-  S3080 --> S3089
-  S3081 --> S3089
   S3085 --> S3089
   S3086 --> S3089
+  S3921 --> S3089
+  S3922 --> S3089
+  S3750 --> S3089
+  S3923 --> S3089
   S0023 -.-> S3089
   S0351 -.-> S3089
   S0622 -.-> S3089
@@ -11205,9 +11541,6 @@ graph LR
   S2681 --> S3090
   S2682 --> S3090
   S2683 --> S3090
-  S2802 --> S3090
-  S3080 --> S3090
-  S3081 --> S3090
   S3082 --> S3090
   S3083 --> S3090
   S3084 --> S3090
@@ -11216,6 +11549,10 @@ graph LR
   S3087 --> S3090
   S3088 --> S3090
   S3089 --> S3090
+  S3921 --> S3090
+  S3922 --> S3090
+  S3750 --> S3090
+  S3923 --> S3090
   S0023 -.-> S3090
   S0351 -.-> S3090
   S0622 -.-> S3090
@@ -11229,14 +11566,15 @@ graph LR
   S2643 --> S3091
   S2669 --> S3091
   S2670 --> S3091
-  S2802 --> S3091
-  S3080 --> S3091
-  S3081 --> S3091
   S3085 --> S3091
   S3086 --> S3091
   S3087 --> S3091
   S3089 --> S3091
   S3090 --> S3091
+  S3921 --> S3091
+  S3922 --> S3091
+  S3750 --> S3091
+  S3923 --> S3091
   S0023 -.-> S3091
   S0351 -.-> S3091
   S0622 -.-> S3091
@@ -11248,14 +11586,15 @@ graph LR
   S2643 --> S3092
   S2669 --> S3092
   S2671 --> S3092
-  S2802 --> S3092
-  S3080 --> S3092
-  S3081 --> S3092
   S3085 --> S3092
   S3086 --> S3092
   S3087 --> S3092
   S3089 --> S3092
   S3090 --> S3092
+  S3921 --> S3092
+  S3922 --> S3092
+  S3750 --> S3092
+  S3923 --> S3092
   S0023 -.-> S3092
   S0351 -.-> S3092
   S0622 -.-> S3092
@@ -11267,14 +11606,15 @@ graph LR
   S2422 --> S3093
   S2643 --> S3093
   S2669 --> S3093
-  S2802 --> S3093
-  S3080 --> S3093
-  S3081 --> S3093
   S3085 --> S3093
   S3086 --> S3093
   S3087 --> S3093
   S3089 --> S3093
   S3090 --> S3093
+  S3921 --> S3093
+  S3922 --> S3093
+  S3750 --> S3093
+  S3923 --> S3093
   S0023 -.-> S3093
   S0351 -.-> S3093
   S0622 -.-> S3093
@@ -11292,7 +11632,6 @@ graph LR
   S2640 --> S3100
   S2669 --> S3100
   S2800 --> S3100
-  S2802 --> S3100
   S2803 --> S3100
   S2805 --> S3100
   S0622 -.-> S3100
@@ -11310,7 +11649,6 @@ graph LR
   S2640 --> S3101
   S2800 --> S3101
   S2801 --> S3101
-  S2802 --> S3101
   S2805 --> S3101
   S3100 --> S3101
   S0622 -.-> S3101
@@ -11330,7 +11668,6 @@ graph LR
   S2400 --> S3102
   S2401 --> S3102
   S2640 --> S3102
-  S2641 --> S3102
   S2642 --> S3102
   S2643 --> S3102
   S2660 --> S3102
@@ -11341,7 +11678,6 @@ graph LR
   S2669 --> S3102
   S2800 --> S3102
   S2801 --> S3102
-  S2802 --> S3102
   S2805 --> S3102
   S3100 --> S3102
   S3101 --> S3102
@@ -11354,7 +11690,6 @@ graph LR
   S2343 --> S3103
   S2643 --> S3103
   S2669 --> S3103
-  S2802 --> S3103
   S3101 --> S3103
   S3102 --> S3103
   S0622 -.-> S3103
@@ -11372,7 +11707,6 @@ graph LR
   S2343 --> S3104
   S2643 --> S3104
   S2669 --> S3104
-  S2802 --> S3104
   S2805 --> S3104
   S3100 --> S3104
   S3101 --> S3104
@@ -11380,9 +11714,6 @@ graph LR
   S3103 -.-> S3104
   S0622 -.-> S3104
   S0023 -.-> S3104
-  S3103 ==> S3104
-  S3104 ==> S0622
-  S3104 ==> S0023
   S0001 --> S3105
   S0004 --> S3105
   S0041 --> S3105
@@ -11402,7 +11733,6 @@ graph LR
   S2623 --> S3105
   S2624 --> S3105
   S2640 --> S3105
-  S2802 --> S3105
   S2902 --> S3105
   S2904 --> S3105
   S2905 --> S3105
@@ -11422,7 +11752,6 @@ graph LR
   S2346 --> S3106
   S2401 --> S3106
   S2800 --> S3106
-  S2802 --> S3106
   S2803 --> S3106
   S2805 --> S3106
   S3100 --> S3106
@@ -11447,7 +11776,6 @@ graph LR
   S2149 -.-> S3120
   S0001 --> S3121
   S2240 --> S3121
-  S2484 --> S3121
   S2822 --> S3121
   S2841 --> S3121
   S2842 --> S3121
@@ -11494,13 +11822,11 @@ graph LR
   S2149 -.-> S3123
   S0001 --> S3124
   S2420 --> S3124
-  S2801 --> S3124
   S2841 --> S3124
   S2842 --> S3124
-  S3120 --> S3124
-  S3121 --> S3124
-  S3122 --> S3124
-  S3123 --> S3124
+  S3950 --> S3124
+  S3952 --> S3124
+  S3955 --> S3124
   S0023 -.-> S3124
   S0045 -.-> S3124
   S0351 -.-> S3124
@@ -11532,9 +11858,9 @@ graph LR
   S2840 --> S3126
   S2841 --> S3126
   S2842 --> S3126
-  S3120 --> S3126
-  S3121 --> S3126
-  S3123 --> S3126
+  S3950 --> S3126
+  S3951 --> S3126
+  S3956 --> S3126
   S3122 -.-> S3126
   S3124 -.-> S3126
   S3125 -.-> S3126
@@ -11577,8 +11903,8 @@ graph LR
   S2703 --> S3142
   S2820 --> S3142
   S2821 --> S3142
-  S3140 --> S3142
-  S3141 --> S3142
+  S3751 --> S3142
+  S3752 --> S3142
   S0351 -.-> S3142
   S0622 -.-> S3142
   S2149 -.-> S3142
@@ -11624,10 +11950,10 @@ graph LR
   S2821 --> S3144
   S2824 --> S3144
   S2825 --> S3144
-  S3140 --> S3144
-  S3141 --> S3144
   S3142 --> S3144
   S3143 --> S3144
+  S3751 --> S3144
+  S3752 --> S3144
   S0023 -.-> S3144
   S0045 -.-> S3144
   S0351 -.-> S3144
@@ -11650,11 +11976,11 @@ graph LR
   S2820 --> S3145
   S2821 --> S3145
   S2826 --> S3145
-  S3140 --> S3145
-  S3141 --> S3145
   S3142 --> S3145
   S3143 --> S3145
   S3144 --> S3145
+  S3751 --> S3145
+  S3752 --> S3145
   S0023 -.-> S3145
   S0045 -.-> S3145
   S0351 -.-> S3145
@@ -11662,10 +11988,15 @@ graph LR
   S2149 -.-> S3145
   S2820 --> S3146
   S2821 --> S3146
-  S3140 --> S3146
-  S3141 --> S3146
   S3142 --> S3146
-  S3143 --> S3146
+  S3751 --> S3146
+  S3752 --> S3146
+  S3958 --> S3146
+  S3959 --> S3146
+  S3961 --> S3146
+  S3962 --> S3146
+  S3964 --> S3146
+  S3965 --> S3146
   S0351 -.-> S3146
   S2709 -.-> S3146
   S2766 -.-> S3146
@@ -11721,11 +12052,13 @@ graph LR
   S2545 --> S3163
   S2620 --> S3163
   S2621 --> S3163
-  S2622 --> S3163
   S2781 --> S3163
   S2882 --> S3163
-  S3160 --> S3163
-  S3161 --> S3163
+  S3970 --> S3163
+  S3972 --> S3163
+  S3973 --> S3163
+  S3977 --> S3163
+  S4030 --> S3163
   S0023 -.-> S3163
   S0045 -.-> S3163
   S0351 -.-> S3163
@@ -11747,25 +12080,27 @@ graph LR
   S0351 -.-> S3164
   S0622 -.-> S3164
   S2149 -.-> S3164
+  S3980 -.-> S3164
+  S3981 -.-> S3164
   S0001 --> S3165
   S0543 --> S3165
   S2360 --> S3165
   S2420 --> S3165
-  S2483 --> S3165
   S2620 --> S3165
   S2621 --> S3165
   S2623 --> S3165
-  S2801 --> S3165
   S2842 --> S3165
   S2881 --> S3165
   S3163 --> S3165
-  S3164 --> S3165
+  S3805 --> S3165
+  S3970 --> S3165
   S0023 -.-> S3165
   S0045 -.-> S3165
   S0351 -.-> S3165
   S0622 -.-> S3165
   S2108 -.-> S3165
   S2149 -.-> S3165
+  S2801 -.-> S3165
   S0001 --> S3166
   S0004 --> S3166
   S0041 --> S3166
@@ -11820,7 +12155,6 @@ graph LR
   S2560 --> S3180
   S2561 --> S3180
   S2720 --> S3180
-  S2884 --> S3180
   S0023 -.-> S3180
   S0045 -.-> S3180
   S0351 -.-> S3180
@@ -12138,7 +12472,6 @@ graph LR
   S2780 --> S3206
   S2782 --> S3206
   S2783 --> S3206
-  S2801 --> S3206
   S2821 --> S3206
   S2842 --> S3206
   S3200 --> S3206
@@ -12159,7 +12492,6 @@ graph LR
   S2140 --> S3220
   S2342 --> S3220
   S2343 --> S3220
-  S2346 --> S3220
   S2820 --> S3220
   S2880 --> S3220
   S0023 -.-> S3220
@@ -12175,7 +12507,6 @@ graph LR
   S0623 --> S3221
   S2342 --> S3221
   S2343 --> S3221
-  S2346 --> S3221
   S2422 --> S3221
   S2880 --> S3221
   S3220 --> S3221
@@ -12184,8 +12515,10 @@ graph LR
   S0351 -.-> S3221
   S0622 -.-> S3221
   S2149 -.-> S3221
-  S2149 ==> S3221
+  S4063 -.-> S3221
+  S4063 ==> S3221
   S3221 ==> S0622
+  S3221 ==> S0023
   S0001 --> S3222
   S0004 --> S3222
   S2342 --> S3222
@@ -12232,7 +12565,7 @@ graph LR
   S2824 --> S3223
   S2825 --> S3223
   S2882 --> S3223
-  S2884 --> S3223
+  S4042 --> S3223
   S0023 -.-> S3223
   S0045 -.-> S3223
   S0351 -.-> S3223
@@ -12256,13 +12589,8 @@ graph LR
   S2165 --> S3224
   S2220 --> S3224
   S2221 --> S3224
-  S2460 --> S3224
-  S2461 --> S3224
   S2462 --> S3224
-  S2464 --> S3224
   S2465 --> S3224
-  S2466 --> S3224
-  S2484 --> S3224
   S2485 --> S3224
   S2580 --> S3224
   S2900 --> S3224
@@ -12272,6 +12600,9 @@ graph LR
   S2904 --> S3224
   S2905 --> S3224
   S2906 --> S3224
+  S3786 --> S3224
+  S3787 --> S3224
+  S3790 --> S3224
   S1908 -.-> S3224
   S2107 -.-> S3224
   S2108 -.-> S3224
@@ -12280,24 +12611,19 @@ graph LR
   S0303 --> S3225
   S0623 --> S3225
   S2343 --> S3225
-  S2346 --> S3225
   S2643 --> S3225
   S2665 --> S3225
   S2669 --> S3225
-  S2670 --> S3225
-  S2671 --> S3225
   S2687 --> S3225
-  S2805 --> S3225
   S2825 --> S3225
-  S2826 --> S3225
   S2865 --> S3225
-  S2884 --> S3225
-  S2886 --> S3225
-  S2887 --> S3225
-  S2889 --> S3225
   S2890 --> S3225
   S3220 --> S3225
   S3222 --> S3225
+  S4043 --> S3225
+  S4044 --> S3225
+  S4045 --> S3225
+  S4066 --> S3225
   S0023 -.-> S3225
   S0045 -.-> S3225
   S0351 -.-> S3225
@@ -12309,10 +12635,8 @@ graph LR
   S2142 --> S3240
   S2420 --> S3240
   S2421 --> S3240
-  S2483 --> S3240
   S2620 --> S3240
   S2621 --> S3240
-  S2622 --> S3240
   S2760 --> S3240
   S2761 --> S3240
   S0351 -.-> S3240
@@ -12337,7 +12661,6 @@ graph LR
   S2562 --> S3242
   S2605 --> S3242
   S2722 --> S3242
-  S2723 --> S3242
   S2820 --> S3242
   S2821 --> S3242
   S0351 -.-> S3242
@@ -12358,8 +12681,6 @@ graph LR
   S2420 --> S3244
   S2421 --> S3244
   S2800 --> S3244
-  S2801 --> S3244
-  S2802 --> S3244
   S2840 --> S3244
   S2841 --> S3244
   S2842 --> S3244
@@ -12367,13 +12688,15 @@ graph LR
   S0622 -.-> S3244
   S2149 -.-> S3244
   S3245 -.-> S3244
-  S2801 --> S3245
+  S2801 -.-> S3244
   S2841 --> S3245
   S2842 --> S3245
   S3244 --> S3245
+  S3800 --> S3245
   S0351 -.-> S3245
   S0622 -.-> S3245
   S2149 -.-> S3245
+  S2801 -.-> S3245
   S0001 --> S3246
   S0004 --> S3246
   S0041 --> S3246
@@ -12396,15 +12719,15 @@ graph LR
   S2149 -.-> S3246
   S3247 -.-> S3246
   S2401 --> S3247
-  S2622 --> S3247
-  S2641 --> S3247
-  S3246 --> S3247
+  S3971 --> S3247
+  S4029 --> S3247
   S0351 -.-> S3247
   S0622 -.-> S3247
   S2149 -.-> S3247
+  S2622 -.-> S3247
+  S2641 -.-> S3247
   S0740 --> S3260
   S2260 --> S3260
-  S2801 --> S3260
   S2940 --> S3260
   S2943 --> S3260
   S3000 --> S3260
@@ -12423,10 +12746,10 @@ graph LR
   S0052 --> S3262
   S2940 --> S3262
   S2941 --> S3262
-  S2942 --> S3262
   S3000 --> S3262
   S3260 --> S3262
   S3261 --> S3262
+  S3840 --> S3262
   S0622 -.-> S3262
   S2107 -.-> S3262
   S3101 -.-> S3262
@@ -12434,11 +12757,11 @@ graph LR
   S3103 -.-> S3262
   S0052 --> S3263
   S2940 --> S3263
-  S2942 --> S3263
   S2944 --> S3263
   S3260 --> S3263
   S3261 --> S3263
   S3262 --> S3263
+  S3840 --> S3263
   S0045 -.-> S3263
   S0622 -.-> S3263
   S3105 -.-> S3263
@@ -12456,59 +12779,56 @@ graph LR
   S3101 -.-> S3264
   S3102 -.-> S3264
   S3103 -.-> S3264
-  S2801 --> S3265
   S2940 --> S3265
   S2943 --> S3265
   S2944 --> S3265
-  S3001 --> S3265
   S3260 --> S3265
-  S3261 --> S3265
-  S3263 --> S3265
-  S3264 --> S3265
+  S3621 --> S3265
+  S3623 --> S3265
+  S3626 --> S3265
+  S3872 --> S3265
   S0622 -.-> S3265
   S2107 -.-> S3265
   S3103 -.-> S3265
   S0620 --> S3266
-  S2942 --> S3266
   S2943 --> S3266
   S3000 --> S3266
-  S3001 --> S3266
   S3262 --> S3266
   S3264 --> S3266
   S3265 --> S3266
+  S3840 --> S3266
+  S3872 --> S3266
   S0622 -.-> S3266
   S2107 -.-> S3266
   S3103 -.-> S3266
   S3105 -.-> S3266
   S0620 --> S3267
   S2940 --> S3267
-  S2947 --> S3267
   S3002 --> S3267
   S3025 --> S3267
-  S3262 --> S3267
-  S3264 --> S3267
-  S3266 --> S3267
+  S3623 --> S3267
+  S3626 --> S3267
+  S3844 --> S3267
   S0622 -.-> S3267
   S2107 -.-> S3267
   S3103 -.-> S3267
   S3105 -.-> S3267
   S2940 --> S3268
-  S3093 --> S3268
   S3260 --> S3268
-  S3266 --> S3268
-  S3267 --> S3268
   S0622 -.-> S3268
   S2107 -.-> S3268
   S3103 -.-> S3268
   S3105 -.-> S3268
+  S3093 -.-> S3268
+  S3266 -.-> S3268
+  S3267 -.-> S3268
   S0052 --> S3269
   S2940 --> S3269
-  S2947 --> S3269
-  S3003 --> S3269
   S3260 --> S3269
-  S3261 --> S3269
   S3267 --> S3269
   S3268 --> S3269
+  S3621 --> S3269
+  S3874 --> S3269
   S0622 -.-> S3269
   S2107 -.-> S3269
   S3103 -.-> S3269
@@ -12523,7 +12843,6 @@ graph LR
   S0052 --> S3271
   S0620 --> S3271
   S2940 --> S3271
-  S2947 --> S3271
   S3101 --> S3271
   S3102 --> S3271
   S3260 --> S3271
@@ -12533,6 +12852,7 @@ graph LR
   S3265 --> S3271
   S3266 --> S3271
   S3267 --> S3271
+  S3844 --> S3271
   S0023 -.-> S3271
   S0622 -.-> S3271
   S3103 -.-> S3271
@@ -12581,35 +12901,26 @@ graph LR
   S0622 -.-> S3274
   S3103 -.-> S3274
   S3273 -.-> S3274
-  S3273 ==> S3274
-  S3274 ==> S3103
-  S3274 ==> S0622
-  S3274 ==> S0023
   S0052 --> S3275
   S0620 --> S3275
-  S2942 --> S3275
   S2944 --> S3275
-  S2947 --> S3275
-  S3105 --> S3275
   S3260 --> S3275
-  S3261 --> S3275
-  S3262 --> S3275
-  S3263 --> S3275
-  S3264 --> S3275
-  S3266 --> S3275
   S3267 --> S3275
+  S3621 --> S3275
+  S3623 --> S3275
+  S3626 --> S3275
   S0023 -.-> S3275
   S0045 -.-> S3275
   S0622 -.-> S3275
   S0052 --> S3276
   S0620 --> S3276
   S2940 --> S3276
-  S2942 --> S3276
   S2944 --> S3276
   S3260 --> S3276
-  S3261 --> S3276
-  S3263 --> S3276
-  S3266 --> S3276
+  S3621 --> S3276
+  S3623 --> S3276
+  S3626 --> S3276
+  S3840 --> S3276
   S0023 -.-> S3276
   S0045 -.-> S3276
   S0622 -.-> S3276
@@ -12617,29 +12928,24 @@ graph LR
   S0052 --> S3277
   S0620 --> S3277
   S2940 --> S3277
-  S2947 --> S3277
-  S2954 --> S3277
   S3000 --> S3277
-  S3005 --> S3277
   S3260 --> S3277
-  S3261 --> S3277
-  S3262 --> S3277
-  S3264 --> S3277
   S3265 --> S3277
-  S3266 --> S3277
+  S3621 --> S3277
+  S3623 --> S3277
+  S3626 --> S3277
+  S3844 --> S3277
   S0023 -.-> S3277
   S2107 -.-> S3277
   S0052 --> S3278
   S0620 --> S3278
-  S2947 --> S3278
-  S3101 --> S3278
-  S3261 --> S3278
-  S3262 --> S3278
-  S3264 --> S3278
-  S3266 --> S3278
   S3267 --> S3278
   S3269 --> S3278
-  S3271 --> S3278
+  S3621 --> S3278
+  S3623 --> S3278
+  S3625 --> S3278
+  S3626 --> S3278
+  S3844 --> S3278
   S0023 -.-> S3278
   S0622 -.-> S3278
   S3103 -.-> S3278
@@ -12761,12 +13067,12 @@ graph LR
   S3103 -.-> S3302
   S3025 --> S3303
   S3042 --> S3303
-  S3044 --> S3303
   S3142 --> S3303
-  S3144 --> S3303
   S3163 --> S3303
-  S3301 --> S3303
-  S3302 --> S3303
+  S3650 --> S3303
+  S3898 --> S3303
+  S3899 --> S3303
+  S3967 --> S3303
   S0023 -.-> S3303
   S0622 -.-> S3303
   S3103 -.-> S3303
@@ -12826,21 +13132,25 @@ graph LR
   S3321 -.-> S3320
   S3322 -.-> S3320
   S3324 -.-> S3320
-  S3000 --> S3321
-  S3002 --> S3321
-  S3081 --> S3321
-  S3320 --> S3321
+  S2342 --> S3321
+  S2680 --> S3321
+  S2940 --> S3321
+  S3660 --> S3321
+  S3661 --> S3321
   S3322 -.-> S3321
   S3325 -.-> S3321
-  S2953 --> S3322
-  S3084 --> S3322
-  S3320 --> S3322
   S3321 --> S3322
+  S3660 --> S3322
+  S3926 --> S3322
   S3325 -.-> S3322
   S3333 -.-> S3322
-  S3083 --> S3323
-  S3089 --> S3323
-  S3320 --> S3323
+  S3673 -.-> S3322
+  S3660 --> S3323
+  S3661 --> S3323
+  S3925 --> S3323
+  S3928 --> S3323
+  S3664 --> S3323
+  S3667 --> S3323
   S3324 -.-> S3323
   S3330 -.-> S3323
   S3085 --> S3324
@@ -12849,65 +13159,77 @@ graph LR
   S3325 -.-> S3324
   S3330 -.-> S3324
   S3000 --> S3325
-  S3001 --> S3325
-  S3087 --> S3325
-  S3320 --> S3325
   S3321 --> S3325
-  S3324 --> S3325
+  S3660 --> S3325
+  S3661 --> S3325
+  S3662 --> S3325
+  S3929 --> S3325
+  S3930 --> S3325
+  S3931 --> S3325
   S3326 -.-> S3325
   S3331 -.-> S3325
-  S3088 --> S3326
   S3320 --> S3326
   S3324 --> S3326
   S3325 --> S3326
+  S3927 --> S3326
   S3330 -.-> S3326
   S3331 -.-> S3326
   S3002 --> S3327
   S3003 --> S3327
-  S3081 --> S3327
-  S3083 --> S3327
+  S3750 --> S3327
+  S3923 --> S3327
+  S3925 --> S3327
   S3328 -.-> S3327
   S3329 -.-> S3327
   S3332 -.-> S3327
   S3085 --> S3328
-  S3089 --> S3328
   S3324 --> S3328
   S3327 --> S3328
+  S3928 --> S3328
+  S3664 --> S3328
+  S3667 --> S3328
   S3329 -.-> S3328
   S3330 -.-> S3328
   S3000 --> S3329
   S3003 --> S3329
-  S3087 --> S3329
   S3327 --> S3329
   S3328 --> S3329
+  S3929 --> S3329
+  S3930 --> S3329
+  S3931 --> S3329
   S3331 -.-> S3329
   S3334 -.-> S3329
   S3085 --> S3330
-  S3089 --> S3330
   S3323 --> S3330
   S3324 --> S3330
   S3328 --> S3330
+  S3928 --> S3330
+  S3664 --> S3330
+  S3667 --> S3330
   S3331 -.-> S3330
   S3335 -.-> S3330
-  S3087 --> S3331
-  S3090 --> S3331
   S3325 --> S3331
-  S3329 --> S3331
-  S3330 --> S3331
+  S3669 --> S3331
+  S3670 --> S3331
+  S3671 --> S3331
+  S3672 --> S3331
+  S3929 --> S3331
+  S3930 --> S3331
+  S3931 --> S3331
   S3334 -.-> S3331
   S3335 -.-> S3331
   S3002 --> S3332
-  S3320 --> S3332
-  S3324 --> S3332
-  S3327 --> S3332
-  S3328 --> S3332
+  S3660 --> S3332
+  S3662 --> S3332
+  S3664 --> S3332
+  S3668 --> S3332
   S3330 -.-> S3332
   S3335 -.-> S3332
-  S2953 --> S3333
-  S3084 --> S3333
   S3322 --> S3333
-  S3327 --> S3333
   S3331 --> S3333
+  S3665 --> S3333
+  S3848 --> S3333
+  S3926 --> S3333
   S3335 -.-> S3333
   S3336 -.-> S3333
   S3337 -.-> S3333
@@ -12919,53 +13241,61 @@ graph LR
   S3335 -.-> S3334
   S2683 --> S3335
   S2952 --> S3335
-  S3090 --> S3335
-  S3330 --> S3335
   S3331 --> S3335
-  S3334 --> S3335
+  S3670 --> S3335
+  S3671 --> S3335
+  S3672 --> S3335
+  S3931 --> S3335
   S3336 -.-> S3335
   S3337 -.-> S3335
   S3338 -.-> S3335
   S2683 --> S3336
   S2952 --> S3336
-  S3091 --> S3336
-  S3330 --> S3336
   S3331 --> S3336
   S3335 --> S3336
+  S3670 --> S3336
+  S3671 --> S3336
+  S3932 --> S3336
   S3337 -.-> S3336
   S3338 -.-> S3336
   S2683 --> S3337
   S2952 --> S3337
-  S3330 --> S3337
   S3331 --> S3337
   S3332 --> S3337
   S3335 --> S3337
   S3336 --> S3337
+  S3670 --> S3337
+  S3671 --> S3337
   S3338 -.-> S3337
   S2683 --> S3338
   S3335 --> S3338
   S3336 -.-> S3338
   S3337 -.-> S3338
-  S3092 --> S3339
-  S3320 --> S3339
   S3321 --> S3339
   S3322 --> S3339
-  S3324 --> S3339
   S3325 --> S3339
-  S3327 --> S3339
-  S3328 --> S3339
-  S3329 --> S3339
-  S3330 --> S3339
   S3335 --> S3339
   S3336 --> S3339
   S3337 --> S3339
-  S3338 --> S3339
+  S3660 --> S3339
+  S3661 --> S3339
+  S3662 --> S3339
+  S3664 --> S3339
+  S3665 --> S3339
+  S3666 --> S3339
+  S3667 --> S3339
+  S3668 --> S3339
+  S3669 --> S3339
+  S3670 --> S3339
+  S3671 --> S3339
+  S3672 --> S3339
+  S3933 --> S3339
   S2680 --> S3340
   S2683 --> S3340
   S2860 --> S3340
   S2861 --> S3340
   S2941 --> S3340
-  S2942 --> S3340
+  S3840 --> S3340
   S0023 -.-> S3340
   S0351 -.-> S3340
   S2107 -.-> S3340
@@ -12975,8 +13305,8 @@ graph LR
   S2860 --> S3341
   S2861 --> S3341
   S2941 --> S3341
-  S2942 --> S3341
   S3340 --> S3341
+  S3840 --> S3341
   S0023 -.-> S3341
   S0351 -.-> S3341
   S2107 -.-> S3341
@@ -12986,9 +13316,9 @@ graph LR
   S2860 --> S3342
   S2861 --> S3342
   S2941 --> S3342
-  S2942 --> S3342
   S3340 --> S3342
   S3341 --> S3342
+  S3840 --> S3342
   S0023 -.-> S3342
   S0351 -.-> S3342
   S2107 -.-> S3342
@@ -12998,11 +13328,11 @@ graph LR
   S2860 --> S3343
   S2861 --> S3343
   S2941 --> S3343
-  S2942 --> S3343
   S2943 --> S3343
   S3340 --> S3343
   S3341 --> S3343
   S3342 --> S3343
+  S3840 --> S3343
   S0023 -.-> S3343
   S0045 -.-> S3343
   S0351 -.-> S3343
@@ -13013,10 +13343,10 @@ graph LR
   S2860 --> S3344
   S2861 --> S3344
   S2941 --> S3344
-  S2942 --> S3344
   S3060 --> S3344
   S3340 --> S3344
   S3341 --> S3344
+  S3840 --> S3344
   S0023 -.-> S3344
   S0351 -.-> S3344
   S2107 -.-> S3344
@@ -13025,41 +13355,22 @@ graph LR
   S2683 --> S3345
   S2862 --> S3345
   S2941 --> S3345
-  S2955 --> S3345
-  S3060 --> S3345
-  S3061 --> S3345
-  S3340 --> S3345
-  S3341 --> S3345
-  S3344 --> S3345
+  S3681 --> S3345
+  S3682 --> S3345
+  S3685 --> S3345
+  S3750 --> S3345
+  S3926 --> S3345
   S0023 -.-> S3345
   S0351 -.-> S3345
   S2107 -.-> S3345
   S3103 -.-> S3345
-  S2680 --> S3346
-  S2683 --> S3346
-  S2860 --> S3346
-  S2862 --> S3346
-  S2941 --> S3346
-  S2955 --> S3346
-  S3060 --> S3346
-  S3061 --> S3346
-  S3345 --> S3346
   S2400 --> S3346
   S2240 --> S3346
   S0023 -.-> S3346
   S0351 -.-> S3346
   S2107 -.-> S3346
   S3103 -.-> S3346
-  S2680 --> S3347
-  S2683 --> S3347
-  S2860 --> S3347
-  S2862 --> S3347
-  S2941 --> S3347
-  S2955 --> S3347
-  S3060 --> S3347
-  S3061 --> S3347
-  S3345 --> S3347
-  S3346 --> S3347
+  S2240 --> S3347
   S0023 -.-> S3347
   S0351 -.-> S3347
   S2107 -.-> S3347
@@ -13070,14 +13381,13 @@ graph LR
   S2862 --> S3348
   S2941 --> S3348
   S2943 --> S3348
-  S2947 --> S3348
   S2948 --> S3348
-  S2955 --> S3348
   S3060 --> S3348
   S3061 --> S3348
   S3340 --> S3348
   S3341 --> S3348
   S3345 --> S3348
+  S3844 --> S3348
   S0023 -.-> S3348
   S0045 -.-> S3348
   S0351 -.-> S3348
@@ -13087,14 +13397,12 @@ graph LR
   S2683 --> S3349
   S2860 --> S3349
   S2941 --> S3349
-  S2942 --> S3349
-  S3060 --> S3349
-  S3061 --> S3349
-  S3340 --> S3349
-  S3341 --> S3349
-  S3342 --> S3349
   S3347 --> S3349
-  S3348 --> S3349
+  S3680 --> S3349
+  S3681 --> S3349
+  S3840 --> S3349
+  S3750 --> S3349
+  S3926 --> S3349
   S0023 -.-> S3349
   S0351 -.-> S3349
   S2107 -.-> S3349
@@ -13103,16 +13411,15 @@ graph LR
   S2683 --> S3350
   S2860 --> S3350
   S2941 --> S3350
-  S2942 --> S3350
-  S3060 --> S3350
-  S3061 --> S3350
-  S3340 --> S3350
-  S3341 --> S3350
-  S3343 --> S3350
-  S3345 --> S3350
   S3346 --> S3350
-  S3348 --> S3350
   S3349 --> S3350
+  S2240 --> S3350
+  S3681 --> S3350
+  S3683 --> S3350
+  S3690 --> S3350
+  S3840 --> S3350
+  S3750 --> S3350
+  S3926 --> S3350
   S0023 -.-> S3350
   S0045 -.-> S3350
   S0351 -.-> S3350
@@ -13123,7 +13430,6 @@ graph LR
   S2860 --> S3351
   S2941 --> S3351
   S2943 --> S3351
-  S2955 --> S3351
   S3060 --> S3351
   S3061 --> S3351
   S3062 --> S3351
@@ -13139,12 +13445,11 @@ graph LR
   S2683 --> S3352
   S2860 --> S3352
   S2941 --> S3352
-  S2942 --> S3352
-  S3064 --> S3352
-  S3340 --> S3352
-  S3341 --> S3352
-  S3342 --> S3352
-  S3343 --> S3352
+  S3681 --> S3352
+  S3683 --> S3352
+  S3840 --> S3352
+  S3904 --> S3352
+  S3905 --> S3352
   S0023 -.-> S3352
   S0351 -.-> S3352
   S2107 -.-> S3352
@@ -13153,17 +13458,15 @@ graph LR
   S2683 --> S3353
   S2860 --> S3353
   S2941 --> S3353
-  S2942 --> S3353
-  S3060 --> S3353
-  S3061 --> S3353
-  S3340 --> S3353
-  S3341 --> S3353
-  S3343 --> S3353
   S3346 --> S3353
-  S3348 --> S3353
   S3350 --> S3353
-  S3351 --> S3353
   S3352 --> S3353
+  S3681 --> S3353
+  S3683 --> S3353
+  S3690 --> S3353
+  S3840 --> S3353
+  S3750 --> S3353
+  S3926 --> S3353
   S0023 -.-> S3353
   S0045 -.-> S3353
   S0351 -.-> S3353
@@ -13173,15 +13476,11 @@ graph LR
   S2683 --> S3354
   S2860 --> S3354
   S2941 --> S3354
-  S2942 --> S3354
-  S3064 --> S3354
-  S3065 --> S3354
   S3066 --> S3354
-  S3340 --> S3354
-  S3341 --> S3354
-  S3342 --> S3354
-  S3348 --> S3354
-  S3351 --> S3354
+  S3681 --> S3354
+  S3840 --> S3354
+  S3904 --> S3354
+  S3905 --> S3354
   S0023 -.-> S3354
   S0351 -.-> S3354
   S2107 -.-> S3354
@@ -13190,15 +13489,13 @@ graph LR
   S2683 --> S3355
   S2860 --> S3355
   S2941 --> S3355
-  S2942 --> S3355
-  S3064 --> S3355
-  S3065 --> S3355
-  S3340 --> S3355
-  S3342 --> S3355
-  S3343 --> S3355
   S3346 --> S3355
-  S3351 --> S3355
   S3353 --> S3355
+  S3681 --> S3355
+  S3683 --> S3355
+  S3840 --> S3355
+  S3904 --> S3355
+  S3905 --> S3355
   S0023 -.-> S3355
   S0045 -.-> S3355
   S0351 -.-> S3355
@@ -13208,9 +13505,6 @@ graph LR
   S2683 --> S3356
   S2860 --> S3356
   S2941 --> S3356
-  S2942 --> S3356
-  S3064 --> S3356
-  S3065 --> S3356
   S3066 --> S3356
   S3342 --> S3356
   S3346 --> S3356
@@ -13219,6 +13513,9 @@ graph LR
   S3353 --> S3356
   S3354 --> S3356
   S3355 --> S3356
+  S3840 --> S3356
+  S3904 --> S3356
+  S3905 --> S3356
   S0023 -.-> S3356
   S0045 -.-> S3356
   S0351 -.-> S3356
@@ -13231,17 +13528,13 @@ graph LR
   S2864 --> S3357
   S2865 --> S3357
   S2941 --> S3357
-  S2942 --> S3357
   S2948 --> S3357
   S2951 --> S3357
   S2952 --> S3357
-  S2953 --> S3357
   S3000 --> S3357
   S3063 --> S3357
   S3066 --> S3357
-  S3081 --> S3357
   S3085 --> S3357
-  S3089 --> S3357
   S3101 --> S3357
   S3104 --> S3357
   S3346 --> S3357
@@ -13249,6 +13542,13 @@ graph LR
   S3351 --> S3357
   S3353 --> S3357
   S3356 --> S3357
+  S3840 --> S3357
+  S3848 --> S3357
+  S3750 --> S3357
+  S3923 --> S3357
+  S3928 --> S3357
+  S3664 --> S3357
+  S3667 --> S3357
   S0023 -.-> S3357
   S0045 -.-> S3357
   S0351 -.-> S3357
@@ -13262,7 +13562,6 @@ graph LR
   S2683 --> S3358
   S2860 --> S3358
   S2941 --> S3358
-  S2942 --> S3358
   S3060 --> S3358
   S3061 --> S3358
   S3062 --> S3358
@@ -13270,6 +13569,7 @@ graph LR
   S3348 --> S3358
   S3351 --> S3358
   S3356 --> S3358
+  S3840 --> S3358
   S0023 -.-> S3358
   S0045 -.-> S3358
   S0351 -.-> S3358
@@ -13305,7 +13605,6 @@ graph LR
   S2822 --> S3360
   S2841 --> S3360
   S2843 --> S3360
-  S3120 --> S3360
   S0023 -.-> S3360
   S0045 -.-> S3360
   S0351 -.-> S3360
@@ -13316,8 +13615,6 @@ graph LR
   S0004 -.-> S3360
   S0030 --> S3361
   S0031 --> S3361
-  S2622 --> S3361
-  S3120 --> S3361
   S3360 --> S3361
   S0023 -.-> S3361
   S0045 -.-> S3361
@@ -13334,7 +13631,6 @@ graph LR
   S2820 --> S3362
   S2822 --> S3362
   S2841 --> S3362
-  S3120 --> S3362
   S3360 --> S3362
   S0023 -.-> S3362
   S0045 -.-> S3362
@@ -13344,15 +13640,13 @@ graph LR
   S3103 -.-> S3362
   S0001 -.-> S3362
   S2240 --> S3363
-  S2484 --> S3363
   S2560 --> S3363
   S2820 --> S3363
   S2841 --> S3363
   S2842 --> S3363
-  S3120 --> S3363
-  S3121 --> S3363
   S3360 --> S3363
-  S3362 --> S3363
+  S3703 --> S3363
+  S3951 --> S3363
   S0023 -.-> S3363
   S0045 -.-> S3363
   S0351 -.-> S3363
@@ -13363,11 +13657,11 @@ graph LR
   S2840 --> S3364
   S2841 --> S3364
   S2842 --> S3364
-  S3120 --> S3364
-  S3121 --> S3364
   S3360 --> S3364
-  S3362 --> S3364
   S3363 --> S3364
+  S3703 --> S3364
+  S3951 --> S3364
+  S3952 --> S3364
   S0023 -.-> S3364
   S0045 -.-> S3364
   S0351 -.-> S3364
@@ -13379,10 +13673,8 @@ graph LR
   S2822 --> S3365
   S2824 --> S3365
   S2841 --> S3365
-  S3120 --> S3365
-  S3122 --> S3365
   S3360 --> S3365
-  S3362 --> S3365
+  S3703 --> S3365
   S0023 -.-> S3365
   S0045 -.-> S3365
   S0351 -.-> S3365
@@ -13396,14 +13688,12 @@ graph LR
   S2545 --> S3366
   S2620 --> S3366
   S2621 --> S3366
-  S2622 --> S3366
   S2882 --> S3366
-  S3120 --> S3366
-  S3122 --> S3366
   S3124 --> S3366
   S3360 --> S3366
-  S3362 --> S3366
   S3365 --> S3366
+  S3703 --> S3366
+  S2822 --> S3366
   S0023 -.-> S3366
   S0045 -.-> S3366
   S0351 -.-> S3366
@@ -13435,11 +13725,10 @@ graph LR
   S2240 --> S3368
   S2241 --> S3368
   S2402 --> S3368
-  S2622 --> S3368
   S2840 --> S3368
   S2842 --> S3368
   S2844 --> S3368
-  S3123 --> S3368
+  S3956 --> S3368
   S0023 -.-> S3368
   S0045 -.-> S3368
   S0351 -.-> S3368
@@ -13449,28 +13738,24 @@ graph LR
   S0001 -.-> S3368
   S0052 --> S3369
   S2343 --> S3369
-  S2346 --> S3369
   S2620 --> S3369
-  S2622 --> S3369
-  S2802 --> S3369
-  S2905 --> S3369
-  S2906 --> S3369
   S3000 --> S3369
-  S3005 --> S3369
   S3025 --> S3369
-  S3091 --> S3369
-  S3093 --> S3369
-  S3101 --> S3369
-  S3102 --> S3369
-  S3105 --> S3369
   S3124 --> S3369
-  S3125 --> S3369
   S3360 --> S3369
-  S3362 --> S3369
   S3365 --> S3369
   S3366 --> S3369
-  S3367 --> S3369
   S3368 --> S3369
+  S3703 --> S3369
+  S3706 --> S3369
+  S3708 --> S3369
+  S3876 --> S3369
+  S3877 --> S3369
+  S3907 --> S3369
+  S3908 --> S3369
+  S3913 --> S3369
+  S3932 --> S3369
+  S3934 --> S3369
   S0023 -.-> S3369
   S0045 -.-> S3369
   S0351 -.-> S3369
@@ -13478,15 +13763,16 @@ graph LR
   S2149 -.-> S3369
   S3103 -.-> S3369
   S0001 -.-> S3369
-  S3120 --> S3370
-  S3121 --> S3370
   S3126 --> S3370
   S3360 --> S3370
-  S3362 --> S3370
   S3363 --> S3370
   S3364 --> S3370
   S3365 --> S3370
   S3368 --> S3370
+  S3703 --> S3370
+  S3704 --> S3370
+  S3951 --> S3370
+  S3952 --> S3370
   S0023 -.-> S3370
   S0045 -.-> S3370
   S0351 -.-> S3370
@@ -13502,12 +13788,15 @@ graph LR
   S2621 --> S3380
   S2622 --> S3380
   S2842 --> S3380
-  S2980 --> S3380
-  S2981 --> S3380
-  S3160 --> S3380
-  S3163 --> S3380
-  S3164 --> S3380
   S3165 --> S3380
+  S3761 --> S3380
+  S3762 --> S3380
+  S3763 --> S3380
+  S3760 --> S3380
+  S3861 --> S3380
+  S3970 --> S3380
+  S3971 --> S3380
+  S3987 --> S3380
   S0023 -.-> S3380
   S0045 -.-> S3380
   S0351 -.-> S3380
@@ -13528,12 +13817,14 @@ graph LR
   S2621 --> S3381
   S2781 --> S3381
   S2842 --> S3381
-  S2980 --> S3381
-  S2981 --> S3381
-  S3160 --> S3381
-  S3161 --> S3381
-  S3164 --> S3381
-  S3380 --> S3381
+  S3761 --> S3381
+  S3762 --> S3381
+  S3767 --> S3381
+  S3760 --> S3381
+  S3861 --> S3381
+  S3970 --> S3381
+  S3971 --> S3381
+  S3987 --> S3381
   S0023 -.-> S3381
   S0045 -.-> S3381
   S0351 -.-> S3381
@@ -13553,15 +13844,19 @@ graph LR
   S2621 --> S3382
   S2781 --> S3382
   S2784 --> S3382
-  S2801 --> S3382
   S2842 --> S3382
-  S2980 --> S3382
-  S2981 --> S3382
-  S3160 --> S3382
-  S3164 --> S3382
-  S3202 --> S3382
-  S3380 --> S3382
   S3381 --> S3382
+  S3761 --> S3382
+  S3762 --> S3382
+  S3770 --> S3382
+  S3772 --> S3382
+  S3760 --> S3382
+  S3861 --> S3382
+  S3970 --> S3382
+  S3971 --> S3382
+  S3987 --> S3382
+  S4017 --> S3382
+  S3769 --> S3382
   S0023 -.-> S3382
   S0045 -.-> S3382
   S0351 -.-> S3382
@@ -13580,16 +13875,17 @@ graph LR
   S2620 --> S3383
   S2621 --> S3383
   S2683 --> S3383
-  S2801 --> S3383
   S2842 --> S3383
-  S2906 --> S3383
-  S2980 --> S3383
-  S2981 --> S3383
-  S3160 --> S3383
-  S3164 --> S3383
-  S3203 --> S3383
-  S3380 --> S3383
   S3381 --> S3383
+  S3761 --> S3383
+  S3762 --> S3383
+  S3760 --> S3383
+  S3861 --> S3383
+  S3970 --> S3383
+  S3971 --> S3383
+  S3987 --> S3383
+  S4019 --> S3383
+  S4020 --> S3383
   S0023 -.-> S3383
   S0045 -.-> S3383
   S0351 -.-> S3383
@@ -13610,8 +13906,8 @@ graph LR
   S3160 --> S3384
   S3161 --> S3384
   S3164 --> S3384
-  S3380 --> S3384
   S3381 --> S3384
+  S3987 --> S3384
   S0023 -.-> S3384
   S0045 -.-> S3384
   S0351 -.-> S3384
@@ -13625,17 +13921,21 @@ graph LR
   S0041 -.-> S3384
   S2761 --> S3385
   S2821 --> S3385
-  S3160 --> S3385
-  S3164 --> S3385
-  S3200 --> S3385
-  S3201 --> S3385
-  S3202 --> S3385
-  S3203 --> S3385
-  S3380 --> S3385
   S3381 --> S3385
   S3382 --> S3385
   S3383 --> S3385
-  S3384 --> S3385
+  S3700 --> S3385
+  S3701 --> S3385
+  S3702 --> S3385
+  S3970 --> S3385
+  S3971 --> S3385
+  S3972 --> S3385
+  S3981 --> S3385
+  S3987 --> S3385
+  S4012 --> S3385
+  S4015 --> S3385
+  S4017 --> S3385
+  S4020 --> S3385
   S0023 -.-> S3385
   S0045 -.-> S3385
   S0351 -.-> S3385
@@ -13646,13 +13946,13 @@ graph LR
   S3103 -.-> S3385
   S2842 --> S3386
   S2982 --> S3386
-  S3160 --> S3386
-  S3164 --> S3386
-  S3380 --> S3386
   S3381 --> S3386
   S3382 --> S3386
   S3383 --> S3386
   S3384 --> S3386
+  S3970 --> S3386
+  S3981 --> S3386
+  S3987 --> S3386
   S0023 -.-> S3386
   S0045 -.-> S3386
   S0351 -.-> S3386
@@ -13663,17 +13963,20 @@ graph LR
   S3103 -.-> S3386
   S2422 --> S3387
   S2783 --> S3387
-  S2983 --> S3387
-  S3160 --> S3387
-  S3164 --> S3387
-  S3204 --> S3387
-  S3380 --> S3387
   S3381 --> S3387
   S3382 --> S3387
   S3383 --> S3387
   S3384 --> S3387
   S3385 --> S3387
   S3386 --> S3387
+  S3866 --> S3387
+  S3970 --> S3387
+  S3971 --> S3387
+  S3981 --> S3387
+  S3982 --> S3387
+  S3987 --> S3387
+  S4022 --> S3387
+  S4023 --> S3387
   S0023 -.-> S3387
   S0045 -.-> S3387
   S0351 -.-> S3387
@@ -13682,22 +13985,24 @@ graph LR
   S2108 -.-> S3387
   S2149 -.-> S3387
   S3103 -.-> S3387
-  S2802 --> S3388
-  S2805 --> S3388
-  S2985 --> S3388
-  S3160 --> S3388
-  S3164 --> S3388
-  S3166 --> S3388
-  S3167 --> S3388
-  S3205 --> S3388
-  S3380 --> S3388
   S3381 --> S3388
   S3382 --> S3388
   S3383 --> S3388
-  S3384 --> S3388
   S3385 --> S3388
-  S3386 --> S3388
-  S3387 --> S3388
+  S3700 --> S3388
+  S3701 --> S3388
+  S3702 --> S3388
+  S3864 --> S3388
+  S3970 --> S3388
+  S3981 --> S3388
+  S3987 --> S3388
+  S4018 --> S3388
+  S4021 --> S3388
+  S4024 --> S3388
+  S3878 --> S3388
+  S3983 --> S3388
+  S3984 --> S3388
+  S3985 --> S3388
   S0023 -.-> S3388
   S0045 -.-> S3388
   S0351 -.-> S3388
@@ -13706,21 +14011,22 @@ graph LR
   S2108 -.-> S3388
   S2149 -.-> S3388
   S3103 -.-> S3388
-  S2981 --> S3389
+  S2802 -.-> S3388
+  S2805 -.-> S3388
   S2982 --> S3389
-  S3160 --> S3389
-  S3164 --> S3389
-  S3200 --> S3389
-  S3205 --> S3389
-  S3380 --> S3389
   S3381 --> S3389
   S3382 --> S3389
   S3383 --> S3389
-  S3384 --> S3389
   S3385 --> S3389
-  S3386 --> S3389
-  S3387 --> S3389
   S3388 --> S3389
+  S3762 --> S3389
+  S3981 --> S3389
+  S3987 --> S3389
+  S4012 --> S3389
+  S4024 --> S3389
+  S3700 --> S3389
+  S3701 --> S3389
+  S3702 --> S3389
   S0023 -.-> S3389
   S0045 -.-> S3389
   S0351 -.-> S3389
@@ -13731,27 +14037,24 @@ graph LR
   S3103 -.-> S3389
   S0500 --> S3400
   S2462 --> S3400
-  S2463 --> S3400
   S2904 --> S3400
-  S3224 --> S3400
+  S3788 --> S3400
+  S3789 --> S3400
   S1908 -.-> S3400
   S2107 -.-> S3400
   S0100 -.-> S3400
   S0544 --> S3401
   S2462 --> S3401
-  S2464 --> S3401
   S3400 --> S3401
   S1908 -.-> S3401
   S2107 -.-> S3401
   S0100 -.-> S3401
   S2162 --> S3402
   S2462 --> S3402
-  S2900 --> S3402
   S1908 -.-> S3402
   S2107 -.-> S3402
   S0100 -.-> S3402
   S2462 --> S3403
-  S2900 --> S3403
   S3402 --> S3403
   S1908 -.-> S3403
   S2107 -.-> S3403
@@ -13779,7 +14082,6 @@ graph LR
   S2162 --> S3406
   S2462 --> S3406
   S2901 --> S3406
-  S3224 --> S3406
   S3402 --> S3406
   S3403 --> S3406
   S1908 -.-> S3406
@@ -13823,10 +14125,10 @@ graph LR
   S0001 -.-> S3425
   S0004 -.-> S3425
   S0040 -.-> S3425
-  S0348 --> S3426
   S2303 --> S3426
   S2545 --> S3426
   S3421 --> S3426
+  S3796 --> S3426
   S0001 -.-> S3426
   S0004 -.-> S3426
   S2603 --> S3427
@@ -13873,13 +14175,19 @@ graph LR
   S2240 --> S3460
   S2620 --> S3460
   S2621 --> S3460
-  S2622 --> S3460
   S2623 --> S3460
   S2624 --> S3460
-  S2980 --> S3460
-  S2981 --> S3460
+  S3761 --> S3460
+  S3762 --> S3460
+  S3765 --> S3460
+  S3768 --> S3460
+  S3770 --> S3460
+  S3772 --> S3460
+  S3760 --> S3460
+  S3861 --> S3460
   S0622 -.-> S3460
   S0023 -.-> S3460
+  S4030 -.-> S3460
   S2240 --> S3461
   S2342 --> S3461
   S2343 --> S3461
@@ -13894,16 +14202,16 @@ graph LR
   S2681 --> S3461
   S2682 --> S3461
   S2683 --> S3461
-  S3081 --> S3461
-  S3082 --> S3461
-  S3083 --> S3461
   S3085 --> S3461
   S3086 --> S3461
+  S3750 --> S3461
+  S3923 --> S3461
+  S3924 --> S3461
+  S3925 --> S3461
   S0622 -.-> S3461
   S0023 -.-> S3461
   S0052 --> S3462
   S2343 --> S3462
-  S2802 --> S3462
   S2940 --> S3462
   S2941 --> S3462
   S2942 --> S3462
@@ -13919,19 +14227,20 @@ graph LR
   S2162 --> S3463
   S2221 --> S3463
   S2260 --> S3463
-  S2460 --> S3463
-  S2461 --> S3463
   S2462 --> S3463
-  S2463 --> S3463
-  S2464 --> S3463
   S2465 --> S3463
-  S2900 --> S3463
   S2901 --> S3463
   S2902 --> S3463
   S2903 --> S3463
   S2904 --> S3463
-  S2905 --> S3463
-  S2906 --> S3463
+  S3786 --> S3463
+  S3787 --> S3463
+  S3790 --> S3463
+  S3791 --> S3463
+  S2580 --> S3463
+  S3788 --> S3463
+  S3789 --> S3463
+  S4070 --> S3463
   S0131 -.-> S3463
   S2107 -.-> S3463
   S0622 -.-> S3463
@@ -14142,6 +14451,8 @@ graph LR
   S2241 -.-> S3511
   S2545 -.-> S3511
   S0001 -.-> S3511
+  S3741 -.-> S3511
+  S3742 -.-> S3511
   S0420 --> S3512
   S2323 --> S3512
   S2107 -.-> S3512
@@ -14203,7 +14514,6 @@ graph LR
   S0001 -.-> S3519
   S2204 --> S3520
   S2505 --> S3520
-  S2506 --> S3520
   S2507 --> S3520
   S2640 --> S3520
   S3085 --> S3520
@@ -14215,42 +14525,42 @@ graph LR
   S3160 --> S3521
   S3162 --> S3521
   S0925 -.-> S3521
-  S2502 --> S3522
-  S2506 --> S3522
-  S3161 --> S3522
-  S3521 --> S3522
+  S3970 --> S3522
+  S3979 --> S3522
   S0925 -.-> S3522
   S2502 --> S3523
   S2506 --> S3523
-  S3089 --> S3523
   S3520 --> S3523
   S3521 --> S3523
   S3522 --> S3523
+  S3928 --> S3523
+  S3664 --> S3523
+  S3667 --> S3523
   S0925 -.-> S3523
-  S2502 --> S3524
   S3521 --> S3524
   S3523 --> S3524
+  S2501 --> S3524
   S0925 -.-> S3524
   S2505 --> S3525
   S2507 --> S3525
   S3085 --> S3525
   S3086 --> S3525
   S3520 --> S3525
-  S3523 --> S3525
-  S3524 --> S3525
+  S3720 --> S3525
+  S3721 --> S3525
+  S3726 --> S3525
   S0925 -.-> S3525
   S2505 --> S3526
-  S2506 --> S3526
   S2507 --> S3526
-  S3523 --> S3526
-  S3524 --> S3526
   S3525 --> S3526
+  S2204 --> S3526
+  S3726 --> S3526
   S0925 -.-> S3526
   S2202 --> S3527
   S2203 --> S3527
   S2509 --> S3527
-  S3521 --> S3527
   S3525 --> S3527
+  S3721 --> S3527
   S0925 -.-> S3527
   S2510 --> S3528
   S3520 --> S3528
@@ -14286,8 +14596,8 @@ graph LR
   S2202 --> S3534
   S2203 --> S3534
   S2509 --> S3534
-  S3530 --> S3534
-  S3533 --> S3534
+  S3728 --> S3534
+  S3731 --> S3534
   S1322 -.-> S3534
   S2282 --> S3535
   S3528 --> S3535
@@ -14301,19 +14611,17 @@ graph LR
   S2281 --> S3536
   S2282 --> S3536
   S2620 --> S3536
-  S3531 --> S3536
-  S3533 --> S3536
+  S3729 --> S3536
   S1322 -.-> S3536
   S2640 --> S3537
   S3085 --> S3537
   S3086 --> S3537
   S3520 --> S3537
-  S3533 --> S3537
+  S3729 --> S3537
   S1322 -.-> S3537
   S3525 --> S3538
-  S3528 --> S3538
-  S3530 --> S3538
   S3534 --> S3538
+  S3727 --> S3538
   S0925 -.-> S3538
   S1322 -.-> S3538
   S2283 --> S3539
@@ -14341,27 +14649,25 @@ graph LR
   S2861 --> S3540
   S2862 --> S3540
   S2880 --> S3540
-  S2947 --> S3540
   S2949 --> S3540
   S2957 --> S3540
   S2958 --> S3540
   S2959 --> S3540
   S2964 --> S3540
   S2965 --> S3540
-  S2983 --> S3540
-  S2986 --> S3540
   S3064 --> S3540
   S3065 --> S3540
   S3066 --> S3540
-  S3186 --> S3540
-  S3187 --> S3540
-  S3188 --> S3540
-  S3203 --> S3540
-  S3204 --> S3540
-  S3205 --> S3540
   S3206 --> S3540
   S3220 --> S3540
   S3222 --> S3540
+  S3844 --> S3540
+  S3866 --> S3540
+  S4020 --> S3540
+  S4021 --> S3540
+  S4022 --> S3540
+  S4023 --> S3540
+  S4024 --> S3540
   S0023 -.-> S3540
   S0045 -.-> S3540
   S0351 -.-> S3540
@@ -14369,13 +14675,15 @@ graph LR
   S2149 -.-> S3540
   S0001 -.-> S3540
   S0004 -.-> S3540
+  S2622 -.-> S3540
+  S3000 -.-> S3540
+  S3160 -.-> S3540
   S2342 --> S3541
   S2620 --> S3541
   S2643 --> S3541
   S2880 --> S3541
   S2940 --> S3541
   S2941 --> S3541
-  S2942 --> S3541
   S2943 --> S3541
   S2944 --> S3541
   S2945 --> S3541
@@ -14392,20 +14700,14 @@ graph LR
   S2962 --> S3541
   S2963 --> S3541
   S2980 --> S3541
-  S2981 --> S3541
   S2982 --> S3541
-  S2984 --> S3541
   S2985 --> S3541
   S3020 --> S3541
   S3021 --> S3541
   S3022 --> S3541
-  S3023 --> S3541
   S3024 --> S3541
   S3025 --> S3541
-  S3026 --> S3541
-  S3027 --> S3541
-  S3028 --> S3541
-  S3029 --> S3541
+  S3840 --> S3541
   S0023 -.-> S3541
   S0045 -.-> S3541
   S0351 -.-> S3541
@@ -14413,6 +14715,8 @@ graph LR
   S2149 -.-> S3541
   S0001 -.-> S3541
   S0004 -.-> S3541
+  S2404 -.-> S3541
+  S3203 -.-> S3541
   S2342 --> S3542
   S2620 --> S3542
   S2820 --> S3542
@@ -14424,14 +14728,10 @@ graph LR
   S3002 --> S3542
   S3003 --> S3542
   S3004 --> S3542
-  S3005 --> S3542
-  S3140 --> S3542
-  S3141 --> S3542
-  S3142 --> S3542
-  S3143 --> S3542
-  S3144 --> S3542
-  S3145 --> S3542
-  S3146 --> S3542
+  S3751 --> S3542
+  S3752 --> S3542
+  S3876 --> S3542
+  S3877 --> S3542
   S0023 -.-> S3542
   S0045 -.-> S3542
   S0351 -.-> S3542
@@ -14439,22 +14739,17 @@ graph LR
   S2149 -.-> S3542
   S0001 -.-> S3542
   S0004 -.-> S3542
+  S2944 -.-> S3542
+  S2963 -.-> S3542
+  S3222 -.-> S3542
+  S3240 -.-> S3542
   S2342 --> S3543
   S2820 --> S3543
   S2821 --> S3543
-  S3040 --> S3543
   S3041 --> S3543
   S3042 --> S3543
   S3043 --> S3543
-  S3044 --> S3543
   S3045 --> S3543
-  S3120 --> S3543
-  S3121 --> S3543
-  S3122 --> S3543
-  S3123 --> S3543
-  S3124 --> S3543
-  S3125 --> S3543
-  S3126 --> S3543
   S0023 -.-> S3543
   S0045 -.-> S3543
   S0351 -.-> S3543
@@ -14462,6 +14757,9 @@ graph LR
   S2149 -.-> S3543
   S0001 -.-> S3543
   S0004 -.-> S3543
+  S2825 -.-> S3543
+  S2983 -.-> S3543
+  S3225 -.-> S3543
   S2342 --> S3544
   S2643 --> S3544
   S2681 --> S3544
@@ -14474,14 +14772,8 @@ graph LR
   S3064 --> S3544
   S3065 --> S3544
   S3066 --> S3544
-  S3160 --> S3544
-  S3161 --> S3544
-  S3162 --> S3544
   S3163 --> S3544
-  S3164 --> S3544
   S3165 --> S3544
-  S3166 --> S3544
-  S3167 --> S3544
   S0023 -.-> S3544
   S0045 -.-> S3544
   S0351 -.-> S3544
@@ -14489,6 +14781,9 @@ graph LR
   S2149 -.-> S3544
   S0001 -.-> S3544
   S0004 -.-> S3544
+  S3002 -.-> S3544
+  S3106 -.-> S3544
+  S3225 -.-> S3544
   S2342 --> S3545
   S2820 --> S3545
   S2821 --> S3545
@@ -14496,20 +14791,25 @@ graph LR
   S2841 --> S3545
   S2842 --> S3545
   S2844 --> S3545
-  S3080 --> S3545
-  S3081 --> S3545
-  S3082 --> S3545
-  S3083 --> S3545
-  S3084 --> S3545
   S3085 --> S3545
   S3086 --> S3545
-  S3087 --> S3545
-  S3088 --> S3545
-  S3089 --> S3545
-  S3090 --> S3545
-  S3091 --> S3545
-  S3092 --> S3545
-  S3093 --> S3545
+  S3921 --> S3545
+  S3922 --> S3545
+  S3750 --> S3545
+  S3923 --> S3545
+  S3924 --> S3545
+  S3925 --> S3545
+  S3926 --> S3545
+  S3927 --> S3545
+  S3928 --> S3545
+  S3664 --> S3545
+  S3667 --> S3545
+  S3929 --> S3545
+  S3930 --> S3545
+  S3931 --> S3545
+  S3932 --> S3545
+  S3933 --> S3545
+  S3934 --> S3545
   S0023 -.-> S3545
   S0045 -.-> S3545
   S0351 -.-> S3545
@@ -14517,6 +14817,8 @@ graph LR
   S2149 -.-> S3545
   S0001 -.-> S3545
   S0004 -.-> S3545
+  S2822 -.-> S3545
+  S3142 -.-> S3545
   S2342 --> S3546
   S2346 --> S3546
   S2643 --> S3546
@@ -14561,7 +14863,6 @@ graph LR
   S3243 --> S3547
   S3244 --> S3547
   S3245 --> S3547
-  S3246 --> S3547
   S3247 --> S3547
   S0023 -.-> S3547
   S0045 -.-> S3547
@@ -14571,6 +14872,9 @@ graph LR
   S3103 -.-> S3547
   S0001 -.-> S3547
   S0004 -.-> S3547
+  S3182 -.-> S3547
+  S3184 -.-> S3547
+  S3744 -.-> S3547
   S0623 --> S3548
   S2346 --> S3548
   S3220 --> S3548
@@ -14593,13 +14897,18 @@ graph LR
   S3103 -.-> S3548
   S0001 -.-> S3548
   S0004 -.-> S3548
+  S2880 -.-> S3548
+  S2886 -.-> S3548
+  S3106 -.-> S3548
+  S3743 -.-> S3548
+  S3744 -.-> S3548
+  S3746 -.-> S3548
   S0001 --> S3549
   S0004 --> S3549
   S2342 --> S3549
   S2346 --> S3549
   S2643 --> S3549
   S2880 --> S3549
-  S3188 --> S3549
   S3206 --> S3549
   S3540 --> S3549
   S3541 --> S3549
@@ -14609,6 +14918,8 @@ graph LR
   S0622 -.-> S3549
   S2149 -.-> S3549
   S3550 -.-> S3549
+  S3221 -.-> S3549
+  S3743 -.-> S3549
   S0623 --> S3550
   S2346 --> S3550
   S3188 --> S3550
@@ -14636,7 +14947,6 @@ graph LR
   S3102 --> S3551
   S3104 --> S3551
   S3245 --> S3551
-  S3246 --> S3551
   S3547 --> S3551
   S0023 -.-> S3551
   S0045 -.-> S3551
@@ -14650,7 +14960,6 @@ graph LR
   S3104 --> S3552
   S3105 --> S3552
   S3220 --> S3552
-  S3246 --> S3552
   S3547 --> S3552
   S3548 --> S3552
   S0023 -.-> S3552
@@ -14662,6 +14971,8 @@ graph LR
   S3551 -.-> S3552
   S0001 -.-> S3552
   S0004 -.-> S3552
+  S3744 -.-> S3552
+  S3745 -.-> S3552
   S3551 ==> S3552
   S3552 ==> S0622
   S3552 ==> S0023
@@ -14687,13 +14998,11 @@ graph LR
   S2240 --> S3560
   S2260 --> S3560
   S2343 --> S3560
-  S2345 --> S3560
   S2462 --> S3560
-  S2802 --> S3560
   S2940 --> S3560
   S2941 --> S3560
-  S2942 --> S3560
   S3000 --> S3560
+  S3840 --> S3560
   S0023 -.-> S3560
   S0045 -.-> S3560
   S0351 -.-> S3560
@@ -14704,9 +15013,9 @@ graph LR
   S0001 -.-> S3560
   S2940 --> S3561
   S2941 --> S3561
-  S2942 --> S3561
   S3000 --> S3561
   S3560 --> S3561
+  S3840 --> S3561
   S0023 -.-> S3561
   S0045 -.-> S3561
   S0351 -.-> S3561
@@ -14719,13 +15028,12 @@ graph LR
   S2561 --> S3562
   S2620 --> S3562
   S2621 --> S3562
-  S2622 --> S3562
   S2720 --> S3562
   S2721 --> S3562
   S2722 --> S3562
-  S2981 --> S3562
-  S3164 --> S3562
-  S3182 --> S3562
+  S3761 --> S3562
+  S3763 --> S3562
+  S3992 --> S3562
   S0023 -.-> S3562
   S0045 -.-> S3562
   S0351 -.-> S3562
@@ -14736,10 +15044,11 @@ graph LR
   S0004 -.-> S3562
   S0041 -.-> S3562
   S2621 --> S3563
-  S2981 --> S3563
-  S3164 --> S3563
-  S3182 --> S3563
   S3562 --> S3563
+  S3761 --> S3563
+  S3762 --> S3563
+  S3981 --> S3563
+  S3992 --> S3563
   S0023 -.-> S3563
   S0045 -.-> S3563
   S0351 -.-> S3563
@@ -14752,18 +15061,20 @@ graph LR
   S2343 --> S3564
   S2401 --> S3564
   S2462 --> S3564
-  S2464 --> S3564
   S2465 --> S3564
   S2643 --> S3564
-  S2900 --> S3564
   S2901 --> S3564
   S2902 --> S3564
   S2904 --> S3564
-  S3081 --> S3564
   S3085 --> S3564
   S3086 --> S3564
-  S3089 --> S3564
-  S3224 --> S3564
+  S3790 --> S3564
+  S3791 --> S3564
+  S3750 --> S3564
+  S3923 --> S3564
+  S3928 --> S3564
+  S3664 --> S3564
+  S3667 --> S3564
   S0023 -.-> S3564
   S0045 -.-> S3564
   S0351 -.-> S3564
@@ -14779,9 +15090,8 @@ graph LR
   S2904 --> S3565
   S3085 --> S3565
   S3086 --> S3565
-  S3089 --> S3565
-  S3224 --> S3565
   S3564 --> S3565
+  S3660 --> S3565
   S0023 -.-> S3565
   S0045 -.-> S3565
   S0351 -.-> S3565
@@ -14913,6 +15223,2447 @@ graph LR
   S1661 -.-> S3615
   S0006 -.-> S3615
   S3602 -.-> S3615
+  S0041 --> S3620
+  S0047 --> S3620
+  S0052 --> S3620
+  S3261 -.-> S3620
+  S3621 -.-> S3620
+  S0620 -.-> S3620
+  S3000 -.-> S3620
+  S0041 --> S3621
+  S0047 --> S3621
+  S0052 --> S3621
+  S3620 --> S3621
+  S3261 -.-> S3621
+  S0620 -.-> S3621
+  S3000 -.-> S3621
+  S3631 -.-> S3621
+  S0041 --> S3622
+  S2240 --> S3622
+  S2940 --> S3622
+  S3261 -.-> S3622
+  S2941 -.-> S3622
+  S2464 -.-> S3622
+  S3000 -.-> S3622
+  S0420 -.-> S3622
+  S0041 --> S3623
+  S2240 --> S3623
+  S2342 --> S3623
+  S2343 --> S3623
+  S2940 --> S3623
+  S3622 --> S3623
+  S3262 -.-> S3623
+  S3263 -.-> S3623
+  S3000 -.-> S3623
+  S2941 -.-> S3623
+  S2942 -.-> S3623
+  S3260 -.-> S3623
+  S0041 --> S3624
+  S0047 --> S3624
+  S2240 --> S3624
+  S2343 --> S3624
+  S3621 --> S3624
+  S3622 --> S3624
+  S3623 --> S3624
+  S3262 -.-> S3624
+  S3263 -.-> S3624
+  S3272 -.-> S3624
+  S3000 -.-> S3624
+  S2941 -.-> S3624
+  S2942 -.-> S3624
+  S3276 -.-> S3624
+  S0041 --> S3625
+  S3624 --> S3625
+  S3626 --> S3625
+  S3271 -.-> S3625
+  S3272 -.-> S3625
+  S3267 -.-> S3625
+  S3275 -.-> S3625
+  S3277 -.-> S3625
+  S3101 -.-> S3625
+  S3569 -.-> S3625
+  S2947 -.-> S3625
+  S2940 --> S3626
+  S3622 --> S3626
+  S3623 --> S3626
+  S3624 --> S3626
+  S3266 -.-> S3626
+  S3264 -.-> S3626
+  S3272 -.-> S3626
+  S3624 --> S3627
+  S3625 --> S3627
+  S3273 -.-> S3627
+  S3103 -.-> S3627
+  S0622 -.-> S3627
+  S3569 -.-> S3627
+  S3628 -.-> S3627
+  S3621 -.-> S3627
+  S0004 --> S3628
+  S0041 --> S3628
+  S0052 --> S3628
+  S3625 --> S3628
+  S3274 -.-> S3628
+  S0623 -.-> S3628
+  S3103 -.-> S3628
+  S3104 -.-> S3628
+  S3627 ==> S3628
+  S3628 ==> S0622
+  S2940 --> S3629
+  S3270 -.-> S3629
+  S3630 -.-> S3629
+  S2940 --> S3630
+  S3629 --> S3630
+  S3270 -.-> S3630
+  S3268 -.-> S3630
+  S2944 -.-> S3630
+  S0041 --> S3631
+  S0100 --> S3631
+  S0620 --> S3631
+  S3621 --> S3631
+  S0052 -.-> S3631
+  S3261 -.-> S3631
+  S0041 --> S3640
+  S0047 --> S3640
+  S0052 --> S3640
+  S0420 --> S3640
+  S0425 --> S3640
+  S2240 --> S3640
+  S2260 --> S3640
+  S2343 --> S3640
+  S2462 --> S3640
+  S2940 --> S3640
+  S2941 --> S3640
+  S3280 -.-> S3640
+  S3284 -.-> S3640
+  S3302 -.-> S3640
+  S3000 -.-> S3640
+  S2941 -.-> S3640
+  S2942 -.-> S3640
+  S3260 -.-> S3640
+  S3262 -.-> S3640
+  S0041 --> S3641
+  S0047 --> S3641
+  S2240 --> S3641
+  S2940 --> S3641
+  S3640 --> S3641
+  S3284 -.-> S3641
+  S3302 -.-> S3641
+  S3281 -.-> S3641
+  S3304 -.-> S3641
+  S3271 -.-> S3641
+  S3569 -.-> S3641
+  S2947 -.-> S3641
+  S2955 -.-> S3641
+  S0041 --> S3642
+  S0047 --> S3642
+  S2240 --> S3642
+  S2940 --> S3642
+  S3640 --> S3642
+  S3641 --> S3642
+  S3285 -.-> S3642
+  S3304 -.-> S3642
+  S3103 -.-> S3642
+  S3104 -.-> S3642
+  S3273 -.-> S3642
+  S3569 -.-> S3642
+  S3643 -.-> S3642
+  S0622 -.-> S3642
+  S0004 --> S3643
+  S0041 --> S3643
+  S0052 --> S3643
+  S3641 --> S3643
+  S3285 -.-> S3643
+  S3304 -.-> S3643
+  S3103 -.-> S3643
+  S3104 -.-> S3643
+  S0623 -.-> S3643
+  S0023 -.-> S3643
+  S3642 ==> S3643
+  S3643 ==> S0622
+  S0041 --> S3644
+  S0047 --> S3644
+  S2240 --> S3644
+  S2940 --> S3644
+  S3640 --> S3644
+  S3286 -.-> S3644
+  S3106 -.-> S3644
+  S3641 -.-> S3644
+  S2803 -.-> S3644
+  S0041 --> S3645
+  S0047 --> S3645
+  S2240 --> S3645
+  S2940 --> S3645
+  S3640 --> S3645
+  S3644 --> S3645
+  S3286 -.-> S3645
+  S3646 -.-> S3645
+  S0045 -.-> S3645
+  S3106 -.-> S3645
+  S0004 --> S3646
+  S0041 --> S3646
+  S0052 --> S3646
+  S3644 --> S3646
+  S3286 -.-> S3646
+  S3106 -.-> S3646
+  S0622 -.-> S3646
+  S0023 -.-> S3646
+  S3645 ==> S3646
+  S3646 ==> S0045
+  S2560 --> S3647
+  S3300 -.-> S3647
+  S3648 -.-> S3647
+  S2721 -.-> S3647
+  S0004 --> S3648
+  S0041 --> S3648
+  S2560 --> S3648
+  S3647 --> S3648
+  S3300 -.-> S3648
+  S3180 -.-> S3648
+  S3184 -.-> S3648
+  S0041 --> S3649
+  S2560 --> S3649
+  S3300 -.-> S3649
+  S3304 -.-> S3649
+  S3305 -.-> S3649
+  S3182 -.-> S3649
+  S3184 -.-> S3649
+  S3187 -.-> S3649
+  S2721 -.-> S3649
+  S0041 --> S3650
+  S2560 --> S3650
+  S3301 -.-> S3650
+  S3044 -.-> S3650
+  S3140 -.-> S3650
+  S2721 -.-> S3650
+  S2820 -.-> S3650
+  S0041 --> S3651
+  S0047 --> S3651
+  S0052 --> S3651
+  S0420 --> S3651
+  S0425 --> S3651
+  S2240 --> S3651
+  S2260 --> S3651
+  S2462 --> S3651
+  S2682 --> S3651
+  S2940 --> S3651
+  S2941 --> S3651
+  S2952 --> S3651
+  S3640 --> S3651
+  S2400 --> S3651
+  S3284 -.-> S3651
+  S3302 -.-> S3651
+  S3640 -.-> S3651
+  S3641 -.-> S3651
+  S2943 -.-> S3651
+  S2954 -.-> S3651
+  S2955 -.-> S3651
+  S2240 --> S3660
+  S2342 --> S3660
+  S2680 --> S3660
+  S2940 --> S3660
+  S3320 -.-> S3660
+  S3089 -.-> S3660
+  S3321 -.-> S3660
+  S2342 --> S3661
+  S2680 --> S3661
+  S3660 --> S3661
+  S3320 -.-> S3661
+  S3321 -.-> S3661
+  S3082 -.-> S3661
+  S3660 --> S3662
+  S3324 -.-> S3662
+  S3085 -.-> S3662
+  S3086 -.-> S3662
+  S2952 --> S3663
+  S3660 --> S3663
+  S3323 -.-> S3663
+  S3084 -.-> S3663
+  S2240 --> S3664
+  S2342 --> S3664
+  S2680 --> S3664
+  S2940 --> S3664
+  S2952 --> S3664
+  S3327 -.-> S3664
+  S2683 -.-> S3664
+  S3089 -.-> S3664
+  S2342 --> S3665
+  S3664 --> S3665
+  S3327 -.-> S3665
+  S2342 --> S3666
+  S2680 --> S3666
+  S2940 --> S3666
+  S3664 --> S3666
+  S3665 --> S3666
+  S3327 -.-> S3666
+  S3321 -.-> S3666
+  S3329 -.-> S3666
+  S2952 --> S3667
+  S3664 --> S3667
+  S3328 -.-> S3667
+  S3089 -.-> S3667
+  S2952 --> S3668
+  S3664 --> S3668
+  S3665 --> S3668
+  S3328 -.-> S3668
+  S3329 -.-> S3668
+  S3662 -.-> S3668
+  S3664 --> S3669
+  S3329 -.-> S3669
+  S2240 --> S3670
+  S2940 --> S3670
+  S2952 --> S3670
+  S3660 --> S3670
+  S3662 --> S3670
+  S3665 --> S3670
+  S3668 --> S3670
+  S3330 -.-> S3670
+  S3085 -.-> S3670
+  S3086 -.-> S3670
+  S2240 --> S3671
+  S2342 --> S3671
+  S2952 --> S3671
+  S3662 --> S3671
+  S3663 --> S3671
+  S3667 --> S3671
+  S3668 --> S3671
+  S3670 --> S3671
+  S3330 -.-> S3671
+  S3080 -.-> S3671
+  S2940 --> S3672
+  S3321 --> S3672
+  S3662 --> S3672
+  S3666 --> S3672
+  S3668 --> S3672
+  S3334 -.-> S3672
+  S3329 -.-> S3672
+  S3325 -.-> S3672
+  S3331 -.-> S3672
+  S2240 --> S3673
+  S3660 --> S3673
+  S3665 --> S3673
+  S3322 -.-> S3673
+  S3328 -.-> S3673
+  S3333 -.-> S3673
+  S3083 -.-> S3673
+  S2342 --> S3674
+  S3660 --> S3674
+  S3661 --> S3674
+  S3326 -.-> S3674
+  S3082 -.-> S3674
+  S2240 --> S3680
+  S2342 --> S3680
+  S2400 --> S3680
+  S2860 --> S3680
+  S3340 -.-> S3680
+  S3341 -.-> S3680
+  S3342 -.-> S3680
+  S2683 -.-> S3680
+  S2943 -.-> S3680
+  S2240 --> S3681
+  S2342 --> S3681
+  S2400 --> S3681
+  S2860 --> S3681
+  S3680 --> S3681
+  S3340 -.-> S3681
+  S3341 -.-> S3681
+  S3342 -.-> S3681
+  S2680 -.-> S3681
+  S2683 -.-> S3681
+  S2861 -.-> S3681
+  S2240 --> S3682
+  S2342 --> S3682
+  S2400 --> S3682
+  S2683 --> S3682
+  S2860 --> S3682
+  S3680 --> S3682
+  S3681 --> S3682
+  S3341 -.-> S3682
+  S3340 -.-> S3682
+  S3342 -.-> S3682
+  S2943 -.-> S3682
+  S2400 --> S3683
+  S2860 --> S3683
+  S3680 --> S3683
+  S3681 --> S3683
+  S3340 -.-> S3683
+  S3341 -.-> S3683
+  S3342 -.-> S3683
+  S3343 -.-> S3683
+  S2861 -.-> S3683
+  S2860 --> S3684
+  S3680 --> S3684
+  S3683 --> S3684
+  S3341 -.-> S3684
+  S3342 -.-> S3684
+  S3343 -.-> S3684
+  S2861 -.-> S3684
+  S2240 --> S3685
+  S2342 --> S3685
+  S2400 --> S3685
+  S2860 --> S3685
+  S3682 --> S3685
+  S3340 -.-> S3685
+  S3341 -.-> S3685
+  S3345 -.-> S3685
+  S3348 -.-> S3685
+  S2683 -.-> S3685
+  S2240 --> S3686
+  S2342 --> S3686
+  S2400 --> S3686
+  S2683 --> S3686
+  S2860 --> S3686
+  S3344 -.-> S3686
+  S2943 -.-> S3686
+  S2240 --> S3687
+  S2342 --> S3687
+  S2400 --> S3687
+  S2683 --> S3687
+  S3344 -.-> S3687
+  S2860 -.-> S3687
+  S2943 -.-> S3687
+  S2240 --> S3688
+  S2400 -.-> S3688
+  S3341 -.-> S3688
+  S3342 -.-> S3688
+  S3344 -.-> S3688
+  S3689 -.-> S3688
+  S2240 --> S3689
+  S2342 --> S3689
+  S2400 --> S3689
+  S2860 --> S3689
+  S3688 --> S3689
+  S3341 -.-> S3689
+  S3342 -.-> S3689
+  S3349 -.-> S3689
+  S3350 -.-> S3689
+  S3352 -.-> S3689
+  S3353 -.-> S3689
+  S3355 -.-> S3689
+  S3681 -.-> S3689
+  S3683 -.-> S3689
+  S2860 --> S3690
+  S3343 -.-> S3690
+  S3683 -.-> S3690
+  S3684 -.-> S3690
+  S2240 --> S3691
+  S2342 --> S3691
+  S2860 --> S3691
+  S3682 --> S3691
+  S3348 -.-> S3691
+  S3685 -.-> S3691
+  S3688 -.-> S3691
+  S3692 -.-> S3691
+  S2240 --> S3692
+  S2342 --> S3692
+  S2860 --> S3692
+  S3680 --> S3692
+  S3681 --> S3692
+  S3347 -.-> S3692
+  S3348 -.-> S3692
+  S3688 -.-> S3692
+  S3691 -.-> S3692
+  S0047 --> S3693
+  S0052 --> S3693
+  S2240 --> S3693
+  S2880 --> S3693
+  S3348 -.-> S3693
+  S3351 -.-> S3693
+  S3356 -.-> S3693
+  S2942 -.-> S3693
+  S2952 -.-> S3693
+  S3691 -.-> S3693
+  S3692 -.-> S3693
+  S2240 --> S3694
+  S3346 -.-> S3694
+  S3347 -.-> S3694
+  S3356 -.-> S3694
+  S3359 -.-> S3695
+  S3680 -.-> S3695
+  S3681 -.-> S3695
+  S3682 -.-> S3695
+  S3683 -.-> S3695
+  S3691 -.-> S3695
+  S3692 -.-> S3695
+  S2342 --> S3700
+  S3970 --> S3700
+  S3384 -.-> S3700
+  S3701 -.-> S3700
+  S3702 -.-> S3700
+  S2880 -.-> S3700
+  S2342 --> S3701
+  S3970 --> S3701
+  S3384 -.-> S3701
+  S3700 -.-> S3701
+  S3702 -.-> S3701
+  S3381 --> S3702
+  S3970 --> S3702
+  S3987 --> S3702
+  S3384 -.-> S3702
+  S3700 -.-> S3702
+  S3701 -.-> S3702
+  S3360 --> S3703
+  S3362 -.-> S3703
+  S3704 -.-> S3703
+  S3705 -.-> S3703
+  S3120 -.-> S3703
+  S3703 --> S3704
+  S3362 -.-> S3704
+  S3705 -.-> S3704
+  S3360 --> S3705
+  S3703 --> S3705
+  S3362 -.-> S3705
+  S3704 -.-> S3705
+  S2820 -.-> S3705
+  S2240 --> S3706
+  S3367 -.-> S3706
+  S3707 -.-> S3706
+  S3708 -.-> S3706
+  S2620 --> S3707
+  S3365 --> S3707
+  S3703 --> S3707
+  S3970 --> S3707
+  S3367 -.-> S3707
+  S3366 -.-> S3707
+  S3706 -.-> S3707
+  S3708 -.-> S3707
+  S3124 --> S3708
+  S3703 --> S3708
+  S3707 --> S3708
+  S3367 -.-> S3708
+  S3369 -.-> S3708
+  S3706 -.-> S3708
+  S0100 --> S3720
+  S2342 --> S3720
+  S3521 -.-> S3720
+  S2502 -.-> S3720
+  S2504 -.-> S3720
+  S2506 -.-> S3720
+  S0100 --> S3721
+  S3521 -.-> S3721
+  S3160 -.-> S3721
+  S0001 --> S3722
+  S3521 -.-> S3722
+  S0203 -.-> S3722
+  S0100 --> S3723
+  S2342 --> S3723
+  S3720 --> S3723
+  S3523 -.-> S3723
+  S2504 -.-> S3723
+  S3520 -.-> S3723
+  S0100 --> S3724
+  S2342 --> S3724
+  S3720 --> S3724
+  S3523 -.-> S3724
+  S3089 -.-> S3724
+  S3520 -.-> S3724
+  S0100 --> S3725
+  S2342 --> S3725
+  S3523 -.-> S3725
+  S3089 -.-> S3725
+  S0100 --> S3726
+  S2501 --> S3726
+  S3720 --> S3726
+  S3524 -.-> S3726
+  S2500 -.-> S3726
+  S2506 -.-> S3726
+  S3530 -.-> S3727
+  S2180 -.-> S3727
+  S1680 -.-> S3727
+  S0100 --> S3728
+  S1320 --> S3728
+  S2180 --> S3728
+  S3530 -.-> S3728
+  S1680 -.-> S3728
+  S1540 -.-> S3728
+  S0662 --> S3729
+  S1680 --> S3729
+  S2180 --> S3729
+  S2280 --> S3729
+  S2281 --> S3729
+  S2282 --> S3729
+  S3727 --> S3729
+  S3533 -.-> S3729
+  S3532 -.-> S3729
+  S3530 -.-> S3729
+  S1546 -.-> S3729
+  S1322 -.-> S3729
+  S1680 --> S3730
+  S2282 --> S3730
+  S3729 --> S3730
+  S3532 -.-> S3730
+  S2283 -.-> S3730
+  S1546 -.-> S3730
+  S1322 -.-> S3730
+  S0662 --> S3731
+  S1541 --> S3731
+  S2280 --> S3731
+  S2281 --> S3731
+  S2282 --> S3731
+  S3728 --> S3731
+  S3729 --> S3731
+  S3533 -.-> S3731
+  S3534 -.-> S3731
+  S1546 -.-> S3731
+  S1322 -.-> S3731
+  S0921 --> S3732
+  S1542 --> S3732
+  S2282 --> S3732
+  S3729 --> S3732
+  S3730 --> S3732
+  S3731 --> S3732
+  S3535 -.-> S3732
+  S2283 -.-> S3732
+  S1546 -.-> S3732
+  S1322 -.-> S3732
+  S2282 --> S3733
+  S3729 --> S3733
+  S3730 --> S3733
+  S3732 --> S3733
+  S3535 -.-> S3733
+  S2283 -.-> S3733
+  S1546 -.-> S3733
+  S1322 -.-> S3733
+  S3507 --> S3740
+  S3510 --> S3740
+  S3511 -.-> S3740
+  S2322 -.-> S3740
+  S3508 -.-> S3740
+  S3741 -.-> S3740
+  S3742 -.-> S3740
+  S3511 -.-> S3741
+  S3507 -.-> S3741
+  S3740 -.-> S3741
+  S3742 -.-> S3741
+  S2324 --> S3742
+  S3511 -.-> S3742
+  S2385 -.-> S3742
+  S3508 -.-> S3742
+  S3740 -.-> S3742
+  S3741 -.-> S3742
+  S2880 --> S3743
+  S3550 -.-> S3743
+  S3549 -.-> S3743
+  S2346 -.-> S3743
+  S3221 -.-> S3743
+  S3220 -.-> S3743
+  S0047 --> S3744
+  S2880 --> S3744
+  S3797 --> S3744
+  S4041 --> S3744
+  S3552 -.-> S3744
+  S3551 -.-> S3744
+  S3187 -.-> S3744
+  S3184 -.-> S3744
+  S2886 -.-> S3744
+  S3225 -.-> S3744
+  S3745 -.-> S3744
+  S3746 -.-> S3744
+  S0001 --> S3745
+  S0004 --> S3745
+  S3744 --> S3745
+  S3551 -.-> S3745
+  S3746 -.-> S3745
+  S3225 -.-> S3745
+  S4041 -.-> S3745
+  S0623 --> S3746
+  S3220 --> S3746
+  S3744 --> S3746
+  S3552 -.-> S3746
+  S3551 -.-> S3746
+  S3745 ==> S3746
+  S3746 ==> S0622
+  S3746 ==> S0023
+  S3501 --> S3747
+  S3502 --> S3747
+  S3567 -.-> S3747
+  S3566 -.-> S3747
+  S2322 -.-> S3747
+  S2240 --> S3750
+  S2342 --> S3750
+  S3461 -.-> S3750
+  S3081 -.-> S3750
+  S2401 -.-> S3750
+  S2681 -.-> S3750
+  S2682 -.-> S3750
+  S3000 -.-> S3750
+  S3085 -.-> S3750
+  S3086 -.-> S3750
+  S2820 --> S3751
+  S2821 --> S3751
+  S3482 -.-> S3751
+  S3140 -.-> S3751
+  S3141 -.-> S3751
+  S3142 -.-> S3751
+  S3752 -.-> S3751
+  S2820 --> S3752
+  S2821 --> S3752
+  S3751 --> S3752
+  S3482 -.-> S3752
+  S3141 -.-> S3752
+  S3142 -.-> S3752
+  S3242 -.-> S3752
+  S3751 -.-> S3752
+  S0041 --> S3760
+  S2620 --> S3760
+  S2621 --> S3760
+  S2981 -.-> S3760
+  S2620 --> S3761
+  S3760 --> S3761
+  S2981 -.-> S3761
+  S3380 -.-> S3761
+  S3562 -.-> S3761
+  S2621 --> S3762
+  S3760 --> S3762
+  S3761 --> S3762
+  S2981 -.-> S3762
+  S3380 -.-> S3762
+  S3460 -.-> S3762
+  S3562 -.-> S3762
+  S2621 --> S3763
+  S3760 --> S3763
+  S3761 --> S3763
+  S3762 --> S3763
+  S2981 -.-> S3763
+  S3380 -.-> S3763
+  S3562 -.-> S3763
+  S3760 --> S3764
+  S3761 --> S3764
+  S3762 --> S3764
+  S2620 -.-> S3764
+  S2981 -.-> S3764
+  S2983 -.-> S3764
+  S2985 -.-> S3764
+  S3760 --> S3765
+  S3761 --> S3765
+  S3762 --> S3765
+  S2981 -.-> S3765
+  S3460 -.-> S3765
+  S2621 --> S3766
+  S3760 --> S3766
+  S2981 -.-> S3766
+  S2242 --> S3767
+  S3760 --> S3767
+  S3764 --> S3767
+  S2241 -.-> S3767
+  S2981 -.-> S3767
+  S3381 -.-> S3767
+  S3760 --> S3768
+  S3761 --> S3768
+  S3762 --> S3768
+  S3767 --> S3768
+  S2981 -.-> S3768
+  S3460 -.-> S3768
+  S2401 --> S3769
+  S2620 --> S3769
+  S3760 --> S3769
+  S2621 --> S3769
+  S2981 -.-> S3769
+  S3382 -.-> S3769
+  S3760 --> S3770
+  S3761 --> S3770
+  S3762 --> S3770
+  S2401 -.-> S3770
+  S2981 -.-> S3770
+  S3382 -.-> S3770
+  S3460 -.-> S3770
+  S3760 --> S3771
+  S3761 --> S3771
+  S3762 --> S3771
+  S2981 -.-> S3771
+  S3770 -.-> S3771
+  S3760 --> S3772
+  S3761 --> S3772
+  S3762 --> S3772
+  S3771 --> S3772
+  S2981 -.-> S3772
+  S3382 -.-> S3772
+  S3460 -.-> S3772
+  S3773 -.-> S3772
+  S3760 --> S3773
+  S3761 --> S3773
+  S3762 --> S3773
+  S2981 -.-> S3773
+  S2983 -.-> S3773
+  S2985 -.-> S3773
+  S3772 -.-> S3773
+  S2621 --> S3774
+  S3760 --> S3774
+  S2400 -.-> S3774
+  S2981 -.-> S3774
+  S3767 -.-> S3774
+  S3769 -.-> S3774
+  S2620 --> S3775
+  S3760 --> S3775
+  S3774 --> S3775
+  S2980 -.-> S3775
+  S2981 -.-> S3775
+  S2985 -.-> S3775
+  S3769 -.-> S3775
+  S0001 --> S3780
+  S2361 -.-> S3780
+  S2360 -.-> S3780
+  S0543 -.-> S3780
+  S0001 --> S3781
+  S0100 --> S3781
+  S2362 -.-> S3781
+  S3782 -.-> S3781
+  S2764 -.-> S3781
+  S0001 --> S3782
+  S0004 --> S3782
+  S0041 --> S3782
+  S0100 --> S3782
+  S3781 --> S3782
+  S2362 -.-> S3782
+  S2764 -.-> S3782
+  S0023 -.-> S3782
+  S0041 --> S3783
+  S0047 --> S3783
+  S0052 --> S3783
+  S0100 --> S3783
+  S2363 -.-> S3783
+  S3620 -.-> S3783
+  S3621 -.-> S3783
+  S2883 -.-> S3783
+  S3021 -.-> S3783
+  S2360 --> S3784
+  S2363 -.-> S3784
+  S2888 -.-> S3784
+  S0543 -.-> S3784
+  S0100 --> S3785
+  S2460 -.-> S3785
+  S3786 -.-> S3785
+  S2107 -.-> S3785
+  S0100 --> S3786
+  S2460 -.-> S3786
+  S2466 -.-> S3786
+  S2904 -.-> S3786
+  S3224 -.-> S3786
+  S0100 --> S3787
+  S0424 --> S3787
+  S0425 --> S3787
+  S3785 --> S3787
+  S2461 -.-> S3787
+  S2466 -.-> S3787
+  S2904 -.-> S3787
+  S3224 -.-> S3787
+  S2164 -.-> S3787
+  S2262 -.-> S3787
+  S2463 -.-> S3788
+  S3789 -.-> S3788
+  S3791 -.-> S3788
+  S2421 --> S3789
+  S3788 --> S3789
+  S2463 -.-> S3789
+  S3792 -.-> S3789
+  S2464 -.-> S3790
+  S2903 -.-> S3790
+  S2904 -.-> S3790
+  S2941 -.-> S3790
+  S2462 -.-> S3790
+  S3788 --> S3791
+  S2464 -.-> S3791
+  S3789 -.-> S3791
+  S3792 -.-> S3791
+  S3401 -.-> S3791
+  S0100 --> S3792
+  S2100 --> S3792
+  S2462 --> S3792
+  S3788 --> S3792
+  S3789 --> S3792
+  S3791 --> S3792
+  S2465 -.-> S3792
+  S2107 -.-> S3792
+  S3793 -.-> S3792
+  S3795 -.-> S3792
+  S0100 --> S3793
+  S0540 --> S3793
+  S0541 --> S3793
+  S2161 --> S3793
+  S2465 -.-> S3793
+  S2107 -.-> S3793
+  S3792 -.-> S3793
+  S0100 --> S3794
+  S2904 -.-> S3794
+  S2107 -.-> S3794
+  S3795 -.-> S3794
+  S3400 -.-> S3794
+  S0100 --> S3795
+  S2462 --> S3795
+  S2904 -.-> S3795
+  S2465 -.-> S3795
+  S3792 -.-> S3795
+  S3794 -.-> S3795
+  S3400 -.-> S3795
+  S0001 --> S3796
+  S0004 --> S3796
+  S0032 --> S3796
+  S0348 -.-> S3796
+  S0063 -.-> S3796
+  S0320 -.-> S3796
+  S0041 --> S3797
+  S2880 --> S3797
+  S2883 -.-> S3797
+  S3798 -.-> S3797
+  S3880 -.-> S3797
+  S3881 -.-> S3797
+  S0047 --> S3798
+  S2880 --> S3798
+  S3783 --> S3798
+  S3797 --> S3798
+  S2883 -.-> S3798
+  S2884 -.-> S3798
+  S2887 -.-> S3798
+  S2889 -.-> S3798
+  S3881 -.-> S3798
+  S3882 -.-> S3798
+  S3885 -.-> S3798
+  S4006 -.-> S3798
+  S4041 -.-> S3798
+  S2484 -.-> S3800
+  S2842 -.-> S3800
+  S3801 -.-> S3800
+  S2100 --> S3801
+  S3800 --> S3801
+  S2484 -.-> S3801
+  S2485 -.-> S3801
+  S2100 --> S3802
+  S2484 -.-> S3802
+  S2801 -.-> S3802
+  S2944 -.-> S3802
+  S3803 -.-> S3802
+  S2100 --> S3803
+  S3802 --> S3803
+  S2484 -.-> S3803
+  S2801 -.-> S3803
+  S2944 -.-> S3803
+  S2100 --> S3804
+  S3801 --> S3804
+  S3802 --> S3804
+  S2484 -.-> S3804
+  S2801 -.-> S3804
+  S2804 -.-> S3804
+  S2483 -.-> S3805
+  S2486 -.-> S3805
+  S2782 -.-> S3805
+  S2963 -.-> S3805
+  S3165 -.-> S3805
+  S3806 -.-> S3805
+  S3807 -.-> S3805
+  S2483 -.-> S3806
+  S2486 -.-> S3806
+  S2782 -.-> S3806
+  S2963 -.-> S3806
+  S3805 -.-> S3806
+  S3807 -.-> S3806
+  S2480 --> S3807
+  S3806 --> S3807
+  S2483 -.-> S3807
+  S2486 -.-> S3807
+  S2488 -.-> S3807
+  S3805 -.-> S3807
+  S0100 --> S3808
+  S2120 --> S3808
+  S2500 --> S3808
+  S2502 -.-> S3808
+  S2503 -.-> S3808
+  S2510 -.-> S3808
+  S3809 -.-> S3808
+  S0100 --> S3809
+  S2120 --> S3809
+  S2500 --> S3809
+  S2501 --> S3809
+  S3808 --> S3809
+  S2502 -.-> S3809
+  S2503 -.-> S3809
+  S2509 -.-> S3809
+  S0100 --> S3810
+  S2120 --> S3810
+  S2500 --> S3810
+  S2501 --> S3810
+  S2504 -.-> S3810
+  S2404 -.-> S3810
+  S2683 -.-> S3810
+  S0100 --> S3811
+  S2120 --> S3811
+  S2500 --> S3811
+  S2506 -.-> S3811
+  S3812 -.-> S3811
+  S0100 --> S3812
+  S2120 --> S3812
+  S2500 --> S3812
+  S3811 --> S3812
+  S2506 -.-> S3812
+  S2667 -.-> S3812
+  S3520 -.-> S3812
+  S0001 --> S3813
+  S1421 -.-> S3813
+  S2520 -.-> S3813
+  S2521 -.-> S3813
+  S3814 -.-> S3813
+  S0001 --> S3814
+  S3813 --> S3814
+  S2520 -.-> S3814
+  S2521 -.-> S3814
+  S1421 -.-> S3814
+  S0001 --> S3815
+  S0100 --> S3815
+  S2100 --> S3815
+  S2120 --> S3815
+  S2121 --> S3815
+  S2122 --> S3815
+  S2500 --> S3815
+  S2501 --> S3815
+  S3808 --> S3815
+  S3809 --> S3815
+  S2503 -.-> S3815
+  S2505 -.-> S3815
+  S2507 -.-> S3815
+  S2509 -.-> S3815
+  S2510 -.-> S3815
+  S2240 --> S3820
+  S2401 --> S3820
+  S2602 -.-> S3820
+  S2344 -.-> S3820
+  S2784 -.-> S3820
+  S2922 -.-> S3820
+  S2240 --> S3821
+  S2706 -.-> S3821
+  S2568 -.-> S3821
+  S3822 -.-> S3821
+  S2240 --> S3822
+  S2242 --> S3822
+  S2706 -.-> S3822
+  S2566 -.-> S3822
+  S2568 -.-> S3822
+  S3821 -.-> S3822
+  S2561 --> S3825
+  S2700 --> S3825
+  S2721 --> S3825
+  S2723 -.-> S3825
+  S3826 -.-> S3825
+  S3827 -.-> S3825
+  S3828 -.-> S3825
+  S2561 --> S3826
+  S2721 --> S3826
+  S3825 --> S3826
+  S2723 -.-> S3826
+  S3827 -.-> S3826
+  S3828 -.-> S3826
+  S2561 --> S3827
+  S2721 --> S3827
+  S3825 --> S3827
+  S2723 -.-> S3827
+  S3826 -.-> S3827
+  S2560 --> S3828
+  S2561 --> S3828
+  S2700 --> S3828
+  S2721 --> S3828
+  S2723 -.-> S3828
+  S2726 -.-> S3828
+  S3825 -.-> S3828
+  S3826 -.-> S3828
+  S2567 --> S3829
+  S2722 --> S3829
+  S2724 --> S3829
+  S2725 --> S3829
+  S2726 -.-> S3829
+  S3830 -.-> S3829
+  S3831 -.-> S3829
+  S2561 --> S3830
+  S2700 --> S3830
+  S2721 --> S3830
+  S3829 --> S3830
+  S2726 -.-> S3830
+  S3828 -.-> S3830
+  S0047 --> S3831
+  S2240 --> S3831
+  S2342 --> S3831
+  S2880 --> S3831
+  S3829 --> S3831
+  S2726 -.-> S3831
+  S2345 -.-> S3831
+  S2346 -.-> S3831
+  S3743 -.-> S3831
+  S0047 --> S3832
+  S0052 --> S3832
+  S2243 --> S3832
+  S2707 -.-> S3832
+  S2565 -.-> S3832
+  S2244 -.-> S3832
+  S0740 -.-> S3832
+  S3833 -.-> S3832
+  S3832 --> S3833
+  S2707 -.-> S3833
+  S0351 -.-> S3833
+  S0047 --> S3834
+  S2700 --> S3834
+  S2705 --> S3834
+  S2708 -.-> S3834
+  S2345 -.-> S3834
+  S2346 -.-> S3834
+  S3831 -.-> S3834
+  S0001 --> S3840
+  S0041 --> S3840
+  S0047 --> S3840
+  S0052 --> S3840
+  S0620 --> S3840
+  S2100 --> S3840
+  S2221 --> S3840
+  S2240 --> S3840
+  S2260 --> S3840
+  S2342 --> S3840
+  S2343 --> S3840
+  S2940 --> S3840
+  S2942 -.-> S3840
+  S2949 -.-> S3840
+  S2950 -.-> S3840
+  S2952 -.-> S3840
+  S2906 -.-> S3840
+  S3000 -.-> S3840
+  S3620 -.-> S3840
+  S0001 --> S3841
+  S2620 --> S3841
+  S2940 --> S3841
+  S2945 -.-> S3841
+  S2946 -.-> S3841
+  S2958 -.-> S3841
+  S3629 -.-> S3841
+  S0001 --> S3842
+  S0041 --> S3842
+  S2420 --> S3842
+  S2621 --> S3842
+  S2940 --> S3842
+  S3841 --> S3842
+  S2946 -.-> S3842
+  S2944 -.-> S3842
+  S2622 -.-> S3842
+  S0041 --> S3843
+  S3842 --> S3843
+  S2946 -.-> S3843
+  S2622 -.-> S3843
+  S0041 --> S3844
+  S0047 --> S3844
+  S2940 --> S3844
+  S2947 -.-> S3844
+  S2803 -.-> S3844
+  S3267 -.-> S3844
+  S3278 -.-> S3844
+  S2940 --> S3845
+  S2943 --> S3845
+  S2947 -.-> S3845
+  S2949 -.-> S3845
+  S2803 -.-> S3845
+  S0041 --> S3846
+  S0047 --> S3846
+  S0052 --> S3846
+  S2940 --> S3846
+  S3840 --> S3846
+  S3844 --> S3846
+  S2949 -.-> S3846
+  S2954 -.-> S3846
+  S2955 -.-> S3846
+  S2956 -.-> S3846
+  S2952 -.-> S3846
+  S3625 -.-> S3846
+  S0001 --> S3847
+  S2165 --> S3847
+  S2240 --> S3847
+  S2262 --> S3847
+  S2940 --> S3847
+  S2951 -.-> S3847
+  S0424 -.-> S3847
+  S2107 -.-> S3847
+  S0001 --> S3848
+  S2240 --> S3848
+  S2342 --> S3848
+  S2952 --> S3848
+  S2953 -.-> S3848
+  S2943 -.-> S3848
+  S2683 -.-> S3848
+  S3846 -.-> S3848
+  S0001 --> S3849
+  S2240 --> S3849
+  S2342 --> S3849
+  S2952 --> S3849
+  S2953 -.-> S3849
+  S2943 -.-> S3849
+  S2682 -.-> S3849
+  S3462 -.-> S3849
+  S0041 --> S3850
+  S0047 --> S3850
+  S3840 --> S3850
+  S3846 --> S3850
+  S2954 -.-> S3850
+  S0045 -.-> S3850
+  S0622 -.-> S3850
+  S0023 -.-> S3850
+  S3277 -.-> S3850
+  S3005 -.-> S3850
+  S0041 --> S3851
+  S0047 --> S3851
+  S0052 --> S3851
+  S3840 --> S3851
+  S3846 --> S3851
+  S2956 -.-> S3851
+  S2954 -.-> S3851
+  S0351 -.-> S3851
+  S0622 -.-> S3851
+  S0023 -.-> S3851
+  S0045 -.-> S3851
+  S2346 -.-> S3851
+  S0041 --> S3852
+  S0047 --> S3852
+  S2401 --> S3852
+  S2940 --> S3852
+  S3840 --> S3852
+  S2955 -.-> S3852
+  S2802 -.-> S3852
+  S2805 -.-> S3852
+  S0622 -.-> S3852
+  S0623 -.-> S3852
+  S0023 -.-> S3852
+  S3641 -.-> S3852
+  S3624 -.-> S3852
+  S0041 --> S3853
+  S0047 --> S3853
+  S0052 --> S3853
+  S2401 --> S3853
+  S2940 --> S3853
+  S3840 --> S3853
+  S3844 --> S3853
+  S3846 --> S3853
+  S2955 -.-> S3853
+  S2947 -.-> S3853
+  S2952 -.-> S3853
+  S3625 -.-> S3853
+  S3644 -.-> S3853
+  S0622 -.-> S3853
+  S0001 --> S3854
+  S2303 --> S3854
+  S2620 --> S3854
+  S2621 --> S3854
+  S2761 --> S3854
+  S2781 --> S3854
+  S2782 --> S3854
+  S2960 --> S3854
+  S2961 -.-> S3854
+  S2962 -.-> S3854
+  S2963 -.-> S3854
+  S2964 -.-> S3854
+  S0001 --> S3855
+  S2303 --> S3855
+  S2620 --> S3855
+  S2621 --> S3855
+  S2761 --> S3855
+  S2781 --> S3855
+  S3854 --> S3855
+  S2961 -.-> S3855
+  S2962 -.-> S3855
+  S2622 -.-> S3855
+  S0001 --> S3856
+  S3854 --> S3856
+  S3855 --> S3856
+  S2961 -.-> S3856
+  S2622 -.-> S3856
+  S0041 --> S3860
+  S2980 -.-> S3860
+  S2986 -.-> S3860
+  S0041 --> S3861
+  S0047 --> S3861
+  S2420 --> S3861
+  S2620 --> S3861
+  S2621 --> S3861
+  S3760 --> S3861
+  S2980 -.-> S3861
+  S2982 -.-> S3861
+  S3775 -.-> S3861
+  S2420 --> S3862
+  S2620 --> S3862
+  S2621 --> S3862
+  S2780 --> S3862
+  S3760 --> S3862
+  S3860 --> S3862
+  S2980 -.-> S3862
+  S3863 -.-> S3862
+  S2420 --> S3863
+  S2621 --> S3863
+  S3760 --> S3863
+  S3860 --> S3863
+  S2983 -.-> S3863
+  S2985 -.-> S3863
+  S3864 -.-> S3863
+  S2620 --> S3864
+  S2621 --> S3864
+  S3760 --> S3864
+  S3764 --> S3864
+  S3765 --> S3864
+  S3767 --> S3864
+  S3768 --> S3864
+  S3770 --> S3864
+  S3772 --> S3864
+  S3860 --> S3864
+  S3863 --> S3864
+  S2985 -.-> S3864
+  S3773 -.-> S3864
+  S3775 -.-> S3864
+  S2621 --> S3865
+  S2842 --> S3865
+  S3760 --> S3865
+  S2983 -.-> S3865
+  S3863 -.-> S3865
+  S2842 --> S3866
+  S3760 --> S3866
+  S2983 -.-> S3866
+  S3387 -.-> S3866
+  S2420 --> S3867
+  S2621 --> S3867
+  S3760 --> S3867
+  S3860 --> S3867
+  S2983 -.-> S3867
+  S2985 -.-> S3867
+  S3863 -.-> S3867
+  S2621 --> S3868
+  S2842 --> S3868
+  S3760 --> S3868
+  S2984 -.-> S3868
+  S3869 -.-> S3868
+  S2420 --> S3869
+  S2620 --> S3869
+  S2621 --> S3869
+  S3760 --> S3869
+  S3868 --> S3869
+  S2984 -.-> S3869
+  S2484 -.-> S3869
+  S0041 --> S3870
+  S2240 --> S3870
+  S2401 --> S3870
+  S3000 --> S3870
+  S3001 -.-> S3870
+  S2802 -.-> S3870
+  S3760 -.-> S3870
+  S3870 --> S3871
+  S3001 -.-> S3871
+  S2403 -.-> S3871
+  S2644 -.-> S3871
+  S2240 --> S3872
+  S3870 --> S3872
+  S3871 --> S3872
+  S3001 -.-> S3872
+  S2401 -.-> S3872
+  S2403 -.-> S3872
+  S3266 -.-> S3872
+  S2240 --> S3873
+  S3870 --> S3873
+  S3871 --> S3873
+  S3872 --> S3873
+  S3001 -.-> S3873
+  S2682 -.-> S3873
+  S2880 -.-> S3873
+  S2240 --> S3874
+  S2401 --> S3874
+  S3000 --> S3874
+  S3870 --> S3874
+  S3871 --> S3874
+  S3003 -.-> S3874
+  S2403 -.-> S3874
+  S2803 -.-> S3874
+  S2804 -.-> S3874
+  S3872 -.-> S3874
+  S0041 --> S3875
+  S0047 --> S3875
+  S3797 --> S3875
+  S3881 --> S3875
+  S3004 -.-> S3875
+  S3002 -.-> S3875
+  S2889 -.-> S3875
+  S0041 --> S3876
+  S0047 --> S3876
+  S2401 --> S3876
+  S3000 --> S3876
+  S3870 --> S3876
+  S3005 -.-> S3876
+  S2805 -.-> S3876
+  S0001 --> S3877
+  S0041 --> S3877
+  S0047 --> S3877
+  S3000 --> S3877
+  S3870 --> S3877
+  S3876 --> S3877
+  S3005 -.-> S3877
+  S0351 -.-> S3877
+  S0045 -.-> S3877
+  S0622 -.-> S3877
+  S0623 -.-> S3877
+  S0420 --> S3878
+  S2240 --> S3878
+  S2260 --> S3878
+  S2343 --> S3878
+  S2401 --> S3878
+  S3870 --> S3878
+  S2802 -.-> S3878
+  S3000 -.-> S3878
+  S3879 -.-> S3878
+  S0041 --> S3879
+  S0047 --> S3879
+  S3000 --> S3879
+  S3870 --> S3879
+  S3878 --> S3879
+  S2802 -.-> S3879
+  S2805 -.-> S3879
+  S3876 -.-> S3879
+  S0001 --> S3880
+  S2620 --> S3880
+  S3797 --> S3880
+  S4040 --> S3880
+  S3023 -.-> S3880
+  S3024 -.-> S3880
+  S0001 --> S3881
+  S0047 --> S3881
+  S0052 --> S3881
+  S0100 --> S3881
+  S0183 --> S3881
+  S2342 --> S3881
+  S2880 --> S3881
+  S3797 --> S3881
+  S3023 -.-> S3881
+  S3024 -.-> S3881
+  S3885 -.-> S3881
+  S0421 -.-> S3881
+  S0425 -.-> S3881
+  S0001 --> S3882
+  S0047 --> S3882
+  S0052 --> S3882
+  S0100 --> S3882
+  S0425 --> S3882
+  S2162 --> S3882
+  S2221 --> S3882
+  S2342 --> S3882
+  S2620 --> S3882
+  S2880 --> S3882
+  S3797 --> S3882
+  S4070 --> S3882
+  S3023 -.-> S3882
+  S3881 -.-> S3882
+  S3885 -.-> S3882
+  S0001 --> S3883
+  S0047 --> S3883
+  S2880 --> S3883
+  S3797 --> S3883
+  S3026 -.-> S3883
+  S2889 -.-> S3883
+  S3884 -.-> S3883
+  S3885 -.-> S3883
+  S0001 --> S3884
+  S2880 --> S3884
+  S3797 --> S3884
+  S3026 -.-> S3884
+  S3883 -.-> S3884
+  S3885 -.-> S3884
+  S0001 --> S3885
+  S2880 --> S3885
+  S3021 --> S3885
+  S3881 --> S3885
+  S3882 --> S3885
+  S3886 --> S3885
+  S3797 --> S3885
+  S3025 -.-> S3885
+  S3023 -.-> S3885
+  S3024 -.-> S3885
+  S3883 -.-> S3885
+  S3884 -.-> S3885
+  S0001 --> S3886
+  S0047 --> S3886
+  S0052 --> S3886
+  S0100 --> S3886
+  S0183 --> S3886
+  S2342 --> S3886
+  S2880 --> S3886
+  S3881 --> S3886
+  S3797 --> S3886
+  S3027 -.-> S3886
+  S3024 -.-> S3886
+  S3885 -.-> S3886
+  S0001 --> S3887
+  S2420 --> S3887
+  S2880 --> S3887
+  S2881 --> S3887
+  S3021 --> S3887
+  S3797 --> S3887
+  S3027 -.-> S3887
+  S2887 -.-> S3887
+  S3885 -.-> S3887
+  S3886 -.-> S3887
+  S0001 --> S3888
+  S0004 --> S3888
+  S2880 --> S3888
+  S3020 --> S3888
+  S3021 --> S3888
+  S3797 --> S3888
+  S4042 --> S3888
+  S3028 -.-> S3888
+  S2884 -.-> S3888
+  S0001 --> S3889
+  S2880 --> S3889
+  S3021 --> S3889
+  S3886 --> S3889
+  S3797 --> S3889
+  S3028 -.-> S3889
+  S3024 -.-> S3889
+  S0001 --> S3890
+  S2885 --> S3890
+  S3020 --> S3890
+  S3028 -.-> S3890
+  S2885 -.-> S3890
+  S0001 --> S3891
+  S2342 --> S3891
+  S2420 --> S3891
+  S2880 --> S3891
+  S3883 --> S3891
+  S3029 -.-> S3891
+  S0622 -.-> S3891
+  S0623 -.-> S3891
+  S3885 -.-> S3891
+  S0001 --> S3892
+  S2342 --> S3892
+  S2420 --> S3892
+  S2880 --> S3892
+  S3887 --> S3892
+  S3029 -.-> S3892
+  S0622 -.-> S3892
+  S0623 -.-> S3892
+  S3885 -.-> S3892
+  S3886 -.-> S3892
+  S0001 --> S3893
+  S0047 --> S3893
+  S2342 --> S3893
+  S2420 --> S3893
+  S2880 --> S3893
+  S3885 --> S3893
+  S3797 --> S3893
+  S3029 -.-> S3893
+  S3025 -.-> S3893
+  S0622 -.-> S3893
+  S0623 -.-> S3893
+  S3883 -.-> S3893
+  S0001 --> S3894
+  S2342 --> S3894
+  S2420 --> S3894
+  S2880 --> S3894
+  S3883 --> S3894
+  S3029 -.-> S3894
+  S0622 -.-> S3894
+  S0623 -.-> S3894
+  S3885 -.-> S3894
+  S0001 --> S3895
+  S2560 --> S3895
+  S2620 --> S3895
+  S2621 --> S3895
+  S2741 --> S3895
+  S3040 -.-> S3895
+  S3896 -.-> S3895
+  S3897 -.-> S3895
+  S0001 --> S3896
+  S2560 --> S3896
+  S2620 --> S3896
+  S2621 --> S3896
+  S2742 --> S3896
+  S3895 --> S3896
+  S3040 -.-> S3896
+  S3041 -.-> S3896
+  S3045 -.-> S3896
+  S0001 --> S3897
+  S2560 --> S3897
+  S2620 --> S3897
+  S2621 --> S3897
+  S3895 --> S3897
+  S3040 -.-> S3897
+  S3045 -.-> S3897
+  S0001 --> S3898
+  S2560 --> S3898
+  S2820 --> S3898
+  S2821 --> S3898
+  S3044 -.-> S3898
+  S3045 -.-> S3898
+  S0001 --> S3899
+  S2560 --> S3899
+  S2763 --> S3899
+  S2820 --> S3899
+  S2821 --> S3899
+  S3044 -.-> S3899
+  S3042 -.-> S3899
+  S2761 -.-> S3899
+  S2240 --> S3900
+  S2342 --> S3900
+  S3750 --> S3900
+  S3923 --> S3900
+  S3061 -.-> S3900
+  S3926 -.-> S3900
+  S2682 -.-> S3900
+  S3692 -.-> S3900
+  S2240 --> S3901
+  S2342 --> S3901
+  S2880 --> S3901
+  S3750 --> S3901
+  S3900 --> S3901
+  S3923 --> S3901
+  S3062 -.-> S3901
+  S3085 -.-> S3901
+  S3693 -.-> S3901
+  S2240 --> S3902
+  S2342 --> S3902
+  S2880 --> S3902
+  S3693 --> S3902
+  S3900 --> S3902
+  S3901 --> S3902
+  S3062 -.-> S3902
+  S3085 -.-> S3902
+  S3086 -.-> S3902
+  S2240 --> S3903
+  S3063 -.-> S3903
+  S2860 -.-> S3903
+  S2340 --> S3904
+  S3064 -.-> S3904
+  S2860 -.-> S3904
+  S2860 --> S3905
+  S3064 -.-> S3905
+  S2524 -.-> S3905
+  S0041 --> S3906
+  S0052 --> S3906
+  S3100 -.-> S3906
+  S2345 -.-> S3906
+  S2346 -.-> S3906
+  S2669 -.-> S3906
+  S3621 -.-> S3906
+  S0041 --> S3907
+  S0047 --> S3907
+  S0420 --> S3907
+  S2240 --> S3907
+  S2401 --> S3907
+  S2664 --> S3907
+  S3000 --> S3907
+  S3621 --> S3907
+  S3102 -.-> S3907
+  S2669 -.-> S3907
+  S3931 -.-> S3907
+  S0041 --> S3908
+  S0047 --> S3908
+  S2240 --> S3908
+  S3000 --> S3908
+  S3621 --> S3908
+  S3101 -.-> S3908
+  S3102 -.-> S3908
+  S3931 -.-> S3908
+  S3934 -.-> S3908
+  S3641 -.-> S3908
+  S0041 --> S3909
+  S0047 --> S3909
+  S2240 --> S3909
+  S3907 --> S3909
+  S3103 -.-> S3909
+  S3104 -.-> S3909
+  S3910 -.-> S3909
+  S3621 -.-> S3909
+  S3627 -.-> S3909
+  S0001 --> S3910
+  S0004 --> S3910
+  S0041 --> S3910
+  S0047 --> S3910
+  S2240 --> S3910
+  S3907 --> S3910
+  S3908 --> S3910
+  S3103 -.-> S3910
+  S3104 -.-> S3910
+  S3911 -.-> S3910
+  S3909 -.-> S3910
+  S3569 -.-> S3910
+  S3642 -.-> S3910
+  S3627 -.-> S3910
+  S0622 -.-> S3910
+  S0023 -.-> S3910
+  S0001 --> S3911
+  S0004 --> S3911
+  S0041 --> S3911
+  S0052 --> S3911
+  S0302 --> S3911
+  S0623 --> S3911
+  S3907 --> S3911
+  S3908 --> S3911
+  S3104 -.-> S3911
+  S3103 -.-> S3911
+  S3909 -.-> S3911
+  S3643 -.-> S3911
+  S3628 -.-> S3911
+  S3910 ==> S3911
+  S3911 ==> S0622
+  S3911 ==> S0023
+  S0041 --> S3912
+  S0047 --> S3912
+  S2240 --> S3912
+  S2401 --> S3912
+  S3000 --> S3912
+  S3621 --> S3912
+  S3908 --> S3912
+  S3106 -.-> S3912
+  S2803 -.-> S3912
+  S2805 -.-> S3912
+  S3644 -.-> S3912
+  S0041 --> S3913
+  S0047 --> S3913
+  S2240 --> S3913
+  S2624 --> S3913
+  S3105 -.-> S3913
+  S2623 -.-> S3913
+  S2906 -.-> S3913
+  S0622 -.-> S3913
+  S0041 --> S3920
+  S2240 --> S3920
+  S2342 --> S3920
+  S3080 -.-> S3920
+  S3090 -.-> S3920
+  S3621 -.-> S3920
+  S3624 -.-> S3920
+  S2643 -.-> S3920
+  S2240 --> S3921
+  S2342 --> S3921
+  S2400 --> S3921
+  S3920 --> S3921
+  S3080 -.-> S3921
+  S2643 -.-> S3921
+  S2666 -.-> S3921
+  S2669 -.-> S3921
+  S0041 --> S3922
+  S0047 --> S3922
+  S3621 --> S3922
+  S3920 --> S3922
+  S3921 --> S3922
+  S3080 -.-> S3922
+  S2643 -.-> S3922
+  S2669 -.-> S3922
+  S3624 -.-> S3922
+  S2342 --> S3923
+  S3750 --> S3923
+  S3081 -.-> S3923
+  S3082 -.-> S3923
+  S3750 --> S3924
+  S3923 --> S3924
+  S3082 -.-> S3924
+  S3926 -.-> S3924
+  S3930 -.-> S3924
+  S2240 --> S3925
+  S3750 --> S3925
+  S3083 -.-> S3925
+  S2402 -.-> S3925
+  S3673 -.-> S3925
+  S3750 --> S3926
+  S3084 -.-> S3926
+  S3085 -.-> S3926
+  S3086 -.-> S3926
+  S3924 -.-> S3926
+  S2240 --> S3927
+  S2342 --> S3927
+  S3088 -.-> S3927
+  S2401 -.-> S3927
+  S2403 -.-> S3927
+  S2681 -.-> S3927
+  S2682 -.-> S3927
+  S3750 -.-> S3927
+  S3926 -.-> S3927
+  S2240 --> S3928
+  S2342 --> S3928
+  S3089 -.-> S3928
+  S3660 -.-> S3928
+  S3661 -.-> S3928
+  S3664 -.-> S3928
+  S3667 -.-> S3928
+  S2683 -.-> S3928
+  S3750 --> S3929
+  S3920 --> S3929
+  S3927 --> S3929
+  S3087 -.-> S3929
+  S3085 -.-> S3929
+  S3086 -.-> S3929
+  S2802 -.-> S3929
+  S2240 --> S3930
+  S2342 --> S3930
+  S2680 --> S3930
+  S3920 --> S3930
+  S3927 --> S3930
+  S3087 -.-> S3930
+  S2802 -.-> S3930
+  S3321 -.-> S3930
+  S3666 -.-> S3930
+  S0041 --> S3931
+  S0047 --> S3931
+  S2401 --> S3931
+  S3621 --> S3931
+  S3920 --> S3931
+  S3921 --> S3931
+  S3927 --> S3931
+  S3929 --> S3931
+  S3930 --> S3931
+  S3090 -.-> S3931
+  S3087 -.-> S3931
+  S2802 -.-> S3931
+  S2805 -.-> S3931
+  S3085 -.-> S3931
+  S3086 -.-> S3931
+  S3624 -.-> S3931
+  S3625 -.-> S3931
+  S3667 -.-> S3931
+  S0041 --> S3932
+  S3920 --> S3932
+  S3921 --> S3932
+  S3931 --> S3932
+  S3091 -.-> S3932
+  S0045 -.-> S3932
+  S3645 -.-> S3932
+  S3646 -.-> S3932
+  S0041 --> S3933
+  S3920 --> S3933
+  S3921 --> S3933
+  S3931 --> S3933
+  S3092 -.-> S3933
+  S0351 -.-> S3933
+  S2670 -.-> S3933
+  S0041 --> S3934
+  S3920 --> S3934
+  S3921 --> S3934
+  S3931 --> S3934
+  S3093 -.-> S3934
+  S0622 -.-> S3934
+  S0623 -.-> S3934
+  S3625 -.-> S3934
+  S3641 -.-> S3934
+  S3642 -.-> S3934
+  S0041 --> S3950
+  S2240 --> S3950
+  S2621 --> S3950
+  S2841 --> S3950
+  S3360 --> S3950
+  S3120 -.-> S3950
+  S2844 -.-> S3950
+  S3951 -.-> S3950
+  S2841 --> S3951
+  S3360 --> S3951
+  S3121 -.-> S3951
+  S3363 -.-> S3951
+  S3950 -.-> S3951
+  S3952 -.-> S3951
+  S3360 --> S3952
+  S3951 --> S3952
+  S3121 -.-> S3952
+  S3124 -.-> S3952
+  S3364 -.-> S3952
+  S2303 --> S3953
+  S2620 --> S3953
+  S2621 --> S3953
+  S2822 --> S3953
+  S2824 --> S3953
+  S2841 --> S3953
+  S3360 --> S3953
+  S3950 --> S3953
+  S3951 --> S3953
+  S3122 -.-> S3953
+  S3365 -.-> S3953
+  S3954 -.-> S3953
+  S2303 --> S3954
+  S2620 --> S3954
+  S2621 --> S3954
+  S3953 --> S3954
+  S3122 -.-> S3954
+  S3125 -.-> S3954
+  S2825 -.-> S3954
+  S3366 -.-> S3954
+  S0041 --> S3955
+  S2420 --> S3955
+  S3123 -.-> S3955
+  S3124 -.-> S3955
+  S2844 -.-> S3955
+  S0041 --> S3956
+  S2840 --> S3956
+  S2842 --> S3956
+  S2844 --> S3956
+  S3950 --> S3956
+  S3123 -.-> S3956
+  S3368 -.-> S3956
+  S3955 -.-> S3956
+  S0041 --> S3957
+  S2820 --> S3957
+  S2821 --> S3957
+  S3124 --> S3957
+  S3950 --> S3957
+  S3955 --> S3957
+  S3125 -.-> S3957
+  S3954 -.-> S3957
+  S3956 -.-> S3957
+  S2802 -.-> S3957
+  S2820 --> S3958
+  S2821 --> S3958
+  S3140 -.-> S3958
+  S3959 -.-> S3958
+  S3961 -.-> S3958
+  S2820 --> S3959
+  S2821 --> S3959
+  S3958 --> S3959
+  S3140 -.-> S3959
+  S3145 -.-> S3959
+  S3962 -.-> S3959
+  S3967 -.-> S3959
+  S2560 --> S3960
+  S2820 --> S3960
+  S2821 --> S3960
+  S3140 -.-> S3960
+  S3146 -.-> S3960
+  S2420 --> S3961
+  S2820 --> S3961
+  S2821 --> S3961
+  S3958 --> S3961
+  S3141 -.-> S3961
+  S2702 -.-> S3961
+  S3962 -.-> S3961
+  S2820 --> S3962
+  S3961 --> S3962
+  S3141 -.-> S3962
+  S2821 -.-> S3962
+  S3963 -.-> S3962
+  S3967 -.-> S3962
+  S2820 --> S3963
+  S3962 --> S3963
+  S3141 -.-> S3963
+  S3145 -.-> S3963
+  S3962 -.-> S3963
+  S2621 --> S3964
+  S2820 --> S3964
+  S2821 --> S3964
+  S3143 -.-> S3964
+  S3965 -.-> S3964
+  S3966 -.-> S3964
+  S2761 --> S3965
+  S2820 --> S3965
+  S2821 --> S3965
+  S3964 --> S3965
+  S3143 -.-> S3965
+  S3966 -.-> S3965
+  S2763 -.-> S3965
+  S2620 --> S3966
+  S2621 --> S3966
+  S3964 --> S3966
+  S3965 --> S3966
+  S3143 -.-> S3966
+  S2622 -.-> S3966
+  S2763 -.-> S3966
+  S3967 -.-> S3966
+  S3959 --> S3967
+  S3962 --> S3967
+  S3964 --> S3967
+  S3966 --> S3967
+  S3144 -.-> S3967
+  S3968 -.-> S3967
+  S2620 --> S3968
+  S2621 --> S3968
+  S2820 --> S3968
+  S2824 --> S3968
+  S3964 --> S3968
+  S3144 -.-> S3968
+  S2825 -.-> S3968
+  S3967 -.-> S3968
+  S0041 --> S3970
+  S2620 --> S3970
+  S2621 --> S3970
+  S3160 -.-> S3970
+  S3164 -.-> S3970
+  S3970 --> S3971
+  S3160 -.-> S3971
+  S2622 -.-> S3971
+  S3970 --> S3972
+  S3160 -.-> S3972
+  S3163 -.-> S3972
+  S3970 --> S3973
+  S3971 --> S3973
+  S3160 -.-> S3973
+  S3163 -.-> S3973
+  S3970 --> S3974
+  S3971 --> S3974
+  S3160 -.-> S3974
+  S2621 --> S3975
+  S3970 --> S3975
+  S3971 --> S3975
+  S3972 --> S3975
+  S3973 --> S3975
+  S3161 -.-> S3975
+  S3163 -.-> S3975
+  S3970 --> S3976
+  S3971 --> S3976
+  S3161 -.-> S3976
+  S2622 -.-> S3976
+  S2620 --> S3977
+  S3970 --> S3977
+  S3972 --> S3977
+  S3161 -.-> S3977
+  S3163 -.-> S3977
+  S2781 -.-> S3977
+  S2342 --> S3978
+  S3970 --> S3978
+  S3971 --> S3978
+  S3161 -.-> S3978
+  S3985 -.-> S3978
+  S2620 --> S3979
+  S3162 -.-> S3979
+  S3522 -.-> S3979
+  S2342 -.-> S3979
+  S2620 --> S3980
+  S2621 --> S3980
+  S3970 --> S3980
+  S3972 --> S3980
+  S3164 -.-> S3980
+  S3163 -.-> S3980
+  S3970 --> S3981
+  S3164 -.-> S3981
+  S2622 -.-> S3981
+  S2420 --> S3982
+  S2621 --> S3982
+  S3970 --> S3982
+  S3973 --> S3982
+  S3980 --> S3982
+  S4031 --> S3982
+  S3164 -.-> S3982
+  S2880 --> S3983
+  S3166 -.-> S3983
+  S3984 -.-> S3983
+  S3985 -.-> S3983
+  S2880 --> S3984
+  S3983 --> S3984
+  S3166 -.-> S3984
+  S3985 -.-> S3984
+  S2342 --> S3985
+  S2880 --> S3985
+  S3983 --> S3985
+  S3166 -.-> S3985
+  S3978 -.-> S3985
+  S2420 --> S3986
+  S2621 --> S3986
+  S3970 --> S3986
+  S3971 --> S3986
+  S3167 -.-> S3986
+  S2623 -.-> S3986
+  S2621 --> S3987
+  S3760 --> S3987
+  S3761 --> S3987
+  S3970 --> S3987
+  S3380 -.-> S3987
+  S3762 -.-> S3987
+  S3763 -.-> S3987
+  S3381 -.-> S3987
+  S0001 --> S3990
+  S0004 --> S3990
+  S0041 --> S3990
+  S3020 --> S3990
+  S3181 -.-> S3990
+  S2882 -.-> S3990
+  S2884 -.-> S3990
+  S0001 --> S3991
+  S0004 --> S3991
+  S0041 --> S3991
+  S2560 --> S3991
+  S2721 --> S3991
+  S2722 --> S3991
+  S3180 --> S3991
+  S3181 -.-> S3991
+  S2884 -.-> S3991
+  S3990 -.-> S3991
+  S2560 --> S3992
+  S2721 --> S3992
+  S2722 --> S3992
+  S2725 --> S3992
+  S3182 -.-> S3992
+  S3562 -.-> S3992
+  S2726 -.-> S3992
+  S2722 --> S3993
+  S3992 --> S3993
+  S3182 -.-> S3993
+  S3994 -.-> S3993
+  S2726 -.-> S3993
+  S2722 --> S3994
+  S3992 --> S3994
+  S3993 --> S3994
+  S3182 -.-> S3994
+  S2726 -.-> S3994
+  S2761 --> S3995
+  S2882 --> S3995
+  S3183 -.-> S3995
+  S3996 -.-> S3995
+  S2303 --> S3996
+  S2620 --> S3996
+  S2722 --> S3996
+  S2761 --> S3996
+  S2882 --> S3996
+  S3020 --> S3996
+  S3995 --> S3996
+  S3183 -.-> S3996
+  S2763 -.-> S3996
+  S2883 -.-> S3996
+  S2560 --> S3997
+  S2882 --> S3997
+  S3184 -.-> S3997
+  S2886 -.-> S3997
+  S2884 -.-> S3997
+  S2882 --> S3998
+  S3997 --> S3998
+  S3184 -.-> S3998
+  S2886 -.-> S3998
+  S2884 -.-> S3998
+  S3992 --> S3999
+  S3993 --> S3999
+  S3997 --> S3999
+  S3998 --> S3999
+  S3184 -.-> S3999
+  S2886 -.-> S3999
+  S0041 --> S4000
+  S2362 -.-> S4000
+  S2764 -.-> S4000
+  S3185 -.-> S4000
+  S0001 --> S4001
+  S0004 --> S4001
+  S0041 --> S4001
+  S2560 --> S4001
+  S4000 --> S4001
+  S3185 -.-> S4001
+  S2764 -.-> S4001
+  S2362 -.-> S4001
+  S3180 -.-> S4001
+  S0001 --> S4002
+  S0004 --> S4002
+  S0041 --> S4002
+  S2560 --> S4002
+  S4000 --> S4002
+  S4001 --> S4002
+  S3185 -.-> S4002
+  S2362 -.-> S4002
+  S2764 -.-> S4002
+  S0041 --> S4003
+  S4000 --> S4003
+  S3185 -.-> S4003
+  S2620 -.-> S4003
+  S0001 --> S4004
+  S0004 --> S4004
+  S0041 --> S4004
+  S4001 --> S4004
+  S4002 --> S4004
+  S3186 -.-> S4004
+  S3990 -.-> S4004
+  S3184 -.-> S4004
+  S3180 --> S4005
+  S4001 --> S4005
+  S4002 --> S4005
+  S3186 -.-> S4005
+  S3991 -.-> S4005
+  S0047 --> S4006
+  S2880 --> S4006
+  S2883 --> S4006
+  S2889 --> S4006
+  S3993 --> S4006
+  S3187 -.-> S4006
+  S2884 -.-> S4006
+  S2346 -.-> S4006
+  S3997 --> S4007
+  S3999 --> S4007
+  S4006 --> S4007
+  S3187 -.-> S4007
+  S0023 -.-> S4007
+  S0045 -.-> S4007
+  S0622 -.-> S4007
+  S0623 -.-> S4007
+  S2342 --> S4010
+  S2420 --> S4010
+  S2621 --> S4010
+  S2781 --> S4010
+  S3760 --> S4010
+  S3200 -.-> S4010
+  S3201 -.-> S4010
+  S3205 -.-> S4010
+  S2782 -.-> S4010
+  S2784 -.-> S4010
+  S2303 --> S4011
+  S2781 --> S4011
+  S4010 --> S4011
+  S3200 -.-> S4011
+  S2782 -.-> S4011
+  S2882 -.-> S4011
+  S4010 --> S4012
+  S4011 --> S4012
+  S3200 -.-> S4012
+  S2780 -.-> S4012
+  S2782 -.-> S4012
+  S3240 -.-> S4012
+  S3805 --> S4013
+  S3806 --> S4013
+  S4010 --> S4013
+  S4015 --> S4013
+  S3200 -.-> S4013
+  S3201 -.-> S4013
+  S3205 -.-> S4013
+  S2782 -.-> S4013
+  S3800 --> S4014
+  S4010 --> S4014
+  S3201 -.-> S4014
+  S2842 -.-> S4014
+  S2801 -.-> S4014
+  S2420 --> S4015
+  S2820 --> S4015
+  S4010 --> S4015
+  S3201 -.-> S4015
+  S2782 -.-> S4015
+  S2783 -.-> S4015
+  S2781 --> S4016
+  S2820 --> S4016
+  S2824 --> S4016
+  S3760 --> S4016
+  S4010 --> S4016
+  S4011 --> S4016
+  S3201 -.-> S4016
+  S2825 -.-> S4016
+  S2401 --> S4017
+  S2784 --> S4017
+  S4010 --> S4017
+  S3202 -.-> S4017
+  S2801 -.-> S4017
+  S3382 -.-> S4017
+  S2781 --> S4018
+  S4010 --> S4018
+  S4017 --> S4018
+  S3202 -.-> S4018
+  S2782 -.-> S4018
+  S4012 -.-> S4018
+  S2400 --> S4019
+  S2683 --> S4019
+  S4010 --> S4019
+  S3203 -.-> S4019
+  S2404 -.-> S4019
+  S3383 -.-> S4019
+  S4010 --> S4020
+  S4019 --> S4020
+  S3203 -.-> S4020
+  S3383 -.-> S4020
+  S4010 --> S4021
+  S4019 --> S4021
+  S4020 --> S4021
+  S3203 -.-> S4021
+  S2782 -.-> S4021
+  S4012 -.-> S4021
+  S4010 --> S4022
+  S4011 --> S4022
+  S4015 --> S4022
+  S4018 --> S4022
+  S4021 --> S4022
+  S3204 -.-> S4022
+  S2422 -.-> S4022
+  S2783 -.-> S4022
+  S4010 --> S4023
+  S4011 --> S4023
+  S4012 --> S4023
+  S4018 --> S4023
+  S4021 --> S4023
+  S4022 --> S4023
+  S3204 -.-> S4023
+  S3205 -.-> S4023
+  S2761 -.-> S4023
+  S2821 -.-> S4023
+  S4010 --> S4024
+  S3205 -.-> S4024
+  S3204 -.-> S4024
+  S4021 -.-> S4024
+  S4018 -.-> S4024
+  S4010 --> S4025
+  S4014 --> S4025
+  S3205 -.-> S4025
+  S2801 -.-> S4025
+  S3804 -.-> S4025
+  S2240 --> S4026
+  S2342 --> S4026
+  S2401 --> S4026
+  S2641 -.-> S4026
+  S2644 -.-> S4026
+  S3001 -.-> S4026
+  S2240 --> S4027
+  S2342 --> S4027
+  S2401 --> S4027
+  S2641 -.-> S4027
+  S3246 -.-> S4027
+  S3001 -.-> S4027
+  S2240 --> S4028
+  S2342 --> S4028
+  S2401 --> S4028
+  S2641 -.-> S4028
+  S3246 -.-> S4028
+  S2240 --> S4029
+  S2342 --> S4029
+  S2401 --> S4029
+  S4028 --> S4029
+  S3246 -.-> S4029
+  S4026 -.-> S4029
+  S4027 -.-> S4029
+  S2622 -.-> S4029
+  S0041 --> S4030
+  S2621 --> S4030
+  S2622 -.-> S4030
+  S3163 -.-> S4030
+  S0041 --> S4031
+  S2621 --> S4031
+  S2622 -.-> S4031
+  S2946 -.-> S4031
+  S3843 -.-> S4031
+  S4030 -.-> S4031
+  S0001 --> S4040
+  S2880 --> S4040
+  S3797 --> S4040
+  S2883 -.-> S4040
+  S3880 -.-> S4040
+  S2882 -.-> S4040
+  S0047 --> S4041
+  S0100 --> S4041
+  S2880 --> S4041
+  S3783 --> S4041
+  S3797 --> S4041
+  S2883 -.-> S4041
+  S3798 -.-> S4041
+  S3881 -.-> S4041
+  S3882 -.-> S4041
+  S3885 -.-> S4041
+  S4043 -.-> S4041
+  S4044 -.-> S4041
+  S4045 -.-> S4041
+  S0001 --> S4042
+  S0004 --> S4042
+  S1640 --> S4042
+  S2560 --> S4042
+  S2568 --> S4042
+  S2881 --> S4042
+  S2884 -.-> S4042
+  S3888 -.-> S4042
+  S3223 -.-> S4042
+  S0001 --> S4043
+  S2420 --> S4043
+  S2881 --> S4043
+  S3797 --> S4043
+  S3887 --> S4043
+  S2887 -.-> S4043
+  S2890 -.-> S4043
+  S3225 -.-> S4043
+  S3892 -.-> S4043
+  S4041 -.-> S4043
+  S0047 --> S4044
+  S2880 --> S4044
+  S3797 --> S4044
+  S3883 --> S4044
+  S2889 -.-> S4044
+  S2890 -.-> S4044
+  S3225 -.-> S4044
+  S3891 -.-> S4044
+  S4041 -.-> S4044
+  S0001 --> S4045
+  S0004 --> S4045
+  S2420 --> S4045
+  S3797 --> S4045
+  S4041 --> S4045
+  S2886 -.-> S4045
+  S2890 -.-> S4045
+  S3225 -.-> S4045
+  S3744 -.-> S4045
+  S4046 -.-> S4045
+  S0047 --> S4046
+  S2880 --> S4046
+  S3797 --> S4046
+  S3993 --> S4046
+  S4041 --> S4046
+  S4006 -.-> S4046
+  S3187 -.-> S4046
+  S3744 -.-> S4046
+  S4047 -.-> S4046
+  S3797 --> S4047
+  S3997 --> S4047
+  S3999 --> S4047
+  S4046 --> S4047
+  S4007 -.-> S4047
+  S3187 -.-> S4047
+  S0023 -.-> S4047
+  S0045 -.-> S4047
+  S0622 -.-> S4047
+  S0623 -.-> S4047
+  S0041 --> S4060
+  S0047 --> S4060
+  S0052 --> S4060
+  S0620 --> S4060
+  S2345 -.-> S4060
+  S2880 -.-> S4060
+  S3220 -.-> S4060
+  S3621 -.-> S4060
+  S3840 -.-> S4060
+  S3832 -.-> S4060
+  S0041 --> S4061
+  S2345 -.-> S4061
+  S0041 --> S4062
+  S0047 --> S4062
+  S2342 --> S4062
+  S2880 --> S4062
+  S3906 --> S4062
+  S2346 -.-> S4062
+  S2645 -.-> S4062
+  S3220 -.-> S4062
+  S3221 -.-> S4062
+  S3743 -.-> S4062
+  S3831 -.-> S4062
+  S4063 -.-> S4062
+  S0001 --> S4063
+  S0004 --> S4063
+  S0041 --> S4063
+  S0047 --> S4063
+  S2880 --> S4063
+  S2149 -.-> S4063
+  S2346 -.-> S4063
+  S2424 -.-> S4063
+  S3221 -.-> S4063
+  S3621 -.-> S4063
+  S3743 -.-> S4063
+  S4062 -.-> S4063
+  S0622 -.-> S4063
+  S0023 -.-> S4063
+  S0041 --> S4064
+  S0047 --> S4064
+  S3832 --> S4064
+  S2244 -.-> S4064
+  S2243 -.-> S4064
+  S2150 -.-> S4064
+  S2707 -.-> S4064
+  S0041 --> S4065
+  S0047 --> S4065
+  S2669 --> S4065
+  S3906 --> S4065
+  S2670 -.-> S4065
+  S2671 -.-> S4065
+  S4062 -.-> S4065
+  S3851 -.-> S4065
+  S0041 --> S4066
+  S0047 --> S4066
+  S2342 --> S4066
+  S2820 --> S4066
+  S2821 --> S4066
+  S2880 --> S4066
+  S2826 -.-> S4066
+  S3831 -.-> S4066
+  S3834 -.-> S4066
+  S3222 -.-> S4066
+  S3225 -.-> S4066
+  S0100 --> S4070
+  S2462 --> S4070
+  S2900 -.-> S4070
+  S4071 -.-> S4070
+  S2902 -.-> S4070
+  S2904 -.-> S4070
+  S0100 --> S4071
+  S2160 --> S4071
+  S2900 -.-> S4071
+  S4070 -.-> S4071
+  S2902 -.-> S4071
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

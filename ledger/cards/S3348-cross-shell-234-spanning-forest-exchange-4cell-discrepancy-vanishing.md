@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, spanning-forest, tree-surgery, 4-overlap, discrepancy-vanishing, valuation-stratification]
-uses: [S2680, S2683, S2860, S2862, S2941, S2943, S2947, S2948, S2955, S3060, S3061, S3340, S3341, S3345]
+uses: [S2680, S2683, S2860, S2862, S2941, S2943, S2948, S3060, S3061, S3340, S3341, S3345, S3844]
 related: [S0023, S0045, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3693
 statement_sha: ec0560f62ae75283
 ---
 
@@ -55,6 +56,10 @@ By `S3345`, on any non-empty pure 4-cell atom $Q_{T_4}(\boldsymbol{\zeta})$, the
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): branch-1 congruence drops the unit $\omega_{13}$; exact $\mathbb Z[i]$ collapse assumes units in $\mu_4$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05b-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: exact collapse false in $\mu_4$, $(1,1,1,-i)$ gives $4$ and $(1,i,i,1)$ gives $4i$; part 3 false, $\Delta_{T_4}=c_{l_1}$ on the atom, realised.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2947 re-pointed to S3844; S2955 in uses with no mention in the text, likely drop.

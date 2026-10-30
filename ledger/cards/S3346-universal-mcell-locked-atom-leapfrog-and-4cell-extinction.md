@@ -5,7 +5,7 @@ kind: theorem
 status: proved
 priority: high
 tags: [gaussian-integers, coefficient-locking, leapfrog-cascade, 4-overlap, 5-overlap, valuation-stratification]
-uses: [S2680, S2683, S2860, S2862, S2941, S2955, S3060, S3061, S3345, S2400, S2240]
+uses: [S2400, S2240]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -58,3 +58,6 @@ On $Q_{T_m}(\boldsymbol{\zeta})$, $u_{l_j}(x) - \zeta_j u_{l_1}(x) \in \varpi^{e
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): verdict Minor: every step checked; S2400, S2240 missing from uses; $\Omega$, $U_{\le m-1}$ undefined Status unchanged.
 - 2026-10-29 `uses` extended by S2400, S2240 (referee review: cited in the proof but missing).
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: invokes no clause of S3341 and not S3345; proof is S2240(1) plus S2400(1) at every depth, so `uses` becomes [S2240, S2400].
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2955 in uses with no mention in the text, likely drop.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 entry dropped; proof is elementary and never invokes S3060 or S3061.

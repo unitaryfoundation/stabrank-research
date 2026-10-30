@@ -2,11 +2,11 @@
 id: S3350
 title: Elimination of High-Dimension Isotropic 4-Cells and Phantom Dichotomy
 kind: theorem
-status: stated
+status: refuted
 referees: []
 priority: high
 tags: [gaussian-integers, symplectic-geometry, isotropic-subspaces, 4-overlap, 5-overlap, phantom-dichotomy]
-uses: [S2680, S2683, S2860, S2941, S2942, S3060, S3061, S3340, S3341, S3343, S3345, S3346, S3348, S3349]
+uses: [S2680, S2683, S2860, S2941, S3346, S3349, S2240, S3681, S3683, S3690, S3840, S3750, S3926]
 related: [S0023, S0045, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -36,6 +36,14 @@ Fix $k \ge 3$ and let $T_4 = \{l_1, l_2, l_3, l_4\} \in \binom{H_{\mathrm{deep}}
 
 On $L_{12} = \{\ell_{12} = 0\}$, $\dim(V_{12}) = 2k - 2$ and $\mathrm{rank}(\omega_{12}) = 2r_{12}$, so any totally isotropic subspace has dimension at most $(2k - 2) - r_{12}$, i.e., codimension at least $r_{12} + 1$ in $V_{12}$. Since $\mathrm{codim}_{V_{12}}(V_{1234} \cap \{\ell_{12}=0\}) \le d_{34} + 1$, total isotropy forces $d_{34} \ge r_{12}$, proving (1) via `S3343`. When $d_{34} \ge r_{12}$ and $\omega_{12}|_{V_{1234}} \equiv 0$, `S3349`(1) makes $Q_{T_4}^{\mathrm{act}}(\boldsymbol{\zeta})$ an affine subspace on which $\boldsymbol{\zeta}$ is constant; if $\sum_{j=1}^4 \zeta_j c_{l_j} \notin \varpi^{-e_{\mathrm{sh}}} R$, `S3345`(1) forces $\Omega_{T_4}^\circ \cap Q_{T_4}^{\mathrm{act}}(\boldsymbol{\zeta}) = \emptyset$ (proving (2)), whereas if $\sum_{j=1}^4 \zeta_j c_{l_j} \in \varpi^{-e_{\mathrm{sh}}} R$, `S3348`(3) and `S3346`(4) yield zero-cost spanning-forest absorption and complete 5-cell extinction (proving (3)).
 
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05a-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): verdict Overclaimed: needs $e_3<e_1$ and $+3$; inherits S3343(2); toy "$\dim V_{12}=2k-2$"
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: clause 1 false at $+2$ by S3689 $m=4$, $d_{34}=0<r_{12}$, where a pure cell fills $A_{1234}$; clause 3 waits on the S3348(3) successor.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: clause 3 first bullet is S3348(3), with $\Delta_{T_4}=c_{l_1}$ realised on $\tau=(1,-1,1,-1)$; clause 1 bullets go to S3683 and the weaker S3690.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 re-pointed to S3750, S3061 to S3926, which hold the four-branch lock and the sibling law.

@@ -11,6 +11,7 @@ tags: [dicke, general-k, ambient-subflat, reed-muller, kraft-inequality, polynom
 uses: [S2940, S3093, S3260, S3267, S3268]
 related: [S0622, S2107, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3630
 statement_sha: a47389792b48eac4
 ---
 
@@ -30,6 +31,9 @@ On $F_0 = A_{S,b}$, the $(m-2)$ relative parities inside $S$ are already constan
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): Kraft clause fails at multiplicity $>2$: three hyperplanes through one codim-2 core give $3/2>5/4$
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-01-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: Kraft clause false at multiplicity $>2$; S3630 pays the excess by multiplicity, and S3629 keeps clause 1 and the Reed-Muller half of clause 2.

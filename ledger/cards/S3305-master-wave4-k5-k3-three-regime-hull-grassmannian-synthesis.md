@@ -1,7 +1,7 @@
 ---
 id: S3305
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: "Master Wave 4 Synthesis for k=5 (S0045) and k=3 (S0351): Simultaneous Regime I + II Elimination and Hull/Grassmannian Regime-III Reduction (Round 31 Argon, Agent 48)"
 tags:
@@ -30,6 +30,7 @@ related:
   - S0045
   - S0351
 proofs: [attacks/round32-krypton/03-three-regime-cone-swap-rest-on-ov4-k7.md]
+superseded_by: S3649
 statement_sha: 4bb2e1f0306ec7ae
 ---
 
@@ -50,3 +51,4 @@ Let $k \in \{3, 5\}$, $c_* = k \log_2 n$, and let $\Phi$ be a stabilizer decompo
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: compound bundle; S3204/S3205 cited for content they lack
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: sound part is S3649 at $k\in\{3,5\}$; rests on S3090, S3092 (R15), S3205 (R20), S3187 (R19).

@@ -2,11 +2,11 @@
 id: S2465
 kind: theorem
 title: "Single-flat log law L1 for mu_4 quadratic phase states at M=6"
-status: proved
+status: stated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0425, S0544, S0940, S2161, S2460, S2462, S2463, S2464]
+uses: [S0425, S0544, S0940, S2161, S2462, S3788, S3789, S3790, S3791]
 assumes: []
 concludes: []
 related: [S0546, S2107]
@@ -35,3 +35,8 @@ Let $t = \sum_{l=1}^6 c_l \tau_l \in L_V = V \cap R^A$ ($c \in \mathbb{Q}(i)^6$)
 3. **Case 3 ($\rho_{\max} \le 4$):** By `S2464`(2):
    - **Subcase 3a (At least one fibre, WLOG $F_0 = K$, is an $H_4$-fibre):** Here $V_0 = \mathrm{span}(e_5 - e_{j_1}, e_6 - e_{j_2})$ ($j_1, j_2 \in \{1,2,3,4\}$). Setting $c' = c - c_5(e_5 - e_{j_1}) - c_6(e_6 - e_{j_2})$ gives $t = g + t'$ where $g = c_5 S_1 + c_6 S_2$ ($S_1 = \tau_5 - \tau_{j_1}$, $S_2 = \tau_6 - \tau_{j_2}$) and $4 c' = \alpha(e_1 + e_2 + e_3 + e_4) + 2 r_0$ ($\alpha \in R, r_0 \in R^4$). Thus $\varpi^4 t' \in \bigoplus_{l=1}^4 R\tau_l \subset L_S(V)$ and $4 t'(x) \in \varpi R \iff \varpi^3 t'(x) \in R$, so $\tilde{g} := \varpi^3 g = \tilde{c}_5 S_1 + \tilde{c}_6 S_2 \in R^A$. By the $2 \times 2$ minor identity $\det_{\{x_1, x_2\}}[S_1, S_2] = S_1(x_1)(S_2(x_2) - \lambda S_1(x_2))$ (`scripts/r31_09_finish_case3.py`), either the $2 \times 2$ minors clear $\tilde{g}$ into $L_S(V)$ within $\varpi^3$ (using $\frac{1}{2} S_k \in S(V)$ whenever $\tau_{4+k}/\tau_{j_k} \in \{\pm 1\}$), or $S_2 - u S_1 \in 4 R^A$ ($u \in \{\pm 1, \pm i\}$), in which case $\psi = \frac{1}{4}(S_2 - u S_1) \in S(V)$ gives $\varpi^3 \tilde{g} = \varpi^6 g \in L_S(V)$.
    - **Subcase 3b ($\epsilon(N_{F_a}^{\mathbb{R}}) \le 2$ for every fibre $a \in W$):** By `S2464`(2), on $F_0 = K$ the parity-lattice basis $B_0^{\mathbb{R}}$ gives $c = v_0 + c'$ in the monic integer basis of $V_0$ with $2 c' \in R^6 \iff \varpi^2 c' \in R^6$, so $\varpi^2 t' \in L_S(V)$ and $\tilde{g} := \varpi^2(t - t') \in R^A$ has $4$ powers of $\varpi$ remaining; since $2 c \in V_a + R^6$ on every $F_a$ and $\bigcap_{a \in W} V_a = \{0\}$, the remaining $6 - \rho_0$ variables are cleared within $\varpi^4$. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R02.md`): Gap. 2a misses $S=\pm4\pm4i$ (explicit family with $\min v=5$); 2c cites S0425 for a depth it does not give, false on S0940; Case 3 has no proof. 2a and 2c repair; Case 3 does not. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: missing route Case 3, $\rho_{\max}\le4$, cross-fibre clearing within $\varpi^4$; Cases 1, 2 repaired in S3792; S3793 confines the open family; no superseded_by.

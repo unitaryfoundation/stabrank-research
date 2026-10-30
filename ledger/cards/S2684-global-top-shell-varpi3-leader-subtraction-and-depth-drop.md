@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S2240, S2342, S2343, S2344, S2400, S2680, S2681, S2682]
+uses: [S0052, S2240, S2342, S2343, S2400, S2680, S2681, S2682]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2683, S2686, S2687]
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: only the parity law is used, S2400 and S2680; its bridge loci at gaps 1, 2 have the true phases.

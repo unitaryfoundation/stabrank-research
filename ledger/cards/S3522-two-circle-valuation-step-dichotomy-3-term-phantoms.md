@@ -6,9 +6,9 @@ status: proved
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["phantom-clusters", "3-cell", "two-circle", "valuation-step", "01-depth"]
-uses: [S2502, S2506, S3161, S3521]
+uses: [S3970, S3979]
 title: Two-circle valuation-step dichotomy for 3-term local phantom clusters in deep towers
-proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md, attacks/round35-repair/W2-J-note.md#sec-9]
 statement_sha: fa1de6fb607f45fd
 related: [S0925]
 ---
@@ -32,3 +32,7 @@ Multiplying by $\varpi^{e_{l_1}}$ and reducing modulo $\varpi R$ forces $e_{l_1}
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Minor: top tie, parity, gap $\ge3$ collapse check; $\delta=2$ impossible by S3162 Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: the sealed citation of S3521(3) now means S3720 with $D=W_T$; S3162 added for clause 3, it gives $\delta=1$.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: top tie is direct parity; the route cites S2502, S2506 only as a closing remark, and no clause of S2506 is used.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: citations "(S3161)" name the wrong card; note section 9 reproves all three clauses from S3979, and $\delta=1$ on non-colinear triples, so $\delta\in\{1,2\}$ holds.
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: S3162 dropped; S3979 is already in `uses`, and attacks/round35-repair/W2-J-note.md section 9 proves all three clauses from it.

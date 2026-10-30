@@ -3,7 +3,7 @@ id: S2886
 aliases: [S2886]
 kind: theorem
 title: Iterated free-cone subcube cascade and monotonic full-support sector accumulation on Dicke layers
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -11,10 +11,11 @@ round: attacks/round31-argon
 uses: [S0001, S0004, S2303, S2545, S2560, S2568, S2882, S2883, S2884]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2567]
+related: [S0023, S0045, S0351, S0622, S2149, S2567, S3889, S3998]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-4, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, subcube-cascade, full-support-accumulation, sinha-lovitz, induction, round31]
+superseded_by: S4045
 statement_sha: 63eee3f87d06a9f1
 ---
 
@@ -39,6 +40,10 @@ Formalizes the iterated free-cone coordinate subcube cascade: each restriction $
 
 Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Section 4.3 (Theorem 4.3).
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X2.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X2.md`): Wrong. (3a) false, W2-A did not classify it: $n=13$, all 4096 characters on $\mathcal{Q}_1$, $L(\mathcal{Q}_1)=\emptyset$, $4096\ge\frac{66}{67}+4096$. (1), (2), (3b) stand. |
+- 2026-10-30 attacks/round35-repair/W3-B-report.md: (3a) false; S4045 keeps the bound on $M$ without the sum of $r_i$. (1), (2), (3b) true and without users, so no card.

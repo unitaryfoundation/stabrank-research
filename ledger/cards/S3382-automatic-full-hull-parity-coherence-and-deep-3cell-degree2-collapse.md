@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2341, S2342, S2401, S2420, S2620, S2621, S2781, S2784, S2801, S2842, S2980, S2981, S3160, S3164, S3202, S3380, S3381]
+uses: [S2341, S2342, S2401, S2420, S2620, S2621, S2781, S2784, S2842, S3381, S3761, S3762, S3770, S3772, S3760, S3861, S3970, S3971, S3987, S4017, S3769]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041]
@@ -47,3 +47,8 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07); every step checked. Remark: (1),(2) checked; (3) on S3202 atoms; bundles three theorems
+- 2026-10-30 attacks/round35-repair/recard-35-report.md: the citation of S2981(4) is covered by S3770, S3772; sealed and route clauses agree here; refereed stands.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 re-pointed to S3760, S3861; uses edge only, no citation in text.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: the parenthesis needs the deletion identity only, no rank clause is used, and S3164 gives the indicator definition only.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: clause (3) uses only Branch B at $\delta=1$, and sealed and successor $\Phi_{123}$ agree; the sealed text cites S3202 only to name the branch.
+- 2026-10-30 attacks/round35-repair/W3-C-report.md: lock in route Thm 3.1(1) re-pointed to S3769; for a reduced core rerun its proof on $g_{T_{\mathrm{red}}}^H=1$ from S3971(3).

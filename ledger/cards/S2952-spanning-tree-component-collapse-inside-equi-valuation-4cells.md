@@ -4,17 +4,17 @@ aliases: [S2952]
 slug: spanning-tree-component-collapse-inside-equi-valuation-4cells
 kind: theorem
 title: Congruence-class pair-web upgrade and exact zero-residual absorption of paired deep 4-cells
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2241, S2342, S2343, S2344, S2683, S2940, S2941, S2943]
+uses: [S0001, S2240, S2241, S2342, S2343, S2683, S2940, S2941, S2943, S2400]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
-referees: []
+referees: [attacks/round35-repair/referee-R09.md]
 tags: [congruence-class-exchange, pair-web, zero-residual, deep-4-cell, 2plus2-hierarchy, round31, wave3]
 statement_sha: 7accf3ffbf3e534b
 ---
@@ -47,3 +47,5 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 by Agent 33.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Minor. All clauses recomputed from `S2342`, `S2344`(1), `S2683`(3b). Repair: $\tilde{h}_{T,a}$ means the residual against $\widetilde{G}_H^{(2)}$ alone, not `S2941`'s high-hull object with 3-cell baseline. |
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: the proof needs the even-leader law only (R09), which is S2400(1).

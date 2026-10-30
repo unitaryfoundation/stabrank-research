@@ -11,6 +11,7 @@ related: [S0045, S2149, S3480, S3482, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/12-writeup-dicke-hull-codes-and-sunflowers.md, writeup/dicke_hull_codes_and_sunflowers.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S2821
 statement_sha: 26c8932c0cd6e6f2
 ---
 
@@ -52,6 +53,9 @@ Full self-contained proofs of all four parts are given in Section 3.1 (Definitio
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): mixes S2560's identical-column quotient with S2821's even-swap classes; $d_{\min}\ge4$ fails under its reading
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-10-12-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: no successor; true clauses are S2820, S2821, S2824; the 'Moreover' is dropped.

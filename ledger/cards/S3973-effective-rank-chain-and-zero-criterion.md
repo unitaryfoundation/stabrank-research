@@ -1,0 +1,40 @@
+---
+id: S3973
+aliases: [S3973]
+kind: lemma
+title: Effective phase rank chain of bounds and zero criterion
+status: proved
+priority: normal
+date: 2026-10-30
+round: attacks/round35-repair
+uses: [S3970, S3971]
+assumes: []
+concludes: []
+related: [S3160, S3163]
+proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-12]
+referees: []
+superseded_by:
+tags: [round35, dicke, effective-rank, syzygy]
+lean:
+statement_sha: 5ab9df41b64f9862
+---
+
+## Statement
+
+In the setting of [[S3970]], for every phantom-reduced set $T_{\mathrm{red}}=T\setminus\bigsqcup_{j=1}^rP_j$ on $F$,
+$$\rho_{\mathrm{eff}}(T,F)\le\min\big(\rho_T(F),\ \rho_{T_{\mathrm{red}}}(F),\ |T|-\dim_{\mathbb C}\mathcal W_{\mathrm{phan}}(T,F)\big)\le|T_{\mathrm{red}}|\le|T|-2r,$$
+and $\rho_{\mathrm{eff}}(T,F)=0\iff c_T\in\mathrm{Rel}(T,F)\iff g_T^H|_F\equiv0$.
+
+## Description
+
+The chain of [[S3160]](2), which was true; only the existence claim about $I_F(T)$ was false, and it is replaced by [[S3972]].
+
+$\rho_T(F)$: take $S=T$. $\rho_{T_{\mathrm{red}}}(F)$: take $S=T_{\mathrm{red}}$, by [[S3971]](3). Third term: $\mathcal W_{\mathrm{phan}}(T,F)\subseteq\mathrm{Rel}(T,F)$ and $\dim\mathrm{Rel}(T,F)=|T|-\rho_T(F)$. The zero criterion holds because the $\tau_l|_F$ have no zeros, so a rank-zero span means $S=\emptyset$.
+
+## Evidence
+
+Route 44 Theorem 1.2(2), second bullet, and its proof. Checked by referee R17.
+
+## History
+
+- 2026-10-30 created in round 35 by agent W2-J as successor of the rank chain in S3160(2).

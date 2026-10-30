@@ -7,7 +7,7 @@ status: stated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2761, S2821, S3160, S3164, S3200, S3201, S3202, S3203, S3380, S3381, S3382, S3383, S3384]
+uses: [S2761, S2821, S3381, S3382, S3383, S3700, S3701, S3702, S3970, S3971, S3972, S3981, S3987, S4012, S4015, S4017, S4020]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103]
@@ -58,3 +58,6 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 07, Agent 07): verdict Gap: Branch A needs $e_1\ge3$; "100% of deep 3-cells" includes $e_1=2$; uses S3384
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: stays stated, S3384 only names invisible types; missing Branch A at $e_1=2$ and charging Branch-A points in invisible flats.
+- 2026-10-30 attacks/round35-repair/W2-J-report.md: size of $T_{\mathrm{red}}$ is deletion, $2(\rho_{\mathrm{eff}}(T,E)-1)$ is S3972 with S3987 on $E$, and S3981 gives the immunity types listed as examples.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: S3200-S3203 map to S4012, S4015, S4017, S4020.

@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus1plus1, fourth-piece-star, shallow-congruence]
-uses: [S3083, S3089, S3320]
+uses: [S3660, S3661, S3925, S3928, S3664, S3667]
 related: [S3324, S3330]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
@@ -31,3 +31,5 @@ Let $l_1, l_2 \in H_{=e_1}$ with $e_1 \ge e_{\mathrm{sh}} + 4$ and let $l_3 \in 
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Overclaimed: 1a turns a necessary condition into "realized"; rest fine
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; clause 1 defines $\eta$ by a wrong mod-2 congruence, 1a overclaims; clause 3 is S3663.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3083 to S3925, S3089 to S3928, S3664, S3667.

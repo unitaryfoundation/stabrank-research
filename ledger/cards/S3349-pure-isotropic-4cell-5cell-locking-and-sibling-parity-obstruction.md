@@ -2,11 +2,11 @@
 id: S3349
 title: Pure Isotropic 4-Cell and 5-Cell Locking and Sibling Parity Obstruction
 kind: theorem
-status: stated
+status: refuted
 referees: []
 priority: normal
 tags: [gaussian-integers, symplectic-geometry, isotropic-subspaces, 4-overlap, 5-overlap, sibling-locking]
-uses: [S2680, S2683, S2860, S2941, S2942, S3060, S3061, S3340, S3341, S3342, S3347, S3348]
+uses: [S2680, S2683, S2860, S2941, S3347, S3680, S3681, S3840, S3750, S3926]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -37,6 +37,14 @@ Let $T_4 = \{l_1, l_2, l_3, l_4\} \in \binom{H_{\mathrm{deep}}}{4}$ have top pai
 
 When $\omega_{12}|_{V_{1234}} \equiv 0$, the restriction $\lambda_{12} := \beta_{12}|_{A_{1234} \cap \{\ell_{12}=\varepsilon\}}$ has zero bilinear polarization and is therefore an $\mathbb{F}_2$-affine linear functional, turning every quadratic lock of `S3340`–`S3341` into an affine subspace of codimension $1$ or $2$ in $A_{1234}$. Comparing the universal $m$-cell parity formulas of `S3342` for $T_4$ ($m=4$) and $T_5 = T_4 \cup \{l_5\}$ ($m=5$) shows that adding $l_5$ with $e_5 = e_1 - 1$ increments $m_1$ by $1$ (flipping $\ell_{12}$), whereas adding $l_5$ with $e_5 = e_1 - 2$ preserves $m_1$ and increments $m_2$ by $1$ (flipping $\beta_{12} \oplus \bigoplus_{e_j=e_1-1}\ell_{1j}$), making the active slices of $T_4$ and $T_5$ disjoint on $A_{12345}$.
 
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-05a-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05): verdict Overclaimed: needs $+3$ not $+2$; route Thm 4.2 is a different theorem
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: sealed $e_1\ge e_{\mathrm{sh}}+2$ fails, note E1 at $r=0$ (S3688) violates Type (2+2) clause 1; at $+3$ it is S3680, S3681 on isotropic flats.
+- 2026-10-30 attacks/round35-repair/succ-05b-report.md: neither Statement nor Proof Summary invokes S3348, so it is dropped from `uses`.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 re-pointed to S3750, S3061 to S3926, which hold the four-branch lock and the sibling law.

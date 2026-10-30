@@ -6,7 +6,7 @@ status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 priority: normal
 tags: [gaussian-integers, coefficient-locking, sibling-locking, 4-overlap, 5-overlap, valuation-stratification]
-uses: [S2680, S2683, S2860, S2862, S2941, S2955, S3060, S3061, S3345, S3346]
+uses: [S2240]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -41,3 +41,6 @@ By `S3345`, any point $x \in \Omega_{T(l_4)}^\circ \cap Q_{123}(\boldsymbol{\zet
 ## History
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 05, Agent 05); every step checked. Remark: elementary and correct; differs from route Thm 3.3 but self-contained
+- 2026-10-30 attacks/round35-repair/succ-05a-report.md: its one citation is S3345(1), which is S2240(1), with no depth floor used, so `uses` becomes [S2240].
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2955 in uses with no mention in the text, likely drop.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 entry dropped; proof is elementary and never invokes S3060 or S3061.

@@ -11,6 +11,7 @@ related: [S3321, S3322, S3324]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3660
 statement_sha: d899428cb0e976bb
 ---
 
@@ -38,6 +39,9 @@ Let $e_{\mathrm{sh}} \ge 0$ be an integer shift level and let $T = \{l_1, l_2, l
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): locks "$v_1\equiv-(1+i)u_1\pmod2$" unsatisfiable for units; $\zeta_{34}$ not unique; sign of $v_2$ exponent wrong (route Thm 1.1 is the intended, mostly correct version)
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-04-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: congruences carry a spurious $i$ and route (1.4), (1.10) a wrong conjugate; the count of branches survives in S3661.

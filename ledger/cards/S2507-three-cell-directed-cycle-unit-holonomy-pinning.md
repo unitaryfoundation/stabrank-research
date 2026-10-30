@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S2122, S2204, S2205, S2500, S2502, S2503, S2505]
+uses: [S0001, S0100, S2122, S2204, S2205, S2500, S2505, S3815]
 assumes: []
 concludes: []
 related: [S0925, S2206, S2506, S2508, S2509, S2510]
@@ -43,3 +43,4 @@ Theorem 3.3 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Generali
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-30 attacks/round35-repair/W2-B-report.md: step relations are hypotheses; S2503 to S3815, label only.

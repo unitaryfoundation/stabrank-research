@@ -2,7 +2,7 @@
 id: S3528
 slug: unconditional-logarithmic-01-depth-bound-phantom-collapsible-loopy-poset-hypergraphs
 kind: theorem
-status: stated
+status: refuted
 referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
@@ -26,6 +26,11 @@ By `S3520` and `S3525`, every top-shell cluster at $E_{\max} > 2$ initiates a di
 ## Source
 - `attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md`, Theorem 1.7(4).
 
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-14-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Gap: no descent below the top shell; doubling under a vague "lineage" hypothesis; rank attainment absent; title "unconditional"
+- 2026-10-30 attacks/round35-repair/succ-14-report.md: hypotheses hold as sealed on the $L=5$ chain (multiplicity 3, every shared ancestor reducible), $e^{\min}=12>2\log_222+2$; no successor; Evidence from note Section 7.

@@ -2,18 +2,19 @@
 id: S3540
 kind: theorem
 title: "Master Wave 3 deep 3-cell extinction, degree-4 odd phase collapse, and ambient subflat elimination"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2342, S2343, S2401, S2402, S2620, S2643, S2681, S2682, S2784, S2820, S2821, S2824, S2825, S2840, S2861, S2862, S2880, S2947, S2949, S2957, S2958, S2959, S2964, S2965, S2983, S2986, S3064, S3065, S3066, S3186, S3187, S3188, S3203, S3204, S3205, S3206, S3220, S3222]
+uses: [S2342, S2343, S2401, S2402, S2620, S2643, S2681, S2682, S2784, S2820, S2821, S2824, S2825, S2840, S2861, S2862, S2880, S2949, S2957, S2958, S2959, S2964, S2965, S3064, S3065, S3066, S3206, S3220, S3222, S3844, S3866, S4020, S4021, S4022, S4023, S4024]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004]
+related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2622, S3000, S3160]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, deep-3cells, degree-4-collapse, subflat-extinction, phantom-clusters, referee-synthesis]
+superseded_by: S3222
 statement_sha: bc69f8cb5ad613ea
 ---
 
@@ -37,3 +38,8 @@ Combine `S2947`, `S2958`, `S2983`, `S3065`, and `S3203`–`S3206` for (1); `S318
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): verdict Unverifiable: sealed Statements are not the file's Theorems 4.1-4.9; cited ranges are on unrelated topics (route numbers permuted)
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: no proof of the sealed text; clauses map to existing cards; shift to $e_{\mathrm{cut}}=4$, $e_3\ge5$, cost $\frac85M^2+3M$, leader-pair $\Lambda_k$-support and degree-4 claim have no card.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2947 re-pointed to S3844.
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: S2983 re-pointed to S3866, generic citation; S2986 dropped, not invoked; card already stated.
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: the review rates S3540 Unverifiable, with cited ranges on unrelated topics; these entries are dropped so they do not show tainted.
+- 2026-10-30 attacks/round35-repair/W2-L-report.md: S3203-S3205 map to S4020-S4024.

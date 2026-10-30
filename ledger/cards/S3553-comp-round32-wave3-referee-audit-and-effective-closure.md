@@ -2,7 +2,7 @@
 id: S3553
 kind: computation
 title: "Programmatic audit of Wave 3 referee closure and zero-weakened-card verification for Round 31"
-status: stated
+status: deprecated
 priority: normal
 created: 2026-10-26
 date: 2026-10-26
@@ -14,6 +14,7 @@ related: [S0023, S0045, S0622]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [computation, referee-audit, wave3-closure, dependency-graph]
+superseded_by: S3225
 statement_sha: 75ad98cfa916593f
 ---
 
@@ -32,3 +33,4 @@ Verified by direct execution of `ledger/build.py`'s dependency closure and `eff_
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): verdict Unverifiable: no script, no output; certifies its own refereed status; true only because the self-promotion was applied
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: certifies a discarded promotion set, including its own status; its uses S3540-S3548 are withdrawn; no re-point exists.

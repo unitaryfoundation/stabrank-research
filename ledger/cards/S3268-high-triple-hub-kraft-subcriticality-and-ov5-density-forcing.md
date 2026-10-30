@@ -8,8 +8,8 @@ priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, triple-hub, kraft-inequality, ov5-forcing]
-uses: [S2940, S3093, S3260, S3266, S3267]
-related: [S0622, S2107, S3103, S3105]
+uses: [S2940, S3260]
+related: [S0622, S2107, S3103, S3105, S3093, S3266, S3267]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: 5ae01e0eb4e55f21
 ---
@@ -33,3 +33,5 @@ For $i \ne j$, $S \cup \{l^{(i)}, l^{(j)}\}$ is a 5-element subset of $H_{\mathr
 ## History
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01); every step checked. Remark: elementary; $1/(r-1)$ factor right (route omits it)
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: set theory, review Correct, stays refereed; proof uses neither S3266 nor S3267, so `uses` becomes [S2940, S3260] and those plus S3093 move to `related`.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: S3093 entry dropped; proof is pairwise intersection plus Kraft, route cites S3093 only as a tool being lifted; other entries stay.

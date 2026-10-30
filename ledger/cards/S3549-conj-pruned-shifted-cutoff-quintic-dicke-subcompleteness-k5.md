@@ -2,18 +2,19 @@
 id: S3549
 kind: conjecture
 title: "Sub-completeness of the phantom-free shifted-cutoff deep 3-overlap shadow at k = 5"
-status: stated
+status: deprecated
 priority: parked
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S0001, S0004, S2342, S2346, S2643, S2880, S3188, S3206, S3540, S3541]
+uses: [S0001, S0004, S2342, S2346, S2643, S2880, S3206, S3540, S3541]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S3550]
+related: [S0023, S0045, S0351, S0622, S2149, S3550, S3221, S3743]
 proofs: []
 referees: []
 tags: [conjecture, dicke, quintic-dicke, deep-shadow, shifted-cutoff, s0045]
+superseded_by: S2149
 statement_sha: ddb1896150d5378f
 ---
 
@@ -30,3 +31,5 @@ This conjecture refines the $\mu_0 = 2$, $k = 5$ case of [[S2149]] by incorporat
 ## History
 
 - 2026-10-29 parked after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 15, Agent 15): verdict Gap: hypothesis cites computation cards; $H^{\mathrm{pruned}}_{\mathrm{deep}}$ undefined; capped at $M\le n^2$ so cannot reach S0045 Rewrite with defined objects before offering it as frontier.
+- 2026-10-30 attacks/round35-repair/succ-13-15-report.md: its uses hold deprecated S3540, S3541, so it becomes tainted; reduction S3221, capped form S3743; the review marks it for rewriting.
+- 2026-10-30 attacks/round35-repair/W2-K-report.md: S3188 is dropped so that it does not show tainted.

@@ -2,7 +2,7 @@
 id: S2361
 kind: lemma
 title: "Symplectic Phase-Free Code Merging for Orthogonal Stabilizer Subspaces"
-status: proved
+status: refuted
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,6 +13,7 @@ related: [S0314, S0543, S2360, S2363, S0045]
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md]
 referees: []
 tags: [stabilizer-codes, symplectic-geometry, pauli-group, code-merging, orthogonal-stabilizer-states]
+superseded_by: S3780
 statement_sha: 2e1bce508f789338
 ---
 
@@ -49,3 +50,12 @@ Let $\mathcal{C}_1, \mathcal{C}_2 \subseteq (\mathbb{C}^2)^{\otimes n}$ be two s
 ## Notes
 
 - Lemma 3.2 of Sinha--Lovitz (arXiv:2610.06819v1) requires $P_{\mathcal{C}_1} P_{\mathcal{C}_2} \ne 0$ to conclude that $-I \notin \langle H_1, H_2 \rangle$. In exact stabilizer decompositions of Dicke states (`S0543`, `S2244`), many stabilizer atoms have disjoint affine supports $A_{l_1} \cap A_{l_2} = \emptyset$ and hence $P_{\phi_{l_1}} P_{\phi_{l_2}} = 0$. Part (2) shows that orthogonal codes still merge cleanly on their phase-free intersection at the cost of a single factor of $2$ in code dimension.
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R01.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R01.md`): Wrong. Isotropic bound $2d_1d_2/2^n$ false: $n=2$, $\mathcal C_1=\mathcal C_2=\mathbb C\vert00\rangle$ gives $1\le1/2$. True bound $2d_1d_2$. Other clauses hold. |
+- 2026-10-30 attacks/round35-repair/W2-A-report.md: isotropic bound $2d_1d_2/2^n$ is an arithmetic slip, S3780 has $2d_1d_2$; Part 3 has no dependent and no successor; counterexample for Evidence is in attacks/round35-repair/referee-R01.md.

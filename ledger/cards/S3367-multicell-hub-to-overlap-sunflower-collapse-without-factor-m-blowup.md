@@ -3,7 +3,7 @@ id: S3367
 aliases: [S3367]
 kind: theorem
 title: "Multi-cell hub-to-overlap sunflower collapse on pair hubs A12 and triple hubs A123 without factor-M blowup"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
@@ -16,6 +16,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-41]
 referees: []
 tags: [dicke, multi-cell-sunflower, pair-hub, triple-hub, ov4, factor-M-free, erdos-rado, round32]
+superseded_by: S3707
 statement_sha: c11899b281d793a7
 ---
 
@@ -41,3 +42,4 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06): verdict Overclaimed: (1) forcing into $\mathrm{Ov}_{m_0+2}$ needs $T_0\subseteq H_{\mathrm{deep}}$
+- 2026-10-30 attacks/round35-repair/succ-07-report.md: clause (1) false outside $T_0\subseteq H_{\mathrm{deep}}$, a range fault; S3706 repairs it pointwise, S3707, S3708 prove (2), (3) directly with $3(m_0-1)$ for $\psi_*(m_0)$.

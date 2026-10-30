@@ -2,7 +2,7 @@
 id: S3464
 title: Master Unconditional Fixed-k Dicke Layer-Slicing Hierarchy and Break-Even Threshold k_crit(mu_0) = 2 mu_0 + 1
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [2-adic, dicke-states, layer-slicing, fixed-k, break-even-threshold, superquadratic-reduction, writeup]
@@ -11,6 +11,7 @@ related: [S0023, S0622, S2107, S3103]
 proofs: [attacks/round32-krypton/11-writeup-2adic-flat-web-and-single-flat-log-law.md, writeup/flat_web_slicing_and_log_law.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S2942
 statement_sha: c913bdd4ad2746a6
 ---
 
@@ -42,3 +43,4 @@ Synthesized with complete self-contained proofs in Section 6 (Lemma 6.1 and Theo
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): verdict Overclaimed: title "Unconditional"; $k=9$ bullet drops the $\mathrm{Ov}_5$ subcompleteness hypothesis of S3105(3) and literally settles S0023
+- 2026-10-30 attacks/round35-repair/succ-10-12-report.md: restates S2942(3), S3105, S3106; sources Overclaimed; re-pointing gives no proof; any fixed-$k$ hierarchy is to be written fresh from S2942(3) at $\mu_0\le6$.

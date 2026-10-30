@@ -6,7 +6,7 @@ status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 priority: high
 tags: [single-flat-log-law, mod-2-fibres, congruence-upgrade, gaussian-integers]
-uses: [S2462, S2900, S3402]
+uses: [S2462, S3402]
 related: [S1908, S2107, S0100]
 proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md]
 date: 2026-10-26
@@ -34,3 +34,4 @@ For (1), $t'(0) = t(0) \in R$ and $\tau_l(x) - 1 \in \varpi R$ for all $x \in A$
 ## History
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08); every step checked. Remark: every step checked; item (3) lives in Thm 5.2 not Lemma 4.1
+- 2026-10-30 attacks/round35-repair/W3-E-report.md: route 08 never cites S2900 in a proof; the congruences are elementary; edge dropped, status unchanged.

@@ -2,15 +2,16 @@
 id: S3262
 title: Ambient Subflat Zero-Crosstalk Elimination of High 4-Cells
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, zero-crosstalk, 4-cells, telescoping-web]
-uses: [S0052, S2940, S2941, S2942, S3000, S3260, S3261]
+uses: [S0052, S2940, S2941, S3000, S3260, S3261, S3840]
 related: [S0622, S2107, S3101, S3102, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3623
 statement_sha: be7bc037b9c0137b
 ---
 
@@ -32,3 +33,5 @@ By `S3260(1)` at $m=3$ and $m=4$, outside $U_{\le T_*^{(3)}} \cup \mathrm{Ov}_5(
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Gap: (2) telescoping verified; (1) zero closure cost rests on S3261; $e_{T,a}\le e_{\mathrm{sh}}+3$ uncarded
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: constant $D\mathbf 1_{A}$ is not exact off the layer and $c^{(2)}_{S,b}$ is not constant; S3623 is the phase form.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

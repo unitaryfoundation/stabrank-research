@@ -3,7 +3,7 @@ id: S3141
 aliases: [S3141]
 kind: theorem
 title: "Hull RREF information-set joint incidence law and sharpened free-cone-free layer bound for all k"
-status: proved
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -12,6 +12,7 @@ uses: [S0001, S0065, S1640, S2420, S2560, S2562, S2702, S2820, S2821, S3140]
 related: [S0045, S0351, S0622, S2149, S3142, S3144, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 tags: [dicke, layer-hull, rref-information-set, joint-incidence, column-multiplicity, degree-drop]
+superseded_by: S3963
 statement_sha: d881af864726313c
 ---
 
@@ -41,6 +42,10 @@ Combines the RREF information-set projection method of `S2702` with the hull $(k
 
 Proved in `attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md` (§2, Theorem 2.1) and verified across 1,241 hull flats (strictly beating `S2821(3)` on 1,241/1,241 instances) in `scripts/r31_43_distance4_hull_quotient_check.py`.
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R17.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in Round 31 Wave 3 by Agent 43.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Wrong. Last link of the (2) chain false: $k=4$, $r_1=1$, $d=2$, $s_{\max}=2$ gives $13/3>4$; $k=5$ too. Route proves only the outer bound. (1), (3) and both outer bounds hold. |
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: the link $b \le c$ is false at $k = 4, 5$; $a \le b$ and $a \le c$ are separate cards; successors S3961, S3962, S3963.

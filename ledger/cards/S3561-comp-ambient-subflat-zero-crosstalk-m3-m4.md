@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2940, S2941, S2942, S3000, S3560]
+uses: [S2940, S2941, S3000, S3560, S3840]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103]
@@ -37,3 +37,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 
 - 2026-10-26 created in round 32 by agent 16.
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 16, Agent 16): verdict Overclaimed: "192 deep webs" are random hyperplane arrangements with random parity functions; checks rearrange the defining masks Status unchanged.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.

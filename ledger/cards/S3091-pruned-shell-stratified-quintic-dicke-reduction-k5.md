@@ -2,15 +2,16 @@
 id: S3091
 title: "Pruned Shell-Stratified Quintic Dicke Reduction at k = 5"
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [dicke-state, stabilizer-rank, k5, quintic-dicke-reduction, shell-stratified-slicing, component-collapse]
-uses: [S0001, S0041, S0164, S2142, S2260, S2422, S2643, S2669, S2670, S2802, S3080, S3081, S3085, S3086, S3087, S3089, S3090]
+uses: [S0001, S0041, S0164, S2142, S2260, S2422, S2643, S2669, S2670, S3085, S3086, S3087, S3089, S3090, S3921, S3922, S3750, S3923]
 related: [S0023, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
 history:
   - {date: 2026-10-22, author: round31-argon-40, summary: "Specialize the master pruned shifted-cutoff 2-3 forest layer-slicing theorem to k = 5 at e_cut = 0, strictly sharpening S2670."}
+superseded_by: S3932
 statement_sha: 4b7821d0b99687cd
 ---
 
@@ -40,3 +41,13 @@ Apply Theorem `S3090` with $k = 5$ and $e_{\mathrm{cut}} = 0$. By Theorem `S3080
 ## Verification
 
 Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md` (Theorem S3091).
+
+## Evidence
+
+Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-R15.md`, under this card.
+
+## History
+
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Wrong. CE-A at $k=5$ refutes clause 2. Clause 1 (each piece spans at most $D_5(T_*(0))$) is nowhere in the route, whose Theorem 11.2 uses the threshold $a_2+12$. |
+- 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md: Wrong by CE-A at $k=5$; clause 1 unsourced; S3932 gives the conditional bound $\Omega_\delta(n^5)$, no settling claim carried.

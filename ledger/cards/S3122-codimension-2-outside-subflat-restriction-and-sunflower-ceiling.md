@@ -3,7 +3,7 @@ id: S3122
 aliases: [S3122]
 kind: theorem
 title: "Codimension-2 outside-subflat maximal-monomial restriction, sunflower Kraft inequality, and sunflower dimension ceiling"
-status: proved
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -16,6 +16,7 @@ related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-31]
 referees: []
 tags: [dicke, sunflower-subflat, maximal-monomial, kraft-inequality, sinha-lovitz, downward-induction, round31]
+superseded_by: S3954
 statement_sha: 4f168c517f0f9035
 ---
 
@@ -42,3 +43,5 @@ Proved in `attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md` Se
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 3 (branch `argon`) by Agent 42.
+- 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R16.md`): Overclaimed. (1), (2) correct. (3) needs $d_{\mathrm{sf}}(|T|+1)\ge T_*$, dropped from the card: false with vacuous hypothesis and $d_{\mathrm{sf}}=0$. With it (3) holds; skipped case $p-1<r_T+2$ repaired. |
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: (3) needs $d \ge T_*$, and the skipped small-$p$ case is repaired in the note; successors S3953, S3954.

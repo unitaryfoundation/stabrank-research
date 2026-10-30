@@ -2,12 +2,12 @@
 id: S3275
 title: Fixed k=9 Ambient 3-Cell and 4-Cell Cascade and Cubic Ov_5 Reduction
 kind: theorem
-status: proved
+status: stated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, k9, ambient-subflat, zero-dilution, 4-cells, cubic-rank, ov5-reduction]
-uses: [S0052, S0620, S2942, S2944, S2947, S3105, S3260, S3261, S3262, S3263, S3264, S3266, S3267]
+uses: [S0052, S0620, S2944, S3260, S3267, S3621, S3623, S3626]
 related: [S0023, S0045, S0622]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: aa6e6db6ef8bfaef
@@ -32,3 +32,6 @@ Combine `S3261`, `S3263`, `S3264`, `S3266`, and `S3267` at $k=9, e_{\mathrm{sh}}
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Minor: thresholds verified; (3) conditional on an uncarded prose hypothesis Status unchanged.
+- 2026-10-30 attacks/round35-repair/succ-01-report.md: proved to stated; depth $e_{\mathrm{sh}}+3$ and $H_{\ge3}$ mismatch in (1), subcomplete must be Hilbert; S3625 at $k=9$ is the sound inequality.
+- 2026-10-30 attacks/round35-repair/W2-D-report.md: S2942, S2947 entries dropped; S2942 is only a comparison baseline, S2947 is reached through S3267(1); card stays conditional on S3261-S3267.
+- 2026-10-30 attacks/round35-repair/W2-G-report.md: S3105 entry dropped; S3275 only compares thresholds.

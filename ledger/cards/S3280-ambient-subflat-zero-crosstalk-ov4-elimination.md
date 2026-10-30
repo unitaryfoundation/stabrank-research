@@ -1,7 +1,7 @@
 ---
 id: S3280
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: Ambient-Subflat Zero-Crosstalk 4-Cell Elimination Closing the Low-Hull / High-Flat Gap on Ov4 \ Ov5
 tags:
@@ -24,6 +24,7 @@ uses:
   - S3100
   - S3102
 proofs: [attacks/round32-krypton/02-hub-absorption-on-k7-pruned-ov4.md]
+superseded_by: S3640
 statement_sha: c210966ec76b5f26
 ---
 
@@ -55,3 +56,4 @@ Extends `S3000` from 3-cells to 4-cells (`S2941`). The parity relations $\lambda
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: (1) correct; (2) mod-2 parity does not fix the mod-4 phase; depth bound not in S2941; threshold below S2941(3) for $e_{\mathrm{sh}}\ge1$
+- 2026-10-30 attacks/round35-repair/succ-0203-report.md: (1) is S3260(1) plus S2940(1),(2), (2) is false as written, (3) is S3640.

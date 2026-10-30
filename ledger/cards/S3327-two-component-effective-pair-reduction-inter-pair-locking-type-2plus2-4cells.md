@@ -6,11 +6,12 @@ status: refuted
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus2, type-4, pair-reduction, parity-injectivity]
-uses: [S3002, S3003, S3081, S3083]
+uses: [S3002, S3003, S3750, S3923, S3925]
 related: [S3328, S3329, S3332]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3664
 statement_sha: d1484767b35079e6
 ---
 
@@ -39,6 +40,10 @@ Consequently, setting $e_{\mathrm{eff}}(b_1, b_2) := \max\bigl(e_{12}(b_1), e_{3
 
 - 2026-10-29 refuted by the coordinator referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): branch partition covers 4 of 16 atoms; "unique $\eta$ mod 2" ill-posed
 
+Refuted in round 35: the counterexample is in `attacks/round35-repair/succ-04-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `refuted` after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`): verdict Wrong. A corrected successor card should cite this one under `superseded_by` when written.
+- 2026-10-30 attacks/round35-repair/succ-04-report.md: branch index covers 4 of 16 atoms, and $\eta$ mod 2 is ill-posed, with a spurious $i$.
+- 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3081 to S3750, S3923, S3083 to S3925.

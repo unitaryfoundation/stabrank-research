@@ -9,7 +9,7 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S2240, S2241, S2402, S2622, S2840, S2842, S2844, S3123]
+uses: [S2240, S2241, S2402, S2840, S2842, S2844, S3956]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
@@ -41,3 +41,5 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06); every step checked. Remark: same-side functional argument; script exhausts $k=3$, $n=9$
+- 2026-10-30 attacks/round35-repair/W2-I-report.md: only core disjointness is cited, so S3123 goes to S3956.
+- 2026-10-30 attacks/round35-repair/W3-A-report.md: route 06 Theorem 5.1 never cites S2622; the proof is a same-side functional argument with S2840(3).
