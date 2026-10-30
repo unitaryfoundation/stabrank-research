@@ -31,3 +31,7 @@ Formulates the single remaining geometric obstruction at $k = 7$ after all 1-cel
 ## Evidence
 
 Stated in `attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md` (Section 5, Conjecture 5.1).
+
+## History
+
+- 2026-10-29 note (coordinator): the purely combinatorial jump-cell part of this conjecture cannot be closed by counting. [[S3569]] shows that $O(n^2\log n)$ coordinate subcubes of dimension about $3n/4$ form jump 4-cells (all triples of dimension about $n/4$, every core a single point) whose cores exhaust $\Lambda_7$, far below $n^{7/3}$. Any proof must charge the fourth piece arithmetically (valuation shells, the web condition, protrusion and Kraft rules of S2240, or leader-pair absorption S3106), or show such families cannot be deep-hub supports.

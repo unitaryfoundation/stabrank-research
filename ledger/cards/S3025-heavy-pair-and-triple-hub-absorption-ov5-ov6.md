@@ -3,7 +3,7 @@ id: S3025
 aliases: [S3025]
 kind: theorem
 title: Heavy pair hub (A12 to Ov5) and heavy triple hub (A123 to Ov6) absorption eliminating 3-cells and 4-cells
-status: proved
+status: refereed
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
-referees: []
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 tags: [dicke, pair-hub, triple-hub, ov3-to-ov5, ov3-to-ov6, leader-pair, round31]
 statement_sha: 895bae56dea189a4
 ---
@@ -40,3 +40,5 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 4.2 
 ## History
 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
+- 2026-10-29 the round-32 promotion to `refereed` by `attacks/round32-krypton/15-referee-wave3-and-round32-audit.md` was reverted and that file removed from `proofs`: the audit names this card at most in a range or a one-line summary (coordinator review `attacks/round32-krypton/17-referee-coordinator-review.md`, section 2). Status restored to `proved`.
+- 2026-10-29 refereed Correct by the independent check in the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 2): route 37 Theorem 4.1 matches the card; cell count and the part (3) dichotomy verified; substance rests on S3021, S3023, S2880.

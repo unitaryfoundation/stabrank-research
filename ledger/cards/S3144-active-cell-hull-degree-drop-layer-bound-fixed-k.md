@@ -40,3 +40,5 @@ Proved in `attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md` (§5
 ## History
 
 - 2026-10-22 created in Round 31 Wave 3 by Agent 43.
+- 2026-10-29 the round-32 promotion to `refereed` by `attacks/round32-krypton/15-referee-wave3-and-round32-audit.md` was reverted and that file removed from `proofs`: the audit names this card at most in a range or a one-line summary (coordinator review `attacks/round32-krypton/17-referee-coordinator-review.md`, section 2). Status restored to `proved`.
+- 2026-10-29 independent check in the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 2): Minor. Part (1) correct; part (2) cutoff formula omits 3(m-1) (same slip in S3143); the O(log nM) conclusion is unaffected. Status stays `proved`.

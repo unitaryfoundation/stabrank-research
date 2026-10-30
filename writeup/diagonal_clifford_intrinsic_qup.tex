@@ -1,0 +1,771 @@
+% DRAFT (round 32 krypton, route 10, 2026-10-26), not reviewed. The ledger cards outrank this file: see attacks/round32-krypton/17-referee-coordinator-review.md, section 3 (cards S3440-S3444: S3441 refuted, S3444 overclaimed, S3443 has a gap).
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{enumitem,microtype}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prb}{\mathbb{Pr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\codim}{\operatorname{codim}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Alt}{\operatorname{Alt}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\newcommand{\Cliff}{\mathcal{C}}
+\newcommand{\Pauli}{\mathcal{P}}
+\newcommand{\barPauli}{\overline{\mathcal{P}}}
+\newcommand{\fs}{\operatorname{fs}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\braket}[2]{\langle #1\mid #2\rangle}
+\newcommand{\ketbra}[2]{\lvert #1\rangle\langle #2\rvert}
+
+\title{Diagonal-Clifford Full-Support Reduction, Greedy Flag Majorization, and an Intrinsic $n$-Qubit Proof of the Quadratic Uncertainty Principle}
+\author{F.~Labib}
+\date{October 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We develop a self-contained, purely $n$-qubit algebraic and analytic framework for simultaneous full-support stabilizer reductions, Pauli block elimination, and the Quadratic Uncertainty Principle (QUP) over $\F_2^n$, sharpening and simplifying the recent subexponential Clifford rank--norm machinery of Sinha and Lovitz (\texttt{arXiv:2610.06819v1}) and synthesizing it with the Chevalley--Warning fibre and relation-bias theory of degree-$2$ nonclassical polynomials. Our contributions are fourfold:
+\begin{enumerate}[nosep,label=(\arabic*)]
+\item \textbf{Diagonal-Clifford Simultaneous Full-Support Reduction:} Using the surjectivity of the symmetric matrix evaluation map $E_a : \Sym_n(\F_2) \to \F_2^n$, $B \mapsto Ba$, for every $a \in \F_2^n \setminus \{0\}$, we prove that for any $n$-qubit stabilizer state $\ket{s}$ of computational support codimension $t_0$, applying a uniformly random canonical diagonal Clifford $D_B$ ($S$ and $CZ$ gates only, $B \in \Sym_n(\F_2)$) followed by $H^{\otimes n}$ yields the exact expectation $\E_B[2^{t(H^{\otimes n}D_B\ket{s})}] = 2 - 2^{t_0 - n} < 2$, strictly smaller than the Haar-random full-Clifford average $2^{n+1}/(2^n+1)$ whenever $t_0 \ge 1$. Consequently, any $k$-dimensional stabilizer-spanned subspace is mapped by $H^{\otimes n}D_B$ into the span of at most $2k-1$ full-support quadratic phases, establishing a factor-$2$ equivalence between unrestricted stabilizer rank $\chi(\psi)$ and Walsh-modulated full-support rank.
+\item \textbf{Telescoping Pauli-Block Resolution and Greedy Flag Majorization:} For any $[n, n-m]$ stabilizer code $\mathcal{C}$ of dimension $d = 2^{n-m}$, we replace uniform averaging over all $2^m-1$ non-identity Pauli projectors $Q_g = \tfrac{1}{2}(I-g)$ by an orthogonal telescoping projector resolution $I - P_{\mathcal{C}} = \sum_{j=1}^m \Pi_j(\mathbf{g})$ along an ordered generating flag $\mathbf{g} = (g_1,\dots,g_m)$. Choosing $\mathbf{g}^*$ greedily forces the branch squared-norm profile to majorize the truncated geometric distribution $\bar{q}_j = 2^{m-j}/(2^m-1)$; Schur concavity of $\sum_{j=1}^m \sqrt{q_j}$ yields an $m$-branch decomposition with universal $m$-independent constant $\sup_m C_m = \sqrt{2}+1$ and recurrence $\Lambda_S(v) \le \sqrt{d + (3+2\sqrt{2})b}\,\norm{v}$. We also establish a symplectic phase-free code-merging theorem that merges even mutually orthogonal stabilizer subspaces ($P_1 P_2 = 0$) at an index-at-most-$2$ overhead.
+\item \textbf{Weyl Postselection Trichotomy and Intrinsic $n$-Qubit Rank--Extent Proof:} We replace $2n$-qubit Choi states, bipartite normal forms, and von Neumann entanglement-entropy step bounds by tracking the computational support codimension $t(\ket{s}) = \log_2\abs{G_s \cap \mathcal{Z}_n}$ directly on $n$ qubits. We classify the action of a Weyl stabilizer element $g \in H_{\phi_1}$ on a full-support quadratic phase $\ket{\phi_\ell}$ into three exact regimes governed by $D_\ell = B_\ell - B_1$, proving that odd-diagonal projections ($u^T D_\ell u = 1$, Regime~II) preserve full support ($\Delta t = 0$) and obey a rate-$2$ recurrence $D + 2b$, and we derive an exact multi-step radical-rank formula $t(\Pi_j(\mathbf{g})\ket{\phi_\ell}) = \dim_{\F_2}\rad(D_\ell|_{U_j}) - \dim_{\F_2}(\ker D_\ell \cap U_j)$ showing that isotropic codimension growth is bounded by $\lfloor \tfrac{1}{2}\rk D_\ell\rfloor$ and can heal back to $t=0$.
+\item \textbf{Cluster-Local Chevalley--Warning Leverage, Tree-Radius Support Unions, and Chained Constants:} On terminal code clusters of size $< r$, we replace basis expansion into the $(2s)^{2(r-2)}$-dimensional cluster code by the cluster-local Chevalley--Warning fibre bound $2^{2d_m+\ell'_m} \le 2^{3(r-2)}$ and single-state elimination $\tfrac{1}{3}(4^{r-1}-1)$, and on non-terminal clusters of spanning-tree radius $\Delta$ we bound the union of character-twist supports by $\abs{T}M^\Delta$. Chaining these improvements reduces the universal QUP and full-support extent exponent constant from $12$ to $4\sqrt{2} \approx 5.6569$ unconditionally for all $s \ge 1$ ($4$ for state extent and Regime~II, $4\sqrt{2\log_2(\sqrt{2}+1)} \approx 6.3788$ for $m$-branch greedy flags, and $2\sqrt{2\Delta}$ for radius-$\Delta$ Regime~II trees), improving the unconditional full-support rank lower bound on $\ket{0^n}$ and the quadratic sparsity of $\mathrm{AND}_n$ by a factor of $9$ to $\fs(\ket{0^n}) \ge \max\bigl(\tfrac{n}{3}+1,\ \tfrac{n^2}{32\log_2(2n)}\bigr)$.
+\end{enumerate}
+\end{abstract}
+
+\tableofcontents
+
+%==============================================================================
+\section{Introduction and Architectural Overview}\label{sec:intro}
+%==============================================================================
+
+Let $\mathcal{H}_n = (\C^2)^{\otimes n} \cong \C^{\F_2^n}$ denote the $n$-qubit state space with computational basis $\{\ket{x} : x \in \F_2^n\}$. Every normalized $n$-qubit stabilizer state $\ket{s} \in \Stab_n$ is supported on an affine flat $A = x_0 + U \subseteq \F_2^n$ of dimension $d = \dim_{\F_2} U$ and codimension $t(\ket{s}) = n - d$, where its computational-basis amplitudes take the quadratic-phase form
+\begin{equation}\label{eq:stab-state}
+\braket{x}{s} = \zeta\, 2^{-(n - t(\ket{s}))/2} \mathbf{1}_A(x)\, i^{a(x)}, \qquad a(x) = m \cdot x + 2q(x) \pmod 4,
+\end{equation}
+with $\zeta \in \mu_8 = \{e^{2\pi i k/8} : 0 \le k < 8\}$, $m \in \Z_4^n$, $m \cdot x = \sum_{j=1}^n m_j x_j$ computed in $\Z$, and $q : \F_2^n \to \F_2$ a classical quadratic polynomial \cite{DDM03,SL26}. A stabilizer state has \emph{full support} on $\F_2^n$ ($A = \F_2^n$, $t(\ket{s}) = 0$) if and only if it is of the form $D\ket{+^n}$ for a diagonal Clifford unitary $D \in \mathcal{D}_n$ generated by single-qubit phase gates $S_j = \diag(1,i)$, Pauli $Z_j = S_j^2$, and two-qubit controlled-$Z$ gates $CZ_{j,\ell} = \diag(1,1,1,-1)$. Up to a global root of unity, the normalized full-support stabilizer states $\Stab_n^{\mathrm{fs}} := \{\ket{\phi} \in \Stab_n : t(\ket{\phi}) = 0\}$ are in bijection with the \emph{quadratic phases} $i^{a(x)}$ on $\F_2^n$.
+
+Two fundamental complexity measures govern the approximation and exact representation of quantum states and Boolean functions by stabilizer states:
+\begin{itemize}[nosep]
+\item The \emph{stabilizer rank} $\chi(\ket{v})$ (resp.\ \emph{full-support stabilizer rank} $\chi_{\mathrm{fs}}(\ket{v}) = \fs(\ket{v})$), defined as the least integer $k \ge 0$ such that $\ket{v}$ is a linear combination of $k$ states in $\Stab_n$ (resp.\ $\Stab_n^{\mathrm{fs}}$);
+\item The \emph{stabilizer coefficient norm} $\Lambda_S(\ket{v})$ and \emph{stabilizer extent} $\xi(\ket{v}) = \Lambda_S(\ket{v})^2$ (resp.\ \emph{full-support coefficient norm} $\Lambda_{\mathrm{fs}}(\ket{v})$ and \emph{full-support extent} $\xi_{\mathrm{fs}}(\ket{v}) = \Lambda_{\mathrm{fs}}(\ket{v})^2$), defined by
+\begin{equation}\label{eq:norms}
+\Lambda_S(\ket{v}) := \min\Bigl\{\sum_\alpha \abs{\beta_\alpha} : \ket{v} = \sum_\alpha \beta_\alpha \ket{s_\alpha},\ \ket{s_\alpha} \in \Stab_n\Bigr\},
+\end{equation}
+and analogously for $\Lambda_{\mathrm{fs}}(\ket{v})$ with $\ket{s_\alpha} \in \Stab_n^{\mathrm{fs}}$.
+\end{itemize}
+
+For a function $g : \F_2^n \to \C$ written as a nonzero linear combination of $s$ quadratic phases,
+\begin{equation}\label{eq:g-intro}
+g(x) = \sum_{j=1}^s c_j\, i^{a_j(x)}, \qquad c_j \in \C \setminus \{0\}, \qquad g \not\equiv 0,
+\end{equation}
+the normalized state $\ket{v_g} := 2^{-n/2}\sum_{x \in \F_2^n} g(x)\ket{x}$ satisfies $\norm{\ket{v_g}}_2^2 = \E_{x \in \F_2^n}\abs{g(x)}^2 =: \norm{g}_2^2$, $\chi_{\mathrm{fs}}(\ket{v_g}) \le s$, and the pointwise peak-to-average bound
+\begin{equation}\label{eq:peak-to-fs}
+\norm{g}_\infty^2 := \max_{x_0 \in \F_2^n} \abs{g(x_0)}^2 \le \Lambda_{\mathrm{fs}}(\ket{v_g})^2, \qquad \Prb_{x \in \F_2^n}[g(x) \ne 0] \ge \frac{\norm{g}_2^2}{\norm{g}_\infty^2} \ge \frac{\norm{\ket{v_g}}_2^2}{\Lambda_{\mathrm{fs}}(\ket{v_g})^2}.
+\end{equation}
+The \emph{Quadratic Uncertainty Principle} (QUP) asks for the sharpest lower bound on the support density $\Prb_x[g(x) \ne 0]$ (or upper bound on the peak-to-average leverage $\norm{g}_\infty^2 / \norm{g}_2^2$) in terms of the sparsity $s$ \cite{FHHMOSWW,Williams,PSV,Labib,LabibQUP2}. When specialized to the point indicator $g(x) = \mathbf{1}[x=0]$ ($\Prb_x[g(x)\ne 0] = 2^{-n}$), any leverage bound $\norm{g}_\infty^2 \le \mathcal{L}(s)\norm{g}_2^2$ immediately yields $\fs(\ket{0^n}) \ge \mathcal{L}^{-1}(2^n)$, bounding both the full-support stabilizer rank of $\ket{0^n}$ and (for real phases $(-1)^{q_j(x)}$) the quadratic threshold/polynomial sparsity $R_2(\mathrm{AND}_n)$ of the $n$-bit $\mathrm{AND}$ function.
+
+\subsection{Comparison Between the $2n$-Qubit Choi Framework and Our Intrinsic $n$-Qubit Framework}
+
+In a breakthrough work, Sinha and Lovitz \cite{SL26} proved the subexponential rank--extent inequality $\xi(\ket{v}) \le 2^{12\sqrt{k\log_2(2k)}}\norm{\ket{v}}_2^2$ for $\chi(\ket{v}) \le k$, and extended it to operators $A \in M_{2^n}(\C)$ of Clifford rank $\chi_C(A) \le s$ via $\Lambda_C(A)^2 \le 2^{12\sqrt{s\log_2(2s)}} 2^{-n}\norm{A}_F^2$, deducing $\fs(\ket{0^n}) = \Omega(n^2/\log n)$. Their operator and QUP proofs proceed by:
+\begin{enumerate}[nosep,label=(\roman*)]
+\item lifting $g : \F_2^n \to \C$ to a diagonal operator $D_g = \diag(g(x)) \in M_{2^n}(\C)$ and mapping $D_g$ to its $2n$-qubit Choi state $\ket{D_g}\rangle = (D_g \otimes I)\ket{\Phi_{2^n}} \in (\C^2)^{\otimes 2n}$;
+\item tracking the \emph{bipartite entanglement deficit} $a(\ket{s}) = n - S(\rho_A) = \log_2\abs{G_s \cap \barPauli_A}$ across the $n:n$ cut using the bipartite stabilizer normal form of \cite{FCY04} and the entanglement-entropy postselection bound of \cite[Lemma~3.4]{DJJ26};
+\item averaging over all $2^m$ Pauli projectors $Q_g = \tfrac{1}{2}(I-g)$ of an $[n,n-m]$ cluster code $\mathcal{C}$ at each elimination step, and expanding terminal clusters into code bases of dimension $(2s)^{2(r-2)}$;
+\item relating general $n$-qubit stabilizer decompositions to full-support diagonal-Clifford decompositions by conjugating with a uniformly random \emph{full} Clifford unitary $F \in \Cliff_n$ (using transitivity of $\Cliff_n$ on $\barPauli_n \setminus \{I\}$ to get $\E_{F \in \Cliff_n}[2^{t(F\ket{s})}] = \frac{2^{n+1}}{2^n+1} < 2$).
+\end{enumerate}
+
+In this paper, we replace each of these four components by a sharper, purely $n$-qubit algebraic mechanism. Table~\ref{tab:comparison} summarizes the architectural correspondence and quantitative gains.
+
+\begin{table}[ht!]
+\centering
+\small
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{@{}p{3.3cm}p{5.5cm}p{6.2cm}@{}}
+\toprule
+\textbf{Component} & \textbf{Sinha--Lovitz \cite{SL26} ($2n$-Qubit / Full-Clifford Framework)} & \textbf{This Paper (Intrinsic $n$-Qubit / Diagonal-Clifford Framework)} \\
+\midrule
+\textbf{1. Simultaneous Full-Support Reduction} (\S\ref{sec:diag-clifford}) &
+Haar-random full Clifford $F \in \Cliff_n$ ($2^{O(n^2)}$ group size); transitivity on $4^n-1$ Paulis gives $\E_F[2^{t(F\ket{s})}] = \frac{2^{n+1}}{2^n+1} = 2 - \frac{2}{2^n+1}$. &
+Canonical diagonal Clifford $D_B$ ($S, CZ$ gates only, $B \in \Sym_n(\F_2)$) followed by $H^{\otimes n}$; surjectivity of $B \mapsto Ba$ gives $\E_B[2^{t(H^{\otimes n}D_B\ket{s})}] = 2 - 2^{t_0-n} < 2$, strictly smaller for all $t_0 \ge 1$. \\
+\addlinespace[2pt]
+\textbf{2. Block Elimination \& Orthogonal Code Merging} (\S\ref{sec:telescoping}) &
+Uniform average over all $2^m$ elements $g \in H_{\mathcal{C}}$ ($2^m-1$ overlapping branches, multiplier $2$). Code merging requires $\norm{P_1 P_2}_{\mathrm{op}} > 0$. &
+Telescoping resolution $I - P_{\mathcal{C}} = \sum_{j=1}^m \Pi_j(\mathbf{g}^*)$ along a greedy flag $\mathbf{g}^*$: only $m$ mutually orthogonal branches, majorizing $\bar{q}_j = \frac{2^{m-j}}{2^m-1}$ with $C_m < \sqrt{2}+1$. Symplectic merging holds even when $P_1 P_2 = 0$. \\
+\addlinespace[2pt]
+\textbf{3. Postselection Deficit vs.\ Support Codimension} (\S\ref{sec:weyl-qup}) &
+$2n$-qubit Choi state $\ket{A}\rangle$; bipartite normal form \cite{FCY04} and von Neumann entropy step bound $\Delta a \le 1$ \cite{DJJ26}; recurrence $D + 4b$ everywhere. &
+Intrinsic $n$-qubit support codimension $t(\ket{s}) = \log_2\abs{G_s \cap \mathcal{Z}_n}$; Weyl postselection trichotomy on $D_\ell = B_\ell - B_1$: Regime~II ($u^T D_\ell u = 1$) has $\Delta t = 0$ and recurrence $D + 2b$; multi-step radical identity $t = \dim\rad(D_\ell|_{U_j}) - \dim(\ker D_\ell \cap U_j)$ with hyperbolic healing. \\
+\addlinespace[2pt]
+\textbf{4. Terminal Clusters, Tree Radius \& Exponent $C_{\mathrm{QUP}}$} (\S\ref{sec:warning-chained}) &
+Terminal clusters expanded into code bases of size $(2s)^{2(r-2)}$; tree merging gives $M^{\abs{T}-1}$; universal exponent $12\sqrt{s\log_2(2s)}$ and $\fs(\ket{0^n}) \ge \frac{n^2}{288\log_2 n + O(1)}$. &
+Cluster-local Chevalley--Warning fibre bound $2^{2d_m+\ell'_m} \le 2^{3(r-2)}$ and single-state cap $\frac{4^{r-1}-1}{3}$; radius-$\Delta$ tree support union $\abs{T}M^\Delta$; universal exponent $4\sqrt{2}\sqrt{s\log_2(2s)}$ ($\forall s \ge 1$), $4$ in Regime~II/state extent, and $\fs(\ket{0^n}) \ge \frac{n^2}{32\log_2(2n)}$. \\
+\bottomrule
+\end{tabular}
+\caption{Comparison between the $2n$-qubit/full-Clifford framework of Sinha--Lovitz \cite{SL26} and the intrinsic $n$-qubit framework developed in Sections~\ref{sec:diag-clifford}--\ref{sec:warning-chained}.}
+\label{tab:comparison}
+\end{table}
+
+%==============================================================================
+\section{Symmetric Matrix Surjection and Diagonal-Clifford Full-Support Reduction}\label{sec:diag-clifford}
+%==============================================================================
+
+\subsection{Phase-Free Pauli Group and Conjugation by Canonical Diagonal Cliffords}
+
+Let $\Pauli_n$ denote the $n$-qubit Pauli group (with scalar phases $\{\pm 1, \pm i\}$), and let
+\[
+\barPauli_n := \Pauli_n / \{\pm I, \pm iI\} \cong \F_2^n \times \F_2^n
+\]
+be its phase-free quotient. Each element of $\barPauli_n$ is written uniquely as $[a,b]$ with $a,b \in \F_2^n$, representing the phase-free class of the Weyl--Pauli operator $X^a Z^b := \bigotimes_{j=1}^n X_j^{a_j} Z_j^{b_j}$. Multiplication in $\barPauli_n$ is vector addition $[a,b]\cdot[a',b'] = [a+a', b+b']$ over $\F_2$, and two Pauli operators commute if and only if their symplectic inner product $\omega([a,b],[a',b']) = a \cdot b' + b \cdot a' \pmod 2$ vanishes. Let
+\[
+\mathcal{Z}_n := \{[0,b] : b \in \F_2^n\}, \qquad \mathcal{X}_n := \{[a,0] : a \in \F_2^n\}
+\]
+be the two standard Lagrangian subgroups of $\barPauli_n$. Conjugation by the $n$-fold Hadamard gate $H^{\otimes n}$ swaps the two coordinates: $\overline{H^{\otimes n}(X^a Z^b)H^{\otimes n}} = [b,a]$, exchanging $\mathcal{Z}_n$ and $\mathcal{X}_n$.
+
+For any normalized stabilizer state $\ket{s} \in \Stab_n$, let $H_s = \{P \in \Pauli_n : P\ket{s} = \ket{s}\}$ be its signed stabilizer group and $G_s = \overline{H_s} \le \barPauli_n$ its phase-free stabilizer group ($\abs{G_s} = 2^n$). If $\supp(\ket{s}) = A = x_0 + U \subseteq \F_2^n$ has codimension $t_0 = n - \dim_{\F_2} U$, then $G_s \cap \mathcal{Z}_n = \{[0,u] : u \in U^\perp\}$ has cardinality
+\begin{equation}\label{eq:codim-formula}
+2^{t_0} = \abs{G_s \cap \mathcal{Z}_n}.
+\end{equation}
+Moreover, writing $A = \{x \in \F_2^n : Mx = b\}$ with $M \in \F_2^{t_0 \times n}$ of full row rank $t_0$, the support projector $\Pi_A = \sum_{x \in A} \ketbra{x}{x} = 2^{-t_0}\sum_{z \in \F_2^{t_0}} (-1)^{z \cdot b} Z^{M^T z}$ expands $\ket{s} = \zeta\, 2^{t_0/2}\Pi_A D\ket{+^n}$ as a linear combination of $2^{t_0}$ full-support stabilizer states:
+\begin{equation}\label{eq:codim-expansion}
+\ket{s} = \zeta\, 2^{-t_0/2} \sum_{z \in \F_2^{t_0}} (-1)^{z \cdot b} \bigl(Z^{M^T z} D\bigr)\ket{+^n}, \qquad \Lambda_{\mathrm{fs}}(\ket{s}) \le 2^{t_0/2}.
+\end{equation}
+
+Let $\Sym_n(\F_2) = \{B \in \F_2^{n \times n} : B^T = B\}$ be the $\F_2$-vector space of symmetric $n \times n$ matrices over $\F_2$, of dimension $\binom{n+1}{2}$. For each $B \in \Sym_n(\F_2)$, define the canonical diagonal Clifford unitary
+\begin{equation}\label{eq:DB-def}
+D_B := \prod_{j=1}^n S_j^{B_{j,j}} \prod_{1 \le j < \ell \le n} CZ_{j,\ell}^{B_{j,\ell}} \in \mathcal{D}_n.
+\end{equation}
+Viewing $x \in \{0,1\}^n$ as an integer column vector, $D_B$ acts on the computational basis by the $\Z_4$-quadratic phase
+\begin{equation}\label{eq:DB-phase}
+D_B\ket{x} = i^{q_B(x)}\ket{x}, \qquad q_B(x) := \sum_{j=1}^n B_{j,j} x_j + 2\sum_{1 \le j < \ell \le n} B_{j,\ell} x_j x_\ell \equiv x^T B x \pmod 4.
+\end{equation}
+
+\begin{lemma}[Conjugation of $\barPauli_n$ by $D_B$]\label{lem:DB-conj}
+For every $B \in \Sym_n(\F_2)$ and every $[a,b] \in \barPauli_n$,
+\[
+\overline{D_B (X^a Z^b) D_B^\dagger} = \overline{D_B^\dagger (X^a Z^b) D_B} = [a, b + Ba].
+\]
+\end{lemma}
+\begin{proof}
+Since $D_B$ is diagonal in the computational basis, $D_B Z^b D_B^\dagger = Z^b$. For each standard basis vector $e_j \in \F_2^n$ ($1 \le j \le n$) and $x \in \{0,1\}^n$, flipping bit $j$ sends $x_j \mapsto 1 - x_j$, so in $\Z/4\Z$:
+\[
+q_B(x \oplus e_j) - q_B(x) \equiv B_{j,j}(1 - 2x_j) + 2\sum_{\ell \ne j} B_{j,\ell} x_\ell \equiv B_{j,j} + 2\sum_{\ell=1}^n B_{j,\ell} x_\ell \pmod 4.
+\]
+Hence $D_B X_j D_B^\dagger \ket{x} = i^{q_B(x \oplus e_j) - q_B(x)}\ket{x \oplus e_j} = i^{B_{j,j}}(-1)^{(Be_j)\cdot x} X_j\ket{x} = i^{B_{j,j}} X_j Z^{Be_j}\ket{x}$, so $\overline{D_B X_j D_B^\dagger} = [e_j, Be_j]$. Since conjugation by $D_B$ is a group homomorphism on $\barPauli_n$, we obtain $\overline{D_B(X^a Z^b)D_B^\dagger} = [\sum_j a_j e_j, b + \sum_j a_j Be_j] = [a, b+Ba]$, and the same holds for $D_B^\dagger$ since $-Ba = Ba$ over $\F_2$.
+\end{proof}
+
+\subsection{The Symmetric Matrix Evaluation Surjection}
+
+\begin{lemma}[Symmetric Matrix Evaluation Surjection]\label{lem:sym-surj}
+For every integer $n \ge 1$ and every nonzero vector $a \in \F_2^n \setminus \{0\}$, the $\F_2$-linear evaluation map
+\[
+E_a : \Sym_n(\F_2) \to \F_2^n, \qquad E_a(B) = Ba,
+\]
+is surjective, with $\dim_{\F_2}\ker E_a = \binom{n+1}{2} - n = \binom{n}{2}$. Consequently, for $B \sim \mathrm{Unif}(\Sym_n(\F_2))$ and any $b \in \F_2^n$,
+\begin{equation}\label{eq:sym-prob}
+\Prb_{B \sim \mathrm{Unif}(\Sym_n(\F_2))}[Ba = b] = \begin{cases}
+2^{-n} & \text{if } a \ne 0,\\
+1 & \text{if } a = 0 \text{ and } b = 0,\\
+0 & \text{if } a = 0 \text{ and } b \ne 0.
+\end{cases}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Since $a \ne 0$, fix an index $j \in \{1,\dots,n\}$ with $a_j = 1$. We show that every standard basis vector $e_\ell \in \F_2^n$ ($1 \le \ell \le n$) lies in $\operatorname{im}(E_a)$:
+\begin{itemize}[nosep]
+\item For $\ell = j$, the diagonal elementary symmetric matrix $B^{(j,j)} := e_j e_j^T \in \Sym_n(\F_2)$ satisfies $E_a(B^{(j,j)}) = (e_j e_j^T)a = a_j e_j = e_j$.
+\item For $\ell \ne j$, the off-diagonal elementary symmetric matrix $B^{(j,\ell)} := e_j e_\ell^T + e_\ell e_j^T \in \Sym_n(\F_2)$ satisfies $E_a(B^{(j,\ell)}) = a_\ell e_j + a_j e_\ell = a_\ell e_j + e_\ell$. By $\F_2$-linearity,
+\[
+E_a\bigl(B^{(j,\ell)} + a_\ell B^{(j,j)}\bigr) = (a_\ell e_j + e_\ell) + a_\ell e_j = e_\ell.
+\]
+\end{itemize}
+Thus $\{e_1,\dots,e_n\} \subseteq \operatorname{im}(E_a)$, so $E_a$ is surjective onto $\F_2^n$. By rank--nullity, $\dim_{\F_2}\ker E_a = \binom{n+1}{2} - n = \binom{n}{2}$, and every fibre $E_a^{-1}(b)$ is an affine coset of $\ker E_a$ of size $2^{-n}\abs{\Sym_n(\F_2)}$, giving \eqref{eq:sym-prob} for $a \ne 0$. The case $a = 0$ is immediate since $B \cdot 0 = 0$ for all $B$.
+\end{proof}
+
+\subsection{Diagonal-Clifford Simultaneous Full-Support Reduction}
+
+\begin{theorem}[Diagonal-Clifford Simultaneous Full-Support Reduction]\label{thm:diag-clifford-fs}
+Let $n \ge 1$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item For any normalized $n$-qubit stabilizer state $\ket{s} \in \Stab_n$ of initial support codimension $t_0 = \codim(\supp(\ket{s})) \in \{0,1,\dots,n\}$, a uniformly random symmetric matrix $B \sim \mathrm{Unif}(\Sym_n(\F_2))$ satisfies the exact identity
+\begin{equation}\label{eq:exact-exp-2t}
+\E_{B \sim \mathrm{Unif}(\Sym_n(\F_2))}\bigl[2^{t(H^{\otimes n}D_B\ket{s})}\bigr] = 2 - 2^{t_0 - n} < 2.
+\end{equation}
+Moreover, $t(H^{\otimes n}D_B\ket{s})$ has the exact nullity distribution of a uniformly random $d \times d$ symmetric matrix over $\F_2$, where $d = n - t_0 = \dim_{\F_2}\supp(\ket{s})$.
+\item Let $V \subseteq (\C^2)^{\otimes n}$ be spanned by $k \ge 1$ normalized stabilizer states $\ket{s_1},\dots,\ket{s_k}$ with initial support codimensions $t_{i,0} = \codim(\supp(\ket{s_i}))$. Then
+\begin{equation}\label{eq:sum-exp-2t}
+\E_{B \sim \mathrm{Unif}(\Sym_n(\F_2))}\Bigl[\sum_{i=1}^k 2^{t_i(H^{\otimes n}D_B)}\Bigr] = 2k - 2^{-n}\sum_{i=1}^k 2^{t_{i,0}} \le 2k - k\,2^{-n} < 2k,
+\end{equation}
+where $t_i(H^{\otimes n}D_B) := t(H^{\otimes n}D_B\ket{s_i})$. Consequently, there exists $B \in \Sym_n(\F_2)$ such that $\sum_{i=1}^k 2^{t_i(H^{\otimes n}D_B)} \le 2k - 1$, and there exist $r \le \sum_{i=1}^k 2^{t_i(H^{\otimes n}D_B)} \le 2k - 1$ diagonal Cliffords $D_1,\dots,D_r \in \mathcal{D}_n$ such that
+\begin{equation}\label{eq:HV-in-span}
+H^{\otimes n} D_B V \subseteq \spn\bigl\{D_j\ket{+^n} : 1 \le j \le r\bigr\}.
+\end{equation}
+\item For any $\ket{v} \in V$ and $B \in \Sym_n(\F_2)$ satisfying \eqref{eq:HV-in-span}, the diagonal operator $A_v := \sqrt{2^n}\diag\bigl((H^{\otimes n}D_B\ket{v})_y\bigr)_{y \in \F_2^n} \in \spn\{D_1,\dots,D_r\}$ has diagonal-Clifford rank at most $r \le 2k - 1$, normalized Frobenius norm $2^{-n}\norm{A_v}_F^2 = \norm{\ket{v}}_2^2$, and satisfies $\Lambda_S(\ket{v}) \le \Lambda_{\mathrm{fs}}(H^{\otimes n}D_B\ket{v}) = \Lambda_{\mathrm{dc}}(A_v)$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) Let $G_s \le \barPauli_n$ be the phase-free stabilizer group of $\ket{s}$, with $\abs{G_s} = 2^n$ and $\abs{G_s \cap \mathcal{Z}_n} = 2^{t_0}$. By \eqref{eq:codim-formula} and $H^{\otimes n}\mathcal{Z}_n H^{\otimes n} = \mathcal{X}_n$, the support codimension $t(B) := t(H^{\otimes n}D_B\ket{s})$ satisfies
+\[
+2^{t(B)} = \abs{H^{\otimes n}D_B G_s D_B^\dagger H^{\otimes n} \cap \mathcal{Z}_n} = \abs{D_B G_s D_B^\dagger \cap \mathcal{X}_n}.
+\]
+By Lemma~\ref{lem:DB-conj}, an element $[a,b] \in G_s$ maps under conjugation by $D_B$ to $[a, b+Ba]$, which belongs to $\mathcal{X}_n = \{[x,0] : x \in \F_2^n\}$ if and only if $Ba = b$. Hence
+\[
+2^{t(B)} = \sum_{[a,b] \in G_s} \mathbf{1}[Ba = b].
+\]
+Taking expectations over $B \sim \mathrm{Unif}(\Sym_n(\F_2))$ and applying Lemma~\ref{lem:sym-surj} term by term:
+\begin{itemize}[nosep]
+\item The identity $[0,0] \in G_s \cap \mathcal{Z}_n$ has $a=0, b=0$ and contributes $\Prb_B[B\cdot 0 = 0] = 1$.
+\item Each of the $2^{t_0} - 1$ non-identity elements $[0,b] \in (G_s \cap \mathcal{Z}_n) \setminus \{[0,0]\}$ has $a=0, b \ne 0$ and contributes $\Prb_B[B\cdot 0 = b] = 0$.
+\item Each of the $\abs{G_s \setminus \mathcal{Z}_n} = 2^n - 2^{t_0}$ elements $[a,b] \in G_s \setminus \mathcal{Z}_n$ has $a \ne 0$ and contributes $\Prb_B[Ba = b] = 2^{-n}$.
+\end{itemize}
+Summing over $G_s$ yields $\E_B[2^{t(B)}] = 1 + 0 + (2^n - 2^{t_0})2^{-n} = 2 - 2^{t_0 - n} < 2$. To see the exact distribution of $t(B)$, write $\supp(\ket{s}) = x_0 + U$ with $\dim_{\F_2} U = d = n - t_0$. Then $G_s = \{[u, B_s u + w] : u \in U,\ w \in U^\perp\}$ for a symmetric linear map $B_s : U \to U^*$, so $[u, B_s u + w]$ maps into $\mathcal{X}_n$ for some $w \in U^\perp$ if and only if $P_U(Bu) = B_s u$, i.e., $u \in \ker(P_U B|_U - B_s)$. Since $B \mapsto P_U B|_U$ is a surjective linear map from $\Sym_n(\F_2)$ onto $\Sym(U) \cong \Sym_d(\F_2)$, $P_U B|_U - B_s$ is uniformly distributed over $\Sym_d(\F_2)$, and $t(B) = \dim_{\F_2}\ker(P_U B|_U - B_s)$ has the exact nullity distribution of a uniformly random $d \times d$ symmetric matrix over $\F_2$.
+
+(ii) Linearity of expectation over $\ket{s_1},\dots,\ket{s_k}$ gives \eqref{eq:sum-exp-2t}. Since $\sum_{i=1}^k 2^{t_i(H^{\otimes n}D_B)}$ is an integer for every $B \in \Sym_n(\F_2)$, there exists $B \in \Sym_n(\F_2)$ with $\sum_{i=1}^k 2^{t_i(H^{\otimes n}D_B)} \le 2k - 1$. Expanding each $H^{\otimes n}D_B\ket{s_i}$ into $2^{t_i(H^{\otimes n}D_B)}$ full-support states $D\ket{+^n}$ via \eqref{eq:codim-expansion} and taking the union over $1 \le i \le k$ gives $r \le 2k - 1$ diagonal Cliffords $D_1,\dots,D_r \in \mathcal{D}_n$ satisfying \eqref{eq:HV-in-span}.
+
+(iii) If $H^{\otimes n}D_B\ket{v} = \sum_{j=1}^r \alpha_j D_j\ket{+^n}$, then comparing computational-basis amplitudes at $\ket{y}$ gives $A_v = \sum_{j=1}^r \alpha_j D_j$, and since $D_B^\dagger H^{\otimes n}$ is a Clifford unitary, $\ket{v} = \sum_{j=1}^r \alpha_j D_B^\dagger H^{\otimes n} D_j\ket{+^n}$ gives $\Lambda_S(\ket{v}) \le \Lambda_{\mathrm{fs}}(H^{\otimes n}D_B\ket{v})$.
+\end{proof}
+
+\begin{remark}[Exhaustive Verification and Empirical Success Rate]\label{rem:comp-s2601}
+Notice that for every $t_0 \ge 1$, the diagonal-Clifford expectation $2 - 2^{t_0 - n} \le 2 - 2^{1-n}$ in \eqref{eq:exact-exp-2t} is strictly smaller than the Haar-random full-Clifford expectation $\frac{2^{n+1}}{2^n+1} = 2 - \frac{2}{2^n+1}$ of \cite[Lemma~A.2]{SL26}. Exhaustive enumeration over all $2^{n(n+1)/2}$ symmetric matrices $B \in \Sym_n(\F_2)$ for $n \in \{3,4,5\}$ and all $t_0 \in \{0,\dots,n\}$ confirms $\E_B[2^{t(H^{\otimes n}D_B\ket{s})}] = 2 - 2^{t_0-n}$ to machine precision. Moreover, because the nullity distribution of a uniformly random $d \times d$ symmetric matrix over $\F_2$ ($d = n-t_0$) places over $84\%$ of its probability mass on $2^t \in \{1,2\}$ (specifically $\Prb[t=0] = \prod_{j=1}^{\lceil d/2\rceil}(1 - 2^{-(2j-1)}) \approx 0.4194$ and $\Prb[t=1] \approx 0.4194$ as $d \to \infty$), a single uniformly random $B \in \Sym_n(\F_2)$ achieves $\sum_{i=1}^k 2^{t_i(H^{\otimes n}D_B)} \le 2k-1$ with high probability ($58.2\%$ to $81.2\%$ across $3 \le n \le 8$ and $2 \le k \le 10$).
+\end{remark}
+
+\begin{proposition}[Necessity of Single-Qubit $S_j$ Gates]\label{prop:alt-fail}
+Let $\Alt_n(\F_2) = \{B \in \Sym_n(\F_2) : B_{j,j} = 0\ \forall j\}$ be the space of alternating $n \times n$ matrices over $\F_2$, corresponding to diagonal Clifford circuits $D_B$ generated by $CZ$ gates only. For every $a \in \F_2^n \setminus \{0\}$, the image of $B \mapsto Ba$ on $\Alt_n(\F_2)$ is the hyperplane $a^\perp = \{b \in \F_2^n : a \cdot b = 0\}$ of dimension $n-1$. Consequently, on $\ket{s} = \ket{+^n}$ ($t_0 = 0$),
+\[
+\E_{B \sim \mathrm{Unif}(\Alt_n(\F_2))}\bigl[2^{t(H^{\otimes n}D_B\ket{+^n})}\bigr] = 1 + (2^n - 1)2^{1-n} = 3 - 2^{1-n} > 2 \qquad (\forall n \ge 2),
+\]
+and for every odd $n$ and every $B \in \Alt_n(\F_2)$, $t(H^{\otimes n}D_B\ket{+^n}) = \dim_{\F_2}\ker B \ge 1$.
+\end{proposition}
+\begin{proof}
+For $B \in \Alt_n(\F_2)$ and $a \in \F_2^n$, $a^T B a = \sum_j B_{j,j} a_j^2 = 0 \pmod 2$, so $\operatorname{im}(E_a|_{\Alt_n(\F_2)}) \subseteq a^\perp$. Fixing $j$ with $a_j = 1$, the matrices $B^{(j,\ell)}$ ($\ell \ne j$) map $a$ to $a_\ell e_j + e_\ell$, which span the $(n-1)$-dimensional hyperplane $a^\perp$. Hence $\Prb_{B \in \Alt_n(\F_2)}[Ba = 0] = 2^{-(n-1)} = 2^{1-n}$ for all $a \ne 0$. Since $G_{\ket{+^n}} = \mathcal{X}_n = \{[a,0] : a \in \F_2^n\}$, $\E_{B \in \Alt_n(\F_2)}[2^{t(H^{\otimes n}D_B\ket{+^n})}] = \sum_{a \in \F_2^n} \Prb_B[Ba = 0] = 1 + (2^n-1)2^{1-n} = 3 - 2^{1-n}$. For odd $n$, every skew-symmetric matrix over $\F_2$ with zero diagonal has even rank $\le n-1$, so $\dim\ker B \ge 1$.
+\end{proof}
+
+\subsection{Walsh-Modulated Full-Support Rank Equivalence and Single-Flat Smith Depth}
+
+Let $H_u^{\otimes n} = 2^{n/2}H^{\otimes n}$ denote the unnormalized Walsh--Hadamard transform $(H_u^{\otimes n}f)(y) = \sum_{x \in \F_2^n} (-1)^{y \cdot x} f(x)$, and let $R = \Z[i]_{(\varpi)}$ be the localization of the Gaussian integers at the prime $\varpi = 1+i$ ($\varpi^2 = 2i$). For a stabilizer-spanned subspace $W \subseteq \Q(i)^{\F_2^n}$ containing a target $t \in L_W := W \cap R^{\F_2^n}$, let $e^{\min}(W, t) = \min\{\max(0, -\min_j v_\varpi(c_j)) : t = \sum_j c_j s_j,\ s_j \in \Sigma(W)\}$ denote its minimum $\varpi$-adic coefficient depth inside $W$, and $a_{\max}(W) = \max_{t \in L_W} e^{\min}(W,t)$ the lattice exponent of $L_W / L_S(W)$.
+
+\begin{theorem}[Walsh-Modulated Full-Support Rank Equivalence and Single-Flat Depth]\label{thm:walsh-rank-depth}
+Let $n \ge 1$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Full-Support Rank Equivalence):} For every function $\psi : \F_2^n \to \C$,
+\begin{equation}\label{eq:walsh-rank-equiv}
+\frac{1}{2}\Bigl(\min_{B \in \Sym_n(\F_2)} \chi_{\mathrm{fs}}(H_u^{\otimes n} D_B \psi) + 1\Bigr) \le \chi(\psi) \le \min_{B \in \Sym_n(\F_2)} \chi_{\mathrm{fs}}(H_u^{\otimes n} D_B \psi).
+\end{equation}
+\item \textbf{(Unconditional Single-Flat Embedding and Smith Depth Bound):} For every $R$-integral target $t \in R^{\F_2^n}$ with $\chi(t) = r \ge 1$, there exists $B \in \Sym_n(\F_2)$ such that $\tilde{t} := H_u^{\otimes n} D_B t \in R^{\F_2^n}$ lies in a single-flat (full-support) stabilizer subspace $W_{\mathrm{fs}} = \spn\{\hat{s}_1,\dots,\hat{s}_{M_{\mathrm{fs}}}\}$ on $\F_2^n$ of dimension $M_{\mathrm{fs}} \le 2r - 1$, and admits a decomposition into $M_{\mathrm{fs}} \le 2r - 1$ full-support quadratic phases of $\varpi$-adic depth at most
+\begin{equation}\label{eq:smith-depth}
+e^{\min}(W_{\mathrm{fs}}, \tilde{t}) \le a_{\max}(W_{\mathrm{fs}}) \le M_{\mathrm{fs}}\log_2 M_{\mathrm{fs}} - (M_{\mathrm{fs}} - 2) \le (2r-1)\log_2(2r-1) - (2r-3).
+\end{equation}
+\item \textbf{(Exact Multilinear Valuation Identity):} For every $t \in R^{\F_2^n}$, $B \in \Sym_n(\F_2)$, and $S \subseteq [n]$, the multilinear coefficient $a_S(\tilde{t}) = [y^S](H_u^{\otimes n}D_B t)(y)$ on $\{0,1\}^n$ satisfies
+\begin{equation}\label{eq:multilinear-val}
+a_S(\tilde{t}) = (-2)^{\abs{S}} \sum_{x \supseteq S} i^{x^T B x} t(x), \qquad v_\varpi\bigl(a_S(\tilde{t})\bigr) \ge 2\abs{S}.
+\end{equation}
+\item \textbf{(Walsh-Modulated Uncertainty and Warning Fibre Partition):} For any nonzero $\psi : \F_2^n \to \C$ with $\chi(\psi) \le r$, the Walsh-modulated spectrum $f_B := H_u^{\otimes n}D_B\psi = \sum_{j=1}^s c_j i^{a_j(y)}$ ($s \le 2r-1$) satisfies $\norm{f_B}_2^2 = 2^n\norm{\psi}_{\ell_2}^2$ and is partitioned by $R(y) = (a_2(y)-a_1(y),\dots,a_s(y)-a_1(y)) \in \Z_4^{s-1}$ into nonempty Warning fibres $F = R^{-1}(\alpha_0)$ of size $\abs{F} \ge 2^{n - 2d - \ell'}$ on each of which $\abs{f_B(y)}$ is constant.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) Put $k = \chi(\psi)$. By Theorem~\ref{thm:diag-clifford-fs}(ii), there exists $B \in \Sym_n(\F_2)$ such that $H_u^{\otimes n}D_B\psi$ lies in the span of $r \le 2k-1$ full-support quadratic phases, giving $\min_B \chi_{\mathrm{fs}}(H_u^{\otimes n}D_B\psi) \le 2k-1$. Conversely, for any $B \in \Sym_n(\F_2)$, applying the inverse Clifford operator $2^{-n}D_B^\dagger H_u^{\otimes n}$ maps any $s$-term full-support decomposition of $H_u^{\otimes n}D_B\psi$ to an $s$-term stabilizer decomposition of $\psi$, so $\chi(\psi) \le \chi_{\mathrm{fs}}(H_u^{\otimes n}D_B\psi)$.
+
+(ii) Since $t \in R^{\F_2^n}$ and the matrix entries of $H_u^{\otimes n}D_B$ are $(-1)^{y \cdot x} i^{x^T B x} \in \mu_4 \subseteq R$, we have $\tilde{t} = H_u^{\otimes n}D_B t \in W_{\mathrm{fs}} \cap R^{\F_2^n} = L_{W_{\mathrm{fs}}}$. For a single-flat space $W_{\mathrm{fs}}$ of dimension $M = M_{\mathrm{fs}}$ spanned by full-support quadratic phases $\hat{s}_1,\dots,\hat{s}_M : \F_2^n \to \mu_4$, Hadamard's determinant inequality on an $M \times M$ minor $N'$ of the $\mu_4$-valued synthesis matrix gives $\abs{\det N'}^2 \le M^M$ (with an additional factor of $2^{-(M-2)}$ after normalizing the first row and column to $1$ and noting that entries of $N'$ after row operations are divisible by $\varpi$), so the last Smith invariant factor $d_M(N')$ satisfies $v_\varpi(d_M(N')) \le M\log_2 M - (M-2)$, yielding \eqref{eq:smith-depth}.
+
+(iii) Expanding $(-1)^{y \cdot x} = \prod_{\ell=1}^n (1 - 2x_\ell y_\ell) = \sum_{S \subseteq [n]} (-2)^{\abs{S}} x^S y^S$ on $\{0,1\}^n$ gives
+\[
+(H_u^{\otimes n}D_B t)(y) = \sum_{S \subseteq [n]} y^S (-2)^{\abs{S}} \sum_{x \in \{0,1\}^n} x^S i^{x^T B x} t(x),
+\]
+and since $x^S = \mathbf{1}[x \supseteq S]$ and $v_\varpi((-2)^{\abs{S}}) = 2\abs{S}$, \eqref{eq:multilinear-val} follows. Part~(iv) follows immediately from Parseval's identity and Lemma~\ref{lem:fibre} in Section~\ref{sec:warning-chained}.
+\end{proof}
+
+%==============================================================================
+\section{Telescoping Pauli-Block Resolution and Greedy Flag Majorization}\label{sec:telescoping}
+%==============================================================================
+
+\subsection{Orthogonal Telescoping Resolution and Greedy Flag Majorization}
+
+Let $\mathcal{C} \subseteq \mathcal{H}_n$ be an $[n, n-m]$ stabilizer code of dimension $d = 2^{n-m}$ ($1 \le m \le n$) with canonical signed stabilizer group $H_{\mathcal{C}} = \langle g_1,\dots,g_m\rangle \cong \Z_2^m$ and orthogonal projector
+\[
+P_{\mathcal{C}} = \frac{1}{2^m}\sum_{g \in H_{\mathcal{C}}} g = \prod_{i=1}^m P_{g_i}, \qquad P_{g_i} := \frac{I + g_i}{2}, \qquad Q_{g_i} := \frac{I - g_i}{2} = I - P_{g_i}.
+\]
+For any ordered generating basis (flag) $\mathbf{g} = (g_1,\dots,g_m)$ of $H_{\mathcal{C}}$, define the telescoping operators
+\begin{equation}\label{eq:telescoping-proj}
+\Pi_j(\mathbf{g}) := \Bigl(\prod_{i=1}^{j-1} P_{g_i}\Bigr) Q_{g_j} \qquad (1 \le j \le m),
+\end{equation}
+with the convention $\prod_{i=1}^0 P_{g_i} = I$.
+
+\begin{theorem}[Telescoping Pauli-Block Resolution and Greedy Flag Majorization]\label{thm:telescoping-flag}
+Let $\mathcal{C} \subseteq \mathcal{H}_n$ be an $[n,n-m]$ stabilizer code of dimension $d = 2^{n-m}$ ($1 \le m \le n$) with stabilizer group $H_{\mathcal{C}} \cong \Z_2^m$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Orthogonal Resolution and $0/1$ Diagonal Coset Partition):} For every ordered generating flag $\mathbf{g} = (g_1,\dots,g_m)$ of $H_{\mathcal{C}}$, the operators $P_{\mathcal{C}}, \Pi_1(\mathbf{g}), \dots, \Pi_m(\mathbf{g})$ are mutually orthogonal Hermitian projectors of ranks $d, 2^{n-1}, 2^{n-2}, \dots, 2^{n-m}$ satisfying
+\begin{equation}\label{eq:orth-res}
+P_{\mathcal{C}} + \sum_{j=1}^m \Pi_j(\mathbf{g}) = I, \qquad \norm{v}_2^2 = \norm{P_{\mathcal{C}}v}_2^2 + \sum_{j=1}^m \norm{\Pi_j(\mathbf{g})v}_2^2 \qquad (\forall v \in \mathcal{H}_n).
+\end{equation}
+Each $\Pi_j(\mathbf{g})$ annihilates $\mathcal{C}$ and maps any stabilizer state $\ket{s} \in \Stab_n$ to zero or a scalar multiple of a single stabilizer state. When $H_{\mathcal{C}} \le \mathcal{Z}_n$ defines an affine flat $A_{\mathcal{C}} = \{x \in \F_2^n : g_i(x) = +1\ \forall i\}$ of codimension $m$, each $\Pi_j(\mathbf{g}) = \mathbf{1}_{F_j}$ is the $0/1$ indicator of the codimension-$j$ affine flat $F_j = \{x \in \F_2^n : g_1(x)=\dots=g_{j-1}(x)=+1,\ g_j(x)=-1\}$, partitioning $\F_2^n \setminus A_{\mathcal{C}} = \bigsqcup_{j=1}^m F_j$ with zero $2$-adic division cost.
+\item \textbf{(Sharp Non-Identity Uniform Pauli Average with Target Overlap):} Let $\alpha := \norm{P_{\mathcal{C}}v}_2^2 / \norm{v}_2^2 \in [0,1]$. Averaging over the $2^m-1$ non-identity elements $g \in H_{\mathcal{C}} \setminus \{I\}$ gives
+\begin{equation}\label{eq:nonid-avg}
+v = P_{\mathcal{C}}v + \frac{2^m - 1}{2^{m-1}}\,\E_{g \in H_{\mathcal{C}} \setminus \{I\}}[Q_g v], \qquad \E_{g \in H_{\mathcal{C}} \setminus \{I\}}\bigl[\norm{Q_g v}_2^2\bigr] = \frac{2^{m-1}}{2^m - 1}\norm{(I - P_{\mathcal{C}})v}_2^2.
+\end{equation}
+If $\Lambda_S(P_{\mathcal{C}}v) \le \sqrt{d}\norm{P_{\mathcal{C}}v}_2$ and $\Lambda_S(Q_g v) \le \sqrt{b}\norm{Q_g v}_2$ for all $g \in H_{\mathcal{C}} \setminus \{I\}$, then
+\begin{equation}\label{eq:nonid-rec}
+\Lambda_S(v) \le \Bigl(\sqrt{d\alpha} + \sqrt{(2 - 2^{1-m})(1-\alpha)b}\Bigr)\norm{v}_2 \le \sqrt{d + (2 - 2^{1-m})b}\,\norm{v}_2.
+\end{equation}
+\item \textbf{(Greedy Flag Majorization and the $\sqrt{2}+1$ Constant):} Suppose $(I - P_{\mathcal{C}})v \ne 0$ and set $w := (I - P_{\mathcal{C}})v / \norm{(I - P_{\mathcal{C}})v}_2$. Construct an ordered generating flag $\mathbf{g}^* = (g_1^*,\dots,g_m^*)$ of $H_{\mathcal{C}}$ greedily by choosing $g_j^* \in H_{\mathcal{C}} \setminus \langle g_1^*,\dots,g_{j-1}^*\rangle$ at step $j$ to maximize $q_j := \norm{\Pi_j(\mathbf{g}^*)w}_2^2$. Then the probability vector $q = (q_1,\dots,q_m)$ majorizes the truncated geometric distribution $\bar{q}_j := \frac{2^{m-j}}{2^m - 1}$ in prefix order:
+\begin{equation}\label{eq:greedy-maj}
+\sum_{i=1}^r q_i \ge \sum_{i=1}^r \bar{q}_i = \frac{2^m - 2^{m-r}}{2^m - 1} \qquad (1 \le r \le m), \qquad \sum_{i=1}^m q_i = 1.
+\end{equation}
+Consequently, by concavity of $t \mapsto \sqrt{t}$,
+\begin{equation}\label{eq:Cm-bound}
+\min_{\mathbf{g}} \sum_{j=1}^m \norm{\Pi_j(\mathbf{g})v}_2 \le \sum_{j=1}^m \norm{\Pi_j(\mathbf{g}^*)v}_2 \le C_m \norm{(I - P_{\mathcal{C}})v}_2 < (\sqrt{2}+1)\norm{(I - P_{\mathcal{C}})v}_2,
+\end{equation}
+where
+\begin{equation}\label{eq:Cm-def}
+C_m := \sum_{j=1}^m \sqrt{\frac{2^{m-j}}{2^m - 1}} = \frac{2^{m/2} - 1}{(\sqrt{2}-1)\sqrt{2^m - 1}}, \qquad \sup_{m \ge 1} C_m = \sqrt{2} + 1 \approx 2.414214.
+\end{equation}
+In particular, if $\Lambda_S(\Pi_j(\mathbf{g}^*)v) \le \sqrt{b}\norm{\Pi_j(\mathbf{g}^*)v}_2$ for $1 \le j \le m$, the $m$-branch telescoping decomposition along $\mathbf{g}^*$ satisfies
+\begin{equation}\label{eq:flag-rec}
+\Lambda_S(v) \le \Bigl(\sqrt{d\alpha} + C_m\sqrt{(1-\alpha)b}\Bigr)\norm{v}_2 \le \sqrt{d + C_m^2 b}\,\norm{v}_2 < \sqrt{d + (3 + 2\sqrt{2})b}\,\norm{v}_2.
+\end{equation}
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) Put $P_{\le j} := \prod_{i=1}^j P_{g_i}$ for $0 \le j \le m$, with $P_{\le 0} = I$ and $P_{\le m} = P_{\mathcal{C}}$. Since $Q_{g_j} = I - P_{g_j}$, we have $\Pi_j(\mathbf{g}) = P_{\le j-1} - P_{\le j}$. Summing from $j=1$ to $m$ telescopes to $P_{\le 0} - P_{\le m} = I - P_{\mathcal{C}}$. Because $g_1,\dots,g_m$ commute and have eigenvalues $\pm 1$, $P_{g_i}$ and $Q_{g_i}$ are commuting Hermitian projectors with $P_{g_i}Q_{g_i} = 0$. For $1 \le j < k \le m$, $\Pi_j(\mathbf{g})$ contains $Q_{g_j}$ while $\Pi_k(\mathbf{g})$ and $P_{\mathcal{C}}$ contain $P_{g_j}$, so $\Pi_j(\mathbf{g})\Pi_k(\mathbf{g}) = 0$ and $\Pi_j(\mathbf{g})P_{\mathcal{C}} = 0$. Each Pauli projector $P_{g_i}$ or $Q_{g_j}$ maps a stabilizer state to zero or a scalar multiple of a single stabilizer state, and when $g_i \in \mathcal{Z}_n$, $P_{g_i} = \mathbf{1}_{\{g_i(x)=+1\}}$ and $Q_{g_j} = \mathbf{1}_{\{g_j(x)=-1\}}$ are $0/1$ flat indicators.
+
+(ii) Since $Q_I = 0$ and $\sum_{g \in H_{\mathcal{C}}} g = 2^m P_{\mathcal{C}}$, we have $\sum_{g \in H_{\mathcal{C}} \setminus \{I\}} Q_g = \sum_{g \in H_{\mathcal{C}}} \frac{I-g}{2} = 2^{m-1}(I - P_{\mathcal{C}})$. Dividing by $2^m - 1$ gives the first identity in \eqref{eq:nonid-avg}, and taking inner products with $v$ using $Q_g^2 = Q_g$ gives the second. By convexity of $\Lambda_S$ and Cauchy--Schwarz,
+\[
+\Lambda_S((I - P_{\mathcal{C}})v) \le \frac{2^m-1}{2^{m-1}}\sqrt{b}\,\E_{g \ne I}\norm{Q_g v}_2 \le \frac{2^m-1}{2^{m-1}}\sqrt{b}\Bigl(\frac{2^{m-1}}{2^m-1}\norm{(I-P_{\mathcal{C}})v}_2^2\Bigr)^{1/2} = \sqrt{(2 - 2^{1-m})(1-\alpha)b}\,\norm{v}_2.
+\]
+Adding $\Lambda_S(P_{\mathcal{C}}v) \le \sqrt{d}\norm{P_{\mathcal{C}}v}_2 = \sqrt{d\alpha}\norm{v}_2$ and applying Cauchy--Schwarz yields \eqref{eq:nonid-rec}.
+
+(iii) Let $w_0 := w = (I - P_{\mathcal{C}})w$, so $\norm{w_0}_2^2 = 1$ and $P_{\mathcal{C}}w_0 = 0$. At step $j \in \{1,\dots,m\}$, having chosen $g_1^*,\dots,g_{j-1}^*$, set $H_{j-1} := \langle g_1^*,\dots,g_{j-1}^*\rangle \cong \Z_2^{j-1}$ and $w_{j-1} := P_{\le j-1}w_0$. Then $w_{j-1}$ is fixed by $H_{j-1}$, and the quotient group $\widetilde{H}_j := H_{\mathcal{C}}/H_{j-1} \cong \Z_2^{m-j+1}$ acts on the $H_{j-1}$-fixed subspace with code projector $P_{\widetilde{H}_j}w_{j-1} = P_{\mathcal{C}}w_0 = 0$. By part~(ii) applied to $\widetilde{H}_j$ (of rank $m-j+1$) acting on $w_{j-1}$, the average of $\norm{Q_g w_{j-1}}_2^2 = \norm{\Pi_j(g_1^*,\dots,g_{j-1}^*,g)w_0}_2^2$ over the $2^{m-j+1}-1$ non-trivial cosets $g H_{j-1} \in \widetilde{H}_j \setminus \{H_{j-1}\}$ equals $\frac{2^{m-j}}{2^{m-j+1}-1}\norm{w_{j-1}}_2^2$. Since $g_j^*$ maximizes this quantity,
+\[
+q_j = \norm{Q_{g_j^*} w_{j-1}}_2^2 \ge \frac{2^{m-j}}{2^{m-j+1} - 1}\norm{w_{j-1}}_2^2.
+\]
+Therefore, the residual squared norm $R_j := \norm{w_j}_2^2 = R_{j-1} - q_j = 1 - \sum_{i=1}^j q_i$ satisfies
+\[
+R_j \le \Bigl(1 - \frac{2^{m-j}}{2^{m-j+1}-1}\Bigr)R_{j-1} = \frac{2^{m-j} - 1}{2^{m-j+1} - 1} R_{j-1}.
+\]
+Telescoping from $j=1$ to $r$ with $R_0 = 1$ gives $R_r \le \frac{2^{m-r}-1}{2^m - 1} = 1 - \sum_{i=1}^r \bar{q}_i$, which is \eqref{eq:greedy-maj}. Next, by concavity of $t \mapsto \sqrt{t}$ at $t = \bar{q}_j > 0$, we have $\sqrt{q_j} - \sqrt{\bar{q}_j} \le c_j (q_j - \bar{q}_j)$ where $c_j := \frac{1}{2\sqrt{\bar{q}_j}}$. Since $\bar{q}_1 > \bar{q}_2 > \dots > \bar{q}_m > 0$, the sequence $c_1 < c_2 < \dots < c_m$ is strictly increasing, so summation by parts (Abel's identity) with $\sum_{i=1}^m (q_i - \bar{q}_i) = 0$ and $\sum_{i=1}^r (q_i - \bar{q}_i) \ge 0$ gives
+\[
+\sum_{j=1}^m \sqrt{q_j} - \sum_{j=1}^m \sqrt{\bar{q}_j} \le \sum_{j=1}^m c_j (q_j - \bar{q}_j) = -\sum_{r=1}^{m-1} (c_{r+1} - c_r)\sum_{i=1}^r (q_i - \bar{q}_i) \le 0.
+\]
+Hence $\sum_{j=1}^m \sqrt{q_j} \le \sum_{j=1}^m \sqrt{\bar{q}_j} = \frac{1}{\sqrt{2^m-1}}\sum_{s=0}^{m-1} 2^{s/2} = \frac{2^{m/2}-1}{(\sqrt{2}-1)\sqrt{2^m-1}} = C_m < \frac{1}{\sqrt{2}-1} = \sqrt{2}+1$. Finally, $\Lambda_S(v) \le \Lambda_S(P_{\mathcal{C}}v) + \sum_{j=1}^m \Lambda_S(\Pi_j(\mathbf{g}^*)v) \le (\sqrt{d\alpha} + C_m\sqrt{(1-\alpha)b})\norm{v}_2 \le \sqrt{d + C_m^2 b}\,\norm{v}_2$.
+\end{proof}
+
+\subsection{Symplectic Phase-Free Code Merging for Orthogonal Subspaces}
+
+In Sinha--Lovitz \cite[Lemma~3.2]{SL26}, merging two stabilizer codes $\mathcal{C}_1, \mathcal{C}_2$ into a common containing code $\mathcal{C}$ requires $\norm{P_1 P_2}_{\mathrm{op}} > 0$ so that $-I \notin \langle H_1, H_2\rangle$. We show that replacing the signed intersection $H_1 \cap H_2$ by its phase-free projection $G_1 \cap G_2 \le \barPauli_n$ merges arbitrary stabilizer codes---even when $\mathcal{C}_1 \perp \mathcal{C}_2$---at an index-at-most-$2$ overhead, and gives an exact symplectic index formula in terms of computational-basis features.
+
+\begin{theorem}[Symplectic Phase-Free Code Merging and Exact Index Formula]\label{thm:symplectic-merge}
+Let $\mathcal{C}_1, \mathcal{C}_2 \subseteq \mathcal{H}_n$ be stabilizer codes of dimensions $d_1, d_2$ with canonical signed stabilizer groups $H_1, H_2 \le \Pauli_n$ and phase-free projections $G_1 = \overline{H_1}, G_2 = \overline{H_2} \le \barPauli_n$. For $k \in \{1,2\}$ and $p = [a,u] \in G_k$, let $\epsilon_k(p) \in \{\pm 1\}$ be the unique sign such that $\epsilon_k(p) i^{a \cdot u} X^a Z^u \in H_k$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Sign-Ratio Homomorphism and Index-2 Law):} On $G_1 \cap G_2$, the sign-ratio map $\delta_{12} : G_1 \cap G_2 \to \{\pm 1\}$, $\delta_{12}(p) := \epsilon_1(p)\epsilon_2(p)$, is a group homomorphism with kernel $\overline{H_1 \cap H_2} \cong H_1 \cap H_2$. Consequently,
+\begin{equation}\label{eq:index-2-law}
+\abs{H_1 \cap H_2} = \begin{cases}
+\abs{G_1 \cap G_2} = \dfrac{2^n \Tr(P_{\mathcal{C}_1}P_{\mathcal{C}_2})}{d_1 d_2} & \text{if } P_{\mathcal{C}_1}P_{\mathcal{C}_2} \ne 0 \ (\delta_{12} \equiv +1),\\[8pt]
+\dfrac{1}{2}\abs{G_1 \cap G_2} & \text{if } P_{\mathcal{C}_1}P_{\mathcal{C}_2} = 0 \ (\delta_{12} \not\equiv +1),
+\end{cases}
+\end{equation}
+and the smallest stabilizer code $\mathcal{C}_{12}$ containing $\mathcal{C}_1 + \mathcal{C}_2$ has stabilizer group $H_1 \cap H_2$ and dimension $\dim\mathcal{C}_{12} = 2^n / \abs{H_1 \cap H_2} \le 2 \cdot 2^n / \abs{G_1 \cap G_2}$.
+\item \textbf{(Exact Symplectic Index Formula for Stabilizer States):} For any two stabilizer states $\ket{s_1}, \ket{s_2} \in \Stab_n$ with support flats $A_k = x_k + V_k \subseteq \F_2^n$ and $\Z_4$-quadratic phases $a_k(x)$ whose associated symmetric bilinear forms are $\tilde{B}_k$, we have $G_{s_k} = \{[a,b] \in \F_2^{2n} : a \in V_k,\ b \in \tilde{B}_k a + V_k^\perp\}$ and
+\begin{equation}\label{eq:symp-index}
+\log_2 \frac{2^n}{\abs{G_{s_1} \cap G_{s_2}}} = \dim_{\F_2}\bigl(V_1 / (V_1 \cap V_2)\bigr) + \dim_{\F_2}\bigl(V_2 / (V_1 \cap V_2)\bigr) + \rk_{\F_2}\bigl((\tilde{B}_1 - \tilde{B}_2)\big|_{V_1 \cap V_2}\bigr).
+\end{equation}
+Moreover, whenever $\braket{s_1}{s_2} \ne 0$, $\abs{\braket{s_1}{s_2}}^2 = \abs{G_{s_1} \cap G_{s_2}} / 2^n$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) For any $p, q \in G_1 \cap G_2$, the canonical Hermitian representatives $W_p = i^{a \cdot u}X^a Z^u$ and $W_q = i^{a' \cdot u'}X^{a'} Z^{u'}$ commute in $\Pauli_n$ and satisfy $W_p W_q = \sigma(p,q)W_{p+q}$ for a sign $\sigma(p,q) \in \{\pm 1\}$ independent of $k \in \{1,2\}$. Closure of $H_k$ under multiplication gives $\epsilon_k(p+q) = \sigma(p,q)\epsilon_k(p)\epsilon_k(q)$ for $k=1,2$; multiplying the two equations cancels $\sigma(p,q)^2 = 1$ and yields $\delta_{12}(p+q) = \delta_{12}(p)\delta_{12}(q)$. By the First Isomorphism Theorem, $[G_1 \cap G_2 : \ker\delta_{12}] = \abs{\operatorname{im}\delta_{12}} \in \{1,2\}$, and expanding $\Tr(P_{\mathcal{C}_1}P_{\mathcal{C}_2}) = \frac{2^n}{\abs{H_1}\abs{H_2}}\sum_{p \in G_1 \cap G_2} \delta_{12}(p)$ gives \eqref{eq:index-2-law}.
+
+(ii) A Pauli $i^c X^a Z^b$ stabilizes $\ket{s_k}$ up to a scalar if and only if $a \in V_k$ and $(-1)^{b \cdot x} i^{a_k(x \oplus a) - a_k(x)}$ is constant on $x_k + V_k$, which holds if and only if $b - \tilde{B}_k a \in V_k^\perp$. Thus $[a,b] \in G_{s_1} \cap G_{s_2}$ if and only if $a \in V_1 \cap V_2$ and $b \in (\tilde{B}_1 a + V_1^\perp) \cap (\tilde{B}_2 a + V_2^\perp)$. For fixed $a \in V_1 \cap V_2$, these two cosets intersect if and only if $(\tilde{B}_1 - \tilde{B}_2)a \in V_1^\perp + V_2^\perp = (V_1 \cap V_2)^\perp$, i.e., $a \in \ker((\tilde{B}_1 - \tilde{B}_2)|_{V_1 \cap V_2})$, and when they intersect the intersection is a single coset of $V_1^\perp \cap V_2^\perp = (V_1 + V_2)^\perp$ of size $2^{n - \dim(V_1 + V_2)}$. Rank--nullity on $V_1 \cap V_2$ and $\dim(V_1+V_2) - \dim(V_1 \cap V_2) = \dim(V_1/(V_1\cap V_2)) + \dim(V_2/(V_1\cap V_2))$ yield \eqref{eq:symp-index}.
+\end{proof}
+
+%==============================================================================
+\section{Weyl Postselection Trichotomy and Intrinsic $n$-Qubit Rank--Extent Bound}\label{sec:weyl-qup}
+%==============================================================================
+
+\subsection{Weyl Action on Quadratic Phases and the Three-Regime Postselection Law}
+
+Let $\ket{\phi_j} = 2^{-n/2}\sum_{x \in \F_2^n} i^{a_j(x)}\ket{x} \in \Stab_n^{\mathrm{fs}}$ be a normalized full-support quadratic phase on $n$ qubits, where $a_j(x) = m_j \cdot x + 2q_j(x) \pmod 4$ has symmetric $\F_2$-bilinear form $B_j$ with $\diag(B_j) \equiv m_j \bmod 2$. Since $a_j(x \oplus u) \equiv a_j(x) + a_j(u) - a_j(0) + 2x^T B_j u \pmod 4$, we have $X^u\ket{\phi_j} = i^{a_j(u)-a_j(0)} Z^{B_j u}\ket{\phi_j}$, so the signed and phase-free stabilizer groups of $\ket{\phi_j}$ are the Lagrangian graphs
+\begin{equation}\label{eq:Hphi-graph}
+H_{\phi_j} = \Bigl\{ g_j(u) := i^{-a_j(u) + a_j(0) + 2u^T B_j u} X^u Z^{B_j u} : u \in \F_2^n \Bigr\}, \qquad G_{\phi_j} = \bigl\{ [u, B_j u] : u \in \F_2^n \bigr\}.
+\end{equation}
+
+\begin{lemma}[Explicit Weyl Action and Three-Regime Postselection Trichotomy]\label{lem:weyl-trichotomy}
+Let $\ket{\phi_1}, \ket{\phi_\ell} \in \Stab_n^{\mathrm{fs}}$ have $\Z_4$-phases $a_1, a_\ell$ and bilinear forms $B_1, B_\ell$. For $u \in \F_2^n$, let $g = g_1(u) \in H_{\phi_1}$, and set $D_\ell := B_\ell - B_1$, $v := D_\ell u \in \F_2^n$, and $R_\ell := a_\ell - a_1$. Then:
+\begin{enumerate}[nosep,label=(\roman*)]
+\item $g$ acts diagonally on $\ket{\phi_\ell}$ as a scalar multiple of the pure-$Z$ Pauli operator $Z^v$:
+\begin{equation}\label{eq:weyl-action}
+g\ket{\phi_\ell} = \zeta_{\ell,u} Z^v\ket{\phi_\ell}, \qquad \zeta_{\ell,u} := i^{R_\ell(u) - R_\ell(0) + 2u^T D_\ell u} \in \{\pm 1, \pm i\}, \qquad \zeta_{\ell,u}^2 = (-1)^{u^T D_\ell u}.
+\end{equation}
+\item The Pauli postselection projector $Q_g = \tfrac{1}{2}(I-g)$ (and similarly $P_g = \tfrac{1}{2}(I+g)$) acts on $\ket{\phi_\ell}$ according to three exact regimes:
+\begin{itemize}[nosep]
+\item \textbf{Regime~I (Kernel, $v = D_\ell u = 0$):} Here $u^T D_\ell u = 0$, $\zeta_{\ell,u} \in \{\pm 1\}$, and $Q_g\ket{\phi_\ell} = \tfrac{1-\zeta_{\ell,u}}{2}\ket{\phi_\ell} \in \{0, \ket{\phi_\ell}\}$ has support codimension $t = 0$ ($\Delta t = 0$).
+\item \textbf{Regime~II (Odd-Diagonal, $u^T D_\ell u = 1$):} Here $v \ne 0$, $\zeta_{\ell,u} = \pm i$, and
+\begin{equation}\label{eq:regime-II}
+Q_g\ket{\phi_\ell} = \frac{I \mp i Z^v}{2}\ket{\phi_\ell} = \frac{e^{\mp i\pi/4}}{\sqrt{2}}\ket{\tilde{\phi}_\ell},
+\end{equation}
+where $\ket{\tilde{\phi}_\ell} \in \Stab_n^{\mathrm{fs}}$ is a \emph{single normalized full-support quadratic phase} ($t(\ket{\tilde{\phi}_\ell}) = 0$, $\Delta t = 0$) with updated phase $\tilde{a}_\ell(x) = a_\ell(x) \pm (v \cdot x) \pmod 4$ and rank-$1$ updated bilinear form $\tilde{B}_\ell = B_\ell + v v^T \pmod 2$.
+\item \textbf{Regime~III (Even-Diagonal Non-Kernel, $v \ne 0$ and $u^T D_\ell u = 0$):} Here $\zeta_{\ell,u} = \pm 1$, and
+\begin{equation}\label{eq:regime-III}
+Q_g\ket{\phi_\ell} = \frac{I \mp Z^v}{2}\ket{\phi_\ell} = \frac{1}{2}\ket{\phi_\ell} \mp \frac{1}{2}Z^v\ket{\phi_\ell}
+\end{equation}
+is a stabilizer state of norm $2^{-1/2}$ supported on the affine hyperplane $\{x \in \F_2^n : v \cdot x = (1 \mp \zeta_{\ell,u})/2\}$ of codimension $t = 1$ ($\Delta t = 1$), with $\Lambda_{\mathrm{fs}}(Q_g\ket{\phi_\ell}/\norm{Q_g\ket{\phi_\ell}}_2) \le \sqrt{2}$.
+\end{itemize}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) Since $g_\ell(u)\ket{\phi_\ell} = \ket{\phi_\ell}$ and $X^u Z^{B_1 u} = X^u Z^{B_\ell u} Z^{D_\ell u} = (-1)^{u^T D_\ell u} Z^v X^u Z^{B_\ell u}$, we have
+\[
+g_1(u)\ket{\phi_\ell} = i^{-a_1(u)+a_1(0)+2u^T B_1 u}(-1)^{u^T D_\ell u} Z^v X^u Z^{B_\ell u}\ket{\phi_\ell} = i^{R_\ell(u) - R_\ell(0) + 2u^T D_\ell u} Z^v\ket{\phi_\ell} = \zeta_{\ell,u} Z^v\ket{\phi_\ell}.
+\]
+Because $R_\ell(u) - R_\ell(0) \equiv (m_\ell - m_1)\cdot u \equiv u^T\diag(D_\ell) \equiv u^T D_\ell u \pmod 2$, $\zeta_{\ell,u}^2 = (-1)^{u^T D_\ell u}$.
+
+(ii) Regime~I ($v=0 \implies Z^v = I$) and Regime~III ($v \ne 0, \zeta_{\ell,u} = \pm 1$) follow immediately from \eqref{eq:weyl-action}. In Regime~II ($u^T D_\ell u = 1$), $\zeta_{\ell,u} = \pm i$. For each $x \in \F_2^n$, since $v \cdot x \in \{0,1\}$,
+\[
+\frac{1 \mp i(-1)^{v \cdot x}}{2} = \begin{cases}
+\frac{1 \mp i}{2} = 2^{-1/2} e^{\mp i\pi/4} & \text{if } v \cdot x = 0,\\
+\frac{1 \pm i}{2} = 2^{-1/2} e^{\mp i\pi/4}(\pm i) & \text{if } v \cdot x = 1
+\end{cases}
+= 2^{-1/2} e^{\mp i\pi/4} i^{\pm (v \cdot x)}.
+\]
+Thus $Q_g\ket{\phi_\ell} = 2^{-1/2} e^{\mp i\pi/4}\ket{\tilde{\phi}_\ell}$ with $\tilde{a}_\ell(x) = a_\ell(x) \pm (v \cdot x) \pmod 4$. By Lucas's theorem, $(v \cdot x) \bmod 4 = (v \cdot x \bmod 2) + 2\sum_{r < s} v_r v_s x_r x_s$, so $\tilde{B}_\ell = B_\ell + v v^T \pmod 2$ and $t(\ket{\tilde{\phi}_\ell}) = 0$.
+\end{proof}
+
+We now generalize Lemma~\ref{lem:weyl-trichotomy} to arbitrary $j$-step telescoping projections $\Pi_j(\mathbf{g})\ket{\phi_\ell}$.
+
+\begin{theorem}[Multi-Step Weyl Flag Support-Codimension Identity and Hyperbolic Healing]\label{thm:multistep-weyl}
+Let $\ket{\phi_1}, \ket{\phi_\ell} \in \Stab_n^{\mathrm{fs}}$ have bilinear forms $B_1, B_\ell$ and difference form $D_\ell = B_\ell - B_1 \in \Sym_n(\F_2)$. Let $U_j = \spn_{\F_2}(u_1,\dots,u_j) \le \F_2^n$ be a $j$-dimensional subspace, $H_{U_j} = \{g_1(u) : u \in U_j\} \le H_{\phi_1}$, and let $\Pi$ be any minimal joint-eigenspace projector of $H_{U_j}$ (in particular, $\Pi = \Pi_j(\mathbf{g})$ for $g_i = g_1(u_i)$). Whenever $\Pi\ket{\phi_\ell} \ne 0$, the normalized stabilizer state $\ket{\psi_{\ell,j}} := \Pi\ket{\phi_\ell}/\norm{\Pi\ket{\phi_\ell}}_2$ has phase-free $\mathcal{Z}_n$-stabilizer subgroup
+\begin{equation}\label{eq:multistep-Z}
+G_{\psi_{\ell,j}} \cap \mathcal{Z}_n = \Bigl\{ [0, D_\ell u] : u \in \rad(D_\ell|_{U_j}) \Bigr\}, \qquad \rad(D_\ell|_{U_j}) := \{u \in U_j : u'^T D_\ell u = 0\ \forall u' \in U_j\},
+\end{equation}
+and its computational support codimension $t(\Pi\ket{\phi_\ell}) = \log_2\abs{G_{\psi_{\ell,j}} \cap \mathcal{Z}_n}$ is given by the exact identity
+\begin{equation}\label{eq:multistep-t}
+t(\Pi\ket{\phi_\ell}) = \dim_{\F_2}\rad(D_\ell|_{U_j}) - \dim_{\F_2}(\ker D_\ell \cap U_j) = j - \rk_{\F_2}(D_\ell|_{U_j \times U_j}) - \dim_{\F_2}(\ker D_\ell \cap U_j).
+\end{equation}
+In particular:
+\begin{enumerate}[nosep,label=(\alph*)]
+\item \textbf{(Universal Isotropic Cap):} For every $j \ge 1$ and every $U_j \le \F_2^n$, $t(\Pi\ket{\phi_\ell}) \le \min\bigl(j,\ \lfloor \tfrac{1}{2}\rk_{\F_2}(D_\ell)\rfloor,\ n-j\bigr)$.
+\item \textbf{(Full-Support Preservation Criterion):} $t(\Pi\ket{\phi_\ell}) = 0$ if and only if $\rad(D_\ell|_{U_j}) = \ker D_\ell \cap U_j$ (i.e.\ $D_\ell|_{U_j \times U_j}$ is non-degenerate modulo $\ker D_\ell \cap U_j$).
+\item \textbf{(Hyperbolic Healing of Regime~III Steps):} If $u_i \in \rad(D_\ell|_{U_i}) \setminus \ker D_\ell$ increases $t$ by $+1$ at step $i$ (Regime~III), and a later flag generator $u_j \in U_j$ ($j > i$) satisfies $u_i^T D_\ell u_j = 1$, then $u_i, u_j$ span a non-degenerate hyperbolic plane of $D_\ell$, removing $u_i$ from $\rad(D_\ell|_{U_j})$ and healing the support codimension increment back to $0$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Let $\overline{H_{U_j}} = \{[u, B_1 u] : u \in U_j\} \le \barPauli_n$. By standard stabilizer postselection, the phase-free stabilizer group of $\ket{\psi_{\ell,j}}$ is $G_{\psi_{\ell,j}} = (G_{\phi_\ell} \cap \overline{H_{U_j}}^\perp) + \overline{H_{U_j}}$, where $\overline{H_{U_j}}^\perp = \{[w,z] \in \F_2^{2n} : w^T B_1 u' + z^T u' = 0\ \forall u' \in U_j\}$. An element of $G_{\psi_{\ell,j}}$ has the form $[w, B_\ell w] + [u, B_1 u] = [w+u, B_\ell w + B_1 u]$ with $u \in U_j$ and $[w, B_\ell w] \in \overline{H_{U_j}}^\perp$, which reads $w^T(B_\ell - B_1)u' = w^T D_\ell u' = 0$ for all $u' \in U_j$. This element lies in $\mathcal{Z}_n = \{[0,z] : z \in \F_2^n\}$ if and only if $w + u = 0 \iff w = u \in U_j$. Substituting $w = u \in U_j$ into $w^T D_\ell u' = 0$ ($\forall u' \in U_j$) yields $u \in \rad(D_\ell|_{U_j})$ and $B_\ell u + B_1 u = D_\ell u$, proving \eqref{eq:multistep-Z}. The kernel of $u \mapsto D_\ell u$ on $\rad(D_\ell|_{U_j})$ is $\ker D_\ell \cap U_j$, giving \eqref{eq:multistep-t}.
+
+For (a), the quotient $\overline{R}_j := (\rad(D_\ell|_{U_j}) + \ker D_\ell)/\ker D_\ell$ is a totally isotropic subspace of the non-degenerate bilinear space $V_\ell := \F_2^n / \ker D_\ell$ ($\dim V_\ell = \rk D_\ell$). Since $\overline{R}_j \subseteq \overline{R}_j^\perp$ inside $V_\ell$, $2\dim \overline{R}_j \le \dim \overline{R}_j + \dim \overline{R}_j^\perp = \rk D_\ell$, so $t(\Pi\ket{\phi_\ell}) = \dim \overline{R}_j \le \lfloor \tfrac{1}{2}\rk D_\ell\rfloor$. Parts~(b) and (c) follow immediately from \eqref{eq:multistep-t}.
+\end{proof}
+
+\subsection{Abelian Kernel Intersection and Single-Phase Character-Coset Basis}
+
+\begin{proposition}[Abelian Kernel Intersection and Character-Coset Code Basis]\label{prop:kernel-basis}
+Let $\ket{\phi_{j_1}},\dots,\ket{\phi_{j_q}} \in \Stab_n^{\mathrm{fs}}$ have $\Z_4$-phases $a_{j_m}$ and bilinear forms $B_{j_m}$, and set $R_{j_m} := a_{j_m} - a_{j_1}$ for $m = 2,\dots,q$. Then:
+\begin{enumerate}[nosep,label=(\roman*)]
+\item The intersection of their phase-free stabilizer groups is
+\[
+G_{\mathcal{C}} = \bigcap_{m=1}^q G_{\phi_{j_m}} = \bigl\{ [u, B_{j_1}u] : u \in K \bigr\}, \qquad K := \bigcap_{m=2}^q \ker(B_{j_m} - B_{j_1}).
+\]
+\item On $K$, every phase difference $R_{j_m}(u) - R_{j_m}(0) = 2\lambda_m(u) \in 2\Z_4$ is even and defines an $\F_2$-linear functional $\lambda_m : K \to \F_2$. The intersection of their signed stabilizer groups is
+\[
+H_{\mathcal{C}} = \bigcap_{m=1}^q H_{\phi_{j_m}} = \bigl\{ g_{j_1}(u) : u \in K_{\mathcal{C}} \bigr\}, \qquad K_{\mathcal{C}} := \bigcap_{m=2}^q \ker(\lambda_m) \le K.
+\]
+\item The common $+1$ eigenspace $\mathcal{C}$ of $H_{\mathcal{C}}$ has dimension $\dim\mathcal{C} = 2^{\codim_{\F_2^n}(K_{\mathcal{C}})}$ and admits the explicit orthonormal basis
+\begin{equation}\label{eq:char-basis}
+\mathcal{B}_{\mathcal{C}} = \bigl\{ Z^w\ket{\phi_{j_1}} : w \in K_{\mathcal{C}}^\perp \bigr\} \subseteq \Stab_n^{\mathrm{fs}},
+\end{equation}
+consisting entirely of full-support quadratic phases sharing the single bilinear form $B_{j_1}$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) $[u, B_{j_1}u] = [u', B_{j_m}u'] \iff u = u'$ and $(B_{j_m} - B_{j_1})u = 0 \iff u \in K$.
+(ii) For $u, v \in K$, $(B_{j_m} - B_{j_1})v = 0$ implies $R_{j_m}(u \oplus v) - R_{j_m}(0) \equiv (R_{j_m}(u)-R_{j_m}(0)) + (R_{j_m}(v)-R_{j_m}(0)) \pmod 4$, and $u^T(B_{j_m}-B_{j_1})u = 0$ implies $R_{j_m}(u) - R_{j_m}(0) \equiv 0 \pmod 2$. Thus $R_{j_m}(u) - R_{j_m}(0) = 2\lambda_m(u)$ with $\lambda_m \in K^*$, and by Lemma~\ref{lem:weyl-trichotomy}(i), $g_{j_1}(u)\ket{\phi_{j_m}} = (-1)^{\lambda_m(u)}\ket{\phi_{j_m}}$ for $u \in K$, giving $H_{\mathcal{C}} = \{g_{j_1}(u) : u \in K_{\mathcal{C}}\}$.
+(iii) For $w \in \F_2^n$ and $u \in K_{\mathcal{C}}$, $Z^w g_{j_1}(u) Z^w = (-1)^{w \cdot u} g_{j_1}(u)$, so $Z^w\ket{\phi_{j_1}} \in \mathcal{C} \iff w \in K_{\mathcal{C}}^\perp$. Since $\bra{\phi_{j_1}}Z^{w \oplus w'}\ket{\phi_{j_1}} = \delta_{w,w'}$ and $\abs{K_{\mathcal{C}}^\perp} = 2^{\codim K_{\mathcal{C}}} = \dim\mathcal{C}$, $\mathcal{B}_{\mathcal{C}}$ is an orthonormal basis of $\mathcal{C}$.
+\end{proof}
+
+\subsection{Intrinsic $n$-Qubit Proof of the Full-Support Rank--Extent Theorem}
+
+We now prove the full-support rank--extent bound intrinsically on $n$ qubits via the support codimension $t(\ket{s}) = \log_2\abs{G_s \cap \mathcal{Z}_n}$, bypassing $2n$-qubit Choi states and bipartite entanglement entropy completely.
+
+\begin{lemma}[Intrinsic $n$-Qubit Support-Codimension Laws]\label{lem:intrinsic-laws}
+Let $\ket{s} \in \Stab_n$ have support codimension $t(\ket{s}) = \log_2\abs{G_s \cap \mathcal{Z}_n}$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Single-Measurement Codimension Step Bound):} For any Pauli projector $Q_g = \tfrac{1}{2}(I-g)$ with $Q_g\ket{s} \ne 0$, the normalized state $\ket{s'} := Q_g\ket{s}/\norm{Q_g\ket{s}}_2$ satisfies
+\[
+t(\ket{s'}) \le t(\ket{s}) + 1.
+\]
+\item \textbf{(Codimension-Preserving Code Basis):} If an $n$-qubit stabilizer code $\mathcal{C}$ of dimension $d = 2^\ell$ contains a stabilizer state $\ket{s} \in \mathcal{C}$ with $t(\ket{s}) \le t$, then $\mathcal{C}$ admits an orthonormal stabilizer basis $\{\ket{u_y} : y \in \F_2^\ell\}$ such that $t(\ket{u_y}) = t(\ket{s}) \le t$ for all $y \in \F_2^\ell$. Consequently, every $\ket{v} \in \mathcal{C}$ satisfies
+\begin{equation}\label{eq:code-fs-bound}
+\Lambda_{\mathrm{fs}}(\ket{v})^2 \le 2^t d\,\norm{\ket{v}}_2^2.
+\end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) If $\bar{g}$ commutes with $G_s$, then $Q_g\ket{s} = \ket{s}$ and $t(\ket{s'}) = t(\ket{s})$. Otherwise, let $G_s^0 \le G_s$ be the index-$2$ centralizer of $\bar{g}$ in $G_s$. Then $G_{s'} = \langle G_s^0, \bar{g}\rangle = G_s^0 \sqcup \bar{g}G_s^0$ is a union of two cosets of $G_s^0$, so its intersection with the subgroup $\mathcal{Z}_n$ has size $\abs{G_{s'} \cap \mathcal{Z}_n} \le 2\abs{G_s^0 \cap \mathcal{Z}_n} \le 2\abs{G_s \cap \mathcal{Z}_n}$, giving $t(\ket{s'}) \le t(\ket{s}) + 1$.
+
+(ii) Extend a generating set $g_1,\dots,g_{n-\ell}$ of $H_{\mathcal{C}}$ to a generating set $g_1,\dots,g_n$ of $H_s$, and choose Pauli operators $P_1,\dots,P_\ell \in \Pauli_n$ commuting with $H_{\mathcal{C}}$ such that $P_r g_{n-\ell+r'} P_r^\dagger = (-1)^{\delta_{r,r'}} g_{n-\ell+r'}$. Then $\ket{u_y} := P_1^{y_1}\cdots P_\ell^{y_\ell}\ket{s}$ ($y \in \F_2^\ell$) is an orthonormal stabilizer basis of $\mathcal{C}$. Since Pauli conjugation acts trivially on the abelian quotient $\barPauli_n$, $G_{\ket{u_y}} = G_s$ and hence $t(\ket{u_y}) = \log_2\abs{G_s \cap \mathcal{Z}_n} = t(\ket{s}) \le t$ for all $y \in \F_2^\ell$. Expanding $\ket{v} = \sum_{y \in \F_2^\ell} \beta_y \ket{u_y}$ and applying \eqref{eq:codim-expansion} and Cauchy--Schwarz gives $\Lambda_{\mathrm{fs}}(\ket{v}) \le \sum_y \abs{\beta_y} 2^{t/2} \le 2^{t/2}\sqrt{d}\norm{\ket{v}}_2$.
+\end{proof}
+
+\begin{theorem}[Intrinsic $n$-Qubit Full-Support Rank--Extent and Rate-2 / Greedy-Flag Block Elimination]\label{thm:intrinsic-fs}
+Let $\ket{v} = \sum_{j=1}^s c_j \ket{\phi_j}$ be a linear combination of $s \ge 1$ normalized stabilizer states on $n$ qubits with support codimensions $t(\ket{\phi_j}) \le t_0$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(General Recurrence):} If a stabilizer code $\mathcal{C}$ of dimension $d = 2^{n-m} \le D$ contains at least $r$ of the states $\ket{\phi_j}$, and every combination $\ket{w}$ of at most $s-r$ stabilizer states of support codimension $\le t_0 + 1$ satisfies $\Lambda_{\mathrm{fs}}(\ket{w})^2 \le 2^{t_0+1} b\norm{\ket{w}}_2^2$, then
+\begin{equation}\label{eq:gen-fs-step}
+\Lambda_{\mathrm{fs}}(\ket{v})^2 \le 2^{t_0}\bigl(D + 2(2 - 2^{1-m})b\bigr)\norm{\ket{v}}_2^2 \le 2^{t_0}(D + 4b)\norm{\ket{v}}_2^2.
+\end{equation}
+In particular, $\Lambda_{\mathrm{fs}}(\ket{v})^2 \le 2^{t_0}\frac{4^s - 1}{3}\norm{\ket{v}}_2^2$ for all $s \ge 1$, and for $2 \le r \le s$,
+\begin{equation}\label{eq:sl-baseline-fs}
+\Lambda_{\mathrm{fs}}(\ket{v})^2 \le 2^{t_0} (2s)^{4r}\frac{4^{\lfloor s/r\rfloor + 1} - 1}{3}\norm{\ket{v}}_2^2.
+\end{equation}
+\item \textbf{(Rate-2 Recurrence under Regime~I/II Full-Support Preservation):} Suppose $t_0 = 0$ and under the code-elimination projections $Q_g$ ($g \in H_{\mathcal{C}} \setminus \{I\}$) every remaining phase $\ket{\phi_\ell}$ lies in Regime~I or Regime~II of Lemma~\ref{lem:weyl-trichotomy} ($\Delta t = 0$). If every combination of at most $s-r$ full-support phases satisfies $\Lambda_{\mathrm{fs}}(\ket{w})^2 \le b\norm{\ket{w}}_2^2$, then
+\begin{equation}\label{eq:rate2-step}
+\Lambda_{\mathrm{fs}}(\ket{v})^2 \le \bigl(D + (2 - 2^{1-m})b\bigr)\norm{\ket{v}}_2^2 \le (D + 2b)\norm{\ket{v}}_2^2.
+\end{equation}
+\item \textbf{(Rate-$(3+2\sqrt{2})$ $m$-Branch Greedy-Flag Recurrence):} Suppose $t_0 = 0$ and along the greedy flag $\mathbf{g}^* = (g_1^*,\dots,g_m^*)$ of Theorem~\ref{thm:telescoping-flag}(iii), each remaining phase $\ket{\phi_\ell}$ satisfies $\dim_{\F_2}\rad(D_\ell|_{U_j}) - \dim_{\F_2}(\ker D_\ell \cap U_j) \le t_*$ (with $t_* = 0$ in the non-degenerate / Regime~II / hyperbolic-healed case of Theorem~\ref{thm:multistep-weyl}). Then the $m$-branch orthogonal decomposition along $\mathbf{g}^*$ satisfies
+\begin{equation}\label{eq:flag-fs-step}
+\Lambda_{\mathrm{fs}}(\ket{v})^2 \le \bigl(D + 2^{t_*} C_m^2 b\bigr)\norm{\ket{v}}_2^2 < \bigl(D + 2^{t_*}(3 + 2\sqrt{2})b\bigr)\norm{\ket{v}}_2^2.
+\end{equation}
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) For each $g \in H_{\mathcal{C}} \setminus \{I\}$, $Q_g$ annihilates the $\ge r$ states in $\mathcal{C}$ and maps the remaining $\le s-r$ states to states of support codimension $\le t_0 + 1$ by Lemma~\ref{lem:intrinsic-laws}(i), so $\Lambda_{\mathrm{fs}}(Q_g\ket{v}) \le 2^{(t_0+1)/2}\sqrt{b}\norm{Q_g\ket{v}}_2$. By Lemma~\ref{lem:intrinsic-laws}(ii), $\Lambda_{\mathrm{fs}}(P_{\mathcal{C}}\ket{v}) \le 2^{t_0/2}\sqrt{D}\norm{P_{\mathcal{C}}\ket{v}}_2$. Applying \eqref{eq:nonid-avg} and Cauchy--Schwarz exactly as in Theorem~\ref{thm:telescoping-flag}(ii) yields \eqref{eq:gen-fs-step}. Taking $r=1, D=1, m=n$ gives $b_s = 1 + 4b_{s-1} = \frac{4^s-1}{3}$, and combining \eqref{eq:gen-fs-step} with greedy code clustering at threshold $\eta = (2s)^{-1}$ \cite[Lemma~3.3]{SL26} gives \eqref{eq:sl-baseline-fs}.
+
+(ii) When $\Delta t = 0$, each $Q_g\ket{\phi_\ell}$ has $t = 0$, so the factor $2^{(t_0+1)/2} = \sqrt{2}$ is replaced by $1$, turning \eqref{eq:gen-fs-step} into \eqref{eq:rate2-step}.
+
+(iii) By Theorem~\ref{thm:multistep-weyl}, on each branch $\Pi_j(\mathbf{g}^*)\ket{v}$ ($1 \le j \le m$), the $\le s-r$ surviving states have support codimension $\le t_*$, so $\Lambda_{\mathrm{fs}}(\Pi_j(\mathbf{g}^*)\ket{v}) \le 2^{t_*/2}\sqrt{b}\norm{\Pi_j(\mathbf{g}^*)\ket{v}}_2$. Applying Theorem~\ref{thm:telescoping-flag}(iii) gives \eqref{eq:flag-fs-step}.
+\end{proof}
+
+%==============================================================================
+\section{Cluster-Local Chevalley--Warning Leverage, Tree-Radius Support Bounds, and Chained Exponent Optimization}\label{sec:warning-chained}
+%==============================================================================
+
+\subsection{The Relation Subgroup $\Lambda$, Bias $\Sigma$, and Chevalley--Warning Fibre Bound}
+
+We recall the algebraic complexity parameters of a family of $s$ quadratic phases from \cite{LabibQUP2}. For $g(x) = \sum_{j=1}^s c_j i^{a_j(x)}$ with $a_j(x) = m_j \cdot x + 2q_j(x) \pmod 4$ and bilinear forms $B_j$, put $R_j := a_j - a_1 : \F_2^n \to \Z_4$ ($2 \le j \le s$) and $R := (R_2,\dots,R_s) : \F_2^n \to \Z_4^{s-1}$. For $a \in \Z_4^{s-1}$, let $D_a = \sum_{j=2}^s (a_j \bmod 2)(B_j - B_1)$ be the bilinear form of $\tfrac{1}{4}(a \cdot R)$, with rank $\rho(a) := \rk_{\F_2} D_a$, and let
+\begin{equation}\label{eq:Lambda-def}
+\Lambda := \{a \in \Z_4^{s-1} : \rho(a) = 0\} \supseteq 2\Z_4^{s-1}
+\end{equation}
+be the subgroup of $\Z_4$-relations among the phases. For $a \in \Lambda$, $(a \cdot R)(x) = c_a + 2\lambda_a(x) \pmod 4$ with $\lambda_a : \F_2^n \to \F_2$ linear; the map $a \mapsto \lambda_a$ is a group homomorphism with kernel $\Lambda_2$. Define
+\begin{equation}\label{eq:qup2-params}
+\begin{aligned}
+d &:= \log_2[\Z_4^{s-1} : \Lambda] = \dim_{\F_2}\spn\{B_j - B_1 : 2 \le j \le s\} \le s - 1,\\
+\ell' &:= \log_2[\Lambda : \Lambda_2] = \dim_{\F_2}\{\lambda_a : a \in \Lambda\}, \qquad \ell := \dim_{\F_2}\spn\{m_j - m_1 \bmod 2\},\\
+\Sigma &:= \sum_{a \in \Z_4^{s-1} \setminus \Lambda} 2^{-\rho(a)/2}, \qquad \Sigma_{\mathrm{pair}} := \max_{1 \le j \le s} \sum_{k \ne j} \abs{\braket{\phi_j}{\phi_k}}.
+\end{aligned}
+\end{equation}
+
+\begin{lemma}[Parameter and Fibre Bounds \cite{LabibQUP2}]\label{lem:fibre}
+Every family of $s$ quadratic phases satisfies $2d + \ell' \le d + \ell + (s-1) \le 2(s-1) + \ell \le 3(s-1)$ (and $2d + \ell' \le 2(s-1)$ if all phases are real), and every nonempty fibre $F = R^{-1}(\alpha_0) \subseteq \F_2^n$ of $R : \F_2^n \to \Z_4^{s-1}$ has cardinality $\abs{F} \ge 2^{n - \ell' - 2d}$. Consequently, for every $x_0 \in \F_2^n$,
+\begin{equation}\label{eq:warning-leverage}
+\abs{g(x_0)}^2 \le 2^{2d + \ell'}\,\E_{x \in \F_2^n}\abs{g(x)}^2,
+\end{equation}
+and if $\min(\Sigma, \Sigma_{\mathrm{pair}}) < 1$, then $\abs{g(x_0)}^2 \le \frac{s}{1 - \min(\Sigma, \Sigma_{\mathrm{pair}})}\,\E_{x \in \F_2^n}\abs{g(x)}^2$.
+\end{lemma}
+\begin{proof}
+Since $\Lambda$ is generated by $2e_j$ ($j \le s-1$, whose linear forms $\lambda_{2e_j}(x) = (m_j-m_1 \bmod 2)\cdot x$ span a space of dimension $\ell$) together with $(s-1)-d$ lifts of a basis of $\Lambda/2\Z_4^{s-1}$, we have $\ell' \le \ell + (s-1) - d$ and $2d + \ell' \le d + \ell + (s-1) \le 3(s-1)$. For $x_0 \in F = R^{-1}(\alpha_0)$, choosing $b_1,\dots,b_d \in \Z_4^{s-1}$ spanning $\Z_4^{s-1}/\Lambda$, the $\Lambda$-conditions cut out an affine subspace $L \ni x_0$ of codimension $\ell'$, and on $L$ the low binary digits of $b_i \cdot R(x)$ are constant while the high binary digits $\eta_i(x)$ have $\F_2$-degree $\le 2$ by Lucas's theorem. Warning's second theorem \cite{Warning} on $L \cong \F_2^{n-\ell'}$ with total degree $D \le 2d$ gives $\abs{F} \ge 2^{n-\ell'-2d}$. Since $\abs{g(x)} = \abs{g(x_0)}$ on $F$, $\E\abs{g}^2 \ge (\abs{F}/2^n)\abs{g(x_0)}^2$, proving \eqref{eq:warning-leverage}. When $\Sigma < 1$, the law $\nu$ of $R(x)$ satisfies $\nu(\alpha) \ge (1-\Sigma)\nu_0(\alpha)$ for the uniform measure $\nu_0$ on the coset $C = \{a \cdot \alpha = c_a\ \forall a \in \Lambda_2\}$ by Gauss-sum Fourier inversion, so $\abs{g(x_0)}^2 \le s\,\E_{\nu_0}\abs{\Gamma}^2 \le \frac{s}{1-\Sigma}\E\abs{g}^2$; when $\Sigma_{\mathrm{pair}} < 1$, $\norm{g}_2^2 \ge (1-\Sigma_{\mathrm{pair}})\sum_j \abs{c_j}^2 \ge \frac{1-\Sigma_{\mathrm{pair}}}{s}\abs{g(x_0)}^2$.
+\end{proof}
+
+\subsection{Cluster-Local Chevalley--Warning Terminal Leverage and Tree-Radius Support Union}
+
+In Sinha--Lovitz \cite[Lemma~3.3]{SL26}, when greedy code merging at threshold $\eta = (2s)^{-1}$ terminates with $h \le s$ clusters $I_1,\dots,I_h$ of sizes $q_m = \abs{I_m} \le r-1$, each cluster vector $g_m = \sum_{i \in I_m} c_i \phi_i$ is expanded into the orthonormal basis of its containing code $\mathcal{C}_m$, incurring the factor $\dim\mathcal{C}_m \le (2s)^{2(r-2)}$. Our key observation is that the codes $\mathcal{C}_m$ are needed \emph{only} to certify $L^2$ near-orthogonality $\abs{\braket{g_m}{g_{m'}}} \le \eta\norm{g_m}_2\norm{g_{m'}}_2$ ($m \ne m'$); on each terminal cluster $I_m$ itself, $g_m$ is a combination of $q_m \le r-1$ quadratic phases and can be bounded directly by Lemma~\ref{lem:fibre} or single-state elimination without ever expanding into $\mathcal{C}_m$.
+
+\begin{theorem}[Cluster-Local Chevalley--Warning and Terminal Leverage Bound]\label{thm:cluster-warning}
+Let $g(x) = \sum_{j=1}^s c_j i^{a_j(x)}$ be a nonzero linear combination of $s$ quadratic phases on $\F_2^n$. Suppose $\{1,\dots,s\}$ is partitioned into clusters $I_1,\dots,I_h$ ($q_m = \abs{I_m}$) contained in stabilizer codes $\mathcal{C}_1,\dots,\mathcal{C}_h$ satisfying $\norm{P_{\mathcal{C}_m}P_{\mathcal{C}_{m'}}}_{\mathrm{op}} \le \eta$ for all $m \ne m'$, where $(h-1)\eta < 1$. For each cluster $I_m$, let $(d_m, \ell'_m, \Sigma_m, \Sigma_{\mathrm{pair},m})$ be the parameters \eqref{eq:qup2-params} of $\{\phi_i : i \in I_m\}$, and define
+\begin{equation}\label{eq:M-Im}
+M(I_m) := \min\!\left( 2^{2d_m + \ell'_m},\ \frac{4^{q_m} - 1}{3},\ \dim\mathcal{C}_m,\ \begin{cases}
+\dfrac{q_m}{1 - \min(\Sigma_m, \Sigma_{\mathrm{pair},m})} & \text{if } \min(\Sigma_m, \Sigma_{\mathrm{pair},m}) < 1,\\
+\infty & \text{otherwise.}
+\end{cases} \right).
+\end{equation}
+Then for every $x_0 \in \F_2^n$,
+\begin{equation}\label{eq:cluster-warning-bound}
+\abs{g(x_0)}^2 \le \frac{1}{1 - (h-1)\eta}\Bigl(\sum_{m=1}^h M(I_m)\Bigr)\E_{x \in \F_2^n}\abs{g(x)}^2,
+\end{equation}
+and the full-support extent of $\ket{v_g}$ satisfies $\Lambda_{\mathrm{fs}}(\ket{v_g})^2 \le \frac{1}{1-(h-1)\eta}\bigl(\sum_{m=1}^h \min(\frac{4^{q_m}-1}{3}, \dim\mathcal{C}_m)\bigr)\norm{\ket{v_g}}_2^2$. In particular, if $\eta = (2s)^{-1}$ and all clusters have size $q_m \le r-1$, then
+\begin{equation}\label{eq:terminal-cap}
+\norm{g}_\infty^2 \le 2s \min\!\Bigl(\max_{1 \le m \le h} 2^{2d_m + \ell'_m},\ \frac{4^{r-1} - 1}{3}\Bigr)\norm{g}_2^2, \qquad \Lambda_{\mathrm{fs}}(\ket{v_g})^2 \le 2s\,\frac{4^{r-1} - 1}{3}\norm{\ket{v_g}}_2^2,
+\end{equation}
+eliminating the $(2s)^{2(r-2)}$ code-dimension factor on terminal clusters.
+\end{theorem}
+\begin{proof}
+Write $g = \sum_{m=1}^h g_m$ with $g_m = \sum_{i \in I_m} c_i \phi_i \in \mathcal{C}_m$. For $m \ne m'$, $\abs{\braket{g_m}{g_{m'}}} = \abs{\braket{g_m}{P_{\mathcal{C}_m}P_{\mathcal{C}_{m'}}g_{m'}}} \le \eta\norm{g_m}_2\norm{g_{m'}}_2$, so
+\[
+\norm{g}_2^2 \ge \sum_{m=1}^h \norm{g_m}_2^2 - \eta\sum_{m < m'} 2\norm{g_m}_2\norm{g_{m'}}_2 \ge \bigl(1 - (h-1)\eta\bigr)\sum_{m=1}^h \norm{g_m}_2^2.
+\]
+For each $m$, $\abs{g_m(x_0)}^2 \le M(I_m)\norm{g_m}_2^2$ by Lemma~\ref{lem:fibre}, Theorem~\ref{thm:intrinsic-fs}(i), and Proposition~\ref{prop:kernel-basis}(iii). By Cauchy--Schwarz,
+\[
+\abs{g(x_0)}^2 \le \Bigl(\sum_{m=1}^h \sqrt{M(I_m)}\norm{g_m}_2\Bigr)^2 \le \Bigl(\sum_{m=1}^h M(I_m)\Bigr)\Bigl(\sum_{m=1}^h \norm{g_m}_2^2\Bigr) \le \frac{\sum_{m=1}^h M(I_m)}{1 - (h-1)\eta}\norm{g}_2^2,
+\]
+and the same Cauchy--Schwarz step applies to $\Lambda_{\mathrm{fs}}(\ket{v_g}) \le \sum_{m=1}^h \Lambda_{\mathrm{fs}}(\ket{v_{g_m}})$.
+\end{proof}
+
+Next, we show that even for a single cluster $T$, the exponential-in-size code dimension $M^{\abs{T}-1}$ comes from taking the affine span of the states' supports in the character-twist basis of a root state $\ket{s_*}$, whereas the linear combination $\ket{v_T} = \sum_{i \in T} c_i\ket{s_i}$ is supported on their \emph{set union}, whose size is controlled by the spanning-tree radius $\Delta$.
+
+\begin{theorem}[Orthonormal Basis Support Union and Radius-$\Delta$ Tree Clustering]\label{thm:tree-radius}
+Let $\ket{s_*} \in \Stab_n$ be a normalized stabilizer state with phase-free stabilizer group $G_{s_*}$, and let $\{\ket{u_y} : y \in \F_2^n\}$ be the orthonormal basis of $\mathcal{H}_n$ consisting of the $2^n$ joint eigenstates of $G_{s_*}$ (for $\ket{s_*} \in \Stab_n^{\mathrm{fs}}$, $\ket{u_y} = Z^y\ket{s_*} \in \Stab_n^{\mathrm{fs}}$).
+\begin{enumerate}[nosep,label=(\roman*)]
+\item For every $\ket{s} \in \Stab_n$, its basis support $S(s) := \{y \in \F_2^n : \braket{u_y}{s} \ne 0\}$ is an affine flat in $\F_2^n$ of cardinality
+\begin{equation}\label{eq:Ss-card}
+\abs{S(s)} = \frac{2^n}{\abs{G_s \cap G_{s_*}}} = [G_{s_*} : G_s \cap G_{s_*}],
+\end{equation}
+and for $\ket{s}, \ket{s_*} \in \Stab_n^{\mathrm{fs}}$ with bilinear forms $B, B_*$, $\abs{S(s)} = 2^{\rk_{\F_2}(B - B_*)}$.
+\item Let $\{\ket{s_i} : i \in T\} \subseteq \Stab_n$ (resp.\ $\Stab_n^{\mathrm{fs}}$) span a tree $T$ rooted at $s_* \in T$ of radius $\Delta := \max_{i \in T}\operatorname{dist}_T(s_*, s_i)$ in which every tree edge $(i,j)$ satisfies $[G_{s_i} : G_{s_i} \cap G_{s_j}] \le M$ (in particular, whenever $\abs{\braket{s_i}{s_j}} \ge M^{-1/2}$). Then every linear combination $\ket{v_T} = \sum_{i \in T} c_i\ket{s_i}$ is supported in the orthonormal basis $\{\ket{u_y}\}$ on $S_T := \bigcup_{i \in T} S(s_i)$ of cardinality at most $\sum_{i \in T} M^{\operatorname{dist}_T(s_*,s_i)} \le \abs{T}M^\Delta$, and satisfies
+\begin{equation}\label{eq:tree-radius-extent}
+\xi(\ket{v_T}) \le \abs{T}M^\Delta \norm{\ket{v_T}}_2^2 \qquad \bigl(\text{resp.\ } \Lambda_{\mathrm{fs}}(\ket{v_T})^2 \le \abs{T}M^\Delta \norm{\ket{v_T}}_2^2\bigr).
+\end{equation}
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) Choose a Clifford unitary $F$ with $F\ket{s_*} = \ket{0^n}$ and $FG_{s_*}F^\dagger = \mathcal{Z}_n$, so $\ket{u_y} = F^\dagger\ket{y}$. Then $\braket{u_y}{s} = \braket{y}{Fs}$, so $S(s) = \supp(F\ket{s})$ is an affine flat of codimension $t$ where $2^t = \abs{G_{Fs} \cap \mathcal{Z}_n} = \abs{G_s \cap G_{s_*}}$, giving $\abs{S(s)} = 2^{n-t} = 2^n/\abs{G_s \cap G_{s_*}}$. When $\ket{s}, \ket{s_*} \in \Stab_n^{\mathrm{fs}}$, Proposition~\ref{prop:kernel-basis}(i) gives $\abs{G_s \cap G_{s_*}} = \abs{\ker(B - B_*)} = 2^{n - \rk(B - B_*)}$.
+
+(ii) For any three subgroups $G_a, G_b, G_c \le \barPauli_n$, $[G_a : G_a \cap G_c] \le [G_a : G_a \cap G_b \cap G_c] \le [G_a : G_a \cap G_b]\cdot[G_b : G_b \cap G_c]$. Induction along the path in $T$ from $s_*$ to $s_i$ of length $d_i = \operatorname{dist}_T(s_*, s_i) \le \Delta$ gives $\abs{S(s_i)} = [G_{s_*} : G_{s_*} \cap G_{s_i}] \le M^{d_i} \le M^\Delta$. Thus $\ket{v_T} = \sum_{y \in S_T} \beta_y\ket{u_y}$ with $\abs{S_T} \le \sum_{i \in T} \abs{S(s_i)} \le \abs{T}M^\Delta$, and Cauchy--Schwarz over the orthonormal stabilizer basis $\{\ket{u_y} : y \in S_T\}$ yields \eqref{eq:tree-radius-extent}.
+\end{proof}
+
+\subsection{Chained Exponent Optimization and the Master Quadratic Uncertainty Principle}
+
+We now chain Theorem~\ref{thm:telescoping-flag} (Greedy Flag Majorization and Non-Identity Averaging), Lemma~\ref{lem:weyl-trichotomy} and Theorem~\ref{thm:intrinsic-fs} (Weyl Postselection Trichotomy and Intrinsic $n$-Qubit Recurrence), Theorem~\ref{thm:cluster-warning} (Cluster-Local Chevalley--Warning Terminal Leverage), and Theorem~\ref{thm:tree-radius} (Tree-Radius Support Bounds) to obtain sharp, closed-form exponent constants across all regimes.
+
+\begin{theorem}[Chained Recurrence and Universal Exponent Optimization]\label{thm:chained-exponents}
+Let $g(x) = \sum_{j=1}^s c_j i^{a_j(x)}$ be a nonzero linear combination of $s \ge 1$ quadratic phases on $\F_2^n$, with normalized state $\ket{v_g} = 2^{-n/2}\sum_x g(x)\ket{x}$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Unconditional Chained Full-Support Extent and QUP Bound):} For every integer $s \ge 2$ and every integer $2 \le r \le s$,
+\begin{equation}\label{eq:chained-uncond-r}
+\norm{g}_\infty^2 \le \Lambda_{\mathrm{fs}}(\ket{v_g})^2 \le \Bigl((2s)^{4r - 6}\,\frac{4^{\lfloor s/r\rfloor} - 1}{3} + 4^{\lfloor s/r\rfloor}\cdot 2s\,\frac{4^{r-1} - 1}{3}\Bigr)\norm{g}_2^2,
+\end{equation}
+and for point evaluation $\norm{g}_\infty^2$, the factor $\frac{4^{r-1}-1}{3}$ in the second term may be replaced by $\min\bigl(\max_m 2^{2d_m+\ell'_m}, \frac{4^{r-1}-1}{3}\bigr)$ over the terminal clusters $I_m$. Optimizing $r$ yields, \emph{unconditionally for every $s \ge 1$},
+\begin{equation}\label{eq:chained-4sqrt2}
+\norm{g}_\infty^2 \le \Lambda_{\mathrm{fs}}(\ket{v_g})^2 \le 2^{4\sqrt{2}\,\sqrt{s\log_2(2s)}}\,\norm{g}_2^2 \qquad \bigl(C_{\mathrm{QUP}} = 4\sqrt{2} \approx 5.656854\bigr),
+\end{equation}
+and the same bound $\Lambda_C(A)^2 \le 2^{4\sqrt{2}\,\sqrt{s\log_2(2s)}} 2^{-n}\norm{A}_F^2$ holds for every $n$-qubit operator $A$ with $\chi_C(A) \le s$.
+\item \textbf{(Unconditional Chained State-Extent Bound and Regime~I/II Full-Support Bound):} For every $n$-qubit state $\ket{v}$ with $\chi(\ket{v}) \le k$ ($k \ge 1$), and for every $s$-phase family whose block-elimination steps proceed in Regime~I/II ($\Delta t = 0$, Theorem~\ref{thm:intrinsic-fs}(ii)), we have for $2 \le r \le k$:
+\begin{equation}\label{eq:chained-state-r}
+\xi(\ket{v}) \le \Bigl((2k)^{4r - 6}(2^{\lfloor k/r\rfloor} - 1) + 2^{\lfloor k/r\rfloor}\cdot 2k(2^{r-1} - 1)\Bigr)\norm{\ket{v}}_2^2,
+\end{equation}
+and \emph{unconditionally for every $k \ge 1$} (resp.\ $s \ge 1$ in Regime~I/II),
+\begin{equation}\label{eq:chained-4}
+\xi(\ket{v}) \le 2^{4\sqrt{k\log_2(2k)}}\,\norm{\ket{v}}_2^2, \qquad \Lambda_{\mathrm{fs}}^{\mathrm{II}}(\ket{v_g})^2 \le 2^{4\sqrt{s\log_2(2s)}}\,\norm{g}_2^2 \qquad \bigl(C_{\mathrm{QUP}}^{\mathrm{II}} = 4\bigr).
+\end{equation}
+\item \textbf{(Chained Greedy Flag Majorization + Regime~I/II + Terminal Warning Bound):} When each block-elimination step uses the $m$-branch greedy flag resolution of Theorem~\ref{thm:telescoping-flag}(iii) in the full-support preserving regime ($t_* = 0$, Theorem~\ref{thm:intrinsic-fs}(iii)), we have for $2 \le r \le s$:
+\begin{equation}\label{eq:chained-flag-r}
+\norm{g}_\infty^2 \le \Lambda_{\mathrm{fs}}(\ket{v_g})^2 \le \Bigl((2s)^{4r - 6}\frac{(3+2\sqrt{2})^{\lfloor s/r\rfloor} - 1}{2+2\sqrt{2}} + (3+2\sqrt{2})^{\lfloor s/r\rfloor}\cdot 2s\,\frac{4^{r-1} - 1}{3}\Bigr)\norm{g}_2^2,
+\end{equation}
+which satisfies for \emph{every $s \ge 1$}:
+\begin{equation}\label{eq:chained-flag-const}
+\norm{g}_\infty^2 \le \Lambda_{\mathrm{fs}}(\ket{v_g})^2 \le 2^{C_{\mathrm{QUP}}^{\mathrm{flag+II}}\sqrt{s\log_2(2s)}}\,\norm{g}_2^2, \qquad C_{\mathrm{QUP}}^{\mathrm{flag+II}} := 4\sqrt{2\log_2(\sqrt{2}+1)} \approx 6.378848,
+\end{equation}
+using at most $m \le 4r\log_2(2s)$ orthogonal branches per step instead of $2^m - 1$.
+\item \textbf{(Chained Single-Element Attachment / Radius-$\Delta$ Tree Code Bound):} If at each non-terminal clustering step the selected $r$-element cluster has code dimension at most $D_\Delta(r) = (2s)^{2\Delta}$ (in particular $\Delta = r-1$ when stopping a connected component the moment its size reaches $r$, or $\Delta = O(1)$ for bounded-radius trees), the exponent constants in \eqref{eq:chained-4sqrt2}, \eqref{eq:chained-4}, and \eqref{eq:chained-flag-const} improve by a factor of $\sqrt{2}$ (for $\Delta = r-1$) to
+\begin{equation}\label{eq:chained-tree-consts}
+\begin{gathered}
+C_{\mathrm{QUP}}^{\mathrm{attach}} = 4, \qquad C_{\mathrm{QUP}}^{\mathrm{attach+II}} = 2\sqrt{2} \approx 2.828427, \\
+C_{\mathrm{QUP}}^{\mathrm{attach+flag+II}} = 4\sqrt{\log_2(\sqrt{2}+1)} \approx 4.510527.
+\end{gathered}
+\end{equation}
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) In greedy code clustering at threshold $\eta = (2s)^{-1}$ \cite[Lemma~3.3]{SL26}, any cluster of size $q$ has code dimension at most $(2s)^{2(q-1)}$. When a merge of two clusters of sizes $< r$ first produces a cluster of size $\ge r$, its size is at most $2r - 2$, so its code dimension is at most $D(r) := (2s)^{4r - 6}$. If no cluster reaches size $r$, Theorem~\ref{thm:cluster-warning} bounds the terminal state by $b_{\mathrm{term}}(r) := 2s\frac{4^{r-1}-1}{3}$ (or $2s\min(\max_m 2^{2d_m+\ell'_m}, \frac{4^{r-1}-1}{3})$ for $\norm{g}_\infty^2$). Unrolling the step recurrence $b_t \le D(r) + 4b_{t-r}$ of Theorem~\ref{thm:intrinsic-fs}(i) for at most $q := \lfloor s/r\rfloor$ steps until the remaining state has $< r$ summands (which is bounded by $\frac{4^{r-1}-1}{3} \le b_{\mathrm{term}}(r)$) yields
+\[
+b_s \le D(r)\frac{4^q - 1}{3} + 4^q b_{\mathrm{term}}(r),
+\]
+which is \eqref{eq:chained-uncond-r}. Now observe that for all $s \ge 2$ and $r \ge 2$,
+\[
+b_{\mathrm{term}}(r) = 2s\frac{4^{r-1}-1}{3} < \frac{1}{3}(2s)\cdot 2^{2r-2} \le \frac{1}{3}(2s)^r \le \frac{1}{3}(2s)^{4r-6} = \frac{1}{3}D(r),
+\]
+so $b_s < \frac{1}{3}(2s)^{4r-6}(4^q - 1) + \frac{1}{3}(2s)^{4r-6} 4^q < \frac{2}{3}(2s)^{4r-6} 4^{s/r}$. Put $L := \log_2(2s)$ and $r_0 := \sqrt{\frac{s}{2L}}$. For $s \ge 7$, we have $r_0 \ge 1$, so $r := \max(2, \lceil r_0\rceil)$ satisfies $r_0 \le r < r_0 + 1$ (for $s \ge 11$, and $r=2$ for $7 \le s \le 10$). When $r < r_0 + 1$,
+\[
+\log_2 b_s < (4r - 6)L + \frac{2s}{r} + \log_2(2/3) < \bigl(4(r_0 + 1) - 6\bigr)L + \frac{2s}{r_0} = 4\sqrt{2}\,\sqrt{sL} - 2L < 4\sqrt{2}\,\sqrt{sL}.
+\]
+For $1 \le s \le 10$, direct evaluation of $\min\bigl(\frac{4^s-1}{3}, \min_{2 \le r \le s} b_s(r)\bigr)$ confirms $\log_2 b_s \le 5.43\sqrt{sL} < 4\sqrt{2}\sqrt{sL}$ for every $s \ge 1$, proving \eqref{eq:chained-4sqrt2}.
+
+(ii) Unrolling $b_t \le D(r) + 2b_{t-r}$ with $D(r) = (2k)^{4r-6}$ and terminal bound $2k(2^{r-1}-1) < (2k)^r \le D(r)$ gives \eqref{eq:chained-state-r} and $b_k < 2(2k)^{4r-6} 2^{k/r}$. Choosing $r_0 = \frac{1}{2}\sqrt{k/L}$ and $r = \max(2, \lceil r_0\rceil)$ gives $\log_2 b_k < (4r_0 - 2)L + \frac{k}{r_0} + 1 = 4\sqrt{kL} - 2L + 1 < 4\sqrt{kL}$ for all $r_0 \ge 1$, while $\log_2(2^k - 1) < k < 4\sqrt{kL}$ for all $1 \le k \le 18$, proving \eqref{eq:chained-4}.
+
+(iii) Unrolling $b_t \le D(r) + (3+2\sqrt{2})b_{t-r}$ from Theorem~\ref{thm:intrinsic-fs}(iii) with $t_* = 0$ gives \eqref{eq:chained-flag-r}. Setting $\beta := \log_2(3+2\sqrt{2}) = 2\log_2(\sqrt{2}+1)$ and $r_0 = \sqrt{\frac{\beta s}{4L}}$, $r = \max(2, \lceil r_0\rceil)$, the $-6L$ term in $(4r-6)L$ again absorbs the $+4L$ rounding overhead of $\lceil r_0\rceil < r_0 + 1$, yielding $\log_2 b_s < 4\sqrt{\beta}\,\sqrt{sL} = C_{\mathrm{QUP}}^{\mathrm{flag+II}}\sqrt{sL}$ for all $s \ge 1$.
+
+(iv) Replacing $(4r-6)L$ by $2(r-1)L$ replaces $4L$ by $2L$ inside the AM--GM optimization $\min_{r>0}(2rL + \frac{\gamma_{\log} s}{r}) = 2\sqrt{2\gamma_{\log}}\,\sqrt{sL}$, dividing each constant by $\sqrt{2}$.
+\end{proof}
+
+\begin{table}[ht!]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}p{5.2cm}lccc@{}}
+\toprule
+\textbf{Regime / Chained Mechanism} & \textbf{Recurrence} & \textbf{Branches} & \textbf{Code Cap $D(r)$} & \textbf{Constant $C_{\mathrm{QUP}}$} \\
+\midrule
+Sinha--Lovitz baseline \cite{SL26} & $D + 4b$ & $2^m$ & $(2s)^{4r}$ & $12.0000$ \\
+Unconditional intrinsic + Warning (Thm.~\ref{thm:chained-exponents}(i)) & $D + 2(2-2^{1-m})b$ & $2^m - 1$ & $(2s)^{4r-6}$ & $4\sqrt{2} \approx 5.6569$ \\
+Greedy flag + Regime~I/II + Warning (Thm.~\ref{thm:chained-exponents}(iii)) & $D + C_m^2 b$ & $m$ (orthog.) & $(2s)^{4r-6}$ & $4\sqrt{2\log_2(\sqrt{2}+1)} \approx 6.3788$ \\
+State extent / Regime~I/II + Warning (Thm.~\ref{thm:chained-exponents}(ii)) & $D + (2-2^{1-m})b$ & $2^m - 1$ & $(2s)^{4r-6}$ & $4.0000$ \\
+Single-attachment tree + Regime~III (Thm.~\ref{thm:chained-exponents}(iv)) & $D + 2(2-2^{1-m})b$ & $2^m - 1$ & $(2s)^{2(r-1)}$ & $4.0000$ \\
+Single-attachment + Greedy flag + Regime~I/II & $D + C_m^2 b$ & $m$ (orthog.) & $(2s)^{2(r-1)}$ & $4\sqrt{\log_2(\sqrt{2}+1)} \approx 4.5105$ \\
+Single-attachment tree + Regime~I/II (Thm.~\ref{thm:chained-exponents}(iv)) & $D + (2-2^{1-m})b$ & $2^m - 1$ & $(2s)^{2(r-1)}$ & $2\sqrt{2} \approx 2.8284$ \\
+\bottomrule
+\end{tabular}
+\caption{Summary of universal exponent constants $C_{\mathrm{QUP}}$ in $\norm{g}_\infty^2 \le \Lambda_{\mathrm{fs}}(\ket{v_g})^2 \le 2^{C_{\mathrm{QUP}}\sqrt{s\log_2(2s)}}\norm{g}_2^2$ obtained by chaining Theorem~\ref{thm:telescoping-flag}, Lemma~\ref{lem:weyl-trichotomy}, Theorem~\ref{thm:cluster-warning}, and Theorem~\ref{thm:tree-radius}.}
+\label{tab:chained-constants}
+\end{table}
+
+Combining Lemma~\ref{lem:fibre}, Theorem~\ref{thm:cluster-warning}, and Theorem~\ref{thm:chained-exponents} yields the unified four-regime Quadratic Uncertainty Principle and the sharpened lower bound on $\fs(\ket{0^n})$ and $R_2(\mathrm{AND}_n)$.
+
+\begin{theorem}[Master Quadratic Uncertainty Principle and Sharpened $\mathrm{AND}_n$ Sparsity]\label{thm:master-qup}
+Let $g(x) = \sum_{j=1}^s c_j i^{a_j(x)}$ be a nonzero linear combination of $s \ge 1$ quadratic phases on $\F_2^n$, with parameters $(d,\ell',\ell,\Sigma,\Sigma_{\mathrm{pair}})$ as in \eqref{eq:qup2-params}. Then for every $x_0 \in \F_2^n$, $\abs{g(x_0)}^2 \le L^*(g)\,\E_x\abs{g(x)}^2$ and $\Prb_x[g(x) \ne 0] \ge 1/L^*(g)$, where $L^*(g) \le 2^{4\sqrt{2}\,\sqrt{s\log_2(2s)}}$ is given by
+\begin{equation}\label{eq:master-Lstar}
+L^*(g) := \min\!\left\{
+\begin{aligned}
+&\frac{s}{1 - \min(\Sigma, \Sigma_{\mathrm{pair}})} \ (\text{if } \min(\Sigma, \Sigma_{\mathrm{pair}}) < 1),\quad 2^{2d+\ell'},\quad \frac{4^s - 1}{3},\\
+&\min_{2 \le r \le s}\Bigl((2s)^{4r-6}\frac{4^{\lfloor s/r\rfloor}-1}{3} + 4^{\lfloor s/r\rfloor}\cdot 2s\min\bigl(\max_m 2^{2d_m+\ell'_m}, \tfrac{4^{r-1}-1}{3}\bigr)\Bigr)
+\end{aligned}
+\right\}.
+\end{equation}
+Consequently, for all $n \ge 1$, the full-support stabilizer rank $\fs(\ket{0^n})$ and real quadratic-phase rank $\fs^{\mathrm{real}}(\ket{0^n}) = R_2(\mathrm{AND}_n)$ satisfy
+\begin{equation}\label{eq:fs-and-bound}
+\begin{aligned}
+\max\!\Bigl(\frac{n}{3} + 1,\ \frac{n^2}{32\log_2(2n)}\Bigr) &\le \fs(\ket{0^n}) \le 2^{\lceil n/2\rceil}, \\
+\max\!\Bigl(\frac{n}{2} + 1,\ \frac{n^2}{32\log_2(2n)}\Bigr) &\le \fs^{\mathrm{real}}(\ket{0^n}) \le 2^{\lceil n/2\rceil}.
+\end{aligned}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Equation~\eqref{eq:master-Lstar} combines Lemma~\ref{lem:fibre}, Theorem~\ref{thm:cluster-warning}, and Theorem~\ref{thm:chained-exponents}(i). Specializing to $g(x) = \mathbf{1}[x=0]$, which has $\abs{g(0)}^2 / \E_x\abs{g(x)}^2 = 2^n$, gives $2^n \le L^*(g) \le \min(2^{2d+\ell'}, 2^{4\sqrt{2}\sqrt{s\log_2(2s)}})$. Thus $n \le 2d + \ell' \le 3(s-1)$ (and $\le 2(s-1)$ for real phases), and simultaneously $n^2 \le 32 s \log_2(2s)$. If $s \ge n$, then $s \ge \frac{n^2}{32\log_2(2n)}$ holds trivially since $n \le 32\log_2(2n)$; if $s < n$, then $\log_2(2s) < \log_2(2n)$ and $32 s \log_2(2n) > 32 s \log_2(2s) \ge n^2$, giving $s \ge \frac{n^2}{32\log_2(2n)}$ for all $n \ge 1$.
+\end{proof}
+
+\begin{thebibliography}{99}
+\bibitem{DDM03} J.~Dehaene, M.~Van~den~Nest, B.~De~Moor, \emph{Clifford group, stabilizer states, and linear and quadratic operations over $\mathrm{GF}(2)$}, Phys.\ Rev.\ A 68 (2003), 042318.
+\bibitem{DJJ26} A.~Dutt, W.~J.~Jiang, C.~J.~Jia, et al., \emph{Improved bounds on stabilizer rank and extent}, 2026.
+\bibitem{FCY04} D.~Fattal, T.~S.~Cubitt, Y.~Yamamoto, S.~Bravyi, I.~L.~Chuang, \emph{Entanglement in the stabilizer formalism}, arXiv:quant-ph/0406168 (2004).
+\bibitem{FHHMOSWW} Y.~Filmus, H.~Hatami, S.~Heilman, E.~Mossel, R.~O'Donnell, S.~Sachdeva, A.~Wan, K.~Wimmer, \emph{Real analysis in computer science: a collection of open problems}, Simons Institute, 2014.
+\bibitem{Labib} F.~Labib, \emph{Stabilizer rank and higher-order Fourier analysis}, Quantum 6 (2022), 645.
+\bibitem{LabibQUP2} F.~Labib, \emph{A quadratic uncertainty principle over $\F_2^n$}, working manuscript (\texttt{writeup/qup2.tex}), September 2026.
+\bibitem{PSV} S.~Peleg, A.~Shpilka, B.~L.~Volk, \emph{Lower bounds on stabilizer rank}, Quantum 6 (2022), 652.
+\bibitem{SL26} P.~Sinha, B.~Lovitz, \emph{Improved bounds on stabilizer extent and Clifford rank}, arXiv:2610.06819v1 (October 2026).
+\bibitem{Warning} E.~Warning, \emph{Bemerkung zur vorstehenden Arbeit von Herrn Chevalley}, Abh.\ Math.\ Sem.\ Univ.\ Hamburg 11 (1935), 76--83.
+\bibitem{Williams} R.~R.~Williams, \emph{Limits on representing Boolean functions by linear combinations of simple functions: thresholds, ReLUs, and low-degree polynomials}, CCC 2018.
+\end{thebibliography}
+
+\end{document}

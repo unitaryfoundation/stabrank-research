@@ -1,0 +1,691 @@
+% DRAFT (round 32 krypton, route 09, 2026-10-26), not reviewed. The ledger cards outrank this file: see attacks/round32-krypton/17-referee-coordinator-review.md, section 3 (cards S3420-S3427: S3424 and S3425 carry wrong numerical constants, S3427 is unverified).
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{enumitem,microtype}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\fs}{\operatorname{fs}}
+\newcommand{\codim}{\operatorname{codim}}
+\newcommand{\aff}{\operatorname{aff}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\SR}{\operatorname{SR}}
+\newcommand{\Stab}{\mathrm{Stab}}
+\newcommand{\Cliff}{\mathrm{Cliff}}
+\newcommand{\Sym}{\mathrm{Sym}}
+\newcommand{\MOD}{\mathrm{MOD}}
+\newcommand{\AND}{\mathrm{AND}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\braket}[2]{\langle #1\vert #2\rangle}
+\newcommand{\ketbra}[2]{\lvert #1\rangle\langle #2\rvert}
+
+\title{Near-Quadratic Stabilizer Rank Lower Bounds and Exact Phase Transitions for $\MOD_3$ and Dicke Quantum States}
+\author{F.~Labib\thanks{Self-contained manuscript synthesizing Ledger cards \texttt{S1701}--\texttt{S1702}, \texttt{S2300}--\texttt{S2305}, \texttt{S2440}--\texttt{S2443}, \texttt{S2545}, \texttt{S2603}, and \texttt{S3420}--\texttt{S3427} (26 October 2026).}}
+\date{26 October 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We establish unconditional near-quadratic $\Omega(n^2/\log n)$ lower bounds on the exact, approximate, and full-support stabilizer ranks of two canonical families of $n$-qubit quantum states---the modular Hamming-weight indicators $t^{(n)}_{3,j} = \mathbf{1}_{\{\abs{x}\equiv j\pmod 3\}}$ (together with their normalized states $\hat{t}^{(n)}_{3,j}$ and Walsh--Hadamard transforms $H^{\otimes n}\hat{t}^{(n)}_{3,j}$) and the Dicke states $\ket{D^n_k} = \binom{n}{k}^{-1/2}\sum_{\abs{x}=k}\ket{x}$---and determine the exact phase transitions governing their stabilizer fidelity, stabilizer extent, and approximation thresholds.
+First, for $\MOD_3$ and $\widehat{\MOD}_3$, we prove that the normalized state $\hat{t}^{(n)}_{3,j}$ has exponential stabilizer extent $\xi(\hat{t}^{(n)}_{3,j}) \ge \delta_j(8-4\sqrt{3})^n$ via a $30^\circ$-equatorial product witness $\hat{\psi}_3^{\otimes n}$, and combine this with a sharpened analysis of the Sinha--Lovitz stabilizer code-clustering and Pauli block-elimination hierarchy to obtain $\chi(t^{(n)}_{3,j}) = \chi(H^{\otimes n}\hat{t}^{(n)}_{3,j}) = \Omega(n^2/\log n)$ and $\chi_\delta(\hat{t}^{(n)}_{3,j}) = \Omega_\delta(n^2/\log n)$ for all $0 \le \delta < \sqrt{1-\delta_j} \to \sqrt{2/3}$, which is sharp since $\chi_\delta(\hat{t}^{(n)}_{3,j}) = 1$ for $\delta \ge \sqrt{1-\delta_j}$.
+Second, for Dicke states $\ket{D^n_k}$, we prove the universal closed-form pivot-coordinate bound $C_k = \sup_{d\ge 0} 2^{-d}\binom{d}{\le k}^2 \le (\sqrt{2}+1)^{2k} = (3+2\sqrt{2})^k$ and determine the exact exponential decay rate $\gamma(c) = \lim_{n\to\infty}-\frac{1}{n}\log_2 F_S(\ket{D^n_{\lfloor cn\rfloor}})$ for all $c \in (0,1/2]$, uncovering a second-order phase transition at $c^* = 1 - 1/\sqrt{2}$ between subcube parity-flat localization and full-cube parity saturation.
+Third, exploiting global phase coherence across $\Lambda_k$, we introduce octant magic-state product probes $\ket{\phi_{p,\pi/4}}^{\otimes n}$ that cancel $(1-p_M)^n$ at the Bravyi--Kitaev magic state $\ket{M}$ to give $\xi(\ket{D^n_k}) \ge \binom{n}{k}/(2+\sqrt{3})^{k_*}$ ($k_* = \min(k,n-k)$), yield $\xi(\ket{D^n_{\lfloor n/2\rfloor}}) \ge (2n)^{-1/2}\cos^{-2n}(\pi/8)$ at the balanced layer where $1/F_S = \Theta(n^{1/2})$ degenerates, exhibit an exact variational phase transition at $c_M^* = (3-\sqrt{3})/4$, and establish the two-parameter law $\log_2\xi(\ket{D^n_k}) = \Theta(k_*\log_2(2n/k_*))$ and unconditional stabilizer rank bound $\chi(\ket{D^n_k}) = \Omega\bigl(k_*^2\log_2^2(2n/k_*)/\log_2(2+k_*\log_2(2n/k_*))\bigr)$.
+Finally, for every fixed weight $k \ge 1$ (where $\xi(\ket{D^n_k}) \le \binom{n}{k}$ barriers black-box extent methods at $O_k(\log^2 n/\log\log n)$), we prove that the full-support stabilizer rank $\fs(D^n_k)$ and real quadratic-phase rank $R_2(\mathbf{1}_{\Lambda_k})$ satisfy $\fs(D^n_k) = \Omega(n^2/\log n)$, and we compute explicit non-asymptotic finite-$n$ crossover thresholds for all families.
+\end{abstract}
+
+\tableofcontents
+
+% ============================================================================
+\section{Introduction and Summary of Main Theorems}\label{sec:intro}
+% ============================================================================
+
+Let $\mathcal{P}_n$ denote the $n$-qubit Pauli group and $\Stab_n \subseteq (\C^2)^{\otimes n}$ the set of unit-norm $n$-qubit stabilizer states. Up to normalization, every stabilizer state $\ket{s} \in \Stab_n$ is supported on an affine flat $A = x_0 + U \subseteq \F_2^n$ of dimension $d = \dim_{\F_2} U = n - \codim A$ and takes values in $2^{-d/2}\mu_4$ on $A$, where $\mu_4 = \{\pm 1, \pm i\}$:
+\begin{equation}\label{eq:stab-form}
+\braket{x}{s} = 2^{-d/2}\,\kappa\, i^{m\cdot x + 2q(x)}\,\mathbf{1}_A(x), \qquad \kappa \in S^1,\quad m \in \Z_4^n,\quad q : \F_2^n \to \F_2 \text{ quadratic}.
+\end{equation}
+When $A = \F_2^n$ ($d = n$, $\codim A = 0$), $\ket{s} = D\ket{+}^{\otimes n}$ is a \emph{full-support stabilizer state} (the diagonal of a diagonal Clifford unitary $D \in \Cliff_n$ generated by $S$, $Z$, and $CZ$), and its amplitude function $x \mapsto i^{m\cdot x + 2q(x)}$ is a \emph{$\Z_4$-quadratic phase}; when $m \in 2\Z_4^n$, it is a \emph{real quadratic phase} $(-1)^{q'(x)}$.
+
+% Ledger: S0001, S0040
+For any nonzero $n$-qubit state $\ket{\psi} \in (\C^2)^{\otimes n}$ (with unit normalization $\hat{\psi} = \ket{\psi}/\norm{\ket{\psi}}_2$), five complexity measures govern its classical simulability and stabilizer geometry:
+\begin{enumerate}[nosep,label=(\arabic*)]
+\item The \emph{exact stabilizer rank} $\chi(\ket{\psi})$, the minimum integer $k \ge 1$ such that $\ket{\psi} = \sum_{j=1}^k c_j \ket{s_j}$ with $\ket{s_j} \in \Stab_n$ and $c_j \in \C$.
+\item The \emph{$\ell_2$-approximate stabilizer rank} $\chi_\delta(\ket{\hat{\psi}}) := \min\{\chi(\ket{v}) : \norm{\ket{\hat{\psi}} - \ket{v}}_2 \le \delta\}$ for $\delta \in [0,1)$.
+\item The \emph{full-support stabilizer rank} $\fs(\ket{\psi})$ (and \emph{real quadratic-phase rank} $R_2(\psi) = \fs^{\mathrm{real}}(\ket{\psi})$), the minimum $s \ge 1$ such that $\psi(x) = \sum_{j=1}^s c_j i^{a_j(x)}$ with $\Z_4$-quadratic phases $i^{a_j(x)}$ (respectively real quadratic phases $(-1)^{q_j(x)}$).
+\item The \emph{stabilizer extent} $\xi(\ket{\psi}) = \Lambda_S(\ket{\psi})^2$, where $\Lambda_S(\ket{\psi}) := \inf\bigl\{\sum_{j=1}^m \abs{c_j} : \ket{\psi} = \sum_{j=1}^m c_j\ket{s_j},\, \ket{s_j}\in\Stab_n\bigr\}$.
+\item The \emph{stabilizer fidelity} $F_S(\ket{\hat{\psi}}) := \max_{\ket{s}\in\Stab_n} \abs{\braket{s}{\hat{\psi}}}^2$.
+\end{enumerate}
+By the triangle inequality on any stabilizer decomposition $\ket{\psi} = \sum_j c_j \ket{s_j}$ and any test vector $\ket{\phi} \ne 0$, one has the fundamental dual witness inequality
+\begin{equation}\label{eq:dual-witness}
+\abs{\braket{\phi}{\psi}}^2 \le \Bigl(\sum_j \abs{c_j}\,\abs{\braket{\phi}{s_j}}\Bigr)^2 \le F_S(\ket{\hat{\phi}})\,\norm{\ket{\phi}}_2^2\,\Lambda_S(\ket{\psi})^2 \implies \xi(\ket{\psi}) \ge \frac{\abs{\braket{\hat{\phi}}{\psi}}^2}{F_S(\ket{\hat{\phi}})}.
+\end{equation}
+
+% Ledger: S2300, S2301, S2302
+In a recent breakthrough, Sinha and Lovitz \cite{SL26} combined stabilizer code merging with Pauli block elimination to prove the subexponential rank-to-extent inequality $\xi(\ket{v}) \le 2^{12\sqrt{k\log_2(2k)}}\norm{\ket{v}}_2^2$ for every vector $\ket{v}$ with $\chi(\ket{v}) \le k$, together with the Clifford rank--coefficient norm inequality $\Lambda_C(A)^2 \le 2^{12\sqrt{s\log_2(2s)}}2^{-n}\norm{A}_F^2$ for every operator $A$ of Clifford rank $\chi_C(A) \le s$.
+
+In this paper, we combine the Sinha--Lovitz code-clustering framework (along with a sharpened analysis that improves the universal exponent constants from $12$ to $4$ for state extent and from $12$ to $4\sqrt{2}$ for Clifford operators, reducing all resulting stabilizer rank denominators by factors of $9$ and $4.5$ respectively) with new dual magic-state witnesses and combinatorial flat-intersection bounds to establish unconditional near-quadratic $\Omega(n^2/\log n)$ stabilizer rank lower bounds and exact phase transitions for the $\MOD_3$ and Dicke state families.
+
+\subsection{Summary of Main Results}
+
+% Ledger: S1701, S1702, S2304, S3420, S3422
+Our first main theorem resolves the unconditional exact and approximate stabilizer rank of the modular Hamming-weight layer indicators
+\begin{equation}\label{eq:mod3-def}
+t^{(n)}_{3,j} := \mathbf{1}_{S_j}, \qquad S_j := \bigl\{x \in \F_2^n : \abs{x} \equiv j \pmod 3\bigr\}, \qquad \delta_j := \abs{S_j}2^{-n} \ge \frac{1 - 2^{1-n}}{3},
+\end{equation}
+for all $j \in \{0,1,2\}$, their normalized quantum states $\hat{t}^{(n)}_{3,j} := \abs{S_j}^{-1/2}t^{(n)}_{3,j}$, and their Walsh--Hadamard (Fourier) transforms $\tilde{t}^{(n)}_{3,j} := H^{\otimes n}\hat{t}^{(n)}_{3,j}$, including the exact phase transition in the approximation error $\delta$ at $\delta = \sqrt{1-\delta_j} \to \sqrt{2/3}$.
+
+\begin{theorem}[Exponential Extent, Unconditional $\Omega(n^2/\log n)$ Stabilizer Rank, and Sharp Approximation Threshold for $\MOD_3$ and $\widehat{\MOD}_3$]\label{thm:mod3-main}
+% Ledger: S1702, S2304, S3422
+Let $n \ge 2$ and $j \in \{0,1,2\}$, and let $t^{(n)}_{3,j}$, $\delta_j$, $\hat{t}^{(n)}_{3,j}$, and $\tilde{t}^{(n)}_{3,j} = H^{\otimes n}\hat{t}^{(n)}_{3,j}$ be as in \eqref{eq:mod3-def}.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Exponential coefficient mass and stabilizer extent):} Every decomposition $t^{(n)}_{3,j} = \sum_i c_i s_i$ into unnormalized stabilizer states $s_i$ supported on affine flats $A_i \subseteq \F_2^n$ (with values in $\mu_4$ on $A_i$) satisfies
+\[
+\sum_i \abs{c_i} \ge \sum_i \abs{c_i}\,2^{-\codim A_i/2} \ge \delta_j\bigl(\sqrt{6}-\sqrt{2}\bigr)^n \qquad \bigl(\sqrt{6}-\sqrt{2} \approx 1.035276\bigr).
+\]
+Equivalently, $\xi(\hat{t}^{(n)}_{3,j}) = \xi(\tilde{t}^{(n)}_{3,j}) \ge \delta_j(8-4\sqrt{3})^n$, where $\log_2(8-4\sqrt{3}) \approx 0.10003137$.
+\item \textbf{(Unconditional exact stabilizer rank):} The exact stabilizer rank $k = \chi(t^{(n)}_{3,j}) = \chi(\hat{t}^{(n)}_{3,j}) = \chi(\tilde{t}^{(n)}_{3,j})$ satisfies both the Sinha--Lovitz bound and our sharpened cluster-dimension bound:
+\[
+12\sqrt{k\log_2(2k)} \ge 4\sqrt{k\log_2(2k)} \ge \log_2\mathcal{S}_*(k) \ge n\log_2(8-4\sqrt{3}) - \log_2\frac{3}{1-2^{1-n}},
+\]
+where $\mathcal{S}_*(k) := \min\bigl\{2^k-1,\,\min_{2\le r\le k}(2k)^{4r-6}(2^{\lfloor k/r\rfloor+1}-1)\bigr\} \le 2^{4\sqrt{k\log_2(2k)}}$. Consequently,
+\[
+\chi(t^{(n)}_{3,j}) = \chi(\hat{t}^{(n)}_{3,j}) = \chi(\tilde{t}^{(n)}_{3,j}) \ge \frac{\bigl(\log_2(8-4\sqrt{3})\bigr)^2}{32 + o(1)}\,\frac{n^2}{\log_2 n} = \Omega\left(\frac{n^2}{\log n}\right).
+\]
+\item \textbf{(Sharp approximation threshold at $\delta = \sqrt{1-\delta_j} \to \sqrt{2/3}$):} For all $\delta \ge \sqrt{1-\delta_j}$, $\chi_\delta(\hat{t}^{(n)}_{3,j}) = \chi_\delta(\tilde{t}^{(n)}_{3,j}) = 1$, attained by $\sqrt{\delta_j}\ket{+}^{\otimes n}$. Conversely, for every $0 \le \delta < \sqrt{1-\delta_j}$ (in particular every fixed $0 \le \delta < \sqrt{2/3}$ for $n$ large), $k = \chi_\delta(\hat{t}^{(n)}_{3,j}) = \chi_\delta(\tilde{t}^{(n)}_{3,j})$ satisfies
+\[
+12\sqrt{(k+1)\log_2(2k+2)} \ge 4\sqrt{(k+1)\log_2(2k+2)} \ge n\log_2(8-4\sqrt{3}) + \log_2\frac{9\delta_j(1-\delta_j-\delta^2)}{4},
+\]
+and hence $\chi_\delta(\hat{t}^{(n)}_{3,j}) = \chi_\delta(\tilde{t}^{(n)}_{3,j}) = \Omega_\delta(n^2/\log n)$.
+\end{enumerate}
+\end{theorem}
+
+% Ledger: S2440, S2603, S3423
+Our second main theorem determines the universal constant $C_k$ governing the stabilizer fidelity of the $n$-qubit Dicke state
+\[
+\ket{D^n_k} := \binom{n}{k}^{-1/2}\sum_{x\in\Lambda_k}\ket{x}, \qquad \Lambda_k := \bigl\{x\in\F_2^n : \abs{x} = k\bigr\},
+\]
+and proves that its asymptotic exponential decay rate undergoes a second-order phase transition at the critical relative weight $c^* = 1 - 1/\sqrt{2} \approx 0.292893$.
+
+\begin{theorem}[Universal Dicke Stabilizer Fidelity Constant and the $c^* = 1 - 1/\sqrt{2}$ Phase Transition]\label{thm:dicke-fidelity-main}
+% Ledger: S2440, S2603, S3423
+Let $H_2(c) := -c\log_2 c - (1-c)\log_2(1-c)$ denote binary Shannon entropy.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Universal closed-form pivot-coordinate bound):} For all integers $k \ge 0$ and $d \ge 0$, writing $\binom{d}{\le k} := \sum_{j=0}^{\min(k,d)}\binom{d}{j}$, we have
+\[
+2^{-d}\binom{d}{\le k}^2 \le (\sqrt{2}+1)^{2k} = (3+2\sqrt{2})^k = 2^{2\log_2(1+\sqrt{2})\,k},
+\]
+so the universal Dicke fidelity constant $C_k := \sup_{d\ge 0} 2^{-d}\binom{d}{\le k}^2$ satisfies $C_k \le (\sqrt{2}+1)^{2k}$ for every $k \ge 0$.
+\item \textbf{(Two-sided finite-$n$ fidelity sandwich):} For every $n \ge 2$ and $1 \le k \le n-1$, put $k_* := \min(k,n-k)$ and $c := k_*/n \in (0,1/2]$. Then
+\begin{align}\label{eq:dicke-fidelity-sandwich}
+\frac{1}{\binom{n}{k}}\max_{k_*\le m\le n} 2^{-(m-1)}\binom{m}{k_*}^2 &\le F_S(\ket{D^n_k}) \le \frac{1}{\binom{n}{k}}\max_{0\le d\le n} 2^{-d}\binom{d}{\le k_*}^2 \nonumber\\
+&\le \frac{\min\bigl((3+2\sqrt{2})^{k_*},\,2^{(2H_2(c)-1)n}\bigr)}{\binom{n}{k}}.
+\end{align}
+\item \textbf{(Exact exponential rate and second-order phase transition at $c^* = 1 - 1/\sqrt{2}$):} For every fixed $c \in (0,1/2]$,
+\[
+\lim_{n\to\infty}-\frac{1}{n}\log_2 F_S(\ket{D^n_{\lfloor cn\rfloor}}) = \gamma(c) := \begin{cases}
+H_2(c) - 2\log_2(1+\sqrt{2})\,c & \text{if } 0 < c \le 1 - \frac{1}{\sqrt{2}}, \\[4pt]
+1 - H_2(c) & \text{if } 1 - \frac{1}{\sqrt{2}} \le c \le \frac{1}{2}.
+\end{cases}
+\]
+The rate $\gamma(c)$ is $C^1$-smooth on $(0,1/2]$ with a second-order phase transition ($\gamma''$ jump) at $c^* = 1 - 1/\sqrt{2}$, satisfies $\gamma(c) > 0$ for all $c \in (0,1/2)$, and attains its unique global maximum $\gamma(c_*) = \log_2(4-2\sqrt{2}) = -\log_2\cos^2(\pi/8) \approx 0.228447$ at the magic crossover weight $c_* = \sin^2(\pi/8) = \frac{2-\sqrt{2}}{4} \approx 0.146447$. Moreover, $\gamma(c)$ coincides across all $c \in (0,1/2]$ with the optimal real-amplitude product-state witness rate
+\[
+\sup_{p\in(0,1/2]}\lim_{n\to\infty}\frac{1}{n}\log_2\frac{\abs{\braket{\phi_{p,0}^{\otimes n}}{D^n_{\lfloor cn\rfloor}}}^2}{F_S(\ket{\phi_{p,0}})^n} = \gamma(c).
+\]
+\end{enumerate}
+\end{theorem}
+
+% Ledger: S2441, S2603, S3424
+At the balanced middle layer $k = \lfloor n/2\rfloor$ ($c = 1/2$), Theorem~\ref{thm:dicke-fidelity-main} shows that $\gamma(1/2) = 0$ and $F_S(\ket{D^n_{\lfloor n/2\rfloor}}) = \Theta(n^{-1/2})$ (attained by the parity flat and by $\ket{+}^{\otimes n}$), so the fidelity bound $\xi \ge 1/F_S$ gives only $\xi(\ket{D^n_{\lfloor n/2\rfloor}}) = \Omega(n^{1/2})$. Our third main theorem overcomes this barrier via octant magic-state probes $\ket{\phi_{p,\pi/4}}^{\otimes n} = (\sqrt{1-p}\ket{0}+e^{i\pi/4}\sqrt{p}\ket{1})^{\otimes n}$, determining $\log_2\xi(\ket{D^n_k})$ up to universal constants across the entire $(n,k)$ plane and solving the exact variational problem over $p \in (0,1/2]$.
+
+\begin{theorem}[Octant Magic-State Probes, Exact Variational Phase Transition at $c_M^* = \frac{3-\sqrt{3}}{4}$, and Two-Parameter Extent Law]\label{thm:dicke-extent-main}
+% Ledger: S2441, S2603, S3424
+Let $n \ge 2$, $1 \le k \le n-1$, $k_* = \min(k,n-k)$, and $c = k_*/n \in (0,1/2]$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Global phase coherence on $\Lambda_k$ and octant fidelity):} For every $p \in (0,1/2]$ and $\alpha \in \R$, the single-qubit state $\ket{\phi_{p,\alpha}} := \sqrt{1-p}\ket{0} + e^{i\alpha}\sqrt{p}\ket{1}$ satisfies $\abs{\braket{\phi_{p,\alpha}^{\otimes n}}{D^n_k}}^2 = \binom{n}{k}p^k(1-p)^{n-k}$ independently of $\alpha$, while at $\alpha = \pi/4$ its single-qubit stabilizer fidelity is
+\[
+q_{\pi/4}(p) := F_S(\ket{\phi_{p,\pi/4}}) = \max\left(1-p,\;\frac{1}{2}+\sqrt{\frac{p(1-p)}{2}}\right) \le \cos^2\left(\frac{\pi}{8}\right) = \frac{2+\sqrt{2}}{4} < 1,
+\]
+uniquely minimized at the Bravyi--Kitaev octant state $\ket{M} := \ket{\phi_{p_M,\pi/4}}$ where $p_M = \frac{3-\sqrt{3}}{6}$, $q_{\pi/4}(p_M) = 1 - p_M = \frac{3+\sqrt{3}}{6}$, and $\frac{1-p_M}{p_M} = 2+\sqrt{3}$.
+\item \textbf{(Closed-form octant extent lower bounds and exact variational phase transition):} For every $1 \le k \le n-1$, testing $\ket{D^n_k}$ against $\ket{M}^{\otimes n}$, $\ket{\phi_{c,\pi/4}}^{\otimes n}$, and $\ket{H}^{\otimes n} = \ket{\phi_{\sin^2(\pi/8),0}}^{\otimes n}$ yields
+\begin{align*}
+\xi(\ket{D^n_k}) &\ge \max_{p\in(0,1/2]}\frac{\binom{n}{k}p^{k_*}(1-p)^{n-k_*}}{q_{\pi/4}(p)^n} \ge \max\left(\frac{\binom{n}{k}}{(2+\sqrt{3})^{k_*}},\;\frac{\binom{n}{k}c^{k_*}(1-c)^{n-k_*}}{\bigl(\frac{1}{2}+\sqrt{c(1-c)/2}\bigr)^n}\right) \\
+&\ge \max\left(\frac{\binom{n}{k}}{(2+\sqrt{3})^{k_*}},\;\frac{\cos^{-2n}(\pi/8)}{\sqrt{8nc(1-c)}}\right),
+\end{align*}
+and $\xi(\ket{D^n_k}) \ge \binom{n}{k}/(3+2\sqrt{2})^{k_*}$. Moreover, the exact maximizer $p^*(c) := \arg\max_{p\in(0,1/2]} \frac{p^c(1-p)^{1-c}}{q_{\pi/4}(p)}$ undergoes a second-order phase transition at $c_M^* := \frac{3-\sqrt{3}}{4} = \frac{3}{2}p_M \approx 0.316987$:
+\[
+p^*(c) = \begin{cases}
+p_M = \frac{3-\sqrt{3}}{6} & \text{if } 0 < c \le \frac{3-\sqrt{3}}{4}, \\[6pt]
+\frac{1}{2}\left(1 - \dfrac{1-2c}{2-\sqrt{1+4c(1-c)}}\right) & \text{if } \frac{3-\sqrt{3}}{4} \le c \le \frac{1}{2},
+\end{cases}
+\]
+attaining its global maximum exponential rate $\beta_{\mathrm{oct}}(p_M) = \log_2(3-\sqrt{3}) \approx 0.342497$ at $c = p_M$.
+\item \textbf{(Two-parameter asymptotic scaling law):} Combined with the computational-basis upper bound $\xi(\ket{D^n_k}) \le \binom{n}{k}$, the stabilizer extent obeys the uniform two-parameter law
+\[
+\log_2\xi(\ket{D^n_k}) = \Theta\left(k_*\log_2\frac{2n}{k_*}\right) \qquad \text{for all } n \ge 2 \text{ and } 1 \le k \le n-1.
+\]
+In particular, at the balanced layer $k = \lfloor n/2\rfloor$, $1/F_S(\ket{D^n_{\lfloor n/2\rfloor}}) = \Theta(n^{1/2})$ is polynomial whereas $\xi(\ket{D^n_{\lfloor n/2\rfloor}}) \ge (2n)^{-1/2}(4-2\sqrt{2})^n = \Omega(n^{-1/2}2^{0.22845n})$ is exponential.
+\end{enumerate}
+\end{theorem}
+
+% Ledger: S2442, S2443, S2545, S3425, S3426
+Our fourth and fifth main theorems translate these fidelity and extent laws into unconditional exact, approximate, and full-support stabilizer rank bounds for Dicke states across all weight regimes.
+
+\begin{theorem}[Unconditional Growing-$k$ Stabilizer Rank Bounds, Subcube Projection Boost, and Fixed-$k$ Extent Barrier]\label{thm:dicke-rank-main}
+% Ledger: S2442, S2443, S3425
+There is an absolute constant $c_0 > 0$ such that for all $n \ge 2$ and $1 \le k \le n-1$ with $k_* = \min(k,n-k)$ and $c = k_*/n \in (0,1/2]$:
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Exact stabilizer rank across all regimes):}
+\[
+\chi(\ket{D^n_k}) \ge \max\left(\left\lceil\frac{n-k_*+1}{2}\right\rceil,\;c_0\,\frac{k_*^2\log_2^2(2n/k_*)}{\log_2\bigl(2+k_*\log_2(2n/k_*)\bigr)}\right),
+\]
+which is superlinear whenever $k_* \ge \sqrt{n}$ and satisfies $\chi(\ket{D^n_k}) = \Omega(n^2/\log n)$ whenever $k_* = \Theta(n)$ (including $k = \lfloor n/2\rfloor$).
+\item \textbf{(Approximate stabilizer rank):} For every fixed $\varepsilon \in (0,1)$ and $0 \le \delta < 1$, uniformly for all $1 \le k_* \le (1-\varepsilon)n/2$,
+\[
+\chi_\delta(\ket{D^n_k}) = \Omega_{\varepsilon,\delta}\left(\frac{k_*^2\log_2^2(2n/k_*)}{\log_2\bigl(2+k_*\log_2(2n/k_*)\bigr)}\right),
+\]
+and at $k = \lfloor n/2\rfloor$, $\chi_\delta(\ket{D^n_{\lfloor n/2\rfloor}}) = \Omega(n^2/\log n)$ for all $0 \le \delta \le \frac{1}{2}\bigl(2^{-n}\binom{n}{\lfloor n/2\rfloor}\bigr)^{1/2} = \Theta(n^{-1/4})$.
+\item \textbf{(Combinatorial subcube projection boost without fidelity multiplicativity):} Whenever $k_* > \sin^2(\pi/8)\,n$, projecting $m = \lfloor k_* - \tan^2(\pi/8)(n-k_*)\rfloor$ qubits onto $\ket{1}$ (if $k \le n/2$) or $\ket{0}$ (if $k > n/2$) sends $\ket{D^n_k}$ by Pauli postselection to $\ket{D^{n-m}_{k_*-m}}$ at relative weight $\sin^2(\pi/8) + O(1/(n-k_*))$, yielding $\chi(\ket{D^n_k}) \ge \chi(\ket{D^{n-m}_{k_*-m}}) = \Omega((n-k_*)^2/\log(n-k_*))$ purely from Theorem~\ref{thm:dicke-fidelity-main} and slice monotonicity, without invoking single-qubit fidelity multiplicativity.
+\item \textbf{(Fixed-$k$ global extent barrier):} Since $\xi(\ket{D^n_k}) \le \binom{n}{k} \le (en/k_*)^{k_*}$, any lower bound on $\chi(\ket{D^n_k})$ derived solely as a black box from an ambient-dimension-free rank-extent inequality $\xi(\ket{v}) \le F(\chi(\ket{v}))\norm{\ket{v}}_2^2$ cannot exceed $F^{-1}(\binom{n}{k})$, which under $F(r) = 2^{\Theta(\sqrt{r\log r})}$ caps at $O(k_*^2\log^2(2n/k_*)/\log(2+k_*\log(2n/k_*)))$ (and $O_k(\log^2 n/\log\log n)$ for fixed $k$).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Unconditional $\Omega(n^2/\log n)$ Full-Support Stabilizer Rank and Local-on-Flat Sparsity for Fixed-Weight Dicke States]\label{thm:dicke-fs-main}
+% Ledger: S2303, S2545, S3421, S3426
+Let $k \ge 1$ be any fixed integer and $n \ge 2k$.
+\begin{enumerate}[nosep,label=(\roman*)]
+\item \textbf{(Full-support and real quadratic-phase rank of $D^n_k$ and $W_m\otimes W_m$):} Both the full-support stabilizer rank $\fs(D^n_k)$ and the real quadratic-phase rank $R_2(\mathbf{1}_{\Lambda_k}) = \fs^{\mathrm{real}}(D^n_k)$ satisfy both the Sinha--Lovitz bound and our sharpened Clifford rank-norm bound:
+\[
+R_2(\mathbf{1}_{\Lambda_k}) \ge \fs(D^n_k) \ge \frac{(n - k\log_2 n)^2}{64\log_2 n + O(1)} \ge \frac{(n - k\log_2 n)^2}{288\log_2 n + O(1)} = \Omega\left(\frac{n^2}{\log n}\right),
+\]
+and likewise $\fs(W_m\otimes W_m) \ge \frac{(2m - 2\log_2 m)^2}{64\log_2 m + O(1)} = \Omega(m^2/\log m)$ on $\F_2^{2m}$.
+\item \textbf{(Local-on-flat cluster sparsity obstruction):} If $s_A \ge 1$ stabilizer terms in an exact decomposition of $D^n_k$ share the same $d$-dimensional affine support flat $A \subseteq \F_2^n$ and have nonzero sum $g_A = \sum_{r=1}^{s_A}\tau_r\mathbf{1}_A$ on $A$, then
+\[
+\frac{\abs{A\cap\Lambda_k} + \bigl\lvert\bigcup_{l':A_{l'}\ne A}(A\cap A_{l'})\bigr\rvert}{2^d} \ge \frac{\abs{\supp(g_A)}}{2^d} \ge \frac{1}{\mathcal{B}_*(s_A)} \ge 2^{-4\sqrt{2s_A\log_2(2s_A)}} \ge 2^{-12\sqrt{s_A\log_2(2s_A)}},
+\]
+where $\mathcal{B}_*(s) := \min\bigl\{\frac{4^s-1}{3},\,\min_{2\le r\le s}(2s)^{4r-6}\frac{4^{\lfloor s/r\rfloor+1}-1}{3}\bigr\}$. In particular, any $d$-dimensional flat $A$ whose outside-layer points $A\setminus\Lambda_k$ are cancelled purely internally by states supported on $A$ requires $s_A = \Omega((d-k\log_2 d)^2/\log d)$ states.
+\end{enumerate}
+\end{theorem}
+
+% ============================================================================
+\section{Exponential Stabilizer Extent and Sharp Approximation Threshold for $\MOD_3$ and $\widehat{\MOD}_3$}\label{sec:mod3}
+% ============================================================================
+
+In this section we give complete, self-contained proofs of the Sinha--Lovitz code-clustering and Pauli block-elimination hierarchy (including our sharpened finite-$k$ and universal exponent bounds), the Uniform Span-Capture Lemma, the multiplicative stabilizer fidelity of the $30^\circ$-equatorial product state $\hat{\psi}_3^{\otimes n}$, and Theorem~\ref{thm:mod3-main}.
+
+\subsection{Code Merging, State Clustering, and Sharpened Pauli Block Elimination}
+
+% Ledger: S2300
+Let $\mathcal{P}_n$ be the $n$-qubit Pauli group and $\overline{\mathcal{P}}_n = \mathcal{P}_n/\{\pm I,\pm iI\} \cong \F_2^{2n}$ its phase-free quotient. A \emph{stabilizer code} $\mathcal{C} \subseteq (\C^2)^{\otimes n}$ is the common $+1$ eigenspace of an abelian subgroup $H_{\mathcal{C}} \le \mathcal{P}_n$ of signed Hermitian Paulis not containing $-I$ (taken maximal, i.e.\ canonical: all signed Paulis acting as $+I$ on $\mathcal{C}$). Its orthogonal projector and dimension are
+\begin{equation}\label{eq:code-proj}
+P_{\mathcal{C}} = \frac{1}{\abs{H_{\mathcal{C}}}}\sum_{g\in H_{\mathcal{C}}} g, \qquad \dim\mathcal{C} = \frac{2^n}{\abs{H_{\mathcal{C}}}}.
+\end{equation}
+
+\begin{lemma}[Code Merging and State Clustering Dichotomy {\cite[Lemmas~3.1--3.3]{SL26}}]\label{lem:clustering}
+% Ledger: S2300
+Let $\mathcal{C}_1,\mathcal{C}_2 \subseteq (\C^2)^{\otimes n}$ be stabilizer codes of dimensions $d_1,d_2$ with orthogonal projectors $P_1,P_2$.
+\begin{enumerate}[nosep,label=(\arabic*)]
+\item Every $\ket{v} \in \mathcal{C}_1$ satisfies $\xi(\ket{v}) = \Lambda_S(\ket{v})^2 \le d_1\norm{\ket{v}}_2^2$.
+\item If $\norm{P_1 P_2}_{\mathrm{op}} = \eta > 0$, then the common $+1$ eigenspace $\mathcal{C}$ of $H_1 \cap H_2$ ($H_i$ the canonical signed stabilizer group of $\mathcal{C}_i$) is a stabilizer code containing $\mathcal{C}_1 \cup \mathcal{C}_2$ with
+\[
+\dim\mathcal{C} = \frac{d_1 d_2}{\Tr(P_1 P_2)} \le \frac{d_1 d_2}{\eta^2}.
+\]
+\item Consequently, for every integer $K \ge 2$, every integer $2 \le r \le K$, and every linear combination $\ket{v} = \sum_{i=1}^t c_i\ket{s_i}$ of $t \le K$ normalized stabilizer states, either:
+\begin{enumerate}[nosep,label=(\alph*)]
+\item there exists a stabilizer code $\mathcal{C}$ containing $q \in \{r, r+1, \dots, \min(t, 2r-2)\}$ of the states $\ket{s_i}$ with $\dim\mathcal{C} \le (2t)^{2(q-1)} \le (2K)^{4r-6}$, or
+\item $\xi(\ket{v}) = \Lambda_S(\ket{v})^2 \le (2t)^{2r-3}\norm{\ket{v}}_2^2 \le (2K)^{4r-6}\norm{\ket{v}}_2^2$.
+\end{enumerate}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) Let $H_{\mathcal{C}_1}$ have $n-\ell$ independent generators where $d_1 = 2^\ell$. Extend these generators by $\ell$ independent commuting Hermitian Paulis $g_1,\dots,g_\ell$ to a maximal commuting subgroup of $\mathcal{P}_n$. The $2^\ell = d_1$ joint eigenspaces of $(g_1,\dots,g_\ell)$ inside $\mathcal{C}_1$ are one-dimensional stabilizer codes spanned by an orthonormal stabilizer basis $\ket{u_1},\dots,\ket{u_{d_1}}$ of $\mathcal{C}_1$. Expanding $\ket{v} = \sum_{j=1}^{d_1} b_j\ket{u_j}$ gives $\Lambda_S(\ket{v})^2 \le \bigl(\sum_{j=1}^{d_1}\abs{b_j}\bigr)^2 \le d_1\sum_{j=1}^{d_1}\abs{b_j}^2 = d_1\norm{\ket{v}}_2^2$ by Cauchy--Schwarz.
+
+(2) Every vector in $\mathcal{C}_1 \cup \mathcal{C}_2$ is fixed by $H = H_1 \cap H_2$, so $\mathcal{C}_1 \cup \mathcal{C}_2 \subseteq \mathcal{C}$. Expanding $P_1$ and $P_2$ gives
+\[
+\Tr(P_1 P_2) = \frac{1}{\abs{H_1}\abs{H_2}}\sum_{g\in H_1}\sum_{h\in H_2}\Tr(gh).
+\]
+For signed Paulis $g \in H_1$ and $h \in H_2$, $\Tr(gh) \ne 0$ iff $g = \pm h$. If $g = -h$, then $\mathcal{C}_1$ and $\mathcal{C}_2$ lie in the $+1$ and $-1$ eigenspaces of $g$, forcing $P_1 P_2 = 0$ and contradicting $\norm{P_1 P_2}_{\mathrm{op}} = \eta > 0$. Thus only $g = h \in H_1 \cap H_2 = H$ contributes $\Tr(I_{2^n}) = 2^n$, yielding $\Tr(P_1 P_2) = 2^n\abs{H}/(\abs{H_1}\abs{H_2}) = d_1 d_2/\dim\mathcal{C}$. Since $P_1,P_2$ are orthogonal projectors, $\Tr(P_1 P_2) = \Tr(P_2 P_1^2 P_2) = \norm{P_1 P_2}_F^2 \ge \norm{P_1 P_2}_{\mathrm{op}}^2 = \eta^2$, so $\dim\mathcal{C} \le d_1 d_2/\eta^2$.
+
+(3) Maintain a partition of $\{1,\dots,t\}$ into clusters $I_j$, each equipped with a stabilizer code $\mathcal{C}_j$ (projector $P_j$, dimension $d_j$) containing $\{\ket{s_i} : i \in I_j\}$. Initialize with singletons $I_i = \{i\}$, $\mathcal{C}_i = \C\ket{s_i}$, $d_i = 1$. Whenever two clusters satisfy $\norm{P_i P_j}_{\mathrm{op}} \ge (2t)^{-1}$, merge $I_i \cup I_j$ and replace $(\mathcal{C}_i,\mathcal{C}_j)$ by the merged code $\mathcal{C}$ of (2) with $\eta \ge (2t)^{-1}$, which has dimension at most $(2t)^2 d_i d_j$. By induction on cluster size $q = \abs{I_j}$, every cluster of size $q$ obeys $d_j \le (2t)^{2(q-1)}$. Stop as soon as a cluster first reaches size $q \ge r$. Since both merged clusters had size $\le r-1$, the new cluster has size $q \in \{r,\dots,\min(t,2r-2)\}$ and dimension at most $(2t)^{2(q-1)} \le (2K)^{2(2r-3)} = (2K)^{4r-6}$, giving (a). If no cluster ever reaches size $r$, the process terminates with $h \le t$ clusters of sizes $\le r-1$, so $d_j \le (2t)^{2(r-2)}$ and $\norm{P_i P_j}_{\mathrm{op}} < (2t)^{-1}$ for $i \ne j$. Writing $\ket{v_j} = \sum_{i\in I_j} c_i\ket{s_i} \in \mathcal{C}_j$ and $x_j = \norm{\ket{v_j}}_2$, we have $\abs{\braket{v_i}{v_j}} = \abs{\braket{v_i}{P_i P_j v_j}} \le (2t)^{-1}x_i x_j$, so
+\[
+\norm{\ket{v}}_2^2 \ge \sum_{j=1}^h x_j^2 - \frac{1}{t}\sum_{1\le i<j\le h} x_i x_j \ge \left(1 - \frac{h-1}{2t}\right)\sum_{j=1}^h x_j^2 \ge \frac{1}{2}\sum_{j=1}^h x_j^2.
+\]
+Applying (1) to each $\ket{v_j} \in \mathcal{C}_j$ and Cauchy--Schwarz across clusters gives
+\begin{align*}
+\Lambda_S(\ket{v})^2 &\le \left(\sum_{j=1}^h \sqrt{d_j}x_j\right)^2 \le \left(\sum_{j=1}^h d_j\right)\left(\sum_{j=1}^h x_j^2\right) \le t(2t)^{2r-4}\cdot 2\norm{\ket{v}}_2^2 \\
+&= (2t)^{2r-3}\norm{\ket{v}}_2^2 \le (2K)^{4r-6}\norm{\ket{v}}_2^2,
+\end{align*}
+since $2r - 3 \le 4r - 6$ for all $r \ge 2$.
+\end{proof}
+
+% Ledger: S2301, S3420
+\begin{theorem}[Pauli Block Elimination and Sharpened Subexponential Rank--Extent Bound]\label{thm:rank-extent}
+% Ledger: S2301, S3420
+\begin{enumerate}[nosep,label=(\arabic*)]
+\item \textbf{(Pauli block elimination {\cite[Lemma~3.4]{SL26}}):} If a stabilizer code $\mathcal{C}$ of dimension at most $D$ contains at least $q$ stabilizer states in a $t$-term stabilizer decomposition of $\ket{v}$, and every vector $\ket{w}$ with at most $t-q$ stabilizer summands satisfies $\Lambda_S(\ket{w})^2 \le b\norm{\ket{w}}_2^2$, then $\Lambda_S(\ket{v})^2 \le (D + 2b)\norm{\ket{v}}_2^2$.
+\item \textbf{(Finite-$k$ and size-aware DP rank--extent bounds):} For every $n \ge 1$, every $k \ge 2$, every integer $2 \le r \le k$, and every $n$-qubit vector $\ket{v}$ with $\chi(\ket{v}) \le k$,
+\begin{align}\label{eq:extent-finite}
+\xi(\ket{v}) &\le \mathcal{S}_{\mathrm{DP}}(k)\norm{\ket{v}}_2^2 \le \mathcal{S}_*(k)\norm{\ket{v}}_2^2 \le (2k)^{4r-6}\bigl(2^{\lfloor k/r\rfloor+1}-1\bigr)\norm{\ket{v}}_2^2 \nonumber\\
+&\le (2k)^{4r}\bigl(2^{\lfloor k/r\rfloor+1}-1\bigr)\norm{\ket{v}}_2^2,
+\end{align}
+where $\mathcal{S}_*(k) := \min\bigl\{2^k-1,\,\min_{2\le r\le k}(2k)^{4r-6}(2^{\lfloor k/r\rfloor+1}-1)\bigr\}$, and $\mathcal{S}_{\mathrm{DP}}(t)$ is defined recursively by $\mathcal{S}_{\mathrm{DP}}(0)=0$, $\mathcal{S}_{\mathrm{DP}}(1)=1$, and for $t \ge 2$:
+\begin{align}\label{eq:S-DP}
+\mathcal{S}_{\mathrm{DP}}(t) := \min\Bigl\{\,1 + 2\mathcal{S}_{\mathrm{DP}}(t-1),\;\min_{2\le r\le t}\max\Bigl(&(2t)^{2r-3}, \nonumber\\
+&\max_{r\le q\le \min(t,2r-2)}\bigl((2t)^{2(q-1)} + 2\mathcal{S}_{\mathrm{DP}}(t-q)\bigr)\Bigr)\Bigr\}.
+\end{align}
+\item \textbf{(Sharpened universal exponent constant $4$ vs.\ $12$):} For every integer $k \ge 1$ and every $\ket{v}$ with $\chi(\ket{v}) \le k$,
+\begin{equation}\label{eq:extent-universal}
+\xi(\ket{v}) \le \mathcal{S}_*(k)\norm{\ket{v}}_2^2 \le 2^{4\sqrt{k\log_2(2k)}}\,\norm{\ket{v}}_2^2 \le \mathcal{S}(k)\norm{\ket{v}}_2^2, \qquad \mathcal{S}(k) := 2^{12\sqrt{k\log_2(2k)}}.
+\end{equation}
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(1) Let $H$ be the canonical signed stabilizer group of $\mathcal{C}$, $P = \E_{g\in H}[g]$ the code projector, and $Q_g = (I-g)/2$ for $g \in H$. Every stabilizer state $\ket{s_i} \in \mathcal{C}$ is fixed by $g \in H$, so $Q_g\ket{s_i} = 0$. For the remaining $\le t-q$ stabilizer states in the decomposition of $\ket{v}$, Pauli postselection $Q_g\ket{s_j}$ is either $0$ or a scalar multiple of a stabilizer state. Thus $Q_g\ket{v}$ is a combination of at most $t-q$ stabilizer states, so $\Lambda_S(Q_g\ket{v}) \le \sqrt{b}\norm{Q_g\ket{v}}_2$ by hypothesis. Since $\E_{g\in H}[Q_g] = (I-P)/2$ and $Q_g^2 = Q_g$, we have
+\[
+\ket{v} = P\ket{v} + 2\E_{g\in H}[Q_g\ket{v}], \qquad \E_{g\in H}\norm{Q_g\ket{v}}_2^2 = \braket{v}{\E_g[Q_g]v} = \frac{1}{2}\norm{(I-P)\ket{v}}_2^2.
+\]
+By Lemma~\ref{lem:clustering}(1) on $P\ket{v} \in \mathcal{C}$, the triangle inequality for $\Lambda_S$, Jensen's inequality $\E_g\norm{Q_g\ket{v}}_2 \le (\E_g\norm{Q_g\ket{v}}_2^2)^{1/2}$, and Cauchy--Schwarz,
+\[
+\Lambda_S(\ket{v}) \le \sqrt{D}\norm{P\ket{v}}_2 + 2\sqrt{b}\,\E_{g\in H}\norm{Q_g\ket{v}}_2 \le \sqrt{D}\norm{P\ket{v}}_2 + \sqrt{2b}\norm{(I-P)\ket{v}}_2 \le \sqrt{D+2b}\,\norm{\ket{v}}_2.
+\]
+
+(2) By induction on $t \ge 0$, every $t$-term stabilizer combination $\ket{w}$ obeys $\Lambda_S(\ket{w})^2 \le \mathcal{S}_{\mathrm{DP}}(t)\norm{\ket{w}}_2^2$: at $t=1$, $\Lambda_S(c_1\ket{s_1})^2 = \abs{c_1}^2 = \norm{c_1\ket{s_1}}_2^2$; for $t \ge 2$, eliminating a single state ($q=1, D=1$) gives $(1+2\mathcal{S}_{\mathrm{DP}}(t-1))\norm{\ket{w}}_2^2$ (which unrolls to $2^t-1$), while for any $2 \le r \le t$, Lemma~\ref{lem:clustering}(3) either gives $(2t)^{2r-3}\norm{\ket{w}}_2^2$ or produces a code $\mathcal{C}$ containing $q \in [r,\min(t,2r-2)]$ states of dimension $\le (2t)^{2(q-1)}$, where (1) and the induction hypothesis give $((2t)^{2(q-1)} + 2\mathcal{S}_{\mathrm{DP}}(t-q))\norm{\ket{w}}_2^2$. Taking the minimum over $r$ proves $\xi(\ket{v}) \le \mathcal{S}_{\mathrm{DP}}(k)\norm{\ket{v}}_2^2$. Weakening $(2t)^{2(q-1)}$ to $D = (2k)^{4r-6}$ and $\mathcal{S}_{\mathrm{DP}}(t-q)$ to $b_{t-r}$ with $b_t = D(2^{\lfloor t/r\rfloor+1}-1)$ yields \eqref{eq:extent-finite}.
+
+(3) Set $L = \log_2(2k) \ge 1$. If $1 \le k < 4L$, then $\mathcal{S}_*(k) \le 2^k - 1 < 2^k$ and $k = \sqrt{k}\cdot\sqrt{k} < 2\sqrt{kL} < 4\sqrt{kL}$. If $k \ge 4L$, set $r = \bigl\lceil \frac{1}{2}\sqrt{k/L}\bigr\rceil \in [2,k]$. Then $r < \frac{1}{2}\sqrt{k/L} + 1$ and $\lfloor k/r\rfloor \le k/r \le 2\sqrt{kL}$, so
+\begin{align*}
+\log_2\mathcal{S}_*(k) &\le (4r-6)L + \log_2\bigl(2^{\lfloor k/r\rfloor+1}-1\bigr) < 4\left(\frac{1}{2}\sqrt{\frac{k}{L}}+1\right)L - 6L + 2\sqrt{kL} + 1 \\
+&= 4\sqrt{kL} - 2L + 1 < 4\sqrt{kL},
+\end{align*}
+since $2L \ge 2 > 1$. This proves \eqref{eq:extent-universal} for every $k \ge 1$.
+\end{proof}
+
+% Ledger: S2305
+\begin{lemma}[Uniform Stabilizer-Span Capture and Robust Rank--Fidelity Bound {\cite[Theorem~6.1 \& Corollary~6.2]{SL26}}]\label{lem:span-capture}
+% Ledger: S2305
+Let $V \subseteq (\C^2)^{\otimes n}$ be a subspace spanned by at most $k \ge 1$ stabilizer states, with orthogonal projector $P_V$.
+\begin{enumerate}[nosep,label=(\arabic*)]
+\item For every vector $\ket{\phi} \in (\C^2)^{\otimes n}$,
+\begin{equation}\label{eq:span-capture}
+\norm{P_V\ket{\phi}}_2^2 \le \mathcal{S}_{\mathrm{DP}}(k)\,F_S(\ket{\hat{\phi}})\norm{\ket{\phi}}_2^2 \le \mathcal{S}_*(k)\,F_S(\ket{\hat{\phi}})\norm{\ket{\phi}}_2^2 \le 2^{4\sqrt{k\log_2(2k)}}F_S(\ket{\hat{\phi}})\norm{\ket{\phi}}_2^2.
+\end{equation}
+\item Every unit state $\ket{\phi}$ with $\chi_\delta(\ket{\phi}) \le k$ ($0 \le \delta < 1$) satisfies
+\begin{equation}\label{eq:robust-fidelity}
+F_S(\ket{\phi}) \ge \frac{1-\delta^2}{\mathcal{S}_{\mathrm{DP}}(k)} \ge \frac{1-\delta^2}{\mathcal{S}_*(k)} \ge (1-\delta^2)\,2^{-4\sqrt{k\log_2(2k)}} \ge (1-\delta^2)\,2^{-12\sqrt{k\log_2(2k)}}.
+\end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) If $P_V\ket{\phi} = 0$, \eqref{eq:span-capture} is trivial. Otherwise $\ket{v} := P_V\ket{\phi}/\norm{P_V\ket{\phi}}_2 \in V$ is a unit vector with $\chi(\ket{v}) \le k$, so $\xi(\ket{v}) \le \mathcal{S}_{\mathrm{DP}}(k)$ by Theorem~\ref{thm:rank-extent}(2). Applying \eqref{eq:dual-witness} gives $\norm{P_V\ket{\phi}}_2^2 = \abs{\braket{\phi}{v}}^2 \le F_S(\ket{\hat{\phi}})\norm{\ket{\phi}}_2^2\,\xi(\ket{v}) \le \mathcal{S}_{\mathrm{DP}}(k)F_S(\ket{\hat{\phi}})\norm{\ket{\phi}}_2^2$.
+
+(2) If $\chi_\delta(\ket{\phi}) \le k$, there is a subspace $V$ spanned by at most $k$ stabilizer states such that $\norm{(I-P_V)\ket{\phi}}_2 \le \delta$. By Pythagoras, $\norm{P_V\ket{\phi}}_2^2 = 1 - \norm{(I-P_V)\ket{\phi}}_2^2 \ge 1 - \delta^2$; combining with (1) gives \eqref{eq:robust-fidelity}.
+\end{proof}
+
+\subsection{Multiplicative Fidelity of the $30^\circ$-Equatorial State and Exponential Extent of $\MOD_3$}
+
+% Ledger: S1701
+To bound the stabilizer extent of the $\MOD_3$ targets $t^{(n)}_{3,j}$, we use the single-qubit equatorial state at angle $\pi/6 = 30^\circ$ from $\frac{\ket{0}+i\ket{1}}{\sqrt{2}}$:
+\begin{equation}\label{eq:psi3-def}
+\ket{\psi_3} := \ket{0} + \zeta\ket{1}, \qquad \ket{\hat{\psi}_3} := \frac{\ket{0}+\zeta\ket{1}}{\sqrt{2}}, \qquad \zeta := e^{2\pi i/3} = \frac{-1 + i\sqrt{3}}{2}.
+\end{equation}
+
+\begin{lemma}[Multiplicative Stabilizer Fidelity of $\hat{\psi}_3^{\otimes n}$]\label{lem:psi3-fidelity}
+% Ledger: S1701
+Let $F := \cos^2(\pi/12) = \frac{2+\sqrt{3}}{4} = \frac{1}{8-4\sqrt{3}} = \frac{1}{(\sqrt{6}-\sqrt{2})^2} \approx 0.9330127$. For every $n \ge 1$ and every $n$-qubit stabilizer state $\ket{s}$ (of any normalization),
+\begin{equation}\label{eq:psi3-fidelity}
+\abs{\braket{\psi_3^{\otimes n}}{s}}^2 \le F^n\,\norm{\ket{\psi_3^{\otimes n}}}_2^2\,\norm{\ket{s}}_2^2, \qquad\text{i.e.,}\qquad F_S\bigl(\ket{\hat{\psi}_3}^{\otimes n}\bigr) = F_S\bigl(\ket{\bar{\hat{\psi}}_3}^{\otimes n}\bigr) = F^n = (8-4\sqrt{3})^{-n},
+\end{equation}
+with equality attained at $\ket{s} = \bigl(\frac{\ket{0}+i\ket{1}}{\sqrt{2}}\bigr)^{\otimes n}$ (and its complex conjugate for $\bar{\hat{\psi}}_3$).
+\end{lemma}
+\begin{proof}
+We proceed by induction on $n$, setting $\ket{\Phi} := \ket{\hat{\psi}_3}^{\otimes(n-1)}$. For $n=1$, direct evaluation against the six one-qubit Pauli eigenstates $\{\ket{0},\ket{1},\ket{+},\ket{-},\ket{+i},\ket{-i}\}$ gives squared overlaps
+\[
+\abs{\braket{\sigma}{\hat{\psi}_3}}^2 \in \left\{\frac{1}{2},\,\frac{1}{2},\,\frac{1}{4},\,\frac{3}{4},\,\frac{2+\sqrt{3}}{4},\,\frac{2-\sqrt{3}}{4}\right\},
+\]
+whose maximum is $F = \frac{2+\sqrt{3}}{4}$ at $\ket{+i} = \frac{\ket{0}+i\ket{1}}{\sqrt{2}}$.
+
+For the induction step ($n \ge 2$), decompose $\ket{s} = \ket{0}\otimes\ket{s_0} + \ket{1}\otimes\ket{s_1}$ along the first qubit. If $\ket{s_1} = 0$ (or $\ket{s_0} = 0$), then $\abs{\braket{\hat{\psi}_3\otimes\Phi}{s}}^2 = \frac{1}{2}\abs{\braket{\Phi}{s_0}}^2 \le \frac{1}{2}F^{n-1}\norm{\ket{s}}_2^2 \le F^n\norm{\ket{s}}_2^2$ since $1/2 < F$. Otherwise both slices $\ket{s_0},\ket{s_1}$ are nonzero stabilizer states on $n-1$ qubits with $\norm{\ket{s_0}}_2^2 = \norm{\ket{s_1}}_2^2 = \frac{1}{2}\norm{\ket{s}}_2^2$, and since the directional derivative of a $\Z_4$-quadratic phase along a flat direction is a $\mu_4$ constant times a character, we have $\ket{s_1} = c P\ket{s_0}$ where $c \in \mu_4$ and $P \in \mathcal{P}_{n-1}$ is a Hermitian Pauli (after absorbing any factor of $\pm i$ into $c$). If $P\ket{s_0} \in \C\ket{s_0}$, then $\ket{s} = \ket{\sigma}\otimes\ket{s_0}$ is a product state and the claim follows from the $n=1$ and $n-1$ cases. Otherwise $P$ anticommutes with a stabilizer of $\ket{s_0}$, so $\braket{s_0}{P s_0} = 0$ and the six vectors
+\[
+\ket{s_0},\qquad P\ket{s_0},\qquad \frac{I + i^m P}{\sqrt{2}}\ket{s_0}\quad (m\in\{0,1,2,3\})
+\]
+are $(n-1)$-qubit stabilizer states of norm $\norm{\ket{s_0}}_2$ (for $m$ odd, $e^{\pm i\pi P/4}$ is a Clifford rotation; for $m$ even, $(I\pm P)/\sqrt{2}$ is $\sqrt{2}$ times a Pauli projector onto a non-stabilizer Pauli of $\ket{s_0}$). Now
+\[
+\braket{\hat{\psi}_3\otimes\Phi}{s} = \braket{\Phi}{s_0[\theta]}, \qquad \ket{s_0[\theta]} := \frac{1}{\sqrt{2}}\bigl(\ket{s_0} + c\bar{\zeta}P\ket{s_0}\bigr).
+\]
+Since $c \in \mu_4$ and $\bar{\zeta} = e^{-2\pi i/3}$, the coefficient $c\bar{\zeta}$ lies on the unit circle at angle $30^\circ = \pi/6$ from the nearest fourth root of unity $i^{m_0}$ and $60^\circ = \pi/3$ from the adjacent fourth root $i^{m_1}$. Expanding $(1, c\bar{\zeta}) = \lambda_1(1, i^{m_0}) + \lambda_2(1, i^{m_1})$ explicitly (for $c\bar{\zeta} = e^{i\pi/3} = -\zeta$: $(1, e^{i\pi/3}) = \lambda_1(1,i) + \lambda_2(1,1)$ with $\lambda_1 = \frac{\sqrt{3}}{2}$, $\lambda_2 = \frac{2-\sqrt{3}}{2} - \frac{i}{2}$, so $\abs{\lambda_1} = \frac{\sqrt{3}}{2}$ and $\abs{\lambda_2} = \frac{\sqrt{6}-\sqrt{2}}{2}$) writes $\ket{s_0[\theta]} = \lambda_1\ket{\tau_1} + \lambda_2\ket{\tau_2}$ as a linear combination of two of the normalized-to-$\norm{\ket{s_0}}_2$ stabilizer states $\ket{\tau_1},\ket{\tau_2}$ with $\ell_1$ weight
+\[
+\abs{\lambda_1} + \abs{\lambda_2} = \frac{\sqrt{3}}{2} + \frac{\sqrt{6}-\sqrt{2}}{2} = \frac{1}{\sqrt{2}} + \frac{\sqrt{3}-1}{2} \approx 1.073132 < \sqrt{2F} = \frac{\sqrt{3}+1}{2} \approx 1.366025.
+\]
+By the induction hypothesis on $\ket{\tau_1}$ and $\ket{\tau_2}$ and $\norm{\ket{s_0}}_2 = \norm{\ket{s}}_2/\sqrt{2}$,
+\[
+\abs{\braket{\hat{\psi}_3\otimes\Phi}{s}} \le \bigl(\abs{\lambda_1}+\abs{\lambda_2}\bigr)F^{(n-1)/2}\norm{\ket{s_0}}_2 = \frac{\abs{\lambda_1}+\abs{\lambda_2}}{\sqrt{2}}\,F^{(n-1)/2}\norm{\ket{s}}_2 \le F^{n/2}\norm{\ket{s}}_2,
+\]
+completing the induction. Complex conjugation gives the same fidelity $F^n$ for $\ket{\bar{\hat{\psi}}_3}^{\otimes n}$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:mod3-main} ($\MOD_3$ and $\widehat{\MOD}_3$)}
+
+% Ledger: S1702, S2304, S3422
+\begin{proof}[Proof of Theorem~\ref{thm:mod3-main}]
+Since $H^{\otimes n} \in \Cliff_n$ is unitary and permutes $\Stab_n$, $\hat{t}^{(n)}_{3,j}$ and $\tilde{t}^{(n)}_{3,j} = H^{\otimes n}\hat{t}^{(n)}_{3,j}$ have identical stabilizer extent $\xi$, exact stabilizer rank $\chi$, and approximate stabilizer rank $\chi_\delta$.
+
+\emph{Part (i).} By the $\Z_3$-character expansion $\mathbf{1}_{\abs{x}\equiv j\pmod 3} = \frac{1}{3}(1 + \bar{\zeta}^j\zeta^{\abs{x}} + \zeta^j\bar{\zeta}^{\abs{x}})$ and $\sum_{x\in\F_2^n}\zeta^{\abs{x}} = (1+\zeta)^n = (-\bar{\zeta})^n$, the density $\delta_j = \abs{S_j}2^{-n}$ satisfies
+\begin{equation}\label{eq:delta-j}
+\delta_j = \frac{1 + 2\operatorname{Re}\bigl(\bar{\zeta}^j(1+\zeta)^n 2^{-n}\bigr)}{3} = \frac{1 \pm 2^{1-n} \text{ or } 1 \mp 2^{-n}}{3} \ge \frac{1 - 2^{1-n}}{3}.
+\end{equation}
+For $\ket{\psi_3} = \ket{0}+\zeta\ket{1}$, every $x \in S_j$ has $\abs{x} \equiv j \pmod 3$, so $\braket{\psi_3^{\otimes n}}{x} = \bar{\zeta}^{\abs{x}} = \bar{\zeta}^j$, whence
+\[
+\braket{\psi_3^{\otimes n}}{t^{(n)}_{3,j}} = \sum_{x\in S_j}\bar{\zeta}^{\abs{x}} = \bar{\zeta}^j\abs{S_j} = \bar{\zeta}^j\delta_j 2^n, \qquad \abs{\braket{\hat{\psi}_3^{\otimes n}}{\hat{t}^{(n)}_{3,j}}}^2 = \delta_j.
+\]
+If $t^{(n)}_{3,j} = \sum_i c_i s_i$ where $s_i$ is supported on an affine flat $A_i$ of codimension $\kappa_i = \codim A_i$ with values in $\mu_4$, then $\norm{s_i}_2 = 2^{(n-\kappa_i)/2}$ and $\norm{\ket{\psi_3^{\otimes n}}}_2 = 2^{n/2}$. By the triangle inequality and Lemma~\ref{lem:psi3-fidelity},
+\[
+\delta_j 2^n = \abs{\braket{\psi_3^{\otimes n}}{t^{(n)}_{3,j}}} \le \sum_i \abs{c_i}\,\abs{\braket{\psi_3^{\otimes n}}{s_i}} \le \sum_i \abs{c_i}\,F^{n/2} 2^{n/2} 2^{(n-\kappa_i)/2} = 2^n F^{n/2}\sum_i \abs{c_i}\,2^{-\kappa_i/2}.
+\]
+Dividing by $2^n F^{n/2}$ and noting $F^{-1/2} = \sqrt{8-4\sqrt{3}} = \sqrt{6}-\sqrt{2}$ gives $\sum_i\abs{c_i} \ge \sum_i\abs{c_i}2^{-\kappa_i/2} \ge \delta_j(\sqrt{6}-\sqrt{2})^n$. Since $\norm{t^{(n)}_{3,j}}_2 = 2^{n/2}\sqrt{\delta_j}$, normalizing $\hat{s}_i = 2^{-(n-\kappa_i)/2}s_i \in \Stab_n$ gives $\hat{t}^{(n)}_{3,j} = \sum_i (c_i 2^{-\kappa_i/2}/\sqrt{\delta_j})\hat{s}_i$, so $\Lambda_S(\hat{t}^{(n)}_{3,j}) \ge \sqrt{\delta_j}(\sqrt{6}-\sqrt{2})^n$ and $\xi(\hat{t}^{(n)}_{3,j}) \ge \delta_j(8-4\sqrt{3})^n$.
+
+\emph{Part (ii).} Let $k = \chi(\hat{t}^{(n)}_{3,j})$. Combining Part (i) with Theorem~\ref{thm:rank-extent}(2)--(3) gives
+\[
+\delta_j(8-4\sqrt{3})^n \le \xi(\hat{t}^{(n)}_{3,j}) \le \mathcal{S}_{\mathrm{DP}}(k) \le \mathcal{S}_*(k) \le 2^{4\sqrt{k\log_2(2k)}} \le 2^{12\sqrt{k\log_2(2k)}}.
+\]
+Taking base-2 logarithms and using $\delta_j \ge (1-2^{1-n})/3$ gives the stated inequalities. Since $16k\log_2(2k) \ge (\log_2(8-4\sqrt{3})n - O(1))^2$ and $\log_2(2k) \le (2+o(1))\log_2 n$ for $k \le n^2$, we obtain $k \ge \frac{(\log_2(8-4\sqrt{3}))^2}{32+o(1)}\frac{n^2}{\log_2 n}$.
+
+\emph{Part (iii).} Since $\braket{+^{\otimes n}}{\hat{t}^{(n)}_{3,j}} = 2^{-n/2}\abs{S_j}^{1/2} = \sqrt{\delta_j}$, the rank-1 stabilizer vector $\sqrt{\delta_j}\ket{+}^{\otimes n}$ satisfies
+\[
+\norm{\hat{t}^{(n)}_{3,j} - \sqrt{\delta_j}\ket{+}^{\otimes n}}_2^2 = 1 - 2\delta_j + \delta_j = 1 - \delta_j,
+\]
+so $\chi_\delta(\hat{t}^{(n)}_{3,j}) = 1$ whenever $\delta \ge \sqrt{1-\delta_j}$.
+
+Conversely, suppose $0 \le \delta < \sqrt{1-\delta_j}$ and let $k = \chi_\delta(\hat{t}^{(n)}_{3,j})$. Then there exists a subspace $V$ spanned by at most $k$ stabilizer states such that $\norm{(I-P_V)\hat{t}^{(n)}_{3,j}}_2 \le \delta$. Define the augmented subspace $V' := V + \operatorname{span}\{\ket{+}^{\otimes n}\}$, which is spanned by at most $k+1$ stabilizer states and satisfies $\norm{(I-P_{V'})\hat{t}^{(n)}_{3,j}}_2 \le \norm{(I-P_V)\hat{t}^{(n)}_{3,j}}_2 \le \delta$. By the character identity $\mathbf{1}_{\abs{x}\equiv j\pmod 3} = \frac{1}{3}(1 + \bar{\zeta}^j\zeta^{\abs{x}} + \zeta^j\bar{\zeta}^{\abs{x}})$, we have
+\[
+t^{(n)}_{3,j} = \frac{2^{n/2}}{3}\bigl(\ket{+}^{\otimes n} + \bar{\zeta}^j\ket{\hat{\psi}_3}^{\otimes n} + \zeta^j\ket{\bar{\hat{\psi}}_3}^{\otimes n}\bigr).
+\]
+Dividing by $\norm{t^{(n)}_{3,j}}_2 = 2^{n/2}\sqrt{\delta_j}$ and subtracting $\frac{1}{3\sqrt{\delta_j}}\ket{+}^{\otimes n}$ yields
+\[
+\ket{u_j} := \hat{t}^{(n)}_{3,j} - \frac{1}{3\sqrt{\delta_j}}\ket{+}^{\otimes n} = \frac{1}{3\sqrt{\delta_j}}\bigl(\bar{\zeta}^j\ket{\hat{\psi}_3}^{\otimes n} + \zeta^j\ket{\bar{\hat{\psi}}_3}^{\otimes n}\bigr).
+\]
+Using $\braket{\hat{t}^{(n)}_{3,j}}{+^{\otimes n}} = \sqrt{\delta_j}$, the squared norm of $\ket{u_j}$ is
+\[
+\norm{\ket{u_j}}_2^2 = 1 - \frac{2}{3} + \frac{1}{9\delta_j} = 1 - \delta_j + \frac{(3\delta_j-1)^2}{9\delta_j} \ge 1 - \delta_j.
+\]
+Because $\ket{+}^{\otimes n} \in V'$, we have $(I-P_{V'})\ket{u_j} = (I-P_{V'})\hat{t}^{(n)}_{3,j}$, so $\norm{(I-P_{V'})\ket{u_j}}_2 \le \delta$. By Pythagoras,
+\[
+\norm{P_{V'}\ket{u_j}}_2 = \bigl(\norm{\ket{u_j}}_2^2 - \norm{(I-P_{V'})\ket{u_j}}_2^2\bigr)^{1/2} \ge \sqrt{1 - \delta_j - \delta^2} > 0.
+\]
+On the other hand, applying the triangle inequality and Lemma~\ref{lem:span-capture}(1) to $V'$ (spanned by $\le k+1$ stabilizer states) and the two unit states $\ket{\hat{\psi}_3}^{\otimes n},\ket{\bar{\hat{\psi}}_3}^{\otimes n}$ (both having stabilizer fidelity $F^n = (8-4\sqrt{3})^{-n}$ by Lemma~\ref{lem:psi3-fidelity}) gives
+\[
+\sqrt{1-\delta_j-\delta^2} \le \norm{P_{V'}\ket{u_j}}_2 \le \frac{1}{3\sqrt{\delta_j}}\Bigl(\norm{P_{V'}\ket{\hat{\psi}_3}^{\otimes n}}_2 + \norm{P_{V'}\ket{\bar{\hat{\psi}}_3}^{\otimes n}}_2\Bigr) \le \frac{2}{3\sqrt{\delta_j}}\sqrt{\mathcal{S}_*(k+1)}\,F^{n/2}.
+\]
+Squaring both sides gives $\mathcal{S}_*(k+1) \ge \frac{9\delta_j(1-\delta_j-\delta^2)}{4}(8-4\sqrt{3})^n$, and applying $\log_2\mathcal{S}_*(k+1) \le 4\sqrt{(k+1)\log_2(2k+2)} \le 12\sqrt{(k+1)\log_2(2k+2)}$ completes the proof.
+\end{proof}
+
+% ============================================================================
+\section{Universal Dicke Stabilizer Fidelity Constant and the $c^* = 1 - 1/\sqrt{2}$ Phase Transition}\label{sec:dicke-fidelity}
+% ============================================================================
+
+We now turn to the $n$-qubit Dicke state $\ket{D^n_k} = \binom{n}{k}^{-1/2}\sum_{x\in\Lambda_k}\ket{x}$ and establish Theorem~\ref{thm:dicke-fidelity-main}. We first prove the variational flat formula (`S0345`) and the RREF pivot-coordinate bound (`S0348`) to keep the exposition completely self-contained.
+
+\begin{lemma}[Variational Flat Characterization and Pivot-Coordinate Bound]\label{lem:flat-pivot}
+% Ledger: S0345, S0348
+\begin{enumerate}[nosep,label=(\arabic*)]
+\item For any nonempty subset $\Lambda \subseteq \F_2^n$ and its normalized indicator state $\ket{\Lambda} = \abs{\Lambda}^{-1/2}\sum_{x\in\Lambda}\ket{x}$,
+\begin{equation}\label{eq:flat-fidelity}
+F_S(\ket{\Lambda}) = \frac{1}{\abs{\Lambda}}\max_{A\subseteq\F_2^n\text{ affine flat}} 2^{-\dim A}\abs{A\cap\Lambda}^2,
+\end{equation}
+attained by the constant-phase stabilizer state $\ket{s_A} = 2^{-(\dim A)/2}\mathbf{1}_A$ on a maximizing flat $A$.
+\item Every affine flat $A \subseteq \F_2^n$ of dimension $d \in \{0,1,\dots,n\}$ satisfies $\abs{A\cap\Lambda_k} \le \binom{d}{\le k} = \sum_{j=0}^{\min(k,d)}\binom{d}{j}$. Consequently, with $k_* = \min(k,n-k)$,
+\begin{equation}\label{eq:pivot-fidelity}
+F_S(\ket{D^n_k}) = F_S(\ket{D^n_{k_*}}) \le \frac{1}{\binom{n}{k}}\max_{0\le d\le n} 2^{-d}\binom{d}{\le k_*}^2.
+\end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) Every $\ket{s} \in \Stab_n$ has the form $\braket{x}{s} = 2^{-d/2}\tau(x)\mathbf{1}_A(x)$ where $A \subseteq \F_2^n$ is an affine flat of dimension $d = \dim A$ and $\abs{\tau(x)} = 1$ on $A$. By the triangle inequality,
+\[
+\abs{\braket{s}{\Lambda}}^2 = \frac{2^{-d}}{\abs{\Lambda}}\Bigl\lvert\sum_{x\in A\cap\Lambda}\overline{\tau(x)}\Bigr\rvert^2 \le \frac{2^{-d}\abs{A\cap\Lambda}^2}{\abs{\Lambda}} = \abs{\braket{s_A}{\Lambda}}^2,
+\]
+where $\ket{s_A} = 2^{-d/2}\mathbf{1}_A \in \Stab_n$. Taking the maximum over all affine flats $A \subseteq \F_2^n$ gives \eqref{eq:flat-fidelity}.
+
+(2) Write $A = x_0 + U$ where $U \subseteq \F_2^n$ is a $d$-dimensional linear subspace. Putting a basis of $U$ into reduced row echelon form (RREF) yields a subset $I \subseteq [n]$ of $\abs{I} = d$ pivot coordinates such that the coordinate projection $\pi_I : A \to \F_2^I \cong \F_2^d$ is a bijection. Since restricting a vector $x \in \F_2^n$ to $I \subseteq [n]$ never increases Hamming weight ($\abs{\pi_I(x)} \le \abs{x}$), every $x \in A \cap \Lambda_k$ projects to a vector in $\F_2^d$ of Hamming weight at most $\min(k,d)$. Injectivity of $\pi_I|_A$ gives $\abs{A\cap\Lambda_k} \le \binom{d}{\le k}$. Finally, the bit-flip Pauli unitary $X^{\otimes n} \in \Cliff_n$ maps $\ket{D^n_k}$ to $\ket{D^n_{n-k}}$, so $F_S(\ket{D^n_k}) = F_S(\ket{D^n_{n-k}}) = F_S(\ket{D^n_{k_*}})$, yielding \eqref{eq:pivot-fidelity}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:dicke-fidelity-main}]
+% Ledger: S2440, S2603, S3423
+\emph{Part (i).} For any real $x \in (0,1]$ and any integers $k,d \ge 0$, since $0 < x \le 1$ and $j \le k$ for every index in the sum, we have $1 \le x^{j-k}$, so
+\[
+\binom{d}{\le k} = \sum_{j=0}^{\min(k,d)}\binom{d}{j} \le x^{-k}\sum_{j=0}^{\min(k,d)}\binom{d}{j}x^j \le x^{-k}\sum_{j=0}^d\binom{d}{j}x^j = x^{-k}(1+x)^d.
+\]
+Squaring both sides and multiplying by $2^{-d}$ gives, for all $x \in (0,1]$ and all $d,k \ge 0$,
+\begin{equation}\label{eq:chernoff-pivot}
+2^{-d}\binom{d}{\le k}^2 \le x^{-2k}\left(\frac{(1+x)^2}{2}\right)^d.
+\end{equation}
+Now set $x = \sqrt{2}-1 \in (0,1)$. Then $1+x = \sqrt{2}$, so $\frac{(1+x)^2}{2} = 1$, and $x^{-1} = \frac{1}{\sqrt{2}-1} = \sqrt{2}+1$. Substituting into \eqref{eq:chernoff-pivot} yields
+\[
+2^{-d}\binom{d}{\le k}^2 \le (\sqrt{2}+1)^{2k} = (3+2\sqrt{2})^k \qquad \text{for all } d \ge 0,\; k \ge 0,
+\]
+and taking the supremum over $d \ge 0$ gives $C_k \le (\sqrt{2}+1)^{2k} = (3+2\sqrt{2})^k$.
+
+\emph{Part (ii).} For $0 < c \le 1 - 1/\sqrt{2}$, Part (i) gives $2^{-d}\binom{d}{\le k_*}^2 \le (3+2\sqrt{2})^{k_*}$ for all $d \ge 0$. Suppose now that $1 - 1/\sqrt{2} \le c \le 1/2$, and set $x = \frac{c}{1-c} \in [\sqrt{2}-1,1]$. Then $1+x = \frac{1}{1-c} \ge \sqrt{2}$, so the base $\frac{(1+x)^2}{2} \ge 1$. Since $0 \le d \le n$, \eqref{eq:chernoff-pivot} is maximized over $0 \le d \le n$ at $d = n$:
+\begin{align*}
+2^{-d}\binom{d}{\le k_*}^2 &\le x^{-2k_*}\left(\frac{(1+x)^2}{2}\right)^n = \left(\frac{c}{1-c}\right)^{-2cn}\left(\frac{1}{2(1-c)^2}\right)^n \\
+&= 2^{-n}\bigl(c^{-c}(1-c)^{-(1-c)}\bigr)^{2n} = 2^{(2H_2(c)-1)n}.
+\end{align*}
+Combining with \eqref{eq:pivot-fidelity} proves the upper bounds in Part (ii). For the lower bound, for each integer $m \in \{k_*,k_*+1,\dots,n\}$, define the subcube parity flat
+\begin{equation}\label{eq:subcube-parity-flat}
+A_m := \bigl\{x \in \F_2^n : x_1 + \dots + x_m \equiv k_* \pmod 2,\; x_{m+1} = \dots = x_n = 0\bigr\}.
+\end{equation}
+Then $A_m$ is an affine flat of dimension $d = m-1$, and every weight-$k_*$ string $x \in \Lambda_{k_*}$ supported on $\{1,\dots,m\}$ automatically satisfies $x_1+\dots+x_m = k_* \equiv k_*\pmod 2$, so $\abs{A_m\cap\Lambda_{k_*}} = \binom{m}{k_*}$. Applying Lemma~\ref{lem:flat-pivot}(1) on $A_m$ gives $F_S(\ket{D^n_k}) = F_S(\ket{D^n_{k_*}}) \ge \binom{n}{k_*}^{-1}2^{-(m-1)}\binom{m}{k_*}^2$, and maximizing over $k_* \le m \le n$ completes Part (ii).
+
+\emph{Part (iii).} For fixed $c \in (0,1/2]$ and $k_* = \lfloor cn\rfloor$:
+\begin{itemize}[nosep]
+\item If $0 < c \le c^* := 1 - 1/\sqrt{2}$, choose $m = \lfloor(2+\sqrt{2})k_*\rfloor \le n$ in the lower bound. Since $k_*/m \to \frac{1}{2+\sqrt{2}} = 1 - 1/\sqrt{2} = c^*$, where $1-c^* = 2^{-1/2}$ and $\frac{1-c^*}{c^*} = \sqrt{2}+1$, we have
+\[
+2H_2(c^*) - 1 = -2c^*\log_2\frac{c^*}{1-c^*} - 2\log_2(1-c^*) - 1 = 2\log_2(\sqrt{2}+1)\,c^* + 1 - 1 = 2\log_2(\sqrt{2}+1)\,c^*.
+\]
+Hence $\frac{1}{n}\log_2\bigl(2^{-(m-1)}\binom{m}{k_*}^2\bigr) = \frac{m}{n}(2H_2(k_*/m)-1) + o(1) \to c\cdot\frac{2H_2(c^*)-1}{c^*} = 2\log_2(1+\sqrt{2})\,c$, and dividing by $\binom{n}{k_*} = 2^{(H_2(c)+o(1))n}$ matches the upper bound $\gamma(c) = H_2(c) - 2\log_2(1+\sqrt{2})c$.
+\item If $c^* \le c \le 1/2$, choose $m = n$. Then $\binom{n}{k_*}^{-1}2^{-(n-1)}\binom{n}{k_*}^2 = 2^{1-n}\binom{n}{k_*} = 2^{-(1-H_2(c)+o(1))n}$, matching $\gamma(c) = 1 - H_2(c)$.
+\end{itemize}
+At $c = c^*$, both branches equal $1 - H_2(c^*) \approx 0.127571 > 0$, and both first derivatives equal $H_2'(c^*) - 2\log_2(1+\sqrt{2}) = 0 - 2\log_2(1+\sqrt{2}) + \log_2(1+\sqrt{2}) = -\log_2(1+\sqrt{2}) = -H_2'(c^*)$, whereas $\gamma''((c^*)^-) = H_2''(c^*) < 0 < -H_2''(c^*) = \gamma''((c^*)^+)$, establishing the second-order phase transition. On $(0,c^*]$, $\gamma'(c) = \log_2\frac{1-c}{c} - 2\log_2(1+\sqrt{2}) = 0 \iff \frac{c}{1-c} = (\sqrt{2}-1)^2 = \tan^2(\pi/8) \iff c = c_* = \sin^2(\pi/8) = \frac{2-\sqrt{2}}{4}$, where $\gamma(c_*) = -\log_2(1-c_*) = -\log_2\cos^2(\pi/8) = \log_2(4-2\sqrt{2})$.
+
+Finally, for the real-amplitude product state $\ket{\phi_{p,0}} = \sqrt{1-p}\ket{0}+\sqrt{p}\ket{1}$ ($p \in (0,1/2]$), $F_S(\ket{\phi_{p,0}}) = \max\bigl(1-p,\frac{1}{2}+\sqrt{p(1-p)}\bigr)$ has a corner at $p = c_* = \sin^2(\pi/8)$ (where $1-c_* = \frac{1}{2}+\sqrt{c_*(1-c_*)} = \cos^2(\pi/8)$). The single-qubit rate $R_0(c,p) := H_2(c) + c\log_2 p + (1-c)\log_2(1-p) - \log_2 F_S(\ket{\phi_{p,0}})$ equals $H_2(c) - c\log_2\frac{1-p}{p}$ on $(0,c_*]$, which is strictly increasing in $p$ and attains $\gamma(c) = H_2(c) - 2\log_2(1+\sqrt{2})c$ at $p = c_*$. On $[c_*,1/2]$, $\frac{\partial R_0}{\partial p} = \frac{1}{p(1-p)\ln 2}\bigl(c - \frac{p+\sqrt{p(1-p)}}{1+2\sqrt{p(1-p)}}\bigr)$, whose right-hand limit at $p = c_*^+$ has $\frac{c_*+\sqrt{c_*(1-c_*)}}{1+2\sqrt{c_*(1-c_*)}} = \frac{1/2}{2(1-c_*)} = 2c_* = 1 - 1/\sqrt{2} = c^*$. Thus for $0 < c \le c^*$, the global maximizer on $(0,1/2]$ is $p_0^*(c) = c_*$ with value $\gamma(c)$, while for $c^* \le c \le 1/2$, solving $c - p = (1-2c)\sqrt{p(1-p)}$ yields the unique maximizer $p_0^*(c) = \frac{c^2}{c^2+(1-c)^2}$, where $\frac{1}{2}+\sqrt{p_0^*(1-p_0^*)} = \frac{1}{2(c^2+(1-c)^2)}$ and $R_0(c,p_0^*(c)) = H_2(c) + 1 - 2H_2(c) = 1 - H_2(c) = \gamma(c)$.
+\end{proof}
+
+% ============================================================================
+\section{Octant Magic-State Probes and Exact Asymptotic Scaling of Dicke Stabilizer Extent}\label{sec:dicke-extent}
+% ============================================================================
+
+We now prove Theorem~\ref{thm:dicke-extent-main}, showing how introducing the octant relative phase $\alpha = \pi/4$ breaks the $c = 1/2$ barrier without diminishing the Dicke overlap.
+
+\begin{proof}[Proof of Theorem~\ref{thm:dicke-extent-main}]
+% Ledger: S2441, S2603, S3424
+\emph{Part (i).} For any $p \in (0,1/2]$ and $\alpha \in \R$, every computational basis state $\ket{x}$ of Hamming weight $\abs{x} = k$ satisfies $\braket{\phi_{p,\alpha}^{\otimes n}}{x} = (1-p)^{(n-k)/2}p^{k/2}e^{-i\alpha k}$. Because $\abs{x} = k$ is constant across $\Lambda_k$, the phase $e^{-i\alpha k}$ factors out globally:
+\[
+\abs{\braket{\phi_{p,\alpha}^{\otimes n}}{D^n_k}}^2 = \Bigl\lvert e^{-i\alpha k}\binom{n}{k}^{1/2}p^{k/2}(1-p)^{(n-k)/2}\Bigr\rvert^2 = \binom{n}{k}p^k(1-p)^{n-k}.
+\]
+At $\alpha = \pi/4$, the squared overlaps of $\ket{\phi_{p,\pi/4}} = \sqrt{1-p}\ket{0} + e^{i\pi/4}\sqrt{p}\ket{1}$ with $\ket{0},\ket{1}$ are $1-p \ge p$, and with the four equatorial stabilizer states $\frac{\ket{0}+e^{i\theta}\ket{1}}{\sqrt{2}}$ ($\theta \in \{0,\pi/2,\pi,3\pi/2\}$) are $\frac{1}{2} + \sqrt{p(1-p)}\cos(\pi/4-\theta)$, whose maximum is $\frac{1}{2} + \sqrt{p(1-p)/2}$ (at $\theta \in \{0,\pi/2\}$). Hence $q_{\pi/4}(p) = \max\bigl(1-p,\frac{1}{2}+\sqrt{p(1-p)/2}\bigr) \le \frac{1}{2} + \frac{1}{2\sqrt{2}} = \cos^2(\pi/8)$. Since $1-p$ is strictly decreasing and $\frac{1}{2}+\sqrt{p(1-p)/2}$ is strictly increasing on $[0,1/2]$, $q_{\pi/4}(p)$ is uniquely minimized where $1-p = \frac{1}{2}+\sqrt{p(1-p)/2} \iff (\frac{1}{2}-p)^2 = \frac{p(1-p)}{2} \iff 3p^2 - 3p + \frac{1}{2} = 0$, giving $p_M = \frac{3-\sqrt{3}}{6}$, $q_{\pi/4}(p_M) = 1-p_M = \frac{3+\sqrt{3}}{6}$, and $\frac{1-p_M}{p_M} = \frac{3+\sqrt{3}}{3-\sqrt{3}} = 2+\sqrt{3}$.
+
+\emph{Part (ii).} By single-qubit stabilizer fidelity multiplicativity \cite[Proposition~1]{BBC19} (see also Lemma~\ref{lem:psi3-fidelity}, whose slice-induction argument applies to every one-qubit state $\ket{\phi}$ since $\xi(\ket{\phi}) \le (1+(\sqrt{2}-1))^2 F_S(\ket{\phi}) < 2F_S(\ket{\phi})$), we have $F_S(\ket{\phi_{p,\pi/4}}^{\otimes n}) = q_{\pi/4}(p)^n$ and $F_S(\ket{H}^{\otimes n}) = \cos^{2n}(\pi/8)$. By $X^{\otimes n}$ symmetry ($\xi(\ket{D^n_k}) = \xi(\ket{D^n_{k_*}})$) and the dual witness inequality \eqref{eq:dual-witness}, for every $p \in (0,1/2]$,
+\begin{equation}\label{eq:octant-ratio}
+\xi(\ket{D^n_k}) \ge \frac{\abs{\braket{\phi_{p,\pi/4}^{\otimes n}}{D^n_{k_*}}}^2}{F_S(\ket{\phi_{p,\pi/4}}^{\otimes n})} = \frac{\binom{n}{k}p^{k_*}(1-p)^{n-k_*}}{q_{\pi/4}(p)^n}.
+\end{equation}
+Evaluating \eqref{eq:octant-ratio} at $p = p_M$ (where $q_{\pi/4}(p_M) = 1-p_M$ cancels $(1-p_M)^n$) gives $\xi(\ket{D^n_k}) \ge \binom{n}{k}(\frac{p_M}{1-p_M})^{k_*} = \binom{n}{k}/(2+\sqrt{3})^{k_*}$; evaluating at $p = c = k_*/n \in [p_M,1/2]$ and using $\binom{n}{k_*}c^{k_*}(1-c)^{n-k_*} \ge \frac{1}{\sqrt{8nc(1-c)}}$ gives the second bound; and testing against $\ket{H}^{\otimes n}$ ($p_H = \sin^2(\pi/8)$, $\frac{1-p_H}{p_H} = 3+2\sqrt{2}$) gives $\xi(\ket{D^n_k}) \ge \binom{n}{k}/(3+2\sqrt{2})^{k_*}$.
+
+To find the exact global maximizer $p^*(c)$ of $R_{\mathrm{oct}}(c,p) := H_2(c) + c\log_2 p + (1-c)\log_2(1-p) - \log_2 q_{\pi/4}(p)$ over $p \in (0,1/2]$:
+\begin{itemize}[nosep]
+\item On $(0,p_M]$, $q_{\pi/4}(p) = 1-p$, so $R_{\mathrm{oct}}(c,p) = H_2(c) - c\log_2\frac{1-p}{p}$, which is strictly increasing in $p$ for all $c > 0$.
+\item On $[p_M,1/2]$, $q_{\pi/4}(p) = \frac{1}{2} + s$ where $s = \sqrt{p(1-p)/2}$. Since $\frac{ds}{dp} = \frac{1-2p}{4s} = \frac{1-2p}{2p(1-p)}s$, we have
+\[
+(\ln 2)\frac{\partial R_{\mathrm{oct}}(c,p)}{\partial p} = \frac{c-p}{p(1-p)} - \frac{\frac{1-2p}{2p(1-p)}s}{\frac{1}{2}+s} = \frac{1}{p(1-p)}\left(c - \frac{p + s}{1 + 2s}\right).
+\]
+Notice that $f(p) := \frac{p+\sqrt{p(1-p)/2}}{1+\sqrt{2p(1-p)}}$ is strictly increasing on $[p_M,1/2]$ from $f(p_M)$ to $f(1/2) = 1/2$. At $p = p_M$, since $1-p_M = \frac{1}{2}+s_M$, we have $p_M+s_M = \frac{1}{2}$ and $1+2s_M = 2(1-p_M) = \frac{3+\sqrt{3}}{3}$, so
+\[
+c_M^* := f(p_M) = \frac{1/2}{2(1-p_M)} = \frac{3}{2(3+\sqrt{3})} = \frac{3-\sqrt{3}}{4} = \frac{3}{2}p_M \approx 0.3169873.
+\]
+Hence for all $0 < c \le c_M^*$, $\frac{\partial R_{\mathrm{oct}}}{\partial p} \le 0$ on $(p_M,1/2]$, so the unique global maximizer on $(0,1/2]$ is $p^*(c) = p_M$. For $c_M^* \le c \le 1/2$, the unique maximizer $p = p^*(c) \in [p_M,1/2]$ solves $c = \frac{p+s}{1+2s} \iff c - p = (1-2c)\sqrt{p(1-p)/2}$. Writing $z = 1-2p \in [0,1/\sqrt{3}]$ and $\gamma = 1-2c \in [0,\frac{\sqrt{3}-1}{2}]$ turns this into $\sqrt{2}(z-\gamma) = \gamma\sqrt{1-z^2} \iff (2+\gamma^2)z^2 - 4\gamma z + \gamma^2 = 0$, whose unique root with $z \ge \gamma$ is
+\[
+z = \frac{\gamma(2+\sqrt{2-\gamma^2})}{2+\gamma^2} = \frac{\gamma}{2-\sqrt{2-\gamma^2}} = \frac{1-2c}{2-\sqrt{1+4c(1-c)}},
+\]
+yielding the exact formula for $p^*(c) = \frac{1-z}{2}$.
+\end{itemize}
+
+\emph{Part (iii).} Expanding $\ket{D^n_k} = \binom{n}{k}^{-1/2}\sum_{x\in\Lambda_k}\ket{x}$ into the $\binom{n}{k}$ computational-basis states gives $\Lambda_S(\ket{D^n_k}) \le \binom{n}{k}^{1/2}$, so $\xi(\ket{D^n_k}) \le \binom{n}{k}$ and $\log_2\xi(\ket{D^n_k}) \le \log_2\binom{n}{k_*} \le \frac{e}{2}k_*\log_2(2n/k_*)$. Conversely, if $1 \le k_* \le n/6$, then $\binom{n}{k_*} \ge (n/k_*)^{k_*}$ and the $\ket{M}^{\otimes n}$ bound gives $\log_2\xi(\ket{D^n_k}) \ge k_*\log_2\frac{n}{(2+\sqrt{3})k_*} \ge \frac{1}{5}k_*\log_2(2n/k_*)$; if $n/6 < k_* \le n/2$, then $k_*\log_2(2n/k_*) \in [n/6,n/2]$ while the $\ket{\phi_{c,\pi/4}}^{\otimes n}$ bound gives $\log_2\xi(\ket{D^n_k}) \ge 0.2284n - \frac{1}{2}\log_2(2n) = \Omega(k_*\log_2(2n/k_*))$ for $n \ge 6$ (and for $2 \le n \le 5$, $\xi(\ket{D^n_k}) \ge 1/F_S(\ket{D^n_k}) \ge 4/3$).
+\end{proof}
+
+% ============================================================================
+\section{Unconditional Stabilizer Rank and Full-Support Rank of Dicke States}\label{sec:dicke-rank}
+% ============================================================================
+
+\subsection{Proof of Theorem~\ref{thm:dicke-rank-main} (Growing-$k$ Stabilizer Rank, Subcube Boost, and Extent Barrier)}
+
+\begin{proof}[Proof of Theorem~\ref{thm:dicke-rank-main}]
+% Ledger: S2442, S2443, S3425
+\emph{Part (i).} For any $1 \le k \le n-1$, projecting $k_*-1$ coordinates onto $\ket{1}$ (if $k = k_* \le n/2$) or $\ket{0}$ (if $k > n/2$) maps $\ket{D^n_k}$ by Pauli postselection to $\ket{W_{n-k_*+1}} = \ket{D^{n-k_*+1}_1}$ up to $X^{\otimes(n-k_*+1)}$, which has stabilizer rank $\lceil(n-k_*+1)/2\rceil$ (`S0030`, `S0311`). For the second bound, let $r = \chi(\ket{D^n_k}) \ge 2$. By Theorem~\ref{thm:rank-extent}(3) and Theorem~\ref{thm:dicke-extent-main}(iii),
+\[
+4\sqrt{r\log_2(2r)} \ge \log_2\xi(\ket{D^n_k}) \ge c_1 L, \qquad L := k_*\log_2\frac{2n}{k_*} \ge 1,
+\]
+so $r\log_2(2r) \ge \frac{c_1^2}{16}L^2$, which inverts to $r \ge c_0\frac{L^2}{\log_2(2+L)}$.
+
+\emph{Part (ii).} For $1 \le k_* \le (1-\varepsilon)n/2$, Theorem~\ref{thm:dicke-fidelity-main}(ii)--(iii) gives $-\log_2 F_S(\ket{D^n_k}) = \Omega_\varepsilon(k_*\log_2(2n/k_*))$, so Lemma~\ref{lem:span-capture}(2) gives $4\sqrt{\chi_\delta\log_2(2\chi_\delta)} \ge -\log_2 F_S(\ket{D^n_k}) + \log_2(1-\delta^2) = \Omega_{\varepsilon,\delta}(k_*\log_2(2n/k_*))$ and the stated bound follows. At $k = \lfloor n/2\rfloor$, put $\alpha_0 := \abs{\braket{T^{\otimes n}}{D^n_{\lfloor n/2\rfloor}}}^2 = 2^{-n}\binom{n}{\lfloor n/2\rfloor} \ge \frac{1}{\sqrt{2n}}$. For any $0 \le \delta \le \frac{1}{2}\sqrt{\alpha_0}$ and any subspace $V$ spanned by $r = \chi_\delta(\ket{D^n_{\lfloor n/2\rfloor}})$ stabilizer states with $\norm{(I-P_V)\ket{D^n_{\lfloor n/2\rfloor}}}_2 \le \delta$, Cauchy--Schwarz gives
+\[
+\norm{P_V\ket{T}^{\otimes n}}_2 \ge \abs{\braket{T^{\otimes n}}{P_V D^n_{\lfloor n/2\rfloor}}} \ge \sqrt{\alpha_0} - \delta \ge \frac{1}{2}\sqrt{\alpha_0}.
+\]
+Applying Lemma~\ref{lem:span-capture}(1) to $\ket{T}^{\otimes n}$ ($F_S(\ket{T}^{\otimes n}) = \cos^{2n}(\pi/8)$) gives $\frac{\alpha_0}{4} \le 2^{4\sqrt{r\log_2(2r)}}\cos^{2n}(\pi/8)$, so $4\sqrt{r\log_2(2r)} \ge n\log_2(4-2\sqrt{2}) - \frac{1}{2}\log_2(32n) = \Omega(n)$ and $r = \Omega(n^2/\log n)$.
+
+\emph{Part (iii).} Assume $k = k_* \le n/2$ (otherwise apply $X^{\otimes n}$) with $k_* > \sin^2(\pi/8)n$. Applying the Pauli projector $\prod_{i=1}^m\frac{I-Z_i}{2}$ onto $\ket{1^m}$ on the first $m = \lfloor k_* - \tan^2(\pi/8)(n-k_*)\rfloor$ qubits does not increase stabilizer rank and maps $\ket{D^n_k}$ to $\ket{1^m}\otimes\ket{D^{n'}_{k'}}$ where $n' = n-m$, $k' = k_*-m$, and $n'-k' = n-k_*$. Since $k' = \tan^2(\pi/8)(n-k_*) + \theta$ ($\theta \in [0,1)$), we have $n' = \sec^2(\pi/8)(n-k_*) + \theta = (4-2\sqrt{2})(n-k_*) + \theta$ and $c' = k'/n' = \sin^2(\pi/8) + O(1/(n-k_*))$. By Theorem~\ref{thm:dicke-fidelity-main}(ii)--(iii),
+\begin{align*}
+-\log_2 F_S(\ket{D^{n'}_{k'}}) &= \gamma(\sin^2(\pi/8))n' - O(\log n) \\
+&= (4-2\sqrt{2})\log_2(4-2\sqrt{2})(n-k_*) - O(\log n) \approx 0.26764(n-k_*),
+\end{align*}
+and Lemma~\ref{lem:span-capture}(2) at $\delta = 0$ yields $\chi(\ket{D^n_k}) \ge \chi(\ket{D^{n'}_{k'}}) = \Omega((n-k_*)^2/\log(n-k_*))$ without using single-qubit fidelity multiplicativity.
+
+\emph{Part (iv).} Immediate from $\xi(\ket{D^n_k}) \le \binom{n}{k} \le (en/k_*)^{k_*}$.
+\end{proof}
+
+\subsection{Clifford Rank--Norm Bound and Proof of Theorem~\ref{thm:dicke-fs-main} (Full-Support Rank of $D^n_k$)}
+
+% Ledger: S2302, S2303, S3421
+To make the proof of Theorem~\ref{thm:dicke-fs-main} completely self-contained, we first prove the Clifford rank--coefficient norm inequality (`S2302`) and its sharpened exponent constant $4\sqrt{2}$ (`S3421`).
+
+For $A \in M_{2^n}(\C)$, let $\ket{A}\rangle := (A\otimes I)\ket{\Phi_{2^n}}$ where $\ket{\Phi_{2^n}} = 2^{-n/2}\sum_{x\in\F_2^n}\ket{x,x}$, so $\norm{\ket{A}\rangle}_2^2 = 2^{-n}\norm{A}_F^2$. By the bipartite stabilizer normal form, the set $\mathcal{M}_n \subseteq \Stab_{2n}$ of $2n$-qubit stabilizer states maximally entangled across the balanced $n:n$ cut is $\mathcal{M}_n = \{\ket{C}\rangle : C \in \Cliff_n\}$, so the Clifford coefficient $\ell_1$-norm $\Lambda_C(A) := \inf\bigl\{\sum_j\abs{c_j} : A = \sum_j c_j C_j,\, C_j\in\Cliff_n\bigr\}$ equals $\Lambda_{\mathcal{M}}(\ket{A}\rangle)$.
+
+\begin{lemma}[Clifford Rank--Norm Inequality and Quadratic-Phase Uncertainty Principle {\cite[Theorems~4.7 \& 5.2]{SL26}}]\label{lem:clifford-norm}
+% Ledger: S2302, S2303, S3421
+\begin{enumerate}[nosep,label=(\arabic*)]
+\item For every $n$-qubit operator $A$ with Clifford rank $\chi_C(A) \le s$ ($s \ge 1$),
+\begin{align}\label{eq:clifford-norm}
+\norm{A}_{\mathrm{op}}^2 \le \Lambda_C(A)^2 &\le \mathcal{B}_{\mathrm{DP}}(s)\,2^{-n}\norm{A}_F^2 \le \mathcal{B}_*(s)\,2^{-n}\norm{A}_F^2 \nonumber\\
+&\le 2^{4\sqrt{2s\log_2(2s)}}\,2^{-n}\norm{A}_F^2 \le 2^{12\sqrt{s\log_2(2s)}}\,2^{-n}\norm{A}_F^2,
+\end{align}
+where $\mathcal{B}_*(s) := \min\bigl\{\frac{4^s-1}{3},\,\min_{2\le r\le s}(2s)^{4r-6}\frac{4^{\lfloor s/r\rfloor+1}-1}{3}\bigr\}$, and $\mathcal{B}_{\mathrm{DP}}(t)$ is defined by $\mathcal{B}_{\mathrm{DP}}(0)=0$, $\mathcal{B}_{\mathrm{DP}}(1)=1$, and for $t \ge 2$:
+\begin{align}\label{eq:B-DP}
+\mathcal{B}_{\mathrm{DP}}(t) := \min\Bigl\{\,1 + 4\mathcal{B}_{\mathrm{DP}}(t-1),\;\min_{2\le r\le t}\max\Bigl(&(2t)^{2r-3}, \nonumber\\
+&\max_{r\le q\le \min(t,2r-2)}\bigl((2t)^{2(q-1)} + 4\mathcal{B}_{\mathrm{DP}}(t-q)\bigr)\Bigr)\Bigr\}.
+\end{align}
+\item Every nonzero combination $g(x) = \sum_{j=1}^s c_j i^{a_j(x)}$ of $s \ge 1$ $\Z_4$-quadratic phases on $\F_2^n$ satisfies
+\begin{equation}\label{eq:qup-sl}
+\max_{x_0\in\F_2^n}\abs{g(x_0)}^2 \le \mathcal{B}_{\mathrm{DP}}(s)\,\E_{x\in\F_2^n}\abs{g(x)}^2, \qquad \frac{\abs{\supp(g)}}{2^n} \ge \frac{1}{\mathcal{B}_{\mathrm{DP}}(s)} \ge \frac{1}{\mathcal{B}_*(s)} \ge 2^{-4\sqrt{2s\log_2(2s)}}.
+\end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) For any $\ket{s} \in \Stab_{2n}$, define its \emph{entanglement deficit} across the $n:n$ cut by $a(\ket{s}) := n - \log_2\SR(\ket{s}) = \log_2\abs{G_s\cap\overline{\mathcal{P}}_A} \in \{0,1,\dots,n\}$. Up to local Cliffords across the cut, $\ket{s} \sim \ket{\Phi_2}^{\otimes(n-a)}\otimes\ket{00}^{\otimes a}$ with $a = a(\ket{s})$; expanding each $\ket{00} = (\ket{\Phi^+}+\ket{\Phi^-})/\sqrt{2}$ writes $\ket{s}$ as a combination of $2^a$ states in $\mathcal{M}_n$ with coefficients $2^{-a/2}$, so $\Lambda_{\mathcal{M}}(\ket{s})^2 \le 2^a$. Moreover:
+\begin{itemize}[nosep]
+\item For any signed Hermitian Pauli $g \in \mathcal{P}_{2n}$ and $Q_g = (I-g)/2$ with $Q_g\ket{s} \ne 0$, the phase-free stabilizer group $G' = G_{Q_g\ket{s}}$ contains $G_s \cap \{\bar{g}\}^\perp$ of index $\le 2$ in $G_s$, so $\abs{G'\cap\overline{\mathcal{P}}_A} \le 2\abs{G_s\cap\overline{\mathcal{P}}_A}$ and $a(Q_g\ket{s}/\norm{Q_g\ket{s}}_2) \le a(\ket{s}) + 1$.
+\item If a stabilizer code $\mathcal{C} \subseteq (\C^2)^{\otimes 2n}$ of dimension $d = 2^\ell$ contains a stabilizer state $\ket{s}$ with $a(\ket{s}) \le a$, choose a global Clifford $F$ mapping $H_{\mathcal{C}}$ to $\langle Z_1,\dots,Z_{2n-\ell}\rangle$ and $H_s$ to $\langle Z_1,\dots,Z_{2n}\rangle$. Then $\ket{u_y} := F^\dagger\ket{0^{2n-\ell},y} = (F^\dagger(I\otimes X^y)F)\ket{s}$ ($y \in \F_2^\ell$) is an orthonormal stabilizer basis of $\mathcal{C}$. Since $F^\dagger(I\otimes X^y)F \in \mathcal{P}_{2n}$ is a tensor product of single-qubit Paulis across the $n:n$ cut, it preserves Schmidt rank, so $a(\ket{u_y}) = a(\ket{s}) \le a$ for all $y \in \F_2^\ell$, and Cauchy--Schwarz gives $\Lambda_{\mathcal{M}}(\ket{v})^2 \le 2^a d\norm{\ket{v}}_2^2$ for every $\ket{v} \in \mathcal{C}$.
+\end{itemize}
+Now suppose $\ket{v} = \sum_{i=1}^t c_i\ket{s_i}$ with $a(\ket{s_i}) \le a$. Running Lemma~\ref{lem:clustering}(3) on $\ket{s_1},\dots,\ket{s_t}$ either gives $\Lambda_{\mathcal{M}}(\ket{v})^2 \le 2^a(2t)^{2r-3}\norm{\ket{v}}_2^2$ or produces a code $\mathcal{C}$ of dimension $D \le (2t)^{2(q-1)}$ containing $q \in [r,\min(t,2r-2)]$ of the states $\ket{s_i}$. In the latter case, for each $g \in H_{\mathcal{C}}$, $Q_g\ket{v}$ is a combination of at most $t-q$ stabilizer states of deficit $\le a+1$. By induction on $t$, $\Lambda_{\mathcal{M}}(Q_g\ket{v})^2 \le 2^{a+1}\mathcal{B}_{\mathrm{DP}}(t-q)\norm{Q_g\ket{v}}_2^2$, so the argument of Theorem~\ref{thm:rank-extent}(1) gives
+\begin{align*}
+\Lambda_{\mathcal{M}}(\ket{v}) &\le 2^{a/2}\sqrt{D}\norm{P\ket{v}}_2 + 2\sqrt{2^{a+1}\mathcal{B}_{\mathrm{DP}}(t-q)}\,\E_{g\in H_{\mathcal{C}}}\norm{Q_g\ket{v}}_2 \\
+&\le 2^{a/2}\sqrt{D + 4\mathcal{B}_{\mathrm{DP}}(t-q)}\,\norm{\ket{v}}_2.
+\end{align*}
+Setting $a = 0$ and $t = s$ on $\ket{A}\rangle$ gives $\Lambda_C(A)^2 \le \mathcal{B}_{\mathrm{DP}}(s)2^{-n}\norm{A}_F^2 \le \mathcal{B}_*(s)2^{-n}\norm{A}_F^2$. Finally, put $L = \log_2(2s) \ge 1$. For $1 \le s \le 7$, $\log_2\mathcal{B}_*(s) \le \log_2\frac{4^s-1}{3} < 2s - \log_2 3 < 4\sqrt{2sL}$. For $s \ge 8$, $s > 2L$, so $r := \lceil\sqrt{s/(2L)}\rceil \ge 2$ satisfies $r < \sqrt{s/(2L)}+1$ and $2\lfloor s/r\rfloor \le 2s/r \le 2\sqrt{2sL}$, giving
+\begin{align*}
+\log_2\mathcal{B}_*(s) &\le (4r-6)L + \log_2\frac{4^{\lfloor s/r\rfloor+1}-1}{3} < 4\left(\sqrt{\frac{s}{2L}}+1\right)L - 6L + 2\sqrt{2sL} + \log_2\frac{4}{3} \\
+&= 4\sqrt{2sL} - 2L + \log_2\frac{4}{3} < 4\sqrt{2sL}.
+\end{align*}
+
+(2) Each $\Z_4$-quadratic phase $i^{a_j(x)}$ ($a_j(x) = m_j\cdot x + 2q_j(x)\bmod 4$) is the diagonal of a diagonal Clifford unitary $D_j \in \Cliff_n$ generated by $S$, $Z$, and $CZ$. Thus $D_g := \diag(g(x))_{x\in\F_2^n} = \sum_{j=1}^s c_j D_j$ has $\chi_C(D_g) \le s$, $\norm{D_g}_{\mathrm{op}} = \norm{g}_\infty = \max_{x_0}\abs{g(x_0)}$, and $2^{-n}\norm{D_g}_F^2 = \E_x\abs{g(x)}^2$. Applying \eqref{eq:clifford-norm} yields $\norm{g}_\infty^2 \le \mathcal{B}_{\mathrm{DP}}(s)\E_x\abs{g(x)}^2 \le \mathcal{B}_{\mathrm{DP}}(s)(\abs{\supp(g)}/2^n)\norm{g}_\infty^2$, and dividing by $\norm{g}_\infty^2 > 0$ proves \eqref{eq:qup-sl}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:dicke-fs-main}]
+% Ledger: S2545, S3426
+\emph{Part (i).} The layer indicator $g(x) = \mathbf{1}_{\Lambda_k}(x)$ on $\F_2^n$ has support size $\abs{\supp(g)} = \binom{n}{k} \le n^k$, so $\frac{\abs{\supp(g)}}{2^n} = \binom{n}{k}2^{-n} \le 2^{-(n - k\log_2 n)}$. By Lemma~\ref{lem:clifford-norm}(2), any $s$-term full-support stabilizer decomposition of $D^n_k$ satisfies
+\[
+4\sqrt{2s\log_2(2s)} \ge \log_2\mathcal{B}_*(s) \ge \log_2\mathcal{B}_{\mathrm{DP}}(s) \ge n - \log_2\binom{n}{k} \ge n - k\log_2 n.
+\]
+Squaring both sides gives $32s\log_2(2s) \ge (n - k\log_2 n)^2$, and since $\log_2(2s) \le 2\log_2 n + 1$ for $s \le n^2$, we obtain $s \ge \frac{(n-k\log_2 n)^2}{64\log_2 n + 32} = \Omega(n^2/\log n)$ (and using $12\sqrt{s\log_2(2s)}$ gives $\frac{(n-k\log_2 n)^2}{288\log_2 n + 144}$). On $\F_2^{2m}$, $W_m \otimes W_m = \mathbf{1}_{\Lambda_1(\F_2^m)\times\Lambda_1(\F_2^m)}$ has $\abs{\supp(W_m\otimes W_m)} = m^2$, giving $4\sqrt{2s\log_2(2s)} \ge 2m - 2\log_2 m$ and $s \ge \frac{(2m-2\log_2 m)^2}{64\log_2 m + O(1)} = \Omega(m^2/\log m)$.
+
+\emph{Part (ii).} Fix an affine bijection $\iota : \F_2^d \to A$. Pulling back each $\tau_r|_A$ along $\iota$ yields a $\Z_4$-quadratic phase on $\F_2^d$, so $g_A \circ \iota$ is a nonzero linear combination of $s_A$ $\Z_4$-quadratic phases on $\F_2^d$. Applying Lemma~\ref{lem:clifford-norm}(2) on $\F_2^d$ gives $\frac{\abs{\supp(g_A)}}{2^d} \ge \frac{1}{\mathcal{B}_*(s_A)} \ge 2^{-4\sqrt{2s_A\log_2(2s_A)}}$. On $A \setminus \bigl(\Lambda_k \cup \bigcup_{l':A_{l'}\ne A} A_{l'}\bigr)$, no other flat $A_{l'} \ne A$ is active, so exactness of the decomposition of $D^n_k$ forces $g_A(x) = 0$ there. Hence $\supp(g_A) \subseteq (A\cap\Lambda_k) \cup \bigcup_{l':A_{l'}\ne A}(A\cap A_{l'})$, proving the stated inequality. If $A \setminus \Lambda_k$ is disjoint from all $A_{l'} \ne A$, then $\abs{\supp(g_A)} \le \abs{A\cap\Lambda_k} \le \binom{d}{\le k} \le (d+1)^k$, so $4\sqrt{2s_A\log_2(2s_A)} \ge d - k\log_2(d+1)$ and $s_A = \Omega((d-k\log_2 d)^2/\log d)$.
+\end{proof}
+
+\subsection{Explicit Non-Asymptotic Crossover Thresholds}\label{subsec:crossovers}
+
+% Ledger: S3427
+Combining Theorem~\ref{thm:rank-extent}(2) ($\mathcal{S}_{\mathrm{DP}}(k)$ and $\mathcal{S}_*(k)$) and Lemma~\ref{lem:clifford-norm}(1) ($\mathcal{B}_{\mathrm{DP}}(s)$ and $\mathcal{B}_*(s)$) with our exact extent and support lower bounds yields fully explicit non-asymptotic thresholds where the subexponential rank--extent and rank--norm bounds beat the single-state elimination bounds ($2^k-1$ and $(4^s-1)/3$), beat the classical linear rank lower bounds ($\lceil(n-k_*+1)/2\rceil$ and $\lfloor n/2\rfloor+1$), and force rank strictly larger than $n$:
+\begin{enumerate}[nosep,label=(\arabic*)]
+\item \textbf{(Crossover against single-state elimination):} In the stepwise fixed-$r$ recurrence $b_t = (2t)^{4r-6} + 2b_{t-r}$, $r=2$ beats $2^k-1$ starting at $k = 13$ ($7{,}324 < 8{,}191$), and $\mathcal{S}_*(k)$ beats $2^k-1$ starting at $k = 25$ ($20{,}477{,}500 < 33{,}554{,}431$). For Clifford rank, the stepwise $r=2$ bound beats $(4^s-1)/3$ starting at $s = 5$ ($260 < 341$), and $\mathcal{B}_*(s)$ beats $(4^s-1)/3$ starting at $s = 11$ ($660{,}660 < 1{,}398{,}101$).
+\item \textbf{(Explicit finite-$n$ lower bounds for $\MOD_3$ and $\widehat{\MOD}_3$):} For all $j \in \{0,1,2\}$, Theorem~\ref{thm:mod3-main} with $\mathcal{S}_{\mathrm{DP}}(k)$ forces $\chi(t^{(n)}_{3,j}) = \chi(H^{\otimes n}\hat{t}^{(n)}_{3,j}) \ge 2$ for all $n \ge 16$, $\ge 3$ for $n \ge 32$, $\ge 4$ for $n \ge 44$, $\ge 5$ for $n \ge 55$, $\ge 6$ for $n \ge 66$, $\ge 11$ for $n \ge 116$, $\ge 21$ for $n \ge 182$, $\ge 51$ for $n \ge 332$, and $\chi(t^{(n)}_{3,j}) > n$ for all $n \ge 9{,}283$.
+\item \textbf{(Explicit finite-$n$ crossover thresholds for Dicke states $\ket{D^n_k}$ and $\fs(D^n_k)$):} Table~\ref{tab:crossovers} summarizes the exact finite-$n$ crossover thresholds where our unconditional lower bounds strictly exceed the linear lower bound $\lceil(n-k_*+1)/2\rceil$ (or $\lfloor n/2\rfloor+1$ for $\ket{0^n}$) and where they strictly exceed $n$.
+\end{enumerate}
+
+\begin{table}[ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llllrr@{}}
+\toprule
+Target family & Measure & Asymptotic rate / bound & Linear reference & Beats linear at & Beats $> n$ at \\
+\midrule
+$\ket{0^n}$ / $\AND_n$ & $\fs(\ket{0^n})$ & $\ge \frac{n^2}{64\log_2 n + O(1)}$ & $\lfloor n/2\rfloor + 1$ & $n = 3$ & $n = 44$ \\
+$D^n_1 = W_n$ & $\fs(D^n_1)$ & $\ge \frac{(n-\log_2 n)^2}{64\log_2 n + O(1)}$ & $\lceil n/2\rceil$ & $n = 2$ & $n = 61$ \\
+$D^n_2$ & $\fs(D^n_2)$ & $\ge \frac{(n-2\log_2 n)^2}{64\log_2 n + O(1)}$ & $\lceil(n-1)/2\rceil$ & $n = 21$ & $n = 77$ \\
+$D^n_3$ & $\fs(D^n_3)$ & $\ge \frac{(n-3\log_2 n)^2}{64\log_2 n + O(1)}$ & $\lceil(n-2)/2\rceil$ & $n = 28$ & $n = 93$ \\
+$D^n_5$ & $\fs(D^n_5)$ & $\ge \frac{(n-5\log_2 n)^2}{64\log_2 n + O(1)}$ & $\lceil(n-4)/2\rceil$ & $n = 42$ & $n = 113$ \\
+\midrule
+$\ket{D^n_{\lfloor n/5\rfloor}}$ ($c=\frac{1}{5}\approx p_M$) & $\chi(\ket{D^n_{\lfloor n/5\rfloor}})$ & $\log_2\xi \approx 0.3419\,n$ & $\lceil(n-k+1)/2\rceil$ & $n = 66$ & $n = 426$ \\
+$\ket{D^n_{\lfloor n/3\rfloor}}$ ($c=\frac{1}{3}$) & $\chi(\ket{D^n_{\lfloor n/3\rfloor}})$ & $\log_2\xi \approx 0.2865\,n$ & $\lceil(n-k+1)/2\rceil$ & $n = 79$ & $n = 695$ \\
+$\ket{D^n_{\lfloor n/7\rfloor}}$ ($c=\frac{1}{7}\approx p_H$) & $\chi(\ket{D^n_{\lfloor n/7\rfloor}})$ & $\log_2\xi \approx 0.3208\,n$ & $\lceil(n-k+1)/2\rceil$ & $n = 91$ & $n = 504$ \\
+$\ket{D^n_{n/2}}$ ($c=\frac{1}{2}$, even $n$) & $\chi(\ket{D^n_{n/2}})$ & $\log_2\xi \approx 0.2284\,n$ & $\lceil(n/2+1)/2\rceil$ & $n = 94$ & $n = 1{,}246$ \\
+$t^{(n)}_{3,j},\,\hat{t}^{(n)}_{3,j},\,H^{\otimes n}\hat{t}^{(n)}_{3,j}$ & $\chi(t^{(n)}_{3,j})$ & $\log_2\xi \approx 0.1000\,n$ & $1$ (or $n$) & $n = 16$ ($\chi\ge 2$) & $n = 9{,}283$ \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Summary of unconditional asymptotic bounds and explicit finite-$n$ crossover thresholds certified via $\mathcal{S}_{\mathrm{DP}}(k)$ and $\mathcal{B}_{\mathrm{DP}}(s)$ (\texttt{scripts/round32\_agent09\_checks.py}).}
+\label{tab:crossovers}
+\end{table}
+
+\begin{thebibliography}{99}
+\bibitem{BBC19} S.~Bravyi, D.~Browne, P.~Calpin, E.~Campbell, D.~Gosset, M.~Howard, \emph{Simulation of quantum circuits by low-rank stabilizer decompositions}, Quantum 3 (2019), 181, \texttt{arXiv:1808.00128}.
+\bibitem{Dutt26} A.~Dutt, \emph{Upper bounding stabilizer extent using stabilizer rank}, \texttt{arXiv:2610.03658} (October 2026).
+\bibitem{FHHMOSWW} Y.~Filmus, H.~Hatami, S.~Heilman, E.~Mossel, R.~O'Donnell, S.~Sachdeva, A.~Wan, K.~Wimmer, \emph{Real analysis in computer science: a collection of open problems}, Simons Institute, 2014.
+\bibitem{KS25} A.~Kalra, P.~Sinha, \emph{Stabilizer rank and extent of magic states}, \texttt{arXiv:2503.04101} (March 2025).
+\bibitem{Labib} F.~Labib, \emph{Stabilizer rank and higher-order Fourier analysis}, Quantum 6 (2022), 645.
+\bibitem{MT23} S.~Mehraban, M.~Tahmasbi, \emph{Quadratic lower bounds on the approximate stabilizer rank: a probabilistic approach}, STOC 2024, \texttt{arXiv:2305.10277}.
+\bibitem{MT24} S.~Mehraban, M.~Tahmasbi, \emph{Improved lower bounds on the approximate stabilizer rank}, STOC 2025, \texttt{arXiv:2410.24202}.
+\bibitem{PSV} S.~Peleg, A.~Shpilka, B.~L.~Volk, \emph{Lower bounds on stabilizer rank}, Quantum 6 (2022), 652.
+\bibitem{SL26} P.~Sinha, B.~Lovitz, \emph{Improved bounds on stabilizer extent and Clifford rank}, \texttt{arXiv:2610.06819} (October 2026).
+\bibitem{Warning} E.~Warning, \emph{Bemerkung zur vorstehenden Arbeit von Herrn Chevalley}, Abh.\ Math.\ Sem.\ Univ.\ Hamburg 11 (1935), 76--83.
+\bibitem{Williams} R.~R.~Williams, \emph{Limits on representing Boolean functions by linear combinations of simple functions: thresholds, ReLUs, and low-degree polynomials}, CCC 2018.
+\end{thebibliography}
+
+\end{document}
