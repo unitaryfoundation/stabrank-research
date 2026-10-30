@@ -39,6 +39,6 @@ None yet. No computation has been run; the subcube figures above are asymptotic 
 
 ## History
 
-- 2026-10-29 created by the coordinator (Claude, at Farrokh's request), outside any round; id S3568 is the next free id above S3567 (the round-32 blocks S3560-S3579 hold nothing above S3567 in `attacks/round32-krypton/cards-16/`).
+- 2026-10-29 created by the coordinator (Claude, at Farrokh's request), outside any round; id S3568 is the next free id above S3567 (the round-32 blocks S3560-S3579 hold nothing above S3567 in `the working copies of route 16 (removed at close)/`).
 
 - 2026-10-29 answered the same day, negatively: [[S3569]] gives $J_7(n,\delta)=O(n^2\log(1/\delta))$ and $J_7(n,0)=O(n^2\log n)$ by $O(\log n)$ random quarter partitions of coordinate subcubes (`attacks/round34-jump-cells/01-jump-cell-covering-construction.md`). The subcube figures in the Description ($n^{7-o(1)}$ for full coverage) assumed a single partition and are superseded. Status set to `deprecated`, `superseded_by: S3569`, following the convention for answered questions (as S0106 -> S0664, S0209 -> S0402). Open remainder: the exponent of $J_7$ in $[7/4,2]$, of no consequence for the program.

@@ -1243,6 +1243,7 @@ graph LR
   S3613["S3613 chi(F^10) ≤ 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)"]:::proved
   S3614["S3614 no postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))"]:::refereed
   S3615["S3615 over the 540 block-symmetric stabilizer states at 8 and 10 qubits, no stabilizer state is shared between optimal E- and O-decompositions - joint rank 13 = 7 + 6 at n = 8 (restricted), 18 = 9 + 9 at n = 10"]:::proved
+  S3616["S3616 chi(D^10_3) ≤ 8 and chi(D^10_4) ≤ 11 by exactly verified witnesses (improving S0370's 11 and 13)"]:::proved
   S3620["S3620 Local per-piece 2-adic closure - pieces large inside a flat W through y, congruence on W off E"]:::proved
   S3621["S3621 Per-piece closure for a web congruent to the layer off E, threshold a = min(k, ceil log2 |Lambda minus E|)"]:::proved
   S3622["S3622 Local coefficient replacement on a full phase atom - depth e_sh+2 except on Hadamard 4-atoms, e_sh+4 there"]:::proved
@@ -15223,6 +15224,11 @@ graph LR
   S1661 -.-> S3615
   S0006 -.-> S3615
   S3602 -.-> S3615
+  S0001 --> S3616
+  S0004 --> S3616
+  S0370 -.-> S3616
+  S0760 -.-> S3616
+  S0328 -.-> S3616
   S0041 --> S3620
   S0047 --> S3620
   S0052 --> S3620

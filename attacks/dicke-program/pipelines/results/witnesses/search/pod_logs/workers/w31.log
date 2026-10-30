@@ -1,3 +1,0 @@
-W3x6 (W_3 tensor W_6, block qubit order) rank 4 strategy anneal {'iters': 3000, 'cooling': 0.99, 'temp': 1.0, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1} seeds from 31000001 budget 604800s
-SA Pauli Expansion Initial (k=4): Temp=1, Cost=0.999132, Error=0.999132
-  Temp=0.99: CurrentCost=0.994097, BestCost=0.986478

@@ -1,6 +1,0 @@
-maj  n=6 |supp|=42 anchor=7 |G_x|=36 flats through anchor 2825, orbits 291
-  rho_2 <= 1: False  (calls 1)
-  rho_2 <= 2: False  (calls 2)
-  rho_2 <= 3: False  (calls 2828)
-  rho_2 <= 4: False  (calls 825194)
-[run_capped] done, peak RSS 0.05 GiB, exit 0

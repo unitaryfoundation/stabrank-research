@@ -1,0 +1,16 @@
+# d9_baselines.py verify, 2026-10-27, run from stabrank-research with PYTHONPATH pointing at ../stabrank/verify_challenge (to_witness, stabrank_verify) and sympy available; exact Fraction/Q(i) solve plus symbolic solve per record.
+Installed 3 packages in 124ms
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D9-2-upper-8.json: 8 stabilizer terms reproduce D(9,2) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D9-2-upper-9.json: 9 stabilizer terms reproduce D(9,2) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D9-3-upper-8.json: 8 stabilizer terms reproduce D(9,3) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D9-3-upper-11.json: 11 stabilizer terms reproduce D(9,3) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D9-4-upper-6.json: 6 stabilizer terms reproduce D(9,4) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D10-2-upper-9.json: 9 stabilizer terms reproduce D(10,2) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D10-2-upper-11.json: 11 stabilizer terms reproduce D(10,2) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D10-3-upper-8.json: 8 stabilizer terms reproduce D(10,3) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D10-3-upper-11.json: 11 stabilizer terms reproduce D(10,3) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D10-4-upper-11.json: 11 stabilizer terms reproduce D(10,4) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D10-4-upper-13.json: 13 stabilizer terms reproduce D(10,4) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D10-5-upper-6.json: 6 stabilizer terms reproduce D(10,5) symbolically
+OK   attacks/dicke-program/pipelines/results/witnesses/d9/D10-5-upper-7.json: 7 stabilizer terms reproduce D(10,5) symbolically
+[run_capped] done, peak RSS 0.09 GiB, exit 0

@@ -1,3 +1,0 @@
-D7_2 (Dicke state D(7,2)) rank 5 strategy hop {'iters': 3000, 'cooling': 0.99, 'temp': 0.3, 'min_temp': 0.00025, 'real': False, 'clifford': 0.5, 'chains': 1, 'hop_replace': 2} seeds from 36000001 budget 604800s
-SA Pauli Expansion Initial (k=5): Temp=0.3, Cost=0.982696, Error=0.982696
-  Temp=0.0993099: CurrentCost=0.972759, BestCost=0.907889

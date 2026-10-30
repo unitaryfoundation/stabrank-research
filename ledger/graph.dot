@@ -1237,6 +1237,7 @@ digraph ledger {
   S3613 [label="S3613\nchi(F^10) <= 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)", fillcolor="#bcd8f5", color="#1565c0"];
   S3614 [label="S3614\nno postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))", fillcolor="#b7e4b7", color="#2e7d32"];
   S3615 [label="S3615\nover the 540 block-symmetric stabilizer states at 8 and 10 qubits, no stabilizer state is shared between optimal E- and O-decompositions - joint rank 13 = 7 + 6 at n = 8 (restricted), 18 = 9 + 9 at n = 10", fillcolor="#bcd8f5", color="#1565c0"];
+  S3616 [label="S3616\nchi(D^10_3) <= 8 and chi(D^10_4) <= 11 by exactly verified witnesses (improving S0370's 11 and 13)", fillcolor="#bcd8f5", color="#1565c0"];
   S3620 [label="S3620\nLocal per-piece 2-adic closure - pieces large inside a flat W through y, congruence on W off E", fillcolor="#bcd8f5", color="#1565c0"];
   S3621 [label="S3621\nPer-piece closure for a web congruent to the layer off E, threshold a = min(k, ceil log2 |Lambda minus E|)", fillcolor="#bcd8f5", color="#1565c0"];
   S3622 [label="S3622\nLocal coefficient replacement on a full phase atom - depth e_sh+2 except on Hadamard 4-atoms, e_sh+4 there", fillcolor="#bcd8f5", color="#1565c0"];
@@ -15217,6 +15218,11 @@ digraph ledger {
   S1661 -> S3615 [style=dotted, arrowhead=none];
   S0006 -> S3615 [style=dotted, arrowhead=none];
   S3602 -> S3615 [style=dotted, arrowhead=none];
+  S0001 -> S3616;
+  S0004 -> S3616;
+  S0370 -> S3616 [style=dotted, arrowhead=none];
+  S0760 -> S3616 [style=dotted, arrowhead=none];
+  S0328 -> S3616 [style=dotted, arrowhead=none];
   S0041 -> S3620;
   S0047 -> S3620;
   S0052 -> S3620;

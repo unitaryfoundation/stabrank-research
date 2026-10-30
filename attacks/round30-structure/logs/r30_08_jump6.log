@@ -1,5 +1,0 @@
-n=6 S={1,2,3,5} lo=4 typeP decs=15 spans=1 depths=[2] cover=['A:15+Dp0', 'E:5+Dp0'] wit=4 2301s
-n=6 S={0,1,2,3,5} lo=4 typeP decs=5 spans=1 depths=[2] cover=['E:5+Dp0'] wit=4 2301s
-n=6 S={0,1,2,3,5,6} lo=4 typeP decs=15 spans=1 depths=[2] cover=['B:15+Dp0', 'E:5+Dp0'] wit=4 4592s
-wrote attacks/round30-structure/logs/r30_08_jump6.pkl
-[run_capped] done, peak RSS 0.14 GiB, exit 0

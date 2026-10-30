@@ -1,8 +1,0 @@
-stored (4,4) decomposition: base slice in the gg_2_3 list: True
-  lifts of that base decomposition: 276922881 patterns, 4 decompositions, stored one recovered: True
-  planted control 0: 276922881 patterns, 1 decompositions of the planted vector, planted recovered: True
-  planted control 1: 276922881 patterns, 1 decompositions of the planted vector, planted recovered: True
-  planted control 2: 276922881 patterns, 1 decompositions of the planted vector, planted recovered: True
-  planted control 0: 4362470401 patterns, 1 decompositions of the planted vector, planted recovered: True
-  planted control 1: 4362470401 patterns, 1 decompositions of the planted vector, planted recovered: True
-  planted control 2: 4362470401 patterns, 1 decompositions of the planted vector, planted recovered: True

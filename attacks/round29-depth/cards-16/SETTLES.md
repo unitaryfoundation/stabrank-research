@@ -1,7 +1,0 @@
-# Route 16: effect on existing cards
-
-- **S0670** (question, stays `stated`). History line: "2026-10-10 round 29 route 16: chain form answered negatively. No two-strand chain span is rank-attaining for a unit-supported vector (S0921: $\chi(t)\le(M+4)/2$), and no same-mode chain span with affine or codimension-$2$ flips and $L\ge2$ is rank-attaining for a $0/1$ vector (S0922); this covers S0663, the fan chains, and route 02's half-flip chains satisfying (iii) (among them the dumped S0640 witnesses at $L=5,6,8$). Not covered: chains failing (iii) (e.g. the first chain of S0642; route 16 Question 4.2), other flip types, $L=1$. The general question (spans that are not such chains) is open; strongest form conjectured in S0925 (which implies S0627 by the reduction S1000)."
-- **S0627** (conjecture, stays `stated`). History line: "2026-10-10 round 29 route 16: not refuted by the sign-chain mechanism (S0921, S0922); the all-spans log form is S0925."
-- **S0663**, **S0665** unchanged. Suggested addition to S0663's Description: "The span is never rank-attaining for a unit-supported vector (S0921)."
-- No card changes status.
-- Referee (round 29 route 20, `attacks/round29-depth/20-referee-16.md` Section 8): the History lines above are accurate after the rewording of the S0670 line (uncovered classes named); confirmed that no existing card changes status. The reduction card S1000 is in `attacks/round29-depth/cards-20/`.

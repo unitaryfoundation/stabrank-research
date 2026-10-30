@@ -1,4 +1,0 @@
-# derived caches, rebuilt by step_b1_build5.py and step_b2_rank2_5.py
-data/dict_qubit_5.npz
-data/reps_W5.npz
-data/orbits_W5_*.npz

@@ -1,5 +1,0 @@
-(3,3): paper-convention identities hold in 618 cases
-(3,4): paper-convention identities hold in 1704 cases
-(4,4): paper-convention identities hold in 6816 cases
-(4,5): paper-convention identities hold in 18504 cases
-(5,5): paper-convention identities hold in 61480 cases

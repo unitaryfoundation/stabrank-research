@@ -1,8 +1,0 @@
-D5 class +Y: 85 states, dim 34
-  rank <= 1: False   (0s)
-  rank <= 2: False   (0s)
-  rank <= 3: False   (0s)
-  rank <= 4: False   (0s)
-  rank <= 5: False   (7s)
-  rank <= 6: True   (15s)
-  solution: class idx [1, 4, 18, 19, 21, 81] dict idx [54, 60, 121, 123, 382, 502] coeffs [(-1+0j), (-1-0j), (1-0j), (1-0j), (0.5-0j), (0.5+0j)]

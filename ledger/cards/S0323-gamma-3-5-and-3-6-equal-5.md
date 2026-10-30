@@ -8,7 +8,7 @@ date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0317, S0319, S0325, S0326]
 related: [S0339]
-proofs: [writeup/series/06i_w_products_exact_cells.tex, attacks/dicke-program/proofs/structured_rank/DESIGN.md, attacks/dicke-program/proofs/gamma_3b_data/README.md, attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/]
+proofs: [writeup/series/06i_w_products_exact_cells.tex, attacks/dicke-program/proofs/structured_rank/DESIGN.md, attacks/dicke-program/proofs/gamma_3b_data/README.md, attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/SUMMARY.md]
 referees: []
 superseded_by:
 tags: [W-state, exact-values, computation]
@@ -33,3 +33,4 @@ Note 6i, Theorem 6. Upper bound: the stored five-term decomposition of $\psi_{3,
 
 - 2026-10-02 card created from Note 6i of the Dicke series; rests on the (3,4) list whose independent cross-check is pending.
 - 2026-10-03 the independent chain enumeration agrees with the (3,4) list and re-certifies gamma(3,5) >= 5 and gamma(3,6) >= 5; `cross-check-pending` tag removed, chain record added as a second proof pointer.
+- 2026-10-27 proof pointer `attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/` (a directory) replaced by `attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/SUMMARY.md`: the raw records were removed from the repository under ledger rule 8; the summary carries the certified facts, run metadata and a SHA-256 manifest, and the records remain at git commit 337c0eb. Statement untouched.

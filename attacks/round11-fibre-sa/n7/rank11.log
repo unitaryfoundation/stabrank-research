@@ -1,5 +1,0 @@
-[direct +ZZZZZZZ p=6 k=5 (rank 11)] stage 1: 100/120 successes, lifting 40 distinct decompositions, 4 chains x 150000 moves (11s)
-[direct +ZZZZZZZ p=6 k=5 (rank 11)] 0/40 decompositions lift, 0 verified hits; lowest residuals [0.082 0.082 0.082 0.082 0.082 0.082]; 497s
-[pair +ZZIIIII p=6 k=5 (rank 11)] stage 1: 69/120 successes, lifting 40 distinct decompositions, 4 chains x 150000 moves (9s)
-[pair +ZZIIIII p=6 k=5 (rank 11)] 29/40 decompositions lift, 64 verified hits; lowest residuals [0.0344 0.0469 0.0473 0.0477 0.0506 0.0513]; 486s
-[pair -XXIIIII p=6 k=5 (rank 11)] stage 1: 57/120 successes, lifting 40 distinct decompositions, 4 chains x 150000 moves (10s)

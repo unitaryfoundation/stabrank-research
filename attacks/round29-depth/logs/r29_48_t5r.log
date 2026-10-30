@@ -1,3 +1,0 @@
-rec rays 18 exps [0, 0, 0, 0, 2, 2] bases 3375
-(d, e+, e-, lattice-maximal): count {(2, 1, 1, True): 729, (3, 2, 2, False): 1320, (5, 3, 3, False): 840, (2, 1, 1, False): 486}
-[run_capped] done, peak RSS 0.04 GiB, exit 0

@@ -1,3 +1,0 @@
-alldec(gg_2_1, k=1, n=3): 0 decompositions (0.0s)
-alldec(gg_2_1, k=2, n=3): 6 decompositions (0.0s)
-alldec(gg_2_1, k=3, n=3): 3720 decompositions (18.3s)

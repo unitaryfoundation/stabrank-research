@@ -1,5 +1,0 @@
- chain 0: best residual 0.209415 (recomputed 2.09e-01) after 60000 moves (9s)
- chain 1: best residual 0.365445 (recomputed 3.65e-01) after 60000 moves (19s)
- chain 2: best residual 0.384006 (recomputed 3.84e-01) after 60000 moves (28s)
- chain 3: best residual 0.349445 (recomputed 3.49e-01) after 60000 moves (37s)
-RESULT HB g_8 (cat_9) r=9 real(mu_8): hits 0/4, floor 0.209415, 37s

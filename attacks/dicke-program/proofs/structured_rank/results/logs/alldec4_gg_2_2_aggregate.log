@@ -1,5 +1,0 @@
-gg_2_2 AllDec4: 480 items in 182 orbits under 4 block permutations; classes {'3': 158, '2': 24}; 0 refused; 295882 records, 16080 distinct independent four-term decompositions after the group; item seconds min/median/max 8.4/25.7/2545.4, total 5.88 CPU-h
-  recheck item 72: matches
-  recheck item 141: matches
-  recheck item 216: matches
-written results/alldec4_gg_2_2.json sha256 89c0e3c8fd75ef11

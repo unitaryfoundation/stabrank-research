@@ -168,6 +168,14 @@ lean: defined: Dicke.DickeShared.dickeVec, Dicke.W.Statement.wVec
 6. **One claim per card.** A card with "and" in the statement usually wants to
    be two cards; dependencies become unmanageable otherwise.
 7. **Generated files are never edited.** Rebuild instead.
+8. **Only referenced files live in the repository.** A file under `attacks/`
+   stays only while a card reaches it: as a `proofs`/`referees` pointer, as an
+   exact file path named in a card body, as the round's `00-brief.md` or
+   `README.md`, or as a local import of a cited script. Everything else is
+   removed at round close (first applied 2026-10-27: 7,310 files, 430 MB).
+   New pointers are file-valued, never directories; a computation card cites
+   a script, a log and a witness of modest size, and raw output lives
+   outside this repository.
 
 ## Rounds
 

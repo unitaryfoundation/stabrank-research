@@ -1,5 +1,0 @@
-H = S5xS3 (m=8): 3628 line-consistent candidates, 540 invariant stabilizer rays   (2s)
-H = S5xS3, target T_8, k = 5: dictionary 540, grid dim 24, 30 invariant signed Paulis; dictionary elements without invariant stabiliser: 0   (2s)
-  cheap invariant Paulis: []
-  vocabulary after the cheap filter: 0 of 540   (3s)
-RESULT: rank_H(T_8) <= 5 with H = S5xS3: False   [12065 subproblems, 3s]

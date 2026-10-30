@@ -1,6 +1,0 @@
-A1: 114 decompositions (114 distinct so far) time 50s
-A2: 0 decompositions (114 distinct so far) time 50s
-product decompositions w2 (x) w3: 90, all found: False time 51s
-by case: [('A1', 114)] time 51s
-saved attacks/round29-depth/data/r29_22_base_A12.pkl time 51s
-[run_capped] done, peak RSS 0.08 GiB, exit 0

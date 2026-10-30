@@ -1,9 +1,0 @@
-H3 batches with a two-pass-only decision: [353, 354, 356, 365, 366, 371, 372, 373, 374, 375, 376] (11 items)
-  batch 353 item 653891 cover (1285, 11994, 35496): over 30s (candidate)
-  batch 353 item 653949 cover (1285, 13822, 17484): over 30s (candidate)
-  batch 353 item 654007 cover (1285, 18868, 33358): over 30s (candidate)
-  batch 353 item 654065 cover (1285, 21068, 21462): over 30s (candidate)
-  batch 353 item 654123 cover (1285, 21959, 28573): over 30s (candidate)
-  batch 353 item 654181 cover (1285, 27579, 31245): over 30s (candidate)
-  batch 353 item 654239 cover (2035, 2040, 3808): over 30s (candidate)
-batch 353: 51 items decided by the hidden matcher under 30s with no hit, 0 pod fallbacks skipped, 349s
