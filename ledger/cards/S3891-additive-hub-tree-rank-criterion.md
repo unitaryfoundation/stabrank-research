@@ -3,7 +3,7 @@ id: S3891
 aliases: [S3891]
 kind: theorem
 title: Additive hub-tree rank criterion for fixed k in 3, 5, 7 with polylog exponent k
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3029, S0622, S0623, S3885]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-5]
-referees: []
+referees: [attacks/round37-referee/referee-R02.md]
 superseded_by:
 tags: [round35, dicke, fixed-k, superquadratic-reduction, recursive-hub-tree]
 lean:
@@ -42,3 +42,4 @@ By S0623, if the hypothesis holds for all large $n$ with fixed $\epsilon_0$, the
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3029(1).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_k$; the sealed citation means S4090, same definition.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R02.md`): Correct. Second inequality of S3883 plus the hypothesis gives $\delta\binom nk \le (B_{\mathrm{tot}}+1)MD_k(T_*)$. Rate follows from $T_* \le k\log_2 n + O_k(1)$ and $B_{\mathrm{tot}}+1 \le 2n^{k-2-\epsilon_0}$. |

@@ -3,7 +3,7 @@ id: S3746
 aliases: [S3746]
 kind: theorem
 title: S3745 (terminal subcube form) implies chi(D^n_k) > n^2.1, S0622 and S0023
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: [S3745]
 concludes: [S0622, S0023]
 related: [S3552, S3551]
 proofs: [attacks/round35-repair/succ-13-15-note.md#s3746]
-referees: []
+referees: [attacks/round37-referee/referee-R04.md]
 superseded_by:
 tags: [reduction, dicke, super-quadratic, subcube-cascade, s0622, s0023]
 lean:
@@ -35,3 +35,4 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3746.
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3552.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: uses only $D_k(T_*)=O_k((\log n)^k)$, clause 1 of S3220, which stands as S4147(1).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R04.md`): Correct. S3744 times $M^R$, $n'>T_*\ge\log_2\binom nk$, S4147(1), and $5/2,\,7/3>2.1$ give the contradiction with thresholds uniform in the decomposition; S0623 finishes. |

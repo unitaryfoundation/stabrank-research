@@ -3,13 +3,13 @@ id: S0344
 aliases: [S0344]
 kind: theorem
 title: free layer weights: delta_{7,2} + |e_6 + e_7> has rank <= 5, so R_free(7,2) <= 5 <= chi(D^7_2)
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0328]
 related: [S0371, S0347]
 proofs: [writeup/series/08e_free_weights_norms.tex, attacks/dicke-program/proofs/free_weights_and_filtration.tex, attacks/dicke-program/proofs/verify_free_hit.py]
-referees: []
+referees: [attacks/round37-referee/referee-R23.md]
 superseded_by:
 tags: [Dicke, obstruction, exact-values]
 statement_sha: 8668223aa931f94a
@@ -30,3 +30,4 @@ Note 8e, Theorem 3 (route record), with Proposition 2: $R_{\mathrm{free}}(n,k)\l
 ## History
 
 - 2026-10-02 card created from Note 8e of the Dicke series.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R23.md`): Correct. Identity and all five stabilizer claims rechecked by hand; $5\le\chi(D^7_2)$ is S0328, which is in `uses`. |

@@ -2,15 +2,16 @@
 id: S3269
 title: Core-Regular Triple-Hub Additive Absorption Eliminating Jump 4-Cells
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, triple-hub, additive-absorption, jump-4cells]
 uses: [S2940, S3260, S3267, S3268, S3621, S3874]
-related: [S0622, S2107, S3103]
+related: [S0622, S2107, S3103, S4324]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S4324
 statement_sha: 6a10166147a9a54f
 ---
 
@@ -33,3 +34,5 @@ For (1), on $F_0' \setminus (E_1 \cap E_2)$, the pair $(u_1(x), u_2(x)) \in \mat
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2947 entry dropped; it cites S2947(1) for an elementary identity off $(0,0)$ that S2947 does not contain.
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S3003 re-pointed to S3874; card already stated, constant $\frac3{64}$ replaces $\frac5{64}$.
 - 2026-10-30 The closure step is the per-piece form, S3621, already in uses; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 attacks/round38-prove/P01-report.md: the coset decomposition exists only in codimension 1, where $E_j$ is already high; closure cost and crosstalk are undefined; S4324 proves a high core excludes residual 4-atoms, plus the identity of clause 1.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q01.md` confirmed the rejection of the sealed text.

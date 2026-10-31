@@ -2,15 +2,16 @@
 id: S3333
 title: Reed-Muller Degree-Zero Collapse on Deep 3-Cell and 4-Cell Branches
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, reed-muller, degree-zero-collapse, 3-cell, 4-cell, clifford-hierarchy]
 uses: [S3322, S3331, S3665, S3848, S3926]
-related: [S3335, S3336, S3337]
+related: [S3335, S3336, S3337, S4347, S4342, S3673, S3925]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4347
 statement_sha: 115eb8453bce6a8d
 ---
 
@@ -27,3 +28,5 @@ Let $e_{\mathrm{sh}} = 0$ and consider the subtracted indicator residual on $\ma
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; item 1 for 4-cells is S3673, but the 2-cell clause, $3(e-2)$ barrier and item 2 are unproved.
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2953 re-pointed to S3848 for absorption.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3084 to S3926.
+- 2026-10-31 attacks/round38-prove/P03-report.md: item 1 holds by S4347, S3925, S3673; item 2 takes $d_u \in R$, $e_{\max} = k - 1$ and no residual, its true form is S4342; the degree barrier is undefined.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q06.md` confirmed the rejection of the sealed text.

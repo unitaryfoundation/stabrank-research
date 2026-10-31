@@ -2,7 +2,7 @@
 id: S3537
 slug: unit-pivot-2-3-shift-descent-lifted-walsh-slices-exclusion-unpinned-modes
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
@@ -10,8 +10,9 @@ tags: ["unit-pivot-shift", "walsh-slices", "lossless-lifts", "2-3-shift", "S1322
 uses: [S2640, S3085, S3086, S3520]
 title: Unit-pivot 2-3 shift descent on lifted Walsh slices b_z and exclusion of unpinned deep lift modes
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S4401
 statement_sha: e07ba5af6a4ca148
-related: [S1322]
+related: [S1322, S4401]
 ---
 
 # S3537: Unit-pivot 2-3 shift descent on lifted Walsh slices b_z and exclusion of unpinned deep lift modes
@@ -32,3 +33,5 @@ The proof of `S3520` (and `S2504`–`S2506`, `S3085`–`S3086`) relies only on t
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Gap: linear independence of twisted pieces asserted, and it is the whole mechanism
 - 2026-10-30 attacks/round35-repair/succ-14-report.md: S3533 to S3729 (hypothesis only); missing: linear independence of the twisted pieces.
 - 2026-10-31 Support preservation is a hypothesis of the Statement, so S3729 is not invoked. attacks/round36-referee/Y13-report.md.
+- 2026-10-31 Twisted pieces can be dependent: Example P, 8 pieces, depth 4, full support preservation, S3520 fails at $z=1$. Core S4401. attacks/round38-prove/P09-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q18.md` confirmed Example P for the sealed words; Example P has $\chi(\tilde t)<8$, which route 14's lift excludes, so this is a deprecation.

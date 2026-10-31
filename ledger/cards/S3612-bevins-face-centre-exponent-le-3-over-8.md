@@ -3,7 +3,7 @@ id: S3612
 aliases: [S3612]
 kind: theorem
 title: Bevins 2026 - c_F <= 3/8 for the face-centre state via a 3-letter two-qubit dictionary and an order-5 substitution of cost 8
-status: proved
+status: deprecated
 priority: normal
 created: 2026-10-27
 date: 2026-10-27
@@ -14,7 +14,7 @@ concludes: []
 related: [S0006, S3613, S3610, S3608]
 proofs: ["literature: S. Bevins, arXiv 2610.17500 (2026)", attacks/round33-xenon/data/wiki-page-2026-10-16.md]
 referees: []
-superseded_by:
+superseded_by: S4315
 tags: [literature, face-centre, upper-bound, word-dictionary, substitution, round33, xenon]
 statement_sha: fb8c38df27dc18d0
 ---
@@ -34,3 +34,5 @@ attacks/round33-xenon/data/wiki-page-2026-10-16.md, Section 1 (the three letters
 ## History
 
 - 2026-10-27 created in round 33 (xenon) as a literature card.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Overclaimed. Pointer proves $R_{k+4}\le8R_k$ for word rank, not $\chi(F^{\otimes8l+r})\le8^l\chi(F^{\otimes r})$: an arbitrary stabilizer term has no letter slot. In-particular clauses and $c_F\le3/8$ stand, re-proved by hand. |
+- 2026-10-31 Overclaimed (referee R27): first clause proved for word rank only. S4315 states $R_{k+4l}\le8^lR_k$; $c_F\le3/8$ stands; see attacks/round37-referee/Y15-report.md.

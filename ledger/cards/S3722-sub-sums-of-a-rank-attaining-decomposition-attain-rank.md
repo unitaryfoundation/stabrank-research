@@ -3,7 +3,7 @@ id: S3722
 aliases: [S3722]
 kind: lemma
 title: every sub-sum of a rank-attaining decomposition attains its own rank, so no global phantom cluster exists
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3521, S0203]
 proofs: [attacks/round35-repair/succ-14-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R11.md]
 superseded_by:
 tags: [phantom-clusters, stabilizer-rank, round35]
 lean:
@@ -34,3 +34,4 @@ Successor of clause (1) of [[S3521]], which is true. The proof is subadditivity 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R11.md`): Correct. Subadditivity: a shorter decomposition of the sub-sum plus the terms outside $P$ beats $M$. The "in particular" follows from $\chi(0)=0$, or directly by dropping $P$. |

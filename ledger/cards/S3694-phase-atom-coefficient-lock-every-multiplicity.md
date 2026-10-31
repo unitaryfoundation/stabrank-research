@@ -3,7 +3,7 @@ id: S3694
 aliases: [S3694]
 kind: lemma
 title: Phase-atom coefficient lock at every multiplicity
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3346, S3347, S3356]
 proofs: [attacks/round35-repair/succ-05b-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R18.md]
 superseded_by:
 tags: [gaussian-integers, coefficient-lock, phase-atom, round35]
 lean:
@@ -42,3 +42,4 @@ This supplies the parenthetical "holds automatically" of [[S3346]](4), the phant
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05b, as successor of S3356 clause 1.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R18.md`): Correct. Three-term identity at a point of the intersection, S2240(1), and the defining congruence of $Q_T$. No normalization or depth floor is used; $m=1$ gives S2240(2). |

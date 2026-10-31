@@ -3,7 +3,7 @@ id: S3780
 aliases: [S3780]
 kind: lemma
 title: Phase-free code merging - sign-ratio homomorphism and merged code dimension
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2361, S2360, S0543]
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md#lem-21, attacks/round35-repair/W2-A-note.md#sec-1]
-referees: []
+referees: [attacks/round37-referee/referee-R28.md]
 superseded_by:
 tags: [round35, stabilizer-codes, code-merging, pauli-group]
 lean:
@@ -42,3 +42,4 @@ S2361 Part 3 (iterated merging) gets no successor: it has no dependent, and the 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2361.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R28.md`): Correct. Sign ratio, kernel and trace expansion check; a Pauli fixing $\mathcal C_i$ lies in $H_i$ by Pauli independence; $|G_1\cap G_2|\ge2^n/(d_1d_2)$ gives $2d_1d_2$. |

@@ -3,7 +3,7 @@ id: S4082
 aliases: [S4082]
 kind: theorem
 title: Pair-triple and 4-web layer slicing at mu_0 = 3, 4 off U_<=T* with the layer-size a_N, and the conditional on the Hilbert bound
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2405, S0023, S0622, S0623, S1908, S2122, S2144, S2148, S2149, S2150, S2244, S2261, S2263, S2403, S2404, S4064]
 proofs: [attacks/round31-argon/06-outside-layer-3cell-protrusion.md, attacks/round36-referee/referee-N01.md]
-referees: []
+referees: [attacks/round37-referee/referee-R31.md]
 superseded_by:
 tags: [triple-web-reduction, 2-adic-truncation, mu0-3, mu0-4, layer-slicing, successor]
 lean:
@@ -53,3 +53,4 @@ Proof. Clauses 1, 2: route section 6, checked in N01 notes 1, 2. Off the exclude
 - 2026-10-30 created in round 36 by agent Z1 as corrected form of S2405.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: corrected form of S2405.
 - 2026-10-31 Uses the truncated Moebius step only; its exponents come from S2100(ii), not $\bar e(4)$; attacks/round36-referee/Y8-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Minor. Webs, Moebius step, three displays and clause 4 all check for $k\ge2$. The setting allows $k\le1$, where S4060 does not apply; those cases follow at once from $\chi(W_n)=\lceil n/2\rceil$. |

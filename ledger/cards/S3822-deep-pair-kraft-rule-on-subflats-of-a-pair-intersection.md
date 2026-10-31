@@ -3,7 +3,7 @@ id: S3822
 aliases: [S3822]
 kind: lemma
 title: Kraft rule on affine subflats of a deep pair intersection where the ratio leaves the locked atom
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2706, S2566, S2568, S3821]
 proofs: [attacks/round35-repair/W2-C-note.md#s3822]
-referees: []
+referees: [attacks/round37-referee/referee-R06.md]
 superseded_by:
 tags: [dicke, kraft-inequality, outside-layer-protrusion, phase-locking, successor]
 lean:
@@ -41,3 +41,4 @@ Proof: `attacks/round35-repair/W2-C-note.md`, section S3822.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2706.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R06.md`): Minor. Proof holds for Clifford phases, the setting of S2242 and route 29; S2240's sealed text says only $\tau_l(x)\in\mu_4$, and the bound fails for arbitrary $\mu_4$ phases (note). |

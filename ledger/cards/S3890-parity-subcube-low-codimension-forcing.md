@@ -3,7 +3,7 @@ id: S3890
 aliases: [S3890]
 kind: theorem
 title: Parity subcube dichotomy at degree function psi-star
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3028, S2885]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-5, attacks/round35-repair/referee-R12.md]
-referees: []
+referees: [attacks/round37-referee/referee-R29.md]
 superseded_by:
 tags: [round35, dicke, parity-subcube, degree-reset]
 lean:
@@ -39,3 +39,4 @@ Proof: S3020(2) on $F = \mathcal{P}_v(x_0)$, $d = s_v - 1$, with $D_k(d)$ replac
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3028(3).
 - 2026-10-30 Uses the slice count $\binom{s_v}{r_0}$ and the setting, which stand in S4161, attacks/round36-referee/Z9-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R29.md`): Correct. S3020(1) on $F=\mathcal P_v(x_0)$, $d=s_v-1$, with S4161(1) for the layer count, then Kraft and averaging. The hypothesis forces $d\ge\psi_*(s_{\mathrm{full}})+2$, so S3020(1) applies. |

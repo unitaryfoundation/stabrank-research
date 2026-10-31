@@ -3,14 +3,14 @@ id: S3867
 aliases: [S3867]
 kind: theorem
 title: hull-level downward induction step through bounded external slices
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760, S3860, S4090]
 related: [S2983, S2985, S3863]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-41, attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R12.md]
 superseded_by:
 tags: [project-b, downward-induction, reed-muller]
 statement_sha: 05f32aaf5de97ba4
@@ -37,3 +37,4 @@ W2-E-note section 3. Route 35 Theorem 4.1(3), proof lines 266-268.
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of the proved part of S2983(3).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R12.md`): Correct. Off-layer support off $U_{\le T_*}$ lies in a starred flat; the count $D_k(d)+M2^{d_{\mathrm{up}}}<2^{d-D}$ holds under both negated bounds, using $d_{\mathrm{up}}\ge T_*$. |

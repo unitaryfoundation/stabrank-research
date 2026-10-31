@@ -3,7 +3,7 @@ id: S3963
 aliases: [S3963]
 kind: theorem
 title: Free-cone-free hull layer bound in outer form D_{k-1}(d) + (s_max - 1)/k binom(d, k-1)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3141, S3145, S3962]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round37-referee/referee-R30.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, degree-drop]
 lean:
@@ -37,3 +37,4 @@ Route 43, section 2, last sentence of the proof of Theorem 2.1. Referee: `attack
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from S3141(2), outer bound, and S3141(3).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R30.md`): Correct. $r_1 = 0$ is S3962 at $k' = k$ with the indicator dropped; $r_1 \ge 1$ is S2820(3), second term non-negative. $r_1 = k$ forces $d = 0$, value 1. |

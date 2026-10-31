@@ -3,7 +3,7 @@ id: S3740
 aliases: [S3740]
 kind: proposition
 title: Rank of the difference of Walsh bilinear forms with the radical terms t_1(B) + t_2(B)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3511, S2322, S3508, S3741, S3742]
 proofs: [attacks/round35-repair/succ-13-15-note.md#s3740]
-referees: []
+referees: [attacks/round37-referee/referee-R04.md]
 superseded_by:
 tags: [stabilizer-rank, symplectic, walsh-hadamard, qup]
 lean:
@@ -39,3 +39,4 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3740.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3511.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R04.md`): Correct. Dimension count gives $\tilde d_1-d_{12}\le t_{0,2}+t_2(B)$ and its mirror; S3510 rederived by hand for $W=\widetilde U_1\cap\widetilde U_2$; restriction cannot raise rank; every complement is non-degenerate. |

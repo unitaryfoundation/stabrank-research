@@ -3,14 +3,14 @@ id: S0406
 aliases: [S0406]
 kind: proposition
 title: for k >= 2 and large n the layer 1_{Lambda_k} has no split tree with only Z-type steps
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0004, S0310, S0312, S0405]
 related: [S0210, S0211, S0209]
 proofs: [attacks/round26-towers/03-invariant-subwebs.md]
-referees: []
+referees: [attacks/round37-referee/referee-R09.md]
 superseded_by:
 tags: [exact, Dicke, projection, recursion]
 statement_sha: 56a705eca7e0b5d6
@@ -31,3 +31,4 @@ Route 03 of round 26, Prop 4.4 with Lemma 4.3. In a $Z$-only tree the leaves are
 ## History
 
 - 2026-10-05 created and proved in round 26 by route 03.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R09.md`): Correct. Z-only leaves partition $\Lambda_k$ into flats of size $\le2^k$, so $\chi\ge\binom nk2^{-k}$, against $c^*_k<2^{-k}$ from S0312 and S0310 by induction. The general $k$ argument is in the route. |

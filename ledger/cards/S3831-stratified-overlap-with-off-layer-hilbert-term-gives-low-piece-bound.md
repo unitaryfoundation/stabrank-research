@@ -3,7 +3,7 @@ id: S3831
 aliases: [S3831]
 kind: proposition
 title: Stratified overlap bound plus an off-layer Hilbert term gives a low-piece and rank lower bound
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2726, S2345, S2346, S3743]
 proofs: [attacks/round35-repair/W2-C-note.md#s3831]
-referees: []
+referees: [attacks/round37-referee/referee-R06.md]
 superseded_by:
 tags: [dicke, high-deep-locus, overlap, slicing, successor]
 lean:
@@ -43,3 +43,4 @@ Proof: `attacks/round35-repair/W2-C-note.md`, section S3831.
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2726, clause 3.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: the one citation is the arithmetic $D_k(T_*)=O_k((\log n)^k)$; edge dropped.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R06.md`): Correct. S2880(3) at $e_{\mathrm{sh}}=0$ with cover $E$, subadditivity of $h$, $h_Y(k)\le\lvert Y\rvert$, S3829 at $\mu=t=3$. Threshold and $D_k$ match S2880 and S0041. |

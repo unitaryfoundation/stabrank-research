@@ -3,7 +3,7 @@ id: S3821
 aliases: [S3821]
 kind: lemma
 title: Kraft rule on any affine subflat of a deep piece
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2706, S2568, S3822]
 proofs: [attacks/round35-repair/W2-C-note.md#s3821]
-referees: []
+referees: [attacks/round37-referee/referee-R06.md]
 superseded_by:
 tags: [dicke, kraft-inequality, outside-layer-protrusion, successor]
 lean:
@@ -39,3 +39,4 @@ Proof: `attacks/round35-repair/W2-C-note.md`, section S3821. Route 21 Theorem 5.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2706.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R06.md`): Correct. S2240(2) covers $Q\setminus U_{\le T_*}$ by the $A_{l'}$; union bound with $\lvert Q\cap U_{\le T_*}\rvert\le\lvert L\rvert2^{T_*}$. No phase structure used. |

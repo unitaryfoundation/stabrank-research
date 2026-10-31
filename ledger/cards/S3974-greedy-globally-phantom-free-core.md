@@ -3,7 +3,7 @@ id: S3974
 aliases: [S3974]
 kind: lemma
 title: Greedy decomposition of a cell into global phantom clusters and a globally phantom-free core
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3160]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-12]
-referees: []
+referees: [attacks/round37-referee/referee-R30.md]
 superseded_by:
 tags: [round35, dicke, phantom-cluster, greedy-core]
 lean:
@@ -36,3 +36,4 @@ Route 44 Theorem 1.2(3) and its proof. Checked by referee R17.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of S3160(3).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R30.md`): Correct. Greedy deletion terminates because $T$ is finite and each cluster is non-empty; every subset of $T$ has $A_P \supseteq A_T \ne \emptyset$. $r = 0$ and $T_{\mathrm{red}} = \emptyset$ are legal. |

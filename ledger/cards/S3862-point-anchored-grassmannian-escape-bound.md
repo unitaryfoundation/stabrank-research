@@ -3,14 +3,14 @@ id: S3862
 aliases: [S3862]
 kind: theorem
 title: point-anchored Grassmannian escape bound on a flat through an in-layer cell point
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2620, S2621, S2780, S3760, S3860, S4090]
 related: [S2980, S3863]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-11]
-referees: []
+referees: [attacks/round37-referee/referee-R12.md]
 superseded_by:
 tags: [project-b, grassmannian, reed-muller, escape]
 statement_sha: ffa96e6b21c8b20a
@@ -39,3 +39,4 @@ With $F\cap U_{\le T_*}=\emptyset$ the set $B$ is $F\cap\mathrm{Ov}_{|T|+1}(H)$.
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2980(3).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R12.md`): Correct. Support off $B$ lies in $\Omega_T^\circ$; Reed-Muller gives the first term; S2780(3) or $W=F$ at $d=d_0$ gives a clean $d_0$-flat, contradicting the definition of $d_0$. |

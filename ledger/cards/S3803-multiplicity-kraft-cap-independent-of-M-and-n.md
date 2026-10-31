@@ -3,7 +3,7 @@ id: S3803
 aliases: [S3803]
 kind: proposition
 title: multiplicity-Kraft cap on a subflat, independent of M and n, strict below the top multiplicity
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2484, S2801, S2944]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
-referees: []
+referees: [attacks/round37-referee/referee-R10.md]
 superseded_by:
 tags: [cells, kraft-sum-rule, multiplicity, round35]
 lean:
@@ -41,3 +41,4 @@ Note $|T|\le\mu$ is forced, since a point of $F\cap\Omega_T$ has $T(x)=T$.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2484, clause 2.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R10.md`): Correct. Termwise bound on the identity S3802; strictness from $F\cap\Omega_T\ne\emptyset$ and $|T|<\mu$; Markov for the count. Every clause checked. |

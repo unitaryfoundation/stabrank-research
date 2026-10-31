@@ -2,15 +2,16 @@
 id: S3463
 title: Master Single-Flat Logarithmic Valuation Law Through M = 8 over Z_(2) and Z_(2)[i]
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [2-adic, single-flat, log-valuation-law, smith-normal-form, mod2-fibre, character-sub-ray, dickson-form, writeup]
 uses: [S0425, S2160, S2162, S2260, S2462, S2465, S2901, S2902, S2904, S3786, S3787, S3790, S3791, S3788, S3789, S4070, S4104, S4163, S4241, S4243]
-related: [S0131, S2107, S0622, S0023]
+related: [S0131, S2107, S0622, S0023, S4371]
 proofs: [attacks/round32-krypton/11-writeup-2adic-flat-web-and-single-flat-log-law.md, writeup/flat_web_slicing_and_log_law.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4371
 statement_sha: 990d94ccfc39acc8
 ---
 
@@ -44,3 +45,5 @@ Synthesized with complete self-contained proofs in Section 5 (Theorems 5.1–5.5
 - 2026-10-30 Stays stated: closure depth ceilings are S4104(1) with true $s_{\mathbb R}$; the sealed 8 at $\mu_0=8$ stays unproved. See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 No clause is named and the proof is withdrawn; re-pointed to avoid taint, card stays stated, attacks/round36-referee/Z9-report.md.
 - 2026-10-31 Reads $M=5$ and the real ceilings through $M=8$, all kept; sealed 8 at $\mu_0=8$ stays unproved, card stays stated; attacks/round36-referee/Y8-report.md.
+- 2026-10-31 Sealed tuple false: $s_{\mathbb R}(3)=2$, $s_{\mathbb R}(5)=4$; clause 3 at $M=6,7,8$ is unproved. Proved clauses are in S4371; attacks/round38-prove/P06-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q12.md` confirmed the rejection of the sealed text.

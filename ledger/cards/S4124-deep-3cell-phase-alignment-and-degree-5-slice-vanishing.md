@@ -3,7 +3,7 @@ id: S4124
 aliases: [S4124]
 kind: theorem
 title: Phase alignment on flats inside deep 3-cells and degree-5 Reed-Muller slice vanishing
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2800, S2108, S2401, S2420, S2421]
 proofs: [attacks/round31-argon/26-point-anchored-hyperplane-ov3.md, attacks/round36-referee/referee-N07.md, attacks/round36-referee/Z5-note.md#s4124]
-referees: []
+referees: [attacks/round37-referee/referee-R32.md]
 superseded_by:
 tags: [k-general, carry, 2-adic, affine-slices, reed-muller, ov3, successor, round36]
 lean:
@@ -53,3 +53,4 @@ Clause 1 needs only S2240(1) and $e_1 \ge e_{\mathrm{sh}} + 2$, and holds at all
 - 2026-10-30 created in round 36 by agent Z5, successor of S2800.
 - 2026-10-30 Created in round 36 as successor of S2800, in the route setting with target the layer indicator; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 The layer-section bound is Lemma 2.1, S4171(1); attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Correct. Mod $\varpi^2$ reduction gives $b$, the identity $i^{\lambda'-\lambda}=i^s(-1)^{s\lambda}$ the ratios, degrees $2+1+2$ give $5$, S4171(1) the slice bound. Numerics $D_3(14)=470$, $D_5(20)=21700$ checked. |

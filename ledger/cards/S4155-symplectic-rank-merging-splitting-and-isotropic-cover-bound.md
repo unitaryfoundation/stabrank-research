@@ -3,7 +3,7 @@ id: S4155
 aliases: [S4155]
 kind: theorem
 title: Merged-code bound, Lagrangian splitting and isotropic cover count on equal-depth deep intersections
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2865, S2864, S3906]
 proofs: [attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md, attacks/round36-referee/referee-N13.md]
-referees: []
+referees: [attacks/round37-referee/referee-R33.md]
 superseded_by:
 tags: [round36, symplectic-rank, code-merging, lagrangian-subflat, isotropic-dimension-drop, dicke-state, fixed-k]
 lean:
@@ -50,3 +50,4 @@ Route 29 Theorem 5.2 and Proposition 5.1. Clauses that stand: `attacks/round36-r
 - 2026-10-30 created in round 36 by agent Z8 as the successor of S2865.
 - 2026-10-30 Created as successor of S2865: three conditional clauses, no disjunction; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 Clause 1 uses the merged-code dimension, which stands in S4261(2); see attacks/round36-referee/Y10-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. $\tilde r_{12}\le2r_{12}+2$ with S4261(2) gives clause 1. Hyperplane rank drop and Dickson give clause 2. Clause 3 is S4154(1) with $|\mathcal F_{\mathrm{iso}}|\le m\le M$. |

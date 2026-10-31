@@ -2,15 +2,16 @@
 id: S3345
 title: Universal 4-Cell Coefficient Locking and Single-Sign Confinement
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [gaussian-integers, coefficient-locking, quadric-atoms, 4-overlap, 5-overlap, valuation-stratification]
 uses: [S2680, S2941, S3681, S3682, S3685, S3750, S3926, S2860]
-related: [S0023, S0351, S2107, S3103]
+related: [S0023, S0351, S2107, S3103, S4356, S3694, S3685]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4356
 statement_sha: 35ab799961d5682f
 ---
 
@@ -51,3 +52,5 @@ On $\Omega_T^\circ$, $T_{\mathrm{deep}}(x) = T$, so $\sum_{j=1}^4 c_{l_j} u_{l_j
 - 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 re-pointed to S3750, S3061 to S3926, which hold the four-branch lock and the sibling law.
 - 2026-10-30 Round 36: route 05 Thm 3.1 never cites S2683, and S3682 holds the Type (2+2) lock; edge dropped, status stays stated; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 Route 05 Thm 3.1 never cites S2862; the bits $\ell_{1j},\beta_{1j}$ of the Statement come from S2860; stays stated; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 attacks/round38-prove/P04-report.md: sign reading fails by example, $\gamma_{12}$ undefined, Type (2+2) congruence is automatic; clause 1 is S3694, sign lock is S4356, the Type (2+2) bullet is S3685.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q08.md` confirmed the rejection of the sealed text.

@@ -2,7 +2,7 @@
 id: S3440
 title: Multi-step Weyl flag support-codimension identity and hyperbolic healing
 kind: lemma
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [quadratic-uncertainty-principle, full-support-stabilizer-rank, diagonal-clifford, weyl-operator, support-codimension]
@@ -10,8 +10,9 @@ uses: [S2360, S2381, S4270]
 proofs: [attacks/round32-krypton/10-writeup-diagonal-clifford-and-intrinsic-qup.md, writeup/diagonal_clifford_intrinsic_qup.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4393
 statement_sha: 20a1c9daaceed0cb
-related: [S0001]
+related: [S0001, S4393]
 ---
 
 ## Statement
@@ -39,3 +40,5 @@ Any minimal joint-eigenspace projector $\Pi$ of $H_{U_j}$ corresponds to a chara
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: identity verified; Statement wrongly says "alternating" and misnames the support coset
 - 2026-10-31 Uses the action up to a unimodular scalar and the regime names, not the sign of $\zeta$. attacks/round36-referee/Y11-report.md.
+- 2026-10-31 Support coset misnamed, $D|_U$ need not be alternating, the plane need not be hyperbolic; identity and cap are true; successor S4393; see attacks/round38-prove/P08-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q15.md` confirmed the rejection of the sealed text.

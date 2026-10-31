@@ -3,7 +3,7 @@ id: S3613
 aliases: [S3613]
 kind: theorem
 title: chi(F^10) <= 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)
-status: proved
+status: refereed
 priority: normal
 created: 2026-10-27
 date: 2026-10-27
@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S3612, S3614]
 proofs: [attacks/round33-xenon/data/face-centre/qubit_T-m10-upper-15.json, "literature: stabrank repository, bounds/qubit_T-m10-upper-15.json, S. Bevins, commit eb02bf3 of 2026-10-12, merged 2026-10-15 (PR 163)"]
-referees: []
+referees: [attacks/round37-referee/referee-R27.md]
 superseded_by:
 tags: [literature, face-centre, upper-bound, certificate, round33, xenon]
 statement_sha: 9cb0dfed8ba8484c
@@ -34,3 +34,4 @@ attacks/round33-xenon/data/face-centre/qubit_T-m10-upper-15.json (copied certifi
 ## History
 
 - 2026-10-27 created in round 33 (xenon) as a literature card.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Correct. Certificate decoded into 15 words over $\{a,b,c\}$; the identity for $v^{\otimes5}$ checked by hand on all 32 monomials; $L(v)\propto F^{\otimes2}$ checked. Numerics of the three rates check. |

@@ -3,7 +3,7 @@ id: S2482
 aliases: [S2482]
 kind: theorem
 title: Multi-subflat block-Walsh puncture theorem and transverse odd-coset zero-loss law
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S1908, S2108, S2480, S2481, S2483]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
 referees: []
-superseded_by:
+superseded_by: S4313
 tags: [cells, punctured-flat, character-gram-matrix, walsh-hadamard, woodbury-identity, S2108, round31]
 statement_sha: a279be74ff475591
 ---
@@ -40,7 +40,11 @@ Generalizes `S2220` from a single subflat puncture ($q = 1$) to arbitrary multi-
 - Proved in `attacks/round31-argon/10-punctured-cell-l2-kraft.md` Section 2 (Theorem 2.1).
 - Verified computationally in `scripts/r31_10_kraft_slicing_verify.py`.
 
+Refuted in round 37: the counterexample is in `attacks/round37-referee/referee-R10.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
 - 2026-10-30 Needs the Gram identity, cited as S2164(2), which S2164 does not contain; S4192(2) states it exactly. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R10.md`): Wrong. Card drops the route's orthogonality. $\tau,-\tau$ are distinct characters: with $k=1$, $|T|=3$, clause 1's identity fails and its bound gives $\epsilon_T\le2$ against true $3$. End bound with $d_{\min(q,m)}$ is also unp
+- 2026-10-31 Orthogonality dropped: $\tau,-\tau$ give a failing identity and bound (referee R10). End bound with $d_{\min(q,m)}$ unproved at $1<m<q$. Replaced in S4313; see attacks/round37-referee/Y15-report.md.

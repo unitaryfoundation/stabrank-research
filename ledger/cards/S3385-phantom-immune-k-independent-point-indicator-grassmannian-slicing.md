@@ -3,17 +3,17 @@ id: S3385
 aliases: [S3385]
 kind: theorem
 title: Phantom-immune k-independent point-indicator Grassmannian slicing on singleton-pinned hull and parity subflats
-status: stated
+status: deprecated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 uses: [S2761, S2821, S3381, S3382, S3700, S3701, S3702, S3970, S3971, S3972, S3981, S3987, S4012, S4015, S4017, S4020, S4280]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103]
+related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S4361, S4362]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
-superseded_by:
+superseded_by: S4361
 tags: [dicke, weight-k, round32, krypton, unit-modulus-indicator, phantom-immunity, point-indicator, grassmannian-slicing, singleton-pinned, k-independent-threshold, kraft-inequality]
 statement_sha: 7a3bb0f0aa839854
 ---
@@ -62,3 +62,5 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: size of $T_{\mathrm{red}}$ is deletion, $2(\rho_{\mathrm{eff}}(T,E)-1)$ is S3972 with S3987 on $E$, and S3981 gives the immunity types listed as examples.
 - 2026-10-30 attacks/round35-repair/W2-L-report.md: S3200-S3203 map to S4012, S4015, S4017, S4020.
 - 2026-10-31 Round 36: uses only the hierarchy clauses S3383(1)-(3) on $F_*(T,a)$, which stand; re-pointed to S4280; stays stated; attacks/round36-referee/Y12-report.md.
+- 2026-10-31 $\hat q_{\mathrm{lock}}$ undefined; the line $P_T^{\in R^\times}|_E\equiv1$, $b=0$ is false top-down, explicit decomposition; all other rows hold in S4361, S4362; see attacks/round38-prove/P05-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q09.md` confirmed the rejection of the sealed text.

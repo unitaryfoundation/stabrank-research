@@ -3,12 +3,13 @@ id: S0058
 aliases: [S0058]
 kind: theorem
 title: cell closure (route 09): n^(5/2) class and the exact depth certificate
-status: proved
+status: refereed
 date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0041, S0047, S0049]
 proofs: [attacks/round24-k5/09-ladders.md]
 tags: [exact, capture, class-theorem]
+referees: [attacks/round37-referee/referee-R22.md]
 statement_sha: 03e52381595636e8
 ---
 
@@ -27,3 +28,4 @@ Plausible, unrefereed (the user paused the round before a referee was launched).
 ## History
 
 - 2026-10-02 card created (backfill of round 24); awaiting referee.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R22.md`): Minor. Lemma 2.1, Thm 2.2, Cor 2.3, Thm 2.4, Cor 2.5 rederived, with 02 Lemmas 5.1-5.2 over $\mathbb Z[i]_{(1+i)}$. Text needs Setting 2.0 and the $T'$ hypothesis; "locally deep" means depth among $J(y)$, not per piece. |

@@ -2,15 +2,16 @@
 id: S3332
 title: General Tiered 2+2 to 2+1+1 Even-Cell Unit-Pivot Cascade
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, unit-pivot, even-cell-cascade, 6-cell, phase-locking, clifford-hierarchy]
 uses: [S3002, S3660, S3662, S3664, S3668]
-related: [S3330, S3335]
+related: [S3330, S3335, S4345, S4346]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4345
 statement_sha: 097694e813eb3f2c
 ---
 
@@ -28,3 +29,5 @@ Then:
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Unverifiable: cascade Types A/B are not route Thm 4.3
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; cascade Types A/B are not route Thm 4.3 and no induction exists.
+- 2026-10-31 attacks/round38-prove/P03-report.md: Type A is proved as S4345; Type B index misses slices and the effective-type claim fails by an S3688 example, true core S4346.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q05.md` confirmed the rejection of the sealed text.

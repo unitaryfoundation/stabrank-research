@@ -10,7 +10,7 @@ round: attacks/round31-argon
 uses: [S0001, S0004, S0303, S0623, S2343, S2665, S2669, S2687, S2890, S4043, S4044, S4045, S4066, S4117, S4142, S4143, S4147]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149]
+related: [S0023, S0045, S0351, S0622, S2149, S4422, S2107]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, super-quadratic, synthesis, hub-elimination, valuation-induction, layer-hull]
@@ -43,3 +43,4 @@ Route A follows from `S3220` and `S3222` combined with `S2687`(2) and `S2825`–
 - 2026-10-30 attacks/round36-referee/Z4-report.md: Route A names S2643; S4117 is its corrected form with threshold $a_N$.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: Route A needs S3222(1),(6), S2825's single step and S3220; all stand in S4143, S4142, S4147. Status stays stated.
 - 2026-10-30 Route 47 Thm 4.5 proof never invokes S2865; its routes go through S3220, S3222, S2669 to S2671, S2887, S2889, S2890; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 Route B is S4065, Route A has an undefined family and holds in ambient form, Routes C, D have S2890's gap and follow from S2107; see attacks/round38-prove/P11-report.md.

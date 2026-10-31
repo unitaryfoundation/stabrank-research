@@ -2,17 +2,18 @@
 id: S2364
 kind: theorem
 title: "Depth-2 Pair-Web Reduction via Single-Atom Confinement"
-status: stated
+status: deprecated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0420, S0425, S0620, S0623, S2240, S2241, S2242, S2243, S2260, S2262, S2263]
 assumes: []
 concludes: []
-related: [S1120, S1124, S2140, S2362, S2363, S0622, S2149]
+related: [S1120, S1124, S2140, S2362, S2363, S0622, S2149, S2880]
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md]
 referees: []
 tags: [dicke-states, 2-adic, pair-web, protrusion-trapping, single-atom-confinement, stabilizer-rank]
+superseded_by: S2880
 statement_sha: 5fdc783a435562cb
 ---
 
@@ -55,3 +56,5 @@ Let $\sum_{l=1}^r c_l \tau_l \mathbf{1}_{A_l} = \mathbf{1}_{\Lambda_k(\mathbb{F}
 ## History
 
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: missing step: (H-surv), (H-pair) and the degree-deficit balance exist in no sealed card, and $a_N<2k$ is the reading S3261 failed on. Route 04 Thm 5.1 is another statement.
+- 2026-10-31 Clause 1 second bullet false: $c(1+(-1)^{x_1})$ at $v(2)=4$; hypotheses undefined; true content is S2242(2),(3) and S2880; see attacks/round38-prove/P11-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q20.md` confirmed the rejection of the sealed text.

@@ -2,13 +2,13 @@
 id: S3404
 title: "Class II Corank-1 Closure Theorem at M = 7 via varpi^1 Bonus and L1 <= 14 Bound"
 kind: theorem
-status: stated
-referees: []
+status: refereed
+referees: [attacks/round38-prove/referee-Q13.md]
 priority: high
 tags: [single-flat-log-law, mod-2-fibres, corank-1, class-ii, M7]
-uses: [S0425, S2462, S2904, S3400, S3401, S3402, S3403]
-related: [S1908, S2107, S0100]
-proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md]
+uses: [S2462, S3401, S3403, S0100, S3789]
+related: [S1908, S2107, S0100, S4381, S4383]
+proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md, attacks/round38-prove/P07-note.md]
 date: 2026-10-26
 round: attacks/round32-krypton
 statement_sha: a95335a78f2847d9
@@ -31,3 +31,5 @@ Immediate from `S3401` ($\epsilon_0 = 1$), `S3403` ($\varpi^1 \alpha S(x) \in R$
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08): verdict Gap: (4) "equal-phase locus is a subflat by S2904(1)": S2904(1) says nothing of the kind; loci are quadrics in general
+- 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q13.md`): Minor. Clauses 1-3 follow from S3401(3),(4), S3403. Clause 4 is vacuous: S3789 excludes the profile. Six of the nine listed profiles are empty, so "realisable" is a false label on a hypothesis. |
+- 2026-10-31 attacks/round38-prove/P07-report.md: clauses 1-3 direct from S3401, S3403; clause 4 vacuous, S3789 excludes the profile. The label realisable is wrong for six of the nine listed profiles.

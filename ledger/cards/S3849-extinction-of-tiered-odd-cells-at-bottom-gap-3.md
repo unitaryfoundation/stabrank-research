@@ -3,7 +3,7 @@ id: S3849
 aliases: [S3849]
 kind: theorem
 title: Extinction of tiered (2+...+2+1) and (2+...+2+1+1) deep cells at bottom gap at least 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2953, S2943, S2682, S3462]
 proofs: [attacks/round35-repair/W2-D-note.md#sec-4]
-referees: []
+referees: [attacks/round37-referee/referee-R01.md]
 superseded_by:
 tags: [odd-cell-extinction, congruence-class-exchange, successor]
 lean:
@@ -34,3 +34,4 @@ Proof: `attacks/round35-repair/W2-D-note.md#sec-4`. Counterexample: `attacks/rou
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2953.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Correct. Tier step at gap $\ge2$ and bottom gap $\ge3$ gives anti-alignment on every pair; then $B$ alone has exact valuation $-e_{2m+1}<-e_{\mathrm{sh}}$, contradicting S2240(1). |

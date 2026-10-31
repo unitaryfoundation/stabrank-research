@@ -2,14 +2,15 @@
 id: S3275
 title: Fixed k=9 Ambient 3-Cell and 4-Cell Cascade and Cubic Ov_5 Reduction
 kind: theorem
-status: stated
+status: deprecated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, k9, ambient-subflat, zero-dilution, 4-cells, cubic-rank, ov5-reduction]
 uses: [S0620, S2944, S3260, S3267, S3621, S3623, S3626]
-related: [S0023, S0045, S0622]
+related: [S0023, S0045, S0622, S3625]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3625
 statement_sha: aa6e6db6ef8bfaef
 ---
 
@@ -36,3 +37,5 @@ Combine `S3261`, `S3263`, `S3264`, `S3266`, and `S3267` at $k=9, e_{\mathrm{sh}}
 - 2026-10-30 attacks/round35-repair/W2-D-report.md: S2942, S2947 entries dropped; S2942 is only a comparison baseline, S2947 is reached through S3267(1); card stays conditional on S3261-S3267.
 - 2026-10-30 attacks/round35-repair/W2-G-report.md: S3105 entry dropped; S3275 only compares thresholds.
 - 2026-10-30 $k=9$: the closure step is the per-piece form, S3621, already in uses; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 attacks/round38-prove/P01-report.md: $e_{\mathrm{sh}}=0$ and $H_{\ge3}$ conflict and give different thresholds; $\chi_{\mathrm{odd}}$, subcomplete undefined; S3625 at $k=9$ is the sound inequality, its Hilbert rates $n^{9/4}$, $n^3$ are in the note.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q02.md` confirmed the rejection of the sealed text.

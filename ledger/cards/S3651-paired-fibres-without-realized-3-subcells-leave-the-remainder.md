@@ -3,7 +3,7 @@ id: S3651
 aliases: [S3651]
 kind: theorem
 title: Paired 4-cell fibres without a realized 3-subcell leave the ambient-low remainder
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3284, S3302, S3640, S3641, S2943, S2954, S2955]
 proofs: [attacks/round35-repair/succ-0203-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R03.md]
 superseded_by:
 tags: [dicke-layer, 4-cell, domino, zero-crosstalk, closure]
 lean:
@@ -40,3 +40,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 3, Theorem 3.1.
 - 2026-10-30 created in round 35 by agent succ-0203. Sound part of S3284(2)(iv) and S3302(3).
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: the Description uses S2344(1),(2), both of which are S2400(1),(2); the Statement does not cite S2344.
 - 2026-10-30 $k\ge2$: reruns the pairing, S4170(3); attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R03.md`): Minor. Empty 3-subcells, pair-web value and pairing at depth $e_{\mathrm{sh}}+4$ all check directly. Slip: S2952, S2682 need $\varpi^3$-normalization, absent from S3640's setting; repaired below, $\mathcal D$ only grows. |

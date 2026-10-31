@@ -3,7 +3,7 @@ id: S3975
 aliases: [S3975]
 kind: proposition
 title: Extinction of cells of effective phase rank 0 and 1
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3161, S3163]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-21]
-referees: []
+referees: [attacks/round37-referee/referee-R30.md]
 superseded_by:
 tags: [round35, dicke, phantom-cluster, effective-rank, cell-extinction]
 lean:
@@ -42,3 +42,4 @@ Route 44 Theorem 2.1(1), (2a), (2b) and proof. Checked by referee R17.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the true clauses of S3161(1), (2).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R30.md`): Correct. All three clauses follow from S2621(1) with $\tau_l \in \mu_4$. The last sentence of (3) holds by S3971(3): $\hat c / c_{l_*} \in \mu_4$ whatever $l_*$ S3972 picks. |

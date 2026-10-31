@@ -2,7 +2,7 @@
 id: S2904
 kind: theorem
 title: "Single-flat log law at M=7 and M=8 via mod-2 fibre rank and nullspace reduction"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -10,10 +10,11 @@ round: attacks/round31-argon
 uses: [S0100, S0425, S0500, S0544, S2162, S2462, S2901, S2902, S3786, S3787, S3790, S3795, S4070, S4163]
 assumes: []
 concludes: []
-related: [S2107, S4243]
+related: [S2107, S4243, S4372]
 proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [single-flat, log-law, deficient-rank-fibre, nullspace-elimination, m7, m8]
+superseded_by: S4372
 statement_sha: 7bad13588603e570
 ---
 
@@ -35,3 +36,5 @@ Claim (1) is `S2902`. For (2), on $F_0 = K$ we have $S|_K \equiv 0$, so $t|_K = 
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S2900(1) to S4070. Stays stated: the step of (2) that cites S2900(3) has no replacement, rays on $K$ need not lift to $A$.
 - 2026-10-30 Uses clause 1 only, unchanged in S4163; card stays stated, attacks/round36-referee/Z9-report.md.
 - 2026-10-31 Route 31 Theorem 3.2 never invokes S2221; clause 1 is S2902; edge dropped, card stays stated; attacks/round36-referee/Y8-report.md.
+- 2026-10-31 Clause 3 fails at rank 5 on an explicit $M=7$ family; clause 2 has an undefined lattice and a false lift. Core: S2902, S3794, S3795, S4372; attacks/round38-prove/P06-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q11.md` confirmed the rejection, qualified: clause 3 fails through the dropped $H_4$-extended exception, and route 31 Lemma 3.1 itself is not refuted. S2902 keeps its Gap.

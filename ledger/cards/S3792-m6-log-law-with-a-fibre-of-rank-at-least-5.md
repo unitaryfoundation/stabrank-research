@@ -3,7 +3,7 @@ id: S3792
 aliases: [S3792]
 kind: theorem
 title: Single-flat log law at M=6 when some mod-2 fibre has rank at least 5
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2465, S2107, S3793, S3795]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-9, attacks/round31-argon/09-single-flat-l1-code-merging.md]
-referees: []
+referees: [attacks/round37-referee/referee-R05.md]
 superseded_by:
 tags: [round35, single-flat, m6, log-law, mod2-fibre]
 lean:
@@ -42,3 +42,4 @@ The proof is organised by $v_2(\det A)$ of S3791, not by the sealed $w'_H$. It u
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, partial successor of S2465.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R05.md`): Correct. Rank 6 is S2462(3). In rank 5, every profile and every $k$ of S3791 is covered; Lemma 9.1 and the $m=4,5,6$ branches all check. |

@@ -3,7 +3,7 @@ id: S4013
 aliases: [S4013]
 kind: theorem
 title: Forced low-codimension cut rank on a flat of a cell under a small layer section
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3200, S3201, S3205, S2782]
 proofs: [attacks/round35-repair/W2-L-note.md#s4013]
-referees: []
+referees: [attacks/round37-referee/referee-R13.md]
 superseded_by:
 tags: [round35, cut-rank, point-anchored-slice, kraft]
 lean:
@@ -38,3 +38,4 @@ The proof does not need S2483(3) (Overclaimed, `attacks/round35-repair/referee-R
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3200, S3201 and S3205 for this clause.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R13.md`): Correct. Union bound on $F_E$ with the two tails each at most $2^{-\lceil b\rceil-3}$ contradicts the lower bound $2^{-b-1}$; S3805 gives $\mathrm{codim}_E(F_E)\le\lvert S_{\mathrm{low}}\rvert$. All constants re-derived. |

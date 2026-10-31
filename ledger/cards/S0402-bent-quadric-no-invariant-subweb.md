@@ -3,14 +3,14 @@ id: S0402
 aliases: [S0402]
 kind: theorem
 title: bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0100]
 related: [S0209, S0203, S0133, S0110, S0181, S0121, S0168]
 proofs: [attacks/round26-towers/03-invariant-subwebs.md]
-referees: []
+referees: [attacks/round37-referee/referee-R09.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rank-2, projection, counterexample]
 statement_sha: 92efb34e507ce026
@@ -31,3 +31,4 @@ Route 03 of round 26, Theorem 2.4 (with Lemmas 2.1 to 2.3). Proof: a decompositi
 ## History
 
 - 2026-10-05 created and proved in round 26 by route 03; settles S0209 (refuted).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R09.md`): Correct. All clauses rechecked: $m(S)\le3$ excludes distinct flats, the common flat is $\mathbb F_2^6$, the ratio is forced, valuations are $-2$, and Lemma 2.3 leaves only scalars. Part A log agrees. |

@@ -2,15 +2,16 @@
 id: S3325
 title: Universal Rank-1 Zero-Crosstalk Elimination of High-Hull Type 2+1+1 Deep 4-Cells
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus1plus1, zero-crosstalk, rank-1-elimination]
 uses: [S3000, S3321, S3660, S3661, S3662, S3929, S3930, S3931]
-related: [S3326, S3331]
+related: [S3326, S3331, S4340, S4341]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4340
 statement_sha: 4c7ee72cba871da7
 ---
 
@@ -37,3 +38,5 @@ where $A_{T,a(b)} \subset \mathbb{F}_2^n$ is the ambient codimension-3 affine su
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; no $\tau_{l_4}$ lock at $e_4\le e_{\mathrm{sh}}+2$, so the sealed formula is meaningless there; deep regime is S3672.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3087 to S3929, S3930, S3931.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 04 never cites S3001; edge dropped; stays stated.
+- 2026-10-31 attacks/round38-prove/P03-report.md: boundary formula with $\tau_{l_4}$ fails, the ratio to $\tau_{l_3}$ is not constant on a slice; S3672 is the deep regime, S4340 covers all shells.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q05.md` confirmed the rejection of the sealed text.

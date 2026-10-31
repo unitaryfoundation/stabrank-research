@@ -2,15 +2,16 @@
 id: S3278
 title: Leader-Pair and Leader-Triple Collapse at k=7 Boosting Rank to n^(7/2) Off Ov_5
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, k7, ambient-subflat, leader-pair, leader-triple, superquadratic]
 uses: [S0620, S3267, S3269, S3621, S3623, S3625, S3626, S3844]
-related: [S0023, S0622, S3103, S3273]
+related: [S0023, S0622, S3103, S3273, S3644]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S3644
 statement_sha: 4641437be9207f2c
 ---
 
@@ -33,3 +34,5 @@ Every surviving 3-cell or 4-cell $T$ containing a pair $\{l_i, l_j\}$ with $\dim
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2947 re-pointed to S3844.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 01 Theorem 7.4 is a count over pair flats and does not invoke S3101; edge dropped; stays stated.
 - 2026-10-30 $k=7$: a count over pair flats; route 01 Theorem 7.4 has no closure step; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 attacks/round38-prove/P01-report.md: hypotheses cite withdrawn webs, $\chi_{\mathrm{odd}}$, subcomplete undefined, capacity needs $D_7$ not $\binom d7$; S3644 with empty high-pair residual is the sound form, rate $(n/\log n)^{7/2}$.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q01.md` confirmed the rejection of the sealed text.

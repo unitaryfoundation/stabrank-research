@@ -3,7 +3,7 @@ id: S3687
 aliases: [S3687]
 kind: theorem
 title: Forcing into U or Ov_5 on Type 4 cells of positive quartet rank
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3344, S2860, S2943]
 proofs: [attacks/round35-repair/succ-05a-note.md#type4, attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md#thm-22]
-referees: []
+referees: [attacks/round37-referee/referee-R17.md]
 superseded_by:
 tags: [gaussian-integers, symplectic-geometry, quadric-atoms, 4-overlap, 5-overlap]
 lean:
@@ -40,3 +40,4 @@ Note section 4. Route Thm 2.2(1).
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3344.
 - 2026-10-30 Round 36: needs S2683 (2), which stands; re-pointed to S4122; attacks/round36-referee/Z5-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R17.md`): Correct. $A_T\setminus\Omega_T^\circ\subseteq U\cup\mathrm{Ov}_5$; $\Omega_T^\circ\subseteq\{\Lambda_T=0,Q_T=0\}$; three cases on $\Lambda_T|_{A_T}$, Dickson when $\Lambda_T\equiv0$. Every case gives the bound, $r_T=0$ trivially.

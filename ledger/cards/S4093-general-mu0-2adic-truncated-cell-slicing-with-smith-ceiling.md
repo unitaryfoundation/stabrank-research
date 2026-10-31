@@ -3,7 +3,7 @@ id: S4093
 aliases: [S4093]
 kind: theorem
 title: General-mu0 2-adic truncated cell slicing with Smith ceiling 5 at mu0 = 4
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2424, S0023, S0420, S0425, S0622, S2102, S2104, S2106, S2146, S2148, S2149, S2150, S2243, S2260, S2263, S4063]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#thm-51, attacks/round36-referee/referee-N02.md, attacks/round36-referee/Z2-note.md#sec-3]
-referees: []
+referees: [attacks/round37-referee/referee-R31.md]
 superseded_by:
 tags: [dicke, 2-adic-truncation, cell-closure, general-mu0, pair-web, super-quadratic, successor]
 lean:
@@ -58,3 +58,4 @@ Proof. `attacks/round36-referee/Z2-note.md` section 3: Smith on the point set $\
 - 2026-10-30 created in round 36 by agent Z2 as corrected form of S2424.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: corrected form of S2424.
 - 2026-10-30 $k\ge2$: clause 2 is S4170(3); attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Correct. Smith on $\Omega_T^\circ$ with monotone $s$, Moebius over subsets of size $\ge2$, closure by S4170(3), and the clause 3 arithmetic all re-derived for every $\mu_0$, including $\bar e(4)=5$. |

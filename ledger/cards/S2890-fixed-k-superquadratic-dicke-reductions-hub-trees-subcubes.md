@@ -11,7 +11,7 @@ round: attacks/round31-argon
 uses: [S0001, S0004, S0303, S0623, S2140, S2880, S4043, S4044, S4045, S0041]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346, S3891, S3892]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S3891, S3892, S4422, S2107]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-6, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, fixed-k, k3, k5, superquadratic-reduction, telescoping-tree, subcube-cascade, round31]
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Sectio
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: missing step is the bound on $M$ at nodes with $a_{\mathrm{full}}\ge3$ outside S3885. Proved at $a_{\mathrm{full}}\le2$: S4043, S4044, S4045. Not refuted: $M$ is optimal.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: route 30 Thm 6.1 cites S2345 only for $D_k(T_*)=\Theta((\log n)^k)$, which is S0041's $D_k$.
+- 2026-10-31 Node bound now proved up to $a_{\mathrm{full}}\le\frac2ka_N$ (S4422), and rates follow from S2107; sealed display beyond that and $\sum r_i$ stay open; see attacks/round38-prove/P11-report.md.

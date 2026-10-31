@@ -3,13 +3,13 @@ id: S0308
 aliases: [S0308]
 kind: theorem
 title: c_T > 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0300, S0307]
 related: [S0023, S0306]
 proofs: [writeup/series/01c_all_states_transfer.tex]
-referees: []
+referees: [attacks/round37-referee/referee-R23.md]
 superseded_by:
 tags: [T-state, transfer, exponent]
 statement_sha: 8409d2e16db500ba
@@ -30,3 +30,4 @@ Note 1c, Corollary 5, read off from [[S0307]]: the magic-state conjecture is equ
 ## History
 
 - 2026-10-02 card created from Note 1c of the Dicke series.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R23.md`): Minor. Items 1 and 2 follow from S0307. Item 3 needs the quadratic bound for $T$, which S0307 does not state and S0306 does; add S0306 to `uses`. |

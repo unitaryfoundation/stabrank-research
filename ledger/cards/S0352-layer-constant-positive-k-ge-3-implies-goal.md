@@ -3,7 +3,7 @@ id: S0352
 aliases: [S0352]
 kind: theorem
 title: c*_k > 0 for some fixed k >= 3 gives chi(T^m) = Omega(m^k), hence the goal
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-03
 round: attacks/dicke-program
@@ -12,7 +12,7 @@ assumes: [S0351]
 concludes: [S0023]
 related: [S0045, S0354]
 proofs: [writeup/series/06d_layer_constants.tex, writeup/series/01_transfer.tex]
-referees: []
+referees: [attacks/round37-referee/referee-R24.md]
 superseded_by:
 tags: [Dicke, layer-constant, transfer, T-state, reduction]
 statement_sha: b9907f95448919c5
@@ -33,3 +33,4 @@ Reduction card; the hypothesis recorded in `assumes` is the case $k=3$ ([[S0351]
 ## History
 
 - 2026-10-03 card created; two-line combination of S0309 and S0303.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R24.md`): Correct. $\chi(D^n_k)\ge c^*_k\binom nk$ by definition (S0301, S0309); Note 1 Cor 2 item 1 (S0303) with $\alpha=k$ gives $\Omega(m^k)$; $k\ge3$ gives the $\epsilon<1$ clause. Note 1 gadget and adders rechecked. |

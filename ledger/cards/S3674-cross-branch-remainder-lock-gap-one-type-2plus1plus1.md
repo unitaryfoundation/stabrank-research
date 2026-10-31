@@ -3,7 +3,7 @@ id: S3674
 aliases: [S3674]
 kind: lemma
 title: Cross-branch remainder lock at e_3 - e_4 = 1 on Type 2+1+1 deep 4-cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3326, S3082]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-2]
-referees: []
+referees: [attacks/round37-referee/referee-R27.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus1plus1, cross-branch-locking]
 lean:
@@ -41,3 +41,4 @@ Proof: at $\delta_{34} = 1$ the residues of $\varpi^{e_4}\tilde{c}_{123}(\zeta, 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, sign-corrected route Lemma 1.3.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Correct. Sign chain (G2), (F3), $\tilde c^+-i\tilde c^-=(1-i)(c_{l_3}+\overline{\eta^*}c_{12})$ all recomputed; both $\tilde c_{1234}^\pm\in M$ and $1-i=-i\varpi$ give the conclusion. |

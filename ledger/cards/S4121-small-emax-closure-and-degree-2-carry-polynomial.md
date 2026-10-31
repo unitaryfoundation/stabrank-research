@@ -3,7 +3,7 @@ id: S4121
 aliases: [S4121]
 kind: proposition
 title: Small-E_max closure with rate (n/log n)^k and degree-2 carry polynomial on high cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2668, S0045, S0351, S0622, S2148, S2346, S2669]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round36-referee/referee-N06.md, attacks/round36-referee/Z5-note.md#s4121]
-referees: []
+referees: [attacks/round37-referee/referee-R32.md]
 superseded_by:
 tags: [small-depth, carry-degree, 2-adic-closure, Dicke-state, successor, round36]
 lean:
@@ -52,3 +52,4 @@ Clause 3 is sealed clause 2, sharpened: the bound $e + 2$ becomes $2$. The route
 - 2026-10-30 created in round 36 by agent Z5, successor of S2668.
 - 2026-10-30 Created in round 36 as successor of S2668, with the rate corrected and the carry bound sharpened; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 $k\ge3$: clause 1 is S4170(4) at $e\in\{0,2\}$; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Correct. S4170(4) at $e=2,0$ gives clause 1, S3906 the rate. The $\mathbb Z_4$ coordinate on $R/\varpi^3R$ gives clause 3, rechecked on all units and on small cells. |

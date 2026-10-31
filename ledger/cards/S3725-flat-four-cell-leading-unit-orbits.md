@@ -3,7 +3,7 @@ id: S3725
 aliases: [S3725]
 kind: lemma
 title: flat Type (4) cell at depth at least 3 - the four leading units lie in one of four orbits, two of them without opposite pairs
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3523, S3089]
 proofs: [attacks/round35-repair/succ-14-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R11.md]
 superseded_by:
 tags: [4-cell, 01-depth, round35]
 lean:
@@ -34,3 +34,4 @@ Successor of clause (4) of [[S3523]], which claimed two opposite pairs at every 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R11.md`): Correct. Sum in $\varpi^3R$ iff $(p,q)\in\{(0,0),(\pm2,\pm2),(\pm4,0),(0,\pm4)\}$; count check of multisets recovers exactly the four orbits. |

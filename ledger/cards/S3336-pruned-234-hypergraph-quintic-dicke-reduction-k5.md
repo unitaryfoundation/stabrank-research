@@ -2,15 +2,16 @@
 id: S3336
 title: Pruned 2-3-4 Hypergraph Quintic Dicke Reduction at k=5
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 234-hypergraph, k5, quintic-dicke, stabilizer-rank]
 uses: [S2952, S3331, S3335, S3670, S3671, S3932]
-related: [S3337, S3338, S4122]
+related: [S3337, S3338, S4122, S4352, S4354, S3932]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4352
 statement_sha: 2ce9539c18a68e3a
 ---
 
@@ -30,3 +31,5 @@ Let $k = 5$ ($e_{\max} = 4$) and let $\psi \in \mathcal{D}_5(\mathbb{F}_2^n)$ ha
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; Type (3+1) cells empty, rests on S3335.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3091 to S3932.
 - 2026-10-30 Round 36: the Statement names S2683 a cubic Dicke bound, which no clause of it is; edge dropped, status stays stated; attacks/round36-referee/Z5-report.md.
+- 2026-10-31 attacks/round38-prove/P04-report.md: Type (3+1) cells empty, depth 4 is a Hadamard depth, no cubic solver, second step has no hypothesis; true core S4352, second step S4354, two-level form S3932.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q08.md` confirmed the rejection of the sealed text.

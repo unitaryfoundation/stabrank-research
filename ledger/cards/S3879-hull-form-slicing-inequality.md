@@ -3,14 +3,14 @@ id: S3879
 aliases: [S3879]
 kind: theorem
 title: hull-form layer slicing inequality off high parity hulls
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3000, S3870, S3878]
 related: [S2802, S2805, S3876]
 proofs: [attacks/round31-argon/26-point-anchored-hyperplane-ov3.md#thm-31, attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R29.md]
 superseded_by:
 tags: [project-b, layer-slicing, ov3]
 statement_sha: f96b5d72c26d716d
@@ -42,3 +42,4 @@ W2-E-note section 9. Route 26 Theorem 3.1(2), proof line 198. `attacks/round24-k
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2802(2), (3).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R29.md`): Correct. $F_*(T,a)\subseteq A_{T,a}$ gives $\mathrm{Ov}_3^{\mathrm{amb\text{-}lo}}\subseteq\mathrm{Ov}_3^{\mathrm{lo}}$, so S3000(3) applies to any $E_3,E_4$. Second display: maximal hulls and $h_F(k)\le D_k(T_*)$. |

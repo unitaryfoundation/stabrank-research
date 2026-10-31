@@ -3,7 +3,7 @@ id: S3686
 aliases: [S3686]
 kind: theorem
 title: Type 4 pairing lock at depth e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3344, S2943]
 proofs: [attacks/round35-repair/succ-05a-note.md#type4, attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md#thm-22]
-referees: []
+referees: [attacks/round37-referee/referee-R17.md]
 superseded_by:
 tags: [gaussian-integers, quadric-atoms, 4-overlap, valuation-stratification, parity-lock]
 lean:
@@ -46,3 +46,4 @@ Note section 4, with realizations in section 5 (E4). Route Thm 2.2(2), first bul
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3344.
 - 2026-10-30 Round 36: needs S2683 (2), which stands; re-pointed to S4122; attacks/round36-referee/Z5-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R17.md`): Correct. Balance mod $\varpi^3$ gives even $\lambda$-weight and even $q$-sum; pairing with $\lambda_a=\lambda_b$, $\lambda_c=\lambda_d$ exists and there $\beta_{ab}\oplus\beta_{cd}=Q_T(x)=0$. Rederived from S2240(1), S2342(1). |

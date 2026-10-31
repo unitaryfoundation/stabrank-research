@@ -3,7 +3,7 @@ id: S4191
 aliases: [S4191]
 kind: theorem
 title: classification of 3-way cells at depth at least 1 for 0/1 targets with the true Regime II valuations
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3815, S2503, S2505, S2507, S2509, S2510]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md, attacks/round36-referee/referee-N29.md, attacks/round36-referee/Y3-note.md#n1]
-referees: []
+referees: [attacks/round37-referee/referee-R19.md]
 superseded_by:
 tags: [three-way-cell, classification, phase-atom, round36]
 lean:
@@ -49,3 +49,4 @@ Against S3815's `uses`: [[S0001]], [[S2100]] were never invoked; [[S2121]] does 
 
 - 2026-10-30 created in round 36 by agent Y3 as the successor of S3815.
 - 2026-10-30 Created by Y3 as the successor of S3815. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R19.md`): Correct. All four regimes, the split and the last sentence re-derived, including both Regime III formulas with signs and the Regime II valuation list, also directly from the two-value equations. |

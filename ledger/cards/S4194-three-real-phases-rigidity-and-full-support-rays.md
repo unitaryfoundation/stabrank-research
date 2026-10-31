@@ -3,7 +3,7 @@ id: S4194
 aliases: [S4194]
 kind: theorem
 title: three real quadratic phases on one flat, rigid iff pairwise rigid, and every full-support ray lies in a pair span
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0130, S0127, S0135]
 proofs: [attacks/round25-exchange/02-rigid-spans.md, attacks/round36-referee/referee-N39.md]
-referees: []
+referees: [attacks/round37-referee/referee-R34.md]
 superseded_by:
 tags: [exact, rigid, rank-3, single-flat, round36]
 lean:
@@ -45,3 +45,4 @@ Route 02's Theorem 2.5(2) adds a false sentence on cell-constant $\mu_4$-phases,
 
 - 2026-10-30 created in round 36 by agent Y3 as the successor of S0130.
 - 2026-10-30 Created by Y3 as the successor of S0130. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R34.md`): Correct. Cell values, the hyperplane repair, the pair-span classification via S4181, and clause 2 by dimension count were all re-derived; the corrected support-$A$ clauses hold. |

@@ -2,15 +2,16 @@
 id: S3335
 title: Master Pruned Shifted-Cutoff 2-3-4 Hypergraph Layer-Slicing Theorem
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 234-hypergraph, layer-slicing, shifted-cutoff, stabilizer-rank]
 uses: [S2952, S3331, S3670, S3671, S3672, S3931]
-related: [S3336, S3337, S3338, S4122]
+related: [S3336, S3337, S3338, S4122, S4342, S4343, S4350, S4351]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4351
 statement_sha: 09e2cdc0ae3dc499
 ---
 
@@ -35,3 +36,5 @@ meaning every 5-tuple $S \subset H_{\ge e_{\mathrm{sh}}+1}$ with $\bigcap_{l \in
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; placeholder the prior result, wrong $e_{\mathrm{sh}}$, needs S3331.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3090 to S3931.
 - 2026-10-30 Round 36: the Statement names S2683 a Dicke solver, which no clause of it is; edge dropped, status stays stated; attacks/round36-referee/Z5-report.md.
+- 2026-10-31 attacks/round38-prove/P04-report.md: undefined objects, placeholder, hull threshold, on-layer hypothesis, depth fails at Hadamard atoms; clause 1 is S4342, S4343, S4350; clause 2 is the lower bound S4351.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q07.md` confirmed the rejection of the sealed text.

@@ -3,7 +3,7 @@ id: S4132
 aliases: [S4132]
 kind: theorem
 title: Deep 2-cell and 3-cell free-cone dichotomy on Q_0(A_T) with explicit congruence locus
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2744, S2401, S2403, S2566, S2568, S2741]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round36-referee/referee-N08.md, attacks/round36-referee/Z6-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R33.md]
 superseded_by:
 tags: [round36, dicke, deep-2cell, deep-3cell, free-cone-dichotomy, reed-muller, kraft-sum-rule]
 lean:
@@ -56,3 +56,4 @@ $\mathcal{Q}_0(A_T) \subseteq A_T$ follows from S2560(1), so S2568 is not needed
 
 - 2026-10-30 created in round 36 by agent Z6, successor of S2744.
 - 2026-10-30 Successor of S2744, false k=5 equivalence dropped, explicit locus, no dependence on S2401; attacks/round36-referee/Z6-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. All four $\varpi^3$ regimes recomputed, including $c$ at gap 1. Containment, Möbius on weights $\le2$, Reed-Muller, Kraft and the forcing bound all check. $s_0\le1$ and empty intersections are harmless. |

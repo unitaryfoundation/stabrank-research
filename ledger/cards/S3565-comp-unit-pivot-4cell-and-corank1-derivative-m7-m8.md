@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2904, S3085, S3086, S3564, S3660]
+uses: [S3085, S3086, S3660, S2902, S4365, S4366]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149]
@@ -39,3 +39,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 16, Agent 16): verdict Overclaimed: 3A re-derives its input; 3B $d=4$ only, nine hand-built families Status unchanged.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md: S3089 re-pointed to S3660; computation, Overclaimed, no successor; S3089(2) supplies only the branch set-up; stays stated through S3564.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 16 never cites S3224; edge dropped; stays stated.
+- 2026-10-31 Re-pointed after S3564 and S2904 were deprecated; see `attacks/round38-prove/P05-report.md`.

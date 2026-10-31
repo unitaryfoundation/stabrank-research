@@ -3,14 +3,14 @@ id: S1942
 aliases: [S1942]
 kind: theorem
 title: affine partner labels - if the label of the partner piece is piecewise affine on every piece, the union of an exact 2-cover is a disjoint union of at most r sum m_l flats; dense symplectic covers with superpolynomial K satisfy it
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820, S1940, S1941]
 related: [S1725, S1721, S0987]
 proofs: [attacks/round30-structure/17-exact-2-covers.md]
-referees: []
+referees: [attacks/round37-referee/referee-R26.md]
 superseded_by:
 tags: [2-cover, integral-rank, shadow, dual-hyperoval, round30]
 statement_sha: a884e25b290ea528
@@ -31,3 +31,4 @@ Proof: orient each edge towards the lexicographically larger label; by [[S1941]]
 ## History
 
 - 2026-10-10 created in round 30 by route 17.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R26.md`): Correct. Lexicographic orientation partitions $U$ into at most $r\sum m_l$ flats. The symplectic example, $K$, $n$, graph, eigenvalues, $\beta$ bound, partner and columns all checked directly. |

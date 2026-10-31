@@ -3,7 +3,7 @@ id: S3025
 aliases: [S3025]
 kind: theorem
 title: Heavy pair hub (A12 to Ov5) and heavy triple hub (A123 to Ov6) absorption eliminating 3-cells and 4-cells
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -11,10 +11,11 @@ round: attacks/round31-argon
 uses: [S0001, S0047, S0421, S0425, S2240, S2342, S2343, S2620, S2880, S3020, S3024, S3881, S3882, S3797, S3880, S4040, S3870, S4119, S4220]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346, S2803, S2805]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S2803, S2805, S4320, S4321, S4322, S4325]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 tags: [dicke, pair-hub, triple-hub, ov3-to-ov5, ov3-to-ov6, leader-pair, round31]
+superseded_by: S4320
 statement_sha: 895bae56dea189a4
 ---
 
@@ -50,3 +51,5 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 4.2 
 - 2026-10-30 attacks/round36-referee/Z4-report.md: regime (i) uses the phantom-hub clauses of S3021, which stand in S4119.
 - 2026-10-30 Route 37 Theorem 4.1 never cites it; closure comes through S3881, S3882, S4119; attacks/round36-referee/Y1-report.md.
 - 2026-10-31 Edge S0183 re-pointed to S4220: rank 3 hubs use depth at most 2 on rays of codimension at most 2; status unchanged; see attacks/round36-referee/Y6-report.md.
+- 2026-10-31 attacks/round38-prove/P01-report.md: hub-regular read as the hypothesis of S3024(2) is false (X2 E', $66\le0$); read as thresholds it admits unproved S3023(2b). S4320, S4321 hold cells and dichotomy; S3885 the inequality.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q01.md` confirmed the rejection of the sealed text.

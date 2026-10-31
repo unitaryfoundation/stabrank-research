@@ -3,7 +3,7 @@ id: S1160
 aliases: [S1160]
 kind: lemma
 title: 1_{Lambda_2} = sieve pair on the even-weight hyperplane minus sum_{j>=1} 1_{Lambda_{4j+2}}, so chi(D^n_2) and the rank of the correction differ by at most 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0371, S0726, S0110, S0125, S0030, S0328, S0182, S0403, S1120]
 proofs: [attacks/round29-depth/26-second-layer-exact.md]
-referees: []
+referees: [attacks/round37-referee/referee-R26.md]
 superseded_by:
 tags: [Dicke, second-layer, sieve, exact, upper-bound]
 lean:
@@ -39,3 +39,4 @@ Why it matters. This is the mechanism behind the small optimal decompositions. B
 ## History
 
 - 2026-10-10 created in round 29 by route 28 (referee of route 26) from route 26's uncarded Proposition 3.2. The proof is route 26's and was checked in the route 28 referee file. Coordinator: route 28 drafted this card, so decide whether it counts as refereed.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R26.md`): Minor. Identity, rank comparison and small cases all check by hand. The value $\chi(W_7)=4$ rests on S0030, which is only in `related`, not in `uses`. |

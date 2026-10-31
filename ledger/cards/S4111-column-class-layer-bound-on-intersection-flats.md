@@ -3,7 +3,7 @@ id: S4111
 aliases: [S4111]
 kind: proposition
 title: Decoupled column-class layer bound on intersection flats and the heavy-triple dimension sum
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2565, S2561, S2567, S4064]
 proofs: [attacks/round31-argon/14-extremal-flats-krawtchouk-fanout.md, attacks/round36-referee/referee-N04.md]
-referees: []
+referees: [attacks/round37-referee/referee-R31.md]
 superseded_by:
 tags: [dicke, intersection-flat, column-multiplicity, successor]
 lean:
@@ -47,3 +47,4 @@ Proof. Clause 1: [[S2562]](1) applied to the flat $A_T$, and [[S2560]](2) for th
 
 - 2026-10-30 created in round 36 by agent Z4 as successor of S2565.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: successor of S2565.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Correct. Clause 1 is S2562(1) on the flat $A_T$ with the meet law S2560(2); $d_T=0$ checked by hand; clause 2 adds two inequalities. |

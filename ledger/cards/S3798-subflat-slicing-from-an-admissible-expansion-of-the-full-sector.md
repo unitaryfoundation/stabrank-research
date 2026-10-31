@@ -3,7 +3,7 @@ id: S3798
 aliases: [S3798]
 kind: theorem
 title: Subflat slicing from an admissible expansion of the full-support sector
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2883, S2884, S2887, S2889, S3881, S3882, S3885, S4006, S4041]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-11, attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-3]
-referees: []
+referees: [attacks/round37-referee/referee-R05.md]
 superseded_by:
 tags: [round35, dicke, subflat-closure, full-support-absorption]
 lean:
@@ -44,3 +44,4 @@ So S2883(2) holds as sealed if $a_{\mathrm{full}}(F)$ is read as full-support de
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2883(2).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: the Description's sentence that the inequality of S2883(2) is not refuted is superseded by X2 Example E; the card itself stands.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R05.md`): Minor. The pointer cites S2880 on $F$, beyond its sealed global setting. S2880's steps are pointwise and rerun on $F$; the rest (S3783, S0047) checks. Repair in the note. |

@@ -3,13 +3,13 @@ id: S0343
 aliases: [S0343]
 kind: theorem
 title: closed route: the profile (weight-enumerator) rank of e_k is 1; Young-subgroup symmetrization over m blocks certifies at most C(m+k-1, k)
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004]
 related: []
 proofs: [writeup/series/08d_obstructions_profiles.tex, attacks/dicke-program/proofs/f2_and_profiles.tex]
-referees: []
+referees: [attacks/round37-referee/referee-R23.md]
 superseded_by:
 tags: [Dicke, obstruction, closed-route]
 statement_sha: 594fe75cff787db3
@@ -30,3 +30,4 @@ Note 8d, Theorems 3 and 4 (route record). Profiles of stabilizer states are phas
 ## History
 
 - 2026-10-02 card created from Note 8d of the Dicke series (closed route).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R23.md`): Minor. All clauses hold. The proof of the $d-1\to d$ step assumes dimension exactly $d-1$ where the hypothesis gives at least $d-1$; repaired in one line. |

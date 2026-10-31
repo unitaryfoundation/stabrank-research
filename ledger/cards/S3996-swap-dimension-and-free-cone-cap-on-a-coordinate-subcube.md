@@ -3,7 +3,7 @@ id: S3996
 aliases: [S3996]
 kind: theorem
 title: Downward-induction swap-dimension and free-cone cap on a coordinate subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3183, S2763, S2883]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-4]
-referees: []
+referees: [attacks/round37-referee/referee-R07.md]
 superseded_by:
 tags: [dicke, coordinate-subcube, swap-dimension-pruning, downward-induction, round35]
 statement_sha: 9180764174155260
@@ -44,3 +44,4 @@ Remarks. A non-empty cell at $y_0$ forces $T'$ to be flat-closed in $H_{\mathrm{
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of S3183(2), deep case dropped.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R07.md`): Correct. Support bound on $E_0$, count $\le M 2^{d_{\mathrm{cut}}(|T'|+1)}$, $d_{\mathrm{cut}}(m) - d_{\mathrm{cut}}(m+1)$ identity, and caps all check; the Description's proof gives $\dim E_0 \le d_{\mathrm{cut}}(|T'|) - 2$. |

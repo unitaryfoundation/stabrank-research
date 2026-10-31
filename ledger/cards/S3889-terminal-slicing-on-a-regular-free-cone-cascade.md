@@ -3,7 +3,7 @@ id: S3889
 aliases: [S3889]
 kind: theorem
 title: Terminal subcube slicing on a free-cone cascade with incremental blocks counted from the first subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3028, S3024]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-4, attacks/round35-repair/W2-F-note.md#sec-3]
-referees: []
+referees: [attacks/round37-referee/referee-R02.md]
 superseded_by:
 tags: [round35, dicke, free-cone-subcube, subcube-cascade, incremental-block]
 lean:
@@ -42,3 +42,4 @@ Proof: a phantom step is core-regular, since the deep sum equals minus a shallow
 - 2026-10-30 created in round 35 by agent W2-F, corrected form of S3028(2).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: the proof needs only a chain of coordinate subcubes, not the cascade of S2886; S2883 was notation.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: the phantom step uses clauses of S3021 that stand in S4119.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R02.md`): Minor. Block congruences, both $j_0$ cases and the closure on $\mathcal{Q}_R$ all check. Repairs: the rank-3 expansion cites refuted S0183 (use S4220's last clause), and the $j_0 \ge 1$ branch rests on Lemma 1.1, outside the li

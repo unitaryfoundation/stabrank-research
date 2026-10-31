@@ -3,7 +3,7 @@ id: S3911
 aliases: [S3911]
 kind: theorem
 title: S3910 implies chi(D^n_7) >= c (n / log n)^(7/3), hence S0622 and S0023
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: [S3910]
 concludes: [S0622, S0023]
 related: [S3104, S3103, S3909, S3643, S3628]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-5]
-referees: []
+referees: [attacks/round37-referee/referee-R20.md]
 superseded_by:
 tags: [reduction, dicke-layer, k-7, super-quadratic, 4-overlap]
 lean:
@@ -45,3 +45,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 5. No computation.
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3104.
 - 2026-10-30 $k=7$: only the rationality remark, S4170(2); attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R20.md`): Correct. Both cases give $\delta\binom n7\le2M^3D_7(a_N+24)$; constant $c_\delta$ recomputed exactly; $\chi\ge M-Cn^2$ absorbs the factor $\frac12$; S0622 and S0623 follow. Q(i) rank-attaining input is S4170(2). |

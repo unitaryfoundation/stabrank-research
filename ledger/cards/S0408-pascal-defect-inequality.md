@@ -3,14 +3,14 @@ id: S0408
 aliases: [S0408]
 kind: proposition
 title: Pascal defect inequality for Dicke ranks - two consecutive tight steps force chi(D^(n-1)_(k-1)) = chi(D^(n-2)_(k-2))
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0004, S0314]
 related: [S0211, S0210, S0406]
 proofs: [attacks/round26-towers/03-invariant-subwebs.md]
-referees: []
+referees: [attacks/round37-referee/referee-R09.md]
 superseded_by:
 tags: [exact, Dicke, upper-bound]
 statement_sha: 980822d8408efaf7
@@ -33,3 +33,4 @@ Route 03 of round 26, Lemma 5.1 and Prop 5.2, a partial result on [[S0211]]. It 
 ## History
 
 - 2026-10-05 created and proved in round 26 by route 03.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R09.md`): Minor. Lemma 5.1, the telescoped identity and S0314 are right. $\delta\ge0$ is asserted without proof (one-qubit split), and $\delta(n-1,k)$ at $k=n-2$ falls outside the declared range; read by formula it holds. |

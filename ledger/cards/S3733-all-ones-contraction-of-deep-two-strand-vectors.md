@@ -10,7 +10,7 @@ round: attacks/round35-repair
 uses: [S4291, S4292, S4293, S4295]
 assumes: []
 concludes: []
-related: [S3535, S2283, S1546, S1322]
+related: [S3535, S2283, S1546, S1322, S4403, S4404]
 proofs: [attacks/round35-repair/succ-14-note.md]
 referees: []
 superseded_by:
@@ -35,3 +35,4 @@ For $\varphi=\mathbf 1_k$ the condition (a) of [[S3729]] is automatic when $\gam
 
 - 2026-10-30 created in round 35 by agent succ-14.
 - 2026-10-31 Needs gamma=1 in regime (a), which rested on the false S3730. Missing step: support preservation for all-ones lifts, or a direct proof of gamma=1. attacks/round36-referee/Y13-report.md.
+- 2026-10-31 Open without (S). S4404 has $\gamma=1$ and $c=2$ somewhere, so S0921 cannot give the bound. Missing lemma in attacks/round38-prove/P09-report.md.

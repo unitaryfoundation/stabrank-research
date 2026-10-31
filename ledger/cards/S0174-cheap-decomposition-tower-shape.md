@@ -3,15 +3,15 @@ id: S0174
 aliases: [S0174]
 kind: theorem
 title: a cheap decomposition's tower at scale T: a single class of lattice exponent > beta/kappa or kappa nested extra dependences with rank-attaining carries
-status: stated
+status: deprecated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0047, S0164, S4214, S4212, S4213, S4234]
-related: [S0056, S0057, S0106]
+related: [S0056, S0057, S0106, S4430]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: []
-superseded_by:
+superseded_by: S4430
 tags: [exact, 2-adic, Dicke, reduction]
 statement_sha: 16a33cd9306fa83e
 ---
@@ -36,3 +36,5 @@ Referee (round 28 route 05, `attacks/round28-amax/05-referee-r25-04.md` Section 
 - 2026-10-07 referee verdict Gap (round 28 route 05): rank-attainment of carries is claimed for the minimal-depth off-$U$ solution but proved only for the actual decomposition; status left as declared; corrected form S0480.
 - 2026-10-31 Missing: $\epsilon<5\epsilon'$ with $n$ large, and rank-attainment of off-$U$ minimal-depth carries; S0480 is the full-cube form; see attacks/round36-referee/Y5-report.md.
 - 2026-10-31 Takes $e^*_T$ above the threshold, S4234 clause 4; attacks/round36-referee/Y7-report.md.
+- 2026-10-31 Undefined at $n=6$, $T=0$; no $\epsilon,\epsilon'$ relation sealed; dichotomy vacuous; rank-attainment on the wrong object; successor S4430, see attacks/round38-prove/P12-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q21.md` confirmed the rejection of the sealed text.

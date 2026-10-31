@@ -2,7 +2,7 @@
 id: S3527
 slug: cut-ideal-rank-deficit-theorem-loopy-cluster-hypergraphs-local-phantom-multiplicity
 kind: theorem
-status: stated
+status: refuted
 referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
@@ -10,8 +10,9 @@ tags: ["cut-ideal", "rank-deficit", "loopy-hypergraph", "phantom-pairs", "stabil
 uses: [S2203, S3721, S4272, S4273]
 title: Cut-ideal rank-deficit theorem for loopy cluster hypergraphs with local phantom multiplicity
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S4410
 statement_sha: fcc9ef51c663c2a5
-related: [S0925]
+related: [S0925, S4410]
 ---
 
 # S3527: Cut-ideal rank-deficit theorem for loopy cluster hypergraphs with local phantom multiplicity
@@ -27,8 +28,14 @@ On each incident bridge cell $\Omega_b$, the $s_b$ exact local phantom pairs sum
 ## Source
 - `attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md`, Theorem 1.7(3).
 
+## Evidence
+
+Refuted in round 38: the counterexample is in `attacks/round38-prove/P10-report.md`, under this card.
+
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Gap: "S2202/S2509 apply verbatim" without their hypotheses
 - 2026-10-30 attacks/round35-repair/succ-14-report.md: uses clause 2 only, now S3721; its own gap stands, hypotheses of S2202, S2509 unchecked.
 - 2026-10-31 Regrouping and first inequality stand in S4272, S4273; S3525 is not invoked; its own gap stands. attacks/round36-referee/Y11-report.md.
+- 2026-10-31 Refuted: a rank-attaining $W_6$ target with $M=3$, $r_p=2$, $d_p=1$ and $W_7$ with $M=4$, $d_p=2$ break the bound; successor S4410; see attacks/round38-prove/P10-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q19.md` confirmed the rejection of the sealed text.

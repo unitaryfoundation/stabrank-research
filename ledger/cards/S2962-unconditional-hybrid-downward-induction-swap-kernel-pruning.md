@@ -49,7 +49,7 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Minor. Main bound needs only S2961(1), which holds. Branch (ii) of the parenthetical cites false S2961(2); repaired by summing over $H\setminus T'$. Needs re-pointing or it is tainted. |
 - 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 re-pointed; main bound needs clause 1, branch (ii) needs corrected clause 2; R10's slip 2 ($x_0$ bound twice) stays as a reading note.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: S2622(2) appears only in parenthetical branch (i), which is monotonicity of dimension; no proof step invokes it.
-- 2026-10-30 attacks/round36-referee/Z2-report.md: route 34 has $|E_0\cap\Lambda_k|=1$, so no layer bound; S2422 is compared with only (referee-R10.md); the three edges are dropped.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: route 34 has $|E_0\cap\Lambda_k|=1$, so no layer bound; S2422 is compared with only (attacks/round37-referee/referee-R10.md); the three edges are dropped.
 - 2026-10-30 Route 34 cites S2545 only inside the S2961 proof; the support bound here comes through S3854. See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 Route 34 Theorem 3.1 is proved from S2961(1) and S2761(1); S2762, S2763 are never invoked, S2763 is a comparison only; attacks/round36-referee/Z6-report.md.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: the Statement defines its cutoff itself; S2783(2) appears only in parenthetical branch (i), which is monotonicity of dimension, and no proof step invokes it.

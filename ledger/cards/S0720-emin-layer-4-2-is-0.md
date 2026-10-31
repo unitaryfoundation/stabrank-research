@@ -3,14 +3,14 @@ id: S0720
 aliases: [S0720]
 kind: theorem
 title: e_min(1_{Lambda_2}) = 0 on F_2^4
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S4201]
 related: [S0181, S0726]
 proofs: [attacks/round29-depth/06-layer-depth.md, scripts/r29_06_layer.py]
-referees: []
+referees: [attacks/round37-referee/referee-R14.md]
 superseded_by:
 tags: [Dicke, exact, 2-adic, exchange, rank-2]
 lean:
@@ -33,3 +33,4 @@ Route file Section 3 (Computed 3.1, Proved 3.2); `uv run --with numpy python scr
 
 - 2026-10-10 created in round 29 by route 06.
 - 2026-10-30 Round 36: S0349 refuted for dropping $k\le n/2$; the equality at $(4,2)$ used here stands in S4201. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R14.md`): Correct. The even subspace minus $\{0,\mathbf 1\}$ is exactly the six weight-2 points. Coefficients $\pm1$, $\chi=2$ by S4201, so depth $0$ in a rank-attaining span. |

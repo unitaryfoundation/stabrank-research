@@ -3,7 +3,7 @@ id: S1424
 aliases: [S1424]
 kind: theorem
 title: the approximate-degree law S1423 implies chi(T^m) >= 2^(c sqrt m), hence the goal
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
@@ -12,7 +12,7 @@ assumes: [S1423]
 concludes: [S0023]
 related: [S1421, S1346, S1427]
 proofs: [attacks/round29-depth/41-mod3-target.md, "literature: Smolensky STOC 1987 - there are eps0 < 1/2, c0 > 0 with every F2 polynomial of degree < c0 sqrt(n) disagreeing with MOD_3 on more than an eps0 fraction (the fixed pair of S1423)"]
-referees: [attacks/round29-depth/43-referee-41.md]
+referees: [attacks/round29-depth/43-referee-41.md, attacks/round37-referee/referee-R15.md]
 superseded_by:
 tags: [reduction, approximate-degree, MOD3, round29]
 lean:
@@ -35,3 +35,4 @@ Smolensky's theorem (quoted) gives $\deg_{\epsilon_0}(t^{(n)}_{3,0})\ge c_0\sqrt
 
 - 2026-10-10 created in round 29 by route 41.
 - 2026-10-10 refereed Correct by round 29 route 43 (`attacks/round29-depth/43-referee-41.md` section Reductions): arithmetic re-derived; only the upper inequality of S1420 (resting on S0302) is used, not S0307. Literature-dependent on Smolensky (existence of $\epsilon_0,c_0$ only), so status stays `proved` with the `literature:` entry in `proofs`.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R15.md`): Correct. Hypothesis at $t^{(n)}_{3,0}$, Smolensky (reproved in Notes), $\chi(t^{(n)}_{3,0})\le\chi(T^{\otimes8n})$, monotonicity. Only bookkeeping: monotonicity's source is not in `uses`. |

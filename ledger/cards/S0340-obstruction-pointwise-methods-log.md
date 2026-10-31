@@ -3,14 +3,14 @@ id: S0340
 aliases: [S0340]
 kind: theorem
 title: closed route: arguments using only the pointwise dependence of delta_{n,k} on the term values certify at most O_k(log n); the PSV restriction is linear by construction
-status: proved
+status: deprecated
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004]
 related: [S0023, S0050, S0059]
 proofs: [writeup/series/08_obstructions.tex, attacks/dicke-program/proofs/lower_bound_attempt.md, attacks/dicke-program/proofs/algebraic_route.tex]
 referees: []
-superseded_by:
+superseded_by: S4316
 tags: [Dicke, obstruction, closed-route]
 statement_sha: 99fb237fff73ed36
 ---
@@ -30,3 +30,5 @@ Note 8, Theorem 3 and Corollary 4 (a route record; nothing in Notes 1 to 7 depen
 ## History
 
 - 2026-10-02 card created from Note 8 of the Dicke series (closed route).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R23.md`): Overclaimed. The sfc bound is proved. "Consequently" is proved only for arguments valid for arbitrary $\Phi$, yet the sealed text writes linear $c\cdot\xi$. The note's "at most" is dropped, and PSV certifies nothing at $\delta_{n,k}$
+- 2026-10-31 Overclaimed (referee R23): consequence proved only for arbitrary $\Phi$, and the PSV clause certifies nothing at $\delta_{n,k}$. S4316 keeps the sfc bound; see attacks/round37-referee/Y15-report.md.

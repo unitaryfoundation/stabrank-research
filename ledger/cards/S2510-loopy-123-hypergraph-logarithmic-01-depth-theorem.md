@@ -3,17 +3,17 @@ id: S2510
 aliases: [S2510]
 kind: theorem
 title: "Logarithmic 0/1 Depth Theorem for loopy cluster 1-2-3 cell hypergraphs (S0925)"
-status: stated
+status: deprecated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0100, S2203, S2205, S2505, S2507, S2508, S3808, S4273]
 assumes: []
 concludes: []
-related: [S0627, S0925, S2206, S2506]
+related: [S0627, S0925, S2206, S2506, S4412]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
 referees: []
-superseded_by:
+superseded_by: S4412
 tags: [S0925, loopy-hypergraph, logarithmic-depth-bound, rank-attainment, three-way-cell, zero-one-target, round31]
 statement_sha: 1f5477f0b451e58e
 ---
@@ -48,3 +48,5 @@ Theorem 4.3 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Establis
 - 2026-10-31 Per attacks/round36-referee/referee-N69.md, these are never invoked; S2126, S2202 and S2203 are left to the repair agents.
 - 2026-10-31 Proof withdrawn: needs $t|_{N_p}$ constant on blocks with $r_p\ge3$, false in S2509, plus gaps 2-5 of attacks/round36-referee/referee-N69.md; S2202 never invoked. attacks/round36-referee/Y11-report.md.
 - 2026-10-31 Route 11 never cites S2126; agrees with referee N69. attacks/round36-referee/Y9-report.md.
+- 2026-10-31 Clause 2 is undefined as sealed. S4412 proves acyclicity, block doubling and $e(B,t)\le2\log_2M$ when no footprint mixes cell values; mixed footprints stay open; see attacks/round38-prove/P10-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q19.md` confirmed the rejection of the sealed text.

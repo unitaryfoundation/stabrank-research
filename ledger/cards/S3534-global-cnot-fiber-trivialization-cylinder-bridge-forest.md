@@ -2,7 +2,7 @@
 id: S3534
 slug: global-cnot-fiber-trivialization-and-cylinder-bridge-forest-rank-deficit-theorem
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
@@ -10,8 +10,9 @@ tags: ["cnot-trivialization", "bridge-forest", "cut-ideal", "rank-deficit", "los
 uses: [S2203, S3728, S4272, S4273]
 title: Global CNOT fiber-trivialization and cylinder bridge-forest rank-deficit theorem for k-ancilla lifts
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+superseded_by: S4411
 statement_sha: e2ddbd4aba5dcfc5
-related: [S1322, S4294]
+related: [S1322, S4294, S4411]
 ---
 
 # S3534: Global CNOT fiber-trivialization and cylinder bridge-forest rank-deficit theorem for k-ancilla lifts
@@ -33,3 +34,5 @@ Agreement of $y_{p,0} + M_p x + U^\perp = y_{q,0} + M_q x + U^\perp$ on every br
 - 2026-10-30 attacks/round35-repair/succ-14-report.md: replace $U^\perp$ by $D$; S3731 gives equal fibres on overlaps but no affine section; missing: meaning of tree-compatible, affine gluing, rank attainment for S2202, S2203.
 - 2026-10-31 Cites the saving per interior block, kept in S4272, S4273; its own gaps stand. attacks/round36-referee/Y11-report.md.
 - 2026-10-31 Fibre equality on overlaps is a hypothesis of the Statement, so S3731 is not invoked; S4294 is the conditional source. attacks/round36-referee/Y13-report.md.
+- 2026-10-31 Undefined hypotheses; no section on a strand-shifted two-strand lift; cited S2202, S3528 are refuted and pullbacks can drop rank. Hull-condition gluing and pullback in S4411; see attacks/round38-prove/P10-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q19.md` confirmed the rejection of the sealed text.

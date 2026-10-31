@@ -3,7 +3,7 @@ id: S3827
 aliases: [S3827]
 kind: lemma
 title: Code-dimension bound on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2723, S3826]
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
-referees: []
+referees: [attacks/round37-referee/referee-R28.md]
 superseded_by:
 tags: [dicke, layer-3, affine-flats, successor]
 lean:
@@ -35,3 +35,4 @@ Route 22, Theorem 4.1(3), last sentence of the proof. Checked by `attacks/round3
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2723, clause 3.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R28.md`): Correct. S3825 identity, S2721(3) at $s_1=0$ and S2561(2) at $r=3$ sum to the bound; I rederived the $r=3$ bound by information set and packing. |

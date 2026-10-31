@@ -3,7 +3,7 @@ id: S4123
 aliases: [S4123]
 kind: theorem
 title: Subflat dimension and codimension-drop dichotomy for gap-1 and gap-2 3-cells, corrected sign lock and range
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2685, S0023, S0045, S0351, S0622, S2149, S2422, S2687]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round36-referee/referee-N07.md, attacks/round36-referee/Z5-note.md#s4123]
-referees: []
+referees: [attacks/round37-referee/referee-R32.md]
 superseded_by:
 tags: [codimension-drop, 3-cell-dimension-bound, parity-hyperplane, self-puncture, reed-muller, successor, round36]
 lean:
@@ -60,3 +60,4 @@ The live user S2687 reads none of the failed clauses.
 - 2026-10-30 created in round 36 by agent Z5, successor of S2685.
 - 2026-10-30 Created in round 36 as successor of S2685, with the sign lock under its own threshold and clause 3 narrowed; attacks/round36-referee/Z5-report.md.
 - 2026-10-31 Uses the form of $r_{ll'}$ and the $\frac34$ atom bound on $A_{123}$, now S4262(1); see attacks/round36-referee/Y10-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Correct. Direct covers plus Reed-Muller give each bound. $d_4'$ covers S2681(4c). $\hat q_{12}\equiv\ell_{13}$ and $r_{12}=0$ recomputed. Last sentence: S2400, S2342(2), S2682(2). |

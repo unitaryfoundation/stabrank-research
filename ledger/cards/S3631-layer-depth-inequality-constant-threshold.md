@@ -3,7 +3,7 @@ id: S3631
 aliases: [S3631]
 kind: theorem
 title: Layer depth inequality with threshold k-1+ceil((k/2)(e+3)) - no log n in S0620
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0052, S3261]
 proofs: [attacks/round35-repair/succ-01-note.md#sec-2]
-referees: []
+referees: [attacks/round37-referee/referee-R16.md]
 superseded_by:
 tags: [round35, 2-adic, closure, depth, general-k]
 lean:
@@ -37,3 +37,4 @@ Consequently $e^{\min}\ge\frac2k\big(\frac n{kM^{1/k}}-k-1\big)-3$ when $a=k$, a
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-01.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R16.md`): Minor. The proof cites S3621, which assumes $\Lambda_k\setminus E\ne\emptyset$; if $\Lambda_k\subseteq U$ then $N=h_{\Lambda_k}(k)\le h_U(k)$ directly. All other hypotheses of S3621 verified. |
