@@ -9,7 +9,7 @@ created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-38
-uses: [S0047, S2140, S2420, S2540, S2560, S2561, S2720, S2721, S2724, S2725, S2742, S2743]
+uses: [S0047, S2140, S2560, S2561, S2720, S2721, S2724, S2725, S4130, S4131]
 related: [S0023, S0351, S0622, S2149, S2726, S3041, S3044]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
 tags: [dicke, lower-shell-double-counting, origin-singularity, weight-1-shell, weight-2-shell, free-cone, round31]
@@ -47,3 +47,6 @@ Proved in `attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md`
 
 - 2026-10-22 created and proved in Round 31 Wave 3 by Agent 38.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Correct. Every identity, union bound and boundary count re-derived from S2560, S2721, S2725, S2743. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: pure double counting from S2560, S2721, S2725, S2743 (referee-R13.md); S2420 not invoked; edge dropped.
+- 2026-10-30 Route 38 never cites S2540; its $\Lambda_2$ counts come from S2721 and S2743. See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 Uses the setting and $W_w^{ext}$ of S2742 and clause 1 of S2743, all standing; re-pointed to S4130, S4131; attacks/round36-referee/Z6-report.md.

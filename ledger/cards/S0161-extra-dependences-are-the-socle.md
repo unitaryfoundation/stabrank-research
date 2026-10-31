@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0053, S0103, S0160]
+uses: [S0001, S0041, S0053, S0160, S4180]
 related: [S0107]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: [attacks/round28-amax/05-referee-r25-04.md]
+referees: [attacks/round28-amax/05-referee-r25-04.md, attacks/round36-referee/referee-N62.md]
 superseded_by:
 tags: [exact, 2-adic, F2-dependence, Smith]
 statement_sha: 7c9c81e7e8b2e860
@@ -34,3 +34,5 @@ Referee note (round 28 route 05): the height bound $h(D)\le\min_Yv(\det E[Y,D])$
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct (after fixes: "$D$ extra" for the height bound, recorded above), round 28 route 05.
+- 2026-10-30 Edge S0103 re-pointed to S4180: the height bound runs over row bases, so it uses the Hadamard link in its true form; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N62.md`): Minor. All socle clauses re-derived. The height bound holds wherever $h(D)$ and the minors exist; $\det$ needs reading as maximal minors for rank-deficient $E_D$, and $h(D)$ does not exist if a unit lift vanishes off $U$. |

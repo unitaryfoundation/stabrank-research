@@ -3,7 +3,7 @@ id: S3504
 title: Self-similar subcube difference and Pauli-X projector reduction of F_{B,k}
 kind: theorem
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
 priority: high
 tags: [dicke, walsh-hadamard, clifford, subcube-difference, self-similarity]
 uses: [S3502]
@@ -32,3 +32,4 @@ For each $x \in \Lambda_k$, $2^{-r} \sum_{u \in \mathbb{F}_2^J} (-1)^{|u|} (-1)^
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: $\Pi_J$ identity and splitting verified
 - 2026-10-29 spurious `uses` entries removed: S2320 (referee review: not used by the proof).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Correct. Averaging gives $\mathbf{1}[x_J=\mathbf{1}_J]$; $q_B$ splits with cross term $2\,\mathbf{1}_J^TBy$. All three claims rechecked, including $r=k$, $r>k$, $r=n$. |

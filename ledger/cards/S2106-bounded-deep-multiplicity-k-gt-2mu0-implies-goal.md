@@ -7,12 +7,12 @@ status: refereed
 priority: goal
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0004, S0623, S2104]
+uses: [S0004, S0623, S4196]
 assumes: [S2105]
 concludes: [S0622, S0023]
 related: [S1926, S1927, S1922, S1621, S0620, S0045, S2146, S2150, S2263]
 proofs: [attacks/round30-structure/22-cell-closure.md]
-referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
+referees: [attacks/round30-structure/30-referee22-acell-pipeline.md, attacks/round36-referee/referee-N48.md]
 superseded_by:
 tags: [reduction, Dicke, multiplicity, cells, general-k, round30]
 statement_sha: d8cf195089b71fcb
@@ -38,3 +38,5 @@ using $\sum_{j=1}^{\mu_0}\binom Mj\le(M+1)^{\mu_0}-1$. Thus $(M+1)^{\mu_0}\ge\fr
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): reduction from S2105 to S0622 and S0023 via S2104 and S0623 verified. Status set to refereed.
+- 2026-10-30 At $\mu_0=4$ the sealed inequality still holds for large $n$ by slack (attacks/round36-referee/Y3-note.md, N3); other $\mu_0$ unchanged. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N48.md`): Minor. Route rests on S2104 at $\bar e(4)=4$. With S4196 at $\mu_0=4$ the budget $L_4/2$ overshoots $L_5/2$; the slack in $(\mu_0+1)(M+1)^{\mu_0}$ repairs this for large $n$. |

@@ -3,14 +3,14 @@ id: S1960
 aliases: [S1960]
 kind: proposition
 title: chi(F o g) >= max(chi(F), chi^pm(g)) >= (chi(F) chi^pm(g))^(1/2) - S1486 holds as stated with c = 1/2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0373, S1707]
 related: [S1486, S1425, S1423, S1961, S1964, S1966]
 proofs: [attacks/round30-structure/18-block-composition.md]
-referees: []
+referees: [attacks/round36-referee/referee-N109.md]
 superseded_by:
 tags: [composition, approximate-degree, lower-bound, round30]
 statement_sha: 631a5d0cc47a2806
@@ -31,3 +31,4 @@ Both lower bounds are already in [[S1486]]'s Description and in [[S1707]](b): re
 ## History
 
 - 2026-10-10 created in round 30 by route 18.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N109.md`): Correct. Line restriction gives $F$; fixing the other blocks gives $g$ or $\mathbf 1-g$; both re-derived. AM-GM-type step trivial. |

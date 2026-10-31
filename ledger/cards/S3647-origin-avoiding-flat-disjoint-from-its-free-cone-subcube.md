@@ -3,7 +3,7 @@ id: S3647
 aliases: [S3647]
 kind: lemma
 title: An origin-avoiding flat is disjoint from the coordinate subcube of any subset of its free cone
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3300, S3648, S2721]
 proofs: [attacks/round35-repair/succ-0203-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N104.md]
 superseded_by:
 tags: [free-cone, origin-avoiding, dicke-layer]
 lean:
@@ -34,3 +34,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 5, Lemma 5.1. Sanity ch
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203. Split from S3300(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N104.md`): Correct. Subcube lies in $\mathrm{dir}(W)$, so a common point $x$ gives $0=x+x\in W$. Also fine at $C=\emptyset$ and $\dim W=0$. |

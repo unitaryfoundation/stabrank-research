@@ -2,14 +2,15 @@
 id: S3512
 title: Hereditary subflat full-support restriction theorem and single-flat depth preservation
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 tags: [dicke, stabilizer-rank, full-support, 2-adic, subflat-restriction]
 uses: [S0420, S2323]
-related: [S2107, S2545, S0001, S0004]
+related: [S2107, S2545, S0001, S0004, S4202]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4202
 statement_sha: dfd96889ac3328f8
 ---
 
@@ -26,3 +27,5 @@ Because $|\hat{\tau}_j(z)| = 1$ everywhere on $\mathbb{F}_2^n$, its restriction 
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13): verdict Minor: claim 2 must read "there exists a cleared relation"; conditional "under S2107" clause inside a proved Statement Status unchanged.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Overclaimed. S0420 is applied on $\mathbb F_2^d$, where restricted phases can be dependent; independence is unstated. Repair works on $\mathbb F_2^n$ only. S2107 bounds $a_{\max}$, not the depth of a fixed basis. |
+- 2026-10-30 Round 36: Overclaimed (attacks/round36-referee/referee-N45.md): S0420 does not apply to restricted phases, which can be dependent. Clause 1 stands; S4202 gives the true bounds. See attacks/round36-referee/Y4-report.md.

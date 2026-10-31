@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0925, S1063, S1222, S2128, S2129, S2131, S1221, S2126, S2202]
 proofs: [attacks/round30-structure/23-cell-01-rank.md]
-referees: [attacks/round30-structure/27-referee23-poset-01-depth.md]
+referees: [attacks/round30-structure/27-referee23-poset-01-depth.md, attacks/round36-referee/referee-N64.md]
 superseded_by:
 tags: [truncated-spine, same-mode-chain, stabilizer-rank, rank-deficit, branching-profile]
 statement_sha: 885aef8854850e22
@@ -42,3 +42,4 @@ Theorem 2.5 of `attacks/round30-structure/23-cell-01-rank.md`. By cutting the ch
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.7): basis partition and single-child flatness of Z_p for k_0 < L verified. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N64.md`): Minor. Every clause proved. "Owned" must be the route's child-owner convention, not S0920's; the sealed count forces this. |

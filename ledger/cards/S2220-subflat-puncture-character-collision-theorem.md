@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S2164, S2165]
+uses: [S4192]
 assumes: []
 concludes: []
 related: [S2108, S1908]
@@ -66,3 +66,4 @@ If $y_{F \setminus S} \equiv 0 \pmod{\varpi^e}$, then $\widehat{y}_0 \equiv 0 \p
 ## History
 
 - 2026-04-16: Created in Round 30 Route 28 (`attacks/round30-structure/28-referee25-general-mu-cells.md`).
+- 2026-10-30 Needs the Gram identity, cited as S2164(2), which S2164 does not contain; S4192(2) states it exactly. attacks/round36-referee/Y3-report.md.

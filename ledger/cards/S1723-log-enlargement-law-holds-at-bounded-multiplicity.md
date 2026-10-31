@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0100, S0741, S0820, S0821, S1722]
 related: [S0828, S0832, S0983, S0442, S0666, S0562, S0986, S1726]
 proofs: [attacks/round30-structure/06-log-enlargement.md]
-referees: [attacks/round30-structure/14-referee-06.md]
+referees: [attacks/round30-structure/14-referee-06.md, attacks/round36-referee/referee-N41.md]
 superseded_by:
 tags: [relaxed, enlargement, multiplicity, log-law, round30]
 statement_sha: 5445fdeba8983e4b
@@ -39,3 +39,4 @@ So the logarithmic enlargement law [[S0828]] holds, with exponent $0$ and $C=3\m
   - S0821 added to `uses`.
 
   Checked: $(2n+5)(M+1)\le7nM\le(nM)^3$ for $n,M\ge2$, $C=3\mu$, the scope (sign chains, S0666, rank-attaining decompositions of multiplicity $\le3$), and (b). Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Correct. (a) to (c) follow from S1722, whose atoms, inclusion-exclusion, ladder and count I re-derived; $(2n+5)(M+1)\le7nM\le(nM)^3$ checked; $K\ge\chi(t)$ holds, so S0821(i) applies. |

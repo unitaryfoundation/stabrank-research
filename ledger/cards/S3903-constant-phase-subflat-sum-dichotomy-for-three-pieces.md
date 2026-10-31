@@ -3,7 +3,7 @@ id: S3903
 aliases: [S3903]
 kind: lemma
 title: Three pieces with constant relative phases on a set - fourth piece or scalar value
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3063, S2860]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md, attacks/round35-repair/W2-G-note.md#sec-2]
-referees: []
+referees: [attacks/round36-referee/referee-N32.md]
 superseded_by:
 tags: [3-cell, phantom, phase-locking, successor]
 lean:
@@ -38,3 +38,4 @@ Route 39 Theorem 3.1(2); note `attacks/round35-repair/W2-G-note.md`, section 2. 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3063.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Minor. One-line proof correct. Distinctness of $l_1,l_2,l_3$ is in the route, absent from the sealed text; $l_1=l_2$ would double-count. Read as distinct, as the title says. |

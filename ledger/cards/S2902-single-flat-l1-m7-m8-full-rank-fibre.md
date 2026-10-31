@@ -7,7 +7,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S0425, S0500, S0544, S2160, S2162, S2221, S2462, S2901, S4070, S4071]
+uses: [S0100, S0425, S2160, S2162, S2462, S2901, S4070, S4071, S4243]
 assumes: []
 concludes: []
 related: [S2107]
@@ -33,3 +33,7 @@ Translate $0 \in A$ to a full-rank fibre $F_a$ so that $\rho_0 = \mathrm{rank}(N
 
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S2900(1) to S4070, (4) to S4071; clause (3) is not invoked, Case A has $K=A$.
 - 2026-10-30 round 35 flag, not independently checked: attacks/round35-repair/referee-X3.md and attacks/round35-repair/W3-E-report.md say Case C at $M=8$ needs its own referee.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N14.md`): Gap. Case C: $\varpi^3\beta\in R$ gives only $\varpi^7c\in R^M$; the all-divisible-by-4 branch is asserted, not proved; S2901(1) atoms cover $M=7$ only. Cases A and B hold. |
+- 2026-10-30 N14 Gap: Cases A and B stand; Case C is unproved at $v_\varpi(\Sigma_z)=3$ and leans on S2901; S0500, S0544 are not invoked directly, attacks/round36-referee/Z9-report.md.
+- 2026-10-30 round 36: Case C remains unproved at $M=8$; the status stays as the protocol requires, and the verdict is in attacks/round36-referee/referee-N14.md.
+- 2026-10-31 Case A at $M=8$ uses $\varpi^6L_V\subseteq L_{\rm char}(V)$, now sealed in S4243(2); attacks/round36-referee/Y8-report.md.

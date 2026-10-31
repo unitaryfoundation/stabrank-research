@@ -2,13 +2,14 @@
 id: S3522
 slug: two-circle-valuation-step-dichotomy-3-term-local-phantom-clusters
 kind: theorem
-status: proved
+status: refereed
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["phantom-clusters", "3-cell", "two-circle", "valuation-step", "01-depth"]
 uses: [S3970, S3979]
 title: Two-circle valuation-step dichotomy for 3-term local phantom clusters in deep towers
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md, attacks/round35-repair/W2-J-note.md#sec-9]
+referees: [attacks/round36-referee/referee-N74.md]
 statement_sha: fa1de6fb607f45fd
 related: [S0925]
 ---
@@ -36,3 +37,4 @@ Multiplying by $\varpi^{e_{l_1}}$ and reducing modulo $\varpi R$ forces $e_{l_1}
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: top tie is direct parity; the route cites S2502, S2506 only as a closing remark, and no clause of S2506 is used.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: citations "(S3161)" name the wrong card; note section 9 reproves all three clauses from S3979, and $\delta=1$ on non-colinear triples, so $\delta\in\{1,2\}$ holds.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S3162 dropped; S3979 is already in `uses`, and attacks/round35-repair/W2-J-note.md section 9 proves all three clauses from it.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N74.md`): Correct. W2-J section 9 with S3979 proves all three clauses. A hand re-derivation of the two-circle case gives $\delta=1$ and hyperplane level sets. Route 14's mod $\varpi^2$ step is wrong but not needed. |

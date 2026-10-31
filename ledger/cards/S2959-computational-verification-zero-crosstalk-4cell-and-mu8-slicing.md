@@ -9,7 +9,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2140, S2420, S2683, S2940, S2941, S2943, S2952]
+uses: [S2140, S2940, S2941, S2943, S2952, S4122]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622]
@@ -42,3 +42,5 @@ Verified by `scripts/r31_33_zero_crosstalk_4cell_verify.py` and documented in `a
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Overclaimed. Script never tests $A_{T,a}\cap A_{S,b}=\emptyset$; containment only for $|S|=m-1$ keeping $T[0]$, on one seeded instance. Clauses 2 to 4 are tested; clause 4 values confirmed by hand. No run log in r
 - 2026-10-30 attacks/round35-repair/W2-D-report.md: S2942, S2945 entries dropped; computation, Overclaimed, no successor; script invokes neither, clause 4 evaluates the false slice formula as arithmetic.
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry unclear in the text.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: clause 4's $D_k$ is the S2140 formula of route 33, not the $D_k$ of S2420; edge dropped.
+- 2026-10-30 Round 36: clause 3 tests S2683 (1), which stands; re-pointed to S4122; attacks/round36-referee/Z5-report.md.

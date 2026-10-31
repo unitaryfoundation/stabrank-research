@@ -3,7 +3,7 @@ id: S3752
 aliases: [S3752]
 kind: lemma
 title: Hull RREF information-set joint incidence law and two free-cone-free layer bounds
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3482, S3141, S3142, S3242, S3751]
 proofs: [attacks/round35-repair/succ-10-12-note.md, attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round36-referee/referee-N30.md]
 superseded_by:
 tags: [dicke-state, layer-hull-compression, rref-information-set, incidence-bound, successor]
 lean:
@@ -46,3 +46,4 @@ Use. Re-point target for S3142, S3144, S3145, S3146, S3542 in place of S3141. R1
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-10-12 as successor of S3482 (clause 3) and carrier of the true clauses of S3141.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Correct. Injectivity on $P$ gives the slices, the incidence count gives clause 1, the convex combination gives clause 2 ($k'=1$ by parity), clause 3 splits on $r_1$. |

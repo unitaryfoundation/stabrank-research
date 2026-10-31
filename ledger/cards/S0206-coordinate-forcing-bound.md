@@ -10,7 +10,7 @@ round: attacks/round25-exchange
 uses: [S0001, S0004, S0041, S0200, S0201, S0202]
 related: [S0018]
 proofs: [attacks/round25-exchange/06-projections.md]
-referees: [attacks/round26-towers/06-referee-r25-06.md]
+referees: [attacks/round26-towers/06-referee-r25-06.md, attacks/round36-referee/referee-N39.md]
 superseded_by:
 tags: [exact, Dicke, projection, structure]
 statement_sha: 6b3bf03caae1806d
@@ -32,3 +32,4 @@ The killed-count bound [[S0202]] for the layer with $\sigma Q=-Z_i$ ($\Pi_{+Z_i}
 
 - 2026-10-02 created in round 25 by agent 06.
 - 2026-10-06 coordinator review (round 26 close): referee pointer corrected to the merged file `06-referee-r25-06.md` (the A/B/C parts were concatenated into it). Note: that referee report was produced with sub-agents, against the brief; treat as a lighter referee.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Minor. All clauses proved; route's $B$-projection has the wrong sign (use $x_B=0$); literal $B=\emptyset$ fails vacuously. |

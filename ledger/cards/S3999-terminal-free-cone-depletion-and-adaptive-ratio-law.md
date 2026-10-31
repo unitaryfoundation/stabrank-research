@@ -3,7 +3,7 @@ id: S3999
 aliases: [S3999]
 kind: theorem
 title: Terminal free-cone depletion and adaptive ratio law for the subcube cascade
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3184, S2886]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-3, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-5]
-referees: []
+referees: [attacks/round36-referee/referee-N99.md]
 superseded_by:
 tags: [dicke, subcube-cascade, adaptive-stepping, free-cone-depletion, round35]
 statement_sha: 5264d0ac89c3f838
@@ -44,3 +44,4 @@ Proof sketch. Stopping at $R$ with $n_R > T_*$ means no $t$-subset of $F_{\mathr
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of S3184(2),(3), for arbitrary subfamilies.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N99.md`): Correct. The stopping test reads $s_0^{\mathcal{Q}_R}(W_{T'}) = |S_R \cap C_0(A_{T'})|$; the double count at $U = \emptyset$ runs over $K^{(0)}$ only; $n_i > \alpha n_{i-1}$ and $\binom{\lfloor \alpha m \rfloor}{k} \le \alpha^k\b

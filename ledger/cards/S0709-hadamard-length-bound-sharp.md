@@ -7,7 +7,7 @@ status: refereed
 priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0103, S0124, S0125, S0940]
+uses: [S0124, S0125, S0940, S4180]
 assumes: []
 concludes: []
 related: [S0392, S0717, S0546]
@@ -36,3 +36,4 @@ By [[S0124]] the elementary divisors of a product with a rigid factor are the su
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 5): rigidity of $V_2$, $V_4$ and their powers makes S0124 applicable; $\sum_S2|S|=m2^m$ and $8m4^{m-1}=2m4^m$ checked. Effective status capped by the `proved` computation S0546. Status set to refereed.
 - 2026-10-12 archived by the coordinator (ledger review): correct, but it serves the universal exchange law or the qubit-count bounds on $a_{\max}$, both closed by [[S0664]] and [[S0667]]; no open card depends on it.
+- 2026-10-30 Edge S0103 re-pointed to S4180: the bound $\ell(V)\le M\log_2M$ stands; the sealed Statement still names S0103; see attacks/round36-referee/Y2-report.md.

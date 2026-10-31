@@ -8,12 +8,12 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S1640, S2140, S2560, S2568]
+uses: [S1640, S2560]
 assumes: []
 concludes: []
 related: [S2761, S2762, S2763, S2766]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N09.md]
 tags: [dicke, affine-flats, even-swap-coset, column-classes, refinement-law, codimension]
 statement_sha: 1de313a7e61a55dd
 ---
@@ -51,3 +51,6 @@ Proved in `attacks/round31-argon/24-swap-pair-subcube-protrusion.md` (Section 1,
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 24.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N09.md`): Minor. All four clauses proved. Slips: clause 2's disjointness alternative lies outside the standing hypothesis $E\cap A'\ne\emptyset$; clause 4's containment needs $x_0\in A_T$, which the header does not state. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S2568 is listed but never invoked (attacks/round36-referee/referee-N09.md).
+- 2026-10-30 N09 uses correction: S0001, S2140, S2568 are never invoked; attacks/round36-referee/Z6-report.md.

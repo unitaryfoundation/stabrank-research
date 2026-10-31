@@ -3,7 +3,7 @@ id: S3421
 title: Sharpened Clifford rank-norm inequality with universal exponent 4 sqrt 2
 kind: theorem
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N102.md]
 priority: high
 uses: [S2300, S2302, S2303, S3420]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
@@ -44,3 +44,4 @@ Part (2) follows by applying Part (1) to $D_g = \mathrm{diag}(g(x))_{x\in\mathbb
 ## History
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10); every step checked. Remark: Lemma 5.1 checked; "$s\ge8\Rightarrow s>2L$" slips at $s=8$ but the bound covers it
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N102.md`): Minor. Proof says $s>2L$ for $s\ge8$, but $s=8$ has $s=2L$, $r=1$; move $s=8$ to the first case. Deficit induction re-derived; $n=3$, $n\ge44$ recomputed by hand. |

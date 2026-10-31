@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0183, S0421, S0425, S2240, S2342, S2343, S2620, S2880, S3020, S3021, S3024, S3881, S3882, S3797, S3880, S4040, S3870]
+uses: [S0001, S0047, S0421, S0425, S2240, S2342, S2343, S2620, S2880, S3020, S3024, S3881, S3882, S3797, S3880, S4040, S3870, S4119, S4220]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346, S2803, S2805]
@@ -47,3 +47,6 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 4.2 
 - 2026-10-30 attacks/round35-repair/W2-F-report.md: demoted; hub-regular admits S3023(2b), missing step is slicing at the (2b) threshold; S3885 holds the proved regimes but is not a full successor.
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: notation and the bad-locus inclusion and degree only; stays stated for the (2b) and $k=2$ regimes (X2).
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: both only name $\mathcal P_{\mathrm{lead}}$; read as leader pairs of S3870 with $\mathcal T_3\ne\emptyset$; clause 3 uses neither inequality (X2). Stays stated.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: regime (i) uses the phantom-hub clauses of S3021, which stand in S4119.
+- 2026-10-30 Route 37 Theorem 4.1 never cites it; closure comes through S3881, S3882, S4119; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 Edge S0183 re-pointed to S4220: rank 3 hubs use depth at most 2 on rays of codimension at most 2; status unchanged; see attacks/round36-referee/Y6-report.md.

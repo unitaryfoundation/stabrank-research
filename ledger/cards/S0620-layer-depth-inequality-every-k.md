@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0052, S0100, S0103]
+uses: [S0004, S0041, S0100, S4170, S4180]
 assumes: []
 concludes: []
 related: [S0054, S0111, S0357, S0587, S0621]
@@ -38,3 +38,5 @@ The engine of the whole exchange route, stated once at every layer and for every
 
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §1, §3: 04 Lemma 4.1 and Thm 4.2 re-derived at every $k\ge2$ with the sharper threshold $a_N-1+\frac k2(e_H+3)$ of the 04 text, which the wording of [[S0052]] implies; the $e^{\min}$-attaining basis has all coefficients of valuation $\ge-e$; elementary bounds checked). Status set to refereed.
+- 2026-10-30 $k\ge2$: the card's threshold is S4170(4) as stated; attacks/round36-referee/Y1-report.md.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.

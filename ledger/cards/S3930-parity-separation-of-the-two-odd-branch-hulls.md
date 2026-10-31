@@ -3,7 +3,7 @@ id: S3930
 aliases: [S3930]
 kind: lemma
 title: Hulls of the two odd branches of a gap-one 3-cell are disjoint, separated by the parity of the third phase
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3087, S2802, S3321, S3666]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N20.md]
 superseded_by:
 tags: [2-adic, 3-cell, parity-separation, hull, successor]
 lean:
@@ -40,3 +40,4 @@ Proof. Set $e_3=e_{l_3}$. Then $\varpi^{e_3}(c_{l_1}+ic_{l_2})\equiv1$ and $\var
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3087 clause 2.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. The congruence mod $\varpi^2$ holds at $e_3=e_{\mathrm{cut}}+2$, and the parity of $\tau_{l_3}\overline{\tau_{l_1}}$ separates branches and hulls. S3923 is cited but not listed. |

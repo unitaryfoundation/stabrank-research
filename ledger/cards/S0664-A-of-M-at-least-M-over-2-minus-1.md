@@ -7,12 +7,12 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0392, S0421, S0422, S0663]
+uses: [S0392, S0421, S0422, S0663, S0662]
 assumes: []
 concludes: []
 related: [S0426, S0132, S0106, S0103, S0668]
 proofs: [attacks/round29-depth/03-catch-up.md]
-referees: [attacks/round29-depth/12-referee-03.md]
+referees: [attacks/round29-depth/12-referee-03.md, attacks/round36-referee/referee-N54.md]
 superseded_by:
 tags: [a-max, lattice, counterexample, round29]
 statement_sha: 3850dad465c57ac9
@@ -34,3 +34,5 @@ Two-strand chains ([[S0663]], $L\ge1$) give $A(4L+2)\ge2L+2$ for $M\ge6$; for $2
 
 - 2026-10-10 created in round 29 by route 03.
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build): S0421 added to uses for $M\le5$.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N54.md`): Correct. $L=\lfloor(M-2)/4\rfloor$ with S0663, S0422 for $M\ge6$; $A(2)\ge2$ for $M\le5$; $g(M)\ge(M-1)/2$; $8>7.61$. Explicit S0662 instance verified for every $L$. |
+- 2026-10-31 Per attacks/round36-referee/referee-N54.md, the explicit instance gives a non-degenerate chain at each $L$; S0663 is only universally quantified.

@@ -3,7 +3,7 @@ id: S3815
 aliases: [S3815]
 kind: theorem
 title: classification of 3-way cells at depth at least 1 for 0/1 targets, with the degenerate coefficients of Regime II
-status: proved
+status: refuted
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -13,7 +13,7 @@ concludes: []
 related: [S2503, S2505, S2507, S2509, S2510]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md, attacks/round35-repair/W2-B-note.md#n3]
 referees: []
-superseded_by:
+superseded_by: S4191
 tags: [three-way-cell, classification, phase-atom, round35]
 lean:
 statement_sha: 707003d283cf52bd
@@ -42,6 +42,10 @@ The rest of the proof is route 11, Theorem 2.3, with [[S3808]], [[S3809]] in pla
 - `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`, Section 2.2, Theorem 2.3 and proof.
 - `attacks/round35-repair/W2-B-note.md`, N3.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N29.md`, under this card.
+
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as the successor of S2503.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N29.md`): Wrong. Regime II fails: $n=2$, $s_1=(-1)^{x_1}$, $s_2=(-1)^{x_1+x_2}$, $s_3=\mathbf 1_{x_2=0}i^{x_1}$, $c=(\frac i2,\frac i2,1-i)$, $t=\mathbf 1_{x_2=0}$ has $e_k=-1$, $-v(\tilde c)=0$. Cause: S2122(2c) is false. |
+- 2026-10-30 Referee N29: Regime II fails at depths $(2,2,-1)$, through S2122(2c). S4191 carries the true valuations. attacks/round36-referee/Y3-report.md.

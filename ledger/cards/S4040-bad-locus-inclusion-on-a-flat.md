@@ -3,7 +3,7 @@ id: S4040
 aliases: [S4040]
 kind: lemma
 title: Bad locus of the full-support deep sum lies in the low and proper pieces on a flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2883, S3880, S2882]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-3, attacks/round35-repair/referee-X2.md]
-referees: []
+referees: [attacks/round36-referee/referee-N33.md]
 superseded_by:
 tags: [round35, dicke, subflat-closure, bad-locus]
 lean:
@@ -38,3 +38,4 @@ Proof. Let $x\in F$ lie outside the right side. An active piece at $x$ has $\dim
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-B, successor of the inclusion in S2883(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. Off the right side every active piece is high and every active deep piece is full-support, so $g_{\mathrm{full},F}^{\mathrm{deep}}(x)=\mathbf 1_{\Lambda_k}(x)-\text{shallow sum}$. |

@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0041, S0100, S2142, S2303, S2341, S2420, S2421, S2545, S2780, S2781, S3805, S3806]
+uses: [S0041, S0100, S2303, S2780, S2781, S3805, S3806, S4090, S4103, S4262]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0338, S0351, S0622, S1125, S2149, S2422, S2486, S2783, S2784]
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N10.md]
 superseded_by:
 tags: [sinha-lovitz, reed-muller, punctured-flat, kraft-slicing, dicke, outside-layer, round31]
 statement_sha: 977444ce80879696
@@ -45,3 +45,8 @@ Unifies the Local Single-Flat Sinha–Lovitz Uncertainty Bound (`S2545`), Relati
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: route 25 Thm 3.2(3), anchored at $x_0$, bound $\ge c_l-r_{\mathrm{low}}$ on meeting punctures.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Minor. Two omitted steps repaired: the threshold set is upward closed ($D_k(d+1)\le2D_k(d)$), and the exponent descends to subflats. Table values checked by hand. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1) on $W$ and $F$, which stands, so re-pointed to S4090; S2421 not invoked (attacks/round36-referee/referee-N10.md).
+- 2026-10-30 Uses the support bound on a flat, now S4103(3)(a). See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: not invoked directly (attacks/round36-referee/referee-N10.md); S2781 carries the degree.
+- 2026-10-31 The route's table names the atom bound for $b^*(2)=2$, now S4262(1); see attacks/round36-referee/Y10-report.md.

@@ -3,7 +3,7 @@ id: S2122
 aliases: [S2122]
 kind: theorem
 title: "Complete classification of 2-way overlap cells for 0/1 targets"
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
@@ -13,7 +13,7 @@ concludes: []
 related: [S2120, S2121, S2123, S2124, S2126, S0663, S1040, S1901]
 proofs: [attacks/round30-structure/23-cell-01-rank.md]
 referees: [attacks/round30-structure/27-referee23-poset-01-depth.md]
-superseded_by:
+superseded_by: S4190
 tags: [zero-one-target, two-way-cell, local-rank, valuation-pinning, cell-classification]
 statement_sha: 35c16fdee24bd7dc
 ---
@@ -41,6 +41,12 @@ Theorem 1.3 of `attacks/round30-structure/23-cell-01-rank.md`. Complete classifi
 
 **Referee Note (`27-referee23-poset-01-depth.md`):** In item (2a), on $C_T^{(1)} = O_T$ one has $(\tau_1(x), \tau_2(x)) = (1, 1)$ ($\omega(x) = 1$), while on $C_T^{(0)} = Z_T$ one has $\tau_2(x) = -\tau_1(x)$ ($\omega(x) = -1$ constant on $Z_T$, whereas $\tau_1(x) \in \mu_4$ itself may vary across $Z_T$).
 
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N38.md`, under this card.
+
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.3): rank-1 and rank-2 cases verified. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N38.md`): Wrong. Explicit 1-qubit decompositions refute (2b), (2c) and $v(b_1)=v(b_2)$; a 2-qubit one refutes the phase clause of (2a). Route's (2c) has an algebra slip; sealed (2b) differs from the route. |
+- 2026-10-30 Referee N38: (2c), the (2b) phases, the last sentence of (2a) and the valuation tie at depth 0 fail; $s_1=(1,-1)$, $s_2=(1,i)$, $b=(i,1-i)$. Successor S4190. attacks/round36-referee/Y3-report.md.

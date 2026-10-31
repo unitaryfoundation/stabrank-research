@@ -4,12 +4,12 @@ aliases: [S2821]
 kind: theorem
 title: "Two-part swap-code decomposition of Dicke layer hulls, distance-4 even quotient code, and free-cone-free hull layer bounds"
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N11.md]
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0047, S0740, S1640, S2540, S2541, S2560, S2561, S2562, S2820]
+uses: [S0047, S1640, S2560, S2561, S2562, S2820, S4101, S2542]
 related: [S0338, S0351, S2149, S2823, S2826]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, layer-hull, swap-classes, distance-4-code, column-multiplicity, third-layer]
@@ -47,3 +47,6 @@ Proved in `attacks/round31-argon/27-layer-hull-compression-k2-k3.md` (§2, Theor
 ## History
 
 - 2026-10-22 created in Round 31 Wave 2 by Agent 27.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N11.md`): Minor. Bounds and identity hold. Repaired: $1/(k-r_1)$ range; S0740 does not state the cited bound; S2561 gives no equality; $L_{\mathrm{code}}$, $b$, $P^{(3)}$ undefined. |
+- 2026-10-30 S2540 never invoked (N11); the hull and the support bound are S4101(1). See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: S0740 does not state the cited bound, S1640(b) or the pivot count does; S2542(2) gives the $k=3$ identity (attacks/round36-referee/referee-N11.md).

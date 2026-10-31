@@ -3,7 +3,7 @@ id: S3701
 aliases: [S3701]
 kind: theorem
 title: Three-step phantom-subflat immunity for a top pair at gap at least 3 over the third piece
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3384, S3700, S3702]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-2]
-referees: []
+referees: [attacks/round36-referee/referee-N103.md]
 superseded_by:
 tags: [round35, dicke, phantom-immunity, unit-modulus-indicator, 3-step-extension]
 lean:
@@ -39,3 +39,4 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 2. Counterexamples at 
 - 2026-10-30 created in round 35 by agent succ-07.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: replace S3160, S3164 by S3970.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: setting now S3970, which holds the same $H$, $g_T^H$ and indicators as S3164.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N103.md`): Correct. $\omega\ne-1$: top pair has valuation at most $2-e_1<-e_3$ and at most $-2$. $\omega=-1$: valuations differ by hypothesis, so the minimum is at most $-e_3\le-1$. |

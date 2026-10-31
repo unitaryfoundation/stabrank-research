@@ -14,7 +14,7 @@ related: [S1908, S2105, S2107, S2108]
 proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [cell-closure, affine-phase-cell, layer-slicing, multiplicity-8]
-superseded_by: S2580
+superseded_by: S4104
 statement_sha: a2d019035c09cea5
 ---
 
@@ -39,7 +39,10 @@ statement_sha: a2d019035c09cea5
 
 Refuted in round 35: the counterexample is in `attacks/round35-repair/referee-X3.md`, under this card.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/Z3-report.md`, under this card.
+
 ## History
 
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-X3.md`): Wrong. (2) parenthesis: $|H|>M2^{d_*}$ gives $\chi\le M<|H|2^{-d_*}$, the opposite of the claimed bound ($n=4$, $k=2$). (1) at $\mu_0=8$ and the display at $\mu_0=7,8$ are unproved. |
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: true display is S2580(3) with exponent $s_{\mathbb R}(\mu_0)$; closure bounds are S2103, S2163, S2221(3); parenthesis of (2) false (attacks/round35-repair/referee-X3.md).
+- 2026-10-30 Refuted card; its true display moves from S2580(3) to S4104(3). See attacks/round36-referee/Z3-report.md.

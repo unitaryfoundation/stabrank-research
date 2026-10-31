@@ -3,7 +3,7 @@ id: S3971
 aliases: [S3971]
 kind: lemma
 title: Disjoint phantom subcluster deletion on a subflat of an intersection flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3160, S2622]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-12]
-referees: []
+referees: [attacks/round36-referee/referee-N17.md]
 superseded_by:
 tags: [round35, dicke, phantom-cluster, deletion]
 lean:
@@ -40,3 +40,4 @@ Route 44 Theorem 1.2(1) and its proof. Checked by referee R17.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of S3160(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N17.md`): Correct. $F\subseteq A_T\subseteq A_P$; a singleton cannot vanish since $c_l\ne0$, $|\tau_l|=1$; subtract the sums. $T_{\mathrm{red}}=\emptyset$ is covered by $g_\emptyset^H:=0$. |

@@ -3,14 +3,14 @@ id: S3774
 aliases: [S3774]
 kind: lemma
 title: an active cell either has no zero on A_T or carries an even parity relation on its hull
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760]
 related: [S2400, S2981, S3767, S3769]
 proofs: [attacks/round35-repair/recard-35-report.md#6-3]
-referees: []
+referees: [attacks/round36-referee/referee-N18.md]
 superseded_by:
 tags: [project-b, parity-sub-hull, deep-cells]
 statement_sha: 0248e096a524cce6
@@ -42,3 +42,4 @@ If $s<0$: on $\Omega_T^\circ$, $\sum_lw_l\tau_l=\varpi^{-s}\in\varpi R$. Modulo 
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. Functional $\pi$ valid (zero $b_l$ harmless); congruence (K) recomputed; case split and the $\mathbb Q(i)$ clause with $\pi=\mathrm{id}$ all hold. |

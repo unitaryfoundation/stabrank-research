@@ -3,7 +3,7 @@ id: S3921
 aliases: [S3921]
 kind: theorem
 title: Component root shift is admissible and every admissible defect locus lies in Ov2(H_top) and Ov3(H_deep)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3080, S2643, S2666, S2669]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-1, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-11]
-referees: []
+referees: [attacks/round36-referee/referee-N20.md]
 superseded_by:
 tags: [shifted-cutoff, component-collapse, defect-locus, successor]
 lean:
@@ -43,3 +43,4 @@ The route's exclusion list follows: this inclusion, S2400(1), S2401(1) for equi-
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3080 (web and defect locus).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. Components have constant depth (S2342(2)); (a)-(c) follow from S2342(3); clause 2 follows from S2400(1) parity and 2-cell cancellation. Every step redone. |

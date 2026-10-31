@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0001, S0004, S0100, S0164, S0371]
 related: [S0316, S0400, S1160, S1661, S1647]
 proofs: [attacks/round30-structure/03-symmetry-classes.md]
-referees: [attacks/round30-structure/12-referee-03.md]
+referees: [attacks/round30-structure/12-referee-03.md, attacks/round36-referee/referee-N86.md]
 superseded_by:
 tags: [Dicke, symmetry, exchange, structure]
 statement_sha: 3f59e1dfb4d9c071
@@ -32,3 +32,4 @@ Route file Section 1 (Lemma 1.1, Lemma 1.2, Corollary 1.3); checked against the 
 
 - 2026-10-10 created in round 30 by route 03.
 - 2026-10-10 refereed Correct by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 1): (a), (b) re-derived; in (c) the citation of Dixon-Mortimer for "index $<n$ implies $\supseteq A_n$" replaced by the elementary coset-action proof (Description); a fixed summand needs no character argument. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N86.md`): Correct. $P_\pi$ is an $R$-isometry permuting $\Sigma$; orbit-stabilizer on summands gives (b); the core of an index $<n$ subgroup contains $A_n$ for $n\ge5$, and $A_n$ is transitive on weight classes, giving (c). All four named 

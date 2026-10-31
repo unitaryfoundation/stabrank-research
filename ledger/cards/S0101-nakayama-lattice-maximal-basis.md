@@ -10,7 +10,7 @@ round: attacks/round25-exchange
 uses: [S0100]
 related: [S0055, S0057]
 proofs: [attacks/round25-exchange/01-basis-exchange.md]
-referees: [attacks/round25-exchange/08-referee-01.md]
+referees: [attacks/round25-exchange/08-referee-01.md, attacks/round36-referee/referee-N35.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, lattice]
 statement_sha: ccb3aa6a95530514
@@ -34,3 +34,4 @@ Nakayama's lemma over the DVR $R$: pick states whose images in $L_S/\varpi L_S$ 
 
 - 2026-10-02 created and proved in round 25 by agent 01.
 - 2026-10-02 refereed by agent 08 (`attacks/round25-exchange/08-referee-01.md` §1): Correct. Checked that $L_S(V)$ is finitely generated (finitely many stabilizer rays; representatives lie in $V$), free of rank $\dim V$, that $L_S/\varpi L_S$ is spanned by the images of $\Sigma(V)$ (they generate $L_S$), so a basis of $L_S/\varpi L_S$ can be chosen among stabilizer states and Nakayama applies; hereditary claim re-derived. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N35.md`): Correct. Nakayama over the DVR, Lemma 1.1 depth formula, and Cor 1.3 heredity and embedding all check; $L_{V_W}\cap L_B=L_W$ by independence. |

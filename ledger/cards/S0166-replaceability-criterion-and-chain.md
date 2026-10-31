@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0055, S0160, S0164, S0165]
+uses: [S0001, S0041, S0055, S0160, S0164, S4212]
 related: [S0208, S0205]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: [attacks/round28-amax/05-referee-r25-04.md]
@@ -32,3 +32,4 @@ The precise form in which an extra $\mathbb F_2$-dependence certifies replaceabi
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct, round 28 route 05 (chain carries recomputed from Prop 10.7's cover table).
+- 2026-10-31 Edge S0165 re-pointed to S4212: only part (2) is used, unchanged; see attacks/round36-referee/Y5-report.md.

@@ -3,17 +3,17 @@ id: S2126
 aliases: [S2126]
 kind: theorem
 title: "Universal Bridge-Forest Gluing and Forced Cell-Constancy Dichotomy"
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S0921, S1060, S2122, S2124]
+uses: [S0001, S0100, S0921, S1060, S2124, S4190]
 assumes: []
 concludes: []
-related: [S0920, S0925, S1221, S2127, S2129, S0663, S2200, S2201, S2202, S2203]
+related: [S0920, S0925, S1221, S2127, S2129, S0663, S2200, S2201, S2202, S2203, S4253]
 proofs: [attacks/round30-structure/23-cell-01-rank.md]
 referees: [attacks/round30-structure/27-referee23-poset-01-depth.md]
-superseded_by:
+superseded_by: S4253
 tags: [bridge-forest, forced-cell-constancy, edge-gluing, rank-deficit, zero-one-target]
 statement_sha: 1700572cfcc68442
 ---
@@ -41,6 +41,13 @@ Theorem 2.3 of `attacks/round30-structure/23-cell-01-rank.md`. Generalizes `S092
 
 **Referee Note (`27-referee23-poset-01-depth.md`):** Unified in `S2200`–`S2203` for arbitrary coordinate-free bridge forests with pairwise disjoint block flats $\{B_p\}_{p \in V(\mathcal{F})}$ and disjoint child footprints $F_b \subseteq B_p$.
 
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N64.md`, under this card.
+
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.6): forced cell-constancy dichotomy and universal 0/1 edge-gluing identity verified and generalized to coordinate-free bridge forests in S2200-S2203. Status set to refereed.
+- 2026-10-30 Invokes only (1a), (1b) and depth at most 2 on rank-2 cells, all kept in S4190. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N64.md`): Wrong. Sealed (F1)-(F3) is not route Definition 2.3a. A legal 4-piece forest has $\rho_{N_r}=2$ and $-v(y_r)=4$; the edge identity is off by $x_{F_b}\alpha_p\mathbf 1_{N_p}$. |
+- 2026-10-31 Referee N64: the sealed setting (F1)-(F3) is not route Definition 2.3a; a 4-piece forest breaks Case A and clause 2. Successor S4253 is route Theorem 2.3 on S2200. attacks/round36-referee/Y9-report.md.

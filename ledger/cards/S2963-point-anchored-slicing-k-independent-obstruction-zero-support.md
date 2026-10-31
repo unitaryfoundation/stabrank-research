@@ -8,10 +8,10 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S2303, S2341, S2545, S2620, S2760, S2761, S2780, S2781, S2782, S2784, S2960, S3805, S3806, S3854]
+uses: [S0001, S0041, S2303, S2620, S2760, S2761, S2780, S2781, S2782, S2960, S3805, S3806, S3854]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2962, S2964, S2965]
+related: [S0023, S0045, S0351, S0622, S2149, S2962, S2964, S2965, S4141]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
 referees: [attacks/round35-repair/referee-R10.md]
 tags: [dicke, point-anchored-slicing, singleton-pinning, zero-support-kernel, kraft-inequality, column-splitting]
@@ -51,3 +51,6 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Minor. All three clauses check. $b^*(T,W)\le b^*(T,E_0)$ is unargued; repaired by restricting degree. Needs only S2961(1); same re-pointing. |
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: same use as S2782, inside $E_0$.
 - 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 re-pointed to S3854; needs clause 1 only.
+- 2026-10-30 Route 34 cites S2545 only inside the S2961 proof; the support bound here comes through S3854. See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: route 34 section 4 reruns the hyperplane argument inside $E_0$ and never cites S2784; S2784 appears only in the Description.
+- 2026-10-31 Route 34 never cites S2341; the support bound comes through S3854, S2781, S2782; see attacks/round36-referee/Y10-report.md.

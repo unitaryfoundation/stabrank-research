@@ -3,7 +3,7 @@ id: S3933
 aliases: [S3933]
 kind: theorem
 title: Pruned slicing at k = 3 with cutoffs a_sharp+7 and a_sharp+10, and the conditional rank bound
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3092, S0351, S2670]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N83.md]
 superseded_by:
 tags: [shifted-cutoff, layer-slicing, k3, successor]
 lean:
@@ -40,3 +40,4 @@ What changed. S3931 has no degree hypothesis, so $k=3$ is an honest instance. Th
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3092.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N83.md`): Correct. $\lceil\frac32(e_{\mathrm{cut}}+5)\rceil=8,11$ gives $a_\#+7,a_\#+10$; display is S3931 at $T_*=T^\flat$; $T^\flat\ge k$ and no degree hypothesis at $k=3$. |

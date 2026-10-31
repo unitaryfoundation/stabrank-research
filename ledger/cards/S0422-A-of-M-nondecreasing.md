@@ -10,7 +10,7 @@ round: attacks/round26-towers
 uses: [S0100, S0392]
 related: [S0421, S0381, S0106]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
-referees: [attacks/round29-depth/25-referee-wave.md]
+referees: [attacks/round29-depth/25-referee-wave.md, attacks/round36-referee/referee-N57.md]
 superseded_by:
 tags: [exact, 2-adic, lattice]
 statement_sha: f20a87831aa0acfa
@@ -33,3 +33,4 @@ A stabilizer state restricted to a coordinate hyperplane is a stabilizer state o
 - 2026-10-05 created in round 26 by agent 04 (route 04).
 - 2026-10-06 round 27: `uses:` re-pointed from the question S0106 to the definition card S0392 (only the notation A(M) is used); S0106 kept in related.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 3): slice argument for $L_S(V')$ and coordinatewise integrality for $L_{V'}$ re-derived; checked exactly on $V_2$ ($[0,2]\to[0,0,2]$) and $V_1\otimes V_2$ ($[0,1,2,3]\to[0,0,1,2,3]$) by `scripts/r29_25_amax.py`. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Correct. A flat of $V'$ meets $x_{n+1}=1$ in at most the point $0^n$, so slices give both lattice splittings and the quotient is unchanged. $A$ is a sup over all $n$. |

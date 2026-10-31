@@ -10,7 +10,7 @@ round: attacks/round28-amax
 uses: [S0001, S0373, S0374, S0378, S0583]
 related: [S0134, S0170, S0376, S0581]
 proofs: [attacks/round28-amax/03-target-relative.md]
-referees: [attacks/round28-amax/06-referee-r28.md]
+referees: [attacks/round28-amax/06-referee-r28.md, attacks/round36-referee/referee-N57.md]
 superseded_by:
 tags: [exact, tensor, slice-and-lift, sieve]
 statement_sha: e3833d9cb49ad4ef
@@ -32,3 +32,4 @@ Slicing on the first qubit of $u$ gives $u'\otimes u=|0\rangle(u'\otimes u')+|1\
 
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): slice-lemma argument re-derived; the $65^3$ lift test re-run with an independent script (`scripts/r28_06_spans.py`, 0 lifts for both decompositions, positive controls pass).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Correct. S0373(4) with $r=3$ on S0583's two decompositions. No lift, rechecked by hand: a bent ratio gives at least 5 nonzero points against 3. A separate 5-qubit log agrees. |

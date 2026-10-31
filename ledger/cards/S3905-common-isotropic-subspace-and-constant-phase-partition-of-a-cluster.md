@@ -3,7 +3,7 @@ id: S3905
 aliases: [S3905]
 kind: lemma
 title: Common isotropic subspace of a cluster and partition into constant relative phase subflats
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3064, S2524]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md, attacks/round35-repair/W2-G-note.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N32.md]
 superseded_by:
 tags: [symplectic, isotropic, stabilizer-code, successor]
 lean:
@@ -36,3 +36,4 @@ Route 39 Theorem 4.1(2); note `attacks/round35-repair/W2-G-note.md`, section 3. 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3064, clause on isotropic subspaces.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Correct. Edge-by-edge isotropic reduction, coset count and tree-path product all check against S2860 and route 39 Theorem 4.1(2). |

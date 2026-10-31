@@ -3,7 +3,7 @@ id: S3927
 aliases: [S3927]
 kind: proposition
 title: Atom and shell classification of pure deep 3-cells at every gap, boundary shells included
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3088, S2401, S2403, S2681, S2682, S3750, S3926]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-3, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-91]
-referees: []
+referees: [attacks/round36-referee/referee-N20.md]
 superseded_by:
 tags: [2-adic, 3-cell, four-atom, leader-pair, successor]
 lean:
@@ -42,3 +42,4 @@ Proof. S2240(1) gives $t:=\sum_jc_{l_j}\tau_{l_j}(x)\in\varpi^{-e_{\mathrm{sh}}}
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3088.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. Reduction mod $\varpi^3$ at scale $\varpi^{e_1}$ fixes $\zeta$; the valuation needs $e_3>e_{\mathrm{sh}}$, supplied by $T\subseteq H_{\mathrm{deep}}$. |

@@ -4,14 +4,14 @@ aliases: [S2740]
 kind: lemma
 title: "Exact Z4-quadratic phase reconstruction on downward coordinate subcubes from lower Hamming shells and origin-free constant-phase propagation at k = 5"
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N08.md]
 priority: high
 created: 2026-10-22
 updated: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-23
-uses: [S0047, S2560, S2562, S2568]
+uses: []
 related: [S2741, S2742, S2744, S2745, S2746]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, z4-quadratic-phase, lower-hamming-shells, free-cone-subcube, finite-difference, round31]
@@ -43,3 +43,6 @@ Proved in `attacks/round31-argon/23-lower-weight-shells-pinning.md` Section 1 (L
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 23.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N08.md`): Correct. All three clauses verified by direct coefficient expansion, including all three $m=5$ identities and the parity of $\binom{m+1}{2}$. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: the proof invokes no card; S2568 only set up $\mathcal Q_0$ in prose (attacks/round36-referee/referee-N08.md).
+- 2026-10-30 N08 uses correction: the proof invokes no card; the card lives on $F_2^m$; attacks/round36-referee/Z6-report.md.

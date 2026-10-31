@@ -6,7 +6,7 @@ kind: theorem
 status: refereed
 priority: high
 tags: [dicke, fixed-k, 3-overlap, zero-crosstalk, ambient-subflat, smith-normal-form, round31]
-uses: [S0001, S0047, S0052, S0100, S0420, S2240, S2260, S2343, S2401, S4060]
+uses: [S0001, S0047, S0100, S0420, S2240, S2260, S2343, S4060, S4080, S4170]
 related: [S0023, S0045, S0351, S0622, S2803, S2804, S2805, S2801]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]
 created: 2026-10-22
@@ -37,3 +37,5 @@ Because $A_{T,(b,a)} \subseteq A_T$, any $x \in A_{T,(b,a)} \setminus (U_{\le T_
 - 2026-10-30 attacks/round35-repair/W2-G-report.md: S2802 entry dropped, R11 says it is no real dependency; S3908, S3912 rest on S3000(2) and would taint.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; $b_{12}$ is S2401 on $C_T^{\mathrm{deep}}\setminus U_{\le T_*}$, the route's $\Omega_T^\circ$ (R11, S3870); on S2801's in-layer set the lock is false (X1, E6).
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: route 36 never names S2346; clause 3 closes the ambient web off the covers in $\mathbb F_2^n$ (R11), which is S4060 at $e=e_{\mathrm{sh}}+2$.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: hierarchy and $b_{12}$ are S4080(1), (5).
+- 2026-10-30 $k\ge2$: route 36 Theorem 2.1 ends with closure off covers, S4170(3); attacks/round36-referee/Y1-report.md.

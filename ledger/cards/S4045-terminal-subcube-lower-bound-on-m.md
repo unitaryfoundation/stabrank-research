@@ -3,16 +3,16 @@ id: S4045
 aliases: [S4045]
 kind: theorem
 title: Coordinate subcube with congruent full sector of depth at most 2 forces M >= delta C(n_Q, k) / D_k(T*)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S0004, S2420, S3797, S4041]
+uses: [S0001, S0004, S3797, S4041, S4090]
 assumes: []
 concludes: []
 related: [S2886, S2890, S3225, S3744, S4046]
 proofs: [attacks/round35-repair/W3-B-note.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N94.md]
 superseded_by:
 tags: [round35, dicke, coordinate-subcube, fixed-k, superquadratic-reduction]
 lean:
@@ -41,3 +41,5 @@ Proof: $|\mathcal Q\cap\Lambda_k|=\binom{n_{\mathcal Q}}k$. Insert the hypothesi
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-B, from the repair in `attacks/round35-repair/referee-X2.md`, successor of S2886(3a), for S2890(3) and S3225 Route D.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_k$; the description's citation means S4090, same definition.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N94.md`): Correct. $|\mathcal Q\cap\Lambda_k|=\binom{n_{\mathcal Q}}k$, S4041(2) plus the hypothesis give both inequalities; rate needs only $n_{\mathcal Q}>T_*\ge k$ and $T_*=O_k(\log n)$. |

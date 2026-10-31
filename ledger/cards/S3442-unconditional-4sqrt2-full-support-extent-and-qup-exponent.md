@@ -2,13 +2,14 @@
 id: S3442
 title: Unconditional 4 sqrt 2 universal exponent constant for full-support extent, Clifford norm, and QUP
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [quadratic-uncertainty-principle, full-support-stabilizer-rank, clifford-l1, extent, exponent-constant]
-uses: [S2300, S2302, S2360, S2382, S2384]
+uses: [S2300, S2360, S2384, S4271]
 proofs: [attacks/round32-krypton/10-writeup-diagonal-clifford-and-intrinsic-qup.md, writeup/diagonal_clifford_intrinsic_qup.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+referees: [attacks/round36-referee/referee-N87.md]
 statement_sha: eb07c71b36609a0f
 related: [S0001]
 ---
@@ -40,3 +41,6 @@ In both cases, $D(r) + b(r,s) < \frac{1}{2}2^{4\sqrt{2}\sqrt{s\log_2(2s)}} + \fr
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: manuscript Thm 5.11(i) verified; card's inline proof invalid, normalization of $v_g$ wrong Status unchanged.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Minor. Pointer Theorem 2.2 proves the bound. The card's own Proof section is false for large $s$; "constant 8 of S2384" is in no card; 12 is not in S2300. |
+- 2026-10-31 Per attacks/round36-referee/referee-N87.md, S2302 is not invoked for any sealed clause; its only role is a wrong citation for the diagonal L0-norm.
+- 2026-10-31 Uses $\Lambda_{\mathrm{fs}}$ and the state bound with its own $r$, not the false link. attacks/round36-referee/Y11-report.md.

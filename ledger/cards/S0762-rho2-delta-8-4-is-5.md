@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0342, S0346, S0761]
+uses: [S0761, S4200, S4230]
 related: [S0371, S0725]
 proofs: [attacks/round29-depth/08-layer-followups.md, scripts/r29_08_f2rank.py]
 referees: [attacks/round29-depth/21-referee-08.md]
@@ -33,3 +33,5 @@ Route file section B. `uv run --with numpy python scripts/r29_08_f2rank.py layer
 
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (b)): Correct. Independent closure-clause SAT encoding (`scripts/r29_21_sat.py`): $\delta_{7,3}$ is not a sum of $\le4$ flats (UNSAT, 104 s) and is a sum of 5 (one point, four 4-flats), whose lift (one line, four 5-flats) sums to $\delta_{8,4}$ pointwise. Status set to refereed.
+- 2026-10-30 Round 36: uses S0346(1), valid for every decomposition with no optimality needed; it stands in S4200. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 Takes the value $\rho_2(\delta_{7,3})=5$ only, which stands in S4230; attacks/round36-referee/Y7-report.md.

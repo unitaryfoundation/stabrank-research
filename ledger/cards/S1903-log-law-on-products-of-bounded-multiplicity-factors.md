@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0100, S0710, S1722, S1723, S1920, S1901, S1902]
+uses: [S0100, S1722, S1723, S1920, S1901, S1902]
 related: [S1726, S0828, S0743, S1904, S0991]
 proofs: [attacks/round30-structure/15-multiplicity-form.md]
-referees: [attacks/round30-structure/21-referee-15.md]
+referees: [attacks/round30-structure/21-referee-15.md, attacks/round36-referee/referee-N51.md]
 superseded_by:
 tags: [relaxed, enlargement, multiplicity, tensor, log-law, round30]
 statement_sha: c4708ba9a0bae2ce
@@ -33,3 +33,5 @@ Factor by factor: $\mu_i=1$ gives $L_{V_i}=L_{B_i}$; $\mu_i=2$ gives exponent $2
 - 2026-10-10 created in round 30 by route 15.
 - 2026-10-10 refereed Correct by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Section 3): per-factor cases ($\mu_i=1$ private points, $\mu_i=2$ [[S1900]], $\mu_i\ge3$ [[S1902]]) and [[S1901]]; $\max_{2\le\mu\le\mu_0}e(\mu)/\log_2\mu=c(\mu_0)$ ($2\mu/\log_2\mu$ increasing for $\mu\ge3$, value $3.79$ at $3$); $5(M_i+1)\le M_i^{\log_320}$ for $M_i\ge\mu_i\ge3$; $\mu_B\le M$. Exponent-$0$ clause: [[S1722]] per block bounded with the total $n\ge2$ ($(7nM_i)^{\mu_i}\le(nM_i)^{3\mu_i}$; S1723(a) with $n_i$ would need $n_i\ge2$), at most $\log_2\mu_B$ factors with $\mu_i\ge2$, $(n^{j'}M)^{3\mu_0}\le(nM)^{3\mu_0\max(1,j')}$. Status set to refereed.
 - 2026-10-12 coordinator (ledger review): S1900 (route 15's multiplicity-2 lemma) dropped before the merge as a duplicate. Its statement $\varpi^2L_V\subseteq L_B$ for a basis $B$ of multiplicity $\le2$ is [[S1920]] applied to the coordinates in $B$ of each integral vector of $V$ (the referee route 21 noted S1900 is S1920's whole-basis case); `uses` and links re-pointed to S1920.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N51.md`): Minor. Exponent, dimension and $V'=V$ clauses check. Corollary 2.4 assumes $n\ge2$, which the card drops, and applies S1723(a) to factors with $n_i=1$; repaired in two lines (note below). |
+- 2026-10-31 Per attacks/round36-referee/referee-N51.md, S0710 is never invoked, for the same reason as in S1902; S1722 stays.

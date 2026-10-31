@@ -3,7 +3,7 @@ id: S3683
 aliases: [S3683]
 kind: theorem
 title: Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3340, S3341, S3342, S3343, S2861]
 proofs: [attacks/round35-repair/succ-05a-note.md#forcing, attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md#thm-13]
-referees: []
+referees: [attacks/round36-referee/referee-N28.md]
 superseded_by:
 tags: [gaussian-integers, symplectic-geometry, quadric-atoms, overlap-stratification, 5-overlap]
 lean:
@@ -39,3 +39,4 @@ Note section 3. Route Thm 1.3(3).
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3342.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N28.md`): Correct. $A_T\setminus\Omega_T^\circ$ is exactly the sealed set. Either $\ell_{12}$ puts half of $A_T$ off the locked fibre, or $F=A_T$ and Dickson bounds the opposite level set at rank $2\rho$. |

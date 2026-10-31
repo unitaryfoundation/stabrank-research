@@ -3,7 +3,7 @@ id: S3795
 aliases: [S3795]
 kind: lemma
 title: Corank-1 fibre with a weight-4 relation and integral remainder gives a_max at most 6
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2904, S2465, S3792, S3794, S3400]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-10]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, single-flat, corank-1, mod2-fibre]
 lean:
@@ -38,3 +38,4 @@ The repair is Lemma 9.1 of the note. It needs the remainder to be an $R$-combina
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, partial successor of S2904(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. Lemma 9.1 rechecked mod $\varpi$, $\varpi^2$. $L_1=4$ gives $m\le4$; cases $m\le2$, $m=3$, $m=4$ each give $\varpi^6t\in L_S(V)$; at $m=4$, $\psi=\pm\tau_a\mathbf 1_H\in\Sigma(V)$. |

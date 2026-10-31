@@ -3,13 +3,13 @@ id: S0309
 aliases: [S0309]
 kind: theorem
 title: the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) >= c*_k C(n,k)
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301]
 related: [S0036, S0064]
 proofs: [writeup/series/06d_layer_constants.tex, "literature: Rodl 1985; Frankl and Rodl 1985 (near-perfect hypergraph packing)"]
-referees: []
+referees: [attacks/round36-referee/referee-N44.md]
 superseded_by:
 tags: [Dicke, layer-constant, tiling]
 lean: partial: Dicke.Layer.Hypergraph.dicke_tiling_le, Dicke.Layer.Hypergraph.dicke_packing_le, Dicke.Layer.Copy.stabRankP_edgeInd_image_eq, Dicke.Layer.Restrict.stabRankP_edgeRestrictMany_le, Dicke.Layer.Hypergraph.layer_card (the finite inequalities behind the limit: if the weight-k layer of n coordinates is the disjoint union of b copies of H and a leftover set R then chi(D^n_k) <= b chi(H) + |R|, a copy of H under a coordinate injection has exactly the rank of H, |E(K^(k)_n)| = C(n,k), and every coordinate restriction of an edge set has at most its rank; the near-perfect packing theorem, the existence of the limit, and the equality with the infimum are not formalized)
@@ -33,3 +33,4 @@ Note 6d, Theorem 1 (the $k=2$ case is Note 6, Theorem 1, normalized by $n^2$). L
 - 2026-10-02 card created from Notes 6 and 6d of the Dicke series.
 - 2026-10-05 `lean:` field added (partial): the finite tiling and packing inequalities and slice monotonicity for hypergraph ranks, `lean/Dicke/Layer/Hypergraph.lean` and `lean/Dicke/Layer/Restrict.lean`; the limit stays prose.
 - 2026-10-05 `lean:` field extended: the copy equality chi(phi(H)) = chi(H), `lean/Dicke/Layer/Copy.lean`, and the layer count C(n,k).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N44.md`): Correct. Note 6d's sandwich of limsup, $\inf_H$, $\inf_s$, liminf is complete; packing theorem for general $H$ holds (regular auxiliary hypergraph, small codegree). |

@@ -7,12 +7,12 @@ status: refereed
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2240, S2400, S2401]
+uses: [S2240, S2400, S4080]
 assumes: []
 concludes: []
 related: [S2242, S2403, S2405]
 proofs: [attacks/round31-argon/06-outside-layer-3cell-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N01.md]
 superseded_by:
 tags: [deep-4-cell, leader-classification, affine-parity-hyperplane, mu0-4, round31]
 statement_sha: ac9277e8195f5699
@@ -40,3 +40,5 @@ Proved in `attacks/round31-argon/06-outside-layer-3cell-protrusion.md` Section 5
 ## History
 
 - 2026-10-22 created in round 31 by agent 06.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N01.md`): Minor. All clauses proved. $\lambda_{l_j}$ and the Clifford form of $\tau_l$ are not in the sealed setting of S2400; import them from route section 1.1, with $\tilde\lambda_{l_j}=\lambda_{l_j}+$const. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: atom confinement in clause 2 rests on the profile S4080(0).

@@ -3,13 +3,14 @@ id: S0221
 aliases: [S0221]
 kind: proposition
 title: chi(T^n) <= (n+1) max_k chi(D^n_k): Dicke layers and T-powers are exponent-equivalent
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0004, S0302]
 related: [S0043, S0220, S0042, S0023, S0045, S0304]
 proofs: [attacks/round25-exchange/07-referee-S0043.md]
 tags: [Dicke, transfer, T-state]
+referees: [attacks/round36-referee/referee-N46.md]
 statement_sha: 5c8426fdad560af8
 ---
 
@@ -29,3 +30,4 @@ Found by referee 07 while checking the exact transfer. The first inequality is t
 
 - 2026-10-02 card created by the coordinator from referee 07's Prop 8.1.
 - 2026-10-03 `uses` re-pointed from [[S0220]] to [[S0302]] (S0220 deprecated): S0302 with monotonicity of $\chi(T^{\otimes m})$ in $m$ gives $\chi(D^n_k)\le\chi(T^{\otimes m})$ for all $m\ge4n-4$, in particular for $m\ge28n$, and $c_{\mathrm{sym}}\le4c_T\le28c_T$. The sharp form of the exponent sandwich is [[S0304]].
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N46.md`): Minor. Identity, sum bound, exponential equivalence follow from Thm 4.1 and Lemma 1.4. $c_T$, $c_{\mathrm{sym}}$ are undefined in the sealed text; with S0300 the sandwich holds in one line. |

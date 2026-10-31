@@ -3,16 +3,16 @@ id: S3899
 aliases: [S3899]
 kind: theorem
 title: Free-cone-free layer bound on an active cell under the zero-support kernel cutoff
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S2560, S2763, S2820, S2821]
+uses: [S2560, S2820, S2821, S4134]
 assumes: []
 concludes: []
 related: [S3044, S3042, S2761]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-7, attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
-referees: []
+referees: [attacks/round36-referee/referee-N78.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, free-cone-elimination, hull-swap-class]
 lean:
@@ -41,3 +41,6 @@ Proof: S2763(2), whose proof needs the cutoff only for supersets meeting the ker
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3044(2).
+- 2026-10-30 Uses the setting, $d_{cut}$ and clause 2 of S2763, which stand; S4134 has exactly this hypothesis at $x_0$; attacks/round36-referee/Z6-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N78.md`): Correct. S4134(2) caps $s_0$, $s_{\max}$ under the same hypothesis; S2821(1) caps $s_{\max}^{(k)}$; S2821(3) gives the bound. I rechecked S4134(1)-(2), including $d_{\mathrm{cut}}(m)-d_{\mathrm{cut}}(m+1)=3m+\lceil\log_2M\rceil+1
+- 2026-10-31 Per attacks/round36-referee/referee-N78.md, S0001 is listed and never invoked; S2761 and S4133 stay reached through S4134.

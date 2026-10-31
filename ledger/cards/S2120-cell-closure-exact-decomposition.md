@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1902, S1903, S1901, S1908]
 proofs: [attacks/round30-structure/23-cell-01-rank.md]
-referees: [attacks/round30-structure/27-referee23-poset-01-depth.md]
+referees: [attacks/round30-structure/27-referee23-poset-01-depth.md, attacks/round36-referee/referee-N41.md]
 superseded_by:
 tags: [cell-closure, direct-sum-decomposition, boolean-mobius-inversion, local-rank]
 statement_sha: 2d2c928bd4ca76cb
@@ -34,3 +34,4 @@ Proposition 1.1 of `attacks/round30-structure/23-cell-01-rank.md`. Refines the c
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.1): Boolean Mobius inversion identity and direct-sum decomposition over disjoint realised cells verified. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Minor. All three clauses re-derived. Only slip: the sealed citation "(S1901)" is the tensor lemma, not the cell closure; the object is defined inline, so nothing depends on it. |

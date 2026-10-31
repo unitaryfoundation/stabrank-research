@@ -3,7 +3,7 @@ id: S3977
 aliases: [S3977]
 kind: lemma
 title: Support law for effective phase rank 1 and 2 on any subflat with complex coefficients
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3161, S3163, S2781]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N33.md]
 superseded_by:
 tags: [round35, dicke, effective-rank, quarter-support]
 lean:
@@ -39,3 +39,4 @@ For $\rho=2$ the zero set is one atom $\{\overline{\tau_{l_1}}\tau_{l_2}=-\hat c
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the first sentence of S3161(3).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. $\rho=1$: unit times nonzero constant. $\rho=2$: $\psi$ non-constant, zeros are one level set of $\psi$; split on $\lambda$ non-constant or constant, Reed-Muller degree 2 gives $2^{d-2}$. |

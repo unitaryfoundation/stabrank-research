@@ -10,7 +10,7 @@ round: attacks/round25-exchange
 uses: [S0001, S0100, S0101, S0120, S0122, S0205]
 related: [S0123, S0133]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: [attacks/round28-amax/04-referee-r25-02.md]
+referees: [attacks/round28-amax/04-referee-r25-02.md, attacks/round36-referee/referee-N36.md]
 superseded_by:
 tags: [exact, rigid, structure]
 statement_sha: 221ce3d4f7361213
@@ -32,3 +32,4 @@ A stabilizer state of $V_W\subseteq V$ is a multiple of some $s\in B$, and $s\in
 
 - 2026-10-02 created and proved in round 25 by agent 02.
 - 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`); S0122 moved from `related` to `uses` since the $k\in\{1,2\}$ clause is its ray count applied to the rigid pair span.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N36.md`): Correct. Every clause follows from independence, S0101's sub-basis embedding, and the ray counts of S0122 and S0205. |

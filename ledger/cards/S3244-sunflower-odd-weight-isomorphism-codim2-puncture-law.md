@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S2140, S2420, S2421, S2800, S2840, S2841, S2842]
+uses: [S0001, S0004, S0041, S2140, S2840, S2841, S4156]
 assumes: []
 concludes: []
 related: [S0351, S0622, S2149, S3245, S2801]
@@ -50,3 +50,6 @@ Proved in `attacks/round31-argon/48-computational-wave3-chained-pipeline.md`, Se
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Correct. $\iota$ bijection, weight law and both codimension claims checked line by line; self-contained. |
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry unclear in the text.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; it gives setting only, the Statement defines $\Omega_T^\circ$ itself, and clause 2 is self-contained (R20).
+- 2026-10-30 attacks/round36-referee/Z2-report.md: self-contained (referee-R20.md); route 48 cites neither S2420 nor S2421; edges dropped.
+- 2026-10-30 Round 36: route 48 never cites S2800 and R20 found the lemma self-contained; edge dropped; attacks/round36-referee/Z5-report.md.
+- 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.

@@ -3,7 +3,7 @@ id: S3785
 aliases: [S3785]
 kind: lemma
 title: Signed Pauli stabilizers of a full-support phase, action on another phase, subgroup-sum valuation
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2460, S3786, S2107]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-5, attacks/round31-argon/09-single-flat-l1-code-merging.md]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, single-flat, code-merging, gauss-sum]
 lean:
@@ -42,3 +42,4 @@ Clause 4 of the root is vacuous and gets no successor: on $\ker(B_2-B_1)$ the ra
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2460(1), (2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. Shift law, homomorphism, $P\tau_l=\tau_l$, action formula recomputed. $\psi_x$ splits on $R_U\oplus U'$, giving valuation exactly $2k-r$; $\phi$ is a Pauli-group projection of a stabilizer state. |

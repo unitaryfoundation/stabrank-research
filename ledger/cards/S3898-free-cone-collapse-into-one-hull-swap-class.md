@@ -3,7 +3,7 @@ id: S3898
 aliases: [S3898]
 kind: lemma
 title: Affine hull of the free-cone layer is the parity subflat and the free cone is one hull swap class
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3044, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
-referees: []
+referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, hull-swap-class, free-cone]
 lean:
@@ -41,3 +41,4 @@ Proof: for $S \in \binom{C_0(A_T)}{k}$, $i \in S$, $j \in C_0(A_T) \setminus S$,
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3044(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. Swaps span $\mathrm{Even}(C_0)$; class stays in $C_0$ because $e_i\in\mathrm{dir}(A_T)$; bounds are S2821(1). |

@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2404, S3203]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, deep-4cells, degree-6-collapse, punctured-4cells, carry-cutoff, referee-synthesis]
-superseded_by: S2683
+superseded_by: S4122
 statement_sha: a147c8e41cfa9ba9
 ---
 

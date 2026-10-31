@@ -2,14 +2,15 @@
 id: S3502
 title: Exact degree-k multilinear expansion and universal top-degree valuation law of F_{B,k}
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [dicke, walsh-hadamard, 2-adic, multilinear-polynomial, Kravchuk]
-uses: [S0047, S2320, S2323]
+uses: [S4260]
 related: [S1481, S2545, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+referees: [attacks/round36-referee/referee-N44.md]
 statement_sha: bf697f82970c9c50
 ---
 
@@ -35,3 +36,6 @@ Substitute $(-1)^{z \cdot x} = \prod_{j \in \mathrm{supp}(x)} (1 - 2 z_j) = \sum
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13): verdict Minor: expansion, vanishing above degree $k$, valuation $2k$, Kravchuk congruence verified; $q_B$ undefined in uses, S0047 spurious Status unchanged.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N44.md`): Correct. Expansion, top-degree law, valuations, Kravchuk splitting all follow from $\prod_{j\in\mathrm{supp}(x)}(1-2z_j)$; checked also at $k=0$ and for the two divisibility claims. |
+- 2026-10-30 Round 36 referee N44: S0047 and S2320 never invoked, removed. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 Notation $D_B$ and the general identity, now S4260(3); referee N44 kept this edge; see attacks/round36-referee/Y10-report.md.

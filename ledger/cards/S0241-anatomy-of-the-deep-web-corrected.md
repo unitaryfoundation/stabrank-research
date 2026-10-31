@@ -3,14 +3,14 @@ id: S0241
 aliases: [S0241]
 kind: proposition
 title: anatomy of the deep web of a lattice-maximal basis (corrected S0107: relative test vector in item 5)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0100, S0101, S0240, S0103, S0053]
+uses: [S0100, S0101, S0240, S0053, S4180]
 related: [S0107, S0106, S0057, S0105, S0055]
 proofs: [attacks/round25-exchange/01-basis-exchange.md, attacks/round25-exchange/08-referee-01.md]
-referees: []
+referees: [attacks/round36-referee/referee-N85.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, structure]
 statement_sha: 56bab4b0fab03546
@@ -31,3 +31,5 @@ Same as [[S0107]] except item (5), which there claimed a unit-normalised test ve
 ## History
 
 - 2026-10-02 created in round 25 by referee agent 08, superseding S0107.
+- 2026-10-30 Edge S0103 re-pointed to S4180: items (1) and (4) already restrict to nonsingular minors; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N85.md`): Correct. All five items re-derived: Cor 1.3 for (1), propagation with integral right side for (2), reduction mod $\varpi$ for (3), Cramer and Hadamard for (4), a Smith basis of $L_{V_W}$ over $L_W$ for (5), including the iff. |

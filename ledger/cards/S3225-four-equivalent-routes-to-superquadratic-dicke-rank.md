@@ -7,7 +7,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0303, S0623, S2343, S2643, S2665, S2669, S2687, S2825, S2865, S2890, S3220, S3222, S4043, S4044, S4045, S4066]
+uses: [S0001, S0004, S0303, S0623, S2343, S2665, S2669, S2687, S2890, S4043, S4044, S4045, S4066, S4117, S4142, S4143, S4147]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
@@ -40,3 +40,6 @@ Route A follows from `S3220` and `S3222` combined with `S2687`(2) and `S2825`–
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: Routes C, D rest on S2890, now stated; proved at $a_{\mathrm{full}}\le2$ by S4043, S4044, S4045. Routes A, B are W3-C and W3-D's.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2805 edge dropped; route 47 Thm 4.5 never invokes it; its routes go through S3220, S3222, S2669-S2671, S2887, S2889, S2890.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: Route A in hull capacities needs S2826(1), false. It holds with dimensions (S2687(2)) or with the term of S4066. Route B needs S2669 only.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Route A names S2643; S4117 is its corrected form with threshold $a_N$.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: Route A needs S3222(1),(6), S2825's single step and S3220; all stand in S4143, S4142, S4147. Status stays stated.
+- 2026-10-30 Route 47 Thm 4.5 proof never invokes S2865; its routes go through S3220, S3222, S2669 to S2671, S2887, S2889, S2890; attacks/round36-referee/Z8-report.md.

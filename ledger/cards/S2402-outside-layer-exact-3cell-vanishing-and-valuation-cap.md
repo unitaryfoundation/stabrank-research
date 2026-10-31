@@ -3,17 +3,17 @@ id: S2402
 aliases: [S2402]
 kind: theorem
 title: Outside-layer exact 3-cell vanishing, gap cap delta in {1,2}, and mixed-layer valuation cap
-status: refereed
+status: refuted
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0047, S2140, S2240, S2241, S2400, S2401]
+uses: [S2240, S2241, S2400]
 assumes: []
 concludes: []
-related: [S2122, S2242, S2403]
+related: [S2122, S2242, S2403, S4081]
 proofs: [attacks/round31-argon/06-outside-layer-3cell-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4081
 tags: [outside-layer, 3-cell, exact-vanishing, valuation-cap, round31]
 statement_sha: 1cf1fb993dbd7ec9
 ---
@@ -38,6 +38,10 @@ Extends the outside-layer exact vanishing and mixed-layer valuation cap of [[S22
 
 Proved in `attacks/round31-argon/06-outside-layer-3cell-protrusion.md` Section 3 (Theorem 3.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N01.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 06.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N01.md`): Wrong. Clause 3 range $e_3\in\{0,1,2\}$ fails: explicit example with $e_3=-1$, $e_1=1$. The proof calls this case "impossible" without reason. The caps $e_3\le2$, $e_1\le4$ stand. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: Wrong in attacks/round36-referee/referee-N01.md; range of $e_3$ in clause 3 fails, $e_3=-1$ occurs. Successor S4081 keeps the caps.

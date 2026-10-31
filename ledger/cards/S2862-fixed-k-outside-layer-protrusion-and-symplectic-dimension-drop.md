@@ -3,18 +3,18 @@ id: S2862
 aliases: [S2862]
 kind: theorem
 title: Fixed-k outside-layer protrusion and symplectic isotropy dimension-drop dichotomy on 3-cells
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0065, S2140, S2240, S2342, S2400, S2401, S2402, S2403, S2420, S2860, S2861]
+uses: [S0001, S2240, S2342, S2400, S2401, S2402, S2403, S2420, S2860, S2861]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S4153]
 proofs: [attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4153
 tags: [dicke-state, fixed-k, outside-layer-protrusion, symplectic-isotropy, 3-cell, 4-overlap-forcing, round31]
 statement_sha: e2af00523aca2a9b
 ---
@@ -40,6 +40,10 @@ Combines the symplectic rank obstruction on $A_{123}$ ([[S2861]]) with the unive
 
 Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Section 3 (Theorem 3.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N13.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 29.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N13.md`): Wrong. The alternatives miss $c=r_{12}$ with $\ell_{12}$ non-constant. A zero-sum family with $c=r_{12}=0$, $\ell_{12}=x_1$, $k=3$, $n=20$ meets every hypothesis and satisfies neither. |
+- 2026-10-30 Alternatives miss $c=r_{12}$ with $\ell_{12}$ non-constant, $k=3$, $n=20$ (attacks/round36-referee/referee-N13.md); corrected in S4153; attacks/round36-referee/Z8-report.md.

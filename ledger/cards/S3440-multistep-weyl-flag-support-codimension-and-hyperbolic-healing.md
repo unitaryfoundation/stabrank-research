@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [quadratic-uncertainty-principle, full-support-stabilizer-rank, diagonal-clifford, weyl-operator, support-codimension]
-uses: [S2360, S2380, S2381]
+uses: [S2360, S2381, S4270]
 proofs: [attacks/round32-krypton/10-writeup-diagonal-clifford-and-intrinsic-qup.md, writeup/diagonal_clifford_intrinsic_qup.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -38,3 +38,4 @@ Any minimal joint-eigenspace projector $\Pi$ of $H_{U_j}$ corresponds to a chara
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: identity verified; Statement wrongly says "alternating" and misnames the support coset
+- 2026-10-31 Uses the action up to a unimodular scalar and the regime names, not the sign of $\zeta$. attacks/round36-referee/Y11-report.md.

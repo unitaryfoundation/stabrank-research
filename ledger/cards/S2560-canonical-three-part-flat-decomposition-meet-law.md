@@ -2,10 +2,10 @@
 id: S2560
 kind: lemma
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: high
 tags: [dicke, affine-flats, parity-check-matrix, column-classes, intersection-flat, distance-3-code]
-uses: [S0047, S0623, S1640, S2140]
+uses: [S1640]
 related: [S2561, S2562, S2564, S2567, S2568]
 created: 2026-10-22
 updated: 2026-10-22
@@ -42,3 +42,8 @@ Let $1 \le d \le n$ and let $A = \{x \in \mathbb{F}_2^n : M x = b\}$ be a $d$-di
 The block parity map $\pi$ is a surjective $\mathbb{F}_2$-linear homomorphism onto $\mathbb{F}_2^{q_{\mathrm{nz}}(A)}$ with kernel $\ker \pi = \bigoplus_{v \ne 0,\, s_v(A) \ge 1} \mathrm{Even}(C_v(A)) = V_{\mathrm{pair}}(A)$, which has dimension $\sum_{v \ne 0,\, s_v(A) \ge 1} (s_v(A) - 1) = (n - s_0(A)) - q_{\mathrm{nz}}(A) = d_{\mathrm{pair}}(A)$. Since the columns of $M$ span $\mathbb{F}_2^{n-d}$ and deleting zero and duplicate columns preserves the column span, $\mathrm{rank}(\bar{M}) = \mathrm{rank}(M) = n - d$. Hence $\bar{A}_0 = \ker \bar{M}$ has dimension $q_{\mathrm{nz}}(A) - (n - d) = d_{\mathrm{code}}(A) \ge 0$, and $s_0(A) + d_{\mathrm{pair}}(A) + d_{\mathrm{code}}(A) = s_0(A) + (n - s_0(A) - q_{\mathrm{nz}}(A)) + (q_{\mathrm{nz}}(A) - n + d) = d$. Because the columns of $\bar{M}$ are nonzero and pairwise distinct in $\mathbb{F}_2^{n-d}$, no 1 or 2 columns of $\bar{M}$ sum to zero, so $d_{\min}(\bar{A}_0) \ge 3$. Finally, $0 \in A \iff M 0 = b \iff b = 0 \iff 0 \in \bar{A}$; if $b \ne 0$, a weight-1 vector $e_v \in \mathbb{F}_2^{q_{\mathrm{nz}}(A)}$ satisfies $\bar{M} e_v = b$ if and only if $v = b$ is a column of $\bar{M}$ (i.e. $s_b(A) \ge 1$).
 
 **Part 2:** Since $\mathrm{dir}(A_T) = \bigcap_{l=1}^r \mathrm{dir}(A_l)$, we have $i \in C_0(A_T) \iff e_i \in \mathrm{dir}(A_T) \iff \forall l,\, e_i \in \mathrm{dir}(A_l) \iff i \in \bigcap_{l=1}^r C_0(A_l)$. Similarly, for $i \ne j$ in $[n] \setminus C_0(A_T)$, $i$ and $j$ lie in the same non-zero column class of $A_T$ if and only if $e_i + e_j \in \mathrm{dir}(A_T) = \bigcap_{l=1}^r \mathrm{dir}(A_l)$, which holds if and only if for every $l$, either $i, j \in C_0(A_l)$ or $i, j \in C_{v_l}(A_l)$ for some $v_l \ne 0$. Consequently, every non-zero column class $C_w(A_T)$ of $A_T$ is contained in $C_0(A_l)$ or in a single non-zero column class $C_{v_l}(A_l)$ for each $l$. Finally, $0 \in A_T = \bigcap_{l=1}^r A_l \iff \forall l,\, 0 \in A_l$. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Minor. Every clause checked. Only slip: $s_{\max}(\mathbb F_2^n)$ is a max over the empty set at $d=n$; the route's convention $0$ repairs it. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: listed, never invoked (attacks/round36-referee/referee-N04.md); dropping S0623 removes a conditional-looking edge.

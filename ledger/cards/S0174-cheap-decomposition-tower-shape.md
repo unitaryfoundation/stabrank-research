@@ -3,11 +3,11 @@ id: S0174
 aliases: [S0174]
 kind: theorem
 title: a cheap decomposition's tower at scale T: a single class of lattice exponent > beta/kappa or kappa nested extra dependences with rank-attaining carries
-status: proved
+status: stated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0047, S0054, S0162, S0164, S0165, S0173]
+uses: [S0001, S0041, S0047, S0164, S4214, S4212, S4213, S4234]
 related: [S0056, S0057, S0106]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: []
@@ -34,3 +34,5 @@ Referee (round 28 route 05, `attacks/round28-amax/05-referee-r25-04.md` Section 
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 referee verdict Gap (round 28 route 05): rank-attainment of carries is claimed for the minimal-depth off-$U$ solution but proved only for the actual decomposition; status left as declared; corrected form S0480.
+- 2026-10-31 Missing: $\epsilon<5\epsilon'$ with $n$ large, and rank-attainment of off-$U$ minimal-depth carries; S0480 is the full-cube form; see attacks/round36-referee/Y5-report.md.
+- 2026-10-31 Takes $e^*_T$ above the threshold, S4234 clause 4; attacks/round36-referee/Y7-report.md.

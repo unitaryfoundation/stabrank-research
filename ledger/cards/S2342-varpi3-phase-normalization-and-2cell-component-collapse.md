@@ -4,10 +4,10 @@ slug: varpi3-phase-normalization-and-2cell-component-collapse
 title: Modulo-varpi-cubed phase normalization and exact 2-cell coefficient-difference collapse
 kind: theorem
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N38.md]
 priority: high
 tags: [padic-valuation, phase-normalization, 2-cell-confinement, pair-web]
-uses: [S0001, S0065, S2142, S2241, S2242]
+uses: [S2242, S2240]
 assumes: []
 concludes: []
 updated: 2026-04-13
@@ -66,3 +66,9 @@ Hence $1 + \zeta(x) \equiv 0 \pmod{\varpi^3 R}$, i.e., $\zeta(x) \equiv -1 \pmod
 
 - In S2242-S2243, coefficients were only normalized modulo $\varpi^2 R$ (using $\mu_4 \twoheadrightarrow (R/\varpi^2 R)^\times$, which has kernel $\{\pm 1\}$), leaving a residual sign ambiguity $\zeta_* \in \{\pm 1\}$ and requiring edge-by-edge expansion into $\binom{|H_{\mathrm{deep}}|}{2}$ pairwise intersection flats $A_l \cap A_{l'}$.
 - Exploiting the full bijection $\mu_4 \stackrel{\sim}{\to} (R/\varpi^3 R)^\times$ eliminates all ambiguity up to $\varpi^3$: at depth $e \ge e_{\mathrm{sh}}+3$, $\tau_{l_2} = -\tau_{l_1}$ holds identically on the 2-cell, and $c_{l_1} - c_{l_2} \in \varpi^{-e_{\mathrm{sh}}} R$ directly on the original state $s_{l_1}$.
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N38.md`): Minor. Bijection, anti-alignment and collapse hold; the card cites S2241 for $e_{l_1}=e_{l_2}$, which it does not say, and $e_{\mathcal K}$ is undefined; both repaired in two lines from the sealed hypothesis. |
+- 2026-10-30 Never invoked, as N38 reports; attacks/round36-referee/Y1-report.md.
+- 2026-10-30 Referee N38: S2240 defines $H_{\rm deep}$, $U_{\le T_*}$; the four removed are never invoked. attacks/round36-referee/Y3-report.md.

@@ -3,7 +3,7 @@ id: S2521
 aliases: [S2521]
 kind: theorem
 title: code-cluster feature degree bound - deg_eps(f) <= C(ceil(log2(C/eps)) + 3) + sum log2(d_j) - 2
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1423, S1425, S1480, S1483, S1700, S2526]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md]
-referees: []
+referees: [attacks/round36-referee/referee-N122.md]
 superseded_by:
 tags: [approximate-degree, stabilizer-codes, feature-clustering, Razborov-Smolensky, round31]
 lean:
@@ -37,3 +37,4 @@ Strictly sharpens the pointwise feature bound [[S1421]] (which is the singleton 
 
 - 2026-10-22 created in round 31 by agent 12.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: needs $\deg q\le2$, unit modulus, $\ell_j$ forms, all hold for $q_0'$; sealed bound stands (note N2).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Minor. Route's Lemma 2.1 is false for a fixed $\tau_0$; substituting S3814's $q_0'$ leaves feature count, degree count and error bound unchanged. Route proves $-3$, sealed $-2$ is weaker. |

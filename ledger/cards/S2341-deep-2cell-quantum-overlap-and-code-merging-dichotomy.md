@@ -3,7 +3,7 @@ id: S2341
 slug: deep-2cell-quantum-overlap-and-code-merging-dichotomy
 title: Deep 2-cell quantum overlap bound and code-merging dichotomy on H_deep
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [deep-cells, code-merging, overlap-dichotomy, quadratic-phase, H-deep]
@@ -14,6 +14,8 @@ updated: 2026-04-13
 proofs: [attacks/round31-argon/03-dicke-code-merging-multiplicity.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 date: 2026-10-22
+superseded_by: S4262
+related: [S4262]
 statement_sha: 40d9beed4da496e1
 ---
 
@@ -70,3 +72,12 @@ Now on $A_l \cap A_{l'}$ ($\dim(A_l \cap A_{l'}) = \dim A_l - c(l,l')$), either 
 
 - This theorem upgrades the classical intersection covering of S2241 and the 2-cell confinement of S2242 into a quantitative quantum overlap dichotomy on $H_{\mathrm{deep}}$.
 - In particular, dense 2-cells force $r_{ll'} = 0$ (zero symplectic defect rank and constant phase ratio across the entire intersection flat $A_l \cap A_{l'}$), whereas small quantum overlap across all pairs forces dense triple intersections $A_l \cap A_{l'} \cap A_{l''}$ of logarithmic codimension.
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N52.md`, under this card.
+
+## History
+
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N52.md`): Wrong. Part 3 drops the route's $\lvert L\rvert$ hypothesis: disjoint deep hyperplanes over point pieces meet every hypothesis and (a), (b) both fail. Strict $r<2\log_2(\cdot)$ fails at $\alpha=1$. Parts 1, 2 otherwise stand. |
+- 2026-10-31 Part 3 drops the route's $|L|$ hypothesis, and the strict bound fails at $\alpha_{ll'}=1$ (referee N52); S4262 repairs both; see attacks/round36-referee/Y10-report.md.

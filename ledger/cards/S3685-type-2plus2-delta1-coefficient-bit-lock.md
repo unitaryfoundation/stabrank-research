@@ -3,7 +3,7 @@ id: S3685
 aliases: [S3685]
 kind: theorem
 title: Type 2+2 gap-one secondary lock by the coefficient bit at e_3 >= e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3340, S3341, S3345, S3348, S2683]
 proofs: [attacks/round35-repair/succ-05a-note.md#type22]
-referees: []
+referees: [attacks/round36-referee/referee-N77.md]
 superseded_by:
 tags: [gaussian-integers, quadric-atoms, 4-overlap, coefficient-locking, valuation-stratification]
 lean:
@@ -43,3 +43,4 @@ Note section 2.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to the $\gamma_{12}$ clauses of S3341.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N77.md`): Correct. Balance mod $\varpi^4$ on both fibres of $\ell_{34}$ redone; constants, the factor $\varpi^2$ and $e_1 \ge e_{\mathrm{sh}} + 4$ all check. Numerical spot checks agree. |

@@ -3,17 +3,17 @@ id: S2509
 aliases: [S2509]
 kind: theorem
 title: "Loopy Cluster Cut-Ideal Rank-Deficit and Cycle-Cutting Theorem"
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S0921, S2122, S2126, S2200, S2201, S2202, S2204, S2508, S3809, S3815]
+uses: [S0001, S0100, S0921, S2126, S2200, S2201, S2202, S2204, S2508, S3809, S4190]
 assumes: []
 concludes: []
 related: [S0925, S2203, S2205, S2507, S2510]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
 referees: []
-superseded_by:
+superseded_by: S4273
 tags: [loopy-hypergraph, cut-ideal, rank-deficit, cycle-cutting, mode-fusion, zero-one-target, round31]
 statement_sha: b87f6262d460bd3e
 ---
@@ -37,7 +37,12 @@ Theorem 4.2 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Generali
 
 - `attacks/round31-argon/11-loopy-hypergraph-01-depth.md` §4.2 (Theorem 4.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N69.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 needs disjunct (b), $e_k\ge1$, gap $\ge2$; S2503 to S3815.
+- 2026-10-30 Clause 1 needs depth at most 2 on rank-2 cells (S4190) and S3809(b); S3815 is not invoked. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N69.md`): Wrong. Two explicit counterexamples: $t$ non-constant on $N_p$ of a depth-4 halving block ($M=5$, $n=4$); $c^{\mathrm{cut}}_p=3>2$ for a partial cut ($M=32$, $n=6$), which also breaks the last inequality. |
+- 2026-10-31 Constancy on $N_p$ fails at $r_p=3$, and $c^{\mathrm{cut}}_p\le2$ fails at $M=32$ (attacks/round36-referee/referee-N69.md, notes A, B); successor S4273; attacks/round36-referee/Y11-report.md.

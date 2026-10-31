@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S0425, S2162, S2221, S2342, S2343, S2401, S2462, S2465, S2643, S2901, S2902, S2904, S3085, S3086, S3790, S3791, S3750, S3923, S3928, S3664, S3667]
+uses: [S0425, S2162, S2342, S2343, S2462, S2465, S2901, S2902, S2904, S3085, S3086, S3790, S3791, S3750, S3923, S3928, S3664, S3667, S4117]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3565, S0001, S0041, S0100, S0164]
@@ -51,3 +51,6 @@ Proved in `attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: S2464 to S3790, S3791; it inherits the S2465 gap at $M=6$, $\rho_{\max}\le4$.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3081 to S3750, S3923, S3089 to S3928, S3664, S3667.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 16 never cites S3224; clause 2 lives on $K$ alone, so no clause of S2900 is invoked; stays stated.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: route 16 never names it; the card stays stated.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S2643 is deprecated for clause 3 only; S4117 holds it, with threshold $a_N$.
+- 2026-10-31 Route 16 never cites S2221; edge dropped, card stays stated; attacks/round36-referee/Y8-report.md.

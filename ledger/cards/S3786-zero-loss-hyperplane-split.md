@@ -3,7 +3,7 @@ id: S3786
 aliases: [S3786]
 kind: lemma
 title: Zero-loss hyperplane split for two phases with equal bilinear form
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2460, S2466, S2904, S3224]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-5, attacks/round31-argon/09-single-flat-l1-code-merging.md]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, single-flat, hyperplane-split]
 lean:
@@ -38,3 +38,4 @@ Proof: restrict $t\in L_V$ to $H_b$; the combination of $\tau_1,\tau_2$ collapse
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2460(3), S2466(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. On $H_{1-b}$, $\tau_2=-\xi\tau_1$, so $\varpi^et$ is an $R$-combination of $\tau_1,\tau_l$ ($l\ge3$) and $\phi=\tau_1\mathbf 1_{H_{1-b}}\in\Sigma(V)$. |

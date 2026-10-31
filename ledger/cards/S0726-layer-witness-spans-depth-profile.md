@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0101, S0185, S0329, S0349, S0370, S0371]
+uses: [S0004, S0041, S0100, S0101, S0185, S0329, S0370, S0371, S4201]
 related: [S0110, S0125, S0182, S0205, S0346, S0347, S0720, S0721, S0722, S0723, S0724, S0725]
 proofs: [attacks/round29-depth/06-layer-depth.md, scripts/r29_06_layer.py]
 referees: []
@@ -33,3 +33,4 @@ Route file Sections 1 to 8 (tables in Sections 2, 4, 6, 7); script `scripts/r29_
 
 - 2026-10-10 created in round 29 by route 06.
 - 2026-10-10 round 29 route 08 (referee route 21): at $(10,2)$ the second exponent-$2$ divisor is carried by a six-piece exact real $2$-cover web, not by a same-flat pair ([[S0765]], mechanism [[S0764]]); the span is rigid, so the profile is intrinsic.
+- 2026-10-30 Round 36: the $W_n$ row and rank $\chi$ at the six cells have $k\le n/2$, so S4201 holds them; it keeps Note 6h's matchings in its Description. See attacks/round36-referee/Y4-report.md.

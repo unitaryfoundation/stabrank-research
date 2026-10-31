@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0346, S1349]
+uses: [S1349, S4200]
 assumes: []
 concludes: []
 related: [S1346, S1348, S0341, S2301, S2304]
@@ -35,3 +35,4 @@ Let $m=2^{\lfloor D/2\rfloor}$ and let $r_D(f)$ be the quantity of [[S1349]] for
 
 - 2026-10-10 created in round 29 by route 41.
 - 2026-10-10 refereed Correct after fix by round 29 route 43 (`attacks/round29-depth/43-referee-41.md` section S1422). Statement (unbuilt) amended: old "$4r_D(f)\le m\,2^{\lceil n/m\rceil}$ if $m\le n$", new "$r_D(f)\le\lceil m\,2^{\lceil n/m\rceil}/4\rceil$ if $m\le n$" (the old form fails at $n=m=1$; the log bound is unaffected). Description: Lucas step proved, "certify" sentence qualified. Status set to refereed.
+- 2026-10-30 Round 36: the relation studied here is S4200(3); the upper-bound proof needs no other clause. See attacks/round36-referee/Y4-report.md.

@@ -5,7 +5,7 @@ kind: theorem
 status: refereed
 priority: high
 tags: [project-b, s0045, s0351, s2149, s2842, s2801, kraft-inequality, dyadic-fractions, overlap-pruning, codim-2]
-uses: [S0001, S0004, S2100, S2142, S2240, S2780, S2784, S2842]
+uses: [S0001, S0004, S2100, S2142, S2240, S2780, S4156]
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2981, S2983, S2984, S2985, S2986, S2801]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md]
 created: 2026-10-22
@@ -87,3 +87,5 @@ Full details are given in Theorem 3.1 of `attacks/round31-argon/35-codim2-hull-k
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: route Thm 3.1 takes $c_j\ge2$ from S2842(2), S2801(1).
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 entry dropped; text never cites S2980, its codimension input is S2842(2).
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; $c_j\ge2$ is S2842(2) for $E$ in layer, as route Thm 3.1 has it; clause 2 is a disjoint count.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: route 35 never names S2784; $c_j\ge2$ comes from the hull law, S2842(2) or its successor.
+- 2026-10-30 Its $c_j\ge2$ is S2842(2) for $E$ in the layer, unchanged in S4156(2); attacks/round36-referee/Z8-report.md.

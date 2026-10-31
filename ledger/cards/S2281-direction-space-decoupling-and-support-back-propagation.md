@@ -3,17 +3,17 @@ id: S2281
 aliases: [S2281]
 kind: theorem
 title: "direction-space decoupling and gear-train support back-propagation for two-strand chain lifts"
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S0373, S0662, S0663, S1320, S1540, S1541, S1680, S2180, S2280]
+uses: [S0001, S0100, S0373, S0662, S0663, S1320, S1540, S1541, S1680, S2280, S4254]
 assumes: []
 concludes: []
-related: [S1322, S1546, S2183, S2282, S2283]
+related: [S1322, S1546, S2183, S2282, S2283, S4290]
 proofs: [attacks/round30-structure/31-referee26-off-support-lifts.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
-superseded_by: 
+superseded_by: S4290
 tags: [chain, lossless-lifts, direction-space, support-rigidity, round30]
 lean:
 statement_sha: 784a7c03751ec569
@@ -38,6 +38,11 @@ This theorem resolves the central structural difficulty of off-support Walsh shi
 - Proved in `attacks/round30-structure/31-referee26-off-support-lifts.md` (Lemma 2.3 and Theorem 2.2).
 - Verified in `scripts/r30_31_check.py` (Tests 4 and 5) on $L=1$ (out of $2,025$ support-coset tuples, only the $4$ tuples $\{(A_{B^0_a}, A_{u'^1_a}), (0, F^0_a)\}^2$ satisfy the $\bmod\,\varpi$ equation, and leaf parity uniquely selects $(A_{B^0_1}, A_{u'^1_1}, A_{B^0_2}, A_{u'^1_2})$) and $L=2$ ($23,409$ level-1 tuples and $314,721$ level-2 tuples), as well as across all $128$ deep parity classes of Trials 1 and 2 in `r30_04_lib.py` (`non_pres_when_u0_preserves_G0 = 0`).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/Y13-report.md`, under this card.
+
 ## History
 
 - 2026-10-14 created in round 30 by route 31.
+- 2026-10-31 Clause 2 is false: Example K, attacks/round36-referee/referee-N72.md, rechecked in attacks/round36-referee/Y13-note.md Section 1; $o_{B^0_a}=0$ at $z=1$, $L=3$. Successor keeps the level trichotomy. attacks/round36-referee/Y13-report.md.
+- 2026-10-31 Uses U_l and the shift maps of clause 2, kept in S4254; no dimension formula. attacks/round36-referee/Y9-report.md.
+- 2026-10-31 Example K of `attacks/round36-referee/referee-N72.md` was rechecked entry by entry in `attacks/round36-referee/referee-N120.md` and is valid.

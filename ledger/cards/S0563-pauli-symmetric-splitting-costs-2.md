@@ -10,7 +10,7 @@ round: attacks/round28-amax
 uses: [S0100, S0101, S0205]
 related: [S0203, S0105, S0131, S0426, S0565]
 proofs: [attacks/round28-amax/02-bounds.md]
-referees: [attacks/round28-amax/06-referee-r28.md]
+referees: [attacks/round28-amax/06-referee-r28.md, attacks/round36-referee/referee-N57.md]
 superseded_by:
 tags: [exact, 2-adic, lattice, pauli, recursion]
 statement_sha: a4c3ff52df6b9b0b
@@ -33,3 +33,4 @@ For $s\in\Sigma(V)$ either $P\in\pm S_s$ (then $s\pm Ps\in\{2s,0\}$) or $s\pm Ps
 
 - 2026-10-06 created and proved in round 28 by route 02.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`), with $P$ read as a Hermitian Pauli ($P^2=I$), the reading under which $\frac12(1\pm P)$ are the eigenprojections; for $P^2=-I$ replace $P$ by $iP$.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Minor. Closes after two repairs: $P$ Hermitian, and $s\pm Ps=cw$ with $c\in R$, not a unit as the route says. Then $2\varpi^at\in L_S(V)$ and $\varpi^2=2i$ give the bound. |

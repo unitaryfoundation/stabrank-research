@@ -3,16 +3,16 @@ id: S2507
 aliases: [S2507]
 kind: theorem
 title: "3-Cell Directed Cycle Unit-Holonomy Pinning Theorem: deep step digraphs are DAGs"
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S2122, S2204, S2205, S2500, S2505, S3815]
+uses: [S0100, S2205, S2505]
 assumes: []
 concludes: []
 related: [S0925, S2206, S2506, S2508, S2509, S2510]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round36-referee/referee-N69.md]
 superseded_by:
 tags: [cycle-holonomy, directed-cycle, self-pinning, unit-multiplier, dag-structure, three-way-cell, round31]
 statement_sha: 2f07561386246316
@@ -44,3 +44,6 @@ Theorem 3.3 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Generali
 
 - 2026-10-22 created in round 31 by agent 11.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: step relations are hypotheses; S2503 to S3815, label only.
+- 2026-10-30 Algebra on hypothesised step relations; the bound on $c_{j_m}$ follows from S2500 (attacks/round36-referee/Y3-note.md, N3). attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N69.md`): Minor. Fixed-point algebra correct. Proof never derives the $c_{j_m}$ bound and $\mathcal D_{\mathrm{step}}$ is undefined; each repaired in one line, and $c_{j_m}\in R$ actually holds. |
+- 2026-10-31 Per attacks/round36-referee/referee-N69.md, the proof is pure algebra and these are never invoked; S2205 is left to the repair agents.

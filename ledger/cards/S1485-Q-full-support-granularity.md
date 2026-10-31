@@ -7,7 +7,7 @@ status: stated
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0001, S0346, S1481]
+uses: [S0001, S1481, S4200]
 related: [S1482, S0925, S1423]
 proofs: []
 referees: [attacks/round29-depth/45-referee-44.md]
@@ -33,3 +33,4 @@ For characters ($\ell=0$, $q$ linear) this is the granularity theorem of Gopalan
 
 - 2026-10-10 created in round 29 by route 44.
 - 2026-10-10 checked by round 29 route 45 (`attacks/round29-depth/45-referee-44.md` section Questions): well posed; the consequence $\chi_{\rm fs}(f)\ge2^{\deg f/C}-1$ (from S1481 with $\kappa=0$) and $\chi_{\rm fs}(t_{3,0})\ge2^{(n-1)/C}-1$ (S1482) re-derived; mod-4 sieve example checked ($\frac14\sum_ji^{j|x|}=t_{4,0}$, $D=4$, degree $3$, `scripts/r29_45_val.py C`). Description: the quoted granularity theorem stated for $\pm1$ functions and translated to $0/1$ vectors. Question, status stays `stated`.
+- 2026-10-30 Round 36: takes only the definition of depth, in the preamble of S4200. See attacks/round36-referee/Y4-report.md.

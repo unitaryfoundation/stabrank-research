@@ -10,7 +10,7 @@ round: attacks/round29-depth
 uses: [S0001, S0100, S0562, S0662, S0920]
 related: [S0663, S0670, S0585, S0627, S0922, S0380]
 proofs: [attacks/round29-depth/16-zero-one-chains.md]
-referees: [attacks/round29-depth/20-referee-16.md]
+referees: [attacks/round29-depth/20-referee-16.md, attacks/round36-referee/referee-N60.md]
 superseded_by:
 tags: [chain, 0/1-target, rank-attaining, exchange, round29]
 statement_sha: f7bcdaa22df83c3c
@@ -33,3 +33,4 @@ Answers the chain form of [[S0670]] negatively for the spans of [[S0663]] and fo
 
 - 2026-10-10 created in round 29 by route 16.
 - 2026-10-10 refereed Correct by round 29 route 20 (`attacks/round29-depth/20-referee-16.md` Section 3: block restriction, Lemma 2.1, cases (a) to (c) and the two-strand $0/1$ count re-derived; independent exact check of all $0/1$ vectors of the explicit two-strand chains $L=1,2,3$, `scripts/r29_20_ref.py`, max block bound $2L+2$). The two-strand bounds hold for every two-strand chain, degenerate or not. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N60.md`): Correct. Blockwise count rechecked clause by clause: Lemma 2.1, cases (a), (b), (c), $M=\sum_b\mathrm{own}(b)$, the two-strand count, and all eight $0/1$ patterns at level $0$. |

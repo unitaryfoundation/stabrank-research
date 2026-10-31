@@ -5,7 +5,7 @@ kind: theorem
 status: stated
 referees: []
 priority: high
-uses: [S0030, S2440, S2441, S2442, S2443, S2603, S3420, S3424]
+uses: [S0030, S2442, S2603, S3420, S3424, S4301]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -38,3 +38,4 @@ Combining the sharpened rank-extent bound $\xi(\ket{D^n_k}) \le \mathcal{S}_{\ma
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: part 1 correct; stated $\beta_{\mathrm{oct}}(1/3)$, $\beta(1/7)$ wrong (0.2865, 0.3202)
+- 2026-10-31 Invokes only the general-$p$ witness bound, now S4301(2); neither statement nor proof invokes S2440 or S2443; stays stated for its own review; attacks/round36-referee/Y14-report.md.

@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S1640, S2140, S2560, S2568, S2760, S2761]
+uses: [S0001, S1640, S2140, S2560, S2760, S2761]
 assumes: []
 concludes: []
 related: [S2149, S2762, S2763, S2961, S2962, S2963, S2964, S2965]
@@ -47,3 +47,4 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 
 - 2026-10-22: Created and proved in Round 31 Wave 3 by Agent 34.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Minor. Rank formula, sandwich and disjointness all check. Inclusion $\mathrm{Ref}_H(A_T,x_0)\subseteq\mathrm{Ref}_H(A_T)$ is unargued but follows from clause 2's class count. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: route 34 never cites S2568; the kernel subflat comes from S2761 and S2560.

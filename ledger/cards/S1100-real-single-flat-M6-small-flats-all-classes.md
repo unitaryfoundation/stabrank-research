@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0100, S0103, S0420, S0544]
+uses: [S0100, S0420, S0544, S4180]
 assumes: []
 concludes: []
 related: [S0941, S0545, S0426, S0424, S0131, S0425]
@@ -34,3 +34,4 @@ Corrected replacement of [[S0941]], whose Statement omits the two classes withou
 ## History
 
 - 2026-10-10 proposed by round 29 route 25 (referee wave) as the replacement of S0941; id from route 25's block S1100 to S1119. Needs a referee other than route 25 for the J/K part.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only the $\rho_2$ criterion for $a_{\max}=0$ is used; see attacks/round36-referee/Y2-report.md.

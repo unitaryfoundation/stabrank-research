@@ -3,7 +3,7 @@ id: S2104
 aliases: [S2104]
 kind: theorem
 title: cell-closure layer bound - any layer decomposition satisfies ((n-k+1)/(k(log2 n + (e(mu)+5)/2)))^k <= M + |H_mu| + mu binom(M, <= mu), forcing deep multiplicity >= k/(2+eps)
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
@@ -11,7 +11,7 @@ uses: [S0004, S0041, S0100, S0620, S1620, S2102]
 related: [S1724, S1921, S1922, S1925, S1926, S1927, S0045, S2105, S2106, S2144, S2145, S2260, S2263]
 proofs: [attacks/round30-structure/22-cell-closure.md]
 referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
-superseded_by:
+superseded_by: S4196
 tags: [Dicke, layer, multiplicity, cells, lower-bound, general-k, round30]
 statement_sha: d6e227d2a2edbcfe
 ---
@@ -38,3 +38,5 @@ Reading: for $M\le n^{2+\epsilon}$ the forced deep multiplicity on $\Omega((n/\l
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): application of S2102(b) to 1_{Lambda_k} and asymptotic multiplicity bound verified; upgraded with V^acell bounds in S2263. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Overclaimed. At $\mu=4$ a non-flat $|T|=4$ cell gives only $s(4)=5$, not $\bar e(4)=4$, because the cutoff is not the true multiplicity. Every other $\mu$ and the Consequence stand. |
+- 2026-10-30 Referee N41, Overclaimed at $\mu=4$: cutoff cells give only $s(4)=5$. S4196 has exponent 5 there, otherwise unchanged. attacks/round36-referee/Y3-report.md.

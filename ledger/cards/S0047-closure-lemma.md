@@ -8,7 +8,7 @@ date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0041]
 proofs: [attacks/round24-k5/02-schur.md]
-referees: [attacks/round24-k5/06-referee-02.md]
+referees: [attacks/round24-k5/06-referee-02.md, attacks/round36-referee/referee-N35.md]
 tags: [exact, capture, technique]
 statement_sha: 4da601b6b4fddb4a
 ---
@@ -28,3 +28,4 @@ Proof: multiply a separating degree-$k$ polynomial by $\lceil\log_2|P|\rceil$ af
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N35.md`): Correct. Lemma 2.2 proves every clause: isolation, degree count, closure, monomial separation, cover bound. $h_U(k)$ is defined only in the pointer. |

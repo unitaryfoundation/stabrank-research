@@ -3,16 +3,16 @@ id: S3789
 aliases: [S3789]
 kind: lemma
 title: Weight-3 profiles of S3788 have no quadratic realisation
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2421, S3788]
+uses: [S3788]
 assumes: []
 concludes: []
 related: [S2463, S3792]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-7]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, single-flat, m6, reed-muller]
 lean:
@@ -39,3 +39,5 @@ The hypothesis $q_1\equiv0$ of the root is not needed.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2463(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. Both rank-5, $|Q_w|=5$ profiles give five disjoint non-zero degree-$\le2$ indicators, density $\ge5/4$. Row lists and $\sigma\oplus k_{3+j}$ rechecked. Consequences read off the table. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: S2421 was cited for the textbook distance of $\mathrm{RM}(2,m)$ only (attacks/round36-referee/referee-N16.md); edge dropped.

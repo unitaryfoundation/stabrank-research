@@ -3,7 +3,7 @@ id: S3825
 aliases: [S3825]
 kind: lemma
 title: Even-swap annihilation on weight-3 layer points of flats avoiding Lambda_0 and Lambda_1
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2723, S3826, S3827, S3828]
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
-referees: []
+referees: [attacks/round36-referee/referee-N88.md]
 superseded_by:
 tags: [dicke, layer-3, affine-flats, even-swap-annihilation, successor]
 lean:
@@ -42,3 +42,4 @@ Route 22, Theorem 4.1 clause 3 and first lines of proof (3). Checked by `attacks
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2723, clause 3.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. $r\ge w_0(\bar A)\ge2$ and $j+2p+r=3$ leave only $(j,p,r)=(1,0,2),(0,0,3)$; this gives the identity, and $w_{\min}\ge3$ kills $N_2^{\mathrm{odd}}$. |

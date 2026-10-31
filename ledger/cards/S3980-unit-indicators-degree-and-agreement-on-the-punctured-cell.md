@@ -3,7 +3,7 @@ id: S3980
 aliases: [S3980]
 kind: proposition
 title: Unit-modulus and unit-valuation indicators have relative-phase degree and agree with the layer on the punctured cell
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3164, S3163]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-51]
-referees: []
+referees: [attacks/round36-referee/referee-N95.md]
 superseded_by:
 tags: [round35, dicke, unit-modulus-indicator, reed-muller]
 lean:
@@ -36,3 +36,4 @@ Route 44 Theorem 5.1(1) and proof. Checked by referee R18.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of S3164(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N95.md`): Correct. S3972 gives an independent family of size $\rho\ge1$; S2620(1),(3) with $\mathcal S=\mu_4,R^\times$ give degree and support; S2621(1) gives agreement on the punctured cell. Only $I(T)\subseteq T$ is used. |

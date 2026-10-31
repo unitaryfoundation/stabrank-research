@@ -3,18 +3,18 @@ id: S2685
 aliases: [S2685]
 kind: theorem
 title: Subflat dimension and codimension-drop dichotomy for gap-1 and gap-2 3-cells via parity-hyperplane self-puncture
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S2142, S2240, S2242, S2341, S2342, S2401, S2420, S2421, S2680, S2681, S2682]
+uses: [S2142, S2341, S2342, S2420, S2680, S2681, S2682]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2422, S2687]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4123
 tags: [codimension-drop, 3-cell-dimension-bound, parity-hyperplane, self-puncture, reed-muller, round31, wave2]
 statement_sha: 3ce4362459eaa1b5
 ---
@@ -43,6 +43,10 @@ Combines the self-puncture laws [[S2681]] and [[S2682]] with subflat union bound
 
 Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Section 6 (Theorem 6.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N07.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Wrong. (1) second conjunct uses S2681(4c), which needs $H_{\ge e_1-2}$, but $d_4$ bounds only $H_{\ge e_3}$; (3) fails at $\delta=3$ with empty 2-cell. Examples E1, E2. |
+- 2026-10-30 Refuted, referee N07 examples E1, E2: sign lock and clause 3 fail as sealed. Successor S4123; attacks/round36-referee/Z5-report.md.

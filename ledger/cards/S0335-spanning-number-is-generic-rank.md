@@ -3,13 +3,13 @@ id: S0335
 aliases: [S0335]
 kind: theorem
 title: S(U) = max_{psi in U} chi(psi); generic product states phi_z^m attain S(m)
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0300]
 related: []
 proofs: [writeup/series/02_spanning_middle_layer.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N121.md]
 superseded_by:
 tags: [spanning, T-state]
 statement_sha: c739b23a11746ab9
@@ -31,3 +31,4 @@ Note 2, Theorems 1 and 3 and Corollary 2. Finitely many stabilizer states, so a 
 ## History
 
 - 2026-10-02 card created from Note 2 of the Dicke series.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N121.md`): Correct. Finite-union argument, the bound $m|\mathcal W_r|$ on exceptional $z$, and the $\mathbb Q(i)$-forms argument for transcendental $z$ all check, including the degenerate $U=0$. |

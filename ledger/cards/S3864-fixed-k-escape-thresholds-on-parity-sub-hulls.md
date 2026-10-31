@@ -3,14 +3,14 @@ id: S3864
 aliases: [S3864]
 kind: theorem
 title: fixed-k escape thresholds on parity sub-hulls for k = 3, 5, 7
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2620, S2621, S3760, S3764, S3765, S3767, S3768, S3770, S3772, S3860, S3863]
 related: [S2985, S3773, S3775]
 proofs: [attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N82.md]
 superseded_by:
 tags: [project-b, fixed-k, escape, parity-sub-hull]
 statement_sha: 3830f6f6ee312569
@@ -37,3 +37,4 @@ W2-E-note section 2. Route 35 Theorem 2.1 for the regimes, via the recard-35 car
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2985(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N82.md`): Correct. Each regime gives $D=0$, $2$ or $2(m-1)$ from the cited cards; $B=\emptyset$ feeds S3863; $d_0^*(0,k)=4,6,8$ and $d_0^*(2,k)=10,14,18$ recomputed by hand. |

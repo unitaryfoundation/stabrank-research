@@ -3,14 +3,14 @@ id: S2488
 aliases: [S2488]
 kind: theorem
 title: Pattern-complete and Kraft-slicable cells reduce L2 bound S2108 to single-flat law S2107
-status: proved
+status: stated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S0710, S2100, S2101, S2160, S2161, S2480, S2481, S3805, S3807]
+uses: [S0100, S0710, S2100, S2101, S2160, S2480, S2481, S3805, S3807]
 assumes: []
 concludes: []
-related: [S1908, S2107, S2108, S2109, S2260, S2485]
+related: [S1908, S2107, S2108, S2109, S2260, S2485, S4241, S4244]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
 referees: []
 superseded_by:
@@ -38,3 +38,4 @@ Shows that whenever a non-flat cell $\Omega_T$ contains an unpunctured $d_{\math
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: uses only the definition of $F_*$, no codimension or rank fact; point-anchored coset and slicing inside $F_*$ come from S3805, S3807.
+- 2026-10-31 Clause (3) lacks a bound on non-flat $|T|=5$ cells at $\mu\in\{6,7,8\}$: S2161 covers flat cells only. Clauses (1), (2) stand; attacks/round36-referee/Y8-report.md.

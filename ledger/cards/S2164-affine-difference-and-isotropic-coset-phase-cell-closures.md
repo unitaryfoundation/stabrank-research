@@ -3,17 +3,17 @@ id: S2164
 aliases: [S2164]
 kind: proposition
 title: Affine-difference phase-cell closure V^pcell and isotropic-coset closure V^icell
-status: refereed
+status: refuted
 priority: normal
 date: 2026-04-14
 round: attacks/round30-structure
 uses: [S0100, S0423, S0424, S0663, S0710, S0741, S1909, S2163]
 assumes: []
 concludes: []
-related: [S1908, S2160, S2220, S2221]
+related: [S1908, S2160, S2220, S2221, S4242]
 proofs: [attacks/round30-structure/25-single-flat-thin-cells.md]
 referees: [attacks/round30-structure/28-referee25-general-mu-cells.md]
-superseded_by:
+superseded_by: S4242
 tags: [phase-cell, isotropic-subspace, two-strand-chains, S1908, S1909]
 statement_sha: 5a629201018d100c
 ---
@@ -38,7 +38,11 @@ Characterises the two further refinements of `S2163`:
 
 - Proved in `attacks/round30-structure/25-single-flat-thin-cells.md` (Proposition 2.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N50.md`, under this card.
+
 ## History
 
 - 2026-04-14 created in round 30 by agent 4 (route 25).
 - 2026-10-15 refereed Correct by round 30 route 28 (attacks/round30-structure/28-referee25-general-mu-cells.md Section 1): proof and computational verification audited; extended to arbitrary subflat punctures in S2220 and real M=8 / mu <= 8 in S2221. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Wrong. Clause 1, first bullet fails: $B=\{1,(-1)^{x_1},(-1)^{x_1x_2}\}$ on $\mathbb F_2^2$, sub-cell $\{x_1=1\}$, $q_1\oplus q_3=x_2$ is affine. Clause 2's "all $q_l$ constant" also fails literally. |
+- 2026-10-31 Clause 1 first bullet and clause 2 'constant' refuted by attacks/round36-referee/referee-N50.md; size, isotropic ceiling and chains stand in S4242; attacks/round36-referee/Y8-report.md.

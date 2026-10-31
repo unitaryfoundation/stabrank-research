@@ -3,14 +3,14 @@ id: S3761
 aliases: [S3761]
 kind: lemma
 title: relative phase on a parity sub-hull is an anchored quadratic sign
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2620, S3760]
 related: [S2981, S3380, S3562]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N19.md]
 superseded_by:
 tags: [project-b, parity-sub-hull, anchor-difference]
 statement_sha: 5fb97e5fd3adbf11
@@ -41,3 +41,4 @@ This lemma is what a proof on a reduced index set needs. If $g_T^H=\sum_{l\in I}
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the relative-sign part of S2981(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Minor. Route asserts the sign and degree without deriving them, and the explicit formula is absent. Repaired by $i^{\lambda_{l_j}-\lambda_{l_1}}=i^{a_j}(-1)^{a_j\lambda_{l_1}}$ on the flat, checked at both parities. All clauses

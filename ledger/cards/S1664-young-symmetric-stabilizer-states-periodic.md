@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0001, S0041, S0373, S1663]
 related: [S0343, S1666, S1668, S1665]
 proofs: [attacks/round30-structure/03-symmetry-classes.md]
-referees: [attacks/round30-structure/12-referee-03.md]
+referees: [attacks/round30-structure/12-referee-03.md, attacks/round36-referee/referee-N86.md]
 superseded_by:
 tags: [symmetry, structure, Dicke]
 statement_sha: 7bc791378466737d
@@ -32,3 +32,4 @@ Route file Lemmas 2.1, 2.2, 2.4. Brute-force check of (a) at $m=6,7$ in [[S1661]
 
 - 2026-10-10 created in round 30 by route 03.
 - 2026-10-10 refereed Correct by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 3): (a) re-derived for every $m\ge3$ (supports, full-support form, the $E$ and $O$ pull-backs giving $(c,d)\in\{(0,0),(2,1)\}$ resp. $c=0$; count $18$ = round 15 Prop 1; interior 4-periodicity = round 15 Cor 2, "symmetric rays see $|x|$ mod 4"), brute force re-run at $m=6,7$; (b) the tensor-intersection step and (c) the slice-size dichotomy checked. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N86.md`): Minor. Route Lemma 2.2 assumes $m\ge5$, the card seals $m\ge3$; the same proof works, since Lemma 2.1 holds at $m\ge3$ and $2^{m-1}>2$. Also the coset case of $\langle\mathbf 1\rangle$ is skipped; repaired in Notes. |

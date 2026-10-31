@@ -3,15 +3,15 @@ id: S2102
 aliases: [S2102]
 kind: theorem
 title: truncated cell closure - restricting to intersections of at most mu deep pieces plus an exceptional set H_mu gives n-free dimension M + |H_mu| + mu binom(|W|, <= mu)
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0101, S0420, S0425, S0710, S0741, S0820, S0821, S2100, S2101]
-related: [S1722, S1723, S1902, S1908, S1922, S1925, S2104, S2161, S2162, S2163, S2260, S2262, S2263]
+related: [S1722, S1723, S1902, S1908, S1922, S1925, S2104, S2161, S2162, S2163, S2260, S2262, S2263, S4240]
 proofs: [attacks/round30-structure/22-cell-closure.md]
 referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
-superseded_by:
+superseded_by: S4240
 tags: [lattice, cells, multiplicity, truncation, enlargement, integral-rank, round30]
 statement_sha: 2d68235a31057f00
 ---
@@ -34,7 +34,13 @@ Comparison with [[S1722]] and [[S1922]]: those cards expand atom indicators via 
 
 `attacks/round30-structure/22-cell-closure.md` Section 2.2 (Theorem 2.1) and Section 2.3 (Corollary 2.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N48.md`, under this card.
+
 ## History
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.3): truncated Moebius sum g_{<= mu} outside H_mu(B) and shallow/deep split verified; unified with S2161-S2163 in S2260. Status set to refereed.
+- 2026-10-30 round 36 flag, not chased: referees N02 and N03 report $\bar e(4)=4$ looks below the matrix ceiling 5 on punctured cells.
+- 2026-10-30 round 36 flag, not chased: referee N41 builds $\epsilon_T(V)=5$ at $\mu=4$ by pulling an S0425 pattern back to $A\times\mathbb F_2$, so (a) and the last display of (b) lack a proof at $\mu=4$; S4196 uses only the first sentence of (b). See attacks/round36-referee/referee-N41.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N48.md`): Wrong. $e_\mu(V,B)\le\bar e(\mu)$ fails at $\mu=4$: a cutoff allows a non-flat $\lvert T\rvert=4$ cell with $\epsilon_T(V)=5$. Explicit 3-qubit family in Notes. |
+- 2026-10-31 Refuted at $\mu=4$ by attacks/round36-referee/referee-N48.md: $e_4(V,B)\ge5$ on an explicit 3-qubit family; successor S4240; attacks/round36-referee/Y8-report.md.

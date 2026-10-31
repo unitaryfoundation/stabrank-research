@@ -8,7 +8,7 @@ date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0041]
 proofs: [attacks/round24-k5/10-exact.md]
-referees: [attacks/round24-k5/11-referee-10.md]
+referees: [attacks/round24-k5/11-referee-10.md, attacks/round36-referee/referee-N63.md]
 tags: [exact, 2-adic, barrier]
 statement_sha: f526b8dac91ed320
 ---
@@ -28,3 +28,4 @@ Realises 06 Remark 06.3 (unit systems with $\le3$ entries per row force depth $2
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N63.md`): Minor. Prop 10.7 checked in full, with $L=2$ by hand. Needs $L\ge1$, as in the pointer: at $L=0$ one high piece cannot equal a $T$-flat indicator. |

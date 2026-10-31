@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0041, S0065, S1640]
+uses: [S0041, S1640, S4171]
 related: [S1642, S1643, S0316]
 proofs: [attacks/round30-structure/02-flat-layer-stability.md]
-referees: [attacks/round30-structure/09-referee-02.md]
+referees: [attacks/round30-structure/09-referee-02.md, attacks/round36-referee/referee-N53.md]
 superseded_by:
 tags: [Dicke, geometry, coding, stability, symmetry]
 statement_sha: 7c4d8d9b33d78881
@@ -32,3 +32,5 @@ Route file Theorem 1.2; checks as in [[S1640]].
 
 - 2026-10-10 created in round 30 by route 02.
 - 2026-10-10 refereed Correct by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`): every step re-derived ($\delta\le1$, $\frac\epsilon2-\frac\epsilon4$, codimension, $\sigma\ge\epsilon d/(k^2-k+4)$, slightly better than stated). Status set to refereed.
+- 2026-10-30 Lemma 2.1, every $k$, is S4171(1); attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N53.md`): Correct. Every clause follows from the split plus S1640(a); $\delta\le1$ and $\sigma(A)\ge\epsilon d/(k^2+4)$, unwritten in the route, each check in two lines. |

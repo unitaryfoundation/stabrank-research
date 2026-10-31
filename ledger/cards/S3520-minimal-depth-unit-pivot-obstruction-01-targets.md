@@ -2,13 +2,14 @@
 id: S3520
 slug: minimal-depth-unit-pivot-obstruction-and-zero-discrepancy-prohibition-01-targets
 kind: theorem
-status: proved
+status: refereed
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["01-depth", "unit-pivot-shift", "loopy-hypergraph", "shell-subtraction", "minimal-depth"]
-uses: [S2204, S2505, S2507, S2640, S3085, S3086]
+uses: [S2204, S2640, S3085, S3086, S2342]
 title: Minimal-depth unit-pivot obstruction and zero-discrepancy mode prohibition for 0/1 targets
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
+referees: [attacks/round36-referee/referee-N74.md]
 statement_sha: 0f0539f7f0a899c8
 related: [S0925]
 ---
@@ -32,3 +33,5 @@ By `S2640`, on any 2-cell $\Omega_{\{l_1, l_2\}}$ at shell $e \ge 3$, $c_{l_1}s_
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Minor: S2506(2)'s argument plus an (O3) clause for $\ge4$-cells; mod-$\varpi^3$ injectivity checked; S3085/S3086/S2640 cited for things they do not state Status unchanged.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: its proof redoes the S2506(2) argument in place and does not cite it as a step.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N74.md`): Minor. Every cell checked by (P) and (F): clause 2 holds for any basis, minimality unused. Repairs: "each coefficient" must exclude $v_\varpi(c_l)>0$; the route never derives "no cell with $|T\cap\mathcal C|=1$". |
+- 2026-10-31 Per attacks/round36-referee/referee-N74.md, the normal form $\alpha=u+\varpi^3\beta$ is S2342(1), which S2640 assumes without stating; S2505 and S2507 are never invoked.

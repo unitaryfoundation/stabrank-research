@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0100, S0820, S0822, S0986]
 related: [S0985, S0987, S0988, S0989, S1721, S1725]
 proofs: [attacks/round30-structure/06-log-enlargement.md]
-referees: [attacks/round30-structure/14-referee-06.md]
+referees: [attacks/round30-structure/14-referee-06.md, attacks/round36-referee/referee-N50.md]
 superseded_by:
 tags: [integral-rank, division, phases, round30]
 statement_sha: 1059ea720eac05a0
@@ -36,3 +36,4 @@ So the division lemma [[S0985]] has nothing to do with phases: they cost $O(n)$ 
 
 - 2026-10-10 created in round 30 by route 06.
 - 2026-10-10 refereed Correct by round 30 route 14 (`attacks/round30-structure/14-referee-06.md`, S1720 section). Re-derived: the pointwise values of $(\zeta-1)/\varpi$; $c/\varpi=-i\varpi c/2$; each phase level set is a quadric level set on a flat (ladder S0822); both directions of (ii) with their constants, $P+3\lfloor n/2\rfloor+4$ and $P^2$, and the weak-form exponents $C+2$ and $C^2+C$. `scripts/r30_06_check.py` was re-run. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. The identity, unit arithmetic, three ladders, both HL/DL implications and both weak exponents re-derived. |

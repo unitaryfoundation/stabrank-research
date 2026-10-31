@@ -3,18 +3,18 @@ id: S2668
 aliases: [S2668]
 kind: proposition
 title: "Small-E_max direct 2-adic closure and F2-polynomial carry-degree bound at fixed k = 3 and k = 5"
-status: refereed
+status: refuted
 priority: normal
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S0047, S0052, S0164, S0165, S2140, S2142, S2660]
+uses: [S0001, S0041, S0047, S0052, S2660]
 assumes: []
 concludes: []
 related: [S0045, S0351, S0622, S2148, S2346, S2669, S2670, S2671]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4121
 tags: [small-depth, carry-degree, 2-adic-closure, Dicke-state, k3, k5, round31]
 statement_sha: 236ea6cf49d652ba
 ---
@@ -40,6 +40,10 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 9 
 
 - `attacks/round31-argon/19-top-shell-valuation-induction.md` §9 (Proposition 9.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N06.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N06.md`): Wrong. $\chi(D^n_k)\ge\lvert L\rvert$ fails at $n=18$, $k=3$: $\lvert L\rvert=816$, $\chi\le408$. The $\Omega$ rate is false with S0041's $D_k$. $\lvert H_{\max}\rvert\ge2$ drops a hypothesis. |
+- 2026-10-30 Refuted, referee N06: the rank bound fails at $n=18$, $k=3$, and the rate is false. Successor S4121; attacks/round36-referee/Z5-report.md.

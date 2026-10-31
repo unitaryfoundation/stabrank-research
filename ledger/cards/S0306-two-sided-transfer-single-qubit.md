@@ -3,13 +3,13 @@ id: S0306
 aliases: [S0306]
 kind: theorem
 title: two-sided transfer, one qubit: c_T/3 <= c_psi <= 4 c_T, chi(T^m) <= 2 chi(psi^(3m)), chi(psi^m) >= chi(T^floor(m/3))/2
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0300, S0304, S0305]
 related: [S0302, S0307, S0023]
 proofs: [writeup/series/01b_converse_transfer.tex, "literature: mehraban2024quadratic and gosset2026state in writeup/series/refs.bib (the quadratic magic-state bound)"]
-referees: []
+referees: [attacks/round36-referee/referee-N70.md]
 superseded_by:
 tags: [T-state, transfer, converse, exponent]
 statement_sha: fd88d31da261cab4
@@ -30,3 +30,4 @@ Note 1b, Theorems 2 and 3. Lower half from [[S0305]] with $k=\lfloor m/3\rfloor$
 ## History
 
 - 2026-10-02 card created from Note 1b of the Dicke series.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Correct. All identities of the four lemmas recomputed by hand; $k$-choice, monotonicity and Fekete check; $\Omega(m^2/\log^2m)$ is arXiv:2411.04790v3 footnote 8 (for $\chi_\delta$, and $\chi\ge\chi_\delta$). |

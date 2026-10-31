@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S2142, S2240, S2420, S2421, S2620]
+uses: [S0001, S0004, S0041, S2620, S4090]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2422]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N05.md]
 superseded_by:
 tags: [dicke, outside-layer, zero-vanishing, reed-muller, full-high-web, venn-cell, round31]
 statement_sha: 427d20c72868bf6e
@@ -43,3 +43,6 @@ Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Secti
 ## History
 
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Correct. All three clauses follow from the pointwise identity on the cell, S2620 and S2420(1). |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: clause 2 uses S2420(1), which stands, so re-pointed to S4090; S2421 never invoked (attacks/round36-referee/referee-N05.md).
+- 2026-10-30 attacks/round36-referee/Z4-report.md: listed, never invoked (attacks/round36-referee/referee-N05.md). The Z2 line handles S2420 and S2421.

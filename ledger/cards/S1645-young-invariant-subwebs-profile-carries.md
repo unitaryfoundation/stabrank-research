@@ -7,8 +7,8 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0001, S0041, S0164, S0165, S0764]
-related: [S1640, S1641, S0316, S0765]
+uses: [S0001, S0041, S0164, S0764]
+related: [S1640, S1641, S0316, S0765, S4212]
 proofs: [attacks/round30-structure/02-flat-layer-stability.md]
 referees: [attacks/round30-structure/09-referee-02.md]
 superseded_by:
@@ -34,3 +34,4 @@ Route file Section 4.
 
 - 2026-10-10 created in round 30 by route 02.
 - 2026-10-10 refereed Correct by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`): the hypothesis used is exactly one group $G$ fixing every $s_j$, $j\in J'$, as a function (phase included, not up to a scalar); exactness of the decomposition and [[S0165]] are not used by the proof (S0165 only in the Description). Status set to refereed.
+- 2026-10-31 Edge S0165 dropped: proof is $G$-invariance of sub-sums; S0165 appears only in the Description; see attacks/round36-referee/Y5-report.md.

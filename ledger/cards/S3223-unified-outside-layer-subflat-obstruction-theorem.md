@@ -2,18 +2,19 @@
 id: S3223
 kind: theorem
 title: "Unified multi-pronged outside-layer subflat obstruction theorem across free-cone, swap-coset, and hull-pivot branches"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S2560, S2562, S2568, S2620, S2740, S2743, S2744, S2760, S2761, S2762, S2763, S2781, S2824, S2825, S2882, S4042]
+uses: [S0001, S0004, S2620, S2740, S2743, S2744, S2760, S2761, S2762, S2763, S2781, S2824, S2825, S2882, S4042, S3888]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149]
+related: [S0023, S0045, S0351, S0622, S2149, S4144]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, outside-layer-protrusion, free-cone, even-swap-coset, pivot-pinning, referee-synthesis]
+superseded_by: S4144
 statement_sha: 1b2658d8026dd4d6
 ---
 
@@ -32,6 +33,12 @@ Let $\mathbf{1}_{\Lambda_k} = \sum_{l=1}^M c_l \tau_l \mathbf{1}_{A_l}$ on $\mat
 
 Part (1) combines `S2824` and `S2825` with the sharpened relative-phase degree bound $\deg_{\mathbb{F}_2}(P_T^{\ne 0}) \le 3(m-1)$ of `S2620`/`S2781`. Part (2) combines `S2760`, `S2761`, and `S2762` with `S2620` on $E_{\mathrm{pair}}^{(0)}(x_0)$. Part (3) combines `S2740`, `S2743`, `S2744`, `S2882`, and `S2884` on $\mathcal{Q}_T \cong \mathbb{F}_2^{s_0}$. $\blacksquare$
 
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N10.md`, under this card.
+
 ## History
 
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: clause (3) uses S2884(1) only, now S4042; the forcing step is S2882(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Wrong. Clauses 2 and 3 drop the $|L|2^{T_*}$ term: with all other pieces points, $H=T$ and the forced $l'$ does not exist. Clause 1 holds. |
+- 2026-10-30 attacks/round36-referee/Z7-report.md: clauses 2, 3 drop the term $|L|2^{T_*}$ (attacks/round36-referee/referee-N10.md); clause 1 and the facts on the flats are S4144.

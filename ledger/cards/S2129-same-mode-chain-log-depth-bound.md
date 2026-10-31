@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0925, S1222, S0627, S1063, S2126, S2128, S2131, S1221, S2203]
 proofs: [attacks/round30-structure/23-cell-01-rank.md]
-referees: [attacks/round30-structure/27-referee23-poset-01-depth.md]
+referees: [attacks/round30-structure/27-referee23-poset-01-depth.md, attacks/round36-referee/referee-N64.md]
 superseded_by:
 tags: [S0925, same-mode-chain, logarithmic-depth-bound, rank-attainment, settles-S1222]
 statement_sha: 5889e0029ec4f090
@@ -42,3 +42,4 @@ Theorem 2.7 of `attacks/round30-structure/23-cell-01-rank.md`. Removes hypothesi
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.7): inductive doubling S_{k_0} >= 2^{k_0} beta_0 and logarithmic depth bound verified. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N64.md`): Minor. Follows from S2127. The depth step needs a three-line repair for blocks with an empty cell; $M$ must be read as the piece count. |

@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2621, S3562, S3761, S3762, S3981, S3992]
+uses: [S2621, S3761, S3762, S3981, S3992, S4282]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
@@ -40,3 +40,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 - 2026-10-30 attacks/round35-repair/recard-35-report.md: $\hat q_{1j}$ is as on S3562, the polynomial of S3761 in the integer-exponent convention; the script checks S3762 in that synthetic model; stays proved, with the review's restatement.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: computation auditing clause (2) of S3164, now S3981.
 - 2026-10-30 attacks/round35-repair/W2-K-report.md: S3182 here means S3182(1), now S3992; item 1 audits clause 1 identities only.
+- 2026-10-31 Round 36: audits S3562 part 1 and the nullvector law with the sign of S3761, the script's convention; both stand; re-pointed to S4282; attacks/round36-referee/Y12-report.md.

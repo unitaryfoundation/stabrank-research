@@ -3,7 +3,7 @@ id: S3965
 aliases: [S3965]
 kind: lemma
 title: Hull zero-support even-swap subflat chain and singleton layer pinning
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3143, S3966, S2763]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, zero-support-even-swap, singleton-pinning]
 lean:
@@ -41,3 +41,4 @@ Route 43, section 4, Theorem 4.1(2). Referee: `attacks/round35-repair/referee-R1
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from clause (2) of S3143.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N76.md`): Correct. Items 1-4 checked: $\sum_w r_w = k - r_1(B)$; S3964 and S2821(1) give the chain into $E^{(0)}_{\ker}$; $u$ even and disjoint from $\mathrm{supp}(x_0)$ gives item 3; $x_0 \notin A_{l'}$ gives item 4. |

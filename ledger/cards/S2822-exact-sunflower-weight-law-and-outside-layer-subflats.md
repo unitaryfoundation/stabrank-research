@@ -4,12 +4,12 @@ aliases: [S2822]
 kind: theorem
 title: "Exact Hamming weight law on anchored sunflowers in Dicke layer hulls and 100-percent outside-layer sunflower subflats"
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N11.md]
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2140, S2541, S2542, S2820]
+uses: [S4101]
 related: [S0338, S0351, S2823, S2824]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, layer-hull, sunflower, outside-layer-protrusion, affine-subflat]
@@ -41,3 +41,6 @@ Proved in `attacks/round31-argon/27-layer-hull-compression-k2-k3.md` (§3, Theor
 ## History
 
 - 2026-10-22 created in Round 31 Wave 2 by Agent 27.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N11.md`): Minor. Independence, weight law and all counts check by hand. Only slip: the chain $\bigcup_p\Lambda_{k+2pt_*}\subseteq A^{(k)}\setminus\Lambda_k$ is literally false and means points of $F$. |
+- 2026-10-30 Only the definition of $A^{(k)}$ is used (N11), now S4101. See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: listed, never invoked; only the definition of $A^{(k)}$ is used (attacks/round36-referee/referee-N11.md).

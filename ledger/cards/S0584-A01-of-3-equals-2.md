@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-06
 round: attacks/round28-amax
-uses: [S0100, S0183, S0392, S0421, S0583, S0585]
+uses: [S0100, S0392, S0421, S0583, S0585, S4220]
 related: [S0386, S0182, S0588]
 proofs: [attacks/round28-amax/03-target-relative.md]
 referees: [attacks/round28-amax/06-referee-r28.md]
@@ -32,3 +32,4 @@ Lower bound: both rank-attaining spans of $u'\otimes u'$ have depth $2$ ([[S0583
 
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`); the upper bound is [[S0183]] (unrefereed), the lower bound is [[S0583]] (refereed the same day).
+- 2026-10-31 Edge S0183 re-pointed to S4220: the upper bound is $a_{\max}\le2$ in dimension at most 3; see attacks/round36-referee/Y6-report.md.

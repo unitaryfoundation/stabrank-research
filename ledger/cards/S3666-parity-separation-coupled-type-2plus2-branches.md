@@ -3,7 +3,7 @@ id: S3666
 aliases: [S3666]
 kind: theorem
 title: Linear-parity separation of coupled Type 2+2 branches with e_eff >= e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3327, S3321, S3329]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N73.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus2, parity-injectivity, affine-subflat]
 lean:
@@ -41,3 +41,4 @@ Type $(4)$ is excluded, and not by oversight: at $e_{\mathrm{eff}} = e - 1$ the 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3327.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. The case split in note section 3 covers every realized $b'$ including shallow ones: each case has $b'$ share $c_{12}$, so $e_{\mathrm{eff}}(b') = e_{\mathrm{eff}}(b)$ and S3665 applies. Both counts recheck. |

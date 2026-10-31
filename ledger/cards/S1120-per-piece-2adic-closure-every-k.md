@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0047, S0052]
+uses: [S0004, S0041, S0047, S4170]
 assumes: []
 concludes: []
 related: [S0620, S0054, S1121]
@@ -38,3 +38,4 @@ The global depth $e$ of Theorem 4.2 cancels, so the exemption condition is per p
 
 - 2026-10-10 created in round 29 by route 26.
 - 2026-10-10 refereed Correct by round 29 route 28 (`attacks/round29-depth/28-referee-26.md` §1: proof of 04 Thm 4.2 re-derived without rescaling; the exemption needs only $A_l\subseteq U$, so it is per piece and simultaneous; threshold and cap $T_l$ checked, also by brute force in `scripts/r29_28_check.py`). Remark 1.2 there: integrality of valuations allows the cap $a+k+\lfloor k\delta_l/2\rfloor$ at $k\ge3$ (same at $k=2$). Status set to refereed.
+- 2026-10-30 $k\ge2$: S4170(3) with $E$ the exempt union; attacks/round36-referee/Y1-report.md.

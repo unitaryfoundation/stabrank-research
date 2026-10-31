@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0623, S3220, S3744]
+uses: [S0623, S3744, S4147]
 assumes: [S3745]
 concludes: [S0622, S0023]
 related: [S3552, S3551]
@@ -34,3 +34,4 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3746.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3552.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: uses only $D_k(T_*)=O_k((\log n)^k)$, clause 1 of S3220, which stands as S4147(1).

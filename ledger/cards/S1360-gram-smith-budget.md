@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0100, S0103]
+uses: [S0100, S4180]
 assumes: []
 concludes: []
 related: [S0101, S0340, S0348, S1365]
@@ -37,3 +37,4 @@ Cauchy-Binet plus the fact that for $z\in\mathbb Z[i]\setminus0$ the norm $|z|^2
 
 - 2026-10-10 created in round 29 by route 38.
 - 2026-10-10 refereed Correct by round 29 route 39 (`attacks/round29-depth/39-referee-38.md` §S1360: Cauchy-Binet, $v_2(N z)=v_{1+i}(z)$, $\ell(B)=\min_Xv(\det S[X])$ as the $M$-th determinantal divisor over the DVR (per-basis form of [[S0103]], minimum attained at a lattice-maximal basis by [[S0101]]), both Hadamard bounds, sharpness at $B_1^{\otimes n}$ ($n\le6$) and the Pauli-$Z$ basis ($n\le3$) re-checked exactly with `scripts/r29_39_gram.py`; route 38's script assertions re-run). Status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: the chain $e^{\min}\le a_{\max}\le\ell(V)$ stands, and the minimum runs over the nonsingular set $\mathcal X$; see attacks/round36-referee/Y2-report.md.

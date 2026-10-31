@@ -2,14 +2,15 @@
 id: S3501
 title: Pure-CZ simultaneous full-support reduction theorem with isotropic dichotomy
 kind: theorem
-status: proved
+status: deprecated
 priority: high
 tags: [dicke, clifford, stabilizer-rank, walsh-hadamard, full-support]
-uses: [S2320, S2321, S2322, S3500]
+uses: [S2320, S2322, S3500]
 related: [S2323, S2545, S0001, S0004]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4284
 statement_sha: 4b831a5ec43e1006
 ---
 
@@ -32,3 +33,6 @@ By `S2320` and `S2321`, $2^{t(H^{\otimes n} D_B |s\rangle)} = 1 + \sum_{[a,b] \i
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13): verdict Minor: claims 1-2 verified; claim 3 should assume the $s_l$ decompose $D^n_k$; counting identity is S2322's Status unchanged.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Overclaimed. Claim 3 omits the hypothesis that the Dicke state lies in the span of the $s_l$, and $k$ is unbound. The route proves only the span of the $H^{\otimes n}D_Bs_l$. Claims 1, 2 and the inequality hold. |
+- 2026-10-31 Per attacks/round36-referee/referee-N97.md, S2321 is never invoked: $\mathrm{Alt}_n$ needs S3500, and the count is in S2322's Description.
+- 2026-10-31 Round 36: Overclaimed (attacks/round36-referee/referee-N97.md): the Dicke clause lacked a span hypothesis and left $k$ unbound; corrected in S4284, see attacks/round36-referee/Y12-report.md.

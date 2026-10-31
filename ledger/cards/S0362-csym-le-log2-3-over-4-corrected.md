@@ -3,13 +3,13 @@ id: S0362
 aliases: [S0362]
 kind: theorem
 title: S(n) <= 4 * 3^((n-3)/4); c_T <= c_sym <= log2(3)/4 = 0.3962; every symmetric vector has rank <= 4 * 3^((n-3)/4)
-status: proved
+status: refereed
 date: 2026-10-03
 round: attacks/dicke-program
 uses: [S0001, S0300, S0304, S0330, S0332, S0333]
 related: [S0006, S0304, S0331]
 proofs: [writeup/series/02e_spanning_beyond_13.tex, attacks/dicke-program/proofs/spanning_search/RESULTS.md]
-referees: []
+referees: [attacks/round36-referee/referee-N121.md]
 superseded_by:
 tags: [spanning, T-state, upper-bound, exponent]
 statement_sha: 17e597cc997d5b08
@@ -31,3 +31,4 @@ Note 2e, Corollaries 4 and 5: iterate the lift [[S0330]] from the base cases [[S
 ## History
 
 - 2026-10-03 card created as the corrected statement of [[S0331]]: the clause $<1.755\times2^{0.39624n}$ is dropped, since $\log_2(3)/4=0.3962406\ldots>0.39624$ makes it false for $n$ in the hundreds. Everything else is unchanged, and the proof pointers carry over.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N121.md`): Correct. Base values against $2.31,3.04,4,5.26$ plus $S(n+4)\le3S(n)$ give the uniform bound; all ten table entries recomputed, and they follow from [[S0330]] and [[S0333]] without the certificates. |

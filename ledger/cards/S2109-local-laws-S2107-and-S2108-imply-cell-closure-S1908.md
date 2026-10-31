@@ -12,7 +12,7 @@ assumes: [S2107, S2108]
 concludes: [S1908]
 related: [S0131, S0425, S1100, S1726, S2161, S2162, S2163, S2221, S2260, S2261]
 proofs: [attacks/round30-structure/22-cell-closure.md]
-referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
+referees: [attacks/round30-structure/30-referee22-acell-pipeline.md, attacks/round36-referee/referee-N50.md]
 superseded_by:
 tags: [reduction, cells, multiplicity, single-flat, log-law, round30]
 statement_sha: 149ae18bf149a371
@@ -34,3 +34,5 @@ By [[S2101]](ii), $r(V,V^{\rm cell})\le\max\big(\max_{T\ \text{non-flat}}\epsilo
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): reduction (L1)+(L2) => S1908 verified. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. S2101(ii) with S2107 on flat cells, S2108 on non-flat cells; converse takes a single-flat basis, where $V^{\rm cell}=V$, $\mu=M$. |
+- 2026-10-31 The forward implication is vacuous now that S2108 is refuted, per `attacks/round36-referee/Y8-report.md`.

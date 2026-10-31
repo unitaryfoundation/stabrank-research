@@ -3,17 +3,17 @@ id: S2421
 aliases: [S2421]
 kind: theorem
 title: Reed-Muller dense-cell extension theorem bridging punctured cells to full flats
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0420, S0425, S2142, S2240, S2420]
 assumes: []
 concludes: []
-related: [S2107, S2108, S2143, S2144, S2161, S2162, S2220, S2221]
+related: [S2107, S2108, S2143, S2144, S2161, S2162, S2220, S2221, S4091]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#thm-21, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4091
 tags: [dicke, reed-muller, venn-cell, punctured-cell, single-flat, smith-exponent]
 statement_sha: 236291c56801a904
 ---
@@ -36,6 +36,10 @@ Bridges punctured Venn cells (`S2108` L2) to full affine flats (`S2107` L1) when
 
 Proved in `attacks/round31-argon/07-repair-s2144-outside-layer-carry.md` (Section 2, Theorem 2.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N02.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by Agent 07.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N02.md`): Wrong. Clause 3 treats $a_{\max}(V_T)$ as an $L_B$ exponent, but S0100 defines it over $L_S(V_T)$. Example: $c_1=c_2=1/2$ on $1,(-1)^{x_1}$ has $a_{\max}=0$, depth 2. Clauses 1, 2 proved. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: clause 3 reads $a_{\max}$ as an $L_B$ exponent (example in attacks/round36-referee/referee-N02.md); clauses 1, 2 and the corrected clause 3 are S4091.

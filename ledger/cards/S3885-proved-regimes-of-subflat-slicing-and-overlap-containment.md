@@ -3,16 +3,16 @@ id: S3885
 aliases: [S3885]
 kind: theorem
 title: Proved regimes of subflat slicing on a flat and the overlap containment of its discrepancy locus
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S2880, S3021, S3881, S3882, S3886, S3797]
+uses: [S2880, S3881, S3882, S3886, S3797, S4119]
 assumes: []
 concludes: []
 related: [S3025, S3023, S3024, S3883, S3884]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-2]
-referees: []
+referees: [attacks/round36-referee/referee-N78.md]
 superseded_by:
 tags: [round35, dicke, pair-hub, triple-hub, subflat-closure]
 lean:
@@ -48,3 +48,6 @@ Proof: (a) is the first display of S3021(2), (b), (c) are S3881, S3882, (d) is S
 
 - 2026-10-30 created in round 35 by agent W2-F, so that S3026, S3027, S3029 do not depend on S3023(2b).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: notation only.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: regime (a) is the first display of S3021(2), which stands as the first display of S4119(2).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N78.md`): Correct. (a)-(d) are S4119(2), S3881, S3882, S3886 verbatim; containment holds on every flat: full and proper deep sectors are disjoint, and full pieces contain $F$. |
+- 2026-10-31 Per attacks/round36-referee/referee-N78.md, S0001 is listed and never invoked.

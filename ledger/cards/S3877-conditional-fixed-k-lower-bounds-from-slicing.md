@@ -3,14 +3,14 @@ id: S3877
 aliases: [S3877]
 kind: theorem
 title: conditional fixed-k lower bounds from ambient-refined layer slicing
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0041, S0047, S3000, S3870, S3876]
 related: [S3005, S0351, S0045, S0622, S0623]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md#thm-71, attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N92.md]
 superseded_by:
 tags: [project-b, fixed-k, conditional]
 statement_sha: 3e7e32edb3eba140
@@ -40,3 +40,4 @@ W2-E-note section 8. Route 36 Theorem 7.1(2). R12, note on S3005.
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3005(2).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N92.md`): Correct. Both parts follow from S3000(3) and S3876; the rates and $|\mathcal P|\le\binom M2$ check. |

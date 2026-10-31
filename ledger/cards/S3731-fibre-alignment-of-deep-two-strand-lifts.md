@@ -3,17 +3,17 @@ id: S3731
 aliases: [S3731]
 kind: theorem
 title: fibre alignment of deep two-strand lifts - all pieces through a point share one vertical fibre, with common size 2^d = |sigma_l|^2
-status: proved
+status: refuted
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0662, S1541, S2280, S2281, S2282, S3728, S3729]
 assumes: []
 concludes: []
-related: [S3533, S3534, S1546, S1322]
+related: [S3533, S3534, S1546, S1322, S4294]
 proofs: [attacks/round35-repair/succ-14-note.md]
 referees: []
-superseded_by:
+superseded_by: S4294
 tags: [lossless-lifts, vertical-fiber, fiber-alignment, two-strand-chain, round35]
 lean:
 statement_sha: 610c3ecb964fce39
@@ -33,6 +33,10 @@ This is not a global trivialisation: an affine section through all fibres, as as
 
 `attacks/round35-repair/succ-14-note.md`, Section 6. New in this repair note; not in route 14. Needs a referee.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N72.md`, under this card.
+
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Wrong. Example K: on $F^0_a\times\{0\}$, $F_{u^0}(x)=\{0\}$ but $F_{B^0_a}(x)=\mathbb F_2$, and $\sigma_{u^0}=1$, $\sigma_{B^0_a}=2$. |
+- 2026-10-31 Example K, attacks/round36-referee/referee-N72.md: fibres of $u^0$ and $B^0_a$ differ. S4294 keeps both clauses under support preservation. attacks/round36-referee/Y13-report.md.

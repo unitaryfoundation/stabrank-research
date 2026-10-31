@@ -9,12 +9,12 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S0030, S2140, S2541, S2820, S2822, S2841, S2843]
+uses: [S4150]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-11]
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N66.md]
 tags: [dicke, sunflower, W-state-pullback, ambient-pullback, multi-cell, Z4-quadratic-phase, round32]
 statement_sha: 755c9066540b6810
 ---
@@ -44,3 +44,7 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-26: Created in Round 32 (branch `krypton`) by Agent 06.
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06); every step checked. Remark: weight identity and carry-free $\mathbb Z_4$ pullback checked coefficient by coefficient; uses padded
 - 2026-10-30 attacks/round35-repair/W2-I-report.md: the proof repeats the one-line argument and S2841 is in `uses`; the drop is required, since S3950 uses S3360 and keeping S3120 is a cycle.
+- 2026-10-30 Sealed text and route 06 section 1 use no layer hull; the edge came from S3120. See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 Uses the form $\widetilde B_l$ of S2843(1), which stands in S4150(1); attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N66.md`): Minor. All clauses recomputed, including the $\mathbb{Z}_4$ formula. Symbols $a_u, B_{uv}, \widetilde{B}_l, W_l$ are not defined in the sealed text. Route's "or 0 if $\widetilde{W}_l = \emptyset$" was dropped. |
+- 2026-10-31 Per attacks/round36-referee/referee-N66.md, these are never invoked by Theorem 1.1, which is exactly the sealed Statement; S0030 belongs to Theorem 1.2 only.

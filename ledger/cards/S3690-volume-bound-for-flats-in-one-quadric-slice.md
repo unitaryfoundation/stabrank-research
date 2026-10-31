@@ -3,7 +3,7 @@ id: S3690
 aliases: [S3690]
 kind: lemma
 title: Volume bound for flats inside one quadric slice of a subflat of A_12
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3343, S3683, S3684]
 proofs: [attacks/round35-repair/succ-05b-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N87.md]
 superseded_by:
 tags: [symplectic-rank, quadric-atom, cover-bound, round35]
 lean:
@@ -45,3 +45,4 @@ Parts 1 and 3 of S3343 have no card here: part 1 is [[S3683]] at $m = 4$, and th
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05b, as successor of S3343 part 2.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Correct. S2860(4) applied to $F$ gives $|F|\le2^{d_{12}-r_{12}}=2^{c-r_{12}}|B|$; then count. |

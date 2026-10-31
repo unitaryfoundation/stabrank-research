@@ -8,12 +8,12 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0065, S2142, S2303, S2420, S2421, S2422, S2545, S2881]
+uses: [S0001, S2142, S2303, S4090, S4092, S4103, S4171]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-3, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N14.md]
 tags: [dicke, full-support-sector, sinha-lovitz, reed-muller, downward-induction, round31]
 statement_sha: efe91a45eed9fe93
 ---
@@ -42,3 +42,8 @@ Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Sectio
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N14.md`): Minor. All clauses check. Repaired the degree citation in (1) and the dropped ceilings in the sum of (3). |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1) and compares with S2422(2), now S4090, S4092; the route's S2421(1) means Reed-Muller distance only, so that edge is dropped.
+- 2026-10-30 Uses the support bound on subflat $F$, now S4103(3)(a). See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 N14: S2881 and S0047 are never invoked, attacks/round36-referee/Z9-report.md.
+- 2026-10-30 $|F\cap\Lambda_k|\le D_k(d)$ is S4171(1); attacks/round36-referee/Y1-report.md.

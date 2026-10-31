@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0100, S0101, S0103, S0700, S0701]
+uses: [S0100, S0101, S0700, S0701, S4180]
 assumes: []
 concludes: []
 related: [S0169, S0708]
@@ -37,3 +37,4 @@ By the hereditary clause of [[S0101]], $L_S(V)=L_{B'}\oplus L_{B''}=L_S(W')\oplu
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 2): coefficient embedding, $Q(\mathrm{span}B')\cong Q_{B'}$, $Q_{B'}\cap Q_{B''}=0$, two-sided bound and additivity of length ($\ell(G)$ = $R$-length) re-derived. Status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only the exponent and length of $L_V/L_S(V)$ are used, no Hadamard sum; see attacks/round36-referee/Y2-report.md.

@@ -3,7 +3,7 @@ id: S3721
 aliases: [S3721]
 kind: lemma
 title: disjoint exact local phantom subsets delete from the cell equation
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3521, S3160]
 proofs: [attacks/round35-repair/succ-14-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N72.md]
 superseded_by:
 tags: [phantom-clusters, m-cells, local-cancellation, round35]
 lean:
@@ -34,3 +34,4 @@ Successor of clause (2) of [[S3521]], which is true; it is restated without the 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Correct. Subtraction on $\Omega$; disjointness is all that is used. |

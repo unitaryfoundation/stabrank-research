@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0001, S0820]
 related: [S0821, S0832, S1483, S1700, S1706]
 proofs: [attacks/round30-structure/05-approx-degree-linear.md]
-referees: [attacks/round30-structure/11-referee-05.md]
+referees: [attacks/round30-structure/11-referee-05.md, attacks/round36-referee/referee-N98.md]
 superseded_by:
 tags: [approximate-degree, integral-rank, relaxed, round30]
 statement_sha: 5712cee8bcccb040
@@ -32,3 +32,4 @@ If $f=\sum_{i\le K}r_is_i$ with $r_i\in R$ and unit-entry states $s_i$ on flats 
 
 - 2026-10-10 created in round 30 by route 05.
 - 2026-10-10 refereed Correct by round 30 route 11 (`attacks/round30-structure/11-referee-05.md` Section 6): reduction modulo $\varpi$ ($\mu_4\equiv1$), the dropped-flat measure $\le K'2^{-s-1}\le\epsilon/2$ and the exact degree of the kept part re-derived ($f=0$ trivial). Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N98.md`): Minor. Reduction mod $\varpi$ and truncation check; dropped measure $\le\epsilon/2$. Only slip: $f=0$ gives $\rho_2=\chi_R=0$ and $\log_20$; with $\deg0=-\infty$ that case is trivial. |

@@ -3,7 +3,7 @@ id: S4030
 aliases: [S4030]
 kind: theorem
 title: Active-cell Kraft covering law and low-codimension partner on flat-closed cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2622, S3163]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md#thm-31, attacks/round35-repair/referee-X4.md]
-referees: []
+referees: [attacks/round36-referee/referee-N33.md]
 superseded_by:
 tags: [kraft-sum-rule, active-cell, flat-closed, successor]
 lean:
@@ -41,3 +41,4 @@ Route 44 Theorem 4.1(3) (S3163) repeats this proof with $\psi_{\mathrm{rel}}(\rh
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-A as successor of clause 1 of S2622.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. S2621(2) minus two quarter-terms; union bound; averaging; flat-closure gives codim $\ge1$. Case $L=\emptyset$ checked. |

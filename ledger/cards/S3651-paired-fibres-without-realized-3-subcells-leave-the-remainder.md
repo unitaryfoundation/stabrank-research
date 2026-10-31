@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S0052, S0420, S0425, S2240, S2260, S2462, S2682, S2940, S2941, S2952, S3640, S2400]
+uses: [S0041, S0047, S0420, S0425, S2240, S2260, S2462, S2682, S2940, S2941, S2952, S3640, S2400, S4170]
 assumes: []
 concludes: []
 related: [S3284, S3302, S3640, S3641, S2943, S2954, S2955]
@@ -39,3 +39,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 3, Theorem 3.1.
 
 - 2026-10-30 created in round 35 by agent succ-0203. Sound part of S3284(2)(iv) and S3302(3).
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: the Description uses S2344(1),(2), both of which are S2400(1),(2); the Statement does not cite S2344.
+- 2026-10-30 $k\ge2$: reruns the pairing, S4170(3); attacks/round36-referee/Y1-report.md.

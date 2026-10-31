@@ -3,13 +3,13 @@ id: S0312
 aliases: [S0312]
 kind: theorem
 title: c*_1 = 1/2, c*_2 <= 3/16, c*_3 <= 1/12, c*_4 <= 9/256, c*_5 <= 1/64, c*_6 <= 27/4096
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0309, S0310, S0030]
 related: []
 proofs: [writeup/series/06d_layer_constants.tex, writeup/series/06_second_layer.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
 tags: [Dicke, layer-constant, upper-bound, tiling]
 lean: partial: Dicke.Layer.Tile16.tile16_stabRankP_eq_three, Dicke.Layer.Tile16.tile16Edges_card, Dicke.Layer.Tile36.tile36_stabRankP_eq_three, Dicke.Layer.Tile36.tile36Edges_card, Dicke.Layer.Records.tile_4_stabRankP_le, Dicke.Layer.Records.tile4Edges_card, Dicke.Layer.Records.tile_5_stabRankP_le, Dicke.Layer.Records.tile5Edges_card, Dicke.Layer.Records.tile_6_stabRankP_le, Dicke.Layer.Records.tile6Edges_card, Dicke.W.Pairing.w_theorem (the finite statements behind every value: the sixteen-edge tile has rank exactly 3 and the thirty-six-edge tile rank exactly 3, each by its explicit three-term decomposition checked by the kernel and a slice lower bound; the k = 4, 5, 6 records tile16 * tile16, tile16 * tile36, tile16 * tile16 * tile16 are 4-, 5-, 6-uniform with 256, 576, 4096 edges and rank at most 9, 9, 27 by the product inequality; and chi(W_n) = ceil(n/2); the passage to c*_k through the limit of S0309 is not formalized)
@@ -33,3 +33,4 @@ Note 6d, Theorem 3, and Note 6, Theorem 2. $c^*_1=1/2$ is the $W$ theorem ([[S00
 - 2026-10-02 card created from Notes 6 and 6d of the Dicke series.
 - 2026-10-05 `lean:` field added (partial): the two tiles as witnesses, `lean/Dicke/Layer/Tile16.lean` and `lean/Dicke/Layer/Tile36.lean` (rank exactly 3 each, edge counts 16 and 36, axioms audited in `lean/Dicke/Layer/Audit.lean`).
 - 2026-10-05 `lean:` field extended: the k = 4, 5, 6 records as joins of the tiles, `lean/Dicke/Layer/Records.lean` (edge counts and rank bounds, through the product inequality of `lean/Dicke/Layer/Product.lean`).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. Both tile identities recomputed weight by weight; edge counts 16, 36; ranks 3 by slices to $W_6$, $D^7_3$; the three products are right. |

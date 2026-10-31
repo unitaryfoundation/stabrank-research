@@ -13,7 +13,7 @@ concludes: []
 related: [S0745, S0828, S0744, S1926, S2144, S2145, S2147, S2243, S2244]
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#thm-41]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md]
-superseded_by: S2244
+superseded_by: S4064
 lean:
 statement_sha: 79e140be6895b9a4
 ---

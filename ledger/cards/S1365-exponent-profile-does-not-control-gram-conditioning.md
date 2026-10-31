@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0100, S0110, S1360]
+uses: [S0100, S1360, S4181]
 assumes: []
 concludes: []
 related: [S0123, S0124, S0125, S0340, S0726]
@@ -35,3 +35,4 @@ statement_sha: 341963e8dd39e672
 
 - 2026-10-10 created in round 29 by route 38.
 - 2026-10-10 refereed Correct after fixes by round 29 route 39 (`attacks/round29-depth/39-referee-38.md` §S1365; exact checks `uv run --with numpy python scripts/r29_39_gram.py 6`: $\lambda_{\min}=(1-2^{-1/2})^n$ and $\ell(B)=0$ for $n\le6$; sieve pairs at $d=2,4,6$). Fixes before first build. Statement (ii): "for every even $d\ge2$" made "for every even $d\ge4$", because at $d=2$ the claim $a_{\max}(V)=2$ is false ($a_{\max}=0$). Last clause: "large lattice depth does not force small $\lambda_{\min}$" made "positive lattice depth ...", since only $a_{\max}=2$ is proved. Description: the $d=2$ exception and the tensor-power remark added; S0123, S0124, S0125 added to `related`. Status set to refereed.
+- 2026-10-30 Edge S0110 re-pointed to S4181: clause (iii) at bent $q$, $d\ge4$, where neither $q$ nor $q+1$ is a product; see attacks/round36-referee/Y2-report.md.

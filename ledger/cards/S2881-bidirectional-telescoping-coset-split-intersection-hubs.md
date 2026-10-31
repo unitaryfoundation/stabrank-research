@@ -3,18 +3,19 @@ id: S2881
 aliases: [S2881]
 kind: theorem
 title: Bidirectional telescoping coset split on intersection hubs - outer tuple annihilation and inner full-support collapse
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0543, S2242, S2342, S2360, S2525]
+uses: [S0001, S0543, S2242, S2342, S2360]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346, S2880]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-2, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, telescoping-coset, intersection-hub, full-support-collapse, zero-dilution, round31]
+superseded_by: S4160
 statement_sha: 434ed111a2563062
 ---
 
@@ -36,7 +37,11 @@ Establishes the dual action of the telescoping coset partition $F = A_* \sqcup \
 
 Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Section 2 (Theorem 2.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N14.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: the zero-loss clause is the multiplication by $\mathbf 1_{A_*}$ in its own proof of (1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N14.md`): Wrong. Tail of clause 3: with $\zeta_{12}$ the constant on $A_*$ and $A_*$ off the active cell, $c_{l_1}+c_{l_2}\zeta_{12}\notin\varpi^{-e_{\mathrm{sh}}}R$ (explicit $n=4$, $k=2$). True only for the S2242 atom phase. |
+- 2026-10-30 Tail of clause 3 false: $n=4$, $k=2$, $A_*$ off the active cell (attacks/round36-referee/referee-N14.md); the rest stands as S4160, attacks/round36-referee/Z9-report.md.

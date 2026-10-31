@@ -3,7 +3,7 @@ id: S2746
 aliases: [S2746]
 kind: computation
 title: "Exact computational verification of Z4 lower-shell phase reconstruction, 3-term vanishing pinning, and degree-2 incidence bounds at k = 3 and k = 5"
-status: refereed
+status: deprecated
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: normal
 created: 2026-10-22
@@ -15,6 +15,7 @@ uses: [S2740, S2741, S2742]
 related: [S2743, S2744, S2745]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, scripts/r31_23_lower_shells_check.py, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, computation, z4-quadratic-phase, lower-shell-pinning, degree-2-incidence, round31]
+superseded_by: S4135
 statement_sha: 385f769f6c5a1b3a
 ---
 
@@ -36,3 +37,5 @@ Computational verification of [[S2740]], [[S2741]], and [[S2742]] under `scripts
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 23.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N08.md`): Overclaimed. Clause 2's triples vanish by construction, so nothing is tested; clause 3 tests $k=3$ only when $P(0)=0$; S2742 has no $\mathbb F_2$ identity. No failure found; not rerun. |
+- 2026-10-30 Round 36 N08: Overclaimed, clause 2 tests nothing and clause 3 tests k=3 only when $P(0)=0$; S4135 states the scope; attacks/round36-referee/Z6-report.md.

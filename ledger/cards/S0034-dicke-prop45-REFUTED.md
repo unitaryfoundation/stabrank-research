@@ -9,7 +9,7 @@ round: writeup/dicke
 uses: [S0001, S0004]
 proofs: [writeup/dicke/main.tex]
 referees: [attacks/README.md]
-superseded_by: S0035
+superseded_by: S0371
 tags: [Dicke, refuted]
 statement_sha: 2acd6d6e36efc2aa
 ---

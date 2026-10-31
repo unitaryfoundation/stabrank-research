@@ -3,14 +3,14 @@ id: S3863
 aliases: [S3863]
 kind: lemma
 title: a flat in a cell missing the low flats and the next overlap has dimension below the crossover
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2420, S2621, S3760, S3860]
+uses: [S2621, S3760, S3860, S4090, S3766]
 related: [S2983, S2985, S3864]
 proofs: [attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N82.md]
 superseded_by:
 tags: [project-b, terminal-cell, reed-muller]
 statement_sha: 5f293f24f0765665
@@ -37,3 +37,6 @@ W2-E-note section 2. Referee R11 notes on S2983, S2985.
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of the true part of S2983(3), S2985(2), S2985(3)(a).
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N82.md`): Minor. Proof complete: $F\subseteq C_T^H\setminus U_{\le T_*}$, S2621(1), S4090(1), S3860 persistence. Only slip: $\mathrm{Ov}_{m+1}(H)$ is defined neither in the setting nor in `uses`; S3766's $\ge r$ count is the reading need
+- 2026-10-31 Per attacks/round36-referee/referee-N82.md, S3766 is the only carded definition of $\mathrm{Ov}_r(H)$, and no listed card reaches it.

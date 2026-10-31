@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0041, S0060, S0820, S0821, S0822, S1722, S1723]
+uses: [S0041, S0060, S0820, S0821, S0822, S1722]
 related: [S1724, S1726, S0054, S0621, S0740, S1921, S1925]
 proofs: [attacks/round30-structure/16-layer-multiplicity.md]
-referees: [attacks/round30-structure/20-referee-16.md]
+referees: [attacks/round30-structure/20-referee-16.md, attacks/round36-referee/referee-N41.md]
 superseded_by:
 tags: [layer, multiplicity, integral-rank, shadow, round30]
 statement_sha: 77177cdbcc74199c
@@ -34,3 +34,5 @@ Strengthens [[S1724]] (which has $\mu$ = the maximum over all points and all pie
 
 - 2026-10-10 created in round 30 by route 16.
 - 2026-10-10 refereed Correct after fix by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 2). The Statement was corrected before the first build: the Consequence clause now assumes $0<\epsilon<k-2$ (without it the point-state decomposition of $\mathbf 1_{\Lambda_3}$, $\mu=0$, refutes it at $\epsilon=1$); the Description reading carries the same restriction. Re-derived: integrality of $t_W$ (so S1723(b) counts the deep web only, for integral targets), the truncated inclusion-exclusion off $H_\mu$, the S1722 count per intersection, the shadow lower bound S0821(ii) + S0060 and its clean constants ($a_N+2k\le k(\log_2n+2)$). Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Correct. Truncated sums agree off $H_\mu$, the error is integral on $H_\mu$, the count is S1722's; lower bound from S0821(ii) and S0060 with clean constants; Consequence re-derived, including the exclusion of $\mu=0$. |
+- 2026-10-30 Referee N41: the proof uses S1722's atoms and count. attacks/round36-referee/Y3-report.md.

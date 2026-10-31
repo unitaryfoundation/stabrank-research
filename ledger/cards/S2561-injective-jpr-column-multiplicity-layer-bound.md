@@ -2,10 +2,10 @@
 id: S2561
 kind: theorem
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: high
 tags: [dicke, affine-flats, parity-check-matrix, column-multiplicity, krawtchouk, layer-bound]
-uses: [S0047, S0740, S1640, S2560]
+uses: [S1640, S2560, S4171]
 related: [S1641, S2562, S2565, S2567, S2569]
 created: 2026-10-22
 updated: 2026-10-22
@@ -42,3 +42,9 @@ Fix $u \in \bar{A} \cap \Lambda_r(q_{\mathrm{nz}}(A))$. For each class $v \in \m
 
 **Part 2:** For $r = 0$, $0 \in \bar{A} \iff 0 \in A$, so $N_0^{\mathrm{odd}}(A) = \mathbf{1}_{0 \in A}$. For $r = 1$, a weight-1 vector $e_v \in \bar{A}$ satisfies $\bar{M} e_v = b \iff v = b$, so $N_1^{\mathrm{odd}}(A) = s_b(A)\mathbf{1}_{0 \notin A}$. If $0 \in A$, $\bar{A} = \bar{A}_0$ has minimum distance $\ge 3$ by [[S2560]](1), so $N_1(\bar{A}) = N_2(\bar{A}) = 0$. If $0 \notin A$, any $u \in \bar{A} \cap \Lambda_2$ consists of $\{v, w\}$ with $v + w = b$ ($v, w \notin \{0, b\}$); for each $v$, $w = v + b$ is unique, so $\sum_{\{v, w\}: v+w=b} s_v(A) s_w(A) \le \frac{s_{\max}(A)}{2} \sum_{v \notin \{0, b\}} s_v(A) = \frac{s_{\max}(A)}{2}(n - s_0(A) - s_b(A))$.
 For general $r \ge 1$, given any $(r-1)$-subset of $[n] \setminus C_0(A)$ choosing $i_1, \dots, i_{r-1}$ from distinct classes $v_1, \dots, v_{r-1}$, the $r$-th class $v_r = b + \sum_{t=1}^{r-1} v_t$ is uniquely determined and has at most $s_{\max}(A)$ elements; each $r$-tuple of classes is counted $r$ times, yielding $N_r^{\mathrm{odd}}(A) \le \frac{s_{\max}(A)}{r}\binom{n - s_0(A)}{r - 1}$. Alternatively, applying the distance-3 layer bound [[S0740]] (and [[S1640]](a)) to the reduced flat $\bar{A} \subseteq \mathbb{F}_2^{q_{\mathrm{nz}}(A)}$ of dimension $d_{\mathrm{code}}(A)$ gives $N_r(\bar{A}) \le D_{r-1}(d_{\mathrm{code}}(A)) + \frac{1}{r}\binom{d_{\mathrm{code}}(A)}{r-1}$, and multiplying by $s_{\max}(A)^r$ completes the proof. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Minor. Injection and all bounds hold. S0740 is not a distance-3 bound; the general-$r$ clause follows from the last clause of S1640(b), with $2^{d_{\mathrm{code}}}$ when $d_{\mathrm{code}}<r$. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S0740 is not a distance-3 bound, the last clause of S1640(b) is; S0065 Lemma 2.1 is the reference for $E_{2p}\le D_{2p}$ (attacks/round36-referee/referee-N04.md).
+- 2026-10-30 $E_{2p}\le D_{2p}$ is Lemma 2.1, S4171(1), as N04 says; attacks/round36-referee/Y1-report.md.

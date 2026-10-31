@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0727, S0624, S0625, S0633, S1122, S1142, S1143]
 proofs: [attacks/round30-structure/01-bounded-depth.md, scripts/r30_01_invert.py]
-referees: [attacks/round30-structure/10-referee-01.md]
+referees: [attacks/round30-structure/10-referee-01.md, attacks/round36-referee/referee-N55.md]
 superseded_by:
 tags: [Dicke, exact, 2-adic, exchange, general-k, lower-bound]
 statement_sha: 4f5fa51085362726
@@ -39,3 +39,4 @@ Reading: bounded exchange depth of the layer is the same as rank within a $(k\lo
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): inversion of [[S0620]] and every step of the clean form re-derived (also valid for real $e\ge0$, since $a_N<k\log_2n$ strictly); uniformity in $k$ confirmed; `r30_01_invert.py 20000` and `400000 3 2` re-run with identical output. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. Direct inversion of [[S0620]]; all four clean-form estimates and the asymptotics check; bound holds even at $n=k$. |

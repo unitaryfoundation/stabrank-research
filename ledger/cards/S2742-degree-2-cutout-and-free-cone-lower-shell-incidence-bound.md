@@ -3,7 +3,7 @@ id: S2742
 aliases: [S2742]
 kind: theorem
 title: "Degree-2 polynomial cut-out and free-cone collapse versus lower-shell incidence bound for 1-, 2-, and 3-cells meeting Lambda_3 and Lambda_5"
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 created: 2026-10-22
@@ -15,6 +15,7 @@ uses: [S0047, S2142, S2421, S2560, S2562, S2568, S2740, S2741]
 related: [S0023, S0351, S0622, S2149, S2743, S2744, S2746]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, degree-2-polynomial, reed-muller, free-cone-collapse, lower-shell-incidence, round31]
+superseded_by: S4130
 statement_sha: 3d1923f4fdb8a9da
 ---
 
@@ -39,6 +40,10 @@ Sharpens the cell polynomial degree bound from $3|T| \le 9$ ([[S2142]]) to $\deg
 
 Proved in `attacks/round31-argon/23-lower-weight-shells-pinning.md` Section 3 (Theorem 3.1) and verified in `scripts/r31_23_lower_shells_check.py`.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N08.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 23.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N08.md`): Wrong. Clause 3 has no bound on $k$ beyond $k\ge3$ and fails at $k=4$: explicit 13-flat decomposition on $\mathbb F_2^5$. The route proves $k=3,5$ only, and at those values every clause holds. |
+- 2026-10-30 Round 36 N08: clause 3 fails at $k=4$ by an explicit 13-flat decomposition; clauses 1, 2 stand in S4130; attacks/round36-referee/Z6-report.md.

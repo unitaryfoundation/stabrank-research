@@ -3,7 +3,7 @@ id: S2165
 aliases: [S2165]
 kind: theorem
 title: Punctured-flat Gram determinant bound and odd-|T| log-ceiling on non-flat cells
-status: refereed
+status: refuted
 priority: high
 date: 2026-04-14
 round: attacks/round30-structure
@@ -13,7 +13,7 @@ concludes: []
 related: [S1908, S2108, S2160, S2162, S2163, S2220, S2221]
 proofs: [attacks/round30-structure/25-single-flat-thin-cells.md]
 referees: [attacks/round30-structure/28-referee25-general-mu-cells.md]
-superseded_by:
+superseded_by: S4192
 tags: [non-flat-cell, punctured-flat, Gram-matrix, Smith-normal-form, S1908]
 statement_sha: 236445388878a503
 ---
@@ -35,7 +35,11 @@ Provides the first structural upper bounds on non-flat cell Smith invariant fact
 
 - Proved in `attacks/round30-structure/25-single-flat-thin-cells.md` (Proposition 3.1, Theorem 3.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N41.md`, under this card.
+
 ## History
 
 - 2026-04-14 created in round 30 by agent 4 (route 25).
 - 2026-10-15 refereed Correct by round 30 route 28 (attacks/round30-structure/28-referee25-general-mu-cells.md Section 1): proof and computational verification audited; extended to arbitrary subflat punctures in S2220 and real M=8 / mu <= 8 in S2221. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Wrong. Clause 1's parenthetical and clause 3's chain fail: an $r=1$ cell with no full-rank flat, and $|T|=7$ with $k=4$ forced, so $2k=8>6$. The Gram bound itself stands. |
+- 2026-10-30 Referee N41: the $r=1$ parenthetical and $k\le\lceil\log_2|T|\rceil$ fail. The Gram bound stands in S4192. attacks/round36-referee/Y3-report.md.

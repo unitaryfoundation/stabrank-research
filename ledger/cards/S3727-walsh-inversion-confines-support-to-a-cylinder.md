@@ -3,7 +3,7 @@ id: S3727
 aliases: [S3727]
 kind: lemma
 title: Walsh inversion - if all twisted Walsh slices vanish off A then the function vanishes off the cylinder over A
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3530, S2180, S1680]
 proofs: [attacks/round35-repair/succ-14-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N72.md]
 superseded_by:
 tags: [lossless-lifts, walsh-hadamard, cylinder-support, round35]
 lean:
@@ -34,3 +34,4 @@ Successor of clause (1) of [[S3530]], which is true: $f(x,y)=2^{-k}\overline{\va
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Correct. Walsh inversion on $\mathbb F_2^k$ at each fixed $x\notin A$. |

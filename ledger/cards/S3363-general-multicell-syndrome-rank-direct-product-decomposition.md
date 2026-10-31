@@ -9,12 +9,12 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S2240, S2560, S2820, S2841, S2842, S3360, S3703, S3951]
+uses: [S3360, S3951]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-22]
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N66.md]
 tags: [dicke, sunflower-subflat, syndrome-rank, direct-product-decomposition, linear-code, multi-cell, round32]
 statement_sha: b1a3d9b4b5738233
 ---
@@ -45,3 +45,6 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-30 attacks/round35-repair/succ-07-report.md: uses at most the setting and clause (1) of S3362, so re-pointed to S3703; status `refereed` unaffected.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: not in krypton route 06; uses S3121 and S2842.
 - 2026-10-30 attacks/round35-repair/W2-I-report.md: only the case $s_l = 0$ is used, so S3120 is dropped and S3121 goes to S3951.
+- 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N66.md`): Minor. Linear algebra on $\mathrm{Odd}(\mathbb{F}_2^p)$ checks. Clause (3) cites deprecated S3121(2); successor S3951 needs $p \ge 3$, and $p = 2$, $s_l = 0$ is vacuous. |
+- 2026-10-31 Per attacks/round36-referee/referee-N66.md, these are never invoked and S3703 appears only in an unsealed route parenthetical; S3360 and S3951 carry the proof.

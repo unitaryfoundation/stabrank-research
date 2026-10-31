@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0065, S2142, S2303, S2420, S2421, S2422, S2545, S2620, S2621, S2881, S2882, S4031, S3971]
+uses: [S0001, S0047, S2142, S2303, S2620, S2621, S2882, S4031, S3971, S4090, S4103]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149]
@@ -45,3 +45,7 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 1.1 
 - 2026-10-22 created in round 31 wave 3 by Agent 37.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Correct. Degree from S2620, sparsity from S2303(2) on a $\rho$-term basis, counting and averaging checked; clause 3 is a numeric comparison with S2622(2) and S2882(3), and it holds. |
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: clause 3 compares with the recursion and repeats its proof, S4031. In clause 2, $\rho\le s-1$ is S3971(2). The sealed S2622(2) means the recursion.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: clause 2 uses S2420(1), which stands, so re-pointed to S4090; route 37 cites neither S2421 nor S2422.
+- 2026-10-30 Uses the support bound on a $\rho$-term basis, now S4103(3)(a). See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 Route 37 Theorem 1.1 never invokes S2881, attacks/round36-referee/Z9-report.md.
+- 2026-10-30 Route 37 Theorem 1.1 never cites S0065; its layer count is S4090, already in uses; attacks/round36-referee/Y1-report.md.

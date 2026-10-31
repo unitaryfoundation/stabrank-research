@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [2-adic, single-flat, log-valuation-law, smith-normal-form, mod2-fibre, character-sub-ray, dickson-form, writeup]
-uses: [S0425, S2160, S2161, S2162, S2221, S2260, S2462, S2465, S2901, S2902, S2903, S2904, S3786, S3787, S3790, S3791, S2580, S3788, S3789, S4070]
+uses: [S0425, S2160, S2162, S2260, S2462, S2465, S2901, S2902, S2904, S3786, S3787, S3790, S3791, S3788, S3789, S4070, S4104, S4163, S4241, S4243]
 related: [S0131, S2107, S0622, S0023]
 proofs: [attacks/round32-krypton/11-writeup-2adic-flat-web-and-single-flat-log-law.md, writeup/flat_web_slicing_and_log_law.tex]
 date: 2026-10-26
@@ -41,3 +41,6 @@ Synthesized with complete self-contained proofs in Section 5 (Theorems 5.1–5.5
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): verdict Overclaimed: asserts the full $\mu_4$ single-flat log law at $M=7,8$; ledger has only the S2902/S2904 regimes; manuscript proof is a sketch; own table contradicts it
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: S2460, S2461 to S3786, S3787 and S2464 to S3790, S3791; it inherits the S2465 gap at $M=6$, $\rho_{\max}\le4$.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S2463 to S3788, S3789; S2900(1) to S4070; ceilings to S2580; S2905 not invoked. Stays stated; proved ceiling at $\mu_0=8$ is 10, not the sealed 8.
+- 2026-10-30 Stays stated: closure depth ceilings are S4104(1) with true $s_{\mathbb R}$; the sealed 8 at $\mu_0=8$ stays unproved. See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 No clause is named and the proof is withdrawn; re-pointed to avoid taint, card stays stated, attacks/round36-referee/Z9-report.md.
+- 2026-10-31 Reads $M=5$ and the real ceilings through $M=8$, all kept; sealed 8 at $\mu_0=8$ stays unproved, card stays stated; attacks/round36-referee/Y8-report.md.

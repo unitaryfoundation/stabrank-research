@@ -3,18 +3,19 @@ id: S2644
 aliases: [S2644]
 kind: theorem
 title: "Leader-pair three-shell restriction, equal-valuation pair subsumption, and high-dimension carry pruning on deep 3-cells"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2242, S2342, S2400, S2401, S2403, S2420, S2421, S2422, S2643, S4026]
+uses: [S0001, S2342, S2400, S2401, S2422, S2643, S4026]
 assumes: []
 concludes: []
-related: [S2405, S2645]
+related: [S2405, S2645, S4118]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [deep-3-cell, leader-pair-subsumption, shell-restriction, carry-pruning, round31]
+superseded_by: S4118
 statement_sha: 6d91b405dbad17a4
 ---
 
@@ -38,7 +39,11 @@ Combines [[S2401]], [[S2403]], [[S2422]], and [[S2641]] to prune the residual 3-
 
 Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Section 5 (Theorem 5.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N05.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 18.
 - 2026-10-30 attacks/round35-repair/W2-L-report.md: the proof uses clause 1 of S2641, $v_\varpi(c_{l_1}-c_{l_2})=-e_3$, now S4026.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Wrong. Moreover clause fails: deep boundary empty, yet shallow pieces isolate a layer point in the 3-cell; $g_T\in R$ does not give $g_T\equiv0$. Clause 1 and the inclusion stand. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Wrong in attacks/round36-referee/referee-N05.md; the Moreover clause fails, example E4. S4118 keeps clause 1 and the inclusion; what remains of Moreover is S2422(2).

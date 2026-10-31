@@ -3,15 +3,15 @@ id: S0162
 aliases: [S0162]
 kind: lemma
 title: the top valuation class of a minimal-depth solution is an extra F2-dependence generating the target's tower
-status: refereed
+status: deprecated
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0053, S0054, S0160, S0161]
-related: [S0055]
+uses: [S0001, S0041, S0053, S0160, S0161, S4234]
+related: [S0055, S4214]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: [attacks/round28-amax/05-referee-r25-04.md]
-superseded_by:
+superseded_by: S4214
 tags: [exact, 2-adic, F2-dependence]
 statement_sha: 068725f092b39525
 ---
@@ -32,3 +32,6 @@ Cor 10.6(1) of route 10 in tower language: the forced $\mathbb F_2$-dependence o
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct, round 28 route 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N62.md`): Overclaimed. The lemma clauses are proved. The "Consequently" clause needs $k=5$, large $n$ and $\epsilon'>\epsilon/5$ (Route 10 Cor 10.2); the sealed text leaves $\epsilon,\epsilon'$ unrelated, and the proof covers nothing else. |
+- 2026-10-31 Overclaimed in attacks/round36-referee/referee-N62.md: Consequently needs $k=5$, $\epsilon<5\epsilon'$, $n$ large; corrected as S4214, see attacks/round36-referee/Y5-report.md.
+- 2026-10-31 Takes $e^*_T$ above the threshold, S4234 clause 4, which has the $\epsilon'>\epsilon/5$ that N62 requires; attacks/round36-referee/Y7-report.md.

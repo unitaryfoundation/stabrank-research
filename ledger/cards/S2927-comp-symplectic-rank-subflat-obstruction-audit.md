@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2340, S2341, S2926]
+uses: [S0001, S2926]
 assumes: []
 concludes: []
 related: [S2149, S2346]
@@ -35,3 +35,4 @@ Verified in `scripts/round31_wave2_dicke_ov3.py` (Experiment 4) and documented i
 
 - 2026-10-22 created and verified in round 31 wave 2 by Agent 32.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Correct. Script tests the card: $5{,}400$ trials confirmed by count, zero avoidance and density bound asserted, minima printed in the table. Read, not run. |
+- 2026-10-31 Computation on one quadratic form; route 32 and its script never cite S2340 or S2341; see attacks/round36-referee/Y10-report.md.

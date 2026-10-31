@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2420, S2620, S2621, S3760, S3868]
+uses: [S2620, S2621, S3760, S3868, S4090]
 related: [S2984, S2484]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-51, attacks/round35-repair/W2-E-note.md]
 referees: []
@@ -37,3 +37,4 @@ W2-E-note section 4. Route 35 Theorem 5.1(1), proof line 299.
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2984(2).
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.

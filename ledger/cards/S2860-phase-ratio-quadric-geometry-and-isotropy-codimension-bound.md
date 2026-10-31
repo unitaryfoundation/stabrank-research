@@ -8,12 +8,12 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2340, S2341, S2522, S2524]
+uses: [S0001, S4261]
 assumes: []
 concludes: []
 related: [S2149, S2242, S2342, S2401, S2403]
 proofs: [attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N13.md]
 superseded_by:
 tags: [symplectic-rank, quadric-atom, isotropic-subflat, code-merging, phase-ratio, round31]
 statement_sha: 6b63a87fc25ca01a
@@ -47,3 +47,6 @@ Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Sect
 
 - 2026-10-22 created in round 31 wave 2 by agent 29.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: route 29 names S2520 only in its focus line; proofs use S2340, S2522, S2524.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N13.md`): Correct. Every clause checked. The step $\tilde r_{12}\ne 2r_{12}$, left to "standard classification", follows because the radical lies in $W_{12}^0$. |
+- 2026-10-30 Referee N13: listed, never invoked in the proof; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 Uses the form $\widetilde B_{\tau}$ and its rank, which stand in S4261; see attacks/round36-referee/Y10-report.md.

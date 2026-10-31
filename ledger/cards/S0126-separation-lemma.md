@@ -10,7 +10,7 @@ round: attacks/round25-exchange
 uses: [S0001, S0041, S0100]
 related: [S0107, S0057, S0127]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: [attacks/round28-amax/04-referee-r25-02.md]
+referees: [attacks/round28-amax/04-referee-r25-02.md, attacks/round36-referee/referee-N75.md]
 superseded_by:
 tags: [exact, 2-adic, depth, pointwise, exchange]
 statement_sha: 735189b13a77d802
@@ -32,3 +32,4 @@ A pointwise, basis-free necessary condition for depth, generalising "no private 
 
 - 2026-10-02 created and proved in round 25 by agent 02.
 - 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N75.md`): Correct. Subtracting at $x,x'$ gives $\varpi^e(t(x)-t(x'))=g_j(s_j(x)-s_j(x'))$, with differences of valuation $2,1,0$. A unit $g_j$ with $e\ge3$ is impossible, which is the refinement clause. |

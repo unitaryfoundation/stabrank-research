@@ -3,14 +3,14 @@ id: S0391
 aliases: [S0391]
 kind: theorem
 title: single-class unit lifts - minimality-free reformulation, parity, 2-point graph and component bounds
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-06
 round: attacks/round26-towers
 uses: [S0100, S0144, S0164, S0380]
 related: [S0389, S0390, S0170, S0148, S0110, S0171]
 proofs: [attacks/round26-towers/02-tall-towers.md]
-referees: []
+referees: [attacks/round36-referee/referee-N67.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, single-class]
 statement_sha: 63cef5319eccb14a
@@ -35,3 +35,4 @@ Props 3.2, 3.4, 3.7 and Cor 3.5 of `attacks/round26-towers/02-tall-towers.md`; r
 ## History
 
 - 2026-10-06 created by the coordinator at review as the unambiguous restatement of S0389 (round 26 route 02, agent 02's results).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N67.md`): Minor. All four items re-derived. Route Prop 3.4's equality $h=v(\sum\gamma_i\sigma_i)$ fails for the proof's $\zeta$; only $h\le v(\cdot)$ holds, and items 3 and 4 need only that. |

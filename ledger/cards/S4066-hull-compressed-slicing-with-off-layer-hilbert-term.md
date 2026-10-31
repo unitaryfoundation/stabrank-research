@@ -3,7 +3,7 @@ id: S4066
 aliases: [S4066]
 kind: theorem
 title: Hull-compressed 3-overlap slicing with the off-layer Hilbert term paid
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2826, S3831, S3834, S3222, S3225]
 proofs: [attacks/round35-repair/W3-D-note.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N100.md]
 superseded_by:
 tags: [dicke, layer-hull, slicing, off-layer, successor]
 lean:
@@ -41,3 +41,4 @@ Since $E_{\mathrm{hi}}(D_*)\subseteq\Lambda_k$, the term $h_{E_{\mathrm{hi}}(D_*
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-D as successor of S2826(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N100.md`): Minor. $h_Y\le h_{Y\cap\Lambda_k}+h_{Y_{\mathrm{off}}}$; layer points of $Y$ lie on a triple; each triple costs $\lvert A_T\cap\Lambda_k\rvert$, bounded by S2820(3), S2821(3). Same normalization slip as S4062. |

@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S2240, S2401, S3000, S3621, S3908]
+uses: [S0041, S0047, S2240, S3000, S3621, S3908, S4080]
 assumes: []
 concludes: []
 related: [S3106, S2803, S2805, S3644]
@@ -43,3 +43,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 4. No computation.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3106.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: leaders of equal depth, S4080(1).

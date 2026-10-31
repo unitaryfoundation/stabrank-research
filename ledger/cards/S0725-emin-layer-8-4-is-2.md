@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0101, S0349, S0371]
+uses: [S0004, S0041, S0100, S0101, S0371]
 related: [S0183, S0726]
 proofs: [attacks/round29-depth/06-layer-depth.md, scripts/r29_06_layer.py]
 referees: []
@@ -33,3 +33,4 @@ Route file Section 2; `uv run --with numpy python scripts/r29_06_layer.py D84`.
 
 - 2026-10-10 created in round 29 by route 06.
 - 2026-10-10 round 29 route 08 (referee route 21): the value $e^{\min}=2$ also follows without the uniqueness of [[S0371]], from $\rho_2(\delta_{8,4})=5>4$ ([[S0762]]) with [[S0346]](1) for the lower bound and the witness for the upper bound, as at the cells of S0721 to S0724; the Description's sentence that no flat-rank bound is in the ledger is superseded by S0762.
+- 2026-10-30 Round 36: S0349 not invoked, since $\chi(D^8_4)=3$ and uniqueness come from S0371; edge dropped. See attacks/round36-referee/Y4-report.md.

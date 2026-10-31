@@ -3,17 +3,17 @@ id: S2202
 aliases: [S2202]
 kind: theorem
 title: "Subforest Cut-Ideal Rank-Deficit Theorem for coordinate-free bridge forests"
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S0921, S1060, S2126, S2127, S2200, S2201]
+uses: [S0001, S0100, S0921, S1060, S2127, S2200, S2201]
 assumes: []
 concludes: []
-related: [S0920, S0925, S2128, S2129, S2203]
+related: [S0920, S0925, S2128, S2129, S2203, S4253]
 proofs: [attacks/round30-structure/27-referee23-poset-01-depth.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
-superseded_by: 
+superseded_by: S4272
 tags: [bridge-forest, order-ideal, truncated-spine, rank-deficit, zero-one-target, round30]
 lean:
 statement_sha: 50a7d1ea584b947b
@@ -41,6 +41,10 @@ Theorem 2.4 of `attacks/round30-structure/27-referee23-poset-01-depth.md`. Gener
 
 - `attacks/round30-structure/27-referee23-poset-01-depth.md` §2.3 (Theorem 2.4).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/Y11-report.md`, under this card.
+
 ## History
 
 - 2026-10-14 created in round 30 by route 27.
+- 2026-10-31 $c^{\mathrm{cut}}_p\le2$ and the last inequality fail: $M=32$, $R^{\mathrm{cut}}_p=W_5\otimes|0\rangle$ (attacks/round36-referee/Y11-note.md, N1); successor S4272; attacks/round36-referee/Y11-report.md.
+- 2026-10-31 Route 27 Theorem 2.4 regroups by hand and uses S0921 Lemma 2.1; S2126 is not invoked. attacks/round36-referee/Y9-report.md.

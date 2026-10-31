@@ -4,12 +4,12 @@ aliases: [S2820]
 kind: lemma
 title: "Universal parity-hyperplane confinement, free-cone vanishing, and core-pinned active-coordinate compression of Dicke layer hulls"
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N11.md]
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0047, S2140, S2420, S2540, S2541, S2560]
+uses: [S2560, S4090, S4101]
 related: [S0338, S0351, S1125, S2821, S2822, S2824]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, layer-hull, parity-hyperplane, free-cone-vanishing, active-support, core-pinning]
@@ -46,3 +46,7 @@ Proved in `attacks/round31-argon/27-layer-hull-compression-k2-k3.md` (§1, Lemma
 ## History
 
 - 2026-10-22 created in Round 31 Wave 2 by Agent 27.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N11.md`): Correct. Parity of $x_r+x_0$, constancy of coordinates on the hull, and S2420(1) on the projected flat give all three clauses; checked at $d=0$, $r_1=k$. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: clause 3 uses S2420(1) on the projected flat (attacks/round36-referee/referee-N11.md), which stands; re-pointed to S4090.
+- 2026-10-30 S2540 never invoked (N11); hull definition and $A\cap\Lambda_k=A^{(k)}\cap\Lambda_k$ are S4101(1). See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: S2140 never invoked and S0047 not needed, the pivot bound does the work (attacks/round36-referee/referee-N11.md).

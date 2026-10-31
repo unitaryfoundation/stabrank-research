@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0101, S0346, S0371, S0726, S0766]
+uses: [S0004, S0041, S0100, S0101, S0371, S0726, S0766, S4200]
 related: [S0347, S0726, S0727, S0721]
 proofs: [attacks/round29-depth/08-layer-followups.md]
 referees: [attacks/round29-depth/21-referee-08.md]
@@ -33,3 +33,4 @@ Route file section B, Corollary B.9.
 
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (f)): Correct after fix. `uses` gains [[S0726]] (route 06 Computed 4.1, the six-term witness span with $e^{\min}(V,t)=2$, needed for the equality when $\chi=6$). The lower bound needs only S0346(1), S0766 and $\chi\le6$ (S0371); S0101 is not needed there. Status set to refereed.
+- 2026-10-30 Round 36: uses S0346(1), valid for every decomposition with no optimality needed, so six non-optimal terms are covered; it stands in S4200. See attacks/round36-referee/Y4-report.md.

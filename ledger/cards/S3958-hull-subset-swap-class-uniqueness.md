@@ -3,7 +3,7 @@ id: S3958
 aliases: [S3958]
 kind: lemma
 title: Completions of a (k'-1)-subset in the reduced layer hull form one hull swap class minus the subset
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3140, S3959, S3961]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, swap-classes]
 lean:
@@ -36,3 +36,4 @@ Route 43, section 1, Lemma 1.1(1). Referee: `attacks/round35-repair/referee-R17.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from clause (1) of S3140.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N76.md`): Correct. Route Lemma 1.1(1) proves both inclusions and the size; two completions differ by $e_i + e_{i_0}$, and $\mathrm{Even}(C_w)$ moves $i_0$ to any $j \notin S$. Uniqueness: classes are disjoint and $\mathrm{Ext}(S) \ne \empt

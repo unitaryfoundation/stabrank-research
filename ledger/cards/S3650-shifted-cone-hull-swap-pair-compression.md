@@ -3,7 +3,7 @@ id: S3650
 aliases: [S3650]
 kind: proposition
 title: Shifted-cone hull compression, even vectors of the free cone and of the 1-shift set lie in the hull direction
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3301, S3044, S3140, S2721, S2820]
 proofs: [attacks/round35-repair/succ-0203-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N104.md]
 superseded_by:
 tags: [free-cone, shifted-cone, layer-hull, dicke-layer]
 lean:
@@ -38,3 +38,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 5, Proposition 5.4. San
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203. Split from S3301(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N104.md`): Correct. $S_1\cap C_0=\emptyset$ makes the four test vectors weight exactly $k$; $s_0\ge k$ supplies $J,J'$; $k$ odd puts $e_{J'}$ in $\mathrm{Even}(C_0)$. Every clause checked. |

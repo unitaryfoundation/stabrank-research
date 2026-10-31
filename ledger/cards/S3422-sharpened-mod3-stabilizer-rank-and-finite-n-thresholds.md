@@ -2,12 +2,13 @@
 id: S3422
 title: Sharpened MOD_3 stabilizer rank lower bounds and explicit finite-n thresholds
 kind: theorem
-status: proved
+status: refereed
 priority: high
 uses: [S1701, S1702, S2304, S2305, S3420]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+referees: [attacks/round36-referee/referee-N102.md]
 statement_sha: f55d46400c1a66db
 related: [S0001, S0040]
 ---
@@ -37,3 +38,5 @@ By `S1702` and `S2304`, $\xi(\hat{t}^{(n)}_{3,j}) = \xi(\tilde{t}^{(n)}_{3,j}) \
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Correct: S2304's proof with S3420 in place of S2301; thresholds to $n=66$ recomputed, larger ones script-only Status unchanged.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N102.md`): Correct. Parts 1, 2 re-derived; thresholds up to $\ge51$ checked by hand with exact $\mathcal S_{\mathrm{DP}}$. $n\ge9283$ rests on the script, logic inspected, not re-run; hand estimate agrees. |
+- 2026-10-31 `scripts/round32_agent09_checks.py` was rerun by the coordinator and confirms the threshold $n=9283$, which `attacks/round36-referee/referee-N102.md` could not run.

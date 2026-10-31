@@ -3,7 +3,7 @@ id: S2380
 aliases: [S2380]
 kind: lemma
 title: Explicit Weyl action and three-regime Pauli postselection on full-support quadratic phases
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S1482, S1485, S2160]
 proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md]
 referees: []
-superseded_by:
+superseded_by: S4270
 tags: [quadratic-phases, full-support, weyl-operators, pauli-postselection, qup2, round31]
 statement_sha: 47029a93befc2b05
 ---
@@ -36,6 +36,10 @@ Computes the exact action of any stabilizer element $g \in H_{\phi_1}$ of a full
 
 Proved in `attacks/round31-argon/05-qup2-warning-sigma-clustering.md` Section 1.2 (Lemma 1.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N79.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N79.md`): Wrong. Sealed $\zeta$ has a spurious factor $(-1)^{u\cdot v}$. $n=1$, $\phi_1=\lvert+\rangle$, $\phi_\ell=\lvert{+i}\rangle$, $u=1$: $X\lvert{+i}\rangle=iZ\lvert{+i}\rangle$, sealed gives $-i$. Fix: $\zeta=i^{R(u)-R(0)}$. |
+- 2026-10-31 Sealed $\zeta$ has a spurious factor $(-1)^{u\cdot v}$: $n=1$, $|+\rangle$, $|{+i}\rangle$, $u=1$ (attacks/round36-referee/referee-N79.md); successor S4270; attacks/round36-referee/Y11-report.md.

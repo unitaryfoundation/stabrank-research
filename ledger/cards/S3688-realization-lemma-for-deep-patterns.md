@@ -3,7 +3,7 @@ id: S3688
 aliases: [S3688]
 kind: lemma
 title: Realization lemma for deep patterns off the layer
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2400, S3341, S3342, S3344, S3689]
 proofs: [attacks/round35-repair/succ-05a-note.md#sharp]
-referees: []
+referees: [attacks/round36-referee/referee-N77.md]
 superseded_by:
 tags: [gaussian-integers, overlap-stratification, valuation-stratification, counterexample-construction]
 lean:
@@ -40,3 +40,4 @@ Note section 5.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N77.md`): Correct. Explicit identity sums to $\mathbf{1}_{\Lambda_k}$ pointwise; blocks are high and shallow, singletons low, so $H_{\mathrm{deep}} = D$ and $U_{\le T_*} = \Lambda_k$. |

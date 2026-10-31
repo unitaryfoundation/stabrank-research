@@ -7,7 +7,7 @@ status: refereed
 priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0110, S0123, S0124, S0940, S0681, S0100]
+uses: [S0123, S0124, S0940, S0681, S0100, S4181]
 assumes: []
 concludes: []
 related: [S0687, S0682, S0105, S0183, S0546]
@@ -38,3 +38,4 @@ Referee notes (route 14). (i) Iterating S0124 over several factors needs the par
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 refereed Correct after fixes by round 29 route 14 (`attacks/round29-depth/14-referee-04.md` S0683: exhaustive recomputation of $a^*(2)=1$ with independent code and no symmetry reduction; $R_3\otimes V_1$ recomputed; product clause checked; S0123 added to `uses`). Status set to refereed.
 - 2026-10-12 archived by the coordinator (ledger review): correct, but it serves the universal exchange law or the qubit-count bounds on $a_{\max}$, both closed by [[S0664]] and [[S0667]]; no open card depends on it.
+- 2026-10-30 Edge S0110 re-pointed to S4181: $V_1$ has $\lambda=x_1$, non-constant, so clause (ii) applies; the sealed Statement still names S0110; see attacks/round36-referee/Y2-report.md.

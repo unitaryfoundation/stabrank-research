@@ -3,14 +3,14 @@ id: S3763
 aliases: [S3763]
 kind: lemma
 title: value of the anchor sum at punctured-cell points of a parity sub-hull
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760, S3761, S3762]
 related: [S2981, S3380, S3562]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N46.md]
 superseded_by:
 tags: [project-b, parity-sub-hull, anchor-difference]
 statement_sha: 890c0eff6c560655
@@ -34,3 +34,4 @@ At $x\in\Omega_{T,a}^\circ$ this reads $\sum_j\hat q_{1j}(x)c_{l_j}\zeta_{1j}^*=
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N46.md`): Correct. Solve S3762 for the sum, substitute $g_T^H=\mathbf 1_{\Lambda_k}$ from S2621(1). Right side lies in $\mu_4\cup\{0\}-\mu_4\subset\mathbb Z[i]\subset R$. |

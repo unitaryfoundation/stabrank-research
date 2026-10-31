@@ -3,10 +3,10 @@ id: S3513
 title: Dual syndrome-fibre Dicke decomposition and depth-loss reduction from n to d
 kind: theorem
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N110.md]
 priority: high
 tags: [dicke, walsh-hadamard, 2-adic, syndrome-fibre, subflat-restriction]
-uses: [S0420, S2323, S3512]
+uses: [S4202, S3505, S4260]
 related: [S2107, S2545, S0001, S0004, S0100]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
 date: 2026-10-26
@@ -32,3 +32,7 @@ Substitute $F_{B,k}(z_0 \oplus G u) = \sum_{x \in \Lambda_k} i^{q_B(x)} (-1)^{z_
 ## History
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: fibre identity and Walsh inversion exact for every $B$, $G$
+- 2026-10-30 Round 36: sealed text uses only clause 1 of S3512 and the level-$n$ relation restricted to $W$; no depth bound is sealed, so it stands. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N110.md`): Correct. Clause 1 is character orthogonality. Restriction (S4202 clause 1) plus the Gauss sum give support $\nu\oplus\mathrm{col}(G^TMG)$, modulus $2^{-\rho/2}$; the norm argument gives values in $\varpi^{-\rho}\mu_4$. |
+- 2026-10-31 Per attacks/round36-referee/referee-N110.md, the Gauss evaluation of clause 3 is route Theorem 3.2 with $J=[d]$, and the depth bound using S0420 is not sealed.
+- 2026-10-31 Names the reduction of a nonzero target; referee N110 kept this edge; see attacks/round36-referee/Y10-report.md.

@@ -3,7 +3,7 @@ id: S3854
 aliases: [S3854]
 kind: theorem
 title: Base-level forced non-vanishing and singleton-overhead Kraft law on the zero-support kernel subflat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2961, S2962, S2963, S2964]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md#thm-21, attacks/round35-repair/W2-D-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N31.md]
 superseded_by:
 tags: [singleton-pinning, reed-muller, kraft-inequality, successor]
 lean:
@@ -37,3 +37,4 @@ Route 34 Theorem 2.1(1); `attacks/round35-repair/referee-R10.md`, section S2961.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2961.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Minor. Every step checks, including the $\lvert T\rvert=2$ repair for complex $c_l$. Sealed text does not define $r_{\lambda,\mathrm{rel}}(S,F)$; read it as S2620's quantity on $A=F$, any basis choice. |

@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0100, S0820, S0986, S0988, S1720]
 related: [S0985, S0987, S0989, S0442, S0144, S1725, S1722]
 proofs: [attacks/round30-structure/06-log-enlargement.md]
-referees: [attacks/round30-structure/14-referee-06.md]
+referees: [attacks/round30-structure/14-referee-06.md, attacks/round36-referee/referee-N50.md]
 superseded_by:
 tags: [integral-rank, division, phases, multiplicity, round30]
 statement_sha: eb255400df2c084d
@@ -43,3 +43,4 @@ Reading: the phased division lemma holds at multiplicity $\le3$ in the weak (qua
   - the dual-hyperoval cover ($G=K_{q+1}$, columns meet $U$ in trace hyperplanes, $K-1$ flats).
 
   `scripts/r30_06_check.py 5 10 3 1` and `6 6 2 7` were re-run. Description fix (Statement unchanged): "In general the linear form is equivalent, up to the factor $2$ and linear terms, to the combinatorial Question [[S1725]] ... (the multiplicity-$2$ case of [[S0989]])" was replaced by the sandwich. The integral-rank form of S1725 implies the linear form, which implies only the shadow form with $2P$. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. Parity gives $c_I\in\{0,2\}$; cut identity gives $|I|+\beta$; the counts add to $(3\lfloor n/2\rfloor+5)K+\beta$; converse is S0988 with $e_2=\mathbf 1_U$. |

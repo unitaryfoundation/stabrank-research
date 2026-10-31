@@ -7,7 +7,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0500, S0544, S2162, S2221]
+uses: [S0544, S2162, S4243]
 assumes: []
 concludes: []
 related: [S2107]
@@ -31,3 +31,9 @@ statement_sha: d2ebecb8abadcc4c
 ## Proof
 
 Verified analytically via Warning's / Dickson's fibre lower bound (`S0544`) for $\bar{m} \ge 5$ and by exhaustive bit-parallel enumeration of quadratic maps on $\mathbb{F}_2^4$ ($2^{10} = 1{,}024$ homogeneous/normalized quadratic forms) and $\mathbb{F}_2^3$ ($2^6 = 64$ quadratic forms) together with exact Smith normal form evaluation (`scripts/r31_31_single_flat_m7_m8_verify.py`, `attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md` Theorem 2.1). Since any subset of $\mathbb{F}_2^3$ of cardinality $1$ or $2$ is an affine flat of $\mathbb{F}_2^3$, every atom $\Phi^{-1}(p) = \pi_{\mathrm{rad}}^{-1}(\bar{\Phi}^{-1}(p))$ at $\bar{m} = 3$ is an affine subflat of $K$. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N14.md`): Unverifiable. The cited script has no quadratic-map search and no $M=8$ check, so $\bar m=4$ and most of clause 2 lack runnable evidence. S0544 has no $\ge12$ bound, and the route's wording is false. |
+- 2026-10-30 N14 Unverifiable: S0500 is never invoked, and S0544 does not state the bound it is cited for, attacks/round36-referee/Z9-report.md.
+- 2026-10-31 Reads the dual sets of the $M=8$ enumeration, carried by S4243 and its script; attacks/round36-referee/Y8-report.md.

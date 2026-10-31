@@ -3,7 +3,7 @@ id: S3807
 aliases: [S3807]
 kind: proposition
 title: Kraft slicing inside a subflat - every direction has an unpunctured translate
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2483, S2486, S2488, S3805]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
-referees: []
+referees: [attacks/round36-referee/referee-N80.md]
 superseded_by:
 tags: [cells, punctured-flat, kraft-inequality, round35]
 lean:
@@ -38,3 +38,4 @@ Proof. The hypothesis forces $\mathrm{codim}_F(B_l\cap F)\ge1$ for the active $l
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2483, clause 3.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Correct. Term 1 is excluded by $<2^{-d_0}\le\frac12$; S2480(2) inside $F$; S3806 gives $\mathrm{codim}_F\ge c_l-r$ for the parenthesis. Inactive $l$ miss $F$ anyway. |

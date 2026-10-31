@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S2100, S2161, S2162, S2165, S2221, S2260, S2262, S2481, S3801]
+uses: [S0100, S2100, S2162, S2260, S2262, S2481, S3801, S4192, S4241]
 assumes: []
 concludes: []
-related: [S1908, S2108, S2220, S2483, S2488]
+related: [S1908, S2108, S2220, S2483, S2488, S4243]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
 referees: [attacks/round35-repair/referee-R03.md]
 superseded_by:
@@ -47,3 +47,5 @@ Combines `S2484` with exhaustive dual residue classifications at the two frontie
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Minor. Holds given computed data of `S2161`, `S2162`. Route's $|W|=8$ step is unsound and its 3-flat check is not in the script; repaired by hull-size cases and minimum-weight words of $RM(2,m)$. |
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: needs only $c^*_l\ge2$ and the set identity; rank is its own hypothesis (R03).
+- 2026-10-30 Needs restriction to the subset $\Omega'_T$, which S4192(1) states; S2165 stated flats only. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 (1) uses the $M=5$ dual reduction, kept; (2) rests on S2162 alone, S2221 is never invoked in the proof; attacks/round36-referee/Y8-report.md.

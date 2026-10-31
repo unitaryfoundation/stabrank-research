@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0041, S0047, S0052, S0054, S0100, S0620]
+uses: [S0041, S0047, S0100, S0620, S4170, S4234]
 assumes: []
 concludes: []
 related: [S0111, S0357, S0065]
@@ -37,3 +37,5 @@ Referee notes (route 09). (i) $T$ ranges over integers $0\le T\le n^{1-2/k-\epsi
 
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §2, §4; referee notes added to Description). Status set to refereed.
+- 2026-10-30 $k\ge3$: threshold of S4170(4); attacks/round36-referee/Y1-report.md.
+- 2026-10-31 Takes Cor 10.2 at general $k$, now sealed as S4234 clause 3; attacks/round36-referee/Y7-report.md.

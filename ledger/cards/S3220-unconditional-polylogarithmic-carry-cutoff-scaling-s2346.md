@@ -2,18 +2,19 @@
 id: S3220
 kind: theorem
 title: "Unconditional polylogarithmic carry-cutoff scaling D_k(T_*) = O_k((log n)^k) in component-collapsed deep-pair elimination"
-status: refereed
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0047, S0052, S0065, S0623, S2140, S2342, S2343, S2820, S2880]
+uses: [S0001, S0004, S0047, S0052, S2140, S2342, S2343, S2820, S2880]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149]
+related: [S0023, S0045, S0351, S0622, S2149, S4147]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, pair-web-exchange, carry-parameter, polylogarithmic-cutoff, referee-synthesis]
+superseded_by: S4147
 statement_sha: 6f763b5165ac2783
 ---
 
@@ -39,3 +40,5 @@ For all $1 \le k \le n$, $\binom{n}{k} \le n^k / k! \le n^k$, so $a_N = \lceil \
 ## History
 
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: the proof of clause 2 is S2880(3); S2346 is only a name in the preamble. Clause 2 is the true form at $e_{\mathrm{sh}}=0$.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Overclaimed. Clause 2 and the $a_N,T_*,D_k$ bounds hold. $\tilde D_k$ is defined nowhere and unproved; as a layer capacity it is false. |
+- 2026-10-30 attacks/round36-referee/Z7-report.md: the $\tilde D_k$ sentence is undefined and false as a capacity (attacks/round36-referee/referee-N10.md), used nowhere; S4147 deletes it and states $c_l\in\mathbb Q(i)$.

@@ -3,13 +3,13 @@ id: S0310
 aliases: [S0310]
 kind: theorem
 title: ceil((n-k+1)/2) <= chi(D^n_k) <= (c*_k + o(1)) C(n,k); c*_(k1+k2) <= c*_k1 c*_k2; c*_k <= 2^(-1.2716 k + O(log k))
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0309, S0311, S0333]
 related: [S0334]
 proofs: [writeup/series/06d_layer_constants.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
 tags: [Dicke, layer-constant, upper-bound]
 lean: partial: Dicke.W.Lower.dicke_linear_lower, Dicke.Layer.Product.stabRankP_edgeJoin_le, Dicke.Layer.Product.edgeJoin_card, Dicke.Layer.Hypergraph.layer_card (the lower bound ceil((n-k+1)/2) <= chi(D^n_k), and the finite product inequality behind c*_(k1+k2) <= c*_k1 c*_k2: the join H1 * H2 on disjoint vertex sets has chi(H1 * H2) <= chi(H1) chi(H2) and |E(H1 * H2)| = |E(H1)| |E(H2)|, and |E(K^(k)_n)| = C(n,k); the upper bound (c*_k + o(1)) C(n,k), the limit, and the decay bound are not formalized)
@@ -32,3 +32,4 @@ Note 6d, Theorem 2. The upper bound is [[S0309]]; the exponential decay uses the
 
 - 2026-10-02 card created from Note 6d of the Dicke series.
 - 2026-10-05 `lean:` field added (partial): the linear lower bound and the finite product inequality for hypergraph ranks, `lean/Dicke/W/Lower.lean` and `lean/Dicke/Layer/Product.lean`; the asymptotic parts stay prose.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Minor. Every clause proved, but Note 6d proves only $\le$ in $\min=2^{-\gamma k+O(\log k)}$. The other direction is one line: $\binom sk\le2^{sH(k/s)}$ and $g\le\gamma$. |

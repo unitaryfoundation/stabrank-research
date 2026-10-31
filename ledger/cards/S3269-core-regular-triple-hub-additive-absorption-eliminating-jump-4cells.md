@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, triple-hub, additive-absorption, jump-4cells]
-uses: [S0052, S2940, S3260, S3267, S3268, S3621, S3874]
+uses: [S2940, S3260, S3267, S3268, S3621, S3874]
 related: [S0622, S2107, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: 6a10166147a9a54f
@@ -32,3 +32,4 @@ For (1), on $F_0' \setminus (E_1 \cap E_2)$, the pair $(u_1(x), u_2(x)) \in \mat
 - 2026-10-30 attacks/round35-repair/succ-01-report.md: stays stated; clause 1 is a true identity, but clause 2's coset step is false for codim $\ge2$, leaving only a boundary window.
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2947 entry dropped; it cites S2947(1) for an elementary identity off $(0,0)$ that S2947 does not contain.
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S3003 re-pointed to S3874; card already stated, constant $\frac3{64}$ replaces $\frac5{64}$.
+- 2026-10-30 The closure step is the per-piece form, S3621, already in uses; attacks/round36-referee/Y1-report.md.

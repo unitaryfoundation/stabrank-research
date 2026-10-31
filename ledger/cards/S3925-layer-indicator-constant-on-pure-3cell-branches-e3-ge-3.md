@@ -3,7 +3,7 @@ id: S3925
 aliases: [S3925]
 kind: theorem
 title: Layer indicator is constant on each branch of a full-web 3-cell with third depth at least 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3083, S2402, S3673]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-2, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-41]
-referees: []
+referees: [attacks/round36-referee/referee-N20.md]
 superseded_by:
 tags: [2-adic, 3-cell, mixed-layer-extinction, successor]
 lean:
@@ -42,3 +42,4 @@ Proof. On $\Omega^H$ no piece of $L$ or of $H\setminus T$ is active, so $\sum_jc
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3083.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. On $\Omega^H$ the three-term sum equals $\mathbf 1_{\Lambda_k}$ and $\Omega^H\subseteq\Omega_{T,\zeta}$; S3750 gives the formula and the dichotomy is immediate. |

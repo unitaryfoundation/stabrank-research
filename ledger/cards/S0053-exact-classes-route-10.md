@@ -6,9 +6,9 @@ title: exact classes: multiplicity <= 2, peelable, no extra F2-dependence give O
 status: refereed
 date: 2026-09-29
 round: attacks/round24-k5
-uses: [S0041, S0047, S0052]
+uses: [S0041, S0047, S4170, S4234]
 proofs: [attacks/round24-k5/10-exact.md]
-referees: [attacks/round24-k5/11-referee-10.md]
+referees: [attacks/round24-k5/11-referee-10.md, attacks/round36-referee/referee-N39.md]
 tags: [exact, Dicke, class-theorem]
 statement_sha: bbe973220704f1e5
 ---
@@ -28,3 +28,7 @@ In the exact setting leakage, near-kernels, conditioning, silent points, padding
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Minor. Props 10.3, 10.4, 10.5 and Thm 10.1(1) checked. Repairs: $T$ unsealed, odd denominators, coefficients in $\mathbb C$. |
+- 2026-10-30 Lemma 4.1 and Theorem 4.2 at $k=5$ are S4170(1),(4); attacks/round36-referee/Y1-report.md.
+- 2026-10-30 Referee N39: the class theorems apply Theorem 10.1(1) to off-$U$ solutions, which is S0054, not S0052. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 Takes Thm 10.1(1) on off-$U$ solutions, clause 2(i) of S4234; attacks/round36-referee/Y7-report.md.

@@ -6,7 +6,7 @@ status: stated
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2243, S2543]
+uses: [S2243, S4102]
 assumes: []
 concludes: []
 related: [S0338, S0351, S1125, S3832]
@@ -33,3 +33,4 @@ By `S2543`, any piece with $d_l^{(k)} \le T_*$ is covered on $\Lambda_k$ by $A_l
 ## History
 
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: missing step: $a_N\approx\log_2n$ is below the S0052 threshold $\log_2\binom nk$, and deep is by $\delta_l$, not valuation. S3832 is the proved form at layer-size threshold.
+- 2026-10-30 Stays stated. Second missing step: capacity $D_k(T_*)$ of shallow high pieces needs refuted S2543(1). See attacks/round36-referee/Z3-report.md.

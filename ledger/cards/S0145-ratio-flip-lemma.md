@@ -11,7 +11,7 @@ uses: [S0001, S0041, S0144]
 related: [S0055, S0146]
 proofs: [attacks/round25-exchange/03-compression.md]
 referees: []
-superseded_by: S0441
+superseded_by: S4224
 tags: [exact, 2-adic, technique]
 statement_sha: 4ad047a636680c52
 ---

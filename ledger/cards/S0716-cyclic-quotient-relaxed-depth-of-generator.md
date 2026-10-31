@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0100, S0103, S0560, S0561, S0562, S0710, S0743]
+uses: [S0100, S0560, S0561, S0562, S0710, S0743, S4180]
 assumes: []
 concludes: []
 related: [S0715, S0746]
@@ -37,3 +37,4 @@ Referee note (route 13): the parenthetical "as for S0560, S0561" is not part of 
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 7): main claim and $N=M-\rho_2(V)$ re-derived; the chain clause uses S0743(3). Fix: S0560, S0561, S0562 moved into `uses` with the justification in the Description. Status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only the $\rho_2$ count is used; the sealed Statement still names S0103; see attacks/round36-referee/Y2-report.md.

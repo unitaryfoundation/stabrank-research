@@ -3,17 +3,17 @@ id: S2687
 aliases: [S2687]
 kind: theorem
 title: Fixed-k Dicke pruned 3-cell and 4-overlap layer-slicing reduction combining component collapse and self-puncture
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0047, S0052, S0065, S2140, S2142, S2240, S2242, S2342, S2343, S2400, S2401, S2420, S2421, S2422, S2680, S2681, S2682, S2685, S3000]
+uses: [S0047, S2240, S2342, S2400, S2680, S2681, S2682, S3000, S4080, S4090, S4092]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2683, S2684, S2686]
+related: [S0023, S0045, S0351, S0622, S2149, S2683, S2684, S2686, S4123]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round35-repair/W3-D-note.md#sec-5]
-referees: []
+referees: [attacks/round36-referee/referee-N68.md]
 superseded_by:
 tags: [dicke, fixed-k, k3, k5, layer-slicing, 3-cell-pruning, component-collapse, outside-layer-vanishing, round31, wave2]
 statement_sha: f74957c953a5fd5a
@@ -46,3 +46,9 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 - 2026-10-22 created in round 31 wave 2 by agent 20.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: route 20 used an in-layer cover in S2346, which is invalid. The display of clause 2 follows from S3000(3) and clause 1; proof in attacks/round35-repair/W3-D-note.md section 5.
 - 2026-10-30 round 35 (attacks/round35-repair/W3-D-report.md): the route's in-layer cover step was invalid; the display now follows from S3000(3) with the proof in attacks/round35-repair/W3-D-note.md section 5. Referee 47 never saw this proof, so the status returns to proved.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: only the hierarchy S2401(1), now S4080(1).
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1) and S2422(2), which stand in S4090 and S4092; S2421 reaches it only through S2422.
+- 2026-10-30 Round 36: route 20 Thm 8.1 and W3-D note section 5 never invoke S2685; only section 8.1 prose does; edge dropped; attacks/round36-referee/Z5-report.md.
+- 2026-10-30 Display comes from S3000(3); route 20 cites S0065 only for $h_{A_T}(k)=D_k$, which is S0047; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Minor. Clause 1 re-derived directly. Display follows from S3000(3) as in W3-D section 5. The $g_T^H$ sentence needs S4092(2) rerun at threshold $d_4$, $\mu_0=3$, which S4091 permits. |
+- 2026-10-31 Per attacks/round36-referee/referee-N68.md, these are never invoked by the surviving proof and appear only in the invalid route step.

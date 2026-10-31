@@ -3,7 +3,7 @@ id: S3998
 aliases: [S3998]
 kind: theorem
 title: Cascade exactness and deletion banking above the threshold
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3184, S2886, S2884]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-3, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-5]
-referees: []
+referees: [attacks/round36-referee/referee-N99.md]
 superseded_by:
 tags: [dicke, subcube-cascade, phantom-reset, round35]
 statement_sha: 4f1169293fe23c57
@@ -43,3 +43,4 @@ The classes $L(\mathcal{Q}_R)$ and $F_{\mathrm{prop}}^H(\mathcal{Q}_R)$ are the 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of S3184(1), with $n_R > T_*$ added.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N99.md`): Correct. Clause 1 is induction on restriction. Clause 2: $n_R > T_*$ forces $n_j > T_*$ for all $j$, so every $P_i$-piece stays in $F_{\mathrm{full}}^H$ until deleted; disjointness and the injection into deleted plus active piece

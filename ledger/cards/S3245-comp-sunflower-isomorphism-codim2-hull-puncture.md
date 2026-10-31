@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2841, S2842, S3244, S3800]
+uses: [S2841, S3244, S3800, S4156]
 assumes: []
 concludes: []
 related: [S0351, S0622, S2149, S2801]
@@ -38,3 +38,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 - 2026-10-22 created in round 31 wave 3 by agent 48.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Overclaimed. No log. 3A sound. 3B never intersects with $\Lambda_k$; `k` unused, so $\Omega_T^\circ$ of clause 2 is not what was tested. |
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: Experiment 3B tests the generic law (R20), which is S3800; read the sealed mention of S2801 that way.
+- 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.

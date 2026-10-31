@@ -6,7 +6,7 @@ title: pair reduction: a depth-2 decomposition of delta_{n,k} with a level-zero 
 status: proved
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0342, S0346]
+uses: [S0001, S0004, S4200, S4230]
 related: [S0328, S0344, S0329]
 proofs: [writeup/series/08f_filtration.tex, attacks/dicke-program/proofs/free_weights_and_filtration.tex, attacks/dicke-program/proofs/f2_flatrank_sat.py]
 referees: []
@@ -30,3 +30,5 @@ Note 8f, Theorem 6. The flat-rank value for the second kind at $(7,2)$ is a SAT 
 ## History
 
 - 2026-10-02 card created from Note 8f of the Dicke series.
+- 2026-10-30 Round 36: S0346 refuted on its 'minimal' clause only; this card uses level relations (0) to (2), sealed as (L0) to (L2) in S4200. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 Takes $\rho_2$ and $\rho_2(\delta_{7,2})\ge6$ only, which stand in S4230; attacks/round36-referee/Y7-report.md.

@@ -3,14 +3,14 @@ id: S3766
 aliases: [S3766]
 kind: lemma
 title: off-layer points of a nonvanishing set of a cell lie in low flats or the next overlap
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760]
 related: [S2981]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N122.md]
 superseded_by:
 tags: [project-b, overlap, parity-sub-hull]
 statement_sha: ca8ee975411c068a
@@ -33,3 +33,4 @@ Apply with $Z=F_*(T,a)$ on [[S3765]], [[S3770]]; with $Z=F_*(T)$ on [[S3768]]; w
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35, factoring the Ov clauses out of route 35 Theorem 2.1.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Correct. Pointwise from S2621(1): cell points off the layer are zeros of $g_T^H$, so a non-zero point off $\Lambda_k\cup U_{\le T_*}$ leaves $C_T^H$ and lies in one more piece of $H$. |

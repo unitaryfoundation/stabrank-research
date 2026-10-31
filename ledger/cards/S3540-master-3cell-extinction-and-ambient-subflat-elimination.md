@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2622, S3000, S3160]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, deep-3cells, degree-4-collapse, subflat-extinction, phantom-clusters, referee-synthesis]
-superseded_by: S3222
+superseded_by: S4143
 statement_sha: bc69f8cb5ad613ea
 ---
 

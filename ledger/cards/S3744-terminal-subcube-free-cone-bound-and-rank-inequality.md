@@ -3,16 +3,16 @@ id: S3744
 aliases: [S3744]
 kind: theorem
 title: Terminal coordinate subcube with shallow free cones gives M D_k(T_*) >= delta_0 C(n', k)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0047, S2880, S3797, S4041]
+uses: [S0047, S2880, S3797, S4041, S2560]
 assumes: []
 concludes: []
 related: [S3552, S3551, S3187, S3184, S2886, S3225, S3745, S3746]
 proofs: [attacks/round35-repair/succ-13-15-note.md#s3744, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#thm-81, attacks/round35-repair/W3-B-note.md#sec-5]
-referees: []
+referees: [attacks/round36-referee/referee-N80.md]
 superseded_by:
 tags: [dicke, super-quadratic, subcube-cascade, free-cone]
 lean:
@@ -48,3 +48,5 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3744.
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3552.
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: hypothesis 1 becomes $a_{\mathrm{full}}(\mathcal Q)\le2$ with congruence; S4041(2) gives the same conclusion, as the proof uses $|L|+\rho\le M$. S2889 was only subadditivity (S0047).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Minor. Free-cone count, S4041(2) slicing (W3-B sec. 5) and the size estimate all check. $C_0$ is undefined in the sealed text; read as S2560's free cone. |
+- 2026-10-31 Per attacks/round36-referee/referee-N80.md, S2560 defines the free coordinate cone $C_0(A)$, and no listed card reaches it.

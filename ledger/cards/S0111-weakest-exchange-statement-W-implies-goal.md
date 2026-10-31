@@ -3,17 +3,17 @@ id: S0111
 aliases: [S0111]
 kind: theorem
 title: weakest exchange statement (W): one threshold T <= n^(3/5-eps), one rank-attaining decomposition with off-U depth <= (2/5)(T+1-a_N)-3, implies chi(D^n_5) >= n^(2+eps')
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0041, S0054, S0100, S0101, S0302]
+uses: [S0041, S0100, S0101, S0302, S4180, S4234]
 assumes: [S0112]
 concludes: [S0045]
 related: [S0045, S0056, S0057, S0112]
 proofs: [attacks/round25-exchange/01-basis-exchange.md]
 referees: [attacks/round25-exchange/08-referee-01.md]
-superseded_by:
+superseded_by: S4235
 tags: [exact, 2-adic, exchange, reduction]
 statement_sha: 6faddb7dbe968ebf
 ---
@@ -35,3 +35,6 @@ Prop 10.7b ([[S0056]]) in its weakest form: one threshold, one decomposition, de
 - 2026-10-02 created and proved in round 25 by agent 01.
 - 2026-10-02 refereed by agent 08 (`attacks/round25-exchange/08-referee-01.md` §10): Correct (contrapositive of Cor 10.2 with Lemma 10.0(b); the sufficient forms S1--S3 checked). Coordinator had verified independently. Status set to refereed.
 - 2026-10-03 `uses` re-pointed from [[S0043]] to [[S0302]] (S0043 deprecated; the proof needs only $\chi(D^n_5)\le\chi(T^{\otimes m})$ with $m=O(n)$, which S0302 gives with $m=4n-4$). Reduction fields added: the second sufficient form is [[S0112]] implies [[S0045]].
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N85.md`): Overclaimed. (W) implies the goal, proved. But $e^{\min}\le CM^\theta$ and $a_{\max}\le CM^\theta$ are not shown sufficient for (W): Cor 6.3 proves "(W) at $n$, or $M\ge n^{2+\epsilon}$", which gives the goal, not (W). |
+- 2026-10-31 Per attacks/round36-referee/referee-N85.md, S4180 is invoked for $e^{\min}(V,t)\le a_{\max}(V)$ in the third sufficient form; S0112 stays in assumes only.
+- 2026-10-31 Overclaimed, attacks/round36-referee/referee-N85.md: two depth forms are shown to give the goal, not (W), for $\theta\ge3/25$. Replaced by S4235; attacks/round36-referee/Y7-report.md.

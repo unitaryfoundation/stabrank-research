@@ -3,7 +3,7 @@ id: S3959
 aliases: [S3959]
 kind: theorem
 title: Variable-support Steiner degree-drop bound for the k-layer of an affine flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3140, S3145, S3962, S3967]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, steiner-bound, degree-drop]
 lean:
@@ -41,3 +41,4 @@ Route 43, section 1, Lemma 1.1(2). Referee: `attacks/round35-repair/referee-R17.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from clause (2) of S3140.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N76.md`): Minor. Double count and the $|V|$ bound are right. The route's product identity for the last link is false, off by $k/(k - r_1)$; the true ratio $\prod_{t < r_1} (k - t)/(n - t) \le 1$ needs only $n \ge k$. |

@@ -3,7 +3,7 @@ id: S3500
 title: Alternating symplectic shear distribution on F2^n for pure-CZ diagonal Cliffords
 kind: lemma
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
 priority: high
 tags: [dicke, clifford, stabilizer-rank, walsh-hadamard, symplectic]
 uses: []
@@ -33,3 +33,4 @@ For any $B \in \mathrm{Alt}_n(\mathbb{F}_2)$ and $a \in \mathbb{F}_2^n$, $a \cdo
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: $\mathrm{im}(L_a)=a^\perp$ and $2^{-(n-1)}$ law re-derived
 - 2026-10-29 spurious `uses` entries removed: S2320 (referee review: not used by the proof).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Correct. $a\cdot Ba=0$ on Alt; $E^{(j_0,l)}a=e_l+a_le_{j_0}$ gives $n-1$ independent vectors in $a^\perp$; fibres of a surjective linear map are equal. |

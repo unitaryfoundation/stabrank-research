@@ -3,7 +3,7 @@ id: S3750
 aliases: [S3750]
 kind: lemma
 title: Four-branch phase and coefficient lock on varpi^3-normalized pure deep 3-cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3461, S3081, S2401, S2681, S2682, S3000, S3085, S3086]
 proofs: [attacks/round35-repair/succ-10-12-note.md, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N18.md]
 superseded_by:
 tags: [2-adic, 3-cell, phase-lock, coefficient-lock, unit-pivot, successor]
 lean:
@@ -46,3 +46,4 @@ Use. S3085 and S3086 need only this card and S2342 (R14, R15), so they can be re
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-10-12 as successor of S3461 (clause 2) and carrier of the true clauses of S3081.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. Reductions mod $\varpi^3$ at scales $\varpi^{e_1}$, $\varpi^{e_3}$ redone; every clause follows from S2240(1), S2342(1). Hypotheses $e_3\ge e_{\mathrm{sh}}+3$ and three-piece normalization are sealed. |

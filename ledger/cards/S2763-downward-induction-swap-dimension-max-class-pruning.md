@@ -3,7 +3,7 @@ id: S2763
 aliases: [S2763]
 kind: theorem
 title: "Downward-induction swap-dimension and max-column-class pruning eliminating the swap-heavy branch"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, downward-induction, swap-heavy-branch, column-multiplicity, outside-layer-vanishing, reed-muller]
+superseded_by: S4134
 statement_sha: 36e1beaa17661eff
 ---
 
@@ -43,6 +44,10 @@ Eliminates the swap-heavy branch ($s_{\max}(A_T)$ or $d_{\mathrm{pair}}(A_T)$ la
 
 Proved in `attacks/round31-argon/24-swap-pair-subcube-protrusion.md` (Section 4, Theorem 4.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N09.md`, under this card.
+
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 24.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N09.md`): Wrong. Clauses 1, 2 and the displayed bound of 3 hold. The tail $O_{k,\mu_0}((\log n)^k)$ needs $T_*,\log M=O(\log n)$, not sealed: $\mathbf 1_{\mathbb F_2^n}$ minus off-layer singletons gives $\binom n3$ at $k=3$. |
+- 2026-10-30 Round 36 N09: the tail in log n of clause 3 fails, explicit example with $\binom{n}{3}$ points at $k=3$; clauses 1, 2 stand in S4134; attacks/round36-referee/Z6-report.md.

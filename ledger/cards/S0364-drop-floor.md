@@ -3,14 +3,14 @@ id: S0364
 aliases: [S0364]
 kind: lemma
 title: drop floor: every optimal decomposition of psi_{a,b}, b >= 2, has a term annihilated by a projection with |u_R| >= 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-03
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0316, S0318, S0030, S0337]
 related: [S0336]
-proofs: [attacks/dicke-program/proofs/separability_3b/REPORT.md]
-referees: []
+proofs: [attacks/dicke-program/proofs/separability_3b/REPORT.md, attacks/round36-referee/referee-N106.md]
+referees: [attacks/round36-referee/referee-N111.md]
 superseded_by:
 tags: [W-state, structure, separability]
 statement_sha: e21867b70a44e042
@@ -31,3 +31,4 @@ Proposition 2 of the report. If no term had an $X$-direction on $R$, every term 
 ## History
 
 - 2026-10-03 card created from `attacks/dicke-program/proofs/separability_3b/REPORT.md`; unrefereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N111.md`): Correct. N106's proof closes: S0316 parity; all $u_R=0$ forces $|T|\ge b\lceil a/2\rceil>\lceil a/2\rceil\lceil b/2\rceil\ge\gamma(a,b)$ (S0030, S0318); the opposite sign annihilates the term, so the drop is at least $1$. |

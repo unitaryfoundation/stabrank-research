@@ -3,7 +3,7 @@ id: S3845
 aliases: [S3845]
 kind: lemma
 title: Kraft density of low-dimension m-cell parity hulls inside a high (m-1)-flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2947, S2949, S2803]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md#thm-53]
-referees: []
+referees: [attacks/round36-referee/referee-N88.md]
 superseded_by:
 tags: [kraft-subcriticality, parity-hull, successor]
 lean:
@@ -38,3 +38,4 @@ Route 33 Theorem 5.3(2) and Theorem 5.1(3); `attacks/round35-repair/referee-R08.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 3 of S2947 and clause 2 of S2949.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Minor. Main bound is a term count. The $m=4$ factor 4 needs S2943(2), stated for normalized phases; normalization moves only $\kappa_l$, not $\lambda_l$, so $A_{T,a}$ and the fibres are unchanged. |

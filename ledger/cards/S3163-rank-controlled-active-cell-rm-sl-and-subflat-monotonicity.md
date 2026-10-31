@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S2142, S2303, S2420, S2545, S2620, S2621, S2781, S2882, S3970, S3972, S3973, S3977, S4030]
+uses: [S0001, S0004, S0041, S2142, S2303, S2620, S2621, S2781, S2882, S3970, S3972, S3973, S3977, S4030, S4090, S4103]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149]
@@ -49,3 +49,5 @@ Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Minor. All clauses hold. At $\rho=2$ the cited S3161(3), S2781(3) do not cover a subflat with complex $\hat c$; a two-line atom argument repairs it. Needs only $I\subseteq T$. |
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: needs $I\subseteq T$ of size $\rho_{\mathrm{eff}}$, the chain, and R18's repair S3977; sealed $I_F(T)$ now means the set of S3972.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: clause 3 repeats the proof of S2622(1) with $\psi_{\mathrm{rel}}$ in place of $3(m-1)$; that proof is S4030.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: clause 3 uses S2420(1), which stands; re-pointed to S4090.
+- 2026-10-30 Uses the support bound on a $\rho$-term sum on $F$, now S4103(3)(a). See attacks/round36-referee/Z3-report.md.

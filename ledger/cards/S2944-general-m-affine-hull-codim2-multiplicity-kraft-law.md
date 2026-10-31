@@ -9,7 +9,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0425, S2420, S2480, S2486, S2940, S3800]
+uses: [S0425, S2480, S2486, S2940, S3800]
 assumes: []
 concludes: []
 related: [S2108, S2149, S2801]
@@ -48,3 +48,4 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R08.md`): Minor. (1) is only a codimension-$\ge2$ puncture law; route omits the bound $\dim F-T_*$, immediate from $\dim A_{l'}\le T_*$. (2), (3) are exact double counting. |
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 on $\Omega_T^\circ$, $\Omega_{T,a}^\circ$ with $G=B_l,D_{l'}$; (2), (3) self-contained; S2483 is not in route 33.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; clause 1 is S3800, already in `uses`; clauses 2, 3 are self-contained double counts.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: no layer count here; clause 1 is S3800 and clauses 2, 3 are double counts. S2420 not invoked; edge dropped.

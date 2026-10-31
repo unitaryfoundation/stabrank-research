@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [dicke, stabilizer-rank, walsh-hadamard, 2-adic, full-support, synthesis]
-uses: [S0420, S2323, S3501, S3502, S3505, S3506, S3508, S3510, S3512, S3513, S3515, S3518]
+uses: [S0420, S3502, S3505, S3506, S3508, S3510, S3513, S3515, S3518, S4202, S4260, S4284]
 related: [S2107, S2545, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
 date: 2026-10-26
@@ -27,3 +27,6 @@ Combines `S3501`, `S3502`, `S3504`, `S3505`, `S3506`, `S3512`, `S3515`, and `S35
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13): verdict Minor: narrative compound card; S0420 credited with a bound it lacks; S2107 clause
+- 2026-10-30 Round 36: re-pointed to S4202; clause 1's bound holds as S4202 clause 2 for $a_{\max}$, clause 3 for independent terms. Status stays stated. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 Only the count $M'\le2M-1$ for a nonzero target; status stays stated; see attacks/round36-referee/Y10-report.md.
+- 2026-10-31 Round 36: $M'\le3M-1$ and integrality are S3501(3) for a decomposition of $D^n_k$, the hypothesis now sealed; re-pointed to S4284; stays stated; attacks/round36-referee/Y12-report.md.

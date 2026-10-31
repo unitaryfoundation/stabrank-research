@@ -10,7 +10,7 @@ round: attacks/round29-depth
 uses: [S0562, S0541, S0825]
 related: [S0827, S0662, S0663, S0826, S0822]
 proofs: [attacks/round29-depth/19-integral-rank.md]
-referees: [attacks/round29-depth/32-referee-19.md]
+referees: [attacks/round29-depth/32-referee-19.md, attacks/round36-referee/referee-N55.md]
 superseded_by:
 tags: [chain, atoms, relaxed, round29]
 statement_sha: f449094cd4576884
@@ -32,3 +32,4 @@ A point $(x,k)$ sees exactly three pieces (four at level $0$): $u'^k_a$ (value $
 
 - 2026-10-10 created in round 29 by route 19.
 - 2026-10-10 refereed Correct by round 29 route 32 (`attacks/round29-depth/32-referee-19.md`, S0980 section). The atom list was re-derived from S0562 and the flatness criterion checked through the level-set sizes $2^{d-1-r}(2^r\pm1)$ and $2^{d-1}$. Independent check with `scripts/r29_32_chain.py`: the predicted atoms equal the exact-signature atoms on four chains. The Description now names which form of B3.5 is corrected. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. Signature reading, atom list, freeness below top, and the top flatness criterion re-derived, including all half-rank cases. |

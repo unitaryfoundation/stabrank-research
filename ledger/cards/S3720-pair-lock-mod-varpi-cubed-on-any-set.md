@@ -3,7 +3,7 @@ id: S3720
 aliases: [S3720]
 kind: lemma
 title: a pair of equal-valuation terms cancelling mod varpi^3 on a set has constant phase ratio on that set
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3521, S2502, S2504, S2506]
 proofs: [attacks/round35-repair/succ-14-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N72.md]
 superseded_by:
 tags: [phantom-clusters, 01-depth, m-cells, local-cancellation, round35]
 lean:
@@ -34,3 +34,4 @@ Successor of clause (3) of [[S3521]]. Two things were wrong with that clause. At
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Correct. Divide by $\tau_2(x)$, multiply by $\varpi^e$; $\chi(x)\equiv-\alpha_2/\alpha_1$ mod $\varpi^3$; $\mu_4$ injects; last clause is the identity. |

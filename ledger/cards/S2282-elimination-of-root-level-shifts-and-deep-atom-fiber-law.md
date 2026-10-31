@@ -3,17 +3,17 @@ id: S2282
 aliases: [S2282]
 kind: theorem
 title: "elimination of root level shifts and unconditional single-stabilizer fiber law on deep chain atoms"
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S0373, S0662, S0663, S1320, S1540, S1541, S1680, S2180, S2183, S2280, S2281]
+uses: [S0001, S0100, S0373, S0662, S0663, S1320, S1540, S1541, S1680, S2280, S2281, S4254]
 assumes: []
 concludes: []
-related: [S1322, S1546, S2283]
+related: [S1322, S1546, S2283, S4291, S2183]
 proofs: [attacks/round30-structure/31-referee26-off-support-lifts.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
-superseded_by: 
+superseded_by: S4291
 tags: [chain, lossless-lifts, off-support-shifts, deep-atoms, round30]
 lean:
 statement_sha: 6627642815384697
@@ -44,6 +44,11 @@ This theorem completes the elimination of off-support Walsh shifts and repairs/g
 - Proved in `attacks/round30-structure/31-referee26-off-support-lifts.md` (Theorem 3.1).
 - Verified in `scripts/r30_31_check.py`.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/Y13-report.md`, under this card.
+
 ## History
 
 - 2026-10-14 created in round 30 by route 31.
+- 2026-10-31 Clause 2 is false: Example K3, attacks/round36-referee/Y13-note.md Section 2, both regimes, $L=3$, $k_0(1)=01$. S4291 keeps clause 1 and clause 3 under support preservation. attacks/round36-referee/Y13-report.md.
+- 2026-10-31 S2180 clause 2 is kept in S4254; S2183 is only a back-reference, as route 31 Theorem 3.1 proves its own fibre law. attacks/round36-referee/Y9-report.md.
+- 2026-10-31 Example K3 of `attacks/round36-referee/Y13-note.md` was rechecked entry by entry in `attacks/round36-referee/referee-N120.md` and is valid.

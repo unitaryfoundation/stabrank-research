@@ -6,7 +6,7 @@ kind: theorem
 status: stated
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, symplectic-isotropy, master-theorem, cross-shell-slicing]
-uses: [S0001, S0065, S0420, S0425, S2340, S2341, S2342, S2422, S2522, S2524, S2621, S2860, S2861, S2862, S2863, S2864, S2865, S2880, S2881, S2882, S3971, S3750, S3900, S3901, S3902, S3903, S3904, S3905, S3924, S3926]
+uses: [S0001, S0420, S0425, S2342, S2522, S2524, S2621, S2860, S2864, S2880, S2882, S3971, S3750, S3900, S3901, S3902, S3903, S3904, S3905, S3924, S3926, S4261, S4262]
 related: [S0023, S2803]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
@@ -36,3 +36,8 @@ See Section 5 (Theorem 5.2) of `attacks/round31-argon/39-symplectic-isotropy-tre
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: range citation only; the card has no proof of its four laws (R14), so no step invokes S2883.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: range citation S2340-S2345 only; route 39 never names S2345. Card stays stated.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S3060 to S3750, S3924; S3061, S3065 to S3900, S3926; S3062 to S3901, S3902; S3063 to S3903; S3064 to S3904, S3905. Stays stated: no proof for optimal decompositions.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: route 39 never cites S2422 and the card body does not either; edge dropped so that deprecating S2422 does not taint it.
+- 2026-10-30 Range citation only: route 39 Thm 5.2 names none of them and the card has no proof of its laws; stays stated; attacks/round36-referee/Z8-report.md.
+- 2026-10-30 Range citation only; route 39 Theorem 5.2 never names S2881 and the card has no proof of its laws; stays stated, attacks/round36-referee/Z9-report.md.
+- 2026-10-30 Route 39 never cites S0065; the card stays stated; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 Route 39 sections 3, 4 cite S2340(1),(2) and S2341(1), which stand in S4261, S4262; status stays stated; see attacks/round36-referee/Y10-report.md.

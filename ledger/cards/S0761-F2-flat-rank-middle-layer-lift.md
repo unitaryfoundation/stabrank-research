@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0342]
+uses: [S4230]
 related: [S0060, S0346]
 proofs: [attacks/round29-depth/08-layer-followups.md]
 referees: [attacks/round29-depth/21-referee-08.md]
@@ -33,3 +33,4 @@ Route file section B, Lemma B.1; the lift is checked pointwise at $k=4$ by `uv r
 
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (b)): Correct. Both directions re-derived (restriction to $x_{2k}=1$; the lift $\tilde G=(G\times\{1\})+\{0,(\mathbf 1,1)\}$ is a flat of dimension $\dim G+1$); the lift of an independently found 5-flat decomposition of $\delta_{7,3}$ checked pointwise against $\delta_{8,4}$ (`scripts/r29_21_sat.py 7 5 3 --lift`). Status set to refereed.
+- 2026-10-31 Takes the definition of $\rho_2$; its sealed text names S0342, read S4230; attacks/round36-referee/Y7-report.md.

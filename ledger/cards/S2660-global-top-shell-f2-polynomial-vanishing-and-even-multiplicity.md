@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S0164, S0165, S2240, S2400, S2500]
+uses: [S0001, S0041, S2240]
 assumes: []
 concludes: []
 related: [S0045, S0351, S0622, S2342, S2343, S2506, S2661, S2662]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N06.md]
 superseded_by:
 tags: [top-shell, residue-parity, F2-polynomial, even-multiplicity, Dicke-state, round31]
 statement_sha: bdd46e01ddd414a6
@@ -45,3 +45,5 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 1 
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: route 19 never names S2344 for this theorem; even multiplicity is S2400, already in uses.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N06.md`): Correct. Reduction mod $\varpi$ gives even multiplicity off $U$; (2) is parity; in (3), $\lvert L\rvert2^{T_*}<\frac12\lvert A_l\rvert$ and one proper partner would leave half of $A_l$ in the support. |
+- 2026-10-30 Round 36: uses trimmed per referee N06; attacks/round36-referee/Z5-report.md.

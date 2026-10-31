@@ -3,14 +3,14 @@ id: S3770
 aliases: [S3770]
 kind: theorem
 title: full nonvanishing on parity sub-hulls of active deep 3-cells with depths other than 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S3761, S3762]
 related: [S2401, S2981, S3382, S3460]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N19.md]
 superseded_by:
 tags: [project-b, deep-cells, parity-sub-hull]
 statement_sha: b6b77851ebc8c205
@@ -38,3 +38,4 @@ Off the layer: [[S3766]] with $Z=F_*(T,a)$.
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the $e_1=e_2>e_3$ clause of S2981(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Correct. Hypotheses force $e_1\ge3$ and $e_3=1$ or $e_3\ge3$, so $0$, $2-e_1$, $2-e_3$ are pairwise distinct and each $\Theta$ has a unique least term. |

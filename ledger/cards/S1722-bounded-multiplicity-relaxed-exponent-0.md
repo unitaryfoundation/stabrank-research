@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0100, S0541, S0741, S0820, S0821, S0822, S0825]
 related: [S0828, S0832, S0983, S0666, S0562, S0714, S0442, S0987, S1723, S1724, S1726]
 proofs: [attacks/round30-structure/06-log-enlargement.md]
-referees: [attacks/round30-structure/14-referee-06.md]
+referees: [attacks/round30-structure/14-referee-06.md, attacks/round36-referee/referee-N37.md]
 superseded_by:
 tags: [relaxed, atoms, enlargement, multiplicity, integral-rank, round30]
 statement_sha: ceddd709aee9b82d
@@ -45,3 +45,4 @@ Independent construction of $V'$ (referee route 14): `uv run --with numpy python
   - the binomial count, $N<(M+1)^\mu$, $V\subseteq V'$, and $K\ge\chi(t)$.
 
   The independent numerical construction is in Evidence. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Correct. Atoms, inclusion-exclusion, ladders, products and the binomial count all re-derived; last sentence needs S0101, reachable only through S0821. |

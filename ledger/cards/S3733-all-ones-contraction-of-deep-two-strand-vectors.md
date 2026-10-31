@@ -3,11 +3,11 @@ id: S3733
 aliases: [S3733]
 kind: theorem
 title: a deep two-strand vector with nonzero gamma and a lift in V through the all-ones functional has gamma = 1 and chi(c) <= 2L+3
-status: proved
+status: stated
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2282, S3729, S3730, S3732]
+uses: [S4291, S4292, S4293, S4295]
 assumes: []
 concludes: []
 related: [S3535, S2283, S1546, S1322]
@@ -34,3 +34,4 @@ For $\varphi=\mathbf 1_k$ the condition (a) of [[S3729]] is automatic when $\gam
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 Needs gamma=1 in regime (a), which rested on the false S3730. Missing step: support preservation for all-ones lifts, or a direct proof of gamma=1. attacks/round36-referee/Y13-report.md.

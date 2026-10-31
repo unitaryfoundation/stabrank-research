@@ -3,7 +3,7 @@ id: S3979
 aliases: [S3979]
 kind: lemma
 title: Two-circle classification of three-term phantom relations on an affine flat with corrected coefficient lock
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3162, S3522, S2342]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#lem-31]
-referees: []
+referees: [attacks/round36-referee/referee-N95.md]
 superseded_by:
 tags: [round35, dicke, phantom-cluster, two-circle-geometry, 3-cells]
 lean:
@@ -43,3 +43,4 @@ Route 44 Lemma 3.1 and proof, which derives $2c_1\eta_1=-(1-i)c_2\eta_2$ and $-2
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of S3162.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N95.md`): Minor. Route's two linear equations give the sealed lock, re-derived and tested on an example; base point $x_0$ of $\ell$ must satisfy $\psi_2(x_0)=\eta_2$, and the route's own $\varpi^{-1}$ forms are false, as the card says. |

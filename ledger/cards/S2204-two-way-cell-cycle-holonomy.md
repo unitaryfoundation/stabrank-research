@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S2120, S2121, S2122, S2124]
+uses: [S0001, S0100, S2120, S4190]
 assumes: []
 concludes: []
-related: [S0925, S2125, S2205, S2206]
+related: [S0925, S2125, S2205, S2206, S4251]
 proofs: [attacks/round30-structure/27-referee23-poset-01-depth.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
 superseded_by: 
@@ -47,3 +47,5 @@ Theorem 3.1 of `attacks/round30-structure/27-referee23-poset-01-depth.md`. Estab
 ## History
 
 - 2026-10-14 created in round 30 by route 27.
+- 2026-10-30 Needs item 1 and rank 1 on deep cells, kept in S4190. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 Neither is invoked: route 27 Theorem 3.1 rests on S4190; S2121 appears only in a remark the sealed text omits. attacks/round36-referee/Y9-report.md.

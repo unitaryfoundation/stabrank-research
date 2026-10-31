@@ -3,15 +3,15 @@ id: S0165
 aliases: [S0165]
 kind: proposition
 title: carry recursion; minimality is exactly that every carry is rank-attaining in its class
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0164, S0203]
-related: [S0057, S0107]
+related: [S0057, S0107, S4212]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: [attacks/round28-amax/05-referee-r25-04.md]
-superseded_by:
+superseded_by: S4212
 tags: [exact, 2-adic, minimality, exchange]
 statement_sha: 16b28299cca51c4f
 ---
@@ -30,7 +30,11 @@ Referee note (round 28 route 05): part (1) needs the target $t$ **integral** (th
 
 `attacks/round25-exchange/04-F2-dependence.md` Prop 3.1.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N62.md`, under this card.
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct (after fixes: integrality of $t$ made explicit above), round 28 route 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N62.md`): Wrong. Integrality of $t$ is dropped: for $t=\frac12(\delta_0+\delta_1)$, $n=1$, $J_0$ is no dependence. "Each carry" also fails at the top carry for $t=\mathbf 1_{\Lambda_1}$, $n=2$. Part (2) stands. |
+- 2026-10-31 Refuted: integrality dropped and top carry false in (1); counterexamples in attacks/round36-referee/referee-N62.md; successor S4212, see attacks/round36-referee/Y5-report.md.

@@ -7,7 +7,7 @@ status: stated
 priority: normal
 date: 2026-10-06
 round: attacks/round27-genericity
-uses: [S0100, S0103]
+uses: [S0100, S4180]
 related: [S0106, S0381, S0382, S0384, S0421, S0422, S0426]
 proofs: []
 referees: []
@@ -33,3 +33,4 @@ Definitions in `attacks/round25-exchange/01-basis-exchange.md` and `attacks/roun
 ## History
 
 - 2026-10-06 created by the coordinator in round 27 (ledger hygiene; no mathematical content beyond S0100/S0103).
+- 2026-10-30 Edge S0103 re-pointed to S4180: $a_{\max}=\max_te^{\min}$ and $A(M)\le M\log_2M$ stand; the sealed Statement still names S0103; see attacks/round36-referee/Y2-report.md.

@@ -7,7 +7,7 @@ status: stated
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0004, S0041, S2102]
+uses: [S0001, S0004, S0041, S4240]
 related: [S1926, S1927, S1922, S1924, S1925, S2104, S2106, S0622, S0045, S2149, S2260, S2263]
 proofs: []
 referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
@@ -32,3 +32,4 @@ The sharpened form of [[S1926]] enabled by the $n$-free truncated cell closure [
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 checked by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): well-posed conjecture. Stays stated.
+- 2026-10-31 Reads only the numbers $\bar e$, which S4240 keeps verbatim; sealed link to S2102 is a label; attacks/round36-referee/Y8-report.md.

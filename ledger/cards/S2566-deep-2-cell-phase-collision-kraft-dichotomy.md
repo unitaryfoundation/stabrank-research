@@ -1,12 +1,12 @@
 ---
 id: S2566
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [dicke, code-merging, sinha-lovitz, 2-cell-kraft, phase-collision, stabilizer-rank]
-uses: [S0001, S0065, S0425, S2140, S2260, S2263]
-related: [S0023, S0622, S2149, S2565, S2567]
+uses: [S0001, S2241]
+related: [S0023, S0622, S2149, S2565, S2567, S4112]
 created: 2026-10-22
 updated: 2026-10-22
 author: round31-argon-14
@@ -14,6 +14,7 @@ title: "Deep 2-cell phase-collision versus 3-overlap Kraft dichotomy and Sinha-L
 proofs: [attacks/round31-argon/14-extremal-flats-krawtchouk-fanout.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 date: 2026-10-22
+superseded_by: S4112
 statement_sha: b6e211d88cfb6ba0
 ---
 
@@ -43,6 +44,12 @@ Let $\Phi = \sum_{l=1}^r \tilde{\phi}_l$ be a rank-$r$ stabilizer decomposition 
 - an affine hyperplane $H_{12} \subsetneq A_{12}$ of codimension 1 (so $W_{12} \subseteq H_{12}$ and $A_{12} \setminus H_{12} \subseteq \bigcup_{l \notin \{l_1, l_2\}} (A_{12} \cap A_l)$); or
 - a union of affine flats of codimension $\ge 2$ in $A_{12}$ (or empty), in which case [[S2260]] and [[S2263]] give $\sum_{l \notin \{l_1, l_2\}} 2^{-\mathrm{codim}_{A_{12}}(A_{12} \cap A_l)} \ge 1 - \frac{7}{8} = \frac{1}{8}$. Since there are at most $r - 2 < r$ flats $l \notin \{l_1, l_2\}$, the maximum summand is at least $\frac{1}{8r}$, so there exists $l_3 \notin \{l_1, l_2\}$ with $2^{-\mathrm{codim}_{A_{12}}(A_{123})} \ge \frac{1}{8r}$, i.e., $\mathrm{codim}_{A_{12}}(A_{123}) \le \lceil \log_2 r \rceil + 3$. $\blacksquare$
 
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N04.md`, under this card.
+
 ## History
 
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: the statement and proof never invoke S2150; edge dropped so its demotion does not reach this card.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Wrong. Part 2 drops the route's deep hypothesis. At $n=9,k=4$ a mixed 2-cell with coefficients $\frac12$ fails all three alternatives, Kraft sum $\frac1{16}$. Part 1 holds. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Wrong in attacks/round36-referee/referee-N04.md; Part 2 drops the deep hypothesis, example $n=9$, $k=4$. S4112 adds $W_{12}\cap\Lambda_k=\emptyset$ and keeps Part 1 and the Moreover clause.

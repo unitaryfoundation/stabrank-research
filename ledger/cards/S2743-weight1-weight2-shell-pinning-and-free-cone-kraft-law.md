@@ -3,7 +3,7 @@ id: S2743
 aliases: [S2743]
 kind: theorem
 title: "Weight-1 and weight-2 outside-layer shell pinning, free-cone subcube Kraft sum rule, and valuation-stratified cone inheritance"
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 created: 2026-10-22
@@ -15,6 +15,7 @@ uses: [S0047, S1640, S2240, S2400, S2540, S2560, S2561, S2568]
 related: [S2149, S2742, S2744]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, weight-1-shell, weight-2-shell, free-cone-inheritance, kraft-sum-rule, round31]
+superseded_by: S4131
 statement_sha: 96f703bc0414d8d6
 ---
 
@@ -41,6 +42,10 @@ Exploits the identity $A_l \cap \Lambda_1 = \{e_i : i \in C_0(A_l)\}$ for origin
 
 Proved in `attacks/round31-argon/23-lower-weight-shells-pinning.md` Section 4 (Theorem 4.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N08.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 23.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N08.md`): Wrong. Weight-1 inequality fails: a low flat missing $0$ holds $\dim+1$ weight-1 points, giving $4\le3$ on $\mathbb F_2^5$. The $\log_2$ forcing also fails when $T$ has non-leaders. Kraft sum rule stands. |
+- 2026-10-30 Round 36 N08: weight-1 inequality and forcing bound fail by explicit decompositions; corrected in S4131; attacks/round36-referee/Z6-report.md.

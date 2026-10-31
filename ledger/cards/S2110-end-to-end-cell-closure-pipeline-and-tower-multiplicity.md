@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0004, S0100, S0101, S0620, S0623, S0710, S0741, S0820, S0821, S0986, S1620, S1720, S1902, S2100, S2101, S2102, S2103]
+uses: [S0004, S0100, S0101, S0620, S0623, S0710, S0741, S0820, S0821, S0986, S1620, S1720, S1902, S2100, S2101, S2103, S4240]
 related: [S0023, S0622, S0828, S0831, S1726, S1906, S1907, S1908, S2260, S2261, S2262, S2263]
 proofs: [attacks/round30-structure/22-cell-closure.md]
-referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
+referees: [attacks/round30-structure/30-referee22-acell-pipeline.md, attacks/round36-referee/referee-N48.md]
 superseded_by:
 tags: [cells, multiplicity, enlargement, division, tower, Dicke, round30]
 statement_sha: 2f74b4378b20042b
@@ -36,3 +36,5 @@ hence for fixed $m,K$ and all sufficiently large $r$, $\mu\ge m$ (and $\mu\ge4,6
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): end-to-end cell-closure pipeline and tower multiplicity bounds verified; sharpened in S2263(2) to mu >= 7 at m=3 and mu >= 8 at m=4. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N48.md`): Minor. (a) wrongly says S1908 bounds $e_\mu$; repaired by $V_W^{\rm cell}\subseteq V_+$. (c) branch $e=2\mu$ needs a sharper count; repaired. (b) correct, "equivalently" is loose. |
+- 2026-10-31 (a) uses the dimension display, (c) uses $\bar e(\mu)$ at true multiplicity, the clean case of S4240; attacks/round36-referee/Y8-report.md.

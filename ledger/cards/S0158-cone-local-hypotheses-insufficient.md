@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0054, S0142, S0150, S0151, S0440, S0203]
+uses: [S0001, S0041, S0142, S0150, S0151, S0440, S4221, S4234]
 related: [S0057, S0209]
 proofs: [attacks/round25-exchange/03-compression.md]
 referees: []
@@ -35,3 +35,5 @@ Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §12:
 - 2026-10-02 created and proved in round 25 by agent 03.
 - 2026-10-05 refereed Gap by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md); status unchanged.
 - 2026-10-05 coordinator: uses re-pointed (S0153 -> S0440) after round 26 referee 05 deprecated the old cards (`attacks/round26-towers/05-referee-r25-03.md`).
+- 2026-10-31 Edge S0203 re-pointed to S4221: route 06 Remark 4.4 cites only the rank equalities; the Gap of round 26 is unaffected; see attacks/round36-referee/Y6-report.md.
+- 2026-10-31 Takes $\mathrm{Deep}_T$ and Thm 10.1(3), in S4234; its sealed text names S0054, read S4234; attacks/round36-referee/Y7-report.md.

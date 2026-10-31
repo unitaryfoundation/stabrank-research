@@ -7,12 +7,12 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0001, S0562]
+uses: [S0001, S0562, S0660]
 assumes: []
 concludes: []
 related: [S0660, S0663, S0561]
 proofs: [attacks/round29-depth/03-catch-up.md]
-referees: [attacks/round29-depth/12-referee-03.md]
+referees: [attacks/round29-depth/12-referee-03.md, attacks/round36-referee/referee-N40.md]
 superseded_by:
 tags: [chain, rays, round29]
 statement_sha: 2c8d4ad3d679abf8
@@ -34,3 +34,5 @@ These are the "rays supported on two consecutive levels" of round 28 route 02 Co
 
 - 2026-10-10 created in round 29 by route 03.
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build)
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Correct. Pointwise identity, flat and constant-phase argument, and $u'-B=-(n_{k,T}+w^{(j)}_k)$ all check, since $(-1)^q=-\epsilon_k$ off $Z_k$. Only defect: $n_k$ is defined in S0660, which is not in `uses`. |
+- 2026-10-30 Referee N40: S0660 defines $n_k$, used in the sealed text. attacks/round36-referee/Y3-report.md.

@@ -3,7 +3,7 @@ id: S3924
 aliases: [S3924]
 kind: proposition
 title: Cross-branch coefficient difference at gap 1 and leader congruence for a cell on both odd branches
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3082, S3926, S3930]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-2, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-31]
-referees: []
+referees: [attacks/round36-referee/referee-N20.md]
 superseded_by:
 tags: [2-adic, 3-cell, gap-one, cross-branch-locking, successor]
 lean:
@@ -42,3 +42,4 @@ Dropped. The route's "moreover $\epsilon_{12}=0$ and $r_{l_1}\equiv r_{l_2}\equi
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3082.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. Subtraction of the two S3750 locks recomputed with $\overline{\eta(-i)}=i\overline{\eta(i)}$; checked on an explicit example. |

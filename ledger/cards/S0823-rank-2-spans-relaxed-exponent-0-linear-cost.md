@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0100, S0101, S0110, S0822]
+uses: [S0100, S0822, S4181]
 related: [S0183, S0746, S0741]
 proofs: [attacks/round29-depth/11-enlargement.md]
-referees: [attacks/round29-depth/18-referee-11.md]
+referees: [attacks/round29-depth/18-referee-11.md, attacks/round36-referee/referee-N55.md]
 superseded_by:
 tags: [relaxed, rank-2, ladder, round29]
 statement_sha: df39b8d3916514cf
@@ -32,3 +32,6 @@ By [[S0110]] (with its referee fix F1: same flat and ratio $\pm(-1)^\ell$, $\ell
 
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 refereed Correct by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 4): all cases of S0110 including F1; generator $u=(s_1-s_2)/\varpi\notin L_B$ in case (ii); formula for $u$ re-derived and checked pointwise (`scripts/r29_18_sieve.py`); dimension count $\le\lfloor\dim A_1/2\rfloor+4$. `uses` + S0101; Description mentions F1. Status set to refereed.
+- 2026-10-30 Edge S0110 re-pointed to S4181: the route's case (ii) at constant $\lambda$ moves to clause (iii) or (iv) after rescaling $s_2$; Statement unaffected; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Minor. Route's case (ii) mishandles constant $\lambda\ne0$ (there $L_V\ne L_B+Ru$); [[S4181]](iii) with $\gamma\in\mu_4$ repairs it. Count $r+4$ and the formula for $u$ check. |
+- 2026-10-31 Per attacks/round36-referee/referee-N55.md, S0101 is not invoked, since $L_V\subseteq L_S(V')$ comes from explicit generators.

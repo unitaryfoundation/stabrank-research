@@ -3,18 +3,19 @@ id: S2643
 aliases: [S2643]
 kind: theorem
 title: "Shifted-cutoff component collapse eliminating all shallow-e_3 3-cells and mixed-layer 3-cells with zero auxiliary flats"
-status: refereed
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0065, S2140, S2142, S2240, S2241, S2242, S2342, S2343, S2400, S2401, S2402, S2640, S2642, S4060]
+uses: [S0001, S0047, S0052, S2240, S2242, S2342, S2343, S2640, S4060, S4080, S4081]
 assumes: []
 concludes: []
-related: [S2346, S2403, S2405, S2644, S2645]
+related: [S2346, S2403, S2405, S2644, S2645, S4117]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [shifted-cutoff, component-collapse, 3-cell-elimination, mixed-layer-cap, zero-blowup, round31]
+superseded_by: S4117
 statement_sha: b741530da30c25ba
 ---
 
@@ -48,3 +49,6 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 - 2026-10-30 attacks/round35-repair/W2-L-report.md: the proof invokes S2342, S2343, S2402(3), S0052 only.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: route 18 never names S2344; parity is S2400, already in uses.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 3 closes the exchanged web off $U\cup E_{\mathrm{ov}}$, which is S4060 at $e=e_{\mathrm{cut}}+2$. Read $a_{N_{\mathrm{eff}}}$ as $a_N$; the index has no definition.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Overclaimed. Clauses 1, 2 stand. Clause 3 uses $a_{N_{\rm eff}}$, defined nowhere; proof reaches only $a_N$ with $N=\binom nk$. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: gap at least 3 phases are S4080(2); the mixed-layer step needs only $e_3\le2$, S4081(3).
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Overclaimed in attacks/round36-referee/referee-N05.md; $a_{N_{eff}}$ is undefined and the proof reaches $a_N$. Corrected in S4117, where clause 2 drops two false brackets.

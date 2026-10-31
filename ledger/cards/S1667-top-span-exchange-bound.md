@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0041, S0100, S0101, S0103, S0164, S0620]
+uses: [S0041, S0100, S0101, S0164, S0620, S4180]
 related: [S0169, S0175, S1668]
 proofs: [attacks/round30-structure/03-symmetry-classes.md]
-referees: [attacks/round30-structure/12-referee-03.md]
+referees: [attacks/round30-structure/12-referee-03.md, attacks/round36-referee/referee-N86.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, Dicke]
 statement_sha: 2e2aed9dbfe62890
@@ -34,3 +34,5 @@ Route file Lemma 4.1.
 
 - 2026-10-10 created in round 30 by route 03.
 - 2026-10-10 refereed by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 6): $h\in L_S(V)$, $c=t-h\in L_{V_W}$, $L_S(V_W)\subseteq L_S(V)$, [[S0101]], [[S0103]] on $V_W$, [[S0620]] re-checked. Correct after a Statement fix made before the first build: old "For $t=\mathbf 1_{\Lambda_k}$, $N=\binom nk$," new "For $t=\mathbf 1_{\Lambda_k}$ with $k\ge2$, $N=\binom nk$," ([[S0620]] is proved for $k\ge2$). Status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only $a_{\max}(V)\le M\log_2M$ is used; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N86.md`): Correct. $h\in L_S(V)$, $c=t-h\in L_{V_W}$, $\varpi^{a}c\in L_S(V_W)\subseteq L_S(V)$, then S0101, S4180, and S0620 with $D_k$ nondecreasing. No rank-attainment or independence of pieces is used. |

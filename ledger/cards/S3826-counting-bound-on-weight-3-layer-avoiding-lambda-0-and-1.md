@@ -3,7 +3,7 @@ id: S3826
 aliases: [S3826]
 kind: lemma
 title: Counting bound s_max (n - s_0)(n + 2 s_0 - 1) / 6 on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2723, S3827, S3828]
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
-referees: []
+referees: [attacks/round36-referee/referee-N88.md]
 superseded_by:
 tags: [dicke, layer-3, affine-flats, successor]
 lean:
@@ -37,3 +37,4 @@ Route 22, Theorem 4.1(3), proof. Checked by `attacks/round35-repair/referee-R06.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2723, clause 3.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. S3825 with S2721(3) at $s_1=0$ and S2561(2) at $r=3$; the algebra sums exactly to $s_{\max}(n-s_0)(n+2s_0-1)/6$. |

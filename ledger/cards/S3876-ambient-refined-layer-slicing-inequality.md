@@ -3,14 +3,14 @@ id: S3876
 aliases: [S3876]
 kind: theorem
 title: ambient-refined layer slicing inequality with pair and hull covers
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S2401, S3000, S3870]
+uses: [S0041, S0047, S3000, S3870, S4080]
 related: [S3005, S2805]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md#thm-71, attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N92.md]
 superseded_by:
 tags: [project-b, fixed-k, layer-slicing]
 statement_sha: 430f8b3b4ff8a5a3
@@ -40,3 +40,5 @@ W2-E-note section 8. Route 36 Theorem 7.1(1), proof line 271. R11, section on th
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3005(1).
+- 2026-10-30 attacks/round36-referee/Z1-report.md: leader pair exists by S4080(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N92.md`): Minor. Direct use of S3000(3), checked to S4170. S3000 needs $k\ge2$; the sealed setting allows $k=1$, repaired in note 3 by a direct pairing. |

@@ -3,17 +3,17 @@ id: S2124
 aliases: [S2124]
 kind: theorem
 title: "Pinned-Piece Theorem: local independence pins piece valuation"
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0420, S2100, S2120]
 assumes: []
 concludes: []
-related: [S1904, S2121, S2122, S2123, S2125, S2126, S2130]
+related: [S1904, S2121, S2122, S2123, S2125, S2126, S2130, S4252]
 proofs: [attacks/round30-structure/23-cell-01-rank.md]
 referees: [attacks/round30-structure/27-referee23-poset-01-depth.md]
-superseded_by:
+superseded_by: S4252
 tags: [valuation-pinning, local-kernel, cell-closure, glue-rank, zero-one-target]
 statement_sha: 3a94c62498a5e572
 ---
@@ -38,6 +38,12 @@ and $\epsilon_T(V, t) = \min\{e \ge 0 : \varpi^e t|_{C_T} \in \Lambda_T\} \le s(
 
 Theorem 2.1 of `attacks/round30-structure/23-cell-01-rank.md`. Explains at the cell level why depth above $e(B^{\mathrm{cell}})$ is purely a glue phenomenon (`S1904`): any piece whose restriction to a cell $C_T$ is linearly independent of the other pieces active on $C_T$ has its coefficient $b_l$ immediately pinned to depth $\le \epsilon_T(V, t) \le s(\rho_T)$.
 
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N64.md`, under this card.
+
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.5): exact glue sequence and local kernel support pinning verified. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N64.md`): Wrong. Link $s(\rho_T)\le e(B^{\rm cell})$ is false: $(1,1),(1,i)$ give $2\le1$. "$-v(b_l)=0$" is false for $t=2s_1$. Pinning and clauses 2, 3 stand. |
+- 2026-10-31 Referee N64: the link from s(rho_T) to e(B^cell) and the equality on private cells are false. Successor S4252 keeps the rest. attacks/round36-referee/Y9-report.md.

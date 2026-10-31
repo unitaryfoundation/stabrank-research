@@ -3,7 +3,7 @@ id: S3981
 aliases: [S3981]
 kind: theorem
 title: Unit-modulus indicator vanishes on phantom subflats of single-step, phantom-difference and odd-top-shell type
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3164, S2622]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-51]
-referees: []
+referees: [attacks/round36-referee/referee-N95.md]
 superseded_by:
 tags: [round35, dicke, unit-modulus-indicator, phantom-immunity]
 lean:
@@ -40,3 +40,4 @@ Route 44 Theorem 5.1(2) and proof. Checked by referee R18.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of S3164(2).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N95.md`): Correct. $g_T^H=-g_S^H$ on $A_{T'}$ and $-\mu_4=\mu_4$. All three cases checked; (c) needs only $e_{\max}(S)\ge1$, not $S\subseteq H_{\mathrm{deep}}$, so the dropped hypothesis is harmless. |

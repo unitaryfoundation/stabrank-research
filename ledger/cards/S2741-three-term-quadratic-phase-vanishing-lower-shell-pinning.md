@@ -4,14 +4,14 @@ aliases: [S2741]
 kind: theorem
 title: "Exact classification of three-term Z4-quadratic phase vanishings and lower-shell pinning on downward k-subcubes for k = 3 and k = 5"
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N08.md]
 priority: high
 created: 2026-10-22
 updated: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-23
-uses: [S0047, S2241, S2402, S2560, S2562, S2740]
+uses: [S2740]
 related: [S2149, S2742, S2744, S2745, S2746]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, z4-quadratic-phase, 3-term-vanishing, lower-shell-pinning, downward-subcube, round31]
@@ -40,3 +40,6 @@ Proved in `attacks/round31-argon/23-lower-weight-shells-pinning.md` Section 2 (T
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 23.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N08.md`): Minor. Route's branch $z'=-z$ is false ($c=(1,-(1-i),1)$ reaches it). The sealed classification still holds by a two-circles and cross-product repair; clauses 2 and 3 are correct. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: route 23 never invokes it; the proof invokes S2740 only (attacks/round36-referee/referee-N08.md).
+- 2026-10-30 N08 uses correction: the proof invokes S2740 only; attacks/round36-referee/Z6-report.md.

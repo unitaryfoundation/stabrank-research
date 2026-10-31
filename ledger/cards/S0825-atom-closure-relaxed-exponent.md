@@ -10,7 +10,7 @@ round: attacks/round29-depth
 uses: [S0100, S0541, S0741, S0820]
 related: [S0544, S0746, S0743, S0714, S0690, S0500]
 proofs: [attacks/round29-depth/11-enlargement.md]
-referees: [attacks/round29-depth/18-referee-11.md]
+referees: [attacks/round29-depth/18-referee-11.md, attacks/round36-referee/referee-N37.md]
 superseded_by:
 tags: [relaxed, atoms, enlargement, round29]
 statement_sha: b6d8ea8ee1a38549
@@ -32,3 +32,4 @@ Vectors of $V$ are functions of the signature, hence atom-constant, and integral
 
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 refereed Correct after fixes by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 6). Statement corrected before first build: "(classes of equal nonzero signature, [[S0500]])" replaced by "(level sets of the nonzero signature of a basis, [[S0541]])", since S0500's atoms are classes up to a common $\mu_4$ factor, on which vectors of $V$ need not be constant; `uses` S0500 replaced by S0541; overlap with S0714, S0690 recorded. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Correct. Atom-constancy and the free-atom identity are direct; $V^{\rm at}$ is stabilizer-spanned by flat atoms and the $\mathbf 1_C$. |

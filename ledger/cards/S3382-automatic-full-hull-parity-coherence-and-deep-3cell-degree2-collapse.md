@@ -7,12 +7,12 @@ status: refereed
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2341, S2342, S2401, S2420, S2620, S2621, S2781, S2784, S2842, S3381, S3761, S3762, S3770, S3772, S3760, S3861, S3970, S3971, S3987, S4017, S3769]
+uses: [S2620, S2621, S3381, S3761, S3762, S3770, S3772, S3760, S3970, S3971, S3987, S4017, S3769, S4080]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041]
+related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041, S4141]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N84.md]
 superseded_by:
 tags: [dicke, deep-3-cell, full-hull-coherence, unit-modulus-indicator, degree-2-collapse, round32]
 statement_sha: 593f80d2b6bcae0d
@@ -52,3 +52,10 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: the parenthesis needs the deletion identity only, no rank clause is used, and S3164 gives the indicator definition only.
 - 2026-10-30 attacks/round35-repair/W2-L-report.md: clause (3) uses only Branch B at $\delta=1$, and sealed and successor $\Phi_{123}$ agree; the sealed text cites S3202 only to name the branch.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: lock in route Thm 3.1(1) re-pointed to S3769; for a reduced core rerun its proof on $g_{T_{\mathrm{red}}}^H=1$ from S3971(3).
+- 2026-10-30 attacks/round36-referee/Z1-report.md: only the profile, now S4080(1).
+- 2026-10-30 attacks/round36-referee/Z2-report.md: route 07 of round 32 never cites S2420, and this card has no layer count; edge dropped.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: route 07 of round 32 never names S2784; the leader lock is S3769 and the rest is proved directly.
+- 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N84.md`): Minor. All clauses check directly, including the $b=1$ valuation contradiction at $\delta\ge2$. The route cites S2801(1), S2981(4), S3202; the successors S3769, S3770, S3772, S4017 in `uses` do that work. |
+- 2026-10-31 Per attacks/round36-referee/referee-N84.md, these are listed and never invoked; S2341, also unused, is left to the repair agents.
+- 2026-10-31 Listed, never invoked (referee N84); the quarter bound is the minimum distance of degree 2; see attacks/round36-referee/Y10-report.md.

@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2621, S2842, S3760]
+uses: [S2621, S3760, S4156]
 related: [S2983, S3863]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-41, attacks/round35-repair/W2-E-note.md]
 referees: []
@@ -38,3 +38,4 @@ W2-E-note section 3. Route 35 Theorem 4.1(1), proof line 262.
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2983(1).
+- 2026-10-30 Lower bound $2$ on the codimension is S4156(2); attacks/round36-referee/Z8-report.md.

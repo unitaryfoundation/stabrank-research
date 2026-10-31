@@ -3,11 +3,11 @@ id: S2510
 aliases: [S2510]
 kind: theorem
 title: "Logarithmic 0/1 Depth Theorem for loopy cluster 1-2-3 cell hypergraphs (S0925)"
-status: proved
+status: stated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S0921, S2122, S2126, S2200, S2201, S2202, S2203, S2204, S2205, S2500, S2505, S2507, S2508, S2509, S3808, S3815]
+uses: [S0001, S0100, S2203, S2205, S2505, S2507, S2508, S3808, S4273]
 assumes: []
 concludes: []
 related: [S0627, S0925, S2206, S2506]
@@ -43,3 +43,8 @@ Theorem 4.3 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Establis
 
 - 2026-10-22 created in round 31 by agent 11.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: step at most 2 is S3808(1); S2503 to S3815.
+- 2026-10-30 Neither is invoked: route 11 Theorem 4.3 rests on S2507, S2205, S2509, S3808. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N69.md`): Gap. Cell-constancy comes from the false clause of S2509; S2509(2) hypotheses unverified at terminal blocks; propagating undefined; level cuts need not be ideals; terminal depth $\le2$ unproved. |
+- 2026-10-31 Per attacks/round36-referee/referee-N69.md, these are never invoked; S2126, S2202 and S2203 are left to the repair agents.
+- 2026-10-31 Proof withdrawn: needs $t|_{N_p}$ constant on blocks with $r_p\ge3$, false in S2509, plus gaps 2-5 of attacks/round36-referee/referee-N69.md; S2202 never invoked. attacks/round36-referee/Y11-report.md.
+- 2026-10-31 Route 11 never cites S2126; agrees with referee N69. attacks/round36-referee/Y9-report.md.

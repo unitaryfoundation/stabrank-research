@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0100, S0423, S0424, S0710, S0741, S0820, S0821, S1902, S2100, S2101, S2102, S2162, S2163, S2164, S2165, S2260]
+uses: [S0100, S0423, S0424, S0710, S0741, S0820, S0821, S1902, S2100, S2101, S2162, S2163, S2260, S4192, S4242]
 assumes: []
 concludes: []
-related: [S0822, S1722, S1723, S1908, S1922, S2108, S2261, S2263]
+related: [S0822, S1722, S1723, S1908, S1922, S2108, S2261, S2263, S4240]
 proofs: [attacks/round30-structure/30-referee22-acell-pipeline.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
 superseded_by: 
@@ -43,3 +43,5 @@ Proved in `attacks/round30-structure/30-referee22-acell-pipeline.md` Section 4 (
 ## History
 
 - 2026-10-14 created in round 30 by agent 4 (route 30).
+- 2026-10-30 Needs the single-point puncture at $k=3$, $|T|=7$, kept in S4192(3). attacks/round36-referee/Y3-report.md.
+- 2026-10-31 Route 30 section 4 invokes S2260, not S2102; the isotropic clause of S2164 stands in S4242(2); attacks/round36-referee/Y8-report.md.

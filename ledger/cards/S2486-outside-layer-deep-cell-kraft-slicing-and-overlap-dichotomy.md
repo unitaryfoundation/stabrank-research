@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S0100, S2140, S2240, S2480, S2481, S3805, S3806]
+uses: [S0100, S2140, S2240, S2480, S2481, S3805, S3806]
 assumes: []
 concludes: []
 related: [S2108, S2149, S2241, S2242, S2243, S2244, S2487]
@@ -39,3 +39,4 @@ Synthesizes the Ambient Congruence Law `S2240` ($t_{\mathrm{deep}}(x) \in \varpi
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Minor. Both branches verified. The count $|W\cap\Lambda_k|\le\binom{d_0}{\le k}$ is not in `S2140` as cited; one-line pivot proof. `S2484`, `S2481` are not invoked and should leave `uses`. |
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: proof invokes neither S2484 nor S2481 (R03); slice $F$, then $\mathrm{codim}_F\ge c_l-r$ for meeting punctures; S2480(2) is already in uses.
+- 2026-10-30 Route 10 never cites it; both branches are Kraft counts on S2240; attacks/round36-referee/Y1-report.md.

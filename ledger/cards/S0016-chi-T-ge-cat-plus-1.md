@@ -3,12 +3,13 @@ id: S0016
 aliases: [S0016]
 kind: theorem
 title: chi(T^n) >= chi(cat_n) + 1
-status: proved
+status: refereed
 date: 2026-09-19
 round: attacks/round16-ideas
 uses: [S0001, S0002]
 proofs: [attacks/round16-ideas/README.md]
 tags: [T-state, cat, lower-bound]
+referees: [attacks/round36-referee/referee-N75.md]
 statement_sha: dbb273436de874c0
 ---
 
@@ -27,3 +28,4 @@ Round-16 pure-math result (no computation). Proof idea: the Galois automorphism 
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N75.md`): Correct. Coefficients lie in $\mathbb Q(\omega)$; $\omega\mapsto-\omega$ fixes the $\mathbb Q(i)$ basis, so both parities lie in the span; $\Pi_{+Z^{\otimes n}}$ then kills the nonzero odd part. Every step rechecked. |

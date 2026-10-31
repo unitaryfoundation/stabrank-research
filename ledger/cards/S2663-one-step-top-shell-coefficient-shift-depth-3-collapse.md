@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S2240, S2342, S2660, S2661, S2662]
+uses: [S0001, S0041, S2342, S4120]
 assumes: []
 concludes: []
 related: [S2343, S2506, S2664, S2665, S2666]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N06.md]
 superseded_by:
 tags: [top-shell, coefficient-shift, depth-collapse, valuation-induction, Dicke-state, round31]
 statement_sha: 184dfa2cc8f1e293
@@ -45,3 +45,5 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 4 
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N06.md`): Correct. The definitions give the depth drop and the pointwise formula; the inclusion needs only S2662(3), which stands. |
+- 2026-10-30 Round 36: needs clause 3 of S2662 only, which stands; re-pointed to S4120, and uses trimmed per N06; attacks/round36-referee/Z5-report.md.

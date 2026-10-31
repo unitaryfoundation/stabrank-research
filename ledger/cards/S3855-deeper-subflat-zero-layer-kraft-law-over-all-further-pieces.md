@@ -3,7 +3,7 @@ id: S3855
 aliases: [S3855]
 kind: theorem
 title: Deeper-subflat zero-layer Kraft law summed over all further high pieces
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2961, S2962, S2622]
 proofs: [attacks/round35-repair/W2-D-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N26.md]
 superseded_by:
 tags: [singleton-pinning, deeper-subflat, kraft-inequality, successor]
 lean:
@@ -35,3 +35,4 @@ Corrected clause 2 of S2961. The root sums only over $l''\in\mathrm{Ref}_H(A_{T'
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2961.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N26.md`): Correct. Every clause follows from S2761(3), S2621(1) and the support bound; the two-piece bound with complex coefficients re-derived. Nothing rests on $\mathrm{Ref}_H$. |

@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2321, S2322, S2323, S2324]
 proofs: [attacks/round31-argon/02-diagonal-clifford-full-support.md, "literature: Sinha-Lovitz, Improved bounds on stabilizer extent and Clifford rank, arXiv:2610.06819v1, Proposition B.1 and Theorem B.2", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N65.md]
 superseded_by:
 tags: [stabilizer-rank, stabilizer-extent, clifford-rank, full-support, sinha-lovitz, round31]
 statement_sha: 0f9af9eb176a1784
@@ -39,3 +39,4 @@ In [[S2322]], we prove a stronger structural refinement of (1): it suffices to t
 ## History
 
 - 2026-10-22 created in round 31 by agent 02.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N65.md`): Correct. Clause 1 is Prop. B.1, clause 2 is Thm B.2; both checked against the PDF and re-derived. Route Theorem 1.3 proves both again. |

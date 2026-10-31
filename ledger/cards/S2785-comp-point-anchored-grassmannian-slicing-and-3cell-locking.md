@@ -3,7 +3,7 @@ id: S2785
 aliases: [S2785]
 kind: computation
 title: Computational verification of point-anchored Grassmannian slicing, relative-phase ANF degree reduction, and 3-cell phase locking
-status: refereed
+status: deprecated
 priority: normal
 date: 2026-10-22
 created: 2026-10-22
@@ -11,10 +11,10 @@ round: attacks/round31-argon
 uses: [S2780, S2781, S2782, S2783, S2784]
 assumes: []
 concludes: []
-related: [S0338, S0351, S2149]
+related: [S0338, S0351, S2149, S4145]
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, scripts/r31_25_local_sl_kraft_slicing_verify.py, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4145
 tags: [computation, verification, grassmannian, reed-muller, sinha-lovitz, 3-cells, round31]
 statement_sha: 907eaf158d891aad
 ---
@@ -38,3 +38,5 @@ Computational verification card for the theorems of Route 25 (`S2780`–`S2784`)
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Overclaimed. Clause 3: the script never asserts the gap-2 lock $\zeta_{12}=+1$, and at gap 1 only uniqueness. Clause 4 checked by hand. Script read, not run. |
+- 2026-10-30 attacks/round36-referee/Z7-report.md: Overclaimed in clause 3, the script never asserts the gap-2 lock (attacks/round36-referee/referee-N10.md); corrected in S4145, the lock is proved in S4141(2).

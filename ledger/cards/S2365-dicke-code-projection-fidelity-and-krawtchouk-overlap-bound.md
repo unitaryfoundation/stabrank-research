@@ -3,7 +3,7 @@ id: S2365
 slug: dicke-code-projection-fidelity-and-krawtchouk-overlap-bound
 title: Dicke Code Projection Fidelity and Krawtchouk Overlap Bound
 kind: proposition
-status: proved
+status: refuted
 priority: normal
 tags:
   - dicke-states
@@ -11,13 +11,7 @@ tags:
   - stabilizer-codes
   - krawtchouk-polynomials
   - extent-recurrence
-uses:
-  - S0001
-  - S0065
-  - S0303
-  - S1640
-  - S1641
-  - S2360
+uses: [S0001, S0303, S1640, S1641, S2360]
 used_by: []
 related:
   - S0047
@@ -33,6 +27,7 @@ updated: 2026-04-19
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md]
 round: attacks/round31-argon
 date: 2026-10-22
+superseded_by: S4232
 statement_sha: 4a9f986f7cfc8898
 ---
 
@@ -66,3 +61,13 @@ Let $|D^n_k\rangle = \binom{n}{k}^{-1/2} \mathbf{1}_{\Lambda_k(\mathbb{F}_2^n)}$
 ## Notes
 
 - Proposition 6.1 explains why Sinha--Lovitz code-projection steps cannot absorb a non-negligible fraction of the Dicke state $|D^n_k\rangle$ unless the code dimension $d = 2^{n-m}$ is itself on the order of $\binom{n}{k}^{1/2}$ (or $\Omega(n^{k-1})$ for diagonal flats with weight-2 directions).
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N49.md`, under this card.
+
+## History
+
+- 2026-10-30 S0065 does not contain the fidelity bound cited in clause 1; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N49.md`): Wrong. Clause 1: $(|e_1\rangle+|e_2\rangle)/\sqrt2$ gives $\alpha=2/n>1/n$. Clause 2: three disjoint edges, $d_{\mathcal C}=4$, count $3>2$. Clause 3: $W_2$. Sealed text differs from route Prop 6.1, which holds. |
+- 2026-10-31 Three clauses fail against explicit examples, attacks/round36-referee/referee-N49.md; the sealed text is not the route's Proposition 6.1, which stands in S4232; attacks/round36-referee/Y7-report.md.

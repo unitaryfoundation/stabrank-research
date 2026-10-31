@@ -3,7 +3,7 @@ id: S1621
 aliases: [S1621]
 kind: theorem
 title: S0727 (layer exchange depth <= 2) implies the goal with exponent 3 - eps, S0624, S1125, and uniformly in k chi(T^m) = 2^(Omega(m / log m))
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-10
 round: attacks/round30-structure
@@ -13,7 +13,7 @@ concludes: [S0622, S0624, S1125, S0023]
 related: [S0625, S0633, S0338, S1122, S1142, S1143, S1181]
 proofs: [attacks/round30-structure/01-bounded-depth.md]
 referees: [attacks/round30-structure/10-referee-01.md]
-superseded_by:
+superseded_by: S4195
 tags: [Dicke, exact, 2-adic, exchange, reduction, general-k, T-state]
 statement_sha: 87b5f5db9ae425e9
 ---
@@ -40,3 +40,5 @@ Reading: the data behind S0727 ($n\le10$, [[S0726]]) say nothing about $k\approx
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): each conclusion re-derived (S0622 and S0624 at $k=3$, S1125 via $T_2=a_N+4$, S0023 via [[S0623]]); the uniform clause checked ($k=\lfloor n/(4L)\rfloor\ge2$ from $n\ge128$, ratio $\ge4-1/L\ge3$, transfer [[S0302]] with $n=\lfloor m/4\rfloor+1$, small $m<508$ below $2$); the fixed-$k$ form is in the Statement; assumes/concludes hygiene fine. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Overclaimed. "Same conclusions" keeps $D_2(a_N+4)$ for general $e$; the proof gives $D_2(a_N+e+2)$, so the exact $k=2$ bound is unproved for $e\ge3$. Every other clause is proved. |
+- 2026-10-30 Referee N40, Overclaimed: the general-$e$ clause keeps $D_2(a_N+4)$. S4195 has $D_2(a_N+e+2)$, otherwise unchanged. attacks/round36-referee/Y3-report.md.

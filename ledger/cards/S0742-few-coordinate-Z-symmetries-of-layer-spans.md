@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0001, S0004, S0041, S0100, S0101, S0203]
+uses: [S0001, S0004, S0041, S0100, S0101, S4221]
 related: [S0210, S0211, S0405, S0406, S0400]
 proofs: [attacks/round29-depth/07-target-lever.md]
 referees: [attacks/round29-depth/10-referee-07.md]
@@ -34,3 +34,4 @@ Route 07 of round 29, Prop 2.1: [[S0203]] (whole web, $P=Z_i$) iterated over com
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): added S0041, S0101 (depth clause) to `uses`.
+- 2026-10-31 Edge S0203 re-pointed to S4221: the induction uses the rank equalities on spans, not the induced decompositions; see attacks/round36-referee/Y6-report.md.

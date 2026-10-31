@@ -7,8 +7,8 @@ status: stated
 priority: parked
 date: 2026-09-29
 round: attacks/round24-k5
-uses: [S0041, S0054, S0055]
-related: [S0056, S0045]
+uses: [S0041, S0055]
+related: [S0056, S0045, S4234]
 tags: [exact, 2-adic, open]
 statement_sha: 4687f444992fd0e7
 ---
@@ -29,3 +29,4 @@ The "Next if resumed" item of round 24 and the only concrete handle on the exact
 
 - 2026-10-02 card created (backfill of round 24).
 - 2026-10-12 parked by the coordinator (ledger review): not a well-posed statement ("find a structural constraint"); its content is carried by the sharp open forms [[S0925]], [[S0727]] and [[S1726]].
+- 2026-10-31 The sealed question invokes nothing of S0054, only motivation in prose. Edge dropped, S4234 kept as context; attacks/round36-referee/Y7-report.md.

@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2240, S2342, S2400, S2683]
+uses: [S2240, S2342, S2400, S4122]
 assumes: []
 concludes: []
 related: [S3344, S2860, S2943]
@@ -39,3 +39,4 @@ Note section 4. Route Thm 2.2(1).
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3344.
+- 2026-10-30 Round 36: needs S2683 (2), which stands; re-pointed to S4122; attacks/round36-referee/Z5-report.md.

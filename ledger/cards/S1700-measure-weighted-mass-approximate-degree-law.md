@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0001, S1421, S1483]
+uses: [S0001, S1421]
 related: [S1425, S1480, S1702, S1703]
 proofs: [attacks/round30-structure/05-approx-degree-linear.md]
-referees: [attacks/round30-structure/11-referee-05.md]
+referees: [attacks/round30-structure/11-referee-05.md, attacks/round36-referee/referee-N98.md]
 superseded_by:
 tags: [approximate-degree, coefficients, extent, sampling, round30]
 statement_sha: 7a0cee32e61778db
@@ -32,3 +32,5 @@ The coefficient-mass law [[S1483]] with $L=\sum|c_i|$ replaced by the smaller $L
 
 - 2026-10-10 created in round 30 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 30 route 11 (`attacks/round30-structure/11-referee-05.md` Section 2): unbiasedness, second moment $\le\sqrt2L_\mu^2$, Chebyshev, the windows, the vanishing of codimension $\ge2j$ terms modulo $2^j$, Lucas degree $<2^{j+2}$, bit degree $\le2j+1$ and the constants $101$, $404$ re-derived. `uses` gains S1421 (normal form); Description note on the negative-bound regime. Statement unchanged. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N98.md`): Minor. Every constant and the Lucas degree count check; $2^j\le101L_\mu/\epsilon$ holds. Only slip: "$\deg_\epsilon f=0$" in the small case; where the bound is negative, $p=0$ needs $\deg0=-\infty$, as the Description says. |
+- 2026-10-31 Per attacks/round36-referee/referee-N98.md, S1483 is never invoked and appears only as a comparison; the referee moves it to related.

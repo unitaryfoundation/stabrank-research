@@ -3,7 +3,7 @@ id: S3703
 aliases: [S3703]
 kind: lemma
 title: Sub-sunflower full-support law for an affine flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3362, S3704, S3705, S3120]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-4, attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N44.md]
 superseded_by:
 tags: [round35, dicke, sunflower, full-support-law]
 lean:
@@ -36,3 +36,4 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 4, resting on the weig
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-07.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N44.md`): Correct. Odd sums of the $x_i$, injectivity of $\tilde\iota$ and S3360(1) give every clause; $p\ge2$ from S3360 forces $k>r$. |

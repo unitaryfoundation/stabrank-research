@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0100, S0101, S0183, S0371, S0940, S1141]
+uses: [S0004, S0100, S0101, S0371, S0940, S1141, S4220]
 related: [S0721, S0722, S0726, S0727, S0381, S0346, S1142]
 proofs: [attacks/round29-depth/27-cheap-deep-layers.md, scripts/r29_27_glue.py, scripts/r29_27_verify.py]
 referees: [attacks/round29-depth/33-referee-27.md]
@@ -36,3 +36,4 @@ Ground truth for the round-29 question "can deep structures buy pieces" at small
 
 - 2026-10-10 created in round 29 by route 27.
 - 2026-10-10 refereed Correct after fixes by round 29 route 33 (`attacks/round29-depth/33-referee-27.md`, S1144): all four instances ($n=5$ from the stated polynomials; $n=6,7,8$ from the first DEEP lines of `r29_27_deep_n6F.log`, `_n7E.log`, `_n8E.log`) rebuilt with own code (`scripts/r29_33_deep.py n5 n6 n7 n8`): identity exact, every piece a stabilizer state, $\Sigma$ by the atom-flat enumerator, $e^{\min}=4$ by brute force over all bases, profiles as stated. Lower bounds via S0183, S0371 checked; the $n=7$ conditional is consistent with S0727. Description fixes: "cost 3 more" now "the best found costs 3 more" (proved extra $\ge2$, $\ge1$); rank-attainment of the $n=7$ span comes from $\dim V=6$, not rigidity. `uses` + S0101. Status set to refereed.
+- 2026-10-31 Edge S0183 re-pointed to S4220: the lower bounds use only $a_{\max}\le2$ in dimension at most 3; see attacks/round36-referee/Y6-report.md.

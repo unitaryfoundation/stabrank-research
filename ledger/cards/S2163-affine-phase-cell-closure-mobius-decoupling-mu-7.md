@@ -7,12 +7,12 @@ status: refereed
 priority: high
 date: 2026-04-14
 round: attacks/round30-structure
-uses: [S0100, S0425, S0544, S0710, S0741, S2100, S2101, S2103, S2162]
+uses: [S0100, S0425, S0544, S0710, S2100, S2101, S2162]
 assumes: []
 concludes: []
 related: [S1908, S2161, S2220, S2221]
 proofs: [attacks/round30-structure/25-single-flat-thin-cells.md]
-referees: [attacks/round30-structure/28-referee25-general-mu-cells.md]
+referees: [attacks/round30-structure/28-referee25-general-mu-cells.md, attacks/round36-referee/referee-N50.md]
 superseded_by:
 tags: [cell-closure, affine-phase-cell, Mobius-inversion, log-depth, S1908]
 statement_sha: ed8bea2d4bf7853e
@@ -40,3 +40,5 @@ Eliminates the gap between general $\mu_4$-phase and real-phase cell closures at
 
 - 2026-04-14 created in round 30 by agent 4 (route 25).
 - 2026-10-15 refereed Correct by round 30 route 28 (attacks/round30-structure/28-referee25-general-mu-cells.md Section 1): proof and computational verification audited; extended to arbitrary subflat punctures in S2220 and real M=8 / mu <= 8 in S2221. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Minor. Moebius decoupling both ways, flat splitting and $\mu=7$ all check. $N$ must count index sets $T$, and $\epsilon^{\mathbb R}_{T,a}(V)$, flat, $V^{\mathbb R}_{T,a}$ are defined only by analogy. |
+- 2026-10-31 Per attacks/round36-referee/referee-N50.md, S0741 is never invoked and S2103 is not needed, since route Theorem 2.1 reproves its $\mu\le6$ content directly.

@@ -3,7 +3,7 @@ id: S3811
 aliases: [S3811]
 kind: theorem
 title: top-slice intersection law - cells of size at most 3 meet the top depth slice in exactly two pieces
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2506, S3812]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round36-referee/referee-N69.md]
 superseded_by:
 tags: [hypergraph-depth, top-slice, three-way-cell, round35]
 lean:
@@ -37,3 +37,4 @@ Proof. On a cell $T$ meeting $W_{\max}$, the top pieces are $T_{\max}=T\cap W_{\
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2506, clause 1.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N69.md`): Correct. S2500 with cells of size at most 3 gives the 2-point intersection; each $l\in W_{\max}$ lies in a realised cell since $A_l\ne\emptyset$. |

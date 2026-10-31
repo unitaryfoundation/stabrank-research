@@ -3,14 +3,14 @@ id: S2283
 aliases: [S2283]
 kind: theorem
 title: "unconditional lossiness of k-ancilla lifts of deep two-strand chain targets with non-single-stabilizer complement atoms"
-status: refereed
+status: stated
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S0373, S0381, S0662, S0663, S0921, S1320, S1540, S1541, S1680, S2180, S2183, S2280, S2281, S2282]
+uses: [S0001, S0100, S0373, S0381, S0662, S0663, S0921, S1320, S1540, S1541, S1680, S2280, S4291]
 assumes: []
 concludes: []
-related: [S1322, S1546]
+related: [S1322, S1546, S2183]
 proofs: [attacks/round30-structure/31-referee26-off-support-lifts.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
 superseded_by: 
@@ -39,3 +39,5 @@ This corollary combines [[S2280]], [[S2281]], and [[S2282]] with [[S0381]] and [
 ## History
 
 - 2026-10-14 created in round 30 by route 31.
+- 2026-10-31 Proof needs support preservation at every $z$, false in general (Examples K, K3). Missing step: exclude non-preserving lifts for these gamma values, or assume (S). attacks/round36-referee/Y13-report.md.
+- 2026-10-31 Corollary of S2282 with S0381, S1320; S2180 is not invoked directly and S2183 is only a back-reference. attacks/round36-referee/Y9-report.md.

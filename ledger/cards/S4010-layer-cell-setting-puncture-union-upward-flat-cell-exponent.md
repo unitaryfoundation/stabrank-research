@@ -7,7 +7,7 @@ status: stated
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2342, S2420, S2621, S2781, S3760]
+uses: [S2342, S2621, S2781, S3760, S4090]
 assumes: []
 concludes: []
 related: [S3200, S3201, S3205, S2782, S2784]
@@ -50,3 +50,4 @@ Route 46 section 1 for the objects; `attacks/round35-repair/referee-R19.md`, `at
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_j$; the sealed citation means S4090, same definition.

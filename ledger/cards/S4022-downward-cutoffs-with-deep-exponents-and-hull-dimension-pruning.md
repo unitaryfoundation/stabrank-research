@@ -3,7 +3,7 @@ id: S4022
 aliases: [S4022]
 kind: theorem
 title: Downward cutoffs with deep exponents and hull-dimension pruning of deep cells
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3204, S2422, S2783]
 proofs: [attacks/round35-repair/W2-L-note.md#s4022, attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md#thm-51]
-referees: []
+referees: [attacks/round36-referee/referee-N71.md]
 superseded_by:
 tags: [round35, downward-induction, layer-cell-hull, deep-cell]
 lean:
@@ -42,3 +42,4 @@ The route's Stage 2 punctures are by $H_{\mathrm{deep}}$ only. Here all of $H\se
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3204 clause 2.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. $b_{\mathrm{deep}}(m)$ is a cell exponent on $F_*(T)$; S4015 gives $>2^{d_*-b-1}$ punctures, the union bound gives $<M2^{d_{\mathrm{cut}}(m+1)}$; the two contradict. Strictness uses $T\ne\emptyset$. |

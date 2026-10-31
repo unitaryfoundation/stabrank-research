@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0100, S0710, S0821]
 related: [S0743, S0124, S0704, S1903]
 proofs: [attacks/round30-structure/15-multiplicity-form.md]
-referees: [attacks/round30-structure/21-referee-15.md]
+referees: [attacks/round30-structure/21-referee-15.md, attacks/round36-referee/referee-N51.md]
 superseded_by:
 tags: [lattice, tensor, enlargement, relaxed, round30]
 statement_sha: 961c018702559049
@@ -32,3 +32,4 @@ Proof: $L_{V_i}$ is saturated in $R^{N_i}$, so (over the DVR $R$) it is a direct
 
 - 2026-10-10 created in round 30 by route 15.
 - 2026-10-10 refereed Correct by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Section 2): saturation gives a direct summand over the PID $R$, only $L_1\otimes L_2$ meets $V_1\otimes V_2$, induction on $j$; the only stabilizer-lattice fact used is the inclusion $L_S(V'_1)\otimes_RL_S(V'_2)\subseteq L_S(V'_1\otimes V'_2)$ (products of unit-entry stabilizer states), and the reverse inclusion, which can fail, is not needed. Multiplicity of a product basis and $L_{\otimes B_i}=\otimes L_{B_i}$ checked. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N51.md`): Correct. Saturation over the DVR gives direct summands, so $(V_1\otimes V_2)\cap R^{N_1N_2}=L_1\otimes L_2$; elementary tensors and $s\otimes s'$ give the exponent sum; multiplicity is pointwise $\prod_i\lvert T_i(x_i)\rvert$. |

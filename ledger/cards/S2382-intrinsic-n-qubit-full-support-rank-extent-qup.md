@@ -3,7 +3,7 @@ id: S2382
 aliases: [S2382]
 kind: theorem
 title: Intrinsic n-qubit full-support rank-extent and QUP bound via support codimension
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S0040, S1482, S1700, S1702, S1703]
 proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md]
 referees: []
-superseded_by:
+superseded_by: S4271
 tags: [full-support, extent, quadratic-phases, qup2, sinha-lovitz, round31]
 statement_sha: a225135bf221ea0d
 ---
@@ -38,6 +38,10 @@ Provides an elementary, purely $n$-qubit proof of the full-support rank-extent i
 
 Proved in `attacks/round31-argon/05-qup2-warning-sigma-clustering.md` Section 2.1 (Theorem 2.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N79.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N79.md`): Wrong. Main bounds verified, but the chain "for every $r$" has a false second link: $s=r=4$ gives $5\cdot2^{48}>2^{12\sqrt{12}}\approx2^{41.6}$. Endpoint holds only through a good $r$. |
+- 2026-10-31 The link to $2^{12\sqrt{s\log_2(2s)}}$ fails at $r=s=4$ (attacks/round36-referee/referee-N79.md); endpoint and the rest kept in S4271; attacks/round36-referee/Y11-report.md.

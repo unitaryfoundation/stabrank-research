@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0004, S0041, S0100, S0620, S0710, S0820, S0821, S1620, S2102, S2104, S2110, S2161, S2162, S2163, S2260, S2261, S2262]
+uses: [S0004, S0041, S0100, S0620, S0710, S0820, S0821, S1620, S2110, S2162, S2163, S2260, S2261, S2262, S4196, S4240, S4241]
 assumes: []
 concludes: []
 related: [S0023, S0622, S1724, S1726, S1906, S1907, S1908, S1922, S2105, S2106, S2144, S2145]
@@ -44,3 +44,5 @@ Proved in `attacks/round30-structure/30-referee22-acell-pipeline.md` Section 5 (
 ## History
 
 - 2026-10-14 created in round 30 by agent 4 (route 30).
+- 2026-10-30 Cites only the form of the bound at $\mu=5$, unchanged in S4196. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 Uses $V_5^{\rm cell}(W)$ and $\bar e$ away from $\mu=4$, where $\bar e_{\rm acell}(4)=4$ gives the minimum anyway; attacks/round36-referee/Y8-report.md.

@@ -3,7 +3,7 @@ id: S2523
 aliases: [S2523]
 kind: theorem
 title: orthonormal stabilizer basis support bound and radius-controlled tree clustering
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1700, S1703, S1710, S2520, S2524]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
-referees: []
+referees: [attacks/round36-referee/referee-N122.md]
 superseded_by:
 tags: [extent, clustering, stabilizer-codes, tree-radius, Sinha-Lovitz, round31]
 lean:
@@ -39,3 +39,4 @@ Replaces the exponential-in-cluster-size code dimension bound $M^{|T|-1}$ of Sin
 ## History
 
 - 2026-10-22 created in round 31 by agent 12.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Minor. Clifford reduction, index submultiplicativity, union support and Cauchy-Schwarz all check. Only slip: $y$ must be the eigenvalue labelling, or "affine flat" fails. |

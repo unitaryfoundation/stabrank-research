@@ -3,7 +3,7 @@ id: S3953
 aliases: [S3953]
 kind: theorem
 title: Support of the cell polynomial on a sunflower subflat and on its codimension-2 outside subflats
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3122, S3365, S3954]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-31]
-referees: []
+referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
 tags: [round35, dicke, sunflower-subflat, maximal-monomial, kraft-inequality, sinha-lovitz]
 lean:
@@ -40,3 +40,4 @@ Route 42 Theorem 3.1(1), (2), read with S3951 for $\rho_{l'}$ and S3950 for the 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from clauses (1), (2) of S3122.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Correct. Both clauses rechecked: S2620(3) and S2303(2) on $F_p$ and $G$, S2621(1) for the covering, S3951 for $\rho_{l'}\ge2$, top monomial survives pinning, division by $2^{p-3}$ gives the display. |

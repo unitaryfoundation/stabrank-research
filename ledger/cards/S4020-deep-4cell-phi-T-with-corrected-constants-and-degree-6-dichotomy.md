@@ -3,7 +3,7 @@ id: S4020
 aliases: [S4020]
 kind: theorem
 title: Deep 4-cell Phi_T with corrected constants and degree 6 or 5 dichotomy on hull subflats
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3203, S3383]
 proofs: [attacks/round35-repair/W2-L-note.md#s4020]
-referees: []
+referees: [attacks/round36-referee/referee-N22.md]
 superseded_by:
 tags: [round35, deep-4-cell, phase-locking, degree-collapse, layer-cell-hull]
 lean:
@@ -47,3 +47,4 @@ Branch B of this card is what S3383(4) needs, and it supplies the "$\le5$" which
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3203 clause 2.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N22.md`): Correct. All constants of $\Phi_T$ recomputed by case, with small numeric checks; (B) bits verified; the second linear lock at $\delta\ge2$ re-derived, giving degree 5. |

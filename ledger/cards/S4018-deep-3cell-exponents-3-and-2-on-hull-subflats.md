@@ -3,7 +3,7 @@ id: S4018
 aliases: [S4018]
 kind: theorem
 title: Deep 3-cell support exponents 3 at gap 1 and 2 at gap at least 2 on hull subflats
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3202, S2782, S4012]
 proofs: [attacks/round35-repair/W2-L-note.md#s4018, attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md#thm-31]
-referees: []
+referees: [attacks/round36-referee/referee-N71.md]
 superseded_by:
 tags: [round35, deep-3-cell, support-bound, layer-cell-hull]
 lean:
@@ -36,3 +36,4 @@ The sets are stated with $\mathcal P_T$, which holds all high pieces; the route'
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3202 clause 3.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. S4017 dichotomy: A gives $2^{\dim F-2}$; B at $\delta=1$ is degree 3 and non-zero at $x_0$; B at $\delta\ge2$ is a two-term sum, S2781(3). Support lies in $\Lambda_k\cup\mathcal P_T$. |

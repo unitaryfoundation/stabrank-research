@@ -6,7 +6,7 @@ kind: theorem
 status: refereed
 priority: high
 tags: [dicke, fixed-k, leader-pair, hub-absorption, full-support, round31]
-uses: [S0001, S0047, S0052, S0100, S2240, S3000, S3797]
+uses: [S0001, S0047, S0100, S2240, S3000, S3797]
 related: [S0023, S0045, S0351, S0622, S2805, S2889]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]
 created: 2026-10-22
@@ -32,3 +32,4 @@ Since $A_{12} = A_{l_1} \cap A_{l_2}$, $l_1, l_2 \in F_{\mathrm{full}}^{\mathrm{
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R11.md`): Correct. All three clauses are in Thm 4.1 and check; only S3000, S2401 and dimension counts are used. |
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802, S2803 entries dropped, edge only per R11.
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: S2883 was notation only (R11: S3000, S2401 and dimension counts). Sealed text still names it for the partition.
+- 2026-10-30 Only S3000, S2401 and dimension counts are used (R11); attacks/round36-referee/Y1-report.md.

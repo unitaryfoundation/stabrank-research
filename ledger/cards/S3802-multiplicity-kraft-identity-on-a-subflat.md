@@ -3,7 +3,7 @@ id: S3802
 aliases: [S3802]
 kind: lemma
 title: multiplicity-Kraft identity on a subflat of a realised cell flat
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2484, S2801, S2944, S3803]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
-referees: []
+referees: [attacks/round36-referee/referee-N80.md]
 superseded_by:
 tags: [cells, kraft-sum-rule, multiplicity, round35]
 lean:
@@ -39,3 +39,4 @@ It applies verbatim to a cell of any sub-family of $B$, for instance to $C_T^{\m
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2484, clause 2.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Correct. Double count of $\sum_{l\notin T}\mathbf 1_{B_l\cap F}$ over $F$, as route Theorem 4.1(2). The hypothesis $F\cap\Omega_T\ne\emptyset$ is not even needed for the identity. |

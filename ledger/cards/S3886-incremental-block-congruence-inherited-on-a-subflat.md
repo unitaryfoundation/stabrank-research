@@ -3,16 +3,16 @@ id: S3886
 aliases: [S3886]
 kind: theorem
 title: Incremental block congruences inherited on a subflat give slicing for block rank at most 3
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S0047, S0052, S0100, S0183, S2342, S2880, S3881, S3797]
+uses: [S0047, S0100, S2342, S2880, S3881, S3797, S4170, S4220]
 assumes: []
 concludes: []
 related: [S3027, S3024, S3885]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-3, attacks/round35-repair/W2-F-note.md#sec-1]
-referees: []
+referees: [attacks/round36-referee/referee-N78.md]
 superseded_by:
 tags: [round35, dicke, telescoping-tree, outer-coset-inheritance, incremental-block]
 lean:
@@ -42,3 +42,7 @@ Proof: the congruence restricts, and restriction does not raise rank. Each block
 
 - 2026-10-30 created in round 35 by agent W2-F, corrected form of S3027(1).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: notation only; the congruence is a hypothesis.
+- 2026-10-30 Setting of S2880, $k\ge2$: closure on $F_v$ needs only S4170(1); attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N78.md`): Correct. Restriction and additivity give the congruence; blocks expand exactly on $F_v$ into kind (A) rays (two ratio values, or route 05 case (c), codimension $\le1$); Lemma 1.1 closes with no accumulation in $p$. |
+- 2026-10-31 Per attacks/round36-referee/referee-N78.md, S0001 is listed and never invoked; the softer suggestions on S3881 and S3783 are not part of this edit.
+- 2026-10-31 Edge S0183 re-pointed to S4220: a block of rank 3 needs depth at most 2 on rays of codimension at most 2; see attacks/round36-referee/Y6-report.md.

@@ -4,7 +4,7 @@ slug: quotient-syndrome-clique-biclique-layer2-classification
 kind: theorem
 title: "Quotient-Syndrome Clique-Biclique Classification of Second-Layer Sections A cap Lambda_2"
 priority: high
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 agent: 04
@@ -12,6 +12,7 @@ tags: [dicke, second-layer, affine-flat, graph-structure, swap-subspace, bicliqu
 uses: [S0052, S1120]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 date: 2026-10-22
+superseded_by: S4100
 statement_sha: 568c275970624c45
 ---
 
@@ -27,3 +28,12 @@ Let $A = x_0 + U \subseteq \mathbb{F}_2^n$ be a $d$-dimensional affine flat, let
 (1) $\{i,j\} \in E(G(A)) \iff e_i + e_j \in x_0 + U \iff \pi_A(i) + \pi_A(j) = \beta_A \iff \pi_A(j) = \pi_A(i) + \beta_A$ (equivalently, $(e_i+e_j)+(e_i+e_k) = e_j+e_k \in U$).
 (2) When $\beta_A = 0$, $N_{G(A)}(i) = C_{\pi_A(i)}\setminus\{i\}$, so $G(A) = \bigsqcup_\alpha K_{|C_\alpha|}$. The generators $\{e_i : i\in C_0\}$ and $\{e_{i_\alpha}+e_j : j\in C_\alpha\setminus\{i_\alpha\}\}$ ($\alpha\ne 0$) have disjoint pivot coordinates and span $U_{\mathrm{swap}}(A) \subseteq U$ of dimension $d_{\mathrm{swap}}(A) \le d$. Any $z \in U \setminus U_{\mathrm{swap}}(A)$ reduces modulo $U_{\mathrm{swap}}(A)$ to a nonzero vector $z'\in U$ supported on the representative set $\{i_\alpha : \alpha\ne 0\}$; since $i_\alpha \notin C_0$ and $\pi_A(i_\alpha) \ne \pi_A(i_{\alpha'})$ for $\alpha \ne \alpha'$, $|z'| \ge 3$, so $z$ has odd weight on at least 3 distinct fibers $C_\alpha$ and $|z| \ge 3$.
 (3) When $\beta_A \ne 0$, $N_{G(A)}(i) = C_{\pi_A(i)+\beta_A}$, giving $G(A) = \bigsqcup_{t=1}^{m_{\mathrm{bic}}} K_{x_t,y_t}$. Choosing one edge $w_t \in K_{x_t,y_t}$ per biclique, the $(x_t-1)+(y_t-1)$ intra-fiber swap vectors in $K_{x_t,y_t}$ together with the $m_{\mathrm{bic}}-1$ inter-biclique differences $w_t + w_1 \in U$ ($2 \le t \le m_{\mathrm{bic}}$) form $\sum_{t=1}^{m_{\mathrm{bic}}}(x_t+y_t-1)-1 \le d$ linearly independent vectors in $U$, yielding the stated bounds. $\square$
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N03.md`, under this card.
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N03.md`): Wrong. Trailing $\le D_2(d)-1$ fails at $d=0,1,2$ under S0041: $A=\{e_1+e_2\}$ gives $1\le0$. Route's private $D_2$ makes it a tautology. Everything before it is proved. |
+- 2026-10-30 Round 36: tail $\le D_2(d)-1$ fails at $d=0,1,2$ under S0041; S4100 keeps the rest with $\le D_2(d)$. See attacks/round36-referee/Z3-report.md.

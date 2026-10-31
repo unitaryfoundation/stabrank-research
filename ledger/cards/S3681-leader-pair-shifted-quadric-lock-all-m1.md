@@ -3,7 +3,7 @@ id: S3681
 aliases: [S3681]
 kind: theorem
 title: Shifted-quadric lock on leader-pair m-cells at depth e_sh + 3 for every m_1
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3340, S3341, S3342, S2680, S2683, S2861]
 proofs: [attacks/round35-repair/succ-05a-note.md#lock, attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md#thm-13]
-referees: []
+referees: [attacks/round36-referee/referee-N28.md]
 superseded_by:
 tags: [gaussian-integers, quadric-atoms, overlap-stratification, valuation-stratification, parity-lock]
 lean:
@@ -43,3 +43,4 @@ Note section 1 (all $m_1$). Route Thm 1.3(2) (even $m_1$ and $m_1 = 1$).
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3342.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N28.md`): Correct. The balance mod $\varpi^3$, split on the parity of $m_1$ by S3680, was rederived in both cases, including odd $m_1\ge3$. The floor $+3$ is sealed and used. |

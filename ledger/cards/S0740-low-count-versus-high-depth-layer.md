@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0001, S0041, S0047, S0052, S0100, S0101]
+uses: [S0001, S0041, S0047, S0100, S0101, S4170]
 related: [S0054, S0065, S0111, S0181, S0346, S0587, S0381, S0620]
 proofs: [attacks/round29-depth/07-target-lever.md]
-referees: [attacks/round29-depth/10-referee-07.md]
+referees: [attacks/round29-depth/10-referee-07.md, attacks/round36-referee/referee-N56.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, Dicke, lower-bound, relaxed]
 statement_sha: 430bf002b3fce6bf
@@ -38,3 +38,5 @@ Dependence: for $k\ge2$ this is [[S0052]] (round 24 route 04 Thm 4.2). That card
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): Statement corrected from $k\ge1$ to $k\ge2$ (false at $k=1$); `uses` re-pointed to S0052/S0047 (S0054, S0065 moved to related).
+- 2026-10-30 $k\ge2$: S4170(4), the card having already excluded $k=1$; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N56.md`): Correct. Representation clause is S4170(4) with $e=e_{\rm hi}$, same threshold; the shell only adds $D_{k-1}(n)$. Span clause: a basis attaining $e^{\min}$. Gauss bound, isolation, pairing and count re-derived by hand. |

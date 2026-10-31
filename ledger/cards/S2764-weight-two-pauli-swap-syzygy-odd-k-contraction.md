@@ -8,12 +8,12 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S0420, S2560, S2568, S3781, S3782]
+uses: [S0041, S2560, S3781, S3782]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2760, S2765, S2766]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N09.md]
 tags: [dicke, pauli-swap, odd-parity-syzygy, dicke-contraction, even-swap-subspace, odd-k]
 statement_sha: 4b29a2c5eae5dd0c
 ---
@@ -51,3 +51,6 @@ Proved in `attacks/round31-argon/24-swap-pair-subcube-protrusion.md` (Section 5,
 
 - 2026-10-22 created and proved in round 31 by Agent 24.
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: route 24 Theorem 5.1 never invokes S2361; (1) needs the $\gamma$ list on a coordinate fibre over the route's ring, (2) needs the contraction identity.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N09.md`): Minor. Both clauses hold. Sealed text cites refuted S2362(1); S3781 gives the per-piece claim with $\varpi=1+i$. The proof's "unique" Pauli is false; a complement of the pure-$Z$ subgroup repairs it. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S2568 is listed but never invoked (attacks/round36-referee/referee-N09.md).
+- 2026-10-30 N09 uses correction: S0001, S0420, S2568 are never invoked; attacks/round36-referee/Z6-report.md.

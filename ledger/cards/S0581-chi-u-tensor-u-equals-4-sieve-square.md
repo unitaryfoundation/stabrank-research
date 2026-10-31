@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-06
 round: attacks/round28-amax
-uses: [S0001, S0378, S0580]
+uses: [S0001, S0378, S0580, S0125]
 related: [S0134, S0125, S0182, S0375, S0377, S0582, S0588]
 proofs: [attacks/round28-amax/03-target-relative.md]
-referees: [attacks/round28-amax/06-referee-r28.md]
+referees: [attacks/round28-amax/06-referee-r28.md, attacks/round36-referee/referee-N39.md]
 superseded_by:
 tags: [exact, tensor, sieve, multiplicativity]
 statement_sha: 56d913eedf942666
@@ -32,3 +32,5 @@ $u'\otimes u$ is the restriction of $u\otimes u$ to the flat $\{y_1=0\}$ of the 
 
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): restriction steps of [[S0378]] re-checked; the last clause rests on [[S0125]] for the depth of $V_2^{\otimes2}$.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Correct. Restriction chain from S0580 checked; S0580's lift step re-proved by hand via a bent-function count; last clause is S0125. |
+- 2026-10-30 Referee N39: the last clause is S0125 at $m=2$. attacks/round36-referee/Y3-report.md.

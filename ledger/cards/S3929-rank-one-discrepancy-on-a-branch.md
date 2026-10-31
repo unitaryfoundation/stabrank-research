@@ -3,7 +3,7 @@ id: S3929
 aliases: [S3929]
 kind: lemma
 title: The discrepancy of an admissible shift on a 3-cell branch is a single stabilizer term of depth at most e_cut+2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3087, S3085, S3086, S2802]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-4, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-81]
-referees: []
+referees: [attacks/round36-referee/referee-N20.md]
 superseded_by:
 tags: [2-adic, 3-cell, rank-one, zero-crosstalk, successor]
 lean:
@@ -42,3 +42,4 @@ Proof. On $\Omega_{T,\zeta}$, $J(x)=T$, so $\Delta_d=\sum_jd_{l_j}\tau_{l_j}$. D
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3087 clause 1.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. $d=0$ off $H_{\mathrm{top}}$ reduces $\Delta_d$ to $T$; deep case by S3750 and (b), boundary case by (a) and S3927. |

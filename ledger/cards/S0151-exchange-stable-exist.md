@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0100, S0101, S0103, S0140, S0141, S0150]
-related: [S0057]
+uses: [S0001, S0041, S0100, S0140, S0141, S0150]
+related: [S0057, S4180]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: [attacks/round26-towers/05-referee-r25-03.md]
+referees: [attacks/round26-towers/05-referee-r25-03.md, attacks/round36-referee/referee-N61.md]
 superseded_by:
 tags: [exact, 2-adic, exchange]
 statement_sha: d4755eaab480c26a
@@ -34,3 +34,6 @@ Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §1: 
 
 - 2026-10-02 created and proved in round 25 by agent 03.
 - 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).
+- 2026-10-30 Edge S0103 dropped: finiteness of stabilizer rays gives the lex-minimal basis, as the round 26 referee recorded; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N61.md`): Minor. The existence step cites a Cramer bound that needs integral $t$ and unlisted S0103; finiteness of stabilizer rays repairs it. Read $t\in\mathbb Q(i)^{2^n}$. All other clauses follow from the definitions and S0141. |
+- 2026-10-31 Per attacks/round36-referee/referee-N61.md, S0101 is never needed, since clause (4) is an exchange of $W=[M]$ with no lattice input.

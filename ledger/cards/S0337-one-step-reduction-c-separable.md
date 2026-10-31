@@ -3,13 +3,13 @@ id: S0337
 aliases: [S0337]
 kind: theorem
 title: one-step reduction: if every optimal decomposition of psi_{a,b} (a, b >= a0) is c-separable then gamma(a,b) >= (c/2) ab - (c a0/2)(a + b)
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0316]
 related: [S0336, S0320]
-proofs: [attacks/dicke-program/proofs/quadratic_weight2.tex]
-referees: []
+proofs: [attacks/dicke-program/proofs/quadratic_weight2.tex, attacks/round36-referee/referee-N57.md]
+referees: [attacks/round36-referee/referee-N111.md]
 superseded_by:
 tags: [W-state, lower-bound, reduction]
 statement_sha: f6efaab2e3ab5597
@@ -30,3 +30,4 @@ For a decomposition $T$ of $\psi_{a,b}$ and a Pauli projector $\Pi=(\mathbb 1+\e
 ## History
 
 - 2026-10-02 card created from the private note quadratic_weight2.tex of the Dicke program (not in the vetted series).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N111.md`): Correct. N57's proof closes: $(\Pi\psi)|_F=\frac12\psi_{a-2,b}$ gives $\gamma(a,b)\ge cb+\gamma(a-2,b)$, symmetrically on the right, and $cb+f(a-2,b)=f(a,b)+ca_0$ closes the induction. Base case and last clause rechecked. |

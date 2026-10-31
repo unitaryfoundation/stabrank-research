@@ -3,7 +3,7 @@ id: S3402
 title: "Mod-2 Odd-Support Parity and Quadratic XOR Law for Real Fibre Nullvectors"
 kind: lemma
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N107.md]
 priority: high
 tags: [single-flat-log-law, mod-2-fibres, quadratic-forms, parity-character, xor-law]
 uses: [S2162, S2462]
@@ -37,3 +37,4 @@ Substitute $(-1)^{q_l(y)} = 1 - 2 q_l(y)$ into $\sum_l (w_0)_l (-1)^{q_l(y)} = 0
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08); every step checked. Remark: every step checked; notational slip
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 08 never cites S2900 in a proof; the fibre identities are S2462; edge dropped, status unchanged.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N107.md`): Minor. Clauses 1, 3 check. $A_{M-1}$ is undefined and the proof gives the character identity, not $L_{\rm char}$ membership; membership follows at once from $(w_0)_{l_*}\ne 0$. |

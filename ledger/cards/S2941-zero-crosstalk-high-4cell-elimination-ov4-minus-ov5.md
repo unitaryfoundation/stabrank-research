@@ -9,7 +9,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S0065, S0425, S2240, S2260, S2343, S2462, S2903, S2940, S3790, S0041, S4060]
+uses: [S0001, S0047, S0425, S2240, S2260, S2343, S2462, S2940, S3790, S0041, S4060, S4163, S4170]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2108, S2149]
@@ -52,3 +52,5 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: $D_k$ citations should become S0041 (R08).
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: route 33 Thm 2.2(3) applies S0052 / S2345(1) with an exception set; that is S4060. $D_k$ is S0041's (R08).
+- 2026-10-30 Uses clause 1 only, unchanged in S4163, attacks/round36-referee/Z9-report.md.
+- 2026-10-30 $k\ge2$: route 33 applies closure with an exception set, S4170(3); no layer count of S0065 is cited; attacks/round36-referee/Y1-report.md.

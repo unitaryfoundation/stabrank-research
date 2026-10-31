@@ -3,16 +3,16 @@ id: S3913
 aliases: [S3913]
 kind: proposition
 title: Conditional rank bound from pair-eliminated slicing with Ov_mu+1 of depth at least 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S2240, S2624]
+uses: [S0041, S0047, S2240, S4115]
 assumes: []
 concludes: []
 related: [S3105, S2623, S2906, S0622]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N105.md]
 superseded_by:
 tags: [dicke-layer, general-mu0, pair-eliminated-slicing, successor]
 lean:
@@ -42,3 +42,5 @@ Note `attacks/round35-repair/W2-G-note.md`, section 6. No computation.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3105.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S4115(2) at $e_{sh}=2$ has the family on $H_{\ge3}$, not $H_{\ge5}$; the Statement stands, since only $|H_{\ge3}|\le M$ is used.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N105.md`): Minor. Pointer quotes the refuted S2624 family on $H_{\ge5}$. S4115(2) at $e_{\mathrm{sh}}=2$ has the same threshold, family on $H_{\ge3}$; the arithmetic uses only $\le M$. Constants check. |

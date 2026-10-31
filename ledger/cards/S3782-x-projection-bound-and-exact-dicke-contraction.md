@@ -3,7 +3,7 @@ id: S3782
 aliases: [S3782]
 kind: theorem
 title: X-projection bound for a code holding pieces, and the exact (k+1)-qubit Dicke contraction
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2362, S2764, S0023]
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md#thm-31, attacks/round35-repair/W2-A-note.md#sec-2]
-referees: []
+referees: [attacks/round36-referee/referee-N30.md]
 superseded_by:
 tags: [round35, dicke-states, pauli-annihilation, contraction]
 lean:
@@ -41,3 +41,4 @@ The route writes an equality for $\dim V_X$ but proves $\ge$. Only $\ge$ is seal
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2362(2), (3).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Minor. Rank count, contraction and S3781 give every clause. Slip: the hypothesis says only "$\mu_4$-valued $\tau_l$"; the last decomposition needs Clifford phases, the convention of S0041 and route 04. |

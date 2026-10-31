@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0100, S0110, S0120, S0122, S0123, S0124]
+uses: [S0001, S0100, S0120, S0122, S0123, S0124, S4181]
 related: [S0105, S0106, S0131]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: [attacks/round28-amax/04-referee-r25-02.md]
+referees: [attacks/round28-amax/04-referee-r25-02.md, attacks/round36-referee/referee-N36.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rigid, lower-bound]
 statement_sha: 6d358671a1767a50
@@ -32,3 +32,5 @@ $V_2$ is rigid with $a_{\max}=2$ by [[S0110]] and [[S0122]] ($e_2$ on the odd hy
 
 - 2026-10-02 created and proved in round 25 by agent 02.
 - 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`: level sets of $e_2$ on the odd hyperplane are non-flats for $n_0\ge4$, S0110(iii) gives rigidity and $a_{\max}=2$, S0123/S0124 give the tower; $n_0=4$ values confirmed by `scripts/r28_04_product_rays.py`).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N36.md`): Correct. Neither weight class $1,3$ mod $4$ is a flat for $n_0\ge4$, so $V_2$ is rigid with quotient $R/\varpi^2$; S0123 and S0124 give the tower; coefficients of $t_2^{\otimes m}$ have valuation $-2m$. |
+- 2026-10-30 Edge S0110 re-pointed to S4181: clause (iii) with both level sets non-flat, so the false rule is not used; see attacks/round36-referee/Y2-report.md.

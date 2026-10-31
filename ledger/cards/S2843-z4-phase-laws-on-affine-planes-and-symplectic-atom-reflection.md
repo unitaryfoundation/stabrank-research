@@ -3,19 +3,20 @@ id: S2843
 aliases: [S2843]
 kind: theorem
 title: "Z4-Quadratic Phase Laws on Affine Planes and Cubes and Symplectic Phase-Atom Reflection on Deep Cells"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 agent: 28
-uses: [S0001, S2240, S2242, S2400, S2401, S2403, S2840, S2842, S3801, S3802]
+uses: [S2240, S2242, S2401, S2403, S3801]
 assumes: []
 concludes: []
-related: [S0351, S0622, S2149]
+related: [S0351, S0622, S2149, S4150]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-41, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, z4-quadratic-phase, symplectic-form, phase-atom-reflection, deep-3-cell, round31]
+superseded_by: S4150
 statement_sha: 7da37a00791cee3c
 ---
 
@@ -43,7 +44,11 @@ Establishes the exact $\mathbb{Z}_4$-quadratic phase law on 2D affine planes $P(
 
 Proved in `attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md` Section 4 (Theorem 4.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N12.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (branch `argon`) by Agent 28.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: hull punctures of codimension $\ge2$, and Kraft sum $\ge\frac14$ from the identity on $F_*$.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N12.md`): Wrong. Explicit $n=3$, $k=2$ deep 2-cell: $B_{12}$ has rank 2 and $|Q_{12}(-\zeta_*)\cap F_*|=\frac12|F_*|$, not $(\frac12\mp\frac14)|F_*|$. Balanced case is missed. |
+- 2026-10-30 Exact density fails: $n=3$, $k=2$ deep 2-cell with density $\frac12$ (attacks/round36-referee/referee-N12.md); the rest stands in S4150; attacks/round36-referee/Z8-report.md.

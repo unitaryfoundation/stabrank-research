@@ -3,7 +3,7 @@ id: S3663
 aliases: [S3663]
 kind: lemma
 title: Fourth-piece star collapse on Type 2+1+1 branches
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3323, S3084]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-1, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#prop-22]
-referees: []
+referees: [attacks/round36-referee/referee-N73.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus1plus1, fourth-piece-star, shallow-congruence]
 lean:
@@ -36,3 +36,4 @@ Proof: the scalar $\tilde{c}_{123}$ depends only on $(l_1, l_2, l_3, \zeta, \eta
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, for the S3330 successor; replaces S3323 clause 3 in use.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. $\tilde{c}_{123}$ is common; S3660 gives $e_{l_4} = -v_\varpi(\tilde{c}_{123})$, the same $\zeta_{34}$, and two elements $\tilde{c}_{1234}$ of $M$ whose difference is $c_{l_4} - c_{l'_4}$. |

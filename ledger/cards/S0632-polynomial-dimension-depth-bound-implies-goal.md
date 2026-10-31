@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0103, S0620, S0623]
+uses: [S0004, S0041, S0100, S0620, S0623, S4180]
 assumes: [S0631]
 concludes: [S0622, S0023]
 related: [S0630, S0634, S0627]
@@ -36,3 +36,4 @@ Proof: if $\chi(D^n_k)<(4n)^{2+\epsilon}$, a rank-attaining span $V$ has $e^{\mi
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §7: direct proof from [[S0620]] re-done; $T_e+1\le k\log_2n+4k+\frac k2n^{1-\delta}\le kn^{1-\delta}$ for large $n$ as $\delta<1$; the hypothesis here, with $\dim V<(4n)^{2+\epsilon}$, is implied by the positive answer to [[S0631]], which has $\le$). Status set to refereed.
 - 2026-10-10 the hypothesis [[S0631]] was answered no the same day ([[S0667]]: two-strand chains have $a_{\max}\ge2n-2\lceil\log_2n\rceil-4$ at dimension $4L+2$). The implication stands but is void; the live forms are [[S0624]] (layer-specific) and [[S0744]] (enlargement).
+- 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.

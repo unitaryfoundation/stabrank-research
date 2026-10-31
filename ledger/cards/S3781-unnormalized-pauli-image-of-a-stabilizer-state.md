@@ -3,7 +3,7 @@ id: S3781
 aliases: [S3781]
 kind: lemma
 title: Unnormalized Pauli image of a unit-entry stabilizer state over the ring Z[i] localized at 2
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2362, S3782, S2764]
 proofs: [attacks/round31-argon/04-telescoping-block-elimination-dicke.md#thm-31, attacks/round35-repair/W2-A-note.md#sec-2]
-referees: []
+referees: [attacks/round36-referee/referee-N30.md]
 superseded_by:
 tags: [round35, stabilizer-states, pauli-annihilation, 2-adic]
 lean:
@@ -41,3 +41,4 @@ In every case $v(c\gamma)\ge v(c)$ for $c\in\mathbb Q(i)$: an unnormalised Pauli
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2362(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Correct. All branches recomputed, including that $\tilde\tau$ is Clifford in branch 1 and at $\zeta_0=\pm i$, $\omega(x)\omega(x+a)=1$, and the fibre clause. |

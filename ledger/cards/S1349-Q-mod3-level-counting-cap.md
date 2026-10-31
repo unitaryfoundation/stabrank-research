@@ -7,7 +7,7 @@ status: stated
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0346, S1340, S1346]
+uses: [S1340, S1346, S4200]
 related: [S1348, S0341]
 proofs: []
 referees: [attacks/round29-depth/40-referee-37.md]
@@ -34,3 +34,4 @@ $r_D$ is the best lower bound that counting the sets of the level relations of [
 - 2026-10-10 created in round 29 by route 37.
 - 2026-10-10 checked by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1349): well posed ($r_D(n)$ is a finite combinatorial quantity, and the quoted lower bound uses only its defining condition, S1346 Steps 2-5). Question, status stays `stated`.
 - 2026-10-10 round 29 route 41 (referee route 43): the second question is answered **no** by [[S1422]]: for every $0/1$ target the counting relation is met by $r\le(n+1)/4+1$ once $D\ge2\log_2n+2$, so the method certifies depth at most about $2\log_2n$; the first question is narrowed to $c_0\sqrt n\,2^{-\lfloor D/2\rfloor}-O(1)\le\log_2r_D\le n2^{-\lfloor D/2\rfloor}+\lfloor D/2\rfloor$ and stays open; the actual-decomposition version is [[S1427]].
+- 2026-10-30 Round 36: the counting relation of item 3 for $t_{3,0}$ is S4200(3), which covers general 0/1 targets. See attacks/round36-referee/Y4-report.md.

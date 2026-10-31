@@ -3,16 +3,16 @@ id: S4017
 aliases: [S4017]
 kind: theorem
 title: Deep 3-cell Phi_123 vanishing at zeros of the cell sum and dichotomy on hull subflats
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2401, S2784, S4010]
+uses: [S4010, S4080]
 assumes: []
 concludes: []
-related: [S3202, S2801, S3382]
+related: [S3202, S2801, S3382, S4141]
 proofs: [attacks/round35-repair/W2-L-note.md#s4017, attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md#thm-31]
-referees: []
+referees: [attacks/round36-referee/referee-N22.md]
 superseded_by:
 tags: [round35, deep-3-cell, phase-locking, degree-collapse, layer-cell-hull]
 lean:
@@ -44,3 +44,6 @@ The hull is the in-layer hull with $C_T^H$ cells: all high pieces count as punct
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3202 clauses 1 and 2.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: hierarchy, S4080(1); the vanishing of $\Phi_{123}$ is reduced directly mod $\varpi^3$ in the note.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: the W2-L note derives the parity from (0.1) and (F2) itself; its citation of S2784(2) is an aside.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N22.md`): Correct. Hierarchy, parity and the three mod $\varpi^3$ cases recomputed from (F1), (F2); $\Phi_{123}$ matches in each; (A) is RM distance, (B) follows from $\Phi_{123}|_F\equiv0$ and the lock. |

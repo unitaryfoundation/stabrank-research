@@ -3,7 +3,7 @@ id: S3420
 title: Sharpened Pauli block elimination and universal exponent 4 for state rank-extent
 kind: theorem
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N102.md]
 priority: high
 uses: [S2300, S2301]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
@@ -41,3 +41,4 @@ $$
 ## History
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10); every step checked. Remark: Thm 2.2 re-derived; constants $k=13,25$ recomputed
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N102.md`): Correct. Clustering, block elimination, DP induction, $\mathcal S_{\mathrm{DP}}\le\mathcal S_*$ and the $4\sqrt{kL}$ closure all re-derived; the numbers at $k=13,25$ hand-checked. |

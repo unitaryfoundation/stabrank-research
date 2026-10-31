@@ -3,14 +3,14 @@ id: S1962
 aliases: [S1962]
 kind: lemma
 title: equal slices on three points of a plane - the terms of an optimal decomposition repeat there and carry a sign at the fourth point
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0001, S0373, S0316, S0400]
+uses: [S0001, S0373, S0316, S4223]
 related: [S1961, S1963, S0401]
 proofs: [attacks/round30-structure/18-block-composition.md]
-referees: []
+referees: [attacks/round36-referee/referee-N109.md]
 superseded_by:
 tags: [slice-and-lift, structure, symmetry, round30]
 statement_sha: 9b766586dd43707c
@@ -31,3 +31,5 @@ Proof (route 18, Lemma 4.5). Restrict to the plane $\{a,b,c,d\}$ (affine coordin
 ## History
 
 - 2026-10-10 created in round 30 by route 18.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N109.md`): Correct. Eigenvector steps via S0400, sign at $d$ re-derived two ways, including a four-case check from S0373(2). |
+- 2026-10-31 Edge S0400 re-pointed to S4223: only the eigenvector clause is used, at $P=X_{z_1}$; see attacks/round36-referee/Y6-report.md.

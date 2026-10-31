@@ -3,7 +3,7 @@ id: S3952
 aliases: [S3952]
 kind: lemma
 title: A flat missing all petals meets the weight-3 shell of a sunflower subflat in at most max abc points
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3121, S3124, S3364]
 proofs: [attacks/round35-repair/W2-I-note.md#sec-1]
-referees: []
+referees: [attacks/round36-referee/referee-N45.md]
 superseded_by:
 tags: [round35, dicke, sunflower-subflat, tripartite-bound, weight-3-shell]
 lean:
@@ -40,3 +40,4 @@ The first bullet of S3121(3) (at most one $F_p^{\{i_1, i_2\}}$ lies in $A$ for $
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of S3121(3), second bullet.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Correct. Compression, Fourier case and exchange case of W2-I section 1 all recomputed; identities (1.1), (1.2) and both final polynomial inequalities hold. |

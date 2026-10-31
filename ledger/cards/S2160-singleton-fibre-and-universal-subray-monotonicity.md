@@ -7,12 +7,12 @@ status: refereed
 priority: high
 date: 2026-04-14
 round: attacks/round30-structure
-uses: [S0100, S0420, S0423, S0424, S0710]
+uses: [S0100]
 assumes: []
 concludes: []
 related: [S0131, S1908, S2220, S2221]
 proofs: [attacks/round30-structure/25-single-flat-thin-cells.md]
-referees: [attacks/round30-structure/28-referee25-general-mu-cells.md]
+referees: [attacks/round30-structure/28-referee25-general-mu-cells.md, attacks/round36-referee/referee-N38.md]
 superseded_by:
 tags: [single-flat, clifford-phase, isotropic-subspace, singleton-fibre, universal-rays, S0131]
 statement_sha: d07689d9591efb4b
@@ -41,3 +41,5 @@ Provides two general tools for bounding $a_{\max}(V)$ on single-flat $\mu_4$ sta
 
 - 2026-04-14 created in round 30 by agent 4 (route 25).
 - 2026-10-15 refereed Correct by round 30 route 28 (attacks/round30-structure/28-referee25-general-mu-cells.md Section 1): proof and computational verification audited; extended to arbitrary subflat punctures in S2220 and real M=8 / mu <= 8 in S2221. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N38.md`): Correct. The second-difference identity gives $B|_{K\times K}=0$, affineness and the $K_0$ factorisation; Lemma 1.1 gives invariance; monotonicity is row restriction. |
+- 2026-10-30 Referee N38: only unsealed Prop 1.2 uses S0423, S0424; no $r$ or Smith bound enters. attacks/round36-referee/Y3-report.md.

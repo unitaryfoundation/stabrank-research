@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1546, S1321, S1330, S1542, S1544, S1681, S1683]
 proofs: [attacks/round30-structure/04-mixed-lifts.md]
-referees: [attacks/round30-structure/19-referee-04.md]
+referees: [attacks/round30-structure/19-referee-04.md, attacks/round36-referee/referee-N55.md]
 superseded_by:
 tags: [contraction, lift, slice-and-lift, 0/1-target, round30]
 statement_sha: 8dd17b2646c6de87
@@ -35,3 +35,4 @@ Turns the search for mixed lifts ([[S1546]]) into a finite problem with $1+4\cdo
 
 - 2026-10-10 created in round 30 by route 04.
 - 2026-10-10 refereed Correct by round 30 route 19 (`attacks/round30-structure/19-referee-04.md` Section 2: (1), (2), the congruence, the $B_z$ sets and the $\varphi=\mathbf 1$ formula re-derived; $129$ options per slice and the stabilizer counts checked by independent code `scripts/r30_19_lib.py`, `scripts/r30_19_test.py`). Statement unchanged. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. Both directions of (1), the $\mu_4$ scalar argument, iterated slice claim, congruence and $B_z$ all check. |

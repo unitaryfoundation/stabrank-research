@@ -3,18 +3,18 @@ id: S2863
 aliases: [S2863]
 kind: theorem
 title: Exponential subflat-cover lower bound for non-flat quadric complements on deep intersections
-status: refereed
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2140, S2240, S2242, S2342, S2400, S2401, S2402, S2403, S2420, S2860, S2861, S2862]
+uses: [S0001, S2240, S2242, S2342, S2403, S2860, S2861, S2862, S4090]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S4154]
 proofs: [attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4154
 tags: [quadric-complement, subflat-cover, symplectic-rank, isotropic-subflat, 4-overlap-forcing, round31]
 statement_sha: a88739ce57e14254
 ---
@@ -43,3 +43,7 @@ Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Sect
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 29.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N13.md`): Overclaimed. Clause 1 holds. Clause 2's $\operatorname{Ov}_4$ mass and 4-tuple apply S2862 to $A_{123}$ without its dimension hypotheses; $U_{\le T_*}$ can absorb the forced quarter. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: neither is invoked in its proof (attacks/round36-referee/referee-N13.md); they reach it only through S2861, S2862.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: bounds $|A_{12}\cap\Lambda_k|$ by S2420(1), which stands; re-pointed to S4090.
+- 2026-10-30 Mass bound and 4-tuple of clause 2 are unproved (attacks/round36-referee/referee-N13.md); the rest stands in S4154; attacks/round36-referee/Z8-report.md.

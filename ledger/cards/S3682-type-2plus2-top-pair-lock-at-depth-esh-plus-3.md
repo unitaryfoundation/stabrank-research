@@ -3,16 +3,16 @@ id: S3682
 aliases: [S3682]
 kind: theorem
 title: Type 2+2 top-pair lock at depth e_sh + 3
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2240, S2342, S2400, S2683, S2860, S3680, S3681]
+uses: [S2240, S2342, S2400, S2860, S3680, S3681, S4122]
 assumes: []
 concludes: []
 related: [S3341, S3340, S3342, S2943]
 proofs: [attacks/round35-repair/succ-05a-note.md#type22, attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md#thm-12]
-referees: []
+referees: [attacks/round36-referee/referee-N77.md]
 superseded_by:
 tags: [gaussian-integers, quadric-atoms, 4-overlap, valuation-stratification, parity-lock]
 lean:
@@ -39,3 +39,5 @@ Note section 2. Route Thm 1.2(1). S2683(3a), (3b).
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3341.
+- 2026-10-30 Round 36: needs S2683 (3a), (3b) on the pure cell, which stand, and S4122 states (3b) there at every gap; attacks/round36-referee/Z5-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N77.md`): Correct. Balance mod $\varpi^3$ redone directly for $\delta = 1, 2, \ge 3$; it agrees with S3680, S3681 at $(m_1, m_2) = (2,0), (0,2), (0,0)$ and $\ell_{13} \oplus \ell_{14} = \ell_{34}$. |

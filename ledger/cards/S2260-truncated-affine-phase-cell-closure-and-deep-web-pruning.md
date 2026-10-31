@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0100, S0101, S0420, S0425, S0544, S0710, S0741, S0820, S0821, S2100, S2101, S2102, S2103, S2161, S2162, S2163]
+uses: [S0100, S0101, S0420, S0425, S0544, S0710, S0741, S0820, S0821, S2100, S2101, S2103, S2162, S2163, S4240, S4241]
 assumes: []
 concludes: []
 related: [S1722, S1723, S1902, S1908, S1922, S1925, S2104, S2144, S2145, S2261, S2262, S2263]
@@ -45,3 +45,4 @@ Proved in `attacks/round30-structure/30-referee22-acell-pipeline.md` Section 2 (
 ## History
 
 - 2026-10-14 created in round 30 by agent 4 (route 30).
+- 2026-10-31 (c) uses the dimension of $V_\mu^{\rm cell}(W)$ and the first display of S2161 only, both kept; attacks/round36-referee/Y8-report.md.

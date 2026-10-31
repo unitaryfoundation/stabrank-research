@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S0921, S2122, S2124, S2126, S2200, S2201]
+uses: [S0001, S0100, S0921, S2200, S2201]
 assumes: []
 concludes: []
 related: [S0925, S2202, S2203, S2204, S2206]
@@ -42,3 +42,5 @@ Theorem 3.2 of `attacks/round30-structure/27-referee23-poset-01-depth.md`. Shows
 ## History
 
 - 2026-10-14 created in round 30 by route 27.
+- 2026-10-30 Not invoked; route 27 Theorem 3.2 uses S2201(2) and S0921. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 Not invoked: the sealed text uses S2201(2) and S0921; the route's S2126 clause is not sealed. attacks/round36-referee/Y9-report.md.

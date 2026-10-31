@@ -3,16 +3,17 @@ id: S2825
 aliases: [S2825]
 kind: theorem
 title: "Hull-subflat Kraft inequality, Sinha-Lovitz outside-subflat sparsity, and downward-induction hull pruning without exponential side conditions"
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2142, S2240, S2303, S2421, S2422, S2545, S2820, S2824]
-related: [S0023, S0045, S0338, S0351, S2149, S2826]
+uses: [S2142, S2303, S2820, S2824]
+related: [S0023, S0045, S0338, S0351, S2149, S2826, S4142]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, layer-hull, kraft-inequality, downward-induction, sinha-lovitz, outside-layer-vanishing]
+superseded_by: S4142
 statement_sha: 46cf3803c0217d54
 ---
 
@@ -40,6 +41,10 @@ Upgrades `S2422` and `S2545` by restricting any active cell $C_T^H$ meeting $\La
 
 Proved in `attacks/round31-argon/27-layer-hull-compression-k2-k3.md` (§5, Theorem 5.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N11.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in Round 31 Wave 2 by Agent 27.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N11.md`): Wrong. "In particular" fails at $n=18$, $k=2$, $M=171$, $T_*=\mu_0=1$: the only active cell is $\mathbb{F}_2^{18}$, hull dimension $17>d^{\mathrm{hull}}_{\mathrm{cut}}(1)=16$. Clause 1 and the first implication of clause 2 stan
+- 2026-10-30 attacks/round36-referee/Z7-report.md: the In particular sentence fails at $n=18$, $k=2$ (attacks/round36-referee/referee-N11.md); clause 1 and the first implication are S4142.

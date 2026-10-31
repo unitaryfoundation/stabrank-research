@@ -3,7 +3,7 @@ id: S3662
 aliases: [S3662]
 kind: theorem
 title: Unit-pivot shift identity on realized Type 2+1+1 branches at e_4 >= e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3324, S3085, S3086]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-1, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-23]
-referees: []
+referees: [attacks/round36-referee/referee-N21.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus1plus1, shift-identity]
 lean:
@@ -41,3 +41,4 @@ Proof: the phase relations of S3660 express $\tau_{l_1}, \tau_{l_2}, \tau_{l_3}$
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3324.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. Three phase relations of S3660 give the identity; $L$ is linear with $L(c) = \tilde{c}_{1234} \in M$ and coefficients in $\mu_4$, which gives both consequences. |

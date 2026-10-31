@@ -3,7 +3,7 @@ id: S3726
 aliases: [S3726]
 kind: lemma
 title: recursive gap-at-least-3 pair collapse on a cell terminates with step 1 or 2, an even flat top, or shallow terms
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3524, S2500, S2506]
 proofs: [attacks/round35-repair/succ-14-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N72.md]
 superseded_by:
 tags: [m-cells, phantom-collapse, no-gap-3, 01-depth, round35]
 lean:
@@ -34,3 +34,4 @@ Successor of [[S3524]], which is refuted only in the words "on $W_T=\mathrm{aff}
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Correct. Each clause rechecked: $e\ge3$ puts $t$ in $\varpi^{-(e-3)}R$; S3720 at $d=3$; $\lvert J\rvert$ drops; parity mod $\varpi$; two top terms and no collapse force a term in shell $e^*-1$ or $e^*-2$. |

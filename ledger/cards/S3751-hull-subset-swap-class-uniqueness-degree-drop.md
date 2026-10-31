@@ -3,7 +3,7 @@ id: S3751
 aliases: [S3751]
 kind: lemma
 title: Hull (k'-1)-subset swap-class uniqueness and variable-support degree-drop bound
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3482, S3140, S3141, S3142, S3752]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round36-referee/referee-N30.md]
 superseded_by:
 tags: [dicke-state, layer-hull-compression, swap-class, steiner-bound, successor]
 lean:
@@ -46,3 +46,4 @@ Use. Re-point target for S3141, S3142, S3144, S3145, S3146, S3542 in place of S3
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-10-12 as successor of S3482 (clause 1) and carrier of the true clauses of S3140.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Correct. Swap-class argument and double count recheck, including uniqueness of $C$, the case $k'=1$, and $A\cap\Lambda_k\cong\widetilde A\cap\Lambda_{k'}$ from S2820(3). |

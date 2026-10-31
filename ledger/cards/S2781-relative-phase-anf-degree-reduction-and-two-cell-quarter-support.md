@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S2142, S2241, S2341, S2421]
+uses: [S0100, S2142, S4262]
 assumes: []
 concludes: []
 related: [S0338, S0351, S2149, S2422, S2545, S2780, S2782, S2783]
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N10.md]
 superseded_by:
 tags: [reed-muller, relative-phase, polynomial-degree, atom-density, cells, round31]
 statement_sha: 1d3f099562c8f8e0
@@ -41,3 +41,7 @@ Sharpens the Reed–Muller degree bound of `S2142` and `S2421` from $3|T|$ to $3
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Correct. Every clause re-derived: the atom degree count, invariance under the unit $\overline{\tau_{l_1}}$, and the two-cell atom argument. The $x_0$ in $\tilde r_\lambda$ is any point of $F$. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: S2421 is listed but never invoked (attacks/round36-referee/referee-N10.md), only compared with; edge dropped.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: listed, never invoked (attacks/round36-referee/referee-N10.md).
+- 2026-10-31 Clause 3 uses the $\frac34$ atom bound on a flat $F$, now S4262(1); see attacks/round36-referee/Y10-report.md.

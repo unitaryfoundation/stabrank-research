@@ -3,7 +3,7 @@ id: S3897
 aliases: [S3897]
 kind: lemma
 title: Lucas degree law for the layer indicator on free-cone coordinate subcubes
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3040, S3045]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
 tags: [round35, dicke, lucas-theorem, free-cone, reed-muller]
 lean:
@@ -38,3 +38,4 @@ Successor of clause (3) of S3040. The clause is true; the route's proof of the l
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3040(3).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. W2-F section 6: Moebius gives exact degree, OR construction gives $r-k$, split on $k$ gives $2^b-1$; consequence by S2621, S2620. |

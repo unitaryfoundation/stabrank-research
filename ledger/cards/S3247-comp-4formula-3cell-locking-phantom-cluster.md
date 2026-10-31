@@ -8,7 +8,7 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2401, S3971, S4029]
+uses: [S3971, S4029, S4080]
 assumes: []
 concludes: []
 related: [S0351, S0622, S2149, S2622, S2641]
@@ -39,3 +39,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Overclaimed. No log. Clause 1 tested, counts rederived. Clause 2: `k` unused, no $d_{\mathrm{cut}}$, no flat-closure, cancellation built in; sealed dimension hypothesis impossible at $k=3$. |
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: audit, so roots move to related; deletion is S3971. Missing step: rerun Experiment 4 unfiltered, with flat-closure and $d_{\mathrm{cut}}$ tested and a log (R20, W2-L).
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S3246 to S4029. Demoted: audits refuted cards, hides the alignment filter of clause 1, the true lock has six values, clause 2 has no $d_{\mathrm{cut}}$. Needs a rerun.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: the audited phases are S4080(1)-(4a); the card stays stated.

@@ -3,7 +3,7 @@ id: S3809
 aliases: [S3809]
 kind: theorem
 title: single-atom forcing on a 3-cell under a depth gap, corrected real-phase range
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2502, S2503, S2509]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round36-referee/referee-N29.md]
 superseded_by:
 tags: [three-way-cell, depth-step-dichotomy, phase-atom, round35]
 lean:
@@ -45,3 +45,4 @@ Remark. For a linearly independent real tuple and a $0/1$ target the coefficient
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as the primary successor of S2502.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N29.md`): Correct. (a), (b), (c) contradict S3808(1), (2), (3), and $\Theta_{ij}(T)\ne\emptyset$ gives one atom. The last sentence is S2501(3), re-derived. |

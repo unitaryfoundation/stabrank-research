@@ -3,15 +3,15 @@ id: S0173
 aliases: [S0173]
 kind: proposition
 title: two mechanisms of depth: free runs are bounded by the lattice gap of the class (first order), nesting adds extra dependences
-status: refereed
+status: refuted
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0053, S0160, S0161, S0164, S0165]
-related: [S0103, S0107]
+related: [S0103, S0107, S4213]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: [attacks/round28-amax/05-referee-r25-04.md]
-superseded_by:
+superseded_by: S4213
 tags: [exact, 2-adic, Smith, barrier]
 statement_sha: cca81d2c9af47efb
 ---
@@ -30,7 +30,11 @@ Referee note (round 28 route 05): $a_{\max}(E_W)$ denotes the largest elementary
 
 `attacks/round25-exchange/04-F2-dependence.md` Prop 4.1.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N62.md`, under this card.
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct (after fixes: the symbol $a_{\max}(E_W)$ defined above), round 28 route 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N62.md`): Wrong. No upper range on levels or classes: (2) fails at $j=e^*$ ($n=3$, $k=1$); (1) fails for free levels at or above $e^*$ ($n=2$, $k=1$). Both hold for levels below $e^*$. |
+- 2026-10-31 Refuted: no upper range on levels; counterexamples in attacks/round36-referee/referee-N62.md; successor S4213, see attacks/round36-referee/Y5-report.md.

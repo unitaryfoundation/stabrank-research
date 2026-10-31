@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-14
 round: 30
-uses: [S0052, S2140]
+uses: [S2140]
 assumes: []
 concludes: []
 related: []
@@ -38,3 +38,7 @@ Then:
 ## Description
 
 Unconditionally repairs `S2147(1)` by replacing the flawed $E_{\mathrm{low}} = \operatorname{supp}(t_{\mathrm{low}})$ set from Route 24 §4 with the explicit low-dimension union $U_{\le T_*}$ ($h_{U_{\le T_*}}(k) \le |L|D_k(T_*)$) and exploiting the $\varpi$-adic congruence $t_{\mathrm{deep}}(x) \in \varpi^{-e_{\mathrm{sh}}}R$ across all of $\mathbb{F}_2^n\setminus U_{\le T_*}$ (both inside and outside $\Lambda_k$). Full proof in `attacks/round30-structure/29-referee-24-layer-protrusion.md`, Theorem 2.1.
+
+## History
+
+- 2026-10-30 Proof in round 30 route 29, Theorem 2.1, is valuations and counting; no closure step; attacks/round36-referee/Y1-report.md.

@@ -3,7 +3,7 @@ id: S3932
 aliases: [S3932]
 kind: theorem
 title: Pruned slicing at k = 5 with cutoffs a_sharp+12 and a_sharp+17, and the conditional rank bound
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3091, S0045, S3645, S3646]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N83.md]
 superseded_by:
 tags: [shifted-cutoff, layer-slicing, k5, successor]
 lean:
@@ -40,3 +40,4 @@ What changed. S3931 at $k=5$. The carry-degree clause is dropped: closure does n
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3091.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N83.md`): Correct. $\lceil\frac52(e_{\mathrm{cut}}+5)\rceil=13,18$ gives $a_\#+12,a_\#+17$; display is S3931 at $T_*=T^\flat$; hypothesis gives $\delta\binom n5\le|L|D_5(T_*)$ and $M\ge|L|$. |

@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S0052, S3840, S3846]
+uses: [S0041, S0047, S3840, S3846, S4170]
 assumes: []
 concludes: []
 related: [S2956, S2954, S0351, S0622, S0023, S0045, S2346]
@@ -38,3 +38,4 @@ What was wrong. S2956 uses $D_3(T)=3T-5$, which is no capacity: a $T$-subcube ho
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of S2956 and of S2954(2), second bullet.
+- 2026-10-30 $k\ge2$: the union form reruns S4170(3) with $E=U_{\le T_*}\cup X$; attacks/round36-referee/Y1-report.md.

@@ -3,18 +3,18 @@ id: S2783
 aliases: [S2783]
 kind: theorem
 title: Punctured-flat local Sinha-Lovitz cluster lower bound and sharpened downward-induction cell pruning
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0041, S2242, S2303, S2341, S2420, S2421, S2422, S2545, S2780, S2781, S2782]
+uses: [S0041, S2242, S2303, S2341, S2420, S2421, S2422, S2545, S2781, S2782, S2240]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0338, S0351, S0622, S2149, S2784]
+related: [S0023, S0045, S0338, S0351, S0622, S2149, S2784, S4140]
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4140
 tags: [sinha-lovitz, downward-induction, cell-pruning, local-cluster-rank, dicke, round31]
 statement_sha: fa31d13a1e886fd6
 ---
@@ -40,7 +40,11 @@ Generalizes `S2545`(3) from unpunctured flats ($B = \emptyset$) to punctured cel
 
 - Proved in `attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md` Section 4 (Theorem 4.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N10.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs; it gets it through S2782.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Wrong. Clause 1 fails when $Z:=\dim A_T-r_{\mathrm{low}}-k\log_2\dim A_T-2<0$: a $k=1$ decomposition has $\rho=2$, $Z^2=(\log_2n)^2$. Clause 2(a) is also unproved at $m\ge131$. |
+- 2026-10-30 attacks/round36-referee/Z7-report.md: clause 1 fails at $Z<0$ and 2(a) is unproved from level 131 (attacks/round36-referee/referee-N10.md); the rest stands in S4140.

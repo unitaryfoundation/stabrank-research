@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0101, S0103, S0662, S0663, S0664, S0705, S0706, S0708, S0715]
+uses: [S0101, S0662, S0663, S0664, S0705, S0706, S0708, S0715, S4180]
 assumes: []
 concludes: []
 related: [S0426, S0132, S0712, S0709]
@@ -37,3 +37,4 @@ Referee notes (route 13). (1) Iterate with $\bar A(M)=\max_{m\le M}A(m)$, so the
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 8): (1) to (3) re-derived; fixes: `uses` completed (S0101, S0103, S0662, S0663; S0663 moved from `related`), Description notes. Conditional on S0663. Status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only the $\rho_2$ count is used; see attacks/round36-referee/Y2-report.md.

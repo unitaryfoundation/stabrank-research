@@ -12,7 +12,7 @@ assumes: [S0745]
 concludes: [S0023]
 related: [S0111, S0587, S0112, S0741, S0747, S0749, S0626]
 proofs: [attacks/round29-depth/07-target-lever.md]
-referees: [attacks/round29-depth/10-referee-07.md]
+referees: [attacks/round29-depth/10-referee-07.md, attacks/round36-referee/referee-N56.md]
 superseded_by:
 tags: [reduction, exchange, relaxed, Dicke]
 statement_sha: 14c333040dab5ece
@@ -36,3 +36,4 @@ Compared with [[S0111]]/[[S0587]] and route 01's general-$k$ reduction, the hypo
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): Statement's $\epsilon$ clause made "for every $\epsilon<k\delta/C-3$"; S0381 sentence corrected.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N56.md`): Minor. S0740 at $T_n$, constants and S0303 all check. S0745 does not say the low coefficients lie in $\mathbb Q(i)$, which S0740 assumes; repaired in one line, since low coefficients never enter. |

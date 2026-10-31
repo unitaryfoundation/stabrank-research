@@ -7,12 +7,12 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0100, S0562]
+uses: [S0100, S0562, S0101]
 assumes: []
 concludes: []
 related: [S0387, S0560, S0561, S0388]
 proofs: [attacks/round29-depth/03-catch-up.md]
-referees: [attacks/round29-depth/12-referee-03.md]
+referees: [attacks/round29-depth/12-referee-03.md, attacks/round36-referee/referee-N54.md]
 superseded_by:
 tags: [chain, lattice, a-max, 2-adic, round29]
 statement_sha: 82bdb41f29b7d193
@@ -34,3 +34,5 @@ The level law behind every sign chain: a level contributes its $2$ only if neith
 
 - 2026-10-10 created in round 29 by route 03.
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build)
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N54.md`): Minor. All identities check pointwise. The "Consequently" clauses need $e^{\min}$ invariant modulo $L_S(V)$, which is Nakayama S0101, not in `uses`; "basis $B$ of pieces" must mean the pieces themselves. |
+- 2026-10-31 Per attacks/round36-referee/referee-N54.md, S0101 is invoked for $e^{\min}(V,t)=\min\{e:\varpi^et\in L_S(V)\}$ with $t\in L_V$.

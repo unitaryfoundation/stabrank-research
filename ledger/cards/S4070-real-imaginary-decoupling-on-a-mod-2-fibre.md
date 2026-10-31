@@ -3,7 +3,7 @@ id: S4070
 aliases: [S4070]
 kind: lemma
 title: Real and imaginary parts decouple on a mod-2 fibre of a single flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2900, S4071, S2902, S2904]
 proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, single-flat, mod2-fibre, real-imaginary-decoupling, successor]
 lean:
@@ -39,3 +39,4 @@ Proof. S2462(1) gives $t(x_a+z)=(N_{F_a}^{\mathbb R}D_ac)(z)$. The matrix $N_{F_
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-E, successor of S2900(1), (2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. $t(x_a+z)=(N^{\mathbb R}D_ac)(z)$ with $N^{\mathbb R}$ real, and $R=\mathbb Z_{(2)}[i]$; the sign rules are $\tau_l(x_a)=i^{a_l}s_l(a)$. Route 31 Lemma 1.1(1),(2). |

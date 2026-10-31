@@ -3,7 +3,7 @@ id: S3848
 aliases: [S3848]
 kind: theorem
 title: Tiered domino absorption of (2+2+...+2) deep cells by the congruence-class pair web
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2953, S2943, S2683, S3846]
 proofs: [attacks/round35-repair/W2-D-note.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N88.md]
 superseded_by:
 tags: [domino-cascade, even-cells, congruence-class-exchange, successor]
 lean:
@@ -40,3 +40,4 @@ Proof: `attacks/round35-repair/W2-D-note.md#sec-4`. Repair and counterexample: `
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2953.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. Tier step mod $\varpi^3$ rechecked: lower pairs land in $\varpi^{\delta_j+1}R$, $e_{2j}\ge e_{\mathrm{sh}}+3$ follows from the gaps, each stated congruence closes its tier, and clause 3 follows. |

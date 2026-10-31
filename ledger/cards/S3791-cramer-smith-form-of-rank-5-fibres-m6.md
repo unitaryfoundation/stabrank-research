@@ -3,7 +3,7 @@ id: S3791
 aliases: [S3791]
 kind: lemma
 title: Cramer and Smith form of the 5x5 minors of a rank-5 sign fibre at M=6
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2464, S3789, S3792, S3401]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-8, attacks/round31-argon/09-single-flat-l1-code-merging.md]
-referees: []
+referees: [attacks/round36-referee/referee-N31.md]
 superseded_by:
 tags: [round35, single-flat, m6, cramer-rule, smith-normal-form]
 lean:
@@ -46,3 +46,4 @@ The root's "$2M^{-1}\in\mathbb Z^{5\times5}$" is $2$-integrality when $k=3$ ($|\
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2464(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Correct. Clauses 1-2 follow from $2^{n-1}\mid\det$, Hadamard and Smith valuations. Clause 3 rechecked: forest with two components, $k=\lvert\delta\rvert$, and $\lvert\delta\rvert=2$ would leave a one-sided component. |

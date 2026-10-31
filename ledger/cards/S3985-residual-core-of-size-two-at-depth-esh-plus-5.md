@@ -3,7 +3,7 @@ id: S3985
 aliases: [S3985]
 kind: theorem
 title: Residual phantom-reduced core of size two forces equal depth, and anti-alignment from depth e_sh + 5
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3166, S3978]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
 tags: [round35, dicke, pair-exchange, residual-phantom-cluster, depth-threshold]
 lean:
@@ -38,3 +38,4 @@ Consequence: S3388(2), which eliminates every single-component core of size two 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as corrected form of S3166(2c).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Correct. S3983 and S2880(1) put the two-term sum in $\varpi^{-(e_{\mathrm{sh}}+2)}R$; strict triangle forces equal depth; at $e\ge e_{\mathrm{sh}}+5$ the sum lies in $\varpi^3R$, so it vanishes; equal roots give $r_{\mathrm{deep}

@@ -3,16 +3,16 @@ id: S3906
 aliases: [S3906]
 kind: lemma
 title: Reading of a_2 as a_N and logarithmic size of the closure thresholds
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0052]
+uses: [S0041, S4170]
 assumes: []
 concludes: []
 related: [S3100, S2345, S2346, S2669, S3621]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
-referees: []
+referees: [attacks/round36-referee/referee-N32.md]
 superseded_by:
 tags: [2-adic-closure, threshold-audit, successor]
 lean:
@@ -41,3 +41,5 @@ Route 41 Section 2; `attacks/round24-k5/04-slack.md` Theorem 4.2 (threshold $\lc
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3100.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: S2865, S2705, S2669 all have threshold $a_2-1+\lceil5k/2\rceil$ and stay live; the sentence stays true at $k=3$ for S2705.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Minor. Arithmetic and size bounds correct. Route 41 names only S2345, S2346; $a_2=a_N$ for S2865, S2705, S2669 checked through routes 19, 21, 29. |
+- 2026-10-30 $k\ge2$: $T(e)$ is the threshold of S4170(4); attacks/round36-referee/Y1-report.md.

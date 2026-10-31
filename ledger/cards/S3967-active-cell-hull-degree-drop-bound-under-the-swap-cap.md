@@ -3,7 +3,7 @@ id: S3967
 aliases: [S3967]
 kind: theorem
 title: Active-cell degree-drop bound on A_T cap Lambda_k and on the in-layer cell hull under the swap cap
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3144, S3968]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md, attacks/round35-repair/W2-I-note.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
 tags: [round35, dicke, active-cell, layer-hull, degree-drop]
 lean:
@@ -43,3 +43,4 @@ Route 43, section 5, proof of Theorem 5.1(1); the corrected cutoff is S3966. Ref
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of S3144(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N76.md`): Correct. Direct substitution of the S3966 cap into S3962 and S3959, the second with $A = F_*(T)$, its own layer hull. The S3966 proof (W2-I section 4) and recursion also checked: sound. |

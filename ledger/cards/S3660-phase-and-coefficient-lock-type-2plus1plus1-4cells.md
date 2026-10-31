@@ -3,7 +3,7 @@ id: S3660
 aliases: [S3660]
 kind: theorem
 title: Phase and coefficient lock on Type 2+1+1 deep 4-cells at e_4 >= e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3320, S3089, S3321]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-1, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-11]
-referees: []
+referees: [attacks/round36-referee/referee-N21.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus1plus1, phase-locking]
 lean:
@@ -44,3 +44,4 @@ Compare S3089(2), third bullet, which records a weaker form with a point outside
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3320.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. S2240(1) and the ultrametric inequality give both valuations; reduction mod $\varpi^3$ gives $\tau_{l_4}\overline{\tau_{l_3}} \equiv -\varpi^{e_4}\tilde{c}_{123}$, the sealed congruence with no conjugate. |

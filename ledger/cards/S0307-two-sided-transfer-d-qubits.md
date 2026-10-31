@@ -3,13 +3,13 @@ id: S0307
 aliases: [S0307]
 kind: theorem
 title: all-states transfer: c_T/3 <= c_psi <= 4(2^d - 1) c_T for every non-stabilizer psi on d qubits
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0300, S0302, S0305, S0306]
 related: [S0308]
 proofs: [writeup/series/01c_all_states_transfer.tex, attacks/dicke-program/proofs/all_states_transfer.tex, attacks/dicke-program/proofs/all_states_transfer_checks.py]
-referees: []
+referees: [attacks/round36-referee/referee-N121.md]
 superseded_by:
 tags: [T-state, transfer, converse, exponent]
 lean: partial: Dicke.UpperD.Transfer.upper_d, Dicke.UpperD.Transfer.stabRankP_deltaMu_le, Dicke.UpperD.Letters.eq_of_par_sums (the first inequality, the upper bound chi(psi^m) <= binom(m+q-1, q-1) chi(T^(4(q-1)(m-h(m)))) for every vector psi on d qubits and every m >= 1, with the counting circuit and lem:parity; the second inequality, the lower bound, and the exponent statement are not formalized)
@@ -32,3 +32,4 @@ Note 1c, Theorems 2 and 4. Upper half: the generalized Dicke indicators $\delta_
 
 - 2026-10-02 card created from Note 1c of the Dicke series.
 - 2026-10-05 `lean:` field added (partial): the upper bound `thm:upper-d` is machine-checked for every `d` in `lean/Dicke/UpperD/` (`upper_d`), axioms audited in `lean/Dicke/UpperD/Audit.lean`.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N121.md`): Correct. Upper half: letter counts, parity columns, $(q-1)(m-h(m))$ Toffolis all check. Lower half: Pauli test and third-moment identity recomputed; the reduction to one qubit then feeds [[S0306]]. |

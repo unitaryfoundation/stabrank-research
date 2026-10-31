@@ -8,7 +8,7 @@ date: 2021-01-01
 round: literature
 uses: [S0001, S0007]
 proofs: ["literature: Qassim, Pashayan, Gosset, Quantum 5 (2021) 606"]
-referees: ["literature: published, peer reviewed"]
+referees: ["literature: published and peer reviewed", attacks/round36-referee/referee-N39.md]
 tags: [T-state, literature, upper-bound]
 statement_sha: 71dbbad25ec7f5cf
 ---
@@ -28,3 +28,4 @@ Literature: QPG 2021, Table 1 and Theorem on cat states.
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Correct. Paper not opened; every clause re-derived by hand from QPG eq. (5) and the contraction identity, $C=16/3$ works. |

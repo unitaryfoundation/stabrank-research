@@ -3,16 +3,17 @@ id: S2827
 aliases: [S2827]
 kind: computation
 title: "Capped numerical verification of layer-hull parity, free-cone vanishing, distance-4 quotient code, sunflower weight law, and pivot-pinned outside subflats"
-status: refereed
+status: deprecated
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S2820, S2821, S2822, S2823, S2824]
-related: [S2569, S2825, S2826]
+related: [S2569, S2825, S2826, S4146]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [computation, dicke, layer-hull, sunflower, distance-4-code, outside-layer-subflat]
+superseded_by: S4146
 statement_sha: a1ea0fb11711e14f
 ---
 
@@ -39,3 +40,5 @@ Script `scripts/r31_27_layer_hull_check.py` and log in `attacks/round31-argon/27
 ## History
 
 - 2026-10-22 created in Round 31 Wave 2 by Agent 27.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N11.md`): Overclaimed. Script never tests $\deg(Q\vert_F)=\deg Q$, tests $\lvert A\cap\Lambda_k\rvert\le D_{k-r_1}$ only for $r_1\ge1$, and its array shape $(4096,12)$ is a hard-coded print. The mathematics is proved elsewhere. |
+- 2026-10-30 attacks/round36-referee/Z7-report.md: Overclaimed, three phrases the script does not test or only prints (attacks/round36-referee/referee-N11.md); corrected in S4146.

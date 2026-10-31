@@ -7,12 +7,12 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0346, S0342, S0766, S1622]
+uses: [S0766, S1622, S4200, S4230]
 assumes: []
 concludes: []
 related: [S1180, S1181, S1182, S0347, S0060, S1120]
 proofs: [attacks/round30-structure/01-bounded-depth.md]
-referees: [attacks/round30-structure/10-referee-01.md]
+referees: [attacks/round30-structure/10-referee-01.md, attacks/round36-referee/referee-N40.md]
 superseded_by:
 tags: [Dicke, 2-adic, F2, structure]
 statement_sha: 00d1382eb1e510e6
@@ -38,3 +38,6 @@ What it shows: the obstruction to turning the level relations into a flat count 
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct after fix by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): Proposition and the $(7,2)$ case re-derived. Statement fix before the first build (wording; the hypothesis flat $H$ is not unique): old "with $H_1=H_2=H$ equal to $A$ or a hyperplane coset of $A$, ..., and no further terms, with $\bar\delta=$", new "with $H_1=H_2$ equal to $A$ or a hyperplane coset of $A$, ..., and no further terms, and, taking $H:=H_1$ (which satisfies the hypothesis), $\bar\delta=$". Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Correct. Level relations re-derived digit by digit; cancellation, flat count and $r$ bound hold; only $(a,b,c)=(2,3,0)$ survives at $(7,2)$; $H_1=\emptyset$ leaves at most $4$ flats; relation (2) gives the agreement set. |
+- 2026-10-30 Round 36: uses level relations (0) to (2) only, which are (L0) to (L2) of S4200. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 Takes the definition of $\rho_2$ only, which stands in S4230; attacks/round36-referee/Y7-report.md.

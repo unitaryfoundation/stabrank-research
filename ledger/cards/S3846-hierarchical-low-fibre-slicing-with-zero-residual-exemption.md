@@ -3,16 +3,16 @@ id: S3846
 aliases: [S3846]
 kind: theorem
 title: Hierarchical low-fibre slicing inequality with zero-residual exemption, mu0 at most 8
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S0052, S2940, S3840, S3844]
+uses: [S0041, S0047, S2940, S3840, S3844, S4170]
 assumes: []
 concludes: []
 related: [S2949, S2954, S2955, S2956, S2952, S3625]
 proofs: [attacks/round35-repair/W2-D-note.md#sec-3, attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md#thm-53]
-referees: []
+referees: [attacks/round36-referee/referee-N26.md]
 superseded_by:
 tags: [hierarchical-absorption, jump-cells, layer-slicing, general-mu0, successor]
 lean:
@@ -46,3 +46,5 @@ Proof: `attacks/round35-repair/W2-D-note.md#sec-3`. Route 33 Theorem 5.3(1) for 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2949.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N26.md`): Minor. Pointwise formula and the absorb/jump partition re-derived, so $G=\mathbf 1_{\Lambda_k}$ off $E'$. Same single repair: the closure step is S4060, not sealed S0052. |
+- 2026-10-30 $k\ge2$: the closure step is S4170(3); attacks/round36-referee/Y1-report.md.

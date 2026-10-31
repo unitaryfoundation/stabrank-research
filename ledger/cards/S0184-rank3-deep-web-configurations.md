@@ -10,7 +10,7 @@ round: attacks/round25-exchange
 uses: [S0001, S0041, S0100]
 related: [S0183, S0185, S0057]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
-referees: [attacks/round29-depth/24-referee-r25-05.md]
+referees: [attacks/round29-depth/24-referee-r25-05.md, attacks/round36-referee/referee-N59.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rank-3, geometry]
 statement_sha: 6536e1e0dd59e2ed
@@ -34,3 +34,4 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0184). Exhaustiv
 
 - 2026-10-02 created in round 25 by agent 05.
 - 2026-10-10 refereed Correct by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): no-private-point property, the two-subflat union fact and the case split re-derived; shapes exhaustive and mutually exclusive, checked exhaustively on $\mathbb F_2^3$ and $\mathbb F_2^4$. Statement unchanged. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Correct. No-private-point argument and flat-union lemma re-derived; case split exhaustive and exclusive; the triangle's cosets share one direction. |

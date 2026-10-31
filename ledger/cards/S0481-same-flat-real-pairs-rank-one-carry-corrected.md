@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-07
 round: attacks/round28-amax
-uses: [S0001, S0041, S0100, S0110]
+uses: [S0001, S0041, S0100, S4181]
 assumes: []
 concludes: []
 related: [S0167, S0168, S0205, S0160]
@@ -33,3 +33,4 @@ Corrected form of [[S0167]], whose Statement glossed "the surviving level set $\
 ## History
 
 - 2026-10-07 created in round 28 by the route 05 referee as the corrected form of S0167.
+- 2026-10-30 Edge S0110 re-pointed to S4181: only the name rigid pair is taken, and this card already has the $q+c+1$ rule; see attacks/round36-referee/Y2-report.md.

@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0103, S0392, S0585, S0620]
+uses: [S0004, S0041, S0100, S0392, S0585, S0620, S4180]
 assumes: [S0386]
 concludes: [S0045]
 related: [S0587, S0111, S0112, S0622, S0628]
@@ -37,3 +37,4 @@ The general-$k$ form of the chain [[S0587]] + [[S0111]], done self-consistently 
 
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §4, §5: $T_e+1\le\max(10k\log_2n,kCM^\theta)$ for $n,k\ge2$, both cases of the minimum, the exponent $\epsilon_k(\theta)=\frac{k-2-2k\theta}{1+k\theta}$, the large-$M$ remark). Status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only $A(M)\le M\log_2M$ is used; see attacks/round36-referee/Y2-report.md.
