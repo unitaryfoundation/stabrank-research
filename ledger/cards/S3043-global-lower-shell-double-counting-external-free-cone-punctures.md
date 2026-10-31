@@ -47,6 +47,6 @@ Proved in `attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md`
 
 - 2026-10-22 created and proved in Round 31 Wave 3 by Agent 38.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Correct. Every identity, union bound and boundary count re-derived from S2560, S2721, S2725, S2743. |
-- 2026-10-30 attacks/round36-referee/Z2-report.md: pure double counting from S2560, S2721, S2725, S2743 (referee-R13.md); S2420 not invoked; edge dropped.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: pure double counting from S2560, S2721, S2725, S2743 (attacks/round37-referee/referee-R13.md); S2420 not invoked; edge dropped.
 - 2026-10-30 Route 38 never cites S2540; its $\Lambda_2$ counts come from S2721 and S2743. See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 Uses the setting and $W_w^{ext}$ of S2742 and clause 1 of S2743, all standing; re-pointed to S4130, S4131; attacks/round36-referee/Z6-report.md.

@@ -3,7 +3,7 @@ id: S3793
 aliases: [S3793]
 kind: proposition
 title: Single-flat log law at M=6 when one phase ratio cuts the atoms of the other five phases
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2465, S2107, S3792]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-9]
-referees: []
+referees: [attacks/round37-referee/referee-R05.md]
 superseded_by:
 tags: [round35, single-flat, m6, log-law, atoms]
 lean:
@@ -38,3 +38,4 @@ Proof: multiply by $\bar\tau_j$, which preserves $R^A$ and stabilizer states on 
 
 - 2026-10-30 created in round 35 by agent W2-A, partial successor of S2465.
 - 2026-10-31 Uses $a_{\max}(V_5)\le4$, the first display, kept in S4241; attacks/round36-referee/Y8-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R05.md`): Correct. $\bar\tau_j$ normalisation makes the level set an atom of $V_5$; S4241 gives $a_{\max}(V_5)\le4$, S0541 gives $k_0\le2$, S0540 adds it. |

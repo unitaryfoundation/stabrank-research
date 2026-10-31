@@ -3,7 +3,7 @@ id: S4027
 aliases: [S4027]
 kind: theorem
 title: Gap 2 on a deep 3-cell - the third phase class is decided by r_1 minus r_2 modulo varpi
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2641, S3246, S3001]
 proofs: [attacks/round35-repair/W2-L-note.md#s2641]
-referees: []
+referees: [attacks/round37-referee/referee-R13.md]
 superseded_by:
 tags: [round35, deep-3-cell, valuation-gap, phase-locking]
 lean:
@@ -42,3 +42,4 @@ Proof: reduce the cell congruence modulo $\varpi^4$, which is available because 
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S2641 clause 2.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: gap 2 phase, S4080(3).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R13.md`): Correct. Reduction modulo $\varpi^4$ gives $\rho=1$ and $\sigma-i\equiv\varpi(r_1+r_2)\pmod{\varpi^2}$; both bullets and both valuation claims follow; checked on explicit coefficient triples. |

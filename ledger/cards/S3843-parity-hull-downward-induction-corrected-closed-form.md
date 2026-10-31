@@ -3,7 +3,7 @@ id: S3843
 aliases: [S3843]
 kind: theorem
 title: Parity-hull 2(m-1)-step downward induction with corrected closed form
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2946, S2622]
 proofs: [attacks/round35-repair/W2-D-note.md#sec-2, attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md#thm-43]
-referees: []
+referees: [attacks/round37-referee/referee-R01.md]
 superseded_by:
 tags: [downward-induction, parity-hull, successor]
 lean:
@@ -36,3 +36,4 @@ Hypotheses of `S3842` checked for all $d>d^{\mathrm{par}}_{\mathrm{cut}}(m)$ in 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2946.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Correct. Closed form equals the recursion; both size hypotheses of S3842 hold for $d>d^{\mathrm{par}}_{\mathrm{cut}}(m)$; the partner has dimension $\ge d^{\mathrm{par}}_{\mathrm{cut}}(m+1)+2$. |

@@ -2,15 +2,16 @@
 id: S3354
 title: Symplectic Tree-Code Merging on 4-Cell and 5-Cell Clusters
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: normal
 tags: [gaussian-integers, symplectic-geometry, tree-code-merging, lagrangian-foliation, 4-overlap, 5-overlap]
 uses: [S2680, S2860, S2941, S3066, S3681, S3840, S3904, S3905]
-related: [S0023, S0351, S2107, S3103]
+related: [S0023, S0351, S2107, S3103, S4364]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4364
 statement_sha: d0c69c829f535627
 ---
 
@@ -37,3 +38,5 @@ Because $\omega_{12}|_{F_\alpha} \equiv 0$ on each leaf $F_\alpha$ of the Lagran
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
 - 2026-10-30 attacks/round35-repair/W2-G-report.md: S3064 re-pointed to S3904, S3905; S3065 entry dropped, nothing new survives.
 - 2026-10-30 Round 36: route 05 Thm 6.1 never cites S2683; edge dropped, status stays stated; attacks/round36-referee/Z5-report.md.
+- 2026-10-31 Hyperplane claim false, the lock can be constant on a leaf; depth $e_{\mathrm{sh}}+2$ too low; clause 2 rests on refuted S3348, S3351; true core S4364; see attacks/round38-prove/P05-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q10.md` confirmed the rejection of the sealed text.

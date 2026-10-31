@@ -3,7 +3,7 @@ id: S4025
 aliases: [S4025]
 kind: theorem
 title: Punctures of an overlap-clean hull are pairwise disjoint with Kraft sum below 1
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3205, S2801, S3804]
 proofs: [attacks/round35-repair/W2-L-note.md#s4025, attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md#thm-61]
-referees: []
+referees: [attacks/round37-referee/referee-R13.md]
 superseded_by:
 tags: [round35, layer-cell-hull, kraft, overlap-clean]
 lean:
@@ -36,3 +36,4 @@ Route 46 Theorem 6.1(2)(b) for all cell sizes; there $|T|=4$ and $H'=H_{\mathrm{
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3205.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R13.md`): Correct. Each point of $F_*(T)$ uses all of $T$, so meets at most one further flat; the union misses $\Omega_T^\circ$; sum $<1$ excludes four terms of size $\frac14$. |

@@ -3,7 +3,7 @@ id: S4144
 aliases: [S4144]
 kind: theorem
 title: Hull pivot-pinned subflat forcing with zero-support swap flat and free-cone subcube facts
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3223, S2762, S2882, S2884, S3888, S4016, S2149]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N10.md, attacks/round36-referee/Z7-note.md#s4144]
-referees: []
+referees: [attacks/round37-referee/referee-R33.md]
 superseded_by:
 tags: [round36, dicke, outside-layer-protrusion, free-cone, pivot-pinning, successor]
 lean:
@@ -50,3 +50,4 @@ No live card used S3223.
 
 - 2026-10-30 created in round 36 by agent Z7, successor of S3223.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: successor of S3223.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. Clause 1: $X=d-k-3m+2$, $|L|2^{T_*}\le2^{X-2}$, one piece holds $\frac342^X/M$. Clauses 2 and 3 follow from S2560, S2761, S4042 and the $\mathbb Z_4$ expansion. |

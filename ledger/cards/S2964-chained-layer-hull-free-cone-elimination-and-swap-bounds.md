@@ -55,7 +55,7 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 - 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 entry dropped; rests on S2962(2) only (R10).
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: route 34 section 5 does not cite S2622; the card rests on S2962(2).
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; the codimension clause cited to it is S2842(2) with $E=\Omega_T^\circ$, already in `uses`.
-- 2026-10-30 attacks/round36-referee/Z2-report.md: rests on S2962(2), S2821, S2842 (referee-R10.md); S2420 not invoked; edge dropped.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: rests on S2962(2), S2821, S2842 (attacks/round37-referee/referee-R10.md); S2420 not invoked; edge dropped.
 - 2026-10-30 Route 34 Theorem 5.1 never cites S2541; the sealed text defines its hulls and works through S2820, S2821. See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 Rests on S2962(2), S2821, S2842; S2763(3) is named only as the term that vanishes; attacks/round36-referee/Z6-report.md.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: S2783(2) appears only in a route remark outside the sealed text; the card rests on S2962(2).

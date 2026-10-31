@@ -7,7 +7,7 @@ status: stated
 priority: normal
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2982, S3381, S3382, S3385, S3388, S3762, S3981, S3987, S4012, S4024, S3700, S3701, S3702, S4280]
+uses: [S2982, S3381, S3382, S3762, S3981, S3987, S4012, S4024, S3700, S3701, S3702, S4280, S4361, S4363]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103]
@@ -57,3 +57,4 @@ Capped computational audit (`scripts/r32_07_unit_modulus_cascade_verify.py`) ver
 - 2026-10-30 attacks/round35-repair/W2-L-report.md: S3200 maps to S4012 and S3205 to S4024.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S3384 to S3700, S3701, S3702; S3386, S3387 dropped, a computation does not rest on them. Stays stated: Suite 5 fixes $r=0$, no log.
 - 2026-10-31 Round 36: Suite 4 tests S3383(1)-(3) only, script lines 214-294, not clause 4; re-pointed to S4280; stays stated; attacks/round36-referee/Y12-report.md.
+- 2026-10-31 Re-pointed after those cards were deprecated; see `attacks/round38-prove/P05-report.md`.

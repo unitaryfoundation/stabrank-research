@@ -2,15 +2,16 @@
 id: S3425
 title: Sharpened Dicke stabilizer rank lower bounds and finite-n crossover thresholds
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 uses: [S0030, S2442, S2603, S3420, S3424, S4301]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4392
 statement_sha: 85a698d4079d0c40
-related: [S0001, S0004, S0040]
+related: [S0001, S0004, S0040, S4392]
 ---
 
 ## Statement
@@ -39,3 +40,5 @@ Combining the sharpened rank-extent bound $\xi(\ket{D^n_k}) \le \mathcal{S}_{\ma
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: part 1 correct; stated $\beta_{\mathrm{oct}}(1/3)$, $\beta(1/7)$ wrong (0.2865, 0.3202)
 - 2026-10-31 Invokes only the general-$p$ witness bound, now S4301(2); neither statement nor proof invokes S2440 or S2443; stays stated for its own review; attacks/round36-referee/Y14-report.md.
+- 2026-10-31 Part 2 rates are false ($\beta(1/3)=0.2865$, not $0.2910$); Part 1 is true; successor S4392 has constant 16 and four hand-checked bounds; see attacks/round38-prove/P08-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q16.md` confirmed the rejection of the sealed text.

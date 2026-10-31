@@ -3,7 +3,7 @@ id: S0355
 aliases: [S0355]
 kind: theorem
 title: a positive answer to S0336 (c-separability of optimal decompositions) gives c*_2 > 0
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-03
 round: attacks/dicke-program
@@ -12,7 +12,7 @@ assumes: [S0336]
 concludes: [S0338]
 related: [S0339, S0356]
 proofs: [attacks/dicke-program/proofs/quadratic_weight2.tex, writeup/series/06_second_layer.tex]
-referees: []
+referees: [attacks/round37-referee/referee-R24.md]
 superseded_by:
 tags: [W-state, Dicke, layer-constant, reduction]
 statement_sha: 361415cc7b8a5325
@@ -33,3 +33,4 @@ Reduction card. Proof: the one-step reduction [[S0337]] gives $\gamma(m,m)\ge\fr
 ## History
 
 - 2026-10-03 card created; combination of S0337 and S0320.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R24.md`): Correct. S0337 plus bipartite restriction (S0320) plus limit (S0309). The private step S0337 is reproved below in six lines from the Pauli projection and two coordinate restrictions. |

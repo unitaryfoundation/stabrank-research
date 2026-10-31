@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S0423, S0424, S0710, S2100, S2101, S2220, S2480, S4192, S4242]
+uses: [S0100, S0423, S0424, S0710, S2100, S2101, S2480, S4192, S4242, S4312]
 assumes: []
 concludes: []
 related: [S1905, S1908, S2107, S2108, S2260, S2262, S2482, S2483, S2484, S2485, S2488]
@@ -44,3 +44,4 @@ Resolves `S2108` (`L2`) in the Kraft subcritical regime: because character separ
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Minor. All three clauses hold. Repairs: $I(T)$ is a basis on $\Omega_T$ via the separating functionals; `S2220` applied by restriction to $W$. "Separating" is per-$j_0$ in (2), pairwise in (3). |
 - 2026-10-30 Needs subset restriction and the odd bound with $k\le d_0$ a hypothesis, kept in S4192. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 Uses the isotropic-coset clause only, kept in S4242(2); attacks/round36-referee/Y8-report.md.
+- 2026-10-31 Clause 3 uses only the end bound of S2220(2) on a pairwise separating $W$, kept in S4312; its sealed 'S2220' now reads S4312; see attacks/round37-referee/Y15-report.md.

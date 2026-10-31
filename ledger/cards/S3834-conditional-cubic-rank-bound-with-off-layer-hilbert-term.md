@@ -3,7 +3,7 @@ id: S3834
 aliases: [S3834]
 kind: theorem
 title: Conditional cubic Dicke rank bound at k = 3 with an off-layer Hilbert term in the hypothesis
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2708, S2345, S2346, S3831]
 proofs: [attacks/round35-repair/W2-C-note.md#s3834]
-referees: []
+referees: [attacks/round37-referee/referee-R06.md]
 superseded_by:
 tags: [dicke, third-layer, conditional-reduction, three-way-intersection, successor]
 lean:
@@ -41,3 +41,4 @@ Proof: `attacks/round35-repair/W2-C-note.md`, section S3834.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2708.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R06.md`): Correct. S2705(1) with $E_{\mathrm{hi}}=E$, re-derived from S4060 at $e=2$ and $T=a_N+7$; brackets equal $\lvert A_T\cap\Lambda_3\rvert$ by S2700; subadditivity pays $E_{\mathrm{off}}$. |

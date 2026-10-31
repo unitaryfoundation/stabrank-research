@@ -3,7 +3,7 @@ id: S3648
 aliases: [S3648]
 kind: proposition
 title: Origin-avoiding drop-out self-reduction chi(D^s_k) <= M - number of dropped pieces
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3300, S3180, S3184]
 proofs: [attacks/round35-repair/succ-0203-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R03.md]
 superseded_by:
 tags: [free-cone, origin-avoiding, self-reduction, dicke-layer]
 lean:
@@ -37,3 +37,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 5, Proposition 5.2.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203. Successor of S3300(2).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R03.md`): Correct. Restriction to the subcube gives the layer of $\mathbb F_2^C$; other pieces stay Clifford or vanish; S3647 kills $\mathcal D(C)$. No hypothesis on coefficients or minimality is needed. |

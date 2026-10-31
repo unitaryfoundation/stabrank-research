@@ -3,7 +3,7 @@ id: S3560
 aliases: [S3560]
 kind: lemma
 title: "Ambient relative-phase subflat zero-crosstalk identity and low-hull gap elimination for 4-cells and general m"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
@@ -11,10 +11,11 @@ round: attacks/round32-krypton
 uses: [S0047, S0425, S2240, S2260, S2343, S2462, S2940, S2941, S3000, S3840, S4170]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S3103, S3561, S0001]
+related: [S0023, S0045, S0351, S0622, S2149, S3103, S3561, S0001, S4360]
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: []
 tags: [dicke, fixed-k, ambient-subflat, zero-crosstalk, 4-overlap, general-m, round32, krypton]
+superseded_by: S4360
 statement_sha: 0de82ec6149552a5
 ---
 
@@ -51,3 +52,5 @@ Proved in `attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: slicing or elimination form, S2802 edge to be re-pointed to S3879 or S3878.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: route 16 never names S2345; no step of the card invokes it. Card stays stated.
 - 2026-10-30 $k\ge2$: clause 3 kills high pieces by S4170(3); S0065 is never cited; the card stays stated; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 Clauses 1, 2 true; clause 3 has no closure threshold or ceiling and its readings differ in truth value; precise web and slicing in S4360; see attacks/round38-prove/P05-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q09.md` confirmed the rejection of the sealed text.

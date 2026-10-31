@@ -3,14 +3,14 @@ id: S0723
 aliases: [S0723]
 kind: theorem
 title: e_min(1_{Lambda_3}) = 2 on F_2^6
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0101, S0181, S4200, S4201, S4230]
 related: [S0182, S0726]
 proofs: [attacks/round29-depth/06-layer-depth.md, attacks/round25-exchange/05-small-rank-ground-truth.md, scripts/r29_06_layer.py]
-referees: []
+referees: [attacks/round37-referee/referee-R14.md]
 superseded_by:
 tags: [Dicke, exact, 2-adic, exchange, rank-2]
 lean:
@@ -34,3 +34,4 @@ Route file Section 3; round 25 route 05 Prop 5.1; `uv run --with numpy python sc
 - 2026-10-10 created in round 29 by route 06.
 - 2026-10-30 Round 36: uses S0346(1), standing in S4200, and $\chi(D^6_3)=2$, standing in S4201. See attacks/round36-referee/Y4-report.md.
 - 2026-10-31 Takes the value $\rho_2(\delta_{6,3})=3$ only, which stands in S4230; attacks/round36-referee/Y7-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R14.md`): Correct. Witness pair checked at weights 1, 3, 5. Lower bound: S4200, and independently S0180 plus a hand exclusion of $\Lambda_3=A_1\triangle A_2$ by degree, sizes and hyperplane counts. |

@@ -2,17 +2,18 @@
 id: S2544
 kind: theorem
 title: "Pair-Web Slicing Specialization for Dicke Layers k = 2 and k = 3"
-status: stated
+status: deprecated
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S2243, S4102]
 assumes: []
 concludes: []
-related: [S0338, S0351, S1125, S3832]
+related: [S0338, S0351, S1125, S3832, S4421]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, second-layer, third-layer, pair-web-slicing, superlinear-lower-bound]
+superseded_by: S4421
 statement_sha: bbd743c662831498
 ---
 
@@ -34,3 +35,5 @@ By `S2543`, any piece with $d_l^{(k)} \le T_*$ is covered on $\Lambda_k$ by $A_l
 
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: missing step: $a_N\approx\log_2n$ is below the S0052 threshold $\log_2\binom nk$, and deep is by $\delta_l$, not valuation. S3832 is the proved form at layer-size threshold.
 - 2026-10-30 Stays stated. Second missing step: capacity $D_k(T_*)$ of shallow high pieces needs refuted S2543(1). See attacks/round36-referee/Z3-report.md.
+- 2026-10-31 $\delta_l(\cdot)$ undefined and hull capacity unproved; S4421 holds the bounds for valuation-deep pieces at thresholds $a+\lceil7k/2\rceil$, $a\ge\min(k,a_N)$; see attacks/round38-prove/P11-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q20.md` confirmed the rejection of the sealed text.

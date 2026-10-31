@@ -3,7 +3,7 @@ id: S3991
 aliases: [S3991]
 kind: theorem
 title: Three-way split of a proper subflat of a coordinate subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3181, S2884, S3990]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-2]
-referees: []
+referees: [attacks/round37-referee/referee-R07.md]
 superseded_by:
 tags: [dicke, coordinate-subcube, shifted-subcube, column-class, round35]
 statement_sha: 770eed9f5c20c441
@@ -43,3 +43,4 @@ The cases are exhaustive: if $s_0' \le s_1 - 1$ this is B3i; otherwise $0 \in W$
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of the sub-branches B1, B2, B3 of S3181(2).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R07.md`): Minor. All four cases and exhaustiveness check. The route's B1 cites refuted S2884; the sealed B1 is containment plus restriction, repaired in two lines. |

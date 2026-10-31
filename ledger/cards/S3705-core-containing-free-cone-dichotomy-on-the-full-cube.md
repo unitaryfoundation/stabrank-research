@@ -3,7 +3,7 @@ id: S3705
 aliases: [S3705]
 kind: lemma
 title: Core-containing free-cone versus origin-avoiding dichotomy for a flat on the sunflower cube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3362, S3704, S2820]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-4, attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-21]
-referees: []
+referees: [attacks/round37-referee/referee-R28.md]
 superseded_by:
 tags: [round35, dicke, sunflower, free-cone-dichotomy]
 lean:
@@ -34,3 +34,4 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 4; the same as the rou
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-07.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R28.md`): Correct. $\widetilde W_A\cap\mathbb F_2^{I_A}$ is a flat containing the hyperplane Odd, so it is Odd or everything, decided by $0$; $\tilde\iota(\mathbb F_2^{I_A})$ is the stated subcube. |

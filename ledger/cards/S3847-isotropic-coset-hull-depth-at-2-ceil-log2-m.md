@@ -3,7 +3,7 @@ id: S3847
 aliases: [S3847]
 kind: theorem
 title: Depth 2 ceil(log2 m) on isotropic coset hulls with a separating subflat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2951, S0424, S2107]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md#thm-62]
-referees: []
+referees: [attacks/round37-referee/referee-R28.md]
 superseded_by:
 tags: [isotropic-coset, depth-ceiling, successor]
 lean:
@@ -37,3 +37,4 @@ Route 33 Theorem 6.2(1); `attacks/round35-repair/referee-R09.md`, section S2951.
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2951.
 - 2026-10-30 Needs the single-point puncture at $k=\lceil\log_2m\rceil$, $m$ odd, kept in S4192(3). attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R28.md`): Minor. On $W$ the $\tau_l$ are orthogonal, so $f_l=c_l$ has the depth; odd puncture fixed by the unit $2^d-m$. Description cites refuted S2165(3) where S4192(3) is meant. |

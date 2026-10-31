@@ -3,7 +3,7 @@ id: S3794
 aliases: [S3794]
 kind: lemma
 title: Corank-1 fibre with a weight-2 relation gives a_max at most 6
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2904, S2107, S3795, S3400]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-10]
-referees: []
+referees: [attacks/round37-referee/referee-R05.md]
 superseded_by:
 tags: [round35, single-flat, corank-1, mod2-fibre]
 lean:
@@ -39,3 +39,4 @@ This branch does not use S2465 or any rejected card.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, partial successor of S2904(2).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R05.md`): Correct. $\varpi^4c_a(\tau_a-\tau_b)\in R^A$ and valuation at most 2 give $\varpi^6c_a\in R$; then $\varpi^6t\in L_S(V)$. Three lines, hypothesis explicit. |

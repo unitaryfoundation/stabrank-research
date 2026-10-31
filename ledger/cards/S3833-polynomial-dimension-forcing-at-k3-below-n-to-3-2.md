@@ -3,7 +3,7 @@ id: S3833
 aliases: [S3833]
 kind: proposition
 title: Below n^(3/2 - eps) pieces at k = 3, every cover of the two-scale 3-overlap has Hilbert function at least 3/4 C(n,3)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2707, S0351]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
-referees: []
+referees: [attacks/round37-referee/referee-R28.md]
 superseded_by:
 tags: [dicke, third-layer, two-scale-slicing, successor]
 lean:
@@ -38,3 +38,4 @@ Route 21, Theorem 5.2 and proof (1), rechecked. `attacks/round35-repair/referee-
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2707, clause 1.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R28.md`): Correct. Sum is $(\frac1{32}+o(1))n^3$ against $\frac14\binom n3\sim\frac{n^3}{24}$; $T_1\ge T_2\ge T_*=O(\log n)$ for large $n$; S3832 gives the Hilbert bound. |

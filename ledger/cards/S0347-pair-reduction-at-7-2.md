@@ -3,13 +3,13 @@ id: S0347
 aliases: [S0347]
 kind: theorem
 title: pair reduction: a depth-2 decomposition of delta_{n,k} with a level-zero pair has r >= 2 + rho_2(delta + 1_{A minus (Q_1 xor Q_2)}); at (7,2) r >= 6 (first kind) and r >= 7 (second kind)
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S4200, S4230]
 related: [S0328, S0344, S0329]
 proofs: [writeup/series/08f_filtration.tex, attacks/dicke-program/proofs/free_weights_and_filtration.tex, attacks/dicke-program/proofs/f2_flatrank_sat.py]
-referees: []
+referees: [attacks/round37-referee/referee-R23.md]
 superseded_by:
 tags: [Dicke, 2-adic, structure]
 statement_sha: 272b422f1eede0b0
@@ -32,3 +32,4 @@ Note 8f, Theorem 6. The flat-rank value for the second kind at $(7,2)$ is a SAT 
 - 2026-10-02 card created from Note 8f of the Dicke series.
 - 2026-10-30 Round 36: S0346 refuted on its 'minimal' clause only; this card uses level relations (0) to (2), sealed as (L0) to (L2) in S4200. See attacks/round36-referee/Y4-report.md.
 - 2026-10-31 Takes $\rho_2$ and $\rho_2(\delta_{7,2})\ge6$ only, which stand in S4230; attacks/round36-referee/Y7-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R23.md`): Minor. Relations follow from S4200. The private SAT step and the uncarded $\rho_2(\delta_{7,1})=4$ are replaced by hand proofs; Note 5's witness is not of the first kind, but another six-term decomposition is. |

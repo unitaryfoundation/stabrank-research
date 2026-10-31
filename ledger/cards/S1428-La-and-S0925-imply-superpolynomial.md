@@ -3,7 +3,7 @@ id: S1428
 aliases: [S1428]
 kind: theorem
 title: (L_a) of S1427 together with the 0/1 log-depth law S0925 implies chi(T^m) >= 2^(c m^(1/(2a+2)))
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
@@ -12,7 +12,7 @@ assumes: [S1427, S0925]
 concludes: [S0023]
 related: [S1346, S1424, S1000]
 proofs: [attacks/round29-depth/41-mod3-target.md, "literature: Smolensky STOC 1987 - there are eps0 < 1/2, c0 > 0 with every F2 polynomial of degree < c0 sqrt(n) disagreeing with MOD_3 on more than an eps0 fraction (the fixed pair of S1423)"]
-referees: [attacks/round29-depth/43-referee-41.md]
+referees: [attacks/round29-depth/43-referee-41.md, attacks/round37-referee/referee-R15.md]
 superseded_by:
 tags: [reduction, approximate-degree, exchange, MOD3, round29]
 lean:
@@ -35,3 +35,4 @@ The hypothesis "S1427" means its positive answer: $(\mathrm L_a)$ holds for some
 
 - 2026-10-10 created in round 29 by route 41.
 - 2026-10-10 refereed Correct by round 29 route 43 (`attacks/round29-depth/43-referee-41.md` section Reductions): the depth of S0925 ($e(B,t)$ of S0100) is the depth of $(\mathrm L_a)$; exponent $1/(2a+2)$ re-derived; only the upper inequality of S1420 is used. Description: reading of the hypothesis S1427 made explicit. Literature-dependent on Smolensky, so status stays `proved` with the `literature:` entry.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R15.md`): Minor. Chain checks. Description skips $M\ge2$ (S0925 requires it) and the descent of the span to $\mathbb Q(i)$; both repaired in one line each. |

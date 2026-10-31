@@ -3,7 +3,7 @@ id: S3810
 aliases: [S3810]
 kind: proposition
 title: 4-cell parity dichotomy under top-pair collapse across a gap of at least 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2504, S2404, S2683]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round37-referee/referee-R19.md]
 superseded_by:
 tags: [four-way-cell, parity-cascade, pair-collapse, round35]
 lean:
@@ -39,3 +39,4 @@ The proof does not use [[S2502]], so this card is untouched by its refutation.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as the successor of S2504, clause 1.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R19.md`): Correct. S2500 gives $|T_{\max}|\in\{2,4\}$; reduction mod $\varpi^3$ gives constancy; S2501(2) on three terms gives exactly two tops, and $e_k\ge e_m$ rules out the third pairing. |

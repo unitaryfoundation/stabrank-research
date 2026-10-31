@@ -2,7 +2,7 @@
 id: S3322
 title: Universal Mixed-Layer Extinction on Type 2+1+1 Deep 4-Cells with e4 at Least 3
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 4-cell, type-2plus1plus1, mixed-layer-extinction, clifford-hierarchy]
@@ -11,6 +11,7 @@ related: [S3325, S3333, S3673]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S3673
 statement_sha: e84006189b0b5191
 ---
 
@@ -32,3 +33,5 @@ and **no mixed layers** ($0 < |\tilde{c}_{1234}^{(b)}| \notin \{0,1\}$ or $x$-de
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; $c_0(x)$ undefined and S2953 has no such periodicity; true core is S3673.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3084 to S3926.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S2953 dropped, it holds no such periodicity and route 04's proof uses S3320, S3321 only. Stays stated; true core is S3673.
+- 2026-10-31 attacks/round38-prove/P03-report.md: $c_0(x)$ undefined and readings differ in truth value, S2953 has no such periodicity; the constancy is refereed S3673.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q05.md` confirmed the rejection of the sealed text.

@@ -3,7 +3,7 @@ id: S4047
 aliases: [S4047]
 kind: theorem
 title: Terminal-subcube rank inequality for the adaptive cascade with the full-support sector paid
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S4007, S3187, S0023, S0045, S0622, S0623]
 proofs: [attacks/round35-repair/W3-B-note.md#sec-4, attacks/round35-repair/W2-K-note.md#sec-6]
-referees: []
+referees: [attacks/round37-referee/referee-R31.md]
 superseded_by:
 tags: [dicke, three-regime-slicing, subcube-cascade, conditional-transfer, round35]
 lean:
@@ -42,3 +42,4 @@ Proof: S3999(2) with $\mu=3$, $t=1$, applied to $K=F_{\mathrm{prop}}^{\mathrm{de
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-B, corrected form of S4007.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Correct. S3999(2) at $\mu=3$, $t=1$ applies to the deep proper family, which lies in the pool; S4046 and $\lvert L\rvert+\rho\le M$ give the first bound; size estimates re-derived, including $T_*\ge2k$. |

@@ -2,14 +2,15 @@
 id: S3277
 title: Fixed k=5 Ambient 3-Cell and 4-Cell Pruning and Leader-Pair Ov_5 Reduction
 kind: theorem
-status: stated
+status: deprecated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, k5, ambient-subflat, leader-pair, 4-cells, ov5-reduction, beyond-quadratic]
 uses: [S0620, S2940, S3000, S3260, S3265, S3621, S3623, S3626, S3844]
-related: [S0023, S2107]
+related: [S0023, S2107, S4334, S4332]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
+superseded_by: S4334
 statement_sha: 443bf070ded73e47
 ---
 
@@ -35,3 +36,5 @@ Apply `S3261`, `S3262`, `S3264`, `S3265`, and `S3266` at $k=5$ to eliminate all 
 - 2026-10-30 attacks/round35-repair/W2-D-report.md: S2947 re-pointed to S3844, step is $A_T\subseteq A_{l_il_j}$; S2954 dropped, context only; route's $\binom{d_2^*}5$ is exactly $D_5(d_2^*)$, off by lower-order terms.
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S3005 entry dropped; uses edge only.
 - 2026-10-30 $k=5$: the closure step is the per-piece form, S3621, already in uses; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 Surviving undefined on deprecated webs, 3-cell cap off by one (S3626), Type cap on refuted S3265, $\binom d5$ no capacity; Hilbert form S4334; see attacks/round38-prove/P02-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q04.md` confirmed the rejection of the sealed text.

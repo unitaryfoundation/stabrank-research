@@ -3,14 +3,14 @@ id: S3875
 aliases: [S3875]
 kind: theorem
 title: additive layer capacity over pair hubs with integral full sum and 4-overlap inside the low slices
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3797, S3881]
 related: [S3004, S3002, S2889]
 proofs: [attacks/round35-repair/W2-E-note.md, attacks/round35-repair/W3-B-note.md#sec-5]
-referees: []
+referees: [attacks/round37-referee/referee-R29.md]
 superseded_by:
 tags: [project-b, leader-pair, hub-absorption]
 statement_sha: 350bcbccfb19562c
@@ -41,3 +41,4 @@ W2-E-note section 7. R12, note on S3004.
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3004(2).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: S2883(2) on a pair hub is S3881(i), as $\rho\le2$ and $d>T_*$; the rest was notation.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R29.md`): Correct. Live proof is W3-B note section 5: S3881(i) with $\rho\le2$; three proper flats plus the pair give $\mathrm{Ov}_4$, so the last term is empty. Subadditivity sums over $q$. S2883 is not needed. |

@@ -3,7 +3,7 @@ id: S3976
 aliases: [S3976]
 kind: lemma
 title: Nested global phantom clusters differ by at least two pieces with even top shell
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3161, S2622]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-2]
-referees: []
+referees: [attacks/round37-referee/referee-R21.md]
 superseded_by:
 tags: [round35, dicke, phantom-cluster, jump-law]
 lean:
@@ -34,3 +34,4 @@ The jump law of [[S3161]](2a), true as sealed. The route derives it with "Conseq
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the second sentence of S3161(2a).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R21.md`): Correct. $g_S^H=g_{T''}^H-g_P^H=0$ on $A_{T''}$; $S\neq\emptyset$; S3971(2) gives size and rank; $\tau_l(x)\in\mu_4\subset R^\times$ and residue field $\mathbb F_2$ give parity at one point. |

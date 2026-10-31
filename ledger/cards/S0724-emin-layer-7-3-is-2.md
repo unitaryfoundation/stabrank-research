@@ -3,14 +3,14 @@ id: S0724
 aliases: [S0724]
 kind: theorem
 title: e_min(1_{Lambda_3}) = 2 on F_2^7
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0101, S0371, S4200, S4230]
 related: [S0183, S0723, S0726]
 proofs: [attacks/round29-depth/06-layer-depth.md, scripts/r29_06_layer.py]
-referees: []
+referees: [attacks/round37-referee/referee-R14.md]
 superseded_by:
 tags: [Dicke, exact, 2-adic, exchange, rank-3]
 lean:
@@ -34,3 +34,4 @@ Route file Section 2; `uv run --with numpy python scripts/r29_06_layer.py D73`.
 - 2026-10-10 created in round 29 by route 06.
 - 2026-10-30 Round 36: uses S0346(1) only, which stands in S4200; S0349 not invoked, since $\chi(D^7_3)=3$ comes from S0371. See attacks/round36-referee/Y4-report.md.
 - 2026-10-31 Takes the value $\rho_2(\delta_{7,3})=5$ only, which stands in S4230; attacks/round36-referee/Y7-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R14.md`): Correct. Depth: witness plus S4200. $\lvert\Sigma(V)\rvert=3$ and $R/\varpi^2$ recomputed by hand. Uniqueness follows from S0371; reproved by hand below without S0371, since its certificate is private. |

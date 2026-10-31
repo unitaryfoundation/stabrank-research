@@ -3,7 +3,7 @@ id: S3369
 aliases: [S3369]
 kind: theorem
 title: "Master multi-cell sunflower and Erdos-Rado collapse synthesis on Ov4 at k = 7, Ov3 at k = 5, and Ov5 at k = 9"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
@@ -12,10 +12,11 @@ agent: 6
 uses: [S2343, S2620, S3000, S3025, S3360, S3365, S3366, S3368, S3703, S3706, S3708, S3876, S3877, S3907, S3908, S3913, S3932, S3934]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
+related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S4330]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-61]
 referees: []
 tags: [dicke, k-7, k-5, k-9, multi-cell-sunflower, erdos-rado, ov4, ov5, round32]
+superseded_by: S4330
 statement_sha: 6f0e2ef0fec230ef
 ---
 
@@ -52,3 +53,5 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 06 never cites S2905, S2906; the S3362 step is S3703, already in `uses`; stays stated.
 - 2026-10-30 Route 06 never cites it; the card sums S3367; attacks/round36-referee/Y1-report.md.
 - 2026-10-31 Route 06 Theorem 6.1 names S3124 in a preamble only and sums the hub bound, now S3708; stays stated; attacks/round36-referee/Y14-report.md.
+- 2026-10-31 Clause 1 false: narrowed $d_{\max}$ fails at $n=4096$, forcing into $\mathrm{Ov}_5$ fails at $e_{\mathrm{sh}}=2$; clauses 2, 3 are sums of S3708; successor S4330; see attacks/round38-prove/P02-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q04.md` confirmed the rejection of the sealed text.

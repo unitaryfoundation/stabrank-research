@@ -3,7 +3,7 @@ id: S3990
 aliases: [S3990]
 kind: theorem
 title: Full-support vanishing or a forced low-codimension proper subflat on a coordinate subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3181, S2882, S2884]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-1, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-2]
-referees: []
+referees: [attacks/round37-referee/referee-R30.md]
 superseded_by:
 tags: [dicke, coordinate-subcube, full-support-sector, round35]
 statement_sha: 17da7b6039b22991
@@ -45,3 +45,4 @@ The sub-branches B1, B2, B3 of the root are [[S3991]].
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of the dichotomy in S3181(2), with $M$ in place of $\chi(D^n_k)$.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R30.md`): Correct. W2-K section 1 proves both branches from S3020(1). Hypothesis gives $s_0 > \psi_*(r) + 1$, so S3020(1) applies; (A) counts $M - r$ surviving terms. |

@@ -3,7 +3,7 @@ id: S1706
 aliases: [S1706]
 kind: theorem
 title: the 0/1 case of the depth-0 law S0832 implies chi(T^m) >= 2^(c sqrt m)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round30-structure
@@ -12,7 +12,7 @@ assumes: [S0832]
 concludes: [S0023]
 related: [S0833, S0831, S0834, S0990, S0991, S1423, S1424, S1346]
 proofs: [attacks/round30-structure/05-approx-degree-linear.md, "literature: Smolensky STOC 1987 - there are eps0 < 1/2, c0 > 0 with every F2 polynomial of degree < c0 sqrt(n) disagreeing with MOD_3 on more than an eps0 fraction (the fixed pair of S1423)"]
-referees: [attacks/round30-structure/11-referee-05.md]
+referees: [attacks/round30-structure/11-referee-05.md, attacks/round37-referee/referee-R26.md]
 superseded_by:
 tags: [reduction, integral-rank, approximate-degree, MOD3, round30]
 statement_sha: db97055ffc981a92
@@ -34,3 +34,4 @@ Smolensky (quoted, the fixed pair $(\epsilon_0,c_0)$ of S1423): $c_0\sqrt n\le\d
 
 - 2026-10-10 created in round 30 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 30 route 11 (`attacks/round30-structure/11-referee-05.md` Section 6): the inequality chain from Smolensky (quoted, not re-derived) through [[S1705]], the hypothesis and [[S1420]] re-derived; S0832 implies the $0/1$ hypothesis. `uses`: S0303 (not used) replaced by S0302 (monotonicity in $m$). Literature-dependent on Smolensky, so status stays `proved` with the `literature:` entry.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R26.md`): Correct. Smolensky, S1705 and S1420 plus projection monotonicity give $2^{c\sqrt m}$ for any $c<c_0/(\sqrt8C)$. Each cited card says what is claimed. |

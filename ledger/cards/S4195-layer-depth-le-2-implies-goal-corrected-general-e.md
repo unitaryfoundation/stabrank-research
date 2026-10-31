@@ -3,7 +3,7 @@ id: S4195
 aliases: [S4195]
 kind: theorem
 title: S0727 (layer exchange depth <= 2) implies the goal with exponent 3 - eps, S0624, S1125, and chi(T^m) = 2^(Omega(m / log m)), with the k = 2 threshold corrected for general e
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: [S0727]
 concludes: [S0622, S0624, S1125, S0023]
 related: [S1621, S0625, S0633, S0338, S1122, S1142, S1143, S1181]
 proofs: [attacks/round30-structure/01-bounded-depth.md, attacks/round36-referee/referee-N40.md]
-referees: []
+referees: [attacks/round37-referee/referee-R34.md]
 superseded_by:
 tags: [Dicke, exact, 2-adic, exchange, reduction, general-k, T-state, round36]
 lean:
@@ -44,3 +44,4 @@ Proof as in S1621: [[S1620]] at $e=2$; at $k=3$, $(n/(3\log_2n+c))^3\ge n^{3-\ep
 
 - 2026-10-30 created in round 36 by agent Y3 as the corrected form of S1621.
 - 2026-10-30 Created by Y3 as the corrected form of S1621. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R34.md`): Correct. All consequences of S1620 at $e=2$ and general $e$ rechecked; $T_e=a_N+e+2$ at $k=2$; the $T$ bound holds for every $m\ge1$, including $k<2$; the fixed-layer clause holds. |

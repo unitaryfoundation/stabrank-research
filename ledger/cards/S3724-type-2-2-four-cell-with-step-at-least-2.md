@@ -3,7 +3,7 @@ id: S3724
 aliases: [S3724]
 kind: lemma
 title: Type (2+2) 4-cell with step at least 2 - top pair has constant ratio on the cell and the pivot shift cancels
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3523, S3089, S3520]
 proofs: [attacks/round35-repair/succ-14-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R11.md]
 superseded_by:
 tags: [4-cell, 01-depth, unit-pivot-shift, round35]
 lean:
@@ -34,3 +34,4 @@ Successor of the surviving part of clause (2) of [[S3523]]. The conclusion is on
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R11.md`): Correct. The lower pair gains one valuation, or is integral if $e_{l_3}=0$, so $d\ge3$ in both cases and [[S3720]] applies. The boundary $\delta=2$, $e=3$ checked by hand. |

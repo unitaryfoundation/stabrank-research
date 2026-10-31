@@ -3,7 +3,7 @@ id: S4140
 aliases: [S4140]
 kind: theorem
 title: Punctured-flat local Sinha-Lovitz bound under a sign guard and sharpened downward cell pruning with the deep clause capped at level 130
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2783, S2421, S2422, S2545, S2780, S2149]
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, attacks/round36-referee/referee-N10.md, attacks/round36-referee/Z7-note.md#s4140]
-referees: []
+referees: [attacks/round37-referee/referee-R33.md]
 superseded_by:
 tags: [round36, sinha-lovitz, downward-induction, cell-pruning, successor]
 lean:
@@ -54,3 +54,4 @@ Dependencies: S2780 was never invoked. S2421, S2422 and S2545 are replaced by a 
 - 2026-10-30 created in round 36 by agent Z7, successor of S2783.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: successor of S2783.
 - 2026-10-31 Clause 2(a) at $m=2$ uses the $\frac34$ atom bound, now S4262(1); see attacks/round36-referee/Y10-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Minor. Clause 1 with $Z\ge0$ and clause 2 re-derived, including 130/131. Slip: at $m=2$ the note cites S2242(2) when the cell may be empty; a direct $\varpi^3$ count repairs it. |

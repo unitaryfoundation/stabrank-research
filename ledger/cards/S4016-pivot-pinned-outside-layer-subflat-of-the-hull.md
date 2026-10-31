@@ -3,7 +3,7 @@ id: S4016
 aliases: [S4016]
 kind: theorem
 title: Pivot-pinned outside-layer subflat of the hull carrying the full cell support
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3201, S2825]
 proofs: [attacks/round35-repair/W2-L-note.md#s4016, attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md#thm-21]
-referees: []
+referees: [attacks/round37-referee/referee-R13.md]
 superseded_by:
 tags: [round35, layer-cell-hull, pivot-pinning, outside-layer]
 lean:
@@ -37,3 +37,4 @@ Successor of S3201 clause 4, which took a translate of $E_*^{(0)}(x_0)$ of the w
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3201 clause 4.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R13.md`): Correct. S2824(2) applies at layer $k-r_1$ to the projected hull; $k-r_1\ge1$ follows from $d_*\ge1$; weights lift by $r_1$; S4011 and the union bound give both displays. |

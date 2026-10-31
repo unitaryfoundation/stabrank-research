@@ -3,7 +3,7 @@ id: S3569
 aliases: [S3569]
 kind: theorem
 title: "jump 4-cell covering number J_k(n, delta) is O(log(1/delta) n^ceil(k/4)); J_7 = O(n^2 log(1/delta)), so the answer to S3568 is no"
-status: proved
+status: refereed
 priority: high
 date: 2026-10-29
 round: attacks/round34-jump-cells
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3568, S3271, S3273, S3103, S3104, S3106, S0065, S2240, S0622, S0023]
 proofs: [attacks/round34-jump-cells/01-jump-cell-covering-construction.md]
-referees: []
+referees: [attacks/round37-referee/referee-R27.md]
 superseded_by:
 tags: [theorem, dicke-layer, 4-overlap, jump-cells, covering-number, construction, negative-answer]
 statement_sha: 2e69ac8656b666ae
@@ -38,3 +38,4 @@ Proof: `attacks/round34-jump-cells/01-jump-cell-covering-construction.md` (Secti
 
 - 2026-10-29 created and proved by the coordinator (Claude) at Farrokh's request, answering S3568 on the day it was stated; id S3569 is the next free id (S3600-S3615 are taken by round 33 on `main`).
 - 2026-10-30 round 35: the phrase 'residual of S3271' in the Description now reads the jump atoms $\mathcal J$ of S3625 (attacks/round35-repair/succ-01-report.md).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Minor. All four claims, the refinement and $q_7=315/2048$ check. Only slip: $O(n^2\log(1/\delta))$ is not uniform as $\delta\to1$ (ceiling stays 1); read it for fixed $\delta$. The displayed bounds are exact. |

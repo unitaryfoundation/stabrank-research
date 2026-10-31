@@ -3,7 +3,7 @@ id: S0480
 aliases: [S0480]
 kind: theorem
 title: tower shape of a cheap rank-attaining decomposition on the full cube: depth > beta forces kappa(1 + max free run) > beta with rank-attaining non-stabilizer carries and a_max(V_Wj) >= j+1+run
-status: proved
+status: deprecated
 priority: normal
 date: 2026-10-07
 round: attacks/round28-amax
@@ -13,7 +13,7 @@ concludes: []
 related: [S0174, S0173, S0162, S0106, S0056, S0426]
 proofs: [attacks/round28-amax/05-referee-r25-04.md]
 referees: []
-superseded_by:
+superseded_by: S4314
 tags: [exact, 2-adic, exchange, lattice, tower]
 statement_sha: 492805352bb903f6
 ---
@@ -37,3 +37,5 @@ The repaired form of [[S0174]]: the same tower picture, but stated on the full c
 - 2026-10-31 Edge S0165 re-pointed to S4212: target integral, levels below $e$; parts (1), (2) stand there; see attacks/round36-referee/Y5-report.md.
 - 2026-10-31 Clause (i) takes $e^*_T$ above the threshold, S4234 clause 4; attacks/round36-referee/Y7-report.md.
 - 2026-10-31 Clause (i) carries the unrelated $\epsilon,\epsilon'$ of S0162. It needs $\epsilon<5\epsilon'$ and $n$ large: see `attacks/round36-referee/referee-N62.md` and S4214. Status unchanged, since no referee has judged this card.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R25.md`): Overclaimed. No relation between $\epsilon,\epsilon'$ and no large $n$ sealed. (i), (v) and the last inequality of (iv) need S4234(4): $0\le\epsilon<3$, $\epsilon'>\epsilon/5$, $n\ge n_0$. All else proved; one-line repair. |
+- 2026-10-31 Overclaimed (referee R25): (i), (iv), (v) need $0\le\epsilon<3$, $\epsilon'>\epsilon/5$, $n$ large, from S4234(4). Added in S4314; see attacks/round37-referee/Y15-report.md.

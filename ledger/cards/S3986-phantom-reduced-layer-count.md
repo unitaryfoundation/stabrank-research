@@ -3,7 +3,7 @@ id: S3986
 aliases: [S3986]
 kind: proposition
 title: Phantom-reduced layer count over active cells with hull dimensions
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3167, S2623]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-7]
-referees: []
+referees: [attacks/round37-referee/referee-R21.md]
 superseded_by:
 tags: [round35, dicke, phantom-cluster, layer-count]
 lean:
@@ -38,3 +38,4 @@ The first inequality of S3167(1) is false (referee R18: Fourier expansion on hyp
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the second inequality of S3167(1).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1) on each hull, which stands; re-pointed to S4090.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R21.md`): Correct. Cells partition $\Lambda_k\setminus U$ by $T(x)=\{l\in H:x\in A_l\}$; $g_{T_{\mathrm{red}}}^H=1$ on $\Omega_T^\circ$; S4090(1) and $D_k$ monotone bound each part. $\mu_0$ only splits the sum. |

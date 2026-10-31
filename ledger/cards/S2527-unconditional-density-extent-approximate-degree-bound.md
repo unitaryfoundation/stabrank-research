@@ -3,7 +3,7 @@ id: S2527
 aliases: [S2527]
 kind: proposition
 title: unconditional density-extent approximate degree bound via Sinha-Lovitz rank-extent inequality
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1421, S1425, S1483, S1702, S1703, S1704, S2526]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
-referees: []
+referees: [attacks/round37-referee/referee-R26.md]
 superseded_by:
 tags: [approximate-degree, extent, coefficients, Sinha-Lovitz, round31]
 lean:
@@ -37,3 +37,4 @@ Direct substitution of the Sinha-Lovitz stabilizer rank-extent inequality $\xi(\
 ## History
 
 - 2026-10-22 created in round 31 by agent 12.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R26.md`): Minor. Corollary 3.6 gives the mass bound, S1700 the degree bound. Negative right side at tiny density needs $\deg0=-\infty$. S2301 is missing from `uses`. |

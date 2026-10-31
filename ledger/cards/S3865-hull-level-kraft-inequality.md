@@ -3,14 +3,14 @@ id: S3865
 aliases: [S3865]
 kind: theorem
 title: hull-level Kraft inequality for external high flats, with a partner of bounded codimension
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760, S4156]
 related: [S2983, S3863]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-41, attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R12.md]
 superseded_by:
 tags: [project-b, kraft-inequality, affine-hull]
 statement_sha: 9b7f21a885f54626
@@ -39,3 +39,4 @@ W2-E-note section 3. Route 35 Theorem 4.1(1), proof line 262.
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2983(1).
 - 2026-10-30 Lower bound $2$ on the codimension is S4156(2); attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R12.md`): Correct. Support containment from S2621(1) plus the union bound give the display; pigeonhole on $\mathcal I$ gives the upper codimension bound; S4156(2) gives $\ge2$. |

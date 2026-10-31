@@ -3,7 +3,7 @@ id: S3692
 aliases: [S3692]
 kind: theorem
 title: Exact Z[i] phase identity on coefficient-linked type 2+1+1 cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3347, S3348, S3688, S3691]
 proofs: [attacks/round35-repair/succ-05b-note.md, attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md#thm-33]
-referees: []
+referees: [attacks/round37-referee/referee-R18.md]
 superseded_by:
 tags: [gaussian-integers, 4-overlap, phase-identity, sharp-threshold, round35]
 lean:
@@ -47,3 +47,4 @@ The link $c_{l_3} - \varpi^{\delta_{13}} c_{l_1} \in \varpi^{-e_{\mathrm{sh}}} R
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05b, as successor of S3348 part 2.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R18.md`): Correct. Note section 4 proves both clauses: $v(u+\tau_3)=\delta_{34}$ gives $\delta_{34}\in\{1,2\}$, then $\tau_4=-u'$ and the sum telescopes. Lemma 1's two rows rechecked directly. |

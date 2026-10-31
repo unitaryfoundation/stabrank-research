@@ -3,12 +3,13 @@ id: S0050
 aliases: [S0050]
 kind: theorem
 title: padding barrier: cell-based bounds on padding-closed classes are equivalent to the goal
-status: proved
+status: deprecated
 date: 2026-09-28
 round: attacks/round23-capture
 uses: [S0040, S0041]
 proofs: [attacks/round23-capture/43-exclusion.md, attacks/round23-capture/46-referee-41.md]
 tags: [capture, barrier]
+superseded_by: S4317
 statement_sha: 655db36282088413
 ---
 
@@ -27,3 +28,5 @@ The coarsest cellwise rank-one superspace of a family depends only on its span. 
 ## History
 
 - 2026-10-02 card created (backfill of round 23).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R22.md`): Overclaimed. Intrinsic cells, singleton cells, padding equivalence (up to a shift of $n$) and $K\ge3$ stand. "So no bounded-multiplicity class theorem lifts to all families" has no proof and no defined meaning. |
+- 2026-10-31 Overclaimed (referee R22): last clause has no proof or defined meaning; 'equivalent' holds up to a shift of $n$. S4317 keeps what stands; see attacks/round37-referee/Y15-report.md.

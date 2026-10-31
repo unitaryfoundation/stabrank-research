@@ -3,7 +3,7 @@ id: S4004
 aliases: [S4004]
 kind: theorem
 title: Bidirectional self-reduction recurrence for Dicke decompositions
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3186, S3990, S3184]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-5, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#thm-71]
-referees: []
+referees: [attacks/round37-referee/referee-R31.md]
 superseded_by:
 tags: [dicke, subcube-self-reduction, bidirectional-cascade, round35]
 statement_sha: b002deacb8962f7c
@@ -45,3 +45,4 @@ Proof. A drop-out has $\le |I| - r$ terms, exact because the deleted sum vanishe
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, carding route Theorem 7.1(1) in place of S3186.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Correct. Each move yields a decomposition with at most $\lvert I\rvert-r$ terms; the term form, the target restriction and $\lvert S\rvert\ge2k+1\ge k+2$ all checked; the end sum is a non-zero multiple of $D^{n_{\mathrm{term}}}_k

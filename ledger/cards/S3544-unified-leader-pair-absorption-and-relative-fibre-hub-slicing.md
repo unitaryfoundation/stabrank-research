@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S3002, S3106, S3225]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, leader-pair-star, relative-fibre, hub-slicing, referee-synthesis]
-superseded_by: S3025
+superseded_by: S4320
 statement_sha: 24ccd878dfcab38b
 ---
 

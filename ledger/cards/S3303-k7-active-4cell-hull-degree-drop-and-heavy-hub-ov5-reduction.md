@@ -1,7 +1,7 @@
 ---
 id: S3303
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 title: "Fixed-k=7 Active 4-Cell Hull Steiner Degree-Drop and Heavy Hub Ov_5/Ov_6 Absorption (Round 31 Argon, Agent 48)"
 tags:
@@ -11,11 +11,9 @@ tags:
   - steiner-degree-drop
   - wave4-synthesis
 uses: [S3025, S3042, S3142, S3163, S3650, S3898, S3899, S3967]
-related:
-  - S0023
-  - S0622
-  - S3103
+related: [S0023, S0622, S3103, S3626, S3967]
 proofs: [attacks/round32-krypton/03-three-regime-cone-swap-rest-on-ov4-k7.md]
+superseded_by: S3967
 statement_sha: 18a2ecfdf7c6024f
 ---
 
@@ -36,3 +34,5 @@ At $k = 7$ under the pruned 4-cell stratification of `S3302`:
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 02 and 03, Agents 02 and 03): verdict Gap: mechanism attributed to S3025 absent there; (2) needs $r_1+3m_2=O(\log n)$, unproved
 - 2026-10-30 attacks/round35-repair/succ-0203-report.md: stays stated, S3302 is notation only so the edge is dropped; no $\sigma_2$ step in S3025 and no cap on $r_1+3m_2$.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S3044 to S3898, S3899; S3144 to S3967; S3301 to S3650. Stays stated: no $\sigma_2$ step, no cap on $r_1+3m_2$.
+- 2026-10-31 attacks/round38-prove/P01-report.md: $\Delta_{\mathrm{hub}}$, $m_2$ undefined; four characters on a coordinate subcube refute the chain under the route's reading of remaining; S3967 (under S3966) and S3626 are the true cores.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q02.md` confirmed the rejection of the sealed text.

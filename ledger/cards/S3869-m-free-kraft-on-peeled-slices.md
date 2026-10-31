@@ -3,14 +3,14 @@ id: S3869
 aliases: [S3869]
 kind: theorem
 title: M-free multiplicity-Kraft bound on peeled slices of a cell hull
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2620, S2621, S3760, S3868, S4090]
 related: [S2984, S2484]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-51, attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R12.md]
 superseded_by:
 tags: [project-b, multiplicity-kraft, m-free]
 statement_sha: 685e0e5565fb9cd4
@@ -38,3 +38,4 @@ W2-E-note section 4. Route 35 Theorem 5.1(1), proof line 299.
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2984(2).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R12.md`): Minor. Every clause is proved by the $N(x)$ count. Slip: $\mathrm{Ov}$ is not defined in the setting chain and $\mu$ is not said to be an integer; repaired by S3766's index count, $\mu\in\mathbb Z$. |

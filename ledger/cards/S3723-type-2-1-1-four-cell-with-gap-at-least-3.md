@@ -3,7 +3,7 @@ id: S3723
 aliases: [S3723]
 kind: lemma
 title: Type (2+1+1) 4-cell with gap at least 3 - top pair has constant ratio on the cell, effective shell e_3, pivot shift cancels
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3523, S2504, S3520]
 proofs: [attacks/round35-repair/succ-14-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R11.md]
 superseded_by:
 tags: [4-cell, 01-depth, unit-pivot-shift, round35]
 lean:
@@ -34,3 +34,4 @@ Successor of the surviving part of clause (1) of [[S3523]]. Dropped: the claim $
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R11.md`): Correct. $d=e_{l_1}-e_{l_3}\ge3$ on $\Omega_T$ feeds [[S3720]]; ultrametric at a cell point gives $v(c_{\mathrm{eff}})=-e_{l_3}$; a sum of two $\mu_4$ elements with $v\ge3$ vanishes. |

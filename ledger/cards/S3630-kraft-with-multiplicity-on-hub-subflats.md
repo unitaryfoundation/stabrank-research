@@ -3,7 +3,7 @@ id: S3630
 aliases: [S3630]
 kind: lemma
 title: Kraft sum on a hub subflat with multiplicity - excess paid by |T_deep(x)| - m on Ov_(m+1)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3270, S3268, S2944]
 proofs: [attacks/round35-repair/succ-01-note.md#sec-7]
-referees: []
+referees: [attacks/round37-referee/referee-R16.md]
 superseded_by:
 tags: [round35, ambient-subflat, kraft]
 lean:
@@ -40,3 +40,4 @@ S3268 is the case $m=4$ in another form. S2944(2) is the identity behind it, wit
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of the Kraft clause of S3270.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R16.md`): Correct. Double counting on $F_0$, with $\mu(x)\ge2$ forcing $S$ plus two distinct further hubs through $x$. Every step checked. |

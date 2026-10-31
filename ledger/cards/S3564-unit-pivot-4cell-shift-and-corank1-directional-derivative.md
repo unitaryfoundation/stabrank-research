@@ -3,7 +3,7 @@ id: S3564
 aliases: [S3564]
 kind: lemma
 title: "Exact 4-term unit-pivot shift on Type 2+1+1 4-cells and directional-derivative annihilation of corank-1 relations"
-status: stated
+status: deprecated
 priority: high
 created: 2026-10-26
 date: 2026-10-26
@@ -11,10 +11,11 @@ round: attacks/round32-krypton
 uses: [S0425, S2162, S2342, S2343, S2462, S2465, S2901, S2902, S2904, S3085, S3086, S3790, S3791, S3750, S3923, S3928, S3664, S3667, S4117]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3565, S0001, S0041, S0100, S0164]
+related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3565, S0001, S0041, S0100, S0164, S4365, S4366]
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: []
 tags: [dicke, unit-pivot-shift, 4-cells, 2plus1plus1, single-flat, corank-1, directional-derivative, m7, m8, round32, krypton]
+superseded_by: S4366
 statement_sha: aeabe0dfc7358049
 ---
 
@@ -54,3 +55,5 @@ Proved in `attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: route 16 never names it; the card stays stated.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: S2643 is deprecated for clause 3 only; S4117 holds it, with threshold $a_N$.
 - 2026-10-31 Route 16 never cites S2221; edge dropped, card stays stated; attacks/round36-referee/Y8-report.md.
+- 2026-10-31 Clause 2 leaves $x$ unquantified: for all $x$ some $v$ is true, some $v$ for all $x$ is false at $M=8$; clause 1 is S4365; see attacks/round38-prove/P05-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q10.md` confirmed the rejection of the sealed text.

@@ -2,13 +2,13 @@
 id: S3405
 title: "Class III Corank-1 Closure Theorem at M = 7 via Intra-Fibre varpi^2 Bonus and L1 in {6, 8}"
 kind: theorem
-status: stated
-referees: []
+status: refereed
+referees: [attacks/round38-prove/referee-Q13.md]
 priority: high
 tags: [single-flat-log-law, mod-2-fibres, corank-1, class-iii, M7]
-uses: [S0425, S2462, S2904, S3400, S3402, S3403, S3404]
-related: [S1908, S2107, S0100]
-proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md]
+uses: [S2462, S3403, S0100, S3791, S3401]
+related: [S1908, S2107, S0100, S4381, S4382]
+proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md, attacks/round38-prove/P07-note.md]
 date: 2026-10-26
 round: attacks/round32-krypton
 statement_sha: db5c9cf066b6c53c
@@ -35,3 +35,5 @@ Let $V = \mathrm{span}_{\mathbb{Q}(i)}(\tau_1, \dots, \tau_7)$ have $\rho_{\max}
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08): verdict Gap: $L^1=6$ bullet new and correct; $L^1=8$ inherits S3404(4); (1) one sign class only
+- 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q13.md`): Minor. Lemmas 4.1, 4.2, 4.3 and all clauses check. Two slips: printed $R\subset\varpi^6R$ means $\varpi^5\alpha\in R\Rightarrow\varpi^6\alpha\in R$, and $A_6$ in clause 2 must have rows taken on $K$. |
+- 2026-10-31 attacks/round38-prove/P07-report.md: clause 1 by a hand bound $k\le3$; clause 2 needs the alignment locus flat, proved for $(0,1,1,1,1,2,2)$, and it is empty for $(1,1,1,1,1,1,2)$; clause 3 direct.

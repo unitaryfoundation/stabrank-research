@@ -3,7 +3,7 @@ id: S3978
 aliases: [S3978]
 kind: lemma
 title: Deep pair lock on a phantom-reduced two-element core at depth e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3161, S3985]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-4]
-referees: []
+referees: [attacks/round37-referee/referee-R21.md]
 superseded_by:
 tags: [round35, dicke, phantom-cluster, deep-pair, depth-threshold]
 lean:
@@ -38,3 +38,4 @@ No dependent uses this card yet.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the deep pair lock in S3161(3).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R21.md`): Correct. Off $U$ only $T$ is active, S3971(3) gives two terms, strict valuations force equal depths, $\tau_{l_1}+\tau_{l_2}\in\varpi^3R$ forces $0$ by (F), then unit division. $l_1=l_2$ is vacuous. |

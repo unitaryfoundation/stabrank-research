@@ -3,7 +3,7 @@ id: S3689
 aliases: [S3689]
 kind: proposition
 title: Quadric locks and forcing fail at depth e_sh + 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3341, S3342, S3349, S3350, S3352, S3353, S3355, S3681, S3683]
 proofs: [attacks/round35-repair/succ-05a-note.md#sharp]
-referees: []
+referees: [attacks/round37-referee/referee-R17.md]
 superseded_by:
 tags: [gaussian-integers, quadric-atoms, overlap-stratification, counterexample-construction]
 lean:
@@ -41,3 +41,4 @@ Note section 5 (E1, E2, E3).
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R17.md`): Correct. Both constructions recomputed: $f\in\varpi^{-E}R$, piecewise constant on flats of dimension $>T_*$, S3688 applies, and each sealed clause checks at both $m$. |

@@ -3,7 +3,7 @@ id: S3893
 aliases: [S3893]
 kind: theorem
 title: Pair-hub absorption inequality at k = 7 and the conditional rank bound (n/log n)^(7/3)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3029, S3025, S0622, S0623, S3883]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-5]
-referees: []
+referees: [attacks/round37-referee/referee-R02.md]
 superseded_by:
 tags: [round35, dicke, k7, pair-hub, ov5-jump, superquadratic-reduction]
 lean:
@@ -44,3 +44,4 @@ By S0623, if the hypothesis holds for all large $n$, then $\chi(T^{\otimes m}) \
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3029(3), k = 7.
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: notation only; slicing comes from S3885.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_7$; the sealed citation means S4090, same definition.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R02.md`): Correct. S2880(3), $h$ subadditive, $h_S(7)=|S|$ on the layer, (SI) from S3885 on each $A_{12}$. Containment from $s_{\mathrm{deep}} \ge 2$. $1+B_1 \le M^2$ gives the rate. |

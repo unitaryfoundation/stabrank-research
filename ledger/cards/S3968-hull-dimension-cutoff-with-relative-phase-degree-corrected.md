@@ -3,7 +3,7 @@ id: S3968
 aliases: [S3968]
 kind: theorem
 title: Downward-induction hull dimension cutoff with relative-phase degree, raised by 3(m-1)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3144, S2825, S3967]
 proofs: [attacks/round35-repair/W2-I-note.md#sec-5]
-referees: []
+referees: [attacks/round37-referee/referee-R30.md]
 superseded_by:
 tags: [round35, dicke, active-cell, layer-hull, downward-induction, relative-phase]
 lean:
@@ -39,3 +39,4 @@ This is a single step. A full downward induction needs its hypothesis at the nex
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of S3144(2).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R30.md`): Correct. W2-I section 5 proves the step. Recursion and base match the sealed definition, $\bar d^{\mathrm{hull}}(m+1) \ge T_*$, count $\le M 2^{\bar d^{\mathrm{hull}}(m+1)}$ gives $d \le \bar d^{\mathrm{hull}}(m) - 1$. |

@@ -52,4 +52,4 @@ Proved in `attacks/round31-argon/48-computational-wave3-chained-pipeline.md`, Se
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Correct. All three clauses follow from the definition, `S2621(1)` and `S2620(1)`, all in `uses`. |
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: all clauses follow from S2761, S2621(1), S2620(1) (R20); S2622 is named only in the experiment heading of route 48.
-- 2026-10-30 attacks/round36-referee/Z2-report.md: all clauses follow from S2761, S2621(1), S2620(1) (referee-R20.md); S2420, S2421 not invoked; edges dropped.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: all clauses follow from S2761, S2621(1), S2620(1) (attacks/round37-referee/referee-R20.md); S2420, S2421 not invoked; edges dropped.

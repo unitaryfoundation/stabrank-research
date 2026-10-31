@@ -3,7 +3,7 @@ id: S3852
 aliases: [S3852]
 kind: theorem
 title: Fixed k=7 cubic-in-M slicing off Ov4 and conditional bound M >> n^(7/3)/(log n)^(7/3)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2955, S2802, S2805, S0622, S0623, S0023, S3641, S3624]
 proofs: [attacks/round35-repair/W2-D-note.md#sec-5]
-referees: []
+referees: [attacks/round37-referee/referee-R01.md]
 superseded_by:
 tags: [dicke-k7, superquadratic-bound, conditional-bound, successor]
 lean:
@@ -39,3 +39,4 @@ The proof no longer goes through the sealed S2802 (see the re-referee in W2-E): 
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2955.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: constant leader parity, now S4080(5).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Correct. S3840(3) at $\mu_0=3$, $\bar e=2$, $T_*=a_N+17$; S4080(5) fixes one coordinate of $W_T$, so $|\mathcal F|\le2\binom{|H_{\mathrm{deep}}|}3$. Rate arithmetic checked. |

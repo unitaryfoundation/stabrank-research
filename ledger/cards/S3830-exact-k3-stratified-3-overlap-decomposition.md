@@ -3,7 +3,7 @@ id: S3830
 aliases: [S3830]
 kind: proposition
 title: k = 3 stratified 3-overlap bound by the exact layer identities
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2726, S3828]
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
-referees: []
+referees: [attacks/round37-referee/referee-R28.md]
 superseded_by:
 tags: [dicke, high-deep-locus, overlap, origin-dichotomy, layer-3, successor]
 lean:
@@ -41,3 +41,4 @@ Route 22, Theorem 6.1(2). Display checked by `attacks/round35-repair/referee-R06
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2726, clause 2.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R28.md`): Correct. Double count over $\mathcal N_3$, S2700(1) where $0\in A_T$, S2700(2) otherwise, $P_b=N_2^{\mathrm{odd}}$, $s_b=s_1$. Both identities rederived by hand. |

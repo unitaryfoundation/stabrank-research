@@ -3,7 +3,7 @@ id: S3812
 aliases: [S3812]
 kind: theorem
 title: no-gap-3 theorem on every top-depth component of a linearly independent tuple
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2506, S2667, S3520]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round37-referee/referee-R19.md]
 superseded_by:
 tags: [hypergraph-depth, no-gap-theorem, top-slice, round35]
 lean:
@@ -39,3 +39,4 @@ The proof is a direct reduction and does not use [[S2502]], which the root liste
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as the primary successor of S2506.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R19.md`): Correct. Every cell meeting $C$ is a pair plus at most one piece of depth $\le E_{\max}-3$; $\alpha_l$ is read off $u_l$ mod $\varpi^3$, so no holonomy arises; $S_C=0$ contradicts independence. |

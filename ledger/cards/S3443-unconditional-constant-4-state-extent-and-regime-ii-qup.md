@@ -2,7 +2,7 @@
 id: S3443
 title: Unconditional constant 4 for state extent and Regime II QUP, and tree-attachment constants
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [quadratic-uncertainty-principle, stabilizer-extent, full-support-stabilizer-rank, tree-radius, block-elimination]
@@ -10,8 +10,9 @@ uses: [S2300, S2301, S2360, S2383, S2384, S2523, S4270]
 proofs: [attacks/round32-krypton/10-writeup-diagonal-clifford-and-intrinsic-qup.md, writeup/diagonal_clifford_intrinsic_qup.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4394
 statement_sha: 97ee19366a474125
-related: [S0001]
+related: [S0001, S4394, S4391]
 ---
 
 ## Statement
@@ -40,3 +41,5 @@ For (3), replacing $D_{\mathrm{pair}}(r) = (2s)^{4r-6}$ by $D_{\mathrm{tree}}(r)
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Gap: (1) duplicates S3420; (2) fine; (3) rounding slack absent, S2523 misused
 - 2026-10-31 Uses only that Regimes I, II preserve full support, kept in S4270. attacks/round36-referee/Y11-report.md.
+- 2026-10-31 Hypothesis of (3) is undefined and S2523 is misused; (1) is S3420; (2) and all three constants hold without it by S4394; see attacks/round38-prove/P08-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q16.md` confirmed the rejection of the sealed text.

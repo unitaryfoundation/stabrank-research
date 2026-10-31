@@ -3,7 +3,7 @@ id: S3673
 aliases: [S3673]
 kind: theorem
 title: Layer indicator is constant on full-web slices of deep 4-cell branches at e_sh = 0
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3322, S3328, S3333, S3083]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-6, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-21]
-referees: []
+referees: [attacks/round37-referee/referee-R27.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, mixed-layer-extinction]
 lean:
@@ -36,3 +36,4 @@ Proof: at $x \in \Omega_{T,b}^H$ no piece of $L$ or of $H \setminus T$ is active
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, true core of S3322 and of route Theorem 3.2(3).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Correct. At $x\in\Omega_{T,b}^H$ only pieces of $T$ are active; S3660 or S3665 collapses the sum; taking moduli and the branch relations give every clause. |

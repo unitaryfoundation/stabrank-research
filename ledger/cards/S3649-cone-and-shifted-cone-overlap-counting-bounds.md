@@ -3,7 +3,7 @@ id: S3649
 aliases: [S3649]
 kind: proposition
 title: Direct counting bounds on the cone and shifted-cone mu-overlaps of a flat family
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3300, S3304, S3305, S3182, S3184, S3187, S2721]
 proofs: [attacks/round35-repair/succ-0203-note.md]
-referees: []
+referees: [attacks/round37-referee/referee-R03.md]
 superseded_by:
 tags: [free-cone, shifted-cone, overlap, dicke-layer]
 lean:
@@ -43,3 +43,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 5, Proposition 5.3.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203. Successor of S3300(3) and S3304(2).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R03.md`): Correct. Both double counts rederived: $\mathcal C_\mu$ forces $0\in W_y$; $\mathcal S_\mu$ forces $0\notin W_y$ and gives an injection $y\mapsto(l,j,z)$. |

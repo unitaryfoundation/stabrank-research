@@ -20,7 +20,7 @@ graph LR
   S0014["S0014 recursion chi(T^(n+4)) ≤ 3 chi(T^n)"]:::proved
   S0016["S0016 chi(T^n) ≥ chi(cat_n) + 1"]:::refereed
   S0017["S0017 chi(T^7) ≥ 7"]:::refereed
-  S0018["S0018 chi(T^n) ≥ chi(T^(n-2)) + 1 and the cat analogue"]:::proved
+  S0018["S0018 chi(T^n) ≥ chi(T^(n-2)) + 1 and the cat analogue"]:::refereed
   S0019["S0019 nu(T^7)=6"]:::proved
   S0020["S0020 nu(T^6) ≥ 5 (T^6 is not three Pauli pairs)"]:::proved
   S0021["S0021 exact value of chi(T^7) in {7,8,9}"]:::open
@@ -43,7 +43,7 @@ graph LR
   S0047["S0047 closure lemma (round 24, 02 Lemma 2.2)"]:::refereed
   S0048["S0048 tiling theorem (43 Conj 6.5 proved at every k)"]:::refereed
   S0049["S0049 K=2 class theorem: multiplicity ≤ 2 families need n^k / polylog"]:::refereed
-  S0050["S0050 padding barrier: cell-based bounds on padding-closed classes are equivalent to the goal"]:::proved
+  S0050["S0050 padding barrier: cell-based bounds on padding-closed classes are equivalent to the goal"]:::deprecated
   S0051["S0051 K ≥ 3 class theorems (scale-rooted, kernel-free, bounded-rank components)"]:::refereed
   S0052["S0052 2-adic closure for shallow exact decompositions (04 Thm 4.2)"]:::refuted
   S0053["S0053 exact classes: multiplicity ≤ 2, peelable, no extra F2-dependence give Omega((n/log n)^5)"]:::refereed
@@ -51,8 +51,8 @@ graph LR
   S0055["S0055 deep chain (Prop 10.7): depth 2L from 2L+1 pieces, so depth alone is cheap"]:::refereed
   S0056["S0056 Conj 10.7a: rank-attaining decompositions have depth ≤ C M^theta, theta ‹ 3/10"]:::open
   S0057["S0057 exchange / optimality lemma for rank-attaining exact decompositions"]:::open
-  S0058["S0058 cell closure (route 09): n^(5/2) class and the exact depth certificate"]:::proved
-  S0059["S0059 Lambda+ (straightening) route is Bravyi-Gosset-hard, even target-relative"]:::proved
+  S0058["S0058 cell closure (route 09): n^(5/2) class and the exact depth certificate"]:::refereed
+  S0059["S0059 Lambda+ (straightening) route is Bravyi-Gosset-hard, even target-relative"]:::deprecated
   S0060["S0060 F2 shadow (Thm 10.13): rho_2(1_{Lambda_k}) = Omega((n/log n)^k)"]:::refereed
   S0061["S0061 Dicke draft rem:noevidence, rho_2(1_{Lambda_2}) = Theta(n) (REFUTED)"]:::refuted
   S0062["S0062 robust linear bounds chi_delta(W_n), chi_delta(D^n_k) at every delta ‹ 1"]:::refereed
@@ -63,7 +63,7 @@ graph LR
   S0067["S0067 single-flat point capture, Conj 47.1(eps) for eps ‹ 1/2"]:::open
   S0068["S0068 E(h) ≥ h/2 + 1"]:::refereed
   S0069["S0069 is E(h) superlinear?"]:::open
-  S0070["S0070 flag recursion with mass-based section bounds is capped at alpha ≥ 2 (route 57)"]:::proved
+  S0070["S0070 flag recursion with mass-based section bounds is capped at alpha ≥ 2 (route 57)"]:::refereed
   S0071["S0071 Target 4.2 / Conj 5.5: Schur-power exponent alpha ‹ k/2 for divisible codes"]:::open
   S0100["S0100 exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V)"]:::refereed
   S0101["S0101 Nakayama: a lattice-maximal stabilizer basis exists, so e_min(V,t) = min{e : varpi^e t in L_S(V)}"]:::refereed
@@ -114,7 +114,7 @@ graph LR
   S0155["S0155 the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) ≤ f(chi(t)); polynomial f gives the goal, log f gives (n/log n)^5"]:::refuted
   S0156["S0156 universal exchange law, polynomial form: e_min(t) ≤ C chi(t)^theta with theta ‹ 3/10 for every integral t"]:::refuted
   S0157["S0157 universal exchange law, log form: e_min(t) ≤ C(1 + log_2 chi(t)) for every integral t"]:::refuted
-  S0158["S0158 the deep web meets the cone of every deep point, but cone-local exchange hypotheses cannot bound depth"]:::proved
+  S0158["S0158 the deep web meets the cone of every deep point, but cone-local exchange hypotheses cannot bound depth"]:::refuted
   S0159["S0159 do hereditarily rigid uniformly deep webs with a single extra F2-dependence have depth at most 2?"]:::open
   S0160["S0160 extra F2-dependence, odd cover, unit lift, height, socle filtration of the off-U system"]:::refereed
   S0161["S0161 extra F2-dependences are the socle of the lattice gap; their number is rho - rho_2; height bounded by minors"]:::refereed
@@ -130,7 +130,7 @@ graph LR
   S0171["S0171 logarithmic tower law: rank-attaining decompositions have depth e ≤ 2 log_2 |W_{e-1}|"]:::refuted
   S0172["S0172 do hereditarily rigid tall towers exist (rank-attaining depth e with fewer than 2^(e/2) deep pieces)?"]:::deprecated
   S0173["S0173 two mechanisms of depth: free runs are bounded by the lattice gap of the class (first order), nesting adds extra dependences"]:::refuted
-  S0174["S0174 a cheap decomposition's tower at scale T: a single class of lattice exponent › beta/kappa or kappa nested extra dependences with rank-attaining carries"]:::stated
+  S0174["S0174 a cheap decomposition's tower at scale T: a single class of lattice exponent › beta/kappa or kappa nested extra dependences with rank-attaining carries"]:::deprecated
   S0175["S0175 shadow identity: the layer mod varpi is the depth-0 flats plus the top carry; cheap decompositions have a top carry of shadow rank Omega((n/log n)^5)"]:::refereed
   S0176["S0176 bounded-level carry shadows are polynomially cheap: quadric level sets have rho_2 ≤ r/2 + 2, so the shadow sees depth only at doubly exponential cost"]:::refereed
   S0180["S0180 rank-2 support lemma for unit-supported targets (distinct flats depth 0, same flat depth exactly 2)"]:::refereed
@@ -157,7 +157,7 @@ graph LR
   S0221["S0221 chi(T^n) ≤ (n+1) max_k chi(D^n_k): Dicke layers and T-powers are exponent-equivalent"]:::refereed
   S0240["S0240 dual characterisation of exchange depth (corrected S0102): relative-divisibility certificates; unit certificate iff t outside varpi L_V + (L_S : varpi^(a-1))"]:::refereed
   S0241["S0241 anatomy of the deep web of a lattice-maximal basis (corrected S0107: relative test vector in item 5)"]:::refereed
-  S0242["S0242 mod-4 sieve span for n ≥ 5 (corrected range of S0109): twelve rays, L_V/L_S = (R/varpi^2)^2, exchange depth of every residue class exactly 2; at n = 4 class 0 is a line"]:::proved
+  S0242["S0242 mod-4 sieve span for n ≥ 5 (corrected range of S0109): twelve rays, L_V/L_S = (R/varpi^2)^2, exchange depth of every residue class exactly 2; at n = 4 class 0 is a line"]:::refereed
   S0300["S0300 spanning number S(U), S(m); exponents c_T, c_sym, c_psi [Lean]"]:::refereed
   S0301["S0301 layer constant c*_k, c* at k = 2, W product gamma(a,b), c** [Lean]"]:::refereed
   S0302["S0302 exact transfer, sharp constant: chi(D^n_k) ≤ chi(T^(4(n - h(n)))) ≤ chi(T^(4n-4)) for all 0 ≤ k ≤ n [Lean]"]:::refereed
@@ -166,7 +166,7 @@ graph LR
   S0305["S0305 converse transfer: chi(T^(2k+1)) ≤ 2 chi(psi^(6k)) for every non-stabilizer single-qubit psi [Lean partial]"]:::refereed
   S0306["S0306 two-sided transfer, one qubit: c_T/3 ≤ c_psi ≤ 4 c_T, chi(T^m) ≤ 2 chi(psi^(3m)), chi(psi^m) ≥ chi(T^floor(m/3))/2"]:::refereed
   S0307["S0307 all-states transfer: c_T/3 ≤ c_psi ≤ 4(2^d - 1) c_T for every non-stabilizer psi on d qubits [Lean partial]"]:::refereed
-  S0308["S0308 c_T › 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does"]:::proved
+  S0308["S0308 c_T › 0 iff some state on boundedly many qubits has exponential rank iff every non-stabilizer state does"]:::refereed
   S0309["S0309 the layer constant: c*_k = lim chi(D^n_k)/C(n,k) exists and is the k-uniform hypergraph infimum; chi(D^n_k) ≥ c*_k C(n,k) [Lean partial]"]:::refereed
   S0310["S0310 ceil((n-k+1)/2) ≤ chi(D^n_k) ≤ (c*_k + o(1)) C(n,k); c*_(k1+k2) ≤ c*_k1 c*_k2; c*_k ≤ 2^(-1.2716 k + O(log k)) [Lean partial]"]:::refereed
   S0311["S0311 chi(D^n_k) ≥ ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer [Lean partial]"]:::refereed
@@ -198,10 +198,10 @@ graph LR
   S0337["S0337 one-step reduction: if every optimal decomposition of psi_{a,b} (a, b ≥ a0) is c-separable then gamma(a,b) ≥ (c/2) ab - (c a0/2)(a + b)"]:::refereed
   S0338["S0338 c*_2 › 0: the second Dicke layer has quadratic rank (equivalently c** › 0, gamma(m,m) = Omega(m^2))"]:::open
   S0339["S0339 gamma(a,b) ≥ ab/4 for all a, b ≥ 1 (verified for ab ≤ 20)"]:::open
-  S0340["S0340 closed route: arguments using only the pointwise dependence of delta_{n,k} on the term values certify at most O_k(log n); the PSV restriction is linear by construction"]:::proved
+  S0340["S0340 closed route: arguments using only the pointwise dependence of delta_{n,k} on the term values certify at most O_k(log n); the PSV restriction is linear by construction"]:::deprecated
   S0341["S0341 closed route: depth is not forced (a (3/32) n^2 decomposition of delta_{n,2} with coefficients in {+-1, +-1/2}); Gowers norms of stabilizer states depend on the dimension alone"]:::refereed
   S0342["S0342 F2 flat ranks: rho_2(delta_{n,2}) = 2, 2, 3, 4 (n = 3..6), in {6,7} at n = 7; rho_2(delta_{n,3}) = 3, 3, 5 (n = 5..7); kappa = 4 at (3,3), (3,4), (4,4); rho_2 › chi at five cells"]:::refuted
-  S0343["S0343 closed route: the profile (weight-enumerator) rank of e_k is 1; Young-subgroup symmetrization over m blocks certifies at most C(m+k-1, k)"]:::proved
+  S0343["S0343 closed route: the profile (weight-enumerator) rank of e_k is 1; Young-subgroup symmetrization over m blocks certifies at most C(m+k-1, k)"]:::refereed
   S0344["S0344 free layer weights: delta_{7,2} + |e_6 + e_7› has rank ≤ 5, so R_free(7,2) ≤ 5 ≤ chi(D^7_2)"]:::proved
   S0345["S0345 F(D^n_2) = 225/(32 C(n,2)) for n ≥ 6; F(D^n_k) ≥ C(n,k)/2^(n-1); r ||a||^2 ≥ 32 C(n,2)/225"]:::refereed
   S0346["S0346 closed route: pi-adic level counting; depth ≤ 1 forces r ≥ rho_2, and at k = 2 the counting inequalities are met by r = n/2 + O(log n) at depth 2 or 3 and by O(n^(2^(1 - floor(D/2)))) at depth D"]:::refuted
@@ -210,16 +210,16 @@ graph LR
   S0349["S0349 chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among n - k ≤ 7 [Lean partial]"]:::refuted
   S0350["S0350 slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 ≤ lambda(3) ≤ 5/6; gamma(3^j, t 3^j) ≤ ab/4 + 3t/4; gamma ≥ ab/4 at every cell with ab ≤ 20"]:::proved
   S0351["S0351 c*_3 › 0: the third Dicke layer has cubic rank, chi(D^n_3) = Omega(n^3)"]:::open
-  S0352["S0352 c*_k › 0 for some fixed k ≥ 3 gives chi(T^m) = Omega(m^k), hence the goal"]:::proved
+  S0352["S0352 c*_k › 0 for some fixed k ≥ 3 gives chi(T^m) = Omega(m^k), hence the goal"]:::refereed
   S0353["S0353 c*_k › 0 for some k ≥ 2 gives c*_j › 0 for all j ≤ k; c*_3 › 0 implies c*_2 › 0"]:::proved
   S0354["S0354 exact chi(D^n_5) ≥ n^(2+eps) gives chi(T^m) = Omega(m^(2+eps)), the goal"]:::refereed
-  S0355["S0355 a positive answer to S0336 (c-separability of optimal decompositions) gives c*_2 › 0"]:::proved
-  S0356["S0356 gamma(a,b) ≥ ab/4 for all a, b gives c** ≥ 1/4 and c*_2 ≥ 1/8 › 0"]:::proved
+  S0355["S0355 a positive answer to S0336 (c-separability of optimal decompositions) gives c*_2 › 0"]:::refereed
+  S0356["S0356 gamma(a,b) ≥ ab/4 for all a, b gives c** ≥ 1/4 and c*_2 ≥ 1/8 › 0"]:::refereed
   S0357["S0357 Prop 10.7b: depth ≤ C M^theta, theta ‹ 3/10, for rank-attaining decompositions of the layer gives chi(D^n_5) ≥ n^(2+eta); log depth gives (n/log n)^5"]:::refereed
-  S0358["S0358 the logarithmic tower law (S0171) gives chi(D^n_5) = Omega((n/log n)^5)"]:::proved
-  S0359["S0359 the universal exchange law in log form (S0157) gives chi(D^n_5) = Omega((n/log n)^5)"]:::proved
-  S0360["S0360 a_max(V) ≤ C log2 dim V for all stabilizer-spanned V (S0132) gives chi(D^n_5) ≥ n^(2+eps)"]:::proved
-  S0361["S0361 WHC (S0066) gives chi_delta(D^n_5) › n^(2+eps) for constant delta ‹ 1, hence the goal up to logs"]:::stated
+  S0358["S0358 the logarithmic tower law (S0171) gives chi(D^n_5) = Omega((n/log n)^5)"]:::refereed
+  S0359["S0359 the universal exchange law in log form (S0157) gives chi(D^n_5) = Omega((n/log n)^5)"]:::refereed
+  S0360["S0360 a_max(V) ≤ C log2 dim V for all stabilizer-spanned V (S0132) gives chi(D^n_5) ≥ n^(2+eps)"]:::refereed
+  S0361["S0361 WHC (S0066) gives chi_delta(D^n_5) › n^(2+eps) for constant delta ‹ 1, hence the goal up to logs"]:::refereed
   S0362["S0362 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4) [Lean partial]"]:::proved
   S0363["S0363 drop cap: a projection with |u_L| ≥ 2 has drop at most |T| - gamma(a-2,b) on any decomposition T of psi_{a,b}"]:::refereed
   S0364["S0364 drop floor: every optimal decomposition of psi_{a,b}, b ≥ 2, has a term annihilated by a projection with |u_R| ≥ 2"]:::refereed
@@ -240,11 +240,11 @@ graph LR
   S0380["S0380 rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)"]:::refereed
   S0381["S0381 worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)"]:::refereed
   S0382["S0382 the universal exchange laws S0156 and S0157 and hypothesis E-star are equivalent to growth bounds on A(M)"]:::deprecated
-  S0383["S0383 perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)"]:::proved
-  S0384["S0384 the exchange-stable tower law e ≤ 2 log2 |W_(e-1)| is equivalent to A(M) ≤ 2 log2 M"]:::proved
-  S0385["S0385 reformulations of the K≤3 lattice lemma"]:::proved
+  S0383["S0383 perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)"]:::refereed
+  S0384["S0384 the exchange-stable tower law e ≤ 2 log2 |W_(e-1)| is equivalent to A(M) ≤ 2 log2 M"]:::refereed
+  S0385["S0385 reformulations of the K≤3 lattice lemma"]:::refereed
   S0386["S0386 target-relative exchange law (0/1 targets)"]:::open
-  S0387["S0387 single-protrusion quadric chains have lattice depth ≤ 2"]:::proved
+  S0387["S0387 single-protrusion quadric chains have lattice depth ≤ 2"]:::refuted
   S0388["S0388 K ≤ 3 lattice lemma"]:::refuted
   S0389["S0389 properties of single-class unit lifts (parity, connected graphs)"]:::deprecated
   S0390["S0390 Conj - single-class law - every unit lift has height at most 2 log2 J"]:::open
@@ -252,13 +252,13 @@ graph LR
   S0392["S0392 A(M) - the worst lattice exponent over stabilizer spans of dimension M"]:::refereed
   S0400["S0400 Pauli-symmetric targets - every sub-web is trivially invariant and S0203 gives nothing"]:::refuted
   S0401["S0401 pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no)"]:::refereed
-  S0402["S0402 bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)"]:::proved
+  S0402["S0402 bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)"]:::refereed
   S0403["S0403 for n ≥ 7 every rank-attaining decomposition of 1_{|x| = 1 mod 4} is the sieve pair up to a diagonal Clifford"]:::refereed
-  S0404["S0404 the sieve target has a whole-web Pauli split iff n = 0 mod 4 (n ≥ 7)"]:::proved
+  S0404["S0404 the sieve target has a whole-web Pauli split iff n = 0 mod 4 (n ≥ 7)"]:::refereed
   S0405["S0405 split-tree recursion - e_min(f) ≤ 2 N(f), N = non-Z steps of a hereditary whole-web Pauli split"]:::refereed
-  S0406["S0406 for k ≥ 2 and large n the layer 1_{Lambda_k} has no split tree with only Z-type steps"]:::proved
+  S0406["S0406 for k ≥ 2 and large n the layer 1_{Lambda_k} has no split tree with only Z-type steps"]:::refereed
   S0407["S0407 does some minimal-depth rank-attaining decomposition of the layer have a non-trivially Pauli-invariant deep sub-web?"]:::open
-  S0408["S0408 Pascal defect inequality for Dicke ranks - two consecutive tight steps force chi(D^(n-1)_(k-1)) = chi(D^(n-2)_(k-2))"]:::proved
+  S0408["S0408 Pascal defect inequality for Dicke ranks - two consecutive tight steps force chi(D^(n-1)_(k-1)) = chi(D^(n-2)_(k-2))"]:::refereed
   S0420["S0420 single-flat Smith bound corrected - a_max ≤ v(det N') - (M-2) for mu4 phases and v(det N') - 2(M-2) for real phases"]:::refereed
   S0421["S0421 answer to S0187 - the least dimension with a_max ≥ 3 is 4, and a_max ≤ floor(log2 dim V) + 1 is false"]:::refereed
   S0422["S0422 A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V)"]:::refereed
@@ -270,10 +270,10 @@ graph LR
   S0441["S0441 ratio flip, corrected: a flip deficit is absorbed by the target or by third pieces of valuation m+1 to m+delta"]:::refuted
   S0442["S0442 structure of deep webs of multiplicity at most 3, corrected: exact 2-cover top level, same-flat pairs, compressibility of pairs"]:::refereed
   S0443["S0443 a deep web with a single extra F2-dependence has a cyclic lattice quotient; independent uniformly deep triangles have depth at most 2 (corrected)"]:::refereed
-  S0480["S0480 tower shape of a cheap rank-attaining decomposition on the full cube: depth › beta forces kappa(1 + max free run) › beta with rank-attaining non-stabilizer carries and a_max(V_Wj) ≥ j+1+run"]:::proved
-  S0481["S0481 same-flat real pairs (corrected S0167): the carry has rank 1 iff g1 = g2 and q+1 is a product of two affine functions, or g1 = -g2 and q is; rigid pairs never"]:::proved
+  S0480["S0480 tower shape of a cheap rank-attaining decomposition on the full cube: depth › beta forces kappa(1 + max free run) › beta with rank-attaining non-stabilizer carries and a_max(V_Wj) ≥ j+1+run"]:::deprecated
+  S0481["S0481 same-flat real pairs (corrected S0167): the carry has rank 1 iff g1 = g2 and q+1 is a product of two affine functions, or g1 = -g2 and q is; rigid pairs never"]:::refereed
   S0500["S0500 atom count (corrected): a coherent family with as many atoms as pieces spans rho Q(i)^atoms; rays are twisted flat unions of atoms; L_V/L_B is the cokernel of the atom-value matrix"]:::refereed
-  S0501["S0501 halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is"]:::proved
+  S0501["S0501 halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is"]:::refereed
   S0540["S0540 adjoining a stabilizer state - a_max(V + Q(i)s) ≤ a_max(V) + k_0(V,s), the congruence depth of s against L_V"]:::refereed
   S0541["S0541 k_0(V,s) ≤ 2 unless s is constant on the atoms of V; so a_max(V + Q(i)s) ≤ a_max(V) + 2 for atom-cutting s"]:::refereed
   S0542["S0542 every 5-dimensional span containing the sieve tower square V2 x V2 has a_max ≤ 5, and ≤ 4 unless the new ray is i^lambda (-1)^q on odd x odd with lambda non-constant"]:::refereed
@@ -444,7 +444,7 @@ graph LR
   S1142["S1142 depth is nearly free at every layer - spans containing 1_{Lambda_k} with e_min ≥ 2L+2 and dimension chi(D^n_k) + O_k(n^(k-1)) + 4L + 2"]:::refereed
   S1143["S1143 the deep layer constant equals the layer constant - lim f_e(n)/C(n,k) = c*_k for every fixed e; a depth-specific lower bound is never easier than c*_k › 0"]:::refereed
   S1144["S1144 exactly verified decompositions of 1_{Lambda_2} with lattice depth 4 - 5, 6, 6 pieces at n = 5, 6, 7 (shallow optimum 2, 3, 5 or 6; the n = 7 one is rigid and matches chi(D^7_2) ≤ 6); 7 pieces at n = 8"]:::proved
-  S1160["S1160 1_{Lambda_2} = sieve pair on the even-weight hyperplane minus sum_{j≥1} 1_{Lambda_{4j+2}}, so chi(D^n_2) and the rank of the correction differ by at most 2"]:::proved
+  S1160["S1160 1_{Lambda_2} = sieve pair on the even-weight hyperplane minus sum_{j≥1} 1_{Lambda_{4j+2}}, so chi(D^n_2) and the rank of the correction differ by at most 2"]:::refereed
   S1180["S1180 no decomposition of delta_{7,2} with at most five terms has depth 2; so every one has depth at least 3"]:::proved
   S1181["S1181 if chi(D^7_2) = 5 then e_min(1_{Lambda_2}) ≥ 3 on 7 qubits and every rank-attaining span has a_max ≥ 3 with four basis terms in the top three levels; so e_min = 2 at (7,2) iff chi(D^7_2) = 6"]:::proved
   S1182["S1182 depth-2 level condition for every top-class shape - delta-bar plus the top-class carries plus at most r - |I_0| flats lies in the sum of the Quad spaces of the top-class supports"]:::proved
@@ -474,7 +474,7 @@ graph LR
   S1330["S1330 Q - does a deep integral vector of a two-strand chain span (L = 3, M = 14) have a lossless 0/1 lift with one ancilla?"]:::open
   S1340["S1340 orthogonal target families - weight-mod-q classes t_(q,j), majority, sparse cubic phase states and zero sets"]:::refereed
   S1341["S1341 weight classes mod 2^a (a ≥ 3) are T^n in disguise, and mod 3 classes are R_(2pi/3)^n in disguise"]:::refereed
-  S1342["S1342 linear T-count of t_(q,j) and maj_n - chi ≤ chi(T^(4(n - h(n)) + O(log n log q))), so polynomial lower bounds transfer"]:::stated
+  S1342["S1342 linear T-count of t_(q,j) and maj_n - chi ≤ chi(T^(4(n - h(n)) + O(log n log q))), so polynomial lower bounds transfer"]:::refereed
   S1343["S1343 sparse cubic phase states and zero sets - T-equivalent (ring cubic) and F2 shadow at most the number of monomials plus 1"]:::refereed
   S1344["S1344 per-piece 2-adic closure for any unit-valued target - rk_j(S) ≤ sum_l D_j(min(d_l, a - 1 + ceil((j/2)(3 + delta_l))))"]:::refereed
   S1345["S1345 the closure bound is maximised by Dicke layers up to 2 j^(2j), and is void for supports of size › 2^(n - 3)"]:::refereed
@@ -493,11 +493,11 @@ graph LR
   S1421["S1421 depth-free feature bound - a 0/1 vector with r stabilizer terms has F2 approximate degree at most r(log2(r/eps)+4)"]:::refereed
   S1422["S1422 the top-level counting relation of S0346(3) is satisfiable for every 0/1 target with log2 r ≤ n/2^floor(D/2) + D, and with r ≤ (n+1)/4 + 1 once 2^floor(D/2) ≥ n"]:::stated
   S1423["S1423 approximate-degree law - is log2(4 chi(f)) ≥ c deg_eps0(f) for every 0/1 vector f"]:::open
-  S1424["S1424 the approximate-degree law S1423 implies chi(T^m) ≥ 2^(c sqrt m), hence the goal"]:::proved
+  S1424["S1424 the approximate-degree law S1423 implies chi(T^m) ≥ 2^(c sqrt m), hence the goal"]:::refereed
   S1425["S1425 is deg_eps0(f) ≤ C chi(f)^beta for some beta ‹ 1/4, for every 0/1 vector f"]:::open
-  S1426["S1426 S1425 with exponent beta ‹ 1/4 implies chi(T^m) ≥ m^(1/(2 beta) - o(1)), superquadratic"]:::proved
+  S1426["S1426 S1425 with exponent beta ‹ 1/4 implies chi(T^m) ≥ m^(1/(2 beta) - o(1)), superquadratic"]:::refereed
   S1427["S1427 degree-at-depth law (L_a) - is deg_eps0(f) ≤ C (D+1)^a log2(4r) for every decomposition of a 0/1 vector into r states at depth D"]:::open
-  S1428["S1428 (L_a) of S1427 together with the 0/1 log-depth law S0925 implies chi(T^m) ≥ 2^(c m^(1/(2a+2)))"]:::proved
+  S1428["S1428 (L_a) of S1427 together with the 0/1 log-depth law S0925 implies chi(T^m) ≥ 2^(c m^(1/(2a+2)))"]:::refereed
   S1429["S1429 exact chi and e_min of t_(3,j) for n ≤ 6 (chi(t_(3,0)) = 1,3,3,3, e_min = -,0,2,2, unique optimal decompositions at n = 5,6) and chi(t^7_(3,0)) in [4,7]"]:::proved
   S1480["S1480 pointwise approximate-degree bounds are capped at linear - B(r) ≥ r/2 - C sqrt(r), so S1425 needs the linear relation"]:::refereed
   S1481["S1481 exact F2-degree of a 0/1 vector is at most depth plus the largest codimension of a term; at most depth for full-support terms"]:::refereed
@@ -554,7 +554,7 @@ graph LR
   S1703["S1703 coefficient control - does every 0/1 vector have a decomposition with measure-weighted mass L_mu ≤ C chi^gamma"]:::open
   S1704["S1704 coefficient control S1703 at any rate gamma › 0 implies chi(T^m) ≥ 2^(c m / gamma), so the mass route to S1425 is exponential-strength"]:::refereed
   S1705["S1705 integral decompositions need no coefficient bound - deg_eps(f) ≤ ceil(log2(rho_2(f)/eps)) ≤ ceil(log2(chi_R(f)/eps)) for 0/1 f"]:::refereed
-  S1706["S1706 the 0/1 case of the depth-0 law S0832 implies chi(T^m) ≥ 2^(c sqrt m)"]:::proved
+  S1706["S1706 the 0/1 case of the depth-0 law S0832 implies chi(T^m) ≥ 2^(c sqrt m)"]:::refereed
   S1707["S1707 block composition degree sandwich - deg^(p)(F) ≤ deg(F o g) ≤ deg^(p)(F) deg(g); bounded inner functions give no counterexample beyond the biased law"]:::refereed
   S1708["S1708 biased-measure approximate-degree law - is deg^(p)_eps0(F) ≤ C_p chi(F)^beta for fixed dyadic p and beta ‹ 1/4"]:::open
   S1709["S1709 on 6 qubits rank-2 targets already attain the maximum of deg_1/8 and deg_1/16 over all 0/1 functions; compositions on ≤ 6 qubits do not exceed it"]:::refereed
@@ -597,8 +597,8 @@ graph LR
   S1928["S1928 must a layer decomposition with n^(2+eps) terms have deep multiplicity tending to infinity on (n/log n)^k points, and is multiplicity nearly free in spans"]:::open
   S1940["S1940 cell structure of exact 2-covers - pieces are partitioned by their cells, degree at most 2 to the dim, degree-2 pieces split into parallel halves, common cell directions descend"]:::refereed
   S1941["S1941 exact 2-covers - local weightings give 1_U, identities in pieces and cells alone need at least beta(G) cell terms, and K(1 + Delta/4) bounds chi_R"]:::refereed
-  S1942["S1942 affine partner labels - if the label of the partner piece is piecewise affine on every piece, the union of an exact 2-cover is a disjoint union of at most r sum m_l flats; dense symplectic covers with superpolynomial K satisfy it"]:::proved
-  S1943["S1943 what a counterexample to the shadow form of S1725 must look like - superpolynomial K, neighbour count, flat rank and degree; the union has approximate F2-degree at most 2 log2(K/eps)"]:::proved
+  S1942["S1942 affine partner labels - if the label of the partner piece is piecewise affine on every piece, the union of an exact 2-cover is a disjoint union of at most r sum m_l flats; dense symplectic covers with superpolynomial K satisfy it"]:::refereed
+  S1943["S1943 what a counterexample to the shadow form of S1725 must look like - superpolynomial K, neighbour count, flat rank and degree; the union has approximate F2-degree at most 2 log2(K/eps)"]:::refereed
   S1944["S1944 dual-hyperoval exact 2-covers of a monomial o-polynomial t^k - all columns are linear images of V_k = Im(s^k + s), so rho_2(V_k) ≤ rho_2(1_U) ≤ 1 + (q-1) rho_2(V_k)"]:::refereed
   S1945["S1945 Q - for dual hyperovals of non-translation o-polynomials (Segre, Lunelli-Sce, ...), is rho_2 of the union polynomial in e times q? in particular is rho_2(Im(s^6+s)) polynomial in e?"]:::open
   S1960["S1960 chi(F o g) ≥ max(chi(F), chi^pm(g)) ≥ (chi(F) chi^pm(g))^(1/2) - S1486 holds as stated with c = 1/2"]:::refereed
@@ -658,7 +658,7 @@ graph LR
   S2204["S2204 2-Way Cell Cycle Holonomy Theorem for loopy 2-way overlap graphs"]:::refereed
   S2205["S2205 Loopy Bridge-Pseudoforest Self-Pinning and Rootless Gluing Theorem"]:::refereed
   S2206["S2206 Hypergraph Kernel Quotient Exponent and Corank-1 Cycle Holonomy Theorem"]:::refereed
-  S2220["S2220 Subflat-Puncture Character-Collision Theorem for Thin-Cell Gram Inversion"]:::refereed
+  S2220["S2220 Subflat-Puncture Character-Collision Theorem for Thin-Cell Gram Inversion"]:::refuted
   S2221["S2221 Exact Real Smith Ceiling s_{\mathbb{R}}(8)=10, Real Single-Flat Bound for M=8, and Cell-Closure Bound for \mu \le 8"]:::deprecated
   S2240["S2240 Ambient Congruence Law, Global Deep 1-Cell Emptiness Off U_{≤T_*}, and Protrusion Kraft Sum Rule"]:::refereed
   S2241["S2241 Outside-Layer 2-Cell Phase-Ratio Locking, Mixed-Layer Valuation Cap, and Deep 2-Cell Layer Confinement"]:::refereed
@@ -696,7 +696,7 @@ graph LR
   S2361["S2361 Symplectic Phase-Free Code Merging for Orthogonal Stabilizer Subspaces"]:::refuted
   S2362["S2362 Unnormalized Pauli Annihilation and Exact Dicke Contraction"]:::refuted
   S2363["S2363 Subflat 2-adic Closure and Telescoping Coset Tree on Dicke Targets"]:::refuted
-  S2364["S2364 Depth-2 Pair-Web Reduction via Single-Atom Confinement"]:::stated
+  S2364["S2364 Depth-2 Pair-Web Reduction via Single-Atom Confinement"]:::deprecated
   S2365["S2365 Dicke Code Projection Fidelity and Krawtchouk Overlap Bound"]:::refuted
   S2380["S2380 Explicit Weyl action and three-regime Pauli postselection on full-support quadratic phases"]:::refuted
   S2381["S2381 Abelian kernel intersection and single-phase character-coset basis for merged full-support codes"]:::refereed
@@ -728,12 +728,12 @@ graph LR
   S2466["S2466 Single-flat code-merging, full-rank mod-2 fibre, and isotropic coset reductions at M=7, 8"]:::refuted
   S2480["S2480 Universal direction subflat-slicing probability law and Kraft subcritical threshold"]:::refereed
   S2481["S2481 Kraft subflat-slicing zero-overhead theorem for non-flat cells"]:::refereed
-  S2482["S2482 Multi-subflat block-Walsh puncture theorem and transverse odd-coset zero-loss law"]:::proved
+  S2482["S2482 Multi-subflat block-Walsh puncture theorem and transverse odd-coset zero-loss law"]:::refuted
   S2483["S2483 Point-anchored hyperplane-coset puncture elimination and mixed low-high Kraft slicing"]:::deprecated
   S2484["S2484 Affine-hull codimension-1 puncture elimination and multiplicity-Kraft sum rule"]:::refuted
   S2485["S2485 Punctured-cell density and Kraft thresholds for S2108 at mu = 6 and real mu = 8"]:::refereed
   S2486["S2486 Outside-layer deep-cell Kraft slicing and low-codimension overlap dichotomy"]:::refereed
-  S2487["S2487 Sinha-Lovitz code merging on low-codimension cell punctures"]:::proved
+  S2487["S2487 Sinha-Lovitz code merging on low-codimension cell punctures"]:::refereed
   S2488["S2488 Pattern-complete and Kraft-slicable cells reduce L2 bound S2108 to single-flat law S2107"]:::stated
   S2500["S2500 Even-Top-Multiplicity Law on all deep cells of an integral or 0/1 target"]:::refereed
   S2501["S2501 Iterated residue-parity law and effective pair-collapse on general m-cells"]:::refereed
@@ -745,20 +745,20 @@ graph LR
   S2507["S2507 3-Cell Directed Cycle Unit-Holonomy Pinning Theorem: deep step digraphs are DAGs"]:::refereed
   S2508["S2508 Loopy cluster bridge hypergraphs in F_2^n"]:::refereed
   S2509["S2509 Loopy Cluster Cut-Ideal Rank-Deficit and Cycle-Cutting Theorem"]:::refuted
-  S2510["S2510 Logarithmic 0/1 Depth Theorem for loopy cluster 1-2-3 cell hypergraphs (S0925)"]:::stated
+  S2510["S2510 Logarithmic 0/1 Depth Theorem for loopy cluster 1-2-3 cell hypergraphs (S0925)"]:::deprecated
   S2520["S2520 canonical feature structure of a stabilizer code - shared quadratic form and master flat"]:::refuted
   S2521["S2521 code-cluster feature degree bound - deg_eps(f) ≤ C(ceil(log2(C/eps)) + 3) + sum log2(d_j) - 2"]:::refereed
   S2522["S2522 exact symplectic index formula for phase-free stabilizer intersection and orthogonal code merging"]:::refereed
   S2523["S2523 orthonormal stabilizer basis support bound and radius-controlled tree clustering"]:::refereed
   S2524["S2524 symplectic-rank ball theorem - Lagrangian subflat splitting and twisted-Parseval extent and degree bounds"]:::refereed
   S2525["S2525 parity decision tree subadditivity and telescoping pure-Z and pure-X block elimination for approximate degree"]:::refereed
-  S2526["S2526 hybrid clustering-sampling approximate degree law for nearly-orthogonal code decompositions"]:::proved
-  S2527["S2527 unconditional density-extent approximate degree bound via Sinha-Lovitz rank-extent inequality"]:::proved
+  S2526["S2526 hybrid clustering-sampling approximate degree law for nearly-orthogonal code decompositions"]:::refereed
+  S2527["S2527 unconditional density-extent approximate degree bound via Sinha-Lovitz rank-extent inequality"]:::refereed
   S2540["S2540 Quotient-Syndrome Clique-Biclique Classification of Second-Layer Sections A cap Lambda_2"]:::refuted
   S2541["S2541 Exact Layer-Hull Dimension d^(2)(A) and Active-Support Compression on Dicke Layers"]:::refuted
   S2542["S2542 Three-Edge Affine-Plane Protrusion Law and Exact Third-Layer Hypergraph Formula"]:::refereed
   S2543["S2543 Hull-Dimension Refinement of the Per-Piece Depth-Energy Inequality Eliminating S1142 Phantom Pieces"]:::refuted
-  S2544["S2544 Pair-Web Slicing Specialization for Dicke Layers k = 2 and k = 3"]:::stated
+  S2544["S2544 Pair-Web Slicing Specialization for Dicke Layers k = 2 and k = 3"]:::deprecated
   S2545["S2545 Sinha-Lovitz Full-Support and Local Flat Cluster Lower Bounds on Fixed-Weight Dicke Layers"]:::refuted
   S2560["S2560 Canonical three-part direction decomposition of affine flats and column-class meet law under intersections"]:::refereed
   S2561["S2561 Exact injective (j,p,r) column-multiplicity layer bound for affine flats meeting a Dicke layer"]:::refereed
@@ -890,7 +890,7 @@ graph LR
   S2901["S2901 Quadratic realisability obstruction at M=7, k=4 and M=8, k=5 forces subflat atoms"]:::refereed
   S2902["S2902 Single-flat log law at M=7 and M=8 in the full-rank mod-2 fibre regime"]:::refereed
   S2903["S2903 Intra-fibre saturation exponent bound and transversal singleton-fibre subflats"]:::deprecated
-  S2904["S2904 Single-flat log law at M=7 and M=8 via mod-2 fibre rank and nullspace reduction"]:::stated
+  S2904["S2904 Single-flat log law at M=7 and M=8 via mod-2 fibre rank and nullspace reduction"]:::deprecated
   S2905["S2905 Punctured-cell L2 slicing and Kraft-sum thresholds upgraded to multiplicity 8"]:::refuted
   S2906["S2906 Affine-phase-cell closure and general-mu0 high-deep layer slicing through mu0=8"]:::refuted
   S2920["S2920 Valuation-free degree-3(|T|-1) bound for non-vanishing and non-integrality cell indicators"]:::refereed
@@ -944,8 +944,8 @@ graph LR
   S3021["S3021 Zero-penalty phantom-hub slicing at the ambient threshold T* and incremental degree reset on descendant subflats"]:::deprecated
   S3022["S3022 Iterated phantom-hub stepping-stone chain and forced zero-sum termination on heavy intersection flats"]:::refereed
   S3023["S3023 Upgraded subflat 2-adic full-support absorption through multiplicity 8 via degree 3(s-1) and relative-fibre characters"]:::deprecated
-  S3024["S3024 Incremental block decoupling along nested core-regular hub chains with non-accumulating degree and exchange depth"]:::stated
-  S3025["S3025 Heavy pair hub (A12 to Ov5) and heavy triple hub (A123 to Ov6) absorption eliminating 3-cells and 4-cells"]:::stated
+  S3024["S3024 Incremental block decoupling along nested core-regular hub chains with non-accumulating degree and exchange depth"]:::refereed
+  S3025["S3025 Heavy pair hub (A12 to Ov5) and heavy triple hub (A123 to Ov6) absorption eliminating 3-cells and 4-cells"]:::deprecated
   S3026["S3026 Multi-level outer-branch-free recursive additive hub-absorption tree and multiplicity escalation"]:::refuted
   S3027["S3027 Recursive telescoping coset hub-elimination tree with outer-coset inheritance of phantom and block regularity"]:::deprecated
   S3028["S3028 Upgraded free-cone coordinate subcube and parity subcube cascades with degree-3(s-1) and incremental block reset"]:::refuted
@@ -962,7 +962,7 @@ graph LR
   S3063["S3063 Elimination of High-Dimension Isotropic 3-Cells and the Phantom-vs-4-Cell Dichotomy"]:::refuted
   S3064["S3064 Symplectic Tree-Code Merging and Isotropic Lagrangian Subflat Decomposition"]:::refuted
   S3065["S3065 High-Dimension Leader-Pair Cross-Shell Collapse vs 4-Overlap Cascade Theorem"]:::refuted
-  S3066["S3066 Master Symplectic Isotropy, 3-Cell Coefficient Locking, and Cross-Shell Slicing Theorem"]:::stated
+  S3066["S3066 Master Symplectic Isotropy, 3-Cell Coefficient Locking, and Cross-Shell Slicing Theorem"]:::deprecated
   S3080["S3080 Unified Shifted-Cutoff Shell-Stratified Layer Slicing and Binary Carry-Degree Threshold Law"]:::refuted
   S3081["S3081 Universal Four-Branch 3-Cell Phase and Coefficient Locking Law"]:::refuted
   S3082["S3082 Cross-Branch Remainder Locking and Single-Atom Confinement for Gap-One 3-Cells"]:::refuted
@@ -1041,20 +1041,20 @@ graph LR
   S3262["S3262 Ambient Subflat Zero-Crosstalk Elimination of High 4-Cells"]:::deprecated
   S3263["S3263 Inductive Telescoping Ambient Subflat Web Pruning from m=3 to mu_0≤8"]:::deprecated
   S3264["S3264 Reduced-Equation Ambient Subflats and Universal Codimension-2 4-Cell Elimination"]:::deprecated
-  S3265["S3265 3-Term Phase-Atom Collapse and Codimension-1 Elimination for Type (2+1+1) and Type (2+2) 4-Cells"]:::stated
+  S3265["S3265 3-Term Phase-Atom Collapse and Codimension-1 Elimination for Type (2+1+1) and Type (2+2) 4-Cells"]:::refuted
   S3266["S3266 Single-Flat Covering of Surviving Ambient-Low 3-Cells and 4-Cells"]:::deprecated
-  S3267["S3267 Low-Triple 4-Cell Absorption and Triple-Hub Full-Support Promotion on Ov_4"]:::stated
+  S3267["S3267 Low-Triple 4-Cell Absorption and Triple-Hub Full-Support Promotion on Ov_4"]:::deprecated
   S3268["S3268 High-Triple Hub Kraft Subcriticality and Ov_5 Density Forcing"]:::refereed
-  S3269["S3269 Core-Regular Triple-Hub Additive Absorption Eliminating Jump 4-Cells"]:::stated
+  S3269["S3269 Core-Regular Triple-Hub Additive Absorption Eliminating Jump 4-Cells"]:::deprecated
   S3270["S3270 Ambient Parity-Subflat Reed-Muller Degree Bound and Kraft Forcing on Hub Subflats"]:::refuted
   S3271["S3271 Unconditional Fixed k=7 Ambient-Pruned Ov_4 Slicing and Ov_5 Forcing"]:::deprecated
   S3272["S3272 Shell-Stratified and Shifted-Cutoff Ambient 4-Cell Elimination at k=7"]:::refuted
   S3273["S3273 Fixed k=7 Ambient-Pruned Jump-Ov_4 and Ov_5 Subcompleteness Conjecture"]:::deprecated
   S3274["S3274 Ambient-Pruned k=7 Subcompleteness Implies S3103, S0622, and Goal S0023"]:::deprecated
-  S3275["S3275 Fixed k=9 Ambient 3-Cell and 4-Cell Cascade and Cubic Ov_5 Reduction"]:::stated
-  S3276["S3276 General mu_0-Level Ambient Zero-Dilution Slicing for All Odd k › 2 mu_0"]:::stated
-  S3277["S3277 Fixed k=5 Ambient 3-Cell and 4-Cell Pruning and Leader-Pair Ov_5 Reduction"]:::stated
-  S3278["S3278 Leader-Pair and Leader-Triple Collapse at k=7 Boosting Rank to n^(7/2) Off Ov_5"]:::stated
+  S3275["S3275 Fixed k=9 Ambient 3-Cell and 4-Cell Cascade and Cubic Ov_5 Reduction"]:::deprecated
+  S3276["S3276 General mu_0-Level Ambient Zero-Dilution Slicing for All Odd k › 2 mu_0"]:::deprecated
+  S3277["S3277 Fixed k=5 Ambient 3-Cell and 4-Cell Pruning and Leader-Pair Ov_5 Reduction"]:::deprecated
+  S3278["S3278 Leader-Pair and Leader-Triple Collapse at k=7 Boosting Rank to n^(7/2) Off Ov_5"]:::deprecated
   S3279["S3279 Computational Audit of Ambient Subflat 4-Cell Zero-Crosstalk and k=7, 9 Thresholds"]:::deprecated
   S3280["S3280 Ambient-Subflat Zero-Crosstalk 4-Cell Elimination Closing the Low-Hull / High-Flat Gap on Ov4 \ Ov5"]:::deprecated
   S3281["S3281 Subflat Low-Dimension Promotion and Classification of Ambient-Low 4-Cells on High Pairs and High Triples"]:::deprecated
@@ -1066,29 +1066,29 @@ graph LR
   S3300["S3300 Origin-Avoiding Parallel-Coset Free-Cone Drop-Out Law and Simultaneous Regime I + II Subcube Elimination (Round 31 Argon, Agent 48)"]:::deprecated
   S3301["S3301 Shifted-Cone Hull Swap Compression and Subcube Hull Steiner Degree-Drop Bound (Round 31 Argon, Agent 48)"]:::deprecated
   S3302["S3302 Fixed-k=7 Pruned 4-Cell Stratification: Shifted Cutoff e_cut=2, Zero-Crosstalk High-Hull 4-Cells, Domino Collapse, and Low-Triple Absorption (Round 31 Argon, Agent 48)"]:::refuted
-  S3303["S3303 Fixed-k=7 Active 4-Cell Hull Steiner Degree-Drop and Heavy Hub Ov_5/Ov_6 Absorption (Round 31 Argon, Agent 48)"]:::stated
+  S3303["S3303 Fixed-k=7 Active 4-Cell Hull Steiner Degree-Drop and Heavy Hub Ov_5/Ov_6 Absorption (Round 31 Argon, Agent 48)"]:::deprecated
   S3304["S3304 Sharpened Pruned Reduction of S3103 and R≤2 Subcube Cascade Synthesis for k=7 (Round 31 Argon, Agent 48)"]:::refuted
   S3305["S3305 Master Wave 4 Synthesis for k=5 (S0045) and k=3 (S0351): Simultaneous Regime I + II Elimination and Hull/Grassmannian Regime-III Reduction (Round 31 Argon, Agent 48)"]:::deprecated
   S3306["S3306 Unified Fixed-k Super-Quadratic Dicke Reduction Landscape across k in {3, 5, 7} (Round 31 Argon, Agent 48)"]:::deprecated
   S3307["S3307 Computational Verification of Origin-Avoiding Free-Cone Drop-Out, Shifted-Cone Hull Swap Compression, and k=7 Pruned 4-Cell Synthesis (Round 31 Argon, Agent 48)"]:::deprecated
   S3320["S3320 Two-Stage Branch Phase and Coefficient Locking for Type 2+1+1 Deep 4-Cells"]:::refuted
   S3321["S3321 Injective Linear-Parity Separation of Branches for Type 2+1+1 Deep 4-Cells"]:::refereed
-  S3322["S3322 Universal Mixed-Layer Extinction on Type 2+1+1 Deep 4-Cells with e4 at Least 3"]:::stated
-  S3323["S3323 Mutual Exclusivity of Pure 3-Cells and Type 2+1+1 4-Cells and Fourth-Piece Star Collapse"]:::stated
+  S3322["S3322 Universal Mixed-Layer Extinction on Type 2+1+1 Deep 4-Cells with e4 at Least 3"]:::deprecated
+  S3323["S3323 Mutual Exclusivity of Pure 3-Cells and Type 2+1+1 4-Cells and Fourth-Piece Star Collapse"]:::deprecated
   S3324["S3324 Exact 4-Term Unit-Pivot Shift Identity for Type 2+1+1 Deep 4-Cells"]:::refuted
-  S3325["S3325 Universal Rank-1 Zero-Crosstalk Elimination of High-Hull Type 2+1+1 Deep 4-Cells"]:::stated
+  S3325["S3325 Universal Rank-1 Zero-Crosstalk Elimination of High-Hull Type 2+1+1 Deep 4-Cells"]:::deprecated
   S3326["S3326 Cross-Branch Remainder Locking at Valuation Gap Delta Equal to 1 for Type 2+1+1 4-Cells"]:::deprecated
   S3327["S3327 Two-Component Effective Pair Reduction and Inter-Pair Locking for Type 2+2 and Type 4 Deep 4-Cells"]:::refuted
   S3328["S3328 Exact 4-Term Unit-Pivot Shift Identity and Congruence-Class Fusion for Type 2+2 and Type 4 4-Cells"]:::refuted
   S3329["S3329 Depth e_sh+2 Zero-Crosstalk Elimination of High-Hull Type 2+2 and Type 4 Deep 4-Cells"]:::refuted
   S3330["S3330 Unified Triangular 2-3-4 Congruence-Class Hypergraph Forest Collapse"]:::refuted
-  S3331["S3331 Telescoping Rank-1 Zero-Crosstalk High-Hull 3-Cell and 4-Cell Elimination at Depth e_sh+2"]:::stated
-  S3332["S3332 General Tiered 2+2 to 2+1+1 Even-Cell Unit-Pivot Cascade"]:::stated
-  S3333["S3333 Reed-Muller Degree-Zero Collapse on Deep 3-Cell and 4-Cell Branches"]:::stated
+  S3331["S3331 Telescoping Rank-1 Zero-Crosstalk High-Hull 3-Cell and 4-Cell Elimination at Depth e_sh+2"]:::deprecated
+  S3332["S3332 General Tiered 2+2 to 2+1+1 Even-Cell Unit-Pivot Cascade"]:::deprecated
+  S3333["S3333 Reed-Muller Degree-Zero Collapse on Deep 3-Cell and 4-Cell Branches"]:::deprecated
   S3334["S3334 Ambient Subflat Codimension-3 Drop and Automatic Elimination of High-Intersection 4-Cells"]:::refuted
-  S3335["S3335 Master Pruned Shifted-Cutoff 2-3-4 Hypergraph Layer-Slicing Theorem"]:::stated
-  S3336["S3336 Pruned 2-3-4 Hypergraph Quintic Dicke Reduction at k=5"]:::stated
-  S3337["S3337 Pruned 2-3-4 Hypergraph Septic Dicke Reduction at k=7"]:::stated
+  S3335["S3335 Master Pruned Shifted-Cutoff 2-3-4 Hypergraph Layer-Slicing Theorem"]:::deprecated
+  S3336["S3336 Pruned 2-3-4 Hypergraph Quintic Dicke Reduction at k=5"]:::deprecated
+  S3337["S3337 Pruned 2-3-4 Hypergraph Septic Dicke Reduction at k=7"]:::deprecated
   S3338["S3338 Pruned 2-3-4 Hypergraph Cubic Dicke Reduction at k=3"]:::refuted
   S3339["S3339 Computational Verification of 2-3-4 Unit-Pivot Hypergraph Collapse and Rank-1 4-Cell Elimination"]:::stated
   S3340["S3340 Universal 4-Cell Quadric-Atom Exclusion on Type 2+1+1 Cells"]:::deprecated
@@ -1096,7 +1096,7 @@ graph LR
   S3342["S3342 General m-Cell Leader-Pair Quadric-Atom Exclusion and Sub-Quadric Slicing"]:::refuted
   S3343["S3343 Fixed-k Outside-Layer 5-Overlap Protrusion and 4-Cell Cover Bound"]:::refuted
   S3344["S3344 Equi-Valuation Type 4 4-Cell Pairing and Symplectic Obstruction"]:::refuted
-  S3345["S3345 Universal 4-Cell Coefficient Locking and Single-Sign Confinement"]:::stated
+  S3345["S3345 Universal 4-Cell Coefficient Locking and Single-Sign Confinement"]:::deprecated
   S3346["S3346 Universal m-Cell Locked-Atom Leapfrog and 4-Cell Extinction Theorem"]:::refereed
   S3347["S3347 Sibling 4-Cell Shallow Difference and Multi-Tier Root Locking"]:::refereed
   S3348["S3348 Cross-Shell 2-3-4 Spanning-Forest Exchange and 4-Cell Discrepancy Vanishing"]:::refuted
@@ -1105,7 +1105,7 @@ graph LR
   S3351["S3351 Ambient Relative-Phase 4-Cell and 5-Cell Zero-Crosstalk Pruning"]:::refuted
   S3352["S3352 Multi-Step Symplectic Rank Drop and Iterated Ov2 to Ov5 Cascade"]:::refuted
   S3353["S3353 Master Symplectic Rank Trichotomy on 4-Way Intersections"]:::refuted
-  S3354["S3354 Symplectic Tree-Code Merging on 4-Cell and 5-Cell Clusters"]:::stated
+  S3354["S3354 Symplectic Tree-Code Merging on 4-Cell and 5-Cell Clusters"]:::deprecated
   S3355["S3355 High-Dimension 3-Cell Cross-Shell Collapse vs 5-Overlap Cascade"]:::refuted
   S3356["S3356 Master Symplectic Isotropy and 2-3-4 Forest Slicing Theorem off Ov5"]:::refuted
   S3357["S3357 Fixed k=7 Pruned Ov4 Decomposition and Super-Quadratic Reduction"]:::refuted
@@ -1117,45 +1117,45 @@ graph LR
   S3363["S3363 General multi-cell syndrome-rank direct-product decomposition on sunflower subflats"]:::refereed
   S3364["S3364 Exact codimension-1 odd-hit hyperplane classification and generalized weight-3 shell coverage law on sunflower subflats"]:::refereed
   S3365["S3365 Universal Lambda_le_1 confinement of all sunflower subflats and codimension-at-most-2 outside-layer monomial restriction"]:::refereed
-  S3366["S3366 Unconditional single-flat pair-intersection sunflower bound and multi-cell sunflower downward induction with phantom reset"]:::stated
+  S3366["S3366 Unconditional single-flat pair-intersection sunflower bound and multi-cell sunflower downward induction with phantom reset"]:::refereed
   S3367["S3367 Multi-cell hub-to-overlap sunflower collapse on pair hubs A12 and triple hubs A123 without factor-M blowup"]:::deprecated
   S3368["S3368 Multi-cell same-cell disjoint-pair codimension-1 immunity and codimension-at-least-2 translation slicing"]:::refereed
-  S3369["S3369 Master multi-cell sunflower and Erdos-Rado collapse synthesis on Ov4 at k = 7, Ov3 at k = 5, and Ov5 at k = 9"]:::stated
+  S3369["S3369 Master multi-cell sunflower and Erdos-Rado collapse synthesis on Ov4 at k = 7, Ov3 at k = 5, and Ov5 at k = 9"]:::deprecated
   S3370["S3370 Capped verification of ambient sunflower-to-Wp pullback, general syndrome-rank decomposition, and multi-cell immunity"]:::stated
   S3380["S3380 Universal in-layer anchor-difference nullvector law and quadratic degree bound for unit-modulus indicators on parity sub-hulls"]:::deprecated
   S3381["S3381 Ultrametric top-pair quadratic bit locking and single-atom unit-modulus collapse on deep 2-cells and top-pair m-cells"]:::refereed
   S3382["S3382 Automatic full-hull parity coherence at gap at least 2 and universal degree-2 unit-modulus collapse on deep 3-cells"]:::refereed
   S3383["S3383 Anchor-difference nullvector classification and degree-2 and degree-4 unit-modulus collapse on deep 4-cells"]:::refuted
   S3384["S3384 Extended unit-modulus phantom-subflat immunity for 2-step and 3-step deep extensions and valuation-mismatch exclusion"]:::refuted
-  S3385["S3385 Phantom-immune k-independent point-indicator Grassmannian slicing on singleton-pinned hull and parity subflats"]:::stated
+  S3385["S3385 Phantom-immune k-independent point-indicator Grassmannian slicing on singleton-pinned hull and parity subflats"]:::deprecated
   S3386["S3386 Phantom-immune disjoint-puncture dyadic denominator and greedy binary gap forcing on parity sub-hulls"]:::refuted
   S3387["S3387 Unified phantom-immune hull downward-induction cascade with double codimension drop and collapsed degree overhead"]:::refuted
-  S3388["S3388 Master fixed-k phantom-immune hull-pruned Ov3 and Ov4 slicing theorem at k in {3, 5, 7}"]:::stated
+  S3388["S3388 Master fixed-k phantom-immune hull-pruned Ov3 and Ov4 slicing theorem at k in {3, 5, 7}"]:::deprecated
   S3389["S3389 Computational verification of anchor-difference nullvector law, gap-at-least-2 parity coherence, and unit-modulus degree collapse"]:::stated
-  S3400["S3400 Complete 21-Orbit Corank-1 Nullspace Classification and Dickson Elimination at M = 7, rho_0 = 6"]:::stated
-  S3401["S3401 Cramer-Williamson det = +-32 Collapse Theorem for Class II Corank-1 Fibres at M = 7"]:::stated
+  S3400["S3400 Complete 21-Orbit Corank-1 Nullspace Classification and Dickson Elimination at M = 7, rho_0 = 6"]:::deprecated
+  S3401["S3401 Cramer-Williamson det = +-32 Collapse Theorem for Class II Corank-1 Fibres at M = 7"]:::refereed
   S3402["S3402 Mod-2 Odd-Support Parity and Quadratic XOR Law for Real Fibre Nullvectors"]:::refereed
   S3403["S3403 Universal Cross-Fibre (varpi^1 Bonus) and Intra-Fibre Difference (varpi^2 Bonus) Congruence Lemmas"]:::refereed
-  S3404["S3404 Class II Corank-1 Closure Theorem at M = 7 via varpi^1 Bonus and L1 ≤ 14 Bound"]:::stated
-  S3405["S3405 Class III Corank-1 Closure Theorem at M = 7 via Intra-Fibre varpi^2 Bonus and L1 in {6, 8}"]:::stated
-  S3406["S3406 M = 8 Corank-1 (rho_0 = 7) Single-Direction Invariant Factor and Congruence Reduction"]:::stated
+  S3404["S3404 Class II Corank-1 Closure Theorem at M = 7 via varpi^1 Bonus and L1 ≤ 14 Bound"]:::refereed
+  S3405["S3405 Class III Corank-1 Closure Theorem at M = 7 via Intra-Fibre varpi^2 Bonus and L1 in {6, 8}"]:::refereed
+  S3406["S3406 M = 8 Corank-1 (rho_0 = 7) Single-Direction Invariant Factor and Congruence Reduction"]:::deprecated
   S3420["S3420 Sharpened Pauli block elimination and universal exponent 4 for state rank-extent"]:::refereed
   S3421["S3421 Sharpened Clifford rank-norm inequality with universal exponent 4 sqrt 2"]:::refereed
   S3422["S3422 Sharpened MOD_3 stabilizer rank lower bounds and explicit finite-n thresholds"]:::refereed
   S3423["S3423 Variational duality of real-amplitude product probes and Dicke stabilizer fidelity"]:::refereed
-  S3424["S3424 Exact variational octant phase transition at (3-sqrt(3))/4 for Dicke stabilizer extent"]:::stated
-  S3425["S3425 Sharpened Dicke stabilizer rank lower bounds and finite-n crossover thresholds"]:::stated
+  S3424["S3424 Exact variational octant phase transition at (3-sqrt(3))/4 for Dicke stabilizer extent"]:::deprecated
+  S3425["S3425 Sharpened Dicke stabilizer rank lower bounds and finite-n crossover thresholds"]:::deprecated
   S3426["S3426 Sharpened 1/64 full-support stabilizer rank and local-on-flat bounds for Dicke states"]:::deprecated
-  S3427["S3427 Computational verification of DP rank-extent recurrences and finite-n crossovers"]:::stated
-  S3440["S3440 Multi-step Weyl flag support-codimension identity and hyperbolic healing"]:::stated
+  S3427["S3427 Computational verification of DP rank-extent recurrences and finite-n crossovers"]:::proved
+  S3440["S3440 Multi-step Weyl flag support-codimension identity and hyperbolic healing"]:::deprecated
   S3441["S3441 Chained greedy flag majorization and multi-step full-support block elimination"]:::refuted
   S3442["S3442 Unconditional 4 sqrt 2 universal exponent constant for full-support extent, Clifford norm, and QUP"]:::refereed
-  S3443["S3443 Unconditional constant 4 for state extent and Regime II QUP, and tree-attachment constants"]:::stated
-  S3444["S3444 Sharpened master QUP and ninefold improved AND quadratic-exponential sparsity lower bound"]:::stated
+  S3443["S3443 Unconditional constant 4 for state extent and Regime II QUP, and tree-attachment constants"]:::deprecated
+  S3444["S3444 Sharpened master QUP and ninefold improved AND quadratic-exponential sparsity lower bound"]:::proved
   S3460["S3460 Master Relative-Phase Degree Bound, Universal In-Layer Anchor Difference Formula, and Active-Cell Kraft Downward Induction"]:::refuted
   S3461["S3461 Master Modulo-varpi^3 Spanning-Tree Pair-Web Exchange, 3-Cell Dual-Atom Classification, and Unit-Pivot 2-3 Forest Collapse"]:::refuted
   S3462["S3462 Master Ambient Relative-Phase Subflat Lattice, Inductive Zero-Crosstalk m-Cell Elimination, and Even-Cell Domino Cascade"]:::refuted
-  S3463["S3463 Master Single-Flat Logarithmic Valuation Law Through M = 8 over Z_(2) and Z_(2)[i]"]:::stated
+  S3463["S3463 Master Single-Flat Logarithmic Valuation Law Through M = 8 over Z_(2) and Z_(2)[i]"]:::deprecated
   S3464["S3464 Master Unconditional Fixed-k Dicke Layer-Slicing Hierarchy and Break-Even Threshold k_crit(mu_0) = 2 mu_0 + 1"]:::deprecated
   S3480["S3480 Canonical three-part flat decomposition, G_sym coset enumerator, and Krawtchouk spectral rigidity synthesis"]:::refuted
   S3481["S3481 Layer-hull compression, parity confinement, and distance-4 even hull quotient code synthesis"]:::refuted
@@ -1179,10 +1179,10 @@ graph LR
   S3513["S3513 Dual syndrome-fibre Dicke decomposition and depth-loss reduction from n to d"]:::refereed
   S3514["S3514 Singleton syndrome-fibre unit identity on k-subsets in the Walsh Dicke decomposition"]:::deprecated
   S3515["S3515 Top-degree principal-minor varpi-adic clearing obstruction for Walsh Dicke decompositions"]:::refereed
-  S3516["S3516 Exact k=3 graphical Walsh-Dicke polynomial and mod-16 cubic universality"]:::proved
+  S3516["S3516 Exact k=3 graphical Walsh-Dicke polynomial and mod-16 cubic universality"]:::refereed
   S3517["S3517 Exact r-projector Euler decomposition of the Walsh-Dicke polynomial F_{B,k}"]:::refereed
   S3518["S3518 Pointwise subcube covering inequality and weight-2^{k+1} shift-difference test under Pi_S^{(-)}"]:::refereed
-  S3519["S3519 Exact crossover analysis of the Walsh-domain full-support Dicke pipeline"]:::stated
+  S3519["S3519 Exact crossover analysis of the Walsh-domain full-support Dicke pipeline"]:::deprecated
   S3520["S3520 Minimal-depth unit-pivot obstruction and zero-discrepancy mode prohibition for 0/1 targets"]:::refereed
   S3521["S3521 Global phantom cluster absence in rank-attaining spans and local phantom pair collapse on deep m-cells"]:::refuted
   S3522["S3522 Two-circle valuation-step dichotomy for 3-term local phantom clusters in deep towers"]:::refereed
@@ -1190,17 +1190,17 @@ graph LR
   S3524["S3524 Recursive phantom-pair collapse and No-Gap-≥3 theorem on m-cell hypergraphs"]:::refuted
   S3525["S3525 Triangular 2-3 forest pivot elimination and cycle-chord reduction of the deep 0/1 valuation tower"]:::refuted
   S3526["S3526 Unit-holonomy DAG theorem for phantom-reduced m-cell depth-step digraphs"]:::deprecated
-  S3527["S3527 Cut-ideal rank-deficit theorem for loopy cluster hypergraphs with local phantom multiplicity"]:::stated
+  S3527["S3527 Cut-ideal rank-deficit theorem for loopy cluster hypergraphs with local phantom multiplicity"]:::refuted
   S3528["S3528 Unconditional logarithmic 0/1 depth bound e_min(V,t) ≤ 2 log_2 M + 2 on phantom-collapsible loopy poset hypergraphs"]:::refuted
   S3529["S3529 Exact characterization of the irreducible non-phantom ≥4-cell frontier for S0925"]:::refuted
   S3530["S3530 Cylinder support confinement of k-ancilla lifts under full Walsh support preservation"]:::refuted
   S3531["S3531 Relative-phase Reed-Muller protrusion bound (via S2620) eliminating root level shifts on general bridge-forest lifts"]:::refuted
   S3532["S3532 Single-point vertical fiber collapse and constant-flat fiber law on complement atoms of deep chain lifts"]:::refuted
   S3533["S3533 General ancilla-subspace cascade, level-0 carry propagation, and footprint fiber alignment for k-ancilla lifts"]:::refuted
-  S3534["S3534 Global CNOT fiber-trivialization and cylinder bridge-forest rank-deficit theorem for k-ancilla lifts"]:::stated
+  S3534["S3534 Global CNOT fiber-trivialization and cylinder bridge-forest rank-deficit theorem for k-ancilla lifts"]:::deprecated
   S3535["S3535 Unconditional exclusion / lossiness of k-ancilla lifts of deep two-strand chain targets in the non-degenerate cascade regime"]:::refuted
-  S3536["S3536 Universal mod-varpi valuation-tower cascade and direction-space decoupling for general branching bridge-forest lifts"]:::stated
-  S3537["S3537 Unit-pivot 2-3 shift descent on lifted Walsh slices b_z and exclusion of unpinned deep lift modes"]:::stated
+  S3536["S3536 Universal mod-varpi valuation-tower cascade and direction-space decoupling for general branching bridge-forest lifts"]:::refuted
+  S3537["S3537 Unit-pivot 2-3 shift descent on lifted Walsh slices b_z and exclusion of unpinned deep lift modes"]:::deprecated
   S3538["S3538 Unconditional logarithmic depth bound e_min(c) ≤ 2 log_2 chi(c) + 2 for CNOT-compatible lifts on phantom-collapsible hypergraphs"]:::stated
   S3539["S3539 Synthesis of the S0925 and S1322 reductions and exact conditions for the degenerate divisibility / CNOT-holonomy frontier"]:::refuted
   S3540["S3540 Master Wave 3 deep 3-cell extinction, degree-4 odd phase collapse, and ambient subflat elimination"]:::deprecated
@@ -1217,16 +1217,16 @@ graph LR
   S3551["S3551 Terminal subcube non-free rest sub-completeness for fixed-weight Dicke states at k in {5, 7}"]:::deprecated
   S3552["S3552 Terminal subcube non-free rest sub-completeness implies S0622 and S0023"]:::deprecated
   S3553["S3553 Programmatic audit of Wave 3 referee closure and zero-weakened-card verification for Round 31"]:::deprecated
-  S3560["S3560 Ambient relative-phase subflat zero-crosstalk identity and low-hull gap elimination for 4-cells and general m"]:::stated
-  S3561["S3561 Numerical verification of ambient relative-phase subflat zero-crosstalk identity for 3-cells and 4-cells on n = 7..10"]:::stated
+  S3560["S3560 Ambient relative-phase subflat zero-crosstalk identity and low-hull gap elimination for 4-cells and general m"]:::deprecated
+  S3561["S3561 Numerical verification of ambient relative-phase subflat zero-crosstalk identity for 3-cells and 4-cells on n = 7..10"]:::proved
   S3562["S3562 Intersection-level three-regime shared non-free coordinate pinning and in-layer anchor-difference nullvector law"]:::refuted
   S3563["S3563 Numerical verification of intersection-level three-regime coordinate pinning and anchor-difference nullvector law"]:::proved
-  S3564["S3564 Exact 4-term unit-pivot shift on Type 2+1+1 4-cells and directional-derivative annihilation of corank-1 relations"]:::stated
+  S3564["S3564 Exact 4-term unit-pivot shift on Type 2+1+1 4-cells and directional-derivative annihilation of corank-1 relations"]:::deprecated
   S3565["S3565 Numerical verification of 4-term unit-pivot 4-cell shift and corank-1 directional-derivative annihilation at M = 7, 8"]:::stated
   S3566["S3566 Exact degree-k multilinear expansion of diagonal-Clifford Walsh Dicke transform and pure-CZ expectation dichotomy"]:::deprecated
   S3567["S3567 Numerical verification of diagonal-Clifford Walsh Dicke degree-k expansion and pure-CZ full-support expectation law"]:::deprecated
   S3568["S3568 Q - jump 4-cell covering number J_k(n, delta) of the Dicke layer; is J_7 at least n^(7/3 + eps)?"]:::deprecated
-  S3569["S3569 jump 4-cell covering number J_k(n, delta) is O(log(1/delta) n^ceil(k/4)); J_7 = O(n^2 log(1/delta)), so the answer to S3568 is no"]:::proved
+  S3569["S3569 jump 4-cell covering number J_k(n, delta) is O(log(1/delta) n^ceil(k/4)); J_7 = O(n^2 log(1/delta)), so the answer to S3568 is no"]:::refereed
   S3600["S3600 word dictionary, letters, word rank R_k, dictionary exponent; the six-ray line and the product-stabilizer rank W_k of T^k"]:::refereed
   S3601["S3601 Galois parity splitting - stabilizer states span T^n iff they span both parity halves E_n and O_n; chi(T^n) is the spanning number of the plane span(E_n, O_n)"]:::refereed
   S3602["S3602 direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k ≥ s^k"]:::refereed
@@ -1239,8 +1239,8 @@ graph LR
   S3609["S3609 every order-5 substitution on the six-ray line has cost ≥ 4; the minimal costs at orders 2 and 3 are 2 and 3"]:::proved
   S3610["S3610 two-qubit stabilizer plane census - planes hold 2, 3 or 6 rays; psi x psi lies in a plane with 3 rays only for the eight face-centre states; the pi/8 plane span(E_2, O_2) holds 2"]:::proved
   S3611["S3611 the face-centre magic state F (Bloch vector (1,1,1)/sqrt3, eigenvector of the order-3 Clifford SH) and its exponent c_F"]:::refereed
-  S3612["S3612 Bevins 2026 - c_F ≤ 3/8 for the face-centre state via a 3-letter two-qubit dictionary and an order-5 substitution of cost 8"]:::proved
-  S3613["S3613 chi(F^10) ≤ 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)"]:::proved
+  S3612["S3612 Bevins 2026 - c_F ≤ 3/8 for the face-centre state via a 3-letter two-qubit dictionary and an order-5 substitution of cost 8"]:::deprecated
+  S3613["S3613 chi(F^10) ≤ 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)"]:::refereed
   S3614["S3614 no postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i))"]:::refereed
   S3615["S3615 over the 540 block-symmetric stabilizer states at 8 and 10 qubits, no stabilizer state is shared between optimal E- and O-decompositions - joint rank 13 = 7 + 6 at n = 8 (restricted), 18 = 9 + 9 at n = 10"]:::proved
   S3616["S3616 chi(D^10_3) ≤ 8 and chi(D^10_4) ≤ 11 by exactly verified witnesses (improving S0370's 11 and 13)"]:::proved
@@ -1252,22 +1252,22 @@ graph LR
   S3625["S3625 Low-triple residual inequality - low flats, M^3 triple flats, jump 4-atoms, Ov_5, at every k"]:::refereed
   S3626["S3626 Dimension caps of cells with an unselected atom - T_3+2 at 3-cells, T_4+3 at 4-cells"]:::refereed
   S3627["S3627 Conj - at k=7 the jump 4-atoms and Ov_5 have Hilbert function at most (1-delta) C(n,7) for every decomposition of rank n^(2+eps)"]:::open
-  S3628["S3628 S3627 implies S0622 at k=7"]:::proved
+  S3628["S3628 S3627 implies S0622 at k=7"]:::refereed
   S3629["S3629 Extension subflats have degree at most c_j+1 on a hub subflat, hence the Reed-Muller count on disjoint extensions"]:::refereed
-  S3630["S3630 Kraft sum on a hub subflat with multiplicity - excess paid by |T_deep(x)| - m on Ov_(m+1)"]:::proved
-  S3631["S3631 Layer depth inequality with threshold k-1+ceil((k/2)(e+3)) - no log n in S0620"]:::proved
+  S3630["S3630 Kraft sum on a hub subflat with multiplicity - excess paid by |T_deep(x)| - m on Ov_(m+1)"]:::refereed
+  S3631["S3631 Layer depth inequality with threshold k-1+ceil((k/2)(e+3)) - no log n in S0620"]:::refereed
   S3640["S3640 Ambient-high 3-cell and 4-cell elimination, closure of the layer off the ambient-low locus and Ov5"]:::refereed
   S3641["S3641 Cubic-budget ambient-pruned closure inequality with the jump 4-cell and Ov5 remainder"]:::refereed
   S3642["S3642 Hilbert subcompleteness of the ambient-pruned jump and Ov5 remainder at k = 7"]:::open
-  S3643["S3643 S3642 implies S0622 at k = 7"]:::proved
+  S3643["S3643 S3642 implies S0622 at k = 7"]:::refereed
   S3644["S3644 Quadratic-budget ambient-pruned closure inequality with high-pair 3-cell, 4-cell and Ov5 remainder"]:::refereed
   S3645["S3645 Hilbert subcompleteness of the quadratic-budget ambient-pruned remainder at k = 5"]:::open
-  S3646["S3646 S3645 implies S0045"]:::proved
+  S3646["S3646 S3645 implies S0045"]:::refereed
   S3647["S3647 An origin-avoiding flat is disjoint from the coordinate subcube of any subset of its free cone"]:::refereed
-  S3648["S3648 Origin-avoiding drop-out self-reduction chi(D^s_k) ≤ M - number of dropped pieces"]:::proved
-  S3649["S3649 Direct counting bounds on the cone and shifted-cone mu-overlaps of a flat family"]:::proved
+  S3648["S3648 Origin-avoiding drop-out self-reduction chi(D^s_k) ≤ M - number of dropped pieces"]:::refereed
+  S3649["S3649 Direct counting bounds on the cone and shifted-cone mu-overlaps of a flat family"]:::refereed
   S3650["S3650 Shifted-cone hull compression, even vectors of the free cone and of the 1-shift set lie in the hull direction"]:::refereed
-  S3651["S3651 Paired 4-cell fibres without a realized 3-subcell leave the ambient-low remainder"]:::proved
+  S3651["S3651 Paired 4-cell fibres without a realized 3-subcell leave the ambient-low remainder"]:::refereed
   S3660["S3660 Phase and coefficient lock on Type 2+1+1 deep 4-cells at e_4 ≥ e_sh + 3"]:::refereed
   S3661["S3661 Branch enumeration and multiplicity cap on Type 2+1+1 deep 4-cells"]:::refereed
   S3662["S3662 Unit-pivot shift identity on realized Type 2+1+1 branches at e_4 ≥ e_sh + 3"]:::refereed
@@ -1281,39 +1281,39 @@ graph LR
   S3670["S3670 Triangular congruence-class pivots give shallow shifted coefficients on H at depth ≥ e_sh + 3"]:::refereed
   S3671["S3671 Class-pivot shifts reproduce the layer indicator on 2-cells, pivoted slices, stars and coherent slices"]:::refereed
   S3672["S3672 Ambient rank-one piece and codimension-3 drop on deep Type 2+1+1 and coupled Type 2+2 branches"]:::refereed
-  S3673["S3673 Layer indicator is constant on full-web slices of deep 4-cell branches at e_sh = 0"]:::proved
-  S3674["S3674 Cross-branch remainder lock at e_3 - e_4 = 1 on Type 2+1+1 deep 4-cells"]:::proved
+  S3673["S3673 Layer indicator is constant on full-web slices of deep 4-cell branches at e_sh = 0"]:::refereed
+  S3674["S3674 Cross-branch remainder lock at e_3 - e_4 = 1 on Type 2+1+1 deep 4-cells"]:::refereed
   S3680["S3680 Linear parity lock on leader-pair m-cells at depth e_sh + 2"]:::refereed
   S3681["S3681 Shifted-quadric lock on leader-pair m-cells at depth e_sh + 3 for every m_1"]:::refereed
   S3682["S3682 Type 2+2 top-pair lock at depth e_sh + 3"]:::refereed
   S3683["S3683 Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank"]:::refereed
   S3684["S3684 Almost pure leader-pair m-cells are isotropic with codimension at least r_12"]:::refereed
   S3685["S3685 Type 2+2 gap-one secondary lock by the coefficient bit at e_3 ≥ e_sh + 3"]:::refereed
-  S3686["S3686 Type 4 pairing lock at depth e_sh + 3"]:::proved
-  S3687["S3687 Forcing into U or Ov_5 on Type 4 cells of positive quartet rank"]:::proved
+  S3686["S3686 Type 4 pairing lock at depth e_sh + 3"]:::refereed
+  S3687["S3687 Forcing into U or Ov_5 on Type 4 cells of positive quartet rank"]:::refereed
   S3688["S3688 Realization lemma for deep patterns off the layer"]:::refereed
-  S3689["S3689 Quadric locks and forcing fail at depth e_sh + 2"]:::proved
+  S3689["S3689 Quadric locks and forcing fail at depth e_sh + 2"]:::refereed
   S3690["S3690 Volume bound for flats inside one quadric slice of a subflat of A_12"]:::refereed
-  S3691["S3691 Exact Z[i] phase identity on branch 2 of gap-1 type 2+2 cells at depth e_sh+5"]:::proved
-  S3692["S3692 Exact Z[i] phase identity on coefficient-linked type 2+1+1 cells"]:::proved
+  S3691["S3691 Exact Z[i] phase identity on branch 2 of gap-1 type 2+2 cells at depth e_sh+5"]:::refereed
+  S3692["S3692 Exact Z[i] phase identity on coefficient-linked type 2+1+1 cells"]:::refereed
   S3693["S3693 Coefficient-shift web and discrepancy-locus layer slicing"]:::refereed
-  S3694["S3694 Phase-atom coefficient lock at every multiplicity"]:::proved
+  S3694["S3694 Phase-atom coefficient lock at every multiplicity"]:::refereed
   S3695["S3695 Exact contents of the round 32 route 05 verification script"]:::proved
   S3700["S3700 Two-step equal-depth phantom-subflat immunity with the exact condition on the coefficient difference"]:::refereed
   S3701["S3701 Three-step phantom-subflat immunity for a top pair at gap at least 3 over the third piece"]:::refereed
   S3702["S3702 Branch-A valuation-mismatch exclusion of the top-pair bit on phantom subflats"]:::refereed
   S3703["S3703 Sub-sunflower full-support law for an affine flat"]:::refereed
   S3704["S3704 Linear bound on the number of sunflower petals in an affine flat"]:::refereed
-  S3705["S3705 Core-containing free-cone versus origin-avoiding dichotomy for a flat on the sunflower cube"]:::proved
+  S3705["S3705 Core-containing free-cone versus origin-avoiding dichotomy for a flat on the sunflower cube"]:::refereed
   S3706["S3706 Off low flats a deep hub with shallow sum never has exactly one further deep piece"]:::refereed
   S3707["S3707 A non-vanishing sunflower hull on a hub forces a single large further intersection flat"]:::refereed
   S3708["S3708 Factor-M-free Erdos-Rado bound on the non-vanishing part of a hub"]:::refereed
   S3720["S3720 a pair of equal-valuation terms cancelling mod varpi^3 on a set has constant phase ratio on that set"]:::refereed
   S3721["S3721 disjoint exact local phantom subsets delete from the cell equation"]:::refereed
-  S3722["S3722 every sub-sum of a rank-attaining decomposition attains its own rank, so no global phantom cluster exists"]:::proved
-  S3723["S3723 Type (2+1+1) 4-cell with gap at least 3 - top pair has constant ratio on the cell, effective shell e_3, pivot shift cancels"]:::proved
-  S3724["S3724 Type (2+2) 4-cell with step at least 2 - top pair has constant ratio on the cell and the pivot shift cancels"]:::proved
-  S3725["S3725 flat Type (4) cell at depth at least 3 - the four leading units lie in one of four orbits, two of them without opposite pairs"]:::proved
+  S3722["S3722 every sub-sum of a rank-attaining decomposition attains its own rank, so no global phantom cluster exists"]:::refereed
+  S3723["S3723 Type (2+1+1) 4-cell with gap at least 3 - top pair has constant ratio on the cell, effective shell e_3, pivot shift cancels"]:::refereed
+  S3724["S3724 Type (2+2) 4-cell with step at least 2 - top pair has constant ratio on the cell and the pivot shift cancels"]:::refereed
+  S3725["S3725 flat Type (4) cell at depth at least 3 - the four leading units lie in one of four orbits, two of them without opposite pairs"]:::refereed
   S3726["S3726 recursive gap-at-least-3 pair collapse on a cell terminates with step 1 or 2, an even flat top, or shallow terms"]:::refereed
   S3727["S3727 Walsh inversion - if all twisted Walsh slices vanish off A then the function vanishes off the cylinder over A"]:::refereed
   S3728["S3728 vertical fibres of a cylinder-confined lifted stabilizer state are parallel cosets, and dim U = k + d - h with d ≤ h ≤ 2d"]:::refereed
@@ -1322,13 +1322,13 @@ graph LR
   S3731["S3731 fibre alignment of deep two-strand lifts - all pieces through a point share one vertical fibre, with common size 2^d = |sigma_l|^2"]:::refuted
   S3732["S3732 a deep two-strand lift in V in regime (R) with gamma a unit is unit-scalar, so chi(c) ≤ 2L+3"]:::refuted
   S3733["S3733 a deep two-strand vector with nonzero gamma and a lift in V through the all-ones functional has gamma = 1 and chi(c) ≤ 2L+3"]:::stated
-  S3740["S3740 Rank of the difference of Walsh bilinear forms with the radical terms t_1(B) + t_2(B)"]:::proved
-  S3741["S3741 Overlap of two full-support quadratic phases is 0 or 2^(-r/2) with r the rank of the form difference"]:::proved
-  S3742["S3742 A nonzero form difference of rank below 2s forces the QUP bias Sigma above 1/2"]:::proved
-  S3743["S3743 A deep-shadow hypothesis capped at B pieces gives chi(D^n_k) ≥ min(B+1, delta C(n,k) / D_k(T_*))"]:::proved
+  S3740["S3740 Rank of the difference of Walsh bilinear forms with the radical terms t_1(B) + t_2(B)"]:::refereed
+  S3741["S3741 Overlap of two full-support quadratic phases is 0 or 2^(-r/2) with r the rank of the form difference"]:::refereed
+  S3742["S3742 A nonzero form difference of rank below 2s forces the QUP bias Sigma above 1/2"]:::refereed
+  S3743["S3743 A deep-shadow hypothesis capped at B pieces gives chi(D^n_k) ≥ min(B+1, delta C(n,k) / D_k(T_*))"]:::refereed
   S3744["S3744 Terminal coordinate subcube with shallow free cones gives M D_k(T_*) ≥ delta_0 C(n', k)"]:::refereed
   S3745["S3745 Rank-attaining decompositions below n^2.1 admit a terminal subcube meeting the hypotheses of S3744 at (k, R) = (5, 1) or (7, 2)"]:::open
-  S3746["S3746 S3745 (terminal subcube form) implies chi(D^n_k) › n^2.1, S0622 and S0023"]:::proved
+  S3746["S3746 S3745 (terminal subcube form) implies chi(D^n_k) › n^2.1, S0622 and S0023"]:::refereed
   S3747["S3747 Experiment 4 as scripted - random Walsh-Dicke expansion checks, Alt_5 enumeration on 8 configurations, N_iso counts on 32"]:::proved
   S3750["S3750 Four-branch phase and coefficient lock on varpi^3-normalized pure deep 3-cells"]:::refereed
   S3751["S3751 Hull (k'-1)-subset swap-class uniqueness and variable-support degree-drop bound"]:::refereed
@@ -1349,11 +1349,11 @@ graph LR
   S3773["S3773 quarter-hull support on parity sub-hulls of every active 3-cell without valuations"]:::refereed
   S3774["S3774 an active cell either has no zero on A_T or carries an even parity relation on its hull"]:::refereed
   S3775["S3775 nonvanishing indicator on the full hull of an active m-cell has degree at most 3m-4"]:::refereed
-  S3780["S3780 Phase-free code merging - sign-ratio homomorphism and merged code dimension"]:::proved
+  S3780["S3780 Phase-free code merging - sign-ratio homomorphism and merged code dimension"]:::refereed
   S3781["S3781 Unnormalized Pauli image of a unit-entry stabilizer state over the ring Z[i] localized at 2"]:::refereed
   S3782["S3782 X-projection bound for a code holding pieces, and the exact (k+1)-qubit Dicke contraction"]:::refereed
   S3783["S3783 2-adic closure on an affine flat with an exceptional set"]:::refereed
-  S3784["S3784 Leaf, piece and codimension bounds for a telescoping flat-complement tree"]:::proved
+  S3784["S3784 Leaf, piece and codimension bounds for a telescoping flat-complement tree"]:::refereed
   S3785["S3785 Signed Pauli stabilizers of a full-support phase, action on another phase, subgroup-sum valuation"]:::refereed
   S3786["S3786 Zero-loss hyperplane split for two phases with equal bilinear form"]:::refereed
   S3787["S3787 Isotropic coset cluster decoupling when the cluster characters stay distinct on every coset"]:::refereed
@@ -1361,94 +1361,94 @@ graph LR
   S3789["S3789 Weight-3 profiles of S3788 have no quadratic realisation"]:::refereed
   S3790["S3790 Parity-lattice dichotomy for sign matrices of rank at most 4"]:::refereed
   S3791["S3791 Cramer and Smith form of the 5x5 minors of a rank-5 sign fibre at M=6"]:::refereed
-  S3792["S3792 Single-flat log law at M=6 when some mod-2 fibre has rank at least 5"]:::proved
-  S3793["S3793 Single-flat log law at M=6 when one phase ratio cuts the atoms of the other five phases"]:::proved
-  S3794["S3794 Corank-1 fibre with a weight-2 relation gives a_max at most 6"]:::proved
+  S3792["S3792 Single-flat log law at M=6 when some mod-2 fibre has rank at least 5"]:::refereed
+  S3793["S3793 Single-flat log law at M=6 when one phase ratio cuts the atoms of the other five phases"]:::refereed
+  S3794["S3794 Corank-1 fibre with a weight-2 relation gives a_max at most 6"]:::refereed
   S3795["S3795 Corank-1 fibre with a weight-4 relation and integral remainder gives a_max at most 6"]:::refereed
   S3796["S3796 block projection chi(D^(km)_k) ≥ chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k), F(W_n) = 9/(4n) for n ≥ 3"]:::refereed
   S3797["S3797 Sectors of a layer decomposition on an affine flat"]:::refereed
-  S3798["S3798 Subflat slicing from an admissible expansion of the full-support sector"]:::proved
+  S3798["S3798 Subflat slicing from an admissible expansion of the full-support sector"]:::refereed
   S3800["S3800 affine-hull puncture law - a flat missing a set meets its affine hull in codimension at least 2"]:::refereed
   S3801["S3801 a realised cell on its affine hull - same punctures, all of codimension at least 2"]:::refereed
   S3802["S3802 multiplicity-Kraft identity on a subflat of a realised cell flat"]:::refereed
-  S3803["S3803 multiplicity-Kraft cap on a subflat, independent of M and n, strict below the top multiplicity"]:::proved
-  S3804["S3804 punctures of a cell of size mu - 1 are pairwise disjoint, with Kraft sum below 1 on the hull"]:::proved
+  S3803["S3803 multiplicity-Kraft cap on a subflat, independent of M and n, strict below the top multiplicity"]:::refereed
+  S3804["S3804 punctures of a cell of size mu - 1 are pairwise disjoint, with Kraft sum below 1 on the hull"]:::refereed
   S3805["S3805 point-anchored hyperplane elimination of punctures of an affine flat"]:::refereed
   S3806["S3806 codimension transfer - a subflat of codimension c meets a slice of codimension r in codimension at least c - r"]:::refereed
   S3807["S3807 Kraft slicing inside a subflat - every direction has an unpunctured translate"]:::refereed
   S3808["S3808 two-atom pinning on a 3-cell via F2-residue differences"]:::refereed
   S3809["S3809 single-atom forcing on a 3-cell under a depth gap, corrected real-phase range"]:::refereed
-  S3810["S3810 4-cell parity dichotomy under top-pair collapse across a gap of at least 3"]:::proved
+  S3810["S3810 4-cell parity dichotomy under top-pair collapse across a gap of at least 3"]:::refereed
   S3811["S3811 top-slice intersection law - cells of size at most 3 meet the top depth slice in exactly two pieces"]:::refereed
-  S3812["S3812 no-gap-3 theorem on every top-depth component of a linearly independent tuple"]:::proved
+  S3812["S3812 no-gap-3 theorem on every top-depth component of a linearly independent tuple"]:::refereed
   S3813["S3813 Pauli-translate orthonormal basis of a stabilizer code shares the quadratic phase of its reference state"]:::refereed
   S3814["S3814 master flat and ell affine forms of a stabilizer code, after re-extending the quadratic phase off the reference flat"]:::refereed
   S3815["S3815 classification of 3-way cells at depth at least 1 for 0/1 targets, with the degenerate coefficients of Regime II"]:::refuted
-  S3820["S3820 Deep 3-cell relative phase lock at every gap with general units - gap 1 forces plus or minus i zeta_0"]:::proved
-  S3821["S3821 Kraft rule on any affine subflat of a deep piece"]:::proved
-  S3822["S3822 Kraft rule on affine subflats of a deep pair intersection where the ratio leaves the locked atom"]:::proved
+  S3820["S3820 Deep 3-cell relative phase lock at every gap with general units - gap 1 forces plus or minus i zeta_0"]:::refereed
+  S3821["S3821 Kraft rule on any affine subflat of a deep piece"]:::refereed
+  S3822["S3822 Kraft rule on affine subflats of a deep pair intersection where the ratio leaves the locked atom"]:::refereed
   S3825["S3825 Even-swap annihilation on weight-3 layer points of flats avoiding Lambda_0 and Lambda_1"]:::refereed
   S3826["S3826 Counting bound s_max (n - s_0)(n + 2 s_0 - 1) / 6 on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1"]:::refereed
-  S3827["S3827 Code-dimension bound on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1"]:::proved
+  S3827["S3827 Code-dimension bound on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1"]:::refereed
   S3828["S3828 Quadratic cap 3/8 s_max C(n,2) on s_0 N_2 + N_3 for every origin-avoiding flat"]:::refereed
   S3829["S3829 Stratified t-wise overlap inequality on Ov_mu(H_deep) cap Lambda_k under the three-part origin dichotomy"]:::refereed
-  S3830["S3830 k = 3 stratified 3-overlap bound by the exact layer identities"]:::proved
-  S3831["S3831 Stratified overlap bound plus an off-layer Hilbert term gives a low-piece and rank lower bound"]:::proved
+  S3830["S3830 k = 3 stratified 3-overlap bound by the exact layer identities"]:::refereed
+  S3831["S3831 Stratified overlap bound plus an off-layer Hilbert term gives a low-piece and rank lower bound"]:::refereed
   S3832["S3832 Two-scale pair-web slicing inequality with the layer-size threshold a_N = ceil(log_2 C(n,k))"]:::refereed
-  S3833["S3833 Below n^(3/2 - eps) pieces at k = 3, every cover of the two-scale 3-overlap has Hilbert function at least 3/4 C(n,3)"]:::proved
-  S3834["S3834 Conditional cubic Dicke rank bound at k = 3 with an off-layer Hilbert term in the hypothesis"]:::proved
+  S3833["S3833 Below n^(3/2 - eps) pieces at k = 3, every cover of the two-scale 3-overlap has Hilbert function at least 3/4 C(n,3)"]:::refereed
+  S3834["S3834 Conditional cubic Dicke rank bound at k = 3 with an off-layer Hilbert term in the hypothesis"]:::refereed
   S3840["S3840 Telescoping zero-crosstalk high-cell web with explicit depth ceiling, m=3 to mu0=8"]:::refereed
   S3841["S3841 Reed-Muller degree 2(rho-1) of phase-sum predicates on subflats of a relative affine-phase flat"]:::refereed
   S3842["S3842 Parity-hull active-cell Kraft inequality and partner forcing on the full web"]:::refereed
-  S3843["S3843 Parity-hull 2(m-1)-step downward induction with corrected closed form"]:::proved
+  S3843["S3843 Parity-hull 2(m-1)-step downward induction with corrected closed form"]:::refereed
   S3844["S3844 A low ancestor flat A_S absorbs every cell above S at capacity D_k(dim A_S)"]:::refereed
   S3845["S3845 Kraft density of low-dimension m-cell parity hulls inside a high (m-1)-flat"]:::refereed
   S3846["S3846 Hierarchical low-fibre slicing inequality with zero-residual exemption, mu0 at most 8"]:::refereed
-  S3847["S3847 Depth 2 ceil(log2 m) on isotropic coset hulls with a separating subflat"]:::proved
+  S3847["S3847 Depth 2 ceil(log2 m) on isotropic coset hulls with a separating subflat"]:::refereed
   S3848["S3848 Tiered domino absorption of (2+2+...+2) deep cells by the congruence-class pair web"]:::refereed
-  S3849["S3849 Extinction of tiered (2+...+2+1) and (2+...+2+1+1) deep cells at bottom gap at least 3"]:::proved
-  S3850["S3850 Fixed k=5 conditional bound M ›› n^(5/2)/(log n)^(5/2) off low triples, jump fibres and Ov5"]:::proved
-  S3851["S3851 Near-dimension conditional bound |L| ≥ delta C(n,k)/D_k(T_*) off the residual low locus"]:::proved
-  S3852["S3852 Fixed k=7 cubic-in-M slicing off Ov4 and conditional bound M ›› n^(7/3)/(log n)^(7/3)"]:::proved
-  S3853["S3853 Fixed k=7 quartic-to-cubic low-triple collapse off Ov5 with Hilbert capacity"]:::proved
+  S3849["S3849 Extinction of tiered (2+...+2+1) and (2+...+2+1+1) deep cells at bottom gap at least 3"]:::refereed
+  S3850["S3850 Fixed k=5 conditional bound M ›› n^(5/2)/(log n)^(5/2) off low triples, jump fibres and Ov5"]:::refereed
+  S3851["S3851 Near-dimension conditional bound |L| ≥ delta C(n,k)/D_k(T_*) off the residual low locus"]:::refereed
+  S3852["S3852 Fixed k=7 cubic-in-M slicing off Ov4 and conditional bound M ›› n^(7/3)/(log n)^(7/3)"]:::refereed
+  S3853["S3853 Fixed k=7 quartic-to-cubic low-triple collapse off Ov5 with Hilbert capacity"]:::refereed
   S3854["S3854 Base-level forced non-vanishing and singleton-overhead Kraft law on the zero-support kernel subflat"]:::refereed
   S3855["S3855 Deeper-subflat zero-layer Kraft law summed over all further high pieces"]:::refereed
-  S3856["S3856 Phantom-vacuum cancellation and reduced exponent on deeper subflats of the zero-support kernel"]:::proved
+  S3856["S3856 Phantom-vacuum cancellation and reduced exponent on deeper subflats of the zero-support kernel"]:::refereed
   S3860["S3860 Reed-Muller crossover dimension d_0^*(D,k), persistence, and values for k = 3, 5, 7"]:::refereed
   S3861["S3861 Reed-Muller sandwich and layer capacity on the in-layer hull of an active cell"]:::refereed
-  S3862["S3862 point-anchored Grassmannian escape bound on a flat through an in-layer cell point"]:::proved
+  S3862["S3862 point-anchored Grassmannian escape bound on a flat through an in-layer cell point"]:::refereed
   S3863["S3863 a flat in a cell missing the low flats and the next overlap has dimension below the crossover"]:::refereed
   S3864["S3864 fixed-k escape thresholds on parity sub-hulls for k = 3, 5, 7"]:::refereed
-  S3865["S3865 hull-level Kraft inequality for external high flats, with a partner of bounded codimension"]:::proved
+  S3865["S3865 hull-level Kraft inequality for external high flats, with a partner of bounded codimension"]:::refereed
   S3866["S3866 double codimension drop along chains of cell hulls"]:::refereed
-  S3867["S3867 hull-level downward induction step through bounded external slices"]:::proved
+  S3867["S3867 hull-level downward induction step through bounded external slices"]:::refereed
   S3868["S3868 point-anchored hyperplane peeling inside a cell hull"]:::refereed
-  S3869["S3869 M-free multiplicity-Kraft bound on peeled slices of a cell hull"]:::proved
+  S3869["S3869 M-free multiplicity-Kraft bound on peeled slices of a cell hull"]:::refereed
   S3870["S3870 punctured deep cell in all of F_2^n, ambient-low locus, and phase atoms of a leader pair"]:::refereed
   S3871["S3871 two-term collapse of a leader pair on each phase atom, with exact valuations"]:::refereed
   S3872["S3872 2-term cell congruence on a phase atom, parity lock at depth e_sh+2, phase lock at depth e_sh+3"]:::refereed
-  S3873["S3873 gap-3 third pieces of a leader pair, extinction and two-cell emptiness on the leader atom"]:::proved
+  S3873["S3873 gap-3 third pieces of a leader pair, extinction and two-cell emptiness on the leader atom"]:::refereed
   S3874["S3874 ambient-low subcriticality and phase-atom dichotomy on high-dimension leader pairs"]:::refereed
-  S3875["S3875 additive layer capacity over pair hubs with integral full sum and 4-overlap inside the low slices"]:::proved
+  S3875["S3875 additive layer capacity over pair hubs with integral full sum and 4-overlap inside the low slices"]:::refereed
   S3876["S3876 ambient-refined layer slicing inequality with pair and hull covers"]:::refereed
   S3877["S3877 conditional fixed-k lower bounds from ambient-refined layer slicing"]:::refereed
   S3878["S3878 zero-crosstalk web correcting deep 3-cells on high parity hulls"]:::refereed
-  S3879["S3879 hull-form layer slicing inequality off high parity hulls"]:::proved
+  S3879["S3879 hull-form layer slicing inequality off high parity hulls"]:::refereed
   S3880["S3880 Deep bad-locus degree 2(rho-1)+r on a flat and its emptiness below the proper-subflat cutoff"]:::refereed
   S3881["S3881 Subflat slicing inequality for full-support rank at most 3 on a core-regular flat"]:::refereed
   S3882["S3882 Subflat slicing inequality by relative-fibre characters for full-support rank at most 8"]:::refereed
   S3883["S3883 Additive outer-branch-free slicing inequality over a rooted tree of flats satisfying subflat slicing"]:::refereed
-  S3884["S3884 Deep multiplicity escalation along root-to-node paths of an intersection hub tree"]:::proved
+  S3884["S3884 Deep multiplicity escalation along root-to-node paths of an intersection hub tree"]:::refereed
   S3885["S3885 Proved regimes of subflat slicing on a flat and the overlap containment of its discrepancy locus"]:::refereed
   S3886["S3886 Incremental block congruences inherited on a subflat give slicing for block rank at most 3"]:::refereed
   S3887["S3887 Additive layer slicing on a telescoping coset tree with leaves satisfying subflat slicing"]:::refereed
   S3888["S3888 Free-cone subcube full-support drop-out and zero-penalty slicing at degree function psi-star"]:::refereed
-  S3889["S3889 Terminal subcube slicing on a free-cone cascade with incremental blocks counted from the first subcube"]:::proved
-  S3890["S3890 Parity subcube dichotomy at degree function psi-star"]:::proved
-  S3891["S3891 Additive hub-tree rank criterion for fixed k in 3, 5, 7 with polylog exponent k"]:::proved
-  S3892["S3892 Telescoping-tree rank criterion for fixed k in 3, 5, 7 with polylog exponent k"]:::proved
-  S3893["S3893 Pair-hub absorption inequality at k = 7 and the conditional rank bound (n/log n)^(7/3)"]:::proved
-  S3894["S3894 Conditional rank bound at k = 5 for a hub tree of budget M^(3/2 - eps)"]:::proved
+  S3889["S3889 Terminal subcube slicing on a free-cone cascade with incremental blocks counted from the first subcube"]:::refereed
+  S3890["S3890 Parity subcube dichotomy at degree function psi-star"]:::refereed
+  S3891["S3891 Additive hub-tree rank criterion for fixed k in 3, 5, 7 with polylog exponent k"]:::refereed
+  S3892["S3892 Telescoping-tree rank criterion for fixed k in 3, 5, 7 with polylog exponent k"]:::refereed
+  S3893["S3893 Pair-hub absorption inequality at k = 7 and the conditional rank bound (n/log n)^(7/3)"]:::refereed
+  S3894["S3894 Conditional rank bound at k = 5 for a hub tree of budget M^(3/2 - eps)"]:::refereed
   S3895["S3895 Point-indicator degree k on downward coordinate k-subcubes of the free cone"]:::refereed
   S3896["S3896 Lower-shell Reed-Muller puncture bound on a downward coordinate k-subcube"]:::refereed
   S3897["S3897 Lucas degree law for the layer indicator on free-cone coordinate subcubes"]:::refereed
@@ -1463,10 +1463,10 @@ graph LR
   S3906["S3906 Reading of a_2 as a_N and logarithmic size of the closure thresholds"]:::refereed
   S3907["S3907 Shell-stratified layer slicing at k = 7 with the Hilbert count above the layer"]:::refereed
   S3908["S3908 Layer slicing at k = 7 on pieces of depth at least 3 with the 4-overlap residual"]:::refereed
-  S3909["S3909 The layer count does not bound the Hilbert count on the 4-overlap locus"]:::proved
+  S3909["S3909 The layer count does not bound the Hilbert count on the 4-overlap locus"]:::refereed
   S3910["S3910 Fixed k = 7 stratified 4-overlap subcompleteness in Hilbert form"]:::open
-  S3911["S3911 S3910 implies chi(D^n_7) ≥ c (n / log n)^(7/3), hence S0622 and S0023"]:::proved
-  S3912["S3912 Leader-pair layer slicing at k = 7 on pieces of depth at least 3"]:::proved
+  S3911["S3911 S3910 implies chi(D^n_7) ≥ c (n / log n)^(7/3), hence S0622 and S0023"]:::refereed
+  S3912["S3912 Leader-pair layer slicing at k = 7 on pieces of depth at least 3"]:::refereed
   S3913["S3913 Conditional rank bound from pair-eliminated slicing with Ov_mu+1 of depth at least 3"]:::refereed
   S3920["S3920 Shifted-cutoff setting - closure threshold, admissible shift, defect locus, 3-cell branches and hulls"]:::refereed
   S3921["S3921 Component root shift is admissible and every admissible defect locus lies in Ov2(H_top) and Ov3(H_deep)"]:::refereed
@@ -1487,30 +1487,30 @@ graph LR
   S3951["S3951 Syndrome rank gives the exact codimension in a sunflower subflat of a flat missing all petals"]:::refereed
   S3952["S3952 A flat missing all petals meets the weight-3 shell of a sunflower subflat in at most max abc points"]:::refereed
   S3953["S3953 Support of the cell polynomial on a sunflower subflat and on its codimension-2 outside subflats"]:::refereed
-  S3954["S3954 Sunflower dimension ceiling, one downward step, with supersets bounded by some d at least T_*"]:::proved
+  S3954["S3954 Sunflower dimension ceiling, one downward step, with supersets bounded by some d at least T_*"]:::refereed
   S3955["S3955 A subset of the layer with matching number nu has size at most k nu D_{k-1} of its hull dimension"]:::refereed
   S3956["S3956 Two disjoint pairs cover a cell by translates of codimension-2 punctures from the external index set"]:::refereed
-  S3957["S3957 Cell capacity bounded by the minimum of the hull, swap, matching and Erdos-Rado bounds"]:::proved
+  S3957["S3957 Cell capacity bounded by the minimum of the hull, swap, matching and Erdos-Rado bounds"]:::refereed
   S3958["S3958 Completions of a (k'-1)-subset in the reduced layer hull form one hull swap class minus the subset"]:::refereed
   S3959["S3959 Variable-support Steiner degree-drop bound for the k-layer of an affine flat"]:::refereed
-  S3960["S3960 The ambient free cone on the layer hull is one swap class or splits into singletons"]:::proved
+  S3960["S3960 The ambient free cone on the layer hull is one swap class or splits into singletons"]:::refereed
   S3961["S3961 RREF information-set joint incidence law on the top two slices of the reduced layer hull"]:::refereed
   S3962["S3962 Free-cone-free hull layer bound in reduced form D_{k'-1}(d) + (s_max - 1)/k' binom(d, k'-1)"]:::refereed
-  S3963["S3963 Free-cone-free hull layer bound in outer form D_{k-1}(d) + (s_max - 1)/k binom(d, k-1)"]:::proved
+  S3963["S3963 Free-cone-free hull layer bound in outer form D_{k-1}(d) + (s_max - 1)/k binom(d, k-1)"]:::refereed
   S3964["S3964 Multi-way hull meet monotonicity for active cells"]:::refereed
   S3965["S3965 Hull zero-support even-swap subflat chain and singleton layer pinning"]:::refereed
   S3966["S3966 Swap-multiplicity cap for active cells with the relative-phase cutoff raised by 3(m-1)"]:::refereed
   S3967["S3967 Active-cell degree-drop bound on A_T cap Lambda_k and on the in-layer cell hull under the swap cap"]:::refereed
-  S3968["S3968 Downward-induction hull dimension cutoff with relative-phase degree, raised by 3(m-1)"]:::proved
+  S3968["S3968 Downward-induction hull dimension cutoff with relative-phase degree, raised by 3(m-1)"]:::refereed
   S3970["S3970 phantom clusters, phantom-reduced sets, effective local phase rank and unit indicators"]:::refereed
   S3971["S3971 Disjoint phantom subcluster deletion on a subflat of an intersection flat"]:::refereed
   S3972["S3972 Effective phase-rank basis inside the cell with non-zero coefficients"]:::refereed
   S3973["S3973 Effective phase rank chain of bounds and zero criterion"]:::refereed
-  S3974["S3974 Greedy decomposition of a cell into global phantom clusters and a globally phantom-free core"]:::proved
-  S3975["S3975 Extinction of cells of effective phase rank 0 and 1"]:::proved
-  S3976["S3976 Nested global phantom clusters differ by at least two pieces with even top shell"]:::proved
+  S3974["S3974 Greedy decomposition of a cell into global phantom clusters and a globally phantom-free core"]:::refereed
+  S3975["S3975 Extinction of cells of effective phase rank 0 and 1"]:::refereed
+  S3976["S3976 Nested global phantom clusters differ by at least two pieces with even top shell"]:::refereed
   S3977["S3977 Support law for effective phase rank 1 and 2 on any subflat with complex coefficients"]:::refereed
-  S3978["S3978 Deep pair lock on a phantom-reduced two-element core at depth e_sh + 3"]:::proved
+  S3978["S3978 Deep pair lock on a phantom-reduced two-element core at depth e_sh + 3"]:::refereed
   S3979["S3979 Two-circle classification of three-term phantom relations on an affine flat with corrected coefficient lock"]:::refereed
   S3980["S3980 Unit-modulus and unit-valuation indicators have relative-phase degree and agree with the layer on the punctured cell"]:::refereed
   S3981["S3981 Unit-modulus indicator vanishes on phantom subflats of single-step, phantom-difference and odd-top-shell type"]:::refereed
@@ -1518,33 +1518,33 @@ graph LR
   S3983["S3983 Residual phantom deletion in the pair-collapsed deep web and discrepancy drop-out"]:::refereed
   S3984["S3984 A residual phantom-reduced core of size one empties the punctured deep cell"]:::refereed
   S3985["S3985 Residual phantom-reduced core of size two forces equal depth, and anti-alignment from depth e_sh + 5"]:::refereed
-  S3986["S3986 Phantom-reduced layer count over active cells with hull dimensions"]:::proved
+  S3986["S3986 Phantom-reduced layer count over active cells with hull dimensions"]:::refereed
   S3987["S3987 Anchor nullvector law and unit indicators on a parity sub-hull for an arbitrary expansion of the cell sum"]:::refereed
-  S3990["S3990 Full-support vanishing or a forced low-codimension proper subflat on a coordinate subcube"]:::proved
-  S3991["S3991 Three-way split of a proper subflat of a coordinate subcube"]:::proved
+  S3990["S3990 Full-support vanishing or a forced low-codimension proper subflat on a coordinate subcube"]:::refereed
+  S3991["S3991 Three-way split of a proper subflat of a coordinate subcube"]:::refereed
   S3992["S3992 Free-cone and non-free slice identities on intersection flats of a coordinate subcube"]:::refereed
   S3993["S3993 Three-regime partition of an overlap set and the free-cone overlap bound on a coordinate subcube"]:::refereed
-  S3994["S3994 Shifted-cone and weight-at-least-2 rest overlap bounds on a coordinate subcube"]:::proved
+  S3994["S3994 Shifted-cone and weight-at-least-2 rest overlap bounds on a coordinate subcube"]:::refereed
   S3995["S3995 Proper-subflat cell invariance and zero-support kernel on a coordinate subcube"]:::refereed
-  S3996["S3996 Downward-induction swap-dimension and free-cone cap on a coordinate subcube"]:::proved
+  S3996["S3996 Downward-induction swap-dimension and free-cone cap on a coordinate subcube"]:::refereed
   S3997["S3997 Phantom-resetting free-cone subcube cascade"]:::refereed
   S3998["S3998 Cascade exactness and deletion banking above the threshold"]:::refereed
   S3999["S3999 Terminal free-cone depletion and adaptive ratio law for the subcube cascade"]:::refereed
   S4000["S4000 Pauli contraction of the Dicke layer and of a unit-entry stabilizer vector"]:::refereed
   S4001["S4001 Odd-k single-piece even-swap contraction on a coordinate subcube"]:::refereed
   S4002["S4002 Odd-k code-cluster even-swap contraction on a coordinate subcube"]:::refereed
-  S4003["S4003 Affine directional derivative of a Pauli contraction on a full-support phase"]:::proved
-  S4004["S4004 Bidirectional self-reduction recurrence for Dicke decompositions"]:::proved
-  S4005["S4005 Swap-contraction trigger from a small free cone on a low-codimension subflat"]:::proved
+  S4003["S4003 Affine directional derivative of a Pauli contraction on a full-support phase"]:::refereed
+  S4004["S4004 Bidirectional self-reduction recurrence for Dicke decompositions"]:::refereed
+  S4005["S4005 Swap-contraction trigger from a small free cone on a low-codimension subflat"]:::refereed
   S4006["S4006 Three-regime slicing inequality on a core-regular coordinate subcube"]:::refuted
   S4007["S4007 Terminal-subcube rank inequality for the adaptive cascade under a non-free rest bound"]:::refuted
   S4010["S4010 Layer-cell setting - puncture union, upward flat, cell exponent, half-density threshold"]:::refereed
   S4011["S4011 Hybrid support bound on every flat of a cell and b*(T,F) as cell exponent"]:::refereed
   S4012["S4012 k-independent puncture bound and no unpunctured subflat above the exponent on singleton-pinned flats"]:::refereed
-  S4013["S4013 Forced low-codimension cut rank on a flat of a cell under a small layer section"]:::proved
+  S4013["S4013 Forced low-codimension cut rank on a flat of a cell under a small layer section"]:::refereed
   S4014["S4014 Punctures of the layer-cell hull have codimension at least 2 and a dual flat of separating hyperplanes"]:::refereed
   S4015["S4015 Kraft bound on subflats of the layer-cell hull with core-reduced layer term"]:::refereed
-  S4016["S4016 Pivot-pinned outside-layer subflat of the hull carrying the full cell support"]:::proved
+  S4016["S4016 Pivot-pinned outside-layer subflat of the hull carrying the full cell support"]:::refereed
   S4017["S4017 Deep 3-cell Phi_123 vanishing at zeros of the cell sum and dichotomy on hull subflats"]:::refereed
   S4018["S4018 Deep 3-cell support exponents 3 at gap 1 and 2 at gap at least 2 on hull subflats"]:::refereed
   S4019["S4019 Deep 4-cell hierarchies and linear parity lock on the layer-cell hull"]:::refereed
@@ -1553,9 +1553,9 @@ graph LR
   S4022["S4022 Downward cutoffs with deep exponents and hull-dimension pruning of deep cells"]:::refereed
   S4023["S4023 k-independent dimension pruning of singleton-pinned hull flats and hull bound without D_k"]:::refereed
   S4024["S4024 Terminal cell cap on a flat punctured only by low pieces"]:::refereed
-  S4025["S4025 Punctures of an overlap-clean hull are pairwise disjoint with Kraft sum below 1"]:::proved
+  S4025["S4025 Punctures of an overlap-clean hull are pairwise disjoint with Kraft sum below 1"]:::refereed
   S4026["S4026 Gap at least 3 on a deep 3-cell - antialigned leader pair and exact depth of the coefficient difference"]:::refereed
-  S4027["S4027 Gap 2 on a deep 3-cell - the third phase class is decided by r_1 minus r_2 modulo varpi"]:::proved
+  S4027["S4027 Gap 2 on a deep 3-cell - the third phase class is decided by r_1 minus r_2 modulo varpi"]:::refereed
   S4028["S4028 Gap 1 on a deep 3-cell - shell sum formula and third phase lock modulo varpi squared"]:::refereed
   S4029["S4029 Six-formula lock of the third coefficient on deep 3-cells modulo varpi to the power minus e_3 plus 2"]:::refereed
   S4030["S4030 Active-cell Kraft covering law and low-codimension partner on flat-closed cells"]:::refereed
@@ -1567,54 +1567,54 @@ graph LR
   S4044["S4044 Additive outer-branch-free bound over a tree of flats whose nodes pay M at cost D_k(T*)"]:::refereed
   S4045["S4045 Coordinate subcube with congruent full sector of depth at most 2 forces M ≥ delta C(n_Q, k) / D_k(T*)"]:::refereed
   S4046["S4046 Three-regime slicing on a coordinate subcube with the full-support sector paid"]:::refereed
-  S4047["S4047 Terminal-subcube rank inequality for the adaptive cascade with the full-support sector paid"]:::proved
+  S4047["S4047 Terminal-subcube rank inequality for the adaptive cascade with the full-support sector paid"]:::refereed
   S4060["S4060 Web closure slicing - a high web equal to the layer off low flats and E gives C(n,k) ≤ sum D_k(dim F) + h_E(k)"]:::refereed
   S4061["S4061 Spanning-tree codimension drop for an intersection of affine flats"]:::refereed
   S4062["S4062 Conditional near-dimension bound from a Hilbert bound on the deep 3-overlap, rate (n/log n)^k"]:::refereed
   S4063["S4063 Conj - after modifying an optimal decomposition by O(n^2) states, the deep 3-overlap has Hilbert function at most (1 - delta) C(n,k)"]:::open
   S4064["S4064 Pair-web slicing with an overlap cover at any threshold up to a_N + ceil(7k/2), and the k = 5 conditional"]:::refereed
-  S4065["S4065 Shell-stratified conditional bound |L| ≥ delta C(n,k) / D_k(T_*) with the capacity of S0041"]:::proved
+  S4065["S4065 Shell-stratified conditional bound |L| ≥ delta C(n,k) / D_k(T_*) with the capacity of S0041"]:::refereed
   S4066["S4066 Hull-compressed 3-overlap slicing with the off-layer Hilbert term paid"]:::refereed
   S4070["S4070 Real and imaginary parts decouple on a mod-2 fibre of a single flat"]:::refereed
   S4071["S4071 Z4-character pullback of a stabilizer state on the mod-2 image is a stabilizer state on the flat"]:::refereed
   S4080["S4080 Deep 3-cells off U_≤T* - 2+1 hierarchy, gap-delta phase atoms at every e_3, and the gap-1 sign lock without a density claim"]:::refereed
   S4081["S4081 Outside-layer exact 3-cell vanishing, gap cap delta in {1,2}, and mixed-layer cap e_3 ≤ 2, e_1 ≤ 4 with range e_3 ≥ -1"]:::refereed
-  S4082["S4082 Pair-triple and 4-web layer slicing at mu_0 = 3, 4 off U_≤T* with the layer-size a_N, and the conditional on the Hilbert bound"]:::proved
+  S4082["S4082 Pair-triple and 4-web layer slicing at mu_0 = 3, 4 off U_≤T* with the layer-size a_N, and the conditional on the Hilbert bound"]:::refereed
   S4090["S4090 Universal RREF pivot bound on layer sections and outside-layer cell density with the term 2^min(d,T*)"]:::refereed
   S4091["S4091 Reed-Muller dense-cell extension to the full flat, with the collapse stated in L_S(V_T) and by the Smith ceiling"]:::refereed
   S4092["S4092 Downward-induction carry pruning with the Smith ceiling and full-web outside-layer cell vanishing"]:::refereed
-  S4093["S4093 General-mu0 2-adic truncated cell slicing with Smith ceiling 5 at mu0 = 4"]:::proved
+  S4093["S4093 General-mu0 2-adic truncated cell slicing with Smith ceiling 5 at mu0 = 4"]:::refereed
   S4100["S4100 Quotient-syndrome clique-biclique classification of second-layer sections, with the D_2 tail corrected"]:::refereed
   S4101["S4101 Exact layer-hull dimension d^(2)(A), active-support compression, and block subflats in A or its hull"]:::refereed
   S4102["S4102 Residual layer points lie in the hull-clipped flat (what stands of S2543)"]:::refereed
   S4103["S4103 Sinha-Lovitz full-support rank, extent barrier and single-flat sparsity on Dicke layers, corrected"]:::refereed
   S4104["S4104 High-deep truncated cell and affine-phase-cell layer slicing for all mu_0 ≥ 1 with true Smith ceilings"]:::refereed
   S4110["S4110 Krawtchouk dual-bias layer bound, Parseval column-class second moment, and codimension-bias dichotomy with the boundary case corrected"]:::refereed
-  S4111["S4111 Decoupled column-class layer bound on intersection flats and the heavy-triple dimension sum"]:::proved
-  S4112["S4112 Code merging of a phase-compatible flat pair and the quarter Kraft bound on a layer-free pure 2-cell"]:::proved
+  S4111["S4111 Decoupled column-class layer bound on intersection flats and the heavy-triple dimension sum"]:::refereed
+  S4112["S4112 Code merging of a phase-compatible flat pair and the quarter Kraft bound on a layer-free pure 2-cell"]:::refereed
   S4113["S4113 Outside-layer protrusion of free-cone and even-swap subcubes, exact counts and the degree floor"]:::refereed
   S4114["S4114 Direct RREF low-dimension cell cover and valuation-free full-web Boolean Mobius pruning at T0 = 3(mu0-1) + k + aN, cell form"]:::refereed
   S4115["S4115 Pair-eliminated general-mu0 2-adic layer slicing with the Mobius web on H_deep, starting at multiplicity 3"]:::refereed
-  S4116["S4116 Necessary conditions on 3-cells of H_≥3, codimension drop for low intersection flats, and fixed-k bounds at mu0 = 2, 3 with the family on H_deep"]:::proved
+  S4116["S4116 Necessary conditions on 3-cells of H_≥3, codimension drop for low intersection flats, and fixed-k bounds at mu0 = 2, 3 with the family on H_deep"]:::refereed
   S4117["S4117 Shifted-cutoff component collapse eliminating shallow-e_3 and mixed-layer 3-cells, with the slicing threshold at a_N"]:::refereed
-  S4118["S4118 Leader-pair three-shell restriction and equal-valuation pair subsumption on deep 3-cells"]:::proved
+  S4118["S4118 Leader-pair three-shell restriction and equal-valuation pair subsumption on deep 3-cells"]:::refereed
   S4119["S4119 Zero-penalty phantom-hub deletion, slicing on the hub at the ambient threshold, and incremental degree reset"]:::refereed
   S4120["S4120 Top-shell pair-vanishing criterion and three-branch classification, corrected Branch C"]:::refereed
-  S4121["S4121 Small-E_max closure with rate (n/log n)^k and degree-2 carry polynomial on high cells"]:::proved
+  S4121["S4121 Small-E_max closure with rate (n/log n)^k and degree-2 carry polynomial on high cells"]:::refereed
   S4122["S4122 Modulo-varpi^3 deep 4-cell classification with dual parity laws and 2+2 lower-pair lock on the deep cell"]:::refereed
-  S4123["S4123 Subflat dimension and codimension-drop dichotomy for gap-1 and gap-2 3-cells, corrected sign lock and range"]:::proved
-  S4124["S4124 Phase alignment on flats inside deep 3-cells and degree-5 Reed-Muller slice vanishing"]:::proved
+  S4123["S4123 Subflat dimension and codimension-drop dichotomy for gap-1 and gap-2 3-cells, corrected sign lock and range"]:::refereed
+  S4124["S4124 Phase alignment on flats inside deep 3-cells and degree-5 Reed-Muller slice vanishing"]:::refereed
   S4130["S4130 Degree-2 cut-out and free-cone collapse versus lower-shell incidence on 1-, 2-, 3-cells, corrected side condition"]:::refereed
   S4131["S4131 Weight-1 and weight-2 shell structure of flats and odd-leader free-cone Kraft law, corrected forms"]:::refereed
-  S4132["S4132 Deep 2-cell and 3-cell free-cone dichotomy on Q_0(A_T) with explicit congruence locus"]:::proved
+  S4132["S4132 Deep 2-cell and 3-cell free-cone dichotomy on Q_0(A_T) with explicit congruence locus"]:::refereed
   S4133["S4133 Even-swap coset Kraft inequality and forced column-class splitting, corrected deep 2-cell bound"]:::refereed
   S4134["S4134 Downward-induction zero-support kernel and max-column-class cap, with layer bound in T_* and log M"]:::refereed
   S4135["S4135 Capped check of Z4 lower-shell reconstruction and degree-2 lower-shell counts, scope corrected"]:::proved
-  S4140["S4140 Punctured-flat local Sinha-Lovitz bound under a sign guard and sharpened downward cell pruning with the deep clause capped at level 130"]:::proved
+  S4140["S4140 Punctured-flat local Sinha-Lovitz bound under a sign guard and sharpened downward cell pruning with the deep clause capped at level 130"]:::refereed
   S4141["S4141 Affine-hull codimension-1 peeling, deep 3-cell top-pair phase lock, and quarter-flat forcing with the shallow-piece branch corrected"]:::refereed
   S4142["S4142 Hull-subflat Kraft inequality and single-step downward hull pruning for flats meeting the outside region"]:::refereed
   S4143["S4143 Seven constraints on deep 3-cells of the cutoff-2 discrepancy locus, with sized symplectic dichotomy and hull pruning"]:::refereed
-  S4144["S4144 Hull pivot-pinned subflat forcing with zero-support swap flat and free-cone subcube facts"]:::proved
+  S4144["S4144 Hull pivot-pinned subflat forcing with zero-support swap flat and free-cone subcube facts"]:::refereed
   S4145["S4145 Computational check of point-anchored Grassmannian slicing, relative-phase degree bounds, linear top-pair locks, and threshold tables"]:::proved
   S4146["S4146 Numerical check of layer-hull parity, free-cone vanishing, distance-4 quotient code, sunflower weights, and pivot-pinned outside subflats"]:::proved
   S4147["S4147 Polylogarithmic carry-cutoff bound for D_k(T_*) and linear-in-L layer slicing at shallow cutoff zero"]:::refereed
@@ -1623,23 +1623,23 @@ graph LR
   S4152["S4152 Universal 3-cell quadric-atom exclusion and isotropic dimension drop for almost pure 3-cells"]:::refereed
   S4153["S4153 Fixed-k outside-layer 4-overlap protrusion versus isotropy dimension drop on 3-cells with the corrected range of c"]:::refereed
   S4154["S4154 Exponential isotropic subflat-cover lower bound for non-flat quadric complements on deep intersections"]:::refereed
-  S4155["S4155 Merged-code bound, Lagrangian splitting and isotropic cover count on equal-depth deep intersections"]:::proved
+  S4155["S4155 Merged-code bound, Lagrangian splitting and isotropic cover count on equal-depth deep intersections"]:::refereed
   S4156["S4156 Codimension-1 puncture immunity of odd affine sums and codimension-2 law on hulls of subsets of a punctured cell"]:::refereed
   S4157["S4157 Script checks of sunflower protrusion, reconstruction multiplicities, hyperplane immunity and Z4 phase laws at k = 3 and k = 5"]:::proved
   S4160["S4160 Telescoping coset split on a subflat - partition, outer annihilation, inner full-support merging"]:::refereed
   S4161["S4161 Even-swap parity subcube restriction - exact layer slice and vanishing or forcing dichotomy"]:::refereed
-  S4162["S4162 Greedy core-regular refinement of a heavy hub and leaf count of a telescoping coset tree"]:::proved
+  S4162["S4162 Greedy core-regular refinement of a heavy hub and leaf count of a telescoping coset tree"]:::refereed
   S4163["S4163 Intra-fibre saturation exponent bound and transversal singleton-fibre subflats, corrected"]:::refereed
   S4170["S4170 2-adic closure at k ≥ 2 with the exact threshold and an exceptional set, and the twisted Gauss-sum lemma"]:::refereed
   S4171["S4171 polynomial rigidity of flats on a layer, sharpened coverage, and the dimension-coverage class at k ≥ 3"]:::refereed
   S4180["S4180 Smith bounds (corrected S0103): e_min(V,t) ≤ a_max(V) ≤ l(V) = min v(det E[X,B]), Hadamard over nonsingular minors only, ≤ M log2 M; zero iff rho_2(V) = M"]:::refereed
   S4181["S4181 rank 2 (corrected S0110): depth ≤ 2 in the pair; distinct flats 0; lambda non-constant R/varpi; constant times (-1)^q with q non-affine R/varpi^2, level set q=c flat iff q+c+1 is a product of two affine functions; affine q gives e_min 0"]:::refereed
   S4190["S4190 classification of 2-way cells for 0/1 targets with the corrected depth-0 family and phases"]:::refereed
-  S4191["S4191 classification of 3-way cells at depth at least 1 for 0/1 targets with the true Regime II valuations"]:::proved
+  S4191["S4191 classification of 3-way cells at depth at least 1 for 0/1 targets with the true Regime II valuations"]:::refereed
   S4192["S4192 Punctured-flat Gram identity and bound and odd-|T| ceiling on non-flat cells, without the claims on k and r = 1"]:::refereed
-  S4193["S4193 AGL_k(F_2) x mu_4 tensor normal form of full-support stabilizer functionals and factored-contraction descent"]:::proved
-  S4194["S4194 three real quadratic phases on one flat, rigid iff pairwise rigid, and every full-support ray lies in a pair span"]:::proved
-  S4195["S4195 S0727 (layer exchange depth ≤ 2) implies the goal with exponent 3 - eps, S0624, S1125, and chi(T^m) = 2^(Omega(m / log m)), with the k = 2 threshold corrected for general e"]:::proved
+  S4193["S4193 AGL_k(F_2) x mu_4 tensor normal form of full-support stabilizer functionals and factored-contraction descent"]:::refereed
+  S4194["S4194 three real quadratic phases on one flat, rigid iff pairwise rigid, and every full-support ray lies in a pair span"]:::refereed
+  S4195["S4195 S0727 (layer exchange depth ≤ 2) implies the goal with exponent 3 - eps, S0624, S1125, and chi(T^m) = 2^(Omega(m / log m)), with the k = 2 threshold corrected for general e"]:::refereed
   S4196["S4196 cell-closure layer bound with the exponent at mu = 4 corrected to 5, forcing deep multiplicity ≥ k/(2+eps)"]:::refereed
   S4200["S4200 closed route, pi-adic level relations and level counting for 0/1 targets; depth ≤ 1 forces r ≥ rho_2; at k = 2 the counts are met by r = n/2 + O(log n) at depth 2 or 3 and by O(n^(2^(1 - floor(D/2)))) at depth D; optimal decompositions at five cells have depth ≥ 2"]:::proved
   S4201["S4201 chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among the cells with 1 ≤ k ≤ n/2 and n - k ≤ 7 [Lean partial]"]:::proved
@@ -1698,6 +1698,83 @@ graph LR
   S4301["S4301 octant product probes and the two-parameter law log2 xi(D^n_k) = Theta(min(k, n-k) log2(2n / min(k, n-k))) for (n,k) other than (2,1), with the true ranges"]:::refereed
   S4302["S4302 Direct tower-free cell cardinality and layer-drop capacity bounds via Erdos-Rado, with the true chain in the weight-3 puncture bound"]:::refereed
   S4303["S4303 weight-shifted subcube projection boost without magic-state multiplicativity, and the black-box extent cap at fixed k"]:::refereed
+  S4310["S4310 single-protrusion quadric chains have lattice depth ≤ 2, with target half a sum of two stabilizer states of V"]:::refereed
+  S4311["S4311 cone inequality at a layer point for any decomposition, and a high piece of negative valuation in the cone of a point off cl_5(U)"]:::refereed
+  S4312["S4312 Subflat-puncture character-collision theorem for characters with distinct linear parts, with the mode identity corrected"]:::refereed
+  S4313["S4313 Multi-subflat block-Walsh puncture theorem with orthogonality where needed, and transverse odd-coset zero-loss law"]:::refereed
+  S4314["S4314 tower shape of a cheap rank-attaining decomposition on the full cube, for epsilon ‹ 3, epsilon' › epsilon/5 and n large"]:::refereed
+  S4315["S4315 Bevins 2026 - word-rank recursion R_(k+4) ≤ 8 R_k for the face-centre dictionary, hence c_F ≤ 3/8"]:::refereed
+  S4316["S4316 sfc(delta_{n,k}) = O_k(log n), so a bound valid for arbitrary Phi certifies at most O_k(log n)"]:::refereed
+  S4317["S4317 padding barrier corrected - the cell cover is intrinsic, n hyperplanes make cells points, the cell goal matches the lower bound up to a shift of n, padding forces K ≥ 3"]:::refereed
+  S4318["S4318 Lambda+ (straightening) route is Bravyi-Gosset-hard even target-relative, with the exact extent xi(T)^m"]:::refereed
+  S4320["S4320 Cells on a flat with congruent full sector - one proper piece is empty, two proper pieces cancel, pair and triple hubs jump to Ov_5 and Ov_6"]:::refereed
+  S4321["S4321 High leader pair with a realized third piece - regular pair hub or a proper piece of low relative codimension"]:::refereed
+  S4322["S4322 Slicing on a flat at every full-support rank when the congruent sum has low digit degree"]:::refereed
+  S4323["S4323 Extensions of a triple subflat - two parity sectors of equal dimension, relative codimension jump, selected hub"]:::refereed
+  S4324["S4324 A high common core on a triple subflat excludes residual 4-atoms, and the diagonal indicator identity off Ov_5"]:::refereed
+  S4325["S4325 Slicing on a flat at the a_max threshold raised by the ray codimension bound, every rank"]:::refereed
+  S4330["S4330 Sum over hubs of the factor-M-free Erdos-Rado bound, with the further flat ranging over all of H"]:::refereed
+  S4331["S4331 Two parity locks on a deep 4-cell with leader gap at least 2, and no Hadamard atom there"]:::refereed
+  S4332["S4332 Reduced top-level flats for locked 4-cells - slicing inequality and cap T_*(e_sh+2)+Delta_4+1"]:::refereed
+  S4333["S4333 Dimension caps of residual m-cells at every mu_0 ≤ 8 with the real Smith ceiling, capacity inequality and conditional rank bound"]:::refereed
+  S4334["S4334 Low-pair residual inequality - low flats, M^2 pair flats, high-pair residual cells, Ov_5, at every k"]:::refereed
+  S4335["S4335 A Hadamard atom of a 4-cell has equal depths or all depths at most e_sh+2"]:::refereed
+  S4340["S4340 One-term discrepancy and one ambient flat on every atom of a Type 2+1+1 cell, boundary shells included"]:::refereed
+  S4341["S4341 Leader ratio is constant on atoms of Type 2+1+1 and Type 2+2 cells, and among cells meeting H_top Hadamard atoms occur only in Type 4 at depth e_sh+3 or e_sh+4"]:::refereed
+  S4342["S4342 Shifted telescoped web on 3-atoms and 4-atoms, exact off the unclean low atoms and the unclean part of Ov5"]:::refereed
+  S4343["S4343 Layer slicing inequality for the shifted telescoped web - low unclean 3-atoms and 4-atoms and the unclean part of Ov5"]:::refereed
+  S4344["S4344 Fourth-piece shell lock on all branches of a top triple, and exclusion of pure 3-cell and 4-cell on the primary branch"]:::refereed
+  S4345["S4345 Chain cascade on cells with one leader pair and a strictly decreasing tail - phase lock, single shallow term, parity injectivity"]:::refereed
+  S4346["S4346 Pair collapse on tiered 2+2+...+2 deep cells on all phase slices, with even top multiplicity of effective depths"]:::refereed
+  S4347["S4347 Layer indicator is constant on any full-web slice with fixed relative phases, and on full-web deep 2-cells at e_sh = 0"]:::refereed
+  S4350["S4350 Low pairs and low triples absorb the residual atoms of the shifted telescoped web"]:::refereed
+  S4351["S4351 Pruned slicing for the shifted web - quartic bound when O is empty, on-layer form, and the empty-top case"]:::refereed
+  S4352["S4352 Pruned 2-3-4 slicing at k = 5 with cutoffs a_sharp+12 and a_sharp+17 and a quadratic budget"]:::refereed
+  S4353["S4353 Pruned 2-3-4 slicing at k = 7 with cutoffs a_sharp+17 and a_sharp+24 and a cubic budget"]:::refereed
+  S4354["S4354 A web exact off E restarts as a decomposition with singletons, and the inequality for a second cutoff step"]:::refereed
+  S4355["S4355 Ambient rank-one piece on chain cells at every p, with depth at most e_sh for a shift of shallow difference"]:::refereed
+  S4356["S4356 Gap-one sign lock on Type 2+1+1 cells - parity of the third phase, sign fixed by the parity of the fourth, sharp floor"]:::refereed
+  S4360["S4360 Ambient telescoping high-cell web on relative-phase subflats and its slicing inequality"]:::refereed
+  S4361["S4361 Certificate polynomial slicing on flats of a parity sub-hull with the visible pieces defined by the certificate"]:::refereed
+  S4362["S4362 Certificates of degree 1 or 2 on deep 3-cells and 4-cells with explicit lock bits"]:::refereed
+  S4363["S4363 M-free dimension bound for parity sub-hulls without visible pieces and the working-dimension table at k in {3, 5, 7}"]:::refereed
+  S4364["S4364 Leafwise affine form of the leader-pair lock on a maximal isotropic foliation"]:::refereed
+  S4365["S4365 Four-term unit-pivot shift identity on a set with locked relative phases"]:::refereed
+  S4366["S4366 Directional-derivative splitting of a corank-1 sign relation and the exact quantifier of the weight drop"]:::refereed
+  S4370["S4370 Smith form of rank-7 dual sets by hand and corank-1 congruence closure at M=8"]:::refereed
+  S4371["S4371 Single-flat fibre factorization, true real Smith ceilings through M=8, and the proved cases of the log law"]:::refereed
+  S4372["S4372 Corank-1 fibre with a weight-2 or weight-4 relation and complementary Smith exponent at most 2 gives a_max at most 6"]:::refereed
+  S4373["S4373 Single-flat log law at M=6 reduces to families with trivial joint radical"]:::refereed
+  S4374["S4374 Pfaffian symbol of a congruence between Clifford phases on a flat"]:::refereed
+  S4375["S4375 An integral combination of two independent differences of mu_4 functions has depth at most 4"]:::refereed
+  S4376["S4376 Single-flat log law at M=6 with a rank-4 fibre of four distinct non-Hadamard columns"]:::refereed
+  S4377["S4377 A pair of phases with character ratio needs no bound on its own coefficients"]:::refereed
+  S4380["S4380 The 21 absolute profiles of primitive nullvectors of rank-6 sign sets at M=7"]:::refereed
+  S4381["S4381 Exactly nine profiles of S4380 have a rank-6 quadratic realisation"]:::refereed
+  S4382["S4382 Smith exponents of a 6x6 sign block at M=7 are at most 2 unless the nullvector has weight 2 or 4"]:::refereed
+  S4383["S4383 Corank-1 closure at M=7 for the three realisable Class II profiles"]:::refereed
+  S4390["S4390 Exact variational octant phase transition at (3-sqrt(3))/4 for Dicke stabilizer extent, with corrected values"]:::refereed
+  S4391["S4391 Closure of the rank-extent dynamic programs - log2 S_DP(t) ≤ 2 sqrt(2) sqrt(t log2(2t)) and log2 B_DP(t) ≤ 4 sqrt(t log2(2t))"]:::refereed
+  S4392["S4392 Dicke stabilizer rank lower bounds from the octant extent with constant 16, corrected rates and four hand-checked finite values"]:::refereed
+  S4393["S4393 Weyl flag support codimension on full-support phases - support is a coset of (D rad)^perp, cap, and exact one-step healing"]:::refereed
+  S4394["S4394 Full-support extent obeys the dynamic program B_DP, constant 4 unconditionally, and constant 2 sqrt(2) on Regime I/II elimination runs"]:::refereed
+  S4400["S4400 top-shell components of an R-valued sum are pinned or carry an exact unit relation, no independence assumed"]:::refereed
+  S4401["S4401 on support-preserved Walsh slices the cell graph is constant, and each top-shell component is pinned or its twisted pieces satisfy an exact unit relation"]:::refereed
+  S4402["S4402 Example K at every L ≥ 3 - a 0/1 chain vector of depth 2L+2 with a lift in V that collapses B^0 and shifts levels 1 and 2"]:::refereed
+  S4403["S4403 under support preservation every deep two-strand lift in V is lossy - chi(c) ‹ 4L+2 for every gamma"]:::refereed
+  S4404["S4404 Example K-prime - a depth-8 chain vector with gamma = 1 and values in {0,1,2} has a lift in V through the all-ones functional on one ancilla"]:::refereed
+  S4405["S4405 a block of a deep lift with a quiet point in each atom is degenerate, so a lossless lift needs foreign pieces on almost every block"]:::refereed
+  S4410["S4410 a cluster whose sum is constant on the cells of a flat is replaced by 1 + d states, and by 1 state when the corrections merge into bridge pieces"]:::refereed
+  S4411["S4411 affine fibre maps on flats glue to one affine section under a hull condition, and the lift pulls back to a 0/1 vector with the same coefficients"]:::refereed
+  S4412["S4412 rank-attaining 0/1 targets on loopy cluster hypergraphs without mixed footprints have e(B,t) ≤ 2 log2 M, with block doubling along levels"]:::refereed
+  S4413["S4413 a 0/1 lift whose affine pullback is a rank-attaining loopy cluster hypergraph without mixed footprints has coefficient depth at most 2 log2 M"]:::refereed
+  S4420["S4420 Pattern-complete cells in the cell-closure exponent, by ordered subtraction"]:::refereed
+  S4421["S4421 Pair-web slicing at threshold a + ceil(7k/2) for every a ≥ min(k, a_N), and the k = 2, 3 bounds"]:::refereed
+  S4422["S4422 Subflat slicing with the full sector paid at isolating dimension k, and the hub-tree bounds up to a_full ≤ 2 a_N / k"]:::refereed
+  S4430["S4430 tower shape off U of a cheap rank-attaining decomposition, for epsilon ‹ 3, epsilon' › epsilon/5, n large - Smith bounds on minimal-depth solutions, rank-attaining carries on the actual coefficients"]:::refereed
+  S4431["S4431 weighted restricted spectral frame - a stabilizer span captures at most the low coverage, plus H/(N tau), plus the capture of the eigendirections of K below tau"]:::refereed
+  S4440["S4440 Q - in an optimal decomposition of a Dicke state, must the relative quadratic part of a large overlap vanish"]:::open
+  S4441["S4441 Q - does the logarithmic depth bound of S4412 survive mixed footprints, without hypothesis NM"]:::open
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -2343,6 +2420,7 @@ graph LR
   S0056 -.-> S0174
   S0057 -.-> S0174
   S0106 -.-> S0174
+  S4430 -.-> S0174
   S0001 --> S0175
   S0041 --> S0175
   S0060 --> S0175
@@ -2927,6 +3005,8 @@ graph LR
   S0004 --> S0361
   S0040 --> S0361
   S4233 --> S0361
+  S0041 --> S0361
+  S4431 --> S0361
   S0046 -.-> S0361
   S0059 -.-> S0361
   S0066 ==> S0361
@@ -5257,6 +5337,7 @@ graph LR
   S0001 --> S1342
   S0302 --> S1342
   S1340 --> S1342
+  S1420 --> S1342
   S0303 -.-> S1342
   S1341 -.-> S1342
   S1346 -.-> S1342
@@ -7031,6 +7112,7 @@ graph LR
   S2260 -.-> S2150
   S2263 -.-> S2150
   S4063 -.-> S2150
+  S4093 -.-> S2150
   S2149 ==> S2150
   S2150 ==> S0622
   S2150 ==> S0023
@@ -7437,6 +7519,8 @@ graph LR
   S1322 -.-> S2283
   S1546 -.-> S2283
   S2183 -.-> S2283
+  S4403 -.-> S2283
+  S4405 -.-> S2283
   S0001 --> S2300
   S1702 -.-> S2300
   S1703 -.-> S2300
@@ -7654,6 +7738,7 @@ graph LR
   S2363 -.-> S2364
   S0622 -.-> S2364
   S2149 -.-> S2364
+  S2880 -.-> S2364
   S0001 --> S2365
   S0303 --> S2365
   S1640 --> S2365
@@ -7897,6 +7982,11 @@ graph LR
   S3791 --> S2465
   S0546 -.-> S2465
   S2107 -.-> S2465
+  S4373 -.-> S2465
+  S4374 -.-> S2465
+  S4375 -.-> S2465
+  S4376 -.-> S2465
+  S4377 -.-> S2465
   S0425 --> S2466
   S0500 --> S2466
   S0544 --> S2466
@@ -7923,10 +8013,10 @@ graph LR
   S0710 --> S2481
   S2100 --> S2481
   S2101 --> S2481
-  S2220 --> S2481
   S2480 --> S2481
   S4192 --> S2481
   S4242 --> S2481
+  S4312 --> S2481
   S1905 -.-> S2481
   S1908 -.-> S2481
   S2107 -.-> S2481
@@ -8031,6 +8121,7 @@ graph LR
   S2485 -.-> S2488
   S4241 -.-> S2488
   S4244 -.-> S2488
+  S4420 -.-> S2488
   S0001 --> S2500
   S0100 --> S2500
   S2100 --> S2500
@@ -8167,6 +8258,7 @@ graph LR
   S0925 -.-> S2510
   S2206 -.-> S2510
   S2506 -.-> S2510
+  S4412 -.-> S2510
   S0001 --> S2520
   S1421 --> S2520
   S1425 -.-> S2520
@@ -8248,6 +8340,7 @@ graph LR
   S0351 -.-> S2544
   S1125 -.-> S2544
   S3832 -.-> S2544
+  S4421 -.-> S2544
   S0047 --> S2545
   S2301 --> S2545
   S2303 --> S2545
@@ -9754,6 +9847,8 @@ graph LR
   S2346 -.-> S2890
   S3891 -.-> S2890
   S3892 -.-> S2890
+  S4422 -.-> S2890
+  S2107 -.-> S2890
   S0100 --> S2900
   S0500 --> S2900
   S0544 --> S2900
@@ -9796,6 +9891,7 @@ graph LR
   S4163 --> S2904
   S2107 -.-> S2904
   S4243 -.-> S2904
+  S4372 -.-> S2904
   S0100 --> S2905
   S0425 --> S2905
   S2165 --> S2905
@@ -10763,7 +10859,6 @@ graph LR
   S2620 --> S3024
   S2880 --> S3024
   S2902 --> S3024
-  S2904 --> S3024
   S3881 --> S3024
   S3797 --> S3024
   S4040 --> S3024
@@ -10804,6 +10899,10 @@ graph LR
   S2346 -.-> S3025
   S2803 -.-> S3025
   S2805 -.-> S3025
+  S4320 -.-> S3025
+  S4321 -.-> S3025
+  S4322 -.-> S3025
+  S4325 -.-> S3025
   S0001 --> S3026
   S0047 --> S3026
   S2363 --> S3026
@@ -11161,6 +11260,12 @@ graph LR
   S4262 --> S3066
   S0023 -.-> S3066
   S2803 -.-> S3066
+  S3693 -.-> S3066
+  S3750 -.-> S3066
+  S3902 -.-> S3066
+  S3903 -.-> S3066
+  S3904 -.-> S3066
+  S3905 -.-> S3066
   S0001 --> S3080
   S0041 --> S3080
   S0047 --> S3080
@@ -12411,6 +12516,8 @@ graph LR
   S0351 -.-> S3225
   S0622 -.-> S3225
   S2149 -.-> S3225
+  S4422 -.-> S3225
+  S2107 -.-> S3225
   S0001 --> S3240
   S0004 --> S3240
   S0041 --> S3240
@@ -12563,6 +12670,9 @@ graph LR
   S0622 -.-> S3265
   S2107 -.-> S3265
   S3103 -.-> S3265
+  S4331 -.-> S3265
+  S4332 -.-> S3265
+  S4335 -.-> S3265
   S0620 --> S3266
   S2943 --> S3266
   S3000 --> S3266
@@ -12586,6 +12696,8 @@ graph LR
   S2107 -.-> S3267
   S3103 -.-> S3267
   S3105 -.-> S3267
+  S3625 -.-> S3267
+  S4323 -.-> S3267
   S2940 --> S3268
   S0622 -.-> S3268
   S2107 -.-> S3268
@@ -12603,6 +12715,7 @@ graph LR
   S0622 -.-> S3269
   S2107 -.-> S3269
   S3103 -.-> S3269
+  S4324 -.-> S3269
   S2940 --> S3270
   S3093 --> S3270
   S3260 --> S3270
@@ -12682,6 +12795,7 @@ graph LR
   S0023 -.-> S3275
   S0045 -.-> S3275
   S0622 -.-> S3275
+  S3625 -.-> S3275
   S0620 --> S3276
   S2940 --> S3276
   S2944 --> S3276
@@ -12694,6 +12808,8 @@ graph LR
   S0045 -.-> S3276
   S0622 -.-> S3276
   S3105 -.-> S3276
+  S4333 -.-> S3276
+  S3624 -.-> S3276
   S0620 --> S3277
   S2940 --> S3277
   S3000 --> S3277
@@ -12705,6 +12821,8 @@ graph LR
   S3844 --> S3277
   S0023 -.-> S3277
   S2107 -.-> S3277
+  S4334 -.-> S3277
+  S4332 -.-> S3277
   S0620 --> S3278
   S3267 --> S3278
   S3269 --> S3278
@@ -12717,6 +12835,7 @@ graph LR
   S0622 -.-> S3278
   S3103 -.-> S3278
   S3273 -.-> S3278
+  S3644 -.-> S3278
   S3260 --> S3279
   S3261 --> S3279
   S3262 --> S3279
@@ -12843,6 +12962,8 @@ graph LR
   S0023 -.-> S3303
   S0622 -.-> S3303
   S3103 -.-> S3303
+  S3626 -.-> S3303
+  S3967 -.-> S3303
   S3104 --> S3304
   S3184 --> S3304
   S3300 --> S3304
@@ -12920,6 +13041,8 @@ graph LR
   S3667 --> S3323
   S3324 -.-> S3323
   S3330 -.-> S3323
+  S4344 -.-> S3323
+  S3663 -.-> S3323
   S3085 --> S3324
   S3320 --> S3324
   S3323 --> S3324
@@ -12935,6 +13058,8 @@ graph LR
   S3931 --> S3325
   S3326 -.-> S3325
   S3331 -.-> S3325
+  S4340 -.-> S3325
+  S4341 -.-> S3325
   S3320 --> S3326
   S3324 --> S3326
   S3325 --> S3326
@@ -12985,6 +13110,9 @@ graph LR
   S3931 --> S3331
   S3334 -.-> S3331
   S3335 -.-> S3331
+  S4341 -.-> S3331
+  S4342 -.-> S3331
+  S4343 -.-> S3331
   S3002 --> S3332
   S3660 --> S3332
   S3662 --> S3332
@@ -12992,6 +13120,8 @@ graph LR
   S3668 --> S3332
   S3330 -.-> S3332
   S3335 -.-> S3332
+  S4345 -.-> S3332
+  S4346 -.-> S3332
   S3322 --> S3333
   S3331 --> S3333
   S3665 --> S3333
@@ -13000,6 +13130,10 @@ graph LR
   S3335 -.-> S3333
   S3336 -.-> S3333
   S3337 -.-> S3333
+  S4347 -.-> S3333
+  S4342 -.-> S3333
+  S3673 -.-> S3333
+  S3925 -.-> S3333
   S3000 --> S3334
   S3321 --> S3334
   S3325 --> S3334
@@ -13016,6 +13150,10 @@ graph LR
   S3337 -.-> S3335
   S3338 -.-> S3335
   S4122 -.-> S3335
+  S4342 -.-> S3335
+  S4343 -.-> S3335
+  S4350 -.-> S3335
+  S4351 -.-> S3335
   S2952 --> S3336
   S3331 --> S3336
   S3335 --> S3336
@@ -13025,6 +13163,9 @@ graph LR
   S3337 -.-> S3336
   S3338 -.-> S3336
   S4122 -.-> S3336
+  S4352 -.-> S3336
+  S4354 -.-> S3336
+  S3932 -.-> S3336
   S2952 --> S3337
   S3331 --> S3337
   S3332 --> S3337
@@ -13034,16 +13175,16 @@ graph LR
   S3671 --> S3337
   S3338 -.-> S3337
   S4122 -.-> S3337
+  S4353 -.-> S3337
+  S4354 -.-> S3337
+  S4355 -.-> S3337
+  S4345 -.-> S3337
+  S4346 -.-> S3337
   S2683 --> S3338
   S3335 --> S3338
   S3336 -.-> S3338
   S3337 -.-> S3338
   S3321 --> S3339
-  S3322 --> S3339
-  S3325 --> S3339
-  S3335 --> S3339
-  S3336 --> S3339
-  S3337 --> S3339
   S3660 --> S3339
   S3661 --> S3339
   S3662 --> S3339
@@ -13057,6 +13198,11 @@ graph LR
   S3671 --> S3339
   S3672 --> S3339
   S3933 --> S3339
+  S3673 --> S3339
+  S4340 --> S3339
+  S4351 --> S3339
+  S4352 --> S3339
+  S4353 --> S3339
   S2680 --> S3340
   S2683 --> S3340
   S2860 --> S3340
@@ -13130,6 +13276,9 @@ graph LR
   S0351 -.-> S3345
   S2107 -.-> S3345
   S3103 -.-> S3345
+  S4356 -.-> S3345
+  S3694 -.-> S3345
+  S3685 -.-> S3345
   S2400 --> S3346
   S2240 --> S3346
   S0023 -.-> S3346
@@ -13250,6 +13399,7 @@ graph LR
   S0351 -.-> S3354
   S2107 -.-> S3354
   S3103 -.-> S3354
+  S4364 -.-> S3354
   S2680 --> S3355
   S2683 --> S3355
   S2860 --> S3355
@@ -13427,18 +13577,12 @@ graph LR
   S0622 -.-> S3365
   S2149 -.-> S3365
   S3103 -.-> S3365
-  S0425 --> S3366
-  S2142 --> S3366
-  S2240 --> S3366
-  S2303 --> S3366
   S2620 --> S3366
   S2621 --> S3366
-  S2882 --> S3366
   S3360 --> S3366
-  S3365 --> S3366
   S3703 --> S3366
-  S2822 --> S3366
   S4302 --> S3366
+  S4103 --> S3366
   S0023 -.-> S3366
   S0045 -.-> S3366
   S0351 -.-> S3366
@@ -13504,6 +13648,7 @@ graph LR
   S2149 -.-> S3369
   S3103 -.-> S3369
   S0001 -.-> S3369
+  S4330 -.-> S3369
   S3126 --> S3370
   S3360 --> S3370
   S3363 --> S3370
@@ -13671,6 +13816,8 @@ graph LR
   S2108 -.-> S3385
   S2149 -.-> S3385
   S3103 -.-> S3385
+  S4361 -.-> S3385
+  S4362 -.-> S3385
   S2842 --> S3386
   S2982 --> S3386
   S3381 --> S3386
@@ -13740,11 +13887,10 @@ graph LR
   S3103 -.-> S3388
   S2802 -.-> S3388
   S2805 -.-> S3388
+  S4363 -.-> S3388
   S2982 --> S3389
   S3381 --> S3389
   S3382 --> S3389
-  S3385 --> S3389
-  S3388 --> S3389
   S3762 --> S3389
   S3981 --> S3389
   S3987 --> S3389
@@ -13754,6 +13900,8 @@ graph LR
   S3701 --> S3389
   S3702 --> S3389
   S4280 --> S3389
+  S4361 --> S3389
+  S4363 --> S3389
   S0023 -.-> S3389
   S0045 -.-> S3389
   S0351 -.-> S3389
@@ -13770,8 +13918,10 @@ graph LR
   S1908 -.-> S3400
   S2107 -.-> S3400
   S0100 -.-> S3400
+  S4380 -.-> S3400
+  S4381 -.-> S3400
+  S4382 -.-> S3400
   S2462 --> S3401
-  S3400 --> S3401
   S1908 -.-> S3401
   S2107 -.-> S3401
   S0100 -.-> S3401
@@ -13785,26 +13935,26 @@ graph LR
   S1908 -.-> S3403
   S2107 -.-> S3403
   S0100 -.-> S3403
-  S0425 --> S3404
   S2462 --> S3404
-  S2904 --> S3404
-  S3400 --> S3404
   S3401 --> S3404
-  S3402 --> S3404
   S3403 --> S3404
+  S0100 --> S3404
+  S3789 --> S3404
   S1908 -.-> S3404
   S2107 -.-> S3404
   S0100 -.-> S3404
-  S0425 --> S3405
+  S4381 -.-> S3404
+  S4383 -.-> S3404
   S2462 --> S3405
-  S2904 --> S3405
-  S3400 --> S3405
-  S3402 --> S3405
   S3403 --> S3405
-  S3404 --> S3405
+  S0100 --> S3405
+  S3791 --> S3405
+  S3401 --> S3405
   S1908 -.-> S3405
   S2107 -.-> S3405
   S0100 -.-> S3405
+  S4381 -.-> S3405
+  S4382 -.-> S3405
   S2162 --> S3406
   S2462 --> S3406
   S2901 --> S3406
@@ -13814,6 +13964,7 @@ graph LR
   S2107 -.-> S3406
   S2108 -.-> S3406
   S0100 -.-> S3406
+  S4370 -.-> S3406
   S2300 --> S3420
   S2301 --> S3420
   S0001 -.-> S3420
@@ -13840,6 +13991,7 @@ graph LR
   S0001 -.-> S3424
   S0004 -.-> S3424
   S0040 -.-> S3424
+  S4390 -.-> S3424
   S0030 --> S3425
   S2442 --> S3425
   S2603 --> S3425
@@ -13849,6 +14001,7 @@ graph LR
   S0001 -.-> S3425
   S0004 -.-> S3425
   S0040 -.-> S3425
+  S4392 -.-> S3425
   S3421 --> S3426
   S3796 --> S3426
   S0001 -.-> S3426
@@ -13860,13 +14013,14 @@ graph LR
   S3421 --> S3427
   S3422 --> S3427
   S3423 --> S3427
-  S3424 --> S3427
-  S3425 --> S3427
   S4283 --> S3427
+  S4390 --> S3427
+  S4392 --> S3427
   S2360 --> S3440
   S2381 --> S3440
   S4270 --> S3440
   S0001 -.-> S3440
+  S4393 -.-> S3440
   S2360 --> S3441
   S2380 --> S3441
   S2382 --> S3441
@@ -13886,13 +14040,17 @@ graph LR
   S2523 --> S3443
   S4270 --> S3443
   S0001 -.-> S3443
+  S4394 -.-> S3443
+  S4391 -.-> S3443
   S2303 --> S3444
-  S2322 --> S3444
-  S2324 --> S3444
-  S2384 --> S3444
   S2385 --> S3444
-  S3442 --> S3444
+  S3421 --> S3444
+  S4391 --> S3444
   S0001 -.-> S3444
+  S2322 -.-> S3444
+  S2324 -.-> S3444
+  S2384 -.-> S3444
+  S3442 -.-> S3444
   S0047 --> S3460
   S2240 --> S3460
   S2620 --> S3460
@@ -13965,6 +14123,7 @@ graph LR
   S2107 -.-> S3463
   S0622 -.-> S3463
   S0023 -.-> S3463
+  S4371 -.-> S3463
   S0052 --> S3464
   S0302 --> S3464
   S0303 --> S3464
@@ -14231,6 +14390,7 @@ graph LR
   S2107 -.-> S3519
   S2545 -.-> S3519
   S0001 -.-> S3519
+  S4202 -.-> S3519
   S2204 --> S3520
   S2640 --> S3520
   S3085 --> S3520
@@ -14279,6 +14439,7 @@ graph LR
   S4272 --> S3527
   S4273 --> S3527
   S0925 -.-> S3527
+  S4410 -.-> S3527
   S2510 --> S3528
   S3520 --> S3528
   S3524 --> S3528
@@ -14316,6 +14477,7 @@ graph LR
   S4273 --> S3534
   S1322 -.-> S3534
   S4294 -.-> S3534
+  S4411 -.-> S3534
   S2282 --> S3535
   S3528 --> S3535
   S3532 --> S3535
@@ -14330,16 +14492,19 @@ graph LR
   S4290 --> S3536
   S4291 --> S3536
   S1322 -.-> S3536
+  S4402 -.-> S3536
   S2640 --> S3537
   S3085 --> S3537
   S3086 --> S3537
   S3520 --> S3537
   S1322 -.-> S3537
-  S3534 --> S3538
+  S4401 -.-> S3537
   S3727 --> S3538
   S4274 --> S3538
+  S4411 --> S3538
   S0925 -.-> S3538
   S1322 -.-> S3538
+  S4413 -.-> S3538
   S2283 --> S3539
   S3528 --> S3539
   S3529 --> S3539
@@ -14726,11 +14891,12 @@ graph LR
   S3103 -.-> S3560
   S3561 -.-> S3560
   S0001 -.-> S3560
+  S4360 -.-> S3560
   S2940 --> S3561
   S2941 --> S3561
   S3000 --> S3561
-  S3560 --> S3561
   S3840 --> S3561
+  S4360 --> S3561
   S0023 -.-> S3561
   S0045 -.-> S3561
   S0351 -.-> S3561
@@ -14799,11 +14965,14 @@ graph LR
   S0041 -.-> S3564
   S0100 -.-> S3564
   S0164 -.-> S3564
-  S2904 --> S3565
+  S4365 -.-> S3564
+  S4366 -.-> S3564
   S3085 --> S3565
   S3086 --> S3565
-  S3564 --> S3565
   S3660 --> S3565
+  S2902 --> S3565
+  S4365 --> S3565
+  S4366 --> S3565
   S0023 -.-> S3565
   S0045 -.-> S3565
   S0351 -.-> S3565
@@ -15548,6 +15717,8 @@ graph LR
   S2283 -.-> S3733
   S1546 -.-> S3733
   S1322 -.-> S3733
+  S4403 -.-> S3733
+  S4404 -.-> S3733
   S3507 --> S3740
   S3510 --> S3740
   S3511 -.-> S3740
@@ -18754,6 +18925,726 @@ graph LR
   S0622 -.-> S4303
   S0023 -.-> S4303
   S2301 -.-> S4303
+  S0100 --> S4310
+  S0101 --> S4310
+  S0387 -.-> S4310
+  S0147 -.-> S4310
+  S0385 -.-> S4310
+  S0388 -.-> S4310
+  S0172 -.-> S4310
+  S0001 --> S4311
+  S0041 --> S4311
+  S4170 --> S4311
+  S0158 -.-> S4311
+  S0057 -.-> S4311
+  S0209 -.-> S4311
+  S0156 -.-> S4311
+  S4234 -.-> S4311
+  S2100 --> S4312
+  S4192 --> S4312
+  S2220 -.-> S4312
+  S2108 -.-> S4312
+  S1908 -.-> S4312
+  S2481 -.-> S4312
+  S4313 -.-> S4312
+  S0100 --> S4313
+  S2100 --> S4313
+  S4192 --> S4313
+  S2482 -.-> S4313
+  S1908 -.-> S4313
+  S2108 -.-> S4313
+  S2480 -.-> S4313
+  S2481 -.-> S4313
+  S2483 -.-> S4313
+  S4312 -.-> S4313
+  S0001 --> S4314
+  S0041 --> S4314
+  S0100 --> S4314
+  S0101 --> S4314
+  S0164 --> S4314
+  S0169 --> S4314
+  S4180 --> S4314
+  S4212 --> S4314
+  S4234 --> S4314
+  S0480 -.-> S4314
+  S0174 -.-> S4314
+  S0173 -.-> S4314
+  S0162 -.-> S4314
+  S0106 -.-> S4314
+  S0056 -.-> S4314
+  S0426 -.-> S4314
+  S4214 -.-> S4314
+  S3600 --> S4315
+  S3611 --> S4315
+  S3613 --> S4315
+  S3612 -.-> S4315
+  S0006 -.-> S4315
+  S3610 -.-> S4315
+  S3608 -.-> S4315
+  S0001 --> S4316
+  S0004 --> S4316
+  S0340 -.-> S4316
+  S0023 -.-> S4316
+  S4317 -.-> S4316
+  S4318 -.-> S4316
+  S0040 --> S4317
+  S0041 --> S4317
+  S0050 -.-> S4317
+  S4316 -.-> S4317
+  S0049 -.-> S4317
+  S0051 -.-> S4317
+  S0053 -.-> S4317
+  S0001 --> S4318
+  S0004 --> S4318
+  S0040 --> S4318
+  S0059 -.-> S4318
+  S2300 -.-> S4318
+  S2301 -.-> S4318
+  S3424 -.-> S4318
+  S2880 --> S4320
+  S3797 --> S4320
+  S3885 --> S4320
+  S3886 --> S4320
+  S3870 --> S4320
+  S3025 -.-> S4320
+  S3881 -.-> S4320
+  S3882 -.-> S4320
+  S4119 -.-> S4320
+  S4321 -.-> S4320
+  S4322 -.-> S4320
+  S4325 -.-> S4320
+  S2620 --> S4321
+  S2880 --> S4321
+  S3797 --> S4321
+  S3870 --> S4321
+  S3881 --> S4321
+  S3885 --> S4321
+  S4040 --> S4321
+  S4080 --> S4321
+  S3025 -.-> S4321
+  S3874 -.-> S4321
+  S4320 -.-> S4321
+  S0047 --> S4322
+  S2620 --> S4322
+  S2880 --> S4322
+  S3783 --> S4322
+  S3797 --> S4322
+  S4170 --> S4322
+  S4320 --> S4322
+  S3025 -.-> S4322
+  S3880 -.-> S4322
+  S3881 -.-> S4322
+  S3882 -.-> S4322
+  S3885 -.-> S4322
+  S4041 -.-> S4322
+  S4325 -.-> S4322
+  S2260 --> S4323
+  S2940 --> S4323
+  S3622 --> S4323
+  S3623 --> S4323
+  S3624 --> S4323
+  S3267 -.-> S4323
+  S3268 -.-> S4323
+  S3625 -.-> S4323
+  S3626 -.-> S4323
+  S4324 -.-> S4323
+  S2940 --> S4324
+  S3623 --> S4324
+  S3624 --> S4324
+  S4323 --> S4324
+  S3268 -.-> S4324
+  S3269 -.-> S4324
+  S3625 -.-> S4324
+  S3626 -.-> S4324
+  S0100 --> S4325
+  S2620 --> S4325
+  S3783 --> S4325
+  S3797 --> S4325
+  S4041 --> S4325
+  S0047 --> S4325
+  S2880 --> S4325
+  S3025 -.-> S4325
+  S3881 -.-> S4325
+  S3882 -.-> S4325
+  S3885 -.-> S4325
+  S4322 -.-> S4325
+  S3708 --> S4330
+  S3369 -.-> S4330
+  S3706 -.-> S4330
+  S3707 -.-> S4330
+  S3366 -.-> S4330
+  S2240 --> S4331
+  S2940 --> S4331
+  S3622 --> S4331
+  S3265 -.-> S4331
+  S2943 -.-> S4331
+  S3872 -.-> S4331
+  S3260 -.-> S4331
+  S4332 -.-> S4331
+  S4335 -.-> S4331
+  S2940 --> S4332
+  S3621 --> S4332
+  S3622 --> S4332
+  S3623 --> S4332
+  S3624 --> S4332
+  S4331 --> S4332
+  S3265 -.-> S4332
+  S3260 -.-> S4332
+  S3626 -.-> S4332
+  S3277 -.-> S4332
+  S2940 --> S4333
+  S3622 --> S4333
+  S3623 --> S4333
+  S3624 --> S4333
+  S3840 --> S4333
+  S3844 --> S4333
+  S4104 --> S4333
+  S3276 -.-> S4333
+  S3626 -.-> S4333
+  S3625 -.-> S4333
+  S3913 -.-> S4333
+  S3627 -.-> S4333
+  S3624 --> S4334
+  S3626 --> S4334
+  S3844 --> S4334
+  S0041 --> S4334
+  S3277 -.-> S4334
+  S3625 -.-> S4334
+  S4332 -.-> S4334
+  S2240 --> S4335
+  S2343 --> S4335
+  S3622 --> S4335
+  S3623 --> S4335
+  S3624 --> S4335
+  S3626 --> S4335
+  S2940 --> S4335
+  S3265 -.-> S4335
+  S2943 -.-> S4335
+  S4331 -.-> S4335
+  S2240 --> S4340
+  S2342 --> S4340
+  S2940 --> S4340
+  S3321 --> S4340
+  S3660 --> S4340
+  S3662 --> S4340
+  S3672 --> S4340
+  S3920 --> S4340
+  S3928 --> S4340
+  S4341 --> S4340
+  S3622 --> S4340
+  S3325 -.-> S4340
+  S3331 -.-> S4340
+  S3929 -.-> S4340
+  S3930 -.-> S4340
+  S3688 -.-> S4340
+  S2240 --> S4341
+  S2342 --> S4341
+  S2400 --> S4341
+  S2940 --> S4341
+  S3622 --> S4341
+  S3664 --> S4341
+  S3920 --> S4341
+  S3928 --> S4341
+  S3331 -.-> S4341
+  S3325 -.-> S4341
+  S3329 -.-> S4341
+  S3626 -.-> S4341
+  S3640 -.-> S4341
+  S2240 --> S4342
+  S2940 --> S4342
+  S3622 --> S4342
+  S3920 --> S4342
+  S3921 --> S4342
+  S4341 --> S4342
+  S3331 -.-> S4342
+  S3623 -.-> S4342
+  S3624 -.-> S4342
+  S3640 -.-> S4342
+  S3693 -.-> S4342
+  S3931 -.-> S4342
+  S3670 -.-> S4342
+  S3671 -.-> S4342
+  S0041 --> S4343
+  S0047 --> S4343
+  S3621 --> S4343
+  S3920 --> S4343
+  S4342 --> S4343
+  S3622 --> S4343
+  S3331 -.-> S4343
+  S3335 -.-> S4343
+  S3624 -.-> S4343
+  S3640 -.-> S4343
+  S3931 -.-> S4343
+  S2240 --> S4344
+  S2342 --> S4344
+  S3750 --> S4344
+  S3920 --> S4344
+  S3323 -.-> S4344
+  S3660 -.-> S4344
+  S3661 -.-> S4344
+  S3663 -.-> S4344
+  S3928 -.-> S4344
+  S2240 --> S4345
+  S2342 --> S4345
+  S2680 --> S4345
+  S3920 --> S4345
+  S3332 -.-> S4345
+  S3660 -.-> S4345
+  S3661 -.-> S4345
+  S3662 -.-> S4345
+  S3321 -.-> S4345
+  S3672 -.-> S4345
+  S3750 -.-> S4345
+  S2240 --> S4346
+  S2342 --> S4346
+  S3920 --> S4346
+  S3332 -.-> S4346
+  S3664 -.-> S4346
+  S3848 -.-> S4346
+  S3688 -.-> S4346
+  S2240 --> S4347
+  S2342 --> S4347
+  S3333 -.-> S4347
+  S3322 -.-> S4347
+  S3673 -.-> S4347
+  S3925 -.-> S4347
+  S0041 --> S4350
+  S0047 --> S4350
+  S2260 --> S4350
+  S2940 --> S4350
+  S3621 --> S4350
+  S3920 --> S4350
+  S4342 --> S4350
+  S3335 -.-> S4350
+  S3625 -.-> S4350
+  S3641 -.-> S4350
+  S3644 -.-> S4350
+  S4343 -.-> S4350
+  S4351 -.-> S4350
+  S0041 --> S4351
+  S0047 --> S4351
+  S3621 --> S4351
+  S3920 --> S4351
+  S4342 --> S4351
+  S4343 --> S4351
+  S3335 -.-> S4351
+  S3336 -.-> S4351
+  S3337 -.-> S4351
+  S3931 -.-> S4351
+  S4350 -.-> S4351
+  S0041 --> S4352
+  S3920 --> S4352
+  S4342 --> S4352
+  S4350 --> S4352
+  S4351 --> S4352
+  S3336 -.-> S4352
+  S3932 -.-> S4352
+  S3644 -.-> S4352
+  S3645 -.-> S4352
+  S0041 --> S4353
+  S3920 --> S4353
+  S4342 --> S4353
+  S4350 --> S4353
+  S4351 --> S4353
+  S3337 -.-> S4353
+  S3625 -.-> S4353
+  S3641 -.-> S4353
+  S3934 -.-> S4353
+  S3569 -.-> S4353
+  S0041 --> S4354
+  S0047 --> S4354
+  S2342 --> S4354
+  S3621 --> S4354
+  S3920 --> S4354
+  S4342 --> S4354
+  S3336 -.-> S4354
+  S3337 -.-> S4354
+  S3688 -.-> S4354
+  S4343 -.-> S4354
+  S3920 --> S4355
+  S4345 --> S4355
+  S3337 -.-> S4355
+  S3672 -.-> S4355
+  S4346 -.-> S4355
+  S2240 --> S4356
+  S2342 --> S4356
+  S3688 --> S4356
+  S3928 --> S4356
+  S3345 -.-> S4356
+  S3661 -.-> S4356
+  S3674 -.-> S4356
+  S3321 -.-> S4356
+  S3685 -.-> S4356
+  S3694 -.-> S4356
+  S0041 --> S4360
+  S0047 --> S4360
+  S2100 --> S4360
+  S2240 --> S4360
+  S2260 --> S4360
+  S2342 --> S4360
+  S2343 --> S4360
+  S2940 --> S4360
+  S4170 --> S4360
+  S4243 --> S4360
+  S3560 -.-> S4360
+  S3000 -.-> S4360
+  S3840 -.-> S4360
+  S2941 -.-> S4360
+  S2942 -.-> S4360
+  S3561 -.-> S4360
+  S3700 --> S4361
+  S3701 --> S4361
+  S3760 --> S4361
+  S3761 --> S4361
+  S3970 --> S4361
+  S3972 --> S4361
+  S3981 --> S4361
+  S3987 --> S4361
+  S3385 -.-> S4361
+  S4012 -.-> S4361
+  S4015 -.-> S4361
+  S4362 -.-> S4361
+  S4363 -.-> S4361
+  S2621 --> S4362
+  S3760 --> S4362
+  S3970 --> S4362
+  S3987 --> S4362
+  S4361 --> S4362
+  S3385 -.-> S4362
+  S3382 -.-> S4362
+  S3702 -.-> S4362
+  S4019 -.-> S4362
+  S4280 -.-> S4362
+  S4363 -.-> S4362
+  S0041 --> S4363
+  S3760 --> S4363
+  S3970 --> S4363
+  S4090 --> S4363
+  S4361 --> S4363
+  S4362 --> S4363
+  S3860 --> S4363
+  S3388 -.-> S4363
+  S3382 -.-> S4363
+  S3878 -.-> S4363
+  S3983 -.-> S4363
+  S3984 -.-> S4363
+  S3985 -.-> S4363
+  S4015 -.-> S4363
+  S4024 -.-> S4363
+  S2240 --> S4364
+  S2342 --> S4364
+  S2860 --> S4364
+  S3680 --> S4364
+  S3681 --> S4364
+  S3354 -.-> S4364
+  S3689 -.-> S4364
+  S3904 -.-> S4364
+  S3905 -.-> S4364
+  S3693 -.-> S4364
+  S2240 --> S4365
+  S3870 --> S4365
+  S3564 -.-> S4365
+  S3085 -.-> S4365
+  S3086 -.-> S4365
+  S3750 -.-> S4365
+  S3928 -.-> S4365
+  S4366 -.-> S4365
+  S3564 -.-> S4366
+  S3565 -.-> S4366
+  S2904 -.-> S4366
+  S2462 -.-> S4366
+  S4365 -.-> S4366
+  S0100 --> S4370
+  S2462 --> S4370
+  S3403 --> S4370
+  S3406 -.-> S4370
+  S2162 -.-> S4370
+  S2901 -.-> S4370
+  S3402 -.-> S4370
+  S2107 -.-> S4370
+  S0100 --> S4371
+  S0425 --> S4371
+  S2100 --> S4371
+  S2162 --> S4371
+  S2462 --> S4371
+  S4070 --> S4371
+  S4241 --> S4371
+  S4243 --> S4371
+  S3463 -.-> S4371
+  S2107 -.-> S4371
+  S2260 -.-> S4371
+  S4104 -.-> S4371
+  S3792 -.-> S4371
+  S0100 --> S4372
+  S2462 --> S4372
+  S3794 --> S4372
+  S3795 --> S4372
+  S2904 -.-> S4372
+  S2902 -.-> S4372
+  S4163 -.-> S4372
+  S2107 -.-> S4372
+  S4370 -.-> S4372
+  S0100 --> S4373
+  S0425 --> S4373
+  S3785 --> S4373
+  S3787 --> S4373
+  S4241 --> S4373
+  S2465 -.-> S4373
+  S3792 -.-> S4373
+  S3793 -.-> S4373
+  S2107 -.-> S4373
+  S0100 --> S4374
+  S3785 --> S4374
+  S2465 -.-> S4374
+  S2107 -.-> S4374
+  S3402 -.-> S4374
+  S0940 -.-> S4374
+  S0420 -.-> S4374
+  S0100 --> S4375
+  S2465 -.-> S4375
+  S3794 -.-> S4375
+  S4376 -.-> S4375
+  S0100 --> S4376
+  S2462 --> S4376
+  S3790 --> S4376
+  S4375 --> S4376
+  S2465 -.-> S4376
+  S3792 -.-> S4376
+  S3793 -.-> S4376
+  S4373 -.-> S4376
+  S2107 -.-> S4376
+  S0100 --> S4377
+  S3786 -.-> S4377
+  S2465 -.-> S4377
+  S4374 -.-> S4377
+  S3401 --> S4380
+  S3788 --> S4380
+  S3400 -.-> S4380
+  S4381 -.-> S4380
+  S4382 -.-> S4380
+  S3789 --> S4381
+  S4380 --> S4381
+  S3400 -.-> S4381
+  S3404 -.-> S4381
+  S3405 -.-> S4381
+  S4383 -.-> S4381
+  S3401 --> S4382
+  S3791 --> S4382
+  S3400 -.-> S4382
+  S3405 -.-> S4382
+  S4380 -.-> S4382
+  S0100 --> S4383
+  S2462 --> S4383
+  S3401 --> S4383
+  S3403 --> S4383
+  S3404 -.-> S4383
+  S3405 -.-> S4383
+  S4381 -.-> S4383
+  S3792 -.-> S4383
+  S2107 -.-> S4383
+  S4301 --> S4390
+  S3424 -.-> S4390
+  S2603 -.-> S4390
+  S0001 -.-> S4390
+  S0004 -.-> S4390
+  S0040 -.-> S4390
+  S3423 -.-> S4390
+  S3420 --> S4391
+  S3421 --> S4391
+  S2300 -.-> S4391
+  S2301 -.-> S4391
+  S2302 -.-> S4391
+  S3442 -.-> S4391
+  S3444 -.-> S4391
+  S3443 -.-> S4391
+  S4283 -.-> S4391
+  S2442 --> S4392
+  S3420 --> S4392
+  S4301 --> S4392
+  S4390 --> S4392
+  S4391 --> S4392
+  S3425 -.-> S4392
+  S3427 -.-> S4392
+  S2603 -.-> S4392
+  S0001 -.-> S4392
+  S0004 -.-> S4392
+  S0040 -.-> S4392
+  S2301 --> S4393
+  S2360 --> S4393
+  S4270 --> S4393
+  S3440 -.-> S4393
+  S2381 -.-> S4393
+  S3785 -.-> S4393
+  S0001 -.-> S4393
+  S0001 --> S4394
+  S2300 --> S4394
+  S3421 --> S4394
+  S4270 --> S4394
+  S4271 --> S4394
+  S4391 --> S4394
+  S3443 -.-> S4394
+  S3442 -.-> S4394
+  S3420 -.-> S4394
+  S2383 -.-> S4394
+  S2523 -.-> S4394
+  S2342 --> S4400
+  S3720 --> S4400
+  S3537 -.-> S4400
+  S3520 -.-> S4400
+  S4401 -.-> S4400
+  S1680 --> S4401
+  S4400 --> S4401
+  S3537 -.-> S4401
+  S3520 -.-> S4401
+  S4292 -.-> S4401
+  S1322 -.-> S4401
+  S0562 --> S4402
+  S0662 --> S4402
+  S1541 --> S4402
+  S1680 --> S4402
+  S3536 -.-> S4402
+  S2281 -.-> S4402
+  S4291 -.-> S4402
+  S4292 -.-> S4402
+  S1322 -.-> S4402
+  S1546 -.-> S4402
+  S0921 --> S4403
+  S1320 --> S4403
+  S1541 --> S4403
+  S1542 --> S4403
+  S3720 --> S4403
+  S4291 --> S4403
+  S4292 --> S4403
+  S4294 --> S4403
+  S2283 -.-> S4403
+  S3733 -.-> S4403
+  S4295 -.-> S4403
+  S1546 -.-> S4403
+  S1322 -.-> S4403
+  S0662 --> S4404
+  S1541 --> S4404
+  S1680 --> S4404
+  S4402 --> S4404
+  S3733 -.-> S4404
+  S3732 -.-> S4404
+  S2283 -.-> S4404
+  S1546 -.-> S4404
+  S0662 --> S4405
+  S1320 --> S4405
+  S1541 --> S4405
+  S1680 --> S4405
+  S3720 --> S4405
+  S2283 -.-> S4405
+  S1546 -.-> S4405
+  S4403 -.-> S4405
+  S4404 -.-> S4405
+  S0001 --> S4410
+  S0100 --> S4410
+  S3721 --> S4410
+  S3527 -.-> S4410
+  S4273 -.-> S4410
+  S4272 -.-> S4410
+  S0100 --> S4411
+  S3534 -.-> S4411
+  S3538 -.-> S4411
+  S4294 -.-> S4411
+  S1322 -.-> S4411
+  S0001 --> S4412
+  S0100 --> S4412
+  S2500 --> S4412
+  S2508 --> S4412
+  S4190 --> S4412
+  S2510 -.-> S4412
+  S0925 -.-> S4412
+  S2203 -.-> S4412
+  S4273 -.-> S4412
+  S4272 -.-> S4412
+  S2509 -.-> S4412
+  S0100 --> S4413
+  S2508 --> S4413
+  S4412 --> S4413
+  S3538 -.-> S4413
+  S4411 -.-> S4413
+  S1322 -.-> S4413
+  S0925 -.-> S4413
+  S0100 --> S4420
+  S0710 --> S4420
+  S2100 --> S4420
+  S2101 --> S4420
+  S3807 --> S4420
+  S2488 -.-> S4420
+  S2107 -.-> S4420
+  S1908 -.-> S4420
+  S2481 -.-> S4420
+  S2485 -.-> S4420
+  S3805 -.-> S4420
+  S4241 -.-> S4420
+  S4244 -.-> S4420
+  S4312 -.-> S4420
+  S0041 --> S4421
+  S0047 --> S4421
+  S2243 --> S4421
+  S3621 --> S4421
+  S2544 -.-> S4421
+  S3832 -.-> S4421
+  S4064 -.-> S4421
+  S4170 -.-> S4421
+  S2880 -.-> S4421
+  S3631 -.-> S4421
+  S0351 -.-> S4421
+  S0338 -.-> S4421
+  S1125 -.-> S4421
+  S0041 --> S4422
+  S0047 --> S4422
+  S0100 --> S4422
+  S2880 --> S4422
+  S3620 --> S4422
+  S3797 --> S4422
+  S4041 --> S4422
+  S4160 --> S4422
+  S4043 --> S4422
+  S2890 -.-> S4422
+  S3225 -.-> S4422
+  S2107 -.-> S4422
+  S3621 -.-> S4422
+  S3631 -.-> S4422
+  S4043 -.-> S4422
+  S4044 -.-> S4422
+  S4045 -.-> S4422
+  S3885 -.-> S4422
+  S0001 --> S4430
+  S0041 --> S4430
+  S0140 --> S4430
+  S0141 --> S4430
+  S0160 --> S4430
+  S0164 --> S4430
+  S4213 --> S4430
+  S4214 --> S4430
+  S4234 --> S4430
+  S0174 -.-> S4430
+  S4314 -.-> S4430
+  S4212 -.-> S4430
+  S0480 -.-> S4430
+  S0106 -.-> S4430
+  S0001 --> S4431
+  S0004 --> S4431
+  S0040 --> S4431
+  S0041 --> S4431
+  S0361 -.-> S4431
+  S0066 -.-> S4431
+  S0046 -.-> S4431
+  S4234 -.-> S4431
+  S0001 --> S4440
+  S0041 --> S4440
+  S3066 -.-> S4440
+  S3902 -.-> S4440
+  S3693 -.-> S4440
+  S3750 -.-> S4440
+  S4412 --> S4441
+  S2510 -.-> S4441
+  S4413 -.-> S4441
+  S2508 -.-> S4441
+  S2203 -.-> S4441
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

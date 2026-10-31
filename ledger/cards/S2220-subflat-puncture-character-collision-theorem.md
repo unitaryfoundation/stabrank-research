@@ -3,7 +3,7 @@ id: S2220
 aliases: [S2220]
 kind: theorem
 title: "Subflat-Puncture Character-Collision Theorem for Thin-Cell Gram Inversion"
-status: refereed
+status: refuted
 priority: normal
 date: 2026-10-14
 round: attacks/round30-structure
@@ -13,7 +13,7 @@ concludes: []
 related: [S2108, S1908]
 proofs: [attacks/round30-structure/28-referee25-general-mu-cells.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
-superseded_by: 
+superseded_by: S4312
 tags: [cell-closure, thin-cells, character-gram-matrix, subflat-puncture, walsh-hadamard, woodbury-identity]
 lean:
 statement_sha: bab63fe5afcd77de
@@ -63,7 +63,12 @@ If $y_{F \setminus S} \equiv 0 \pmod{\varpi^e}$, then $\widehat{y}_0 \equiv 0 \p
 
 **(3)** When $m_S(\psi_l)$ is odd for every $l \in T$, since $c \ge 1$ we have $2^c$ even, so $2^c - m_S(\psi_l)$ is odd and $v_2(2^c - m_S(\psi_l)) = 0$. $\square$
 
+## Evidence
+
+Refuted in round 37: the counterexample is in `attacks/round37-referee/Y15-report.md`, under this card.
+
 ## History
 
 - 2026-04-16: Created in Round 30 Route 28 (`attacks/round30-structure/28-referee25-general-mu-cells.md`).
 - 2026-10-30 Needs the Gram identity, cited as S2164(2), which S2164 does not contain; S4192(2) states it exactly. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 Sealed identity is off by $2^{k-c}$ ($4=6$ at $n=2$), and $\tau,-\tau$ break full column rank; attacks/round37-referee/Y15-note.md N1. Corrected in S4312; see attacks/round37-referee/Y15-report.md.

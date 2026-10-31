@@ -20,7 +20,7 @@ uses:
   - S3280
   - S3281
 proofs: [attacks/round32-krypton/02-hub-absorption-on-k7-pruned-ov4.md]
-superseded_by: S3025
+superseded_by: S4320
 statement_sha: ec0c335b243434ef
 ---
 

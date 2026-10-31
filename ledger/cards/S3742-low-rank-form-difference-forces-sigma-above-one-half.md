@@ -3,7 +3,7 @@ id: S3742
 aliases: [S3742]
 kind: lemma
 title: A nonzero form difference of rank below 2s forces the QUP bias Sigma above 1/2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3511, S2385, S3508, S3740, S3741]
 proofs: [attacks/round35-repair/succ-13-15-note.md#s3742, writeup/qup2.tex]
-referees: []
+referees: [attacks/round37-referee/referee-R04.md]
 superseded_by:
 tags: [stabilizer-rank, quadratic-phases, qup, bias]
 lean:
@@ -34,3 +34,4 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3742. The definit
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3511.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R04.md`): Correct. With `qup2.tex` definitions, the $2^{s-1}$ elements of $a+2\mathbb Z_4^{s-1}$ all have $\rho=r\ne0$, so $\Sigma\ge2^{s-1-r/2}\ge2^{-1/2}$; both index cases checked. |

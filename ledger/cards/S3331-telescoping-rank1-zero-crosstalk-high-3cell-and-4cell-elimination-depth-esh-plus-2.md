@@ -2,15 +2,16 @@
 id: S3331
 title: Telescoping Rank-1 Zero-Crosstalk High-Hull 3-Cell and 4-Cell Elimination at Depth e_sh+2
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 234-hypergraph, zero-crosstalk, rank-1-elimination, telescoping-sum]
 uses: [S3325, S3669, S3670, S3671, S3672, S3929, S3930, S3931]
-related: [S3334, S3335]
+related: [S3334, S3335, S4341, S4342, S4343]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4342
 statement_sha: 066edbc910dbe89e
 ---
 
@@ -40,3 +41,5 @@ In particular, when $\beta_1(\mathcal{H}_{234}) = 0$ and there are no boundary-s
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Gap: undefined $c_0(x)$; mod $\varpi^3$ where route is exact; residual loci omitted
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; undefined $c_0(x)$, residual loci omitted, telescoping not supplied.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md mapping: S3087 to S3929, S3930, S3931, S3090 to S3931.
+- 2026-10-31 attacks/round38-prove/P03-report.md: $c_0(x)$ undefined, stated on the layer only, residual loci omitted; the shifted telescoped web is S4342, its slicing form S4343; depth fails only at Type (4) Hadamard atoms.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q06.md` confirmed the rejection of the sealed text.

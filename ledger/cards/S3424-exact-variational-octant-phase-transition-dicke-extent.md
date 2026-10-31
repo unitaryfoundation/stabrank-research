@@ -2,15 +2,16 @@
 id: S3424
 title: Exact variational octant phase transition at (3-sqrt(3))/4 for Dicke stabilizer extent
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 uses: [S2603, S4301]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4390
 statement_sha: 964c85e66237c77f
-related: [S0001, S0004, S0040]
+related: [S0001, S0004, S0040, S4390]
 ---
 
 ## Statement
@@ -53,3 +54,5 @@ which gives $p^*(c) = \frac{1-z}{2} = \frac{1}{2}\bigl(1 - \frac{1-2c}{2-\sqrt{1
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: $c_M^*=(3-\sqrt3)/4$ verified; Statement's $\beta_{\mathrm{oct}}(c_M^*)\approx0.3016$ is wrong (0.2988)
 - 2026-10-31 Uses the value of $q_{\pi/4}$ and the general-$p$ witness bound, which stand in S4301(1),(2), not the false ranges; stays stated for its own review; attacks/round36-referee/Y14-report.md.
+- 2026-10-31 Value $\beta_{\mathrm{oct}}(c_M^*)\approx0.3016412$ is false (true $0.298809$) and the inline $f'$ is false; the rest is proved in successor S4390; see attacks/round38-prove/P08-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q15.md` confirmed the rejection of the sealed text.

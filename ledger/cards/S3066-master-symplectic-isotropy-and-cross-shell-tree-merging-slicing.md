@@ -3,14 +3,15 @@ id: S3066
 slug: master-symplectic-isotropy-and-cross-shell-tree-merging-slicing
 title: Master Symplectic Isotropy, 3-Cell Coefficient Locking, and Cross-Shell Slicing Theorem
 kind: theorem
-status: stated
+status: deprecated
 priority: high
 tags: [dicke-state, magic-kernel, round31-argon, symplectic-isotropy, master-theorem, cross-shell-slicing]
 uses: [S0001, S0420, S0425, S2342, S2522, S2524, S2621, S2860, S2864, S2880, S2882, S3971, S3750, S3900, S3901, S3902, S3903, S3904, S3905, S3924, S3926, S4261, S4262]
-related: [S0023, S2803]
+related: [S0023, S2803, S3693, S3750, S3902, S3903, S3904, S3905]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S3902
 statement_sha: 7c7c0edee6fe7fc1
 ---
 
@@ -41,3 +42,5 @@ See Section 5 (Theorem 5.2) of `attacks/round31-argon/39-symplectic-isotropy-tre
 - 2026-10-30 Range citation only; route 39 Theorem 5.2 never names S2881 and the card has no proof of its laws; stays stated, attacks/round36-referee/Z9-report.md.
 - 2026-10-30 Route 39 never cites S0065; the card stays stated; attacks/round36-referee/Y1-report.md.
 - 2026-10-31 Route 39 sections 3, 4 cite S2340(1),(2) and S2341(1), which stand in S4261, S4262; status stays stated; see attacks/round36-referee/Y10-report.md.
+- 2026-10-31 Law 3 uses undefined objects, all sources are dead, Laws 1, 4 fail without optimality and no proof uses it; sound content S3902 with S3693; see attacks/round38-prove/P05-report.md.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q09.md` confirmed the rejection of the sealed text.

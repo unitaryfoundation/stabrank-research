@@ -3,7 +3,7 @@ id: S4065
 aliases: [S4065]
 kind: theorem
 title: Shell-stratified conditional bound |L| >= delta C(n,k) / D_k(T_*) with the capacity of S0041
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2670, S2671, S4062, S3851]
 proofs: [attacks/round35-repair/W3-D-note.md#sec-2]
-referees: []
+referees: [attacks/round37-referee/referee-R31.md]
 superseded_by:
 tags: [dicke, shell-stratified, conditional-bound, successor]
 lean:
@@ -36,3 +36,4 @@ Both sealed cards also claim to settle goals through these rates. For $k\ge3$ th
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-D as successor of S2670 and S2671.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Correct. S2669(2) at $E_{\mathrm{strat}}=\mathcal E_2$ plus the hypothesis gives $\delta\binom nk\le\lvert L\rvert D_k(T_*)$; the rate follows from S3906 at $e=2$ and $\binom nk\ge(n/k)^k$. |

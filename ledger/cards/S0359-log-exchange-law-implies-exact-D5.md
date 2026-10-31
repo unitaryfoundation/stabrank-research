@@ -3,7 +3,7 @@ id: S0359
 aliases: [S0359]
 kind: theorem
 title: the universal exchange law in log form (S0157) gives chi(D^n_5) = Omega((n/log n)^5)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-03
 round: attacks/round25-exchange
@@ -12,7 +12,7 @@ assumes: [S0157]
 concludes: [S0045]
 related: [S0156, S0358]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: []
+referees: [attacks/round37-referee/referee-R24.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, reduction]
 statement_sha: 2e22c6997a875edb
@@ -34,3 +34,4 @@ Reduction card. Proof: a totally deep exchange-stable rank-attaining decompositi
 
 - 2026-10-03 card created; instance of the log clause of S0155.
 - 2026-10-31 Edge S0155 re-pointed to S4211: only the log clause is used, at $f\ge0$; see attacks/round36-referee/Y5-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R24.md`): Correct. Hypothesis gives (E$^\ast_f$) through S0151, then S4211 log clause; also direct from S4170(4) at one decomposition. True implication; its hypothesis is false by S0665. |

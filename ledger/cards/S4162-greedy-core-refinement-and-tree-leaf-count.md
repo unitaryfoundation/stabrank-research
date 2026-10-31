@@ -3,7 +3,7 @@ id: S4162
 aliases: [S4162]
 kind: theorem
 title: Greedy core-regular refinement of a heavy hub and leaf count of a telescoping coset tree
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2888, S2883, S2887, S3022, S3784]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-5, attacks/round36-referee/referee-N14.md]
-referees: []
+referees: [attacks/round37-referee/referee-R33.md]
 superseded_by:
 tags: [round36, dicke, core-refinement, telescoping-tree, leaf-count]
 lean:
@@ -51,3 +51,4 @@ Proof. (1) Put $s_i = |F_{\mathrm{full}}^{\mathrm{deep}}(F_i)|$. The $s_i$ stric
 
 - 2026-10-30 created in round 36 by agent Z9, successor of S2888.
 - 2026-10-30 Created in round 36 by agent Z9, successor of S2888; see attacks/round36-referee/Z9-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. $s_i$ strictly increase, so step costs are distinct terms; S3880's contrapositive gives each step. Padding is injective for fixed $j$; the hockey-stick identity gives the closed form. |

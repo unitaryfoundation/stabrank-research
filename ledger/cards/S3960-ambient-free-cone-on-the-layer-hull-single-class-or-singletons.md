@@ -3,7 +3,7 @@ id: S3960
 aliases: [S3960]
 kind: lemma
 title: The ambient free cone on the layer hull is one swap class or splits into singletons
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3140, S3146]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round37-referee/referee-R30.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, free-cone]
 lean:
@@ -41,3 +41,4 @@ Route 43, section 1, Lemma 1.1(3), with the parenthesis on evenness removed. The
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from clause (3) of S3140, corrected.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R30.md`): Correct. Route 43 Lemma 1.1(3) minus "even". Slice argument checked: non-empty slices have $k-j \in \{0, s_0\}$ in the second case; both occur, so $s_0 \le k$ and $x_i = x_{i'}$ on the hull. |

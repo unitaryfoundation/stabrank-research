@@ -3,7 +3,7 @@ id: S4193
 aliases: [S4193]
 kind: theorem
 title: AGL_k(F_2) x mu_4 tensor normal form of full-support stabilizer functionals and factored-contraction descent
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2181, S1322, S1546, S2180, S2182, S2183]
 proofs: [attacks/round30-structure/26-general-lossless-lifts.md, attacks/round36-referee/referee-N41.md, attacks/round36-referee/Y3-note.md#n2]
-referees: []
+referees: [attacks/round37-referee/referee-R33.md]
 superseded_by:
 tags: [lossless-lift, ancilla-contraction, functional-classification, subspace-quotient, tensor-factorization, round36]
 lean:
@@ -58,3 +58,4 @@ The odd-$k$ sentence needs only $\mathrm{GL}_k$ and stands as sealed. Proof of c
 
 - 2026-10-30 created in round 36 by agent Y3 as the successor of S2181.
 - 2026-10-30 Created by Y3 as the successor of S2181. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. Translation law (T) and all three core cases re-derived; six classes confirmed by an orbit count of the 32 phases. Odd-$k$ split, contraction law and slice identity check directly. |

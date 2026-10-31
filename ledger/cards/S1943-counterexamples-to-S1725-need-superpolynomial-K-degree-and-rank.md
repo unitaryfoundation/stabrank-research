@@ -3,14 +3,14 @@ id: S1943
 aliases: [S1943]
 kind: proposition
 title: what a counterexample to the shadow form of S1725 must look like - superpolynomial K, neighbour count, flat rank and degree; the union has approximate F2-degree at most 2 log2(K/eps)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820, S1940, S1941]
 related: [S1725, S0989, S0988, S1425, S1483]
 proofs: [attacks/round30-structure/17-exact-2-covers.md]
-referees: []
+referees: [attacks/round37-referee/referee-R26.md]
 superseded_by:
 tags: [2-cover, shadow, approximate-degree, lower-bound-barrier, round30]
 statement_sha: c6d24c0afd9081a0
@@ -33,3 +33,4 @@ Reading. The standard lower-bound method for flat rank (approximate degree, (b))
 ## History
 
 - 2026-10-10 created in round 30 by route 17.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R26.md`): Correct. (a) ANF monomials are subcubes; (b) Razborov products plus $\mathbf 1_U=e_2(z)$ mod 2; (c) follows from S1941(iii), S1940(ii) and (a). |

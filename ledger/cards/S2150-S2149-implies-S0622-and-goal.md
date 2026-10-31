@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0623, S2243, S2240, S4064, S4104]
 assumes: [S2149]
 concludes: [S0622, S0023]
-related: [S1926, S1927, S2146, S2144, S2145, S2147, S2148, S2260, S2263, S4063]
+related: [S1926, S1927, S2146, S2144, S2145, S2147, S2148, S2260, S2263, S4063, S4093]
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#thm-52]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md, attacks/round31-argon/15-referee-round30-waves22-31.md]
 superseded_by: 
@@ -44,3 +44,4 @@ Proved in `attacks/round30-structure/24-layer-cell-pruning.md` (Section 5.3, The
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: missing step: sealed S2149 bounds multiplicity on layer points, while closure needs a Hilbert bound on the overlap in $\mathbb F_2^n$. The refereed proof assumed the Hilbert form.
 - 2026-10-30 Stays stated: the slicing display is S4104(3), and the step from sealed S2149 to the Hilbert bound stays missing. See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 The slicing display is S4104(3); the card never invokes S0052; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 Still open: with S4104(3) only $h_{Y^+}(k)$ for the overlap above the layer is missing; S2149 says nothing there; see attacks/round38-prove/P11-report.md.

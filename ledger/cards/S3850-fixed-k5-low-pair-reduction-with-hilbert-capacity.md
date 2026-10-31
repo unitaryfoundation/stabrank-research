@@ -3,7 +3,7 @@ id: S3850
 aliases: [S3850]
 kind: theorem
 title: Fixed k=5 conditional bound M >> n^(5/2)/(log n)^(5/2) off low triples, jump fibres and Ov5
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2954, S0045, S0622, S0023, S3277, S3005]
 proofs: [attacks/round35-repair/W2-D-note.md#sec-5]
-referees: []
+referees: [attacks/round37-referee/referee-R01.md]
 superseded_by:
 tags: [dicke-k5, layer-slicing, conditional-bound, successor]
 lean:
@@ -38,3 +38,4 @@ The word "settling" is dropped. The hypothesis is on one decomposition at one $n
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2954.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Minor. Inequality is the union form of note section 3 with $T_*=a_N+17$; it is not a corollary of sealed S3846 and needs S4170(3), which `uses` omits. Repair is the `uses` line. |

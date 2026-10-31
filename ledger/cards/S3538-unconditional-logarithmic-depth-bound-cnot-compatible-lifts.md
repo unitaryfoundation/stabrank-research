@@ -7,11 +7,11 @@ referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["lossless-lifts", "logarithmic-depth", "phantom-collapsible", "cnot-compatible", "S1322"]
-uses: [S3534, S3727, S4274]
+uses: [S3727, S4274, S4411]
 title: Unconditional logarithmic depth bound e_min(c) <= 2 log_2 chi(c) + 2 for CNOT-compatible lifts on phantom-collapsible hypergraphs
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
 statement_sha: 9f4db835698310fc
-related: [S0925, S1322]
+related: [S0925, S1322, S4413]
 ---
 
 # S3538: Unconditional logarithmic depth bound e_min(c) <= 2 log_2 chi(c) + 2 for CNOT-compatible lifts on phantom-collapsible hypergraphs
@@ -37,3 +37,4 @@ Pulling back $\tilde{t}(x, y)$ along the affine graph section $x \mapsto (x, y_{
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Gap: bounds a given basis's depth by S3528's $e^{\min}$ bound; imports S3530
 - 2026-10-30 attacks/round35-repair/succ-14-report.md: missing a log bound for the pullback $t^{(0)}$, a case of S0925, needing rank attainment.
 - 2026-10-31 Uses only the definition, now S4274; its own gap stands. attacks/round36-referee/Y11-report.md.
+- 2026-10-31 Still open: at $k=0$ it is a log bound on every rank-attaining phantom-collapsible decomposition; the pullback may lose rank. Partial result S4413; see attacks/round38-prove/P10-report.md.

@@ -3,7 +3,7 @@ id: S4118
 aliases: [S4118]
 kind: theorem
 title: Leader-pair three-shell restriction and equal-valuation pair subsumption on deep 3-cells
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round36-referee
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2644, S2422, S2403, S2405, S2645]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round36-referee/referee-N05.md]
-referees: []
+referees: [attacks/round37-referee/referee-R32.md]
 superseded_by:
 tags: [deep-3-cell, leader-pair-subsumption, shell-restriction, successor]
 lean:
@@ -51,3 +51,4 @@ Proof. Clause 1: if $e_3\ge e_1$ the top multiplicity is odd, and the cell is em
 
 - 2026-10-30 created in round 36 by agent Z4 as successor of S2644.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: successor of S2644.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Correct. S2400(1), S4026, S4080(1) at $e_{\mathrm{sh}}=e_{\mathrm{cut}}$ give clause 1 and the inclusion. The in-particular follows from S2342(2),(3) along edges of $\widehat G_{\ge e_{\mathrm{cut}}+3}$. |

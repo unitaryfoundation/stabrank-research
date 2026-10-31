@@ -2,15 +2,16 @@
 id: S3337
 title: Pruned 2-3-4 Hypergraph Septic Dicke Reduction at k=7
 kind: theorem
-status: stated
+status: deprecated
 referees: []
 priority: high
 tags: [round32, unit-pivot, 234-hypergraph, k7, septic-dicke, stabilizer-rank]
 uses: [S2952, S3331, S3332, S3335, S3336, S3670, S3671]
-related: [S3338, S4122]
+related: [S3338, S4122, S4353, S4354, S4355, S4345, S4346]
 proofs: [attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4353
 statement_sha: 0089e5fdf2a698c9
 ---
 
@@ -29,3 +30,5 @@ Let $k = 7$ ($e_{\max} = 6$) and let $\psi \in \mathcal{D}_7(\mathbb{F}_2^n)$ ha
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 04, Agent 04): verdict Unverifiable: two-jump cascade not route Thm 5.3
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: stays stated; two-jump cascade is not route Thm 5.3, rests on S3335, S3336.
 - 2026-10-30 Round 36: the Statement names S2683 a solver at depth 2, which no clause of it is; edge dropped, status stays stated; attacks/round36-referee/Z5-report.md.
+- 2026-10-31 attacks/round38-prove/P04-report.md: Jump 2 applies a $k=5$ card to a $k=7$ web, listed Type (4) cells sit at Hadamard depths, no level 5, 6 web; true core S4353, S4354, S4355.
+- 2026-10-31 Referee `attacks/round38-prove/referee-Q07.md` confirmed the rejection of the sealed text.

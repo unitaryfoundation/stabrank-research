@@ -39,3 +39,4 @@ Definition 4.1 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Gener
 ## History
 
 - 2026-10-22 created in round 31 by agent 11.
+- 2026-10-31 S4412 reads every realised cell inside $N_p$ as having at most two pieces; under a larger reading S4412 and S4413 do not apply. See `attacks/round38-prove/referee-Q19.md`.

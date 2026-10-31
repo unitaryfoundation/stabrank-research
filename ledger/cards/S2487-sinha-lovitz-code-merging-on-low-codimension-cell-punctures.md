@@ -3,7 +3,7 @@ id: S2487
 aliases: [S2487]
 kind: proposition
 title: Sinha-Lovitz code merging on low-codimension cell punctures
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2108, S2149, S2240, S2484]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
-referees: []
+referees: [attacks/round37-referee/referee-R10.md]
 superseded_by:
 tags: [cells, code-merging, sinha-lovitz, low-codimension, clustering, round31]
 statement_sha: 39d72105ab3495d0
@@ -39,3 +39,4 @@ Applies Sinha–Lovitz code merging and state clustering (`literature/2610.06819
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R10.md`): Minor. Clause 1 holds with $r_{j,l}$ the rank of the polar form of the $\mathbb Z_4$-valued phase $\overline{\tau_j}\tau_l$; $q_j$ is undefined, and I supply the Gauss sum. Clause 2 is Lemma 3.3's proof with $K=k_{\mathrm{low}}

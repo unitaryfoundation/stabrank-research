@@ -3,14 +3,14 @@ id: S0404
 aliases: [S0404]
 kind: proposition
 title: the sieve target has a whole-web Pauli split iff n = 0 mod 4 (n >= 7)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0403, S4221]
 related: [S0209, S0405, S0182]
 proofs: [attacks/round26-towers/03-invariant-subwebs.md]
-referees: []
+referees: [attacks/round37-referee/referee-R09.md]
 superseded_by:
 tags: [exact, projection, rank-2, sieve]
 statement_sha: 31ba9f5d62731d5a
@@ -32,3 +32,4 @@ Route 03 of round 26, Prop 3.3. Both projections must be multiples of stabilizer
 
 - 2026-10-05 created and proved in round 26 by route 03.
 - 2026-10-31 Edge S0203 re-pointed to S4221: the parenthetical equivalence uses the rank equalities and concatenation; see attacks/round36-referee/Y6-report.md.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R09.md`): Minor. Case analysis on $a$ is sound in both directions. $O,e_2$ are undefined in the sealed text (read from S0403), and the sealed parenthetical cites refuted S0203; S4221 supplies it. |

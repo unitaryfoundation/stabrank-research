@@ -3,7 +3,7 @@ id: S3994
 aliases: [S3994]
 kind: theorem
 title: Shifted-cone and weight-at-least-2 rest overlap bounds on a coordinate subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3182, S2726]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-3, attacks/round35-repair/W2-K-note.md#sec-2]
-referees: []
+referees: [attacks/round37-referee/referee-R07.md]
 superseded_by:
 tags: [dicke, shifted-cone, overlap-decomposition, double-counting, round35]
 statement_sha: 313985450a016e93
@@ -44,3 +44,4 @@ Note the shape of Regime II: the $t = 1$ term has no division.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of Regimes II and III of S3182(2), false term dropped.
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R07.md`): Correct. Regime II slices and the double counts for $t = 1$, $2 \le t \le \mu$ and $\mathcal{A}^{(1)}_\mu$ check; Regime III follows from the meet law with $l_1, l_2$. |

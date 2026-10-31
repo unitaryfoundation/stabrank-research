@@ -9,7 +9,7 @@ round: attacks/round31-argon
 uses: [S0425, S0544, S0940, S2462, S3788, S3789, S3790, S3791]
 assumes: []
 concludes: []
-related: [S0546, S2107]
+related: [S0546, S2107, S4373, S4374, S4375, S4376, S4377]
 proofs: [attacks/round31-argon/09-single-flat-l1-code-merging.md]
 referees: []
 tags: [single-flat, m6, log-law, mod2-fibre, cramer-hadamard]
@@ -41,3 +41,4 @@ Let $t = \sum_{l=1}^6 c_l \tau_l \in L_V = V \cap R^A$ ($c \in \mathbb{Q}(i)^6$)
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R02.md`): Gap. 2a misses $S=\pm4\pm4i$ (explicit family with $\min v=5$); 2c cites S0425 for a depth it does not give, false on S0940; Case 3 has no proof. 2a and 2c repair; Case 3 does not. |
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: missing route Case 3, $\rho_{\max}\le4$, cross-fibre clearing within $\varpi^4$; Cases 1, 2 repaired in S3792; S3793 confines the open family; no superseded_by.
 - 2026-10-31 Route 09 Theorem 4.1 never invokes S2161, which appears only under S2460; edge dropped, card stays stated; attacks/round36-referee/Y8-report.md.
+- 2026-10-31 Open. Case 3 needs cross-fibre clearing on a kernel of rank at least 2; S4373, S4376 close two sub-cases. Missing lemma in attacks/round38-prove/P06-report.md.

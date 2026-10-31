@@ -3,7 +3,7 @@ id: S4003
 aliases: [S4003]
 kind: lemma
 title: Affine directional derivative of a Pauli contraction on a full-support phase
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3185, S2620]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#thm-61]
-referees: []
+referees: [attacks/round37-referee/referee-R07.md]
 superseded_by:
 tags: [dicke, directional-derivative, even-swap-contraction, round35]
 statement_sha: 1e61432580362e60
@@ -45,3 +45,4 @@ Nothing here needs $k$, $J \subseteq C$ or even weight.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, carding route Theorem 6.1(3) in place of S3185(3).
+- 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R07.md`): Correct. Direct computation of $\overline{\tau} g\tau$ on $\{0_J\} \times \mathbb{F}_2^{S \setminus J}$ gives $\eta(-1)^{\alpha \cdot z}$; all four cases, including factors, check. |
