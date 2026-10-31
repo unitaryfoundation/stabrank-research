@@ -3,7 +3,7 @@ id: S3841
 aliases: [S3841]
 kind: theorem
 title: Reed-Muller degree 2(rho-1) of phase-sum predicates on subflats of a relative affine-phase flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2945, S2946, S2958, S3629]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md#thm-42]
-referees: []
+referees: [attacks/round36-referee/referee-N45.md]
 superseded_by:
 tags: [reed-muller, degree-collapse, parity-hull, successor]
 lean:
@@ -38,3 +38,4 @@ Route 33 Theorem 4.2(1); `attacks/round35-repair/referee-R08.md`, section S2945.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2945.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Correct. On $A_{T,a}$ relative phases are signs of degree $\le2$, so $r_{\lambda,\mathrm{rel}}=0$; S2620(1),(3) on $F$ give the degree and support bounds. |

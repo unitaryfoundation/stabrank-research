@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0164, S0165, S1320, S1321, S1680]
+uses: [S0164, S1320, S1321, S1680, S4212]
 related: [S1322, S1546, S2180, S2181, S2183]
 proofs: [attacks/round30-structure/26-general-lossless-lifts.md]
 referees: [attacks/round30-structure/31-referee26-off-support-lifts.md]
@@ -43,3 +43,4 @@ Proved in `attacks/round30-structure/26-general-lossless-lifts.md` (Proposition 
 
 - 2026-10-14 created in round 30 by Agent 5 (Route 26).
 - 2026-10-14 refereed Correct by round 30 route 31 (attacks/round30-structure/31-referee26-off-support-lifts.md Section 1.4). Status set to refereed.
+- 2026-10-31 Edge S0165 re-pointed to S4212: clause 2 cites part (2), unchanged and same label; see attacks/round36-referee/Y5-report.md.

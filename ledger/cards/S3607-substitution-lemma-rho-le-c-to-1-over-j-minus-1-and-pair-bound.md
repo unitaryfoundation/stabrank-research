@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S3608]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#5-substitutions-s3606s3609]
-referees: [attacks/round33-xenon/02-referee-01.md]
+referees: [attacks/round33-xenon/02-referee-01.md, attacks/round36-referee/referee-N108.md]
 superseded_by:
 tags: [word-dictionary, substitution, upper-bound, lower-bound, round33, xenon]
 statement_sha: 5c4a5ff6d6b53a50
@@ -35,3 +35,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 5 (proof); attacks/round
 
 - 2026-10-27 created in round 33 (xenon); proof written by the coordinator.
 - 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct); status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N108.md`): Correct. $\Phi$ on first factor gives $W_{k+j-1}\le cW_k$; two letters give $W_j\le2c$. The $c_T$ clause is not in the route's lemma but is one line from S3600, which is in `uses`. |

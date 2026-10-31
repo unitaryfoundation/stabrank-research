@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0041, S0054, S0100, S0101, S0621]
+uses: [S0041, S0100, S0101, S0621, S4234]
 assumes: [S0624]
 concludes: [S0622]
 related: [S0111, S0112, S0357, S0623]
@@ -35,3 +35,4 @@ General-$k$ form of [[S0111]] (which is $k=5$, range $n^{3/5-\epsilon'}$, factor
 
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §2, §5: Lemma 10.0(b) (odd denominators cleared by a unit), Thm 10.1(1) and Cor 10.2 re-derived at general $k$; the choice $\epsilon'=\frac12\min(\delta,1-\frac2k)$ satisfies $0<\epsilon'<\min(\delta,1-\frac2k)$). Status set to refereed.
+- 2026-10-31 Takes Lemma 10.0(b) and Cor 10.2 at general $k$, S4234 clauses 1 and 3; attacks/round36-referee/Y7-report.md.

@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-03
 round: attacks/round25-exchange
-uses: [S0001, S0004, S0100, S0111]
+uses: [S0001, S0004, S0100, S4235]
 assumes: [S0132]
 concludes: [S0045]
 related: [S0112, S0131]
@@ -33,3 +33,4 @@ Reduction card. Proof: apply the hypothesis to one rank-attaining span $V$ of $\
 ## History
 
 - 2026-10-03 card created; instance of the third sufficient form of S0111.
+- 2026-10-31 Takes $a_{\max}(V)\le CM^\theta$ implies the goal, S4235 clause 4(b), which stands for every $\theta<3/10$; attacks/round36-referee/Y7-report.md.

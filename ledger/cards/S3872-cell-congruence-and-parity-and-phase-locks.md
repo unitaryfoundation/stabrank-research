@@ -3,14 +3,14 @@ id: S3872
 aliases: [S3872]
 kind: theorem
 title: 2-term cell congruence on a phase atom, parity lock at depth e_sh+2, phase lock at depth e_sh+3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S3870, S3871]
 related: [S3001, S2401, S2403, S3266]
 proofs: [attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N82.md]
 superseded_by:
 tags: [project-b, phase-atom, parity-locking]
 statement_sha: 31608cdcc16647dc
@@ -43,3 +43,4 @@ W2-E-note section 5. R11 note on S3001.
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of the bullets of S3001(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N82.md`): Correct. S2240(1) and S3871 give the congruence, ultrametricity gives $e_3=e_{12}(\zeta)$, two points give $v_\varpi(w-w')\ge e_3-e_{\mathrm{sh}}$, and $w^2$ records the parity. |

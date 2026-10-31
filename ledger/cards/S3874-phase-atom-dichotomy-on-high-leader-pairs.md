@@ -3,14 +3,14 @@ id: S3874
 aliases: [S3874]
 kind: theorem
 title: ambient-low subcriticality and phase-atom dichotomy on high-dimension leader pairs
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2240, S2401, S3000, S3870, S3871]
+uses: [S2240, S3000, S3870, S3871, S4080]
 related: [S3003, S2403, S2803, S2804, S3872]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md#thm-51, attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N92.md]
 superseded_by:
 tags: [project-b, leader-pair, 4-overlap, kraft-inequality]
 statement_sha: e09060cc8b9c87ff
@@ -41,3 +41,5 @@ W2-E-note section 6. Route 36 Theorem 5.1. S2804 is not used: the count above re
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3003.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: leaders and $b_{12}$ are S4080(1), (5).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N92.md`): Minor. Every count checked. $M_{\mathrm{deep}}$ is undefined in S3870, read $|H_{\mathrm{deep}}|$. The proof cites refuted S2401 for $b_{12}$; S4080(5), in `uses`, gives it. |

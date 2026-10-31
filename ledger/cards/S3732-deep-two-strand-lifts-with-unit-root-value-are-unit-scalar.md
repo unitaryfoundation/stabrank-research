@@ -3,17 +3,17 @@ id: S3732
 aliases: [S3732]
 kind: theorem
 title: a deep two-strand lift in V in regime (R) with gamma a unit is unit-scalar, so chi(c) <= 2L+3
-status: proved
+status: refuted
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0921, S1542, S2282, S3729, S3730, S3731]
+uses: [S0921, S1542, S4291, S4292, S4293, S4294]
 assumes: []
 concludes: []
-related: [S3535, S2283, S1546, S1322]
+related: [S3535, S2283, S1546, S1322, S4295]
 proofs: [attacks/round35-repair/succ-14-note.md]
 referees: []
-superseded_by:
+superseded_by: S4295
 tags: [lossless-lifts, two-strand-chain, round35]
 lean:
 statement_sha: 2d0411d3580c66e8
@@ -33,6 +33,11 @@ Scope: lifts in $V$ with $\gamma\in\mu_4$ only. The values $\gamma=0$ and $v_\va
 
 `attacks/round35-repair/succ-14-note.md`, Section 6. New in this repair note; not in route 14. Needs a referee.
 
+Refuted in round 36: the counterexample is Example K of `attacks/round36-referee/referee-N72.md`, rechecked in `attacks/round36-referee/Y13-note.md` and `attacks/round36-referee/referee-N120.md`.
+
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Correct. $|F_x|=1$ on the atom, S2282(3), S3731 give $d=0$, $|\sigma_l|=1$; $\sigma_l\in\mathbb Z[i]$ gives $\mu_4$; S1542 applies to $\sigma_l^{-1}\tilde s_l$ in the piece basis. Every step rechecked. |
+- 2026-10-31 Re-pointed to the conditional successors; the proof now covers only the form S4295 under support preservation. attacks/round36-referee/Y13-report.md.
+- 2026-10-31 Pass 4's Correct took S3729-S3731 as given, and those are refuted. Example K of `attacks/round36-referee/referee-N72.md` has both regimes and $\gamma=1$ with $\sigma_{B^0_a}=2$, rechecked in `attacks/round36-referee/Y13-note.md`.

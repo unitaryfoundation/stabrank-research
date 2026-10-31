@@ -4,10 +4,10 @@ slug: spanning-tree-pair-web-exchange-eliminating-m2-blowup
 title: Spanning-tree pair-web coefficient exchange eliminating the quadratic piece blowup in S2243
 kind: theorem
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N52.md]
 priority: high
 tags: [pair-web, spanning-tree, coefficient-exchange, valuation-descent, H-deep]
-uses: [S0001, S0065, S2142, S2241, S2242, S2243, S2342]
+uses: [S0001, S2242, S2342, S2240]
 assumes: []
 concludes: []
 updated: 2026-04-13
@@ -55,3 +55,9 @@ Thus on every $x \in X_2$, $\sum_{l \in H_{\mathrm{deep}}} \tilde{c}_l s_l(x) = 
 ## Obstructions / Notes
 
 - This theorem strictly supersedes S2243: instead of decomposing the deep sum edge-by-edge into $\binom{|H_{\mathrm{deep}}|}{2}$ pairwise intersection indicators $\mathbf{1}_{A_l \cap A_{l'}}$ (which suffered from both the quadratic $\binom{m}{2}$ piece blowup and the uncontrolled dimension of $A_l \cap A_{l'}$), shifting $c_l \mapsto c_l - c_{l_0}$ on each connected component of $G_2$ preserves every 2-cell value on the **original** high pieces $\{s_l\}_{l \in H_{\mathrm{deep}}}$ while dropping all deep valuations to $\le e_{\mathrm{sh}} + 2$ (and setting one root coefficient $\tilde{c}_{l_0} = 0$ per component of depth $\ge e_{\mathrm{sh}}+3$).
+
+## History
+
+- 2026-10-30 Card and proof contain no layer count; S0065 is cited only near a definition of $D_k$; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N52.md`): Minor. All three clauses proved; route proof needs only S2240(1)-(2). Card proof cites S2241 where S2240(2) and S2242(1) are meant, a one-line repair; S2240 missing from `uses`. |
+- 2026-10-31 Per attacks/round36-referee/referee-N52.md, S2240 gives the congruence and 1-cell emptiness, S2241 is miscited, and S2142, S2243 are setting and comparison only.

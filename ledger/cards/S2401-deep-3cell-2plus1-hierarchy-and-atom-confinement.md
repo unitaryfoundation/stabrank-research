@@ -3,17 +3,17 @@ id: S2401
 aliases: [S2401]
 kind: theorem
 title: Complete classification of deep 3-cells off U_<=T* via 2+1 valuation hierarchy and gap-delta phase-atom confinement
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2240, S2241, S2242, S2400]
+uses: [S2240, S2400]
 assumes: []
 concludes: []
-related: [S2122, S2243, S2402, S2403, S2404, S2405]
+related: [S2122, S2243, S2402, S2403, S2404, S2405, S4080]
 proofs: [attacks/round31-argon/06-outside-layer-3cell-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4080
 tags: [deep-3-cell, valuation-hierarchy, phase-atom-confinement, hyperplane-forcing, round31]
 statement_sha: b4402c8442180208
 ---
@@ -41,6 +41,10 @@ Pushes the 2-cell phase-atom confinement theorem [[S2242]] to deep 3-cells. Beca
 
 Proved in `attacks/round31-argon/06-outside-layer-3cell-protrusion.md` Section 2 (Lemma 2.1, Theorem 2.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N01.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 06.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N01.md`): Wrong. Clause 4(b) fails: an explicit deep 3-cell has density $1$, not $\le1/4$. The proof's independence hypothesis was dropped, and its sign-lock has $s$ swapped. Clauses 1 to 4(a) stand. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: Wrong in attacks/round36-referee/referee-N01.md; clause 4 second bullet fails (density 1, swapped sign). Successor S4080 keeps the rest.

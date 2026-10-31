@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0001, S0041, S0100, S0144]
 related: [S0442, S0146, S0764, S0562, S0666, S1921, S1723]
 proofs: [attacks/round30-structure/16-layer-multiplicity.md]
-referees: [attacks/round30-structure/20-referee-16.md]
+referees: [attacks/round30-structure/20-referee-16.md, attacks/round36-referee/referee-N37.md]
 superseded_by:
 tags: [exact, 2-adic, multiplicity, exchange, round30]
 statement_sha: 0d210ba559ce36f5
@@ -35,3 +35,4 @@ Lattice form: if a stabilizer basis $B$ of $V$ has multiplicity $\le2$ then $\va
 - 2026-10-10 created in round 30 by route 16.
 - 2026-10-10 refereed Correct by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 1): integrality of $t_W$, equal valuations on meeting pieces, $\mu_4$ as representatives of $(R/\varpi^3)^*$, the spanning-tree propagation and its validity on non-tree edges, "two fourth roots summing to $0$ mod $\varpi^3$ cancel exactly", and the dependence $\sum_{C'}\omega_ls_l=0$ re-derived; only independence of the deep pieces is used. Consistency check re-run with identical counts (19 370 decompositions, 24 per level with deep multiplicity $3$ and presented depth $3$ or $4$). Status set to refereed.
 - 2026-10-12 coordinator (ledger review): lattice form added to the Description, absorbing route 15's duplicate S1900.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Correct. Integrality, equal valuations, spanning-tree propagation and exact cancellation mod $\varpi^3$ re-derived; the local hypothesis is what the proof uses. |

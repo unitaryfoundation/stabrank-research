@@ -8,12 +8,12 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S1640, S2140, S2560, S2568, S2760]
+uses: [S2560, S2760, S0041]
 assumes: []
 concludes: []
 related: [S2762, S2763, S2766]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N09.md]
 tags: [dicke, affine-flats, zero-support-even-swap, singleton-pinning, outside-layer-protrusion, venn-cell]
 statement_sha: f58ff703f8b1197b
 ---
@@ -52,3 +52,6 @@ Proved in `attacks/round31-argon/24-swap-pair-subcube-protrusion.md` (Section 2,
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 24.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N09.md`): Minor. Every dimension and weight claim checks. One slip: $\Lambda_{k+2}\sqcup\dots\subseteq A_T\setminus\Lambda_k$ is false as a set inclusion; read $(\Lambda_{k+2}\sqcup\dots)\cap A_T$. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S2568 is listed but never invoked (attacks/round36-referee/referee-N09.md).
+- 2026-10-30 N09 uses correction: S0041 gives notation; four cards are never invoked; S2760 stays as the source of the name $E_{pair}$; attacks/round36-referee/Z6-report.md.

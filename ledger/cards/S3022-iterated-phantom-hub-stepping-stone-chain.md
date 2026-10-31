@@ -8,10 +8,10 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2420, S2620, S2621, S2881, S2882, S2888, S3020, S3021]
+uses: [S0001, S2620, S2621, S2882, S3020, S4119, S4160]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149]
+related: [S0023, S0045, S0351, S0622, S2149, S4162]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: [attacks/round35-repair/referee-R12.md]
 tags: [dicke, stepping-stone-chain, phantom-hub, core-refinement, telescoping-split, round31]
@@ -42,3 +42,6 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 2.2 
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R12.md`): Correct. Budget induction checked with skipped $s$ values and overshoot $s_r>\mu_{\max}$; forced Outcome (a) uses $2^{\dim F_r}>M2^{T_*}$, which the hypothesis gives; outer-coset bookkeeping holds. |
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: budget induction on S3020, S3021, S2881; no closure step.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: route 37 Theorem 2.2 uses S3020, S3021, S2881 only; S2622 is not invoked.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: route 37 Theorem 2.2 uses S3020, S3021, S2881 only; S2420 not invoked; edge dropped.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: uses the phantom-hub clauses of S3021, which stand in S4119; the third display of clause 2 is not used.
+- 2026-10-30 Clause 2 uses the split and full-support promotion, which stand in S4160; S2888(1) is only a budget comparison, attacks/round36-referee/Z9-report.md.

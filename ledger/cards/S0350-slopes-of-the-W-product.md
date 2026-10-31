@@ -3,13 +3,13 @@ id: S0350
 aliases: [S0350]
 kind: theorem
 title: slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 <= lambda(3) <= 5/6; gamma(3^j, t 3^j) <= ab/4 + 3t/4; gamma >= ab/4 at every cell with ab <= 20
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0317, S0318, S0319, S0321, S0372, S0323, S0324]
 related: [S0339, S0320]
 proofs: [writeup/series/06g_layer_constants_more.tex, attacks/dicke-program/proofs/strengthenings.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N57.md]
 superseded_by:
 tags: [W-state, layer-constant]
 statement_sha: 6cb893751bd4b04c
@@ -32,3 +32,4 @@ Note 6g, Theorem 4. Subadditivity in $b$ is the union of two $K_{a,b}$ patterns;
 - 2026-10-02 card created from Note 6g of the Dicke series.
 - 2026-10-03 the cross-check caveat on [[S0323]] to [[S0325]] is discharged (two independent enumerations of the (3,4) list agree); Description updated.
 - 2026-10-04 `uses`: [[S0322]] replaced by [[S0372]] (S0322 deprecated and superseded by S0372 after the paper review of issue 1; the facts used here are unchanged).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Correct. 06g Theorem 4 proves every clause from S0318, S0319, S0321, S0372, S0323, S0324. Arithmetic and cell list rechecked. Lower bounds at $(4,4),(3,6),(4,5)$ rest on `proved` computation cards. |

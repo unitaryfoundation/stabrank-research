@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, phantom-clusters, unit-modulus-exchange, pair-web-exchange, referee-synthesis]
-superseded_by: S3164
+superseded_by: S3982
 statement_sha: 14548d19e5472400
 ---
 

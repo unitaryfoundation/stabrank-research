@@ -3,18 +3,19 @@ id: S2888
 aliases: [S2888]
 kind: theorem
 title: Greedy maximal-core hub refinement and polynomial-in-codimension leaf bound for telescoping hub trees
-status: refereed
+status: refuted
 priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2142, S2421, S2881, S3797, S3880, S3887, S4040]
+uses: [S0001, S2881, S3797, S3880, S3887, S4040]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2422]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-5, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, core-refinement, telescoping-tree, leaf-count, codimension-bound, round31]
+superseded_by: S4162
 statement_sha: d9f3e6866b0f5da6
 ---
 
@@ -37,8 +38,12 @@ Proves that any high-dimensional intersection flat $A_{T_0}$ can be greedily ref
 
 Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Section 5.2 (Theorem 5.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N14.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: needs S2883(1) only, now S3797, S3880; (2) is a path count of its own.
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: only the tree definition of S2887, now S3887; (1) also needs the inclusion of S2883(1), which S3880 does not state, now S4040.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N14.md`): Wrong. Clause 2 closed form is false: $I_*=1$, $m_*=8$, $D=2$ gives $209>200$; a realised tree with $I_*=2$, $m_*=28$, $D=3$ has $90217>89373$ leaves. Clause 1 and the sum bound stand. |
+- 2026-10-30 Closed form of clause 2 false: $I_*=1$, $m_*=8$, $D=2$ gives $209>200$ (attacks/round36-referee/referee-N14.md); the rest stands as S4162, attacks/round36-referee/Z9-report.md.

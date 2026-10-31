@@ -8,12 +8,12 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0065, S2142, S2240, S2241, S2242, S2342, S2343]
+uses: [S0001, S2240, S2242, S2342]
 assumes: []
 concludes: []
-related: [S2344, S2346, S2400, S2401, S2641, S2643]
+related: [S2344, S2346, S2400, S2401, S2641, S2643, S2343]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N05.md]
 tags: [phase-normalization, valuation-shell, component-collapse, valuation-descent, H-deep, round31]
 statement_sha: 09fc203eae2db30b
 ---
@@ -42,3 +42,5 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 18.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Correct. Algebra of clause 1 and pointwise shell vanishing are right; the iteration survives because each cited congruence is used pointwise on $X_2$ only. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S0065, S2142, S2241 never invoked; S2343 is only compared with (attacks/round36-referee/referee-N05.md).

@@ -3,10 +3,10 @@ id: S3515
 title: Top-degree principal-minor varpi-adic clearing obstruction for Walsh Dicke decompositions
 kind: theorem
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N110.md]
 priority: high
 tags: [dicke, 2-adic, stabilizer-rank, walsh-hadamard, full-support]
-uses: [S3502, S3506, S3514]
+uses: [S3502, S3506, S4285]
 related: [S1481, S2107, S2545, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
 date: 2026-10-26
@@ -32,3 +32,5 @@ Apply the non-Archimedean ultrametric valuation $v_\varpi$ on $\mathbb{Z}[i]$ to
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: ultrametric minimum argument verified; $D_{\mathrm{fs}}$ defined only in the route
 - 2026-10-29 spurious `uses` entries removed: S0420, S2323 (referee review: not used by the proof).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N110.md`): Minor. All three clauses follow from the ultrametric on the S3514 display and S3506(3). Only slip: $D_{\mathrm{fs}}(M')$ is defined in no card; that hypothesis is unused and need only be read as $\alpha\ne0$. |
+- 2026-10-31 Round 36: needs only the display and valuations of S3514(2), unchanged in S4285; re-pointed; attacks/round36-referee/Y12-report.md.

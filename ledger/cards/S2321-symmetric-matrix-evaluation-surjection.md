@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2320, S2322]
 proofs: [attacks/round31-argon/02-diagonal-clifford-full-support.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N65.md]
 superseded_by:
 tags: [linear-algebra, F2, symmetric-matrices, diagonal-clifford, round31]
 statement_sha: ada3a0a8532cb1c9
@@ -36,3 +36,4 @@ The linear-algebraic core of the diagonal-Clifford simultaneous full-support red
 ## History
 
 - 2026-10-22 created in round 31 by agent 02.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N65.md`): Correct. Explicit preimages of every $e_\ell$ check; rank-nullity gives $\binom n2$; equal fibres give the probabilities; the $a=0$ cases are trivial. |

@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0100, S0101, S0110, S0055, S0039]
+uses: [S0100, S0101, S0055, S0039, S4181]
 related: [S0109, S0057]
-proofs: [attacks/round25-exchange/01-basis-exchange.md]
-referees: [attacks/round25-exchange/08-referee-01.md]
+proofs: [attacks/round25-exchange/01-basis-exchange.md, attacks/round23-capture/37-l1peel.md, attacks/round23-capture/47-hyperplanes.md]
+referees: [attacks/round25-exchange/08-referee-01.md, attacks/round36-referee/referee-N85.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, adversaries]
 statement_sha: 2874d62a32787a7f
@@ -34,3 +34,6 @@ Referee notes (08, §7): the lattice computations for the deep chain (block indi
 
 - 2026-10-02 created and proved in round 25 by agent 01.
 - 2026-10-02 refereed by agent 08 (`attacks/round25-exchange/08-referee-01.md` §7): Correct. Status set to refereed.
+- 2026-10-30 Edge S0110 re-pointed to S4181: only clause (i) and depth at most 2 at rank 2 are used; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N85.md`): Minor. Every family recomputed. Only slip: route Prop 4.1 writes $P_t=Q_t\sqcup X_{t+1}$ at $t=L$, where $P_L=Q_L$; dimension count ($2L+1$ independent pieces, $2L+1$ blocks) repairs it. |
+- 2026-10-31 Routes 37 and 47 cited by the sealed text were pruned while named by number only; restored from git and named here, per `attacks/round36-referee/referee-N85.md`.

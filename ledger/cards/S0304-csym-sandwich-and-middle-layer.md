@@ -3,13 +3,13 @@ id: S0304
 aliases: [S0304]
 kind: theorem
 title: c_T <= c_sym <= 4 c_T; chi(T^m) <= S(m) <= (m+1) chi(D^(2m)_m); middle layer exponential iff T^m is
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0300, S0302, S0335]
 related: [S0221, S0220, S0331]
 proofs: [writeup/series/01_transfer.tex, writeup/series/02_spanning_middle_layer.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N121.md]
 superseded_by:
 tags: [Dicke, transfer, T-state, spanning, exponent]
 statement_sha: 12d388a8dada7e4d
@@ -31,3 +31,4 @@ Note 2, Corollaries 5 and 8 and Theorem 7, with Note 1, Corollary 2, items 2 and
 ## History
 
 - 2026-10-02 card created from Notes 1 and 2 of the Dicke series.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N121.md`): Correct. Every clause rederived: restriction gives $\chi(D^m_k)\le\chi(D^{2m}_m)$, the layer sum bounds $S(m)$, [[S0302]] gives $4c_T$ and the equivalence, and $D^{2m}_m\in\mathrm{Sym}_{2m}$ gives $2c_{\mathrm{sym}}$. |

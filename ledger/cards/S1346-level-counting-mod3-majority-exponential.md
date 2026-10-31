@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0001, S0346, S1340]
+uses: [S0001, S1340, S4200]
 related: [S0060, S0341, S0392, S0620, S1342, S1345, S1348, S1349]
 proofs: [attacks/round29-depth/37-orthogonal-targets.md, "literature: Smolensky STOC 1987 and Razborov Mat. Zametki 41 (1987) - every F2 polynomial of degree <= c0 sqrt(n) disagrees with MOD_3 resp. majority on an absolute fraction eps0 of inputs"]
 referees: [attacks/round29-depth/40-referee-37.md]
@@ -35,3 +35,4 @@ Contrast with the layer: $\rho_2(\mathbf 1_{\Lambda_k})$ is polynomial ([[S0060]
 
 - 2026-10-10 created in round 29 by route 37.
 - 2026-10-10 refereed Correct after fix by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1346). Statement (unbuilt) amended: old "with $s_i$ primitive stabilizer states and depth", new "with $c_i\in\mathbb Q(i)^\times$, $s_i$ primitive stabilizer states, and depth" (depth is defined only for $\mathbb Q(i)$ coefficients). Steps re-derived: S0346 item 3 for every $0/1$ target via the carry lemma; Razborov's random-product approximation; the arithmetic giving $\log_2(4r)\ge(c_0\sqrt n-C_0)2^{-\lfloor D/2\rfloor}-2$ and the three corollaries. Literature-dependent on Smolensky/Razborov (existence of $c_0,\epsilon_0$ only); `proofs` names it. Status set to refereed (from `stated`); effective status is bounded by S0346 (`proved`).
+- 2026-10-30 Round 36: uses S0346 item 3 for a general 0/1 target; S4200(3) seals exactly that. See attacks/round36-referee/Y4-report.md.

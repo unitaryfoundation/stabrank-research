@@ -7,8 +7,8 @@ status: proved
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0100, S0101, S0110]
-related: [S0109, S0054, S0108]
+uses: [S0100, S0101]
+related: [S0109, S0054, S0108, S4181]
 proofs: [attacks/round25-exchange/01-basis-exchange.md, attacks/round25-exchange/08-referee-01.md]
 referees: []
 superseded_by:
@@ -31,3 +31,4 @@ Replacement for [[S0109]], which stated the $n\ge5$ facts for $n\ge4$. The flatn
 ## History
 
 - 2026-10-02 created in round 25 by referee agent 08, superseding S0109.
+- 2026-10-30 Edge S0110 dropped: the lattice computation of route 01 Prop 4.5 does not invoke it, and it appears only in a remark; see attacks/round36-referee/Y2-report.md.

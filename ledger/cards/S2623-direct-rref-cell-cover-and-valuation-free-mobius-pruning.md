@@ -3,18 +3,18 @@ id: S2623
 aliases: [S2623]
 kind: theorem
 title: Direct RREF low-dimension cell cover and valuation-free full-web Boolean Mobius pruning at T0 = 3(mu0-1) + k + aN
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0047, S0065, S2140, S2142, S2420, S2422, S2423, S2620, S2621, S4031]
+uses: [S0001, S0004, S0041, S0047, S2420, S2620, S2621, S4031]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149]
+related: [S0023, S0045, S0351, S0622, S2149, S4114]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4114
 tags: [dicke, mobius-pruning, valuation-free, rref-pivot, coherent-pair-vanishing, round31]
 statement_sha: 5588891f8479a1e1
 ---
@@ -41,7 +41,11 @@ Sharpens `S2423` in three ways: (1) when all layer-active cells have $\dim A_T \
 
 Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Section 4, Theorem 4.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N05.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: S2622(2) in the sealed text is notation for the recursion of $d_{\mathrm{cut}}$, now S4031; the proof is a union bound.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Wrong. Every displayed inequality holds, but "unique $T$" fails for $A_T$ (only for cells) and "drops out of $\mathcal F$" fails: the same flat re-enters through another pair. Two explicit examples in Notes. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Wrong in attacks/round36-referee/referee-N05.md; uniqueness fails for flats and the flat of a coherent pair can re-enter. S4114 keeps every inequality, in cell form.

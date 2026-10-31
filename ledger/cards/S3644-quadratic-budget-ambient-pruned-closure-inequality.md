@@ -3,7 +3,7 @@ id: S3644
 aliases: [S3644]
 kind: theorem
 title: Quadratic-budget ambient-pruned closure inequality with high-pair 3-cell, 4-cell and Ov5 remainder
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3286, S3106, S3641, S2803]
 proofs: [attacks/round35-repair/succ-0203-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N104.md]
 superseded_by:
 tags: [dicke-layer, leader-pair, slicing, closure]
 lean:
@@ -37,3 +37,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 2, Theorem 2.2: apply S
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203. Successor of the inequality in S3286.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N104.md`): Correct. Theorem 2.2 is the sealed text. Each fibre has all pairs high or lies in a low pair flat; S3640 and subadditivity finish. $d_2\ge T$ is never used, which is harmless. |

@@ -3,7 +3,7 @@ id: S3900
 aliases: [S3900]
 kind: lemma
 title: Coherent leader pair - third piece coefficient and exact phase identity at gap 1 and 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3061, S3926, S2682, S3692]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-1, attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
-referees: []
+referees: [attacks/round36-referee/referee-N24.md]
 superseded_by:
 tags: [2-adic, 3-cell, coefficient-locking, phase-locking, successor]
 lean:
@@ -43,3 +43,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 1. No computation.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3061.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N24.md`): Correct. $r_1\equiv r_2$ mod $\varpi^\delta$ fixes $(\zeta,\eta)$ by S3923; the three phase identities and three coefficient rewrites were redone and hold. |

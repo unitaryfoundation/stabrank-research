@@ -8,12 +8,12 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0052, S2240, S2242, S2342, S2343, S2401, S0041]
+uses: [S0001, S0047, S2240, S2242, S2342, S0041, S4080, S3783]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-1, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N14.md]
 tags: [dicke, pair-web-exchange, discrepancy-locus, 3-cell, regime-a, round31]
 statement_sha: a489850c9f958c5f
 ---
@@ -39,3 +39,7 @@ Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Sectio
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: the Type II step cites S2344(3) and S2401(2) at gap $\ge3$; S2401(2) suffices and is already in uses.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N14.md`): Minor. Every clause checks. S0052 as sealed lacks the exceptional set and the threshold; its proof (Thm 4.2) reruns verbatim with $U_{\le T_*}\cup\Delta_3$. The S2344(3) citation is replaced by S2401(2). |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: Regime-A edges use S2401(2), now S4080(2).
+- 2026-10-30 N14: S2343 is not invoked logically, the last step needs the exceptional-set form S3783, and S2401(2) replaces the route's S2344(3), attacks/round36-referee/Z9-report.md.
+- 2026-10-30 The last step is S3783, already in uses (N14); attacks/round36-referee/Y1-report.md.

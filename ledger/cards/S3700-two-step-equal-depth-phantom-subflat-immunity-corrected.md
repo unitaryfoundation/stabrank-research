@@ -3,7 +3,7 @@ id: S3700
 aliases: [S3700]
 kind: theorem
 title: Two-step equal-depth phantom-subflat immunity with the exact condition on the coefficient difference
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3384, S3701, S3702, S2880]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-1, attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md#thm-51]
-referees: []
+referees: [attacks/round36-referee/referee-N103.md]
 superseded_by:
 tags: [round35, dicke, phantom-immunity, unit-modulus-indicator, 2-step-extension]
 lean:
@@ -38,3 +38,4 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 1; the valuation compu
 - 2026-10-30 created in round 35 by agent succ-07.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: replace S3160, S3164 by S3970.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: setting now S3970, which holds the same $H$, $g_T^H$ and indicators as S3164.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N103.md`): Correct. The three valuations follow from $1+\omega$ having valuation $2$, $1$ below $\varpi^3$; $g_T^H=-g_S^H$ on $A_{T'}$ gives both vanishings; the equivalence is $v_\varpi(c_1-c_2)=3-e+v_\varpi(r_1-r_2)$. |

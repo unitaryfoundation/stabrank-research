@@ -3,7 +3,7 @@ id: S3684
 aliases: [S3684]
 kind: theorem
 title: Almost pure leader-pair m-cells are isotropic with codimension at least r_12
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3341, S3342, S3343, S2861]
 proofs: [attacks/round35-repair/succ-05a-note.md#forcing, attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md#thm-13]
-referees: []
+referees: [attacks/round36-referee/referee-N77.md]
 superseded_by:
 tags: [gaussian-integers, symplectic-geometry, isotropic-subspaces, overlap-stratification]
 lean:
@@ -39,3 +39,4 @@ Note section 3.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3342.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N77.md`): Correct. $A_T \setminus \Omega_T^\circ = A_T \cap (U_{\le T_*} \cup \mathrm{Ov}_{m+1})$, so S3680 and S3683 force $\ell_{12}$ constant and $\rho = 0$; the isotropic dimension bound gives the codimension. |

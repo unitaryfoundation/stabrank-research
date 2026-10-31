@@ -3,7 +3,7 @@ id: S3664
 aliases: [S3664]
 kind: theorem
 title: Pair reduction and effective depth matching on Type 2+2 and Type 4 deep 4-cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3327, S2683, S3089]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-3, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-31]
-referees: []
+referees: [attacks/round36-referee/referee-N21.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus2, type-4, pair-reduction]
 lean:
@@ -42,3 +42,4 @@ Proof: part 1 is S2240(1). Part 2 is the ultrametric inequality together with th
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3327.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. All four clauses re-derived from S2240(1), pair depths $e - 1$, $e - 2$, at most $e - 3$, and matching; every case split is exhaustive and the ranges are the sealed ones. |

@@ -3,13 +3,13 @@ id: S0326
 aliases: [S0326]
 kind: lemma
 title: structured dictionary: rank of psi_{a,b} over the (odd, odd) stabilizer states equals gamma(a,b); parity compression onto the full dictionary on a + b - 2 qubits
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0316]
 related: []
 proofs: [writeup/series/06i_w_products_exact_cells.tex, attacks/dicke-program/proofs/structured_rank/structured_rank.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N70.md]
 superseded_by:
 tags: [W-state, structure, symmetry]
 statement_sha: 1b0e46e5ff669d0d
@@ -30,3 +30,4 @@ Note 6i, Lemma 2 and Proposition 3. (1) is [[S0316]] plus linear independence of
 ## History
 
 - 2026-10-02 card created from Note 6i of the Dicke series.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Correct. S0316's proof re-read and sound; parity-class restriction gives (1); the minimal $\gamma+1$ example checks; $\Gamma$ is Clifford bookkeeping. $N_m$ is unnamed in the seal but defined in the pointer. |

@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0100, S0110, S0180, S0181]
+uses: [S0001, S0041, S0100, S0180, S0181]
 related: [S0109, S0242, S0403, S0824, S0057]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
-referees: [attacks/round29-depth/24-referee-r25-05.md]
+referees: [attacks/round29-depth/24-referee-r25-05.md, attacks/round36-referee/referee-N59.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rank-2, sieve]
 statement_sha: 9a9a2a3223da3f20
@@ -34,3 +34,5 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0182). Exact che
 
 - 2026-10-02 created in round 25 by agent 05.
 - 2026-10-10 refereed Correct by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): isotropy bound, counting for $n\ge7$, the $n\le6$ decompositions and $m(S_7)=2$ re-derived and checked exactly. Statement unchanged. Status set to refereed.
+- 2026-10-30 Edge S0110 dropped: the proof uses S0180, S0181 and route 05 Lemma 3.0 only; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Correct. $\chi=2$, the $n=7$ flat bound $m(S_7)\le2$, the count for $n\ge8$ and the four explicit decompositions for $n=3,\dots,6$ all re-checked by hand. |

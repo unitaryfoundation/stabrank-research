@@ -3,7 +3,7 @@ id: S3661
 aliases: [S3661]
 kind: lemma
 title: Branch enumeration and multiplicity cap on Type 2+1+1 deep 4-cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3320, S3321, S3082]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-1]
-referees: []
+referees: [attacks/round36-referee/referee-N21.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus1plus1, branch-count]
 lean:
@@ -43,3 +43,4 @@ The route's section 1.2 reaches the same list, but with a conjugate in (1.4) and
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3320 (branch count).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. Depths $e_1 - 1$, $e_1 - 2$, at most $e_1 - 3$ fix $\zeta$; $\varpi^{e_3}\tilde{c}_{123} \equiv 1 - \overline{\eta}\eta^*$ with valuation $\delta_{34}$ fixes $\eta$; the cap is the product. |

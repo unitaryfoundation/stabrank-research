@@ -3,13 +3,14 @@ id: S0054
 aliases: [S0054]
 kind: theorem
 title: exact residual: a cheap exact decomposition has (1-o(1))N deep layer points
-status: refereed
+status: deprecated
 date: 2026-09-29
 round: attacks/round24-k5
-uses: [S0041, S0047, S0052]
+uses: [S0041, S0047, S4170]
 proofs: [attacks/round24-k5/10-exact.md]
 referees: [attacks/round24-k5/11-referee-10.md]
 tags: [exact, Dicke, 2-adic, reduction]
+superseded_by: S4234
 statement_sha: 054d45d6ba29084f
 ---
 
@@ -29,3 +30,6 @@ The reduction that defines the current frontier: [[S0045]] is equivalent to show
 
 - 2026-10-02 card created (backfill of round 24).
 - 2026-10-10 reading note (round 30 routes 02 and 09, `attacks/round30-structure/09-referee-02.md` item 7): "covered only through pieces whose coefficients have large negative valuation" is to be read through the definition of $\mathrm{Deep}_T$ in `10-exact.md` Cor 10.2, i.e. $\nu_T(y)>\frac2k(T+1-a_N)-3$, a property of the whole off-$U$ system at $y$ (every exact high web vanishing off $U\cup\Lambda$ has large valuation at $y$); the proof does not give that each individual piece through $y$ has a deep coefficient. Arguments that need a pointwise even cover of the layer by deep pieces must add that hypothesis (cf. [[S1644]]).
+- 2026-10-30 Thm 10.1 at $k=5$ rests on S4170(1); attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N63.md`): Overclaimed. Final clause "covered only through pieces" with deep coefficients is not in the route: the proof gives $\nu_T(y)>$ threshold, a depth global over $H$. Read per piece, it implies open S0045, by padding. |
+- 2026-10-31 Overclaimed, attacks/round36-referee/referee-N63.md: the per-piece final clause is not proved and would imply S0045. Replaced by S4234; attacks/round36-referee/Y7-report.md.

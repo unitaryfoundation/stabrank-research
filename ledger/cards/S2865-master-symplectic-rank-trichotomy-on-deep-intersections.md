@@ -3,18 +3,18 @@ id: S2865
 aliases: [S2865]
 kind: theorem
 title: Master symplectic-rank trichotomy on deep intersections for fixed-k Dicke states
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0065, S2140, S2240, S2242, S2340, S2341, S2342, S2400, S2401, S2402, S2403, S2420, S2524, S2860, S2861, S2862, S2863, S2864, S4061]
+uses: [S0001, S0065, S2140, S2240, S2242, S2340, S2342, S2400, S2401, S2402, S2403, S2420, S2524, S2860, S2861, S2862, S2863, S2864, S0052]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2346]
+related: [S0023, S0045, S0351, S0622, S2149, S2346, S4155]
 proofs: [attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4155
 tags: [symplectic-rank-trichotomy, code-merging, isotropic-dimension-drop, 4-overlap-cascade, dicke-state, fixed-k, round31]
 statement_sha: 765918f195dce7d9
 ---
@@ -39,8 +39,12 @@ Synthesizes the symplectic phase-rank and quadric-atom covering obstruction theo
 
 Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Section 5.2 (Theorem 5.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N13.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 29.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: route 29 names S2520 only in its focus line; proofs use S2340, S2522, S2524.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: route 29 Thm 5.2 names only the spanning-tree drop of S2345, which is S4061.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N13.md`): Wrong. Not exhaustive: all deep pieces at depth 3 with $r_{12}=2>R_0=1$ leaves no $l_3$, so no regime holds. Regime I's partition also fails at $r_{12}=0$, $\beta_{12}=x_1x_2$. |
+- 2026-10-30 The disjunction fails, $n=64$ (attacks/round36-referee/referee-N13.md); the conditional clauses stand in S4155; $a_2$ comes from S0052; attacks/round36-referee/Z8-report.md.

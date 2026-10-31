@@ -4,7 +4,7 @@ aliases: [S3566]
 kind: proposition
 title: "Exact degree-k multilinear expansion of diagonal-Clifford Walsh Dicke transform and pure-CZ expectation dichotomy"
 status: deprecated
-superseded_by: S3501
+superseded_by: S4284
 priority: high
 created: 2026-10-26
 date: 2026-10-26

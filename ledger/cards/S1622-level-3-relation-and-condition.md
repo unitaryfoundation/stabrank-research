@@ -7,12 +7,12 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0001, S0346, S1182]
+uses: [S0001, S1182, S4200]
 assumes: []
 concludes: []
 related: [S0163, S0164, S0165, S0144, S1180, S1181, S0347]
 proofs: [attacks/round30-structure/01-bounded-depth.md, scripts/r30_01_levels.py]
-referees: [attacks/round30-structure/10-referee-01.md]
+referees: [attacks/round30-structure/10-referee-01.md, attacks/round36-referee/referee-N55.md]
 superseded_by:
 tags: [Dicke, 2-adic, F2, structure]
 statement_sha: b74906cc29986d93
@@ -37,3 +37,5 @@ The depth-3 analogue of [[S1182]], completing the outline in `attacks/round29-de
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): digit computation through $\varpi^3$ redone from the normal form of the private note 8f (in particular no carry from digit 2 to digit 3, since $2=-i\varpi^2$ jumps two digits); `r30_01_levels.py 200000` re-run, 0 failures; the linear form and the comparison with [[S1182]] checked (the odd parts and level-1 supports must be enumerated). Status set to refereed.
+- 2026-10-30 Round 36: the sealed 'relations (0), (1), (2) of S0346' are (L0) to (L2) of S4200, with the same normal form. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. Digit computation mod $\pi^4$ redone independently; digits 0 to 3, carry from digit 2 is zero, consequence follows termwise. |

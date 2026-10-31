@@ -10,7 +10,7 @@ tags: ["lossless-lifts", "ancilla-subspace", "fiber-alignment", "two-strand-chai
 uses: [S2281, S2282, S2502, S2506, S3530, S3532]
 title: General ancilla-subspace cascade, level-0 carry propagation, and footprint fiber alignment for k-ancilla lifts
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
-superseded_by: S3729
+superseded_by: S4292
 statement_sha: 505cbff198a37cd2
 related: [S1322]
 ---

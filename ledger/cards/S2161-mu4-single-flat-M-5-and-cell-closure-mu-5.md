@@ -3,17 +3,17 @@ id: S2161
 aliases: [S2161]
 kind: theorem
 title: "Exact resolution of mu_4 single-flat M = 5: a_max <= 4 and cell-closure S1908 at mu = 5"
-status: refereed
+status: refuted
 priority: high
 date: 2026-04-14
 round: attacks/round30-structure
 uses: [S0100, S0420, S0710, S0741, S2100, S2101, S2160]
 assumes: []
 concludes: []
-related: [S0131, S1908, S2107, S2108, S2220, S2221, S0500]
+related: [S0131, S1908, S2107, S2108, S2220, S2221, S0500, S4241]
 proofs: [attacks/round30-structure/25-single-flat-thin-cells.md]
 referees: [attacks/round30-structure/28-referee25-general-mu-cells.md]
-superseded_by: 
+superseded_by: S4241
 tags: [single-flat, mu-4, M-5, S0131, S1908, cell-closure, log-depth]
 lean:
 statement_sha: bdac9d21792c194d
@@ -40,7 +40,12 @@ The proof uses dual residue enumeration over $(z_2, z_3, z_4) \in (R/\varpi^e R)
 - Proved in `attacks/round30-structure/25-single-flat-thin-cells.md` (Lemma 1.3, Theorem 1.4, Theorem 1.7) and `attacks/round30-structure/22-cell-closure.md` (Theorem 1.2, Theorem 1.5, Corollary 1.6).
 - Scripts: `scripts/r30_25_mu4_M5.py`, `scripts/r30_25_univ_M5.py`, `scripts/r30_25_inspect_e5_and_M7.py`.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N48.md`, under this card.
+
 ## History
 
 - 2026-04-14 created in round 30 by agent 4 (route 25).
 - 2026-10-15 refereed Correct by round 30 route 28 (attacks/round30-structure/28-referee25-general-mu-cells.md Section 1): proof and computational verification audited; extended to arbitrary subflat punctures in S2220 and real M=8 / mu <= 8 in S2221. Status set to refereed.
+- 2026-10-30 round 36 flag, not chased: referees N38 and N43 report the sealed Consequence at $\mu_B=4$ contradicts S2100's Description and route 22 Corollary 1.5(c), which give $e=5$ on the realisable $\mu_4$ sets of S0425.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N48.md`): Wrong. Consequence fails at $\mu_B=4$: explicit 2-qubit single-flat family has $\varpi^4L_V\not\subseteq L_{B^{\rm cell}}=L_B$. First display and $\mu_B\ne4$ stand, given the scripts. |
+- 2026-10-31 Consequence refuted at $\mu_B=4$ by attacks/round36-referee/referee-N48.md on a 2-qubit single-flat family; first display stands in S4241; attacks/round36-referee/Y8-report.md.

@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0342]
+uses: [S4230]
 related: [S0346, S0347, S0761, S0767]
 proofs: [attacks/round29-depth/08-layer-followups.md, scripts/r29_08_mitm.py]
 referees: [attacks/round29-depth/21-referee-08.md]
@@ -33,3 +33,4 @@ Route file section B (Lemma B.4, Method B.5, Computed B.6, B.7, Theorem B.8). Bo
 
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (e)): Correct. Reduction to $g_6$ and the completeness of the pivot search (including `--sym`) re-derived. The search was re-run on the box **without** symmetry reduction (`python3 -u scripts/r29_08_mitm.py 6 6 14 1,2`, all $7\times2825$ first pivots): `DONE: 0 hits over 19775 tasks, 15726s` (log `~/stabrank-research/logs/r29_21_mitm6_nosym.log`). Upper bound 7 confirmed by an independent SAT model. A code-independent SAT cube proof (`scripts/r29_21_cube.py --sb --orbits`) was still running at hand-back: W=0, 6 done (225 cubes, all UNSAT), W=5 and W=1..4 pending in `~/stabrank-research/logs/r29_21_cube_orbits_W5.log` and `r29_21_cube_orbits_W1234.log` (expected final line `DONE: {'UNSAT': N}`). Status set to refereed.
+- 2026-10-31 Takes $\rho_2$ and the range $\{6,7\}$ it settles, both in S4230; attacks/round36-referee/Y7-report.md.

@@ -3,14 +3,14 @@ id: S3878
 aliases: [S3878]
 kind: theorem
 title: zero-crosstalk web correcting deep 3-cells on high parity hulls
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0420, S2240, S2260, S2343, S2401, S3870]
+uses: [S0420, S2240, S2260, S2343, S3870, S4080]
 related: [S2802, S3000, S3879]
 proofs: [attacks/round31-argon/26-point-anchored-hyperplane-ov3.md#thm-31]
-referees: []
+referees: [attacks/round36-referee/referee-N88.md]
 superseded_by:
 tags: [project-b, zero-crosstalk, smith-normal-form, ov3]
 statement_sha: e71d8fbda051d6df
@@ -39,3 +39,5 @@ Proof. Fix $(T,a)$. By [[S2401]] the two parities $\lambda_{l_1}\oplus\lambda_{l
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2802(1).
+- 2026-10-30 attacks/round36-referee/Z1-report.md: leader parity is S4080(5); the second parity is fixed by the slice.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. Sign matrix with 3 columns has invariant factors dividing $(1,2,2)$, so $f_l\in\varpi^{-(e_{\mathrm{sh}}+2)}R$; hulls of the two slices are disjoint; pointwise case split at $|T_{\mathrm{deep}}(x)|\in\{0,2,3\}$ holds. |

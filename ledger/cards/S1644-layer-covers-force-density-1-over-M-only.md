@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0041, S1640, S1641, S1642]
+uses: [S0041, S1640, S1641, S4250]
 related: [S0054, S0621, S0144, S0764, S1643]
 proofs: [attacks/round30-structure/02-flat-layer-stability.md, attacks/round30-structure/09-referee-02.md]
 referees: [attacks/round30-structure/09-referee-02.md]
@@ -32,3 +32,4 @@ Route file Obstruction 3.3 and Section 6.
 
 - 2026-10-10 created in round 30 by route 02.
 - 2026-10-10 refereed Correct after fixes by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`; exact checks `uv run --with numpy python scripts/r30_09_ham.py` at $n=3,7,15$ and shortened codes $n=5,6$). Statement fixed before the first build. Old (i) tail: "so a cover forces relative density $\gtrsim\mu|Y|/(M\binom nk)$ on average and nothing more, against ..."; new: "so the pieces of relative density $\ge\epsilon$ carry more than $\mu|Y|-\epsilon M\binom nk$ incidences; for $Y=\Lambda_k$ and $\mu=1$ this count yields a piece of relative density $\ge\epsilon$ only when $\epsilon<1/M$, against ..." ("nothing more" was unproved). Old (ii): "For $n=2^c-1$, ... dimension $n-\log_2(n+1)$ ... with $\sigma(A_l)=1$ for every $l$ (no swap pair, so no nontrivial Young symmetry) and relative densities averaging $\binom nk/((n+1)\binom{n-c}k)\to\frac1{n+1}$"; new: "For $n=2^c-1$ with $c\ge3$, ... dimension $n-c$ ... with $\sigma(A_l)=1$ and no coordinate transposition fixing any $A_l$ (so no nontrivial Young symmetry), and relative densities averaging $\dots=(1+o(1))/(n+1)$ as $c\to\infty$ with $k$ fixed". Reason: $\sigma=1$ does not exclude transpositions that fix $A$ pointwise ($x_a=x_b$ on $A$); at $c=2$ the coset $\{000,111\}$ is $S_3$-invariant. For $c\ge3$ the dual (simplex) code has all weights $2^{c-1}\ge4$, so no $x_a+x_b$ is constant on a coset. Gap about [[S0621]] confirmed. Status set to refereed.
+- 2026-10-31 Needs only the Hamming cosets of clause (1), kept in S4250. attacks/round36-referee/Y9-report.md.

@@ -3,7 +3,7 @@ id: S2600
 aliases: [S2600]
 kind: lemma
 title: Exact expectation of support codimension factor under random diagonal Clifford and Hadamard
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0685, S1485, S2107, S2601]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-1, scripts/round31_argon_audit.py]
-referees: []
+referees: [attacks/round36-referee/referee-N68.md]
 superseded_by:
 tags: [diagonal-clifford, full-support, sinha-lovitz, hadamard, expectation]
 statement_sha: bc218899dc480984
@@ -35,3 +35,4 @@ Proved in `attacks/round31-argon/16-computational-audit-dicke-sl.md` (Section 1.
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 16 (Route 16).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Correct. Symplectic count re-derived: $Bu$ is uniform for $u\ne0$, each nonzero $u\in U$ contributes $2^{t_0-n}$. Integrality gives $2k-1$. The expansion into $2^t$ full-support states re-derived. |

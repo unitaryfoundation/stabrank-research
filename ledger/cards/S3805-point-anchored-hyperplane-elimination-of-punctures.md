@@ -3,7 +3,7 @@ id: S3805
 aliases: [S3805]
 kind: lemma
 title: point-anchored hyperplane elimination of punctures of an affine flat
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2483, S2486, S2782, S2963, S3165, S3806, S3807]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
-referees: []
+referees: [attacks/round36-referee/referee-N17.md]
 superseded_by:
 tags: [cells, punctured-flat, hyperplane-cut, round35]
 lean:
@@ -41,3 +41,4 @@ When $A=A_T$ and $x_*\in\Omega_T$, with $S$ a set of punctures of $\Omega_T$, th
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as the primary successor of S2483.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N17.md`): Correct. Functionals biject with linear forms on $\mathrm{dir}(A)/\mathrm{dir}(B_l)$ taking value 1 at a non-zero vector; $x_*\in F$ gives the coset and the codimension. |

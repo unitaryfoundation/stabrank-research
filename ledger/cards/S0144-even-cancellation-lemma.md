@@ -10,7 +10,7 @@ round: attacks/round25-exchange
 uses: [S0001, S0041]
 related: [S0107, S0053]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: [attacks/round26-towers/05-referee-r25-03.md]
+referees: [attacks/round26-towers/05-referee-r25-03.md, attacks/round36-referee/referee-N36.md]
 superseded_by:
 tags: [exact, 2-adic, technique]
 statement_sha: b03cc4683a89f288
@@ -34,3 +34,4 @@ Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §7: 
 
 - 2026-10-02 created and proved in round 25 by agent 03.
 - 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N36.md`): Correct. Residue field $\mathbb F_2$: a sum of units is $0$ mod $\varpi$ iff their number is even. The hypothesis excludes the empty case. |

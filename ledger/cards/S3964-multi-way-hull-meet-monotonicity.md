@@ -3,7 +3,7 @@ id: S3964
 aliases: [S3964]
 kind: lemma
 title: Multi-way hull meet monotonicity for active cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3143, S3965, S3966]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, swap-classes, monotonicity]
 lean:
@@ -38,3 +38,4 @@ Route 43, section 4, Theorem 4.1(1). Referee: `attacks/round35-repair/referee-R1
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from clause (1) of S3143.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N76.md`): Correct. All chains follow from $\Omega_T^{(k)} \subseteq A_T \cap \Lambda_k \subseteq A_l \cap \Lambda_k$ and monotonicity of $\mathrm{dir}$, $V_{\mathrm{var}}$, $F_1$; singleton classes need the $V_{\mathrm{var}}$ inclusion; la

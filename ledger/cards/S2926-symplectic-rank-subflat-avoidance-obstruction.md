@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2242, S2340, S2341, S2401]
+uses: [S0001, S2242]
 assumes: []
 concludes: []
 related: [S2149, S2346]
@@ -39,3 +39,5 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 4
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 32.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Radical grows by at most $c$; classical Dickson sum gives the density bound. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: a lemma on one quadratic form, proved by Dickson's theorem (R07); S2401 is not invoked.
+- 2026-10-31 A lemma on one quadratic form, by Dickson's theorem; route 32 never cites S2340 or S2341; see attacks/round36-referee/Y10-report.md.

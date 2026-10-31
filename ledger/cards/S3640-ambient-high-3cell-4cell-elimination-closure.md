@@ -3,16 +3,16 @@ id: S3640
 aliases: [S3640]
 kind: theorem
 title: Ambient-high 3-cell and 4-cell elimination, closure of the layer off the ambient-low locus and Ov5
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S0052, S0420, S0425, S2240, S2260, S2343, S2462, S2940, S2941]
+uses: [S0041, S0047, S0420, S0425, S2240, S2260, S2343, S2462, S2940, S2941, S4170]
 assumes: []
 concludes: []
 related: [S3280, S3284, S3302, S3000, S2941, S2942, S3260, S3262]
 proofs: [attacks/round35-repair/succ-0203-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N15.md]
 superseded_by:
 tags: [dicke-layer, zero-crosstalk, ambient-subflat, 4-cell, closure]
 lean:
@@ -42,3 +42,5 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 1, Theorem 1.1. Telesco
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203. Successor of S3280(2),(3).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Minor. Web, identity and pairing all verified at $e=e_{\mathrm{sh}}+4$. Only slip: the $m=3$ local step cites S2462(2), whose sealed hypotheses the atom does not meet. Repaired by Smith on the atom matrix. |
+- 2026-10-30 $k\ge2$: S4170(3) at $e=e_{\mathrm{sh}}+4$; attacks/round36-referee/Y1-report.md.

@@ -5,8 +5,8 @@ kind: proposition
 status: proved
 priority: normal
 tags: [dicke, k3, walsh-hadamard, 2-adic, graph-theory]
-uses: [S3501, S3502]
-related: [S2302, S2323, S3503, S0001]
+uses: [S3502, S3500]
+related: [S2302, S2323, S3503, S0001, S4284]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -28,3 +28,4 @@ Specialize `S3502` to $k = 3$ and $B \in \mathrm{Alt}_n(\mathbb{F}_2)$, where $i
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13): verdict Minor: cubic coefficient verified; $N^{\mathrm{odd}}_B(j,l)$ undefined in the card Status unchanged.
+- 2026-10-31 Round 36: the proof specializes S3502 only; S3501 served only for $\mathrm{Alt}_n$, which S3500 defines; edge moved to S3500; attacks/round36-referee/Y12-report.md.

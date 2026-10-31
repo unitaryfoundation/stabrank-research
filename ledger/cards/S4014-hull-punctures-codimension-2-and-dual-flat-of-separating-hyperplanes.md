@@ -3,7 +3,7 @@ id: S4014
 aliases: [S4014]
 kind: theorem
 title: Punctures of the layer-cell hull have codimension at least 2 and a dual flat of separating hyperplanes
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3201, S2842, S2801]
 proofs: [attacks/round35-repair/W2-L-note.md#s4014, attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N71.md]
 superseded_by:
 tags: [round35, layer-cell-hull, codimension-2, dual-cone, separating-hyperplane]
 lean:
@@ -34,3 +34,4 @@ Route 46 Theorem 2.1(1), clause 1 of S3201 with the undefined index set $\mathca
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3201 clause 1.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. $\Omega_T^\circ$ misses every $A_l$, $l\notin T$, so S3800 gives $c^*_l\ge2$. The set is $\{\alpha\in W_l^\perp:\alpha(v_l)=1\}$; $\alpha=0$ is excluded automatically. |

@@ -3,7 +3,7 @@ id: S3972
 aliases: [S3972]
 kind: lemma
 title: Effective phase-rank basis inside the cell with non-zero coefficients
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3160, S3163]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-1]
-referees: []
+referees: [attacks/round36-referee/referee-N32.md]
 superseded_by:
 tags: [round35, dicke, effective-rank, basis]
 lean:
@@ -40,3 +40,4 @@ Proof: a minimiser $S$, a basis of its span inside $S$; a zero coefficient would
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the existence claim of S3160(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Correct. Minimiser, basis inside it, zero-coefficient contradiction and Cramer over $\mathbb Q(i)$ all check; $\rho_{\mathrm{eff}}=0$ gives $I_F(T)=\emptyset$. |

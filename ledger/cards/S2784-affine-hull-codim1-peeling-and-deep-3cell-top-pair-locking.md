@@ -3,18 +3,18 @@ id: S2784
 aliases: [S2784]
 kind: theorem
 title: Affine-hull codimension-1 peeling, codimension-1 intersection forcing, and deep 3-cell top-pair phase locking
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0041, S2240, S2242, S2341, S2342, S2420, S2780, S2781, S3800, S2401]
+uses: [S0041, S2240, S2341, S2342, S2420, S3800, S2401]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0338, S0351, S0622, S2149, S2346, S2782, S2783]
+related: [S0023, S0045, S0338, S0351, S0622, S2149, S2346, S2782, S2783, S4141]
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4141
 tags: [3-cells, affine-hull, codimension-1, phase-locking, valuation-profile, dicke, round31]
 statement_sha: 0cb74c511c0702ed
 ---
@@ -40,9 +40,13 @@ Proves two structural properties for fixed-$k$ cells and deep 3-cells: (1) any $
 - Proved in `attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md` Section 5 (Theorem 5.1).
 - Exhaustively verified across all $e_1 - e_3 \in \{1, 2, 3, 4\}$ and $\varpi^3$-normalized units in `scripts/r31_25_local_sl_kraft_slicing_verify.py`.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N10.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 with $E=C_T^H\setminus U_{\le T_*}$, $G=A_l$; S2483 is cited only in route 25 Sections 0, 3, for S2782, not in Theorem 5.1.
 - 2026-10-30 attacks/round35-repair/W2-C-report.md: S2602 entry dropped; route 25 names it once beside S2344(3) for the profile, and the gap-1 lock is proved directly.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: only the profile of S2344(3) is cited, which is S2401(1); the gap locks are proved directly (W2-C).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Wrong. Clause 3, branch "on $H$ at $e_{\mathrm{sh}}=0$": at $e=(2,2,1)$ a shallow piece absorbs the lock-violating points; an $n=10$, $k=2$ example gives $0\ge3$. Everything else holds. |
+- 2026-10-30 attacks/round36-referee/Z7-report.md: clause 3 fails at $e=(2,2,1)$, $n=10$, $k=2$ (attacks/round36-referee/referee-N10.md); clauses 1, 2 and corrected clause 3 are S4141.

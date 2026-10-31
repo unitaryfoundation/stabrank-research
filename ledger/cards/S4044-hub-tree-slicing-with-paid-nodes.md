@@ -3,7 +3,7 @@ id: S4044
 aliases: [S4044]
 kind: theorem
 title: Additive outer-branch-free bound over a tree of flats whose nodes pay M at cost D_k(T*)
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2889, S2890, S3225, S3891, S4041]
 proofs: [attacks/round35-repair/W3-B-note.md#sec-2]
-referees: []
+referees: [attacks/round36-referee/referee-N94.md]
 superseded_by:
 tags: [round35, dicke, recursive-hub-tree, additive-hub-bound, outside-layer]
 lean:
@@ -43,3 +43,4 @@ Proof: the induction of S3883 from the leaves up, with the node cost $|L(F_u)|$ 
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-B, from the repair in `attacks/round35-repair/referee-X2.md`, for S2890(2) and S3225 Route C.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N94.md`): Correct. $(*)$ checked; induction from the leaves gives $|F_u\cap\Lambda_k|\le W(u)$; S2880(3) at the root with $|L|\le M$ gives $W(\mathrm{root})$, and $|\mathcal V|=B_{\mathrm{tot}}+1$. |

@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0100, S0110]
-related: [S0205, S0105, S0181]
+uses: [S0001, S0041, S0100]
+related: [S0205, S0105, S0181, S4181]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
-referees: [attacks/round29-depth/24-referee-r25-05.md]
+referees: [attacks/round29-depth/24-referee-r25-05.md, attacks/round36-referee/referee-N59.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rank-2]
 statement_sha: a5076df9dbb5a84d
@@ -36,3 +36,5 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0180). Random ch
 
 - 2026-10-02 created in round 25 by agent 05.
 - 2026-10-10 refereed Correct after fixes by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): proof re-derived; the route's step "a sum of two $\mu_4$ elements never has modulus 1" assumed $c_2/c_1\in\mu_4$ before it was known and is replaced by the cube-root argument over $\mathbb Q(i)$ (Description). Statement unchanged. Status set to refereed.
+- 2026-10-30 Edge S0110 dropped: route 05 Lemmas 1.1 and 1.2 are direct, and S0110 appears only in a remark; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Minor. Step "sum of two $\mu_4$ elements" is false for units like $(3+4i)/5$; repaired by $\zeta_3\notin\mathbb Q(i)$. All clauses re-derived. Needs S0100's $\mathbb Q(i)$ setting, which "units" and $v_\varpi$ presuppose. |

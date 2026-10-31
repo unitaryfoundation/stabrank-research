@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0100, S0183, S0125, S0123, S0124, S0110, S0122, S0422, S0392]
+uses: [S0100, S0125, S0123, S0124, S0122, S0422, S0392, S4181, S0105, S4220]
 related: [S0187, S0106, S0384, S0105]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
-referees: [attacks/round29-depth/25-referee-wave.md]
+referees: [attacks/round29-depth/25-referee-wave.md, attacks/round36-referee/referee-N57.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, lattice, small-rank]
 statement_sha: fc801e2a2057eb6f
@@ -35,3 +35,7 @@ Review note 2026-10-06: the value $a_{\max}=4$ at $M=4$ is machine-verified (`sc
 - 2026-10-05 created in round 26 by agent 04 (route 04).
 - 2026-10-06 coordinator review (round 26 close): evidence note on unrefereed dependencies added.
 - 2026-10-10 refereed Correct (relative to its `uses`) by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 3): $A(1)=0$, $A(2)\le2$ (S0110), $A(3)\ge2$ (S0422), the $M=4$ values and the $m-1$ gap re-derived; $a_{\max}(V_2^{\otimes2})=4$ recomputed by own code independent of S0123/S0124 (only $O\times O$ is a flat union of cells, $4$ cell-constant Clifford phases on it, determinantal divisors $[0,2,2,4]$) and $V_1\otimes V_2$: $[0,1,2,3]$ (`scripts/r29_25_amax.py`). The lower clause still rests on [[S0183]] (proved, unrefereed), so the effective status stays below refereed until S0183 is refereed. `uses` + S0392 (definition of $A(M)$). Status set to refereed.
+- 2026-10-30 Edge S0110 re-pointed to S4181: only $a_{\max}\le2$ at rank 2 and the rigid case of (iii) are used; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Minor. Every clause follows from S0183, S0125, S0124, S0422; $a_{\max}(V_2^{\otimes2})=4$ rechecked by hand. Sealed $V_1$ is undefined and needs S0105, which is not in `uses`. |
+- 2026-10-31 Per attacks/round36-referee/referee-N57.md, S0105 defines $V_1$ and gives $a_{\max}(V_1)=1$ and rigidity; it was only in related.
+- 2026-10-31 Edge S0183 re-pointed to S4220: only $a_{\max}\le2$ in dimension at most 3 is used; see attacks/round36-referee/Y6-report.md.

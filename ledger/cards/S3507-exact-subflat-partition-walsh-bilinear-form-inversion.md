@@ -3,7 +3,7 @@ id: S3507
 title: Exact subflat partition and Walsh bilinear-form inversion theorem under H^n D_B
 kind: theorem
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
 priority: high
 tags: [stabilizer-rank, clifford, walsh-hadamard, symplectic, full-support]
 uses: [S2322]
@@ -32,3 +32,4 @@ Because $K_l = \ker((Q_l + B)|_{U_l})$, the quadratic phase $\phi_l + q_B$ split
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: completing the square gives $M=G(G^T(Q+B)G)^{-1}G^T$; rank and image verified
 - 2026-10-29 spurious `uses` entries removed: S2320 (referee review: not used by the proof).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Minor. Formula rechecked by completing the square, also for $t_l>0$. Claim 2's "non-degenerate quadratic form" must mean $(Q_l+B)$ on $\widetilde U_l$, not $Q_l$. |

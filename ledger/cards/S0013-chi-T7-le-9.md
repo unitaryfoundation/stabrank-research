@@ -3,12 +3,13 @@ id: S0013
 aliases: [S0013]
 kind: theorem
 title: chi(T^7) <= 9
-status: proved
+status: refereed
 date: 2026-09-17
 round: attacks/round11-fibre-sa
 uses: [S0001, S0005, S0014]
 proofs: [attacks/round11-fibre-sa/n7/T7_rank9_exact.json, attacks/round11-fibre-sa/n7/pair_recursion.py, writeup/tclass/note.tex]
 tags: [T-state, upper-bound, exact-values]
+referees: [attacks/round36-referee/referee-N46.md]
 statement_sha: d7ff19f725eb78f8
 ---
 
@@ -27,3 +28,4 @@ Exact forms `attacks/round11-fibre-sa/n7/T7_rank9_exact.json`, `n7/T7_rank9_recu
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N46.md`): Correct. S0014 at $n=3$ with $\chi(T^{\otimes3})\le3$ (S0005) gives $9$. Glue identity and cat$_6$ expansion rechecked by hand on all weights. |

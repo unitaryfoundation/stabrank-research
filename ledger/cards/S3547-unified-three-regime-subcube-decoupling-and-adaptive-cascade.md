@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004, S3182, S3184, 
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, subcube-decoupling, adaptive-cascade, nonfree-rest, referee-synthesis]
-superseded_by: S2886
+superseded_by: S4045
 statement_sha: 134475bd2b01ab98
 ---
 

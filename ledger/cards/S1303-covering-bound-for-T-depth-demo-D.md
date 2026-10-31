@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S1300, S0052]
+uses: [S1300, S4170]
 assumes: []
 concludes: []
 related: [S0157, S0620, S1307]
@@ -38,3 +38,4 @@ The exact version of the user's demo D (S0157 Description: full-support decompos
 
 - 2026-10-10 created in round 29 by route 35.
 - 2026-10-10 refereed Correct after a fix by round 29 route 48 (`attacks/round29-depth/48-referee-35.md` S1303): (a) by the product expansion and $v_\varpi\ge g$ for a Clifford Gauss sum over a $g$-flat ($|G|^2\in\{0\}\cup2^{\ge g}$), $N(1+\omega)=2$; (b) by pairing; the QPG $T^{\otimes6}$ tightness example checked ($F$ misses the four two-point points, parity pieces meet it in dimension $3$, $\sum_Ft=\omega(1+\omega)^4$). Fix (Description only): the claim that every known optimal decomposition contains a two-point state was wrong at $n=4$ (round 10: 49 decompositions have none, one orbit has four support-$8$ pieces); replaced by the accurate statement. Status set to refereed.
+- 2026-10-30 Uses only the $k$-free bound $v\ge d'$ of S4170(1); attacks/round36-referee/Y1-report.md.

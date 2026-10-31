@@ -3,16 +3,16 @@ id: S3896
 aliases: [S3896]
 kind: lemma
 title: Lower-shell Reed-Muller puncture bound on a downward coordinate k-subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S2560, S2620, S2621, S2742, S3895]
+uses: [S0001, S2560, S2620, S2621, S3895, S4130]
 assumes: []
 concludes: []
 related: [S3040, S3041, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md, attacks/round35-repair/referee-R13.md]
-referees: []
+referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
 tags: [round35, dicke, downward-subcube, reed-muller, free-cone]
 lean:
@@ -43,3 +43,5 @@ Proof: on $(C_T^H \setminus U_{\le T_*}) \setminus \Lambda_k$, $g_T^H = 0$ by S2
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-F, corrected form of S3040(2).
+- 2026-10-30 The second bound uses the cut-out of S2742(1), which stands; re-pointed to S4130; attacks/round36-referee/Z6-report.md.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. Inclusion by S2621(1); three bounds by value $g(\mathbf 1_S)=1$, S4130(1) and Reed-Muller distance; $\ge1$ link now valid since $k-D\ge1$. |

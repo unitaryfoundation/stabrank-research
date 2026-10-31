@@ -7,12 +7,12 @@ status: refereed
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2242, S2341, S2342, S2400, S2420, S2620, S2621, S2781, S2842, S3761, S3762, S3767, S3760, S3861, S3970, S3971, S3987]
+uses: [S2242, S2620, S2621, S3761, S3762, S3767, S3760, S3970, S3971, S3987]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N84.md]
 superseded_by:
 tags: [dicke, ultrametric-locking, top-pair, deep-2-cells, unit-modulus-indicator, degree-collapse, round32]
 statement_sha: f1c312110dd1be1d
@@ -53,3 +53,8 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 - 2026-10-30 attacks/round35-repair/recard-35-report.md: shallow clause not used; S3767 repairs the S2242(2) citation; refereed stands.
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 re-pointed to S3760, S3861; uses edge only, no citation in text.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: "or phantom-reduced core" needs the deletion identity only, $\rho_{\mathrm{eff}}$ in Branch B is the definition, and the route proof does not invoke S3161.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: route 07 of round 32 never cites S2420, and this card has no layer count; edge dropped.
+- 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N84.md`): Minor. Ultrametric lock, the $m=2$ identity and the branch dichotomy all check against S3987, S3761, S3762. Only slip: the route cites S2242 for parity at $e_1\le2$, out of range; S3767, in `uses`, covers it. |
+- 2026-10-31 Per attacks/round36-referee/referee-N84.md, these are listed and never invoked; S2341, also unused, is left to the repair agents.
+- 2026-10-31 Listed, never invoked (referee N84); the quarter bound is the minimum distance of degree 2; see attacks/round36-referee/Y10-report.md.

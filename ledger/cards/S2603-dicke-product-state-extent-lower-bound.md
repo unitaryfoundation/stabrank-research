@@ -3,7 +3,7 @@ id: S2603
 aliases: [S2603]
 kind: proposition
 title: Exact product-state stabilizer extent lower bound for Dicke states at the magic crossover angle
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0023, S0045, S0338, S0351, S0622, S1125]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-3, scripts/round31_argon_audit.py]
-referees: []
+referees: [attacks/round36-referee/referee-N68.md]
 superseded_by:
 tags: [dicke, stabilizer-extent, stabilizer-fidelity, product-state-witness, magic-angle, sinha-lovitz]
 statement_sha: e8ccdd8c4f616fab
@@ -37,3 +37,4 @@ Proved in `attacks/round31-argon/16-computational-audit-dicke-sl.md` (Section 3.
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 16 (Route 16).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Correct. Overlap, crossover $c_*$, closed form, maximality for $k\le c_*n$ and the Stirling constant all re-derived; the local limit error at $k=\lfloor c_*n\rfloor$ is relative $O(1/n)$. |

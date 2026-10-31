@@ -7,12 +7,12 @@ status: refereed
 priority: normal
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0100, S0164, S0165, S2100, S2120, S2124]
+uses: [S0100, S2100, S2120, S4252]
 assumes: []
 concludes: []
-related: [S2126, S2130]
+related: [S2126, S2130, S4212]
 proofs: [attacks/round30-structure/23-cell-01-rank.md]
-referees: [attacks/round30-structure/27-referee23-poset-01-depth.md]
+referees: [attacks/round30-structure/27-referee23-poset-01-depth.md, attacks/round36-referee/referee-N64.md]
 superseded_by:
 tags: [local-kernel, glue-group, smith-normal-form, carry-recursion, valuation-filtration]
 statement_sha: 106ccc6764346f07
@@ -35,3 +35,7 @@ Theorem 2.2 of `attacks/round30-structure/23-cell-01-rank.md`. Strengthens the t
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.5): saturation of ker_R(N_T) and mod varpi^{Delta e} congruence verified. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N64.md`): Correct. $\tilde\kappa_T=g|_T-\varpi^ec_T$ proves item 1; saturation, $\Delta e\ge0$ and the top slice are immediate. |
+- 2026-10-31 Per attacks/round36-referee/referee-N64.md, S0164 is never invoked; the same referee's S0165 is left to the repair agents.
+- 2026-10-31 Edge S0165 dropped: route 23 Thm 2.2 never invokes it, as referee N64 records; see attacks/round36-referee/Y5-report.md.
+- 2026-10-31 Takes notation and the bound on e_loc from the preamble, kept in S4252. attacks/round36-referee/Y9-report.md.

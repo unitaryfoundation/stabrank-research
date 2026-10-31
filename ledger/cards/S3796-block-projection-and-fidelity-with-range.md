@@ -3,7 +3,7 @@ id: S3796
 aliases: [S3796]
 kind: theorem
 title: block projection chi(D^(km)_k) >= chi(W_m^(x k)); F(D^n_k) = Theta_k(n^-k), F(W_n) = 9/(4n) for n >= 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0348, S0063, S0320]
 proofs: [writeup/series/07_fidelity_and_blocks.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N80.md]
 superseded_by:
 tags: [round35, Dicke, W-state, fidelity]
 lean:
@@ -37,3 +37,4 @@ The compound form is kept so that the dependents of S0348 re-point with no other
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S0348.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Correct. Note 7 Theorems 1, 4, Corollary 2, Proposition 3 prove every clause; $C_1=9/4$ rechecked; odd-parity block projector keeps exactly block weights 1. |

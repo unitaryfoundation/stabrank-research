@@ -3,7 +3,7 @@ id: S4071
 aliases: [S4071]
 kind: lemma
 title: Z4-character pullback of a stabilizer state on the mod-2 image is a stabilizer state on the flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2900, S4070, S2902]
 proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, single-flat, mod2-fibre, character-rays, successor]
 lean:
@@ -37,3 +37,4 @@ Proof. $\bar s\circ L$ has flat support $L^{-1}(\mathrm{supp}\,\bar s)$, non-emp
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-E, successor of S2900(4).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Minor. Route 31 Lemma 1.1(4) omits the term $2\sum(\tilde\alpha_l\text{ div }2)\ell_l$, so its display fails at $\tilde\alpha_l=2$. Repair: Clifford phases are a multiplicative group, so $\psi$ is one. |

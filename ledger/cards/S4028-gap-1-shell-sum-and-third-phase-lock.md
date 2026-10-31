@@ -3,16 +3,16 @@ id: S4028
 aliases: [S4028]
 kind: theorem
 title: Gap 1 on a deep 3-cell - shell sum formula and third phase lock modulo varpi squared
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2240, S2342, S2401]
+uses: [S2240, S2342, S4080]
 assumes: []
 concludes: []
 related: [S2641, S3246]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round35-repair/W2-L-note.md#s2641]
-referees: []
+referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
 tags: [round35, deep-3-cell, valuation-gap, phase-locking]
 lean:
@@ -36,3 +36,5 @@ Clause 3 of S2641, which is correct (route 18 Theorem 2.1(3)). Equivalently $\va
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S2641 clause 3.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: odd atoms, S4080(4a); the third-phase lock is proved directly in the note and agrees with S4080(4b).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Correct. From $u_1+u_2\rho+\varpi u_3\sigma\in\varpi^3R$: modulo $\varpi^2$ gives $\rho=\pm i$, then $1+si=\varpi i^{(s-1)/2}$, then division by $\varpi$ gives the congruence. Consistent with S4080(4). |

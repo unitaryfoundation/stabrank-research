@@ -3,16 +3,16 @@ id: S3888
 aliases: [S3888]
 kind: theorem
 title: Free-cone subcube full-support drop-out and zero-penalty slicing at degree function psi-star
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S0004, S2880, S3020, S3021, S3797, S4042]
+uses: [S0001, S0004, S2880, S3020, S3797, S4042, S4119]
 assumes: []
 concludes: []
 related: [S3028, S2884]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-5, attacks/round35-repair/referee-R12.md]
-referees: []
+referees: [attacks/round36-referee/referee-N88.md]
 superseded_by:
 tags: [round35, dicke, free-cone-subcube, degree-reset]
 lean:
@@ -40,3 +40,5 @@ Proof: if $g_{\mathrm{full}, \mathcal{Q}_T}^H \not\equiv 0$, S3020(1) gives $2^{
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3028(1).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: S2884(1) only, now S4042, for $\mathcal Q_T$, $\mathrm{cl}_{\mathrm{fc}}(T)$ and the layer count; S2883 was notation.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: uses S3021(1) and the first display of (2), which stand in S4119.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. S3020(1) against the size hypotheses forces $g\equiv0$; S4119(2) at $F=\mathcal Q_T$ gives the slicing bound; restriction to $\mathcal Q_T$ with $s_{\mathrm{full}}$ pieces dropped gives the rank bound. |

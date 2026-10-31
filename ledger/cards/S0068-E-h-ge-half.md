@@ -8,7 +8,7 @@ date: 2026-09-28
 round: attacks/round23-capture
 uses: [S0039]
 proofs: [attacks/round23-capture/52-exact-delta.md]
-referees: [attacks/round23-capture/58-referee-52.md]
+referees: [attacks/round23-capture/58-referee-52.md, attacks/round36-referee/referee-N75.md]
 tags: [exact, capture, lower-bound]
 statement_sha: 14752bf9dd97ba25
 ---
@@ -28,3 +28,4 @@ Via the radical-splitting lemma $p\ge2E(h-1-r(e))$ for admissible $e$ (Lemma 4.1
 ## History
 
 - 2026-10-02 card created (backfill of round 23).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N75.md`): Correct. All clauses rechecked: Lemma 4.1 and the Thm 4.2 induction; Thm 2.2 circle and bit cases with the gadget upper bound; Thm 3.2 by RM duality; the gadget takes exactly $2^t-1$ values. |

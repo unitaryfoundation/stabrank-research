@@ -3,14 +3,14 @@ id: S1941
 aliases: [S1941]
 kind: proposition
 title: exact 2-covers - local weightings give 1_U, identities in pieces and cells alone need at least beta(G) cell terms, and K(1 + Delta/4) bounds chi_R
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820, S1721, S1940]
 related: [S1725, S0988, S0989, S0987]
 proofs: [attacks/round30-structure/17-exact-2-covers.md]
-referees: []
+referees: [attacks/round36-referee/referee-N101.md]
 superseded_by:
 tags: [2-cover, integral-rank, shadow, division, round30]
 statement_sha: ad5f65aee87219a1
@@ -31,3 +31,4 @@ In the setting of [[S1940]] let $\beta(G)$ be the least number of edges whose re
 ## History
 
 - 2026-10-10 created in round 30 by route 17.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N101.md`): Minor. B1, B2, B3 prove (i), (ii), (iii); the route gives only $\beta(K_m)\ge$; equality needs the balanced bipartition, one line. |

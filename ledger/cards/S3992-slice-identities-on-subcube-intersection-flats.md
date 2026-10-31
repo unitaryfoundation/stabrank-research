@@ -3,7 +3,7 @@ id: S3992
 aliases: [S3992]
 kind: theorem
 title: Free-cone and non-free slice identities on intersection flats of a coordinate subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3182, S3562, S2726]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N46.md]
 superseded_by:
 tags: [dicke, free-cone, shifted-cone, overlap-decomposition, round35]
 statement_sha: 283a21a7cde50ca7
@@ -48,3 +48,4 @@ The false clause of the root is the first term of its Regime III bound, not anyt
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of S3182(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N46.md`): Correct. All four clauses rechecked from $e_i\in\mathrm{dir}$ characterisation of $C_0$. Both terms of $R_k^{\mathcal Q}$ are S2722(2), (3) minus exact slices $m=0,1$. |

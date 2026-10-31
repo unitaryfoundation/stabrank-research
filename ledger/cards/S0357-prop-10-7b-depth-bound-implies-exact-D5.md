@@ -7,12 +7,12 @@ status: refereed
 priority: normal
 date: 2026-10-03
 round: attacks/round24-k5
-uses: [S0001, S0004, S0041, S0054]
+uses: [S0001, S0004, S0041, S4170]
 assumes: [S0056]
 concludes: [S0045]
-related: [S0111, S0055]
+related: [S0111, S0055, S4234]
 proofs: [attacks/round24-k5/10-exact.md]
-referees: [attacks/round24-k5/11-referee-10.md]
+referees: [attacks/round24-k5/11-referee-10.md, attacks/round36-referee/referee-N63.md]
 superseded_by:
 tags: [exact, 2-adic, Dicke, reduction]
 statement_sha: 807822b3cfb9e10e
@@ -33,3 +33,6 @@ Reduction card for Conj 10.7a. Proposition 10.7b of round 24 route 10, until now
 ## History
 
 - 2026-10-03 card created from round 24 route 10 so that S0056 and S0155 can cite it; status refereed on the existing round-24 referee record.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N63.md`): Correct. Both forms re-derived from S4170 clause 4, at $T=\lfloor n^{3/5-\eta}\rfloor$ and at $T=O(\log n)$, for $\eta<(\frac35-2\theta)/(1+\theta)$. Does not need S0054's failed clause. |
+- 2026-10-31 Per attacks/round36-referee/referee-N63.md, the pointer invokes S4170 clause 4 directly, while S0054 is only in the Description and cannot supply the log form.
+- 2026-10-31 N63: the proof invokes S4170 clause 4, not S0054, including at the log form; attacks/round36-referee/Y7-report.md.

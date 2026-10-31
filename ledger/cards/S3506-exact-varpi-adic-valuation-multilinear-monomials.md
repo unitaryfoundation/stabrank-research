@@ -3,7 +3,7 @@ id: S3506
 title: Exact varpi-adic valuation formula for multilinear monomials of full-support quadratic phases
 kind: proposition
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
 priority: high
 tags: [2-adic, quadratic-phase, multilinear-polynomial, gauss-sum, full-support]
 uses: [S3505]
@@ -32,3 +32,4 @@ Evaluate `S3505` at $z = 0$: $|[z^J] \hat{\tau}(z)| = 2^r |(\Pi_J^{(-)} \hat{\ta
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: $N(\alpha)=2^{2r-\rho_J}$ forces the valuation; iff verified
 - 2026-10-29 spurious `uses` entries removed: S1481 (referee review: not used by the proof).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Minor. Evaluation at $z=0$ and the norm argument are right. The second half of Claim 3 needs the scope $[z^J]\hat\tau\ne0$ inherited from Claim 2; the route states it, the card leaves it to "In particular". |

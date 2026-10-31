@@ -7,8 +7,8 @@ status: stated
 priority: normal
 date: 2026-09-29
 round: attacks/round24-k5
-uses: [S0041, S0054]
-related: [S0055, S0045, S0057]
+uses: [S0041]
+related: [S0055, S0045, S0057, S4234]
 tags: [exact, 2-adic, open, restatement-risk]
 statement_sha: caee8d0d64432639
 ---
@@ -29,3 +29,4 @@ With [[S0054]] this implies the goal [[S0045]]. Coordinator's caution: it is as 
 
 - 2026-10-02 card created (backfill of round 24).
 - 2026-10-03 Proposition 10.7b, the implication to [[S0045]], is carded as [[S0357]] (refereed).
+- 2026-10-31 The sealed conjecture invokes nothing of S0054; the implication is S0357. Edge dropped, S4234 kept as context; attacks/round36-referee/Y7-report.md.

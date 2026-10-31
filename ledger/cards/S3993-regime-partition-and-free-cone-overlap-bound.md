@@ -3,7 +3,7 @@ id: S3993
 aliases: [S3993]
 kind: theorem
 title: Three-regime partition of an overlap set and the free-cone overlap bound on a coordinate subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3182, S3994, S2726]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-3, attacks/round35-repair/W2-K-note.md#sec-2]
-referees: []
+referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
 tags: [dicke, free-cone, overlap-decomposition, double-counting, round35]
 statement_sha: 623afd955ad420ef
@@ -44,3 +44,4 @@ Regimes II and III are in [[S3994]].
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of the partition and Regime I of S3182(2).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Correct. Partition is exhaustive; S3992(1) gives the cone membership and $T_{\mathcal F}(y)\subseteq K^{(0)}$; both double counts hold for any $U$, $\mu\ge1$, $1\le t\le\mu$, using S2722(1). |

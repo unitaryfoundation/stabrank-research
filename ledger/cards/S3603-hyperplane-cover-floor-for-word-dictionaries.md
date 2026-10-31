@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S3602, S0018]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#3-two-floors-for-word-dictionaries-s3602-s3603]
-referees: [attacks/round33-xenon/02-referee-01.md]
+referees: [attacks/round33-xenon/02-referee-01.md, attacks/round36-referee/referee-N108.md]
 superseded_by:
 tags: [word-dictionary, lower-bound, restriction, product-rank, round33, xenon]
 statement_sha: a3cb68fdaae0252e
@@ -35,3 +35,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 3 (proof); attacks/round
 
 - 2026-10-27 created in round 33 (xenon), transcribed from the sibling repository ("restriction lemma", 2026-10-15/16).
 - 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct); status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N108.md`): Correct. Functional with kernel $H_i$ applied in position $j$ gives an identity with at most $R_k-$killed words; pigeonhole over $t$ hyperplanes gives the rest. All clauses rechecked, including the $\gamma$ limit and $t=6$. |

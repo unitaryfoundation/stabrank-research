@@ -8,12 +8,12 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2242, S2342, S2343, S2401, S2640]
+uses: [S0001, S2242, S2342, S4080]
 assumes: []
 concludes: []
 related: [S2402, S2403, S2643]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N05.md]
 tags: [deep-3-cell, discrepancy-formula, component-collapse, valuation-obstruction, round31]
 statement_sha: dc89f72b2df0cd9e
 ---
@@ -40,3 +40,6 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 
 - 2026-10-22 created in round 31 wave 2 by agent 18.
 - 2026-10-30 attacks/round35-repair/W2-L-report.md: "setting of S2641" is the normalization; phases come from S2401, already in `uses`.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Minor. Formulas hold; $\delta=2$ at $e_3=e_{\rm sh}+1$ is not given by S2401(3), but one congruence mod $\varpi^3$ repairs it. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: phases are S4080(1)-(4a). Gap 2 at $e_3=e_{sh}+1$ needs S4080(3), which states it (attacks/round36-referee/referee-N05.md).
+- 2026-10-30 attacks/round36-referee/Z4-report.md: listed, never invoked (attacks/round36-referee/referee-N05.md). The Z1 line handles S2401.

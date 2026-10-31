@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
 tags: [dicke, general-k, ambient-subflat, zero-dilution, inductive-telescoping, higher-overlaps]
-uses: [S0052, S0620, S2940, S2944, S3260, S3621, S3623, S3626, S3840]
+uses: [S0620, S2940, S2944, S3260, S3621, S3623, S3626, S3840]
 related: [S0023, S0045, S0622, S3105]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
 statement_sha: 32f504dd8b318ceb
@@ -33,3 +33,4 @@ By `S3263(1)-(2)`, for $3 \le m \le \mu_0 \le 8$, the telescoped coefficient $\w
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 01, Agent 01): verdict Gap: $e_{T,a}\le e_{\mathrm{sh}}+m-1$ for $m\ge5$ uncarded
 - 2026-10-30 attacks/round35-repair/succ-01-report.md: stays stated; depth $e_{\mathrm{sh}}+m-1$ unproved at $m=4,6$, in-layer subcompleteness; S3624 is the sound general-$\mu_0$ slicing.
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
+- 2026-10-30 The closure step is the per-piece form, S3621, already in uses; attacks/round36-referee/Y1-report.md.

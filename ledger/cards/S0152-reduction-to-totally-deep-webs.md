@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0100, S0101, S0141, S0150, S0151]
+uses: [S0001, S0041, S0100, S0141, S0150, S0151]
 related: [S0107, S0057, S0112]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: [attacks/round26-towers/05-referee-r25-03.md]
+referees: [attacks/round26-towers/05-referee-r25-03.md, attacks/round36-referee/referee-N61.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, reduction]
 statement_sha: a4877852fb11a677
@@ -34,3 +34,5 @@ Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §2: 
 
 - 2026-10-02 created and proved in round 25 by agent 03.
 - 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N61.md`): Correct. Take $W=\{l:v(b_l)<0\}$ in an exchange-stable $B$. Since $e>0$ the maximum depth lies in $W$; the rest is S0151 applied to the sub-web. "Integral" is $R$-integral, as in S0100. |
+- 2026-10-31 Per attacks/round36-referee/referee-N61.md, S0101 is listed and never invoked.

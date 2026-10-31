@@ -10,7 +10,7 @@ round: attacks/round25-exchange
 uses: [S0001, S0041, S0140]
 related: [S0057]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: [attacks/round26-towers/05-referee-r25-03.md]
+referees: [attacks/round26-towers/05-referee-r25-03.md, attacks/round36-referee/referee-N61.md]
 superseded_by:
 tags: [exact, 2-adic, exchange]
 statement_sha: 2faa354e3b3680f9
@@ -34,3 +34,4 @@ Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §10:
 
 - 2026-10-02 created and proved in round 25 by agent 03.
 - 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N61.md`): Correct. Replacing a sub-web counts terms; the exchanged family has $M$ terms, so it is rank-attaining and independent; depth is blockwise; heredity is the first clause applied to $w_W$. Re-derived with no extra hypothesis. |

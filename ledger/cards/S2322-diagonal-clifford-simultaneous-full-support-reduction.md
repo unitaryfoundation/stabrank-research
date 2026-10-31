@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0684, S0685, S1485, S2107, S2323, S2324]
 proofs: [attacks/round31-argon/02-diagonal-clifford-full-support.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N65.md]
 superseded_by:
 tags: [diagonal-clifford, full-support, hadamard, stabilizer-rank, sinha-lovitz, round31]
 statement_sha: 06ee190fc58a05ba
@@ -39,3 +39,4 @@ Strengthens Proposition B.1 of Sinha–Lovitz ([[S2320]]) by replacing a uniform
 ## History
 
 - 2026-10-22 created in round 31 by agent 02.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N65.md`): Correct. Conjugation law $[a,b]\mapsto[a,b+Ba]$ re-derived; the count over $S_0$ gives $2-2^{t_0-n}$; checked by hand at $n=1,2$; Lemma A.1 expansions give $r\le2k-1$. |

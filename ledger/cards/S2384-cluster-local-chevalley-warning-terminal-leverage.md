@@ -3,16 +3,16 @@ id: S2384
 aliases: [S2384]
 kind: theorem
 title: Cluster-local Chevalley-Warning and terminal-cluster leverage bound for quadratic phases
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2381, S2382]
+uses: [S0001, S2381, S2300, S4271]
 assumes: []
 concludes: []
 related: [S1482, S2160]
 proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md]
-referees: []
+referees: [attacks/round36-referee/referee-N79.md]
 superseded_by:
 tags: [qup2, chevalley-warning, code-clustering, leverage, quadratic-phases, round31]
 statement_sha: 3cde4c8611494150
@@ -39,3 +39,6 @@ Proved in `attacks/round31-argon/05-qup2-warning-sigma-clustering.md` Section 3.
 ## History
 
 - 2026-10-22 created in round 31 by agent 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N79.md`): Minor. Near-orthogonality, Cauchy-Schwarz and terminal case verified. Two citation slips: sealed $q_m/(1-\Sigma_m)$ is proved in route 3.2, not 3.1; the $\dim\mathcal C_m$ bound needs any code, not S2381's merged code. |
+- 2026-10-31 Per attacks/round36-referee/referee-N79.md, the In particular clause invokes S2300; the suggested pointer to writeup/qup2.tex is not part of this edit.
+- 2026-10-31 Uses the bound $(4^q-1)/3$, clause 2 of S4271. attacks/round36-referee/Y11-report.md.

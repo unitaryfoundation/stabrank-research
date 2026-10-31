@@ -3,7 +3,7 @@ id: S3895
 aliases: [S3895]
 kind: lemma
 title: Point-indicator degree k on downward coordinate k-subcubes of the free cone
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3040, S3896, S3897]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
-referees: []
+referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
 tags: [round35, dicke, downward-subcube, point-indicator-degree, free-cone]
 lean:
@@ -37,3 +37,4 @@ Proof: $\mathbf{1}_S$ is the only point of $Q_S$ of weight $k$. On $C_T^H \setmi
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3040(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. Lemma 1.1(1) checks: S2621(1), S2620 degree, S2741(2) for $\lvert T\rvert\le3$ (rechecked by hand). |

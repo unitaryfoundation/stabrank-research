@@ -3,16 +3,16 @@ id: S3840
 aliases: [S3840]
 kind: theorem
 title: Telescoping zero-crosstalk high-cell web with explicit depth ceiling, m=3 to mu0=8
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S0041, S0047, S0052, S0620, S2100, S2221, S2240, S2260, S2342, S2343, S2940]
+uses: [S0001, S0041, S0047, S0620, S2100, S2240, S2260, S2342, S2343, S2940, S4170, S4243]
 assumes: []
 concludes: []
 related: [S2942, S2949, S2950, S2952, S2906, S3000, S3620]
 proofs: [attacks/round35-repair/W2-D-note.md#sec-1, attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md#thm-22]
-referees: []
+referees: [attacks/round36-referee/referee-N26.md]
 superseded_by:
 tags: [zero-crosstalk, telescoping, high-cell-elimination, layer-slicing, successor]
 lean:
@@ -56,3 +56,6 @@ Proof: `attacks/round35-repair/W2-D-note.md#sec-1`, which rests on route 33 Theo
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of S2942.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N26.md`): Minor. (R), the $s_{\mathbb R}$ table and clauses 1-3 re-derived. One slip: $T_*$ misses sealed S0052's threshold; clause 3 rests on route 04 Theorem 4.2, which is S4060. |
+- 2026-10-30 $k\ge2$: clause 3 is S4170(3) at $e=e_*$; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 Uses $s_{\mathbb R}(8)=10$ for (R), clause 1 of S4243; attacks/round36-referee/Y8-report.md.

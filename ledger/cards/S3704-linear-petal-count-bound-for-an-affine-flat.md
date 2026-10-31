@@ -3,7 +3,7 @@ id: S3704
 aliases: [S3704]
 kind: lemma
 title: Linear bound on the number of sunflower petals in an affine flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3362, S3705]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N103.md]
 superseded_by:
 tags: [round35, dicke, sunflower, linear-intersection-bound]
 lean:
@@ -36,3 +36,4 @@ Proof and counterexample in `attacks/round35-repair/succ-07-note.md` Section 4.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-07.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N103.md`): Correct. $F_{I_A}\subseteq F_p\cap A^{(k)}$ of dimension $s_A-1$ from S3703, and $F_p\cap A^{(k)}$ lies in both $A\cap F_p$ and $A^{(k)}$; $s_A=0$ is covered by $\dim\emptyset=-1$. |

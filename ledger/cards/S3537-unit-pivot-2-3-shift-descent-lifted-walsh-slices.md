@@ -7,7 +7,7 @@ referees: []
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["unit-pivot-shift", "walsh-slices", "lossless-lifts", "2-3-shift", "S1322"]
-uses: [S2640, S3085, S3086, S3520, S3729]
+uses: [S2640, S3085, S3086, S3520]
 title: Unit-pivot 2-3 shift descent on lifted Walsh slices b_z and exclusion of unpinned deep lift modes
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
 statement_sha: e07ba5af6a4ca148
@@ -31,3 +31,4 @@ The proof of `S3520` (and `S2504`–`S2506`, `S3085`–`S3086`) relies only on t
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 14, Agent 14): verdict Gap: linear independence of twisted pieces asserted, and it is the whole mechanism
 - 2026-10-30 attacks/round35-repair/succ-14-report.md: S3533 to S3729 (hypothesis only); missing: linear independence of the twisted pieces.
+- 2026-10-31 Support preservation is a hypothesis of the Statement, so S3729 is not invoked. attacks/round36-referee/Y13-report.md.

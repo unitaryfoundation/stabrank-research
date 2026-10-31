@@ -2,10 +2,10 @@
 id: S2563
 kind: lemma
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: normal
 tags: [krawtchouk, fourier-analysis, dual-bias, generating-function, dicke]
-uses: [S0004]
+uses: []
 related: [S1643, S1644, S2564, S2569]
 created: 2026-10-22
 updated: 2026-10-22
@@ -46,3 +46,8 @@ For integers $n \ge 1$ and $0 \le k, w \le n$, let $K_k(w; n) := \sum_{j=0}^k (-
 Combining the two cases gives the exact identity.
 
 **Part 2:** Applying the triangle inequality to the alternating sum in Part 1 yields $|K_k(w; n)| \le \sum_{p=0}^{\lfloor k/2 \rfloor} \binom{(n - b(w))/2}{p} \binom{b(w)}{k - 2p} = B_k(b(w); n)$. Specializing to $b = 0$ leaves only the $2p = k$ term, and specializing to $b = 1$ for odd $k$ leaves only the $2p = k - 1$ term. Finally, since $\frac{n - b(w)}{2} \le \lfloor n/2 \rfloor$ and $b(w) \le \lfloor \sqrt{\theta n} \rfloor$, each term is bounded by $\binom{\lfloor n/2 \rfloor}{p} \binom{\lfloor \sqrt{\theta n} \rfloor}{k - 2p}$. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Minor. Identity and envelope hold. $\mathrm{sgn}$ is undefined in the sealed text; the route's $\mathrm{sgn}(0)=1$ makes display and parenthetical agree. With $\mathrm{sgn}(0)=0$ the display fails at $n=2w$. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: the proof needs no card (attacks/round36-referee/referee-N04.md).

@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S2240, S2241, S2242, S2341, S2342, S2400, S2401, S2402, S2403, S2680, S2681]
+uses: [S2240, S2342, S2400, S2680, S4080, S4262]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2404, S2685, S2687]
+related: [S0023, S0045, S0351, S0622, S2149, S2404, S2685, S2687, S4081]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N07.md]
 superseded_by:
 tags: [delta-2, three-atom-self-puncture, delta-ge-3-extinction, coherent-pair-extinction, 3-cell-pruning, round31, wave2]
 statement_sha: c246390b1ce6cf15
@@ -48,3 +48,7 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Correct. Confinement needs only $e_1\ge3$; subtraction on $Q_{12}(-1)$ and S2401(2) give all extinctions. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: clause 2 uses S2401(2), now S4080(2). S2402 is never invoked (attacks/round36-referee/referee-N07.md).
+- 2026-10-30 Round 36: uses trimmed per referee N07; attacks/round36-referee/Z5-report.md.
+- 2026-10-31 Clause 3 names Branch 1 with its own parenthesis as hypothesis, and that branch is S4262(3)(a); see attacks/round36-referee/Y10-report.md.

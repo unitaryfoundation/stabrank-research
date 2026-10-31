@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S2100, S2120, S2121, S2122]
+uses: [S0001, S0100, S2100, S2120]
 assumes: []
 concludes: []
-related: [S0925, S2124, S2125, S2501, S2502, S2503]
+related: [S0925, S2124, S2125, S2501, S2502, S2503, S4251]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
 referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
@@ -42,3 +42,5 @@ Theorem 1.1 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Proved b
 
 - 2026-10-22 created in round 31 by agent 11.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Correct. Pointwise reduction mod $\varpi$ at one $x\in\Omega_T$ proves the parity law; clauses 1-3 are the case check $|T|\le3$. |
+- 2026-10-30 The proof is parity mod $\varpi$; S2122 is a back-reference only. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 The proof is parity mod varpi; S2121 is a back-reference only. attacks/round36-referee/Y9-report.md.

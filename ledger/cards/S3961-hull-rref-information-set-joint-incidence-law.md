@@ -3,16 +3,16 @@ id: S3961
 aliases: [S3961]
 kind: lemma
 title: RREF information-set joint incidence law on the top two slices of the reduced layer hull
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2420, S2820, S2821, S3958]
+uses: [S2820, S2821, S3958]
 assumes: []
 concludes: []
 related: [S3141, S2702, S3962]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, rref-information-set, joint-incidence]
 lean:
@@ -35,3 +35,5 @@ Route 43, section 2, Theorem 2.1(1). Referee: `attacks/round35-repair/referee-R1
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from clause (1) of S3141.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: the bijection $\mathrm{proj}_P$ is a hypothesis and route 43 never cites S2420; edge dropped.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N76.md`): Correct. Injection by $\mathrm{proj}_P$ gives the slice bounds and $m_0$; incidence count weights slices $k' - 1$, $k'$ by $1$, $k'$, and S3958 bounds each fibre. Also holds at $k' = 1$. |

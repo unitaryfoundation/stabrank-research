@@ -3,15 +3,15 @@ id: S2180
 aliases: [S2180]
 kind: lemma
 title: Affine-Linear Walsh Slice Coupling Law for Stabilizer Ancilla Lifts
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0144, S0373, S1320, S1680]
-related: [S1322, S1546, S1760, S2181, S2183, S2280, S2281, S2282]
+related: [S1322, S1546, S1760, S2181, S2183, S2280, S2281, S2282, S4254]
 proofs: [attacks/round30-structure/26-general-lossless-lifts.md]
 referees: [attacks/round30-structure/31-referee26-off-support-lifts.md]
-superseded_by:
+superseded_by: S4254
 tags: [lossless-lift, ancilla-contraction, walsh-slice, pauli-twist, affine-flat, round30]
 statement_sha: 3eee6579aab31a0f
 ---
@@ -41,7 +41,11 @@ Proved in `attacks/round30-structure/26-general-lossless-lifts.md` (Lemma 1.1).
 
 **Referee Note (`31-referee26-off-support-lifts.md`):** In item (2), the normalized Walsh slice is $s'(x,z) := \sigma^{-1}\sum_{y\in\mathbb{F}_2^k}(-1)^{z\cdot y}\varphi(y)\tilde{s}(x,y) \in \{0\}\cup\mu_4$, and by Parseval the active Walsh subspace $U \le \mathbb{F}_2^k$ has exact dimension $\dim U = k + \dim\mathrm{supp}(\tilde{s}) - \dim W - h = k + d - h$, where $d = \dim\mathrm{supp}(\tilde{s}) - \dim W$ and $h = v_\varpi(\sigma)$ ($|\sigma|^2 = 2^h$).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N68.md`, under this card.
+
 ## History
 
 - 2026-10-14 created in round 30 by Agent 5 (Route 26).
 - 2026-10-14 refereed with minor normalization/dimension notes by round 30 route 31 (attacks/round30-structure/31-referee26-off-support-lifts.md Section 1.2). Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Wrong. Clause 2, first bullet: $n=k=1$, $\tilde s=(-1)^{xy}$, $\varphi=\mathbf 1$ gives $s'(\cdot,0)=r=\delta_0$, $d=1$, yet $\dim U=1\ne k-d=0$ and $2^d=2\ne\lvert\sigma\rvert^2=4$. |
+- 2026-10-31 Referee N68: normalisation, dim U = k - d and 2^d = |sigma|^2 are false. Successor S4254 keeps clause 1 and the linear coupling. attacks/round36-referee/Y9-report.md.

@@ -2,10 +2,10 @@
 id: S2567
 kind: theorem
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: high
 tags: [dicke, high-deep-locus, t-wise-intersection, column-multiplicity, free-subcube, swap-class]
-uses: [S0047, S2140, S2241, S2560, S2561, S2562]
+uses: [S2560, S2562, S1640]
 related: [S0023, S0622, S2149, S2565, S2566, S2568]
 created: 2026-10-22
 updated: 2026-10-22
@@ -39,3 +39,8 @@ $$|U_{\ge M}(\mathcal{T}_{\mathrm{small}})| \le \frac{1}{\binom{M}{t}} \sum_{T \
 Applying the decoupled layer bound [[S2562]](1) to each intersection flat $A_T$ yields the stated inequality.
 
 **Part 2:** For every $T \in \mathcal{T}_{\mathrm{small}}$, $\binom{s_0(A_T)}{k}\mathbf{1}_{0 \in A_T} \le \binom{S_0}{k}$ and $s_{\max}(A_T) D_{k-1}(d_T) \le S_{\max} D_{k-1}(D_t)$ (and since $s_{\max}(A_T) \ge 1$ whenever $d_T > s_0(A_T)$, $D_{k-1}(d_T) \le s_{\max}(A_T) D_{k-1}(d_T) \le S_{\max} D_{k-1}(D_t)$; if $d_T = s_0(A_T)$, $|A_T \cap \Lambda_k| = \binom{s_0(A_T)}{k}\mathbf{1}_{0 \in A_T} \le \binom{S_0}{k}$). Summing over $|\mathcal{T}_{\mathrm{small}}| \le \binom{r}{t}$ gives the upper bound. If $|U_{\ge M}|$ exceeds this bound, $U_{\ge M} \setminus U_{\ge M}(\mathcal{T}_{\mathrm{small}}) \ne \emptyset$, so some $x \in U_{\ge M}$ has a $t$-tuple $T \in \binom{I(x)}{t} \setminus \mathcal{T}_{\mathrm{small}}$. By [[S2560]](2), $0 \in A_T \iff \forall l \in T,\, 0 \in A_l$, $C_0(A_T) = \bigcap_{l \in T} C_0(A_l)$, and every non-zero column class of $A_T$ refines the column classes of each $A_l$ ($l \in T$). $\blacksquare$
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Minor. Part 1 holds. Part 2's proof gives $(1+f)S_{\max}$, not the sealed $1+fS_{\max}$; a sharper per-slice bound repairs it and the sealed inequality holds. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S0047, S2140, S2561 never invoked, S2241 has no such double count; the repair of Part 2 uses S1640 (attacks/round36-referee/referee-N04.md).

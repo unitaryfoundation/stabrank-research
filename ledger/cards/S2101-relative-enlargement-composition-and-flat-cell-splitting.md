@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0100, S0420, S0425, S0710, S2100]
 related: [S1908, S0131, S0544, S1100, S2107, S2108, S2109, S2161, S2162, S2163, S2221, S2260, S2261]
 proofs: [attacks/round30-structure/22-cell-closure.md]
-referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
+referees: [attacks/round30-structure/30-referee22-acell-pipeline.md, attacks/round36-referee/referee-N38.md]
 superseded_by:
 tags: [lattice, cells, multiplicity, enlargement, single-flat, round30]
 statement_sha: 395fbaa19bdec7b9
@@ -35,3 +35,4 @@ For a flat cell $T$, $t\mathbf 1_{A_T}=t\mathbf 1_{\Omega_T}\in L_{V_T}$, so $\v
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.2): monotonicity/subadditivity of r(V,W), flat-cell splitting, and unconditional S1908 for mu <= 4 general and mu <= 6 real verified; extended to mu=5 general in S2161 and mu <= 8 real in S2162, S2221. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N38.md`): Correct. Subadditivity, flat/non-flat splitting and (iii) check; $\mu=4$ needs S0425 on flat cells and $s(3)\le3$ on non-flat cells, and both hold. |

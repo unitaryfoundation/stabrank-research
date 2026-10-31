@@ -4,12 +4,12 @@ aliases: [S2824]
 kind: theorem
 title: "Universal codimension-(k+1) pivot-pinned outside-layer subflats in Dicke layer hulls and maximal-monomial restriction lemma"
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N11.md]
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0425, S2420, S2421, S2541, S2820]
+uses: [S2820, S4090, S4101]
 related: [S0338, S0351, S2149, S2822, S2823, S2825, S2826]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, layer-hull, rref-pivots, outside-layer-subflat, reed-muller, maximal-monomial]
@@ -45,3 +45,7 @@ Proved in `attacks/round31-argon/27-layer-hull-compression-k2-k3.md` (§4, Theor
 ## History
 
 - 2026-10-22 created in Round 31 Wave 2 by Agent 27.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N11.md`): Minor. Both clauses proved. S0425 does not state Reed-Muller distance, which is classical; same layer-inside-hull chain. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses the pivot bijection of S2420(1), which stands; re-pointed to S4090. S2421 never invoked (attacks/round36-referee/referee-N11.md).
+- 2026-10-30 Only the hull definition and S4101(1) are used. See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: S0425 is about $a_{\max}$; Reed-Muller distance is classical (attacks/round36-referee/referee-N11.md).

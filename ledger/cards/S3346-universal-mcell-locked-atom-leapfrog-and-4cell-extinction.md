@@ -2,7 +2,7 @@
 id: S3346
 title: Universal m-Cell Locked-Atom Leapfrog and 4-Cell Extinction Theorem
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [gaussian-integers, coefficient-locking, leapfrog-cascade, 4-overlap, 5-overlap, valuation-stratification]
 uses: [S2400, S2240]
@@ -10,6 +10,7 @@ related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+referees: [attacks/round36-referee/referee-N87.md]
 statement_sha: 5f1640284684239b
 ---
 
@@ -61,3 +62,4 @@ On $Q_{T_m}(\boldsymbol{\zeta})$, $u_{l_j}(x) - \zeta_j u_{l_1}(x) \in \varpi^{e
 - 2026-10-30 attacks/round35-repair/succ-05a-report.md: invokes no clause of S3341 and not S3345; proof is S2240(1) plus S2400(1) at every depth, so `uses` becomes [S2240, S2400].
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2955 in uses with no mention in the text, likely drop.
 - 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 entry dropped; proof is elementary and never invokes S3060 or S3061.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Minor. All clauses follow from $\varpi$-residue parity on $T'(x)$. $\Omega$, $S_{\mathrm{sh}}$, $U_{\le m-1}$, $u_l$ are undefined; the pointer's reading (note) repairs them. |

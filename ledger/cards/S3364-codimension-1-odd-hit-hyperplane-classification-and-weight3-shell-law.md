@@ -9,12 +9,12 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S2840, S2841, S2842, S3360, S3363, S3703, S3951, S3952]
+uses: [S3360, S3363, S3951, S3952]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-23]
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N66.md]
 tags: [dicke, sunflower-subflat, codimension-1-classification, weight-3-shell, tripartite-bound, round32]
 statement_sha: 817ddc5406c5dfd8
 ---
@@ -44,3 +44,6 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06); every step checked. Remark: codim-1 iff $\rho_l=1$; inherits S3121(3)
 - 2026-10-30 attacks/round35-repair/succ-07-report.md: uses at most the setting and clause (1) of S3362, so re-pointed to S3703; status `refereed` unaffected.
 - 2026-10-30 attacks/round35-repair/W2-I-report.md: the tripartite bound is applied to the missed petals, a sub-sunflower, so S3120 is dropped and S3121 goes to S3951, S3952.
+- 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N66.md`): Minor. Third leg of the iff needs $\emptyset \ne I_l \ne [p]$, which "hyperplane" supplies. Route's max $abc$ step ignores several triples of classes; S3952 on the missed sub-sunflower repairs it. |
+- 2026-10-31 Per attacks/round36-referee/referee-N66.md, these are not needed, since S3360(1) gives the weight of $Y_3$; S3360, S3363, S3951, S3952 carry the proof.

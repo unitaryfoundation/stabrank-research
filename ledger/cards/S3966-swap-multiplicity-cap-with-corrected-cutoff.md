@@ -3,7 +3,7 @@ id: S3966
 aliases: [S3966]
 kind: theorem
 title: Swap-multiplicity cap for active cells with the relative-phase cutoff raised by 3(m-1)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3143, S2622, S2763, S3967]
 proofs: [attacks/round35-repair/W2-I-note.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, downward-induction, relative-phase, swap-multiplicity]
 lean:
@@ -41,3 +41,4 @@ The Kraft display of S3143(3) is true (R17) and has no user, so it gets no card;
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of S3143(3).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Correct. Note section 4 is exact: support count $2^{d_0-3(m-1)}\le M2^{\bar d(m+1)}$, recursion gives $\bar d(m)-1$, S3965(1) converts to $d_{\mathrm{pair}}$, $s_{\max}$. |

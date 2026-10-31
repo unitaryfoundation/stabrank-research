@@ -3,7 +3,7 @@ id: S3923
 aliases: [S3923]
 kind: lemma
 title: Explicit third-piece phase constants eta at gap 1 and gap 2 under varpi^3 normalization
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3081, S3082]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-2, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N18.md]
 superseded_by:
 tags: [2-adic, 3-cell, phase-lock, successor]
 lean:
@@ -43,3 +43,4 @@ Use: S3924.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3081 clause 2.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. All three evaluations of $\eta$ recomputed; agree with E1 and with $u=(1,-1+2i,1)$, $e=(4,4,3)$ by direct calculation. |

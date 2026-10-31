@@ -3,7 +3,7 @@ id: S3622
 aliases: [S3622]
 kind: lemma
 title: Local coefficient replacement on a full phase atom - depth e_sh+2 except on Hadamard 4-atoms, e_sh+4 there
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3261, S2941, S2464, S3000, S0420]
 proofs: [attacks/round35-repair/succ-01-note.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N15.md]
 superseded_by:
 tags: [round35, smith-form, phase-atom, 4-cell, hadamard]
 lean:
@@ -40,3 +40,4 @@ Proof of the bounds: normalize so the first row and column are $+1$; subtracting
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of the depth clause S3261(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. $N\sim1\oplus2B$ and Smith over $R$ give the depth; the $3\times3$ determinant $\pm2$ case is unique by Hadamard uniqueness, and any extra row gives a minor $\pm1$. $\epsilon\in\{0,2,4\}$ exactly as sealed. |

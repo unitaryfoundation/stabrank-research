@@ -3,7 +3,7 @@ id: S4011
 aliases: [S4011]
 kind: theorem
 title: Hybrid support bound on every flat of a cell and b*(T,F) as cell exponent
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3200, S2782, S2882]
 proofs: [attacks/round35-repair/W2-L-note.md#s4011]
-referees: []
+referees: [attacks/round36-referee/referee-N22.md]
 superseded_by:
 tags: [round35, layer-cell-hull, support-bound, reed-muller, sinha-lovitz]
 lean:
@@ -39,3 +39,4 @@ Successor of the clause of S3200 that states this bound. Proof: nowhere zero at 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3200.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N22.md`): Correct. Three ranges of $m$ checked; S2781(2),(3), S2303(2) say what is cited; support inclusion follows from S2621(1); $\tilde r_\lambda\le\rho-1\le m-1$ gives $b^*(T,F)\le b^*(m)$. |

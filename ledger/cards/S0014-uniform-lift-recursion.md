@@ -3,12 +3,13 @@ id: S0014
 aliases: [S0014]
 kind: theorem
 title: recursion chi(T^(n+4)) <= 3 chi(T^n)
-status: proved
+status: refereed
 date: 2026-09-17
 round: attacks/round11-fibre-sa
-uses: [S0001, S0002, S0007]
+uses: [S0001, S0002, S0007, S0005]
 proofs: [writeup/tclass/note.tex, attacks/round11-fibre-sa/n7/pair_recursion.py]
 tags: [T-state, upper-bound, recursion]
+referees: [attacks/round36-referee/referee-N44.md]
 statement_sha: 743cd73bcb47c360
 ---
 
@@ -29,3 +30,5 @@ Identity verified to $10^{-15}$ and explicit 9-term decomposition of $T^{\otimes
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N44.md`): Correct. Amplitude check of the contraction gives $T^{\otimes(n+4)}$ exactly; rank bound by stabilizer contraction; last clause needs $\chi(T^{\otimes3})\le3$, unlisted, see section 3. |
+- 2026-10-30 Round 36 referee N44: S0005 added, for $\chi(T^{\otimes3})\le3$ in the last clause. See attacks/round36-referee/Y4-report.md.

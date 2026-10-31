@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S2401, S2940, S3840]
+uses: [S0041, S0047, S2940, S3840, S4080]
 assumes: []
 concludes: []
 related: [S2955, S2802, S2805, S0622, S0623, S0023, S3641, S3624]
@@ -38,3 +38,4 @@ The proof no longer goes through the sealed S2802 (see the re-referee in W2-E): 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2955.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: constant leader parity, now S4080(5).

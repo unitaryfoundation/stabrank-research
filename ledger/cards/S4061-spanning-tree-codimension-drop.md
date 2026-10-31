@@ -3,16 +3,16 @@ id: S4061
 aliases: [S4061]
 kind: lemma
 title: Spanning-tree codimension drop for an intersection of affine flats
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041]
+uses: []
 assumes: []
 concludes: []
 related: [S2345]
 proofs: [attacks/round31-argon/03-dicke-code-merging-multiplicity.md]
-referees: []
+referees: [attacks/round36-referee/referee-N45.md]
 superseded_by:
 tags: [spanning-tree, codimension-drop, successor]
 lean:
@@ -40,3 +40,5 @@ All these intersections contain $A_{[t]}$, so none is empty. Sum over $i$. Do no
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-D as successor of S2345, clause 2.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Correct. Chain $B_i$: $X/(X\cap Z)$ injects into $Y/(Y\cap Z)$ for $X\subseteq Y$; telescoping from the root gives the bound. |
+- 2026-10-30 Round 36 referee N45: S0041 never invoked, the card is about flats only; removed. See attacks/round36-referee/Y4-report.md.

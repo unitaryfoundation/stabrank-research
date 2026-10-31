@@ -3,14 +3,14 @@ id: S0443
 aliases: [S0443]
 kind: proposition
 title: a deep web with a single extra F2-dependence has a cyclic lattice quotient; independent uniformly deep triangles have depth at most 2 (corrected)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0001, S0041, S0100, S0103, S0141]
+uses: [S0001, S0041, S0100, S0140]
 related: [S0148, S0159, S0053, S0055]
 proofs: [attacks/round26-towers/05-referee-r25-03.md]
-referees: []
+referees: [attacks/round36-referee/referee-N96.md]
 superseded_by:
 tags: [exact, 2-adic, F2-dependence]
 statement_sha: 68e8e84990c5b23c
@@ -31,3 +31,6 @@ Corrected successor of [[S0148]] (round 25 route 03, Prop 2.10, Ex 2.11). The st
 ## History
 
 - 2026-10-05 created in round 26 by route 05 (referee of round 25 route 03), superseding S0148.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only the Smith form and determinantal divisor are used, no Hadamard sum; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N96.md`): Correct. Smith form over the DVR gives the cyclic quotient; reduction mod $\varpi$ gives the dependence; triangle relations $\rho_{13}=-\rho_{12}\rho_{23}$ give the explicit dependence. |
+- 2026-10-31 Per attacks/round36-referee/referee-N96.md, S0140 gives $V_W$; there is no rank-attainment hypothesis, and the Smith argument is direct.

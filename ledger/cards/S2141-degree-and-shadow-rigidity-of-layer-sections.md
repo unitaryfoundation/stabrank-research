@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-04-14
 round: attacks/round30-structure
-uses: [S0047, S0052, S0065, S0820, S0821, S2140]
+uses: [S0047, S0820, S0821, S2140, S4171]
 assumes: []
 concludes: []
 related: [S0041, S0060, S1923, S2142, S2143]
@@ -44,3 +44,4 @@ Proved in `attacks/round30-structure/24-layer-cell-pruning.md` (Section 1.2, The
 
 - 2026-04-14 created in round 30 by Agent 3 (Route 24).
 - 2026-10-14 refereed with minor dependency/range clarification by round 30 route 29 (attacks/round30-structure/29-referee-24-layer-protrusion.md Section 1.1). Status set to refereed.
+- 2026-10-30 Route Theorem 1.2 uses S0047 and Lemma 2.1, now S4171(1), and never invokes S0052; attacks/round36-referee/Y1-report.md.

@@ -10,7 +10,7 @@ round: attacks/round28-amax
 uses: [S0001, S0378, S0581]
 related: [S0170, S0171, S0134]
 proofs: [attacks/round28-amax/03-target-relative.md]
-referees: [attacks/round28-amax/06-referee-r28.md]
+referees: [attacks/round28-amax/06-referee-r28.md, attacks/round36-referee/referee-N39.md]
 superseded_by:
 tags: [exact, quadric, tensor, tower]
 statement_sha: 4d10d37a55098543
@@ -32,3 +32,4 @@ Each factor $\mathbf 1_{\{q=0\}}$ with $q$ hyperbolic of rank $2k\ge4$ restricts
 
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`). The route's proof is written for the hyperbolic normal form; the Statement allows any nondegenerate quadratic form on the $2k$-block, which follows by the same flat inside an $H\perp H$ summand (Witt index $\ge k-1\ge2$ for $k\ge3$).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Minor. Route covers hyperbolic forms only; sealed text also allows elliptic ones; repaired by an $H\perp H$ summand for $k\ge3$. |

@@ -3,7 +3,7 @@ id: S2340
 slug: affine-symplectic-code-merging-and-sign-homomorphism
 title: Affine-symplectic code merging and sign-homomorphism index theorem for stabilizer states
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [stabilizer-codes, code-merging, symplectic-geometry, quadratic-phase, overlap-formula]
@@ -14,6 +14,8 @@ updated: 2026-04-13
 proofs: [attacks/round31-argon/03-dicke-code-merging-multiplicity.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 date: 2026-10-22
+superseded_by: S4261
+related: [S4261]
 statement_sha: 0c4a9e87d1a884bb
 ---
 
@@ -93,3 +95,12 @@ which is $n - \mathrm{codim}_{W_1}(W_{12}) - \mathrm{codim}_{W_2}(W_{12}) - r_{1
 
 - This theorem provides the exact bridge between the Sinha-Lovitz code-merging framework (`2610.06819v1`, Lemmas 3.1-3.3) and the affine-quadratic phase geometry of S2240.
 - Unlike Lemma 3.3 of Sinha-Lovitz (which bounds $\|P_1 P_2\|_{\mathrm{op}}$ from above by $2^{-d/2}$ when a weight-$1$ Pauli separates $H_1$ and $H_2$), Part 2 expresses $\|P_1 P_2\|_{\mathrm{op}}$ and $\dim \mathcal{C}(s_1, s_2)$ exactly in terms of relative affine codimensions and the symplectic defect rank $r_{12}$, regardless of the Pauli weights of the separating generators.
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N52.md`, under this card.
+
+## History
+
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N52.md`): Wrong. Middle link $\frac{2^n}{\lvert G_1\cap G_2\rvert}2^{-n}$ of the overlap chain is false: $n=1$, $s_1=s_2=\lvert 0\rangle$ gives $1/2\ne 1$; correct is $\lvert G_1\cap G_2\rvert 2^{-n}$. Link not in the route. All other cl
+- 2026-10-31 Middle link of the overlap chain is false at $n=1$, $s_1=s_2=|0\rangle$ (referee N52); S4261 corrects that one term; see attacks/round36-referee/Y10-report.md.

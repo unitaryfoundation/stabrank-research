@@ -9,12 +9,12 @@ created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
 agent: 6
-uses: [S2240, S2241, S2402, S2840, S2842, S2844, S3956]
+uses: [S2240, S2840, S3956]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
+related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S4151, S4156]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-51]
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N66.md]
 tags: [dicke, disjoint-pair-reflection, multi-cell, codimension-1-immunity, translation-slicing, round32]
 statement_sha: 8eae61b041e29c45
 ---
@@ -43,3 +43,7 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06); every step checked. Remark: same-side functional argument; script exhausts $k=3$, $n=9$
 - 2026-10-30 attacks/round35-repair/W2-I-report.md: only core disjointness is cited, so S3123 goes to S3956.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: route 06 Theorem 5.1 never cites S2622; the proof is a same-side functional argument with S2840(3).
+- 2026-10-30 attacks/round36-referee/Z1-report.md: round 32 route 06 never names it; same-side functional argument.
+- 2026-10-30 Route 06 Thm 5.1 proof is a same-side functional with S2840(3); S2842 and S2844 appear only in its preamble; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N66.md`): Minor. (1) is proved. Route's proof of (2) assumes $\Omega^\circ \setminus \Lambda_k = \emptyset$; the sealed display does not, and one extra case gives it. Disjoint cores need $k \ge 1$, implicit via S2840. |
+- 2026-10-31 Per attacks/round36-referee/referee-N66.md, S2241 is never invoked; S2240, S2840 and S3956 are what is needed.

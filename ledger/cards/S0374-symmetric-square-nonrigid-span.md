@@ -10,7 +10,7 @@ round: attacks/round26-towers
 uses: [S0001, S0122]
 related: [S0006, S0105, S0120, S0154, S0375, S0377]
 proofs: [attacks/round26-towers/01-tower-rank.md]
-referees: [attacks/round29-depth/25-referee-wave.md]
+referees: [attacks/round29-depth/25-referee-wave.md, attacks/round36-referee/referee-N57.md]
 superseded_by:
 tags: [exact, tensor, multiplicativity, rigid]
 statement_sha: 6a96990a7d65168c
@@ -35,3 +35,4 @@ The $M=2$ shadow of the QPG mechanism for $T$ ([[S0006]]: $T$ lies in a $6$-ray 
 - 2026-10-05 created and proved in round 26 by agent 01.
 - 2026-10-06 renumbered from S0360 to S0374 at the merge with origin/main, whose Dicke reduction cards already occupy S0350 to S0373.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 2): normalisation $g_1=g_2+g_3$ by rescaling, coefficient-matrix identity and the $m$-fold bound re-derived; numerically the identity holds in all 91 non-rigid spans among 400 random pairs of 3-qubit rays (`scripts/r29_25_rigid.py 400 7`, ray counts `{2: 309, 3: 80, 6: 11}`). Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Correct. Identity checked as $2\times2$ coefficient matrices; the $m$-fold bound is pairing plus $\chi(\psi)\le2$; S0122 supplies the third ray of a non-rigid span. |

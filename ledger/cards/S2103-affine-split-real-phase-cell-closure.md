@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0100, S0420, S0425, S0544, S0710, S1720, S1901, S1903, S1920, S2100, S2101]
+uses: [S0100, S0420, S0425, S0544, S0710, S1901, S1903, S1920, S2100, S0125]
 related: [S1902, S1908, S1726, S0822, S2162, S2163, S2221, S2260, S2261]
 proofs: [attacks/round30-structure/22-cell-closure.md]
-referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
+referees: [attacks/round30-structure/30-referee22-acell-pipeline.md, attacks/round36-referee/referee-N50.md]
 superseded_by:
 tags: [lattice, cells, phases, multiplicity, tensor, enlargement, round30]
 statement_sha: cf3143af3924f6aa
@@ -35,3 +35,5 @@ Because $\lambda_l:A_l\to\mathbb F_2$ is affine, $A_l=A_{l,0}\sqcup A_{l,1}$ is 
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.4): affine-split real-phase cell closure V^acell verified; sharpened to r(V,V^acell) <= 4 at mu=6 (S2261), <= 6 at mu=7 (S2163), and <= 8 at mu=8 (S2221). Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Minor. Everything re-derived, reading $B^{\rm re}$ as an indexed family. As a set of vectors the multiplicity equality in (i) can drop to $\le$, which is all that is used. |
+- 2026-10-31 Per attacks/round36-referee/referee-N50.md, S1720 is comparison only, S2101 serves no sealed clause since S0710 gives $r\le e$, and the optimal constant needs S0125.

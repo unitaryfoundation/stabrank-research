@@ -3,17 +3,17 @@ id: S2422
 aliases: [S2422]
 kind: theorem
 title: Downward-induction high-flat carry pruning and outside-layer cell vanishing repairing S2144(3)
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0420, S0425, S2142, S2240, S2420, S2421]
 assumes: []
 concludes: []
-related: [S2143, S2144, S2145, S2241, S2242]
+related: [S2143, S2144, S2145, S2241, S2242, S4092]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#thm-31, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4092
 tags: [dicke, downward-induction, carry-pruning, outside-layer-vanishing, reed-muller, venn-cell]
 statement_sha: 6c1ba5b0866bbed4
 ---
@@ -38,3 +38,5 @@ Proved in `attacks/round31-argon/07-repair-s2144-outside-layer-carry.md` (Sectio
 ## History
 
 - 2026-10-22 created in round 31 by Agent 07.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N02.md`): Gap. The "in particular" of clause 1 rests on S2421(3) and undefined $\bar s$. Smith repair needs $\bar s\ge s$ ($s(4)=5$); under S2148's $\bar s$ the clause is false. All else proved. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: Gap in attacks/round36-referee/referee-N02.md, the in-particular rests on false S2421(3) and undefined $\bar s$; corrected in S4092 with the same clause numbers.

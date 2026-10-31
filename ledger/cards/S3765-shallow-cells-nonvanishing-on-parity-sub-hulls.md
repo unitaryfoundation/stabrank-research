@@ -3,14 +3,14 @@ id: S3765
 aliases: [S3765]
 kind: theorem
 title: full nonvanishing on parity sub-hulls of shallow cells of any size
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S3761, S3762]
 related: [S2981, S3460]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N19.md]
 superseded_by:
 tags: [project-b, parity-sub-hull, shallow-cells]
 statement_sha: 3da40269d9b12e13
@@ -35,3 +35,4 @@ Consequences off the layer are [[S3766]].
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the shallow clause of S2981(2), with the false $\hat q_{1j}\equiv0$ dropped.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Correct. Each term $2\hat q_{1j}c_{l_j}\zeta_{1j}^*$ has valuation at least $2-e_j\ge1$, so lies in $\varpi R$, and $\eta_0$ is a unit. Only $j\ge2$ matter since $c_{l_1}$ is eliminated. |

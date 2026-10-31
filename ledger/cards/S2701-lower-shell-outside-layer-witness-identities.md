@@ -9,7 +9,7 @@ date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-21
-uses: [S0001, S2540, S2560, S2700]
+uses: [S0001, S2560, S2700, S4100]
 related: [S0351, S2141, S2568, S2704, S2705]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, outside-layer-protrusion, lower-weight-shells, free-subcube]
@@ -45,3 +45,4 @@ Proved in Lemma 2.1 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`. 
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Correct. The incidence bijection gives the equality chain; the lower-shell formulas and $\binom{s_0}{2} - s_0^2 \le 0$ check at $k = 3$. |
+- 2026-10-30 The $\Lambda_2$ counts of clauses 2, 3 are the clique and biclique counts, S4100(2), (3). See attacks/round36-referee/Z3-report.md.

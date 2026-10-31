@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S0004, S0041, S0052, S0302, S0623, S3907, S3908]
+uses: [S0001, S0004, S0041, S0302, S0623, S3907, S3908, S4170]
 assumes: [S3910]
 concludes: [S0622, S0023]
 related: [S3104, S3103, S3909, S3643, S3628]
@@ -44,3 +44,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 5. No computation.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3104.
+- 2026-10-30 $k=7$: only the rationality remark, S4170(2); attacks/round36-referee/Y1-report.md.

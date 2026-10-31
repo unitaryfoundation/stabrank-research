@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: normal
 tags: [gaussian-integers, symplectic-geometry, tree-code-merging, lagrangian-foliation, 4-overlap, 5-overlap]
-uses: [S2680, S2683, S2860, S2941, S3066, S3681, S3840, S3904, S3905]
+uses: [S2680, S2860, S2941, S3066, S3681, S3840, S3904, S3905]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -36,3 +36,4 @@ Because $\omega_{12}|_{F_\alpha} \equiv 0$ on each leaf $F_\alpha$ of the Lagran
 - 2026-10-30 attacks/round35-repair/succ-05b-report.md: stays stated; part 2 names S3348/S3351 locks and surgery inside leaves, S3693 supplies no pairwise leaf flats, any valid surgery on leaves is missing.
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
 - 2026-10-30 attacks/round35-repair/W2-G-report.md: S3064 re-pointed to S3904, S3905; S3065 entry dropped, nothing new survives.
+- 2026-10-30 Round 36: route 05 Thm 6.1 never cites S2683; edge dropped, status stays stated; attacks/round36-referee/Z5-report.md.

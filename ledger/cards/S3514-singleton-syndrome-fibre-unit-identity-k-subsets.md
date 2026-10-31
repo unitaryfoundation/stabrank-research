@@ -2,7 +2,7 @@
 id: S3514
 title: Singleton syndrome-fibre unit identity on k-subsets in the Walsh Dicke decomposition
 kind: proposition
-status: refereed
+status: deprecated
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 priority: high
 tags: [dicke, walsh-hadamard, 2-adic, multilinear-polynomial, full-support]
@@ -11,6 +11,7 @@ related: [S0420, S2323, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4285
 statement_sha: 82001f871ca997b6
 ---
 
@@ -35,3 +36,5 @@ Combine `S3504` Claim 2 ($(\Pi_S^{(-)} F_{B,k})(z) = i^{q_B(\mathbf{1}_S)} (-1)^
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: combination of S3504(2), S3502(2), S3506(2)
 - 2026-10-29 spurious `uses` entries removed: S3513 (referee review: not used by the proof).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N110.md`): Minor. Both displays and both valuations hold. The parenthetical $(-2)^k=i^{2k}\varpi^{2k}$ is false unless $4\mid k$ ($k=1$: $-2\ne-2i$); the true identity is $(-2)^k=i^k\varpi^{2k}$. Nothing depends on it. |
+- 2026-10-31 Round 36: N110 Minor, literal no: $(-2)^k=i^{2k}\varpi^{2k}$ is false; $i^k\varpi^{2k}$ in S4285, rest unchanged; attacks/round36-referee/referee-N110.md, attacks/round36-referee/Y12-report.md.

@@ -5,7 +5,7 @@ status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: normal
 tags: [dicke, computation, krawtchouk, column-multiplicity, affine-flats, verification]
-uses: [S1640, S2560, S2561, S2562, S2563, S2564]
+uses: [S2560, S2561, S2562, S2563, S4110]
 related: [S2565, S2567, S2568]
 created: 2026-10-22
 updated: 2026-10-22
@@ -44,3 +44,8 @@ Max array shape: (4096, 12) uint8 (< 1 MiB)
 [run_capped] done, peak RSS 0.00 GiB, exit 0
 ```
 All assertions passed with zero violations. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Overclaimed. Script exists, not run here. It asserts no $s_{\max}$ meet law and checks the route's $B_k$ and $(j,p,r)$ forms, not S2563, S2561 as sealed. "(4096,12)" is a hard-coded print. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: the script tests only Part 1 of S2564, now S4110(1); S1640 is not exercised (attacks/round36-referee/referee-N04.md). Overclaimed verdict stands.

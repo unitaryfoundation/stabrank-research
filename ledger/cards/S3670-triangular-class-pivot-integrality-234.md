@@ -3,7 +3,7 @@ id: S3670
 aliases: [S3670]
 kind: theorem
 title: Triangular congruence-class pivots give shallow shifted coefficients on H at depth >= e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3330, S3085, S3086]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-5, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-41]
-referees: []
+referees: [attacks/round36-referee/referee-N73.md]
 superseded_by:
 tags: [round35, unit-pivot, 234-hypergraph, forest-collapse, triangular-elimination]
 lean:
@@ -46,3 +46,4 @@ Zero-loss pivots cannot pivot on a class containing two pieces of a cell: see S3
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3330.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. Triangular induction: unit coefficient gives existence and uniqueness; $L_h(c) \in M$ holds for all three kinds; $S_h \subseteq H_{\ge e_{\mathrm{sh}}+3}$ is automatic since $e_3 > e_{\mathrm{eff}}$ in kind 3. |

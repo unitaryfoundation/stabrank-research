@@ -3,7 +3,7 @@ id: S3665
 aliases: [S3665]
 kind: theorem
 title: Inter-pair phase and coefficient lock on Type 2+2 and Type 4 branches with e_eff >= e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3327]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-3, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-31]
-referees: []
+referees: [attacks/round36-referee/referee-N21.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus2, type-4, phase-locking]
 lean:
@@ -38,3 +38,4 @@ Proof: both valuations equal $-e_{\mathrm{eff}}$ by S3664(2), so the two residue
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3327.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. S3664(2) makes both residues units; since $e_{\mathrm{eff}} - e_{\mathrm{sh}} \ge 3$, reduction of S3664(1) mod $\varpi^3$ locks $\tau_{l_3}\overline{\tau_{l_1}} = \eta$; substitution gives $\tilde{c}_T \in M$. |

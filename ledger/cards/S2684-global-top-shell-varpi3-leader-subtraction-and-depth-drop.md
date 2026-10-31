@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S2240, S2342, S2343, S2400, S2680, S2681, S2682]
+uses: [S2342, S2680]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2683, S2686, S2687]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N07.md]
 superseded_by:
 tags: [top-shell, leader-subtraction, depth-reduction, component-collapse, flat-preserving, round31, wave2]
 statement_sha: 19cfcfd77b11c31e
@@ -44,3 +44,5 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: only the parity law is used, S2400 and S2680; its bridge loci at gaps 1, 2 have the true phases.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Correct. Cases $|T_{\max}|\in\{0,2\}$ and S2680(2a-c) force $x\in Q_{12}(-1)$ off $\mathcal E_{\mathrm{top}}$. |
+- 2026-10-30 Round 36: uses trimmed per referee N07; attacks/round36-referee/Z5-report.md.

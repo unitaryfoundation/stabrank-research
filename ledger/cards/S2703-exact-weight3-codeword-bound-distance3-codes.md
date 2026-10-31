@@ -9,7 +9,7 @@ date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-21
-uses: [S0001, S0065, S0740, S1640, S2560, S2561, S2702]
+uses: [S0001, S0740, S1640, S2560, S2561, S2702]
 related: [S0351, S2562, S2700, S2704]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
 tags: [dicke, third-layer, distance-3-code, quotient-code, steiner-triples]
@@ -43,3 +43,4 @@ Proved in Lemma 3.2 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`. 
 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Minor. Clause 1 and the coset bounds are proved. The route never proves the closing "for any affine flat" sentence; S2560(1) gives it in two lines. |
+- 2026-10-30 Route 21 Lemma 3.2 is a pair-disjointness count and never cites S0065; attacks/round36-referee/Y1-report.md.

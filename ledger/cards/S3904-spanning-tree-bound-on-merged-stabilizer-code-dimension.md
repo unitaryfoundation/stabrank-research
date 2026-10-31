@@ -3,16 +3,16 @@ id: S3904
 aliases: [S3904]
 kind: proposition
 title: Spanning-tree bound on the dimension of the merged stabilizer code of a cluster
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2340]
+uses: [S4261]
 assumes: []
 concludes: []
 related: [S3064, S2860]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N24.md]
 superseded_by:
 tags: [code-merging, symplectic, stabilizer-code, successor]
 lean:
@@ -41,3 +41,5 @@ Note `attacks/round35-repair/W2-G-note.md`, section 3, including E3. No computat
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3064, clause on code dimension.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N24.md`): Correct. Induction step redone: $K^{(j+1)}=\ker\theta$, $\mathrm{rank}\,\theta\le\tilde r_\ell+\sigma$, $\sigma$ cancels. Equality with S2340(2) at $m=2$. Sign kernel has index $\le2^{m-1}$. |
+- 2026-10-31 Uses $G_l$, $H_l$, $\widetilde B_{\tau_l}$ and the sign homomorphism, all in S4261; the false link is never read; see attacks/round36-referee/Y10-report.md.

@@ -3,16 +3,16 @@ id: S3620
 aliases: [S3620]
 kind: lemma
 title: Local per-piece 2-adic closure - pieces large inside a flat W through y, congruence on W off E
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S0052]
+uses: [S0041, S0047, S4170]
 assumes: []
 concludes: []
 related: [S3261, S3621, S0620, S3000]
 proofs: [attacks/round35-repair/succ-01-note.md#sec-1]
-referees: []
+referees: [attacks/round36-referee/referee-N15.md]
 superseded_by:
 tags: [round35, 2-adic, closure, per-piece-threshold, exactness]
 lean:
@@ -38,3 +38,5 @@ Proof: `attacks/round35-repair/succ-01-note.md` Section 1, Lemma 1.1. Same pairi
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of S3261(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. Pairing over $W$: left side has valuation 0, each large piece has valuation $\ge1$ by Lemma 4.1 of S0052, pieces with $F_\alpha\cap W\subseteq E$ vanish. Every clause re-derived. |
+- 2026-10-30 $k\ge2$: the Gauss-sum bound is S4170(1); attacks/round36-referee/Y1-report.md.

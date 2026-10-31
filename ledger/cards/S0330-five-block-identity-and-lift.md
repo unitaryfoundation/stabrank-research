@@ -3,13 +3,13 @@ id: S0330
 aliases: [S0330]
 kind: theorem
 title: five-qubit splitting of Sym: S(5a + q) <= 3^a S(a + q)
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0300]
 related: []
 proofs: [writeup/series/02e_spanning_beyond_13.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N121.md]
 superseded_by:
 tags: [spanning, upper-bound]
 statement_sha: 875c957a52907099
@@ -31,3 +31,4 @@ Note 2e, Lemmas 1 and 2 and Theorem 3. One qubit of a symmetric vector is replac
 ## History
 
 - 2026-10-02 card created from Note 2e of the Dicke series.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N121.md`): Minor. Basis, identity and $\Omega_p$ formulas recomputed by hand and true. Sealed text leaves $L_p$ undefined and says span for contained in the span; with $L_1=X,L_2=XZ,L_3=Z$ the lift holds. |

@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0100, S0420, S0425, S0544, S0710]
+uses: [S0100, S0420, S0425, S0544, S0710, S0562, S0662]
 related: [S1908, S1909, S1920, S0663, S0562, S1902, S1905, S2161, S2162, S2163, S2260]
 proofs: [attacks/round30-structure/22-cell-closure.md]
-referees: [attacks/round30-structure/30-referee22-acell-pipeline.md]
+referees: [attacks/round30-structure/30-referee22-acell-pipeline.md, attacks/round36-referee/referee-N38.md]
 superseded_by:
 tags: [lattice, cells, multiplicity, smith, enlargement, round30]
 statement_sha: 151b3e1d00b050c1
@@ -37,3 +37,5 @@ Reading: in the cell closure all multi-flat carry propagation across cells ([[S0
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.1): Boolean Moebius inversion on I(B), pointwise evaluation on Omega_T, nonsingular submatrix reduction, and Smith/Hadamard bounds verified. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N38.md`): Correct. Moebius inversion both ways, Smith and Hadamard bounds, small values and (iii) all check; two-strand chains are real with $\mu\le3$ by S0562. |
+- 2026-10-30 Referee N38: clause (iii) needs chains real of multiplicity at most 3. attacks/round36-referee/Y3-report.md.

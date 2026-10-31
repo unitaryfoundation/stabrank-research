@@ -5,7 +5,7 @@ kind: theorem
 status: refereed
 priority: high
 tags: [dicke, reed-muller, outside-layer-vanishing, free-subcube, shifted-subcube, venn-cell]
-uses: [S0420, S0425, S2142, S2240, S2420, S2421, S2422, S2560, S2720, S2721]
+uses: [S0420, S0425, S2142, S2240, S2560, S2720, S2721, S4091, S4092]
 related: [S2149, S2568, S2722, S2724, S2726]
 created: 2026-10-22
 updated: 2026-10-22
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` 
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Correct. Support bound plus Reed-Muller distance on $Q_0$, $Q_{1,i_*}$ is valid; degree $\le 3|T|$ comes from the route's own level-set argument, not from S2142(2) as cited. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: only the setting of S2421, S2422 and Reed-Muller distance are used; sealed citations mean S4091, S4092. S2420 never invoked.

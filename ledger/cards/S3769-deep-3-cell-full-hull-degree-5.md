@@ -3,14 +3,14 @@ id: S3769
 aliases: [S3769]
 kind: proposition
 title: an active deep 3-cell has at most two parity sub-hulls and full-hull degree at most 5
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2401, S2620, S3760, S2621]
-related: [S2981, S3382]
+uses: [S2620, S3760, S2621]
+related: [S2981, S3382, S4080]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21, attacks/round35-repair/recard-35-report.md#6-1]
-referees: []
+referees: [attacks/round36-referee/referee-N45.md]
 superseded_by:
 tags: [project-b, deep-cells, parity-sub-hull]
 statement_sha: 329d78ef4d731fda
@@ -34,3 +34,6 @@ The sealed S2981 states $D_T^*\le5$ for every 3-cell with $e_1\ge2$ and $D_T^*\l
 
 - 2026-10-30 created in round 35 by agent recard-35.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801(1) replaced by the proof in attacks/round35-repair/recard-35-report.md section 6.1, from S2621(1) on the in-layer $\Omega_T^\circ$.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: depth pattern, now S4080(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Correct. Congruence mod $\varpi^2$ locks $\lambda_{l_1}\oplus\lambda_{l_2}$ on $\Omega_T^\circ$, hence on the hull; then $r_{\lambda,\mathrm{rel}}\le1$ and S2620(1) gives $4+1$. |
+- 2026-10-30 Round 36 referee N45: S4080 never invoked, the hierarchy is a hypothesis; moved to related. See attacks/round36-referee/Y4-report.md.

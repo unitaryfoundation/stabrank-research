@@ -3,7 +3,7 @@ id: S3880
 aliases: [S3880]
 kind: theorem
 title: Deep bad-locus degree 2(rho-1)+r on a flat and its emptiness below the proper-subflat cutoff
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3023, S3024]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N27.md]
 superseded_by:
 tags: [round35, dicke, subflat-closure, bad-locus, reed-muller]
 lean:
@@ -36,3 +36,4 @@ Successor of clause (1) of S3023, which is correct; the card exists so that S302
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3023(1).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: the proof uses only the inclusion of S2883(1), now S4040, and its notation, now S3797.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N27.md`): Correct. S2620(1) with $\mathcal S=\mathbb C\setminus\varpi^{-e_{\mathrm{sh}}}R$ gives the degree. S4040 and $M2^{d-A-\lceil\log_2M\rceil-1}<2^{d-A}$ against S2620(3) give emptiness. |

@@ -3,16 +3,16 @@ id: S2442
 aliases: [S2442]
 kind: theorem
 title: unconditional Omega(k_*^2 log^2(2n/k_*) / log n) exact and robust approximate stabilizer rank lower bounds for Dicke states D^n_k across all regimes
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0040, S0311, S0314, S2440, S2441]
+uses: [S0001, S0004, S0040, S0311, S0314, S4300, S4301]
 assumes: []
 concludes: []
 related: [S0023, S0042, S0302, S0304, S2301, S2305]
 proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf]
-referees: []
+referees: [attacks/round36-referee/referee-N122.md]
 superseded_by:
 tags: [Dicke, lower-bound, exact, approximate-rank, Sinha-Lovitz, round31]
 lean:
@@ -41,3 +41,5 @@ Combines the Dicke fidelity phase-transition theorem [[S2440]] and the two-param
 ## History
 
 - 2026-10-22 created in round 31 by agent 08.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Minor. Every clause holds. The lower bound taken from S2441(3) needs a two-line case split at $p_M$; $c_0$ absorbs finite exceptions. S2301, S2305 are missing from `uses`. |
+- 2026-10-31 Uses S2440(1), its $\gamma$ display and S2441(3), which stand in S4300, S4301; $(n,k)=(2,1)$ is absorbed by $c_0$; attacks/round36-referee/Y14-report.md.

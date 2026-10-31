@@ -5,7 +5,7 @@ kind: theorem
 status: stated
 referees: []
 priority: high
-uses: [S2441, S2603]
+uses: [S2603, S4301]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -52,3 +52,4 @@ which gives $p^*(c) = \frac{1-z}{2} = \frac{1}{2}\bigl(1 - \frac{1-2c}{2-\sqrt{1
 ## History
 
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: $c_M^*=(3-\sqrt3)/4$ verified; Statement's $\beta_{\mathrm{oct}}(c_M^*)\approx0.3016$ is wrong (0.2988)
+- 2026-10-31 Uses the value of $q_{\pi/4}$ and the general-$p$ witness bound, which stand in S4301(1),(2), not the false ranges; stays stated for its own review; attacks/round36-referee/Y14-report.md.

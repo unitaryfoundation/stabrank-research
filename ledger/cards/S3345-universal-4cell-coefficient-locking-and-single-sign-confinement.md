@@ -6,7 +6,7 @@ status: stated
 referees: []
 priority: high
 tags: [gaussian-integers, coefficient-locking, quadric-atoms, 4-overlap, 5-overlap, valuation-stratification]
-uses: [S2680, S2683, S2862, S2941, S3681, S3682, S3685, S3750, S3926]
+uses: [S2680, S2941, S3681, S3682, S3685, S3750, S3926, S2860]
 related: [S0023, S0351, S2107, S3103]
 proofs: [attacks/round32-krypton/05-symplectic-lagrangian-ov4-ov5-cascade.md]
 date: 2026-10-26
@@ -49,3 +49,5 @@ On $\Omega_T^\circ$, $T_{\mathrm{deep}}(x) = T$, so $\sum_{j=1}^4 c_{l_j} u_{l_j
 - 2026-10-30 attacks/round35-repair/succ-05a-report.md: stays stated as a record; clause 1 is S2240(1), clause 2 has undefined $\gamma_{12}$ and needs S3685 at $e_1\ge e_{\mathrm{sh}}+4$.
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2955 in uses with no mention in the text, likely drop.
 - 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 re-pointed to S3750, S3061 to S3926, which hold the four-branch lock and the sibling law.
+- 2026-10-30 Round 36: route 05 Thm 3.1 never cites S2683, and S3682 holds the Type (2+2) lock; edge dropped, status stays stated; attacks/round36-referee/Z5-report.md.
+- 2026-10-30 Route 05 Thm 3.1 never cites S2862; the bits $\ell_{1j},\beta_{1j}$ of the Statement come from S2860; stays stated; attacks/round36-referee/Z8-report.md.

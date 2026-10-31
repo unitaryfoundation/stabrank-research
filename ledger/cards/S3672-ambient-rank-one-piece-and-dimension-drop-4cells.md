@@ -3,16 +3,16 @@ id: S3672
 aliases: [S3672]
 kind: theorem
 title: Ambient rank-one piece and codimension-3 drop on deep Type 2+1+1 and coupled Type 2+2 branches
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2940, S3321, S3662, S3666, S3668]
+uses: [S2940, S3321, S3662, S3666, S3668, S3660, S3665]
 assumes: []
 concludes: []
 related: [S3334, S3329, S3325, S3331]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-6, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-45]
-referees: []
+referees: [attacks/round36-referee/referee-N73.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, codimension-drop, ambient-subflat, zero-crosstalk]
 lean:
@@ -45,3 +45,5 @@ Proof: the three parity conditions are affine-linear on $A_T$ and $A_{T,a(b)} \s
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3334 and of S3329 clause 1.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Minor. Clauses 1, 2, 4 immediate. Clause 3 needs S3321(3) for S3660 branches, but sealed S3321 indexes branches by refuted S3320. Note section 2 proves it for S3660 branches; I rechecked that proof. |
+- 2026-10-31 Per attacks/round36-referee/referee-N73.md, the sealed text names these cards, which are now reached only through S3662 and S3668.

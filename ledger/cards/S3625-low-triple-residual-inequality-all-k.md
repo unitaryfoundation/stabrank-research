@@ -3,7 +3,7 @@ id: S3625
 aliases: [S3625]
 kind: theorem
 title: Low-triple residual inequality - low flats, M^3 triple flats, jump 4-atoms, Ov_5, at every k
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3271, S3272, S3267, S3275, S3277, S3101, S3569, S2947]
 proofs: [attacks/round35-repair/succ-01-note.md#sec-5]
-referees: []
+referees: [attacks/round36-referee/referee-N87.md]
 superseded_by:
 tags: [round35, k7, slicing, jump-cells, low-triple, hilbert-function]
 lean:
@@ -40,3 +40,4 @@ Forcing. For $M=o(n^{7/3})$ the first two terms are $o(\binom n7)$ at fixed $d$,
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of S3271 and S3272(2).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Correct. Every point of $\mathrm{Res}_3\cup\mathrm{Res}_4$ lies in a low triple flat or $\mathcal J$; S3624 and S3626 give the rest. |

@@ -3,7 +3,7 @@ id: S3922
 aliases: [S3922]
 kind: theorem
 title: Layer-slicing inequality for an admissible shift at the dimension cutoff T_flat
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3080, S2643, S2669, S3624]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-1]
-referees: []
+referees: [attacks/round36-referee/referee-N20.md]
 superseded_by:
 tags: [shifted-cutoff, layer-slicing, closure, successor]
 lean:
@@ -44,3 +44,4 @@ Caution. $\mathcal E(d)$ is a subset of $\mathbb F_2^n$ and includes off-layer p
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3080(3).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. All S3621 hypotheses hold: $a_\#$ bound, per-piece dimension at depth $\le e_{\mathrm{cut}}+2$, equality off $E$. Case $\Lambda_k\subseteq E$ and the closure clause are one line each. |

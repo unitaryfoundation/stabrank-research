@@ -3,7 +3,7 @@ id: S3984
 aliases: [S3984]
 kind: theorem
 title: A residual phantom-reduced core of size one empties the punctured deep cell
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3166, S3985]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-61]
-referees: []
+referees: [attacks/round36-referee/referee-N95.md]
 superseded_by:
 tags: [round35, dicke, pair-exchange, residual-phantom-cluster, cell-extinction]
 lean:
@@ -36,3 +36,4 @@ Route 44 Theorem 6.1(2) second bullet and proof. Checked by referee R18.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of S3166(2b).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N95.md`): Correct. $c_{r_{\mathcal K}}\tau_{l_*}$ has valuation at most $-(e_{\mathrm{sh}}+3)$; $\mathbf 1_{\Lambda_k}-\widetilde G_H$ lies in $\varpi^{-(e_{\mathrm{sh}}+2)}R$ by S2880(1) and the definition of $H_{\mathrm{sh}}$. The "in pa

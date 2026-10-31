@@ -3,7 +3,7 @@ id: S3808
 aliases: [S3808]
 kind: theorem
 title: two-atom pinning on a 3-cell via F2-residue differences
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2502, S2503, S2510, S3809]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round36-referee/referee-N29.md]
 superseded_by:
 tags: [three-way-cell, two-atom-pinning, phase-atom, f2-residue, round35]
 lean:
@@ -41,3 +41,4 @@ Proof sketch. Dividing the cell equation at $x_r$ by $\tau_j(x_r)$ gives $A_r:=c
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2502, clause 1.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N29.md`): Correct. All three clauses re-derived from the cell equation, Lemma 2.1 and S2500. Clause 3 is existential, which is what the proof gives; "exactly two values" would fail at $e_k=2$. |

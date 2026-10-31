@@ -2,14 +2,15 @@
 id: S3426
 title: Sharpened 1/64 full-support stabilizer rank and local-on-flat bounds for Dicke states
 kind: theorem
-status: proved
+status: deprecated
 priority: high
-uses: [S2303, S2545, S3421, S3796]
+uses: [S3421, S3796]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4283
 statement_sha: 652e105c7644db2c
-related: [S0001, S0004]
+related: [S0001, S0004, S2545, S4103]
 ---
 
 ## Statement
@@ -35,3 +36,7 @@ Applying the sharpened quadratic-phase uncertainty principle $|\mathrm{supp}(g)|
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: $=$ S2545 with $12\to4\sqrt2$; valid only for $n\ge k\log_2n$, card says $n\ge2k$ Status unchanged.
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: S0348 re-pointed to S3796, where only the range changes, to $n\ge3$.
+- 2026-10-30 S2545 is named only to compare denominators; the proof rests on S3421. See attacks/round36-referee/Z3-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N102.md`): Overclaimed. Clause 1 squares $n-k\log_2n$, negative on $2k\le n<k\log_2n$; there the sealed bound exceeds the method (at $n=64,k=32$: claims 40, tools give 29). No counterexample. |
+- 2026-10-31 Per attacks/round36-referee/referee-N102.md, S2303 is not invoked, because S3421(2) replaces it.
+- 2026-10-31 Round 36: Overclaimed (attacks/round36-referee/referee-N102.md): unsigned square, 'starting at', subset $s_A$, absolute $O(1)$; corrected in S4283, see attacks/round36-referee/Y12-report.md.

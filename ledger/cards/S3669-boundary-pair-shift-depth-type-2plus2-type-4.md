@@ -3,7 +3,7 @@ id: S3669
 aliases: [S3669]
 kind: lemma
 title: Pair-shift depth bound on Type 2+2 and Type 4 slices with e_eff <= e_sh + 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3329]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-4, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-33]
-referees: []
+referees: [attacks/round36-referee/referee-N73.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus2, type-4, boundary-shell]
 lean:
@@ -38,3 +38,4 @@ Proof: $D_{12} = c_{12} - \bigl((c_{l_1} - d_{l_1}) + \zeta_1(c_{l_2} - d_{l_2})
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3329 clause 2.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. $D_{12} = c_{12} - ((c_{l_1}-d_{l_1}) + \zeta_1(c_{l_2}-d_{l_2}))$ with $c_{12} \in \varpi^{-e_{\mathrm{eff}}}R$; same for $D_{34}$; the 2-term formula is the slice definition. |

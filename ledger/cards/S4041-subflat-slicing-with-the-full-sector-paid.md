@@ -3,7 +3,7 @@ id: S4041
 aliases: [S4041]
 kind: theorem
 title: Subflat slicing with the full-support sector paid at one low flat per rank
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2883, S3798, S3881, S3882, S3885, S4043, S4044, S4045]
 proofs: [attacks/round35-repair/W3-B-note.md#sec-1, attacks/round35-repair/referee-X2.md, attacks/round35-repair/W2-A-note.md#sec-11]
-referees: []
+referees: [attacks/round36-referee/referee-N15.md]
 superseded_by:
 tags: [round35, dicke, subflat-closure, full-support-absorption, ax-mceliece]
 lean:
@@ -47,3 +47,4 @@ Clause (2) needs no expansion hypothesis, unlike S3798. The cost-free forms are 
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-B, from the repair in `attacks/round35-repair/referee-X2.md`. New; not refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. Nakayama basis, $I_{\mathrm{hi}}/I_{\mathrm{lo}}$ split, S3783 at $a=a_N$, all margins $\ge3$. The S2880 transfer to $F$ re-derived pointwise. $L(F)$ and the full sector are disjoint, so $\lvert L(F)\rvert+\rho\le M$. |

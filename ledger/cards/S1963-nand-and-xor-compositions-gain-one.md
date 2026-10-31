@@ -3,14 +3,14 @@ id: S1963
 aliases: [S1963]
 kind: theorem
 title: NAND- and XOR-type two-block compositions - chi(1 - u (x) v) >= chi(1 - u) + 1; chi(XOR(g, g)) >= max(chi g, chi g^c) + 1 unless chi(1 - 2g) = max - 1
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0373, S1962]
 related: [S1961, S1964, S1486]
 proofs: [attacks/round30-structure/18-block-composition.md]
-referees: []
+referees: [attacks/round36-referee/referee-N109.md]
 superseded_by:
 tags: [composition, lower-bound, round30]
 statement_sha: 92fc4af788e7d7ab
@@ -32,3 +32,4 @@ Proof (route 18, Theorem 4.6), both parts through [[S1962]]. (a) The slices of $
 ## History
 
 - 2026-10-10 created in round 30 by route 18.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N109.md`): Correct. (a), (b) and the degree-2 equality family re-derived. Requires reading the empty set as a flat, the convention of S1961's Description. |

@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2944, S2963, S3222, 
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
 tags: [dicke, grassmannian-slicing, point-indicator, layer-hull, codimension-2, referee-synthesis]
-superseded_by: S2825
+superseded_by: S4142
 statement_sha: fd7f532072cad465
 ---
 

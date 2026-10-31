@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0040, S0041, S0065, S1640]
+uses: [S0040, S0041, S1640, S4171]
 related: [S1641, S1644, S0621, S0144]
 proofs: [attacks/round30-structure/02-flat-layer-stability.md]
-referees: [attacks/round30-structure/09-referee-02.md]
+referees: [attacks/round30-structure/09-referee-02.md, attacks/round36-referee/referee-N41.md]
 superseded_by:
 tags: [Dicke, capture, class-theorem, geometry, symmetry]
 statement_sha: 16afa1cfed0f1244
@@ -34,3 +34,5 @@ Route file Section 3, Theorem 3.1.
 
 - 2026-10-10 created in round 30 by route 02.
 - 2026-10-10 refereed Correct by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`): double count, (a) to (c), the exponent $1-\frac1{k-1}$ and the restricted-class caveat checked. (b) uses the first inequality $\mathrm{cap}\le N^{-1}|\Lambda_k\cap\bigcup A_l|$ of `attacks/round23-capture/04-fourier.md` Cor 2.2, proved there though S0065's Statement records only the second form; (c) holds for every $M$. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Correct. Double count with S1640(b), re-derived through information sets and the Johnson step; the $d<k$ case, (a), (b) with the cap bound of 04-fourier Cor 2.2, and (c) for every $M$ all check. |
+- 2026-10-30 The first inequality of Cor 2.2, now sealed in S4171(2); attacks/round36-referee/Y1-report.md.

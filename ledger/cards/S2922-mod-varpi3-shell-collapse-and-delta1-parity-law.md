@@ -8,10 +8,10 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2342, S2400, S2401]
+uses: [S0001, S2240, S2342, S2400]
 assumes: []
 concludes: []
-related: [S2149, S2346, S2404]
+related: [S2149, S2346, S2404, S4080]
 proofs: [attacks/round31-argon/32-computational-wave2-dicke-ov3.md#sec-2]
 referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 2
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 32.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Both clauses proved from S2240(1) and the normalization. Proof never invokes S2602; remove it from `uses`. |
 - 2026-10-30 attacks/round35-repair/W2-C-report.md: S2602 entry dropped; route 32 never cites S2602, the proof is S2240(1) and the normalization (R07).
+- 2026-10-30 attacks/round36-referee/Z1-report.md: both clauses follow from S2240(1) and the normalization (R07); S2401 only names $\zeta_{12}$.

@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0349]
+uses: [S0004, S0041, S0100, S4201]
 related: [S0181, S0726]
 proofs: [attacks/round29-depth/06-layer-depth.md, scripts/r29_06_layer.py]
 referees: []
@@ -32,3 +32,4 @@ Route file Section 3 (Computed 3.1, Proved 3.2); `uv run --with numpy python scr
 ## History
 
 - 2026-10-10 created in round 29 by route 06.
+- 2026-10-30 Round 36: S0349 refuted for dropping $k\le n/2$; the equality at $(4,2)$ used here stands in S4201. See attacks/round36-referee/Y4-report.md.

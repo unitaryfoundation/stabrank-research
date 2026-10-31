@@ -3,7 +3,7 @@ id: S4012
 aliases: [S4012]
 kind: theorem
 title: k-independent puncture bound and no unpunctured subflat above the exponent on singleton-pinned flats
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3200, S2780, S2782, S3240]
 proofs: [attacks/round35-repair/W2-L-note.md#s4012, attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md#thm-11]
-referees: []
+referees: [attacks/round36-referee/referee-N71.md]
 superseded_by:
 tags: [round35, singleton-pinned, grassmannian-slicing, k-independent, point-indicator]
 lean:
@@ -41,3 +41,4 @@ What was wrong with S3200. Clause 4 is false. At $k=1$, $n=5$, $T_*=1$, $T$ the 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3200.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. Each clause is the definition of cell exponent with $|F\cap\Lambda_k|=1$, plus a union bound over $L\sqcup(H\setminus T)$; the parenthetical on $b^*(|T|)$ follows from S4011 and monotonicity. |

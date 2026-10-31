@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0001, S0373]
 related: [S1702, S0032, S0040, S0345]
 proofs: [attacks/round30-structure/05-approx-degree-linear.md]
-referees: [attacks/round30-structure/11-referee-05.md]
+referees: [attacks/round30-structure/11-referee-05.md, attacks/round36-referee/referee-N98.md]
 superseded_by:
 tags: [fidelity, product-states, MOD3, round30]
 statement_sha: 18b1dbc5531c92de
@@ -32,3 +32,4 @@ Induction on $n$ over the first-qubit slices $s=|0\rangle s_0+|1\rangle s_1$. If
 
 - 2026-10-10 created in round 30 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 30 route 11 (`attacks/round30-structure/11-referee-05.md` Section 3): base case, slice relation with $c\in\mu_4$, orthogonality of $s_0$ and $Ps_0$, the six stabilizer vectors of norm $\|s_0\|$ (Clifford rotations, scaled measurement outcomes), the two-axis decomposition of weight $1.0731<\sqrt{2F}=1.366$ for all four $c$ re-derived; `r30_05_fid.py 4` re-run (ratio $1.000000$, $n\le4$). `uses` gains S0373; `related` gains S0040. Statement unchanged. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N98.md`): Minor. Slice induction verified: six vectors, $\theta$ split with $\ell_1$ weight $1.0731<\sqrt{2F}$ for all four $c$. Pointer skips $s_0=0$ (symmetric, one line); equality clause is the $n=1$ value and multiplicativity. |

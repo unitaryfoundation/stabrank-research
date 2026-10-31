@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0100, S0420, S0425, S0544, S0710, S1901, S1903, S1920, S2100, S2101, S2103, S2161, S2162, S2163]
+uses: [S0100, S0420, S0425, S0544, S0710, S1901, S1903, S1920, S2100, S2101, S2103, S2162, S2163, S4241]
 assumes: []
 concludes: []
 related: [S0131, S0828, S1726, S1904, S1908, S2107, S2108, S2260, S2262, S2263]
@@ -42,3 +42,4 @@ Proved in `attacks/round30-structure/30-referee22-acell-pipeline.md` Section 3 (
 ## History
 
 - 2026-10-14 created in round 30 by agent 4 (route 30).
+- 2026-10-31 Uses the first display on flat cells at $\mu=5$ and $e(V,B^{\rm cell})\le6$, both kept in S4241; attacks/round36-referee/Y8-report.md.

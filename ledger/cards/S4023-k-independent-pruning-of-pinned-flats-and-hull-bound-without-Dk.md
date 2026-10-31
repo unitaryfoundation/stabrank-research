@@ -3,7 +3,7 @@ id: S4023
 aliases: [S4023]
 kind: theorem
 title: k-independent dimension pruning of singleton-pinned hull flats and hull bound without D_k
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3204, S3205, S2761, S2821]
 proofs: [attacks/round35-repair/W2-L-note.md#s4023]
-referees: []
+referees: [attacks/round36-referee/referee-N71.md]
 superseded_by:
 tags: [round35, singleton-pinned, downward-induction, layer-cell-hull, deep-cell]
 lean:
@@ -37,3 +37,4 @@ The route's $E_{\ker}^{(0)}(x_0)$ bounds with deep exponents are not stated: the
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3204.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. S4012 with $F=E$ gives $2^{D-b}-1>2^{D-b-1}$ since $D-b-1\ge1$; same union bound. Upward flat has codimension at most $k-r_1(T)$ and is singleton-pinned. |

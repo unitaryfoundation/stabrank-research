@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S0047, S2342, S2420, S2880, S3885, S3797]
+uses: [S0001, S0047, S2342, S2880, S3885, S3797, S4090]
 assumes: []
 concludes: []
 related: [S3029, S3025, S0622, S0623, S3883]
@@ -43,3 +43,4 @@ By S0623, if the hypothesis holds for all large $n$, then $\chi(T^{\otimes m}) \
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3029(3), k = 7.
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: notation only; slicing comes from S3885.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_7$; the sealed citation means S4090, same definition.

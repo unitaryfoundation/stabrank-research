@@ -3,14 +3,14 @@ id: S0721
 aliases: [S0721]
 kind: theorem
 title: e_min(1_{Lambda_2}) = 2 on F_2^5
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0101, S0342, S0346, S0349, S0371]
+uses: [S0004, S0041, S0100, S0101, S0371, S4200, S4230]
 related: [S0181, S0726]
 proofs: [attacks/round29-depth/06-layer-depth.md, scripts/r29_06_layer.py]
-referees: []
+referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
 tags: [Dicke, exact, 2-adic, exchange, rank-2]
 lean:
@@ -32,3 +32,6 @@ Route file Sections 2 and 8; `uv run --with numpy python scripts/r29_06_layer.py
 ## History
 
 - 2026-10-10 created in round 29 by route 06.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. $V$, $\Sigma(V)$, $L_V/L_S(V)$, $e^{\min}$ recomputed by hand on atoms; uniqueness of the two-term decomposition reproved by hand, independently of S0371. |
+- 2026-10-30 Round 36: uses S0346(1) only, which stands in S4200; S0349 was never invoked (referee N47), dropped. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 Takes the value $\rho_2(\delta_{5,2})=3$ only, which stands in S4230; attacks/round36-referee/Y7-report.md.

@@ -8,7 +8,7 @@ date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0041, S0047]
 proofs: [attacks/round24-k5/10-exact.md]
-referees: [attacks/round24-k5/11-referee-10.md]
+referees: [attacks/round24-k5/11-referee-10.md, attacks/round36-referee/referee-N63.md]
 tags: [exact, F2-shadow, Dicke]
 statement_sha: 84105998c09312bc
 ---
@@ -28,3 +28,4 @@ Refutes the draft's rem:noevidence ([[S0061]]), which claimed $\rho_2(\mathbf 1_
 ## History
 
 - 2026-10-02 card created (backfill of round 24).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N63.md`): Correct. Thm 10.13 proves the bound for the $\rho_2$ of `main.tex` l. 1527; $N/D_2(a_N+2)\sim n^2/(4\log_2^2n)$ checked. $\Omega$ is for fixed $k$. |

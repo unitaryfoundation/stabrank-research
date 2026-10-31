@@ -3,13 +3,15 @@ id: S0065
 aliases: [S0065]
 kind: theorem
 title: dimension-coverage class: all terms of dimension <= n^(1-2/k-eps) need n^(2+eps') terms
-status: refereed
+status: refuted
 date: 2026-09-27
 round: attacks/round23-capture
 uses: [S0040, S0041]
 proofs: [attacks/round23-capture/04-fourier.md]
 referees: [attacks/round23-capture/06-referee-04.md]
 tags: [capture, Dicke, class-theorem]
+superseded_by: S4171
+related: [S4171]
 statement_sha: 8d147211820c860d
 ---
 
@@ -25,6 +27,10 @@ No conditioning enters because $P_S\psi$ is supported on $\bigcup A_l$. Extends 
 
 `attacks/round23-capture/REPORT.md` (Route 04 hand-back; referee 06).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N35.md`, under this card.
+
 ## History
 
 - 2026-10-02 card created (backfill of round 23).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N35.md`): Wrong. Last clause fails at $k=2$: $D^n_2$ is $\binom n2<n^{2+\epsilon'}$ basis states of dimension $0\le n^{-\epsilon}$. It holds for $k\ge3$. Lemma 2.1 and Cor 2.2 stand. |
+- 2026-10-30 Last clause Wrong at $k\le2$, attacks/round36-referee/referee-N35.md; S4171 keeps Lemma 2.1, Cor 2.2 and the class at $k\ge3$; attacks/round36-referee/Y1-report.md.

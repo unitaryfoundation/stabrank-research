@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S1300, S1303, S0052, S0620]
+uses: [S1300, S1303, S0620, S4170]
 assumes: []
 concludes: []
 related: [S1302, S0302, S0303, S1344, S1345]
@@ -35,3 +35,4 @@ Why the layer engine ([[S0620]], round 24 Thm 4.2 behind [[S0052]]) has no direc
 
 - 2026-10-10 created in round 29 by route 35.
 - 2026-10-10 refereed Correct after fixes by round 29 route 48 (`attacks/round29-depth/48-referee-35.md` S1307): high side $\ge-e+\frac4k(T+1-a)-4$ and target side $\ge\frac4k(n-a)-4$ (twisted $T$-Gauss sum, $k\ge4$) re-derived; the contradiction would need $e<\frac4k(T+1-n)\le0$. Not a corollary of [[S1345]] (that card is about $\mathbb Q(i)$-valued unit targets and the final counting inequality; it applies to the cat parts $t^\pm_n$ via S1301 and gives the same conclusion for them at every $j\ge2$); consistent with it. Fixes: S1344, S1345 added to `related`, one paragraph on the relation added to the Description. Status set to refereed.
+- 2026-10-30 $k\ge4$: analyses the pairing of S4170(3); attacks/round36-referee/Y1-report.md.

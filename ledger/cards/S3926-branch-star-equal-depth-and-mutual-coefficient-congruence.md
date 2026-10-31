@@ -3,7 +3,7 @@ id: S3926
 aliases: [S3926]
 kind: proposition
 title: Third pieces of one branch star have equal depth and are congruent modulo the shallow module
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3084, S3085, S3086, S3924]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-2, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-51]
-referees: []
+referees: [attacks/round36-referee/referee-N18.md]
 superseded_by:
 tags: [2-adic, 3-cell, branch-star, coefficient-collapse, successor]
 lean:
@@ -41,3 +41,4 @@ This card also provides the star $\mathcal S_\zeta$ for the sealed S3085, S3086,
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3084.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. Unit clause of S3750 fixes the depth, so $\eta$ is common; subtracting the two $\tilde c$ gives the congruence. Third pieces are sealed as normalized. |

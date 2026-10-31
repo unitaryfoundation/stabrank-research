@@ -10,7 +10,7 @@ round: attacks/round26-towers
 uses: [S0001, S0125]
 related: [S0134, S0170, S0182, S0376, S0377]
 proofs: [attacks/round26-towers/01-tower-rank.md]
-referees: [attacks/round29-depth/25-referee-wave.md]
+referees: [attacks/round29-depth/25-referee-wave.md, attacks/round36-referee/referee-N57.md]
 superseded_by:
 tags: [exact, tensor, restriction, sieve]
 statement_sha: bd22e57b408b1d38
@@ -35,3 +35,4 @@ Restriction to a flat never increases stabilizer rank (each piece restricts to a
 - 2026-10-05 created and proved in round 26 by agent 01.
 - 2026-10-06 renumbered from S0364 to S0378 at the merge with origin/main, whose Dicke reduction cards already occupy S0350 to S0373.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 2): restriction monotonicity, the three identifications (checked as vectors by `scripts/r29_25_r01.py`) and extension by zero from $H^m$ re-derived. Description confirmed with independent code: $\chi(u'^{\otimes2})=3$ (no rank-2 decomposition on 4 qubits; Cor 2.3 identity checked), $u$ has $15$ optimal spans and $t_2$ at $n_0=5$ has $36$, all rigid. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Correct. Each link re-derived: restriction to $x_5=\dots=0$, odd hyperplane bijection with extension by zero, $y_1=0$. $\chi(t_2)\le2$ is S0125. General clause is restriction to a product flat. |

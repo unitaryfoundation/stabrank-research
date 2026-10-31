@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S2820, S2821, S3124, S3950, S3955]
+uses: [S0041, S2820, S2821, S3950, S3955, S4302]
 assumes: []
 concludes: []
 related: [S3125, S3954, S3956, S2802]
@@ -40,3 +40,4 @@ Route 42 Theorem 6.1(1), first bullet. Referee: `attacks/round35-repair/referee-
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of the surviving clause of S3125.
+- 2026-10-31 The term $k!\,p_{\max}^k$ is S3124(1), which stands in S4302(1); attacks/round36-referee/Y14-report.md.

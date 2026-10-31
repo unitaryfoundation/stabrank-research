@@ -3,7 +3,7 @@ id: S3813
 aliases: [S3813]
 kind: lemma
 title: Pauli-translate orthonormal basis of a stabilizer code shares the quadratic phase of its reference state
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1421, S2520, S2521, S3814]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
-referees: []
+referees: [attacks/round36-referee/referee-N80.md]
 superseded_by:
 tags: [stabilizer-codes, quadratic-forms, feature-clustering, round35]
 lean:
@@ -40,3 +40,4 @@ linear in $x$ and in $y$, the constants going into $\zeta_y$.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2520, clause 1.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Minor. Route's translate formula omits the constant $(-1)^{b(y)\cdot a(y)}$ for the order $X^aZ^b$; it goes into $\zeta_y\in\mu_4$. Dual Paulis, $\ell_y$ linear in $x$ and $y$ rechecked. |

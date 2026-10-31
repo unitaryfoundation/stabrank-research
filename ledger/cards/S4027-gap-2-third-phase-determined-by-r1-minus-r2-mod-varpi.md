@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2240, S2342, S2401]
+uses: [S2240, S2342, S4080]
 assumes: []
 concludes: []
 related: [S2641, S3246, S3001]
@@ -41,3 +41,4 @@ Proof: reduce the cell congruence modulo $\varpi^4$, which is available because 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S2641 clause 2.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: gap 2 phase, S4080(3).

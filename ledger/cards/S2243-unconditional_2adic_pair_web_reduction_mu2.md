@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-14
 round: 30
-uses: [S0425, S2122, S2240]
+uses: [S0425, S2240]
 assumes: []
 concludes: []
 related: []
@@ -34,3 +34,7 @@ Let $\operatorname{Ov}_3(H_{\mathrm{deep}}) := \{x\in\mathbb{F}_2^n : |T_{\mathr
 ## Description
 
 Bypasses both the cell-closure log-depth conjecture `S1908` and the flawed downward induction `S2144(3)` at $\mu_0=2$ by using `S2240(2)` (deep 1-cells are empty off $U_{\le T_*}$) so that only 2-cells exist below $\operatorname{Ov}_3(H_{\mathrm{deep}})$, whose cell boundaries are already inside $\operatorname{Ov}_3(H_{\mathrm{deep}})$. Full proof in `attacks/round30-structure/29-referee-24-layer-protrusion.md`, Theorem 2.4.
+
+## History
+
+- 2026-10-30 Label only: the pair step is the $2\times2$ minor bound of S0425 on a sum that is not 0/1, so S2122 does not apply. attacks/round36-referee/Y3-report.md.

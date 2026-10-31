@@ -3,18 +3,18 @@ id: S2625
 aliases: [S2625]
 kind: theorem
 title: Low-dimension intersection cell counting via component disjointness and codimension drop at fixed k in {3,4,5,7}
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0052, S0425, S0623, S2240, S2342, S2343, S2401, S2403, S2420, S2421, S2620, S2624, S4031, S4061, S4062]
+uses: [S0001, S0004, S0041, S0425, S2240, S2342, S2620, S4061, S4062, S4080, S4091, S0183, S2400, S4115]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2150, S2405]
+related: [S0023, S0045, S0351, S0622, S2149, S2150, S2405, S4116]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4116
 tags: [dicke, low-dimension-cells, component-disjointness, codimension-drop, fixed-k, super-quadratic, round31]
 statement_sha: 38f5027a2f5899a8
 ---
@@ -49,3 +49,7 @@ Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Secti
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: $d_{\mathrm{cut}}(3)$ in (1c) is the recursion, S4031. S2344(3) profile and the gap $\ge3$ lock in (1a),(1b) are S2401(1),(2), already in uses.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 2 uses the spanning-tree drop, S4061. Clause 3 at $\mu_0=2$ is S4062; its rate $(n/\log n)^k$ was already the correct one.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Overclaimed. Clause 3 at $k\in\{3,4,5\}$ rests on the $H_{\ge3}$ form of S2624(2). Clauses 1, 2, $\mu_0=2$ and $k=7$ stand. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: (1a), (1b) use S2401(1), (2), which stand as S4080(1), (2).
+- 2026-10-30 attacks/round36-referee/Z2-report.md: (1c) uses S2421(2), kept in S4091; depth $\le4$ is in $L_S(V_T)$ by S4091(3a), and on $A_{123}$ S4091(3b) gives $\le5$. S2420 never invoked.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Overclaimed in attacks/round36-referee/referee-N05.md; clause 3 at $k\in\{3,4,5\}$ needs the $H_{\ge3}$ form of S2624(2). Corrected in S4116 with $N_3^{lo}$ over $H_{deep}$.

@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S0921, S1060, S2122, S2124, S2126, S2127, S2129, S2200, S2201, S2202]
+uses: [S0001, S0100, S0921, S1060, S2127, S2129, S2200, S2201, S4272, S4253]
 assumes: []
 concludes: []
 related: [S0627, S0920, S0925, S1063, S1222]
@@ -41,3 +41,7 @@ Theorem 2.5 of `attacks/round30-structure/27-referee23-poset-01-depth.md`. Combi
 ## History
 
 - 2026-10-14 created in round 30 by route 27.
+- 2026-10-30 Not invoked in route 27 Theorem 2.5; pinning comes through S2126, S2201. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 Level cuts have $\mathrm{ch}(p)\cap\mathcal I=\emptyset$, so S4272 suffices; terminal blocks are unchecked, a gap with no counterexample (attacks/round36-referee/Y11-note.md, N3). attacks/round36-referee/Y11-report.md.
+- 2026-10-31 Pinning on non-constant N_p is S4253 item 1; S2124 is not invoked directly. attacks/round36-referee/Y9-report.md.
+- 2026-10-31 Open gap: the proof never checks $t$ constant on $N_p$ at terminal blocks. See `attacks/round36-referee/referee-N69.md` and `attacks/round36-referee/Y11-note.md` note N3, whose candidate with $M=4$ is undecided. Status unchanged.

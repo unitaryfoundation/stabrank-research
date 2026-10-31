@@ -7,7 +7,7 @@ status: refereed
 date: 2026-09-17
 round: attacks/round13-pairs
 uses: [S0001, S0002]
-proofs: [attacks/round13-pairs/README.md]
+proofs: [attacks/round13-pairs/README.md, writeup/tclass/note.tex]
 referees: ["user: confirmed correct, 2026-10-02"]
 tags: [T-state, cat, exact-values]
 statement_sha: c5b6a5ed0bab091d
@@ -29,3 +29,4 @@ QPG had $3\le\chi(\mathrm{cat}_7)\le6$. Lower bound by the cheap-Pauli vocabular
 
 - 2026-10-02 card created (seed).
 - 2026-10-02 user confirmed the value; status refereed.
+- 2026-10-31 `attacks/round13-pairs/README.md` never states $\chi(\mathrm{cat}_7)=6$; the proof is in `writeup/tclass/note.tex`, per `attacks/round36-referee/referee-N75.md`.

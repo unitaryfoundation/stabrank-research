@@ -5,11 +5,11 @@ kind: theorem
 title: "Three-Edge Affine-Plane Protrusion Law and Exact Third-Layer Hypergraph Formula"
 priority: high
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N03.md]
 round: attacks/round31-argon
 agent: 04
 tags: [dicke, second-layer, third-layer, affine-plane-protrusion, hypergraph]
-uses: [S2240, S2241, S2242, S2540]
+uses: [S2240, S2241, S4100]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 date: 2026-10-22
 statement_sha: 90fdba1e68c1c762
@@ -28,3 +28,8 @@ statement_sha: 90fdba1e68c1c762
 ## Description
 (1) Over $\mathbb{F}_2$, $y = x_1+x_2+x_3$ is the unique fourth point of $\mathrm{aff}(x_1,x_2,x_3)$, so $x_1,x_2,x_3 \in A_l \implies y \in A_l$. Checking the symmetric difference of the three 2-element supports for the five 3-edge graph isomorphism types ($K_3$, $K_{1,3}$, $P_3\sqcup K_2$, $3K_2$, $P_4$) gives $|y| \in \{0,4,4,6,2\}$ respectively. Since $\sum_{l\in T(y)}\tau_l(y) = 0$ for $y \notin \Lambda_2$, `S2240` and `S2241` apply directly.
 (2) $e_i+e_j+e_r \in A \iff \pi_A(i)+\pi_A(j)+\pi_A(r) = \beta_A \iff r \in C_{\pi_A(i)+\pi_A(j)+\beta_A}\setminus\{i,j\}$. Partitioning triples $\{i,j,r\} \in A \cap \Lambda_3$ according to whether $|\{\pi_A(i),\pi_A(j),\pi_A(r)\}|$ equals $1$ (forcing $3\alpha = \alpha = \beta_A$), $2$ (forcing $2\alpha + \gamma = \gamma = \beta_A$), or $3$ (distinct $\alpha_1,\alpha_2,\alpha_3$ with $\alpha_1+\alpha_2+\alpha_3=\beta_A$) yields the exact 3-term formula. $\square$
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N03.md`): Minor. All clauses check. Three repairs: $\lvert V_3\rvert\le3d$ by a basis of the span, $\lvert T(y)\rvert\ge2$ directly, undefined $s_l$ read as valuation. |
+- 2026-10-30 Borrows $\sigma,\sigma_*$ from S2540, now S4100; S2242 not invoked by the sealed text (referee N03). See attacks/round36-referee/Z3-report.md.

@@ -3,7 +3,7 @@ id: S3908
 aliases: [S3908]
 kind: theorem
 title: Layer slicing at k = 7 on pieces of depth at least 3 with the 4-overlap residual
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3101, S3102, S3931, S3934, S3641]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N105.md]
 superseded_by:
 tags: [dicke-layer, k-7, zero-crosstalk, 4-overlap, successor]
 lean:
@@ -43,3 +43,4 @@ Note `attacks/round35-repair/W2-G-note.md`, sections 0 and 4. R11's check of the
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3101(1), S3102(2).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N105.md`): Correct. S3000(2) at $e_{\mathrm{sh}}=2$ gives a depth-4 web on flats of dimension $\ge32$, exact off the three sets; F4 from S3621(2) at $a=7$ and subadditivity give the sealed display. |

@@ -10,7 +10,7 @@ round: attacks/round29-depth
 uses: [S0001, S0100, S0562, S0920, S0921]
 related: [S0670, S0585, S0627, S0663, S0923]
 proofs: [attacks/round29-depth/16-zero-one-chains.md]
-referees: [attacks/round29-depth/20-referee-16.md]
+referees: [attacks/round29-depth/20-referee-16.md, attacks/round36-referee/referee-N60.md]
 superseded_by:
 tags: [chain, 0/1-target, rank-attaining, exchange, round29]
 statement_sha: 613329e269f2a5d5
@@ -33,3 +33,4 @@ Extends [[S0921]] to chains whose leaves are non-flat ($\mathbf 1_{T\setminus P}
 
 - 2026-10-10 created in round 29 by route 16.
 - 2026-10-10 refereed Correct after fixes by round 29 route 20 (`attacks/round29-depth/20-referee-16.md` Section 5: grouping into families, the internal codimension-$2$ count, flatness of $\mathrm{supp}\,B_F$ and all eight leaf patterns re-derived). Fix before first build: the hypothesis "(pieces linearly independent, $M=\dim V$)" inserted into the Statement (it was used for $\sum_b\mathrm{own}(b)=\dim V$ and at level $0$, and S0921 already had it). Not covered: chains failing (iii), e.g. the first chain of [[S0642]]. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N60.md`): Correct. Family grouping is a partition of blocks; every $(g,z,\nu)$ pattern costs at most $2$; internal codimension-$2$ blocks have $r_b\ge2$ since $\lvert T\setminus P\rvert=3\lvert P\rvert$; the sum gives $M-\beta_0-\beta'_+$.

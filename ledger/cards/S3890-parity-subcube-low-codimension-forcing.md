@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S2885, S3020]
+uses: [S0001, S3020, S4161]
 assumes: []
 concludes: []
 related: [S3028, S2885]
@@ -38,3 +38,4 @@ Proof: S3020(2) on $F = \mathcal{P}_v(x_0)$, $d = s_v - 1$, with $D_k(d)$ replac
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3028(3).
+- 2026-10-30 Uses the slice count $\binom{s_v}{r_0}$ and the setting, which stand in S4161, attacks/round36-referee/Z9-report.md.

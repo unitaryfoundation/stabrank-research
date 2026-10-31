@@ -10,7 +10,7 @@ round: attacks/round30-structure
 uses: [S0001, S0041]
 related: [S1724, S1922, S1640, S0065]
 proofs: [attacks/round30-structure/16-layer-multiplicity.md]
-referees: [attacks/round30-structure/20-referee-16.md]
+referees: [attacks/round30-structure/20-referee-16.md, attacks/round36-referee/referee-N37.md]
 superseded_by:
 tags: [Dicke, geometry, multiplicity, lower-bound, round30]
 statement_sha: 7f273e3030244ac3
@@ -32,3 +32,4 @@ The baseline of the multiplicity scale. If $x_0+U\subseteq\Lambda_k$ and $0\ne u
 
 - 2026-10-10 created in round 30 by route 16.
 - 2026-10-10 refereed Correct after fix by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 5). The Statement was corrected before the first build: "with the $A_l$ pairwise disjoint" became "with all $b_l\ne0$ and the $A_l$ pairwise disjoint" (a zero-coefficient piece may lie off the layer). Re-derived: the injectivity of restriction to $\mathrm{supp}\,x_0$, the count $N\le M2^k$ with its equality case, and the $4$-cycle description at $k=2$. Evidence re-checked with `scripts/r30_20_mu.py` (the $\mu=1$ optima of $D^4_2$, $W_5$, $W_6$ lie inside the target). Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Correct. Injective restriction to $\mathrm{supp}\,x_0$, disjointness forcing $A_l\subseteq\Lambda_k$, the count, and even graphs with 4 edges being $C_4$. |

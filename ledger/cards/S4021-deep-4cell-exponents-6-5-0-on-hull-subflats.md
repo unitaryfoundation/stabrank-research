@@ -3,7 +3,7 @@ id: S4021
 aliases: [S4021]
 kind: theorem
 title: Deep 4-cell support exponents 6, 5 and 0 on hull subflats
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3203, S2782, S4012]
 proofs: [attacks/round35-repair/W2-L-note.md#s4021]
-referees: []
+referees: [attacks/round36-referee/referee-N71.md]
 superseded_by:
 tags: [round35, deep-4-cell, support-bound, layer-cell-hull]
 lean:
@@ -37,3 +37,4 @@ What was wrong with S3203 clause 3: "$W\cap\mathrm{Ov}_5(H)\ne\emptyset$" and th
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3203 clause 3.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. S4019 at type III, $e=1$; S4020 otherwise. I recomputed Phi, the degree-6 atoms and the second linear lock at $\delta\ge2$ that gives degree 5. |

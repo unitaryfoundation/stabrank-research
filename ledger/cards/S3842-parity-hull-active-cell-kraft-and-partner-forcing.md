@@ -3,16 +3,16 @@ id: S3842
 aliases: [S3842]
 kind: theorem
 title: Parity-hull active-cell Kraft inequality and partner forcing on the full web
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S0041, S2420, S2621, S2940, S3841]
+uses: [S0001, S0041, S2621, S2940, S3841, S4090]
 assumes: []
 concludes: []
 related: [S2946, S2944, S2622]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md#thm-43]
-referees: []
+referees: [attacks/round36-referee/referee-N88.md]
 superseded_by:
 tags: [active-cell-kraft, parity-hull, successor]
 lean:
@@ -40,3 +40,5 @@ Route 33 Theorem 4.3(1); `attacks/round35-repair/referee-R08.md`, section S2946.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2946.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; the sealed text is unaffected; re-pointed to S4090.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. S3841 on the hull, S2621(1) off the punctures, S4090(1) for the layer, union bound; the codimension-2 and Kraft steps were rechecked. |

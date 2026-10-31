@@ -3,7 +3,7 @@ id: S3902
 aliases: [S3902]
 kind: proposition
 title: Rooted cross-shell forest shift has shallow remainders and vanishes on tree 3-cells
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3062, S3085, S3086]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-1]
-referees: []
+referees: [attacks/round36-referee/referee-N24.md]
 superseded_by:
 tags: [2-adic, spanning-forest, cross-shell, slicing, successor]
 lean:
@@ -43,3 +43,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 1, including E1. No computat
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3062, clause on the forest.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N24.md`): Correct. Descent telescopes by S3901 clause 2 and S2342(3); $\varpi^\delta$ only helps. Clause 2 is the closed formula for $d$ plus S3900. |

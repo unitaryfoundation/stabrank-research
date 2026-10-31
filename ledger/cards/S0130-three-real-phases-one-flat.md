@@ -3,7 +3,7 @@ id: S0130
 aliases: [S0130]
 kind: theorem
 title: three real quadratic phases on one flat: rigid iff pairwise rigid when all four joint level cells are nonempty
-status: refereed
+status: refuted
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
@@ -11,7 +11,7 @@ uses: [S0001, S0110, S0120, S0122, S0136]
 related: [S0127, S0135]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
 referees: [attacks/round28-amax/04-referee-r25-02.md]
-superseded_by:
+superseded_by: S4194
 tags: [exact, rigid, rank-3, single-flat]
 statement_sha: a9ae51546f65fa3a
 ---
@@ -28,7 +28,11 @@ Complete rank-$3$ rigidity criterion for real phases on one flat. Proof: a full 
 
 `attacks/round25-exchange/02-rigid-spans.md` Thm 2.5, Remark 2.3.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N39.md`, under this card.
+
 ## History
 
 - 2026-10-02 created and proved in round 25 by agent 02.
 - 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`; exhaustive check of all 1953 triples on $\mathbb F_2^3$ in `scripts/r28_04_chain_atoms.py`, zero mismatches).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Wrong. "No fourth full-support state" fails: $i^{x_1}=\frac{1+i}2+\frac{1-i}2(-1)^{x_1}$ lies in the span of $1,(-1)^{x_1},(-1)^{x_2}$ on $\mathbb F_2^2$. The iff and (2) stand. |
+- 2026-10-30 Referee N39: the full-support clause fails, $i^{x_1}$ lies in the span of $1,(-1)^{x_1},(-1)^{x_2}$ on $\mathbb F_2^2$. The iff and (2) stand in S4194. attacks/round36-referee/Y3-report.md.

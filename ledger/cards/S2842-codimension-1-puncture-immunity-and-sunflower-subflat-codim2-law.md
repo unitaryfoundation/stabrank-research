@@ -3,19 +3,20 @@ id: S2842
 aliases: [S2842]
 kind: theorem
 title: "Codimension-1 Puncture Immunity of Odd Affine Sums and Codimension-2 Law on Sunflower Subflats"
-status: refereed
+status: deprecated
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 agent: 28
-uses: [S0001, S2240, S2840, S2841]
+uses: [S2841, S4101]
 assumes: []
 concludes: []
-related: [S0351, S0622, S2108, S2149]
+related: [S0351, S0622, S2108, S2149, S4156]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-31, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, punctured-cell, codimension-1-immunity, sunflower-subflat, affine-hull, round31]
+superseded_by: S4156
 statement_sha: 53d0b0c7bc53590c
 ---
 
@@ -44,3 +45,5 @@ Proved in `attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md` Sec
 
 - 2026-10-22: Created in Round 31 Wave 2 (branch `argon`) by Agent 28.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: route 28 Thm 3.1 proves (2) directly, with no citation of S2484; S2483 is not in route 28.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N12.md`): Overclaimed. The three numbered conclusions hold. The sealed inclusion $\mathrm{aff}(\Omega_T)\subseteq A_T^{(k)}$ is unproved and false in general; nothing uses it. |
+- 2026-10-30 Sealed inclusion $F_*\subseteq A_T^{(k)}$ is false, no conclusion uses it (attacks/round36-referee/referee-N12.md); corrected in S4156; attacks/round36-referee/Z8-report.md.

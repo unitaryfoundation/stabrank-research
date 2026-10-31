@@ -2,14 +2,15 @@
 id: S3460
 title: Master Relative-Phase Degree Bound, Universal In-Layer Anchor Difference Formula, and Active-Cell Kraft Downward Induction
 kind: theorem
-status: proved
+status: refuted
 priority: high
 tags: [2-adic, flat-web, relative-phase, degree-bound, reed-muller, kraft-inequality, anchor-difference, writeup]
-uses: [S0047, S0052, S2240, S2620, S2621, S2623, S2624, S3761, S3762, S3765, S3768, S3770, S3772, S3760, S3861]
+uses: [S0047, S2240, S2620, S2621, S3761, S3762, S3765, S3768, S3770, S3772, S3760, S3861]
 related: [S0622, S0023, S4030]
 proofs: [attacks/round32-krypton/11-writeup-2adic-flat-web-and-single-flat-log-law.md, writeup/flat_web_slicing_and_log_law.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+superseded_by: S4281
 statement_sha: 3ee4872848c68445
 ---
 
@@ -36,9 +37,17 @@ Let $\mathbf{1}_{\Lambda_k} = \sum_{l=1}^M c_l \tau_l \mathbf{1}_{A_l}$ ($c_l \i
 
 Synthesized with complete self-contained proofs in Section 2 (Theorems 2.1–2.6) of `writeup/flat_web_slicing_and_log_law.tex`.
 
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N87.md`, under this card.
+
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 11 and 12, Agents 11 and 12): verdict Minor: faithful to S2620 and the Kraft chain; compound Status unchanged.
 - 2026-10-30 attacks/round35-repair/recard-35-report.md: sealed clause 3 is the route's form; 'unique' means the relation of S3761, not the displayed formula alone.
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S2980 re-pointed to S3760, S3861; uses edge only, no citation in text.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: clause 2 has no thresholds and is S2621(2) plus a union bound; the sealed citation of S2622 is not needed.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: its three clauses are S2620, S2621 and the anchor formula; S2623, S2624 are only named in the route's list of section 2 theorems.
+- 2026-10-30 Its three clauses are S2620, S2621 and the anchor formula; the writeup cites S0052 only as motivation; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Wrong. Only the word "unique": the display alone does not determine the tuple $\hat q_{1j}$ (explicit $n=2$, $m=3$ example). All other mathematics stands. Deprecating with a one-word successor fits. |
+- 2026-10-31 Round 36: 'unique' fails for the display alone (attacks/round36-referee/referee-N87.md); it holds for the relation; all else stands; successor S4281, see attacks/round36-referee/Y12-report.md.

@@ -3,7 +3,7 @@ id: S3951
 aliases: [S3951]
 kind: lemma
 title: Syndrome rank gives the exact codimension in a sunflower subflat of a flat missing all petals
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3121, S3363, S3950, S3952]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N32.md]
 superseded_by:
 tags: [round35, dicke, sunflower-subflat, syndrome-rank, codimension-2-law]
 lean:
@@ -39,3 +39,4 @@ Route 42 Theorem 2.1, proofs of (1), (2): they use only $x_i \notin A_{l'}$. Ref
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of S3121(1), (2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Correct. Linear algebra on $\mathrm{Odd}(\mathbb F_2^p)$ re-derived: every equivalence, $\rho\ge2$, the codimension and the size bound hold. |

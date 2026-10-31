@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0001, S0004, S0316, S0328, S0346, S0767, S1182]
+uses: [S0001, S0004, S0316, S0328, S0767, S1182, S4200]
 related: [S0144, S0342, S0344, S0347, S0371, S0766, S1181]
 proofs: [attacks/round29-depth/29-chi-D72.md, scripts/r29_29_f2d2.py, scripts/r29_29_dep5.py]
 referees: [attacks/round29-depth/42-referee-29.md]
@@ -35,3 +35,4 @@ Referee (round 29 route 42, `attacks/round29-depth/42-referee-29.md`): level rel
 
 - 2026-10-10 created in round 29 by route 29.
 - 2026-10-10 refereed Correct after fixes by round 29 route 42 (`attacks/round29-depth/42-referee-29.md`): [[S0347]] moved from `uses` to `related` (the triple classification it cites is replaced by a brute-force enumeration); [[S0144]] added to `related`; Evidence paragraph added. Statement unchanged. Status set to refereed.
+- 2026-10-30 Round 36: uses level relations and the five-term $(7,2)$ clause, both standing in S4200; the refuted 'minimal' clause is not used. See attacks/round36-referee/Y4-report.md.

@@ -3,18 +3,18 @@ id: S2683
 aliases: [S2683]
 kind: theorem
 title: Modulo-varpi^3 deep 4-cell classification with simultaneous linear and quadratic parity laws and 2+2 hierarchy splitting
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S2240, S2342, S2400, S2401, S2404, S2501, S2680]
+uses: [S2240, S2342, S2680]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2405, S2684, S2686, S2687]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4122
 tags: [deep-4-cell, varpi3-expansion, dual-parity-law, 2plus2-hierarchy, equi-valuation-4cell, round31, wave2]
 statement_sha: f55c47157a1956c7
 ---
@@ -41,7 +41,11 @@ Upgrades the deep 4-cell classification [[S2404]] from modulo $\varpi^2$ to modu
 
 Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Section 4 (Lemma 4.1, Theorem 4.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N07.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: route 20 names only the range S2500-S2507 as background; the proof is a direct reduction mod $\varpi^3$.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Wrong. (3b) last sentence fails on $C_T^{\ge e_1-2}$: a piece of depth $e_3-1$ makes $\tau_3+\tau_4$ of valuation 1. Explicit example in Notes. True on $C_T^{\mathrm{deep}}$. |
+- 2026-10-30 Refuted, referee N07 example E3: (3b) last sentence fails off the deep cell. Successor S4122; attacks/round36-referee/Z5-report.md.

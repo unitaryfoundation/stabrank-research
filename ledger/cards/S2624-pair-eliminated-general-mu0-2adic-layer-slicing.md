@@ -3,18 +3,18 @@ id: S2624
 aliases: [S2624]
 kind: theorem
 title: Pair-eliminated general-mu0 2-adic layer slicing theorem starting at multiplicity 3
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S0052, S0420, S0425, S2102, S2161, S2162, S2221, S2240, S2260, S2261, S2342, S2343, S2420, S2424, S2580, S4060]
+uses: [S0001, S0004, S0041, S0052, S0420, S0425, S2102, S2161, S2162, S2221, S2260, S2261, S2342, S2343, S2420, S2424, S2580, S4060]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2150, S2346, S2405]
+related: [S0023, S0045, S0351, S0622, S2149, S2150, S2346, S2405, S4115]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4115
 tags: [dicke, pair-elimination, general-mu0, 2-adic-slicing, spanning-tree, shell-free, round31]
 statement_sha: 1aac22ac877005a7
 ---
@@ -43,7 +43,11 @@ Combines the spanning-tree pair-web exchange of [[S2343]] with the general-$\mu_
 
 Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Section 5, Theorem 5.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N05.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: Thm 5.1(2) closes off $U$, low flats and a cover; that step is S4060. Route 17 never invokes S2345(1) as sealed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Wrong. For $\mu_0\ge3$ the web cannot be confined to $S\subseteq H_{\ge e_{\rm sh}+3}$: pairs there plus a depth-1 piece carry $r_{\rm deep}\ne0$. Explicit example. Inequality not refuted, only unproved. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Wrong in attacks/round36-referee/referee-N05.md; for $\mu_0\ge3$ the web cannot be confined to $H_{\ge e_{sh}+3}$, example E3. S4115 has the web on $H_{deep}$.

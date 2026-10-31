@@ -4,7 +4,7 @@ slug: exact-layer-hull-dimension-and-active-support-compression
 kind: theorem
 title: "Exact Layer-Hull Dimension d^(2)(A) and Active-Support Compression on Dicke Layers"
 priority: high
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 agent: 04
@@ -12,6 +12,7 @@ tags: [dicke, layer-hull, active-support, second-layer, block-embedding]
 uses: [S0052, S2540]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 date: 2026-10-22
+superseded_by: S4101
 statement_sha: 12d9299be4482991
 ---
 
@@ -27,3 +28,12 @@ For any affine flat $A \subseteq \mathbb{F}_2^n$ and $k \ge 1$ with $A \cap \Lam
 ## Description
 (1) Choosing $d^{(k)}(A)+1$ affinely independent points $y_0,\dots,y_{d^{(k)}} \in A \cap \Lambda_k$ spanning $A^{(k)}$ over $\mathbb{F}_2$ shows that every $x \in A^{(k)}$ has $\mathrm{supp}(x) \subseteq \bigcup_{j=0}^{d^{(k)}} \mathrm{supp}(y_j)$, which has size at most $k(d^{(k)}(A)+1)$.
 (2) When $0\in A$ and some $s_1 \ge 3$, three triangle edges in $C_{\alpha_1}$ sum to $(e_1+e_2)+(e_2+e_3)+(e_1+e_3) = 0 \in A^{(2)}$, so $A^{(2)} = \mathrm{span}(A\cap\Lambda_2) = \prod_{t=1}^m E(C_{\alpha_t})\times\{0\}$ of dimension $\sum_{t=1}^m(s_t-1)$. When $G(A) = mK_2$, the $m$ disjoint edges are linearly independent, so their affine span has dimension $m-1$ and misses $0$. When $0\notin A$, each biclique $K_{x_t,y_t}$ has affine hull $O(C_{\alpha_t})\times O(C_{\alpha_t+\beta_A})$ of dimension $x_t+y_t-2$ on pairwise disjoint coordinate blocks, so their affine join has dimension $\sum_{t=1}^{m_{\mathrm{bic}}}(x_t+y_t-2) + (m_{\mathrm{bic}}-1) = \sum_{t=1}^{m_{\mathrm{bic}}}(x_t+y_t-1) - 1$. $\square$
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N03.md`, under this card.
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N03.md`): Wrong. Clause 3 inclusion $E(C_\alpha)\times\{0\}\subseteq A^{(2)}$ fails on matchings: $A=\{00,11\}$ has hull $\{11\}$. Also the $D_2-1$ tail of S2540. |
+- 2026-10-30 Round 36: clause 3 inclusion fails on matchings, $A=\{00,11\}$, and the tail of bullet 3 fails; S4101 corrects both. See attacks/round36-referee/Z3-report.md.

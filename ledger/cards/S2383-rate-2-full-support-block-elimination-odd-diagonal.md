@@ -3,16 +3,16 @@ id: S2383
 aliases: [S2383]
 kind: theorem
 title: Rate-2 full-support block elimination under odd-diagonal Weyl projections
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2380, S2381, S2382]
+uses: [S0001, S2381, S2300, S4270, S4271]
 assumes: []
 concludes: []
 related: [S1482, S1485]
 proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md]
-referees: []
+referees: [attacks/round36-referee/referee-N79.md]
 superseded_by:
 tags: [full-support, block-elimination, odd-diagonal, quadratic-phases, qup2, round31]
 statement_sha: c6c65824eb7c712f
@@ -36,3 +36,6 @@ Proved in `attacks/round31-argon/05-qup2-warning-sigma-clustering.md` Section 2.
 ## History
 
 - 2026-10-22 created in round 31 by agent 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N79.md`): Minor. First clause proved. "Consequently" has no written induction and loose symbols (function $g$, $D$, tree-wide hypothesis); a three-line induction closes it under the tree-wide reading. |
+- 2026-10-31 Per attacks/round36-referee/referee-N79.md, the Consequently clause invokes the clustering of S2300.
+- 2026-10-31 Uses the regimes up to scalar and the norm $\Lambda_{\mathrm{fs}}$, both kept in S4270, S4271. attacks/round36-referee/Y11-report.md.

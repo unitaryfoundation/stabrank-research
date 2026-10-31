@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0420, S2142, S2421, S2422]
+uses: [S0001, S0420, S2142]
 assumes: []
 concludes: []
 related: [S2149]
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 1
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 32.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Relative-phase factorization, atom-degree count and atom partition checked; $\rho_T,r_\lambda$ from S2142 carry to $\mathbb{C}$ coefficients. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: route 32 Lemma 1.1 cites neither S2421 nor S2422, and the Description only compares with them; edges dropped.

@@ -14,7 +14,7 @@ updated: 2026-04-13
 proofs: [attacks/round31-argon/03-dicke-code-merging-multiplicity.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 date: 2026-10-22
-superseded_by: S2401
+superseded_by: S4080
 related: [S2400]
 statement_sha: 7aa0efa4c21e5deb
 ---

@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2101, S2142, S2420]
+uses: [S0001]
 assumes: []
 concludes: []
 related: [S1908, S2107, S2108, S2262, S2421, S2422]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N05.md]
 superseded_by:
 tags: [dicke, relative-phase, atom-polynomial, reed-muller, zero-locus, unconditional-degree, round31]
 statement_sha: 887f24e5c234ab3c
@@ -42,3 +42,6 @@ Proved in `attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md` (Secti
 ## History
 
 - 2026-10-22 created in round 31 Wave 2 by Agent 17.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Minor. Atom argument proves all three clauses. Only slip: $r\le d$ needs $\lambda$ linear, while the card says degree $\le1$; constants go into $\omega$ and $q$. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 is listed but never invoked (attacks/round36-referee/referee-N05.md); edge dropped.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: listed, never invoked; S0001 suffices for the phase form (attacks/round36-referee/referee-N05.md). The Z2 line drops S2420.

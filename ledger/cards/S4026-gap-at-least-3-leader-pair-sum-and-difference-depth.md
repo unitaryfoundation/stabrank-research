@@ -3,16 +3,16 @@ id: S4026
 aliases: [S4026]
 kind: theorem
 title: Gap at least 3 on a deep 3-cell - antialigned leader pair and exact depth of the coefficient difference
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2240, S2342, S2401]
+uses: [S2240, S2342, S4080]
 assumes: []
 concludes: []
 related: [S2641, S2644, S3001]
 proofs: [attacks/round31-argon/18-iterated-component-collapse-3cells.md, attacks/round35-repair/W2-L-note.md#s2641]
-referees: []
+referees: [attacks/round36-referee/referee-N33.md]
 superseded_by:
 tags: [round35, deep-3-cell, valuation-gap, leader-pair]
 lean:
@@ -38,3 +38,5 @@ S2644(1) needs exactly the valuation statement. The card exists because S2641 is
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S2641 clause 1.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: gap at least 3 phase, S4080(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. $\zeta_{12}=-1$ under normalization, S4080(2) gives anti-alignment; identity is algebra; strict ultrametric with $c_{l_3}\tau_{l_3}$ at $x$ gives $v_\varpi(c_{l_1}-c_{l_2})=-e_3$. |

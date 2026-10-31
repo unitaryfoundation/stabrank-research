@@ -3,17 +3,17 @@ id: S2405
 aliases: [S2405]
 kind: theorem
 title: Unconditional 2-adic pair+triple web reduction and layer slicing at mu_0 = 3 and mu_0 = 4 off U_<=T*
-status: refereed
+status: deprecated
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S0420, S0425, S0623, S2100, S2102, S2103, S2122, S2240, S2243, S2260, S2400, S2401]
+uses: [S0052, S0425, S0623, S2100, S2102, S2122, S2240, S2243, S2260, S2400, S4080]
 assumes: []
 concludes: []
-related: [S0023, S0622, S1908, S2144, S2148, S2149, S2150, S2261, S2263, S2403, S2404]
+related: [S0023, S0622, S1908, S2144, S2148, S2149, S2150, S2261, S2263, S2403, S2404, S4082]
 proofs: [attacks/round31-argon/06-outside-layer-3cell-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4082
 tags: [triple-web-reduction, 2-adic-truncation, mu0-3, mu0-4, unconditional-repair, layer-slicing, round31]
 statement_sha: 74e15c1b2af0776c
 ---
@@ -42,3 +42,5 @@ Proved in `attacks/round31-argon/06-outside-layer-3cell-protrusion.md` Section 6
 
 - 2026-10-22 created in round 31 by agent 06.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: S2244 is the template only; the proof applies S0052 itself. Read $a_N=\lceil\log_2\binom nk\rceil$: the route's $M$-based $a_N$ has the S2244 gap. Clause 3 assumes the Hilbert form.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N01.md`): Gap. Web identities proved. $a_N$ is undefined in the card; the proof's $M$-based value is below S0052's threshold $\log_2\binom nk$. Clause 3's "so" needs a Hilbert bound that S2149 does not give. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: Gap in attacks/round36-referee/referee-N01.md repaired in S4082: $a_N$ is the layer size, and the Hilbert bound is the hypothesis of the conditional.

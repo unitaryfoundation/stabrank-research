@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-07
 round: attacks/round28-amax
-uses: [S0001, S0041, S0055, S0100, S0110, S0120, S0121, S0122, S0126, S0500]
+uses: [S0001, S0041, S0055, S0100, S0120, S0121, S0122, S0126, S0500, S4181]
 related: [S0128, S0129, S0131, S0208]
 proofs: [attacks/round28-amax/04-referee-r25-02.md#s0129]
 referees: []
@@ -31,3 +31,4 @@ Corrects [[S0129]], whose last clause claimed that every pair can be made rigid.
 ## History
 
 - 2026-10-07 created in round 28 route 04 (referee of round 25 route 02) as the corrected form of S0129.
+- 2026-10-30 Edge S0110 re-pointed to S4181: a flat level set gives a third ray, clause (iii) or (iv); see attacks/round36-referee/Y2-report.md.

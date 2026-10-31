@@ -3,7 +3,7 @@ id: S0441
 aliases: [S0441]
 kind: lemma
 title: ratio flip, corrected: a flip deficit is absorbed by the target or by third pieces of valuation m+1 to m+delta
-status: proved
+status: refuted
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
@@ -11,7 +11,7 @@ uses: [S0001, S0041, S0144]
 related: [S0145, S0055, S0146]
 proofs: [attacks/round26-towers/05-referee-r25-03.md]
 referees: []
-superseded_by:
+superseded_by: S4224
 tags: [exact, 2-adic, exchange]
 statement_sha: 9082bcac7f2448af
 ---
@@ -28,6 +28,10 @@ Corrected successor of [[S0145]] (round 25 route 03, Lemma 2.6). S0145's last cl
 
 `attacks/round26-towers/05-referee-r25-03.md` §8; `scripts/r26_05_counterexamples.py` Parts B and B2.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N96.md`, under this card.
+
 ## History
 
 - 2026-10-05 created in round 26 by route 05 (referee of round 25 route 03), superseding S0145.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N96.md`): Wrong. "At most one third piece, exactly $m+\delta$" fails: on $\mathbb F_2$, $\mathbf 1-(-1)^x+\varpi\delta_1$ has $\delta(1)=2$, $v(t(1))=1$, third piece at valuation $1$, not $2$. |
+- 2026-10-31 Single third piece need not have valuation $m+\delta$: attacks/round36-referee/referee-N96.md. The rest stands in S4224; see attacks/round36-referee/Y6-report.md.

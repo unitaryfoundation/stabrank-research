@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0103, S0302, S0303, S0620, S0623]
+uses: [S0004, S0041, S0100, S0302, S0303, S0620, S0623, S4180]
 assumes: []
 concludes: []
 related: [S0626, S0631, S0632, S0125, S0546, S0124, S0123]
@@ -39,3 +39,4 @@ Referee notes (route 09). (i) The transfer for a general exponent $\alpha=k(1-a)
 
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §5, §8: both cases of the minimum, $(1-a)/b>2\iff a+2b<1$, the $a\ge1$ clause and the sharpness remark checked; `uses` completed with S0302, S0303; $V_4$ citation note added). Status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.

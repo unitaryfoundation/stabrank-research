@@ -7,12 +7,12 @@ status: refereed
 priority: normal
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2320, S2322, S2323]
+uses: [S0001, S2322, S2303]
 assumes: []
 concludes: []
-related: [S0004, S0041, S2107]
+related: [S0004, S0041, S2107, S4260]
 proofs: [attacks/round31-argon/02-diagonal-clifford-full-support.md, writeup/qup2.tex, "literature: Sinha-Lovitz, Improved bounds on stabilizer extent and Clifford rank, arXiv:2610.06819v1, Theorem 5.2 and Corollary 5.4", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N65.md]
 superseded_by:
 tags: [uncertainty-principle, walsh-hadamard, warning-theorem, sinha-lovitz, dicke, round31]
 statement_sha: 90eac230324897ec
@@ -38,3 +38,6 @@ Combines the Diagonal-Clifford Simultaneous Full-Support Reduction [[S2322]] wit
 ## History
 
 - 2026-10-22 created in round 31 by agent 02.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N65.md`): Minor. Clause 1 is S-L Theorem 5.2; fibres are qup2 Step 3 and Lemma 2.2. The peak bound under $\Sigma\le1/2$ is not in Theorem 2.1(i); repaired in three lines from its Steps 1-2. |
+- 2026-10-31 Per attacks/round36-referee/referee-N65.md, S2303 clause 2 with monotone $\mathcal B$ is clause 1 here, and S2320 gives no operator-to-state transfer; S2323 is left to the repair agents.
+- 2026-10-31 Nothing of S2323 is used; $s\le2r-1$ comes from S2322 (referee N65); see attacks/round36-referee/Y10-report.md.

@@ -4,7 +4,7 @@ title: Computational verification of DP rank-extent recurrences and finite-n cro
 kind: computation
 status: proved
 priority: normal
-uses: [S2603, S3420, S3421, S3422, S3423, S3424, S3425, S3426]
+uses: [S2603, S3420, S3421, S3422, S3423, S3424, S3425, S4283]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -25,3 +25,4 @@ Verified by running `uv run --with numpy python -u scripts/run_capped.py --gib 4
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Unverifiable: script not run; asymptotic octant rates in the route table inconsistent with the formula Status unchanged.
+- 2026-10-31 Round 36: item 3 rests on S3426(2), read as first crossings, which is what its script computes; re-pointed to S4283; attacks/round36-referee/Y12-report.md.

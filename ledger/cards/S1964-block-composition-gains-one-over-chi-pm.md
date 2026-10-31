@@ -3,14 +3,14 @@ id: S1964
 aliases: [S1964]
 kind: theorem
 title: block composition gains one - chi(F o g) >= chi^pm(g) + 1 for non-affine F when chi^pm(g) >= 2; for affine F the maximum can be attained
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0373, S1960, S1961, S1963]
 related: [S1486, S1707, S1425, S1966]
 proofs: [attacks/round30-structure/18-block-composition.md]
-referees: []
+referees: [attacks/round36-referee/referee-N109.md]
 superseded_by:
 tags: [composition, lower-bound, approximate-degree, round30]
 statement_sha: 0b5ba90b48a294ba
@@ -31,3 +31,4 @@ Proof (route 18, Lemma 4.1, Corollaries 4.3, 4.4, 4.7). Two-input restriction: i
 ## History
 
 - 2026-10-10 created in round 30 by route 18.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N109.md`): Correct. All clauses follow: degree $\ge2$ gives an odd square, then S1961 or S1963(a); (b) by fixing blocks at $g=0$; the $\mathrm{maj}_3$ tower by $\frac12(\mathbf 1\mp h^{\otimes k})$. |

@@ -3,14 +3,14 @@ id: S0363
 aliases: [S0363]
 kind: lemma
 title: drop cap: a projection with |u_L| >= 2 has drop at most |T| - gamma(a-2,b) on any decomposition T of psi_{a,b}
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-03
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0337]
 related: [S0336]
-proofs: [attacks/dicke-program/proofs/separability_3b/REPORT.md]
-referees: []
+proofs: [attacks/dicke-program/proofs/separability_3b/REPORT.md, attacks/round36-referee/referee-N106.md]
+referees: [attacks/round36-referee/referee-N111.md]
 superseded_by:
 tags: [W-state, structure, separability]
 statement_sha: a6d0f3aaa9a954bd
@@ -31,3 +31,4 @@ Proposition 1 of the report. The restriction computation in the proof of [[S0337
 ## History
 
 - 2026-10-03 card created from `attacks/dicke-program/proofs/separability_3b/REPORT.md`; unrefereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N111.md`): Correct. N106's proof closes: $\langle00|_{ij}Q\psi_{a,b}=0$ for any $u_R$ and phase, so $\psi_{a-2,b}$ lies in a span of dimension at most $d$ of scalar stabilizer states. Checked at $(3,3)$: bound $1$ attained. |

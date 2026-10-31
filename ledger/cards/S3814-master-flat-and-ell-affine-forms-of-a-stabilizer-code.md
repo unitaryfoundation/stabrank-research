@@ -3,7 +3,7 @@ id: S3814
 aliases: [S3814]
 kind: theorem
 title: master flat and ell affine forms of a stabilizer code, after re-extending the quadratic phase off the reference flat
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2520, S2521, S1421]
 proofs: [attacks/round35-repair/W2-B-note.md#n2]
-referees: []
+referees: [attacks/round36-referee/referee-N80.md]
 superseded_by:
 tags: [stabilizer-codes, quadratic-forms, feature-clustering, round35]
 lean:
@@ -39,3 +39,4 @@ The repair changes the extension of the phase off $A_0$: on the coset of $A_0$ l
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-B as the primary successor of S2520.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Correct. N2 checked line by line: $K_X$, coset forms, twist $\bigoplus_m\lambda_mL_m$, $\ell_y=\ell_k\oplus\bigoplus_mc_mL_m$; $\ell$ forms in total, uniform in $v$. Example of the Description verified by hand. |

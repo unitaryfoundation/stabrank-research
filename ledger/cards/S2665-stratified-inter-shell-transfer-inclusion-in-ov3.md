@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S2240, S2342, S2400, S2401, S2660, S2661, S2662, S2663, S2664]
+uses: [S0001, S0041, S2342, S2664]
 assumes: []
 concludes: []
 related: [S2343, S2344, S2403, S2666, S2669]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N06.md]
 superseded_by:
 tags: [valuation-induction, inter-shell-transfer, 3-overlap, 4-overlap, Dicke-state, round31]
 statement_sha: 7c991dff22172b37
@@ -43,3 +43,6 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 6 
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N06.md`): Correct. Depth never increases, so the shells are disjoint inside $H_{\ge e-2}$; the inclusions follow from S2664(3) for $e\ge e_{\mathrm{sh}}+3$. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: route 19 never invokes it (attacks/round36-referee/referee-N06.md).
+- 2026-10-30 Round 36: S2662 reached only through S2664, so the edge is dropped; uses trimmed per N06; attacks/round36-referee/Z5-report.md.

@@ -10,7 +10,7 @@ tags: ["lossless-lifts", "vertical-fiber", "complement-atoms", "two-strand-chain
 uses: [S2280, S2282, S3530]
 title: Single-point vertical fiber collapse and constant-flat fiber law on complement atoms of deep chain lifts
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
-superseded_by: S3730
+superseded_by: S4293
 statement_sha: 40155c9d55d7e975
 related: [S1322]
 ---

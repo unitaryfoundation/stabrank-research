@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-07
 round: attacks/round28-amax
-uses: [S0001, S0041, S0054, S0101, S0103, S0164, S0165, S0169]
+uses: [S0001, S0041, S0101, S0164, S0169, S4180, S4212, S4234]
 assumes: []
 concludes: []
 related: [S0174, S0173, S0162, S0106, S0056, S0426]
@@ -33,3 +33,7 @@ The repaired form of [[S0174]]: the same tower picture, but stated on the full c
 ## History
 
 - 2026-10-07 created in round 28 by the route 05 referee as the corrected form of S0174.
+- 2026-10-30 Edge S0103 re-pointed to S4180: clause (v) uses $e^{\min}\le a_{\max}\le M\log_2M$, which stands; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 Edge S0165 re-pointed to S4212: target integral, levels below $e$; parts (1), (2) stand there; see attacks/round36-referee/Y5-report.md.
+- 2026-10-31 Clause (i) takes $e^*_T$ above the threshold, S4234 clause 4; attacks/round36-referee/Y7-report.md.
+- 2026-10-31 Clause (i) carries the unrelated $\epsilon,\epsilon'$ of S0162. It needs $\epsilon<5\epsilon'$ and $n$ large: see `attacks/round36-referee/referee-N62.md` and S4214. Status unchanged, since no referee has judged this card.

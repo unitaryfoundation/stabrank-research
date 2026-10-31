@@ -3,16 +3,16 @@ id: S3955
 aliases: [S3955]
 kind: lemma
 title: A subset of the layer with matching number nu has size at most k nu D_{k-1} of its hull dimension
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S2420]
+uses: [S0041, S4090, S0047]
 assumes: []
 concludes: []
 related: [S3123, S3124, S2844]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-41]
-referees: []
+referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
 tags: [round35, dicke, matching-number, layer-drop]
 lean:
@@ -35,3 +35,6 @@ Route 42 Theorem 4.1(1). Referee: `attacks/round35-repair/referee-R16.md`, S3123
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from clause (1) of S3123.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1) on the pinned section, which stands; re-pointed to S4090.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Minor. Maximum matching union hits every support; deleting a coordinate and S4090(1) give the bound. Repairs: $k\ge1$ is implicit (needed for $D_{k-1}$), and $h_E$ is defined only in the S0047 pointer. |
+- 2026-10-31 Per attacks/round36-referee/referee-N91.md, S0047 supplies the symbol $h_E(k)$, which S0041 and S4090 do not define, and no listed card reaches it.

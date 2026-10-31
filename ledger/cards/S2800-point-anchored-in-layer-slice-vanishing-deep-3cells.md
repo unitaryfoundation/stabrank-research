@@ -3,15 +3,16 @@ id: S2800
 slug: point-anchored-in-layer-slice-vanishing-deep-3cells
 title: Point-anchored in-layer slice vanishing and degree-6 collapse on deep 3-cells
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [k-general, carry, 2-adic, affine-slices, reed-muller, ov3, real-projective-stabilizer]
-uses: [S0001, S0047, S0052, S0065, S0425, S2241, S2343, S2400, S2401, S2403]
+uses: [S2401]
 related: [S2108]
 proofs: [attacks/round31-argon/26-point-anchored-hyperplane-ov3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 created: 2026-10-22
 date: 2026-10-22
+superseded_by: S4124
 statement_sha: 4cbb0bf69b25f065
 ---
 
@@ -36,3 +37,12 @@ Let $n \ge k \ge 2$, let $f = \sum_{l=1}^M c_l \phi_l$ satisfy $f|_{\Lambda_k} =
 ## Proof Sketch
 
 By `S2401`, on $C_T^{\mathrm{deep}} \cap \Lambda_k$, the two deepest states $l_1, l_2$ have $\lambda_{l_1}(x) \equiv \lambda_{l_2}(x) + b_{12} \pmod 2$. On each subflat $W_a$ where $L_3(x) = \lambda_{l_3}(x) - \lambda_{l_1}(x) \equiv a \pmod 2$, all three phases $\lambda_{l_r}(x) \pmod 2$ are constant, so multiplying by $\zeta_a^{-1} = i^{-\lambda_{l_1}(x_a)}$ reduces all three characters to real signs $(-1)^{q_r(x)}$ with $\deg_{\mathbb{F}_2}(q_r) \le 2$. By `S0047` ($s_{\mathbb{R}}(3) = 2$), the three-term real combination cannot vanish modulo $2^{e_{\mathrm{sh}}+3}$ without vanishing identically, giving $a_{\max}(V_{W_a}) \le e_{\mathrm{sh}} + 2$. Applying `S0052` (Degree-Valuation Capacity Collapse) on $W_a$ yields the capacity threshold in (2), and expanding $2^{e_1}V_W$ on $W_{\mathrm{par}}$ via $(-1)^{L_3(x)} = 1 - 2L_3(x)$ with $\deg(L_3) \le 1$ and $\deg(q_r) \le 2$ bounds the 2-adic digits up to $2^2$ by degree $\le 6$ (at $\delta=1$) and $\le 5$ (at $\delta \ge 2$). Full details in `attacks/round31-argon/26-point-anchored-hyperplane-ov3.md`, Section 1.
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N07.md`, under this card.
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Wrong. Setting is not the route's; deep chain for $\delta_{0^n}$ gives a gap-1 3-cell flat with $f\equiv0$ meeting $\Lambda_k\setminus\{0^n\}$, against (2) and (3). Example E4. |
+- 2026-10-30 Refuted, referee N07 example E4: sealed setting fails clauses 2, 3. Successor S4124 carries the corrected uses; attacks/round36-referee/Z5-report.md.

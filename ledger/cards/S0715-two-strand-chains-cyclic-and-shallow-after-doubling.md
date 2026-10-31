@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0100, S0103, S0662, S0663, S0714]
+uses: [S0100, S0662, S0663, S0714, S4180]
 assumes: []
 concludes: []
 related: [S0664, S0743, S0708, S0712]
@@ -39,3 +39,4 @@ Computed by the referee (`attacks/round29-depth/13-referee-05.md` Section 7): `u
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 7), with the Description notes (a) to (c) and a numerical check at $L=2,3,4$. Conditional on S0663 (in `uses`) for the order and generator in (1). Status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only the $\rho_2$ count of vanishing divisors is used; see attacks/round36-referee/Y2-report.md.

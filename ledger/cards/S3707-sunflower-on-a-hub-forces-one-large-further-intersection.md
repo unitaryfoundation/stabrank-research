@@ -3,7 +3,7 @@ id: S3707
 aliases: [S3707]
 kind: theorem
 title: A non-vanishing sunflower hull on a hub forces a single large further intersection flat
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3367, S3366, S3706, S3708]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N103.md]
 superseded_by:
 tags: [round35, dicke, multi-cell-sunflower, pair-hub, triple-hub, factor-M-free]
 lean:
@@ -39,3 +39,4 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 6: degree bound S2620(
 - 2026-10-30 created in round 35 by agent succ-07.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: replace S3160 by S3970.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: setting now S3970, which holds the same $H$, $T_*$, $M$ and $g_T^H$ as S3160.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N103.md`): Correct. Degree at most $D$ (S2620(1)), S3365(2) at $F'=F_p$, exactness at off-layer points, pigeonhole over $[M]\setminus T_0$. All numerics recomputed; the S3365(2) case used was re-derived by hand. |

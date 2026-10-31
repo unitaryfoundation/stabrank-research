@@ -8,10 +8,10 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0047, S0740, S1640, S2420, S2541, S2560, S2561, S2562, S2567, S2620, S2761, S2763, S2783, S2820, S2821, S2842, S2960, S2962]
+uses: [S0001, S0047, S0740, S1640, S2560, S2561, S2562, S2567, S2620, S2761, S2820, S2821, S2960, S2962, S4156]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2826, S2963, S2965, S2801]
+related: [S0023, S0045, S0351, S0622, S2149, S2826, S2963, S2965, S2801, S4134, S4140]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
 referees: [attacks/round35-repair/referee-R10.md]
 tags: [dicke, layer-hull, cell-hull, free-cone-vanishing, swap-heavy-branch, distance-4-code, arbitrary-mu0]
@@ -55,3 +55,8 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 - 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 entry dropped; rests on S2962(2) only (R10).
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: route 34 section 5 does not cite S2622; the card rests on S2962(2).
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; the codimension clause cited to it is S2842(2) with $E=\Omega_T^\circ$, already in `uses`.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: rests on S2962(2), S2821, S2842 (referee-R10.md); S2420 not invoked; edge dropped.
+- 2026-10-30 Route 34 Theorem 5.1 never cites S2541; the sealed text defines its hulls and works through S2820, S2821. See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 Rests on S2962(2), S2821, S2842; S2763(3) is named only as the term that vanishes; attacks/round36-referee/Z6-report.md.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: S2783(2) appears only in a route remark outside the sealed text; the card rests on S2962(2).
+- 2026-10-30 Uses S2842(2) with $E=\Omega_T^\circ$, which S4156(2) covers as written; attacks/round36-referee/Z8-report.md.

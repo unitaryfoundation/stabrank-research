@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0100, S0540, S0541, S2161]
+uses: [S0100, S0540, S0541, S4241]
 assumes: []
 concludes: []
 related: [S2465, S2107, S3792]
@@ -37,3 +37,4 @@ Proof: multiply by $\bar\tau_j$, which preserves $R^A$ and stabilizer states on 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, partial successor of S2465.
+- 2026-10-31 Uses $a_{\max}(V_5)\le4$, the first display, kept in S4241; attacks/round36-referee/Y8-report.md.

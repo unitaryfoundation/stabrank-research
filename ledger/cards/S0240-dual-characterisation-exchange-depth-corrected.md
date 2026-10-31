@@ -3,14 +3,14 @@ id: S0240
 aliases: [S0240]
 kind: proposition
 title: dual characterisation of exchange depth (corrected S0102): relative-divisibility certificates; unit certificate iff t outside varpi L_V + (L_S : varpi^(a-1))
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0100, S0101]
+uses: [S0100, S0101, S0105]
 related: [S0102, S0107, S0241, S0105, S0054]
 proofs: [attacks/round25-exchange/08-referee-01.md]
-referees: []
+referees: [attacks/round36-referee/referee-N70.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, duality]
 statement_sha: 36ba83fa546bbb6a
@@ -31,3 +31,5 @@ Replacement for [[S0102]], whose "equivalently" clause asserted the unit-normali
 ## History
 
 - 2026-10-02 created and proved in round 25 by referee agent 08, superseding S0102.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Minor. Clauses (1), (2), (3) re-derived. The proof of (3) has $x\in L_V$, the seal has $x\in V$; both sums meet $L_V$ in the same lattice, and $t\in L_V$. |
+- 2026-10-31 Per attacks/round36-referee/referee-N70.md, the example clause rests on the rigidity of $V_1^{\otimes4}$ and on $t_1$; S0105 was only in related.

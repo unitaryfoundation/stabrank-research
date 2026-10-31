@@ -3,14 +3,14 @@ id: S1940
 aliases: [S1940]
 kind: lemma
 title: cell structure of exact 2-covers - pieces are partitioned by their cells, degree at most 2 to the dim, degree-2 pieces split into parallel halves, common cell directions descend
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820]
 related: [S1725, S1721, S0764, S0442]
 proofs: [attacks/round30-structure/17-exact-2-covers.md]
-referees: []
+referees: [attacks/round36-referee/referee-N101.md]
 superseded_by:
 tags: [2-cover, flats, integral-rank, shadow, round30]
 statement_sha: d24891c80a430aeb
@@ -31,3 +31,4 @@ The basic combinatorics behind [[S1725]]. (i) A point of $A_l$ is in $U$, hence 
 ## History
 
 - 2026-10-10 created in round 30 by route 17.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N101.md`): Correct. Lemma A1 proves (i)-(iv); pullback and restriction to a complementary hyperplane preserve flats, disjointness and unit-entry states; exactness, $K$, $G$ follow from $A_l=p^{-1}(pA_l)$. |

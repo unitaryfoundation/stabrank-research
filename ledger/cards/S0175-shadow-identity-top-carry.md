@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0060, S0164, S0165]
+uses: [S0001, S0041, S0060, S0164, S4212]
 related: [S0053, S0061]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: [attacks/round28-amax/05-referee-r25-04.md]
@@ -32,3 +32,4 @@ Prop 10.11(1) combined with the $\mathbb F_2$ shadow theorem [[S0060]]: at depth
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct, round 28 route 05.
+- 2026-10-31 Edge S0165 re-pointed to S4212: integrality of carries and the top-carry identity, now sealed there; see attacks/round36-referee/Y5-report.md.

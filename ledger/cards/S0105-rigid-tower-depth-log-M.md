@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0100, S0101, S0103, S0104]
+uses: [S0100, S0101, S0104, S4180]
 related: [S0106]
 proofs: [attacks/round25-exchange/01-basis-exchange.md]
-referees: [attacks/round25-exchange/08-referee-01.md]
+referees: [attacks/round25-exchange/08-referee-01.md, attacks/round36-referee/referee-N39.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, rigid, example]
 statement_sha: b755617db23a3c31
@@ -32,3 +32,5 @@ Rigidity of the tower is proved through the $\mathbb F_2$-Fourier support (fibre
 
 - 2026-10-02 created and proved in round 25 by agent 01.
 - 2026-10-02 refereed by agent 08 (`attacks/round25-exchange/08-referee-01.md` §5): Correct. The Fourier-fibre argument was re-derived from scratch (disjoint fibres $F_\epsilon$ of size $2^{|\epsilon|}$, equal fibre sizes over a flat, the pattern $(1,0)$ excluded by three-term closure), so non-product stabilizer states in $V_1^{\otimes m}$ are excluded; depth $m$, $a_{\max}=m$ ($L_V/L_S\cong\bigoplus_\epsilon R/\varpi^{|\epsilon|}$) and the rank-2 decomposition of $t_1$ checked. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Correct. Fourier-fibre rigidity, depth $m$, $a_{\max}=m$, and the rank-2 decomposition of $t_1$ all re-derived by hand. |
+- 2026-10-30 Edge S0103 re-pointed to S4180: only $a_{\max}(V)=\max_te^{\min}(V,t)$ is used, and it stands; see attacks/round36-referee/Y2-report.md.

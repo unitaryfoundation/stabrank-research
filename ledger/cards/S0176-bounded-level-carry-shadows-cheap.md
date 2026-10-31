@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0060, S0163, S0164, S0165]
+uses: [S0001, S0041, S0060, S0163, S0164, S4212]
 related: [S0175, S0053]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: [attacks/round28-amax/05-referee-r25-04.md]
@@ -32,3 +32,4 @@ Combined with [[S0175]] ($\rho_2(\bar c_{e-1})\ge\rho_2(\mathbf 1_\Lambda)-M$) t
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct, round 28 route 05 (the digit-2 formula of S0163 holds at every even point, which is what (2) needs).
+- 2026-10-31 Edge S0165 re-pointed to S4212: recursion at $j=1$ and integral carries, which stand; see attacks/round36-referee/Y5-report.md.

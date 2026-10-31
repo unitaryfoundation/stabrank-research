@@ -7,7 +7,7 @@ status: stated
 priority: parked
 date: 2026-10-03
 round: attacks/round24-k5
-uses: [S0001, S0004, S0040, S0042]
+uses: [S0001, S0004, S0040, S4233]
 assumes: [S0066]
 concludes: [S0023]
 related: [S0046, S0059]
@@ -34,3 +34,4 @@ Reduction card, not proved to ledger standard. Route 05 of round 24 states it as
 
 - 2026-10-03 card created as `stated`: the source proof rests on an unrefereed theorem without a card.
 - 2026-10-12 parked by the coordinator (ledger review), together with [[S0066]]: the reduction has no proof attached; unpark when one is written.
+- 2026-10-31 Fixed $k=5$, so the transfer stands in S4233; card stays stated for its own reason; attacks/round36-referee/Y7-report.md.

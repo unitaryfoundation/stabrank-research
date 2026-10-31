@@ -3,14 +3,14 @@ id: S3772
 aliases: [S3772]
 kind: theorem
 title: quarter-hull nonvanishing on every parity sub-hull of an active deep 3-cell
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S3761, S3762, S3771]
 related: [S2981, S3382, S3460, S3773]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N30.md]
 superseded_by:
 tags: [project-b, deep-cells, parity-sub-hull, reed-muller]
 statement_sha: 77221e6ca44d660a
@@ -38,3 +38,4 @@ For a 3-cell outside the depth pattern here, S3773 gives the same size bound wit
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the quarter-hull clause of S2981(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Correct. On $\{\hat q_{1j_*}=0\}$ the values of $\Theta$ are nonzero by valuations in all depth patterns; S3762 transfers this to $g_T^H$; degree-2 Reed-Muller distance, trivial at $d\le1$. |

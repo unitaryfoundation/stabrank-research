@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0144, S0165, S0381, S0662, S0663, S0921, S1545, S1680, S1683, S2180]
+uses: [S0144, S0662, S0663, S0921, S1680, S1683, S0373, S4181, S4254]
 related: [S1322, S1546, S2181, S2182, S2280, S2281, S2282, S2283]
 proofs: [attacks/round30-structure/26-general-lossless-lifts.md]
 referees: [attacks/round30-structure/31-referee26-off-support-lifts.md]
@@ -46,3 +46,7 @@ Proved in `attacks/round30-structure/26-general-lossless-lifts.md` (Theorem 4.1,
 
 - 2026-10-14 created in round 30 by Agent 5 (Route 26).
 - 2026-10-14 refereed with parameter/atom notes by round 30 route 31 (attacks/round30-structure/31-referee26-off-support-lifts.md Section 1.5); support-preservation hypothesis eliminated in S2280-S2283. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Gap. Clause 1's Parseval step is reversed: it yields $\sum c\le\sum c^2$, always true. Every lift through $\mathbf 1_k$ meets the norm hypothesis. Sealed $M=2L+4$ contradicts the $4L+2$ listed basis at $L\ge2$. |
+- 2026-10-31 Per attacks/round36-referee/referee-N68.md, fibres of stabilizer states need S0373 and pair depth needs S4181; S0381 and S1545 are never invoked, and S0165 is left to the repair agents.
+- 2026-10-31 Edge S0165 dropped: never invoked, as referee N68 records; the citation of S0165(1) is a wrong label; see attacks/round36-referee/Y5-report.md.
+- 2026-10-31 The parenthesis on support-preserving lifts needs only the shift map, kept in S4254. Verdict Gap stands; no one-line repair, so no successor. attacks/round36-referee/Y9-report.md.

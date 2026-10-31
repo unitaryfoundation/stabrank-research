@@ -2,10 +2,10 @@
 id: S2562
 kind: theorem
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: high
 tags: [dicke, affine-flats, column-multiplicity, free-subcube, swap-class, origin-avoiding, distance-3-code]
-uses: [S0047, S0740, S1640, S1642, S2560, S2561]
+uses: [S1640, S2560]
 related: [S1641, S2565, S2567, S2569]
 created: 2026-10-22
 updated: 2026-10-22
@@ -44,3 +44,8 @@ Since $\frac{m-1}{2} + \frac{1}{m} \le \frac{k-1}{2} + \frac{1}{k}$ for all $1 \
 **Part 2:** Immediate from Part 1 since $\mathbf{1}_{0 \in A} = 0$ when $0 \notin A$.
 
 **Part 3:** If $0 \in A$ and $s_{\max}(A) \le 1$, then $A_{\mathrm{rest}} = \bar{A}_0$ is a linear subspace of dimension $d_{\mathrm{rest}} = d - s_0(A)$ with minimum nonzero weight $\ge 3$ by [[S2560]](1). Thus $|A_{\mathrm{rest}} \cap \Lambda_1| = |A_{\mathrm{rest}} \cap \Lambda_2| = 0$ (killing $j = k - 1$ and $j = k - 2$), and for $m = k - j \ge 3$, [[S0740]] gives $|A_{\mathrm{rest}} \cap \Lambda_m| \le D_{m-1}(d_{\mathrm{rest}}) + \frac{1}{m}\binom{d_{\mathrm{rest}}}{m-1} \le \frac{4}{3} D_{m-1}(d_{\mathrm{rest}})$. Summing over $0 \le j \le k - 3$ via Vandermonde convolution gives $\sum_{j=0}^{k-3} \binom{s_0(A)}{j} \frac{4}{3} D_{k-1-j}(d - s_0(A)) \le \frac{4}{3} D_{k-1}(d)$. $\blacksquare$
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Minor. Coefficient $\frac{m-1}2+\frac1m$ comes from the middle term of S1640(b); the route covers $d_{\mathrm{rest}}<m$. Part 3 needs the last clause of S1640(b), not S0740. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: never validly invoked; S1640 and S2560 carry the proof (attacks/round36-referee/referee-N04.md).

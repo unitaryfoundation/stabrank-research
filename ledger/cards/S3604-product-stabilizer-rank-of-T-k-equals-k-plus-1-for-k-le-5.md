@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S0011, S3605]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#4-the-product-stabilizer-rank-of-totimes-k-for-kle5-s3604-and-the-data-for-6le-kle10-s3605]
-referees: [attacks/round33-xenon/02-referee-01.md]
+referees: [attacks/round33-xenon/02-referee-01.md, attacks/round36-referee/referee-N108.md]
 superseded_by:
 tags: [T-state, product-rank, exact-value, Vandermonde, round33, xenon]
 statement_sha: 1ecd7183b91d9753
@@ -35,3 +35,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 4 (proof); attacks/round
 
 - 2026-10-27 created in round 33 (xenon); proof written by the coordinator from the two ingredients used informally in the sibling repository.
 - 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct with remark; the requested Description wording fix applied, Statement untouched); status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N108.md`): Correct. $W_1=2$; floor gives $W_k\ge k+1$; $k+1\le6$ distinct-slope powers span $\mathrm{Sym}^k$. Numerics $1.431$, $0.263$, $0.517$ rechecked. |

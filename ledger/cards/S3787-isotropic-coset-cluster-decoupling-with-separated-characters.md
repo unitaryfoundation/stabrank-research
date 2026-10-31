@@ -3,7 +3,7 @@ id: S3787
 aliases: [S3787]
 kind: proposition
 title: Isotropic coset cluster decoupling when the cluster characters stay distinct on every coset
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2461, S2466, S2904, S3224, S2164, S2262]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, single-flat, isotropic-coset, cluster-decoupling]
 lean:
@@ -45,3 +45,4 @@ Whether the $a_{\max}$ inequality of S2461(2) survives without (H) is open: R02'
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2461, S2466(3).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. (H) gives one character per class on each coset; S0424 on $U$ (rechecked by a subgroup-averaging argument) gives $\varpi^{e_U}t_\alpha(x_C)\in R$; a sign moves it along the coset. |

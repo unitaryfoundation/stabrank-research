@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S2880, S3021, S3886, S3797]
+uses: [S0001, S2880, S3886, S3797, S4119]
 assumes: []
 concludes: []
 related: [S3028, S3024]
@@ -41,3 +41,4 @@ Proof: a phantom step is core-regular, since the deep sum equals minus a shallow
 
 - 2026-10-30 created in round 35 by agent W2-F, corrected form of S3028(2).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: the proof needs only a chain of coordinate subcubes, not the cascade of S2886; S2883 was notation.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: the phantom step uses clauses of S3021 that stand in S4119.

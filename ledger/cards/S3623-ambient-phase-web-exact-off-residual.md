@@ -3,7 +3,7 @@ id: S3623
 aliases: [S3623]
 kind: theorem
 title: Ambient phase web at levels 3 to mu_0 equals the layer on all of F_2^n off the residual, for every atom selection
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3262, S3263, S3000, S2941, S2942, S3260]
 proofs: [attacks/round35-repair/succ-01-note.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N15.md]
 superseded_by:
 tags: [round35, ambient-subflat, zero-crosstalk, telescoping, exactness]
 lean:
@@ -44,3 +44,4 @@ The number of pieces is irrelevant to the closure: S3621 charges no high piece. 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of S3262 and S3263.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. At $x\notin E$ the total coefficient of $\tau_l(x)$ telescopes to $f_{l,J,a_0}$; cases $\lvert J\rvert\le2$ and $\ge3$ both checked at off-layer points; depth clause is ultrametric induction with S2343(2). |

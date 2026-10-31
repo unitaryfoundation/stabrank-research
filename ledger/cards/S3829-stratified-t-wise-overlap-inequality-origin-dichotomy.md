@@ -3,7 +3,7 @@ id: S3829
 aliases: [S3829]
 kind: theorem
 title: Stratified t-wise overlap inequality on Ov_mu(H_deep) cap Lambda_k under the three-part origin dichotomy
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2726, S3830, S3831]
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
-referees: []
+referees: [attacks/round36-referee/referee-N31.md]
 superseded_by:
 tags: [dicke, high-deep-locus, overlap, origin-dichotomy, successor]
 lean:
@@ -43,3 +43,4 @@ Route 22, Theorem 6.1(1). Checked by `attacks/round35-repair/referee-R06.md`.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2726, clause 1.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Correct. Double count, S2722(2),(3) on each $A_T$, and S2725(2) for the "Moreover". Summands are non-negative, so the restriction to $A_T\cap Y\ne\emptyset$ holds. |

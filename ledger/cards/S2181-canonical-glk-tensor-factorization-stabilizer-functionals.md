@@ -3,7 +3,7 @@ id: S2181
 aliases: [S2181]
 kind: theorem
 title: Canonical GL_k(F_2) Tensor Factorization of Stabilizer Functionals and Factored-Contraction Descent
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
@@ -11,7 +11,7 @@ uses: [S0144, S1320, S1680, S1681, S1684]
 related: [S1322, S1546, S2180, S2182, S2183]
 proofs: [attacks/round30-structure/26-general-lossless-lifts.md]
 referees: [attacks/round30-structure/31-referee26-off-support-lifts.md]
-superseded_by:
+superseded_by: S4193
 tags: [lossless-lift, ancilla-contraction, functional-classification, subspace-quotient, tensor-factorization, round30]
 statement_sha: 62c2b935a5fa777c
 ---
@@ -44,7 +44,11 @@ Proved in `attacks/round30-structure/26-general-lossless-lifts.md` (Theorem 2.1,
 
 **Referee Note (`31-referee26-off-support-lifts.md`):** The $k_0 = 2$ core $\varphi_{\mathrm{core}}(y_1,y_2) = (1,1,i,-i) = i^{y_1}(-1)^{y_1 y_2}$ factors further under the CNOT $(y_1,y_2) \mapsto (y_1 \oplus y_2, y_2) \in \mathrm{GL}_2(\mathbb{F}_2)$ into $(1,i) \otimes (1,-i)$. Thus every full-support stabilizer functional with $\ell \ne 0$ (as well as every functional for odd $k$) splits off a 1-ancilla tensor factor under $\mathrm{GL}_k(\mathbb{F}_2)$, and $(Z^{c_1}\otimes Z^{c_2})\varphi_{\mathrm{CZ}}$ are the only indecomposable 2-ancilla blocks.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N41.md`, under this card.
+
 ## History
 
 - 2026-10-14 created in round 30 by Agent 5 (Route 26).
 - 2026-10-14 refereed with CNOT factorization sharpening by round 30 route 31 (attacks/round30-structure/31-referee26-off-support-lifts.md Section 1.3). Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Wrong. $\varphi=(1,-1,-1,-1)$ is fixed by $\mathrm{GL}_2(\mathbb F_2)$ and is not in the list: the elliptic reduction is false. The odd-$k$ split and clause 2 stand, the latter with a corrected factor. |
+- 2026-10-30 Referee N41: $(1,-1,-1,-1)$ is fixed by $\mathrm{GL}_2$ and is not in the list; the factor $2^{k-j}$ is wrong. S4193 uses $\mathrm{AGL}_k\times\mu_4$. attacks/round36-referee/Y3-report.md.

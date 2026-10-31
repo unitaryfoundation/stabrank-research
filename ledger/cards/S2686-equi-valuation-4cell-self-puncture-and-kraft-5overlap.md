@@ -8,12 +8,12 @@ priority: normal
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S2142, S2240, S2342, S2400, S2404, S2680, S2683]
+uses: [S2680, S4122]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2405, S2684, S2687]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N07.md]
 superseded_by:
 tags: [equi-valuation-4cell, self-puncture, kraft-5-overlap, top-shell, parity-hyperplane, round31, wave2]
 statement_sha: e7cba6945cc57646
@@ -41,3 +41,5 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Minor. Direct from S2683 and Lemma 4.1; the hyperplane parenthetical needs $B_{q}$ read as polar form of $\tilde q$ (ledger convention). |
+- 2026-10-30 Round 36: needs S2683 clauses (1), (2), which stand; re-pointed to S4122, and uses trimmed per N07; attacks/round36-referee/Z5-report.md.

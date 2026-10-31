@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1546, S1542, S1544, S1682, S1330]
 proofs: [attacks/round30-structure/04-mixed-lifts.md]
-referees: [attacks/round30-structure/19-referee-04.md]
+referees: [attacks/round30-structure/19-referee-04.md, attacks/round36-referee/referee-N50.md]
 superseded_by:
 tags: [contraction, lift, 0/1-target, chain, round30]
 statement_sha: f01fbe4d8ab1c2dc
@@ -34,3 +34,4 @@ A lift-type-independent statement for one natural family: the Clifford images $\
 
 - 2026-10-10 created in round 30 by route 04.
 - 2026-10-10 refereed Correct after fix by round 30 route 19 (`attacks/round30-structure/19-referee-04.md` Section 5: (a), (b), the Gaussian-integer step and the chain connectivity re-derived). Statement fixed before first build: old "so no twist lift is lossless", new "so no twist lift contracts onto a vector with $\chi(c)=M$" (twist lifts of $0/1$ vectors such as $c\otimes\delta_0$ are lossless in the sense of [[S1321]]). `uses` + S0373, S0662. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. Parseval gives (a); Walsh inversion and Pauli-related slices give (b) with $c(x)\in\varpi^r\mu_4$ in $\mathbb Z[i]$; S0921 closes; $\dim V=4L+2$ for every two-strand chain. |

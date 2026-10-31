@@ -3,17 +3,17 @@ id: S2221
 aliases: [S2221]
 kind: theorem
 title: "Exact Real Smith Ceiling s_{\mathbb{R}}(8)=10, Real Single-Flat Bound for M=8, and Cell-Closure Bound for \mu \le 8"
-status: refereed
+status: deprecated
 priority: normal
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S2100, S2101, S2103, S2109, S2162, S2163]
+uses: [S2100, S2101, S2103, S2162, S2163, S0420, S0425]
 assumes: []
 concludes: []
-related: [S0131, S1908, S2107]
+related: [S0131, S1908, S2107, S4243]
 proofs: [attacks/round30-structure/28-referee25-general-mu-cells.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
-superseded_by: 
+superseded_by: S4243
 tags: [single-flat, cell-closure, real-stabilizer, smith-normal-form, M-8, mu-8, affine-phase-cell]
 lean:
 statement_sha: 464ea51025dda506
@@ -62,3 +62,8 @@ Applying `S2100`, `S2101`, and `S2103` completes the proof. $\square$
 
 - 2026-04-16: Created in Round 30 Route 28 (`attacks/round30-structure/28-referee25-general-mu-cells.md`).
 - 2026-10-30 round 35 flag, not independently checked: attacks/round35-repair/referee-X3.md reports an arithmetic slip $8=2\lceil\log_28\rceil$ in clause 3, the source of the $\mu_0=8$ claims.
+- 2026-10-30 round 36 flag, not chased: referee N14 reports the proof prose and scripts/r30_28_real_M8.py describe different sets, and the counts 294 and 454 belong to the script.
+- 2026-10-30 round 36 flag, not chased: referees N26 and N32 report that the proof of $v_2(d_8)\le5$ is an unchecked 'one checks', that '$4\mid d_j$ for $j\ge3$' is false, and that $\varpi^6L_V\subseteq L_{\mathrm{char}}(V)$ is on no card. See attacks/round36-referee/referee-N32.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N48.md`): Overclaimed. Clause 3 at $\mu=8$: proof reads $2\lceil\log_28\rceil$ as 8, it is 6, so only $r\le8$ is proved. Clause 1 true after repair; clause 2 rests on the script, not the text. |
+- 2026-10-31 Per attacks/round36-referee/referee-N48.md, the cited character factoring is not in S2109, and S0420, S0425 are needed for $M\le5$ because S2162(3) covers only $M=6,7$.
+- 2026-10-31 Overclaimed at $\mu=8$ (attacks/round36-referee/referee-N48.md): $2\lceil\log_28\rceil$ is 6, only 8 is proved; corrected in S4243; attacks/round36-referee/Y8-report.md.

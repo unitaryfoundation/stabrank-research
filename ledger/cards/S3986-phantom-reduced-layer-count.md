@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2420, S2621, S3970, S3971]
+uses: [S2621, S3970, S3971, S4090]
 assumes: []
 concludes: []
 related: [S3167, S2623]
@@ -37,3 +37,4 @@ The first inequality of S3167(1) is false (referee R18: Fourier expansion on hyp
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the second inequality of S3167(1).
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1) on each hull, which stands; re-pointed to S4090.

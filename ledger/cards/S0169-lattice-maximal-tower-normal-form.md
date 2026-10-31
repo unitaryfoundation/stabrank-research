@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0101, S0103, S0164, S0165]
+uses: [S0001, S0041, S0101, S0164, S4180, S4212]
 related: [S0107, S0106]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
-referees: [attacks/round28-amax/05-referee-r25-04.md]
+referees: [attacks/round28-amax/05-referee-r25-04.md, attacks/round36-referee/referee-N62.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, lattice]
 statement_sha: 7912a20093bf269f
@@ -32,3 +32,6 @@ Combines route 01's hereditary lattice-maximality with the carry recursion: afte
 
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct, round 28 route 05.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N62.md`): Correct. Every clause follows from S0101 (heredity), S4180 and S0165(2); integrality is sealed here. "Hence" must be read for this $B$, or for depth $e^{\min}(V,t)$ inside $V$. |
+- 2026-10-31 Edge S0165 re-pointed to S4212: only part (2) is used, unchanged; see attacks/round36-referee/Y5-report.md.

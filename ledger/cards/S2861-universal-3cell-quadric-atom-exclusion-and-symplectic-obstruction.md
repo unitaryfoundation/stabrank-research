@@ -3,18 +3,18 @@ id: S2861
 aliases: [S2861]
 kind: theorem
 title: Universal 3-cell quadric-atom exclusion and symplectic rank obstruction on 3-way intersections
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2241, S2242, S2340, S2341, S2342, S2400, S2401, S2402, S2403, S2860]
+uses: [S0001, S2240, S2242, S2342, S2400, S2401, S2402, S2403, S2860]
 assumes: []
 concludes: []
-related: [S2149, S2404, S2405]
+related: [S2149, S2404, S2405, S4152]
 proofs: [attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4152
 tags: [deep-3-cell, symplectic-rank-obstruction, quadric-atom, 4-overlap-forcing, isotropic-subflat, round31]
 statement_sha: 69a2222beb5153a2
 ---
@@ -39,6 +39,10 @@ Combines the 3-cell gap-confinement classification [[S2401]]–[[S2403]] with th
 
 Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Section 2 (Theorem 2.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N13.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 29.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N13.md`): Wrong. Clause 3 false: three deep pieces on $\mathbb F_2^4$, all points in $U_{\le T_*}$, give $A_{123}=C^{\mathrm{deep}}$ with $\ell_{12}=x_1$ non-constant. $C^{\mathrm{deep}}$ counts points of $U_{\le T_*}$. |
+- 2026-10-30 Clause 3 fails: three deep pieces on $\mathbb F_2^4$ (attacks/round36-referee/referee-N13.md); clauses 1, 2 and the repaired clause 3 are in S4152; attacks/round36-referee/Z8-report.md.

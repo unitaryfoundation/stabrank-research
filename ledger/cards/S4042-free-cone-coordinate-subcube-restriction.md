@@ -3,16 +3,16 @@ id: S4042
 aliases: [S4042]
 kind: theorem
 title: Free-cone coordinate subcube carries the exact smaller Dicke layer and promotes its closure to full support
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S0004, S1640, S2560, S2568, S2881]
+uses: [S0001, S0004, S2560]
 assumes: []
 concludes: []
 related: [S2884, S3888, S3223]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-4, attacks/round35-repair/referee-X2.md]
-referees: []
+referees: [attacks/round36-referee/referee-N89.md]
 superseded_by:
 tags: [round35, dicke, free-cone, coordinate-subcube, self-reduction]
 lean:
@@ -43,3 +43,7 @@ Proof: a point $(y,0)$ has weight $|y|$. A piece contains $\mathcal Q_T$ iff $0\
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-B, successor of S2884(1).
+- 2026-10-30 attacks/round36-referee/Z4-report.md: the proof uses S2560(1) and the weight of $(y,0)$; route 30 section 4 names S2568 only in a prose list.
+- 2026-10-30 Defines $F_{\mathrm{full}}$ itself and its proof never invokes S2881, attacks/round36-referee/Z9-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N89.md`): Correct. All three clauses follow from weight of $(y,0)$, $\mathcal Q_T\subseteq A_l$ iff $0\in A_l$ and $e_i\in\mathrm{dir}(A_l)$, and S2560(2); $A_{T\cup\{l\}}\ne\emptyset$ since $l$ meets $\mathcal Q_T$. |
+- 2026-10-31 Per attacks/round36-referee/referee-N89.md, S1640 is not needed directly and is reached only through S2560.

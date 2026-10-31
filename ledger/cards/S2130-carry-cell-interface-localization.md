@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0100, S0164, S0165, S2100, S2120, S2122, S2124]
+uses: [S0100, S0164, S2100, S2120, S4190, S4252]
 assumes: []
 concludes: []
-related: [S2125, S2131]
+related: [S2125, S2131, S4212]
 proofs: [attacks/round30-structure/23-cell-01-rank.md]
 referees: [attacks/round30-structure/27-referee23-poset-01-depth.md]
 superseded_by:
@@ -40,3 +40,6 @@ Theorem 3.1 of `attacks/round30-structure/23-cell-01-rank.md`. Shows that for $j
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.8): carry cell interface localization verified. Status set to refereed.
+- 2026-10-30 Clause 2 needs rank 1 at depth at least 3 and (1a), (1b), kept in S4190. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 Edge S0165 dropped: proof splits $\sum g_ls_l=\varpi^et$; the carry is S0164's, S0165 is a label; see attacks/round36-referee/Y5-report.md.
+- 2026-10-31 Clause 2 needs T = K_T and the preamble, both kept in S4252. attacks/round36-referee/Y9-report.md.

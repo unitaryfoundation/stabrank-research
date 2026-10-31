@@ -10,7 +10,7 @@ round: attacks/round26-towers
 uses: [S0100, S0101, S0423, S0125]
 related: [S0131, S0106, S0127, S0135, S0384]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
-referees: [attacks/round29-depth/25-referee-wave.md]
+referees: [attacks/round29-depth/25-referee-wave.md, attacks/round36-referee/referee-N36.md]
 superseded_by:
 tags: [exact, 2-adic, single-flat, log-bound, fourier]
 statement_sha: e02278b377acbb75
@@ -34,3 +34,4 @@ A logarithmic upper bound for a natural class containing every known extremal ex
 
 - 2026-10-05 created in round 26 by agent 04 (route 04).
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 3): random-$L$ count, the character computation and the general coset form re-derived; Description notes that independence is automatic; [[S0125]] (refereed) moved from `related` to `uses`, since the equality clause of the Statement is its $a_{\max}(V_2^{\otimes m})=2m$. Tightness checked on $V_2^{\otimes2}$ (own computation, $a_{\max}=4$); 120 random full-image families on $\mathbb F_2^5$ ($r=3$, $M=2..8$) never exceed $2\lceil\log_2M\rceil$ for the exponent of $L_V/L_B$, tight at $M=2,4,8$ (`scripts/r29_25_flat.py 120 5`). Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N36.md`): Minor. Random $L$, the character computation, the coset form and tightness all check. Route omits independence, which S0423 assumes; the card's Description supplies it in one line. |

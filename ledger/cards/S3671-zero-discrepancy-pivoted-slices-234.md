@@ -3,16 +3,16 @@ id: S3671
 aliases: [S3671]
 kind: theorem
 title: Class-pivot shifts reproduce the layer indicator on 2-cells, pivoted slices, stars and coherent slices
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2240, S2342, S2952, S3662, S3663, S3667, S3668, S3670]
+uses: [S2240, S2342, S2952, S3662, S3663, S3667, S3668, S3670, S3660, S3664]
 assumes: []
 concludes: []
 related: [S3330, S3080]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-5, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-41]
-referees: []
+referees: [attacks/round36-referee/referee-N73.md]
 superseded_by:
 tags: [round35, unit-pivot, 234-hypergraph, forest-collapse, zero-discrepancy]
 lean:
@@ -45,3 +45,5 @@ This is a local statement: points outside the listed slices are not claimed. In 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3330.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. Off $U_{\le T_*}$ the gap is $-\sum_{l \in H} d_l s_l(x)$. All four items reduce to deep active set exact, then S2342(2), span annihilation, S3663, S3667. |
+- 2026-10-31 Per attacks/round36-referee/referee-N73.md, sealed items 3 and 4 name these cards, which are now reached only through S3663 and S3667.

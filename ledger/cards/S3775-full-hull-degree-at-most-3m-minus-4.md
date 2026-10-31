@@ -3,14 +3,14 @@ id: S3775
 aliases: [S3775]
 kind: theorem
 title: nonvanishing indicator on the full hull of an active m-cell has degree at most 3m-4
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2620, S3760, S3774]
 related: [S2980, S2981, S2985, S3769]
 proofs: [attacks/round35-repair/recard-35-report.md#6-4]
-referees: []
+referees: [attacks/round36-referee/referee-N18.md]
 superseded_by:
 tags: [project-b, parity-sub-hull, reed-muller]
 statement_sha: 63bd4ba701314d74
@@ -33,3 +33,4 @@ If [[S3774]](1) holds, $D_T^*=0$. Otherwise take $S$ from [[S3774]](2) and apply
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35. Supplies a proof of the $D_T^*\le3m-4$ clause of S2981(1), which route 35 does not prove.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. Identification of forms in S2620 recomputed; the even relation drops $r_{\lambda,\mathrm{rel}}$ to $m-2$ at $\rho=m$; S2620(1) bound rederived by hand. |

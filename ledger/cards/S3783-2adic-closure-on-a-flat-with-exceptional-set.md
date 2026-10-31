@@ -3,16 +3,16 @@ id: S3783
 aliases: [S3783]
 kind: theorem
 title: 2-adic closure on an affine flat with an exceptional set
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S0052, S0100]
+uses: [S0041, S0047, S0100, S4170]
 assumes: []
 concludes: []
 related: [S2363, S3620, S3621, S2883, S3021]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-3, attacks/round31-argon/04-telescoping-block-elimination-dicke.md#thm-41]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, 2-adic, closure, ax-mceliece, affine-flats]
 lean:
@@ -45,3 +45,5 @@ The zero-loss restriction clause of S2363(1) needs no card: multiplying the iden
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2363(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. Isolation with at most $a$ forms, pairing, and Ax-McEliece at $k\ge2$ all recheck, including negative $\dim A_s-a$ and empty $A_s\cap W$. Layer corollary follows from monomial separation. |
+- 2026-10-30 $k\ge2$: the Gauss-sum lemma is S4170(1); attacks/round36-referee/Y1-report.md.

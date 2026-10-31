@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S2240, S2242, S2340, S2342, S2400, S2401, S2403, S2680]
+uses: [S2342, S2680]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149, S2402, S2404, S2682, S2685, S2687]
+related: [S0023, S0045, S0351, S0622, S2149, S2402, S2404, S2682, S2685, S2687, S4080]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N07.md]
 superseded_by:
 tags: [delta-1, parity-hyperplane, self-puncture, 3-cell-confinement, kraft-4-overlap, codimension-drop, round31, wave2]
 statement_sha: fb1e0565ab3fecf9
@@ -48,3 +48,6 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 20.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Minor. All clauses proved; at $e_1=e_{\mathrm{sh}}+2$ the citation of S2342(2) in (4) does not apply, repaired in one line by the mod $\varpi^2$ congruence. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: proof is direct (attacks/round36-referee/referee-N07.md). Its sign lock (4c) agrees with S4080(4b), not with the swapped sealed S2401 form.
+- 2026-10-30 Round 36: uses trimmed per referee N07; attacks/round36-referee/Z5-report.md.

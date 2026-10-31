@@ -3,14 +3,14 @@ id: S3866
 aliases: [S3866]
 kind: lemma
 title: double codimension drop along chains of cell hulls
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2842, S3760]
+uses: [S3760, S4156]
 related: [S2983, S3387]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-41]
-referees: []
+referees: [attacks/round36-referee/referee-N93.md]
 superseded_by:
 tags: [project-b, hull-chains, codim-2]
 statement_sha: e707a196526333a3
@@ -35,3 +35,5 @@ S3387 is the one card that cites S2983 by clause, and the clause is this one.
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2983(2).
+- 2026-10-30 Uses S2842(2) with $E_j$ off the layer, which S4156(2) covers as written; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N93.md`): Correct. $E_j$ misses $A_l$ for $l\in T_{j+1}\setminus T_j$, $F_j\cap A_l\ne\emptyset$, so S4156(2) gives codimension $\ge2$ at each step; sum over $j$. |

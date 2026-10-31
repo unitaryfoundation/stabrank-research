@@ -3,7 +3,7 @@ id: S2440
 aliases: [S2440]
 kind: theorem
 title: universal pivot-coordinate bound C_k <= (3 + 2 sqrt 2)^k and the exact exponential phase transition of Dicke stabilizer fidelity F_S(D^n_k)
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S0032, S0063, S0310, S2301, S2305]
 proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md]
 referees: []
-superseded_by:
+superseded_by: S4300
 tags: [Dicke, fidelity, phase-transition, pivot-coordinates, round31]
 lean:
 statement_sha: a5f98aa2b52d26fc
@@ -34,7 +34,11 @@ Establishes the universal closed-form upper bound $C_k\le(3+2\sqrt2)^k$ on the D
 
 `attacks/round31-argon/08-dicke-extent-subcube-projections.md` Section 1 (Theorem 1.1); verified numerically in `scripts/r31_08_dicke_extent_check.py`.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N122.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 08.
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: S0348 re-pointed to S3796, where only the range changes, to $n\ge3$.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Wrong. Last inequality of (2): the min is proved only for $c\ge1-1/\sqrt2$. At $n=8,k=1$ it gives $F_S\le0.2027$, but the card's own lower bound and S3796 give $9/32$. |
+- 2026-10-31 Last inequality of (2) is false below $c^*$: $n=8$, $k=1$ gives $F_S\le0.2027<9/32$ (attacks/round36-referee/referee-N122.md); what stands is S4300, see attacks/round36-referee/Y14-report.md.

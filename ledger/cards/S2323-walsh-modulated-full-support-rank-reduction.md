@@ -3,17 +3,17 @@ id: S2323
 aliases: [S2323]
 kind: theorem
 title: Walsh-modulated full-support rank equivalence and single-flat Smith depth bound on H_u^(x n) D t
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0100, S0420, S2322]
 assumes: []
 concludes: []
-related: [S0004, S0684, S0685, S0820, S1481, S1485, S2107, S2320, S2324]
+related: [S0004, S0684, S0685, S0820, S1481, S1485, S2107, S2320, S2324, S4260]
 proofs: [attacks/round31-argon/02-diagonal-clifford-full-support.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4260
 tags: [walsh-hadamard, full-support, single-flat, smith-normal-form, 2-adic, round31]
 statement_sha: 0293e6b8c898d71c
 ---
@@ -40,6 +40,10 @@ Connects the Diagonal-Clifford Simultaneous Full-Support Reduction [[S2322]] to 
 
 - Proved in `attacks/round31-argon/02-diagonal-clifford-full-support.md` Sections 2.1–2.3 (Theorem 2.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N65.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 02.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N65.md`): Wrong. Clause 1 says every $\psi$. At $\psi=0$, $\chi(0)=0$ but the left side is at least $1/2$. Degenerate: the proof needs $k\ge1$. One-word fix; everything else holds. |
+- 2026-10-31 Clause 1 fails only at $\psi=0$ (referee N65); S4260 is the same text for nonzero $\psi$; see attacks/round36-referee/Y10-report.md.

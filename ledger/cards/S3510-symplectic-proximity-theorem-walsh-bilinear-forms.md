@@ -3,7 +3,7 @@ id: S3510
 title: Symplectic proximity theorem for Walsh bilinear forms of overlapping computational-basis flats
 kind: theorem
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
 priority: high
 tags: [stabilizer-rank, symplectic, walsh-hadamard, qup, outside-protrusion]
 uses: [S3507]
@@ -30,3 +30,4 @@ Let $\mathcal{Z}_0 := \{z \in \mathbb{F}_2^n : M^{(1)} z \in W \text{ and } M^{(
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: clean proof via $Z_0$ and two test-vector identities verified
 - 2026-10-29 spurious `uses` entries removed: S2320 (referee review: not used by the proof).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Correct. Duality on $\mathcal Z_0$ gives $z^T(M^{(1)}-M^{(2)})z'=u_1^T(Q_2-Q_1)u_2'$ with $u_1,u_2'\in W$; rank at most $r_{12}+2\,\mathrm{codim}\,\mathcal Z_0$. Full-rank case is the inverse-difference identity. |

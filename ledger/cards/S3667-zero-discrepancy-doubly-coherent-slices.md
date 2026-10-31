@@ -3,7 +3,7 @@ id: S3667
 aliases: [S3667]
 kind: lemma
 title: Zero shift discrepancy on doubly coherent Type 2+2 and Type 4 slices
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3328, S3089]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-4, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-32]
-referees: []
+referees: [attacks/round36-referee/referee-N21.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus2, type-4, congruence-class]
 lean:
@@ -36,3 +36,4 @@ Proof: by S3664(2), $\zeta_1 = -1$ and $l_1 \equiv_{\mathrm{sh}} l_2$, so $d_{l_
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3328.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. S3664(2) gives $\zeta_1 = -1$, $l_1 \equiv_{\mathrm{sh}} l_2$; lower pair cancels the same way if $e_3 \ge e_{\mathrm{sh}} + 3$, and has $d = 0$ otherwise. |

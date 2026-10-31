@@ -10,7 +10,7 @@ round: attacks/round26-towers
 uses: [S0100, S0101, S0120]
 related: [S0126, S0127, S0240, S0424, S0131]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
-referees: [attacks/round29-depth/25-referee-wave.md]
+referees: [attacks/round29-depth/25-referee-wave.md, attacks/round36-referee/referee-N36.md]
 superseded_by:
 tags: [exact, 2-adic, single-flat, certificate]
 statement_sha: 1e3f2d75b6e245c1
@@ -32,3 +32,4 @@ The functional $\psi(f)=\sum_y\overline{\tau_l(x_y)}f(x_y)$ kills every $\tau_{l
 
 - 2026-10-05 created in round 26 by agent 04 (route 04).
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 3): $\psi(\tau_{l'})=2^k\delta_{ll'}$ (for $l'=l$ the hypothesis holds with $\gamma_l=1$, $\alpha_l=0$), integrality of $\psi(t)$, and the step to $\varpi^{2k}L_V\subseteq L_B$ re-derived. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N36.md`): Correct. $\psi(\tau_{l'})=2^k\delta_{ll'}$ and $\psi(t)\in R$; the second clause is $\varpi^{2k}L_V\subseteq L_B$. |

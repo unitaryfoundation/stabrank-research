@@ -10,7 +10,7 @@ tags: ["lossless-lifts", "two-strand-chain", "no-deep-lifts", "S1322", "S1546"]
 uses: [S2282, S3528, S3532, S3533, S3534]
 title: Unconditional exclusion / lossiness of k-ancilla lifts of deep two-strand chain targets in the non-degenerate cascade regime
 proofs: [attacks/round32-krypton/14-loopy-poset-01-depth-s0925-and-lifts-s1322.md]
-superseded_by: S3732
+superseded_by: S4295
 statement_sha: 6acdecd9af5a63da
 related: [S1322, S1546, S2508]
 ---

@@ -3,15 +3,15 @@ id: S0183
 aliases: [S0183]
 kind: theorem
 title: a_max(V) <= 2 for every stabilizer-spanned V of dimension <= 3; e_min(t) <= 2 for chi(t) <= 3
-status: refereed
+status: refuted
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0100, S0110, S0184]
+uses: [S0001, S0041, S0100, S0184, S4181]
 related: [S0205, S0122, S0055, S0057, S0056, S0421, S0584]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
 referees: [attacks/round29-depth/24-referee-r25-05.md]
-superseded_by:
+superseded_by: S4220
 tags: [exact, 2-adic, exchange, rank-3, lattice]
 statement_sha: a958df14a0790db2
 ---
@@ -32,7 +32,12 @@ Presented depth $\ge3$ occurs only in (b') with the ratio $\tau=\bar\tau_1\tau_2
 
 Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0183). Random check `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floor 6 scripts/r29_24_rank3.py 6000 7` (log `attacks/round29-depth/logs/r29_24_rank3.log`): 3922 independent 3-dim stabilizer spans on 3 to 5 qubits, biased to the four shapes of [[S0184]], all with $a_{\max}\le2$; presented depth up to $4$ (only in (b')); all 892 spans with presented depth $\ge3$ are (T1), (T2) or (b') with ratio constant off $A_3$. Example 2.2 exactly: $L_V/L_B$ exponents $[0,0,4]$, $L_V/L_S$ exponents $[0,0,2]$, $7$ rays (`scripts/r29_24_rank2.py`).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N59.md`, under this card.
+
 ## History
 
 - 2026-10-02 created in round 25 by agent 05.
 - 2026-10-10 refereed Correct after fixes by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): every case of the route's Theorem 2.1 re-derived ((H), ($\Delta$) by Cramer, (b') codimension analysis, (c) lattice computation mod $2$); the bound $a_{\max}\le2$ and "one pair exchange suffices" are correct. Fix: the Statement's list of exchange kinds is descriptive and does not literally cover the real (b') cases of codimension 2 (quarter instead of twisted half); the exact list is in the Description. Statement unchanged. Status set to refereed.
+- 2026-10-30 Edge S0110 re-pointed to S4181: only depth at most 2 in the pair is used, in every same-flat case; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Wrong. Depth bounds hold, but the sealed exchange list fails: an explicit 4-qubit $V$ has presented depth 4 and exactly five rays, with no Pauli pair, no $\{\tau s,\bar\tau s\}$ pair and no half of any kind. |
+- 2026-10-31 Exchange list false: attacks/round36-referee/referee-N59.md has a 4-qubit span needing a quarter. Bounds stand in S4220; see attacks/round36-referee/Y6-report.md.

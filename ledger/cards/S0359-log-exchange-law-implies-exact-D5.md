@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-03
 round: attacks/round25-exchange
-uses: [S0001, S0004, S0100, S0150, S0151, S0155]
+uses: [S0001, S0004, S0100, S0150, S0151, S4211]
 assumes: [S0157]
 concludes: [S0045]
 related: [S0156, S0358]
@@ -33,3 +33,4 @@ Reduction card. Proof: a totally deep exchange-stable rank-attaining decompositi
 ## History
 
 - 2026-10-03 card created; instance of the log clause of S0155.
+- 2026-10-31 Edge S0155 re-pointed to S4211: only the log clause is used, at $f\ge0$; see attacks/round36-referee/Y5-report.md.

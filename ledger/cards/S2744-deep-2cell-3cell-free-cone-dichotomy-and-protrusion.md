@@ -3,7 +3,7 @@ id: S2744
 aliases: [S2744]
 kind: theorem
 title: "Deep 2-cell and 3-cell free-cone dichotomy and polynomial degree-2 Reed-Muller protrusion on Q_0(A_T)"
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 created: 2026-10-22
@@ -15,6 +15,7 @@ uses: [S2242, S2401, S2403, S2560, S2562, S2566, S2568, S2740, S2741, S2742]
 related: [S2149, S2743]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, deep-2cell, deep-3cell, free-cone-dichotomy, reed-muller, kraft-sum-rule, round31]
+superseded_by: S4132
 statement_sha: f1723b10cc8bc999
 ---
 
@@ -39,6 +40,10 @@ Establishes the free-cone subcube counterpart of the deep 2-cell ([[S2566]]) and
 
 Proved in `attacks/round31-argon/23-lower-weight-shells-pinning.md` Section 5 (Theorem 5.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N08.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 23.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N08.md`): Wrong. The "or at $k=5$" equivalence fails: a quadric can vanish on $\Lambda_1\cup\Lambda_2$ with $P(0)=1$. Explicit decomposition on $\mathbb F_2^6$. All other clauses hold. |
+- 2026-10-30 Round 36 N08: the k=5 equivalence fails by an explicit decomposition on $F_2^6$; the rest stands in S4132; attacks/round36-referee/Z6-report.md.

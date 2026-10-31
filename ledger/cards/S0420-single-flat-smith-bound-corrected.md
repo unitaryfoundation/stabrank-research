@@ -10,7 +10,7 @@ round: attacks/round26-towers
 uses: [S0100, S0101, S0125]
 related: [S0131, S0106, S0103, S0135, S0110]
 proofs: [attacks/round26-towers/04-exchange-depth-growth.md]
-referees: [attacks/round29-depth/25-referee-wave.md]
+referees: [attacks/round29-depth/25-referee-wave.md, attacks/round36-referee/referee-N36.md]
 superseded_by:
 tags: [exact, 2-adic, single-flat, smith, correction]
 statement_sha: 270b052566ce4ad4
@@ -37,3 +37,4 @@ Review note 2026-10-06: [[S0135]] is deprecated (its displayed bound is wrong) a
 - 2026-10-05 created in round 26 by agent 04 (route 04). The coordinator / route 02 referee should decide whether [[S0135]] is to be deprecated with `superseded_by: S0420`.
 - 2026-10-06 coordinator review (round 26 close): S0135 moved from uses to related to avoid tainting by a deprecated card; the used clause is re-derived in the route file.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 3): monotonicity of the exponent in the row set, $d_1=1$, $v(d_k)\ge1$ (resp. $2$) for $k\ge2$, Hadamard with $2^{v(z)}\mid|z|^2$ re-derived; Description notes the $M=2$ failure of the old $\mu_4$ bound; [[S0125]] (refereed) moved from `related` to `uses` for the attainment and falsity clauses. Random check (`scripts/r29_25_flat.py 120 5`): $a_{\max}\le e_B\le v(d_M(N'))\le$ bound in every family, real and $\mu_4$, $M\le5$. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N36.md`): Minor. Exponent monotonicity, $d_1=1$, minors and Hadamard all check. The falsity of the old $\mu_4$ bound is absent from the route; the card's Description repairs it in one line ($M=2$, $V_2$). |

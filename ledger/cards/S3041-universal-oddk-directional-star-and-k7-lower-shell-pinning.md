@@ -9,7 +9,7 @@ created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-38
-uses: [S0047, S2241, S2402, S2560, S2562, S2568, S2724, S2740, S2741, S2742]
+uses: [S0047, S2241, S2560, S2562, S2724, S2740, S2741, S4130]
 related: [S0023, S0351, S0622, S2149, S3042, S3043, S3044, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
 tags: [dicke, z4-quadratic-phase, directional-star, origin-free-pinning, layer-3, layer-5, layer-7, round31]
@@ -52,3 +52,6 @@ Proved in `attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md`
 - 2026-10-22 created and proved in Round 31 Wave 3 by Agent 38.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Minor. All clauses re-derived, including both S2741 branches and the $k=7$ sign table. Only slip: "$k\ge1$" lists $k=1$, excluded by the preamble $k+1\ge4$. |
 - 2026-10-30 attacks/round35-repair/W2-F-report.md: S3040 entry dropped; route Theorem 2.1 rests on S2740, S2741, S2742, Lemma 1.1 is not invoked.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: route 38 Theorem 2.1 never invokes it; the proof rests on S2740, S2741, S2742.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: route 38 never cites S2568; $\mathcal Q_0(A_T)\subseteq A_T$ is S2560(1), already in uses.
+- 2026-10-30 Uses the setting and clause 2 at $k=3$ of S2742, which stand; re-pointed to S4130; attacks/round36-referee/Z6-report.md.

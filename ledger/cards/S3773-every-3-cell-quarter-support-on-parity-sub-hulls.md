@@ -3,14 +3,14 @@ id: S3773
 aliases: [S3773]
 kind: lemma
 title: quarter-hull support on parity sub-hulls of every active 3-cell without valuations
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S3761, S3762]
 related: [S2981, S2983, S2985, S3772]
 proofs: [attacks/round35-repair/recard-35-report.md#6-2]
-referees: []
+referees: [attacks/round36-referee/referee-N80.md]
 superseded_by:
 tags: [project-b, parity-sub-hull, reed-muller]
 statement_sha: bfd481d44e2c22ac
@@ -33,3 +33,4 @@ Put $A=c_{l_2}\zeta_{12}^*$, $B=c_{l_3}\zeta_{13}^*$, so the atom values of [[S3
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35 to cover the 3-cell clause of S2983(3) and S2985(1) outside the route's depth pattern.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Correct. Three choices of $\pi$ cover every case of the atom values of S3762; $\deg\pi\le2$, $\pi(x_0)=0$, Reed-Muller gives one quarter, also at $d\le1$. $P_T^{\ne0}$ is the nonzero indicator. |

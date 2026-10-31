@@ -3,7 +3,7 @@ id: S3668
 aliases: [S3668]
 kind: theorem
 title: Unit-pivot shift identity on coupled Type 2+2 and Type 4 branches with e_eff >= e_sh + 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3328, S3329, S3662]
 proofs: [attacks/round35-repair/succ-04-note.md#sec-4, attacks/round32-krypton/04-unit-pivot-234-hypergraph-forest-collapse-k5-k7.md#thm-32]
-referees: []
+referees: [attacks/round36-referee/referee-N73.md]
 superseded_by:
 tags: [round35, unit-pivot, 4-cell, type-2plus2, type-4, shift-identity]
 lean:
@@ -39,3 +39,4 @@ Proof: S3664 and S3665 give the phase relations; $L$ is $K$-linear with coeffici
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3328.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. Substitution from S3664 and S3665; $L(c) = \tilde{c}_T$; coefficients in $\mu_4$; final clause is S3664(2) with $e_1 \ge e_{\mathrm{sh}}+3$ so $\equiv_{\mathrm{sh}}$ is defined. |

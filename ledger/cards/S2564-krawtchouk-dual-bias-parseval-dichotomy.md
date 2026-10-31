@@ -1,12 +1,12 @@
 ---
 id: S2564
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [krawtchouk, fourier-analysis, dual-bias, column-classes, parseval, dicke, affine-flats]
-uses: [S0004, S1640, S1643, S2560, S2563]
-related: [S1644, S2561, S2562, S2569]
+uses: [S2560, S2563]
+related: [S1644, S2561, S2562, S2569, S4110]
 created: 2026-10-22
 updated: 2026-10-22
 author: round31-argon-14
@@ -14,6 +14,7 @@ title: "Krawtchouk dual-bias layer bound, Parseval column-class second moment, a
 proofs: [attacks/round31-argon/14-extremal-flats-krawtchouk-fanout.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 date: 2026-10-22
+superseded_by: S4110
 statement_sha: b76f2a15cdb7583e
 ---
 
@@ -51,3 +52,12 @@ Applying the triangle inequality and $|K_k(|h|; n)| \le B_k(|n - 2|h||; n)$ from
 **Part 3:** Using $\max_{b > \Delta} B_k(b; n) \le \binom{n}{k}$ and $\max_{0 \le b \le \Delta} B_k(b; n) \le \frac{\eta}{2}\binom{n}{k}$ in Part 2 gives
 $$\eta \binom{n}{k} \le |A \cap \Lambda_k| \le \frac{N_{>\Delta}(A_0^\perp) + 1}{2^{n-d}}\binom{n}{k} + \frac{\eta}{2}\binom{n}{k}.$$
 Dividing by $\binom{n}{k}$ yields $\frac{N_{>\Delta}(A_0^\perp) + 1}{2^{n-d}} \ge \frac{\eta}{2}$, i.e., $N_{>\Delta}(A_0^\perp) \ge \frac{\eta}{2} 2^{n-d} - 1$. If $n - d \ge \log_2(2/\eta)$, then $\frac{\eta}{2} 2^{n-d} > 1$ (since $N_{>\Delta}$ is an integer, $N_{>\Delta}(A_0^\perp) \ge 1$ whenever $2^{n-d} > 2/\eta$). Combining $N_{>\Delta}(A_0^\perp) \ge \frac{\eta}{2} 2^{n-d} - 1$ with Part 1 and $\sum_{v \in \mathbb{F}_2^{n-d}} s_v(A)^2 \le n \max_v s_v(A)$ completes the proof. $\blacksquare$
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N04.md`, under this card.
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Wrong. Parts 1, 2 hold. Part 3's chain needs $\frac\eta22^{n-d}-1>0$, false at $2^{n-d}=2/\eta$: odd-weight plane, $n=3,k=1,\eta=1,\Delta=1$. Boundary value only; $N_{>\Delta}\ge1$ survives. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Wrong in attacks/round36-referee/referee-N04.md; the chain in Part 3 fails at $2^{n-d}=2/\eta$, example $n=3$, $k=1$. Successor S4110 keeps Parts 1, 2 and corrects the boundary.

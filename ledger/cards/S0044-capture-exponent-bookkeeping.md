@@ -3,12 +3,13 @@ id: S0044
 aliases: [S0044]
 kind: lemma
 title: capture exponent a < k/2 gives superquadratic chi_delta(D^n_k)
-status: proved
+status: refereed
 date: 2026-09-27
 round: attacks/round23-capture
 uses: [S0004, S0040, S0041]
 proofs: [attacks/round23-capture/README.md]
 tags: [capture, Dicke]
+referees: [attacks/round36-referee/referee-N42.md]
 statement_sha: d8390143c9539d91
 ---
 
@@ -27,3 +28,4 @@ The bookkeeping behind rounds 23–24. At $k=5$ an exponent strictly below $5/2$
 ## History
 
 - 2026-10-02 card created (backfill of round 23).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N42.md`): Minor. Inequality is immediate from S0040. The pointer asserts, without proof, $\rho_k=O_k(1)$ and $a\ge1$; both repaired in three lines, with $C$, $\delta<1$ fixed as $n\to\infty$. |

@@ -6,7 +6,7 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0420, S0544, S2161, S2162]
+uses: [S0420, S0544, S2162]
 assumes: []
 concludes: []
 related: [S2107]
@@ -39,3 +39,4 @@ Let $\tau_1, \dots, \tau_M$ be $M$ linearly independent full-support quadratic p
 ## History
 
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R02.md`): Minor. All three clauses check. Only slip: neither $s_{\mathbb R}$ nor $s_{\mathbb R}(6)=6$ is in S0544 (they are in S2100); three-line derivation below. |
+- 2026-10-31 Neither the card's proof nor route 09 Theorem 2.2 invokes S2161; edge dropped; attacks/round36-referee/Y8-report.md.

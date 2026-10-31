@@ -13,7 +13,7 @@ concludes: []
 related: [S0426, S0131, S0544, S0424]
 proofs: [attacks/round28-amax/01-adversary.md#computation-25]
 referees: []
-superseded_by: S0941
+superseded_by: S1100
 tags: [exchange-depth, a-max, single-flat, thin-patterns, computation, round28]
 lean:
 statement_sha: 40eb0cd0d1edd9f5

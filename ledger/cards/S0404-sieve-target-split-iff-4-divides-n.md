@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0001, S0041, S0203, S0403]
+uses: [S0001, S0041, S0403, S4221]
 related: [S0209, S0405, S0182]
 proofs: [attacks/round26-towers/03-invariant-subwebs.md]
 referees: []
@@ -31,3 +31,4 @@ Route 03 of round 26, Prop 3.3. Both projections must be multiples of stabilizer
 ## History
 
 - 2026-10-05 created and proved in round 26 by route 03.
+- 2026-10-31 Edge S0203 re-pointed to S4221: the parenthetical equivalence uses the rank equalities and concatenation; see attacks/round36-referee/Y6-report.md.

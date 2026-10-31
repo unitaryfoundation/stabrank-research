@@ -3,7 +3,7 @@ id: S4031
 aliases: [S4031]
 kind: theorem
 title: Arbitrary-mu0 downward induction on flat-closed cells with corrected closed form
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2622, S2946, S3843, S4030]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md#thm-31, attacks/round35-repair/referee-X4.md]
-referees: []
+referees: [attacks/round36-referee/referee-N17.md]
 superseded_by:
 tags: [downward-induction, arbitrary-mu0, successor]
 lean:
@@ -46,3 +46,4 @@ The closed form of S2946 had the same slip, corrected in S3843. Cards that print
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-A as successor of clause 2 of S2622.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N17.md`): Minor. Closed form and both size cases check. Two repairs: $\mathrm{Ov}_{\mu_0+1}(H)$ is undefined in the setting (read "at least"), and the support form needs S2420(1), absent from `uses`. |

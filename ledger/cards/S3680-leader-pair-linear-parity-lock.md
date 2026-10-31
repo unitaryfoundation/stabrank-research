@@ -3,7 +3,7 @@ id: S3680
 aliases: [S3680]
 kind: theorem
 title: Linear parity lock on leader-pair m-cells at depth e_sh + 2
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3340, S3341, S3342, S2683, S2943]
 proofs: [attacks/round35-repair/succ-05a-note.md#lock]
-referees: []
+referees: [attacks/round36-referee/referee-N28.md]
 superseded_by:
 tags: [gaussian-integers, quadric-atoms, overlap-stratification, valuation-stratification, parity-lock]
 lean:
@@ -37,3 +37,4 @@ Note section 1. Route Thm 1.3(1) (`attacks/round32-krypton/05-symplectic-lagrang
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3342.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N28.md`): Correct. The S2240(1) balance reduced mod $\varpi^2$, using $e_1\ge e_{\mathrm{sh}}+2$, gives $(\ell_{12}+m_1)\varpi\equiv0$. Every term and the facts F1-F3 were rechecked on all four values of $\mu_4$. |

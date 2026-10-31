@@ -3,18 +3,19 @@ id: S2885
 aliases: [S2885]
 kind: theorem
 title: Even-swap parity subcube restriction and full-support promotion on large column equivalence classes
-status: refereed
+status: refuted
 priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S1640, S2560, S2568, S2881, S2882]
+uses: [S0001, S2560, S2568, S2882]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2562, S2567, S2884]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-4, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, parity-subcube, swap-class, column-multiplicity, full-support-promotion, round31]
+superseded_by: S4161
 statement_sha: 22181c972b14e7b6
 ---
 
@@ -35,6 +36,10 @@ Provides the swap-class counterpart of [[S2884]] for the second structural regim
 
 Proved in `attacks/round31-argon/30-telescoping-coset-hub-elimination.md` Section 4.2 (Theorem 4.2).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N14.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by Agent 30.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N14.md`): Wrong. Clause 1 link $\binom{s_v}{r_0}\le\binom{s_v}{k}$ fails: $k=4$, $s_v=6$, $r_0=3$ gives $20>15$ on a legal flat. The proof never argues it; everything else stands. |
+- 2026-10-30 Middle link of clause 1 false: $k=4$, $s_v=6$, $r_0=3$ gives $20>15$ (attacks/round36-referee/referee-N14.md); the rest stands as S4161, attacks/round36-referee/Z9-report.md.

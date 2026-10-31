@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S3501, S3502]
+uses: [S3502, S4284]
 assumes: []
 concludes: []
 related: [S3567, S3566, S2322]
@@ -44,3 +44,4 @@ Script `scripts/round32_krypton_audit.py`, Experiment 4; output table in route 1
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a restatement of S3567.
+- 2026-10-31 Round 36: items 2 and 3 use S3501(2), unchanged in S4284; re-pointed; attacks/round36-referee/Y12-report.md.

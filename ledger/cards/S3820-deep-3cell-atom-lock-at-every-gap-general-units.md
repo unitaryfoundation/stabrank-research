@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2240, S2401]
+uses: [S2240, S4080]
 assumes: []
 concludes: []
 related: [S2602, S2344, S2784, S2922]
@@ -41,3 +41,4 @@ Proof: `attacks/round35-repair/W2-C-note.md`, section S3820. Route 16 Lemma 2.1(
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2602.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: profile, now S4080(1). S4080(3) now also has its clause 2, so that claim of newness lapses.

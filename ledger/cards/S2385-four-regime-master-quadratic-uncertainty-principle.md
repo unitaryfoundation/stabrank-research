@@ -7,11 +7,11 @@ status: proved
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2382, S2384]
+uses: [S0001, S4271]
 assumes: []
 concludes: []
 related: [S1482, S1485, S1700, S1702]
-proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md]
+proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md, attacks/round36-referee/referee-N79.md]
 referees: []
 superseded_by:
 tags: [qup2, quadratic-uncertainty, sigma-bias, chevalley-warning, and-lower-bound, round31]
@@ -39,3 +39,6 @@ Proved in `attacks/round31-argon/05-qup2-warning-sigma-clustering.md` Section 3.
 ## History
 
 - 2026-10-22 created in round 31 by agent 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N79.md`): Gap. Route's "$s\ge n$ trivially" is false for large $n$ ($n=2000$); $12\sqrt{\cdot}$ reaches only the 288 constant of S2303. Sealed 144 needs the sharper estimate repaired in Notes. All $L^*$ clauses correct. |
+- 2026-10-31 Per attacks/round36-referee/referee-N79.md, S2384 is never invoked by the sealed text, since the route's item 3 is not in the sealed $L^*$.
+- 2026-10-31 Uses clauses kept in S4271; the constant 144 needs the repair in attacks/round36-referee/referee-N79.md, and the sealed text holds with it. attacks/round36-referee/Y11-report.md.

@@ -12,7 +12,7 @@ assumes: [S0828]
 concludes: [S0023]
 related: [S0633, S0359, S0360]
 proofs: [attacks/round29-depth/11-enlargement.md]
-referees: [attacks/round29-depth/18-referee-11.md]
+referees: [attacks/round29-depth/18-referee-11.md, attacks/round36-referee/referee-N55.md]
 superseded_by:
 tags: [reduction, relaxed, enlargement, log-law, round29]
 statement_sha: f744ed0c58f06b1b
@@ -34,3 +34,4 @@ No assumption on the goal is needed: $M=\chi(D^n_k)\le n^k$, so the law gives $V
 
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 refereed Correct by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 10): depth bound $e\le C_0(1+(k+1)\log_2n)+1$, $T=O_k(\log n)$, the solve for $M$ and the transfer at every $k$ re-derived. `uses` + S0101. Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. $e\le C_0(k+1)\log_2(2n)+1$, [[S0740]] at $T=\lceil\frac k2(e+3)\rceil+a_N$, exponent arithmetic and transfer all check. |

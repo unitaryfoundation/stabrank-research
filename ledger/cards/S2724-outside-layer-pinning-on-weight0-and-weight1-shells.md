@@ -5,7 +5,7 @@ kind: theorem
 status: refereed
 priority: high
 tags: [dicke, outside-layer-pinning, residue-field-parity, origin-containing, shifted-cone, kraft-sum-rule]
-uses: [S0052, S2140, S2240, S2400, S2560, S2720, S2721]
+uses: [S2140, S2240, S2400, S2560, S2720, S2721]
 related: [S2149, S2401, S2568, S2725, S2726, S2727]
 created: 2026-10-22
 updated: 2026-10-22
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md` 
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 22.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R06.md`): Minor. Every clause holds from S2240(1), S2400(1),(3); the proof omits the one-line evaluation at $0$, the min-codimension line and the top-shell corollary, all supplied below. |
+- 2026-10-30 Every clause is S2240(1), S2400 (R06); route 22 never cites S0052; attacks/round36-referee/Y1-report.md.

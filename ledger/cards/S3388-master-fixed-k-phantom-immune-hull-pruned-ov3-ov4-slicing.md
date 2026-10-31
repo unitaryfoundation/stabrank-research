@@ -7,7 +7,7 @@ status: stated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S3381, S3382, S3383, S3385, S3700, S3701, S3702, S3864, S3970, S3981, S3987, S4018, S4021, S4024, S3878, S3983, S3984, S3985]
+uses: [S3381, S3382, S3385, S3700, S3701, S3702, S3864, S3970, S3981, S3987, S4018, S4021, S4024, S3878, S3983, S3984, S3985, S4280]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S2802, S2805]
@@ -67,3 +67,4 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 - 2026-10-30 attacks/round35-repair/W2-L-report.md: S3205 maps to S4024, and the $b^*$ on $F_*(T)$ cited to S3205 is S4018, S4021.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2802 bullet is S3878, since a high in-layer hull lies in the full hull; S2805 is only in the Description. Stays stated.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: S3166 to S3983, S3984, S3985; S3386, S3387 dropped, refuted with no successor. Stays stated: the dimension bounds of (1), (2) have no proof; depths $e_{\mathrm{sh}}+3$, $+4$ missing.
+- 2026-10-31 Round 36: clause 2 needs only the hierarchies on $F_*(T,a)$, S3383(1)-(3), which stand; re-pointed to S4280; stays stated; attacks/round36-referee/Y12-report.md.

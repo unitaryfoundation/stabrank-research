@@ -3,17 +3,17 @@ id: S3383
 aliases: [S3383]
 kind: theorem
 title: Anchor-difference nullvector classification and degree-2 and degree-4 unit-modulus collapse on deep 4-cells
-status: proved
+status: refuted
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2341, S2342, S2400, S2420, S2620, S2621, S2683, S2842, S3381, S3761, S3762, S3760, S3861, S3970, S3971, S3987, S4019, S4020]
+uses: [S2341, S2342, S2400, S2620, S2621, S3381, S3761, S3762, S3760, S3861, S3970, S3971, S3987, S4019, S4020, S4156]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041]
+related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, S0041, S4122]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
-superseded_by:
+superseded_by: S4280
 tags: [dicke, deep-4-cell, nullvector-classification, unit-modulus-indicator, degree-collapse, ov4-pruning, round32]
 statement_sha: 5add4606746c2bc0
 ---
@@ -43,6 +43,8 @@ Applies the Universal Anchor-Difference Nullvector Law (`S3380`) and Ultrametric
 
 Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md` (Section 4, Theorem 4.1) and verified exhaustively across $3{,}328$ deep 4-cell configurations in `scripts/r32_07_unit_modulus_cascade_verify.py` (Suite 4).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N84.md`, under this card.
+
 ## History
 
 - 2026-10-26 created in round 32 (`krypton`) by Agent 07.
@@ -53,3 +55,8 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 - 2026-10-30 attacks/round35-repair/W2-L-report.md: (3)(a) needs S4019; sealed (4) has no proof against sealed S3203, and means route 46 Thm 4.2(2), which holds with the $\Phi_T$ of S4020.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; neither the card nor route 07's proof of it cites S2801.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 07 never cites S2906; edge dropped, status unchanged.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: route 07 of round 32 never cites S2420, and this card has no layer count; edge dropped.
+- 2026-10-30 Round 36: S2683 is named only for the hierarchies, which S4019 holds in full; edge dropped; attacks/round36-referee/Z5-report.md.
+- 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N84.md`): Wrong. Clause 4 fails with the sealed S3203 $\Phi_T$ in type II: an explicit decomposition with $e=(4,4,2,2)$ has $\Phi_T\equiv0$ and degree 6, another with $e=(3,3,1,1)$ degree 7. Clauses 1-3 stand. Clause 4 holds with S4020's
+- 2026-10-31 Round 36: clause 4 fails in type II with the sealed S3203 $\Phi_T$ (attacks/round36-referee/referee-N84.md); clauses 1-3 stand; successor S4280, see attacks/round36-referee/Y12-report.md.

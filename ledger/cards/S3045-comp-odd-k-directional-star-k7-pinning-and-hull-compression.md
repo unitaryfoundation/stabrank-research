@@ -9,7 +9,7 @@ created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 author: round31-argon-38
-uses: [S2740, S2741, S2742, S2820, S2821, S3041, S3042, S3896, S3897, S3898]
+uses: [S2740, S2741, S2820, S2821, S3041, S3042, S3896, S3897, S3898, S4130]
 related: [S0023, S0351, S0622, S2149, S2746, S2827]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md, scripts/r31_38_free_cone_global_elimination_check.py]
 tags: [dicke, computation, directional-star, lower-shell-pinning, lucas-degree, hull-swap-compression, round31]
@@ -38,3 +38,4 @@ Verified in `scripts/r31_38_free_cone_global_elimination_check.py` and documente
 - 2026-10-22 created and verified in Round 31 Wave 3 by Agent 38.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R13.md`): Minor. Read, not run; no stored log. Script tests each clause at stated sizes; all asserts forced by hand. Weak: one $q^\star$ per $k$; clause 4 is an $\mathbb F_2$ proxy. Header "$<80$ KiB" is exactly 80. |
 - 2026-10-30 attacks/round35-repair/W2-F-report.md: S3040 re-pointed to S3896, S3897, S3044 to S3898; clause 3 tests the Reed-Muller bound and Lucas formula, clause 4 tests S3044(1); verdict stands, Minor.
+- 2026-10-30 Clause 3 tests the degree-2 Reed-Muller step built on S2742(1), which stands; re-pointed to S4130; attacks/round36-referee/Z6-report.md.

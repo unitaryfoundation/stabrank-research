@@ -3,7 +3,7 @@ id: S3702
 aliases: [S3702]
 kind: theorem
 title: Branch-A valuation-mismatch exclusion of the top-pair bit on phantom subflats
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3384, S3700, S3701]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-3, attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md#thm-51]
-referees: []
+referees: [attacks/round36-referee/referee-N103.md]
 superseded_by:
 tags: [round35, dicke, phantom-immunity, top-pair, branch-a, valuation-mismatch]
 lean:
@@ -35,3 +35,4 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 3; it is the proof of 
 
 - 2026-10-30 created in round 35 by agent succ-07.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: replace S3160, S3164 by S3970, and S3380 by S3987 if S3380 is deprecated.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N103.md`): Correct. S3987(1) with S3381(1) gives $v_\varpi(g_T^H(x))=2-e_1$; the phantom identity transfers it to $S$; each of the three emptiness cases contradicts that finite value. |

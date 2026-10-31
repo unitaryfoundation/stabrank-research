@@ -3,7 +3,7 @@ id: S3928
 aliases: [S3928]
 kind: proposition
 title: Atom and shell lock of Type 2+1+1 deep 4-cells for every fourth depth, with extinction at gap at least 3 on linked leaders
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3089, S3660, S3661, S3664, S3667, S2683]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-3, attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md#thm-101]
-referees: []
+referees: [attacks/round36-referee/referee-N20.md]
 superseded_by:
 tags: [2-adic, 4-cell, type-2plus1plus1, shell-lock, successor]
 lean:
@@ -40,3 +40,4 @@ Proof. S2240(1) gives $t\in\varpi^{-e_{\mathrm{sh}}}R$ for the sum over $Q$. Sca
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3089 clause 2.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. Same reduction with a fourth term of valuation $>\delta_{13}$; $e_{l_3}>e_{l_4}$ and $e_{l_3}>e_{\mathrm{sh}}$ give the valuation; the "in particular" follows. |

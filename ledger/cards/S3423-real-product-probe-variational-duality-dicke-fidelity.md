@@ -2,12 +2,13 @@
 id: S3423
 title: Variational duality of real-amplitude product probes and Dicke stabilizer fidelity
 kind: proposition
-status: proved
+status: refereed
 priority: normal
-uses: [S2440, S2603]
+uses: [S2603, S4300]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
+referees: [attacks/round36-referee/referee-N102.md]
 statement_sha: b396956183a71ef8
 related: [S0001, S0004, S0040]
 ---
@@ -46,3 +47,5 @@ The function $g_0(p) := \frac{p+\sqrt{p(1-p)}}{1+2\sqrt{p(1-p)}}$ is strictly in
 ## History
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Minor: result verified; the displayed quadratic in the card has no real root Status unchanged.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N102.md`): Minor. Card's quadratic and perfect square are false: the equation is $(2p-1)(Zp-c^2)=0$, $Z=c^2+(1-c)^2$. The root $p=c^2/Z$ stands, so every sealed clause holds. |
+- 2026-10-31 The rate $\gamma$ of S2440(3) stands unchanged in S4300(3); attacks/round36-referee/Y14-report.md.

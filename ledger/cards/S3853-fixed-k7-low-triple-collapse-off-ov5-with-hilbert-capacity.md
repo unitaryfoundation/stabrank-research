@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S0052, S2401, S2940, S3840, S3844, S3846]
+uses: [S0041, S0047, S2940, S3840, S3844, S3846, S4080, S4170]
 assumes: []
 concludes: []
 related: [S2955, S2947, S2952, S3625, S3644, S0622]
@@ -36,3 +36,5 @@ Successor of clause 2 of S2955, with $D_7$ the true capacity and "unpaired" repl
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2955.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: at most two fibres per triple, from S4080(5).
+- 2026-10-30 $k=7$: the union form reruns S4170(3); attacks/round36-referee/Y1-report.md.

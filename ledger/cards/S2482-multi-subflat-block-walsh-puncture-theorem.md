@@ -7,7 +7,7 @@ status: proved
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S0423, S2100, S2164, S2165, S2220]
+uses: [S0100, S0423, S2100, S2220, S4192]
 assumes: []
 concludes: []
 related: [S1908, S2108, S2480, S2481, S2483]
@@ -43,3 +43,4 @@ Generalizes `S2220` from a single subflat puncture ($q = 1$) to arbitrary multi-
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
+- 2026-10-30 Needs the Gram identity, cited as S2164(2), which S2164 does not contain; S4192(2) states it exactly. attacks/round36-referee/Y3-report.md.

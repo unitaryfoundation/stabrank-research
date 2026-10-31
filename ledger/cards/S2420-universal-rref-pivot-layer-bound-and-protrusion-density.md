@@ -3,17 +3,17 @@ id: S2420
 aliases: [S2420]
 kind: lemma
 title: Universal RREF pivot coordinate bound on Dicke layer sections and outside-layer cell density
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0065, S2140]
 assumes: []
 concludes: []
-related: [S0708, S2141, S2143, S2240]
+related: [S0708, S2141, S2143, S2240, S4090]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#lem-11, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4090
 tags: [dicke, layer-section, rref-pivot, protrusion, outside-layer, venn-cell]
 statement_sha: e1a8ab0a1e9feb26
 ---
@@ -35,6 +35,10 @@ Provides an elementary, coordinate-projection proof of the section bound $|A \ca
 
 Proved in `attacks/round31-argon/07-repair-s2144-outside-layer-carry.md` (Section 1, Lemma 1.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N02.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by Agent 07.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N02.md`): Wrong. First display of clause 2 fails for $d\le T_*$: a piece of $L$ containing $A_T$ costs $2^d$, not $2^{d-1}$. Explicit decomposition in Notes. Clause 1 and the "in particular" are proved. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: first display of clause 2 fails at $d\le T_*$ (example in attacks/round36-referee/referee-N02.md); clause 1 and the in-particular stand in S4090.

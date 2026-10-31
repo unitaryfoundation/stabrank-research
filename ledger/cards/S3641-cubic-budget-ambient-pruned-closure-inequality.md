@@ -3,16 +3,16 @@ id: S3641
 aliases: [S3641]
 kind: theorem
 title: Cubic-budget ambient-pruned closure inequality with the jump 4-cell and Ov5 remainder
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S2240, S2940, S3640]
+uses: [S0041, S0047, S2240, S2940, S3640, S2260]
 assumes: []
 concludes: []
 related: [S3284, S3302, S3281, S3304, S3271, S3569, S2947, S2955]
 proofs: [attacks/round35-repair/succ-0203-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N104.md]
 superseded_by:
 tags: [dicke-layer, 4-cell, jump-cell, slicing, closure]
 lean:
@@ -46,3 +46,5 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 2, Theorem 2.1: apply S
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203. Successor of S3284(2),(3) and S3302(4).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N104.md`): Correct. Theorem 2.1 is the sealed text. $\mathcal R_3,\mathcal R_4\subseteq B\cup\mathcal J_4(d_3)$ checked; S3640 applies; subadditivity gives every charge. Codimension step needs S2260 (`uses` fix only). |
+- 2026-10-31 Per attacks/round36-referee/referee-N104.md, the codimension step needs $\lambda_l$ affine, stated in S2260 and not in sealed S2940; effective status is unchanged.

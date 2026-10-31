@@ -10,7 +10,7 @@ round: attacks/round29-depth
 uses: [S0100, S0820, S0821]
 related: [S0985, S0986, S0987, S0989, S0163, S0060]
 proofs: [attacks/round29-depth/19-integral-rank.md]
-referees: [attacks/round29-depth/32-referee-19.md]
+referees: [attacks/round29-depth/32-referee-19.md, attacks/round36-referee/referee-N55.md]
 superseded_by:
 tags: [integral-rank, division, shadow, round29]
 statement_sha: fff6c9872a4848e1
@@ -32,3 +32,4 @@ By Lucas, $(c/2)\bmod2$ is bit $1$ of $c$, i.e. $\binom c2\bmod2=e_2$; then [[S0
 
 - 2026-10-10 created in round 29 by route 19.
 - 2026-10-10 refereed Correct by round 29 route 32 (`attacks/round29-depth/32-referee-19.md`, S0988 section). Checks: the reduction mod $\varpi$ of the integer-valued $c/2$ is its reduction mod $2$; Lucas gives that this is $e_2$; S0821(ii) and (iii) apply to the integral vector $c/2$. The two-ladder remark was checked by `uv run --with numpy python scripts/r29_32_e2.py 10 1`: for $n=4..7$, $e_2$ of one ladder has degree $4$, and $e_2$ of two ladders of the same quadric has degree $\le3$. S0985 moved from `uses` to `related` (frontmatter only). Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. $2=-i\varpi^2$, Lucas $c/2\equiv\binom c2$ for even $c$, [[S0821]](ii),(iii); each clause one line. |

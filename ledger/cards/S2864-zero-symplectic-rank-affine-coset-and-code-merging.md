@@ -8,12 +8,12 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2240, S2242, S2340, S2341, S2342, S2403, S2522, S2860]
+uses: [S0001, S2240, S2242, S2342, S2403, S2860, S4261]
 assumes: []
 concludes: []
 related: [S2149, S2343, S2566]
 proofs: [attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N13.md]
 superseded_by:
 tags: [zero-symplectic-rank, code-merging, affine-coset, deep-2-cell, round31]
 statement_sha: 0ededa8be589461d
@@ -43,3 +43,6 @@ Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Sect
 
 - 2026-10-22 created in round 31 wave 2 by agent 29.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: route 29 names S2520 only in its focus line; proofs use S2340, S2522, S2524.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N13.md`): Minor. All clauses proved. Slip: at $c_{\mathrm{atom}}=2$, $Q_{12}(\pm i)$ need not be cosets of $F_{12}$; coverage holds for the two cosets inside $H_{12}^{\mathrm{odd}}$. |
+- 2026-10-30 Referee N13: listed, never invoked in the proof; attacks/round36-referee/Z8-report.md.
+- 2026-10-31 Uses the merged-code dimension and the outer overlap formula, which stand in S4261(2); see attacks/round36-referee/Y10-report.md.

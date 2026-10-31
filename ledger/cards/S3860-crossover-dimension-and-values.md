@@ -3,14 +3,14 @@ id: S3860
 aliases: [S3860]
 kind: lemma
 title: Reed-Muller crossover dimension d_0^*(D,k), persistence, and values for k = 3, 5, 7
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041]
 related: [S2980, S2986]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#sec-1, attacks/round35-repair/W2-E-note.md]
-referees: []
+referees: [attacks/round36-referee/referee-N93.md]
 superseded_by:
 tags: [project-b, reed-muller, crossover, fixed-k]
 statement_sha: e721177a3a4732a4
@@ -40,3 +40,4 @@ What changed. S2986 sealed $d_0^*(1,k)=7,11,14$. Those are wrong: $D_3(7)=64=2^6
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2980(4) and S2986(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N93.md`): Correct. Persistence from $D_k(d+1)=D_k(d)+D_{k-1}(d)\le2D_k(d)$; all 30 table entries recomputed independently from binomials, each with both inequalities, including the ties at $D=1$ and $(k,D)=(3,12)$. |

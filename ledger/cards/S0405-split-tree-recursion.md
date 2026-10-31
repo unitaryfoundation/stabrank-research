@@ -3,14 +3,14 @@ id: S0405
 aliases: [S0405]
 kind: theorem
 title: split-tree recursion - e_min(f) <= 2 N(f), N = non-Z steps of a hereditary whole-web Pauli split
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0001, S0041, S0100, S0141, S0203, S0400]
-related: [S0209, S0210, S0201, S0185]
+uses: [S0001, S0041, S0100, S4223]
+related: [S0209, S0210, S0201, S0185, S4221]
 proofs: [attacks/round26-towers/03-invariant-subwebs.md]
-referees: []
+referees: [attacks/round36-referee/referee-N90.md]
 superseded_by:
 tags: [exact, 2-adic, projection, exchange, recursion]
 statement_sha: 441f748683d6c224
@@ -31,3 +31,6 @@ Route 03 of round 26, Theorem 4.1: the precise form of the second clause of [[S0
 ## History
 
 - 2026-10-05 created and proved in round 26 by route 03.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N90.md`): Correct. Additivity gives the leaves; Prop 1.1 on the nodes and children gives commutation and independence; $\min_xv$ drops by at most 2 per non-$Z$ step. Every clause checked. |
+- 2026-10-31 Per attacks/round36-referee/referee-N90.md, S0141 is listed and never invoked.
+- 2026-10-31 S0400 re-pointed to S4223, eigenvector clause only; S0203 dropped, since that clause on the children gives invariance of the split span (N90); see attacks/round36-referee/Y6-report.md.

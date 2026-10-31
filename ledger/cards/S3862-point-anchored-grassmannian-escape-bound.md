@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S2420, S2620, S2621, S2780, S3760, S3860]
+uses: [S2620, S2621, S2780, S3760, S3860, S4090]
 related: [S2980, S3863]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-11]
 referees: []
@@ -38,3 +38,4 @@ With $F\cap U_{\le T_*}=\emptyset$ the set $B$ is $F\cap\mathrm{Ov}_{|T|+1}(H)$.
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2980(3).
+- 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.

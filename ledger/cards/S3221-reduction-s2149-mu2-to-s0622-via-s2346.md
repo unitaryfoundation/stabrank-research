@@ -7,12 +7,12 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0047, S0052, S0065, S0623, S2342, S2343, S2422, S2880, S3220]
+uses: [S0001, S0004, S0047, S0623, S2342, S2343, S2880, S4147]
 assumes: [S4063]
 concludes: [S0622, S0023]
 related: [S0023, S0045, S0351, S0622, S2149, S4063]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N10.md]
 tags: [reduction, dicke, pair-web-exchange, super-quadratic, s2149, s0622]
 statement_sha: 5c1124af9d537a06
 ---
@@ -31,3 +31,7 @@ By `S2346` and `S3220`, we have unconditionally $\binom{n}{k} \le |L| \cdot D_k(
 
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: the hypothesis is spelled out and Hilbert, and S2880(3) proves the step. S2149 as sealed does not give that hypothesis, so `assumes` moves to S4063.
 - 2026-10-30 round 35 (attacks/round35-repair/W3-D-report.md): hypothesis moved from S2149 to S4063, because the step from S2149 needs a Hilbert bound on the overlap; title and Statement still name S2149.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Minor. Hypothesis is the "namely" clause, implied by S4063; no proved step gets it from S2149. Proof works from S3220(2) alone; the cited S2346 is deprecated and unnecessary. Rests on S2880(3), batch N14. |
+- 2026-10-30 attacks/round36-referee/Z2-report.md: S2422 is listed but never invoked (attacks/round36-referee/referee-N10.md); edge dropped so that deprecating S2422 does not taint it.
+- 2026-10-30 attacks/round36-referee/Z7-report.md: uses S3220(2) and the $D_k(T_*)$ bound, both in S4147; S0065 never invoked; the deprecated S2346 of the proof text is carried by S4147(2).
+- 2026-10-30 Enters only through S3220 (N10), now S4147, already in uses; attacks/round36-referee/Y1-report.md.

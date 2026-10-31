@@ -3,7 +3,7 @@ id: S3505
 title: Gauss-sum rank-codimension law for Pauli-X projectors on full-support quadratic phases
 kind: theorem
 status: refereed
-referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
+referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
 priority: high
 tags: [stabilizer-rank, quadratic-phase, gauss-sum, walsh-hadamard, full-support]
 uses: []
@@ -36,3 +36,4 @@ Decompose $\mathbb{F}_2^J = K_J \oplus W_J$ with $\dim W_J = \rho_J$. The averag
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: factorisation, codimension $t_J=R_J-\rho_J$, Gauss-sum modulus verified
 - 2026-10-29 spurious `uses` entries removed: S2320 (referee review: not used by the proof).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Correct. Factorisation over $K_J\oplus W_J$, indicator on $K_J^\perp=\mathrm{col}(M_{J,J})$, Gauss modulus $2^{\rho_J/2}$ and phase in $\mu_8$ all rechecked; codimension is the rank of $M_{J,\bar J}$ modulo $\mathrm{col}(M_{J,J})

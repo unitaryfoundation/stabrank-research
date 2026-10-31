@@ -3,14 +3,14 @@ id: S3762
 aliases: [S3762]
 kind: theorem
 title: universal in-layer anchor difference formula on parity sub-hulls
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760, S3761]
 related: [S2981, S3380, S3460, S3562]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21]
-referees: []
+referees: [attacks/round36-referee/referee-N19.md]
 superseded_by:
 tags: [project-b, parity-sub-hull, anchor-difference]
 statement_sha: 896ba9e216bc7f4e
@@ -35,3 +35,4 @@ What changed from [[S2981]]: the identity is the same, with $\hat q_{1j}$ taken 
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the formula in S2981(1).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Correct. $\overline{\tau_{l_1}}\tau_{l_j}=(1-2\hat q_{1j})\zeta_{1j}^*$ plus the anchor equation from S2621(1) gives the identity. Route lines 158-161 prove exactly this, for arbitrary nonzero complex coefficients. |

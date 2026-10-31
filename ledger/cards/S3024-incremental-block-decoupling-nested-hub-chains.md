@@ -8,10 +8,10 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0052, S0100, S0183, S0425, S2161, S2221, S2620, S2880, S2902, S2904, S3881, S3797, S4040]
+uses: [S0001, S0100, S0425, S2620, S2880, S2902, S2904, S3881, S3797, S4040, S3783, S4220]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2107, S2149]
+related: [S0023, S0045, S0351, S0622, S2107, S2149, S4241, S4243]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: [attacks/round35-repair/referee-R12.md]
 tags: [dicke, incremental-block-decoupling, hub-chain, degree-reset, exchange-depth, round31]
@@ -46,3 +46,6 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 3.2 
 - 2026-10-30 attacks/round35-repair/W2-F-report.md: S3023 re-pointed to S3881; slicing uses only rank at most 3 rays, the depth display is S0100, no support dimension.
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: (1) uses the inclusion of S2883(1), now S4040; the rest is notation, now S3797.
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: no step invokes S2900 (R12 reads the proof as S2620(1), S2883(1), S3023(2a)); edge dropped, status unchanged.
+- 2026-10-30 The closing slicing of (2) is closure on the subflat $F_m$, which is S3783 at $k\ge2$; attacks/round36-referee/Y1-report.md.
+- 2026-10-31 Edge S0183 re-pointed to S4220: block rank 3 uses depth at most 2 on rays of codimension at most 2, its last clause; see attacks/round36-referee/Y6-report.md.
+- 2026-10-31 $a_{\rm full}$ is notation here and the slicing uses rank at most 3 rays; neither S2161 nor S2221 is invoked; attacks/round36-referee/Y8-report.md.

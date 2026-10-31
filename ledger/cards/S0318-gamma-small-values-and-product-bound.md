@@ -3,13 +3,13 @@ id: S0318
 aliases: [S0318]
 kind: proposition
 title: gamma(1,b) = gamma(2,b) = ceil(b/2); ceil(max(a,b)/2) <= gamma(a,b) <= ceil(a/2) ceil(b/2); gamma(3,3) <= 3
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0030]
 related: []
 proofs: [writeup/series/06_second_layer.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N70.md]
 superseded_by:
 tags: [W-state, upper-bound]
 statement_sha: ab9faa4d77444138
@@ -30,3 +30,4 @@ Note 6, Proposition 5. Upper bound by the product of optimal $W$ decompositions;
 ## History
 
 - 2026-10-02 card created from Note 6 of the Dicke series.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Correct. $W$ theorem, restriction, product bound; the $(3,3)$ identity expanded by hand, and $u,v$ are stabilizer states. |

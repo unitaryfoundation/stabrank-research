@@ -1,12 +1,12 @@
 ---
 id: S2565
 kind: theorem
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
 tags: [dicke, high-deep-locus, pair-web, two-scale-slicing, affine-flats, column-multiplicity]
-uses: [S0047, S2140, S2141, S2242, S2243, S2560, S2562]
-related: [S0023, S0622, S2149, S2561, S2566, S2567]
+uses: [S2560, S2562, S0065]
+related: [S0023, S0622, S2149, S2561, S2566, S2567, S4111]
 created: 2026-10-22
 updated: 2026-10-22
 author: round31-argon-14
@@ -14,6 +14,7 @@ title: "Two-scale pair-web slicing theorem and polynomial-dimension absorption f
 proofs: [attacks/round31-argon/14-extremal-flats-krawtchouk-fanout.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 date: 2026-10-22
+superseded_by: S4111
 statement_sha: 4b155116ccd8b68b
 ---
 
@@ -40,6 +41,12 @@ In the setting of [[S2140]] and [[S2244]], let $U = \mathrm{Supp}(\Phi) \subsete
 
 **Part 2:** Immediate from [[S2560]](2) and [[S2562]](1). $\blacksquare$
 
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N04.md`, under this card.
+
 ## History
 
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: a counting statement on flat capacities; S2244 is cited for setting and absorption language only, and no inequality of it is used.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N04.md`): Wrong. Part 2 "in particular" fails: $k=4$, $s_0=T_2-1$, $e\ge T_2$ swap pairs. Part 1: "absorbing" undefined, not the route's theorem, double count flawed. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: Wrong in attacks/round36-referee/referee-N04.md; the in-particular of Part 2 fails and Part 1 has no proof. S4111 keeps the Part 2 display and the triple arithmetic.

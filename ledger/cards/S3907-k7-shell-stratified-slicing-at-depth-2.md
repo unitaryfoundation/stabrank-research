@@ -3,16 +3,16 @@ id: S3907
 aliases: [S3907]
 kind: theorem
 title: Shell-stratified layer slicing at k = 7 with the Hilbert count above the layer
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S0047, S0420, S2240, S2401, S2664, S3000, S3621]
+uses: [S0041, S0047, S0420, S2240, S2664, S3000, S3621, S4080]
 assumes: []
 concludes: []
 related: [S3102, S2669, S3931]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N105.md]
 superseded_by:
 tags: [dicke-layer, k-7, shell-stratified, zero-crosstalk, successor]
 lean:
@@ -45,3 +45,5 @@ Note `attacks/round35-repair/W2-G-note.md`, sections 0 and 4. No computation.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3102(1).
+- 2026-10-30 attacks/round36-referee/Z1-report.md: hierarchy and leader parity are S4080(1), (5).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N105.md`): Minor. Web, pointwise claim, F4 and budget all check. The S0420 step needs a rank-deficient form: at most two atoms occupy $\Omega_{Q,a}^\circ$. A direct solve over $\frac12R$ repairs it. |

@@ -3,19 +3,20 @@ id: S2844
 aliases: [S2844]
 kind: theorem
 title: "Disjoint-Pair Translation Reflection Slicing and Outside-Layer Forcing on Deep Cells at k = 3 and k = 5"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
 agent: 28
-uses: [S0001, S2140, S2240, S2241, S2401, S2402, S2420, S2422, S2840, S2841, S2842]
+uses: [S2240, S2241, S2402, S2420, S2422, S2840, S2841, S2842]
 assumes: []
 concludes: []
-related: [S0351, S0622, S2149]
+related: [S0351, S0622, S2149, S4151]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-51, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, disjoint-pair-reflection, deep-cell-slicing, outside-layer-forcing, third-layer, fifth-layer, round31]
+superseded_by: S4151
 statement_sha: 5b6ce4748e393d97
 ---
 
@@ -39,8 +40,12 @@ Combines the disjoint-pair translation bijection (`S2840`), the cubic 3-sunflowe
 
 Proved in `attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md` Section 5 (Theorem 5.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N12.md`, under this card.
+
 ## History
 
 - 2026-10-22: Created in Round 31 Wave 2 (branch `argon`) by Agent 28.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: codimension law comes from S2842(2), already in uses.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: route 28 names S2346 in its preamble only; the card has no slicing inequality.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N12.md`): Wrong. Clause 2 drops $|E_T|\ge f(k,3)+1$: explicit $k=3$, $n=6$ cell has $|E_T|=4$, $Y_{\mathrm{sf}}=\emptyset$, positive right side. Also S2422(2) is cited backwards. |
+- 2026-10-30 Clause 2 drops $|E_T|\ge f(k,3)+1$, $k=3$, $n=6$ (attacks/round36-referee/referee-N12.md), and cites S2422(2) backwards; the rest stands in S4151; attacks/round36-referee/Z8-report.md.

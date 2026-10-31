@@ -3,18 +3,18 @@ id: S2662
 aliases: [S2662]
 kind: theorem
 title: "Exact top-shell pair-vanishing criterion and three-branch classification of |T_max(x)| = 2 off U_<=T*"
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0041, S2240, S2342, S2400, S2401, S2660, S2661]
+uses: [S0001, S0041, S2342, S2660, S2661]
 assumes: []
 concludes: []
 related: [S2344, S2403, S2502, S2506, S2663, S2664]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-superseded_by:
+superseded_by: S4120
 tags: [top-shell, pair-vanishing, shell-transfer, phase-anti-alignment, Dicke-state, round31]
 statement_sha: 7d15ec4e0823a3e0
 ---
@@ -46,6 +46,10 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 3 
 
 - `attacks/round31-argon/19-top-shell-valuation-induction.md` §3 (Theorem 3.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N06.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N06.md`): Wrong. Branch C has a stray $\varpi^{-1}$; the proof gives a different congruence. Explicit web: $v_\varpi(\Sigma_3)=2$ while the sealed left side is the unit $i$. |
+- 2026-10-30 Refuted, referee N06: stray factor in Branch C, explicit web. Successor S4120; attacks/round36-referee/Z5-report.md.

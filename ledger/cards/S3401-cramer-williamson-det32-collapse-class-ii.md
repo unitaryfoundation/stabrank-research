@@ -2,14 +2,15 @@
 id: S3401
 title: "Cramer-Williamson det = +-32 Collapse Theorem for Class II Corank-1 Fibres at M = 7"
 kind: theorem
-status: proved
+status: refereed
 priority: high
 tags: [single-flat-log-law, mod-2-fibres, cramer-rule, hadamard-determinant, smith-normal-form, M7]
-uses: [S0544, S2462, S3400]
+uses: [S2462, S3400]
 related: [S1908, S2107, S0100]
 proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md]
 date: 2026-10-26
 round: attacks/round32-krypton
+referees: [attacks/round36-referee/referee-N107.md]
 statement_sha: 6d2f06ddb828503e
 ---
 
@@ -34,3 +35,5 @@ Subtracting column 1 from columns $2, \dots, n$ in an $n \times n$ $\{\pm 1\}$-m
 
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08): verdict Correct: analytic Class II argument checks ($2^{n-1}\mid\det$, Williamson 160, Cramer); `uses: S3400` will taint it Status unchanged.
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: route 08 Theorem 2.1 repeats the argument at $n=6$ and never cites S2464.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N107.md`): Minor. All clauses check. "15 Class II profiles in S3400" is route Table 1; S3400 seals 9. Script for $(1,1,1,1,2,2,2)$ covers only subsets with the all-ones row; repaired, and proved by hand for all subsets. |
+- 2026-10-31 Per attacks/round36-referee/referee-N107.md, S0544 is never invoked, since no Smith exponent $s_{\mathbb R}$ is used.

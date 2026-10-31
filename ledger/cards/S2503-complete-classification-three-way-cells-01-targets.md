@@ -13,7 +13,7 @@ concludes: []
 related: [S0925, S2123, S2124, S2126, S2201, S2505]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
 referees: []
-superseded_by: S3815
+superseded_by: S4191
 tags: [three-way-cell, cell-classification, zero-one-target, local-rank, valuation-pinning, round31]
 statement_sha: cf908900601ef0ce
 ---

@@ -3,14 +3,14 @@ id: S3767
 aliases: [S3767]
 kind: theorem
 title: an active deep 2-cell has one parity sub-hull and full-hull degree at most 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2242, S3760, S3764]
 related: [S2241, S2981, S3381]
 proofs: [attacks/round31-argon/35-codim2-hull-kraft-ov4-pruning.md#thm-21, attacks/round35-repair/recard-35-report.md#6-1]
-referees: []
+referees: [attacks/round36-referee/referee-N19.md]
 superseded_by:
 tags: [project-b, parity-sub-hull, deep-cells]
 statement_sha: ada8943bbbc5fcb6
@@ -36,3 +36,4 @@ The sealed S2981 states $D_T^*\le3$ here and gives no parity statement. This car
 ## History
 
 - 2026-10-30 created in round 35 by agent recard-35; replaces the citation of S2242(2) out of range by a direct check.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Correct. Valuation tie is direct. The route's parity citation is out of range at $e_1\le2$, but report 6.1 proves constancy mod $\varpi^2$ for every $e_1\ge1$; I rechecked it. S3764 at $m=2$ gives the degree. |

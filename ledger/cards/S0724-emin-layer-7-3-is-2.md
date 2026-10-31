@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0004, S0041, S0100, S0101, S0342, S0346, S0349, S0371]
+uses: [S0004, S0041, S0100, S0101, S0371, S4200, S4230]
 related: [S0183, S0723, S0726]
 proofs: [attacks/round29-depth/06-layer-depth.md, scripts/r29_06_layer.py]
 referees: []
@@ -32,3 +32,5 @@ Route file Section 2; `uv run --with numpy python scripts/r29_06_layer.py D73`.
 ## History
 
 - 2026-10-10 created in round 29 by route 06.
+- 2026-10-30 Round 36: uses S0346(1) only, which stands in S4200; S0349 not invoked, since $\chi(D^7_3)=3$ comes from S0371. See attacks/round36-referee/Y4-report.md.
+- 2026-10-31 Takes the value $\rho_2(\delta_{7,3})=5$ only, which stands in S4230; attacks/round36-referee/Y7-report.md.

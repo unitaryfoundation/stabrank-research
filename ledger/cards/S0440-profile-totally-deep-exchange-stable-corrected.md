@@ -3,14 +3,14 @@ id: S0440
 aliases: [S0440]
 kind: proposition
 title: profile of a totally deep exchange-stable web, corrected (relative test vector, flip may be absorbed by the target)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0001, S0041, S0053, S0101, S0103, S0240, S0241, S0141, S0142, S0143, S0144, S0441, S0150, S0151, S0152, S0203]
+uses: [S0001, S0041, S0101, S0240, S0141, S0142, S0144, S0150, S0151, S4180, S0442, S4210, S4221, S4224]
 related: [S0153, S0181, S0381, S0057]
 proofs: [attacks/round26-towers/05-referee-r25-03.md]
-referees: []
+referees: [attacks/round36-referee/referee-N96.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, barrier]
 statement_sha: 4c803b4d506302bd
@@ -37,3 +37,8 @@ Corrected successor of [[S0153]] (round 25 route 03, Cor 3.4), from the round-26
 ## History
 
 - 2026-10-05 created in round 26 by route 05 (referee of round 25 route 03), superseding S0153.
+- 2026-10-30 Edge S0103 re-pointed to S4180: item (3) already restricts to nonsingular minors; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N96.md`): Correct. Items (1)-(6) all re-derived by hand, including the $S_5$ example and the S0240 iff; (6) needs only the clauses of S0441 that stand. |
+- 2026-10-31 Per attacks/round36-referee/referee-N96.md, item (5) of S0442 is invoked; S0152 and S0241 serve only section 13, and sealed S0053 concerns $\mathbf 1_{\Lambda_5}$ only.
+- 2026-10-31 Edge S0143 re-pointed to S4210: item (5) uses clauses (1)-(3), unchanged; see attacks/round36-referee/Y5-report.md.
+- 2026-10-31 Edges re-pointed: (5) uses the rank equalities and the $Z$-type bound, S4221; (6) uses only standing clauses, S4224; see attacks/round36-referee/Y6-report.md.

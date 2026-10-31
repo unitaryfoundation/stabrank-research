@@ -3,7 +3,7 @@ id: S3934
 aliases: [S3934]
 kind: theorem
 title: Pruned slicing at k = 7 and e_cut = 2 with cutoff a_sharp+24, cubic ceiling, conditional n^(7/3) rank bound
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3093, S0622, S0623, S3625, S3641, S3642]
 proofs: [attacks/round35-repair/W2-H-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N83.md]
 superseded_by:
 tags: [shifted-cutoff, layer-slicing, k7, cubic-ceiling, successor]
 lean:
@@ -44,3 +44,4 @@ Proof. S3931 at $k=7$ with $|\mathcal B^{\mathrm{lo}}|\le2\binom{|H_{\ge3}|}3$. 
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3093.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N83.md`): Minor. Display is S3931 plus its bound on $h_{\mathcal E^{\mathrm{lo}}}$; $a_\#=7$ for $n\ge10$, so $T_*=31$. The pointer states $M+2\binom M3\le M^3$ for $M\ge2$ only; it also holds at $M=1$. |

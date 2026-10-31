@@ -3,15 +3,15 @@ id: S1642
 aliases: [S1642]
 kind: proposition
 title: sharpness of flat-layer stability - Hamming cosets at density 1/d without swap pairs, even-block codes needing eps^(-2/k) constraints, 1/eps big classes
-status: refereed
+status: refuted
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S1640, S1641]
-related: [S0065]
+related: [S0065, S4250]
 proofs: [attacks/round30-structure/02-flat-layer-stability.md]
 referees: [attacks/round30-structure/09-referee-02.md]
-superseded_by:
+superseded_by: S4250
 tags: [Dicke, geometry, coding, stability, sharpness]
 statement_sha: 9683f202c5407251
 ---
@@ -30,7 +30,11 @@ Shows that [[S1641]] cannot be improved in kind. (1): the transition is at densi
 
 Route file Proposition 2.2.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N53.md`, under this card.
+
 ## History
 
 - 2026-10-10 created in round 30 by route 02.
 - 2026-10-10 refereed Correct after fixes by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`): (1) to (3) re-derived; exact checks with `scripts/r30_09_ham.py` ($7=\binom72/3$ weight-3 words at $n=7$; even-block densities and quarter-block counts at $(k,q)=(4,4),(4,8),(6,6),(2,8)$). Description fix: old "a polynomial with nonnegative coefficients and $p(0)=0$, so $p(r)\le\frac rqp(q)$", new "a nonnegative combination $\sum_{m\ge1}c_m\binom rm$ (...), and $\binom rm/r$ is nondecreasing in $r$, so $p(r)\le\frac rqp(q)$ for $r\le q$" (the old reason is false at $k=4$; the conclusion holds). Status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N53.md`): Wrong. Last inequality of (2) is reversed: $\epsilon\le(k-1)!!q^{-k/2}$ gives $q\le((k-1)!!/\epsilon)^{2/k}$. At $k=12$, $q=1$, $W=[s]$: codimension $1$, sealed bound $\to1.16\ldots$. |
+- 2026-10-31 Referee N53: last inequality of (2) reversed; counterexample k=12, q=1, W=[s]. Successor S4250 keeps (1), (3), corrects (2). attacks/round36-referee/Y9-report.md.

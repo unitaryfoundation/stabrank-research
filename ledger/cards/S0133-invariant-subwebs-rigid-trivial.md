@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0120, S0122, S0136, S0201, S0203]
+uses: [S0001, S0120, S0122, S0136, S0201, S4221]
 related: [S0209, S0205, S0125]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: [attacks/round28-amax/04-referee-r25-02.md]
+referees: [attacks/round28-amax/04-referee-r25-02.md, attacks/round36-referee/referee-N39.md]
 superseded_by:
 tags: [exact, rigid, projection, minimality]
 statement_sha: 1a614f0a801e69ea
@@ -32,3 +32,5 @@ $P$ is a Clifford unitary preserving $V_W$, hence permuting its rays $\Sigma(V_W
 
 - 2026-10-02 created and proved in round 25 by agent 02.
 - 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Correct. $P$ permutes $\Sigma(V_W)=W$; a nontrivial orbit is a Pauli pair, excluded; the rest follows termwise. |
+- 2026-10-31 Edge S0203 re-pointed to S4221: only the exchange clause is used, and images in a rigid span are the pieces or 0; see attacks/round36-referee/Y6-report.md.

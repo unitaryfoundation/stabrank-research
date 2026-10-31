@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S2342, S2420, S2880, S3883]
+uses: [S0001, S2342, S2880, S3883, S4090]
 assumes: []
 concludes: []
 related: [S3029, S0622, S0623, S3885]
@@ -40,3 +40,4 @@ By S0623, if the hypothesis holds for all large $n$ with fixed $\epsilon_0$, the
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3029(3), k = 5.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_5$; the sealed citation means S4090, same definition.

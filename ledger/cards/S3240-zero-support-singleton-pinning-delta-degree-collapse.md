@@ -8,7 +8,7 @@ priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S0041, S2142, S2420, S2421, S2620, S2621, S2760, S2761]
+uses: [S0001, S0004, S0041, S2142, S2620, S2621, S2760, S2761]
 assumes: []
 concludes: []
 related: [S0351, S0622, S2149, S2762, S2763, S3241]
@@ -52,3 +52,4 @@ Proved in `attacks/round31-argon/48-computational-wave3-chained-pipeline.md`, Se
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Correct. All three clauses follow from the definition, `S2621(1)` and `S2620(1)`, all in `uses`. |
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: all clauses follow from S2761, S2621(1), S2620(1) (R20); S2622 is named only in the experiment heading of route 48.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: all clauses follow from S2761, S2621(1), S2620(1) (referee-R20.md); S2420, S2421 not invoked; edges dropped.

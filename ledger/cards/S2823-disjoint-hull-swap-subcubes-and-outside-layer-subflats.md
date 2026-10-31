@@ -4,12 +4,12 @@ aliases: [S2823]
 kind: proposition
 title: "Disjoint hull-swap subcubes and 100-percent outside-layer swap subflats in Dicke layer hulls"
 status: refereed
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N11.md]
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2560, S2568, S2820, S2821]
+uses: [S2560, S2820, S2821]
 related: [S0338, S0351, S2822, S2824]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, layer-hull, swap-subcube, outside-layer-protrusion]
@@ -41,3 +41,6 @@ Proved in `attacks/round31-argon/27-layer-hull-compression-k2-k3.md` (§3, Propo
 ## History
 
 - 2026-10-22 created in Round 31 Wave 2 by Agent 27.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N11.md`): Minor. Packing bound and weights $k+2\lvert J\rvert$ check by hand. Only slip: the same layer-inside-hull chain. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: S2568 is listed but never invoked (attacks/round36-referee/referee-N11.md).
+- 2026-10-30 attacks/round36-referee/Z7-report.md: listed, never invoked (attacks/round36-referee/referee-N11.md).

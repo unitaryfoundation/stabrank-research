@@ -8,12 +8,12 @@ priority: normal
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S2560, S2568, S2760, S2761, S2762, S2763, S2764]
+uses: [S2560, S2760, S2761, S2764, S4133]
 assumes: []
 concludes: []
-related: [S2765]
+related: [S2765, S4134]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, scripts/r31_24_swap_protrusion_check.py, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N09.md]
 tags: [computation, verification, even-swap-coset, column-class-refinement, singleton-pinning, pauli-swap]
 statement_sha: 9a6b8962c4f25c89
 ---
@@ -37,3 +37,6 @@ Script `scripts/r31_24_swap_protrusion_check.py` and log output in `attacks/roun
 
 - 2026-10-22 created and proved in round 31 by Agent 24.
 - 2026-10-30 attacks/round35-repair/W2-A-report.md: computation checks identities numerically; S2764 stays in uses.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N09.md`): Minor. Script exists and its assertions match the card. Slip: one random flat per cell, not "all". Counts sum to 1172 but rest on the log. |
+- 2026-10-30 attacks/round36-referee/Z4-report.md: nothing in the script tests S2568 (attacks/round36-referee/referee-N09.md).
+- 2026-10-30 Clause 2 tests the disjointness of S2762(1), which stands; S2763 enters only through S2761(3); nothing tests S2568 (N09); attacks/round36-referee/Z6-report.md.

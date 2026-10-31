@@ -3,14 +3,14 @@ id: S1944
 aliases: [S1944]
 kind: proposition
 title: dual-hyperoval exact 2-covers of a monomial o-polynomial t^k - all columns are linear images of V_k = Im(s^k + s), so rho_2(V_k) <= rho_2(1_U) <= 1 + (q-1) rho_2(V_k)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820, S1940]
 related: [S1725, S1721, S1942, S1943]
 proofs: [attacks/round30-structure/17-exact-2-covers.md]
-referees: []
+referees: [attacks/round36-referee/referee-N101.md]
 superseded_by:
 tags: [2-cover, dual-hyperoval, o-polynomial, shadow, integral-rank, round30]
 statement_sha: 0d5c957a756b91f3
@@ -33,3 +33,4 @@ The lines are the duals $P^\perp$ of the points $P\ne(0,0,1)$ of $H$ in the affi
 ## History
 
 - 2026-10-10 created in round 30 by route 17.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N101.md`): Correct. D2 and D4 prove exactness, completeness, the column formula via $t=y^{1/(k-1)}s$, and both $\rho_2$ bounds; the $\chi_R$ bound is the same column sum. |

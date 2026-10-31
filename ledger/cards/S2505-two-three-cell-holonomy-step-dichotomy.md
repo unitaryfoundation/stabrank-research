@@ -3,16 +3,16 @@ id: S2505
 aliases: [S2505]
 kind: theorem
 title: "2-Cell / 3-Cell Holonomy Step Dichotomy: trivial holonomy pins k while non-trivial holonomy halves"
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0100, S2100, S2120, S2122, S2204, S2500, S2501, S3815]
+uses: [S0100, S2204, S4190]
 assumes: []
 concludes: []
 related: [S0925, S2126, S2201, S2205, S2206, S2506, S2507]
 proofs: [attacks/round31-argon/11-loopy-hypergraph-01-depth.md]
-referees: []
+referees: [attacks/round36-referee/referee-N69.md]
 superseded_by:
 tags: [cycle-holonomy, three-way-cell, two-way-cell, halving-recursion, depth-step, zero-one-target, round31]
 statement_sha: fa5daf3b1f470f46
@@ -50,3 +50,6 @@ Theorem 3.1 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Explains
 
 - 2026-10-22 created in round 31 by agent 11.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: proof is S2122(1) and S2204 only; S2503 to S3815.
+- 2026-10-30 The proof is S4190(1) and S2204. The Regime I equation is a hypothesis, so S3815 is not invoked. attacks/round36-referee/Y3-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N69.md`): Correct. Every formula and depth claim of (1), (2a), (2b) rechecked from the transport relation and the 3-cell relation; nothing beyond S4190(1) is needed. |
+- 2026-10-31 Per attacks/round36-referee/referee-N69.md, these five are never invoked; S0100 and S4190 carry the proof.

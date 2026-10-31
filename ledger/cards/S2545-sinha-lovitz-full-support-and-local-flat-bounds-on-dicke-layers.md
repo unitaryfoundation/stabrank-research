@@ -4,7 +4,7 @@ slug: sinha-lovitz-full-support-and-local-flat-bounds-on-dicke-layers
 kind: theorem
 title: "Sinha-Lovitz Full-Support and Local Flat Cluster Lower Bounds on Fixed-Weight Dicke Layers"
 priority: high
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 agent: 04
@@ -12,6 +12,7 @@ tags: [dicke, full-support-rank, quadratic-phase, sinha-lovitz, local-sparsity]
 uses: [S0047, S2301, S2303, S2306]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 date: 2026-10-22
+superseded_by: S4103
 statement_sha: ac6070df9e3faf22
 ---
 
@@ -28,3 +29,12 @@ statement_sha: ac6070df9e3faf22
 (1) Since $\Pr_{x\in\mathbb{F}_2^n}[\mathbf{1}_{\Lambda_k}(x) \ne 0] = \binom{n}{k}2^{-n} \le 2^{-(n - k\log_2 n)}$, applying `S2303` (Sinha–Lovitz Corollary 5.4 extended to $\mathbb{Z}_4$-quadratic phases) gives $12\sqrt{s\log_2(2s)} \ge n - k\log_2 n$, whence $s \ge \frac{(n-k\log_2 n)^2}{288\log_2 n + O(1)}$. The same bound applies to $W_m \otimes W_m$ on $\mathbb{F}_2^{2m}$ with support density $m^2 2^{-2m}$.
 (2) Immediate from $\xi(\hat D^n_k) \le \binom{n}{k}$ and `S2301` ($\log_2 \xi(\hat D^n_k) \le 12\sqrt{\chi\log_2(2\chi)}$).
 (3) Pulling back $g_A|_A$ by an affine isomorphism $\mathbb{F}_2^d \cong A$ gives a nonzero combination of $s_A$ $\mathbb{Z}_4$-quadratic phases on $\mathbb{F}_2^d$ that vanishes on $A \setminus (\Lambda_k \cup \bigcup_{l': A_{l'}\ne A} A_{l'})$. Applying `S2303` on $\mathbb{F}_2^d$ yields the stated support inequality. $\square$
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N03.md`, under this card.
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N03.md`): Wrong. $\xi(\hat D^n_2)\ge\binom n2/8$, so the clause 2 parenthesis $\xi=O_k(n)$ is false; S0047 says nothing on extent. Clause 1 stands. |
+- 2026-10-30 Round 36: $\xi(\hat D^n_2)\ge\binom n2/8$ refutes the clause 2 parenthesis; S4103 drops it and fixes clause 3. See attacks/round36-referee/Z3-report.md.

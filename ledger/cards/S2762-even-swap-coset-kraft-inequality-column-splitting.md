@@ -3,7 +3,7 @@ id: S2762
 aliases: [S2762]
 kind: theorem
 title: "Even-swap coset Kraft inequality and forced column-class splitting on active Venn cells"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
@@ -15,6 +15,7 @@ related: [S2149, S2763, S2766]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, kraft-inequality, even-swap-coset, column-class-splitting, reed-muller, venn-cell]
+superseded_by: S4133
 statement_sha: f61c9d6289b7012d
 ---
 
@@ -48,6 +49,10 @@ Applies the Reed-Muller minimum distance bound (`S2421` / `S2142`) and the colum
 
 Proved in `attacks/round31-argon/24-swap-pair-subcube-protrusion.md` (Section 3, Theorem 3.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N09.md`, under this card.
+
 ## History
 
 - 2026-10-22 created and proved in round 31 by Agent 24.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N09.md`): Wrong. Clause 2, second bullet: a coset with $C\subseteq C_0(A_{12})$ meets a third flat that splits no non-zero class. Explicit $n=6$, $k=1$ decomposition: Split is empty, yet the sum must be $\ge 1/16$. |
+- 2026-10-30 Round 36 N09: clause 2, second bullet, fails for $C$ in the free cone, explicit $n=6$ decomposition; corrected in S4133; attacks/round36-referee/Z6-report.md.

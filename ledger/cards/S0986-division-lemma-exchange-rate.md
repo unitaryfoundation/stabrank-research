@@ -10,7 +10,7 @@ round: attacks/round29-depth
 uses: [S0100, S0101, S0741, S0820, S0821]
 related: [S0985, S0832, S0828, S0834, S0165, S0663]
 proofs: [attacks/round29-depth/19-integral-rank.md]
-referees: [attacks/round29-depth/32-referee-19.md]
+referees: [attacks/round29-depth/32-referee-19.md, attacks/round36-referee/referee-N37.md]
 superseded_by:
 tags: [integral-rank, relaxed, division, round29]
 statement_sha: 31f55220eb46ac7e
@@ -36,3 +36,4 @@ For $P:\mathbb N\to\mathbb R_{\ge1}$ let $\mathrm{DL}(P)$ be the statement (as i
   - (iii)'s bound changed from $(nM)^{C^{e}}$ to $(nM)^{(e+1)C^{e}}$. The old bound fails already at $e=2$: $K_2=n^C(nM)^{C^2}$.
 
   Old Statement start: "(i) $\mathrm{DL}(P)$ ([[S0985]]) holds iff ..."; old (iii): "Under $\mathrm{wDL}(C)$ instead, $\chi_R(t)\le(nM)^{C^{e}}$." The Description's "$P\le(r+3)/2$" sentence was reworded as upper bounds per division. (i), (ii) and (iv) were checked as stated. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Minor. Route's Prop 1.2(3) bound $(nM)^{C^e}$ is false, but the same iteration gives the sealed weaker bound; (i), (ii), (iv) are as proved. |

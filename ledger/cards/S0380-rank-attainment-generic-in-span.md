@@ -10,7 +10,7 @@ round: attacks/round26-towers
 uses: [S0001, S0041, S0100, S0101, S0141]
 related: [S0171, S0172, S0147, S0165, S0169, S0159, S0208, S0143]
 proofs: [attacks/round26-towers/02-tall-towers.md]
-referees: [attacks/round27-genericity/01-referee-A.md, attacks/round27-genericity/02-referee-B.md]
+referees: [attacks/round27-genericity/01-referee-A.md, attacks/round27-genericity/02-referee-B.md, attacks/round36-referee/referee-N67.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, genericity]
 statement_sha: 032f3935c48dd25a
@@ -34,3 +34,4 @@ Refereed 2026-10-06 by two independent referees (round 27, `attacks/round27-gene
 
 - 2026-10-05 created in round 26 by agent 02.
 - 2026-10-06 refereed Correct by referees A and B of round 27; status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N67.md`): Minor. Lemma 1.1 and (1)-(4) re-derived. Slip: (4) applies S0101 to non-integral $t_0$, but S0101 is sealed for $t\in L_V$; the route 01 proof extends verbatim to all $t\in V$. |

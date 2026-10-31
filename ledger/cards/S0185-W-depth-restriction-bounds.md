@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0004, S0030, S0041, S0100, S0110, S0180, S0183, S0184]
+uses: [S0001, S0004, S0030, S0041, S0100, S0180, S0184, S0201, S4220]
 related: [S0186, S0057, S0056, S0031]
 proofs: [attacks/round25-exchange/05-small-rank-ground-truth.md]
-referees: [attacks/round29-depth/24-referee-r25-05.md]
+referees: [attacks/round29-depth/24-referee-r25-05.md, attacks/round36-referee/referee-N59.md]
 superseded_by:
 tags: [W-state, exact, 2-adic, exchange]
 statement_sha: 6fed904e37f80db9
@@ -36,3 +36,7 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0185).
 
 - 2026-10-02 created in round 25 by agent 05.
 - 2026-10-10 refereed Correct after fixes by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): (i)-(v) re-derived, including the $X$-projection step of (iv) and the level-set size count of (v). Fixes: `uses` gains S0180, S0184; Description notes on the $n=3$ example, the range $n\ge3$ of (iv), and the dependence of (v) on the proof of S0183. Statement unchanged. Status set to refereed.
+- 2026-10-30 Edge S0110 dropped: (i) is explicit and (v) uses S0180, S0183, S0184; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Minor. Four slips repaired: $n=3$ in (i), "units" for "integral" in (iv), range of (iv), "$\ge16$ points" at $n=5$. Lemma B chain and (v) size counts re-derived. |
+- 2026-10-31 Per attacks/round36-referee/referee-N59.md, part (iv) uses the factors $u_l$ of route 06 Lemma 1.1 and parts (ii)-(iv) use Cor 1.2.
+- 2026-10-31 Edge S0183 re-pointed to S4220: (v) uses the bound and the finer case list, both standing there; see attacks/round36-referee/Y6-report.md.

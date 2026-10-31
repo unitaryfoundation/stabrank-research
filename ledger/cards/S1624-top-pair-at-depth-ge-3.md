@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0346, S1622]
+uses: [S1622, S4200]
 assumes: []
 concludes: []
 related: [S0110, S0144, S0347, S1160, S1181, S1623]
@@ -36,3 +36,4 @@ Reading: at depth $2$ the agreement set of the sieve pair plus the next class is
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct after fix by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): (a) to (c) re-derived from relations (0) to (2). Statement fix before the first build (undefined symbols): old "Then (a) $g_1s'_1+g_2s'_2=g_1s'_1(1+\rho\,i^q)$ with $\rho\equiv1\pmod{\varpi^3}$ has", new "Then (a) with $g_j=1+\varpi^3z_j$ the normal-form units of the two terms, $g_1s'_1+g_2s'_2=g_1s'_1(1+\rho\,i^q)$ with $\rho=g_2/g_1\equiv1\pmod{\varpi^3}$ has". Status set to refereed.
+- 2026-10-30 Round 36: uses level relations (0) to (2) only, which are (L0) to (L2) of S4200. See attacks/round36-referee/Y4-report.md.

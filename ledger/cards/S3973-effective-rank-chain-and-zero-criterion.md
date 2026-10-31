@@ -3,7 +3,7 @@ id: S3973
 aliases: [S3973]
 kind: lemma
 title: Effective phase rank chain of bounds and zero criterion
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3160, S3163]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-12]
-referees: []
+referees: [attacks/round36-referee/referee-N33.md]
 superseded_by:
 tags: [round35, dicke, effective-rank, syzygy]
 lean:
@@ -38,3 +38,4 @@ Route 44 Theorem 1.2(2), second bullet, and its proof. Checked by referee R17.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the rank chain in S3160(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. Chain: $S=T$; $S=T_{\mathrm{red}}$ by S3971(3); $\mathcal W_{\mathrm{phan}}\subseteq\mathrm{Rel}$ gives $\rho_T(F)\le|T|-\dim\mathcal W_{\mathrm{phan}}$. Zero criterion: $F\ne\emptyset$ forces $\rho_S(F)=0\iff S=\emptyse

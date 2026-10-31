@@ -8,7 +8,7 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0543, S2360, S2420, S2620, S2621, S2623, S2842, S2881, S3163, S3805, S3970]
+uses: [S0001, S0543, S2360, S2620, S2621, S3163, S3805, S3970, S4090, S4114, S4156, S4160]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2108, S2149, S2801]
@@ -49,3 +49,7 @@ Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: one hyperplane through $x_0$ missing $A_{T'}$.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: uses only the indicator definition; degrees come from S3163.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; route 44 proof takes the codimension from S2842(2) with $E=\Omega_T^\circ$ alone.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: clause 1 uses S2420(1), which stands; the sealed citation means S4090(1).
+- 2026-10-30 attacks/round36-referee/Z4-report.md: clause 1 sharpens the cell terms of S2623(1), which stand in cell form as S4114(1).
+- 2026-10-30 Uses S2842(2) with $E=\Omega_T^\circ$, which S4156(2) covers as written; attacks/round36-referee/Z8-report.md.
+- 2026-10-30 Clause 2 uses the partition and disjointness only, S4160(1) and (2), attacks/round36-referee/Z9-report.md.

@@ -7,10 +7,10 @@ status: refereed
 priority: high
 date: 2026-10-05
 round: attacks/round26-towers
-uses: [S0100, S0101, S0103, S0380, S0392]
+uses: [S0100, S0101, S0380, S0392, S4180]
 related: [S0156, S0157, S0132, S0131, S0155, S0105, S0125, S0106]
 proofs: [attacks/round26-towers/02-tall-towers.md]
-referees: [attacks/round27-genericity/01-referee-A.md, attacks/round27-genericity/02-referee-B.md]
+referees: [attacks/round27-genericity/01-referee-A.md, attacks/round27-genericity/02-referee-B.md, attacks/round36-referee/referee-N67.md]
 superseded_by:
 tags: [exact, 2-adic, exchange, lattice]
 statement_sha: 75035be32c0734d8
@@ -35,3 +35,5 @@ Refereed 2026-10-06 by two independent referees (round 27, `attacks/round27-gene
 - 2026-10-05 created in round 26 by agent 02.
 - 2026-10-06 round 27: `uses:` re-pointed from the question S0106 to the definition card S0392 (only the notation A(M) is used); S0106 kept in related.
 - 2026-10-06 refereed Correct by referees A and B of round 27; status set to refereed.
+- 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N67.md`): Correct. Both inequalities and the "more precisely" clause re-derived. $u$ clears denominators, S4180 gives $e^{\min}\le a_{\max}$, and S0380 is applied only to the integral vector $ut_0$. |

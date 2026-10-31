@@ -3,7 +3,7 @@ id: S2441
 aliases: [S2441]
 kind: theorem
 title: octant magic-state probes and exact two-parameter asymptotic law log2 xi(D^n_k) = Theta(min(k, n-k) log2(2n / min(k, n-k))) for Dicke stabilizer extent
-status: proved
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S1701, S1702, S2301, S2305]
 proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf]
 referees: []
-superseded_by:
+superseded_by: S4301
 tags: [Dicke, extent, magic-states, product-probes, round31]
 lean:
 statement_sha: b96538c3f12363ae
@@ -36,6 +36,10 @@ Determines $\log_2\xi(|D^n_k\rangle)$ up to universal constant factors across th
 
 `attacks/round31-argon/08-dicke-extent-subcube-projections.md` Section 2 (Theorem 2.1); `literature/2610.06819v1.pdf` Lemma 2.13 and Proposition 6.3; verified numerically in `scripts/r31_08_dicke_extent_check.py`.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N122.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 08.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Wrong. (1): $p=1/10$ has $q=0.9>\cos^2(\pi/8)$. (2) drops the route's $c\ge p_M$: $n=10,k=1$ claims $\xi\ge11.55$, yet $\xi\le10$. (3) fails at $n=2,k=1$. |
+- 2026-10-31 (1) fails at $p=1/10$, (2) at $n=10$, $k=1$, (3) at $(n,k)=(2,1)$ (attacks/round36-referee/referee-N122.md); what stands is S4301, see attacks/round36-referee/Y14-report.md.

@@ -11,7 +11,7 @@ related: [S0023, S0622, S2107, S3103]
 proofs: [attacks/round32-krypton/11-writeup-2adic-flat-web-and-single-flat-log-law.md, writeup/flat_web_slicing_and_log_law.tex]
 date: 2026-10-26
 round: attacks/round32-krypton
-superseded_by: S2942
+superseded_by: S3840
 statement_sha: c913bdd4ad2746a6
 ---
 

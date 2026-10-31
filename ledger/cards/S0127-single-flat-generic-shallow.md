@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0100, S0101, S0126]
+uses: [S0001, S0100, S0101, S0126, S0120]
 related: [S0107, S0120, S0131]
 proofs: [attacks/round25-exchange/02-rigid-spans.md]
-referees: [attacks/round28-amax/04-referee-r25-02.md]
+referees: [attacks/round28-amax/04-referee-r25-02.md, attacks/round36-referee/referee-N70.md]
 superseded_by:
 tags: [exact, 2-adic, depth, single-flat, kerdock]
 statement_sha: e782c557a293fb29
@@ -32,3 +32,5 @@ Direct consequence of the separation lemma [[S0126]]: a point pair in a common f
 
 - 2026-10-02 created and proved in round 25 by agent 02.
 - 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Correct. Subtract the relation at two points of a fibre of the other phases: $v(g_j)\ge e-2$. Depth, $a_{\max}$ and the rigid case follow by S0101. |
+- 2026-10-31 Per attacks/round36-referee/referee-N70.md, rigid, lattice-rigid and the implication between them are read off S0120.

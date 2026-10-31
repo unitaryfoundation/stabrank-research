@@ -3,16 +3,16 @@ id: S3956
 aliases: [S3956]
 kind: theorem
 title: Two disjoint pairs cover a cell by translates of codimension-2 punctures from the external index set
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S2840, S2842, S2844, S3950]
+uses: [S0041, S2840, S3950, S4151, S4156]
 assumes: []
 concludes: []
 related: [S3123, S3368, S3955]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-41, attacks/round35-repair/W2-I-note.md#sec-3]
-referees: []
+referees: [attacks/round36-referee/referee-N46.md]
 superseded_by:
 tags: [round35, dicke, disjoint-pair-reflection, matching-number, deep-cell]
 lean:
@@ -41,3 +41,5 @@ Route 42 Theorem 4.1(2), (3); `attacks/round35-repair/W2-I-note.md`, section 3.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of S3123(2), (3).
+- 2026-10-30 Route 42 applies S2844(1) and S2842(2), which stand in S4151(1) and S4156(2) with the index set of S3950; attacks/round36-referee/Z8-report.md.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N46.md`): Minor. Every clause proved for $k\ge1$. The sealed text does not state $k\ge1$; the route uses it for disjoint cores. It arrives only through S3360 in S3950. |

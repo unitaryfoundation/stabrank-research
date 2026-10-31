@@ -7,7 +7,7 @@ status: proved
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0001, S2165, S2240, S2262, S2940]
+uses: [S0001, S2240, S2262, S2940, S4192]
 assumes: []
 concludes: []
 related: [S2951, S0424, S2107]
@@ -36,3 +36,4 @@ Route 33 Theorem 6.2(1); `attacks/round35-repair/referee-R09.md`, section S2951.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2951.
+- 2026-10-30 Needs the single-point puncture at $k=\lceil\log_2m\rceil$, $m$ odd, kept in S4192(3). attacks/round36-referee/Y3-report.md.

@@ -10,7 +10,7 @@ round: attacks/round28-amax
 uses: [S0001, S0100, S0101]
 related: [S0378, S0373, S0314, S0185, S0585]
 proofs: [attacks/round28-amax/03-target-relative.md]
-referees: [attacks/round28-amax/06-referee-r28.md]
+referees: [attacks/round28-amax/06-referee-r28.md, attacks/round36-referee/referee-N55.md]
 superseded_by:
 tags: [exchange, lattice, restriction, slice-and-lift]
 statement_sha: 664fadccb0f223fb
@@ -32,3 +32,4 @@ Each stabilizer state of $V$ restricts to a stabilizer state on $F$ or to $0$, s
 
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. Lemma 4.2 proves every clause: $\rho$ is injective by rank count, $\rho(L_S(V))\subseteq L_S(\rho(V))$, Nakayama both sides; slice is $F=\{x_n=0\}$. |

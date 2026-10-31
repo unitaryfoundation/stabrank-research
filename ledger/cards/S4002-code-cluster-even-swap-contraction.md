@@ -3,7 +3,7 @@ id: S4002
 aliases: [S4002]
 kind: theorem
 title: Odd-k code-cluster even-swap contraction on a coordinate subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3185, S2362, S2764]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-4, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#thm-61]
-referees: []
+referees: [attacks/round36-referee/referee-N99.md]
 superseded_by:
 tags: [dicke, even-swap-contraction, odd-k, stabilizer-code, round35]
 statement_sha: c5b37e190e374d47
@@ -41,3 +41,4 @@ Proof. Clause 1 is the count in [[S2764]](2), written out here so that this card
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, carding route Theorem 6.1(2b) in place of S3185.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N99.md`): Correct. $\mathcal{H} \le \mathcal{H}_1$ of index $2^\ell$, so the $X$-parts inside $\mathcal{H}$ have dimension $\ge |C| - 1 - \ell \ge k + 1$; RREF gives weight $\ge k + 1$; every $l \in K$ is annihilated. |

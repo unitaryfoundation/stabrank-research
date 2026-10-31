@@ -5,7 +5,7 @@ kind: theorem
 status: refereed
 priority: high
 tags: [dicke-state, stabilizer-rank, component-collapse, leader-component-fusion, triangular-hypergraph]
-uses: [S0001, S0041, S0164, S2401, S2402, S2643, S2681, S2682, S2683, S3085, S2342, S3750, S3926]
+uses: [S0001, S0041, S0164, S2681, S2682, S3085, S2342, S3750, S3926, S4117]
 related: [S0023, S0351, S0622]
 proofs: [attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5.md]
 created: 2026-10-22
@@ -40,3 +40,6 @@ Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R15.md`): Minor. Both clauses are unit-coefficient algebra, checked directly. Route 7.1(2) is narrower than sealed clause 2; repair: set extra fresh pieces to $c'=0$ and read $e_{\mathrm{sh}}=e_{\mathrm{cut}}$. |
 - 2026-10-30 attacks/round35-repair/succ-10-12-report.md: S3081 replaced by S3750, S2342 (R15), so the card escapes the taint of S3081.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md: re-pointed (R15 Minor, yes), S3085 stays; shifts use $c'=c+d$, opposite to S3920, admissible wherever $d$ is constant on 2-cell edges.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: route 40 section 7 cites neither; unit-coefficient algebra on S3750 phases.
+- 2026-10-30 attacks/round36-referee/Z4-report.md: uses the cutoff setting of S2643, unchanged in S4117.
+- 2026-10-30 Round 36: route 40 sections 6, 7 never cite S2683; edge dropped; attacks/round36-referee/Z5-report.md.

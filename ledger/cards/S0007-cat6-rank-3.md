@@ -8,7 +8,7 @@ date: 2021-01-01
 round: literature
 uses: [S0001, S0002]
 proofs: ["literature: Qassim, Pashayan, Gosset, Quantum 5 (2021) 606", attacks/round11-fibre-sa/n7/pair_recursion.py]
-referees: ["literature: published, peer reviewed"]
+referees: ["literature: published, peer reviewed", attacks/round36-referee/referee-N75.md]
 tags: [T-state, cat, literature]
 statement_sha: 60fcc84b71fd5959
 ---
@@ -28,3 +28,4 @@ Literature; re-verified numerically to $10^{-15}$ in `attacks/round11-fibre-sa/n
 ## History
 
 - 2026-10-02 card created (seed).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N75.md`): Correct. Hand check of QPG's identity: the three-term sum has amplitudes $2^{-5/2}i^{w/2}$ at $w=0,2,4,6$, zero at odd $w$; all three terms are stabilizer states. |

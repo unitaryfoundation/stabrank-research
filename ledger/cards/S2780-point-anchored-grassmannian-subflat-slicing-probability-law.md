@@ -8,12 +8,12 @@ priority: high
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
-uses: [S0100, S2100, S2480]
+uses: []
 assumes: []
 concludes: []
 related: [S2108, S2149, S2481, S2484, S2545, S2781, S2782]
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N10.md]
 superseded_by:
 tags: [cells, punctured-flat, grassmannian, point-anchored, kraft-inequality, subflat-slicing, round31]
 statement_sha: f82ad705e06b0beb
@@ -42,3 +42,5 @@ Establishes the point-anchored counterpart of `S2480`: instead of fixing a direc
 
 - 2026-10-22: Created in Round 31 Wave 2 (Branch `argon`) by Agent 25.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Minor. Clauses 1, 2 and the existence criterion check. In clause 3 the final $\le$ needs $B\subseteq\bigcup_lB_l$ and the strict $<$ needs $B\ne\emptyset$. |
+- 2026-10-30 attacks/round36-referee/Z7-report.md: listed, never invoked (attacks/round36-referee/referee-N10.md); S2480 is a comparison only.

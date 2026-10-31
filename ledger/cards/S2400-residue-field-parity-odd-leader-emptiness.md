@@ -7,12 +7,12 @@ status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0052, S2140, S2240]
+uses: [S2240]
 assumes: []
 concludes: []
 related: [S2147, S2241, S2242, S2243, S2244, S2401, S2402, S2403, S2404, S2405]
 proofs: [attacks/round31-argon/06-outside-layer-3cell-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N01.md]
 superseded_by:
 tags: [ambient-vanishing, residue-field-parity, odd-leader-emptiness, 3-cell-emptiness, kraft-sum-rule, round31]
 statement_sha: 3c081b28c4868bee
@@ -43,3 +43,5 @@ Proved in `attacks/round31-argon/06-outside-layer-3cell-protrusion.md` Section 1
 ## History
 
 - 2026-10-22 created in round 31 by agent 06.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N01.md`): Correct. Every clause follows from S2240(1) and $R/\varpi R\cong\mathbb F_2$; Kraft and the codimension bound re-derived by hand. |
+- 2026-10-30 attacks/round36-referee/Z1-report.md: attacks/round36-referee/referee-N01.md finds neither invoked in route 06 section 1; S2240 carries both.

@@ -2,18 +2,19 @@
 id: S3222
 kind: theorem
 title: "Master 3-cell extinction and hull-compressed layer-slicing synthesis on Ov_3(H_deep) at fixed k >= 3"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S0004, S2342, S2343, S2401, S2402, S2620, S2643, S2681, S2682, S2687, S2784, S2820, S2821, S2824, S2825, S2840, S2841, S2842, S2844, S2861, S2862, S2880, S3220]
+uses: [S0001, S0004, S2342, S2343, S2401, S2402, S2620, S2643, S2681, S2682, S2784, S2820, S2821, S2824, S2825, S2840, S2841, S2842, S2844, S2861, S2862, S2880, S3220]
 assumes: []
 concludes: []
-related: [S0023, S0045, S0351, S0622, S2149]
+related: [S0023, S0045, S0351, S0622, S2149, S4143]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 tags: [dicke, deep-3cells, component-collapse, layer-hull, symplectic-isotropy, referee-synthesis]
+superseded_by: S4143
 statement_sha: 30fe002cc7efdfad
 ---
 
@@ -39,3 +40,12 @@ Let $k \ge 3$ be a fixed integer (in particular $k = 3$ or $k = 5$), set $e_{\ma
 ## Proof
 
 Combine `S2643` and `S2880` for (1), `S2682`(2)–(3) for (2), `S2681` and `S2682`(1) for (3), `S2861` and `S2862` for (4), `S2820` and `S2821` for (5), `S2824` and `S2825` with the sharpened 3-cell relative-phase degree $3(|T|-1) = 6$ of `S2620` for (6), and `S2840`–`S2844` for (7). $\blacksquare$
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N10.md`, under this card.
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Wrong. Clause 4 drops the size hypotheses of S2862: an example with three deep pieces has $c=0<r_{12}=1$ and $\mathrm{Ov}_4(H_{\mathrm{deep}})=\emptyset$. Other six clauses hold on one reading of $\Delta_3$. |
+- 2026-10-30 attacks/round36-referee/Z7-report.md: clause 4 drops the size hypotheses, $k=3$, $n=100$ (attacks/round36-referee/referee-N10.md); S4143 keeps the seven clauses at cutoff 2 with those hypotheses.

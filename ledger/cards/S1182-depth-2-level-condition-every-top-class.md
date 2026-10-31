@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round29-depth
-uses: [S0001, S0004, S0346]
+uses: [S0001, S0004, S4200]
 related: [S0342, S0347, S0144, S0164, S1180, S1181]
 proofs: [attacks/round29-depth/29-chi-D72.md]
 referees: [attacks/round29-depth/42-referee-29.md]
@@ -35,3 +35,4 @@ Add level relation (1) to level relation (2) of [[S0346]] (the private note's le
 
 - 2026-10-10 created in round 29 by route 29.
 - 2026-10-10 refereed Correct by round 29 route 42 (`attacks/round29-depth/42-referee-29.md`): re-derived from the level relations of [[S0346]]; [[S0347]] moved from `uses` to `related` (comparison only); Description: the "15 surviving triples" count is route 29's convention. Statement unchanged. Status set to refereed.
+- 2026-10-30 Round 36: the sealed 'normal form' and level relations of S0346 are the preamble and (L0) to (L2) of S4200, stated there for every 0/1 vector. See attacks/round36-referee/Y4-report.md.

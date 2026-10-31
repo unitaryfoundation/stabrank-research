@@ -3,7 +3,7 @@ id: S3790
 aliases: [S3790]
 kind: lemma
 title: Parity-lattice dichotomy for sign matrices of rank at most 4
-status: proved
+status: refereed
 priority: high
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S2464, S2903, S2904, S2941, S2462]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-8]
-referees: []
+referees: [attacks/round36-referee/referee-N16.md]
 superseded_by:
 tags: [round35, single-flat, parity-lattice, smith-normal-form]
 lean:
@@ -43,3 +43,4 @@ The proof needs no script. For $\rho\le3$ the only nonsingular determinant is $\
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2464(2).
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. $B$ is a basis of the parity lattice when $|\det B|=2^{\rho-1}$; in case 2, Cramer exchange and $\|y\|=1$ force columns and rows $\pm$; all-ones row and column fix signs. |

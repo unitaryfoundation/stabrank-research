@@ -3,7 +3,7 @@ id: S3962
 aliases: [S3962]
 kind: theorem
 title: Free-cone-free hull layer bound in reduced form D_{k'-1}(d) + (s_max - 1)/k' binom(d, k'-1)
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3141, S2821, S3963, S3967]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-referees: []
+referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
 tags: [round35, dicke, layer-hull, degree-drop, column-multiplicity]
 lean:
@@ -39,3 +39,4 @@ Route 43, section 2, Theorem 2.1(2), proof. The case $k' = 1$ checked separately
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-I from S3141(2), first inequality.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N76.md`): Correct. Linear combination is an identity; summing lower slices gives the display. At $k' = 1$ the empty sum needs $\mathbf{1}_{0 \in \widetilde{A}} = 0$, supplied by parity (S2820(2), stated in the route). |

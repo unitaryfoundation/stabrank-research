@@ -3,16 +3,16 @@ id: S2381
 aliases: [S2381]
 kind: proposition
 title: Abelian kernel intersection and single-phase character-coset basis for merged full-support codes
-status: proved
+status: refereed
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
-uses: [S0001, S2380]
+uses: [S0001, S4270]
 assumes: []
 concludes: []
 related: [S2160, S2262]
 proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md]
-referees: []
+referees: [attacks/round36-referee/referee-N79.md]
 superseded_by:
 tags: [quadratic-phases, code-merging, kernel-intersection, character-coset, qup2, round31]
 statement_sha: 70a9a9614a0a5b8c
@@ -40,3 +40,5 @@ Proved in `attacks/round31-argon/05-qup2-warning-sigma-clustering.md` Section 1.
 ## History
 
 - 2026-10-22 created in round 31 by agent 05.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N79.md`): Correct. All three clauses checked directly. Only Regime I of S2380 is invoked, where its formula is right. |
+- 2026-10-31 Invokes only the case $v=0$ and the symbol $g_1$, unchanged in S4270. attacks/round36-referee/Y11-report.md.

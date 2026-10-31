@@ -3,18 +3,19 @@ id: S3562
 aliases: [S3562]
 kind: lemma
 title: "Intersection-level three-regime shared non-free coordinate pinning and in-layer anchor-difference nullvector law"
-status: refereed
+status: refuted
 priority: high
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
-uses: [S2101, S2420, S2560, S2561, S2620, S2621, S2720, S2721, S2722, S3761, S3763, S3992]
+uses: [S2101, S2560, S2561, S2620, S2621, S2720, S2721, S2722, S3761, S3763, S3992]
 assumes: []
 concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3563, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 tags: [dicke, three-regime, shifted-cone, coordinate-pinning, anchor-difference, nullvector, round32, krypton]
+superseded_by: S4282
 statement_sha: 5e3271317ab6e5d8
 ---
 
@@ -41,6 +42,8 @@ Establishes two structural laws for multi-cell Dicke layer intersections: (1) on
 
 Proved in `attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md`, Section 2.1 (Lemma 2.1), and verified numerically in [[S3563]].
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N87.md`, under this card.
+
 ## History
 
 - 2026-10-26 created in round 32 by agent 16.
@@ -49,3 +52,6 @@ Proved in `attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.
 - 2026-10-30 attacks/round35-repair/W2-J-report.md: clause 2 uses S2621 and S3761 only, so S3164 leaves `uses`.
 - 2026-10-30 attacks/round35-repair/W2-K-report.md: S3182 here means S3182(1), now S3992.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: route 16 Lemma 2.1 never cites S2622; clause 2 uses S2621 and S3761 only.
+- 2026-10-30 attacks/round36-referee/Z2-report.md: route 16 of round 32 never cites S2420, and this card has no $D_k$; edge dropped.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Wrong. Part 2's explicit $\hat q_{1j}$ omits $a_j(\lambda_{l_1}\oplus\lambda_{l_1}(x_0))$; explicit $n=3$, $k=1$ decomposition has left side $0$, right side $-\frac{1+i}2$. Part 1 stands. |
+- 2026-10-31 Round 36: part 2's explicit $\hat q_{1j}$ omits $a_j(\lambda_{l_1}\oplus\lambda_{l_1}(x_0))$ (attacks/round36-referee/referee-N87.md); part 1 stands; successor S4282, see attacks/round36-referee/Y12-report.md.

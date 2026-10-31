@@ -7,7 +7,7 @@ status: stated
 priority: parked
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0110, S0140, S0441, S0443]
+uses: [S0001, S0041, S0140, S0443, S4181, S4224]
 related: [S0147, S0053]
 proofs: []
 referees: []
@@ -33,3 +33,5 @@ Question 2.12 of route 03. True for $|W|=2$ ([[S0110]]) and for the triangle ([[
 - 2026-10-02 created in round 25 by agent 03.
 - 2026-10-05 coordinator: uses re-pointed (S0145 -> S0441, S0148 -> S0443) after round 26 referee 05 deprecated the old cards (`attacks/round26-towers/05-referee-r25-03.md`).
 - 2026-10-12 parked by the coordinator (ledger review): a question of the round-25 exchange programme, whose aim, the universal exchange law, is refuted ([[S0664]]); no open card depends on it.
+- 2026-10-30 Edge S0110 re-pointed to S4181: only the case $|W|=2$ of the question is cited, depth at most 2; see attacks/round36-referee/Y2-report.md.
+- 2026-10-31 Edge S0441 re-pointed to S4224: the question cites only the constant-ratio clause, which stands; see attacks/round36-referee/Y6-report.md.

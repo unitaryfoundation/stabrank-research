@@ -7,7 +7,7 @@ status: refereed
 priority: normal
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0100, S0164, S0165, S0920, S0923, S2127]
+uses: [S0100, S0164, S0920, S0923, S2127, S4212]
 assumes: []
 concludes: []
 related: [S2128, S2129, S2130]
@@ -38,3 +38,4 @@ Proposition 3.2 of `attacks/round30-structure/23-cell-01-rank.md`. Unifies the v
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.8): valuation prefixes in truncated spines verified. Status set to refereed.
+- 2026-10-31 Edge S0165 re-pointed to S4212: clause 3 cites part (2), unchanged and same label; see attacks/round36-referee/Y5-report.md.

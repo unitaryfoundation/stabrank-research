@@ -7,7 +7,7 @@ status: stated
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S0041, S2240, S2401, S3000]
+uses: [S0041, S2240, S3000, S4080]
 related: [S3001, S2802, S3760]
 proofs: []
 referees: []
@@ -44,3 +44,4 @@ The coefficients may be taken in $\mathbb Q(i)$ without loss for any decompositi
 ## History
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E. Fixes the setting that S3000, S3001, S3003 leave implicit.
+- 2026-10-30 attacks/round36-referee/Z1-report.md: ordering and $\zeta_{12}$ are as in S4080.

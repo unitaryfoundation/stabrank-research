@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S1122, S1125, S1143, S1142, S1181, S0727, S0624]
 proofs: [attacks/round30-structure/01-bounded-depth.md]
-referees: [attacks/round30-structure/10-referee-01.md]
+referees: [attacks/round30-structure/10-referee-01.md, attacks/round36-referee/referee-N40.md]
 superseded_by:
 tags: [Dicke, second-layer, 2-adic, exchange, obstruction]
 statement_sha: fd6c581a25978e01
@@ -36,3 +36,4 @@ Why it matters (round 30 brief, route 01 target): "a rank-attaining decompositio
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct after fix by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): both directions and the use of S0620 at $k=2$ re-derived. Statement fix before the first build (S1125 is $n^{1+\epsilon}$, not "superlinear"): old "In particular "$(\mathrm R_{f,3})$ for all large $n$ with $f$ superlinear" is equivalent to [[S1125]].", new "In particular, for $f\le F_3$, $(\mathrm R_{f,3})$ at $n$ holds iff $\chi(D^n_2)\ge f(n)$, and "$(\mathrm R_{f,3})$ for all large $n$ with $f(n)\ge n^{1+\epsilon}$ for some $\epsilon>0$" is equivalent to [[S1125]]."; Description adjusted to match. Status set to refereed.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Minor. Both implications and the $F_3$ iff hold. The S1125 equivalence is proved only with $f$ existentially quantified, not for each fixed $f$. Repair: take $f=n^{1+\epsilon}$ for the converse. |

@@ -3,13 +3,13 @@ id: S0333
 aliases: [S0333]
 kind: theorem
 title: S(m) = m + 1 for 3 <= m <= 5 and S(6) = 8
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0300]
 related: []
 proofs: [writeup/series/02_spanning_middle_layer.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
 tags: [spanning, exact-values]
 statement_sha: 8bf55c3c182443b5
@@ -31,3 +31,4 @@ Note 2, Proposition 6. The lower bound $S(m)\ge\dim\mathrm{Sym}_m=m+1$ is trivia
 ## History
 
 - 2026-10-02 card created from Note 2 of the Dicke series.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. Note 2 Prop 6 with Note 4 Cor 2. Span $V_m$, lower bound $S(6)\ge8$ and identity (5) rederived by hand. |

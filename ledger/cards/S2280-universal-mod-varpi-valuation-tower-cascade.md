@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-10-14
 round: attacks/round30-structure
-uses: [S0001, S0100, S0373, S0662, S0663, S1320, S1540, S1541, S1680, S2180]
+uses: [S0001, S0100, S0373, S0662, S0663, S1320, S1540, S1541, S1680, S4254]
 assumes: []
 concludes: []
 related: [S1322, S1546, S2183, S2281, S2282, S2283]
@@ -40,3 +40,4 @@ In a general lift in $V$ ([[S1680]]), the non-zero Walsh slices $b_z = \sum_{l \
 ## History
 
 - 2026-10-14 created in round 30 by route 31.
+- 2026-10-31 Reads slices in the sigma normalisation, as a Pauli image of the ray; this is S4254 clause 2. attacks/round36-referee/Y9-report.md.

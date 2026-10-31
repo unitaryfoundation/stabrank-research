@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-02
 round: attacks/round25-exchange
-uses: [S0001, S0041, S0140, S0141, S0203, S0204]
+uses: [S0001, S0041, S0140, S0141, S0204, S4221]
 related: [S0101, S0057]
 proofs: [attacks/round25-exchange/03-compression.md]
-referees: [attacks/round26-towers/05-referee-r25-03.md]
+referees: [attacks/round26-towers/05-referee-r25-03.md, attacks/round36-referee/referee-N61.md]
 superseded_by:
 tags: [exact, 2-adic, exchange]
 statement_sha: e6754ebdfa33e37b
@@ -34,3 +34,5 @@ Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §6: 
 
 - 2026-10-02 created and proved in round 25 by agent 03.
 - 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N61.md`): Correct. A spanning set contains a basis, so $\chi(w_W)\le\dim V'$. Restrictions of stabilizer states to flats are stabilizer or 0. Item (d) re-derived from $V_W=\Pi_+V_W\oplus\Pi_-V_W$. |
+- 2026-10-31 Edge S0203 re-pointed to S4221: item (d) is the rank equality, which stands; see attacks/round36-referee/Y6-report.md.

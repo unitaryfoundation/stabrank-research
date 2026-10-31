@@ -7,10 +7,10 @@ status: refereed
 priority: normal
 date: 2026-10-10
 round: attacks/round30-structure
-uses: [S0001, S0004, S1660, S1664]
+uses: [S0001, S0004, S1664]
 related: [S0316, S0343, S0371, S1761, S0727, S1763]
 proofs: [attacks/round30-structure/08-symmetric-01-targets.md, attacks/round15-symmetric/README.md]
-referees: [attacks/round30-structure/13-referee-08.md]
+referees: [attacks/round30-structure/13-referee-08.md, attacks/round36-referee/referee-N50.md]
 superseded_by:
 tags: [symmetry, structure, Dicke, symmetric-target]
 statement_sha: 780b5d0162be529c
@@ -32,3 +32,5 @@ Strengthens [[S1660]](c) (route 03: exactly one optimal decomposition) to fewer 
 
 - 2026-10-10 created in round 30 by route 08.
 - 2026-10-10 refereed Correct by round 30 route 13 (`attacks/round30-structure/13-referee-08.md`).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. Index below $n$ gives $A_n$; $A_n\to S_\chi$ is trivial; S1664(a) gives the 18 rays; $n\ge5$ makes $g$ well defined on all four residues. |
+- 2026-10-31 Per attacks/round36-referee/referee-N50.md, S1660 is never invoked: it is a comparison only, and route Proposition 4.10 is self-contained.

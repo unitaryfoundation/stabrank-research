@@ -4,7 +4,7 @@ slug: hull-dimension-refinement-of-depth-energy-inequality
 kind: theorem
 title: "Hull-Dimension Refinement of the Per-Piece Depth-Energy Inequality Eliminating S1142 Phantom Pieces"
 priority: high
-status: refereed
+status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 agent: 04
@@ -12,6 +12,7 @@ tags: [dicke, second-layer, depth-energy, layer-hull, S1142-compression]
 uses: [S1120, S1121, S1142, S2541]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 date: 2026-10-22
+superseded_by: S4102
 statement_sha: c76a77f3b20bcb47
 ---
 
@@ -25,3 +26,12 @@ Let $D^n_k = \sum_{l=1}^M \tau_l \mathbf{1}_{A_l}$ be an exact stabilizer decomp
 
 ## Description
 Since $A_l \cap \Lambda_k \subseteq A_l^{(k)}$, intersecting each intermediate flat $B_{l,r}$ and complement hyperplane $H'_{l,r}$ of the adaptive cover of `S1120` with $A_l^{(k)}$ restricts the process to the $d_l^{(k)}$-dimensional affine space $A_l^{(k)}$. Stopping as soon as $\dim(B_{l,r} \cap A_l^{(k)})$ can no longer be reduced by pieces of dimension $\le a+k$ uses at most $t_l \le \min(d_l^{(k)}, a+k+\delta_l)$ hyperplanes of $A_l^{(k)}$ (each covered on $\Lambda_k$ by a flat of dimension $\le \min(d_l^{(k)}-1, a+k)$) plus the final flat $B_l^{(k)} = \mathrm{aff}(A_l \setminus U_{\le a+k}) \cap A_l^{(k)}$ of dimension $\le \min(d_l^{(k)}, a+k+1+\delta_l)$. By `S1120`, this gives $h_{A_l}(k) \le D_k(\min(d_l^{(k)}, a+k+\delta_l))$, and summing over $l \in [M]$ yields (2). $\square$
+
+## Evidence
+
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N03.md`, under this card.
+
+## History
+
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N03.md`): Wrong. Sealed $\delta_l$ is not S1120's depth. At $n=6,k=2,a=1$ the decomposition $\frac12\mathbf 1_{E_6}-\frac12i^{\lvert x\rvert}\mathbf 1_{E_6}-\mathbf 1_{\{1^6\}}+\dots$ gives $15\le14$ and $\dim B=5>4$. |
+- 2026-10-30 Round 36: both inequalities fail at $n=6$, $k=2$, $a=1$ (referee N03); S4102 keeps the trivial parts only. See attacks/round36-referee/Z3-report.md.

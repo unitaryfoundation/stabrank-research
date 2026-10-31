@@ -3,13 +3,13 @@ id: S0334
 aliases: [S0334]
 kind: theorem
 title: c*_k <= min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))
-status: proved
+status: refereed
 date: 2026-10-02
 round: attacks/dicke-program
-uses: [S0001, S0004, S0301, S0309, S0362]
+uses: [S0001, S0004, S0301, S0309, S0362, S0310]
 related: [S0310]
 proofs: [writeup/series/02e_spanning_beyond_13.tex]
-referees: []
+referees: [attacks/round36-referee/referee-N70.md]
 superseded_by:
 tags: [Dicke, layer-constant, upper-bound]
 statement_sha: 9af94579929965b2
@@ -31,3 +31,5 @@ Note 2e, Corollary 6: the complete layer $K^{(k)}_s$ is a tile of rank at most $
 
 - 2026-10-02 card created from Note 2e of the Dicke series.
 - 2026-10-03 `uses` re-pointed from the deprecated [[S0331]] to [[S0362]].
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Minor. Lift identity, Cliffords, base cases and entropy optimum re-derived. The $\rho$ clause needs the limit to exist (not in `uses`); $1.66167\ldots$ is a rounding of $1.661665\ldots$; the exact form governs. |
+- 2026-10-31 Per attacks/round36-referee/referee-N70.md, existence of $\rho$ is superadditivity of $-\log_2c^*_k$, which is S0310 with Fekete; S0313 cannot be added, as that would be a cycle.

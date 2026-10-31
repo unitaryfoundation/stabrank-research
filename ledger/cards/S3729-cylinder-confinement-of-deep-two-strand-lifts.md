@@ -3,17 +3,17 @@ id: S3729
 aliases: [S3729]
 kind: theorem
 title: cylinder confinement of all pieces of a deep two-strand lift in V in the regimes of S2281 and S2282
-status: proved
+status: refuted
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0662, S1680, S2180, S2280, S2281, S2282, S3727]
 assumes: []
 concludes: []
-related: [S3533, S3532, S3530, S1546, S1322]
+related: [S3533, S3532, S3530, S1546, S1322, S4292]
 proofs: [attacks/round35-repair/succ-14-note.md]
 referees: []
-superseded_by:
+superseded_by: S4292
 tags: [lossless-lifts, cylinder-support, two-strand-chain, round35]
 lean:
 statement_sha: ddcdbf0b87b4b14e
@@ -31,6 +31,10 @@ Successor of the surviving part of clause (1) of [[S3533]]. In the chain the act
 
 `attacks/round35-repair/succ-14-note.md`, Section 6.
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N72.md`, under this card.
+
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-14.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Wrong. Example K below, $L=3$, $k=1$, $\varphi=\mathbf 1$: both regimes hold, $s'_{B^0_a}(\cdot,1)=0$. The cited S2281(2) is false: two collapses at $j=1,3$ return a strand to level $3$. |
+- 2026-10-31 Example K, attacks/round36-referee/referee-N72.md, refutes it; Example K3 also removes the root-pair remainder. S4292 takes support preservation as hypothesis. attacks/round36-referee/Y13-report.md.

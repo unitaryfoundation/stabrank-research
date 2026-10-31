@@ -3,7 +3,7 @@ id: S3901
 aliases: [S3901]
 kind: lemma
 title: Cross-shell edge holonomy of component roots at gap 1 and 2
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3062, S3085, S3693]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-1, attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]
-referees: []
+referees: [attacks/round36-referee/referee-N24.md]
 superseded_by:
 tags: [2-adic, spanning-forest, cross-shell, 3-cell, successor]
 lean:
@@ -42,3 +42,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 1. No computation.
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3062, clause on holonomy.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N24.md`): Correct. $\theta=\bar\eta(1+\zeta)+\varpi^\delta$ recomputed; each nonzero case bounds $e$ through $v(c_{l_1}-c_{l_2})$. Second clause is S3900 plus S2342(3). |

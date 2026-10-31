@@ -3,7 +3,7 @@ id: S3995
 aliases: [S3995]
 kind: theorem
 title: Proper-subflat cell invariance and zero-support kernel on a coordinate subcube
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S3183, S3996]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-4]
-referees: []
+referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
 tags: [dicke, coordinate-subcube, singleton-pinning, round35]
 statement_sha: f414791bd521b576
@@ -39,3 +39,4 @@ Clause (1) of the refuted [[S3183]], whose proof stands (referee R18). Pieces fu
 ## History
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of S3183(1).
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Correct. Clause 1 is set theory from the S2882 partition. Clause 2 is S2761(1),(2),(3) inside $\mathbb F_2^S$ with $H'=H_{\mathrm{prop}}$; the hypothesis $y_0\notin U$ is not needed. |

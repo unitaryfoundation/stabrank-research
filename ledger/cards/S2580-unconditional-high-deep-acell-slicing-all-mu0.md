@@ -3,7 +3,7 @@ id: S2580
 aliases: [S2580]
 kind: theorem
 title: unconditional high-deep truncated cell and affine-phase-cell layer slicing for all mu_0 >= 1
-status: refereed
+status: refuted
 priority: high
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S2104, S2105, S2106, S2149, S2150, S2263, S4063]
 proofs: [attacks/round31-argon/15-referee-round30-waves22-31.md#4-general-mu_0-high-deep-slicing-theorem-s2580]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
-superseded_by:
+superseded_by: S4104
 tags: [Dicke, 2-adic, cell-closure, slicing, general-k, deep-multiplicity, round31]
 lean:
 statement_sha: a974147e331b4fd3
@@ -47,7 +47,11 @@ Why the outside-layer obstruction of `S2144(3)` does not arise: instead of attem
 
 `attacks/round31-argon/15-referee-round30-waves22-31.md` §4 (Theorem 4.1).
 
+Refuted in round 36: the counterexample is in `attacks/round36-referee/referee-N03.md`, under this card.
+
 ## History
 
 - 2026-10-22 created in round 31 by agent 15 to provide the explicit general-$\mu_0$ high-deep slicing bridge for [[S2150]], extending [[S2243]] and [[S2244]] from $\mu_0=2$ to all $\mu_0 \ge 1$.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: S2244 is the template only; $a_N$ here is layer-size. The display stands.
+- 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N03.md`): Wrong. Sealed $s_{\mu_4}(4)=4$ is false: an explicit $4\times4$ $\mu_4$ matrix has top exponent 5, and a legal decomposition forces $\tilde c=c$ at depth 5. The S2149 implication is also unproved. |
+- 2026-10-30 Round 36: sealed $s_{\mu_4}=4$ fails at $\mu_0=4,5$, matrix ceiling 5; S4104 uses true ceilings and drops the S2149 implication. See attacks/round36-referee/Z3-report.md.

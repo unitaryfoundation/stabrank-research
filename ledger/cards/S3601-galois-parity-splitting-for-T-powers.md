@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S0016, S0018]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#2-galois-parity-splitting-s3601]
-referees: [attacks/round33-xenon/02-referee-01.md]
+referees: [attacks/round33-xenon/02-referee-01.md, attacks/round36-referee/referee-N108.md]
 superseded_by:
 tags: [T-state, cat-state, Galois, parity, spanning-number, round33, xenon]
 statement_sha: ba1e1209a709a9db
@@ -37,3 +37,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 2 (proof); attacks/round
 
 - 2026-10-27 created in round 33 (xenon); statement and proof transcribed from the sibling repository's wiki page of 2026-10-16 (there called the Galois parity-splitting theorem for $|H\rangle$).
 - 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct); status set to refereed.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N108.md`): Correct. Entries of rescaled stabilizer states lie in $\mathbb Z[i]$; solve over $K=\mathbb Q(i,\sqrt2)$ and compare $\{1,\sqrt2\}$-components. The spanning-number clause is then immediate from S0001 and S0300. |

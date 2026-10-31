@@ -7,7 +7,7 @@ status: stated
 priority: high
 date: 2026-04-14
 round: attacks/round30-structure
-uses: [S0052, S0623, S2243, S2240, S2580, S4064]
+uses: [S0623, S2243, S2240, S4064, S4104]
 assumes: [S2149]
 concludes: [S0622, S0023]
 related: [S1926, S1927, S2146, S2144, S2145, S2147, S2148, S2260, S2263, S4063]
@@ -42,3 +42,5 @@ Proved in `attacks/round30-structure/24-layer-cell-pruning.md` (Section 5.3, The
 - 2026-04-14 created in round 30 by Agent 3 (Route 24).
 - 2026-10-14 refereed by round 30 route 29 (attacks/round30-structure/29-referee-24-layer-protrusion.md Section 1.3): reduction from S2149 to S0622 and S0023 proved unconditionally via S2243 and S2244. Status set to refereed.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: missing step: sealed S2149 bounds multiplicity on layer points, while closure needs a Hilbert bound on the overlap in $\mathbb F_2^n$. The refereed proof assumed the Hilbert form.
+- 2026-10-30 Stays stated: the slicing display is S4104(3), and the step from sealed S2149 to the Hilbert bound stays missing. See attacks/round36-referee/Z3-report.md.
+- 2026-10-30 The slicing display is S4104(3); the card never invokes S0052; attacks/round36-referee/Y1-report.md.

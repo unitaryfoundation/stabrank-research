@@ -3,16 +3,16 @@ id: S3708
 aliases: [S3708]
 kind: theorem
 title: Factor-M-free Erdos-Rado bound on the non-vanishing part of a hub
-status: proved
+status: refereed
 priority: normal
 date: 2026-10-30
 round: attacks/round35-repair
-uses: [S3124, S3703, S3707]
+uses: [S3703, S3707, S4302]
 assumes: []
 concludes: []
 related: [S3367, S3369, S3706]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-6]
-referees: []
+referees: [attacks/round36-referee/referee-N103.md]
 superseded_by:
 tags: [round35, dicke, multi-cell-sunflower, erdos-rado, factor-M-free]
 lean:
@@ -36,3 +36,5 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 6.
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-07.
+- 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N103.md`): Correct. $p=B+1$ meets S3707's threshold and gives $\dim(F_p\cap A_{l^*})\ge\max(T_*,d)+1>d$, a contradiction; classical Erdos-Rado gives $|E|\le k!\,B^k$. |
+- 2026-10-31 The proof needs only Erdos-Rado, S3124(1), kept in S4302(1) for any subset of the layer; attacks/round36-referee/Y14-report.md.
