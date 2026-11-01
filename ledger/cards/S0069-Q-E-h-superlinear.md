@@ -3,13 +3,14 @@ id: S0069
 aliases: [S0069]
 kind: question
 title: is E(h) superlinear?
-status: stated
+status: deprecated
 priority: normal
 date: 2026-09-28
 round: attacks/round23-capture
 uses: [S0039, S0068]
 related: [S0067]
 tags: [exact, capture, open]
+superseded_by: S3444
 statement_sha: 9b36283c7e0864f7
 ---
 
@@ -28,3 +29,4 @@ The exact sub-problem behind single-flat point capture [[S0067]]: a necessary co
 ## History
 
 - 2026-10-02 card created (backfill of round 23).
+- 2026-10-31 Answered: S3444 gives $E(h)\ge h^2/(32\log_2(2h))$, which is superlinear.

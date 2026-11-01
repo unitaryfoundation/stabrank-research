@@ -62,7 +62,7 @@ graph LR
   S0066["S0066 WHC (Conj 3.7): weighted restricted matrices have no tiny nonzero eigenvalue"]:::open
   S0067["S0067 single-flat point capture, Conj 47.1(eps) for eps ‹ 1/2"]:::open
   S0068["S0068 E(h) ≥ h/2 + 1"]:::refereed
-  S0069["S0069 is E(h) superlinear?"]:::open
+  S0069["S0069 is E(h) superlinear?"]:::deprecated
   S0070["S0070 flag recursion with mass-based section bounds is capped at alpha ≥ 2 (route 57)"]:::refereed
   S0071["S0071 Target 4.2 / Conj 5.5: Schur-power exponent alpha ‹ k/2 for divisible codes"]:::open
   S0100["S0100 exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V)"]:::refereed
@@ -1775,6 +1775,121 @@ graph LR
   S4431["S4431 weighted restricted spectral frame - a stabilizer span captures at most the low coverage, plus H/(N tau), plus the capture of the eigendirections of K below tau"]:::refereed
   S4440["S4440 Q - in an optimal decomposition of a Dicke state, must the relative quadratic part of a large overlap vanish"]:::open
   S4441["S4441 Q - does the logarithmic depth bound of S4412 survive mixed footprints, without hypothesis NM"]:::open
+  S4450["S4450 Coset Gram bound for combinations of quadratic phases, with the isotropic case tight on the tower"]:::refereed
+  S4451["S4451 Peak-to-average is additive across a glue and multiplicative across a tensor; tree families with eta = 1/2 have B = 3s - 2"]:::refereed
+  S4452["S4452 Separator bound - a family with small dual separator and many parts beats the square-root exponent"]:::refereed
+  S4453["S4453 Density exponent is tensor stable - s terms of a product family have density at least s^(-kappa); tower phases have s^(-2)"]:::refereed
+  S4454["S4454 Moved terms - density is controlled by the terms a twisted translation moves; private direction gives 1/4; delta_0 has every direction moving order n^2/log n terms"]:::refereed
+  S4455["S4455 Barrier - stabilizer certificates, hence pure Pauli elimination, cannot prove Q(n) beyond order n^2"]:::refereed
+  S4456["S4456 Dependent family of s = 2^m + 1 phases with every pair orthogonal or of rank log2(s-1)"]:::refereed
+  S4457["S4457 Tight configuration for the scale gap - on chains of sunflowers S4450 costs the diameter, order sqrt(s) bits, while B = 3s - 2"]:::refereed
+  S4458["S4458 Density at least 2^(-D) for combinations of phases of real degree at most D, independent of the number of terms"]:::refereed
+  S4460["S4460 The peak kernel K_V of a span - basis-free form of 1^T G^(-1) 1, dual formula, average dim V, and K ≤ 4 for two phases"]:::refereed
+  S4461["S4461 Exponentially small lambda_min on a Sidon spectrum with peak exactly s - the Z4 and real chains"]:::refereed
+  S4462["S4462 Every independent list of s phases has lambda_min ≥ (16 s)^(-(s-1))"]:::refereed
+  S4463["S4463 Coset fibre decomposition - G of a union of cosets is a direct sum over fibres, peak = 1/nu times a K-term peak on the fibre, and lambda_min of an independent group"]:::refereed
+  S4464["S4464 Peak adds over independent sums and multiplies over tensors; exact peak of a down-set of product phases, at most s squared"]:::refereed
+  S4465["S4465 Elimination of a block-additive cluster - sunflowers cost a factor q^2 and the uncovered variables, not a code dimension"]:::refereed
+  S4466["S4466 Compression bound K ≤ 2^t s and isotropic restriction of a union of cosets of a real group"]:::proved
+  S4467["S4467 The peak K is not O(E(S)/s), although K = E/s on groups, on three real phases and on sunflowers"]:::refereed
+  S4468["S4468 Three independent real phases have peak at most 7, and 7 is attained"]:::refereed
+  S4470["S4470 The 2-adic chain of a full-support span counts Smith exponents, lies in Reed-Muller codes, and its leading forms are the Rees symbol"]:::refereed
+  S4471["S4471 The spread family on F_2^4 has six full-support phases with Smith exponents 0,2,2,2,2,6, a gap in the 2-adic chain"]:::refereed
+  S4472["S4472 The exponent of L_V/L_B for a basis of full-support phases can exceed 2 ceil(log2 M), by tensor powers of the spread family"]:::refereed
+  S4473["S4473 The lattice of full-support phases sees the F2-degree of a target, and a log law for that lattice gives exponential full-support rank"]:::refereed
+  S4474["S4474 Twisted Gauss depth bound - a decomposition of the point indicator has depth at least 2n minus the largest rank of a difference of phase matrices"]:::refereed
+  S4475["S4475 Warning flat - a real family spanning the point indicator with group rank n/2 plus e has size at least 2 to the K, K about (r/2e)^(1/(e-1))"]:::refereed
+  S4476["S4476 Gauss covers - fs of the point indicator is at least the Gauss cover number, which lies between n/2 + 1 and 0.66 n^2 + O(n)"]:::refereed
+  S4477["S4477 The single-core quadric pattern has at most 8 petals, by the minimum distance of RM(2,n), so its depth is at most 6"]:::refereed
+  S4478["S4478 The symbol identity at depth n has a solution of size 6 on six qubits, below the 2^(n/2) of the group-algebra heuristic"]:::refereed
+  S4480["S4480 three-bit splitting of Sym for full-support phases - S_fs(n) ≤ 2 S_fs(n-2), S_fs(3a+m) ≤ 2^a S_fs(a+m)"]:::refereed
+  S4481["S4481 every symmetric function has real full-support rank at most 2^((n+1)/2) or 3 2^(n/2-1); fs(D^n_k) ≤ 2^ceil(n/2) with no binomial loss; exact S_fs(n) for n ≤ 4"]:::proved
+  S4482["S4482 trade-off between splitting and point translates - fs(D^n_k) ≤ 2^a Q(n-2a) sum_j binom(n-2a, k-2j)"]:::refereed
+  S4483["S4483 fs(f) ≤ sum_i Q(codim A_i) ≤ chi(f) Q(n); S_fs(n) ≤ S(n) Q(n); exponent bound c_fs ≤ min(1/2, c_Q + c_sym)"]:::proved
+  S4484["S4484 direct-sum barrier - a gain g over Q(n) gives chi(D^n_k) ≥ g and a decomposition of delta_0 with O(2^(n/2)/g) terms"]:::proved
+  S4485["S4485 Q(1) = Q(2) = 2, Q(3) = Q(4) = 4, fs(D^4_1) = 4; additive recursions for fs of layers fail at (4,0) and, with k-1, at (2,1), (4,1)"]:::proved
+  S4486["S4486 counting by Odlyzko - generic subsets of a layer have fs › binom(n,k)/(2 L_n), L_n = 1 + 2n + binom(n,2), against fs(full middle layer) ≤ (3/2) 2^(n/2)"]:::proved
+  S4487["S4487 translate inequality - sum_j 2^(rank of A_j mod 2) ≥ |supp of Walsh transform of f| for every decomposition; a decomposition of delta_0 has a term of rank ≥ n - log2 s"]:::refereed
+  S4488["S4488 mod 4 wall for near-symmetric terms - if every term of a decomposition of a layer has a twin set of co-size at most a then a ≥ floor((n - (k mod 4))/4); tight at k = 0"]:::refereed
+  S4489["S4489 carry reduction - S_fs(3m) ≤ L(m) S_fs(m) with L(m) the rank of the carry-weight functions, max(Q(2m), S_fs(m)) ≤ L(m) ≤ 2^m; L(m) ≤ 2^o(m) Q(2m) would give c_fs = c_Q"]:::proved
+  S4490["S4490 covering inequality - the classes of a full-support decomposition of delta_0 satisfy sum 2^rank_Z(B_j + B) ≥ 2^dim Z for every subspace Z and form B, with a depth refinement"]:::refereed
+  S4491["S4491 classes within rank distance rho of an m-dimensional affine space force s ≥ 2^(iso(U) - rho) ≥ 2^(floor(n/(m+1)) - rho), and the half-rank form tight on the tower"]:::refereed
+  S4492["S4492 norm-form decomposition of delta_0 on 2c bits - 2^c real phases forming a group, all pairwise rank distances n, Gram matrix a regular simplex"]:::refereed
+  S4493["S4493 every full-support decomposition of delta_0 has total overlap at least 1 - s 2^(-n), a close pair of rank distance at most 2 log2(2(s-1)), and a merging cluster of at least 1 + (n - log2(2s))/3 terms"]:::refereed
+  S4494["S4494 code-term QUP - sums of t stabilizer-code vectors obey the dynamic bound with d^(2r-2) (2K)^(4r-6), hence K classes of spectral rank l need n ‹ 4 sqrt(K(l + 2 log2(2K))) + 2l + 2 log2(2K) + 1"]:::refereed
+  S4495["S4495 a symmetric function is a combination of full-support phases of defect at most delta iff its weight function is a polynomial of degree at most delta on each residue class mod 4; the layer needs exactly N_k - 1"]:::refereed
+  S4496["S4496 orbit-closed full-support rank - for n ≥ 9 a symmetric f with delta(F) ≥ 1 has C(n, delta(F)) ≤ fs_{S_n}(f) ≤ 6 C(n, delta(F)), so every layer has order 2^(H(1/4) n)"]:::refereed
+  S4497["S4497 the group generated by the normalised terms of a full-support decomposition of delta_0 has order at least 2^ceil(n/2); group-closed decompositions need s ≥ 2^ceil(n/2), exactly"]:::refereed
+  S4498["S4498 elementary subclass bounds for delta_0 - class count, total spectral rank, product phases (4/3)^n, one nontrivial class at most 2 12^(n/4), and sup-norm sampling"]:::refereed
+  S4499["S4499 anatomy of a cheap full-support decomposition of a layer - no compression, not near a small space, close pair and cluster, spectral bound, not a group, asymmetric"]:::refereed
+  S4500["S4500 Universal families of 2^n symmetric matrices suffice in the Walsh-modulated full-support transfer"]:::refereed
+  S4501["S4501 Explicit Kerdock families of alternating matrices suffice in the real Walsh transfer with factor 3"]:::refereed
+  S4502["S4502 A full-support lower bound on a positive fraction of B bounds chi; the median of fs over B is within a factor 4 of chi"]:::refereed
+  S4503["S4503 One symmetric matrix B_0 gives chi up to the factor C(n+3,3) - n for every permutation-invariant target"]:::refereed
+  S4504["S4504 Generic F_{B,k} has peak-to-average O(n^(k-1) log), so no uncertainty principle certifies more than O(n^((k-1)/2)) from the peak at the transfer's B"]:::refereed
+  S4505["S4505 Type-t Lagrangian frames interpolate S2322 and S4394(A) - a decomposition of D^n_k pays 2 + 2^(t - d_l) per term for t - log2 C(n,k) bits"]:::refereed
+  S4506["S4506 Frame barrier - a Lagrangian family of average cost kappa on all stabilizer groups has average peak at most kappa C(n,k) on the layer"]:::refereed
+  S4507["S4507 Walsh form of W - fs(F_{B,1}) lies between ceil(n/2) and min(p,q) + ceil(2|p-q|/3), the minimum over B is ceil(n/2), and fs(sum u_j) = 1, 2, 2, 3 for n ≤ 4"]:::refereed
+  S4508["S4508 min over B of fs(F_{B,2}) equals chi(D^n_2) for n ≤ 6, with values 1, 2, 2, 2, 3 and witness the 5-cycle at n = 5"]:::proved
+  S4509["S4509 Walsh decompositions with pairwise rank distance at least 2 log2(2s) have s › 1/(2F(D^n_k)), cubic at k = 3 for every B"]:::refereed
+  S4510["S4510 The R-span of all full-support Clifford phases is the lattice of functions with v(f_T) ≥ |T|"]:::refereed
+  S4511["S4511 On a down-set the Cayley flattening of i^|x| dominates the Smith length of every element of the phase lattice"]:::refereed
+  S4512["S4512 Cayley flattening rank cap - on any A x B some phase has rank at least |A||B|/(|A|+|B|-1), so rank subadditivity proves at most fs ≥ 2"]:::refereed
+  S4513["S4513 Effective depth on a set - independence gives the global depth, cubes force a lower bound, and a rank-versus-depth trade-off"]:::refereed
+  S4514["S4514 Cayley Smith-length cap - at depth D the test proves at most 2(D+1)/(D+1-log2 rho), at most 2(n+1) for D ≥ n"]:::refereed
+  S4515["S4515 The reduction mod varpi of a phase is the vector of principal minors of its form, and it is multiplicative"]:::refereed
+  S4516["S4516 General-position weight bound - symbols in a coset of a group with independent products up to degree e0 need 2^e0 terms to reach m^(2 e0)"]:::refereed
+  S4517["S4517 Single-witness barrier - about 0.64 n^2 random phases are not annihilated by any one phase or stabilizer state"]:::refereed
+  S4518["S4518 Any ceil(n/2) phases have a common orthogonal phase, so fs(|0^n›) ≥ ceil(n/2) + 1 for complex phases"]:::refereed
+  S4520["S4520 Hamming weight on F_2^n is a function of floor(n/2)+1 quadrics, exactly (n+1)/2 for odd n"]:::refereed
+  S4522["S4522 full-support rank of the point indicator - Q(1)=Q(2)=2, Q(3)=Q(4)=4"]:::refereed
+  S4523["S4523 Q(5) ≥ 5"]:::refereed
+  S4524["S4524 the real full-support rank of the point indicator on F_2^5 is at least 6"]:::refereed
+  S4525["S4525 a subgroup of Clifford phases whose common one-locus is the origin has size at least 2^ceil(n/2)"]:::refereed
+  S4526["S4526 ceil(n/2) quadrics with only common zero the origin map onto F_2^r, so their sieve for the origin has all 2^r terms"]:::refereed
+  S4527["S4527 full-support rank of zeta_8^|x| - value 3 at n=2, recursion f(m+2p) ≤ 2^p f(m), bound 3 2^(n/2-1) for even n"]:::refereed
+  S4528["S4528 weight-digit relations - fs of (-1)^e_4 and zeta_8^|x| agree within a factor 4, and Q(n) ≤ 4 prod (1 + fs of (-1)^e_(2^j))"]:::refereed
+  S4529["S4529 Q(bp) ≤ 2^p times the full-support rank of the p-th tensor power of the multi-controlled-Z phase on b bits"]:::refereed
+  S4530["S4530 Q - is the peak kernel of every span of s full-support phases at most s squared"]:::refuted
+  S4531["S4531 Q - is the Gauss cover number of phases at least of order n squared"]:::open
+  S4532["S4532 E(6) ≤ 7 - seven real quadratic phases on six bits span delta_0, so the tower is not optimal and every exponent below log2(64)/log2(7) fails"]:::refereed
+  S4540["S4540 Phases in a two-dimensional span of phases, lambda* ≥ 1/2 at s = 2, and the ratio criterion for a closed list"]:::refereed
+  S4541["S4541 Two-arm chain - a span of s phases whose only phase basis has least Gram eigenvalue 2^(-s/2), and every stabilizer basis is as bad, while one extra dimension gives an orthonormal phase basis"]:::refereed
+  S4542["S4542 The E(6) gadget - exact Gram matrix, exactly seven phases and eleven stabilizer rays in its span, and rigidity of the six-dimensional spans V^(j)"]:::refereed
+  S4543["S4543 Down-sets and restriction-closed complexes of product phases are polynomially conditioned as lists, lambda_min ≥ s^(-2) on down-sets"]:::refereed
+  S4544["S4544 Heavy-letter recursion - a block-product list of s stabilizer states with at most A letters per block has log2 xi = O(A log^2 s), beating the square root for A ≤ s^(1/2 - eps)"]:::refereed
+  S4545["S4545 Every span of s product phases lies in a space with a product phase basis of Gram eigenvalue at least 1/2 and dimension s^O(log s)"]:::refereed
+  S4546["S4546 Heavy-letter elimination - a product of non-stabilizer factors needs s ≥ product of A_j/(A_j - 1) strings, so (6/5)^n product stabilizer states for a power of a magic state"]:::refereed
+  S4547["S4547 The superspace conditioning number tau(V) bounds extent and peak, and is stable under tensor products and sums over independent blocks"]:::refereed
+  S4550["S4550 Code mass of a product state - a stabilizer group of rank l captures at most F^l of phi^n, in particular of T^n"]:::refereed
+  S4551["S4551 Balanced Paulis and Z-covered groups on T^n - the two sides are Clifford images, and a covered generator costs at most two qubits, not a factor 2"]:::refereed
+  S4552["S4552 Chain theorem for T - t log2(2t) ≥ (beta/8 - o(1)) n^2, exact and robust, a factor 1/beta = 4.38 above the universal rank-extent bound"]:::refereed
+  S4553["S4553 A block fixed by a Pauli of weight w costs exactly w qubits - chi(T^(n-w)) ≤ t - q"]:::refereed
+  S4554["S4554 Anatomy of Pauli recursions - any product of Pauli projections is a Clifford times one code projector, depth at most n, and for T the certificate barrier holds for all stabilizer states"]:::refereed
+  S4555["S4555 A chain of quadratic phases connected at overlap 1/2 in which no Pauli fixes more than 8/9 (n + 1 + log2 t) + 1 terms, for t up to 2^(n-4)"]:::refereed
+  S4556["S4556 Average cost of a whole chain is at least 1/F, and on even blocks in the X frame the conditional mass of a code loses a full bit per generator"]:::refereed
+  S4560["S4560 Gram comparison and rank truncation - lambda_min and the peak depend only on pairs of rank at most about 2 log2(s L), with no scale gap"]:::refereed
+  S4561["S4561 Gram matrix averages over a partition - adding independent variables to a list never lowers lambda_min, Schur for phases"]:::refereed
+  S4562["S4562 Robust gluing across a separator - L adds, K is clique sum minus separator, up to the conditional correlation"]:::refereed
+  S4563["S4563 Iterated robust gluing - on a gluing tree with N leaves the defect threshold 1/(4 N^2 L0) does not depend on depth and L ≤ (2N-1) L0"]:::refereed
+  S4564["S4564 Arbitrary subsets of a product of conditioned alphabets have lambda_min at least 2^(-O(log^2 s)), independent of the number of blocks"]:::refereed
+  S4565["S4565 Span-level peeling - product families with dependent alphabets have peak at most (1 + (beta-1) m)^h with h about a log s"]:::refereed
+  S4566["S4566 Exact trace of the inverse Gram matrix on down-sets of product phases, giving lambda_min at least s^(-log2(1+gamma))"]:::refereed
+  S4567["S4567 Tree families of rank-2 phases in general position at depth log2(s Delta) have s ≤ B ≤ 6s-4, with no independence of blocks"]:::refereed
+  S4568["S4568 General position exists for s up to 2^(n/15), so the chain with sunflowers wrapping around n bits has B linear in s - not an obstruction at sqrt(s)"]:::refereed
+  S4569["S4569 Locally free class - lists Gram-close to a free list have log2 B at most (1/2) log^2 s + O(log s), and small decompositions of delta_0 are far from every free list"]:::refereed
+  S4570["S4570 A constant-weight quadratic map has weight divisible by 2^(ceil(h/2)-1) and at least (2/3)(1-2^-h)2^ceil(h/2) coordinates, with no independence hypothesis"]:::refereed
+  S4571["S4571 Structure of the E(6) gadget - Hermitian forms on F_4^3, a triangle and three unitals, part of the norm-form group on F_64, symmetry group of order 54"]:::refereed
+  S4572["S4572 There are exactly two (6,6,4) constant-weight quadratic maps up to GL_6(2) - the gadget of S4532 and a second one with automorphism group of order 6"]:::refereed
+  S4573["S4573 The gadget is half tower, half norm form - an eight-phase relation from the Fourier expansion of majority on three bits"]:::refereed
+  S4574["S4574 Every (6,11,8) map is nine rank-2 forms on a spread of the elliptic quadric plus a doubled bent, and no (8,m,8) map has m ≤ 12, so constant-weight maps cannot improve E(8) ≤ 14"]:::refereed
+  S4575["S4575 The real full-support rank of delta_0 is exactly 7 on five bits and on six bits"]:::refereed
+  S4576["S4576 The span of the class A gadget contains only its seven phases, so the best phase basis is unique, with least Gram eigenvalue 0.0993"]:::refereed
+  S4577["S4577 Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2"]:::refereed
+  S4580["S4580 Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c ‹ 1/2"]:::open
+  S4581["S4581 Q - does a list capturing T^n have a signed Pauli fixing n^(1+eps) terms at constant mass cost"]:::open
+  S4582["S4582 Q - the compression inequality for the peak kernel of free lists"]:::open
+  S4583["S4583 Q - is there a (10,m,16) map with m at most 24"]:::open
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -19645,6 +19760,710 @@ graph LR
   S4413 -.-> S4441
   S2508 -.-> S4441
   S2203 -.-> S4441
+  S0001 --> S4450
+  S4270 --> S4450
+  S2523 -.-> S4450
+  S2524 -.-> S4450
+  S2384 -.-> S4450
+  S3421 -.-> S4450
+  S0001 --> S4451
+  S2384 -.-> S4451
+  S3421 -.-> S4451
+  S4450 -.-> S4451
+  S4457 -.-> S4451
+  S0001 --> S4452
+  S3421 --> S4452
+  S4391 --> S4452
+  S4450 -.-> S4452
+  S4451 -.-> S4452
+  S0001 --> S4453
+  S4451 -.-> S4453
+  S2107 -.-> S4453
+  S0001 --> S4454
+  S3421 --> S4454
+  S4391 --> S4454
+  S4270 -.-> S4454
+  S4394 -.-> S4454
+  S2301 -.-> S4454
+  S0001 --> S4455
+  S4270 --> S4455
+  S2301 -.-> S4455
+  S4394 -.-> S4455
+  S3444 -.-> S4455
+  S0001 --> S4456
+  S4270 --> S4456
+  S2300 -.-> S4456
+  S4450 -.-> S4456
+  S0001 --> S4457
+  S4450 --> S4457
+  S4451 --> S4457
+  S4452 -.-> S4457
+  S4394 -.-> S4457
+  S0001 --> S4458
+  S1481 -.-> S4458
+  S4450 -.-> S4458
+  S0001 --> S4460
+  S2303 -.-> S4460
+  S3421 -.-> S4460
+  S1710 -.-> S4460
+  S0001 --> S4461
+  S4460 --> S4461
+  S1365 -.-> S4461
+  S1710 -.-> S4461
+  S2300 -.-> S4461
+  S2385 -.-> S4461
+  S0001 --> S4462
+  S4461 --> S4462
+  S1365 -.-> S4462
+  S2385 -.-> S4462
+  S0001 --> S4463
+  S4460 --> S4463
+  S2385 -.-> S4463
+  S2300 -.-> S4463
+  S0001 --> S4464
+  S4460 --> S4464
+  S2300 -.-> S4464
+  S4283 -.-> S4464
+  S0001 --> S4465
+  S3421 --> S4465
+  S4391 --> S4465
+  S4394 --> S4465
+  S4460 --> S4465
+  S2300 -.-> S4465
+  S2301 -.-> S4465
+  S4464 -.-> S4465
+  S0001 --> S4466
+  S3444 --> S4466
+  S4460 --> S4466
+  S2300 -.-> S4466
+  S4463 -.-> S4466
+  S0001 --> S4467
+  S4460 --> S4467
+  S4464 --> S4467
+  S4461 -.-> S4467
+  S4468 -.-> S4467
+  S0001 --> S4468
+  S4460 --> S4468
+  S4464 --> S4468
+  S2385 -.-> S4468
+  S4467 -.-> S4468
+  S0100 --> S4470
+  S1481 -.-> S4470
+  S4374 -.-> S4470
+  S0763 -.-> S4470
+  S2107 -.-> S4470
+  S0100 --> S4471
+  S4470 --> S4471
+  S0544 -.-> S4471
+  S4370 -.-> S4471
+  S0420 -.-> S4471
+  S1485 -.-> S4471
+  S0100 --> S4472
+  S4471 --> S4472
+  S0424 -.-> S4472
+  S2107 -.-> S4472
+  S1485 -.-> S4472
+  S0420 -.-> S4472
+  S0100 --> S4473
+  S4470 --> S4473
+  S2107 -.-> S4473
+  S1481 -.-> S4473
+  S1485 -.-> S4473
+  S4260 -.-> S4473
+  S0100 --> S4474
+  S1481 -.-> S4474
+  S1303 -.-> S4474
+  S4471 -.-> S4474
+  S4374 -.-> S4474
+  S0001 --> S4475
+  S0424 -.-> S4475
+  S1481 -.-> S4475
+  S2303 -.-> S4475
+  S4283 -.-> S4475
+  S0001 --> S4476
+  S4474 --> S4476
+  S2303 --> S4476
+  S2303 -.-> S4476
+  S4283 -.-> S4476
+  S4394 -.-> S4476
+  S0001 --> S4477
+  S0100 --> S4477
+  S0544 -.-> S4477
+  S4471 -.-> S4477
+  S4470 --> S4478
+  S4374 -.-> S4478
+  S1485 -.-> S4478
+  S0001 --> S4480
+  S0300 --> S4480
+  S0330 -.-> S4480
+  S0335 -.-> S4480
+  S4481 -.-> S4480
+  S4482 -.-> S4480
+  S4489 -.-> S4480
+  S0004 --> S4481
+  S0300 --> S4481
+  S2385 --> S4481
+  S4480 --> S4481
+  S1482 -.-> S4481
+  S2107 -.-> S4481
+  S4283 -.-> S4481
+  S4484 -.-> S4481
+  S0335 -.-> S4481
+  S0004 --> S4482
+  S4480 --> S4482
+  S4481 -.-> S4482
+  S4483 -.-> S4482
+  S0001 --> S4483
+  S0300 --> S4483
+  S0330 --> S4483
+  S4481 --> S4483
+  S0030 -.-> S4483
+  S0064 -.-> S4483
+  S4260 -.-> S4483
+  S4484 -.-> S4483
+  S0004 --> S4484
+  S4481 --> S4484
+  S4483 --> S4484
+  S2107 -.-> S4484
+  S0622 -.-> S4484
+  S4485 -.-> S4484
+  S0004 --> S4485
+  S4481 --> S4485
+  S2385 -.-> S4485
+  S4484 -.-> S4485
+  S0004 --> S4486
+  S4481 --> S4486
+  S4484 -.-> S4486
+  S0001 --> S4487
+  S4480 -.-> S4487
+  S4484 -.-> S4487
+  S0001 --> S4488
+  S0004 --> S4488
+  S4480 -.-> S4488
+  S4481 -.-> S4488
+  S0004 --> S4489
+  S4480 --> S4489
+  S4483 --> S4489
+  S4481 -.-> S4489
+  S4484 -.-> S4489
+  S0001 --> S4490
+  S1481 -.-> S4490
+  S2107 -.-> S4490
+  S4260 -.-> S4490
+  S0001 --> S4491
+  S4490 --> S4491
+  S2107 -.-> S4491
+  S4492 -.-> S4491
+  S4499 -.-> S4491
+  S0001 --> S4492
+  S4490 --> S4492
+  S2385 -.-> S4492
+  S4491 -.-> S4492
+  S4493 -.-> S4492
+  S4497 -.-> S4492
+  S0001 --> S4493
+  S2300 --> S4493
+  S2384 --> S4493
+  S4490 --> S4493
+  S2385 -.-> S4493
+  S4271 -.-> S4493
+  S4492 -.-> S4493
+  S4494 -.-> S4493
+  S0001 --> S4494
+  S2300 --> S4494
+  S4490 --> S4494
+  S4271 -.-> S4494
+  S4394 -.-> S4494
+  S4391 -.-> S4494
+  S2384 -.-> S4494
+  S4498 -.-> S4494
+  S4499 -.-> S4494
+  S0001 --> S4495
+  S1663 --> S4495
+  S4490 --> S4495
+  S1664 -.-> S4495
+  S1666 -.-> S4495
+  S4496 -.-> S4495
+  S4499 -.-> S4495
+  S0001 --> S4496
+  S1663 --> S4496
+  S1665 --> S4496
+  S4495 --> S4496
+  S1666 -.-> S4496
+  S1664 -.-> S4496
+  S4499 -.-> S4496
+  S0001 --> S4497
+  S2384 -.-> S4497
+  S2385 -.-> S4497
+  S4492 -.-> S4497
+  S4499 -.-> S4497
+  S0001 --> S4498
+  S4391 --> S4498
+  S4490 --> S4498
+  S4491 --> S4498
+  S4494 -.-> S4498
+  S4492 -.-> S4498
+  S4499 -.-> S4498
+  S0001 --> S4499
+  S0004 --> S4499
+  S0041 --> S4499
+  S4490 --> S4499
+  S4491 --> S4499
+  S4493 --> S4499
+  S4494 --> S4499
+  S4495 --> S4499
+  S4496 --> S4499
+  S4497 --> S4499
+  S4492 -.-> S4499
+  S4498 -.-> S4499
+  S0001 --> S4500
+  S2322 --> S4500
+  S4260 --> S4500
+  S2321 -.-> S4500
+  S4284 -.-> S4500
+  S4501 -.-> S4500
+  S4502 -.-> S4500
+  S0001 --> S4501
+  S2322 --> S4501
+  S4284 --> S4501
+  S4260 --> S4501
+  S3500 -.-> S4501
+  S4500 -.-> S4501
+  S0127 -.-> S4501
+  S0137 -.-> S4501
+  S0001 --> S4502
+  S2322 --> S4502
+  S4260 --> S4502
+  S4500 --> S4502
+  S4501 -.-> S4502
+  S4503 -.-> S4502
+  S4504 -.-> S4502
+  S0622 -.-> S4502
+  S1125 -.-> S4502
+  S0001 --> S4503
+  S2321 --> S4503
+  S2322 --> S4503
+  S4260 --> S4503
+  S4500 -.-> S4503
+  S4502 -.-> S4503
+  S0622 -.-> S4503
+  S2322 --> S4504
+  S3502 --> S4504
+  S4260 --> S4504
+  S3421 -.-> S4504
+  S4502 -.-> S4504
+  S4506 -.-> S4504
+  S2385 -.-> S4504
+  S4260 -.-> S4504
+  S0001 --> S4505
+  S2321 --> S4505
+  S2322 --> S4505
+  S3421 --> S4505
+  S4391 --> S4505
+  S0004 --> S4505
+  S4394 -.-> S4505
+  S4283 -.-> S4505
+  S4506 -.-> S4505
+  S0001 --> S4506
+  S4504 --> S4506
+  S0004 --> S4506
+  S4260 --> S4506
+  S2322 --> S4506
+  S4505 -.-> S4506
+  S4260 -.-> S4506
+  S2322 -.-> S4506
+  S0001 --> S4507
+  S0004 --> S4507
+  S0030 --> S4507
+  S4260 --> S4507
+  S4284 -.-> S4507
+  S4501 -.-> S4507
+  S4508 -.-> S4507
+  S3502 -.-> S4507
+  S0001 --> S4508
+  S0004 --> S4508
+  S0315 --> S4508
+  S3507 --> S4508
+  S4201 --> S4508
+  S4260 --> S4508
+  S1160 -.-> S4508
+  S0328 -.-> S4508
+  S4507 -.-> S4508
+  S3503 -.-> S4508
+  S0004 --> S4509
+  S0040 --> S4509
+  S0063 --> S4509
+  S3502 --> S4509
+  S3505 --> S4509
+  S1710 -.-> S4509
+  S3796 -.-> S4509
+  S0345 -.-> S4509
+  S2385 -.-> S4509
+  S0001 --> S4510
+  S0100 --> S4510
+  S1481 -.-> S4510
+  S3506 -.-> S4510
+  S4374 -.-> S4510
+  S4510 --> S4511
+  S4512 -.-> S4511
+  S4514 -.-> S4511
+  S0001 --> S4512
+  S4511 -.-> S4512
+  S4514 -.-> S4512
+  S2303 -.-> S4512
+  S0100 --> S4513
+  S4510 --> S4513
+  S1481 -.-> S4513
+  S2107 -.-> S4513
+  S0420 -.-> S4513
+  S4374 -.-> S4513
+  S4512 --> S4514
+  S4511 --> S4514
+  S4511 -.-> S4514
+  S4513 -.-> S4514
+  S2107 -.-> S4514
+  S4510 --> S4515
+  S4374 -.-> S4515
+  S1481 -.-> S4515
+  S4516 -.-> S4515
+  S4518 -.-> S4515
+  S4515 --> S4516
+  S4374 -.-> S4516
+  S2107 -.-> S4516
+  S4513 -.-> S4516
+  S0001 --> S4517
+  S4510 --> S4517
+  S3741 -.-> S4517
+  S4518 -.-> S4517
+  S2303 -.-> S4517
+  S0001 --> S4518
+  S4510 --> S4518
+  S2303 --> S4518
+  S3444 -.-> S4518
+  S2385 -.-> S4518
+  S2324 -.-> S4518
+  S4515 -.-> S4518
+  S4517 -.-> S4518
+  S4481 -.-> S4520
+  S4525 -.-> S4520
+  S4526 -.-> S4520
+  S0001 --> S4522
+  S2385 -.-> S4522
+  S3444 -.-> S4522
+  S4523 -.-> S4522
+  S0001 --> S4523
+  S1481 --> S4523
+  S4522 --> S4523
+  S0425 -.-> S4523
+  S4524 -.-> S4523
+  S0001 --> S4524
+  S1481 --> S4524
+  S4522 --> S4524
+  S0425 -.-> S4524
+  S2162 -.-> S4524
+  S4523 -.-> S4524
+  S0001 --> S4525
+  S4526 -.-> S4525
+  S4520 -.-> S4525
+  S0001 --> S4526
+  S4525 -.-> S4526
+  S4520 -.-> S4526
+  S0001 --> S4527
+  S4520 --> S4527
+  S4481 -.-> S4527
+  S4528 -.-> S4527
+  S0001 --> S4528
+  S4481 -.-> S4528
+  S4527 -.-> S4528
+  S4529 -.-> S4528
+  S0001 --> S4529
+  S4528 -.-> S4529
+  S4522 -.-> S4529
+  S4460 --> S4530
+  S4461 -.-> S4530
+  S4464 -.-> S4530
+  S4465 -.-> S4530
+  S4492 -.-> S4530
+  S2303 -.-> S4530
+  S3444 -.-> S4530
+  S4476 --> S4531
+  S4474 -.-> S4531
+  S4455 -.-> S4531
+  S4517 -.-> S4531
+  S4518 -.-> S4531
+  S0001 --> S4532
+  S0039 --> S4532
+  S4460 --> S4532
+  S0067 -.-> S4532
+  S0068 -.-> S4532
+  S0137 -.-> S4532
+  S4530 -.-> S4532
+  S4485 -.-> S4532
+  S4522 -.-> S4532
+  S4478 -.-> S4532
+  S0001 --> S4540
+  S3505 --> S4540
+  S4460 -.-> S4540
+  S4461 -.-> S4540
+  S4462 -.-> S4540
+  S4509 -.-> S4540
+  S0001 --> S4541
+  S2301 --> S4541
+  S3505 --> S4541
+  S4540 --> S4541
+  S4461 --> S4541
+  S4460 -.-> S4541
+  S4462 -.-> S4541
+  S4509 -.-> S4541
+  S4498 -.-> S4541
+  S4544 -.-> S4541
+  S4547 -.-> S4541
+  S0001 --> S4542
+  S3505 --> S4542
+  S4460 --> S4542
+  S4532 --> S4542
+  S4540 --> S4542
+  S0120 -.-> S4542
+  S0137 -.-> S4542
+  S0039 -.-> S4542
+  S4541 -.-> S4542
+  S4471 -.-> S4542
+  S0001 --> S4543
+  S3505 --> S4543
+  S4464 --> S4543
+  S4451 -.-> S4543
+  S4461 -.-> S4543
+  S4462 -.-> S4543
+  S4453 -.-> S4543
+  S4541 -.-> S4543
+  S0001 --> S4544
+  S2301 --> S4544
+  S4391 --> S4544
+  S2300 -.-> S4544
+  S4464 -.-> S4544
+  S4465 -.-> S4544
+  S4452 -.-> S4544
+  S4451 -.-> S4544
+  S4498 -.-> S4544
+  S4541 -.-> S4544
+  S4545 -.-> S4544
+  S4546 -.-> S4544
+  S0001 --> S4545
+  S4541 --> S4545
+  S4544 --> S4545
+  S4461 --> S4545
+  S4544 -.-> S4545
+  S4498 -.-> S4545
+  S4461 -.-> S4545
+  S4547 -.-> S4545
+  S0001 --> S4546
+  S4498 -.-> S4546
+  S4544 -.-> S4546
+  S0023 -.-> S4546
+  S0001 --> S4547
+  S2301 --> S4547
+  S4460 --> S4547
+  S4540 --> S4547
+  S4509 -.-> S4547
+  S4541 -.-> S4547
+  S4542 -.-> S4547
+  S4543 -.-> S4547
+  S4545 -.-> S4547
+  S4451 -.-> S4547
+  S0001 --> S4550
+  S2300 -.-> S4550
+  S2301 -.-> S4550
+  S2305 -.-> S4550
+  S0040 -.-> S4550
+  S4532 -.-> S4550
+  S0001 --> S4551
+  S0040 --> S4551
+  S2300 --> S4551
+  S4550 --> S4551
+  S2301 -.-> S4551
+  S0002 -.-> S4551
+  S0016 -.-> S4551
+  S3601 -.-> S4551
+  S0001 --> S4552
+  S0040 --> S4552
+  S2300 --> S4552
+  S4550 --> S4552
+  S2301 -.-> S4552
+  S2305 -.-> S4552
+  S4391 -.-> S4552
+  S4394 -.-> S4552
+  S4554 -.-> S4552
+  S0001 --> S4553
+  S2300 --> S4553
+  S0005 -.-> S4553
+  S0010 -.-> S4553
+  S0011 -.-> S4553
+  S0018 -.-> S4553
+  S4550 -.-> S4553
+  S4552 -.-> S4553
+  S0001 --> S4554
+  S2300 --> S4554
+  S4455 --> S4554
+  S4270 --> S4554
+  S2301 -.-> S4554
+  S4394 -.-> S4554
+  S4476 -.-> S4554
+  S4550 -.-> S4554
+  S4551 -.-> S4554
+  S4552 -.-> S4554
+  S4553 -.-> S4554
+  S0001 --> S4555
+  S2300 -.-> S4555
+  S4455 -.-> S4555
+  S4457 -.-> S4555
+  S4461 -.-> S4555
+  S4554 -.-> S4555
+  S0001 --> S4556
+  S2300 --> S4556
+  S4550 --> S4556
+  S4551 --> S4556
+  S4554 --> S4556
+  S2301 -.-> S4556
+  S4552 -.-> S4556
+  S0001 --> S4560
+  S3505 --> S4560
+  S4460 --> S4560
+  S4450 -.-> S4560
+  S4457 -.-> S4560
+  S4509 -.-> S4560
+  S4461 -.-> S4560
+  S4452 -.-> S4561
+  S4453 -.-> S4561
+  S4461 -.-> S4561
+  S4460 --> S4562
+  S4560 --> S4562
+  S4451 -.-> S4562
+  S4452 -.-> S4562
+  S4464 -.-> S4562
+  S4562 --> S4563
+  S4451 -.-> S4563
+  S4452 -.-> S4563
+  S4457 -.-> S4563
+  S4465 -.-> S4563
+  S4394 -.-> S4563
+  S0001 --> S4564
+  S3505 --> S4564
+  S4460 --> S4564
+  S4561 --> S4564
+  S4451 --> S4564
+  S4453 -.-> S4564
+  S4464 -.-> S4564
+  S4451 -.-> S4564
+  S4461 -.-> S4564
+  S4532 -.-> S4564
+  S4460 --> S4565
+  S4464 -.-> S4565
+  S4453 -.-> S4565
+  S4461 -.-> S4565
+  S4498 -.-> S4565
+  S4460 -.-> S4566
+  S4464 -.-> S4566
+  S4564 -.-> S4566
+  S0046 -.-> S4566
+  S4460 --> S4567
+  S4560 --> S4567
+  S4451 --> S4567
+  S4451 -.-> S4567
+  S4457 -.-> S4567
+  S4452 -.-> S4567
+  S4450 -.-> S4567
+  S4567 --> S4568
+  S4457 -.-> S4568
+  S4451 -.-> S4568
+  S4452 -.-> S4568
+  S4460 --> S4569
+  S4560 --> S4569
+  S4564 --> S4569
+  S4567 --> S4569
+  S4568 -.-> S4569
+  S0067 -.-> S4569
+  S4532 -.-> S4569
+  S4509 -.-> S4569
+  S0001 --> S4570
+  S0039 --> S4570
+  S4532 -.-> S4570
+  S4497 -.-> S4570
+  S4524 -.-> S4570
+  S0001 --> S4571
+  S4532 --> S4571
+  S4492 --> S4571
+  S4471 --> S4571
+  S0137 -.-> S4571
+  S4570 -.-> S4571
+  S4572 -.-> S4571
+  S4573 -.-> S4571
+  S0001 --> S4572
+  S4532 --> S4572
+  S4570 --> S4572
+  S4571 --> S4572
+  S0039 -.-> S4572
+  S4471 -.-> S4572
+  S0001 --> S4573
+  S4492 --> S4573
+  S4532 --> S4573
+  S4571 --> S4573
+  S4572 -.-> S4573
+  S0001 --> S4574
+  S0039 --> S4574
+  S4570 --> S4574
+  S4532 -.-> S4574
+  S4572 -.-> S4574
+  S0001 --> S4575
+  S4524 --> S4575
+  S4532 --> S4575
+  S4570 --> S4575
+  S4572 --> S4575
+  S2322 -.-> S4575
+  S4522 -.-> S4575
+  S4523 -.-> S4575
+  S0001 --> S4576
+  S4532 --> S4576
+  S4571 --> S4576
+  S4573 --> S4576
+  S0137 -.-> S4576
+  S4509 -.-> S4576
+  S4461 -.-> S4576
+  S0039 --> S4577
+  S4570 --> S4577
+  S4572 --> S4577
+  S4574 --> S4577
+  S0067 -.-> S4577
+  S0044 -.-> S4577
+  S0046 -.-> S4577
+  S4532 -.-> S4577
+  S4547 --> S4580
+  S0023 -.-> S4580
+  S0067 -.-> S4580
+  S0046 -.-> S4580
+  S2301 -.-> S4580
+  S2305 -.-> S4580
+  S2322 -.-> S4580
+  S4541 -.-> S4580
+  S4552 -.-> S4580
+  S4545 -.-> S4580
+  S4564 -.-> S4580
+  S4552 --> S4581
+  S4554 --> S4581
+  S4555 --> S4581
+  S0023 -.-> S4581
+  S2300 -.-> S4581
+  S2301 -.-> S4581
+  S4460 --> S4582
+  S4464 --> S4582
+  S4564 --> S4582
+  S4453 -.-> S4582
+  S4543 -.-> S4582
+  S4545 -.-> S4582
+  S4570 --> S4583
+  S4577 --> S4583
+  S0039 -.-> S4583
+  S4532 -.-> S4583
+  S4574 -.-> S4583
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
