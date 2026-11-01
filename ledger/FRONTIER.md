@@ -58,10 +58,12 @@ Open non-parked cards ranked by their reduction chain to a `priority: goal` card
 - [[S1765-Q-unions-of-layers-depth-le-2|S1765]] **is every rank-attaining span of every union of layers of depth <= 2, and does e_min(t_S) = 2 force a unique (hence S_n-invariant) rank-attaining span** (priority high): no chain to a goal
 - [[S1907-Q-least-multiplicity-of-families-containing-tower-vectors|S1907]] **Q - least multiplicity of polynomial-size stabilizer families whose span contains a tower vector - is it 2^Omega(m)** (priority high): no chain to a goal
 - [[S1908-Conj-cell-closure-log-law|S1908]] **Conj - cell-closure log law - restricting the basis states to all intersection flats gives relative exponent at most 2 ceil(log2 mu)** (priority high): no chain to a goal. Implied by: [[S2107-Conj-single-flat-log-law-L1|S2107]]
+- [[S4580-Q-tau-subexponential-in-root-s|S4580]] **Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2** (priority high): no chain to a goal
+- [[S4581-Q-multi-cluster-generator|S4581]] **Q - does a list capturing T^n have a signed Pauli fixing n^(1+eps) terms at constant mass cost** (priority high): no chain to a goal
+- [[S4582-Q-compression-inequality-free-lists|S4582]] **Q - the compression inequality for the peak kernel of free lists** (priority high): no chain to a goal
 - [[S0339-Conj-gamma-ge-ab-over-4|S0339]] **gamma(a,b) >= ab/4 for all a, b >= 1 (verified for ab <= 20)** (priority normal): no chain to a goal. Would settle: [[S0338-Conj-second-layer-constant-positive|S0338]]
 - [[S0685-Conj-clifford-trivialisation|S0685]] **Conj every stabilizer span is Clifford-equivalent to a lattice-trivial span** (priority normal): no chain to a goal. Would settle: [[S0687-Q-a-max-le-2n|S0687]]
 - [[S0067-Q-single-flat-point-capture|S0067]] **single-flat point capture, Conj 47.1(eps) for eps < 1/2** (priority normal): no chain to a goal
-- [[S0069-Q-E-h-superlinear|S0069]] **is E(h) superlinear?** (priority normal): no chain to a goal
 - [[S0131-Conj-rigid-log-shallow|S0131]] **Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V** (priority normal): no chain to a goal
 - [[S0134-Q-chi-multiplicative-sieve-vector|S0134]] **Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}?** (priority normal): no chain to a goal
 - [[S0186-Conj-W-optimal-depth-le-2|S0186]] **Conj: every rank-attaining decomposition of W_n has 2-adic depth <= 2** (priority normal): no chain to a goal
@@ -89,6 +91,8 @@ Open non-parked cards ranked by their reduction chain to a `priority: goal` card
 - [[S1966-Q-multiplicative-composition-law|S1966]] **is block composition multiplicative up to constants, chi(F o g) >= c chi(F) chi^pm(g), or at least chi(F o g) >= chi(F)^a chi^pm(g) with a > 0 - the form S1425 needs along composition towers** (priority normal): no chain to a goal
 - [[S4440-Q-quadratic-part-of-large-overlaps-in-optimal-decompositions|S4440]] **Q - in an optimal decomposition of a Dicke state, must the relative quadratic part of a large overlap vanish** (priority normal): no chain to a goal
 - [[S4441-Q-log-depth-without-NM|S4441]] **Q - does the logarithmic depth bound of S4412 survive mixed footprints, without hypothesis NM** (priority normal): no chain to a goal
+- [[S4531-Q-gauss-cover-number-quadratic|S4531]] **Q - is the Gauss cover number of phases at least of order n squared** (priority normal): no chain to a goal
+- [[S4583-Q-ten-sixteen-constant-weight-map|S4583]] **Q - is there a (10,m,16) map with m at most 24** (priority normal): no chain to a goal
 
 ## Ready to attack: open conjectures and questions whose dependencies are settled
 
@@ -128,9 +132,11 @@ Sorted by priority (goal, high, normal). Parked cards are listed at the end.
 - [[S2149-Conj-bounded-high-deep-multiplicity-at-k-gt-2mu0|S2149]] **Bounded high-deep layer multiplicity at k greater than 2 mu0** (conjecture, `attacks/round30-structure`) — priority high
 - [[S3910-conj-k7-stratified-ov4-hilbert-subcompleteness|S3910]] **Fixed k = 7 stratified 4-overlap subcompleteness in Hilbert form** (conjecture, `attacks/round35-repair`) — priority high
 - [[S4063-Conj-hilbert-bound-on-deep-3-overlap-after-small-modification|S4063]] **Conj - after modifying an optimal decomposition by O(n^2) states, the deep 3-overlap has Hilbert function at most (1 - delta) C(n,k)** (conjecture, `attacks/round35-repair`) — priority high
+- [[S4580-Q-tau-subexponential-in-root-s|S4580]] **Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2** (question, `attacks/round40-conditioning`) — priority high
+- [[S4581-Q-multi-cluster-generator|S4581]] **Q - does a list capturing T^n have a signed Pauli fixing n^(1+eps) terms at constant mass cost** (question, `attacks/round40-conditioning`) — priority high
+- [[S4582-Q-compression-inequality-free-lists|S4582]] **Q - the compression inequality for the peak kernel of free lists** (question, `attacks/round40-conditioning`) — priority high
 - [[S0056-Conj-depth-of-optimal-decompositions|S0056]] **Conj 10.7a: rank-attaining decompositions have depth <= C M^theta, theta < 3/10** (conjecture, `attacks/round24-k5`) — priority normal
 - [[S0067-Q-single-flat-point-capture|S0067]] **single-flat point capture, Conj 47.1(eps) for eps < 1/2** (question, `attacks/round23-capture`) — priority normal
-- [[S0069-Q-E-h-superlinear|S0069]] **is E(h) superlinear?** (question, `attacks/round23-capture`) — priority normal
 - [[S0131-Conj-rigid-log-shallow|S0131]] **Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V** (conjecture, `attacks/round25-exchange`) — priority normal
 - [[S0134-Q-chi-multiplicative-sieve-vector|S0134]] **Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}?** (question, `attacks/round25-exchange`) — priority normal
 - [[S0186-Conj-W-optimal-depth-le-2|S0186]] **Conj: every rank-attaining decomposition of W_n has 2-adic depth <= 2** (conjecture, `attacks/round25-exchange`) — priority normal
@@ -167,6 +173,8 @@ Sorted by priority (goal, high, normal). Parked cards are listed at the end.
 - [[S3745-conj-terminal-subcube-non-free-rest-carded-form|S3745]] **Rank-attaining decompositions below n^2.1 admit a terminal subcube meeting the hypotheses of S3744 at (k, R) = (5, 1) or (7, 2)** (conjecture, `attacks/round35-repair`) — priority normal
 - [[S4440-Q-quadratic-part-of-large-overlaps-in-optimal-decompositions|S4440]] **Q - in an optimal decomposition of a Dicke state, must the relative quadratic part of a large overlap vanish** (question, `attacks/round38-prove`) — priority normal
 - [[S4441-Q-log-depth-without-NM|S4441]] **Q - does the logarithmic depth bound of S4412 survive mixed footprints, without hypothesis NM** (question, `attacks/round38-prove`) — priority normal
+- [[S4531-Q-gauss-cover-number-quadratic|S4531]] **Q - is the Gauss cover number of phases at least of order n squared** (question, `attacks/round39-fullsupport`) — priority normal
+- [[S4583-Q-ten-sixteen-constant-weight-map|S4583]] **Q - is there a (10,m,16) map with m at most 24** (question, `attacks/round40-conditioning`) — priority normal
 
 ## Open but blocked: a dependency is itself unsettled
 
@@ -305,6 +313,14 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S4200-pi-adic-level-relations-and-counting-optimal-depth|S4200]] **closed route, pi-adic level relations and level counting for 0/1 targets; depth <= 1 forces r >= rho_2; at k = 2 the counts are met by r = n/2 + O(log n) at depth 2 or 3 and by O(n^(2^(1 - floor(D/2)))) at depth D; optimal decompositions at five cells have depth >= 2** (theorem, `attacks/round36-referee`) — declared refereed, effective proved via [[S0371-exact-table-n-le-8-optimal-uniqueness|S0371]]
 - [[S4201-linear-bound-equality-cells-k-le-n-over-2|S4201]] **chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among the cells with 1 <= k <= n/2 and n - k <= 7** (theorem, `attacks/round36-referee`) — declared refereed, effective proved via [[S0371-exact-table-n-le-8-optimal-uniqueness|S0371]]
 - [[S4230-F2-flat-ranks-exact-values-optimal-depth|S4230]] **F2 flat ranks: rho_2(delta_{n,2}) = 2, 2, 3, 4 (n = 3..6), in {6,7} at n = 7; rho_2(delta_{n,3}) = 3, 3, 5 (n = 5..7); kappa = 4 at (3,3), (3,4), (4,4); rho_2 > chi at five cells, so optimal decompositions there are not pi-integral** (computation, `attacks/round36-referee`) — declared refereed, effective proved via [[S0371-exact-table-n-le-8-optimal-uniqueness|S0371]]
+- [[S4466-compression-and-isotropic-restriction-for-phases|S4466]] **Compression bound K <= 2^t s and isotropic restriction of a union of cosets of a real group** (proposition, `attacks/round39-fullsupport`) — declared refereed, effective proved via [[S2385-four-regime-master-quadratic-uncertainty-principle|S2385]]
+- [[S4481-full-support-rank-of-symmetric-functions|S4481]] **every symmetric function has real full-support rank at most 2^((n+1)/2) or 3 2^(n/2-1); fs(D^n_k) <= 2^ceil(n/2) with no binomial loss; exact S_fs(n) for n <= 4** (theorem, `attacks/round39-fullsupport`) — declared refereed, effective proved via [[S2385-four-regime-master-quadratic-uncertainty-principle|S2385]]
+- [[S4483-full-support-rank-at-most-stabilizer-rank-times-Q|S4483]] **fs(f) <= sum_i Q(codim A_i) <= chi(f) Q(n); S_fs(n) <= S(n) Q(n); exponent bound c_fs <= min(1/2, c_Q + c_sym)** (proposition, `attacks/round39-fullsupport`) — declared refereed, effective proved via [[S2385-four-regime-master-quadratic-uncertainty-principle|S2385]]
+- [[S4484-direct-sum-gain-barrier|S4484]] **direct-sum barrier - a gain g over Q(n) gives chi(D^n_k) >= g and a decomposition of delta_0 with O(2^(n/2)/g) terms** (proposition, `attacks/round39-fullsupport`) — declared refereed, effective proved via [[S2385-four-regime-master-quadratic-uncertainty-principle|S2385]]
+- [[S4485-small-values-of-Q-and-no-additive-recursion|S4485]] **Q(1) = Q(2) = 2, Q(3) = Q(4) = 4, fs(D^4_1) = 4; additive recursions for fs of layers fail at (4,0) and, with k-1, at (2,1), (4,1)** (proposition, `attacks/round39-fullsupport`) — declared refereed, effective proved via [[S2385-four-regime-master-quadratic-uncertainty-principle|S2385]]
+- [[S4486-odlyzko-counting-generic-subsets-of-a-layer|S4486]] **counting by Odlyzko - generic subsets of a layer have fs > binom(n,k)/(2 L_n), L_n = 1 + 2n + binom(n,2), against fs(full middle layer) <= (3/2) 2^(n/2)** (proposition, `attacks/round39-fullsupport`) — declared refereed, effective proved via [[S2385-four-regime-master-quadratic-uncertainty-principle|S2385]]
+- [[S4489-carry-indicator-reduction|S4489]] **carry reduction - S_fs(3m) <= L(m) S_fs(m) with L(m) the rank of the carry-weight functions, max(Q(2m), S_fs(m)) <= L(m) <= 2^m; L(m) <= 2^o(m) Q(2m) would give c_fs = c_Q** (proposition, `attacks/round39-fullsupport`) — declared refereed, effective proved via [[S2385-four-regime-master-quadratic-uncertainty-principle|S2385]]
+- [[S4508-walsh-second-layer-small-exact-values|S4508]] **min over B of fs(F_{B,2}) equals chi(D^n_2) for n <= 6, with values 1, 2, 2, 2, 3 and witness the 5-cycle at n = 5** (theorem, `attacks/round39-fullsupport`) — declared refereed, effective proved via [[S0371-exact-table-n-le-8-optimal-uniqueness|S0371]]
 
 ## Parked: open, but deliberately not on the frontier
 

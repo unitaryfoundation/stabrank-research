@@ -31,3 +31,4 @@ The two candidates of the round 25 brief that could not be decided by pure reaso
 ## History
 
 - 2026-10-02 created in round 25 by agent 02.
+- 2026-10-31 S4542(4) settles the rigidity half of (a): only $V^{(6)}$ is rigid. The $a_{\max}$ half stays open.

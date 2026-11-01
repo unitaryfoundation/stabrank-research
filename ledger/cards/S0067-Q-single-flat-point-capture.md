@@ -28,3 +28,4 @@ Equivalent forms (48b, refereed by 51): with $A(p)=\sup_d2^d\Gamma_p(d)$ supermu
 ## History
 
 - 2026-10-02 card created (backfill of round 23).
+- 2026-10-31 Since S3444 and S2305, $\Gamma_p(d)\le\frac18$ holds for $d\gg\sqrt p\log p$, which is Conj 47.1 at every $\epsilon>\frac12$. The open range $\epsilon<\frac12$ is an improvement of the Sinha-Lovitz exponent. S4532 carries the gadget.

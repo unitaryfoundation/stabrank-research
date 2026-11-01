@@ -26,3 +26,4 @@ The exact sub-problem of single-flat point capture ([[S0067]]): 47.1($\epsilon$)
 ## History
 
 - 2026-10-02 card created (backfill of round 23).
+- 2026-10-31 Evidence paths: `attacks/round23-capture/52-exact-delta.md`, `attacks/round23-capture/53-compute-E.md`, the latter restored from git. Theorem card: S4532. Round 39 calls this quantity $Q(n)$.
