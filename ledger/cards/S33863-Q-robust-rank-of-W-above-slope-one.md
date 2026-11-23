@@ -1,0 +1,37 @@
+---
+id: S33863
+aliases: [S33863]
+kind: question
+title: is liminf_b chi^(A)(W_b)/b > 1 for some A (A-robust rank of W_b above slope one)
+status: stated
+priority: normal
+date: 2026-11-22
+round: attacks/round52-first-rungs
+uses: [S0001, S0004, S33862]
+related: [S33596, S33375, S33864, S33122]
+proofs: []
+referees: []
+superseded_by:
+tags: [W-state, open, product-class, robust-rank]
+lean:
+statement_sha: f7a4de1a5774e4ee
+---
+
+## Statement
+
+With $\chi^{(A)}$ the $A$-robust rank of [[S33862]]: is there an integer $A$ with $\liminf_{b\to\infty}\chi^{(A)}(W_b)/b>1$?
+
+## Description
+
+Line 41, Question 4. A yes for some $A$ gives $\lambda_0(2A-1)>1$, the milestone [[S33596]] ([[S33864]]). The first case $A=3$ would give $\lambda_0(5)>1$. A bound $\chi^{(A)}(W_b)\ge cAb$ for all $A,b$ would give Q18 ([[S33375]]) at Schmidt rank $1$ with constant $c/2$.
+
+It is a one-sided question about $W_b$ alone. Every multiset of stabilizer states in which $W_b$ survives the deletion of any $A-1$ members must have, on average, at least $A\frac b{|M|}$ weight-one strings in each support. No construction of size $\le b$ is known for any $A\ge3$, and no cap is known. Known values: $\frac12+o(1)\le\chi^{(3)}(W_b)/b\le\frac43+o(1)$, $\chi^{(2)}(W_3)=3$, $\chi^{(2)}(W_4)=4$.
+
+## Evidence
+
+`attacks/round52-first-rungs/41-product-milestone.md`, Sections 1.2 and 2.
+
+## History
+
+- 2026-11-22 created in round 52 (wave 4) by line 41.
+- 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .

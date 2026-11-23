@@ -1,0 +1,133 @@
+# Round 54, line 03: the adversary for the second layer
+
+Status: DONE. No sub-quadratic construction. **Giant webs exist at layer 1** ($W_m$ in $2+2m\lceil\log_2m\rceil$ terms with only the sieve pair touching $\Lambda_1$), but at layer 2 the same splitting returns the bipartite recursion and the cross block is a product of two layer-1 junks, i.e. [[S0338]] itself. Size forms of "no giant webs" are [[S1125]]. The non-circular face statement (W-stability at bounded linear excess) gives $\chi(D^n_2)/n\to\infty$, and its polynomial form is refuted by the layer-1 web, so that route caps at $n\log n$. Ids S35860-S35867, cards in `cards-03/`.
+
+## 0 Inputs read
+
+- `00-brief.md`.
+- Round 53: `13-giant-web-adversary.md` (padding Lemma 1.1, lift Lemma 1.3, flat dichotomy, cap), `02-support-rank-adversary.md` (catalogue, Lemma R, Lemma W, Theorem 1.4, Section 1.9 amplifiers and the doubling recursion).
+- Cards: [[S35500]], [[S35502]], [[S35540]] (round-53 files), [[S0338]], [[S0339]], [[S1125]], [[S34880]], [[S34734]]; INDEX rows S0300-S0373 (in particular [[S0317]], [[S0319]], [[S0320]], [[S0341]], [[S0350]], [[S0371]]) and S32800-S32960 (W-stability cards [[S32863]], [[S32865]], [[S32869]], [[S32870]]); `ledger/TEMPLATE.md`.
+
+Conventions. $\Lambda_k=\{x\in\mathbb F_2^m:|x|=k\}$, $\mathrm{Odd}_m,\mathrm{Even}_m$ the parity classes, $\Lambda_{\le1}=\Lambda_0\cup\Lambda_1$. Layer 1: $\sigma_m=\mathbf 1_{\{|x|\equiv1\,(4)\}}$, $J_m=\mathbf 1_{E^{(1)}_m}$ with $E^{(1)}_m=\{|x|\equiv1\,(4),\ |x|\ge5\}$, so $W_m=\sigma_m-J_m$. Layer 2: $M^{(2)}=\{|x|\equiv2\,(4)\}$, $E^{(2)}=M^{(2)}\setminus\Lambda_2$. A *decomposition* of $f$ is $f=\sum_{s\in T}c_ss$ with distinct (pairwise non-proportional) stabilizer states and $c_s\ne0$; $A_s$ is the support flat, $d_s=\dim A_s$. For a flat $F\subseteq\mathrm{Odd}_m$ and a flat $G\subseteq\mathrm{Even}_n$:
+$$\sigma_m\mathbf 1_F=\tfrac12\big(\mathbf 1_F-iS^{\otimes m}\mathbf 1_F\big),\qquad \mathbf 1_{M^{(2)}}\mathbf 1_G=\tfrac12\big(\mathbf 1_G-S^{\otimes n}\mathbf 1_G\big)\tag{0.1}$$
+(on odd $x$, $\frac12(1-i\cdot i^{|x|})=[|x|\equiv1\,(4)]$; on even $x$, $\frac12(1-i^{|x|})=[|x|\equiv2\,(4)]$). Both right sides are two stabilizer states supported in the same flat.
+
+**Staircase of $V\setminus\{0\}$** (the case $A=\{0\}$ of round 53 Lemma 1.3): for a linear space $V$ with basis $w_1,\dots,w_r$, $V\setminus\{0\}=\bigsqcup_{j=1}^r\big(w_j+\mathrm{span}(w_1,\dots,w_{j-1})\big)$, $r=\dim V$ disjoint flats, none containing $0$.
+
+Everything below is by hand; nothing 2-adic. The only NORM-BASED item is 1.5 and it is labelled.
+
+## 1 Claims
+
+### 1.1 Forbidding giant webs by dimension or junk is the target itself (PROVED; card S35864)
+
+Round 53 Theorem 1.2 showed at layer 3 that UD collapses to the near-quadratic bound. The same happens at layer 2, and more completely: every dimension or junk form of "no giant webs" is equivalent to [[S1125]].
+
+**Padding at layer 2 (PROVED).** For $n\ge3$ and $\ell\in\mathbb F_2^n$ with $\ell_1=\ell_2=0$ put $\phi_\ell=(-1)^{\ell\cdot x}\mathbf 1_{\mathrm{Even}}$. Then $\phi_\ell-\phi_\ell\mathbf 1_{\{x_1=0\}}-\phi_\ell\mathbf 1_{\{x_1=1\}}=0$, the $2^{n-2}$ states $\phi_\ell$ are pairwise non-proportional of dimension $n-1$ (if $(\ell-\ell')\cdot x$ is constant on Even then $\ell-\ell'\in\{0,\mathbf 1\}$, and $\mathbf 1$ has first coordinate 1), and the two halves have dimension $n-2$. Exactly as in round 53 Lemma 1.1, for every decomposition $T$ of $\delta_{n,2}$ and $p\le2^{n-2}$ there is a decomposition with at most $|T|+3p$ terms containing $p$ terms of dimension $n-1$, each with junk $|\mathrm{Even}\cap E^{(2)}|=|E^{(2)}|\ge2^{n-3}$ for $n\ge 8$.
+
+**Proposition 1.1 (collapse).** Let $D_\theta$ be the statement: for all large $n$, every decomposition $T$ of $\delta_{n,2}$ with $|T|\le 4\chi(D^n_2)$ satisfies $\frac1{|T|}\sum_s(d_s+1)\le|T|^{1-\theta}$. Let $D^\exists_\theta$ be: some decomposition with $|T|\le4\chi$ satisfies it. Let $L_\theta$, $L^\exists_\theta$ be the same with $\log_2(1+B/|T|)$, $B=\sum_s|A_s\cap E^{(2)}|$ the total junk (terms even-projected and sieved, as in [[S35502]]), in place of the average dimension. Then for each $\theta\in(0,1)$: $D_\theta\Rightarrow D^\exists_\theta\Rightarrow\chi(D^n_2)\ge c\,n^{2/(2-\theta)}$, the same for $L$, and conversely $\chi(D^n_2)\ge n^{1+\epsilon}$ implies $D_\theta$ and $L_\theta$ for every $\theta<\frac{\epsilon}{1+\epsilon}$ (large $n$).
+
+Proof. $D^\exists_\theta$ and [[S35502]](b) give $\frac{n^2-1}8\le\sum_s(d_s+1)\le|T|^{2-\theta}\le(4\chi)^{2-\theta}$. For $L^\exists_\theta$ use [[S35502]](a) (the sieved decomposition has at most $2|T|$ terms; the constant only changes $c$): $\binom n2\le16|T|(|T|^{1-\theta}+6)$. Conversely every term has $d_s\le n$, $B/|T|\le2^n$, and $n\le\chi^{1/(1+\epsilon)}\le|T|^{1/(1+\epsilon)}$. $\square$ (The average of $\log_2$ of the junk per term would not do: one term can carry junk $2^{n-3}$; [[S35502]] needs the total.)
+
+So giant webs are not an obstruction separate from the problem: **forbidding them in dimension or junk language is [[S1125]]**, universally and existentially (the universal form is not even made stronger by padding, which only shows that it must be read at size $O(\chi)$). A useful statement must speak of something else: below, the *mechanism* of junk cancellation (1.2-1.3) and its behaviour under products (1.4).
+
+### 1.2 Giant webs exist at layer 1: a near-linear decomposition of $W_m$ in which only the sieve pair touches $\Lambda_1$ (PROVED; card S35860)
+
+Let $\alpha(m)$ be the least number of flats $F\subseteq\mathrm{Odd}_m\setminus\Lambda_1$ whose disjoint union is $\mathrm{Odd}_m\setminus\Lambda_1$ ($\alpha(1)=\alpha(2)=0$, the set being empty).
+
+**Lemma 1.2 (two-block splitting).** For $a,b\ge1$, $\alpha(a+b)\le\alpha(a)+\alpha(b)+(a-1)+(b-1)$. Hence $\alpha(m)\le m\lceil\log_2m\rceil$ for all $m\ge1$.
+
+Proof. Write $z=(x,y)$, $x\in\mathbb F_2^a$, $y\in\mathbb F_2^b$. A point $z\in\mathrm{Odd}_{a+b}\setminus\Lambda_1$ falls in exactly one of: (i) $y=0$, $x\in\mathrm{Odd}_a\setminus\Lambda_1$; (ii) $x=0$, $y\in\mathrm{Odd}_b\setminus\Lambda_1$; (iii) $x\in\mathrm{Odd}_a$, $y\in\mathrm{Even}_b\setminus\{0\}$; (iv) $x\in\mathrm{Even}_a\setminus\{0\}$, $y\in\mathrm{Odd}_b$. Conversely every point of (iii), (iv) is odd of weight $\ge1+2$, so lies in $\mathrm{Odd}\setminus\Lambda_1$. Partition (i), (ii) by optimal partitions on $a$, $b$ qubits (times the point $0$ of the other block), and (iii) as $\mathrm{Odd}_a\times(\text{staircase of }\mathrm{Even}_b\setminus0)$: $\dim\mathrm{Even}_b=b-1$ flats, each a product of two flats, hence a flat, contained in $\mathrm{Odd}\setminus\Lambda_1$. Same for (iv) with $a-1$ flats. For the bound, induct with $a=\lceil m/2\rceil$, $b=\lfloor m/2\rfloor$: $\alpha(m)\le m(\lceil\log_2m\rceil-1)+m-2<m\lceil\log_2 m\rceil$, using $\lceil\log_2\lceil m/2\rceil\rceil=\lceil\log_2m\rceil-1$ for $m\ge2$. $\square$
+
+Check: $\alpha(3)=1$ ($\{111\}$); $\alpha(4)\le2$ and indeed $=2$ (the four weight-3 points of $\mathbb F_2^4$ are not a flat: $1110+1101+1011=1000$).
+
+**Theorem 1.3 (layer-1 giant web).** For every $m\ge1$:
+(a) $J_m=\sigma_m\mathbf 1_{\mathrm{Odd}_m\setminus\Lambda_1}$, hence $J_m$ is a combination of at most $2\alpha(m)\le2m\lceil\log_2m\rceil$ stabilizer states whose supports avoid $\Lambda_1$ (and $\Lambda_0$);
+(b) $W_m=\frac12\mathbf 1_{\mathrm{Odd}}-\frac i2S^{\otimes m}\mathbf 1_{\mathrm{Odd}}-J_m$ is a decomposition of $W_m$ with at most $2+2m\lceil\log_2m\rceil$ terms in which exactly two terms meet $\Lambda_1$, both of dimension $m-1$; every other term has junk only (support in $\{|x|\ge3\}$), and on $E^{(1)}$ the junk of the two giant terms is cancelled exactly by terms none of which meets $\Lambda_1$.
+
+Proof. (a) On $\mathrm{Odd}\setminus\Lambda_1$ the weight is odd and $\ge3$, so $|x|\equiv1\ (4)$ forces $|x|\ge5$; off it $J_m=0$. Apply (0.1) to each flat of the partition of Lemma 1.2. (b) $\sigma_m=W_m+J_m$ and (0.1) with $F=\mathrm{Odd}$. Merging proportional states only lowers the count and cannot create a term meeting $\Lambda_1$. $\square$
+
+Reading. This is a giant web in the sense of the brief, at layer 1: two terms of dimension $m-1$ carry all of the target, their junk $J_m$ ($2^{m-3}$ points) is cancelled exactly, and the cancelling terms are high-dimensional (the largest flats of (iii), (iv) at the top level have dimension $m-3$) and never see the support of the target. The price is a factor $\log_2m$ over $\chi(W_m)=\lceil m/2\rceil$: each level of the binary splitting pays for one staircase per block. It is consistent with [[S32863]] (which bounds low-dimensional terms from above) and with [[S32865]], [[S32869]] (which concern at most $(\frac12+\epsilon)m$ terms).
+
+### 1.3 W-stability at bounded linear excess: the face route, and where the giant web caps it (PROVED; cards S35861-S35863)
+
+Theorem 1.3 decides how far the natural face argument can go. For a decomposition $T$ of $W_m$ call $t\in T$ *low$_w$* if $d_t\le w$ and $A_t\cap\Lambda_1\ne\emptyset$.
+
+**WS$(C,\beta,w)$.** For all large $m$, every decomposition of $W_m$ with at most $Cm$ terms has at least $\beta m$ low$_w$ terms. **WS$_{\rm bdd}$**: for every $C\ge1$ there are $\beta>0$ and $w$ with WS$(C,\beta,w)$.
+
+This is the large-excess form of W-stability ([[S32865]] is bounded excess, [[S32869]] is $(\frac12+\epsilon)m$ terms); it is a statement about layer 1 only.
+
+**Theorem 1.4 (face reduction).** (a) WS$_{\rm bdd}$ implies $\chi(D^n_2)/n\to\infty$.
+(b) If for some $a,b,c_0,\theta>0$, WS$(C,C^{-a}/c_0,c_0C^b)$ holds for all $C\le m^\theta$ (uniformly in large $m$), then $\chi(D^n_2)\ge c\,n^{1+\eta}$ with $\eta=\min(\theta,\frac1{1+a+2b})$, i.e. [[S1125]].
+(c) For every $m\ge2$, every $w\le m-2$ and every $C\ge2\lceil\log_2m\rceil+3$, $W_m$ has a decomposition with at most $Cm$ terms and no low$_w$ term; so no form of WS with $C=C(m)\ge2\lceil\log_2m\rceil+3$ holds (fixed $C$ is not affected). So the hypothesis of (b) is false for every $\theta>0$: WS can hold at most for $C<2\lceil\log_2m\rceil+3$, and the face route through WS proves at most $\chi(D^n_2)\ge c\,n\log n$ (this is what it gives if WS holds for all $C\le c_1\log_2m$ with polynomial parameters).
+(d) WS$_{\rm bdd}$ implies that $\chi_{\neg1}(J_m)/m\to\infty$, where $\chi_{\neg1}$ is the least number of stabilizer states with supports disjoint from $\Lambda_1$ spanning a combination equal to the vector.
+
+Proof. (a), (b). Let $T$ be a decomposition of $\delta_{n,2}$ with $|T|=Cn$. For a vertex $i$, $\langle1|_i$ sends $\delta_{n,2}$ to $W_{n-1}$ and $T$ to a decomposition $T^{(i)}$ with at most $|T|\le2C(n-1)$ terms (after merging). By WS$(2C,\beta,w)$, $T^{(i)}$ has at least $\beta(n-1)$ low$_w$ terms; each is $s|_{x_i=1}$ for some $s\in T$ with $d_s\le w+1$ and $e_i+e_j\in A_s$ for some $j$. Distinct terms of $T^{(i)}$ have distinct preimages. A flat of dimension $d\le w+1$ projects bijectively onto an information set of $d$ coordinates, and weight-2 points go injectively to points of weight $\le2$, so $A_s$ contains at most $\binom{w+1}{\le2}\le(w+2)^2/2$ weight-2 points and is a preimage for at most $(w+2)^2$ vertices $i$. Counting pairs $(s,i)$: $n\beta(n-1)\le(w+2)^2|T|=(w+2)^2Cn$. In (a), if $\chi(D^n_2)\le Cn$ along a sequence, this fails for $n>1+C(w+2)^2/\beta$ with $(\beta,w)$ for $2C$. In (b), with $C=\chi/n$: either $2C>(n-1)^\theta$, or $C(c_0(2C)^b+2)^2(2C)^a c_0\ge n-1$, so $C\ge c\,n^{1/(1+a+2b)}$. (c) By Theorem 1.3(b), $W_m$ has a decomposition with $\le2+2m\lceil\log_2m\rceil\le Cm$ terms whose only terms meeting $\Lambda_1$ have dimension $m-1>w$; it has no low$_w$ term. For the last clause, run (b)'s dichotomy with WS available only for $2C\le c_1\log_2(n-1)$: either $\chi>\frac{c_1}2n\log_2(n-1)$, or $c'C^{1+a+2b}\ge n-1$ with $C=O(\log n)$, impossible for large $n$. (d) If $\chi_{\neg1}(J_m)\le Km$ along a sequence, $W_m=\sigma_m-J_m$ gives decompositions with $\le Km+2\le(K+1)m$ terms and no low$_w$ term for $w\le m-2$, contradicting WS$(K+1,\beta,w)$. $\square$
+
+Reading. The face route (W-law on all $n$ faces $x_i=1$, plus a reason why one term cannot serve many faces) is exactly WS. Theorem 1.3 is a layer-1 giant web that shows *why one term can serve many faces*: high-dimensional terms that cancel the junk of the sieve pair and never touch $\Lambda_1$. At bounded $C$ the web costs a factor $\log m$ too much, so WS$_{\rm bdd}$ is not refuted, and it does not restate [[S1125]] or [[S0338]] (it is a layer-1 statement; no implication from either to it is known). But (c) caps the route: it proves at best $\chi(D^n_2)\ge cn\log n$, **never** $n^{1+\epsilon}$. The decisive small question is whether the factor $\log m$ in Theorem 1.3 is necessary:
+
+**Question QJ (S35863).** Is $\chi_{\neg1}(J_m)/m\to\infty$? Equivalently in spirit: must decompositions of $W_m$ with $O(m)$ terms contain $\Omega(m)$ low-dimensional terms touching $\Lambda_1$? Known: $\frac m2-2\le\chi(J_m)\le\chi_{\neg1}(J_m)\le2m\lceil\log_2m\rceil$. A yes is necessary for WS$_{\rm bdd}$ by (d); a no ($\chi_{\neg1}(J_m)=O(m)$) kills WS$_{\rm bdd}$ and with it the face route to $\chi(D^n_2)/n\to\infty$.
+
+### 1.4 The same web at layer 2: two-block splitting returns the known recursion, and the cross block is a product of layer-1 junks (PROVED; card S35865)
+
+**Proposition 1.5.** For $a,b\ge1$, $z=(x,y)\in\mathbb F_2^a\times\mathbb F_2^b$:
+$$\mathbf 1_{E^{(2)}_{a+b}}=\mathbf 1_{E^{(2)}_a}\otimes\delta_0+\delta_0\otimes\mathbf 1_{E^{(2)}_b}+R_{a,b}-W_a\otimes W_b,\qquad R_{a,b}=\mathbf 1_{M^{(2)}}\big(\mathbf 1_{(\mathrm{Even}_a\setminus0)\times(\mathrm{Even}_b\setminus0)}+\mathbf 1_{\mathrm{Odd}_a\times\mathrm{Odd}_b}\big),$$
+and $R_{a,b}$ is a combination of at most $4a-2$ stabilizer states. Hence $\chi(\mathbf 1_{E^{(2)}_{a+b}})\le\chi(\mathbf 1_{E^{(2)}_a})+\chi(\mathbf 1_{E^{(2)}_b})+\gamma(a,b)+4a-2$, and the giant web of the split touches $\Lambda_2$ only through $W_a\otimes W_b$, the two $\mathrm{Odd}\times\mathrm{Odd}$ sieve terms and the signed staircase pieces below.
+
+Proof. A point of $E^{(2)}_{a+b}$ has $y=0$ (then $x\in E^{(2)}_a$), or $x=0$, or $x,y\ne0$ with equal parities. If both are nonzero and even the weight is $\ge4$, so membership in $M^{(2)}$ means membership in $E^{(2)}$; if both are odd the weight is $\ge4$ unless $|x|=|y|=1$, and $\Lambda_1\times\Lambda_1\subseteq M^{(2)}$ carries $W_a\otimes W_b$. For $R$: $\mathbf 1_{(\mathrm{Even}_a\setminus0)\times(\mathrm{Even}_b\setminus0)}=\mathbf 1_{(\mathrm{Even}_a\setminus0)\times\mathrm{Even}_b}-\mathbf 1_{(\mathrm{Even}_a\setminus0)\times\{0\}}$, each a disjoint union of $a-1$ flats (staircase times a flat), plus the flat $\mathrm{Odd}_a\times\mathrm{Odd}_b$: $2a-1$ flats in $\mathrm{Even}_{a+b}$, and (0.1) gives two states each. $\square$
+
+With $\chi(D^n_2)$ and $\chi(\mathbf 1_{E^{(2)}_n})$ within 2, this is the bipartite recursion of [[S0320]] (up to $O(a)$): the high-dimensional part of the web costs $O(a+b)$, and **everything else is the cross block $\gamma(a,b)$**, which by [[S35540]] equals $\chi(J_a\otimes J_b)$ up to $2\lceil a/2\rceil+2\lceil b/2\rceil+8$. So the layer-2 giant web built by splitting is quadratic exactly when the product of two layer-1 junk vectors is.
+
+**What the layer-1 web does under products (PROVED, remark).** Theorem 1.3 decomposes $J_a$ into $O(a\log a)$ states of large dimension. The tensor product of two such decompositions decomposes $J_a\otimes J_b$ into $O(ab\log a\log b)$ states, worse than the $\frac{ab}4+O(a+b)$ that [[S0319]], [[S0350]] give for $\gamma$; restricting to a block (Lemma R of round 53, $\langle e_j|$ on the other block) gives back only $\chi(J_a\otimes J_b)\ge\chi(J_a)-O(1)$. Layer-1 webs are cheap because the sieve pair has rank 2 and the cancelling set $\mathrm{Odd}\setminus\Lambda_1$ splits along blocks with only the two "mixed parity" staircases as overhead (Lemma 1.2). At layer 2 the corresponding set is $\mathrm{Even}\setminus\Lambda_{\le2}$, and its block splitting has the mixed piece $(\mathrm{Odd}_a\times\mathrm{Odd}_b)\setminus(\Lambda_1\times\Lambda_1)$, whose complement in a flat is the *product* $\Lambda_1\times\Lambda_1$ of two frames: cancelling it costs $\gamma(a,b)$, and a split that keeps every cleaner off $\Lambda_2$ must cover $\Lambda_1\times(\mathrm{Odd}_b\setminus\Lambda_1)$, which the product construction does with $\lceil a/2\rceil\cdot2\alpha(b)=O(ab\log b)$ states (no better way known). **The constraint that blocks a sub-quadratic giant web is therefore exactly tensor sub-multiplicativity of layer-1 junk**: $\chi(J_a\otimes J_b)=o(ab)$. By [[S0320]] and [[S35540]] this is the negation of [[S0338]], so on this side the adversary meets the conjecture itself and no weaker statement.
+
+### 1.5 Webs made only of full-dimensional terms are quadratic up to a logarithm (NORM-BASED, PROVED from [[S2303]]; card S35866)
+
+**Proposition 1.6.** Let $\delta_{n,2}=\sum_{s\in T_f}c_ss+\sum_{s\in T_p}c_ss$ with every $s\in T_f$ supported on all of $\mathrm{Even}_n$ and every $s\in T_p$ on a proper subflat of $\mathrm{Even}_n$ (any decomposition after the even projection has this form). If $\sum_{T_f}c_ss\not\equiv0$ on $\mathrm{Even}_n$, then
+$$\tbinom n2+\sum_{s\in T_p}2^{d_s}\ \ge\ 2^{\,n-1-12\sqrt{K\log_2(2K)}},\qquad K=|T_f|.$$
+In particular $T_p=\emptyset$ forces $K\log_2(2K)\ge(n-1-2\log_2n)^2/144$, i.e. $|T|\ge c\,n^2/\log n$.
+
+Proof. Round 53 Lemma 1.7(i) (from [[S2303]](2)) on the flat $W=\mathrm{Even}_n\cong\mathbb F_2^{n-1}$: the full terms' sum is nonzero, so its support, which lies in $\Lambda_2\cup\bigcup_{T_p}A_s$, has at least $2^{n-1}/\mathcal B(K)$ points. $\square$
+
+So a giant web with $o(n^2/\log n)$ terms needs, besides any number of full terms, partial terms of total size $2^{n-o(n)}$ (or a zero sub-sum of full terms, which is padding and can be deleted). Theorem 1.3 is the layer-1 picture of this: two full terms and $O(m\log m)$ partial terms of total size $2^{m-2}$. Probably known in some form (round 51 full-support rank); duplicate check advised.
+
+### 1.6 Further constructions tried, with their exact cost (PROVED unless marked)
+
+(a) **Code-coset splits (Hamming structures).** For a linear code $C\le\mathrm{Even}_n$ and its cosets $C+v_u$, every stabilizer state meets the cosets in Pauli-related pieces: if $A=a+L$ meets $C+u$ and $C+u'$, pick $a_1,a_2$ in the two intersections and $w=a_2-a_1\in L$; then $x\mapsto x+w$ maps $A\cap(C+u)$ onto $A\cap(C+u')$ and $s(x+w)=\mu(-1)^{\lambda\cdot x}s(x)$ for a constant $\mu$ and a linear $\lambda$ (expand $i^{\ell(x+w)}(-1)^{q(x+w)}$, using $i^{\ell(x\oplus w)}=i^{\ell(x)}i^{\ell(w)}(-1)^{\ell(x)\ell(w)}$). For the extended Hamming code of length $n=2^r$ (distance 4, $2^r$ cosets in $\mathrm{Even}_n$), the coset $C$ meets $\Lambda_2$ in nothing and every other coset in a perfect matching $P_u$ (the pairs $\{i,j\}$ with $h_i+h_j=u$), on which $\delta_{n,2}$ restricts to a matching vector of rank exactly $\lceil n/4\rceil$ (lower bound: matching lemma, round 53 line 02 Lemma 1.2; upper bound: one 1-flat per two edges). A decomposition with every term inside one coset therefore costs exactly $(n-1)\lceil n/4\rceil\approx n^2/4$, above the record $\frac{19}{240}n^2$. Terms crossing cosets are the general problem: one family of states $t_s$ with Pauli twists $P_{s,u}$ must produce the $n-1$ different matching vectors.
+
+(b) **Block-sieve schemes on designs.** The proof of [[S34880]](i) works verbatim at layer 2 (blocks pairwise meeting in $\le1$ point, sieve pair $\mathbf 1_{M^{(2)}_B}$ per block, $R_B=\bigotimes_{i\notin B}\langle0|_i$): if every cleaner is active on at most $K$ blocks, the cleaners number $\ge\frac1K\sum_B\chi(\mathbf 1_{E^{(2)}_{|B|}})\ge\frac1K\sum_B(\chi(D^{|B|}_2)-2)$. For a Steiner system with blocks of size $q$ this is $\ge\frac{c}{K}\frac{n^2}{q^2}\chi(D^q_2)$, so a sub-quadratic scheme needs cleaners active on unboundedly many blocks (or $\chi(D^q_2)=o(q^2)$, circular). Layer-2 one-block scheme: $\delta_{n,2}=\mathbf 1_{M^{(2)}}-\mathbf 1_{E^{(2)}}$, $|T|\le\chi(D^n_2)+4$; sharing says nothing about [[S0338]], as at layer 3.
+
+(c) **Recursions and tensoring.** Proposition 1.5 is the only splitting identity I found that does not lose more than $O(a+b)$ outside the cross block; round 53 line 02 Section 1.9(d) gives its exponent arithmetic ($>1$ iff $\gamma(m,m)<2\chi(D^m_2)$ along a geometric sequence; now $\approx3.2$).
+
+(d) **Padding and staircases** (layer-2 forms in 1.1 and round 53 Lemma 1.3): zero sums and lifts never lower the count; a staircase replaces one term by $r+1$ and keeps a piece of the original dimension.
+
+## 2 Obstruction
+
+**No sub-quadratic construction found.** Every attempt (1.2-1.6) is at least quadratic at layer 2, and for a precise reason.
+
+1. *Giant webs are cheap at layer 1.* Theorem 1.3: $W_m$ has a decomposition with $2+2m\lceil\log_2m\rceil$ terms in which only the sieve pair (dimension $m-1$) meets $\Lambda_1$; the junk $J_m$ is cancelled exactly by high-dimensional terms that never see the target. High dimension plus exact junk cancellation is not in itself expensive.
+2. *They do not tensor.* At layer 2 the same splitting (Proposition 1.5) costs $O(a+b)$ for every high-dimensional piece and leaves exactly the cross block $\gamma(a,b)=\chi(J_a\otimes J_b)+O(a+b)$ ([[S35540]]); layer-1 webs multiply under $\otimes$. **The blocking constraint is tensor sub-multiplicativity of layer-1 junk**, and by [[S0320]], [[S35540]] it is literally the negation of [[S0338]]: on the product side there is no weaker obstruction to isolate.
+3. *Forbidding webs by size is the target.* Every dimension or total-junk form of "no giant webs", universal (at size $O(\chi)$) or existential, is equivalent to [[S1125]] (Proposition 1.1).
+4. *The face route is capped by the layer-1 web.* The natural non-circular statement is W-stability at large excess (1.3), a layer-1 statement: WS$_{\rm bdd}$ gives $\chi(D^n_2)/n\to\infty$ (Theorem 1.4(a)), but its polynomial form, which would give [[S1125]], is false (Theorem 1.4(c)), so faces plus W-stability prove at most $cn\log n$.
+
+**Smallest open statements.**
+> **WS$_{\rm bdd}$ (S35861).** For every $C$ there are $\beta>0$, $w$ such that, for all large $m$, every decomposition of $W_m$ into at most $Cm$ stabilizer states has at least $\beta m$ terms of support dimension $\le w$ whose support meets $\Lambda_1$.
+
+It implies $\chi(D^n_2)/n\to\infty$ (S35862) and QJ. Not a restatement: it speaks of layer 1, and neither [[S1125]] nor [[S0338]] is known to imply it. Not refuted by Theorem 1.3, which needs $C\approx2\log_2m$. Duplicate check: [[S32865]] is bounded excess, [[S32869]] is $(\frac12+\epsilon)m$ terms; WS$_{\rm bdd}$ strengthens both.
+
+> **QJ (S35863).** Is $\chi_{\neg1}(J_m)/m\to\infty$: must every combination of stabilizer states with supports disjoint from $\Lambda_1$ that equals $J_m$ have $\omega(m)$ terms? Known: $\frac m2-2\le\chi_{\neg1}(J_m)\le2m\lceil\log_2m\rceil$.
+
+QJ is necessary for WS$_{\rm bdd}$ (Theorem 1.4(d)); a no (an $O(m)$ web) closes the face route to $\chi/n\to\infty$. Its flat version (is $\alpha(m)=\Theta(m\log m)$?) is a clean combinatorial question; the intersection argument gives only $\alpha(m)\ge m-2$ (the flats meeting the face $x_i=1$ avoid $e_i$ and cover the rest of a $(m-2)$-dimensional flat).
+
+For [[S1125]] itself the verdict is: the remaining lever is a product input, a reason why $J_a\otimes J_b$ cannot reuse the cancelling terms of its factors; in quantitative form any such statement is [[S0338]] or [[S0339]] by [[S35540]].
+
+## Hand-back
+
+Line 03, `attacks/round54-second-layer/03-adversary.md`; cards in `cards-03/`, ids S35860-S35867 used, S35868-S35899 free. Pure reasoning; one NORM-BASED item (S35866); nothing 2-adic. **No sub-quadratic construction; S0338 not refuted.**
+1. PROVED (S35860). Layer-1 giant web: $\mathrm{Odd}_m\setminus\Lambda_1$ is a disjoint union of $\alpha(m)\le m\lceil\log_2m\rceil$ flats (binary splitting, two staircases per level), so $J_m=\sigma_m\mathbf 1_{\mathrm{Odd}\setminus\Lambda_1}$ is $\le2m\lceil\log_2m\rceil$ states avoiding $\Lambda_1$, and $W_m=\frac12\mathbf 1_{\rm Odd}-\frac i2S^{\otimes m}\mathbf 1_{\rm Odd}-J_m$ has $\le2+2m\lceil\log_2m\rceil$ terms with only the two giant terms touching $\Lambda_1$. High dimension plus exact junk cancellation is cheap at layer 1.
+2. PROVED (S35865). Layer 2: $\mathbf 1_{E^{(2)}_{a+b}}=\mathbf 1_{E^{(2)}_a}\otimes|0\rangle+|0\rangle\otimes\mathbf 1_{E^{(2)}_b}+R_{a,b}-W_a\otimes W_b$ with $R$ of $\le4a-2$ states: the web's high-dimensional part costs $O(a+b)$, everything else is $\gamma(a,b)=\chi(J_a\otimes J_b)+O(a+b)$ (S35540). Blocking constraint = tensor sub-multiplicativity of layer-1 junk = negation of S0338 (via S0320, S35540); layer-1 webs multiply.
+3. PROVED (S35864). Every average-dimension or total-junk form of "no giant webs" at size $O(\chi)$, universal or existential, is equivalent to S1125 (S35502 one way, $d\le n$ the other; layer-2 padding included).
+4. PROVED reduction (S35862, assumes S35861, concludes S35867 and S35863): W-stability at every bounded linear excess (S35861, a layer-1 statement, OPEN) gives $\chi(D^n_2)/n\to\infty$ by the face argument; its polynomial form (needed for S1125) is false for $C\ge2\lceil\log_2m\rceil+3$ by item 1, so faces plus W-stability cap at $cn\log n$.
+5. OPEN (S35863, QJ): is $\chi_{\neg1}(J_m)/m\to\infty$? Known $\frac m2-2\le\chi_{\neg1}(J_m)\le2m\lceil\log_2m\rceil$. Necessary for S35861; a no closes the face route.
+6. PROVED, NORM-BASED (S35866): full terms on Even either cancel or force partial terms of total size $2^{n-1-12\sqrt{K\log 2K}}$; all-full decompositions need $cn^2/\log n$ (from S2303/S35660; likely near-duplicate).
+7. PROVED small facts (1.6): Hamming-coset-adapted decompositions cost exactly $(n-1)\lceil n/4\rceil$; S34880(i) holds verbatim at layer 2 (design schemes need cleaners on unboundedly many blocks); padding and staircases never lower counts.
+8. OPEN conjecture card S35867 ($\chi(D^n_2)/n\to\infty$), duplicate check advised. For the coordinator: S35860-S35866 use only ledger cards plus round-53 S35500, S35502, S35540, S35650, S35660 (adopt first).
+Cards: S35860-layer-one-giant-web, S35861-Conj-W-stability-bounded-linear-excess, S35862-W-stability-face-reduction-and-log-cap, S35863-Q-weight-one-avoiding-rank-of-layer-one-junk, S35864-no-giant-web-forms-collapse-to-S1125, S35865-layer-two-block-splitting-cross-block, S35866-full-dimensional-webs-need-n2-over-log-n, S35867-Conj-second-layer-ratio-unbounded (all `.md` in `cards-03/`).

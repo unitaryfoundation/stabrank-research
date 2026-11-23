@@ -103,4 +103,25 @@ Vocabulary argument (`cat7_vocab.py`): the term-side cheap set for rank 4 has 14
 
 Consequence for $T^{\otimes7}$: the cat class and the weight-one classes both give projection lower bound $7$; $\chi(T^{\otimes7})\ge7$ needs projected rank $\ge6$ for the remaining 7-qubit classes (each a computation like this one).
 
+## Files of the $\chi(\mathrm{cat}_7)=6$ proof (restored 2026-11-19)
+
+Removed by the prune of 2026-10-27 (commit `2543a74`) because no card named them; restored unchanged from `2543a74~1` for ledger cards S0012 and S4584. Log labels are positional on the six qubits of the $U$-picture (`_` = $I$), e.g. `+_____X` = $+IIIIIX$.
+
+| step | script | log |
+|---|---|---|
+| 6-qubit picture, 12 orbits of the 8190 signed Paulis | `cat7_prep.py` | (none; writes `cat7_prep.pkl`) |
+| 5-qubit projector orbit representatives per class | `cat7_sym.py` | `cat7_sym.log` |
+| exact $\chi(A')$ for the 12 classes | `cat7_exact.py`, `cat7_exact_par.py` | `cat7_exact.log` (5 classes), `cat7_exact_p___Z__.log`, `cat7_exact_p_X_X_X.log`, `cat7_exact_m_X_X_X.log` (rank 4), `cat7_exact_p___X_X.log`, `cat7_exact_p__X_XZ.log` ($\ge5$), `cat7_par_m___X_X.log` (rank 4), `cat7_par_p___XZ_.log` ($\ge5$) |
+| rank 4 excluded | `cat7_vocab.py` (140 cheap, no group; no log kept), `cat7_rank4.py` (independent lift check) | `cat7_rank4.log` |
+| vocabulary $\mathcal V_5$, 1088 groups | `cat7_vocab_enum.py` | `cat7_vocab_enum.log` |
+| rank 5 excluded | `cat7_rank5_V.py` (4 independent survivors; 3 survivors + 2 killed), `cat7_rank5_gap.py` (4 dependent survivors + 1 killed; vocabulary cross-checks) | `cat7_rank5_V.log`, `cat7_rank5_gap.log` |
+
+Totals: rank 3 for 3 classes (orbits $84+14+42=140$), rank 4 for 4 classes ($448+448+560+70=1526$, so $|\mathcal C_5|=1666$), rank $\ge5$ for 5 classes ($6524$); $140+1526+6524=8190$. The runs `cat7_exact_m___X_X` and `cat7_exact_p___XZ_` did not finish and were replaced by the `cat7_par_*` runs; the `cat7_split_*` and `cat7_lb*` runs (weaker bound $\ge4$) are not part of the proof and stay pruned.
+
+Shared code: `rank4lib.py` (Clifford to $Z_{\rm last}$, slices; data directory `$RANK_DATA_DIR`), `cpp_levels.py`, `build_s5.py` (all $2\,423\,520$ five-qubit stabilizer states, `stab5.npy`, from `stab4.npy`). The data files `stab2.npy`, `stab3.npy`, `stab4.npy` and the pickles live in `$RANK_DATA_DIR`, outside the repository. `cat7_rank5_V.py` and `cat7_rank5_gap.py` read `cat7_exact_final.pkl`, the union of the 12 verdicts above, which no kept script writes.
+
+C++ (`ProjectionLevels`, `pauli_filter`, signed-group codes, the allowed-state sampler): the `stabrank` package, branch `pauli-filter`, commits `5d31d3d`, `52b313c`, `3701faf` (2026-09-16/17), present only in the local checkout `~/Documents/github/analytic_rank/stabrank` (not pushed to `unitaryfoundation/stabrank` as of 2026-11-19), which also has uncommitted changes (fibre annealer, time-limited `subspaces_using_limited`). Scripts are run from that `stabrank/` directory. The C++ level 5 was validated against the Python enumeration on $T^{\otimes5}$ classes: `validate_cpp5.py`, `validate_cpp5.log`.
+
+Arithmetic: double precision, tolerances $10^{-9}$ to $10^{-7}$; not redone in exact arithmetic.
+
 $T^{\otimes5}$ rank-6 forbidden classes (`t5_rank6_forbidden.py`): for all 9 classes with projected rank $\ge5$ the one-level-down vocabulary test is inconclusive (4-qubit groups fit in their cheap sets); deciding projected rank 5 vs $\ge6$ needs the $m=5$ enumeration.

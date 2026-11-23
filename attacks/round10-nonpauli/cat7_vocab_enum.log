@@ -1,0 +1,13 @@
+known ranks: {'+_X_X_X': 4, '+___Z__': 4, '+__X_XZ': '>=5', '-_X_X_X': 4, '+_____X': '>=5', '-_____X': 3, '+_____Z': 3, '+____XZ': '>=5', '+____Z_': 3, '+___X_X': '>=5', '+___XZ_': '>=5', '-___X_X': 4}
+rank-5 cheap set: 1666
+  1000 groups so far (269s)
+vocabulary: 1088 allowed 6-qubit stabilizer groups  (415s)
+dense vocabulary built (1088, 64)
+max overlap^2 of a vocabulary state with cat_7 (6-qubit picture, ||A||^2=0.500): 0.1650; states with nonzero overlap: 864
+  class +_X_X_X (rank 4): killed vocabulary states 32, surviving 1056, distinct projected rays 531
+  class +___Z__ (rank 4): killed vocabulary states 224, surviving 864, distinct projected rays 352
+  class -_X_X_X (rank 4): killed vocabulary states 34, surviving 1054, distinct projected rays 541
+  class -_____X (rank 3): killed vocabulary states 32, surviving 1056, distinct projected rays 512
+  class +_____Z (rank 3): killed vocabulary states 96, surviving 992, distinct projected rays 160
+  class +____Z_ (rank 3): killed vocabulary states 352, surviving 736, distinct projected rays 448
+  class -___X_X (rank 4): killed vocabulary states 8, surviving 1080, distinct projected rays 600

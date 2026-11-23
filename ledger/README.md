@@ -30,7 +30,7 @@ aliases: [S0017]            # so [[S0017]] resolves in Obsidian
 kind: theorem               # definition | lemma | proposition | theorem | computation | conjecture | question
 title: chi(T^7) >= 7        # plain ASCII, no $..$ (used in tables and graphs)
 status: proved              # stated | claimed | proved | refereed | refuted | deprecated
-priority: normal            # goal | high | normal | parked | archived (optional; parked = open card kept but never offered as frontier; archived = true result on an abandoned route)
+priority: normal            # goal | milestone | high | normal | parked | archived (optional; milestone = open card worth proving in its own right, chain to the goal or not; parked = open card kept but never offered as frontier; archived = true result on an abandoned route)
 date: 2026-09-19
 round: attacks/round16-ideas
 uses: [S0012, S0016]        # cards the PROOF (or, for a conjecture, the statement) depends on
@@ -106,13 +106,20 @@ implication, with `assumes: [A]` and `concludes: [B]`.
   implication may carry the fields itself (frontmatter is not sealed).
 
 `build.py` validates the ids and writes *Weights* in `FRONTIER.md`: for every
-open non-parked card, the shortest chain of reduction cards to a
+open non-parked card, every chain of reduction cards from it to a final
 `priority: goal` card (a goal card that reaches another goal card counts as an
-intermediate), the hop count, the effective status of each reduction on the
-chain, the open cards it would settle, and the open cards that imply it. Chains
-whose reductions are all proved or refereed sort first; tainted reductions are
-ignored. In `GRAPH.md` reduction edges are thick arrows; in `graph.dot` they are
-bold and purple.
+intermediate) and to a `priority: milestone` card, with the hop count and the
+effective status of each reduction, plus the open cards it would settle and the
+open cards that imply it. Tainted reductions are ignored, and so is a chain that
+one of its own reduction cards shortcuts (padding). Cards are ordered by
+priority, then by whether some chain has every reduction proved or refereed,
+then by how many open cards they would settle. Chain length is shown but never
+ranks a card: a statement three open steps from the goal is not worth less than
+one that is a single step away, and a one-step reduction is often a restatement
+of the goal. Card a proved implication between two open statements as a
+reduction even when neither reaches the goal; that is how long chains appear.
+In `GRAPH.md` reduction edges are thick arrows; in `graph.dot` they are bold and
+purple.
 
 ### Formalization
 

@@ -1,0 +1,6 @@
+V states whose C++ signed group is not inside the cheap set: 0 of 1088
+sampler: 3000 allowed states drawn, 0 not in V (must be 0)
+-_____X: spanning triples 16, systems checked 32, hits 0  (23s)
++_____Z: spanning triples 16, systems checked 128, hits 0  (1s)
++____Z_: spanning triples 0, systems checked 0, hits 0  (13s)
+missing-case rank-5 decompositions found: 0

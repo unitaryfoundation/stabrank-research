@@ -4,7 +4,7 @@ The ledger under `ledger/` is the project's shared state. Cards outrank every PD
 
 ## Before any mathematical work
 
-1. Read `ledger/README.md` (the protocol) and `ledger/FRONTIER.md` (what is open, tainted, or awaiting a referee; its Weights section ranks open cards by their chain to the goal).
+1. Read `ledger/README.md` (the protocol) and `ledger/FRONTIER.md` (what is open, tainted, or awaiting a referee; its Weights section lists every reduction chain from each open card to the goal or to a milestone; chain length never ranks a card).
 2. Search `ledger/INDEX.md` and `ledger/cards/` for the objects involved before stating anything. Cite an existing card in `uses` instead of restating it.
 
 ## When adding or changing cards

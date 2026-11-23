@@ -1,0 +1,111 @@
+# Line 40 (round 52, wave 4): bounded coefficients for near-optimal $W_m$ decompositions
+
+Status: DONE. (L2$_0$), (L2$_K$) (S33537) not proved and not refuted. PROVED: the exact $\ell^2$ mass of gadget-tree decompositions, and the reduction "(L2$_0$) implies bounded gadget energy and dimension and no amplifying gadgets" (S33830, S33831). An amplifier would refute (L2) and leave W-stability intact. PROVED, NORM-BASED: a weighted Schur test with the exact overlaps of S33530 that contains Theorem 3 of line 30 and bounds every coefficient (S33833). PROVED: direction packing and bounded squared Gram rows at excess $0$ (S33834). Open core: "collective hubs" (many small overlaps adding up coherently), and the amplifier question Q1 (S33832), a finite computation for each $(a,b)$.
+
+Ids: S33830–S33859. Proposed cards: `cards-40/`.
+
+## 0 Inputs read
+
+- Briefs `00-brief-wave4.md`, `00-brief-wave3.md`, `00-brief.md`, `README.md`; coordinator note (S33538 false, aim at (L2$_0$)/(L2$_K$) or a mass bound that tolerates S33680).
+- `30-adaptive-w-stability.md` (Lemma 1 = S33530, Proposition 2 = S33531, Theorem 3 = S33532, Corollary 5 = S33533, Lemma 6 = S33534, Theorem 9 = S33535, Proposition 10 = S33536, (L2) = S33537, S33538) and `cards-30/`.
+- `35-referee-30.md` (in progress when read): S33530–S33533 Correct; S33538 refuted by S33680; S33536 rewired as S33681 (S33537 $\Rightarrow$ S33230); S33537 open and well posed. I use these corrected statements.
+- `cards-29/` S33501 (span gap $F$), S33504 (gadget dimension $\le F(s-1)+2$); `cards-09/S33001` (gadget recursion); `cards-11/S33065` (kill multiplicity); `cards-16/S33313`, `cards-24/S33402` (rigidity); `cards-23/S33230`.
+- Ledger: S0030, S0031, S0316 (terms of optimal decompositions are Pauli eigenvectors; for $W_m$ they lie in the odd sector $O_m$), S2301, S2305 (Sinha–Lovitz extent and capture). Kalra–Sinha (Gram determinant of $k$ independent stabilizer states $\ge(2k)^{-2k}$) as recorded in the project's literature note; not carded.
+
+Notation as in line 30, Section 1.1. In addition, with $t$ unimodular on $A_t$ and $\mathbf 1_{E_m}=\sum_tc_tt$ (unnormalized coefficients), the **energy** of the representation is
+$$\mathcal E(S,c)=\sum_t|c_t|^2|A_t|=\sum_t\|c_tt\|^2,\qquad\|\hat c\|_2^2=\mathcal E/m .$$
+So (L2) is a bound $\mathcal E\le Cm$: the pieces $c_tt$ may not have much more total squared norm than the target.
+
+## 1 Claims
+
+### 1.1 What (L2) asks, and three remarks (PROVED, elementary)
+
+Write $R(S)=\mathcal E(S,c)/m$ for an optimal $S$ (unique representation, since optimal decompositions are linearly independent), and $R^*(m)=\sup R(S)$ over optimal decompositions of $W_m$ ($R^*(m)<\infty$ for each $m$: finitely many $S$).
+
+(R1) *Block sums average.* If $S=S_1\sqcup S_2$ where $S_1$ decomposes $\mathbf 1_{E_1}$ and $S_2$ decomposes $\mathbf 1_{E_2}$ with $E_m=E_1\sqcup E_2$ and the supports of $S_1$ and $S_2$ disjoint, then every representation splits and $mR(S)=|E_1|R(S_1)+|E_2|R(S_2)$. So padding with pairings dilutes energy: (L2$_0$) with "$m\ge m_0$" holds iff $\sup_mR^*(m)<\infty$ (if $R^*(m_j)\to\infty$ along some $m_j$, every $C$ fails at all large $m_j$; conversely a bound for $m\ge m_0$ is a bound for all $m$ after replacing $C$ by $\max(C,\max_{m<m_0}R^*(m))$).
+
+(R2) *Replacement collapses to S33230.* For S33230 the hypothesis is used only on decompositions with all $d_t>w$, and by S33531(iii) every representation of such an $S$ has $\|\hat c\|_2^2\ge\frac m{|S|}\frac{2^{w+1}}{(w+2)^2}$. So "$\|\hat c\|_2^2\le C$ after replacing $S$ by some $S'$ with $|S'|\le|S|$ and $\min d(S')\ge\min d(S)$", for $C<\frac{m}{|S|}\frac{2^{w+1}}{(w+2)^2}$, is literally the statement $\mathrm{ex}_w(m)>K$. Dimension-preserving replacement buys nothing; replacement that may lower dimensions proves nothing about $S$. Hence (L2$_K$) is useful only as stated (no replacement), and it is strictly stronger than what S33681 extracts from it.
+
+(R3) *Bounded excess is local–global.* If a term $t$ is replaced by $q$ stabilizer states spanning it, the minimal-norm representation of $t$ in their span has normalized $\ell^2$ mass $\le\lambda_q^{-1}$, where $\lambda_q>0$ bounds below the least Gram eigenvalue of $q$ independent stabilizer states uniformly in the number of qubits (Kalra–Sinha, $\det G\ge(2q)^{-2q}$, as recorded in the project's literature note; not carded). So the contribution $\|c_tt\|^2$ grows by a factor $\le\lambda_q^{-1}$, and $K$ such moves applied to terms of bounded energy (pairings, as in S33680) change $R$ by $O_K(1/m)$; this is the referee's heuristic for S33680 made precise for local moves. A counterexample to (L2$_K$) at fixed $K$ must therefore carry cancellation on $\Theta(m)$ terms that each still pay their way in the count, which is the same requirement as at $K=0$.
+
+### 1.2 Gadget trees: the exact energy, and what (L2$_0$) forces (PROVED, NORM-BASED)
+
+**Definition.** A *weighted $(a,b)$-gadget of ratio $\rho>0$* is a set $G$ of $s=\frac{a-b}2$ stabilizer states on $a$ qubits, a set $P\subseteq\mathbb F_2^a\setminus E_a$ of $b$ linearly independent vectors and signs $\varepsilon_p\in\{\pm1,\pm i\}$ with $g:=\mathbf 1_{E_a}+\rho\sum_{p\in P}\varepsilon_p\delta_p\in\operatorname{span}G$. Ratio $\rho=1$ is the gadget of S33001. Adding the $\lceil b/2\rceil$ two-point (or one-point) states $\rho(\varepsilon_p\delta_p+\varepsilon_{p'}\delta_{p'})$ gives $\lceil a/2\rceil$ states spanning $W_a$, an optimal decomposition (S0030), so $G$ is independent and $g$ has a unique representation; let $e_G$ be its energy and $D$ the least support dimension in $G$.
+
+**Proposition 1.** Let $G$ be a weighted $(a,b)$-gadget of ratio $\rho$. For every $H\ge1$ the recursion of S33001, run with $G$ (the weights grow by $\rho$ per level), gives optimal decompositions $S_H$ of $W_{a^H}$ with
+$$R(S_H)=a^{-H}\Bigl(e_G\sum_{h=1}^{H}b^{h-1}a^{H-h}\rho^{2(h-1)}+(b\rho^2)^H\Bigr).$$
+(a) If $\rho=1$: $R(S_H)\to e_G/(a-b)$. (b) If $b\rho^2\ge a$: $R(S_H)\to\infty$ (as $(b\rho^2/a)^H$, resp. as $e_GH/a$ when $b\rho^2=a$). (c) If $\rho=1$ and $D\ge2$: $e_G\ge(a-b)\,2^{D+1}/(D+1)^2$.
+
+Proof. At level $h$ the remainder is a set of $b^{h-1}a^{H-h+1}$ linearly independent points with weights $\rho^{h-1}\cdot\{\pm1,\pm i\}$. It is cut into $b^{h-1}a^{H-h}$ groups of $a$; a CNOT circuit and phase gates (a Clifford that permutes basis states up to phases, so it preserves support sizes and maps stabilizer states to stabilizer states) move a group onto $\rho^{h-1}\omega\mathbf 1_{E_a}$, $|\omega|=1$; the copy $\rho^{h-1}\omega G$ covers it and exports $b$ points of weight $\rho^h\cdot\{\pm1,\pm i\}$, linearly independent across all groups because the groups span independent subspaces (S33001). Each copy has energy $e_G\rho^{2(h-1)}$. After $H$ levels $b^H$ points of weight $\rho^H$ remain and are paired at energy $\rho^{2H}$ per point. The count telescopes to $\lceil a^H/2\rceil$, so $S_H$ is optimal and its representation is unique; summing energies gives the display. (a), (b): sum the geometric series. (c): in $S_H$ at most $\lceil b^H/2\rceil$ terms (the final pairs) have dimension $<D$, each with $|A_t\cap E|^22^{-d_t}\le\frac94$, and every other term has $|A_t\cap E|^22^{-d_t}\le(D+1)^22^{-D}$ ($D\ge2$). S33531(i) gives $a^H\le R(S_H)\bigl(\lceil a^H/2\rceil(D+1)^22^{-D}+\frac94\lceil b^H/2\rceil\bigr)$; divide by $a^H$, let $H\to\infty$ ($b<a$) and use (a). $\square$
+
+**Corollary 2 (what (L2$_0$) forces).** If (L2$_0$) (S33537 at $K=0$) holds with constant $C$, then (i) every gadget of S33001 has $e_G\le C(a-b)$ and dimension $D\le D_C$, the largest $D$ with $2^{D+1}/(D+1)^2\le C$ (for example $C=2$ gives $D\le5$, $C<4$ gives $D\le6$); (ii) every weighted gadget has $b\rho^2<a$.
+
+So (L2$_0$) contains a strong form of the bounded case of S33004 (gadget dimension bounded) and in addition excludes amplifying gadgets, whose families (b) have only low-dimensional terms when $G$ does and therefore satisfy WM and S33230: an amplifier refutes (L2$_0$) and the L2 route without touching W-stability. Calibration: the 5-gadget has $e_G=8$, $a-b=4$, limit $2$ (line 30), and (c) reads $8\ge4\cdot\frac{32}{25}$.
+
+**Lemma 3 (small weighted gadgets do not amplify).** Let $G$ be a weighted $(a,b)$-gadget of ratio $\rho$ with $b\ge1$. (a) If $s=1$ then $\rho=1$. (b) If $s=2$ and both terms have the same support $A$, then $\rho=1$. (c) If $s=2$, $\rho\ne1$ and the supports differ, a term whose support is not contained in the other's has dimension $\le2$.
+
+Proof. A stabilizer state has constant modulus on its support, which gives (a). (b) Write $g=c_1u+c_2v=c_1u(1+\kappa i^{r})$ on $A$ with $r$ a $\mathbb Z_4$-valued quadratic. If $g$ has no zero on $A$ then $A=E_a\cup P$, so $d_A\ge a-1$ and $2^{a-1}\le a+b<2a$, impossible for $a\ge4$ ($s=2$ forces $a\ge b+4$). So $g$ vanishes somewhere, $\kappa\in\{\pm1,\pm i\}$, and after renaming $g=c_1u(1+i^{r'})$ with values of modulus $2|c_1|$ ($r'\equiv0$), $\sqrt2|c_1|$ ($r'$ odd), $0$ ($r'\equiv2$). The set $\{r'\text{ odd}\}$ is empty or an affine hyperplane $F$ of $A$. If it is empty, all nonzero values have modulus $2|c_1|$ and $\rho=1$. Otherwise $F\subseteq E_a\cup P$, and a $k$-flat inside $E_a\cup P$ has at most $k+1$ points of $E_a$ (affinely independent) and at most $k+1$ of $P$ (linearly independent, inside a span of dimension $\le k+1$), so $2^{d_A-1}\le2d_A$ and $d_A\le4$, $a\le d_A+1\le5$. The points of $E_a$ have one modulus, so $E_a\subseteq F$ or $E_a\subseteq A\setminus F$. If $E_a\subseteq F$ and $\rho\ne1$ then $F=E_a$ is a flat of $a\ge4$ affinely independent points, impossible. If $E_a\subseteq A\setminus F$ and $\rho\ne1$ then $F\subseteq P$, a flat inside a linearly independent set, so $|F|\le2$ and $d_A\le2<a-1$, impossible. (c) If $A_u\not\subseteq A_v$, then $A_u\setminus A_v$ contains a coset $F$ of a hyperplane of $V_u$; on it $g=c_1u$ has constant modulus, so (if $\rho\ne1$) $F\subseteq E_a$ or $F\subseteq P$, and both force $|F|\le2$. $\square$
+
+So an amplifier needs at least three terms (or two terms one of which is a line or a $2$-flat), and any amplifier has $\rho^2>a/b>1$: some exported weight is larger than every target weight. I found no amplifier; whether one exists is a finite-looking question about small $a$ (Section 2, Q1).
+
+### 1.3 A weighted Schur test with the exact overlaps (PROVED, NORM-BASED)
+
+For an optimal $S$ let $P(t)$ be the set of $t'\ne t$ with $\langle t,t'\rangle\ne0$, $\beta_{tt'}=\dim(A_t\cap A_{t'})$ and $k_{tt'}=d_t+d_{t'}-\beta_{tt'}=\dim(V_t+V_{t'})$. By S33530, $o_{tt'}:=|\langle\hat t,\hat t'\rangle|=2^{-k_{tt'}/2}$ for $t'\in P(t)$ and $0$ otherwise. Write $b_t=\langle\hat t,\hat W\rangle$, so $|b_t|\le|A_t\cap E_m|2^{-d_t/2}m^{-1/2}$ (F1).
+
+**Theorem 4.** Let $S$ be an optimal decomposition of $W_m$, $m\ge2$. Suppose there are weights $w_t>0$ and $\alpha<1$ with
+$$\sum_{t'\in P(t)}2^{-k_{tt'}/2}\,w_{t'}\ \le\ \alpha\,w_t\qquad(t\in S).\tag{S}$$
+Then (i) $\|\hat c\|_2^2\le(1-\alpha)^{-1}$ and $\sum_t|A_t\cap E_m|^22^{-d_t}\ge(1-\alpha)m$; (ii) for every $t$, $|\hat c_t|\le(1-\alpha)^{-1}\,w_t\max_s|b_s|/w_s$. With $w\equiv1$, (ii) says every term has energy $|c_t|^2|A_t|\le(1-\alpha)^{-2}\max_s|A_s\cap E_m|^22^{-d_s}\le\frac94(1-\alpha)^{-2}$.
+
+Proof. Let $O$ be the off-diagonal part of the Gram matrix $G_{tt'}=\langle\hat t,\hat t'\rangle$ and $|O|$ its entrywise modulus, a symmetric nonnegative matrix. (S) says $|O|w\le\alpha w$, so its Perron root is $\le\alpha$ (Collatz–Wielandt), and $|v^*Ov|\le|v|^*|O||v|\le\alpha\|v\|^2$. Then $1=\hat c^*G\hat c\ge(1-\alpha)\|\hat c\|^2$, and the mass bound is S33531(i). For (ii), $G\hat c=b$ gives $|\hat c_t|\le|b_t|+\sum_{t'}o_{tt'}|\hat c_{t'}|$. Let $\lambda=\max_t|\hat c_t|/w_t$, attained at $t_0$: $\lambda w_{t_0}\le|b_{t_0}|+\alpha\lambda w_{t_0}$, so $\lambda\le(1-\alpha)^{-1}|b_{t_0}|/w_{t_0}$. Finally $|c_t|^2|A_t|=m|\hat c_t|^2$. $\square$
+
+Theorem 3 of line 30 is the case $w\equiv1$ with the worst case $k_{tt'}\ge\max(d_t,d_{t'})$ inserted; (H1) and (H2) are one sufficient condition for (S). Two other choices:
+
+- $w_t=2^{d_t/2}$: (S) reads $\sum_{t'\in P(t)}|A_t\cap A_{t'}|^{1/2}\le\alpha|A_t|$. A term may then have up to $\alpha|A_t|$ partners meeting it in single points: a hub of dimension $d$ is harmless as long as its partners meet it in small subflats, on average over the points of its own flat.
+- $w\equiv1$ with the exact exponent: (S) reads $\sum_{t'\in P(t)}2^{-k_{tt'}/2}\le\alpha$; only partners whose joint direction space $V_t+V_{t'}$ is small cost much.
+
+**Corollary 5 (refines S33532).** If every term of an optimal decomposition of $W_m$ has dimension $\ge D\ge7$, then some non-orthogonal pair has $\dim(V_t+V_{t'})<2\log_2(m-1)$, hence meets in a flat of dimension $>2D-2\log_2(m-1)$.
+
+Proof. Otherwise $w\equiv1$ gives (S) with $\alpha=\frac{m-1}2\cdot\frac1{m-1}=\frac12$ (at most $\lceil m/2\rceil-1\le\frac{m-1}2$ partners), so $m\le2|S|(D+1)^22^{-D}\le\frac{m+1}2$ by Theorem 4(i), false for $m\ge2$. $\square$
+
+At $D\ge2\log_2(m-1)$ this is Corollary 4 of line 30. Below that threshold it says where the hubs must be: an all-high optimal decomposition at $D=\log_2m+c$ contains partners sharing subflats of dimension $>2c-O(1)$ (with Lemma 1: equal signs on their common Lagrangian, which is purely $Z$-type, and a bent $\mathbb Z_4$-phase difference on the shared flat).
+
+### 1.4 Direction packing and bounded squared Gram rows (PROVED)
+
+**Lemma 6.** Let $S$ decompose $W_m$, $m\ge3$, with excess $K$. (a) For every $v\in\mathbb F_2^m\setminus0$: $\sum_{t\in S:\,v\in V_t}2^{-d_t}\le2(K+1)$. (b) If $K=0$, then for every $t$ and $v\in V_t\setminus0$: $\sum_{t'\in P(t):\,v\in V_{t'}}2^{-d_{t'}}\le2(1-2^{-d_t})$; hence
+$$\sum_{t'\in P(t)}\bigl(2^{\beta_{tt'}}-1\bigr)2^{-d_{t'}}\le2(2^{d_t}-1)(1-2^{-d_t}),\qquad\sum_{t'\in P(t)}o_{tt'}^2\ \le\ 2(1-2^{-d_t})^2+2^{-d_t}\!\!\sum_{t'\in P(t)}2^{-d_{t'}} .$$
+
+Proof. (a) For $v\in V_t=X(L_t)$ the set $Z_t(v)=\{b:(v,b)\in L_t\}$ is a coset of $V_t^\perp$, of size $2^{m-d_t}$, and for $b\in Z_t(v)$ the term $t$ is an eigenvector of the Hermitian Pauli with label $(v,b)$, with a sign. By S33065(i) each $b$ lies in $Z_t(v)$ for at most $K+1$ terms per sign. Double counting, $\sum_{t:v\in V_t}2^{m-d_t}\le2(K+1)2^m$. (b) For $t'\in P(t)$, S33530(b) gives $X(L_t\cap L_{t'})=0$, so $Z_{t'}(v)\cap Z_t(v)=\emptyset$; the cosets $Z_{t'}(v)$, $t'\in P(t)$, cover $\mathbb F_2^m\setminus Z_t(v)$ at most twice, which is the first bound. Sum it over $v\in V_t\setminus0$; for intersecting flats $\dim(V_t\cap V_{t'})=\beta_{tt'}$. The last bound is $o_{tt'}^2=2^{\beta-d_t-d_{t'}}=2^{-d_t}\bigl((2^\beta-1)2^{-d_{t'}}+2^{-d_{t'}}\bigr)$, summed. $\square$
+
+(a) contains S33065(ii) (a common Lagrangian means common cosets for every $v$). (b) is the $\ell^2$ analogue of Lemma 6 of line 30 for the good partners, which that lemma leaves free at $K=0$: every squared Gram row of an optimal decomposition is at most $2$ plus a point-partner term $\le\frac m2\,2^{-d_t-d_{\min}}$. So when $d_t+d_{\min}\ge\log_2m$ the rows have $\ell^2$ norm $\le\sqrt3$, and then $t$ has at most $3\cdot2^{\kappa}$ partners with $o_{tt'}\ge2^{-\kappa/2}$: strong partners are few, uniformly in $m$. A near-null vector of $G$ (which (L2$_0$) must exclude) therefore cannot come from a few large overlaps; it needs rows with $\sum_{t'}o_{tt'}$ of order $1$ built from many partners of small overlap. This "collective hub" is what neither Theorem 4 nor Lemma 6 reaches: bounded $\ell^2$ rows do not bound the operator norm.
+
+### 1.5 Anatomy of a counterexample to (L2$_0$) (PROVED, collecting the above)
+
+Let $S$ be optimal for $W_m$ with $R(S)=\|\hat c\|_2^2>C\ge2$. Then:
+1. $\lambda_{\min}(G)<1/C$, so for every weight vector some term violates (S) with $\alpha=1-\frac1C$; with $w\equiv1$ some $t$ has $\sum_{t'\in P(t)}2^{-k_{tt'}/2}>1-\frac1C$, with $w_t=2^{d_t/2}$ some $t$ has $\sum_{t'\in P(t)}|A_t\cap A_{t'}|^{1/2}>(1-\frac1C)|A_t|$ (Theorem 4).
+2. If $S$ is an S33001 tree of a unit-weight gadget, that gadget has $e_G/(a-b)$ close to $R(S)$ for large depth (Proposition 1(a)); so either gadget energy per term is unbounded (which includes unbounded gadget dimension, Proposition 1(c)), or the cancellation is not tree-like, or weights are amplified (Proposition 1(b)), which needs a block of at least three terms, or of two terms one of which has dimension $\le2$ (Lemma 3).
+3. For terms with $d_t+d_{\min}\ge\log_2m$, the Gram row of $t$ has at most $3\cdot2^\kappa$ entries $\ge2^{-\kappa/2}$ (Lemma 6), so item 1 is carried by many small overlaps.
+4. If all terms have dimension $\ge D\ge7$, some partners share a subflat of dimension $>2D-2\log_2(m-1)$ (Corollary 5).
+
+None of these is contradictory, and I found no construction meeting them, so (L2$_0$) is neither proved nor refuted. At bounded excess (L2$_K$) is in the same state: local moves cost only $O_K(1/m)$ (remark R3), so a refutation needs the same global features.
+
+## 2 Obstruction
+
+The wall is the same as line 30's, now located more exactly. Theorem 4 handles any optimal decomposition whose overlap graph satisfies one weighted row condition (S); Lemma 6 shows that large overlaps are always few; what is left is a Gram matrix whose small overlaps add up coherently around collective hubs. Nothing in Lemma 1, the kill bound S33065 or the direction packing controls the phases of these overlaps, and the operator norm needs the phases. On the construction side, a refutation of (L2$_0$) that keeps W-stability needs amplification: exported weights growing along a tree, which no gadget with at most two terms can do.
+
+Smallest precise open statements (a no to Q1 and a yes to Q2 are necessary for (L2$_0$); a yes to Q3 is sufficient):
+- **Q1 (amplifiers; card S33832, second clause).** Is there a weighted $(a,b)$-gadget (Section 1.2) with $b\rho^2\ge a$? A yes refutes (L2$_0$), hence S33537, and leaves S33230 and WM untouched (the families have only low-dimensional terms when the gadget does). It needs $s\ge3$ terms (or a two-term gadget with a line or $2$-flat term, Lemma 3(c)); first cases $s=3$: $(7,1)$ with $\rho^2\ge7$, $(8,2)$ with $\rho^2\ge4$, $(9,3)$ with $\rho^2\ge3$, and $(a,a-6)$ with $\rho^2\ge\frac a{a-6}$. Finite for each $(a,b)$ (a computation, not done here).
+- **Q2 (gadget energy; S33832, first clause).** Is $e_G\le C(a-b)$ for every gadget of S33001? Implies bounded gadget dimension (Proposition 1(c)); known values $e_G/(a-b)$: $1$ ($W_4$-block, $(4,0,3)$), $2$ ($\mathbf 1_{O_3}$ as a $(3,1,2)$-gadget, and the 5-gadget).
+- **Q3 (local energy; card S33835).** Is there an absolute $C_1$ with $|c_t|^2|A_t|\le C_1$ for every term $t$ of every optimal decomposition of every $W_m$? Known: $\sup\ge4$ (the $5$-gadget terms and $\mathbf 1_{O_3}$ in $W_3=\mathbf 1_{O_3}-\delta_{111}$); under (S) with $w\equiv1$ the bound is $\frac94(1-\alpha)^{-2}$ (Theorem 4(ii)). Q3 implies (L2$_0$) with $C=\frac{C_1}2(1+\frac1m)$, and with $C_1=4$ it would give $C\to2$, the gadget limit, and gadget dimension $\le5$ (Corollary 2).
+
+For the coordinator: a mass bound that tolerates S33680 is WM itself; every $\ell^2$ form I tried is either refuted by S33680 (linear excess) or stronger than S33230 and contains Q1–Q2 (bounded excess). Remark R2 shows that allowing replacement collapses (L2$_K$) to S33230. So the L2 route adds the gadget-side statements Q1–Q2 to the wall without removing any part of it; I would not pursue it further unless a computation settles Q1 in the negative for small $(a,b)$.
+
+## Hand-back
+
+File `attacks/round52-first-rungs/40-coefficient-bound-W.md`; cards `cards-40/` S33830–S33835 (S33836–S33859 unused). (L2$_0$), (L2$_K$) (S33537) and S33230 stay open; no counterexample to (L2$_K$) found. (L2$_\epsilon$) is false (S33680, referee 35), and I used the corrected reduction S33681.
+- PROVED, elementary (Section 1.1). (L2$_0$) $\iff\sup_mR^*(m)<\infty$ (padding dilutes energy). Replacement that keeps dimensions makes (L2$_K$) literally S33230, so (L2$_K$) only helps as stated, without replacement. Local moves at bounded excess change $\|\hat c\|^2$ by $O_K(1/m)$ (Kalra–Sinha conditioning), so a counterexample must be global.
+- PROVED, NORM-BASED (S33830). Exact energy of gadget trees: $\|\hat c\|_2^2\to e_G/(a-b)$ for unit weights; $\ge2^{D+1}/(D+1)^2$; it tends to $\infty$ for a weighted gadget with $b\rho^2\ge a$ (an "amplifier"). Gadgets with one term, or with two terms on one support, do not amplify.
+- PROVED reduction (S33831). S33537, already at $K=0$, implies S33832: bounded gadget energy $e_G\le C(a-b)$ (hence gadget dimension $\le D_C$, $D\le5$ if $C=2$) and no amplifiers. So the L2 route contains the bounded case of S33004. An amplifier would refute S33537 without touching S33230 or WM.
+- PROVED, NORM-BASED (S33833). Weighted Schur test with the exact overlaps $2^{-\dim(V_t+V_{t'})/2}$. One row condition (S) gives $\|\hat c\|^2\le(1-\alpha)^{-1}$ and per-term energy $\le\frac94(1-\alpha)^{-2}$. It contains Theorem 3 of line 30. With $w_t=2^{d_t/2}$ it tolerates hubs whose partners meet them in small subflats. Corollary: an all-high optimal decomposition has partners with $\dim(V_t+V_{t'})<2\log_2(m-1)$.
+- PROVED (S33834). Direction packing: $\sum_{t:\,v\in V_t}2^{-d_t}\le2(K+1)$ for each $v\ne0$. At $K=0$ every squared Gram row is $\le2$ plus a point-partner term, so strong partners are few ($\le3\cdot2^\kappa$ of overlap $\ge2^{-\kappa/2}$). The open case is the "collective hub": many small overlaps adding up coherently, which only the phases of the overlaps could control.
+- OPEN, smallest statements. Q1 (in S33832): is there an amplifier, i.e. $s=\frac{a-b}2$ terms spanning $\mathbf 1_{E_a}+\rho\sum_P\varepsilon_p\delta_p$ with $b\rho^2\ge a$? It needs $\ge3$ terms; first cases $(7,1)$, $(8,2)$, $(9,3)$; each is a finite computation. Q2 (in S33832): bounded gadget energy. Q3 (S33835): is each term's energy $|c_t|^2|A_t|$ bounded by an absolute constant (known sup $\ge4$)? A yes gives (L2$_0$) with $C\to\frac{C_1}2$.
+- Advice. The honest mass form is WM. The L2 route adds Q1–Q2 to the wall and removes nothing. Stop it unless a computation answers Q1 negatively for small $(a,b)$.

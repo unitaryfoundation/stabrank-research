@@ -1,0 +1,12 @@
+grouping: 1-d hash + exact key comparison
+[n=3] states 1080, stored-normalisation mismatches 552; |RP|=7 |RL|=25
+  point, t1 over the nc3_chain representatives: 3776 ordered (t2,t3) spans, of which nc3_chain.cpp can find 1399; largest least dimension 2  t=1.0s
+  line, t1 over the nc3_chain representatives: 13916 ordered (t2,t3) spans, of which nc3_chain.cpp can find 7502; largest least dimension 3  t=4.9s
+[n=4] states 36720, stored-normalisation mismatches 19104; |RP|=9 |RL|=35
+  point, t1 over the nc3_chain representatives: 13350 ordered (t2,t3) spans, of which nc3_chain.cpp can find 4037; largest least dimension 2  t=12.3s
+  line, t1 over the nc3_chain representatives: 48338 ordered (t2,t3) spans, of which nc3_chain.cpp can find 26706; largest least dimension 3  t=42.5s
+[n=5] states 2423520, stored-normalisation mismatches 1274496; |RP|=11 |RL|=45
+  point, t1 over the nc3_chain representatives: 50790 ordered (t2,t3) spans, of which nc3_chain.cpp can find 13381; largest least dimension 2  t=467.6s
+  line, t1 over the nc3_chain representatives: 181528 ordered (t2,t3) spans, of which nc3_chain.cpp can find 103640; largest least dimension 3  t=2227.5s
+done t=2227.5s
+[run_capped] done, peak RSS 6.21 GiB, exit 0

@@ -41,10 +41,14 @@ STATUSES = ["refuted", "deprecated", "stated", "claimed", "proved", "refereed"]
 RANK = {s: i for i, s in enumerate(STATUSES)}
 SETTLED = RANK["proved"]
 REQUIRED = ["id", "kind", "title", "status", "uses"]
-PRIORITIES = ["goal", "high", "normal", "parked", "archived"]
+PRIORITIES = ["goal", "milestone", "high", "normal", "parked", "archived"]
+# milestone = an open card worth proving in its own right, whether or not a chain reaches
+#   the goal from it; Weights lists the reduction chains into milestones as well as into goals;
 # parked = an open card kept but never offered as frontier;
 # archived = a true result kept for the record whose route is abandoned (results only)
-ID_RE = re.compile(r"^S\d{4}$")
+CHAIN_CAP = 30          # reduction chains collected per card and endpoint class in Weights
+DFS_BUDGET = 50000      # edge visits per card and endpoint class while collecting chains
+ID_RE = re.compile(r"^S\d{4,5}$")       # S0001 ... S99999 (round 52 uses five digits)
 EXTERNAL_PREFIXES = ("literature:", "memory:", "user:", "http://", "https://")
 
 # lean: field.  Entry grammar:  <verdict>: <Module.decl>[, <Module.decl> ...] [(which part)]
@@ -155,7 +159,11 @@ def seal(path, text, h):
 
 def load_cards():
     cards, errors, warnings, sealed = {}, [], [], []
-    for p in sorted(CARDS.glob("*.md")):
+    def numeric(p):                        # numeric id order, so S32800 follows S4584
+        m = re.match(r"S(\d+)", p.name)
+        return (int(m.group(1)) if m else 10 ** 9, p.name)
+
+    for p in sorted(CARDS.glob("*.md"), key=numeric):
         text = p.read_text(encoding="utf-8")
         rel = p.relative_to(REPO).as_posix()
         fm, body = parse_front(text)
@@ -167,7 +175,7 @@ def load_cards():
                 errors.append(f"{rel}: missing field '{k}'")
         cid = as_str(fm.get("id"))
         if not ID_RE.match(cid):
-            errors.append(f"{rel}: bad id '{cid}' (want S0000 form)")
+            errors.append(f"{rel}: bad id '{cid}' (want S0000 or S00000 form)")
             continue
         if cid in cards:
             errors.append(f"{rel}: duplicate id {cid} (also {cards[cid]['file']})")
@@ -211,6 +219,7 @@ def load_cards():
         priority = as_str(fm.get("priority")) or "normal"
         if priority not in PRIORITIES:
             errors.append(f"{rel}: unknown priority '{priority}' (want {'/'.join(PRIORITIES)})")
+            priority = "normal"                # report the error instead of crashing later
         if priority == "archived" and kind in OPEN_KINDS:
             errors.append(f"{rel}: an open {kind} cannot be archived; use priority parked")
         cards[cid] = dict(
@@ -475,46 +484,111 @@ def bfs(edges, src):
     return paths
 
 
+def all_chains(edges, concl, src, targets):
+    """Every simple reduction chain from src that ends at a card in targets, by depth-first
+    search; a chain may run on past one target to another.  A chain that one of its own
+    reduction cards shortcuts (the card also concludes a later card of the chain) is
+    padding and is skipped.  Returns (chains, capped): at most CHAIN_CAP chains, capped
+    when the cap or the search budget was hit.  concl: reduction card -> its concludes."""
+    found, budget = [], [DFS_BUDGET]
+
+    def dfs(x, path, seen):
+        for c, rid in edges.get(x, []):
+            budget[0] -= 1
+            if budget[0] < 0 or len(found) >= CHAIN_CAP:
+                return
+            if c in seen or any(c in concl[r] for r, _ in path):
+                continue
+            step = path + [(rid, c)]
+            if c in targets:
+                found.append(step)
+            dfs(c, step, seen | {c})
+
+    dfs(src, [], {src})
+    return found, (budget[0] < 0 or len(found) >= CHAIN_CAP)
+
+
+def chain_settled(path, eff):
+    return all(rank_of(eff[rid][0]) >= SETTLED for rid, _ in path)
+
+
 def compute_weights(cards, eff):
-    """One record per open non-parked card: its reduction chain to a goal card and the
-    open cards it would settle.  A goal card that itself reaches another goal card is an
-    intermediate; chains are measured to the goal cards that reach no other."""
+    """One record per open non-parked card: every reduction chain from it to a final goal
+    card and to a milestone card, and the open cards it would settle.  A goal card that
+    itself reaches another goal card is an intermediate; goal chains are measured to the
+    goal cards that reach no other.  Chain length is reported, never used to rank."""
     strong, weak = reduction_edges(cards, eff, True), reduction_edges(cards, eff, False)
     goals = [cid for cid, c in cards.items() if c["priority"] == "goal"]
     reach = {g: bfs(weak, g) for g in goals}
-    final = [g for g in goals if not any(h != g and h in reach[g] for h in goals)]
+    final = {g for g in goals if not any(h != g and h in reach[g] for h in goals)}
+    milestones = {cid for cid, c in cards.items() if c["priority"] == "milestone"}
+    concl = {rid: set(r["concludes"]) for rid, r in cards.items() if r["assumes"]}
     rows = []
     for cid, c in cards.items():
         if not is_open(c) or c["priority"] == "parked":
             continue
         ps, pw = bfs(strong, cid), bfs(weak, cid)
-        path, settled = None, False
-        if cid in final:
-            path, settled = [], True
+        groups = {}
+        for name, targets in (("goal", final - {cid}), ("milestone", milestones - {cid})):
+            found, capped = all_chains(weak, concl, cid, targets)
+            chains = sorted(((p, chain_settled(p, eff)) for p in found),
+                            key=lambda ps_: (not ps_[1], len(ps_[0])))
+            groups[name] = (chains, capped)
+        chains = groups["goal"][0] + groups["milestone"][0]
+        if cid in final or any(s for _, s in chains):
+            conn = 0                           # a chain with every reduction proved or refereed
+        elif chains:
+            conn = 1                           # only chains through an unproved reduction
         else:
-            for paths, flag in ((ps, True), (pw, False)):
-                hits = sorted((len(paths[g]), g) for g in final if g in paths)
-                if hits:
-                    path, settled = paths[hits[0][1]], flag
-                    break
+            conn = 2                           # no chain to a goal or milestone
         settles = [(d, d in ps) for d in pw if d != cid and is_open(cards[d])]
-        rows.append(dict(id=cid, path=path, settled=settled, settles=sorted(settles)))
+        rows.append(dict(id=cid, final=cid in final, groups=groups, conn=conn,
+                         settles=sorted(settles)))
     for r in rows:                         # open cards that would settle this one
         r["implied_by"] = sorted(q["id"] for q in rows if r["id"] in [d for d, _ in q["settles"]])
     order = {p: i for i, p in enumerate(PRIORITIES)}
-    rows.sort(key=lambda r: (r["path"] is None, not r["settled"],
-                             len(r["path"] or []), order[cards[r["id"]]["priority"]],
+    rows.sort(key=lambda r: (order[cards[r["id"]]["priority"]], not r["final"], r["conn"],
                              -len(r["settles"]), r["id"]))
     return rows
 
 
+def chain_text(cards, eff, cid, path):
+    steps, prev = [], cid
+    for rid, concl in path:
+        others = [a for a in cards[rid]["assumes"] if a != prev and a in cards]
+        joint = (", jointly with " + " ".join(wl(cards[a]) for a in others)) if others else ""
+        steps.append(f"{wl(cards[rid])} ({eff[rid][0]}{joint}) -> {wl(cards[concl])}")
+        prev = concl
+    return f"{len(path)} hop{'s' if len(path) > 1 else ''}: " + "; ".join(steps)
+
+
+def group_text(cards, eff, cid, label, chains, capped):
+    """'3 chains to the goal (hops: 1, 2, 4; 2 with every reduction proved or refereed): ...'"""
+    hops = ", ".join(str(h) for h in sorted({len(p) for p, _ in chains}))
+    good = sum(1 for _, s in chains if s)
+    n = len(chains)
+    head = (f"{n} chain{'s' if n > 1 else ''} to {label} (hops: {hops}; "
+            f"{good} with every reduction proved or refereed"
+            + (f"; listing stopped at {n}" if capped else "") + ")")
+    return head + ": " + " | ".join(chain_text(cards, eff, cid, p) for p, _ in chains)
+
+
 def write_weights(out, cards, eff):
     out.append("## Weights\n\n")
-    out.append("Open non-parked cards ranked by their reduction chain to a `priority: goal` card. "
-               "A chain is a sequence of reduction cards (`assumes`/`concludes`), written "
+    out.append("Open non-parked cards with every reduction chain from them to a final "
+               "`priority: goal` card and to a `priority: milestone` card (a statement worth "
+               "proving in its own right, whether or not it reaches the goal). A chain is a "
+               "sequence of reduction cards (`assumes`/`concludes`), written "
                "`reduction (effective status) -> conclusion`; hops counts the reduction cards. "
-               "Order: chains whose reductions are all proved or refereed, shortest first; then "
-               "chains through a reduction that is only stated or claimed; then cards with no chain. "
+               "Chains of every length are listed and length is never used to rank: an "
+               "interesting statement usually sits several open steps from the goal. A chain that "
+               "one of its own reduction cards shortcuts (the card also concludes a later card of "
+               "the chain) is padding and is not listed. "
+               "Order: priority (goal, milestone, high, normal); within a priority, cards with a "
+               "chain whose reductions are all proved or refereed, then cards whose chains all "
+               "pass through a reduction that is only stated or claimed, then cards with no chain; "
+               "then cards that would settle more open cards first. Within a card, chains whose "
+               "reductions are all proved or refereed come first. "
                "Under 'would settle', `*` marks a card reached only through a reduction that is not proved. "
                "'Implied by' lists the open cards that would settle this one: a card with no chain "
                "that is implied by a card with a chain is necessary for that route.\n\n")
@@ -523,22 +597,14 @@ def write_weights(out, cards, eff):
         out.append("_none_\n\n")
         return
     for r in rows:
-        c, path = cards[r["id"]], r["path"]
+        c = cards[r["id"]]
         s = f"{wl(c)} **{c['title']}** (priority {c['priority']}): "
-        if path is None:
-            s += "no chain to a goal"
-        elif not path:
-            s += "goal, 0 hops"
-        else:
-            steps, prev = [], r["id"]
-            for rid, concl in path:
-                others = [a for a in cards[rid]["assumes"] if a != prev and a in cards]
-                joint = (", jointly with " + " ".join(wl(cards[a]) for a in others)) if others else ""
-                steps.append(f"{wl(cards[rid])} ({eff[rid][0]}{joint}) -> {wl(cards[concl])}")
-                prev = concl
-            weakest = min((eff[rid][0] for rid, _ in path), key=rank_of)
-            s += (f"{len(path)} hop{'s' if len(path) > 1 else ''} to {wl(cards[path[-1][1]])}, "
-                  f"weakest reduction {weakest}: " + "; ".join(steps))
+        parts = ["final goal"] if r["final"] else []
+        for name, label in (("goal", "the goal"), ("milestone", "a milestone")):
+            chains, capped = r["groups"][name]
+            if chains:
+                parts.append(group_text(cards, eff, r["id"], label, chains, capped))
+        s += ". ".join(parts) if parts else "no chain to a goal or milestone"
         if r["settles"]:
             s += ". Would settle: " + " ".join(wl(cards[d]) + ("" if ok else "*")
                                                for d, ok in r["settles"])
@@ -753,8 +819,9 @@ def handoff(cards, eff, out_dir):
             dfs(d)
         order.append(cid)
 
-    for s in sorted(seeds, key=lambda s: ["goal", "high", "normal"].index(cards[s]["priority"])
-                    if cards[s]["priority"] in ("goal", "high", "normal") else 9):
+    live = ["goal", "milestone", "high", "normal"]
+    for s in sorted(seeds, key=lambda s: live.index(cards[s]["priority"])
+                    if cards[s]["priority"] in live else 9):
         dfs(s)
     for cid, c in cards.items():          # definitions are always cheap to include
         if c["kind"] == "definition" or c["assumes"]:   # and so are the reduction cards
