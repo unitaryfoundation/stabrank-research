@@ -2544,6 +2544,235 @@ graph LR
   S37510["S37510 Pauli translates see every term at level l or l+1 - a stabilizer state with the same Lagrangian as u has sigma_v within 1 of delta(u,v) - e_v(u) on every translate of V_u, and Lemma L holds at any stabilizer-state centre, term or not; together they give the closure on all translates"]:::proved
   S37570["S37570 a stabilizer function whose support has codimension c is a combination of 2^c full-support Z4-quadratic phases; Walsh transforms of phases on flats have constant modulus on a coset of the radical's annihilator; dual radical identity"]:::proved
   S37571["S37571 random restriction lemma R1 - a uniform x-subspace misses a fixed subspace R except with probability 2^(dim R + x - n), and restricts any symmetric form to radical at least r (radical missed) with probability at most 3.47 * 2^(-binom(r,2)); moment form E[2^rho] ‹ 6.3"]:::proved
+  S37660["S37660 MW(theta) with theta › 4/5 implies S0622 at k = 3, given the proved second layer n^(6/5)"]:::proved
+  S37661["S37661 pair maps and unit slices for any vector vanishing where a block has weight at least 2 - R5 move and slice count for W_a tensor Phi"]:::refereed
+  S37662["S37662 lossy product law - chi(W_a tensor Phi) ≥ (a^2 chi(Phi))^(2/5) 2^(-O(sqrt log(a chi(Phi)))) for every nonzero vector Phi"]:::deprecated
+  S37663["S37663 third layer at least n^(32/25 - o(1)); layer k at least n^(beta_k - o(1)) with beta_k = 4/3 - (1/3)(2/5)^(k-1)"]:::deprecated
+  S37664["S37664 limits of the cluster product descent - Lemma-P clusters have at most pi_u terms so the route stops at a sqrt(chi(Phi)), below n^2 at layer 3 for any UC threshold; MW(theta) at Phi = W_b is a second layer of exponent 1 + theta"]:::proved
+  S37665["S37665 Conj SH(theta) sharing law - some optimal decomposition of W_a tensor D^b_2 has c a^(theta-1) chi(D^b_2) terms annihilated by one pair map on the W-block"]:::open
+  S37666["S37666 the sharing law SH(theta) (S37665) implies the product law MW(theta) (S33303), hence S0622 with S37660"]:::refereed
+  S37700["S37700 product descent - chi(Psi tensor W_m) ≥ (m^2 chi(Psi))^(2/5) 2^(-O(sqrt log(m chi(Psi)))) for every nonzero vector Psi; a weak increment law in the W block"]:::proved
+  S37701["S37701 third layer at least n^(32/25 - o(1)) - chi(W_m^(x3)) ≥ m^(32/25) 2^(-O(sqrt log m)) and chi(D^n_3) ≥ n^(32/25) 2^(-O(sqrt log n)); at layer k the exponent 4/3 - (1/3)(2/5)^(k-1)"]:::deprecated
+  S37702["S37702 slice service - in a decomposition of Psi tensor W_c the terms serve at least c chi(Psi) slices in total, the single-coordinate Pascal increment counts only terms pinned to one, and zero restrictions of r coordinates never kill a term serving more than r slices"]:::refereed
+  S37703["S37703 Conj SM - shared-move law - some optimal decomposition of W_m x W_m x W_c admits one stabilizer move removing r coordinates of the block C and killing at least r m^(1+eps) terms"]:::deprecated
+  S37704["S37704 SM (S37703) implies chi(W_m^(x3)) ≥ (m/2 - 1) m^(1+eps) and chi(D^n_3) ≥ n^(2+eps/2), hence S0622 at k = 3"]:::refereed
+  S37740["S37740 bootstrap inequality - chi(W_a (x) Phi)^2 times (Lambda(chi) + log a) log a is at least a^2 chi(Phi)/44, from block reach fed by chi(Phi) and cheap clusters (NORM-BASED)"]:::proved
+  S37741["S37741 third layer above six fifths - chi(W_m^(x)3) and chi(D^n_3) are at least n^(32/25 - o(1)); at layer k the exponent is 4/3 - (1/3)(2/5)^(k-1) (NORM-BASED)"]:::deprecated
+  S37742["S37742 ceilings of the closure at layer three - Theorem CC is silent once K ≥ a^2/4608, Lemma P and CC certify at most pi ≤ a terms per move, so closure descents prove at most (3/2) m^2, and any Lemma Q threshold N^lambda caps the layer exponents at 2/(1+lambda)"]:::proved
+  S37743["S37743 sign-refined Lemma P - a random element of a common sign-stabilizer group fixes half the terms, so a block Pauli fixes 25/64 of any cluster with pi - MST ≥ 6, with no cap pi on the cluster size"]:::deprecated
+  S37744["S37744 local Lemma Q - f vanishes at y once the gap beats sqrt of (pieces through y plus 2^x times the mean multiplicity) times N^o(1), instead of sqrt N (NORM-BASED)"]:::proved
+  S37745["S37745 directional closure - random subflats in block directions; in every local annulus some term is near-invariant or locally linear along the block, and shared factors are at local distance zero (NORM-BASED)"]:::proved
+  S37746["S37746 SH(theta) - every optimal decomposition of W_a (x) W_b (x) W_c with a,b,c in [m/2, m] has a single-block Pauli (two X-ones in one block) fixing c_0 m^theta terms; theta › 1 gives the superquadratic third layer"]:::open
+  S37747["S37747 reduction - SH(theta) (S37746) gives chi(W_m^(x)3) ≥ (c_0/4) m^(1+theta), hence for theta › 1 chi(D^n_3) ≥ n^(2+eps) for every eps ‹ theta - 1, i.e. S0622 at k = 3"]:::refereed
+  S37780["S37780 universal single-block descent - chi(W_a (x) Phi) ≥ (a^2 chi(Phi))^(2/5 - o(1)) for every vector Phi, with R5 move and block reach for Phi (x) W_c"]:::deprecated
+  S37781["S37781 third layer at least n^(32/25 - o(1)) - chi(W_m^(x)3) and chi(D^n_3) exceed n^(32/25 - o(1)); layer k exponent beta_k = 4/3 - (2/15)(2/5)^(k-2)"]:::deprecated
+  S37782["S37782 caps of single-block move descents - closure clusters with UC threshold K^lambda stop at m^(2/(1+lambda)) (m^(4/3) at lambda = 1/2); moves certified by the spanning-tree lemma stop at O(k m^2) at every layer"]:::proved
+  S37783["S37783 spread product decompositions - W_m (x) W_m and W_m^(x)3 (m = 2^r, r ≥ 3) have product-size decompositions with pairwise distinct block pairs, every block Pauli projector dropping at most 1, resp. m/2, terms"]:::deprecated
+  S37784["S37784 the c-separability route contradicts the product conjecture - S0336 and S0339 cannot both hold; universal drop laws with drop above m/2 at layer 3 force Gamma(2^r) ‹ 8^(r-1)"]:::proved
+  S37785["S37785 ESh - existence-form sharing at layer 3 - for m/2 ≤ c ≤ m some optimal decomposition of W_m (x) W_m (x) W_c has a third-block Pauli projector of drop at least m^(1+eps)"]:::open
+  S37786["S37786 ESh (S37785) implies chi(W_m^(x)3) ≥ floor(m/4) m^(1+eps), hence chi(D^n_3) ≥ c n^(2+eps) and S0622 at k = 3"]:::refereed
+  S37820["S37820 third layer at least n^(32/25 - o(1)) with explicit ranges (corrects S37701) - chi(W_m^(x3)) ≥ m^(32/25) 2^(-O(sqrt log m)), chi(D^n_3) ≥ n^(32/25) 2^(-O(sqrt log n)) for n ≥ 3, layer k exponent 4/3 - (1/3)(2/5)^(k-1), and chi(W_a x D^b_2) for a ≥ 8, b ≥ 2"]:::proved
+  S37850["S37850 Conj SM' - shared-move law with corrected range (corrects S37703) - for m/2 + 2 ≤ c ≤ m some optimal decomposition of W_m x W_m x W_c admits one stabilizer move removing r ≤ c - m/2 coordinates and killing at least r m^(1+eps) terms"]:::open
+  S37851["S37851 SM' (S37850) implies chi(W_m^(x3)) ≥ (m/2 - 2) m^(1+eps) and chi(D^n_3) ≥ n^(2+eps/2), hence S0622 at k = 3 (corrects the hypothesis of S37704)"]:::proved
+  S37852["S37852 move kill bound - a stabilizer move removing r coordinates of the W block kills at most chi(phi_c) - chi(phi_(c-r)) ≤ ceil(r/2) gamma(m,m) terms of an optimal decomposition; so SM(eps) forces gamma(m,m) ≥ m^(1+eps), and S37703 fails if product decompositions are optimal"]:::proved
+  S37853["S37853 certificate ceiling - an R5 descent in a W block of size c whose Paulis come from Lemma P certifies at most c^2/4 terms, and from Theorem CC (or any threshold F(N) ≥ a N^lambda) at most max(3c/2, c^(4/3)/16), resp. O(c^(2/(1+lambda)))"]:::proved
+  S37880["S37880 sign-refined Lemma P (corrected) - if the block projection U of the X-parts of a common sign group G has a vector of weight at least 2, some element of G with two X-ones in B fixes u and a fraction (1/2 - omega)/(1 - omega) of N'; spanning-tree form 25/57"]:::proved
+  S37881["S37881 SH-exists(theta) - for every shape (a,b,c) in [m/2, m]^3 SOME optimal decomposition of W_a (x) W_b (x) W_c has a single-block Pauli fixing c_0 m^theta terms; existential form of S37746, enough for the superquadratic third layer"]:::open
+  S37882["S37882 reduction - SH-exists(theta) (S37881) gives chi(W_m^(x)3) ≥ (c_0/4) m^(1+theta), hence for theta › 1 chi(D^n_3) ≥ n^(2+eps) for every eps ‹ theta - 1, i.e. S0622 at k = 3"]:::proved
+  S37883["S37883 box decomposition - for m = 2n, n coprime to 30, W_m^(x)3 is a sum of (m/2)^3 product stabilizer states in which every Pauli with two X-ones in one block fixes at most m/2 terms"]:::proved
+  S37884["S37884 reduction - SH(theta) of S37746 with theta › 1 implies chi(W_m^(x)3) ‹ (m/2)^3 for all large m = 2n with n coprime to 30, i.e. product decompositions of W_m^(x)3 are not optimal there"]:::proved
+  S37910["S37910 product law MW(theta) with some theta › 4/5 - chi(W_a (x) D^b_2) ≥ c a^theta chi(D^b_2) for all 1 ≤ a ≤ b, with a threshold on theta"]:::open
+  S37911["S37911 Conj SH-abs - absolute sharing law - some optimal decomposition of W_a (x) D^b_2, b/2 ≤ a ≤ b, has c_0 b^(1+eps) terms annihilated by one pair map on the W-block"]:::open
+  S37912["S37912 the absolute sharing law SH-abs (S37911) implies chi(D^n_3) ≥ (c_0/192) n^(2+eps) for large n, hence S0622 at k = 3, with no second-layer input"]:::proved
+  S37913["S37913 the relative sharing law SH(theta) (S37665) implies the absolute sharing law SH-abs (S37911) with every eps ‹ theta - 4/5, via the second layer n^(6/5)"]:::proved
+  S37914["S37914 regime-aware uniformity barrier - a product law chi(W_a (x) W_b) ≥ c a^theta ceil(b/2) for b ≥ 2 a^(1+eta) gives chi(D^n_2) ≥ (c/18) n^(1 + theta/(1+eta)); at eta ‹ 1/5 this exceeds 5/3 for theta › 4/5"]:::proved
+  S37940["S37940 spread product decompositions (corrected S37783) - W_m (x) W_m and W_m^(x)3, m = 2^r, r ≥ 3, in m^2/4 resp. m^3/8 disjoint product terms with every single-block Pauli projector dropping at most 1 resp. m/2; pair products of W_m^(x)3 always share m/16"]:::proved
+  S37941["S37941 existence-form move-drop descent - if for every c in [ceil(a/2)+2, a] some optimal decomposition of Phi (x) W_c has a move to Phi (x) W_(c-r) of drop at least r g, then chi(Phi (x) W_a) ≥ (floor(a/2) - 1) g"]:::proved
+  S37942["S37942 Conj ESM - existence-form move-drop law at layer 3 - for c in [ceil(m/2)+2, m] some optimal decomposition of W_m (x) W_m (x) W_c has a move removing r coordinates of the third block with drop at least c0 r m^(1+eps)"]:::open
+  S37943["S37943 ESM (S37942) implies chi(W_m^(x)3) ≥ c0 (floor(m/2) - 1) m^(1+eps) and chi(D^n_3) ≥ n^(2+eps') for every eps' ‹ eps, hence S0622 at k = 3"]:::proved
+  S37944["S37944 ESh (S37785) implies ESM (S37942) with the same eps and c0 = 1/2"]:::proved
+  S37945["S37945 SM (S37703) implies ESM (S37942) with the same eps and c0 = 1"]:::proved
+  S37946["S37946 universal sharing above m/2 at layer 3 is incompatible with the exact triple product law at powers of two - SH(theta) of S37746 with theta › 1 forces chi(W_(2^r)^(x)3) ≤ 8^(r-1) - 1 for all large r"]:::proved
+  S37970["S37970 drops are span invariants and exchange is superadditive - for an optimal decomposition the drop of a move is dim(span T cap ker M); D_M(psi) ≥ D_M(u) + D_M(psi - u) over optimal summands u; local exchanges move a drop by at most the exchanged size"]:::proved
+  S37971["S37971 optimal-summand forms - the most terms fixed by +-Q over optimal decompositions equals the largest chi of a Q-symmetric optimal summand; so SH-exists is exactly a large X-symmetric optimal summand, a Z_iZ_j-antisymmetric optimal summand of rank g gives a pair move killing g terms, and a product optimal summand v (x) tau gives drop d chi(v)"]:::proved
+  S37972["S37972 averaging pair moves over pairs with one decomposition is at most linear - on weight-one disjoint-support decompositions of W_m (x) W_m (x) W_c the drops of all pair contractions sum to at most |T_2| + (c-1)|T_1|, so products and spread decompositions have pair-average m^2/(4(c-1)) resp. m/4; the universal pair-averaged law implies products are not optimal"]:::proved
+  S37973["S37973 narrow versus wide - CZ twists living off block C never break block-C sharing or kills and are never merged by block-C moves; pair-contraction kills need narrow terms; if chi(W_m^(x)3) ≤ m^(2+eps) every optimal decomposition has mean slice multiplicity at least m^(1/5-eps-o(1)) in every block"]:::proved
+  S37974["S37974 invariance defect - for every decomposition T of W_m (x) W_m (x) W_c with chi terms and every pair i,j of the third block, dim(span T + Z_iZ_j span T) - |T| is at least the split deficit chi(phi_(c-2)) + gamma(m,m) - chi(phi_c); so an optimal span is Z_iZ_j-invariant only when the split decomposition is optimal"]:::refereed
+  S37975["S37975 Q realizability R(kappa) - does some optimal decomposition of W_m (x) W_m (x) W_c have pair-contraction drop at least kappa (chi(phi_c) - chi(phi_(c-2)))? the exact content ESM adds to the two-step increment law"]:::open
+  S37976["S37976 Conj NS(eta) - some optimal decomposition of W_m (x) W_m (x) W_m has mean third-block slice multiplicity at most m^(1/5 - eta); implies chi(W_m^(x)3) ≥ m^(2+eta-o(1)) and S0622 at k = 3"]:::open
+  S37977["S37977 reduction - NS(eta) (S37976) gives chi(W_m^(x)3) ≥ m^(2+eta-o(1)) and chi(D^n_3) ≥ n^(2+eta') for every eta' ‹ eta, i.e. S0622 at k = 3; in general every decomposition T of W_a (x) W_b (x) W_c has |T| ≥ c gamma(a,b) / (mean third-block slice multiplicity of T)"]:::proved
+  S38010["S38010 layer ladders - drop laws at successive layers of the W tower give chi(W_m^(x)k) ≥ B_k m^(beta_k) with beta_j = 1 + alpha beta_(j-1) (relative gain chi^alpha), beta + (k-k1) theta (gain m^theta), or 2 + eps (absolute gain m^(1+eps))"]:::proved
+  S38011["S38011 Conj LS - layered relative sharing - some alpha › 1/2 such that at every layer k ≥ 3 some optimal decomposition of W_m^(x)(k-1) (x) W_c has a move of length r with drop at least c_0(k) r chi(W_m^(x)(k-1))^alpha"]:::open
+  S38012["S38012 Conj ESM-infinity - at some fixed layer k ≥ 3 some optimal decomposition of W_m^(x)(k-1) (x) W_c has a move of length r with drop at least c_0 r m^(1+eps); ESM is the case k = 3"]:::open
+  S38013["S38013 ESM-infinity implies S0622 - an absolute move-drop law c_0 r m^(1+eps) at a fixed layer k gives chi(D^n_k) ≥ n^(2+eps/2) for large n"]:::proved
+  S38014["S38014 LS implies ESM-infinity - a layered relative sharing law with alpha › 1/2 yields an absolute move-drop law m^(1+eps) at the least layer k with alpha beta_(k-1) › 1"]:::proved
+  S38015["S38015 spread decompositions at every layer - W_m^(x)k, m = 2^r, in (m/2)^k disjoint product terms with every single-block Pauli projector dropping at most (m/2)^(k-2); product-type optimal decompositions at layer k have a move killing m^(k-2)/2^(k+2); the universal-sharing barrier is a layer ≤ 3 phenomenon"]:::proved
+  S38016["S38016 sharing lift lemma - the slices of a stabilizer state over an outer block share one stabilizer group up to signs; an inner Pauli Q lifts to Z^w_A (x) Q, and a random lift kills each Q-compatible term with probability 2^(-pi_t - 1), untwisted terms all at once"]:::refereed
+  S38017["S38017 survivor separation - in a decomposition of W_a (x) Psi the pair-map survivors at p split into localized terms (killed by ‹00|_p) and straddlers; the increment chi(W_a Psi) - chi(W_(a-2) Psi) is at least chi(Psi) minus the straddlers of any pair in any optimal decomposition"]:::refereed
+  S38018["S38018 height lemma - if chi(W_m^(x)J(m)) ≥ m^(2+eps) for all large m with J(m) ≤ m^eta, eta ‹ eps/2, then the goal S0023 holds; the layer may grow"]:::proved
+  S38019["S38019 Conj TG - tower growth - for some delta › 0, chi(W_m^(x)(j+1)) ≥ (1+delta) chi(W_m^(x)j) for all j ≤ 3 log2 m / log2(1+delta) with chi(W_m^(x)j) ‹ m^(2+eps)"]:::open
+  S38020["S38020 TG implies the goal S0023 - constant-factor growth of the W tower up to height 3 log2 m / log2(1+delta) gives chi(W_m^(x)J) ≥ m^(2+eps) at J = O(log m), then the height lemma"]:::proved
+  S38050["S38050 kill anatomy of pair maps - plain kills are pair-local, every other kill needs X(Q) in the support directions, kills = increment minus image excess"]:::refereed
+  S38051["S38051 sharing holds outright on slice-light optimal decompositions (even a) and on product decompositions with independent W-block parts"]:::refereed
+  S38052["S38052 slice rows see only Paulis diagonal on the W-block; R-side pair moves pay ceil(a/2) junk and need a layer-2 sharing law even on products"]:::refereed
+  S38053["S38053 averaging over pairs forces only kappa(a kappa/K - 1)/(a-1) terms at a pair, and a kill law c chi(Phi)^theta uniform over a class containing W_b gives gamma(m,m) ≥ (c/16) m^(1+theta)"]:::refereed
+  S38054["S38054 Conj IL-abs - absolute increment law - chi(W_a (x) D^b_2) ≥ chi(W_(a-2) (x) D^b_2) + c_0 b^(1+eps) for b/2 ≤ a ≤ b"]:::open
+  S38055["S38055 the absolute increment law IL-abs (S38054) implies chi(D^n_3) ≥ (c_0/192) n^(2+eps) for n ≥ max(2 b_0, 16), hence S0622 at k = 3"]:::refereed
+  S38056["S38056 the absolute sharing law SH-abs (S37911) implies the absolute increment law IL-abs (S38054) with the same constants"]:::refereed
+  S38090["S38090 junk-code identities - triangles psi = (U+V)/2 combine over a linear code; chi(W_3^k) ≤ min(2^(k-1)+1, 8 phi^k); chi(W_3^3) ≤ 5; chi(W_3 x Phi) ≤ chi(P)+chi(N)+chi((P-N)/2)"]:::refereed
+  S38091["S38091 plane lemma - in a decomposition of Phi (x) xi into K products w_k (x) z_k with stabilizer w_k, the z_k and xi span at most 1 + K - chi(Phi) dimensions"]:::refereed
+  S38092["S38092 small third-layer values - 4 ≤ chi(W_3^(x)3) ≤ 5, equal to 5 for decompositions into products across a block cut; chi(W_a x W_b x W_c) ≥ gamma(a,b) + 1 for c ≥ 3"]:::proved
+  S38093["S38093 triangle accounting - for psi = (U+V)/2 with ranks (p,n,j) of U, V, (U-V)/2 the pairwise sums are at least chi(psi); one level of junk sharing gains at most 3/4 at layer 2 and 5/8 at layer 3; junk-free optimal splits of W_m gain nothing"]:::refereed
+  S38094["S38094 Q - is chi(W_3^(x)3) = 5 (no four-term decomposition with terms entangled across every block cut) and is chi(W_4^(x)3) = 8 (product optimal)?"]:::open
+  S38095["S38095 Q - for even m, does every triangle W_m = (U+V)/2 satisfy chi(U)^3 + 3 chi(U) chi(V)^2 + chi((U-V)/2)^3 ≥ m^3/8 (junk sharing never beats the triple product)?"]:::open
+  S38096["S38096 Conj DICH - at every stage c in [ceil(m/2)+2, m] where chi(W_m x W_m x W_c) ≤ m^(3-delta), some optimal decomposition has an admissible move of length r with drop at least c0 r m^(1+eps)"]:::deprecated
+  S38097["S38097 DICH implies S0622 at k = 3 - chi(W_m^(x)3) ≥ min(m^(3-delta), c0 (floor(m/2)-1) m^(1+eps)) and chi(D^n_3) ≥ n^(2 + min(eps, 1-delta) - o(1))"]:::deprecated
+  S38130["S38130 kill form of ESM equals a Z-antisymmetric optimal summand up to a factor 3 - the most terms of an optimal decomposition of W_m (x) W_m (x) W_c killed by ‹00|_ij lies between max(s(Z_i), s(Z_iZ_j)) and 2 s(Z_i) + s(Z_iZ_j), s(P) the largest rank of a P-antisymmetric optimal summand"]:::proved
+  S38131["S38131 Pauli-projected pair moves kill wide terms - for P with X-part e_i + e_j on block C, ‹00|_ij (I - eps P)/2 is an admissible length-2 move on Phi (x) W_c that kills every eps P-fixed term, and such terms can meet three slices of C, also in product-count decompositions of W_a (x) W_b (x) W_c"]:::proved
+  S38132["S38132 the exact product value implies NS and R(1) - if chi(W_m^(x)3) ≥ ceil(m/2)^3 some optimal decomposition has mean third-block slice multiplicity at most 2, so the cubic product law implies NS(eta) for every eta ‹ 1/5; exact product values at c and c-2 give pair-contraction drop equal to the two-step increment"]:::proved
+  S38160["S38160 R-side pair maps on pair-product decompositions of W_a (x) D^b_2 kill at most (a/2)(chi(D^b_2) - chi(D^(b-2)_2) + 1) terms, and many kills force a layer-2 kill set"]:::proved
+  S38161["S38161 the set of terms killable by some pair map at p is exactly those whose A-flat misses 00 at p or varies in both coordinates of p, and averaging over it"]:::proved
+  S38190["S38190 Conj TG' - capped tower growth - chi(W_m^(x)(j+1)) ≥ min((1+delta) chi(W_m^(x)j), m^(2+eps)) for all j ≤ 3 log2 m / log2(1+delta); weaker than TG (S38019), same use"]:::open
+  S38191["S38191 TG' implies the goal S0023 (TG implies TG' in the Description) - capped constant-factor growth of the W tower up to height 3 log2 m / log2(1+delta) gives chi(W_m^(x)J) ≥ m^(2+eps) at J = O(log m), then the height lemma"]:::proved
+  S38192["S38192 calibration of TG - if chi(W_m^(x)3) ≥ m^(2+eps) for all large m, then TG (S38019) holds with min(eps,1) and every delta › 0; TG sits between the layer-3 W target and the goal"]:::proved
+  S38220["S38220 Conj DICH_1/2 (corrected S38096) - at every stage c in [ceil(m/2)+2, m] with chi(W_m x W_m x W_c) ≤ m^(5/2), some optimal decomposition has an admissible move of length r with drop at least c0 r m^(1+eps)"]:::open
+  S38221["S38221 DICH_1/2 (S38220) implies chi(W_m^(x)3) ≥ min(m^(5/2), c0 (floor(m/2)-1) m^(1+eps)) and chi(D^n_3) ≥ n^(2+min(eps,1/2)-o(1)), hence S0622 at k = 3"]:::proved
+  S38222["S38222 code-tree barrier - decompositions of psi1 x psi2 x psi3 built by iterating junk-code identities with per-block triangles and product leaves have at least (chi1 chi2 chi3)^(log2(5)/3) terms (one level at least 5/8 chi1 chi2 chi3); two blocks (chi1 chi2)^(log2(3)/2); so at least ceil(m/2)^(log2 5) for W_m^(x)3"]:::refereed
+  S38250["S38250 two-point twisted contraction count - for x of weight at least 2 and any Pauli Q the map ‹e_i| + alpha ‹x| (x) Q sends W_m (x) Psi to Psi and stabilizer states to stabilizer states or 0, so it kills at most |T| - chi(Psi) terms"]:::refereed
+  S38251["S38251 forced structure of a small gain - in a decomposition of W_m (x) Psi with Delta = |T| - chi(Psi) excess, terms are near-full on the new block, untwisted unit-slice pairs are rare, and no Pauli realizes the twist between two slices on more than 5 Delta terms"]:::refereed
+  S38252["S38252 gain law in the Schmidt rank across the new cut - |T| - chi(Psi) ≥ (1/7) sum_t 2^(-r_t) - 3|T|/(7(m-1)) for every decomposition of W_m (x) Psi; product decompositions grow by 7/6 for every Psi, uncapped"]:::refereed
+  S38253["S38253 barrier - kill counts of two-point (twisted) contractions are met by fully twisted families with Delta/K ≤ 1/(2^m - 1), and global-count uncertainty arguments are vacuous above about (m log m)^2 terms in the tower"]:::refereed
+  S38254["S38254 two slices = one spectator |+› qubit - decompositions of |+›_a (x) Psi are frame-matched pairs of decompositions of Psi, and M_jk = |0›‹e_j| + |1›‹e_k| maps any decomposition of W_m (x) Psi to one of |+› (x) Psi in which every Pauli is coherent on at most 5 Delta terms"]:::refereed
+  S38255["S38255 a small gain chi(W_m (x) Psi) ‹ (1+delta) chi(Psi) gives a G-reduced, 5 delta chi(Psi)-incoherent re-signing family of width m for Psi with fewer than (1+delta) chi(Psi) members"]:::refereed
+  S38256["S38256 Conj IR_m - no incoherent re-signing in the tower window - every G-reduced re-signing family of width m for W_m^(x)j with fewer than (1+delta) chi members has a Pauli coherent on more than 5 delta chi of them, while chi ‹ m^(2+eps)"]:::open
+  S38257["S38257 IR_m (S38256) implies TG' (S38190), hence the goal S0023 through S38191"]:::deprecated
+  S38290["S38290 basis maps are rank-non-increasing - chi(Psi tensor 1_V) ≤ chi(Psi tensor W_m) for every m-point set V (W-universality), merging chi(Psi tensor W_a tensor W_b) ≤ chi(Psi tensor W_ab), support obstruction"]:::refereed
+  S38291["S38291 cross-height relations of the W tower - r_kj(m) ≤ r_j(m^k), r_(j+1)(m) ≤ chi(W_m^(x)(j-1) tensor W_(m^2)), r_3(m) ≤ gamma(m, m^2), r_(j+1)(m) ≥ chi(W_m^(x)j tensor W_a^(x)floor(log_a m)); the height-three route needs gamma(a, a^2) ≥ a^(2+eps)"]:::refereed
+  S38292["S38292 Conj MT_a - adding floor(log_a m) copies of W_a to W_m^(x)j multiplies the rank by 1+delta or reaches m^(2+eps); implies TG' (S38293)"]:::open
+  S38293["S38293 reduction - MT_a (S38292) implies TG' (S38190) for every a ≥ 3, with the same delta, eps, m_0"]:::refereed
+  S38294["S38294 profile barrier - the profile r*_1 = ceil(m/2), r*_j = ceil(m^(4/3+kappa)) + j ceil(m^(4/3-kappa/2)) satisfies monotonicity, submultiplicativity, product and merging bounds and the additive product descent at every height, yet violates TG' for every delta; cross-height numerics cannot prove TG'"]:::deprecated
+  S38295["S38295 product terms count additively - a decomposition of Psi tensor Theta into K product terms psi_t tensor theta_t has K ≥ dim span(psi_t) + dim span(theta_t) - 1 ≥ chi(Psi) + chi(Theta) - 1 (Sylvester); flattenings are additive in height"]:::refereed
+  S38296["S38296 summed descent over l added W blocks - chi(Psi tensor W_m^(x)l) ≥ 2 chi(Psi) whenever chi(Psi) ≤ (l m^2)^(2/3) 2^(-C sqrt(log(m l))); hence chi(W_m^(x)J) ≥ (J m^2)^(2/3 - o(1)) for 3 log2 m ‹ J ≤ m^3"]:::proved
+  S38297["S38297 Conj TG'' - multi-step capped tower growth - r_(j+l) ≥ min((1+delta) r_j, m^(2+eps)) with l = ceil(m^theta), theta ‹ eps/2; weaker than TG' (S38190), still implies the goal (S38298)"]:::open
+  S38298["S38298 reduction - TG'' (S38297) implies the goal S0023 through the height lemma S38018; TG' (S38190) implies TG'' with theta = 0 (Description)"]:::proved
+  S38299["S38299 Conj PG - polynomial-gain law - r_(j+1) ≥ min((1 + c m^(-theta)) r_j, m^(2+eps)) for j ≤ m^theta log2^2 m, theta ‹ eps/2; implies TG'' (S38300) hence the goal; open window [m^(4/3+2 theta/3-o(1)), m^(2+eps))"]:::open
+  S38300["S38300 reduction - the polynomial-gain law PG (S38299) implies TG'' (S38297) with delta = c and the same eps, theta"]:::refereed
+  S38330["S38330 normal form over a block - a stabilizer state on C u R is kappa sum_x i^a(x) |x› (x) U|tau(x)› with tau affine of rank r = C|R entanglement; paired with a functional it gives at most 2^r effective phase classes on the C-flat"]:::refereed
+  S38331["S38331 random stabilizer bras - a uniform stabilizer bra on C kills a stabilizer state t on C u R with probability p_t = E[1 - 2^(-dim(S cap L_t))], between 2^(-r)/12 and 2^(-r) (at least 1/6 for products), and is orthogonal to W_m with probability at most 40/m"]:::refereed
+  S38332["S38332 random-bra count - every decomposition of W_m (x) Psi has K ≥ (1 - 40/m) chi(Psi) + (1/12) sum_t 2^(-r_t) over terms with r_t ‹ m (r_t = entanglement with the W block); products give K ≥ (6/5)(1 - 40/m) chi(Psi); a gain below 1 + delta forces almost all terms to be entangled with the new block"]:::refereed
+  S38333["S38333 uncertainty on the new block after pairing is additive - sum_t 2^(c_t(b)) ≥ s_0(m) = Omega(m^2/log m) for every stabilizer pairing b; product decompositions have K ≥ chi(Psi) + dim span(C-factors) - 1"]:::refereed
+  S38334["S38334 sharpness of bra counting - for every distribution of stabilizer bras on C and every r there is a C-local group of a stabilizer state of entanglement r that is hit with probability below 2^(-r); the random-bra count S38332 is sharp up to the constant 12 among decomposition-independent bra families"]:::refereed
+  S38335["S38335 Conj BK (bra kill) - in the capped window some optimal decomposition of W_m^(j+1) has a block C and a stabilizer bra sigma on C, not orthogonal to W_m, that kills a constant fraction of its terms"]:::open
+  S38336["S38336 Conj BK implies TG-prime (and hence the goal S0023 through S38191)"]:::refereed
+  S38370["S38370 code-tree barrier for every number of registers - every code tree for psi_1 x ... x psi_k has at least (prod chi(psi_b))^(log2 phi) terms, for all k; exponent log2(3)/2 for k ≤ 2 and log2(5)/3 for k ≤ 3; sharp uniformly in k"]:::refereed
+  S38371["S38371 code trees cannot refute TG' - partitioned code trees for W_m^(x)k with ≥ 3 registers have ≥ ceil(m/2)^(log2 5) terms; two-register code trees for Psi x W_m have ≥ (ceil(m/2) chi(Psi))^(log2(3)/2) terms, a gain ≥ m^0.17 for chi(Psi) ‹ m^3"]:::proved
+  S38372["S38372 small gain forces near-full service for most terms and near-optimal slice decompositions for most slices (not every slice) - fractions below delta/eta; gain exactly 1 forces every term to cover the odd-weight hyperplane"]:::deprecated
+  S38373["S38373 Q - sum-free Z_q-gons of W_m - is W_m = (1/q) sum_alpha X^(alpha) with X^(alpha) = 0 off a set A free of solutions to s1+s2+s3 = 0 and sum over nontrivial characters of chi(eta^(chi))^3 ≤ m^(2+eps), infinitely often for every eps?"]:::open
+  S38410["S38410 IR_m (S38256) with constants delta, eps, m0 implies TG (S38019) and TG' (S38190) with delta, eps and max(m0, 3); corrects S38257"]:::proved
+  S38411["S38411 Conj IR'_m - capped and windowed form of IR_m - families for W_m^(x)j with chi › m^(5/4) and fewer than min((1+delta) chi, m^(2+eps)) members have a Pauli coherent on more than 5 delta chi members"]:::open
+  S38412["S38412 IR'_m (S38411) with the product descent S37700 implies TG' (S38190), hence the goal S0023"]:::proved
+  S38413["S38413 block-restricted rank of the W tower grows geometrically - decompositions of W_m^(x)k whose terms have Schmidt rank at most 2^r across every block cut need at least chi(W_m) rho^(k-1) terms, rho = 1/(1 - 2^(-r)/7 + 3/(7(m-1)))"]:::proved
+  S38414["S38414 symmetric re-signing - symmetries of Psi that act on every term of a decomposition as a Pauli give a re-signing family of width m of the same size, with term-dependent twists; G-reduced if the symmetries commute with G_Psi"]:::proved
+  S38440["S38440 small gain - every slice decomposition of Psi has fewer than (1+delta) chi(Psi) terms, all but a delta/eta fraction of terms serve (1-eta)m slices, most slices within 1+eta; gain 1 forces a g-term cancellation on the odd-weight hyperplane (corrects S38372)"]:::proved
+  S38441["S38441 Z_q-gons with vertices vanishing off A - the centre psi lies in the span of any |A| nontrivial junks (Chebotarev), so chi(psi) ≤ sum of any |A| junk ranks; 3-sum-free A has |A| ≤ (q+1)/3"]:::proved
+  S38470["S38470 additive product descent - chi(Psi tensor W_m) ≥ chi(Psi) + floor(m/4)(k+1) for every nonzero Psi, k as in S37700 (the additive form of its proof, case k = 0 patched); at a stagnating step the increment is at least m^2/(32 D)"]:::proved
+  S38471["S38471 profile barrier at all heights (corrects S38294) - r*_1 = ceil(m/2), r*_j = A + jB, A = ceil(m^(4/3+kappa)), B = ceil(m^(4/3-kappa/2)) satisfies monotonicity, submultiplicativity, product, merging and the additive product descent at every height, stagnates from height 2 and stays below m^2 up to height sqrt(m)"]:::proved
+  S38500["S38500 exact product kill probability - a uniform stabilizer bra on m qubits is orthogonal to a fixed stabilizer state with probability (2^m - 1)/(3 2^m); random-bra count for any phi; product decompositions of W_m (x) Psi have |T| ≥ (3 2^m/(2^(m+1)+1))(1 - 40/m) chi(Psi), factor tending to 3/2"]:::proved
+  S38501["S38501 Conj BK* (kill or merge) - in the capped window some optimal decomposition of W_m^(j+1) and some stabilizer-preserving linear map F with chi(F W_m^(j+1)) ≥ chi(W_m^j) leave at most (1 - delta') |T| distinct nonzero rays among the images of the terms; weaker than BK (S38335), implies TG'"]:::open
+  S38502["S38502 Conj BK* (kill or merge under an admissible map) implies TG-prime with 1 + delta = 1/(1 - delta'), hence the goal S0023 through S38191"]:::proved
+  S38503["S38503 Conj BK (one stabilizer bra on one block kills a constant fraction of an optimal W-tower decomposition) implies Conj BK* (kill or merge under an admissible map) with the same constants"]:::proved
+  S38600["S38600 Linear contraction count - for a stabilizer span V containing Theta and an admissible map F, chi(F Theta) ≤ dim F(V), so dim(V cap ker F) ≤ dim V - chi(F Theta)"]:::refereed
+  S38601["S38601 Conj BK*_dim - in the capped window some optimal span of W_m^(j+1) and some stabilizer-preserving linear map F with chi(F W_m^(j+1)) ≥ chi(W_m^j) have dim F(V) ≤ (1 - delta') dim V; linear form of BK*, implies TG'"]:::open
+  S38602["S38602 Conj BK*_dim (dimension loss of an optimal span under an admissible map) implies TG-prime with 1 + delta = 1/(1 - delta'), hence the goal S0023 through S38191"]:::refereed
+  S38603["S38603 Conj BK* (kill or merge, ray count) implies Conj BK*_dim (dimension of the image span) with the same constants"]:::refereed
+  S38604["S38604 Linear kernel law - for a stabilizer span V containing Theta and any distribution of admissible maps, dim V ≥ q h + E dim(V cap ker F); the kernel splits into kills, merges and higher dependences and is superadditive over direct sums; contains RB and the S38252 gain law"]:::deprecated
+  S38605["S38605 Slice-space bounds - under a bra on the block, merges and dependences are bounded by the overlap of the R-slice spaces of the terms, generic merges by grouping; with independent slice spaces the kernel is the kill set, so S38334 extends to kernel dimension"]:::proved
+  S38606["S38606 Pair-merge lemma - a uniform stabilizer bra on the block maps two stabilizer states with different R-slice spaces to parallel nonzero states with probability at most 1/(2^min(r,r') + 1); Pauli partners (P tensor I) t merge with probability exactly (1 - p_t)/(2^r + 1)"]:::proved
+  S38607["S38607 Code-skeleton law - for a stabilizer span V containing W_m tensor Psi and independent v_l in V, dim V ≥ (1 - 40/m) chi(Psi) + sum_l Pr[sigma orthogonal to the C-marginal space of v_l]; code marginals count p(s) as stabilizer terms do; closed Pauli-partner classes count one third per term"]:::proved
+  S38608["S38608 Calibration - the optimal span of T tensor T is span{TT, ZT ZT}, only the magic bras ‹T| (merge) and ‹ZT| (kill) collapse it; whenever chi(phi tensor Psi) = chi(Psi) and phi is orthogonal to no stabilizer state, every stabilizer bra on the block is injective on every optimal span"]:::refereed
+  S38609["S38609 Stall rigidity of the optimal span - if chi(W_m tensor Psi) ‹ (1 + delta) chi(Psi), every good admissible map loses at most Delta dimensions of an optimal span and maps it to a near-optimal span, slice-space grouping excess is at most Delta, and the code skeleton of the span has mass at most Delta + 40 chi(Psi)/m"]:::proved
+  S38610["S38610 Conj BK*_theta (polynomial kernel) - on the PG range some optimal span of W_m^(j+1) and some stabilizer-preserving map F with chi(F W_m^(j+1)) ≥ chi(W_m^j) have dim F(V) ≤ (1 - c m^-theta) dim V; weakest witness form, implies PG_theta and S0023"]:::open
+  S38611["S38611 Conj BK*_theta (polynomial kernel under an admissible map) implies PG_theta with the same epsilon, theta, c, m_0, hence TG'' and the goal S0023"]:::refereed
+  S38612["S38612 Conj BK*_dim implies Conj BK*_theta for every theta in [0, epsilon/2) with c = delta' and m_0 enlarged in terms of delta'; so BK*_theta is the weaker target"]:::refereed
+  S38613["S38613 Conj SK_theta (skeleton) - on the PG range some optimal span of W_m^(j+1) contains, across some block, independent vectors whose C-marginal spaces a uniform stabilizer bra annihilates with total probability at least (c m^-theta + 40/m) dim V; block-bra form of BK*_theta"]:::open
+  S38614["S38614 Conj SK_theta (code skeleton across a block) implies Conj BK*_theta with the same constants, witnessed by a stabilizer bra on that block"]:::proved
+  S38640["S38640 At a stall every rank-preserving admissible map is injective on the span up to Delta dimensions, and the W identities supply only the one coefficient vector c"]:::refereed
+  S38641["S38641 Parity projection and restriction to sub-blocks - chi(W_l tensor Psi) is nondecreasing in l, a stall at block size m restricts to a stall at every l, and growth under a fixed-size W_l block implies TG-prime"]:::deprecated
+  S38642["S38642 Twist coordinates - relative to a unit e_i the slices of a term over the odd hull are signed products of commuting twisted Paulis applied to one slice, and the full W identity is sum_t G_t(z) = (1 + sum_l z_l) Psi"]:::refereed
+  S38643["S38643 Single-frame decompositions of W_m tensor Psi - the identities decouple into decompositions of W_m, every non-unit evaluation fibre has at least two terms, and sum_t 2^(r_t) ≥ ceil(m/2) chi(Psi); the S38253 barrier families violate the vanishing"]:::deprecated
+  S38644["S38644 The block-permutation instance of the symmetric re-signing mechanism S38414 satisfies the weight-3 vanishing at e_a+e_b+e_c only if sigma_a^-1+sigma_b^-1+sigma_c^-1 maps no support point to a unit; it fails whenever sigma_a and sigma_b agree at a point"]:::refereed
+  S38645["S38645 Mod-4 wall for the vanishing data - f_4 = sum over |x| = 1 mod 4 of |x› has stabilizer rank at most 4 and agrees with W_m on all weights at most 4, so every argument reading W_m tensor Psi only at weights at most 4 transfers to f_4 tensor Psi"]:::refereed
+  S38646["S38646 Conj CG (cap growth) - the rank of the W tower step relaxed to agree with W_m tensor Psi only on weights at most r_0 of the new block still grows by 1 + delta in the capped window, for some constant r_0"]:::open
+  S38647["S38647 Conj CG (cap growth, weight-local relaxed rank) implies TG-prime with the same constants, hence the goal S0023 through S38191"]:::refereed
+  S38680["S38680 Span form of BK* - the kernel of an admissible map on an optimal span is at most chi(Phi) - chi(F Phi); admissible Phi-fixing maps (all Clifford symmetries) and exchange inside a span never raise it"]:::refereed
+  S38681["S38681 Sub-web calculus - over any partition of an optimal decomposition into sub-webs, kernels of admissible maps and rank drops are superadditive; sub-web exchange acts additively; BK* sits at sub-webs of size 2 and TG-prime at the trivial partition"]:::refereed
+  S38682["S38682 Operator lemma - if F A = mu F then (A - mu) maps the vectors v of V with A v in V into the kernel of F on V; instances - intersections with symmetric images, Pauli pairs (which give kills)"]:::refereed
+  S38683["S38683 Rigidity profile of a collapse-free span - if every admissible map of full image rank has kernel at most kappa_0 on V, then every basis of V is near-full, entangled and incoherently twisted with Delta replaced by kappa_0, and V has little low-entanglement, product or Pauli-pair content"]:::refereed
+  S38684["S38684 A stabilizer-spanned space containing W_m tensor Psi whose unit-bra kernels are at most kappa_0 and which is invariant under every CZ network of the W_m block has dimension at least binom(ceil(m(1 - kappa_0/dim)), 3); in a stall in the window the optimal span is never unique"]:::refereed
+  S38685["S38685 Conj BK*_dim,ell - in the capped window some optimal decomposition of W_m^(j+ell), ell = ceil(m^theta), and some stabilizer-preserving linear map F with chi(F W_m^(j+ell)) ≥ chi(W_m^j) have dim span{F t} ≤ (1 - delta') |T|; weaker than BK*, implies TG''"]:::open
+  S38686["S38686 Conj BK*_dim,ell (S38685) implies TG'' (S38297) with delta = delta'/(1 - delta') and the same epsilon, theta, m_0, hence the goal S0023 through S38298; at theta = 0 it gives TG-prime directly"]:::refereed
+  S38687["S38687 Conj BK* (S38501) with constants delta', epsilon, m_0 implies Conj BK*_dim,ell (S38685) with the same delta', epsilon, every theta in [0, epsilon/2), and m_0' = max(m_0, ceil(2(1 + delta))) - the multi-block kernel form is the weaker target"]:::refereed
+  S38720["S38720 composite descent - one move made of floor(m/4) R5 steps kills s(k_N + 1) terms of any linearly independent decomposition of W_m (x) Psi, image Psi; BK holds at descent-tight steps"]:::deprecated
+  S38721["S38721 BK* splits - small spanning sets never collapse; BK* restricted to stall steps is equivalent to TG-prime; BK* = TG-prime and BK*-high, and BK*-high contains the step j = 1, where TG-prime is a theorem"]:::refereed
+  S38722["S38722 untwisting - if the C-slices of almost all terms are twisted by one abelian Pauli group G with chi(Pi_G Psi) ≥ chi(Psi), the map ‹sigma|_C (x) Pi_G kills about a third of the terms; Pauli-symmetric twisting of product families buys nothing"]:::proved
+  S38723["S38723 Q BK*-dim at j = 1 - does some optimal decomposition of W_m (x) W_m lose a fixed fraction of its span dimension under a stabilizer-preserving map whose image has rank ≥ ceil(m/2)? a negative answer refutes BK* although TG-prime holds at j = 1"]:::open
+  S38724["S38724 spanning sets of W_m (x) Psi made of products across C|R have ≥ (3/2 - 61/m) chi(Psi) terms and lose ≥ (1/3 - 41/m) of them to one bra; so tensor products, code trees, Z_q-gons with any leaves and cell constructions never witness a TG-prime violation with delta ‹ 1/2 - 61/m"]:::proved
+  S38725["S38725 Conj SML (stall move law) - in the capped window every linearly independent spanning set of size ≤ 2 chi(W_m^j) of W_m^j (x) W_c, m/2 + 1 ≤ c ≤ m, loses ≥ c0 r chi(W_m^j)/m span dimensions under some move of r block coordinates mapping it to W_m^j (x) W_(c-r); implies TG-prime"]:::open
+  S38726["S38726 Conj SML (stall move law, S38725) implies TG-prime with delta = min(1, c0/4), hence the goal S0023 through S38191"]:::refereed
+  S38760["S38760 composite descent, corrected - for a linearly independent decomposition of W_m (x) Psi with N ≤ m chi(Psi)/2 terms, one move of floor(m/4) R5 steps kills s(k_N + 1) terms with image Psi; supersedes S38720"]:::proved
+  S38761["S38761 Conj PBIL (partial-block increment law) - below the cap, whenever f(c) = chi(W_m^j x W_c) ≤ 2 chi(W_m^j) with m/2+1 ≤ c ≤ m, removing some r block qubits drops f by at least c0 r chi(W_m^j)/m; implies TG' (S38763)"]:::open
+  S38762["S38762 Conj SML_exists - below the cap, whenever f(c) = chi(W_m^j x W_c) ≤ 2 chi(W_m^j) with m/2+1 ≤ c ≤ m, some optimal decomposition of W_m^j x W_c loses at least c0 r chi(W_m^j)/m dimensions under an admissible map contracting r block qubits onto W_m^j x W_(c-r); weaker than SML (S38725), implies PBIL (S38761)"]:::open
+  S38763["S38763 chain lemma - SML (S38725) implies SML_exists (S38762) implies PBIL (S38761) implies TG' (S38190) with delta = min(1, c0/4), same eps, m0' = max(m0, 4), by restart telescoping"]:::proved
+  S38820["S38820 Linear kernel law (corrected S38604) - dim V ≥ q h + E dim(V cap ker F) for any distribution of stabilizer-preserving maps; kills, merges, dependences; superadditive over direct sums; averaged-to-pointwise step for delta' › 0 and V nonzero"]:::proved
+  S38850["S38850 W-tower stall is hereditary under parity projection and restriction to sub-blocks, and capped growth under a fixed-size W_l block implies TG-prime for m ≥ max(m_0, l) (corrects S38641)"]:::proved
+  S38851["S38851 Single-frame decompositions of W_m tensor Psi with nonzero coefficients - the identities decouple into decompositions of W_m, every non-unit evaluation fibre has zero or at least two terms, and sum_t 2^(r_t) ≥ ceil(m/2) chi(Psi) (corrects S38643)"]:::proved
+  S38940["S38940 imitation rank iota_r(m) - least stabilizer rank of a vector on m qubits that agrees with W_m at every x of Hamming weight at most r"]:::refereed
+  S38941["S38941 imitation rank is nondecreasing in r and m, subadditive in m, equals 1 for r at most 2, equals ceil(m/2) for m at most r, and is at least ceil(min(r,m)/2)"]:::refereed
+  S38942["S38942 relaxed-rank sandwich - max of chi(Psi), iota_r(m) and chi(W_r tensor Psi) is at most rho_r(m;Psi), which is at most min of iota_r(m) chi(Psi) and chi(W_m tensor Psi); so rho_2 = chi(Psi) and rho_4 is at most 2 chi(Psi)"]:::refereed
+  S38943["S38943 mod-4 normal form - any k stabilizer states on m qubits are, on some coordinate set I with log|I| at least log(m)/6^k - 2k - 3, either zero at all units and 5-sets of I or constant on units with weight-5 values differing only by an edge-parity sign"]:::refereed
+  S38944["S38944 zero-sum 5-cliques - the largest N with an F_2^k edge colouring of K_N having no 5-clique of colour sum zero satisfies 2^(k+1)+2 ≤ ZS(k) ‹ 2^((k+1)(2^(k+1)+3)), and ZS(1) = 6"]:::refereed
+  S38945["S38945 iota_5(m) › (1/4) log2 log2 m - 2; more generally any vector constant alpha on units and constant beta != alpha on 5-sets has stabilizer rank above (1/4) log2 log2 m - 2"]:::refereed
+  S38946["S38946 an F_2^q edge colouring of K_m with no zero-sum 5-clique gives a 5-imitator of W_m of stabilizer rank at most 2^(q+1); Cayley colourings of F_2^n need n ≤ 2q+2, so this family built from them has rank at least sqrt(m)"]:::refereed
+  S38947["S38947 Question IR5 - order of the imitation rank iota_5(m) between (1/4) log log m and ceil(m/2) - is it at least m^eps, at most polylog(m), or neither"]:::open
+  S38948["S38948 Question ZS - zero-sum Ramsey for 5-cliques over F_2^k - is ZS(k) at most 2^(Ck), i.e. does every F_2^k edge colouring of K_N with N ≥ 2^(Ck) contain a 5-clique whose ten edge colours sum to zero"]:::open
+  S38980["S38980 Conj PBIL_eta - PBIL with hypothesis f(c) ‹ (1+eta) chi(W_m^j) in place of f(c) ≤ 2 chi(W_m^j); weaker than PBIL (S38761), still implies TG' (S38981), and every stage where it is used is a partial-block stall"]:::open
+  S38981["S38981 PBIL (S38761) implies PBIL_eta (S38980) for every eta in (0,1], and PBIL_eta implies TG' (S38190) with delta = min(eta, c0/4), same eps, m0' = max(m0,4), by restart telescoping"]:::refereed
+  S38982["S38982 Conj SML_loc - at every partial-block stall f(c) ‹ (1+eta) chi(W_m^j), some optimal decomposition of W_m^j x W_c loses c0 r chi(W_m^j)/m dimensions under a move contracting r ≤ r0(m) block qubits onto W_m^j x W_(c-r); bounded-width form of SML_exists, implies PBIL_eta"]:::deprecated
+  S38983["S38983 SML_loc (S38982) implies PBIL_eta (S38980) with the same c0, eta, eps, m0; hence TG' by S38981"]:::deprecated
+  S38984["S38984 width-two moves are twisted pair relations - on a span of vectors odd on the block C, the R5 move ‹00|_ab (I-Q)/2 and the parity-corrected two-qubit bras have kernel {v - v_00 = lambda P v_11}; its dimension is the pair-supported part plus the fixed space of lambda P times the slice transfer s_11 s_00^(-1), which kills Phi_(c-2)"]:::refereed
+  S38985["S38985 unit-slice conservation - kernels of zero restrictions ‹0^S| on disjoint parts S_i of the block have unit parts in direct sum inside the space of span vectors vanishing at block zero; the budget is full for W after the parity projection and empty for T tensor T"]:::refereed
+  S38986["S38986 forest group moves - commuting Paulis with forest X-patterns on r block qubits give a width-r move whose kernel contains the sum of 2^(r-1)-1 Pauli eigenspace kernels and whose kills are a union of at most 2^(r-1)-1 R5 kill sets; cluster certificates then need width log2(g/m^2) + O(log log), and generator-wise certificates fail at every width once g ≥ m^2/c0"]:::proved
+  S39020["S39020 Termwise weight-3 determinacy - a stabilizer state on C and R supported on odd strings and complete on a unit set I is determined on the hull of I by its slices at the units of I and at the weight-3 points through one unit, so weight 5 and higher can enter only through legality of maps or the coefficient vector"]:::refereed
+  S39021["S39021 Weight 5 as legality of maps - admissible maps good for W_m tensor Psi and annihilating or collapsing f_4 tensor Psi, a gain law with constant one ninth whose proof uses the weight-5 vanishing, and the barrier that kill counts through such maps stay at the 2^(-r) scale"]:::refereed
+  S39022["S39022 Mass law in every stabilizer basis of R - for a spanning set whose span contains a vector agreeing with W_m tensor Psi on weights at most r, the R-marginal supports of the terms in any stabilizer basis sum to at least iota_r(m) times the support of Psi in that basis; single-frame stalls force a sparse stabilizer basis for Psi"]:::refereed
+  S39023["S39023 Weight-local growth from the product descent - the relaxed rank rho_r(m;Psi) is at least twice chi(Psi) whenever chi(Psi) is at most r^(4/3-eta) and r is large, so at j=1 the relaxed W-tower step grows already with identities kept up to weight m^(3/4+eta)"]:::refereed
+  S39024["S39024 Conj CG-theta (polynomial cutoff) - for some theta below 1 the rank of the W-tower step relaxed to agree with W_m tensor Psi only on weights at most m^theta of the new block still grows by 1 + delta in the capped window"]:::open
+  S39025["S39025 CG-theta implies TG-prime - the polynomial-cutoff relaxed growth S39024 implies capped W-tower growth S38190 with the same constants, hence S0023 by S38191"]:::refereed
+  S39026["S39026 CG implies CG-theta - fixed-cutoff relaxed growth S38646 implies the polynomial-cutoff form S39024 for every theta in (0,1)"]:::refereed
+  S39060["S39060 contraction norm of W_m is 3/(2 sqrt m); F(W_m x Psi) = (9/4m) F(Psi) exactly, extent pinned in [4m/9,(m+1)/2]; nu(T) = cos(pi/8)"]:::refereed
+  S39061["S39061 f_4 = 1{|x| = 1 mod 4} is half the sum of two odd-coset stabilizer states; rank 2, fidelity at least 1/2 - 2^(-m/2), extent at most 2^(m-1)/N_1"]:::refereed
+  S39062["S39062 orthogonality probability and moments of order at most 3 are not W-inputs; Born-weighted RB |T| ≥ chi(Psi) + sum_t p^phi_t with no loss term, for every block state phi"]:::refereed
+  S39063["S39063 pinning barrier - on the W tower lambda_min of every decomposition is at most |T| (9/4m)^j, rank ratio = (4m/9) times theta ratio exactly, amplitude certificates are TG' at stall steps"]:::refereed
+  S39064["S39064 transfer barrier - T^(x k), k = O(log m), has contraction norm, fidelity, extent and Pauli 4-norm no better than W_m, so base-uniform scalar growth laws give chi(T^N) ≥ 2^(c sqrt N)"]:::refereed
+  S39065["S39065 Conj AT3 - some optimal decomposition of W_m^(x3) has Gram lambda_min ≥ chi^(-C) with C ‹ 1/2; the exact certificate the norm route needs (stronger than the height-three bound)"]:::open
+  S39066["S39066 AT3 (S39065) implies TG' (S38190), hence S0023"]:::proved
+  S39100["S39100 Conj SML_loc corrected - S38982 with the width function r0(m) required only for m ≥ m0 (as stated, 2 ≤ r0(m) ≤ m/4 is impossible for m ≤ 7); at every partial-block stall some optimal decomposition loses c0 r chi(W_m^j)/m dimensions under a move of width r ≤ r0(m); implies PBIL_eta (S39101)"]:::open
+  S39101["S39101 corrected SML_loc (S39100) implies PBIL_eta (S38980) with the same c0, eta, eps, m0; hence TG' by S38981"]:::proved
+  S39220["S39220 Support code of a term - the C-support of a parity-projected stabilizer state is the odd part of F2^S plus a code without weight-1 words on the missing units"]:::refereed
+  S39221["S39221 Pointwise weight-3 determinacy - a slice at a point meeting at most two missing units of the term is fixed by the slices at weight at most 3, sharp at three and four missing units"]:::refereed
+  S39222["S39222 Incomplete-term budget - at a uniform weight-w point at most binom(w,3)(K-g) terms on average meet three missing units, so the determined weight-5 residual of a stall has mean stabilizer rank below 10 delta g"]:::refereed
+  S39223["S39223 Conj SG5 - shadow growth - families with the W identities exact at weights at most 4 and the determined weight-5 residual of small mean rank still grow the tower step in the capped window"]:::open
+  S39224["S39224 SG5 implies CG with r0 = 5 for every j, hence TG-prime and S0023; conversely CG with r0 at most 4 for every j implies SG5"]:::refereed
+  S39260["S39260 tower growth is uniform in the base below m^(4/3) - chi(W_m (x) Psi) ≥ (1+delta) chi(Psi) for every Psi with chi(Psi) ≤ m^(4/3) 2^(-C sqrt(log m))"]:::proved
+  S39261["S39261 Conj UTG - uniform capped tower growth - chi(W_m (x) Psi) ≥ min((1+delta) chi(Psi), m^(2+eps)) for every base Psi with chi(Psi) ‹ m^(2+eps)"]:::open
+  S39262["S39262 UTG is equivalent to its subspace form S(W_m (x) Q) ≥ min((1+delta) S(Q), m^(2+eps)); a stabilizer set T with W_m (x) Q in span T and |T| ‹ min((1+delta) dim Q, m^(2+eps)) refutes it"]:::refereed
+  S39263["S39263 UTG implies TG' with the same constants"]:::refereed
+  S39264["S39264 UTG on T-power bases implies chi(T^(x)N) ≥ c N^(2+eps) directly, without towers; the cap makes UTG exactly goal strength"]:::refereed
+  S39265["S39265 re-rooted descent - gamma(m,M) ≥ (1+delta) ceil(M/2) for all M ≤ m^2 2^(-C0 sqrt(log m)) (1+delta)^(-5); UTG holds at single-block bases up to rank m^(2-o(1))"]:::proved
+  S39266["S39266 gamma(m,M) ≥ max(lambda(3), c** m) M for all m ≥ 3, M; a single-block refutation of UTG forces lambda(3) ≤ (1+delta)/2 and c** = 0, refuting S0338"]:::proved
+  S39267["S39267 absorbers of W_m - closed under rank-preserving admissible maps on the base, inherited by smaller blocks, factors need near-multiplicativity, dense generic subspaces are the easiest to absorb"]:::deprecated
+  S39268["S39268 Q GTG - generic tower growth - is S(W_m (x) C^(2^n)) ≥ (1+delta) 2^n whenever 2^n ‹ m^(2+eps)? (the generic slice of UTG)"]:::open
+  S39330["S39330 absorbers of W_m under completely admissible maps - closure, heredity, factors, compression onto the full space (supersedes S39267)"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -26582,6 +26811,2143 @@ graph LR
   S36900 -.-> S37571
   S37570 -.-> S37571
   S35820 -.-> S37571
+  S0004 --> S37660
+  S33285 --> S37660
+  S37385 --> S37660
+  S33304 -.-> S37660
+  S33305 -.-> S37660
+  S33306 -.-> S37660
+  S33307 -.-> S37660
+  S37663 -.-> S37660
+  S37666 -.-> S37660
+  S33303 -.-> S37660
+  S37910 ==> S37660
+  S37660 ==> S0622
+  S0001 --> S37661
+  S0004 --> S37661
+  S35821 -.-> S37661
+  S36372 -.-> S37661
+  S0373 -.-> S37661
+  S37662 -.-> S37661
+  S37661 --> S37662
+  S37384 --> S37662
+  S37382 --> S37662
+  S36660 --> S37662
+  S36820 --> S37662
+  S0030 --> S37662
+  S37385 -.-> S37662
+  S33303 -.-> S37662
+  S33306 -.-> S37662
+  S37663 -.-> S37662
+  S37664 -.-> S37662
+  S37700 --> S37663
+  S37385 --> S37663
+  S33285 --> S37663
+  S0030 --> S37663
+  S0004 --> S37663
+  S0622 -.-> S37663
+  S33284 -.-> S37663
+  S37660 -.-> S37663
+  S37664 -.-> S37663
+  S37381 --> S37664
+  S37384 --> S37664
+  S37661 --> S37664
+  S0030 --> S37664
+  S0004 --> S37664
+  S37662 -.-> S37664
+  S37663 -.-> S37664
+  S33303 -.-> S37664
+  S33306 -.-> S37664
+  S0339 -.-> S37664
+  S0622 -.-> S37664
+  S0001 --> S37665
+  S0004 --> S37665
+  S37661 -.-> S37665
+  S37666 -.-> S37665
+  S33303 -.-> S37665
+  S33306 -.-> S37665
+  S37664 -.-> S37665
+  S0622 -.-> S37665
+  S37661 --> S37666
+  S0004 --> S37666
+  S37660 -.-> S37666
+  S33306 -.-> S37666
+  S37664 -.-> S37666
+  S0622 -.-> S37666
+  S37665 ==> S37666
+  S37666 ==> S33303
+  S0001 --> S37700
+  S0004 --> S37700
+  S0030 --> S37700
+  S37382 --> S37700
+  S37384 --> S37700
+  S36660 --> S37700
+  S36820 --> S37700
+  S37385 -.-> S37700
+  S35821 -.-> S37700
+  S36372 -.-> S37700
+  S33303 -.-> S37700
+  S33421 -.-> S37700
+  S33292 -.-> S37700
+  S37701 -.-> S37700
+  S37702 -.-> S37700
+  S37703 -.-> S37700
+  S0001 --> S37701
+  S0004 --> S37701
+  S0030 --> S37701
+  S0314 --> S37701
+  S37385 --> S37701
+  S37700 --> S37701
+  S0622 -.-> S37701
+  S33281 -.-> S37701
+  S35358 -.-> S37701
+  S33284 -.-> S37701
+  S33303 -.-> S37701
+  S37702 -.-> S37701
+  S37703 -.-> S37701
+  S0001 --> S37702
+  S0004 --> S37702
+  S33286 -.-> S37702
+  S33298 -.-> S37702
+  S33292 -.-> S37702
+  S33421 -.-> S37702
+  S36372 -.-> S37702
+  S37700 -.-> S37702
+  S37703 -.-> S37702
+  S0001 --> S37703
+  S0004 --> S37703
+  S37704 -.-> S37703
+  S37700 -.-> S37703
+  S37701 -.-> S37703
+  S37702 -.-> S37703
+  S35821 -.-> S37703
+  S33421 -.-> S37703
+  S33306 -.-> S37703
+  S0339 -.-> S37703
+  S0622 -.-> S37703
+  S0001 --> S37704
+  S0004 --> S37704
+  S0314 --> S37704
+  S37700 -.-> S37704
+  S37701 -.-> S37704
+  S37702 -.-> S37704
+  S33422 -.-> S37704
+  S33307 -.-> S37704
+  S0623 -.-> S37704
+  S37850 ==> S37704
+  S37704 ==> S0622
+  S0001 --> S37740
+  S0004 --> S37740
+  S0030 --> S37740
+  S35821 --> S37740
+  S36372 --> S37740
+  S36660 --> S37740
+  S37384 --> S37740
+  S37385 -.-> S37740
+  S37741 -.-> S37740
+  S33303 -.-> S37740
+  S35504 -.-> S37740
+  S0001 --> S37741
+  S0004 --> S37741
+  S0030 --> S37741
+  S37385 --> S37741
+  S37740 --> S37741
+  S0622 -.-> S37741
+  S37742 -.-> S37741
+  S35691 -.-> S37741
+  S0001 --> S37742
+  S36660 --> S37742
+  S37381 --> S37742
+  S37384 --> S37742
+  S37740 --> S37742
+  S0622 -.-> S37742
+  S37741 -.-> S37742
+  S37743 -.-> S37742
+  S0001 --> S37743
+  S36330 --> S37743
+  S37381 --> S37743
+  S37742 -.-> S37743
+  S35821 -.-> S37743
+  S37746 -.-> S37743
+  S0001 --> S37744
+  S2303 --> S37744
+  S35820 --> S37744
+  S36660 --> S37744
+  S36820 --> S37744
+  S37382 --> S37744
+  S37742 -.-> S37744
+  S37745 -.-> S37744
+  S0001 --> S37745
+  S2303 --> S37745
+  S35820 --> S37745
+  S36660 --> S37745
+  S36820 --> S37745
+  S37300 --> S37745
+  S37382 --> S37745
+  S37743 -.-> S37745
+  S37744 -.-> S37745
+  S37746 -.-> S37745
+  S0001 --> S37746
+  S0004 --> S37746
+  S0622 -.-> S37746
+  S37743 -.-> S37746
+  S37745 -.-> S37746
+  S37747 -.-> S37746
+  S37742 -.-> S37746
+  S0001 --> S37747
+  S0004 --> S37747
+  S35821 --> S37747
+  S0023 -.-> S37747
+  S0623 -.-> S37747
+  S37741 -.-> S37747
+  S37746 ==> S37747
+  S37747 ==> S0622
+  S0001 --> S37780
+  S0004 --> S37780
+  S0030 --> S37780
+  S35821 --> S37780
+  S37382 --> S37780
+  S37384 --> S37780
+  S36660 --> S37780
+  S36900 --> S37780
+  S37385 -.-> S37780
+  S35504 -.-> S37780
+  S33303 -.-> S37780
+  S33306 -.-> S37780
+  S37781 -.-> S37780
+  S37782 -.-> S37780
+  S0004 --> S37781
+  S37700 --> S37781
+  S37385 --> S37781
+  S34130 --> S37781
+  S33285 --> S37781
+  S0622 -.-> S37781
+  S33281 -.-> S37781
+  S34138 -.-> S37781
+  S37782 -.-> S37781
+  S35511 -.-> S37781
+  S37700 --> S37782
+  S37381 --> S37782
+  S37384 --> S37782
+  S35821 --> S37782
+  S37781 -.-> S37782
+  S37385 -.-> S37782
+  S0622 -.-> S37782
+  S36660 -.-> S37782
+  S37783 -.-> S37782
+  S0001 --> S37783
+  S0004 --> S37783
+  S0337 --> S37783
+  S0336 -.-> S37783
+  S0339 -.-> S37783
+  S37103 -.-> S37783
+  S37782 -.-> S37783
+  S37784 -.-> S37783
+  S37785 -.-> S37783
+  S35821 -.-> S37783
+  S0001 --> S37784
+  S0004 --> S37784
+  S0337 --> S37784
+  S37940 --> S37784
+  S0336 -.-> S37784
+  S0339 -.-> S37784
+  S0338 -.-> S37784
+  S0355 -.-> S37784
+  S37785 -.-> S37784
+  S37782 -.-> S37784
+  S0001 --> S37785
+  S0004 --> S37785
+  S0337 --> S37785
+  S0622 -.-> S37785
+  S37786 -.-> S37785
+  S37783 -.-> S37785
+  S37784 -.-> S37785
+  S37782 -.-> S37785
+  S33306 -.-> S37785
+  S36240 -.-> S37785
+  S0001 --> S37786
+  S0004 --> S37786
+  S0337 --> S37786
+  S34130 --> S37786
+  S37783 -.-> S37786
+  S37784 -.-> S37786
+  S37781 -.-> S37786
+  S33307 -.-> S37786
+  S37785 ==> S37786
+  S37786 ==> S0622
+  S0001 --> S37820
+  S0004 --> S37820
+  S0030 --> S37820
+  S0314 --> S37820
+  S3796 --> S37820
+  S37385 --> S37820
+  S37700 --> S37820
+  S37701 -.-> S37820
+  S0348 -.-> S37820
+  S0622 -.-> S37820
+  S33303 -.-> S37820
+  S35691 -.-> S37820
+  S37702 -.-> S37820
+  S37703 -.-> S37820
+  S0001 --> S37850
+  S0004 --> S37850
+  S37703 -.-> S37850
+  S37851 -.-> S37850
+  S37852 -.-> S37850
+  S37700 -.-> S37850
+  S37701 -.-> S37850
+  S37702 -.-> S37850
+  S35821 -.-> S37850
+  S33421 -.-> S37850
+  S0339 -.-> S37850
+  S0622 -.-> S37850
+  S0001 --> S37851
+  S0004 --> S37851
+  S0314 --> S37851
+  S37704 -.-> S37851
+  S37703 -.-> S37851
+  S37852 -.-> S37851
+  S37701 -.-> S37851
+  S0623 -.-> S37851
+  S35511 -.-> S37851
+  S37850 ==> S37851
+  S37851 ==> S0622
+  S0001 --> S37852
+  S0004 --> S37852
+  S37703 -.-> S37852
+  S37850 -.-> S37852
+  S37851 -.-> S37852
+  S37702 -.-> S37852
+  S35821 -.-> S37852
+  S35511 -.-> S37852
+  S37385 -.-> S37852
+  S0001 --> S37853
+  S0004 --> S37853
+  S35821 --> S37853
+  S37381 --> S37853
+  S37384 --> S37853
+  S36820 --> S37853
+  S37700 -.-> S37853
+  S37701 -.-> S37853
+  S37385 -.-> S37853
+  S37850 -.-> S37853
+  S37852 -.-> S37853
+  S36660 -.-> S37853
+  S0622 -.-> S37853
+  S0001 --> S37880
+  S36330 --> S37880
+  S36780 --> S37880
+  S37381 --> S37880
+  S37743 -.-> S37880
+  S37742 -.-> S37880
+  S35821 -.-> S37880
+  S37881 -.-> S37880
+  S0001 --> S37881
+  S0004 --> S37881
+  S37746 -.-> S37881
+  S37882 -.-> S37881
+  S37883 -.-> S37881
+  S37703 -.-> S37881
+  S0622 -.-> S37881
+  S37880 -.-> S37881
+  S37745 -.-> S37881
+  S0001 --> S37882
+  S0004 --> S37882
+  S35821 --> S37882
+  S37747 -.-> S37882
+  S37746 -.-> S37882
+  S0023 -.-> S37882
+  S0623 -.-> S37882
+  S37703 -.-> S37882
+  S37704 -.-> S37882
+  S37881 ==> S37882
+  S37882 ==> S0622
+  S0001 --> S37883
+  S0004 --> S37883
+  S37746 -.-> S37883
+  S37881 -.-> S37883
+  S37884 -.-> S37883
+  S37742 -.-> S37883
+  S37703 -.-> S37883
+  S0001 --> S37884
+  S0004 --> S37884
+  S37883 --> S37884
+  S37881 -.-> S37884
+  S37882 -.-> S37884
+  S37747 -.-> S37884
+  S37746 -.-> S37884
+  S0004 --> S37910
+  S33303 -.-> S37910
+  S33306 -.-> S37910
+  S37660 -.-> S37910
+  S37666 -.-> S37910
+  S37664 -.-> S37910
+  S37911 -.-> S37910
+  S0622 -.-> S37910
+  S0001 --> S37911
+  S0004 --> S37911
+  S37665 -.-> S37911
+  S37661 -.-> S37911
+  S37912 -.-> S37911
+  S37913 -.-> S37911
+  S37703 -.-> S37911
+  S37746 -.-> S37911
+  S37664 -.-> S37911
+  S0622 -.-> S37911
+  S37661 --> S37912
+  S33285 --> S37912
+  S0004 --> S37912
+  S37666 -.-> S37912
+  S37660 -.-> S37912
+  S37665 -.-> S37912
+  S37913 -.-> S37912
+  S0623 -.-> S37912
+  S37911 ==> S37912
+  S37912 ==> S0622
+  S37385 --> S37913
+  S0004 --> S37913
+  S37666 -.-> S37913
+  S37912 -.-> S37913
+  S37910 -.-> S37913
+  S37665 ==> S37913
+  S37913 ==> S37911
+  S0320 --> S37914
+  S0030 --> S37914
+  S0004 --> S37914
+  S37664 -.-> S37914
+  S37910 -.-> S37914
+  S37911 -.-> S37914
+  S33303 -.-> S37914
+  S37385 -.-> S37914
+  S0339 -.-> S37914
+  S0001 --> S37940
+  S0004 --> S37940
+  S0337 --> S37940
+  S37783 -.-> S37940
+  S0336 -.-> S37940
+  S0339 -.-> S37940
+  S0364 -.-> S37940
+  S37103 -.-> S37940
+  S37170 -.-> S37940
+  S37784 -.-> S37940
+  S37946 -.-> S37940
+  S37782 -.-> S37940
+  S0001 --> S37941
+  S0004 --> S37941
+  S0337 --> S37941
+  S35821 --> S37941
+  S37780 -.-> S37941
+  S37785 -.-> S37941
+  S37786 -.-> S37941
+  S37703 -.-> S37941
+  S37704 -.-> S37941
+  S37665 -.-> S37941
+  S37666 -.-> S37941
+  S37942 -.-> S37941
+  S37943 -.-> S37941
+  S0001 --> S37942
+  S0004 --> S37942
+  S0337 --> S37942
+  S37941 --> S37942
+  S37785 -.-> S37942
+  S37703 -.-> S37942
+  S37746 -.-> S37942
+  S37665 -.-> S37942
+  S37943 -.-> S37942
+  S37944 -.-> S37942
+  S37945 -.-> S37942
+  S37940 -.-> S37942
+  S0622 -.-> S37942
+  S0001 --> S37943
+  S0004 --> S37943
+  S37941 --> S37943
+  S34130 --> S37943
+  S37786 -.-> S37943
+  S37704 -.-> S37943
+  S37944 -.-> S37943
+  S37945 -.-> S37943
+  S37942 ==> S37943
+  S37943 ==> S0622
+  S0001 --> S37944
+  S0004 --> S37944
+  S0337 --> S37944
+  S37941 --> S37944
+  S37786 -.-> S37944
+  S37943 -.-> S37944
+  S37945 -.-> S37944
+  S37785 ==> S37944
+  S37944 ==> S37942
+  S0001 --> S37945
+  S0004 --> S37945
+  S37941 --> S37945
+  S37704 -.-> S37945
+  S37943 -.-> S37945
+  S37944 -.-> S37945
+  S37850 ==> S37945
+  S37945 ==> S37942
+  S0001 --> S37946
+  S0004 --> S37946
+  S37940 --> S37946
+  S37746 -.-> S37946
+  S37747 -.-> S37946
+  S37784 -.-> S37946
+  S37783 -.-> S37946
+  S37942 -.-> S37946
+  S0351 -.-> S37946
+  S0001 --> S37970
+  S0141 --> S37970
+  S0401 --> S37970
+  S37941 --> S37970
+  S0142 -.-> S37970
+  S4221 -.-> S37970
+  S0101 -.-> S37970
+  S0122 -.-> S37970
+  S37942 -.-> S37970
+  S37881 -.-> S37970
+  S0337 -.-> S37970
+  S0001 --> S37971
+  S0004 --> S37971
+  S4223 --> S37971
+  S0401 --> S37971
+  S37970 --> S37971
+  S37881 -.-> S37971
+  S37942 -.-> S37971
+  S37941 -.-> S37971
+  S4221 -.-> S37971
+  S0141 -.-> S37971
+  S0001 --> S37972
+  S0004 --> S37972
+  S37940 --> S37972
+  S37970 --> S37972
+  S37942 -.-> S37972
+  S37946 -.-> S37972
+  S37884 -.-> S37972
+  S37852 -.-> S37972
+  S0337 -.-> S37972
+  S0001 --> S37973
+  S0004 --> S37973
+  S37385 --> S37973
+  S0318 --> S37973
+  S0321 -.-> S37973
+  S37940 -.-> S37973
+  S37942 -.-> S37973
+  S37881 -.-> S37973
+  S37700 -.-> S37973
+  S37972 -.-> S37973
+  S0001 --> S37974
+  S0004 --> S37974
+  S4221 --> S37974
+  S37970 -.-> S37974
+  S37971 -.-> S37974
+  S37942 -.-> S37974
+  S37852 -.-> S37974
+  S0001 --> S37975
+  S0004 --> S37975
+  S37970 --> S37975
+  S37942 -.-> S37975
+  S37941 -.-> S37975
+  S37852 -.-> S37975
+  S0373 -.-> S37975
+  S37971 -.-> S37975
+  S0001 --> S37976
+  S0004 --> S37976
+  S37977 -.-> S37976
+  S37973 -.-> S37976
+  S37942 -.-> S37976
+  S37881 -.-> S37976
+  S37940 -.-> S37976
+  S37700 -.-> S37976
+  S37385 -.-> S37976
+  S0622 -.-> S37976
+  S0321 -.-> S37976
+  S0318 -.-> S37976
+  S0001 --> S37977
+  S0004 --> S37977
+  S37385 --> S37977
+  S37882 -.-> S37977
+  S37973 -.-> S37977
+  S37700 -.-> S37977
+  S0623 -.-> S37977
+  S0023 -.-> S37977
+  S37976 ==> S37977
+  S37977 ==> S0622
+  S0001 --> S38010
+  S0004 --> S38010
+  S37941 --> S38010
+  S37820 --> S38010
+  S37942 -.-> S38010
+  S37700 -.-> S38010
+  S37664 -.-> S38010
+  S37385 -.-> S38010
+  S33303 -.-> S38010
+  S0622 -.-> S38010
+  S38011 -.-> S38010
+  S38012 -.-> S38010
+  S38013 -.-> S38010
+  S38014 -.-> S38010
+  S0001 --> S38011
+  S0004 --> S38011
+  S37941 --> S38011
+  S38010 -.-> S38011
+  S38012 -.-> S38011
+  S38014 -.-> S38011
+  S37942 -.-> S38011
+  S37946 -.-> S38011
+  S37664 -.-> S38011
+  S38015 -.-> S38011
+  S0622 -.-> S38011
+  S0001 --> S38012
+  S0004 --> S38012
+  S37941 --> S38012
+  S37942 -.-> S38012
+  S37943 -.-> S38012
+  S38010 -.-> S38012
+  S38011 -.-> S38012
+  S38013 -.-> S38012
+  S38014 -.-> S38012
+  S38015 -.-> S38012
+  S37946 -.-> S38012
+  S37664 -.-> S38012
+  S0622 -.-> S38012
+  S0001 --> S38013
+  S0004 --> S38013
+  S37941 --> S38013
+  S37820 --> S38013
+  S38010 --> S38013
+  S37943 -.-> S38013
+  S37942 -.-> S38013
+  S38011 -.-> S38013
+  S38014 -.-> S38013
+  S38012 ==> S38013
+  S38013 ==> S0622
+  S0001 --> S38014
+  S0004 --> S38014
+  S0030 --> S38014
+  S37941 --> S38014
+  S38010 --> S38014
+  S38013 -.-> S38014
+  S0622 -.-> S38014
+  S38011 ==> S38014
+  S38014 ==> S38012
+  S0001 --> S38015
+  S0004 --> S38015
+  S0337 --> S38015
+  S37940 --> S38015
+  S37946 -.-> S38015
+  S37783 -.-> S38015
+  S37884 -.-> S38015
+  S38011 -.-> S38015
+  S38012 -.-> S38015
+  S37942 -.-> S38015
+  S0339 -.-> S38015
+  S0001 --> S38016
+  S0004 --> S38016
+  S37661 --> S38016
+  S35821 --> S38016
+  S37941 -.-> S38016
+  S37942 -.-> S38016
+  S38011 -.-> S38016
+  S38012 -.-> S38016
+  S38015 -.-> S38016
+  S37664 -.-> S38016
+  S37743 -.-> S38016
+  S33306 -.-> S38016
+  S0001 --> S38017
+  S0004 --> S38017
+  S37661 --> S38017
+  S37911 -.-> S38017
+  S37941 -.-> S38017
+  S37942 -.-> S38017
+  S38015 -.-> S38017
+  S38016 -.-> S38017
+  S33306 -.-> S38017
+  S0001 --> S38018
+  S0004 --> S38018
+  S0629 --> S38018
+  S37820 --> S38018
+  S0023 -.-> S38018
+  S0622 -.-> S38018
+  S0623 -.-> S38018
+  S0630 -.-> S38018
+  S38019 -.-> S38018
+  S38020 -.-> S38018
+  S38010 -.-> S38018
+  S0001 --> S38019
+  S0004 --> S38019
+  S38018 -.-> S38019
+  S38020 -.-> S38019
+  S38010 -.-> S38019
+  S37700 -.-> S38019
+  S33303 -.-> S38019
+  S0629 -.-> S38019
+  S0023 -.-> S38019
+  S0001 --> S38020
+  S0004 --> S38020
+  S0030 --> S38020
+  S38018 --> S38020
+  S0629 -.-> S38020
+  S38010 -.-> S38020
+  S0622 -.-> S38020
+  S38019 ==> S38020
+  S38020 ==> S0023
+  S37661 --> S38050
+  S0001 --> S38050
+  S0004 --> S38050
+  S37911 -.-> S38050
+  S37664 -.-> S38050
+  S37743 -.-> S38050
+  S38051 -.-> S38050
+  S38052 -.-> S38050
+  S38053 -.-> S38050
+  S37661 --> S38051
+  S0030 --> S38051
+  S38050 --> S38051
+  S0001 --> S38051
+  S0004 --> S38051
+  S37911 -.-> S38051
+  S37665 -.-> S38051
+  S0321 -.-> S38051
+  S33590 -.-> S38051
+  S38054 -.-> S38051
+  S0001 --> S38052
+  S0004 --> S38052
+  S0030 --> S38052
+  S35821 --> S38052
+  S37911 -.-> S38052
+  S37382 -.-> S38052
+  S37384 -.-> S38052
+  S38050 -.-> S38052
+  S38051 -.-> S38052
+  S38053 -.-> S38052
+  S37661 --> S38053
+  S0030 --> S38053
+  S0004 --> S38053
+  S37911 -.-> S38053
+  S37664 -.-> S38053
+  S37914 -.-> S38053
+  S38050 -.-> S38053
+  S38051 -.-> S38053
+  S38054 -.-> S38053
+  S0001 --> S38054
+  S0004 --> S38054
+  S37911 -.-> S38054
+  S38055 -.-> S38054
+  S38056 -.-> S38054
+  S38050 -.-> S38054
+  S38053 -.-> S38054
+  S37665 -.-> S38054
+  S33303 -.-> S38054
+  S0622 -.-> S38054
+  S33285 --> S38055
+  S0004 --> S38055
+  S37912 -.-> S38055
+  S37911 -.-> S38055
+  S38056 -.-> S38055
+  S0623 -.-> S38055
+  S38054 ==> S38055
+  S38055 ==> S0622
+  S37661 --> S38056
+  S0004 --> S38056
+  S37912 -.-> S38056
+  S38050 -.-> S38056
+  S38055 -.-> S38056
+  S37911 ==> S38056
+  S38056 ==> S38054
+  S0001 --> S38090
+  S0004 --> S38090
+  S0318 --> S38090
+  S0319 --> S38090
+  S0321 -.-> S38090
+  S0350 -.-> S38090
+  S0339 -.-> S38090
+  S38092 -.-> S38090
+  S38093 -.-> S38090
+  S0001 --> S38091
+  S0376 -.-> S38091
+  S0317 -.-> S38091
+  S38092 -.-> S38091
+  S0001 --> S38092
+  S0004 --> S38092
+  S0317 --> S38092
+  S0321 --> S38092
+  S0372 --> S38092
+  S0323 --> S38092
+  S37700 --> S38092
+  S38090 --> S38092
+  S38091 --> S38092
+  S0376 -.-> S38092
+  S0318 -.-> S38092
+  S38094 -.-> S38092
+  S37942 -.-> S38092
+  S0001 --> S38093
+  S0004 --> S38093
+  S0317 --> S38093
+  S38090 --> S38093
+  S0339 -.-> S38093
+  S0372 -.-> S38093
+  S0319 -.-> S38093
+  S38095 -.-> S38093
+  S37942 -.-> S38093
+  S0001 --> S38094
+  S0004 --> S38094
+  S38092 --> S38094
+  S38090 -.-> S38094
+  S38091 -.-> S38094
+  S0372 -.-> S38094
+  S0321 -.-> S38094
+  S0001 --> S38095
+  S0004 --> S38095
+  S38093 --> S38095
+  S38090 -.-> S38095
+  S0339 -.-> S38095
+  S0372 -.-> S38095
+  S0001 --> S38096
+  S0004 --> S38096
+  S0337 --> S38096
+  S37941 --> S38096
+  S37942 -.-> S38096
+  S38097 -.-> S38096
+  S37940 -.-> S38096
+  S37883 -.-> S38096
+  S38093 -.-> S38096
+  S0622 -.-> S38096
+  S0001 --> S38097
+  S0004 --> S38097
+  S37941 --> S38097
+  S34130 --> S38097
+  S37942 -.-> S38097
+  S37943 -.-> S38097
+  S37781 -.-> S38097
+  S38220 ==> S38097
+  S38097 ==> S0622
+  S0001 --> S38130
+  S0004 --> S38130
+  S4223 --> S38130
+  S37970 --> S38130
+  S37971 -.-> S38130
+  S37942 -.-> S38130
+  S37941 -.-> S38130
+  S0401 -.-> S38130
+  S37974 -.-> S38130
+  S38131 -.-> S38130
+  S0001 --> S38131
+  S0004 --> S38131
+  S37941 --> S38131
+  S37973 -.-> S38131
+  S37881 -.-> S38131
+  S37942 -.-> S38131
+  S37971 -.-> S38131
+  S38130 -.-> S38131
+  S0318 -.-> S38131
+  S0321 -.-> S38131
+  S0001 --> S38132
+  S0004 --> S38132
+  S0030 --> S38132
+  S37970 --> S38132
+  S37975 -.-> S38132
+  S37977 -.-> S38132
+  S37940 -.-> S38132
+  S37883 -.-> S38132
+  S0339 -.-> S38132
+  S0622 -.-> S38132
+  S37976 -.-> S38132
+  S0001 --> S38160
+  S0004 --> S38160
+  S38052 --> S38160
+  S38051 -.-> S38160
+  S37911 -.-> S38160
+  S38053 -.-> S38160
+  S35821 -.-> S38160
+  S0001 --> S38161
+  S0004 --> S38161
+  S37661 --> S38161
+  S38050 --> S38161
+  S38053 --> S38161
+  S37911 -.-> S38161
+  S38054 -.-> S38161
+  S38051 -.-> S38161
+  S38160 -.-> S38161
+  S0001 --> S38190
+  S0004 --> S38190
+  S38019 -.-> S38190
+  S38191 -.-> S38190
+  S38192 -.-> S38190
+  S38018 -.-> S38190
+  S38020 -.-> S38190
+  S37700 -.-> S38190
+  S0350 -.-> S38190
+  S0023 -.-> S38190
+  S0001 --> S38191
+  S0004 --> S38191
+  S0030 --> S38191
+  S38018 --> S38191
+  S38019 -.-> S38191
+  S38020 -.-> S38191
+  S38192 -.-> S38191
+  S0629 -.-> S38191
+  S0302 -.-> S38191
+  S38190 ==> S38191
+  S38191 ==> S0023
+  S0001 --> S38192
+  S0004 --> S38192
+  S0030 --> S38192
+  S37385 --> S38192
+  S38019 -.-> S38192
+  S38190 -.-> S38192
+  S38191 -.-> S38192
+  S38020 -.-> S38192
+  S0622 -.-> S38192
+  S37942 -.-> S38192
+  S0001 --> S38220
+  S0004 --> S38220
+  S37941 --> S38220
+  S38096 -.-> S38220
+  S37942 -.-> S38220
+  S38221 -.-> S38220
+  S38222 -.-> S38220
+  S37940 -.-> S38220
+  S37883 -.-> S38220
+  S0622 -.-> S38220
+  S0001 --> S38221
+  S0004 --> S38221
+  S37941 --> S38221
+  S34130 --> S38221
+  S38097 -.-> S38221
+  S37943 -.-> S38221
+  S38096 -.-> S38221
+  S38220 ==> S38221
+  S38221 ==> S0622
+  S0001 --> S38222
+  S0004 --> S38222
+  S38090 --> S38222
+  S38093 --> S38222
+  S0319 -.-> S38222
+  S38095 -.-> S38222
+  S38096 -.-> S38222
+  S38220 -.-> S38222
+  S37942 -.-> S38222
+  S0622 -.-> S38222
+  S0001 --> S38250
+  S0004 --> S38250
+  S38016 --> S38250
+  S38017 -.-> S38250
+  S37700 -.-> S38250
+  S38251 -.-> S38250
+  S38252 -.-> S38250
+  S0001 --> S38251
+  S0004 --> S38251
+  S38016 --> S38251
+  S38250 --> S38251
+  S38017 -.-> S38251
+  S38190 -.-> S38251
+  S38252 -.-> S38251
+  S38255 -.-> S38251
+  S37700 -.-> S38251
+  S0001 --> S38252
+  S0004 --> S38252
+  S38250 --> S38252
+  S38251 --> S38252
+  S38190 -.-> S38252
+  S38019 -.-> S38252
+  S37700 -.-> S38252
+  S38016 -.-> S38252
+  S38255 -.-> S38252
+  S0001 --> S38253
+  S2303 --> S38253
+  S38250 --> S38253
+  S38251 -.-> S38253
+  S38252 -.-> S38253
+  S38190 -.-> S38253
+  S36660 -.-> S38253
+  S36820 -.-> S38253
+  S37744 -.-> S38253
+  S37853 -.-> S38253
+  S0001 --> S38254
+  S0004 --> S38254
+  S38016 --> S38254
+  S38251 --> S38254
+  S38250 -.-> S38254
+  S38255 -.-> S38254
+  S38256 -.-> S38254
+  S0001 --> S38255
+  S0004 --> S38255
+  S38016 --> S38255
+  S38251 --> S38255
+  S38190 -.-> S38255
+  S38254 -.-> S38255
+  S38256 -.-> S38255
+  S38257 -.-> S38255
+  S0001 --> S38256
+  S0004 --> S38256
+  S38255 --> S38256
+  S38190 -.-> S38256
+  S38257 -.-> S38256
+  S38254 -.-> S38256
+  S38251 -.-> S38256
+  S38252 -.-> S38256
+  S38253 -.-> S38256
+  S0023 -.-> S38256
+  S0001 --> S38257
+  S0004 --> S38257
+  S38255 --> S38257
+  S38191 -.-> S38257
+  S0023 -.-> S38257
+  S38254 -.-> S38257
+  S38251 -.-> S38257
+  S37700 -.-> S38257
+  S38256 ==> S38257
+  S38257 ==> S38190
+  S0001 --> S38290
+  S0004 --> S38290
+  S0373 --> S38290
+  S38291 -.-> S38290
+  S38190 -.-> S38290
+  S0350 -.-> S38290
+  S0301 -.-> S38290
+  S0302 -.-> S38290
+  S0001 --> S38291
+  S0004 --> S38291
+  S0301 --> S38291
+  S38290 --> S38291
+  S38190 -.-> S38291
+  S38192 -.-> S38291
+  S0350 -.-> S38291
+  S38018 -.-> S38291
+  S37700 -.-> S38291
+  S38293 -.-> S38291
+  S0001 --> S38292
+  S0004 --> S38292
+  S38293 -.-> S38292
+  S38190 -.-> S38292
+  S38291 -.-> S38292
+  S0350 -.-> S38292
+  S38290 -.-> S38292
+  S0001 --> S38293
+  S0004 --> S38293
+  S38290 --> S38293
+  S38291 -.-> S38293
+  S0350 -.-> S38293
+  S38191 -.-> S38293
+  S38292 ==> S38293
+  S38293 ==> S38190
+  S0001 --> S38294
+  S0004 --> S38294
+  S0030 --> S38294
+  S37700 --> S38294
+  S36660 --> S38294
+  S38290 --> S38294
+  S38190 -.-> S38294
+  S38296 -.-> S38294
+  S38297 -.-> S38294
+  S38299 -.-> S38294
+  S37385 -.-> S38294
+  S38018 -.-> S38294
+  S0001 --> S38295
+  S38190 -.-> S38295
+  S38294 -.-> S38295
+  S38296 -.-> S38295
+  S2303 -.-> S38295
+  S0001 --> S38296
+  S0004 --> S38296
+  S0030 --> S38296
+  S37700 --> S38296
+  S36660 --> S38296
+  S38297 -.-> S38296
+  S38298 -.-> S38296
+  S38299 -.-> S38296
+  S38294 -.-> S38296
+  S37701 -.-> S38296
+  S38190 -.-> S38296
+  S0001 --> S38297
+  S0004 --> S38297
+  S38298 -.-> S38297
+  S38299 -.-> S38297
+  S38300 -.-> S38297
+  S38190 -.-> S38297
+  S38296 -.-> S38297
+  S38294 -.-> S38297
+  S38018 -.-> S38297
+  S0023 -.-> S38297
+  S0001 --> S38298
+  S0004 --> S38298
+  S0030 --> S38298
+  S38018 --> S38298
+  S38190 -.-> S38298
+  S38191 -.-> S38298
+  S38296 -.-> S38298
+  S38299 -.-> S38298
+  S38300 -.-> S38298
+  S38297 ==> S38298
+  S38298 ==> S0023
+  S0001 --> S38299
+  S0004 --> S38299
+  S38300 -.-> S38299
+  S38297 -.-> S38299
+  S38298 -.-> S38299
+  S38190 -.-> S38299
+  S38296 -.-> S38299
+  S38294 -.-> S38299
+  S0023 -.-> S38299
+  S0001 --> S38300
+  S0004 --> S38300
+  S38298 -.-> S38300
+  S38190 -.-> S38300
+  S38296 -.-> S38300
+  S38299 ==> S38300
+  S38300 ==> S38297
+  S0001 --> S38330
+  S38016 --> S38330
+  S2303 --> S38330
+  S38331 -.-> S38330
+  S38332 -.-> S38330
+  S38333 -.-> S38330
+  S0001 --> S38331
+  S0004 --> S38331
+  S38330 -.-> S38331
+  S38332 -.-> S38331
+  S38334 -.-> S38331
+  S0001 --> S38332
+  S0004 --> S38332
+  S38331 --> S38332
+  S38330 -.-> S38332
+  S38334 -.-> S38332
+  S38335 -.-> S38332
+  S38016 -.-> S38332
+  S38017 -.-> S38332
+  S37700 -.-> S38332
+  S37384 -.-> S38332
+  S35821 -.-> S38332
+  S0001 --> S38333
+  S0004 --> S38333
+  S2303 --> S38333
+  S38330 --> S38333
+  S38332 -.-> S38333
+  S38334 -.-> S38333
+  S0001 --> S38334
+  S38331 --> S38334
+  S38332 -.-> S38334
+  S38335 -.-> S38334
+  S0001 --> S38335
+  S0004 --> S38335
+  S38331 --> S38335
+  S38332 -.-> S38335
+  S38334 -.-> S38335
+  S38336 -.-> S38335
+  S38190 -.-> S38335
+  S38016 -.-> S38335
+  S37384 -.-> S38335
+  S35821 -.-> S38335
+  S0001 --> S38336
+  S0004 --> S38336
+  S38332 -.-> S38336
+  S38191 -.-> S38336
+  S0023 -.-> S38336
+  S38335 ==> S38336
+  S38336 ==> S38190
+  S0001 --> S38370
+  S38090 --> S38370
+  S38222 --> S38370
+  S38093 -.-> S38370
+  S38371 -.-> S38370
+  S38190 -.-> S38370
+  S0319 -.-> S38370
+  S0622 -.-> S38370
+  S0001 --> S38371
+  S0004 --> S38371
+  S0030 --> S38371
+  S37700 --> S38371
+  S38222 --> S38371
+  S38370 --> S38371
+  S38190 -.-> S38371
+  S38090 -.-> S38371
+  S38192 -.-> S38371
+  S37385 -.-> S38371
+  S0338 -.-> S38371
+  S0350 -.-> S38371
+  S0001 --> S38372
+  S0004 --> S38372
+  S38190 -.-> S38372
+  S37700 -.-> S38372
+  S38016 -.-> S38372
+  S38017 -.-> S38372
+  S0001 --> S38373
+  S0004 --> S38373
+  S0030 --> S38373
+  S38370 --> S38373
+  S38371 -.-> S38373
+  S38372 -.-> S38373
+  S38190 -.-> S38373
+  S38192 -.-> S38373
+  S38090 -.-> S38373
+  S0338 -.-> S38373
+  S37700 -.-> S38373
+  S0001 --> S38410
+  S0004 --> S38410
+  S38255 --> S38410
+  S38257 -.-> S38410
+  S38191 -.-> S38410
+  S38020 -.-> S38410
+  S0023 -.-> S38410
+  S38411 -.-> S38410
+  S38412 -.-> S38410
+  S38256 ==> S38410
+  S38410 ==> S38019
+  S38410 ==> S38190
+  S0001 --> S38411
+  S0004 --> S38411
+  S38255 --> S38411
+  S38256 -.-> S38411
+  S38412 -.-> S38411
+  S38410 -.-> S38411
+  S38414 -.-> S38411
+  S38190 -.-> S38411
+  S37700 -.-> S38411
+  S0001 --> S38412
+  S0004 --> S38412
+  S38255 --> S38412
+  S37700 --> S38412
+  S38410 -.-> S38412
+  S38256 -.-> S38412
+  S38191 -.-> S38412
+  S0023 -.-> S38412
+  S38411 ==> S38412
+  S38412 ==> S38190
+  S0001 --> S38413
+  S0004 --> S38413
+  S38250 --> S38413
+  S38252 --> S38413
+  S38251 -.-> S38413
+  S38190 -.-> S38413
+  S38015 -.-> S38413
+  S38253 -.-> S38413
+  S0001 --> S38414
+  S38255 --> S38414
+  S38256 -.-> S38414
+  S38411 -.-> S38414
+  S38254 -.-> S38414
+  S38251 -.-> S38414
+  S38016 -.-> S38414
+  S0001 --> S38440
+  S0004 --> S38440
+  S38372 -.-> S38440
+  S38190 -.-> S38440
+  S37700 -.-> S38440
+  S38016 -.-> S38440
+  S38017 -.-> S38440
+  S0001 --> S38441
+  S38373 -.-> S38441
+  S38372 -.-> S38441
+  S38090 -.-> S38441
+  S38370 -.-> S38441
+  S0001 --> S38470
+  S0004 --> S38470
+  S0030 --> S38470
+  S37700 --> S38470
+  S37384 --> S38470
+  S35821 --> S38470
+  S36660 --> S38470
+  S38296 -.-> S38470
+  S38471 -.-> S38470
+  S38294 -.-> S38470
+  S38299 -.-> S38470
+  S38190 -.-> S38470
+  S0001 --> S38471
+  S0004 --> S38471
+  S0030 --> S38471
+  S36660 --> S38471
+  S37385 --> S38471
+  S38290 --> S38471
+  S38470 --> S38471
+  S38294 -.-> S38471
+  S38190 -.-> S38471
+  S38296 -.-> S38471
+  S38297 -.-> S38471
+  S38299 -.-> S38471
+  S38018 -.-> S38471
+  S37700 -.-> S38471
+  S37701 -.-> S38471
+  S0001 --> S38500
+  S0004 --> S38500
+  S38331 --> S38500
+  S38332 --> S38500
+  S38252 -.-> S38500
+  S38334 -.-> S38500
+  S38335 -.-> S38500
+  S0001 --> S38501
+  S0004 --> S38501
+  S38335 -.-> S38501
+  S38502 -.-> S38501
+  S38503 -.-> S38501
+  S38190 -.-> S38501
+  S38332 -.-> S38501
+  S38500 -.-> S38501
+  S38252 -.-> S38501
+  S0001 --> S38502
+  S0004 --> S38502
+  S38336 -.-> S38502
+  S38503 -.-> S38502
+  S38191 -.-> S38502
+  S0023 -.-> S38502
+  S38501 ==> S38502
+  S38502 ==> S38190
+  S0001 --> S38503
+  S0004 --> S38503
+  S38336 -.-> S38503
+  S38502 -.-> S38503
+  S38335 ==> S38503
+  S38503 ==> S38501
+  S0001 --> S38600
+  S38250 -.-> S38600
+  S38501 -.-> S38600
+  S38502 -.-> S38600
+  S38601 -.-> S38600
+  S38604 -.-> S38600
+  S0001 --> S38601
+  S0004 --> S38601
+  S38501 -.-> S38601
+  S38502 -.-> S38601
+  S38600 -.-> S38601
+  S38602 -.-> S38601
+  S38603 -.-> S38601
+  S38610 -.-> S38601
+  S38612 -.-> S38601
+  S38190 -.-> S38601
+  S0001 --> S38602
+  S0004 --> S38602
+  S38600 --> S38602
+  S38502 -.-> S38602
+  S38603 -.-> S38602
+  S38191 -.-> S38602
+  S0023 -.-> S38602
+  S38601 ==> S38602
+  S38602 ==> S38190
+  S0001 --> S38603
+  S0004 --> S38603
+  S38503 -.-> S38603
+  S38600 -.-> S38603
+  S38602 -.-> S38603
+  S38501 ==> S38603
+  S38603 ==> S38601
+  S0001 --> S38604
+  S38600 --> S38604
+  S38332 -.-> S38604
+  S38252 -.-> S38604
+  S38250 -.-> S38604
+  S38331 -.-> S38604
+  S38605 -.-> S38604
+  S38607 -.-> S38604
+  S38601 -.-> S38604
+  S0001 --> S38605
+  S38820 --> S38605
+  S38331 --> S38605
+  S38334 --> S38605
+  S38330 -.-> S38605
+  S38606 -.-> S38605
+  S38607 -.-> S38605
+  S38609 -.-> S38605
+  S38253 -.-> S38605
+  S0001 --> S38606
+  S38331 --> S38606
+  S38605 --> S38606
+  S38330 -.-> S38606
+  S38334 -.-> S38606
+  S38607 -.-> S38606
+  S38500 -.-> S38606
+  S0001 --> S38607
+  S0004 --> S38607
+  S38820 --> S38607
+  S38331 --> S38607
+  S38500 --> S38607
+  S38334 --> S38607
+  S38332 -.-> S38607
+  S38606 -.-> S38607
+  S38609 -.-> S38607
+  S38613 -.-> S38607
+  S38252 -.-> S38607
+  S0001 --> S38608
+  S38600 --> S38608
+  S0005 -.-> S38608
+  S0010 -.-> S38608
+  S0011 -.-> S38608
+  S38332 -.-> S38608
+  S38604 -.-> S38608
+  S38607 -.-> S38608
+  S38601 -.-> S38608
+  S38610 -.-> S38608
+  S38613 -.-> S38608
+  S0001 --> S38609
+  S0004 --> S38609
+  S38600 --> S38609
+  S38605 --> S38609
+  S38607 --> S38609
+  S38251 -.-> S38609
+  S38252 -.-> S38609
+  S38332 -.-> S38609
+  S38601 -.-> S38609
+  S38613 -.-> S38609
+  S0001 --> S38610
+  S0004 --> S38610
+  S38601 -.-> S38610
+  S38611 -.-> S38610
+  S38612 -.-> S38610
+  S38613 -.-> S38610
+  S38614 -.-> S38610
+  S38299 -.-> S38610
+  S38300 -.-> S38610
+  S38298 -.-> S38610
+  S38501 -.-> S38610
+  S0001 --> S38611
+  S0004 --> S38611
+  S38600 --> S38611
+  S38300 -.-> S38611
+  S38298 -.-> S38611
+  S38602 -.-> S38611
+  S0023 -.-> S38611
+  S38610 ==> S38611
+  S38611 ==> S38299
+  S0001 --> S38612
+  S0004 --> S38612
+  S38602 --> S38612
+  S38190 -.-> S38612
+  S38603 -.-> S38612
+  S38611 -.-> S38612
+  S38601 ==> S38612
+  S38612 ==> S38610
+  S0001 --> S38613
+  S0004 --> S38613
+  S38607 -.-> S38613
+  S38609 -.-> S38613
+  S38610 -.-> S38613
+  S38614 -.-> S38613
+  S38608 -.-> S38613
+  S38332 -.-> S38613
+  S0001 --> S38614
+  S0004 --> S38614
+  S38820 --> S38614
+  S38331 --> S38614
+  S38607 -.-> S38614
+  S38609 -.-> S38614
+  S38611 -.-> S38614
+  S38613 ==> S38614
+  S38614 ==> S38610
+  S0001 --> S38640
+  S0004 --> S38640
+  S38501 -.-> S38640
+  S38502 -.-> S38640
+  S38250 -.-> S38640
+  S38253 -.-> S38640
+  S38332 -.-> S38640
+  S0001 --> S38641
+  S0004 --> S38641
+  S38190 -.-> S38641
+  S38251 -.-> S38641
+  S38290 -.-> S38641
+  S37700 -.-> S38641
+  S0001 --> S38642
+  S0004 --> S38642
+  S38330 -.-> S38642
+  S38251 -.-> S38642
+  S38331 -.-> S38642
+  S38253 -.-> S38642
+  S0001 --> S38643
+  S0004 --> S38643
+  S0030 --> S38643
+  S38253 -.-> S38643
+  S38330 -.-> S38643
+  S38332 -.-> S38643
+  S38252 -.-> S38643
+  S0001 --> S38644
+  S0004 --> S38644
+  S38414 -.-> S38644
+  S38256 -.-> S38644
+  S38411 -.-> S38644
+  S38251 -.-> S38644
+  S0001 --> S38645
+  S0004 --> S38645
+  S38250 -.-> S38645
+  S38251 -.-> S38645
+  S38252 -.-> S38645
+  S38253 -.-> S38645
+  S38332 -.-> S38645
+  S38501 -.-> S38645
+  S38646 -.-> S38645
+  S0001 --> S38646
+  S0004 --> S38646
+  S38190 -.-> S38646
+  S38501 -.-> S38646
+  S38645 -.-> S38646
+  S38644 -.-> S38646
+  S38643 -.-> S38646
+  S38256 -.-> S38646
+  S38411 -.-> S38646
+  S38251 -.-> S38646
+  S0001 --> S38647
+  S0004 --> S38647
+  S38191 -.-> S38647
+  S0023 -.-> S38647
+  S38502 -.-> S38647
+  S38646 ==> S38647
+  S38647 ==> S38190
+  S0001 --> S38680
+  S0004 --> S38680
+  S0141 --> S38680
+  S38501 -.-> S38680
+  S38502 -.-> S38680
+  S38190 -.-> S38680
+  S0316 -.-> S38680
+  S38681 -.-> S38680
+  S38684 -.-> S38680
+  S0001 --> S38681
+  S0141 --> S38681
+  S38680 -.-> S38681
+  S38501 -.-> S38681
+  S38335 -.-> S38681
+  S0142 -.-> S38681
+  S4221 -.-> S38681
+  S38190 -.-> S38681
+  S0001 --> S38682
+  S0004 --> S38682
+  S0316 --> S38682
+  S38680 -.-> S38682
+  S38683 -.-> S38682
+  S38684 -.-> S38682
+  S4221 -.-> S38682
+  S0136 -.-> S38682
+  S0122 -.-> S38682
+  S38501 -.-> S38682
+  S38414 -.-> S38682
+  S0001 --> S38683
+  S0004 --> S38683
+  S38250 -.-> S38683
+  S38251 -.-> S38683
+  S38252 -.-> S38683
+  S38331 -.-> S38683
+  S38332 -.-> S38683
+  S38500 -.-> S38683
+  S38682 -.-> S38683
+  S38684 -.-> S38683
+  S38501 -.-> S38683
+  S38255 -.-> S38683
+  S38256 -.-> S38683
+  S0001 --> S38684
+  S0004 --> S38684
+  S38680 -.-> S38684
+  S38682 -.-> S38684
+  S38683 -.-> S38684
+  S38251 -.-> S38684
+  S38501 -.-> S38684
+  S38190 -.-> S38684
+  S0001 --> S38685
+  S0004 --> S38685
+  S38501 -.-> S38685
+  S38502 -.-> S38685
+  S38686 -.-> S38685
+  S38687 -.-> S38685
+  S38297 -.-> S38685
+  S38298 -.-> S38685
+  S38680 -.-> S38685
+  S38681 -.-> S38685
+  S38683 -.-> S38685
+  S0023 -.-> S38685
+  S0001 --> S38686
+  S0004 --> S38686
+  S38298 -.-> S38686
+  S38502 -.-> S38686
+  S38190 -.-> S38686
+  S0023 -.-> S38686
+  S38687 -.-> S38686
+  S38685 ==> S38686
+  S38686 ==> S38297
+  S0001 --> S38687
+  S0004 --> S38687
+  S38502 -.-> S38687
+  S38503 -.-> S38687
+  S38680 -.-> S38687
+  S38686 -.-> S38687
+  S38190 -.-> S38687
+  S38297 -.-> S38687
+  S38501 ==> S38687
+  S38687 ==> S38685
+  S0001 --> S38720
+  S0004 --> S38720
+  S37700 --> S38720
+  S37384 --> S38720
+  S38501 -.-> S38720
+  S38502 -.-> S38720
+  S38335 -.-> S38720
+  S37703 -.-> S38720
+  S36820 -.-> S38720
+  S2303 -.-> S38720
+  S38190 -.-> S38720
+  S0001 --> S38721
+  S0004 --> S38721
+  S38502 -.-> S38721
+  S38723 -.-> S38721
+  S38725 -.-> S38721
+  S38726 -.-> S38721
+  S37385 -.-> S38721
+  S38720 -.-> S38721
+  S38501 -.-> S38721
+  S38190 -.-> S38721
+  S0001 --> S38722
+  S0004 --> S38722
+  S38331 --> S38722
+  S38332 --> S38722
+  S38500 --> S38722
+  S38501 -.-> S38722
+  S38335 -.-> S38722
+  S38251 -.-> S38722
+  S38414 -.-> S38722
+  S0373 -.-> S38722
+  S38330 -.-> S38722
+  S38724 -.-> S38722
+  S0001 --> S38723
+  S0004 --> S38723
+  S0030 --> S38723
+  S38501 -.-> S38723
+  S38721 -.-> S38723
+  S38720 -.-> S38723
+  S38724 -.-> S38723
+  S0336 -.-> S38723
+  S0337 -.-> S38723
+  S0338 -.-> S38723
+  S0339 -.-> S38723
+  S0321 -.-> S38723
+  S0325 -.-> S38723
+  S37385 -.-> S38723
+  S0001 --> S38724
+  S0004 --> S38724
+  S38331 --> S38724
+  S38332 --> S38724
+  S38500 --> S38724
+  S38373 -.-> S38724
+  S38441 -.-> S38724
+  S38370 -.-> S38724
+  S38371 -.-> S38724
+  S38090 -.-> S38724
+  S38222 -.-> S38724
+  S0319 -.-> S38724
+  S38190 -.-> S38724
+  S38501 -.-> S38724
+  S38722 -.-> S38724
+  S0001 --> S38725
+  S0004 --> S38725
+  S38726 -.-> S38725
+  S38190 -.-> S38725
+  S38501 -.-> S38725
+  S38721 -.-> S38725
+  S38720 -.-> S38725
+  S37703 -.-> S38725
+  S37704 -.-> S38725
+  S0336 -.-> S38725
+  S0337 -.-> S38725
+  S37384 -.-> S38725
+  S37700 -.-> S38725
+  S0001 --> S38726
+  S0004 --> S38726
+  S38191 -.-> S38726
+  S0023 -.-> S38726
+  S38720 -.-> S38726
+  S38721 -.-> S38726
+  S38502 -.-> S38726
+  S37704 -.-> S38726
+  S38725 ==> S38726
+  S38726 ==> S38190
+  S0001 --> S38760
+  S0004 --> S38760
+  S37700 --> S38760
+  S37382 --> S38760
+  S37384 --> S38760
+  S38720 -.-> S38760
+  S38501 -.-> S38760
+  S38335 -.-> S38760
+  S38721 -.-> S38760
+  S38725 -.-> S38760
+  S36820 -.-> S38760
+  S2303 -.-> S38760
+  S0001 --> S38761
+  S0004 --> S38761
+  S38763 -.-> S38761
+  S38762 -.-> S38761
+  S38725 -.-> S38761
+  S38726 -.-> S38761
+  S38190 -.-> S38761
+  S37700 -.-> S38761
+  S37703 -.-> S38761
+  S37704 -.-> S38761
+  S38721 -.-> S38761
+  S0001 --> S38762
+  S0004 --> S38762
+  S38761 -.-> S38762
+  S38763 -.-> S38762
+  S38725 -.-> S38762
+  S38726 -.-> S38762
+  S37703 -.-> S38762
+  S38720 -.-> S38762
+  S38760 -.-> S38762
+  S0001 --> S38763
+  S0004 --> S38763
+  S38762 -.-> S38763
+  S38725 -.-> S38763
+  S38726 -.-> S38763
+  S37704 -.-> S38763
+  S38191 -.-> S38763
+  S0023 -.-> S38763
+  S38761 ==> S38763
+  S38763 ==> S38190
+  S0001 --> S38820
+  S38600 --> S38820
+  S38604 -.-> S38820
+  S38332 -.-> S38820
+  S38252 -.-> S38820
+  S38250 -.-> S38820
+  S38331 -.-> S38820
+  S38605 -.-> S38820
+  S38607 -.-> S38820
+  S38614 -.-> S38820
+  S38601 -.-> S38820
+  S0001 --> S38850
+  S0004 --> S38850
+  S38641 -.-> S38850
+  S38190 -.-> S38850
+  S38251 -.-> S38850
+  S38646 -.-> S38850
+  S38645 -.-> S38850
+  S38721 -.-> S38850
+  S0350 -.-> S38850
+  S0366 -.-> S38850
+  S0368 -.-> S38850
+  S0339 -.-> S38850
+  S0001 --> S38851
+  S0004 --> S38851
+  S0030 --> S38851
+  S38643 -.-> S38851
+  S38253 -.-> S38851
+  S38330 -.-> S38851
+  S38332 -.-> S38851
+  S38252 -.-> S38851
+  S0001 --> S38940
+  S0004 --> S38940
+  S38645 -.-> S38940
+  S38646 -.-> S38940
+  S38941 -.-> S38940
+  S38942 -.-> S38940
+  S38945 -.-> S38940
+  S38947 -.-> S38940
+  S0001 --> S38941
+  S0004 --> S38941
+  S0030 --> S38941
+  S38940 --> S38941
+  S38645 -.-> S38941
+  S38646 -.-> S38941
+  S38942 -.-> S38941
+  S38945 -.-> S38941
+  S0001 --> S38942
+  S0004 --> S38942
+  S38940 --> S38942
+  S38941 --> S38942
+  S38646 -.-> S38942
+  S38647 -.-> S38942
+  S38645 -.-> S38942
+  S38190 -.-> S38942
+  S0001 --> S38943
+  S38645 -.-> S38943
+  S38944 -.-> S38943
+  S38945 -.-> S38943
+  S38642 -.-> S38943
+  S38943 -.-> S38944
+  S38945 -.-> S38944
+  S38946 -.-> S38944
+  S38948 -.-> S38944
+  S0001 --> S38945
+  S0004 --> S38945
+  S38940 --> S38945
+  S38943 --> S38945
+  S38944 --> S38945
+  S38645 -.-> S38945
+  S38646 -.-> S38945
+  S38941 -.-> S38945
+  S38946 -.-> S38945
+  S38947 -.-> S38945
+  S0001 --> S38946
+  S0004 --> S38946
+  S38940 --> S38946
+  S38944 --> S38946
+  S38645 -.-> S38946
+  S38945 -.-> S38946
+  S38947 -.-> S38946
+  S38948 -.-> S38946
+  S0001 --> S38947
+  S0004 --> S38947
+  S38940 --> S38947
+  S38941 -.-> S38947
+  S38942 -.-> S38947
+  S38945 -.-> S38947
+  S38946 -.-> S38947
+  S38948 -.-> S38947
+  S38646 -.-> S38947
+  S38944 -.-> S38948
+  S38945 -.-> S38948
+  S38946 -.-> S38948
+  S38947 -.-> S38948
+  S0001 --> S38980
+  S0004 --> S38980
+  S38761 -.-> S38980
+  S38762 -.-> S38980
+  S38763 -.-> S38980
+  S38981 -.-> S38980
+  S38982 -.-> S38980
+  S38983 -.-> S38980
+  S38190 -.-> S38980
+  S38609 -.-> S38980
+  S38683 -.-> S38980
+  S0001 --> S38981
+  S0004 --> S38981
+  S38761 -.-> S38981
+  S38763 -.-> S38981
+  S38982 -.-> S38981
+  S38983 -.-> S38981
+  S38191 -.-> S38981
+  S0023 -.-> S38981
+  S38980 ==> S38981
+  S38981 ==> S38190
+  S0001 --> S38982
+  S0004 --> S38982
+  S38762 -.-> S38982
+  S38980 -.-> S38982
+  S38983 -.-> S38982
+  S38984 -.-> S38982
+  S38985 -.-> S38982
+  S38986 -.-> S38982
+  S37853 -.-> S38982
+  S37852 -.-> S38982
+  S0001 --> S38983
+  S0004 --> S38983
+  S38600 --> S38983
+  S38763 -.-> S38983
+  S38981 -.-> S38983
+  S38762 -.-> S38983
+  S39100 ==> S38983
+  S38983 ==> S38980
+  S0001 --> S38984
+  S0004 --> S38984
+  S35821 --> S38984
+  S38680 --> S38984
+  S38682 -.-> S38984
+  S38609 -.-> S38984
+  S38760 -.-> S38984
+  S37700 -.-> S38984
+  S38982 -.-> S38984
+  S38985 -.-> S38984
+  S38986 -.-> S38984
+  S0001 --> S38985
+  S0004 --> S38985
+  S38600 --> S38985
+  S38680 --> S38985
+  S38984 -.-> S38985
+  S38986 -.-> S38985
+  S38982 -.-> S38985
+  S38608 -.-> S38985
+  S38609 -.-> S38985
+  S37702 -.-> S38985
+  S0001 --> S38986
+  S0004 --> S38986
+  S35821 --> S38986
+  S37381 --> S38986
+  S37384 --> S38986
+  S36820 --> S38986
+  S37852 --> S38986
+  S37853 --> S38986
+  S38984 -.-> S38986
+  S38985 -.-> S38986
+  S38982 -.-> S38986
+  S38760 -.-> S38986
+  S37700 -.-> S38986
+  S38682 -.-> S38986
+  S0001 --> S39020
+  S0004 --> S39020
+  S38642 -.-> S39020
+  S38330 -.-> S39020
+  S38645 -.-> S39020
+  S38646 -.-> S39020
+  S38850 -.-> S39020
+  S38251 -.-> S39020
+  S38252 -.-> S39020
+  S0001 --> S39021
+  S0004 --> S39021
+  S38250 -.-> S39021
+  S38252 -.-> S39021
+  S38253 -.-> S39021
+  S38334 -.-> S39021
+  S38605 -.-> S39021
+  S38642 -.-> S39021
+  S38645 -.-> S39021
+  S38820 -.-> S39021
+  S38851 -.-> S39021
+  S39020 -.-> S39021
+  S0001 --> S39022
+  S0004 --> S39022
+  S0030 --> S39022
+  S38851 -.-> S39022
+  S38643 -.-> S39022
+  S38646 -.-> S39022
+  S38252 -.-> S39022
+  S38332 -.-> S39022
+  S39020 -.-> S39022
+  S39021 -.-> S39022
+  S0001 --> S39023
+  S0004 --> S39023
+  S37700 -.-> S39023
+  S38646 -.-> S39023
+  S38647 -.-> S39023
+  S38850 -.-> S39023
+  S39024 -.-> S39023
+  S39025 -.-> S39023
+  S0001 --> S39024
+  S0004 --> S39024
+  S38646 -.-> S39024
+  S38647 -.-> S39024
+  S38190 -.-> S39024
+  S39020 -.-> S39024
+  S39021 -.-> S39024
+  S39022 -.-> S39024
+  S39023 -.-> S39024
+  S39025 -.-> S39024
+  S39026 -.-> S39024
+  S38850 -.-> S39024
+  S0001 --> S39025
+  S0004 --> S39025
+  S38646 -.-> S39025
+  S38647 -.-> S39025
+  S38191 -.-> S39025
+  S39026 -.-> S39025
+  S39023 -.-> S39025
+  S39024 ==> S39025
+  S39025 ==> S38190
+  S0001 --> S39026
+  S0004 --> S39026
+  S39025 -.-> S39026
+  S38647 -.-> S39026
+  S38850 -.-> S39026
+  S38646 ==> S39026
+  S39026 ==> S39024
+  S0001 --> S39060
+  S0004 --> S39060
+  S0032 --> S39060
+  S38331 -.-> S39060
+  S38332 -.-> S39060
+  S38500 -.-> S39060
+  S39061 -.-> S39060
+  S39063 -.-> S39060
+  S39064 -.-> S39060
+  S0001 --> S39061
+  S0004 --> S39061
+  S38645 -.-> S39061
+  S0134 -.-> S39061
+  S0109 -.-> S39061
+  S0182 -.-> S39061
+  S39060 -.-> S39061
+  S38331 -.-> S39061
+  S0001 --> S39062
+  S38331 --> S39062
+  S38332 -.-> S39062
+  S38334 -.-> S39062
+  S38500 -.-> S39062
+  S38605 -.-> S39062
+  S38608 -.-> S39062
+  S39060 -.-> S39062
+  S39063 -.-> S39062
+  S0001 --> S39063
+  S0004 --> S39063
+  S39060 --> S39063
+  S38190 -.-> S39063
+  S38297 -.-> S39063
+  S38299 -.-> S39063
+  S38721 -.-> S39063
+  S38761 -.-> S39063
+  S38608 -.-> S39063
+  S39064 -.-> S39063
+  S39065 -.-> S39063
+  S0001 --> S39064
+  S0004 --> S39064
+  S39060 --> S39064
+  S39062 --> S39064
+  S39063 -.-> S39064
+  S0006 -.-> S39064
+  S0023 -.-> S39064
+  S38190 -.-> S39064
+  S0001 --> S39065
+  S0004 --> S39065
+  S39066 -.-> S39065
+  S39063 -.-> S39065
+  S39060 -.-> S39065
+  S38190 -.-> S39065
+  S38192 -.-> S39065
+  S0350 -.-> S39065
+  S0001 --> S39066
+  S0004 --> S39066
+  S39060 --> S39066
+  S39063 --> S39066
+  S37700 --> S39066
+  S38191 -.-> S39066
+  S0023 -.-> S39066
+  S38192 -.-> S39066
+  S38296 -.-> S39066
+  S39065 ==> S39066
+  S39066 ==> S38190
+  S0001 --> S39100
+  S0004 --> S39100
+  S38982 -.-> S39100
+  S38980 -.-> S39100
+  S38983 -.-> S39100
+  S39101 -.-> S39100
+  S38762 -.-> S39100
+  S38984 -.-> S39100
+  S38985 -.-> S39100
+  S38986 -.-> S39100
+  S37852 -.-> S39100
+  S0001 --> S39101
+  S0004 --> S39101
+  S38600 --> S39101
+  S38983 -.-> S39101
+  S38981 -.-> S39101
+  S38763 -.-> S39101
+  S38982 -.-> S39101
+  S39100 ==> S39101
+  S39101 ==> S38980
+  S0001 --> S39220
+  S38251 -.-> S39220
+  S38330 -.-> S39220
+  S38850 -.-> S39220
+  S39020 -.-> S39220
+  S39221 -.-> S39220
+  S39222 -.-> S39220
+  S39220 --> S39221
+  S39020 --> S39221
+  S38642 --> S39221
+  S38330 --> S39221
+  S38250 -.-> S39221
+  S39021 -.-> S39221
+  S39222 -.-> S39221
+  S38251 --> S39222
+  S39221 --> S39222
+  S39220 --> S39222
+  S38850 -.-> S39222
+  S39020 -.-> S39222
+  S39021 -.-> S39222
+  S39024 -.-> S39222
+  S38645 -.-> S39222
+  S38980 -.-> S39222
+  S39223 -.-> S39222
+  S0001 --> S39223
+  S0004 --> S39223
+  S39222 -.-> S39223
+  S39224 -.-> S39223
+  S38646 -.-> S39223
+  S38647 -.-> S39223
+  S39024 -.-> S39223
+  S38190 -.-> S39223
+  S38721 -.-> S39223
+  S38645 -.-> S39223
+  S39222 --> S39224
+  S38647 -.-> S39224
+  S38191 -.-> S39224
+  S39024 -.-> S39224
+  S39025 -.-> S39224
+  S39223 ==> S39224
+  S39224 ==> S38646
+  S39224 ==> S38190
+  S39224 ==> S0023
+  S0001 --> S39260
+  S0004 --> S39260
+  S38760 --> S39260
+  S37700 -.-> S39260
+  S38190 -.-> S39260
+  S38721 -.-> S39260
+  S39261 -.-> S39260
+  S39265 -.-> S39260
+  S0001 --> S39261
+  S0004 --> S39261
+  S38190 -.-> S39261
+  S39260 -.-> S39261
+  S39262 -.-> S39261
+  S39263 -.-> S39261
+  S39264 -.-> S39261
+  S39265 -.-> S39261
+  S39266 -.-> S39261
+  S39268 -.-> S39261
+  S39064 -.-> S39261
+  S0023 -.-> S39261
+  S0001 --> S39262
+  S0004 --> S39262
+  S0300 --> S39262
+  S0335 --> S39262
+  S39261 -.-> S39262
+  S39267 -.-> S39262
+  S39268 -.-> S39262
+  S38190 -.-> S39262
+  S0001 --> S39263
+  S0004 --> S39263
+  S38191 -.-> S39263
+  S39264 -.-> S39263
+  S0023 -.-> S39263
+  S39261 ==> S39263
+  S39263 ==> S38190
+  S0001 --> S39264
+  S0004 --> S39264
+  S0302 --> S39264
+  S39263 -.-> S39264
+  S38190 -.-> S39264
+  S38191 -.-> S39264
+  S39064 -.-> S39264
+  S0006 -.-> S39264
+  S39261 ==> S39264
+  S39264 ==> S0023
+  S0001 --> S39265
+  S0004 --> S39265
+  S0030 --> S39265
+  S0301 --> S39265
+  S38760 --> S39265
+  S39260 --> S39265
+  S39261 -.-> S39265
+  S39266 -.-> S39265
+  S0338 -.-> S39265
+  S0350 -.-> S39265
+  S37385 -.-> S39265
+  S0001 --> S39266
+  S0004 --> S39266
+  S0301 --> S39266
+  S0350 --> S39266
+  S39261 -.-> S39266
+  S39265 -.-> S39266
+  S0338 -.-> S39266
+  S0339 -.-> S39266
+  S0001 --> S39267
+  S0004 --> S39267
+  S0300 --> S39267
+  S39260 -.-> S39267
+  S39261 -.-> S39267
+  S39262 -.-> S39267
+  S39268 -.-> S39267
+  S0001 --> S39268
+  S0004 --> S39268
+  S0300 --> S39268
+  S0335 --> S39268
+  S39260 -.-> S39268
+  S39261 -.-> S39268
+  S39262 -.-> S39268
+  S39267 -.-> S39268
+  S38724 -.-> S39268
+  S38190 -.-> S39268
+  S0001 --> S39330
+  S0004 --> S39330
+  S0300 --> S39330
+  S39267 -.-> S39330
+  S39260 -.-> S39330
+  S39261 -.-> S39330
+  S39262 -.-> S39330
+  S39268 -.-> S39330
+  S0302 -.-> S39330
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

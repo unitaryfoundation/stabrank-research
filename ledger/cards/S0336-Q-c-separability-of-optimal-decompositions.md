@@ -33,3 +33,4 @@ Is there $c>0$ such that every optimal decomposition of $\psi_{a,b}=W_a\otimes W
 - 2026-10-02 card created from the private note quadratic_weight2.tex and Note 6i, Remark 8.
 - 2026-10-03 the implication to [[S0338]] is carded as [[S0355]] (via [[S0337]], [[S0320]]).
 - 2026-10-03 qualification of the Description's data: at $a=3$ the $\frac13$-separability is forced for every $b\ge3$ ([[S0364]]) and the value $1/3$ at $(3,3)$ and $(3,6)$ is forced by the cap ([[S0363]], [[S0365]]), so the $(3,3)$ and $(3,4)$ data are not evidence. The informative fixed-$a$ form is [[S0368]]. The hypothesis of [[S0337]] is used only through differences of $\gamma$.
+- 2026-11-23 rounds 57-59 adoption: round 57 card [[S37784]] shows the c-separability route contradicts the product conjecture (S0336 and S0339 cannot both hold).
