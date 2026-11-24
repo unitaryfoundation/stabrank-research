@@ -3,7 +3,7 @@ id: S36240
 aliases: [S36240]
 kind: proposition
 title: group moves on W products, corrected - an abelian Pauli group whose nonidentity X-parts have two ones on a nonempty P inside one block kills every wrong-sign eigenvector at the cost of |P| coordinates; rank H <= |P| - 1
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-22
 round: attacks/round54-second-layer
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S36172, S33193, S35821, S36171, S36173]
 proofs: [attacks/round54-second-layer/12-past-three-quarters.md, attacks/round54-second-layer/14-referee-12.md]
-referees: []
+referees: [attacks/round54-second-layer/referee-S36240.md]
 superseded_by:
 tags: [W-state, product, lower-bound, row-step, technique]
 lean:
@@ -37,3 +37,4 @@ Corrects [[S36172]], whose rank clause is false in the degenerate case $P=\empty
 
 - 2026-11-22 created in round 54 (wave 2) by referee A of line 12 (file 14), correcting S36172 (rank clause at $P=\emptyset$). If adopted, set `superseded_by: S36240` on S36172.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); proved; no independent referee yet.
+- 2026-11-24 independent referee (`attacks/round54-second-layer/referee-S36240.md`): Correct. Both clauses re-derived; status refereed. Remark R1: [[S0373]](1) covers the slices $\langle0_P|$ but not, as written, a projector $\frac12(I\pm g)$ for a general Pauli $g$; that standard fact is proved in Section 2.3 of the report.

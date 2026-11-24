@@ -438,7 +438,7 @@ graph LR
   S1122["S1122 for n ≥ 466 every decomposition of 1_{Lambda_2} with all piece depths ≤ 2 has more than n terms; so chi(D^n_2) ≤ n forces depth ≥ 3 (≥ 4 if real)"]:::refereed
   S1123["S1123 an energy law sum_l delta_l^2 ≤ C n^alpha M^(1+theta) with alpha + theta ‹ 1 inside optimal second-layer spans implies chi(D^n_2) superlinear"]:::refereed
   S1124["S1124 Q - energy law at the second layer - is sum_l delta_l^2 ≤ C n^alpha M^(1+theta) with alpha + theta ‹ 1 for some decomposition inside every optimal span of 1_{Lambda_2}"]:::open
-  S1125["S1125 the second Dicke layer has superlinear exact rank - chi(D^n_2) ≥ n^(1+epsilon) for some epsilon › 0 and all large n"]:::proved
+  S1125["S1125 the second Dicke layer has superlinear exact rank - chi(D^n_2) ≥ n^(1+epsilon) for some epsilon › 0 and all large n"]:::refereed
   S1140["S1140 the record tiles of S0312 at layers 4, 5, 6 are lattice-deep - e_min = 4, 4, 6 (tile spans G16, G36 rigid with e_min 2)"]:::refereed
   S1141["S1141 gadget lemma - if V = V_0 + V_R with V_R supported in a flat R and V_0 off R, then e_min(V,t) ≥ e_min(V_R, t 1_R)"]:::refereed
   S1142["S1142 depth is nearly free at every layer - spans containing 1_{Lambda_k} with e_min ≥ 2L+2 and dimension chi(D^n_k) + O_k(n^(k-1)) + 4L + 2"]:::refereed
@@ -1910,8 +1910,8 @@ graph LR
   S32862["S32862 admissible maps of delta_{n,2} - restrictions, every odd cut, every X-projection keep rank about n/2"]:::refereed
   S32863["S32863 low-dimensional terms are rare - sum over terms of 2^(-dim span) ≤ r - ceil(n/2) + 1 + r 2^(2-n) for every decomposition of delta_{n,2}"]:::refereed
   S32865["S32865 W-stability - near-optimal decompositions of W_m (excess K) contain linearly many terms of bounded support dimension"]:::open
-  S32866["S32866 chi(D^n_2) - n/2 tends to infinity"]:::open
-  S32867["S32867 R2 - liminf chi(D^n_2)/n › 1/2"]:::open
+  S32866["S32866 chi(D^n_2) - n/2 tends to infinity"]:::proved
+  S32867["S32867 R2 - liminf chi(D^n_2)/n › 1/2"]:::proved
   S32868["S32868 W-stability (S32865) implies chi(D^n_2) - n/2 tends to infinity (S32866)"]:::refereed
   S32869["S32869 W-stability at linear excess - decompositions of W_m with at most (1/2 + eps) m terms contain beta m terms of bounded support dimension"]:::open
   S32870["S32870 W-stability at linear excess (S32869) implies R2, liminf chi(D^n_2)/n ≥ 1/2 + min(eps, beta 2^(-w-2)) (S32867)"]:::refereed
@@ -1995,7 +1995,7 @@ graph LR
   S33255["S33255 is the pure slope lim pi(b)/b of psi_{3,b} below 4/3? (pi(4) ≤ 5, pi(5) ≤ 6 or pi(6) ≤ 7 would suffice)"]:::open
   S33280["S33280 chi(D^n_k) ≥ chi(D^(n-k+2)_2) ≥ floor((n-k)/2) + 2 for n ≥ k+5; chi(D^n_3) ≥ ceil(n/2) for n ≥ 8"]:::proved
   S33281["S33281 the third Dicke layer has superlinear exact rank - chi(D^n_3) ≥ n^(1+epsilon) for some epsilon › 0 and all large n"]:::open
-  S33282["S33282 S1125 (second layer superlinear) implies S33281 (third layer superlinear)"]:::proved
+  S33282["S33282 S1125 (second layer superlinear) implies S33281 (third layer superlinear)"]:::refereed
   S33283["S33283 S0338 (c*_2 › 0) implies S1125 (chi(D^n_2) ≥ n^(1+eps))"]:::refereed
   S33284["S33284 layer-k sandwich by W products - (k!/k^k) c^(k) ≤ c*_k ≤ c^(k); c*_3 › 0 iff chi(W_a (x) W_b (x) W_c) = Omega(abc)"]:::refereed
   S33285["S33285 split inequalities - 2 chi(D^n_3) ≥ chi(W_a (x) D^(n-a)_2) and 3 chi(D^n_4) ≥ chi(D^a_2 (x) D^(n-a)_2)"]:::refereed
@@ -2008,7 +2008,7 @@ graph LR
   S33292["S33292 increment law IL3 - chi(D^n_3) ≥ chi(D^(n-1)_3) + eps chi(D^(n-1)_2) for all large n (Pascal superadditivity up to a constant fraction)"]:::open
   S33293["S33293 increment law IL4 - chi(D^n_4) ≥ chi(D^(n-1)_4) + eps chi(D^(n-1)_3) for all large n"]:::open
   S33294["S33294 IL3 (S33292) implies chi(D^n_3) ≥ (eps/2) C(n-1,2) - O(1), hence S33281"]:::refereed
-  S33295["S33295 IL3 (S33292) and S1125 together imply S0622 at k = 3"]:::proved
+  S33295["S33295 IL3 (S33292) and S1125 together imply S0622 at k = 3"]:::refereed
   S33296["S33296 IL3 (S33292) and S0338 (c*_2 › 0) together imply S0351 (c*_3 › 0), with c*_3 ≥ eps c*_2"]:::refereed
   S33297["S33297 IL3 (S33292) and IL4 (S33293) together imply chi(D^n_4) = Omega(n^3), hence S0622 at k = 4"]:::refereed
   S33298["S33298 straddle law SL3 - some optimal decomposition of D^n_3 has a coordinate straddled by at most (1 - eps) chi(D^(n-1)_2) terms"]:::open
@@ -2020,9 +2020,9 @@ graph LR
   S33304["S33304 the product law MW(theta) (S33303) implies chi(D^n_3) ≥ (c/2) floor(n/2)^theta chi(D^ceil(n/2)_2), hence S33281"]:::refereed
   S33305["S33305 the product law MW(theta) (S33303) and S0338 together imply S0622 at k = 3"]:::refereed
   S33306["S33306 product law MW(1) - chi(W_a (x) D^b_2) ≥ c a chi(D^b_2) for all 1 ≤ a ≤ b (W times the second layer is multiplicative up to a constant)"]:::open
-  S33307["S33307 MW(1) (S33306) and S1125 together imply S0622 at k = 3"]:::proved
+  S33307["S33307 MW(1) (S33306) and S1125 together imply S0622 at k = 3"]:::refereed
   S33308["S33308 product law DD - chi(D^a_2 (x) D^b_2) ≥ c chi(D^a_2) chi(D^b_2) for all a, b ≥ 2"]:::open
-  S33309["S33309 DD (S33308) and S1125 together imply S0622 at k = 4"]:::proved
+  S33309["S33309 DD (S33308) and S1125 together imply S0622 at k = 4"]:::refereed
   S33310["S33310 chi(gamma delta_0 + 1_{E_n}) ≥ floor(n/2) + 1 for every nonzero gamma"]:::refereed
   S33311["S33311 loss of block contractions of W_m - a t-qubit block bra loses about t/2 - 1 terms; only blocks of size 1, or 2 at even m, are lossless"]:::refereed
   S33312["S33312 local counting for decompositions of W_m - one-qubit factors, coordinate directions and pair directions are charged O(e) per site"]:::refereed
@@ -2400,7 +2400,7 @@ graph LR
   S35864["S35864 collapse - every average-dimension or total-junk form of 'no giant webs' for decompositions of D^n_2 of size O(chi), universal or existential, is equivalent to S1125"]:::proved
   S35865["S35865 layer-2 block splitting - 1_{E2} on a + b qubits is the two block junks plus at most 4a - 2 high-dimensional states minus W_a (x) W_b; the giant web reduces to the cross block gamma(a,b)"]:::refereed
   S35866["S35866 NORM-BASED - in a decomposition of D^n_2 the terms supported on all of Even either cancel identically or leave a support that the other terms must cover with 2^(n - 1 - 12 sqrt(K log2 2K)) points; all-full decompositions need c n^2 / log n terms"]:::deprecated
-  S35867["S35867 the second Dicke layer has unbounded slope - chi(D^n_2)/n -› infinity"]:::open
+  S35867["S35867 the second Dicke layer has unbounded slope - chi(D^n_2)/n -› infinity"]:::proved
   S35900["S35900 NORM-BASED - corank Clifford uncertainty - a sum of at most k scaled partial Cliffords of corank at most c has stable rank at least 2^(n-c) / B_*(k), tight at k = 1"]:::refereed
   S35901["S35901 NORM-BASED - Schmidt-separated decompositions - if every term has Schmidt exponent at least r across a cut then B_*(N) ≥ 2^r / sr, so W_m (x) W_m needs r^2/(288 log2 r + 144) such terms"]:::refereed
   S35902["S35902 NORM-BASED - Kraft-gap inequality for Schmidt exponents - the high part of a decomposition needs low-rank mass 2^rho / B_*, exponent gaps are at most log2 B_*(N) + log2(N+1), and every uncertainty function has beta(k) › k^2/4"]:::refereed
@@ -2429,30 +2429,30 @@ graph LR
   S36171["S36171 the second layer has slope one (NORM-BASED) - gamma(a,b) ≥ a + b - O(sqrt(m log m)), so chi(W_m (x) W_m) ≥ 2m - o(m), chi(D^n_2) ≥ n - O(sqrt(n log n)) and chi(D^n_k) ≥ n - k - O(sqrt(n log n))"]:::refereed
   S36172["S36172 group moves on W products - an abelian Pauli group whose nonidentity X-parts have two ones on P inside one block kills every wrong-sign eigenvector at the cost of |P| coordinates; rank H ≤ |P| - 1"]:::deprecated
   S36173["S36173 where the R5-move method stops - moves of rate at most one cap any induction at a + b, and no single vanishing face forces a group move of rate above one"]:::proved
-  S36240["S36240 group moves on W products, corrected - an abelian Pauli group whose nonidentity X-parts have two ones on a nonempty P inside one block kills every wrong-sign eigenvector at the cost of |P| coordinates; rank H ≤ |P| - 1"]:::proved
+  S36240["S36240 group moves on W products, corrected - an abelian Pauli group whose nonidentity X-parts have two ones on a nonempty P inside one block kills every wrong-sign eigenvector at the cost of |P| coordinates; rank H ≤ |P| - 1"]:::refereed
   S36300["S36300 BM for optimal decompositions with polynomial constants - an optimal decomposition of W_a (x) W_b with a term of dimension above C (r+1)^A K^(1 - delta) has a signed Pauli of X-weight at least 3 fixing r + 2 of its terms"]:::open
   S36301["S36301 reduction, BM for optimal decompositions with polynomial constants (S36300) implies the second-layer milestone chi(D^n_2) ≥ n^(1+eps)"]:::proved
-  S36330["S36330 cluster move - a rank-r group inside Stab(t) plus a random character kills each term within Lagrangian distance delta of t with probability at least 1 - 2^(delta - r)"]:::proved
-  S36331["S36331 cluster dichotomy - k near partners of t give rate (k+1)/2 or rate (k+1)/(D0 + log2(k+1) + 3), so faces of a maximal term cancelled by any combinations of near terms give rate at least 3/2"]:::proved
-  S36332["S36332 Lagrangian sparsity - in optimal decompositions of W_m, and in decompositions of W_a (x) W_b within X of a+b, Lagrangian balls around high-dimensional terms hold about r + X terms"]:::proved
+  S36330["S36330 cluster move - a rank-r group inside Stab(t) plus a random character kills each term within Lagrangian distance delta of t with probability at least 1 - 2^(delta - r)"]:::refereed
+  S36331["S36331 cluster dichotomy - k near partners of t give rate (k+1)/2 or rate (k+1)/(D0 + log2(k+1) + 3), so faces of a maximal term cancelled by any combinations of near terms give rate at least 3/2"]:::refereed
+  S36332["S36332 Lagrangian sparsity - in optimal decompositions of W_m, and in decompositions of W_a (x) W_b within X of a+b, Lagrangian balls around high-dimensional terms hold about r + X terms"]:::refereed
   S36333["S36333 CL_opt - optimal decompositions of W_a (x) W_b with b at least |T|^(1/2+eps) contain a term whose Lagrangian ball profile kappa_r exceeds R (r+1) at some scale r up to a/2"]:::open
-  S36334["S36334 CL_opt with ratio R implies gamma(a,b) ≥ R (a+b - 4E'), so liminf gamma(m,m)/m ≥ 2R and liminf chi(D^n_2)/n ≥ R"]:::proved
-  S36370["S36370 half lemma for group moves - averaged over characters a group move kills at least half of the terms that are eigenvectors of some nonidentity element, so rate-tight decompositions are eigen-sparse"]:::proved
-  S36371["S36371 aligned cleaning of a top term - if no block-directed Pauli fixes a maximal term and two of its cleaners, all cleaners but one are weakly aligned, they cover the faces, and pieces of deficiency at most delta_0 number at least 2^((p-1)/3 - delta_0 - 3)"]:::proved
-  S36372["S36372 linear-size decompositions of W_a x W_b without a Pauli fixing three terms have a sieve-type partner of the top term - overlap of codimension at most log2 K + 4 and relative deficiency at least s - log2 K - 4"]:::proved
+  S36334["S36334 CL_opt with ratio R implies gamma(a,b) ≥ R (a+b - 4E'), so liminf gamma(m,m)/m ≥ 2R and liminf chi(D^n_2)/n ≥ R"]:::refereed
+  S36370["S36370 half lemma for group moves - averaged over characters a group move kills at least half of the terms that are eigenvectors of some nonidentity element, so rate-tight decompositions are eigen-sparse"]:::refereed
+  S36371["S36371 aligned cleaning of a top term - if no block-directed Pauli fixes a maximal term and two of its cleaners, all cleaners but one are weakly aligned, they cover the faces, and pieces of deficiency at most delta_0 number at least 2^((p-1)/3 - delta_0 - 3)"]:::refereed
+  S36372["S36372 linear-size decompositions of W_a x W_b without a Pauli fixing three terms have a sieve-type partner of the top term - overlap of codimension at most log2 K + 4 and relative deficiency at least s - log2 K - 4"]:::refereed
   S36373["S36373 Conj LC - linear cleaning of top terms - a term whose faces in B are cleaned by smaller states with no block-directed Pauli fixing it and two cleaners needs at least kappa p cleaners, some kappa › 25"]:::open
-  S36374["S36374 reduction - linear cleaning of top terms (S36373) implies gamma(a,b) ≥ a + b + min(a,b)/2 - O(sqrt(m log m)), hence chi(D^n_2) ≥ 5n/4 - o(n) (S36375)"]:::proved
-  S36375["S36375 Conj - second layer slope five quarters - liminf chi(D^n_2)/n ≥ 5/4 and liminf gamma(m,m)/m ≥ 5/2"]:::open
+  S36374["S36374 reduction - linear cleaning of top terms (S36373) implies gamma(a,b) ≥ a + b + min(a,b)/2 - O(sqrt(m log m)), hence chi(D^n_2) ≥ 5n/4 - o(n) (S36375)"]:::refereed
+  S36375["S36375 Conj - second layer slope five quarters - liminf chi(D^n_2)/n ≥ 5/4 and liminf gamma(m,m)/m ≥ 5/2"]:::proved
   S36470["S36470 double stars - the pair-faces of a maximal term served by one cut partner all meet a fixed 2-set; a star in the cut case, 2-element vertex covers of a quadratic monomial graph in the phase case"]:::refereed
   S36471["S36471 single-partner model at rate Theta(p) - if every pair-face of a maximal term in a block has a cut partner, one block-directed Pauli fixes the term and floor((p+2)/8) partners"]:::refereed
-  S36472["S36472 a G1-free descent is superlinear - if every optimal decomposition of W_a x W_b with m/2 ≤ a,b ≤ m is single-served at a top term, then gamma(m,m) ≥ m^(3/2)/24"]:::proved
+  S36472["S36472 a G1-free descent is superlinear - if every optimal decomposition of W_a x W_b with m/2 ≤ a,b ≤ m is single-served at a top term, then gamma(m,m) ≥ m^(3/2)/24"]:::refereed
   S36473["S36473 gap trichotomy for G1 - at a locally maximal term, for every k either one block-directed Pauli fixes k+1 terms, or the term is padded by fewer than k aligned cleaners, or a constant is cancelled on a flat by pieces of invariance codimension at least (p-1)/3^k; aligned combinations give rate (1/2) log_3(p / log K)"]:::refereed
-  S36474["S36474 padding of a top term - in an optimal decomposition a top term cancelled on its support by r other terms needs r ≥ 3 and overhang sum of e ≥ r+1 (r+2 if profile-minimal); paddings exist locally and cap every single-term argument at rate (r+1)/2"]:::proved
+  S36474["S36474 padding of a top term - in an optimal decomposition a top term cancelled on its support by r other terms needs r ≥ 3 and overhang sum of e ≥ r+1 (r+2 if profile-minimal); paddings exist locally and cap every single-term argument at rate (r+1)/2"]:::refereed
   S36475["S36475 Conj UC unaligned cleaning - cancelling a nonzero constant on a flat at all points with two ones in I by stabilizer pieces of invariance codimension at least G needs omega(G) pieces"]:::refereed
   S36476["S36476 Conj NP no bounded padding - in profile-minimal optimal decompositions of W_a x W_b a top term of large block projection is not cancelled on its support by boundedly many other terms"]:::open
-  S36477["S36477 UC and NP imply gamma(m,m)/m -› infinity and chi(D^n_2)/n -› infinity"]:::proved
+  S36477["S36477 UC and NP imply gamma(m,m)/m -› infinity and chi(D^n_2)/n -› infinity"]:::refereed
   S36510["S36510 restriction calculus - computational restrictions contract the Lagrangian distance by at most the dimension lost, never raise co-invariance, and create common Paulis only by erasing Z-tails"]:::refereed
-  S36511["S36511 restrict then move - a restriction to zero followed by a group move is an extended group move, and its cluster certificate is at most the direct cluster certificate of radius r + 2|R|"]:::proved
+  S36511["S36511 restrict then move - a restriction to zero followed by a group move is an extended group move, and its cluster certificate is at most the direct cluster certificate of radius r + 2|R|"]:::refereed
   S36512["S36512 twin padding - I = iP + (1-i) sqrt(P); doubling every term into random Z-twins gives a decomposition in which, under any distribution of computational restrictions, every restricted term of dimension at least D0 keeps an R5 partner on its own support with probability at least 1 - 4K^2 2^(-D0)"]:::refereed
   S36513["S36513 restricted loneliness is the target - the statement that every decomposition of W_a (x) W_b with at most N terms has with probability eta a restricted lonely term of dimension D is equivalent to gamma › N above the S35822 threshold and implies gamma › N/2 whenever eta › N^2 2^(-D)"]:::refereed
   S36514["S36514 hyperplane pairs and split reduction - same-support two-term paddings are hyperplane pairs, restriction keeps or collapses them, and every decomposition rewrites without growing into one whose only hyperplane pairs are disjoint halves"]:::refereed
@@ -2473,33 +2473,33 @@ graph LR
   S36633["S36633 Q-SK with explicit values - do survival counts plus the per-map Kraft dichotomy, with W-law values defined on product-bra maps and value 1 elsewhere, force m^(1+eps) members of any configuration for W_m (x) W_m (corrected S36593)"]:::open
   S36634["S36634 reduction - Q-SK with explicit values (S36633) implies gamma(m,m) ≥ m^(1+eps) and chi(D^n_2) ≥ n^(1+eps/2) for large n, i.e. S1125 (corrected S36595)"]:::proved
   S36660["S36660 UC holds - cancelling a nonzero constant on the weight-2 part of a flat by N stabilizer pieces of invariance codimension at least G forces G ≤ N^(1/2+o(1)); at a top term the gap trichotomy leaves only rate or padding"]:::refereed
-  S36661["S36661 NP alone implies gamma(m,m)/m -› infinity and chi(D^n_2)/n -› infinity"]:::proved
+  S36661["S36661 NP alone implies gamma(m,m)/m -› infinity and chi(D^n_2)/n -› infinity"]:::refereed
   S36720["S36720 termwise robust padding - every split-reduced decomposition of W_a (x) W_b refines termwise, at most C pieces per term, so that after a q-random restriction and any split reduction no term of dimension at least C log2(2K/eta) is R5-free on its support, with probability above 1 - eta"]:::open
   S36721["S36721 reduction - gamma(a,b) ≥ ab/4 for all a, b (S0339) implies the robust padding statement S36515 with C = 4, through the trivial decomposition into ab computational basis states"]:::proved
   S36750["S36750 UC with nu(G) = Omega(G^2 / log G) - cancelling a nonzero constant on the weight-2 part of a flat by N stabilizer pieces of invariance codimension at least G forces G ≤ 8 + log2 N + 12 sqrt(28 N log2(56 N))"]:::refereed
-  S36780["S36780 Lagrangian toolkit - delta is a pseudometric, dimension and block projection drop by at most delta, sigma plus e minus 1 ≤ delta ≤ sigma plus e, and one Pauli with two ones in B fixes t and any u_i with sum of (delta+1) at most p-2"]:::proved
-  S36781["S36781 near-cluster closure - in a zero-sum free decomposition of a vector vanishing on the weight-at-least-2 set of B, a top term with block projection p ≥ (4s+2Lambda(K)+2)(8s+2)^s has s terms within Lagrangian distance D_s and one Pauli with two ones in B fixes s+1 terms; padded top terms included"]:::proved
-  S36782["S36782 second layer beyond linear - gamma(m,m) ≥ (1/8 - o(1)) m log m / log log m, so gamma(m,m)/m -› infinity and chi(D^n_2) ≥ (1/16 - o(1)) n log n / log log n, without NP"]:::proved
+  S36780["S36780 Lagrangian toolkit - delta is a pseudometric, dimension and block projection drop by at most delta, sigma plus e minus 1 ≤ delta ≤ sigma plus e, and one Pauli with two ones in B fixes t and any u_i with sum of (delta+1) at most p-2"]:::refereed
+  S36781["S36781 near-cluster closure - in a zero-sum free decomposition of a vector vanishing on the weight-at-least-2 set of B, a top term with block projection p ≥ (4s+2Lambda(K)+2)(8s+2)^s has s terms within Lagrangian distance D_s and one Pauli with two ones in B fixes s+1 terms; padded top terms included"]:::refereed
+  S36782["S36782 second layer beyond linear - gamma(m,m) ≥ (1/8 - o(1)) m log m / log log m, so gamma(m,m)/m -› infinity and chi(D^n_2) ≥ (1/16 - o(1)) n log n / log log n, without NP"]:::refereed
   S36820["S36820 Fourier-sparse UC - a sum of r+1 functions invariant under codimension-tau subspaces, cancelled on a flat by N stabilizer pieces of invariance dimension at most D-tau-G, vanishes once G › Lambda(N) - 4 + log2(r+1)"]:::refereed
-  S36821["S36821 polynomial gap trichotomy - in S36473 the loss (p-1)/3^k can be replaced by (p-1)/(k(k+1)); if k(k+1)(Lambda(K)+log2 k) ‹ p-1, a block-directed Pauli fixes k+1 terms or the top term is padded by fewer than k terms sharing one; rate (p/K^(1/2+o(1)))^(1/2)/2 unless padded"]:::proved
+  S36821["S36821 polynomial gap trichotomy - in S36473 the loss (p-1)/3^k can be replaced by (p-1)/(k(k+1)); if k(k+1)(Lambda(K)+log2 k) ‹ p-1, a block-directed Pauli fixes k+1 terms or the top term is padded by fewer than k terms sharing one; rate (p/K^(1/2+o(1)))^(1/2)/2 unless padded"]:::refereed
   S36822["S36822 Conj NP-B-poly - in profile-minimal optimal decompositions of W_a x W_b a top term with block projection at least max(p*, r^A) is not padded by r or fewer terms that share a block-directed Pauli with it"]:::open
-  S36823["S36823 NP-B-poly with exponent A implies chi(W_m x W_m) ≥ m^(1+epsilon) and chi(D^n_2) ≥ n^(1+epsilon) for every epsilon ‹ min(1/7, 1/(A+1)) - the milestone S1125"]:::proved
+  S36823["S36823 NP-B-poly with exponent A implies chi(W_m x W_m) ≥ m^(1+epsilon) and chi(D^n_2) ≥ n^(1+epsilon) for every epsilon ‹ min(1/7, 1/(A+1)) - the milestone S1125"]:::refereed
   S36860["S36860 padding summand form - a padding is a sub-sum vanishing on the top support; sub-sums of profile-minimal optimal decompositions are profile-minimal optimal; hull, overhang and symmetry moves"]:::deprecated
   S36861["S36861 NP at small shapes - if a or b is at most 2, a padded top term of any optimal decomposition of W_a x W_b by r terms has dimension at most 1 + 12 sqrt(4r log2(8r)) (NORM-BASED)"]:::refereed
   S36862["S36862 inflation - tensoring a local padding with a stabilizer state keeps it a profile-minimal optimal padded decomposition, with any block projection and a shared block-directed Pauli"]:::proved
   S36863["S36863 Conj LNP0 - no profile-minimal optimal decomposition of any vector has a term of maximal dimension whose support lies in the zero set of the vector"]:::refuted
   S36864["S36864 LNP0 implies NP with threshold zero and NP-B at every threshold; conversely every local proof of NP or NP-B proves LNP0"]:::proved
   S36865["S36865 the 4-term padding template of S36474(d) with real phases in general position sums to a vector of stabilizer rank 3 (Clifford-equivalent to |0^6› + W_6 + |1^6›), so it is never part of an optimal decomposition"]:::proved
-  S36900["S36900 Fourier-sparse UC with Lambda = min(Lambda, Lambda*) - Lemma Q (S36820) and the polynomial dichotomy S36821(b) hold with 8 + log2 N + 12 sqrt(28 N log2(56 N)) in place of Lambda(N); the exponent range of S36823 is unchanged"]:::proved
+  S36900["S36900 Fourier-sparse UC with Lambda = min(Lambda, Lambda*) - Lemma Q (S36820) and the polynomial dichotomy S36821(b) hold with 8 + log2 N + 12 sqrt(28 N log2(56 N)) in place of Lambda(N); the exponent range of S36823 is unchanged"]:::refereed
   S36960["S36960 layer-one excess of high-dimensional terms - a zero-sum free decomposition of W_m whose top term has dimension at least (4s+2Lambda(K)+2)(8s+2)^s has at least ceil(m/2)+s terms; optimal decompositions of W_m have all terms of dimension m^(1/2+o(1))"]:::proved
   S36990["S36990 LNP0 for four terms - a profile-minimal optimal decomposition with at most four terms never has a top term inside the zero set of its sum; every instance of the 4-term padding template is excluded"]:::proved
   S36991["S36991 padding summand form (corrected S36860) - sub-sums of profile-minimal optimal decompositions are profile-minimal optimal; hull, overhang and symmetry moves, with the overhang count for partners meeting the top support"]:::proved
-  S37020["S37020 additive near-cluster closure - Lemma Q at every member of the ball makes the shell ratio 6 instead of 8s+2; a top term with p at least (2 Lambda(K)+2 log s+3) s 6^s has s terms within Lagrangian distance D_s and a block Pauli fixing s+1 terms"]:::proved
-  S37021["S37021 second layer n log n - gamma(m,m) at least (1/8-o(1)) m log_6 m and chi(D^n_2) at least (1/16-o(1)) n log_6 n"]:::proved
-  S37022["S37022 sigma-layers are zero-sums on the support - at any term, the terms meeting its support grouped between invariance-codimension gaps of size H_K within the block-projection budget sum to zero there; no layer is a single term; layer-closed sets do not exist"]:::proved
+  S37020["S37020 additive near-cluster closure - Lemma Q at every member of the ball makes the shell ratio 6 instead of 8s+2; a top term with p at least (2 Lambda(K)+2 log s+3) s 6^s has s terms within Lagrangian distance D_s and a block Pauli fixing s+1 terms"]:::refereed
+  S37021["S37021 second layer n log n - gamma(m,m) at least (1/8-o(1)) m log_6 m and chi(D^n_2) at least (1/16-o(1)) n log_6 n"]:::refereed
+  S37022["S37022 sigma-layers are zero-sums on the support - at any term, the terms meeting its support grouped between invariance-codimension gaps of size H_K within the block-projection budget sum to zero there; no layer is a single term; layer-closed sets do not exist"]:::refereed
   S37023["S37023 single-annulus law forces polynomial ball growth - in a finite pseudometric space with a 1-Lipschitz budget, an occupied annulus [r,Cr] at every centre and scale gives |B(t,r_J)| at least min(2^J, pi_0/(6C r_J)) with r_J = r_0 (3C+1)^J"]:::refereed
-  S37024["S37024 Conj ULL - in every zero-sum free decomposition of a vector vanishing where a block has weight at least 2, every term u has a term at Lagrangian distance in [r,Cr] for every r at least A Lambda(K) within the block-projection budget"]:::proved
-  S37025["S37025 ULL implies the second-layer milestone - if S37024 holds with constant C then gamma(m,m) and chi(D^n_2) exceed n^(1+eps) for every eps below beta/(2+3 beta), beta = 1/log2(6C+2)"]:::proved
+  S37024["S37024 Conj ULL - in every zero-sum free decomposition of a vector vanishing where a block has weight at least 2, every term u has a term at Lagrangian distance in [r,Cr] for every r at least A Lambda(K) within the block-projection budget"]:::refereed
+  S37025["S37025 ULL implies the second-layer milestone - if S37024 holds with constant C then gamma(m,m) and chi(D^n_2) exceed n^(1+eps) for every eps below beta/(2+3 beta), beta = 1/log2(6C+2)"]:::refereed
   S37060["S37060 a nine-term local padding whose padded top term is the unique term of maximal dimension - the petal family h_f has rank 2^f+1, and for f=3 the petal decomposition is profile-minimal optimal"]:::proved
   S37061["S37061 no escape inside the profile class - every profile-minimal optimal decomposition of the nine-term petal vector h_3, and of its inflations, has a unique top term lying in the zero set of the vector"]:::proved
   S37062["S37062 Q-LE - does every nonzero vector have an optimal decomposition with a term of maximal dimension that no sub-sum pads; first test the nine-term petal vector h_3 outside the profile class"]:::open
@@ -2510,32 +2510,32 @@ graph LR
   S37103["S37103 no padding where the product decomposition is optimal - if gamma(a,b) = ceil(a/2) ceil(b/2), every profile-minimal optimal decomposition of W_a x W_b is an exact partition of the grid into flats of dimension at most 2"]:::refereed
   S37104["S37104 switching - every five-term padding whose petals surround a 2-flat and whose twelve petal points form a circuit has an unpadded decomposition of the same profile"]:::refereed
   S37105["S37105 Conj NP-B-poly in existence form - every W_a x W_b has some optimal decomposition with a top term that is not padded, below a polynomial threshold, by few terms sharing a block-directed Pauli"]:::open
-  S37106["S37106 NP-B-poly in existence form with exponent A implies chi(W_m x W_m) ≥ m^(1+epsilon) and chi(D^n_2) ≥ n^(1+epsilon) for every epsilon ‹ min(1/7, 1/(A+1))"]:::proved
+  S37106["S37106 NP-B-poly in existence form with exponent A implies chi(W_m x W_m) ≥ m^(1+epsilon) and chi(D^n_2) ≥ n^(1+epsilon) for every epsilon ‹ min(1/7, 1/(A+1))"]:::refereed
   S37140["S37140 anatomy of a ULL violation - an empty annulus [r,Cr] within budget at a term u forces a member u' of the inner ball and a term w beyond Cr that meets A_u', is aligned with u' (sigma at most 2 rho + H_n) and is larger than u' by more than Cr - 5 rho - 2 H_n"]:::proved
   S37141["S37141 tensor products inherit the local law of ULL - T1 tensor T2 with T2 linearly independent is zero-sum free, distances add, and the law at u1 in T1 gives it at u1 tensor u2; the steep centre 1_B tensor 1_0 with an aligned ancestor at distance Delta satisfies it"]:::proved
   S37142["S37142 flat-indicator band skipping costs exponentially - writing 1 minus delta_0 on F_2^Delta with flats of dimension below r avoiding 0 and flats of dimension above r' needs (1+|S| 2^(r-1))(1+|L|) at least 2^min(Delta, r'+1); distance from the point state is dimension"]:::proved
   S37170["S37170 S0339 at even shapes implies NP, NP-B-poly and its existence form at every even shape - profile-minimal optimal decompositions of W_a x W_b are then exact grid partitions"]:::proved
   S37200["S37200 LE easy cases - a top term with a private support point is never padded, LE holds for vectors of rank at most 4 and for the five-term circuit vector h_2, and an LE witness for h_3 is never profile-minimal"]:::proved
-  S37260["S37260 closure on all translates of a term - levels relative to the parallel translates of V_u are translation-invariant, so a level gap within the block-projection budget makes the aligned set a global zero-sum; in zero-sum free decompositions the levels are H_K-dense, and delta = level + e"]:::proved
-  S37261["S37261 linear local law - in a zero-sum free decomposition of a vector vanishing where a block has weight at least 2, at every term u every window (tau, tau+H_K] of Lagrangian distances is occupied while the sum of delta+1 over the ball of radius tau is at most pi_u - 2; hence ULL with C=2, A=2"]:::proved
-  S37262["S37262 square-root cluster at a top term - if pi_t is at least 2 (s+1)^2 H_K, then s other terms have sum of (delta+1) at most pi_t - 2 and one Hermitian Pauli with two ones of its X-part in B fixes t and them"]:::proved
-  S37263["S37263 second layer n^(8/7-o(1)) - gamma(m,m) and chi(D^n_2) exceed n^(1+eps) for every eps below 1/7 and all large n; proves the milestone S1125 unconditionally"]:::proved
-  S37300["S37300 frame change - for an information set B' of pi_B(V_u), a Clifford on the other qubits makes u full-dimensional and preserves delta, pi_B', vanishing on Y_B' and zero-sum freeness"]:::proved
-  S37301["S37301 deficit-free closure at every term - the adaptive law of S37020(a) holds with the deficit Delta_u replaced by 0, i.e. some term lies at Lagrangian distance in (rho, 6 rho + 2 H_n + 1] whenever the block-projection budget holds"]:::proved
-  S37302["S37302 ULL holds with C = 7 and A = 4 - in every zero-sum free decomposition of a vector vanishing where the block has weight at least 2, every term u has a term at Lagrangian distance in [r,7r] for every real r at least 4 Lambda(K) with pi_u at least 7r |B(u,7r)|"]:::proved
-  S37303["S37303 second-layer milestone - gamma(m,m) at least m^(1+eps) and chi(D^n_2) at least n^(1+eps) for every eps below beta/(2+3 beta), beta = 1/log2(44), so chi(D^n_2) at least n^1.07 for large n"]:::proved
-  S37304["S37304 polynomial ball growth at every term - |B(u,r_J)| at least min(2^J, pi_u/(42 r_J)) with r_J = 4 Lambda(K) 22^J, so no geometric chain surrounds any term, and a term with pi_u at least 336 Lambda(K) has (pi_u/(14784 Lambda(K)))^beta nearby terms fixed by one block Pauli"]:::proved
+  S37260["S37260 closure on all translates of a term - levels relative to the parallel translates of V_u are translation-invariant, so a level gap within the block-projection budget makes the aligned set a global zero-sum; in zero-sum free decompositions the levels are H_K-dense, and delta = level + e"]:::refereed
+  S37261["S37261 linear local law - in a zero-sum free decomposition of a vector vanishing where a block has weight at least 2, at every term u every window (tau, tau+H_K] of Lagrangian distances is occupied while the sum of delta+1 over the ball of radius tau is at most pi_u - 2; hence ULL with C=2, A=2"]:::refereed
+  S37262["S37262 square-root cluster at a top term - if pi_t is at least 2 (s+1)^2 H_K, then s other terms have sum of (delta+1) at most pi_t - 2 and one Hermitian Pauli with two ones of its X-part in B fixes t and them"]:::refereed
+  S37263["S37263 second layer n^(8/7-o(1)) - gamma(m,m) and chi(D^n_2) exceed n^(1+eps) for every eps below 1/7 and all large n; proves the milestone S1125 unconditionally"]:::refereed
+  S37300["S37300 frame change - for an information set B' of pi_B(V_u), a Clifford on the other qubits makes u full-dimensional and preserves delta, pi_B', vanishing on Y_B' and zero-sum freeness"]:::refereed
+  S37301["S37301 deficit-free closure at every term - the adaptive law of S37020(a) holds with the deficit Delta_u replaced by 0, i.e. some term lies at Lagrangian distance in (rho, 6 rho + 2 H_n + 1] whenever the block-projection budget holds"]:::refereed
+  S37302["S37302 ULL holds with C = 7 and A = 4 - in every zero-sum free decomposition of a vector vanishing where the block has weight at least 2, every term u has a term at Lagrangian distance in [r,7r] for every real r at least 4 Lambda(K) with pi_u at least 7r |B(u,7r)|"]:::refereed
+  S37303["S37303 second-layer milestone - gamma(m,m) at least m^(1+eps) and chi(D^n_2) at least n^(1+eps) for every eps below beta/(2+3 beta), beta = 1/log2(44), so chi(D^n_2) at least n^1.07 for large n"]:::refereed
+  S37304["S37304 polynomial ball growth at every term - |B(u,r_J)| at least min(2^J, pi_u/(42 r_J)) with r_J = 4 Lambda(K) 22^J, so no geometric chain surrounds any term, and a term with pi_u at least 336 Lambda(K) has (pi_u/(14784 Lambda(K)))^beta nearby terms fixed by one block Pauli"]:::refereed
   S37340["S37340 meeting lemma - in an optimal decomposition of h at most chi(h) - chi(h 1_F) terms miss an affine subspace F; if the restriction keeps the rank, every term meets F"]:::refereed
   S37341["S37341 rank-nine restrictions of the petal vector h_3 - every term of every optimal decomposition has linear block projections, every 2-flat term with three support points or two of one group is a petal, and no term is spanned by at most four support points of distinct groups"]:::proved
   S37342["S37342 Q-LE_Y - does every vector vanishing on Y_B1 and Y_B2 have an optimal decomposition with a top term that no shared block-Pauli sub-sum pads at either block of projection at least two"]:::open
   S37343["S37343 LE implies LE_Y, and LE_Y at W_a x W_b implies the NP-B existence form S37105 with p_* = 2 and every A, hence the second-layer milestone for epsilon ‹ 1/7"]:::deprecated
   S37344["S37344 a shared block Pauli fixing a whole decomposition of a vector vanishing on Y_B forces a two-point block inflation, so every optimal term has block projection one and whole-vector paddings never reach block projection two"]:::proved
-  S37380["S37380 steep terms near a larger term are near-cut pieces of it - if d_t - d_v = Delta and delta(t,v) = Delta + kappa then sigma_t(v) ≤ kappa+1, e_t(v) ≥ Delta, sigma_v(t) ≥ Delta + kappa/2, e_v(t) ≤ kappa/2 + 1"]:::proved
-  S37381["S37381 spanning-tree cluster Pauli - the Paulis fixing u and a set N have codimension at most MST_delta(Y) + |N| in Stab(u) for any Y containing N and u, so a block Pauli fixes them all once pi_u - MST(Y) - |N| ≥ 2"]:::proved
-  S37382["S37382 additive closure at every term - in the frame where the centre is full-dimensional only the centre is needed, so the annulus (rho, rho + H_n] around every term is occupied whenever cd_u(B(u,rho)) ≤ pi_u - 2"]:::proved
-  S37383["S37383 single-linkage components grow linearly - every component C of the graph delta ≤ t with |C| ≤ k and all block projections ≥ P_k has at least floor(t/H_k)+1 elements and spanning tree weight at most |C| H_k h(ceil(t/H_k))"]:::proved
-  S37384["S37384 cheap clusters at every term - if pi_u ≥ 2k H_k (2 + ln k) + k + 1 then one block Pauli fixes u and k further terms (Prim cluster of spanning-tree weight at most k H_k (2 + h_k))"]:::proved
-  S37385["S37385 second layer at least n^(6/5 - o(1)) - gamma(m,m) ≥ m^(6/5) 2^(-O(sqrt log m)) and chi(D^n_2) ≥ n^(6/5) 2^(-O(sqrt log n)); S1125 holds for every eps ‹ 1/5"]:::proved
+  S37380["S37380 steep terms near a larger term are near-cut pieces of it - if d_t - d_v = Delta and delta(t,v) = Delta + kappa then sigma_t(v) ≤ kappa+1, e_t(v) ≥ Delta, sigma_v(t) ≥ Delta + kappa/2, e_v(t) ≤ kappa/2 + 1"]:::refereed
+  S37381["S37381 spanning-tree cluster Pauli - the Paulis fixing u and a set N have codimension at most MST_delta(Y) + |N| in Stab(u) for any Y containing N and u, so a block Pauli fixes them all once pi_u - MST(Y) - |N| ≥ 2"]:::refereed
+  S37382["S37382 additive closure at every term - in the frame where the centre is full-dimensional only the centre is needed, so the annulus (rho, rho + H_n] around every term is occupied whenever cd_u(B(u,rho)) ≤ pi_u - 2"]:::refereed
+  S37383["S37383 single-linkage components grow linearly - every component C of the graph delta ≤ t with |C| ≤ k and all block projections ≥ P_k has at least floor(t/H_k)+1 elements and spanning tree weight at most |C| H_k h(ceil(t/H_k))"]:::refereed
+  S37384["S37384 cheap clusters at every term - if pi_u ≥ 2k H_k (2 + ln k) + k + 1 then one block Pauli fixes u and k further terms (Prim cluster of spanning-tree weight at most k H_k (2 + h_k))"]:::refereed
+  S37385["S37385 second layer at least n^(6/5 - o(1)) - gamma(m,m) ≥ m^(6/5) 2^(-O(sqrt log m)) and chi(D^n_2) ≥ n^(6/5) 2^(-O(sqrt log n)); S1125 holds for every eps ‹ 1/5"]:::refereed
   S37420["S37420 single-centre gap law at every term - in the frame where the centre has full support, Lemma Q at the centre alone closes the ball, so the annulus (rho, rho + H_n] is occupied whenever pi_u is at least (n-1)(rho+1)+2"]:::proved
   S37421["S37421 second-layer milestone with every eps below 1/7 - gamma(m,m) at least m^(1+eps) and chi(D^n_2) at least n^(1+eps), by linear ball growth from the single-centre gap law, without Theorem M"]:::proved
   S37480["S37480 LE implies LE_Y instancewise - an optimal decomposition with a top term padded by no sub-sum has no shared block-Pauli padding at any block"]:::proved
@@ -2544,29 +2544,29 @@ graph LR
   S37510["S37510 Pauli translates see every term at level l or l+1 - a stabilizer state with the same Lagrangian as u has sigma_v within 1 of delta(u,v) - e_v(u) on every translate of V_u, and Lemma L holds at any stabilizer-state centre, term or not; together they give the closure on all translates"]:::proved
   S37570["S37570 a stabilizer function whose support has codimension c is a combination of 2^c full-support Z4-quadratic phases; Walsh transforms of phases on flats have constant modulus on a coset of the radical's annihilator; dual radical identity"]:::proved
   S37571["S37571 random restriction lemma R1 - a uniform x-subspace misses a fixed subspace R except with probability 2^(dim R + x - n), and restricts any symmetric form to radical at least r (radical missed) with probability at most 3.47 * 2^(-binom(r,2)); moment form E[2^rho] ‹ 6.3"]:::proved
-  S37660["S37660 MW(theta) with theta › 4/5 implies S0622 at k = 3, given the proved second layer n^(6/5)"]:::proved
+  S37660["S37660 MW(theta) with theta › 4/5 implies S0622 at k = 3, given the proved second layer n^(6/5)"]:::refereed
   S37661["S37661 pair maps and unit slices for any vector vanishing where a block has weight at least 2 - R5 move and slice count for W_a tensor Phi"]:::refereed
   S37662["S37662 lossy product law - chi(W_a tensor Phi) ≥ (a^2 chi(Phi))^(2/5) 2^(-O(sqrt log(a chi(Phi)))) for every nonzero vector Phi"]:::deprecated
   S37663["S37663 third layer at least n^(32/25 - o(1)); layer k at least n^(beta_k - o(1)) with beta_k = 4/3 - (1/3)(2/5)^(k-1)"]:::deprecated
-  S37664["S37664 limits of the cluster product descent - Lemma-P clusters have at most pi_u terms so the route stops at a sqrt(chi(Phi)), below n^2 at layer 3 for any UC threshold; MW(theta) at Phi = W_b is a second layer of exponent 1 + theta"]:::proved
+  S37664["S37664 limits of the cluster product descent - Lemma-P clusters have at most pi_u terms so the route stops at a sqrt(chi(Phi)), below n^2 at layer 3 for any UC threshold; MW(theta) at Phi = W_b is a second layer of exponent 1 + theta"]:::refereed
   S37665["S37665 Conj SH(theta) sharing law - some optimal decomposition of W_a tensor D^b_2 has c a^(theta-1) chi(D^b_2) terms annihilated by one pair map on the W-block"]:::open
   S37666["S37666 the sharing law SH(theta) (S37665) implies the product law MW(theta) (S33303), hence S0622 with S37660"]:::refereed
-  S37700["S37700 product descent - chi(Psi tensor W_m) ≥ (m^2 chi(Psi))^(2/5) 2^(-O(sqrt log(m chi(Psi)))) for every nonzero vector Psi; a weak increment law in the W block"]:::proved
+  S37700["S37700 product descent - chi(Psi tensor W_m) ≥ (m^2 chi(Psi))^(2/5) 2^(-O(sqrt log(m chi(Psi)))) for every nonzero vector Psi; a weak increment law in the W block"]:::refereed
   S37701["S37701 third layer at least n^(32/25 - o(1)) - chi(W_m^(x3)) ≥ m^(32/25) 2^(-O(sqrt log m)) and chi(D^n_3) ≥ n^(32/25) 2^(-O(sqrt log n)); at layer k the exponent 4/3 - (1/3)(2/5)^(k-1)"]:::deprecated
   S37702["S37702 slice service - in a decomposition of Psi tensor W_c the terms serve at least c chi(Psi) slices in total, the single-coordinate Pascal increment counts only terms pinned to one, and zero restrictions of r coordinates never kill a term serving more than r slices"]:::refereed
   S37703["S37703 Conj SM - shared-move law - some optimal decomposition of W_m x W_m x W_c admits one stabilizer move removing r coordinates of the block C and killing at least r m^(1+eps) terms"]:::deprecated
   S37704["S37704 SM (S37703) implies chi(W_m^(x3)) ≥ (m/2 - 1) m^(1+eps) and chi(D^n_3) ≥ n^(2+eps/2), hence S0622 at k = 3"]:::refereed
-  S37740["S37740 bootstrap inequality - chi(W_a (x) Phi)^2 times (Lambda(chi) + log a) log a is at least a^2 chi(Phi)/44, from block reach fed by chi(Phi) and cheap clusters (NORM-BASED)"]:::proved
+  S37740["S37740 bootstrap inequality - chi(W_a (x) Phi)^2 times (Lambda(chi) + log a) log a is at least a^2 chi(Phi)/44, from block reach fed by chi(Phi) and cheap clusters (NORM-BASED)"]:::refereed
   S37741["S37741 third layer above six fifths - chi(W_m^(x)3) and chi(D^n_3) are at least n^(32/25 - o(1)); at layer k the exponent is 4/3 - (1/3)(2/5)^(k-1) (NORM-BASED)"]:::deprecated
-  S37742["S37742 ceilings of the closure at layer three - Theorem CC is silent once K ≥ a^2/4608, Lemma P and CC certify at most pi ≤ a terms per move, so closure descents prove at most (3/2) m^2, and any Lemma Q threshold N^lambda caps the layer exponents at 2/(1+lambda)"]:::proved
+  S37742["S37742 ceilings of the closure at layer three - Theorem CC is silent once K ≥ a^2/4608, Lemma P and CC certify at most pi ≤ a terms per move, so closure descents prove at most (3/2) m^2, and any Lemma Q threshold N^lambda caps the layer exponents at 2/(1+lambda)"]:::refereed
   S37743["S37743 sign-refined Lemma P - a random element of a common sign-stabilizer group fixes half the terms, so a block Pauli fixes 25/64 of any cluster with pi - MST ≥ 6, with no cap pi on the cluster size"]:::deprecated
-  S37744["S37744 local Lemma Q - f vanishes at y once the gap beats sqrt of (pieces through y plus 2^x times the mean multiplicity) times N^o(1), instead of sqrt N (NORM-BASED)"]:::proved
-  S37745["S37745 directional closure - random subflats in block directions; in every local annulus some term is near-invariant or locally linear along the block, and shared factors are at local distance zero (NORM-BASED)"]:::proved
+  S37744["S37744 local Lemma Q - f vanishes at y once the gap beats sqrt of (pieces through y plus 2^x times the mean multiplicity) times N^o(1), instead of sqrt N (NORM-BASED)"]:::refereed
+  S37745["S37745 directional closure - random subflats in block directions; in every local annulus some term is near-invariant or locally linear along the block, and shared factors are at local distance zero (NORM-BASED)"]:::refereed
   S37746["S37746 SH(theta) - every optimal decomposition of W_a (x) W_b (x) W_c with a,b,c in [m/2, m] has a single-block Pauli (two X-ones in one block) fixing c_0 m^theta terms; theta › 1 gives the superquadratic third layer"]:::open
   S37747["S37747 reduction - SH(theta) (S37746) gives chi(W_m^(x)3) ≥ (c_0/4) m^(1+theta), hence for theta › 1 chi(D^n_3) ≥ n^(2+eps) for every eps ‹ theta - 1, i.e. S0622 at k = 3"]:::refereed
   S37780["S37780 universal single-block descent - chi(W_a (x) Phi) ≥ (a^2 chi(Phi))^(2/5 - o(1)) for every vector Phi, with R5 move and block reach for Phi (x) W_c"]:::deprecated
   S37781["S37781 third layer at least n^(32/25 - o(1)) - chi(W_m^(x)3) and chi(D^n_3) exceed n^(32/25 - o(1)); layer k exponent beta_k = 4/3 - (2/15)(2/5)^(k-2)"]:::deprecated
-  S37782["S37782 caps of single-block move descents - closure clusters with UC threshold K^lambda stop at m^(2/(1+lambda)) (m^(4/3) at lambda = 1/2); moves certified by the spanning-tree lemma stop at O(k m^2) at every layer"]:::proved
+  S37782["S37782 caps of single-block move descents - closure clusters with UC threshold K^lambda stop at m^(2/(1+lambda)) (m^(4/3) at lambda = 1/2); moves certified by the spanning-tree lemma stop at O(k m^2) at every layer"]:::refereed
   S37783["S37783 spread product decompositions - W_m (x) W_m and W_m^(x)3 (m = 2^r, r ≥ 3) have product-size decompositions with pairwise distinct block pairs, every block Pauli projector dropping at most 1, resp. m/2, terms"]:::deprecated
   S37784["S37784 the c-separability route contradicts the product conjecture - S0336 and S0339 cannot both hold; universal drop laws with drop above m/2 at layer 3 force Gamma(2^r) ‹ 8^(r-1)"]:::proved
   S37785["S37785 ESh - existence-form sharing at layer 3 - for m/2 ≤ c ≤ m some optimal decomposition of W_m (x) W_m (x) W_c has a third-block Pauli projector of drop at least m^(1+eps)"]:::open
@@ -2596,11 +2596,11 @@ graph LR
   S37970["S37970 drops are span invariants and exchange is superadditive - for an optimal decomposition the drop of a move is dim(span T cap ker M); D_M(psi) ≥ D_M(u) + D_M(psi - u) over optimal summands u; local exchanges move a drop by at most the exchanged size"]:::proved
   S37971["S37971 optimal-summand forms - the most terms fixed by +-Q over optimal decompositions equals the largest chi of a Q-symmetric optimal summand; so SH-exists is exactly a large X-symmetric optimal summand, a Z_iZ_j-antisymmetric optimal summand of rank g gives a pair move killing g terms, and a product optimal summand v (x) tau gives drop d chi(v)"]:::proved
   S37972["S37972 averaging pair moves over pairs with one decomposition is at most linear - on weight-one disjoint-support decompositions of W_m (x) W_m (x) W_c the drops of all pair contractions sum to at most |T_2| + (c-1)|T_1|, so products and spread decompositions have pair-average m^2/(4(c-1)) resp. m/4; the universal pair-averaged law implies products are not optimal"]:::proved
-  S37973["S37973 narrow versus wide - CZ twists living off block C never break block-C sharing or kills and are never merged by block-C moves; pair-contraction kills need narrow terms; if chi(W_m^(x)3) ≤ m^(2+eps) every optimal decomposition has mean slice multiplicity at least m^(1/5-eps-o(1)) in every block"]:::proved
+  S37973["S37973 narrow versus wide - CZ twists living off block C never break block-C sharing or kills and are never merged by block-C moves; pair-contraction kills need narrow terms; if chi(W_m^(x)3) ≤ m^(2+eps) every optimal decomposition has mean slice multiplicity at least m^(1/5-eps-o(1)) in every block"]:::refereed
   S37974["S37974 invariance defect - for every decomposition T of W_m (x) W_m (x) W_c with chi terms and every pair i,j of the third block, dim(span T + Z_iZ_j span T) - |T| is at least the split deficit chi(phi_(c-2)) + gamma(m,m) - chi(phi_c); so an optimal span is Z_iZ_j-invariant only when the split decomposition is optimal"]:::refereed
   S37975["S37975 Q realizability R(kappa) - does some optimal decomposition of W_m (x) W_m (x) W_c have pair-contraction drop at least kappa (chi(phi_c) - chi(phi_(c-2)))? the exact content ESM adds to the two-step increment law"]:::open
   S37976["S37976 Conj NS(eta) - some optimal decomposition of W_m (x) W_m (x) W_m has mean third-block slice multiplicity at most m^(1/5 - eta); implies chi(W_m^(x)3) ≥ m^(2+eta-o(1)) and S0622 at k = 3"]:::open
-  S37977["S37977 reduction - NS(eta) (S37976) gives chi(W_m^(x)3) ≥ m^(2+eta-o(1)) and chi(D^n_3) ≥ n^(2+eta') for every eta' ‹ eta, i.e. S0622 at k = 3; in general every decomposition T of W_a (x) W_b (x) W_c has |T| ≥ c gamma(a,b) / (mean third-block slice multiplicity of T)"]:::proved
+  S37977["S37977 reduction - NS(eta) (S37976) gives chi(W_m^(x)3) ≥ m^(2+eta-o(1)) and chi(D^n_3) ≥ n^(2+eta') for every eta' ‹ eta, i.e. S0622 at k = 3; in general every decomposition T of W_a (x) W_b (x) W_c has |T| ≥ c gamma(a,b) / (mean third-block slice multiplicity of T)"]:::refereed
   S38010["S38010 layer ladders - drop laws at successive layers of the W tower give chi(W_m^(x)k) ≥ B_k m^(beta_k) with beta_j = 1 + alpha beta_(j-1) (relative gain chi^alpha), beta + (k-k1) theta (gain m^theta), or 2 + eps (absolute gain m^(1+eps))"]:::proved
   S38011["S38011 Conj LS - layered relative sharing - some alpha › 1/2 such that at every layer k ≥ 3 some optimal decomposition of W_m^(x)(k-1) (x) W_c has a move of length r with drop at least c_0(k) r chi(W_m^(x)(k-1))^alpha"]:::open
   S38012["S38012 Conj ESM-infinity - at some fixed layer k ≥ 3 some optimal decomposition of W_m^(x)(k-1) (x) W_c has a move of length r with drop at least c_0 r m^(1+eps); ESM is the case k = 3"]:::open
@@ -2652,7 +2652,7 @@ graph LR
   S38293["S38293 reduction - MT_a (S38292) implies TG' (S38190) for every a ≥ 3, with the same delta, eps, m_0"]:::refereed
   S38294["S38294 profile barrier - the profile r*_1 = ceil(m/2), r*_j = ceil(m^(4/3+kappa)) + j ceil(m^(4/3-kappa/2)) satisfies monotonicity, submultiplicativity, product and merging bounds and the additive product descent at every height, yet violates TG' for every delta; cross-height numerics cannot prove TG'"]:::deprecated
   S38295["S38295 product terms count additively - a decomposition of Psi tensor Theta into K product terms psi_t tensor theta_t has K ≥ dim span(psi_t) + dim span(theta_t) - 1 ≥ chi(Psi) + chi(Theta) - 1 (Sylvester); flattenings are additive in height"]:::refereed
-  S38296["S38296 summed descent over l added W blocks - chi(Psi tensor W_m^(x)l) ≥ 2 chi(Psi) whenever chi(Psi) ≤ (l m^2)^(2/3) 2^(-C sqrt(log(m l))); hence chi(W_m^(x)J) ≥ (J m^2)^(2/3 - o(1)) for 3 log2 m ‹ J ≤ m^3"]:::proved
+  S38296["S38296 summed descent over l added W blocks - chi(Psi tensor W_m^(x)l) ≥ 2 chi(Psi) whenever chi(Psi) ≤ (l m^2)^(2/3) 2^(-C sqrt(log(m l))); hence chi(W_m^(x)J) ≥ (J m^2)^(2/3 - o(1)) for 3 log2 m ‹ J ≤ m^3"]:::refereed
   S38297["S38297 Conj TG'' - multi-step capped tower growth - r_(j+l) ≥ min((1+delta) r_j, m^(2+eps)) with l = ceil(m^theta), theta ‹ eps/2; weaker than TG' (S38190), still implies the goal (S38298)"]:::open
   S38298["S38298 reduction - TG'' (S38297) implies the goal S0023 through the height lemma S38018; TG' (S38190) implies TG'' with theta = 0 (Description)"]:::proved
   S38299["S38299 Conj PG - polynomial-gain law - r_(j+1) ≥ min((1 + c m^(-theta)) r_j, m^(2+eps)) for j ≤ m^theta log2^2 m, theta ‹ eps/2; implies TG'' (S38300) hence the goal; open window [m^(4/3+2 theta/3-o(1)), m^(2+eps))"]:::open
@@ -2665,7 +2665,7 @@ graph LR
   S38335["S38335 Conj BK (bra kill) - in the capped window some optimal decomposition of W_m^(j+1) has a block C and a stabilizer bra sigma on C, not orthogonal to W_m, that kills a constant fraction of its terms"]:::open
   S38336["S38336 Conj BK implies TG-prime (and hence the goal S0023 through S38191)"]:::refereed
   S38370["S38370 code-tree barrier for every number of registers - every code tree for psi_1 x ... x psi_k has at least (prod chi(psi_b))^(log2 phi) terms, for all k; exponent log2(3)/2 for k ≤ 2 and log2(5)/3 for k ≤ 3; sharp uniformly in k"]:::refereed
-  S38371["S38371 code trees cannot refute TG' - partitioned code trees for W_m^(x)k with ≥ 3 registers have ≥ ceil(m/2)^(log2 5) terms; two-register code trees for Psi x W_m have ≥ (ceil(m/2) chi(Psi))^(log2(3)/2) terms, a gain ≥ m^0.17 for chi(Psi) ‹ m^3"]:::proved
+  S38371["S38371 code trees cannot refute TG' - partitioned code trees for W_m^(x)k with ≥ 3 registers have ≥ ceil(m/2)^(log2 5) terms; two-register code trees for Psi x W_m have ≥ (ceil(m/2) chi(Psi))^(log2(3)/2) terms, a gain ≥ m^0.17 for chi(Psi) ‹ m^3"]:::refereed
   S38372["S38372 small gain forces near-full service for most terms and near-optimal slice decompositions for most slices (not every slice) - fractions below delta/eta; gain exactly 1 forces every term to cover the odd-weight hyperplane"]:::deprecated
   S38373["S38373 Q - sum-free Z_q-gons of W_m - is W_m = (1/q) sum_alpha X^(alpha) with X^(alpha) = 0 off a set A free of solutions to s1+s2+s3 = 0 and sum over nontrivial characters of chi(eta^(chi))^3 ≤ m^(2+eps), infinitely often for every eps?"]:::open
   S38410["S38410 IR_m (S38256) with constants delta, eps, m0 implies TG (S38019) and TG' (S38190) with delta, eps and max(m0, 3); corrects S38257"]:::proved
@@ -2755,7 +2755,7 @@ graph LR
   S39063["S39063 pinning barrier - on the W tower lambda_min of every decomposition is at most |T| (9/4m)^j, rank ratio = (4m/9) times theta ratio exactly, amplitude certificates are TG' at stall steps"]:::refereed
   S39064["S39064 transfer barrier - T^(x k), k = O(log m), has contraction norm, fidelity, extent and Pauli 4-norm no better than W_m, so base-uniform scalar growth laws give chi(T^N) ≥ 2^(c sqrt N)"]:::refereed
   S39065["S39065 Conj AT3 - some optimal decomposition of W_m^(x3) has Gram lambda_min ≥ chi^(-C) with C ‹ 1/2; the exact certificate the norm route needs (stronger than the height-three bound)"]:::open
-  S39066["S39066 AT3 (S39065) implies TG' (S38190), hence S0023"]:::proved
+  S39066["S39066 AT3 (S39065) implies TG' (S38190), hence S0023"]:::refereed
   S39100["S39100 Conj SML_loc corrected - S38982 with the width function r0(m) required only for m ≥ m0 (as stated, 2 ≤ r0(m) ≤ m/4 is impossible for m ≤ 7); at every partial-block stall some optimal decomposition loses c0 r chi(W_m^j)/m dimensions under a move of width r ≤ r0(m); implies PBIL_eta (S39101)"]:::open
   S39101["S39101 corrected SML_loc (S39100) implies PBIL_eta (S38980) with the same c0, eta, eps, m0; hence TG' by S38981"]:::proved
   S39220["S39220 Support code of a term - the C-support of a parity-projected stabilizer state is the odd part of F2^S plus a code without weight-1 words on the missing units"]:::refereed
@@ -21606,11 +21606,13 @@ graph LR
   S32868 -.-> S32865
   S32869 -.-> S32865
   S0004 --> S32866
+  S1125 --> S32866
   S0311 -.-> S32866
   S32860 -.-> S32866
   S32867 -.-> S32866
   S1125 -.-> S32866
   S0004 --> S32867
+  S1125 --> S32867
   S0311 -.-> S32867
   S0350 -.-> S32867
   S0368 -.-> S32867
@@ -25532,6 +25534,7 @@ graph LR
   S35864 -.-> S35866
   S35860 -.-> S35866
   S0004 --> S35867
+  S1125 --> S35867
   S1125 -.-> S35867
   S32866 -.-> S35867
   S32867 -.-> S35867
@@ -25919,6 +25922,7 @@ graph LR
   S0001 --> S36375
   S0004 --> S36375
   S0301 --> S36375
+  S37385 --> S36375
   S36171 -.-> S36375
   S35867 -.-> S36375
   S1125 -.-> S36375

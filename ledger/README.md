@@ -19,6 +19,9 @@ ledger/
   FRONTIER.md    generated: errors, tainted chains, weights, what to attack, what needs a referee
   GRAPH.md       generated: Mermaid DAG (renders in Obsidian)
   graph.dot      generated: Graphviz
+  OBJECTS.md     generated: table of object indexes
+  objects/       generated: object-S0004.md, every card about one definition
+  dossiers/      generated: dossier-S1125.md, one live card and its neighbourhood
 ```
 
 ## A card
@@ -53,6 +56,9 @@ lean: proved: Dicke.W.Pairing.w_theorem   # optional: Lean declarations discharg
 
 ## Evidence
 (pointers to proofs, logs, scripts, paper sections; appendable)
+
+## Attempts
+(optional: methods tried that did not settle the card, one line each; see "Attempts")
 
 ## History
 - YYYY-MM-DD what changed
@@ -121,6 +127,62 @@ reduction even when neither reaches the goal; that is how long chains appear.
 In `GRAPH.md` reduction edges are thick arrows; in `graph.dot` they are bold and
 purple.
 
+### Attempts
+
+The other sections of a card record what is known. `## Attempts` records what
+was tried and did not settle the card, so that the next agent does not walk the
+same route. One line per method:
+
+```
+- YYYY-MM-DD `attacks/roundNN/03-route.md` **stalled**: the method in a phrase; where it broke.
+```
+
+- The pointer is the file holding the notes of the attempt (a file, as for
+  `proofs`).
+- The outcome is one of `stalled` (no proof and no obstruction found),
+  `reduced` (the card was reduced to other open cards: cite the reduction
+  card), `barrier` (the method provably cannot reach the card: cite the card
+  that says so) and `partial` (a weaker statement was proved: cite it). The
+  last three must cite a card id; if that card does not exist yet, write it
+  first.
+- The text names the method and says where it broke, in a sentence or two.
+  Indented lines continue an entry.
+- Success is not an attempt: it changes the status and goes in History.
+- The section is append-only and stays on the card after it is settled.
+
+The builder warns on a malformed line, shows a card's attempts at the top of
+its dossier together with those recorded on cards one reduction away, and lists
+the attempted open cards in `FRONTIER.md`. Attempts are logged from 2026-11-24;
+earlier rounds are not backfilled wholesale (see Backfill policy), so an empty
+section on an old card does not mean nothing was tried.
+
+### Dossiers and object indexes
+
+`INDEX.md` and `FRONTIER.md` grow with the ledger and are no longer meant to be
+read in full. The builder writes two smaller views that follow the graph.
+
+- `dossiers/dossier-<id>.md`, one per live card (open and not parked, or
+  priority goal or milestone). It holds the Statement, every reduction
+  chain to a goal or milestone, the open cards it would settle, the Statements
+  of the cards it uses, the rest of its `uses` cone, the cards that use it, the
+  reductions into and out of it, `related` in both directions, and the refuted
+  and deprecated cards among all of these. An agent sent to a card starts here.
+- `objects/object-<id>.md`, one per definition card: every card about that
+  object, grouped by effective status, refuted and deprecated last. A card is
+  about the definitions it lists in `uses`; a card that lists none inherits the
+  definitions of the cards it uses (marked `inherited`). `OBJECTS.md` is the
+  table of these indexes, followed by the cards that are in none.
+- An object index of more than 200 cards is also split by tag:
+  `objects/object-<id>--<tag>.md` holds its cards carrying that tag, for every
+  tag on 15 to 200 of them (at most 30 pages, case ignored). Round labels and
+  kind or status words (`open`, `reduction`, `computation`, ...) get no page.
+  A dossier links the tag pages that match its own card's tags.
+
+All of these are regenerated on every build, and a dossier disappears when its
+card is settled or parked. Listing the definitions a statement is about in
+`uses` (rule 3) puts the card in the right index, and tags that name its topic
+(`second-layer`, `barrier`), in one spelling, put it on the right tag page.
+
 ### Formalization
 
 The optional field `lean:` makes the formalization DAG readable off the
@@ -160,9 +222,11 @@ lean: defined: Dicke.DickeShared.dickeVec, Dicke.W.Statement.wVec
    and errors if it changes. To fix a statement: set `status: deprecated`,
    `superseded_by: S0xxx`, create the new card. Everything else on the card may
    be appended to.
-2. **Search before you state.** Read `INDEX.md` and grep `cards/` for the
-   objects involved. Reuse an existing card (cite it in `uses`) rather than
-   restating. A statement that other proofs `use` is the ledger's citation.
+2. **Search before you state.** Search the object index of each definition the
+   statement involves (`OBJECTS.md` lists them), the shortest first; refuted
+   and deprecated cards are in it. `INDEX.md` and a search of `cards/` are the
+   fallback for an object with no definition card yet. Reuse an existing card
+   (cite it in `uses`) rather than restating. A statement that other proofs `use` is the ledger's citation.
 3. **Every proved claim names its dependencies.** `uses` lists the cards the
    proof invokes, including definitions. If the proof needs something not yet in
    the ledger, add it as a `stated` card first (that is how a proof sketch spawns
@@ -193,7 +257,11 @@ agent's deliverable is:
 - new cards (`stated` for what it conjectures, `proved` for what it proves, with
   `proofs` pointing at its route file in `attacks/roundNN/`);
 - for existing cards it settles: append to `Evidence`/`History`, set
-  `status: proved`, add the pointer. Never touch `## Statement`.
+  `status: proved`, add the pointer. Never touch `## Statement`;
+- for open cards it attacked and did not settle: one attempt line per method
+  it tried (see Attempts), in its report when it cannot edit the ledger. The
+  coordinator appends them at merge, and a round is not closed while a card it
+  attacked has no line from it.
 
 Referees read a card's Statement + proof pointer and write
 `attacks/roundNN/NN-referee-MM.md`; on Correct they add it to `referees:` and set

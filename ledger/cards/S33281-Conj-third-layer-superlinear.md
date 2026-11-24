@@ -37,3 +37,4 @@ Reductions into it: [[S33282]] (from [[S1125]], by slicing), [[S33294]] (increme
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-24 settled but not closed. The Statement follows from [[S37385]], whose last clause gives $\chi(D^n_k)\ge n^{6/5-o(1)}$ for every fixed $k\ge2$, and also from [[S1125]] with [[S33282]]. The card is left as an open conjecture because the reduction [[S35751]] assumes it and concludes the open [[S35750]]: closing it means rewriting S35751 and deciding S35750 in the same change.

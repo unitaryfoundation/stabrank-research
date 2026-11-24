@@ -14,6 +14,13 @@ of new cards (writes statement_sha into the frontmatter), computes the
                         attack, what awaits a referee
     ledger/GRAPH.md     the DAG as a Mermaid diagram (renders in Obsidian)
     ledger/graph.dot    the same for Graphviz
+    ledger/OBJECTS.md   the table of object indexes
+    ledger/objects/     object-<id>.md, one per definition card: every card about
+                        that object, refuted and deprecated ones included
+    ledger/dossiers/    dossier-<id>.md, one per live card: its statement, its
+                        reduction chains, what it rests on, what uses it, and the
+                        dead ends linked to it (read this, not INDEX or FRONTIER,
+                        when working on one card)
 
 The optional frontmatter field `lean:` records which Lean declarations of the
 private project `lean/` (or of the public library, prefix `LeanProofs`)
@@ -50,6 +57,16 @@ CHAIN_CAP = 30          # reduction chains collected per card and endpoint class
 DFS_BUDGET = 50000      # edge visits per card and endpoint class while collecting chains
 ID_RE = re.compile(r"^S\d{4,5}$")       # S0001 ... S99999 (round 52 uses five digits)
 EXTERNAL_PREFIXES = ("literature:", "memory:", "user:", "http://", "https://")
+
+# "## Attempts" section: what was tried on a card and did not settle it, one line per method:
+#   - YYYY-MM-DD `file with the notes` **outcome**: the method in a phrase; where it broke
+# stalled  no proof and no obstruction found
+# reduced  the card was reduced to other open cards (cite the reduction card)
+# barrier  the method provably cannot reach the card (cite the card that says so)
+# partial  a weaker statement was proved (cite it)
+ATTEMPT_OUTCOMES = ("stalled", "reduced", "barrier", "partial")
+ATTEMPT_RE = re.compile(r"^- (\d{4}-\d{2}-\d{2}) `([^`]+)` \*\*(\w+)\*\*: (.+)$", re.S)
+ATTEMPTS_SINCE = "2026-11-24"           # attempts are logged from this date; no wholesale backfill
 
 # lean: field.  Entry grammar:  <verdict>: <Module.decl>[, <Module.decl> ...] [(which part)]
 #   proved   the Statement is the conclusion of the named theorem(s)
@@ -152,6 +169,44 @@ def seal(path, text, h):
     path.write_text(new, encoding="utf-8")
 
 
+def parse_attempts(body, rel, warnings):
+    """Entries of the '## Attempts' section as dicts (date, pointer, outcome, text).
+    An entry is a line starting with '- '; indented lines continue it.  Anything else
+    in the section (a blank line, a line of prose) ends the current entry and is ignored.
+    A malformed entry is reported as a warning and skipped."""
+    text = section(body, "Attempts")
+    if not text:
+        return []
+    entries, cur = [], None
+    for line in text.splitlines():
+        if line.startswith("- "):
+            cur = [line.rstrip()]
+            entries.append(cur)
+        elif cur is not None and line[:1] in (" ", "\t") and line.strip():
+            cur.append(line.strip())
+        else:
+            cur = None
+    out = []
+    for parts in entries:
+        entry = " ".join(parts)
+        m = ATTEMPT_RE.match(entry)
+        if not m or m.group(3) not in ATTEMPT_OUTCOMES:
+            warnings.append(f"{rel}: bad attempt line, want '- YYYY-MM-DD `file` "
+                            f"**{'|'.join(ATTEMPT_OUTCOMES)}**: text', got: {entry[:80]}")
+            continue
+        date, ptr, outcome, txt = m.groups()
+        if outcome != "stalled" and not re.search(r"\bS\d{4,5}\b", txt):
+            warnings.append(f"{rel}: attempt of {date} is marked {outcome} but cites no card")
+        if not ptr.startswith(EXTERNAL_PREFIXES) and not (REPO / ptr.split("#", 1)[0]).exists():
+            warnings.append(f"{rel}: attempt pointer not found on disk: {ptr}")
+        out.append(dict(date=date, pointer=ptr, outcome=outcome, text=txt.strip()))
+    return out
+
+
+def attempt_line(a):
+    return f"{a['date']} **{a['outcome']}** `{a['pointer']}`: {a['text']}"
+
+
 # --------------------------------------------------------------------------
 # loading and validation
 # --------------------------------------------------------------------------
@@ -227,7 +282,8 @@ def load_cards():
             title=as_str(fm.get("title")), uses=as_list(fm.get("uses")),
             related=as_list(fm.get("related")), round=as_str(fm.get("round")),
             date=as_str(fm.get("date")), superseded_by=as_str(fm.get("superseded_by")),
-            tags=as_list(fm.get("tags")),
+            tags=as_list(fm.get("tags")), statement=stmt.strip(),
+            attempts=parse_attempts(body, rel, warnings),
             assumes=as_list(fm.get("assumes")), concludes=as_list(fm.get("concludes")))
     for c in cards.values():
         check_lean(c, errors, warnings)
@@ -573,7 +629,7 @@ def group_text(cards, eff, cid, label, chains, capped):
     return head + ": " + " | ".join(chain_text(cards, eff, cid, p) for p, _ in chains)
 
 
-def write_weights(out, cards, eff):
+def write_weights(out, cards, eff, rows):
     out.append("## Weights\n\n")
     out.append("Open non-parked cards with every reduction chain from them to a final "
                "`priority: goal` card and to a `priority: milestone` card (a statement worth "
@@ -592,7 +648,6 @@ def write_weights(out, cards, eff):
                "Under 'would settle', `*` marks a card reached only through a reduction that is not proved. "
                "'Implied by' lists the open cards that would settle this one: a card with no chain "
                "that is implied by a card with a chain is necessary for that route.\n\n")
-    rows = compute_weights(cards, eff)
     if not rows:
         out.append("_none_\n\n")
         return
@@ -614,8 +669,11 @@ def write_weights(out, cards, eff):
     out.append("\n")
 
 
-def write_frontier(cards, eff, errors, warnings):
+def write_frontier(cards, eff, errors, warnings, rows):
     out = [header("Frontier")]
+    out.append("Working on one card: read its dossier `ledger/dossiers/dossier-<id>.md` instead "
+               "of this file. Stating a new card: search `ledger/OBJECTS.md` and the object "
+               "indexes it lists.\n\n")
 
     def block(title, items, note=""):
         out.append(f"## {title}\n\n")
@@ -641,7 +699,7 @@ def write_frontier(cards, eff, errors, warnings):
     block("Tainted: depends on something refuted or deprecated", tainted,
           "Repair the chain (new card for the dependency) or deprecate these.")
 
-    write_weights(out, cards, eff)
+    write_weights(out, cards, eff, rows)
 
     def deps_settled(c):
         return all(d in cards and eff[d][0] not in BAD and
@@ -664,6 +722,21 @@ def write_frontier(cards, eff, errors, warnings):
                     if d in cards and not (eff[d][0] == "refereed" or rank_of(eff[d][0]) >= SETTLED)]
             blocked.append(row(c, "waiting on " + ", ".join(weak)))
     block("Open but blocked: a dependency is itself unsettled", blocked)
+
+    attempted = []
+    for cid, c in sorted(cards.items(), key=lambda kv: -len(kv[1]["attempts"])):
+        if not (is_open(c) and c["priority"] != "parked" and c["attempts"]):
+            continue
+        tally = {}
+        for a in c["attempts"]:
+            tally[a["outcome"]] = tally.get(a["outcome"], 0) + 1
+        last = max(a["date"] for a in c["attempts"])
+        attempted.append(row(c, f"{len(c['attempts'])} attempts, last {last}: "
+                                + ", ".join(f"{k} {v}" for k, v in sorted(tally.items()))))
+    block("Attempts recorded on open cards", attempted,
+          "Most-attempted first, from each card's `## Attempts` section; the lines themselves "
+          f"are in the card's dossier. Attempts are logged from {ATTEMPTS_SINCE}: an open card "
+          "missing here has no reported attempt since then, not necessarily none before.")
 
     sorry = [row(c) for cid, c in cards.items()
              if c["kind"] not in OPEN_KINDS and c["kind"] != "definition"
@@ -792,6 +865,398 @@ def write_graph(cards, eff):
 
 
 # --------------------------------------------------------------------------
+# object indexes and dossiers: reading the ledger along the DAG
+# --------------------------------------------------------------------------
+# An agent working on one card should not have to read INDEX.md or FRONTIER.md.
+#   ledger/dossiers/dossier-<id>.md   one per live card: its statement, its reduction
+#                                     chains, what it rests on, what uses it, and the
+#                                     refuted and deprecated cards linked to it
+#   ledger/objects/object-<id>.md     one per definition card: every card about that
+#                                     object, refuted and deprecated ones included
+#   ledger/OBJECTS.md                 the table of object indexes
+LIST_CAP = 80           # rows per list in a dossier or in OBJECTS.md
+STATEMENT_CAP = 25      # direct dependencies whose Statement a dossier quotes
+OBJECT_GROUPS = [       # effective status -> section title, in reading order
+    ("open", "Open: conjectures and questions"),
+    ("stated", "Stated: no proof attached, or resting on an open card"),
+    ("claimed", "Claimed"),
+    ("tainted", "Tainted"),
+    ("proved", "Proved, not refereed"),
+    ("refereed", "Refereed"),
+    ("refuted", "Refuted: do not state these again"),
+    ("deprecated", "Deprecated: withdrawn statements"),
+]
+
+
+BIG_INDEX = 200         # an object index above this many cards is also split by tag
+TAG_CAP = 40            # OBJECTS.md lists twice this many tags
+TAG_MIN, TAG_MAX = 15, 200   # a tag gets a page when this many cards of the index carry it
+TAG_PAGES = 30          # tag pages per big object index, most frequent tags first
+TAG_STOP = {            # kind and status words: no topic, so no page
+    "open", "conjecture", "question", "definition", "computation", "reduction", "theorem",
+    "lemma", "proposition", "refuted", "deprecated", "successor",
+}
+
+
+def topic_tags(c):
+    """A card's tags as topic keys: lower-cased, without round labels and kind or status words."""
+    out = {}
+    for t in c["tags"]:
+        k = t.strip().lower()
+        if k and k not in TAG_STOP and not re.match(r"round\d+$", k):
+            out[k] = True
+    return list(out)
+
+
+def status_groups(out, cards, eff, rows):
+    """Append rows = [(card, inherited)] grouped by effective status, dead cards last."""
+    for label, title in OBJECT_GROUPS:
+        group = [(cid, inh) for cid, inh in rows if eff[cid][0] == label]
+        if not group:
+            continue
+        out.append(f"## {title} ({len(group)})\n\n")
+        out.extend(f"- {card_row(cards, eff, cid, inh)}\n" for cid, inh in group)
+        out.append("\n")
+
+
+def view_header(title):
+    """Header without a date, so that an unchanged view is byte-identical across builds."""
+    return (f"# {title}\n\n_Generated by `ledger/build.py`. Do not edit; edit the cards in "
+            "`ledger/cards/` and rebuild._\n\n")
+
+
+def tag_counts(cards, ids):
+    """[(tag, number of the given cards carrying it)], most frequent first."""
+    counts = {}
+    for cid in ids:
+        for t in dict.fromkeys(cards[cid]["tags"]):
+            counts[t] = counts.get(t, 0) + 1
+    return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
+
+
+def uniq(ids, cards):
+    """ids without repeats, in order, keeping only the ids of existing cards."""
+    return [d for d in dict.fromkeys(ids) if d in cards]
+
+
+def is_dead(c):
+    return c["status"] in ("refuted", "deprecated")
+
+
+def compute_objects(cards):
+    """card -> (definitions it is about, inherited).  A card is about the definition
+    cards it lists in `uses`.  A card that lists none inherits the definitions of the
+    cards it uses (inherited = True), so every card with a dependency lands in an index."""
+    memo = {}
+
+    def visit(cid, stack):
+        if cid in memo:
+            return memo[cid]
+        if cid in stack:                       # a cycle is already reported as an error
+            return ((), True)
+        deps = uniq(cards[cid]["uses"], cards)
+        direct = [d for d in deps if cards[d]["kind"] == "definition"]
+        if direct:
+            memo[cid] = (tuple(direct), False)
+            return memo[cid]
+        stack.add(cid)
+        acc = {}
+        for d in deps:
+            for o in visit(d, stack)[0]:
+                acc[o] = True
+        stack.discard(cid)
+        memo[cid] = (tuple(acc), True)
+        return memo[cid]
+
+    for cid in cards:
+        visit(cid, set())
+    return memo
+
+
+def object_members(cards, objects):
+    """definition -> [(card about it, inherited)], in card order."""
+    members = {}
+    for cid in cards:
+        ids, inherited = objects[cid]
+        for o in ids:
+            members.setdefault(o, []).append((cid, inherited))
+    return members
+
+
+def card_row(cards, eff, cid, inherited=False):
+    """'[[S0017]] **refereed** title (theorem, priority high, declared proved)'"""
+    c, label = cards[cid], eff[cid][0]
+    notes = [c["kind"]]
+    if c["priority"] != "normal":
+        notes.append("priority " + c["priority"])
+    if c["kind"] not in OPEN_KINDS and c["kind"] != "definition" and c["status"] != label:
+        notes.append("declared " + c["status"])
+    if inherited:
+        notes.append("inherited")
+    s = f"{wl(c)} **{label}** {c['title']} ({', '.join(notes)})"
+    if c["superseded_by"] in cards:
+        s += f", superseded by {wl(cards[c['superseded_by']])}"
+    return s
+
+
+def capped(lines):
+    if len(lines) <= LIST_CAP:
+        return lines
+    return lines[:LIST_CAP] + [f"and {len(lines) - LIST_CAP} more"]
+
+
+def bullets(out, lines, empty="_none_"):
+    if lines:
+        out.extend(f"- {x}\n" for x in capped(lines))
+    else:
+        out.append(empty + "\n")
+    out.append("\n")
+
+
+def clear_generated(folder, pattern):
+    """Empty a folder of generated files (only files this builder names)."""
+    folder.mkdir(exist_ok=True)
+    for p in folder.glob(pattern):
+        p.unlink()
+
+
+def write_objects(cards, eff, objects, members):
+    folder = ROOT / "objects"
+    clear_generated(folder, "object-S*.md")
+    table, tagpages = [], {}           # tagpages: (definition, tag) -> (page name, cards)
+    for oid, c in cards.items():
+        if c["kind"] != "definition" or oid not in members:
+            continue
+        rows = members[oid]
+        counts = {}
+        for cid, _ in rows:
+            counts[eff[cid][0]] = counts.get(eff[cid][0], 0) + 1
+        out = [view_header(f"Object index: {oid} {c['title']}")]
+        out.append(f"Every card about {wl(c)}: the cards that list it in `uses`, and the cards "
+                   "that list no definition and inherit this one from the cards they use "
+                   f"(marked inherited). {len(rows)} cards: "
+                   + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())) + ". "
+                   "Search this page before stating a new card about this object. Refuted and "
+                   "deprecated cards come last.\n\n")
+        if len(rows) > BIG_INDEX:
+            by_tag = {}
+            for cid, inh in rows:
+                for t in topic_tags(cards[cid]):
+                    by_tag.setdefault(t, []).append((cid, inh))
+            banded = sorted(((t, m) for t, m in by_tag.items() if TAG_MIN <= len(m) <= TAG_MAX),
+                            key=lambda kv: (-len(kv[1]), kv[0]))[:TAG_PAGES]
+            links, slugs = [], set()
+            for t, m in banded:
+                slug = re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+                if not slug or slug in slugs:
+                    continue
+                slugs.add(slug)
+                name = f"object-{oid}--{slug}"
+                page = [view_header(f"Object index: {oid} {c['title']}, tag {t}")]
+                page.append(f"The {len(m)} cards of [[object-{oid}]] tagged `{t}` (case ignored), "
+                            "by effective status. Refuted and deprecated cards come last.\n\n")
+                status_groups(page, cards, eff, m)
+                (folder / f"{name}.md").write_text("".join(page), encoding="utf-8")
+                tagpages[(oid, t)] = (name, len(m))
+                links.append(f"[[{name}|{t}]] ({len(m)})")
+            out.append("This index is too long to read in one pass. Read the page of the tag you "
+                       "need instead: " + ", ".join(links) + f". A tag has a page when {TAG_MIN} to "
+                       f"{TAG_MAX} cards of this index carry it; round labels and kind or status "
+                       "words have none.\n\n")
+        out.append("## Definition\n\n" + c["statement"] + "\n\n")
+        status_groups(out, cards, eff, rows)
+        (folder / f"object-{oid}.md").write_text("".join(out), encoding="utf-8")
+        dead = counts.get("refuted", 0) + counts.get("deprecated", 0)
+        table.append(f"| {wl(c)} | {c['title']} | {len(rows)} | {counts.get('open', 0)} | "
+                     f"{dead} | [[object-{oid}]] |\n")
+
+    out = [view_header("Object indexes")]
+    out.append("One index per definition card that some card is about: "
+               "`ledger/objects/object-<id>.md`. A card is about the definitions it lists in "
+               "`uses`; a card that lists none inherits the definitions of the cards it uses. "
+               "Before stating a new card, search the index of each object it involves, the "
+               "shortest first. Refuted and deprecated cards are in the indexes, so a statement "
+               "that already failed is found there.\n\n")
+    out.append("| definition | title | cards | open | refuted or deprecated | index |\n")
+    out.append("|---|---|---|---|---|---|\n")
+    out.extend(table)
+    out.append("\n")
+    unused = [cid for cid, c in cards.items() if c["kind"] == "definition" and cid not in members]
+    if unused:
+        out.append("## Definitions no card is about\n\n")
+        bullets(out, [card_row(cards, eff, d) for d in unused])
+    homeless = [cid for cid, c in cards.items() if c["kind"] != "definition" and not objects[cid][0]]
+    if homeless:
+        out.append(f"## Cards in no object index ({len(homeless)})\n\n"
+                   "No definition is reachable through their `uses`. Add the definitions the "
+                   "statement is about to `uses` (frontmatter is not sealed).\n\n")
+        bullets(out, [card_row(cards, eff, d) for d in homeless])
+    tags = tag_counts(cards, list(cards))
+    out.append(f"## Tags ({len(tags)} in use)\n\n"
+               "Most frequent first, with the number of cards carrying each.\n\n"
+               + ", ".join(f"{t} ({k})" for t, k in tags[:2 * TAG_CAP]) + "\n")
+    (ROOT / "OBJECTS.md").write_text("".join(out), encoding="utf-8")
+    return len(table), tagpages
+
+
+def has_dossier(c):
+    """Live cards: open and not parked, or marked goal or milestone."""
+    if is_dead(c):
+        return False
+    if is_open(c):
+        return c["priority"] != "parked"
+    return c["priority"] in ("goal", "milestone")
+
+
+def cone_depths(cards, cid):
+    """card in the `uses` cone of cid -> its distance from cid, nearest first."""
+    depth, queue = {cid: 0}, [cid]
+    while queue:
+        x = queue.pop(0)
+        for d in uniq(cards[x]["uses"], cards):
+            if d not in depth:
+                depth[d] = depth[x] + 1
+                queue.append(d)
+    del depth[cid]
+    return depth
+
+
+def write_dossiers(cards, eff, rows, objects, members, tagpages):
+    folder = ROOT / "dossiers"
+    clear_generated(folder, "dossier-S*.md")
+    used_by, related_by, red_in, red_out, replaces = {}, {}, {}, {}, {}
+    for cid, c in cards.items():
+        for d in uniq(c["uses"], cards):
+            used_by.setdefault(d, []).append(cid)
+        for d in uniq(c["related"], cards):
+            related_by.setdefault(d, []).append(cid)
+        for d in uniq(c["concludes"], cards):
+            red_in.setdefault(d, []).append(cid)
+        for d in uniq(c["assumes"], cards):
+            red_out.setdefault(d, []).append(cid)
+        if c["superseded_by"] in cards:
+            replaces.setdefault(c["superseded_by"], []).append(cid)
+    weight = {r["id"]: r for r in rows}
+
+    def row(d):
+        return card_row(cards, eff, d)
+
+    def links(ids):
+        return " ".join(wl(cards[d]) for d in uniq(ids, cards))
+
+    n = 0
+    for cid, c in cards.items():
+        if not has_dossier(c):
+            continue
+        label, link = eff[cid]
+        out = [view_header(f"Dossier: {cid} {c['title']}")]
+        out.append("Start here when you work on this card. It collects what the ledger's graph "
+                   "says about it, so that `INDEX.md` and `FRONTIER.md` need not be read. Before "
+                   "stating a new card, search the object indexes listed at the end.\n\n")
+
+        out.append("## The card\n\n")
+        facts = [f"file `{c['file']}`", f"kind {c['kind']}", f"declared {c['status']}",
+                 f"effective {label}" + (f" (weakest link {wl(cards[link])})" if link != cid else ""),
+                 f"priority {c['priority']}", f"round `{c['round']}`"]
+        if c["tags"]:
+            facts.append("tags " + ", ".join(c["tags"]))
+        out.append(f"{wl(c)}: " + "; ".join(facts) + ".\n\n")
+        out.append("### Statement\n\n" + c["statement"] + "\n\n")
+
+        out.append("## Attempts so far\n\n"
+                   "Methods already tried on this card that did not settle it. Read the notes "
+                   "before taking the same route.\n\n")
+        bullets(out, [attempt_line(a) for a in sorted(c["attempts"], key=lambda a: a["date"],
+                                                      reverse=True)],
+                f"_none recorded. Attempts are logged from {ATTEMPTS_SINCE}; for earlier work "
+                f"read the card's History and the README of `{c['round']}`._")
+        hops = [a for rid in red_in.get(cid, []) for a in cards[rid]["assumes"]] \
+            + [d for rid in red_out.get(cid, []) for d in cards[rid]["concludes"]]
+        nearby = [f"{wl(cards[d])}: {attempt_line(a)}" for d in uniq(hops, cards) if d != cid
+                  for a in cards[d]["attempts"]]
+        if nearby:
+            out.append("### On cards one reduction away\n\n")
+            bullets(out, nearby)
+
+        out.append("## Chains to the goal and to milestones\n\n")
+        r = weight.get(cid)
+        if r is None:
+            out.append("Not an open card, so no reduction chains are computed from it.\n\n")
+        else:
+            lines = ["this card is a final goal"] if r["final"] else []
+            for name, target in (("goal", "the goal"), ("milestone", "a milestone")):
+                chains, stopped = r["groups"][name]
+                for p, ok in chains:
+                    lines.append(f"to {target}, {chain_text(cards, eff, cid, p)}"
+                                 + ("" if ok else " (passes through a reduction that is not proved)"))
+                if stopped:
+                    lines.append(f"the listing of chains to {target} stopped at {len(chains)}")
+            bullets(out, lines, "No chain of reduction cards leads from this card to a goal or a milestone.")
+            if r["settles"]:
+                out.append("Proving it would settle: "
+                           + " ".join(wl(cards[d]) + ("" if ok else "*") for d, ok in r["settles"])
+                           + " (`*`: only through a reduction that is not proved).\n\n")
+            if r["implied_by"]:
+                out.append("Open cards that would settle it: " + links(r["implied_by"]) + ".\n\n")
+
+        depth = cone_depths(cards, cid)
+        direct = [d for d in depth if depth[d] == 1]
+        deeper = [d for d in depth if depth[d] > 1]
+        out.append(f"## What it rests on ({len(depth)} cards in the `uses` cone)\n\n")
+        if not direct:
+            out.append("_nothing: `uses` is empty_\n\n")
+        for d in direct[:STATEMENT_CAP]:
+            out.append(f"### {row(d)}\n\n{cards[d]['statement']}\n\n")
+        rest = direct[STATEMENT_CAP:] + deeper
+        if rest:
+            out.append(f"### Further cards of the cone ({len(rest)})\n\n")
+            bullets(out, [f"depth {depth[d]}: {row(d)}" for d in rest])
+
+        out.append("## What uses it\n\n")
+        bullets(out, [row(d) for d in used_by.get(cid, []) if not is_dead(cards[d])],
+                "_no live card lists it in `uses`_")
+
+        out.append("## Reductions\n\n")
+        lines = [f"into it: {row(rid)}; assumes {links(cards[rid]['assumes'])}"
+                 for rid in red_in.get(cid, []) if not is_dead(cards[rid])]
+        lines += [f"out of it: {row(rid)}; assumes {links(cards[rid]['assumes'])}; "
+                  f"concludes {links(cards[rid]['concludes'])}"
+                  for rid in red_out.get(cid, []) if not is_dead(cards[rid])]
+        bullets(out, lines, "_no live reduction card names it_")
+
+        rel = uniq(c["related"] + related_by.get(cid, []), cards)
+        out.append("## Related\n\n")
+        bullets(out, [row(d) for d in rel if not is_dead(cards[d])])
+
+        near = uniq(used_by.get(cid, []) + rel + replaces.get(cid, []) + red_in.get(cid, [])
+                    + red_out.get(cid, []) + list(depth), cards)
+        out.append("## Dead ends nearby\n\n"
+                   "Refuted and deprecated cards linked to this one. Read their Evidence before "
+                   "trying the same statement.\n\n")
+        bullets(out, [row(d) for d in near if is_dead(cards[d])],
+                "_none linked; the object indexes below list every refuted card about the same objects_")
+
+        out.append("## Object indexes\n\n"
+                   "Every card about the same objects, refuted ones included. Search these before "
+                   "stating a new card; the shortest index is the most specific.\n\n")
+        objs = sorted(objects[cid][0], key=lambda o: len(members.get(o, [])))
+        lines = []
+        for o in objs:
+            s = f"[[object-{o}]] {cards[o]['title']}: {len(members.get(o, []))} cards"
+            mine = [f"[[{tagpages[(o, t)][0]}|{t}]] ({tagpages[(o, t)][1]})"
+                    for t in topic_tags(c) if (o, t) in tagpages]
+            if mine:
+                s += "; by this card's tags: " + ", ".join(mine)
+            lines.append(s)
+        bullets(out, lines,
+                "_no definition is reachable through `uses`; add the definitions the statement is about_")
+
+        (folder / f"dossier-{cid}.md").write_text("".join(out), encoding="utf-8")
+        n += 1
+    return n
+
+
+# --------------------------------------------------------------------------
 # handoff bundle: the frontier, its dependency cone, and the files they cite
 # --------------------------------------------------------------------------
 
@@ -897,9 +1362,14 @@ def main():
         return 1
     cards, errors, warnings, sealed = load_cards()
     eff = compute_effective(cards, errors)
+    rows = compute_weights(cards, eff)
     write_index(cards, eff)
-    write_frontier(cards, eff, errors, warnings)
+    write_frontier(cards, eff, errors, warnings, rows)
     write_graph(cards, eff)
+    objects = compute_objects(cards)
+    members = object_members(cards, objects)
+    nobjects, tagpages = write_objects(cards, eff, objects, members)
+    ndossiers = write_dossiers(cards, eff, rows, objects, members, tagpages)
     if "--handoff" in sys.argv:
         i = sys.argv.index("--handoff")
         target = sys.argv[i + 1] if len(sys.argv) > i + 1 else "ledger/handoff"
@@ -917,7 +1387,8 @@ def main():
         print("warning:", w)
     for e in errors:
         print("ERROR:", e)
-    print("wrote INDEX.md, FRONTIER.md, GRAPH.md, graph.dot")
+    print("wrote INDEX.md, FRONTIER.md, GRAPH.md, graph.dot, OBJECTS.md, "
+          f"{nobjects} object indexes, {len(tagpages)} tag pages, {ndossiers} dossiers")
     return 1 if errors else 0
 
 
