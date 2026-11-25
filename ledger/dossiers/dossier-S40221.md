@@ -16,7 +16,7 @@ With $v(m)$ as in S39984: there is $\epsilon>0$ with $v(m)\ge m^{2+\epsilon}$ fo
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round61-gain`._
+- 2026-11-25 **stalled** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: companion check beyond `S40560` found no non-hull spectral/Walsh inequality on $M(V) = P_U P_V P_U$ separating $m$ affinely independent unit servers from `S40220`-type flat-indicator covers without beating $\gamma = 1/2$ on $q(m)$.
 
 ## Chains to the goal and to milestones
 
@@ -75,17 +75,18 @@ _no live reduction card names it_
 - [[S39982-location-sensitive-leverage-is-pinned-restatement-of-counts|S39982]] **proved** location-sensitive leverage on the units is pinned - full leverage on the isolating flats is membership, and a single function with leverage 2^m/m at every unit is a unimodular ball function, so these certificates are counts below fs(W_m) (proposition, declared refereed)
 - [[S2303-clifford-stable-rank-uncertainty-and-quadratic-phase-and|S2303]] **refereed** Clifford stable-rank uncertainty sr(A) >= 2^n / B(k) and Omega(n^2 / log n) quadratic-phase rank of AND_n (theorem, priority high)
 - [[S4484-direct-sum-gain-barrier|S4484]] **proved** direct-sum barrier - a gain g over Q(n) gives chi(D^n_k) >= g and a decomposition of delta_0 with O(2^(n/2)/g) terms (proposition, priority high, declared refereed)
+- [[S40560-unit-gram-matrix-code-spectrum-loewner-recursion-and-flat-hull-dp-barrier-corrected|S40560]] **proved** unit Gram matrix code spectrum, Loewner-order Pauli elimination recursion, and flat-hull DP barrier for RFSW and RDS (corrected S40483) (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S40483-unit-gram-matrix-code-spectrum-and-loewner-recursion-flat-hull-barrier-for-RFSW|S40483]] **deprecated** unit Gram matrix code spectrum, Loewner-order Pauli elimination recursion, and flat-hull barrier capping hull-code DP bounds for RFSW and RDS at m squared over log m (theorem), superseded by [[S40560-unit-gram-matrix-code-spectrum-loewner-recursion-and-flat-hull-dp-barrier-corrected|S40560]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--full-support|full-support]] (55), [[object-S0004--norm-based|norm-based]] (79)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--full-support|full-support]] (142), [[object-S0001--norm-based|norm-based]] (123)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--full-support|full-support]] (58), [[object-S0004--norm-based|norm-based]] (136)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--full-support|full-support]] (157)
 

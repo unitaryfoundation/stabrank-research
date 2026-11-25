@@ -18,6 +18,13 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round59-bk-star`._
 
+### On cards one reduction away
+
+- [[S38980-Conj-PBIL-eta-partial-block-increment-law-at-partial-block-stalls|S38980]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md`: [[S40727]](a.1),(b.2) proves PBIL_eta with r = 2 at every partial-block stall satisfying either D_C^avg(T) <= 3 m / (128 c_0) (non-NORM-BASED, all K) or D_C^*(T) <= c^2 K^(-1/2-o(1)) (NORM-BASED, K <= c^(2-o(1))), leaving only high-directional-diversity stalls.
+- [[S38980-Conj-PBIL-eta-partial-block-increment-law-at-partial-block-stalls|S38980]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/15-attacking-BJ4-SC-and-directional-diversity.md`: [[S41042]](d.2) strictly strengthens [[S40727]](a.1) non-NORM-BASED at all ranks K to f(c) - f(c-2) >= g / (96 kappa_bar_C^(0),avg(T; M_c)) for all c >= 8 using exact symplectic zero-intersection transversality and Kruskal-covering cancellation, leaving only high-component-count / high-diversity stalls.
+- [[S38980-Conj-PBIL-eta-partial-block-increment-law-at-partial-block-stalls|S38980]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md`: [[S41123]](b.2) lifts [[S41042]](d.2) non-NORM-BASED at all ranks K to true common-Pauli covering f(c) - f(c-2) >= g / (96 C_bar_cp^(0),avg(T; floor(c/2) - 2)) for all c >= 6, killing common-Pauli-clustered partial-block stalls while leaving high-covering-number stalls open.
+- [[S38980-Conj-PBIL-eta-partial-block-increment-law-at-partial-block-stalls|S38980]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md`: [[S41362]](c.2) uses non-NORM-BASED code-projector R5 to prove uniform directional ball-size caps |B_{d_C}(u, s-1)| < 2 eta g (and < 12 s eta g / c at an averaged stage c') around every fat term at all ranks K, forcing multi-scale independent packings E[alpha(G_{s-1})] > max(3/(20 eta), c/(40 s eta)) for 1 <= s <= floor(c/8).
+
 ## Chains to the goal and to milestones
 
 - to the goal, 3 hops: [[S39101-SML-loc-corrected-implies-PBIL-eta|S39101]] (proved) -> [[S38980-Conj-PBIL-eta-partial-block-increment-law-at-partial-block-stalls|S38980]]; [[S38981-PBIL-implies-PBIL-eta-implies-TG-prime|S38981]] (refereed) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S38191-TG-implies-TG-prime-and-TG-prime-implies-goal|S38191]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
@@ -65,6 +72,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (113)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (124)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
 

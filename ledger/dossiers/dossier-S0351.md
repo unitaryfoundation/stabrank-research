@@ -16,7 +16,16 @@ $c^*_3>0$, that is, $\chi(D^n_3)=\Omega(n^3)$.
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/dicke-program`._
+- 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/14-entangled-shell-E-infinity.md`: [[S40920]] proves Mod-r Vector-Valued Point-Rank unconditionally at alpha = 4/3 (r + |S_F| >= d^(4/3-o(1))), [[S41081]] isolates the continuous-norm and R^3 code-merging barriers above 4/3, and [[S40927]] reduces beating n^(32/25) (at alpha > 32/21), beating n^(4/3) (at alpha > 4/3), reaching n^(2-(4/5)^(k-1)-o(1)) (at alpha = 2), and settling [[S0622]]/[[S0023]] (at alpha > 2) to Conj MVPR(alpha) ([[S40926]]).
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md`: [[S41203]] unconditionally breaks N^(4/3) up to N^(3/2)/log N for general arbitrarily entangled W_m^(x)J tensor T^(x)n and W_m^(x)J tensor D^n_(floor(n/4)) via fidelity-driven MVPR ([[S41201]]), and [[S41205]] extends [[S40927]] to multi-block MVPR(alpha) (giving general entangled W-tower rank m^(alpha(1+theta)-delta) and Dicke rank n^(alpha-delta) at k = Theta(sqrt n) for all alpha > 4/3); fixed-layer Dicke D^n_3 beyond n^(32/25) still needs MVPR(alpha) in the r >> d, L_Psi << d regime.
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/27-code-capture-MVPR-and-FSQP.md`: Direct Gilbert-Varshamov Shell-E_infinity + Perturbed Code-Capture proves unconditional constant-delta approximate and exact pure-Dicke rank chi_delta(D^N_k) >= c_delta N k_* log2(2N/k_*)/log2(2N) ([[S41443]]), hitting Omega(N^(1+beta)) with zero log loss across beta in [1/3, 1) (beating S40447, S2442, and S41320) and giving the first superlinear chi_delta(D^N_k) down to k_* = Theta_delta(log N), while fixed k = O(1) stays linear in N under code-capture splitting.
+
+### On cards one reduction away
+
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: proves the full weight-2 support law S_2(K) <= K^(5/3+o(1)) ([[S40442]]) and cross-block R5 move ([[S40448]]), but direct D^n_2 / two-block W_m x W_m closure remains stalled at n^(6/5) (d_u = Theta(n^(4/5))) and globally capped at n^(4/3) by [[S40524]].
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: coordinate-support local closure ([[S40800]]) pins any m^(6/5+eps) (resp. m^(32/25+eps)) decomposition to average block-A coordinate support >= m^(1-5eps-o(1)) and reduces beating 6/5 and 32/25 to SC(eta) ([[S40803]], [[S40804]], fixing [[S40410]]'s S0319 calibration conflict [[S40802]](b)); random restriction ([[S40686]]) forces unconditional m^(4/15-o(1)) single-halving drops ([[S40801]](a)), while multi-move epochs hit the exact m^(6/5) rate and slice closure hits the Z_S primal-dual barrier ([[S40801]](b)).
+- [[S0023-Conj-superquadratic|S0023]]: 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md`: reduced exact [[S0023]] in one line (via $\Psi_2(T^{\otimes n}) = (3/4)^n$) to the degree-4 Clifford-invariant stabilizer Renyi-2 / Gowers-$U^3$ conjecture [[S41166]] ([[S41167]]), which bypasses `AND_n` / [[S39404]], [[S40885]], and [[S41001]](1).
+- [[S0023-Conj-superquadratic|S0023]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md`: direct $\Psi_4$ Hölder DP without `S2301` Pauli averaging proves $\chi(T^{\otimes n})\ge(\frac{\log_2(16/9)^2}{128}-o(1))\frac{n^2}{\log_2 n}\approx(0.005383-o(1))\frac{n^2}{\log_2 n}$ ([[S41401]]), beating `S4391`'s universal rank-extent constant by $65\%$ while staying at $n^2/\log n$.
 
 ## Chains to the goal and to milestones
 
@@ -233,13 +242,13 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 - [[S3123-two-pair-remainder-free-translation-slicing-and-matching-dichotomy|S3123]] **deprecated** Two-pair remainder-free translation reflection slicing and matching-depth layer-drop dichotomy on deep cells (theorem, priority high), superseded by [[S3956-two-pair-remainder-free-translation-covering-on-external-index-set|S3956]]
 - [[S3124-direct-tower-free-cell-cardinality-via-erdos-rado-sunflower-collapse|S3124]] **refuted** Direct tower-free cell cardinality and layer-drop capacity bounds via Erdos-Rado sunflower collapse (theorem, priority high), superseded by [[S4302-erdos-rado-cell-cardinality-and-layer-drop-corrected|S4302]]
 - [[S3125-master-fixed-k-sunflower-and-disjoint-pair-cell-collapse-k3-k5-k7|S3125]] **refuted** Master fixed-k sunflower and disjoint-pair cell collapse synthesis with zero-crosstalk 3-cell pruning at k = 3, 5, 7 (theorem, priority high), superseded by [[S3957-cell-capacity-minimum-of-hull-matching-and-sunflower-bounds|S3957]]
-- and 70 more
+- and 71 more
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 101 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--layer-constant|layer-constant]] (23), [[object-S0004--lower-bound|lower-bound]] (132)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (147)
+- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 116 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--layer-constant|layer-constant]] (23), [[object-S0004--lower-bound|lower-bound]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (182)
 

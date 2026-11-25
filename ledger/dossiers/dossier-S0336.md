@@ -18,6 +18,11 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/dicke-program`._
 
+### On cards one reduction away
+
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: proves the full weight-2 support law S_2(K) <= K^(5/3+o(1)) ([[S40442]]) and cross-block R5 move ([[S40448]]), but direct D^n_2 / two-block W_m x W_m closure remains stalled at n^(6/5) (d_u = Theta(n^(4/5))) and globally capped at n^(4/3) by [[S40524]].
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: coordinate-support local closure ([[S40800]]) pins any m^(6/5+eps) (resp. m^(32/25+eps)) decomposition to average block-A coordinate support >= m^(1-5eps-o(1)) and reduces beating 6/5 and 32/25 to SC(eta) ([[S40803]], [[S40804]], fixing [[S40410]]'s S0319 calibration conflict [[S40802]](b)); random restriction ([[S40686]]) forces unconditional m^(4/15-o(1)) single-halving drops ([[S40801]](a)), while multi-move epochs hit the exact m^(6/5) rate and slice closure hits the Z_S primal-dual barrier ([[S40801]](b)).
+
 ## Chains to the goal and to milestones
 
 - to the goal, 3 hops: [[S0355-c-separability-implies-second-layer-constant-positive|S0355]] (refereed) -> [[S0338-Conj-second-layer-constant-positive|S0338]]; [[S33296-increment-law-and-c2-positive-imply-c3-positive|S33296]] (refereed, jointly with [[S33292-Conj-increment-law-third-layer|S33292]]) -> [[S0351-Conj-third-layer-constant-positive|S0351]]; [[S0352-layer-constant-positive-k-ge-3-implies-goal|S0352]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
@@ -98,7 +103,7 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 101 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (132)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (147)
+- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 116 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (182)
 

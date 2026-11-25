@@ -22,7 +22,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S33281-Conj-third-layer-superlinear|S33281]] [[S34138-Q-triple-W-product-superlinear|S34138]] [[S34739-Q-polynomial-group-lemma|S34739]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S33281-Conj-third-layer-superlinear|S33281]] [[S34138-Q-triple-W-product-superlinear|S34138]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S35508-Conj-DD3-dense-dimension|S35508]].
 
@@ -44,8 +44,6 @@ _no live card lists it in `uses`_
 ## Related
 
 - [[S35232-DL3-equivalent-to-PG-below-three|S35232]] **proved** reduction - the dense layer-3 law DL_3 (S35231) holds iff PG(beta) holds for some beta < 3 (S34739) (theorem, declared refereed)
-- [[S34739-Q-polynomial-group-lemma|S34739]] **open** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question)
-- [[S35227-Q-DL2-dense-second-layer-law|S35227]] **open** DL_2 dense layer-2 law - do weighted graph vectors with m vertices and at least m^(2-eta) edges have stabilizer rank at least c m^(1+eps)? (question, priority high)
 - [[S33281-Conj-third-layer-superlinear|S33281]] **open** the third Dicke layer has superlinear exact rank - chi(D^n_3) >= n^(1+epsilon) for some epsilon > 0 and all large n (conjecture)
 - [[S35508-Conj-DD3-dense-dimension|S35508]] **open** DD3 - dense weight-3 vectors have near-optimal decompositions of root-mean-square dimension at most m^(1-theta), m the number of vertices (conjecture)
 
@@ -53,11 +51,12 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S34739-Q-polynomial-group-lemma|S34739]] **deprecated** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question), superseded by [[S40443-support-rank-every-layer-k-over-ek-settles-PG-below-3|S40443]]
+- [[S35227-Q-DL2-dense-second-layer-law|S35227]] **deprecated** DL_2 dense layer-2 law - do weighted graph vectors with m vertices and at least m^(2-eta) edges have stabilizer rank at least c m^(1+eps)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--third-layer|third-layer]] (196), [[object-S0001--support-rank|support-rank]] (40)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--support-rank|support-rank]] (47)
 

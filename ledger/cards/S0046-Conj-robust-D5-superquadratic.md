@@ -25,6 +25,10 @@ The robust form; implies the goal through [[S0042]]. Harder than [[S0045]] (whic
 
 `attacks/round23-capture/REPORT.md` (Round-23 net result), `attacks/round24-k5/REPORT.md`.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/27-code-capture-MVPR-and-FSQP.md` **partial**: Direct Gilbert-Varshamov Shell-E_infinity + Perturbed Code-Capture proves unconditional constant-delta approximate and exact pure-Dicke rank chi_delta(D^N_k) >= c_delta N k_* log2(2N/k_*)/log2(2N) ([[S41443]]), hitting Omega(N^(1+beta)) with zero log loss across beta in [1/3, 1) (beating S40447, S2442, and S41320) and giving the first superlinear chi_delta(D^N_k) down to k_* = Theta_delta(log N), while fixed k = O(1) stays linear in N under code-capture splitting.
+
 ## History
 
 - 2026-10-02 card created (backfill of round 23).

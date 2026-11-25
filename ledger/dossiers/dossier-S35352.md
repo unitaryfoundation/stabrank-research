@@ -16,7 +16,16 @@ Are there an integer $k\ge3$, a real $\beta<\frac k2$ and $C$ such that every no
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round53-pg`._
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: k-partite degree bucketing plus Theorem CC proves S_k(K) <= K^(k/e_k + o(1)) with k/e_k -> (3/4)k ([[S40443]]), while [[S40524]] caps the induction at k/(2 - 2^(1-k)) > k/2 even at lambda = 0.
+
+### On cards one reduction away
+
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/01-signfree-directional-closure.md`: simultaneous multi-block closure reaches chi(D^n_k) >= n^(4/3-o(1)) with an absolute constant for 10 log2(2n) <= k <= n/3 ([[S40404]]), and junk-aware local closure reduces beating 6/5 and 32/25 to bounded junk excess ([[S40600]], [[S40601]]), while single-annulus forcing hits the N^(4/3) global ceiling ([[S40604]]).
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: coordinate-support local closure ([[S40800]]) pins any m^(6/5+eps) (resp. m^(32/25+eps)) decomposition to average block-A coordinate support >= m^(1-5eps-o(1)) and reduces beating 6/5 and 32/25 to SC(eta) ([[S40803]], [[S40804]], fixing [[S40410]]'s S0319 calibration conflict [[S40802]](b)); random restriction ([[S40686]]) forces unconditional m^(4/15-o(1)) single-halving drops ([[S40801]](a)), while multi-move epochs hit the exact m^(6/5) rate and slice closure hits the Z_S primal-dual barrier ([[S40801]](b)).
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/14-entangled-shell-E-infinity.md`: [[S40920]] proves Mod-r Vector-Valued Point-Rank unconditionally at alpha = 4/3 (r + |S_F| >= d^(4/3-o(1))), [[S41081]] isolates the continuous-norm and R^3 code-merging barriers above 4/3, and [[S40927]] reduces beating n^(32/25) (at alpha > 32/21), beating n^(4/3) (at alpha > 4/3), reaching n^(2-(4/5)^(k-1)-o(1)) (at alpha = 2), and settling [[S0622]]/[[S0023]] (at alpha > 2) to Conj MVPR(alpha) ([[S40926]]).
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md`: [[S41203]] unconditionally breaks N^(4/3) up to N^(3/2)/log N for general arbitrarily entangled W_m^(x)J tensor T^(x)n and W_m^(x)J tensor D^n_(floor(n/4)) via fidelity-driven MVPR ([[S41201]]), and [[S41205]] extends [[S40927]] to multi-block MVPR(alpha) (giving general entangled W-tower rank m^(alpha(1+theta)-delta) and Dicke rank n^(alpha-delta) at k = Theta(sqrt n) for all alpha > 4/3); fixed-layer Dicke D^n_3 beyond n^(32/25) still needs MVPR(alpha) in the r >> d, L_Psi << d regime.
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md`: exact evaluation $\Psi_2(D^n_k)=(C_k+o(1))n^{-2k}$ at fixed $k$ ([[S41404]](4b)) shows `S41166` (`SRE_\gamma`) cannot settle fixed-layer `S0622` (yielding only $(\log n)^{1/\gamma}$), though `S41166` yields superquadratic $\chi(D^n_k)=\Omega(n^{1/\gamma})\gg n^2$ for all linear layers (including $k=\lfloor n/2\rfloor$) and sublinear $k\log(n/k)\gg n^{2\gamma}$ ([[S41481]]).
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/27-code-capture-MVPR-and-FSQP.md`: Direct Gilbert-Varshamov Shell-E_infinity + Perturbed Code-Capture proves unconditional constant-delta approximate and exact pure-Dicke rank chi_delta(D^N_k) >= c_delta N k_* log2(2N/k_*)/log2(2N) ([[S41443]]), hitting Omega(N^(1+beta)) with zero log loss across beta in [1/3, 1) (beating S40447, S2442, and S41320) and giving the first superlinear chi_delta(D^N_k) down to k_* = Theta_delta(log N), while fixed k = O(1) stays linear in N under code-capture splitting.
 
 ## Chains to the goal and to milestones
 
@@ -56,19 +65,21 @@ _no live card lists it in `uses`_
 - [[S35211-Q-polynomial-group-lemma-below-three-halves|S35211]] **open** PG below 3/2 - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3/2? (question, priority high)
 - [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] **open** Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps) (conjecture)
 - [[S35342-projection-separation-rung-every-layer|S35342]] **refereed** projection-separation rung - a vector supported on weights <= k with chi <= K has at most (k+1)K(K+1)...(K+k-1) points of weight k (theorem)
-- [[S35347-Q-PG2-layer-two-below-two|S35347]] **open** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high)
 - [[S0351-Conj-third-layer-constant-positive|S0351]] **open** c*_3 > 0: the third Dicke layer has cubic rank, chi(D^n_3) = Omega(n^3) (conjecture, priority high)
+- [[S40443-support-rank-every-layer-k-over-ek-settles-PG-below-3|S40443]] **proved** layer-k support rank is at most K^(k / e_k + o(1)) (NORM-BASED) - N(K) <= K^(75/32 + o(1)), settling PG(beta < 3) (S34739) (theorem, priority high, declared refereed)
+- [[S40524-total-qubit-certificate-ceiling-for-R5-descents-corrected|S40524]] **proved** total-qubit certificate ceiling for multi-block and direct-Dicke R5 descents (corrected) - capped at O(n_0^(4/3)) under Lambda(K) = K^(1/2+o(1)), and k-partite support induction exponent stays above k/2 even at lambda = 0 (proposition)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S35347-Q-PG2-layer-two-below-two|S35347]] **deprecated** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
+- [[S40450-total-qubit-certificate-ceiling-for-R5-descents|S40450]] **deprecated** total-qubit certificate ceiling for multi-block and direct-Dicke R5 descents - capped at O(n_0^(4/3)) under Lambda(K) = K^(1/2+o(1)), and k-partite support induction stays above k/2 even at lambda = 0 (proposition), superseded by [[S40524-total-qubit-certificate-ceiling-for-R5-descents-corrected|S40524]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S35340]] layer support functions S_k(K), T_k(K), N_k(K), exponents beta_k and PG_k(beta): 18 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--support-rank|support-rank]] (40)
+- [[object-S35340]] layer support functions S_k(K), T_k(K), N_k(K), exponents beta_k and PG_k(beta): 24 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--support-rank|support-rank]] (47)
 

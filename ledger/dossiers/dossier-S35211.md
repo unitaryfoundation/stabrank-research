@@ -16,7 +16,16 @@ Let $E_n=\{x\in\mathbb F_2^n:|x|\equiv3\ (4),\ |x|\ge7\}$. Let $N(K)$ be the sup
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round52-first-rungs`._
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: k-partite degree bucketing plus Theorem CC (S37384) proves N(K) <= K^(75/32 + o(1)) ([[S40443]], settling [[S34739]]), while [[S40524]] shows single-Pauli R5 support-rank induction stays at beta_3 >= 12/7 > 3/2 even with a polylogarithmic Lemma Q threshold.
+
+### On cards one reduction away
+
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/01-signfree-directional-closure.md`: simultaneous multi-block closure reaches chi(D^n_k) >= n^(4/3-o(1)) with an absolute constant for 10 log2(2n) <= k <= n/3 ([[S40404]]), and junk-aware local closure reduces beating 6/5 and 32/25 to bounded junk excess ([[S40600]], [[S40601]]), while single-annulus forcing hits the N^(4/3) global ceiling ([[S40604]]).
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: coordinate-support local closure ([[S40800]]) pins any m^(6/5+eps) (resp. m^(32/25+eps)) decomposition to average block-A coordinate support >= m^(1-5eps-o(1)) and reduces beating 6/5 and 32/25 to SC(eta) ([[S40803]], [[S40804]], fixing [[S40410]]'s S0319 calibration conflict [[S40802]](b)); random restriction ([[S40686]]) forces unconditional m^(4/15-o(1)) single-halving drops ([[S40801]](a)), while multi-move epochs hit the exact m^(6/5) rate and slice closure hits the Z_S primal-dual barrier ([[S40801]](b)).
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/14-entangled-shell-E-infinity.md`: [[S40920]] proves Mod-r Vector-Valued Point-Rank unconditionally at alpha = 4/3 (r + |S_F| >= d^(4/3-o(1))), [[S41081]] isolates the continuous-norm and R^3 code-merging barriers above 4/3, and [[S40927]] reduces beating n^(32/25) (at alpha > 32/21), beating n^(4/3) (at alpha > 4/3), reaching n^(2-(4/5)^(k-1)-o(1)) (at alpha = 2), and settling [[S0622]]/[[S0023]] (at alpha > 2) to Conj MVPR(alpha) ([[S40926]]).
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md`: [[S41203]] unconditionally breaks N^(4/3) up to N^(3/2)/log N for general arbitrarily entangled W_m^(x)J tensor T^(x)n and W_m^(x)J tensor D^n_(floor(n/4)) via fidelity-driven MVPR ([[S41201]]), and [[S41205]] extends [[S40927]] to multi-block MVPR(alpha) (giving general entangled W-tower rank m^(alpha(1+theta)-delta) and Dicke rank n^(alpha-delta) at k = Theta(sqrt n) for all alpha > 4/3); fixed-layer Dicke D^n_3 beyond n^(32/25) still needs MVPR(alpha) in the r >> d, L_Psi << d regime.
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md`: exact evaluation $\Psi_2(D^n_k)=(C_k+o(1))n^{-2k}$ at fixed $k$ ([[S41404]](4b)) shows `S41166` (`SRE_\gamma`) cannot settle fixed-layer `S0622` (yielding only $(\log n)^{1/\gamma}$), though `S41166` yields superquadratic $\chi(D^n_k)=\Omega(n^{1/\gamma})\gg n^2$ for all linear layers (including $k=\lfloor n/2\rfloor$) and sublinear $k\log(n/k)\gg n^{2\gamma}$ ([[S41481]]).
+- [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/27-code-capture-MVPR-and-FSQP.md`: Direct Gilbert-Varshamov Shell-E_infinity + Perturbed Code-Capture proves unconditional constant-delta approximate and exact pure-Dicke rank chi_delta(D^N_k) >= c_delta N k_* log2(2N/k_*)/log2(2N) ([[S41443]]), hitting Omega(N^(1+beta)) with zero log loss across beta in [1/3, 1) (beating S40447, S2442, and S41320) and giving the first superlinear chi_delta(D^N_k) down to k_* = Theta_delta(log N), while fixed k = O(1) stays linear in N under code-capture splitting.
 
 ## Chains to the goal and to milestones
 
@@ -24,7 +33,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 - to the goal, 3 hops: [[S35264-PG-below-three-halves-implies-triple-W-superquadratic|S35264]] (refereed) -> [[S35263-Q-triple-W-product-superquadratic|S35263]]; [[S35265-triple-W-superquadratic-implies-goal|S35265]] (refereed) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
 - to a milestone, 1 hop: [[S35349-PG-below-three-halves-implies-superlinear-second-layer|S35349]] (proved) -> [[S1125-Conj-second-layer-superlinear|S1125]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S35263-Q-triple-W-product-superquadratic|S35263]] [[S35347-Q-PG2-layer-two-below-two|S35347]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S35263-Q-triple-W-product-superquadratic|S35263]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (1 cards in the `uses` cone)
 
@@ -44,7 +53,6 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S34739-Q-polynomial-group-lemma|S34739]] **open** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question)
 - [[S34740-PG-implies-superlinear-third-layer|S34740]] **refereed** reduction - PG(beta), N(K) <= C_0 K^beta, implies chi(D^n_3) >= (binom(n,3)/C_0)^(1/beta); beta < 3 is superlinear, beta = 3/2 gives the quadratic third layer and chi(T^M) = Omega(M^2) (theorem)
 - [[S34730-group-lemma-cancelling-groups-cover-few-triples|S34730]] **refereed** group lemma - a combination of stabilizer states vanishing on the weights 7, 11, 15, ... with at most K large terms is nonzero on O_K(1) weight-3 points, at most (2^K - 1) beta(R_K + 3) (lemma, priority high)
 - [[S34820-Q-linear-group-lemma-polynomial-constants|S34820]] **open** LG with polynomial constants - is there alpha < 2 with a cancelling group of E-multiplicity at most K nonzero on at most C_0 K^alpha |G| weight-3 points, for every K (question)
@@ -55,7 +63,6 @@ _no live card lists it in `uses`_
 - [[S35263-Q-triple-W-product-superquadratic|S35263]] **open** Q3W_2 - is chi(W_m (x) W_m (x) W_m) >= m^(2+eps) for some eps > 0? (implied by S35211, implies the goal) (question, priority high)
 - [[S35265-triple-W-superquadratic-implies-goal|S35265]] **refereed** reduction - chi(W_m (x) W_m (x) W_m) >= c m^(2+eps) implies chi(D^n_3) >= c' n^(2+eps), hence S0622 at k = 3 and the goal S0023 (theorem, priority high)
 - [[S35267-support-form-class-bounds-and-features|S35267]] **proved** class bounds for weight-k support vectors - bounded dimension, junk budget, bounded degree, bounded E-components and (NORM-BASED) bounded coefficient mass are linear; a construction with support K^(3/2) needs degree sqrt(K)/6, E-components K^(1/4)/20 and terms of dimension K^(1/6) (proposition, declared refereed)
-- [[S35268-Q-PG2-support-form-second-layer-exponent-below-two|S35268]] **open** PG_2 support form - is S_2(K), the largest support of a vector on the weight-2 layer with stabilizer rank at most K, at most C K^b for some b < 2? (question, priority high)
 - [[S35269-PG2-dense-equivalence-and-transfer-to-PG|S35269]] **proved** reduction - PG_2 (S_2(K) <= C K^b, b < 2) is equivalent to its dense form and implies PG(1+b) for N(K), answering S34739, and the superlinear second layer S1125 (theorem, priority high, declared refereed)
 - [[S35304-junk-budget-for-arbitrary-targets|S35304]] **refereed** junk budget for any target - a combination of |T| stabilizer states with total junk B on the weights 7, 11, ... is nonzero on at most (|T|/6)(log2(1 + B/|T|) + 6)^3 weight-3 points (theorem)
 - [[S35310-normal-form-collapse|S35310]] **refereed** normal-form collapse - the junk-L rank of a weight-3-supported vector is its support size up to (log2(1+L)+6)^3/6, so a low-junk normal form for D^n_3 or D^n_2 is equivalent to the lower bound it yields (theorem, priority high)
@@ -63,24 +70,29 @@ _no live card lists it in `uses`_
 - [[S35341-support-form-every-layer|S35341]] **refereed** support form at every layer - S_k(K) <= N_k(K) <= S_k(2K), N_k^+(K) <= T_k(2K), and T_k(K) <= S_k(2K) for k <= 3 (theorem)
 - [[S35343-polynomial-group-lemma-cubic|S35343]] **refereed** polynomial group lemma at the boundary exponent - N(K) <= 16K(K+1)(2K+1) <= 96 K^3 (theorem)
 - [[S35344-cancelling-groups-root-n-superquadratic|S35344]] **refereed** M-decompositions of delta_(n,3) split into cancelling groups of at most K terms have |T| >= binom(n,3)/(96 K^2); groups of n^(1/2-eps) terms force n^(2+2eps)/600 (theorem)
-- [[S35347-Q-PG2-layer-two-below-two|S35347]] **open** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high)
 - [[S35352-Q-PGk-below-half-layer|S35352]] **open** PG_k below k/2 - is there a layer k >= 3 and beta < k/2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-k layer? (question)
 - [[S35353-PGk-below-half-implies-fixed-layer-superquadratic|S35353]] **proved** reduction - PG_k with beta < k/2 at some layer k >= 3 implies chi(D^n_k) >= n^(2+eps), i.e. S0622, hence the goal (theorem, declared refereed)
 - [[S35358-generic-layer-transfers-capped|S35358]] **refereed** barrier - coordinate-deletion certificates give at most n-k+1 on D^n_k, and the slice chi(D^n_3) >= chi(D^(n-1)_2) cannot carry more than a quadratic bound to layer 3 (proposition)
 - [[S35440-replacement-cost-of-E-components-corrected|S35440]] **proved** replacement cost (corrected S35311) - with nonzero coefficients, trading a union G of E-components for low-junk pieces, rest fixed, costs between 6 N_G/(log2(1+L)+6)^3 and N_G terms; replacing one term alone never removes its junk (theorem)
 - [[S35470-matching-lemma-polynomial-support-ceiling-corrected|S35470]] **proved** matching lemma and polynomial support ceiling, corrected - chi(g) >= ceil(nu/2) on a layer, S_k(K) <= k!(2K)^k, exponent chain for k >= 2, N(K) <= 384 K^3 (theorem)
+- [[S40443-support-rank-every-layer-k-over-ek-settles-PG-below-3|S40443]] **proved** layer-k support rank is at most K^(k / e_k + o(1)) (NORM-BASED) - N(K) <= K^(75/32 + o(1)), settling PG(beta < 3) (S34739) (theorem, priority high, declared refereed)
+- [[S40524-total-qubit-certificate-ceiling-for-R5-descents-corrected|S40524]] **proved** total-qubit certificate ceiling for multi-block and direct-Dicke R5 descents (corrected) - capped at O(n_0^(4/3)) under Lambda(K) = K^(1/2+o(1)), and k-partite support induction exponent stays above k/2 even at lambda = 0 (proposition)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S34739-Q-polynomial-group-lemma|S34739]] **deprecated** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question), superseded by [[S40443-support-rank-every-layer-k-over-ek-settles-PG-below-3|S40443]]
 - [[S35223-polynomial-group-lemma-exponent-three|S35223]] **deprecated** polynomial group lemma at the trivial exponent - N(K) <= (2048/3) K^3 at layer 3 and N_2(K) <= 32 K^2 at layer 2, for every K (theorem, priority high), superseded by [[S35343-polynomial-group-lemma-cubic|S35343]]
 - [[S35226-PG2-implies-S1125-and-PG-three-halves-beta|S35226]] **deprecated** reduction - PG_2 with exponent beta gives chi(D^n_2) >= c n^(2/beta) and N(K) <= C K^(3 beta/2); beta < 2 gives S1125 and PG below 3 (S34739) (theorem, priority high), superseded by [[S35349-PG-below-three-halves-implies-superlinear-second-layer|S35349]]
 - [[S35260-support-ceiling-matching-and-links|S35260]] **deprecated** polynomial support ceiling - a nonzero vector supported on the weight-k layer with stabilizer rank K has support at most k! (2K)^k, so N(K) <= 384 K^3 (PG(3) holds) (theorem, priority high), superseded by [[S35470-matching-lemma-polynomial-support-ceiling-corrected|S35470]]
+- [[S35268-Q-PG2-support-form-second-layer-exponent-below-two|S35268]] **deprecated** PG_2 support form - is S_2(K), the largest support of a vector on the weight-2 layer with stabilizer rank at most K, at most C K^b for some b < 2? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
+- [[S35347-Q-PG2-layer-two-below-two|S35347]] **deprecated** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
+- [[S40450-total-qubit-certificate-ceiling-for-R5-descents|S40450]] **deprecated** total-qubit certificate ceiling for multi-block and direct-Dicke R5 descents - capped at O(n_0^(4/3)) under Lambda(K) = K^(1/2+o(1)), and k-partite support induction stays above k/2 even at lambda = 0 (proposition), superseded by [[S40524-total-qubit-certificate-ceiling-for-R5-descents-corrected|S40524]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--third-layer|third-layer]] (196), [[object-S0001--junk|junk]] (74), [[object-S0001--support-rank|support-rank]] (40)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--junk|junk]] (74), [[object-S0001--support-rank|support-rank]] (47)
 

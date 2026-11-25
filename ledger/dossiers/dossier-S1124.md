@@ -75,5 +75,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--second-layer|second-layer]] (115), [[object-S0004--2-adic|2-adic]] (53)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--second-layer|second-layer]] (150), [[object-S0004--2-adic|2-adic]] (53)
 

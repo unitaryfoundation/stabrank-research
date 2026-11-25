@@ -45,6 +45,15 @@ Restatement check.
 
 `attacks/round60-skeleton-uncertainty/05-and-exponent.md`, sections 1.9 and 2(B).
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md` **partial**: broke the single-step factor-2 barrier (`S39481`/`S39690`/`S39692`) at the 3-cluster level via exact symplectic-quadratic elimination (`S40644`, `S40760`), achieving factor $4^{1/3} \approx 1.587 < 2$ per state on general-position triples, but code-dimension amplification $D^3$ keeps large-$D$ clustering at $\gamma = 1/2$.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md` **barrier**: multi-cluster code-valued elimination is sharply floored at $2^{\lceil m/2 \rceil} \ge (\sqrt{2})^m$ on generic $m$-tuples (`S40761`), capping all multi-cluster code-valued extent recurrences at $\gamma = 1/2$.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md` **partial**: generalized `S40644` to arbitrary products of $t$ abelian Pauli homomorphisms (`S40882`) and proved the exact $(2d-1)$-cluster symplectic-Choi elimination hierarchy reaching branching factor $2^{d/(2d-1)} \searrow \sqrt{2}$ per state (`S40883`, breaking `S40760`'s $4^{1/3}$ to $8^{1/5} \approx 1.516$ on an explicit 4-qubit graph-state family), while proving the $D^{2d-1}$ amplification bottleneck blocks constant gains in `S4391`/`S4552` (`S40884`).
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md` **barrier**: classified all rank-$\ge 2$ stabilizer-preserving linear maps as $c W \Pi_{\mathcal{K}}$ (`S40880`) and proved that every identity $I - A = \sum \lambda_\alpha M_\alpha$ with arbitrary bounded-extent $A$ (including non-code Clifford operators $2^{-r}U\Pi_{\mathcal{M}}$) and stabilizer-preserving (or rank-$\le 2^{n-d_*}$) $M_\alpha$ still pays at least $(1 - o(1)) 2^{\lceil m/2 \rceil} \ge (1 - o(1))(\sqrt{2})^m$ (`S41000`).
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md` **partial**: proved exact qubit reduction $\mathcal S_{\mathrm{opt}}(s) \le 2s \cdot \mathcal S_{\mathrm{opt}}(s, \lfloor 2(s-1)\log_2(2s)\rfloor)$ and exponential separation between projected SDP (`FID`) and full SDP (`EXT`) at $\dim V = 1$ ([[S41162]]), and showed [[S39565]] implies the strictly weaker degree-4 Bell-projector target [[S41166]] ([[S41168]]); code-merging + branching superspace healing stops at $\gamma = 1/2$ ([[S41160]], [[S41161]]).
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md` **barrier**: tested sharpening `S41168` from $\Psi_2\ge\xi^{-4}$ to $\Psi_2\ge\xi^{-3}$ and multi-coset splitting via `S41280(1)`; $|f_8^-\rangle^{\otimes k}$ refutes $\Psi_2\ge\xi^{-3}$ ([[S41480]](2b)), and vector-blind coset-splitting recursions stall at $\gamma=\frac12$ ([[S41402]]).
+
 ## History
 
 - 2026-11-23 created in round 60 by line 05.

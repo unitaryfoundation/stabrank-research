@@ -3,17 +3,17 @@ id: S35268
 aliases: [S35268]
 kind: question
 title: PG_2 support form - is S_2(K), the largest support of a vector on the weight-2 layer with stabilizer rank at most K, at most C K^b for some b < 2?
-status: stated
+status: deprecated
 priority: high
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001]
 assumes: []
 concludes: []
-related: [S35260, S35261, S35269, S1125, S0338, S35211, S34739, S32940]
-proofs: []
-referees: []
-superseded_by:
+related: [S35260, S35261, S35269, S1125, S0338, S35211, S34739, S32940, S40442]
+proofs: [attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md]
+referees: [attacks/round62-dicke-beyond-32-25/04-referee-02.md]
+superseded_by: S40442
 tags: [support-rank, second-layer, open, lower-bound, milestone-chain]
 lean:
 statement_sha: 4c2bb556feb38a62
@@ -33,7 +33,10 @@ The proof of $S_2(K)\le8K^2$ multiplies two linear facts (matching number $\le2K
 
 `attacks/round53-pg/02-support-rank-adversary.md`, Theorem 1.8, Corollary 1.12, Section 2.
 
+Positively settled in Round 62 by [[S40442]] (`attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`, refereed in `attacks/round62-dicke-beyond-32-25/04-referee-02.md`): $S_2(K) \le K^{5/3 + o(1)}$ (NORM-BASED), proving $b \le 5/3 < 2$.
+
 ## History
 
 - 2026-11-22 created in round 53 by line 02.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-25 positively settled in round 62 by [[S40442]] (`04-referee-02.md`); deprecated in favour of S40442.

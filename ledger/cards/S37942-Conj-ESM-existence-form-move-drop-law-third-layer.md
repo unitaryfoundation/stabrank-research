@@ -33,6 +33,13 @@ Restatement check. No size hypothesis on $T$. Not vacuous under a lower bound on
 
 `attacks/round57-layer-three/09-referee-04.md`, Section 1.4.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/01-signfree-directional-closure.md` **barrier**: sign-free multi-block closure ([[S40401]]–[[S40403]]) and true directional closure ([[S40407]]) remove +|N| and locally-linear obstructions, but annulus-forcing descents remain capped at O(N^(4/3)) in total qubits ([[S40604]]) without a dense-forcing mechanism.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md` **barrier**: upgrading TDAC to symmetric directional Prim/Kruskal ([[S40721]]–[[S40723]]) and Telescoping-Cutoff Closure ([[S40724]]) still meets the realizable stabilizer-Lagrangian Disjoint-Cycles Barrier ([[S40840]]) preventing dense >m^(1+eps) move drops from closure axioms alone.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md` **barrier**: [[S41122]] extends [[S40840]] from MST clusters to arbitrary non-MST common-Pauli codimension and single-Pauli stabilizers (and down to Lambda = 1, capping at 4N), showing non-MST closure alone cannot force >m^(1+eps) single-Pauli drops.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md` **partial**: [[S41362]] extends single-Pauli R5 to rank-s abelian code-projector R5 (cost <= 2s coordinates), proving uniform ball-size caps |B_{d_A}(u, s-1)| <= 2 G_a^(2s) and multi-scale packing alpha(G_{s-1}) >= (m^3 g)/(s K^(5/2)) 2^(-o(1)) on W_m (x) Phi, but closure alone yields only O(s/Lambda(K)) ball growth matching single-Pauli R5's per-coordinate rate.
+
 ## History
 
 - 2026-11-23 created by the round-57 referee of line 04 (`09-referee-04.md`), merging S37785 and S37703.

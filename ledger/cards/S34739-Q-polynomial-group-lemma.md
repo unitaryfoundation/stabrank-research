@@ -3,17 +3,17 @@ id: S34739
 aliases: [S34739]
 kind: question
 title: PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3?
-status: stated
+status: deprecated
 priority: normal
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001]
 assumes: []
 concludes: []
-related: [S34730, S34740, S34736, S33281, S0351]
-proofs: []
-referees: []
-superseded_by:
+related: [S34730, S34740, S34736, S33281, S0351, S35211, S40443]
+proofs: [attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md]
+referees: [attacks/round62-dicke-beyond-32-25/04-referee-02.md]
+superseded_by: S40443
 tags: [Dicke, third-layer, junk, open, support-rank]
 lean:
 statement_sha: f1d64cb9e80af1c4
@@ -33,7 +33,10 @@ Known: $N(K)\ge20K$ ($K$ six-set blocks); $N(1)\le26$; and $N(K)\le72\cdot2^KK^{
 
 `attacks/round52-first-rungs/68-bounded-E-multiplicity.md`, Section 1.6.
 
+Primary question ($\beta < 3$) positively settled in Round 62 by [[S40443]] (`attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`, refereed in `attacks/round62-dicke-beyond-32-25/04-referee-02.md`): $N(K) \le K^{75/32 + o(1)}$ (NORM-BASED). The secondary $\beta = 3/2$ question remains open in [[S35211]].
+
 ## History
 
 - 2026-11-22 created in round 52 by line 68.
-- 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`).
+- 2026-11-25 primary question ($\beta < 3$) positively settled in round 62 by [[S40443]] (`04-referee-02.md`); deprecated in favour of S40443 (secondary $3/2$ clause stays open in [[S35211]]).

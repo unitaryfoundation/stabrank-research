@@ -29,6 +29,10 @@ Line 32, Section 2 (Q32b), the first milestone towards Q18 ([[S33375]]), which a
 
 `attacks/round52-first-rungs/32-two-sided-products.md`, Section 2.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md` **partial**: [[S40681]] gives P_0(a,b) >= (1/32) a^(2/5) ceil(b/2)^(4/5) / (log2(2a))^(1/5) (superlinear once a >> b^(1/4)), but for fixed constant a as b -> infinity this yields only O_a(b^(4/5)), short of > b.
+
 ## History
 
 - 2026-11-22 created in round 52 (wave 3) by line 32.

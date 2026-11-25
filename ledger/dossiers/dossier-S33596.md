@@ -16,7 +16,11 @@ With $P_0(a,b)$ the least number of terms of a decomposition of $W_a\otimes W_b$
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round52-first-rungs`._
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: [[S40681]] gives P_0(a,b) >= (1/32) a^(2/5) ceil(b/2)^(4/5) / (log2(2a))^(1/5) (superlinear once a >> b^(1/4)), but for fixed constant a as b -> infinity this yields only O_a(b^(4/5)), short of > b.
+
+### On cards one reduction away
+
+- [[S33863-Q-robust-rank-of-W-above-slope-one|S33863]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: Robust Shell-E_infinity theorem ([[S40680]]) proves the first superlinear lower bound chi^(g)(W_a) >= (1/32) a^(2/5) g^(4/5) / (log2(2a))^(1/5) for all a,g >= 1 (beating a/2 once g >> a^(3/4) log^(1/4) a), but for fixed constant A = g as b = a -> infinity this gives only O_A(b^(2/5)), short of > b.
 
 ## Chains to the goal and to milestones
 
@@ -82,6 +86,8 @@ _no live card lists it in `uses`_
 - [[S34161-product-rank-W4-times-W5-and-W6-equals-six|S34161]] **proved** P_0(4,5) = P_0(4,6) = 6 - product decompositions of W_4 (x) W_5 and W_4 (x) W_6 need six terms (theorem, declared refereed)
 - [[S34280-product-rank-W4-times-Wb-at-least-half-b-plus-three|S34280]] **proved** P_0(4,b) >= ceil(b/2) + 3 for every b >= 5, so P_0(4,7) and P_0(4,8) lie in {7,8} (proposition, declared refereed)
 - [[S35545-uniform-tensoring-and-product-class-barriers|S35545]] **refereed** barriers for the triple product - uniform tensoring rules cost ceil(c/2); product decompositions across B1B2 | B3 are only bounded by chi(phi) + ceil(c/2) - 1; the linear-gamma conditional is JP2-to-JP3 (proposition)
+- [[S40680-robust-shell-E-infinity-lower-bound-for-chi-g-W-a|S40680]] **refereed** robust shell-E_infinity lower bound - chi^(g)(W_a) >= (1/32) a^(2/5) g^(4/5) / (log2(2a))^(1/5) for all a, g >= 1 (NORM-BASED) (theorem, priority high)
+- [[S40681-product-and-bounded-schmidt-W-tower-breaks-four-thirds-and-reaches-m-squared|S40681]] **proved** product and bounded-Schmidt-rank W-towers beat 4/3 at layer 3 and approach m^2 at constant height (NORM-BASED) (theorem, priority high, declared refereed)
 
 ## Dead ends nearby
 
@@ -93,6 +99,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--product-class|product-class]] (23)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--product-class|product-class]] (28)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards
 

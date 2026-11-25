@@ -18,6 +18,11 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round59-bk-star`._
 
+### On cards one reduction away
+
+- [[S38299-Conj-PG-polynomial-gain-increment-law-for-the-W-tower|S38299]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: multi-block summed descent ([[S40523]]) raises the multi-step growth threshold over ell = ceil(m^theta) blocks to m^(4/3 + 4theta/3 - o(1)), while single-step gains remain capped by [[S37853]] and total-qubit descents by [[S40524]].
+- [[S38299-Conj-PG-polynomial-gain-increment-law-for-the-W-tower|S38299]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md`: [[S40727]] settles low-directional-diversity stalls across the entire window via non-NORM-BASED D_B^avg > ell m / 4300 and NORM-BASED D_B^* >= (ell m)^2 K^(-1/2-o(1)), while [[S40840]] blocks purely closure-based dense forcing for high-diversity stalls.
+
 ## Chains to the goal and to milestones
 
 - to the goal, 3 hops: [[S38611-BK-star-theta-implies-PG-theta|S38611]] (refereed) -> [[S38299-Conj-PG-polynomial-gain-increment-law-for-the-W-tower|S38299]]; [[S38300-PG-implies-TG-double-prime|S38300]] (refereed) -> [[S38297-Conj-TG-double-prime-multi-step-capped-tower-growth|S38297]]; [[S38298-TG-double-prime-implies-goal-and-TG-prime-implies-TG-double-prime|S38298]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
@@ -69,6 +74,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (113)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (124)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
 

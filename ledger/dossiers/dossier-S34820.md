@@ -22,7 +22,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S33281-Conj-third-layer-superlinear|S33281]] [[S34138-Q-triple-W-product-superlinear|S34138]] [[S34739-Q-polynomial-group-lemma|S34739]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S33281-Conj-third-layer-superlinear|S33281]] [[S34138-Q-triple-W-product-superlinear|S34138]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -45,7 +45,6 @@ _no live card lists it in `uses`_
 ## Related
 
 - [[S34737-LG-implies-bounded-multiplicity-cubic|S34737]] **refereed** reduction - LG(K) implies every decomposition of D^n_3 with E-multiplicity at most K has at least binom(n,3)/C(K) terms (so LG(2) answers S34557 and gives P(n) = Omega(n^3)); LG with C(K) <= C_0 K^alpha gives chi(D^n_3) >= c n^(3/(1+alpha)) (theorem)
-- [[S34739-Q-polynomial-group-lemma|S34739]] **open** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question)
 - [[S34740-PG-implies-superlinear-third-layer|S34740]] **refereed** reduction - PG(beta), N(K) <= C_0 K^beta, implies chi(D^n_3) >= (binom(n,3)/C_0)^(1/beta); beta < 3 is superlinear, beta = 3/2 gives the quadratic third layer and chi(T^M) = Omega(M^2) (theorem)
 - [[S34730-group-lemma-cancelling-groups-cover-few-triples|S34730]] **refereed** group lemma - a combination of stabilizer states vanishing on the weights 7, 11, 15, ... with at most K large terms is nonzero on O_K(1) weight-3 points, at most (2^K - 1) beta(R_K + 3) (lemma, priority high)
 - [[S33281-Conj-third-layer-superlinear|S33281]] **open** the third Dicke layer has superlinear exact rank - chi(D^n_3) >= n^(1+epsilon) for some epsilon > 0 and all large n (conjecture)
@@ -55,11 +54,11 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S34739-Q-polynomial-group-lemma|S34739]] **deprecated** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question), superseded by [[S40443-support-rank-every-layer-k-over-ek-settles-PG-below-3|S40443]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--third-layer|third-layer]] (196), [[object-S0001--junk|junk]] (74), [[object-S0001--restricted-class|restricted-class]] (38)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--junk|junk]] (74), [[object-S0001--restricted-class|restricted-class]] (38)
 

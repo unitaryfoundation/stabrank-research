@@ -47,6 +47,10 @@ Restatement checks.
 
 `attacks/round59-bk-star/18-uniformity-in-Psi.md` §1.7, §2 item 2.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md` **partial**: multi-block fat-kernel extraction ([[S40683]], [[S40684]]) lifts unconditional linear absorption from m^2/log m to c(delta) (Jm)^2 / log2(2Jm) for W_m^(x)J tensor Q and uniformly to c'(delta) n^2 / log2(2n) for D^n_k tensor Q across all 1 <= k <= n-1, while single-block J = 1 stays at m^2/log m without [[S39784]].
+
 ## History
 
 - 2026-11-23 created in round 59 by line 18 (uniformity in Psi).

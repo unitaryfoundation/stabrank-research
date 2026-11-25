@@ -35,6 +35,11 @@ What a proof needs: an exchange that lowers $\Psi$ at fixed size, i.e. a sub-web
 
 `attacks/round57-layer-three/10-exchange-sharing.md`, Section 2.3(b).
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md` **partial**: pair-slice Cauchy-Schwarz ([[S40449]]) proves non-NORM-BASED RMS slice multiplicity >= m^((1-eps)/2)/sqrt(2) in at least two blocks when chi(W_m^(x3)) <= m^(2+eps), but does not prevent a sparse set of wide terms carrying the second moment while keeping mean multiplicity <= m^(1/5 - eta).
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md` **partial**: geometric-bucketed thin-frame local closure ([[S40726]]) extends unconditional high-junk-excess pinning at layer 3 up to chi(W_m^(x)3) <= m^(13/10-o(1)) (forcing Omega(m^4 gamma^2 / chi^4) terms with large block-A junk excess), but stays below m^(4/3) and does not rule out wide decompositions near m^2.
+
 ## History
 
 - 2026-11-23 created in round 57 by line 10 (exchange and sharing).

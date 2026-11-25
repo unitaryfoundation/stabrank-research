@@ -78,5 +78,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S39900]] gain G(m) = fs(W_m)/Q(m-1), lossy gain G_d(m) = fs(W_m)/Q(m-d), ball rank beta(n) = fs of the radius-1 Hamming ball on n bits, ball ratio rho(n) = beta(n)/Q(n-1): 10 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--full-support|full-support]] (55)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--full-support|full-support]] (58)
 

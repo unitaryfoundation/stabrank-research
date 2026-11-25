@@ -18,6 +18,10 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round54-second-layer`._
 
+### On cards one reduction away
+
+- [[S35863-Q-weight-one-avoiding-rank-of-layer-one-junk|S35863]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: [[S40802]](a) proves optimal decompositions of W_m have max dim V_w <= m^(1/2+o(1)), whereas zero-sum-free O(m log m) decompositions from [[S36060]] can have > 4/5 of terms avoiding weight 1 with Delta_w = m - O(log m); leaves open whether O(m) terms suffice for chi_(not 1)(J_m).
+
 ## Chains to the goal and to milestones
 
 No chain of reduction cards leads from this card to a goal or a milestone.
@@ -62,6 +66,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--second-layer|second-layer]] (115)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--second-layer|second-layer]] (180)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--second-layer|second-layer]] (150)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards
 

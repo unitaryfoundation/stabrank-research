@@ -25,6 +25,11 @@ The project's goal. Best known: $\Omega(n)$ exact (Peleg–Shpilka–Volk; Labib
 
 `attacks/00-brief.md`, `LITERATURE.md`.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md` **reduced**: reduced exact [[S0023]] in one line (via $\Psi_2(T^{\otimes n}) = (3/4)^n$) to the degree-4 Clifford-invariant stabilizer Renyi-2 / Gowers-$U^3$ conjecture [[S41166]] ([[S41167]]), which bypasses `AND_n` / [[S39404]], [[S40885]], and [[S41001]](1).
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md` **partial**: direct $\Psi_4$ Hölder DP without `S2301` Pauli averaging proves $\chi(T^{\otimes n})\ge(\frac{\log_2(16/9)^2}{128}-o(1))\frac{n^2}{\log_2 n}\approx(0.005383-o(1))\frac{n^2}{\log_2 n}$ ([[S41401]]), beating `S4391`'s universal rank-extent constant by $65\%$ while staying at $n^2/\log n$.
+
 ## History
 
 - 2026-10-02 card created (seed).

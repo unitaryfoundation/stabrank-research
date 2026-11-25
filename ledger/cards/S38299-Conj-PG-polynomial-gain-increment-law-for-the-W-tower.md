@@ -34,6 +34,11 @@ Restatement check. (1) Weaker than [[S38190]] and still gives [[S0023]] through 
 
 `attacks/round58-tower-growth/02-tower-across-heights.md`, §2.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md` **partial**: multi-block summed descent ([[S40523]]) raises the multi-step growth threshold over ell = ceil(m^theta) blocks to m^(4/3 + 4theta/3 - o(1)), while single-step gains remain capped by [[S37853]] and total-qubit descents by [[S40524]].
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md` **partial**: [[S40727]] settles low-directional-diversity stalls across the entire window via non-NORM-BASED D_B^avg > ell m / 4300 and NORM-BASED D_B^* >= (ell m)^2 K^(-1/2-o(1)), while [[S40840]] blocks purely closure-based dense forcing for high-diversity stalls.
+
 ## History
 
 - 2026-11-23 created in round 58 by line 02 (tower across heights).

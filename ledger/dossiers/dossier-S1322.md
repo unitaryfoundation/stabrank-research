@@ -130,5 +130,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--0-1-target|0/1-target]] (39), [[object-S0100--exchange|exchange]] (145)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
 

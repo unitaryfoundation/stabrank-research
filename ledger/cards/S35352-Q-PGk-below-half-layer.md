@@ -31,6 +31,10 @@ The layer-free support form of the goal. At $k=3$ it is equivalent to [[S35211]]
 
 `attacks/round53-pg/04-layer-ladder.md`, Section 1.4 (R4, Readings 1-3).
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md` **partial**: k-partite degree bucketing plus Theorem CC proves S_k(K) <= K^(k/e_k + o(1)) with k/e_k -> (3/4)k ([[S40443]]), while [[S40524]] caps the induction at k/(2 - 2^(1-k)) > k/2 even at lambda = 0.
+
 ## History
 
 - 2026-11-22 created in round 53 by line 04.

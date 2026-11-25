@@ -33,6 +33,13 @@ Restatement check (`attacks/round57-layer-three/08-referee-01.md` §1.3). (1) Wi
 
 `attacks/round57-layer-three/08-referee-01.md`, Section 1.3.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/01-signfree-directional-closure.md` **barrier**: sign-free directional closure ([[S40407]]) and junk-aware local closure ([[S40600]]) remove locally-linear terms and pin tight-regime decompositions to massive junk excess, but single-annulus forcing cannot force >b^(1+eps) kills per pair move ([[S40604]]).
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md` **barrier**: symmetric directional closure ([[S40722]]) and Weighted Directional Kruskal ([[S40723]]) certify dense directional clusters at margin J+1 with fraction 1/2 ([[S40720]]), but [[S40840]] shows closure axioms alone admit realizable stabilizer-Lagrangian configurations with zero dense clusters above O(N/Lambda(K)).
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md` **barrier**: [[S41122]] shows that even full non-MST Subspace-Shrinking Closure and Telescoping-Cutoff Closure across all subgroups H <= L_x cannot force any nontrivial Pauli to stabilize more than O(N/Lambda(K)) states (or 4N states even at Lambda = 1) from closure axioms alone.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md` **barrier**: [[S41520]](c.2) extends F_4-spreads to W_m^(x)3 at exact size m^3/8 with E[kappa_5] > K^(2/3)/10 and C_bar_cp(.; 5) > K^(2/3)/10, while [[S41361]](d) proves closure axioms alone cannot lower C_bar_cp below Omega(K Lambda(K)/N).
+
 ## History
 
 - 2026-11-23 created in round 57 by the referee of line 01 (file 08).

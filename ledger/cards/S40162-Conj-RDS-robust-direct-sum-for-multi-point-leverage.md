@@ -44,6 +44,10 @@ Plausibility (SKETCH). The same direct-sum question as GAIN, asked of robust lev
 
 `attacks/round61-gain/07-referee-03.md` §2.4.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md` **stalled**: companion check beyond `S40560` found no non-hull spectral/Walsh inequality on $M(V) = P_U P_V P_U$ separating $m$ affinely independent unit servers from `S40220`-type flat-indicator covers without beating $\gamma = 1/2$ on $q(m)$.
+
 ## History
 
 - 2026-11-23 created in round 61 by referee 07 (refereeing line 03).

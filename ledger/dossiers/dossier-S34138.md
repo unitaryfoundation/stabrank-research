@@ -18,13 +18,18 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round52-first-rungs`._
 
+### On cards one reduction away
+
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: proves the full weight-2 support law S_2(K) <= K^(5/3+o(1)) ([[S40442]]) and cross-block R5 move ([[S40448]]), but direct D^n_2 / two-block W_m x W_m closure remains stalled at n^(6/5) (d_u = Theta(n^(4/5))) and globally capped at n^(4/3) by [[S40524]].
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: coordinate-support local closure ([[S40800]]) pins any m^(6/5+eps) (resp. m^(32/25+eps)) decomposition to average block-A coordinate support >= m^(1-5eps-o(1)) and reduces beating 6/5 and 32/25 to SC(eta) ([[S40803]], [[S40804]], fixing [[S40410]]'s S0319 calibration conflict [[S40802]](b)); random restriction ([[S40686]]) forces unconditional m^(4/15-o(1)) single-halving drops ([[S40801]](a)), while multi-move epochs hit the exact m^(6/5) rate and slice closure hits the Z_S primal-dual barrier ([[S40801]](b)).
+
 ## Chains to the goal and to milestones
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
 Proving it would settle: [[S33281-Conj-third-layer-superlinear|S33281]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S0336-Q-c-separability-of-optimal-decompositions|S0336]] [[S0338-Conj-second-layer-constant-positive|S0338]] [[S0339-Conj-gamma-ge-ab-over-4|S0339]] [[S0351-Conj-third-layer-constant-positive|S0351]] [[S33292-Conj-increment-law-third-layer|S33292]] [[S33298-Conj-straddle-law-third-layer|S33298]] [[S33306-Conj-W-tensor-D2-multiplicative|S33306]] [[S33421-Conj-integrated-increment-law-third-layer|S33421]] [[S34739-Q-polynomial-group-lemma|S34739]] [[S34820-Q-linear-group-lemma-polynomial-constants|S34820]] [[S35231-Q-DL3-dense-third-layer-law|S35231]] [[S35268-Q-PG2-support-form-second-layer-exponent-below-two|S35268]] [[S35348-Q-linear-support-layer-two|S35348]] [[S35508-Conj-DD3-dense-dimension|S35508]] [[S35510-Q-RDW-triple-W-dimension|S35510]] [[S35546-Q-junk-product-superlinear|S35546]].
+Open cards that would settle it: [[S0336-Q-c-separability-of-optimal-decompositions|S0336]] [[S0338-Conj-second-layer-constant-positive|S0338]] [[S0339-Conj-gamma-ge-ab-over-4|S0339]] [[S0351-Conj-third-layer-constant-positive|S0351]] [[S33292-Conj-increment-law-third-layer|S33292]] [[S33298-Conj-straddle-law-third-layer|S33298]] [[S33306-Conj-W-tensor-D2-multiplicative|S33306]] [[S33421-Conj-integrated-increment-law-third-layer|S33421]] [[S34820-Q-linear-group-lemma-polynomial-constants|S34820]] [[S35231-Q-DL3-dense-third-layer-law|S35231]] [[S35348-Q-linear-support-layer-two|S35348]] [[S35508-Conj-DD3-dense-dimension|S35508]] [[S35510-Q-RDW-triple-W-dimension|S35510]] [[S35546-Q-junk-product-superlinear|S35546]].
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -78,6 +83,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (132)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (147)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (182)
 

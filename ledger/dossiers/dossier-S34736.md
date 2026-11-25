@@ -45,7 +45,6 @@ For $\psi\in(\mathbb C^2)^{\otimes n}$, the stabilizer rank $\chi(\psi)$ is the 
 - [[S34557-Q-E-simple-decompositions-quadratic|S34557]] **open** E-simple class - must every decomposition of D^n_3 in which each point of weight 7, 11, 15, ... lies in at most two supports have at least c n^2 terms? (question)
 - [[S34734-star-decomposition-and-P-n|S34734]] **refereed** the star decomposition - 1_Odd minus the binom(n-3,4) first-four-ones cells has E-multiplicity 2, one E-component and exponential junk; P(n), the least number of weight-3-free flats partitioning E on M, satisfies n-6 <= P(n) <= binom(n-3,4) (proposition)
 - [[S34738-Q-star-problem-P-n|S34738]] **open** star problem - must any family of affine flats of odd vectors avoiding weight 3, whose points of weight 3 mod 4 partition the weights 7, 11, 15, ..., have at least c n^(1+delta) (conjecturally c n^3) members? (question)
-- [[S34739-Q-polynomial-group-lemma|S34739]] **open** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question)
 - [[S34552-E-simple-pairs-aligned-up-to-sieve|S34552]] **refereed** E-simple pairs are aligned up to the sieve - two terms alone on the essential junk of a large common flat cancel on its mod-4 part and share all stabilizers of s or of S s over it (theorem)
 - [[S34372-face-local-cancellation-identity-restated|S34372]] **proved** face-local cancellation, a stabilizer state with linear support of dimension D minus D coordinate-cut pieces of itself is the point mass at 0 (proposition)
 - [[S34732-E-components-are-cancelling-groups|S34732]] **refereed** E-components - the terms of any decomposition of D^n_3 split canonically into groups vanishing on the weights 7, 11, ...; a decomposition with fewer than binom(n,3)/(2C) terms has most triples carried by components with more than K large terms (proposition)
@@ -56,11 +55,11 @@ For $\psi\in(\mathbb C^2)^{\otimes n}$, the stabilizer rank $\chi(\psi)$ is the 
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S34739-Q-polynomial-group-lemma|S34739]] **deprecated** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question), superseded by [[S40443-support-rank-every-layer-k-over-ek-settles-PG-below-3|S40443]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--third-layer|third-layer]] (196), [[object-S0001--junk|junk]] (74), [[object-S0001--restricted-class|restricted-class]] (38)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--junk|junk]] (74), [[object-S0001--restricted-class|restricted-class]] (38)
 

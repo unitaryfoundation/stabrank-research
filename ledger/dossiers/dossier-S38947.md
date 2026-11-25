@@ -55,6 +55,7 @@ _no live reduction card names it_
 - [[S38948-Q-zero-sum-Ramsey-for-5-cliques-over-F-2-to-the-k-is-ZS-k-single-exponential|S38948]] **open** Question ZS - zero-sum Ramsey for 5-cliques over F_2^k - is ZS(k) at most 2^(Ck), i.e. does every F_2^k edge colouring of K_N with N >= 2^(Ck) contain a 5-clique whose ten edge colours sum to zero (question)
 - [[S38646-Conj-CG-cap-growth-weight-local-relaxed-rank-of-W-tower-step-grows|S38646]] **open** Conj CG (cap growth) - the rank of the W tower step relaxed to agree with W_m tensor Psi only on weights at most r_0 of the new block still grows by 1 + delta in the capped window, for some constant r_0 (conjecture, priority high)
 - [[S38940-imitation-rank-iota-r-m-least-stabilizer-rank-of-a-state-agreeing-with-W-m-on-all-weights-at-most-r|S38940]] **refereed** imitation rank iota_r(m) - least stabilizer rank of a vector on m qubits that agrees with W_m at every x of Hamming weight at most r (definition)
+- [[S40490-vertex-switching-K4-reduction-disjoint-palette-lemma-and-improved-bound-for-ZS-k|S40490]] **refereed** vertex-switching reduction ZS(k) <= 1 + ZS_{K_4}(k), monochromatic K_{s,t} disjoint-palette lemma, and sharpened bound ZS(k) <= 2^(k(2^k-1)+2) (proposition)
 
 ## Dead ends nearby
 
@@ -67,6 +68,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S38940]] imitation rank iota_r(m) - least stabilizer rank of a vector on m qubits that agrees with W_m at every x of Hamming weight at most r: 5 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards
 

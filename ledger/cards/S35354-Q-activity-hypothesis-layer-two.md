@@ -31,6 +31,10 @@ The input an induction from layer 1 to layer 2 needs ([[S35355]]): with it, $|\m
 
 `attacks/round53-pg/04-layer-ladder.md`, Section 1.6 (Proposition 1.11) and Section 2.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md` **stalled**: although its target PG_2 ([[S35347]]) is now proved directly via [[S40442]], the proof does not yield low-activity normal forms for general weight-2 vectors of large vertex cover, where heavy junk points can make low-dimension terms active on Omega(K) cover vertices.
+
 ## History
 
 - 2026-11-22 created in round 53 by line 04.

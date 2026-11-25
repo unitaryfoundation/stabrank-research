@@ -17,11 +17,18 @@ $$\mathcal S\big(W_m\otimes\mathbb C^{2^n}\big)\ \ge\ (1+\delta)\,2^n\ ?$$
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round59-bk-star`._
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: multi-block fat-kernel extraction ([[S40683]], [[S40684]]) lifts unconditional linear absorption from m^2/log m to c(delta) (Jm)^2 / log2(2Jm) for W_m^(x)J tensor Q and uniformly to c'(delta) n^2 / log2(2n) for D^n_k tensor Q across all 1 <= k <= n-1, while single-block J = 1 stays at m^2/log m without [[S39784]].
+
+### On cards one reduction away
+
+- [[S39784-Conj-E-AND-A-support-dimension-form-of-AND-E-infinity-of-d-at-least-d-to-the-A|S39784]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: multi-cluster code-valued elimination at $\delta_0$ with deficit-weighted $Z$-type pieces is capped at factor $\sqrt{2}$ per cluster (`S40761`), keeping extent-based bounds on $E_\infty(d)$ at $d^2/\log d$.
+- [[S39784-Conj-E-AND-A-support-dimension-form-of-AND-E-infinity-of-d-at-least-d-to-the-A|S39784]]: 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: proved exact equivalence between $E_\infty(d)$ and high-rank phase expansions of $1$ (`S41001`) and reduced `S39784` to `FID^{\mathrm{lin}}_\gamma` (`S40888`) via `S40889`.
 
 ## Chains to the goal and to milestones
 
 No chain of reduction cards leads from this card to a goal or a milestone.
+
+Open cards that would settle it: [[S39784-Conj-E-AND-A-support-dimension-form-of-AND-E-infinity-of-d-at-least-d-to-the-A|S39784]] [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]].
 
 ## What it rests on (4 cards in the `uses` cone)
 
@@ -47,7 +54,7 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-_no live reduction card names it_
+- into it: [[S40487-E-AND-A-implies-GTG-and-no-linear-absorption-in-the-window|S40487]] **refereed** reduction - E-AND_A (S39784) implies GTG (S39268) and excludes all linear absorptions of W_m below m^(2+eps) (theorem, priority high); assumes [[S39784-Conj-E-AND-A-support-dimension-form-of-AND-E-infinity-of-d-at-least-d-to-the-A|S39784]]
 
 ## Related
 
@@ -57,6 +64,12 @@ _no live reduction card names it_
 - [[S38724-product-across-the-new-block-decompositions-grow-by-three-halves-and-satisfy-BK-gons-are-no-adversary|S38724]] **proved** spanning sets of W_m (x) Psi made of products across C|R have >= (3/2 - 61/m) chi(Psi) terms and lose >= (1/3 - 41/m) of them to one bra; so tensor products, code trees, Z_q-gons with any leaves and cell constructions never witness a TG-prime violation with delta < 1/2 - 61/m (theorem, priority high, declared refereed)
 - [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] **open** Conj TG' - capped tower growth - chi(W_m^(x)(j+1)) >= min((1+delta) chi(W_m^(x)j), m^(2+eps)) for all j <= 3 log2 m / log2(1+delta); weaker than TG (S38019), same use (conjecture, priority high)
 - [[S39330-absorbers-under-completely-admissible-maps-closure-heredity-factors-compression|S39330]] **proved** absorbers of W_m under completely admissible maps - closure, heredity, factors, compression onto the full space (supersedes S39267) (lemma)
+- [[S40485-fat-kernel-extraction-for-W-m-tensor-subspace-reduces-linear-absorption-to-E-infinity|S40485]] **refereed** fat-kernel extraction for W_m tensor a subspace Q reduces linear absorption on any number of qubits to E_infinity (theorem, priority high)
+- [[S40486-unconditional-no-linear-absorption-and-GTG-up-to-m-squared-over-log-m|S40486]] **refereed** unconditional no-linear-absorption and GTG up to m squared over log m for every subspace Q on any number of qubits (theorem, priority high)
+- [[S40488-marginal-price-bound-for-linear-absorption-and-exponential-point-rank-implies-GTG|S40488]] **proved** marginal-price lower bound on linear absorption and exponential point rank c_Q > 0 implies GTG up to exponential dimension (theorem, declared refereed)
+- [[S40489-dicke-layer-k-linear-absorption-lower-bound-up-to-m-squared-over-log-m|S40489]] **refereed** Dicke layer-k linear-absorption lower bound up to m squared over log m for every fixed k and every subspace Q (theorem)
+- [[S40683-multi-block-fat-kernel-extraction-for-W-m-tensor-J-and-subspace-Q|S40683]] **refereed** multi-block fat-kernel extraction for W_m^(x)J tensor Q reduces linear absorption to E_infinity(J(m-2) - tau_1) with J-independent codimension (theorem)
+- [[S40684-multi-block-linear-absorption-breaks-m-squared-to-Jm-squared-over-log-and-uniform-Dicke-all-k|S40684]] **refereed** multi-block linear absorption breaks m^2 up to (Jm)^2 / log(Jm) and uniform Dicke linear absorption up to n^2 / log n for all 1 <= k <= n - 1 (NORM-BASED) (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -68,7 +81,7 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 25 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (113)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (124)
+- [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 32 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
 

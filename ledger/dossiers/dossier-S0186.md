@@ -70,18 +70,19 @@ _no live reduction card names it_
 - [[S0056-Conj-depth-of-optimal-decompositions|S0056]] **open** Conj 10.7a: rank-attaining decompositions have depth <= C M^theta, theta < 3/10 (conjecture)
 - [[S0057-Q-exchange-lemma-optimal-decompositions|S0057]] **open** exchange / optimality lemma for rank-attaining exact decompositions (question, priority parked)
 - [[S0185-W-depth-restriction-bounds|S0185]] **refereed** depth of optimal decompositions of W_n: lossless restriction for even n, e_max(W_n) <= e_max(W_{n-2}) + 2, and <= 2 for n <= 6 (proposition)
+- [[S41521-layer1-exact-optimality-X-intersection-one-W8-ceiling-pure-junk-Delta4-and-m2-over-4-amplification-corrected|S41521]] **proved** layer-1 exact-optimality X-intersection-one and Z_4 flat-vanishing rigidity, W_8 dimension ceiling <= 5, pure-junk Delta = 4 on W_{16r}, and exact-size m^2/4 amplification (corrects S41363(a.3) pure-Z hypothesis, (b) d=5 s=4 proof, and (d) zero-vector hypothesis; non-NORM-BASED) (theorem, priority high)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S41363-layer1-exact-optimality-X-intersection-one-W8-ceiling-pure-junk-Delta4-and-m2-over-4-amplification|S41363]] **deprecated** layer-1 exact-optimality X-intersection-one and Z_4 flat-vanishing rigidity, W_8 dimension ceiling <= 5, pure-junk Delta = 4 on W_{16r}, and exact-size m^2/4 amplification (non-NORM-BASED) (theorem, priority high), superseded by [[S41521-layer1-exact-optimality-X-intersection-one-W8-ceiling-pure-junk-Delta4-and-m2-over-4-amplification-corrected|S41521]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards; by this card's tags: [[object-S0041--exact|exact]] (133), [[object-S0041--2-adic|2-adic]] (147), [[object-S0041--exchange|exchange]] (90)
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--exact|exact]] (58), [[object-S0004--2-adic|2-adic]] (53), [[object-S0004--exchange|exchange]] (49)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--exact|exact]] (182), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--exact|exact]] (58), [[object-S0004--2-adic|2-adic]] (53), [[object-S0004--exchange|exchange]] (49)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--exact|exact]] (182), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
 

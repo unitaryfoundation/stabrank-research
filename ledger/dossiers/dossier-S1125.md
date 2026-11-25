@@ -18,6 +18,12 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round29-depth`._
 
+### On cards one reduction away
+
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: proves the full weight-2 support law S_2(K) <= K^(5/3+o(1)) ([[S40442]]) and cross-block R5 move ([[S40448]]), but direct D^n_2 / two-block W_m x W_m closure remains stalled at n^(6/5) (d_u = Theta(n^(4/5))) and globally capped at n^(4/3) by [[S40524]].
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: coordinate-support local closure ([[S40800]]) pins any m^(6/5+eps) (resp. m^(32/25+eps)) decomposition to average block-A coordinate support >= m^(1-5eps-o(1)) and reduces beating 6/5 and 32/25 to SC(eta) ([[S40803]], [[S40804]], fixing [[S40410]]'s S0319 calibration conflict [[S40802]](b)); random restriction ([[S40686]]) forces unconditional m^(4/15-o(1)) single-halving drops ([[S40801]](a)), while multi-move epochs hit the exact m^(6/5) rate and slice closure hits the Z_S primal-dual barrier ([[S40801]](b)).
+- [[S35211-Q-polynomial-group-lemma-below-three-halves|S35211]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: k-partite degree bucketing plus Theorem CC (S37384) proves N(K) <= K^(75/32 + o(1)) ([[S40443]], settling [[S34739]]), while [[S40524]] shows single-Pauli R5 support-rank induction stays at beta_3 >= 12/7 > 3/2 even with a polylogarithmic Lemma Q threshold.
+
 ## Chains to the goal and to milestones
 
 Not an open card, so no reduction chains are computed from it.
@@ -119,16 +125,13 @@ Let $\gamma(a,b)=\chi(W_a\otimes W_b)$ and $D^n_2$ the Dicke state of weight 2 o
 - [[S33280-every-layer-one-above-linear-bound|S33280]] **proved** chi(D^n_k) >= chi(D^(n-k+2)_2) >= floor((n-k)/2) + 2 for n >= k+5; chi(D^n_3) >= ceil(n/2) for n >= 8 (theorem, declared refereed)
 - [[S33281-Conj-third-layer-superlinear|S33281]] **open** the third Dicke layer has superlinear exact rank - chi(D^n_3) >= n^(1+epsilon) for some epsilon > 0 and all large n (conjecture)
 - [[S33421-Conj-integrated-increment-law-third-layer|S33421]] **open** integrated increment law IIL3 - chi(D^n_3) >= eps sum_(m<n) chi(D^m_2) - C (weaker than IL3, implied by c*_3 > 0) (conjecture, priority high)
-- [[S35227-Q-DL2-dense-second-layer-law|S35227]] **open** DL_2 dense layer-2 law - do weighted graph vectors with m vertices and at least m^(2-eta) edges have stabilizer rank at least c m^(1+eps)? (question, priority high)
 - [[S35230-layer-2-junk-budget-tradeoff|S35230]] **refereed** layer-2 junk budget - a decomposition of D^n_2 with total junk B on weights 6, 10, ... has binom(n,2) <= (|T|/2)(log2(1 + B/|T|) + 6)^2; junk-free decompositions need binom(n,2)/11 terms (theorem)
 - [[S35261-layer-two-rank-at-least-active-qubits-over-six|S35261]] **proved** layer-2 support vectors - stabilizer rank is at least one sixth of the active qubits, and bounded-degree support hypergraphs give support at most 2(k(Delta-1)+1) times the rank (proposition, declared refereed)
 - [[S35262-E-components-must-be-polynomially-large|S35262]] **proved** E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L) (theorem, priority high, declared refereed)
 - [[S35264-PG-below-three-halves-implies-triple-W-superquadratic|S35264]] **refereed** reduction - PG below 3/2 (S35211) implies chi(W_m (x) W_m (x) W_m) >= c m^(2+eps) and gamma(m,m) >= c m^(4/3+eps) (theorem, priority high)
-- [[S35268-Q-PG2-support-form-second-layer-exponent-below-two|S35268]] **open** PG_2 support form - is S_2(K), the largest support of a vector on the weight-2 layer with stabilizer rank at most K, at most C K^b for some b < 2? (question, priority high)
 - [[S35305-junk-budget-second-layer|S35305]] **refereed** layer-2 junk budget - a covering term with J points of weight 6, 10, ... has even part of dimension <= log2(1+J) + 4; so binom(n,2) <= (|T|/2)(log2(1 + B/|T|) + 6)^2, and E-free terms hold at most 11 pairs (theorem)
 - [[S35310-normal-form-collapse|S35310]] **refereed** normal-form collapse - the junk-L rank of a weight-3-supported vector is its support size up to (log2(1+L)+6)^3/6, so a low-junk normal form for D^n_3 or D^n_2 is equivalent to the lower bound it yields (theorem, priority high)
 - [[S35312-star-ladder|S35312]] **refereed** the star ladder - layer-k star numbers P_k(m) satisfy P_0(m) = m - 3, P_(k-1)(m-1) <= P_k(m) <= sum_p P_(k-1)(m-p) <= binom(m-3,k+1), chi(D^m_k) <= 2 P_k(m) + 2, and P_1(m) = m - 4 for m <= 7 (proposition)
-- [[S35347-Q-PG2-layer-two-below-two|S35347]] **open** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high)
 - [[S35356-activity-hypothesis-implies-PG2|S35356]] **proved** reduction - the activity hypothesis AH_2(gamma) with gamma < 1 implies PG_2 with beta = 1 + gamma (theorem, declared refereed)
 - [[S35502-junk-budget-exponent-one-second-layer|S35502]] **proved** junk budget one power lower at the second layer - binom(n,2) <= 8|T|(log2(1 + B2/|T|) + 5), and decompositions of D^n_2 have sum of (d_s + 1) >= (n^2 - 1)/8 (theorem, declared refereed)
 - [[S35511-pascal-superquadratic-third-layer-implies-S1125|S35511]] **refereed** Pascal cap - chi(D^n_3) <= 1 + (n-3) chi(D^(n-1)_2), so a superquadratic third layer forces the superlinear second layer S1125 (proposition)
@@ -175,7 +178,10 @@ Let $\gamma(a,b)=\chi(W_a\otimes W_b)$ and $D^n_2$ the Dicke state of weight 2 o
 - [[S37063-LE-implies-NP-B-existence-form|S37063]] **refereed** LE implies the existence form of NP-B-poly at every threshold, hence the second-layer milestone (theorem)
 - [[S37105-Conj-NP-B-poly-existence-form|S37105]] **open** Conj NP-B-poly in existence form - every W_a x W_b has some optimal decomposition with a top term that is not padded, below a polynomial threshold, by few terms sharing a block-directed Pauli (conjecture, priority high)
 - [[S37140-anatomy-of-a-ULL-violation-aligned-ancestor|S37140]] **proved** anatomy of a ULL violation - an empty annulus [r,Cr] within budget at a term u forces a member u' of the inner ball and a term w beyond Cr that meets A_u', is aligned with u' (sigma at most 2 rho + H_n) and is larger than u' by more than Cr - 5 rho - 2 H_n (lemma)
-- and 12 more
+- [[S37170-S0339-even-shapes-implies-no-padding-at-even-shapes|S37170]] **proved** S0339 at even shapes implies NP, NP-B-poly and its existence form at every even shape - profile-minimal optimal decompositions of W_a x W_b are then exact grid partitions (proposition)
+- [[S37260-closure-on-all-translates-of-a-term-levels-have-no-gaps|S37260]] **refereed** closure on all translates of a term - levels relative to the parallel translates of V_u are translation-invariant, so a level gap within the block-projection budget makes the aligned set a global zero-sum; in zero-sum free decompositions the levels are H_K-dense, and delta = level + e (lemma, priority high)
+- [[S37261-linear-local-law-every-H-window-of-distances-occupied-ULL-with-C-2|S37261]] **refereed** linear local law - in a zero-sum free decomposition of a vector vanishing where a block has weight at least 2, at every term u every window (tau, tau+H_K] of Lagrangian distances is occupied while the sum of delta+1 over the ball of radius tau is at most pi_u - 2; hence ULL with C=2, A=2 (theorem, priority high)
+- and 10 more
 
 ## Dead ends nearby
 
@@ -184,6 +190,9 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 - [[S0346-obstruction-level-counting-cap|S0346]] **refuted** closed route: pi-adic level counting; depth <= 1 forces r >= rho_2, and at k = 2 the counting inequalities are met by r = n/2 + O(log n) at depth 2 or 3 and by O(n^(2^(1 - floor(D/2)))) at depth D (theorem), superseded by [[S4200-pi-adic-level-relations-and-counting-optimal-depth|S4200]]
 - [[S2544-pair-web-slicing-specialization-for-dicke-layers-2-and-3|S2544]] **deprecated** Pair-Web Slicing Specialization for Dicke Layers k = 2 and k = 3 (theorem), superseded by [[S4421-pair-web-slicing-at-threshold-a-plus-ceil-7k-over-2|S4421]]
 - [[S35225-Q-PG2-support-law-below-two|S35225]] **deprecated** PG_2 - is every vector supported on the weight-2 layer with stabilizer rank K nonzero on at most C K^beta points, for some beta < 2? (question, priority high), superseded by [[S35347-Q-PG2-layer-two-below-two|S35347]]
+- [[S35227-Q-DL2-dense-second-layer-law|S35227]] **deprecated** DL_2 dense layer-2 law - do weighted graph vectors with m vertices and at least m^(2-eta) edges have stabilizer rank at least c m^(1+eps)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
+- [[S35268-Q-PG2-support-form-second-layer-exponent-below-two|S35268]] **deprecated** PG_2 support form - is S_2(K), the largest support of a vector on the weight-2 layer with stabilizer rank at most K, at most C K^b for some b < 2? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
+- [[S35347-Q-PG2-layer-two-below-two|S35347]] **deprecated** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
 - [[S35783-Q-layer-two-system-with-DR-forces-slope|S35783]] **deprecated** Q-DR - does every configuration of even flats satisfying the layer-2 system and the dichotomy-restriction inequality have at least (1/2 + eps) n members (question), superseded by [[S36030-Q-DR-capped-restriction-values|S36030]]
 - [[S35824-Conj-bounded-multiplicity-alignment|S35824]] **refuted** BM, bounded-multiplicity alignment - a term of a vanishing combination whose X-weight-3 signed stabilizers are each shared by at most r other terms has vanishing faces of dimension at most C_r K^(1 - delta) (conjecture, priority high)
 - [[S36515-Conj-robust-irreducible-padding|S36515]] **deprecated** RIP robust irreducible padding - every split-reduced decomposition of W_a (x) W_b can be padded by a constant factor so that, after a random restriction and split reduction, no term of dimension above C log K is R5-free on its support (conjecture), superseded by [[S36720-Conj-termwise-robust-padding|S36720]]
@@ -198,5 +207,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--second-layer|second-layer]] (115), [[object-S0004--lower-bound|lower-bound]] (132), [[object-S0004--norm-based|norm-based]] (79)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--second-layer|second-layer]] (150), [[object-S0004--lower-bound|lower-bound]] (157), [[object-S0004--norm-based|norm-based]] (136)
 

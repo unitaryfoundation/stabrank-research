@@ -40,6 +40,7 @@ _no live reduction card names it_
 - [[S38945-iota-5-m-exceeds-a-quarter-of-log-log-m-minus-2|S38945]] **refereed** iota_5(m) > (1/4) log2 log2 m - 2; more generally any vector constant alpha on units and constant beta != alpha on 5-sets has stabilizer rank above (1/4) log2 log2 m - 2 (theorem, priority high)
 - [[S38946-zero-sum-free-edge-colourings-give-W-imitators-of-rank-2-to-the-q-plus-1-and-Cayley-colourings-are-capped-at-rank-sqrt-m|S38946]] **refereed** an F_2^q edge colouring of K_m with no zero-sum 5-clique gives a 5-imitator of W_m of stabilizer rank at most 2^(q+1); Cayley colourings of F_2^n need n <= 2q+2, so this family built from them has rank at least sqrt(m) (proposition)
 - [[S38947-Q-order-of-the-imitation-rank-iota-5-m-polynomial-or-polylogarithmic|S38947]] **open** Question IR5 - order of the imitation rank iota_5(m) between (1/4) log log m and ceil(m/2) - is it at least m^eps, at most polylog(m), or neither (question)
+- [[S40490-vertex-switching-K4-reduction-disjoint-palette-lemma-and-improved-bound-for-ZS-k|S40490]] **refereed** vertex-switching reduction ZS(k) <= 1 + ZS_{K_4}(k), monochromatic K_{s,t} disjoint-palette lemma, and sharpened bound ZS(k) <= 2^(k(2^k-1)+2) (proposition)
 
 ## Dead ends nearby
 

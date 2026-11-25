@@ -16,7 +16,7 @@ With $v(m)$ and $q(m)$ as in S40161: there are $\eta>0$ and $m_0$ with $v(m)\ge 
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round61-gain`._
+- 2026-11-25 **stalled** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: companion check beyond `S40560` found no non-hull spectral/Walsh inequality on $M(V) = P_U P_V P_U$ separating $m$ affinely independent unit servers from `S40220`-type flat-indicator covers without beating $\gamma = 1/2$ on $q(m)$.
 
 ## Chains to the goal and to milestones
 
@@ -78,17 +78,18 @@ _no live reduction card names it_
 - [[S40161-leverage-sandwich-v-m-between-robust-point-rank-and-m-times-it|S40161]] **proved** leverage sandwich - the multi-point leverage cost v(m) lies between the robust point rank q(m) at leverage 2^m/m and m q(m), and below ceil(m/floor(log2 m)) Q(m-1); so relative SOFT-LEV contains a robust-versus-exact comparison for the point (proposition, declared refereed)
 - [[S40220-shared-constant-and-simplex-hull-bounds-for-multi-point-leverage|S40220]] **proved** shared-constant and simplex-hull bounds for multi-point leverage - v(m) <= m (q(m) - 1) + 1 < m q(m) and v(m) <= ceil(m/(floor(log2 m)+1)) Q(m - floor(log2 m)); RDS_eta is false for eta >= 1 (proposition)
 - [[S40221-Conj-RFSW-robust-leverage-at-the-units-costs-superquadratically|S40221]] **open** Conj RFSW_eps - near-maximal leverage at the m units costs m^(2+eps) phases; the disjunction of RDS and robust AND, implied by both, and it implies FSW (conjecture)
+- [[S40560-unit-gram-matrix-code-spectrum-loewner-recursion-and-flat-hull-dp-barrier-corrected|S40560]] **proved** unit Gram matrix code spectrum, Loewner-order Pauli elimination recursion, and flat-hull DP barrier for RFSW and RDS (corrected S40483) (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S40483-unit-gram-matrix-code-spectrum-and-loewner-recursion-flat-hull-barrier-for-RFSW|S40483]] **deprecated** unit Gram matrix code spectrum, Loewner-order Pauli elimination recursion, and flat-hull barrier capping hull-code DP bounds for RFSW and RDS at m squared over log m (theorem), superseded by [[S40560-unit-gram-matrix-code-spectrum-loewner-recursion-and-flat-hull-dp-barrier-corrected|S40560]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--full-support|full-support]] (55), [[object-S0004--norm-based|norm-based]] (79)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--full-support|full-support]] (142), [[object-S0001--norm-based|norm-based]] (123)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--full-support|full-support]] (58), [[object-S0004--norm-based|norm-based]] (136)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--full-support|full-support]] (157)
 

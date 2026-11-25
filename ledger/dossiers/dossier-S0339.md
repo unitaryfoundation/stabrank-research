@@ -18,6 +18,11 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/dicke-program`._
 
+### On cards one reduction away
+
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: proves the full weight-2 support law S_2(K) <= K^(5/3+o(1)) ([[S40442]]) and cross-block R5 move ([[S40448]]), but direct D^n_2 / two-block W_m x W_m closure remains stalled at n^(6/5) (d_u = Theta(n^(4/5))) and globally capped at n^(4/3) by [[S40524]].
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: coordinate-support local closure ([[S40800]]) pins any m^(6/5+eps) (resp. m^(32/25+eps)) decomposition to average block-A coordinate support >= m^(1-5eps-o(1)) and reduces beating 6/5 and 32/25 to SC(eta) ([[S40803]], [[S40804]], fixing [[S40410]]'s S0319 calibration conflict [[S40802]](b)); random restriction ([[S40686]]) forces unconditional m^(4/15-o(1)) single-halving drops ([[S40801]](a)), while multi-move epochs hit the exact m^(6/5) rate and slice closure hits the Z_S primal-dual barrier ([[S40801]](b)).
+
 ## Chains to the goal and to milestones
 
 - to the goal, 3 hops: [[S0356-gamma-ge-ab-over-4-implies-second-layer-constant-positive|S0356]] (refereed) -> [[S0338-Conj-second-layer-constant-positive|S0338]]; [[S33296-increment-law-and-c2-positive-imply-c3-positive|S33296]] (refereed, jointly with [[S33292-Conj-increment-law-third-layer|S33292]]) -> [[S0351-Conj-third-layer-constant-positive|S0351]]; [[S0352-layer-constant-positive-k-ge-3-implies-goal|S0352]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
@@ -114,6 +119,11 @@ _no live card lists it in `uses`_
 - [[S38723-Q-BK-star-dim-at-j-equals-1-collapse-in-optimal-decompositions-of-W-m-squared|S38723]] **open** Q BK*-dim at j = 1 - does some optimal decomposition of W_m (x) W_m lose a fixed fraction of its span dimension under a stabilizer-preserving map whose image has rank >= ceil(m/2)? a negative answer refutes BK* although TG-prime holds at j = 1 (question)
 - [[S38850-W-tower-stall-is-hereditary-under-parity-and-restriction-and-fixed-block-growth-implies-TG-prime-for-m-at-least-l|S38850]] **proved** W-tower stall is hereditary under parity projection and restriction to sub-blocks, and capped growth under a fixed-size W_l block implies TG-prime for m >= max(m_0, l) (corrects S38641) (lemma)
 - [[S39266-slope-bound-gamma-m-M-at-least-max-lambda-3-c-double-star-m-times-M-W-M-refutation-of-UTG-refutes-S0338|S39266]] **proved** gamma(m,M) >= max(lambda(3), c** m) M for all m >= 3, M; a single-block refutation of UTG forces lambda(3) <= (1+delta)/2 and c** = 0, refuting S0338 (theorem, declared refereed)
+- [[S40802-calibration-of-BJ-layer-1-cap-and-S0319-junk-excess-corrected|S40802]] **proved** calibration of BJ (corrects S40688) - optimal W_m terms have dim <= m^(1/2+o(1)), O(m log m) W_m has 4/5 high-junk terms, and S0319 has 1/9 terms with Delta=2 > 0 (violating S40410 for large j) but avg support < 4 (NORM-BASED in (a)) (proposition)
+- [[S41125-exact-optimal-chain-barrier-for-universal-SC-BJ4-saturation-and-odd-parity-canonicalization|S41125]] **proved** exact-optimal chain barrier refuting universal SC(eta) on W_m and W_a (x) W_m, exact-size m^2/4 saturation of BJ^(4), and odd-parity canonicalization (non-NORM-BASED) (proposition, priority high, declared refereed)
+- [[S41241-spread-and-box-calibration-of-S41043-and-near-optimal-directional-diversity-barrier-corrected|S41241]] **proved** spread and box calibration of S41043 and near-optimal zero-junk spread barrier against directional multiplicity (corrects S41124 proof of 2-term exchange rigidity and statement quantifiers; pure algebra in (a)-(c), NORM-BASED via S37385 in (d)) (proposition, priority high)
+- [[S41520-higher-field-spread-decompositions-and-exact-size-kappa5-common-pauli-barriers-corrected|S41520]] **proved** higher-field F_q-spread decompositions at exact size m^2/4 and m^3/8 refuting universal bounded-distance connectivity kappa_5 <= o(m^2) and common-Pauli covering C_bar_cp(.; 7) <= o(m^2) (corrects S41360 proof of D_A^* upper bound; non-NORM-BASED) (theorem, priority high)
+- [[S41521-layer1-exact-optimality-X-intersection-one-W8-ceiling-pure-junk-Delta4-and-m2-over-4-amplification-corrected|S41521]] **proved** layer-1 exact-optimality X-intersection-one and Z_4 flat-vanishing rigidity, W_8 dimension ceiling <= 5, pure-junk Delta = 4 on W_{16r}, and exact-size m^2/4 amplification (corrects S41363(a.3) pure-Z hypothesis, (b) d=5 s=4 proof, and (d) zero-vector hypothesis; non-NORM-BASED) (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -122,12 +132,16 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 - [[S33870-L5-last-case-implies-product-cells-4-5-and-4-6|S33870]] **deprecated** a negative answer to the last case of L5 (S33868) gives P_0(4,5) = P_0(4,6) = 6 (S33869) (theorem), superseded by [[S34161-product-rank-W4-times-W5-and-W6-equals-six|S34161]]
 - [[S37703-Conj-SM-shared-move-law-third-layer|S37703]] **deprecated** Conj SM - shared-move law - some optimal decomposition of W_m x W_m x W_c admits one stabilizer move removing r coordinates of the block C and killing at least r m^(1+eps) terms (conjecture, priority high), superseded by [[S37850-Conj-SM-prime-shared-move-law-corrected-range|S37850]]
 - [[S37783-spread-product-decompositions-sharing-not-forced|S37783]] **deprecated** spread product decompositions - W_m (x) W_m and W_m^(x)3 (m = 2^r, r >= 3) have product-size decompositions with pairwise distinct block pairs, every block Pauli projector dropping at most 1, resp. m/2, terms (proposition, priority high), superseded by [[S37940-spread-product-decompositions-corrected|S37940]]
+- [[S40688-calibration-of-BJ-layer-1-optimal-dimension-cap-and-S0319-junk-excess|S40688]] **deprecated** calibration of BJ - optimal W_m terms have dim <= m^(1/2+o(1)), O(m log m) W_m has 4/5 high-junk terms, and S0319 has 1/9 terms with Delta=2 > 0 but avg support < 4 (NORM-BASED in (a)) (proposition), superseded by [[S40802-calibration-of-BJ-layer-1-cap-and-S0319-junk-excess-corrected|S40802]]
+- [[S41124-spread-and-box-calibration-of-S41043-and-near-optimal-directional-diversity-barrier|S41124]] **deprecated** spread and box calibration of S41043 and near-optimal zero-junk spread barrier against directional multiplicity (pure algebra in (a)-(c), NORM-BASED via S37385 in (d)) (proposition, priority high), superseded by [[S41241-spread-and-box-calibration-of-S41043-and-near-optimal-directional-diversity-barrier-corrected|S41241]]
+- [[S41360-higher-field-spread-decompositions-and-exact-size-kappa5-common-pauli-barriers|S41360]] **deprecated** higher-field F_q-spread decompositions at exact size m^2/4 and m^3/8 refuting universal bounded-distance connectivity kappa_5 <= o(m^2) and common-Pauli covering C_bar_cp(.; 7) <= o(m^2) (non-NORM-BASED) (theorem, priority high), superseded by [[S41520-higher-field-spread-decompositions-and-exact-size-kappa5-common-pauli-barriers-corrected|S41520]]
+- [[S41363-layer1-exact-optimality-X-intersection-one-W8-ceiling-pure-junk-Delta4-and-m2-over-4-amplification|S41363]] **deprecated** layer-1 exact-optimality X-intersection-one and Z_4 flat-vanishing rigidity, W_8 dimension ceiling <= 5, pure-junk Delta = 4 on W_{16r}, and exact-size m^2/4 amplification (non-NORM-BASED) (theorem, priority high), superseded by [[S41521-layer1-exact-optimality-X-intersection-one-W8-ceiling-pure-junk-Delta4-and-m2-over-4-amplification-corrected|S41521]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 101 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (132)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (147)
+- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 116 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (182)
 

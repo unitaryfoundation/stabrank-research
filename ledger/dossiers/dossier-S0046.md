@@ -16,7 +16,12 @@ For some $\epsilon>0$ and $\delta=n^{-O(1)}$: $\chi_\delta(D^n_5)\ge n^{2+\epsil
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round23-capture`._
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/27-code-capture-MVPR-and-FSQP.md`: Direct Gilbert-Varshamov Shell-E_infinity + Perturbed Code-Capture proves unconditional constant-delta approximate and exact pure-Dicke rank chi_delta(D^N_k) >= c_delta N k_* log2(2N/k_*)/log2(2N) ([[S41443]]), hitting Omega(N^(1+beta)) with zero log loss across beta in [1/3, 1) (beating S40447, S2442, and S41320) and giving the first superlinear chi_delta(D^N_k) down to k_* = Theta_delta(log N), while fixed k = O(1) stays linear in N under code-capture splitting.
+
+### On cards one reduction away
+
+- [[S0023-Conj-superquadratic|S0023]]: 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md`: reduced exact [[S0023]] in one line (via $\Psi_2(T^{\otimes n}) = (3/4)^n$) to the degree-4 Clifford-invariant stabilizer Renyi-2 / Gowers-$U^3$ conjecture [[S41166]] ([[S41167]]), which bypasses `AND_n` / [[S39404]], [[S40885]], and [[S41001]](1).
+- [[S0023-Conj-superquadratic|S0023]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md`: direct $\Psi_4$ Hölder DP without `S2301` Pauli averaging proves $\chi(T^{\otimes n})\ge(\frac{\log_2(16/9)^2}{128}-o(1))\frac{n^2}{\log_2 n}\approx(0.005383-o(1))\frac{n^2}{\log_2 n}$ ([[S41401]]), beating `S4391`'s universal rank-extent constant by $65\%$ while staying at $n^2/\log n$.
 
 ## Chains to the goal and to milestones
 
@@ -60,6 +65,7 @@ _no live card lists it in `uses`_
 - [[S4566-trace-of-inverse-gram-on-down-sets|S4566]] **refereed** Exact trace of the inverse Gram matrix on down-sets of product phases, giving lambda_min at least s^(-log2(1+gamma)) (proposition)
 - [[S4577-class-exponent-of-constant-weight-tensors|S4577]] **refereed** Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2 (proposition)
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **open** Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2 (question, priority high)
+- [[S41443-unconditional-constant-delta-approximate-and-exact-pure-Dicke-N-k-star-breakthrough|S41443]] **proved** Unconditional constant-delta approximate and exact pure-Dicke breakthrough chi_delta(D^N_k) >= c N k_* log(2N/k_*)/log(2N) via Gilbert-Varshamov Shell-E_infinity (NORM-BASED) (theorem, priority high, declared refereed)
 
 ## Dead ends nearby
 
@@ -71,6 +77,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 135 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (132)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 149 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (157)
 

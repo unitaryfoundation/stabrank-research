@@ -16,7 +16,10 @@ There are $c_0>0$, $\eta\in(0,1]$, $\epsilon\in(0,1]$ and $m_0$ such that for al
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round59-bk-star`._
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md`: [[S40727]](a.1),(b.2) proves PBIL_eta with r = 2 at every partial-block stall satisfying either D_C^avg(T) <= 3 m / (128 c_0) (non-NORM-BASED, all K) or D_C^*(T) <= c^2 K^(-1/2-o(1)) (NORM-BASED, K <= c^(2-o(1))), leaving only high-directional-diversity stalls.
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/15-attacking-BJ4-SC-and-directional-diversity.md`: [[S41042]](d.2) strictly strengthens [[S40727]](a.1) non-NORM-BASED at all ranks K to f(c) - f(c-2) >= g / (96 kappa_bar_C^(0),avg(T; M_c)) for all c >= 8 using exact symplectic zero-intersection transversality and Kruskal-covering cancellation, leaving only high-component-count / high-diversity stalls.
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md`: [[S41123]](b.2) lifts [[S41042]](d.2) non-NORM-BASED at all ranks K to true common-Pauli covering f(c) - f(c-2) >= g / (96 C_bar_cp^(0),avg(T; floor(c/2) - 2)) for all c >= 6, killing common-Pauli-clustered partial-block stalls while leaving high-covering-number stalls open.
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md`: [[S41362]](c.2) uses non-NORM-BASED code-projector R5 to prove uniform directional ball-size caps |B_{d_C}(u, s-1)| < 2 eta g (and < 12 s eta g / c at an averaged stage c') around every fat term at all ranks K, forcing multi-scale independent packings E[alpha(G_{s-1})] > max(3/(20 eta), c/(40 s eta)) for 1 <= s <= floor(c/8).
 
 ## Chains to the goal and to milestones
 
@@ -58,6 +61,11 @@ _no live card lists it in `uses`_
 - [[S38683-rigidity-profile-of-collapse-free-spans-kill-type-stall-consequences-transfer|S38683]] **refereed** Rigidity profile of a collapse-free span - if every admissible map of full image rank has kernel at most kappa_0 on V, then every basis of V is near-full, entangled and incoherently twisted with Delta replaced by kappa_0, and V has little low-entanglement, product or Pauli-pair content (theorem, priority high)
 - [[S39100-Conj-SML-loc-corrected-bounded-width-move-law-at-partial-block-stalls|S39100]] **open** Conj SML_loc corrected - S38982 with the width function r0(m) required only for m >= m0 (as stated, 2 <= r0(m) <= m/4 is impossible for m <= 7); at every partial-block stall some optimal decomposition loses c0 r chi(W_m^j)/m dimensions under a move of width r <= r0(m); implies PBIL_eta (S39101) (conjecture)
 - [[S39222-incomplete-term-budget-at-a-random-weight-w-point-at-most-binom-w-3-times-K-minus-g-terms-carry-free-data|S39222]] **refereed** Incomplete-term budget - at a uniform weight-w point at most binom(w,3)(K-g) terms on average meet three missing units, so the determined weight-5 residual of a stall has mean stabilizer rank below 10 delta g (theorem, priority high)
+- [[S40727-directional-diversity-rigidity-and-multi-block-window-shrinking|S40727]] **proved** directional-diversity rigidity and multi-block window shrinking - non-NORM-BASED D_B^avg > ell m / 4300 at all stalls (even above m^(2+eps)) and NORM-BASED D_B^* >= (ell m)^2 K^(-1/2-o(1)) lifting S40523 and S40447 to 4/(3 - 2 alpha) (partly NORM-BASED) (theorem, priority high, declared refereed)
+- [[S40964-MST-class-ceiling-and-exponential-separation-from-common-Pauli-codimension|S40964]] **proved** exact MST-class ceiling at n0^2/4 even at Lambda(K) = 1 and exponential separation from common-Pauli codimension (closes S40524 Scope Note (i), non-NORM-BASED) (proposition, priority high, declared refereed)
+- [[S41042-zero-intersection-directional-diversity-and-non-NORM-BASED-average-component-rigidity-corrected|S41042]] **proved** zero-intersection directional diversity, exact Kruskal-covering identity, and non-NORM-BASED average-component rigidity at all ranks K (corrects S40962(c) product-grid hypothesis) (theorem, priority high)
+- [[S41123-non-NORM-BASED-common-Pauli-covering-rigidity-and-zero-intersection-distance-bound|S41123]] **proved** non-NORM-BASED common-Pauli covering rigidity and zero-intersection distance bound (exponentially dominates S41042 and S41043(a) on S40964(b)-type families at all ranks K) (theorem, priority high, declared refereed)
+- [[S41362-multi-pauli-code-projector-R5-and-multi-scale-directional-ball-packing-rigidity|S41362]] **proved** multi-Pauli code-projector R5, uniform directional ball-size cap, and multi-scale packing rigidity for W_m (x) Phi and PBIL_eta (non-NORM-BASED in (a)-(c), NORM-BASED in (d)) (theorem, priority high, declared refereed)
 
 ## Dead ends nearby
 
@@ -65,11 +73,12 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 - [[S38982-Conj-SML-loc-bounded-width-move-law-at-partial-block-stalls|S38982]] **deprecated** Conj SML_loc - at every partial-block stall f(c) < (1+eta) chi(W_m^j), some optimal decomposition of W_m^j x W_c loses c0 r chi(W_m^j)/m dimensions under a move contracting r <= r0(m) block qubits onto W_m^j x W_(c-r); bounded-width form of SML_exists, implies PBIL_eta (conjecture), superseded by [[S39100-Conj-SML-loc-corrected-bounded-width-move-law-at-partial-block-stalls|S39100]]
 - [[S38983-SML-loc-implies-PBIL-eta|S38983]] **deprecated** SML_loc (S38982) implies PBIL_eta (S38980) with the same c0, eta, eps, m0; hence TG' by S38981 (theorem), superseded by [[S39101-SML-loc-corrected-implies-PBIL-eta|S39101]]
+- [[S40962-zero-intersection-directional-diversity-and-non-NORM-BASED-average-component-rigidity|S40962]] **deprecated** zero-intersection directional diversity, exact Kruskal-covering identity, and non-NORM-BASED average-component rigidity at all ranks K (strengthens S40727(a) and fixes product calibration) (theorem, priority high), superseded by [[S41042-zero-intersection-directional-diversity-and-non-NORM-BASED-average-component-rigidity-corrected|S41042]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (113)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (124)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
 

@@ -18,6 +18,12 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round23-capture`._
 
+### On cards one reduction away
+
+- [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: multi-cluster code-valued elimination at $\delta_0$ is floored at $2^{\lceil m/2 \rceil} \ge (\sqrt{2})^m$ (`S40761`), capping code-valued uncertainty certificates at $\gamma = 1/2$; Gowers $U^3$ norm is $1$ on $L^2$-normalized $\delta_0$.
+- [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]: 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: reduced `S39404` (jointly with exact `S0023`) to the full-support fidelity conjecture `FID^{\mathrm{fs}}_\gamma` (`S40648`) via `S40649`.
+- [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: non-code / arbitrary-$A$ multi-cluster elimination identities are still floored at $(\sqrt{2})^m$ (`S41000`), and uniform moments over $\mathcal{P}_{\mathrm{fs}}$ of order $o(n)$ cannot beat $2^{-n}$ (`S40885`).
+
 ## Chains to the goal and to milestones
 
 - to the goal, 2 hops: [[S39409-single-flat-point-capture-S0067-implies-QUP-gamma|S39409]] (refereed) -> [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]; [[S39406-QUP-and-CMP-abs-imply-the-goal-through-the-height-lemma|S39406]] (proved, jointly with [[S39405-Conj-CMP-abs-sub-cap-decompositions-of-the-W-tower-compress-to-near-full-phase-sums-on-a-domain-of-deficit-m|S39405]]) -> [[S0023-Conj-superquadratic|S0023]]
@@ -80,6 +86,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0039]] E(h), Clifford phases needed to span delta_0 exactly: 17 cards
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 135 cards
+- [[object-S0039]] E(h), Clifford phases needed to span delta_0 exactly: 22 cards
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 149 cards
 

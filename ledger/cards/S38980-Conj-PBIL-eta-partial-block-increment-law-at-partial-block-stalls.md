@@ -39,6 +39,13 @@ Restatement checks.
 
 `attacks/round59-bk-star/10-shared-moves.md` §1.1, §2.1.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md` **partial**: [[S40727]](a.1),(b.2) proves PBIL_eta with r = 2 at every partial-block stall satisfying either D_C^avg(T) <= 3 m / (128 c_0) (non-NORM-BASED, all K) or D_C^*(T) <= c^2 K^(-1/2-o(1)) (NORM-BASED, K <= c^(2-o(1))), leaving only high-directional-diversity stalls.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/15-attacking-BJ4-SC-and-directional-diversity.md` **partial**: [[S41042]](d.2) strictly strengthens [[S40727]](a.1) non-NORM-BASED at all ranks K to f(c) - f(c-2) >= g / (96 kappa_bar_C^(0),avg(T; M_c)) for all c >= 8 using exact symplectic zero-intersection transversality and Kruskal-covering cancellation, leaving only high-component-count / high-diversity stalls.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md` **partial**: [[S41123]](b.2) lifts [[S41042]](d.2) non-NORM-BASED at all ranks K to true common-Pauli covering f(c) - f(c-2) >= g / (96 C_bar_cp^(0),avg(T; floor(c/2) - 2)) for all c >= 6, killing common-Pauli-clustered partial-block stalls while leaving high-covering-number stalls open.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md` **partial**: [[S41362]](c.2) uses non-NORM-BASED code-projector R5 to prove uniform directional ball-size caps |B_{d_C}(u, s-1)| < 2 eta g (and < 12 s eta g / c at an averaged stage c') around every fat term at all ranks K, forcing multi-scale independent packings E[alpha(G_{s-1})] > max(3/(20 eta), c/(40 s eta)) for 1 <= s <= floor(c/8).
+
 ## History
 
 - 2026-11-23 created in round 59 (wave 2) by line 10.

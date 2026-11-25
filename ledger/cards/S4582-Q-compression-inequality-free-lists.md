@@ -3,16 +3,16 @@ id: S4582
 aliases: [S4582]
 kind: question
 title: Q - the compression inequality for the peak kernel of free lists
-status: stated
+status: refuted
 priority: high
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S4460, S4464, S4564]
 assumes: []
 concludes: []
-related: [S4453, S4543, S4545]
+related: [S4453, S4543, S4545, S40480, S40481]
 proofs: []
-referees: []
+referees: [attacks/round62-dicke-beyond-32-25/05-referee-03.md]
 superseded_by:
 tags: [question, peak-kernel, free-lists]
 lean:
@@ -33,6 +33,9 @@ The natural map moves the part of the second component orthogonal to the span on
 
 `attacks/round40-conditioning/M03-report.md`, item 3 and Next step; `attacks/round40-conditioning/M03-note.md`, Section 7.5.
 
+Refuted in Round 62 ([[S40480]], `attacks/round62-dicke-beyond-32-25/03-beating-n2-extent-leverage-and-tower.md`, independently verified in `attacks/round62-dicke-beyond-32-25/05-referee-03.md`): explicit counterexamples violate $K_S \le K_{S_0\cup S_1} + 3 K_{S_0\cap S_1}$ (and its uniform $\mathcal B$-form, e.g. $8/3 > 2$, $8/5 > 4/3$, $16/7 > 8/5$, $11 > 10$ plus tensor-power amplification).
+
 ## History
 
 - 2026-10-31 created in round 40 by the coordinator from the next step of line M03.
+- 2026-11-25 refuted in round 62 by [[S40480]] (refereed in `attacks/round62-dicke-beyond-32-25/05-referee-03.md`).

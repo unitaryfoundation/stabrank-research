@@ -16,7 +16,9 @@ Fix $j\ge0$. Is there $c_j>0$ such that for all $a,b\ge1$ every decomposition of
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round52-first-rungs`._
+- 2026-11-25 **stalled** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: slice-level Theorem CC on light slices <e_j|_B of product decompositions of W_m x W_m (trying to lower Lambda(K) to Lambda(m)) breaks because CZ-twisted terms on Y_B can cancel in small minimal zero-sums on every weight-1 slice (constrained in dimension by [[S40525]]), while a low-d(alpha) sub-sum already agrees with W_m x W_m on Lambda_1^A x Lambda_1^B.
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: Robust Shell-E_infinity theorem ([[S40680]], [[S40681]]) gives P_0(a,b) >= (1/32) max(a^(2/5) ceil(b/2)^(4/5)/(log2(2a))^(1/5), b^(2/5) ceil(a/2)^(4/5)/(log2(2b))^(1/5)) with factor 2^(-j) at Schmidt rank <= 2^j (removing 2^(-O(sqrt log m)) at a=b=m), shatters 4/3 at layer 3 (m^(34/25-o(1))), and reaches m^(2-(4/5)^(J-1)-o(1)) for J-block products, while E-AND_A lifts P_0(m,m) to m^(3A/(2A+1)) ([[S40682]]); unconditionally, shell width sqrt(32 K log m) from [[S40484]](b) caps a=b=m at m^(6/5).
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/14-entangled-shell-E-infinity.md`: Average-Schmidt-Rank Shell-E_infinity ([[S40921]], [[S40922]]) strengthens [[S40681]] from worst-case Schmidt rank 2^j (loss 2^(-j)) to average Schmidt rank bar S (loss bar S^(-3/5)), giving |T| >= (1/64) bar S^(-3/5) m^(6/5) / (log2(2m))^(1/5) for W_m tensor W_m (superlinear up to bar S << m^(1/3)/log^(1/3) m) and |T| >= bar S^(-3/5) m^(34/25-o(1)) at layer 3; quadratic rank ab at a = b = m still hits the single-block E_infinity(d) = Omega(d^2/log d) ceiling.
 
 ## Chains to the goal and to milestones
 
@@ -63,18 +65,23 @@ _no live reduction card names it_
 - [[S33863-Q-robust-rank-of-W-above-slope-one|S33863]] **open** is liminf_b chi^(A)(W_b)/b > 1 for some A (A-robust rank of W_b above slope one) (question)
 - [[S33864-robust-rank-question-implies-product-milestone|S33864]] **refereed** a robust rank of W_b above slope one (S33863) implies the product milestone lambda_0(a) > 1 (S33596) (theorem)
 - [[S34465-robust-rank-for-larger-A|S34465]] **proved** robust rank for larger A - subadditive in A, lambda^(A) <= (5A + [A odd])/12, chi^(A) < 2A + N_n on n qubits, chi^(3)(W_3) = 5 (proposition, declared refereed)
+- [[S40525-minimal-zero-sum-connectivity-and-dimension-stability-corrected|S40525]] **proved** minimal zero-sum connectivity and dimension stability (NORM-BASED, corrected) - every minimal L-term zero-sum is delta-connected with MST_delta(Z) <= L H^(0)_L h(L-1) and max dimension spread at most that bound (proposition)
+- [[S40680-robust-shell-E-infinity-lower-bound-for-chi-g-W-a|S40680]] **refereed** robust shell-E_infinity lower bound - chi^(g)(W_a) >= (1/32) a^(2/5) g^(4/5) / (log2(2a))^(1/5) for all a, g >= 1 (NORM-BASED) (theorem, priority high)
+- [[S40681-product-and-bounded-schmidt-W-tower-breaks-four-thirds-and-reaches-m-squared|S40681]] **proved** product and bounded-Schmidt-rank W-towers beat 4/3 at layer 3 and approach m^2 at constant height (NORM-BASED) (theorem, priority high, declared refereed)
+- [[S40682-E-AND-A-implies-super-six-fifths-product-rank-and-superquadratic-constant-height-product-tower|S40682]] **proved** E-AND_A implies P_0(m,m) >= m^(3A/(2A+1)) and superquadratic constant-height product W-tower; c_Q > 0 implies P_0(m,m) >= m^(3/2)/sqrt(log m) (theorem, declared refereed)
+- [[S40922-average-schmidt-rank-shell-E-infinity-lower-bound-for-W-a-tensor-Phi|S40922]] **proved** average-Schmidt-rank shell-E_infinity lower bound for W_a tensor Phi with exponent -3/5 on average Schmidt rank (NORM-BASED) (theorem, priority high, declared refereed)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S40451-minimal-zero-sum-connectivity-and-dimension-stability|S40451]] **deprecated** minimal zero-sum connectivity and dimension stability (NORM-BASED) - every minimal L-term zero-sum is delta-connected with MST_delta(Z) <= L H^(0)_L h(L-1) and max dimension spread at most that bound (proposition), superseded by [[S40525-minimal-zero-sum-connectivity-and-dimension-stability-corrected|S40525]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 101 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (132)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (147)
+- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 116 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (182)
 

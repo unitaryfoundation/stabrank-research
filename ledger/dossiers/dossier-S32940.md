@@ -78,9 +78,6 @@ _no live card lists it in `uses`_
 - [[S33344-Q-generic-qubit-slope-above-half|S33344]] **open** is lambda_gen > 1/2, i.e. does the subspace rank of C^2 (x) W_b (equivalently chi((|0>+t|1>) (x) W_b) for t outside Q(zeta_8)) grow with slope above 1/2? (question, priority high)
 - [[S33374-maximal-terms-charged-by-R-dimension-general-a|S33374]] **refereed** Proposition B at general a - sum over maximally entangled terms of 2^(-dim R-support) <= (10 - 2^(4-a)) (|T| - chi(phi)); constant 8 at a = 3 (theorem)
 - [[S33480-pauli-paired-schmidt-rank-4-terms-charged|S33480]] **proved** pairs of Schmidt-rank-4 terms related by an L-local Pauli are charged like low-rank terms - 5 (|T| - t_4 + 2p) <= 56 (|T| - chi(phi)) (lemma)
-- [[S35227-Q-DL2-dense-second-layer-law|S35227]] **open** DL_2 dense layer-2 law - do weighted graph vectors with m vertices and at least m^(2-eta) edges have stabilizer rank at least c m^(1+eps)? (question, priority high)
-- [[S35268-Q-PG2-support-form-second-layer-exponent-below-two|S35268]] **open** PG_2 support form - is S_2(K), the largest support of a vector on the weight-2 layer with stabilizer rank at most K, at most C K^b for some b < 2? (question, priority high)
-- [[S35347-Q-PG2-layer-two-below-two|S35347]] **open** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high)
 - [[S35354-Q-activity-hypothesis-layer-two|S35354]] **open** activity hypothesis AH_2 - do weight-2 vectors have near-optimal decompositions whose terms meet on average at most |T|^gamma coordinates of a vertex cover, for some gamma < 1? (question)
 - [[S35901-schmidt-separated-decompositions-W-and-dicke|S35901]] **refereed** NORM-BASED - Schmidt-separated decompositions - if every term has Schmidt exponent at least r across a cut then B_*(N) >= 2^r / sr, so W_m (x) W_m needs r^2/(288 log2 r + 144) such terms (theorem)
 - [[S35903-high-schmidt-or-low-dimension-dichotomy|S35903]] **refereed** NORM-BASED - high Schmidt rank or low dimension - if every term of B-support dimension > D has Schmidt exponent > D + log2 B_*(N) + log2(N+1), a decomposition of W_m (x) W_m has N >= m ceil(m/2)/(D+1); same for D^n_2 at one cut (theorem)
@@ -90,11 +87,14 @@ _no live card lists it in `uses`_
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
 - [[S32807-Q-pure-schmidt-rank-4-decompositions|S32807]] **deprecated** pure case - does a sum of N Clifford encoders of the odd 3-qubit space equal to |W_b><W_3| force N >= (1/2 + eps) b? (question), superseded by [[S32940-Q-pure-schmidt-rank-4-decompositions-over-D3b|S32940]]
+- [[S35227-Q-DL2-dense-second-layer-law|S35227]] **deprecated** DL_2 dense layer-2 law - do weighted graph vectors with m vertices and at least m^(2-eta) edges have stabilizer rank at least c m^(1+eps)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
+- [[S35268-Q-PG2-support-form-second-layer-exponent-below-two|S35268]] **deprecated** PG_2 support form - is S_2(K), the largest support of a vector on the weight-2 layer with stabilizer rank at most K, at most C K^b for some b < 2? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
+- [[S35347-Q-PG2-layer-two-below-two|S35347]] **deprecated** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 101 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (132), [[object-S0004--entangled-terms|entangled-terms]] (22)
+- [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 116 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (157), [[object-S0004--entangled-terms|entangled-terms]] (28)
 

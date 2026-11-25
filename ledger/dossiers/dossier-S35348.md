@@ -18,6 +18,11 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round53-pg`._
 
+### On cards one reduction away
+
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: proves the full weight-2 support law S_2(K) <= K^(5/3+o(1)) ([[S40442]]) and cross-block R5 move ([[S40448]]), but direct D^n_2 / two-block W_m x W_m closure remains stalled at n^(6/5) (d_u = Theta(n^(4/5))) and globally capped at n^(4/3) by [[S40524]].
+- [[S0338-Conj-second-layer-constant-positive|S0338]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: coordinate-support local closure ([[S40800]]) pins any m^(6/5+eps) (resp. m^(32/25+eps)) decomposition to average block-A coordinate support >= m^(1-5eps-o(1)) and reduces beating 6/5 and 32/25 to SC(eta) ([[S40803]], [[S40804]], fixing [[S40410]]'s S0319 calibration conflict [[S40802]](b)); random restriction ([[S40686]]) forces unconditional m^(4/15-o(1)) single-halving drops ([[S40801]](a)), while multi-move epochs hit the exact m^(6/5) rate and slice closure hits the Z_S primal-dual barrier ([[S40801]](b)).
+
 ## Chains to the goal and to milestones
 
 - to the goal, 3 hops: [[S35351-linear-layer-two-support-implies-quadratic-second-layer|S35351]] (proved) -> [[S0338-Conj-second-layer-constant-positive|S0338]]; [[S33296-increment-law-and-c2-positive-imply-c3-positive|S33296]] (refereed, jointly with [[S33292-Conj-increment-law-third-layer|S33292]]) -> [[S0351-Conj-third-layer-constant-positive|S0351]]; [[S0352-layer-constant-positive-k-ge-3-implies-goal|S0352]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
@@ -67,19 +72,19 @@ _no live card lists it in `uses`_
 ## Related
 
 - [[S0338-Conj-second-layer-constant-positive|S0338]] **open** c*_2 > 0: the second Dicke layer has quadratic rank (equivalently c** > 0, gamma(m,m) = Omega(m^2)) (conjecture, priority milestone)
-- [[S35347-Q-PG2-layer-two-below-two|S35347]] **open** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high)
 - [[S0320-second-layer-sandwich-c-star-c-double-star|S0320]] **refereed** c**/4 <= c* <= c**/2; chi(D^n_2) >= gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) <= 2 chi(D^m_2) + gamma(m,m) (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S35347-Q-PG2-layer-two-below-two|S35347]] **deprecated** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
 - [[S35346-weight-one-layer-exact|S35346]] **deprecated** weight-one layer exact - chi(g) >= ceil(|supp g|/2) for every vector on weights <= 1 with arbitrary coefficients; S_1(K) = T_1(K) = 2K and N_1(K) = 4K (theorem), superseded by [[S33171-weighted-W-with-origin-term|S33171]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S35340]] layer support functions S_k(K), T_k(K), N_k(K), exponents beta_k and PG_k(beta): 18 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--second-layer|second-layer]] (180), [[object-S0001--support-rank|support-rank]] (40)
+- [[object-S35340]] layer support functions S_k(K), T_k(K), N_k(K), exponents beta_k and PG_k(beta): 24 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--support-rank|support-rank]] (47)
 

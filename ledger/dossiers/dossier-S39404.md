@@ -16,7 +16,17 @@ There are $\gamma<\frac12$ and $C>0$ such that $\mathrm{def}_D(g)\le C\,\mathrm{
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round60-skeleton-uncertainty`._
+- 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: multi-cluster code-valued elimination at $\delta_0$ is floored at $2^{\lceil m/2 \rceil} \ge (\sqrt{2})^m$ (`S40761`), capping code-valued uncertainty certificates at $\gamma = 1/2$; Gowers $U^3$ norm is $1$ on $L^2$-normalized $\delta_0$.
+- 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: reduced `S39404` (jointly with exact `S0023`) to the full-support fidelity conjecture `FID^{\mathrm{fs}}_\gamma` (`S40648`) via `S40649`.
+- 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: non-code / arbitrary-$A$ multi-cluster elimination identities are still floored at $(\sqrt{2})^m$ (`S41000`), and uniform moments over $\mathcal{P}_{\mathrm{fs}}$ of order $o(n)$ cannot beat $2^{-n}$ (`S40885`).
+
+### On cards one reduction away
+
+- [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: proved $\mathcal{P}_{\mathrm{fs}}$ is an exact diagonal 3-design and $\mathcal{M}_{2t}^{\mathrm{fs}}(1) \le 4 t \, 2^{\binom{t-1}{2} - nt}$, ruling out uniform moments of order $t < 2n - 2 C s^\gamma$ (`S40885`); proved on `S4541` that inside-span overlaps are $< 2^{-s/2}$ while $F_{\mathrm{fs}} > \frac{1}{2}$, ruling out Gram-matrix-only proofs (`S41001`).
+- [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]]: 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: reformulated `S40648` identically via Pauli energy $\max_B \mathbb{E}_a[E_f(a, Ba)]$ (`S41001`) and reduced `S40648` (jointly with `S39784`) to linear-shift fidelity `FID^{\mathrm{lin}}_\gamma` (`S40888`) via `S40889`.
+- [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md`: proved adaptive-threshold qubit reduction to $O(s^{1+\gamma})$ qubits and equivalence to projected SDP $\tau_{\mathrm{sdp}}^{\mathrm{proj}}$ ([[S41162]]), while [[S41163]] seals support-LP self-duality ($E_{\mathrm{iso}}$ achieves $2/(2^n+1)$ whenever some $r_{jk}=n$), Kerdock span averaging ($2^{-(s-1)}+O(2^{-n})$), and `S4541` coefficient-weighted averaging ($< \frac{s}{2}2^{-s/2}$).
+- [[S0023-Conj-superquadratic|S0023]]: 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md`: reduced exact [[S0023]] in one line (via $\Psi_2(T^{\otimes n}) = (3/4)^n$) to the degree-4 Clifford-invariant stabilizer Renyi-2 / Gowers-$U^3$ conjecture [[S41166]] ([[S41167]]), which bypasses `AND_n` / [[S39404]], [[S40885]], and [[S41001]](1).
+- [[S0023-Conj-superquadratic|S0023]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/26-attacking-SRE-bell-projector.md`: direct $\Psi_4$ Hölder DP without `S2301` Pauli averaging proves $\chi(T^{\otimes n})\ge(\frac{\log_2(16/9)^2}{128}-o(1))\frac{n^2}{\log_2 n}\approx(0.005383-o(1))\frac{n^2}{\log_2 n}$ ([[S41401]]), beating `S4391`'s universal rank-extent constant by $65\%$ while staying at $n^2/\log n$.
 
 ## Chains to the goal and to milestones
 
@@ -34,7 +44,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S0067-Q-single-flat-point-capture|S0067]].
+Open cards that would settle it: [[S0067-Q-single-flat-point-capture|S0067]] [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (5 cards in the `uses` cone)
 
@@ -63,6 +73,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S39409-single-flat-point-capture-S0067-implies-QUP-gamma|S39409]] **refereed** reduction - a positive answer to S0067 (Conj 47.1(eps) for some eps < 1/2) implies QUP_gamma (S39404) with gamma = eps (theorem); assumes [[S0067-Q-single-flat-point-capture|S0067]]
+- into it: [[S40649-reduction-FID-fs-gamma-implies-exact-S0023-and-QUP-gamma|S40649]] **refereed** reduction - FID_fs_gamma (S40648) implies both exact S0023 (superquadratic chi(T^n)) and QUP_gamma / AND_(2+eps) (S39404) (theorem, priority high); assumes [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]]
 - out of it: [[S39406-QUP-and-CMP-abs-imply-the-goal-through-the-height-lemma|S39406]] **proved** reduction - QUP_gamma (S39404) and CMP_abs (S39405) imply chi(W_m^(J(m))) >= m^(2+eps) for large m, hence the goal S0023 through the height lemma S38018 (theorem, priority high, declared refereed); assumes [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39405-Conj-CMP-abs-sub-cap-decompositions-of-the-W-tower-compress-to-near-full-phase-sums-on-a-domain-of-deficit-m|S39405]]; concludes [[S0023-Conj-superquadratic|S0023]]
 - out of it: [[S39408-QUP-and-CMP-stall-imply-TG-prime|S39408]] **refereed** reduction - QUP_gamma (S39404) and CMP_stall (S39407) imply TG-prime (S38190), hence the goal S0023 through S38191 (theorem, priority high); assumes [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39407-Conj-CMP-stall-at-every-W-tower-stall-step-some-optimal-decomposition-compresses-on-a-domain-of-deficit-m|S39407]]; concludes [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]
 - out of it: [[S39446-SBP-a-and-AND-A-with-A-above-2-plus-a-plus-eps-imply-TG-prime|S39446]] **proved** reduction - SBP_a (S39444) with constants (a, delta, eps, m_0) and AND_A (S39445) with A > 2 + a + eps imply TG' (S38190), hence S0023; at every base below the cap the same gives UTG (S39261) (theorem, priority high, declared refereed); assumes [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]; concludes [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]
@@ -86,11 +97,19 @@ _no live card lists it in `uses`_
 - [[S39601-gain-of-W-m-over-a-point-and-the-odd-product-domain|S39601]] **proved** gain of W_m over a point - Q(m-1) <= fs(W_m) <= (floor(m/2)+2) Q(m-1), fs(W_m)/2 <= ph_O(W_m) <= ph_(O^J)(W_m^(J)), chi(W_m^(J)) <= ph_(O^J)(W_m^(J)), and QUP or a polynomial gain give FSW (proposition, declared refereed)
 - [[S39603-FSW-and-CMP-Q-stall-imply-TG-prime|S39603]] **proved** reduction - FSW (S39600) and the Q-weighted stall compression CMP^Q_stall (S39602) imply TG-prime (S38190), hence the goal S0023 through S38191, with no AND or QUP hypothesis (theorem, priority high, declared refereed)
 - [[S39784-Conj-E-AND-A-support-dimension-form-of-AND-E-infinity-of-d-at-least-d-to-the-A|S39784]] **open** Conj E-AND_A - support-dimension form of AND - the least number of stabilizer states of support dimension at least d (any number of qubits) whose span contains a point indicator is at least c0 d^A, for some A > 2 (conjecture)
+- [[S40482-deficit-weighted-single-step-elimination-barrier-for-general-stabilizer-codes-with-Z-stabilizers|S40482]] **refereed** deficit-weighted single-step elimination barrier for arbitrary stabilizer codes including Z-type stabilizers closes open door (b) of S39692 (theorem)
+- [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] **open** Conj FID_fs_gamma - every unit vector in the span of s full-support phases has full-support stabilizer fidelity at least 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
+- [[S40650-reduction-S4580-tau-subexponential-implies-FID-fs-gamma|S40650]] **refereed** reduction - positive answer to S4580 (tau(V) <= 2^(O(s^c)), c < 1/2) implies FID_fs_c (S40648) (theorem)
+- [[S40761-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40761]] **proved** Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646) (theorem, priority high)
+- [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **open** Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators (conjecture, priority high)
+- [[S40889-reduction-FID-lin-gamma-implies-FID-fs-gamma-and-E-AND|S40889]] **proved** reduction - FID_lin_gamma (S40888) implies both FID_fs_gamma (S40648, hence exact S0023 and S39404) and E-AND_A (S39784) with A = 1/gamma (theorem, priority high, declared refereed)
+- [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] **open** Conj SRE_gamma - every unit vector of stabilizer rank at most s obeys the degree-4 Bell-projector / Gowers-U3 bound Psi_2(|f>) >= 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S40646-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40646]] **deprecated** Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (theorem, priority high), superseded by [[S40761-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40761]]
 - [[S39445-Conj-AND-A-full-support-rank-of-the-point-at-least-N-to-the-A|S39445]] **deprecated** Conj AND_A - the full-support rank Q(N) of the point indicator on N bits is at least c N^A for some A > 2 (superquadratic AND exponent) (conjecture, priority high), superseded by [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]
 - [[S39564-Conj-AND-superquadratic-full-support-rank-of-the-point|S39564]] **deprecated** Conj AND_(2+eps) - the full-support rank of |0^n> is at least c n^(2+eps); equivalent to support uncertainty with exponent below 1/2 for all full-support phase sums (conjecture, priority high), superseded by [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]
 
@@ -98,6 +117,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S39400]] phase count ph_D, support deficit def_D, AND function A(s), uncertainty function U(s), effective count K_eff^D of a stabilizer family on an affine domain: 13 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--uncertainty-principle|uncertainty-principle]] (45), [[object-S0001--full-support|full-support]] (142)
+- [[object-S39400]] phase count ph_D, support deficit def_D, AND function A(s), uncertainty function U(s), effective count K_eff^D of a stabilizer family on an affine domain: 14 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--uncertainty-principle|uncertainty-principle]] (49), [[object-S0001--and|and]] (41), [[object-S0001--full-support|full-support]] (157)
 

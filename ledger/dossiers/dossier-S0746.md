@@ -91,5 +91,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0741]] relaxed exchange depth e^(K)(t) - least depth of t in a stabilizer span of dimension at most K: 57 cards
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--exchange|exchange]] (145), [[object-S0100--relaxed|relaxed]] (40), [[object-S0100--lattice|lattice]] (53)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
 

@@ -16,7 +16,7 @@ Let $J_m=\mathbf 1_{\{x\in\mathbb F_2^m:\ |x|\equiv1\ (4),\ |x|\ge5\}}$ and let 
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round54-second-layer`._
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: [[S40802]](a) proves optimal decompositions of W_m have max dim V_w <= m^(1/2+o(1)), whereas zero-sum-free O(m log m) decompositions from [[S36060]] can have > 4/5 of terms avoiding weight 1 with Delta_w = m - O(log m); leaves open whether O(m) terms suffice for chi_(not 1)(J_m).
 
 ## Chains to the goal and to milestones
 
@@ -49,17 +49,21 @@ _no live card lists it in `uses`_
 - [[S35540-junk-localization-for-W-products|S35540]] **refereed** junk localization for W products - chi(W_a (x) W_b (x) W_c) is within O(gamma + a + b + c) of the rank of the product of the weight-5,9,13,... indicators (theorem)
 - [[S0030-chi-W-exact|S0030]] **refereed** chi(W_n) = ceil(n/2) (theorem)
 - [[S36552-Conj-LC2-rate-bounded-cleaning-of-block-pair-region|S36552]] **open** Conj LC2 - a linearly independent configuration whose sum vanishes on the whole pair region of a block, with a maximal term of block projection p and no block-directed Pauli holding k terms in an eigenspace, has omega(p) terms (conjecture, priority high)
+- [[S40802-calibration-of-BJ-layer-1-cap-and-S0319-junk-excess-corrected|S40802]] **proved** calibration of BJ (corrects S40688) - optimal W_m terms have dim <= m^(1/2+o(1)), O(m log m) W_m has 4/5 high-junk terms, and S0319 has 1/9 terms with Delta=2 > 0 (violating S40410 for large j) but avg support < 4 (NORM-BASED in (a)) (proposition)
+- [[S41040-staircase-dense-junk-barrier-near-optimal-linearly-independent-BJ-SC-corrected|S41040]] **proved** staircase dense-junk barrier (corrects S40960) - near-optimal linearly independent decompositions of W_m and W_a (x) W_b (x) Phi_0 violate constant-floor BJ, SC(eta), and sparse-cover dense-junk with no log blowup (partly NORM-BASED in (c)) (proposition, priority high)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
 - [[S35860-layer-one-giant-web|S35860]] **deprecated** layer-1 giant web - J_m is a combination of at most 2 m ceil(log2 m) stabilizer states avoiding weight 1, so W_m has a decomposition of 2 + 2 m ceil(log2 m) terms in which only the sieve pair meets weight 1 (theorem), superseded by [[S36060-layer-one-giant-web-corrected|S36060]]
+- [[S40688-calibration-of-BJ-layer-1-optimal-dimension-cap-and-S0319-junk-excess|S40688]] **deprecated** calibration of BJ - optimal W_m terms have dim <= m^(1/2+o(1)), O(m log m) W_m has 4/5 high-junk terms, and S0319 has 1/9 terms with Delta=2 > 0 but avg support < 4 (NORM-BASED in (a)) (proposition), superseded by [[S40802-calibration-of-BJ-layer-1-cap-and-S0319-junk-excess-corrected|S40802]]
+- [[S40960-staircase-dense-junk-barrier-near-optimal-linearly-independent-BJ-SC|S40960]] **deprecated** staircase dense-junk barrier - near-optimal linearly independent decompositions of W_m and W_a (x) W_b (x) Phi_0 violate constant-floor BJ, SC(eta), and sparse-cover dense-junk with no log blowup (partly NORM-BASED in (c)) (proposition, priority high), superseded by [[S41040-staircase-dense-junk-barrier-near-optimal-linearly-independent-BJ-SC-corrected|S41040]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--junk|junk]] (40)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--junk|junk]] (74)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--junk|junk]] (40)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--junk|junk]] (74)
 

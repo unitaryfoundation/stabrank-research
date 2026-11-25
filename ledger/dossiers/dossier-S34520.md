@@ -62,6 +62,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--second-layer|second-layer]] (115), [[object-S0004--restricted-class|restricted-class]] (35)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--second-layer|second-layer]] (180), [[object-S0001--restricted-class|restricted-class]] (38)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--second-layer|second-layer]] (150), [[object-S0004--restricted-class|restricted-class]] (35)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--restricted-class|restricted-class]] (38)
 

@@ -33,6 +33,10 @@ Flat version: is the least number $\alpha(m)$ of flats partitioning $\mathrm{Odd
 
 `attacks/round54-second-layer/03-adversary.md`, Sections 1.2, 1.3 and 2.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md` **partial**: [[S40802]](a) proves optimal decompositions of W_m have max dim V_w <= m^(1/2+o(1)), whereas zero-sum-free O(m log m) decompositions from [[S36060]] can have > 4/5 of terms avoiding weight 1 with Delta_w = m - O(log m); leaves open whether O(m) terms suffice for chi_(not 1)(J_m).
+
 ## History
 
 - 2026-11-22 created in round 54 by line 03.

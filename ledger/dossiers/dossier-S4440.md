@@ -63,5 +63,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards
 

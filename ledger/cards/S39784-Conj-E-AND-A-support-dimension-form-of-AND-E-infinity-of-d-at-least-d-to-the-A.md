@@ -43,6 +43,11 @@ Restatement check:
 
 `attacks/round60-skeleton-uncertainty/12-referee-referee-cards.md`, §2.2 (referee 12); `attacks/round60-skeleton-uncertainty/10-referee-05.md`, §1 (S39567(b) remark).
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md` **barrier**: multi-cluster code-valued elimination at $\delta_0$ with deficit-weighted $Z$-type pieces is capped at factor $\sqrt{2}$ per cluster (`S40761`), keeping extent-based bounds on $E_\infty(d)$ at $d^2/\log d$.
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md` **reduced**: proved exact equivalence between $E_\infty(d)$ and high-rank phase expansions of $1$ (`S41001`) and reduced `S39784` to `FID^{\mathrm{lin}}_\gamma` (`S40888`) via `S40889`.
+
 ## History
 
 - 2026-11-23 created in round 60 by referee 12 (second check of the wave-1 referee cards).

@@ -16,7 +16,13 @@ With $E'(w,\tau)$ as in [[S39561]] and $E_\infty(d)=\lim_{w\to\infty}E'(w,w-d)$ 
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round60-skeleton-uncertainty`._
+- 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: multi-cluster code-valued elimination at $\delta_0$ with deficit-weighted $Z$-type pieces is capped at factor $\sqrt{2}$ per cluster (`S40761`), keeping extent-based bounds on $E_\infty(d)$ at $d^2/\log d$.
+- 2026-11-25 **reduced** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: proved exact equivalence between $E_\infty(d)$ and high-rank phase expansions of $1$ (`S41001`) and reduced `S39784` to `FID^{\mathrm{lin}}_\gamma` (`S40888`) via `S40889`.
+
+### On cards one reduction away
+
+- [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/20-pauli-energy-and-elementary-tau-sharpening.md`: proved image-span bound $F_{\mathrm{lin}} \ge (s \cdot 2^{r_{\mathrm{span}}})^{-1}$, adaptive qubit reduction to $O(s^{1+\gamma})$ qubits ([[S41162]]), and explicit tensor-power separations $F_{\mathrm{lin}}(\Phi_t;1)=s^{-\log_3 4}$ and $s^{-2}$ vs $F_{\mathrm{fs}}(1)=1$ ([[S41164]]), while [[S41163]] seals support-LP, Kerdock span-average, and `S4541` coefficient-weighted-average attacks.
+- [[S39268-Q-GTG-generic-tower-growth-spanning-number-of-W-m-tensor-full-space|S39268]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: multi-block fat-kernel extraction ([[S40683]], [[S40684]]) lifts unconditional linear absorption from m^2/log m to c(delta) (Jm)^2 / log2(2Jm) for W_m^(x)J tensor Q and uniformly to c'(delta) n^2 / log2(2n) for D^n_k tensor Q across all 1 <= k <= n-1, while single-block J = 1 stays at m^2/log m without [[S39784]].
 
 ## Chains to the goal and to milestones
 
@@ -24,7 +30,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 - to the goal, 3 hops: [[S39783-INC-eta-and-E-AND-A-with-A-above-2-plus-eps-imply-TG-prime-and-TG-prime-implies-INC-vacuously|S39783]] (proved, jointly with [[S39782-Conj-INC-eta-at-capped-stalls-some-unit-has-no-incomplete-term-through-it-and-little-thin-crossing-mass|S39782]]) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S39781-TG-prime-with-larger-cap-implies-TG-so-TG-and-TG-prime-are-equivalent-conjectures|S39781]] (proved) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
 - to the goal, 4 hops: [[S39783-INC-eta-and-E-AND-A-with-A-above-2-plus-eps-imply-TG-prime-and-TG-prime-implies-INC-vacuously|S39783]] (proved, jointly with [[S39782-Conj-INC-eta-at-capped-stalls-some-unit-has-no-incomplete-term-through-it-and-little-thin-crossing-mass|S39782]]) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S39722-TG-prime-implies-SBP-a-vacuously|S39722]] (refereed) -> [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]]; [[S39662-under-AND-A-every-decomposition-below-the-cap-has-expensive-marginals-on-every-block-uncapped-SBP-gives-TG|S39662]] (proved, jointly with [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39268-Q-GTG-generic-tower-growth-spanning-number-of-W-m-tensor-full-space|S39268]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
+
+Open cards that would settle it: [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]].
 
 ## What it rests on (8 cards in the `uses` cone)
 
@@ -51,7 +59,9 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
+- into it: [[S40889-reduction-FID-lin-gamma-implies-FID-fs-gamma-and-E-AND|S40889]] **proved** reduction - FID_lin_gamma (S40888) implies both FID_fs_gamma (S40648, hence exact S0023 and S39404) and E-AND_A (S39784) with A = 1/gamma (theorem, priority high, declared refereed); assumes [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]]
 - out of it: [[S39783-INC-eta-and-E-AND-A-with-A-above-2-plus-eps-imply-TG-prime-and-TG-prime-implies-INC-vacuously|S39783]] **proved** reduction - INC_eta (S39782) and E-AND_A (S39784) with A > 2 + eps imply TG-prime (S38190), hence S0023; conversely TG-prime implies INC_eta vacuously, so INC_eta is TG-prime modulo E-AND (theorem); assumes [[S39782-Conj-INC-eta-at-capped-stalls-some-unit-has-no-incomplete-term-through-it-and-little-thin-crossing-mass|S39782]] [[S39784-Conj-E-AND-A-support-dimension-form-of-AND-E-infinity-of-d-at-least-d-to-the-A|S39784]]; concludes [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]
+- out of it: [[S40487-E-AND-A-implies-GTG-and-no-linear-absorption-in-the-window|S40487]] **refereed** reduction - E-AND_A (S39784) implies GTG (S39268) and excludes all linear absorptions of W_m below m^(2+eps) (theorem, priority high); assumes [[S39784-Conj-E-AND-A-support-dimension-form-of-AND-E-infinity-of-d-at-least-d-to-the-A|S39784]]; concludes [[S39268-Q-GTG-generic-tower-growth-spanning-number-of-W-m-tensor-full-space|S39268]]
 
 ## Related
 
@@ -62,6 +72,18 @@ _no live card lists it in `uses`_
 - [[S39783-INC-eta-and-E-AND-A-with-A-above-2-plus-eps-imply-TG-prime-and-TG-prime-implies-INC-vacuously|S39783]] **proved** reduction - INC_eta (S39782) and E-AND_A (S39784) with A > 2 + eps imply TG-prime (S38190), hence S0023; conversely TG-prime implies INC_eta vacuously, so INC_eta is TG-prime modulo E-AND (theorem)
 - [[S2303-clifford-stable-rank-uncertainty-and-quadratic-phase-and|S2303]] **refereed** Clifford stable-rank uncertainty sr(A) >= 2^n / B(k) and Omega(n^2 / log n) quadratic-phase rank of AND_n (theorem, priority high)
 - [[S39782-Conj-INC-eta-at-capped-stalls-some-unit-has-no-incomplete-term-through-it-and-little-thin-crossing-mass|S39782]] **open** Conj INC_eta - at every capped W-tower stall step some optimal decomposition has a block and a unit u through which no incomplete term passes and which at most (1 - 2 eta) m thin terms cross; the smallest statement excluding the S39720 obstruction, TG-prime modulo E-AND (conjecture)
+- [[S40484-support-dimension-point-rank-bounds-elementary-linear-and-S4394-quadratic|S40484]] **refereed** support-dimension point rank E_infinity(d) is at least ceil(d/2)+1 elementarily and at least d^2 / (32 log2(2d)) from S4394(A) (proposition)
+- [[S40485-fat-kernel-extraction-for-W-m-tensor-subspace-reduces-linear-absorption-to-E-infinity|S40485]] **refereed** fat-kernel extraction for W_m tensor a subspace Q reduces linear absorption on any number of qubits to E_infinity (theorem, priority high)
+- [[S40488-marginal-price-bound-for-linear-absorption-and-exponential-point-rank-implies-GTG|S40488]] **proved** marginal-price lower bound on linear absorption and exponential point rank c_Q > 0 implies GTG up to exponential dimension (theorem, declared refereed)
+- [[S40489-dicke-layer-k-linear-absorption-lower-bound-up-to-m-squared-over-log-m|S40489]] **refereed** Dicke layer-k linear-absorption lower bound up to m squared over log m for every fixed k and every subspace Q (theorem)
+- [[S40682-E-AND-A-implies-super-six-fifths-product-rank-and-superquadratic-constant-height-product-tower|S40682]] **proved** E-AND_A implies P_0(m,m) >= m^(3A/(2A+1)) and superquadratic constant-height product W-tower; c_Q > 0 implies P_0(m,m) >= m^(3/2)/sqrt(log m) (theorem, declared refereed)
+- [[S40683-multi-block-fat-kernel-extraction-for-W-m-tensor-J-and-subspace-Q|S40683]] **refereed** multi-block fat-kernel extraction for W_m^(x)J tensor Q reduces linear absorption to E_infinity(J(m-2) - tau_1) with J-independent codimension (theorem)
+- [[S40684-multi-block-linear-absorption-breaks-m-squared-to-Jm-squared-over-log-and-uniform-Dicke-all-k|S40684]] **refereed** multi-block linear absorption breaks m^2 up to (Jm)^2 / log(Jm) and uniform Dicke linear absorption up to n^2 / log n for all 1 <= k <= n - 1 (NORM-BASED) (theorem, priority high)
+- [[S40761-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40761]] **proved** Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646) (theorem, priority high)
+- [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **open** Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators (conjecture, priority high)
+- [[S40926-Conj-MVPR-mod-r-vector-valued-point-rank-above-four-thirds|S40926]] **open** Conj MVPR(alpha) - mod-r vector-valued point-rank above 4/3 for arbitrarily entangled stabilizer decompositions (conjecture, priority high)
+- [[S41001-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S41001]] **proved** Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886) (theorem, priority high)
+- [[S41080-multi-block-shell-E-infinity-breaks-m-squared-for-single-cut-and-product-W-towers-corrected|S41080]] **proved** multi-block shell-E_infinity shatters m^2 for single-cut W-towers up to m^(8/3) and product W-towers up to m^(4-delta) (corrects S40924; NORM-BASED in a and b) (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -69,10 +91,13 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 - [[S39445-Conj-AND-A-full-support-rank-of-the-point-at-least-N-to-the-A|S39445]] **deprecated** Conj AND_A - the full-support rank Q(N) of the point indicator on N bits is at least c N^A for some A > 2 (superquadratic AND exponent) (conjecture, priority high), superseded by [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]
 - [[S39564-Conj-AND-superquadratic-full-support-rank-of-the-point|S39564]] **deprecated** Conj AND_(2+eps) - the full-support rank of |0^n> is at least c n^(2+eps); equivalent to support uncertainty with exponent below 1/2 for all full-support phase sums (conjecture, priority high), superseded by [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]
+- [[S40646-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40646]] **deprecated** Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (theorem, priority high), superseded by [[S40761-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40761]]
+- [[S40886-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S40886]] **deprecated** Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (theorem, priority high), superseded by [[S41001-gram-matrix-barrier-pauli-energy-equivalence-and-linear-shift-fidelity-for-FID-fs|S41001]]
+- [[S40924-multi-block-shell-E-infinity-breaks-m-squared-for-single-cut-and-product-W-towers|S40924]] **deprecated** multi-block shell-E_infinity shatters m^2 for single-cut W-towers up to m^(8/3) and product W-towers up to m^(4-delta) (NORM-BASED in a and b) (theorem, priority high), superseded by [[S41080-multi-block-shell-E-infinity-breaks-m-squared-for-single-cut-and-product-W-towers-corrected|S41080]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--full-support|full-support]] (142)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--and|and]] (41), [[object-S0001--full-support|full-support]] (157)
 

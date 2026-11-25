@@ -16,13 +16,11 @@ For a stabilizer state $s$ on $n$ qubits let $\mathrm{act}(s)=\{j:\langle1|_js\n
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round53-pg`._
+- 2026-11-25 **stalled** `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md`: although its target PG_2 ([[S35347]]) is now proved directly via [[S40442]], the proof does not yield low-activity normal forms for general weight-2 vectors of large vertex cover, where heavy junk points can make low-dimension terms active on Omega(K) cover vertices.
 
 ## Chains to the goal and to milestones
 
 - to a milestone, 2 hops: [[S35356-activity-hypothesis-implies-PG2|S35356]] (proved) -> [[S35347-Q-PG2-layer-two-below-two|S35347]]; [[S35350-PG2-implies-superlinear-second-layer|S35350]] (proved) -> [[S1125-Conj-second-layer-superlinear|S1125]]
-
-Proving it would settle: [[S35347-Q-PG2-layer-two-below-two|S35347]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -53,7 +51,6 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S35347-Q-PG2-layer-two-below-two|S35347]] **open** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high)
 - [[S35355-activity-transfer-lemma|S35355]] **refereed** activity transfer - the weight-(k+1) support of g is at most the sum over a cover C of T_k(K_j), K_j the number of decomposition terms active at j (lemma)
 - [[S32940-Q-pure-schmidt-rank-4-decompositions-over-D3b|S32940]] **open** pure case over D(3,b) - do decompositions of psi_{3,b} into Schmidt-rank-4 terms of D(3,b), equivalently sums of N Clifford encoders equal to 2|W_b><W_3|, force N >= (1/2 + eps) b? (question)
 - [[S34132-mod4-barrier-third-layer|S34132]] **refereed** mod-4 barrier at the third layer, 1_{|x| = 3 mod 4} has rank <= 2 and equals delta_(n,3) off the weights 7, 11, 15, ... (proposition)
@@ -62,12 +59,13 @@ _no live card lists it in `uses`_
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S35347-Q-PG2-layer-two-below-two|S35347]] **deprecated** PG_2 - is there beta < 2 with chi(g) >= c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) <= C K^beta)? (question, priority high), superseded by [[S40442-support-rank-layer-two-five-thirds-settles-PG2-DL2|S40442]]
 - [[S35357-matching-number-and-cover-transfer|S35357]] **deprecated** upward transfer, cover form - the top support of a vector on weights <= k+1 has matching number <= (k+2) chi, so |top| <= (k+1)(k+2) chi T_k(chi); both factors sharp (proposition), superseded by [[S35410-matching-number-and-cover-transfer-corrected|S35410]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S35340]] layer support functions S_k(K), T_k(K), N_k(K), exponents beta_k and PG_k(beta): 18 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--second-layer|second-layer]] (180), [[object-S0001--support-rank|support-rank]] (40)
+- [[object-S35340]] layer support functions S_k(K), T_k(K), N_k(K), exponents beta_k and PG_k(beta): 24 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--support-rank|support-rank]] (47)
 

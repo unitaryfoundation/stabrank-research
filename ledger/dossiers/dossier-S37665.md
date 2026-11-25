@@ -18,6 +18,13 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 _none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round57-layer-three`._
 
+### On cards one reduction away
+
+- [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/01-signfree-directional-closure.md`: sign-free directional closure ([[S40407]]) and junk-aware local closure ([[S40600]]) remove locally-linear terms and pin tight-regime decompositions to massive junk excess, but single-annulus forcing cannot force >b^(1+eps) kills per pair move ([[S40604]]).
+- [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/09-tdac-dense-clusters-and-tower-window.md`: symmetric directional closure ([[S40722]]) and Weighted Directional Kruskal ([[S40723]]) certify dense directional clusters at margin J+1 with fraction 1/2 ([[S40720]]), but [[S40840]] shows closure axioms alone admit realizable stabilizer-Lagrangian configurations with zero dense clusters above O(N/Lambda(K)).
+- [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md`: [[S41122]] shows that even full non-MST Subspace-Shrinking Closure and Telescoping-Cutoff Closure across all subgroups H <= L_x cannot force any nontrivial Pauli to stabilize more than O(N/Lambda(K)) states (or 4N states even at Lambda = 1) from closure axioms alone.
+- [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]]: 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md`: [[S41520]](c.2) extends F_4-spreads to W_m^(x)3 at exact size m^3/8 with E[kappa_5] > K^(2/3)/10 and C_bar_cp(.; 5) > K^(2/3)/10, while [[S41361]](d) proves closure axioms alone cannot lower C_bar_cp below Omega(K Lambda(K)/N).
+
 ## Chains to the goal and to milestones
 
 - to the goal, 3 hops: [[S37666-sharing-law-implies-MW-theta|S37666]] (refereed) -> [[S33303-Conj-W-tensor-D2-product-law-exponent-theta|S33303]]; [[S33305-product-law-and-c2-positive-imply-S0622|S33305]] (refereed, jointly with [[S0338-Conj-second-layer-constant-positive|S0338]]) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
@@ -70,6 +77,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--third-layer|third-layer]] (196), [[object-S0004--product|product]] (101), [[object-S0004--sharing|sharing]] (30)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--third-layer|third-layer]] (196), [[object-S0001--product|product]] (129)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--product|product]] (115), [[object-S0004--sharing|sharing]] (30)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--product|product]] (150)
 

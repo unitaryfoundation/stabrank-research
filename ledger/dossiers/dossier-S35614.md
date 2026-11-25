@@ -68,6 +68,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--third-layer|third-layer]] (196), [[object-S0004--dimension|dimension]] (19)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--third-layer|third-layer]] (196)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards
 

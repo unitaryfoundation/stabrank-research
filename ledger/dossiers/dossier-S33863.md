@@ -16,7 +16,11 @@ With $\chi^{(A)}$ the $A$-robust rank of [[S33862]]: is there an integer $A$ wit
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round52-first-rungs`._
+- 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: Robust Shell-E_infinity theorem ([[S40680]]) proves the first superlinear lower bound chi^(g)(W_a) >= (1/32) a^(2/5) g^(4/5) / (log2(2a))^(1/5) for all a,g >= 1 (beating a/2 once g >> a^(3/4) log^(1/4) a), but for fixed constant A = g as b = a -> infinity this gives only O_A(b^(2/5)), short of > b.
+
+### On cards one reduction away
+
+- [[S33596-Q-product-slope-above-one|S33596]]: 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md`: [[S40681]] gives P_0(a,b) >= (1/32) a^(2/5) ceil(b/2)^(4/5) / (log2(2a))^(1/5) (superlinear once a >> b^(1/4)), but for fixed constant a as b -> infinity this yields only O_a(b^(4/5)), short of > b.
 
 ## Chains to the goal and to milestones
 
@@ -68,6 +72,7 @@ _no live card lists it in `uses`_
 - [[S34462-robust-rank-of-W5-is-five|S34462]] **refereed** chi^(2)(W_5) = 5, hence chi^(2)(W_b) >= ceil(b/2)+2 for every b >= 4 and no robust family of excess one beyond b = 3 (theorem)
 - [[S34465-robust-rank-for-larger-A|S34465]] **proved** robust rank for larger A - subadditive in A, lambda^(A) <= (5A + [A odd])/12, chi^(A) < 2A + N_n on n qubits, chi^(3)(W_3) = 5 (proposition, declared refereed)
 - [[S34468-Q-growth-of-robust-excess-of-W|S34468]] **open** Q - is the robust excess chi^(2)(W_b) - ceil(b/2) unbounded, and is its growth linear (lambda^(2) > 1/2)? (question)
+- [[S40680-robust-shell-E-infinity-lower-bound-for-chi-g-W-a|S40680]] **refereed** robust shell-E_infinity lower bound - chi^(g)(W_a) >= (1/32) a^(2/5) g^(4/5) / (log2(2a))^(1/5) for all a, g >= 1 (NORM-BASED) (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -79,6 +84,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--product-class|product-class]] (23)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--product-class|product-class]] (28)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards
 

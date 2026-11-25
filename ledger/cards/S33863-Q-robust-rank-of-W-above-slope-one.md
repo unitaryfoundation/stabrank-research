@@ -31,6 +31,10 @@ It is a one-sided question about $W_b$ alone. Every multiset of stabilizer state
 
 `attacks/round52-first-rungs/41-product-milestone.md`, Sections 1.2 and 2.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/08-attacking-BJ-and-layer2-3-exponents.md` **partial**: Robust Shell-E_infinity theorem ([[S40680]]) proves the first superlinear lower bound chi^(g)(W_a) >= (1/32) a^(2/5) g^(4/5) / (log2(2a))^(1/5) for all a,g >= 1 (beating a/2 once g >> a^(3/4) log^(1/4) a), but for fixed constant A = g as b = a -> infinity this gives only O_A(b^(2/5)), short of > b.
+
 ## History
 
 - 2026-11-22 created in round 52 (wave 4) by line 41.

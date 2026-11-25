@@ -96,6 +96,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--full-support|full-support]] (55), [[object-S0004--and|and]] (19)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--full-support|full-support]] (142), [[object-S0001--uncertainty-principle|uncertainty-principle]] (45)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--full-support|full-support]] (58), [[object-S0004--and|and]] (21)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--full-support|full-support]] (157), [[object-S0001--uncertainty-principle|uncertainty-principle]] (49), [[object-S0001--and|and]] (41)
 

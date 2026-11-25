@@ -22,7 +22,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S33281-Conj-third-layer-superlinear|S33281]] [[S34138-Q-triple-W-product-superlinear|S34138]] [[S34739-Q-polynomial-group-lemma|S34739]] [[S35231-Q-DL3-dense-third-layer-law|S35231]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S33281-Conj-third-layer-superlinear|S33281]] [[S34138-Q-triple-W-product-superlinear|S34138]] [[S35231-Q-DL3-dense-third-layer-law|S35231]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (1 cards in the `uses` cone)
 
@@ -45,17 +45,16 @@ _no live card lists it in `uses`_
 - [[S35509-DD3-implies-DL3|S35509]] **proved** reduction - DD3 (S35508) gives the dense law DL3 (S35231) with exponent 2 theta - eta, hence PG(beta) for some beta < 3 (theorem, declared refereed)
 - [[S35506-Conj-RD3-rms-dimension|S35506]] **open** RD3 - some near-optimal decomposition of D^n_3 has root-mean-square term dimension at most n^(1-theta) (conjecture, priority high)
 - [[S35500-block-dimension-reach|S35500]] **proved** block dimension reach - fixing k-1 blocks to weight-one patterns, every decomposition of a weight-k vector has |H| <= (2 k^k / k!) sum_s ((d_s + k - 1)/(k - 1))^(k-1) (theorem, priority high, declared refereed)
-- [[S34739-Q-polynomial-group-lemma|S34739]] **open** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S34739-Q-polynomial-group-lemma|S34739]] **deprecated** PG(beta) - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3? (question), superseded by [[S40443-support-rank-every-layer-k-over-ek-settles-PG-below-3|S40443]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--third-layer|third-layer]] (196), [[object-S0001--support-rank|support-rank]] (40)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--support-rank|support-rank]] (47)
 

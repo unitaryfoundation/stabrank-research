@@ -31,6 +31,10 @@ The goal-level form of the polynomial group lemma [[S34739]], which asks for $\b
 
 `attacks/round52-first-rungs/74-pg-goal-chain.md`.
 
+## Attempts
+
+- 2026-11-25 `attacks/round62-dicke-beyond-32-25/02-direct-dicke-pg-and-layer2.md` **partial**: k-partite degree bucketing plus Theorem CC (S37384) proves N(K) <= K^(75/32 + o(1)) ([[S40443]], settling [[S34739]]), while [[S40524]] shows single-Pauli R5 support-rank induction stays at beta_3 >= 12/7 > 3/2 even with a polylogarithmic Lemma Q threshold.
+
 ## History
 
 - 2026-11-22 created by the coordinator while choosing round 53, so that the chain from round 52 to the goal shows in FRONTIER. Priority high: it is the only open card of round 52 with a chain to S0023.

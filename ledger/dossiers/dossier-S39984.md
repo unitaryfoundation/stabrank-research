@@ -59,17 +59,18 @@ _no live reduction card names it_
 - [[S40161-leverage-sandwich-v-m-between-robust-point-rank-and-m-times-it|S40161]] **proved** leverage sandwich - the multi-point leverage cost v(m) lies between the robust point rank q(m) at leverage 2^m/m and m q(m), and below ceil(m/floor(log2 m)) Q(m-1); so relative SOFT-LEV contains a robust-versus-exact comparison for the point (proposition, declared refereed)
 - [[S40162-Conj-RDS-robust-direct-sum-for-multi-point-leverage|S40162]] **open** Conj RDS_eta - robust direct sum for leverage - near-maximal leverage at the m units costs m^eta times the same leverage at one point; weaker than SOFT-LEV and still gives a superquadratic full-support rank of W_m (conjecture, priority high)
 - [[S40220-shared-constant-and-simplex-hull-bounds-for-multi-point-leverage|S40220]] **proved** shared-constant and simplex-hull bounds for multi-point leverage - v(m) <= m (q(m) - 1) + 1 < m q(m) and v(m) <= ceil(m/(floor(log2 m)+1)) Q(m - floor(log2 m)); RDS_eta is false for eta >= 1 (proposition)
+- [[S40560-unit-gram-matrix-code-spectrum-loewner-recursion-and-flat-hull-dp-barrier-corrected|S40560]] **proved** unit Gram matrix code spectrum, Loewner-order Pauli elimination recursion, and flat-hull DP barrier for RFSW and RDS (corrected S40483) (theorem)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S40483-unit-gram-matrix-code-spectrum-and-loewner-recursion-flat-hull-barrier-for-RFSW|S40483]] **deprecated** unit Gram matrix code spectrum, Loewner-order Pauli elimination recursion, and flat-hull barrier capping hull-code DP bounds for RFSW and RDS at m squared over log m (theorem), superseded by [[S40560-unit-gram-matrix-code-spectrum-loewner-recursion-and-flat-hull-dp-barrier-corrected|S40560]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0004]] W_n and Dicke states D^n_k: 1036 cards; by this card's tags: [[object-S0004--full-support|full-support]] (55), [[object-S0004--norm-based|norm-based]] (79)
-- [[object-S0001]] stabilizer rank chi and the T state: 2021 cards; by this card's tags: [[object-S0001--full-support|full-support]] (142), [[object-S0001--norm-based|norm-based]] (123), [[object-S0001--uncertainty-principle|uncertainty-principle]] (45)
+- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards; by this card's tags: [[object-S0004--full-support|full-support]] (58), [[object-S0004--norm-based|norm-based]] (136)
+- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--full-support|full-support]] (157), [[object-S0001--uncertainty-principle|uncertainty-principle]] (49)
 
