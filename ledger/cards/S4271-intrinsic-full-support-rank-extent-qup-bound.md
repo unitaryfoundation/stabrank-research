@@ -11,7 +11,7 @@ uses: [S0001, S2300]
 assumes: []
 concludes: []
 related: [S2382, S0040, S1482, S1700, S1702, S1703]
-proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md, literature/2610.06819v1.pdf, attacks/round36-referee/referee-N79.md]
+proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round36-referee/referee-N79.md]
 referees: [attacks/round36-referee/referee-N118.md]
 superseded_by:
 tags: [full-support, extent, quadratic-phases, qup2, sinha-lovitz, round36]
@@ -48,7 +48,7 @@ Corrections of `uses` against the root: [[S2380]] and [[S2381]] are not invoked 
 ## Evidence
 
 - `attacks/round31-argon/05-qup2-warning-sigma-clustering.md`, Section 2.1 (Properties 1 to 4, Theorem 2.1).
-- `literature/2610.06819v1.pdf`, Lemmas 4.4 to 4.6, Theorem 4.7, Appendices A.2 and C.1.
+- arXiv:2610.06819, Lemmas 4.4 to 4.6, Theorem 4.7, Appendices A.2 and C.1.
 - `attacks/round36-referee/referee-N79.md`, S2382: transcription check, counterexample to the link, and the endpoint.
 
 ## History
@@ -56,3 +56,4 @@ Corrections of `uses` against the root: [[S2380]] and [[S2381]] are not invoked 
 - 2026-10-31 created in round 36 by agent Y11 as the successor of S2382.
 - 2026-10-31 Created by Y11 as the successor of S2382. attacks/round36-referee/Y11-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N118.md`): Correct. Clauses 1-2: S-L Lemmas 4.4-4.6, Theorem 4.7 transcribe with support codimension; recursion $D+4b$ rederived. Clause 3: both cases of the arithmetic checked. The route's chain link is gone. |
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

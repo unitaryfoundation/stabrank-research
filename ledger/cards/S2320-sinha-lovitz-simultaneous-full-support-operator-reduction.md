@@ -33,10 +33,11 @@ In [[S2322]], we prove a stronger structural refinement of (1): it suffices to t
 
 ## Evidence
 
-- `literature/2610.06819v1.pdf` Appendix A–B (Lemma A.1, Lemma A.2, Proposition B.1, Theorem B.2, pages 28–30).
+- arXiv:2610.06819 Appendix A–B (Lemma A.1, Lemma A.2, Proposition B.1, Theorem B.2, pages 28–30).
 - `attacks/round31-argon/02-diagonal-clifford-full-support.md` Section 1.
 
 ## History
 
 - 2026-10-22 created in round 31 by agent 02.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N65.md`): Correct. Clause 1 is Prop. B.1, clause 2 is Thm B.2; both checked against the PDF and re-derived. Route Theorem 1.3 proves both again. |
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

@@ -11,7 +11,7 @@ uses: [S0001, S0004, S0314, S1120, S2442, S4300, S4301]
 assumes: []
 concludes: []
 related: [S0045, S0622, S0023, S1121, S2301]
-proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf]
+proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: []
 superseded_by: S4303
 tags: [Dicke, subcube-projection, barrier, extent, round31]
@@ -37,3 +37,4 @@ Part (1) gives an independent, purely combinatorial proof of $\chi(|D^n_k\rangle
 - 2026-10-22 created in round 31 by agent 08.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Overclaimed. (1) is true but needs S2305, so not "purely" S2440 and S0314; $k>n/2$ needs a bit flip. (2) ends in an unproved claim that S0045 "requires" Sinha-Lovitz clustering. |
 - 2026-10-31 Overclaimed (N122): the closing 'requires' clause is unproved, S2305 was missing, the bit flip was lost; corrected in S4303; the clauses it uses stand; attacks/round36-referee/Y14-report.md.
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

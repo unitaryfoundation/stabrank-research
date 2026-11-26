@@ -11,7 +11,7 @@ uses: [S0001, S0004, S0314, S2305, S4300, S4301]
 assumes: []
 concludes: []
 related: [S2443, S1120, S1121, S0045, S0622, S0023, S2301]
-proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf, attacks/round36-referee/referee-N122.md]
+proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round36-referee/referee-N122.md]
 referees: [attacks/round36-referee/referee-N123.md]
 superseded_by:
 tags: [Dicke, subcube-projection, barrier, extent, round36, successor]
@@ -43,7 +43,7 @@ Proof of (1), checked by N122. $k'=\lceil\tan^2(\pi/8)(n-k_*)\rceil\ge1$; $m\ge0
 ## Evidence
 
 - `attacks/round31-argon/08-dicke-extent-subcube-projections.md`, Proposition 4.1 and Section 4.2 items 1 and 2.
-- `literature/2610.06819v1.pdf`, Corollary 6.2.
+- arXiv:2610.06819, Corollary 6.2.
 - `attacks/round36-referee/referee-N122.md`: table row, "Clauses that stand", the note on S2443 and the flag on its Description.
 
 ## History
@@ -51,3 +51,4 @@ Proof of (1), checked by N122. $k'=\lceil\tan^2(\pi/8)(n-k_*)\rceil\ge1$; $m\ge0
 - 2026-10-31 created in round 36 by agent Y14 as the corrected form of S2443 (`attacks/round36-referee/Y14-report.md`).
 - 2026-10-31 Corrected form of S2443; attacks/round36-referee/Y14-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N123.md`): Correct. $m,k',n'$ and the S0314 iteration check in both cases; S4300's $\gamma$ display, a Lipschitz step and S2305(2) give (1); Corollary 6.2 never uses Proposition 6.3. (2) is a correct remark on one method. |
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

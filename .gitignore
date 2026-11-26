@@ -13,9 +13,10 @@ __pycache__/
 *.out
 *.toc
 *.synctex.gz
-writeup/**/*.log
-writeup/**/build.log
 .claude/settings.local.json
+
+# paper drafts and private joint work: kept on disk, not part of the public repository
+writeup/
 
 # private or bulky: agent transcripts, third-party PDFs, the separate stabrank repo
 attacks/logs/
@@ -23,8 +24,11 @@ attacks/*/logs/readable/
 attacks/*/logs/sync*
 attacks/*/logs/.last_sync
 *.transcript.jsonl
-literature/sources/
 stabrank/
+
+# literature notes, scoreboard and third-party PDFs: kept on disk, not part of the public repository
+literature/
+LITERATURE.md
 
 # regenerable search data and compiled binaries (exact certificates are .json/.py/.tex)
 *.npy

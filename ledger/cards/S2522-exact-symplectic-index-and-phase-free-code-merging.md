@@ -11,7 +11,7 @@ uses: [S0001]
 assumes: []
 concludes: []
 related: [S1421, S1425, S2520, S2521, S2523, S2524]
-proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
+proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
 tags: [stabilizer-codes, code-merging, symplectic, quadratic-forms, Sinha-Lovitz, round31]
@@ -30,7 +30,7 @@ where $(\tilde B_1-\tilde B_2)|_{V_1\cap V_2}:V_1\cap V_2\to(V_1\cap V_2)^*$ is 
 
 ## Description
 
-Translates Sinha-Lovitz code merging (`literature/2610.06819v1.pdf`, Lemma 3.2) into the computational-basis feature geometry $(V_s,\tilde B_s)$ and extends it to orthogonal codes ($P_1P_2=0$). The index $[G_{s_1}:G_{s_1}\cap G_{s_2}]=2^n/|G_{s_1}\cap G_{s_2}|$ is governed by the sum of the subspace distance $\dim(V_1+V_2)-\dim(V_1\cap V_2)$ and the symplectic rank of $(\tilde B_1-\tilde B_2)|_{V_1\cap V_2}$. When two codes $\mathcal C_1,\mathcal C_2$ are orthogonal because of conflicting stabilizer signs ($g\in H_1$, $-g\in H_2$, e.g. parallel disjoint flats or orthogonal characters sharing the same quadratic form), the sign discrepancy $\sigma:G_1\cap G_2\to\{\pm1\}$ is a group homomorphism with kernel $H_1\cap H_2$, so $[G_1\cap G_2:H_1\cap H_2]=2$ and merging still costs at most one extra qubit of code dimension beyond $2^n/|G_1\cap G_2|$. Used in [[S2523]] and [[S2524]].
+Translates Sinha-Lovitz code merging (arXiv:2610.06819, Lemma 3.2) into the computational-basis feature geometry $(V_s,\tilde B_s)$ and extends it to orthogonal codes ($P_1P_2=0$). The index $[G_{s_1}:G_{s_1}\cap G_{s_2}]=2^n/|G_{s_1}\cap G_{s_2}|$ is governed by the sum of the subspace distance $\dim(V_1+V_2)-\dim(V_1\cap V_2)$ and the symplectic rank of $(\tilde B_1-\tilde B_2)|_{V_1\cap V_2}$. When two codes $\mathcal C_1,\mathcal C_2$ are orthogonal because of conflicting stabilizer signs ($g\in H_1$, $-g\in H_2$, e.g. parallel disjoint flats or orthogonal characters sharing the same quadratic form), the sign discrepancy $\sigma:G_1\cap G_2\to\{\pm1\}$ is a group homomorphism with kernel $H_1\cap H_2$, so $[G_1\cap G_2:H_1\cap H_2]=2$ and merging still costs at most one extra qubit of code dimension beyond $2^n/|G_1\cap G_2|$. Used in [[S2523]] and [[S2524]].
 
 ## Evidence
 
@@ -40,3 +40,4 @@ Translates Sinha-Lovitz code merging (`literature/2610.06819v1.pdf`, Lemma 3.2) 
 
 - 2026-10-22 created in round 31 by agent 12.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Minor. All three clauses verified. Clause 2's last sentence needs $H_1\cap H_2=G_1\cap G_2$ from S2300's proof, and S2300 is absent from `uses`; repaired in two lines. |
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

@@ -7,7 +7,9 @@ formalization of Fermat's Last Theorem (Sept 2026) kept dozens of agents from
 the status of a claim is **computed from its dependency chain**, never asserted.
 
 It lives entirely in this folder. `attacks/` and `writeup/` are untouched; cards
-only point into them.
+only point into them. `writeup/` (paper drafts) is kept out of the repository:
+a pointer into it resolves only in a checkout that has the folder, and the
+builder reports it as a warning elsewhere.
 
 ```
 ledger/

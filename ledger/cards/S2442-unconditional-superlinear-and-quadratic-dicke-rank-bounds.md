@@ -11,7 +11,7 @@ uses: [S0001, S0004, S0040, S0311, S0314, S4300, S4301]
 assumes: []
 concludes: []
 related: [S0023, S0042, S0302, S0304, S2301, S2305]
-proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf]
+proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: [attacks/round36-referee/referee-N122.md]
 superseded_by:
 tags: [Dicke, lower-bound, exact, approximate-rank, Sinha-Lovitz, round31]
@@ -36,10 +36,11 @@ Combines the Dicke fidelity phase-transition theorem [[S2440]] and the two-param
 
 ## Evidence
 
-`attacks/round31-argon/08-dicke-extent-subcube-projections.md` Section 3 (Theorem 3.1); `literature/2610.06819v1.pdf` Corollary 3.6, Theorem 6.1, Corollary 6.2.
+`attacks/round31-argon/08-dicke-extent-subcube-projections.md` Section 3 (Theorem 3.1); arXiv:2610.06819 Corollary 3.6, Theorem 6.1, Corollary 6.2.
 
 ## History
 
 - 2026-10-22 created in round 31 by agent 08.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Minor. Every clause holds. The lower bound taken from S2441(3) needs a two-line case split at $p_M$; $c_0$ absorbs finite exceptions. S2301, S2305 are missing from `uses`. |
 - 2026-10-31 Uses S2440(1), its $\gamma$ display and S2441(3), which stand in S4300, S4301; $(n,k)=(2,1)$ is absorbed by $c_0$; attacks/round36-referee/Y14-report.md.
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

@@ -11,7 +11,7 @@ uses: [S0001, S2302]
 assumes: []
 concludes: []
 related: [S2301, S2303, S1421]
-proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, literature/2610.06819v1.pdf, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
 tags: [full-support, Clifford-rank, extent, reduction, Sinha-Lovitz, round31]
@@ -29,8 +29,9 @@ Sinha and Lovitz (`arXiv:2610.06819v1`, Lemma A.1, Lemma A.2, Proposition B.1, a
 
 ## Evidence
 
-`literature/2610.06819v1.pdf` Appendices A and B (Lemmas A.1–A.2, Proposition B.1, Theorem B.2); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 5 (Proposition 5.2).
+arXiv:2610.06819 Appendices A and B (Lemmas A.1–A.2, Proposition B.1, Theorem B.2); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 5 (Proposition 5.2).
 
 ## History
 
 - 2026-10-22 created in round 31 by agent 01.
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

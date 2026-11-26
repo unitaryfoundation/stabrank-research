@@ -11,7 +11,7 @@ uses: [S0001, S0004, S0032, S0040, S0315, S0345]
 assumes: []
 concludes: []
 related: [S2441, S2440, S4300, S1701, S1702, S2301, S2305]
-proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, literature/2610.06819v1.pdf, attacks/round36-referee/referee-N122.md]
+proofs: [attacks/round31-argon/08-dicke-extent-subcube-projections.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round36-referee/referee-N122.md]
 referees: [attacks/round36-referee/referee-N123.md]
 superseded_by:
 tags: [Dicke, extent, magic-states, product-probes, round36, successor]
@@ -48,7 +48,7 @@ Middle layer. $F_S\ge2^{1-n}\binom n{\lfloor n/2\rfloor}$ is S0345. The route pr
 ## Evidence
 
 - `attacks/round31-argon/08-dicke-extent-subcube-projections.md`, Sections 2.1, 2.2 (Theorem 2.1).
-- `literature/2610.06819v1.pdf`, Lemma 2.13, Proposition 6.3.
+- arXiv:2610.06819, Lemma 2.13, Proposition 6.3.
 - `attacks/round36-referee/referee-N122.md`: table row, "Clauses that stand" and the notes on S2441 (counterexamples and both repairs).
 - `scripts/r31_08_dicke_extent_check.py`, named by the root; N122 reports its line 66 uses $p=\max(c,p_M)$. Not re-run here.
 
@@ -57,3 +57,4 @@ Middle layer. $F_S\ge2^{1-n}\binom n{\lfloor n/2\rfloor}$ is S0345. The route pr
 - 2026-10-31 created in round 36 by agent Y14 as the successor of S2441 (`attacks/round36-referee/Y14-report.md`).
 - 2026-10-31 Successor of S2441 with the true ranges in (1), (2), (3); attacks/round36-referee/Y14-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N123.md`): Minor. Every clause checked, including the Krawtchouk middle-layer repair and the general-$p$ line. Slips: "if and only if" is one line beyond the route; $\xi$ is defined by no listed card. |
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

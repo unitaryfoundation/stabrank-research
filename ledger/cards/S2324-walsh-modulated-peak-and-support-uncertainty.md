@@ -28,12 +28,12 @@ Let $\psi : \mathbb{F}_2^n \to \mathbb{C}$ be any nonzero function with stabiliz
 
 ## Description
 
-Combines the Diagonal-Clifford Simultaneous Full-Support Reduction [[S2322]] with Sinha–Lovitz Theorem 5.2 / Corollary 5.4 (`literature/2610.06819v1.pdf`) and the quadratic uncertainty theorem and Warning fibre lemma of `writeup/qup2.tex` (Theorem 2.1 and Lemma 2.2). Because $f_B = H_u^{\otimes n} D_B \psi$ is a linear combination of $s \le 2r - 1$ full-support $\mathbb{Z}_4$-quadratic phases on $\mathbb{F}_2^n$, the diagonal operator $\mathrm{diag}(f_B(y))$ has diagonal-Clifford rank at most $2r - 1$ and normalized Frobenius norm $2^{-n}\|\mathrm{diag}(f_B)\|_F^2 = 2^{-n}\sum_y |f_B(y)|^2 = \|\psi\|_{\ell_2}^2$ by Parseval's identity. Applying Sinha–Lovitz Theorem 5.2 gives (1), and applying `writeup/qup2.tex` Theorem 2.1 and Lemma 2.2 gives (2). For Dicke layer indicators $\psi = \mathbf{1}_{\Lambda_k}$ ($\|\psi\|_{\ell_2}^2 = \binom{n}{k}$), this partitions $\mathbb{F}_2^n$ into Warning fibres of size $\ge 2^{n - 2d - \ell'}$ on each of which the exponential sum $\big|\sum_{x \in \Lambda_k} (-1)^{y \cdot x} i^{x^T B x}\big|$ is constant.
+Combines the Diagonal-Clifford Simultaneous Full-Support Reduction [[S2322]] with Sinha–Lovitz Theorem 5.2 / Corollary 5.4 (arXiv:2610.06819) and the quadratic uncertainty theorem and Warning fibre lemma of `writeup/qup2.tex` (Theorem 2.1 and Lemma 2.2). Because $f_B = H_u^{\otimes n} D_B \psi$ is a linear combination of $s \le 2r - 1$ full-support $\mathbb{Z}_4$-quadratic phases on $\mathbb{F}_2^n$, the diagonal operator $\mathrm{diag}(f_B(y))$ has diagonal-Clifford rank at most $2r - 1$ and normalized Frobenius norm $2^{-n}\|\mathrm{diag}(f_B)\|_F^2 = 2^{-n}\sum_y |f_B(y)|^2 = \|\psi\|_{\ell_2}^2$ by Parseval's identity. Applying Sinha–Lovitz Theorem 5.2 gives (1), and applying `writeup/qup2.tex` Theorem 2.1 and Lemma 2.2 gives (2). For Dicke layer indicators $\psi = \mathbf{1}_{\Lambda_k}$ ($\|\psi\|_{\ell_2}^2 = \binom{n}{k}$), this partitions $\mathbb{F}_2^n$ into Warning fibres of size $\ge 2^{n - 2d - \ell'}$ on each of which the exponential sum $\big|\sum_{x \in \Lambda_k} (-1)^{y \cdot x} i^{x^T B x}\big|$ is constant.
 
 ## Evidence
 
 - Proved in `attacks/round31-argon/02-diagonal-clifford-full-support.md` Section 2.4 (Theorem 2.2).
-- Uses `writeup/qup2.tex` Theorem 2.1 & Lemma 2.2, and `literature/2610.06819v1.pdf` Theorem 5.2 & Corollary 5.4.
+- Uses `writeup/qup2.tex` Theorem 2.1 & Lemma 2.2, and arXiv:2610.06819 Theorem 5.2 & Corollary 5.4.
 
 ## History
 
@@ -41,3 +41,4 @@ Combines the Diagonal-Clifford Simultaneous Full-Support Reduction [[S2322]] wit
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N65.md`): Minor. Clause 1 is S-L Theorem 5.2; fibres are qup2 Step 3 and Lemma 2.2. The peak bound under $\Sigma\le1/2$ is not in Theorem 2.1(i); repaired in three lines from its Steps 1-2. |
 - 2026-10-31 Per attacks/round36-referee/referee-N65.md, S2303 clause 2 with monotone $\mathcal B$ is clause 1 here, and S2320 gives no operator-to-state transfer; S2323 is left to the repair agents.
 - 2026-10-31 Nothing of S2323 is used; $s\le2r-1$ comes from S2322 (referee N65); see attacks/round36-referee/Y10-report.md.
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

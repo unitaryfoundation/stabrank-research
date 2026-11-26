@@ -11,7 +11,7 @@ uses: [S0001, S0040, S2301]
 assumes: []
 concludes: []
 related: [S2304, S1701, S1702, S1703, S0032, S0345]
-proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, literature/2610.06819v1.pdf, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
+proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
 tags: [capture, fidelity, approximate-rank, magic-states, Sinha-Lovitz, round31]
@@ -29,8 +29,9 @@ Sinha and Lovitz (`arXiv:2610.06819v1`, Theorem 6.1 and Corollaries 6.2, 6.4, 6.
 
 ## Evidence
 
-`literature/2610.06819v1.pdf` Section 6 (Theorem 6.1, Corollaries 6.2–6.6); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 5 (Theorem 5.1).
+arXiv:2610.06819 Section 6 (Theorem 6.1, Corollaries 6.2–6.6); self-contained proof in `attacks/round31-argon/01-sinha-lovitz-mod3-lit.md` Section 5 (Theorem 5.1).
 
 ## History
 
 - 2026-10-22 created in round 31 by agent 01.
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

@@ -29,14 +29,15 @@ Let $A_T \subseteq \mathbb{F}_2^n$ ($\dim A_T = d$) be an intersection flat and 
 
 ## Description
 
-Applies Sinha–Lovitz code merging and state clustering (`literature/2610.06819v1.pdf` Lemmas 3.1–3.3) to the low-codimension puncture branch ($k_{\mathrm{low}}(T)$ large) on an intersection flat $A_T$. Because each low-codimension puncture $B_l = A_T \cap A_l$ fills at least a $2^{-c_*}$ fraction of $A_T$, non-orthogonal phase restrictions on $B_l$ have inner product $2^{-(c_l + r_{j,l})/2}$ with $|\hat{s}_{j, A_T}\rangle$ and merge into a stabilizer code of dimension $2^{c_l + r_{j,l}}$, while the collection of low-codimension puncture states either clusters into a bounded-dimension stabilizer code or satisfies a quasi-orthogonal $L^2$-norm lower bound on $A_T$.
+Applies Sinha–Lovitz code merging and state clustering (arXiv:2610.06819 Lemmas 3.1–3.3) to the low-codimension puncture branch ($k_{\mathrm{low}}(T)$ large) on an intersection flat $A_T$. Because each low-codimension puncture $B_l = A_T \cap A_l$ fills at least a $2^{-c_*}$ fraction of $A_T$, non-orthogonal phase restrictions on $B_l$ have inner product $2^{-(c_l + r_{j,l})/2}$ with $|\hat{s}_{j, A_T}\rangle$ and merge into a stabilizer code of dimension $2^{c_l + r_{j,l}}$, while the collection of low-codimension puncture states either clusters into a bounded-dimension stabilizer code or satisfies a quasi-orthogonal $L^2$-norm lower bound on $A_T$.
 
 ## Evidence
 
-- Proved in `attacks/round31-argon/10-punctured-cell-l2-kraft.md` Section 5.2 (Proposition 5.2) and `literature/2610.06819v1.pdf` Section 3.
+- Proved in `attacks/round31-argon/10-punctured-cell-l2-kraft.md` Section 5.2 (Proposition 5.2) and arXiv:2610.06819 Section 3.
 
 ## History
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R10.md`): Minor. Clause 1 holds with $r_{j,l}$ the rank of the polar form of the $\mathbb Z_4$-valued phase $\overline{\tau_j}\tau_l$; $q_j$ is undefined, and I supply the Gauss sum. Clause 2 is Lemma 3.3's proof with $K=k_{\mathrm{low}}
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

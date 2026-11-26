@@ -11,7 +11,7 @@ uses: [S0001]
 assumes: []
 concludes: []
 related: [S1421, S2520, S2521, S3814]
-proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, literature/2610.06819v1.pdf]
+proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: [attacks/round36-referee/referee-N80.md]
 superseded_by:
 tags: [stabilizer-codes, quadratic-forms, feature-clustering, round35]
@@ -41,3 +41,4 @@ linear in $x$ and in $y$, the constants going into $\zeta_y$.
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2520, clause 1.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Minor. Route's translate formula omits the constant $(-1)^{b(y)\cdot a(y)}$ for the order $X^aZ^b$; it goes into $\zeta_y\in\mu_4$. Dual Paulis, $\ell_y$ linear in $x$ and $y$ rechecked. |
+- 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)

@@ -1,9 +1,0 @@
-*.log
-*.aux
-*.bbl
-*.blg
-*.build.out
-*.pdf
-!figures/*.pdf
-figures/*.png
-figures/__pycache__/
