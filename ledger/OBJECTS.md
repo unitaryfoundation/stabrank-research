@@ -6,12 +6,12 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 
 | definition | title | cards | open | refuted or deprecated | index |
 |---|---|---|---|---|---|
-| [[S0001-stabilizer-rank|S0001]] | stabilizer rank chi and the T state | 2192 | 190 | 492 | [[object-S0001]] |
+| [[S0001-stabilizer-rank|S0001]] | stabilizer rank chi and the T state | 2224 | 193 | 493 | [[object-S0001]] |
 | [[S0002-cat-state|S0002]] | cat_m (even part of T^m, QPG) | 11 | 1 | 0 | [[object-S0002]] |
 | [[S0003-unit-rank|S0003]] | unit rank nu (Pauli-pair rank) | 3 | 1 | 0 | [[object-S0003]] |
-| [[S0004-W-and-Dicke-states|S0004]] | W_n and Dicke states D^n_k | 1119 | 157 | 220 | [[object-S0004]] |
+| [[S0004-W-and-Dicke-states|S0004]] | W_n and Dicke states D^n_k | 1122 | 157 | 220 | [[object-S0004]] |
 | [[S0039-E-h-exact-spanning|S0039]] | E(h), Clifford phases needed to span delta_0 exactly | 22 | 4 | 4 | [[object-S0039]] |
-| [[S0040-capture-and-approximate-rank|S0040]] | capture cap_M, approximate rank chi_delta, fidelity F | 149 | 5 | 64 | [[object-S0040]] |
+| [[S0040-capture-and-approximate-rank|S0040]] | capture cap_M, approximate rank chi_delta, fidelity F | 163 | 7 | 64 | [[object-S0040]] |
 | [[S0041-layer-decomposition-notation|S0041]] | layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth | 714 | 26 | 253 | [[object-S0041]] |
 | [[S0100-exchange-minimal-depth-and-stabilizer-lattice|S0100]] | exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V) | 665 | 33 | 223 | [[object-S0100]] |
 | [[S0120-rigid-span|S0120]] | rigid span (exactly dim V stabilizer rays) and lattice-rigid basis | 47 | 3 | 27 | [[object-S0120]] |
@@ -21,7 +21,7 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 | [[S0160-extra-F2-dependence-definition|S0160]] | extra F2-dependence, odd cover, unit lift, height, socle filtration of the off-U system | 11 | 0 | 4 | [[object-S0160]] |
 | [[S0164-valuation-classes-and-carries|S0164]] | valuation classes W_j and carries c_j of an exact decomposition | 81 | 2 | 55 | [[object-S0164]] |
 | [[S0200-termwise-projection-induced-decomposition|S0200]] | termwise Pauli projection, induced decomposition, sub-web, P-invariant sub-web | 20 | 0 | 11 | [[object-S0200]] |
-| [[S0300-spanning-number-and-exponents|S0300]] | spanning number S(U), S(m); exponents c_T, c_sym, c_psi | 32 | 1 | 3 | [[object-S0300]] |
+| [[S0300-spanning-number-and-exponents|S0300]] | spanning number S(U), S(m); exponents c_T, c_sym, c_psi | 37 | 2 | 3 | [[object-S0300]] |
 | [[S0301-layer-constants-and-W-product|S0301]] | layer constant c*_k, c* at k = 2, W product gamma(a,b), c** | 116 | 16 | 9 | [[object-S0301]] |
 | [[S0392-def-A-of-M-worst-lattice-exponent|S0392]] | A(M) - the worst lattice exponent over stabilizer spans of dimension M | 23 | 1 | 6 | [[object-S0392]] |
 | [[S0562-sign-chains|S0562]] | sign chains - multiplicity-3 families with virtual protrusions, presented depth 2(L+1) | 74 | 1 | 14 | [[object-S0562]] |
@@ -54,6 +54,8 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 | [[S39400-def-phase-count-support-deficit-AND-function-uncertainty-function-effective-count|S39400]] | phase count ph_D, support deficit def_D, AND function A(s), uncertainty function U(s), effective count K_eff^D of a stabilizer family on an affine domain | 14 | 4 | 0 | [[object-S39400]] |
 | [[S39900-gain-G-m-lossy-gain-G-d-m-ball-rank-beta-n-and-ball-ratio-rho-n|S39900]] | gain G(m) = fs(W_m)/Q(m-1), lossy gain G_d(m) = fs(W_m)/Q(m-d), ball rank beta(n) = fs of the radius-1 Hamming ball on n bits, ball ratio rho(n) = beta(n)/Q(n-1) | 10 | 4 | 0 | [[object-S39900]] |
 | [[S39941-def-isolating-families-restricted-rank-and-W-content|S39941]] | restricted full-support rank fs_U, isolating families of flats for W_m, traces, window index, W-content kappa, heavy hypergraph | 5 | 0 | 0 | [[object-S39941]] |
+| [[S41561-spectral-points-spectral-distance-and-tripartite-qubit-tensors|S41561]] | spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank | 17 | 5 | 0 | [[object-S41561]] |
+| [[S41640-robust-regularisations-phi-flat-and-chi-flat-and-the-tiny-radius-targets|S41640]] | robust regularisations phi^flat and chi~^flat (largest level that stays excluded on balls of radius 2^(-BN) around tensor powers) and the tiny-radius targets TR_phi, TR_chi | 6 | 0 | 0 | [[object-S41640]] |
 
 ## Cards in no object index (36)
 
@@ -96,8 +98,8 @@ No definition is reachable through their `uses`. Add the definitions the stateme
 - [[S40490-vertex-switching-K4-reduction-disjoint-palette-lemma-and-improved-bound-for-ZS-k|S40490]] **refereed** vertex-switching reduction ZS(k) <= 1 + ZS_{K_4}(k), monochromatic K_{s,t} disjoint-palette lemma, and sharpened bound ZS(k) <= 2^(k(2^k-1)+2) (proposition)
 - [[S40686-random-coordinate-restriction-collapses-subspace-support-to-dimension|S40686]] **refereed** random coordinate restriction collapses subspace coordinate support to at most ((a-s)/(s+1)) dim V (lemma)
 
-## Tags (1768 in use)
+## Tags (1797 in use)
 
 Most frequent first, with the number of cards carrying each.
 
-W-state (600), Dicke (507), dicke (415), exact (301), 2-adic (291), third-layer (284), reduction (267), second-layer (262), lower-bound (229), barrier (202), open (201), round31 (200), round35 (196), exchange (195), full-support (193), structure (180), NORM-BASED (176), product (167), successor (165), W-tower (152), computation (128), round62 (128), round29 (120), T-state (91), round30 (84), junk (82), round36 (80), round39 (76), reed-muller (73), upper-bound (73), single-flat (72), exact-values (71), norm-based (66), round38 (66), question (65), conjecture (64), tower (64), chain (61), general-k (60), lattice (60), 0/1-target (57), round60 (56), stabilizer-rank (56), uncertainty-principle (53), stability (52), extent (50), multiplicity (49), relaxed (49), round32 (49), support-rank (48), restricted-class (47), symmetry (47), zero-crosstalk (46), definition (45), layer-hull (45), padding (45), closure (43), dicke-state (43), entangled-terms (43), project-b (43), transfer (43), AND (42), walsh-hadamard (41), 4-cell (40), ambient-subflat (40), unit-pivot (40), cells (39), fixed-k (37), pencil (37), round61 (37), 4-overlap (36), gaussian-integers (36), kraft-inequality (35), downward-induction (34), lossless-lifts (34), construction (33), layer-constant (33), round40 (33), enlargement (32), layer-slicing (32)
+W-state (600), Dicke (510), dicke (415), exact (301), 2-adic (291), third-layer (284), reduction (274), second-layer (262), lower-bound (246), barrier (211), open (206), round31 (200), round35 (196), exchange (195), full-support (193), structure (180), NORM-BASED (176), product (167), successor (165), W-tower (152), computation (128), round62 (128), round29 (120), T-state (118), round30 (84), junk (82), round36 (80), round39 (76), upper-bound (74), reed-muller (73), single-flat (72), exact-values (71), norm-based (66), round38 (66), question (65), conjecture (64), tower (64), chain (61), general-k (60), lattice (60), 0/1-target (57), round60 (56), stabilizer-rank (56), uncertainty-principle (53), stability (52), extent (50), multiplicity (49), relaxed (49), round32 (49), restricted-class (48), support-rank (48), transfer (48), definition (47), symmetry (47), zero-crosstalk (46), layer-hull (45), padding (45), round64 (44), closure (43), dicke-state (43), entangled-terms (43), project-b (43), AND (42), tensor (42), approximate-rank (41), walsh-hadamard (41), 4-cell (40), ambient-subflat (40), unit-pivot (40), cells (39), fixed-k (37), pencil (37), round61 (37), 4-overlap (36), gaussian-integers (36), kraft-inequality (35), downward-induction (34), lossless-lifts (34), construction (33), layer-constant (33)

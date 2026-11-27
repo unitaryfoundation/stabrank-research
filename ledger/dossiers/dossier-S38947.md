@@ -68,6 +68,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S38940]] imitation rank iota_r(m) - least stabilizer rank of a vector on m qubits that agrees with W_m at every x of Hamming weight at most r: 5 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1119 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards
 

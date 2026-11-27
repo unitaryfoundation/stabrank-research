@@ -101,5 +101,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0120]] rigid span (exactly dim V stabilizer rays) and lattice-rigid basis: 47 cards
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--exact|exact]] (156), [[object-S0100--2-adic|2-adic]] (180), [[object-S0100--exchange|exchange]] (145)
-- [[object-S0001]] stabilizer rank chi and the T state: 2192 cards; by this card's tags: [[object-S0001--exact|exact]] (182), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exact|exact]] (182), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
 
