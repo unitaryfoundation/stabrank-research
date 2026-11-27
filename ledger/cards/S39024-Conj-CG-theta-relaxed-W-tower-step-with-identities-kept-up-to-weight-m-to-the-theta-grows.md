@@ -4,7 +4,7 @@ aliases: [S39024]
 kind: conjecture
 title: Conj CG-theta (polynomial cutoff) - for some theta below 1 the rank of the W-tower step relaxed to agree with W_m tensor Psi only on weights at most m^theta of the new block still grows by 1 + delta in the capped window
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -38,3 +38,4 @@ Restatement checks. (1) Not TG$'$ in disguise: it drops every identity at weight
 
 - 2026-11-23 created in round 59 by line 11.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

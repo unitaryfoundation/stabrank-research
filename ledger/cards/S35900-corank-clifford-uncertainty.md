@@ -4,7 +4,7 @@ aliases: [S35900]
 kind: theorem
 title: NORM-BASED - corank Clifford uncertainty - a sum of at most k scaled partial Cliffords of corank at most c has stable rank at least 2^(n-c) / B_*(k), tight at k = 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S2300, S2302, S2303]
@@ -14,7 +14,7 @@ related: [S2301, S35901, S35902]
 proofs: [attacks/round54-second-layer/04-operator-uncertainty.md]
 referees: [attacks/round54-second-layer/05-referee-04.md]
 superseded_by:
-tags: [uncertainty-principle, Clifford-rank, Sinha-Lovitz, operator-picture, norm-based, round54]
+tags: [uncertainty-principle, Clifford-rank, sinha-lovitz, operator-picture, NORM-BASED, round54]
 lean:
 statement_sha: 540dcac56bec215e
 ---
@@ -35,3 +35,4 @@ Task (1) of round 54 line 04. Scaled partial Cliffords of corank $c$ are exactly
 
 - 2026-11-22 created in round 54 by line 04.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ related: [S3044, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
 referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
-tags: [round35, dicke, layer-hull, hull-swap-class, free-cone]
+tags: [round35, Dicke, layer-hull, hull-swap-class, free-cone]
 lean:
 statement_sha: 97d544301eb8f6d3
 ---

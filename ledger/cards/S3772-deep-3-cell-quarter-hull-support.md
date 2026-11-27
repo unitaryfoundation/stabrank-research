@@ -4,7 +4,7 @@ aliases: [S3772]
 kind: theorem
 title: quarter-hull nonvanishing on every parity sub-hull of an active deep 3-cell
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S3761, S3762, S3771]
@@ -39,3 +39,4 @@ For a 3-cell outside the depth pattern here, S3773 gives the same size bound wit
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the quarter-hull clause of S2981(2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Correct. On $\{\hat q_{1j_*}=0\}$ the values of $\Theta$ are nonzero by valuations in all depth patterns; S3762 transfers this to $g_T^H$; degree-2 Reed-Muller distance, trivial at $d\le1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

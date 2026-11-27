@@ -4,7 +4,7 @@ aliases: [S1906]
 kind: conjecture
 title: Conj - graded multiplicativity - chi_R(varpi^e of a product of m quadric level sets of half-rank r) >= (c r)^(m - floor(e/2))
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820, S0822]
@@ -33,3 +33,4 @@ The depth-graded form of [[S0991]]. For $e\le1$ it follows from S0991 with $c=\f
 
 - 2026-10-10 created in round 30 by route 15.
 - 2026-10-10 checked by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Section 5): well posed; the $e\le1$ case from [[S0991]] with $c=\frac12$, consequences (a) and (b) re-derived (Props 3.4, the atom paragraph: $L_V=L_B+\sum_jR\mathbf 1_{\{q_j=1\}}$). Description (c) reworded: "equivalent" overstated the converse, which holds only with constants depending on $a$. No violating construction known; the first open case is $m=2$, $e=2$ ($\chi_R(2\cdot\mathbf 1_{Q_1\times Q_2})\ge cr$?), invisible to the mod-$\varpi^3$ shadow. Stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S0541]
 kind: lemma
 title: k_0(V,s) <= 2 unless s is constant on the atoms of V; so a_max(V + Q(i)s) <= a_max(V) + 2 for atom-cutting s
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0540]
@@ -35,3 +35,4 @@ $s\equiv t\pmod{\varpi^3}$ with $t\in L_V$ atom-constant forces $s(x)\equiv s(y)
 
 - 2026-10-06 created in round 28 by route 01 (adversary).
 - 2026-10-10 refereed Correct by round 29 route 17 (`attacks/round29-depth/17-referee-r28-01.md` Section 2): $v(i^a-i^b)\in\{1,2\}$ and $v(0-i^k)=0$, so a congruence mod $\varpi^3$ forces atom-constancy. Convention note: the atoms include the zero atom (level set of the zero signature), so $|\mathcal A(V)|=\dim V$ forces the supports to cover everything and $V$ to be all atom-constant functions (the Description's pointer to the deprecated [[S0128]] is not needed; [[S0500]] is its corrected form). With the other convention an atom-constant $s\notin V$ has a unit entry where $L_V$ vanishes, so $k_0=0$ and the conclusion still holds. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S39984]
 kind: conjecture
 title: Conj SOFT-LEV_eta - multi-point leverage law - a phase span with leverage at least 2^m/m at every unit e_1..e_m needs m^eta Q(m-1) phases; the unpinned norm form of GAIN
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S0004, S4460]
@@ -14,7 +14,7 @@ related: [S39981, S39982, S39983, S39600, S39601, S2303, S4483, S4484, S39063]
 proofs: []
 referees: []
 superseded_by:
-tags: [conjecture, leverage, full-support, W-state, gain, norm-based, uncertainty-principle, open, round61]
+tags: [conjecture, leverage, full-support, W-state, gain, NORM-BASED, uncertainty-principle, open, round61]
 lean:
 statement_sha: 5894da0587f052f7
 ---
@@ -46,3 +46,4 @@ Meaning. A multi-point leverage law: one span cannot carry near-maximal leverage
 
 - 2026-11-23 created in round 61 by line 03.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

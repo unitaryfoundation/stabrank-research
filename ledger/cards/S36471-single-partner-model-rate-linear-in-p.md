@@ -4,7 +4,7 @@ aliases: [S36471]
 kind: proposition
 title: single-partner model at rate Theta(p) - if every pair-face of a maximal term in a block has a cut partner, one block-directed Pauli fixes the term and floor((p+2)/8) partners
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S36470, S36091, S36092, S35821]
@@ -35,3 +35,4 @@ The model case of round 54 (S36092) at full strength: rate at least $(p+3)/16$, 
 
 - 2026-11-22 created in round 55 by line 01.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/06-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

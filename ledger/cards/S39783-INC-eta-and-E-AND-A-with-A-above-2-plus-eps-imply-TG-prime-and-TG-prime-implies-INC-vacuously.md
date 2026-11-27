@@ -4,7 +4,7 @@ aliases: [S39783]
 kind: theorem
 title: reduction - INC_eta (S39782) and E-AND_A (S39784) with A > 2 + eps imply TG-prime (S38190), hence S0023; conversely TG-prime implies INC_eta vacuously, so INC_eta is TG-prime modulo E-AND
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S38850, S39720, S39780]
@@ -49,3 +49,4 @@ $$K\ \ge\ E_\infty\big(m-3-k-\eta m-\lfloor\log_2K\rfloor\big)\ \ge\ E_\infty\bi
 
 - 2026-11-23 created in round 60 by referee 12 (second check of the wave-1 referee cards).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S38945]
 kind: theorem
 title: iota_5(m) > (1/4) log2 log2 m - 2; more generally any vector constant alpha on units and constant beta != alpha on 5-sets has stabilizer rank above (1/4) log2 log2 m - 2
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38940, S38943, S38944]
@@ -46,3 +46,4 @@ Consequences:
 
 - 2026-11-23 created in round 59 by line 09.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/16-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

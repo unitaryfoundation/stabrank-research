@@ -4,7 +4,7 @@ aliases: [S2601]
 kind: computation
 title: Computational verification of diagonal-Clifford simultaneous full-support reduction for n up to 8
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S2600]
@@ -33,3 +33,4 @@ Verified in `scripts/round31_argon_audit.py` (Task 1A–1C) and documented in `a
 ## History
 
 - 2026-10-22 created and verified in round 31 by Agent 16 (Route 16).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

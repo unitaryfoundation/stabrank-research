@@ -4,7 +4,7 @@ aliases: [S0747]
 kind: theorem
 title: reduction - the universal enlargement law S0746 implies the layer enlargement law S0745
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004, S0100, S0101]
@@ -34,3 +34,4 @@ Route 07 of round 29, §8. Apply [[S0746]] to a rank-attaining span $V$ of $t=\m
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): Statement uses $\delta'=\min(\delta,1)$ so that the parameter $\delta'/2$ lies in $(0,1)$ as S0745 requires.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

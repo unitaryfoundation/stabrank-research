@@ -4,7 +4,7 @@ aliases: [S4213]
 kind: proposition
 title: two mechanisms of depth below the minimal depth e*: free runs are bounded by the lattice gap of the class, nesting adds extra dependences
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0041, S0160, S0161, S0164, S4212, S4214]
@@ -14,7 +14,7 @@ related: [S0173, S0162, S0103, S0107]
 proofs: [attacks/round25-exchange/04-F2-dependence.md, attacks/round36-referee/referee-N62.md]
 referees: [attacks/round36-referee/referee-N112.md]
 superseded_by:
-tags: [exact, 2-adic, Smith, barrier, successor, round36]
+tags: [exact, 2-adic, smith, barrier, successor, round36]
 lean:
 statement_sha: 55f94ffd933a2fce
 ---
@@ -54,3 +54,4 @@ Every bound of the form $\sum a_i\le v(\det)\le\sum\log_2\mu$ is linear in the n
 - 2026-10-31 created in round 36 by agent Y5 as the successor of S0173.
 - 2026-10-31 Successor of S0173: levels and classes restricted below $e^\ast$; $a_{\max}(E_W)$ defined in the Statement; attacks/round36-referee/Y5-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N112.md`): Correct. $j+r\le e^*-1$ gives divisibility by $\varpi^{j+1+r}$; extraness (S4214) puts a unit at a non-kernel Smith position; Hadamard on a nonsingular minor; (2) checked in range; the old counterexamples leave the range. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3913]
 kind: proposition
 title: Conditional rank bound from pair-eliminated slicing with Ov_mu+1 of depth at least 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2240, S4115]
@@ -44,3 +44,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 6. No computation.
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3105.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: S4115(2) at $e_{sh}=2$ has the family on $H_{\ge3}$, not $H_{\ge5}$; the Statement stands, since only $|H_{\ge3}|\le M$ is used.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N105.md`): Minor. Pointer quotes the refuted S2624 family on $H_{\ge5}$. S4115(2) at $e_{\mathrm{sh}}=2$ has the same threshold, family on $H_{\ge3}$; the arithmetic uses only $\le M$. Constants check. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

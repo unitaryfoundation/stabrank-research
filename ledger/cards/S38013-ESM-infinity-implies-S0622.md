@@ -4,7 +4,7 @@ aliases: [S38013]
 kind: theorem
 title: ESM-infinity implies S0622 - an absolute move-drop law c_0 r m^(1+eps) at a fixed layer k gives chi(D^n_k) >= n^(2+eps/2) for large n
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37941, S37820, S38010]
@@ -37,3 +37,4 @@ The case $k=3$ is [[S37943]] (ESM implies S0622).
 
 - 2026-11-23 created in round 57 by line 11 (layer induction).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/16-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

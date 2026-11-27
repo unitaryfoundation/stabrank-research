@@ -4,7 +4,7 @@ aliases: [S33030]
 kind: theorem
 title: reduction - W-stability at linear excess (S32869) implies lambda(3) >= 1/2 + min(eps, beta / (11.2 + 20 2^w)) (R1, S32804)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0030, S0326, S0350, S0373, S32800, S32801, S32802]
@@ -37,3 +37,4 @@ R1 implies R2 through [[S0320]], so this reproves the conclusion of [[S32870]] (
 
 - 2026-11-21 created in round 52 (wave 2) by line 10.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/19-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

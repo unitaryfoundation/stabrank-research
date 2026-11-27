@@ -14,7 +14,7 @@ related: [S1421, S1425, S2520, S2521, S2523, S2524]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
-tags: [stabilizer-codes, code-merging, symplectic, quadratic-forms, Sinha-Lovitz, round31]
+tags: [stabilizer-codes, code-merging, symplectic, quadratic-forms, sinha-lovitz, round31]
 lean:
 statement_sha: fa2ae2fb8a3a708b
 ---

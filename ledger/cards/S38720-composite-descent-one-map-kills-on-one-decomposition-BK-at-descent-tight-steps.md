@@ -14,7 +14,7 @@ related: [S38501, S38502, S38335, S37703, S36820, S2303, S38190]
 proofs: [attacks/round59-bk-star/04-calibration-adversary.md]
 referees: []
 superseded_by: S38760
-tags: [W-tower, kill, admissible-map, descent, BK, norm-based]
+tags: [W-tower, kill, admissible-map, descent, BK, NORM-BASED]
 lean:
 statement_sha: b7c5f4cea0433ea5
 ---

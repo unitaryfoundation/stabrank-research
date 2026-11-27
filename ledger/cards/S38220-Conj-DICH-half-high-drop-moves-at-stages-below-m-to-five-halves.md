@@ -4,7 +4,7 @@ aliases: [S38220]
 kind: conjecture
 title: Conj DICH_1/2 (corrected S38096) - at every stage c in [ceil(m/2)+2, m] with chi(W_m x W_m x W_c) <= m^(5/2), some optimal decomposition has an admissible move of length r with drop at least c0 r m^(1+eps)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37941]
@@ -39,3 +39,4 @@ Restatement check. (i) Implied by ESM (drop the size hypothesis). (ii) Not impli
 
 - 2026-11-23 created in round 57 by the referee of line 13 (file 17) as the corrected form of S38096.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

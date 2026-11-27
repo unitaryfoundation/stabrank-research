@@ -4,7 +4,7 @@ aliases: [S34700]
 kind: proposition
 title: if D(b) = D(b-2), optimal 2-robust families of W_b are rigid - restatement of S34466 with the unimodular normalization in the overlap clause
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33002, S33530, S34460, S34461]
@@ -38,3 +38,4 @@ Same content as [[S34466]] (line 59, Proposition 13), with the scaling of the me
 
 - 2026-11-22 created in round 52 by referee line 67 as the fix of S34466 (normalization missing from Statement (b)); S34466 to be marked `superseded_by: S34700`.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

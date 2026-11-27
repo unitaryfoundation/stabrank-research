@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346, S4115, S4119]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: [attacks/round35-repair/referee-R12.md]
-tags: [dicke, phantom-hub, zero-penalty-slicing, degree-reset, subflat-closure, round31]
+tags: [Dicke, phantom-hub, zero-penalty-slicing, degree-reset, subflat-closure, round31]
 superseded_by: S4119
 statement_sha: dd46afc31140bc16
 ---

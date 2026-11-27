@@ -4,7 +4,7 @@ aliases: [S33031]
 kind: theorem
 title: reduction - W-stability at bounded excess (S32865) implies gamma(3,b) - b/2 tends to infinity (S33032), hence chi(D^n_2) - n/2 tends to infinity (S32866)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0030, S0320, S0326, S0373, S32800, S32801, S32802]
@@ -35,3 +35,4 @@ The bounded-excess version of [[S33030]], same proof. If an optimal $T$ has $|T|
 
 - 2026-11-21 created in round 52 (wave 2) by line 10.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/19-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

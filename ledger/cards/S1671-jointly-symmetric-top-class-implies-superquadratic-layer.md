@@ -4,7 +4,7 @@ aliases: [S1671]
 kind: theorem
 title: a positive answer to S1662 implies chi(D^n_k) >= n^(2+eps) at that layer (S0622), hence the goal
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0004, S0041, S1668]
@@ -34,3 +34,4 @@ Route file Corollary 4.3 and Section 5, obstruction item 1.
 
 - 2026-10-10 created in round 30 by route 03.
 - 2026-10-10 refereed Correct by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 8): the contradiction $\frac2{k^2}n^{1-(2+\epsilon)/k}-O(\log n)\le6n^\theta\log_2(6n^\theta)$ for large $n$ re-derived; the conclusion is [[S0622]]'s Statement with the same $k\ge3$; `assumes: [S1662]`, `concludes: [S0622]`, hypothesis kept out of `uses`. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

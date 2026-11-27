@@ -4,7 +4,7 @@ aliases: [S2500]
 kind: theorem
 title: "Even-Top-Multiplicity Law on all deep cells of an integral or 0/1 target"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0100, S2100, S2120]
@@ -44,3 +44,4 @@ Theorem 1.1 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Proved b
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Correct. Pointwise reduction mod $\varpi$ at one $x\in\Omega_T$ proves the parity law; clauses 1-3 are the case check $|T|\le3$. |
 - 2026-10-30 The proof is parity mod $\varpi$; S2122 is a back-reference only. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 The proof is parity mod varpi; S2121 is a back-reference only. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

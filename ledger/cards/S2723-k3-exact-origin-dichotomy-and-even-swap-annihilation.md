@@ -4,7 +4,7 @@ aliases: [S2723]
 kind: theorem
 status: refuted
 priority: high
-tags: [dicke, layer-3, affine-flats, origin-dichotomy, even-swap-annihilation, column-multiplicity]
+tags: [Dicke, layer-3, affine-flats, origin-dichotomy, even-swap-annihilation, column-multiplicity]
 uses: [S0001, S2140, S2560, S2561, S2604, S2605, S2720, S2721, S2722]
 related: [S0351, S2149, S2562, S2726, S2728]
 created: 2026-10-22

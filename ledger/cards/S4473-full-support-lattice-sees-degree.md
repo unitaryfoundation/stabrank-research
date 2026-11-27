@@ -4,7 +4,7 @@ aliases: [S4473]
 kind: proposition
 title: The lattice of full-support phases sees the F2-degree of a target, and a log law for that lattice gives exponential full-support rank
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0100, S4470]
@@ -36,3 +36,4 @@ This corrects Fact 6 of the round 39 brief. S2107 bounds $L_V/L_S(V)$, where $L_
 - 2026-10-31 created in round 39 by agent L03.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T05.md`): Correct. Clause 1 is the coefficient comparison, valid for dependent families; clause 2: a minimal decomposition is independent, has $\mathbb Q(i)$ coefficients, so $2\lceil\log_2M\rceil\ge\deg\bar f$, and the integer step gives 
 - 2026-10-31 With S4532 the hypothesis at constant 2 fails for large tensor powers: at $t=6$, $M=7^6$ has $2\lceil\log_2M\rceil=34<36$. The implication stays true.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

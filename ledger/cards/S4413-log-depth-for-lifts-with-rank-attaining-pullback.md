@@ -4,7 +4,7 @@ aliases: [S4413]
 kind: proposition
 title: a 0/1 lift whose affine pullback is a rank-attaining loopy cluster hypergraph without mixed footprints has coefficient depth at most 2 log2 M
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S2508, S4412]
@@ -36,3 +36,4 @@ The part of [[S3538]] that can be proved now. The composition of a stabilizer st
 - 2026-10-31 created in round 38 by agent P10.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q19.md`): Minor. Immediate from S4412(3) with coefficients $\gamma_l$. The sealed text cites S2508 without S4412's reading; repair in one line: cells inside $N_p$ have at most two pieces, as in S4412. |
 - 2026-10-31 Created in round 38 as a partial result on S3538: log depth when the pullback is a rank-attaining hypergraph; see attacks/round38-prove/P10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

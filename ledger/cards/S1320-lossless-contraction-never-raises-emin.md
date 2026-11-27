@@ -4,7 +4,7 @@ aliases: [S1320]
 kind: lemma
 title: lossless contraction - contracting ancillas with a stabilizer functional never raises e_min, and keeps rank-attaining spans when chi is kept
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0101, S0373]
@@ -38,3 +38,4 @@ Valuation bookkeeping (referee): with the unnormalised conventions of [[S0100]] 
 
 - 2026-10-10 created in round 29 by route 36.
 - 2026-10-10 refereed Correct by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 1): (1) to (3) re-derived, normalisation and the scalar $\sigma=i^a\varpi^h$ made explicit, exhaustive check on $4$ qubits. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

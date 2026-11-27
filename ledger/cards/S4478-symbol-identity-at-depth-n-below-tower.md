@@ -4,7 +4,7 @@ aliases: [S4478]
 kind: proposition
 title: The symbol identity at depth n has a solution of size 6 on six qubits, below the 2^(n/2) of the group-algebra heuristic
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S4470]
@@ -36,3 +36,4 @@ The coefficient of $\Omega_S$ on a monomial with index sets $T\subseteq\{1,2,3\}
 - 2026-10-31 created in round 39 by agent L03.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T06.md`): Correct. All six matrices, inverses and adjugates recomputed: sums $0$, minors sum $0$, three determinants $1$. Tensor power by multiplicativity of $\sigma$; $\log_26/6=0.4308$. |
 - 2026-10-31 S4532 gives an actual decomposition of $\delta_0$ on six qubits with 7 phases, so the size-6 symbol solution is one term below a real decomposition.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

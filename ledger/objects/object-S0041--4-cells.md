@@ -10,9 +10,9 @@ The 16 cards of [[object-S0041]] tagged `4-cells` (case ignored), by effective s
 
 ## Refereed (3)
 
-- [[S4331-two-parity-locks-on-deep-4-cells-with-a-gap|S4331]] **refereed** Two parity locks on a deep 4-cell with leader gap at least 2, and no Hadamard atom there (lemma, inherited)
-- [[S4332-reduced-top-flats-for-locked-4-cells|S4332]] **refereed** Reduced top-level flats for locked 4-cells - slicing inequality and cap T_*(e_sh+2)+Delta_4+1 (theorem, inherited)
-- [[S4335-hadamard-atoms-with-unequal-depths-are-shallow|S4335]] **refereed** A Hadamard atom of a 4-cell has equal depths or all depths at most e_sh+2 (lemma, inherited)
+- [[S4331-two-parity-locks-on-deep-4-cells-with-a-gap|S4331]] **refereed** Two parity locks on a deep 4-cell with leader gap at least 2, and no Hadamard atom there (lemma, priority archived, inherited)
+- [[S4332-reduced-top-flats-for-locked-4-cells|S4332]] **refereed** Reduced top-level flats for locked 4-cells - slicing inequality and cap T_*(e_sh+2)+Delta_4+1 (theorem, priority archived, inherited)
+- [[S4335-hadamard-atoms-with-unequal-depths-are-shallow|S4335]] **refereed** A Hadamard atom of a 4-cell has equal depths or all depths at most e_sh+2 (lemma, priority archived, inherited)
 
 ## Refuted: do not state these again (3)
 

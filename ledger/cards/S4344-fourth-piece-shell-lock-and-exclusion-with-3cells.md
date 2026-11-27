@@ -4,7 +4,7 @@ aliases: [S4344]
 kind: proposition
 title: Fourth-piece shell lock on all branches of a top triple, and exclusion of pure 3-cell and 4-cell on the primary branch
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2342, S3750, S3920]
@@ -45,3 +45,4 @@ Proof: $\varpi^{e_3}\tilde{c}(\eta) \equiv 1 - \overline{\eta}\eta^* \pmod{\varp
 - 2026-10-31 created in round 38 by agent P03, successor of S3323.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q05.md`): Correct. Reduction modulo $\varpi^3$ gives clause 1; the ultrametric inequality on S2240(1) gives clause 2, vacuously at $\tilde c=0$; S3750's $\eta$ is $\eta^*$, which gives clause 3. |
 - 2026-10-31 attacks/round38-prove/P03-report.md: successor of S3323 clauses 1, 2.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S1622]
 kind: lemma
 title: level-3 relation of the pi-adic filtration - at depth >= 3 levels 0 to 2 are homogeneous and digit 3 is H cap Q, epsilon, e_2(H_I0 + A_I1), level-1 quadrics, A minus H at level 2, A at level 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S1182, S4200]
@@ -39,3 +39,4 @@ The depth-3 analogue of [[S1182]], completing the outline in `attacks/round29-de
 - 2026-10-10 refereed Correct by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): digit computation through $\varpi^3$ redone from the normal form of the private note 8f (in particular no carry from digit 2 to digit 3, since $2=-i\varpi^2$ jumps two digits); `r30_01_levels.py 200000` re-run, 0 failures; the linear form and the comparison with [[S1182]] checked (the odd parts and level-1 supports must be enumerated). Status set to refereed.
 - 2026-10-30 Round 36: the sealed 'relations (0), (1), (2) of S0346' are (L0) to (L2) of S4200, with the same normal form. See attacks/round36-referee/Y4-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. Digit computation mod $\pi^4$ redone independently; digits 0 to 3, carry from digit 2 is zero, consequence follows termwise. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

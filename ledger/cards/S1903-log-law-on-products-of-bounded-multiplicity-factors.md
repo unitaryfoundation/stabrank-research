@@ -4,7 +4,7 @@ aliases: [S1903]
 kind: theorem
 title: log law on tensor products of bounded-multiplicity factors - exponent c(mu0) log2 mu_B at dimension M^(3 mu0), uniform in the number of factors, no n
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S1722, S1723, S1920, S1901, S1902]
@@ -35,3 +35,4 @@ Factor by factor: $\mu_i=1$ gives $L_{V_i}=L_{B_i}$; $\mu_i=2$ gives exponent $2
 - 2026-10-12 coordinator (ledger review): S1900 (route 15's multiplicity-2 lemma) dropped before the merge as a duplicate. Its statement $\varpi^2L_V\subseteq L_B$ for a basis $B$ of multiplicity $\le2$ is [[S1920]] applied to the coordinates in $B$ of each integral vector of $V$ (the referee route 21 noted S1900 is S1920's whole-basis case); `uses` and links re-pointed to S1920.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N51.md`): Minor. Exponent, dimension and $V'=V$ clauses check. Corollary 2.4 assumes $n\ge2$, which the card drops, and applies S1723(a) to factors with $n_i=1$; repaired in two lines (note below). |
 - 2026-10-31 Per attacks/round36-referee/referee-N51.md, S0710 is never invoked, for the same reason as in S1902; S1722 stays.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

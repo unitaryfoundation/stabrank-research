@@ -4,7 +4,7 @@ aliases: [S4342]
 kind: theorem
 title: Shifted telescoped web on 3-atoms and 4-atoms, exact off the unclean low atoms and the unclean part of Ov5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2940, S3622, S3920, S3921, S4341]
@@ -51,3 +51,4 @@ The shift of S3670, extended by $0$, is admissible. If every active atom is clea
 - 2026-10-31 created in round 38 by agent P03, successor of S3331.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q05.md`): Correct. The split on $\lvert J\rvert$ is exhaustive; S2940(3) places the flats; coefficients telescope to $f$; the definition of clean closes $\lvert J\rvert=4$. Clause 2 is ultrametric, S3622, S4341(2). |
 - 2026-10-31 attacks/round38-prove/P03-report.md: successor of S3331, the shifted telescoped web.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4363]
 kind: theorem
 title: M-free dimension bound for parity sub-hulls without visible pieces and the working-dimension table at k in {3, 5, 7}
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S3760, S3970, S4090, S4361, S4362, S3860]
@@ -14,7 +14,7 @@ related: [S3388, S3382, S3878, S3983, S3984, S3985, S4015, S4024]
 proofs: [attacks/round38-prove/P05-note.md#s4363]
 referees: [attacks/round38-prove/referee-Q09.md]
 superseded_by:
-tags: [dicke, fixed-k, ov3, ov4, phantom-immunity, working-dimensions, successor, round38]
+tags: [Dicke, fixed-k, ov3, ov4, phantom-immunity, working-dimensions, successor, round38]
 lean:
 statement_sha: 592334f923dc564f
 ---
@@ -53,3 +53,4 @@ What was wrong with S3388. $\mathrm{Ov}_4^{\mathrm{vis}}$, $\mathrm{Ov}_5^{\math
 - 2026-10-31 created in round 38 by agent P05 as successor of S3388.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q09.md`): Correct. Count on $E$, Pascal persistence and clause 3 rederived. All $D_k$ values and all 24 table entries recomputed independently; every entry right. |
 - 2026-10-31 Created as successor of S3388; see attacks/round38-prove/P05-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

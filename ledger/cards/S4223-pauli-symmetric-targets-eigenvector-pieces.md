@@ -4,7 +4,7 @@ aliases: [S4223]
 kind: proposition
 title: Pauli-symmetric targets - every piece of every rank-attaining decomposition is a P-eigenvector with the sign of the target, so every sub-web is trivially invariant
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0041, S0100, S0141, S0316]
@@ -43,3 +43,4 @@ So the literal question [[S0209]] has answer "yes" for every rank-attaining deco
 - 2026-10-31 created in round 36 by agent Y6 as the corrected form of S0400 (`attacks/round36-referee/Y6-report.md`). `uses` gains S0100 (N90) and S0141, loses S0203.
 - 2026-10-31 Created as the corrected form of S0400: the eigenvector clauses are unchanged, the last clause is stated for proper $W$ and for $W=[M]$; see attacks/round36-referee/Y6-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N113.md`): Correct. Eigenvector clause re-proved; the rest is substitution with the stated conventions, and at $W=[M]$ the bound is trivial. Proved without S0316's private files. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -12,7 +12,7 @@ round: attacks/round31-argon
 uses: [S2560, S4090, S4101]
 related: [S0338, S0351, S1125, S2821, S2822, S2824]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, layer-hull, parity-hyperplane, free-cone-vanishing, active-support, core-pinning]
+tags: [Dicke, layer-hull, parity-hyperplane, free-cone-vanishing, active-support, core-pinning]
 statement_sha: 8f23db57b1fe0ebb
 ---
 

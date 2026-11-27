@@ -4,7 +4,7 @@ aliases: [S3688]
 kind: lemma
 title: Realization lemma for deep patterns off the layer
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240]
@@ -41,3 +41,4 @@ Note section 5.
 
 - 2026-10-30 created in round 35 by agent succ-05a.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N77.md`): Correct. Explicit identity sums to $\mathbf{1}_{\Lambda_k}$ pointwise; blocks are high and shallow, singletons low, so $H_{\mathrm{deep}} = D$ and $U_{\le T_*} = \Lambda_k$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

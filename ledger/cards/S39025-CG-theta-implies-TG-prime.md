@@ -4,7 +4,7 @@ aliases: [S39025]
 kind: theorem
 title: CG-theta implies TG-prime - the polynomial-cutoff relaxed growth S39024 implies capped W-tower growth S38190 with the same constants, hence S0023 by S38191
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ Proof: an optimal decomposition of $W_m\otimes W_m^{\otimes j}=W_m^{\otimes(j+1)
 
 - 2026-11-23 created in round 59 by line 11.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/14-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

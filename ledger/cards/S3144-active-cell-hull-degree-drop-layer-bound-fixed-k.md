@@ -11,7 +11,7 @@ round: attacks/round31-argon
 uses: [S0001, S2142, S2240, S2420, S2421, S2422, S2560, S2620, S2622, S2761, S2763, S2820, S2821, S2824, S2825, S3142, S3143, S3751, S3752]
 related: [S0023, S0045, S0351, S0622, S2149, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-tags: [dicke, active-cell, layer-hull, degree-drop, swap-multiplicity, downward-induction]
+tags: [Dicke, active-cell, layer-hull, degree-drop, swap-multiplicity, downward-induction]
 superseded_by: S3967
 statement_sha: ae13df1568438a9e
 ---

@@ -4,6 +4,7 @@ aliases: [S0344]
 kind: theorem
 title: free layer weights: delta_{7,2} + |e_6 + e_7> has rank <= 5, so R_free(7,2) <= 5 <= chi(D^7_2)
 status: refereed
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0328]
@@ -31,3 +32,4 @@ Note 8e, Theorem 3 (route record), with Proposition 2: $R_{\mathrm{free}}(n,k)\l
 
 - 2026-10-02 card created from Note 8e of the Dicke series.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R23.md`): Correct. Identity and all five stabilizer claims rechecked by hand; $5\le\chi(D^7_2)$ is S0328, which is in `uses`. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

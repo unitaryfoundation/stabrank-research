@@ -4,7 +4,7 @@ aliases: [S37742]
 kind: proposition
 title: ceilings of the closure at layer three - Theorem CC is silent once K >= a^2/4608, Lemma P and CC certify at most pi <= a terms per move, so closure descents prove at most (3/2) m^2, and any Lemma Q threshold N^lambda caps the layer exponents at 2/(1+lambda)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S36660, S37381, S37384, S37740]
@@ -35,3 +35,4 @@ The brief's two ceilings for $W_a\otimes W_b\otimes W_c$ in exact form: (i) uses
 
 - 2026-11-23 created in round 57 by line 03.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

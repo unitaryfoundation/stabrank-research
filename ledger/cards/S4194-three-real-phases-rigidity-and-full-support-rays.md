@@ -4,7 +4,7 @@ aliases: [S4194]
 kind: theorem
 title: three real quadratic phases on one flat, rigid iff pairwise rigid, and every full-support ray lies in a pair span
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0120, S0122, S0136, S4181]
@@ -46,3 +46,4 @@ Route 02's Theorem 2.5(2) adds a false sentence on cell-constant $\mu_4$-phases,
 - 2026-10-30 created in round 36 by agent Y3 as the successor of S0130.
 - 2026-10-30 Created by Y3 as the successor of S0130. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R34.md`): Correct. Cell values, the hyperplane repair, the pair-span classification via S4181, and clause 2 by dimension count were all re-derived; the corrected support-$A$ clauses hold. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

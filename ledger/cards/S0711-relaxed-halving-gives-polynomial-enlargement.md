@@ -4,7 +4,7 @@ aliases: [S0711]
 kind: theorem
 title: relaxed glue lemma, and Rel(c,C,theta) gives a polynomial enlargement with r <= C' M^theta (or C log M)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0701, S0710]
@@ -35,3 +35,4 @@ statement_sha: d8239426dddb5807
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 6): (1) re-derived ($V\subseteq V'_1+V'_2+E$, $L_S$ of a sum contains the sum); (2) strong induction, glue $\lfloor CM^\theta\rfloor$, dimension recursion solved by any $\beta>\max(C,\log_\lambda2)$ and $C_1\ge C/(1-2(1-c)^\beta)$, base cases $\dim\le1$. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

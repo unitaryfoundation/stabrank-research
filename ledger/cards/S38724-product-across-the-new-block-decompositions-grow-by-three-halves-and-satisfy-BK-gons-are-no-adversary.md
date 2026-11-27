@@ -4,7 +4,7 @@ aliases: [S38724]
 kind: theorem
 title: spanning sets of W_m (x) Psi made of products across C|R have >= (3/2 - 61/m) chi(Psi) terms and lose >= (1/3 - 41/m) of them to one bra; so tensor products, code trees, Z_q-gons with any leaves and cell constructions never witness a TG-prime violation with delta < 1/2 - 61/m
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38331, S38332, S38500]
@@ -45,3 +45,4 @@ Restatement check: (a) is S38500 with explicit constants; the new content is the
 
 - 2026-11-23 created in round 59 by line 04 (calibration and adversary).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

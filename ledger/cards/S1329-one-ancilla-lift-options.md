@@ -4,7 +4,7 @@ aliases: [S1329]
 kind: lemma
 title: the one-ancilla lifts of a stabilizer state under a contraction (1, phi1) - one slice, hyperplane split, doubled or phase-paired, or a doubled flat with cancellation
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0373, S1320]
@@ -36,3 +36,4 @@ The finite menu for one-ancilla lift searches ([[S1321]]): for a span with $M$ p
 
 - 2026-10-10 created in round 29 by route 36.
 - 2026-10-10 refereed Correct by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 5): completeness re-derived from [[S0373]](1)-(3) (disjoint slices are complementary hyperplane cosets; equal supports give a ratio $\omega(-1)^\lambda$, whose $-1$ set is empty or a hyperplane coset of $A'$), and the menu counts confirmed by exhaustive enumeration on $3+1$ and $4+1$ qubits. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

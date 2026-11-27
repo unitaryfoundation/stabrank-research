@@ -4,7 +4,7 @@ aliases: [S40802]
 kind: proposition
 title: calibration of BJ (corrects S40688) - optimal W_m terms have dim <= m^(1/2+o(1)), O(m log m) W_m has 4/5 high-junk terms, and S0319 has 1/9 terms with Delta=2 > 0 (violating S40410 for large j) but avg support < 4 (NORM-BASED in (a))
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0319, S34343, S35821, S36060, S36660, S36780, S37384]
@@ -41,3 +41,4 @@ Corrected replacement for [[S40688]]. Fixes a quantifier-order bug in [[S40688]]
 ## History
 
 - 2026-11-25 created in round 62 by referee 11 as corrected replacement for S40688.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

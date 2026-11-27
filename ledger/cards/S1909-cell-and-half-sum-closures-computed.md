@@ -4,7 +4,7 @@ aliases: [S1909]
 kind: computation
 title: cell and half-sum closures computed - two-strand chains drop from exponent 2(L+1) to 2 at L = 2, 3; random multiplicity-6 families never exceed 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0710, S0663, S1902]
@@ -34,3 +34,4 @@ Independent recomputation (referee route 21, own saturation of $L_V$ and index t
 
 - 2026-10-10 created in round 30 by route 15.
 - 2026-10-10 refereed Correct by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Section 6). The Statement correctly presents $e(B')$ as an upper bound for $r(V,\mathrm{span}B')$ ($L_{B'}$, not $L_S$, is computed). Recomputed with independent code: $L=2$ (zero and random translates) and $L=3$ give $M,\mu,N$, $e(B)=6,8$ and exponent exactly $2$ for both cell variants ($e=0,1$ fail), $L_V/L_B$ cyclic; the sieve towers give $2$, $4$. Beyond the Statement: $L=4$ ($n=10$, $M=18$, $N=51$) gives $e(B)=10$ and cell exponent $2$. Route 15's scripts re-run with identical output (`r30_15_fam.py` rand runs for $n=4,5$, tower, `r30_15_diag.py 2 1`); the $n=6$ log was read but its arguments are not recorded. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

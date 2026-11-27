@@ -4,7 +4,7 @@ aliases: [S3673]
 kind: theorem
 title: Layer indicator is constant on full-web slices of deep 4-cell branches at e_sh = 0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S3660, S3665]
@@ -37,3 +37,4 @@ Proof: at $x \in \Omega_{T,b}^H$ no piece of $L$ or of $H \setminus T$ is active
 
 - 2026-10-30 created in round 35 by agent succ-04, true core of S3322 and of route Theorem 3.2(3).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Correct. At $x\in\Omega_{T,b}^H$ only pieces of $T$ are active; S3660 or S3665 collapses the sum; taking moduli and the branch relations give every clause. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

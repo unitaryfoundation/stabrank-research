@@ -4,7 +4,7 @@ aliases: [S3802]
 kind: lemma
 title: multiplicity-Kraft identity on a subflat of a realised cell flat
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2100]
@@ -40,3 +40,4 @@ It applies verbatim to a cell of any sub-family of $B$, for instance to $C_T^{\m
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2484, clause 2.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Correct. Double count of $\sum_{l\notin T}\mathbf 1_{B_l\cap F}$ over $F$, as route Theorem 4.1(2). The hypothesis $F\cap\Omega_T\ne\emptyset$ is not even needed for the identity. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

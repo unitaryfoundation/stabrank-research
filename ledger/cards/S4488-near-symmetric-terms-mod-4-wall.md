@@ -4,7 +4,7 @@ aliases: [S4488]
 kind: proposition
 title: mod 4 wall for near-symmetric terms - if every term of a decomposition of a layer has a twin set of co-size at most a then a >= floor((n - (k mod 4))/4); tight at k = 0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S0004]
@@ -41,3 +41,4 @@ Checks: $n=4$, $k=0$: $a=1$, with $\delta_0=\mathbf 1[|x|\equiv0\bmod4](1-x_1)$.
 
 - 2026-10-31 created in round 39 by agent L04.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T08.md`): Minor. Every clause proved for $0\le k\le n$, including the tight $k=0$ construction. The sealed text omits this range and $\mathbf 1^n_k=0$ outside it; read "layer" as in the title. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

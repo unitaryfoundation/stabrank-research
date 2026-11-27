@@ -4,7 +4,7 @@ aliases: [S4132]
 kind: theorem
 title: Deep 2-cell and 3-cell free-cone dichotomy on Q_0(A_T) with explicit congruence locus
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2240, S2242, S2400, S2560, S2740, S4130]
@@ -14,7 +14,7 @@ related: [S2744, S2401, S2403, S2566, S2568, S2741]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round36-referee/referee-N08.md, attacks/round36-referee/Z6-note.md]
 referees: [attacks/round37-referee/referee-R33.md]
 superseded_by:
-tags: [round36, dicke, deep-2cell, deep-3cell, free-cone-dichotomy, reed-muller, kraft-sum-rule]
+tags: [round36, Dicke, deep-2-cell, deep-3-cell, free-cone-dichotomy, reed-muller, kraft-sum-rule]
 lean:
 statement_sha: 7d07c2d6c3f1a55c
 ---
@@ -57,3 +57,4 @@ $\mathcal{Q}_0(A_T) \subseteq A_T$ follows from S2560(1), so S2568 is not needed
 - 2026-10-30 created in round 36 by agent Z6, successor of S2744.
 - 2026-10-30 Successor of S2744, false k=5 equivalence dropped, explicit locus, no dependence on S2401; attacks/round36-referee/Z6-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. All four $\varpi^3$ regimes recomputed, including $c$ at gap 1. Containment, Möbius on weights $\le2$, Reed-Muller, Kraft and the forcing bound all check. $s_0\le1$ and empty intersections are harmless. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

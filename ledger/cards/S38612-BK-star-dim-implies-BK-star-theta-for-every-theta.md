@@ -4,7 +4,7 @@ aliases: [S38612]
 kind: theorem
 title: Conj BK*_dim implies Conj BK*_theta for every theta in [0, epsilon/2) with c = delta' and m_0 enlarged in terms of delta'; so BK*_theta is the weaker target
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38602]
@@ -37,3 +37,4 @@ So the chain BK $\Rightarrow$ BK$^*$ $\Rightarrow$ BK$^*_{\dim}$ $\Rightarrow$ B
 
 - 2026-11-23 created in round 59 by line 01.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/07-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

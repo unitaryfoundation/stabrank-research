@@ -4,7 +4,7 @@ aliases: [S38944]
 kind: lemma
 title: zero-sum 5-cliques - the largest N with an F_2^k edge colouring of K_N having no 5-clique of colour sum zero satisfies 2^(k+1)+2 <= ZS(k) < 2^((k+1)(2^(k+1)+3)), and ZS(1) = 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: []
@@ -35,3 +35,4 @@ Proof. Upper: the end-homogeneous chase gives, when $N\ge2^{(k+1)t}$, vertices $
 
 - 2026-11-23 created in round 59 by line 09.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/16-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

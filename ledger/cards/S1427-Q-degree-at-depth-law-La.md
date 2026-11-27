@@ -4,7 +4,7 @@ aliases: [S1427]
 kind: question
 title: degree-at-depth law (L_a) - is deg_eps0(f) <= C (D+1)^a log2(4r) for every decomposition of a 0/1 vector into r states at depth D
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S1423]
@@ -33,3 +33,4 @@ This is the honest form of the second question of [[S1349]] for actual decomposi
 
 - 2026-10-10 created in round 29 by route 41.
 - 2026-10-10 checked by round 29 route 43 (`attacks/round29-depth/43-referee-41.md` section Questions): well posed after fix; ADL $\Rightarrow(\mathrm L_0)\Rightarrow(\mathrm L_a)$ for every $a$. Statement (unbuilt) amended: old "For which $a\ge0$ is there $C$ such that ... every decomposition $f=\sum_{i\le r}c_is_i$ into primitive stabilizer states of depth $D=\max(0,-\min_iv_\varpi(c_i))$?", new: $\deg_{\epsilon_0}$ referred to S1423, $c_i\in\mathbb Q(i)^\times$ (the valuation is undefined otherwise), the inequality named $(\mathrm L_a)$. A positive answer (as hypothesis of S1428) means: $(\mathrm L_a)$ holds for some $a$. Question, status stays `stated`.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S32860]
 kind: theorem
 title: chi(D^n_2) >= floor(n/2) + 1 for every n >= 7
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0301, S0320, S0323, S0366, S0371]
@@ -35,3 +35,4 @@ The same row step holds for every $a$ (from [[S0364]] and [[S0363]] with the sid
 
 - 2026-11-21 created in round 52 by line 03.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

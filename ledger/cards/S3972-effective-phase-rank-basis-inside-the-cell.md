@@ -4,7 +4,7 @@ aliases: [S3972]
 kind: lemma
 title: Effective phase-rank basis inside the cell with non-zero coefficients
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3970]
@@ -14,7 +14,7 @@ related: [S3160, S3163]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-1]
 referees: [attacks/round36-referee/referee-N32.md]
 superseded_by:
-tags: [round35, dicke, effective-rank, basis]
+tags: [round35, Dicke, effective-rank, basis]
 lean:
 statement_sha: 4d57f715b2eadfc8
 ---
@@ -41,3 +41,4 @@ Proof: a minimiser $S$, a basis of its span inside $S$; a zero coefficient would
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the existence claim of S3160(2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Correct. Minimiser, basis inside it, zero-coefficient contradiction and Cramer over $\mathbb Q(i)$ all check; $\rho_{\mathrm{eff}}=0$ gives $I_F(T)=\emptyset$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

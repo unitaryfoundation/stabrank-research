@@ -4,7 +4,7 @@ aliases: [S34344]
 kind: theorem
 title: single-hull cleaning above 2 mu implies weak HW_2 - rho(mu) - 2 mu -> infinity gives h_2(n) - n -> infinity and h_3(n) - n -> infinity; rho >= (2 + delta) mu gives h_2(n) >= (1 + delta/8)(n - 1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S33892, S34342, S34343]
@@ -35,3 +35,4 @@ Only the weak form of [[S33894]] is concluded. (a) If $|T|\le n+c$, the dichotom
 
 - 2026-11-22 created in round 52 by line 55.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/61-referee-55.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

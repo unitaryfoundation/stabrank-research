@@ -4,7 +4,7 @@ aliases: [S1350]
 kind: question
 title: exact chi and e_min of the MOD_3 indicator for n <= 8 - does the forced depth grow with n
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S1340]
@@ -34,3 +34,4 @@ The single most useful next computation of route 37: [[S1346]] says that small d
 - 2026-10-10 created in round 29 by route 37.
 - 2026-10-10 checked by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1350): the "Known" clause holds ($\chi(t_{3,0})\le1+\chi(D^n_3)=3$ at $n=4,5,6$, with $\{0,\mathbf 1\}$ a $1$-flat at $n=6$; $\rho_2=3,4,4$ re-derived independently; S0346 item 1 applies to every $0/1$ target). Question, status stays `stated`.
 - 2026-10-10 round 29 route 41 (referee route 43): answered for $n\le6$ by [[S1429]] ($\chi(t_{3,0})=1,3,3,3$ for $n=3..6$, $e^{\min}=0,2,2$ for $n=4,5,6$, $197$ optimal decompositions at $n=4$, unique at $n=5,6$: a smaller layer plus a sieve pair, depth $2$); $n=7,8$ partially ($4\le\chi(t^{(7)}_{3,0})\le7$). Stays `stated` for $n\ge7$.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

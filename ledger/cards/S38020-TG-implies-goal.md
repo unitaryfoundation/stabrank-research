@@ -4,7 +4,7 @@ aliases: [S38020]
 kind: theorem
 title: TG implies the goal S0023 - constant-factor growth of the W tower up to height 3 log2 m / log2(1+delta) gives chi(W_m^(x)J) >= m^(2+eps) at J = O(log m), then the height lemma
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0030, S38018]
@@ -35,3 +35,4 @@ Proof. Let $\delta,\epsilon,m_0$ be as in [[S38019]], $x=\frac{3\log_2m}{\log_2(
 
 - 2026-11-23 created in round 57 by line 11 (layer induction).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/16-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

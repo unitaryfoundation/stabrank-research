@@ -4,7 +4,7 @@ aliases: [S1363]
 kind: question
 title: are cheap e_min-attaining decompositions of 1_{Lambda_k} dyadic, and do they obey a coefficient floor min |b_l| >= 2^(-o(n^(1-2/k)))?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0100, S1361]
@@ -35,3 +35,4 @@ Fix $k\ge3$ and $\epsilon>0$. (a) Does every stabilizer-spanned $V\ni\mathbf 1_{
 
 - 2026-10-10 created in round 29 by route 38.
 - 2026-10-10 checked by round 29 route 39 (`attacks/round29-depth/39-referee-38.md` §S1363): well posed after fixes. Statement: quantifier added (old "Fix $k\ge3$. (a)", new "Fix $k\ge3$ and $\epsilon>0$. (a)"). Description: (b) is equivalent to the layer-$k$ bound $\chi(D^n_k)>n^{2+\epsilon}$ (vacuous by [[S0620]]), "contradicts S0620 and gives" replaced by "would give the goal through [[S0623]]"; chain claim ($\{0\}\cup\{\pm2^{-j}\}$ coordinates, $\min|b|=2^{-(M+2)/4}$, every basis of depth $\ge2L+2$ by [[S0663]]) confirmed from `03-catch-up.md` Step 2. S0004 added to `uses`, S0623 to `related`. Status stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

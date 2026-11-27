@@ -4,7 +4,7 @@ aliases: [S0182]
 kind: theorem
 title: e_min of the mod-4 indicator 1_{|x| = 1 mod 4} is 2 for n >= 7 and 0 for n <= 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100, S0180, S0181]
@@ -36,3 +36,4 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0182). Exact che
 - 2026-10-10 refereed Correct by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): isotropy bound, counting for $n\ge7$, the $n\le6$ decompositions and $m(S_7)=2$ re-derived and checked exactly. Statement unchanged. Status set to refereed.
 - 2026-10-30 Edge S0110 dropped: the proof uses S0180, S0181 and route 05 Lemma 3.0 only; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Correct. $\chi=2$, the $n=7$ flat bound $m(S_7)\le2$, the count for $n\ge8$ and the four explicit decompositions for $n=3,\dots,6$ all re-checked by hand. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

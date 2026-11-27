@@ -4,7 +4,7 @@ aliases: [S33123]
 kind: conjecture
 title: W-mass stability at bounded excess - families spanning W_m with at most m/2 + K stabilizer states have sum of 2^(-support dimension) tending to infinity
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -34,3 +34,4 @@ The bounded-excess mass form of $W$-stability. [[S32865]] implies it, since $\be
 
 - 2026-11-21 created in round 52 by line 13.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

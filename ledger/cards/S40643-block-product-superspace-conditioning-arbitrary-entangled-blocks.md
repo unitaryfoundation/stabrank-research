@@ -4,7 +4,7 @@ aliases: [S40643]
 kind: theorem
 title: Block-product superspace conditioning - spans of s full-support block-product phases in local codes of dimension D_loc satisfy tau <= 2 s (1 + (D_loc - 1) N_0)^m
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S3505, S4544, S4545, S4547]
@@ -37,3 +37,4 @@ Proof idea: every stabilizer code $\mathcal C_j$ containing a full-support phase
 ## History
 
 - 2026-11-25 created in round 62 by line 07.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

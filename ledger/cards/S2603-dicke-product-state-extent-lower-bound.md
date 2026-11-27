@@ -14,7 +14,7 @@ related: [S0023, S0045, S0338, S0351, S0622, S1125]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-3, scripts/round31_argon_audit.py]
 referees: [attacks/round36-referee/referee-N68.md]
 superseded_by:
-tags: [dicke, stabilizer-extent, stabilizer-fidelity, product-state-witness, magic-angle, sinha-lovitz]
+tags: [Dicke, stabilizer-extent, stabilizer-fidelity, product-state-witness, magic-angle, sinha-lovitz]
 statement_sha: e8ccdd8c4f616fab
 ---
 

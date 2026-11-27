@@ -4,7 +4,7 @@ aliases: [S2680]
 kind: theorem
 title: Universal top-shell 3-layer modulo-varpi^3 congruence and 4-atom shell-multiplicity transition law off U_<=T*
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -45,3 +45,4 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Correct. (1.1) and the parity law are direct from the decomposition off $U$; the three transition cases match valuations 1, 2, $\infty$ of $\tau_1+\tau_2$. |
 - 2026-10-30 attacks/round36-referee/Z1-report.md: the theorem is direct from the decomposition off $U$ (attacks/round36-referee/referee-N07.md).
 - 2026-10-30 Round 36: uses trimmed per referee N07; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

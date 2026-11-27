@@ -4,7 +4,7 @@ aliases: [S39562]
 kind: proposition
 title: conversion barrier - a full-support representation of W_m^(x)J on the odd cosets at polynomial loss over chi forces subexponential fs(|0^n>); under an exponential E-form every optimal W-tower decomposition has a term of dimension O(J log m)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S0030, S0316, S39401, S39561]
@@ -37,3 +37,4 @@ Meaning for round 60: line 02's ratio $K_{\rm eff}/K$ cannot be polynomial at an
 
 - 2026-11-23 created in round 60 by line 05.
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/10-referee-05.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

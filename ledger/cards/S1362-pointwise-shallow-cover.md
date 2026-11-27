@@ -4,7 +4,7 @@ aliases: [S1362]
 kind: lemma
 title: pointwise shallow cover - every support point of a 0/1 target lies on a piece with |b| >= 1/mu(y); dyadic pieces there have depth <= 2 log2 mu(y)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0100, S1361]
@@ -36,3 +36,4 @@ Triangle inequality at $y$, the product formula, and $|A\cap\Lambda_k|\le D_k(\d
 
 - 2026-10-10 created in round 29 by route 38.
 - 2026-10-10 refereed Correct by round 29 route 39 (`attacks/round29-depth/39-referee-38.md` §S1362: triangle inequality, product formula, and $|A\cap\Lambda_k|\le D_k(\dim A)$ via the identity evaluation matrix of the monomials $x^{\mathrm{supp}\,y}$ re-derived). S0004 added to `uses` ($\Lambda_k$). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

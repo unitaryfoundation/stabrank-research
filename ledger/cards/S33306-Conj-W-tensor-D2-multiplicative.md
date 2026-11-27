@@ -4,7 +4,7 @@ aliases: [S33306]
 kind: conjecture
 title: product law MW(1) - chi(W_a (x) D^b_2) >= c a chi(D^b_2) for all 1 <= a <= b (W times the second layer is multiplicative up to a constant)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -39,3 +39,4 @@ So, given S0338, MW(1) is equivalent to S0351, and MW(1) is necessary for the la
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

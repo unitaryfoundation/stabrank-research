@@ -4,7 +4,7 @@ aliases: [S35906]
 kind: question
 title: Q - wall removal (TS) - can every decomposition of W_m (x) W_m be traded, at constant cost and constant loss in m, for one in which every term of B-support dimension above m'^(1-kappa) has Schmidt exponent above that level plus log2 B_*(N) + log2(N+1)?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0004, S35900, S35903]
@@ -35,3 +35,4 @@ The smallest statement found in round 54 line 04 that would let the operator pic
 
 - 2026-11-22 created in round 54 by line 04.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

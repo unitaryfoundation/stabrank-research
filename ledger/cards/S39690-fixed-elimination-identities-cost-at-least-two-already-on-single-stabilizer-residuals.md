@@ -14,7 +14,7 @@ related: [S2301, S39482, S39483, S39692]
 proofs: [attacks/round60-skeleton-uncertainty/09-referee-03.md]
 referees: [attacks/round60-skeleton-uncertainty/12-referee-referee-cards.md]
 superseded_by:
-tags: [barrier, block-elimination, Pauli-postselection, Sinha-Lovitz, 2-design, NORM-BASED, round60]
+tags: [barrier, block-elimination, Pauli-postselection, sinha-lovitz, 2-design, NORM-BASED, round60]
 lean:
 statement_sha: 6ff3e4b887a72e32
 ---

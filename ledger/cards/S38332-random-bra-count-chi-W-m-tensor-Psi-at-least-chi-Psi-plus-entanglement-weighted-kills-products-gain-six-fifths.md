@@ -4,7 +4,7 @@ aliases: [S38332]
 kind: theorem
 title: random-bra count - every decomposition of W_m (x) Psi has K >= (1 - 40/m) chi(Psi) + (1/12) sum_t 2^(-r_t) over terms with r_t < m (r_t = entanglement with the W block); products give K >= (6/5)(1 - 40/m) chi(Psi); a gain below 1 + delta forces almost all terms to be entangled with the new block
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38331]
@@ -37,3 +37,4 @@ Generalized slice count: for every stabilizer bra $\sigma$ on $C$ with $\langle\
 
 - 2026-11-23 created in round 58 by line 03.
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/08-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S4573]
 kind: theorem
 title: The gadget is half tower, half norm form - an eight-phase relation from the Fourier expansion of majority on three bits
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S4492, S4532, S4571]
@@ -41,3 +41,4 @@ Seven terms instead of eight because $A$ and $\psi B$ share the constant. Both s
 
 - 2026-10-31 created in round 40 by agent M04.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U08.md`): Correct. $A=B$ is the common value table $-2,0,2,4$ at $z=0,1,2,3$. Items 1-3 are expansions, with the norm group from S4571(5); $I$ is $\gamma=1$ because the three roots sum to 1. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

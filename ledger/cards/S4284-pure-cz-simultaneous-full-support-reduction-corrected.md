@@ -4,7 +4,7 @@ aliases: [S4284]
 kind: theorem
 title: Pure-CZ simultaneous full-support reduction with isotropic dichotomy, Dicke clause under a span hypothesis
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S2320, S2322, S3500, S3502]
@@ -14,7 +14,7 @@ related: [S3501, S2321, S2323, S2545, S0001, S0004]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md, attacks/round36-referee/referee-N97.md]
 referees: [attacks/round36-referee/referee-N119.md]
 superseded_by:
-tags: [dicke, clifford, stabilizer-rank, walsh-hadamard, full-support, successor]
+tags: [Dicke, Clifford, stabilizer-rank, walsh-hadamard, full-support, successor]
 lean:
 statement_sha: be20a1fb274869c4
 ---
@@ -51,3 +51,4 @@ Proof. $D_BX^aD_B^\dagger\propto X^aZ^{Ba}$, so $2^t=\#\{[a,b]\in S_0:Ba=b\}$, a
 - 2026-10-31 created in round 36 by agent Y12 as the corrected form of S3501 (`attacks/round36-referee/Y12-report.md`).
 - 2026-10-31 Round 36: corrected form of S3501; see attacks/round36-referee/Y12-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N119.md`): Correct. $2^t=\#\{[a,b]\in S_0:Ba=b\}$, S3500, linearity of $f$, integrality; the added Dicke hypothesis makes the last sentence immediate. $n=1$ checked by hand. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

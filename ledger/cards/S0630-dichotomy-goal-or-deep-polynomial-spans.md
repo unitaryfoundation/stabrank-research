@@ -4,7 +4,7 @@ aliases: [S0630]
 kind: theorem
 title: dichotomy - either the goal holds or for all delta, eps > 0 infinitely many n carry a rank-attaining span of a 0/1 layer of dim < (4n)^(2+eps) with e_min >= n^(1-delta)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0585, S0620, S0629, S4180]
@@ -40,3 +40,4 @@ Proof: if 1 fails, [[S0629]] gives infinitely many $n$ with $\chi(D^n_k)<(4n)^{2
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §6: every quantifier of branch 2 checked, including that the $n$ of [[S0629]] depend on $\epsilon$ only and serve every admissible $k$; the diagonal sequence and the $\limsup$ clause re-derived; S0311 added to `related`). Status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ and $A_{01}(M)\le M\log_2M$ are used; see attacks/round36-referee/Y2-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

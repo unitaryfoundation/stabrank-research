@@ -14,7 +14,7 @@ related: [S0339, S37883, S37940, S40803, S40841, S41043, S41241, S41361]
 proofs: [attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md]
 referees: []
 superseded_by: S41520
-tags: [W-state, second-layer, third-layer, spread, connectivity, common-Pauli, calibration, barrier, construction, non-norm-based, round62]
+tags: [W-state, second-layer, third-layer, spread, connectivity, common-Pauli, calibration, barrier, construction, non-NORM-BASED, round62]
 lean:
 statement_sha: 9bb976a675405f69
 ---

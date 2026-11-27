@@ -4,7 +4,7 @@ aliases: [S40160]
 kind: theorem
 title: point extremality - peak, fidelity and the full-support, Clifford and Walsh extent ratios lie in [1, 2^n] with the point at the top, so every certificate built on them, Gram and lambda_min certificates included, certifies at most Q(ceil(log2 R(g))) <= Q(n) for every target on n bits
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S2302, S2303, S4460, S4483, S39980, S39981]
@@ -14,7 +14,7 @@ related: [S4461, S4455, S39063, S39982, S39984, S40161, S40162]
 proofs: [attacks/round61-gain/07-referee-03.md]
 referees: [attacks/round61-gain/09-referee-referee-cards.md]
 superseded_by:
-tags: [barrier, full-support, norm-based, uncertainty-principle, gram, conditioning, point-extremality, round61]
+tags: [barrier, full-support, NORM-BASED, uncertainty-principle, gram, conditioning, point-extremality, round61]
 lean:
 statement_sha: cd8bad6283ee52ed
 ---
@@ -47,3 +47,4 @@ Consequences.
 
 - 2026-11-23 created in round 61 by referee 07 (refereeing line 03).
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/09-referee-referee-cards.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

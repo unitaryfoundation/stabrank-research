@@ -4,7 +4,7 @@ aliases: [S33060]
 kind: lemma
 title: lifting lemmas - a stabilizer state of dimension d is 2 states of dimension d+1 or d+2; definition of ex_w(m) and the low-term count bound
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ Let $s$ be a stabilizer state on $m$ qubits with support of dimension $d$. (i) I
 
 - 2026-11-21 created in round 52 (wave 2) by line 11.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/23-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

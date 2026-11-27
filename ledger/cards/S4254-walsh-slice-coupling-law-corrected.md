@@ -4,7 +4,7 @@ aliases: [S4254]
 kind: lemma
 title: affine-linear Walsh slice coupling law for stabilizer ancilla lifts, normalised by sigma, with the Parseval dimension of U
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0373, S1680]
@@ -53,3 +53,4 @@ Proof. (1) $\mathrm{supp}\,\tilde s$ is a flat, and $\tilde s=\lambda i^\ell(-1)
 - 2026-10-31 created in round 36 by agent Y9 as the successor of S2180.
 - 2026-10-31 Created by Y9 as the successor of S2180. attacks/round36-referee/Y9-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N116.md`): Correct. Clause 1 by parametrising the support; $\sigma^{-1}$ normalisation gives $\mu_4$ entries; Parseval gives the sealed $\dim U$; $d=0$ gives $\sigma\in\mu_4$. Four test lifts match. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

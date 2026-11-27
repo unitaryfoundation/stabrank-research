@@ -4,7 +4,7 @@ aliases: [S3983]
 kind: lemma
 title: Residual phantom deletion in the pair-collapsed deep web and discrepancy drop-out
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2880]
@@ -14,7 +14,7 @@ related: [S3166, S3984, S3985]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-61]
 referees: [attacks/round36-referee/referee-N95.md]
 superseded_by:
-tags: [round35, dicke, pair-exchange, residual-phantom-cluster]
+tags: [round35, Dicke, pair-exchange, residual-phantom-cluster]
 lean:
 statement_sha: 34ab53d7bd009e1d
 ---
@@ -41,3 +41,4 @@ Route 44 Theorem 6.1(1), (2) first bullet, and proof. Checked by referee R18.
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of S3166(1), (2a).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N95.md`): Correct. Additivity of $r_P^{\mathrm{deep}}$ over disjoint $P$, the S2880(2) identity with $T_{\mathrm{deep}}(x)=T$ on the cell, and the definition of $\Delta_3$. S3160 is not needed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

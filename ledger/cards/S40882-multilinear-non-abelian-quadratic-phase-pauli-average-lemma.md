@@ -14,7 +14,7 @@ related: [S40644, S40760, S40883]
 proofs: [attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md]
 referees: [attacks/round62-dicke-beyond-32-25/16-referee-13.md]
 superseded_by:
-tags: [pauli-average, non-abelian, quadratic-form, clifford, extent, NORM-BASED, round62]
+tags: [pauli-average, non-abelian, quadratic-form, Clifford, extent, NORM-BASED, round62]
 lean:
 statement_sha: 44819fbe59ab7dfc
 ---

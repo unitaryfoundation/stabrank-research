@@ -4,7 +4,7 @@ aliases: [S39261]
 kind: conjecture
 title: Conj UTG - uniform capped tower growth - chi(W_m (x) Psi) >= min((1+delta) chi(Psi), m^(2+eps)) for every base Psi with chi(Psi) < m^(2+eps)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -54,3 +54,4 @@ Restatement checks.
 
 - 2026-11-23 created in round 59 by line 18 (uniformity in Psi).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S3180]
 kind: lemma
 title: Codimension-c subflat column-class partition, symmetry-dimension identity, and free-cone versus swap-class dichotomy
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2562, S2722, S2882]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-1]
 referees: [attacks/round35-repair/referee-R18.md]
-tags: [dicke, coordinate-subcube, column-classes, symmetry-subgroup, codimension-bound, round31]
+tags: [Dicke, coordinate-subcube, column-classes, symmetry-subgroup, codimension-bound, round31]
 statement_sha: 8336e74372eb090d
 ---
 
@@ -44,3 +44,4 @@ Proved in `attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.m
 - 2026-10-22 created in round 31 wave 3 by Agent 45.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R18.md`): Correct. Linear algebra of $M_W$, the dimension identity, quotient code, and pigeonhole all verified line by line. |
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: not invoked; route 45 Lemma 1.1 is linear algebra of $M_W$ (R18), and the statement has no free-cone closure.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

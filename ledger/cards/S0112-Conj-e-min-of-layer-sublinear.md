@@ -4,7 +4,7 @@ aliases: [S0112]
 kind: conjecture
 title: Conj 10.7a for e_min: e_min(1_{Lambda_5}) <= C M^theta, theta < 3/10, M = chi(D^n_5)
 status: stated
-priority: high
+priority: parked
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0100, S0041, S0001]
@@ -31,3 +31,4 @@ The exchange reading of Conj 10.7a ([[S0056]]): the deep chain ([[S0055]]) refut
 ## History
 
 - 2026-10-02 created in round 25 by agent 01.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

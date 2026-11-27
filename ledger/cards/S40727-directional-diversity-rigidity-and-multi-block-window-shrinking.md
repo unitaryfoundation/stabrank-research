@@ -4,7 +4,7 @@ aliases: [S40727]
 kind: theorem
 title: directional-diversity rigidity and multi-block window shrinking - non-NORM-BASED D_B^avg > ell m / 4300 at all stalls (even above m^(2+eps)) and NORM-BASED D_B^* >= (ell m)^2 K^(-1/2-o(1)) lifting S40523 and S40447 to 4/(3 - 2 alpha) (partly NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S35500, S35821, S36660, S37700, S40523, S40720, S40721, S40722, S40723]
@@ -42,3 +42,4 @@ Weaponizes symmetric directional closure ([[S40721]]–[[S40723]]) and Half-Set 
 ## History
 
 - 2026-11-25 created in round 62 (wave 2) by line 09.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

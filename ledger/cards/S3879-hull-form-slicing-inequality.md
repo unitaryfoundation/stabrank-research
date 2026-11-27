@@ -4,7 +4,7 @@ aliases: [S3879]
 kind: theorem
 title: hull-form layer slicing inequality off high parity hulls
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3000, S3870, S3878]
@@ -43,3 +43,4 @@ W2-E-note section 9. Route 26 Theorem 3.1(2), proof line 198. `attacks/round24-k
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2802(2), (3).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R29.md`): Correct. $F_*(T,a)\subseteq A_{T,a}$ gives $\mathrm{Ov}_3^{\mathrm{amb\text{-}lo}}\subseteq\mathrm{Ov}_3^{\mathrm{lo}}$, so S3000(3) applies to any $E_3,E_4$. Second display: maximal hulls and $h_F(k)\le D_k(T_*)$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

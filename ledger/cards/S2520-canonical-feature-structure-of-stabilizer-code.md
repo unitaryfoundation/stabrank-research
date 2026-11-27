@@ -14,7 +14,7 @@ related: [S1425, S1481, S1483, S1700, S2521, S3813]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: []
 superseded_by: S3814
-tags: [approximate-degree, stabilizer-codes, quadratic-forms, feature-clustering, Sinha-Lovitz, round31]
+tags: [approximate-degree, stabilizer-codes, quadratic-forms, feature-clustering, sinha-lovitz, round31]
 lean:
 statement_sha: 0d4664b338c7ace3
 ---

@@ -4,7 +4,7 @@ aliases: [S35970]
 kind: proposition
 title: BM fails for every r >= 1 - a three-term lifted padding vanishes on the whole support of a D-dimensional term while each signed Pauli of X-weight at least 3 fixing that term fixes at most one other term
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001]
@@ -37,3 +37,4 @@ Mechanism: both halves are aligned with $t$ along the same $X$-parts ($\dim\math
 
 - 2026-11-22 created in round 54 by referee A of line 02 (file 06).
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

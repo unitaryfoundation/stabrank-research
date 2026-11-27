@@ -4,7 +4,7 @@ aliases: [S1721]
 kind: proposition
 title: phased division lemma at multiplicity at most 3 - the unit part is an exact 2-cover, cost (3n/2+5)K plus the bipartization number of its cover graph
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0820, S0986, S0988, S1720]
@@ -44,3 +44,4 @@ Reading: the phased division lemma holds at multiplicity $\le3$ in the weak (qua
 
   `scripts/r30_06_check.py 5 10 3 1` and `6 6 2 7` were re-run. Description fix (Statement unchanged): "In general the linear form is equivalent, up to the factor $2$ and linear terms, to the combinatorial Question [[S1725]] ... (the multiplicity-$2$ case of [[S0989]])" was replaced by the sandwich. The integral-rank form of S1725 implies the linear form, which implies only the shadow form with $2P$. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. Parity gives $c_I\in\{0,2\}$; cut identity gives $|I|+\beta$; the counts add to $(3\lfloor n/2\rfloor+5)K+\beta$; converse is S0988 with $e_2=\mathbf 1_U$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

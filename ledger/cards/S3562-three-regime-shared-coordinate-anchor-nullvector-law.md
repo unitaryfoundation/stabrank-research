@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3563, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
-tags: [dicke, three-regime, shifted-cone, coordinate-pinning, anchor-difference, nullvector, round32, krypton]
+tags: [Dicke, three-regime, shifted-cone, coordinate-pinning, anchor-difference, nullvector, round32, krypton]
 superseded_by: S4282
 statement_sha: 5e3271317ab6e5d8
 ---

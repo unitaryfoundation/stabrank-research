@@ -4,7 +4,7 @@ aliases: [S41573]
 kind: proposition
 title: the spectral rank bound S41568 is vacuous on symmetric states - tripartite rank at most (n/3+1)^2 and binom(k+2,2) for D^n_k, so the bound is below 1 for n >= 18
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0004, S0300, S41561, S41568, S41572]
@@ -34,3 +34,4 @@ Reading. The Liu–Zhou bound never touches a Dicke state, and never touches $T^
 ## History
 
 - 2026-11-26 created; the carding agent's own observation, not refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

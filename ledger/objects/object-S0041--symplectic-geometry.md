@@ -6,10 +6,10 @@ The 19 cards of [[object-S0041]] tagged `symplectic-geometry` (case ignored), by
 
 ## Refereed (4)
 
-- [[S3683-leader-pair-cell-overlap-forcing|S3683]] **refereed** Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank (theorem, priority high, inherited)
-- [[S3684-leader-pair-cell-isotropy-converse|S3684]] **refereed** Almost pure leader-pair m-cells are isotropic with codimension at least r_12 (theorem, inherited)
-- [[S3687-type4-ov5-forcing|S3687]] **refereed** Forcing into U or Ov_5 on Type 4 cells of positive quartet rank (theorem, inherited)
-- [[S4364-leafwise-affine-leader-pair-lock|S4364]] **refereed** Leafwise affine form of the leader-pair lock on a maximal isotropic foliation (theorem, inherited)
+- [[S3683-leader-pair-cell-overlap-forcing|S3683]] **refereed** Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank (theorem, priority archived, inherited)
+- [[S3684-leader-pair-cell-isotropy-converse|S3684]] **refereed** Almost pure leader-pair m-cells are isotropic with codimension at least r_12 (theorem, priority archived, inherited)
+- [[S3687-type4-ov5-forcing|S3687]] **refereed** Forcing into U or Ov_5 on Type 4 cells of positive quartet rank (theorem, priority archived, inherited)
+- [[S4364-leafwise-affine-leader-pair-lock|S4364]] **refereed** Leafwise affine form of the leader-pair lock on a maximal isotropic foliation (theorem, priority archived, inherited)
 
 ## Refuted: do not state these again (13)
 

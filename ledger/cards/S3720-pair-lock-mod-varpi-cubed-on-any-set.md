@@ -4,7 +4,7 @@ aliases: [S3720]
 kind: lemma
 title: a pair of equal-valuation terms cancelling mod varpi^3 on a set has constant phase ratio on that set
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2342]
@@ -35,3 +35,4 @@ Successor of clause (3) of [[S3521]]. Two things were wrong with that clause. At
 
 - 2026-10-30 created in round 35 by agent succ-14.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Correct. Divide by $\tau_2(x)$, multiply by $\varpi^e$; $\chi(x)\equiv-\alpha_2/\alpha_1$ mod $\varpi^3$; $\mu_4$ injects; last clause is the identity. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

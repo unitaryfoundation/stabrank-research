@@ -4,7 +4,7 @@ aliases: [S0682]
 kind: proposition
 title: Pauli symmetries buy qubits: a_max(V) <= 2 r_X + a*(n - r) for an abelian Pauli stabilizer of rank r
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0563, S0680, S0373, S0100]
@@ -39,3 +39,4 @@ Referee note (route 14): the normalisation of the remaining generators is: with 
 
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 refereed Correct by round 29 route 14 (`attacks/round29-depth/14-referee-04.md` S0682: both cases of the induction, the lattice isomorphism $V_+\cong\pi_0V_+$, rank and $X$-rank bookkeeping of the residual group re-derived). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

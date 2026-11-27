@@ -4,7 +4,7 @@ aliases: [S2724]
 kind: theorem
 status: refereed
 priority: high
-tags: [dicke, outside-layer-pinning, residue-field-parity, origin-containing, shifted-cone, kraft-sum-rule]
+tags: [Dicke, outside-layer-pinning, residue-field-parity, origin-containing, shifted-cone, kraft-sum-rule]
 uses: [S2140, S2240, S2400, S2560, S2720, S2721]
 related: [S2149, S2401, S2568, S2725, S2726, S2727]
 created: 2026-10-22

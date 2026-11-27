@@ -4,7 +4,7 @@ aliases: [S4070]
 kind: lemma
 title: Real and imaginary parts decouple on a mod-2 fibre of a single flat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2462]
@@ -40,3 +40,4 @@ Proof. S2462(1) gives $t(x_a+z)=(N_{F_a}^{\mathbb R}D_ac)(z)$. The matrix $N_{F_
 
 - 2026-10-30 created in round 35 by agent W3-E, successor of S2900(1), (2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. $t(x_a+z)=(N^{\mathbb R}D_ac)(z)$ with $N^{\mathbb R}$ real, and $R=\mathbb Z_{(2)}[i]$; the sign rules are $\tau_l(x_a)=i^{a_l}s_l(a)$. Route 31 Lemma 1.1(1),(2). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

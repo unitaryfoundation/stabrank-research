@@ -4,7 +4,7 @@ aliases: [S3923]
 kind: lemma
 title: Explicit third-piece phase constants eta at gap 1 and gap 2 under varpi^3 normalization
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2342, S3750]
@@ -44,3 +44,4 @@ Use: S3924.
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3081 clause 2.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. All three evaluations of $\eta$ recomputed; agree with E1 and with $u=(1,-1+2i,1)$, $e=(4,4,3)$ by direct calculation. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

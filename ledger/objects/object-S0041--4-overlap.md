@@ -6,24 +6,24 @@ The 32 cards of [[object-S0041]] tagged `4-overlap` (case ignored), by effective
 
 ## Open: conjectures and questions (1)
 
-- [[S3910-conj-k7-stratified-ov4-hilbert-subcompleteness|S3910]] **open** Fixed k = 7 stratified 4-overlap subcompleteness in Hilbert form (conjecture, priority high)
+- [[S3910-conj-k7-stratified-ov4-hilbert-subcompleteness|S3910]] **open** Fixed k = 7 stratified 4-overlap subcompleteness in Hilbert form (conjecture, priority parked)
 
 ## Proved, not refereed (1)
 
-- [[S3561-comp-ambient-subflat-zero-crosstalk-m3-m4|S3561]] **proved** Numerical verification of ambient relative-phase subflat zero-crosstalk identity for 3-cells and 4-cells on n = 7..10 (computation, inherited)
+- [[S3561-comp-ambient-subflat-zero-crosstalk-m3-m4|S3561]] **proved** Numerical verification of ambient relative-phase subflat zero-crosstalk identity for 3-cells and 4-cells on n = 7..10 (computation, priority archived, inherited)
 
 ## Refereed (10)
 
-- [[S2665-stratified-inter-shell-transfer-inclusion-in-ov3|S2665]] **refereed** Stratified inter-shell transfer inclusion E_{e_sh+2} subseteq Ov_3(H_deep) \\ U_<=T* and shell decomposition (theorem, priority high)
-- [[S3569-jump-4cell-covering-number-at-most-n-to-ceil-k-over-4|S3569]] **refereed** jump 4-cell covering number J_k(n, delta) is O(log(1/delta) n^ceil(k/4)); J_7 = O(n^2 log(1/delta)), so the answer to S3568 is no (theorem, priority high)
-- [[S3682-type-2plus2-top-pair-lock-at-depth-esh-plus-3|S3682]] **refereed** Type 2+2 top-pair lock at depth e_sh + 3 (theorem, priority high, inherited)
-- [[S3685-type-2plus2-delta1-coefficient-bit-lock|S3685]] **refereed** Type 2+2 gap-one secondary lock by the coefficient bit at e_3 >= e_sh + 3 (theorem, inherited)
-- [[S3686-type4-pairing-lock|S3686]] **refereed** Type 4 pairing lock at depth e_sh + 3 (theorem, inherited)
-- [[S3687-type4-ov5-forcing|S3687]] **refereed** Forcing into U or Ov_5 on Type 4 cells of positive quartet rank (theorem, inherited)
-- [[S3691-exact-phase-identity-gap1-type-2plus2-branch2|S3691]] **refereed** Exact Z[i] phase identity on branch 2 of gap-1 type 2+2 cells at depth e_sh+5 (theorem, inherited)
-- [[S3692-exact-phase-identity-linked-type-2plus1plus1|S3692]] **refereed** Exact Z[i] phase identity on coefficient-linked type 2+1+1 cells (theorem, inherited)
-- [[S3908-k7-slicing-on-depth-at-least-3-with-ov4-residual|S3908]] **refereed** Layer slicing at k = 7 on pieces of depth at least 3 with the 4-overlap residual (theorem, priority high)
-- [[S3911-s3910-implies-s0622-and-goal|S3911]] **refereed** S3910 implies chi(D^n_7) >= c (n / log n)^(7/3), hence S0622 and S0023 (theorem, priority high)
+- [[S2665-stratified-inter-shell-transfer-inclusion-in-ov3|S2665]] **refereed** Stratified inter-shell transfer inclusion E_{e_sh+2} subseteq Ov_3(H_deep) \\ U_<=T* and shell decomposition (theorem, priority archived)
+- [[S3569-jump-4cell-covering-number-at-most-n-to-ceil-k-over-4|S3569]] **refereed** jump 4-cell covering number J_k(n, delta) is O(log(1/delta) n^ceil(k/4)); J_7 = O(n^2 log(1/delta)), so the answer to S3568 is no (theorem, priority archived)
+- [[S3682-type-2plus2-top-pair-lock-at-depth-esh-plus-3|S3682]] **refereed** Type 2+2 top-pair lock at depth e_sh + 3 (theorem, priority archived, inherited)
+- [[S3685-type-2plus2-delta1-coefficient-bit-lock|S3685]] **refereed** Type 2+2 gap-one secondary lock by the coefficient bit at e_3 >= e_sh + 3 (theorem, priority archived, inherited)
+- [[S3686-type4-pairing-lock|S3686]] **refereed** Type 4 pairing lock at depth e_sh + 3 (theorem, priority archived, inherited)
+- [[S3687-type4-ov5-forcing|S3687]] **refereed** Forcing into U or Ov_5 on Type 4 cells of positive quartet rank (theorem, priority archived, inherited)
+- [[S3691-exact-phase-identity-gap1-type-2plus2-branch2|S3691]] **refereed** Exact Z[i] phase identity on branch 2 of gap-1 type 2+2 cells at depth e_sh+5 (theorem, priority archived, inherited)
+- [[S3692-exact-phase-identity-linked-type-2plus1plus1|S3692]] **refereed** Exact Z[i] phase identity on coefficient-linked type 2+1+1 cells (theorem, priority archived, inherited)
+- [[S3908-k7-slicing-on-depth-at-least-3-with-ov4-residual|S3908]] **refereed** Layer slicing at k = 7 on pieces of depth at least 3 with the 4-overlap residual (theorem, priority archived)
+- [[S3911-s3910-implies-s0622-and-goal|S3911]] **refereed** S3910 implies chi(D^n_7) >= c (n / log n)^(7/3), hence S0622 and S0023 (theorem, priority archived)
 
 ## Refuted: do not state these again (13)
 

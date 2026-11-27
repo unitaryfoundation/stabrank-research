@@ -4,7 +4,7 @@ aliases: [S1966]
 kind: question
 title: is block composition multiplicative up to constants, chi(F o g) >= c chi(F) chi^pm(g), or at least chi(F o g) >= chi(F)^a chi^pm(g) with a > 0 - the form S1425 needs along composition towers
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S1960, S1964]
@@ -31,3 +31,4 @@ In the notation of [[S1486]]: (M) is there an absolute $c>0$ with $\chi(F\circ g
 ## History
 
 - 2026-10-10 created in round 30 by route 18.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S35350]
 kind: theorem
 title: reduction - PG_2 (S_2(K) <= C K^beta with beta < 2) implies chi(D^n_2) >= c n^(2/beta), the milestone S1125
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S35345]
@@ -35,3 +35,4 @@ $\delta_{n,2}$ is supported on the weight-$2$ layer with $\binom n2\ge n^2/3$ po
 
 - 2026-11-22 created in round 53 by line 04.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/06-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): [[S35347]] is deprecated, so this reduction no longer bears on an open card.

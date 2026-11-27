@@ -4,7 +4,7 @@ aliases: [S33427]
 kind: theorem
 title: MW(1) (S33306) and S0338 (c*_2 > 0) together imply S0351 (c*_3 > 0)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0301, S0309, S33285]
@@ -35,3 +35,4 @@ Reduction card for the second fact stated without a card in the Description of S
 
 - 2026-11-21 created in round 52 by referee line 25 (fix card for line 15).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

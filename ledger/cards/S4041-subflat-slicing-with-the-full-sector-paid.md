@@ -4,7 +4,7 @@ aliases: [S4041]
 kind: theorem
 title: Subflat slicing with the full-support sector paid at one low flat per rank
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0047, S0100, S2880, S3783, S3797]
@@ -14,7 +14,7 @@ related: [S2883, S3798, S3881, S3882, S3885, S4043, S4044, S4045]
 proofs: [attacks/round35-repair/W3-B-note.md#sec-1, attacks/round35-repair/referee-X2.md, attacks/round35-repair/W2-A-note.md#sec-11]
 referees: [attacks/round36-referee/referee-N15.md]
 superseded_by:
-tags: [round35, dicke, subflat-closure, full-support-absorption, ax-mceliece]
+tags: [round35, Dicke, subflat-closure, full-support-absorption, ax-mceliece]
 lean:
 statement_sha: 5b66b43c29d4f9b4
 ---
@@ -48,3 +48,4 @@ Clause (2) needs no expansion hypothesis, unlike S3798. The cost-free forms are 
 
 - 2026-10-30 created in round 35 by agent W3-B, from the repair in `attacks/round35-repair/referee-X2.md`. New; not refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. Nakayama basis, $I_{\mathrm{hi}}/I_{\mathrm{lo}}$ split, S3783 at $a=a_N$, all margins $\ge3$. The S2880 transfer to $F$ re-derived pointwise. $L(F)$ and the full sector are disjoint, so $\lvert L(F)\rvert+\rho\le M$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

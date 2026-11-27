@@ -4,7 +4,7 @@ aliases: [S39944]
 kind: proposition
 title: weight-window cap - W_m equals a combination of 4 binom(m, <=R) phases off the weights 4R+5, 4R+9, ...; FSW must read weight >= 13, and FSW and GAIN are statements about a function supported on weights >= 13
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S39941, S4488, S39401, S2303]
@@ -46,3 +46,4 @@ Tests: $R=0$ is the calibration $f_4=W_m$ on weights $\le4$; $m=4$ gives $\mathr
 
 - 2026-11-23 created in round 61 by line 02.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/06-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

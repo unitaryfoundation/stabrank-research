@@ -4,7 +4,7 @@ aliases: [S4153]
 kind: theorem
 title: Fixed-k outside-layer 4-overlap protrusion versus isotropy dimension drop on 3-cells with the corrected range of c
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S2860, S4090, S4152]
@@ -52,3 +52,4 @@ Route 29 Theorem 3.1, whose proof sees the case $c = r_{12}$ but whose sealed te
 - 2026-10-30 created in round 36 by agent Z8 as the successor of S2862.
 - 2026-10-30 Created as successor of S2862: second alternative widened to $c<r_{12}+\gamma$, which closes the dichotomy; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N81.md`): Correct. Alternatives exhaustive by construction. The case $c=r_{12}$, $\gamma=1$ checks in both sub-cases; all constants and the pigeonhole on $l_4$ check. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

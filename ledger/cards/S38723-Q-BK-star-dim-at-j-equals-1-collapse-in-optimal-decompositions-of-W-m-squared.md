@@ -4,7 +4,7 @@ aliases: [S38723]
 kind: question
 title: Q BK*-dim at j = 1 - does some optimal decomposition of W_m (x) W_m lose a fixed fraction of its span dimension under a stabilizer-preserving map whose image has rank >= ceil(m/2)? a negative answer refutes BK* although TG-prime holds at j = 1
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S0030]
@@ -46,3 +46,4 @@ Restatement checks: (1) not TG$'$ at $j=1$ (that is S37385); (2) not vacuous ($T
 
 - 2026-11-23 created in round 59 by line 04 (calibration and adversary).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

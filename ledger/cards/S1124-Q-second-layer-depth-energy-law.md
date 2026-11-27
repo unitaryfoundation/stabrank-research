@@ -4,7 +4,7 @@ aliases: [S1124]
 kind: question
 title: Q - energy law at the second layer - is sum_l delta_l^2 <= C n^alpha M^(1+theta) with alpha + theta < 1 for some decomposition inside every optimal span of 1_{Lambda_2}
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S1121]
@@ -46,3 +46,4 @@ A no requires optimal spans in which more than $M^{2-\alpha'}$ units of squared 
 
 - 2026-10-10 created in round 29 by route 26.
 - 2026-10-10 checked by round 29 route 28 (`attacks/round29-depth/28-referee-26.md` §4, §5). The Statement is correct as a target-specific question. Description fixed before first build: the outdated "sign chains have $a_{\max}\le6$" is replaced by the two-strand-chain energy (S0663), and the S0726 bullet is corrected; `related`: S0631 (deprecated) replaced by S0630, += S0663, S0664. Status stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

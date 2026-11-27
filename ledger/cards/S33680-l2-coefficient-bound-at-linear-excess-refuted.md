@@ -4,7 +4,7 @@ aliases: [S33680]
 kind: theorem
 title: refutation of S33538 - at linear excess, decompositions of W_m can force unbounded l2 coefficient mass while keeping linearly many dimension-1 terms
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S4532]
@@ -14,7 +14,7 @@ related: [S33538, S33536, S33537, S33531, S33122, S0039]
 proofs: [attacks/round52-first-rungs/35-referee-30.md]
 referees: []
 superseded_by:
-tags: [W-state, norm-based, counterexample, stability]
+tags: [W-state, NORM-BASED, counterexample, stability]
 lean:
 statement_sha: 851a78c123af79d2
 ---
@@ -37,3 +37,4 @@ The set is minimal, hence linearly independent, so the representation is unique.
 
 - 2026-11-22 created in round 52 (wave 3) by referee line 35 (check of line 30).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

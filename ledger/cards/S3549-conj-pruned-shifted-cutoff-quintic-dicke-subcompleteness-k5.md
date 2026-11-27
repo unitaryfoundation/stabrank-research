@@ -13,7 +13,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3550, S3221, S3743]
 proofs: []
 referees: []
-tags: [conjecture, dicke, quintic-dicke, deep-shadow, shifted-cutoff, s0045]
+tags: [conjecture, Dicke, quintic-dicke, deep-shadow, shifted-cutoff, s0045]
 superseded_by: S2149
 statement_sha: ddb1896150d5378f
 ---

@@ -8,7 +8,7 @@ status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N03.md]
 round: attacks/round31-argon
 agent: 04
-tags: [dicke, second-layer, third-layer, affine-plane-protrusion, hypergraph]
+tags: [Dicke, second-layer, third-layer, affine-plane-protrusion, hypergraph]
 uses: [S2240, S2241, S4100]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 date: 2026-10-22

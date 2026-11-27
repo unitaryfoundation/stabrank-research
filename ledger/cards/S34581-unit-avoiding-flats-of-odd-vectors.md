@@ -4,7 +4,7 @@ aliases: [S34581]
 kind: lemma
 title: unit-avoiding flats of the odd vectors are the zero sets of full-support subspaces not containing the all-ones vector; codimension 2 ones are the 3-partition flats
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S34342]
@@ -35,3 +35,4 @@ Equivalently $B=\{y\in O_\mu:\sum_jy_jw_j=0\}$ for a labelling $w:[\mu]\to\mathb
 
 - 2026-11-22 created in round 52 by line 63.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/70-referee-63.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

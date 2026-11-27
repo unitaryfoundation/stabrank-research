@@ -4,8 +4,8 @@ title: Top-degree principal-minor varpi-adic clearing obstruction for Walsh Dick
 kind: theorem
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N110.md]
-priority: high
-tags: [dicke, 2-adic, stabilizer-rank, walsh-hadamard, full-support]
+priority: archived
+tags: [Dicke, 2-adic, stabilizer-rank, walsh-hadamard, full-support]
 uses: [S3502, S3506, S4285]
 related: [S1481, S2107, S2545, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
@@ -34,3 +34,4 @@ Apply the non-Archimedean ultrametric valuation $v_\varpi$ on $\mathbb{Z}[i]$ to
 - 2026-10-29 spurious `uses` entries removed: S0420, S2323 (referee review: not used by the proof).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N110.md`): Minor. All three clauses follow from the ultrametric on the S3514 display and S3506(3). Only slip: $D_{\mathrm{fs}}(M')$ is defined in no card; that hypothesis is unused and need only be read as $\alpha\ne0$. |
 - 2026-10-31 Round 36: needs only the display and valuations of S3514(2), unchanged in S4285; re-pointed; attacks/round36-referee/Y12-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

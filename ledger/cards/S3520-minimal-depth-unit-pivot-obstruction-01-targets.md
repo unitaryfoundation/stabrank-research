@@ -3,6 +3,7 @@ id: S3520
 slug: minimal-depth-unit-pivot-obstruction-and-zero-discrepancy-prohibition-01-targets
 kind: theorem
 status: refereed
+priority: archived
 round: 32
 agent: 14-loopy-poset-01-depth-s0925-and-lifts-s1322
 tags: ["01-depth", "unit-pivot-shift", "loopy-hypergraph", "shell-subtraction", "minimal-depth"]
@@ -35,3 +36,4 @@ By `S2640`, on any 2-cell $\Omega_{\{l_1, l_2\}}$ at shell $e \ge 3$, $c_{l_1}s_
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: its proof redoes the S2506(2) argument in place and does not cite it as a step.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N74.md`): Minor. Every cell checked by (P) and (F): clause 2 holds for any basis, minimality unused. Repairs: "each coefficient" must exclude $v_\varpi(c_l)>0$; the route never derives "no cell with $|T\cap\mathcal C|=1$". |
 - 2026-10-31 Per attacks/round36-referee/referee-N74.md, the normal form $\alpha=u+\varpi^3\beta$ is S2342(1), which S2640 assumes without stating; S2505 and S2507 are never invoked.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

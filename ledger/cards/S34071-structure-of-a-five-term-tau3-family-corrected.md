@@ -4,7 +4,7 @@ aliases: [S34071]
 kind: proposition
 title: corrected S33923 - a five-term family for h (x) C[F_2^2 minus 0] would have no P'-local X-stabilizers, no stabilizer state that is a product across L|P', terms over five distinct points of P(V/U), and at least four maximally entangled terms, any three with M_3 - a M_1 - b M_2 = h f^T
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0316, S0317, S0326, S33120, S33460, S33623, S33920, S34070]
@@ -33,3 +33,4 @@ Successor of [[S33923]]. That card's clause "$V$ contains no product state" is f
 
 - 2026-11-22 created by referee line 48 of round 52 as the corrected successor of S33923 (wording of (F3)). S33923 should get `superseded_by: S34071`.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S39781]
 kind: theorem
 title: TG-prime with cap exponent eps'' implies TG with any eps < eps'' (same delta, m0 raised to (1+delta)^(1/(eps''-eps))); so TG (S38019) and TG-prime (S38190) are equivalent as existential conjectures
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004]
@@ -43,3 +43,4 @@ so the minimum in S38190 is $(1+\delta)g_j$, and S38190 gives $\chi(W_m^{\otimes
 
 - 2026-11-23 created in round 60 by referee 12 (second check of the wave-1 referee cards).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

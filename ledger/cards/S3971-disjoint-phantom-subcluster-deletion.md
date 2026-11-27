@@ -14,7 +14,7 @@ related: [S3160, S2622]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-12]
 referees: [attacks/round36-referee/referee-N17.md]
 superseded_by:
-tags: [round35, dicke, phantom-cluster, deletion]
+tags: [round35, Dicke, phantom-cluster, deletion]
 lean:
 statement_sha: 531f7d36178d8e25
 ---

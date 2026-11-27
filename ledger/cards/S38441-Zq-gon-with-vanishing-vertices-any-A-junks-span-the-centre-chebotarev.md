@@ -4,7 +4,7 @@ aliases: [S38441]
 kind: lemma
 title: Z_q-gons with vertices vanishing off A - the centre psi lies in the span of any |A| nontrivial junks (Chebotarev), so chi(psi) <= sum of any |A| junk ranks; 3-sum-free A has |A| <= (q+1)/3
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001]
@@ -37,3 +37,4 @@ Proof. Inversion gives $X^{(\beta)}=\sum_t\omega^{t\beta}\eta^{(t)}$, which is $
 
 - 2026-11-23 created in round 58 by the referee of line 04 (file 06).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

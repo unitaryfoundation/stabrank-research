@@ -4,7 +4,7 @@ aliases: [S35655]
 kind: proposition
 title: staircase lift - a stabilizer state equals its lift to any larger flat minus r aligned restrictions; local UD fails for independent and near-optimal decompositions
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S0030]
@@ -39,3 +39,4 @@ So the face-dimension target UD [[S35651]] fails for combinations vanishing on $
 
 - 2026-11-22 created in round 53 by line 13.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/16-referee-13.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

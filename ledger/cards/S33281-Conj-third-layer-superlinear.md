@@ -4,7 +4,7 @@ aliases: [S33281]
 kind: conjecture
 title: the third Dicke layer has superlinear exact rank - chi(D^n_3) >= n^(1+epsilon) for some epsilon > 0 and all large n
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -38,3 +38,4 @@ Reductions into it: [[S33282]] (from [[S1125]], by slicing), [[S33294]] (increme
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
 - 2026-11-24 settled but not closed. The Statement follows from [[S37385]], whose last clause gives $\chi(D^n_k)\ge n^{6/5-o(1)}$ for every fixed $k\ge2$, and also from [[S1125]] with [[S33282]]. The card is left as an open conjecture because the reduction [[S35751]] assumes it and concludes the open [[S35750]]: closing it means rewriting S35751 and deciding S35750 in the same change.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

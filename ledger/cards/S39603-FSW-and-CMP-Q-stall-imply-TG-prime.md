@@ -4,7 +4,7 @@ aliases: [S39603]
 kind: theorem
 title: reduction - FSW (S39600) and the Q-weighted stall compression CMP^Q_stall (S39602) imply TG-prime (S38190), hence the goal S0023 through S38191, with no AND or QUP hypothesis
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S4483, S39400, S39401, S39601]
@@ -46,3 +46,4 @@ Remarks.
 
 - 2026-11-23 created in round 60 by referee 06 (of line 01).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/11-referee-06-cards.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S33122]
 kind: conjecture
 title: W-mass stability (WM) - families spanning W_m with at most (1/2 + eps) m stabilizer states have sum of 2^(-support dimension) at least eta m
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -34,3 +34,4 @@ A mass form of $W$-stability: [[S32869]] implies it with $\eta=\beta2^{-w}$ ([[S
 
 - 2026-11-21 created in round 52 by line 13.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

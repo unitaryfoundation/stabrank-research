@@ -4,7 +4,7 @@ aliases: [S33531]
 kind: proposition
 title: l2 identity for W decompositions - m <= ||c||^2 sum |A_t cap E_m|^2 2^(-dim), so high-dimensional decompositions need large l2 coefficient mass and an l2 bound gives the mass form WM
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -14,7 +14,7 @@ related: [S33122, S33230, S33530, S33532, S33536]
 proofs: [attacks/round52-first-rungs/30-adaptive-w-stability.md]
 referees: [attacks/round52-first-rungs/35-referee-30.md]
 superseded_by:
-tags: [W-state, norm-based, Gram, stability]
+tags: [W-state, NORM-BASED, gram, stability]
 lean:
 statement_sha: e29929dde4248298
 ---
@@ -35,3 +35,4 @@ Proposition 2 of the route file. NORM-BASED. (i) is Cauchy–Schwarz on $1=\sum_
 
 - 2026-11-22 created in round 52 (wave 3) by line 30.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/35-referee-30.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

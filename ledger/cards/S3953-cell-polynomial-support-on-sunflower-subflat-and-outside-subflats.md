@@ -4,7 +4,7 @@ aliases: [S3953]
 kind: theorem
 title: Support of the cell polynomial on a sunflower subflat and on its codimension-2 outside subflats
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2303, S2620, S2621, S2822, S2824, S2841, S3360, S3950, S3951]
@@ -14,7 +14,7 @@ related: [S3122, S3365, S3954]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-31]
 referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
-tags: [round35, dicke, sunflower-subflat, maximal-monomial, kraft-inequality, sinha-lovitz]
+tags: [round35, Dicke, sunflower-subflat, maximal-monomial, kraft-inequality, sinha-lovitz]
 lean:
 statement_sha: ed1d02dc03c34525
 ---
@@ -41,3 +41,4 @@ Route 42 Theorem 3.1(1), (2), read with S3951 for $\rho_{l'}$ and S3950 for the 
 
 - 2026-10-30 created in round 35 by agent W2-I from clauses (1), (2) of S3122.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Correct. Both clauses rechecked: S2620(3) and S2303(2) on $F_p$ and $G$, S2621(1) for the covering, S3951 for $\rho_{l'}\ge2$, top monomial survives pinning, division by $2^{p-3}$ gives the display. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

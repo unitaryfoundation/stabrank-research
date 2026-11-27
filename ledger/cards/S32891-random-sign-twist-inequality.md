@@ -4,7 +4,7 @@ aliases: [S32891]
 kind: theorem
 title: random sign twist - |T| >= ceil(b/2) + (1/24) sum of 2^(-k_s) over the terms of T with two slices on the same support, for decompositions of psi_{3,b} over D(3,b)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0326, S0367, S0373, S32890]
@@ -35,3 +35,4 @@ Uses the twist-invariance of [[S0367]] ([[S32890]]) instead of fighting it. If t
 
 - 2026-11-21 created in round 52 by line 04 (adversary).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/08-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

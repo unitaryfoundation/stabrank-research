@@ -4,7 +4,7 @@ aliases: [S36721]
 kind: theorem
 title: reduction - gamma(a,b) >= ab/4 for all a, b (S0339) implies the robust padding statement S36515 with C = 4, through the trivial decomposition into ab computational basis states
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0004, S36514]
@@ -37,3 +37,4 @@ Meaning: S36515 is not independent of bounds on $\gamma$, as its own Description
 
 - 2026-11-22 created in round 55 by the referee of line 02 (file 08).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

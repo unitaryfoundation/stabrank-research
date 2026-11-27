@@ -4,6 +4,7 @@ aliases: [S0312]
 kind: theorem
 title: c*_1 = 1/2, c*_2 <= 3/16, c*_3 <= 1/12, c*_4 <= 9/256, c*_5 <= 1/64, c*_6 <= 27/4096
 status: refereed
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0309, S0310, S0030]
@@ -34,3 +35,4 @@ Note 6d, Theorem 3, and Note 6, Theorem 2. $c^*_1=1/2$ is the $W$ theorem ([[S00
 - 2026-10-05 `lean:` field added (partial): the two tiles as witnesses, `lean/Dicke/Layer/Tile16.lean` and `lean/Dicke/Layer/Tile36.lean` (rank exactly 3 each, edge counts 16 and 36, axioms audited in `lean/Dicke/Layer/Audit.lean`).
 - 2026-10-05 `lean:` field extended: the k = 4, 5, 6 records as joins of the tiles, `lean/Dicke/Layer/Records.lean` (edge counts and rank bounds, through the product inequality of `lean/Dicke/Layer/Product.lean`).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. Both tile identities recomputed weight by weight; edge counts 16, 36; ranks 3 by slices to $W_6$, $D^7_3$; the three products are right. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

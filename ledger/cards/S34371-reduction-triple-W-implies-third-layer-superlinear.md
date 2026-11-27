@@ -4,7 +4,7 @@ aliases: [S34371]
 kind: theorem
 title: reduction, chi(W_m^(x)3) >= m^(1+eps) implies chi(D^n_3) >= (n/3 - 1)^(1+eps), hence S33281
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S3796, S0314]
@@ -35,3 +35,4 @@ Replaces the proposed card S34139 of line 47, which concludes the duplicate ques
 
 - 2026-11-22 created in round 52 by referee line 56, as the re-pointed form of S34139 (line 47).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

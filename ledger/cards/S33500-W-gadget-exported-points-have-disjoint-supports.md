@@ -4,7 +4,7 @@ aliases: [S33500]
 kind: lemma
 title: exported points of a W-gadget have pairwise disjoint supports, so b <= s; restricting a coordinate of an exported point gives a gadget with the same number of terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0030, S0316, S33001]
@@ -35,3 +35,4 @@ Proof of (i): restrict the gadget identity to $x_i=0$ and pair the surviving exp
 
 - 2026-11-22 created in round 52 (wave 3) by line 29.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/34-referee-29.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

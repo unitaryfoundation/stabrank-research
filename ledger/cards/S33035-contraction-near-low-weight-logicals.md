@@ -4,7 +4,7 @@ aliases: [S33035]
 kind: theorem
 title: contraction trade-off - contracting m coordinates of R costs ceil(m/2) and charges 5/56 per term whose Schmidt rank drops; terms with >= 19 weight-one Z-logicals give slope above 1/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0030, S0373, S32800, S32803, S33033]
@@ -33,3 +33,4 @@ Theorem D, Lemma D1 and Corollary D2 of the route file (Section 2.3). $\Lambda$ 
 
 - 2026-11-21 created in round 52 (wave 2) by line 10.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/19-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S34340]
 kind: theorem
 title: singleton-class layer 2 at n = 6 - h_2(6) = 6, by five perfect-matching hulls and one point cleaner
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S33892, S34190]
@@ -37,3 +37,4 @@ The lower bound is [[S34190]] (even $n\ge6$). For the upper bound, $p_{j1}+p_{j2
 
 - 2026-11-22 created in round 52 by line 55.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/61-referee-55.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

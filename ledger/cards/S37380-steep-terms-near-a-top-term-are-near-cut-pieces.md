@@ -4,7 +4,7 @@ aliases: [S37380]
 kind: lemma
 title: steep terms near a larger term are near-cut pieces of it - if d_t - d_v = Delta and delta(t,v) = Delta + kappa then sigma_t(v) <= kappa+1, e_t(v) >= Delta, sigma_v(t) >= Delta + kappa/2, e_v(t) <= kappa/2 + 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S36780]
@@ -35,3 +35,4 @@ A term whose deficit relative to a larger overlapping term is almost its Lagrang
 
 - 2026-11-23 created in round 56 by line 04 (many centres).
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/11-referee-04a.md, attacks/round56-milestone/12-referee-04b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

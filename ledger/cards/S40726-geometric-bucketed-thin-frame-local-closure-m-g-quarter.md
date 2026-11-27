@@ -4,7 +4,7 @@ aliases: [S40726]
 kind: theorem
 title: geometric-bucketed thin-frame local closure - upgrades S40600 to m g^(1/4) for every nonzero Phi, raising bounded-junk-excess ceilings to 5/4 (layer 2) and 13/10 or 21/16 (layer 3) and extending unconditional pinning (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S2303, S35820, S35821, S36660, S36780, S37300, S37385, S37571, S37700, S37744, S37880, S40600, S40720]
@@ -44,3 +44,4 @@ Strictly upgrades [[S40600]] by replacing the global light-half bound $d_{\max}^
 ## History
 
 - 2026-11-25 created in round 62 (wave 2) by line 09.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

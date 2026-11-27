@@ -14,7 +14,7 @@ author: round31-argon-23
 uses: [S2242, S2401, S2403, S2560, S2562, S2566, S2568, S2740, S2741, S2742]
 related: [S2149, S2743]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, deep-2cell, deep-3cell, free-cone-dichotomy, reed-muller, kraft-sum-rule, round31]
+tags: [Dicke, deep-2-cell, deep-3-cell, free-cone-dichotomy, reed-muller, kraft-sum-rule, round31]
 superseded_by: S4132
 statement_sha: f1723b10cc8bc999
 ---

@@ -4,7 +4,7 @@ aliases: [S0988]
 kind: proposition
 title: halving obstruction - for a real F2-dependency of flats, chi_R of half the count is at least rho_2 of its second elementary symmetric function
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0820, S0821]
@@ -33,3 +33,4 @@ By Lucas, $(c/2)\bmod2$ is bit $1$ of $c$, i.e. $\binom c2\bmod2=e_2$; then [[S0
 - 2026-10-10 created in round 29 by route 19.
 - 2026-10-10 refereed Correct by round 29 route 32 (`attacks/round29-depth/32-referee-19.md`, S0988 section). Checks: the reduction mod $\varpi$ of the integer-valued $c/2$ is its reduction mod $2$; Lucas gives that this is $e_2$; S0821(ii) and (iii) apply to the integral vector $c/2$. The two-ladder remark was checked by `uv run --with numpy python scripts/r29_32_e2.py 10 1`: for $n=4..7$, $e_2$ of one ladder has degree $4$, and $e_2$ of two ladders of the same quadric has degree $\le3$. S0985 moved from `uses` to `related` (frontmatter only). Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. $2=-i\varpi^2$, Lucas $c/2\equiv\binom c2$ for even $c$, [[S0821]](ii),(iii); each clause one line. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

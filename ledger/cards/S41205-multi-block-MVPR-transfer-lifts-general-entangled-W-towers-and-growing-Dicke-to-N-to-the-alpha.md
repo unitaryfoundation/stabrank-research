@@ -4,7 +4,7 @@ aliases: [S41205]
 kind: theorem
 title: multi-block MVPR(alpha) transfer lifts general entangled W-towers past m^2 up to m^(2alpha - delta) and growing Dicke to n^(alpha - delta) for all alpha > 4/3 (NORM-BASED in b)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0314, S3796, S38018, S40447, S40923, S40927]
@@ -46,3 +46,4 @@ Because [[S40926]] is parameterized by $\alpha>\frac43$, `assumes`/`concludes` a
 ## History
 
 - 2026-11-25 created in round 62 by line 21 (wave 4).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

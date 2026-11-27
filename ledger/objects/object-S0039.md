@@ -12,28 +12,28 @@ A Clifford phase on $\mathbb F_2^h$ is a function $x\mapsto i^{q(x)}(-1)^{\ell(x
 
 - [[S0067-Q-single-flat-point-capture|S0067]] **open** single-flat point capture, Conj 47.1(eps) for eps < 1/2 (question)
 - [[S0137-Q-E6-and-kerdock-rigidity|S0137]] **open** Q: rigidity and a_max of the E(6) gadget minus one phase, and functional dependence inside Kerdock sets (question, priority parked)
-- [[S4583-Q-ten-sixteen-constant-weight-map|S4583]] **open** Q - is there a (10,m,16) map with m at most 24 (question, inherited)
-- [[S41208-Conj-FSQP-fourier-sparse-quadratic-phase-point-rank|S41208]] **open** Conj FSQP(alpha) - Fourier-sparse quadratic-phase point-rank lower bound on F_2^w (conjecture)
+- [[S4583-Q-ten-sixteen-constant-weight-map|S4583]] **open** Q - is there a (10,m,16) map with m at most 24 (question, priority parked, inherited)
+- [[S41208-Conj-FSQP-fourier-sparse-quadratic-phase-point-rank|S41208]] **open** Conj FSQP(alpha) - Fourier-sparse quadratic-phase point-rank lower bound on F_2^w (conjecture, priority parked)
 
 ## Proved, not refereed (5)
 
-- [[S39940-S4484-at-k-one-blocks-only-the-full-direct-sum|S39940]] **proved** S4484 at k=1 - only the pricing clause g <= chi(W_m) bites, its Q-clauses exclude no gain below 2^(0.032m), so every G(m) up to order m stays open (proposition, declared refereed, inherited)
-- [[S40192-E6-gadget-under-translate-sharing-TS-between-18-and-22|S40192]] **proved** the E(6) gadget under translate sharing - polar ranks 0,4,6,6,4,2,6, translate-sum costs 1,3,[3,4],[3,4],[3,4],2,[3,4], TS between 18 and 22, and TS of the t-th tensor power at least 7^t (m/14 - 1) (computation, inherited)
-- [[S41322-fourier-sparse-quadratic-phase-reduction-and-exponential-M-2-and-recursive-merging-bounds-corrected|S41322]] **proved** Fourier-sparse quadratic-phase point-rank reduction, exact Z_4 Fourier sparsity 2^(rank M_Q), sharp M=2 bound 4s^3 + s > 2^w, and general-M merging bound (corrects S41206) (theorem, priority high)
-- [[S41445-simultaneous-totally-isotropic-subspace-lower-bound-for-FSQP-and-non-norm-based-MVPR|S41445]] **proved** Simultaneous totally-isotropic subspace lower bound for non-NORM-BASED FSQP and low-Schmidt MVPR (theorem, priority high, declared refereed)
-- [[S41446-bent-M2-FSQP-uncertainty-bound-explicit-w6-s8-witness-and-additive-energy-wall|S41446]] **proved** Bent M=2 FSQP uncertainty bound, explicit w=6 s=8 witness refuting M >= E(w_eff), and partial-Fourier and additive-energy walls (theorem, priority high, declared refereed)
+- [[S39940-S4484-at-k-one-blocks-only-the-full-direct-sum|S39940]] **proved** S4484 at k=1 - only the pricing clause g <= chi(W_m) bites, its Q-clauses exclude no gain below 2^(0.032m), so every G(m) up to order m stays open (proposition, priority archived, declared refereed, inherited)
+- [[S40192-E6-gadget-under-translate-sharing-TS-between-18-and-22|S40192]] **proved** the E(6) gadget under translate sharing - polar ranks 0,4,6,6,4,2,6, translate-sum costs 1,3,[3,4],[3,4],[3,4],2,[3,4], TS between 18 and 22, and TS of the t-th tensor power at least 7^t (m/14 - 1) (computation, priority archived, inherited)
+- [[S41322-fourier-sparse-quadratic-phase-reduction-and-exponential-M-2-and-recursive-merging-bounds-corrected|S41322]] **proved** Fourier-sparse quadratic-phase point-rank reduction, exact Z_4 Fourier sparsity 2^(rank M_Q), sharp M=2 bound 4s^3 + s > 2^w, and general-M merging bound (corrects S41206) (theorem, priority archived)
+- [[S41445-simultaneous-totally-isotropic-subspace-lower-bound-for-FSQP-and-non-norm-based-MVPR|S41445]] **proved** Simultaneous totally-isotropic subspace lower bound for non-NORM-BASED FSQP and low-Schmidt MVPR (theorem, priority archived, declared refereed)
+- [[S41446-bent-M2-FSQP-uncertainty-bound-explicit-w6-s8-witness-and-additive-energy-wall|S41446]] **proved** Bent M=2 FSQP uncertainty bound, explicit w=6 s=8 witness refuting M >= E(w_eff), and partial-Fourier and additive-energy walls (theorem, priority archived, declared refereed)
 
 ## Refereed (9)
 
 - [[S0068-E-h-ge-half|S0068]] **refereed** E(h) >= h/2 + 1 (theorem)
-- [[S0108-adversaries-have-exchange-depth-le-2|S0108]] **refereed** all depth adversaries (deep chain, Hadamard, gadgets, doubling, double Haar, Z4 ladder, pairs) have exchange depth <= 2 (proposition)
-- [[S0383-perturbed-deep-chain-rank-attaining|S0383]] **refereed** perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0) (proposition, inherited)
+- [[S0108-adversaries-have-exchange-depth-le-2|S0108]] **refereed** all depth adversaries (deep chain, Hadamard, gadgets, doubling, double Haar, Z4 ladder, pairs) have exchange depth <= 2 (proposition, priority archived)
+- [[S0383-perturbed-deep-chain-rank-attaining|S0383]] **refereed** perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0) (proposition, priority archived, inherited)
 - [[S4532-E6-le-7-seven-real-phases-span-delta-0|S4532]] **refereed** E(6) <= 7 - seven real quadratic phases on six bits span delta_0, so the tower is not optimal and every exponent below log2(64)/log2(7) fails (theorem)
-- [[S4570-constant-weight-quadratic-maps-divisibility|S4570]] **refereed** A constant-weight quadratic map has weight divisible by 2^(ceil(h/2)-1) and at least (2/3)(1-2^-h)2^ceil(h/2) coordinates, with no independence hypothesis (proposition)
-- [[S4574-no-8-12-8-map-doubling-fails|S4574]] **refereed** Every (6,11,8) map is nine rank-2 forms on a spread of the elliptic quadric plus a doubled bent, and no (8,m,8) map has m <= 12, so constant-weight maps cannot improve E(8) <= 14 (theorem)
-- [[S4577-class-exponent-of-constant-weight-tensors|S4577]] **refereed** Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2 (proposition)
+- [[S4570-constant-weight-quadratic-maps-divisibility|S4570]] **refereed** A constant-weight quadratic map has weight divisible by 2^(ceil(h/2)-1) and at least (2/3)(1-2^-h)2^ceil(h/2) coordinates, with no independence hypothesis (proposition, priority archived)
+- [[S4574-no-8-12-8-map-doubling-fails|S4574]] **refereed** Every (6,11,8) map is nine rank-2 forms on a spread of the elliptic quadric plus a doubled bent, and no (8,m,8) map has m <= 12, so constant-weight maps cannot improve E(8) <= 14 (theorem, priority archived)
+- [[S4577-class-exponent-of-constant-weight-tensors|S4577]] **refereed** Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2 (proposition, priority archived)
 - [[S39561-pinned-restriction-stabilizer-decompositions-bound-by-transverse-point-rank|S39561]] **refereed** pinned restriction - a decomposition whose terms have support codimension at most tau inside an affine domain A needs at least E'(w, tau) terms, w = floor(dim A - log2 |supp f cap A|) (theorem, priority high)
-- [[S39563-twisted-translation-recursion-every-pauli-moves-half-of-fs-n-minus-1-terms|S39563]] **refereed** twisted-translation recursion - for every decomposition of delta_0 and every twisted translation P, fs(n-1) <= |moved| + |moved with twist outside {0, lambda}|; every Pauli with nonzero X-part moves at least fs(n-1)/2 terms (lemma)
+- [[S39563-twisted-translation-recursion-every-pauli-moves-half-of-fs-n-minus-1-terms|S39563]] **refereed** twisted-translation recursion - for every decomposition of delta_0 and every twisted translation P, fs(n-1) <= |moved| + |moved with twist outside {0, lambda}|; every Pauli with nonzero X-part moves at least fs(n-1)/2 terms (lemma, priority archived)
 
 ## Deprecated: withdrawn statements (4)
 

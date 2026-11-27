@@ -4,7 +4,7 @@ aliases: [S33065]
 kind: lemma
 title: kill multiplicity - in a decomposition of W_m with excess K a Pauli with nonzero X-part stabilizes at most K+1 terms with one sign; Lagrangian classes have size <= 2K+2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0031]
@@ -35,3 +35,4 @@ Let $m\ge3$ and $S$ a set of stabilizer states on $m$ qubits with $W_m\in\operat
 
 - 2026-11-21 created in round 52 (wave 2) by line 11.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/23-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

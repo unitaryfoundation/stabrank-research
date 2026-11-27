@@ -4,7 +4,7 @@ aliases: [S40640]
 kind: theorem
 title: Bent two-arm chain - sharp Gershgorin optimality for pairwise-overlap leaf tests on lambda_min and lambda* while tau <= s + 1
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S3505, S4460, S4540, S4547]
@@ -41,3 +41,4 @@ Proof idea: on each $d$-bit bent block, $1=2^{-d/2}\theta_0+\sum_{a\ne0}\widehat
 ## History
 
 - 2026-11-25 created in round 62 by line 07.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

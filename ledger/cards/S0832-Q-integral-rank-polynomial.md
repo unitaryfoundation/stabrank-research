@@ -4,7 +4,7 @@ aliases: [S0832]
 kind: question
 title: Q - is the integral rank polynomial in the stabilizer rank, chi_R(t) <= (n chi(t))^C for every integral t?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0820]
@@ -33,3 +33,4 @@ The depth-$0$ enlargement law: equivalent, up to $C\mapsto C+1$, to "every $L_V$
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 checked by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 9): equivalence up to $C\mapsto C+1$ checked; Description softened on S0828.
 - 2026-10-10 round 29 route 19 (referee route 32): evidence for a negative answer, [[S0990]], [[S0991]] (multiplicative integral rank on quadric products would make the depth-$0$ law fail at $m$ about $\sqrt n$); a division lemma would give it at bounded depth only ([[S0986]]).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

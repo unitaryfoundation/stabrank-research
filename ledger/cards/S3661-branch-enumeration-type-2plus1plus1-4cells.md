@@ -4,7 +4,7 @@ aliases: [S3661]
 kind: lemma
 title: Branch enumeration and multiplicity cap on Type 2+1+1 deep 4-cells
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2342, S2680, S3660]
@@ -44,3 +44,4 @@ The route's section 1.2 reaches the same list, but with a conjugate in (1.4) and
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3320 (branch count).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. Depths $e_1 - 1$, $e_1 - 2$, at most $e_1 - 3$ fix $\zeta$; $\varpi^{e_3}\tilde{c}_{123} \equiv 1 - \overline{\eta}\eta^*$ with valuation $\delta_{34}$ fixes $\eta$; the cap is the product. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

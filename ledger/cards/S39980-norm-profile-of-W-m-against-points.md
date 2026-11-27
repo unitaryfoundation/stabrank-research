@@ -14,7 +14,7 @@ related: [S39981, S39982, S39601, S39600, S4483]
 proofs: [attacks/round61-gain/03-many-flats-norm.md]
 referees: [attacks/round61-gain/07-referee-03.md]
 superseded_by:
-tags: [full-support, W-state, norm-based, extent, peak, uncertainty-principle, round61]
+tags: [full-support, W-state, NORM-BASED, extent, peak, uncertainty-principle, round61]
 lean:
 statement_sha: d9451960468398cc
 ---

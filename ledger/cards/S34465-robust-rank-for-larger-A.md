@@ -4,7 +4,7 @@ aliases: [S34465]
 kind: proposition
 title: robust rank for larger A - subadditive in A, lambda^(A) <= (5A + [A odd])/12, chi^(A) < 2A + N_n on n qubits, chi^(3)(W_3) = 5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33862, S33440, S34460, S34463]
@@ -41,3 +41,4 @@ Line 59, Proposition 11 and Lemma 12.
 
 - 2026-11-22 created in round 52 by line 59; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/67-referee-59.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

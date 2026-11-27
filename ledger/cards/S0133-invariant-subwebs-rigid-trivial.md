@@ -4,7 +4,7 @@ aliases: [S0133]
 kind: theorem
 title: a Pauli leaving a sub-web of a rigid span invariant fixes every piece up to sign; projections see rigid spans only through sub-sum minimality
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0120, S0122, S0136, S0201, S4221]
@@ -34,3 +34,4 @@ $P$ is a Clifford unitary preserving $V_W$, hence permuting its rays $\Sigma(V_W
 - 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Correct. $P$ permutes $\Sigma(V_W)=W$; a nontrivial orbit is a Pauli pair, excluded; the rest follows termwise. |
 - 2026-10-31 Edge S0203 re-pointed to S4221: only the exchange clause is used, and images in a rigid span are the pieces or 0; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

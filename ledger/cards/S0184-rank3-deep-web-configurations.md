@@ -4,7 +4,7 @@ aliases: [S0184]
 kind: lemma
 title: deep webs of size 3 are same-flat, nested, a split, or a triangle of cosets
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100]
@@ -35,3 +35,4 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0184). Exhaustiv
 - 2026-10-02 created in round 25 by agent 05.
 - 2026-10-10 refereed Correct by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): no-private-point property, the two-subflat union fact and the case split re-derived; shapes exhaustive and mutually exclusive, checked exhaustively on $\mathbb F_2^3$ and $\mathbb F_2^4$. Statement unchanged. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Correct. No-private-point argument and flat-union lemma re-derived; case split exhaustive and exclusive; the triangle's cosets share one direction. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

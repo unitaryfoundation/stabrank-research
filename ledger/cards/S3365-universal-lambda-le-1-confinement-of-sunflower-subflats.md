@@ -4,7 +4,7 @@ aliases: [S3365]
 kind: theorem
 title: "Universal Lambda_le_1 confinement of all sunflower subflats and codimension-at-most-2 outside-layer monomial restriction"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-31]
 referees: [attacks/round36-referee/referee-N66.md]
-tags: [dicke, sunflower-subflat, maximal-monomial, outside-layer-restriction, codimension-2, round32]
+tags: [Dicke, sunflower-subflat, maximal-monomial, outside-layer-restriction, codimension-2, round32]
 statement_sha: 0798d3d218fbe98a
 ---
 
@@ -44,3 +44,4 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-30 attacks/round35-repair/W2-I-report.md: S3122 is cited as motivation only; the steps use S3360(1), S3703.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N66.md`): Minor. Parametrization and pinning are right. The Reed-Muller bound is cited to S0425, an $a_{\max}$ theorem that does not contain it; the bound is textbook and quoted in S2824(2). |
 - 2026-10-31 Per attacks/round36-referee/referee-N66.md, S0425 is miscited for the Reed-Muller bound, and S2822, S2841 are never invoked; S2824 stays as the quotation of that bound.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

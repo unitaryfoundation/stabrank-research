@@ -4,7 +4,7 @@ aliases: [S39263]
 kind: theorem
 title: UTG implies TG' with the same constants
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -39,3 +39,4 @@ The $j$-range of TG$'$ plays no role. With [[S38191]], UTG implies [[S0023]]. [[
 
 - 2026-11-23 created in round 59 by line 18 (uniformity in Psi).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/20-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S2525]
 kind: proposition
 title: parity decision tree subadditivity and telescoping pure-Z and pure-X block elimination for approximate degree
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001]
@@ -14,7 +14,7 @@ related: [S1421, S1425, S2520, S2521]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: [attacks/round35-repair/referee-R04.md]
 superseded_by:
-tags: [approximate-degree, block-elimination, decision-tree, telescoping, Sinha-Lovitz, round31]
+tags: [approximate-degree, block-elimination, decision-tree, telescoping, sinha-lovitz, round31]
 lean:
 statement_sha: df0cc58030f42fe4
 ---
@@ -44,3 +44,4 @@ Analyzes the effect of Sinha-Lovitz Pauli block elimination (arXiv:2610.06819, L
 - 2026-10-22 created in round 31 by agent 12.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Correct. Clause 1 is the leaf-measure sum; clause 2 follows with $2^{-s}\le\delta$; clause 3 uses Lemma 2.9 of the pointer and the derivative drop. Every inequality rechecked. |
 - 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

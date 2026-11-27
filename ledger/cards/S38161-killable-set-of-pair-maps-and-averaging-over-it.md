@@ -4,7 +4,7 @@ aliases: [S38161]
 kind: proposition
 title: the set of terms killable by some pair map at p is exactly those whose A-flat misses 00 at p or varies in both coordinates of p, and averaging over it
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37661, S38050, S38053]
@@ -45,3 +45,4 @@ Sharpens the object of [[S38050]] and [[S38053]] (line 12 of round 57). The pair
 
 - 2026-11-23 created in round 57 (wave 2) by the referee of line 12 (file 15).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S36594]
 kind: conjecture
 title: Conj SE - a stabilizer state with u free coordinates that survives every deep product bra without <1| with probability at least 2^(-kappa) has Schmidt exponent at least c u/(kappa+1) - O(1) across some cut
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001]
@@ -35,3 +35,4 @@ Checked: $|+\rangle^{\otimes u}$ survives $\mu_U$ with probability $(4/5)^u$; th
 
 - 2026-11-22 created in round 55 by line 04.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

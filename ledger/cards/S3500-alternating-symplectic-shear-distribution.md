@@ -4,8 +4,8 @@ title: Alternating symplectic shear distribution on F2^n for pure-CZ diagonal Cl
 kind: lemma
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
-priority: high
-tags: [dicke, clifford, stabilizer-rank, walsh-hadamard, symplectic]
+priority: archived
+tags: [Dicke, Clifford, stabilizer-rank, walsh-hadamard, symplectic]
 uses: []
 related: [S2321, S2545, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
@@ -34,3 +34,4 @@ For any $B \in \mathrm{Alt}_n(\mathbb{F}_2)$ and $a \in \mathbb{F}_2^n$, $a \cdo
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: $\mathrm{im}(L_a)=a^\perp$ and $2^{-(n-1)}$ law re-derived
 - 2026-10-29 spurious `uses` entries removed: S2320 (referee review: not used by the proof).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Correct. $a\cdot Ba=0$ on Alt; $E^{(j_0,l)}a=e_l+a_le_{j_0}$ gives $n-1$ independent vectors in $a^\perp$; fibres of a surjective linear map are equal. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

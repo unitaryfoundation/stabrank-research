@@ -4,7 +4,7 @@ aliases: [S33833]
 kind: theorem
 title: weighted Schur test with exact overlaps for optimal W decompositions - one weighted row condition bounds the l2 mass and every single coefficient; all-high optimal decompositions have partners with joint direction space below 2 log2(m-1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33530, S33531]
@@ -14,7 +14,7 @@ related: [S33532, S33537, S33834]
 proofs: [attacks/round52-first-rungs/40-coefficient-bound-W.md]
 referees: [attacks/round52-first-rungs/45-referee-40.md]
 superseded_by:
-tags: [W-state, stability, norm-based, gram]
+tags: [W-state, stability, NORM-BASED, gram]
 lean:
 statement_sha: 561e72b06e04a3f0
 ---
@@ -35,3 +35,4 @@ Theorem 4 and Corollary 5 of the route file. By [[S33530]] the normalized overla
 
 - 2026-11-22 created in round 52 (wave 4) by line 40.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/45-referee-40.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

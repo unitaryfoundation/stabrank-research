@@ -4,7 +4,7 @@ aliases: [S33831]
 kind: theorem
 title: reduction - the bounded-coefficient conjecture S33537 (already at excess 0) implies bounded W-gadget energy and no amplifiers (S33832), hence bounded gadget dimension
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33001, S33830]
@@ -14,7 +14,7 @@ related: [S33004, S33681, S33531]
 proofs: [attacks/round52-first-rungs/40-coefficient-bound-W.md]
 referees: [attacks/round52-first-rungs/45-referee-40.md]
 superseded_by:
-tags: [W-state, stability, gadget, reduction, norm-based]
+tags: [W-state, stability, gadget, reduction, NORM-BASED]
 lean:
 statement_sha: 48851d474c043a39
 ---
@@ -35,3 +35,4 @@ Corollary 2 of the route file. At excess $0$ the representation is unique, so th
 
 - 2026-11-22 created in round 52 (wave 4) by line 40.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/45-referee-40.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

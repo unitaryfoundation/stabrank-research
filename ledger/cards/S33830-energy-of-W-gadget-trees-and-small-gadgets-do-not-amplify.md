@@ -4,7 +4,7 @@ aliases: [S33830]
 kind: theorem
 title: energy of W-gadget trees - the l2 mass of the S33001 decompositions tends to e_G/(a-b), blows up for weighted gadgets with b rho^2 >= a, and is at least 2^(D+1)/(D+1)^2; gadgets with at most two terms do not amplify
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33001, S33531]
@@ -14,7 +14,7 @@ related: [S33537, S33831, S33832, S33004, S33504, S33680]
 proofs: [attacks/round52-first-rungs/40-coefficient-bound-W.md]
 referees: [attacks/round52-first-rungs/45-referee-40.md]
 superseded_by:
-tags: [W-state, stability, gadget, norm-based]
+tags: [W-state, stability, gadget, NORM-BASED]
 lean:
 statement_sha: 34670b0b36cc9ff3
 ---
@@ -37,3 +37,4 @@ Section 1.2 of the route file (Proposition 1, Lemma 3). The tree copies of $G$ a
 
 - 2026-11-22 created in round 52 (wave 4) by line 40.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/45-referee-40.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S37480]
 kind: theorem
 title: LE implies LE_Y instancewise - an optimal decomposition with a top term padded by no sub-sum has no shared block-Pauli padding at any block
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S0001]
@@ -35,3 +35,4 @@ Part (a) of S37343, split off so that the reduction S37062 $\Rightarrow$ S37342 
 
 - 2026-11-23 created by referee 07 of round 56 as the split of S37343(a) (fix G7 of `07-referee-03.md`).
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149, S2346, S2882, S4040, S3880, S3797]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-3, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, subflat-closure, full-support-absorption, ax-mceliece, heavy-hub, round31]
+tags: [Dicke, subflat-closure, full-support-absorption, ax-mceliece, heavy-hub, round31]
 superseded_by: S4041
 statement_sha: c7d4537fc7628b08
 ---

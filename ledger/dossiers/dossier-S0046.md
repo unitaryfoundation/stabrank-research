@@ -69,12 +69,12 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority parked)
 - [[S0066-Conj-WHC|S0066]] **open** WHC (Conj 3.7): weighted restricted matrices have no tiny nonzero eigenvalue (conjecture, priority parked)
 - [[S0361-WHC-implies-goal|S0361]] **refereed** WHC (S0066) gives chi_delta(D^n_5) > n^(2+eps) for constant delta < 1, hence the goal up to logs (proposition, priority parked)
 - [[S4431-weighted-restricted-spectral-frame|S4431]] **refereed** weighted restricted spectral frame - a stabilizer span captures at most the low coverage, plus H/(N tau), plus the capture of the eigendirections of K below tau (theorem)
-- [[S4566-trace-of-inverse-gram-on-down-sets|S4566]] **refereed** Exact trace of the inverse Gram matrix on down-sets of product phases, giving lambda_min at least s^(-log2(1+gamma)) (proposition)
-- [[S4577-class-exponent-of-constant-weight-tensors|S4577]] **refereed** Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2 (proposition)
+- [[S4566-trace-of-inverse-gram-on-down-sets|S4566]] **refereed** Exact trace of the inverse Gram matrix on down-sets of product phases, giving lambda_min at least s^(-log2(1+gamma)) (proposition, priority archived)
+- [[S4577-class-exponent-of-constant-weight-tensors|S4577]] **refereed** Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2 (proposition, priority archived)
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **open** Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2 (question, priority high)
 - [[S41443-unconditional-constant-delta-approximate-and-exact-pure-Dicke-N-k-star-breakthrough|S41443]] **proved** Unconditional constant-delta approximate and exact pure-Dicke breakthrough chi_delta(D^N_k) >= c N k_* log(2N/k_*)/log(2N) via Gilbert-Varshamov Shell-E_infinity (NORM-BASED) (theorem, priority high, declared refereed)
 

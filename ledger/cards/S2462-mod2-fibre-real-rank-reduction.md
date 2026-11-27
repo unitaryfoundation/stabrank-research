@@ -3,7 +3,7 @@ id: S2462
 kind: theorem
 title: "Mod-2 fibre factorization and real-rank Smith reduction on a single flat"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0420, S0544, S2162]
@@ -40,3 +40,4 @@ Let $\tau_1, \dots, \tau_M$ be $M$ linearly independent full-support quadratic p
 
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R02.md`): Minor. All three clauses check. Only slip: neither $s_{\mathbb R}$ nor $s_{\mathbb R}(6)=6$ is in S0544 (they are in S2100); three-line derivation below. |
 - 2026-10-31 Neither the card's proof nor route 09 Theorem 2.2 invokes S2161; edge dropped; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1321]
 kind: theorem
 title: lossless 0/1 lifts - A_01(M) >= e_min(c) for every integral c with a lossless 0/1 lift; unit-scalar lifts keep the whole valuation profile
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0164, S0585, S1320]
@@ -35,3 +35,4 @@ Unit values can be traded for qubits. Call the lifts of (2) (all $\sigma_l=1$) *
 
 - 2026-10-10 created in round 29 by route 36.
 - 2026-10-10 refereed Correct after fixes by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 2): (1) and (2) re-derived; title "graph lifts" changed to "unit-scalar lifts" (the route's Cor 2.6 term clashes with S1327); Description: "for every $L$ it would refute" changed to "lifts for infinitely many $L$ would refute", lattice-maximality transfer added. Statement unchanged. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

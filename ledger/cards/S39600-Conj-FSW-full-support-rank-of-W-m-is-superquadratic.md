@@ -4,7 +4,7 @@ aliases: [S39600]
 kind: conjecture
 title: Conj FSW_eps - the full-support stabilizer rank of W_m is at least m^(2+eps) for all large m
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004]
@@ -52,3 +52,4 @@ Upper bounds: $\mathrm{fs}(W_m)\le\lfloor m/2\rfloor Q(m-1)+(m\bmod2)Q(m)$ ([[S4
 
 - 2026-11-23 created in round 60 by referee 06 (of line 01).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

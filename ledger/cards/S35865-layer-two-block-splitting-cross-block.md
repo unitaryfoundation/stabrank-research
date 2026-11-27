@@ -4,7 +4,7 @@ aliases: [S35865]
 kind: proposition
 title: layer-2 block splitting - 1_{E2} on a + b qubits is the two block junks plus at most 4a - 2 high-dimensional states minus W_a (x) W_b; the giant web reduces to the cross block gamma(a,b)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0301]
@@ -40,3 +40,4 @@ Meaning: the high-dimensional part of any such web costs $O(a+b)$; the whole dif
 
 - 2026-11-22 created in round 54 by line 03.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/09-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

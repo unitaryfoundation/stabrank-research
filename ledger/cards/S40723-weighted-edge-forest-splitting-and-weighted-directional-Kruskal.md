@@ -4,7 +4,7 @@ aliases: [S40723]
 kind: theorem
 title: weighted-edge forest splitting and Weighted Directional Kruskal cluster theorem - certifies a single block-B Pauli fixing at least (P0 / (8 H (1 + h_q))) (|T0| / D_B) terms of T0 (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S36660, S40720, S40721, S40722]
@@ -41,3 +41,4 @@ Proof of (a): induct on $|V|$ by picking a deepest vertex $v$ with $W(\mathcal T
 ## History
 
 - 2026-11-25 created in round 62 (wave 2) by line 09.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

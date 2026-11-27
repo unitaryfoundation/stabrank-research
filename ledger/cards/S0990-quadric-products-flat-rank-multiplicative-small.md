@@ -4,7 +4,7 @@ aliases: [S0990]
 kind: computation
 title: exact F2 flat rank, hence integral rank, of small quadric products is the product of the factors' ranks (S0834 at m = 2, n <= 8)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0820, S0821, S0822]
@@ -39,3 +39,4 @@ Answers [[S0834]] at $m=2$ for these sizes: the integral rank of a quadric squar
   - S0834 moved from `uses` to `related`.
 
   Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

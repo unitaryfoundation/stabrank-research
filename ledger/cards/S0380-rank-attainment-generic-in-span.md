@@ -4,7 +4,7 @@ aliases: [S0380]
 kind: theorem
 title: rank-attainment is generic in a fixed stabilizer span (integral perturbation keeps all negative valuations)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0100, S0101, S0141]
@@ -35,3 +35,4 @@ Refereed 2026-10-06 by two independent referees (round 27, `attacks/round27-gene
 - 2026-10-05 created in round 26 by agent 02.
 - 2026-10-06 refereed Correct by referees A and B of round 27; status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N67.md`): Minor. Lemma 1.1 and (1)-(4) re-derived. Slip: (4) applies S0101 to non-integral $t_0$, but S0101 is sealed for $t\in L_V$; the route 01 proof extends verbatim to all $t\in V$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

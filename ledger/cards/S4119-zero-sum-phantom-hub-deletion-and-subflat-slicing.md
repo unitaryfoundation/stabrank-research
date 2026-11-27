@@ -4,7 +4,7 @@ aliases: [S4119]
 kind: theorem
 title: Zero-penalty phantom-hub deletion, slicing on the hub at the ambient threshold, and incremental degree reset
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0047, S2342, S2343, S2620, S2621, S2669, S2880, S2882, S3020, S3783, S3797, S3906, S3971, S4117, S4171]
@@ -14,7 +14,7 @@ related: [S3021, S4115, S2346, S0023, S0622]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md, attacks/round35-repair/referee-R12.md]
 referees: [attacks/round36-referee/referee-N27.md]
 superseded_by:
-tags: [dicke, phantom-hub, zero-penalty-slicing, degree-reset, successor]
+tags: [Dicke, phantom-hub, zero-penalty-slicing, degree-reset, successor]
 lean:
 statement_sha: 35f97d5fb002d381
 ---
@@ -61,3 +61,4 @@ Live users: S3885 and S3888 take the first display of clause 2, S3887 the second
 - 2026-10-30 attacks/round36-referee/Z4-report.md: narrow successor of S3021.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N27.md`): Minor. Clauses 1, 3: substitution and S2620(1). Clause 2: sealed S2880, S2669 concern $\Lambda_k$ on $\mathbb F_2^n$, not $F\cap\Lambda_k$ on $F$; their point steps need only $\mathbf 1(x)\in R$, then S3783 closes. |
 - 2026-10-30 S0052 is reached only through S3783 (N27); the low count is Lemma 2.1, S4171(1); attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

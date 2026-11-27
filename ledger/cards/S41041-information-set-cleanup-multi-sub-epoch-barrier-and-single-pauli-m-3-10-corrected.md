@@ -4,7 +4,7 @@ aliases: [S41041]
 kind: theorem
 title: information-set cleanup lemma, multi-sub-epoch scaling barrier closing S40801(b.1), and sharpened unconditional single-Pauli drop m^(3/10) at small-drop stages (corrects S40961, partly NORM-BASED)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0314, S35821, S36660, S36780, S37384, S37385, S37700, S37880, S40686, S40722, S40800]
@@ -44,3 +44,4 @@ Corrected replacement for [[S40961]] (`17-referee-15.md` §2.2). Fixes a Stateme
 ## History
 
 - 2026-11-25 created in round 62 by referee 17 as corrected replacement for [[S40961]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

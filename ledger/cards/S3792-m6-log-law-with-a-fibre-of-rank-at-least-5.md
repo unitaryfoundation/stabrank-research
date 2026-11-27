@@ -4,7 +4,7 @@ aliases: [S3792]
 kind: theorem
 title: Single-flat log law at M=6 when some mod-2 fibre has rank at least 5
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2100, S2462, S3788, S3789, S3791]
@@ -43,3 +43,4 @@ The proof is organised by $v_2(\det A)$ of S3791, not by the sealed $w'_H$. It u
 
 - 2026-10-30 created in round 35 by agent W2-A, partial successor of S2465.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R05.md`): Correct. Rank 6 is S2462(3). In rank 5, every profile and every $k$ of S3791 is covered; Lemma 9.1 and the $m=4,5,6$ branches all check. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S38299]
 kind: conjecture
 title: Conj PG - polynomial-gain law - r_(j+1) >= min((1 + c m^(-theta)) r_j, m^(2+eps)) for j <= m^theta log2^2 m, theta < eps/2; implies TG'' (S38300) hence the goal; open window [m^(4/3+2 theta/3-o(1)), m^(2+eps))
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004]
@@ -43,3 +43,4 @@ Restatement check. (1) Weaker than [[S38190]] and still gives [[S0023]] through 
 
 - 2026-11-23 created in round 58 by line 02 (tower across heights).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

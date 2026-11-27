@@ -4,7 +4,7 @@ aliases: [S33501]
 kind: theorem
 title: dimension gap of small spans - F(2)=F(3)=2, F(4)=4, F(r) <= F(r-1)+2; a point is never spanned by three stabilizer states of dimension >= 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S4522]
@@ -35,3 +35,4 @@ Two terms: a nonzero combination of two non-proportional stabilizer states has s
 
 - 2026-11-22 created in round 52 (wave 3) by line 29.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/34-referee-29.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

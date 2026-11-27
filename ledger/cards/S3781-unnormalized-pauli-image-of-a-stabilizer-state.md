@@ -4,7 +4,7 @@ aliases: [S3781]
 kind: lemma
 title: Unnormalized Pauli image of a unit-entry stabilizer state over the ring Z[i] localized at 2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0100]
@@ -42,3 +42,4 @@ In every case $v(c\gamma)\ge v(c)$ for $c\in\mathbb Q(i)$: an unnormalised Pauli
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2362(1).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Correct. All branches recomputed, including that $\tilde\tau$ is Clifford in branch 1 and at $\zeta_0=\pm i$, $\omega(x)\omega(x+a)=1$, and the fibre clause. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S38980]
 kind: conjecture
 title: Conj PBIL_eta - PBIL with hypothesis f(c) < (1+eta) chi(W_m^j) in place of f(c) <= 2 chi(W_m^j); weaker than PBIL (S38761), still implies TG' (S38981), and every stage where it is used is a partial-block stall
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -50,3 +50,4 @@ Restatement checks.
 
 - 2026-11-23 created in round 59 (wave 2) by line 10.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

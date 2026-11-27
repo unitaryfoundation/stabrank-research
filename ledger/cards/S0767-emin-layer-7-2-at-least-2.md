@@ -4,7 +4,7 @@ aliases: [S0767]
 kind: theorem
 title: e_min(1_{Lambda_2}) >= 2 on F_2^7 whatever chi(D^7_2) is, and = 2 if chi(D^7_2) = 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0101, S0371, S0726, S0766, S4200]
@@ -34,3 +34,4 @@ Route file section B, Corollary B.9.
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (f)): Correct after fix. `uses` gains [[S0726]] (route 06 Computed 4.1, the six-term witness span with $e^{\min}(V,t)=2$, needed for the equality when $\chi=6$). The lower bound needs only S0346(1), S0766 and $\chi\le6$ (S0371); S0101 is not needed there. Status set to refereed.
 - 2026-10-30 Round 36: uses S0346(1), valid for every decomposition with no optimality needed, so six non-optimal terms are covered; it stands in S4200. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

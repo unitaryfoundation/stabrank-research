@@ -4,7 +4,7 @@ aliases: [S38252]
 kind: theorem
 title: gain law in the Schmidt rank across the new cut - |T| - chi(Psi) >= (1/7) sum_t 2^(-r_t) - 3|T|/(7(m-1)) for every decomposition of W_m (x) Psi; product decompositions grow by 7/6 for every Psi, uncapped
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38250, S38251]
@@ -39,3 +39,4 @@ Meaning. TG holds uniformly in $\Psi$, at every size and with no cap, for decomp
 
 - 2026-11-23 created in round 58 by line 01 (near-full rigidity).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/05-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

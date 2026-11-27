@@ -4,7 +4,7 @@ aliases: [S33250]
 kind: lemma
 title: every term of D(3,b) of Schmidt rank at most 2 across L|R is a combination of two Schmidt-rank-4 terms of D(3,b) (b >= 3); so pi(b) <= |T| + |T minus T_4|
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0326, S32800, S32803]
@@ -35,3 +35,4 @@ Main use: [[S33251]] (the pure case S32940 is equivalent to R1).
 
 - 2026-11-21 created in round 52 by line 14 (adversary for the pure case).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). open card S32940 moved from uses to related; refereed by attacks/round52-first-rungs/28-referee-14.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

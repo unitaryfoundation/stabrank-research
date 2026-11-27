@@ -4,7 +4,7 @@ aliases: [S3901]
 kind: lemma
 title: Cross-shell edge holonomy of component roots at gap 1 and 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2880, S3750, S3900, S3923]
@@ -43,3 +43,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 1. No computation.
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3062, clause on holonomy.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N24.md`): Correct. $\theta=\bar\eta(1+\zeta)+\varpi^\delta$ recomputed; each nonzero case bounds $e$ through $v(c_{l_1}-c_{l_2})$. Second clause is S3900 plus S2342(3). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

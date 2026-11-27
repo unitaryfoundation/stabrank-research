@@ -4,7 +4,7 @@ aliases: [S3808]
 kind: theorem
 title: two-atom pinning on a 3-cell via F2-residue differences
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2120, S2500]
@@ -42,3 +42,4 @@ Proof sketch. Dividing the cell equation at $x_r$ by $\tau_j(x_r)$ gives $A_r:=c
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2502, clause 1.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N29.md`): Correct. All three clauses re-derived from the cell equation, Lemma 2.1 and S2500. Clause 3 is existential, which is what the proof gives; "exactly two values" would fail at $e_k=2$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

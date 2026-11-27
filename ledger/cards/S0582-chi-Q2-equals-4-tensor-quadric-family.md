@@ -4,7 +4,7 @@ aliases: [S0582]
 kind: theorem
 title: chi(Q_2) = 4 for the tensor quadric Hadamard family (S0170 open clause at d = 2, tensor case)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0001, S0378, S0581]
@@ -33,3 +33,4 @@ Each factor $\mathbf 1_{\{q=0\}}$ with $q$ hyperbolic of rank $2k\ge4$ restricts
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`). The route's proof is written for the hyperbolic normal form; the Statement allows any nondegenerate quadratic form on the $2k$-block, which follows by the same flat inside an $H\perp H$ summand (Witt index $\ge k-1\ge2$ for $k\ge3$).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Minor. Route covers hyperbolic forms only; sealed text also allows elliptic ones; repaired by an $H\perp H$ summand for $k\ge3$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

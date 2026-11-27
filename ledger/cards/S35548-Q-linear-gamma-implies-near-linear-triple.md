@@ -4,7 +4,7 @@ aliases: [S35548]
 kind: question
 title: Q - if chi(W_m (x) W_m) = O(m), is chi(W_m (x) W_m (x) W_m) = m^(1+o(1))?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ A yes would make S34138 equivalent to the layer-2 statement "$\chi(W_m\otimes W_
 
 - 2026-11-22 created in round 53 by line 10.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

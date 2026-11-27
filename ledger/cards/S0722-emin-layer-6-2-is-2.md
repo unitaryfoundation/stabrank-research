@@ -4,7 +4,7 @@ aliases: [S0722]
 kind: theorem
 title: e_min(1_{Lambda_2}) = 2 on F_2^6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0101, S0371, S4200, S4230]
@@ -35,3 +35,4 @@ Route file Section 2; `uv run --with numpy python scripts/r29_06_layer.py D62`.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Correct. Same lattice computation by hand: exponents $[0,0,2]$, three rays. Uniqueness rests on S0371, in `uses`; not reproved here. |
 - 2026-10-30 Round 36: uses S0346(1) only, which stands in S4200; S0349 was never invoked (referee N47), dropped. See attacks/round36-referee/Y4-report.md.
 - 2026-10-31 Takes the value $\rho_2(\delta_{6,2})=4$ only, which stands in S4230; attacks/round36-referee/Y7-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

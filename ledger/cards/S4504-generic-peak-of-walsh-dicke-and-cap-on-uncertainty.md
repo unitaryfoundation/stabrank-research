@@ -4,7 +4,7 @@ aliases: [S4504]
 kind: theorem
 title: Generic F_{B,k} has peak-to-average O(n^(k-1) log), so no uncertainty principle certifies more than O(n^((k-1)/2)) from the peak at the transfer's B
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S2322, S3502, S4260]
@@ -39,3 +39,4 @@ A sum of $n$ orthonormal phases normalised at $0$ has $\mathrm{pk}=n$, so at $k=
 
 - 2026-10-31 created in round 39 by agent L06.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T11.md`): Minor. McDiarmid constants, union bound, density $\frac14$ and $P_k$ all exact. $\Phi(s)>s^2/4$ needs $s\ge1$: $\mathcal B_{\mathrm{DP}}(0)=0$. Read $\mathbb N\ge1$. `uses` needs S4260. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

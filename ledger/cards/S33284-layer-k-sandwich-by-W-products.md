@@ -4,7 +4,7 @@ aliases: [S33284]
 kind: theorem
 title: layer-k sandwich by W products - (k!/k^k) c^(k) <= c*_k <= c^(k); c*_3 > 0 iff chi(W_a (x) W_b (x) W_c) = Omega(abc)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0301, S0309, S3796]
@@ -35,3 +35,4 @@ So the cubic conjecture [[S0351]] is a multiplicativity statement for three copi
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/25-referee-15.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

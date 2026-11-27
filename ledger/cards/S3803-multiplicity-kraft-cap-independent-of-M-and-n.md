@@ -4,7 +4,7 @@ aliases: [S3803]
 kind: proposition
 title: multiplicity-Kraft cap on a subflat, independent of M and n, strict below the top multiplicity
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2100, S3802]
@@ -42,3 +42,4 @@ Note $|T|\le\mu$ is forced, since a point of $F\cap\Omega_T$ has $T(x)=T$.
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2484, clause 2.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R10.md`): Correct. Termwise bound on the identity S3802; strictness from $F\cap\Omega_T\ne\emptyset$ and $|T|<\mu$; Markov for the count. Every clause checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

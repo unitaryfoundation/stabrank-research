@@ -4,7 +4,7 @@ aliases: [S35617]
 kind: theorem
 title: ST(eta, gamma) implies UD-exists for every mu > max(1 - eta, (1 + gamma)/2), hence chi(D^n_3) >= n^(3/(1+3 mu)); NORM-BASED through S2303 on faces
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S35611, S34131, S35615]
@@ -37,3 +37,4 @@ for large $K$; [[S35615]] finishes. NORM-BASED (S2303(2)). At $\eta=1$, $\gamma\
 
 - 2026-11-22 created in round 53 by line 12.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/15-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4490]
 kind: theorem
 title: covering inequality - the classes of a full-support decomposition of delta_0 satisfy sum 2^rank_Z(B_j + B) >= 2^dim Z for every subspace Z and form B, with a depth refinement
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -46,3 +46,4 @@ Tests: $n=1$, equality. $n=2$, $\delta_0=\frac12(1+(-1)^{x_1+x_2+x_1x_2})$: clau
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T09.md`): Correct. (0.1), Gauss-sum modulus and $\pi$-valuation, covering of $\widehat Z$ and ultrametric selection all rederived; $d=0$, $c_j=0$, $n=1,2,3$ recomputed; clause 1 agrees with sealed S4487. |
 - 2026-10-31 Round 39 line report, with what failed and why: `attacks/round39-fullsupport/L05-report.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

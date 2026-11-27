@@ -4,7 +4,7 @@ aliases: [S3381]
 kind: theorem
 title: Ultrametric top-pair quadratic bit locking and single-atom unit-modulus collapse on deep 2-cells and top-pair m-cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-26
 round: attacks/round32-krypton
 uses: [S2242, S2620, S2621, S3761, S3762, S3767, S3760, S3970, S3971, S3987]
@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, 
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N84.md]
 superseded_by:
-tags: [dicke, ultrametric-locking, top-pair, deep-2-cells, unit-modulus-indicator, degree-collapse, round32]
+tags: [Dicke, ultrametric-locking, top-pair, deep-2-cells, unit-modulus-indicator, degree-collapse, round32]
 statement_sha: f1c312110dd1be1d
 ---
 
@@ -58,3 +58,4 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N84.md`): Minor. Ultrametric lock, the $m=2$ identity and the branch dichotomy all check against S3987, S3761, S3762. Only slip: the route cites S2242 for parity at $e_1\le2$, out of range; S3767, in `uses`, covers it. |
 - 2026-10-31 Per attacks/round36-referee/referee-N84.md, these are listed and never invoked; S2341, also unused, is left to the repair agents.
 - 2026-10-31 Listed, never invoked (referee N84); the quarter bound is the minimum distance of degree 2; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

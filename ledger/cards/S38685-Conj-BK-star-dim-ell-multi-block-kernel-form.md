@@ -4,7 +4,7 @@ aliases: [S38685]
 kind: conjecture
 title: Conj BK*_dim,ell - in the capped window some optimal decomposition of W_m^(j+ell), ell = ceil(m^theta), and some stabilizer-preserving linear map F with chi(F W_m^(j+ell)) >= chi(W_m^j) have dim span{F t} <= (1 - delta') |T|; weaker than BK*, implies TG''
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -50,3 +50,4 @@ Concrete routes (sufficient on one optimal span, `03-choice-of-decomposition.md`
 
 - 2026-11-23 created in round 59 by line 03.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

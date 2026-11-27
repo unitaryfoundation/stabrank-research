@@ -4,7 +4,7 @@ aliases: [S0584]
 kind: theorem
 title: A_01(3) = A(3) = 2 - the 0/1 constraint costs nothing at rank 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0392, S0421, S0583, S0585, S4220]
@@ -33,3 +33,4 @@ Lower bound: both rank-attaining spans of $u'\otimes u'$ have depth $2$ ([[S0583
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`); the upper bound is [[S0183]] (unrefereed), the lower bound is [[S0583]] (refereed the same day).
 - 2026-10-31 Edge S0183 re-pointed to S4220: the upper bound is $a_{\max}\le2$ in dimension at most 3; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

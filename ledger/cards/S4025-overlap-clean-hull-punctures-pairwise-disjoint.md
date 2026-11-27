@@ -4,7 +4,7 @@ aliases: [S4025]
 kind: theorem
 title: Punctures of an overlap-clean hull are pairwise disjoint with Kraft sum below 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4010, S4014]
@@ -37,3 +37,4 @@ Route 46 Theorem 6.1(2)(b) for all cell sizes; there $|T|=4$ and $H'=H_{\mathrm{
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3205.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R13.md`): Correct. Each point of $F_*(T)$ uses all of $T$, so meets at most one further flat; the union misses $\Omega_T^\circ$; sum $<1$ excludes four terms of size $\frac14$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S37972]
 kind: proposition
 title: averaging pair moves over pairs with one decomposition is at most linear - on weight-one disjoint-support decompositions of W_m (x) W_m (x) W_c the drops of all pair contractions sum to at most |T_2| + (c-1)|T_1|, so products and spread decompositions have pair-average m^2/(4(c-1)) resp. m/4; the universal pair-averaged law implies products are not optimal
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37940, S37970]
@@ -39,3 +39,4 @@ Meaning: the brief's idea "sum the drops over all pairs for a suitable $T$" cann
 
 - 2026-11-23 created in round 57 by line 10 (exchange and sharing).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/14-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

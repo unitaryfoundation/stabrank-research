@@ -4,7 +4,7 @@ kind: theorem
 status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: high
-tags: [dicke, affine-flats, parity-check-matrix, column-multiplicity, krawtchouk, layer-bound]
+tags: [Dicke, affine-flats, parity-check-matrix, column-multiplicity, krawtchouk, layer-bound]
 uses: [S1640, S2560, S4171]
 related: [S1641, S2562, S2565, S2567, S2569]
 created: 2026-10-22

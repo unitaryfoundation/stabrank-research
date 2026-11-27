@@ -4,7 +4,7 @@ aliases: [S0713]
 kind: theorem
 title: relaxed halving with theta < 1/2 (S0712) gives chi(D^n_k) >= n^(2+eps) at a fixed layer k (S0622)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0101, S0711, S0740]
@@ -37,3 +37,4 @@ Referee notes (route 13). (a) Constant: with $C'=C/(1-(1-c)^\theta)$ one has $T\
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 6): bookkeeping re-derived and matched against S0626; fixes: constant in $T$ (note (a)), `uses` completed with S0100, S0101. Conditional on route 07's S0740 (in `uses`). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3363]
 kind: theorem
 title: "General multi-cell syndrome-rank direct-product decomposition on sunflower subflats"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-22]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N66.md]
-tags: [dicke, sunflower-subflat, syndrome-rank, direct-product-decomposition, linear-code, multi-cell, round32]
+tags: [Dicke, sunflower-subflat, syndrome-rank, direct-product-decomposition, linear-code, multi-cell, round32]
 statement_sha: b1a3d9b4b5738233
 ---
 
@@ -48,3 +48,4 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N66.md`): Minor. Linear algebra on $\mathrm{Odd}(\mathbb{F}_2^p)$ checks. Clause (3) cites deprecated S3121(2); successor S3951 needs $p \ge 3$, and $p = 2$, $s_l = 0$ is vacuous. |
 - 2026-10-31 Per attacks/round36-referee/referee-N66.md, these are never invoked and S3703 appears only in an unsealed route parenthetical; S3360 and S3951 carry the proof.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

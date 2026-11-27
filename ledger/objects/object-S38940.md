@@ -12,12 +12,12 @@ A vector $\varphi$ with this property is an $r$-imitator of $W_m$; its values at
 
 ## Open: conjectures and questions (1)
 
-- [[S38947-Q-order-of-the-imitation-rank-iota-5-m-polynomial-or-polylogarithmic|S38947]] **open** Question IR5 - order of the imitation rank iota_5(m) between (1/4) log log m and ceil(m/2) - is it at least m^eps, at most polylog(m), or neither (question)
+- [[S38947-Q-order-of-the-imitation-rank-iota-5-m-polynomial-or-polylogarithmic|S38947]] **open** Question IR5 - order of the imitation rank iota_5(m) between (1/4) log log m and ceil(m/2) - is it at least m^eps, at most polylog(m), or neither (question, priority parked)
 
 ## Refereed (4)
 
-- [[S38941-imitation-rank-is-monotone-and-subadditive-equals-1-for-r-at-most-2-and-ceil-m-over-2-for-m-at-most-r|S38941]] **refereed** imitation rank is nondecreasing in r and m, subadditive in m, equals 1 for r at most 2, equals ceil(m/2) for m at most r, and is at least ceil(min(r,m)/2) (theorem)
-- [[S38942-relaxed-rank-sandwich-max-of-chi-Psi-iota-r-and-chi-W-r-tensor-Psi-at-most-rho-r-at-most-iota-r-times-chi-Psi|S38942]] **refereed** relaxed-rank sandwich - max of chi(Psi), iota_r(m) and chi(W_r tensor Psi) is at most rho_r(m;Psi), which is at most min of iota_r(m) chi(Psi) and chi(W_m tensor Psi); so rho_2 = chi(Psi) and rho_4 is at most 2 chi(Psi) (theorem, priority high)
-- [[S38945-iota-5-m-exceeds-a-quarter-of-log-log-m-minus-2|S38945]] **refereed** iota_5(m) > (1/4) log2 log2 m - 2; more generally any vector constant alpha on units and constant beta != alpha on 5-sets has stabilizer rank above (1/4) log2 log2 m - 2 (theorem, priority high)
-- [[S38946-zero-sum-free-edge-colourings-give-W-imitators-of-rank-2-to-the-q-plus-1-and-Cayley-colourings-are-capped-at-rank-sqrt-m|S38946]] **refereed** an F_2^q edge colouring of K_m with no zero-sum 5-clique gives a 5-imitator of W_m of stabilizer rank at most 2^(q+1); Cayley colourings of F_2^n need n <= 2q+2, so this family built from them has rank at least sqrt(m) (proposition)
+- [[S38941-imitation-rank-is-monotone-and-subadditive-equals-1-for-r-at-most-2-and-ceil-m-over-2-for-m-at-most-r|S38941]] **refereed** imitation rank is nondecreasing in r and m, subadditive in m, equals 1 for r at most 2, equals ceil(m/2) for m at most r, and is at least ceil(min(r,m)/2) (theorem, priority archived)
+- [[S38942-relaxed-rank-sandwich-max-of-chi-Psi-iota-r-and-chi-W-r-tensor-Psi-at-most-rho-r-at-most-iota-r-times-chi-Psi|S38942]] **refereed** relaxed-rank sandwich - max of chi(Psi), iota_r(m) and chi(W_r tensor Psi) is at most rho_r(m;Psi), which is at most min of iota_r(m) chi(Psi) and chi(W_m tensor Psi); so rho_2 = chi(Psi) and rho_4 is at most 2 chi(Psi) (theorem, priority archived)
+- [[S38945-iota-5-m-exceeds-a-quarter-of-log-log-m-minus-2|S38945]] **refereed** iota_5(m) > (1/4) log2 log2 m - 2; more generally any vector constant alpha on units and constant beta != alpha on 5-sets has stabilizer rank above (1/4) log2 log2 m - 2 (theorem, priority archived)
+- [[S38946-zero-sum-free-edge-colourings-give-W-imitators-of-rank-2-to-the-q-plus-1-and-Cayley-colourings-are-capped-at-rank-sqrt-m|S38946]] **refereed** an F_2^q edge colouring of K_m with no zero-sum 5-clique gives a 5-imitator of W_m of stabilizer rank at most 2^(q+1); Cayley colourings of F_2^n need n <= 2q+2, so this family built from them has rank at least sqrt(m) (proposition, priority archived)
 

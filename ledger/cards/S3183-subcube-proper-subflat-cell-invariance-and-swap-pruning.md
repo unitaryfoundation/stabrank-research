@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-4]
 referees: []
-tags: [dicke, coordinate-subcube, singleton-pinning, swap-dimension-pruning, downward-induction, round31]
+tags: [Dicke, coordinate-subcube, singleton-pinning, swap-dimension-pruning, downward-induction, round31]
 superseded_by: S3996
 statement_sha: 41d232d7fdd32e67
 ---

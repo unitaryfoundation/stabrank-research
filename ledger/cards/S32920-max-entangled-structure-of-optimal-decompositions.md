@@ -4,7 +4,7 @@ aliases: [S32920]
 kind: theorem
 title: optimal decompositions of psi_{a,b} have |T minus T_max| <= (a+K_a)(gamma(a,b) - ceil(b/2)); one optimal decomposition with |T_max| <= (1/2 - eps) b at infinitely many b gives lambda(a) >= 1/2 + eps/(a-1+K_a)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0326, S0350, S32830]
@@ -37,3 +37,4 @@ Twist caveat: the inputs of S32830 are the same for every signing $\psi^{\mathsf
 
 - 2026-11-21 created in round 52 by referee line 05 (strengthening of S32833); unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

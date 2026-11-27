@@ -10,9 +10,9 @@ A stabilizer-spanned subspace $V\subseteq\mathbb Q(i)^{2^n}$ with $\dim V=M$ is 
 
 ## Open: conjectures and questions (3)
 
-- [[S0131-Conj-rigid-log-shallow|S0131]] **open** Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V (conjecture)
+- [[S0131-Conj-rigid-log-shallow|S0131]] **open** Conj: rigid spans are logarithmically shallow, a_max(V) <= 2 log2 dim V (conjecture, priority parked)
 - [[S0137-Q-E6-and-kerdock-rigidity|S0137]] **open** Q: rigidity and a_max of the E(6) gadget minus one phase, and functional dependence inside Kerdock sets (question, priority parked)
-- [[S0565-is-A-attained-by-rigid-spans|S0565]] **open** Question - is A(M) attained by rigid spans, A_rig(M) = A(M)? (would make S0131 imply S0426) (question)
+- [[S0565-is-A-attained-by-rigid-spans|S0565]] **open** Question - is A(M) attained by rigid spans, A_rig(M) = A(M)? (would make S0131 imply S0426) (question, priority parked)
 
 ## Refereed (17)
 
@@ -20,19 +20,19 @@ A stabilizer-spanned subspace $V\subseteq\mathbb Q(i)^{2^n}$ with $\dim V=M$ is 
 - [[S0123-rigidity-multiplicative|S0123]] **refereed** rigidity is multiplicative; stabilizer states of a rigid tensor product are product states (theorem)
 - [[S0124-exponent-additive-rigid-products|S0124]] **refereed** a_max and the stabilizer lattice are additive/multiplicative on products with a Pauli-pair-free factor (theorem)
 - [[S0125-sieve-tower-2logM|S0125]] **refereed** sieve tower: rigid spans of dimension M with a_max = 2 log2 M and an integral vector of exchange depth 2 log2 M (proposition)
-- [[S0127-single-flat-generic-shallow|S0127]] **refereed** single-flat families whose phases are not functions of each other have depth <= 2 (Kerdock clusters shallow) (proposition)
-- [[S0133-invariant-subwebs-rigid-trivial|S0133]] **refereed** a Pauli leaving a sub-web of a rigid span invariant fixes every piece up to sign; projections see rigid spans only through sub-sum minimality (theorem)
+- [[S0127-single-flat-generic-shallow|S0127]] **refereed** single-flat families whose phases are not functions of each other have depth <= 2 (Kerdock clusters shallow) (proposition, priority archived)
+- [[S0133-invariant-subwebs-rigid-trivial|S0133]] **refereed** a Pauli leaving a sub-web of a rigid span invariant fixes every piece up to sign; projections see rigid spans only through sub-sum minimality (theorem, priority archived)
 - [[S0136-hereditary-rigidity|S0136]] **refereed** hereditary rigidity: sub-spans of a rigid span are rigid, have dominated exponents, and contain no Pauli pair (lemma)
-- [[S0377-rigid-span-generic-multiplicativity|S0377]] **refereed** rigid 2-dim spans are generically multiplicative - chi(psi tensor psi) = 4 for all but finitely many rays psi of V (theorem)
-- [[S0423-separating-configurations|S0423]] **refereed** separating configurations - a 2^k-point configuration on which all phase ratios to tau_l are characters bounds the depth of tau_l by 2k (lemma)
+- [[S0377-rigid-span-generic-multiplicativity|S0377]] **refereed** rigid 2-dim spans are generically multiplicative - chi(psi tensor psi) = 4 for all but finitely many rays psi of V (theorem, priority archived)
+- [[S0423-separating-configurations|S0423]] **refereed** separating configurations - a 2^k-point configuration on which all phase ratios to tau_l are characters bounds the depth of tau_l by 2k (lemma, priority archived)
 - [[S0500-atom-count-corrected|S0500]] **refereed** atom count (corrected): a coherent family with as many atoms as pieces spans rho Q(i)^atoms; rays are twisted flat unions of atoms; L_V/L_B is the cokernel of the atom-value matrix (proposition)
-- [[S0501-chains-never-rigid-corrected|S0501]] **refereed** halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is (proposition)
-- [[S0560-multiplicity-3-span-with-a-max-4|S0560]] **refereed** a multiplicity-3 basis of dimension 6 on 6 qubits spans a rigid V with a_max(V) = 4; the K <= 3 lattice lemma needs C >= 4 (computation)
-- [[S0564-a-max-not-bounded-by-rigid-subspans|S0564]] **refereed** a_max(V) is not bounded by the rigid sub-spans of V - a 5-dimensional span on 4 qubits with a_max 2 whose rigid ray-spanned sub-spans all have a_max <= 1 (computation)
+- [[S0501-chains-never-rigid-corrected|S0501]] **refereed** halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is (proposition, priority archived)
+- [[S0560-multiplicity-3-span-with-a-max-4|S0560]] **refereed** a multiplicity-3 basis of dimension 6 on 6 qubits spans a rigid V with a_max(V) = 4; the K <= 3 lattice lemma needs C >= 4 (computation, priority archived)
+- [[S0564-a-max-not-bounded-by-rigid-subspans|S0564]] **refereed** a_max(V) is not bounded by the rigid sub-spans of V - a 5-dimensional span on 4 qubits with a_max 2 whose rigid ray-spanned sub-spans all have a_max <= 1 (computation, priority archived)
 - [[S0709-hadamard-length-bound-sharp|S0709]] **refereed** the Hadamard length bound l(V) <= M log2 M is attained at every power of 2 (sieve tower, V4 tower) (proposition, priority archived, inherited)
-- [[S1140-record-layer-tiles-are-lattice-deep|S1140]] **refereed** the record tiles of S0312 at layers 4, 5, 6 are lattice-deep - e_min = 4, 4, 6 (tile spans G16, G36 rigid with e_min 2) (theorem)
+- [[S1140-record-layer-tiles-are-lattice-deep|S1140]] **refereed** the record tiles of S0312 at layers 4, 5, 6 are lattice-deep - e_min = 4, 4, 6 (tile spans G16, G36 rigid with e_min 2) (theorem, priority archived)
 - [[S4181-rank-2-exchange-depth-classification-corrected|S4181]] **refereed** rank 2 (corrected S0110): depth <= 2 in the pair; distinct flats 0; lambda non-constant R/varpi; constant times (-1)^q with q non-affine R/varpi^2, level set q=c flat iff q+c+1 is a product of two affine functions; affine q gives e_min 0 (proposition)
-- [[S4194-three-real-phases-rigidity-and-full-support-rays|S4194]] **refereed** three real quadratic phases on one flat, rigid iff pairwise rigid, and every full-support ray lies in a pair span (theorem)
+- [[S4194-three-real-phases-rigidity-and-full-support-rays|S4194]] **refereed** three real quadratic phases on one flat, rigid iff pairwise rigid, and every full-support ray lies in a pair span (theorem, priority archived)
 
 ## Refuted: do not state these again (11)
 

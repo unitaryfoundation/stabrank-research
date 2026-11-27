@@ -4,7 +4,7 @@ aliases: [S40926]
 kind: conjecture
 title: Conj MVPR(alpha) - mod-r vector-valued point-rank above 4/3 for arbitrarily entangled stabilizer decompositions
 status: stated
-priority: high
+priority: parked
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001]
@@ -48,3 +48,4 @@ Restatement check:
 ## History
 
 - 2026-11-25 created in round 62 by line 14 (wave 3).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

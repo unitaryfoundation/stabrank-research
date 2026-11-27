@@ -4,7 +4,7 @@ kind: computation
 status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: normal
-tags: [dicke, computation, krawtchouk, column-multiplicity, affine-flats, verification]
+tags: [Dicke, computation, krawtchouk, column-multiplicity, affine-flats, verification]
 uses: [S2560, S2561, S2562, S2563, S4110]
 related: [S2565, S2567, S2568]
 created: 2026-10-22

@@ -4,7 +4,7 @@ aliases: [S36472]
 kind: theorem
 title: a G1-free descent is superlinear - if every optimal decomposition of W_a x W_b with m/2 <= a,b <= m is single-served at a top term, then gamma(m,m) >= m^(3/2)/24
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0320, S36471, S36372]
@@ -35,3 +35,4 @@ Conditional (the hypothesis is a model, the negation of gap G1 at every stage). 
 
 - 2026-11-22 created in round 55 by line 01.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/06-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

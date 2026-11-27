@@ -4,7 +4,7 @@ aliases: [S1140]
 kind: theorem
 title: the record tiles of S0312 at layers 4, 5, 6 are lattice-deep - e_min = 4, 4, 6 (tile spans G16, G36 rigid with e_min 2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0120, S0123, S0124, S0312]
@@ -35,3 +35,4 @@ The records $c^*_4\le9/256$, $c^*_5\le1/64$, $c^*_6\le27/4096$ come from tiles w
 
 - 2026-10-10 created in round 29 by route 27.
 - 2026-10-10 refereed Correct by round 29 route 33 (`attacks/round29-depth/33-referee-27.md`, S1140): $G_{16}$, $G_{36}$ rebuilt from the tile records of S0312 with own parser; identities exact; $\Sigma$ by the atom-flat enumerator `r29_02_rays` (not route 27's $5^M$ routine) and $e^{\min}$ by brute force over bases: $[0,0,2]$, $e^{\min}=2$ for both tiles, $K=17$, $|\Sigma|=9$, $[0^4,2^4,4]$, $e^{\min}=4$ for both products (`scripts/r29_33_tiles.py`); layer 6 by S0123/S0124 re-derived. `uses` + S0120 (rigid). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

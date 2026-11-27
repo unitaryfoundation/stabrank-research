@@ -4,7 +4,7 @@ aliases: [S37785]
 kind: conjecture
 title: ESh - existence-form sharing at layer 3 - for m/2 <= c <= m some optimal decomposition of W_m (x) W_m (x) W_c has a third-block Pauli projector of drop at least m^(1+eps)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0337]
@@ -37,3 +37,4 @@ Restatement check: no size hypothesis on $T$; not vacuous under a lower bound (a
 
 - 2026-11-23 created in round 57 by line 04 (third-layer adversary).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1682]
 kind: computation
 title: per-z tuples of deep L=1 two-strand chain vectors - the solutions of sum x_l o_l = c mod 2 are 128 to 416 tuples, only 64 of them common twists; block twists and zero slices occur
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0662, S0663, S1541, S1680]
@@ -34,3 +34,4 @@ These are the candidates for one Walsh slice $b_z$ of a lift in $V$ ([[S1680]]).
 
 - 2026-10-10 created in round 30 by route 04.
 - 2026-10-10 refereed Correct after fix by round 30 route 19 (`attacks/round30-structure/19-referee-04.md` Section 7): independent plain meet in the middle (`scripts/r30_19_mitm.py`, `r30_19_lift.py`, no $G_c$ reduction) on all deep classes of both chains: $64$ classes up to $\mu_4$ each, $|T|\in\{128,256,320,416\}$, exactly $64$ common twists in every class; tuples with a zero option in the $320$- and $416$-classes ($64$ and $160$). Statement fixed before first build: the sentence "Without the congruence (integrality only) there are more than $2\cdot10^6$ solutions." removed (one vector, unlogged run) and moved to the Description. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

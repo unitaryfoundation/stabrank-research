@@ -4,7 +4,7 @@ aliases: [S4162]
 kind: theorem
 title: Greedy core-regular refinement of a heavy hub and leaf count of a telescoping coset tree
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S3797, S3880, S3887, S4040]
@@ -14,7 +14,7 @@ related: [S2888, S2883, S2887, S3022, S3784]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-5, attacks/round36-referee/referee-N14.md]
 referees: [attacks/round37-referee/referee-R33.md]
 superseded_by:
-tags: [round36, dicke, core-refinement, telescoping-tree, leaf-count]
+tags: [round36, Dicke, core-refinement, telescoping-tree, leaf-count]
 lean:
 statement_sha: bbee36f0792b6ff4
 ---
@@ -52,3 +52,4 @@ Proof. (1) Put $s_i = |F_{\mathrm{full}}^{\mathrm{deep}}(F_i)|$. The $s_i$ stric
 - 2026-10-30 created in round 36 by agent Z9, successor of S2888.
 - 2026-10-30 Created in round 36 by agent Z9, successor of S2888; see attacks/round36-referee/Z9-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. $s_i$ strictly increase, so step costs are distinct terms; S3880's contrapositive gives each step. Padding is injective for fixed $j$; the hockey-stick identity gives the closed form. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

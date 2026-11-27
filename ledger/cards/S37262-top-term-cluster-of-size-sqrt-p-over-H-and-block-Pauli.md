@@ -4,7 +4,7 @@ aliases: [S37262]
 kind: theorem
 title: square-root cluster at a top term - if pi_t is at least 2 (s+1)^2 H_K, then s other terms have sum of (delta+1) at most pi_t - 2 and one Hermitian Pauli with two ones of its X-part in B fixes t and them
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S37260, S36780, S36660]
@@ -35,3 +35,4 @@ Replaces the shell recursion of S37020(b) ($s$ terms within $\approx6^s\Lambda(K
 
 - 2026-11-23 created in round 56 by line 01.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/08-referee-01a.md, attacks/round56-milestone/09-referee-01b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

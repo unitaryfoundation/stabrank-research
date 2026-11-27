@@ -4,7 +4,7 @@ aliases: [S4465]
 kind: theorem
 title: Elimination of a block-additive cluster - sunflowers cost a factor q^2 and the uncovered variables, not a code dimension
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S3421, S4391, S4394, S4460]
@@ -37,3 +37,4 @@ A replacement for the code step of S2300(2), S2301(1) on block-additive clusters
 
 - 2026-10-31 created in round 39 by agent L02.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T04.md`): Correct. Telescoping, the term count $t+r$, codimension $\le1$, S4394(A) with $t_0=1$, $\mathbb E_w\|(1-\tau_w)g\|^2=2\|D_jg\|^2$ and Cauchy-Schwarz all check; the constant $4q^2$ and both corollaries recomputed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

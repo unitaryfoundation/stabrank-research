@@ -4,7 +4,7 @@ aliases: [S33537]
 kind: conjecture
 title: Conj L2 at bounded excess - decompositions of W_m with ceil(m/2)+K terms have a representation with normalized coefficients of bounded l2 norm, uniformly in K
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -14,7 +14,7 @@ related: [S33230, S33536, S33531, S33532, S33534, S33538]
 proofs: []
 referees: []
 superseded_by:
-tags: [W-state, stability, norm-based, open]
+tags: [W-state, stability, NORM-BASED, open]
 lean:
 statement_sha: 5a422b83666f44d3
 ---
@@ -35,3 +35,4 @@ The bounded-excess $\ell^2$ form of W-stability; by [[S33536]](a) it implies [[S
 
 - 2026-11-22 created in round 52 (wave 3) by line 30.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

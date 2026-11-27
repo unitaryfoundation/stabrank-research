@@ -4,7 +4,7 @@ aliases: [S2262]
 kind: theorem
 title: "truncated isotropic-coset closure V_mu^icell(W), exponent-0 isotropic-atom closure V_mu^iatom(W), and 4^mu functorial half-sum closure"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0423, S0424, S0710, S0741, S0820, S0821, S1902, S2100, S2101, S2162, S2163, S2260, S4192, S4242]
@@ -45,3 +45,4 @@ Proved in `attacks/round30-structure/30-referee22-acell-pipeline.md` Section 4 (
 - 2026-10-14 created in round 30 by agent 4 (route 30).
 - 2026-10-30 Needs the single-point puncture at $k=3$, $|T|=7$, kept in S4192(3). attacks/round36-referee/Y3-report.md.
 - 2026-10-31 Route 30 section 4 invokes S2260, not S2102; the isotropic clause of S2164 stands in S4242(2); attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

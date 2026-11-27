@@ -4,7 +4,7 @@ aliases: [S35614]
 kind: conjecture
 title: UD-exists - some near-optimal decomposition of D^n_3 has every triple-covering term of dimension at most C K^mu, mu < 2/3
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ The existential, padding-proof form of the wave-3 face-dimension target UD (the 
 
 - 2026-11-22 created in round 53 by line 12.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

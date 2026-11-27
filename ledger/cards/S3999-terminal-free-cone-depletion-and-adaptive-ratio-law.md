@@ -4,7 +4,7 @@ aliases: [S3999]
 kind: theorem
 title: Terminal free-cone depletion and adaptive ratio law for the subcube cascade
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3992, S3993, S3997, S3998]
@@ -14,7 +14,7 @@ related: [S3184, S2886]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-3, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-5]
 referees: [attacks/round36-referee/referee-N99.md]
 superseded_by:
-tags: [dicke, subcube-cascade, adaptive-stepping, free-cone-depletion, round35]
+tags: [Dicke, subcube-cascade, adaptive-stepping, free-cone-depletion, round35]
 statement_sha: 5264d0ac89c3f838
 ---
 
@@ -45,3 +45,4 @@ Proof sketch. Stopping at $R$ with $n_R > T_*$ means no $t$-subset of $F_{\mathr
 
 - 2026-10-30 created in round 35 by agent W2-K, successor of S3184(2),(3), for arbitrary subfamilies.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N99.md`): Correct. The stopping test reads $s_0^{\mathcal{Q}_R}(W_{T'}) = |S_R \cap C_0(A_{T'})|$; the double count at $U = \emptyset$ runs over $K^{(0)}$ only; $n_i > \alpha n_{i-1}$ and $\binom{\lfloor \alpha m \rfloor}{k} \le \alpha^k\b
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

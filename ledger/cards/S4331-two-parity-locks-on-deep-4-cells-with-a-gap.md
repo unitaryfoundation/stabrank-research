@@ -4,7 +4,7 @@ aliases: [S4331]
 kind: lemma
 title: Two parity locks on a deep 4-cell with leader gap at least 2, and no Hadamard atom there
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2940, S3622]
@@ -14,7 +14,7 @@ related: [S3265, S2943, S3872, S3260, S4332, S4335]
 proofs: [attacks/round38-prove/P02-note.md#s4331]
 referees: [attacks/round38-prove/referee-Q03.md]
 superseded_by:
-tags: [dicke, 4-cells, parity-locking, phase-atom, hadamard, successor, round38]
+tags: [Dicke, 4-cells, parity-locking, phase-atom, hadamard, successor, round38]
 lean:
 statement_sha: e24185d2c1bf4fd0
 ---
@@ -47,3 +47,4 @@ The hypotheses are sharp at $e_{\mathrm{sh}}=0$: gap $1$ fails in (a) at $(3,3,2
 - 2026-10-31 created in round 38 by agent P02 as the successor of S3265.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q03.md`): Correct. Reduction $(*)$ at scale $\varpi^{e_{l_3}}$ recomputed: leader sum valuation $D$ or $\ge D+1$, so $w$ is constant; congruence mod $\varpi^2$ gives the parity in each case. Proportional columns exclude Hadamard. |
 - 2026-10-31 Created in round 38 as the successor of S3265: two parity locks from a leader gap at least 2; see attacks/round38-prove/P02-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

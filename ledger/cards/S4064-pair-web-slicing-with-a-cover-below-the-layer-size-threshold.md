@@ -4,7 +4,7 @@ aliases: [S4064]
 kind: theorem
 title: Pair-web slicing with an overlap cover at any threshold up to a_N + ceil(7k/2), and the k = 5 conditional
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3832]
@@ -14,7 +14,7 @@ related: [S2244, S2243, S2150, S2707]
 proofs: [attacks/round35-repair/W3-D-note.md#sec-3]
 referees: [attacks/round36-referee/referee-N100.md]
 superseded_by:
-tags: [dicke, pair-web, slicing, layer-5, successor]
+tags: [Dicke, pair-web, slicing, layer-5, successor]
 lean:
 statement_sha: 55da1cc3942f7b92
 ---
@@ -44,3 +44,4 @@ Clause 2 is not a reduction from S2149: its hypothesis is a Hilbert bound on a c
 
 - 2026-10-30 created in round 35 by agent W3-D as successor of S2244.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N100.md`): Correct. Monotonicity chain checks, needing "at least 3" in $\mathrm{Ov}_3$ (S2243). S3832 at $T_1=T_2=T_0$ gives clause 1. $M(M+1)/2\le M^2$ and $4+2\epsilon<5$ give clause 2. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

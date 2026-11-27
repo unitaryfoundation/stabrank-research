@@ -4,7 +4,7 @@ aliases: [S41520]
 kind: theorem
 title: higher-field F_q-spread decompositions at exact size m^2/4 and m^3/8 refuting universal bounded-distance connectivity kappa_5 <= o(m^2) and common-Pauli covering C_bar_cp(.; 7) <= o(m^2) (corrects S41360 proof of D_A^* upper bound; non-NORM-BASED)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0301, S0318, S0319, S36780, S40721, S40727, S41042, S41043, S41123, S41125]
@@ -14,7 +14,7 @@ related: [S0339, S37883, S37940, S40803, S40841, S41241, S41360, S41361]
 proofs: [attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md, attacks/round62-dicke-beyond-32-25/29-referee-25.md]
 referees: []
 superseded_by:
-tags: [W-state, second-layer, third-layer, spread, connectivity, common-Pauli, calibration, barrier, construction, non-norm-based, round62]
+tags: [W-state, second-layer, third-layer, spread, connectivity, common-Pauli, calibration, barrier, construction, non-NORM-BASED, round62]
 lean:
 statement_sha: b2b577e8940b6f5b
 ---
@@ -56,3 +56,4 @@ Closes a genuine proof gap in (c.1) and makes two minor Statement/frontmatter re
 ## History
 
 - 2026-11-25 created in round 62 by referee 29 as corrected replacement for [[S41360]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S40603]
 kind: lemma
 title: random stabilizer contraction preserves block X-codimension up to O(sqrt log) via symplectic Lagrangian formula and Clifford 2-design (corrects S40405)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S36780]
@@ -36,3 +36,4 @@ Corrected replacement for [[S40405]]. Adds the explicit definition of the pure-$
 ## History
 
 - 2026-11-25 created in round 62 by referee 06 as corrected replacement for S40405.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

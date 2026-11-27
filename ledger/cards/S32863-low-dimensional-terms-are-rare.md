@@ -4,7 +4,7 @@ aliases: [S32863]
 kind: theorem
 title: low-dimensional terms are rare - sum over terms of 2^(-dim span) <= r - ceil(n/2) + 1 + r 2^(2-n) for every decomposition of delta_{n,2}
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S32861, S32862]
@@ -35,3 +35,4 @@ In particular, for every $t\ge0$ at most $2^t\big(r-\lceil\frac n2\rceil+1+r2^{2
 
 - 2026-11-21 created in round 52 by line 03.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

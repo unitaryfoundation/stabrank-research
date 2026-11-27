@@ -10,12 +10,12 @@ For a rank-attaining decomposition $B$: $t=\sum_{l\le M}b_ls_l$ let $\vec e(B)$ 
 
 ## Refereed (6)
 
-- [[S0151-exchange-stable-exist|S0151]] **refereed** exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span (theorem)
-- [[S0152-reduction-to-totally-deep-webs|S0152]] **refereed** reduction to totally deep webs: every e_min(t) is the depth of a totally deep exchange-stable web of a modified target (theorem, priority high)
-- [[S0359-log-exchange-law-implies-exact-D5|S0359]] **refereed** the universal exchange law in log form (S0157) gives chi(D^n_5) = Omega((n/log n)^5) (theorem)
-- [[S0384-exchange-stable-tower-law-iff-A-le-2log|S0384]] **refereed** the exchange-stable tower law e <= 2 log2 |W_(e-1)| is equivalent to A(M) <= 2 log2 M (proposition)
-- [[S0440-profile-totally-deep-exchange-stable-corrected|S0440]] **refereed** profile of a totally deep exchange-stable web, corrected (relative test vector, flip may be absorbed by the target) (proposition)
-- [[S4211-exchange-hypothesis-implies-goal-corrected|S4211]] **refereed** the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) <= max(0, f(chi(t))); polynomial f gives the goal, log f gives (n/log n)^5 (theorem, priority high)
+- [[S0151-exchange-stable-exist|S0151]] **refereed** exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span (theorem, priority archived)
+- [[S0152-reduction-to-totally-deep-webs|S0152]] **refereed** reduction to totally deep webs: every e_min(t) is the depth of a totally deep exchange-stable web of a modified target (theorem, priority archived)
+- [[S0359-log-exchange-law-implies-exact-D5|S0359]] **refereed** the universal exchange law in log form (S0157) gives chi(D^n_5) = Omega((n/log n)^5) (theorem, priority archived)
+- [[S0384-exchange-stable-tower-law-iff-A-le-2log|S0384]] **refereed** the exchange-stable tower law e <= 2 log2 |W_(e-1)| is equivalent to A(M) <= 2 log2 M (proposition, priority archived)
+- [[S0440-profile-totally-deep-exchange-stable-corrected|S0440]] **refereed** profile of a totally deep exchange-stable web, corrected (relative test vector, flip may be absorbed by the target) (proposition, priority archived)
+- [[S4211-exchange-hypothesis-implies-goal-corrected|S4211]] **refereed** the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) <= max(0, f(chi(t))); polynomial f gives the goal, log f gives (n/log n)^5 (theorem, priority archived)
 
 ## Refuted: do not state these again (4)
 

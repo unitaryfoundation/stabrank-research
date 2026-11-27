@@ -4,7 +4,7 @@ aliases: [S4450]
 kind: theorem
 title: Coset Gram bound for combinations of quadratic phases, with the isotropic case tight on the tower
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4270]
@@ -42,3 +42,4 @@ Its limit is S4457: on chains it costs the diameter.
 - 2026-10-31 created in round 39 by agent L01.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T01.md`): Correct. Lemma 0.1, Lemma 0.2 and the coset identity from S4270 rechecked; Parseval, Cauchy-Schwarz and the $\frac12(\|f_i\|^2+\|f_{i'}\|^2)$ step all hold; density and the isotropic case follow. Checked on $s=1,2$, the tower, ze
 - 2026-10-31 Round 39 line report, with what failed and why: `attacks/round39-fullsupport/L01-report.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

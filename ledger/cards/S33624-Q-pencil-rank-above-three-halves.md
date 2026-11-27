@@ -4,7 +4,7 @@ aliases: [S33624]
 kind: question
 title: is tau_3(l) >= (3/2 + eps) l - C, i.e. does W_3 times a generic weighted W_l need more than (3/2 + eps) l stabilizer terms (conjectured value 2l)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33622, S33623]
@@ -37,3 +37,4 @@ Why it is hard. The step $\tau(\ell)\ge\tau(\ell-1)+2$ follows from any map that
 
 - 2026-11-22 created in round 52 by line 33.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

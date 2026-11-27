@@ -4,7 +4,7 @@ aliases: [S4411]
 kind: theorem
 title: affine fibre maps on flats glue to one affine section under a hull condition, and the lift pulls back to a 0/1 vector with the same coefficients
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100]
@@ -41,3 +41,4 @@ Proof idea: extend an affine map from a flat to a larger flat by defining the li
 - 2026-10-31 created in round 38 by agent P10 as the successor of S3534.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q19.md`): Correct. Hull induction rederived: (b) gives $\bar g_j=\bar f_j$ on $D_j\cap W_j$, (a) gives a direct sum with $v$. Any other overlap with $A_j$ lies in $A_i$, so nothing is missed. Graph pullback is a stabilizer state. |
 - 2026-10-31 Created in round 38 as successor of S3534: affine gluing under a hull condition and the graph pullback; see attacks/round38-prove/P10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

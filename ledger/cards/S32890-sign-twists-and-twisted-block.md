@@ -4,7 +4,7 @@ aliases: [S32890]
 kind: proposition
 title: sign twists D_B preserve gamma(3,b) and every input of S0367 but not T_E; the twisted block decomposition of psi^B_{3,3l} has 2l Schmidt-rank-4 terms, optimal at b = 6 with |T_E| = 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0319, S0323, S0326, S0363, S0367]
@@ -33,3 +33,4 @@ Adversary result against [[S0368]]. Every input of [[S0367]] (row counts, the pi
 
 - 2026-11-21 created in round 52 by line 04 (adversary).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/08-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

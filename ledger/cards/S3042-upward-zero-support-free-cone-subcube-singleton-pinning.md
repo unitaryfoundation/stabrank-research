@@ -12,7 +12,7 @@ author: round31-argon-38
 uses: [S0001, S0047, S2142, S2240, S2303, S2560, S2620, S2621, S2727, S2761, S2824, S2882, S4103, S4130]
 related: [S0023, S0045, S0351, S0622, S2149, S3040, S3041, S3044, S3045, S4134]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
-tags: [dicke, upward-free-cone-subcube, singleton-pinning, degree-2-polynomial, downward-induction, round31]
+tags: [Dicke, upward-free-cone-subcube, singleton-pinning, degree-2-polynomial, downward-induction, round31]
 referees: [attacks/round35-repair/referee-R13.md]
 statement_sha: af302953ef76cda6
 ---

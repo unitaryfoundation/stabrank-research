@@ -4,7 +4,7 @@ aliases: [S39441]
 kind: theorem
 title: tower slice - every decomposition of W_m^(x)J satisfies sum of survival-weighted prices >= Q(n - 2J); exact for pair products and complete terms; support uncertainty on O^J is dominated by AND
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S4483, S38850, S39440]
@@ -38,3 +38,4 @@ Restricting to a flat meeting the target in one point turns any W-tower decompos
 
 - 2026-11-23 created in round 60 by line 02.
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

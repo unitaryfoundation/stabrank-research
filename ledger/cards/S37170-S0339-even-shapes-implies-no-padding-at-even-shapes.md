@@ -4,7 +4,7 @@ aliases: [S37170]
 kind: proposition
 title: S0339 at even shapes implies NP, NP-B-poly and its existence form at every even shape - profile-minimal optimal decompositions of W_a x W_b are then exact grid partitions
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S0004, S37103]
@@ -35,3 +35,4 @@ Proof: at even shapes the product decomposition (terms $\omega_I\otimes\omega_J$
 
 - 2026-11-23 created in round 55 by referee 21 (referee of line 19).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); one-sided assumes/concludes moved to related: S0339; proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S37105]
 kind: conjecture
 title: Conj NP-B-poly in existence form - every W_a x W_b has some optimal decomposition with a top term that is not padded, below a polynomial threshold, by few terms sharing a block-directed Pauli
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001]
@@ -35,3 +35,4 @@ The existence form of S36822: one good optimal decomposition and one good top te
 
 - 2026-11-23 created in round 55 by line 19 (LNP0 adversary).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

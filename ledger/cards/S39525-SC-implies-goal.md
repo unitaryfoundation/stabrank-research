@@ -4,7 +4,7 @@ aliases: [S39525]
 kind: theorem
 title: reduction - slice concentration SC_J(eps) (S39524) implies chi(W_m^(x)J) >= m^(2+eps) at a fixed height J, hence the goal S0023 through the height lemma S38018
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S39520, S38018]
@@ -40,3 +40,4 @@ Reading. This is the absolute form of skeleton uncertainty made exact on the AND
 
 - 2026-11-23 created in round 60 by line 04 (embedding adversary).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/07-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

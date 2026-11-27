@@ -4,7 +4,7 @@ aliases: [S34880]
 kind: proposition
 title: block-sieve schemes - with every cleaner active on at most K blocks, the cleaners number at least (1/K) sum over B of chi(1_{E_|B|}); the one-block scheme has K = 1 and |T| <= chi(D^n_3) + 4, so sharing says nothing about c*_3
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0309, S34132, S34763]
@@ -45,3 +45,4 @@ Correct form of the reading attached to [[S34763]](b) by line 69. Line 69 claime
 
 - 2026-11-22 created in round 52 by referee line 73 (review of line 69).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

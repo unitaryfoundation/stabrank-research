@@ -13,7 +13,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2822, S3142]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
-tags: [dicke, sunflower-isomorphism, distance-4-code, hull-quotient, referee-synthesis]
+tags: [Dicke, sunflower-isomorphism, distance-4-code, hull-quotient, referee-synthesis]
 superseded_by: S2841
 statement_sha: 5631c502f8c8f413
 ---

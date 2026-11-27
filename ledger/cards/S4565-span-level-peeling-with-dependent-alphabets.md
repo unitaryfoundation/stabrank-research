@@ -4,7 +4,7 @@ aliases: [S4565]
 kind: theorem
 title: Span-level peeling - product families with dependent alphabets have peak at most (1 + (beta-1) m)^h with h about a log s
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S4460]
@@ -37,3 +37,4 @@ The peak recursion holds at the level of spans, so it survives the relations tha
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U06.md`): Correct. Clause (1) is Cauchy-Schwarz on an orthonormal basis starting at $p_1$. Recursion depth is at most $h$, exactly $\lfloor\log_2s\rfloor$ at $a=2$. $\beta\le4$ is S4460(g) after rescaling $p$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

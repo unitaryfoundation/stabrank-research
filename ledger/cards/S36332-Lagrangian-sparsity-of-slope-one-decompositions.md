@@ -4,7 +4,7 @@ aliases: [S36332]
 kind: theorem
 title: Lagrangian sparsity - in optimal decompositions of W_m, and in decompositions of W_a (x) W_b within X of a+b, Lagrangian balls around high-dimensional terms hold about r + X terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0030, S36330, S36171]
@@ -14,7 +14,7 @@ related: [S33801, S35860, S36333, S2303]
 proofs: [attacks/round54-second-layer/17-rate-above-one.md]
 referees: [attacks/round54-second-layer/19-referee-17.md]
 superseded_by:
-tags: [W-state, product, Lagrangian, structure, adversary, second-layer, layer-1, norm-based]
+tags: [W-state, product, Lagrangian, structure, adversary, second-layer, layer-1, NORM-BASED]
 lean:
 statement_sha: 9ad00f5b8b74fd26
 ---
@@ -37,3 +37,4 @@ Upper half of the cluster move [[S36330]]: combine it with $\chi(W_k)=\lceil k/2
 
 - 2026-11-22 created in round 54 by line 17.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/19-referee-17.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

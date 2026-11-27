@@ -4,7 +4,7 @@ aliases: [S0666]
 kind: theorem
 title: spans with a multiplicity-3 stabilizer basis have unbounded a_max (2L+2 with 4L+2 pieces)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0421, S0562, S0663, S0662]
@@ -36,3 +36,4 @@ The two-strand chains of [[S0663]] ($L\ge1$) are sign chains, which have multipl
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build): S0421 added to uses for $L=0$.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Correct. Theorem 3.2 re-derived in full for $L\ge1$; explicit instance non-degenerate; independence and multiplicity $\le3$ checked; $L=0$ checked by hand. |
 - 2026-10-30 Referee N40: existence of a non-degenerate chain at every $L$ is its Example. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

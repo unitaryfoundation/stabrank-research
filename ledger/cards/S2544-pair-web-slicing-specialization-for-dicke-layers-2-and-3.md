@@ -12,7 +12,7 @@ concludes: []
 related: [S0338, S0351, S1125, S3832, S4421]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, second-layer, third-layer, pair-web-slicing, superlinear-lower-bound]
+tags: [Dicke, second-layer, third-layer, pair-web-slicing, superlinear-lower-bound]
 superseded_by: S4421
 statement_sha: bbd743c662831498
 ---

@@ -4,7 +4,7 @@ aliases: [S1123]
 kind: theorem
 title: an energy law sum_l delta_l^2 <= C n^alpha M^(1+theta) with alpha + theta < 1 inside optimal second-layer spans implies chi(D^n_2) superlinear
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S1121]
@@ -43,3 +43,4 @@ What the known laws give. The only proved depth law is $a_{\max}\le M\log_2M$ ([
 
 - 2026-10-10 created in round 29 by route 26.
 - 2026-10-10 refereed Correct by round 29 route 28 (`attacks/round29-depth/28-referee-26.md` §4: both cases of the minimum, the $\epsilon$ range, "superlinear iff $\alpha+\theta<1$" and the comparison with S0634 at $k=2$ checked). Fixes before first build: Description notes that one decomposition per $n$ suffices and that the law must be target-specific (two-strand chains S0663 violate every universal energy law with $\theta<1$); `related` += S0663, S0664. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

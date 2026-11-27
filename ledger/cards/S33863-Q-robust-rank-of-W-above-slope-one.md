@@ -4,7 +4,7 @@ aliases: [S33863]
 kind: question
 title: is liminf_b chi^(A)(W_b)/b > 1 for some A (A-robust rank of W_b above slope one)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33862]
@@ -39,3 +39,4 @@ It is a one-sided question about $W_b$ alone. Every multiset of stabilizer state
 
 - 2026-11-22 created in round 52 (wave 4) by line 41.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

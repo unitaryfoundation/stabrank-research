@@ -4,7 +4,7 @@ aliases: [S4323]
 kind: lemma
 title: Extensions of a triple subflat - two parity sectors of equal dimension, relative codimension jump, selected hub
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2260, S2940, S3622, S3623, S3624]
@@ -14,7 +14,7 @@ related: [S3267, S3268, S3625, S3626, S4324]
 proofs: [attacks/round38-prove/P01-note.md#S4323]
 referees: [attacks/round38-prove/referee-Q01.md]
 superseded_by:
-tags: [dicke, ambient-subflat, triple-hub, jump-4cells, round38]
+tags: [Dicke, ambient-subflat, triple-hub, jump-4cells, round38]
 lean:
 statement_sha: 650498f8fdd59f88
 ---
@@ -46,3 +46,4 @@ Proof. Inside $E$ the sectors are the level sets of the affine form $\lambda_l+\
 - 2026-10-31 created in round 38 by agent P01 as successor of S3267(2).
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q01.md`): Correct. Sectors are level sets of one affine form on $E$. Fact W follows from S3624's selection rule, the S3623 depth clause and S3622. All constants recomputed. |
 - 2026-10-31 attacks/round38-prove/P01-report.md: successor of S3267(2) in the web of S3624.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

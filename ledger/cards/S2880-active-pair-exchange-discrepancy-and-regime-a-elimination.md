@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-1, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N14.md]
-tags: [dicke, pair-web-exchange, discrepancy-locus, 3-cell, regime-a, round31]
+tags: [Dicke, pair-web-exchange, discrepancy-locus, 3-cell, regime-a, round31]
 statement_sha: a489850c9f958c5f
 ---
 

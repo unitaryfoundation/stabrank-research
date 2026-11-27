@@ -4,7 +4,7 @@ aliases: [S3929]
 kind: lemma
 title: The discrepancy of an admissible shift on a 3-cell branch is a single stabilizer term of depth at most e_cut+2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3750, S3920, S3927]
@@ -43,3 +43,4 @@ Proof. On $\Omega_{T,\zeta}$, $J(x)=T$, so $\Delta_d=\sum_jd_{l_j}\tau_{l_j}$. D
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3087 clause 1.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. $d=0$ off $H_{\mathrm{top}}$ reduces $\Delta_d$ to $T$; deep case by S3750 and (b), boundary case by (a) and S3927. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

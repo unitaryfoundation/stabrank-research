@@ -4,7 +4,7 @@ aliases: [S1481]
 kind: proposition
 title: exact F2-degree of a 0/1 vector is at most depth plus the largest codimension of a term; at most depth for full-support terms
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001]
@@ -33,3 +33,4 @@ Proof: multilinear expansion on $\{0,1\}^n$. In free coordinates of $A_i$, $\tau
 
 - 2026-10-10 created in round 29 by route 44.
 - 2026-10-10 refereed Correct by round 29 route 45 (`attacks/round29-depth/45-referee-44.md` section S1481): normal form, phase factor ($v\ge|T|$), flat factor ($v\ge|T_1|-c$) and the integrality step re-derived; machine checks `scripts/r29_45_val.py` A (all 36720 four-qubit states: $v_\pi([x^T]s)\ge|T|-\mathrm{codim}$, no violation), B (800 random $\mathbb Q(i)$-combinations on 5, 6 qubits, no violation), C (sieve pairs $n=5..8$ degree $3=D+\kappa$, quadric products degree $2m=D$). `uses`: S0346 moved to `related` (only compared, not used). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -12,7 +12,7 @@ where $a_{\max}(V)=\max_{t\in L_V}e^{\min}(V,t)$ is the exponent of the finite $
 
 ## Open: conjectures and questions (1)
 
-- [[S0565-is-A-attained-by-rigid-spans|S0565]] **open** Question - is A(M) attained by rigid spans, A_rig(M) = A(M)? (would make S0131 imply S0426) (question)
+- [[S0565-is-A-attained-by-rigid-spans|S0565]] **open** Question - is A(M) attained by rigid spans, A_rig(M) = A(M)? (would make S0131 imply S0426) (question, priority parked)
 
 ## Stated: no proof attached, or resting on an open card (1)
 
@@ -20,21 +20,21 @@ where $a_{\max}(V)=\max_{t\in L_V}e^{\min}(V,t)$ is the exponent of the finite $
 
 ## Refereed (15)
 
-- [[S0381-worst-exchange-depth-equals-A-of-M|S0381]] **refereed** worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M) (theorem, priority high)
-- [[S0421-least-dim-amax-3-is-4|S0421]] **refereed** answer to S0187 - the least dimension with a_max >= 3 is 4, and a_max <= floor(log2 dim V) + 1 is false (theorem)
+- [[S0381-worst-exchange-depth-equals-A-of-M|S0381]] **refereed** worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M) (theorem, priority archived)
+- [[S0421-least-dim-amax-3-is-4|S0421]] **refereed** answer to S0187 - the least dimension with a_max >= 3 is 4, and a_max <= floor(log2 dim V) + 1 is false (theorem, priority archived)
 - [[S0422-A-of-M-nondecreasing|S0422]] **refereed** A(M) is nondecreasing - adjoining a disjoint point state preserves L_V / L_S(V) (lemma)
-- [[S0560-multiplicity-3-span-with-a-max-4|S0560]] **refereed** a multiplicity-3 basis of dimension 6 on 6 qubits spans a rigid V with a_max(V) = 4; the K <= 3 lattice lemma needs C >= 4 (computation)
-- [[S0561-three-level-sign-chain-a-max-6|S0561]] **refereed** a three-level sign chain of multiplicity 3 with dim V = 12 on 7 qubits has a_max(V) = 6; the K <= 3 lattice lemma needs C >= 6 (computation)
-- [[S0584-A01-of-3-equals-2|S0584]] **refereed** A_01(3) = A(3) = 2 - the 0/1 constraint costs nothing at rank 3 (theorem)
+- [[S0560-multiplicity-3-span-with-a-max-4|S0560]] **refereed** a multiplicity-3 basis of dimension 6 on 6 qubits spans a rigid V with a_max(V) = 4; the K <= 3 lattice lemma needs C >= 4 (computation, priority archived)
+- [[S0561-three-level-sign-chain-a-max-6|S0561]] **refereed** a three-level sign chain of multiplicity 3 with dim V = 12 on 7 qubits has a_max(V) = 6; the K <= 3 lattice lemma needs C >= 6 (computation, priority archived)
+- [[S0584-A01-of-3-equals-2|S0584]] **refereed** A_01(3) = A(3) = 2 - the 0/1 constraint costs nothing at rank 3 (theorem, priority archived)
 - [[S0585-def-A01-of-M-worst-01-exchange-depth|S0585]] **refereed** A_01(M) - the worst exchange-minimal depth of a 0/1 target of stabilizer rank M (definition)
-- [[S0626-A01-power-law-gives-layer-k-bound|S0626]] **refereed** A_01(M) <= C M^theta gives chi(D^n_k) >= min((n/(10k^2 log2 n))^k, (n/(k^2 C))^(k/(1+k theta))) at every layer k; superquadratic iff theta < 1/2 - 1/k (theorem, priority high)
-- [[S0640-half-flip-sign-chains-a-max-2L|S0640]] **refereed** half-flip sign chains with L+1 levels have exact a_max = 2L at dim 4L+2 for L <= 9; A(22) >= 10 refutes S0426 (computation, priority high)
-- [[S0642-sign-chain-on-F2-6-with-a-max-10|S0642]] **refereed** a sign chain on base F_2^6 (9 qubits, dim 30) has a_max = 10 and one on F_2^7 (10 qubits, dim 40) has a_max = 12; refutes the room law S0669 and a_max <= n (computation)
-- [[S0664-A-of-M-at-least-M-over-2-minus-1|S0664]] **refereed** A(M) >= 2 floor((M-2)/4) + 2 >= M/2 - 1, so A(14) >= 8 > 2 log2 14 and the log law S0426 is false (theorem, priority high)
+- [[S0626-A01-power-law-gives-layer-k-bound|S0626]] **refereed** A_01(M) <= C M^theta gives chi(D^n_k) >= min((n/(10k^2 log2 n))^k, (n/(k^2 C))^(k/(1+k theta))) at every layer k; superquadratic iff theta < 1/2 - 1/k (theorem, priority archived)
+- [[S0640-half-flip-sign-chains-a-max-2L|S0640]] **refereed** half-flip sign chains with L+1 levels have exact a_max = 2L at dim 4L+2 for L <= 9; A(22) >= 10 refutes S0426 (computation, priority archived)
+- [[S0642-sign-chain-on-F2-6-with-a-max-10|S0642]] **refereed** a sign chain on base F_2^6 (9 qubits, dim 30) has a_max = 10 and one on F_2^7 (10 qubits, dim 40) has a_max = 12; refutes the room law S0669 and a_max <= n (computation, priority archived)
+- [[S0664-A-of-M-at-least-M-over-2-minus-1|S0664]] **refereed** A(M) >= 2 floor((M-2)/4) + 2 >= M/2 - 1, so A(14) >= 8 > 2 log2 14 and the log law S0426 is false (theorem, priority archived)
 - [[S0706-halving-gives-a-law-for-A|S0706]] **refereed** halving gives a law - H(c,C) gives A(M) <= C(1 + log M), H(c,C M^theta) gives A(M) <= C' M^theta (theorem, priority archived)
 - [[S0709-hadamard-length-bound-sharp|S0709]] **refereed** the Hadamard length bound l(V) <= M log2 M is attained at every power of 2 (sieve tower, V4 tower) (proposition, priority archived, inherited)
-- [[S0940-a-max-4-at-M-4-on-four-qubits-corrected|S0940]] **refereed** a_max = 4 at M = 4 on 4 qubits (corrected) - the rigid real family V4 attains the lower bound A(4) >= 4 (computation)
-- [[S4215-exchange-laws-equivalent-to-A-of-M-f-nonnegative|S4215]] **refereed** the universal exchange laws S0156 and S0157 and hypothesis E-star for nondecreasing f >= 0 are equivalent to growth bounds on A(M) (proposition, priority high)
+- [[S0940-a-max-4-at-M-4-on-four-qubits-corrected|S0940]] **refereed** a_max = 4 at M = 4 on 4 qubits (corrected) - the rigid real family V4 attains the lower bound A(4) >= 4 (computation, priority archived)
+- [[S4215-exchange-laws-equivalent-to-A-of-M-f-nonnegative|S4215]] **refereed** the universal exchange laws S0156 and S0157 and hypothesis E-star for nondecreasing f >= 0 are equivalent to growth bounds on A(M) (proposition, priority archived)
 
 ## Refuted: do not state these again (1)
 

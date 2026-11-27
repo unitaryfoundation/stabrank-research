@@ -4,7 +4,7 @@ aliases: [S1349]
 kind: question
 title: the level-counting cap for MOD_3 - is the loss 2^(D/2) in the depth intrinsic, or can it be poly(D)
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S1340, S1346, S4200]
@@ -35,3 +35,4 @@ $r_D$ is the best lower bound that counting the sets of the level relations of [
 - 2026-10-10 checked by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1349): well posed ($r_D(n)$ is a finite combinatorial quantity, and the quoted lower bound uses only its defining condition, S1346 Steps 2-5). Question, status stays `stated`.
 - 2026-10-10 round 29 route 41 (referee route 43): the second question is answered **no** by [[S1422]]: for every $0/1$ target the counting relation is met by $r\le(n+1)/4+1$ once $D\ge2\log_2n+2$, so the method certifies depth at most about $2\log_2n$; the first question is narrowed to $c_0\sqrt n\,2^{-\lfloor D/2\rfloor}-O(1)\le\log_2r_D\le n2^{-\lfloor D/2\rfloor}+\lfloor D/2\rfloor$ and stays open; the actual-decomposition version is [[S1427]].
 - 2026-10-30 Round 36: the counting relation of item 3 for $t_{3,0}$ is S4200(3), which covers general 0/1 targets. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

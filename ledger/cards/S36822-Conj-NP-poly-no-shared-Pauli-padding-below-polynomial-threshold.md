@@ -4,7 +4,7 @@ aliases: [S36822]
 kind: conjecture
 title: Conj NP-B-poly - in profile-minimal optimal decompositions of W_a x W_b a top term with block projection at least max(p*, r^A) is not padded by r or fewer terms that share a block-directed Pauli with it
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001]
@@ -39,3 +39,4 @@ Not a restatement. A shared-Pauli padding by $r$ terms is a move ($|T|\ge r+1+\g
 
 - 2026-11-22 created in round 55 by line 11.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

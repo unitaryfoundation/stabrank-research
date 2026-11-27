@@ -12,7 +12,7 @@ author: round31-argon-21
 uses: [S0001, S2141, S2240, S2242, S2560, S2566, S2568]
 related: [S0045, S0351, S2149, S2704, S2705]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
-tags: [dicke, outside-layer-protrusion, kraft-inequality, free-subcube, parity-subcube]
+tags: [Dicke, outside-layer-protrusion, kraft-inequality, free-subcube, parity-subcube]
 superseded_by: S3822
 statement_sha: 8b77cf6e56f4028d
 ---

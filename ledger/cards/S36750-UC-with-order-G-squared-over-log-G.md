@@ -4,7 +4,7 @@ aliases: [S36750]
 kind: theorem
 title: UC with nu(G) = Omega(G^2 / log G) - cancelling a nonzero constant on the weight-2 part of a flat by N stabilizer pieces of invariance codimension at least G forces G <= 8 + log2 N + 12 sqrt(28 N log2(56 N))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S2303, S35820]
@@ -35,3 +35,4 @@ Sharpens S36660(a) (whose bound is $\Lambda(N)=N^{1/2}2^{\Theta(\sqrt{\log N})}$
 
 - 2026-11-22 created in round 55 by referee 09 (independent referee of S36660).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round56-milestone/10-referee-foundations.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

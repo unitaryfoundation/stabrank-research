@@ -4,7 +4,7 @@ aliases: [S3782]
 kind: theorem
 title: X-projection bound for a code holding pieces, and the exact (k+1)-qubit Dicke contraction
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0004, S0041, S0100, S3781]
@@ -42,3 +42,4 @@ The route writes an equality for $\dim V_X$ but proves $\ge$. Only $\ge$ is seal
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2362(2), (3).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Minor. Rank count, contraction and S3781 give every clause. Slip: the hypothesis says only "$\mu_4$-valued $\tau_l$"; the last decomposition needs Clifford phases, the convention of S0041 and route 04. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

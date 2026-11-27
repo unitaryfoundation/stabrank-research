@@ -14,7 +14,7 @@ related: [S1926, S1927, S2146, S2144, S2145, S2147, S2148, S2260, S2263, S4063, 
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#thm-52]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md, attacks/round31-argon/15-referee-round30-waves22-31.md]
 superseded_by: 
-tags: [dicke, reduction, layer-multiplicity, super-quadratic, cell-pruning]
+tags: [Dicke, reduction, layer-multiplicity, super-quadratic, cell-pruning]
 lean:
 statement_sha: f16fdcb0a40686d5
 ---

@@ -14,7 +14,7 @@ related: [S3040, S3041, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md, attacks/round35-repair/referee-R13.md]
 referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
-tags: [round35, dicke, downward-subcube, reed-muller, free-cone]
+tags: [round35, Dicke, downward-subcube, reed-muller, free-cone]
 lean:
 statement_sha: 6015766994485f88
 ---

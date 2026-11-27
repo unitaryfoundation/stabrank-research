@@ -4,7 +4,7 @@ aliases: [S0170]
 kind: proposition
 title: quadric Hadamard towers: a single F2-dependence of 2^d same-flat pieces with height 2d = 2 log_2 |D|
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0160]
@@ -36,3 +36,4 @@ The quadratic analogue of the Hadamard family ($2^d$ characters on a $d$-flat su
 - 2026-10-06 claimed by round 28 route 03 (attacks/round28-amax/00-brief.md)
 - 2026-10-06 open clause settled at $d=2$ for the tensor family by S0582 (round 28 route 03).
 - 2026-10-07 refereed Correct, round 28 route 05 (Statement claims $h(D)\ge2d$, not equality; small instance machine-checked, `scripts/r28_05_checks.py` check C).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

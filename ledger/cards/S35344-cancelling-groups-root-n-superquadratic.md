@@ -4,7 +4,7 @@ aliases: [S35344]
 kind: theorem
 title: M-decompositions of delta_(n,3) split into cancelling groups of at most K terms have |T| >= binom(n,3)/(96 K^2); groups of n^(1/2-eps) terms force n^(2+2eps)/600
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S35343, S34554]
@@ -35,3 +35,4 @@ Every triple $y$ has $\sum_if_{G_i}(y)=1$, so some $f_{G_i}(y)\ne0$; hence $\bin
 
 - 2026-11-22 created in round 53 by line 04.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/06-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

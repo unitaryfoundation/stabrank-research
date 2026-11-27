@@ -4,7 +4,7 @@ aliases: [S4489]
 kind: proposition
 title: carry reduction - S_fs(3m) <= L(m) S_fs(m) with L(m) the rank of the carry-weight functions, max(Q(2m), S_fs(m)) <= L(m) <= 2^m; L(m) <= 2^o(m) Q(2m) would give c_fs = c_Q
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0004, S4480, S4483]
@@ -45,3 +45,4 @@ Open: is $\mathcal L(m)\le2^{o(m)}Q(2m)$? A yes means no exponent gain from the 
 
 - 2026-10-31 created in round 39 by agent L04.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T08.md`): Correct. All five items rechecked: identity 1, flat restrictions $a=1$ and $(u,u,0)$, $q_t=u_tv_t\oplus c_t$, $|x|=|\pi x|+2|q|$ with $|\pi x|+2j\le3m$, and $3c_{\mathrm{fs}}\le2c_Q+c_{\mathrm{fs}}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S33093]
 kind: theorem
 title: row step of length three - chi(D^n_2) >= chi(D^(n-3)_2) + 1 for every n >= 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0373, S33092]
@@ -33,3 +33,4 @@ Every direction $u$ of a stabilizer state $s$ is the $X$-part of an element $(u,
 
 - 2026-11-21 created in round 52 (wave 2) by line 12.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/21-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

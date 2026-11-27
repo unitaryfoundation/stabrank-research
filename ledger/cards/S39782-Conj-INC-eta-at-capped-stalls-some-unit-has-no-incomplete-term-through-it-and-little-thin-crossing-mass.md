@@ -4,7 +4,7 @@ aliases: [S39782]
 kind: conjecture
 title: Conj INC_eta - at every capped W-tower stall step some optimal decomposition has a block and a unit u through which no incomplete term passes and which at most (1 - 2 eta) m thin terms cross; the smallest statement excluding the S39720 obstruction, TG-prime modulo E-AND
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S38850, S39720]
@@ -48,3 +48,4 @@ Restatement checks.
 
 - 2026-11-23 created in round 60 by referee 12 (second check of the wave-1 referee cards).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

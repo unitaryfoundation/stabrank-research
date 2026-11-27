@@ -4,7 +4,7 @@ aliases: [S4232]
 kind: proposition
 title: Dicke code projection: alpha(C) <= d gamma_k / binom(n,k) with gamma_k = max_r 2^(-r) D_k(r)^2, the flat-code bounds of the route, and the insertion into the extent recurrences of S2360
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S1640, S2360, S4171]
@@ -63,3 +63,4 @@ The `uses` drop S0303, S1641 (never invoked) and add S4171(1), which the route c
 - 2026-10-31 created in round 36 by agent Y7 as the successor of [[S2365]] (`attacks/round36-referee/Y7-report.md`).
 - 2026-10-31 Successor of S2365: the route's constant and flat bound, clause 3 with $\alpha$ itself, closing sentence at fixed $k$; attacks/round36-referee/Y7-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N114.md`): Correct. S4171(1) gives $2^{-r}|A\cap\Lambda_k|^2\le\gamma_k$; S1640(b) is quoted exactly; clause 3 is S2360(2),(3) at $\|v\|=1$ with $1-\alpha\le1$; the $o(1)$ exponents check at fixed $k$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

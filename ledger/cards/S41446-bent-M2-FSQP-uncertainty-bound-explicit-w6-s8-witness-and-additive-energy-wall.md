@@ -4,7 +4,7 @@ aliases: [S41446]
 kind: theorem
 title: Bent M=2 FSQP uncertainty bound, explicit w=6 s=8 witness refuting M >= E(w_eff), and partial-Fourier and additive-energy walls
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0039, S0068, S41445]
@@ -52,3 +52,4 @@ This leaves non-uniform large-$s$ ($s = 2^{\theta w}$) constructions at $M = O(1
 ## History
 
 - 2026-11-25 created in round 62 by line 27 (Wave 5).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

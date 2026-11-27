@@ -4,7 +4,7 @@ aliases: [S1665]
 kind: lemma
 title: a stabilizer ray with S_n-orbit below C(n, c+1) has defect at most c (n >= 9); defect delta gives orbit at most n^delta
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S1663, S1664]
@@ -34,3 +34,4 @@ Route file Lemma 2.3.
 - 2026-10-10 reviewed by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 4): (a) Correct; (b) Correct given the literature theorem, whose exact form I could check only through Baumeister-Kielak-Pierro's quotation (Thm 3.8 there, citing Dixon-Mortimer 5.2A, not 5.2B). Description corrected: the six exceptions include $(9,120)$ (not "all with $n\le8$"); the lemma's binomial hypothesis excludes it. `literature:` entry added to `proofs`. Status stays proved (literature-dependent; not refereed).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Minor. (a) and (b) check against BKP Thm 3.8 (read in the PDF). Route misquotes the exceptions as all $n\le8$; $(9,120)$ needs $r=4$, which the binomial hypothesis excludes, as the Description says. |
 - 2026-10-30 Round 36 referee N45: S0373 enters only through S1664, removed. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

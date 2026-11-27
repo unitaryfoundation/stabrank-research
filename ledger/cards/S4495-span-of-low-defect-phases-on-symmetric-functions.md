@@ -4,7 +4,7 @@ aliases: [S4495]
 kind: theorem
 title: a symmetric function is a combination of full-support phases of defect at most delta iff its weight function is a polynomial of degree at most delta on each residue class mod 4; the layer needs exactly N_k - 1
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S1663, S4490]
@@ -48,3 +48,4 @@ Tests: $n=3$: $\delta_0=\frac14\sum_\omega\omega^{|x|}$, $\delta=0$. $n=4$: $\de
 
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T10.md`): Correct. Falling-factorial average with period-4 slices; $\kappa_e$ leading coefficient $(-2)^e/n^{\underline e}$ plus the $\mathbb Z_4$ transform; Lagrange; twin pairs lie in the radical on $Z$. Tests at $n=3,4$ recomputed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

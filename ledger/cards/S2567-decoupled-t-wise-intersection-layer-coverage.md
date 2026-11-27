@@ -4,7 +4,7 @@ kind: theorem
 status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: high
-tags: [dicke, high-deep-locus, t-wise-intersection, column-multiplicity, free-subcube, swap-class]
+tags: [Dicke, high-deep-locus, t-wise-intersection, column-multiplicity, free-subcube, swap-class]
 uses: [S2560, S2562, S1640]
 related: [S0023, S0622, S2149, S2565, S2566, S2568]
 created: 2026-10-22

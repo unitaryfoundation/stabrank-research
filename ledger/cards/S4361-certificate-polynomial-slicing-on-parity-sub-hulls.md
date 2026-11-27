@@ -4,7 +4,7 @@ aliases: [S4361]
 kind: theorem
 title: Certificate polynomial slicing on flats of a parity sub-hull with the visible pieces defined by the certificate
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S3700, S3701, S3760, S3761, S3970, S3972, S3981, S3987]
@@ -14,7 +14,7 @@ related: [S3385, S4012, S4015, S4362, S4363]
 proofs: [attacks/round38-prove/P05-note.md#s4361]
 referees: [attacks/round38-prove/referee-Q09.md]
 superseded_by:
-tags: [dicke, phantom-immunity, unit-modulus-indicator, singleton-pinned, reed-muller, successor, round38]
+tags: [Dicke, phantom-immunity, unit-modulus-indicator, singleton-pinned, reed-muller, successor, round38]
 lean:
 statement_sha: 5d77685acbdd73db
 ---
@@ -52,3 +52,4 @@ The choice of $\psi$ is a trade: a lower degree gives more visible pieces. $\psi
 - 2026-10-31 created in round 38 by agent P05 as successor of S3385.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q09.md`): Minor. Clauses 1-3 and the degree bound in 4 rederived. Last sentence: "types" must mean the cases where those cards conclude $P_T^{\in\mu_4}\equiv0$ on $A_{T'}$; S3700 has a condition. Repair in notes. |
 - 2026-10-31 Created as successor of S3385; see attacks/round38-prove/P05-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

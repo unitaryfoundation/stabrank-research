@@ -4,7 +4,7 @@ aliases: [S39224]
 kind: theorem
 title: SG5 implies CG with r0 = 5 for every j, hence TG-prime and S0023; conversely CG with r0 at most 4 for every j implies SG5
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S39222]
@@ -39,3 +39,4 @@ Proof. Let $T$, with $|T|<\min\{(1+\delta')g,m^{2+\epsilon}\}$, span $\Theta$ wi
 
 - 2026-11-23 created in round 59 (wave 3) by line 17.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/19-referee-17.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

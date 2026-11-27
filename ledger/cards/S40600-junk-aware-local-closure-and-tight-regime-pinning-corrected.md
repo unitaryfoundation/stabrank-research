@@ -4,7 +4,7 @@ aliases: [S40600]
 kind: theorem
 title: junk-aware local closure and tight-regime dichotomy (corrects S40408) - bounded junk excess beats 6/5 up to 16/13 and 32/25 up to 84/65; staying below 16/13 or 84/65 forces Omega(m^6 / gamma^4) resp. Omega(m^4 gamma^2 / chi^4) high-junk-excess terms (NORM-BASED)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S2303, S35820, S35821, S36660, S36780, S37300, S37384, S37385, S37571, S37700, S37744, S37880]
@@ -40,3 +40,4 @@ Corrected replacement for [[S40408]]. Parts (a), (b), (c.1), (c.2) of [[S40408]]
 ## History
 
 - 2026-11-25 created in round 62 by referee 06 as corrected replacement for S40408.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

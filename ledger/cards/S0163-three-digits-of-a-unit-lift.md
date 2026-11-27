@@ -4,7 +4,7 @@ aliases: [S0163]
 kind: proposition
 title: digits 0, 1, 2 of a unit lift of an F2-dependence: odd cover, affine sub-flats, pairwise intersections plus quadric level sets
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0160]
@@ -12,7 +12,7 @@ related: [S0107]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: [attacks/round28-amax/05-referee-r25-04.md, attacks/round36-referee/referee-N62.md]
 superseded_by:
-tags: [exact, 2-adic, F2-dependence, Reed-Muller]
+tags: [exact, 2-adic, F2-dependence, reed-muller]
 statement_sha: 64a52960679f6bfa
 ---
 
@@ -35,3 +35,4 @@ Makes Prop 10.11 of route 10 explicit for one dependence and pushes it to digit 
 - 2026-10-07 refereed Correct, round 28 route 05 (digit identity re-derived and machine-checked, `scripts/r28_05_checks.py` check A, 4902 points, 0 violations).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N62.md`): Minor. Digit formula and Reed-Muller orders re-derived and tested on $\mu_4$ pairs. "No bound beyond" has no proof in the pointer; repaired by an explicit pair, as a statement about the displayed polynomial. |
 - 2026-10-31 Per attacks/round36-referee/referee-N62.md, S0053 is never invoked, since Prop 10.11 is compared with and not used.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

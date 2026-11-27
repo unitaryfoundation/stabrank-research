@@ -4,7 +4,7 @@ aliases: [S4499]
 kind: theorem
 title: anatomy of a cheap full-support decomposition of a layer - no compression, not near a small space, close pair and cluster, spectral bound, not a group, asymmetric
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S0004, S0041, S4490, S4491, S4493, S4494, S4495, S4496, S4497]
@@ -46,3 +46,4 @@ Proof. Lemma 1.1 of the note: $\psi_j$ is a phase of class $B_j[C]$, and $\sum_j
 
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T10.md`): Correct. Lemma 1.1 checked. Each clause is its cited card on $\mathbb F_2^C$, using $s'\le s$, $L'\le\ell_0+1$, projected Walsh support, a homomorphism, $\delta(\psi_j)\le\delta(\phi_j)$. Rests on new S4490, S4491, S4493, S4494. 
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

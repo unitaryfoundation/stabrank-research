@@ -4,7 +4,7 @@ aliases: [S2123]
 kind: proposition
 title: "k-way cell 0/1 Cramer cofactor valuation bound"
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100, S0420, S2100]
@@ -35,3 +35,4 @@ Proposition 1.4 of `attacks/round30-structure/23-cell-01-rank.md`. Subtracting o
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.4): Cramer row-subtraction bound on the 0/1 target column verified. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

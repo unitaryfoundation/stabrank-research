@@ -4,7 +4,7 @@ aliases: [S33592]
 kind: lemma
 title: peel lemma - any Z-odd stabilizer state can be killed by a Pauli projector and at most two restrictions that keep a weighted W state of width f a weighted W state of width >= f - 2; N states cost rank at most N
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0317, S0373]
@@ -33,3 +33,4 @@ Line 32, Lemma 3. Cases: a basis state $|y\rangle$ ($y$ odd) is killed by restri
 
 - 2026-11-22 created in round 52 (wave 3) by line 32.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/37-referee-32.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

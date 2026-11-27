@@ -4,7 +4,7 @@ aliases: [S1960]
 kind: proposition
 title: chi(F o g) >= max(chi(F), chi^pm(g)) >= (chi(F) chi^pm(g))^(1/2) - S1486 holds as stated with c = 1/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0373, S1707]
@@ -32,3 +32,4 @@ Both lower bounds are already in [[S1486]]'s Description and in [[S1707]](b): re
 
 - 2026-10-10 created in round 30 by route 18.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N109.md`): Correct. Line restriction gives $F$; fixing the other blocks gives $g$ or $\mathbf 1-g$; both re-derived. AM-GM-type step trivial. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

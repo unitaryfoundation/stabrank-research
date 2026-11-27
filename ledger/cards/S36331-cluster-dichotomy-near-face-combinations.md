@@ -4,7 +4,7 @@ aliases: [S36331]
 kind: theorem
 title: cluster dichotomy - k near partners of t give rate (k+1)/2 or rate (k+1)/(D0 + log2(k+1) + 3), so faces of a maximal term cancelled by any combinations of near terms give rate at least 3/2
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S36330, S36091, S36092, S35821]
@@ -38,3 +38,4 @@ Let $T$ be a decomposition of $W_a\otimes W_b$ (nonzero coefficients $c_u$, pair
 
 - 2026-11-22 created in round 54 by line 17.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/19-referee-17.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

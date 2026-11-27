@@ -4,7 +4,7 @@ aliases: [S0443]
 kind: proposition
 title: a deep web with a single extra F2-dependence has a cyclic lattice quotient; independent uniformly deep triangles have depth at most 2 (corrected)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0100, S0140]
@@ -34,3 +34,4 @@ Corrected successor of [[S0148]] (round 25 route 03, Prop 2.10, Ex 2.11). The st
 - 2026-10-30 Edge S0103 re-pointed to S4180: only the Smith form and determinantal divisor are used, no Hadamard sum; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N96.md`): Correct. Smith form over the DVR gives the cyclic quotient; reduction mod $\varpi$ gives the dependence; triangle relations $\rho_{13}=-\rho_{12}\rho_{23}$ give the explicit dependence. |
 - 2026-10-31 Per attacks/round36-referee/referee-N96.md, S0140 gives $V_W$; there is no rank-attainment hypothesis, and the Smith argument is direct.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

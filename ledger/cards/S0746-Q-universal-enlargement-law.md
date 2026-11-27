@@ -4,7 +4,7 @@ aliases: [S0746]
 kind: question
 title: Q - universal enlargement law - does every stabilizer span of dimension M on n qubits enlarge to dimension (nM)^C with relative depth <= n^(1-delta)?
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0741]
@@ -34,3 +34,4 @@ Status of the evidence: every known deep family is shallow after polynomial enla
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): no change needed (the "equivalently" clause holds with $C\to C+2$; route 07 Cor 0.6 is valid for $k>(3+2\epsilon)C$, which $k>4C/\delta$ provides).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S40560]
 kind: theorem
 title: unit Gram matrix code spectrum, Loewner-order Pauli elimination recursion, and flat-hull DP barrier for RFSW and RDS (corrected S40483)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S3421, S4394, S4460, S40161]
@@ -45,3 +45,4 @@ Meaning: although $M(V)=P_UP_VP_U$ escapes the scalar point-extremality barrier 
 ## History
 
 - 2026-11-25 created in round 62 by referee 05 as corrected replacement for S40483.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -7,7 +7,7 @@ referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, k7, ambient-subflat, shell-stratified, shifted-cutoff, 4-cells]
+tags: [Dicke, k7, ambient-subflat, shell-stratified, shifted-cutoff, 4-cells]
 uses: [S0052, S0620, S0740, S2260, S3004, S3260, S3261, S3262, S3264, S3265, S3266, S3267, S3271]
 related: [S0622, S3103, S3273]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]

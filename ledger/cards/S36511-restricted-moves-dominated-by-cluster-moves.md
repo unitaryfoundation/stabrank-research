@@ -4,7 +4,7 @@ aliases: [S36511]
 kind: proposition
 title: restrict then move - a restriction to zero followed by a group move is an extended group move, and its cluster certificate is at most the direct cluster certificate of radius r + 2|R|
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S36240, S36330, S36510]
@@ -35,3 +35,4 @@ As a certificate, a random restriction adds to the Lagrangian cluster lever only
 
 - 2026-11-22 created in round 55 by line 02.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

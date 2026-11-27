@@ -4,7 +4,7 @@ aliases: [S3906]
 kind: lemma
 title: Reading of a_2 as a_N and logarithmic size of the closure thresholds
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S4170]
@@ -43,3 +43,4 @@ Route 41 Section 2; `attacks/round24-k5/04-slack.md` Theorem 4.2 (threshold $\lc
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: S2865, S2705, S2669 all have threshold $a_2-1+\lceil5k/2\rceil$ and stay live; the sentence stays true at $k=3$ for S2705.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Minor. Arithmetic and size bounds correct. Route 41 names only S2345, S2346; $a_2=a_N$ for S2865, S2705, S2669 checked through routes 19, 21, 29. |
 - 2026-10-30 $k\ge2$: $T(e)$ is the threshold of S4170(4); attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

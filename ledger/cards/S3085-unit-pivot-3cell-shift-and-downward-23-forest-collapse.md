@@ -3,7 +3,7 @@ id: S3085
 title: "Exact Unit-Pivot 3-Cell Shift Identity and Downward 2-3 Forest Component Collapse"
 kind: theorem
 status: refereed
-priority: high
+priority: archived
 tags: [dicke-state, stabilizer-rank, component-collapse, 3-cells, downward-forest-shift, zero-valuation-loss]
 uses: [S0001, S0041, S0164, S2343, S2681, S2682, S2342, S3750, S3926, S4117]
 related: [S0023, S0351, S0622]
@@ -52,3 +52,4 @@ Full proof in `attacks/round31-argon/40-shifted-cutoff-iterated-shell-slicing-k5
 - 2026-10-30 attacks/round36-referee/Z1-report.md: route 40 section 6 cites neither; the phases are hypotheses from S3750.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: uses the cutoff setting and graph of S2643, unchanged in S4117.
 - 2026-10-30 Round 36: route 40 sections 6, 7 never cite S2683; edge dropped; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S2720]
 kind: theorem
 status: refereed
 priority: high
-tags: [dicke, affine-flats, coordinate-symmetry-subgroup, coset-partition, weight-enumerator, column-classes]
+tags: [Dicke, affine-flats, coordinate-symmetry-subgroup, coset-partition, weight-enumerator, column-classes]
 uses: [S0047, S1640, S2140, S2560, S2561]
 related: [S2562, S2568, S2721, S2722, S2723, S2728]
 created: 2026-10-22

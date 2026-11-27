@@ -14,7 +14,7 @@ related: [S39481, S39690, S39692, S4391, S4394, S40645, S40761]
 proofs: [attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md, attacks/round62-dicke-beyond-32-25/10-referee-07.md]
 referees: []
 superseded_by:
-tags: [block-elimination, multi-cluster, symplectic, extent, Sinha-Lovitz, NORM-BASED, round62]
+tags: [block-elimination, multi-cluster, symplectic, extent, sinha-lovitz, NORM-BASED, round62]
 lean:
 statement_sha: f0d5553818e25704
 ---

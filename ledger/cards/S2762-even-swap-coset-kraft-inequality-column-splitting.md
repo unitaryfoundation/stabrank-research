@@ -14,7 +14,7 @@ concludes: []
 related: [S2149, S2763, S2766]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, kraft-inequality, even-swap-coset, column-class-splitting, reed-muller, venn-cell]
+tags: [Dicke, kraft-inequality, even-swap-coset, column-class-splitting, reed-muller, venn-cell]
 superseded_by: S4133
 statement_sha: f61c9d6289b7012d
 ---

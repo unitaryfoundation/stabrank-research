@@ -4,7 +4,7 @@ aliases: [S2261]
 kind: theorem
 title: "strict log ceiling r(V, V^acell) <= 4 at mu = 6 and sharpened tensor-product enlargement up to mu_0 = 7"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0420, S0425, S0544, S0710, S1901, S1903, S1920, S2100, S2101, S2103, S2162, S2163, S4241]
@@ -43,3 +43,4 @@ Proved in `attacks/round30-structure/30-referee22-acell-pipeline.md` Section 3 (
 
 - 2026-10-14 created in round 30 by agent 4 (route 30).
 - 2026-10-31 Uses the first display on flat cells at $\mu=5$ and $e(V,B^{\rm cell})\le6$, both kept in S4241; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

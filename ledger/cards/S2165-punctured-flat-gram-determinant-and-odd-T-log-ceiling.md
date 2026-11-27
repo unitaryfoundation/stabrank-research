@@ -14,7 +14,7 @@ related: [S1908, S2108, S2160, S2162, S2163, S2220, S2221]
 proofs: [attacks/round30-structure/25-single-flat-thin-cells.md]
 referees: [attacks/round30-structure/28-referee25-general-mu-cells.md]
 superseded_by: S4192
-tags: [non-flat-cell, punctured-flat, Gram-matrix, Smith-normal-form, S1908]
+tags: [non-flat-cell, punctured-flat, Gram-matrix, smith-normal-form, S1908]
 statement_sha: 236445388878a503
 ---
 

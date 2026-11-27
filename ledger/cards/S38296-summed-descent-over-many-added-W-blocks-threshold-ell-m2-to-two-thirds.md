@@ -4,7 +4,7 @@ aliases: [S38296]
 kind: theorem
 title: summed descent over l added W blocks - chi(Psi tensor W_m^(x)l) >= 2 chi(Psi) whenever chi(Psi) <= (l m^2)^(2/3) 2^(-C sqrt(log(m l))); hence chi(W_m^(x)J) >= (J m^2)^(2/3 - o(1)) for 3 log2 m < J <= m^3
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S0030, S37700, S36660]
@@ -38,3 +38,4 @@ Meaning. At $\ell=1$ this is the known growth below $m^{4/3-o(1)}$; the gains of
 
 - 2026-11-23 created in round 58 by line 02 (tower across heights).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/07-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S38646]
 kind: conjecture
 title: Conj CG (cap growth) - the rank of the W tower step relaxed to agree with W_m tensor Psi only on weights at most r_0 of the new block still grows by 1 + delta in the capped window, for some constant r_0
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -38,3 +38,4 @@ Restatement checks. (1) Not TG$'$ in disguise: it drops all identities above wei
 
 - 2026-11-23 created in round 59 by line 02.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

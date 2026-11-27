@@ -4,7 +4,7 @@ aliases: [S40728]
 kind: theorem
 title: BJ(delta) implies chi(D^n_2) >= n^(min(5/4, 6/(5 - delta)) - o(1)) and chi(D^n_3) >= n^(2/5 (2 + min(5/4, 6/(5 - delta))) - o(1)), and layerwise bounded junk excess at delta_j >= 3/(4^j - 1) implies chi(D^n_k) >= n^(4/3 - 1/3 4^(-(k-1)) - o(1)) (NORM-BASED)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0314, S37700, S3796, S40726]
@@ -39,3 +39,4 @@ Strictly sharpens [[S40601]] under the exact same layer-2 bounded-junk-excess co
 ## History
 
 - 2026-11-25 created in round 62 (wave 2) by line 09.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

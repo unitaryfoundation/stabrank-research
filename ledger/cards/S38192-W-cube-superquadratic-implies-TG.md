@@ -4,7 +4,7 @@ aliases: [S38192]
 kind: theorem
 title: calibration of TG - if chi(W_m^(x)3) >= m^(2+eps) for all large m, then TG (S38019) holds with min(eps,1) and every delta > 0; TG sits between the layer-3 W target and the goal
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0030, S37385]
@@ -37,3 +37,4 @@ Meaning. With [[S38020]] the chain is: $\chi(W_m^{\otimes3})\ge m^{2+\epsilon}$ 
 
 - 2026-11-23 created in round 57 by the referee of line 11 (file 16).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

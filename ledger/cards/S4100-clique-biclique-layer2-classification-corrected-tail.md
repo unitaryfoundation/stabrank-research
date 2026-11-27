@@ -14,7 +14,7 @@ related: [S2540, S2541, S1120]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round36-referee/referee-N03.md]
 referees: [attacks/round36-referee/referee-N23.md]
 superseded_by:
-tags: [dicke, second-layer, affine-flat, graph-structure, swap-subspace, biclique]
+tags: [Dicke, second-layer, affine-flat, graph-structure, swap-subspace, biclique]
 lean:
 statement_sha: 4f64b1fd0ad546cd
 ---

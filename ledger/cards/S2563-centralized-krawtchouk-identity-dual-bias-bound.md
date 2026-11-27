@@ -4,7 +4,7 @@ kind: lemma
 status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: normal
-tags: [krawtchouk, fourier-analysis, dual-bias, generating-function, dicke]
+tags: [krawtchouk, fourier-analysis, dual-bias, generating-function, Dicke]
 uses: []
 related: [S1643, S1644, S2564, S2569]
 created: 2026-10-22

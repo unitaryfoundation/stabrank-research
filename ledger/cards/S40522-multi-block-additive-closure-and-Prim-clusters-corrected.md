@@ -4,7 +4,7 @@ aliases: [S40522]
 kind: theorem
 title: multi-block additive closure and Prim clusters on union_j Y_(B_j) (NORM-BASED, corrected) - budget pi_u^B - (r+1) with r-independent annulus width H_n
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S35820, S36660, S36780, S36820, S37300, S37381]
@@ -36,3 +36,4 @@ Statement-hygiene tightening of [[S40445]]: defines $B(u,\rho)$ and $h_s$ inline
 ## History
 
 - 2026-11-25 created in round 62 by referee 04, superseding [[S40445]] (inline definitions of $B(u,\rho)$ and $h_s$).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

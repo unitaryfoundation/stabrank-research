@@ -4,7 +4,7 @@ aliases: [S41042]
 kind: theorem
 title: zero-intersection directional diversity, exact Kruskal-covering identity, and non-NORM-BASED average-component rigidity at all ranks K (corrects S40962(c) product-grid hypothesis)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0319, S35500, S35821, S36780, S37700, S40523, S40720, S40721, S40723, S40727]
@@ -14,7 +14,7 @@ related: [S38018, S38297, S38980, S40962, S40963, S40964, S41043]
 proofs: [attacks/round62-dicke-beyond-32-25/15-attacking-BJ4-SC-and-directional-diversity.md, attacks/round62-dicke-beyond-32-25/17-referee-15.md]
 referees: []
 superseded_by:
-tags: [W-tower, directional, stall, rigidity, multi-block, PBIL, TG, graph-theory, symplectic, non-norm-based, round62]
+tags: [W-tower, directional, stall, rigidity, multi-block, PBIL, TG, graph-theory, symplectic, non-NORM-BASED, round62]
 lean:
 statement_sha: 2d776ceab9bb44f7
 ---
@@ -50,3 +50,4 @@ Repairs one missing hypothesis in part (c): [[S40962]](c) claimed $D_B^{\mathrm{
 ## History
 
 - 2026-11-25 created in round 62 by referee 17 as corrected replacement for [[S40962]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

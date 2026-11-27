@@ -4,7 +4,7 @@ aliases: [S41241]
 kind: proposition
 title: spread and box calibration of S41043 and near-optimal zero-junk spread barrier against directional multiplicity (corrects S41124 proof of 2-term exchange rigidity and statement quantifiers; pure algebra in (a)-(c), NORM-BASED via S37385 in (d))
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0301, S0314, S0318, S0319, S36780, S37385, S37700, S37883, S37940, S40721, S40727, S41042, S41043, S41123]
@@ -55,3 +55,4 @@ Parts (a)–(c) are non-NORM-BASED; part (d) is NORM-BASED solely via [[S37385]]
 ## History
 
 - 2026-11-25 created in round 62 by referee 22 as corrected replacement for [[S41124]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

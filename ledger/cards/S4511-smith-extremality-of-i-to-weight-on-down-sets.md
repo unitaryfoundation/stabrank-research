@@ -4,7 +4,7 @@ aliases: [S4511]
 kind: theorem
 title: On a down-set the Cayley flattening of i^|x| dominates the Smith length of every element of the phase lattice
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S4510]
@@ -38,3 +38,4 @@ Proof: $g(a\oplus b)\in L_{2n}$ as a function of $(a,b)$, so $M_g=Z\Pi C\Pi Z^T$
 
 - 2026-10-31 created in round 39 by agent L07.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T13.md`): Correct. $G=g(a\oplus b)\in L_{2n}$, $M_g=Z\Pi C\Pi Z^T$, minors give $e_1+\dots+e_k\ge2(\tau_1+\dots+\tau_k)$, then $\ell_m$ follows. Exponents of $M_{\phi^*}$ rechecked by hand on $A=\{00,10,01\}$: $\{0,2,2\}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

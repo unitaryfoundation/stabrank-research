@@ -4,7 +4,7 @@ aliases: [S3650]
 kind: proposition
 title: Shifted-cone hull compression, even vectors of the free cone and of the 1-shift set lie in the hull direction
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S2560]
@@ -39,3 +39,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 5, Proposition 5.4. San
 
 - 2026-10-30 created in round 35 by agent succ-0203. Split from S3301(1).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N104.md`): Correct. $S_1\cap C_0=\emptyset$ makes the four test vectors weight exactly $k$; $s_0\ge k$ supplies $J,J'$; $k$ odd puts $e_{J'}$ in $\mathrm{Even}(C_0)$. Every clause checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

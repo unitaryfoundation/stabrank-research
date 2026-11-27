@@ -4,7 +4,7 @@ aliases: [S34553]
 kind: proposition
 title: carving is collective - aligned or sieve pieces of one term through a common direction share one Pauli, so strong K-diversity allows at most K of them and forbids the face-local cleaning on face flats of dimension above K
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33800]
@@ -40,3 +40,4 @@ The one proved instance of the collective step that W$_\epsilon$ ([[S34220]]) an
 
 - 2026-11-22 created in round 52 by line 62.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). open card S34104 moved from uses to related; refereed by attacks/round52-first-rungs/66-referee-62.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

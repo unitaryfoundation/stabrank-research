@@ -4,7 +4,7 @@ aliases: [S38093]
 kind: proposition
 title: triangle accounting - for psi = (U+V)/2 with ranks (p,n,j) of U, V, (U-V)/2 the pairwise sums are at least chi(psi); one level of junk sharing gains at most 3/4 at layer 2 and 5/8 at layer 3; junk-free optimal splits of W_m gain nothing
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0317, S38090]
@@ -39,3 +39,4 @@ Accounting for the only known way of beating product decompositions of W product
 
 - 2026-11-23 created in round 57 by line 13.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/17-referee-13.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

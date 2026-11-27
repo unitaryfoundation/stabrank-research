@@ -4,7 +4,7 @@ aliases: [S35862]
 kind: theorem
 title: reduction - W-stability at bounded linear excess (S35861) gives chi(D^n_2)/n -> infinity and S35863; its polynomial form is false, so the face route caps at n log n
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S36060]
@@ -41,3 +41,4 @@ Reading: if WS held up to $C\le m^\theta$ with polynomial parameters $\beta\ge C
 
 - 2026-11-22 created in round 54 by line 03.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/09-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S2921]
 kind: computation
 title: Computational verification of exact F2-degree bounds for cell indicators across valuation depths up to 50
 status: proved
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -36,3 +36,4 @@ Verified in `scripts/round31_wave2_dicke_ov3.py` (Experiment 1) and documented i
 - 2026-10-22 created and verified in round 31 wave 2 by Agent 32.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Overclaimed. Inequalities true by S2920, but script never evaluates $\mathbf{1}_{g\notin R}$, depths 10, 20, 50 never enter, 160 of 200 trials use hand-set atom unions. Route table only, no log. |
 - 2026-10-30 attacks/round36-referee/Z2-report.md: computation; S2421, S2422 are comparisons only, and route 32 cites neither; edges dropped.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

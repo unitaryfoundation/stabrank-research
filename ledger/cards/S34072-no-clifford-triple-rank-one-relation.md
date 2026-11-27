@@ -4,7 +4,7 @@ aliases: [S34072]
 kind: theorem
 title: NC3 holds, in a stronger form - no three two-qubit Cliffords M_j and nonzero a_j have a_1 M_1 + a_2 M_2 + a_3 M_3 = h f^T for any f != 0 (h the indicator of the nonzero vectors of F_2^2)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S34074]
@@ -39,3 +39,4 @@ No numerics, no 2-adic arguments. Consequence: [[S34073]] ($\tau_3(3)=6$). The p
 
 - 2026-11-22 created by referee line 48 of round 52 (check of line 43); answers S33926 (status there should become answered by this card once refereed).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/54-referee-S34072.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S4420]
 kind: theorem
 title: Pattern-complete cells in the cell-closure exponent, by ordered subtraction
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S0710, S2100, S2101, S3807]
@@ -45,3 +45,4 @@ Not covered: non-real cells with $|T|=5$ at $\mu\in\{6,7,8\}$ (at $\mu=6$ sealed
 - 2026-10-31 created in round 38 by agent P11, partial result for S2488.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q20.md`): Correct. Clause 1 by S3807 or a point count; ordered subtraction keeps integrality, vanishing on cleared cells and the column form; Moebius of S2100 closes clause 3; every case of clause 4 checked against $s$, $s_{\mathbb R}$, $f
 - 2026-10-31 Created in round 38 from S2488: clauses 1, 2 and a proved form of clause 3 by ordered subtraction; see attacks/round38-prove/P11-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

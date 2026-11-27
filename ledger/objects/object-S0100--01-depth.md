@@ -6,16 +6,16 @@ The 16 cards of [[object-S0100]] tagged `01-depth` (case ignored), by effective 
 
 ## Refereed (10)
 
-- [[S3520-minimal-depth-unit-pivot-obstruction-01-targets|S3520]] **refereed** Minimal-depth unit-pivot obstruction and zero-discrepancy mode prohibition for 0/1 targets (theorem, inherited)
-- [[S3720-pair-lock-mod-varpi-cubed-on-any-set|S3720]] **refereed** a pair of equal-valuation terms cancelling mod varpi^3 on a set has constant phase ratio on that set (lemma)
-- [[S3723-type-2-1-1-four-cell-with-gap-at-least-3|S3723]] **refereed** Type (2+1+1) 4-cell with gap at least 3 - top pair has constant ratio on the cell, effective shell e_3, pivot shift cancels (lemma)
-- [[S3724-type-2-2-four-cell-with-step-at-least-2|S3724]] **refereed** Type (2+2) 4-cell with step at least 2 - top pair has constant ratio on the cell and the pivot shift cancels (lemma)
-- [[S3725-flat-four-cell-leading-unit-orbits|S3725]] **refereed** flat Type (4) cell at depth at least 3 - the four leading units lie in one of four orbits, two of them without opposite pairs (lemma)
-- [[S3726-recursive-gap-3-collapse-on-a-set|S3726]] **refereed** recursive gap-at-least-3 pair collapse on a cell terminates with step 1 or 2, an even flat top, or shallow terms (lemma)
+- [[S3520-minimal-depth-unit-pivot-obstruction-01-targets|S3520]] **refereed** Minimal-depth unit-pivot obstruction and zero-discrepancy mode prohibition for 0/1 targets (theorem, priority archived, inherited)
+- [[S3720-pair-lock-mod-varpi-cubed-on-any-set|S3720]] **refereed** a pair of equal-valuation terms cancelling mod varpi^3 on a set has constant phase ratio on that set (lemma, priority archived)
+- [[S3723-type-2-1-1-four-cell-with-gap-at-least-3|S3723]] **refereed** Type (2+1+1) 4-cell with gap at least 3 - top pair has constant ratio on the cell, effective shell e_3, pivot shift cancels (lemma, priority archived)
+- [[S3724-type-2-2-four-cell-with-step-at-least-2|S3724]] **refereed** Type (2+2) 4-cell with step at least 2 - top pair has constant ratio on the cell and the pivot shift cancels (lemma, priority archived)
+- [[S3725-flat-four-cell-leading-unit-orbits|S3725]] **refereed** flat Type (4) cell at depth at least 3 - the four leading units lie in one of four orbits, two of them without opposite pairs (lemma, priority archived)
+- [[S3726-recursive-gap-3-collapse-on-a-set|S3726]] **refereed** recursive gap-at-least-3 pair collapse on a cell terminates with step 1 or 2, an even flat top, or shallow terms (lemma, priority archived)
 - [[S4274-cell-reduction-and-phantom-collapsible-decompositions|S4274]] **refereed** Reduction of a cell by exact deletions and gap-3 collapses, and phantom-collapsible decompositions (definition)
-- [[S4275-tight-link-holonomy-and-top-shell-step|S4275]] **refereed** Trivial holonomy on tight links and an effective step for every top-shell component of a phantom-collapsible decomposition (theorem, priority high)
-- [[S4276-unit-holonomy-dag-strict-effective-cells|S4276]] **refereed** Unit-holonomy DAG for phantom-reduced step digraphs with strict effective cells (theorem, priority high)
-- [[S4400-pinning-for-integral-targets-without-independence|S4400]] **refereed** top-shell components of an R-valued sum are pinned or carry an exact unit relation, no independence assumed (lemma, inherited)
+- [[S4275-tight-link-holonomy-and-top-shell-step|S4275]] **refereed** Trivial holonomy on tight links and an effective step for every top-shell component of a phantom-collapsible decomposition (theorem, priority archived)
+- [[S4276-unit-holonomy-dag-strict-effective-cells|S4276]] **refereed** Unit-holonomy DAG for phantom-reduced step digraphs with strict effective cells (theorem, priority archived)
+- [[S4400-pinning-for-integral-targets-without-independence|S4400]] **refereed** top-shell components of an R-valued sum are pinned or carry an exact unit relation, no independence assumed (lemma, priority archived, inherited)
 
 ## Refuted: do not state these again (6)
 

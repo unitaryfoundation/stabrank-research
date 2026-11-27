@@ -4,7 +4,7 @@ title: "Class II Corank-1 Closure Theorem at M = 7 via varpi^1 Bonus and L1 <= 1
 kind: theorem
 status: refereed
 referees: [attacks/round38-prove/referee-Q13.md]
-priority: high
+priority: archived
 tags: [single-flat-log-law, mod-2-fibres, corank-1, class-ii, M7]
 uses: [S2462, S3401, S3403, S0100, S3789]
 related: [S1908, S2107, S0100, S4381, S4383]
@@ -33,3 +33,4 @@ Immediate from `S3401` ($\epsilon_0 = 1$), `S3403` ($\varpi^1 \alpha S(x) \in R$
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08): verdict Gap: (4) "equal-phase locus is a subflat by S2904(1)": S2904(1) says nothing of the kind; loci are quadrics in general
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q13.md`): Minor. Clauses 1-3 follow from S3401(3),(4), S3403. Clause 4 is vacuous: S3789 excludes the profile. Six of the nine listed profiles are empty, so "realisable" is a false label on a hypothesis. |
 - 2026-10-31 attacks/round38-prove/P07-report.md: clauses 1-3 direct from S3401, S3403; clause 4 vacuous, S3789 excludes the profile. The label realisable is wrong for six of the nine listed profiles.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

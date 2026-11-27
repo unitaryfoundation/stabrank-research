@@ -4,7 +4,7 @@ aliases: [S34433]
 kind: theorem
 title: tau_3(l) >= ceil(3l/2) + 1 for l >= 2; increments of tau_3 are 1 or 2, never two 1's in a row; Q-tau holds iff the density of +1 steps is below 1/2
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33623, S34073, S34432]
@@ -33,3 +33,4 @@ $\tau_3(\ell)\ge\tau_3(\ell-2)+3$ for $\ell\ge2$, hence $\tau_3(\ell)\ge\lceil3\
 
 - 2026-11-22 created in round 52 by line 58.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/64-referee-58.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

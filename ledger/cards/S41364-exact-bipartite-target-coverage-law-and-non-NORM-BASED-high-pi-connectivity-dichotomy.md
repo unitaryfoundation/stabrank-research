@@ -4,7 +4,7 @@ aliases: [S41364]
 kind: theorem
 title: exact bipartite target-coverage law for entangled stabilizer states and non-NORM-BASED high-pi connectivity dichotomy (non-NORM-BASED)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S36780, S41042, S41043, S41123]
@@ -14,7 +14,7 @@ related: [S37700, S41240, S41360, S41362]
 proofs: [attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md]
 referees: [attacks/round62-dicke-beyond-32-25/29-referee-25.md]
 superseded_by:
-tags: [W-state, second-layer, entangled-terms, target-coverage, connectivity, dichotomy, non-norm-based, round62]
+tags: [W-state, second-layer, entangled-terms, target-coverage, connectivity, dichotomy, non-NORM-BASED, round62]
 lean:
 statement_sha: 1483499d27db2b6f
 ---
@@ -42,3 +42,4 @@ Isolates two elementary, 100% non-NORM-BASED structural constraints on entangled
 ## History
 
 - 2026-11-25 created in round 62 (wave 5) by line 25.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

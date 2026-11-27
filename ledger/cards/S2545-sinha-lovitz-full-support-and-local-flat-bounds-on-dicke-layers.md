@@ -8,7 +8,7 @@ status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 agent: 04
-tags: [dicke, full-support-rank, quadratic-phase, sinha-lovitz, local-sparsity]
+tags: [Dicke, full-support-rank, quadratic-phase, sinha-lovitz, local-sparsity]
 uses: [S0047, S2301, S2303, S2306]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 date: 2026-10-22

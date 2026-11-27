@@ -12,7 +12,7 @@ author: round31-argon-38
 uses: [S0047, S2140, S2560, S2561, S2720, S2721, S2724, S2725, S4130, S4131]
 related: [S0023, S0351, S0622, S2149, S2726, S3041, S3044]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
-tags: [dicke, lower-shell-double-counting, origin-singularity, weight-1-shell, weight-2-shell, free-cone, round31]
+tags: [Dicke, lower-shell-double-counting, origin-singularity, weight-1-shell, weight-2-shell, free-cone, round31]
 referees: [attacks/round35-repair/referee-R13.md]
 statement_sha: 9d173d889e47cc3a
 ---

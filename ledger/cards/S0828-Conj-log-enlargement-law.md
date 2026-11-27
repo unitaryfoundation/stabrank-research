@@ -4,7 +4,7 @@ aliases: [S0828]
 kind: conjecture
 title: Conj - logarithmic enlargement law - every L_V has relaxed exponent O(log nM) inside some span of dimension (nM)^C
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0741]
@@ -33,3 +33,4 @@ The relaxed form of [[S0426]] / [[S0132]]: implied by them ($V'=V$), but it surv
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 checked by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 9): well-formed, consistent with the known families; no change.
 - 2026-10-10 round 29 route 19 (referee route 32): holds on every sign chain with exponent $0$ at dimension $(nM)^3$ ([[S0983]]); the division lemma [[S0985]] would change only its constants ([[S0986]]).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S33980]
 kind: theorem
 title: clause (i) of S33832 (bounded W-gadget energy) is equivalent, with the same constant, to the l2 bound for optimal decompositions of W_m at even m; it implies the no-amplifier clause (ii) for even a
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33001, S33830]
@@ -14,7 +14,7 @@ related: [S33832, S33831, S33537, S33531, S33681]
 proofs: [attacks/round52-first-rungs/45-referee-40.md]
 referees: []
 superseded_by:
-tags: [W-state, stability, gadget, norm-based, referee-fix]
+tags: [W-state, stability, gadget, NORM-BASED, referee-fix]
 lean:
 statement_sha: afde7160eec9a953
 ---
@@ -45,3 +45,4 @@ Consequence: the content of [[S33832]] beyond the excess-$0$ $\ell^2$ bound at e
 
 - 2026-11-22 created in round 52 (wave 4) by referee line 45 (check of line 40). Proposed: record in the History of S33832 that its clause (i) is equivalent to (b) here, and that its Description's "gadget-side shadow" should read "equivalent at even m (S33980)".
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

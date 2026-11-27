@@ -4,7 +4,7 @@ aliases: [S4324]
 kind: lemma
 title: A high common core on a triple subflat excludes residual 4-atoms, and the diagonal indicator identity off Ov_5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2940, S3623, S3624, S4323]
@@ -14,7 +14,7 @@ related: [S3268, S3269, S3625, S3626]
 proofs: [attacks/round38-prove/P01-note.md#S4324]
 referees: [attacks/round38-prove/referee-Q01.md]
 superseded_by:
-tags: [dicke, ambient-subflat, triple-hub, jump-4cells, round38]
+tags: [Dicke, ambient-subflat, triple-hub, jump-4cells, round38]
 lean:
 statement_sha: 75b3bf2a09ce606f
 ---
@@ -43,3 +43,4 @@ Item 2 is clause (1) of S3269 without "equal telescoped discrepancy", which is u
 - 2026-10-31 created in round 38 by agent P01 as successor of S3269.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q01.md`): Correct. Unselected atom gives $\dim E\le T_4+1$, so a core above $T_4$ equals $E$, which lies in five deep pieces, against activity. Inclusion uses S2940(3). Diagonal identity checked at all three values. |
 - 2026-10-31 attacks/round38-prove/P01-report.md: successor of S3269 in the web of S3624.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

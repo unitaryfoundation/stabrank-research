@@ -4,7 +4,7 @@ aliases: [S35867]
 kind: theorem
 title: the second Dicke layer has unbounded slope - chi(D^n_2)/n -> infinity
 status: proved
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0004, S1125]
@@ -38,3 +38,4 @@ Settled 2026-11-24 by [[S1125]]: $\chi(D^n_2)/n\ge n^\epsilon$ for all large $n$
 - 2026-11-22 created in round 54 by line 03.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
 - 2026-11-24 closed: follows from [[S1125]] (`attacks/round56-milestone/corollaries-of-the-milestone.md`, Corollary 1). Kind changed from conjecture to theorem, status proved, `uses` += S1125, tag `open` removed, NORM-BASED added (inherited from S1125). Not refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

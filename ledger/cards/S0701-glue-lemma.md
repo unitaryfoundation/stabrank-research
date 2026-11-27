@@ -4,7 +4,7 @@ aliases: [S0701]
 kind: lemma
 title: glue lemma - a_max(W' + W'') <= gamma(W',W'') + max(a_max(W'), a_max(W''))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0700]
@@ -37,3 +37,4 @@ Let $V=W'\oplus W''$ be a splitting ([[S0700]]) and $\pi'$ the projection onto $
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 2): order of $[z]$ in $G$ is $\max(0,-v(z'))$ by saturation of $L_{W'}$; both generator bounds; $L_S(W')\subseteq L_S(V)$. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

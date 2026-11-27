@@ -4,7 +4,7 @@ aliases: [S4462]
 kind: proposition
 title: Every independent list of s phases has lambda_min >= (16 s)^(-(s-1))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4461]
@@ -35,3 +35,4 @@ Choose $s$ rows forming an invertible matrix $M$ of the matrix $(\phi_j(x))$. Ro
 
 - 2026-10-31 created in round 39 by agent L02.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T03.md`): Correct. Disjoint classes of density $\ge2^{-3(s-1)}$ by Warning, $G\succeq2^{-3(s-1)}M^*M$, nonzero Gaussian-integer determinant, AM-GM. All constants, including $(s-1)/s^2\ge1/(2s)$ and the case $s=1$, checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

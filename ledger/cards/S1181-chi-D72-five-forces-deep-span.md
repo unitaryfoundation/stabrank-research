@@ -4,7 +4,7 @@ aliases: [S1181]
 kind: theorem
 title: if chi(D^7_2) = 5 then e_min(1_{Lambda_2}) >= 3 on 7 qubits and every rank-attaining span has a_max >= 3 with four basis terms in the top three levels; so e_min = 2 at (7,2) iff chi(D^7_2) = 6
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0328, S0371, S0767, S1180, S4200, S4220]
@@ -35,3 +35,4 @@ By [[S1180]] no decomposition with at most five terms has depth $2$, and by [[S0
 - 2026-10-10 refereed Correct after fixes by round 29 route 42 (`attacks/round29-depth/42-referee-29.md`): every step re-derived (depth $\ge3$ in every basis, $e^{\min}\le a_{\max}$, the sub-span $Y$ of levels $\le2$ is integral of depth exactly 3 in a lattice-maximal basis, $|Y|\ge4$ by [[S0183]]). Fix: [[S0328]] and [[S0371]] added to `uses` (S0371 moved from `related`). [[S0767]] is refereed but not yet in the ledger: add this card with or after it. Statement unchanged. Status set to refereed.
 - 2026-10-30 Round 36: uses only depth, levels and the homogeneous relations of the normal form, standing in S4200. See attacks/round36-referee/Y4-report.md.
 - 2026-10-31 Edge S0183 re-pointed to S4220: $|Y|\ge4$ uses only $a_{\max}\le2$ in dimension at most 3; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

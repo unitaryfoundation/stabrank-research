@@ -4,7 +4,7 @@ aliases: [S4060]
 kind: theorem
 title: Web closure slicing - a high web equal to the layer off low flats and E gives C(n,k) <= sum D_k(dim F) + h_E(k)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S0620, S4170]
@@ -47,3 +47,4 @@ What was wrong with S2345(1) (`attacks/round35-repair/referee-X4.md`, Example E)
 - 2026-10-30 created in round 35 by agent W3-D as successor of S2345, clause 1.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. $G$ plus point pieces on $\mathrm{supp}(\mathbf 1_{\Lambda_k}-G)$ is exact, all high pieces clear Theorem 4.2's threshold, $h$ is the Hilbert function. Sealed S0052's threshold is too weak; the route theorem, re-derived,
 - 2026-10-30 $k\ge2$: the step is S4170(3) with $a=a_N$, without point pieces; attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

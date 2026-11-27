@@ -4,7 +4,7 @@ aliases: [S32834]
 kind: theorem
 title: reduction - S0368 (at most (1/2 - eps) b entangled terms at a = 3) implies the a = 3 case of S32831 with the same eps
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0367, S32830]
@@ -35,3 +35,4 @@ By Lemma 2 (e) of `02-fixed-a-slope.md`, a term of $\mathcal D(3,b)$ of Schmidt 
 
 - 2026-11-21 created in round 52 by line 02; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/05-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

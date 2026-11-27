@@ -4,7 +4,7 @@ aliases: [S4200]
 kind: theorem
 title: closed route, pi-adic level relations and level counting for 0/1 targets; depth <= 1 forces r >= rho_2; at k = 2 the counts are met by r = n/2 + O(log n) at depth 2 or 3 and by O(n^(2^(1 - floor(D/2)))) at depth D; optimal decompositions at five cells have depth >= 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0004, S0341, S0371, S4230]
@@ -50,3 +50,4 @@ The counting route is closed at depth $\ge2$; what it leaves is the structure of
 - 2026-10-30 created in round 36 by agent Y4 as the successor of [[S0346]] (`attacks/round36-referee/Y4-report.md`).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N49.md`): Correct. Digit identity, unit lemma, (L0) to (L2), items 1 to 4, carry lemma and the optimal-depth clauses rechecked, for any nonzero $0/1$ target. |
 - 2026-10-31 Takes the values and $(\rho_2,\chi)$ pairs only (N49), which stand in S4230; attacks/round36-referee/Y7-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

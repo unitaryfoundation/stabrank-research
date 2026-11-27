@@ -4,7 +4,7 @@ aliases: [S1044]
 kind: lemma
 title: mod-p ranks of at most k vectors with entries of modulus <= 1 are exact when k^k < p (p = 65537 handles k <= 6)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: []
@@ -35,3 +35,4 @@ Reduction never raises rank (a minor vanishing over $\mathbb Z[i]$ vanishes mod 
 
 - 2026-10-10 created in round 29 by route 22.
 - 2026-10-10 refereed Correct by round 29 route 49 (`attacks/round29-depth/49-referee-22.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

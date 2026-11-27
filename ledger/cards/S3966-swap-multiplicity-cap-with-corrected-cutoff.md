@@ -14,7 +14,7 @@ related: [S3143, S2622, S2763, S3967]
 proofs: [attacks/round35-repair/W2-I-note.md#sec-4]
 referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
-tags: [round35, dicke, layer-hull, downward-induction, relative-phase, swap-multiplicity]
+tags: [round35, Dicke, layer-hull, downward-induction, relative-phase, swap-multiplicity]
 lean:
 statement_sha: a4f6ae089356e3c0
 ---

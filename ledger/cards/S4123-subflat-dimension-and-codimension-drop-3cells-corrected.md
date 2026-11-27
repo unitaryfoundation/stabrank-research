@@ -4,7 +4,7 @@ aliases: [S4123]
 kind: theorem
 title: Subflat dimension and codimension-drop dichotomy for gap-1 and gap-2 3-cells, corrected sign lock and range
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2342, S2400, S2680, S2681, S2682, S4261, S4262]
@@ -61,3 +61,4 @@ The live user S2687 reads none of the failed clauses.
 - 2026-10-30 Created in round 36 as successor of S2685, with the sign lock under its own threshold and clause 3 narrowed; attacks/round36-referee/Z5-report.md.
 - 2026-10-31 Uses the form of $r_{ll'}$ and the $\frac34$ atom bound on $A_{123}$, now S4262(1); see attacks/round36-referee/Y10-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Correct. Direct covers plus Reed-Muller give each bound. $d_4'$ covers S2681(4c). $\hat q_{12}\equiv\ell_{13}$ and $r_{12}=0$ recomputed. Last sentence: S2400, S2342(2), S2682(2). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

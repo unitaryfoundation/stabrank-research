@@ -4,7 +4,7 @@ aliases: [S4402]
 kind: theorem
 title: Example K at every L >= 3 - a 0/1 chain vector of depth 2L+2 with a lift in V that collapses B^0 and shifts levels 1 and 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0562, S0662, S1541, S1680]
@@ -36,3 +36,4 @@ Example K of `attacks/round36-referee/referee-N72.md` lives at $L=3$. The same s
 - 2026-10-31 created in round 38 by agent P09.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q17.md`): Correct. Coordinates, depth, the five rerouted pieces and $S_1=S_0$ recomputed level by level for all $L\ge3$; the explicit $\tilde s_l$ sum to $c\otimes\delta_0$. |
 - 2026-10-31 Counterexample to S3536; Example K at every $L\ge3$, attacks/round38-prove/P09-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

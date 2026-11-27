@@ -4,7 +4,7 @@ aliases: [S4017]
 kind: theorem
 title: Deep 3-cell Phi_123 vanishing at zeros of the cell sum and dichotomy on hull subflats
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4010, S4080]
@@ -47,3 +47,4 @@ The hull is the in-layer hull with $C_T^H$ cells: all high pieces count as punct
 - 2026-10-30 attacks/round36-referee/Z1-report.md: hierarchy, S4080(1); the vanishing of $\Phi_{123}$ is reduced directly mod $\varpi^3$ in the note.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: the W2-L note derives the parity from (0.1) and (F2) itself; its citation of S2784(2) is an aside.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N22.md`): Correct. Hierarchy, parity and the three mod $\varpi^3$ cases recomputed from (F1), (F2); $\Phi_{123}$ matches in each; (A) is RM distance, (B) follows from $\Phi_{123}|_F\equiv0$ and the lock. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

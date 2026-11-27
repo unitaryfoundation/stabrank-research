@@ -14,7 +14,7 @@ related: [S38332, S38334, S38500, S38605, S38608, S39060, S39063]
 proofs: [attacks/round59-bk-star/12-large-m-scalars.md]
 referees: [attacks/round59-bk-star/15-referee-12.md]
 superseded_by:
-tags: [random-bras, RB, kill-law, moments, W-state, T-state, norm-based]
+tags: [random-bras, RB, kill-law, moments, W-state, T-state, NORM-BASED]
 lean:
 statement_sha: 6d76f959c416a78e
 ---

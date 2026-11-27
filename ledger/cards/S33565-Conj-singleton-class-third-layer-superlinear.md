@@ -4,7 +4,7 @@ aliases: [S33565]
 kind: conjecture
 title: HW - decompositions of D^n_3 by stabilizer states whose direction spaces have minimum distance >= 3 need n^(1+eps) terms
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S33563]
@@ -35,3 +35,4 @@ The singleton-class case of [[S33281]], implied by it. Proved: $|T|\ge n-2$, and
 
 - 2026-11-22 created in round 52 by line 31.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

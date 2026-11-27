@@ -4,7 +4,7 @@ aliases: [S33374]
 kind: theorem
 title: Proposition B at general a - sum over maximally entangled terms of 2^(-dim R-support) <= (10 - 2^(4-a)) (|T| - chi(phi)); constant 8 at a = 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0373, S32801, S33372]
@@ -33,3 +33,4 @@ Route file Section 1.6. Functionals: for each nonzero even $h\in\mathbb F_2^a$, 
 
 - 2026-11-21 created in round 52 (wave 2b) by line 18.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/26-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

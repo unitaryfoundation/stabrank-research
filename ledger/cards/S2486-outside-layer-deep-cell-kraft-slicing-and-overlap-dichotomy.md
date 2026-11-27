@@ -4,7 +4,7 @@ aliases: [S2486]
 kind: theorem
 title: Outside-layer deep-cell Kraft slicing and low-codimension overlap dichotomy
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0100, S2140, S2240, S2480, S2481, S3805, S3806]
@@ -40,3 +40,4 @@ Synthesizes the Ambient Congruence Law `S2240` ($t_{\mathrm{deep}}(x) \in \varpi
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Minor. Both branches verified. The count $|W\cap\Lambda_k|\le\binom{d_0}{\le k}$ is not in `S2140` as cited; one-line pivot proof. `S2484`, `S2481` are not invoked and should leave `uses`. |
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: proof invokes neither S2484 nor S2481 (R03); slice $F$, then $\mathrm{codim}_F\ge c_l-r$ for meeting punctures; S2480(2) is already in uses.
 - 2026-10-30 Route 10 never cites it; both branches are Kraft counts on S2240; attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

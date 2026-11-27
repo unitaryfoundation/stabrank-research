@@ -4,7 +4,7 @@ aliases: [S4120]
 kind: theorem
 title: Top-shell pair-vanishing criterion and three-branch classification, corrected Branch C
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0041, S2342, S2660, S2661]
@@ -14,7 +14,7 @@ related: [S2662, S2344, S2403, S2502, S2506, S2663, S2664]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round36-referee/referee-N06.md]
 referees: [attacks/round36-referee/referee-N34.md]
 superseded_by:
-tags: [top-shell, pair-vanishing, shell-transfer, phase-anti-alignment, Dicke-state, successor, round36]
+tags: [top-shell, pair-vanishing, shell-transfer, phase-anti-alignment, dicke-state, successor, round36]
 lean:
 statement_sha: f63236d2f169f0d1
 ---
@@ -56,3 +56,4 @@ Clauses 1 and 3, Branches A and B, and the "forces" part of Branch C are copied 
 - 2026-10-30 created in round 36 by agent Z5, successor of S2662.
 - 2026-10-30 Created in round 36 as successor of S2662, with Branch C corrected; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N34.md`): Correct. Corrected Branch C is route 19's mod-$\varpi^3$ line divided by $\varpi$; I re-derived it with signs. Clauses 1, 3 and Branches A, B follow from S2660, S2661. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

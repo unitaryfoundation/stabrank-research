@@ -4,7 +4,7 @@ aliases: [S39486]
 kind: conjecture
 title: Conj RC_a (rich clusters) - for some a < 1 and C, in the merging run tree of every minimal list of full-support Z4-quadratic phases spanning the W-tower amplitude 1_(E^J), every cluster I has hull dimension at most (2s)^(C |I|^a); the Sinha-Lovitz bound is the case a = 1
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S2300, S4394]
@@ -41,3 +41,4 @@ Calibrations. Rich clusters occur in the barrier family of S38253(i) (S39485(a))
 
 - 2026-11-23 created in round 60 by line 03 (structured block elimination).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

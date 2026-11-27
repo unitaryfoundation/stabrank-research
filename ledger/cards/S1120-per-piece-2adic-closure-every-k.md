@@ -4,7 +4,7 @@ aliases: [S1120]
 kind: theorem
 title: per-piece 2-adic closure - N <= sum_l D_k(min(d_l, a_N - 1 + ceil((k/2)(3 + delta_l)))) for every exact decomposition of 1_{Lambda_k}
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0047, S4170]
@@ -39,3 +39,4 @@ The global depth $e$ of Theorem 4.2 cancels, so the exemption condition is per p
 - 2026-10-10 created in round 29 by route 26.
 - 2026-10-10 refereed Correct by round 29 route 28 (`attacks/round29-depth/28-referee-26.md` §1: proof of 04 Thm 4.2 re-derived without rescaling; the exemption needs only $A_l\subseteq U$, so it is per piece and simultaneous; threshold and cap $T_l$ checked, also by brute force in `scripts/r29_28_check.py`). Remark 1.2 there: integrality of valuations allows the cap $a+k+\lfloor k\delta_l/2\rfloor$ at $k\ge3$ (same at $k=2$). Status set to refereed.
 - 2026-10-30 $k\ge2$: S4170(3) with $E$ the exempt union; attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

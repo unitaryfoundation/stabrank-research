@@ -4,7 +4,7 @@ aliases: [S2206]
 kind: theorem
 title: "Hypergraph Kernel Quotient Exponent and Corank-1 Cycle Holonomy Theorem"
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0164, S0420, S2100, S2120, S2125, S2204, S4252]
@@ -44,3 +44,4 @@ Theorem 3.3 of `attacks/round30-structure/27-referee23-poset-01-depth.md`. Gener
 - 2026-10-14 created in round 30 by route 27.
 - 2026-10-31 Edge S0165 dropped: route 27 Thm 3.3 uses S2125 only and no carry; see attacks/round36-referee/Y5-report.md.
 - 2026-10-31 Takes notation and the bound on e_loc from the preamble, kept in S4252. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

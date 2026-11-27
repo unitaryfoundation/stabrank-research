@@ -14,7 +14,7 @@ related: [S3184, S2886, S2884]
 proofs: []
 referees: []
 superseded_by:
-tags: [dicke, subcube-cascade, phantom-reset, round35]
+tags: [Dicke, subcube-cascade, phantom-reset, round35]
 statement_sha: 66f89b0be78f6976
 ---
 

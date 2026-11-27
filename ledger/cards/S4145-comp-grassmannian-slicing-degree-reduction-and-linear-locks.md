@@ -4,7 +4,7 @@ aliases: [S4145]
 kind: computation
 title: Computational check of point-anchored Grassmannian slicing, relative-phase degree bounds, linear top-pair locks, and threshold tables
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2780, S2781, S2782, S4141]
@@ -47,3 +47,4 @@ The referee read the script and did not run it. No log is in the repository, so 
 
 - 2026-10-30 created in round 36 by agent Z7, corrected form of S2785.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: corrected form of S2785.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

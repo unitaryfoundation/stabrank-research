@@ -12,7 +12,7 @@ author: round31-argon-21
 uses: [S0047, S2243, S2244, S2544, S2560, S2562, S2565, S2702]
 related: [S0023, S0045, S0351, S0622, S2149, S2705]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
-tags: [dicke, third-layer, fifth-layer, two-scale-slicing, pair-web, rref-bound]
+tags: [Dicke, third-layer, fifth-layer, two-scale-slicing, pair-web, rref-bound]
 superseded_by: S3832
 statement_sha: 542823b5989e7dea
 ---

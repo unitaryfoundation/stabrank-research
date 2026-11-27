@@ -4,7 +4,7 @@ aliases: [S0501]
 kind: proposition
 title: halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-07
 round: attacks/round28-amax
 uses: [S0001, S0041, S0055, S0100, S0120, S0121, S0122, S0126, S0500, S4181]
@@ -33,3 +33,4 @@ Corrects [[S0129]], whose last clause claimed that every pair can be made rigid.
 - 2026-10-07 created in round 28 route 04 (referee of round 25 route 02) as the corrected form of S0129.
 - 2026-10-30 Edge S0110 re-pointed to S4181: a flat level set gives a third ray, clause (iii) or (iv); see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R25.md`): Minor. (i)-(v) re-derived, (v) built explicitly. Two slips: $B$ must be independent, as "two-dimensional" in (iv) presupposes; the parenthetical in (iv) needs $\min_sv(g_s)=0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

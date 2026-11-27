@@ -4,8 +4,8 @@ title: Exact closed-form graphical polynomial and mod-8 universality of F_{B,2}
 kind: proposition
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
-priority: normal
-tags: [dicke, k2, walsh-hadamard, 2-adic, graph-theory]
+priority: archived
+tags: [Dicke, k2, walsh-hadamard, 2-adic, graph-theory]
 uses: [S3502]
 related: [S2301, S2323, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
@@ -32,3 +32,4 @@ Specialize `S3502` to $k = 2$ with $i^{q_B(e_j + e_l)} = (-1)^{B_{jl}} = 1 - 2 B
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: closed form checked by substitution
 - 2026-10-29 spurious `uses` entries removed: S3501 (referee review: not used by the proof).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4404]
 kind: theorem
 title: Example K-prime - a depth-8 chain vector with gamma = 1 and values in {0,1,2} has a lift in V through the all-ones functional on one ancilla
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0662, S1541, S1680, S4402]
@@ -36,3 +36,4 @@ The slices are those of [[S4402]]; only the coordinates change. It shows that $\
 - 2026-10-31 created in round 38 by agent P09.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q17.md`): Correct. Slice 0, slice 1 and $\frac12(c\pm b_1)$ recomputed on every atom; values are $0/1$ and match the sealed $\tilde t$; valuations give depth $8$ by S1541(1). |
 - 2026-10-31 Partial result on S3733, attacks/round38-prove/P09-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

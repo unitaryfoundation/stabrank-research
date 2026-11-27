@@ -4,7 +4,7 @@ aliases: [S38414]
 kind: lemma
 title: symmetric re-signing - symmetries of Psi that act on every term of a decomposition as a Pauli give a re-signing family of width m of the same size, with term-dependent twists; G-reduced if the symmetries commute with G_Psi
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S38255]
@@ -37,3 +37,4 @@ Meaning: a second free re-signing mechanism for Conj S38256 / S38411, besides Pa
 
 - 2026-11-23 created in round 58 by the referee of line 01 (file 05).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ related: [S2104, S2106, S2146, S2148, S2149, S2150, S2263, S4063, S4093]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#thm-51, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4093
-tags: [dicke, 2-adic-truncation, cell-closure, general-mu0, pair-web, super-quadratic]
+tags: [Dicke, 2-adic-truncation, cell-closure, general-mu0, pair-web, super-quadratic]
 statement_sha: 2834ab0b2403d878
 ---
 

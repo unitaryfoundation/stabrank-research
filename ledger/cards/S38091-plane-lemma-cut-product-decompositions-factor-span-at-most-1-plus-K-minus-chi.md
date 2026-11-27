@@ -4,7 +4,7 @@ aliases: [S38091]
 kind: lemma
 title: plane lemma - in a decomposition of Phi (x) xi into K products w_k (x) z_k with stabilizer w_k, the z_k and xi span at most 1 + K - chi(Phi) dimensions
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001]
@@ -39,3 +39,4 @@ Proof. Let $R=\{\lambda\in\mathbb C^K:\sum_k\lambda_kw_k=0\}$. A functional $f$ 
 
 - 2026-11-23 created in round 57 by line 13.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/17-referee-13.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

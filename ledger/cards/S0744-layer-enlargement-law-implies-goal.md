@@ -4,7 +4,7 @@ aliases: [S0744]
 kind: theorem
 title: reduction - the layer enlargement law S0745 implies the super-quadratic goal S0023
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004, S0740, S0303]
@@ -37,3 +37,4 @@ Compared with [[S0111]]/[[S0587]] and route 01's general-$k$ reduction, the hypo
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): Statement's $\epsilon$ clause made "for every $\epsilon<k\delta/C-3$"; S0381 sentence corrected.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N56.md`): Minor. S0740 at $T_n$, constants and S0303 all check. S0745 does not say the low coefficients lie in $\mathbb Q(i)$, which S0740 assumes; repaired in one line, since low coefficients never enter. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

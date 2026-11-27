@@ -4,7 +4,7 @@ aliases: [S3766]
 kind: lemma
 title: off-layer points of a nonvanishing set of a cell lie in low flats or the next overlap
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760]
@@ -34,3 +34,4 @@ Apply with $Z=F_*(T,a)$ on [[S3765]], [[S3770]]; with $Z=F_*(T)$ on [[S3768]]; w
 
 - 2026-10-30 created in round 35 by agent recard-35, factoring the Ov clauses out of route 35 Theorem 2.1.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N122.md`): Correct. Pointwise from S2621(1): cell points off the layer are zeros of $g_T^H$, so a non-zero point off $\Lambda_k\cup U_{\le T_*}$ leaves $C_T^H$ and lies in one more piece of $H$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

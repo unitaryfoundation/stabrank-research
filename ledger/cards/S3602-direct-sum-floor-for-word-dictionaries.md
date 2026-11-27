@@ -4,7 +4,7 @@ aliases: [S3602]
 kind: theorem
 title: direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k >= s^k
 status: refereed
-priority: normal
+priority: archived
 created: 2026-10-27
 date: 2026-10-27
 round: attacks/round33-xenon
@@ -35,3 +35,4 @@ attacks/round33-xenon/01-hword-dictionaries.md, Section 3 (proof); attacks/round
 
 - 2026-10-27 created in round 33 (xenon), transcribed from the sibling repository's wiki page of 2026-10-16 (Section 8.2, "direct-sum floor").
 - 2026-10-27 refereed by an independent agent, attacks/round33-xenon/02-referee-01.md (Correct); status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

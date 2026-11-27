@@ -4,7 +4,7 @@ aliases: [S38948]
 kind: question
 title: Question ZS - zero-sum Ramsey for 5-cliques over F_2^k - is ZS(k) at most 2^(Ck), i.e. does every F_2^k edge colouring of K_N with N >= 2^(Ck) contain a 5-clique whose ten edge colours sum to zero
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: []
@@ -43,3 +43,4 @@ Restatement checks. (1) Pure combinatorics, independent of TG$'$ and CG. (2) It 
 
 - 2026-11-23 created in round 59 by line 09.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

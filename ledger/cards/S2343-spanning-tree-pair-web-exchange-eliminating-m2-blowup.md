@@ -5,7 +5,7 @@ title: Spanning-tree pair-web coefficient exchange eliminating the quadratic pie
 kind: theorem
 status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N52.md]
-priority: high
+priority: archived
 tags: [pair-web, spanning-tree, coefficient-exchange, valuation-descent, H-deep]
 uses: [S0001, S2242, S2342, S2240]
 assumes: []
@@ -61,3 +61,4 @@ Thus on every $x \in X_2$, $\sum_{l \in H_{\mathrm{deep}}} \tilde{c}_l s_l(x) = 
 - 2026-10-30 Card and proof contain no layer count; S0065 is cited only near a definition of $D_k$; attacks/round36-referee/Y1-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N52.md`): Minor. All three clauses proved; route proof needs only S2240(1)-(2). Card proof cites S2241 where S2240(2) and S2242(1) are meant, a one-line repair; S2240 missing from `uses`. |
 - 2026-10-31 Per attacks/round36-referee/referee-N52.md, S2240 gives the congruence and 1-cell emptiness, S2241 is miscited, and S2142, S2243 are setting and comparison only.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

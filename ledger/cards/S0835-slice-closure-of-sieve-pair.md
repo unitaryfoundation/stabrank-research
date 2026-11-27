@@ -4,7 +4,7 @@ aliases: [S0835]
 kind: proposition
 title: the d-fold slice closure of the coordinate sieve pair lies in P_d + (-1)^q P_d, which holds 1_{q=1} integrally once d >= 2 ceil(r/2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0822]
@@ -32,3 +32,4 @@ Induction on $d$ for the inclusion; for depth $0$, split $q=q_a+q_b$ into two ha
 
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 refereed Correct after fixes by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 10): Statement re-derived. Title (old: "... and reaches depth 0 only for d about r (exponential dimension)") and Description ("needs codimension about $n/2$") overclaimed necessity, which is open (Question B1.2); both corrected. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

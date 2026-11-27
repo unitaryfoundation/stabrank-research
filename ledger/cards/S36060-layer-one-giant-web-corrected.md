@@ -4,7 +4,7 @@ aliases: [S36060]
 kind: proposition
 title: layer-1 giant webs, corrected - W_m is one full term on the odd vectors minus at most m ceil(log2 m) unit-avoiding flats; the sieve-pair form has exactly two terms on weight 1 only for m >= 3
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S34343]
@@ -42,3 +42,4 @@ Since $-iS^{\otimes m}\mathbf 1_{\mathrm{Odd}}=\phi_{K_m}$, (c) is the average o
 
 - 2026-11-22 created in round 54 by referee 09 (review of line 03) as the corrected form of S35860.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

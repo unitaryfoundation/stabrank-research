@@ -4,7 +4,7 @@ aliases: [S2129]
 kind: theorem
 title: "S0925 holds with C = 2 on all same-mode sign chains (settles S1222)"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100, S0920, S0923, S2127]
@@ -43,3 +43,4 @@ Theorem 2.7 of `attacks/round30-structure/23-cell-01-rank.md`. Removes hypothesi
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.7): inductive doubling S_{k_0} >= 2^{k_0} beta_0 and logarithmic depth bound verified. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N64.md`): Minor. Follows from S2127. The depth step needs a three-line repair for blocks with an empty cell; $M$ must be read as the piece count. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

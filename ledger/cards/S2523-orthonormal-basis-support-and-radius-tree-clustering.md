@@ -14,7 +14,7 @@ related: [S1700, S1703, S1710, S2520, S2524]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: [attacks/round36-referee/referee-N122.md]
 superseded_by:
-tags: [extent, clustering, stabilizer-codes, tree-radius, Sinha-Lovitz, round31]
+tags: [extent, clustering, stabilizer-codes, tree-radius, sinha-lovitz, round31]
 lean:
 statement_sha: 4a540daae0019c11
 ---

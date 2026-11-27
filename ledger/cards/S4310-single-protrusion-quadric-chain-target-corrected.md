@@ -4,7 +4,7 @@ aliases: [S4310]
 kind: theorem
 title: single-protrusion quadric chains have lattice depth <= 2, with target half a sum of two stabilizer states of V
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round37-referee
 uses: [S0100, S0101]
@@ -45,3 +45,4 @@ Proof. Induction: $u_{k+1}=\sum_jB^k_j-\frac12(u_k+u_k')\in V$. Telescoping: the
 - 2026-10-31 created in round 37 by agent Y15 as the successor of S0387.
 - 2026-10-31 Created as successor of S0387: exact chain target replaces 'resolves to a stabilizer state'; attacks/round37-referee/Y15-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R36.md`): Correct. Telescoping redone: the $\tau_k\mathbf 1_{Z_k}$ coefficient cancels exactly, hand-checked at $L=1,2,3$. $t+w\in L_V$ and $\varpi^2t=\pm i(u_L+u_L')\in L_S(V)$, so S0101 gives $e^{\min}\le2$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

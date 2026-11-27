@@ -4,7 +4,7 @@ aliases: [S33504]
 kind: theorem
 title: an s-term W-gadget (s >= 3) has dimension at most F(s-1)+2 <= 2s-4; no gadget of dimension 5 has fewer than five terms
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0373, S33001, S33313, S33500, S33501, S33503]
@@ -35,3 +35,4 @@ Settles all first cases of [[S33004]]: $(7,1,5)$, $(8,2,5)$, $(9,3,5)$, $(8,0,5)
 
 - 2026-11-22 created in round 52 (wave 3) by line 29.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/34-referee-29.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

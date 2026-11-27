@@ -4,7 +4,7 @@ aliases: [S2840]
 kind: theorem
 title: "Majority-Support Three-Point Affine Sum Weight Identity and Disjoint-Pair Translation Bijection on Dicke Layers"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ concludes: []
 related: [S0351, S0622, S2149]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-11, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N12.md]
-tags: [dicke, affine-plane-protrusion, majority-support, disjoint-pair, third-layer, fifth-layer, round31]
+tags: [Dicke, affine-plane-protrusion, majority-support, disjoint-pair, third-layer, fifth-layer, round31]
 statement_sha: 13bac8072a86eb49
 ---
 
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md` Sec
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N12.md`): Correct. All three clauses follow from $|y|=\alpha_1+\alpha_3$ and $\alpha_1+2\alpha_2+3\alpha_3=3k$; translation is injective. |
 - 2026-10-30 S2541 supplied $A^{(k)}$ only (N12), now S4101. See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 Referee N12: these are never invoked; S2542 only for a graph list the sealed text does not need; attacks/round36-referee/Z8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

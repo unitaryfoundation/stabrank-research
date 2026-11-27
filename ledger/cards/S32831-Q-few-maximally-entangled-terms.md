@@ -4,7 +4,7 @@ aliases: [S32831]
 kind: question
 title: are there a >= 3 and eps > 0 such that optimal decompositions of psi_{a,b} have at most (1/2 - eps) b terms of Schmidt rank 2^(a-1) across L|R? (gives lambda(a) > 1/2)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S32830]
@@ -39,3 +39,4 @@ Data: not checked. The profiles of the complete lists at $(3,4)$, $(4,4)$ do not
 
 - 2026-11-21 created in round 52 by line 02.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

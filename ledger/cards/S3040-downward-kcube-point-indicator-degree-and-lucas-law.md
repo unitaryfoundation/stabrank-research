@@ -12,7 +12,7 @@ author: round31-argon-38
 uses: [S0001, S0047, S2142, S2420, S2421, S2560, S2562, S2568, S2620, S2621, S2740, S2741, S2742, S2745]
 related: [S0023, S0045, S0351, S0622, S2149, S3041, S3042, S3044, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
-tags: [dicke, downward-subcube, point-indicator-degree, lucas-theorem, reed-muller, free-cone, round31]
+tags: [Dicke, downward-subcube, point-indicator-degree, lucas-theorem, reed-muller, free-cone, round31]
 superseded_by: S3896
 statement_sha: a5d97e97a4bdf3bf
 ---

@@ -4,7 +4,7 @@ aliases: [S0836]
 kind: proposition
 title: no dimension-free depth certificate; character-integral functionals on a d-flat have denominators up to 2^d
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100]
@@ -34,3 +34,4 @@ statement_sha: 3214163e63072f12
 - 2026-10-10 refereed Correct after fix by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 10). Statement corrected before first build: (i) lacked the normalisation $\psi(t)\ne0$ of [[S0240]](2) and was false for $\psi=0$ (both sides $+\infty$); old "no $\psi\in R^{2^n}$ with $v(\psi(s))\ge\dots$", new "no $\psi\in R^{2^n}$ with $\psi(t)\ne0$ and $v(\psi(s))\ge\dots$". (ii) re-derived (Fourier inversion; $\psi=2^{-d}\mathbf 1_E$). Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Correct. (i) Point states give $v(\psi(t))\ge a+v(\psi(t))$, impossible for $\psi(t)\ne0$. (ii) Fourier inversion with the unnormalised transform; $2^{-d}\mathbf 1_E$ takes values $0,\pm1$ on characters. |
 - 2026-10-30 Referee N40: neither sealed clause invokes them. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

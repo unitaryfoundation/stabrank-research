@@ -14,7 +14,7 @@ related: [S3187, S2884, S2346]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-6, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#thm-81]
 referees: []
 superseded_by: S4046
-tags: [dicke, three-regime-slicing, coordinate-subcube, round35]
+tags: [Dicke, three-regime-slicing, coordinate-subcube, round35]
 statement_sha: 80d65d808f1cb8c3
 ---
 

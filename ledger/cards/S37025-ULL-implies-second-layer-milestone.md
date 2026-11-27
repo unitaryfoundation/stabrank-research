@@ -4,7 +4,7 @@ aliases: [S37025]
 kind: theorem
 title: ULL implies the second-layer milestone - if S37024 holds with constant C then gamma(m,m) and chi(D^n_2) exceed n^(1+eps) for every eps below beta/(2+3 beta), beta = 1/log2(6C+2)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S37023, S36780, S36660, S35821, S36372, S0030, S0320, S37024]
@@ -35,3 +35,4 @@ Suppose the statement of S37024 holds with constants $C\ge2$, $A\ge1$. Put $\lam
 
 - 2026-11-22 created in round 55 by line 17.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); hypothesis now a theorem, moved to uses: S37024; one-sided assumes/concludes moved to related: S1125; refereed by attacks/round55-beyond-linear/20-referee-17.md, attacks/round55-beyond-linear/23-referee-17b.md, attacks/round56-milestone/06-referee-02b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

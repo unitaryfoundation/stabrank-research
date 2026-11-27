@@ -4,7 +4,7 @@ aliases: [S40520]
 kind: lemma
 title: k-partite degree bucketing of weight-k vectors (corrected) - preserves rank, exact support hypergraph H', and edge count up to log^k M with first-block max degree at most (2k)^((k-1)/k) M^((k-1)/k)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0373, S35340]
@@ -37,3 +37,4 @@ Corrected Statement of [[S40441]] (making exact support equality $\{\mathrm{supp
 ## History
 
 - 2026-11-25 created in round 62 by referee 04, superseding [[S40441]] (exact support equality and nonemptiness made explicit in Statement).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

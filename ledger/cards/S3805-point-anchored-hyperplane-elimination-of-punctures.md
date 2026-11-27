@@ -4,7 +4,7 @@ aliases: [S3805]
 kind: lemma
 title: point-anchored hyperplane elimination of punctures of an affine flat
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: []
@@ -42,3 +42,4 @@ When $A=A_T$ and $x_*\in\Omega_T$, with $S$ a set of punctures of $\Omega_T$, th
 
 - 2026-10-30 created in round 35 by agent W2-B as the primary successor of S2483.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N17.md`): Correct. Functionals biject with linear forms on $\mathrm{dir}(A)/\mathrm{dir}(B_l)$ taking value 1 at a non-zero vector; $x_*\in F$ gives the coset and the codimension. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

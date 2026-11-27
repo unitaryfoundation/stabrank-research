@@ -4,7 +4,7 @@ aliases: [S4201]
 kind: theorem
 title: chi(D^n_k) = ceil((n-k+1)/2) exactly at k = 1 and the six cells (4,2), (5,2), (6,2), (6,3), (7,3), (8,4) among the cells with 1 <= k <= n/2 and n - k <= 7
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0004, S0311, S0314, S0371, S0328]
@@ -38,3 +38,4 @@ Note 6h, Theorem 3. The strict cells slice down to $(7,2)$, where [[S0328]] give
 - 2026-10-30 created in round 36 by agent Y4 as the successor of [[S0349]] (`attacks/round36-referee/Y4-report.md`).
 - 2026-10-30 Round 36: successor of S0349 with the hypothesis $k\le n/2$ of Note 6h restored; see attacks/round36-referee/Y4-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N49.md`): Correct. Six identities checked at each weight, term counts equal $L$, the cell list is complete, the fifteen cells slice to $(7,2)$. Strictness rests on S0328, which is in `uses`. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

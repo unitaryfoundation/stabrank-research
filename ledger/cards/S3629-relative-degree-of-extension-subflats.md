@@ -4,7 +4,7 @@ aliases: [S3629]
 kind: lemma
 title: Extension subflats have degree at most c_j+1 on a hub subflat, hence the Reed-Muller count on disjoint extensions
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2940]
@@ -35,3 +35,4 @@ The sound half of S3270 (clause 1, which the review keeps, and the Reed-Muller h
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of S3270(1) and the Reed-Muller half of S3270(2).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Correct. $G_j$ is cut from $F_0$ by $c_j+1$ affine equations; disjoint non-zero indicators are independent in $\mathrm{RM}(c_{\max}+1,d_0)$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

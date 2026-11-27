@@ -4,7 +4,7 @@ aliases: [S36301]
 kind: theorem
 title: reduction, BM for optimal decompositions with polynomial constants (S36300) implies the second-layer milestone chi(D^n_2) >= n^(1+eps)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0030, S0318, S0320, S35821]
@@ -35,3 +35,4 @@ The second part of [[S36095]], split off because S36095's hypothesis [[S36094]] 
 
 - 2026-11-22 proposed in round 54 by the referee of line 10 (file 16); not yet refereed by a third party.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

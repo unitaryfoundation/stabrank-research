@@ -6,12 +6,12 @@ The 24 cards of [[object-S0100]] tagged `stabilizer-rank` (case ignored), by eff
 
 ## Refereed (6)
 
-- [[S2127-truncated-spine-edge-theorem|S2127]] **refereed** Truncated-Spine Edge Theorem for same-mode sign chains (theorem, priority high)
-- [[S3508-distinct-walsh-bilinear-form-bound-sharpened-qup|S3508]] **refereed** Distinct Walsh bilinear-form bound M_distinct <= M and sharpened QUP span dimension (proposition, priority high, inherited)
-- [[S3515-top-degree-principal-minor-varpi-adic-obstruction|S3515]] **refereed** Top-degree principal-minor varpi-adic clearing obstruction for Walsh Dicke decompositions (theorem, priority high, inherited)
-- [[S3518-pointwise-subcube-covering-inequality-shift-difference|S3518]] **refereed** Pointwise subcube covering inequality and weight-2^{k+1} shift-difference test under Pi_S^{(-)} (theorem, priority high, inherited)
-- [[S4202-hereditary-subflat-restriction-a-max-and-independent-clearing-depth|S4202]] **refereed** Hereditary subflat restriction of a full-support reduction - a_max bound on every subflat, clearing depth when the terms are independent (theorem, priority high)
-- [[S4284-pure-cz-simultaneous-full-support-reduction-corrected|S4284]] **refereed** Pure-CZ simultaneous full-support reduction with isotropic dichotomy, Dicke clause under a span hypothesis (theorem, priority high, inherited)
+- [[S2127-truncated-spine-edge-theorem|S2127]] **refereed** Truncated-Spine Edge Theorem for same-mode sign chains (theorem, priority archived)
+- [[S3508-distinct-walsh-bilinear-form-bound-sharpened-qup|S3508]] **refereed** Distinct Walsh bilinear-form bound M_distinct <= M and sharpened QUP span dimension (proposition, priority archived, inherited)
+- [[S3515-top-degree-principal-minor-varpi-adic-obstruction|S3515]] **refereed** Top-degree principal-minor varpi-adic clearing obstruction for Walsh Dicke decompositions (theorem, priority archived, inherited)
+- [[S3518-pointwise-subcube-covering-inequality-shift-difference|S3518]] **refereed** Pointwise subcube covering inequality and weight-2^{k+1} shift-difference test under Pi_S^{(-)} (theorem, priority archived, inherited)
+- [[S4202-hereditary-subflat-restriction-a-max-and-independent-clearing-depth|S4202]] **refereed** Hereditary subflat restriction of a full-support reduction - a_max bound on every subflat, clearing depth when the terms are independent (theorem, priority archived)
+- [[S4284-pure-cz-simultaneous-full-support-reduction-corrected|S4284]] **refereed** Pure-CZ simultaneous full-support reduction with isotropic dichotomy, Dicke clause under a span hypothesis (theorem, priority archived, inherited)
 
 ## Refuted: do not state these again (8)
 

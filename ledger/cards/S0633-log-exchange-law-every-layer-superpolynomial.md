@@ -4,7 +4,7 @@ aliases: [S0633]
 kind: theorem
 title: a logarithmic 0/1 law A_01(M) <= C log2 M + C' gives chi(D^n_k) = Omega_k((n/log n)^k) at every k, so chi(T^m) is superpolynomial
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0585, S0620, S0623, S0302]
@@ -37,3 +37,4 @@ Proof: $M=\chi(D^n_k)\le\binom nk\le n^k$ and $A_{01}(1)=0$, so $e^{\min}(\mathb
 
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §5: $c_k$ re-derived using $\log_2n\ge1$; $A_{01}(1)=0$; the implications [[S0426]], [[S0132]] $\Rightarrow$ [[S0157]] $\Rightarrow$ hypothesis checked, using $A(1)=0$ for $\chi(t)=1$). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): [[S0157]] is refuted, so this reduction no longer bears on an open card.

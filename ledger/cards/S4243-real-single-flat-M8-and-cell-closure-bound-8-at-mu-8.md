@@ -4,7 +4,7 @@ aliases: [S4243]
 kind: theorem
 title: Exact real Smith ceiling s_R(8) = 10, real single-flat bound for M <= 8, and cell-closure bound 8 at mu = 8
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0420, S0425, S2100, S2101, S2103, S2162, S2163]
@@ -14,7 +14,7 @@ related: [S2221, S0131, S1908, S2107, S2109]
 proofs: [attacks/round30-structure/28-referee25-general-mu-cells.md, attacks/round36-referee/referee-N48.md, attacks/round36-referee/referee-N32.md]
 referees: [attacks/round36-referee/referee-N115.md]
 superseded_by:
-tags: [single-flat, cell-closure, real-stabilizer, smith-normal-form, M-8, mu-8, affine-phase-cell, successor]
+tags: [single-flat, cell-closure, real-stabilizer, smith-normal-form, m8, mu-8, affine-phase-cell, successor]
 lean:
 statement_sha: 7c7c2e7c0fe71ca3
 ---
@@ -54,3 +54,4 @@ Proof. (1) It suffices to take $N$ square and nonsingular, since $d_8$ of a tall
 - 2026-10-31 created in round 36 by agent Y8 as corrected form of S2221.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N115.md`): Minor. Clause 1 re-derived, witness and $\lvert\det C\rvert=16$ checked by hand. Clause 2 needs one line from rational $c$ to the $K$-span. $M=8$ output quoted, not re-run. |
 - 2026-10-31 Coordinator reran `scripts/r30_28_real_M8.py`: 294 sets at $k=5$ and 454 at $k=4$, all with $\epsilon_{\mathrm{char}}=4$. Results are in `attacks/round36-referee/README.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

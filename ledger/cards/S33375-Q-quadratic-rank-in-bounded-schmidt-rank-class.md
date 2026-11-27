@@ -4,7 +4,7 @@ aliases: [S33375]
 kind: question
 title: is the rank of W_a (x) W_b over terms of bounded Schmidt rank across L|R (already products) at least c ab
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0301]
@@ -39,3 +39,4 @@ Route file Section 2 (Q18). A class version of [[S0339]]. Known for $j=0$: at le
 
 - 2026-11-21 created in round 52 (wave 2b) by line 18.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

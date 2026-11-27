@@ -4,7 +4,7 @@ aliases: [S0642]
 kind: computation
 title: a sign chain on base F_2^6 (9 qubits, dim 30) has a_max = 10 and one on F_2^7 (10 qubits, dim 40) has a_max = 12; refutes the room law S0669 and a_max <= n
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0392, S0562]
@@ -34,3 +34,4 @@ Both chains come from the round-28 random constructor (random codimension $1$ or
 
 - 2026-10-10 created in round 29 by route 02.
 - 2026-10-10 refereed Correct by round 29 route 15 (`attacks/round29-depth/15-referee-02.md` Sections 2.2, 3): both chains rebuilt with the round-28 constructor `r28_02_chain.build_chain` (chain 1 equal to the dump), Definition 2.3 of [[S0562]] verified from the pieces (multiplicity $3$, coefficients $c_k$, target $\pm\epsilon_L\mathbf 1_{Z_L}$), and re-evaluated with independent code `scripts/r29_15_ref.py`: $70$ rays, $L_V/L_S\cong R/\varpi^{10}$, $e^{\min}(V,t)=10$ ($n=9$, $M=30$); $130$ rays, $R/\varpi^{12}$, $e^{\min}(V,t)=12$ ($n=10$, $M=40$).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

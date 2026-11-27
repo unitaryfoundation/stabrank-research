@@ -4,7 +4,7 @@ aliases: [S37913]
 kind: theorem
 title: the relative sharing law SH(theta) (S37665) implies the absolute sharing law SH-abs (S37911) with every eps < theta - 4/5, via the second layer n^(6/5)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S37385, S0004]
@@ -35,3 +35,4 @@ Reduction card. For $b\ge8$ and $\lceil b/2\rceil\le a\le b$ we have $4\le a\le 
 
 - 2026-11-23 created in round 57 by the referee of line 01 (file 08).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

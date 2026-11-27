@@ -14,7 +14,7 @@ related: [S33127, S33062, S33532, S33534]
 proofs: [attacks/round52-first-rungs/30-adaptive-w-stability.md]
 referees: []
 superseded_by: S33681
-tags: [W-state, stability, reduction, norm-based]
+tags: [W-state, stability, reduction, NORM-BASED]
 lean:
 statement_sha: 7116c96aa7a1fe23
 ---

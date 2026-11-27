@@ -4,7 +4,7 @@ aliases: [S34557]
 kind: question
 title: E-simple class - must every decomposition of D^n_3 in which each point of weight 7, 11, 15, ... lies in at most two supports have at least c n^2 terms?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -37,3 +37,4 @@ Both known mechanisms leave the class: the sieve pair of the [[S0312]] tile adds
 
 - 2026-11-22 created in round 52 by line 62.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

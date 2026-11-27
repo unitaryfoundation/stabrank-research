@@ -4,7 +4,7 @@ aliases: [S1680]
 kind: lemma
 title: Walsh form of lifts in V - a k-ancilla 0/1 lift whose contracted decomposition is a ray basis of V is a family of stabilizer states with slice 0 equal to the rays, and every Walsh slice is c mod 2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0373, S1320, S1540]
@@ -36,3 +36,4 @@ Turns the search for mixed lifts ([[S1546]]) into a finite problem with $1+4\cdo
 - 2026-10-10 created in round 30 by route 04.
 - 2026-10-10 refereed Correct by round 30 route 19 (`attacks/round30-structure/19-referee-04.md` Section 2: (1), (2), the congruence, the $B_z$ sets and the $\varphi=\mathbf 1$ formula re-derived; $129$ options per slice and the stabilizer counts checked by independent code `scripts/r30_19_lib.py`, `scripts/r30_19_test.py`). Statement unchanged. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. Both directions of (1), the $\mu_4$ scalar argument, iterated slice claim, congruence and $B_z$ all check. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -14,7 +14,7 @@ concludes: []
 related: [S2762, S2763, S2766]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N09.md]
-tags: [dicke, affine-flats, zero-support-even-swap, singleton-pinning, outside-layer-protrusion, venn-cell]
+tags: [Dicke, affine-flats, zero-support-even-swap, singleton-pinning, outside-layer-protrusion, venn-cell]
 statement_sha: f58ff703f8b1197b
 ---
 

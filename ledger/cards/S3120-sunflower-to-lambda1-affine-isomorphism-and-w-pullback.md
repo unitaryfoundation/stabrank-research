@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-11]
 referees: []
-tags: [dicke, sunflower-subflat, W-state-pullback, affine-isomorphism, outside-layer-subflat, round31]
+tags: [Dicke, sunflower-subflat, W-state-pullback, affine-isomorphism, outside-layer-subflat, round31]
 superseded_by: S3950
 statement_sha: f9035689595282ec
 ---

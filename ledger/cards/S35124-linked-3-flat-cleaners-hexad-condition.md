@@ -4,7 +4,7 @@ aliases: [S35124]
 kind: theorem
 title: linked 3-flat cleaner designs force a zero-sum hexad of blocks at every link; impossible for k=2 (6-sets meeting in at most one point)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34762]
@@ -34,3 +34,4 @@ Both sums equal $\lambda_{ts}$: at a vertex $t$ with edges $e_1,\dots,e_4$, $\su
 - 2026-11-22 created in round 52 by numerics task NC4.
 - 2026-11-22 referee NC4R (`attacks/round52-first-rungs/numerics/NC4-referee.md`): Correct. The identity and the $k=2$ count were checked by hand, and the formalisation matches line 69, Section 1.5 item 4. The $k=3$ search claims nothing and was not checked.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NC4-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

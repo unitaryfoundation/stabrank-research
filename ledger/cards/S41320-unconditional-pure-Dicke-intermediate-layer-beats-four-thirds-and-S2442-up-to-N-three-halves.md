@@ -4,7 +4,7 @@ aliases: [S41320]
 kind: theorem
 title: unconditional general-entangled lower bound for intermediate-layer pure Dicke states breaking N^(4/3) and S2442 up to N^(3/2) sqrt(log N) (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0314, S2442, S3796, S39060, S40447, S41203]
@@ -43,3 +43,4 @@ Proof idea: by $X^{\otimes N}$ symmetry assume $k=k_*\le N/2$. Restricting $N-(J
 ## History
 
 - 2026-11-25 created in round 62 by referee 24 as a bonus corollary of S41203 + S39060 + heterogeneous block projection.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

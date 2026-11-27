@@ -14,7 +14,7 @@ related: [S35901, S35902, S35903, S35904, S35906, S35780, S35782, S1125]
 proofs: [attacks/round55-beyond-linear/04-global-count.md]
 referees: []
 superseded_by: S36632
-tags: [barrier, second-layer, operator-picture, norm-based, survival-count, round55]
+tags: [barrier, second-layer, operator-picture, NORM-BASED, survival-count, round55]
 lean:
 statement_sha: 3b82047ad28a4030
 ---

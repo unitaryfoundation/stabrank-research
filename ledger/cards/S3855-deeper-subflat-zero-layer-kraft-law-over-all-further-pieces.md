@@ -4,7 +4,7 @@ aliases: [S3855]
 kind: theorem
 title: Deeper-subflat zero-layer Kraft law summed over all further high pieces
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2303, S2620, S2621, S2761, S2781, S3854]
@@ -36,3 +36,4 @@ Corrected clause 2 of S2961. The root sums only over $l''\in\mathrm{Ref}_H(A_{T'
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2961.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N26.md`): Correct. Every clause follows from S2761(3), S2621(1) and the support bound; the two-piece bound with complex coefficients re-derived. Nothing rests on $\mathrm{Ref}_H$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

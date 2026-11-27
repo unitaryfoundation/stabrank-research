@@ -4,7 +4,7 @@ aliases: [S33860]
 kind: proposition
 title: grouped form of product decompositions at fixed a - at most N_(a-1) rows in a subspace through W_b of bounded dimension, and for generic rows the R-span structure equals hyperplane counting on L
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33590]
@@ -33,3 +33,4 @@ Line 41, Proposition 1. At fixed $a$ a product decomposition is a bounded config
 
 - 2026-11-22 created in round 52 (wave 4) by line 41; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/49-referee-41.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

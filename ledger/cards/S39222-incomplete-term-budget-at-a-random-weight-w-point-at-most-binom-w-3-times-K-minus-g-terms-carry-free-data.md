@@ -4,7 +4,7 @@ aliases: [S39222]
 kind: theorem
 title: Incomplete-term budget - at a uniform weight-w point at most binom(w,3)(K-g) terms on average meet three missing units, so the determined weight-5 residual of a stall has mean stabilizer rank below 10 delta g
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S38251, S39221, S39220]
@@ -49,3 +49,4 @@ Checks: tight for $W_3=(|e_1\rangle+|e_2\rangle+|e_3\rangle+|111\rangle)-|111\ra
 
 - 2026-11-23 created in round 59 (wave 3) by line 17.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/19-referee-17.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

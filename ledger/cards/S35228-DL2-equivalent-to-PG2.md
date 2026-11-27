@@ -4,7 +4,7 @@ aliases: [S35228]
 kind: theorem
 title: reduction - the dense layer-2 law DL_2 (S35227) holds iff PG_2 (S35225) holds
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S35221]
@@ -35,3 +35,4 @@ The statement of [[S35227]] (for some $\eta,\epsilon,c>0$) holds if and only if 
 
 - 2026-11-22 created in round 53 by line 01.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/05-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): [[S35227]] is deprecated, so this reduction no longer bears on an open card.

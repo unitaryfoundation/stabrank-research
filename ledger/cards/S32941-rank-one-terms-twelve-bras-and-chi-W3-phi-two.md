@@ -4,7 +4,7 @@ aliases: [S32941]
 kind: proposition
 title: refined bra count - 12 n_1 + 5 n_2 <= 56 (|T| - chi(phi)) for Z_L-odd decompositions of W_3 (x) phi; product decompositions need 14/11 chi(phi) terms; chi(W_3 (x) phi) = 2 iff chi(phi) = 1
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0316, S32800, S32803]
@@ -39,3 +39,4 @@ The product-class slope $\frac7{11}$ improves $\frac{27}{25}\cdot\frac12$ (REPOR
 
 - 2026-11-21 created in round 52 by referee line 06 (observation while refereeing line 01); unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

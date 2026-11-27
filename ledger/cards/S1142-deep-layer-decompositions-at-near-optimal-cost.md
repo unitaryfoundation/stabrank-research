@@ -4,7 +4,7 @@ aliases: [S1142]
 kind: theorem
 title: depth is nearly free at every layer - spans containing 1_{Lambda_k} with e_min >= 2L+2 and dimension chi(D^n_k) + O_k(n^(k-1)) + 4L + 2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0100, S0314, S0662, S0663, S0940, S1141]
@@ -42,3 +42,4 @@ The construction only controls spans of dimension $\chi(D^n_k)+O_k(n^{k-1})$; ra
 
 - 2026-10-10 created in round 29 by route 27.
 - 2026-10-10 refereed Correct after fix by round 29 route 33 (`attacks/round29-depth/33-referee-27.md`, S1142): flat $R$, affine independence, embedding and push-forward, off-$R$ fibre decomposition and independence, the $O_k(n^{k-1})$ count, the $V_4$ form and the $k=2$ arithmetic re-derived; S0663 checked to cover the binary level coding. Statement fix (well-definedness only): old "$L_{\max}(n)=\max\{L\ge0:a(L)\le n-2\}=n-5-\log_2n+O(1)$ (with $a(0)=+\infty$)", new "$L_{\max}(n)=\max\{L\ge1:a(L)\le n-2\}=n-5-\log_2n+O(1)$ for $n\ge7$ and $L_{\max}(6)=0$" (the old max is over an empty set at $n=6$). `related` + S0667, S0624. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

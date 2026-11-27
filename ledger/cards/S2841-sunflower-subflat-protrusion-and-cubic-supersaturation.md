@@ -4,7 +4,7 @@ aliases: [S2841]
 kind: theorem
 title: "Sunflower Subflat Outside-Layer Protrusion Law and Cubic Supersaturation Multiplicity Bound"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ concludes: []
 related: [S0351, S0622, S2149]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-21, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, literature: Erdos-Rado 1960 sunflower bound]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N12.md]
-tags: [dicke, sunflower, outside-layer-protrusion, supersaturation, third-layer, fifth-layer, round31]
+tags: [Dicke, sunflower, outside-layer-protrusion, supersaturation, third-layer, fifth-layer, round31]
 statement_sha: b929d74fd9b24b60
 ---
 
@@ -45,3 +45,4 @@ Proved in `attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md` Sec
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N12.md`): Minor. Route never proves $f(3,3)\le26$ (it reaches 36, then cites) nor $\mathcal S_3\ge|E|-f$. Short repairs in Notes; all numbers recomputed. |
 - 2026-10-30 S2541 supplied $A^{(k)}$ only (N12), now S4101. See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 Referee N12: these are never invoked; repairs of $f(3,3)\le26$ and $\mathcal S_3\ge|E|-f$ are in attacks/round36-referee/referee-N12.md; attacks/round36-referee/Z8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

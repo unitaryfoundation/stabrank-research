@@ -4,7 +4,7 @@ aliases: [S39903]
 kind: conjecture
 title: Conj LGAIN_(eta,c) - lossy gain, fs(W_m) >= m^eta Q(ceil(cm)) for all large m, some eta > 0 and c in (0,1)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0004, S39900]
@@ -42,3 +42,4 @@ Restatement check.
 
 - 2026-11-23 created in round 61 by line 01.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

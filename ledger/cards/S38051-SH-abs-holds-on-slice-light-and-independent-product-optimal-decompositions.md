@@ -4,7 +4,7 @@ aliases: [S38051]
 kind: proposition
 title: sharing holds outright on slice-light optimal decompositions (even a) and on product decompositions with independent W-block parts
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S37661, S0030, S38050, S0001, S0004]
@@ -47,3 +47,4 @@ Neither restriction is vacuous one layer down: $\gamma(3,3)=3<\chi(W_3)^2$ ([[S0
 
 - 2026-11-23 created in round 57 (wave 2) by line 12.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/15-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

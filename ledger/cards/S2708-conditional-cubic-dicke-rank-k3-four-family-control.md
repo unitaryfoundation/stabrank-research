@@ -12,7 +12,7 @@ author: round31-argon-21
 uses: [S0001, S0047, S0052, S2343, S2345, S2346, S2422, S2700, S2704, S2705]
 related: [S0023, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
-tags: [dicke, third-layer, conditional-reduction, three-way-intersection, cubic-lower-bound]
+tags: [Dicke, third-layer, conditional-reduction, three-way-intersection, cubic-lower-bound]
 superseded_by: S3834
 statement_sha: c6ddf38469d5af23
 ---

@@ -4,7 +4,7 @@ aliases: [S4373]
 kind: proposition
 title: Single-flat log law at M=6 reduces to families with trivial joint radical
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S0425, S3785, S3787, S4241]
@@ -38,3 +38,4 @@ Proof: normalise $\tau_1=1$. Then $\tau_l(x+u)=\xi_l\tau_l(x)$. If some $\xi_l=-
 - 2026-10-31 created in round 38 by agent P06, partial result on S2465.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q11.md`): Correct. Ratio shift law gives $\xi_l^2=1$. Mixed signs: (H) of S3787 with $s=2$, classes of size at most 5. All $+$: $\pi^*$ maps onto $L_V$ and into $L_S(V)$; $u\in K$ keeps ranks. |
 - 2026-10-31 Created in round 38: S2465 reduces to trivial joint radical; attacks/round38-prove/P06-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

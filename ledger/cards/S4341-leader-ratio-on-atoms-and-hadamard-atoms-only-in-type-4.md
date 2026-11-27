@@ -4,7 +4,7 @@ aliases: [S4341]
 kind: theorem
 title: Leader ratio is constant on atoms of Type 2+1+1 and Type 2+2 cells, and among cells meeting H_top Hadamard atoms occur only in Type 4 at depth e_sh+3 or e_sh+4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2342, S2400, S2940, S3622, S3664, S3920, S3928]
@@ -45,3 +45,4 @@ Example: at $e_{\mathrm{sh}} = 0$, $c = \varpi^{-e}(1,1,1,1)$ with Hadamard rows
 - 2026-10-31 created in round 38 by agent P03.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q05.md`): Correct. Part 1: gap-1 parity subtraction and S3664(3) redone; a constant ratio gives proportional columns. Part 2: S2400(1) leaves 2 or 4 leaders; rank 4 forces $f=c$; $\epsilon=4$ bounds the depth. |
 - 2026-10-31 attacks/round38-prove/P03-report.md: leader ratio on atoms and location of Hadamard atoms; used by S4340, S4342.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

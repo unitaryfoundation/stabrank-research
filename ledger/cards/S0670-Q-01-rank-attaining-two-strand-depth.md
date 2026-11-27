@@ -4,7 +4,7 @@ aliases: [S0670]
 kind: question
 title: Q - can a 0/1 target of stabilizer rank M have a rank-attaining span with sign-chain depth linear in M
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0585, S0662]
@@ -31,3 +31,4 @@ After [[S0665]] the universal exchange laws are dead, and the deep vectors of [[
 ## History
 
 - 2026-10-10 created in round 29 by route 03.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

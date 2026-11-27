@@ -4,7 +4,7 @@ aliases: [S4104]
 kind: theorem
 title: High-deep truncated cell and affine-phase-cell layer slicing for all mu_0 >= 1 with true Smith ceilings
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0004, S0041, S0047, S0420, S2240, S2260, S4170, S4240]
@@ -61,3 +61,4 @@ Route: `attacks/round31-argon/15-referee-round30-waves22-31.md`, Section 4, Theo
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N89.md`): Correct. Ceilings re-derived (S0420 minors, Hadamard, monotone in $r$). Row-submatrix solve, Moebius identity, relative-parity refinement and S4170(3) off $U^{\mathrm{cell}}\cup E_{\mathrm{ov}}$ all check; $D_{k-1}(n)$ is slack. 
 - 2026-10-31 Per attacks/round36-referee/referee-N89.md, S0620 concerns a span containing the layer, not a web equal to it off $E$; the step is S4170(3).
 - 2026-10-31 Clause 2 uses the Boolean truncation identity only, kept in S4240; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

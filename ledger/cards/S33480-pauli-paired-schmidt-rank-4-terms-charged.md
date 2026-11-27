@@ -4,7 +4,7 @@ aliases: [S33480]
 kind: lemma
 title: pairs of Schmidt-rank-4 terms related by an L-local Pauli are charged like low-rank terms - 5 (|T| - t_4 + 2p) <= 56 (|T| - chi(phi))
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0326, S32800]
@@ -37,3 +37,4 @@ Consequence: a pure family of $\psi_{3,b}$ near slope $\frac12$ has only $o(b)$ 
 
 - 2026-11-21 created in round 52 by referee line 28 (review of line 14).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

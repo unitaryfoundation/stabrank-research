@@ -4,7 +4,7 @@ aliases: [S33341]
 kind: proposition
 title: chi((|0> + t|1>) (x) W_3) >= 3 for t not in {0, +-1, +-i}; equality at t = 2 by a rigid three-term identity
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0326, S0373, S33340]
@@ -33,3 +33,4 @@ By the parity compression [[S0326]] the question is $\chi(\theta_t\otimes g_2)$.
 
 - 2026-11-21 created in round 52 by line 17.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/27-referee-17.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

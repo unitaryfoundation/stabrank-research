@@ -4,7 +4,7 @@ aliases: [S0764]
 kind: lemma
 title: exact 2-cover webs of real pieces - half their signed sum is a 0/+-1 vector of presented depth 2 supported on agreement sets
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0763]
@@ -33,3 +33,4 @@ Route file section A, Lemma A.2.
 
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (d)): Correct (pointwise values; unique coefficients $\epsilon_j/2$ give presented depth $2$; if the only stabilizer states of the span are the $\mu_4$-multiples of the $s_j$, every stabilizer basis has depth $2$). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

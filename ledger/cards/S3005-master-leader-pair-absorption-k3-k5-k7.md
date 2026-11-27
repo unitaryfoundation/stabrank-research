@@ -5,7 +5,7 @@ title: Master fixed-k layer slicing theorem at k = 3, 5, 7 with ambient-high 3-c
 kind: theorem
 status: deprecated
 priority: high
-tags: [dicke, fixed-k, k-equals-3, k-equals-5, k-equals-7, master-slicing, round31]
+tags: [Dicke, fixed-k, k-equals-3, k-equals-5, k-equals-7, master-slicing, round31]
 uses: [S0001, S0047, S0052, S0100, S0420, S0623, S2240, S2260, S2343, S2345, S2346, S2682, S2802, S2803, S2804, S2805, S2880, S2883, S2889, S3000, S3001, S3002, S3004]
 related: [S0023, S0045, S0351, S0622]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]

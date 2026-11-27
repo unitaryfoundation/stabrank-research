@@ -4,7 +4,7 @@ aliases: [S33401]
 kind: lemma
 title: exact loss of block contractions of W_m - lossless block bras are one-qubit bras, full-support two-qubit bras, and at even m line bras on two qubits and generic three-qubit bras
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33400]
@@ -33,3 +33,4 @@ Corrects the reading of [[S33311]]: its $\ell$ is an upper bound on the loss, sh
 
 - 2026-11-21 created in round 52 (wave 2b) by referee line 24, as a fix to [[S33311]].
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

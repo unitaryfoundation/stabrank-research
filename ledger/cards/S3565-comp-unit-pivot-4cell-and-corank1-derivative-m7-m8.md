@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149]
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: []
-tags: [computation, unit-pivot-shift, 4-cells, 2plus1plus1, corank-1, directional-derivative, m7, m8, round32, krypton]
+tags: [computation, unit-pivot-shift, 4-cells, 2plus1plus1, corank-1, directional-derivative, M7, m8, round32, krypton]
 statement_sha: e0589463c5a7f089
 ---
 

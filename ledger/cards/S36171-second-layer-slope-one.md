@@ -4,7 +4,7 @@ aliases: [S36171]
 kind: theorem
 title: the second layer has slope one (NORM-BASED) - gamma(a,b) >= a + b - O(sqrt(m log m)), so chi(W_m (x) W_m) >= 2m - o(m), chi(D^n_2) >= n - O(sqrt(n log n)) and chi(D^n_k) >= n - k - O(sqrt(n log n))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0030, S0314, S0320, S35821, S36170]
@@ -14,7 +14,7 @@ related: [S35823, S1125, S0338, S32860, S33280, S36172, S36173]
 proofs: [attacks/round54-second-layer/12-past-three-quarters.md]
 referees: [attacks/round54-second-layer/14-referee-12.md, attacks/round54-second-layer/15-referee-12b.md]
 superseded_by:
-tags: [Dicke, second-layer, W-state, product, lower-bound, norm-based]
+tags: [Dicke, second-layer, W-state, product, lower-bound, NORM-BASED]
 lean:
 statement_sha: 37839a4b5a417857
 ---
@@ -37,3 +37,4 @@ NORM-BASED (through [[S36170]], i.e. [[S2303]]). Improves [[S35823]] ($\frac34n$
 
 - 2026-11-22 created in round 54 (wave 2) by line 12.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/14-referee-12.md, attacks/round54-second-layer/15-referee-12b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

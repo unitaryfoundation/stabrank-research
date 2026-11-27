@@ -14,7 +14,7 @@ related: [S39481, S39565, S39692, S40644, S40760, S40883]
 proofs: [attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md]
 referees: []
 superseded_by: S41000
-tags: [barrier, block-elimination, multi-cluster, non-code, clifford, extent, NORM-BASED, round62]
+tags: [barrier, block-elimination, multi-cluster, non-code, Clifford, extent, NORM-BASED, round62]
 lean:
 statement_sha: 7bee8d3365ae716a
 ---

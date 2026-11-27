@@ -6,7 +6,7 @@ status: deprecated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, k7, conjecture, ambient-subflat, jump-4cells, ov5-subcompleteness]
+tags: [Dicke, k7, conjecture, ambient-subflat, jump-4cells, ov5-subcompleteness]
 uses: [S0620, S3101, S3102, S3260, S3264, S3266, S3267, S3271]
 related: [S0023, S0622, S3103, S3274]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]

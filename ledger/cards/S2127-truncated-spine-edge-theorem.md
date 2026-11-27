@@ -4,7 +4,7 @@ aliases: [S2127]
 kind: theorem
 title: "Truncated-Spine Edge Theorem for same-mode sign chains"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100, S0562, S0920, S0921, S0923, S1060]
@@ -43,3 +43,4 @@ Theorem 2.5 of `attacks/round30-structure/23-cell-01-rank.md`. By cutting the ch
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.7): basis partition and single-child flatness of Z_p for k_0 < L verified. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N64.md`): Minor. Every clause proved. "Owned" must be the route's child-owner convention, not S0920's; the sealed count forces this. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

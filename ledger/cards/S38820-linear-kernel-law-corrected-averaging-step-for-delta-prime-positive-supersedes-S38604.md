@@ -4,7 +4,7 @@ aliases: [S38820]
 kind: theorem
 title: Linear kernel law (corrected S38604) - dim V >= q h + E dim(V cap ker F) for any distribution of stabilizer-preserving maps; kills, merges, dependences; superadditive over direct sums; averaged-to-pointwise step for delta' > 0 and V nonzero
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S38600]
@@ -53,3 +53,4 @@ With (iii) applied to arbitrary independent vectors this gives the code-skeleton
 
 - 2026-11-23 created in round 59 by referee 07 (file 07) to supersede S38604.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

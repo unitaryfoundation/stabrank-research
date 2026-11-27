@@ -4,7 +4,7 @@ aliases: [S4567]
 kind: theorem
 title: Tree families of rank-2 phases in general position at depth log2(s Delta) have s <= B <= 6s-4, with no independence of blocks
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S4460, S4560, S4451]
@@ -39,3 +39,4 @@ Rank-$2$ edges need not live on independent blocks: only paths of length at most
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U06.md`): Minor. All steps hold, but Lemma 5.1 reads $\lambda_{\min}(G^0)$ from $\lambda_{\max}(Q)$ without $G^0\succ0$. Repair: $G^0$ is a Gram matrix of independent products, so positive semidefinite, and $QG^0=I$ makes it definite. |
 - 2026-10-31 note: $D$ is a positive integer throughout, here and in S4568, S4569; the sealed text leaves this implicit. The positive definiteness of $G^0$ needed by Lemma 5.1 of the note is the one-line repair in `attacks/round40-conditioning/referee-U06.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

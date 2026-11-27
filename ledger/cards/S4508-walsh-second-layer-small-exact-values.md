@@ -4,7 +4,7 @@ aliases: [S4508]
 kind: theorem
 title: min over B of fs(F_{B,2}) equals chi(D^n_2) for n <= 6, with values 1, 2, 2, 2, 3 and witness the 5-cycle at n = 5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S0004, S0315, S3507, S4201, S4260]
@@ -39,3 +39,4 @@ The sieve phases have overlap $-\frac12,-\frac12,-\frac14,0$ at $n=3,4,5,6$. The
 
 - 2026-10-31 created in round 39 by agent L06.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T12.md`): Correct. All four witnesses rechecked; sieve identity by weights; radical arguments rederived; lower bounds S0315, S4201 match; $\tau_1,\tau_2$ also computed directly at sample points for $n=4,5,6$, moduli $2^{3/2},4,2^{5/2}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

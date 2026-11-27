@@ -4,7 +4,7 @@ aliases: [S1924]
 kind: computation
 title: multiplicities of every known layer decomposition for n <= 10 - deep multiplicity 0 or 2 on all complete optimal lists, 4 at a few points of the (9,2) and (10,2) witnesses
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S0144, S0371, S0726, S0765, S1761, S1764, S1766]
@@ -32,3 +32,4 @@ Ground truth for the multiplicity hypotheses of route 16. Deep counts are always
 
 - 2026-10-10 created in round 30 by route 16.
 - 2026-10-10 refereed Correct by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 6). Every command in Evidence re-run with identical output. Independent recomputation with own code, `uv run --with numpy python scripts/r30_20_mu.py pkl attacks/round30-structure/logs/r30_08_M_5.pkl 5 1` ($W_5$), `... M_6.pkl 6 2` ($D^6_2$), `... M_6.pkl 6 1` ($W_6$), `... base4.pkl 4 2` ($D^4_2$), `... M_6.pkl 6 0,1,3,4,5` (one span, rank of the union $3$), and `... r30_20_mu.py wit D92 D102 D72 D82 D83 D82r7 D52 D62` (laptop only). It uses its own stabilizer test, exact identity, independence and valuation, and agrees on every histogram and on deep multiplicity $4$ at exactly $2$ and $10$ points. Frontmatter fix: S1761, S1764, S1766 added to `uses`, since completeness of the lists is route 08's. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

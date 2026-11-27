@@ -4,7 +4,7 @@ aliases: [S35094]
 kind: computation
 title: no five-term W-gadget of dimension 5 whose terms are invariant under a Young subgroup with at most three blocks (sizes >= 3, at most one singleton)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33001, S33500, S33501, S33530, S1664]
@@ -41,3 +41,4 @@ The same search with four terms ($8\le a\le12$, without the $F(3)$ pruning) find
 
 - 2026-11-22 created in round 52 by numerics task NC3.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NC3-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

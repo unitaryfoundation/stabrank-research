@@ -4,7 +4,7 @@ aliases: [S2664]
 kind: theorem
 title: "Iterated top-shell valuation induction from E_max down to e_sh and cumulative shell-defect formula"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ related: [S2343, S2506, S2665, S2666, S2669]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N06.md]
 superseded_by:
-tags: [valuation-induction, top-shell, shell-defect, depth-descent, Dicke-state, round31]
+tags: [valuation-induction, top-shell, shell-defect, depth-descent, dicke-state, round31]
 statement_sha: f6fb8fd638cce5e7
 ---
 
@@ -45,3 +45,4 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 5 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N06.md`): Minor. Telescoping, parity and the mod-$\varpi^3$ law check. $\Sigma_{e-1}^{\mathrm{eff}},\Sigma_{e-2}^{\mathrm{eff}}$ are undefined when $e\le e_{\mathrm{sh}}+2$; read them as depth shells of $c^{(e)}$. |
 - 2026-10-30 Round 36: needs clause 3 of S2662 at each step, which stands; re-pointed to S4120, and S2240 dropped per N06; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

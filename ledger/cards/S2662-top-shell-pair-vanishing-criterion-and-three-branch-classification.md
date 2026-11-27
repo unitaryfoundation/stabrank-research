@@ -15,7 +15,7 @@ related: [S2344, S2403, S2502, S2506, S2663, S2664]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4120
-tags: [top-shell, pair-vanishing, shell-transfer, phase-anti-alignment, Dicke-state, round31]
+tags: [top-shell, pair-vanishing, shell-transfer, phase-anti-alignment, dicke-state, round31]
 statement_sha: 7d15ec4e0823a3e0
 ---
 

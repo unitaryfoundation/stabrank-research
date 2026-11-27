@@ -4,7 +4,7 @@ aliases: [S35616]
 kind: conjecture
 title: ST - some near-optimal decomposition of D^n_3 gives every covering term a triple whose face has only dense co-covering terms and few sparse blocking traces
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ Its negation: in every near-optimal decomposition some covering term has, above 
 
 - 2026-11-22 created in round 53 by line 12.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S36823]
 kind: theorem
 title: NP-B-poly with exponent A implies chi(W_m x W_m) >= m^(1+epsilon) and chi(D^n_2) >= n^(1+epsilon) for every epsilon < min(1/7, 1/(A+1)) - the milestone S1125
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0320, S36821, S36660, S35821, S36372]
@@ -43,3 +43,4 @@ Not a restatement: see S36822. Neither hypothesis nor conclusion is local, and t
 
 - 2026-11-22 created in round 55 by line 11.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/13-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

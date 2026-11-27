@@ -4,7 +4,7 @@ aliases: [S33803]
 kind: conjecture
 title: TD - twist rigidity for diverse decompositions - if no Pauli of X-weight >= 4 stabilizes more than eps m terms of a decomposition of D^(m+1)_3, it has >= chi(D^m_3) + eps m terms
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -37,3 +37,4 @@ Every decomposition already satisfies (route file, Section 1.4): at most $|T|-\c
 
 - 2026-11-22 created in round 52 by line 39.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

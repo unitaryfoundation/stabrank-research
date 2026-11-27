@@ -4,7 +4,7 @@ aliases: [S3769]
 kind: proposition
 title: an active deep 3-cell has at most two parity sub-hulls and full-hull degree at most 5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2620, S3760, S2621]
@@ -37,3 +37,4 @@ The sealed S2981 states $D_T^*\le5$ for every 3-cell with $e_1\ge2$ and $D_T^*\l
 - 2026-10-30 attacks/round36-referee/Z1-report.md: depth pattern, now S4080(1).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Correct. Congruence mod $\varpi^2$ locks $\lambda_{l_1}\oplus\lambda_{l_2}$ on $\Omega_T^\circ$, hence on the hull; then $r_{\lambda,\mathrm{rel}}\le1$ and S2620(1) gives $4+1$. |
 - 2026-10-30 Round 36 referee N45: S4080 never invoked, the hierarchy is a hypothesis; moved to related. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

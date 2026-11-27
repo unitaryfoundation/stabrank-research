@@ -13,7 +13,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S4143]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, deep-3cells, component-collapse, layer-hull, symplectic-isotropy, referee-synthesis]
+tags: [Dicke, deep-3cells, component-collapse, layer-hull, symplectic-isotropy, referee-synthesis]
 superseded_by: S4143
 statement_sha: 30fe002cc7efdfad
 ---

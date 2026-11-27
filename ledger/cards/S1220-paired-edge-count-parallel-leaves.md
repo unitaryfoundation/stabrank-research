@@ -4,7 +4,7 @@ aliases: [S1220]
 kind: theorem
 title: paired edge count - parallel leaves fuse, so only unpairable over-spending leaves can pay back the spine
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0920, S0921, S0923, S1060, S1061]
@@ -37,3 +37,4 @@ This refines Lemma 2.1 of route 23 ([[S1061]]) by a global, cross-leaf merge. Ta
 
 - 2026-10-10 created in round 29 by route 31.
 - 2026-10-10 refereed Correct after fixes by round 29 route 34 (`attacks/round29-depth/34-referee-31.md` Sections 2, 4): both fusions and the spine count re-derived, and parallelism shown to be the exact condition; the scheme rebuilt from scratch and verified exactly at $M=6,10,22$. Fixes before first build: Statement convention for $N_p=\emptyset$ (old: "(the value of $t$ on the non-child cell of the parent)."; new: "(the value of $t$ on the cell $N_{p(j)}$ of the parent; if $N_p=\emptyset$, $n_p\in\{0,1\}$ may be fixed arbitrarily and the bound holds for each choice)."). Description: the exact minimum of $u$ over pairings. `uses` gained S0921, S0923. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

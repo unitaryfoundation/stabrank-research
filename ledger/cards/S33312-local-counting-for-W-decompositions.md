@@ -4,7 +4,7 @@ aliases: [S33312]
 kind: theorem
 title: local counting for decompositions of W_m - one-qubit factors, coordinate directions and pair directions are charged O(e) per site
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0373, S33310, S33311]
@@ -33,3 +33,4 @@ Theorem 3 of the route file. Each item averages the lossless functionals of [[S3
 
 - 2026-11-21 created in round 52 (wave 2b) by line 16.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/24-referee-16.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

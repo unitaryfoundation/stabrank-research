@@ -4,7 +4,7 @@ aliases: [S1764]
 kind: computation
 title: unions of layers on 6 qubits - complete optimal lists for the 55 targets with chi <= 3 (max span depth 2), chi = 4 exactly for 24 more, 48 open in [4,6]
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0004, S0100, S0101, S0373, S1761]
@@ -32,3 +32,4 @@ Lifts by the slice lemma [[S0373]](4) through the four symmetric slices (two coo
 
 - 2026-10-10 created in round 30 by route 08.
 - 2026-10-10 refereed Correct by round 30 route 13 (`attacks/round30-structure/13-referee-08.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

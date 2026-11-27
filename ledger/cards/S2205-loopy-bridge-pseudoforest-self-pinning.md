@@ -4,7 +4,7 @@ aliases: [S2205]
 kind: theorem
 title: "Loopy Bridge-Pseudoforest Self-Pinning and Rootless Gluing Theorem"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100, S0921, S2200, S2201]
@@ -44,3 +44,4 @@ Theorem 3.2 of `attacks/round30-structure/27-referee23-poset-01-depth.md`. Shows
 - 2026-10-14 created in round 30 by route 27.
 - 2026-10-30 Not invoked; route 27 Theorem 3.2 uses S2201(2) and S0921. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 Not invoked: the sealed text uses S2201(2) and S0921; the route's S2126 clause is not sealed. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

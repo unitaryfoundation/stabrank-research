@@ -4,7 +4,7 @@ aliases: [S2162]
 kind: theorem
 title: Real single-flat character sub-ray theorem: S0131 at M = 6 and S1908 at real mu = 7
 status: refereed
-priority: high
+priority: archived
 date: 2026-04-14
 round: attacks/round30-structure
 uses: [S0100, S0420, S0544, S0710, S2100, S2101]
@@ -14,7 +14,7 @@ related: [S0131, S1908, S2107, S2160, S2161, S2220, S2221]
 proofs: [attacks/round30-structure/25-single-flat-thin-cells.md]
 referees: [attacks/round30-structure/28-referee25-general-mu-cells.md, attacks/round36-referee/referee-N38.md]
 superseded_by:
-tags: [single-flat, real-phases, M-6, M-7, S0131, S1908, character-rays]
+tags: [single-flat, real-phases, m6, M7, S0131, S1908, character-rays]
 statement_sha: 8a534e8b3b9164c9
 ---
 
@@ -45,3 +45,4 @@ Proves three major results on real-phase stabilizer families:
 - 2026-10-15 refereed Correct by round 30 route 28 (attacks/round30-structure/28-referee25-general-mu-cells.md Section 1): proof and computational verification audited; extended to arbitrary subflat punctures in S2220 and real M=8 / mu <= 8 in S2221. Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N38.md`): Correct. Clauses 1, 2 by hand, $s_{\mathbb R}(7)=8$ attained by hand; $M=6$ re-derived by hand; $M=7$ hand-proved for $|P_z|\le8$; $|P_z|\le8$ rests on a script read, not run. |
 - 2026-10-30 Referee N38: S0741 is not invoked; S0425 enters only through S2100, S2101. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

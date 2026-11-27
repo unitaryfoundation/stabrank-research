@@ -4,7 +4,7 @@ aliases: [S0169]
 kind: theorem
 title: in a lattice-maximal rank-attaining basis the depth is a nested chain of lattice gaps with rank-attaining non-stabilizer carries
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0101, S0164, S4180, S4212]
@@ -35,3 +35,4 @@ Combines route 01's hereditary lattice-maximality with the carry recursion: afte
 - 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N62.md`): Correct. Every clause follows from S0101 (heredity), S4180 and S0165(2); integrality is sealed here. "Hence" must be read for this $B$, or for depth $e^{\min}(V,t)$ inside $V$. |
 - 2026-10-31 Edge S0165 re-pointed to S4212: only part (2) is used, unchanged; see attacks/round36-referee/Y5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

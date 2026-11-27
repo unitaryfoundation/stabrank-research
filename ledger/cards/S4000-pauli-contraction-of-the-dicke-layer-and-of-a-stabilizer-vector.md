@@ -4,7 +4,7 @@ aliases: [S4000]
 kind: lemma
 title: Pauli contraction of the Dicke layer and of a unit-entry stabilizer vector
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041]
@@ -14,7 +14,7 @@ related: [S2362, S2764, S3185]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-4]
 referees: [attacks/round36-referee/referee-N99.md]
 superseded_by:
-tags: [dicke, pauli-contraction, stabilizer, round35]
+tags: [Dicke, pauli-contraction, stabilizer, round35]
 statement_sha: 7d66928a6238cc92
 ---
 
@@ -41,3 +41,4 @@ Proof idea. Clause 1: for $x$ on $S\setminus J$, the point $(0_J,x) + a$ has one
 
 - 2026-10-30 created in round 35 by agent W2-K, for use by the successors of S3185.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N99.md`): Correct. All cases of (2) re-derived: $a \notin \mathrm{dir}(W)$ gives a stabilizer vector on $W \sqcup (W+a)$, and $a$ leaves $\{x_J = 0\}$, so $\dim \tilde W \le \dim W$; $a \in \mathrm{dir}(W)$ splits by $\theta \in \mu_4$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

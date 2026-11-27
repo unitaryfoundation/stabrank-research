@@ -4,7 +4,7 @@ aliases: [S3644]
 kind: theorem
 title: Quadratic-budget ambient-pruned closure inequality with high-pair 3-cell, 4-cell and Ov5 remainder
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2240, S2940, S3640]
@@ -38,3 +38,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 2, Theorem 2.2: apply S
 
 - 2026-10-30 created in round 35 by agent succ-0203. Successor of the inequality in S3286.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N104.md`): Correct. Theorem 2.2 is the sealed text. Each fibre has all pairs high or lies in a low pair flat; S3640 and subadditivity finish. $d_2\ge T$ is never used, which is harmless. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

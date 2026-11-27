@@ -4,7 +4,7 @@ aliases: [S1628]
 kind: proposition
 title: at (7,2) a rank-attaining span of 1_{Lambda_2} with e_min(V,t) >= 3 exists unconditionally (depth >= 3 if chi = 5, the depth-4 span of S1144 if chi = 6); none at n = 5, 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0328, S0371, S0721, S0722, S1144, S1181]
@@ -36,3 +36,4 @@ Reading for [[S0727]]: its first question is about $e^{\min}(\mathbf 1_{\Lambda_
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct after fix by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): both cases at $(7,2)$ and the uniqueness argument at $n=5,6$ re-derived. Description fix: "the first cell where it exceeds $2$" restricted to the second layer (the cell $(7,1)$ is not covered by any ledger result). Statement unchanged. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

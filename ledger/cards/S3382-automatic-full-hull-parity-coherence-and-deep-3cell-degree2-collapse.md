@@ -4,7 +4,7 @@ aliases: [S3382]
 kind: theorem
 title: Automatic full-hull parity coherence at gap at least 2 and universal degree-2 unit-modulus collapse on deep 3-cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-26
 round: attacks/round32-krypton
 uses: [S2620, S2621, S3381, S3761, S3762, S3770, S3772, S3760, S3970, S3971, S3987, S4017, S3769, S4080]
@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, 
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N84.md]
 superseded_by:
-tags: [dicke, deep-3-cell, full-hull-coherence, unit-modulus-indicator, degree-2-collapse, round32]
+tags: [Dicke, deep-3-cell, full-hull-coherence, unit-modulus-indicator, degree-2-collapse, round32]
 statement_sha: 593f80d2b6bcae0d
 ---
 
@@ -59,3 +59,4 @@ Proved in `attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-casca
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N84.md`): Minor. All clauses check directly, including the $b=1$ valuation contradiction at $\delta\ge2$. The route cites S2801(1), S2981(4), S3202; the successors S3769, S3770, S3772, S4017 in `uses` do that work. |
 - 2026-10-31 Per attacks/round36-referee/referee-N84.md, these are listed and never invoked; S2341, also unused, is left to the repair agents.
 - 2026-10-31 Listed, never invoked (referee N84); the quarter bound is the minimum distance of degree 2; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

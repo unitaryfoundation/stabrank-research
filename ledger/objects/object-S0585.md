@@ -12,21 +12,21 @@ with $e^{\min}(t)$ the exchange-minimal depth over all rank-attaining stabilizer
 
 ## Open: conjectures and questions (2)
 
-- [[S0627-Conj-A01-below-square-root|S0627]] **open** Conj - A_01(M) <= C M^theta for some theta < 1/2 (sub-square-root 0/1 exchange law) (conjecture, priority high)
-- [[S0670-Q-01-rank-attaining-two-strand-depth|S0670]] **open** Q - can a 0/1 target of stabilizer rank M have a rank-attaining span with sign-chain depth linear in M (question, priority high)
+- [[S0627-Conj-A01-below-square-root|S0627]] **open** Conj - A_01(M) <= C M^theta for some theta < 1/2 (sub-square-root 0/1 exchange law) (conjecture, priority parked)
+- [[S0670-Q-01-rank-attaining-two-strand-depth|S0670]] **open** Q - can a 0/1 target of stabilizer rank M have a rank-attaining span with sign-chain depth linear in M (question, priority parked)
 
 ## Refereed (10)
 
-- [[S0584-A01-of-3-equals-2|S0584]] **refereed** A_01(3) = A(3) = 2 - the 0/1 constraint costs nothing at rank 3 (theorem)
-- [[S0587-polynomial-A01-implies-S0112|S0587]] **refereed** a polynomial law A_01(M) <= C M^theta, theta < 3/10, implies the layer depth conjecture S0112 (theorem)
-- [[S0626-A01-power-law-gives-layer-k-bound|S0626]] **refereed** A_01(M) <= C M^theta gives chi(D^n_k) >= min((n/(10k^2 log2 n))^k, (n/(k^2 C))^(k/(1+k theta))) at every layer k; superquadratic iff theta < 1/2 - 1/k (theorem, priority high)
-- [[S0628-A01-below-square-root-implies-goal|S0628]] **refereed** S0627 (A_01(M) <= C M^theta, theta < 1/2) implies chi(T^m) >= m^alpha for every alpha < 1/theta, hence the goal (theorem, priority high)
-- [[S0630-dichotomy-goal-or-deep-polynomial-spans|S0630]] **refereed** dichotomy - either the goal holds or for all delta, eps > 0 infinitely many n carry a rank-attaining span of a 0/1 layer of dim < (4n)^(2+eps) with e_min >= n^(1-delta) (theorem, priority high)
-- [[S0633-log-exchange-law-every-layer-superpolynomial|S0633]] **refereed** a logarithmic 0/1 law A_01(M) <= C log2 M + C' gives chi(D^n_k) = Omega_k((n/log n)^k) at every k, so chi(T^m) is superpolynomial (theorem, priority high)
-- [[S1000-01-log-law-over-all-spans-implies-S0627|S1000]] **refereed** S0925 (0/1 log depth law over all rank-attaining spans) implies S0627, hence the goal (theorem)
-- [[S1041-A01-of-4-at-least-4|S1041]] **refereed** A_01(4) >= 4 - the 0/1 exchange exponent reaches the best known lower bound for A(4) (theorem, priority high)
-- [[S1321-lossless-01-lifts-carry-integral-depth|S1321]] **refereed** lossless 0/1 lifts - A_01(M) >= e_min(c) for every integral c with a lossless 0/1 lift; unit-scalar lifts keep the whole valuation profile (theorem, priority high)
-- [[S1324-no-deep-lossless-lifts-implies-S0627|S1324]] **refereed** S1322 (no deep lossless 0/1 lifts) implies S0627, hence the goal (theorem)
+- [[S0584-A01-of-3-equals-2|S0584]] **refereed** A_01(3) = A(3) = 2 - the 0/1 constraint costs nothing at rank 3 (theorem, priority archived)
+- [[S0587-polynomial-A01-implies-S0112|S0587]] **refereed** a polynomial law A_01(M) <= C M^theta, theta < 3/10, implies the layer depth conjecture S0112 (theorem, priority archived)
+- [[S0626-A01-power-law-gives-layer-k-bound|S0626]] **refereed** A_01(M) <= C M^theta gives chi(D^n_k) >= min((n/(10k^2 log2 n))^k, (n/(k^2 C))^(k/(1+k theta))) at every layer k; superquadratic iff theta < 1/2 - 1/k (theorem, priority archived)
+- [[S0628-A01-below-square-root-implies-goal|S0628]] **refereed** S0627 (A_01(M) <= C M^theta, theta < 1/2) implies chi(T^m) >= m^alpha for every alpha < 1/theta, hence the goal (theorem, priority archived)
+- [[S0630-dichotomy-goal-or-deep-polynomial-spans|S0630]] **refereed** dichotomy - either the goal holds or for all delta, eps > 0 infinitely many n carry a rank-attaining span of a 0/1 layer of dim < (4n)^(2+eps) with e_min >= n^(1-delta) (theorem, priority archived)
+- [[S0633-log-exchange-law-every-layer-superpolynomial|S0633]] **refereed** a logarithmic 0/1 law A_01(M) <= C log2 M + C' gives chi(D^n_k) = Omega_k((n/log n)^k) at every k, so chi(T^m) is superpolynomial (theorem, priority archived)
+- [[S1000-01-log-law-over-all-spans-implies-S0627|S1000]] **refereed** S0925 (0/1 log depth law over all rank-attaining spans) implies S0627, hence the goal (theorem, priority archived)
+- [[S1041-A01-of-4-at-least-4|S1041]] **refereed** A_01(4) >= 4 - the 0/1 exchange exponent reaches the best known lower bound for A(4) (theorem, priority archived)
+- [[S1321-lossless-01-lifts-carry-integral-depth|S1321]] **refereed** lossless 0/1 lifts - A_01(M) >= e_min(c) for every integral c with a lossless 0/1 lift; unit-scalar lifts keep the whole valuation profile (theorem, priority archived)
+- [[S1324-no-deep-lossless-lifts-implies-S0627|S1324]] **refereed** S1322 (no deep lossless 0/1 lifts) implies S0627, hence the goal (theorem, priority archived)
 
 ## Deprecated: withdrawn statements (1)
 

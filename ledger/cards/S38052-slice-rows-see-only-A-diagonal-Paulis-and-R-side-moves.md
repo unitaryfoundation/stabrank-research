@@ -4,7 +4,7 @@ aliases: [S38052]
 kind: proposition
 title: slice rows see only Paulis diagonal on the W-block; R-side pair moves pay ceil(a/2) junk and need a layer-2 sharing law even on products
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0030, S35821]
@@ -50,3 +50,4 @@ Caps on idea 1 of round 57's line 12: apply the second-layer toolkit inside the 
 
 - 2026-11-23 created in round 57 (wave 2) by line 12.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/15-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

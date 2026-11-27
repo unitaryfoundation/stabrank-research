@@ -14,7 +14,7 @@ related: [S3140, S3146]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 referees: [attacks/round37-referee/referee-R30.md]
 superseded_by:
-tags: [round35, dicke, layer-hull, free-cone]
+tags: [round35, Dicke, layer-hull, free-cone]
 lean:
 statement_sha: f414d14becab964b
 ---

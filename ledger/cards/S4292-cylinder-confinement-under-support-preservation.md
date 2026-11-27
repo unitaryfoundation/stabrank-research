@@ -4,7 +4,7 @@ aliases: [S4292]
 kind: theorem
 title: under support preservation of all Walsh slices, every piece of a deep two-strand lift lies in the cylinder over its flat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0662, S1680, S3727]
@@ -36,3 +36,4 @@ Successor of [[S3729]], which is refuted. The root derived (S) from the regimes 
 - 2026-10-31 created in round 36 by agent Y13 as successor of S3729.
 - 2026-10-31 Successor of S3729. attacks/round36-referee/Y13-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N120.md`): Correct. (S) plus S3727 gives the cylinder; $\sigma_lr_l(x)\ne0$ gives non-empty fibres. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

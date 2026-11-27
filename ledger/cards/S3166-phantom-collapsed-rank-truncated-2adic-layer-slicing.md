@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S1908, S2107, S2108, S2149]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: []
 superseded_by: S3985
-tags: [dicke, pair-exchange, residual-phantom-cluster, effective-phase-rank, 2-adic-slicing, round31]
+tags: [Dicke, pair-exchange, residual-phantom-cluster, effective-phase-rank, 2-adic-slicing, round31]
 statement_sha: 3dffc9294aef8f9a
 ---
 

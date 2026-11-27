@@ -4,7 +4,7 @@ aliases: [S3903]
 kind: lemma
 title: Three pieces with constant relative phases on a set - fourth piece or scalar value
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240]
@@ -39,3 +39,4 @@ Route 39 Theorem 3.1(2); note `attacks/round35-repair/W2-G-note.md`, section 2. 
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3063.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Minor. One-line proof correct. Distinctness of $l_1,l_2,l_3$ is in the route, absent from the sealed text; $l_1=l_2$ would double-count. Read as distinct, as the title says. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

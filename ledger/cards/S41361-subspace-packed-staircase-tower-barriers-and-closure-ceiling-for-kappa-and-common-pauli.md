@@ -4,7 +4,7 @@ aliases: [S41361]
 kind: theorem
 title: subspace-packed staircase and bridging-free tower near-optimal barriers against non-exact proofs of S41043(a.3) and S41123(b.4), plus S41122 closure-axiom ceiling on C_cp and kappa (partly NORM-BASED in (c))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0301, S0318, S36660, S36780, S37385, S37700, S40721, S41042, S41043, S41122, S41123, S41520]
@@ -46,3 +46,4 @@ Completes the near-optimal and closure-axiom barrier picture for bounded-distanc
 ## History
 
 - 2026-11-25 created in round 62 (wave 5) by line 25.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

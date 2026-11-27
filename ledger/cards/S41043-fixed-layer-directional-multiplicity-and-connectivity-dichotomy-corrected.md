@@ -4,7 +4,7 @@ aliases: [S41043]
 kind: theorem
 title: fixed-layer directional multiplicity and connectivity dichotomy (corrects S40963) - non-NORM-BASED (mg)^(2/3) and (mg)^(1/(2-alpha)) gluing continuously at alpha = 1/2 to NORM-BASED (m^2 g)^(2/(5-alpha)) via Kruskal
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0314, S0319, S35821, S36660, S36780, S37384, S37385, S37700, S3796, S40721, S40723, S40727, S41042]
@@ -54,3 +54,4 @@ Part (a) is non-NORM-BASED; part (b) is NORM-BASED via [[S37384]] and [[S40723]]
 ## History
 
 - 2026-11-25 created in round 62 by referee 17 as corrected replacement for [[S40963]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -14,7 +14,7 @@ related: [S2827, S2569, S4142, S4066]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, scripts/r31_27_layer_hull_check.py, attacks/round36-referee/referee-N11.md]
 referees: []
 superseded_by:
-tags: [round36, computation, dicke, layer-hull, sunflower, successor]
+tags: [round36, computation, Dicke, layer-hull, sunflower, successor]
 lean:
 statement_sha: a0d5a414570dd645
 ---

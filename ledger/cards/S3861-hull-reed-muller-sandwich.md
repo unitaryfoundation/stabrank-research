@@ -4,7 +4,7 @@ aliases: [S3861]
 kind: theorem
 title: Reed-Muller sandwich and layer capacity on the in-layer hull of an active cell
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2620, S2621, S3760, S4090]
@@ -40,3 +40,4 @@ Sharper degree: [[S3775]] has $D_T^*\le3m-4$. The hull codimension law S2980(2) 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2980(1).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Correct. $\Omega_T^\circ\subseteq\Lambda_k$ gives $\lvert\Omega_T^\circ\rvert=h_{\Omega_T^\circ}(k)\le h_{F_*(T)}(k)$. S2620 on $F_*(T)$ gives the degree; S2621(1) gives the support split. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

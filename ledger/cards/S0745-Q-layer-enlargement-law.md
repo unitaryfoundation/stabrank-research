@@ -4,7 +4,7 @@ aliases: [S0745]
 kind: question
 title: Q - layer enlargement law - does 1_{Lambda_k} have a representation with (n chi)^C low pieces and shallow high pieces (any number)?
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004, S0041, S0100]
@@ -38,3 +38,4 @@ By [[S0740]], the same with an absolute bound $n^{C'}$ in item 1 ($k\delta>C'$) 
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): "special case" qualified ($k\delta'>1$); S0740 moved from uses to related.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

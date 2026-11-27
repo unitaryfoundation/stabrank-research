@@ -4,7 +4,7 @@ aliases: [S1325]
 kind: computation
 title: one-ancilla 0/1 lifts of the rigid span V4 - depth 4 survives only for 0/1 vectors (rank <= 3); depth-3 lifts are 1_A + i 1_B
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0940, S1860, S1320, S1329]
@@ -39,3 +39,4 @@ The smallest deep span ($a_{\max}=4$ at $M=4$) admits no lossless one-ancilla $0
 - 2026-10-10 created in round 29 by route 36.
 - 2026-10-10 refereed Correct after fixes by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 6): enumeration re-implemented independently, all counts reproduced. Statement fixed before first build. Old: "(depth $3$; the first lift found is always a product lift by $(|0\rangle\pm|1\rangle)\otimes s_l$). The trivial ones have $\chi\le3$ ([[S0589]]), so none is lossless;". New: "(depth $3$; each has a product lift $\tilde s_l=f_l\otimes s_l$). The trivial ones have $\chi(c)\le3$ ([[S0589]]) and each of their lifts is a Clifford image ... so $\chi(\tilde t)=\chi(c)\le3<4$ and no lifted span is rank-attaining;" (the trivial lifts are lossless in the sense of [[S1321]]; what fails is rank attainment of the lifted span, which route 46 checked). Description: rank log status and the sufficiency remark added. Status set to refereed.
 - 2026-10-14 uses updated from S0589 to its replacement [[S1860]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

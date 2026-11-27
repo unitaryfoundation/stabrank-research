@@ -4,7 +4,7 @@ aliases: [S0685]
 kind: conjecture
 title: Conj every stabilizer span is Clifford-equivalent to a lattice-trivial span
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0684]
@@ -35,3 +35,4 @@ With S0684 it gives $a_{\max}(V)\le2n$ (reduction S0686), which route 03's two-s
 
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 checked by round 29 route 14 (`attacks/round29-depth/14-referee-04.md`): well posed, not refuted by anything known (two-strand chains need $h_0\ge L+1<n$); evidence confirmed exactly for $V_4$ and $R_3$ ($h_0=2$). Conjecture, so status unchanged.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

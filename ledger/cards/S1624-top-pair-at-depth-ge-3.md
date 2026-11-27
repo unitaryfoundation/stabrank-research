@@ -4,7 +4,7 @@ aliases: [S1624]
 kind: proposition
 title: a same-flat top pair at depth >= 3 - valuation pattern of the pair sum, the level-1 supports sum to the odd set H_1 xor H_2, and levels 1-2 carry the agreement set
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S1622, S4200]
@@ -37,3 +37,4 @@ Reading: at depth $2$ the agreement set of the sieve pair plus the next class is
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct after fix by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): (a) to (c) re-derived from relations (0) to (2). Statement fix before the first build (undefined symbols): old "Then (a) $g_1s'_1+g_2s'_2=g_1s'_1(1+\rho\,i^q)$ with $\rho\equiv1\pmod{\varpi^3}$ has", new "Then (a) with $g_j=1+\varpi^3z_j$ the normal-form units of the two terms, $g_1s'_1+g_2s'_2=g_1s'_1(1+\rho\,i^q)$ with $\rho=g_2/g_1\equiv1\pmod{\varpi^3}$ has". Status set to refereed.
 - 2026-10-30 Round 36: uses level relations (0) to (2) only, which are (L0) to (L2) of S4200. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

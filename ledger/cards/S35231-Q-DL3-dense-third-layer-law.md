@@ -4,7 +4,7 @@ aliases: [S35231]
 kind: question
 title: DL_3 dense layer-3 law - do weighted 3-graph vectors with m vertices and at least m^(3-eta) triples have stabilizer rank at least c m^(1+eps)?
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001]
@@ -35,3 +35,4 @@ The dense form of PG below $3$ ([[S34739]]); the two are equivalent ([[S35232]])
 
 - 2026-11-22 created in round 53 by line 01.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

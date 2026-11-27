@@ -4,7 +4,7 @@ aliases: [S33834]
 kind: lemma
 title: direction packing - in a decomposition of W_m with excess K, the terms whose direction space contains a given v have sum of 2^(-dim) at most 2(K+1); at excess 0 every squared Gram row is at most 2 plus a point-partner term
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33065, S33530]
@@ -14,7 +14,7 @@ related: [S33534, S33833, S33537]
 proofs: [attacks/round52-first-rungs/40-coefficient-bound-W.md]
 referees: [attacks/round52-first-rungs/45-referee-40.md]
 superseded_by:
-tags: [W-state, structure, gram, norm-based]
+tags: [W-state, structure, gram, NORM-BASED]
 lean:
 statement_sha: 338941fbc0347f96
 ---
@@ -36,3 +36,4 @@ Lemma 6 of the route file. (a): for $v\in V_t$ the $Z$-parts $b$ with $(v,b)$ in
 
 - 2026-11-22 created in round 52 (wave 4) by line 40.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/45-referee-40.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

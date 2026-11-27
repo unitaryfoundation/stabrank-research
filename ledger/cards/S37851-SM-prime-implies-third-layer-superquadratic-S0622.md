@@ -4,7 +4,7 @@ aliases: [S37851]
 kind: theorem
 title: SM' (S37850) implies chi(W_m^(x3)) >= (m/2 - 2) m^(1+eps) and chi(D^n_3) >= n^(2+eps/2), hence S0622 at k = 3 (corrects the hypothesis of S37704)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0314]
@@ -14,7 +14,7 @@ related: [S37704, S37703, S37852, S37701, S0623, S35511]
 proofs: [attacks/round57-layer-three/06-referee-02b.md]
 referees: []
 superseded_by:
-tags: [W-state, product, Dicke, reduction, superquadratic, third-layer]
+tags: [W-state, product, Dicke, reduction, super-quadratic, third-layer]
 lean:
 statement_sha: 140ca3f553e38858
 ---
@@ -37,3 +37,4 @@ Since S37703 implies S37850, this card implies S37704; it replaces S37704 as the
 
 - 2026-11-23 created in round 57 by referee 06 (referee B of line 02) as the corrected form of S37704.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

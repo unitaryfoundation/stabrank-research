@@ -4,7 +4,7 @@ aliases: [S33002]
 kind: lemma
 title: two-coordinate fold lemma for W - folds t -> t_00 + mu P t_11 map W_m to W_(m-2) and kill at most e+1 terms, uniformly in dimension
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0031, S0373]
@@ -35,3 +35,4 @@ The peel of [[S0031]]/[[S0030]] written on $W_m$ itself. It is a Pauli projector
 
 - 2026-11-21 created in round 52 by line 09.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/22-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

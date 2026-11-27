@@ -4,7 +4,7 @@ aliases: [S1221]
 kind: theorem
 title: route 23's fan chains carry no rank-attaining 0/1 vector - chi(t) <= M - 1 for every 0/1 vector (answers S1063 for that family)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0180, S0373, S1060, S1062, S1220]
@@ -38,3 +38,4 @@ For $s\ge2$ the two cosets of the last halving are parallel siblings, a perfect 
 
 - 2026-10-10 created in round 29 by route 31.
 - 2026-10-10 refereed Correct after fixes by round 29 route 34 (`attacks/round29-depth/34-referee-31.md` Sections 3, 4): all three cases re-derived (sibling pairs from the last halving; $u\le2$; the line merge with $\vec F_1\cap\vec F_2=\ker\ell_0\cap\ker\ell_1\cap\ker\ell_2$), and the $M=6$ and $M=10$ instances re-verified with independent exact code. Fixes before first build: (1) the Statement said "For all $16$ vectors of the three $M=6$ spans with $e^{\min}(V,t)=4$: $\chi(a)=2$ and $\chi(b)=3$ for the two level slices, and $3\le\chi(t)\le5$." There are $32$ such vectors, and the $16$ meant are route 23's not-excluded ones. New text: the last three sentences of the Statement. (2) Old: "and $\chi(t)\le M-1$ if $s=1$; for $s=1$, $L=1$ this requires the root space $\mathbb F_2^5$ (...) (so that both root flats and both leaves are $3$-flats). In particular no $0/1$ vector of such a span is rank-attaining." New: the $s=1$, $L\ge2$ and $s=L=1$, $m=5$ cases stated separately, with no claim for $m\ge6$. (3) Description: the reason for $\chi(a)\le2$, and the over-$\mathbb C$ remark. (4) Evidence: "every full-depth vector" became "every not-excluded full-depth vector". (5) `uses` gained S0100 and S1062. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

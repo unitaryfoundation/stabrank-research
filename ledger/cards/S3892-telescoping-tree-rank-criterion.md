@@ -4,7 +4,7 @@ aliases: [S3892]
 kind: theorem
 title: Telescoping-tree rank criterion for fixed k in 3, 5, 7 with polylog exponent k
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2342, S2880, S3887, S4090]
@@ -14,7 +14,7 @@ related: [S3029, S0622, S0623, S3885, S3886]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-5]
 referees: [attacks/round37-referee/referee-R02.md]
 superseded_by:
-tags: [round35, dicke, fixed-k, superquadratic-reduction, telescoping-tree]
+tags: [round35, Dicke, fixed-k, superquadratic-reduction, telescoping-tree]
 lean:
 statement_sha: 7575a80e958bfef3
 ---
@@ -41,3 +41,4 @@ By S0623, if the hypothesis holds for all large $n$ with fixed $\epsilon_0$, the
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3029(2).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_k$; the sealed citation means S4090, same definition.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R02.md`): Correct. S3887 with $s_{\mathrm{full}}^H \ge 0$ gives the undivided inequality. $M \ge 1$ gives the $|\mathcal{L}_{\mathrm{term}}|$ form, then the rate as in S3891. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

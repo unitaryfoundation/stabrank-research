@@ -4,7 +4,7 @@ aliases: [S4468]
 kind: proposition
 title: Three independent real phases have peak at most 7, and 7 is attained
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4460, S4464]
@@ -35,3 +35,4 @@ With $p_0,\dots,p_3$ the four class densities of $(a,b)$, $K=1/(p_0+h)$, $h=(\su
 
 - 2026-10-31 created in round 39 by agent L02.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T04.md`): Correct. $K=1/(p_0+h)$ rederived; Warning and $RM(2,n)$ constraints valid; vertex, derivative and $\frac1{16}+\frac9{112}=\frac17$ recomputed; equality at densities $(1,3,3,9)/16$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

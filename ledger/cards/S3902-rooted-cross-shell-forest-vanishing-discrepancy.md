@@ -4,7 +4,7 @@ aliases: [S3902]
 kind: proposition
 title: Rooted cross-shell forest shift has shallow remainders and vanishes on tree 3-cells
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2880, S3693, S3900, S3901]
@@ -44,3 +44,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 1, including E1. No computat
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3062, clause on the forest.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N24.md`): Correct. Descent telescopes by S3901 clause 2 and S2342(3); $\varpi^\delta$ only helps. Clause 2 is the closed formula for $d$ plus S3900. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

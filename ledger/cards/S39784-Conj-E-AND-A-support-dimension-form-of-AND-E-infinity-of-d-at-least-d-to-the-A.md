@@ -4,7 +4,7 @@ aliases: [S39784]
 kind: conjecture
 title: Conj E-AND_A - support-dimension form of AND - the least number of stabilizer states of support dimension at least d (any number of qubits) whose span contains a point indicator is at least c0 d^A, for some A > 2
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S39561]
@@ -52,3 +52,4 @@ Restatement check:
 
 - 2026-11-23 created in round 60 by referee 12 (second check of the wave-1 referee cards).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

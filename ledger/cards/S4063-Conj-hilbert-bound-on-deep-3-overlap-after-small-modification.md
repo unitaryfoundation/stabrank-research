@@ -4,7 +4,7 @@ aliases: [S4063]
 kind: conjecture
 title: Conj - after modifying an optimal decomposition by O(n^2) states, the deep 3-overlap has Hilbert function at most (1 - delta) C(n,k)
 status: stated
-priority: high
+priority: parked
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0004, S0041, S0047, S2880]
@@ -14,7 +14,7 @@ related: [S2149, S2346, S2424, S3221, S3621, S3743, S4062, S0622, S0023]
 proofs: []
 referees: []
 superseded_by:
-tags: [dicke, conjecture, high-deep-web, hilbert-function, successor]
+tags: [Dicke, conjecture, high-deep-web, hilbert-function, successor]
 lean:
 statement_sha: f0e039d54627d0e5
 ---
@@ -43,3 +43,4 @@ The modification budget $Cn^2$ is kept from S2149, S3221. Taking it to be $0$ gi
 ## History
 
 - 2026-10-30 created in round 35 by agent W3-D, from the hypothesis of S3221 and `attacks/round35-repair/referee-X4.md`.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

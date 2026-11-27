@@ -4,7 +4,7 @@ aliases: [S3904]
 kind: proposition
 title: Spanning-tree bound on the dimension of the merged stabilizer code of a cluster
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4261]
@@ -43,3 +43,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 3, including E3. No computat
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3064, clause on code dimension.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N24.md`): Correct. Induction step redone: $K^{(j+1)}=\ker\theta$, $\mathrm{rank}\,\theta\le\tilde r_\ell+\sigma$, $\sigma$ cancels. Equality with S2340(2) at $m=2$. Sign kernel has index $\le2^{m-1}$. |
 - 2026-10-31 Uses $G_l$, $H_l$, $\widetilde B_{\tau_l}$ and the sign homomorphism, all in S4261; the false link is never read; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

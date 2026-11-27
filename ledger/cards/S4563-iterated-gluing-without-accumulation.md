@@ -4,7 +4,7 @@ aliases: [S4563]
 kind: theorem
 title: Iterated robust gluing - on a gluing tree with N leaves the defect threshold 1/(4 N^2 L0) does not depend on depth and L <= (2N-1) L0
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S4562]
@@ -35,3 +35,4 @@ This is the form that iterates. In S4394, S4465, S4452 each step multiplies a bo
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U05.md`): Correct. Induction rechecked: $(2n-1)\theta\le(2N-1)(2N-2)/(4N^2)<1$ gives $(2n-2)/(1-\theta)\le2n-1$. Telescoping the exact case uses $N-1$ internal nodes. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

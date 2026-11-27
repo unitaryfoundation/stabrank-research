@@ -4,7 +4,7 @@ aliases: [S4470]
 kind: proposition
 title: The 2-adic chain of a full-support span counts Smith exponents, lies in Reed-Muller codes, and its leading forms are the Rees symbol
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0100]
@@ -42,3 +42,4 @@ Checks: $s=1$: $C_t=\langle\mathbf 1\rangle$. $\{1,(-1)^x\}$ on $\mathbb F_2$: e
 - 2026-10-31 created in round 39 by agent L03.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T05.md`): Correct. Smith basis over the DVR gives clause 1; the product formula with $-2x_jx_k=iu_ju_k$ and $(i^a-1)/\varpi\in R$ gives clause 2; $h_T=\gamma_T\varpi^{\lvert T\rvert-t}$ with Moebius integrality gives clause 3. |
 - 2026-10-31 Round 39 line report, with what failed and why: `attacks/round39-fullsupport/L03-report.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

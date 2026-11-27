@@ -10,7 +10,7 @@ The 21 cards of [[object-S0041]] tagged `affine-flats` (case ignored), by effect
 - [[S2561-injective-jpr-column-multiplicity-layer-bound|S2561]] **refereed** Exact injective (j,p,r) column-multiplicity layer bound for affine flats meeting a Dicke layer (theorem, priority high, inherited)
 - [[S2562-decoupled-free-subcube-swap-class-layer-bound|S2562]] **refereed** Decoupled free-subcube and swap-class layer bound, origin-avoiding collapse, and linear distance-3 collapse (theorem, priority high, inherited)
 - [[S2569-numerical-verification-krawtchouk-and-column-multiplicity-bounds|S2569]] **refereed** Exact numerical verification of centralized Krawtchouk identity, (j,p,r) column-multiplicity bound, and decoupled split bound (computation, inherited)
-- [[S2709-numerical-verification-four-family-weight3-and-rref-bound|S2709]] **refereed** Exact numerical verification of four-family weight-3 decomposition, RREF reduced-flat bound, and 3-way meet law (computation, inherited)
+- [[S2709-numerical-verification-four-family-weight3-and-rref-bound|S2709]] **refereed** Exact numerical verification of four-family weight-3 decomposition, RREF reduced-flat bound, and 3-way meet law (computation, priority archived, inherited)
 - [[S2720-coordinate-symmetry-subgroup-and-exact-coset-layer-partition|S2720]] **refereed** Coordinate-symmetry subgroup quotient decomposition, exact coset layer generating function, and free-swap dimension sum inequality (theorem, priority high, inherited)
 - [[S2721-minimum-weight-shift-decomposition-origin-avoiding-flats|S2721]] **refereed** Minimum-weight shift decomposition of origin-avoiding flats, shifted free-odd subflat Q_1(A), and matching rank bound on weight-2 coset words (theorem, priority high, inherited)
 - [[S2722-non-free-coordinate-layer-bound-and-refined-origin-dichotomy|S2722]] **refereed** Non-free coordinate degree-drop layer bound and refined S2562 origin-dichotomy inequality (theorem, priority high, inherited)
@@ -22,7 +22,7 @@ The 21 cards of [[object-S0041]] tagged `affine-flats` (case ignored), by effect
 - [[S3826-counting-bound-on-weight-3-layer-avoiding-lambda-0-and-1|S3826]] **refereed** Counting bound s_max (n - s_0)(n + 2 s_0 - 1) / 6 on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1 (lemma, inherited)
 - [[S3827-code-dimension-bound-on-weight-3-layer-avoiding-lambda-0-and-1|S3827]] **refereed** Code-dimension bound on the weight-3 layer of a flat avoiding Lambda_0 and Lambda_1 (lemma, inherited)
 - [[S3828-three-eighths-quadratic-cap-for-origin-avoiding-flats|S3828]] **refereed** Quadratic cap 3/8 s_max C(n,2) on s_0 N_2 + N_3 for every origin-avoiding flat (lemma, inherited)
-- [[S4113-outside-layer-protrusion-counts-and-degree-floor|S4113]] **refereed** Outside-layer protrusion of free-cone and even-swap subcubes, exact counts and the degree floor (proposition)
+- [[S4113-outside-layer-protrusion-counts-and-degree-floor|S4113]] **refereed** Outside-layer protrusion of free-cone and even-swap subcubes, exact counts and the degree floor (proposition, priority archived)
 
 ## Refuted: do not state these again (4)
 

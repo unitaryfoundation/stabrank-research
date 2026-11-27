@@ -4,7 +4,7 @@ aliases: [S40192]
 kind: computation
 title: the E(6) gadget under translate sharing - polar ranks 0,4,6,6,4,2,6, translate-sum costs 1,3,[3,4],[3,4],[3,4],2,[3,4], TS between 18 and 22, and TS of the t-th tensor power at least 7^t (m/14 - 1)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0030, S4532, S40024, S40191]
@@ -54,3 +54,4 @@ Meaning.
 
 - 2026-11-23 created in round 61 by referee 08 (of line 04).
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

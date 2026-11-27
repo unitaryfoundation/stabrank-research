@@ -4,7 +4,7 @@ aliases: [S40024]
 kind: theorem
 title: translate sharing - fs(W_m) <= sum over a point decomposition of fs((sum_i X_i) phi_j); full-rank terms cost ceil(m/2), the Hamming-weight route is linear, the tower loses m/4
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S0004, S0030, S39601, S39401]
@@ -52,3 +52,4 @@ A new consequence: $\mathrm{fs}(|x|)\ge\lceil n/2\rceil-1$, i.e. the Hamming-wei
 
 - 2026-11-23 created in round 61 by line 04.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/08-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S0924]
 kind: computation
 title: all 0/1 vectors of two-strand, half-flip, fan and codimension-2 chain spans - deep ones exist, none attains rank where S0921 or S0922 applies
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0662, S0920, S0921, S0922]
@@ -32,3 +32,4 @@ Exact finite check of [[S0921]] and [[S0922]] and of the claim that the deep $0/
 
 - 2026-10-10 created in round 29 by route 16.
 - 2026-10-10 refereed Correct after fixes by round 29 route 20 (`attacks/round29-depth/20-referee-16.md` Section 6): route 16's runs reproduced (`scripts/r29_20_rerun.py`: two-strand $L=2,4$, half-flip), logs read; independent exact code `scripts/r29_20_ref.py` on the explicit two-strand chains $L=1,2,3$ (own atoms, $\Sigma$ from S0663 cross-checked by `r29_02_rays`, exact $\mathbb Z_{(2)}$-lattice depths, exact blockwise ranks): counts $27,215,187,1495$, max UB $2L+2$, all depths $0..2L+2$; a depth-$6$ $0/1$ vector at $L=2$ written with $6<10$ terms, sum checked exactly. Fixes before first build: the Statement now says how the enumeration was done (old: "every $0/1$ vector $t\in V$ was enumerated, $e^{\min}(V,t)$ computed exactly, and an explicit decomposition of $t$ into $\mathrm{UB}(t)$ stabilizer states found:"), the rank-test argument and the enumeration caveat added to the Description, scripts and S0101 added. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

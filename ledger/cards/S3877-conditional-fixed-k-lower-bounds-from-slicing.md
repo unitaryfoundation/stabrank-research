@@ -4,7 +4,7 @@ aliases: [S3877]
 kind: theorem
 title: conditional fixed-k lower bounds from ambient-refined layer slicing
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0041, S0047, S3000, S3870, S3876]
@@ -41,3 +41,4 @@ W2-E-note section 8. Route 36 Theorem 7.1(2). R12, note on S3005.
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3005(2).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N92.md`): Correct. Both parts follow from S3000(3) and S3876; the rates and $|\mathcal P|\le\binom M2$ check. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

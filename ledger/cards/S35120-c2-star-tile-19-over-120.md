@@ -4,7 +4,7 @@ aliases: [S35120]
 kind: computation
 title: c*_2 <= 19/120 - stars of K_8 minus a perfect matching, 8 sieve pairs and a chain of three planes, 120 edges with 19 terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0309]
@@ -36,3 +36,4 @@ Novelty: new to the ledger, not to the project. Round 21 (September 2026, files 
 - 2026-11-22 created in round 52 by numerics task NC4.
 - 2026-11-22 referee NC4R (`attacks/round52-first-rungs/numerics/NC4-referee.md`): Correct with fixes. The identity was rebuilt from the description and checked by an independent exact verifier (`numerics/nc4r_check.py`, `nc4r_core.py`). The check was sparse on the union of supports, which is complete, and also pointwise at all $2^{24}$ points. The record's $H$ is confirmed to be $L(K_8-M)$ with 120 edges. Description fixed: the tile is new to the ledger but was found in round 21 (September 2026, outside this repository) as $\frac{19}{240}$ per $n^2$. Statement unchanged.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NC4-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

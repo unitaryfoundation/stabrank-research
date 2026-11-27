@@ -4,7 +4,7 @@ aliases: [S4365]
 kind: lemma
 title: Four-term unit-pivot shift identity on a set with locked relative phases
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S3870]
@@ -14,7 +14,7 @@ related: [S3564, S3085, S3086, S3750, S3928, S4366]
 proofs: [attacks/round38-prove/P05-note.md#s4365]
 referees: [attacks/round38-prove/referee-Q10.md]
 superseded_by:
-tags: [dicke, unit-pivot-shift, 4-cells, 2plus1plus1, successor, round38]
+tags: [Dicke, unit-pivot-shift, 4-cells, 2plus1plus1, successor, round38]
 lean:
 statement_sha: 832bbef131d044d7
 ---
@@ -43,3 +43,4 @@ Clause 1 of S3564, with hypotheses made explicit. At $p=4$, $\xi=\zeta_{34}$, th
 - 2026-10-31 created in round 38 by agent P05 as successor of S3564, clause 1.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q10.md`): Correct. All four clauses are unit algebra over $\mu_4$, rechecked term by term; clause 3 is S2240(1) on a pure cell. Only a `uses` addition for the symbol $C_Q^{\mathrm{deep}}$. |
 - 2026-10-31 Created as successor of S3564, clause 1; see attacks/round38-prove/P05-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

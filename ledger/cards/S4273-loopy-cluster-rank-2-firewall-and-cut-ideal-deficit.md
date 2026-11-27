@@ -4,7 +4,7 @@ aliases: [S4273]
 kind: theorem
 title: Loopy cluster rank-2 firewall, cell constancy on each cell, and the cut-ideal rank deficit
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0100, S0921, S2500, S2508, S3809, S4190]
@@ -54,3 +54,4 @@ Proof. Every cell of $N_p$ contains $s_{p,1}$, the graph is connected, and on it
 - 2026-10-31 created in round 36 by agent Y11 as the successor of S2509.
 - 2026-10-31 Created by Y11 as the successor of S2509. attacks/round36-referee/Y11-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N118.md`): Correct. Star argument with S4190 gives clause 1; S4190(1), S2500 and S3809(b) give clause 2; regrouping gives clause 3. The sealed text claims constancy only cell by cell and on $\Omega_T$, not on all of $N_p$ or $F_b$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

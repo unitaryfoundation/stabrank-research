@@ -14,7 +14,7 @@ related: [S3143, S3965, S3966]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
-tags: [round35, dicke, layer-hull, swap-classes, monotonicity]
+tags: [round35, Dicke, layer-hull, swap-classes, monotonicity]
 lean:
 statement_sha: 155e469fb9814945
 ---

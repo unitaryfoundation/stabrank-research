@@ -13,7 +13,7 @@ concludes: []
 related: [S2107, S4243, S4372]
 proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [single-flat, log-law, deficient-rank-fibre, nullspace-elimination, m7, m8]
+tags: [single-flat, log-law, deficient-rank-fibre, nullspace-elimination, M7, m8]
 superseded_by: S4372
 statement_sha: 7bad13588603e570
 ---

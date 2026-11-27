@@ -4,7 +4,7 @@ aliases: [S35440]
 kind: theorem
 title: replacement cost (corrected S35311) - with nonzero coefficients, trading a union G of E-components for low-junk pieces, rest fixed, costs between 6 N_G/(log2(1+L)+6)^3 and N_G terms; replacing one term alone never removes its junk
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S34131, S34554, S34732, S34733, S35304]
@@ -47,3 +47,4 @@ Meaning, as in S35311: up to a polylog, the local cost of a low-junk normal form
 
 - 2026-11-22 created in round 53 by referee 07 (review of line 03) as the corrected form of S35311. If S35311 is adopted, it should be deprecated with `superseded_by: S35440`. Since S35311 has not been built, the coordinator may instead put these hypotheses into S35311 before its first build and drop this card.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); cites cards not adopted: S35311; proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

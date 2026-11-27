@@ -4,7 +4,7 @@ aliases: [S1723]
 kind: theorem
 title: the enlargement law holds with exponent 0 on spans of bounded multiplicity (dimension (nM)^(3 mu)), and only the deep web's multiplicity matters for one target
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0741, S0820, S0821, S1722]
@@ -40,3 +40,4 @@ So the logarithmic enlargement law [[S0828]] holds, with exponent $0$ and $C=3\m
 
   Checked: $(2n+5)(M+1)\le7nM\le(nM)^3$ for $n,M\ge2$, $C=3\mu$, the scope (sign chains, S0666, rank-attaining decompositions of multiplicity $\le3$), and (b). Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Correct. (a) to (c) follow from S1722, whose atoms, inclusion-exclusion, ladder and count I re-derived; $(2n+5)(M+1)\le7nM\le(nM)^3$ checked; $K\ge\chi(t)$ holds, so S0821(i) applies. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

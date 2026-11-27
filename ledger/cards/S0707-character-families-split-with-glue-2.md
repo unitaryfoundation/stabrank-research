@@ -14,7 +14,7 @@ related: [S0424, S0423, S0125, S0546, S0170, S0717]
 proofs: [attacks/round29-depth/05-gap-lemma.md]
 referees: [attacks/round29-depth/13-referee-05.md]
 superseded_by:
-tags: [a-max, splitting, glue, single-flat, fourier, log-bound]
+tags: [a-max, splitting, glue, single-flat, Fourier, log-bound]
 lean:
 statement_sha: 67e93a51c49c9578
 ---

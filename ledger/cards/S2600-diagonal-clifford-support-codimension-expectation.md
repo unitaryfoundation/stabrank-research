@@ -4,7 +4,7 @@ aliases: [S2600]
 kind: lemma
 title: Exact expectation of support codimension factor under random diagonal Clifford and Hadamard
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001]
@@ -37,3 +37,4 @@ Proved in `attacks/round31-argon/16-computational-audit-dicke-sl.md` (Section 1.
 - 2026-10-22 created and proved in round 31 by Agent 16 (Route 16).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Correct. Symplectic count re-derived: $Bu$ is uniform for $u\ne0$, each nonzero $u\in U$ contributes $2^{t_0-n}$. Integrality gives $2k-1$. The expansion into $2^t$ full-support states re-derived. |
 - 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

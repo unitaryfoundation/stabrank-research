@@ -4,7 +4,7 @@ aliases: [S33530]
 kind: lemma
 title: optimal W decompositions are near-orthogonal - two terms are orthogonal or overlap in exactly the square root of the size of their common support
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33171]
@@ -14,7 +14,7 @@ related: [S33065, S33313, S33002, S33315, S33531, S33532]
 proofs: [attacks/round52-first-rungs/30-adaptive-w-stability.md]
 referees: [attacks/round52-first-rungs/35-referee-30.md]
 superseded_by:
-tags: [W-state, structure, Gram, adaptive, norm-based]
+tags: [W-state, structure, gram, adaptive, NORM-BASED]
 lean:
 statement_sha: fb140ab72ca24172
 ---
@@ -35,3 +35,4 @@ Section 1.2 (Lemma 1) of the route file. (a): the projector onto the other eigen
 
 - 2026-11-22 created in round 52 (wave 3) by line 30.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/35-referee-30.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

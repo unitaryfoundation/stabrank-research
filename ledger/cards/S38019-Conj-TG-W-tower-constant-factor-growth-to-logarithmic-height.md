@@ -4,7 +4,7 @@ aliases: [S38019]
 kind: conjecture
 title: Conj TG - tower growth - for some delta > 0, chi(W_m^(x)(j+1)) >= (1+delta) chi(W_m^(x)j) for all j <= 3 log2 m / log2(1+delta) with chi(W_m^(x)j) < m^(2+eps)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004]
@@ -39,3 +39,4 @@ Restatement check. (1) It holds if product decompositions are optimal on the tow
 
 - 2026-11-23 created in round 57 by line 11 (layer induction).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

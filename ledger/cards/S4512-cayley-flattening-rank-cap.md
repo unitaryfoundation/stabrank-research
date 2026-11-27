@@ -4,7 +4,7 @@ aliases: [S4512]
 kind: theorem
 title: Cayley flattening rank cap - on any A x B some phase has rank at least |A||B|/(|A|+|B|-1), so rank subadditivity proves at most fs >= 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -41,3 +41,4 @@ Check: $A=B=\{0,u\}$ gives rank 2, realised by $\phi(u)=i$.
 
 - 2026-10-31 created in round 39 by agent L07.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T13.md`): Correct. $\mathbb E(-1)^{u^T\bar Sv}=\mathbf 1[u=0\text{ or }v=0]$, second moment $\lvert A\rvert\lvert B\rvert(\lvert A\rvert+\lvert B\rvert-1)$, Cauchy-Schwarz on eigenvalues, strict $>\frac12\min$: all rechecked, including $\l
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

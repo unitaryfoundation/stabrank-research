@@ -4,7 +4,7 @@ aliases: [S33034]
 kind: theorem
 title: common frame gives |T| >= 4 chi(phi)/3, common junk basis gives 8 chi(phi)/7, and sum over rank-4 terms of 2^(-dim in any stabilizer basis) <= 6 (|T| - chi(phi))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S32800, S32801, S32803, S33033]
@@ -33,3 +33,4 @@ Corollaries C1, C1 (b), C2 of the route file. With $T'=T$ (pure decompositions) 
 
 - 2026-11-21 created in round 52 (wave 2) by line 10.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/19-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -12,7 +12,7 @@ author: round31-argon-38
 uses: [S0047, S0052, S1640, S2140, S2240, S2343, S2345, S2346, S2401, S2420, S2540, S2541, S2560, S2562, S2567, S2726, S2742, S2761, S2763, S2820, S2821, S2826, S3041, S3042, S3043]
 related: [S0023, S0045, S0351, S0622, S2149, S3040, S3045]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
-tags: [dicke, layer-hull, free-cone-elimination, hull-swap-class, component-collapse, ov3, round31]
+tags: [Dicke, layer-hull, free-cone-elimination, hull-swap-class, component-collapse, ov3, round31]
 superseded_by: S3899
 statement_sha: 98e3414f80d1010d
 ---

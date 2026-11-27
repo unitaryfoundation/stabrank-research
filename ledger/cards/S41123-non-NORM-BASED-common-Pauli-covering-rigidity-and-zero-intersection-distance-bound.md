@@ -4,7 +4,7 @@ aliases: [S41123]
 kind: theorem
 title: non-NORM-BASED common-Pauli covering rigidity and zero-intersection distance bound (exponentially dominates S41042 and S41043(a) on S40964(b)-type families at all ranks K)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S35500, S35821, S36780, S37700, S40720, S40721, S40964, S41042]
@@ -14,7 +14,7 @@ related: [S38018, S38297, S38980, S40727, S41043, S41124]
 proofs: [attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md]
 referees: [attacks/round62-dicke-beyond-32-25/22-referee-19.md]
 superseded_by:
-tags: [W-tower, directional, common-Pauli, covering, rigidity, PBIL, TG, second-layer, non-norm-based, round62]
+tags: [W-tower, directional, common-Pauli, covering, rigidity, PBIL, TG, second-layer, non-NORM-BASED, round62]
 lean:
 statement_sha: 939f2b079e9941b0
 ---
@@ -47,3 +47,4 @@ Operationalizes the exponential separation of [[S40964]](b) inside the 100% non-
 ## History
 
 - 2026-11-25 created in round 62 (wave 4) by line 19.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

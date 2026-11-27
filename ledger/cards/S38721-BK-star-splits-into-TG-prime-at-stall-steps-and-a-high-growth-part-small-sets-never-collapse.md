@@ -4,7 +4,7 @@ aliases: [S38721]
 kind: theorem
 title: BK* splits - small spanning sets never collapse; BK* restricted to stall steps is equivalent to TG-prime; BK* = TG-prime and BK*-high, and BK*-high contains the step j = 1, where TG-prime is a theorem
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -43,3 +43,4 @@ Restatement check: (ii) is a tautology by design. Its content is that no stall-f
 
 - 2026-11-23 created in round 59 by line 04 (calibration and adversary).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); open card S38501 moved from uses to related; open card S38190 moved from uses to related; refereed by attacks/round59-bk-star/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

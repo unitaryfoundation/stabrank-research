@@ -4,7 +4,7 @@ aliases: [S3724]
 kind: lemma
 title: Type (2+2) 4-cell with step at least 2 - top pair has constant ratio on the cell and the pivot shift cancels
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2342, S3720]
@@ -35,3 +35,4 @@ Successor of the surviving part of clause (2) of [[S3523]]. The conclusion is on
 
 - 2026-10-30 created in round 35 by agent succ-14.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R11.md`): Correct. The lower pair gains one valuation, or is integral if $e_{l_3}=0$, so $d\ge3$ in both cases and [[S3720]] applies. The boundary $\delta=2$, $e=3$ checked by hand. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

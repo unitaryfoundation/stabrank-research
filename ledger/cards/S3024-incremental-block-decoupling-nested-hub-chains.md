@@ -4,7 +4,7 @@ aliases: [S3024]
 kind: theorem
 title: Incremental block decoupling along nested core-regular hub chains with non-accumulating degree and exchange depth
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149, S4241, S4243]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: [attacks/round35-repair/referee-R12.md]
-tags: [dicke, incremental-block-decoupling, hub-chain, degree-reset, exchange-depth, round31]
+tags: [Dicke, incremental-block-decoupling, hub-chain, degree-reset, exchange-depth, round31]
 statement_sha: 601970e8aca5392e
 ---
 
@@ -50,3 +50,4 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 3.2 
 - 2026-10-31 Edge S0183 re-pointed to S4220: block rank 3 uses depth at most 2 on rays of codimension at most 2, its last clause; see attacks/round36-referee/Y6-report.md.
 - 2026-10-31 $a_{\rm full}$ is notation here and the slicing uses rank at most 3 rays; neither S2161 nor S2221 is invoked; attacks/round36-referee/Y8-report.md.
 - 2026-10-31 S2904 is deprecated and this proof does not need it; see `attacks/round38-prove/P06-report.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

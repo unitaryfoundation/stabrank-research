@@ -4,7 +4,7 @@ aliases: [S2681]
 kind: theorem
 title: Delta-1 parity-hyperplane confinement, complementary-hyperplane self-puncture, and Kraft 4-overlap law on deep 3-cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -51,3 +51,4 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Minor. All clauses proved; at $e_1=e_{\mathrm{sh}}+2$ the citation of S2342(2) in (4) does not apply, repaired in one line by the mod $\varpi^2$ congruence. |
 - 2026-10-30 attacks/round36-referee/Z1-report.md: proof is direct (attacks/round36-referee/referee-N07.md). Its sign lock (4c) agrees with S4080(4b), not with the swapped sealed S2401 form.
 - 2026-10-30 Round 36: uses trimmed per referee N07; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

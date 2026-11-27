@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-3, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N14.md]
-tags: [dicke, full-support-sector, sinha-lovitz, reed-muller, downward-induction, round31]
+tags: [Dicke, full-support-sector, sinha-lovitz, reed-muller, downward-induction, round31]
 statement_sha: efe91a45eed9fe93
 ---
 

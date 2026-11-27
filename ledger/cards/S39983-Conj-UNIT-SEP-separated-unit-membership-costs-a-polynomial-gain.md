@@ -4,7 +4,7 @@ aliases: [S39983]
 kind: conjecture
 title: Conj UNIT-SEP_eta - a phase span whose restriction to every isolating hyperplane H_i contains the point e_i needs m^eta Q(m-1) phases
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S0004]
@@ -45,3 +45,4 @@ Restatement check.
 
 - 2026-11-23 created in round 61 by line 03.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

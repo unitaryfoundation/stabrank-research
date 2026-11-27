@@ -4,7 +4,7 @@ aliases: [S4383]
 kind: theorem
 title: Corank-1 closure at M=7 for the three realisable Class II profiles
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S2462, S3401, S3403]
@@ -38,3 +38,4 @@ Proof: S3401 gives $\varpi^2c'\in R^7$. Reducing $\varpi^2t=\kappa\psi+\sum d_l\
 - 2026-10-31 created in round 38 by agent P07.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q14.md`): Correct. S3401, S3403 give $\varpi^2c'\in R^7$ and $\varpi^{1+m}\alpha\in R$; mod $\varpi^2$ reduction makes $\{S\ne0\}$ a hyperplane; deficit count aligns a heaviest column, so $\psi$ is a stabilizer state in $V$. All steps chec
 - 2026-10-31 attacks/round38-prove/P07-report.md: closes the alternative left open by S3404(3) on the three realisable Class II profiles.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S33289]
 kind: conjecture
 title: D_2-stability - near-optimal decompositions of D^m_2 (excess eps m) contain beta m terms of bounded support dimension
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -35,3 +35,4 @@ The second instance of the stability hierarchy whose first instance is $W$-stabi
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -15,7 +15,7 @@ related: [S0045, S0351, S0622, S2148, S2346, S2669, S2670, S2671]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4121
-tags: [small-depth, carry-degree, 2-adic-closure, Dicke-state, k3, k5, round31]
+tags: [small-depth, carry-degree, 2-adic-closure, dicke-state, k3, k5, round31]
 statement_sha: 236ea6cf49d652ba
 ---
 

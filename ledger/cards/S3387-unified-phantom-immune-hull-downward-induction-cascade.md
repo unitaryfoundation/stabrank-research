@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
 superseded_by:
-tags: [dicke, weight-k, round32, krypton, downward-induction, double-codimension-drop, phantom-immunity, degree-overhead, parity-hull]
+tags: [Dicke, weight-k, round32, krypton, downward-induction, double-codimension-drop, phantom-immunity, degree-overhead, parity-hull]
 statement_sha: c7707e94dede799a
 ---
 

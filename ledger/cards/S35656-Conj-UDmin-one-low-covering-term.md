@@ -4,7 +4,7 @@ aliases: [S35656]
 kind: conjecture
 title: UDmin - in every decomposition of D^n_3 every triple lies in some term of support dimension at most C |T|^gamma
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ The padding-immune universal form of the face-dimension target [[S35651]]: paddi
 
 - 2026-11-22 created in round 53 by line 13.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

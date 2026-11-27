@@ -11,14 +11,14 @@ Let $t=\sum_{l\le M}b_ls_l$ be a decomposition into Clifford pieces $s_l=\tau_l\
 ## Refereed (9)
 
 - [[S0201-three-types-of-termwise-projection|S0201]] **refereed** three types of termwise projection, valuation shifts 0, -1, -2; Z-type is restriction (lemma)
-- [[S0202-killed-count-bound|S0202]] **refereed** killed-count bound: pieces fixed by a signed Pauli number at most chi(t) - chi(projection) (lemma)
-- [[S0204-fixed-web-support-lemma|S0204]] **refereed** fixed-web / support lemma: a sub-web whose sum lies in a flat F restricts injectively to F (lemma)
+- [[S0202-killed-count-bound|S0202]] **refereed** killed-count bound: pieces fixed by a signed Pauli number at most chi(t) - chi(projection) (lemma, priority archived)
+- [[S0204-fixed-web-support-lemma|S0204]] **refereed** fixed-web / support lemma: a sub-web whose sum lies in a flat F restricts injectively to F (lemma, priority archived)
 - [[S0205-pair-exchange-logical-qubit|S0205]] **refereed** pair exchange along a Pauli: six rays, three axis bases, smallest supports never deeper, others within 2 (proposition)
-- [[S0206-coordinate-forcing-bound|S0206]] **refereed** coordinate forcing: pieces inside {x_i=1} number at most chi(D^n_5) - chi(D^(n-1)_5) (proposition)
-- [[S0207-termwise-projection-vacuous-hidden-eigenvectors|S0207]] **refereed** termwise projection never contradicts minimality by counting; dependences are hidden eigenvectors (proposition)
-- [[S4221-invariant-subweb-ranks-add-and-exchange|S4221]] **refereed** P-invariant sub-webs of rank-attaining decompositions: ranks of the projections add, each projection has a rank-attaining basis among the images of depth <= e_W + 2 (<= e_W for Z-type), exchange through a projection (theorem, priority high)
-- [[S4222-deep-chain-excluded-from-rank-attaining-webs|S4222]] **refereed** the deep chain is Z^(c_0)-invariant with vanishing minus-projection, and neither it nor a decoration with its coefficients is a sub-web of a rank-attaining decomposition (proposition)
-- [[S4225-Zi-invariance-dichotomy-corrected|S4225]] **refereed** Z_i dichotomy, corrected: a rank-attaining decomposition of the layer with P-invariant span exists iff the ranks of the two projections add; depth equality only for Z-type P (proposition)
+- [[S0206-coordinate-forcing-bound|S0206]] **refereed** coordinate forcing: pieces inside {x_i=1} number at most chi(D^n_5) - chi(D^(n-1)_5) (proposition, priority archived)
+- [[S0207-termwise-projection-vacuous-hidden-eigenvectors|S0207]] **refereed** termwise projection never contradicts minimality by counting; dependences are hidden eigenvectors (proposition, priority archived)
+- [[S4221-invariant-subweb-ranks-add-and-exchange|S4221]] **refereed** P-invariant sub-webs of rank-attaining decompositions: ranks of the projections add, each projection has a rank-attaining basis among the images of depth <= e_W + 2 (<= e_W for Z-type), exchange through a projection (theorem, priority archived)
+- [[S4222-deep-chain-excluded-from-rank-attaining-webs|S4222]] **refereed** the deep chain is Z^(c_0)-invariant with vanishing minus-projection, and neither it nor a decoration with its coefficients is a sub-web of a rank-attaining decomposition (proposition, priority archived)
+- [[S4225-Zi-invariance-dichotomy-corrected|S4225]] **refereed** Z_i dichotomy, corrected: a rank-attaining decomposition of the layer with P-invariant span exists iff the ranks of the two projections add; depth equality only for Z-type P (proposition, priority archived)
 
 ## Refuted: do not state these again (9)
 

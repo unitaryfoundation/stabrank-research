@@ -8,7 +8,7 @@ status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 round: attacks/round31-argon
 agent: 04
-tags: [dicke, second-layer, depth-energy, layer-hull, S1142-compression]
+tags: [Dicke, second-layer, depth-energy, layer-hull, S1142-compression]
 uses: [S1120, S1121, S1142, S2541]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 date: 2026-10-22

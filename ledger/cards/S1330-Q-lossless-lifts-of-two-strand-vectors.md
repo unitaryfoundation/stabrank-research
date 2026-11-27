@@ -4,7 +4,7 @@ aliases: [S1330]
 kind: question
 title: Q - does a deep integral vector of a two-strand chain span (L = 3, M = 14) have a lossless 0/1 lift with one ancilla?
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0662, S0663, S0381, S1320, S1321, S1329]
@@ -37,3 +37,4 @@ A yes gives a $0/1$ target of rank $14$ all of whose rank-attaining spans have d
 - 2026-10-10 refereed by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 9): well-posed, stays `stated`. A yes is automatically lossless ($14$ terms give $\chi(\tilde t)\le14$, and $\chi(\tilde t)\ge\chi(c)=14$), so [[S1321]] applies. Note: a weaker positive answer also matters for [[S0925]] (not for $A_{01}$): any $0/1$ $\tilde t$ in a $14$-dimensional lifted span with $\chi(\tilde t)=14$, even if $\chi(c)<14$, has a rank-attaining span of depth $\ge e^{\min}(V,c)$ by [[S1320]](2). Statement unchanged.
 - 2026-10-10 round 29 route 47 (referee route 50): answered **no** for one ancilla, for every lift type, every $L$ and every $c\in V$ ([[S1543]]); and no with any number of ancillas for unit-scalar (graph) lifts ([[S1542]]) and for piece-basis product lifts ([[S1544]]) of vectors of depth $\ge2L+1$ ([[S1540]], [[S1541]]). Open only for mixed lifts with two or more ancillas ([[S1546]]), and for route 46's weaker variant ($\chi(\tilde t)=M$ with $\chi(c)<M$). Stays `stated` for that residual; [[S0925]] and [[S0627]] unchanged.
 - 2026-10-10 see also [[S1680]]-[[S1684]] (round 30 route 04, refereed by route 19) for the two- and three-ancilla exclusions at L=1.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

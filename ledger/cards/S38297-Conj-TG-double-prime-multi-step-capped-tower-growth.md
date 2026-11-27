@@ -4,7 +4,7 @@ aliases: [S38297]
 kind: conjecture
 title: Conj TG'' - multi-step capped tower growth - r_(j+l) >= min((1+delta) r_j, m^(2+eps)) with l = ceil(m^theta), theta < eps/2; weaker than TG' (S38190), still implies the goal (S38298)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004]
@@ -51,3 +51,4 @@ Restatement check. (1) Weaker than TG$'$ for $\theta>0$; equal to it up to the h
 
 - 2026-11-23 created in round 58 by line 02 (tower across heights).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

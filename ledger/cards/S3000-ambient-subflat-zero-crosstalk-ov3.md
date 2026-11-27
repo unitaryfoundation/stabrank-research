@@ -4,8 +4,8 @@ slug: ambient-subflat-zero-crosstalk-ov3
 title: Ambient relative-phase subflat zero-crosstalk elimination of high-dimension deep 3-cells closing the low-hull high-flat gap
 kind: theorem
 status: refereed
-priority: high
-tags: [dicke, fixed-k, 3-overlap, zero-crosstalk, ambient-subflat, smith-normal-form, round31]
+priority: archived
+tags: [Dicke, fixed-k, 3-overlap, zero-crosstalk, ambient-subflat, smith-normal-form, round31]
 uses: [S0001, S0047, S0100, S0420, S2240, S2260, S2343, S4060, S4080, S4170]
 related: [S0023, S0045, S0351, S0622, S2803, S2804, S2805, S2801]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]
@@ -39,3 +39,4 @@ Because $A_{T,(b,a)} \subseteq A_T$, any $x \in A_{T,(b,a)} \setminus (U_{\le T_
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: route 36 never names S2346; clause 3 closes the ambient web off the covers in $\mathbb F_2^n$ (R11), which is S4060 at $e=e_{\mathrm{sh}}+2$.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: hierarchy and $b_{12}$ are S4080(1), (5).
 - 2026-10-30 $k\ge2$: route 36 Theorem 2.1 ends with closure off covers, S4170(3); attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

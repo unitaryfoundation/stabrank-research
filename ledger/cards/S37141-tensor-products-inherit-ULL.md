@@ -4,7 +4,7 @@ aliases: [S37141]
 kind: lemma
 title: tensor products inherit the local law of ULL - T1 tensor T2 with T2 linearly independent is zero-sum free, distances add, and the law at u1 in T1 gives it at u1 tensor u2; the steep centre 1_B tensor 1_0 with an aligned ancestor at distance Delta satisfies it
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S36780, S36660, S37020]
@@ -38,3 +38,4 @@ Products neither refute the conjecture ULL (S37024) nor create new cases: a prod
 
 - 2026-11-23 created in round 55 by referee 20 (of line 17).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S36861]
 kind: proposition
 title: NP at small shapes - if a or b is at most 2, a padded top term of any optimal decomposition of W_a x W_b by r terms has dimension at most 1 + 12 sqrt(4r log2(8r)) (NORM-BASED)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0316, S0318, S33801, S36091, S2303]
@@ -35,3 +35,4 @@ For $a=2$ the slices $\langle01|_{B_1}$ and $\langle10|_{B_1}$ of an optimal dec
 
 - 2026-11-22 created in round 55 by line 12.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/16-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

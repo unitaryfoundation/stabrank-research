@@ -4,7 +4,7 @@ aliases: [S4362]
 kind: theorem
 title: Certificates of degree 1 or 2 on deep 3-cells and 4-cells with explicit lock bits
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2621, S3760, S3970, S3987, S4361]
@@ -14,7 +14,7 @@ related: [S3385, S3382, S3702, S4019, S4280, S4363]
 proofs: [attacks/round38-prove/P05-note.md#s4362]
 referees: [attacks/round38-prove/referee-Q09.md]
 superseded_by:
-tags: [dicke, phantom-immunity, deep-3-cell, deep-4-cell, degree-collapse, successor, round38]
+tags: [Dicke, phantom-immunity, deep-3-cell, deep-4-cell, degree-collapse, successor, round38]
 lean:
 statement_sha: cdaa12ff6ab3c68d
 ---
@@ -52,3 +52,4 @@ For $T'$ phantom with $S=T'\setminus T$ in an emptiness case of S3702 the lock $
 - 2026-10-31 created in round 38 by agent P05 as successor of S3385, deep rows.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q09.md`): Correct. All sub-cases of (a)-(f) rederived: each support avoids $\mathcal Z$, degrees $\le b/2$, $\mathcal N_\psi\subseteq\mathcal N_{\mathrm{vis}}$, identity for $P$ on $W$. Valuations hold in (b), (c), (f). |
 - 2026-10-31 Created as successor of S3385, deep rows; see attacks/round38-prove/P05-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

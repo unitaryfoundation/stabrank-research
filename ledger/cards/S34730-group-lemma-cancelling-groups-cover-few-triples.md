@@ -4,7 +4,7 @@ aliases: [S34730]
 kind: lemma
 title: group lemma - a combination of stabilizer states vanishing on the weights 7, 11, 15, ... with at most K large terms is nonzero on O_K(1) weight-3 points, at most (2^K - 1) beta(R_K + 3)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34131, S34550]
@@ -43,3 +43,4 @@ $K=1$, $m'=0$ recovers the sharp form of [[S34131]] (an E-free covering term has
 
 - 2026-11-22 created in round 52 by line 68.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/71-referee-68.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S4235]
 kind: theorem
 title: weakest exchange statement (W), per n: one threshold, one rank-attaining decomposition with off-U depth <= (2/5)(T+1-a_N)-3 gives chi(D^n_5) > n^(2+eps); e_min or a_max <= C M^theta, theta < 3/10, give the goal, and give (W) itself for theta < 3/25
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0041, S0100, S0101, S0302, S4180, S4234]
@@ -59,3 +59,4 @@ The conditional form "if $\chi\le n^{2+\epsilon}$ then (W)" is equivalent to the
 - 2026-10-31 created in round 36 by agent Y7 as the corrected form of [[S0111]] (`attacks/round36-referee/Y7-report.md`).
 - 2026-10-31 Corrected S0111: (W) per $n$; depth forms give the goal for $\theta<3/10$, and (W) itself only for $\theta<3/25$; attacks/round36-referee/Y7-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N114.md`): Correct. Clause 1 is S4234(4) by contradiction; clause 2 is S0101 with S4180; clause 3 by $\beta>0$; clause 4 is the per-$n$ dichotomy and needs no statement about (W) above $\theta=3/25$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

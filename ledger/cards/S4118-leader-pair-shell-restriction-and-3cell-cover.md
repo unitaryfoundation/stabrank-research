@@ -4,7 +4,7 @@ aliases: [S4118]
 kind: theorem
 title: Leader-pair three-shell restriction and equal-valuation pair subsumption on deep 3-cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S2342, S2400, S4026, S4080, S4117]
@@ -52,3 +52,4 @@ Proof. Clause 1: if $e_3\ge e_1$ the top multiplicity is odd, and the cell is em
 - 2026-10-30 created in round 36 by agent Z4 as successor of S2644.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: successor of S2644.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Correct. S2400(1), S4026, S4080(1) at $e_{\mathrm{sh}}=e_{\mathrm{cut}}$ give clause 1 and the inclusion. The in-particular follows from S2342(2),(3) along edges of $\widehat G_{\ge e_{\mathrm{cut}}+3}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

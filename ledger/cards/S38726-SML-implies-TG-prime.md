@@ -4,7 +4,7 @@ aliases: [S38726]
 kind: theorem
 title: Conj SML (stall move law, S38725) implies TG-prime with delta = min(1, c0/4), hence the goal S0023 through S38191
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -41,3 +41,4 @@ So every step with $\chi(W_m^{\otimes(j+1)})<m^{2+\epsilon}$ has $\chi(W_m^{\oti
 
 - 2026-11-23 created in round 59 by line 04 (calibration and adversary).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

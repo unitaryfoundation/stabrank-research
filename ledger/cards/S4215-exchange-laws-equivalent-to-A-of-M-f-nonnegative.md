@@ -4,7 +4,7 @@ aliases: [S4215]
 kind: proposition
 title: the universal exchange laws S0156 and S0157 and hypothesis E-star for nondecreasing f >= 0 are equivalent to growth bounds on A(M)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0381, S0392, S0151, S0152, S4211, S0105]
@@ -41,3 +41,4 @@ The obstruction of round 25 is exactly a stabilizer span with $a_{\max}(V)\ge C(
 - 2026-10-31 created in round 36 by agent Y5 as the corrected form of S0382.
 - 2026-10-31 Corrected form of S0382: $f\ge0$ in (3), since $A(1)=0$; attacks/round36-referee/Y5-report.md and attacks/round36-referee/Y5-note.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N112.md`): Minor. (3) both ways, $a=0$ by $f\ge0$; (4) is S0381 at $t_0=t_1^{\otimes m}$ with S0105; (1), (2) are S0381 for $t\ne0$, and need S0156, S0157 read off $t=0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

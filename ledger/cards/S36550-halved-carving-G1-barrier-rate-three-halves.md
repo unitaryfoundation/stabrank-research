@@ -4,7 +4,7 @@ aliases: [S36550]
 kind: proposition
 title: halved carving - at a maximal non-full term, two cleaners of the same dimension make every pair face G1 with rate exactly 3/2, so cleaning data of one top term never certify rate above 3/2
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0316, S36090]
@@ -44,3 +44,4 @@ Proof sketch. (i) $u$ is $t$ extended constantly along $w$; $h$ is non-constant 
 
 - 2026-11-22 created in round 55 by line 03.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

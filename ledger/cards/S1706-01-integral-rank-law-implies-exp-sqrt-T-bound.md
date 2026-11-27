@@ -4,7 +4,7 @@ aliases: [S1706]
 kind: theorem
 title: the 0/1 case of the depth-0 law S0832 implies chi(T^m) >= 2^(c sqrt m)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0302, S0820, S1420, S1705]
@@ -35,3 +35,4 @@ Smolensky (quoted, the fixed pair $(\epsilon_0,c_0)$ of S1423): $c_0\sqrt n\le\d
 - 2026-10-10 created in round 30 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 30 route 11 (`attacks/round30-structure/11-referee-05.md` Section 6): the inequality chain from Smolensky (quoted, not re-derived) through [[S1705]], the hypothesis and [[S1420]] re-derived; S0832 implies the $0/1$ hypothesis. `uses`: S0303 (not used) replaced by S0302 (monotonicity in $m$). Literature-dependent on Smolensky, so status stays `proved` with the `literature:` entry.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R26.md`): Correct. Smolensky, S1705 and S1420 plus projection monotonicity give $2^{c\sqrt m}$ for any $c<c_0/(\sqrt8C)$. Each cited card says what is claimed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

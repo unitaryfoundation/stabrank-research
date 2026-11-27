@@ -4,7 +4,7 @@ aliases: [S34641]
 kind: lemma
 title: if tau_3(4) = 7, every term of a minimal family is either Schmidt rank 4 on a plane H_d or Schmidt rank 2 on a line inside E (reduced form)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33920, S34430, S34431, S34435, S34640]
@@ -33,3 +33,4 @@ The reduced form is the odd-string reduction of [[S33920]] on both registers ($y
 
 - 2026-11-22 created in round 52 by line 65.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/72-referee-65.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

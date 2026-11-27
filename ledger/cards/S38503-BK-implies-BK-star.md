@@ -4,7 +4,7 @@ aliases: [S38503]
 kind: theorem
 title: Conj BK (one stabilizer bra on one block kills a constant fraction of an optimal W-tower decomposition) implies Conj BK* (kill or merge under an admissible map) with the same constants
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ Proof. Given $m,j$ in range with $\chi(W_m^{\otimes(j+1)})<m^{2+\epsilon}$, S383
 
 - 2026-11-23 created in round 58 by the referee of line 03 (file 08).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

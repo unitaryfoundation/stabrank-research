@@ -4,7 +4,7 @@ aliases: [S37747]
 kind: theorem
 title: reduction - SH(theta) (S37746) gives chi(W_m^(x)3) >= (c_0/4) m^(1+theta), hence for theta > 1 chi(D^n_3) >= n^(2+eps) for every eps < theta - 1, i.e. S0622 at k = 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S35821]
@@ -35,3 +35,4 @@ Descent from shape $(m,m,m)$: at each stage an optimal decomposition, the Pauli 
 
 - 2026-11-23 created in round 57 by line 03.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

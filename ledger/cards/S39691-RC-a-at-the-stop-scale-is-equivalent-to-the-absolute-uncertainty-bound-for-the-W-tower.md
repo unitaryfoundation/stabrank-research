@@ -4,7 +4,7 @@ aliases: [S39691]
 kind: theorem
 title: restatement check of RC_a - the hull bound at the stop scale, which is all that S39487 uses, holds for every list once fs(W_m^(x)J)^(a/(1+a)) log(2 fs)^(1/(1+a)) >= C^(-1) n and implies that bound up to constants, so it is the W-tower absolute uncertainty form at gamma = a/(1+a)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S2300, S4394, S39480]
@@ -40,3 +40,4 @@ Proof. (i) The proof of S39487 along the tree, with stop codes at most $(2s)^{Cr
 
 - 2026-11-23 created in round 60 by referee 09 (refereeing line 03).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/12-referee-referee-cards.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

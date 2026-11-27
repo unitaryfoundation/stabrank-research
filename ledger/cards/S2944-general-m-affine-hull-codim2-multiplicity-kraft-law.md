@@ -5,7 +5,7 @@ slug: general-m-affine-hull-codim2-multiplicity-kraft-law
 kind: theorem
 title: General-m affine-hull codimension-2 puncture law and multiplicity-Kraft identity on parity hulls
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -49,3 +49,4 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: clause 1 on $\Omega_T^\circ$, $\Omega_{T,a}^\circ$ with $G=B_l,D_{l'}$; (2), (3) self-contained; S2483 is not in route 33.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; clause 1 is S3800, already in `uses`; clauses 2, 3 are self-contained double counts.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: no layer count here; clause 1 is S3800 and clauses 2, 3 are double counts. S2420 not invoked; edge dropped.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

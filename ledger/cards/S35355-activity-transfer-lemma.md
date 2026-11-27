@@ -4,7 +4,7 @@ aliases: [S35355]
 kind: lemma
 title: activity transfer - the weight-(k+1) support of g is at most the sum over a cover C of T_k(K_j), K_j the number of decomposition terms active at j
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S35340]
@@ -37,3 +37,4 @@ $\langle1|_jg=\sum_{s:\langle1|_js\ne0}c_s\langle1|_js$ is supported in weights 
 
 - 2026-11-22 created in round 53 by line 04.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/06-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

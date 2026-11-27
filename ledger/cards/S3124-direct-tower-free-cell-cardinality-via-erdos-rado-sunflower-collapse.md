@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-51]
 referees: []
-tags: [dicke, erdos-rado-sunflower, cell-cardinality, layer-drop, tower-free, round31]
+tags: [Dicke, erdos-rado-sunflower, cell-cardinality, layer-drop, tower-free, round31]
 superseded_by: S4302
 statement_sha: 9ab9cced0cfabe4c
 ---

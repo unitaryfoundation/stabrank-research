@@ -4,7 +4,7 @@ aliases: [S4360]
 kind: theorem
 title: Ambient telescoping high-cell web on relative-phase subflats and its slicing inequality
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S0047, S2100, S2240, S2260, S2342, S2343, S2940, S4170, S4243]
@@ -14,7 +14,7 @@ related: [S3560, S3000, S3840, S2941, S2942, S3561]
 proofs: [attacks/round38-prove/P05-note.md#s4360]
 referees: [attacks/round38-prove/referee-Q09.md]
 superseded_by:
-tags: [dicke, fixed-k, ambient-subflat, zero-crosstalk, telescoping, successor, round38]
+tags: [Dicke, fixed-k, ambient-subflat, zero-crosstalk, telescoping, successor, round38]
 lean:
 statement_sha: ff46b1c73db8db59
 ---
@@ -52,3 +52,4 @@ Proof: the pointwise computation of S3840, with the recursion for $\widehat c$ c
 - 2026-10-31 created in round 38 by agent P05 as successor of S3560.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q09.md`): Correct. Set identity, Smith step on $N_J$, recursion collapse to $f_{l,T_0,a_0}$ and S4170(3) all rederived; $s_{\mathbb R}$ list $2,4,4,6,8,10$ matches S2100(ii), S2260(b), S4243(1). |
 - 2026-10-31 Created as successor of S3560; see attacks/round38-prove/P05-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3910]
 kind: conjecture
 title: Fixed k = 7 stratified 4-overlap subcompleteness in Hilbert form
 status: stated
-priority: high
+priority: parked
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0004, S0041, S0047, S2240, S3907, S3908]
@@ -14,7 +14,7 @@ related: [S3103, S3104, S3911, S3909, S3569, S3642, S3627, S0622, S0023]
 proofs: []
 referees: []
 superseded_by:
-tags: [conjecture, dicke-layer, k-7, 4-overlap, super-quadratic, hilbert-function]
+tags: [conjecture, dicke-layer, k7, 4-overlap, super-quadratic, hilbert-function]
 lean:
 statement_sha: dcf4584eed05b975
 ---
@@ -54,3 +54,4 @@ Stated in `attacks/round35-repair/W2-G-note.md`, section 5. No evidence in eithe
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3103.
 - 2026-10-30 carried over from S3103: S3569 bounds the jump 4-cell covering number from above, so counting flats alone cannot close the combinatorial part of this conjecture.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

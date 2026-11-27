@@ -4,7 +4,7 @@ aliases: [S3621]
 kind: theorem
 title: Per-piece closure for a web congruent to the layer off E, threshold a = min(k, ceil log2 |Lambda minus E|)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3620]
@@ -43,3 +43,4 @@ Proof and the threshold example: `attacks/round35-repair/succ-01-note.md` Sectio
 - 2026-10-30 created in round 35 by agent succ-01, successor of S3261.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. Both cases of $a\ge\min(k,\lceil\log_2\lvert P\rvert\rceil)$ give a flat of codimension $\le a$ isolating $y$; S3620 applies; both counts follow from $E\cap W_y\subseteq E^+$ and layer independence. |
 - 2026-10-30 Enters only through S3620 (N15); attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

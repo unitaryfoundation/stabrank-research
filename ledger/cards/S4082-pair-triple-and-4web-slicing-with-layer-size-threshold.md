@@ -4,7 +4,7 @@ aliases: [S4082]
 kind: theorem
 title: Pair-triple and 4-web layer slicing at mu_0 = 3, 4 off U_<=T* with the layer-size a_N, and the conditional on the Hilbert bound
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0041, S0047, S0425, S2100, S2240, S2243, S2260, S2400, S4060, S4080, S4240]
@@ -54,3 +54,4 @@ Proof. Clauses 1, 2: route section 6, checked in N01 notes 1, 2. Off the exclude
 - 2026-10-30 attacks/round36-referee/Z1-report.md: corrected form of S2405.
 - 2026-10-31 Uses the truncated Moebius step only; its exponents come from S2100(ii), not $\bar e(4)$; attacks/round36-referee/Y8-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Minor. Webs, Moebius step, three displays and clause 4 all check for $k\ge2$. The setting allows $k\le1$, where S4060 does not apply; those cases follow at once from $\chi(W_n)=\lceil n/2\rceil$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

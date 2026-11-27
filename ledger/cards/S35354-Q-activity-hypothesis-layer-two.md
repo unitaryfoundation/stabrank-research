@@ -4,7 +4,7 @@ aliases: [S35354]
 kind: question
 title: activity hypothesis AH_2 - do weight-2 vectors have near-optimal decompositions whose terms meet on average at most |T|^gamma coordinates of a vertex cover, for some gamma < 1?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S35340]
@@ -39,3 +39,4 @@ The input an induction from layer 1 to layer 2 needs ([[S35355]]): with it, $|\m
 
 - 2026-11-22 created in round 53 by line 04.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

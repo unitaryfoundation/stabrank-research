@@ -4,6 +4,7 @@ aliases: [S0319]
 kind: theorem
 title: gamma(3k,3l) <= 2kl + gamma(k,l); gamma(3^j,3^j) <= (9^j + 3)/4; gamma(5,5) <= 7
 status: refereed
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0318]
@@ -31,3 +32,4 @@ Note 6b, Theorems 4 and 5. The block construction tiles $K_{3k,3l}$ by $kl$ copi
 
 - 2026-10-02 card created from Note 6b of the Dicke series.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Correct. Block recursion, closed form, and the seven-term identity for $\gamma(5,5)$ checked term by term, including the value table of $\frac12(t_++t_-)$ on $F$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

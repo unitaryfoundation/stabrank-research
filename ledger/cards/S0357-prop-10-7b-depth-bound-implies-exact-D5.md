@@ -4,7 +4,7 @@ aliases: [S0357]
 kind: theorem
 title: Prop 10.7b: depth <= C M^theta, theta < 3/10, for rank-attaining decompositions of the layer gives chi(D^n_5) >= n^(2+eta); log depth gives (n/log n)^5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-03
 round: attacks/round24-k5
 uses: [S0001, S0004, S0041, S4170]
@@ -36,3 +36,4 @@ Reduction card for Conj 10.7a. Proposition 10.7b of round 24 route 10, until now
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N63.md`): Correct. Both forms re-derived from S4170 clause 4, at $T=\lfloor n^{3/5-\eta}\rfloor$ and at $T=O(\log n)$, for $\eta<(\frac35-2\theta)/(1+\theta)$. Does not need S0054's failed clause. |
 - 2026-10-31 Per attacks/round36-referee/referee-N63.md, the pointer invokes S4170 clause 4 directly, while S0054 is only in the Description and cannot supply the log form.
 - 2026-10-31 N63: the proof invokes S4170 clause 4, not S0054, including at the log form; attacks/round36-referee/Y7-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

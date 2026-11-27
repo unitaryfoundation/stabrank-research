@@ -14,7 +14,7 @@ related: [S2743, S2540, S2568, S3043]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round36-referee/referee-N08.md]
 referees: [attacks/round36-referee/referee-N34.md]
 superseded_by:
-tags: [round36, dicke, weight-1-shell, weight-2-shell, free-cone-inheritance, kraft-sum-rule]
+tags: [round36, Dicke, weight-1-shell, weight-2-shell, free-cone-inheritance, kraft-sum-rule]
 lean:
 statement_sha: eaac94dbda16b2ba
 ---

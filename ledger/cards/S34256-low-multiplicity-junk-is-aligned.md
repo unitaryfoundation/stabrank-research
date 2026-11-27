@@ -4,7 +4,7 @@ aliases: [S34256]
 kind: theorem
 title: low-multiplicity junk at the third layer is aligned - two terms whose supports meet in dimension at least 10 with no third support through the junk cancel identically there and share all X-parts of the intersection
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S34250, S34251]
@@ -37,3 +37,4 @@ The general form is cell rigidity (route file, Proposition 1.9): a cell of $k$ t
 
 - 2026-11-22 created in round 52 by line 52.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/60-referee-52.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S1668]
 kind: theorem
 title: a decomposition of 1_{Lambda_k} whose negative pieces are jointly Young-symmetric has M >= N / D_k(a_N + O_k(sigma log sigma)); cheap top classes are far from symmetric
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S0100, S0620, S1663, S1664, S1667, S4180]
@@ -36,3 +36,4 @@ Route file Theorem 4.2 and Corollary 4.3; Section 6.3 for the witness data.
 - 2026-10-10 refereed by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 7): $\dim V_W\le\sigma(Y)+|W'_Y|$, monotonicity of $d\log_2d$ and of $e_*$, the asymptotics of $d_*$ and the $\log_2n$ threshold re-derived. Correct after a Statement fix made before the first build: old "Let $\mathbf 1_{\Lambda_k}=\sum_{l\le M}b_ls_l$ be any exact decomposition, $W$ its negative pieces, $Y$ a Young subgroup and $W'_Y\subseteq W$ the negative pieces that are not $Y$-invariant." new "Let $k\ge2$, $\mathbf 1_{\Lambda_k}=\dots$ the negative pieces that are not $Y$-invariant (as functions)." ([[S0620]] needs $k\ge2$; [[S1664]](b) is about function invariance, and with blocks of size 2 a ray can be fixed up to sign, such pieces count in $W'_Y$). Related: [[S1620]] (route 01's bounded-depth reduction, the same inversion of [[S0620]]). Status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only $a_{\max}(V)\le M\log_2M$ is used; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N86.md`): Correct. $V_W\subseteq\mathcal S_Y+\mathrm{span}(W'_Y)$ by S1664(b), then S1667; S0620's second display gives $d\log_2d\ge e_*$; the asymptotics and the $\mathrm{Sym}(\Omega)$ clause re-derived with one constant $C_k$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

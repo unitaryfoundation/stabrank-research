@@ -4,7 +4,7 @@ aliases: [S1762]
 kind: lemma
 title: an S_n-invariant target with fewer than n optimal decompositions and chi < n has only S_n-invariant terms, so its interior weights are 4-periodic
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0004, S1664]
@@ -34,3 +34,4 @@ Strengthens [[S1660]](c) (route 03: exactly one optimal decomposition) to fewer 
 - 2026-10-10 refereed Correct by round 30 route 13 (`attacks/round30-structure/13-referee-08.md`).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. Index below $n$ gives $A_n$; $A_n\to S_\chi$ is trivial; S1664(a) gives the 18 rays; $n\ge5$ makes $g$ well defined on all four residues. |
 - 2026-10-31 Per attacks/round36-referee/referee-N50.md, S1660 is never invoked: it is a comparison only, and route Proposition 4.10 is self-contained.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S2109]
 kind: theorem
 title: the single-flat log law S2107 and the non-flat exact-region bound S2108 imply the cell-closure log law S1908
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0710, S2100, S2101]
@@ -36,3 +36,4 @@ By [[S2101]](ii), $r(V,V^{\rm cell})\le\max\big(\max_{T\ \text{non-flat}}\epsilo
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): reduction (L1)+(L2) => S1908 verified. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. S2101(ii) with S2107 on flat cells, S2108 on non-flat cells; converse takes a single-flat basis, where $V^{\rm cell}=V$, $\mu=M$. |
 - 2026-10-31 The forward implication is vacuous now that S2108 is refuted, per `attacks/round36-referee/Y8-report.md`.
+- 2026-11-27 archived (ledger cleanup): [[S2108]] is refuted, so this reduction no longer bears on an open card.

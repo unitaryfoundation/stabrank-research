@@ -4,7 +4,7 @@ aliases: [S34740]
 kind: theorem
 title: reduction - PG(beta), N(K) <= C_0 K^beta, implies chi(D^n_3) >= (binom(n,3)/C_0)^(1/beta); beta < 3 is superlinear, beta = 3/2 gives the quadratic third layer and chi(T^M) = Omega(M^2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0302]
@@ -37,3 +37,4 @@ The reduction is immediate. Its point is the bookkeeping of line 68. The classes
 
 - 2026-11-22 created in round 52 by line 68.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/71-referee-68.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): [[S34739]] is deprecated, so this reduction no longer bears on an open card.

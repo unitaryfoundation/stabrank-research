@@ -4,7 +4,7 @@ aliases: [S4353]
 kind: theorem
 title: Pruned 2-3-4 slicing at k = 7 with cutoffs a_sharp+17 and a_sharp+24 and a cubic budget
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S3920, S4342, S4350, S4351]
@@ -45,3 +45,4 @@ This does not prove S0622. Its hypothesis is open, and S3569 realizes $\Omega(n^
 
 - 2026-10-31 created in round 38 by agent P04, successor of S3337.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q07.md`): Correct. Ceilings $18, 25, 32$ check. $t \ge T_* + 2$ is the hypothesis of S4350(3). $T^\flat = T_*$ gives the $J'$ term. $|L| + \binom{m}{3} \le M^3$ checks. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

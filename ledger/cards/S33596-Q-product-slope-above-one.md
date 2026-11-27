@@ -4,7 +4,7 @@ aliases: [S33596]
 kind: question
 title: is the product slope lambda_0(a) = lim_b P_0(a,b)/b larger than 1 for some a
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33590]
@@ -37,3 +37,4 @@ Line 32, Section 2 (Q32b), the first milestone towards Q18 ([[S33375]]), which a
 
 - 2026-11-22 created in round 52 (wave 3) by line 32.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -6,28 +6,28 @@ The 21 cards of [[object-S0100]] tagged `a-max` (case ignored), by effective sta
 
 ## Open: conjectures and questions (1)
 
-- [[S2107-Conj-single-flat-log-law-L1|S2107]] **open** Conj - single-flat log law (L1) - every stabilizer-spanned V on a single affine flat has a_max(V) <= 2 ceil(log2 dim V) (conjecture, priority high)
+- [[S2107-Conj-single-flat-log-law-L1|S2107]] **open** Conj - single-flat log law (L1) - every stabilizer-spanned V on a single affine flat has a_max(V) <= 2 ceil(log2 dim V) (conjecture, priority parked)
 
 ## Proved, not refereed (1)
 
-- [[S1100-real-single-flat-M6-small-flats-all-classes|S1100]] **proved** real single-flat spans of dimension 6 on flats of dimension <= 4 have a_max <= 5 - all 23 deep classes realised on F_2^4, every realisation has a_max in {0,2} (computation)
+- [[S1100-real-single-flat-M6-small-flats-all-classes|S1100]] **proved** real single-flat spans of dimension 6 on flats of dimension <= 4 have a_max <= 5 - all 23 deep classes realised on F_2^4, every realisation has a_max in {0,2} (computation, priority archived)
 
 ## Refereed (14)
 
-- [[S0540-adjoining-a-state-congruence-depth-bound|S0540]] **refereed** adjoining a stabilizer state - a_max(V + Q(i)s) <= a_max(V) + k_0(V,s), the congruence depth of s against L_V (lemma)
-- [[S0541-congruence-depth-at-most-2-unless-atom-constant|S0541]] **refereed** k_0(V,s) <= 2 unless s is constant on the atoms of V; so a_max(V + Q(i)s) <= a_max(V) + 2 for atom-cutting s (lemma)
-- [[S0542-five-dim-spans-containing-sieve-tower-square|S0542]] **refereed** every 5-dimensional span containing the sieve tower square V2 x V2 has a_max <= 5, and <= 4 unless the new ray is i^lambda (-1)^q on odd x odd with lambda non-constant (proposition)
+- [[S0540-adjoining-a-state-congruence-depth-bound|S0540]] **refereed** adjoining a stabilizer state - a_max(V + Q(i)s) <= a_max(V) + k_0(V,s), the congruence depth of s against L_V (lemma, priority archived)
+- [[S0541-congruence-depth-at-most-2-unless-atom-constant|S0541]] **refereed** k_0(V,s) <= 2 unless s is constant on the atoms of V; so a_max(V + Q(i)s) <= a_max(V) + 2 for atom-cutting s (lemma, priority archived)
+- [[S0542-five-dim-spans-containing-sieve-tower-square|S0542]] **refereed** every 5-dimensional span containing the sieve tower square V2 x V2 has a_max <= 5, and <= 4 unless the new ray is i^lambda (-1)^q on odd x odd with lambda non-constant (proposition, priority archived)
 - [[S0543-disjoint-support-direct-sums-a-max-le-max|S0543]] **refereed** disjoint-support direct sums - a_max(V' + V'') <= max(a_max(V'), a_max(V'')), with equality across a coordinate hyperplane (lemma)
 - [[S0544-deep-M-row-patterns-need-non-flat-atoms|S0544]] **refereed** a single-flat family with as many atoms as phases has depth only from non-flat atoms, so 2^dim A >= 3M for a deep M-row pattern (lemma)
-- [[S0660-sign-chain-level-complement-law|S0660]] **refereed** sign chain levels - target and complement have equal lattice depth, depth grows by at most 2 per level (lemma)
-- [[S0663-two-strand-chains-have-a-max-2L-plus-2|S0663]] **refereed** a non-degenerate two-strand chain with L+1 levels has exactly 6L rays and a_max = 2(L+1) = (M+2)/2 (theorem, priority high)
-- [[S0667-depth-versus-qubits-2n-minus-log|S0667]] **refereed** on n qubits there are stabilizer spans of dimension O(n) with a_max >= 2n - 2 ceil(log2 n) - 4 (theorem, priority high)
+- [[S0660-sign-chain-level-complement-law|S0660]] **refereed** sign chain levels - target and complement have equal lattice depth, depth grows by at most 2 per level (lemma, priority archived)
+- [[S0663-two-strand-chains-have-a-max-2L-plus-2|S0663]] **refereed** a non-degenerate two-strand chain with L+1 levels has exactly 6L rays and a_max = 2(L+1) = (M+2)/2 (theorem, priority archived)
+- [[S0667-depth-versus-qubits-2n-minus-log|S0667]] **refereed** on n qubits there are stabilizer spans of dimension O(n) with a_max >= 2n - 2 ceil(log2 n) - 4 (theorem, priority archived)
 - [[S0700-def-splitting-and-glue|S0700]] **refereed** splittings of a stabilizer span, the glue module G(W',W'') and the glue gamma (definition)
-- [[S0701-glue-lemma|S0701]] **refereed** glue lemma - a_max(W' + W'') <= gamma(W',W'') + max(a_max(W'), a_max(W'')) (lemma)
-- [[S0702-sub-basis-splittings|S0702]] **refereed** sub-basis splittings - coordinate submodules, G = Q/(Q_B' + Q_B''), two-sided glue bound, additive length (lemma)
+- [[S0701-glue-lemma|S0701]] **refereed** glue lemma - a_max(W' + W'') <= gamma(W',W'') + max(a_max(W'), a_max(W'')) (lemma, priority archived)
+- [[S0702-sub-basis-splittings|S0702]] **refereed** sub-basis splittings - coordinate submodules, G = Q/(Q_B' + Q_B''), two-sided glue bound, additive length (lemma, priority archived)
 - [[S0705-def-split-and-halving-properties|S0705]] **refereed** the splitting properties Split(c,g), Split_half(C) and the halving property H(c,g) (definition)
 - [[S0707-character-families-split-with-glue-2|S0707]] **refereed** full-image character families split into two halves of the same type with glue <= 2, so a_max <= 2 log2 M (proposition, priority archived)
-- [[S0940-a-max-4-at-M-4-on-four-qubits-corrected|S0940]] **refereed** a_max = 4 at M = 4 on 4 qubits (corrected) - the rigid real family V4 attains the lower bound A(4) >= 4 (computation)
+- [[S0940-a-max-4-at-M-4-on-four-qubits-corrected|S0940]] **refereed** a_max = 4 at M = 4 on 4 qubits (corrected) - the rigid real family V4 attains the lower bound A(4) >= 4 (computation, priority archived)
 
 ## Refuted: do not state these again (1)
 

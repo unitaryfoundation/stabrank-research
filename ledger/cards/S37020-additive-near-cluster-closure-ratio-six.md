@@ -4,7 +4,7 @@ aliases: [S37020]
 kind: theorem
 title: additive near-cluster closure - Lemma Q at every member of the ball makes the shell ratio 6 instead of 8s+2; a top term with p at least (2 Lambda(K)+2 log s+3) s 6^s has s terms within Lagrangian distance D_s and a block Pauli fixing s+1 terms
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S36780, S36820, S35820, S36660]
@@ -37,3 +37,4 @@ Replaces the near-cluster closure S36781 (shell recursion $D_{i+1}=(8s+2)D_i+4s+
 
 - 2026-11-22 created in round 55 by line 17.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/20-referee-17.md, attacks/round55-beyond-linear/23-referee-17b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

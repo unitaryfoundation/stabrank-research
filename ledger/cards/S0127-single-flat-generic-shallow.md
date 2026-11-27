@@ -4,7 +4,7 @@ aliases: [S0127]
 kind: proposition
 title: single-flat families whose phases are not functions of each other have depth <= 2 (Kerdock clusters shallow)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0100, S0101, S0126, S0120]
@@ -34,3 +34,4 @@ Direct consequence of the separation lemma [[S0126]]: a point pair in a common f
 - 2026-10-07 refereed Correct, round 28 route 04 (`attacks/round28-amax/04-referee-r25-02.md`).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Correct. Subtract the relation at two points of a fibre of the other phases: $v(g_j)\ge e-2$. Depth, $a_{\max}$ and the rigid case follow by S0101. |
 - 2026-10-31 Per attacks/round36-referee/referee-N70.md, rigid, lattice-rigid and the implication between them are read off S0120.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

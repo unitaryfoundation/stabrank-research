@@ -14,7 +14,7 @@ related: [S2723, S3826]
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
 referees: [attacks/round37-referee/referee-R28.md]
 superseded_by:
-tags: [dicke, layer-3, affine-flats, successor]
+tags: [Dicke, layer-3, affine-flats, successor]
 lean:
 statement_sha: f417ec968f16c021
 ---

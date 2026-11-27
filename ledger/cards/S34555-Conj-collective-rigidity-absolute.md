@@ -4,7 +4,7 @@ aliases: [S34555]
 kind: conjecture
 title: collective rigidity CR(c, eps) - every optimal decomposition of D^n_3 with fewer than c n^2 terms has a non-diagonal Pauli shared by at least eps n terms
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -37,3 +37,4 @@ Known instances of the mechanism: aligned or sieve pieces of a single term throu
 
 - 2026-11-22 created in round 52 by line 62.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

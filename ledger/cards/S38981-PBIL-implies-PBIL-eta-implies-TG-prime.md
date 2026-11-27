@@ -4,7 +4,7 @@ aliases: [S38981]
 kind: theorem
 title: PBIL (S38761) implies PBIL_eta (S38980) for every eta in (0,1], and PBIL_eta implies TG' (S38190) with delta = min(eta, c0/4), same eps, m0' = max(m0,4), by restart telescoping
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -39,3 +39,4 @@ This is S38763(a) with the observation that the chain only visits partial blocks
 
 - 2026-11-23 created in round 59 (wave 2) by line 10.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/13-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

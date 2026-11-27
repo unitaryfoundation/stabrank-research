@@ -14,7 +14,7 @@ related: [S39066, S39063, S39060, S38190, S38192, S0350]
 proofs: []
 referees: []
 superseded_by:
-tags: [conjecture, amplitude-accounting, conditioning, W-tower, norm-based]
+tags: [conjecture, amplitude-accounting, conditioning, W-tower, NORM-BASED]
 lean:
 statement_sha: 96ea7d5d82edba46
 ---

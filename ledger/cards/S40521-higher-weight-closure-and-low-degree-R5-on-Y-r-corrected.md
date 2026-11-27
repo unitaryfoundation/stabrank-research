@@ -4,7 +4,7 @@ aliases: [S40521]
 kind: theorem
 title: higher-weight closure and low-degree R5 move on Y_B^(r) (NORM-BASED, corrected) - frame change, Theorem AC with H_n^(r) = floor(Lambda(K) + log2 n) + 2r - 3, and Prim clusters of residual dimension >= d_u / 4
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0373, S35820, S36660, S36780, S36820, S37300, S37381]
@@ -38,3 +38,4 @@ Statement-hygiene tightening of [[S40444]]: defines $B(u,\rho)$ and $h_s$ inline
 ## History
 
 - 2026-11-25 created in round 62 by referee 04, superseding [[S40444]] (inline definitions of $B(u,\rho)$ and $h_s$; clarified quantifier in (d)).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S38605]
 kind: theorem
 title: Slice-space bounds - under a bra on the block, merges and dependences are bounded by the overlap of the R-slice spaces of the terms, generic merges by grouping; with independent slice spaces the kernel is the kill set, so S38334 extends to kernel dimension
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S38820, S38331, S38334]
@@ -41,3 +41,4 @@ Meaning. Merges and dependences under a bra on the block live in the overlap of 
 
 - 2026-11-23 created in round 59 by line 01.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/07-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3728]
 kind: lemma
 title: vertical fibres of a cylinder-confined lifted stabilizer state are parallel cosets, and dim U = k + d - h with d <= h <= 2d
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S1320, S4254]
@@ -36,3 +36,4 @@ Successor of clause (2) of [[S3530]], which is false. That clause identified the
 - 2026-10-30 created in round 35 by agent succ-14.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Correct. $\pi(\mathrm{supp}\,\tilde s)=A$; Parseval $\lvert\sigma\rvert^2\lvert U\rvert\lvert A\rvert=2^k\lvert A\rvert2^d$ rederived; $\sigma=\mu_4\varpi^h$; $\dim U\le k$ and triangle inequality give $d\le h\le2d$. |
 - 2026-10-31 Uses the Pauli form of active slices and the Parseval count, both sealed in S4254. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

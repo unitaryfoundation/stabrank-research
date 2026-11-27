@@ -4,7 +4,7 @@ aliases: [S2864]
 kind: proposition
 title: Zero symplectic rank affine-coset decomposition and coherent code merging on deep pair intersections
 status: refereed
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -46,3 +46,4 @@ Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Sect
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N13.md`): Minor. All clauses proved. Slip: at $c_{\mathrm{atom}}=2$, $Q_{12}(\pm i)$ need not be cosets of $F_{12}$; coverage holds for the two cosets inside $H_{12}^{\mathrm{odd}}$. |
 - 2026-10-30 Referee N13: listed, never invoked in the proof; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 Uses the merged-code dimension and the outer overlap formula, which stand in S4261(2); see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

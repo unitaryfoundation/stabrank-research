@@ -4,7 +4,7 @@ aliases: [S3928]
 kind: proposition
 title: Atom and shell lock of Type 2+1+1 deep 4-cells for every fourth depth, with extinction at gap at least 3 on linked leaders
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342]
@@ -41,3 +41,4 @@ Proof. S2240(1) gives $t\in\varpi^{-e_{\mathrm{sh}}}R$ for the sum over $Q$. Sca
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3089 clause 2.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. Same reduction with a fourth term of valuation $>\delta_{13}$; $e_{l_3}>e_{l_4}$ and $e_{l_3}>e_{\mathrm{sh}}$ give the valuation; the "in particular" follows. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

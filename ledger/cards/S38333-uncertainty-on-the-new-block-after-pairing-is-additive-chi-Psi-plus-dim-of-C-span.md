@@ -4,7 +4,7 @@ aliases: [S38333]
 kind: proposition
 title: uncertainty on the new block after pairing is additive - sum_t 2^(c_t(b)) >= s_0(m) = Omega(m^2/log m) for every stabilizer pairing b; product decompositions have K >= chi(Psi) + dim span(C-factors) - 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S2303, S38330]
@@ -14,7 +14,7 @@ related: [S38332, S38334]
 proofs: [attacks/round58-tower-growth/03-uncertainty-on-the-new-block.md]
 referees: [attacks/round58-tower-growth/08-referee-03.md]
 superseded_by:
-tags: [uncertainty, Sinha-Lovitz, W-state, W-tower, product, NORM-BASED]
+tags: [uncertainty, sinha-lovitz, W-state, W-tower, product, NORM-BASED]
 lean:
 statement_sha: d33a883581abb40f
 ---
@@ -35,3 +35,4 @@ The brief's Sinha-Lovitz step on the new block, done in general. (a) Pair with $
 
 - 2026-11-23 created in round 58 by line 03.
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/08-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

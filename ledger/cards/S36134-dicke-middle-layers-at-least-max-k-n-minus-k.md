@@ -4,7 +4,7 @@ aliases: [S36134]
 kind: theorem
 title: middle Dicke layers (NORM-BASED) - chi(D^n_k) >= max(k, n-k) - 582 sqrt(n log2(32n)) for sqrt(n) <= k <= n - sqrt(n); chi(D^n_(n/2)) >= n/2 - O(sqrt(n log n))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0004, S0314, S36133]
@@ -14,7 +14,7 @@ related: [S0311, S33280, S0310]
 proofs: [attacks/round54-second-layer/11-higher-layers.md]
 referees: [attacks/round54-second-layer/13-referee-11.md]
 superseded_by:
-tags: [Dicke, lower-bound, norm-based, linear, middle-layer]
+tags: [Dicke, lower-bound, NORM-BASED, linear, middle-layer]
 lean:
 statement_sha: bcd8692b4d86e278
 ---
@@ -38,3 +38,4 @@ In the middle layer this doubles the known $\lceil(n-k+1)/2\rceil$ ([[S0311]]) a
 
 - 2026-11-22 created in round 54 by line 11.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/13-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

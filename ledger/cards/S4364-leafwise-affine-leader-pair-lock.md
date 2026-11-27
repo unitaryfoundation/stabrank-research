@@ -4,7 +4,7 @@ aliases: [S4364]
 kind: theorem
 title: Leafwise affine form of the leader-pair lock on a maximal isotropic foliation
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2342, S2860, S3680, S3681]
@@ -43,3 +43,4 @@ What survives. The foliation, the affine form of the lock on a leaf at depth $e_
 - 2026-10-31 created in round 38 by agent P05 as successor of S3354.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q09.md`): Correct. Maximal isotropic $Y$ has codimension $r_{12}$; polar form gives affine $\beta_{12}$ on leaves; containment is S3681; $m_1=0$ atom is S3680 with S3681. |
 - 2026-10-31 Created as successor of S3354; see attacks/round38-prove/P05-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

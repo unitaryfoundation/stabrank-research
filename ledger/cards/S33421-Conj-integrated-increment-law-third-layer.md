@@ -4,7 +4,7 @@ aliases: [S33421]
 kind: conjecture
 title: integrated increment law IIL3 - chi(D^n_3) >= eps sum_(m<n) chi(D^m_2) - C (weaker than IL3, implied by c*_3 > 0)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -42,3 +42,4 @@ A linear third layer violates it, as it violates IL3. The fourth-layer analog (r
 
 - 2026-11-21 created in round 52 by referee line 25 (fix card for line 15).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

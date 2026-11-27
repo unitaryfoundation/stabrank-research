@@ -4,7 +4,7 @@ aliases: [S37910]
 kind: conjecture
 title: product law MW(theta) with some theta > 4/5 - chi(W_a (x) D^b_2) >= c a^theta chi(D^b_2) for all 1 <= a <= b, with a threshold on theta
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0004]
@@ -37,3 +37,4 @@ Only the balanced shapes $a=\lfloor n/2\rfloor$, $b=\lceil n/2\rceil$ are used b
 
 - 2026-11-23 created in round 57 by the referee of line 01 (file 08).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

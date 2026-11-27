@@ -4,7 +4,7 @@ aliases: [S4347]
 kind: lemma
 title: Layer indicator is constant on any full-web slice with fixed relative phases, and on full-web deep 2-cells at e_sh = 0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2342]
@@ -42,3 +42,4 @@ Proof: on $\Omega$ no piece of $L$ or $H \setminus Q$ is active, so the indicato
 - 2026-10-31 created in round 38 by agent P03, true core of S3333 item 1.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q06.md`): Correct. Off $U$ only pieces of $Q$ are active, so the indicator is $C\tau_{l_0}$; non-zero means value $1$ everywhere. The 2-cell clause is S2342(2), and $l = l'$ is vacuous by S2240(2). |
 - 2026-10-31 attacks/round38-prove/P03-report.md: true core of S3333 item 1.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

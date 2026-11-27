@@ -4,7 +4,7 @@ aliases: [S37946]
 kind: theorem
 title: universal sharing above m/2 at layer 3 is incompatible with the exact triple product law at powers of two - SH(theta) of S37746 with theta > 1 forces chi(W_(2^r)^(x)3) <= 8^(r-1) - 1 for all large r
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37940]
@@ -37,3 +37,4 @@ Meaning. Line 03's SH$(\theta)$ is a universal law ("every optimal decomposition
 
 - 2026-11-23 created by the round-57 referee of line 04 (`09-referee-04.md`).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

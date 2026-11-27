@@ -4,7 +4,7 @@ aliases: [S4370]
 kind: proposition
 title: Smith form of rank-7 dual sets by hand and corank-1 congruence closure at M=8
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S2462, S3403]
@@ -14,7 +14,7 @@ related: [S3406, S2162, S2901, S3402, S2107]
 proofs: [attacks/round38-prove/P06-note.md#s3406]
 referees: [attacks/round38-prove/referee-Q11.md]
 superseded_by:
-tags: [round38, single-flat, corank-1, smith-normal-form, M8, successor]
+tags: [round38, single-flat, corank-1, smith-normal-form, m8, successor]
 lean:
 statement_sha: 687a74ede405f80b
 ---
@@ -43,3 +43,4 @@ Clause 2 is S3403 applied with $2^{\epsilon_0}c'\in R^8$, which holds because th
 - 2026-10-31 created in round 38 by agent P06, successor of S3406.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q11.md`): Correct. (1): $\tilde z$ gives top exponent at least 4, Williamson gives exponent sum at most 9, row lattices pass this to $N$. (2): independence on $K$ gives $2^{\epsilon_0}c'\in R^8$, then S3403(1),(2); valuations check. |
 - 2026-10-31 Created in round 38 as the successor of S3406: Smith form of rank-7 dual sets by hand, corank-1 closure; attacks/round38-prove/P06-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

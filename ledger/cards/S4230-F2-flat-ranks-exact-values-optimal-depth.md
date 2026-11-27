@@ -4,7 +4,7 @@ aliases: [S4230]
 kind: computation
 title: F2 flat ranks: rho_2(delta_{n,2}) = 2, 2, 3, 4 (n = 3..6), in {6,7} at n = 7; rho_2(delta_{n,3}) = 3, 3, 5 (n = 5..7); kappa = 4 at (3,3), (3,4), (4,4); rho_2 > chi at five cells, so optimal decompositions there are not pi-integral
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0004, S0371, S4171]
@@ -49,3 +49,4 @@ The open value is settled: $\rho_2(\delta_{7,2})=7$ ([[S0766]]). Note 8c, Theore
 - 2026-10-31 created in round 36 by agent Y7 as the successor of [[S0342]] (`attacks/round36-referee/Y7-report.md`).
 - 2026-10-31 Successor of S0342: minimal becomes optimal in the last clause, every value unchanged, depth step proved inline; attacks/round36-referee/Y7-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N114.md`): Correct. Every value rederived by hand (moments, weight, top forms, polar rank, Arf), no SAT. The optimal-decomposition clause follows from Cramer and reduction mod $\pi$. Exact $\chi$ values are S0371, in `uses`. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

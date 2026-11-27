@@ -14,7 +14,7 @@ related: [S2742, S2421, S2568, S2746, S3041, S4135]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round36-referee/referee-N08.md, attacks/round35-repair/referee-R13.md]
 referees: [attacks/round36-referee/referee-N34.md]
 superseded_by:
-tags: [round36, dicke, degree-2-polynomial, free-cone-collapse, lower-shell-incidence]
+tags: [round36, Dicke, degree-2-polynomial, free-cone-collapse, lower-shell-incidence]
 lean:
 statement_sha: 1aa1a6ac41c4d076
 ---

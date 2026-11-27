@@ -6,15 +6,15 @@ The 17 cards of [[object-S0041]] tagged `shifted-cutoff` (case ignored), by effe
 
 ## Refereed (9)
 
-- [[S3624-ambient-slicing-inequality-hilbert|S3624]] **refereed** Ambient slicing inequality - per-atom thresholds, residual atoms, Ov_(mu_0+1), all as Hilbert functions (theorem, priority high)
+- [[S3624-ambient-slicing-inequality-hilbert|S3624]] **refereed** Ambient slicing inequality - per-atom thresholds, residual atoms, Ov_(mu_0+1), all as Hilbert functions (theorem, priority archived)
 - [[S3920-shifted-cutoff-admissible-shift-setting|S3920]] **refereed** Shifted-cutoff setting - closure threshold, admissible shift, defect locus, 3-cell branches and hulls (definition)
-- [[S3922-admissible-shift-slicing-inequality|S3922]] **refereed** Layer-slicing inequality for an admissible shift at the dimension cutoff T_flat (theorem, priority high)
-- [[S3931-master-admissible-shift-high-hull-layer-slicing|S3931]] **refereed** Master layer-slicing inequality for an admissible shift with high-hull 3-cell branches corrected at zero cost (theorem, priority high)
-- [[S3932-pruned-slicing-at-k-5|S3932]] **refereed** Pruned slicing at k = 5 with cutoffs a_sharp+12 and a_sharp+17, and the conditional rank bound (theorem)
-- [[S3933-pruned-slicing-at-k-3|S3933]] **refereed** Pruned slicing at k = 3 with cutoffs a_sharp+7 and a_sharp+10, and the conditional rank bound (theorem)
-- [[S3934-pruned-slicing-and-cubic-ceiling-at-k-7|S3934]] **refereed** Pruned slicing at k = 7 and e_cut = 2 with cutoff a_sharp+24, cubic ceiling, conditional n^(7/3) rank bound (theorem)
-- [[S4117-shifted-cutoff-component-collapse-at-threshold-a-n|S4117]] **refereed** Shifted-cutoff component collapse eliminating shallow-e_3 and mixed-layer 3-cells, with the slicing threshold at a_N (theorem, priority high)
-- [[S4354-web-exact-off-E-restarts-as-a-decomposition|S4354]] **refereed** A web exact off E restarts as a decomposition with singletons, and the inequality for a second cutoff step (proposition)
+- [[S3922-admissible-shift-slicing-inequality|S3922]] **refereed** Layer-slicing inequality for an admissible shift at the dimension cutoff T_flat (theorem, priority archived)
+- [[S3931-master-admissible-shift-high-hull-layer-slicing|S3931]] **refereed** Master layer-slicing inequality for an admissible shift with high-hull 3-cell branches corrected at zero cost (theorem, priority archived)
+- [[S3932-pruned-slicing-at-k-5|S3932]] **refereed** Pruned slicing at k = 5 with cutoffs a_sharp+12 and a_sharp+17, and the conditional rank bound (theorem, priority archived)
+- [[S3933-pruned-slicing-at-k-3|S3933]] **refereed** Pruned slicing at k = 3 with cutoffs a_sharp+7 and a_sharp+10, and the conditional rank bound (theorem, priority archived)
+- [[S3934-pruned-slicing-and-cubic-ceiling-at-k-7|S3934]] **refereed** Pruned slicing at k = 7 and e_cut = 2 with cutoff a_sharp+24, cubic ceiling, conditional n^(7/3) rank bound (theorem, priority archived)
+- [[S4117-shifted-cutoff-component-collapse-at-threshold-a-n|S4117]] **refereed** Shifted-cutoff component collapse eliminating shallow-e_3 and mixed-layer 3-cells, with the slicing threshold at a_N (theorem, priority archived)
+- [[S4354-web-exact-off-E-restarts-as-a-decomposition|S4354]] **refereed** A web exact off E restarts as a decomposition with singletons, and the inequality for a second cutoff step (proposition, priority archived)
 
 ## Refuted: do not state these again (6)
 

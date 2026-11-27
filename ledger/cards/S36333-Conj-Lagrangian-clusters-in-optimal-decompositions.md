@@ -4,7 +4,7 @@ aliases: [S36333]
 kind: conjecture
 title: CL_opt - optimal decompositions of W_a (x) W_b with b at least |T|^(1/2+eps) contain a term whose Lagrangian ball profile kappa_r exceeds R (r+1) at some scale r up to a/2
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S36330]
@@ -37,3 +37,4 @@ Restatement check. Not implied by any lower bound on $\gamma$ (those say nothing
 
 - 2026-11-22 created in round 54 by line 17.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

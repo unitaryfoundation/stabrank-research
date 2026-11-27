@@ -4,7 +4,7 @@ aliases: [S0826]
 kind: theorem
 title: two-strand sign chains (a_max = (M+2)/2) have relaxed lattice exponent 0 after adjoining one state
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0662, S0663, S0741, S0825]
@@ -32,3 +32,4 @@ By [[S0663]] the atoms are $F^0_1,F^0_2,N_0$ and $H^k_a,N^k_a$, all flats except
 
 - 2026-10-10 created in round 29 by route 11 (depends on S0663, pending referee).
 - 2026-10-10 refereed Correct by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Sections 7, 12; S0663 is now refereed): independent rebuild of the explicit S0662 chain, `uv run --with numpy python scripts/r29_18_chain.py L seed [amax]` for $(L,\text{seed})=(2,1),(3,7),(4,11)$: $M+1$ nonzero atoms, one non-flat ($=N_0\times0$), Smith exponents of the flat-atom states and $u^0$ in atom coordinates all $0$ (rank $M+1$), $L_V/L_B$ exps $[0^{M-1},2L+2]$, $t_L$ the sum of two signed flat states; at $L=2$ the full enumeration gives $|\Sigma(V)|=12$, $a_{\max}=6$. Consistent with S0690(ii) and S0715(2), recorded in the Description ("S0743(2)" corrected to "(3)"). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S37914]
 kind: proposition
 title: regime-aware uniformity barrier - a product law chi(W_a (x) W_b) >= c a^theta ceil(b/2) for b >= 2 a^(1+eta) gives chi(D^n_2) >= (c/18) n^(1 + theta/(1+eta)); at eta < 1/5 this exceeds 5/3 for theta > 4/5
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0320, S0030, S0004]
@@ -37,3 +37,4 @@ Corrects the reading of [[S37664]](b). That card shows MW$(\theta)$ at $\Phi=W_b
 
 - 2026-11-23 created in round 57 by the referee of line 01 (file 08).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

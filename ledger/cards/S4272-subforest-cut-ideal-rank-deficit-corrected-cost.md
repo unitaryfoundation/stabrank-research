@@ -4,7 +4,7 @@ aliases: [S4272]
 kind: theorem
 title: Subforest cut-ideal rank deficit for bridge forests with the cost bound restricted to flat or full child zones
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0100, S0921, S2200]
@@ -53,3 +53,4 @@ Proof of the cost bounds. On $Z_p^{\mathrm{cut}}$ only $s^{\mathrm{br}}_p$ and $
 - 2026-10-31 created in round 36 by agent Y11 as the successor of S2202.
 - 2026-10-31 Created by Y11 as the successor of S2202. attacks/round36-referee/Y11-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N118.md`): Correct. Decoupling, regrouping and counts rederived against sealed S2200. Cost bounds hold in exactly the listed cases; the last inequality is conditional, so counterexample B no longer applies. Clause 3 follows from clause 2. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

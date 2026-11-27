@@ -5,7 +5,7 @@ slug: odd-parity-hyperplane-covering-4cells-5overlap-forcing
 kind: theorem
 title: Odd-parity hyperplane covering on deep 4-cells and 5-overlap density forcing
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -50,3 +50,4 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2804 edge dropped; (1) is S2683(1) and S2240(1) off $U$; (2) is R08's direct count, with $|L|$ in the hypothesis, so X1's E4 does not reach it.
 - 2026-10-30 Round 36: needs S2683 (1), which stands; re-pointed to S4122; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 (1) is S2683(1) and S2240(1), (2) a direct count (R08); no closure; attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

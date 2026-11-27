@@ -4,7 +4,7 @@ aliases: [S38947]
 kind: question
 title: Question IR5 - order of the imitation rank iota_5(m) between (1/4) log log m and ceil(m/2) - is it at least m^eps, at most polylog(m), or neither
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38940]
@@ -37,3 +37,4 @@ Restatement checks. (1) A statement about single vectors on $m$ qubits: it neith
 
 - 2026-11-23 created in round 59 by line 09.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S4486]
 kind: proposition
 title: counting by Odlyzko - generic subsets of a layer have fs > binom(n,k)/(2 L_n), L_n = 1 + 2n + binom(n,2), against fs(full middle layer) <= (3/2) 2^(n/2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0004, S4481]
@@ -39,3 +39,4 @@ Odlyzko gives nothing on the full layer: $\mathrm{Sym}_n$ holds only $2^{n+1}$ B
 
 - 2026-10-31 created in round 39 by agent L04.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T08.md`): Correct. Count $(2N)^s=2^{sL_n}$ exact; $s=0$ branch covered, only the empty subset fails; middle-layer bound holds at $n/2$ odd and even; $\binom n{n/2}\ge2^n/(n+1)$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

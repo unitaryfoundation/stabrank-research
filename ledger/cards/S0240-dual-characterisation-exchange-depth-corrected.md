@@ -4,7 +4,7 @@ aliases: [S0240]
 kind: proposition
 title: dual characterisation of exchange depth (corrected S0102): relative-divisibility certificates; unit certificate iff t outside varpi L_V + (L_S : varpi^(a-1))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0100, S0101, S0105]
@@ -33,3 +33,4 @@ Replacement for [[S0102]], whose "equivalently" clause asserted the unit-normali
 - 2026-10-02 created and proved in round 25 by referee agent 08, superseding S0102.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Minor. Clauses (1), (2), (3) re-derived. The proof of (3) has $x\in L_V$, the seal has $x\in V$; both sums meet $L_V$ in the same lattice, and $t\in L_V$. |
 - 2026-10-31 Per attacks/round36-referee/referee-N70.md, the example clause rests on the rigidity of $V_1^{\otimes4}$ and on $t_1$; S0105 was only in related.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

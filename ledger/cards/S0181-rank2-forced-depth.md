@@ -4,7 +4,7 @@ aliases: [S0181]
 kind: theorem
 title: rank 2 forced depth: e_min is 0 or 2 for unit-supported targets, and 2 when the support is 4 times any flat in it
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100, S0180]
@@ -38,3 +38,4 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0181).
 - 2026-10-10 refereed Correct by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): $\{0,2\}$ dichotomy, the "4 times" criterion and the converse re-derived; Description notes on the hypotheses and on realisability of type (X) added. Statement unchanged. Status set to refereed.
 - 2026-10-30 Edge S0110 dropped: the sealed clauses follow from S0180; only route Thm 1.3(a), not sealed here, cites it; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Correct. Every clause follows from S0180 by taking depths over all rank-2 decompositions; the size bound gives the criterion; the converse is the explicit same-flat pair. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

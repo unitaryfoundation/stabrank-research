@@ -4,7 +4,7 @@ aliases: [S0581]
 kind: theorem
 title: chi(u tensor u) = 4, so chi(t_2 tensor t_2) = 4 for every n0 >= 4 (S0134 at m = 2, answered yes)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0001, S0378, S0580, S0125]
@@ -34,3 +34,4 @@ $u'\otimes u$ is the restriction of $u\otimes u$ to the flat $\{y_1=0\}$ of the 
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): restriction steps of [[S0378]] re-checked; the last clause rests on [[S0125]] for the depth of $V_2^{\otimes2}$.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N39.md`): Correct. Restriction chain from S0580 checked; S0580's lift step re-proved by hand via a bent-function count; last clause is S0125. |
 - 2026-10-30 Referee N39: the last clause is S0125 at $m=2$. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

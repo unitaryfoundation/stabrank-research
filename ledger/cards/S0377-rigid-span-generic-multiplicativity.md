@@ -4,7 +4,7 @@ aliases: [S0377]
 kind: theorem
 title: rigid 2-dim spans are generically multiplicative - chi(psi tensor psi) = 4 for all but finitely many rays psi of V
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0120, S0123]
@@ -33,3 +33,4 @@ Proof: $\mathrm{Sym}^2V$ is $3$-dimensional and, since $V\otimes V$ is rigid wit
 - 2026-10-05 created and proved in round 26 by agent 01.
 - 2026-10-06 renumbered from S0363 to S0377 at the merge with origin/main, whose Dicke reduction cards already occupy S0350 to S0373.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 2): $\Sigma(\mathrm{Sym}^2V)=\{g_1\otimes g_1,g_2\otimes g_2\}$ from S0123, the line-meets-conic count and finiteness re-derived; Description updated (S0123 is now refereed; exceptional points named). Numerics: $|\Sigma(V\otimes V)|=4$ for 25 random rigid 3-qubit spans (`scripts/r29_25_rigid.py 400 7`); for random $\psi$ in the rigid $V_1$ on 2 qubits, $\psi\otimes\psi$ has no decomposition into $\le3$ rays (`scripts/r29_25_gen.py 11`, log `attacks/round29-depth/logs/r29_25_gen.log`). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

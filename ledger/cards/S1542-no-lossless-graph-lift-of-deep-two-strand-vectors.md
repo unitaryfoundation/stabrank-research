@@ -4,7 +4,7 @@ aliases: [S1542]
 kind: theorem
 title: unit-scalar (graph) lifts with any number of ancillas of a depth at least 2L+1 vector of a two-strand chain force unit values, so none is lossless
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0662, S0663, S0921, S1320, S1321, S1327, S1540, S1541]
@@ -35,3 +35,4 @@ Answers [[S1330]] negatively for unit-scalar lifts of the decompositions of $c$ 
 
 - 2026-10-10 created in round 29 by route 47.
 - 2026-10-10 refereed Correct after fixes by round 29 route 50 (`attacks/round29-depth/50-referee-47.md` Section 4): group parity, multiplicity table of all ray bases, the multiplicity-$4$ valuations $w-2,w-2,w,w+2$ and the $2+2$ splits re-derived. Gap closed: the proof used the graph form of [[S1327]] while the hypothesis is the unit-scalar condition; Lemma 0.1 of route 50 bridges them (proof pointer added). Statement fixed before first build: old "In particular no graph lift of a decomposition in $V$", new "In particular no unit-scalar lift ([[S1321]]) of a decomposition in $V$"; title likewise. `uses` + S1321. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

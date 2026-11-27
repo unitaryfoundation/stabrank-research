@@ -4,7 +4,7 @@ aliases: [S33422]
 kind: theorem
 title: IIL3 (S33421) and S1125 together imply S0622 at k = 3
 status: proved
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S1125]
@@ -14,7 +14,7 @@ related: [S33295, S33292, S0623, S33307, S33309]
 proofs: [attacks/round52-first-rungs/25-referee-15.md]
 referees: []
 superseded_by:
-tags: [Dicke, third-layer, growth-law, reduction, superquadratic]
+tags: [Dicke, third-layer, growth-law, reduction, super-quadratic]
 lean:
 statement_sha: 74e40bad6b66cbb7
 ---
@@ -38,3 +38,4 @@ Since IIL3 is implied both by IL3 ([[S33423]]) and by [[S0351]] ([[S33424]]), th
 - 2026-11-21 created in round 52 by referee line 25 (fix card for line 15).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
 - 2026-11-23 rounds 53-56 adoption: hypothesis now a theorem, moved to uses: S1125.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S37140]
 kind: lemma
 title: anatomy of a ULL violation - an empty annulus [r,Cr] within budget at a term u forces a member u' of the inner ball and a term w beyond Cr that meets A_u', is aligned with u' (sigma at most 2 rho + H_n) and is larger than u' by more than Cr - 5 rho - 2 H_n
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S36780, S36820, S35820, S36660, S37020]
@@ -35,3 +35,4 @@ The precise form of line 17's "exact failing lemma" for the conjecture ULL (S370
 
 - 2026-11-23 created in round 55 by referee 20 (of line 17).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

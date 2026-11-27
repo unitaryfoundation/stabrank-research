@@ -4,7 +4,7 @@ aliases: [S0368]
 kind: question
 title: do optimal decompositions of psi_{3,b} have at most (1/2 - eps) b terms entangled across L | R without L-local X-symmetry? (would give lambda(3) > 1/2)
 status: stated
-priority: high
+priority: parked
 date: 2026-10-03
 round: attacks/dicke-program
 uses: [S0301, S0350, S0367]
@@ -31,3 +31,4 @@ The missing lemma of the report, the fixed-$a$ form of [[S0336]]. At $a=3$ the s
 ## History
 
 - 2026-10-03 card created from `attacks/dicke-program/proofs/separability_3b/REPORT.md`; unrefereed.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

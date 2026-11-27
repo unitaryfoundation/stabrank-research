@@ -4,7 +4,7 @@ title: "Universal Cross-Fibre (varpi^1 Bonus) and Intra-Fibre Difference (varpi^
 kind: lemma
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N107.md]
-priority: high
+priority: archived
 tags: [single-flat-log-law, mod-2-fibres, congruence-upgrade, gaussian-integers]
 uses: [S2462, S3402]
 related: [S1908, S2107, S0100]
@@ -36,3 +36,4 @@ For (1), $t'(0) = t(0) \in R$ and $\tau_l(x) - 1 \in \varpi R$ for all $x \in A$
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 08, Agent 08); every step checked. Remark: every step checked; item (3) lives in Thm 5.2 not Lemma 4.1
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 08 never cites S2900 in a proof; the congruences are elementary; edge dropped, status unchanged.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N107.md`): Minor. All three clauses check. The hypothesis writes $2^{\epsilon_0}c'=\varpi^{2\epsilon_0}c'$, false as an equality since $2=-i\varpi^2$; the proof reads it as membership up to a unit. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

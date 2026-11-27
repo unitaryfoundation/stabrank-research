@@ -4,7 +4,7 @@ aliases: [S39943]
 kind: proposition
 title: direct-sum barrier for W_m - clean and random lossy families certify gain at most 9.7 t^0.468, gain m^eta needs W-content kappa >= m^(eta/2)/4 or exponential AND at scale log m, and the canonical family is GAIN itself
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S39941, S39942, S4532, S39601]
@@ -45,3 +45,4 @@ Meaning.
 
 - 2026-11-23 created in round 61 by line 02.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/06-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

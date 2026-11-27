@@ -4,7 +4,7 @@ aliases: [S4422]
 kind: theorem
 title: Subflat slicing with the full sector paid at isolating dimension k, and the hub-tree bounds up to a_full <= 2 a_N / k
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S0047, S0100, S2880, S3620, S3797, S4041, S4160, S4043]
@@ -14,7 +14,7 @@ related: [S2890, S3225, S2107, S3621, S3631, S4043, S4044, S4045, S3885]
 proofs: [attacks/round38-prove/P11-note.md#s2890]
 referees: [attacks/round38-prove/referee-Q20.md]
 superseded_by:
-tags: [dicke, subflat-closure, full-support-absorption, hub-tree, fixed-k, round38]
+tags: [Dicke, subflat-closure, full-support-absorption, hub-tree, fixed-k, round38]
 lean:
 statement_sha: c2c82320b18622a7
 ---
@@ -47,3 +47,4 @@ The hypothesis of admissibility does not ask $\dim F\ge a_N-1+\lceil\frac k2(e_{
 
 - 2026-10-31 created in round 38 by agent P11, partial result for S2890 and S3225.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q20.md`): Correct. S3620 on $W=F\cap W_y$: $T_*+1-k\ge\frac k2(e_{\mathrm{sh}}+5)$ by $a_N\ge k$, rays by $\tau^\sharp_A$. $G=\mathbf 1_S$ off $E'$ as in S4041's proof. Clauses 2 to 4 sum correctly; $T^\sharp_A=T_*$ claim checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

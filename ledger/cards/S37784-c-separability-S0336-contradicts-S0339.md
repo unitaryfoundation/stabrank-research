@@ -4,7 +4,7 @@ aliases: [S37784]
 kind: theorem
 title: the c-separability route contradicts the product conjecture - S0336 and S0339 cannot both hold; universal drop laws with drop above m/2 at layer 3 force Gamma(2^r) < 8^(r-1)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0337, S37940]
@@ -38,3 +38,4 @@ So [[S0336]], the route to [[S0338]] through [[S0337]] and [[S0355]] ("every opt
 
 - 2026-11-23 created in round 57 by line 04 (third-layer adversary).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/09-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

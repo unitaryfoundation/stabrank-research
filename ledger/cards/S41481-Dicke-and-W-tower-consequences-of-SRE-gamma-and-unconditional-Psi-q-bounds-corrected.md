@@ -4,7 +4,7 @@ aliases: [S41481]
 kind: theorem
 title: Dicke-state and W-tower consequences of SRE_gamma (S41166) - superquadratic chi(D^n_k) = Omega(n^(1/gamma)) across all linear layers including k = floor(n/2), exact (n,k) thresholds, and unconditional Omega(n^2/log n) bounds (corrects S41405)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S3796, S41165, S41400, S41401, S41404]
@@ -52,3 +52,4 @@ NORM-BASED. Clean corrected replacement for [[S41405]] (Referee 28 audit `28-ref
 ## History
 
 - 2026-11-25 created in round 62 by referee 28 as a corrected replacement for S41405 (adding positive part $(\cdot)_+$ in Clause (1)(c) for $n\ge20$ and clarifying exact decimal constants in Clause (2)).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

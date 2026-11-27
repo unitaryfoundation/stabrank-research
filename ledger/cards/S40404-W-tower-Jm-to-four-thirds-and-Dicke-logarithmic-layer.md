@@ -4,7 +4,7 @@ aliases: [S40404]
 kind: theorem
 title: simultaneous J-block descent gives chi(W_m^(x)J) >= (Jm)^(4/3 - o(1)) for J >= 10 log2(2m) and chi(D^n_k) >= n^(4/3 - o(1)) for 10 log2(2n) <= k <= n/3, beating S38296 by J^(2/3) and bypassing S38471 (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0314, S35821, S36660, S37700, S3796, S38471, S40403]
@@ -43,3 +43,4 @@ Proof: maintain $J\ge\lceil J_0/2\rceil$ active blocks of sizes $a_r\in[a_{\min}
 ## History
 
 - 2026-11-25 created in round 62 by line 01.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

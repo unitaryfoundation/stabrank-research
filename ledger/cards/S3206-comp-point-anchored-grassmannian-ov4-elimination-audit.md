@@ -5,7 +5,7 @@ title: Exact Symbolic and Exhaustive Verification of Point-Anchored Grassmannian
 kind: computation
 status: refuted
 priority: normal
-tags: [round-31, wave-3, computation, verification, grassmannian-slicing, deep-3-cell, deep-4-cell]
+tags: [round31, wave3, computation, verification, grassmannian-slicing, deep-3-cell, deep-4-cell]
 uses: [S2422, S2780, S2782, S2783, S2821, S2842, S3200, S3201, S3202, S3203, S3204, S3205]
 related: [S0045, S0622, S2149]
 proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md]

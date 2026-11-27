@@ -4,7 +4,7 @@ aliases: [S3683]
 kind: theorem
 title: Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2400, S2860, S3680, S3681]
@@ -40,3 +40,4 @@ Note section 3. Route Thm 1.3(3).
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3342.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N28.md`): Correct. $A_T\setminus\Omega_T^\circ$ is exactly the sealed set. Either $\ell_{12}$ puts half of $A_T$ off the locked fibre, or $F=A_T$ and Dickson bounds the opposite level set at rank $2\rho$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

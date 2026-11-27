@@ -15,7 +15,7 @@ concludes: []
 related: [S1908, S2107, S2108, S2149]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
-tags: [single-flat-mu8, punctured-cell, zero-crosstalk, cell-closure, m7, m8, round31, wave3]
+tags: [single-flat-mu8, punctured-cell, zero-crosstalk, cell-closure, M7, m8, round31, wave3]
 superseded_by: S3840
 statement_sha: 846e84ddd6bb578a
 ---

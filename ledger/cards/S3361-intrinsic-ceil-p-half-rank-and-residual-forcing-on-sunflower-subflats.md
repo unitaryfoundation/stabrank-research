@@ -4,7 +4,7 @@ aliases: [S3361]
 kind: theorem
 title: "Intrinsic ceil(p/2) stabilizer-rank lower bound and residual piece forcing on sunflower subflats"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-12]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
-tags: [dicke, sunflower, W-state-rank, residual-rank, phantom-cluster, round32]
+tags: [Dicke, sunflower, W-state-rank, residual-rank, phantom-cluster, round32]
 statement_sha: 964834eb379fc382
 ---
 
@@ -42,3 +42,4 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 06, Agent 06); every step checked. Remark: $\chi(g_{p-1})=\chi(W_p)$ is not in S0030's Statement; cite the route
 - 2026-10-30 attacks/round35-repair/W2-I-report.md: no step of Theorem 1.2 invokes S3120.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: route 06 Theorem 1.2 never cites S2622; the phantom clause is subadditivity of rank with one summand zero.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

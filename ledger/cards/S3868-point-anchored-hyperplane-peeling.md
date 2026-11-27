@@ -4,7 +4,7 @@ aliases: [S3868]
 kind: lemma
 title: point-anchored hyperplane peeling inside a cell hull
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760, S4156]
@@ -42,3 +42,4 @@ W2-E-note section 4. Route 35 Theorem 5.1(1), which uses one form per line.
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2984(1).
 - 2026-10-30 Uses S2842(2) on off-layer subsets of a cell, which S4156(2) covers as written; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N93.md`): Correct. Each clause follows from flat geometry, $x_0\notin A_{l'}$, and S2621(1) at $x_0$; codimension bounds checked directly. Existence of the forms is not sealed but also holds. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

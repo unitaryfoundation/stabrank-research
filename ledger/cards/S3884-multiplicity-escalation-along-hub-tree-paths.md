@@ -4,7 +4,7 @@ aliases: [S3884]
 kind: lemma
 title: Deep multiplicity escalation along root-to-node paths of an intersection hub tree
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2880, S3797]
@@ -14,7 +14,7 @@ related: [S3026, S3883, S3885]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-2, attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-4]
 referees: [attacks/round37-referee/referee-R02.md]
 superseded_by:
-tags: [round35, dicke, recursive-hub-tree, multiplicity-escalation]
+tags: [round35, Dicke, recursive-hub-tree, multiplicity-escalation]
 lean:
 statement_sha: 1138aa7e272909e3
 ---
@@ -42,3 +42,4 @@ Proof: each $T_{u_j}$ is new at step $j$, since it lies in the proper sector of 
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3026(2).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: notation only.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R02.md`): Correct. $T_{u_j}$ lies in the parent's proper sector, so it is new at each step. A point of $\Delta_3$ lies in three proper pieces and every full piece, disjoint sets. Root excluded. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

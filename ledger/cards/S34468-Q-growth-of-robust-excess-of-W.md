@@ -4,7 +4,7 @@ aliases: [S34468]
 kind: question
 title: Q - is the robust excess chi^(2)(W_b) - ceil(b/2) unbounded, and is its growth linear (lambda^(2) > 1/2)?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S33862, S34460]
@@ -37,3 +37,4 @@ By [[S34460]] (d), (ii) is equivalent to $\lambda^{(2)}>\frac12$. A negative ans
 
 - 2026-11-22 created in round 52 by line 59.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

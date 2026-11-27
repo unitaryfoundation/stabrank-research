@@ -4,7 +4,7 @@ aliases: [S0355]
 kind: theorem
 title: a positive answer to S0336 (c-separability of optimal decompositions) gives c*_2 > 0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-03
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0309, S0320, S0337]
@@ -34,3 +34,4 @@ Reduction card. Proof: the one-step reduction [[S0337]] gives $\gamma(m,m)\ge\fr
 
 - 2026-10-03 card created; combination of S0337 and S0320.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R24.md`): Correct. S0337 plus bipartite restriction (S0320) plus limit (S0309). The private step S0337 is reproved below in six lines from the Pauli projection and two coordinate restrictions. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

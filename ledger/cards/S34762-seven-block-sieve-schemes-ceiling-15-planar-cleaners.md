@@ -4,7 +4,7 @@ aliases: [S34762]
 kind: theorem
 title: 7-block sieve schemes - junk points are Sidon; with cleaners of dimension <= 2 at most 15 triples per term (tight), with dimension <= 3 at most 140/9; with cleaners avoiding weight 3, below 35/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34132]
@@ -39,3 +39,4 @@ By (d), with cleaners avoiding weight 3 the ratio $|E(H)|/|T|$ is below $\frac{3
 
 - 2026-11-22 created in round 52 by line 69.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/73-referee-69.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

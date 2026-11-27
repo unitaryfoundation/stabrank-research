@@ -14,7 +14,7 @@ related: [S0708, S2141, S2143, S2240, S4090]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#lem-11, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4090
-tags: [dicke, layer-section, rref-pivot, protrusion, outside-layer, venn-cell]
+tags: [Dicke, layer-section, rref-pivot, protrusion, outside-layer, venn-cell]
 statement_sha: e1a8ab0a1e9feb26
 ---
 

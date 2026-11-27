@@ -4,7 +4,7 @@ aliases: [S0667]
 kind: theorem
 title: on n qubits there are stabilizer spans of dimension O(n) with a_max >= 2n - 2 ceil(log2 n) - 4
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0663]
@@ -34,3 +34,4 @@ The explicit two-strand chain of [[S0662]] with $m=L+3$ base qubits and $\lceil\
 
 - 2026-10-10 created in round 29 by route 03.
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build): the $n=11$ case ($L=5$, $M=22$, $a_{\max}=12$, $|\Sigma|=30$) also computed exactly; $L=0$ ($n=3$) holds by $\mathrm{span}(\mathbf 1,(-1)^{x_0x_1+x_2})$, $a_{\max}=2$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

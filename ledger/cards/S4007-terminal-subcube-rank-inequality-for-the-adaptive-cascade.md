@@ -14,7 +14,7 @@ related: [S3187, S0023, S0045, S0622, S0623]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-6, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#thm-81]
 referees: []
 superseded_by: S4047
-tags: [dicke, three-regime-slicing, subcube-cascade, conditional-transfer, round35]
+tags: [Dicke, three-regime-slicing, subcube-cascade, conditional-transfer, round35]
 statement_sha: 53588bc883bdeb38
 ---
 

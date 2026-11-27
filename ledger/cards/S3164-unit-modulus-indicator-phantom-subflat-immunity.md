@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S3980, S3981]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: []
 superseded_by: S3982
-tags: [dicke, unit-modulus-indicator, phantom-immunity, downward-induction, reed-muller, round31]
+tags: [Dicke, unit-modulus-indicator, phantom-immunity, downward-induction, reed-muller, round31]
 statement_sha: f48159e92108c71f
 ---
 

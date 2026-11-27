@@ -4,7 +4,7 @@ aliases: [S32960]
 kind: lemma
 title: row step for every a - gamma(a,b) >= gamma(a,b-2) + 1 for a >= 1, b >= 2; a cell gamma(a,b0) >= (a+b0)/2 + t transports to chi(D^n_2) >= n/2 + t for n = a+b0 mod 2
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0320, S0363, S0364]
@@ -35,3 +35,4 @@ Known cells give $t\le1$, attained at $\gamma(3,5)=5$ ([[S0323]]); that cell giv
 
 - 2026-11-21 created in round 52 by referee line 07 as a split-off of the Remark of line 03 (prover: line 03; checked by line 07).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4116]
 kind: theorem
 title: Necessary conditions on 3-cells of H_>=3, codimension drop for low intersection flats, and fixed-k bounds at mu0 = 2, 3 with the family on H_deep
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0004, S0041, S2240, S2342, S2400, S2620, S3906, S4026, S4061, S4062, S4080, S4115, S4220]
@@ -14,7 +14,7 @@ related: [S2625, S2403, S2405, S2421, S0023, S0622]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md#sec-5, attacks/round36-referee/referee-N05.md, attacks/round36-referee/Z4-note.md#sec-2]
 referees: [attacks/round37-referee/referee-R32.md]
 superseded_by:
-tags: [dicke, low-dimension-cells, component-disjointness, codimension-drop, fixed-k, successor]
+tags: [Dicke, low-dimension-cells, component-disjointness, codimension-drop, fixed-k, successor]
 lean:
 statement_sha: 0666afc1b2ef3c65
 ---
@@ -61,3 +61,4 @@ Proof. (a), (b): apply S4080(1) and S4026 at $e_{\mathrm{sh}}=2$, where $H_{\mat
 - 2026-10-30 attacks/round36-referee/Z4-report.md: corrected form of S2625.
 - 2026-10-31 Edge S0183 re-pointed to S4220: clause (c) uses only $a_{\max}\le2$ on the span of three states; see attacks/round36-referee/Y6-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Minor. Every clause re-derived from S4080, S4026, S4115, S4220, S2620, S4061, S3906. Slip: $\Gamma_2^{\mathrm{deep}}$, $r_{\mathcal K}$ undefined, and S2342(3) needs component depth $\ge3$, which S2342(2) supplies. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

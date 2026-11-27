@@ -4,7 +4,7 @@ aliases: [S4393]
 kind: lemma
 title: Weyl flag support codimension on full-support phases - support is a coset of (D rad)^perp, cap, and exact one-step healing
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2301, S2360, S4270]
@@ -44,3 +44,4 @@ Proof idea. $|S(x)|^2$ for the Gauss sum $S(x)=\sum_{u\in U}\varepsilon(u)\zeta_
 - 2026-10-31 created in round 38 by agent P08 as the successor of S3440.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q15.md`): Correct. Gauss-sum reduction to $\mathrm{Rad}(U)$, nonvanishing criterion, coset of $T(U)^\perp$, norm, cap and all healing parts rederived; tested at $U=0$, $U=\mathbb F_2^n$, $D=0$, and non-alternating $D$. |
 - 2026-10-31 Created in round 38 as the successor of S3440: support a coset of $T(U)^\perp$, norm, cap, exact one-step healing; see attacks/round38-prove/P08-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

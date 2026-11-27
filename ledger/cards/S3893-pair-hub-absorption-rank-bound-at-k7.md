@@ -4,7 +4,7 @@ aliases: [S3893]
 kind: theorem
 title: Pair-hub absorption inequality at k = 7 and the conditional rank bound (n/log n)^(7/3)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0047, S2342, S2880, S3885, S3797, S4090]
@@ -14,7 +14,7 @@ related: [S3029, S3025, S0622, S0623, S3883]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-5]
 referees: [attacks/round37-referee/referee-R02.md]
 superseded_by:
-tags: [round35, dicke, k7, pair-hub, ov5-jump, superquadratic-reduction]
+tags: [round35, Dicke, k7, pair-hub, ov5-jump, superquadratic-reduction]
 lean:
 statement_sha: 545080979e8c8db9
 ---
@@ -45,3 +45,4 @@ By S0623, if the hypothesis holds for all large $n$, then $\chi(T^{\otimes m}) \
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: notation only; slicing comes from S3885.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_7$; the sealed citation means S4090, same definition.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R02.md`): Correct. S2880(3), $h$ subadditive, $h_S(7)=|S|$ on the layer, (SI) from S3885 on each $A_{12}$. Containment from $s_{\mathrm{deep}} \ge 2$. $1+B_1 \le M^2$ gives the rate. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

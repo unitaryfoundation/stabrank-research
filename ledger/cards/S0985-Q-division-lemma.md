@@ -4,7 +4,7 @@ aliases: [S0985]
 kind: question
 title: Q - division lemma - if an R-combination of K stabilizer states is divisible by varpi, is the quotient an R-combination of P(n) K states?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0820]
@@ -32,3 +32,4 @@ Route 11's proposed "division lemma". Equivalent (up to $P\mapsto P+1$) to: ever
 
 - 2026-10-10 created in round 29 by route 19.
 - 2026-10-10 checked by round 29 route 32 (`attacks/round29-depth/32-referee-19.md`). The question is well posed. The depth-$\le1$ reformulation holds exactly, even without $P\mapsto P+1$: take $f=\varpi t$ over a lattice-maximal basis (S0101), and conversely $V=\mathrm{span}(s_l)$. Stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

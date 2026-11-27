@@ -4,7 +4,7 @@ aliases: [S1726]
 kind: question
 title: Q - multiplicity form of the enlargement law - relaxed exponent at most C0 log2(2 mu) at dimension (nM)^C, mu the least multiplicity of a stabilizer basis
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0741]
@@ -37,3 +37,4 @@ Interpolates between what is proved and what is conjectured. Since $\mu(V)\le M$
 
   Stays stated.
 - 2026-10-10 round 30 route 15 (refereed by route 21): proved on quadric towers with C=1, C0=2 ([[S1904]]), on products of bounded-multiplicity factors in terms of mu_B ([[S1903]]), and under full local ratio images ([[S1905]]); reduced to cell closure [[S1908]] and tower multiplicity [[S1907]] under [[S1906]].
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

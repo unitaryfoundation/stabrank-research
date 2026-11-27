@@ -4,7 +4,7 @@ aliases: [S4517]
 kind: theorem
 title: Single-witness barrier - about 0.64 n^2 random phases are not annihilated by any one phase or stabilizer state
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4510]
@@ -37,3 +37,4 @@ Proof: union bound. For the value of $p$: restricted to a flat $F$ of dimension 
 
 - 2026-10-31 created in round 39 by agent L07.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T14.md`): Minor. Union bound, uniform form on flats, nonsingular fraction, $p_\infty$, state count and 1.28 all recomputed. The random tuple may repeat; padding gives exactly $N$ distinct phases unless $N$ exceeds the number of phases. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

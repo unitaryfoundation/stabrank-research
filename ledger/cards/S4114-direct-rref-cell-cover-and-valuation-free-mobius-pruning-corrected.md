@@ -4,7 +4,7 @@ aliases: [S4114]
 kind: theorem
 title: Direct RREF low-dimension cell cover and valuation-free full-web Boolean Mobius pruning at T0 = 3(mu0-1) + k + aN, cell form
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0004, S0041, S0047, S2620, S2621, S4090]
@@ -14,7 +14,7 @@ related: [S2623, S2423, S4031, S0023, S0622]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md#sec-4, attacks/round36-referee/referee-N05.md]
 referees: [attacks/round36-referee/referee-N43.md]
 superseded_by:
-tags: [dicke, mobius-pruning, valuation-free, rref-pivot, successor]
+tags: [Dicke, mobius-pruning, valuation-free, rref-pivot, successor]
 lean:
 statement_sha: f921b53142724409
 ---
@@ -54,3 +54,4 @@ Proof, route 17 Theorem 4.1, checked in N05. Clause 1: at such a point $t=1\ne0$
 - 2026-10-30 created in round 36 by agent Z4 as successor of S2623.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: successor of S2623.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N43.md`): Correct. Cells are disjoint; the mod $2$ Mobius sum reduces to $\widetilde B_S$; the high part is orthogonal to $\mathrm{RM}(k+a_N,n)$; S0047 applies. Clause 3 needs $\mu_0\ge2$ to be meaningful. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

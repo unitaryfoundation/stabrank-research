@@ -4,7 +4,7 @@ aliases: [S3681]
 kind: theorem
 title: Shifted-quadric lock on leader-pair m-cells at depth e_sh + 3 for every m_1
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2400, S2860, S3680]
@@ -44,3 +44,4 @@ Note section 1 (all $m_1$). Route Thm 1.3(2) (even $m_1$ and $m_1 = 1$).
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3342.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N28.md`): Correct. The balance mod $\varpi^3$, split on the parity of $m_1$ by S3680, was rederived in both cases, including odd $m_1\ge3$. The floor $+3$ is sealed and used. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

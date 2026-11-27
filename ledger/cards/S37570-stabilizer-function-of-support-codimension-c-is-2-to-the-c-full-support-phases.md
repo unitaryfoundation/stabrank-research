@@ -4,7 +4,7 @@ aliases: [S37570]
 kind: lemma
 title: a stabilizer function whose support has codimension c is a combination of 2^c full-support Z4-quadratic phases; Walsh transforms of phases on flats have constant modulus on a coset of the radical's annihilator; dual radical identity
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S0001, S2303, S35820]
@@ -35,3 +35,4 @@ Records part (d) of the round-54 Lemma 3 (file `02-exact-cancellation.md` §1.3)
 
 - 2026-11-23 created in round 56 by referee 10 (foundations), to give S35820(d) a card Statement; content of (c) first proved in round 54 line 02.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

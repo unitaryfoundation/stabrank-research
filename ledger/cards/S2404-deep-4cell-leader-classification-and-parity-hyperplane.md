@@ -4,7 +4,7 @@ aliases: [S2404]
 kind: theorem
 title: Deep 4-cell leader classification and equi-valuation affine parity hyperplane confinement
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S2240, S2400, S4080]
@@ -42,3 +42,4 @@ Proved in `attacks/round31-argon/06-outside-layer-3cell-protrusion.md` Section 5
 - 2026-10-22 created in round 31 by agent 06.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N01.md`): Minor. All clauses proved. $\lambda_{l_j}$ and the Clifford form of $\tau_l$ are not in the sealed setting of S2400; import them from route section 1.1, with $\tilde\lambda_{l_j}=\lambda_{l_j}+$const. |
 - 2026-10-30 attacks/round36-referee/Z1-report.md: atom confinement in clause 2 rests on the profile S4080(0).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

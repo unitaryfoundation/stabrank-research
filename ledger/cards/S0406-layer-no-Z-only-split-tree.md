@@ -4,7 +4,7 @@ aliases: [S0406]
 kind: proposition
 title: for k >= 2 and large n the layer 1_{Lambda_k} has no split tree with only Z-type steps
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0004, S0310, S0312, S0405]
@@ -32,3 +32,4 @@ Route 03 of round 26, Prop 4.4 with Lemma 4.3. In a $Z$-only tree the leaves are
 
 - 2026-10-05 created and proved in round 26 by route 03.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R09.md`): Correct. Z-only leaves partition $\Lambda_k$ into flats of size $\le2^k$, so $\chi\ge\binom nk2^{-k}$, against $c^*_k<2^{-k}$ from S0312 and S0310 by induction. The general $k$ argument is in the route. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

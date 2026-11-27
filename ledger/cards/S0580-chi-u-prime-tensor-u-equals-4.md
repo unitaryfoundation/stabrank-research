@@ -4,7 +4,7 @@ aliases: [S0580]
 kind: theorem
 title: chi(u' tensor u) = 4 on five qubits (slice lemma plus the two spans of u' tensor u')
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0001, S0373, S0374, S0378, S0583]
@@ -33,3 +33,4 @@ Slicing on the first qubit of $u$ gives $u'\otimes u=|0\rangle(u'\otimes u')+|1\
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): slice-lemma argument re-derived; the $65^3$ lift test re-run with an independent script (`scripts/r28_06_spans.py`, 0 lifts for both decompositions, positive controls pass).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Correct. S0373(4) with $r=3$ on S0583's two decompositions. No lift, rechecked by hand: a bent ratio gives at least 5 nonzero points against 3. A separate 5-qubit log agrees. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

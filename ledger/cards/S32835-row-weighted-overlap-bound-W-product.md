@@ -14,7 +14,7 @@ related: [S0345, S4461, S32831]
 proofs: [attacks/round52-first-rungs/02-fixed-a-slope.md]
 referees: [attacks/round52-first-rungs/05-referee-02.md]
 superseded_by:
-tags: [W-state, fidelity, norm-based]
+tags: [W-state, fidelity, NORM-BASED]
 lean:
 statement_sha: a09b57d42f6f5d89
 ---

@@ -4,7 +4,7 @@ aliases: [S4576]
 kind: proposition
 title: The span of the class A gadget contains only its seven phases, so the best phase basis is unique, with least Gram eigenvalue 0.0993
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S4532, S4571, S4573]
@@ -35,3 +35,4 @@ So for this span re-basing does nothing, and $\xi_V\le s/\lambda^*=70.5$ from th
 
 - 2026-10-31 created in round 40 by agent M04.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U09.md`): Correct. Gram entries, cubic and least root recomputed. All four $(\tau,b)$ solutions and the equal-$\beta$ branch rechecked. $\mathbb F_4^*$-invariance gives reality. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

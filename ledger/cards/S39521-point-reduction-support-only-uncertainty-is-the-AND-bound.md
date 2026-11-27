@@ -14,7 +14,7 @@ related: [S39520, S39522, S2301, S38253]
 proofs: [attacks/round60-skeleton-uncertainty/04-embedding-adversary.md]
 referees: []
 superseded_by: S39401
-tags: [uncertainty, AND, full-support, restriction, QUP]
+tags: [uncertainty, AND, full-support, restriction, qup]
 lean:
 statement_sha: dfb87ce3f35a4aaa
 ---

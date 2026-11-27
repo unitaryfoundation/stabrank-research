@@ -14,7 +14,7 @@ related: [S3143, S3966, S2763]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
-tags: [round35, dicke, layer-hull, zero-support-even-swap, singleton-pinning]
+tags: [round35, Dicke, layer-hull, zero-support-even-swap, singleton-pinning]
 lean:
 statement_sha: c75285d961830cd4
 ---

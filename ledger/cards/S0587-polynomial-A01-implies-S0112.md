@@ -4,7 +4,7 @@ aliases: [S0587]
 kind: theorem
 title: a polynomial law A_01(M) <= C M^theta, theta < 3/10, implies the layer depth conjecture S0112
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0004, S0041, S0100, S0585]
@@ -34,3 +34,4 @@ $\mathbf 1_{\Lambda_5}$ is a $0/1$ vector with $\chi(\mathbf 1_{\Lambda_5})=\chi
 
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

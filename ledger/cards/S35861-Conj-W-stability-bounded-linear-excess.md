@@ -4,7 +4,7 @@ aliases: [S35861]
 kind: conjecture
 title: W-stability at every bounded linear excess - decompositions of W_m with at most C m terms contain beta m terms of support dimension at most w meeting weight 1
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ Limits: false if $C$ may grow like $2\lceil\log_2m\rceil+3$ ([[S35860]], S35862(
 
 - 2026-11-22 created in round 54 by line 03.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

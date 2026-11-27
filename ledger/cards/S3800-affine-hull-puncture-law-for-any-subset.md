@@ -4,7 +4,7 @@ aliases: [S3800]
 kind: lemma
 title: affine-hull puncture law - a flat missing a set meets its affine hull in codimension at least 2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: []
@@ -40,3 +40,4 @@ This is the argument of the proof of Theorem 4.1(1) of route 10, and of the proo
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2484, clause 1.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N17.md`): Correct. Codimension 0 and 1 are excluded by non-emptiness of $E$ and hull minimality; both routes use nothing else. The size form holds because $G\cap F_E$ is a non-empty flat. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

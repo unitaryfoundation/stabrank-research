@@ -4,7 +4,7 @@ kind: theorem
 status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
-tags: [dicke, high-deep-locus, pair-web, two-scale-slicing, affine-flats, column-multiplicity]
+tags: [Dicke, high-deep-locus, pair-web, two-scale-slicing, affine-flats, column-multiplicity]
 uses: [S2560, S2562, S0065]
 related: [S0023, S0622, S2149, S2561, S2566, S2567, S4111]
 created: 2026-10-22

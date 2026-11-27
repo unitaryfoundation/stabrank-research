@@ -4,7 +4,7 @@ aliases: [S34103]
 kind: proposition
 title: skip states with light characters - chi(D^N_3 + c Z^J D^N_1) >= chi(D^(N-2-k)_3) and >= chi(D^(N-2)_3) - ceil(k/2), k = min(|J|, N-|J|); no bra untwists a heavy character
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S0030, S33950]
@@ -39,3 +39,4 @@ The skip states of [[S33950]] (which by that card reduce to these, $c\in\{1,i\}$
 
 - 2026-11-22 created in round 52 by line 46.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/51-referee-46.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

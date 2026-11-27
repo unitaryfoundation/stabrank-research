@@ -4,7 +4,7 @@ aliases: [S3912]
 kind: theorem
 title: Leader-pair layer slicing at k = 7 on pieces of depth at least 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2240, S3000, S3621, S3908, S4080]
@@ -14,7 +14,7 @@ related: [S3106, S2803, S2805, S3644]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-4]
 referees: [attacks/round37-referee/referee-R20.md]
 superseded_by:
-tags: [dicke-layer, k-7, leader-pair-absorption, successor]
+tags: [dicke-layer, k7, leader-pair-absorption, successor]
 lean:
 statement_sha: 80919fac190b8b68
 ---
@@ -45,3 +45,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 4. No computation.
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3106.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: leaders of equal depth, S4080(1).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R20.md`): Correct. S3000(2) web at $e_{\mathrm{sh}}=2$ plus F4 from S3621(2) gives $\binom n7\le h_{Z^{\ge7}}(7)$. Every ambient-low atom has an equal-depth leader pair (S4080(1)); cover by pair flat or by at most two $A_{Q,a}$ per $l_3$. 
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

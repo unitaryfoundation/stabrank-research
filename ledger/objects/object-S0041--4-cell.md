@@ -6,7 +6,7 @@ The 34 cards of [[object-S0041]] tagged `4-cell` (case ignored), by effective st
 
 ## Open: conjectures and questions (1)
 
-- [[S3642-k7-hilbert-subcompleteness-of-ambient-pruned-remainder|S3642]] **open** Hilbert subcompleteness of the ambient-pruned jump and Ov5 remainder at k = 7 (conjecture)
+- [[S3642-k7-hilbert-subcompleteness-of-ambient-pruned-remainder|S3642]] **open** Hilbert subcompleteness of the ambient-pruned jump and Ov5 remainder at k = 7 (conjecture, priority parked)
 
 ## Stated: no proof attached, or resting on an open card (1)
 
@@ -14,25 +14,25 @@ The 34 cards of [[object-S0041]] tagged `4-cell` (case ignored), by effective st
 
 ## Refereed (19)
 
-- [[S3321-injective-linear-parity-separation-branches-type-2plus1plus1-4cells|S3321]] **refereed** Injective Linear-Parity Separation of Branches for Type 2+1+1 Deep 4-Cells (theorem, priority high, inherited)
-- [[S3622-local-replacement-on-atoms-hadamard-dichotomy|S3622]] **refereed** Local coefficient replacement on a full phase atom - depth e_sh+2 except on Hadamard 4-atoms, e_sh+4 there (lemma)
-- [[S3640-ambient-high-3cell-4cell-elimination-closure|S3640]] **refereed** Ambient-high 3-cell and 4-cell elimination, closure of the layer off the ambient-low locus and Ov5 (theorem, priority high)
-- [[S3641-cubic-budget-ambient-pruned-closure-inequality|S3641]] **refereed** Cubic-budget ambient-pruned closure inequality with the jump 4-cell and Ov5 remainder (theorem, priority high)
-- [[S3651-paired-fibres-without-realized-3-subcells-leave-the-remainder|S3651]] **refereed** Paired 4-cell fibres without a realized 3-subcell leave the ambient-low remainder (theorem)
-- [[S3660-phase-and-coefficient-lock-type-2plus1plus1-4cells|S3660]] **refereed** Phase and coefficient lock on Type 2+1+1 deep 4-cells at e_4 >= e_sh + 3 (theorem, inherited)
-- [[S3661-branch-enumeration-type-2plus1plus1-4cells|S3661]] **refereed** Branch enumeration and multiplicity cap on Type 2+1+1 deep 4-cells (lemma, inherited)
-- [[S3662-unit-pivot-shift-identity-type-2plus1plus1-4cells|S3662]] **refereed** Unit-pivot shift identity on realized Type 2+1+1 branches at e_4 >= e_sh + 3 (theorem, inherited)
-- [[S3663-fourth-piece-star-collapse-type-2plus1plus1|S3663]] **refereed** Fourth-piece star collapse on Type 2+1+1 branches (lemma, inherited)
-- [[S3664-pair-reduction-depth-matching-type-2plus2-type-4-4cells|S3664]] **refereed** Pair reduction and effective depth matching on Type 2+2 and Type 4 deep 4-cells (theorem, inherited)
-- [[S3665-inter-pair-phase-lock-type-2plus2-type-4-4cells|S3665]] **refereed** Inter-pair phase and coefficient lock on Type 2+2 and Type 4 branches with e_eff >= e_sh + 3 (theorem, inherited)
-- [[S3666-parity-separation-coupled-type-2plus2-branches|S3666]] **refereed** Linear-parity separation of coupled Type 2+2 branches with e_eff >= e_sh + 3 (theorem, inherited)
-- [[S3667-zero-discrepancy-doubly-coherent-slices|S3667]] **refereed** Zero shift discrepancy on doubly coherent Type 2+2 and Type 4 slices (lemma, inherited)
-- [[S3668-unit-pivot-shift-identity-coupled-type-2plus2-type-4|S3668]] **refereed** Unit-pivot shift identity on coupled Type 2+2 and Type 4 branches with e_eff >= e_sh + 3 (theorem, inherited)
-- [[S3669-boundary-pair-shift-depth-type-2plus2-type-4|S3669]] **refereed** Pair-shift depth bound on Type 2+2 and Type 4 slices with e_eff <= e_sh + 2 (lemma, inherited)
-- [[S3672-ambient-rank-one-piece-and-dimension-drop-4cells|S3672]] **refereed** Ambient rank-one piece and codimension-3 drop on deep Type 2+1+1 and coupled Type 2+2 branches (theorem, inherited)
-- [[S3673-layer-indicator-constancy-on-deep-4cell-branches|S3673]] **refereed** Layer indicator is constant on full-web slices of deep 4-cell branches at e_sh = 0 (theorem, inherited)
-- [[S3674-cross-branch-remainder-lock-gap-one-type-2plus1plus1|S3674]] **refereed** Cross-branch remainder lock at e_3 - e_4 = 1 on Type 2+1+1 deep 4-cells (lemma, inherited)
-- [[S3928-type-2plus1plus1-atom-and-shell-lock-all-fourth-depths|S3928]] **refereed** Atom and shell lock of Type 2+1+1 deep 4-cells for every fourth depth, with extinction at gap at least 3 on linked leaders (proposition, inherited)
+- [[S3321-injective-linear-parity-separation-branches-type-2plus1plus1-4cells|S3321]] **refereed** Injective Linear-Parity Separation of Branches for Type 2+1+1 Deep 4-Cells (theorem, priority archived, inherited)
+- [[S3622-local-replacement-on-atoms-hadamard-dichotomy|S3622]] **refereed** Local coefficient replacement on a full phase atom - depth e_sh+2 except on Hadamard 4-atoms, e_sh+4 there (lemma, priority archived)
+- [[S3640-ambient-high-3cell-4cell-elimination-closure|S3640]] **refereed** Ambient-high 3-cell and 4-cell elimination, closure of the layer off the ambient-low locus and Ov5 (theorem, priority archived)
+- [[S3641-cubic-budget-ambient-pruned-closure-inequality|S3641]] **refereed** Cubic-budget ambient-pruned closure inequality with the jump 4-cell and Ov5 remainder (theorem, priority archived)
+- [[S3651-paired-fibres-without-realized-3-subcells-leave-the-remainder|S3651]] **refereed** Paired 4-cell fibres without a realized 3-subcell leave the ambient-low remainder (theorem, priority archived)
+- [[S3660-phase-and-coefficient-lock-type-2plus1plus1-4cells|S3660]] **refereed** Phase and coefficient lock on Type 2+1+1 deep 4-cells at e_4 >= e_sh + 3 (theorem, priority archived, inherited)
+- [[S3661-branch-enumeration-type-2plus1plus1-4cells|S3661]] **refereed** Branch enumeration and multiplicity cap on Type 2+1+1 deep 4-cells (lemma, priority archived, inherited)
+- [[S3662-unit-pivot-shift-identity-type-2plus1plus1-4cells|S3662]] **refereed** Unit-pivot shift identity on realized Type 2+1+1 branches at e_4 >= e_sh + 3 (theorem, priority archived, inherited)
+- [[S3663-fourth-piece-star-collapse-type-2plus1plus1|S3663]] **refereed** Fourth-piece star collapse on Type 2+1+1 branches (lemma, priority archived, inherited)
+- [[S3664-pair-reduction-depth-matching-type-2plus2-type-4-4cells|S3664]] **refereed** Pair reduction and effective depth matching on Type 2+2 and Type 4 deep 4-cells (theorem, priority archived, inherited)
+- [[S3665-inter-pair-phase-lock-type-2plus2-type-4-4cells|S3665]] **refereed** Inter-pair phase and coefficient lock on Type 2+2 and Type 4 branches with e_eff >= e_sh + 3 (theorem, priority archived, inherited)
+- [[S3666-parity-separation-coupled-type-2plus2-branches|S3666]] **refereed** Linear-parity separation of coupled Type 2+2 branches with e_eff >= e_sh + 3 (theorem, priority archived, inherited)
+- [[S3667-zero-discrepancy-doubly-coherent-slices|S3667]] **refereed** Zero shift discrepancy on doubly coherent Type 2+2 and Type 4 slices (lemma, priority archived, inherited)
+- [[S3668-unit-pivot-shift-identity-coupled-type-2plus2-type-4|S3668]] **refereed** Unit-pivot shift identity on coupled Type 2+2 and Type 4 branches with e_eff >= e_sh + 3 (theorem, priority archived, inherited)
+- [[S3669-boundary-pair-shift-depth-type-2plus2-type-4|S3669]] **refereed** Pair-shift depth bound on Type 2+2 and Type 4 slices with e_eff <= e_sh + 2 (lemma, priority archived, inherited)
+- [[S3672-ambient-rank-one-piece-and-dimension-drop-4cells|S3672]] **refereed** Ambient rank-one piece and codimension-3 drop on deep Type 2+1+1 and coupled Type 2+2 branches (theorem, priority archived, inherited)
+- [[S3673-layer-indicator-constancy-on-deep-4cell-branches|S3673]] **refereed** Layer indicator is constant on full-web slices of deep 4-cell branches at e_sh = 0 (theorem, priority archived, inherited)
+- [[S3674-cross-branch-remainder-lock-gap-one-type-2plus1plus1|S3674]] **refereed** Cross-branch remainder lock at e_3 - e_4 = 1 on Type 2+1+1 deep 4-cells (lemma, priority archived, inherited)
+- [[S3928-type-2plus1plus1-atom-and-shell-lock-all-fourth-depths|S3928]] **refereed** Atom and shell lock of Type 2+1+1 deep 4-cells for every fourth depth, with extinction at gap at least 3 on linked leaders (proposition, priority archived, inherited)
 
 ## Refuted: do not state these again (8)
 

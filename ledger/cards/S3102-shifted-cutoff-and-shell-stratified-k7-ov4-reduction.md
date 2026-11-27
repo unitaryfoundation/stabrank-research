@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S0622, S0023]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
-tags: [dicke-layer, k-7, shifted-cutoff, shell-stratified, zero-crosstalk, carry-degree]
+tags: [dicke-layer, k7, shifted-cutoff, shell-stratified, zero-crosstalk, carry-degree]
 superseded_by: S3907
 statement_sha: 37b708c691628b06
 ---

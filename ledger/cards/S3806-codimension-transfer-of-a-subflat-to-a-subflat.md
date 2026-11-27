@@ -4,7 +4,7 @@ aliases: [S3806]
 kind: lemma
 title: codimension transfer - a subflat of codimension c meets a slice of codimension r in codimension at least c - r
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: []
@@ -42,3 +42,4 @@ If $\mathrm{dir}(B)+\mathrm{dir}(F)=\mathrm{dir}(A)$ the hypothesis $B\cap F\ne\
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2483, clause 3.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N17.md`): Correct. The formula is the dimension identity for $\mathrm{dir}(B)\cap\mathrm{dir}(F)$, valid because $B\cap F\ne\emptyset$; $\dim F\le\dim(\mathrm{dir}B+\mathrm{dir}F)\le\dim A$ gives the range and the equality case. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

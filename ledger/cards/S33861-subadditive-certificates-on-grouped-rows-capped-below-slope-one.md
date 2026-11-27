@@ -4,7 +4,7 @@ aliases: [S33861]
 kind: proposition
 title: barrier - subadditive certificates on the grouped rows of a product decomposition (chi(W_b) = B, subadditivity, linear algebra on both sides) certify less than 2^a/(2^(a-1)+1) ceil(b/2) < 2 ceil(b/2) on the uniform configuration
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33440, S33860]
@@ -39,3 +39,4 @@ Proof: by [[S33860]] (c) the constraints are $\sum_{k:\theta(\lambda_k)\ne0}x_k\
 
 - 2026-11-22 created in round 52 (wave 4) by line 41; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/49-referee-41.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

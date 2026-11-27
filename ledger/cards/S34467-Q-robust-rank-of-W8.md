@@ -4,7 +4,7 @@ aliases: [S34467]
 kind: question
 title: Q - is chi^(2)(W_8) = 6? A yes gives lambda^(2) <= 3/4
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S33862, S34460]
@@ -33,3 +33,4 @@ Known $\chi^{(2)}(W_8)\in\{6,7\}$: the lower bound is [[S34462]], the upper boun
 
 - 2026-11-22 created in round 52 by line 59.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

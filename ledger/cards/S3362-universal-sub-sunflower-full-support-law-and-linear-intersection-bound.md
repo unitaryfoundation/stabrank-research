@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-21]
 referees: []
-tags: [dicke, sub-sunflower, full-support-law, linear-intersection-bound, free-cone-dichotomy, round32]
+tags: [Dicke, sub-sunflower, full-support-law, linear-intersection-bound, free-cone-dichotomy, round32]
 superseded_by: S3704
 statement_sha: 0d2d92219f37dc5b
 ---

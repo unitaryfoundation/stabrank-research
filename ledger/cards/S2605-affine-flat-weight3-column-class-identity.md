@@ -14,7 +14,7 @@ related: [S0351, S2149, S2240, S2606]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-4, scripts/round31_argon_audit.py]
 referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
-tags: [dicke, layer-3, affine-flat, column-multiplicity, hypergraph]
+tags: [Dicke, layer-3, affine-flat, column-multiplicity, hypergraph]
 statement_sha: f716fab46a192d92
 ---
 

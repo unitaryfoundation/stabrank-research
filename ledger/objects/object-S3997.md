@@ -16,9 +16,9 @@ Write $M_{\mathrm{del}} := \sum_{i=0}^R |D_i|$, and when $n_R > T_*$, $s_{\mathr
 
 ## Refereed (3)
 
-- [[S3998-cascade-exactness-and-deletion-banking|S3998]] **refereed** Cascade exactness and deletion banking above the threshold (theorem)
-- [[S3999-terminal-free-cone-depletion-and-adaptive-ratio-law|S3999]] **refereed** Terminal free-cone depletion and adaptive ratio law for the subcube cascade (theorem)
-- [[S4047-terminal-subcube-rank-inequality-with-the-full-sector-paid|S4047]] **refereed** Terminal-subcube rank inequality for the adaptive cascade with the full-support sector paid (theorem, priority high)
+- [[S3998-cascade-exactness-and-deletion-banking|S3998]] **refereed** Cascade exactness and deletion banking above the threshold (theorem, priority archived)
+- [[S3999-terminal-free-cone-depletion-and-adaptive-ratio-law|S3999]] **refereed** Terminal free-cone depletion and adaptive ratio law for the subcube cascade (theorem, priority archived)
+- [[S4047-terminal-subcube-rank-inequality-with-the-full-sector-paid|S4047]] **refereed** Terminal-subcube rank inequality for the adaptive cascade with the full-support sector paid (theorem, priority archived)
 
 ## Refuted: do not state these again (1)
 

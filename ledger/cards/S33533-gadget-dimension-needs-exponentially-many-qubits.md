@@ -4,7 +4,7 @@ aliases: [S33533]
 kind: proposition
 title: gadgets - an (a,b,D)-gadget with D >= 7 has a > 2^(D/2); a gadget with all terms on one support has D <= 4, with D = 4 only at (a,b) = (5,1) with two terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33001, S33530, S33532]
@@ -14,7 +14,7 @@ related: [S33000, S33003, S33004, S4522]
 proofs: [attacks/round52-first-rungs/30-adaptive-w-stability.md]
 referees: [attacks/round52-first-rungs/35-referee-30.md]
 superseded_by:
-tags: [W-state, gadget, norm-based, structure]
+tags: [W-state, gadget, NORM-BASED, structure]
 lean:
 statement_sha: 5d4d81e851113bd5
 ---
@@ -35,3 +35,4 @@ Corollary 5 of the route file. The case $H=1$ of [[S33001]] (gadget terms plus t
 
 - 2026-11-22 created in round 52 (wave 3) by line 30.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/35-referee-30.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

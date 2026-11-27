@@ -4,7 +4,7 @@ aliases: [S3740]
 kind: proposition
 title: Rank of the difference of Walsh bilinear forms with the radical terms t_1(B) + t_2(B)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3507, S3510]
@@ -40,3 +40,4 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3740.
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3511.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R04.md`): Correct. Dimension count gives $\tilde d_1-d_{12}\le t_{0,2}+t_2(B)$ and its mirror; S3510 rederived by hand for $W=\widetilde U_1\cap\widetilde U_2$; restriction cannot raise rank; every complement is non-degenerate. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

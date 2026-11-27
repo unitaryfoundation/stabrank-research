@@ -4,7 +4,7 @@ aliases: [S36375]
 kind: theorem
 title: Conj - second layer slope five quarters - liminf chi(D^n_2)/n >= 5/4 and liminf gamma(m,m)/m >= 5/2
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0301, S37385]
@@ -38,3 +38,4 @@ Settled 2026-11-24 by [[S37385]]: both ratios tend to infinity, since $m^{1/5}\,
 - 2026-11-22 created in round 54 (wave 3) by line 18.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
 - 2026-11-24 closed: follows from [[S37385]] (`attacks/round56-milestone/corollaries-of-the-milestone.md`, Corollary 4). Kind changed from conjecture to theorem, status proved, `uses` += S37385, tag `conjecture` removed, NORM-BASED added (inherited from S37385). Not refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

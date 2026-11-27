@@ -4,7 +4,7 @@ aliases: [S37740]
 kind: theorem
 title: bootstrap inequality - chi(W_a (x) Phi)^2 times (Lambda(chi) + log a) log a is at least a^2 chi(Phi)/44, from block reach fed by chi(Phi) and cheap clusters (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0030, S35821, S36372, S36660, S37384]
@@ -36,3 +36,4 @@ Theorem E of round 56 (S37385) with $W_b$ replaced by an arbitrary $\Phi$. Desce
 
 - 2026-11-23 created in round 57 by line 03.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

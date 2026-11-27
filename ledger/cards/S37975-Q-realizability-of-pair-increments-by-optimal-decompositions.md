@@ -4,7 +4,7 @@ aliases: [S37975]
 kind: question
 title: Q realizability R(kappa) - does some optimal decomposition of W_m (x) W_m (x) W_c have pair-contraction drop at least kappa (chi(phi_c) - chi(phi_(c-2)))? the exact content ESM adds to the two-step increment law
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37970]
@@ -38,3 +38,4 @@ Restatement check. Not a statement that finishes: it holds trivially at a stage 
 
 - 2026-11-23 created in round 57 by line 10 (exchange and sharing).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

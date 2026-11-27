@@ -4,7 +4,7 @@ aliases: [S3862]
 kind: theorem
 title: point-anchored Grassmannian escape bound on a flat through an in-layer cell point
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2620, S2621, S2780, S3760, S3860, S4090]
@@ -40,3 +40,4 @@ With $F\cap U_{\le T_*}=\emptyset$ the set $B$ is $F\cap\mathrm{Ov}_{|T|+1}(H)$.
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2980(3).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R12.md`): Correct. Support off $B$ lies in $\Omega_T^\circ$; Reed-Muller gives the first term; S2780(3) or $W=F$ at $d=d_0$ gives a clean $d_0$-flat, contradicting the definition of $d_0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

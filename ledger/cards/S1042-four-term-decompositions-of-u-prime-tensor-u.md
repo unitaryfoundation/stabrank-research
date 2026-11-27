@@ -4,7 +4,7 @@ aliases: [S1042]
 kind: computation
 title: complete lists - 589 orbits (77876) of 4-dim stabilizer spans containing u' tensor u' (168 orbits with a full 4-term decomposition), and the 11208 four-term decompositions of u' tensor u
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0373, S0580, S0583, S1044]
@@ -35,3 +35,4 @@ The bottleneck of [[S0588]] (round 28 route 03 §4). By [[S0373]] (1),(2) every 
 
 - 2026-10-10 created in round 29 by route 22.
 - 2026-10-10 refereed Correct by round 29 route 49 (`attacks/round29-depth/49-referee-22.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

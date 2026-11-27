@@ -14,7 +14,7 @@ author: round31-argon-23
 uses: [S2740, S2741, S2742]
 related: [S2743, S2744, S2745]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, scripts/r31_23_lower_shells_check.py, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, computation, z4-quadratic-phase, lower-shell-pinning, degree-2-incidence, round31]
+tags: [Dicke, computation, z4-quadratic-phase, lower-shell-pinning, degree-2-incidence, round31]
 superseded_by: S4135
 statement_sha: 385f769f6c5a1b3a
 ---

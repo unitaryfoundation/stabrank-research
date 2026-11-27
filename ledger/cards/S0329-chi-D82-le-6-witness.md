@@ -4,6 +4,7 @@ aliases: [S0329]
 kind: theorem
 title: chi(D^8_2) <= 6: a six-term decomposition of delta_{8,2}
 status: refereed
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004]
@@ -37,3 +38,4 @@ Lean module now at `lean/Dicke/DickeD82Rank6.lean`; table `lean/status.json`.
 
 - 2026-10-02 card created from Note 5 of the Dicke series; status `refereed` on the strength of the Lean kernel check.
 - 2026-10-05 `lean:` field added (proved); Lean pointers moved from `attacks/dicke-program/pipelines/lean/` to `lean/`, the modules' tracked home since 2026-10-05.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4561]
 kind: lemma
 title: Gram matrix averages over a partition - adding independent variables to a list never lowers lambda_min, Schur for phases
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: []
@@ -37,3 +37,4 @@ Clause (2) is Schur's inequality for the Hadamard product of Gram matrices: extr
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U05.md`): Minor. Clause (2) is Schur. Clause (1) holds for $v\ne0$; at $v=0$ the displayed $1/0$ must be read as $+\infty$. Nothing else needed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

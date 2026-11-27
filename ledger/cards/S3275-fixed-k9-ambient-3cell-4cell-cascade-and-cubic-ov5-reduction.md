@@ -6,7 +6,7 @@ status: deprecated
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, k9, ambient-subflat, zero-dilution, 4-cells, cubic-rank, ov5-reduction]
+tags: [Dicke, k-9, ambient-subflat, zero-dilution, 4-cells, cubic-rank, ov5-reduction]
 uses: [S0620, S2944, S3260, S3267, S3621, S3623, S3626]
 related: [S0023, S0045, S0622, S3625]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]

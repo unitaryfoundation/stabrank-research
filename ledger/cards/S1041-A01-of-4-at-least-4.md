@@ -4,7 +4,7 @@ aliases: [S1041]
 kind: theorem
 title: A_01(4) >= 4 - the 0/1 exchange exponent reaches the best known lower bound for A(4)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0581, S0585, S1040]
@@ -35,3 +35,4 @@ Advances the first open value in the comparison of $A_{01}$ with $A$ ([[S0386]],
 
 - 2026-10-10 created in round 29 by route 22.
 - 2026-10-10 refereed Correct by round 29 route 49 (`attacks/round29-depth/49-referee-22.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

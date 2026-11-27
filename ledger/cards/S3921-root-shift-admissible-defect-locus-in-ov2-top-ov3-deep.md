@@ -4,7 +4,7 @@ aliases: [S3921]
 kind: theorem
 title: Component root shift is admissible and every admissible defect locus lies in Ov2(H_top) and Ov3(H_deep)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2400, S3920]
@@ -44,3 +44,4 @@ The route's exclusion list follows: this inclusion, S2400(1), S2401(1) for equi-
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3080 (web and defect locus).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. Components have constant depth (S2342(2)); (a)-(c) follow from S2342(3); clause 2 follows from S2400(1) parity and 2-cell cancellation. Every step redone. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

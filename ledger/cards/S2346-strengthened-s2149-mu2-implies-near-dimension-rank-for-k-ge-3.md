@@ -12,7 +12,7 @@ concludes: [S0622, S0023]
 related: [S4062, S4063]
 proofs: [attacks/round31-argon/03-dicke-code-merging-multiplicity.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke-state, stabilizer-rank, conditional-reduction, S2149, near-dimension-bound]
+tags: [dicke-state, stabilizer-rank, conditional-reduction, s2149, near-dimension-bound]
 superseded_by: S4062
 statement_sha: b2b19403a57908a5
 ---

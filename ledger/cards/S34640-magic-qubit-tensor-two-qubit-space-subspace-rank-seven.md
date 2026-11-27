@@ -4,7 +4,7 @@ aliases: [S34640]
 kind: lemma
 title: chi_sub of (|0> + 2|1>) tensor C^4 is 7 with an explicit family, chi_sub(phi tensor C^2) = 4 for qubits with trivial Clifford stabilizer, and chi_sub(W_3 tensor C^4) >= 7
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33460, S34430]
@@ -35,3 +35,4 @@ Use: in the reduced form of $\tau_3(4)$, $\Pi_{X^{111}}$ maps the pencil isomorp
 
 - 2026-11-22 created in round 52 by line 65.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/72-referee-65.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

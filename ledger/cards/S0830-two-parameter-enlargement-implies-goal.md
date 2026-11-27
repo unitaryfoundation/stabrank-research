@@ -4,7 +4,7 @@ aliases: [S0830]
 kind: theorem
 title: a positive answer to S0829 (enlargement law with a + 2b < 1, any C) implies the goal S0023
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0100, S0101, S0740, S0629]
@@ -36,3 +36,4 @@ If the goal fails, [[S0629]] gives infinitely many $n$ with $M=\chi(D^n_k)<(4n)^
 - 2026-10-10 refereed Correct by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 10): choice of $T$ against S0740's threshold, $K\le(4n)^{C(3+\epsilon)}$, order of quantifiers ($\epsilon$, then $k$, using the uniformity of S0629) re-derived; the enlargement dimension enters only through $K$ and is beaten by the layer exponent. `uses` + S0101. Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Correct. $T=\lceil\frac k2(e+3)\rceil+a_N$ meets the S0740 threshold, $K\le(4n)^{C(3+\epsilon)}$, and the order $\epsilon$, $k$, $n$ is legal because S0629 is uniform in $k$. |
 - 2026-10-30 Referee N40: the proof is a contradiction through S0629; no separate transfer is invoked. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S4503]
 kind: theorem
 title: One symmetric matrix B_0 gives chi up to the factor C(n+3,3) - n for every permutation-invariant target
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S2321, S2322, S4260]
@@ -39,3 +39,4 @@ Use: $\chi_{\mathrm{fs}}(F_{B_0,k})\ge n^{5+\epsilon}$ for one fixed sequence $B
 
 - 2026-10-31 created in round 39 by agent L06.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T11.md`): Correct. $T_n$ count, orbit uniformity, $D_{B_\pi}=P_\pi D_{B_0}P_\pi^{-1}$, invariance and both Markov constants rechecked; $n=1,2$ checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

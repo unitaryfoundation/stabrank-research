@@ -4,7 +4,7 @@ aliases: [S39750]
 kind: lemma
 title: marginal pricing lemma - for any decomposition of phi (x) Psi, fs(phi) is at most twice the sum of Q(codim of the C-marginal) over the terms; for W_m with odd marginals the sum is at least fs(W_m)/4, twist-free and base-uniform
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S2306, S2321, S4483, S39400, S39442, S39601]
@@ -44,3 +44,4 @@ Novelty: elementary from S39442 and S4483; round 51 `23-codimension-ladder.md` Â
 
 - 2026-11-23 created in round 60 by referee 11 (of referee 06's cards).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

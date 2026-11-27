@@ -4,7 +4,7 @@ aliases: [S1641]
 kind: theorem
 title: flat-layer stability - a d-flat with eps binom(d,k) layer points is invariant under a Young group with fewer than 6k^2/eps big blocks carrying a quarter of its layer mass
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S1640, S4171]
@@ -34,3 +34,4 @@ Route file Theorem 1.2; checks as in [[S1640]].
 - 2026-10-10 refereed Correct by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`): every step re-derived ($\delta\le1$, $\frac\epsilon2-\frac\epsilon4$, codimension, $\sigma\ge\epsilon d/(k^2-k+4)$, slightly better than stated). Status set to refereed.
 - 2026-10-30 Lemma 2.1, every $k$, is S4171(1); attacks/round36-referee/Y1-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N53.md`): Correct. Every clause follows from the split plus S1640(a); $\delta\le1$ and $\sigma(A)\ge\epsilon d/(k^2+4)$, unwritten in the route, each check in two lines. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

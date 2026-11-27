@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-6]
 referees: []
-tags: [dicke, round31, subcube-self-reduction, even-swap-contraction, odd-k, directional-derivative]
+tags: [Dicke, round31, subcube-self-reduction, even-swap-contraction, odd-k, directional-derivative]
 superseded_by: S4001
 statement_sha: b8e37b1d0e2f4fd6
 ---

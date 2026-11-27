@@ -4,7 +4,7 @@ aliases: [S34342]
 kind: lemma
 title: window lemma at layer 2 in the singleton class - a term with mu singly covered pairs forces rho(mu) cleaners, rho the single-hull cleaning number; dichotomy |T| >= min(1 + rho(eps n), 2(n-1)/(1+2 eps))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S33892]
@@ -37,3 +37,4 @@ Pull back along $\iota(y)=\sum_jy_jp_j$ (the pairs are disjoint, so $|\iota(y)|=
 
 - 2026-11-22 created in round 52 by line 55.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). open card S33894 moved from uses to related; refereed by attacks/round52-first-rungs/61-referee-55.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

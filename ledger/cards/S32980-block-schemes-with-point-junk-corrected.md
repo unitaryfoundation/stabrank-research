@@ -4,7 +4,7 @@ aliases: [S32980]
 kind: proposition
 title: block schemes with point junk, corrected - chi(psi_{3,c} + J) <= t with J on j strings gives gamma(3,cl) <= lt + j ceil(l/2) and lambda(3) <= (t + j/2)/c; only t >= gamma(3,c) - chi(J) holds
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0301, S0350]
@@ -35,3 +35,4 @@ The wrong lower bound had excluded live candidates. An optimal decomposition of 
 
 - 2026-11-21 created in round 52 by referee line 08, correcting [[S32895]] (line 04, Proposition 10).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

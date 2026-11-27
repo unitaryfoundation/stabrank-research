@@ -4,7 +4,7 @@ aliases: [S0625]
 kind: theorem
 title: (W) at layer k - one threshold T <= n^(1-2/k-eps'), one rank-attaining decomposition with off-U depth <= (2/k)(T+1-a_N)-3, implies chi(D^n_k) >= n^(2+eps), eps < k eps'
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0041, S0100, S0101, S0621, S4234]
@@ -36,3 +36,4 @@ General-$k$ form of [[S0111]] (which is $k=5$, range $n^{3/5-\epsilon'}$, factor
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §2, §5: Lemma 10.0(b) (odd denominators cleared by a unit), Thm 10.1(1) and Cor 10.2 re-derived at general $k$; the choice $\epsilon'=\frac12\min(\delta,1-\frac2k)$ satisfies $0<\epsilon'<\min(\delta,1-\frac2k)$). Status set to refereed.
 - 2026-10-31 Takes Lemma 10.0(b) and Cor 10.2 at general $k$, S4234 clauses 1 and 3; attacks/round36-referee/Y7-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

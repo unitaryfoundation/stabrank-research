@@ -4,7 +4,7 @@ aliases: [S1646]
 kind: computation
 title: every piece of every known layer witness for n <= 10 is phase-invariant under a Young group with a block of size >= d-1; layer-carrying pieces have sigma >= d-1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S0726, S0765, S1640]
@@ -32,3 +32,4 @@ Ground truth for route 02's stability theory: the pieces of optimal and near-opt
 
 - 2026-10-10 created in round 30 by route 02.
 - 2026-10-10 refereed Correct by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`): both commands re-run on the laptop; every number in (1) to (4) matches the printed table (18 cells = 16 Lean witnesses including both $W_5$ ones, plus $(9,2)$, $(10,2)$; $J_1$, $J_2$ as in [[S0765]]'s referee). Description sentence added on transpositions outside swap classes. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

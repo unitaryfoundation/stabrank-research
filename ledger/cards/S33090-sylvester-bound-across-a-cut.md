@@ -4,7 +4,7 @@ aliases: [S33090]
 kind: theorem
 title: Sylvester bound across a cut - the Schmidt ranks of the terms of any decomposition sum to at least chi(Col_A) + chi(Col_B) - SR(psi)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001]
@@ -34,3 +34,4 @@ Proof: write $\psi=\sum c_ss$ with all $c_s\ne0$; for each term choose $\mathrm{
 
 - 2026-11-21 created in round 52 (wave 2) by line 12.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/21-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

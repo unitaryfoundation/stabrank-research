@@ -4,7 +4,7 @@ aliases: [S39260]
 kind: theorem
 title: tower growth is uniform in the base below m^(4/3) - chi(W_m (x) Psi) >= (1+delta) chi(Psi) for every Psi with chi(Psi) <= m^(4/3) 2^(-C sqrt(log m))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38760]
@@ -14,7 +14,7 @@ related: [S37700, S38190, S38721, S39261, S39265]
 proofs: [attacks/round59-bk-star/18-uniformity-in-Psi.md]
 referees: [attacks/round59-bk-star/20-referee-18.md]
 superseded_by:
-tags: [W-tower, uniformity, descent, norm-based]
+tags: [W-tower, uniformity, descent, NORM-BASED]
 lean:
 statement_sha: bd8a668f269d0457
 ---
@@ -48,3 +48,4 @@ NORM-BASED: Theorem CC ([[S37384]]), Lemma Q ([[S36820]]), [[S2303]](2), all thr
 
 - 2026-11-23 created in round 59 by line 18 (uniformity in Psi).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/20-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

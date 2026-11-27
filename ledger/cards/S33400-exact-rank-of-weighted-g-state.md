@@ -4,7 +4,7 @@ aliases: [S33400]
 kind: proposition
 title: exact rank of gamma delta_0 + 1_{E_n} for every gamma - ceil(n/2), floor(n/2)+1 on the fourth roots of unity, ceil(n/2)+1 otherwise
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0031, S33310]
@@ -33,3 +33,4 @@ Sharpens [[S33310]], whose bound $\lfloor n/2\rfloor+1$ is attained only on the 
 
 - 2026-11-21 created in round 52 (wave 2b) by referee line 24, as a fix to [[S33310]] and [[S33311]].
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

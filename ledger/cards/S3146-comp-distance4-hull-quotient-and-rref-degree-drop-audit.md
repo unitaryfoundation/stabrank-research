@@ -11,7 +11,7 @@ round: attacks/round31-argon
 uses: [S2820, S2821, S3142, S3751, S3752, S3958, S3959, S3961, S3962, S3964, S3965]
 related: [S0351, S2709, S2766, S2827, S3144, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-tags: [dicke, computation, layer-hull, distance-4-code, steiner-system, rref-bound]
+tags: [Dicke, computation, layer-hull, distance-4-code, steiner-system, rref-bound]
 statement_sha: 94d37326e3c18a98
 ---
 

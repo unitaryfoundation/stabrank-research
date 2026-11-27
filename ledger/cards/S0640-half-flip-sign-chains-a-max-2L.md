@@ -4,7 +4,7 @@ aliases: [S0640]
 kind: computation
 title: half-flip sign chains with L+1 levels have exact a_max = 2L at dim 4L+2 for L <= 9; A(22) >= 10 refutes S0426
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0392, S0562]
@@ -39,3 +39,4 @@ Half-flip chains: base $\mathbb F_2^m$, $m\ge L+2$; at level $0$ the quadratic i
 - 2026-10-10 created in round 29 by route 02.
 - 2026-10-10 refereed Correct after fixes by round 29 route 15 (`attacks/round29-depth/15-referee-02.md`): every $L=1,\dots,9$ re-computed with independent code `scripts/r29_15_ref.py` (own atoms, direction-method flat enumeration checked against brute force over all flats of $\mathbb F_2^n$ for $n\le8$, own closure search for $m\ge9$, own exact $\mu_4$ solver and Clifford test, own Smith form over $R$; $32$ chains, all $a_{\max}=2L$, Definition 2.3 verified from the pieces). Fixes: finiteness and the $T^0$ caveat recorded in the Description, seed added to the Evidence command, scripts added to `proofs`.
 - 2026-10-10 coordinator: the referee's precise wording put into the Statement before the first build.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -14,7 +14,7 @@ related: [S3182, S2726]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-3, attacks/round35-repair/W2-K-note.md#sec-2]
 referees: [attacks/round37-referee/referee-R07.md]
 superseded_by:
-tags: [dicke, shifted-cone, overlap-decomposition, double-counting, round35]
+tags: [Dicke, shifted-cone, overlap-decomposition, double-counting, round35]
 statement_sha: 313985450a016e93
 ---
 

@@ -4,7 +4,7 @@ aliases: [S3849]
 kind: theorem
 title: Extinction of tiered (2+...+2+1) and (2+...+2+1+1) deep cells at bottom gap at least 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2240, S2342, S2952]
@@ -35,3 +35,4 @@ Proof: `attacks/round35-repair/W2-D-note.md#sec-4`. Counterexample: `attacks/rou
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2953.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Correct. Tier step at gap $\ge2$ and bottom gap $\ge3$ gives anti-alignment on every pair; then $B$ alone has exact valuation $-e_{2m+1}<-e_{\mathrm{sh}}$, contradicting S2240(1). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

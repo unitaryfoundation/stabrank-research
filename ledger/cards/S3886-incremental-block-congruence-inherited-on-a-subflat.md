@@ -4,7 +4,7 @@ aliases: [S3886]
 kind: theorem
 title: Incremental block congruences inherited on a subflat give slicing for block rank at most 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0047, S0100, S2342, S2880, S3881, S3797, S4170, S4220]
@@ -14,7 +14,7 @@ related: [S3027, S3024, S3885]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-3, attacks/round35-repair/W2-F-note.md#sec-1]
 referees: [attacks/round36-referee/referee-N78.md]
 superseded_by:
-tags: [round35, dicke, telescoping-tree, outer-coset-inheritance, incremental-block]
+tags: [round35, Dicke, telescoping-tree, outer-coset-inheritance, incremental-block]
 lean:
 statement_sha: bb2619b627ea77b4
 ---
@@ -46,3 +46,4 @@ Proof: the congruence restricts, and restriction does not raise rank. Each block
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N78.md`): Correct. Restriction and additivity give the congruence; blocks expand exactly on $F_v$ into kind (A) rays (two ratio values, or route 05 case (c), codimension $\le1$); Lemma 1.1 closes with no accumulation in $p$. |
 - 2026-10-31 Per attacks/round36-referee/referee-N78.md, S0001 is listed and never invoked; the softer suggestions on S3881 and S3783 are not part of this edit.
 - 2026-10-31 Edge S0183 re-pointed to S4220: a block of rank 3 needs depth at most 2 on rays of codimension at most 2; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

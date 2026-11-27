@@ -4,7 +4,7 @@ aliases: [S38607]
 kind: theorem
 title: Code-skeleton law - for a stabilizer span V containing W_m tensor Psi and independent v_l in V, dim V >= (1 - 40/m) chi(Psi) + sum_l Pr[sigma orthogonal to the C-marginal space of v_l]; code marginals count p(s) as stabilizer terms do; closed Pauli-partner classes count one third per term
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38820, S38331, S38500, S38334]
@@ -39,3 +39,4 @@ Meaning. Theorem RB (S38332) is the case "the $v_l$ are the terms". Any basis of
 
 - 2026-11-23 created in round 59 by line 01.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/07-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

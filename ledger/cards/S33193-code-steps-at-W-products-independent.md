@@ -4,7 +4,7 @@ aliases: [S33193]
 kind: proposition
 title: code steps at W_a x W_b, corrected - independent R-side X-parts of distance 2 give gamma(a,b) >= gamma(a,b-m) + k; at a = 3, rate above 5/6 fails for infinitely many b
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0301, S0350, S33190]
@@ -33,3 +33,4 @@ Corrects [[S33098]], whose condition ("every nonzero vector of the span") allows
 
 - 2026-11-21 created in round 52 (wave 2) by referee line 21 as the corrected form of [[S33098]] (proposed: S33098 status refuted, `superseded_by: S33193`).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

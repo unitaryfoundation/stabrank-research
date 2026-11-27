@@ -4,7 +4,7 @@ aliases: [S0720]
 kind: theorem
 title: e_min(1_{Lambda_2}) = 0 on F_2^4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S4201]
@@ -34,3 +34,4 @@ Route file Section 3 (Computed 3.1, Proved 3.2); `uv run --with numpy python scr
 - 2026-10-10 created in round 29 by route 06.
 - 2026-10-30 Round 36: S0349 refuted for dropping $k\le n/2$; the equality at $(4,2)$ used here stands in S4201. See attacks/round36-referee/Y4-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R14.md`): Correct. The even subspace minus $\{0,\mathbf 1\}$ is exactly the six weight-2 points. Coefficients $\pm1$, $\chi=2$ by S4201, so depth $0$ in a rank-attaining span. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

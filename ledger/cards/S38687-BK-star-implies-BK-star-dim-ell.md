@@ -4,7 +4,7 @@ aliases: [S38687]
 kind: theorem
 title: Conj BK* (S38501) with constants delta', epsilon, m_0 implies Conj BK*_dim,ell (S38685) with the same delta', epsilon, every theta in [0, epsilon/2), and m_0' = max(m_0, ceil(2(1 + delta))) - the multi-block kernel form is the weaker target
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -42,3 +42,4 @@ The proof uses BK$^*$ only through the kernel consequence and the growth it impl
 
 - 2026-11-23 created in round 59 by line 03.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/06-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

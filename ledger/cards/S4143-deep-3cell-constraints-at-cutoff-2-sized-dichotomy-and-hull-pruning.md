@@ -4,7 +4,7 @@ aliases: [S4143]
 kind: theorem
 title: Seven constraints on deep 3-cells of the cutoff-2 discrepancy locus, with sized symplectic dichotomy and hull pruning
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0004, S2342, S2620, S2621, S2681, S2682, S2820, S2821, S2824, S2840, S2841, S2880, S4080, S4147, S4151, S4153, S4156, S4141]
@@ -14,7 +14,7 @@ related: [S3222, S2643, S2687, S2844, S2862, S4142, S4141, S2149]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N10.md, attacks/round36-referee/Z7-note.md#s4143]
 referees: [attacks/round36-referee/referee-N89.md]
 superseded_by:
-tags: [round36, dicke, deep-3cells, component-collapse, layer-hull, successor]
+tags: [round36, Dicke, deep-3cells, component-collapse, layer-hull, successor]
 lean:
 statement_sha: 615f809361f70999
 ---
@@ -58,3 +58,4 @@ No slicing inequality is stated here. The exchange at cutoff $2$ closes only at 
 - 2026-10-30 attacks/round36-referee/Z7-report.md: successor of S3222.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N89.md`): Minor. All seven clauses hold. Clause 3 at $\delta=1$ cites S2681(4), sealed only for constant $\ell_{12}$ on $A_{123}$; the lock is pointwise, so S4141(2)(a) repairs it. Clause 1's edge cases rechecked. |
 - 2026-10-31 Per attacks/round36-referee/referee-N89.md, clause 2(a) of S4141 is invoked for clause 3.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S38015]
 kind: proposition
 title: spread decompositions at every layer - W_m^(x)k, m = 2^r, in (m/2)^k disjoint product terms with every single-block Pauli projector dropping at most (m/2)^(k-2); product-type optimal decompositions at layer k have a move killing m^(k-2)/2^(k+2); the universal-sharing barrier is a layer <= 3 phenomenon
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0337, S37940]
@@ -40,3 +40,4 @@ Meaning for layer induction. If products are optimal, universal sharing laws at 
 
 - 2026-11-23 created in round 57 by line 11 (layer induction).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/16-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3930]
 kind: lemma
 title: Hulls of the two odd branches of a gap-one 3-cell are disjoint, separated by the parity of the third phase
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2680, S3920, S3927]
@@ -41,3 +41,4 @@ Proof. Set $e_3=e_{l_3}$. Then $\varpi^{e_3}(c_{l_1}+ic_{l_2})\equiv1$ and $\var
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3087 clause 2.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. The congruence mod $\varpi^2$ holds at $e_3=e_{\mathrm{cut}}+2$, and the parity of $\tau_{l_3}\overline{\tau_{l_1}}$ separates branches and hulls. S3923 is cited but not listed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

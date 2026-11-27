@@ -4,7 +4,7 @@ aliases: [S3126]
 kind: computation
 title: "Capped verification of the sunflower-to-Lambda1 isomorphism, non-zero syndrome column-rank law, and tripartite coverage bounds"
 status: proved
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ concludes: []
 related: [S3122, S3124, S3125]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#sec-7, scripts/r31_42_sunflower_collapse_check.py]
 referees: []
-tags: [dicke, computation, sunflower-subflat, syndrome-rank, tripartite-bound, round31]
+tags: [Dicke, computation, sunflower-subflat, syndrome-rank, tripartite-bound, round31]
 statement_sha: 35447acc19de0da9
 ---
 
@@ -40,3 +40,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R17.md`): Overclaimed. Script runs 4200 matrices, not 7200; never computes a rank, only codim $\ge2$; random weight-3 assert vacuous; no second pair anywhere. Clause 1 is tested. Output pasted in route section 7, no log. |
 - 2026-10-30 attacks/round35-repair/W2-I-report.md: computation, keeps its History note; re-pointed because deprecation of S3120, S3121, S3123 would taint it.
 - 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

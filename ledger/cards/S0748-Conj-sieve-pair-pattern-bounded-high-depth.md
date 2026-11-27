@@ -4,7 +4,7 @@ aliases: [S0748]
 kind: conjecture
 title: sieve-pair pattern - the layer has a decomposition with chi^C pieces whose pieces of dimension > C log n all have valuation >= -2
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004, S0041, S0100]
@@ -34,3 +34,4 @@ By [[S0740]] it implies the goal ([[S0749]]). So it is at least as strong as the
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): threshold remark corrected ($T_0>n$ for $n\le10$, not $T_0\ge11$); S0727 added to related.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

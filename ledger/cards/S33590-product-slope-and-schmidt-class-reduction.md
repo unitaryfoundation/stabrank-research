@@ -4,7 +4,7 @@ aliases: [S33590]
 kind: proposition
 title: product rank of W_a (x) W_b - symmetric, monotone, subadditive; the product slope lambda_0(a) exists; Q18 at j = 0 iff lambda_0(a) >= c a; Schmidt rank <= 2^j costs at most a factor 2^j
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0301, S0030, S0317, S0319, S0373, S32941, S33372]
@@ -33,3 +33,4 @@ Line 32, Lemma 1. Restriction of a qubit to $|0\rangle$ and the odd projectors a
 
 - 2026-11-22 created in round 52 (wave 3) by line 32.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/37-referee-32.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

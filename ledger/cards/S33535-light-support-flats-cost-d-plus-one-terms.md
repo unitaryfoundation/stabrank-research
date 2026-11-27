@@ -4,7 +4,7 @@ aliases: [S33535]
 kind: theorem
 title: light flats - in a minimal decomposition of W_m a support flat of dimension d >= D_theta met by the other supports in at most 2^((1-theta)d) points carries at least d+1 terms; |S| >= m - |E cap U_R| + |R|
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S2303, S4103]
@@ -14,7 +14,7 @@ related: [S33230, S33122, S33316, S33531, S33532]
 proofs: [attacks/round52-first-rungs/30-adaptive-w-stability.md]
 referees: [attacks/round52-first-rungs/35-referee-30.md]
 superseded_by:
-tags: [W-state, stability, norm-based, uncertainty-principle]
+tags: [W-state, stability, NORM-BASED, uncertainty-principle]
 lean:
 statement_sha: 3a48c537145d183f
 ---
@@ -35,3 +35,4 @@ Lemma 8 and Theorem 9 of the route file. NORM-BASED. Off $E_m$ and off the other
 
 - 2026-11-22 created in round 52 (wave 3) by line 30.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/35-referee-30.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S38010]
 kind: theorem
 title: layer ladders - drop laws at successive layers of the W tower give chi(W_m^(x)k) >= B_k m^(beta_k) with beta_j = 1 + alpha beta_(j-1) (relative gain chi^alpha), beta + (k-k1) theta (gain m^theta), or 2 + eps (absolute gain m^(1+eps))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37941, S37820]
@@ -45,3 +45,4 @@ The ladder never avoids (c): if $\beta_k>2$ in (a) then $\alpha\beta_{k-1}>1$, s
 
 - 2026-11-23 created in round 57 by line 11 (layer induction).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/16-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

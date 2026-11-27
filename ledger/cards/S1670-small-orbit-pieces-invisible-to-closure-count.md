@@ -4,7 +4,7 @@ aliases: [S1670]
 kind: proposition
 title: obstruction - pieces of defect <= c contribute at most D_k(c+1) each (local) or nothing (global) to the 2-adic closure count, so a small-orbit piece in the top class carries no information
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S1120, S1663, S1664]
@@ -33,3 +33,4 @@ Route file Proposition 5.1 and Section 5 (obstruction items 1 to 4).
 
 - 2026-10-10 created in round 30 by route 03.
 - 2026-10-10 refereed by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 8): local/global dichotomy ([[S1664]](c), $m\ge n-c\ge3$), the exemption inequality against [[S1120]] and the depth threshold re-derived. Correct after a Statement fix made before the first build: old "Let $\mathbf 1_{\Lambda_k}=\sum_{l\le M}b_ls_l$ be an exact decomposition of depth $e$," new "Let $k\ge2$ and $\mathbf 1_{\Lambda_k}=\dots$" ([[S1120]] is for $k\ge2$). The Description's orbit reading uses the literature theorem of [[S1665]](b); the Statement does not. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

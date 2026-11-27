@@ -4,7 +4,7 @@ aliases: [S4518]
 kind: theorem
 title: Any ceil(n/2) phases have a common orthogonal phase, so fs(|0^n>) >= ceil(n/2) + 1 for complex phases
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4510, S2303]
@@ -37,3 +37,4 @@ Proof: choose independent $u_1,\dots,u_r$ with $u_i^T(\bar S_i+\bar S_j)u_j=0$ f
 
 - 2026-10-31 created in round 39 by agent L07.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T14.md`): Correct. Step 1 dimension count, symmetric compatibility of $\bar H$, radical translation and character choice all hold for $r\le\lceil n/2\rceil$. Worked $n=3$ examples by hand; $n=1,2$ equality confirmed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S1361]
 kind: proposition
 title: forced layer depth in adelic form - a cheap decomposition of 1_{Lambda_k} has a coefficient with |b|^2 <= 2^(-E) Odd(b)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0620, S1120, S1121]
@@ -37,3 +37,4 @@ By the product formula on $\mathbb Q(i)$, $-v_{1+i}(b)=\log_2\mathrm{Odd}(b)-\lo
 
 - 2026-10-10 created in round 29 by route 38.
 - 2026-10-10 refereed Correct after fixes by round 29 route 39 (`attacks/round29-depth/39-referee-38.md` §S1361: sign convention $|b|^2=2^{v(b)}\mathrm{Odd}(b)$, $E=\max_l\delta_l$, the display from [[S1120]] with uniform cap and [[S0620]]'s arithmetic re-derived; a rewriting, not a strengthening). Fixes before first build: Statement hypothesis $n\ge k$ added (old: "Let $k\ge2$, $N=\binom nk$, ..."; new: "Let $k\ge2$, $n\ge k$, $N=\binom nk$, ..."), as in S1120 and S0620; Description's Cramer remark restricted to independent pieces; S0100 added to `uses` ($v_{1+i}$). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S1309]
 kind: question
 title: growth of e_min_pi(t_n) - bounded, logarithmic in chi(T^n), or linear in n?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S1300, S1303, S1304, S1305, S1308]
@@ -35,3 +35,4 @@ Known: $e^{\min}_\pi(t_n)=0,0,3,0$ for $n=1,2,3,4$ (complete lists, [[S1305]]); 
 
 - 2026-10-10 created in round 29 by route 35.
 - 2026-10-10 checked by round 29 route 48 (`attacks/round29-depth/48-referee-35.md`): the Description's known values agree with the refereed S1304 to S1306 and S1308. A question, so status stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346, S2525]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: []
-tags: [dicke, telescoping-tree, outer-coset-inheritance, phantom-hub, incremental-block, round31]
+tags: [Dicke, telescoping-tree, outer-coset-inheritance, phantom-hub, incremental-block, round31]
 superseded_by: S3886
 statement_sha: 4a507dfaf2cac063
 ---

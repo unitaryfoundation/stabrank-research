@@ -4,7 +4,7 @@ aliases: [S40131]
 kind: proposition
 title: the certificate barriers S4455, S4476, S4517 are target-free - stabilizer certificates, Pauli elimination and Gauss covers prove at most order m^2 for fs(W_m) and fs_U(W_m), so they cannot prove FSW or GAIN
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S4455, S4476, S4517, S39941, S39601]
@@ -50,3 +50,4 @@ This answers the question line 02 left unchecked (report `02-direct-sum.md` §2)
 
 - 2026-11-23 created in round 61 by referee 06 (of line 02).
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/09-referee-referee-cards.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

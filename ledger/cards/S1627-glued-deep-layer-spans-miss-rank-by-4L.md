@@ -4,7 +4,7 @@ aliases: [S1627]
 kind: proposition
 title: the glued deep spans of the second layer have dimension exactly chi(D^(n-1)_2) + ceil((n-1)/2) + 4L, so they miss rank-attainment by at least 4L; parity-respecting versions exist (sketch)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0030, S0314, S0663, S1141, S1142]
@@ -40,3 +40,4 @@ Sketch (not part of the Statement): the parity condition of optimal decompositio
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct after fix by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): construction checked against [[S1142]] at $k=2$, direct sum, exact dimension, both ends of the range, depth. Frontmatter fix: [[S0663]] added to `uses` (the $4L+2$ chain pieces are independent because $M=4L+2$ is the chain span's dimension, which the exact count needs); [[S0316]] moved to `related` (used only by the Sketch). Statement unchanged. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

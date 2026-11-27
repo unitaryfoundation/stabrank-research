@@ -12,7 +12,7 @@ author: round31-argon-21
 uses: [S0001, S1640, S2560, S2561]
 related: [S0351, S2562, S2701, S2702, S2704, S2705]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
-tags: [dicke, third-layer, affine-flats, column-classes, free-subcube, exact-decomposition]
+tags: [Dicke, third-layer, affine-flats, column-classes, free-subcube, exact-decomposition]
 referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: 28f2a55d20f6490d
 ---

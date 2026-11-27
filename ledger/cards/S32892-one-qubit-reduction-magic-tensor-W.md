@@ -4,7 +4,7 @@ aliases: [S32892]
 kind: theorem
 title: one-qubit reduction - gamma(3,b) >= chi((|0> + 2|1>) tensor W_b); this rank has a slope in [1/2, lambda(3)] and is at most 2l + ceil(l/2) at b = 3l
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0030, S0301, S0319, S0350]
@@ -35,3 +35,4 @@ A Pauli projector of type (L) maps $W_3$ to a product of stabilizer states and t
 
 - 2026-11-21 created in round 52 by line 04 (adversary).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/08-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

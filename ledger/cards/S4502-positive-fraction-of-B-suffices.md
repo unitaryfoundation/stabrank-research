@@ -4,7 +4,7 @@ aliases: [S4502]
 kind: theorem
 title: A full-support lower bound on a positive fraction of B bounds chi; the median of fs over B is within a factor 4 of chi
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S2322, S4260, S4500]
@@ -39,3 +39,4 @@ With alt-universal families (S4501) the same holds with $3$ for $2$ and $6\chi(\
 
 - 2026-10-31 created in round 39 by agent L06.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T11.md`): Minor. Markov and median hold under every median convention. Description's check $\chi_{\mathrm{fs}}=2^{\dim\ker B}$ for $|+^n\rangle$ is false ($n=2$, $B=0$ gives $2$); repaired below. Statement unaffected. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

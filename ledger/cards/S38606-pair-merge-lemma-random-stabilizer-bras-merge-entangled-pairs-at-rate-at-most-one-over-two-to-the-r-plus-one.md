@@ -4,7 +4,7 @@ aliases: [S38606]
 kind: theorem
 title: Pair-merge lemma - a uniform stabilizer bra on the block maps two stabilizer states with different R-slice spaces to parallel nonzero states with probability at most 1/(2^min(r,r') + 1); Pauli partners (P tensor I) t merge with probability exactly (1 - p_t)/(2^r + 1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S38331, S38605]
@@ -40,3 +40,4 @@ Meaning. One pair at a time, merges under bra distributions fixed in advance liv
 
 - 2026-11-23 created in round 59 by line 01.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/07-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

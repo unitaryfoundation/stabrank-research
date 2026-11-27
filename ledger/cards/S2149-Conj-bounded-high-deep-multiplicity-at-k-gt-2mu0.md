@@ -4,7 +4,7 @@ aliases: [S2149]
 kind: conjecture
 title: "Bounded high-deep layer multiplicity at k greater than 2 mu0"
 status: stated
-priority: high
+priority: parked
 date: 2026-04-14
 round: attacks/round30-structure
 uses: [S0001, S0004, S0041, S2240, S2243]
@@ -14,7 +14,7 @@ related: [S0023, S0622, S0745, S1927, S2146, S2150, S2240, S2241, S2242, S2243, 
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#conj-51]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md]
 superseded_by: 
-tags: [dicke, conjecture, high-deep-web, layer-multiplicity, cell-pruning]
+tags: [Dicke, conjecture, high-deep-web, layer-multiplicity, cell-pruning]
 lean:
 statement_sha: 0020937053c1b8f9
 ---
@@ -42,3 +42,4 @@ Formulated and analyzed in `attacks/round30-structure/24-layer-cell-pruning.md` 
 - 2026-04-14 created in round 30 by Agent 3 (Route 24).
 - 2026-10-14 checked by round 30 route 29 (attacks/round30-structure/29-referee-24-layer-protrusion.md Section 1.3): clarified E_low = U_{<= T_*} and established deep 1-cell emptiness and 2-cell single-atom confinement in S2240-S2242.
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: the implication to S0622 is unproved. Layer multiplicity does not bound the Hilbert function of the overlap. S2150 is stated, S2346 withdrawn, S3221 re-pointed to S4063.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

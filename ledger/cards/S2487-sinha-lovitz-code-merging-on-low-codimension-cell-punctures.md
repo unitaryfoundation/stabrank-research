@@ -4,7 +4,7 @@ aliases: [S2487]
 kind: proposition
 title: Sinha-Lovitz code merging on low-codimension cell punctures
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0100, S2100, S2486]
@@ -41,3 +41,4 @@ Applies Sinha–Lovitz code merging and state clustering (arXiv:2610.06819 Lemma
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R10.md`): Minor. Clause 1 holds with $r_{j,l}$ the rank of the polar form of the $\mathbb Z_4$-valued phase $\overline{\tau_j}\tau_l$; $q_j$ is undefined, and I supply the Gauss sum. Clause 2 is Lemma 3.3's proof with $K=k_{\mathrm{low}}
 - 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,6 +4,7 @@ aliases: [S0321]
 kind: computation
 title: gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions
 status: proved
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0318]
@@ -30,3 +31,4 @@ Upper bound [[S0318]]; the exclusion of rank $2$ is an exact computation over th
 ## History
 
 - 2026-10-02 card created from Notes 6b and 6e of the Dicke series.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

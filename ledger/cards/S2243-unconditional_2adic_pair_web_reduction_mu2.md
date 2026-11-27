@@ -4,7 +4,7 @@ aliases: [S2243]
 kind: theorem
 title: "Unconditional Exact 2-Adic Pair-Web Reduction at mu_0 = 2 Off U_{<=T_*} U Ov_3(H_deep)"
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-14
 round: 30
 uses: [S0425, S2240]
@@ -38,3 +38,4 @@ Bypasses both the cell-closure log-depth conjecture `S1908` and the flawed downw
 ## History
 
 - 2026-10-30 Label only: the pair step is the $2\times2$ minor bound of S0425 on a sum that is not 0/1, so S2122 does not apply. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

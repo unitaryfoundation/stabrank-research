@@ -4,7 +4,7 @@ aliases: [S3695]
 kind: computation
 title: Exact contents of the round 32 route 05 verification script
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: []
@@ -46,3 +46,4 @@ Route section 7.3 records exit code 0 and peak RSS `0.00 GiB` for `uv run --with
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-05b, as successor of S3359.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

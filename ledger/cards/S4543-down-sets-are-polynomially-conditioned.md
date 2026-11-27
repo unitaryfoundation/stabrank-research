@@ -4,7 +4,7 @@ aliases: [S4543]
 kind: proposition
 title: Down-sets and restriction-closed complexes of product phases are polynomially conditioned as lists, lambda_min >= s^(-2) on down-sets
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S3505, S4464]
@@ -45,3 +45,4 @@ These hypotheses cannot be dropped at the level of the span: S4541 has letters $
 
 - 2026-10-31 created in round 40 by agent M01.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U01.md`): Correct. Triangular inversions, Frobenius bounds, Schur complement step and restriction counts rechecked. $\lvert m\rvert^2\le\frac12$ follows from S3505 at $J=[n]$; the last step of (1) is S4464(2) as sealed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S39909]
 kind: question
 title: Question BALL - is beta(n) = fs(radius-1 Hamming ball on n bits) equal to Q(n-1) for every n (true for n <= 5)? first open cases n = 6, 7, where Q first beats the tower
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S39900]
@@ -45,3 +45,4 @@ Restatement check.
 
 - 2026-11-23 created in round 61 by line 01.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

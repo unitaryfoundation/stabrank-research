@@ -4,7 +4,7 @@ aliases: [S3882]
 kind: theorem
 title: Subflat slicing inequality by relative-fibre characters for full-support rank at most 8
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0047, S0100, S0425, S2162, S2342, S2620, S2880, S3797, S4070, S4170, S4243]
@@ -14,7 +14,7 @@ related: [S3023, S3881, S3885]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-1, attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-3]
 referees: [attacks/round36-referee/referee-N32.md]
 superseded_by:
-tags: [round35, dicke, subflat-closure, relative-fibre, ax-mceliece]
+tags: [round35, Dicke, subflat-closure, relative-fibre, ax-mceliece]
 lean:
 statement_sha: b05e9b825ff8f3ef
 ---
@@ -48,3 +48,4 @@ This card replaces S3023(2b) as well. Clause (2b) used $a_{\max}$, which measure
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Minor. Closure, kinds (A), (B) and the S2880 transfer check at $k\ge3$. Sealed S0425, S2221(2) bound only $a_{\max}$; full-support rays come from their proofs. Repaired in Notes. |
 - 2026-10-30 $k\ge3$: its closure on $F$ needs only S4170(1); attacks/round36-referee/Y1-report.md.
 - 2026-10-31 Uses the rank-8 character form, now sealed in S4243(2), which is what attacks/round36-referee/referee-N32.md repaired; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

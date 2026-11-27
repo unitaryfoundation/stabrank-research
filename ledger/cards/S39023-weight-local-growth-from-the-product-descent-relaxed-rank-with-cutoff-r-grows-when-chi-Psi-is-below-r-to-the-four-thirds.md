@@ -4,7 +4,7 @@ aliases: [S39023]
 kind: theorem
 title: Weight-local growth from the product descent - the relaxed rank rho_r(m;Psi) is at least twice chi(Psi) whenever chi(Psi) is at most r^(4/3-eta) and r is large, so at j=1 the relaxed W-tower step grows already with identities kept up to weight m^(3/4+eta)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -38,3 +38,4 @@ Meaning. At $j=1$ ($\Psi=W_m$, $\chi=\lceil m/2\rceil$) the relaxed step grows w
 
 - 2026-11-23 created in round 59 by line 11.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/14-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

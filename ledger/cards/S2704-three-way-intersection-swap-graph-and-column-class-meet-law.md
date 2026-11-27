@@ -3,7 +3,7 @@ id: S2704
 aliases: [S2704]
 kind: lemma
 status: refereed
-priority: high
+priority: archived
 title: "Three-way intersection swap-graph, lower-shell, and column-class meet law on A_123"
 date: 2026-10-22
 created: 2026-10-22
@@ -12,7 +12,7 @@ author: round31-argon-21
 uses: [S0001, S1640, S2560, S2700, S2701, S2702, S2703, S4100]
 related: [S0351, S2149, S2567, S2705, S2708]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
-tags: [dicke, third-layer, three-way-intersection, column-classes, swap-graph, biclique]
+tags: [Dicke, third-layer, three-way-intersection, column-classes, swap-graph, biclique]
 referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: c8b2a3a18927c2c8
 ---
@@ -48,3 +48,4 @@ Proved in Lemma 4.1 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`. 
 - 2026-10-22: Created and proved by Agent 21 in Round 31 Wave 2.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R05.md`): Minor. Meet laws and dichotomy hold. The first term of the min for $N_3^{\mathrm{odd}}$ is not in the three results the route cites; S2561(2) at $r = 3$ gives it. |
 - 2026-10-30 Takes the graph $G_2(A)$ and its classification from S4100; the tail is not used. See attacks/round36-referee/Z3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

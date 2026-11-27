@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S0622, S0023, S3103, S3104]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
-tags: [dicke-layer, k-7, leader-pair-absorption, super-cubic]
+tags: [dicke-layer, k7, leader-pair-absorption, super-cubic]
 superseded_by: S3912
 statement_sha: e437f98f0d80a0cd
 ---

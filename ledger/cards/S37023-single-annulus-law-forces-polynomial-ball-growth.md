@@ -4,7 +4,7 @@ aliases: [S37023]
 kind: lemma
 title: single-annulus law forces polynomial ball growth - in a finite pseudometric space with a 1-Lipschitz budget, an occupied annulus [r,Cr] at every centre and scale gives |B(t,r_J)| at least min(2^J, pi_0/(6C r_J)) with r_J = r_0 (3C+1)^J
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: []
@@ -37,3 +37,4 @@ Doubling argument: at a centre $u$ the law at scale $3r_j$ either fails its budg
 
 - 2026-11-22 created in round 55 by line 17.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/20-referee-17.md, attacks/round55-beyond-linear/23-referee-17b.md, attacks/round56-milestone/06-referee-02b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

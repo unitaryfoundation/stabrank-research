@@ -4,7 +4,7 @@ aliases: [S4321]
 kind: theorem
 title: High leader pair with a realized third piece - regular pair hub or a proper piece of low relative codimension
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2620, S2880, S3797, S3870, S3881, S3885, S4040, S4080]
@@ -14,7 +14,7 @@ related: [S3025, S3874, S4320]
 proofs: [attacks/round38-prove/P01-note.md#S4321]
 referees: [attacks/round38-prove/referee-Q01.md]
 superseded_by:
-tags: [dicke, leader-pair, pair-hub, bad-locus, round38]
+tags: [Dicke, leader-pair, pair-hub, bad-locus, round38]
 lean:
 statement_sha: 3a61923ab64dd7b3
 ---
@@ -46,3 +46,4 @@ The hypothesis $\mathcal T_3\ne\emptyset$ is what bounds $\rho$. Under (a), S432
 - 2026-10-31 created in round 38 by agent P01 as successor of S3025(3).
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q01.md`): Correct. Step 2 rechecked at $s=2$ and $\delta\ge3$, $\delta=2$, $\delta=1$ with $n_1=2$, $n_1\ge3$. Constants give $\lvert B\rvert\le2^{d-5}<2^{d-3}$, so $B=\emptyset$. S3881(i),(ii) hold at $k=2$. |
 - 2026-10-31 attacks/round38-prove/P01-report.md: successor of S3025(3), with X2's repair at $s_{\mathrm{deep}}=3$ written out.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

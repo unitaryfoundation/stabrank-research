@@ -4,7 +4,7 @@ aliases: [S36551]
 kind: theorem
 title: NORM-BASED - in a linearly independent decomposition the full cleaners of a maximal term cannot cancel; face-full maximal terms force K >= c m^(4/3)/log^(1/3) m for W_m (x) W_m and c n^(4/3)/log^(1/3) n for D^n_2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0004, S0030, S2303]
@@ -14,7 +14,7 @@ related: [S35660, S35866, S4103, S36372, S36373, S36093, S36550, S0338, S1125]
 proofs: [attacks/round55-beyond-linear/03-superlinear-adversary.md]
 referees: [attacks/round55-beyond-linear/07-referee-03.md]
 superseded_by:
-tags: [norm-based, uncertainty, second-layer, W-state, Dicke, class-bound, superlinear, round55]
+tags: [NORM-BASED, uncertainty, second-layer, W-state, Dicke, class-bound, superlinear, round55]
 lean:
 statement_sha: 5896abe112b7aee0
 ---
@@ -42,3 +42,4 @@ What is new: independence removes the alternative "the full terms cancel identic
 
 - 2026-11-22 created in round 55 by line 03.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

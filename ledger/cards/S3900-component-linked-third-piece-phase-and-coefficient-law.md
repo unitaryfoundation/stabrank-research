@@ -4,7 +4,7 @@ aliases: [S3900]
 kind: lemma
 title: Coherent leader pair - third piece coefficient and exact phase identity at gap 1 and 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S3750, S3923]
@@ -44,3 +44,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 1. No computation.
 
 - 2026-10-30 created in round 35 by agent W2-G. Successor of S3061.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N24.md`): Correct. $r_1\equiv r_2$ mod $\varpi^\delta$ fixes $(\zeta,\eta)$ by S3923; the three phase identities and three coefficient rewrites were redone and hold. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

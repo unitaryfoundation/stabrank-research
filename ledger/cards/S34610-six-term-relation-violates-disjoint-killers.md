@@ -4,7 +4,7 @@ aliases: [S34610]
 kind: lemma
 title: the six-Clifford relation of S34436 for h delta_y^T has two terms with a common stabilizer of nonzero P-X-part, so it violates the disjoint-killer property S34435(e)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34071, S34436]
@@ -37,3 +37,4 @@ Meaning: [[S34436]] refutes only relation statements that ignore the disjointnes
 
 - 2026-11-22 created in round 52 by referee line 64 (check of line 58).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

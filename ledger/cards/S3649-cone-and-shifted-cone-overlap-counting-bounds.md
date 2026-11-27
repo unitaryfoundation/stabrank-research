@@ -4,7 +4,7 @@ aliases: [S3649]
 kind: proposition
 title: Direct counting bounds on the cone and shifted-cone mu-overlaps of a flat family
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S2560]
@@ -44,3 +44,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 5, Proposition 5.3.
 
 - 2026-10-30 created in round 35 by agent succ-0203. Successor of S3300(3) and S3304(2).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R03.md`): Correct. Both double counts rederived: $\mathcal C_\mu$ forces $0\in W_y$; $\mathcal S_\mu$ forces $0\notin W_y$ and gives an injection $y\mapsto(l,j,z)$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S33929]
 kind: question
 title: is tau_3(3) = 6, i.e. does W_3 times a generic weighted W_3 have stabilizer rank 6 (it is 5 or 6)?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33623]
@@ -33,3 +33,4 @@ Known: $5\le\tau_3(3)\le6$. The four-qubit form is [[S33923]]. A five-term famil
 
 - 2026-11-22 created in round 52 by line 43.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). answered by S34073 (yes).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

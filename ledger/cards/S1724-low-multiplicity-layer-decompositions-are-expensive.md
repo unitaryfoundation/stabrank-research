@@ -4,7 +4,7 @@ aliases: [S1724]
 kind: proposition
 title: a decomposition of the layer indicator into M stabilizer states of multiplicity mu has M+1 at least c_k^(1/mu) (n/log n)^(k/mu)/(2n+5)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S0060, S0820, S0821, S1722]
@@ -34,3 +34,4 @@ $\mathbf 1_{\Lambda_k}\in L_V$ for $V$ the span of the pieces, so [[S1722]] give
 
 - 2026-10-10 created in round 30 by route 06.
 - 2026-10-10 refereed Correct by round 30 route 14 (`attacks/round30-structure/14-referee-06.md`, S1724 section). The lower bound is S0060's shadow bound via S0821(ii), not S0620. S0620 at exponent $0$ gives the same order, so it was added to `related`. $c_k$ is S0060's constant, shrunk for the finitely many small $n$. The corollary $\mu\ge k/(3+\epsilon)-o(1)$ was checked. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

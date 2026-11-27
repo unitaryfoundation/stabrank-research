@@ -4,7 +4,7 @@ aliases: [S1961]
 kind: theorem
 title: tensor gain - chi(u (x) v) >= chi(u) + 1 whenever the support of v is not an affine flat; tensor products gain one per non-flat factor
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0373, S0316, S0401, S4223]
@@ -34,3 +34,4 @@ Sharp: $\chi(u'\otimes u')=3$ for $u'=\mathbf 1_{\{x_0x_1=0\}}$ ([[S0589]] class
 - 2026-10-10 created in round 30 by route 18.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N109.md`): Minor. Theorem 4.2 re-derived. Product step wrongly says flat factors are stabilizer states; any nonzero factor keeps rank by slicing. Repaired in one line. |
 - 2026-10-31 Edge S0400 re-pointed to S4223: only the eigenvector clause is used, through S0401; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

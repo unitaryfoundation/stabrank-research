@@ -4,7 +4,7 @@ aliases: [S3666]
 kind: theorem
 title: Linear-parity separation of coupled Type 2+2 branches with e_eff >= e_sh + 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2342, S2680, S2940, S3664, S3665]
@@ -42,3 +42,4 @@ Type $(4)$ is excluded, and not by oversight: at $e_{\mathrm{eff}} = e - 1$ the 
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3327.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. The case split in note section 3 covers every realized $b'$ including shallow ones: each case has $b'$ share $c_{12}$, so $e_{\mathrm{eff}}(b') = e_{\mathrm{eff}}(b)$ and S3665 applies. Both counts recheck. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

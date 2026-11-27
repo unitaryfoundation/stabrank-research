@@ -4,7 +4,7 @@ aliases: [S33092]
 kind: lemma
 title: quadratic cap - chi(D^n_2) <= (n+1)^2/8 for n >= 2, and <= n^2/8 for even n >= 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0030, S0320, S0371]
@@ -33,3 +33,4 @@ The three-part edge split of [[S0320]] with a block of size $4$ and $\gamma(4,m)
 
 - 2026-11-21 created in round 52 (wave 2) by line 12.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/21-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S38132]
 kind: proposition
 title: the exact product value implies NS and R(1) - if chi(W_m^(x)3) >= ceil(m/2)^3 some optimal decomposition has mean third-block slice multiplicity at most 2, so the cubic product law implies NS(eta) for every eta < 1/5; exact product values at c and c-2 give pair-contraction drop equal to the two-step increment
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0030, S37970]
@@ -38,3 +38,4 @@ Meaning (restatement checks of line 10). [[S37976]] says "no lower bound on $\ch
 
 - 2026-11-23 created in round 57 by the referee of line 10 (file 14), correcting restatement check (i) of S37976 and the corresponding sentence of S37975.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); open card S37976 moved from uses to related; proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

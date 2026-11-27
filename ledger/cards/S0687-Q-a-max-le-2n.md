@@ -4,7 +4,7 @@ aliases: [S0687]
 kind: question
 title: Q is a_max(V) <= 2n for every stabilizer span on n qubits
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100]
@@ -37,3 +37,4 @@ Referee correction (route 14, `attacks/round29-depth/14-referee-04.md` S0687): t
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 route 14 referee: Statement to be narrowed to the single question $a^*(n)\le2n$ before the first build (see Description). Question, so status unchanged.
 - 2026-10-10 coordinator: Statement narrowed as the referee asked, before the first build; the sharper "$a^*(n)=2n-\Theta(\log n)$?" stays an uncarded follow-up (lower bound $2n-2\lceil\log_2n\rceil-4$ is [[S0667]], refereed).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

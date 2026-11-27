@@ -4,7 +4,7 @@ aliases: [S3726]
 kind: lemma
 title: recursive gap-at-least-3 pair collapse on a cell terminates with step 1 or 2, an even flat top, or shallow terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2501, S3720]
@@ -35,3 +35,4 @@ Successor of [[S3524]], which is refuted only in the words "on $W_T=\mathrm{aff}
 
 - 2026-10-30 created in round 35 by agent succ-14.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N72.md`): Correct. Each clause rechecked: $e\ge3$ puts $t$ in $\varpi^{-(e-3)}R$; S3720 at $d=3$; $\lvert J\rvert$ drops; parity mod $\varpi$; two top terms and no collapse force a term in shell $e^*-1$ or $e^*-2$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S0626]
 kind: theorem
 title: A_01(M) <= C M^theta gives chi(D^n_k) >= min((n/(10k^2 log2 n))^k, (n/(k^2 C))^(k/(1+k theta))) at every layer k; superquadratic iff theta < 1/2 - 1/k
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0392, S0585, S0620, S4180]
@@ -38,3 +38,4 @@ The general-$k$ form of the chain [[S0587]] + [[S0111]], done self-consistently 
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §4, §5: $T_e+1\le\max(10k\log_2n,kCM^\theta)$ for $n,k\ge2$, both cases of the minimum, the exponent $\epsilon_k(\theta)=\frac{k-2-2k\theta}{1+k\theta}$, the large-$M$ remark). Status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only $A(M)\le M\log_2M$ is used; see attacks/round36-referee/Y2-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

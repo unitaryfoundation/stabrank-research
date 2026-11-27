@@ -4,7 +4,7 @@ aliases: [S4113]
 kind: proposition
 title: Outside-layer protrusion of free-cone and even-swap subcubes, exact counts and the degree floor
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0041, S2560]
@@ -14,7 +14,7 @@ related: [S2568, S2561, S2562, S2567, S4042]
 proofs: [attacks/round31-argon/14-extremal-flats-krawtchouk-fanout.md, attacks/round36-referee/referee-N04.md]
 referees: [attacks/round36-referee/referee-N43.md]
 superseded_by:
-tags: [dicke, affine-flats, outside-layer-protrusion, free-subcube, parity-subcube, successor]
+tags: [Dicke, affine-flats, outside-layer-protrusion, free-subcube, parity-subcube, successor]
 lean:
 statement_sha: 9752736e20149f29
 ---
@@ -47,3 +47,4 @@ Proof. Clause 1: $e_i\in\mathrm{dir}(A)$ for $i\in C_0(A)$ by [[S2560]](1), and 
 - 2026-10-30 created in round 36 by agent Z4 as successor of S2568.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: successor of S2568.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N43.md`): Correct. Counts follow from $e_i$, $e_i+e_j\in\mathrm{dir}(A)$; the degree floor is the one-line argument from $\Phi(y)=0$ off the layer. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

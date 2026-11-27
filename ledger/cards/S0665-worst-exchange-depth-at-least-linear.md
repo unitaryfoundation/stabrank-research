@@ -4,7 +4,7 @@ aliases: [S0665]
 kind: theorem
 title: for every L there are integral t with stabilizer rank 4L+2 and exchange-minimal depth 2L+2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0381, S0421, S0663]
@@ -34,3 +34,4 @@ Apply [[S0381]] (refereed: every span $V$ and $t_0\in L_V$ give a $t$ with $V$ i
 
 - 2026-10-10 created in round 29 by route 03.
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build): S0421 added to uses for $L=0$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S36512]
 kind: theorem
 title: twin padding - I = iP + (1-i) sqrt(P); doubling every term into random Z-twins gives a decomposition in which, under any distribution of computational restrictions, every restricted term of dimension at least D0 keeps an R5 partner on its own support with probability at least 1 - 4K^2 2^(-D0)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S34250, S36510]
@@ -36,3 +36,4 @@ Value-level adversary against random-restriction loneliness: each term $t$ with 
 
 - 2026-11-22 created in round 55 by line 02.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

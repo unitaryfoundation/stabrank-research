@@ -4,7 +4,7 @@ aliases: [S0703]
 kind: proposition
 title: adjoining, Pauli splitting and disjoint supports are glue bounds - gamma = k_0, gamma <= 2, gamma = 0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0540, S0563, S0700, S0701]
@@ -14,7 +14,7 @@ related: [S0541, S0205, S0543]
 proofs: [attacks/round29-depth/05-gap-lemma.md]
 referees: [attacks/round29-depth/13-referee-05.md]
 superseded_by:
-tags: [lattice, a-max, splitting, glue, pauli]
+tags: [lattice, a-max, splitting, glue, Pauli]
 lean:
 statement_sha: ebebd8bb67b1637f
 ---
@@ -35,3 +35,4 @@ statement_sha: ebebd8bb67b1637f
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 3): (i) $\gamma=k_0$ exactly (symmetric form of S0701(1) with $y''=cs$, $c$ a unit), (ii) $\gamma\le2$, (iii) $\gamma=0$ re-derived. Fix: S0543 moved from `uses` to `related` (its bound is a consequence of (iii), not an ingredient); S0540 kept for the symbol $k_0$, S0563 for the stabilizer-spannedness of $V_\pm$. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S34850]
 kind: proposition
 title: if DP_l (S34645, even X-weight >= 4) holds at a +1 step of tau_3, every term is Schmidt rank 2 on {e_a, e_b} or Schmidt rank 4 on {e_a, e_b, e_c, e_abc}, and each used plane carries at least 3 terms
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33622, S33920, S34430, S34431, S34435, S34640, S34643]
@@ -35,3 +35,4 @@ Proof (line 65, (G3), rechecked by referee line 72). [[S34435]](b) forbids kille
 
 - 2026-11-22 created in round 52 by referee line 72 (check of line 65), as successor of S34646.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

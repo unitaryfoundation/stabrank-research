@@ -4,7 +4,7 @@ aliases: [S2606]
 kind: computation
 title: Computational audit of column-class graph decompositions and outside-layer protrusion on n = 5, 6, 7
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S2140, S2604, S2605]
@@ -14,7 +14,7 @@ related: [S0338, S0351, S1125, S2149, S2240]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-4, scripts/round31_argon_audit.py]
 referees: []
 superseded_by:
-tags: [computation, dicke, layer-2, layer-3, column-multiplicity, protrusion]
+tags: [computation, Dicke, layer-2, layer-3, column-multiplicity, protrusion]
 statement_sha: 2285d2657dadc46e
 ---
 
@@ -33,3 +33,4 @@ Verified in `scripts/round31_argon_audit.py` (Task 4) and tabulated in `attacks/
 ## History
 
 - 2026-10-22 created and verified in round 31 by Agent 16 (Route 16).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

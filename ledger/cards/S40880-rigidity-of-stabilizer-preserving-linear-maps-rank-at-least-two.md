@@ -14,7 +14,7 @@ related: [S40644, S40761, S40881, S40882]
 proofs: [attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md]
 referees: [attacks/round62-dicke-beyond-32-25/16-referee-13.md]
 superseded_by:
-tags: [stabilizer-preserving, clifford, stabilizer-code, rigidity, structure, round62]
+tags: [stabilizer-preserving, Clifford, stabilizer-code, rigidity, structure, round62]
 lean:
 statement_sha: fa96f93186e0eaff
 ---

@@ -4,7 +4,7 @@ aliases: [S33170]
 kind: lemma
 title: two-row peel, sharp form - at even b a term of a decomposition of phi tensor W_b with two unequal nonzero layer columns forces at least ceil(b/2) + 2 terms; excess-one decompositions are layer-constant
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0031, S0373, S33120, S33129, S33171]
@@ -38,3 +38,4 @@ Example ($b=2$): $|0\rangle\otimes(|10\rangle-|01\rangle)$ is killed by $\Pi_{+X
 
 - 2026-11-21 created in round 52 by referee line 20 (check of line 13).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

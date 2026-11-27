@@ -14,7 +14,7 @@ related: [S38191, S0023, S38192, S38296]
 proofs: [attacks/round59-bk-star/12-large-m-scalars.md]
 referees: [attacks/round59-bk-star/15-referee-12.md]
 superseded_by:
-tags: [reduction, amplitude-accounting, W-tower, norm-based]
+tags: [reduction, amplitude-accounting, W-tower, NORM-BASED]
 lean:
 statement_sha: df80d90169a45561
 ---

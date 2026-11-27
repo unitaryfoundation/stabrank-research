@@ -4,7 +4,7 @@ aliases: [S34220]
 kind: conjecture
 title: W_eps window growth at the third layer - chi(D^n_3) - chi(D^(n-5)_3) >= eps (n-1) for all large n
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -41,3 +41,4 @@ Barrier: [[S34223]] (the scaled odd-Hamming system, in the smooth scenarios $\fr
 
 - 2026-11-22 created in round 52 by referee line 51 (carding the window form W$_\epsilon$ of line 46).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

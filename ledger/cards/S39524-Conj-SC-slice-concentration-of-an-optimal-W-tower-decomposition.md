@@ -4,7 +4,7 @@ aliases: [S39524]
 kind: conjecture
 title: Conj SC_J(eps) - slice concentration - at a fixed height J, for every large m some optimal parity-projected decomposition of W_m^(x)J and one qubit per block have every nonzero slice term costing at most m^-(2+eps) fs(|0^(J(m-2))>); the exact form of the absolute SUP route through the AND slice
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S2303, S39520]
@@ -45,3 +45,4 @@ Restatement check (each item PROVED unless marked).
 
 - 2026-11-23 created in round 60 by line 04 (embedding adversary).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

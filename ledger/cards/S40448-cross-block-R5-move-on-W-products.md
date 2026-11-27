@@ -4,7 +4,7 @@ aliases: [S40448]
 kind: lemma
 title: cross-block R5 move on W products - a Hermitian Pauli with one X-one in A and one X-one in B fixes T_(Q,lambda) at cost gamma(a-1, b-1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0301, S0373, S35821]
@@ -35,3 +35,4 @@ Completes the single-block R5 move [[S35821]] on $W_a\otimes W_b$ to all Hermiti
 ## History
 
 - 2026-11-25 created in round 62 by line 02.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

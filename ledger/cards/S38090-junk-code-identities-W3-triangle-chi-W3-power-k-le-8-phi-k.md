@@ -4,7 +4,7 @@ aliases: [S38090]
 kind: theorem
 title: junk-code identities - triangles psi = (U+V)/2 combine over a linear code; chi(W_3^k) <= min(2^(k-1)+1, 8 phi^k); chi(W_3^3) <= 5; chi(W_3 x Phi) <= chi(P)+chi(N)+chi((P-N)/2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0318, S0319]
@@ -41,3 +41,4 @@ Proof. $X_b^{(s)}=\psi_b+(-1)^s\eta_b$; expand and use $\frac1{|\mathcal C|}\sum
 
 - 2026-11-23 created in round 57 by line 13.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/17-referee-13.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

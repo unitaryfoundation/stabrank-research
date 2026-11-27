@@ -4,7 +4,7 @@ aliases: [S4476]
 kind: theorem
 title: Gauss covers - fs of the point indicator is at least the Gauss cover number, which lies between n/2 + 1 and 0.66 n^2 + O(n)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4474, S2303]
@@ -38,3 +38,4 @@ So the test "find $\rho$ annihilating every phase" cannot prove more than $0.66n
 
 - 2026-10-31 created in round 39 by agent L03.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T06.md`): Correct. Three inequalities rechecked: Gauss sum identity; MacWilliams product above $0.41$, $\log_2(1/0.59)=0.7612$; symmetric form consistent and diagonal correction solvable. Hand test at $n=1,3$. Needed vanishing clause is in
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

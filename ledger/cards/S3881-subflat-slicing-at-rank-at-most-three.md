@@ -4,7 +4,7 @@ aliases: [S3881]
 kind: theorem
 title: Subflat slicing inequality for full-support rank at most 3 on a core-regular flat
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0047, S0100, S2342, S2880, S3797, S4170, S4220]
@@ -14,7 +14,7 @@ related: [S3023, S3024, S3885, S0421, S0425]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-1, attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-3]
 referees: [attacks/round36-referee/referee-N31.md]
 superseded_by:
-tags: [round35, dicke, subflat-closure, full-support-absorption, ax-mceliece]
+tags: [round35, Dicke, subflat-closure, full-support-absorption, ax-mceliece]
 lean:
 statement_sha: bc154b82d04ad9e4
 ---
@@ -46,3 +46,4 @@ This card rests only on the definitions and clause (1) of S2883, not on the repl
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Minor. Lemma 1.1, all four expansions and the $k\ge3$ boundary check. "S2880 on $F$" is not the sealed theorem but a rerun; I reran it from the congruence off $U_{\le T_*}(F)$. |
 - 2026-10-30 $k\ge2$: its closure on $F$ needs only S4170(1) (N31); attacks/round36-referee/Y1-report.md.
 - 2026-10-31 Edge S0183 re-pointed to S4220: the $\rho=3$ expansion needs depth at most 2 on rays of codimension at most 2, its last clause; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

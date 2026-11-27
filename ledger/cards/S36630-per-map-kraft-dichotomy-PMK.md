@@ -4,7 +4,7 @@ aliases: [S36630]
 kind: lemma
 title: per-map Kraft dichotomy PMK - after any stabilizer map, either the low-Schmidt survivors alone have at least chi(L psi) members or they carry the Kraft rank mass 2^rho / B_*(h), h the number of high survivors
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S35900, S36590]
@@ -14,7 +14,7 @@ related: [S35902, S36593, S36633, S36634]
 proofs: [attacks/round55-beyond-linear/04-global-count.md, attacks/round55-beyond-linear/05-referee-04.md]
 referees: []
 superseded_by:
-tags: [operator-picture, norm-based, survival-count, second-layer, round55]
+tags: [operator-picture, NORM-BASED, survival-count, second-layer, round55]
 lean:
 statement_sha: 262af2aad5bb58c3
 ---
@@ -35,3 +35,4 @@ Lemma 4 of the line-04 file, carded by its referee so that reductions can cite i
 
 - 2026-11-22 created in round 55 by the referee of line 04 (file 05), from the line's Lemma 4, with the $h=0$ case made explicit.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

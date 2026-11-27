@@ -4,7 +4,7 @@ aliases: [S38501]
 kind: conjecture
 title: Conj BK* (kill or merge) - in the capped window some optimal decomposition of W_m^(j+1) and some stabilizer-preserving linear map F with chi(F W_m^(j+1)) >= chi(W_m^j) leave at most (1 - delta') |T| distinct nonzero rays among the images of the terms; weaker than BK (S38335), implies TG'
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004]
@@ -41,3 +41,4 @@ Restatement checks. (1) Not TG$'$ in disguise: it asks for a witnessing map and 
 
 - 2026-11-23 created in round 58 by the referee of line 03 (file 08).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S0403]
 kind: proposition
 title: for n >= 7 every rank-attaining decomposition of 1_{|x| = 1 mod 4} is the sieve pair up to a diagonal Clifford
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0100, S0133, S4181]
@@ -33,3 +33,4 @@ Route 03 of round 26, Prop 3.2. A decomposition with distinct flats needs $|S|<2
 - 2026-10-05 created and proved in round 26 by route 03.
 - 2026-10-30 Edge S0110 re-pointed to S4181: rigidity at ratio $\rho_0(-1)^{e_2}$, $\rho_0\in\mu_4$, is clause (iii) with $\gamma=\rho_0$; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N90.md`): Minor. Lemma 2.2 does not carry over verbatim at $4\mid n$, where $\lvert S\rvert=2^{n-2}=\lvert O\rvert/2$. $\mathrm{aff}(S)=O$ repairs both steps. The $n=7$ flat bound is rechecked by hand. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

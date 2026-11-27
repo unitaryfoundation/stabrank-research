@@ -4,7 +4,7 @@ aliases: [S4142]
 kind: theorem
 title: Hull-subflat Kraft inequality and single-step downward hull pruning for flats meeting the outside region
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2303, S2621, S2820, S2824]
@@ -14,7 +14,7 @@ related: [S2825, S2422, S3968, S2149]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round36-referee/referee-N11.md]
 referees: [attacks/round36-referee/referee-N89.md]
 superseded_by:
-tags: [round36, dicke, layer-hull, kraft-inequality, downward-induction, successor]
+tags: [round36, Dicke, layer-hull, kraft-inequality, downward-induction, successor]
 lean:
 statement_sha: c2bc0ff257614211
 ---
@@ -53,3 +53,4 @@ Proof of clause 2 (N11): put $D=d_{\mathrm{cut}}^{\mathrm{hull}}(|T|+1)\ge T_*$ 
 - 2026-10-30 created in round 36 by agent Z7, successor of S2825.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: successor of S2825.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N89.md`): Correct. S2621(1), S2824(2), S2303(2) give all bullets; closed form agrees with recursion; clause 2's count $<M2^D$ holds with $T'=T\cup\{l'\}$, and the hypothesis on flats is exactly what it needs. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1928]
 kind: question
 title: must a layer decomposition with n^(2+eps) terms have deep multiplicity tending to infinity on (n/log n)^k points, and is multiplicity nearly free in spans
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S0100]
@@ -32,3 +32,4 @@ statement_sha: 21280eae6d8fbed6
 
 - 2026-10-10 created in round 30 by route 16.
 - 2026-10-10 refereed Correct after wording fixes by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 8). Changes before the first build: (a) now fixes $0<\epsilon<k-2$, since $\epsilon$ was unquantified and the question is trivially negative for $\epsilon\ge k-2$; (b) defines $\mu^{\min}_W(V)$ unambiguously, as the least $\mu$ attained by some basis off an exceptional set; the Description's "vacuously by S0622" is qualified by S0622's exponent. Status stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

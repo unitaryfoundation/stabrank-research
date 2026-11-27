@@ -4,7 +4,7 @@ aliases: [S37664]
 kind: proposition
 title: limits of the cluster product descent - Lemma-P clusters have at most pi_u terms so the route stops at a sqrt(chi(Phi)), below n^2 at layer 3 for any UC threshold; MW(theta) at Phi = W_b is a second layer of exponent 1 + theta
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S37381, S37384, S37661, S0030, S0004]
@@ -36,3 +36,4 @@ Two route-killing facts for the product law. (a) Any descent "R5 move after a Le
 
 - 2026-11-23 created in round 57 by line 01 (product law).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/08-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

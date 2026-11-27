@@ -4,7 +4,7 @@ aliases: [S4155]
 kind: theorem
 title: Merged-code bound, Lagrangian splitting and isotropic cover count on equal-depth deep intersections
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2524, S2860, S4154, S4261]
@@ -51,3 +51,4 @@ Route 29 Theorem 5.2 and Proposition 5.1. Clauses that stand: `attacks/round36-r
 - 2026-10-30 Created as successor of S2865: three conditional clauses, no disjunction; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 Clause 1 uses the merged-code dimension, which stands in S4261(2); see attacks/round36-referee/Y10-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. $\tilde r_{12}\le2r_{12}+2$ with S4261(2) gives clause 1. Hyperplane rank drop and Dickson give clause 2. Clause 3 is S4154(1) with $|\mathcal F_{\mathrm{iso}}|\le m\le M$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

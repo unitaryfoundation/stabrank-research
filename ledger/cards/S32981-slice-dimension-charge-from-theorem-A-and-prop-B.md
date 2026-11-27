@@ -4,7 +4,7 @@ aliases: [S32981]
 kind: proposition
 title: slice-dimension charge - sum over T_Z of 2^(-k_s) <= 23.2 e and sum over T of 2^(-k_s) <= 67.2 e for decompositions of psi_{3,b} over D(3,b), e = |T| - ceil(b/2); implies the random-twist bound S32891
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0326, S32800, S32801, S32802, S32891]
@@ -41,3 +41,4 @@ Consequence for the anatomy of a counterexample to $\lambda(3)>\frac12$. All but
 
 - 2026-11-21 created in round 52 by referee line 08 (review of line 04).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

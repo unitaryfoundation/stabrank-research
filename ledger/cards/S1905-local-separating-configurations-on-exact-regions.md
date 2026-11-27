@@ -4,7 +4,7 @@ aliases: [S1905]
 kind: lemma
 title: local separating configurations - full ratio image on the exact region of some T containing l bounds the depth of l by 2 ceil(log2 mu) in any basis
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0423, S0424]
@@ -12,7 +12,7 @@ related: [S1726, S0126, S0240, S1920, S1908]
 proofs: [attacks/round30-structure/15-multiplicity-form.md]
 referees: [attacks/round30-structure/21-referee-15.md]
 superseded_by:
-tags: [lattice, multiplicity, fourier, certificate, round30]
+tags: [lattice, multiplicity, Fourier, certificate, round30]
 statement_sha: df9c8b6ceb4fc7d2
 ---
 
@@ -33,3 +33,4 @@ Let $B=\{s_l=\tau_l\mathbf 1_{A_l}\}_{l\le M}$ be a stabilizer basis of $V$ of m
 - 2026-10-10 created in round 30 by route 15.
 - 2026-10-10 refereed Correct after fix by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Section 4): (i) integrality of $\psi$, $\psi(s_{l_0})=2^k|\kappa_{l_0}|^2$; (ii) $\sigma_{l_0}=0$ forced by the full image, the random-$L$ count with $2^k\ge|T|$, $|T|\le\mu$, points chosen in the exact region so pieces outside $T$ vanish; agrees with [[S0424]] (the case $T=[M]$ on one flat). Fix, Description only: the reading "S1726 holds with $V'=V$, $C_0=2$" now requires the hypothesis for a basis attaining $\mu(V)$. Statement unchanged. Status set to refereed.
 - 2026-10-12 coordinator (ledger review): S1900 (route 15's multiplicity-2 lemma) dropped before the merge as a duplicate. Its statement $\varpi^2L_V\subseteq L_B$ for a basis $B$ of multiplicity $\le2$ is [[S1920]] applied to the coordinates in $B$ of each integral vector of $V$ (the referee route 21 noted S1900 is S1920's whole-basis case); `uses` and links re-pointed to S1920.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S2263]
 kind: theorem
 title: "unified affine-phase-cell Dicke layer multiplicity bound and sharpened tower multiplicity lower bound under S1906"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0004, S0041, S0100, S0620, S0710, S0820, S0821, S1620, S2110, S2162, S2163, S2260, S2261, S2262, S4196, S4240, S4241]
@@ -46,3 +46,4 @@ Proved in `attacks/round30-structure/30-referee22-acell-pipeline.md` Section 5 (
 - 2026-10-14 created in round 30 by agent 4 (route 30).
 - 2026-10-30 Cites only the form of the bound at $\mu=5$, unchanged in S4196. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 Uses $V_5^{\rm cell}(W)$ and $\bar e$ away from $\mu=4$, where $\bar e_{\rm acell}(4)=4$ gives the minimum anyway; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

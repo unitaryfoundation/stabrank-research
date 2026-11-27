@@ -4,7 +4,7 @@ aliases: [S3931]
 kind: theorem
 title: Master layer-slicing inequality for an admissible shift with high-hull 3-cell branches corrected at zero cost
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3621, S3920, S3921, S3927, S3929, S3930, S4080]
@@ -53,3 +53,4 @@ Proof. $G^+=\sum_{l\in H}\tilde c_l\tau_l\mathbf 1_{A_l}+\sum_{\mathcal B^{\math
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3090 and of S3087 clause 3 (route Theorem 8.1(3)).
 - 2026-10-30 attacks/round36-referee/Z1-report.md: hierarchy in the case split, S4080(1).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Correct. Case split on $|J(x)|$ is complete, $G^+=\mathbf 1_{\Lambda_k}$ off $E$, S3621 applies at $a_\#$, branch and hull bounds check. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

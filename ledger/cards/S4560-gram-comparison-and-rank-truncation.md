@@ -4,7 +4,7 @@ aliases: [S4560]
 kind: lemma
 title: Gram comparison and rank truncation - lambda_min and the peak depend only on pairs of rank at most about 2 log2(s L), with no scale gap
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S3505, S4460]
@@ -37,3 +37,4 @@ $G^0$ need not come from the same space or from functions. So dimension and satu
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U05.md`): Correct. (1) is the order argument. (2): diagonal kept, dropped entries below $2^{-R/2}$ by S3505(3) at $J=[n]$ after a character, row sum, $\theta=\frac12$, peak by S4460(a),(c). All rechecked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

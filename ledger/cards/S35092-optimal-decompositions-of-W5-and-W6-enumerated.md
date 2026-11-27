@@ -4,7 +4,7 @@ aliases: [S35092]
 kind: computation
 title: all optimal decompositions of W_4, W_5, W_6 - exactly 15, 197 and 827, with their support-dimension profiles
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0316]
@@ -35,3 +35,4 @@ Exact enumeration, Section 1.2 of the NC3 file. By [[S0316]] all terms lie in th
 
 - 2026-11-22 created in round 52 by numerics task NC3.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NC3-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

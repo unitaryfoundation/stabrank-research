@@ -4,7 +4,7 @@ aliases: [S33627]
 kind: lemma
 title: every copy of the standard Sym(m)-module in functions on F_2^L x F_2^m is {gamma(x_L,|x|) sum_i c_i x_i : sum c_i = 0}; for m >= 9 a symmetric span of dimension <= 2m - 3 is its invariant part plus at most one such copy; S33343 is sharp at a = 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33620]
@@ -35,3 +35,4 @@ So a symmetric span of stabilizer states below $2m-2$ dimensions has terms $s=g_
 
 - 2026-11-22 created in round 52 by line 33.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/38-referee-33.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

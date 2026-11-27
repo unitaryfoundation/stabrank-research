@@ -4,7 +4,7 @@ aliases: [S1141]
 kind: lemma
 title: gadget lemma - if V = V_0 + V_R with V_R supported in a flat R and V_0 off R, then e_min(V,t) >= e_min(V_R, t 1_R)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0373]
@@ -33,3 +33,4 @@ Restriction to $R$ maps every stabilizer ray $u$ of $V$ to $u\mathbf 1_R$, which
 
 - 2026-10-10 created in round 29 by route 27.
 - 2026-10-10 refereed Correct by round 29 route 33 (`attacks/round29-depth/33-referee-27.md`, S1141): hypothesis, mixed rays, Nakayama step (valid for every $t\in V$) re-derived; compared with S0586, S0688, S0543; exact instances recomputed with own code. Description sharpened (equality clause needs $V_0$ to split along the same hyperplanes); `uses` + S0373, `related` + S0688, S0422. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

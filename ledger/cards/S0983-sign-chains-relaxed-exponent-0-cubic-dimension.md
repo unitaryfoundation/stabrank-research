@@ -4,7 +4,7 @@ aliases: [S0983]
 kind: theorem
 title: every sign chain has relaxed exponent 0 at dimension at most 2M^3 + (m/2+2)M^2 - atom closure plus one ladder per top cell
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0562, S0825, S0822, S0980, S0741, S0820]
@@ -32,3 +32,4 @@ $V'$ is spanned by the flat atoms, the cells $\mathbf 1_{E\times k}$ ($k<L$), an
 
 - 2026-10-10 created in round 29 by route 19.
 - 2026-10-10 refereed Correct by round 29 route 32 (`attacks/round29-depth/32-referee-19.md`, S0983 section). Checked: the inclusion (S0825, S0980, and the S0822 ladder with coefficients $1$ on $E\times L$); the counts $|\mathcal A|\le M^3+2M^2\le2M^3$, $\#\{E\}\le M^2$ and ladder $\le(\lfloor m/2\rfloor+1)M^2$; the final step $\le(nM)^3$; and $K\ge\chi(t)$ for S0741. The theorem's $V'$ was built literally by `scripts/r29_32_chain.py` (independent ladder) on four chains (dimensions $7,7,16,76$). Every atom, piece and target lies in $L_S(V')$ at exponent $0$. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

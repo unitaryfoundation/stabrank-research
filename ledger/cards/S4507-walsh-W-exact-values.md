@@ -4,7 +4,7 @@ aliases: [S4507]
 kind: theorem
 title: Walsh form of W - fs(F_{B,1}) lies between ceil(n/2) and min(p,q) + ceil(2|p-q|/3), the minimum over B is ceil(n/2), and fs(sum u_j) = 1, 2, 2, 3 for n <= 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S0004, S0030, S4260]
@@ -37,3 +37,4 @@ So real frames lose already at $k=1$. The optimal decomposition at $p=q$ is orth
 
 - 2026-10-31 created in round 39 by agent L06.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T12.md`): Correct. Pair and triple identities checked at all points; rest count equals $\lceil2r/3\rceil$; value set excludes two phases at $n=4$ (moduli $2,4$, ratio $2$); three phases exist; lower bound is S4260(1) with S0030. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

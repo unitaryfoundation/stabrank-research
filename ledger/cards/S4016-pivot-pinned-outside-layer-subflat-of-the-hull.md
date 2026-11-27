@@ -4,7 +4,7 @@ aliases: [S4016]
 kind: theorem
 title: Pivot-pinned outside-layer subflat of the hull carrying the full cell support
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2781, S2820, S2824, S3760, S4010, S4011]
@@ -38,3 +38,4 @@ Successor of S3201 clause 4, which took a translate of $E_*^{(0)}(x_0)$ of the w
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3201 clause 4.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R13.md`): Correct. S2824(2) applies at layer $k-r_1$ to the projected hull; $k-r_1\ge1$ follows from $d_*\ge1$; weights lift by $r_1$; S4011 and the union bound give both displays. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

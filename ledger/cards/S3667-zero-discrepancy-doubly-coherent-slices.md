@@ -4,7 +4,7 @@ aliases: [S3667]
 kind: lemma
 title: Zero shift discrepancy on doubly coherent Type 2+2 and Type 4 slices
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2952, S3664]
@@ -37,3 +37,4 @@ Proof: by S3664(2), $\zeta_1 = -1$ and $l_1 \equiv_{\mathrm{sh}} l_2$, so $d_{l_
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3328.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. S3664(2) gives $\zeta_1 = -1$, $l_1 \equiv_{\mathrm{sh}} l_2$; lower pair cancels the same way if $e_3 \ge e_{\mathrm{sh}} + 3$, and has $d = 0$ otherwise. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

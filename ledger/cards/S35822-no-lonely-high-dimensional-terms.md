@@ -4,7 +4,7 @@ aliases: [S35822]
 kind: theorem
 title: no lonely high-dimensional terms (NORM-BASED) - a term sharing no signed Pauli of X-weight at least 3 with any other term has faces of dimension O(sqrt(K log K)) where the target vanishes; so D^n_2 and W_a (x) W_b decompositions have R5 partners for every term of dimension above 3 + 96 sqrt(K log2(128K))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S2303, S34250, S35820, S35821]
@@ -14,7 +14,7 @@ related: [S35660, S35661, S35611, S34253, S34552, S35823, S35824]
 proofs: [attacks/round54-second-layer/02-exact-cancellation.md]
 referees: [attacks/round54-second-layer/06-referee-02.md, attacks/round54-second-layer/07-referee-02b.md]
 superseded_by:
-tags: [uncertainty, norm-based, Fourier, cancellation, second-layer, structure]
+tags: [uncertainty, NORM-BASED, Fourier, cancellation, second-layer, structure]
 lean:
 statement_sha: 8daea4771df9f7e7
 ---
@@ -37,3 +37,4 @@ This is the missing R5-free case of round 21's reduction of slope $\frac23$, and
 
 - 2026-11-22 created in round 54 by line 02.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/06-referee-02.md, attacks/round54-second-layer/07-referee-02b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

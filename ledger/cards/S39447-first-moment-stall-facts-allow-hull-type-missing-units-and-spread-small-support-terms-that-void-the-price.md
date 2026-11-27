@@ -4,7 +4,7 @@ aliases: [S39447]
 kind: proposition
 title: barrier for SBP_a - refereed stall facts (first moments of missing units, entanglement lower bounds) allow hull-type missing units of linear size in every block and spread small-support terms, which make the single-block price Q(eta m) resp. Q(m-2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S38251, S39220, S39443]
@@ -41,3 +41,4 @@ Proof. (a) For $u\in S$, $P_t\cap\Gamma_u$ is the odd part of $\mathbb F_2^S$ wi
 
 - 2026-11-23 created in round 60 by line 02.
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

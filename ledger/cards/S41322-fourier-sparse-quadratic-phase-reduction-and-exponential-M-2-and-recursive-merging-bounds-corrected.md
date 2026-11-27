@@ -4,7 +4,7 @@ aliases: [S41322]
 kind: theorem
 title: Fourier-sparse quadratic-phase point-rank reduction, exact Z_4 Fourier sparsity 2^(rank M_Q), sharp M=2 bound 4s^3 + s > 2^w, and general-M merging bound (corrects S41206)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0039, S3741, S40921]
@@ -14,7 +14,7 @@ related: [S4394, S40926, S41206, S41208]
 proofs: [attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md, attacks/round62-dicke-beyond-32-25/24-referee-21.md]
 referees: []
 superseded_by:
-tags: [point-rank, quadratic-phases, Fourier, AND, lower-bound, non-norm-based, round62]
+tags: [point-rank, quadratic-phases, Fourier, AND, lower-bound, non-NORM-BASED, round62]
 lean:
 statement_sha: 1f72ae35f95f9677
 ---
@@ -41,3 +41,4 @@ Corrected and strengthened replacement for [[S41206]]. Clauses (a) and (b) are s
 ## History
 
 - 2026-11-25 created in round 62 by referee 24 as corrected and strengthened replacement for S41206.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

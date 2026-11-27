@@ -4,7 +4,7 @@ aliases: [S4071]
 kind: lemma
 title: Z4-character pullback of a stabilizer state on the mod-2 image is a stabilizer state on the flat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2160]
@@ -38,3 +38,4 @@ Proof. $\bar s\circ L$ has flat support $L^{-1}(\mathrm{supp}\,\bar s)$, non-emp
 
 - 2026-10-30 created in round 35 by agent W3-E, successor of S2900(4).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Minor. Route 31 Lemma 1.1(4) omits the term $2\sum(\tilde\alpha_l\text{ div }2)\ell_l$, so its display fails at $\tilde\alpha_l=2$. Repair: Clifford phases are a multiplicative group, so $\psi$ is one. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

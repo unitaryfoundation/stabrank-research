@@ -4,7 +4,7 @@ aliases: [S4371]
 kind: theorem
 title: Single-flat fibre factorization, true real Smith ceilings through M=8, and the proved cases of the log law
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S0425, S2100, S2162, S2462, S4070, S4241, S4243]
@@ -45,3 +45,4 @@ Proof: clause 1 is $\ell_l\equiv a_l$ on $F_a$ with S2462(1), S4070. Clause 2 is
 - 2026-10-31 created in round 38 by agent P06, successor of S3463.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q11.md`): Correct. (1) is $\ell_l\equiv a_l$ on $F_a$. (2) is S2100(ii), S2162(1), S4243(1). (3), (4) are S0425, S2162(3), S4243(2), S4241, rechecked at each $M\le8$ including $M=1,2,3$. |
 - 2026-10-31 Created in round 38 as the successor of S3463: true real Smith ceilings and the proved cases of the law; attacks/round38-prove/P06-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

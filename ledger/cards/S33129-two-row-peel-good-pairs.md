@@ -4,7 +4,7 @@ aliases: [S33129]
 kind: lemma
 title: two-row peel - a term with two layer columns not equal up to sign gives chi(phi tensor W_b) >= ceil(b/2) + 2 at even b; excess drops at each good step from an even stage
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0031, S0373, S33120]
@@ -33,3 +33,4 @@ Line 13 of round 52, Proposition 8. The projection-separation step of [[S0031]] 
 
 - 2026-11-21 created in round 52 by line 13.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/20-referee-13.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

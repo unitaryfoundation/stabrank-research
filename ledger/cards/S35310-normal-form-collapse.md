@@ -4,7 +4,7 @@ aliases: [S35310]
 kind: theorem
 title: normal-form collapse - the junk-L rank of a weight-3-supported vector is its support size up to (log2(1+L)+6)^3/6, so a low-junk normal form for D^n_3 or D^n_2 is equivalent to the lower bound it yields
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S34554, S35304, S35305]
@@ -45,3 +45,4 @@ So a proof of a low-junk normal form must contain a proof of the bound; the loca
 
 - 2026-11-22 created in round 53 by line 03.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); cites cards not adopted: S35300, S35302, S35306, S35308, S35311; refereed by attacks/round53-pg/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

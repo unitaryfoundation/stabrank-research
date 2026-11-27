@@ -4,7 +4,7 @@ aliases: [S1623]
 kind: proposition
 title: depth exactly 3 with empty level 1 and a common odd part - the quadric terms cancel and the target is a sum of floor(|I0|/2) + 2|I2| + |I3| flats, so r >= (rho_2 + 3)/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0766, S1622, S4200, S4230]
@@ -41,3 +41,4 @@ What it shows: the obstruction to turning the level relations into a flat count 
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Correct. Level relations re-derived digit by digit; cancellation, flat count and $r$ bound hold; only $(a,b,c)=(2,3,0)$ survives at $(7,2)$; $H_1=\emptyset$ leaves at most $4$ flats; relation (2) gives the agreement set. |
 - 2026-10-30 Round 36: uses level relations (0) to (2) only, which are (L0) to (L2) of S4200. See attacks/round36-referee/Y4-report.md.
 - 2026-10-31 Takes the definition of $\rho_2$ only, which stands in S4230; attacks/round36-referee/Y7-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

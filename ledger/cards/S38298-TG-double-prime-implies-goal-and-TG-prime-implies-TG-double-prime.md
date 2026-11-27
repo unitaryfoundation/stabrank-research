@@ -4,7 +4,7 @@ aliases: [S38298]
 kind: theorem
 title: reduction - TG'' (S38297) implies the goal S0023 through the height lemma S38018; TG' (S38190) implies TG'' with theta = 0 (Description)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S0030, S38018]
@@ -37,3 +37,4 @@ Remark (proved): [[S38190]] implies [[S38297]] with $\theta=0$ and the same $\de
 
 - 2026-11-23 created in round 58 by line 02 (tower across heights).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/07-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

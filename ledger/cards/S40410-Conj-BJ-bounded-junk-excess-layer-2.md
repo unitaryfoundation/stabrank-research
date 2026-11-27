@@ -4,7 +4,7 @@ aliases: [S40410]
 kind: conjecture
 title: Conj BJ(delta) - bounded junk excess at layer 2 - some optimal decomposition of W_a (x) W_m has at most |T|^(1 - delta) terms with block-A junk excess above max(a ceil(m/2)/(16 |T|) - 1, 0)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S36780]
@@ -44,3 +44,4 @@ Restatement check: (1) Non-vacuous under lower bounds on $\gamma(m,m)$: even if 
 ## History
 
 - 2026-11-25 created in round 62 by line 01.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

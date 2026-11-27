@@ -15,7 +15,7 @@ related: [S1908, S2107, S2108, S2262, S2421, S2422]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N05.md]
 superseded_by:
-tags: [dicke, relative-phase, atom-polynomial, reed-muller, zero-locus, unconditional-degree, round31]
+tags: [Dicke, relative-phase, atom-polynomial, reed-muller, zero-locus, unconditional-degree, round31]
 statement_sha: 887f24e5c234ab3c
 ---
 

@@ -4,7 +4,7 @@ aliases: [S4062]
 kind: theorem
 title: Conditional near-dimension bound from a Hilbert bound on the deep 3-overlap, rate (n/log n)^k
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2342, S2880, S3906]
@@ -14,7 +14,7 @@ related: [S2346, S2645, S3220, S3221, S3743, S3831, S4063]
 proofs: [attacks/round35-repair/W3-D-note.md#sec-2]
 referees: [attacks/round36-referee/referee-N100.md]
 superseded_by:
-tags: [dicke, near-dimension, conditional-bound, hilbert-function, successor]
+tags: [Dicke, near-dimension, conditional-bound, hilbert-function, successor]
 lean:
 statement_sha: f2d74933ad33b115
 ---
@@ -48,3 +48,4 @@ For fixed $k\ge3$ the rate $(n/\log n)^k$ still beats $n^{2+\epsilon}$. Compare 
 
 - 2026-10-30 created in round 35 by agent W3-D as successor of S2346 and of S2645(2).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N100.md`): Minor. S2880(3) with cover $Y$ gives $\delta N\le\lvert L\rvert D_k(T_*)$; $T_*=T(e_{\mathrm{sh}}+2)$ of S3906. Slip: S2880 is sealed for normalized nonzero coefficients; the route needs that only on $H_{\mathrm{deep}}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

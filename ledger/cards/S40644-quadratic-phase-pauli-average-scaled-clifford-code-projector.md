@@ -14,7 +14,7 @@ related: [S3505, S40645]
 proofs: [attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md]
 referees: [attacks/round62-dicke-beyond-32-25/10-referee-07.md]
 superseded_by:
-tags: [pauli-average, quadratic-form, clifford, extent, NORM-BASED, round62]
+tags: [pauli-average, quadratic-form, Clifford, extent, NORM-BASED, round62]
 lean:
 statement_sha: ef350270f7c0e3a4
 ---

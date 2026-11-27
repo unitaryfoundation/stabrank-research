@@ -4,7 +4,7 @@ aliases: [S1926]
 kind: conjecture
 title: Conj - bounded deep multiplicity off a sparse set - at some layer k > 3 mu_0 an optimal decomposition has at most mu_0 deep pieces through all but L/2 points, L = ((n-k+1)/(k(log2 n + 2)))^k
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0004, S0041]
@@ -33,3 +33,4 @@ The multiplicity analogue of the depth question [[S0727]], in the form the data 
 - 2026-10-10 created in round 30 by route 16.
 - 2026-10-10 refereed Correct after wording fixes by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 8). Changes before the first build: the Statement notes that $M=\chi$ forces independent pieces and $b_l\in\mathbb Q(i)$, so $v_\varpi$ is defined; the title now states the exceptional set exactly; the S1142 multiplicity remark is marked Sketch. Well-posed: deep pieces are relative to a decomposition and the conjecture is existential over optimal decompositions, which is honest about basis dependence ([[S1924]](3)). Status stays stated.
 - 2026-10-14 round 30 routes 22 and 24 (`attacks/round30-structure/22-cell-closure.md`, `attacks/round30-structure/24-layer-cell-pruning.md`): truncated cell closure ([[S2102]], [[S2104]]) and master layer cell pruning ([[S2144]], [[S2145]]) eliminate the $(4\lfloor n/2\rfloor+5)^\mu$ Dickson-ladder factor from [[S1922]], lowering the layer threshold needed to imply the super-quadratic goal [[S0622]]/[[S0023]] from $k>3\mu_0$ to $k>2\mu_0$ ([[S2105]], [[S2106]], [[S2146]], [[S2149]], [[S2150]]) and implying super-cubic rank $\omega(n^{3+1/(2\mu_0)})$ at $k\ge 3\mu_0+1$ ([[S2146]]).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,8 +4,8 @@ title: Exact subflat partition and Walsh bilinear-form inversion theorem under H
 kind: theorem
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
-priority: high
-tags: [stabilizer-rank, clifford, walsh-hadamard, symplectic, full-support]
+priority: archived
+tags: [stabilizer-rank, Clifford, walsh-hadamard, symplectic, full-support]
 uses: [S2322]
 related: [S2323, S2324, S0001, S0100]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
@@ -33,3 +33,4 @@ Because $K_l = \ker((Q_l + B)|_{U_l})$, the quadratic phase $\phi_l + q_B$ split
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: completing the square gives $M=G(G^T(Q+B)G)^{-1}G^T$; rank and image verified
 - 2026-10-29 spurious `uses` entries removed: S2320 (referee review: not used by the proof).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Minor. Formula rechecked by completing the square, also for $t_l>0$. Claim 2's "non-degenerate quadratic form" must mean $(Q_l+B)$ on $\widetilde U_l$, not $Q_l$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

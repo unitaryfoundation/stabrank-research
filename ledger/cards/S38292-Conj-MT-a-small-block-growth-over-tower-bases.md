@@ -4,7 +4,7 @@ aliases: [S38292]
 kind: conjecture
 title: Conj MT_a - adding floor(log_a m) copies of W_a to W_m^(x)j multiplies the rank by 1+delta or reaches m^(2+eps); implies TG' (S38293)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004]
@@ -36,3 +36,4 @@ A reformulation of TG$'$ ([[S38190]]) with constant-size magic factors: by mergi
 
 - 2026-11-23 created in round 58 by line 02 (tower across heights).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

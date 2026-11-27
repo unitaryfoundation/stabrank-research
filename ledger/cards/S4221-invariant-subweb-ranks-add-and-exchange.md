@@ -4,7 +4,7 @@ aliases: [S4221]
 kind: theorem
 title: P-invariant sub-webs of rank-attaining decompositions: ranks of the projections add, each projection has a rank-attaining basis among the images of depth <= e_W + 2 (<= e_W for Z-type), exchange through a projection
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0041, S0200, S0201]
@@ -47,3 +47,4 @@ It excludes every decoration with a $Z$-type invariant Pauli ([[S4222]]). For ri
 - 2026-10-31 created in round 36 by agent Y6 as the corrected form of S0203 (`attacks/round36-referee/Y6-report.md`).
 - 2026-10-31 Created as the corrected form of S0203: induced decompositions are rank-attaining only if independent, and a basis among the images carries the depth bound; see attacks/round36-referee/Y6-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N113.md`): Correct. Equalities from the direct sum; induced depth from $u_l$; the iff from spanning plus the count; the Cramer basis gives the $e^{\min}$ bounds; exchange by term count. Only `uses` wants S0141. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

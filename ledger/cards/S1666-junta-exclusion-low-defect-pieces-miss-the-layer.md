@@ -4,7 +4,7 @@ aliases: [S1666]
 kind: theorem
 title: junta exclusion - for c <= k-1 and n >= k+5c+5 the layer is not a combination of stabilizer states of defect <= c, so every decomposition has a piece of defect >= k
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0004, S0041, S1663, S1664, S1665]
@@ -32,3 +32,4 @@ Route file Theorem 3.1 and Corollary 3.2. Sharpness of the threshold for the fun
 
 - 2026-10-10 created in round 30 by route 03.
 - 2026-10-10 refereed Correct by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 5): averaging, the falling-factorial polynomial, the window $[c+1,n-c-1]$ and the threshold $k+4(c+1)\le n-c-1$ re-derived; sharpness re-run exactly (Evidence). Status set to refereed (effective status of the orbit clause limited by [[S1665]]).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

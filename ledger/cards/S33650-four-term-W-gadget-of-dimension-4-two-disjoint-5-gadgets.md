@@ -4,7 +4,7 @@ aliases: [S33650]
 kind: proposition
 title: two disjoint copies of the 5-gadget form a (10,2,4)-gadget, so the bound D <= 4 for four-term W-gadgets is attained
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33000, S33001, S33504]
@@ -37,3 +37,4 @@ Each block is the $5$-gadget of [[S33000]] tensored with $|0\rangle$ on the othe
 
 - 2026-11-22 created in round 52 (wave 3) by referee line 34.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

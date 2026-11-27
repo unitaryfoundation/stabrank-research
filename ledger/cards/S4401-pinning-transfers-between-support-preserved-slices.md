@@ -4,7 +4,7 @@ aliases: [S4401]
 kind: theorem
 title: on support-preserved Walsh slices the cell graph is constant, and each top-shell component is pinned or its twisted pieces satisfy an exact unit relation
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S1680, S4400]
@@ -36,3 +36,4 @@ The true core of [[S3537]]. That card claims that [[S3520]] applies to each slic
 - 2026-10-31 created in round 38 by agent P09 as successor of S3537.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q17.md`): Correct. Supports and coefficients do not depend on $z\in\mathcal S$; S1680(2) gives stabilizer slices with unit entries; S4400 at each $z$; independence kills (c$_0$); (a) has no $z$ in it. |
 - 2026-10-31 Successor of S3537, attacks/round38-prove/P09-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4340]
 kind: theorem
 title: One-term discrepancy and one ambient flat on every atom of a Type 2+1+1 cell, boundary shells included
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2342, S2940, S3321, S3660, S3662, S3672, S3920, S3928, S4341, S3622]
@@ -46,3 +46,4 @@ Proof: S4341(1) for $\zeta$. Valuations as in S3660, which need only $e_4 \ge e_
 - 2026-10-31 created in round 38 by agent P03, successor of S3325.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q05.md`): Correct. All three regimes redone: S4341(1) for $\zeta$, valuations for $\eta$, parity modulo $\varpi^2$ at $\delta_{34}=1$, depth of $\gamma$, (R6) for vanishing. Case (iii) is S3321(1) with S3672 clauses 2, 4. |
 - 2026-10-31 attacks/round38-prove/P03-report.md: successor of S3325 on all shells.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

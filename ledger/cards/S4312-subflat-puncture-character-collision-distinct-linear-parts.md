@@ -4,7 +4,7 @@ aliases: [S4312]
 kind: theorem
 title: Subflat-puncture character-collision theorem for characters with distinct linear parts, with the mode identity corrected
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round37-referee
 uses: [S2100, S4192]
@@ -53,3 +53,4 @@ Proof. Let $\widehat y=M_Fa$. By orthogonality, as in the first display of [[S41
 - 2026-10-31 created in round 37 by agent Y15 as the successor of S2220.
 - 2026-10-31 Created as successor of S2220: distinct linear parts, identity corrected by $2^{k-c}$, $S=F\setminus\Omega_T$; attacks/round37-referee/Y15-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R36.md`): Correct. Mode equation, identity and bound re-derived, identity tested at $k=2$. Distinct linear parts give $m_S\le2^c$, so odd $m_S$ implies clause 2's hypothesis. The $\rho,\gamma_l$ form is proved on the card only; proof check
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

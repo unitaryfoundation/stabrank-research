@@ -4,7 +4,7 @@ aliases: [S37881]
 kind: conjecture
 title: SH-exists(theta) - for every shape (a,b,c) in [m/2, m]^3 SOME optimal decomposition of W_a (x) W_b (x) W_c has a single-block Pauli fixing c_0 m^theta terms; existential form of S37746, enough for the superquadratic third layer
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004]
@@ -47,3 +47,4 @@ Restatement check: no size hypothesis on $T$ beyond optimality; a lower bound on
 
 - 2026-11-23 created in round 57 by referee 07 (of line 03), as the existential replacement of S37746.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

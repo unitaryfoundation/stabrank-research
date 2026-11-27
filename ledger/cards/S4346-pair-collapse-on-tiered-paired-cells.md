@@ -4,7 +4,7 @@ aliases: [S4346]
 kind: proposition
 title: Pair collapse on tiered 2+2+...+2 deep cells on all phase slices, with even top multiplicity of effective depths
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2342, S3920]
@@ -43,3 +43,4 @@ Proof: 1 is the definition of the slice, and S2240(1). 2 is the expansion $c_a +
 - 2026-10-31 created in round 38 by agent P03, true core of S3332 clause 2.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q06.md`): Correct. Clauses 1-2 are the slice definition and pair depths; clause 3 is reduction mod $\varpi$ after scaling by $\varpi^f$; clause 4 follows from $f_r \le e^{(r)} - 1$ with 3. Consistent with S3664 at $m = 2$. |
 - 2026-10-31 attacks/round38-prove/P03-report.md: true core of S3332 clause 2.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4202]
 kind: theorem
 title: Hereditary subflat restriction of a full-support reduction - a_max bound on every subflat, clearing depth when the terms are independent
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0100, S0101, S0420, S4260]
@@ -14,7 +14,7 @@ related: [S3512, S2107, S2545, S0001, S0004]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md, attacks/round36-referee/referee-N45.md, attacks/round36-referee/Y4-note.md]
 referees: [attacks/round36-referee/referee-N49.md]
 superseded_by:
-tags: [dicke, stabilizer-rank, full-support, 2-adic, subflat-restriction]
+tags: [Dicke, stabilizer-rank, full-support, 2-adic, subflat-restriction]
 lean:
 statement_sha: 92df42d787ec8150
 ---
@@ -45,3 +45,4 @@ Proof of clause 1: route 13 Theorem 5.1, $\psi(u\oplus v)=\psi(u)+\psi(v)-\psi(0
 - 2026-10-30 Round 36: corrected form of S3512, proofs in attacks/round36-referee/Y4-note.md; see attacks/round36-referee/Y4-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N49.md`): Correct. Clause 1 direct. Clause 2: S0100, S0101, S0420, plus the case $m=1$. Clause 3: Smith form over $R$, S0420's display, Hadamard. Independence enters only where stated. |
 - 2026-10-31 Notation of S2323 and the independent reduction of clause 2, both in S4260; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

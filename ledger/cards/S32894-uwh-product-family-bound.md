@@ -4,7 +4,7 @@ aliases: [S32894]
 kind: proposition
 title: the u,w,111 product family for psi_{3,b} costs min_F chi(W_b+F)+chi(W_b-F)+chi(F) >= max(B + chi(F), 2B - chi(F)); the block decomposition attains the bound
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0030, S0301, S0319]
@@ -35,3 +35,4 @@ Explains why the block decomposition looks optimal inside its own family: it sit
 
 - 2026-11-21 created in round 52 by line 04 (adversary).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/08-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

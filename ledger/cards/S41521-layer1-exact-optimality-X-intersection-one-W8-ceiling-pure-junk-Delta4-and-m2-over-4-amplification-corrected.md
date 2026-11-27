@@ -4,7 +4,7 @@ aliases: [S41521]
 kind: theorem
 title: layer-1 exact-optimality X-intersection-one and Z_4 flat-vanishing rigidity, W_8 dimension ceiling <= 5, pure-junk Delta = 4 on W_{16r}, and exact-size m^2/4 amplification (corrects S41363(a.3) pure-Z hypothesis, (b) d=5 s=4 proof, and (d) zero-vector hypothesis; non-NORM-BASED)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0301, S0319, S4485, S4523, S36780, S37700, S39906, S39907, S41125, S41362]
@@ -14,7 +14,7 @@ related: [S0185, S0186, S0339, S40802, S40841, S41240, S41363, S41520]
 proofs: [attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md, attacks/round62-dicke-beyond-32-25/29-referee-25.md]
 referees: []
 superseded_by:
-tags: [W-state, exact-optimality, rigidity, junk-excess, layer-1, second-layer, amplification, non-norm-based, round62]
+tags: [W-state, exact-optimality, rigidity, junk-excess, layer-1, second-layer, amplification, non-NORM-BASED, round62]
 lean:
 statement_sha: 0d37b0eb65010d2a
 ---
@@ -52,3 +52,4 @@ Corrected replacement for [[S41363]] (`29-referee-25.md` §2.4). Parts (a.1)–(
 ## History
 
 - 2026-11-25 created in round 62 by referee 29 as corrected replacement for [[S41363]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

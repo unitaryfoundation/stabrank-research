@@ -4,6 +4,7 @@ aliases: [S0372]
 kind: computation
 title: gamma(3,4) = gamma(4,4) = 4, by one exact slice-and-lift certificate at (3,4)
 status: proved
+priority: archived
 date: 2026-10-04
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0316, S0317, S0318, S0321, S0326, S0373]
@@ -41,3 +42,4 @@ Not an input to this card: the complete list of $11{,}208$ optimal (four-term) d
 
 - 2026-10-04 created as the replacement of [[S0322]] after the paper review of issue 1: one exact certificate of record at $(3,4)$, two confirming runs, and the $11{,}208$ list named as not an input.
 - 2026-10-05 `uses` gains [[S0373]] (the slice lemma `lem:slice`, which this proof invokes; now machine-checked).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

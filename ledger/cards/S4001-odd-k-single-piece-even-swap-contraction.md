@@ -4,7 +4,7 @@ aliases: [S4001]
 kind: theorem
 title: Odd-k single-piece even-swap contraction on a coordinate subcube
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0004, S0041, S2560, S4000]
@@ -14,7 +14,7 @@ related: [S3185, S2764, S2362, S3180]
 proofs: [attacks/round35-repair/W2-K-note.md#sec-4, attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#thm-61]
 referees: [attacks/round36-referee/referee-N99.md]
 superseded_by:
-tags: [dicke, even-swap-contraction, odd-k, round35]
+tags: [Dicke, even-swap-contraction, odd-k, round35]
 statement_sha: f51abc5b11dc385b
 ---
 
@@ -46,3 +46,4 @@ Oddness of $k$ is used only for $|J|$ even. Every $l$ in $I$, full-support or no
 
 - 2026-10-30 created in round 35 by agent W2-K, carding route Theorem 6.1(1),(2a) in place of S3185.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N99.md`): Correct. $\mathbf{1}_J \in \mathrm{Even}(C) \subseteq \mathrm{dir}(W_{l'})$ for $k$ odd, also on the zero class; a Hermitian Pauli has the printed form; [[S4000]] then gives (2), and $s_0 - k - 1 \ge k$ gives a non-zero target fo
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

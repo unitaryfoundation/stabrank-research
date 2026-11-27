@@ -14,7 +14,7 @@ related: [S2301, S0002, S0016, S3601]
 proofs: [attacks/round40-conditioning/M02-note.md]
 referees: [attacks/round40-conditioning/referee-U03.md]
 superseded_by:
-tags: [T-state, Pauli-spectrum, Clifford-symmetry, extent, round40]
+tags: [T-state, pauli-spectrum, Clifford-symmetry, extent, round40]
 lean:
 statement_sha: 0ccabff0414da2fa
 ---

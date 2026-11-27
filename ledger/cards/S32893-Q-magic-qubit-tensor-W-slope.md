@@ -4,7 +4,7 @@ aliases: [S32893]
 kind: question
 title: is lim chi((|0> + 2|1>) tensor W_b)/b > 1/2? (would give lambda(3) > 1/2)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S32892]
@@ -33,3 +33,4 @@ By [[S32892]] the limit exists, lies in $[\frac12,\lambda(3)]$, and a positive a
 
 - 2026-11-21 created in round 52 by line 04 (adversary).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

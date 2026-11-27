@@ -4,7 +4,7 @@ aliases: [S3786]
 kind: lemma
 title: Zero-loss hyperplane split for two phases with equal bilinear form
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100]
@@ -39,3 +39,4 @@ Proof: restrict $t\in L_V$ to $H_b$; the combination of $\tau_1,\tau_2$ collapse
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2460(3), S2466(2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. On $H_{1-b}$, $\tau_2=-\xi\tau_1$, so $\varpi^et$ is an $R$-combination of $\tau_1,\tau_l$ ($l\ge3$) and $\phi=\tau_1\mathbf 1_{H_{1-b}}\in\Sigma(V)$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

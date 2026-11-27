@@ -4,7 +4,7 @@ aliases: [S0680]
 kind: lemma
 title: slicing inequality a_max(V) <= max over the two slices + slicing cost; cost 0 for Z_j-invariant V
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0373, S0543]
@@ -37,3 +37,4 @@ The induction-on-qubits frame for Question 3.7 of round 28 route 01. Slices of s
 
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 refereed Correct by round 29 route 14 (`attacks/round29-depth/14-referee-04.md` S0680: $W_j$ identity, finiteness of the cost module, the inequality, $c_j\le a_{\max}$, the $Z_j$-invariant case and agreement with S0563 re-derived). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

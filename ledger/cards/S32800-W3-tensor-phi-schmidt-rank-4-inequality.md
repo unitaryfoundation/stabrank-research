@@ -4,7 +4,7 @@ aliases: [S32800]
 kind: theorem
 title: only Schmidt-rank-4 terms escape L-bras - 51 |T| >= 56 chi(phi) - 5 t_4 for decompositions of W_3 (x) phi by Z_L-odd stabilizer states
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0301, S0316, S0326, S0373]
@@ -35,3 +35,4 @@ Consequences (route file Section 1.4): the theorem implies [[S0367]] (with $t_4\
 
 - 2026-11-21 created in round 52 by line 01.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/06-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

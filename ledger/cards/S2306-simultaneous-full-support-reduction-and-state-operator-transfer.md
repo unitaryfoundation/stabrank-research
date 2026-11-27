@@ -14,7 +14,7 @@ related: [S2301, S2303, S1421]
 proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
-tags: [full-support, Clifford-rank, extent, reduction, Sinha-Lovitz, round31]
+tags: [full-support, Clifford-rank, extent, reduction, sinha-lovitz, round31]
 lean:
 statement_sha: 7a353fb0b885e434
 ---

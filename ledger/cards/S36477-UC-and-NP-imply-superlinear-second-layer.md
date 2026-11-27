@@ -4,7 +4,7 @@ aliases: [S36477]
 kind: theorem
 title: UC and NP imply gamma(m,m)/m -> infinity and chi(D^n_2)/n -> infinity
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0320, S36473, S35821, S36372, S36475]
@@ -35,3 +35,4 @@ Reduction. Fix $R$ and $k=4R$, suppose $\gamma(m,m)\le Rm$, and descend from $(m
 
 - 2026-11-22 created in round 55 by line 01.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); hypothesis now a theorem, moved to uses: S36475; one-sided assumes/concludes moved to related: S36476; refereed by attacks/round55-beyond-linear/06-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

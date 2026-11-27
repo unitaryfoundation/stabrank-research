@@ -21,17 +21,17 @@ In the setting of [[S2240]], let $c_l\in\mathbb Q(i)$, let $\tau_l=\kappa_l\,i^{
 
 ## Refereed (11)
 
-- [[S3871-two-term-collapse-on-phase-atoms|S3871]] **refereed** two-term collapse of a leader pair on each phase atom, with exact valuations (lemma)
-- [[S3872-cell-congruence-and-parity-and-phase-locks|S3872]] **refereed** 2-term cell congruence on a phase atom, parity lock at depth e_sh+2, phase lock at depth e_sh+3 (theorem)
-- [[S3873-gap-3-classification-on-the-leader-atom|S3873]] **refereed** gap-3 third pieces of a leader pair, extinction and two-cell emptiness on the leader atom (theorem)
-- [[S3874-phase-atom-dichotomy-on-high-leader-pairs|S3874]] **refereed** ambient-low subcriticality and phase-atom dichotomy on high-dimension leader pairs (theorem)
-- [[S3876-ambient-refined-layer-slicing-inequality|S3876]] **refereed** ambient-refined layer slicing inequality with pair and hull covers (theorem)
-- [[S3877-conditional-fixed-k-lower-bounds-from-slicing|S3877]] **refereed** conditional fixed-k lower bounds from ambient-refined layer slicing (theorem)
-- [[S3878-zero-crosstalk-web-on-high-parity-hulls|S3878]] **refereed** zero-crosstalk web correcting deep 3-cells on high parity hulls (theorem)
-- [[S3879-hull-form-slicing-inequality|S3879]] **refereed** hull-form layer slicing inequality off high parity hulls (theorem)
-- [[S4320-cells-on-a-congruent-flat-and-hub-absorption|S4320]] **refereed** Cells on a flat with congruent full sector - one proper piece is empty, two proper pieces cancel, pair and triple hubs jump to Ov_5 and Ov_6 (theorem, priority high)
-- [[S4321-leader-pair-hub-dichotomy|S4321]] **refereed** High leader pair with a realized third piece - regular pair hub or a proper piece of low relative codimension (theorem)
-- [[S4365-four-term-unit-pivot-shift|S4365]] **refereed** Four-term unit-pivot shift identity on a set with locked relative phases (lemma)
+- [[S3871-two-term-collapse-on-phase-atoms|S3871]] **refereed** two-term collapse of a leader pair on each phase atom, with exact valuations (lemma, priority archived)
+- [[S3872-cell-congruence-and-parity-and-phase-locks|S3872]] **refereed** 2-term cell congruence on a phase atom, parity lock at depth e_sh+2, phase lock at depth e_sh+3 (theorem, priority archived)
+- [[S3873-gap-3-classification-on-the-leader-atom|S3873]] **refereed** gap-3 third pieces of a leader pair, extinction and two-cell emptiness on the leader atom (theorem, priority archived)
+- [[S3874-phase-atom-dichotomy-on-high-leader-pairs|S3874]] **refereed** ambient-low subcriticality and phase-atom dichotomy on high-dimension leader pairs (theorem, priority archived)
+- [[S3876-ambient-refined-layer-slicing-inequality|S3876]] **refereed** ambient-refined layer slicing inequality with pair and hull covers (theorem, priority archived)
+- [[S3877-conditional-fixed-k-lower-bounds-from-slicing|S3877]] **refereed** conditional fixed-k lower bounds from ambient-refined layer slicing (theorem, priority archived)
+- [[S3878-zero-crosstalk-web-on-high-parity-hulls|S3878]] **refereed** zero-crosstalk web correcting deep 3-cells on high parity hulls (theorem, priority archived)
+- [[S3879-hull-form-slicing-inequality|S3879]] **refereed** hull-form layer slicing inequality off high parity hulls (theorem, priority archived)
+- [[S4320-cells-on-a-congruent-flat-and-hub-absorption|S4320]] **refereed** Cells on a flat with congruent full sector - one proper piece is empty, two proper pieces cancel, pair and triple hubs jump to Ov_5 and Ov_6 (theorem, priority archived)
+- [[S4321-leader-pair-hub-dichotomy|S4321]] **refereed** High leader pair with a realized third piece - regular pair hub or a proper piece of low relative codimension (theorem, priority archived)
+- [[S4365-four-term-unit-pivot-shift|S4365]] **refereed** Four-term unit-pivot shift identity on a set with locked relative phases (lemma, priority archived)
 
 ## Refuted: do not state these again (8)
 

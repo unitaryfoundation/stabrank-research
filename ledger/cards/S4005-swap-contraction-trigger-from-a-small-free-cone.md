@@ -4,7 +4,7 @@ aliases: [S4005]
 kind: proposition
 title: Swap-contraction trigger from a small free cone on a low-codimension subflat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3180, S4001, S4002]
@@ -14,7 +14,7 @@ related: [S3186, S3991]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#thm-71]
 referees: [attacks/round37-referee/referee-R07.md]
 superseded_by:
-tags: [dicke, even-swap-contraction, column-class, round35]
+tags: [Dicke, even-swap-contraction, column-class, round35]
 statement_sha: 3c3755df7a7995d1
 ---
 
@@ -43,3 +43,4 @@ The route's ending, "immediately triggers a contraction reducing $s_0 \to s_0 - 
 
 - 2026-10-30 created in round 35 by agent W2-K, carding route Theorem 7.1(2) in place of S3186.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R07.md`): Correct. Clauses (1), (2) are arithmetic on [[S3180]](2); the transfer to [[S4001]], [[S4002]] holds, with $s_0 \ge k + 2$ forced by each hypothesis. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4196]
 kind: theorem
 title: cell-closure layer bound with the exponent at mu = 4 corrected to 5, forcing deep multiplicity >= k/(2+eps)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0041, S0100, S0620, S1620, S2100, S4240]
@@ -47,3 +47,4 @@ Proof. As in S2104: [[S2102]](b), first sentence, gives a stabilizer-spanned $V'
 - 2026-10-30 Created by Y3 as the corrected form of S2104. attacks/round36-referee/Y3-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N43.md`): Minor. Inequality chain, arithmetic, Consequence and $k=5$ all check. Two repaired slips: $e^{\min}\le e$ needs S0101, unlisted; monotonicity of $s$ is not in sealed S2100. |
 - 2026-10-31 Uses the first sentence of (b) only, kept in S4240; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

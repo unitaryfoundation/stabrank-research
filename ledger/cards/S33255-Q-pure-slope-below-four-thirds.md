@@ -4,7 +4,7 @@ aliases: [S33255]
 kind: question
 title: is the pure slope lim pi(b)/b of psi_{3,b} below 4/3? (pi(4) <= 5, pi(5) <= 6 or pi(6) <= 7 would suffice)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0326, S33251, S33252]
@@ -33,3 +33,4 @@ With $\pi(b)$ as in [[S33251]], is $\lim_{b\to\infty}\pi(b)/b<\frac43$, that is,
 
 - 2026-11-21 created in round 52 by line 14.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

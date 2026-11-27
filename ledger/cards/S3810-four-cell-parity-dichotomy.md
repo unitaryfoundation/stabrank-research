@@ -4,7 +4,7 @@ aliases: [S3810]
 kind: proposition
 title: 4-cell parity dichotomy under top-pair collapse across a gap of at least 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2120, S2500, S2501]
@@ -40,3 +40,4 @@ The proof does not use [[S2502]], so this card is untouched by its refutation.
 
 - 2026-10-30 created in round 35 by agent W2-B as the successor of S2504, clause 1.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R19.md`): Correct. S2500 gives $|T_{\max}|\in\{2,4\}$; reduction mod $\varpi^3$ gives constancy; S2501(2) on three terms gives exactly two tops, and $e_k\ge e_m$ rules out the third pairing. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

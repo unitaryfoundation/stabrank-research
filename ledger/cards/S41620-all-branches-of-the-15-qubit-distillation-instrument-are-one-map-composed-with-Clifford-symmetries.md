@@ -12,7 +12,7 @@ related: [S41581, S41624, S41627, S41583, S0023]
 proofs: [attacks/round64-spectral-point/11-rank-reducing-instruments.md]
 referees: [attacks/round64-spectral-point/32-referee-lines-10-11.md]
 superseded_by:
-tags: [T-state, distillation, instrument, clifford-symmetry, approximate-rank, round64]
+tags: [T-state, distillation, instrument, Clifford-symmetry, approximate-rank, round64]
 lean:
 statement_sha: bf4d289b6408679e
 ---

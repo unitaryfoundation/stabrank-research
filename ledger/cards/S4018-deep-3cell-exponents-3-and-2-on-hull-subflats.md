@@ -4,7 +4,7 @@ aliases: [S4018]
 kind: theorem
 title: Deep 3-cell support exponents 3 at gap 1 and 2 at gap at least 2 on hull subflats
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2781, S4010, S4017]
@@ -37,3 +37,4 @@ The sets are stated with $\mathcal P_T$, which holds all high pieces; the route'
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3202 clause 3.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. S4017 dichotomy: A gives $2^{\dim F-2}$; B at $\delta=1$ is degree 3 and non-zero at $x_0$; B at $\delta\ge2$ is a two-term sum, S2781(3). Support lies in $\Lambda_k\cup\mathcal P_T$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

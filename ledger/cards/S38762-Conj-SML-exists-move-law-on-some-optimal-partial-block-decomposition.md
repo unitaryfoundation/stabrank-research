@@ -4,7 +4,7 @@ aliases: [S38762]
 kind: conjecture
 title: Conj SML_exists - below the cap, whenever f(c) = chi(W_m^j x W_c) <= 2 chi(W_m^j) with m/2+1 <= c <= m, some optimal decomposition of W_m^j x W_c loses at least c0 r chi(W_m^j)/m dimensions under an admissible map contracting r block qubits onto W_m^j x W_(c-r); weaker than SML (S38725), implies PBIL (S38761)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -42,3 +42,4 @@ Restatement checks.
 
 - 2026-11-23 carded by the round-59 coordinator from the proposal of referee 05.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

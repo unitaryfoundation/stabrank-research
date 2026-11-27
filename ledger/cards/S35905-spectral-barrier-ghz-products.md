@@ -4,7 +4,7 @@ aliases: [S35905]
 kind: proposition
 title: spectral barrier - GHZ_m (x) GHZ_m has the cut ranks of W_m (x) W_m at every cut and its spectra at doubly balanced cuts, |0^n> + |1^n> + |+^n> has the cut ranks of D^n_2, so the operator picture on spectral data proves at most 1 and 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ The barrier of round 54 line 04, task (3). The inequalities of [[S35900]], [[S35
 
 - 2026-11-22 created in round 54 by line 04.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

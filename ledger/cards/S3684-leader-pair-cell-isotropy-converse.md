@@ -4,7 +4,7 @@ aliases: [S3684]
 kind: theorem
 title: Almost pure leader-pair m-cells are isotropic with codimension at least r_12
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2860, S3680, S3683]
@@ -40,3 +40,4 @@ Note section 3.
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3342.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N77.md`): Correct. $A_T \setminus \Omega_T^\circ = A_T \cap (U_{\le T_*} \cup \mathrm{Ov}_{m+1})$, so S3680 and S3683 force $\ell_{12}$ constant and $\rho = 0$; the isotropic dimension bound gives the codimension. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

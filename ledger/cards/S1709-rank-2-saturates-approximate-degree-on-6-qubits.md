@@ -4,7 +4,7 @@ aliases: [S1709]
 kind: computation
 title: on 6 qubits rank-2 targets already attain the maximum of deg_1/8 and deg_1/16 over all 0/1 functions; compositions on <= 6 qubits do not exceed it
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0180]
@@ -36,3 +36,4 @@ Independent check (referee): `uv run --with numpy python scripts/r30_11_check.py
 
 - 2026-10-10 created in round 30 by route 05.
 - 2026-10-10 refereed Correct after fixes by round 30 route 11 (`attacks/round30-structure/11-referee-05.md` Section 8): `r30_05_small.py` re-run (identical output), covering radius and both examples checked by independent code. Statement (unbuilt) amended: old "Over the $28$ block compositions", new "Over the $32$ block compositions" (the family described has $11+11+5+5=32$ members, all listed in the log; the maxima are unchanged); and old "$p\in\mathbb F_2[x_1,\dots,x_6]$", new "$p\in\mathbb F_2[x_0,\dots,x_5]$" (the examples index coordinates from $0$). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

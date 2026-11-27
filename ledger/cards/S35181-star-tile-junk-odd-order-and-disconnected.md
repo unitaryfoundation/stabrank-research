@@ -4,7 +4,7 @@ aliases: [S35181]
 kind: theorem
 title: star-tile junk - rank exactly (m+1)/2 for connected Gamma of odd order m; for disconnected Gamma c >= ceil((M-2b)/2), so k=3 star tiles and k=2 star tiles with at most 8 odd components cost at least 1/15 and 19/120
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0030, S35122, S35180]
@@ -40,3 +40,4 @@ OPEN. For $k=2$ with $o\ge9$ odd components the bound (b) allows ratios below $\
 
 - 2026-11-22 created in round 52 by the NC4 referee (fix card for S35122).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

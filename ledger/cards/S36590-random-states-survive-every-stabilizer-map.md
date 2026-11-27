@@ -4,7 +4,7 @@ aliases: [S36590]
 kind: theorem
 title: survival cap - a random stabilizer state survives every nonzero stabilizer map with probability above 0.419, so O(n) random states meet every survival count of bounded complexity with values at most 4n
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001]
@@ -35,3 +35,4 @@ Let $c_*=\prod_{k\ge1}(1+2^{-k})^{-1}>0.419$. (a) For every stabilizer state $\t
 
 - 2026-11-22 created in round 55 by line 04.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

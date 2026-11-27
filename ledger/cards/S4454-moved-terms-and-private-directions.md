@@ -4,7 +4,7 @@ aliases: [S4454]
 kind: theorem
 title: Moved terms - density is controlled by the terms a twisted translation moves; private direction gives 1/4; delta_0 has every direction moving order n^2/log n terms
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S3421, S4391]
@@ -43,3 +43,4 @@ Limit: the recursion $d(s)\ge\frac12d(2\tau)$ gains only if $\tau<s/2$. The towe
 
 - 2026-10-31 created in round 39 by agent L01.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T01.md`): Correct. $P\phi_j$ is a scalar times a character times $\phi_j$, supports give the factor $\frac12$, clause 2's $\zeta$ argument and clause 3's two-point support hold; constants from S3421(2) and S4391 at $t=2\tau$ recomputed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

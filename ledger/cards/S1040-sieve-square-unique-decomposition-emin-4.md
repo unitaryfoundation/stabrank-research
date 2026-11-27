@@ -4,7 +4,7 @@ aliases: [S1040]
 kind: computation
 title: t_2 tensor t_2 at n0 = 7 has a unique 4-term decomposition; e_min(t_2 tensor t_2) = 4 for every n0 >= 7
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0101, S0124, S0125, S0182, S0373, S0378, S0580, S0581, S0583, S0586, S1042, S1043, S1044]
@@ -37,3 +37,4 @@ Answers [[S0588]] (yes). On the odd hyperplane $t_2^{(n_0)}$ is $w_N=\mathbf 1_{
 
 - 2026-10-10 created in round 29 by route 22.
 - 2026-10-10 refereed Correct by round 29 route 49 (`attacks/round29-depth/49-referee-22.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

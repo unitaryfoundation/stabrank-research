@@ -4,7 +4,7 @@ aliases: [S38373]
 kind: question
 title: Q - sum-free Z_q-gons of W_m - is W_m = (1/q) sum_alpha X^(alpha) with X^(alpha) = 0 off a set A free of solutions to s1+s2+s3 = 0 and sum over nontrivial characters of chi(eta^(chi))^3 <= m^(2+eps), infinitely often for every eps?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S0030, S38370]
@@ -38,3 +38,4 @@ Restatement check. (1) A positive answer does not by itself refute TG$'$: that n
 
 - 2026-11-23 created in round 58 by line 04 (tower adversary).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

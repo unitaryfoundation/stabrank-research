@@ -4,7 +4,7 @@ aliases: [S0180]
 kind: lemma
 title: rank-2 support lemma for unit-supported targets (distinct flats depth 0, same flat depth exactly 2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100]
@@ -38,3 +38,4 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0180). Random ch
 - 2026-10-10 refereed Correct after fixes by round 29 route 24 (`attacks/round29-depth/24-referee-r25-05.md`): proof re-derived; the route's step "a sum of two $\mu_4$ elements never has modulus 1" assumed $c_2/c_1\in\mu_4$ before it was known and is replaced by the cube-root argument over $\mathbb Q(i)$ (Description). Statement unchanged. Status set to refereed.
 - 2026-10-30 Edge S0110 dropped: route 05 Lemmas 1.1 and 1.2 are direct, and S0110 appears only in a remark; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Minor. Step "sum of two $\mu_4$ elements" is false for units like $(3+4i)/5$; repaired by $\zeta_3\notin\mathbb Q(i)$. All clauses re-derived. Needs S0100's $\mathbb Q(i)$ setting, which "units" and $v_\varpi$ presuppose. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

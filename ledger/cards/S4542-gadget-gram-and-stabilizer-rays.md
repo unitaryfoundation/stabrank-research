@@ -4,7 +4,7 @@ aliases: [S4542]
 kind: theorem
 title: The E(6) gadget - exact Gram matrix, exactly seven phases and eleven stabilizer rays in its span, and rigidity of the six-dimensional spans V^(j)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S3505, S4460, S4532, S4540]
@@ -46,3 +46,4 @@ Tensor powers: $K\le s/\lambda$ and S4532 give least eigenvalue at most $(7/64)^
 
 - 2026-10-31 created in round 40 by agent M01.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U01.md`): Correct. All five $f_j$ rederived from the sealed $q_j$, all 63 table entries recomputed, $n_P$ recounted, three cubics recomputed, Lemma 3.2 graph and every support size rechecked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

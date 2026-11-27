@@ -14,7 +14,7 @@ related: [S3040, S3045]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-6]
 referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
-tags: [round35, dicke, lucas-theorem, free-cone, reed-muller]
+tags: [round35, Dicke, lucas-theorem, free-cone, reed-muller]
 lean:
 statement_sha: 5d3b3214389993fa
 ---

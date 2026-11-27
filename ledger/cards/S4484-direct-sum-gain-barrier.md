@@ -4,7 +4,7 @@ aliases: [S4484]
 kind: proposition
 title: direct-sum barrier - a gain g over Q(n) gives chi(D^n_k) >= g and a decomposition of delta_0 with O(2^(n/2)/g) terms
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0004, S4481, S4483]
@@ -42,3 +42,4 @@ It does not exclude a polynomial gain over $Q(n)$ below $\chi(D^n_k)$ when $Q$ i
 - 2026-10-31 created in round 39 by agent L04.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T07.md`): Correct. Three clauses are two-line consequences of S4483 and S4481(3). Constants hold in every case. Frontmatter `kind: corollary` is rejected by `build.py`, must become `proposition`. |
 - 2026-10-31 Its last clause compares with $2^{n/2}$, which is not the best upper bound on $Q$: see S4532. The clause $\chi(D^n_k)\ge g$ is what matters.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

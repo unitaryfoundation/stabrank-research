@@ -4,7 +4,7 @@ aliases: [S4190]
 kind: theorem
 title: classification of 2-way cells for 0/1 targets with the corrected depth-0 family and phases
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0100, S2100]
@@ -63,3 +63,4 @@ Proof. For $x\in C$, $t(x)=(b_1+b_2\omega(x))\tau_1(x)$, so $b_1+b_2\omega(x)\in
 - 2026-10-30 created in round 36 by agent Y3 as the successor of S2122.
 - 2026-10-30 Created by Y3 as the successor of S2122. attacks/round36-referee/Y3-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N43.md`): Correct. Cramer table and normal forms rechecked row by row; no row is missing, phases, $\epsilon$, valuations and the real case all follow. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

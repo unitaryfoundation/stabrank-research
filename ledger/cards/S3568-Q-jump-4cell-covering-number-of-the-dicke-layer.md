@@ -14,7 +14,7 @@ related: [S3271, S3273, S3103, S3102, S3104, S3106, S2560, S1640, S0065, S0622, 
 proofs: []
 referees: []
 superseded_by: S3569
-tags: [question, dicke-layer, k-7, 4-overlap, jump-cells, covering-number, combinatorial-core]
+tags: [question, dicke-layer, k7, 4-overlap, jump-cells, covering-number, combinatorial-core]
 statement_sha: 261e215106c235a7
 ---
 

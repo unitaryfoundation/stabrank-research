@@ -4,7 +4,7 @@ aliases: [S36782]
 kind: theorem
 title: second layer beyond linear - gamma(m,m) >= (1/8 - o(1)) m log m / log log m, so gamma(m,m)/m -> infinity and chi(D^n_2) >= (1/16 - o(1)) n log n / log log n, without NP
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0320, S35821, S36372, S36781]
@@ -35,3 +35,4 @@ The round-55 target, unconditionally (modulo S36660 through S36781). Descent of 
 
 - 2026-11-22 created in round 55 by line 10.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/14-referee-10a.md, attacks/round55-beyond-linear/15-referee-10b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

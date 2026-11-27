@@ -4,7 +4,7 @@ aliases: [S1720]
 kind: lemma
 title: phase stripping - phases cost 3(n/2+1) states per piece, so the division lemma is equivalent to the real halving lemma for flat counts
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0820, S0822, S0986]
@@ -37,3 +37,4 @@ So the division lemma [[S0985]] has nothing to do with phases: they cost $O(n)$ 
 - 2026-10-10 created in round 30 by route 06.
 - 2026-10-10 refereed Correct by round 30 route 14 (`attacks/round30-structure/14-referee-06.md`, S1720 section). Re-derived: the pointwise values of $(\zeta-1)/\varpi$; $c/\varpi=-i\varpi c/2$; each phase level set is a quadric level set on a flat (ladder S0822); both directions of (ii) with their constants, $P+3\lfloor n/2\rfloor+4$ and $P^2$, and the weak-form exponents $C+2$ and $C^2+C$. `scripts/r30_06_check.py` was re-run. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Correct. The identity, unit arithmetic, three ladders, both HL/DL implications and both weak exponents re-derived. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

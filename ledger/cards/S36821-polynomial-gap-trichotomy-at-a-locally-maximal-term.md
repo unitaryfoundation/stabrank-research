@@ -4,7 +4,7 @@ aliases: [S36821]
 kind: theorem
 title: polynomial gap trichotomy - in S36473 the loss (p-1)/3^k can be replaced by (p-1)/(k(k+1)); if k(k+1)(Lambda(K)+log2 k) < p-1, a block-directed Pauli fixes k+1 terms or the top term is padded by fewer than k terms sharing one; rate (p/K^(1/2+o(1)))^(1/2)/2 unless padded
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S36473, S36820, S35820, S36660, S35821, S36474]
@@ -37,3 +37,4 @@ Corollary: with $k^*$ the largest $k$ allowed by (b), $k^*+2\ge\sqrt{(p-1)/(\Lam
 
 - 2026-11-22 created in round 55 by line 11.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/13-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

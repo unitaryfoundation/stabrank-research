@@ -4,7 +4,7 @@ aliases: [S39480]
 kind: lemma
 title: elimination calculus - a block-elimination recurrence with step factor rho and code bound M gives b_k <= M sum rho^j; cheap steps rho = 1 + kappa r^(-beta) give exponent 1/(2+beta), rich clusters log M <= C r^a L give a/(1+a), and rho >= 2 with exponential codes pins 1/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S2301, S4391]
@@ -42,3 +42,4 @@ Meaning for the quadratic uncertainty principle: an exponent $\gamma<\frac12$ ne
 
 - 2026-11-23 created in round 60 by line 03 (structured block elimination).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/09-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

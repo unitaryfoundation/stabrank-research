@@ -4,7 +4,7 @@ aliases: [S37104]
 kind: proposition
 title: switching - every five-term padding whose petals surround a 2-flat and whose twelve petal points form a circuit has an unpadded decomposition of the same profile
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S37100, S37101]
@@ -35,3 +35,4 @@ Keep $u_1,u_2,u_3$; with $T_4=\{a,b,c\}$ and $z=a+b+p_3$, the sets $\{a,b,p_3,z\
 
 - 2026-11-23 created in round 55 by line 19 (LNP0 adversary).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/21-referee-19.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

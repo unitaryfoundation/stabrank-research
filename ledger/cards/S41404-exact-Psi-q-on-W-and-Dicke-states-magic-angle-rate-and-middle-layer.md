@@ -4,7 +4,7 @@ aliases: [S41404]
 kind: theorem
 title: Exact closed-form Psi_q(W_m) and Psi_q(D^n_k), Bell-basis multinomial formula and exponential rate R(p) of Psi_2(D^n_{pn}), magic-angle identity R(sin^2(pi/8)) = log2(3/4), and middle-layer Theta(m^-2) scaling
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S2305, S41165, S41400]
@@ -58,3 +58,4 @@ Elementary exact evaluation of $\Psi_q$ on the entire Dicke and $W$-state famili
 ## History
 
 - 2026-11-25 created in round 62 by line 26.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S34254]
 kind: proposition
 title: strong diversity is a row bound on squared overlaps - a strongly K-diverse set has sum over s' of |<s,s'>|^2 at most K - 1 + |T| 2^(-d_s)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34250]
@@ -14,7 +14,7 @@ related: [S34101, S34104, S34220, S34256]
 proofs: [attacks/round52-first-rungs/52-cancellation-rigidity.md]
 referees: [attacks/round52-first-rungs/60-referee-52.md]
 superseded_by:
-tags: [structure, diversity, overlap, Gram]
+tags: [structure, diversity, overlap, gram]
 lean:
 statement_sha: d4e8a369071ac4dc
 ---
@@ -38,3 +38,4 @@ Reading. The strong diversity of [[S34104]], which by [[S34101]] holds for every
 
 - 2026-11-22 created in round 52 by line 52.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/60-referee-52.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S39602]
 kind: conjecture
 title: Conj CMP^Q_stall - at every W-tower stall step some optimal decomposition has Q-weighted effective count on the odd product domain O^(j+1) at most m^o(1) times its size
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S39400]
@@ -49,3 +49,4 @@ Restatement check.
 
 - 2026-11-23 created in round 60 by referee 06 (of line 01).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

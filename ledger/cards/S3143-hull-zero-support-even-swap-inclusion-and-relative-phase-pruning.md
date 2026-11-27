@@ -11,7 +11,7 @@ round: attacks/round31-argon
 uses: [S0001, S2142, S2240, S2303, S2420, S2421, S2422, S2545, S2560, S2568, S2620, S2760, S2761, S2762, S2763, S2820, S2821]
 related: [S0023, S0045, S0351, S0622, S2149, S3140, S3144, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-tags: [dicke, layer-hull, zero-support-even-swap, singleton-pinning, downward-induction, relative-phase]
+tags: [Dicke, layer-hull, zero-support-even-swap, singleton-pinning, downward-induction, relative-phase]
 superseded_by: S3966
 statement_sha: 62fcdb64cb23ed23
 ---

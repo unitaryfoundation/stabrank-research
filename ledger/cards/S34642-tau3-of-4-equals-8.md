@@ -4,7 +4,7 @@ aliases: [S34642]
 kind: theorem
 title: tau_3(4) = 8, so tau_3(l) = 2l for l <= 4 - proved by hand with Theorem 48.1 applied plane by plane
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33460, S33623, S34070, S34072, S34073, S34430, S34433, S34435, S34641, S34643]
@@ -35,3 +35,4 @@ Consequences in [[S34644]]: $\tau_3(6)\ge11$ (first open instance of [[S34437]])
 
 - 2026-11-22 created in round 52 by line 65.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/72-referee-65.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

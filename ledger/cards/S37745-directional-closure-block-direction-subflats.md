@@ -4,7 +4,7 @@ aliases: [S37745]
 kind: theorem
 title: directional closure - random subflats in block directions; in every local annulus some term is near-invariant or locally linear along the block, and shared factors are at local distance zero (NORM-BASED)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S2303, S35820, S36660, S36820, S37300, S37382]
@@ -36,3 +36,4 @@ Lemma Q with the random subspace drawn inside a fixed direction space $E$ (here:
 
 - 2026-11-23 created in round 57 by line 03.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

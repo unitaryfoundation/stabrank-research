@@ -4,7 +4,7 @@ aliases: [S4356]
 kind: proposition
 title: Gap-one sign lock on Type 2+1+1 cells - parity of the third phase, sign fixed by the parity of the fourth, sharp floor
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2342, S3688, S3928]
@@ -46,3 +46,4 @@ Proof: S3928 gives a unit $w = \varpi^{e_3}(c_{l_1} + \zeta c_{l_2})$. S2240(1) 
 - 2026-10-31 created in round 38 by agent P04, successor of S3345.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q08.md`): Correct. Clauses 1, 2 recomputed from S3928, S2240(1) and $1\pm i$. Both examples of clause 3 recomputed entry by entry and realized by S3688. Extra tests at gaps 1, 2 agree. All cited cards refereed. |
 - 2026-10-31 attacks/round38-prove/P04-report.md: successor of S3345: parity locked, sign fixed by the parity of the fourth phase at $e_4 \ge e_{\mathrm{sh}}+2$, floor sharp.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

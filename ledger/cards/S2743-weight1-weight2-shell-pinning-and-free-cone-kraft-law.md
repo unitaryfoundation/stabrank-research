@@ -14,7 +14,7 @@ author: round31-argon-23
 uses: [S0047, S1640, S2240, S2400, S2540, S2560, S2561, S2568]
 related: [S2149, S2742, S2744]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, weight-1-shell, weight-2-shell, free-cone-inheritance, kraft-sum-rule, round31]
+tags: [Dicke, weight-1-shell, weight-2-shell, free-cone-inheritance, kraft-sum-rule, round31]
 superseded_by: S4131
 statement_sha: 96f703bc0414d8d6
 ---

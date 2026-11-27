@@ -5,7 +5,7 @@ kind: proposition
 status: deprecated
 referees: []
 priority: high
-tags: [dicke, stabilizer-rank, walsh-hadamard, 2-adic, full-support, synthesis]
+tags: [Dicke, stabilizer-rank, walsh-hadamard, 2-adic, full-support, synthesis]
 uses: [S0420, S3502, S3505, S3506, S3508, S3510, S3513, S3515, S3518, S4202, S4260, S4284]
 related: [S2107, S2545, S0001, S4202]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]

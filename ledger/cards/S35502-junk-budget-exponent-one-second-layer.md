@@ -4,7 +4,7 @@ aliases: [S35502]
 kind: theorem
 title: junk budget one power lower at the second layer - binom(n,2) <= 8|T|(log2(1 + B2/|T|) + 5), and decompositions of D^n_2 have sum of (d_s + 1) >= (n^2 - 1)/8
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S35500]
@@ -37,3 +37,4 @@ Readings. Exponent $1$ in the log-junk, against $2$ in the covering budgets (lin
 
 - 2026-11-22 created in round 53 by line 09.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/11-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

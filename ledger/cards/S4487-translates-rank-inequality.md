@@ -4,7 +4,7 @@ aliases: [S4487]
 kind: proposition
 title: translate inequality - sum_j 2^(rank of A_j mod 2) >= |supp of Walsh transform of f| for every decomposition; a decomposition of delta_0 has a term of rank >= n - log2 s
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -39,3 +39,4 @@ Checks: $\tfrac12(1+(-1)^x)$ on one bit, $1+1=2$, equality. $\mathbf 1^2_1$: bot
 
 - 2026-10-31 created in round 39 by agent L04.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T08.md`): Correct. Translate span equals character span of $\mathrm{supp}\,\hat f$, and (P2) puts it in $\sum_j2^{\mathrm{rk}\bar A_j}$ phases; $\bar A$ includes the diagonal; equality on $i^x$ and $(-1)^{x_1x_2}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

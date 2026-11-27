@@ -4,7 +4,7 @@ aliases: [S3784]
 kind: proposition
 title: Leaf, piece and codimension bounds for a telescoping flat-complement tree
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2360]
@@ -41,3 +41,4 @@ Proof: every root-to-leaf path has at most $e$ edges; each adds at most $m_*$ to
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2363(2).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R05.md`): Correct. Paths have at most $e$ edges, each adds at most $m_*$ to codimension, $\ell(h)\le1+m_*\ell(h-1)$ gives $(m_*+1)^e$; every leaf has $M\le I_*$. All three bounds check. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

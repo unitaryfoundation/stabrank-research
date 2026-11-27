@@ -4,7 +4,7 @@ aliases: [S40684]
 kind: theorem
 title: multi-block linear absorption breaks m^2 up to (Jm)^2 / log(Jm) and uniform Dicke linear absorption up to n^2 / log n for all 1 <= k <= n - 1 (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0300, S0314, S3796, S40484, S40486, S40489, S40683]
@@ -40,3 +40,4 @@ Combines multi-block fat-kernel extraction ([[S40683]]) with [[S40484]](a),(b) t
 ## History
 
 - 2026-11-25 created in round 62 by line 08 (wave 2).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

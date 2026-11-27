@@ -4,7 +4,7 @@ aliases: [S4412]
 kind: theorem
 title: rank-attaining 0/1 targets on loopy cluster hypergraphs without mixed footprints have e(B,t) <= 2 log2 M, with block doubling along levels
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0001, S0100, S2500, S2508, S4190]
@@ -46,3 +46,4 @@ Open: footprints meeting pieces with different cell values, where $\lambda_b=-1$
 - 2026-10-31 created in round 38 by agent P10 as the successor of S2510.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q19.md`): Correct. Steps 0 to 7 rederived: star of cells, $\lambda$ constant on footprints, $e_b=e_p-\delta_b$, independence forces a shallow block, identity (3) pointwise, cost $r_p-1$ per block. Constant 2 tight at $M=2$. |
 - 2026-10-31 Created in round 38 as successor of S2510: rank-attaining loopy hypergraphs without mixed footprints have $e(B,t)\le2\log_2M$; see attacks/round38-prove/P10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

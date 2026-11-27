@@ -4,7 +4,7 @@ aliases: [S3771]
 kind: lemma
 title: at most one of the four anchor atoms of a deep 3-cell vanishes, with its location
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S3761, S3762]
@@ -35,3 +35,4 @@ The sealed S2981 summary argues via "the difference between any two distinct sig
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the "at most one atom" clause of S2981(2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Correct. The three cases exhaust the range and each was checked term by term. At $e_1=2$, $e_3=1$ is forced, $\Theta(0,1)$ has least valuation $0$ uniquely, and $\Theta(1,0)-\Theta(1,1)=2c_{l_3}\zeta_{13}^*\ne0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

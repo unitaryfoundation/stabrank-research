@@ -4,7 +4,7 @@ aliases: [S36862]
 kind: lemma
 title: inflation - tensoring a local padding with a stabilizer state keeps it a profile-minimal optimal padded decomposition, with any block projection and a shared block-directed Pauli
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0316, S36991]
@@ -35,3 +35,4 @@ Proof: $\chi(h_0\otimes s)=\chi(h_0)$ (bra $I\otimes\langle s|$); by S36860(e) e
 
 - 2026-11-22 created in round 55 by line 12.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/16-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

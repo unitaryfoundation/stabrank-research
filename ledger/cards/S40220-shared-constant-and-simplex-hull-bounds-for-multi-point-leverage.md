@@ -4,7 +4,7 @@ aliases: [S40220]
 kind: proposition
 title: shared-constant and simplex-hull bounds for multi-point leverage - v(m) <= m (q(m) - 1) + 1 < m q(m) and v(m) <= ceil(m/(floor(log2 m)+1)) Q(m - floor(log2 m)); RDS_eta is false for eta >= 1
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S4460, S4483, S40161]
@@ -14,7 +14,7 @@ related: [S40162, S39401, S39941, S40130, S39984]
 proofs: [attacks/round61-gain/09-referee-referee-cards.md]
 referees: []
 superseded_by:
-tags: [leverage, robust-rank, full-support, W-state, norm-based, construction, round61]
+tags: [leverage, robust-rank, full-support, W-state, NORM-BASED, construction, round61]
 lean:
 statement_sha: e7b436de0c31419a
 ---
@@ -48,3 +48,4 @@ Meaning.
 
 - 2026-11-23 created in round 61 by referee 09 (second check of the wave-1 referee cards).
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); open card S39984 moved from uses to related; proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

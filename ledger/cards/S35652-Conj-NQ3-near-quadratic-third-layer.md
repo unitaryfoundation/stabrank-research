@@ -4,7 +4,7 @@ aliases: [S35652]
 kind: conjecture
 title: NQ3 - chi(D^n_3) >= c n^2 / log n for all large n
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ Equivalent to the face-dimension target UD [[S35651]] ([[S35653]], [[S35654]]).
 
 - 2026-11-22 created in round 53 by line 13.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

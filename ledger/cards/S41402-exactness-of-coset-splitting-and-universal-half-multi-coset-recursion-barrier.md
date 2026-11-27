@@ -4,7 +4,7 @@ aliases: [S41402]
 kind: theorem
 title: Asymptotic exactness of coset-splitting monotonicity (S41280/S41400) and universal gamma = 1/2 multi-coset splitting recursion barrier on the compressed chain at n = ceil(sqrt(s))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S3505, S4456, S4461, S40641, S41165, S41280, S41400]
@@ -50,3 +50,4 @@ Elementary barrier sealing Route 1A (multi-coset splitting via [[S41280]](1)/[[S
 ## History
 
 - 2026-11-25 created in round 62 by line 26.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S1481, S1485, S2107, S3567, S0001, S0004]
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: []
-tags: [diagonal-clifford, walsh-hadamard, dicke, multilinear-degree, pure-cz, alternating-matrices, round32, krypton]
+tags: [diagonal-clifford, walsh-hadamard, Dicke, multilinear-degree, pure-cz, alternating-matrices, round32, krypton]
 statement_sha: 5f03204108e32d71
 ---
 

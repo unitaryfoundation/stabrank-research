@@ -4,7 +4,7 @@ aliases: [S37941]
 kind: theorem
 title: existence-form move-drop descent - if for every c in [ceil(a/2)+2, a] some optimal decomposition of Phi (x) W_c has a move to Phi (x) W_(c-r) of drop at least r g, then chi(Phi (x) W_a) >= (floor(a/2) - 1) g
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0337, S35821]
@@ -37,3 +37,4 @@ The common template of the round-57 existence-form sharing laws. Kill counts are
 
 - 2026-11-23 created by the round-57 referee of line 04 (`09-referee-04.md`), merging the reductions S37786, S37704, S37666 into one template.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

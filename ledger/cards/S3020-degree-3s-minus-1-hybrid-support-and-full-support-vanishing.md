@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: [attacks/round35-repair/referee-R12.md]
-tags: [dicke, full-support-sector, sinha-lovitz, reed-muller, relative-phase-degree, downward-induction, round31]
+tags: [Dicke, full-support-sector, sinha-lovitz, reed-muller, relative-phase-degree, downward-induction, round31]
 statement_sha: c0f86667fea7213b
 ---
 

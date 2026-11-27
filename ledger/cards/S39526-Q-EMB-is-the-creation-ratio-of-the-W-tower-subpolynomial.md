@@ -4,7 +4,7 @@ aliases: [S39526]
 kind: question
 title: Question EMB - at a fixed height J, is the creation ratio F_J(m) / fs(|0^(J(m-2))>) of the W tower at most m^o(1)? yes means skeleton uncertainty in phase-count form is exponent-equivalent to the AND bound; no means it is strictly easier, with the gain a tower-rank bound
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S2303, S39522]
@@ -46,3 +46,4 @@ Restatement check.
 
 - 2026-11-23 created in round 60 by line 04 (embedding adversary).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

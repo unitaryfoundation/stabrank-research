@@ -4,7 +4,7 @@ aliases: [S0404]
 kind: proposition
 title: the sieve target has a whole-web Pauli split iff n = 0 mod 4 (n >= 7)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0403, S4221]
@@ -33,3 +33,4 @@ Route 03 of round 26, Prop 3.3. Both projections must be multiples of stabilizer
 - 2026-10-05 created and proved in round 26 by route 03.
 - 2026-10-31 Edge S0203 re-pointed to S4221: the parenthetical equivalence uses the rank equalities and concatenation; see attacks/round36-referee/Y6-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R09.md`): Minor. Case analysis on $a$ is sound in both directions. $O,e_2$ are undefined in the sealed text (read from S0403), and the sealed parenthetical cites refuted S0203; S4221 supplies it. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

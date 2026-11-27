@@ -4,7 +4,7 @@ aliases: [S3662]
 kind: theorem
 title: Unit-pivot shift identity on realized Type 2+1+1 branches at e_4 >= e_sh + 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3660]
@@ -42,3 +42,4 @@ Proof: the phase relations of S3660 express $\tau_{l_1}, \tau_{l_2}, \tau_{l_3}$
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3324.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. Three phase relations of S3660 give the identity; $L$ is linear with $L(c) = \tilde{c}_{1234} \in M$ and coefficients in $\mu_4$, which gives both consequences. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

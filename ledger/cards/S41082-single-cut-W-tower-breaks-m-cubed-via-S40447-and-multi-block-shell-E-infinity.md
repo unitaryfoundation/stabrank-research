@@ -4,7 +4,7 @@ aliases: [S41082]
 kind: theorem
 title: single-cut W-tower breaks m^3 up to m^(28/9 - o(1)) by combining S40447 with multi-block average-Schmidt-rank shell-E_infinity S40923 (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S40447, S40923]
@@ -40,3 +40,4 @@ Proof: Since $g:=\chi(W_m^{\otimes J})\ge\chi(W_m)=\lceil m/2\rceil\ge m/2$ ([[S
 ## History
 
 - 2026-11-25 created in round 62 by referee 18 (combining refereed S40447 and S40923).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1767]
 kind: computation
 title: unions of layers on 8 qubits - complete optimal lists for the 52 targets with chi <= 3 (max span depth 2, e_min = 2 for 36), chi = 4 exactly for 20 more, the other 439 have chi >= 4
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0004, S0100, S0101, S0373, S1766]
@@ -31,3 +31,4 @@ Lifts by [[S0373]](4) through the four symmetric slices from the complete $n=7$ 
 ## History
 
 - 2026-10-10 created in round 30 by route 08.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

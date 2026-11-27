@@ -4,7 +4,7 @@ aliases: [S41572]
 kind: proposition
 title: spectral points are at most the three-party asymptotic rank - the bound S41568 needs asymptotic rank above 2^(n/3), and S41565 gives a d x d x d tensor of asymptotic rank above d
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561, S41568]
@@ -38,3 +38,4 @@ Clause (i) is the barrier form: the method of [[S41568]] certifies stabilizer ra
 ## History
 
 - 2026-11-26 created; the carding agent's own observation, not in the paper, not refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

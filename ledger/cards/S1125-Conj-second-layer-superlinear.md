@@ -4,7 +4,7 @@ aliases: [S1125]
 kind: theorem
 title: the second Dicke layer has superlinear exact rank - chi(D^n_2) >= n^(1+epsilon) for some epsilon > 0 and all large n
 status: refereed
-priority: milestone
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S37385]
@@ -42,3 +42,4 @@ Known constraints on a counterexample family with $\chi(D^n_2)\le Cn$:
 - 2026-10-10 checked by round 29 route 28 (`attacks/round29-depth/28-referee-26.md` §5). Not a duplicate: strictly weaker than S0338, and no INDEX card has this statement. Description fixed before first build: coordinator line removed, S0338 relation stated, S0346 cited for the depth-$\ge2$ bullet; `related` += S0346. Status stays stated.
 - 2026-11-21 priority set to milestone (new priority, user request): the first open step above the linear bound, worth proving in its own right. The implication from [[S0338]] stated in the Description has no reduction card yet.
 - 2026-11-23 rounds 53-56 adoption: proved in round 56: S37385 gives chi(D^n_2) >= n^{6/5-o(1)} (referees 11, 12); independent proofs S37263 (n^{8/7-o(1)}, referees 08, 09) and S37303 (every eps < 0.0718, referees 05, 06); NORM-BASED via S2303(2); kind changed from conjecture to theorem; the earlier referees entry (a statement check) is in History.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was milestone.

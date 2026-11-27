@@ -18,12 +18,12 @@ The *six-ray line* is the dictionary $m=1$, $V=\mathbb C^2$, whose letters are t
 
 ## Refereed (6)
 
-- [[S3602-direct-sum-floor-for-word-dictionaries|S3602]] **refereed** direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k >= s^k (theorem)
+- [[S3602-direct-sum-floor-for-word-dictionaries|S3602]] **refereed** direct-sum (monomial) floor - a word dictionary whose letters split over s summands all carrying part of v has R_k >= s^k (theorem, priority archived)
 - [[S3603-hyperplane-cover-floor-for-word-dictionaries|S3603]] **refereed** hyperplane-cover (restriction) floor - letters covered by t hyperplanes avoiding v give R_k >= t/(t-1) R_(k-1); for the six-ray line W_k >= W_(k-1) + 1 and rho >= 6/5 (theorem)
 - [[S3604-product-stabilizer-rank-of-T-k-equals-k-plus-1-for-k-le-5|S3604]] **refereed** product-stabilizer rank W_k(T^k) = k + 1 for 1 <= k <= 5; hence 6/5 <= rho <= 6^(1/5) (theorem)
 - [[S3606-substitution-map-and-cost-six-ray-line|S3606]] **refereed** substitution of order j for the six-ray line and its cost c (Bevins recursion, abstract form) (definition)
 - [[S3607-substitution-lemma-rho-le-c-to-1-over-j-minus-1-and-pair-bound|S3607]] **refereed** substitution lemma - order j and cost c give W_(k+j-1) <= c W_k and rho <= c^(1/(j-1)); conversely c >= ceil(W_j / 2) (lemma)
-- [[S4315-face-centre-word-rank-recursion-c-F-le-3-over-8|S4315]] **refereed** Bevins 2026 - word-rank recursion R_(k+4) <= 8 R_k for the face-centre dictionary, hence c_F <= 3/8 (theorem)
+- [[S4315-face-centre-word-rank-recursion-c-F-le-3-over-8|S4315]] **refereed** Bevins 2026 - word-rank recursion R_(k+4) <= 8 R_k for the face-centre dictionary, hence c_F <= 3/8 (theorem, priority archived)
 
 ## Deprecated: withdrawn statements (1)
 

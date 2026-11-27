@@ -4,7 +4,7 @@ aliases: [S3624]
 kind: theorem
 title: Ambient slicing inequality - per-atom thresholds, residual atoms, Ov_(mu_0+1), all as Hilbert functions
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2240, S2343, S3621, S3622, S3623]
@@ -45,3 +45,4 @@ The per-piece refinement saves exactly $k$ dimensions against the uniform thresh
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of S3272(1) and of the elimination clauses of S3262, S3263.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Correct. S3621 at $a=a_\#$ with S3623 exactness; every piece clears its threshold, by S2343 and the selection rule; last clause is S3621(2). $T\ge k$ and $\Lambda_k\subseteq E$ checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

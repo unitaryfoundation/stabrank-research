@@ -4,7 +4,7 @@ title: Exact degree-k multilinear expansion and universal top-degree valuation l
 kind: theorem
 status: refereed
 priority: high
-tags: [dicke, walsh-hadamard, 2-adic, multilinear-polynomial, Kravchuk]
+tags: [Dicke, walsh-hadamard, 2-adic, multilinear-polynomial, Kravchuk]
 uses: [S4260]
 related: [S1481, S2545, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]

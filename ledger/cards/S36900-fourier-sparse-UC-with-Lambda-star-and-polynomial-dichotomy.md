@@ -4,7 +4,7 @@ aliases: [S36900]
 kind: lemma
 title: Fourier-sparse UC with Lambda# = min(Lambda, Lambda*) - Lemma Q (S36820) and the polynomial dichotomy S36821(b) hold with 8 + log2 N + 12 sqrt(28 N log2(56 N)) in place of Lambda(N); the exponent range of S36823 is unchanged
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S2303, S35820, S36660, S36750, S36820, S36821]
@@ -37,3 +37,4 @@ Effect downstream: the descent inequality of S36823 holds with $\Lambda^\#$, whi
 
 - 2026-11-22 created in round 55 by referee 13 (of line 11).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round56-milestone/10-referee-foundations.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

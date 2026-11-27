@@ -4,7 +4,7 @@ aliases: [S4577]
 kind: proposition
 title: Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0039, S4570, S4572, S4574]
@@ -35,3 +35,4 @@ The exponent of this class lies between $6/\log_27>2.137$ and $2.22$. So in this
 
 - 2026-10-31 created in round 40 by agent M04.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U09.md`): Minor. All $h$ rechecked; the largest values are $2.211$ at $h=10$ and the bound $2.216$ at $h=12$. Repair: $s$ means $\prod_is_i$, the number of phases only when coordinates are distinct and nonzero. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

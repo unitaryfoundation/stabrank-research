@@ -4,7 +4,7 @@ aliases: [S2182]
 kind: proposition
 title: Disjoint-Support 0/1 Slice Partitions and Carry Rank-Attainment Under Ancilla Lifts
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0164, S1320, S1321, S1680, S4212]
@@ -44,3 +44,4 @@ Proved in `attacks/round30-structure/26-general-lossless-lifts.md` (Proposition 
 - 2026-10-14 created in round 30 by Agent 5 (Route 26).
 - 2026-10-14 refereed Correct by round 30 route 31 (attacks/round30-structure/31-referee26-off-support-lifts.md Section 1.4). Status set to refereed.
 - 2026-10-31 Edge S0165 re-pointed to S4212: clause 2 cites part (2), unchanged and same label; see attacks/round36-referee/Y5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

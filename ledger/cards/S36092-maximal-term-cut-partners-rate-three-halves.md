@@ -4,7 +4,7 @@ aliases: [S36092]
 kind: proposition
 title: maximal term cut on all faces of a block - if every face of a top-dimensional term in a block is cancelled by a single partner, two partners share a block-directed signed Pauli with it, giving a move of rate 3/2
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S34250, S35820, S35821, S36091]
@@ -37,3 +37,4 @@ Limits: maximality is necessary (a carving partner, [[S36090]], serves every fac
 
 - 2026-11-22 created in round 54 by line 10.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/16-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

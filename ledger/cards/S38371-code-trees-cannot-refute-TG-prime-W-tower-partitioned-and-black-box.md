@@ -4,7 +4,7 @@ aliases: [S38371]
 kind: theorem
 title: code trees cannot refute TG' - partitioned code trees for W_m^(x)k with >= 3 registers have >= ceil(m/2)^(log2 5) terms; two-register code trees for Psi x W_m have >= (ceil(m/2) chi(Psi))^(log2(3)/2) terms, a gain >= m^0.17 for chi(Psi) < m^3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S0030, S37700, S38222, S38370]
@@ -42,3 +42,4 @@ Proof. (a) every register has rank $\ge f$; apply S38370 with $\theta=\frac13\lo
 
 - 2026-11-23 created in round 58 by line 04 (tower adversary).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/06-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

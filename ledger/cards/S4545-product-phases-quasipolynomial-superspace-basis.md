@@ -4,7 +4,7 @@ aliases: [S4545]
 kind: theorem
 title: Every span of s product phases lies in a space with a product phase basis of Gram eigenvalue at least 1/2 and dimension s^O(log s)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S4541, S4544, S4461]
@@ -39,3 +39,4 @@ For exact targets one does better: S4498(3) and S4546. Whether $\dim W$ can be m
 
 - 2026-10-31 created in round 40 by agent M01.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U02.md`): Correct. Orthogonal splitting on $e_0,e_1$ and Gershgorin at leaves give $\lambda\ge\frac12$. $D(t,k)\le s\,g(\lfloor\log_{4/3}t\rfloor,k)\le s(1+k)^{\cdots}$ rechecked. $s=2$ gives $32$. Hand run on $V_1$ gives basis $1,Z_x,Z_y$
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

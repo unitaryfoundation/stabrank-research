@@ -4,6 +4,7 @@ aliases: [S0371]
 kind: computation
 title: exact chi(D^n_k) for n <= 8: all cells except (7,2), (8,2), (8,3), which lie in {5, 6}; D^5_2, D^6_2, D^7_3, D^8_4 have exactly one optimal decomposition
 status: proved
+priority: archived
 date: 2026-10-04
 round: attacks/dicke-program
 uses: [S0001, S0004, S0311, S0314, S0315, S0328, S0329, S0373]
@@ -37,3 +38,4 @@ Lean (2026-10-05): with `Dicke.W.Pairing.w_theorem` and `Dicke.W.Lower.dicke_lin
 - 2026-10-04 created as the replacement of [[S0327]] after the paper review of issue 1: the uniqueness clause now says optimal, as the paper proves; the values are unchanged.
 - 2026-10-05 `lean:` field added (partial); Lean pointers moved from `attacks/dicke-program/pipelines/lean/` to `lean/`, the modules' tracked home since 2026-10-05.
 - 2026-10-05 `uses` gains [[S0373]] (the slice lemma `lem:slice`, which this proof invokes; now machine-checked).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

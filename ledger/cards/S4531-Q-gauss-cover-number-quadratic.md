@@ -4,7 +4,7 @@ aliases: [S4531]
 kind: question
 title: Q - is the Gauss cover number of phases at least of order n squared
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S4476]
@@ -34,3 +34,4 @@ S4476 gives $\mathrm{fs}(|0^n\rangle)\ge\mathrm{cov}(n)$ and $\lceil n/2\rceil+1
 ## History
 
 - 2026-10-31 created in round 39 by the coordinator from the next step of line L03.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

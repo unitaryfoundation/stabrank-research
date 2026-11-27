@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346, S3891, S3892, S4422, S2107]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-6, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, fixed-k, k3, k5, superquadratic-reduction, telescoping-tree, subcube-cascade, round31]
+tags: [Dicke, fixed-k, k3, k5, superquadratic-reduction, telescoping-tree, subcube-cascade, round31]
 statement_sha: a4a4472871f47aaa
 ---
 

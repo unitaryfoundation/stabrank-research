@@ -4,7 +4,7 @@ aliases: [S4161]
 kind: theorem
 title: Even-swap parity subcube restriction - exact layer slice and vanishing or forcing dichotomy
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0041, S2560, S4113, S2882]
@@ -14,7 +14,7 @@ related: [S2885, S1640, S2884, S2562, S2567]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-4, attacks/round36-referee/referee-N14.md]
 referees: [attacks/round36-referee/referee-N89.md]
 superseded_by:
-tags: [round36, dicke, parity-subcube, swap-class, full-support-promotion]
+tags: [round36, Dicke, parity-subcube, swap-class, full-support-promotion]
 lean:
 statement_sha: 5931f37d16be0823
 ---
@@ -51,3 +51,4 @@ Proof. (1) $\mathrm{Even}(C_v(A_T))$ has dimension $s_v-1$ and lies in $\mathrm{
 - 2026-10-30 created in round 36 by agent Z9, successor of S2885.
 - 2026-10-30 Created in round 36 by agent Z9, successor of S2885; see attacks/round36-referee/Z9-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N89.md`): Correct. Exact count, strict $D_k$ bound and $k\le\lceil s_v/2\rceil$ unimodality check. In (2), $d>T_*$ is forced by the hypothesis, $\mathrm{cl}_{\mathrm{par}}\subseteq H$, and disjointness in (a) follows from $g(x)=1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

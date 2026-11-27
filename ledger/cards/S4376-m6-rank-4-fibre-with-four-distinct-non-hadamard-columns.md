@@ -4,7 +4,7 @@ aliases: [S4376]
 kind: proposition
 title: Single-flat log law at M=6 with a rank-4 fibre of four distinct non-Hadamard columns
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S2462, S3790, S4375]
@@ -40,3 +40,4 @@ Not covered: rank-4 fibres with five or six distinct columns, $H_4$-fibres (wher
 - 2026-10-31 created in round 38 by agent P06, partial result on S2465.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q12.md`): Correct. Hypothesis excludes alternative 2 of S3790; alternative 1 gives $2c'\in R^6$; S4375 applied to $(2c_{b_1},2c_{b_2})$ gives $\varpi^6c_{b_j}\in R$. Normalisation keeps $L_B$ and $\mu_4$ values. |
 - 2026-10-31 Created in round 38: $M=6$ with a rank-4 fibre of four distinct non-Hadamard columns; attacks/round38-prove/P06-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

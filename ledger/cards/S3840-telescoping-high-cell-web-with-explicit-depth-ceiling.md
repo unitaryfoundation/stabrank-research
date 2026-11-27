@@ -4,7 +4,7 @@ aliases: [S3840]
 kind: theorem
 title: Telescoping zero-crosstalk high-cell web with explicit depth ceiling, m=3 to mu0=8
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0041, S0047, S0620, S2100, S2240, S2260, S2342, S2343, S2940, S4170, S4243]
@@ -59,3 +59,4 @@ Proof: `attacks/round35-repair/W2-D-note.md#sec-1`, which rests on route 33 Theo
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N26.md`): Minor. (R), the $s_{\mathbb R}$ table and clauses 1-3 re-derived. One slip: $T_*$ misses sealed S0052's threshold; clause 3 rests on route 04 Theorem 4.2, which is S4060. |
 - 2026-10-30 $k\ge2$: clause 3 is S4170(3) at $e=e_*$; attacks/round36-referee/Y1-report.md.
 - 2026-10-31 Uses $s_{\mathbb R}(8)=10$ for (R), clause 1 of S4243; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

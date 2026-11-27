@@ -4,7 +4,7 @@ aliases: [S34280]
 kind: proposition
 title: P_0(4,b) >= ceil(b/2) + 3 for every b >= 5, so P_0(4,7) and P_0(4,8) lie in {7,8}
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33590, S33865, S33866, S34160]
@@ -46,3 +46,4 @@ Bearing:
 
 - 2026-11-22 created in round 52 by referee line 53 while refereeing S34160/S34161; unrefereed (needs a referee other than line 53).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/57-referee-S34280.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

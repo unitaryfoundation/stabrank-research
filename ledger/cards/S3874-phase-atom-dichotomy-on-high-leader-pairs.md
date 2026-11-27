@@ -4,7 +4,7 @@ aliases: [S3874]
 kind: theorem
 title: ambient-low subcriticality and phase-atom dichotomy on high-dimension leader pairs
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S3000, S3870, S3871, S4080]
@@ -43,3 +43,4 @@ W2-E-note section 6. Route 36 Theorem 5.1. S2804 is not used: the count above re
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3003.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: leaders and $b_{12}$ are S4080(1), (5).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N92.md`): Minor. Every count checked. $M_{\mathrm{deep}}$ is undefined in S3870, read $|H_{\mathrm{deep}}|$. The proof cites refuted S2401 for $b_{12}$; S4080(5), in `uses`, gives it. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

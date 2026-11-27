@@ -4,7 +4,7 @@ aliases: [S1645]
 kind: lemma
 title: Young-invariant sub-webs - their sub-sums, half-sums and carries are profile functions, sums of tensor products of smaller Dicke layers
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0041, S0164, S0764]
@@ -35,3 +35,4 @@ Route file Section 4.
 - 2026-10-10 created in round 30 by route 02.
 - 2026-10-10 refereed Correct by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`): the hypothesis used is exactly one group $G$ fixing every $s_j$, $j\in J'$, as a function (phase included, not up to a scalar); exactness of the decomposition and [[S0165]] are not used by the proof (S0165 only in the Description). Status set to refereed.
 - 2026-10-31 Edge S0165 dropped: proof is $G$-invariance of sub-sums; S0165 appears only in the Description; see attacks/round36-referee/Y5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

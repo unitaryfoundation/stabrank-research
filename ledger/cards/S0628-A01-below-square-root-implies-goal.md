@@ -4,7 +4,7 @@ aliases: [S0628]
 kind: theorem
 title: S0627 (A_01(M) <= C M^theta, theta < 1/2) implies chi(T^m) >= m^alpha for every alpha < 1/theta, hence the goal
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0585, S0626, S0623, S0302, S0303]
@@ -35,3 +35,4 @@ Corollary of [[S0626]]: $k>2/(1-2\theta)$ means $\theta<\frac12-\frac1k$ (and fo
 
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §5). The Statement correctly separates the two quantifiers: each $k>2/(1-2\theta)$ gives [[S0622]] with $\epsilon<\frac{k-2-2k\theta}{1+k\theta}$, and $\alpha<1/\theta$ is reached by letting $k$ grow ($k/(1+k\theta)\uparrow1/\theta$), not at a single $k$. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

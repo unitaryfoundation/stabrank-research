@@ -4,7 +4,7 @@ aliases: [S36865]
 kind: proposition
 title: the 4-term padding template of S36474(d) with real phases in general position sums to a vector of stabilizer rank 3 (Clifford-equivalent to |0^6> + W_6 + |1^6>), so it is never part of an optimal decomposition
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0030, S36474, S36991]
@@ -35,3 +35,4 @@ $h$ is $\pm$ a character of $z'$ on eight cells of $(y,z_1,z_2)$; a Hadamard on 
 
 - 2026-11-22 created in round 55 by line 12.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/16-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4526]
 kind: proposition
 title: ceil(n/2) quadrics with only common zero the origin map onto F_2^r, so their sieve for the origin has all 2^r terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -35,3 +35,4 @@ For $y\ne0$, the $r-1$ quadrics $u\cdot\Phi$, $u\in y^\perp$ in a basis, have de
 
 - 2026-10-31 created in round 39 by agent L08.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T16.md`): Correct. $2r-2<n$; the nonzero zero $x$ has $\Phi(x)\in\{0,y\}$ and $\Phi(x)\ne0$. Onto gives $F=\delta_0$ with all coefficients $2^{-r}$. Case $r=1$ (empty system) and examples at $n=1,2,3,4$ checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3798]
 kind: theorem
 title: Subflat slicing from an admissible expansion of the full-support sector
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0047, S2880, S3783, S3797]
@@ -14,7 +14,7 @@ related: [S2883, S2884, S2887, S2889, S3881, S3882, S3885, S4006, S4041]
 proofs: [attacks/round35-repair/W2-A-note.md#sec-11, attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-3]
 referees: [attacks/round37-referee/referee-R05.md]
 superseded_by:
-tags: [round35, dicke, subflat-closure, full-support-absorption]
+tags: [round35, Dicke, subflat-closure, full-support-absorption]
 lean:
 statement_sha: 26f85ae21744db5b
 ---
@@ -45,3 +45,4 @@ So S2883(2) holds as sealed if $a_{\mathrm{full}}(F)$ is read as full-support de
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2883(2).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: the Description's sentence that the inequality of S2883(2) is not refuted is superseded by X2 Example E; the card itself stands.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R05.md`): Minor. The pointer cites S2880 on $F$, beyond its sealed global setting. S2880's steps are pointwise and rerun on $F$; the rest (S3783, S0047) checks. Repair in the note. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

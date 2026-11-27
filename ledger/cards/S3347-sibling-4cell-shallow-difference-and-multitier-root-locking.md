@@ -4,7 +4,7 @@ title: Sibling 4-Cell Shallow Difference and Multi-Tier Root Locking
 kind: theorem
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N87.md]
-priority: normal
+priority: archived
 tags: [gaussian-integers, coefficient-locking, sibling-locking, 4-overlap, 5-overlap, valuation-stratification]
 uses: [S2240]
 related: [S0023, S0351, S2107, S3103]
@@ -45,3 +45,4 @@ By `S3345`, any point $x \in \Omega_{T(l_4)}^\circ \cap Q_{123}(\boldsymbol{\zet
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2955 in uses with no mention in the text, likely drop.
 - 2026-10-30 attacks/round35-repair/W2-G-report.md: S3060 entry dropped; proof is elementary and never invokes S3060 or S3061.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Minor. Sealed clauses differ from pointer's Theorem 3.3; the card's two-line Proof Summary proves them from S2240(1). Here $\tau_l$ means coefficient unit, clashing with the phase $\tau_l$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

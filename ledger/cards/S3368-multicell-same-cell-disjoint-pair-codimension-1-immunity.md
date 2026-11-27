@@ -4,7 +4,7 @@ aliases: [S3368]
 kind: theorem
 title: "Multi-cell same-cell disjoint-pair codimension-1 immunity and codimension-at-least-2 translation slicing"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S4151, S4156]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-51]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N66.md]
-tags: [dicke, disjoint-pair-reflection, multi-cell, codimension-1-immunity, translation-slicing, round32]
+tags: [Dicke, disjoint-pair-reflection, multi-cell, codimension-1-immunity, translation-slicing, round32]
 statement_sha: 8eae61b041e29c45
 ---
 
@@ -47,3 +47,4 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-30 Route 06 Thm 5.1 proof is a same-side functional with S2840(3); S2842 and S2844 appear only in its preamble; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N66.md`): Minor. (1) is proved. Route's proof of (2) assumes $\Omega^\circ \setminus \Lambda_k = \emptyset$; the sealed display does not, and one extra case gives it. Disjoint cores need $k \ge 1$, implicit via S2840. |
 - 2026-10-31 Per attacks/round36-referee/referee-N66.md, S2241 is never invoked; S2240, S2840 and S3956 are what is needed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

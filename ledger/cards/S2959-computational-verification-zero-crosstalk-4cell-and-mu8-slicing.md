@@ -5,7 +5,7 @@ slug: computational-verification-zero-crosstalk-4cell-and-mu8-slicing
 kind: computation
 title: Computational verification of zero-crosstalk m-cell telescoping, parity-fibre caps, and k=3,5,7 thresholds
 status: proved
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -44,3 +44,4 @@ Verified by `scripts/r31_33_zero_crosstalk_4cell_verify.py` and documented in `a
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry unclear in the text.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: clause 4's $D_k$ is the S2140 formula of route 33, not the $D_k$ of S2420; edge dropped.
 - 2026-10-30 Round 36: clause 3 tests S2683 (1), which stands; re-pointed to S4122; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

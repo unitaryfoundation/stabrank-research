@@ -4,7 +4,7 @@ aliases: [S0981]
 kind: computation
 title: a sign chain with M = 6 on 5 qubits whose atom closure is V itself and has a_max 2 - non-free top atoms exist
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0562, S0825, S0822, S0100]
@@ -32,3 +32,4 @@ Refutes the hand-back form of route 11's Conjecture B3.5: "every non-flat atom o
 
 - 2026-10-10 created in round 29 by route 19.
 - 2026-10-10 refereed Correct by round 29 route 32 (`attacks/round29-depth/32-referee-19.md`, S0981 section). Rebuilt from the S0562 definition with independent code: `uv run --with numpy python scripts/r29_32_chain.py s0981` reproduces the chain sum $-\mathbf 1_{Z_1\times1}$, $6$ atoms, $2$ non-free atoms, $38$ rays, exponents $[0^5,2]$, $e^{\min}=2$, and $\dim V'=7$ with $96$ rays and $a_{\max}=0$. A half-rank-2 variant (`... hr2`) behaves the same way. Description clarified (which form of B3.5 is refuted); S0984 added to `related`. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

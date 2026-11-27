@@ -4,7 +4,7 @@ aliases: [S4014]
 kind: theorem
 title: Punctures of the layer-cell hull have codimension at least 2 and a dual flat of separating hyperplanes
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3800, S4010]
@@ -35,3 +35,4 @@ Route 46 Theorem 2.1(1), clause 1 of S3201 with the undefined index set $\mathca
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3201 clause 1.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. $\Omega_T^\circ$ misses every $A_l$, $l\notin T$, so S3800 gives $c^*_l\ge2$. The set is $\{\alpha\in W_l^\perp:\alpha(v_l)=1\}$; $\alpha=0$ is excluded automatically. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

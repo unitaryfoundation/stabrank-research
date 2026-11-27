@@ -14,7 +14,7 @@ related: [S2300, S4450]
 proofs: [attacks/round39-fullsupport/L01-note.md]
 referees: [attacks/round39-fullsupport/referee-T02.md]
 superseded_by:
-tags: [example, full-support, Gram, threshold, round39]
+tags: [example, full-support, gram, threshold, round39]
 lean:
 statement_sha: 635cda99ee1212cb
 ---

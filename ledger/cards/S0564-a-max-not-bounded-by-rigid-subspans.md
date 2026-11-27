@@ -4,7 +4,7 @@ aliases: [S0564]
 kind: computation
 title: a_max(V) is not bounded by the rigid sub-spans of V - a 5-dimensional span on 4 qubits with a_max 2 whose rigid ray-spanned sub-spans all have a_max <= 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0101, S0120]
@@ -32,3 +32,4 @@ Pieces (flat base point $b$, direction basis, $\mathbb Z_4$-linear part $a$, qua
 
 - 2026-10-06 created and computed in round 28 by route 02.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): $\Sigma(V)$ ($6$ rays, cross-checked against all $36720$ four-qubit rays), $L_V/L_S\cong R/\varpi^2$ and the $25$ rigid sub-spans ($a_{\max}\le1$) recomputed with independent code (`scripts/r28_06_route02.py gap`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

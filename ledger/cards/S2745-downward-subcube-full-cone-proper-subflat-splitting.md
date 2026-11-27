@@ -5,7 +5,7 @@ kind: proposition
 title: "Downward subcube full-cone versus proper-subflat splitting of stabilizer decompositions on Lambda_k"
 status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N08.md]
-priority: normal
+priority: archived
 created: 2026-10-22
 updated: 2026-10-22
 date: 2026-10-22
@@ -14,7 +14,7 @@ author: round31-argon-23
 uses: [S2560, S2562]
 related: [S2149, S2740, S2741, S2742]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, downward-subcube, free-cone, proper-subflat, incidence-bound, round31]
+tags: [Dicke, downward-subcube, free-cone, proper-subflat, incidence-bound, round31]
 statement_sha: de0674ae9c3fdcf9
 ---
 
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/23-lower-weight-shells-pinning.md` Section 5 (P
 - 2026-10-22 created in round 31 wave 2 by agent 23.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N08.md`): Correct. Both clauses follow from the weight count on $Q_S$, double counting, and S2562(1) minus the cone term. |
 - 2026-10-30 N08 uses correction: S0047, S1640 are never invoked; attacks/round36-referee/Z6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

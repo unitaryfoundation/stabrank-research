@@ -4,7 +4,7 @@ aliases: [S4242]
 kind: proposition
 title: Affine-difference phase-cell closure V^pcell on iterated sub-cells and at every chain length, and isotropic-coset closure V^icell with pairwise-equal atoms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0100, S0424, S0562, S0662, S0710, S2100, S2163]
@@ -53,3 +53,4 @@ Proof. Size: $\le\mu$ phases, $\le2^{|T|}$ values of $a$, $\le2^{|T|}$ levels; e
 - 2026-10-31 created in round 36 by agent Y8 as successor of S2164.
 - 2026-10-31 Created as successor of S2164: iterated partition replaces the sub-cell bullet, pairwise-equal atoms replace constant, chains at every $L$; attacks/round36-referee/Y8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N115.md`): Correct. All bullets re-derived, including the partition (span drops mod constants), chains for every $L$ (ranks of exact regions), S0424 on cosets. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

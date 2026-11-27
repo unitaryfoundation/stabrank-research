@@ -4,7 +4,7 @@ aliases: [S3791]
 kind: lemma
 title: Cramer and Smith form of the 5x5 minors of a rank-5 sign fibre at M=6
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3788]
@@ -47,3 +47,4 @@ The root's "$2M^{-1}\in\mathbb Z^{5\times5}$" is $2$-integrality when $k=3$ ($|\
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2464(1).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Correct. Clauses 1-2 follow from $2^{n-1}\mid\det$, Hadamard and Smith valuations. Clause 3 rechecked: forest with two components, $k=\lvert\delta\rvert$, and $\lvert\delta\rvert=2$ would leave a one-sided component. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

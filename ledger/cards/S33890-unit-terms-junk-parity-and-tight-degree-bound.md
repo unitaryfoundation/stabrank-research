@@ -4,7 +4,7 @@ aliases: [S33890]
 kind: lemma
 title: junk parity - points covered only by unit terms have multiplicity of the parity of the target, and a tight decomposition of D^n_k has a term of dimension at most 2^b - 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ Junk charge by parity. A unit term is pinned by its singly covered target point 
 
 - 2026-11-22 created in round 52 by line 42.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/50-referee-42.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

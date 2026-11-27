@@ -4,7 +4,7 @@ aliases: [S4343]
 kind: theorem
 title: Layer slicing inequality for the shifted telescoped web - low unclean 3-atoms and 4-atoms and the unclean part of Ov5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S0047, S3621, S3920, S4342, S3622]
@@ -44,3 +44,4 @@ Proof: S3621(1) with $a = a_\#$. Original pieces have depth at most $e_{\mathrm{
 - 2026-10-31 created in round 38 by agent P03, successor of S3331 (slicing form).
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q05.md`): Correct. S3621(1) hypotheses checked with $e_\alpha=\max(0,-v(b_\alpha))$ of S3620; every piece clears its threshold; $\Lambda_k\subseteq E$ handled apart; the Hilbert bounds are subadditivity plus S4342(2). |
 - 2026-10-31 attacks/round38-prove/P03-report.md: slicing form of S4342.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

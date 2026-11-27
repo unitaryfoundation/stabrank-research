@@ -4,7 +4,7 @@ aliases: [S0663]
 kind: theorem
 title: a non-degenerate two-strand chain with L+1 levels has exactly 6L rays and a_max = 2(L+1) = (M+2)/2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0562, S0661, S0662]
@@ -37,3 +37,4 @@ Refutes the round-28 reading that the stabilizer lattice "catches up" with sign 
 - 2026-10-10 created in round 29 by route 03.
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build): Statement restricted to $L\ge1$; independent exact checks $L=1,\dots,5$ ($a_{\max}=4,6,8,10,12$, $|\Sigma|=6L$), referee file Sections 2 and 3.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N54.md`): Correct. Atoms, one relation, flat classification, phases and the dual functional $f=x_{u^0}$ all re-derived; every clause proved, $L\ge1$ guard correct, (ND) used exactly where needed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3850]
 kind: theorem
 title: Fixed k=5 conditional bound M >> n^(5/2)/(log n)^(5/2) off low triples, jump fibres and Ov5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3840, S3846]
@@ -39,3 +39,4 @@ The word "settling" is dropped. The hypothesis is on one decomposition at one $n
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2954.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Minor. Inequality is the union form of note section 3 with $T_*=a_N+17$; it is not a corollary of sealed S3846 and needs S4170(3), which `uses` omits. Repair is the `uses` line. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

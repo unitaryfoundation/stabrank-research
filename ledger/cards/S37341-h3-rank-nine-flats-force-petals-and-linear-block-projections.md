@@ -4,7 +4,7 @@ aliases: [S37341]
 kind: proposition
 title: rank-nine restrictions of the petal vector h_3 - every term of every optimal decomposition has linear block projections, every 2-flat term with three support points or two of one group is a petal, and no term is spanned by at most four support points of distinct groups
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S0001, S0030, S37060, S37340]
@@ -35,3 +35,4 @@ Let $h_3$ be the vector of S37060, on qubits $(a,y)$, $a\in\mathbb F_2^3$, $y=(y
 
 - 2026-11-23 created in round 56 by line 03.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

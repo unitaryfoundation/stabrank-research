@@ -4,7 +4,7 @@ aliases: [S39446]
 kind: theorem
 title: reduction - SBP_a (S39444) with constants (a, delta, eps, m_0) and AND_A (S39445) with A > 2 + a + eps imply TG' (S38190), hence S0023; at every base below the cap the same gives UTG (S39261)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S38850, S39443]
@@ -37,3 +37,4 @@ Reading. In SUP$_\gamma$ form (support uncertainty with exponent $\gamma$, which
 
 - 2026-11-23 created in round 60 by line 02.
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): the sealed Statement names [[S39444]], [[S39445]] (deprecated), while `assumes` points at [[S39660]], [[S39404]]. The live reduction from that hypothesis is [[S39661]]; `assumes` left as found.

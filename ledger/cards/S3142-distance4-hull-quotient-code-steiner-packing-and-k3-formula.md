@@ -11,7 +11,7 @@ round: attacks/round31-argon
 uses: [S0001, S0740, S1640, S2560, S2561, S2703, S2820, S2821, S3751, S3752]
 related: [S0351, S0622, S2149, S3144, S3145]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-tags: [dicke, layer-hull, distance-4-code, steiner-system, third-layer, cross-layer-exclusion]
+tags: [Dicke, layer-hull, distance-4-code, steiner-system, third-layer, cross-layer-exclusion]
 referees: [attacks/round35-repair/referee-R17.md]
 statement_sha: 667f4bc4255fa270
 ---

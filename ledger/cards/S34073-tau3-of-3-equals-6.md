@@ -4,7 +4,7 @@ aliases: [S34073]
 kind: theorem
 title: tau_3(3) = 6 - W_3 times a generic weighted W_3 has stabilizer rank 6, so tau_3(l) = 2l for l <= 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33623, S34071, S34072]
@@ -33,3 +33,4 @@ Answers [[S33929]]. Known: $5\le\tau_3(3)\le6$ ([[S33623]] with the referee shar
 
 - 2026-11-22 created by referee line 48 of round 52 (check of line 43). Unrefereed: it rests on S34072, whose proof is new.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/54-referee-S34072.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

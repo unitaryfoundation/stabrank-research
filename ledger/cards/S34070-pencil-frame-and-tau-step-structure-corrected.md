@@ -4,7 +4,7 @@ aliases: [S34070]
 kind: proposition
 title: corrected S33922 - Gamma(a,b) frame; every hyperplane of the tau-pencil costs tau(l-1); if tau(l) = tau(l-1)+1 no zero hyperplane is a coordinate one; for l >= 3 the coordinate hyperplanes are the only ones symmetric under a Pauli that is not scalar on the pencil
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0373, S33623, S33920, S33921]
@@ -33,3 +33,4 @@ Successor of [[S33922]], whose part (d) omitted the condition "not a scalar on t
 
 - 2026-11-22 created by referee line 48 of round 52 as the corrected successor of S33922 (Statement (d) fixed). S33922 should get `superseded_by: S34070`.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

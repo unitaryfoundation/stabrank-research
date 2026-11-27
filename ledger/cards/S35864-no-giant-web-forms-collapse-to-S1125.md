@@ -4,7 +4,7 @@ aliases: [S35864]
 kind: proposition
 title: collapse - every average-dimension or total-junk form of "no giant webs" for decompositions of D^n_2 of size O(chi), universal or existential, is equivalent to S1125
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S35500, S35502]
@@ -35,3 +35,4 @@ Layer-2 form of the round-53 collapse of UD ([[S35653]], [[S35654]]), and more c
 
 - 2026-11-22 created in round 54 by line 03.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/09-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

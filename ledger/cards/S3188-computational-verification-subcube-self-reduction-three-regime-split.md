@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-9]
 referees: []
-tags: [dicke, round31, computation, subcube-self-reduction, three-regime-slicing, odd-k]
+tags: [Dicke, round31, computation, subcube-self-reduction, three-regime-slicing, odd-k]
 statement_sha: dd403ed63204ecde
 ---
 

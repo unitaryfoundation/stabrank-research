@@ -4,7 +4,7 @@ aliases: [S2141]
 kind: theorem
 title: Degree and shadow rigidity of Dicke layer sections on affine flats
 status: refereed
-priority: high
+priority: archived
 date: 2026-04-14
 round: attacks/round30-structure
 uses: [S0047, S0820, S0821, S2140, S4171]
@@ -14,7 +14,7 @@ related: [S0041, S0060, S1923, S2142, S2143]
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#thm-12]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md]
 superseded_by:
-tags: [dicke, layer-section, f2-degree, reed-muller, shadow-rank, lucas-theorem]
+tags: [Dicke, layer-section, f2-degree, reed-muller, shadow-rank, lucas-theorem]
 lean:
 statement_sha: d644322f3564f3dd
 ---
@@ -45,3 +45,4 @@ Proved in `attacks/round30-structure/24-layer-cell-pruning.md` (Section 1.2, The
 - 2026-04-14 created in round 30 by Agent 3 (Route 24).
 - 2026-10-14 refereed with minor dependency/range clarification by round 30 route 29 (attacks/round30-structure/29-referee-24-layer-protrusion.md Section 1.1). Status set to refereed.
 - 2026-10-30 Route Theorem 1.2 uses S0047 and Lemma 2.1, now S4171(1), and never invokes S0052; attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

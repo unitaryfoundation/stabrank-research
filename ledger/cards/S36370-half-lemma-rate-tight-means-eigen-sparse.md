@@ -4,7 +4,7 @@ aliases: [S36370]
 kind: lemma
 title: half lemma for group moves - averaged over characters a group move kills at least half of the terms that are eigenvectors of some nonidentity element, so rate-tight decompositions are eigen-sparse
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S36240]
@@ -37,3 +37,4 @@ $N_s$ is a subgroup and $Q\mapsto$ (eigenvalue of $Q$ on $s$) is a character of 
 
 - 2026-11-22 created in round 54 (wave 3) by line 18.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/20-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

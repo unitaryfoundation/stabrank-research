@@ -15,7 +15,7 @@ concludes: []
 related: [S0351, S0622, S2840, S2841, S2842, S2843, S2844]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#sec-6, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, computation, sunflower, codimension-1-immunity, z4-phase-law, third-layer, fifth-layer, round31]
+tags: [Dicke, computation, sunflower, codimension-1-immunity, z4-phase-law, third-layer, fifth-layer, round31]
 superseded_by: S4157
 statement_sha: 3326468d63b3e2a8
 ---

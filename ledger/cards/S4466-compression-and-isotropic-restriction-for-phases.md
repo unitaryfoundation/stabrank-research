@@ -4,7 +4,7 @@ aliases: [S4466]
 kind: proposition
 title: Compression bound K <= 2^t s and isotropic restriction of a union of cosets of a real group
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S3444, S4460]
@@ -35,3 +35,4 @@ Let phases be normalised at $x_0=0$. (1) If $M$ is a subspace of codimension $t$
 
 - 2026-10-31 created in round 39 by agent L02.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T04.md`): Correct. (1) Parseval on $M$ plus density $2^{-t}$. (2) $\dim W_k\ge n-(r+1)(k-1)>2r$ exactly for $k\le d$; Chevalley; cosets collapse on $A$; S3444(2) applies since $d\ge1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

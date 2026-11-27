@@ -4,7 +4,7 @@ aliases: [S2725]
 kind: proposition
 status: refereed
 priority: high
-tags: [dicke, affine-flats, intersection-flat, meet-law, shifted-cone, double-counting]
+tags: [Dicke, affine-flats, intersection-flat, meet-law, shifted-cone, double-counting]
 uses: [S2140, S2560, S2720, S2721]
 related: [S2567, S2722, S2724, S2726, S2728]
 created: 2026-10-22

@@ -4,7 +4,7 @@ aliases: [S34464]
 kind: theorem
 title: pencil blocks - a robust family for W_a containing a point mass in the span of the rest gives lambda^(2) <= (|M| - 1/2)/a; triple blocks with a top family cost at least 2l + ceil((l+k)/2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S0030, S33862, S34460]
@@ -35,3 +35,4 @@ Line 59, Theorem 6, Proposition 7, Lemma 9. With $a=3$, $S=\{u,w\}$, $J=\delta_{
 
 - 2026-11-22 created in round 52 by line 59; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/67-referee-59.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

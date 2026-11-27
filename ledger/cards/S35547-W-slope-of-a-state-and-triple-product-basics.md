@@ -4,7 +4,7 @@ aliases: [S35547]
 kind: lemma
 title: triple W product basics - monotone, subadditive, sandwiched by gamma and the additive bound; the W-slope lambda(phi) = lim chi(W_c (x) phi)/c exists and chi(W_a (x) W_b (x) W_c) >= c lambda(W_a (x) W_b)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S0030, S0317, S0350]
@@ -37,3 +37,4 @@ Monotonicity by $\langle0|$ on one qubit, subadditivity from $W_{c+c'}=W_c\otime
 
 - 2026-11-22 created in round 53 by line 10.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/14-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

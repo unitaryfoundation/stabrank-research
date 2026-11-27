@@ -4,7 +4,7 @@ aliases: [S3651]
 kind: theorem
 title: Paired 4-cell fibres without a realized 3-subcell leave the ambient-low remainder
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S0420, S0425, S2240, S2260, S2462, S2682, S2940, S2941, S2952, S3640, S2400, S4170]
@@ -41,3 +41,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 3, Theorem 3.1.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: the Description uses S2344(1),(2), both of which are S2400(1),(2); the Statement does not cite S2344.
 - 2026-10-30 $k\ge2$: reruns the pairing, S4170(3); attacks/round36-referee/Y1-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R03.md`): Minor. Empty 3-subcells, pair-web value and pairing at depth $e_{\mathrm{sh}}+4$ all check directly. Slip: S2952, S2682 need $\varpi^3$-normalization, absent from S3640's setting; repaired below, $\mathcal D$ only grows. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

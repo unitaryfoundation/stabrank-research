@@ -4,7 +4,7 @@ aliases: [S41605]
 kind: proposition
 title: growth gadget - 2^d - 1 stabilizer functions on d qubits whose only relation has l1-norm 3^(n+1) - 3 with n = 2^(d-2), so a point mass is at sup distance 1/(3^(n+1) - 3) from their span and the Gram matrix with the point mass has smallest eigenvalue at most 2/(3(9^n - 1))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001]
@@ -12,7 +12,7 @@ related: [S41583, S41585, S41604, S41606, S41600, S41668, S41579]
 proofs: [attacks/round64-spectral-point/10-short-relations.md]
 referees: [attacks/round64-spectral-point/32-referee-lines-10-11.md]
 superseded_by:
-tags: [stabilizer-states, relation-lattice, gram-matrix, conditioning, near-miss, barrier, round64]
+tags: [stabilizer-states, relation-lattice, Gram-matrix, conditioning, near-miss, barrier, round64]
 lean:
 statement_sha: 7dacbc4762ef16a9
 ---
@@ -47,3 +47,4 @@ What it does not say. It does not refute TE ([[S41583]]): in the padded family $
 ## History
 
 - 2026-11-26 created from `attacks/round64-spectral-point/10-short-relations.md` (round 64, wave 2, proposed id kept; Proposition 6.1, with Corollary 6.2 in the Description). Referee `attacks/round64-spectral-point/32-referee-lines-10-11.md`, claim A4: Correct, $d=2$ written out. The $\ell_2$ distance, the Gram bound of item 3 and the remark on bounded coefficients are the referee's additions (A4.4), included in the Statement as the referee proposed. Novelty unchecked.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

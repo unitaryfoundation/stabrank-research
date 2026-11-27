@@ -4,7 +4,7 @@ aliases: [S36090]
 kind: proposition
 title: carving pair - every non-full stabilizer state t is cancelled on its whole support by one larger state u with u = t on supp t, and every Pauli fixing t fixes at most t and u; BM fails for every r >= 1 already with K = 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001]
@@ -35,3 +35,4 @@ The simplest refutation of BM ([[S35824]]); the refutation itself is [[S35970]] 
 
 - 2026-11-22 created in round 54 by line 10.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/16-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

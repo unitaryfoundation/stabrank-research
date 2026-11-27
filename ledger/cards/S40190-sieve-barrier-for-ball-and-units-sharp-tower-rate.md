@@ -4,7 +4,7 @@ aliases: [S40190]
 kind: theorem
 title: sieve barrier, sharp - indicator-product and group-closed decompositions of the radius-1 ball on N bits need 2^ceil((N-1)/2) terms, of the units 2^ceil(m/2), exactly the tower rate
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S0004, S4497, S4525, S4532, S39906]
@@ -50,3 +50,4 @@ Meaning.
 
 - 2026-11-23 created in round 61 by referee 08, as the sharp form of S40022.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

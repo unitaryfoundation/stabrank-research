@@ -5,7 +5,7 @@ title: Universal 2-term phase-atom collapse and parity locking of deep 3-cells a
 kind: theorem
 status: refuted
 priority: high
-tags: [dicke, fixed-k, 3-overlap, phase-atom, two-term-collapse, parity-locking, round31]
+tags: [Dicke, fixed-k, 3-overlap, phase-atom, two-term-collapse, parity-locking, round31]
 uses: [S0001, S0047, S0100, S2240, S2242, S2341, S2342, S2343, S2401, S2403, S2643, S2644, S2681, S2682, S2801, S2880, S3000]
 related: [S0023, S0045, S0351, S0622, S2803, S2804, S2805]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]

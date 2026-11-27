@@ -4,7 +4,7 @@ title: Hereditary subflat full-support restriction theorem and single-flat depth
 kind: theorem
 status: deprecated
 priority: high
-tags: [dicke, stabilizer-rank, full-support, 2-adic, subflat-restriction]
+tags: [Dicke, stabilizer-rank, full-support, 2-adic, subflat-restriction]
 uses: [S0420, S2323]
 related: [S2107, S2545, S0001, S0004, S4202]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]

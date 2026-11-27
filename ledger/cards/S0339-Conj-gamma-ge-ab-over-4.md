@@ -4,6 +4,7 @@ aliases: [S0339]
 kind: conjecture
 title: gamma(a,b) >= ab/4 for all a, b >= 1 (verified for ab <= 20)
 status: stated
+priority: parked
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301]
@@ -31,3 +32,4 @@ Note 6b, Problem 9. Holds at every cell with $\min(a,b)\le2$ and at $(3,3)$, $(3
 
 - 2026-10-02 card created from Note 6b of the Dicke series.
 - 2026-10-03 the implication to [[S0338]] is carded as [[S0356]].
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

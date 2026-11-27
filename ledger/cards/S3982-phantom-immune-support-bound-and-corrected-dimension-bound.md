@@ -4,7 +4,7 @@ aliases: [S3982]
 kind: theorem
 title: Phantom-immune active-cell support bound and dimension bound under the T* hypothesis of downward induction
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3970, S3973, S3980, S4031, S4090]
@@ -14,7 +14,7 @@ related: [S3164]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-5]
 referees: [attacks/round36-referee/referee-N91.md]
 superseded_by:
-tags: [round35, dicke, unit-modulus-indicator, downward-induction]
+tags: [round35, Dicke, unit-modulus-indicator, downward-induction]
 lean:
 statement_sha: 5dcecf6b3f623077
 ---
@@ -43,3 +43,4 @@ The role of the indicator: phantom supersets of the types in [[S3981]] are not i
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: the Statement and W2-J-note section 5 use only the recursion for $d_{\mathrm{cut}}$; S4031(2) has that definition, so the sealed reference stays meaningful.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: the term $D_k(d)$ of clause 1 is S2420(1), which stands; re-pointed to S4090.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N91.md`): Correct. Clause 1 is S3980 plus S2621(1) and S4090(1). Clause 2: every inequality of note section 5 rechecked, both branches of $D_k(d)<2^{b-1}$, and $\rho\le|T|$ with the S4031 recursion. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

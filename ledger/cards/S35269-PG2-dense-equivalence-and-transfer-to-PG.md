@@ -4,7 +4,7 @@ aliases: [S35269]
 kind: theorem
 title: reduction - PG_2 (S_2(K) <= C K^b, b < 2) is equivalent to its dense form and implies PG(1+b) for N(K), answering S34739, and the superlinear second layer S1125
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S35470, S35261]
@@ -37,3 +37,4 @@ With $S_k(K)$ and $N(K)$ as in [[S35260]]: (a) if $S_2(K)\le CK^b$ for all $K$, 
 
 - 2026-11-22 created in round 53 by line 02.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): [[S35268]] is deprecated, so this reduction no longer bears on an open card.

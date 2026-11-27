@@ -4,7 +4,7 @@ aliases: [S2962]
 kind: theorem
 title: "Unconditional arbitrary-mu0 hybrid downward-induction swap and kernel pruning sharpening S2763"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2963, S2964, S2965, S4031, S4133, S4134, S4140]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
 referees: [attacks/round35-repair/referee-R10.md]
-tags: [dicke, downward-induction, swap-heavy-branch, arbitrary-mu0, sinha-lovitz, reed-muller, column-classes]
+tags: [Dicke, downward-induction, swap-heavy-branch, arbitrary-mu0, sinha-lovitz, reed-muller, column-classes]
 statement_sha: e7f0ed0e280eca23
 ---
 
@@ -54,3 +54,4 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 - 2026-10-30 Route 34 Theorem 3.1 is proved from S2961(1) and S2761(1); S2762, S2763 are never invoked, S2763 is a comparison only; attacks/round36-referee/Z6-report.md.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: the Statement defines its cutoff itself; S2783(2) appears only in parenthetical branch (i), which is monotonicity of dimension, and no proof step invokes it.
 - 2026-10-31 Route 34 never cites S2341; the support bound comes through S3854, S2781, S2782; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

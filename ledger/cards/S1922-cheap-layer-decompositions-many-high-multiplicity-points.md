@@ -4,7 +4,7 @@ aliases: [S1922]
 kind: theorem
 title: exceptional-set form of the multiplicity bound - chi_R of the layer is at most M + |H_mu| + (4 floor(n/2)+5)^mu binom(M, <= mu), H_mu the points in more than mu deep pieces
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S0060, S0820, S0821, S0822, S1722]
@@ -36,3 +36,4 @@ Strengthens [[S1724]] (which has $\mu$ = the maximum over all points and all pie
 - 2026-10-10 refereed Correct after fix by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 2). The Statement was corrected before the first build: the Consequence clause now assumes $0<\epsilon<k-2$ (without it the point-state decomposition of $\mathbf 1_{\Lambda_3}$, $\mu=0$, refutes it at $\epsilon=1$); the Description reading carries the same restriction. Re-derived: integrality of $t_W$ (so S1723(b) counts the deep web only, for integral targets), the truncated inclusion-exclusion off $H_\mu$, the S1722 count per intersection, the shadow lower bound S0821(ii) + S0060 and its clean constants ($a_N+2k\le k(\log_2n+2)$). Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Correct. Truncated sums agree off $H_\mu$, the error is integral on $H_\mu$, the count is S1722's; lower bound from S0821(ii) and S0060 with clean constants; Consequence re-derived, including the exclusion of $\mu=0$. |
 - 2026-10-30 Referee N41: the proof uses S1722's atoms and count. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

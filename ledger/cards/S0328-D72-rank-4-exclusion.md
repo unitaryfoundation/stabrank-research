@@ -4,6 +4,7 @@ aliases: [S0328]
 kind: computation
 title: delta_{7,2} has no four-term decomposition: chi(D^7_2) >= 5, hence chi(D^8_2), chi(D^8_3), chi(D^9_4) >= 5
 status: proved
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0314, S0373]
@@ -34,3 +35,4 @@ Note 5b. Structure (Lemmas 3 to 6, prose): a four-term decomposition restricts a
 - 2026-10-04 Description aligned with the Certificates paragraph of the paper (`writeup/dicke-proxy/paper/main.tex`, appendix on exact values) and the exclusion appendix, and with `pipelines/H2_SOUNDNESS.md` Sections 9 and 10: the three-step decision (modular candidate generation, floating-point filter safe by margin, exact decision of survivors) replaces the earlier sentence that every decision was exact and that hashing only grouped candidates. The candidate-memo defect of the hidden matcher (`H2_SOUNDNESS.md` Section 9, fixed in 9b74b78) is live at H3 as well as H2. In progress on Perlmutter as of 2026-10-04: the re-run of all 3,330 H3 items under the fixed memo, one process per item, no cap, no second matcher (job `sd-d72-h3rerun`, `pipelines/h3_rank4_rerun.py`, `nersc/h3_rerun.sbatch`, records `results/D72_rank4_h3_rerun/item_K.json`, comparison with the pod's batches 353 to 410 item by item on hits and as a multiset on point-solution strings; `H2_SOUNDNESS.md` Section 10, results pending), and a full re-run of the 429 batches from a partition rebuilt from the kernel census `data/census5_D72_4.json` with the fixed matcher (job `sd-d72-rank4rerun`, `nersc/rank4_rerun.sbatch`, records `results/D72_rerun/`, then `aggregate.py` with three seeded re-runs), which would close F1, F2, and F7 of the referee report together. The aggregate and certificate logs of the pod run are now in `results/D72_logs/` (F1, in part).
 - 2026-10-05 `uses` gains [[S0373]] (the slice lemma `lem:slice`, which this proof invokes; now machine-checked).
 - 2026-10-27 proof pointer `attacks/dicke-program/pipelines/results/D72` (a directory) replaced by `attacks/dicke-program/pipelines/results/D72/SUMMARY.md`: the raw records were removed from the repository under ledger rule 8; the summary carries the certified facts, run metadata and a SHA-256 manifest, and the records remain at git commit 337c0eb. Statement untouched.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

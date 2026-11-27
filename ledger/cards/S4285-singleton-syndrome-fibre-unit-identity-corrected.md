@@ -4,7 +4,7 @@ aliases: [S4285]
 kind: proposition
 title: Singleton syndrome-fibre unit identity on k-subsets in the Walsh Dicke decomposition, unit identity corrected
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S3502, S3504, S3506]
@@ -14,7 +14,7 @@ related: [S3514, S3513, S0420, S2323, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md, attacks/round36-referee/referee-N110.md]
 referees: [attacks/round36-referee/referee-N119.md]
 superseded_by:
-tags: [dicke, walsh-hadamard, 2-adic, multilinear-polynomial, full-support, successor]
+tags: [Dicke, walsh-hadamard, 2-adic, multilinear-polynomial, full-support, successor]
 lean:
 statement_sha: f9187414e0757153
 ---
@@ -47,3 +47,4 @@ Proof: [[S3504]](2) and [[S3502]](2) give the displays, and [[S3506]] gives the 
 - 2026-10-31 created in round 36 by agent Y12 as the corrected form of S3514 (`attacks/round36-referee/Y12-report.md`).
 - 2026-10-31 Round 36: corrected form of S3514; see attacks/round36-referee/Y12-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N119.md`): Correct. S3504(2) and $[z^S]=(-2)^k\Pi_S^{(-)}|_{z=0}$; $i^k\varpi^{2k}=(-2)^k$ verified; S3506 applies since the bilinear identity forces $\phi_j(0)=0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

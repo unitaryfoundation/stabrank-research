@@ -4,7 +4,7 @@ aliases: [S36334]
 kind: theorem
 title: CL_opt with ratio R implies gamma(a,b) >= R (a+b - 4E'), so liminf gamma(m,m)/m >= 2R and liminf chi(D^n_2)/n >= R
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S36330, S0320]
@@ -37,3 +37,4 @@ Strong induction on $a+b$ with potential $\Phi=R(a+b-4E')$, a fresh optimal deco
 
 - 2026-11-22 created in round 54 by line 17.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); one-sided assumes/concludes moved to related: S36333; refereed by attacks/round54-second-layer/19-referee-17.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

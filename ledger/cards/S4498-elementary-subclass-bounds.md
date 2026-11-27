@@ -4,7 +4,7 @@ aliases: [S4498]
 kind: theorem
 title: elementary subclass bounds for delta_0 - class count, total spectral rank, product phases (4/3)^n, one nontrivial class at most 2 12^(n/4), and sup-norm sampling
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4391, S4490, S4491]
@@ -47,3 +47,4 @@ Clause 5 is Hoeffding. With the tower or [[S4492]], $\Lambda=1$: $\delta_0$ is w
 
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T10.md`): Minor. Clauses 1, 2, 4, 5 correct. Clause 3: proof eliminates the smallest group, leaving at least $\frac34$ of the terms. Take $r_0$ maximising $|A_r|$; same identity, and the sealed bound follows. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

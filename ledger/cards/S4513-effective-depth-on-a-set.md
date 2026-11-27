@@ -4,7 +4,7 @@ aliases: [S4513]
 kind: proposition
 title: Effective depth on a set - independence gives the global depth, cubes force a lower bound, and a rank-versus-depth trade-off
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0100, S4510]
@@ -45,3 +45,4 @@ Tight: $s=1$, $t=\phi^*$, $d=0$, both sides 1.
 - 2026-10-31 created in round 39 by agent L07.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T13.md`): Correct. All three clauses proved; Abel summation and generator count in clause 3 checked. Sealed text is fine, but the Description's "depth at most 3" hypothesis can never hold; see the flag. |
 - 2026-10-31 Referee `attacks/round39-fullsupport/referee-T13.md` shows clause 3 can never prove more than $s\ge2$, for any depth-$d$ set: its left side is bounded for every decomposition. The clause stays true, and the conditional use in the Description is void.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

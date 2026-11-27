@@ -4,7 +4,7 @@ aliases: [S4334]
 kind: theorem
 title: Low-pair residual inequality - low flats, M^2 pair flats, high-pair residual cells, Ov_5, at every k
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S3624, S3626, S3844, S0041]
@@ -14,7 +14,7 @@ related: [S3277, S3625, S4332]
 proofs: [attacks/round38-prove/P02-note.md#s4334]
 referees: [attacks/round38-prove/referee-Q04.md]
 superseded_by:
-tags: [dicke, k5, ambient-subflat, low-pair, slicing, hilbert-function, successor, round38]
+tags: [Dicke, k5, ambient-subflat, low-pair, slicing, hilbert-function, successor, round38]
 lean:
 statement_sha: 1ff183ce4677dfd9
 ---
@@ -42,3 +42,4 @@ What was wrong with S3277: "surviving" referred to the deprecated constant-coeff
 - 2026-10-31 created in round 38 by agent P02 as the successor of S3277.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q04.md`): Correct. $E$ of S3623 lies in $U\cup V\cup\mathcal J^{(3)}\cup\mathcal J^{(4)}\cup(\mathrm{Ov}_5\setminus U)$ by S3844; $\binom nk\le h_E(k)$ of S3624 and subadditivity give the display; caps are S3626. |
 - 2026-10-31 Created in round 38 as the successor of S3277: low-pair residual inequality at every $k$ with Hilbert functions; see attacks/round38-prove/P02-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

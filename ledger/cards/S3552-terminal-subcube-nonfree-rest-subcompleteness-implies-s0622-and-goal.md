@@ -13,7 +13,7 @@ concludes: [S0622, S0023]
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S3551, S0001, S0004, S3744, S3745]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
-tags: [reduction, dicke, subcube-decoupling, adaptive-cascade, super-quadratic, s3551, s0622, s0023]
+tags: [reduction, Dicke, subcube-decoupling, adaptive-cascade, super-quadratic, s3551, s0622, s0023]
 superseded_by: S3746
 statement_sha: ae55a4df1a3d033c
 ---

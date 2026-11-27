@@ -4,6 +4,7 @@ aliases: [S0310]
 kind: theorem
 title: ceil((n-k+1)/2) <= chi(D^n_k) <= (c*_k + o(1)) C(n,k); c*_(k1+k2) <= c*_k1 c*_k2; c*_k <= 2^(-1.2716 k + O(log k))
 status: refereed
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0309, S0311, S0333]
@@ -33,3 +34,4 @@ Note 6d, Theorem 2. The upper bound is [[S0309]]; the exponential decay uses the
 - 2026-10-02 card created from Note 6d of the Dicke series.
 - 2026-10-05 `lean:` field added (partial): the linear lower bound and the finite product inequality for hypergraph ranks, `lean/Dicke/W/Lower.lean` and `lean/Dicke/Layer/Product.lean`; the asymptotic parts stay prose.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N47.md`): Minor. Every clause proved, but Note 6d proves only $\le$ in $\min=2^{-\gamma k+O(\log k)}$. The other direction is one line: $\binom sk\le2^{sH(k/s)}$ and $g\le\gamma$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

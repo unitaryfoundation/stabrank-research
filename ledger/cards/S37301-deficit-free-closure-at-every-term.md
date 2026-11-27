@@ -4,7 +4,7 @@ aliases: [S37301]
 kind: theorem
 title: deficit-free closure at every term - the adaptive law of S37020(a) holds with the deficit Delta_u replaced by 0, i.e. some term lies at Lagrangian distance in (rho, 6 rho + 2 H_n + 1] whenever the block-projection budget holds
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S37300, S37020, S36780, S36820, S36660]
@@ -35,3 +35,4 @@ S37020(a) with its deficit term $\Delta_u$ removed, at every term (top or not). 
 
 - 2026-11-23 created in round 56 by line 02.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/05-referee-02a.md, attacks/round56-milestone/06-referee-02b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

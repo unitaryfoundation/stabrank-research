@@ -4,7 +4,7 @@ aliases: [S38411]
 kind: conjecture
 title: Conj IR'_m - capped and windowed form of IR_m - families for W_m^(x)j with chi > m^(5/4) and fewer than min((1+delta) chi, m^(2+eps)) members have a Pauli coherent on more than 5 delta chi members
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38255]
@@ -38,3 +38,4 @@ Restatement check. (1) Not TG$'$: families are junk-relaxed; the junk-free versi
 
 - 2026-11-23 created in round 58 by the referee of line 01 (file 05).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

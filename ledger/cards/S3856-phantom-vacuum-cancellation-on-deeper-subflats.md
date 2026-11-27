@@ -4,7 +4,7 @@ aliases: [S3856]
 kind: theorem
 title: Phantom-vacuum cancellation and reduced exponent on deeper subflats of the zero-support kernel
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S3854, S3855]
@@ -38,3 +38,4 @@ Clause 3 of S2961, with the Kraft lines of 3(b) corrected in the same way as `S3
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 3 of S2961.
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: the proof in W2-D-note section 6 gets the cluster identities by additivity; S2622 is not invoked.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Minor. Identities are additivity; Kraft line is the support bound on $g_{T''\setminus T'}$ against S3855 at $T''$. The support bound is sealed in no `uses` card; it needs S2303, S2620, S2781. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

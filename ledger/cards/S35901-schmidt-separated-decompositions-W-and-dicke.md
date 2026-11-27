@@ -4,7 +4,7 @@ aliases: [S35901]
 kind: theorem
 title: NORM-BASED - Schmidt-separated decompositions - if every term has Schmidt exponent at least r across a cut then B_*(N) >= 2^r / sr, so W_m (x) W_m needs r^2/(288 log2 r + 144) such terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S35900]
@@ -14,7 +14,7 @@ related: [S0339, S0338, S32940, S32831, S35902]
 proofs: [attacks/round54-second-layer/04-operator-uncertainty.md]
 referees: [attacks/round54-second-layer/05-referee-04.md]
 superseded_by:
-tags: [W-state, Dicke, second-layer, operator-picture, norm-based, lower-bound, round54]
+tags: [W-state, Dicke, second-layer, operator-picture, NORM-BASED, lower-bound, round54]
 lean:
 statement_sha: 2ff868f773616a4b
 ---
@@ -35,3 +35,4 @@ Consequence of [[S35900]] after padding the smaller side with $|0\rangle$ ancill
 
 - 2026-11-22 created in round 54 by line 04.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

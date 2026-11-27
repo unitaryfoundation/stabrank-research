@@ -4,7 +4,7 @@ aliases: [S36634]
 kind: theorem
 title: reduction - Q-SK with explicit values (S36633) implies gamma(m,m) >= m^(1+eps) and chi(D^n_2) >= n^(1+eps/2) for large n, i.e. S1125 (corrected S36595)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0030, S0314, S0320, S36630]
@@ -14,7 +14,7 @@ related: [S36595, S36593, S36590, S36631, S35907]
 proofs: [attacks/round55-beyond-linear/04-global-count.md, attacks/round55-beyond-linear/05-referee-04.md]
 referees: []
 superseded_by:
-tags: [reduction, second-layer, survival-count, norm-based, round55]
+tags: [reduction, second-layer, survival-count, NORM-BASED, round55]
 lean:
 statement_sha: 4528412155dd4746
 ---
@@ -35,3 +35,4 @@ Corrected form of S36595: same proof, with the values of S36633 (which makes $v\
 
 - 2026-11-22 created in round 55 by the referee of line 04 (file 05), correcting S36595 (`uses` += S0314, S36630; assumes the corrected question S36633).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

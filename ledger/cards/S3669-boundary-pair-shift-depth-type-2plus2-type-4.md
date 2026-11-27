@@ -4,7 +4,7 @@ aliases: [S3669]
 kind: lemma
 title: Pair-shift depth bound on Type 2+2 and Type 4 slices with e_eff <= e_sh + 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3664]
@@ -39,3 +39,4 @@ Proof: $D_{12} = c_{12} - \bigl((c_{l_1} - d_{l_1}) + \zeta_1(c_{l_2} - d_{l_2})
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3329 clause 2.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. $D_{12} = c_{12} - ((c_{l_1}-d_{l_1}) + \zeta_1(c_{l_2}-d_{l_2}))$ with $c_{12} \in \varpi^{-e_{\mathrm{eff}}}R$; same for $D_{34}$; the 2-term formula is the slice definition. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

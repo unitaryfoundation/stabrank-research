@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2890]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-5]
 referees: []
-tags: [dicke, subcube-cascade, phantom-reset, adaptive-stepping, free-cone-depletion, round31]
+tags: [Dicke, subcube-cascade, phantom-reset, adaptive-stepping, free-cone-depletion, round31]
 superseded_by: S3998
 statement_sha: 93e79e2703abeede
 ---

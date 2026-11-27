@@ -7,7 +7,7 @@ referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, k7, ambient-subflat, leader-pair, leader-triple, superquadratic]
+tags: [Dicke, k7, ambient-subflat, leader-pair, leader-triple, super-quadratic]
 uses: [S0620, S3267, S3269, S3621, S3623, S3625, S3626, S3844]
 related: [S0023, S0622, S3103, S3273, S3644]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]

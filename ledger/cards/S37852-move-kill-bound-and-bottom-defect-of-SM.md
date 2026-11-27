@@ -4,7 +4,7 @@ aliases: [S37852]
 kind: proposition
 title: move kill bound - a stabilizer move removing r coordinates of the W block kills at most chi(phi_c) - chi(phi_(c-r)) <= ceil(r/2) gamma(m,m) terms of an optimal decomposition; so SM(eps) forces gamma(m,m) >= m^(1+eps), and S37703 fails if product decompositions are optimal
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004]
@@ -42,3 +42,4 @@ The same parity phenomenon is the reason single-coordinate product increments va
 
 - 2026-11-23 created in round 57 by referee 06 (referee B of line 02).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

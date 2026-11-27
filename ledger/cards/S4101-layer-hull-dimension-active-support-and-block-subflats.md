@@ -14,7 +14,7 @@ related: [S2541, S2540]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round36-referee/referee-N03.md]
 referees: [attacks/round36-referee/referee-N23.md]
 superseded_by:
-tags: [dicke, layer-hull, active-support, second-layer, block-embedding]
+tags: [Dicke, layer-hull, active-support, second-layer, block-embedding]
 lean:
 statement_sha: 0dbbc14bcd31dcb8
 ---

@@ -4,7 +4,7 @@ aliases: [S35823]
 kind: theorem
 title: the second layer is above slope one half (NORM-BASED) - gamma(a,b) >= max/2 + min - O(sqrt(m log m)), so chi(W_m (x) W_m) >= (3/2) m - o(m) and chi(D^n_2) >= (3/4) n - O(sqrt(n log n))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0030, S2303, S33801, S35821, S35822]
@@ -14,7 +14,7 @@ related: [S1125, S0338, S35500, S35502, S32865, S32868, S35824, S35825]
 proofs: [attacks/round54-second-layer/02-exact-cancellation.md]
 referees: [attacks/round54-second-layer/06-referee-02.md, attacks/round54-second-layer/07-referee-02b.md]
 superseded_by:
-tags: [Dicke, second-layer, W-state, product, lower-bound, norm-based]
+tags: [Dicke, second-layer, W-state, product, lower-bound, NORM-BASED]
 lean:
 statement_sha: 7ca39adfd922eddf
 ---
@@ -39,3 +39,4 @@ First bound beyond slope $\frac12$ at the second layer (previously $\lfloor n/2\
 
 - 2026-11-22 created in round 54 by line 02.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/06-referee-02.md, attacks/round54-second-layer/07-referee-02b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

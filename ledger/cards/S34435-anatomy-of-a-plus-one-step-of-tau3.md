@@ -4,7 +4,7 @@ aliases: [S34435]
 kind: proposition
 title: anatomy of a +1 step of tau_3 - all terms hard, in general position mod the pencil, each drop-2 map kills at most one term, no two terms share a stabilizer with nonzero P-X-part
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0316, S0317, S33120, S33920, S34430, S34431, S34433]
@@ -33,3 +33,4 @@ The configuration that every killing argument leaves open. (a) is [[S34433]]. (b
 
 - 2026-11-22 created in round 52 by line 58.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/64-referee-58.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

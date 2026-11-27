@@ -4,7 +4,7 @@ aliases: [S39902]
 kind: conjecture
 title: Conj GAIN_infinity - the gain G(m) = fs(W_m)/Q(m-1) tends to infinity; equivalently the ball ratio rho(n) tends to infinity
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0004, S39900]
@@ -43,3 +43,4 @@ Restatement check.
 
 - 2026-11-23 created in round 61 by line 01.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S3366, S3367, S3369]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#sec-7, scripts/r32_06_sunflower_ov4_w_pullback_check.py]
 referees: []
-tags: [dicke, computation, sunflower-pullback, syndrome-rank, multi-cell-immunity, round32]
+tags: [Dicke, computation, sunflower-pullback, syndrome-rank, multi-cell-immunity, round32]
 statement_sha: 7a6868f93ef47127
 ---
 

@@ -11,7 +11,7 @@ round: attacks/round31-argon
 uses: [S0001, S2420, S2541, S2560, S2820, S2821]
 related: [S0351, S0622, S2149, S2702, S3141, S3142, S3143]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-tags: [dicke, layer-hull, swap-classes, steiner-bound, degree-drop, free-cone]
+tags: [Dicke, layer-hull, swap-classes, steiner-bound, degree-drop, free-cone]
 superseded_by: S3959
 statement_sha: 4144725a96eb16de
 ---

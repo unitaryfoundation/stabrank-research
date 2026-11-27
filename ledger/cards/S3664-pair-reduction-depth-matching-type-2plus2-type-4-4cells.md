@@ -4,7 +4,7 @@ aliases: [S3664]
 kind: theorem
 title: Pair reduction and effective depth matching on Type 2+2 and Type 4 deep 4-cells
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2680, S2940, S2952]
@@ -43,3 +43,4 @@ Proof: part 1 is S2240(1). Part 2 is the ultrametric inequality together with th
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3327.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. All four clauses re-derived from S2240(1), pair depths $e - 1$, $e - 2$, at most $e - 3$, and matching; every case split is exhaustive and the ranges are the sealed ones. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S40407]
 kind: theorem
 title: True Sign-Free Directional Closure (Theorem TDAC) - kills locally-linear obstruction of S37745 with sign-free and radius-only annulus law in delta_B (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S35820, S36660, S36780, S36820, S37300, S37745, S40400, S40603, S40406]
@@ -39,3 +39,4 @@ Proof: applying diagonal Clifford $D_u^{-1}$ sends $u\mapsto|+\rangle^{\otimes N
 ## History
 
 - 2026-11-25 created in round 62 by line 01.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

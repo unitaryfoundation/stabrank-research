@@ -4,7 +4,7 @@ aliases: [S4320]
 kind: theorem
 title: Cells on a flat with congruent full sector - one proper piece is empty, two proper pieces cancel, pair and triple hubs jump to Ov_5 and Ov_6
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2880, S3797, S3885, S3886, S3870]
@@ -14,7 +14,7 @@ related: [S3025, S3881, S3882, S4119, S4321, S4322, S4325]
 proofs: [attacks/round38-prove/P01-note.md#S4320]
 referees: [attacks/round38-prove/referee-Q01.md]
 superseded_by:
-tags: [dicke, pair-hub, triple-hub, subflat-closure, round38]
+tags: [Dicke, pair-hub, triple-hub, subflat-closure, round38]
 lean:
 statement_sha: b8e62e069f167588
 ---
@@ -49,3 +49,4 @@ The congruence cannot be dropped from clause 2: a null triple $c\mathbf 1_E$, $-
 - 2026-10-31 created in round 38 by agent P01 as successor of S3025(1), (2).
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q01.md`): Minor. Clause 2's second sentence was false as first written; repaired before sealing by intersecting with $F$, as the referee wrote out.
 - 2026-10-31 attacks/round38-prove/P01-report.md: successor of S3025(1), (2) on the regimes of S3885.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

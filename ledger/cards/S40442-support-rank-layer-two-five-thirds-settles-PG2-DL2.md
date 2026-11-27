@@ -4,7 +4,7 @@ aliases: [S40442]
 kind: theorem
 title: layer-2 support rank is at most K^(5/3 + o(1)) (NORM-BASED) - chi(g) >= M^(3/5 - o(1)) on Lambda_2, settling PG_2 (S35347, S35268) and DL_2 (S35227)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0311, S0373, S35340, S35341, S35342, S36660, S36820, S37384, S40520]
@@ -39,3 +39,4 @@ Extends the $n^{6/5-o(1)}$ lower bound of [[S37385]] from $D^n_2$ and $W_m\otime
 ## History
 
 - 2026-11-25 created in round 62 by line 02.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

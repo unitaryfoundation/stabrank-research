@@ -5,7 +5,7 @@ slug: spanning-tree-component-collapse-inside-equi-valuation-4cells
 kind: theorem
 title: Congruence-class pair-web upgrade and exact zero-residual absorption of paired deep 4-cells
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -50,3 +50,4 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R09.md`): Minor. All clauses recomputed from `S2342`, `S2344`(1), `S2683`(3b). Repair: $\tilde{h}_{T,a}$ means the residual against $\widetilde{G}_H^{(2)}$ alone, not `S2941`'s high-hull object with 3-cell baseline. |
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: the proof needs the even-leader law only (R09), which is S2400(1).
 - 2026-10-30 Round 36: needs S2683 (3b) on $\Omega_T^\circ$ only, which stands; re-pointed to S4122; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

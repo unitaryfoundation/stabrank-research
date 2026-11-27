@@ -4,7 +4,7 @@ aliases: [S38725]
 kind: conjecture
 title: Conj SML (stall move law) - in the capped window every linearly independent spanning set of size <= 2 chi(W_m^j) of W_m^j (x) W_c, m/2 + 1 <= c <= m, loses >= c0 r chi(W_m^j)/m span dimensions under some move of r block coordinates mapping it to W_m^j (x) W_(c-r); implies TG-prime
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -45,3 +45,4 @@ Restatement checks.
 
 - 2026-11-23 created in round 59 by line 04 (calibration and adversary).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.
