@@ -4,7 +4,7 @@ aliases: [S4492]
 kind: theorem
 title: norm-form decomposition of delta_0 on 2c bits - 2^c real phases forming a group, all pairwise rank distances n, Gram matrix a regular simplex
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4490]
@@ -14,7 +14,7 @@ related: [S2385, S4491, S4493, S4497]
 proofs: [attacks/round39-fullsupport/L05-note.md]
 referees: [attacks/round39-fullsupport/referee-T09.md]
 superseded_by:
-tags: [full-support, upper-bound, Kerdock, sharpness, round39]
+tags: [full-support, upper-bound, kerdock, sharpness, round39]
 lean:
 statement_sha: a530314abefa4ad1
 ---
@@ -44,3 +44,4 @@ It makes three bounds exact: the dispersed threshold of [[S4493]] with equality,
 
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T09.md`): Correct. Polar form, trace orthogonality, nondegeneracy, surjective norm and averaging rederived; $g=-2^{-c}$ confirmed directly at $c=1,2$; Gram eigenvalues $2^{-c}$, $1+2^{-c}$ recomputed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

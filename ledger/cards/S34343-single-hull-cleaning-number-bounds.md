@@ -4,7 +4,7 @@ aliases: [S34343]
 kind: theorem
 title: the single-hull cleaning number - mu - 2 <= rho(mu) <= mu ceil(log_2 mu), rho(3), rho(4), rho(5) = 1, 2, 4 for every phase graph
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33564, S34342]
@@ -35,3 +35,4 @@ WLOG cleaners lie in the odd vectors $O_\mu$ (project with $\frac12(1-Z^{\mathbf
 
 - 2026-11-22 created in round 52 by line 55.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/61-referee-55.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

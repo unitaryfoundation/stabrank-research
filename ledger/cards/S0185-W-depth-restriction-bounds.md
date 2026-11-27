@@ -4,7 +4,7 @@ aliases: [S0185]
 kind: proposition
 title: depth of optimal decompositions of W_n: lossless restriction for even n, e_max(W_n) <= e_max(W_{n-2}) + 2, and <= 2 for n <= 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0004, S0030, S0041, S0100, S0180, S0184, S0201, S4220]
@@ -40,3 +40,4 @@ Referee: `attacks/round29-depth/24-referee-r25-05.md` (section S0185).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N59.md`): Minor. Four slips repaired: $n=3$ in (i), "units" for "integral" in (iv), range of (iv), "$\ge16$ points" at $n=5$. Lemma B chain and (v) size counts re-derived. |
 - 2026-10-31 Per attacks/round36-referee/referee-N59.md, part (iv) uses the factors $u_l$ of route 06 Lemma 1.1 and parts (ii)-(iv) use Cor 1.2.
 - 2026-10-31 Edge S0183 re-pointed to S4220: (v) uses the bound and the finer case list, both standing there; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

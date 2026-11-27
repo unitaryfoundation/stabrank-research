@@ -14,7 +14,7 @@ related: [S2321, S2322, S2323, S2324]
 proofs: [attacks/round31-argon/02-diagonal-clifford-full-support.md, "literature: Sinha-Lovitz, Improved bounds on stabilizer extent and Clifford rank, arXiv:2610.06819v1, Proposition B.1 and Theorem B.2", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N65.md]
 superseded_by:
-tags: [stabilizer-rank, stabilizer-extent, clifford-rank, full-support, sinha-lovitz, round31]
+tags: [stabilizer-rank, stabilizer-extent, Clifford-rank, full-support, sinha-lovitz, round31]
 statement_sha: 0f9af9eb176a1784
 ---
 

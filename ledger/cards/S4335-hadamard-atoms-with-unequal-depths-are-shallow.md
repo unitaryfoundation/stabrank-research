@@ -4,7 +4,7 @@ aliases: [S4335]
 kind: lemma
 title: A Hadamard atom of a 4-cell has equal depths or all depths at most e_sh+2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2343, S3622, S3623, S3624, S3626, S2940]
@@ -14,7 +14,7 @@ related: [S3265, S2943, S4331]
 proofs: [attacks/round38-prove/P02-note.md#s4335]
 referees: [attacks/round38-prove/referee-Q04.md]
 superseded_by:
-tags: [dicke, 4-cells, hadamard, depth, successor, round38]
+tags: [Dicke, 4-cells, hadamard, depth, successor, round38]
 lean:
 statement_sha: 6df96a21ad9d22a1
 ---
@@ -40,3 +40,4 @@ Unequal depths do occur: $e_{\mathrm{sh}}=0$, coefficients $(\frac12,\frac12,\va
 - 2026-10-31 created in round 38 by agent P02 for the depth clause of S3265.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q04.md`): Correct. Inversion gives $\varpi^{e_{\mathrm{sh}}}\eta_lc_l=\frac14s_l$, all $s_l$ congruent mod $\varpi^2$. On a Hadamard atom $f=c$, so $e(Q,a)\le e_{\mathrm{sh}}+2$ by S2343(2), S3623; non-Hadamard is S3626. |
 - 2026-10-31 Created in round 38 for the depth clause of S3265: Hadamard atoms with unequal depths have depth at most $e_{\mathrm{sh}}+2$; see attacks/round38-prove/P02-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4015]
 kind: theorem
 title: Kraft bound on subflats of the layer-cell hull with core-reduced layer term
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2820, S4010, S4090]
@@ -43,3 +43,4 @@ The route's first inequality (multiplicity sum plus $|F\cap U_{\le T_*}|/|F|$ do
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3201 clause 2.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: the bound $|F\cap\Lambda_k|\le D_{k-r_1(T)}(d')$ is S2420(1) after core reduction, which stands; re-pointed to S4090.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N22.md`): Correct. Pivot coordinates vary on $F$, so avoid the $r_1(T)$ one-coordinates; injection into the radius $k-r_1$ ball; union bound, cell exponent and monotonicity of $d^+$ re-derived. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

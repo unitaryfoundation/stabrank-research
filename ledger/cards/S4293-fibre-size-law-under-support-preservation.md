@@ -4,7 +4,7 @@ aliases: [S4293]
 kind: theorem
 title: fibre law on the root atom - gamma is the phase sum over the fibre, and under support preservation the fibre has size |gamma|^2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S1680, S4291, S4292]
@@ -36,3 +36,4 @@ Successor of [[S3730]], which is refuted. Example K2 of `attacks/round36-referee
 - 2026-10-31 created in round 36 by agent Y13 as successor of S3730.
 - 2026-10-31 Successor of S3730. attacks/round36-referee/Y13-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N120.md`): Correct. $\gamma=c(x)=\Phi_\varphi\tilde t(x)$ needs no (S); Parseval under (S) gives $|F_x|=|\gamma|^2$; the two corollaries follow. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

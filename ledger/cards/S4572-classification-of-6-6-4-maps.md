@@ -4,7 +4,7 @@ aliases: [S4572]
 kind: theorem
 title: There are exactly two (6,6,4) constant-weight quadratic maps up to GL_6(2) - the gadget of S4532 and a second one with automorphism group of order 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S4532, S4570, S4571]
@@ -40,3 +40,4 @@ Proof. Counting weights leaves two or three functions of type $1+\mathbf 1_W$, $
 
 - 2026-10-31 created in round 40 by agent M04.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U08.md`): Correct. Steps 0-6 recounted: $a\in\{2,3\}$; triangle plus $\mathbb Z_3$ count force A; Walsh mod 32 plus Poisson force B; all 63 points of class B checked; automorphism group $\mathbb Z_6$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

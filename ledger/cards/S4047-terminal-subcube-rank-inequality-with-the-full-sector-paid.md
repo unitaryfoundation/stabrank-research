@@ -4,7 +4,7 @@ aliases: [S4047]
 kind: theorem
 title: Terminal-subcube rank inequality for the adaptive cascade with the full-support sector paid
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3797, S3997, S3999, S4046]
@@ -14,7 +14,7 @@ related: [S4007, S3187, S0023, S0045, S0622, S0623]
 proofs: [attacks/round35-repair/W3-B-note.md#sec-4, attacks/round35-repair/W2-K-note.md#sec-6]
 referees: [attacks/round37-referee/referee-R31.md]
 superseded_by:
-tags: [dicke, three-regime-slicing, subcube-cascade, conditional-transfer, round35]
+tags: [Dicke, three-regime-slicing, subcube-cascade, conditional-transfer, round35]
 lean:
 statement_sha: 24390d7e39f966f4
 ---
@@ -43,3 +43,4 @@ Proof: S3999(2) with $\mu=3$, $t=1$, applied to $K=F_{\mathrm{prop}}^{\mathrm{de
 
 - 2026-10-30 created in round 35 by agent W3-B, corrected form of S4007.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Correct. S3999(2) at $\mu=3$, $t=1$ applies to the deep proper family, which lies in the pool; S4046 and $\lvert L\rvert+\rho\le M$ give the first bound; size estimates re-derived, including $T_*\ge2k$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

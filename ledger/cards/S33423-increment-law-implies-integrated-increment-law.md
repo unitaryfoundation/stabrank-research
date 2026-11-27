@@ -4,7 +4,7 @@ aliases: [S33423]
 kind: theorem
 title: IL3 (S33292) implies IIL3 (S33421)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -35,3 +35,4 @@ Reduction card. For $n\ge n_0$, summing IL3 over $j=n_0,\dots,n$ gives $\chi(D^n
 
 - 2026-11-21 created in round 52 by referee line 25 (fix card for line 15).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S36633]
 kind: question
 title: Q-SK with explicit values - do survival counts plus the per-map Kraft dichotomy, with W-law values defined on product-bra maps and value 1 elsewhere, force m^(1+eps) members of any configuration for W_m (x) W_m (corrected S36593)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0030, S35900, S36590, S36630]
@@ -14,7 +14,7 @@ related: [S36593, S36631, S36634, S36594, S1125, S0338, S35783]
 proofs: []
 referees: []
 superseded_by:
-tags: [second-layer, W-state, survival-count, norm-based, open, round55]
+tags: [second-layer, W-state, survival-count, NORM-BASED, open, round55]
 lean:
 statement_sha: 4df828e58b1a1337
 ---
@@ -37,3 +37,4 @@ Known (referee file `05-referee-04.md`, Section 1.5): admissibility is upward cl
 
 - 2026-11-22 created in round 55 by the referee of line 04 (file 05), correcting S36593 (explicit values, $h=0$ case).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

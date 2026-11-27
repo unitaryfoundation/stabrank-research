@@ -4,7 +4,7 @@ aliases: [S3670]
 kind: theorem
 title: Triangular congruence-class pivots give shallow shifted coefficients on H at depth >= e_sh + 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2940, S2952, S3660, S3662, S3665, S3668]
@@ -47,3 +47,4 @@ Zero-loss pivots cannot pivot on a class containing two pieces of a cell: see S3
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3330.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. Triangular induction: unit coefficient gives existence and uniqueness; $L_h(c) \in M$ holds for all three kinds; $S_h \subseteq H_{\ge e_{\mathrm{sh}}+3}$ is automatic since $e_3 > e_{\mathrm{eff}}$ in kind 3. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S32940]
 kind: question
 title: pure case over D(3,b) - do decompositions of psi_{3,b} into Schmidt-rank-4 terms of D(3,b), equivalently sums of N Clifford encoders equal to 2|W_b><W_3|, force N >= (1/2 + eps) b?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0301, S0326, S32800]
@@ -37,3 +37,4 @@ This is the cleanest test case of [[S32805]] (which is equivalent to [[S32804]])
 
 - 2026-11-21 created in round 52 by referee line 06, as the corrected form of the proposed card S32807 (which should not be adopted).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

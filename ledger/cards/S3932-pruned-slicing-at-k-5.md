@@ -4,7 +4,7 @@ aliases: [S3932]
 kind: theorem
 title: Pruned slicing at k = 5 with cutoffs a_sharp+12 and a_sharp+17, and the conditional rank bound
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S3920, S3921, S3931]
@@ -41,3 +41,4 @@ What changed. S3931 at $k=5$. The carry-degree clause is dropped: closure does n
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3091.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N83.md`): Correct. $\lceil\frac52(e_{\mathrm{cut}}+5)\rceil=13,18$ gives $a_\#+12,a_\#+17$; display is S3931 at $T_*=T^\flat$; hypothesis gives $\delta\binom n5\le|L|D_5(T_*)$ and $M\ge|L|$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

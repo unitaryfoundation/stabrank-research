@@ -15,7 +15,7 @@ related: [S0016, S0018]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#2-galois-parity-splitting-s3601]
 referees: [attacks/round33-xenon/02-referee-01.md, attacks/round36-referee/referee-N108.md]
 superseded_by:
-tags: [T-state, cat-state, Galois, parity, spanning-number, round33, xenon]
+tags: [T-state, cat-state, galois, parity, spanning-number, round33, xenon]
 statement_sha: ba1e1209a709a9db
 ---
 

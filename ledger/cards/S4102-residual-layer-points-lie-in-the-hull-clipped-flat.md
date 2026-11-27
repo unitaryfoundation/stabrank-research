@@ -4,7 +4,7 @@ aliases: [S4102]
 kind: lemma
 title: Residual layer points lie in the hull-clipped flat (what stands of S2543)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0041, S4101]
@@ -14,7 +14,7 @@ related: [S2543, S1120, S1121, S1142, S3832]
 proofs: [attacks/round31-argon/13-dicke-k2-k3-outside-protrusion.md, attacks/round36-referee/referee-N03.md]
 referees: [attacks/round36-referee/referee-N23.md]
 superseded_by:
-tags: [dicke, second-layer, layer-hull, S1142-compression]
+tags: [Dicke, second-layer, layer-hull, S1142-compression]
 lean:
 statement_sha: 864c20b951b8c675
 ---
@@ -44,3 +44,4 @@ Referee: `attacks/round36-referee/referee-N03.md`, Sections 1, 2 and 4 (S2543), 
 - 2026-10-30 created in round 36 by agent Z3 as successor of S2543.
 - 2026-10-30 Successor of S2543, trivial parts only, no inequality; attacks/round36-referee/Z3-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N23.md`): Correct. Clause 1 is immediate from $A_l\cap\Lambda_k\subseteq A_l^{(k)}$; clause 2 is a termwise tautology since $\delta_l\ge0$. No inequality is claimed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

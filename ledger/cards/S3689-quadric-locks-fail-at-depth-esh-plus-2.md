@@ -4,7 +4,7 @@ aliases: [S3689]
 kind: proposition
 title: Quadric locks and forcing fail at depth e_sh + 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2400, S2860, S3688]
@@ -42,3 +42,4 @@ Note section 5 (E1, E2, E3).
 
 - 2026-10-30 created in round 35 by agent succ-05a.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R17.md`): Correct. Both constructions recomputed: $f\in\varpi^{-E}R$, piecewise constant on flats of dimension $>T_*$, S3688 applies, and each sealed clause checks at both $m$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

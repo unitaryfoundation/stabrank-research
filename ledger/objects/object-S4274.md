@@ -23,8 +23,8 @@ For $e_0\in\{1,2\}$, the decomposition $(B,t)$ is **phantom-collapsible above sh
 
 ## Refereed (2)
 
-- [[S4275-tight-link-holonomy-and-top-shell-step|S4275]] **refereed** Trivial holonomy on tight links and an effective step for every top-shell component of a phantom-collapsible decomposition (theorem, priority high)
-- [[S4276-unit-holonomy-dag-strict-effective-cells|S4276]] **refereed** Unit-holonomy DAG for phantom-reduced step digraphs with strict effective cells (theorem, priority high)
+- [[S4275-tight-link-holonomy-and-top-shell-step|S4275]] **refereed** Trivial holonomy on tight links and an effective step for every top-shell component of a phantom-collapsible decomposition (theorem, priority archived)
+- [[S4276-unit-holonomy-dag-strict-effective-cells|S4276]] **refereed** Unit-holonomy DAG for phantom-reduced step digraphs with strict effective cells (theorem, priority archived)
 
 ## Refuted: do not state these again (4)
 

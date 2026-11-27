@@ -4,7 +4,7 @@ aliases: [S34647]
 kind: question
 title: Q - is tau_3(5) = 10 (it is 9 or 10), the first open cell of the tau_3 growth question after tau_3(4) = 8
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33623, S34644]
@@ -33,3 +33,4 @@ $9\le\tau_3(5)\le10$ by [[S34644]] and subadditivity. A $9$-term family is a $+1
 
 - 2026-11-22 created in round 52 by line 65.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

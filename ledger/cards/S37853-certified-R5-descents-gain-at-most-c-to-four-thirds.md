@@ -4,7 +4,7 @@ aliases: [S37853]
 kind: proposition
 title: certificate ceiling - an R5 descent in a W block of size c whose Paulis come from Lemma P certifies at most c^2/4 terms, and from Theorem CC (or any threshold F(N) >= a N^lambda) at most max(3c/2, c^(4/3)/16), resp. O(c^(2/(1+lambda)))
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S35821, S37381, S37384, S36820]
@@ -42,3 +42,4 @@ Reading. A certified argument proves at most its bottom input plus the certified
 
 - 2026-11-23 created in round 57 by referee 06 (referee B of line 02).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

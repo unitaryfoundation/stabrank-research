@@ -4,7 +4,7 @@ aliases: [S3663]
 kind: lemma
 title: Fourth-piece star collapse on Type 2+1+1 branches
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2952, S3660]
@@ -37,3 +37,4 @@ Proof: the scalar $\tilde{c}_{123}$ depends only on $(l_1, l_2, l_3, \zeta, \eta
 
 - 2026-10-30 created in round 35 by agent succ-04, for the S3330 successor; replaces S3323 clause 3 in use.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. $\tilde{c}_{123}$ is common; S3660 gives $e_{l_4} = -v_\varpi(\tilde{c}_{123})$, the same $\zeta_{34}$, and two elements $\tilde{c}_{1234}$ of $M$ whose difference is $c_{l_4} - c_{l'_4}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

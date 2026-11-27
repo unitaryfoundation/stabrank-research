@@ -14,7 +14,7 @@ author: round31-argon-23
 uses: [S2740]
 related: [S2149, S2742, S2744, S2745, S2746]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, z4-quadratic-phase, 3-term-vanishing, lower-shell-pinning, downward-subcube, round31]
+tags: [Dicke, z4-quadratic-phase, 3-term-vanishing, lower-shell-pinning, downward-subcube, round31]
 statement_sha: 28f160c2ac842e27
 ---
 

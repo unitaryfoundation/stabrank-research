@@ -4,7 +4,7 @@ aliases: [S1360]
 kind: proposition
 title: Gram-Smith budget - 2^l(B) divides det G = sum_X N(det S[X]); l(B) + log2 #X + log2(1/det Ghat) <= sum_l d_l
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S4180]
@@ -38,3 +38,4 @@ Cauchy-Binet plus the fact that for $z\in\mathbb Z[i]\setminus0$ the norm $|z|^2
 - 2026-10-10 created in round 29 by route 38.
 - 2026-10-10 refereed Correct by round 29 route 39 (`attacks/round29-depth/39-referee-38.md` §S1360: Cauchy-Binet, $v_2(N z)=v_{1+i}(z)$, $\ell(B)=\min_Xv(\det S[X])$ as the $M$-th determinantal divisor over the DVR (per-basis form of [[S0103]], minimum attained at a lattice-maximal basis by [[S0101]]), both Hadamard bounds, sharpness at $B_1^{\otimes n}$ ($n\le6$) and the Pauli-$Z$ basis ($n\le3$) re-checked exactly with `scripts/r29_39_gram.py`; route 38's script assertions re-run). Status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: the chain $e^{\min}\le a_{\max}\le\ell(V)$ stands, and the minimum runs over the nonsingular set $\mathcal X$; see attacks/round36-referee/Y2-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

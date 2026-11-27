@@ -4,7 +4,7 @@ aliases: [S2963]
 kind: theorem
 title: "Point-anchored hyperplane slicing and k-independent unpunctured subflat obstruction inside E_ker^(0)(x_0)"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2962, S2964, S2965, S4141]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
 referees: [attacks/round35-repair/referee-R10.md]
-tags: [dicke, point-anchored-slicing, singleton-pinning, zero-support-kernel, kraft-inequality, column-splitting]
+tags: [Dicke, point-anchored-slicing, singleton-pinning, zero-support-kernel, kraft-inequality, column-splitting]
 statement_sha: 3a071e449613f005
 ---
 
@@ -54,3 +54,4 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 - 2026-10-30 Route 34 cites S2545 only inside the S2961 proof; the support bound here comes through S3854. See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: route 34 section 4 reruns the hyperplane argument inside $E_0$ and never cites S2784; S2784 appears only in the Description.
 - 2026-10-31 Route 34 never cites S2341; the support bound comes through S3854, S2781, S2782; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

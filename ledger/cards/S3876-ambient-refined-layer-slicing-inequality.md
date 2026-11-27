@@ -4,7 +4,7 @@ aliases: [S3876]
 kind: theorem
 title: ambient-refined layer slicing inequality with pair and hull covers
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3000, S3870, S4080]
@@ -42,3 +42,4 @@ W2-E-note section 8. Route 36 Theorem 7.1(1), proof line 271. R11, section on th
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3005(1).
 - 2026-10-30 attacks/round36-referee/Z1-report.md: leader pair exists by S4080(1).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N92.md`): Minor. Direct use of S3000(3), checked to S4170. S3000 needs $k\ge2$; the sealed setting allows $k=1$, repaired in note 3 by a direct pairing. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

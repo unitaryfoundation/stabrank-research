@@ -4,7 +4,7 @@ aliases: [S37481]
 kind: theorem
 title: LE_Y at W_a x W_b implies the NP-B existence form S37105 with p_* = 2 and every A, hence the second-layer milestone for every epsilon < 1/7
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S0001]
@@ -37,3 +37,4 @@ Restatement check: not a restatement of S1125 (it posits a configuration in some
 
 - 2026-11-23 created by referee 07 of round 56 as the split of S37343(b) (fixes G5, G7 of `07-referee-03.md`).
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

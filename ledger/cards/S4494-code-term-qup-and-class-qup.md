@@ -4,7 +4,7 @@ aliases: [S4494]
 kind: theorem
 title: code-term QUP - sums of t stabilizer-code vectors obey the dynamic bound with d^(2r-2) (2K)^(4r-6), hence K classes of spectral rank l need n < 4 sqrt(K(l + 2 log2(2K))) + 2l + 2 log2(2K) + 1
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S2300, S4490]
@@ -51,3 +51,4 @@ Tests: $\ell=0$ is the QUP in the number of terms with constant $4\sqrt2$. $n=1$
 
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T09.md`): Correct. Lemma 8.4 cases, terminal and stop cases, $1+4c_{t-r}=c_t$, $\tau$ bookkeeping and the code of clause 2 rederived; the choice of $r$ gives the closed form exactly. One `uses` addition: S4490. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

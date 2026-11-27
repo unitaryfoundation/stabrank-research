@@ -4,7 +4,7 @@ aliases: [S37303]
 kind: theorem
 title: second-layer milestone - gamma(m,m) at least m^(1+eps) and chi(D^n_2) at least n^(1+eps) for every eps below beta/(2+3 beta), beta = 1/log2(44), so chi(D^n_2) at least n^1.07 for large n
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S37302, S37025, S37023, S36780, S36660, S35821, S36372, S0030, S0320]
@@ -35,3 +35,4 @@ This is the statement of the milestone S1125, with an explicit exponent; it rais
 
 - 2026-11-23 created in round 56 by line 02.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/05-referee-02a.md, attacks/round56-milestone/06-referee-02b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S4510]
 kind: lemma
 title: The R-span of all full-support Clifford phases is the lattice of functions with v(f_T) >= |T|
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S0100]
@@ -40,3 +40,4 @@ This is the local form of the Reed-Muller description of the Barnes-Wall lattice
 - 2026-10-31 created in round 39 by agent L07.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T13.md`): Correct. Ring, generators, the converse $\prod_{k\in T}(1-i^{x_k})=(-i\pi)^{\lvert T\rvert}x^T$, invariance and $\pi^Dt\in L_n$ all rechecked. Linear substitution needs $\phi\circ P=i^{x^TP^TSPx}$, which the shift-law proof conta
 - 2026-10-31 Round 39 line report, with what failed and why: `attacks/round39-fullsupport/L07-report.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

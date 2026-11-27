@@ -4,7 +4,7 @@ aliases: [S37142]
 kind: lemma
 title: flat-indicator band skipping costs exponentially - writing 1 minus delta_0 on F_2^Delta with flats of dimension below r avoiding 0 and flats of dimension above r' needs (1+|S| 2^(r-1))(1+|L|) at least 2^min(Delta, r'+1); distance from the point state is dimension
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001]
@@ -40,3 +40,4 @@ Meaning for ULL (S37024), test T2 of line 17: around the point state, distance i
 
 - 2026-11-23 created in round 55 by referee 20 (of line 17).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

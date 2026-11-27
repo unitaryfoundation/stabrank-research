@@ -4,7 +4,7 @@ aliases: [S3853]
 kind: theorem
 title: Fixed k=7 quartic-to-cubic low-triple collapse off Ov5 with Hilbert capacity
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2940, S3840, S3844, S3846, S4080, S4170]
@@ -39,3 +39,4 @@ Successor of clause 2 of S2955, with $D_7$ the true capacity and "unpaired" repl
 - 2026-10-30 attacks/round36-referee/Z1-report.md: at most two fibres per triple, from S4080(5).
 - 2026-10-30 $k=7$: the union form reruns S4170(3); attacks/round36-referee/Y1-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Correct. Case check for $m_0\le4$ covers every point off $Y\cup E$; each triple costs at most $2D_7(d_3^*)$; S4170(3) closes. Rate holds under the hypotheses on $d_3^*$ and $|\mathcal J|$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

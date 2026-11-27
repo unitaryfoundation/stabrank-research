@@ -7,7 +7,7 @@ referees: []
 priority: normal
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, k7, goal-reduction, superquadratic, ambient-subflat]
+tags: [Dicke, k7, goal-reduction, super-quadratic, ambient-subflat]
 uses: [S0052, S0620, S3101, S3102, S3104, S3260, S3261, S3262, S3264, S3266, S3267, S3271]
 assumes: []
 concludes: []

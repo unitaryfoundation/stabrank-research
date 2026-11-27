@@ -4,7 +4,7 @@ aliases: [S2324]
 kind: proposition
 title: Walsh-modulated peak-to-average, support, and Warning fibre bounds on H_u^(x n) D psi
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S2322, S2303]
@@ -14,7 +14,7 @@ related: [S0004, S0041, S2107, S4260]
 proofs: [attacks/round31-argon/02-diagonal-clifford-full-support.md, writeup/qup2.tex, "literature: Sinha-Lovitz, Improved bounds on stabilizer extent and Clifford rank, arXiv:2610.06819v1, Theorem 5.2 and Corollary 5.4", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N65.md]
 superseded_by:
-tags: [uncertainty-principle, walsh-hadamard, warning-theorem, sinha-lovitz, dicke, round31]
+tags: [uncertainty-principle, walsh-hadamard, warning-theorem, sinha-lovitz, Dicke, round31]
 statement_sha: 90eac230324897ec
 ---
 
@@ -42,3 +42,4 @@ Combines the Diagonal-Clifford Simultaneous Full-Support Reduction [[S2322]] wit
 - 2026-10-31 Per attacks/round36-referee/referee-N65.md, S2303 clause 2 with monotone $\mathcal B$ is clause 1 here, and S2320 gives no operator-to-state transfer; S2323 is left to the repair agents.
 - 2026-10-31 Nothing of S2323 is used; $s\le2r-1$ comes from S2322 (referee N65); see attacks/round36-referee/Y10-report.md.
 - 2026-11-26 the pointer to the local PDF of Sinha and Lovitz is now the citation arXiv:2610.06819 (`literature/` is no longer in the repository)
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

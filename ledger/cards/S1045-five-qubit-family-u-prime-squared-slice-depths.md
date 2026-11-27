@@ -4,7 +4,7 @@ aliases: [S1045]
 kind: computation
 title: 5-qubit 0/1 targets with a u' tensor u' hyperplane slice - chi = 4 except 40 classes, e_min <= 2, every rank-attaining span has depth <= 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0373, S0583, S1042, S1044]
@@ -35,3 +35,4 @@ The case split of [[S1042]] holds for every $b$ (the slice $a$ has $\chi=3$, [[S
 
 - 2026-10-10 created in round 29 by route 22.
 - 2026-10-10 refereed Correct by round 29 route 49 (`attacks/round29-depth/49-referee-22.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

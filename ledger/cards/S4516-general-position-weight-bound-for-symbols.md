@@ -4,7 +4,7 @@ aliases: [S4516]
 kind: theorem
 title: General-position weight bound - symbols in a coset of a group with independent products up to degree e0 need 2^e0 terms to reach m^(2 e0)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S4515]
@@ -37,3 +37,4 @@ Heuristic only: products of $d$ forms can stay independent up to degree about $n
 
 - 2026-10-31 created in round 39 by agent L07.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T14.md`): Correct. $z$-basis leading-term argument and Reed-Muller weight induction both hold. The note's extra hypothesis $2e_0\le n$ is never used, so the sealed text without it is proved. $d=0$, $d<e_0$, $e_0=1$ checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

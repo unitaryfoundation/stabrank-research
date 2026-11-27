@@ -4,7 +4,7 @@ aliases: [S3832]
 kind: theorem
 title: Two-scale pair-web slicing inequality with the layer-size threshold a_N = ceil(log_2 C(n,k))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0047, S2243, S4170]
@@ -14,7 +14,7 @@ related: [S2707, S2565, S2244, S0740, S3833]
 proofs: [attacks/round35-repair/W2-C-note.md#s3832]
 referees: [attacks/round36-referee/referee-N88.md]
 superseded_by:
-tags: [dicke, two-scale-slicing, pair-web, successor]
+tags: [Dicke, two-scale-slicing, pair-web, successor]
 lean:
 statement_sha: 9b28722a9b0b3e67
 ---
@@ -45,3 +45,4 @@ Proof: `attacks/round35-repair/W2-C-note.md`, section S3832. Route 14, Theorem 5
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2707, clause 1.
 - 2026-10-30 $k\ge2$: the exception step is S4170(3); attacks/round36-referee/Y1-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. S2243 at $T_1$, drop low pairs, S4170(3) with $e=4$, $a=a_N$, exception $E=U^{\mathrm{pair}}\cup E_{\mathrm{ov}}$, then subadditivity. The note's S0052 citation is covered by S4170. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

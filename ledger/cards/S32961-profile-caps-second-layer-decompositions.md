@@ -4,7 +4,7 @@ aliases: [S32961]
 kind: lemma
 title: profile caps for decompositions of delta_{n,2} - constant coordinates, a fixed X-type Pauli symmetry, C-local X-symmetries for a fixed 3-set, edge covering
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0030, S0311, S0326, S0363, S4100, S32861, S32862]
@@ -39,3 +39,4 @@ Warning: these caps are per fixed coordinate, per fixed Pauli, and per fixed $3$
 
 - 2026-11-21 created in round 52 by referee line 07 from Theorem D of line 03 (prover: line 03; item 3 re-proved by line 07 without the REPORT).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

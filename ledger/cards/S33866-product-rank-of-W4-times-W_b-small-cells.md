@@ -4,7 +4,7 @@ aliases: [S33866]
 kind: proposition
 title: P_0(4,b) >= ceil(b/2) + 2 for b >= 5, so P_0(4,5), P_0(4,6) >= 5 by hand; a five-term product decomposition at b in {5,6} has five L-factors in general position in a 3-dim subspace through W_4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33590, S33594, S33865]
@@ -44,3 +44,4 @@ So the finite lemma L5 (no $3$-dimensional subspace through $W_4$ holds five sta
 
 - 2026-11-22 created in round 52 (wave 4) by line 41; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/49-referee-41.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S41122]
 kind: proposition
 title: realizable non-MST common-Pauli and unit-step (Lambda = 1) disjoint-cycles barrier (strengthens S40840, closes non-MST closure hope of S40964(b), non-NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S36660, S36780, S40603, S41042]
@@ -14,7 +14,7 @@ related: [S37881, S37911, S37942, S38018, S38297, S40401, S40407, S40722, S40724
 proofs: [attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md]
 referees: [attacks/round62-dicke-beyond-32-25/22-referee-19.md]
 superseded_by:
-tags: [barrier, closure, subspace-shrinking, common-Pauli, Lagrangian-distance, ceiling, non-norm-based, round62]
+tags: [barrier, closure, subspace-shrinking, common-Pauli, Lagrangian-distance, ceiling, non-NORM-BASED, round62]
 lean:
 statement_sha: 09a8fe23646d26ad
 ---
@@ -45,3 +45,4 @@ Simultaneously strengthens [[S40840]] from MST clusters to arbitrary non-MST com
 ## History
 
 - 2026-11-25 created in round 62 (wave 4) by line 19.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

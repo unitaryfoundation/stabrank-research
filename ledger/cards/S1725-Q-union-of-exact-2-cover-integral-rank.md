@@ -4,7 +4,7 @@ aliases: [S1725]
 kind: question
 title: Q - does the union U of an exact 2-cover by K flats always have integral rank chi_R(1_U) at most P(n) K for a polynomial P?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820]
@@ -36,3 +36,4 @@ By [[S1721]] the question sandwiches the linear division lemma at multiplicity $
   - A yes to S0989 by an exact $2$-cover gives a no here, not conversely.
 
   Stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

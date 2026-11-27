@@ -4,7 +4,7 @@ aliases: [S3764]
 kind: proposition
 title: nonvanishing indicator on a parity sub-hull has degree at most 2(m-1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S3761, S3762]
@@ -34,3 +34,4 @@ What the route proves on the full hull is the weaker $D_T^*\le3(m-1)$, from S262
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the first degree bound in S2981(1).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Correct. By S3762 nonvanishing is a function of the tuple. A Boolean function of $m-1$ bits has degree at most $m-1$; substituting quadratics gives $2(m-1)$. Route line 247. $m=1$ gives the constant 1. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

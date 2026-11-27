@@ -14,7 +14,7 @@ concludes: []
 related: [S2761, S2762, S2763, S2766]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N09.md]
-tags: [dicke, affine-flats, even-swap-coset, column-classes, refinement-law, codimension]
+tags: [Dicke, affine-flats, even-swap-coset, column-classes, refinement-law, codimension]
 statement_sha: 1de313a7e61a55dd
 ---
 

@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S0001, S0004, 
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
 superseded_by: S3701
-tags: [dicke, phantom-immunity, unit-modulus-indicator, 2-step-extension, 3-step-extension, valuation-mismatch, round32]
+tags: [Dicke, phantom-immunity, unit-modulus-indicator, 2-step-extension, 3-step-extension, valuation-mismatch, round32]
 statement_sha: 7f8ca677c25a8087
 ---
 

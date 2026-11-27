@@ -5,7 +5,7 @@ title: Universal Degree-6 Non-Vanishing Collapse on Hull Subflats of Deep 4-Cell
 kind: theorem
 status: refuted
 priority: high
-tags: [round-31, wave-3, deep-4-cell, degree-collapse, layer-cell-hull, ov4-elimination, grassmannian-slicing]
+tags: [round31, wave3, deep-4-cell, degree-collapse, layer-cell-hull, ov4-elimination, grassmannian-slicing]
 uses: [S0001, S0004, S0052, S0065, S2240, S2422, S2760, S2782, S2783, S2801, S2841, S2842, S2906, S3200, S3201, S3202]
 related: [S0045, S0622, S2149, S3204, S3205, S3206]
 proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md]

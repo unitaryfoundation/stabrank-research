@@ -4,7 +4,7 @@ aliases: [S0704]
 kind: lemma
 title: glue is stable under tensoring - G(W' x U, W'' x U) = G(W',W'') tensor L_U
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0700]
@@ -35,3 +35,4 @@ A saturated submodule of $R^N$ is a direct summand ($R$ is a DVR); extend bases 
 
 - 2026-10-10 created and proved in round 29 by route 05.
 - 2026-10-10 refereed Correct by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 3): $L_{X\otimes U}=L_X\otimes L_U$ via direct-summand bases, $G\otimes_RL_U\cong G^{\dim U}$. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

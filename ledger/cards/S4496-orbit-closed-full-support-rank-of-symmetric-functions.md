@@ -4,7 +4,7 @@ aliases: [S4496]
 kind: theorem
 title: orbit-closed full-support rank - for n >= 9 a symmetric f with delta(F) >= 1 has C(n, delta(F)) <= fs_{S_n}(f) <= 6 C(n, delta(F)), so every layer has order 2^(H(1/4) n)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S1663, S1665, S4495]
@@ -46,3 +46,4 @@ Tests: $n=4$, $k=0$: 20 phases by [[S4495]], with weight check in the note (belo
 
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T10.md`): Correct. Upper bound $4\cdot\frac32\binom n\delta$ holds. Lower bound is S4495(1) plus S1665(b) with $c=\delta-1$; binomial hypothesis rechecked for $n\ge9$; ray orbit equals phase orbit since $S_n$ fixes $0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

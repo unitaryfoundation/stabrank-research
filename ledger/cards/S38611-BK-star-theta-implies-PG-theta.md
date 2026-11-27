@@ -4,7 +4,7 @@ aliases: [S38611]
 kind: theorem
 title: Conj BK*_theta (polynomial kernel under an admissible map) implies PG_theta with the same epsilon, theta, c, m_0, hence TG'' and the goal S0023
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38600]
@@ -37,3 +37,4 @@ Caveat: the card file of S38299 was not opened (exact name unknown, no Glob); th
 
 - 2026-11-23 created in round 59 by line 01.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/07-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

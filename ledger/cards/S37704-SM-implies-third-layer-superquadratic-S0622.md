@@ -4,7 +4,7 @@ aliases: [S37704]
 kind: theorem
 title: SM (S37703) implies chi(W_m^(x3)) >= (m/2 - 1) m^(1+eps) and chi(D^n_3) >= n^(2+eps/2), hence S0622 at k = 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0314]
@@ -14,7 +14,7 @@ related: [S37700, S37701, S37702, S33422, S33307, S0623]
 proofs: [attacks/round57-layer-three/02-increment-law.md]
 referees: [attacks/round57-layer-three/05-referee-02a.md, attacks/round57-layer-three/06-referee-02b.md]
 superseded_by:
-tags: [W-state, product, Dicke, reduction, superquadratic, third-layer]
+tags: [W-state, product, Dicke, reduction, super-quadratic, third-layer]
 lean:
 statement_sha: 8ae3cf77938b554a
 ---
@@ -35,3 +35,4 @@ Reduction card. Move lemma: if $M$ (composition of Pauli projections and single-
 
 - 2026-11-23 created in round 57 by line 02 (increment law).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/05-referee-02a.md, attacks/round57-layer-three/06-referee-02b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): the sealed Statement names [[S37703]] (deprecated), while `assumes` points at [[S37850]]. The live reduction from that hypothesis is [[S37851]]; `assumes` left as found.

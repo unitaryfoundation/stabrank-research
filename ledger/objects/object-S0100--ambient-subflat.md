@@ -6,14 +6,14 @@ The 26 cards of [[object-S0100]] tagged `ambient-subflat` (case ignored), by eff
 
 ## Proved, not refereed (1)
 
-- [[S3561-comp-ambient-subflat-zero-crosstalk-m3-m4|S3561]] **proved** Numerical verification of ambient relative-phase subflat zero-crosstalk identity for 3-cells and 4-cells on n = 7..10 (computation, inherited)
+- [[S3561-comp-ambient-subflat-zero-crosstalk-m3-m4|S3561]] **proved** Numerical verification of ambient relative-phase subflat zero-crosstalk identity for 3-cells and 4-cells on n = 7..10 (computation, priority archived, inherited)
 
 ## Refereed (4)
 
-- [[S3000-ambient-subflat-zero-crosstalk-ov3|S3000]] **refereed** Ambient relative-phase subflat zero-crosstalk elimination of high-dimension deep 3-cells closing the low-hull high-flat gap (theorem, priority high)
-- [[S3260-ambient-relative-phase-subflat-set-identity-general-m|S3260]] **refereed** Universal Ambient Relative-Phase Subflat and Reduced-Equation Set Identity for General m-Cells (lemma, priority high, inherited)
-- [[S4323-extensions-of-a-triple-subflat-sectors-and-jump|S4323]] **refereed** Extensions of a triple subflat - two parity sectors of equal dimension, relative codimension jump, selected hub (lemma, inherited)
-- [[S4324-high-core-excludes-residual-4-atoms|S4324]] **refereed** A high common core on a triple subflat excludes residual 4-atoms, and the diagonal indicator identity off Ov_5 (lemma, inherited)
+- [[S3000-ambient-subflat-zero-crosstalk-ov3|S3000]] **refereed** Ambient relative-phase subflat zero-crosstalk elimination of high-dimension deep 3-cells closing the low-hull high-flat gap (theorem, priority archived)
+- [[S3260-ambient-relative-phase-subflat-set-identity-general-m|S3260]] **refereed** Universal Ambient Relative-Phase Subflat and Reduced-Equation Set Identity for General m-Cells (lemma, priority archived, inherited)
+- [[S4323-extensions-of-a-triple-subflat-sectors-and-jump|S4323]] **refereed** Extensions of a triple subflat - two parity sectors of equal dimension, relative codimension jump, selected hub (lemma, priority archived, inherited)
+- [[S4324-high-core-excludes-residual-4-atoms|S4324]] **refereed** A high common core on a triple subflat excludes residual 4-atoms, and the diagonal indicator identity off Ov_5 (lemma, priority archived, inherited)
 
 ## Refuted: do not state these again (5)
 

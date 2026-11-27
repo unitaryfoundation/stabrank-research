@@ -4,7 +4,7 @@ aliases: [S33741]
 kind: theorem
 title: batch form of the basis theorem, stated precisely - a map on R that keeps stabilizer states, kills the outside R-factors and leaves rank chi on W_b gives |T| >= s + ceil(a/2) chi; constructed peels qualify, arbitrary Pauli-projector-and-restriction maps do not
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33592, S33593]
@@ -37,3 +37,4 @@ This batch form is the only part of the basis theorem that uses the $R$-factors 
 
 - 2026-11-22 created in round 52 (wave 3) by referee line 37 as the precise form of the batch statement of S33593; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S2163]
 kind: theorem
 title: Functorial Mobius decoupling on affine-phase-cell closure V^acell up to mu = 7
 status: refereed
-priority: high
+priority: archived
 date: 2026-04-14
 round: attacks/round30-structure
 uses: [S0100, S0425, S0544, S0710, S2100, S2101, S2162]
@@ -42,3 +42,4 @@ Eliminates the gap between general $\mu_4$-phase and real-phase cell closures at
 - 2026-10-15 refereed Correct by round 30 route 28 (attacks/round30-structure/28-referee25-general-mu-cells.md Section 1): proof and computational verification audited; extended to arbitrary subflat punctures in S2220 and real M=8 / mu <= 8 in S2221. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Minor. Moebius decoupling both ways, flat splitting and $\mu=7$ all check. $N$ must count index sets $T$, and $\epsilon^{\mathbb R}_{T,a}(V)$, flat, $V^{\mathbb R}_{T,a}$ are defined only by analogy. |
 - 2026-10-31 Per attacks/round36-referee/referee-N50.md, S0741 is never invoked and S2103 is not needed, since route Theorem 2.1 reproves its $\mu\le6$ content directly.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S33629]
 kind: question
 title: class form of R1 - does every decomposition of W_3 (x) W_{3l} by Sym(3)^l-invariant stabilizer states have at least (1/2 + eps) 3l - C terms
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -33,3 +33,4 @@ R1 restricted to the class of the block construction ([[S0319]]), whose terms ar
 
 - 2026-11-22 created in round 52 by line 33.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

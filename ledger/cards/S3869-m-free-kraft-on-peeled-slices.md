@@ -4,7 +4,7 @@ aliases: [S3869]
 kind: theorem
 title: M-free multiplicity-Kraft bound on peeled slices of a cell hull
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2620, S2621, S3760, S3868, S4090]
@@ -39,3 +39,4 @@ W2-E-note section 4. Route 35 Theorem 5.1(1), proof line 299.
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2984(2).
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R12.md`): Minor. Every clause is proved by the $N(x)$ count. Slip: $\mathrm{Ov}$ is not defined in the setting chain and $\mu$ is not said to be an integer; repaired by S3766's index count, $\mu\in\mathbb Z$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

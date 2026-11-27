@@ -4,7 +4,7 @@ aliases: [S0925]
 kind: conjecture
 title: "Conj - every rank-attaining span of a 0/1 target of rank M has e_min(V,t) <= C log2 M"
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100]
@@ -37,3 +37,4 @@ The strongest form of the $0/1$ exchange law consistent with all data: it bounds
 - 2026-10-10 refereed by round 29 route 20 (`attacks/round29-depth/20-referee-16.md` Section 7): well-posed, stays `stated`; the implication to [[S0627]] and the goal is the two-line reduction [[S1000]]; Description corrected (S0588 is open, only a depth-$4$ rank-attaining span is known; route 06 data concern the known witness spans; integral counterexample via S0381), `uses` completed with S0001.
 - 2026-10-14 round 30 route 23 (`attacks/round30-structure/23-cell-01-rank.md`, [[S2127]], [[S2129]]): proved unconditionally with $C=2$ ($e^{\min}(V,t)\le 2\log_2 M$) on the entire class of same-mode sign chains satisfying [[S0920]](i),(iii) with arbitrary level quadratics, arbitrary branching profiles, and arbitrary leaf quadratics (removing hypothesis [[S0920]](ii) from [[S1221]] and settling [[S1063]] and [[S1222]] negatively). Also proved Universal Bridge-Forest Gluing and the Forced Cell-Constancy Dichotomy ([[S2126]]).
 - 2026-10-14 progress in round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Sections 2-3, S2200-S2206): resolved unconditionally for all coordinate-free bridge forests (S2203: e^{min}(V,t) <= 2(h(T)+1) <= 2 log_2 M_T) and all loopy bridge pseudoforests via two-way cell cycle holonomy (S2204-S2205), and reduced general cell hypergraphs to the local-kernel quotient mod K_loc(V) (S2206).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

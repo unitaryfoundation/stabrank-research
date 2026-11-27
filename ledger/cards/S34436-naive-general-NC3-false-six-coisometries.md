@@ -4,7 +4,7 @@ aliases: [S34436]
 kind: proposition
 title: the relation form of NC3 fails from six terms on - six full-type terms (two-qubit Cliffords on a P-plane) combine to W_3 (x) e_i, while a +1 step of tau_3 at l >= 8 needs relations among >= 6 terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34071, S34435]
@@ -33,3 +33,4 @@ In the reduced four-qubit form of [[S34071]] the target is the rank-one matrix $
 
 - 2026-11-22 created in round 52 by line 58.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/64-referee-58.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

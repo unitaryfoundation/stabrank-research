@@ -4,7 +4,7 @@ aliases: [S4505]
 kind: theorem
 title: Type-t Lagrangian frames interpolate S2322 and S4394(A) - a decomposition of D^n_k pays 2 + 2^(t - d_l) per term for t - log2 C(n,k) bits
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S2321, S2322, S3421, S4391, S0004]
@@ -39,3 +39,4 @@ $t=0$ is the count of S2322. If all $d_l\ge t$ the cost is at most $3M$, which i
 
 - 2026-10-31 created in round 39 by agent L06.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T12.md`): Correct. Lagrangian, count over $S(s)$, bound $2+2^{t-d}$, integrality to $\lfloor\Sigma\rfloor$, (5.1), Lemma 5.1, S3421(2), S4391 all rederived; hand count at $n=2$, $k=1$, $t=1$ gives $5/3$ both ways. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

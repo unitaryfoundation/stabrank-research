@@ -4,7 +4,7 @@ aliases: [S3750]
 kind: lemma
 title: Four-branch phase and coefficient lock on varpi^3-normalized pure deep 3-cells
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342]
@@ -47,3 +47,4 @@ Use. S3085 and S3086 need only this card and S2342 (R14, R15), so they can be re
 
 - 2026-10-30 created in round 35 by agent succ-10-12 as successor of S3461 (clause 2) and carrier of the true clauses of S3081.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. Reductions mod $\varpi^3$ at scales $\varpi^{e_1}$, $\varpi^{e_3}$ redone; every clause follows from S2240(1), S2342(1). Hypotheses $e_3\ge e_{\mathrm{sh}}+3$ and three-piece normalization are sealed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

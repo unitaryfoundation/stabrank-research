@@ -14,7 +14,7 @@ related: [S3144, S2825, S3967]
 proofs: [attacks/round35-repair/W2-I-note.md#sec-5]
 referees: [attacks/round37-referee/referee-R30.md]
 superseded_by:
-tags: [round35, dicke, active-cell, layer-hull, downward-induction, relative-phase]
+tags: [round35, Dicke, active-cell, layer-hull, downward-induction, relative-phase]
 lean:
 statement_sha: 7b140ba6fba270da
 ---

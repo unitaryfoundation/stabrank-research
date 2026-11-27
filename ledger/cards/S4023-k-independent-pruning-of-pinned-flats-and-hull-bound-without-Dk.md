@@ -4,7 +4,7 @@ aliases: [S4023]
 kind: theorem
 title: k-independent dimension pruning of singleton-pinned hull flats and hull bound without D_k
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4010, S4011, S4012, S4018, S4021, S4022]
@@ -38,3 +38,4 @@ The route's $E_{\ker}^{(0)}(x_0)$ bounds with deep exponents are not stated: the
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3204.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. S4012 with $F=E$ gives $2^{D-b}-1>2^{D-b-1}$ since $D-b-1\ge1$; same union bound. Upward flat has codimension at most $k-r_1(T)$ and is singleton-pinned. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

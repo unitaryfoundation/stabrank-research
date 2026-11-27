@@ -4,7 +4,7 @@ aliases: [S4325]
 kind: theorem
 title: Slicing on a flat at the a_max threshold raised by the ray codimension bound, every rank
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S2620, S3783, S3797, S4041, S0047, S2880]
@@ -14,7 +14,7 @@ related: [S3025, S3881, S3882, S3885, S4322]
 proofs: [attacks/round38-prove/P01-note.md#S4325]
 referees: [attacks/round38-prove/referee-Q02.md]
 superseded_by:
-tags: [dicke, subflat-closure, full-support-absorption, round38]
+tags: [Dicke, subflat-closure, full-support-absorption, round38]
 lean:
 statement_sha: 014af66383a99c46
 ---
@@ -39,3 +39,4 @@ There is no bound on $\rho$ and no use of S2902, S2904. It does not prove S3023(
 - 2026-10-31 created in round 38 by agent P01.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q02.md`): Correct. S2620(3) on each ray gives $\dim B_i\ge d-A\ge\tau_a$, so $I_{\mathrm{lo}}=\emptyset$ in the S4041(1) proof; S3783 at $a=a_N$ passes every piece, and the $\rho$ cost term disappears. All ranges check. |
 - 2026-10-31 attacks/round38-prove/P01-report.md: R12's repair of S3023(2b), threshold raised by the ray codimension bound, every rank.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

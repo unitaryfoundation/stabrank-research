@@ -4,7 +4,7 @@ aliases: [S33562]
 kind: theorem
 title: weight-3 traces of stabilizer terms and class bounds for chi(D^n_3) - bounded reach, bounded dimension, bounded column classes
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S2605, S33286]
@@ -35,3 +35,4 @@ Each weight-3 point lies in some support, and $|A_s\cap\Lambda_3|$ is bounded th
 
 - 2026-11-22 created in round 52 by line 31.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/36-referee-31.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

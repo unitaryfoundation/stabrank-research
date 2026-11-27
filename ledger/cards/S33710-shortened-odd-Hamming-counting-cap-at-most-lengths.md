@@ -4,7 +4,7 @@ aliases: [S33710]
 kind: theorem
 title: shortened odd Hamming terms - the covering-plus-slice counting LP for D^n_3 has value below 2n at every length n outside four values per dyadic block
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33563]
@@ -35,3 +35,4 @@ Extends the barrier of [[S33563]] (proved there only at $n=2^m-1$) to all length
 
 - 2026-11-22 created in round 52 by referee line 36 (scope fix for the barrier of S33563, line 31).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

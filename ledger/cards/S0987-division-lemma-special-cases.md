@@ -4,7 +4,7 @@ aliases: [S0987]
 kind: proposition
 title: division lemma holds for same-flat pairs, flat-refinable dependencies, real dependencies with affine traces, and (polynomially) real dependencies of bounded multiplicity
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0820, S0822]
@@ -38,3 +38,4 @@ Let $h=\sum_{l\in I}\tau_l\mathbf 1_{A_l}$ (stabilizer states, unit coefficients
   - (d): the identity holds for all $c$, via $\sum_k\binom ck(-2)^k=(-1)^c$; checked for $c\le40$ by `scripts/r29_32_e2.py`.
 
   Fixes: in the Description, "$2^K$ cells" became "at least $2^K-1$". S0985 moved from `uses` to `related`, since the Statement does not use the question. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

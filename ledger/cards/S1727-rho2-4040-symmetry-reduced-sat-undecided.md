@@ -4,7 +4,7 @@ aliases: [S1727]
 kind: computation
 title: rho_2 of the quadric square 4-0 x 4-0 on 8 qubits - complete symmetry-reduced SAT method (343 flat orbits, validated), value still undecided in [6, 9]
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820, S0990]
@@ -45,3 +45,4 @@ Referee checks (route 14): `uv run --with numpy python scripts/r30_14_s1727.py 1
   - The Description now records the restriction results.
 
   Status set to refereed (a correct record of a partial computation; it decides nothing about S0991).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

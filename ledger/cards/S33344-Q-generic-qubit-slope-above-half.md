@@ -4,7 +4,7 @@ aliases: [S33344]
 kind: question
 title: is lambda_gen > 1/2, i.e. does the subspace rank of C^2 (x) W_b (equivalently chi((|0>+t|1>) (x) W_b) for t outside Q(zeta_8)) grow with slope above 1/2?
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S33342]
@@ -33,3 +33,4 @@ The generic-qubit form of R1. By [[S33342]](a) it is equivalent to the slope of 
 
 - 2026-11-21 created in round 52 by line 17.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3844]
 kind: lemma
 title: A low ancestor flat A_S absorbs every cell above S at capacity D_k(dim A_S)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2940]
@@ -37,3 +37,4 @@ Route 33 Theorem 5.1(1)-(2); `attacks/round35-repair/referee-R08.md`, section S2
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clauses 1 and 2 of S2947.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Correct. Containments are set theory; $F_*(T,a)\subseteq A_{T,a}\subseteq A_T\subseteq A_S$. $h_{A_S}(k)=\dim\mathrm{RM}(k,\dim A_S)=D_k(\dim A_S)$ with the S0041 formula. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S33506]
 kind: question
 title: Q - is there a five-term W-gadget of dimension 5 (types (a, a-10) with 10 <= a <= 15, first (10,0,5))
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33001]
@@ -35,3 +35,4 @@ The first open case of [[S33004]] after [[S33504]], which excludes dimension $\g
 
 - 2026-11-22 created in round 52 (wave 3) by line 29.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

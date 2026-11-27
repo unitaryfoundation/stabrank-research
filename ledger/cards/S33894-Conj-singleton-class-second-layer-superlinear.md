@@ -4,7 +4,7 @@ aliases: [S33894]
 kind: conjecture
 title: HW_2 - decompositions of D^n_2 by stabilizer states without directions of weight at most 2 need n + f(n) terms with f unbounded (weak) or n^(1+eps) terms (strong)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S33892]
@@ -35,3 +35,4 @@ The layer-2 form of HW ([[S33565]]), and the smaller statement: by [[S33892]](1)
 
 - 2026-11-22 created in round 52 by line 42.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

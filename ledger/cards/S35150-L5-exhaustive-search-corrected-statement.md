@@ -4,7 +4,7 @@ aliases: [S35150]
 kind: computation
 title: L5 by exhaustive exact search (corrected count) - among the 464289 three-dim subspaces of the 4-qubit odd sector spanned by W_4 and stabilizer states, none holds five stabilizer states in general position (at most four)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S34160]
@@ -35,3 +35,4 @@ Replaces the proposed card [[S35001]], whose Statement called the $464289$ space
 
 - 2026-11-22 created by the NV referee as the fix of the proposed card S35001. It changes the wording of the count and adds the spanned count $13797$. The computation itself was refereed Correct in `NV-referee.md`. Adopt this card in place of S35001; if S35001 was already added, set its `superseded_by: S35150`.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

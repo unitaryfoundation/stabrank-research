@@ -4,7 +4,7 @@ aliases: [S4019]
 kind: theorem
 title: Deep 4-cell hierarchies and linear parity lock on the layer-cell hull
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2400, S4010]
@@ -45,3 +45,4 @@ What was wrong with S3203 clause 1: "every $x\in\Omega_T^\circ$ has even weight"
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3203 clause 1.
 - 2026-10-30 Round 36: W2-L note proves the hierarchies and locks directly and only compares with S2683; edge dropped; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N22.md`): Correct. Top multiplicity is even, so 2 or 4, giving exactly I, II, III; each lock recomputed mod $\varpi^2$ at $\Omega_T^\circ$ and extended by affinity; type III $e=1$ non-vanishing follows on the hull. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S33595]
 kind: question
 title: batch peel - in a product decomposition of W_a (x) W_b with fewer than c ab terms, can the R-factors of the terms outside some L-basis be killed by at most (1 - 4c) ceil(b/2) peels
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33592, S33593]
@@ -33,3 +33,4 @@ Line 32, Section 2 (Q32a). By the batch form of [[S33593]], $|T|\ge s+\lceil a/2
 
 - 2026-11-22 created in round 52 (wave 3) by line 32.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

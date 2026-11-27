@@ -4,7 +4,7 @@ aliases: [S1348]
 kind: question
 title: do polynomial-dimension stabilizer spans containing the MOD_3 indicator have depth below (1 - delta) log2 n
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S1340]
@@ -34,3 +34,4 @@ The MOD$_3$ analogue of [[S0631]], with a logarithmic instead of a polynomial de
 - 2026-10-10 created in round 29 by route 37.
 - 2026-10-10 checked by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1348): well posed; the implication "yes gives superpolynomial $\chi(T^{\otimes m})$" holds via S1346(iii), S1341 and S0307, independent of the Sketch S1342; the "goal alone" variant needs S1342 (Description amended). Question, status stays `stated`.
 - 2026-10-30 Edge S0103 dropped: the question and its route use only the depth of S0100; see attacks/round36-referee/Y2-report.md.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

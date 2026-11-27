@@ -4,7 +4,7 @@ aliases: [S32832]
 kind: question
 title: is lambda(a) = lim_b gamma(a,b)/b > 1/2 for some fixed a >= 3? (first slope above the additive bound; gives liminf chi(D^n_2)/n > 1/2)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0350]
@@ -37,3 +37,4 @@ Sufficient conditions: [[S0368]] at $a=3$, and the weaker [[S32831]] at any $a$ 
 
 - 2026-11-21 created in round 52 by line 02 (the coordinator may merge it with a line-01 card for $\lambda(3)$).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

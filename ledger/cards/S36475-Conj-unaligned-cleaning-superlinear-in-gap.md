@@ -4,7 +4,7 @@ aliases: [S36475]
 kind: theorem
 title: Conj UC unaligned cleaning - cancelling a nonzero constant on a flat at all points with two ones in I by stabilizer pieces of invariance codimension at least G needs omega(G) pieces
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S36660]
@@ -35,3 +35,4 @@ The residual (C) of the gap trichotomy S36473, stated locally (no target, no opt
 
 - 2026-11-22 created in round 55 by line 01.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved by S36660 (round 55 referee 06), refereed in 09; kind changed from conjecture to theorem.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

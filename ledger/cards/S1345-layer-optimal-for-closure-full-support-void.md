@@ -4,7 +4,7 @@ aliases: [S1345]
 kind: proposition
 title: the closure bound is maximised by Dicke layers up to 2 j^(2j), and is void for supports of size > 2^(n - 3)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S1344]
@@ -33,3 +33,4 @@ In the notation of [[S1344]], let $c=\lceil\frac j2(3+e)\rceil-1$ for an integer
 
 - 2026-10-10 created in round 29 by route 37.
 - 2026-10-10 refereed Correct by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1345): (1) $a\ge n-\lceil3j/2\rceil+1$, and $\lceil3j/2\rceil\ge3$ makes the title's $2^{n-3}$ threshold valid for every $j\ge2$; (2) every estimate checked ($D_j(n)\le\frac32\binom nj$ for $n\ge4j$, $D_j(y)\ge(y/j)^j$, $D_j(m)\le(m+1)^j$, $x+1\le jy$), giving the constant $\frac32j^{2j}\le2j^{2j}$. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

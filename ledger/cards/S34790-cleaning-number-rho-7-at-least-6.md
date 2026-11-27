@@ -4,7 +4,7 @@ aliases: [S34790]
 kind: theorem
 title: rho(7) >= 6 - five stabilizer states avoiding the units cannot span the indicator of the odd vectors of weight at least 3 in F_2^7
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S34342, S34580, S34581, S34582, S34583]
@@ -35,3 +35,4 @@ So $\rho(\nu)\ge\nu-1$ at $\nu=5,6,7$, one more than Lemma J's floor $\nu-2$. Pr
 
 - 2026-11-22 created in round 52 by referee line 70 (fix card for line 63).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

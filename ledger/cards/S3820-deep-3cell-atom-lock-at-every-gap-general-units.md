@@ -4,7 +4,7 @@ aliases: [S3820]
 kind: lemma
 title: Deep 3-cell relative phase lock at every gap with general units - gap 1 forces plus or minus i zeta_0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S4080]
@@ -43,3 +43,4 @@ Proof: `attacks/round35-repair/W2-C-note.md`, section S3820. Route 16 Lemma 2.1(
 - 2026-10-30 created in round 35 by agent W2-C as successor of S2602.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: profile, now S4080(1). S4080(3) now also has its clause 2, so that claim of newness lapses.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R06.md`): Correct. Multiply the S2240(1) congruence by $\varpi^e\bar\tau_{l_1}$; the valuations $\ge3$, $2$, $1,1$ of $u_1+u_2\zeta$ on $\mu_4$ decide each gap. Hierarchy is S4080(1). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

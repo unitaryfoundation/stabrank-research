@@ -4,7 +4,7 @@ aliases: [S36093]
 kind: theorem
 title: three-class lonely-term lemma (NORM-BASED) - on a vanishing face, if no partner has alignment dimension in the middle range, the super-aligned partners alone cancel the term exactly
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S2303, S34250, S35820]
@@ -14,7 +14,7 @@ related: [S35822, S35824, S35970, S36090, S36092]
 proofs: [attacks/round54-second-layer/10-bounded-multiplicity.md]
 referees: [attacks/round54-second-layer/16-referee-10.md]
 superseded_by:
-tags: [uncertainty, norm-based, Fourier, cancellation, alignment, second-layer]
+tags: [uncertainty, NORM-BASED, Fourier, cancellation, alignment, second-layer]
 lean:
 statement_sha: ca6dee2f8754a685
 ---
@@ -36,3 +36,4 @@ NORM-BASED (through [[S2303]](2)). The generalization of [[S35822]] from "no par
 
 - 2026-11-22 created in round 54 by line 10.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/16-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

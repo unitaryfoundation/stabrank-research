@@ -4,7 +4,7 @@ aliases: [S4410]
 kind: proposition
 title: a cluster whose sum is constant on the cells of a flat is replaced by 1 + d states, and by 1 state when the corrections merge into bridge pieces
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0001, S0100, S3721]
@@ -42,3 +42,4 @@ If $s_{l_b}=\alpha\mathbf 1_{F_b}+\gamma\mathbf 1_{B_b}$ with $F_b\sqcup B_b$ a 
 - 2026-10-31 created in round 38 by agent P10 as the successor of S3527.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q19.md`): Correct. Both sides of clause 1 checked on $N$, each $F_b$ and off $A$; term counts $1+d+M-r$ and $M-r+1$ exact; clause 3 is a subtraction by S3721. $d=0$, $r=0$, $N=\emptyset$ pass. |
 - 2026-10-31 Created in round 38 as successor of S3527: fusion of a cluster constant on the cells of its flat, with local phantoms deleted; see attacks/round38-prove/P10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

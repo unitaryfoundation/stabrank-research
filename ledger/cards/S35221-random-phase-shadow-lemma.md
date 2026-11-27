@@ -4,7 +4,7 @@ aliases: [S35221]
 kind: lemma
 title: random-phase shadows - a rank-K vector on the weight-2 layer has at most 8K vertices; on the weight-3 layer at most 32K vertices, pair shadow at most 8 S_2(2K), links at most S_2(K), codegrees at most 2K
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S33171]
@@ -35,3 +35,4 @@ Links come from $\langle1|_i$. For vertices and shadows: put each qubit in $L$ w
 
 - 2026-11-22 created in round 53 by line 01.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/05-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S38131]
 kind: proposition
 title: Pauli-projected pair moves kill wide terms - for P with X-part e_i + e_j on block C, <00|_ij (I - eps P)/2 is an admissible length-2 move on Phi (x) W_c that kills every eps P-fixed term, and such terms can meet three slices of C, also in product-count decompositions of W_a (x) W_b (x) W_c
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37941]
@@ -41,3 +41,4 @@ Meaning. [[S37973]](c) is correct as stated: a term killed by the bare contracti
 
 - 2026-11-23 created in round 57 by the referee of line 10 (file 14), correcting the narrow/wide consequence drawn in `10-exchange-sharing.md` Section 1.4 and the Description of S37973.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

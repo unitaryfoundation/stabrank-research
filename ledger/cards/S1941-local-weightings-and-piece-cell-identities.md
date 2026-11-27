@@ -4,7 +4,7 @@ aliases: [S1941]
 kind: proposition
 title: exact 2-covers - local weightings give 1_U, identities in pieces and cells alone need at least beta(G) cell terms, and K(1 + Delta/4) bounds chi_R
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820, S1721, S1940]
@@ -32,3 +32,4 @@ In the setting of [[S1940]] let $\beta(G)$ be the least number of edges whose re
 
 - 2026-10-10 created in round 30 by route 17.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N101.md`): Minor. B1, B2, B3 prove (i), (ii), (iii); the route gives only $\beta(K_m)\ge$; equality needs the balanced bipartition, one line. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

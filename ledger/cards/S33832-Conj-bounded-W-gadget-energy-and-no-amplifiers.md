@@ -4,7 +4,7 @@ aliases: [S33832]
 kind: conjecture
 title: Conj bounded W-gadget energy and no amplifiers - every gadget of S33001 has energy at most C(a-b), and no weighted gadget has b rho^2 >= a
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33001, S33830]
@@ -14,7 +14,7 @@ related: [S33004, S33537, S33831, S33504, S33533]
 proofs: []
 referees: []
 superseded_by:
-tags: [W-state, stability, gadget, norm-based, open]
+tags: [W-state, stability, gadget, NORM-BASED, open]
 lean:
 statement_sha: 64b2f9c86cf6c135
 ---
@@ -35,3 +35,4 @@ The gadget-side shadow of the bounded-coefficient conjecture: [[S33537]] at exce
 
 - 2026-11-22 created in round 52 (wave 4) by line 40.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

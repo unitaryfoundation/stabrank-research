@@ -4,7 +4,7 @@ aliases: [S1904]
 kind: proposition
 title: quadric towers satisfy the multiplicity form with C = 1, C0 = 2 at V' = V, and trade exponent 2 per factor for a factor r + O(1) of dimension
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0710, S0125, S0823, S1920, S1901]
@@ -33,3 +33,4 @@ Let $V=\bigotimes_{j\le m}V_j$, $V_j=\mathrm{span}(\mathbf 1_{E_j},(-1)^{q_j}\ma
 - 2026-10-10 created in round 30 by route 15.
 - 2026-10-10 refereed Correct by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Sections 3, 4): [[S1900]] per factor (any non-constant $q_j$), [[S1901]] with $L_{\otimes B_j}=\otimes L_{B_j}$, and the curve from [[S0823]] on $i$ factors re-derived; the conditional bounds in the Description (route Props 3.2, 3.4) re-derived, including the arithmetic $C\ge(m^2-1)/(2m+1+\log_2m)$ and $e\ge2m-4C-o(1)$; the "$C=1,C_0=2$" reading needs $\mu(V)=M$ (half-rank $\ge2$, route 14) and is so qualified. Independent check `uv run --with numpy python scripts/r30_21_cell.py tower 2`: exponent $4$, $L_V/L_B\cong R/\varpi^2\oplus R/\varpi^2\oplus R/\varpi^4$. Status set to refereed.
 - 2026-10-12 coordinator (ledger review): S1900 (route 15's multiplicity-2 lemma) dropped before the merge as a duplicate. Its statement $\varpi^2L_V\subseteq L_B$ for a basis $B$ of multiplicity $\le2$ is [[S1920]] applied to the coordinates in $B$ of each integral vector of $V$ (the referee route 21 noted S1900 is S1920's whole-basis case); `uses` and links re-pointed to S1920.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

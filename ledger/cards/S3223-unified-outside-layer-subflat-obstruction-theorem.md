@@ -13,7 +13,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S4144]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, outside-layer-protrusion, free-cone, even-swap-coset, pivot-pinning, referee-synthesis]
+tags: [Dicke, outside-layer-protrusion, free-cone, even-swap-coset, pivot-pinning, referee-synthesis]
 superseded_by: S4144
 statement_sha: 1b2658d8026dd4d6
 ---

@@ -4,7 +4,7 @@ aliases: [S4311]
 kind: proposition
 title: cone inequality at a layer point for any decomposition, and a high piece of negative valuation in the cone of a point off cl_5(U)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round37-referee
 uses: [S0001, S0041, S4170]
@@ -47,3 +47,4 @@ Proof. (1) Sum over $C_y$: $1=\sum_{l\in W_y}b_l\sum_{x\in A_l\cap C_y}\tau_l(x)
 - 2026-10-31 created in round 37 by agent Y15 as the successor of S0158.
 - 2026-10-31 Created as successor of S0158: cone inequality for any decomposition, plus a high deep piece for points off $\mathrm{cl}_5(U)$ at $T\ge10$; attacks/round37-referee/Y15-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R36.md`): Correct. Clauses 1, 2: sum over $C_y$ with S4170(1), $\dim(A_l\cap C_y)\ge\dim A_l-5$. Clause 3: $p_1$ kills low pieces; inner sums have $v\ge\lceil2(T-4)/5\rceil-2\ge1$ at $T\ge10$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

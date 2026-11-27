@@ -4,7 +4,7 @@ aliases: [S35121]
 kind: theorem
 title: layer-constant records from products - c*_4 <= (19/120)^2, c*_5 <= 19/1800, c*_6 <= (19/120)^3, and new records for k <= 10
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0310, S0312, S0334, S35120, S34761]
@@ -36,3 +36,4 @@ Referee correction to the comparison (Statement unaffected). The previous best b
 - 2026-11-22 created in round 52 by numerics task NC4.
 - 2026-11-22 referee NC4R (`attacks/round52-first-rungs/numerics/NC4-referee.md`): Correct with fixes. Every value in the Statement was recomputed exactly (`numerics/nc4r_products.py`), and the direction and normalisation of S0310 were checked. Description fixed: previous records were the hexad products, and atoms are computed from the integer spanning bounds.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NC4-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

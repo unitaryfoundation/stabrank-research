@@ -4,7 +4,7 @@ aliases: [S3774]
 kind: lemma
 title: an active cell either has no zero on A_T or carries an even parity relation on its hull
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760]
@@ -43,3 +43,4 @@ If $s<0$: on $\Omega_T^\circ$, $\sum_lw_l\tau_l=\varpi^{-s}\in\varpi R$. Modulo 
 
 - 2026-10-30 created in round 35 by agent recard-35.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. Functional $\pi$ valid (zero $b_l$ harmless); congruence (K) recomputed; case split and the $\mathbb Q(i)$ clause with $\pi=\mathrm{id}$ all hold. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

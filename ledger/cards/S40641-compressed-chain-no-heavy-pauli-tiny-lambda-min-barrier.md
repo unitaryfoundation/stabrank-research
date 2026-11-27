@@ -4,7 +4,7 @@ aliases: [S40641]
 kind: theorem
 title: Compressed chain on F2^n - linearly independent phase list with no heavy Pauli (bucket <= 4n + 1) yet lambda_min < 2^(-(s-1))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S3505, S4461]
@@ -42,3 +42,4 @@ Proof idea: the chain identity $1-\beta\sum_{k=1}^L\alpha^{k-1}B_k=\alpha^L\psi_
 ## History
 
 - 2026-11-25 created in round 62 by line 07.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

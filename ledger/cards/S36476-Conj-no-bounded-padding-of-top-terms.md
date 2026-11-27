@@ -4,7 +4,7 @@ aliases: [S36476]
 kind: conjecture
 title: Conj NP no bounded padding - in profile-minimal optimal decompositions of W_a x W_b a top term of large block projection is not cancelled on its support by boundedly many other terms
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001]
@@ -35,3 +35,4 @@ Excludes case (B) of the gap trichotomy S36473. Known: $|P|\ge3$ always and $\su
 
 - 2026-11-22 created in round 55 by line 01.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

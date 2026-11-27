@@ -4,7 +4,7 @@ aliases: [S33892]
 kind: lemma
 title: singleton class is closed under slicing, so h_k(n) >= h_(k-1)(n-1); at layer 2 a class term covers a matching
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ Call a stabilizer state on $n$ qubits a class state if the direction space of it
 
 - 2026-11-22 created in round 52 by line 42.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/50-referee-42.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

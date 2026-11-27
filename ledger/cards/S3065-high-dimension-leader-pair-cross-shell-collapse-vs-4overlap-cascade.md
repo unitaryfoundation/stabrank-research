@@ -5,7 +5,7 @@ title: High-Dimension Leader-Pair Cross-Shell Collapse vs 4-Overlap Cascade Theo
 kind: theorem
 status: refuted
 priority: high
-tags: [dicke-state, magic-kernel, round31-argon, leader-pair, 4overlap-cascade, cross-shell-collapse]
+tags: [dicke-state, magic-kernel, round31-argon, leader-pair, 4-overlap-cascade, cross-shell-collapse]
 uses: [S0001, S0065, S0420, S0425, S2340, S2422, S2522, S2524, S2621, S2622, S2860, S2861, S2862, S2863, S2864, S2865, S2880, S2881, S2882, S2883, S3060, S3061, S3062, S3064]
 related: [S0023, S2803]
 proofs: [attacks/round31-argon/39-symplectic-isotropy-tree-code-merging.md]

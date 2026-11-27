@@ -4,7 +4,7 @@ aliases: [S4575]
 kind: theorem
 title: The real full-support rank of delta_0 is exactly 7 on five bits and on six bits
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S4524, S4532, S4570, S4572]
@@ -35,3 +35,4 @@ This settles the values left open in S4524 and the small computation in the roun
 
 - 2026-10-31 created in round 40 by agent M04.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U09.md`): Correct. Hadamard gives $N=8$, $\lvert n_j\rvert\le3$. Twelve patterns recounted, each kill rechecked. $h=6$ also follows from $h=5$ by restriction. Last clause rests on new card S4572. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

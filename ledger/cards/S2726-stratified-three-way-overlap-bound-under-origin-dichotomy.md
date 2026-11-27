@@ -4,7 +4,7 @@ aliases: [S2726]
 kind: theorem
 status: deprecated
 priority: high
-tags: [dicke, high-deep-locus, 3-overlap, origin-dichotomy, component-collapse, layer-3, layer-5]
+tags: [Dicke, high-deep-locus, 3-overlap, origin-dichotomy, component-collapse, layer-3, layer-5]
 uses: [S0047, S0052, S2140, S2240, S2343, S2345, S2346, S2400, S2401, S2560, S2562, S2567, S2720, S2721, S2722, S2724, S2725, S2700, S3828, S3829]
 related: [S0023, S0351, S0622, S2149, S2727, S2728]
 created: 2026-10-22

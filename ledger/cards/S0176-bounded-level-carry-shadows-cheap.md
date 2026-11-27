@@ -4,7 +4,7 @@ aliases: [S0176]
 kind: proposition
 title: bounded-level carry shadows are polynomially cheap: quadric level sets have rho_2 <= r/2 + 2, so the shadow sees depth only at doubly exponential cost
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0060, S0163, S0164, S4212]
@@ -33,3 +33,4 @@ Combined with [[S0175]] ($\rho_2(\bar c_{e-1})\ge\rho_2(\mathbf 1_\Lambda)-M$) t
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct, round 28 route 05 (the digit-2 formula of S0163 holds at every even point, which is what (2) needs).
 - 2026-10-31 Edge S0165 re-pointed to S4212: recursion at $j=1$ and integral carries, which stand; see attacks/round36-referee/Y5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

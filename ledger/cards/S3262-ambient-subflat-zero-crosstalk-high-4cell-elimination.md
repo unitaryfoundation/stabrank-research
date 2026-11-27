@@ -7,7 +7,7 @@ referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, general-k, ambient-subflat, zero-crosstalk, 4-cells, telescoping-web]
+tags: [Dicke, general-k, ambient-subflat, zero-crosstalk, 4-cells, telescoping-web]
 uses: [S0052, S2940, S2941, S3000, S3260, S3261, S3840]
 related: [S0622, S2107, S3101, S3102, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]

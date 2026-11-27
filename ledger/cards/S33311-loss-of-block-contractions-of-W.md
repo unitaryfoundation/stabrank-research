@@ -4,7 +4,7 @@ aliases: [S33311]
 kind: lemma
 title: loss of block contractions of W_m - a t-qubit block bra loses about t/2 - 1 terms; only blocks of size 1, or 2 at even m, are lossless
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0311, S0373, S33310]
@@ -33,3 +33,4 @@ Lemma 2 and the list (L1)–(L3) of the route file. The image of $W_m$ under a b
 
 - 2026-11-21 created in round 52 (wave 2b) by line 16.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/24-referee-16.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

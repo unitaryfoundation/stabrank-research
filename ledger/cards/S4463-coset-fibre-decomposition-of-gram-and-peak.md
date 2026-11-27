@@ -4,7 +4,7 @@ aliases: [S4463]
 kind: theorem
 title: Coset fibre decomposition - G of a union of cosets is a direct sum over fibres, peak = 1/nu times a K-term peak on the fibre, and lambda_min of an independent group
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4460]
@@ -35,3 +35,4 @@ Additive structure as a decomposition, not a bound. Clause (d) is tight on the t
 
 - 2026-10-31 created in round 39 by agent L02.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T03.md`): Correct. $\mathrm{span}H$ is the functions constant on fibres, and the unitary is a blockwise Fourier transform. A $4\times4$ example with $\theta_2=(-1)^{x_1}$ gave spectrum $\{2,1,1,0\}$ both ways. Degrees give (d). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

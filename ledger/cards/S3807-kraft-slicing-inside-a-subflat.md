@@ -4,7 +4,7 @@ aliases: [S3807]
 kind: proposition
 title: Kraft slicing inside a subflat - every direction has an unpunctured translate
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2480, S3806]
@@ -39,3 +39,4 @@ Proof. The hypothesis forces $\mathrm{codim}_F(B_l\cap F)\ge1$ for the active $l
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2483, clause 3.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N80.md`): Correct. Term 1 is excluded by $<2^{-d_0}\le\frac12$; S2480(2) inside $F$; S3806 gives $\mathrm{codim}_F\ge c_l-r$ for the parenthesis. Inactive $l$ miss $F$ anyway. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

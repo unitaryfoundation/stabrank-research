@@ -4,7 +4,7 @@ aliases: [S3623]
 kind: theorem
 title: Ambient phase web at levels 3 to mu_0 equals the layer on all of F_2^n off the residual, for every atom selection
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S2240, S2342, S2343, S2940, S3622]
@@ -45,3 +45,4 @@ The number of pieces is irrelevant to the closure: S3621 charges no high piece. 
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of S3262 and S3263.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. At $x\notin E$ the total coefficient of $\tau_l(x)$ telescopes to $f_{l,J,a_0}$; cases $\lvert J\rvert\le2$ and $\ge3$ both checked at off-layer points; depth clause is ultrametric induction with S2343(2). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

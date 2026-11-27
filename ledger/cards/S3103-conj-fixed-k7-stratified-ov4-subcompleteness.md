@@ -13,7 +13,7 @@ assumes: []
 concludes: []
 related: [S0622, S0023, S0623]
 proofs: [attacks/round31-argon/41-fixed-k7-superquadratic-dicke-reduction.md]
-tags: [conjecture, dicke-layer, k-7, 4-overlap, super-quadratic]
+tags: [conjecture, dicke-layer, k7, 4-overlap, super-quadratic]
 superseded_by: S3910
 statement_sha: a693c5e2d0f0bcd1
 ---

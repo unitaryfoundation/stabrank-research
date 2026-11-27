@@ -4,7 +4,7 @@ aliases: [S3366]
 kind: theorem
 title: "Unconditional single-flat pair-intersection sunflower bound and multi-cell sunflower downward induction with phantom reset"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-32, attacks/round38-prove/P02-note.md]
 referees: [attacks/round38-prove/referee-Q03.md]
-tags: [dicke, single-flat-sunflower-bound, downward-induction, phantom-reset, erdos-rado, round32]
+tags: [Dicke, single-flat-sunflower-bound, downward-induction, phantom-reset, erdos-rado, round32]
 statement_sha: e4d8316e35716859
 ---
 
@@ -46,3 +46,4 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-31 Theorem 3.2(1) applies only Erdos-Rado, S3124(1), kept in S4302(1) for any subset of the layer; stays stated for its own Gap; attacks/round36-referee/Y14-report.md.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q03.md`): Correct. Clause 1: pigeonhole on the off-layer flat $c_1=c_2=1$ of size $2^{p-3}$. Clause 2: S2620(3), S4103(3)(a) on $F'$, off-layer count rechecked in all three $s'$ cases. No degree hypothesis needed. |
 - 2026-10-31 Proved as sealed: outside flat and pigeonhole in clause 1; clause 2 counts off-layer support directly, with S2620(3) and S4103(3)(a), no pinning; see attacks/round38-prove/P02-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1684]
 kind: computation
 title: three ancillas, phi = 1, L = 1 - plane quotients of a lift are two-ancilla lifts with entries 0,1,2; only 8 deep vectors with edge bound M survive that test on chain 1, and none has a three-ancilla 0/1 lift in V
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0662, S1320, S1541, S1545, S1680, S1681]
@@ -35,3 +35,4 @@ The first test of whether the two-ancilla exclusion [[S1681]] scales in the numb
 
 - 2026-10-10 created in round 30 by route 04.
 - 2026-10-10 refereed Correct by round 30 route 19 (`attacks/round30-structure/19-referee-04.md` Sections 6, 7): (1) re-derived; (2) reproduced by independent code (`scripts/r30_19_lift.py` with entries $\{0,1,2\}$: $76592$ and $14280$ selected vectors, $1268+208$ and $180+8$ with nonempty per-$z$ sets, exactly the $8$ plane-lift vectors on trial $1$ and none on trial $2$; `scripts/r30_19_k3.py`: $6144$ valid ordered plane triples and no three-ancilla lift in V for each of the $8$, while deep $0/1$ vectors get lifts). `uses` + S1541. Statement unchanged. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

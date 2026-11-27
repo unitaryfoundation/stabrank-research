@@ -4,7 +4,7 @@ aliases: [S33771]
 kind: proposition
 title: the relative symmetrisation route (near-optimal decompositions replaced at cost o(b) by Young-invariant spans with blocks of size >= M covering beta b) forces lambda(3) >= beta(1 - 1/M); it is stronger than R1 and false when beta(1 - 1/M) > 5/6
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0350, S33620]
@@ -35,3 +35,4 @@ Route record for round 52, line 33. The brief's route (A) is relative: every nea
 
 - 2026-11-22 created in round 52 by referee line 38 (check of line 33).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

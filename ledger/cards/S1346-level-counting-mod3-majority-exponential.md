@@ -4,7 +4,7 @@ aliases: [S1346]
 kind: theorem
 title: level counting does not collapse on MOD_3 and majority - log2(4r) >= (c0 sqrt(n) - C0) / 2^floor(D/2) - 2 at depth D
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S1340, S4200]
@@ -36,3 +36,4 @@ Contrast with the layer: $\rho_2(\mathbf 1_{\Lambda_k})$ is polynomial ([[S0060]
 - 2026-10-10 created in round 29 by route 37.
 - 2026-10-10 refereed Correct after fix by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1346). Statement (unbuilt) amended: old "with $s_i$ primitive stabilizer states and depth", new "with $c_i\in\mathbb Q(i)^\times$, $s_i$ primitive stabilizer states, and depth" (depth is defined only for $\mathbb Q(i)$ coefficients). Steps re-derived: S0346 item 3 for every $0/1$ target via the carry lemma; Razborov's random-product approximation; the arithmetic giving $\log_2(4r)\ge(c_0\sqrt n-C_0)2^{-\lfloor D/2\rfloor}-2$ and the three corollaries. Literature-dependent on Smolensky/Razborov (existence of $c_0,\epsilon_0$ only); `proofs` names it. Status set to refereed (from `stated`); effective status is bounded by S0346 (`proved`).
 - 2026-10-30 Round 36: uses S0346 item 3 for a general 0/1 target; S4200(3) seals exactly that. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

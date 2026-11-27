@@ -14,7 +14,7 @@ related: [S2723, S2726, S3825, S3826]
 proofs: [attacks/round35-repair/W2-C-note.md#s3828]
 referees: [attacks/round36-referee/referee-N31.md]
 superseded_by:
-tags: [dicke, layer-3, affine-flats, origin-dichotomy, successor]
+tags: [Dicke, layer-3, affine-flats, origin-dichotomy, successor]
 lean:
 statement_sha: 8db0374402f9a8bd
 ---

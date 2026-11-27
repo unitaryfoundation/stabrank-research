@@ -6,8 +6,8 @@ The 29 cards of [[object-S0041]] tagged `stabilizer-rank` (case ignored), by eff
 
 ## Refereed (2)
 
-- [[S3085-unit-pivot-3cell-shift-and-downward-23-forest-collapse|S3085]] **refereed** Exact Unit-Pivot 3-Cell Shift Identity and Downward 2-3 Forest Component Collapse (theorem, priority high)
-- [[S3086-horizontal-leader-component-fusion-triangular-23-elimination|S3086]] **refereed** Horizontal Leader-Component Fusion and General Triangular 2-3 Hypergraph Elimination (theorem, priority high)
+- [[S3085-unit-pivot-3cell-shift-and-downward-23-forest-collapse|S3085]] **refereed** Exact Unit-Pivot 3-Cell Shift Identity and Downward 2-3 Forest Component Collapse (theorem, priority archived)
+- [[S3086-horizontal-leader-component-fusion-triangular-23-elimination|S3086]] **refereed** Horizontal Leader-Component Fusion and General Triangular 2-3 Hypergraph Elimination (theorem, priority archived)
 
 ## Refuted: do not state these again (18)
 

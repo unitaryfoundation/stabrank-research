@@ -4,7 +4,7 @@ aliases: [S4135]
 kind: computation
 title: Capped check of Z4 lower-shell reconstruction and degree-2 lower-shell counts, scope corrected
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2740, S4130]
@@ -14,7 +14,7 @@ related: [S2746, S2741]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, scripts/r31_23_lower_shells_check.py, attacks/round36-referee/referee-N08.md]
 referees: []
 superseded_by:
-tags: [round36, dicke, computation, z4-quadratic-phase, lower-shell-pinning, degree-2-incidence]
+tags: [round36, Dicke, computation, z4-quadratic-phase, lower-shell-pinning, degree-2-incidence]
 lean:
 statement_sha: c0506d615aa27e84
 ---
@@ -47,3 +47,4 @@ Clause 1 is unchanged. The peak RSS line of S2746 is dropped. N08 read the scrip
 
 - 2026-10-30 created in round 36 by agent Z6, corrected form of S2746.
 - 2026-10-30 Corrected form of S2746 stating what the script tests; attacks/round36-referee/Z6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

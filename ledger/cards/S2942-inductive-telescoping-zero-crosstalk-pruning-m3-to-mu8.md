@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S1908, S2107, S2108, S2149, S2624]
 proofs: [attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md]
 referees: []
-tags: [zero-crosstalk, inductive-telescoping, general-mu0, mu8, high-cell-elimination, layer-slicing, round31, wave3]
+tags: [zero-crosstalk, inductive-telescoping, general-mu0, mu-8, high-cell-elimination, layer-slicing, round31, wave3]
 superseded_by: S3840
 statement_sha: c132e8477ab825aa
 ---

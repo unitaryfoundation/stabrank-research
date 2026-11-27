@@ -4,7 +4,7 @@ aliases: [S36552]
 kind: conjecture
 title: Conj LC2 - a linearly independent configuration whose sum vanishes on the whole pair region of a block, with a maximal term of block projection p and no block-directed Pauli holding k terms in an eigenspace, has omega(p) terms
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001]
@@ -41,3 +41,4 @@ Restatement check. [[S0338]], [[S0339]] and [[S1125]] concern $W_a\otimes W_b$ a
 
 - 2026-11-22 created in round 55 by line 03.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

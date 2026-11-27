@@ -4,7 +4,7 @@ aliases: [S35262]
 kind: theorem
 title: E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S34732, S35470]
@@ -38,3 +38,4 @@ Consequences. Components of size $\le n^{1/2-\epsilon}$ force $|T|\ge c\,n^{2+2\
 
 - 2026-11-22 created in round 53 by line 02.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

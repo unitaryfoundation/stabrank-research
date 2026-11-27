@@ -4,7 +4,7 @@ aliases: [S34520]
 kind: conjecture
 title: weak HW_2 - decompositions of D^n_2 by stabilizer states without directions of weight at most 2 need n + f(n) terms with f unbounded
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S33892]
@@ -35,3 +35,4 @@ The weak form of HW$_2$ ([[S33894]]), carded separately so that reductions concl
 
 - 2026-11-22 created in round 52 by referee line 61 (review of line 55), splitting the weak form off S33894.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S2507]
 kind: theorem
 title: "3-Cell Directed Cycle Unit-Holonomy Pinning Theorem: deep step digraphs are DAGs"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0100, S2205, S2505]
@@ -47,3 +47,4 @@ Theorem 3.3 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Generali
 - 2026-10-30 Algebra on hypothesised step relations; the bound on $c_{j_m}$ follows from S2500 (attacks/round36-referee/Y3-note.md, N3). attacks/round36-referee/Y3-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N69.md`): Minor. Fixed-point algebra correct. Proof never derives the $c_{j_m}$ bound and $\mathcal D_{\mathrm{step}}$ is undefined; each repaired in one line, and $c_{j_m}\in R$ actually holds. |
 - 2026-10-31 Per attacks/round36-referee/referee-N69.md, the proof is pure algebra and these are never invoked; S2205 is left to the repair agents.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

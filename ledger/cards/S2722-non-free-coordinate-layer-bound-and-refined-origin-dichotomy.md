@@ -4,7 +4,7 @@ aliases: [S2722]
 kind: theorem
 status: refereed
 priority: high
-tags: [dicke, affine-flats, layer-bound, origin-dichotomy, free-subcube, swap-class]
+tags: [Dicke, affine-flats, layer-bound, origin-dichotomy, free-subcube, swap-class]
 uses: [S0047, S0740, S1640, S2140, S2560, S2561, S2562, S2604, S2720, S2721]
 related: [S0023, S0351, S0622, S2149, S2567, S2723, S2726, S2728]
 created: 2026-10-22

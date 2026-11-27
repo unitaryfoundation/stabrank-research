@@ -4,7 +4,7 @@ aliases: [S38130]
 kind: proposition
 title: kill form of ESM equals a Z-antisymmetric optimal summand up to a factor 3 - the most terms of an optimal decomposition of W_m (x) W_m (x) W_c killed by <00|_ij lies between max(s(Z_i), s(Z_iZ_j)) and 2 s(Z_i) + s(Z_iZ_j), s(P) the largest rank of a P-antisymmetric optimal summand
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S4223, S37970]
@@ -39,3 +39,4 @@ Meaning. [[S37971]](b) gives only the lower bound ("a $Z_iZ_j$-antisymmetric opt
 
 - 2026-11-23 created in round 57 by the referee of line 10 (file 14), as the converse missing from S37971(b).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

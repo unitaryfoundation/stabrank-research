@@ -4,7 +4,7 @@ aliases: [S37976]
 kind: conjecture
 title: Conj NS(eta) - some optimal decomposition of W_m (x) W_m (x) W_m has mean third-block slice multiplicity at most m^(1/5 - eta); implies chi(W_m^(x)3) >= m^(2+eta-o(1)) and S0622 at k = 3
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004]
@@ -44,3 +44,4 @@ What a proof needs: an exchange that lowers $\Psi$ at fixed size, i.e. a sub-web
 
 - 2026-11-23 created in round 57 by line 10 (exchange and sharing).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

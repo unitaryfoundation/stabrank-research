@@ -4,7 +4,7 @@ aliases: [S3780]
 kind: lemma
 title: Phase-free code merging - sign-ratio homomorphism and merged code dimension
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001]
@@ -43,3 +43,4 @@ S2361 Part 3 (iterated merging) gets no successor: it has no dependent, and the 
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2361.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R28.md`): Correct. Sign ratio, kernel and trace expansion check; a Pauli fixing $\mathcal C_i$ lies in $H_i$ by Pauli independence; $|G_1\cap G_2|\ge2^n/(d_1d_2)$ gives $2d_1d_2$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

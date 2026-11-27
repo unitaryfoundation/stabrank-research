@@ -4,7 +4,7 @@ aliases: [S39101]
 kind: theorem
 title: corrected SML_loc (S39100) implies PBIL_eta (S38980) with the same c0, eta, eps, m0; hence TG' by S38981
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38600]
@@ -39,3 +39,4 @@ This is the proof of S38983, which is vacuous as written because S38982's width 
 
 - 2026-11-23 created in round 59 (wave 2) by referee 13, carrying S38983 to the corrected conjecture S39100.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

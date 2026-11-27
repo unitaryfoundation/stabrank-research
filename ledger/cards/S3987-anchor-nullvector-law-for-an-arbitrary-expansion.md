@@ -4,7 +4,7 @@ aliases: [S3987]
 kind: theorem
 title: Anchor nullvector law and unit indicators on a parity sub-hull for an arbitrary expansion of the cell sum
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760, S3761, S3970]
@@ -14,7 +14,7 @@ related: [S3380, S3762, S3763, S3381]
 proofs: [attacks/round35-repair/W2-J-note.md#sec-8]
 referees: [attacks/round36-referee/referee-N44.md]
 superseded_by:
-tags: [round35, dicke, anchor-difference, nullvector-law, unit-modulus-indicator]
+tags: [round35, Dicke, anchor-difference, nullvector-law, unit-modulus-indicator]
 lean:
 statement_sha: cf645028f3fc618e
 ---
@@ -45,3 +45,4 @@ Nothing here needs $m=\rho_{\mathrm{eff}}$. Taking $I=T$, or $I=T_{\mathrm{red}}
 
 - 2026-10-30 created in round 35 by agent W2-J as the corrected form of S3380.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N44.md`): Correct. All five clauses follow from S3761 and S2621(1) at the anchor; the set list, the valuation dichotomy and the degree bound were recomputed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3241]
 kind: computation
 title: "Numerical verification of zero-support singleton pinning and point-indicator delta degree collapse on n = 7..10"
 status: proved
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -37,3 +37,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 
 - 2026-10-22 created in round 31 wave 3 by agent 48.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R20.md`): Overclaimed. No log. Experiment 1 has no cell, no web, no $W$; 1B draws random phases on $\mathbb{F}_2^{d_0}$; degree checks tautological. Mathematics true by S3240, not tested. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

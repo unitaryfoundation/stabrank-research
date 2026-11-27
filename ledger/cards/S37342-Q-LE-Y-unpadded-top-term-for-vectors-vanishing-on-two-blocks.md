@@ -4,7 +4,7 @@ aliases: [S37342]
 kind: question
 title: Q-LE_Y - does every vector vanishing on Y_B1 and Y_B2 have an optimal decomposition with a top term that no shared block-Pauli sub-sum pads at either block of projection at least two
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S0001]
@@ -35,3 +35,4 @@ The all-vector form of S37105 that survives the petal obstruction: LE (S37062) i
 
 - 2026-11-23 created in round 56 by line 03.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

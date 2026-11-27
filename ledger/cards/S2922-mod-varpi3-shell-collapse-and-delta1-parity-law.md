@@ -4,7 +4,7 @@ aliases: [S2922]
 kind: lemma
 title: Universal mod-varpi-cubed shell coefficient collapse and delta-1 3-cell parity-hyperplane confinement
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 2
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Both clauses proved from S2240(1) and the normalization. Proof never invokes S2602; remove it from `uses`. |
 - 2026-10-30 attacks/round35-repair/W2-C-report.md: S2602 entry dropped; route 32 never cites S2602, the proof is S2240(1) and the normalization (R07).
 - 2026-10-30 attacks/round36-referee/Z1-report.md: both clauses follow from S2240(1) and the normalization (R07); S2401 only names $\zeta_{12}$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

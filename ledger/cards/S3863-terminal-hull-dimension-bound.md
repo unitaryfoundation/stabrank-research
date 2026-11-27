@@ -4,7 +4,7 @@ aliases: [S3863]
 kind: lemma
 title: a flat in a cell missing the low flats and the next overlap has dimension below the crossover
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2621, S3760, S3860, S4090, S3766]
@@ -40,3 +40,4 @@ W2-E-note section 2. Referee R11 notes on S2983, S2985.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; re-pointed to S4090.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N82.md`): Minor. Proof complete: $F\subseteq C_T^H\setminus U_{\le T_*}$, S2621(1), S4090(1), S3860 persistence. Only slip: $\mathrm{Ov}_{m+1}(H)$ is defined neither in the setting nor in `uses`; S3766's $\ge r$ count is the reading need
 - 2026-10-31 Per attacks/round36-referee/referee-N82.md, S3766 is the only carded definition of $\mathrm{Ov}_r(H)$, and no listed card reaches it.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S40486]
 kind: theorem
 title: unconditional no-linear-absorption and GTG up to m squared over log m for every subspace Q on any number of qubits
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0300, S40484, S40485]
@@ -40,3 +40,4 @@ Shatters the $m^{4/3}2^{-C\sqrt{\log m}}$ ceiling of [[S39260]] for generic towe
 ## History
 
 - 2026-11-25 created in round 62 by line 03.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

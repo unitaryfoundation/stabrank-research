@@ -14,14 +14,14 @@ Let $t=\sum_{l\le M}b_ls_l$ be an exact decomposition into stabilizer pieces $s_
 
 ## Refereed (8)
 
-- [[S0141-minimality-is-hereditary-rigidity|S0141]] **refereed** minimality equals hereditary rigidity; closed under sub-web exchange (lemma)
-- [[S0142-exchange-principle-rank-form|S0142]] **refereed** exchange principle in rank form: a sub-web is at most the dimension of any stabilizer-spanned space containing its sum (lemma)
+- [[S0141-minimality-is-hereditary-rigidity|S0141]] **refereed** minimality equals hereditary rigidity; closed under sub-web exchange (lemma, priority archived)
+- [[S0142-exchange-principle-rank-form|S0142]] **refereed** exchange principle in rank form: a sub-web is at most the dimension of any stabilizer-spanned space containing its sum (lemma, priority archived)
 - [[S0150-exchange-stable-totally-deep|S0150]] **refereed** exchange-stable and totally deep rank-attaining decompositions; e_min of a sub-sum (definition)
-- [[S0151-exchange-stable-exist|S0151]] **refereed** exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span (theorem)
-- [[S0383-perturbed-deep-chain-rank-attaining|S0383]] **refereed** perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0) (proposition, inherited)
-- [[S0443-single-F2-dependence-cyclic-corrected|S0443]] **refereed** a deep web with a single extra F2-dependence has a cyclic lattice quotient; independent uniformly deep triangles have depth at most 2 (corrected) (proposition)
-- [[S4210-deep-chains-absent-tails-of-size-2|S4210]] **refereed** generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions (tails of size at least 2, chains with their coefficients) (proposition)
-- [[S4430-cheap-decomposition-tower-shape-off-U|S4430]] **refereed** tower shape off U of a cheap rank-attaining decomposition, for epsilon < 3, epsilon' > epsilon/5, n large - Smith bounds on minimal-depth solutions, rank-attaining carries on the actual coefficients (theorem)
+- [[S0151-exchange-stable-exist|S0151]] **refereed** exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span (theorem, priority archived)
+- [[S0383-perturbed-deep-chain-rank-attaining|S0383]] **refereed** perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0) (proposition, priority archived, inherited)
+- [[S0443-single-F2-dependence-cyclic-corrected|S0443]] **refereed** a deep web with a single extra F2-dependence has a cyclic lattice quotient; independent uniformly deep triangles have depth at most 2 (corrected) (proposition, priority archived)
+- [[S4210-deep-chains-absent-tails-of-size-2|S4210]] **refereed** generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions (tails of size at least 2, chains with their coefficients) (proposition, priority archived)
+- [[S4430-cheap-decomposition-tower-shape-off-U|S4430]] **refereed** tower shape off U of a cheap rank-attaining decomposition, for epsilon < 3, epsilon' > epsilon/5, n large - Smith bounds on minimal-depth solutions, rank-attaining carries on the actual coefficients (theorem, priority archived)
 
 ## Refuted: do not state these again (2)
 

@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2567, S3889, S3998]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-4, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, subcube-cascade, full-support-accumulation, sinha-lovitz, induction, round31]
+tags: [Dicke, subcube-cascade, full-support-accumulation, sinha-lovitz, induction, round31]
 superseded_by: S4045
 statement_sha: 63eee3f87d06a9f1
 ---

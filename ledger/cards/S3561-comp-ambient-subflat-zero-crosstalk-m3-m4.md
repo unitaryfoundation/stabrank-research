@@ -4,7 +4,7 @@ aliases: [S3561]
 kind: computation
 title: "Numerical verification of ambient relative-phase subflat zero-crosstalk identity for 3-cells and 4-cells on n = 7..10"
 status: proved
-priority: normal
+priority: archived
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -39,3 +39,4 @@ Executed via `uv run --with numpy python -u scripts/run_capped.py --gib 4 --floo
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 16, Agent 16): verdict Overclaimed: "192 deep webs" are random hyperplane arrangements with random parity functions; checks rearrange the defining masks Status unchanged.
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
 - 2026-10-31 Audit reads the identity of S2940(2) and the web now in S4360; see `attacks/round38-prove/P05-report.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

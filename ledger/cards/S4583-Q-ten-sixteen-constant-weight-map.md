@@ -4,7 +4,7 @@ aliases: [S4583]
 kind: question
 title: Q - is there a (10,m,16) map with m at most 24
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S4570, S4577]
@@ -34,3 +34,4 @@ S4570 forces $m\ge22$. Since $m\ne2k$, such a map gives a decomposition of $\del
 ## History
 
 - 2026-10-31 created in round 40 by the coordinator from the next step of line M04.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

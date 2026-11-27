@@ -4,7 +4,7 @@ aliases: [S35659]
 kind: theorem
 title: reduction - UDmin (S35656) implies UDcov (S35657), multiple covering of every triple, and near-quadratic size for Lambda_3-avoiding decompositions of 1_E
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S34132, S35655]
@@ -40,3 +40,4 @@ Known $\Lambda_3$-avoiding decompositions of $\mathbf 1_{E_n}$ are quartic (the 
 
 - 2026-11-22 created in round 53 by line 13.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/16-referee-13.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

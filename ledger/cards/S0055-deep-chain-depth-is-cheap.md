@@ -4,6 +4,7 @@ aliases: [S0055]
 kind: proposition
 title: deep chain (Prop 10.7): depth 2L from 2L+1 pieces, so depth alone is cheap
 status: refereed
+priority: archived
 date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0041]
@@ -29,3 +30,4 @@ Realises 06 Remark 06.3 (unit systems with $\le3$ entries per row force depth $2
 
 - 2026-10-02 card created (backfill of round 24).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N63.md`): Minor. Prop 10.7 checked in full, with $L=2$ by hand. Needs $L\ge1$, as in the pointer: at $L=0$ one high piece cannot equal a $T$-flat indicator. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

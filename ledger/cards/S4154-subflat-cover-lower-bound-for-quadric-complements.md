@@ -4,7 +4,7 @@ aliases: [S4154]
 kind: theorem
 title: Exponential isotropic subflat-cover lower bound for non-flat quadric complements on deep intersections
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S2240, S2242, S2342, S2403, S2860, S4090, S4152]
@@ -49,3 +49,4 @@ Route 29 Theorem 4.1. Clauses that stand: `attacks/round36-referee/referee-N13.m
 - 2026-10-30 created in round 36 by agent Z8 as the corrected form of S2863.
 - 2026-10-30 Created as corrected S2863: unproved mass bound and 4-tuple dropped; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N81.md`): Correct. $|S_{12}|\ge\frac18 2^{d_{12}}$ in all cases of $\ell_{12}$; counts $2^{r_{12}-3}$, $2^{r_{12}-1}$ and the half-cover check, including $r_{12}=1$ and $m=0$. No false clause remains. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

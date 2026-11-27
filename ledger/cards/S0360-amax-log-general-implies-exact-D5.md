@@ -4,7 +4,7 @@ aliases: [S0360]
 kind: theorem
 title: a_max(V) <= C log2 dim V for all stabilizer-spanned V (S0132) gives chi(D^n_5) >= n^(2+eps)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-03
 round: attacks/round25-exchange
 uses: [S0001, S0004, S0100, S4235]
@@ -35,3 +35,4 @@ Reduction card. Proof: apply the hypothesis to one rank-attaining span $V$ of $\
 - 2026-10-03 card created; instance of the third sufficient form of S0111.
 - 2026-10-31 Takes $a_{\max}(V)\le CM^\theta$ implies the goal, S4235 clause 4(b), which stands for every $\theta<3/10$; attacks/round36-referee/Y7-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R25.md`): Correct. Hypothesis gives $a_{\max}(V)\le C'M^{1/4}$ on a rank-attaining span; S4235(4)(b) concludes. Minimality unused. Vacuous, since S0132 is refuted, but the implication is proved. |
+- 2026-11-27 archived (ledger cleanup): [[S0132]] is refuted, so this reduction no longer bears on an open card.

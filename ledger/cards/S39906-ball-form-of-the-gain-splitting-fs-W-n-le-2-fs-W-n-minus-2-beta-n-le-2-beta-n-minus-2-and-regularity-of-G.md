@@ -4,7 +4,7 @@ aliases: [S39906]
 kind: proposition
 title: ball form and regularity of the gain - beta(m-1) <= fs(W_m) <= 2 beta(m-1), rho(m-1)/2 <= G(m) <= 2 rho(m-1), beta(n) >= Q(n-1); splitting fs(W_n) <= 2 fs(W_(n-2)), beta(n) <= 2 beta(n-2) <= 2^floor(n/2); G(m) >= G(m-1)/2 and G(m) <= 2 G(m-2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S39900, S39601, S39401, S4480, S4483]
@@ -47,3 +47,4 @@ Meaning.
 
 - 2026-11-23 created in round 61 by line 01.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/05-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

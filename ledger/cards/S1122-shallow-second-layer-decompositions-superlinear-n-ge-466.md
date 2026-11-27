@@ -4,7 +4,7 @@ aliases: [S1122]
 kind: theorem
 title: for n >= 466 every decomposition of 1_{Lambda_2} with all piece depths <= 2 has more than n terms; so chi(D^n_2) <= n forces depth >= 3 (>= 4 if real)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0763, S1120]
@@ -39,3 +39,4 @@ Against the ledger: the $\pi$-adic level counting of [[S0346]](4) is met by $n/2
 
 - 2026-10-10 created in round 29 by route 26.
 - 2026-10-10 refereed Correct by round 29 route 28 (`attacks/round29-depth/28-referee-26.md` §3: thresholds $383,465,603,759$ and the $n=1000$ depth $11$ reproduced by the independent exact script `scripts/r29_28_check.py`; tail $n>10^4$ checked). Fixes before first build: Description spells out why optimal decompositions have unique $\mathbb Q(i)$ (real case: rational) coefficients and compares with S0346, S0341; `related` += S0346, S0341. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

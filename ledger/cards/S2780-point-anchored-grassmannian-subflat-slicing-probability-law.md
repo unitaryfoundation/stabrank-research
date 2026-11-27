@@ -4,7 +4,7 @@ aliases: [S2780]
 kind: lemma
 title: Point-anchored Grassmannian subflat-slicing probability law and strict Kraft threshold
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -44,3 +44,4 @@ Establishes the point-anchored counterpart of `S2480`: instead of fixing a direc
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: no invocation of S2483 in the proofs.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N10.md`): Minor. Clauses 1, 2 and the existence criterion check. In clause 3 the final $\le$ needs $B\subseteq\bigcup_lB_l$ and the strict $<$ needs $B\ne\emptyset$. |
 - 2026-10-30 attacks/round36-referee/Z7-report.md: listed, never invoked (attacks/round36-referee/referee-N10.md); S2480 is a comparison only.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

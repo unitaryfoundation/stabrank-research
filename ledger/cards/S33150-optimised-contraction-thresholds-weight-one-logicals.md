@@ -4,7 +4,7 @@ aliases: [S33150]
 kind: proposition
 title: optimised contraction thresholds - terms with at least 13 weight-one Z-logicals (35 of any type) give slope above 1/2; at excess o(b) at most (28/(5(l-1)) + o(1)) b codes have l weight-one Z-logicals
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0030, S32800, S33033, S33035]
@@ -41,3 +41,4 @@ Part 3 comes from rearranging and then letting $q\downarrow0$, using that $q/(1-
 
 - 2026-11-21 created in round 52 (wave 2) by referee line 19 (review of line 10); needs its own referee.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

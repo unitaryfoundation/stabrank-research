@@ -4,7 +4,7 @@ aliases: [S38256]
 kind: conjecture
 title: Conj IR_m - no incoherent re-signing in the tower window - every G-reduced re-signing family of width m for W_m^(x)j with fewer than (1+delta) chi members has a Pauli coherent on more than 5 delta chi of them, while chi < m^(2+eps)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38255]
@@ -38,3 +38,4 @@ Restatement check. (1) Not TG$'$: families may carry arbitrary junk where $|x_C|
 
 - 2026-11-23 created in round 58 by line 01 (near-full rigidity).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1920]
 kind: lemma
 title: deep multiplicity two forces presented depth at most 2 - closed exact 2-covers of independent deep pieces have valuations at least -2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0041, S0100, S0144]
@@ -36,3 +36,4 @@ Lattice form: if a stabilizer basis $B$ of $V$ has multiplicity $\le2$ then $\va
 - 2026-10-10 refereed Correct by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 1): integrality of $t_W$, equal valuations on meeting pieces, $\mu_4$ as representatives of $(R/\varpi^3)^*$, the spanning-tree propagation and its validity on non-tree edges, "two fourth roots summing to $0$ mod $\varpi^3$ cancel exactly", and the dependence $\sum_{C'}\omega_ls_l=0$ re-derived; only independence of the deep pieces is used. Consistency check re-run with identical counts (19 370 decompositions, 24 per level with deep multiplicity $3$ and presented depth $3$ or $4$). Status set to refereed.
 - 2026-10-12 coordinator (ledger review): lattice form added to the Description, absorbing route 15's duplicate S1900.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Correct. Integrality, equal valuations, spanning-tree propagation and exact cancellation mod $\varpi^3$ re-derived; the local hypothesis is what the proof uses. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

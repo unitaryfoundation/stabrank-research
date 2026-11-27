@@ -4,7 +4,7 @@ aliases: [S1545]
 kind: computation
 title: V cap D^atoms for two-strand chains - one-ancilla value sets all have explicit decompositions below M (L<=3), two-ancilla value sets leave full-depth vectors unexcluded
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0662, S0663, S1060, S1540, S1541]
@@ -37,3 +37,4 @@ Exact enumeration (integer relation of $V$, meet in the middle over the two stra
 
 - 2026-10-10 created in round 29 by route 47.
 - 2026-10-10 refereed Correct after fixes by round 29 route 50 (`attacks/round29-depth/50-referee-47.md` Section 6): independent code (`scripts/r29_50_lib.py`, `r29_50_dp.py`, `r29_50_dec.py`; only route 03's builder shared) reproduces every $(e^{\min},\mathrm{UB})$ histogram it was run on exactly: $L=1$ $\{0,1,2\}$ ($296,125,296$), $L=2$ $\{0,1,2\}$ and $D_i$, $L=1$ and $L=2$ for $\varphi=\mathbf 1$ ($6104,1854$; $1408039$, of which $39708$ have bound $\ge10$, $35000$ of them of depth $6$); explicit decompositions rebuilt for $3300$ sampled vectors ($1100$ of them with bound $\ge M$) and checked exactly (each term a stabilizer state, sum $=c$, count $=$ bound): $0$ failures. $L=3$ taken from the logs. Statement fixed before first build: old "($3,3,2$ chains, resp. $3,2,2$)", new "($3,2,2$ chains for each set)" (the $\{0,1,2\}$ run at $L=2$ has two chains). Proof pointer + script. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

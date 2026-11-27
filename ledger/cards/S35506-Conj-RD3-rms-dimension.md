@@ -4,7 +4,7 @@ aliases: [S35506]
 kind: conjecture
 title: RD3 - some near-optimal decomposition of D^n_3 has root-mean-square term dimension at most n^(1-theta)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -40,3 +40,4 @@ Not a layer-2 statement: the reduction uses only the W law; the slice of $T$ at 
 
 - 2026-11-22 created in round 53 by line 09.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); cites cards not adopted: S35300.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

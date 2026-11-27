@@ -4,7 +4,7 @@ aliases: [S34345]
 kind: conjecture
 title: single-hull cleaning - cancelling the junk of one full hull of mu pairs by stabilizer states avoiding its pairs costs 2 mu + omega(1) terms, rho(mu) - 2 mu -> infinity
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S34342]
@@ -35,3 +35,4 @@ The smallest statement found by line 55 that would give the weak form of HW$_2$ 
 
 - 2026-11-22 created in round 52 by line 55.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

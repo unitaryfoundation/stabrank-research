@@ -4,7 +4,7 @@ aliases: [S4372]
 kind: proposition
 title: Corank-1 fibre with a weight-2 or weight-4 relation and complementary Smith exponent at most 2 gives a_max at most 6
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S2462, S3794, S3795]
@@ -45,3 +45,4 @@ The cases with $\epsilon_0=3$ stay open: they are in S2107, and S3794 still redu
 - 2026-10-31 created in round 38 by agent P06, successor of S2904.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q11.md`): Correct. Smith form on $K$ gives $\varpi^4c'\in R^M$; $\gamma w_0=c_a(e_a-e_b)$ is S3794's $t'$; relabelling gives S3795's hypotheses exactly; $S\vert_K=0$ since $x_0=0$. |
 - 2026-10-31 Created in round 38 as the successor of S2904: corank-1 fibre, weight 2 or 4 relation, $\epsilon_0\le2$; attacks/round38-prove/P06-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

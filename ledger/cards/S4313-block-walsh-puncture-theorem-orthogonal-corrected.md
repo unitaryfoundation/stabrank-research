@@ -4,7 +4,7 @@ aliases: [S4313]
 kind: theorem
 title: Multi-subflat block-Walsh puncture theorem with orthogonality where needed, and transverse odd-coset zero-loss law
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round37-referee
 uses: [S0100, S2100, S4192]
@@ -52,3 +52,4 @@ Proof. See `attacks/round37-referee/Y15-note.md`, N2. The route gives the block-
 - 2026-10-31 created in round 37 by agent Y15 as the successor of S2482.
 - 2026-10-31 Created as successor of S2482: orthogonality where needed, $C_\psi$ and $d_q$ end bounds, clauses 2 and 4 kept; attacks/round37-referee/Y15-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R36.md`): Correct. Block identities need no (O). (E1), (E2), Sylvester and both bounds re-derived. Clause 3's inverse $2^{-c}(I+J/(2^{c-1}-m_\sigma))$ and clause 4's bijection $F/U_0\to\prod_iF/\mathrm{dir}(S_i)$ rechecked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

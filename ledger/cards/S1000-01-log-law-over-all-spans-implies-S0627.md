@@ -4,7 +4,7 @@ aliases: [S1000]
 kind: theorem
 title: S0925 (0/1 log depth law over all rank-attaining spans) implies S0627, hence the goal
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0585]
@@ -34,3 +34,4 @@ Two lines. For $M\ge2$, $e^{\min}(t)$ is the minimum of $e^{\min}(V,t)$ over the
 
 - 2026-10-10 created in round 29 by route 20 (referee of route 16), id from route 20's block S1000 to S1019.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 4): both lines re-derived (a rank-attaining span always exists, S0925 quantifies over all $n$; $M=1$ gives $c\in\mu_4$; $\log_2M\le C_\theta M^\theta$). Frontmatter checked: `assumes`/`concludes` set, hypothesis not repeated in `uses`, `uses` are definitions, the onward step to the goal is [[S0628]] (refereed). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

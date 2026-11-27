@@ -4,7 +4,7 @@ aliases: [S1425]
 kind: question
 title: is deg_eps0(f) <= C chi(f)^beta for some beta < 1/4, for every 0/1 vector f
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S1423]
@@ -33,3 +33,4 @@ A polynomial weakening of the approximate-degree law [[S1423]] (which gives ever
 
 - 2026-10-10 created in round 29 by route 41.
 - 2026-10-10 checked by round 29 route 43 (`attacks/round29-depth/43-referee-41.md` section Questions): well posed. Statement (unbuilt) amended: old "Is there $\beta<1/4$ and $C$ such that $\deg_{\epsilon_0}(f)\le C\chi(f)^\beta$ for every $n$ and every $f:\mathbb F_2^n\to\{0,1\}$ (notation of [[S1423]])?", new: the same question with the field ($\mathbb F_2$, uniform measure), $\epsilon_0$ (the fixed pair of S1423) and $\chi$ (exact, over $\mathbb C$) stated explicitly. Question, status stays `stated`.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

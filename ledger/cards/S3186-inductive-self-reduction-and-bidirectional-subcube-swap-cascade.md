@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-7]
 referees: []
-tags: [dicke, round31, subcube-self-reduction, bidirectional-cascade, induction]
+tags: [Dicke, round31, subcube-self-reduction, bidirectional-cascade, induction]
 superseded_by: S4004
 statement_sha: a4ea950952f8c510
 ---

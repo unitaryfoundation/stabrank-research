@@ -4,7 +4,7 @@ aliases: [S4366]
 kind: theorem
 title: Directional-derivative splitting of a corank-1 sign relation and the exact quantifier of the weight drop
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: []
@@ -14,7 +14,7 @@ related: [S3564, S3565, S2904, S2462, S4365]
 proofs: [attacks/round38-prove/P05-note.md#s4366]
 referees: [attacks/round38-prove/referee-Q10.md]
 superseded_by:
-tags: [dicke, single-flat, corank-1, directional-derivative, m8, successor, round38]
+tags: [Dicke, single-flat, corank-1, directional-derivative, m8, successor, round38]
 lean:
 statement_sha: 43136d1538b8845a
 ---
@@ -44,3 +44,4 @@ Proof of 2: normalization keeps the relation and puts $l_*$ in $\tilde I_0$; cor
 - 2026-10-31 created in round 38 by agent P05 as successor of S3564, clause 2.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q10.md`): Correct. Clauses 1, 2 rederived. Clause 3 family checked on all 10 rank $\le1$ values of $\beta$; null space recomputed by Fourier inversion; $x=(0,v_y)$ gives $\tilde I_1=\emptyset$. No cards needed. |
 - 2026-10-31 Created as successor of S3564, clause 2; see attacks/round38-prove/P05-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

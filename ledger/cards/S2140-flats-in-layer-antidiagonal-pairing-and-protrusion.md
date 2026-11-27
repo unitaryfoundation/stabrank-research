@@ -14,7 +14,7 @@ related: [S1920, S1923, S2141, S2143, S2240, S2241]
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#prop-11]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md]
 superseded_by:
-tags: [dicke, layer, affine-flat, antidiagonal, protrusion, dimension-cap]
+tags: [Dicke, layer, affine-flat, antidiagonal, protrusion, dimension-cap]
 lean:
 statement_sha: ac570dbea62daa10
 ---

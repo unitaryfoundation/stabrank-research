@@ -15,7 +15,7 @@ related: [S3612, S3613, S0302, S0304]
 proofs: [attacks/round33-xenon/01-hword-dictionaries.md#8-the-face-centre-state-s3611s3614]
 referees: [attacks/round33-xenon/02-referee-01.md]
 superseded_by:
-tags: [face-centre, T-state, Galois, transfer, barrier, round33, xenon]
+tags: [face-centre, T-state, galois, transfer, barrier, round33, xenon]
 statement_sha: 3d05f6aadef2451c
 ---
 

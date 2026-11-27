@@ -4,7 +4,7 @@ aliases: [S34460]
 kind: proposition
 title: robust rank toolkit - transfer through stabilizer-preserving maps, robust peel chi^(A)(W_b) >= chi^(A)(W_{b-2})+1, subadditivity, and the excess form of the slope
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0031, S33862]
@@ -37,3 +37,4 @@ Line 59, Section 1.1 (Lemma 1, Corollaries 2, 3) and Corollary 5. (a) is the fun
 
 - 2026-11-22 created in round 52 by line 59; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/67-referee-59.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

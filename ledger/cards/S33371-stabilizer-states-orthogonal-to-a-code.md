@@ -4,7 +4,7 @@ aliases: [S33371]
 kind: lemma
 title: number of n-qubit stabilizer states orthogonal to a 2^j-dimensional stabilizer code, and the frame operator of those states
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -33,3 +33,4 @@ Route file Section 1.3 (Lemma 2). (a) by the recursion over the first qubit: eve
 
 - 2026-11-21 created in round 52 (wave 2b) by line 18.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/26-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

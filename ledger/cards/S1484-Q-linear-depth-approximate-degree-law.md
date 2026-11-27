@@ -4,7 +4,7 @@ aliases: [S1484]
 kind: question
 title: linear-depth approximate-degree law - is deg_eps(f) <= C (D + log2(r/eps)) for every decomposition of a 0/1 vector
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S1481, S4200]
@@ -34,3 +34,4 @@ The approximate form of [[S1481]] ($\deg\le D+\max\mathrm{codim}$, exact), with 
 - 2026-10-10 created in round 29 by route 44.
 - 2026-10-10 checked by round 29 route 45 (`attacks/round29-depth/45-referee-44.md` section Questions): well posed. Statement (unbuilt) amended: old "one has $\deg_\epsilon(f)\le C(D+\log_2(r/\epsilon))$?", new: the same with $\deg_\epsilon$ defined inline. Description: "it is $(\mathrm L_1)$" corrected to "it implies $(\mathrm L_1)$"; the consequence with S0925 sharpened to $2^{c\sqrt m}$ (the stated $2^{cm^{1/4}}$ is correct but weak). Question, status stays `stated`.
 - 2026-10-30 Round 36: takes only the definitions of primitive state and depth, in the preamble of S4200. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

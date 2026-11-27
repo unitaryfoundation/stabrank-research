@@ -6,13 +6,13 @@ The 16 cards of [[object-S0100]] tagged `cell-closure` (case ignored), by effect
 
 ## Refereed (7)
 
-- [[S2120-cell-closure-exact-decomposition|S2120]] **refereed** Exact cell-closure decomposition of V^cell and L_{B^cell} (proposition)
-- [[S2163-affine-phase-cell-closure-mobius-decoupling-mu-7|S2163]] **refereed** Functorial Mobius decoupling on affine-phase-cell closure V^acell up to mu = 7 (theorem, priority high)
+- [[S2120-cell-closure-exact-decomposition|S2120]] **refereed** Exact cell-closure decomposition of V^cell and L_{B^cell} (proposition, priority archived)
+- [[S2163-affine-phase-cell-closure-mobius-decoupling-mu-7|S2163]] **refereed** Functorial Mobius decoupling on affine-phase-cell closure V^acell up to mu = 7 (theorem, priority archived)
 - [[S4231-single-cell-closure-flat-cell-cap-k-ge-2|S4231]] **refereed** single-cell layer closure, flat-cell dimension cap and linear-cut slicing, with the 2-adic cap at k >= 2 only and the polynomial cap at k = 1 (theorem, inherited)
-- [[S4241-mu4-single-flat-M-5-and-cell-exponent-5-at-mu-4|S4241]] **refereed** Exact resolution of mu_4 single-flat M = 5 - a_max <= 4 - and the cell-closure basis exponent at mu <= 5, with 5 at mu = 4 (theorem, priority high)
-- [[S4243-real-single-flat-M8-and-cell-closure-bound-8-at-mu-8|S4243]] **refereed** Exact real Smith ceiling s_R(8) = 10, real single-flat bound for M <= 8, and cell-closure bound 8 at mu = 8 (theorem, inherited)
-- [[S4252-pinned-piece-theorem-corrected|S4252]] **refereed** pinned-piece theorem with the corrected depth chain - local independence pins piece valuation (theorem, priority high)
-- [[S4312-subflat-puncture-character-collision-distinct-linear-parts|S4312]] **refereed** Subflat-puncture character-collision theorem for characters with distinct linear parts, with the mode identity corrected (theorem, inherited)
+- [[S4241-mu4-single-flat-M-5-and-cell-exponent-5-at-mu-4|S4241]] **refereed** Exact resolution of mu_4 single-flat M = 5 - a_max <= 4 - and the cell-closure basis exponent at mu <= 5, with 5 at mu = 4 (theorem, priority archived)
+- [[S4243-real-single-flat-M8-and-cell-closure-bound-8-at-mu-8|S4243]] **refereed** Exact real Smith ceiling s_R(8) = 10, real single-flat bound for M <= 8, and cell-closure bound 8 at mu = 8 (theorem, priority archived, inherited)
+- [[S4252-pinned-piece-theorem-corrected|S4252]] **refereed** pinned-piece theorem with the corrected depth chain - local independence pins piece valuation (theorem, priority archived)
+- [[S4312-subflat-puncture-character-collision-distinct-linear-parts|S4312]] **refereed** Subflat-puncture character-collision theorem for characters with distinct linear parts, with the mode identity corrected (theorem, priority archived, inherited)
 
 ## Refuted: do not state these again (6)
 

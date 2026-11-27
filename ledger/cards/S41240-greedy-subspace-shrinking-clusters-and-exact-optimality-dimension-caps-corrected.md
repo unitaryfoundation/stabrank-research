@@ -4,7 +4,7 @@ aliases: [S41240]
 kind: theorem
 title: Greedy Subspace-Shrinking Clusters (Theorem GSSC) and sharpened exact-optimality dimension caps (corrects S41121 frame-relative delta_I' notation; NORM-BASED except (b.2) at G_a = 0)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S35821, S36660, S36780, S37300, S37700, S40401, S40407, S40720, S41120]
@@ -48,3 +48,4 @@ Repairs one Statement precision issue in the directional specialization at the e
 ## History
 
 - 2026-11-25 created in round 62 by referee 22 as corrected replacement for [[S41121]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S35503]
 kind: theorem
 title: giant high-dimensional webs - binom(n,3) <= sum over E-components G of |G| min(C_1 |G|^2, 9 D_G^2); near-linear decompositions of D^n_3 get half their triples from components of n^(1-o(1)) terms of RMS dimension n^(1-o(1))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S34132, S34732, S35343, S35500]
@@ -39,3 +39,4 @@ Reading: with $|T|\le Cn$ the rich components have at least $\frac n{91\sqrt C}$
 
 - 2026-11-22 created in round 53 by line 09.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/11-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

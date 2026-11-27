@@ -4,7 +4,7 @@ aliases: [S33316]
 kind: question
 title: block-term W-stability - in a decomposition of W_m by m/2 block terms on odd cosets O_C, do linearly many blocks have bounded size
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33314]
@@ -33,3 +33,4 @@ By [[S33314]] this is the case $K=0$ of [[S32865]] for optimal decompositions al
 
 - 2026-11-21 created in round 52 (wave 2b) by line 16.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

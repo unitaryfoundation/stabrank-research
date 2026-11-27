@@ -4,7 +4,7 @@ aliases: [S0338]
 kind: conjecture
 title: c*_2 > 0: the second Dicke layer has quadratic rank (equivalently c** > 0, gamma(m,m) = Omega(m^2))
 status: stated
-priority: milestone
+priority: parked
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0309, S0320]
@@ -40,3 +40,4 @@ Necessary for the layer-constant route at every layer (added 2026-10-03): by the
 - 2026-10-02 card created from Notes 6 and 6d of the Dicke series.
 - 2026-10-03 priority set to high: necessary for the layer-constant route at every k >= 2 ([[S0353]], contrapositive of [[S0313]]); reduction cards [[S0353]], [[S0355]], [[S0356]] conclude this card.
 - 2026-11-21 priority set to milestone (new priority, user request): worth proving in its own right although no chain reaches the goal from it; Weights now lists the chains into it ([[S0336]], [[S0339]], [[S0351]]).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was milestone.

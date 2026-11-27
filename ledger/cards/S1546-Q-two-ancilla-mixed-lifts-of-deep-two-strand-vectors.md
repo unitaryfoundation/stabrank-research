@@ -4,7 +4,7 @@ aliases: [S1546]
 kind: question
 title: Q - does a deep two-strand chain vector have a lossless 0/1 lift with two or more ancillas that is neither a unit-scalar nor a product lift?
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0662, S0663, S1320, S1321, S1540]
@@ -37,3 +37,4 @@ What remains of [[S1330]] after route 47: one ancilla is excluded for every lift
 - 2026-10-10 refereed by round 29 route 50 (`attacks/round29-depth/50-referee-47.md` Section 7): well-posed, stays `stated`; the smallest test ($L=1$, $k=2$, $7$ qubits, $\varphi=\mathbf 1$) is meaningful (the value reduction leaves $1080$ and $188$ depth-$4$ vectors with edge bound $\ge6$ on the two $L=1$ chains). Title "graph" changed to "unit-scalar" (route 46 naming); Description: "for all $L$" to "for infinitely many $L$", the S0925 variant, and the covering claim restricted to decompositions in $V$. Statement unchanged.
 - 2026-10-10 partly answered by round 30 route 04 (`attacks/round30-structure/04-mixed-lifts.md`, refereed by route 19): No at L=1 with two ancillas for every functional and every lift in V ([[S1681]], via [[S1680]]); No at L=1 with three ancillas through 1 ([[S1684]]); No for twist lifts with any k ([[S1683]]). Per-z solutions include block twists ([[S1682]]). Stays stated.
 - 2026-10-14 progress in round 30 route 31 (attacks/round30-structure/31-referee26-off-support-lifts.md Sections 2-3, S2280-S2283): proved via the 2-adic mod-varpi indicator cascade and direction-space decoupling that k_0(z)=0 forces complete support preservation supp(o_l)=A_l across all M=4L+2 pieces, eliminating off-support Walsh shifts and proving unconditional lossiness whenever gamma or n^j_a lies outside {0} u mu_4 varpi^{{0,..,2k}}.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3846]
 kind: theorem
 title: Hierarchical low-fibre slicing inequality with zero-residual exemption, mu0 at most 8
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2940, S3840, S3844, S4170]
@@ -48,3 +48,4 @@ Proof: `attacks/round35-repair/W2-D-note.md#sec-3`. Route 33 Theorem 5.3(1) for 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2949.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N26.md`): Minor. Pointwise formula and the absorb/jump partition re-derived, so $G=\mathbf 1_{\Lambda_k}$ off $E'$. Same single repair: the closure step is S4060, not sealed S0052. |
 - 2026-10-30 $k\ge2$: the closure step is S4170(3); attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S35750]
 kind: conjecture
 title: UDcov-opt - some optimal decomposition of D^n_3 covers every triple by a term of support dimension at most C chi^gamma (non-degenerate form of S35657)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ Implied by [[S35656]] (apply it to an optimal odd decomposition) and by "every o
 
 - 2026-11-22 created in round 53 by referee line 16 (review of line 13), replacing the degenerate form S35657.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

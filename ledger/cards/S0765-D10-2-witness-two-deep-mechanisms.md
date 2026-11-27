@@ -4,7 +4,7 @@ aliases: [S0765]
 kind: computation
 title: the 9-term D^10_2 witness span - its two exponent-2 divisors are a sieve pair and a six-piece exact 2-cover web, both rigid
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0760, S0763, S0764]
@@ -33,3 +33,4 @@ Route file section A, Computed A.0 and Proved A.3: `uv run --with numpy python s
 
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (d)): Correct. Recomputed with `scripts/r29_21_verify.py` (no project imports): $\lvert\Sigma(V)\rvert=9$ by complete enumeration on pivot atoms of its own choice, 2-adic Smith exponents $[0^7,1,1]$ (so $[0^7,2,2]$ over $R$), $K_B=\langle\{2,3\},\{0,4,5,6,7,8\}\rangle$, exact 2-cover, 134 deep sub-spans with minimal ones exactly $J_1$, $J_2$, intersection multigraph with 10 edges and degrees $2,2,4,4,4,4$. The $5+5$ coordinate split in the Description was not re-checked. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

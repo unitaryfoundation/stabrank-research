@@ -14,7 +14,7 @@ related: [S2301, S2306]
 proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
-tags: [uncertainty-principle, quadratic-phases, AND, Clifford-rank, Sinha-Lovitz, round31]
+tags: [uncertainty-principle, quadratic-phases, AND, Clifford-rank, sinha-lovitz, round31]
 lean:
 statement_sha: b00c6e11dd35f604
 ---

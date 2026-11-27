@@ -4,7 +4,7 @@ aliases: [S2782]
 kind: theorem
 title: Point-anchored hybrid Sinha-Lovitz and Reed-Muller punctured-cell obstruction theorem
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ related: [S0023, S0045, S0338, S0351, S0622, S1125, S2149, S2422, S2486, S2783, 
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N10.md]
 superseded_by:
-tags: [sinha-lovitz, reed-muller, punctured-flat, kraft-slicing, dicke, outside-layer, round31]
+tags: [sinha-lovitz, reed-muller, punctured-flat, kraft-slicing, Dicke, outside-layer, round31]
 statement_sha: 977444ce80879696
 ---
 
@@ -50,3 +50,4 @@ Unifies the Local Single-Flat Sinha–Lovitz Uncertainty Bound (`S2545`), Relati
 - 2026-10-30 Uses the support bound on a flat, now S4103(3)(a). See attacks/round36-referee/Z3-report.md.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: not invoked directly (attacks/round36-referee/referee-N10.md); S2781 carries the degree.
 - 2026-10-31 The route's table names the atom bound for $b^*(2)=2$, now S4262(1); see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2422]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-5, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, core-refinement, telescoping-tree, leaf-count, codimension-bound, round31]
+tags: [Dicke, core-refinement, telescoping-tree, leaf-count, codimension-bound, round31]
 superseded_by: S4162
 statement_sha: d9f3e6866b0f5da6
 ---

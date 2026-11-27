@@ -4,7 +4,7 @@ aliases: [S3866]
 kind: lemma
 title: double codimension drop along chains of cell hulls
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S4156]
@@ -37,3 +37,4 @@ S3387 is the one card that cites S2983 by clause, and the clause is this one.
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2983(2).
 - 2026-10-30 Uses S2842(2) with $E_j$ off the layer, which S4156(2) covers as written; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N93.md`): Correct. $E_j$ misses $A_l$ for $l\in T_{j+1}\setminus T_j$, $F_j\cap A_l\ne\emptyset$, so S4156(2) gives codimension $\ge2$ at each step; sum over $j$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

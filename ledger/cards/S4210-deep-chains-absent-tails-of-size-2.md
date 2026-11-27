@@ -4,7 +4,7 @@ aliases: [S4210]
 kind: proposition
 title: generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions (tails of size at least 2, chains with their coefficients)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0041, S0055, S0140, S0142]
@@ -44,3 +44,4 @@ Proof. (1), (2): [[S0142]](c), since $w_W=\sum_Wb_ls_l|_{\{\ell=0\}}$ forces $|W
 - 2026-10-31 created in round 36 by agent Y5 as the successor of S0143.
 - 2026-10-31 Successor of S0143: tails of size at least 2 in (4), chains with their coefficients at $L\ge1$; attacks/round36-referee/Y5-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N112.md`): Correct. (1)-(3) are S0142(c) on $\{\ell=0\}$; (4) is S0142(b) on $W'$; chain and decoration sum to a multiple of a stabilizer state with $2L+1\ge3$ pieces. $\ell\equiv1$ forces $W=\emptyset$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S2201]
 kind: theorem
 title: "Pinned-Block Forest Decomposition Theorem for coordinate-free bridge forests"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100, S0923, S2200, S4190, S4252, S4253]
@@ -47,3 +47,4 @@ Theorem 2.3 of `attacks/round30-structure/27-referee23-poset-01-depth.md`. Exten
 - 2026-10-14 created in round 30 by route 27.
 - 2026-10-30 Needs depth at most 2 on rank-2 cells, kept in S4190. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 Clause 1 cites route 23 Theorem 2.3 items 1-3, which is S4253 on S2200; pinning at s(2)=2 is in S4252. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

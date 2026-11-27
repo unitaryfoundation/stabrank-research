@@ -4,7 +4,7 @@ aliases: [S4214]
 kind: lemma
 title: the top valuation class of a minimal-depth solution is an extra F2-dependence generating the target's cyclic submodule; the bound at k=5 for epsilon < 5 epsilon' and large n
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0041, S0053, S4234, S0160, S0161]
@@ -44,3 +44,4 @@ The forced $\mathbb F_2$-dependence of a cheap decomposition is the top class of
 - 2026-10-31 created in round 36 by agent Y5 as the corrected form of S0162.
 - 2026-10-31 Corrected form of S0162: Consequently at $k=5$, $\epsilon<5\epsilon'$, $n$ large; lemma part unchanged; attacks/round36-referee/Y5-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N112.md`): Minor. Lemma holds at every $k$. Sealed text omits $0\le\epsilon<3$ of S4234(4), and "$\mathrm{Deep}_T\ne\emptyset$" fails at $\epsilon\ge3$; but then $T<1$ and the threshold is negative, so the claim is trivial. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

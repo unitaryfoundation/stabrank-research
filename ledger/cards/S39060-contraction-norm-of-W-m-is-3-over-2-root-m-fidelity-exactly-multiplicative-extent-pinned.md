@@ -14,7 +14,7 @@ related: [S38331, S38332, S38500, S39061, S39063, S39064]
 proofs: [attacks/round59-bk-star/12-large-m-scalars.md]
 referees: [attacks/round59-bk-star/15-referee-12.md]
 superseded_by:
-tags: [W-state, fidelity, extent, norm-based, tower, T-state]
+tags: [W-state, fidelity, extent, NORM-BASED, tower, T-state]
 lean:
 statement_sha: 3176f22576283aed
 ---

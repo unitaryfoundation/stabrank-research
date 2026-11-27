@@ -4,7 +4,7 @@ aliases: [S2965]
 kind: computation
 title: "Capped numerical verification of zero-support kernel refinement, phantom-vacuum degree drop, and hull swap embedding"
 status: proved
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S2766, S2785, S2827]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md, scripts/r31_34_singleton_pinning_cascade_check.py]
 referees: []
-tags: [dicke, computation, zero-support-kernel, phantom-cluster, layer-hull, round31]
+tags: [Dicke, computation, zero-support-kernel, phantom-cluster, layer-hull, round31]
 statement_sha: f95f1b4ee94c8439
 ---
 
@@ -43,3 +43,4 @@ Script `scripts/r31_34_singleton_pinning_cascade_check.py` and Section 6 of `att
 - 2026-10-22: Created and verified in Round 31 Wave 3 by Agent 34.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Overclaimed. Clause 1: external flats contain $x_0$ and $c_{E_0}\ge1$ is never asserted. Clause 2: tautology, no decomposition. Clauses 3 and 4 are tested as claimed. |
 - 2026-10-30 attacks/round35-repair/W2-D-report.md: S2961 entry dropped; computation, Overclaimed, no successor; script invokes nothing of S2961, its Kraft lines were never tested.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

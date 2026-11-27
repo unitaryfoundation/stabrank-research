@@ -4,7 +4,7 @@ aliases: [S34584]
 kind: lemma
 title: shape of a 5-term cleaning family at mu = 6 - disjoint constant-coordinate sets, weight-5 coverage classes, parity, and at most one (4,1,1) flat when every term has a private point
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S33890, S34580, S34581, S34582]
@@ -35,3 +35,4 @@ From [[S34582]](a) with $\rho(5)=4$; the classification of unit-avoiding flats t
 
 - 2026-11-22 created in round 52 by line 63.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/70-referee-63.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

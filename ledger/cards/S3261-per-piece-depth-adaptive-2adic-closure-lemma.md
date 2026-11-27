@@ -7,7 +7,7 @@ referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, general-k, 2-adic, flat-closure, per-piece-threshold, multi-depth-web]
+tags: [Dicke, general-k, 2-adic, flat-closure, per-piece-threshold, multi-depth-web]
 uses: [S0052, S0425, S2464, S2683, S2944]
 related: [S0622, S2107, S3101, S3105]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]

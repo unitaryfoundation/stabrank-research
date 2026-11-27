@@ -4,7 +4,7 @@ aliases: [S38471]
 kind: theorem
 title: profile barrier at all heights (corrects S38294) - r*_1 = ceil(m/2), r*_j = A + jB, A = ceil(m^(4/3+kappa)), B = ceil(m^(4/3-kappa/2)) satisfies monotonicity, submultiplicativity, product, merging and the additive product descent at every height, stagnates from height 2 and stays below m^2 up to height sqrt(m)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S0030, S36660, S37385, S38290, S38470]
@@ -45,3 +45,4 @@ Proof: arithmetic for large $m$, written out line by line in the referee file §
 
 - 2026-11-23 created in round 58 by the referee of line 02 (file 07), superseding [[S38294]] (false size clause; extension to all heights).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

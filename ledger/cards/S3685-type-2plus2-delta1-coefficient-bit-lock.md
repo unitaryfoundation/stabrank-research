@@ -4,7 +4,7 @@ aliases: [S3685]
 kind: theorem
 title: Type 2+2 gap-one secondary lock by the coefficient bit at e_3 >= e_sh + 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2400, S2860, S3682]
@@ -44,3 +44,4 @@ Note section 2.
 
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to the $\gamma_{12}$ clauses of S3341.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N77.md`): Correct. Balance mod $\varpi^4$ on both fibres of $\ell_{34}$ redone; constants, the factor $\varpi^2$ and $e_1 \ge e_{\mathrm{sh}} + 4$ all check. Numerical spot checks agree. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

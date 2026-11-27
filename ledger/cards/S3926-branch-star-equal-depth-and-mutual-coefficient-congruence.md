@@ -4,7 +4,7 @@ aliases: [S3926]
 kind: proposition
 title: Third pieces of one branch star have equal depth and are congruent modulo the shallow module
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3750]
@@ -42,3 +42,4 @@ This card also provides the star $\mathcal S_\zeta$ for the sealed S3085, S3086,
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3084.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N18.md`): Correct. Unit clause of S3750 fixes the depth, so $\eta$ is common; subtracting the two $\tilde c$ gives the congruence. Third pieces are sealed as normalized. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S35613]
 kind: proposition
 title: cap of the uncertainty face lever - sparse traces cost one dimension each (staircase, sharp), and O(n log n) staircase flats plus the S35505 copies of Odd satisfy every face inequality
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S35611]
@@ -38,3 +38,4 @@ So the obstacle the wave-3 brief names (terms meeting the face in proper sub-fla
 
 - 2026-11-22 created in round 53 by line 12.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/15-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

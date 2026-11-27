@@ -4,7 +4,7 @@ aliases: [S0986]
 kind: theorem
 title: the division lemma gives an exchange rate - one level of depth per factor P(n) of dimension - and hence polynomial integral rank only at depth O(log/log P)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0741, S0820, S0821]
@@ -37,3 +37,4 @@ For $P:\mathbb N\to\mathbb R_{\ge1}$ let $\mathrm{DL}(P)$ be the statement (as i
 
   Old Statement start: "(i) $\mathrm{DL}(P)$ ([[S0985]]) holds iff ..."; old (iii): "Under $\mathrm{wDL}(C)$ instead, $\chi_R(t)\le(nM)^{C^{e}}$." The Description's "$P\le(r+3)/2$" sentence was reworded as upper bounds per division. (i), (ii) and (iv) were checked as stated. Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Minor. Route's Prop 1.2(3) bound $(nM)^{C^e}$ is false, but the same iteration gives the sealed weaker bound; (i), (ii), (iv) are as proved. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

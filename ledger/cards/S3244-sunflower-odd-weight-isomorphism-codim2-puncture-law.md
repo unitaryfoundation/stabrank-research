@@ -4,7 +4,7 @@ aliases: [S3244]
 kind: lemma
 title: "Sunflower odd-weight isomorphism to Lambda_1(F_2^p) and codimension-2 hull puncture law"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -53,3 +53,4 @@ Proved in `attacks/round31-argon/48-computational-wave3-chained-pipeline.md`, Se
 - 2026-10-30 attacks/round36-referee/Z2-report.md: self-contained (attacks/round37-referee/referee-R20.md); route 48 cites neither S2420 nor S2421; edges dropped.
 - 2026-10-30 Round 36: route 48 never cites S2800 and R20 found the lemma self-contained; edge dropped; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 Conclusions of S2842 unchanged in S4156; attacks/round36-referee/Z8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

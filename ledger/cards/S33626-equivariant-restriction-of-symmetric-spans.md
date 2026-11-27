@@ -4,7 +4,7 @@ aliases: [S33626]
 kind: proposition
 title: equivariant restriction - if H <= Sym(R) preserves the span of a decomposition of W_a (x) W_b and acts on an H-stable R' through a group containing a Young subgroup, the Young-span bound holds; diagonal and wreath symmetry certify only b/m
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0373, S33620]
@@ -35,3 +35,4 @@ Calibration. A span with wreath symmetry $\mathrm{Sym}(m)\wr\mathrm{Sym}(\ell)$ 
 
 - 2026-11-22 created in round 52 by line 33.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/38-referee-33.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

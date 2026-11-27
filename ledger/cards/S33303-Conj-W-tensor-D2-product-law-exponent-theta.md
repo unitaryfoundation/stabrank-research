@@ -4,7 +4,7 @@ aliases: [S33303]
 kind: conjecture
 title: product law MW(theta) - chi(W_a (x) D^b_2) >= c a^theta chi(D^b_2) for all 1 <= a <= b
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -35,3 +35,4 @@ A weak multiplicativity statement for the $(1,2)$ part of the third layer, one l
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

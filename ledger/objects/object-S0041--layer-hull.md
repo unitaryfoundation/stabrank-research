@@ -6,7 +6,7 @@ The 33 cards of [[object-S0041]] tagged `layer-hull` (case ignored), by effectiv
 
 ## Proved, not refereed (4)
 
-- [[S2965-comp-zero-support-kernel-refinement-and-hull-swap-check|S2965]] **proved** Capped numerical verification of zero-support kernel refinement, phantom-vacuum degree drop, and hull swap embedding (computation, inherited)
+- [[S2965-comp-zero-support-kernel-refinement-and-hull-swap-check|S2965]] **proved** Capped numerical verification of zero-support kernel refinement, phantom-vacuum degree drop, and hull swap embedding (computation, priority archived, inherited)
 - [[S3146-comp-distance4-hull-quotient-and-rref-degree-drop-audit|S3146]] **proved** Capped computational verification of hull (k-1)-subset swap-class uniqueness, RREF joint incidence bounds, and distance-4 quotient code packing at k = 2, 3, 5, 7 (computation, inherited)
 - [[S3243-comp-even-hull-quotient-code-steiner-triple-bound|S3243]] **proved** Numerical verification of distance-4 even hull quotient code and partial Steiner triple system bound on n = 7..10 (computation, inherited)
 - [[S4146-comp-layer-hull-parity-quotient-code-and-pivot-subflats|S4146]] **proved** Numerical check of layer-hull parity, free-cone vanishing, distance-4 quotient code, sunflower weights, and pivot-pinned outside subflats (computation, inherited)
@@ -18,7 +18,7 @@ The 33 cards of [[object-S0041]] tagged `layer-hull` (case ignored), by effectiv
 - [[S2822-exact-sunflower-weight-law-and-outside-layer-subflats|S2822]] **refereed** Exact Hamming weight law on anchored sunflowers in Dicke layer hulls and 100-percent outside-layer sunflower subflats (theorem, priority high, inherited)
 - [[S2823-disjoint-hull-swap-subcubes-and-outside-layer-subflats|S2823]] **refereed** Disjoint hull-swap subcubes and 100-percent outside-layer swap subflats in Dicke layer hulls (proposition, priority high, inherited)
 - [[S2824-universal-codimension-kplus1-pivot-pinned-outside-subflats|S2824]] **refereed** Universal codimension-(k+1) pivot-pinned outside-layer subflats in Dicke layer hulls and maximal-monomial restriction lemma (theorem, priority high, inherited)
-- [[S3650-shifted-cone-hull-swap-pair-compression|S3650]] **refereed** Shifted-cone hull compression, even vectors of the free cone and of the 1-shift set lie in the hull direction (proposition)
+- [[S3650-shifted-cone-hull-swap-pair-compression|S3650]] **refereed** Shifted-cone hull compression, even vectors of the free cone and of the 1-shift set lie in the hull direction (proposition, priority archived)
 - [[S3899-free-cone-free-layer-bound-on-active-cells|S3899]] **refereed** Free-cone-free layer bound on an active cell under the zero-support kernel cutoff (theorem, inherited)
 - [[S3958-hull-subset-swap-class-uniqueness|S3958]] **refereed** Completions of a (k'-1)-subset in the reduced layer hull form one hull swap class minus the subset (lemma, inherited)
 - [[S3959-variable-support-steiner-degree-drop-bound|S3959]] **refereed** Variable-support Steiner degree-drop bound for the k-layer of an affine flat (theorem, inherited)
@@ -31,10 +31,10 @@ The 33 cards of [[object-S0041]] tagged `layer-hull` (case ignored), by effectiv
 - [[S3966-swap-multiplicity-cap-with-corrected-cutoff|S3966]] **refereed** Swap-multiplicity cap for active cells with the relative-phase cutoff raised by 3(m-1) (theorem, inherited)
 - [[S3967-active-cell-hull-degree-drop-bound-under-the-swap-cap|S3967]] **refereed** Active-cell degree-drop bound on A_T cap Lambda_k and on the in-layer cell hull under the swap cap (theorem, inherited)
 - [[S3968-hull-dimension-cutoff-with-relative-phase-degree-corrected|S3968]] **refereed** Downward-induction hull dimension cutoff with relative-phase degree, raised by 3(m-1) (theorem, inherited)
-- [[S4066-hull-compressed-slicing-with-off-layer-hilbert-term|S4066]] **refereed** Hull-compressed 3-overlap slicing with the off-layer Hilbert term paid (theorem)
+- [[S4066-hull-compressed-slicing-with-off-layer-hilbert-term|S4066]] **refereed** Hull-compressed 3-overlap slicing with the off-layer Hilbert term paid (theorem, priority archived)
 - [[S4101-layer-hull-dimension-active-support-and-block-subflats|S4101]] **refereed** Exact layer-hull dimension d^(2)(A), active-support compression, and block subflats in A or its hull (theorem, priority high)
-- [[S4102-residual-layer-points-lie-in-the-hull-clipped-flat|S4102]] **refereed** Residual layer points lie in the hull-clipped flat (what stands of S2543) (lemma)
-- [[S4142-hull-subflat-kraft-and-single-step-hull-pruning|S4142]] **refereed** Hull-subflat Kraft inequality and single-step downward hull pruning for flats meeting the outside region (theorem, priority high, inherited)
+- [[S4102-residual-layer-points-lie-in-the-hull-clipped-flat|S4102]] **refereed** Residual layer points lie in the hull-clipped flat (what stands of S2543) (lemma, priority archived)
+- [[S4142-hull-subflat-kraft-and-single-step-hull-pruning|S4142]] **refereed** Hull-subflat Kraft inequality and single-step downward hull pruning for flats meeting the outside region (theorem, priority archived, inherited)
 
 ## Refuted: do not state these again (5)
 

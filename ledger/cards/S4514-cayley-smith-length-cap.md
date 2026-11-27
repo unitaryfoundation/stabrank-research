@@ -4,7 +4,7 @@ aliases: [S4514]
 kind: theorem
 title: Cayley Smith-length cap - at depth D the test proves at most 2(D+1)/(D+1-log2 rho), at most 2(n+1) for D >= n
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S4512, S4511]
@@ -40,3 +40,4 @@ Proof: a nonzero $\rho$-minor of a $\pm1$ matrix has $\varpi$-valuation at most 
 - 2026-10-31 created in round 39 by agent L07.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T13.md`): Correct. Hadamard, Markov, $\ell_\mu\le\mu\min(\lvert A\rvert,\lvert B\rvert)$, and both "in particular" numbers rechecked, including $\rho=1$, $D=0$. Add S4511 to `uses` for $\ell_m$. |
 - 2026-10-31 Read with the flag in `attacks/round39-fullsupport/referee-T13.md`: effective depth does not rescue the Cayley test.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S2160]
 kind: theorem
 title: Singleton fibre theorem and universal sub-ray monotonicity on single-flat spans
 status: refereed
-priority: high
+priority: archived
 date: 2026-04-14
 round: attacks/round30-structure
 uses: [S0100]
@@ -43,3 +43,4 @@ Provides two general tools for bounding $a_{\max}(V)$ on single-flat $\mu_4$ sta
 - 2026-10-15 refereed Correct by round 30 route 28 (attacks/round30-structure/28-referee25-general-mu-cells.md Section 1): proof and computational verification audited; extended to arbitrary subflat punctures in S2220 and real M=8 / mu <= 8 in S2221. Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N38.md`): Correct. The second-difference identity gives $B|_{K\times K}=0$, affineness and the $K_0$ factorisation; Lemma 1.1 gives invariance; monotonicity is row restriction. |
 - 2026-10-30 Referee N38: only unsealed Prop 1.2 uses S0423, S0424; no $r$ or Smith bound enters. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

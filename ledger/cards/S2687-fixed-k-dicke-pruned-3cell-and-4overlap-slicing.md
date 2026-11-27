@@ -4,7 +4,7 @@ aliases: [S2687]
 kind: theorem
 title: Fixed-k Dicke pruned 3-cell and 4-overlap layer-slicing reduction combining component collapse and self-puncture
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2683, S2684, S2686, S4123]
 proofs: [attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round35-repair/W3-D-note.md#sec-5]
 referees: [attacks/round36-referee/referee-N68.md]
 superseded_by:
-tags: [dicke, fixed-k, k3, k5, layer-slicing, 3-cell-pruning, component-collapse, outside-layer-vanishing, round31, wave2]
+tags: [Dicke, fixed-k, k3, k5, layer-slicing, 3-cell-pruning, component-collapse, outside-layer-vanishing, round31, wave2]
 statement_sha: f74957c953a5fd5a
 ---
 
@@ -52,3 +52,4 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 - 2026-10-30 Display comes from S3000(3); route 20 cites S0065 only for $h_{A_T}(k)=D_k$, which is S0047; attacks/round36-referee/Y1-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Minor. Clause 1 re-derived directly. Display follows from S3000(3) as in W3-D section 5. The $g_T^H$ sentence needs S4092(2) rerun at threshold $d_4$, $\mu_0=3$, which S4091 permits. |
 - 2026-10-31 Per attacks/round36-referee/referee-N68.md, these are never invoked by the surviving proof and appear only in the invalid route step.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

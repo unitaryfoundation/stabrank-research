@@ -4,7 +4,7 @@ aliases: [S34439]
 kind: theorem
 title: reduction - Q5 (tau_3(l) >= tau_3(l-3) + 5) implies tau_3(l) >= 5l/3 for all l, hence Q-tau, hence R1 in the Sym(3)-invariant-term class at slope 5/9
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33623, S33625, S34433]
@@ -35,3 +35,4 @@ By [[S34433]] the increments are $1$ or $2$ with no two $1$'s in a row; under Q5
 
 - 2026-11-22 created in round 52 by line 58.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/64-referee-58.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

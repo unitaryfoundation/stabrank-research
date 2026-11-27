@@ -4,7 +4,7 @@ aliases: [S34554]
 kind: proposition
 title: the third layer up to a factor 2 is the problem on M - chi_M(n) <= chi(D^n_3) <= 2 chi_M(n), where only the values on |x| = 3 mod 4 are prescribed
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S34132]
@@ -37,3 +37,4 @@ So superlinear, quadratic and cubic growth of $\chi(D^n_3)$ are equivalent to th
 
 - 2026-11-22 created in round 52 by line 62.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/66-referee-62.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

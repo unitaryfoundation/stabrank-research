@@ -4,7 +4,7 @@ aliases: [S32873]
 kind: conjecture
 title: superadditivity up to one - chi(D^(a+b)_2) >= chi(D^a_2) + chi(D^b_2) - 1 for all a, b >= 7
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -33,3 +33,4 @@ With $\chi(D^7_2)\ge5$ ([[S0371]]) it gives slope $\ge\frac47$ ([[S32874]]). The
 
 - 2026-11-21 created in round 52 by line 03.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

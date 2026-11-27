@@ -4,7 +4,7 @@ aliases: [S0750]
 kind: proposition
 title: relaxed layer depth - monotone under restriction, Pascal lift costs only dimension, permutations and averaging do not lower it beyond enlargement
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004, S0100, S0101, S0741]
@@ -36,3 +36,4 @@ Route 07 of round 29, Props 2.2, 3.1, 3.2. (1) is restriction as in [[S0586]]; t
 
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): Reynolds sentence reworded (upper bound on the loss only).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

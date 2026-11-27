@@ -4,7 +4,7 @@ aliases: [S41161]
 kind: theorem
 title: Exact-orthonormal superspace ceiling dim_perp(span(|0^n>, |+^n>)) in [n, n+1], stabilizer-code complement covering floor k, and healing barriers for S40887 and S4580
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S3505, S4541, S4547, S40640, S40887]
@@ -45,3 +45,4 @@ Maps the exact boundaries of elementary superspace healing ([[S40887]], [[S41160
 ## History
 
 - 2026-11-25 created in round 62 by line 20.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

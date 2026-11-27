@@ -4,7 +4,7 @@ aliases: [S37973]
 kind: proposition
 title: narrow versus wide - CZ twists living off block C never break block-C sharing or kills and are never merged by block-C moves; pair-contraction kills need narrow terms; if chi(W_m^(x)3) <= m^(2+eps) every optimal decomposition has mean slice multiplicity at least m^(1/5-eps-o(1)) in every block
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37385, S0318]
@@ -41,3 +41,4 @@ Model: the $(3,3)$ block identity ([[S0318]]) $W_3\otimes W_3=\frac12(u\otimes u
 
 - 2026-11-23 created in round 57 by line 10 (exchange and sharing).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/14-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

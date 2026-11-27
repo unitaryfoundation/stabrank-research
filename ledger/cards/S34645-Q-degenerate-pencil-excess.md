@@ -4,7 +4,7 @@ aliases: [S34645]
 kind: question
 title: DP_l - do the weight-4 Pauli projections of the tau_3 pencil, tensored with a magic qubit, keep excess at least tau_3(l-1) - (l-1); first instance chi_sub(phi tensor C[plane + point]) = 9
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33623, S34430]
@@ -33,3 +33,4 @@ At $\ell=4$ this is $\chi_{\rm sub}(\phi\otimes\mathbb C^4)\ge7$, proved in [[S3
 
 - 2026-11-22 created in round 52 by line 65.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

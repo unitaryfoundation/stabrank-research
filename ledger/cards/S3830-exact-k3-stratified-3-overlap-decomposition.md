@@ -14,7 +14,7 @@ related: [S2726, S3828]
 proofs: [attacks/round31-argon/22-origin-containing-vs-avoiding-dichotomy.md]
 referees: [attacks/round37-referee/referee-R28.md]
 superseded_by:
-tags: [dicke, high-deep-locus, overlap, origin-dichotomy, layer-3, successor]
+tags: [Dicke, high-deep-locus, overlap, origin-dichotomy, layer-3, successor]
 lean:
 statement_sha: e75f2ee612934351
 ---

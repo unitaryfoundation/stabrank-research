@@ -4,7 +4,7 @@ aliases: [S1768]
 kind: conjecture
 title: Conj - for n >= 7 a union of layers with 4-periodic interior has rank equal to its symmetric rank and only symmetric optimal decompositions, so e_min is n-independent and <= 2
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0004, S0100, S1664, S1669]
@@ -31,3 +31,4 @@ Such $t_S$ are exactly the unions of layers in the 6-dimensional span of the 18 
 ## History
 
 - 2026-10-10 created in round 30 by route 08.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

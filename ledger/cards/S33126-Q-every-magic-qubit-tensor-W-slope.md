@@ -4,7 +4,7 @@ aliases: [S33126]
 kind: question
 title: is lim chi(phi tensor W_b)/b > 1/2 for every non-stabilizer qubit state phi? (contains S32893)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -33,3 +33,4 @@ The uniform version of [[S32893]] ($\phi=|0\rangle+2|1\rangle$, which gives $\la
 
 - 2026-11-21 created in round 52 by line 13.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

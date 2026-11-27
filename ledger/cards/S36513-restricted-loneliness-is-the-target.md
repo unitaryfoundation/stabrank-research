@@ -4,7 +4,7 @@ aliases: [S36513]
 kind: proposition
 title: restricted loneliness is the target - the statement that every decomposition of W_a (x) W_b with at most N terms has with probability eta a restricted lonely term of dimension D is equivalent to gamma > N above the S35822 threshold and implies gamma > N/2 whenever eta > N^2 2^(-D)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S35822, S36512]
@@ -14,7 +14,7 @@ related: [S1125, S36093, S36092, S35610, S36514, S36515]
 proofs: [attacks/round55-beyond-linear/02-random-restrictions.md]
 referees: [attacks/round55-beyond-linear/08-referee-02.md]
 superseded_by:
-tags: [barrier, restatement, restriction, second-layer, W-state, norm-based]
+tags: [barrier, restatement, restriction, second-layer, W-state, NORM-BASED]
 lean:
 statement_sha: 14952c29bc9bd89a
 ---
@@ -35,3 +35,4 @@ The mandatory restatement check of round 55 for the random-restriction line, pro
 
 - 2026-11-22 created in round 55 by line 02.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

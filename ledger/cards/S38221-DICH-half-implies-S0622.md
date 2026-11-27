@@ -4,7 +4,7 @@ aliases: [S38221]
 kind: theorem
 title: DICH_1/2 (S38220) implies chi(W_m^(x)3) >= min(m^(5/2), c0 (floor(m/2)-1) m^(1+eps)) and chi(D^n_3) >= n^(2+min(eps,1/2)-o(1)), hence S0622 at k = 3
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37941, S34130]
@@ -39,3 +39,4 @@ Same argument as [[S38097]], which is correct but whose hypothesis [[S38096]] is
 
 - 2026-11-23 created in round 57 by the referee of line 13 (file 17).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S40602]
 kind: lemma
 title: multi-block sign-refined Lemma P (corrects S40402) - if pi_u^B - MST_delta(Y) >= J + 6 then a Pauli with two X-ones in some block fixes u and at least 1319/3367 of N minus u
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S36330, S36780, S37381, S37880]
@@ -34,3 +34,4 @@ Corrected replacement for [[S40402]]. Repairs the boundary case $N\subseteq\{u\}
 ## History
 
 - 2026-11-25 created in round 62 by referee 06 as corrected replacement for S40402.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

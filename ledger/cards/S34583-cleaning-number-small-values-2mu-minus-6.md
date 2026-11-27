@@ -4,7 +4,7 @@ aliases: [S34583]
 kind: theorem
 title: small values of the cleaning number - 5 <= rho(6) <= 6, rho(7) <= 8, rho(8) <= 10, rho(9) <= 13, so rho(mu) <= 2 mu - 6 for 4 <= mu <= 8
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S34343, S34580, S34581, S34582]
@@ -35,3 +35,4 @@ Upper bounds: the doubling bound of [[S34343]](d), valid for $\rho$ by [[S34580]
 
 - 2026-11-22 created in round 52 by line 63.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/70-referee-63.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

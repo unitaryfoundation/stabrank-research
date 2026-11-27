@@ -4,7 +4,7 @@ aliases: [S33230]
 kind: conjecture
 title: Conj weak W-stability, existential form - for some fixed w, decompositions of W_m with all support dimensions > w have excess tending to infinity
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33060]
@@ -37,3 +37,4 @@ Proposed use: set `assumes: [S33230]` on [[S33062]] (S33063 implies S33230, so t
 
 - 2026-11-21 created in round 52 (wave 2) by referee line 23, as a fix for the hypothesis of S33062.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

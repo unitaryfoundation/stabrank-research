@@ -4,7 +4,7 @@ aliases: [S2128]
 kind: proposition
 title: "Fan chains with L >= 2 never attain rank for 0/1 vectors (settles S1063 for L >= 2)"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100, S0920, S1062, S2127]
@@ -39,3 +39,4 @@ Corollary 2.6 of `attacks/round30-structure/23-cell-01-rank.md`. Resolves `S1063
 ## History
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.7): single-strand and two-strand spine fan bounds verified. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

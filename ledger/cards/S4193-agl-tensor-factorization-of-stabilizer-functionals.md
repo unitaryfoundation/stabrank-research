@@ -4,7 +4,7 @@ aliases: [S4193]
 kind: theorem
 title: AGL_k(F_2) x mu_4 tensor normal form of full-support stabilizer functionals and factored-contraction descent
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S1320, S1680, S1681, S1684]
@@ -59,3 +59,4 @@ The odd-$k$ sentence needs only $\mathrm{GL}_k$ and stands as sealed. Proof of c
 - 2026-10-30 created in round 36 by agent Y3 as the successor of S2181.
 - 2026-10-30 Created by Y3 as the successor of S2181. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Correct. Translation law (T) and all three core cases re-derived; six classes confirmed by an orbit count of the 32 phases. Odd-$k$ split, contraction law and slice identity check directly. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

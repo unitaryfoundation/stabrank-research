@@ -4,7 +4,7 @@ aliases: [S4140]
 kind: theorem
 title: Punctured-flat local Sinha-Lovitz bound under a sign guard and sharpened downward cell pruning with the deep clause capped at level 130
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0041, S2240, S2242, S2303, S2781, S2782, S4090, S4262]
@@ -55,3 +55,4 @@ Dependencies: S2780 was never invoked. S2421, S2422 and S2545 are replaced by a 
 - 2026-10-30 attacks/round36-referee/Z7-report.md: successor of S2783.
 - 2026-10-31 Clause 2(a) at $m=2$ uses the $\frac34$ atom bound, now S4262(1); see attacks/round36-referee/Y10-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R33.md`): Minor. Clause 1 with $Z\ge0$ and clause 2 re-derived, including 130/131. Slip: at $m=2$ the note cites S2242(2) when the cell may be empty; a direct $\varpi^3$ count repairs it. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

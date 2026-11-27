@@ -14,7 +14,7 @@ related: [S0319, S38018, S38297, S38980, S40523, S40727, S40963, S40964]
 proofs: [attacks/round62-dicke-beyond-32-25/15-attacking-BJ4-SC-and-directional-diversity.md]
 referees: []
 superseded_by: S41042
-tags: [W-tower, directional, stall, rigidity, multi-block, PBIL, TG, graph-theory, symplectic, non-norm-based, round62]
+tags: [W-tower, directional, stall, rigidity, multi-block, PBIL, TG, graph-theory, symplectic, non-NORM-BASED, round62]
 lean:
 statement_sha: dba4629a8ecc1bf4
 ---

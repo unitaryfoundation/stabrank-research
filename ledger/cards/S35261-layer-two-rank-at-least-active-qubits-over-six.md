@@ -4,7 +4,7 @@ aliases: [S35261]
 kind: proposition
 title: layer-2 support vectors - stabilizer rank is at least one sixth of the active qubits, and bounded-degree support hypergraphs give support at most 2(k(Delta-1)+1) times the rank
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S33171, S35470]
@@ -40,3 +40,4 @@ Use: at layer 2 the active qubits are $O(\chi)$, so only dense vectors can make 
 
 - 2026-11-22 created in round 53 by line 02.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

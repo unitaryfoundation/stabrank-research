@@ -6,27 +6,27 @@ The 16 cards of [[object-S0041]] tagged `symmetry` (case ignored), by effective 
 
 ## Open: conjectures and questions (2)
 
-- [[S1647-Q-young-invariant-rank-attaining-layer-decompositions|S1647]] **open** does every layer admit a rank-attaining decomposition whose pieces are phase-invariant under Young groups with a block of size >= dim - 1 (question)
+- [[S1647-Q-young-invariant-rank-attaining-layer-decompositions|S1647]] **open** does every layer admit a rank-attaining decomposition whose pieces are phase-invariant under Young groups with a block of size >= dim - 1 (question, priority parked)
 - [[S1662-Q-jointly-symmetric-top-class|S1662]] **open** is there k >= 3 and theta < 1 - 2/k such that some rank-attaining decomposition of 1_{Lambda_k} has its negative pieces jointly Sym(Omega)-invariant with |[n] - Omega| <= theta log2 n (question, priority parked)
 
 ## Proved, not refereed (2)
 
-- [[S1646-known-layer-witnesses-young-invariant-pieces|S1646]] **proved** every piece of every known layer witness for n <= 10 is phase-invariant under a Young group with a block of size >= d-1; layer-carrying pieces have sigma >= d-1 (computation, declared refereed)
-- [[S1661-symmetric-dictionary-and-witness-orbits|S1661]] **proved** the 18-ray symmetric dictionary reproduces the unique layer optima; S_n-orbits and joint Young symmetry of the known witness spans for n <= 10 (computation, declared refereed)
+- [[S1646-known-layer-witnesses-young-invariant-pieces|S1646]] **proved** every piece of every known layer witness for n <= 10 is phase-invariant under a Young group with a block of size >= d-1; layer-carrying pieces have sigma >= d-1 (computation, priority archived, declared refereed)
+- [[S1661-symmetric-dictionary-and-witness-orbits|S1661]] **proved** the 18-ray symmetric dictionary reproduces the unique layer optima; S_n-orbits and joint Young symmetry of the known witness spans for n <= 10 (computation, priority archived, declared refereed)
 
 ## Refereed (11)
 
-- [[S0401-pieces-inside-affine-hull-of-support|S0401]] **refereed** pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no) (proposition)
+- [[S0401-pieces-inside-affine-hull-of-support|S0401]] **refereed** pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no) (proposition, priority archived)
 - [[S1640-johnson-slice-bound-swap-classes|S1640]] **refereed** swap classes and the Johnson slice bound - weight-k words of an affine code outside its big swap classes, and the Young-rigidity bound for flats (theorem, priority high)
-- [[S1641-flat-layer-stability-young-blocks|S1641]] **refereed** flat-layer stability - a d-flat with eps binom(d,k) layer points is invariant under a Young group with fewer than 6k^2/eps big blocks carrying a quarter of its layer mass (theorem, priority high)
+- [[S1641-flat-layer-stability-young-blocks|S1641]] **refereed** flat-layer stability - a d-flat with eps binom(d,k) layer points is invariant under a Young group with fewer than 6k^2/eps big blocks carrying a quarter of its layer mass (theorem, priority archived)
 - [[S1643-young-weighted-layer-coverage|S1643]] **refereed** Young-weighted coverage of the layer - sum_l sigma_l D_(k-1)(d_l) >= N/(k/2+1+1/k); pieces with sigma = O(1) need dimension n^(1-1/(k-1)-eps) to beat n^(2+eps) (theorem)
-- [[S1645-young-invariant-subwebs-profile-carries|S1645]] **refereed** Young-invariant sub-webs - their sub-sums, half-sums and carries are profile functions, sums of tensor products of smaller Dicke layers (lemma)
+- [[S1645-young-invariant-subwebs-profile-carries|S1645]] **refereed** Young-invariant sub-webs - their sub-sums, half-sums and carries are profile functions, sums of tensor products of smaller Dicke layers (lemma, priority archived)
 - [[S1664-young-symmetric-stabilizer-states-periodic|S1664]] **refereed** Young-symmetric stabilizer states are 4-periodic in each block weight; their span lies in S_Y of dimension sigma(Y); local/global dichotomy (lemma)
-- [[S1666-junta-exclusion-low-defect-pieces-miss-the-layer|S1666]] **refereed** junta exclusion - for c <= k-1 and n >= k+5c+5 the layer is not a combination of stabilizer states of defect <= c, so every decomposition has a piece of defect >= k (theorem)
-- [[S1668-jointly-symmetric-top-class-forces-near-dimension-rank|S1668]] **refereed** a decomposition of 1_{Lambda_k} whose negative pieces are jointly Young-symmetric has M >= N / D_k(a_N + O_k(sigma log sigma)); cheap top classes are far from symmetric (theorem, priority high)
-- [[S1670-small-orbit-pieces-invisible-to-closure-count|S1670]] **refereed** obstruction - pieces of defect <= c contribute at most D_k(c+1) each (local) or nothing (global) to the 2-adic closure count, so a small-orbit piece in the top class carries no information (proposition)
-- [[S1671-jointly-symmetric-top-class-implies-superquadratic-layer|S1671]] **refereed** a positive answer to S1662 implies chi(D^n_k) >= n^(2+eps) at that layer (S0622), hence the goal (theorem)
-- [[S4223-pauli-symmetric-targets-eigenvector-pieces|S4223]] **refereed** Pauli-symmetric targets - every piece of every rank-attaining decomposition is a P-eigenvector with the sign of the target, so every sub-web is trivially invariant (proposition)
+- [[S1666-junta-exclusion-low-defect-pieces-miss-the-layer|S1666]] **refereed** junta exclusion - for c <= k-1 and n >= k+5c+5 the layer is not a combination of stabilizer states of defect <= c, so every decomposition has a piece of defect >= k (theorem, priority archived)
+- [[S1668-jointly-symmetric-top-class-forces-near-dimension-rank|S1668]] **refereed** a decomposition of 1_{Lambda_k} whose negative pieces are jointly Young-symmetric has M >= N / D_k(a_N + O_k(sigma log sigma)); cheap top classes are far from symmetric (theorem, priority archived)
+- [[S1670-small-orbit-pieces-invisible-to-closure-count|S1670]] **refereed** obstruction - pieces of defect <= c contribute at most D_k(c+1) each (local) or nothing (global) to the 2-adic closure count, so a small-orbit piece in the top class carries no information (proposition, priority archived)
+- [[S1671-jointly-symmetric-top-class-implies-superquadratic-layer|S1671]] **refereed** a positive answer to S1662 implies chi(D^n_k) >= n^(2+eps) at that layer (S0622), hence the goal (theorem, priority archived)
+- [[S4223-pauli-symmetric-targets-eigenvector-pieces|S4223]] **refereed** Pauli-symmetric targets - every piece of every rank-attaining decomposition is a P-eigenvector with the sign of the target, so every sub-web is trivially invariant (proposition, priority archived)
 
 ## Refuted: do not state these again (1)
 

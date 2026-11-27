@@ -4,7 +4,7 @@ aliases: [S33370]
 kind: lemma
 title: stabilizer states of the odd space of a qubits orthogonal to W_a - balanced values on the frame points; counts 56, 926, 33719 non-orthogonal at a = 3, 4, 5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0326]
@@ -33,3 +33,4 @@ Route file Section 1.2 (Lemma 1) and 1.8. The frame points $e_1,\dots,e_a$ are a
 
 - 2026-11-21 created in round 52 (wave 2b) by line 18.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/26-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

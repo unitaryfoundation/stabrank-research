@@ -6,15 +6,15 @@ The 16 cards of [[object-S0041]] tagged `quadric-atoms` (case ignored), by effec
 
 ## Refereed (9)
 
-- [[S3680-leader-pair-linear-parity-lock|S3680]] **refereed** Linear parity lock on leader-pair m-cells at depth e_sh + 2 (theorem, priority high, inherited)
-- [[S3681-leader-pair-shifted-quadric-lock-all-m1|S3681]] **refereed** Shifted-quadric lock on leader-pair m-cells at depth e_sh + 3 for every m_1 (theorem, priority high, inherited)
-- [[S3682-type-2plus2-top-pair-lock-at-depth-esh-plus-3|S3682]] **refereed** Type 2+2 top-pair lock at depth e_sh + 3 (theorem, priority high, inherited)
-- [[S3683-leader-pair-cell-overlap-forcing|S3683]] **refereed** Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank (theorem, priority high, inherited)
-- [[S3685-type-2plus2-delta1-coefficient-bit-lock|S3685]] **refereed** Type 2+2 gap-one secondary lock by the coefficient bit at e_3 >= e_sh + 3 (theorem, inherited)
-- [[S3686-type4-pairing-lock|S3686]] **refereed** Type 4 pairing lock at depth e_sh + 3 (theorem, inherited)
-- [[S3687-type4-ov5-forcing|S3687]] **refereed** Forcing into U or Ov_5 on Type 4 cells of positive quartet rank (theorem, inherited)
-- [[S3689-quadric-locks-fail-at-depth-esh-plus-2|S3689]] **refereed** Quadric locks and forcing fail at depth e_sh + 2 (proposition, inherited)
-- [[S4364-leafwise-affine-leader-pair-lock|S4364]] **refereed** Leafwise affine form of the leader-pair lock on a maximal isotropic foliation (theorem, inherited)
+- [[S3680-leader-pair-linear-parity-lock|S3680]] **refereed** Linear parity lock on leader-pair m-cells at depth e_sh + 2 (theorem, priority archived, inherited)
+- [[S3681-leader-pair-shifted-quadric-lock-all-m1|S3681]] **refereed** Shifted-quadric lock on leader-pair m-cells at depth e_sh + 3 for every m_1 (theorem, priority archived, inherited)
+- [[S3682-type-2plus2-top-pair-lock-at-depth-esh-plus-3|S3682]] **refereed** Type 2+2 top-pair lock at depth e_sh + 3 (theorem, priority archived, inherited)
+- [[S3683-leader-pair-cell-overlap-forcing|S3683]] **refereed** Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank (theorem, priority archived, inherited)
+- [[S3685-type-2plus2-delta1-coefficient-bit-lock|S3685]] **refereed** Type 2+2 gap-one secondary lock by the coefficient bit at e_3 >= e_sh + 3 (theorem, priority archived, inherited)
+- [[S3686-type4-pairing-lock|S3686]] **refereed** Type 4 pairing lock at depth e_sh + 3 (theorem, priority archived, inherited)
+- [[S3687-type4-ov5-forcing|S3687]] **refereed** Forcing into U or Ov_5 on Type 4 cells of positive quartet rank (theorem, priority archived, inherited)
+- [[S3689-quadric-locks-fail-at-depth-esh-plus-2|S3689]] **refereed** Quadric locks and forcing fail at depth e_sh + 2 (proposition, priority archived, inherited)
+- [[S4364-leafwise-affine-leader-pair-lock|S4364]] **refereed** Leafwise affine form of the leader-pair lock on a maximal isotropic foliation (theorem, priority archived, inherited)
 
 ## Refuted: do not state these again (5)
 

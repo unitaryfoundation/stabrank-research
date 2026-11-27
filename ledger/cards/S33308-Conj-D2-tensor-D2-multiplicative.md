@@ -4,7 +4,7 @@ aliases: [S33308]
 kind: conjecture
 title: product law DD - chi(D^a_2 (x) D^b_2) >= c chi(D^a_2) chi(D^b_2) for all a, b >= 2
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -35,3 +35,4 @@ Stabilizer rank is multiplicative up to a constant on products of two second Dic
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

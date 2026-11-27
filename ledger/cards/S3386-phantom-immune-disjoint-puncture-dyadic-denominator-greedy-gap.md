@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
 superseded_by:
-tags: [dicke, weight-k, round32, krypton, disjoint-puncture, dyadic-denominator, greedy-binary-gap, phantom-immunity, parity-hull, kraft-inequality]
+tags: [Dicke, weight-k, round32, krypton, disjoint-puncture, dyadic-denominator, greedy-binary-gap, phantom-immunity, parity-hull, kraft-inequality]
 statement_sha: 13e140ba707c81e1
 ---
 

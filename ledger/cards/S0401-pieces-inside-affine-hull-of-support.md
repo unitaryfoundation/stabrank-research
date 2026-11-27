@@ -4,7 +4,7 @@ aliases: [S0401]
 kind: proposition
 title: pieces of rank-attaining decompositions lie in the affine hull of the support (answers S0149 no)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S4223]
@@ -33,3 +33,4 @@ Route 03 of round 26, Cor 1.3. For every affine hyperplane $\{b\cdot x=c\}\supse
 - 2026-10-05 created and proved in round 26 by route 03.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N90.md`): Correct. Prop 1.1 applied to $Z^b$ for each hyperplane containing $F$, with $b\ne0$; a flat is the intersection of those hyperplanes. Uses only the clause of S0400 that stands. |
 - 2026-10-31 Edge S0400 re-pointed to S4223: only the eigenvector clause is used; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

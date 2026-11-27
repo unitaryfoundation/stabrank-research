@@ -4,7 +4,7 @@ aliases: [S35229]
 kind: lemma
 title: layer-2 essential junk - an even covering term of dimension d has at least 2^(d-4) - 1 points of weight 2 mod 4 (>= 6) above each covered pair; without them d <= 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S34131]
@@ -35,3 +35,4 @@ The layer-2 analogue of [[S34131]]. $A\cap F_\tau=\mathbf 1_\tau+V_\tau$ with $V
 
 - 2026-11-22 created in round 53 by line 01.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/05-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

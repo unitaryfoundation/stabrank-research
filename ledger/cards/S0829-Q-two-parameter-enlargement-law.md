@@ -4,7 +4,7 @@ aliases: [S0829]
 kind: question
 title: Q - two-parameter enlargement law - relaxed exponent C0 n^a M^b with a + 2b < 1 at dimension (nM)^C?
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0741]
@@ -32,3 +32,4 @@ The weakest universal form known to suffice ([[S0830]]): route 01's criterion $a
 
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 checked by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 9): well-formed; Description "is S0634's hypothesis" corrected to "implies".
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

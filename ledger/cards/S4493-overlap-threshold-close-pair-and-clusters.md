@@ -4,7 +4,7 @@ aliases: [S4493]
 kind: theorem
 title: every full-support decomposition of delta_0 has total overlap at least 1 - s 2^(-n), a close pair of rank distance at most 2 log2(2(s-1)), and a merging cluster of at least 1 + (n - log2(2s))/3 terms
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S2300, S2384, S4490]
@@ -49,3 +49,4 @@ Tests: characters, $q=1$. Tower at $n=2$, $q=2$. Norm form, $q=2^c$.
 
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T09.md`): Correct. Gershgorin with $\sum_jc_j=1$ is right; S2384 "In particular" applies, even at $q=s$, since it needs no $r\le K$; cluster size and exponent $4r-6$ rederived; clause 4 follows from injective $X$-part and (0.1). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1347]
 kind: computation
 title: exact F2 flat rank of MOD_3 classes, majority and the ring-cubic zero set for n <= 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S1340]
@@ -33,3 +33,4 @@ Complete anchored search (the least point of the support lies in some flat of an
 
 - 2026-10-10 created in round 29 by route 37.
 - 2026-10-10 refereed Correct by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1347): every entry reproduced by an independent search `scripts/r29_40_rho.py` (meet in the middle over all XORs of $\le2$ flats for $n\le5$; anchored tests at $n=6$, including $\rho_2(\mathrm{maj}_6)\le4$ False and $\le4$ witnesses for $t_{3,0}$ and the ring; logs `attacks/round29-depth/logs/r29_40_rho*.log`). Orbit counts 68/348 agree with route 37's. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

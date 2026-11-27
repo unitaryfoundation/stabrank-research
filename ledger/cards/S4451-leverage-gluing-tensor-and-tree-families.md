@@ -4,7 +4,7 @@ aliases: [S4451]
 kind: theorem
 title: Peak-to-average is additive across a glue and multiplicative across a tensor; tree families with eta = 1/2 have B = 3s - 2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -43,3 +43,4 @@ This is a mechanism that is not uncertainty and not near-orthogonality by rank: 
 
 - 2026-10-31 created in round 39 by agent L01.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T01.md`): Minor. Last sentence of clause 3 was false as first written, since rank 2 does not force $\eta=\frac12$; repaired before sealing to $\eta_f=\frac12$. Clauses 1, 2 and the $\eta_f$ formula are proved.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

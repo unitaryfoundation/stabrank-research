@@ -4,7 +4,7 @@ aliases: [S1364]
 kind: proposition
 title: the counting lemma of the certificate barrier fails 2-adically - the all-ones state is (1+i)^m-orthogonal to all but a 2^(-Omega(n^2)) fraction of stabilizer states
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100]
@@ -39,3 +39,4 @@ Precise meaning (referee, route 39). A mod-$\varpi^m$ analogue of Lemma 1 must b
 
 - 2026-10-10 created in round 29 by route 38.
 - 2026-10-10 refereed Correct by round 29 route 39 (`attacks/round29-depth/39-referee-38.md` §S1364: Gauss sum $|\Sigma|^2\in\{0,2^{d+\rho}\}$ re-derived, and checked exactly for every $\mathbb Z_4$ quadratic form on $\mathbb F_2^d$, $d\le4$, by `scripts/r29_39_gauss.py sums 4`; the count and the constant $\sqrt2-1$ re-derived; exact fractions computed). Description: paragraph on the precise meaning and the sharp count added. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

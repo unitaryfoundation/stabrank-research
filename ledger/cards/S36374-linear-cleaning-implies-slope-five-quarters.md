@@ -4,7 +4,7 @@ aliases: [S36374]
 kind: theorem
 title: reduction - linear cleaning of top terms (S36373) implies gamma(a,b) >= a + b + min(a,b)/2 - O(sqrt(m log m)), hence chi(D^n_2) >= 5n/4 - o(n) (S36375)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0030, S0301, S0320, S35821, S36170, S36240]
@@ -37,3 +37,4 @@ Minimal-counterexample induction with potential $\Phi=a+b+\frac12\min(a,b)-C$ an
 
 - 2026-11-22 created in round 54 (wave 3) by line 18.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/20-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

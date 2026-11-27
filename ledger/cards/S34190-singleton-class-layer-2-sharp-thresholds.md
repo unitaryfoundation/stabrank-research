@@ -4,7 +4,7 @@ aliases: [S34190]
 kind: theorem
 title: singleton-class layer 2 with the sharp degree bound - h_2(n) >= n for even n >= 6, >= n + 1 for odd n >= 7, h_3(n) >= n for even n >= 8; h_2(4) = 3, h_2(5) = 5
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33890, S33892]
@@ -35,3 +35,4 @@ Extends the range of [[S33893]] (even $n\ge8$, odd $n\ge9$, layer 3 even $n\ge10
 
 - 2026-11-22 created in round 52 by referee line 50 (review of line 42), as a sharpening of S33893.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

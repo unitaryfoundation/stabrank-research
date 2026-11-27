@@ -4,7 +4,7 @@ aliases: [S2728]
 kind: computation
 status: proved
 priority: normal
-tags: [dicke, computation, origin-dichotomy, coset-partition, matching-bound, even-swap-annihilation]
+tags: [Dicke, computation, origin-dichotomy, coset-partition, matching-bound, even-swap-annihilation]
 uses: [S1640, S2560, S2561, S2562, S2604, S2605, S2720, S2721, S2722, S2725, S2700, S3825, S3826, S3828]
 related: [S2569, S2606, S2724, S2726, S2727]
 created: 2026-10-22

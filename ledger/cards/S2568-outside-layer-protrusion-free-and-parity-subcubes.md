@@ -4,7 +4,7 @@ kind: proposition
 status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: normal
-tags: [dicke, affine-flats, outside-layer-protrusion, free-subcube, parity-subcube, intersection-flat]
+tags: [Dicke, affine-flats, outside-layer-protrusion, free-subcube, parity-subcube, intersection-flat]
 uses: [S2560]
 related: [S2561, S2562, S2567, S4113]
 created: 2026-10-22

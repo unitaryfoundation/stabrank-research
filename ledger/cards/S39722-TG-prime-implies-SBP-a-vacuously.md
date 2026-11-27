@@ -4,7 +4,7 @@ aliases: [S39722]
 kind: theorem
 title: reduction - TG-prime with constants (delta, eps'', m0'') implies SBP_a (S39444) with (a, delta, eps) for every a >= 0 and 0 < eps < eps'', vacuously, with m0 = max(m0'', ceil((1+delta)^(1/(eps''-eps))))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004]
@@ -41,3 +41,4 @@ With [[S39446]] (SBP$_a\wedge$AND$_A\Rightarrow$TG$'$ for $A>2+a+\epsilon$) and 
 
 - 2026-11-23 created in round 60 by referee 10 (refereeing line 05).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/12-referee-referee-cards.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

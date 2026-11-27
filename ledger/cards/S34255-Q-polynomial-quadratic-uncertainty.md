@@ -4,7 +4,7 @@ aliases: [S34255]
 kind: question
 title: Q - polynomial quadratic uncertainty - does every nonzero combination of k stabilizer states on a common flat vanish on at most a 1 - k^(-C) fraction of it
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001]
@@ -38,3 +38,4 @@ Why it matters. (1) A yes implies $\operatorname{fs}(|0^n\rangle)\ge2^{n/C}$ for
 - 2026-11-22 created in round 52 by line 52.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
 - 2026-11-22 note (`attacks/round52-first-rungs/74-pg-goal-chain.md`, Section 2): applied to $f=\delta_0$ on $\mathbb F_2^D$, a yes with constant $C$ gives $Q(D)\ge2^{D/C}$ for the full-support rank of a point ([[S4522]]); the best known is $Q(n)=\Omega(n^2/\log n)$, and the best known uncertainty is $1-\theta^*_k\ge2^{-12\sqrt{k\log_2(2k)}}$ ([[S2303]](2)). So this question is at least as hard as an exponential lower bound on $Q$.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S1062]
 kind: computation
 title: 0/1 vectors of quarter chains and of fans with doubly non-flat leaves - edge count verified; full-depth fan vectors not excluded by any local count (M = 6, 10, 22)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0920, S0924, S1060, S1061]
@@ -35,3 +35,4 @@ Exact $e^{\min}(V,t)$ by Smith forms (`r29_02_chain.emin_list` through `r29_16_z
 
 - 2026-10-10 created in round 29 by route 23.
 - 2026-10-10 refereed Correct after fixes by round 29 route 30 (`attacks/round29-depth/30-referee-23.md` Section 3): $M=6,10$ runs reproduced with independent exact code (`scripts/r29_30_run.py`, `scripts/r29_30_adapt.py`), the $M=22$ log read. Fixes before first build: the Statement names the instances (old text in the referee file, Section 7; it read "$a_{\max}=2L+2$" as a property of all quarter chains, and the not-excluded clause did not cover $(1,1)$, $(1,2)$); $(1,2)$ has one span with $a_{\max}=2$; Description: enumeration caveat; `uses` + S0101; scripts in `proofs`. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3871]
 kind: lemma
 title: two-term collapse of a leader pair on each phase atom, with exact valuations
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3870]
@@ -36,3 +36,4 @@ Proof. $\tau_{l_2}(x)=\zeta\tau_{l_1}(x)$ on $Q_{12}(\zeta)$ gives the identity.
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3001(1), first sentence.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Correct. $\tau_{l_2}=\zeta\tau_{l_1}$ on the atom. With $s=u_1+\zeta_{12}u_2$, $v(s)\ge3$, the valuations of $\pm i-1$ and $-2$ give all three claims. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

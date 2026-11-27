@@ -4,7 +4,7 @@ aliases: [S37421]
 kind: theorem
 title: second-layer milestone with every eps below 1/7 - gamma(m,m) at least m^(1+eps) and chi(D^n_2) at least n^(1+eps), by linear ball growth from the single-centre gap law, without Theorem M
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S37420, S36780, S36660, S35821, S36372, S0030, S0320, S37021]
@@ -35,3 +35,4 @@ The statement of the milestone S1125 with exponent $\frac17$ (S37303 gives $\bet
 
 - 2026-11-23 created in round 56 by referee A of line 02 (file 05).
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

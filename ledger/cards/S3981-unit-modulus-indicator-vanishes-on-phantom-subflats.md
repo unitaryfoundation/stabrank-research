@@ -14,7 +14,7 @@ related: [S3164, S2622]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-51]
 referees: [attacks/round36-referee/referee-N95.md]
 superseded_by:
-tags: [round35, dicke, unit-modulus-indicator, phantom-immunity]
+tags: [round35, Dicke, unit-modulus-indicator, phantom-immunity]
 lean:
 statement_sha: 15926445af99f0d2
 ---

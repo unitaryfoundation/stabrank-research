@@ -4,7 +4,7 @@ aliases: [S3703]
 kind: lemma
 title: Sub-sunflower full-support law for an affine flat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3360]
@@ -14,7 +14,7 @@ related: [S3362, S3704, S3705, S3120]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-4, attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-21]
 referees: [attacks/round36-referee/referee-N44.md]
 superseded_by:
-tags: [round35, dicke, sunflower, full-support-law]
+tags: [round35, Dicke, sunflower, full-support-law]
 lean:
 statement_sha: 6ed1b78b47e1dbe3
 ---
@@ -37,3 +37,4 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 4, resting on the weig
 
 - 2026-10-30 created in round 35 by agent succ-07.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N44.md`): Correct. Odd sums of the $x_i$, injectivity of $\tilde\iota$ and S3360(1) give every clause; $p\ge2$ from S3360 forces $k>r$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

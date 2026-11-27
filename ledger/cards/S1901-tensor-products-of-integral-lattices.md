@@ -4,7 +4,7 @@ aliases: [S1901]
 kind: lemma
 title: integral lattices tensor - L of a tensor product is the tensor product of the L_V_i, relative exponents add, dimensions multiply
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0710, S0821]
@@ -33,3 +33,4 @@ Proof: $L_{V_i}$ is saturated in $R^{N_i}$, so (over the DVR $R$) it is a direct
 - 2026-10-10 created in round 30 by route 15.
 - 2026-10-10 refereed Correct by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Section 2): saturation gives a direct summand over the PID $R$, only $L_1\otimes L_2$ meets $V_1\otimes V_2$, induction on $j$; the only stabilizer-lattice fact used is the inclusion $L_S(V'_1)\otimes_RL_S(V'_2)\subseteq L_S(V'_1\otimes V'_2)$ (products of unit-entry stabilizer states), and the reverse inclusion, which can fail, is not needed. Multiplicity of a product basis and $L_{\otimes B_i}=\otimes L_{B_i}$ checked. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N51.md`): Correct. Saturation over the DVR gives direct summands, so $(V_1\otimes V_2)\cap R^{N_1N_2}=L_1\otimes L_2$; elementary tensors and $s\otimes s'$ give the exponent sum; multiplicity is pointwise $\prod_i\lvert T_i(x_i)\rvert$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

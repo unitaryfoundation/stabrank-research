@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-61]
 referees: []
-tags: [dicke, fixed-k, zero-crosstalk, sunflower-collapse, disjoint-pair-slicing, third-layer, fifth-layer, seventh-layer, round31]
+tags: [Dicke, fixed-k, zero-crosstalk, sunflower-collapse, disjoint-pair-slicing, third-layer, fifth-layer, seventh-layer, round31]
 superseded_by: S3957
 statement_sha: 125be3f7c9cdf3a5
 ---

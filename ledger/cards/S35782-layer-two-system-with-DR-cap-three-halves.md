@@ -4,7 +4,7 @@ aliases: [S35782]
 kind: proposition
 title: with the dichotomy-restriction inequality the layer-2 system is still capped at 3n/2 + O(log n) - add the n halves to the separating-flat cap
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S35780, S35781]
@@ -35,3 +35,4 @@ On a flat $W\subseteq\mathrm{Even}$ of dimension $\ge1$ the halves $H_i$ with $x
 
 - 2026-11-22 created in round 54 by line 01.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/08-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

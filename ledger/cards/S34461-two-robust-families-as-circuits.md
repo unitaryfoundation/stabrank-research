@@ -4,7 +4,7 @@ aliases: [S34461]
 kind: lemma
 title: linear-algebra form of 2-robustness - avoidable coordinates, two decompositions with different shared coefficients, excess one iff a circuit through an optimal decomposition
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33862]
@@ -36,3 +36,4 @@ Line 59, Lemma 4. (b) takes the affine combination of the two representations th
 
 - 2026-11-22 created in round 52 by line 59; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/67-referee-59.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

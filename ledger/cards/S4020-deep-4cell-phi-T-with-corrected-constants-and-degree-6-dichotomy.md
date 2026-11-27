@@ -4,7 +4,7 @@ aliases: [S4020]
 kind: theorem
 title: Deep 4-cell Phi_T with corrected constants and degree 6 or 5 dichotomy on hull subflats
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4010, S4019]
@@ -48,3 +48,4 @@ Branch B of this card is what S3383(4) needs, and it supplies the "$\le5$" which
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3203 clause 2.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N22.md`): Correct. All constants of $\Phi_T$ recomputed by case, with small numeric checks; (B) bits verified; the second linear lock at $\delta\ge2$ re-derived, giving degree 5. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

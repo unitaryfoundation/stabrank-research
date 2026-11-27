@@ -4,7 +4,7 @@ aliases: [S3672]
 kind: theorem
 title: Ambient rank-one piece and codimension-3 drop on deep Type 2+1+1 and coupled Type 2+2 branches
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2940, S3321, S3662, S3666, S3668, S3660, S3665]
@@ -47,3 +47,4 @@ Proof: the three parity conditions are affine-linear on $A_T$ and $A_{T,a(b)} \s
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3334 and of S3329 clause 1.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Minor. Clauses 1, 2, 4 immediate. Clause 3 needs S3321(3) for S3660 branches, but sealed S3321 indexes branches by refuted S3320. Note section 2 proves it for S3660 branches; I rechecked that proof. |
 - 2026-10-31 Per attacks/round36-referee/referee-N73.md, the sealed text names these cards, which are now reached only through S3662 and S3668.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

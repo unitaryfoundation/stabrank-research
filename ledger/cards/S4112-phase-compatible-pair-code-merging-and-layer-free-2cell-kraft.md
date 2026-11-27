@@ -4,7 +4,7 @@ aliases: [S4112]
 kind: theorem
 title: Code merging of a phase-compatible flat pair and the quarter Kraft bound on a layer-free pure 2-cell
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0041]
@@ -14,7 +14,7 @@ related: [S2566, S2241, S2242, S2565, S2567]
 proofs: [attacks/round31-argon/14-extremal-flats-krawtchouk-fanout.md, attacks/round36-referee/referee-N04.md]
 referees: [attacks/round37-referee/referee-R32.md]
 superseded_by:
-tags: [dicke, code-merging, 2-cell-kraft, phase-collision, successor]
+tags: [Dicke, code-merging, 2-cell-kraft, phase-collision, successor]
 lean:
 statement_sha: 6de2e38f4fb2df59
 ---
@@ -55,3 +55,4 @@ The route's deep version is not sealed here: it has a point of $C_{\{l_1,l_2\}}^
 - 2026-10-30 created in round 36 by agent Z4 as successor of S2566.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: successor of S2566.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Correct. Overlap count gives a code of dimension $2^t$, $Z^h$ gives the support, a level set of density $\le\frac34$ gives Kraft $\frac14$ and the codimension, clause 3 is counting. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S34104]
 kind: conjecture
 title: TD* - if every optimal decomposition of D^(m+1)_3 is strongly eps m-diverse (no Pauli with nonzero X-part stabilizes more than eps m terms), then chi(D^(m+1)_3) >= chi(D^m_3) + eps m
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004]
@@ -39,3 +39,4 @@ Barriers. The scaled odd-Hamming system ([[S33951]]) satisfies every linear cons
 
 - 2026-11-22 created in round 52 by line 46.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

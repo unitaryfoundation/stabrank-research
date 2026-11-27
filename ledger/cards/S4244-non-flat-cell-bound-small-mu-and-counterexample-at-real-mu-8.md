@@ -4,7 +4,7 @@ aliases: [S4244]
 kind: theorem
 title: Non-flat cell bound L2 at mu <= 5 with mu_4 phases and mu <= 7 with real ratios, false at real mu = 8
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0100, S2100, S2101]
@@ -46,3 +46,4 @@ Proof. (1) $\epsilon_T(V)\le\epsilon_T\le s(\rho_T)$ by [[S2100]](ii), and $\rho
 - 2026-10-31 created in round 36 by agent Y8 as successor of S2108.
 - 2026-10-31 Created as successor of S2108: small-$\mu$ cases plus the explicit real $\mu=8$ counterexample; attacks/round36-referee/Y8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N115.md`): Correct. Clause 1 is value arithmetic on S2100(ii). Clause 2: every identity of the $n=6$ example recomputed; hypotheses met; $\epsilon_T(V)\ge8$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

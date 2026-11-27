@@ -4,7 +4,7 @@ aliases: [S2765]
 kind: proposition
 title: "Disjoint even-swap coset union and quadratic outside-layer amplification into Lambda_{k+2}"
 status: refereed
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S2760, S2761, S2762, S2764]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N09.md]
-tags: [dicke, even-swap-coset, outside-layer-protrusion, coset-partition, quadratic-amplification]
+tags: [Dicke, even-swap-coset, outside-layer-protrusion, coset-partition, quadratic-amplification]
 statement_sha: c7f0581d599ebabd
 ---
 
@@ -41,3 +41,4 @@ Proved in `attacks/round31-argon/24-swap-pair-subcube-protrusion.md` (Section 5,
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N09.md`): Correct. Coset partition, ratio monotonicity at $r=k$, the $m=1$ case and the $s\ge2k$ tail all check by hand. |
 - 2026-10-30 attacks/round36-referee/Z4-report.md: the proof uses the coset counts of S2568(2), which stand on a general flat as S4113(2).
 - 2026-10-30 N09 uses correction: S0001, S1640, S2140 are never invoked; attacks/round36-referee/Z6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

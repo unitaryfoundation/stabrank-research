@@ -15,7 +15,7 @@ concludes: []
 related: [S0351, S0622, S2108, S2149, S4156]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-31, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, punctured-cell, codimension-1-immunity, sunflower-subflat, affine-hull, round31]
+tags: [Dicke, punctured-cell, codimension-1-immunity, sunflower-subflat, affine-hull, round31]
 superseded_by: S4156
 statement_sha: 53d0b0c7bc53590c
 ---

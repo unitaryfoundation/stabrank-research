@@ -14,7 +14,7 @@ related: [S2380, S3785, S1482, S1485, S2160]
 proofs: [attacks/round31-argon/05-qup2-warning-sigma-clustering.md, attacks/round36-referee/referee-N79.md]
 referees: [attacks/round36-referee/referee-N118.md]
 superseded_by:
-tags: [quadratic-phases, full-support, weyl-operators, pauli-postselection, qup2, round36]
+tags: [quadratic-phases, full-support, weyl-operators, Pauli-postselection, qup2, round36]
 lean:
 statement_sha: 5223ee090d4e5438
 ---

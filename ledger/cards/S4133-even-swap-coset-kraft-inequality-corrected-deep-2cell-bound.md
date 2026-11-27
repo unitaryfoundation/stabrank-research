@@ -14,7 +14,7 @@ related: [S2762, S2421, S2566, S2568, S2766, S4134]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round36-referee/referee-N09.md]
 referees: [attacks/round36-referee/referee-N46.md]
 superseded_by:
-tags: [round36, dicke, kraft-inequality, even-swap-coset, column-class-splitting, reed-muller, venn-cell]
+tags: [round36, Dicke, kraft-inequality, even-swap-coset, column-class-splitting, reed-muller, venn-cell]
 lean:
 statement_sha: a390e9924bd84c64
 ---

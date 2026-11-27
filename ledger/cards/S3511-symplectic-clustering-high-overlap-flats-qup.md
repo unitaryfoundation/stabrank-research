@@ -5,7 +5,7 @@ kind: proposition
 status: refuted
 referees: []
 priority: normal
-tags: [dicke, stabilizer-rank, qup, outside-protrusion, symplectic]
+tags: [Dicke, stabilizer-rank, qup, outside-protrusion, symplectic]
 uses: [S2303, S2324, S3508, S3510]
 related: [S2240, S2241, S2545, S0001, S3741, S3742]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]

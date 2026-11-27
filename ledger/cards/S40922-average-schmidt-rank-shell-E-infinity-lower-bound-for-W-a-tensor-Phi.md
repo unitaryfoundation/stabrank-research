@@ -4,7 +4,7 @@ aliases: [S40922]
 kind: theorem
 title: average-Schmidt-rank shell-E_infinity lower bound for W_a tensor Phi with exponent -3/5 on average Schmidt rank (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S33590, S37385, S39561, S40484, S40921]
@@ -42,3 +42,4 @@ Proof idea: applying $\Pi_{O_A}\otimes I_R$ does not increase $\mathrm{SR}_{A|R}
 ## History
 
 - 2026-11-25 created in round 62 by line 14 (wave 3).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

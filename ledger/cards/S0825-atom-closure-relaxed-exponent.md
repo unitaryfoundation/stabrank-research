@@ -4,7 +4,7 @@ aliases: [S0825]
 kind: theorem
 title: atom closure - L_V sits in the R-span of the atom indicators, so integral atoms give relaxed exponent 0 at dimension #atoms
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0541, S0741, S0820]
@@ -33,3 +33,4 @@ Vectors of $V$ are functions of the signature, hence atom-constant, and integral
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 refereed Correct after fixes by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 6). Statement corrected before first build: "(classes of equal nonzero signature, [[S0500]])" replaced by "(level sets of the nonzero signature of a basis, [[S0541]])", since S0500's atoms are classes up to a common $\mu_4$ factor, on which vectors of $V$ need not be constant; `uses` S0500 replaced by S0541; overlap with S0714, S0690 recorded. Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Correct. Atom-constancy and the free-atom identity are direct; $V^{\rm at}$ is stabilizer-spanned by flat atoms and the $\mathbf 1_C$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S2485]
 kind: theorem
 title: Punctured-cell density and Kraft thresholds for S2108 at mu = 6 and real mu = 8
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0100, S2100, S2162, S2260, S2262, S2481, S3801, S4192, S4241]
@@ -14,7 +14,7 @@ related: [S1908, S2108, S2220, S2483, S2488, S4243]
 proofs: [attacks/round31-argon/10-punctured-cell-l2-kraft.md]
 referees: [attacks/round35-repair/referee-R03.md]
 superseded_by:
-tags: [cells, punctured-flat, S2108, mu6, mu8, dual-residue, kraft-inequality, round31]
+tags: [cells, punctured-flat, S2108, mu6, mu-8, dual-residue, kraft-inequality, round31]
 statement_sha: 4d5fb88fc1bbcca1
 ---
 
@@ -49,3 +49,4 @@ Combines `S2484` with exhaustive dual residue classifications at the two frontie
 - 2026-10-30 attacks/round35-repair/W2-B-report.md: needs only $c^*_l\ge2$ and the set identity; rank is its own hypothesis (R03).
 - 2026-10-30 Needs restriction to the subset $\Omega'_T$, which S4192(1) states; S2165 stated flats only. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 (1) uses the $M=5$ dual reduction, kept; (2) rests on S2162 alone, S2221 is never invoked in the proof; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

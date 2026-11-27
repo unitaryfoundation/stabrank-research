@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: []
-tags: [dicke, fixed-k, k3, k5, k7, superquadratic-reduction, recursive-hub-tree, ov5-jump, round31]
+tags: [Dicke, fixed-k, k3, k5, k7, superquadratic-reduction, recursive-hub-tree, ov5-jump, round31]
 superseded_by: S3891
 statement_sha: c17912020a0fb831
 ---

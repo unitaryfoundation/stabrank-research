@@ -4,10 +4,10 @@ title: High-Triple Hub Kraft Subcriticality and Ov_5 Density Forcing
 kind: theorem
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N68.md]
-priority: high
+priority: archived
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, general-k, ambient-subflat, triple-hub, kraft-inequality, ov5-forcing]
+tags: [Dicke, general-k, ambient-subflat, triple-hub, kraft-inequality, ov5-forcing]
 uses: [S2940]
 related: [S0622, S2107, S3103, S3105, S3093, S3266, S3267]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
@@ -37,3 +37,4 @@ For $i \ne j$, $S \cup \{l^{(i)}, l^{(j)}\}$ is a 5-element subset of $H_{\mathr
 - 2026-10-30 attacks/round35-repair/W2-H-report.md: S3093 entry dropped; proof is pairwise intersection plus Kraft, route cites S3093 only as a tool being lifted; other entries stay.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Minor. Sealed excess bounds differ from the route's display, which is false; they hold by a two-line count. Sealed $d_0\ge d_3^*-1$, $c_{\min}$ are right. $\mathrm{mult}$ is undefined but has one natural reading. |
 - 2026-10-31 Per attacks/round36-referee/referee-N68.md, S3260 is never invoked; the bound $c_j\ge c_{\min}$ rests on a definition in S3267, whose handling is left open.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

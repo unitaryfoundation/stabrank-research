@@ -4,7 +4,7 @@ aliases: [S33928]
 kind: theorem
 title: reduction - NC3 (no Clifford triple with M_3 - a M_1 - b M_2 = h f^T) implies tau_3(3) = 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34071]
@@ -35,3 +35,4 @@ $5\le\tau_3(3)\le6$ by [[S33623]] and the referee sharpening $\tau_3(\ell)\ge\el
 
 - 2026-11-22 created in round 52 by line 43.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/48-referee-43.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

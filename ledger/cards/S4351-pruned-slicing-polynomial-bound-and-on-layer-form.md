@@ -4,7 +4,7 @@ aliases: [S4351]
 kind: theorem
 title: Pruned slicing for the shifted web - quartic bound when O is empty, on-layer form, and the empty-top case
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S0047, S3621, S3920, S4342, S4343]
@@ -52,3 +52,4 @@ This proves no lower bound by itself: no card gives $\mathcal{O} = \emptyset$ fo
 
 - 2026-10-31 created in round 38 by agent P04, successor of S3335.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q07.md`): Correct. Clause 1 is S4343 at $h_{\mathcal{O}} = 0$; the identity $4\binom{m}{3} + 8\binom{m}{4} = \frac{1}{3}m(m-1)^2(m-2)$ checks. Clause 2 is S3621(2). Clause 3: S3920(a) forces $d = 0$, so all atoms are clean and $E = U$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

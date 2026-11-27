@@ -4,7 +4,7 @@ title: Pure-CZ simultaneous full-support reduction theorem with isotropic dichot
 kind: theorem
 status: deprecated
 priority: high
-tags: [dicke, clifford, stabilizer-rank, walsh-hadamard, full-support]
+tags: [Dicke, Clifford, stabilizer-rank, walsh-hadamard, full-support]
 uses: [S2320, S2322, S3500]
 related: [S2323, S2545, S0001, S0004]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]

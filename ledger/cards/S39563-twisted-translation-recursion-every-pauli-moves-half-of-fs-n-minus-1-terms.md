@@ -4,7 +4,7 @@ aliases: [S39563]
 kind: lemma
 title: twisted-translation recursion - for every decomposition of delta_0 and every twisted translation P, fs(n-1) <= |moved| + |moved with twist outside {0, lambda}|; every Pauli with nonzero X-part moves at least fs(n-1)/2 terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0039]
@@ -39,3 +39,4 @@ The coefficient-free, recursive counterpart of [[S4454]](3) ($|M|\log_2(4|M|)\ge
 
 - 2026-11-23 created in round 60 by line 05.
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/10-referee-05.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

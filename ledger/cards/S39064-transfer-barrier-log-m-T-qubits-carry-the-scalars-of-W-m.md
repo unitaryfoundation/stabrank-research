@@ -14,7 +14,7 @@ related: [S39063, S0006, S0023, S38190]
 proofs: [attacks/round59-bk-star/12-large-m-scalars.md]
 referees: [attacks/round59-bk-star/15-referee-12.md]
 superseded_by:
-tags: [barrier, T-state, fidelity, extent, circularity, norm-based]
+tags: [barrier, T-state, fidelity, extent, circularity, NORM-BASED]
 lean:
 statement_sha: 5ada889d5f4d9eee
 ---

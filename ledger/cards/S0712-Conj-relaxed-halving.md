@@ -4,7 +4,7 @@ aliases: [S0712]
 kind: conjecture
 title: Conj - relaxed halving Rel(c,C,theta) holds for some c > 0, C and theta < 1/2
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0710]
@@ -35,3 +35,4 @@ The surviving form of the halving/gap candidates of round 29 route 05 after rout
 
 - 2026-10-10 created in round 29 by route 05.
 - 2026-10-10 checked by round 29 route 13 (`attacks/round29-depth/13-referee-05.md` Section 6): well-formed conjecture; the equivalence with the one-shot enlargement law for $\theta>0$ (and only the one direction at $\theta=0$) confirmed. Status unchanged (stated).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3741]
 kind: lemma
 title: Overlap of two full-support quadratic phases is 0 or 2^(-r/2) with r the rank of the form difference
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: []
@@ -36,3 +36,4 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3741.
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3511.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R04.md`): Correct. Coset sum and $\lvert G\rvert^2=2^r$ recomputed line by line, including nonzero $a_j(0)$; $r=0$ and an $n=1$ case checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S33594]
 kind: proposition
 title: product ranks of small W products - P_0 = gamma at (3,3), (3,4), (4,4), (3,5), (3,6) and in the rows a <= 2; P_0(4,5), P_0(4,6) in {5,6}; 5 <= P_0(5,5) <= 8
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0301, S0317, S0318, S0319, S0321, S0372, S0323, S0324, S33590]
@@ -33,3 +33,4 @@ Line 32, Proposition 6. Upper bounds by explicit product decompositions: pairing
 
 - 2026-11-22 created in round 52 (wave 3) by line 32.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/37-referee-32.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -12,7 +12,7 @@ round: attacks/round31-argon
 uses: [S2142, S2303, S2820, S2824]
 related: [S0023, S0045, S0338, S0351, S2149, S2826, S4142]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, layer-hull, kraft-inequality, downward-induction, sinha-lovitz, outside-layer-vanishing]
+tags: [Dicke, layer-hull, kraft-inequality, downward-induction, sinha-lovitz, outside-layer-vanishing]
 superseded_by: S4142
 statement_sha: 46cf3803c0217d54
 ---

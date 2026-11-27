@@ -4,7 +4,7 @@ aliases: [S36373]
 kind: conjecture
 title: Conj LC - linear cleaning of top terms - a term whose faces in B are cleaned by smaller states with no block-directed Pauli fixing it and two cleaners needs at least kappa p cleaners, some kappa > 25
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001]
@@ -35,3 +35,4 @@ A local statement (one top term and its cleaners; no target, no optimality, any 
 
 - 2026-11-22 created in round 54 (wave 3) by line 18.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

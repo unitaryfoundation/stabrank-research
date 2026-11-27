@@ -4,7 +4,7 @@ aliases: [S3722]
 kind: lemma
 title: every sub-sum of a rank-attaining decomposition attains its own rank, so no global phantom cluster exists
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001]
@@ -35,3 +35,4 @@ Successor of clause (1) of [[S3521]], which is true. The proof is subadditivity 
 
 - 2026-10-30 created in round 35 by agent succ-14.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R11.md`): Correct. Subadditivity: a shorter decomposition of the sub-sum plus the terms outside $P$ beats $M$. The "in particular" follows from $\chi(0)=0$, or directly by dropping $P$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

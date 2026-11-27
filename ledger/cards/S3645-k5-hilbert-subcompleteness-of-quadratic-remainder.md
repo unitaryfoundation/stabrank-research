@@ -4,7 +4,7 @@ aliases: [S3645]
 kind: conjecture
 title: Hilbert subcompleteness of the quadratic-budget ambient-pruned remainder at k = 5
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2240, S2940, S3640, S3644]
@@ -14,7 +14,7 @@ related: [S3286, S3646, S0045, S3106]
 proofs: []
 referees: []
 superseded_by:
-tags: [conjecture, dicke-layer, k-5, leader-pair]
+tags: [conjecture, dicke-layer, k5, leader-pair]
 lean:
 statement_sha: f6b8f0a817b8503b
 ---
@@ -37,3 +37,4 @@ Stated in `attacks/round35-repair/succ-0203-note.md`, section 4. No evidence in 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203, as the hypothesis of S3646, replacing the hypothesis of S3286 at $k=5$.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

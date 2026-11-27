@@ -14,7 +14,7 @@ related: [S0131, S1908, S2107, S4243]
 proofs: [attacks/round30-structure/28-referee25-general-mu-cells.md]
 referees: [attacks/round31-argon/15-referee-round30-waves22-31.md]
 superseded_by: S4243
-tags: [single-flat, cell-closure, real-stabilizer, smith-normal-form, M-8, mu-8, affine-phase-cell]
+tags: [single-flat, cell-closure, real-stabilizer, smith-normal-form, m8, mu-8, affine-phase-cell]
 lean:
 statement_sha: 464ea51025dda506
 ---

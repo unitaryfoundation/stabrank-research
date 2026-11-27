@@ -4,7 +4,7 @@ aliases: [S2686]
 kind: theorem
 title: Equi-valuation 4-cell self-puncture, lower-shell parity locking, and Kraft 5-overlap forcing on the top shell
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 - 2026-10-22 created in round 31 wave 2 by agent 20.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N07.md`): Minor. Direct from S2683 and Lemma 4.1; the hyperplane parenthetical needs $B_{q}$ read as polar form of $\tilde q$ (ledger convention). |
 - 2026-10-30 Round 36: needs S2683 clauses (1), (2), which stand; re-pointed to S4122, and uses trimmed per N07; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

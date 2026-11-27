@@ -4,7 +4,7 @@ aliases: [S33287]
 kind: theorem
 title: pair cuts at layer k - sum over terms of pi(s) <= |T| - chi(D^(n-2)_(k-1)), pi(s) >= 2^(-dim-1) - 1/(n-1); low-dimensional terms rare at layer 3 relative to the layer-2 floor
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S32861]
@@ -37,3 +37,4 @@ At $k=2$ the floor is $\lceil\frac{n-2}2\rceil$, a pair version of [[S32863]]. A
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/25-referee-15.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3973]
 kind: lemma
 title: Effective phase rank chain of bounds and zero criterion
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3970, S3971]
@@ -14,7 +14,7 @@ related: [S3160, S3163]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md#thm-12]
 referees: [attacks/round36-referee/referee-N33.md]
 superseded_by:
-tags: [round35, dicke, effective-rank, syzygy]
+tags: [round35, Dicke, effective-rank, syzygy]
 lean:
 statement_sha: 5ab9df41b64f9862
 ---
@@ -39,3 +39,4 @@ Route 44 Theorem 1.2(2), second bullet, and its proof. Checked by referee R17.
 
 - 2026-10-30 created in round 35 by agent W2-J as successor of the rank chain in S3160(2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. Chain: $S=T$; $S=T_{\mathrm{red}}$ by S3971(3); $\mathcal W_{\mathrm{phan}}\subseteq\mathrm{Rel}$ gives $\rho_T(F)\le|T|-\dim\mathcal W_{\mathrm{phan}}$. Zero criterion: $F\ne\emptyset$ forces $\rho_S(F)=0\iff S=\emptyse
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

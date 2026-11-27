@@ -4,7 +4,7 @@ aliases: [S4568]
 kind: theorem
 title: General position exists for s up to 2^(n/15), so the chain with sunflowers wrapping around n bits has B linear in s - not an obstruction at sqrt(s)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S4567]
@@ -37,3 +37,4 @@ Proof of the first claim. For $d\le D$ dependence has probability below $2^{2D-n
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U07.md`): Correct. Union bound rechecked term by term: the exponent $6D+2\log_2s+\log_2D+3$ is exact. Rank growth by Darboux. Caterpillar: $\Delta\le q+2$, $\theta\le\frac12$. Rank $2$ follows from GP at $d=1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S4333]
 kind: theorem
 title: Dimension caps of residual m-cells at every mu_0 <= 8 with the real Smith ceiling, capacity inequality and conditional rank bound
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2940, S3622, S3623, S3624, S3840, S3844, S4104]
@@ -14,7 +14,7 @@ related: [S3276, S3626, S3625, S3913, S3627]
 proofs: [attacks/round38-prove/P02-note.md#s4333]
 referees: [attacks/round38-prove/referee-Q03.md]
 superseded_by:
-tags: [dicke, ambient-subflat, slicing, general-mu0, hilbert-function, successor, round38]
+tags: [Dicke, ambient-subflat, slicing, general-mu0, hilbert-function, successor, round38]
 lean:
 statement_sha: 239aa7a9c6ac7e8d
 ---
@@ -46,3 +46,4 @@ Reading. As $a_\#\le k$, for fixed $k,\mu_0,e_{\mathrm{sh}},\Delta_m$ the bound 
 - 2026-10-31 created in round 38 by agent P02 as the successor of S3276.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q03.md`): Correct. $v(d_r(N))\le v(d_{\mathrm{top}}(N'))$ by Smith factorisation, then S3623 depth, selection, fibre codimension, subadditivity. Table $2,4,4,6,8,10$ agrees with S3840, S2162(1), S4243(1). $2M^{\mu_0}$ count checked. |
 - 2026-10-31 Created in round 38 as the successor of S3276: caps at every $\mu_0\le8$ with ceiling $s_{\mathbb R}(m)$, capacity inequality, conditional rank bound; see attacks/round38-prove/P02-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

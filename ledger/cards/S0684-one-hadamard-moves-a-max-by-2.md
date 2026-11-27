@@ -4,7 +4,7 @@ aliases: [S0684]
 kind: proposition
 title: one Hadamard moves a_max by at most 2; a_max(V) <= 2 h_0(V), h_0 the Hadamard count of a trivialising Clifford
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100]
@@ -14,7 +14,7 @@ related: [S0685, S0686, S0546, S0681]
 proofs: [attacks/round29-depth/04-depth-vs-qubits.md, "literature: Bravyi-Maslov, Hadamard-free circuits expose the structure of the Clifford group, arXiv:2003.09412"]
 referees: [attacks/round29-depth/14-referee-04.md]
 superseded_by:
-tags: [exact, 2-adic, qubits, Clifford, Hadamard]
+tags: [exact, 2-adic, qubits, Clifford, hadamard]
 lean:
 statement_sha: b3cfed3ae507e5b9
 ---
@@ -37,3 +37,4 @@ Referee note (route 14) on normalisation: no $\sqrt2$ or $(1+i)^{-1}$ is needed.
 
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 refereed Correct after fixes by round 29 route 14 (`attacks/round29-depth/14-referee-04.md` S0684: lattice transport under $H_j$, valuation bookkeeping, monomial invariance and the Bravyi-Maslov count re-derived; literature pointer added to `proofs`). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

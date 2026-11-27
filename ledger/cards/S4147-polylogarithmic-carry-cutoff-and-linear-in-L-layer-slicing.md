@@ -4,7 +4,7 @@ aliases: [S4147]
 kind: theorem
 title: Polylogarithmic carry-cutoff bound for D_k(T_*) and linear-in-L layer slicing at shallow cutoff zero
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0004, S0047, S2342, S2880, S4170]
@@ -14,7 +14,7 @@ related: [S3220, S2343, S2346, S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N10.md, attacks/round36-referee/referee-N14.md]
 referees: [attacks/round36-referee/referee-N45.md]
 superseded_by:
-tags: [round36, dicke, pair-web-exchange, carry-parameter, polylogarithmic-cutoff, successor]
+tags: [round36, Dicke, pair-web-exchange, carry-parameter, polylogarithmic-cutoff, successor]
 lean:
 statement_sha: e352eedc2e46b5a0
 ---
@@ -50,3 +50,4 @@ Proof of clause 1: $\binom nk\le n^k/k!\le n^k$ gives $a_N\le\lceil k\log_2n\rce
 - 2026-10-30 attacks/round36-referee/Z7-report.md: corrected form of S3220.
 - 2026-10-30 $k\ge2$: the last step of clause 2 is S4170(3); attacks/round36-referee/Y1-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Correct. Clause 1 is arithmetic. Clause 2 rederived before opening any pointer: cells of size $\le2$ cancel, S4170(3) at $e=2$, $a=a_N$, $E=U\cup\Delta_3$, then subadditivity of $h$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

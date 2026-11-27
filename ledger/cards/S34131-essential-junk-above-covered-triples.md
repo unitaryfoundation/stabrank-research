@@ -4,7 +4,7 @@ aliases: [S34131]
 kind: lemma
 title: essential junk lemma, a covering term of dimension d has at least 2^(d-5) - 1 points of weight 3 mod 4 (>= 7) above each covered triple
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0316]
@@ -33,3 +33,4 @@ $A\cap F_\tau=\mathbf 1_\tau+V_\tau$, where $V_\tau$ is the kernel of the coordi
 
 - 2026-11-22 created in round 52 by line 47.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/56-referee-47.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

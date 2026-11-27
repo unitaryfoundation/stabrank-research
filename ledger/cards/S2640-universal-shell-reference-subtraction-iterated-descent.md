@@ -4,7 +4,7 @@ aliases: [S2640]
 kind: theorem
 title: "Universal shell-wide varpi-cubed canonical reference subtraction and tree-free iterated 3-step valuation descent off Ov_3(H_deep)"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -44,3 +44,4 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 - 2026-10-22 created in round 31 wave 2 by agent 18.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Correct. Algebra of clause 1 and pointwise shell vanishing are right; the iteration survives because each cited congruence is used pointwise on $X_2$ only. |
 - 2026-10-30 attacks/round36-referee/Z4-report.md: S0065, S2142, S2241 never invoked; S2343 is only compared with (attacks/round36-referee/referee-N05.md).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

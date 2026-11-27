@@ -4,7 +4,7 @@ aliases: [S3613]
 kind: theorem
 title: chi(F^10) <= 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)
 status: refereed
-priority: normal
+priority: archived
 created: 2026-10-27
 date: 2026-10-27
 round: attacks/round33-xenon
@@ -35,3 +35,4 @@ attacks/round33-xenon/data/face-centre/qubit_T-m10-upper-15.json (copied certifi
 
 - 2026-10-27 created in round 33 (xenon) as a literature card.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Correct. Certificate decoded into 15 words over $\{a,b,c\}$; the identity for $v^{\otimes5}$ checked by hand on all 32 monomials; $L(v)\propto F^{\otimes2}$ checked. Numerics of the three rates check. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

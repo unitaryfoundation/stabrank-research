@@ -4,7 +4,7 @@ aliases: [S4350]
 kind: theorem
 title: Low pairs and low triples absorb the residual atoms of the shifted telescoped web
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S0047, S2260, S2940, S3621, S3920, S4342]
@@ -45,3 +45,4 @@ The term $h_{\mathcal{J}}$ cannot be bounded through the count of cells alone at
 
 - 2026-10-31 created in round 38 by agent P04, part of the true core of S3335.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q07.md`): Correct. Each residual atom lies in $A_Z$ or in $\mathcal{J}$, so $E \subseteq U \cup B \cup \mathcal{J} \cup \mathcal{O}$. Lemma 0 is S3621 with S4342(1). Clause 2 is the definition of $\mathcal{R}_m$ with S4342(2). Clause 3 is 
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ related: [S3426, S4103, S2303, S3796, S0001, S0004]
 proofs: [attacks/round32-krypton/09-writeup-mod3-and-dicke-extent-rank-paper.md, writeup/mod3_dicke_extent_rank.tex, attacks/round36-referee/referee-N102.md]
 referees: [attacks/round36-referee/referee-N119.md]
 superseded_by:
-tags: [dicke, full-support-rank, quadratic-phase, local-sparsity, round36, successor]
+tags: [Dicke, full-support-rank, quadratic-phase, local-sparsity, round36, successor]
 lean:
 statement_sha: b6ff75583cf017a8
 ---

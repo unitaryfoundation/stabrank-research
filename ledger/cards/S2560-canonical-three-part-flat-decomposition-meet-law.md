@@ -4,7 +4,7 @@ kind: lemma
 status: refereed
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N04.md]
 priority: high
-tags: [dicke, affine-flats, parity-check-matrix, column-classes, intersection-flat, distance-3-code]
+tags: [Dicke, affine-flats, parity-check-matrix, column-classes, intersection-flat, distance-3-code]
 uses: [S1640]
 related: [S2561, S2562, S2564, S2567, S2568]
 created: 2026-10-22

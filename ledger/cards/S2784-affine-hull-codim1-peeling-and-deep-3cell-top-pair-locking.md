@@ -15,7 +15,7 @@ related: [S0023, S0045, S0338, S0351, S0622, S2149, S2346, S2782, S2783, S4141]
 proofs: [attacks/round31-argon/25-local-sl-punctured-kraft-slicing.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4141
-tags: [3-cells, affine-hull, codimension-1, phase-locking, valuation-profile, dicke, round31]
+tags: [3-cells, affine-hull, codimension-1, phase-locking, valuation-profile, Dicke, round31]
 statement_sha: 0cb74c511c0702ed
 ---
 

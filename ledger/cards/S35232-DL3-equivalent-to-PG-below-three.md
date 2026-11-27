@@ -4,7 +4,7 @@ aliases: [S35232]
 kind: theorem
 title: reduction - the dense layer-3 law DL_3 (S35231) holds iff PG(beta) holds for some beta < 3 (S34739)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S35221]
@@ -35,3 +35,4 @@ The support form gives $S_3(K)\le N(K)\le S_3(2K)$, where $S_3(K)$ is the larges
 
 - 2026-11-22 created in round 53 by line 01.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/05-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

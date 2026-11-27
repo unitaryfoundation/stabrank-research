@@ -4,7 +4,7 @@ aliases: [S35501]
 kind: theorem
 title: junk budget one power lower at the third layer - a combination vanishing on E is nonzero on at most (9/2)|T|(log2(1 + B/|T|) + 7)^2 triples
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S34132, S34733, S35500]
@@ -39,3 +39,4 @@ Consequences, with $\Lambda=\log_2(1+B/|T|)$: $|T|\ge\frac{n^3}{27(\Lambda+7)^2}
 
 - 2026-11-22 created in round 53 by line 09.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/11-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

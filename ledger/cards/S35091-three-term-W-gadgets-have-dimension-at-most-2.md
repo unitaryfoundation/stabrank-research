@@ -4,7 +4,7 @@ aliases: [S35091]
 kind: theorem
 title: three-term W-gadgets have support dimension at most 2; two-term gadgets reach dimension 3 or 4 only as the W_4-block and the 5-gadget family
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0030, S0316, S33001]
@@ -35,3 +35,4 @@ Computer-assisted, exact; Section 1 of the NC3 file, same enumeration as [[S3509
 
 - 2026-11-22 created in round 52 by numerics task NC3.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NC3-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S38335]
 kind: conjecture
 title: Conj BK (bra kill) - in the capped window some optimal decomposition of W_m^(j+1) has a block C and a stabilizer bra sigma on C, not orthogonal to W_m, that kills a constant fraction of its terms
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38331]
@@ -35,3 +35,4 @@ The smallest open statement left by line 03 of round 58. It implies TG$'$ (S3819
 
 - 2026-11-23 created in round 58 by line 03.
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

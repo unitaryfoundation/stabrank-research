@@ -4,7 +4,7 @@ aliases: [S3925]
 kind: theorem
 title: Layer indicator is constant on each branch of a full-web 3-cell with third depth at least 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S3750]
@@ -43,3 +43,4 @@ Proof. On $\Omega^H$ no piece of $L$ or of $H\setminus T$ is active, so $\sum_jc
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3083.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. On $\Omega^H$ the three-term sum equals $\mathbf 1_{\Lambda_k}$ and $\Omega^H\subseteq\Omega_{T,\zeta}$; S3750 gives the formula and the dichotomy is immediate. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

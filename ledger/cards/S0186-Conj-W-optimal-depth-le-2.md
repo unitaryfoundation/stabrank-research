@@ -4,7 +4,7 @@ aliases: [S0186]
 kind: conjecture
 title: Conj: every rank-attaining decomposition of W_n has 2-adic depth <= 2
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0004, S0030, S0041, S0185]
@@ -31,3 +31,4 @@ The cleanest instance of "optimal decompositions are shallow" ([[S0056]] in spir
 ## History
 
 - 2026-10-02 created in round 25 by agent 05.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

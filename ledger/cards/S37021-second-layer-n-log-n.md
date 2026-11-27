@@ -4,7 +4,7 @@ aliases: [S37021]
 kind: theorem
 title: second layer n log n - gamma(m,m) at least (1/8-o(1)) m log_6 m and chi(D^n_2) at least (1/16-o(1)) n log_6 n
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S37020, S36660, S35821, S36372, S0030, S0320]
@@ -35,3 +35,4 @@ The descent of S36782 (optimal decompositions at each stage, top term, block rea
 
 - 2026-11-22 created in round 55 by line 17.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/20-referee-17.md, attacks/round55-beyond-linear/23-referee-17b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

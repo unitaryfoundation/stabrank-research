@@ -4,7 +4,7 @@ aliases: [S38470]
 kind: theorem
 title: additive product descent - chi(Psi tensor W_m) >= chi(Psi) + floor(m/4)(k+1) for every nonzero Psi, k as in S37700 (the additive form of its proof, case k = 0 patched); at a stagnating step the increment is at least m^2/(32 D)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S0030, S37700, S37384, S35821, S36660]
@@ -41,3 +41,4 @@ Asymptotic part: the bookkeeping of S37700 ($k=0$ forces $\pi<4H^*_1+2\le D$; ot
 
 - 2026-11-23 created in round 58 by the referee of line 02 (file 07), from the additive form claimed in `02-tower-across-heights.md` §1.4 (P5) and §1.6, with the case $k=0$ patched.
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

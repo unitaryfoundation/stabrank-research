@@ -46,7 +46,7 @@ _no live reduction card names it_
 ## Related
 
 - [[S40920-unconditional-mod-r-vector-valued-point-rank-bounds|S40920]] **refereed** unconditional mod-r vector-valued point-rank bounds - elementary linear, S37384 d^(4/3), and support-gap quadratic (NORM-BASED in b and c) (theorem, priority high)
-- [[S40926-Conj-MVPR-mod-r-vector-valued-point-rank-above-four-thirds|S40926]] **open** Conj MVPR(alpha) - mod-r vector-valued point-rank above 4/3 for arbitrarily entangled stabilizer decompositions (conjecture, priority high)
+- [[S40926-Conj-MVPR-mod-r-vector-valued-point-rank-above-four-thirds|S40926]] **open** Conj MVPR(alpha) - mod-r vector-valued point-rank above 4/3 for arbitrarily entangled stabilizer decompositions (conjecture, priority parked)
 - [[S41081-continuous-norm-and-code-merging-barriers-for-mod-r-point-rank-corrected|S41081]] **proved** continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC (corrects S40925) (proposition)
 - [[S41200-split-extent-error-decomposition-for-mod-r-vector-valued-point-rank|S41200]] **refereed** split extent-error code-merging decomposition for mod-r vector-valued point-rank (NORM-BASED) (theorem, priority high)
 - [[S41201-fidelity-driven-mod-r-vector-valued-point-rank-quadratic-when-L-ge-d|S41201]] **refereed** fidelity-driven mod-r vector-valued point-rank - unconditional full quadratic MVPR(2) when L_Psi >= d for all r >= 0 (NORM-BASED) (theorem, priority high)

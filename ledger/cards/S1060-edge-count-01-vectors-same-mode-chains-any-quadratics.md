@@ -4,7 +4,7 @@ aliases: [S1060]
 kind: theorem
 title: edge count - 0/1 vectors of same-mode chains with any level quadratics have chi(t) <= beta0 + E + sum of leaf costs; no rank attainment when leaves have a flat level set
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0562, S0920, S0921, S0923]
@@ -36,3 +36,4 @@ Generalises the $0/1$ parts of [[S0921]] and [[S0922]] to arbitrary quadratics a
 
 - 2026-10-10 created in round 29 by route 23.
 - 2026-10-10 refereed Correct after fixes by round 29 route 30 (`attacks/round29-depth/30-referee-23.md` Section 1): bijection child flats to blocks, cell constancy, Lemma 1.1, the leaf cases and the count re-derived; the decomposition was rebuilt by independent exact code (`scripts/r29_30_run.py`, `scripts/r29_30_adapt.py`) and checked on every $0/1$ vector of explicit and random fan, quarter and two-strand chains ($M=6,10$). Fixes to the Description only: the use of the $0/1$ values is in the gluing step alone, and the proof (not the bound) fails for $\{0,\pm1\}$-valued and unit-supported vectors; [[S0922]] is a corollary with a better constant; `uses` + S0923. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

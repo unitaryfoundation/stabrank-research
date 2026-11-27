@@ -4,7 +4,7 @@ aliases: [S1143]
 kind: theorem
 title: the deep layer constant equals the layer constant - lim f_e(n)/C(n,k) = c*_k for every fixed e; a depth-specific lower bound is never easier than c*_k > 0
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0100, S0309, S0314, S1142]
@@ -35,3 +35,4 @@ $f^{(k)}_e\ge f^{(k)}_0=\chi(D^n_k)$ trivially, and [[S1142]] gives $f^{(k)}_e(n
 
 - 2026-10-10 created in round 29 by route 27.
 - 2026-10-10 refereed Correct by round 29 route 33 (`attacks/round29-depth/33-referee-27.md`, S1143): definition of $f_e$ (minimum over spans, so any deep decomposition has $\ge f_e$ pieces), the limit for every fixed $e$ (odd and small $e$ by monotonicity), the $k=2$ inequality, and both directions of the equivalence with $c^*_2>0$ re-derived. The statement concerns near-optimal spans only; rank-attaining forms ([[S0624]], [[S0727]]) are untouched. `related` + S0624. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

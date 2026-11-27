@@ -5,7 +5,7 @@ title: Outer-branch-free additive hub coverage over core-regular leader-pair fla
 kind: theorem
 status: refuted
 priority: high
-tags: [dicke, fixed-k, leader-pair, hub-absorption, additive-coverage, round31]
+tags: [Dicke, fixed-k, leader-pair, hub-absorption, additive-coverage, round31]
 uses: [S0001, S0047, S0052, S0100, S2240, S2345, S2803, S2883, S2889, S3000, S3002]
 related: [S0023, S0045, S0351, S0622, S2805]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]

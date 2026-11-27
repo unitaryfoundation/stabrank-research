@@ -4,7 +4,7 @@ aliases: [S36300]
 kind: conjecture
 title: BM for optimal decompositions with polynomial constants - an optimal decomposition of W_a (x) W_b with a term of dimension above C (r+1)^A K^(1 - delta) has a signed Pauli of X-weight at least 3 fixing r + 2 of its terms
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ Calibration (as for S36094, referee file 16, Section 1.6): at $r=0$ the conclusi
 
 - 2026-11-22 proposed in round 54 by the referee of line 10 (file 16).
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

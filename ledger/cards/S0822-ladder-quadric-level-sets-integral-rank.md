@@ -4,7 +4,7 @@ aliases: [S0822]
 kind: theorem
 title: ladder - a quadric level set of half-rank r has integral rank r or r+1 (inclusion-exclusion uses 2^r)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0820, S0821]
@@ -34,3 +34,4 @@ Telescoping: $(-1)^{s_{j+1}}\mathbf 1_{p_j=1}=\frac12((-1)^{s_{j+1}}-(-1)^{s_j})
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 refereed Correct after fixes by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 3): telescoping identity and the restriction step of the lower bound re-derived (invariant under passing to hyperplanes, rank drop $\le2$ per codimension); title "needs 2^r" changed to "uses 2^r"; independent exact check `uv run --with numpy python scripts/r29_18_sieve.py 12 20 1` (ladder identity $n=5..12$; $\rho_2>2$ for the sieve target at $n=7$ and for $40$ random half-rank-$3$ level sets by complete flat enumeration of $\mathbb F_2^6$, $\mathbb F_2^7$). Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Correct. Telescoping identity and the hyperplane-complement restriction giving $\rho_2\ge r$ both re-derived; the rank drop is at most 2 per codimension. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

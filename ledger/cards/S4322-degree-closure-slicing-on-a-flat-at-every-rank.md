@@ -4,7 +4,7 @@ aliases: [S4322]
 kind: theorem
 title: Slicing on a flat at every full-support rank when the congruent sum has low digit degree
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0047, S2620, S2880, S3783, S3797, S4170, S4320]
@@ -14,7 +14,7 @@ related: [S3025, S3880, S3881, S3882, S3885, S4041, S4325]
 proofs: [attacks/round38-prove/P01-note.md#S4322]
 referees: [attacks/round38-prove/referee-Q01.md]
 superseded_by:
-tags: [dicke, subflat-closure, full-support-absorption, reed-muller, round38]
+tags: [Dicke, subflat-closure, full-support-absorption, reed-muller, round38]
 lean:
 statement_sha: 660023f184b0c677
 ---
@@ -45,3 +45,4 @@ X2's Example E does not contradict it: there $\rho=4096$ and $d-a_N=5$.
 - 2026-10-31 created in round 38 by agent P01.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q01.md`): Correct. Digits have degree $\le A$; S4170(1) at parameter $K$ gives $v(\Sigma_t)\ge e+1$. I re-derived the transfer of S2880 to $F$. Checked $k=2$, $\rho=1$, $e_{\mathrm{sh}}=0$, $S\subseteq E$. |
 - 2026-10-31 attacks/round38-prove/P01-report.md: new slicing regime by digit degree, every rank; covers part of S3023(2b) at $e_{\mathrm{sh}}=0$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

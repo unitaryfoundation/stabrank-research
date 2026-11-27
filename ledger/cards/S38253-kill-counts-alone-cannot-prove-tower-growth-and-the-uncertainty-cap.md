@@ -4,7 +4,7 @@ aliases: [S38253]
 kind: proposition
 title: barrier - kill counts of two-point (twisted) contractions are met by fully twisted families with Delta/K <= 1/(2^m - 1), and global-count uncertainty arguments are vacuous above about (m log m)^2 terms in the tower
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S2303, S38250]
@@ -38,3 +38,4 @@ statement_sha: 29d001c0af7bacb2
 
 - 2026-11-23 created in round 58 by line 01 (near-full rigidity).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/05-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

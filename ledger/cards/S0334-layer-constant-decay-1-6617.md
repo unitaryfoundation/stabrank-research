@@ -4,6 +4,7 @@ aliases: [S0334]
 kind: theorem
 title: c*_k <= min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))
 status: refereed
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0309, S0362, S0310]
@@ -33,3 +34,4 @@ Note 2e, Corollary 6: the complete layer $K^{(k)}_s$ is a tile of rank at most $
 - 2026-10-03 `uses` re-pointed from the deprecated [[S0331]] to [[S0362]].
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N70.md`): Minor. Lift identity, Cliffords, base cases and entropy optimum re-derived. The $\rho$ clause needs the limit to exist (not in `uses`); $1.66167\ldots$ is a rounding of $1.661665\ldots$; the exact form governs. |
 - 2026-10-31 Per attacks/round36-referee/referee-N70.md, existence of $\rho$ is superadditivity of $-\log_2c^*_k$, which is S0310 with Fekete; S0313 cannot be added, as that would be a cycle.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

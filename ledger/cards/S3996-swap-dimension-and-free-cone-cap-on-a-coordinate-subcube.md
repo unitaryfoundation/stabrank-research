@@ -14,7 +14,7 @@ related: [S3183, S2763, S2883]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-4]
 referees: [attacks/round37-referee/referee-R07.md]
 superseded_by:
-tags: [dicke, coordinate-subcube, swap-dimension-pruning, downward-induction, round35]
+tags: [Dicke, coordinate-subcube, swap-dimension-pruning, downward-induction, round35]
 statement_sha: 9180764174155260
 ---
 

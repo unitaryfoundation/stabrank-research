@@ -4,7 +4,7 @@ aliases: [S3788]
 kind: proposition
 title: Classification of primitive nullvectors of rank-5 sign sets at M=6
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: []
@@ -48,3 +48,4 @@ The note gives a hand proof, independent of `scripts/r31_09_mu4_M6_nullspaces.py
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2463(1).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. Whole hand enumeration redone: bound $|w_l|\le3$, all multisets, all ranks, all counts. Rank depends only on absolute values. Total $625$ and every $|Q_w|$ confirmed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

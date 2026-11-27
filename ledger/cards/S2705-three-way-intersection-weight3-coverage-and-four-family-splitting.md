@@ -3,7 +3,7 @@ id: S2705
 aliases: [S2705]
 kind: theorem
 status: refereed
-priority: high
+priority: archived
 title: "Three-way intersection weight-3 coverage bound and four-family splitting of Ov_3(H_deep) at k = 3"
 date: 2026-10-22
 created: 2026-10-22
@@ -12,7 +12,7 @@ author: round31-argon-21
 uses: [S0001, S0047, S2240, S2343, S2560, S2567, S2700, S2702, S2704, S2400, S4060, S4080]
 related: [S0351, S0622, S2149, S2346, S2708]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
-tags: [dicke, third-layer, high-deep-locus, three-way-intersection, multiplicity-coverage]
+tags: [Dicke, third-layer, high-deep-locus, three-way-intersection, multiplicity-coverage]
 referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: 3ab201422d9c3473
 ---
@@ -49,3 +49,4 @@ Proved in Theorem 4.2 of `attacks/round31-argon/21-column-class-meet-3way-k3.md`
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 1 needs the closure off low flats and $E_{\mathrm{hi}}$ (R05); S4060 at $e=2$ with $E_{\mathrm{hi}}\subseteq\mathbb F_2^n$ does it.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: clause 3 uses the profile S2401(1), now S4080(1).
 - 2026-10-30 $k=3$: clause 1 is S4060; route 21 never cites S0052; attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

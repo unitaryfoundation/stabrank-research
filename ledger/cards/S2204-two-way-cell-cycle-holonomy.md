@@ -4,7 +4,7 @@ aliases: [S2204]
 kind: theorem
 title: "2-Way Cell Cycle Holonomy Theorem for loopy 2-way overlap graphs"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100, S2120, S4190]
@@ -49,3 +49,4 @@ Theorem 3.1 of `attacks/round30-structure/27-referee23-poset-01-depth.md`. Estab
 - 2026-10-14 created in round 30 by route 27.
 - 2026-10-30 Needs item 1 and rank 1 on deep cells, kept in S4190. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 Neither is invoked: route 27 Theorem 3.1 rests on S4190; S2121 appears only in a remark the sealed text omits. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

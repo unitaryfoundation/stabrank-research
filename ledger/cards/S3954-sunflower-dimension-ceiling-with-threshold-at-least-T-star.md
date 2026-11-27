@@ -4,7 +4,7 @@ aliases: [S3954]
 kind: theorem
 title: Sunflower dimension ceiling, one downward step, with supersets bounded by some d at least T_*
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2303, S2620, S2621, S3953]
@@ -14,7 +14,7 @@ related: [S3122, S3125, S2825, S3366]
 proofs: [attacks/round35-repair/W2-I-note.md#sec-2]
 referees: [attacks/round37-referee/referee-R29.md]
 superseded_by:
-tags: [round35, dicke, sunflower-subflat, downward-induction]
+tags: [round35, Dicke, sunflower-subflat, downward-induction]
 lean:
 statement_sha: d839a061c021ad1d
 ---
@@ -38,3 +38,4 @@ This is a single step, not an induction. The hypothesis is on $\dim(A_{T'} \cap 
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of S3122(3).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R29.md`): Correct. Note (2.1) holds: $d\ge T_*$ covers $L$, $T\cup\{l'\}$ qualifies by S2621(1). Case $p-1\ge r+2$ uses S3953(2); otherwise $p\le3M$ and $7M2^d\le3M$ is false. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

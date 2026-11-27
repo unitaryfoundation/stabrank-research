@@ -4,7 +4,7 @@ aliases: [S38943]
 kind: lemma
 title: mod-4 normal form - any k stabilizer states on m qubits are, on some coordinate set I with log|I| at least log(m)/6^k - 2k - 3, either zero at all units and 5-sets of I or constant on units with weight-5 values differing only by an edge-parity sign
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001]
@@ -38,3 +38,4 @@ Proof. For each $j$ in turn, with columns $h^j_a=H_je_a$ of $A_j=\{x:H_jx=u_j\}$
 
 - 2026-11-23 created in round 59 by line 09.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/16-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

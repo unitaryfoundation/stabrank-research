@@ -4,7 +4,7 @@ aliases: [S37344]
 kind: lemma
 title: a shared block Pauli fixing a whole decomposition of a vector vanishing on Y_B forces a two-point block inflation, so every optimal term has block projection one and whole-vector paddings never reach block projection two
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S0001, S36862]
@@ -35,3 +35,4 @@ $Q\phi=\phi$ gives $|\phi(x+v)|=|\phi(x)|$; both $x$ and $x+v$ must have $|\cdot
 
 - 2026-11-23 created in round 56 by line 03.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

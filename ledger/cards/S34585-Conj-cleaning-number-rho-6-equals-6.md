@@ -4,7 +4,7 @@ aliases: [S34585]
 kind: conjecture
 title: rho(6) = 6 - the indicator of the odd vectors of weight 3 and 5 in F_2^6 is not spanned by 5 stabilizer states avoiding the units
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S34580]
@@ -35,3 +35,4 @@ A finite check. Known: $5\le\rho(6)\le6$ ([[S34583]]); a $5$-family has the rigi
 
 - 2026-11-22 created in round 52 by line 63.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

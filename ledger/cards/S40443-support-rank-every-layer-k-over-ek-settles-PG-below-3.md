@@ -4,7 +4,7 @@ aliases: [S40443]
 kind: theorem
 title: layer-k support rank is at most K^(k / e_k + o(1)) (NORM-BASED) - N(K) <= K^(75/32 + o(1)), settling PG(beta < 3) (S34739)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0311, S0373, S35340, S35341, S35342, S36660, S36820, S37384, S40440, S40520, S40442]
@@ -39,3 +39,4 @@ Extends [[S37820]]'s layer-$k$ exponent $e_k=\frac43-\frac13(\frac25)^{k-1}$ fro
 ## History
 
 - 2026-11-25 created in round 62 by line 02.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

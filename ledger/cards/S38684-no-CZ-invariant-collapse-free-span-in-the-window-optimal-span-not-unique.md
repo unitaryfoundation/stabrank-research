@@ -4,7 +4,7 @@ aliases: [S38684]
 kind: theorem
 title: A stabilizer-spanned space containing W_m tensor Psi whose unit-bra kernels are at most kappa_0 and which is invariant under every CZ network of the W_m block has dimension at least binom(ceil(m(1 - kappa_0/dim)), 3); in a stall in the window the optimal span is never unique
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -52,3 +52,4 @@ $T\otimes T$ check: $m=1$ has no CZ network, so the statement is vacuous. It is 
 
 - 2026-11-23 created in round 59 by line 03.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/06-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

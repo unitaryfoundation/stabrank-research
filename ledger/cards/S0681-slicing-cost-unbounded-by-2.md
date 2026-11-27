@@ -4,7 +4,7 @@ aliases: [S0681]
 kind: computation
 title: slicing costs: V_4 costs 4 at x_0, x_1; the 3-qubit record R_3 is slice-trivial with cost 3 at every qubit
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0680, S0940, S0100]
@@ -37,3 +37,4 @@ Referee note (route 14): the slices of $R_3$ at qubits $0$ and $1$ of dimension 
 
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 refereed Correct by round 29 route 14 (`attacks/round29-depth/14-referee-04.md` S0681: $R_3$ rebuilt from the card's tables with independent code, exponents $[0,1,2,3]$, $|\Sigma|=4$, all six slices lattice-trivial; $V_4$ slices and dimensions reproduced). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S1344]
 kind: theorem
 title: per-piece 2-adic closure for any unit-valued target - rk_j(S) <= sum_l D_j(min(d_l, a - 1 + ceil((j/2)(3 + delta_l))))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S1120, S4170]
@@ -35,3 +35,4 @@ The proof of [[S1120]] (round 24 Thm 4.2, [[S0052]]) with its two Dicke-specific
 - 2026-10-10 created in round 29 by route 37.
 - 2026-10-10 refereed Correct by round 29 route 40 (`attacks/round29-depth/40-referee-37.md` section S1344): the proof of 04 Thm 4.2 / S1120 re-run with $\Lambda_k\to S$, $k\to j$ (isolation for any $S$ with $|S|\le2^a$; pairing with $p_1p_2$; non-exempt valuation $\ge1$ by 04 Lemma 4.1; restriction $P_j|_S$ factors through $P_j|_U$; cap from the exemption inequality). Route 37's Sketch label was overcautious: the argument is complete. `proofs` added; status set to refereed (from `stated`).
 - 2026-10-30 $j\ge2$: only S4170(1) enters, through the rerun pairing; attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

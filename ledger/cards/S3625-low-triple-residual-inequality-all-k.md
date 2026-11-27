@@ -4,7 +4,7 @@ aliases: [S3625]
 kind: theorem
 title: Low-triple residual inequality - low flats, M^3 triple flats, jump 4-atoms, Ov_5, at every k
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S3624, S3626]
@@ -41,3 +41,4 @@ Forcing. For $M=o(n^{7/3})$ the first two terms are $o(\binom n7)$ at fixed $d$,
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of S3271 and S3272(2).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N87.md`): Correct. Every point of $\mathrm{Res}_3\cup\mathrm{Res}_4$ lies in a low triple flat or $\mathcal J$; S3624 and S3626 give the rest. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

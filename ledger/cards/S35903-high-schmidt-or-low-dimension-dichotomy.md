@@ -4,7 +4,7 @@ aliases: [S35903]
 kind: theorem
 title: NORM-BASED - high Schmidt rank or low dimension - if every term of B-support dimension > D has Schmidt exponent > D + log2 B_*(N) + log2(N+1), a decomposition of W_m (x) W_m has N >= m ceil(m/2)/(D+1); same for D^n_2 at one cut
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0030, S35900, S35902]
@@ -14,7 +14,7 @@ related: [S0317, S32863, S32940, S35905, S35906, S1125]
 proofs: [attacks/round54-second-layer/04-operator-uncertainty.md]
 referees: [attacks/round54-second-layer/05-referee-04.md]
 superseded_by:
-tags: [W-state, Dicke, second-layer, operator-picture, norm-based, lower-bound, round54]
+tags: [W-state, Dicke, second-layer, operator-picture, NORM-BASED, lower-bound, round54]
 lean:
 statement_sha: 281d8f84cea8338d
 ---
@@ -37,3 +37,4 @@ The terms excluded by the hypothesis, of large support dimension but Schmidt exp
 
 - 2026-11-22 created in round 54 by line 04.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

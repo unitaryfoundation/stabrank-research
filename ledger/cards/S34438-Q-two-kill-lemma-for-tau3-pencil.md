@@ -4,7 +4,7 @@ aliases: [S34438]
 kind: question
 title: TK (two-kill) - does every minimal family of W_3 (x) C^l_(1) have a term killed at excess >= eps(l-1), or two independent terms killed by one map of excess >= eps(l-3)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34430, S34433]
@@ -33,3 +33,4 @@ The killing-lemma form of the missing step. [[S34430]] turns (i) into a $+2$ inc
 
 - 2026-11-22 created in round 52 by line 58.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

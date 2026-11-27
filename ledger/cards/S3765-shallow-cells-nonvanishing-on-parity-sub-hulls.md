@@ -4,7 +4,7 @@ aliases: [S3765]
 kind: theorem
 title: full nonvanishing on parity sub-hulls of shallow cells of any size
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3760, S3761, S3762]
@@ -36,3 +36,4 @@ Consequences off the layer are [[S3766]].
 
 - 2026-10-30 created in round 35 by agent recard-35, successor of the shallow clause of S2981(2), with the false $\hat q_{1j}\equiv0$ dropped.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Correct. Each term $2\hat q_{1j}c_{l_j}\zeta_{1j}^*$ has valuation at least $2-e_j\ge1$, so lies in $\varpi R$, and $\eta_0$ is a unit. Only $j\ge2$ matter since $c_{l_1}$ is eliminated. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

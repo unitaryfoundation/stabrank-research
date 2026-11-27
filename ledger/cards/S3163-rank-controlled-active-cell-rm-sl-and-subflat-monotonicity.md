@@ -4,7 +4,7 @@ aliases: [S3163]
 kind: theorem
 title: Rank-controlled active-cell Reed-Muller and Sinha-Lovitz support inequality and subflat phase-rank monotonicity
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2107, S2149]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: [attacks/round35-repair/referee-R18.md]
 superseded_by:
-tags: [dicke, local-phase-rank, sinha-lovitz, reed-muller, kraft-sum-rule, rank-monotonicity, round31]
+tags: [Dicke, local-phase-rank, sinha-lovitz, reed-muller, kraft-sum-rule, rank-monotonicity, round31]
 statement_sha: 9ba7906a60e4d502
 ---
 
@@ -51,3 +51,4 @@ Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: clause 3 repeats the proof of S2622(1) with $\psi_{\mathrm{rel}}$ in place of $3(m-1)$; that proof is S4030.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: clause 3 uses S2420(1), which stands; re-pointed to S4090.
 - 2026-10-30 Uses the support bound on a $\rho$-term sum on $F$, now S4103(3)(a). See attacks/round36-referee/Z3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

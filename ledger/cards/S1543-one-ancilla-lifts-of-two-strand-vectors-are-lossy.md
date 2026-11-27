@@ -4,7 +4,7 @@ aliases: [S1543]
 kind: theorem
 title: one-ancilla lifts of every type are lossy for two-strand chain spans - chi(c) <= M-1 for every c in V with values in a two-class set
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0662, S0663, S0921, S1060, S1540]
@@ -36,3 +36,4 @@ Answers [[S1330]] negatively for one ancilla, for every $L$ and every $c$ (deep 
 
 - 2026-10-10 created in round 29 by route 47.
 - 2026-10-10 refereed Correct after fixes by round 29 route 50 (`attacks/round29-depth/50-referee-47.md` Section 3): value sets and classes of all one-ancilla functionals and of $(1,1,-1,-1)$, $(1,i,-1,-i)$, the budget count for $L\ge2$ and the $L=1$ paragraph re-derived; the bound holds for every atom-constant vector with values in $D$, membership in $V$ is not used. Description only: the $\delta_y$ functional, the leaf case wording, the $L=1$ case of $\{0,\pm1\}$ and why two-class sets need $L\ge2$. Statement unchanged. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

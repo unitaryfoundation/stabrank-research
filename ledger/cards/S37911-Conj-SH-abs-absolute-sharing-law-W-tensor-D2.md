@@ -4,7 +4,7 @@ aliases: [S37911]
 kind: conjecture
 title: Conj SH-abs - absolute sharing law - some optimal decomposition of W_a (x) D^b_2, b/2 <= a <= b, has c_0 b^(1+eps) terms annihilated by one pair map on the W-block
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004]
@@ -44,3 +44,4 @@ Restatement check (`attacks/round57-layer-three/08-referee-01.md` §1.3). (1) Wi
 
 - 2026-11-23 created in round 57 by the referee of line 01 (file 08).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

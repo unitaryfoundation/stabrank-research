@@ -4,7 +4,7 @@ aliases: [S33927]
 kind: question
 title: Q-ZP - are there C and eps_0 > 0 such that for every b and every k <= eps_0 b at most C non-stabilizer Q(i)-rational qubit states phi have chi(phi (x) W_b) <= ceil(b/2) + k?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33120, S33924]
@@ -33,3 +33,4 @@ By [[S33925]] a yes gives $\lambda_{\rm gen}>\frac12$ ([[S33344]]), through the 
 
 - 2026-11-22 created in round 52 by line 43.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

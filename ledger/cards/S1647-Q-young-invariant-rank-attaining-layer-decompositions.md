@@ -4,7 +4,7 @@ aliases: [S1647]
 kind: question
 title: does every layer admit a rank-attaining decomposition whose pieces are phase-invariant under Young groups with a block of size >= dim - 1
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0004, S0041, S1640]
@@ -32,3 +32,4 @@ Route file Section 6; [[S1646]].
 
 - 2026-10-10 created in round 30 by route 02.
 - 2026-10-10 reviewed by round 30 route 09 (`attacks/round30-structure/09-referee-02.md`): well-posed after a Statement fix made before the first build. Old: "... satisfies $s\circ g=s$ for all $g$ in a Young subgroup $\prod_iS_{P_i}$ of $S_n$ with $\max_i|P_i|\ge d-1$? Weaker: with $\max_i|P_i|\ge cd$ for an absolute $c>0$, ..."; new: "... satisfies $s\circ g=s$ for all $g\in S_P$, for some $P\subseteq[n]$ with $|P|\ge d-1$ contained in one swap class of $A$ ([[S1640]]: $e_a+e_b\in A_0$ for all $a,b\in P$)? Weaker: with $|P|\ge cd$ for an absolute $c>0$, ...". Reason: a transposition $(a\,b)$ with $x_a=x_b$ on $A$ fixes $s$ pointwise, so the old form was satisfied trivially by pieces with $\ge d-1$ equal fixed coordinates. Description corrected (M1 is bypassed, not supplied; M2 only piece by piece). Status stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

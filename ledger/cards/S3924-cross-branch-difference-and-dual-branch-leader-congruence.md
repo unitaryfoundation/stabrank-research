@@ -4,7 +4,7 @@ aliases: [S3924]
 kind: proposition
 title: Cross-branch coefficient difference at gap 1 and leader congruence for a cell on both odd branches
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3750, S3923]
@@ -43,3 +43,4 @@ Dropped. The route's "moreover $\epsilon_{12}=0$ and $r_{l_1}\equiv r_{l_2}\equi
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3082.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. Subtraction of the two S3750 locks recomputed with $\overline{\eta(-i)}=i\overline{\eta(i)}$; checked on an explicit example. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

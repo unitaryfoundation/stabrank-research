@@ -12,7 +12,7 @@ related: [S41575, S41583, S41643, S41650, S41651, S41658]
 proofs: [attacks/round64-spectral-point/12-tiny-radius-spectral.md]
 referees: [attacks/round64-spectral-point/31-referee-lines-12-13.md]
 superseded_by:
-tags: [two-party-model, schmidt-rank, robust-regularisation, approximate-rank, countermodel, round64]
+tags: [two-party-model, Schmidt-rank, robust-regularisation, approximate-rank, countermodel, round64]
 lean:
 statement_sha: d9eaca941627d272
 ---

@@ -4,7 +4,7 @@ aliases: [S4141]
 kind: theorem
 title: Affine-hull codimension-1 peeling, deep 3-cell top-pair phase lock, and quarter-flat forcing with the shallow-piece branch corrected
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0041, S0047, S2240, S2342, S2781, S3800, S4080, S4090]
@@ -55,3 +55,4 @@ In clause 2 the middle term $\lambda_{l_1}\oplus\lambda_{l_2}$ of the root is dr
 - 2026-10-30 attacks/round36-referee/Z7-report.md: successor of S2784.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N89.md`): Correct. Clauses 1, 2 recomputed mod $\varpi^3$. Clause 3: $\lvert S\rvert\le\frac34\lvert F\rvert$ directly; (a) lock at every cell point when $e_1\ge e_{\mathrm{sh}}+3$; (b) lock off $\Lambda_k$ on the high cell. |
 - 2026-10-31 Not needed: Z7's degree-2 argument replaces it (referee N89); moved to related; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S39221]
 kind: proposition
 title: Pointwise weight-3 determinacy - a slice at a point meeting at most two missing units of the term is fixed by the slices at weight at most 3, sharp at three and four missing units
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S39220, S39020, S38642, S38330]
@@ -46,3 +46,4 @@ Proof. Units are weight 1 and edges of $G$ are read at weight 3, so $S$ and $G$ 
 
 - 2026-11-23 created in round 59 (wave 3) by line 17.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/19-referee-17.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S35546]
 kind: question
 title: Q (JP3) - is the triple tensor power of the indicator of the weights 5, 9, 13, ... of superlinear stabilizer rank?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001]
@@ -35,3 +35,4 @@ Each factor has rank $\lceil m/2\rceil\pm2$ (the mod-4 barrier at one block). By
 
 - 2026-11-22 created in round 53 by line 10.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

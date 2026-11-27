@@ -4,7 +4,7 @@ aliases: [S0353]
 kind: theorem
 title: c*_k > 0 for some k >= 2 gives c*_j > 0 for all j <= k; c*_3 > 0 implies c*_2 > 0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-03
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0313]
@@ -34,3 +34,4 @@ Reduction card. Contrapositive of part (1) of [[S0313]]: if $c^*_j=0$ then $c^*_
 
 - 2026-10-03 card created; contrapositive of S0313.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R24.md`): Correct. Contrapositive of S0313(1): $c^*_k\le c^*_jc^*_{k-j}$, re-derived from the tensor identity for hypergraph products, forces $c^*_j>0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

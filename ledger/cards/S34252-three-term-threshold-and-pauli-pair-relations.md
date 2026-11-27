@@ -4,7 +4,7 @@ aliases: [S34252]
 kind: theorem
 title: three-term cancellation - a nonzero combination of three stabilizer states vanishes on at most 3/4 of a common flat, and exact three-term relations are of Pauli-pair type
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0122, S34250, S34251]
@@ -37,3 +37,4 @@ So three terms are no more flexible than two ($\theta^*_2=\theta^*_3=\frac34$), 
 
 - 2026-11-22 created in round 52 by line 52.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/60-referee-52.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

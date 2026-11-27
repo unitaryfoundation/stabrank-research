@@ -5,7 +5,7 @@ kind: proposition
 status: deprecated
 referees: []
 priority: high
-tags: [single-flat-log-law, mod-2-fibres, corank-1, smith-normal-form, M8]
+tags: [single-flat-log-law, mod-2-fibres, corank-1, smith-normal-form, m8]
 uses: [S2162, S2462, S2901, S3402, S3403]
 related: [S1908, S2107, S2108, S0100, S4370]
 proofs: [attacks/round32-krypton/08-single-flat-l1-m7-m8-corank1-weight6-completion.md]

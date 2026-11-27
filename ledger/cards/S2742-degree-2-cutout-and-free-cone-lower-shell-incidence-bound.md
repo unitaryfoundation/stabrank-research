@@ -14,7 +14,7 @@ author: round31-argon-23
 uses: [S0047, S2142, S2421, S2560, S2562, S2568, S2740, S2741]
 related: [S0023, S0351, S0622, S2149, S2743, S2744, S2746]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, degree-2-polynomial, reed-muller, free-cone-collapse, lower-shell-incidence, round31]
+tags: [Dicke, degree-2-polynomial, reed-muller, free-cone-collapse, lower-shell-incidence, round31]
 superseded_by: S4130
 statement_sha: 3d1923f4fdb8a9da
 ---

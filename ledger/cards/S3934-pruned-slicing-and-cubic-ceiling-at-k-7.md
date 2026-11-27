@@ -4,7 +4,7 @@ aliases: [S3934]
 kind: theorem
 title: Pruned slicing at k = 7 and e_cut = 2 with cutoff a_sharp+24, cubic ceiling, conditional n^(7/3) rank bound
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S3920, S3921, S3931]
@@ -45,3 +45,4 @@ Proof. S3931 at $k=7$ with $|\mathcal B^{\mathrm{lo}}|\le2\binom{|H_{\ge3}|}3$. 
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3093.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N83.md`): Minor. Display is S3931 plus its bound on $h_{\mathcal E^{\mathrm{lo}}}$; $a_\#=7$ for $n\ge10$, so $T_*=31$. The pointer states $M+2\binom M3\le M^3$ for $M\ge2$ only; it also holds at $M=1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

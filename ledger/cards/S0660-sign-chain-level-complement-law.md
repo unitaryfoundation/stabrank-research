@@ -4,7 +4,7 @@ aliases: [S0660]
 kind: lemma
 title: sign chain levels - target and complement have equal lattice depth, depth grows by at most 2 per level
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0562, S0101]
@@ -36,3 +36,4 @@ The level law behind every sign chain: a level contributes its $2$ only if neith
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build)
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N54.md`): Minor. All identities check pointwise. The "Consequently" clauses need $e^{\min}$ invariant modulo $L_S(V)$, which is Nakayama S0101, not in `uses`; "basis $B$ of pieces" must mean the pieces themselves. |
 - 2026-10-31 Per attacks/round36-referee/referee-N54.md, S0101 is invoked for $e^{\min}(V,t)=\min\{e:\varpi^et\in L_S(V)\}$ with $t\in L_V$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

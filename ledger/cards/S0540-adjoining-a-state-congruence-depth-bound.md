@@ -4,7 +4,7 @@ aliases: [S0540]
 kind: lemma
 title: adjoining a stabilizer state - a_max(V + Q(i)s) <= a_max(V) + k_0(V,s), the congruence depth of s against L_V
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S4180]
@@ -39,3 +39,4 @@ Every $(M+1)$-dimensional stabilizer span is $V+\mathbb Q(i)s$ for an $M$-dimens
 - 2026-10-06 created in round 28 by route 01 (adversary).
 - 2026-10-10 refereed Correct by round 29 route 17 (`attacks/round29-depth/17-referee-r28-01.md` Section 2): finiteness of $k_0$ via $R^{2^n}=L_V\oplus C$ (saturation), the inclusion $\varpi^{k_0}L_{V'}\subseteq L_V\oplus Rs$, and the quotient step re-derived; consistent with the refereed glue form [[S0701]], [[S0703]](i) ($\gamma=k_0$). Status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only the identity $a_{\max}=\max_te^{\min}$ is cited; see attacks/round36-referee/Y2-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

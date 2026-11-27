@@ -4,7 +4,7 @@ aliases: [S4400]
 kind: lemma
 title: top-shell components of an R-valued sum are pinned or carry an exact unit relation, no independence assumed
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2342, S3720]
@@ -36,3 +36,4 @@ Let $(s_l)_{l\le M}$ be stabilizer states with entries in $\{0\}\cup\mu_4$, supp
 - 2026-10-31 created in round 38 by agent P09.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q17.md`): Correct. Parity at each point, then S3720 with $d=3$ on 2-cells and on 3-cells of step at least 3; not (b) covers $\lvert T\rvert\ge4$. $M=1$ vacuous; $E=3$ and zero target checked. |
 - 2026-10-31 Created in round 38 by P09, attacks/round38-prove/P09-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

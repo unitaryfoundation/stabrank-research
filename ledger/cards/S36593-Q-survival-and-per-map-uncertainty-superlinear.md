@@ -14,7 +14,7 @@ related: [S1125, S35902, S35783, S36591, S36592, S36594, S36595]
 proofs: []
 referees: []
 superseded_by: S36633
-tags: [second-layer, W-state, survival-count, norm-based, open, round55]
+tags: [second-layer, W-state, survival-count, NORM-BASED, open, round55]
 lean:
 statement_sha: f49617bc0503513e
 ---

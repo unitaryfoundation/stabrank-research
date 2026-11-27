@@ -4,7 +4,7 @@ aliases: [S3894]
 kind: theorem
 title: Conditional rank bound at k = 5 for a hub tree of budget M^(3/2 - eps)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2342, S2880, S3883, S4090]
@@ -14,7 +14,7 @@ related: [S3029, S0622, S0623, S3885]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-5]
 referees: [attacks/round37-referee/referee-R02.md]
 superseded_by:
-tags: [round35, dicke, k5, recursive-hub-tree, superquadratic-reduction]
+tags: [round35, Dicke, k5, recursive-hub-tree, superquadratic-reduction]
 lean:
 statement_sha: 5846c522f0704cca
 ---
@@ -42,3 +42,4 @@ By S0623, if the hypothesis holds for all large $n$ with fixed $\epsilon_0$, the
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3029(3), k = 5.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: S2420 gives only the definition of $D_5$; the sealed citation means S4090, same definition.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R02.md`): Correct. S3883 with $B_{\mathrm{tot}}+1 \le (c+1)M^{3/2-\epsilon_0}$ gives $\delta\binom n5 \le (c+1)M^{5/2-\epsilon_0}D_5(T_*)$. Inversion gives exponent $10/(5-2\epsilon_0)$, constant uniform in $\epsilon_0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

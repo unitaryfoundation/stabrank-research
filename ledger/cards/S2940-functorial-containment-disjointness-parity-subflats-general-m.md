@@ -5,7 +5,7 @@ slug: functorial-containment-disjointness-parity-subflats-general-m
 kind: lemma
 title: Functorial containment and disjointness law for relative affine-phase subflats and hulls across general cell multiplicities
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -56,3 +56,4 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 - 2026-10-30 attacks/round35-repair/W2-E-report.md: S2802 entry unclear in the text.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; Lemma 1.1 is set theory plus S2462, S2900 and never invokes S2801 (R08).
 - 2026-10-30 attacks/round35-repair/W3-E-report.md: route 33 proves clause 4 directly; S2900 is not invoked; edge dropped, status unchanged.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

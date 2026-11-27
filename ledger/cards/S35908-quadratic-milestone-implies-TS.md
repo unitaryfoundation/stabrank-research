@@ -4,7 +4,7 @@ aliases: [S35908]
 kind: theorem
 title: reduction - the quadratic milestone gamma(m,m) >= c0 m^2 (S0338) implies wall removal TS (S35906) for every kappa, with m' = m and C = max(1, 1/c0)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0004, S0030]
@@ -35,3 +35,4 @@ Take $T'$ to be the product decomposition $(\sum_i\sigma_i)\otimes(\sum_j\sigma_
 
 - 2026-11-22 created in round 54 by line 04.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

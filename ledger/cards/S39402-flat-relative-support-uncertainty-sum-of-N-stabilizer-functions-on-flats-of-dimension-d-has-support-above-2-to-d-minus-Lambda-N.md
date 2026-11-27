@@ -4,7 +4,7 @@ aliases: [S39402]
 kind: theorem
 title: flat-relative support uncertainty - a nonzero combination of N stabilizer functions supported on flats of dimension at least d has support larger than 2^(d - Lambda(N) - 1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S36660, S39401]
@@ -39,3 +39,4 @@ Limits (S39403). The bound uses the minimum dimension. For $W_m^{\otimes J}$ the
 
 - 2026-11-23 created in round 60 by line 01 (formulation).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/06-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

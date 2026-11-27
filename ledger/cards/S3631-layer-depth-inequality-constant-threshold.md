@@ -4,7 +4,7 @@ aliases: [S3631]
 kind: theorem
 title: Layer depth inequality with threshold k-1+ceil((k/2)(e+3)) - no log n in S0620
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0100, S0620, S3621]
@@ -38,3 +38,4 @@ Consequently $e^{\min}\ge\frac2k\big(\frac n{kM^{1/k}}-k-1\big)-3$ when $a=k$, a
 
 - 2026-10-30 created in round 35 by agent succ-01.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R16.md`): Minor. The proof cites S3621, which assumes $\Lambda_k\setminus E\ne\emptyset$; if $\Lambda_k\subseteq U$ then $N=h_{\Lambda_k}(k)\le h_U(k)$ directly. All other hypotheses of S3621 verified. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

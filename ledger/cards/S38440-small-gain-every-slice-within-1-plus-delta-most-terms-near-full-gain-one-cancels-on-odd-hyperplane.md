@@ -4,7 +4,7 @@ aliases: [S38440]
 kind: lemma
 title: small gain - every slice decomposition of Psi has fewer than (1+delta) chi(Psi) terms, all but a delta/eta fraction of terms serve (1-eta)m slices, most slices within 1+eta; gain 1 forces a g-term cancellation on the odd-weight hyperplane (corrects S38372)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004]
@@ -41,3 +41,4 @@ Proof. Contracting with $\langle e_i|_C$ maps $\Psi\otimes W_m$ to $W_m(e_i)\Psi
 
 - 2026-11-23 created in round 58 by the referee of line 04 (file 06), superseding S38372 (wrong title and Description, correct Statement).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

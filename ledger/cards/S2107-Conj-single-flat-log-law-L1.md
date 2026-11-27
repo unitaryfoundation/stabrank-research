@@ -4,7 +4,7 @@ aliases: [S2107]
 kind: conjecture
 title: "Conj - single-flat log law (L1) - every stabilizer-spanned V on a single affine flat has a_max(V) <= 2 ceil(log2 dim V)"
 status: stated
-priority: high
+priority: parked
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100]
@@ -38,3 +38,4 @@ Known cases (all proved): $M\le4$ for arbitrary $\mu_4$ phases and $M\le5$ for r
 
 - 2026-10-14 created in round 30 by route 22.
 - 2026-10-14 checked by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): well-posed single-flat log law (L1); proved for M=5 general mu_4 in S2161, M=6,7 real in S2162, and M=8 real in S2221. Stays stated for general M.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

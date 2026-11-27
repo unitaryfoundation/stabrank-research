@@ -4,7 +4,7 @@ aliases: [S36030]
 kind: question
 title: Q-DR with capped restriction values - do even stabilizer configurations satisfying the layer-2 system and the dichotomy-restriction inequality with values min(chi, floor(n/2)+1) have at least (1/2 + eps) n members
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S35611, S35660, S35780, S35781]
@@ -45,3 +45,4 @@ The corrected form of [[S35783]]. That card's values "$\lfloor n/2\rfloor+1$" at
 
 - 2026-11-22 created in round 54 by referee 08 (of line 01), correcting S35783.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

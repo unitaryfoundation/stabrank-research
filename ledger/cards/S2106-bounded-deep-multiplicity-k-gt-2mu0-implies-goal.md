@@ -4,7 +4,7 @@ aliases: [S2106]
 kind: theorem
 title: S2105 (bounded deep multiplicity off a sparse set at a layer k > 2 mu_0) implies chi(D^n_k) >= n^(2 + 1/(3 mu_0)), hence S0622 and the goal
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0004, S0623, S4196]
@@ -41,3 +41,4 @@ using $\sum_{j=1}^{\mu_0}\binom Mj\le(M+1)^{\mu_0}-1$. Thus $(M+1)^{\mu_0}\ge\fr
 - 2026-10-30 At $\mu_0=4$ the sealed inequality still holds for large $n$ by slack (attacks/round36-referee/Y3-note.md, N3); other $\mu_0$ unchanged. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N48.md`): Minor. Route rests on S2104 at $\bar e(4)=4$. With S4196 at $\mu_0=4$ the budget $L_4/2$ overshoots $L_5/2$; the slack in $(\mu_0+1)(M+1)^{\mu_0}$ repairs this for large $n$. |
 - 2026-11-27 Retired the goal priority of this proved reduction after settlement of the exact target [[S0023]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

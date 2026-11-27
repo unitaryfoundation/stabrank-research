@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S3561, S0001, S4360]
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: []
-tags: [dicke, fixed-k, ambient-subflat, zero-crosstalk, 4-overlap, general-m, round32, krypton]
+tags: [Dicke, fixed-k, ambient-subflat, zero-crosstalk, 4-overlap, general-m, round32, krypton]
 superseded_by: S4360
 statement_sha: 0de82ec6149552a5
 ---

@@ -4,7 +4,7 @@ aliases: [S38295]
 kind: lemma
 title: product terms count additively - a decomposition of Psi tensor Theta into K product terms psi_t tensor theta_t has K >= dim span(psi_t) + dim span(theta_t) - 1 >= chi(Psi) + chi(Theta) - 1 (Sylvester); flattenings are additive in height
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001]
@@ -39,3 +39,4 @@ Use for the tower $W_m^{\otimes(j+1)}$ ([[S38190]]): a decomposition whose terms
 
 - 2026-11-23 created in round 58 by line 02 (tower across heights).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/07-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

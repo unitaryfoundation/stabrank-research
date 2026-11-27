@@ -4,7 +4,7 @@ aliases: [S2403]
 kind: theorem
 title: Phase-atom disjointness between deep 2-cells and 3-cells and 3-overlap valuation splitting on A_12 \ Q_12(zeta_12)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S2240, S2242, S2400, S4080]
@@ -44,3 +44,4 @@ Proved in `attacks/round31-argon/06-outside-layer-3cell-protrusion.md` Section 4
 - 2026-10-22 created in round 31 by agent 06.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N01.md`): Minor. All displays proved. "Codimension-1 hyperplane" needs $\lambda_{l_1}+\lambda_{l_2}$ non-constant on $A_{l_1}\cap A_{l_2}$; otherwise $H_{12}^{\mathrm{odd}}$ is empty or everything, and the containment still holds. |
 - 2026-10-30 attacks/round36-referee/Z1-report.md: setting and unit pair profile are S4080(0); clause 1 is proved directly in the route.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

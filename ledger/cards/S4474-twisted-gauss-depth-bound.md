@@ -4,7 +4,7 @@ aliases: [S4474]
 kind: theorem
 title: Twisted Gauss depth bound - a decomposition of the point indicator has depth at least 2n minus the largest rank of a difference of phase matrices
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0100]
@@ -38,3 +38,4 @@ Tight on: $\delta_0=\frac12(1+(-1)^x)$, rank $0$, $D=2$; $\delta_0=\frac1{1-i}(i
 
 - 2026-10-31 created in round 39 by agent L03.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T05.md`): Correct. $\lvert G\rvert^2=2^n\sum_{\ker\bar B}\psi$, a real character sum, so $0$ or $2^{n+k}$; norm forces unit times $\varpi^{n+k}$. Summing $\rho\delta_0$ and the ultrametric inequality give the corank and rank bounds. All fo
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

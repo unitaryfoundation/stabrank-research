@@ -4,7 +4,7 @@ aliases: [S0351]
 kind: conjecture
 title: c*_3 > 0: the third Dicke layer has cubic rank, chi(D^n_3) = Omega(n^3)
 status: stated
-priority: high
+priority: parked
 date: 2026-10-03
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0309]
@@ -37,3 +37,4 @@ The case $k=3$ of Note 6d, Problem 4 ($c^*_k>0$ for $k\ge2$); the two forms are 
 ## History
 
 - 2026-10-03 card created so that the layer-constant route to the goal is in the ledger.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

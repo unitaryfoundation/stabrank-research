@@ -4,7 +4,7 @@ aliases: [S2721]
 kind: theorem
 status: refereed
 priority: high
-tags: [dicke, affine-flats, origin-avoiding, shifted-subflat, matching-bound, column-multiplicity]
+tags: [Dicke, affine-flats, origin-avoiding, shifted-subflat, matching-bound, column-multiplicity]
 uses: [S0047, S1640, S2140, S2560, S2561, S2604, S2720]
 related: [S2562, S2568, S2722, S2723, S2724, S2725, S2727, S2728]
 created: 2026-10-22

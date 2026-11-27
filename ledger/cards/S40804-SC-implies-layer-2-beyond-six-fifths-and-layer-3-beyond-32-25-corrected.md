@@ -4,7 +4,7 @@ aliases: [S40804]
 kind: theorem
 title: SC(eta) implies chi(D^n_2) >= n^((6+eta)/5 - o(1)) and chi(D^n_3) >= n^((32+2eta)/25 - o(1)) with explicit ranges (corrects S40691) (NORM-BASED)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0301, S0314, S0320, S37700, S3796, S40800]
@@ -38,3 +38,4 @@ Corrected replacement for [[S40691]]. Restricts to $\eta\in(0,1)$ with `assumes:
 ## History
 
 - 2026-11-25 created in round 62 by referee 11 as corrected replacement for S40691.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S33893]
 kind: theorem
 title: singleton-class layer 2 - h_2(n) >= n for even n >= 8 and >= n + 1 for odd n >= 9; hence h_3(n) >= n for even n >= 10
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33890, S33892]
@@ -35,3 +35,4 @@ At the covering bound of [[S33892]](2) ($n-1$ for even $n$, $n$ for odd $n$) eve
 
 - 2026-11-22 created in round 52 by line 42.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/50-referee-42.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

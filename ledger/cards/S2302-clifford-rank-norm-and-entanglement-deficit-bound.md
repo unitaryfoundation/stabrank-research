@@ -14,7 +14,7 @@ related: [S2301, S2303, S2306]
 proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
-tags: [Clifford-rank, coefficient-norm, entanglement-deficit, Sinha-Lovitz, round31]
+tags: [Clifford-rank, coefficient-norm, entanglement-deficit, sinha-lovitz, round31]
 lean:
 statement_sha: 878b22b464cd2bd0
 ---

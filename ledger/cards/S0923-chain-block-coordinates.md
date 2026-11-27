@@ -4,7 +4,7 @@ aliases: [S0923]
 kind: lemma
 title: block coordinates of same-mode chain spans - leaf coefficient (z+nu)/2, siblings congruent mod R, each level halves
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0562, S0920]
@@ -35,3 +35,4 @@ The coordinate form behind Step 2 of [[S0663]] for every same-mode chain: depth 
 - 2026-10-10 created in round 29 by route 16.
 - 2026-10-10 refereed Correct by round 29 route 20 (`attacks/round29-depth/20-referee-16.md` Section 4). Notes: the formulas hold for any representation of $v$ in the pieces; with the analogous recursion for $y_b$ and for $x_u$ at level $0$ they give $L_V\subseteq\varpi^{-2(L+1)}L_B$, so $a_{\max}\le2(L+1)$ for every same-mode chain; the half-block pattern is a necessary (not sufficient) condition for depth $2(L+1)$. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N60.md`): Minor. Formulas hold. The $\nu$-dependent consequences need $N_b\ne\emptyset$, which the sealed phrase "N-cell (value $\nu$)" supplies only implicitly; without it the valuation clause fails (example in the notes). |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

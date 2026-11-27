@@ -4,7 +4,7 @@ aliases: [S3743]
 kind: proposition
 title: A deep-shadow hypothesis capped at B pieces gives chi(D^n_k) >= min(B+1, delta C(n,k) / D_k(T_*))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2880]
@@ -14,7 +14,7 @@ related: [S3550, S3549, S2346, S3221, S3220]
 proofs: [attacks/round35-repair/succ-13-15-note.md#s3743]
 referees: [attacks/round37-referee/referee-R04.md]
 superseded_by:
-tags: [dicke, super-quadratic, layer-slicing, capped-hypothesis]
+tags: [Dicke, super-quadratic, layer-slicing, capped-hypothesis]
 lean:
 statement_sha: d1113546f82de748
 ---
@@ -43,3 +43,4 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3743.
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3550.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R04.md`): Minor. Proof needs a rank-attaining decomposition with coefficients in $\mathbb Q(i)^\times$, which the note does not justify. S4170(2) plus minimality gives it in two lines. Rest is S2880(3) with $\lvert L\rvert\le M$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

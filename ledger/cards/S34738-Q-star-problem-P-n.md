@@ -4,7 +4,7 @@ aliases: [S34738]
 kind: question
 title: star problem - must any family of affine flats of odd vectors avoiding weight 3, whose points of weight 3 mod 4 partition the weights 7, 11, 15, ..., have at least c n^(1+delta) (conjecturally c n^3) members?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: []
@@ -46,3 +46,4 @@ Reformulation ([[S34735]]): count the least number of labelings $\ell_j:[n]\to\m
 
 - 2026-11-22 created in round 52 by line 68.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

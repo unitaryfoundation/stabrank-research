@@ -4,7 +4,7 @@ aliases: [S4464]
 kind: theorem
 title: Peak adds over independent sums and multiplies over tensors; exact peak of a down-set of product phases, at most s squared
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4460]
@@ -37,3 +37,4 @@ This is the exact interpolation between the sunflower (star, $K\le3s-2$, whateve
 
 - 2026-10-31 created in round 39 by agent L02.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T03.md`): Correct. The $u_U$ are orthonormal, the transition is triangular on a down-set, $A\cup B=T$ has $3^{|T|}$ solutions. Clause (3) needs renormalising at $0$ or a layer point, and the span does not change. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

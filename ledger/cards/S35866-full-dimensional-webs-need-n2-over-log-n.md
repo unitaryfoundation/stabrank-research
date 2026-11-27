@@ -14,7 +14,7 @@ related: [S35660, S35864, S35860]
 proofs: [attacks/round54-second-layer/03-adversary.md]
 referees: []
 superseded_by: S4103
-tags: [Dicke, second-layer, uncertainty, giant-web, restricted-class, norm-based]
+tags: [Dicke, second-layer, uncertainty, giant-web, restricted-class, NORM-BASED]
 lean:
 statement_sha: 013bcd86a3a0a342
 ---

@@ -4,7 +4,7 @@ aliases: [S4117]
 kind: theorem
 title: Shifted-cutoff component collapse eliminating shallow-e_3 and mixed-layer 3-cells, with the slicing threshold at a_N
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0041, S0047, S2240, S2342, S2343, S2640, S4060, S4080, S4081]
@@ -57,3 +57,4 @@ Proof. Clause 1: [[S2342]], [[S2343]] at $e_{\mathrm{sh}}=e_{\mathrm{cut}}$; the
 - 2026-10-30 created in round 36 by agent Z4 as corrected form of S2643.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: corrected form of S2643.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. Clause 1 direct from S2342(2) at $e_{\mathrm{sh}}=e_{\mathrm{cut}}$ plus S2240(2); clause 2 by containment; clause 3 is S4060 with $e=e_{\mathrm{cut}}+2$, whose $T$ equals sealed $T_*$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S4477]
 kind: proposition
 title: The single-core quadric pattern has at most 8 petals, by the minimum distance of RM(2,n), so its depth is at most 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S0100]
@@ -37,3 +37,4 @@ $q_a+q_b$ is a non-zero word of $\mathrm{RM}(2,n)$ with support $F_a\sqcup F_b$,
 
 - 2026-10-31 created in round 39 by agent L03.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T06.md`): Correct. Atoms partition the cube, $q_a+q_b$ has support $F_a\sqcup F_b$, RM(2,n) distance gives $k\le8$; identity and depth table $2,4,2,6,2,4,2$ recomputed for $k=2,\dots,8$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

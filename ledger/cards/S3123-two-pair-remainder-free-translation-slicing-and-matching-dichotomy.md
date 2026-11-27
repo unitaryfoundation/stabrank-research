@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-41]
 referees: []
-tags: [dicke, disjoint-pair-reflection, matching-number, remainder-free-slicing, deep-cell, round31]
+tags: [Dicke, disjoint-pair-reflection, matching-number, remainder-free-slicing, deep-cell, round31]
 superseded_by: S3956
 statement_sha: 576363eba21c3ea5
 ---

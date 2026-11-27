@@ -4,7 +4,7 @@ aliases: [S39020]
 kind: lemma
 title: Termwise weight-3 determinacy - a stabilizer state on C and R supported on odd strings and complete on a unit set I is determined on the hull of I by its slices at the units of I and at the weight-3 points through one unit, so weight 5 and higher can enter only through legality of maps or the coefficient vector
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ Meaning (route file Corollary 3, "three channels"). For terms complete on $I$, e
 
 - 2026-11-23 created in round 59 by line 11.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/14-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

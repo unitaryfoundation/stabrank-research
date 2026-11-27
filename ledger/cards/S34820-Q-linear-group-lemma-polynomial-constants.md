@@ -4,7 +4,7 @@ aliases: [S34820]
 kind: question
 title: LG with polynomial constants - is there alpha < 2 with a cancelling group of E-multiplicity at most K nonzero on at most C_0 K^alpha |G| weight-3 points, for every K
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S34736]
@@ -37,3 +37,4 @@ By [[S34821]] it implies the polynomial group lemma [[S34739]] with $\beta=1+\al
 
 - 2026-11-22 created in round 52 by referee line 71 (fix for the `concludes` field of S34737).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S36864]
 kind: theorem
 title: LNP0 implies NP with threshold zero and NP-B at every threshold; conversely every local proof of NP or NP-B proves LNP0
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S36991, S36862]
@@ -35,3 +35,4 @@ Direct part: a padding $P$ of a top term $t$ of such a decomposition $T$ makes $
 
 - 2026-11-22 created in round 55 by line 12.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/16-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): [[S36863]] is refuted, so this reduction no longer bears on an open card.

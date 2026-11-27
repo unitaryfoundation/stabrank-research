@@ -4,7 +4,7 @@ aliases: [S3841]
 kind: theorem
 title: Reed-Muller degree 2(rho-1) of phase-sum predicates on subflats of a relative affine-phase flat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2620, S2940]
@@ -39,3 +39,4 @@ Route 33 Theorem 4.2(1); `attacks/round35-repair/referee-R08.md`, section S2945.
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2945.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N45.md`): Correct. On $A_{T,a}$ relative phases are signs of degree $\le2$, so $r_{\lambda,\mathrm{rel}}=0$; S2620(1),(3) on $F$ give the degree and support bounds. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ related: [S2763, S2422, S2421, S2567, S3899, S2962]
 proofs: [attacks/round31-argon/24-swap-pair-subcube-protrusion.md, attacks/round36-referee/referee-N09.md, attacks/round35-repair/W2-F-note.md#sec-7]
 referees: [attacks/round36-referee/referee-N89.md]
 superseded_by:
-tags: [round36, dicke, downward-induction, swap-heavy-branch, column-multiplicity, reed-muller]
+tags: [round36, Dicke, downward-induction, swap-heavy-branch, column-multiplicity, reed-muller]
 lean:
 statement_sha: e93148b05154f97d
 ---

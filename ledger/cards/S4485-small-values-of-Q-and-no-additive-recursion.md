@@ -4,7 +4,7 @@ aliases: [S4485]
 kind: proposition
 title: Q(1) = Q(2) = 2, Q(3) = Q(4) = 4, fs(D^4_1) = 4; additive recursions for fs of layers fail at (4,0) and, with k-1, at (2,1), (4,1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0004, S4481]
@@ -40,3 +40,4 @@ By S4484(3), a positive gain with $k-1$ at $(2m,1)$ would be a new decomposition
 - 2026-10-31 created in round 39 by agent L04.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T08.md`): Correct. Fano colouring proof of $Q(3)\ge4$ rechecked step by step, including the reference change and the odd-weight fact; the three failed recursions follow from the values $Q(1..4)$, $\mathrm{fs}(D^2_1)=2$, $\mathrm{fs}(D^4_1)
 - 2026-10-31 $Q(n)$ here is $E(n)$ of S0039. These values were already there. The next values are not the tower: $E(6)\le7$ by S4532.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

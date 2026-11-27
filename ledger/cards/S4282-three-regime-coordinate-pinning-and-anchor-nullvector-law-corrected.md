@@ -14,7 +14,7 @@ related: [S3562, S3563, S3992, S0023, S0045, S0351, S0622, S2149, S0001, S0004, 
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md, attacks/round36-referee/referee-N87.md]
 referees: [attacks/round36-referee/referee-N119.md]
 superseded_by:
-tags: [dicke, three-regime, shifted-cone, coordinate-pinning, anchor-difference, nullvector, round36, successor]
+tags: [Dicke, three-regime, shifted-cone, coordinate-pinning, anchor-difference, nullvector, round36, successor]
 lean:
 statement_sha: 02d5e33f8768c86b
 ---

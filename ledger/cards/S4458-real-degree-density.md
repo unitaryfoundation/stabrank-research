@@ -4,7 +4,7 @@ aliases: [S4458]
 kind: proposition
 title: Density at least 2^(-D) for combinations of phases of real degree at most D, independent of the number of terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -35,3 +35,4 @@ The Schwartz-Zippel bound on the cube. It has no term in $s$: for example $\math
 
 - 2026-10-31 created in round 39 by agent L01.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T02.md`): Correct. The Schwartz-Zippel induction on the cube is complete, including $f_1=0$, $D=0$ and $D\ge n$. Both tight examples recomputed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

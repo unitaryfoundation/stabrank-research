@@ -4,7 +4,7 @@ aliases: [S1326]
 kind: computation
 title: product one-ancilla 0/1 lifts of two-strand chain spans with L <= 3 lose at least (M-2)/2 ranks
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0662, S0663, S0921, S0924, S1320, S1321]
@@ -36,3 +36,4 @@ The simplest lifts of the deep integral vectors of [[S0663]] keep the slices ins
 
 - 2026-10-10 created in round 29 by route 36.
 - 2026-10-10 refereed Correct after fixes by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 7): script logic and the $L=3$ log checked (the $L=1,2$ runs have no log). Statement fixed before first build: old "for every pair of $0/1$ vectors $a,b\in V$", new "for every pair of distinct nonzero $0/1$ vectors $a\ne b$ of $V$ (as enumerated by route 16's search, [[S0924]])", plus the parenthesis covering $a=b$, $a=0$, $b=0$ by [[S0921]] (the script loops over $i<j$ only). Description: "none threatens [[S0925]]" replaced by the open rank question for $\tilde t$. `uses` gains S0921, S0924. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

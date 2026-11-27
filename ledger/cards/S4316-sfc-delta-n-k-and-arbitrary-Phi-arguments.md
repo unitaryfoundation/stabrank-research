@@ -4,7 +4,7 @@ aliases: [S4316]
 kind: theorem
 title: sfc(delta_{n,k}) = O_k(log n), so a bound valid for arbitrary Phi certifies at most O_k(log n)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round37-referee
 uses: [S0001, S0004]
@@ -43,3 +43,4 @@ Proof. Note 8, Theorem 3. Choose $m$ random coordinate subspaces $u_{S_t}$ with 
 - 2026-10-31 created in round 37 by agent Y15 as the corrected form of S0340.
 - 2026-10-31 Created as corrected form of S0340: sfc bound and a formal consequence for arbitrary $\Phi$, PSV clause moved to the Description; attacks/round37-referee/Y15-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R37.md`): Minor. Union bound, $Y(x)$ and the consequence rechecked for every $1\le k\le n$. $\delta_{n,k}$ is defined neither in the sealed text nor in `uses`; read it as the indicator of $\Lambda_k$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

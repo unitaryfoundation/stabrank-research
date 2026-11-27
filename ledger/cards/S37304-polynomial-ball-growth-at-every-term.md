@@ -4,7 +4,7 @@ aliases: [S37304]
 kind: theorem
 title: polynomial ball growth at every term - |B(u,r_J)| at least min(2^J, pi_u/(42 r_J)) with r_J = 4 Lambda(K) 22^J, so no geometric chain surrounds any term, and a term with pi_u at least 336 Lambda(K) has (pi_u/(14784 Lambda(K)))^beta nearby terms fixed by one block Pauli
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S37302, S37023, S36780, S36660]
@@ -35,3 +35,4 @@ Theorem M (S37023) with the law supplied at every centre by S37302 ($C=7$, $r_0=
 
 - 2026-11-23 created in round 56 by line 02.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/05-referee-02a.md, attacks/round56-milestone/06-referee-02b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

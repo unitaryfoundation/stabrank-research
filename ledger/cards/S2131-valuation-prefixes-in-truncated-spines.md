@@ -4,7 +4,7 @@ aliases: [S2131]
 kind: proposition
 title: "Valuation prefixes lie in truncated spines in same-mode sign chains"
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0164, S0920, S0923, S2127, S4212]
@@ -39,3 +39,4 @@ Proposition 3.2 of `attacks/round30-structure/23-cell-01-rank.md`. Unifies the v
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.8): valuation prefixes in truncated spines verified. Status set to refereed.
 - 2026-10-31 Edge S0165 re-pointed to S4212: clause 3 cites part (2), unchanged and same label; see attacks/round36-referee/Y5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

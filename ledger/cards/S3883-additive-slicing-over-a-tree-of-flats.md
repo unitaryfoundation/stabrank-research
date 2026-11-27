@@ -4,7 +4,7 @@ aliases: [S3883]
 kind: theorem
 title: Additive outer-branch-free slicing inequality over a rooted tree of flats satisfying subflat slicing
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0047, S2880, S3797]
@@ -14,7 +14,7 @@ related: [S3026, S2889, S3884, S3885]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-2, attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-4]
 referees: [attacks/round36-referee/referee-N78.md]
 superseded_by:
-tags: [round35, dicke, recursive-hub-tree, additive-hub-bound, outside-layer]
+tags: [round35, Dicke, recursive-hub-tree, additive-hub-bound, outside-layer]
 lean:
 statement_sha: 41a5333332f80fca
 ---
@@ -45,3 +45,4 @@ Proof: at each node, subadditivity of $h$ and $h_S(k) = |S|$ for $S \subseteq \L
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3026(1).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: notation only.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N78.md`): Correct. Root by S2880(3) with the sealed convention, other nodes by hypothesis; $h_S(k)=|S|$ on the layer, subadditivity, and a leaf-up induction give both inequalities. Nesting of flats is not needed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S39265]
 kind: theorem
 title: re-rooted descent - gamma(m,M) >= (1+delta) ceil(M/2) for all M <= m^2 2^(-C0 sqrt(log m)) (1+delta)^(-5); UTG holds at single-block bases up to rank m^(2-o(1))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S0030, S0301, S38760, S39260]
@@ -14,7 +14,7 @@ related: [S39261, S39266, S0338, S0350, S37385]
 proofs: [attacks/round59-bk-star/18-uniformity-in-Psi.md]
 referees: [attacks/round59-bk-star/20-referee-18.md]
 superseded_by:
-tags: [W-product, gamma, descent, uniformity, norm-based]
+tags: [W-product, gamma, descent, uniformity, NORM-BASED]
 lean:
 statement_sha: 7dd599dbf34af377
 ---
@@ -50,3 +50,4 @@ NORM-BASED, through S38760 (Theorem CC, [[S36820]], [[S2303]](2)).
 
 - 2026-11-23 created in round 59 by line 18 (uniformity in Psi).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/20-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

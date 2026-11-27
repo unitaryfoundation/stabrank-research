@@ -4,7 +4,7 @@ aliases: [S4111]
 kind: proposition
 title: Decoupled column-class layer bound on intersection flats and the heavy-triple dimension sum
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0041, S2560, S2562]
@@ -14,7 +14,7 @@ related: [S2565, S2561, S2567, S4064]
 proofs: [attacks/round31-argon/14-extremal-flats-krawtchouk-fanout.md, attacks/round36-referee/referee-N04.md]
 referees: [attacks/round37-referee/referee-R31.md]
 superseded_by:
-tags: [dicke, intersection-flat, column-multiplicity, successor]
+tags: [Dicke, intersection-flat, column-multiplicity, successor]
 lean:
 statement_sha: 7e0d454c6f4671ee
 ---
@@ -48,3 +48,4 @@ Proof. Clause 1: [[S2562]](1) applied to the flat $A_T$, and [[S2560]](2) for th
 - 2026-10-30 created in round 36 by agent Z4 as successor of S2565.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: successor of S2565.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R31.md`): Correct. Clause 1 is S2562(1) on the flat $A_T$ with the meet law S2560(2); $d_T=0$ checked by hand; clause 2 adds two inequalities. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

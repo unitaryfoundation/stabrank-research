@@ -14,7 +14,7 @@ related: [S2726, S2345, S2346, S3743]
 proofs: [attacks/round35-repair/W2-C-note.md#s3831]
 referees: [attacks/round37-referee/referee-R06.md]
 superseded_by:
-tags: [dicke, high-deep-locus, overlap, slicing, successor]
+tags: [Dicke, high-deep-locus, overlap, slicing, successor]
 lean:
 statement_sha: d1316c26da0a2976
 ---

@@ -4,7 +4,7 @@ aliases: [S1761]
 kind: computation
 title: all 63 unions of layers on 5 qubits - exact chi (1,2,3,4 for 6,17,28,12 targets), e_min in {0,2}, e_min = 2 exactly for 20 targets each with a unique optimal decomposition
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0004, S0100, S0101, S0373, S1429]
@@ -34,3 +34,4 @@ Ground truth for [[S0925]] and [[S0727]] on symmetric $0/1$ targets. Method: exh
 
 - 2026-10-10 created in round 30 by route 08.
 - 2026-10-10 refereed Correct by round 30 route 13 (`attacks/round30-structure/13-referee-08.md`); `uses` drops S0589 (to be deprecated; the 4-qubit lists are computed directly, not taken from it). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3682]
 kind: theorem
 title: Type 2+2 top-pair lock at depth e_sh + 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2400, S2860, S3680, S3681, S4122]
@@ -41,3 +41,4 @@ Note section 2. Route Thm 1.2(1). S2683(3a), (3b).
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3341.
 - 2026-10-30 Round 36: needs S2683 (3a), (3b) on the pure cell, which stand, and S4122 states (3b) there at every gap; attacks/round36-referee/Z5-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N77.md`): Correct. Balance mod $\varpi^3$ redone directly for $\delta = 1, 2, \ge 3$; it agrees with S3680, S3681 at $(m_1, m_2) = (2,0), (0,2), (0,0)$ and $\ell_{13} \oplus \ell_{14} = \ell_{34}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

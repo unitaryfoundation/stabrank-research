@@ -4,7 +4,7 @@ aliases: [S37940]
 kind: proposition
 title: spread product decompositions (corrected S37783) - W_m (x) W_m and W_m^(x)3, m = 2^r, r >= 3, in m^2/4 resp. m^3/8 disjoint product terms with every single-block Pauli projector dropping at most 1 resp. m/2; pair products of W_m^(x)3 always share m/16
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0337]
@@ -41,3 +41,4 @@ Proof of (c): pick $i\ne j$ among the $X$-ones of $Q$ in one block and restrict 
 
 - 2026-11-23 created by the round-57 referee of line 04 (`09-referee-04.md`) as the corrected form of S37783 (statement (d): $z\ne z'$, $\omega'\in\{\pm1,\pm i\}$).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

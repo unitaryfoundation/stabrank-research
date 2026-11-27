@@ -4,7 +4,7 @@ aliases: [S35507]
 kind: theorem
 title: reduction - RD3 (S35506) with exponent theta gives chi(D^n_3) >= n^(1+2 theta)/(30 C^2), hence the superlinear third layer S33281
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S35500]
@@ -37,3 +37,4 @@ For $\theta>\frac12$ the same proof gives [[S0622]] at $k=3$ and hence the goal,
 
 - 2026-11-22 created in round 53 by line 09.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/11-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S35863]
 kind: question
 title: QJ - is the rank of J_m = 1{|x| = 1 mod 4, |x| >= 5} over stabilizer states avoiding weight 1 superlinear? (known between m/2 - 2 and 2 m ceil(log2 m))
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004]
@@ -41,3 +41,4 @@ Flat version: is the least number $\alpha(m)$ of flats partitioning $\mathrm{Odd
 
 - 2026-11-22 created in round 54 by line 03.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1667]
 kind: lemma
 title: top-span exchange - e_min(V,t) <= a_max(V_W) for the span V_W of the negative pieces of any decomposition in V; with S0620 a layer bound
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0041, S0100, S0101, S0164, S0620, S4180]
@@ -36,3 +36,4 @@ Route file Lemma 4.1.
 - 2026-10-10 refereed by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 6): $h\in L_S(V)$, $c=t-h\in L_{V_W}$, $L_S(V_W)\subseteq L_S(V)$, [[S0101]], [[S0103]] on $V_W$, [[S0620]] re-checked. Correct after a Statement fix made before the first build: old "For $t=\mathbf 1_{\Lambda_k}$, $N=\binom nk$," new "For $t=\mathbf 1_{\Lambda_k}$ with $k\ge2$, $N=\binom nk$," ([[S0620]] is proved for $k\ge2$). Status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only $a_{\max}(V)\le M\log_2M$ is used; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N86.md`): Correct. $h\in L_S(V)$, $c=t-h\in L_{V_W}$, $\varpi^{a}c\in L_S(V_W)\subseteq L_S(V)$, then S0101, S4180, and S0620 with $D_k$ nondecreasing. No rank-attainment or independence of pieces is used. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

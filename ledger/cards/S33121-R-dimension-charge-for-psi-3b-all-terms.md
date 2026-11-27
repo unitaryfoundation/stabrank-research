@@ -4,7 +4,7 @@ aliases: [S33121]
 kind: theorem
 title: every decomposition T of W_3 tensor W_b has sum over T of 2^(-dim of R-support) <= 6(|T| - ceil(b/2)); over D(3,b), sum of 2^(-k_s) <= 24(|T| - ceil(b/2))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0326, S32891, S32892, S33120]
@@ -35,3 +35,4 @@ Improves [[S32981]] (b), $\sum_T2^{-k_s}\le\frac{336}5e$, to $24e$, and [[S32802
 
 - 2026-11-21 created in round 52 by line 13.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/20-referee-13.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

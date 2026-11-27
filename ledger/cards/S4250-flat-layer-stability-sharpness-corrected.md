@@ -4,7 +4,7 @@ aliases: [S4250]
 kind: proposition
 title: sharpness of flat-layer stability corrected - Hamming cosets at density 1/d without swap pairs, even-block codes needing order eps^(-2/k) constraints, 1/eps big classes
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0041, S1640]
@@ -48,3 +48,4 @@ Proof of (2). Put $p(r)=[t^k](\cosh t)^r$. The weight-$k$ words of $F$ number $s
 - 2026-10-31 created in round 36 by agent Y9 as the successor of S1642.
 - 2026-10-31 Created by Y9 as the successor of S1642. attacks/round36-referee/Y9-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N116.md`): Correct. (1), (3) rechecked. (2): $p(r)=\sum_mc_m\binom rm$ gives $p(r)\le\frac rqp(q)$; $q\ge k$ gives $\epsilon_\infty\ge(k-1)!!(2q)^{-k/2}$, so constant $\frac18$. New inequality has the right direction. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

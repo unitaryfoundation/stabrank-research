@@ -4,7 +4,7 @@ aliases: [S4163]
 kind: lemma
 title: Intra-fibre saturation exponent bound and transversal singleton-fibre subflats, corrected
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0100, S0425, S0500, S2162, S2462]
@@ -50,3 +50,4 @@ Proof of the bounds in clause 1, from N14. Normalise the first column. For $\rho
 - 2026-10-30 created in round 36 by agent Z9, corrected form of S2903.
 - 2026-10-30 Created in round 36 by agent Z9, corrected form of S2903; see attacks/round36-referee/Z9-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N34.md`): Minor. Route proves the saturation inclusion over $\mathbb{Z}_{(2)}$, sealed text is over $R$: tensor with $R = \mathbb{Z}_{(2)} \oplus i\mathbb{Z}_{(2)}$. Exponent ceilings re-derived from $0/1$ determinants. Clause 2 restrict
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

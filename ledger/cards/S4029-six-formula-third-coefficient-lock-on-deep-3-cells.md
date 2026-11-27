@@ -4,7 +4,7 @@ aliases: [S4029]
 kind: lemma
 title: Six-formula lock of the third coefficient on deep 3-cells modulo varpi to the power minus e_3 plus 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S4028, S4080]
@@ -42,3 +42,4 @@ Clause 2 of S3246 has no successor. It dropped the superset hypothesis and the c
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3246 clause 1.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: phases $\rho$ are S4080(2), (3), (4a).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. $c_1+\rho c_2+\sigma c_3\in\varpi^{-(e_3-2)}R$ and $2c_3\in\varpi^{-(e_3-2)}R$ give the congruence; $\rho$, $\sigma$ from S4080 and S4028, recomputed; all six values follow. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

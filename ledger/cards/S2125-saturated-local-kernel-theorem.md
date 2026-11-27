@@ -4,7 +4,7 @@ aliases: [S2125]
 kind: theorem
 title: "Saturated Local Kernel Theorem for deep pieces"
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S2100, S2120, S4252]
@@ -39,3 +39,4 @@ Theorem 2.2 of `attacks/round30-structure/23-cell-01-rank.md`. Strengthens the t
 - 2026-10-31 Per attacks/round36-referee/referee-N64.md, S0164 is never invoked; the same referee's S0165 is left to the repair agents.
 - 2026-10-31 Edge S0165 dropped: route 23 Thm 2.2 never invokes it, as referee N64 records; see attacks/round36-referee/Y5-report.md.
 - 2026-10-31 Takes notation and the bound on e_loc from the preamble, kept in S4252. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

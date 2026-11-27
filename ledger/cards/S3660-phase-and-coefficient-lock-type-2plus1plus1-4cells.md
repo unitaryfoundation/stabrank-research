@@ -4,7 +4,7 @@ aliases: [S3660]
 kind: theorem
 title: Phase and coefficient lock on Type 2+1+1 deep 4-cells at e_4 >= e_sh + 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2680, S2940]
@@ -45,3 +45,4 @@ Compare S3089(2), third bullet, which records a weaker form with a point outside
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3320.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. S2240(1) and the ultrametric inequality give both valuations; reduction mod $\varpi^3$ gives $\tau_{l_4}\overline{\tau_{l_3}} \equiv -\varpi^{e_4}\tilde{c}_{123}$, the sealed congruence with no conjugate. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

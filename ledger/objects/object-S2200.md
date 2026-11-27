@@ -16,12 +16,12 @@ A **coordinate-free bridge forest** $\mathfrak{F} = (\mathcal{F}, \{B_p\}_{p \in
 
 ## Refereed (6)
 
-- [[S2201-pinned-block-forest-decomposition|S2201]] **refereed** Pinned-Block Forest Decomposition Theorem for coordinate-free bridge forests (theorem, priority high)
-- [[S2203-coordinate-free-bridge-forest-log-depth|S2203]] **refereed** Coordinate-Free Bridge-Forest Logarithmic Depth Theorem (S0925 for general bridge forests) (theorem, priority high)
-- [[S2205-loopy-bridge-pseudoforest-self-pinning|S2205]] **refereed** Loopy Bridge-Pseudoforest Self-Pinning and Rootless Gluing Theorem (theorem, priority high)
+- [[S2201-pinned-block-forest-decomposition|S2201]] **refereed** Pinned-Block Forest Decomposition Theorem for coordinate-free bridge forests (theorem, priority archived)
+- [[S2203-coordinate-free-bridge-forest-log-depth|S2203]] **refereed** Coordinate-Free Bridge-Forest Logarithmic Depth Theorem (S0925 for general bridge forests) (theorem, priority archived)
+- [[S2205-loopy-bridge-pseudoforest-self-pinning|S2205]] **refereed** Loopy Bridge-Pseudoforest Self-Pinning and Rootless Gluing Theorem (theorem, priority archived)
 - [[S2508-loopy-cluster-bridge-hypergraph-definition|S2508]] **refereed** Loopy cluster bridge hypergraphs in F_2^n (definition)
-- [[S4253-bridge-forest-cell-constancy-and-gluing|S4253]] **refereed** forced cell-constancy dichotomy and forest gluing in coordinate-free bridge forests (theorem, priority high)
-- [[S4272-subforest-cut-ideal-rank-deficit-corrected-cost|S4272]] **refereed** Subforest cut-ideal rank deficit for bridge forests with the cost bound restricted to flat or full child zones (theorem, priority high)
+- [[S4253-bridge-forest-cell-constancy-and-gluing|S4253]] **refereed** forced cell-constancy dichotomy and forest gluing in coordinate-free bridge forests (theorem, priority archived)
+- [[S4272-subforest-cut-ideal-rank-deficit-corrected-cost|S4272]] **refereed** Subforest cut-ideal rank deficit for bridge forests with the cost bound restricted to flat or full child zones (theorem, priority archived)
 
 ## Refuted: do not state these again (5)
 

@@ -4,7 +4,7 @@ aliases: [S0108]
 kind: proposition
 title: all depth adversaries (deep chain, Hadamard, gadgets, doubling, double Haar, Z4 ladder, pairs) have exchange depth <= 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0100, S0101, S0055, S0039, S4181]
@@ -37,3 +37,4 @@ Referee notes (08, §7): the lattice computations for the deep chain (block indi
 - 2026-10-30 Edge S0110 re-pointed to S4181: only clause (i) and depth at most 2 at rank 2 are used; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N85.md`): Minor. Every family recomputed. Only slip: route Prop 4.1 writes $P_t=Q_t\sqcup X_{t+1}$ at $t=L$, where $P_L=Q_L$; dimension count ($2L+1$ independent pieces, $2L+1$ blocks) repairs it. |
 - 2026-10-31 Routes 37 and 47 cited by the sealed text were pruned while named by number only; restored from git and named here, per `attacks/round36-referee/referee-N85.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

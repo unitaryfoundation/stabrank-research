@@ -7,7 +7,7 @@ referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, general-k, ambient-subflat, reed-muller, kraft-inequality, polynomial-method]
+tags: [Dicke, general-k, ambient-subflat, reed-muller, kraft-inequality, polynomial-method]
 uses: [S2940, S3093, S3260, S3267, S3268]
 related: [S0622, S2107, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]

@@ -4,7 +4,7 @@ aliases: [S35002]
 kind: computation
 title: exhaustive exact check that the subspace rank of (|0> + 2|1>) tensor C^2 is 4 and of (|0> + 2|1>) tensor C^4 is 7
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34640]
@@ -35,3 +35,4 @@ Computer confirmation, for this $\phi$, of the values proved by hand in [[S34640
 
 - 2026-11-22 created in round 52 by numerics task NV.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NV-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

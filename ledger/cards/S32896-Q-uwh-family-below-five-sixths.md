@@ -4,7 +4,7 @@ aliases: [S32896]
 kind: question
 title: is there F with chi(W_b+F) + chi(W_b-F) + chi(F) <= (5/6 - eta) b for all large b? (would give lambda(3) < 5/6)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S32894]
@@ -33,3 +33,4 @@ A pure $W$-state question equivalent to lowering the slope $\frac56$ inside the 
 
 - 2026-11-21 created in round 52 by line 04 (adversary).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2150, S2346, S2405, S4115]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4115
-tags: [dicke, pair-elimination, general-mu0, 2-adic-slicing, spanning-tree, shell-free, round31]
+tags: [Dicke, pair-elimination, general-mu0, 2-adic-slicing, spanning-tree, shell-free, round31]
 statement_sha: 1aac22ac877005a7
 ---
 

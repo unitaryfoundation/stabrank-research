@@ -4,7 +4,7 @@ aliases: [S40604]
 kind: proposition
 title: global N-qubit annulus-forcing ceiling (corrects S40409) - sign-free Lemma P escapes S37853(a), but single-annulus forcing with threshold F(K) >= a K^lambda caps R5 descents on N qubits at O(N^(2/(1+lambda))) (O(N^(4/3)) for Lambda)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S35821, S36660, S37853, S37880, S38018, S40403, S40404, S40602]
@@ -37,3 +37,4 @@ Corrected replacement for [[S40409]]. Adds the missing hypothesis $u\in N$ in (a
 ## History
 
 - 2026-11-25 created in round 62 by referee 06 as corrected replacement for S40409.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

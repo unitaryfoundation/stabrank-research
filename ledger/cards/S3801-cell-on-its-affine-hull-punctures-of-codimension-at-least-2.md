@@ -4,7 +4,7 @@ aliases: [S3801]
 kind: lemma
 title: a realised cell on its affine hull - same punctures, all of codimension at least 2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2100, S3800]
@@ -39,3 +39,4 @@ The sealed consequence for a single codimension-1 puncture of $A_T$ (then $\Omeg
 
 - 2026-10-30 created in round 35 by agent W2-B as the primary successor of S2484.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N17.md`): Correct. Three clauses follow from $T(x)=T$ on $\Omega_T$, and S3800 applies with $E=\Omega_T$, $G=A_l$, since $A_l\cap F_*=B_l\cap F_*$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

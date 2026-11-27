@@ -4,7 +4,7 @@ aliases: [S0761]
 kind: lemma
 title: middle-layer lift - rho_2(delta_{2k,k}) = rho_2(delta_{2k-1,k-1})
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S4230]
@@ -34,3 +34,4 @@ Route file section B, Lemma B.1; the lift is checked pointwise at $k=4$ by `uv r
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (b)): Correct. Both directions re-derived (restriction to $x_{2k}=1$; the lift $\tilde G=(G\times\{1\})+\{0,(\mathbf 1,1)\}$ is a flat of dimension $\dim G+1$); the lift of an independently found 5-flat decomposition of $\delta_{7,3}$ checked pointwise against $\delta_{8,4}$ (`scripts/r29_21_sat.py 7 5 3 --lift`). Status set to refereed.
 - 2026-10-31 Takes the definition of $\rho_2$; its sealed text names S0342, read S4230; attacks/round36-referee/Y7-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

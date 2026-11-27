@@ -4,6 +4,7 @@ aliases: [S0325]
 kind: computation
 title: complete lists of optimal decompositions: 2 at (3,3), 11,208 in 483 orbits at (3,4), 39,453 in 597 orbits at (4,4)
 status: proved
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0301, S0316, S0321, S0372, S0326, S0373]
@@ -37,3 +38,4 @@ Note 6i, Proposition 7. The $(3,4)$ list is produced by the one-up route (every 
 - 2026-10-04 third enumeration of the (3,4) list, complete by the slice lemma alone (two all-visible lifts from a rank-4 three-qubit base, `attacks/dicke-program/proofs/wproduct_chain/`, record sha256 4931962e713c510d...): 11,208, identical as a set to the two earlier lists; the paper's proof of completeness now rests on it. The 16,080 minimal four-term decompositions of g_2 (x) g_2 were re-derived independently there as well (record sha256 30ea1d0e7bf86e3b...).
 - 2026-10-05 `uses` gains [[S0373]] (the slice lemma `lem:slice`, which this proof invokes; now machine-checked).
 - 2026-10-27 proof pointer `attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/` (a directory) replaced by `attacks/dicke-program/proofs/gamma_3b_data/results/pod_2026-10-02/SUMMARY.md`: the raw records were removed from the repository under ledger rule 8; the summary carries the certified facts, run metadata and a SHA-256 manifest, and the records remain at git commit 337c0eb. Statement untouched.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

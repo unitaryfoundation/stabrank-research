@@ -4,7 +4,7 @@ aliases: [S4156]
 kind: theorem
 title: Codimension-1 puncture immunity of odd affine sums and codimension-2 law on hulls of subsets of a punctured cell
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2841]
@@ -14,7 +14,7 @@ related: [S2842, S3800, S3801]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-31, attacks/round36-referee/referee-N12.md]
 referees: [attacks/round36-referee/referee-N34.md]
 superseded_by:
-tags: [round36, dicke, punctured-cell, codimension-1-immunity, sunflower-subflat, affine-hull]
+tags: [round36, Dicke, punctured-cell, codimension-1-immunity, sunflower-subflat, affine-hull]
 lean:
 statement_sha: 049d77a36f284085
 ---
@@ -47,3 +47,4 @@ Route 28 Theorem 3.1. Clause 3 uses `S2841`(1) for $F_p \cap \Lambda_k = \{x_1, 
 - 2026-10-30 created in round 36 by agent Z8 as the corrected form of S2842.
 - 2026-10-30 Created as corrected S2842: false inclusion removed, clause 2 widened to any non-empty subset of the cell; attacks/round36-referee/Z8-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N34.md`): Correct. Affine-functional parity, and a flat disjoint from $E$ has codimension $\ge 2$ in $\operatorname{aff}(E)$; clause 3 adds S2841(1). Corrected inclusion $F_E \subseteq F_* \cap A_T^{(k)}$ is immediate. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

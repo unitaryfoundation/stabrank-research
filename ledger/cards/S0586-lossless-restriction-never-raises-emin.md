@@ -4,7 +4,7 @@ aliases: [S0586]
 kind: lemma
 title: lossless restriction never raises exchange-minimal depth - chi(t|F) = chi(t) implies e_min(t|F) <= e_min(t)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0001, S0100, S0101]
@@ -33,3 +33,4 @@ Each stabilizer state of $V$ restricts to a stabilizer state on $F$ or to $0$, s
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Correct. Lemma 4.2 proves every clause: $\rho$ is injective by rank count, $\rho(L_S(V))\subseteq L_S(\rho(V))$, Nakayama both sides; slice is $F=\{x_n=0\}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

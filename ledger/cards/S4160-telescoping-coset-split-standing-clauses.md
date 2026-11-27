@@ -4,7 +4,7 @@ aliases: [S4160]
 kind: theorem
 title: Telescoping coset split on a subflat - partition, outer annihilation, inner full-support merging
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S2360]
@@ -14,7 +14,7 @@ related: [S2881, S0543, S2242, S2342, S2525]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-2, attacks/round36-referee/referee-N14.md]
 referees: [attacks/round36-referee/referee-N34.md]
 superseded_by:
-tags: [round36, dicke, telescoping-coset, intersection-hub, full-support-collapse]
+tags: [round36, Dicke, telescoping-coset, intersection-hub, full-support-collapse]
 lean:
 statement_sha: fab4fd36fef32625
 ---
@@ -52,3 +52,4 @@ Proof of 4. At $x$, $c_{l_1}\tau_{l_1}(x) + c_{l_2}\tau_{l_2}(x) = \mathbf{1}_{\
 - 2026-10-30 created in round 36 by agent Z9, successor of S2881.
 - 2026-10-30 Created in round 36 by agent Z9, successor of S2881; see attacks/round36-referee/Z9-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N34.md`): Correct. Partition and restriction are elementary; clause 4 is the pointwise equation at the witness $x$ divided by the unit $\tau_{l_1}(x)$, with $e \ge 0$ absorbing $\mathbf{1}_{\Lambda_k}(x)$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

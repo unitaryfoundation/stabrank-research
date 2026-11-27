@@ -4,7 +4,7 @@ aliases: [S36133]
 kind: theorem
 title: layer-k slope (NORM-BASED) - chi(D^n_k) >= (1 - 1/(2k)) n - 12k - 576 sqrt(n log2(32n)) for 1 <= k <= n; chi(D^n_3) >= (5/6) n - O(sqrt(n log n))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0004, S34130, S36132]
@@ -14,7 +14,7 @@ related: [S33280, S33281, S0311, S35823, S36134]
 proofs: [attacks/round54-second-layer/11-higher-layers.md]
 referees: [attacks/round54-second-layer/13-referee-11.md]
 superseded_by:
-tags: [Dicke, third-layer, lower-bound, norm-based, linear]
+tags: [Dicke, third-layer, lower-bound, NORM-BASED, linear]
 lean:
 statement_sha: d7ce8d18aed0f292
 ---
@@ -37,3 +37,4 @@ NORM-BASED. Balanced blocks and the block-parity projection [[S34130]] reduce to
 
 - 2026-11-22 created in round 54 by line 11.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/13-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

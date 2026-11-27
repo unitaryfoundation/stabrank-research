@@ -4,7 +4,7 @@ aliases: [S2103]
 kind: theorem
 title: affine phase splitting - splitting each piece by its affine imaginary part preserves multiplicity mu and reduces cell closure to real phases up to mu = 6
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0420, S0425, S0544, S0710, S1901, S1903, S1920, S2100, S0125]
@@ -37,3 +37,4 @@ Because $\lambda_l:A_l\to\mathbb F_2$ is affine, $A_l=A_{l,0}\sqcup A_{l,1}$ is 
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.4): affine-split real-phase cell closure V^acell verified; sharpened to r(V,V^acell) <= 4 at mu=6 (S2261), <= 6 at mu=7 (S2163), and <= 8 at mu=8 (S2221). Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N50.md`): Minor. Everything re-derived, reading $B^{\rm re}$ as an indexed family. As a set of vectors the multiplicity equality in (i) can drop to $\le$, which is all that is used. |
 - 2026-10-31 Per attacks/round36-referee/referee-N50.md, S1720 is comparison only, S2101 serves no sealed clause since S0710 gives $r\le e$, and the optimal constant needs S0125.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

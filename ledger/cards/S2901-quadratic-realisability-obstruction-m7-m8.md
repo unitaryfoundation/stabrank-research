@@ -3,7 +3,7 @@ id: S2901
 kind: theorem
 title: "Quadratic realisability obstruction at M=7, k=4 and M=8, k=5 forces subflat atoms"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -37,3 +37,4 @@ Verified analytically via Warning's / Dickson's fibre lower bound (`S0544`) for 
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N14.md`): Unverifiable. The cited script has no quadratic-map search and no $M=8$ check, so $\bar m=4$ and most of clause 2 lack runnable evidence. S0544 has no $\ge12$ bound, and the route's wording is false. |
 - 2026-10-30 N14 Unverifiable: S0500 is never invoked, and S0544 does not state the bound it is cited for, attacks/round36-referee/Z9-report.md.
 - 2026-10-31 Reads the dual sets of the $M=8$ enumeration, carried by S4243 and its script; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

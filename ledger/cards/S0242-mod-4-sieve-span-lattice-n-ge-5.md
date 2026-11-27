@@ -4,7 +4,7 @@ aliases: [S0242]
 kind: proposition
 title: mod-4 sieve span for n >= 5 (corrected range of S0109): twelve rays, L_V/L_S = (R/varpi^2)^2, exchange depth of every residue class exactly 2; at n = 4 class 0 is a line
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0100, S0101]
@@ -33,3 +33,4 @@ Replacement for [[S0109]], which stated the $n\ge5$ facts for $n\ge4$. The flatn
 - 2026-10-02 created in round 25 by referee agent 08, superseding S0109.
 - 2026-10-30 Edge S0110 dropped: the lattice computation of route 01 Prop 4.5 does not invoke it, and it appears only in a remark; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R23.md`): Minor. Every clause rechecked at $n\ge5$ and $n=4$. Route and referee test only single classes and parity classes for flatness; residue sets of size 2 and 3 need excluding too, done in the notes. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

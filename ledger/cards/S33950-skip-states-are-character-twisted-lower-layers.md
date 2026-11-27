@@ -4,7 +4,7 @@ aliases: [S33950]
 kind: lemma
 title: skip states are character-twisted lower layers - an X-weight-w stabilizer shared in a decomposition of D^n_k costs chi(D^(n-w)_k + c Z^z D^(n-w)_(k-w))
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S33801]
@@ -35,3 +35,4 @@ Sharpens case (iv) of [[S33801]], whose skip state was stated with an arbitrary 
 
 - 2026-11-22 created in round 52 by referee line 44 (refinement of S33801(iv) and of line 39's Lemma 1.5).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

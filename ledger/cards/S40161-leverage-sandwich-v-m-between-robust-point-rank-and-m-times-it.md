@@ -4,7 +4,7 @@ aliases: [S40161]
 kind: proposition
 title: leverage sandwich - the multi-point leverage cost v(m) lies between the robust point rank q(m) at leverage 2^m/m and m q(m), and below ceil(m/floor(log2 m)) Q(m-1); so relative SOFT-LEV contains a robust-versus-exact comparison for the point
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S2303, S4460, S4483]
@@ -14,7 +14,7 @@ related: [S39981, S39982, S39983, S40160, S40162, S39984]
 proofs: [attacks/round61-gain/07-referee-03.md]
 referees: [attacks/round61-gain/09-referee-referee-cards.md]
 superseded_by:
-tags: [leverage, robust-rank, full-support, W-state, norm-based, restatement, round61]
+tags: [leverage, robust-rank, full-support, W-state, NORM-BASED, restatement, round61]
 lean:
 statement_sha: 32670396bd7de3c7
 ---
@@ -46,3 +46,4 @@ Meaning. By (a), relative SOFT-LEV$_\eta$ forces the robust point rank to be wit
 
 - 2026-11-23 created in round 61 by referee 07 (refereeing line 03).
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); open card S39984 moved from uses to related; refereed by attacks/round61-gain/09-referee-referee-cards.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

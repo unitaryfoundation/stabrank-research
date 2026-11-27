@@ -4,7 +4,7 @@ aliases: [S0742]
 kind: proposition
 title: a rank-attaining span of 1_{Lambda_k} is Z_i-invariant for at most k chi^(1/k) coordinates i
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004, S0041, S0100, S0101, S4221]
@@ -35,3 +35,4 @@ Route 07 of round 29, Prop 2.1: [[S0203]] (whole web, $P=Z_i$) iterated over com
 - 2026-10-10 created in round 29 route 07.
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): added S0041, S0101 (depth clause) to `uses`.
 - 2026-10-31 Edge S0203 re-pointed to S4221: the induction uses the rank equalities on spans, not the induced decompositions; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

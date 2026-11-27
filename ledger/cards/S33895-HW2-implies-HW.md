@@ -4,7 +4,7 @@ aliases: [S33895]
 kind: theorem
 title: reduction - HW_2 at layer 2 implies HW at layer 3 (weak form to weak form, strong to strong)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0004, S33892]
@@ -35,3 +35,4 @@ Immediate from the class slicing inequality $h_3(n)\ge h_2(n-1)$ ([[S33892]](1))
 
 - 2026-11-22 created in round 52 by line 42.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/50-referee-42.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

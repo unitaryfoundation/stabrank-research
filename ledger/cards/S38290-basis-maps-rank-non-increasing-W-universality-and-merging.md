@@ -4,7 +4,7 @@ aliases: [S38290]
 kind: lemma
 title: basis maps are rank-non-increasing - chi(Psi tensor 1_V) <= chi(Psi tensor W_m) for every m-point set V (W-universality), merging chi(Psi tensor W_a tensor W_b) <= chi(Psi tensor W_ab), support obstruction
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S0373]
@@ -39,3 +39,4 @@ Let $L:\mathbb F_2^N\to\mathbb F_2^M$ be affine, $A\subseteq\mathbb F_2^N$ an af
 
 - 2026-11-23 created in round 58 by line 02 (tower across heights).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/07-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

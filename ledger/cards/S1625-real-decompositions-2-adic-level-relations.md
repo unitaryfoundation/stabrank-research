@@ -4,7 +4,7 @@ aliases: [S1625]
 kind: lemma
 title: real decompositions, 2-adic form of the levels - sigma_0 + 2 sigma_1 + 4(sigma_2 + e_0) = 2^d delta mod 8 with signed counts; an exact 2-cover top class forces the next class to sum to its agreement set
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0763, S0764]
@@ -36,3 +36,4 @@ Proof: $2^d\delta=\sum_\mu2^\mu\sum_{K_\mu}u_ls_l$; modulo $8$, $u_ls_l\equiv s_
 
 - 2026-10-10 created in round 30 by route 01.
 - 2026-10-10 refereed Correct after fix by round 30 route 10 (`attacks/round30-structure/10-referee-01.md`): mod-8 relation, its $d\ge2$ consequences and the 2-cover clause re-derived; S1144 and sieve-pair checks redone. Statement fix before the first build (wording; $d$ is the 2-adic depth): old "If $d\ge2$ (real depth $\ge3$, hence $\ge4$ in $\varpi$-units) and", new "If $d\ge2$ (equivalently, $\varpi$-depth $2d\ge3$, hence $\ge4$) and". Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S0369]
 kind: computation
 title: partial lists of optimal decompositions: 3,792 in 124 orbits at (3,5), 40 in 3 orbits at (3,6), with separability drops
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-03
 round: attacks/dicke-program
 uses: [S0301, S0323, S0325, S0326, S0337]
@@ -31,3 +31,4 @@ Section 4 of the report. The lists are partial: closure, under restriction and t
 ## History
 
 - 2026-10-03 card created from `attacks/dicke-program/proofs/separability_3b/REPORT.md`; unrefereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S37974]
 kind: proposition
 title: invariance defect - for every decomposition T of W_m (x) W_m (x) W_c with chi terms and every pair i,j of the third block, dim(span T + Z_iZ_j span T) - |T| is at least the split deficit chi(phi_(c-2)) + gamma(m,m) - chi(phi_c); so an optimal span is Z_iZ_j-invariant only when the split decomposition is optimal
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S4221]
@@ -39,3 +39,4 @@ Role: the projection exchange [[S4221]] (replace a $P$-invariant sub-web by eige
 
 - 2026-11-23 created in round 57 by line 10 (exchange and sharing).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/14-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

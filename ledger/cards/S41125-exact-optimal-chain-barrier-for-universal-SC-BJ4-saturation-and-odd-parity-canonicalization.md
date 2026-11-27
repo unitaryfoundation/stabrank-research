@@ -4,7 +4,7 @@ aliases: [S41125]
 kind: proposition
 title: exact-optimal chain barrier refuting universal SC(eta) on W_m and W_a (x) W_m, exact-size m^2/4 saturation of BJ^(4), and odd-parity canonicalization (non-NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0301, S0318, S0319, S36780, S38680, S40841]
@@ -14,7 +14,7 @@ related: [S0339, S40802, S40803, S40841, S41040, S41121, S41124]
 proofs: [attacks/round62-dicke-beyond-32-25/19-non-mst-common-pauli-and-exact-pruning.md]
 referees: [attacks/round62-dicke-beyond-32-25/22-referee-19.md]
 superseded_by:
-tags: [W-state, second-layer, exact-optimality, coordinate-support, junk-excess, barrier, construction, canonicalization, non-norm-based, round62]
+tags: [W-state, second-layer, exact-optimality, coordinate-support, junk-excess, barrier, construction, canonicalization, non-NORM-BASED, round62]
 lean:
 statement_sha: 8ea4a09b6257752c
 ---
@@ -43,3 +43,4 @@ Complements the near-optimal staircase barrier [[S41040]] and the exact-optimali
 ## History
 
 - 2026-11-25 created in round 62 (wave 4) by line 19.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

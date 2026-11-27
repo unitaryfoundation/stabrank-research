@@ -4,7 +4,7 @@ aliases: [S1908]
 kind: conjecture
 title: Conj - cell-closure log law - restricting the basis states to all intersection flats gives relative exponent at most 2 ceil(log2 mu)
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0710]
@@ -34,3 +34,4 @@ $V^{\rm cell}$ adds no new phases and no ladders, only restrictions of the given
 - 2026-10-10 checked by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Section 5): well posed ($A_T$ flats, $V\subseteq V^{\rm cell}$); the two-strand data re-computed independently, and extended to $L=4$ ($e(B)=10$, cell exponent $2$; [[S1909]] History). Description: scope remark added (contains the single-flat log law; sharp constant fragile under tensor powers). Stays stated.
 - 2026-10-14 round 30 routes 22 and 25 (`attacks/round30-structure/22-cell-closure.md`, `attacks/round30-structure/25-single-flat-thin-cells.md`): proved unconditionally for $\mu\le 5$ with general $\mu_4$ phases ([[S2101]], [[S2161]]) and for $\mu\le 7$ with real phases ([[S2100]], [[S2162]]), and proved up to $\mu\le 7$ for arbitrary $\mu_4$ phases on the $n$-free affine-phase-cell closure $V^{\mathrm{acell}}$ ([[S2103]], [[S2163]]). Reduced in general to local conjectures [[S2107]] and [[S2108]] ([[S2109]]).
 - 2026-10-15 progress in round 30 routes 28 & 30 (S2220, S2221, S2260, S2261): proved S1908 for all real stabilizer bases of multiplicity mu <= 8 (S2221), proved r(V, V^acell) <= 2 ceil(log_2 mu) for all general mu_4 bases of multiplicity mu <= 8 (with strict improvement r(V,V^acell) <= 4 at mu=6 in S2261), and established the Subflat-Puncture Character-Collision Theorem for (L2) in S2220.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

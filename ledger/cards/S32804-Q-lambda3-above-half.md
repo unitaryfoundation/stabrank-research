@@ -4,7 +4,7 @@ aliases: [S32804]
 kind: question
 title: is lambda(3) > 1/2, i.e. gamma(3,b) >= (1/2 + eps) b - C? (R1 of round 52)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0350]
@@ -33,3 +33,4 @@ R1 of the round-52 brief. Equivalent ([[S0366]]): $\gamma(3,2k)-\gamma(3,2k-2)=2
 
 - 2026-11-21 created in round 52 by line 01.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

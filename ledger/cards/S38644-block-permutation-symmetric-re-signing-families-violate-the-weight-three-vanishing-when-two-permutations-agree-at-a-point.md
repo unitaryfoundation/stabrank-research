@@ -4,7 +4,7 @@ aliases: [S38644]
 kind: proposition
 title: The block-permutation instance of the symmetric re-signing mechanism S38414 satisfies the weight-3 vanishing at e_a+e_b+e_c only if sigma_a^-1+sigma_b^-1+sigma_c^-1 maps no support point to a unit; it fails whenever sigma_a and sigma_b agree at a point
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ $\sigma s=Z^{\ell_s+\sigma\ell_s}s$ because $q_0$ is invariant; $(\sigma\ell)\cd
 
 - 2026-11-23 created in round 59 by line 02.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

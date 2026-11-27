@@ -4,7 +4,7 @@ aliases: [S4251]
 kind: theorem
 title: private-cell rigidity for 0/1 targets in the normal form kappa i^lambda (-1)^q
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0100]
@@ -47,3 +47,4 @@ Proof. For $x\in C_{\{l\}}$ only $s_l$ is non-zero, so $t(x)=b_l\tau_l(x)\ne0$; 
 - 2026-10-31 created in round 36 by agent Y9 as the successor of S2121.
 - 2026-10-31 Created by Y9 as the successor of S2121. attacks/round36-referee/Y9-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N116.md`): Correct. Squaring $\tau_l=1$ on the cell gives $\lambda_l$ constant on the hull, $\kappa_li^{\lambda_l}=\pm1$ there, and the normalisation is the same function. Item 3 checked for $d\le1$ too. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

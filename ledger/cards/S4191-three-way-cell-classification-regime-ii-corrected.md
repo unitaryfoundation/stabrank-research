@@ -4,7 +4,7 @@ aliases: [S4191]
 kind: theorem
 title: classification of 3-way cells at depth at least 1 for 0/1 targets with the true Regime II valuations
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0100, S2120, S2500, S3808, S3809, S4190]
@@ -50,3 +50,4 @@ Against S3815's `uses`: [[S0001]], [[S2100]] were never invoked; [[S2121]] does 
 - 2026-10-30 created in round 36 by agent Y3 as the successor of S3815.
 - 2026-10-30 Created by Y3 as the successor of S3815. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R19.md`): Correct. All four regimes, the split and the last sentence re-derived, including both Regime III formulas with signs and the Regime II valuation list, also directly from the two-value equations. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

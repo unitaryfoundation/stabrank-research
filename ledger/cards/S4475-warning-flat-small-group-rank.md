@@ -4,7 +4,7 @@ aliases: [S4475]
 kind: theorem
 title: Warning flat - a real family spanning the point indicator with group rank n/2 plus e has size at least 2 to the K, K about (r/2e)^(1/(e-1))
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -37,3 +37,4 @@ Tight at $e=0$ on the tower. For bounded $e$ this is $2^{\Omega_e(n^{1/(e-1)})}$
 
 - 2026-10-31 created in round 39 by agent L03.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T06.md`): Correct. Fibre parity degree bound, flat in odd fibres, Chevalley-Warning extension and both cases of the constant rechecked; normalisation preserves $r$; spread example recomputed; merged or zero-coefficient phases harmless. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

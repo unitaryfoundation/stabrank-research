@@ -4,7 +4,7 @@ aliases: [S4290]
 kind: lemma
 title: level trichotomy of Walsh slices of deep two-strand lifts - uncollapsed, collapsed, or a shared coset of D_1 + D_2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0562, S0662, S1680, S2280]
@@ -41,3 +41,4 @@ What stands of clause (1) of [[S2281]], which is refuted through its clause (2).
 - 2026-10-31 created in round 36 by agent Y13 as successor of S2281.
 - 2026-10-31 Successor of S2281. attacks/round36-referee/Y13-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N120.md`): Correct. Y13 Section 3 is complete: invariance under $D_1+D_2$ plus coset sizes gives (A)/(B)/(C); exclusivity through $g_{\kappa\oplus\Delta_j}$; $E=\emptyset$ forces all four slices to zero since $D_1\ne D_2$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

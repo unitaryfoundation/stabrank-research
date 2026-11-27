@@ -4,7 +4,7 @@ aliases: [S36781]
 kind: theorem
 title: near-cluster closure - in a zero-sum free decomposition of a vector vanishing on the weight-at-least-2 set of B, a top term with block projection p >= (4s+2Lambda(K)+2)(8s+2)^s has s terms within Lagrangian distance D_s and one Pauli with two ones in B fixes s+1 terms; padded top terms included
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S36780, S36660, S35820]
@@ -35,3 +35,4 @@ Replaces NP (S36476) in the descent: no hypothesis on paddings. Proof: if fewer 
 
 - 2026-11-22 created in round 55 by line 10.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/14-referee-10a.md, attacks/round55-beyond-linear/15-referee-10b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

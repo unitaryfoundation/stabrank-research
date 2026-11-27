@@ -4,7 +4,7 @@ aliases: [S33252]
 kind: theorem
 title: psi_{3,3} is a combination of four Schmidt-rank-4 permutation terms (pi(3) = 4); pure decompositions of psi_{3,b} with 4b/3 + O(1) terms; block-local pure schemes cannot do better
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0321, S0326, S33250]
@@ -35,3 +35,4 @@ Route file Sections 2.3 and 2.4. In compressed form, $gg^T=-\frac12\mathbb 1+P_\
 
 - 2026-11-21 created in round 52 by line 14.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/28-referee-14.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

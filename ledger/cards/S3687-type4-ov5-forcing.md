@@ -4,7 +4,7 @@ aliases: [S3687]
 kind: theorem
 title: Forcing into U or Ov_5 on Type 4 cells of positive quartet rank
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2400, S4122]
@@ -41,3 +41,4 @@ Note section 4. Route Thm 2.2(1).
 - 2026-10-30 created in round 35 by agent succ-05a, as a successor to S3344.
 - 2026-10-30 Round 36: needs S2683 (2), which stands; re-pointed to S4122; attacks/round36-referee/Z5-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R17.md`): Correct. $A_T\setminus\Omega_T^\circ\subseteq U\cup\mathrm{Ov}_5$; $\Omega_T^\circ\subseteq\{\Lambda_T=0,Q_T=0\}$; three cases on $\Lambda_T|_{A_T}$, Dickson when $\Lambda_T\equiv0$. Every case gives the bound, $r_T=0$ trivially.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

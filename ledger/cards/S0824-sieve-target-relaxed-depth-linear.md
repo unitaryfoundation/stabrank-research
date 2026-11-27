@@ -4,7 +4,7 @@ aliases: [S0824]
 kind: theorem
 title: the sieve target has relaxed depth 0 at dimension floor((n+1)/2) and not below floor((n-1)/2) (answers S0751)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0182, S0741, S0820, S0821, S0822]
@@ -32,3 +32,4 @@ $t_2=\mathbf 1_{\{e_2=0\}}$ on the odd coset $O$, and the polar form of $e_2$ on
 
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 refereed Correct by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Sections 5, 12): polar form and half-rank on the odd coset, all three ranges re-derived; independent check `uv run --with numpy python scripts/r29_18_sieve.py 12 20 1` (ladder of $r+1$ stabilizer terms equals $t_2$ for $n=5..12$; at $n=7$, $t_2$ is not a sum of $2$ flat indicators mod $2$, so $\chi_R(t_2)\ge3=r$ there). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

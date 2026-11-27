@@ -13,7 +13,7 @@ concludes: [S0045, S0622, S0023]
 related: [S0023, S0045, S0351, S0622, S2149, S3549, S0001, S0004]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
-tags: [reduction, dicke, quintic-dicke, super-quadratic, s3549, s0045, s0622, s0023]
+tags: [reduction, Dicke, quintic-dicke, super-quadratic, s3549, s0045, s0622, s0023]
 superseded_by: S3743
 statement_sha: 8668340530023bcd
 ---

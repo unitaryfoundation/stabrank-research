@@ -4,7 +4,7 @@ aliases: [S2727]
 kind: theorem
 status: refereed
 priority: high
-tags: [dicke, reed-muller, outside-layer-vanishing, free-subcube, shifted-subcube, venn-cell]
+tags: [Dicke, reed-muller, outside-layer-vanishing, free-subcube, shifted-subcube, venn-cell]
 uses: [S0420, S0425, S2142, S2240, S2560, S2720, S2721, S4091, S4092]
 related: [S2149, S2568, S2722, S2724, S2726]
 created: 2026-10-22

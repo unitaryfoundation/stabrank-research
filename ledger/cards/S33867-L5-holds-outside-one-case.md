@@ -4,7 +4,7 @@ aliases: [S33867]
 kind: proposition
 title: a 3-dim subspace V of the 4-qubit odd sector through W_4 holding five stabilizer states, any three independent, must vanish nowhere on the odd strings, meet the weight-one span only in C W_4, contain at least three full-support states and no pairs of types (D1), (D3)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33865]
@@ -48,3 +48,4 @@ How the cases are excluded:
 
 - 2026-11-22 created in round 52 (wave 4) by line 41; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/49-referee-41.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

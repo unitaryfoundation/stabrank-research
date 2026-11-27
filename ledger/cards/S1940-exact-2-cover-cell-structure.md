@@ -4,7 +4,7 @@ aliases: [S1940]
 kind: lemma
 title: cell structure of exact 2-covers - pieces are partitioned by their cells, degree at most 2 to the dim, degree-2 pieces split into parallel halves, common cell directions descend
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820]
@@ -32,3 +32,4 @@ The basic combinatorics behind [[S1725]]. (i) A point of $A_l$ is in $U$, hence 
 
 - 2026-10-10 created in round 30 by route 17.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N101.md`): Correct. Lemma A1 proves (i)-(iv); pullback and restriction to a complementary hyperplane preserve flats, disjointness and unit-entry states; exactness, $K$, $G$ follow from $A_l=p^{-1}(pA_l)$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

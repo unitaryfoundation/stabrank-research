@@ -4,7 +4,7 @@ aliases: [S40100]
 kind: proposition
 title: gain conjectures versus EMB at J = 1 - GAIN_eta implies the no answer of S39526 at J = 1 (not conversely known), EMB at J = 1 forces G(m) <= m^o(1), and LGAIN along a sequence with bounded ratios is LGAIN with c replaced by c/C
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S39900, S39906, S4483]
@@ -48,3 +48,4 @@ Meaning.
 
 - 2026-11-23 created in round 61 by referee 05 (of line 01).
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/09-referee-referee-cards.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

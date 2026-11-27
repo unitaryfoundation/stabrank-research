@@ -4,7 +4,7 @@ aliases: [S34490]
 kind: proposition
 title: cell rigidity (corrected form of line 52 Proposition 1.9) - dense junk in a k-term cell cancels identically, a junk flat only forces shared stabilizers
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34250, S34251, S34252, S34253]
@@ -47,3 +47,4 @@ Proof.
 
 - 2026-11-22 created in round 52 by referee line 60, as the corrected statement of line 52's Proposition 1.9.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

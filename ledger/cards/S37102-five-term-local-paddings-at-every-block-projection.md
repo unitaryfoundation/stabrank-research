@@ -4,7 +4,7 @@ aliases: [S37102]
 kind: proposition
 title: five-term local paddings exist at every block projection, in Odd x Odd parity form, sharing block-directed Paulis - no argument reading only a padded sub-sum proves NP or NP-B at any threshold
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S36862, S36864, S37101]
@@ -35,3 +35,4 @@ Inflation (S36862) applied to the counterexample S37101; the parity claim is a d
 
 - 2026-11-23 created in round 55 by line 19 (LNP0 adversary).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/21-referee-19.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

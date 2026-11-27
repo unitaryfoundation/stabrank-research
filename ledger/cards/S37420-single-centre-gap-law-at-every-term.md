@@ -4,7 +4,7 @@ aliases: [S37420]
 kind: theorem
 title: single-centre gap law at every term - in the frame where the centre has full support, Lemma Q at the centre alone closes the ball, so the annulus (rho, rho + H_n] is occupied whenever pi_u is at least (n-1)(rho+1)+2
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S37300, S36780, S36820, S35820, S36660]
@@ -35,3 +35,4 @@ Proof: take the frame of S37300 ($B'\subseteq B$ an information set of $\pi_B(V_
 
 - 2026-11-23 created in round 56 by referee A of line 02 (file 05).
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S4021]
 kind: theorem
 title: Deep 4-cell support exponents 6, 5 and 0 on hull subflats
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4010, S4019, S4020]
@@ -38,3 +38,4 @@ What was wrong with S3203 clause 3: "$W\cap\mathrm{Ov}_5(H)\ne\emptyset$" and th
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3203 clause 3.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. S4019 at type III, $e=1$; S4020 otherwise. I recomputed Phi, the degree-6 atoms and the second linear lock at $\delta\ge2$ that gives degree 5. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

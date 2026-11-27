@@ -13,7 +13,7 @@ Standard facts: for normalised states $|\langle s,t\rangle|^2=2^{-k(s,t)}$ when 
 ## Refereed (2)
 
 - [[S0122-rank-2-ray-count|S0122]] **refereed** rays in the span of two stabilizer states: 6, 6, 3 or 2 by stabilizer distance (theorem)
-- [[S0501-chains-never-rigid-corrected|S0501]] **refereed** halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is (proposition)
+- [[S0501-chains-never-rigid-corrected|S0501]] **refereed** halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is (proposition, priority archived)
 
 ## Deprecated: withdrawn statements (1)
 

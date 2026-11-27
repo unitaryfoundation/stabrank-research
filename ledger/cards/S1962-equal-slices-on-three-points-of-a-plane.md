@@ -4,7 +4,7 @@ aliases: [S1962]
 kind: lemma
 title: equal slices on three points of a plane - the terms of an optimal decomposition repeat there and carry a sign at the fourth point
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0373, S0316, S4223]
@@ -33,3 +33,4 @@ Proof (route 18, Lemma 4.5). Restrict to the plane $\{a,b,c,d\}$ (affine coordin
 - 2026-10-10 created in round 30 by route 18.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N109.md`): Correct. Eigenvector steps via S0400, sign at $d$ re-derived two ways, including a four-case check from S0373(2). |
 - 2026-10-31 Edge S0400 re-pointed to S4223: only the eigenvector clause is used, at $P=X_{z_1}$; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S40525]
 kind: proposition
 title: minimal zero-sum connectivity and dimension stability (NORM-BASED, corrected) - every minimal L-term zero-sum is delta-connected with MST_delta(Z) <= L H^(0)_L h(L-1) and max dimension spread at most that bound
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S36660, S36780, S36820, S37300]
@@ -37,3 +37,4 @@ Statement-hygiene tightening of [[S40451]]: defines $B(u,\rho)=\{w\in Z:\delta(u
 ## History
 
 - 2026-11-25 created in round 62 by referee 04, superseding [[S40451]] (inline definition of $B(u,\rho)$ in $Z$ and weighted sub-sum phrasing).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

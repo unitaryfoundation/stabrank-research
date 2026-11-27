@@ -4,7 +4,7 @@ aliases: [S33563]
 kind: theorem
 title: odd Hamming terms - the singleton-class stabilizer states with the most weight-3 points; full reach, every slice served; chi >= n - 2 in the singleton class
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S2605, S33562]
@@ -37,3 +37,4 @@ Barrier (proved in the route file, Section 1.5). The uniform average of all rela
 
 - 2026-11-22 created in round 52 by line 31.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/36-referee-31.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -14,7 +14,7 @@ related: [S2300, S2302, S4394, S4455, S39480, S39482, S39483]
 proofs: [attacks/round60-skeleton-uncertainty/03-structured-elimination.md]
 referees: [attacks/round60-skeleton-uncertainty/09-referee-03.md]
 superseded_by:
-tags: [barrier, block-elimination, Pauli-postselection, Sinha-Lovitz, round60]
+tags: [barrier, block-elimination, Pauli-postselection, sinha-lovitz, round60]
 lean:
 statement_sha: 5b122c603ed4ff14
 ---

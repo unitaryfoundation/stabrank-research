@@ -4,7 +4,7 @@ aliases: [S40400]
 kind: lemma
 title: multi-block bit-flip Fourier uncertainty - a nonzero function supported on weight at most 1 per block in an affine flat has at least 2^(max(d0 - J, 0)) nonzero Fourier coefficients
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: []
@@ -38,3 +38,4 @@ Proof idea: project out $K_0=\ker\pi$ by picking a partial Fourier character $\e
 ## History
 
 - 2026-11-25 created in round 62 by line 01.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

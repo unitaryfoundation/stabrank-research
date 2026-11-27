@@ -4,7 +4,7 @@ aliases: [S38251]
 kind: theorem
 title: forced structure of a small gain - in a decomposition of W_m (x) Psi with Delta = |T| - chi(Psi) excess, terms are near-full on the new block, untwisted unit-slice pairs are rare, and no Pauli realizes the twist between two slices on more than 5 Delta terms
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38016, S38250]
@@ -42,3 +42,4 @@ Reading at $\chi(W_m\otimes\Psi)<(1+\delta)\chi(\Psi)$ (optimal $T$, $\Delta<\de
 
 - 2026-11-23 created in round 58 by line 01 (near-full rigidity).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/05-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

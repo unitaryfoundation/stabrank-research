@@ -4,7 +4,7 @@ aliases: [S37263]
 kind: theorem
 title: second layer n^(8/7-o(1)) - gamma(m,m) and chi(D^n_2) exceed n^(1+eps) for every eps below 1/7 and all large n; proves the milestone S1125 unconditionally
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S37262, S37260, S37021, S36780, S36660, S35821, S36372, S0030, S0320]
@@ -35,3 +35,4 @@ The descent of S37021 (fresh optimal, hence zero-sum free, decompositions of $W_
 
 - 2026-11-23 created in round 56 by line 01.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); one-sided assumes/concludes moved to related: S1125; refereed by attacks/round56-milestone/08-referee-01a.md, attacks/round56-milestone/09-referee-01b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3725]
 kind: lemma
 title: flat Type (4) cell at depth at least 3 - the four leading units lie in one of four orbits, two of them without opposite pairs
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2342]
@@ -35,3 +35,4 @@ Successor of clause (4) of [[S3523]], which claimed two opposite pairs at every 
 
 - 2026-10-30 created in round 35 by agent succ-14.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R11.md`): Correct. Sum in $\varpi^3R$ iff $(p,q)\in\{(0,0),(\pm2,\pm2),(\pm4,0),(0,\pm4)\}$; count check of multisets recovers exactly the four orbits. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

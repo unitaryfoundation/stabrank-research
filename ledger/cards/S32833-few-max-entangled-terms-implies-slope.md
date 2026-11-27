@@ -4,7 +4,7 @@ aliases: [S32833]
 kind: theorem
 title: reduction - a bound |T_max| <= (1/2 - eps) b on optimal decompositions of psi_{a,b} gives lambda(a) >= 1/2 + eps/(a-1+K_a)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S32830, S0326, S0320, S0350]
@@ -35,3 +35,4 @@ Corollary 4 of `02-fixed-a-slope.md`. Optimal decompositions lie in $\mathcal D(
 
 - 2026-11-21 created in round 52 by line 02; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/05-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S3922]
 kind: theorem
 title: Layer-slicing inequality for an admissible shift at the dimension cutoff T_flat
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3621, S3920, S3921]
@@ -45,3 +45,4 @@ Caution. $\mathcal E(d)$ is a subset of $\mathbb F_2^n$ and includes off-layer p
 
 - 2026-10-30 created in round 35 by agent W2-H. Successor of S3080(3).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N20.md`): Correct. All S3621 hypotheses hold: $a_\#$ bound, per-piece dimension at depth $\le e_{\mathrm{cut}}+2$, equality off $E$. Case $\Lambda_k\subseteq E$ and the closure clause are one line each. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1061]
 kind: lemma
 title: refined edge count - every spine block of a same-mode chain wastes a dimension for a 0/1 vector; only doubly non-flat leaves can over-spend, by one each
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0920, S0921, S0923, S1060]
@@ -35,3 +35,4 @@ The budget of [[S1060]] made exact: each block at a level $\ge1$ owns two dimens
 
 - 2026-10-10 created in round 29 by route 23.
 - 2026-10-10 refereed Correct after fixes by round 29 route 30 (`attacks/round29-depth/30-referee-23.md` Section 2): budget, spine and leaf costs re-derived; the scheme was built for every $0/1$ vector and every choice of spine constants on the chains of S1060's check and verified exactly ($\le M-\mathrm{RHS}$ terms). Fixes before first build: Statement conventions for empty cells (old: "... $D_b=0$ otherwise. Then for every choice"; new: "... $D_b=0$ otherwise (if $N_b=\emptyset$ put $n_b=\beta_b$ at levels $<L$ and $n_b=z_b$ at level $L$; if $Z_L\cap T_b=\emptyset$ put $z_b=n_b$). Then for every choice"); sibling-congruence wording in the Description; `uses` + S0921. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

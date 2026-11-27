@@ -7,7 +7,7 @@ referees: []
 priority: high
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, general-k, ambient-subflat, triple-hub, leader-triple, full-support-promotion, 4-cells]
+tags: [Dicke, general-k, ambient-subflat, triple-hub, leader-triple, full-support-promotion, 4-cells]
 uses: [S0620, S2940, S3002, S3025, S3623, S3626, S3844]
 related: [S0622, S2107, S3103, S3105, S3625, S4323]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]

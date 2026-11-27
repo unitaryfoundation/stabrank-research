@@ -4,7 +4,7 @@ aliases: [S32898]
 kind: lemma
 title: layer coverage - a term of psi_{3,b} whose slices at e_1, e_2, e_3 lie on three distinct cosets meets at most k_s + 3 layer points in those rows; all-X-entangled near-optimal decompositions have mean slice dimension >= 3 - o(1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0326, S0373, S32891]
@@ -33,3 +33,4 @@ Proof: in a coset of $D_s$ the layer points $f_j$, $j\in J$, give $|J|-1$ indepe
 
 - 2026-11-21 created in round 52 by line 04 (adversary).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/08-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

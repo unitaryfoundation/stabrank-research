@@ -4,7 +4,7 @@ aliases: [S41120]
 kind: theorem
 title: Subspace-Shrinking Closure (Theorem SSC) and Top-Down Telescoping Codimension Law (TSSC) for arbitrary subgroups H <= L_u via CNOT face reduction and Block-Directional Lemma Q (NORM-BASED in (a)-(b), pure algebra in (c))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S35820, S36330, S36660, S36780, S36820, S37300, S40400, S40406, S40603]
@@ -47,3 +47,4 @@ Unifies full-space sign-free closure ([[S40401]]), directional closure ([[S40407
 ## History
 
 - 2026-11-25 created in round 62 (wave 4) by line 19.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

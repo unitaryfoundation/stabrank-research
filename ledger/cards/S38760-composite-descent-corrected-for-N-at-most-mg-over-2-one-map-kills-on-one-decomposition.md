@@ -4,7 +4,7 @@ aliases: [S38760]
 kind: theorem
 title: composite descent, corrected - for a linearly independent decomposition of W_m (x) Psi with N <= m chi(Psi)/2 terms, one move of floor(m/4) R5 steps kills s(k_N + 1) terms with image Psi; supersedes S38720
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S37700, S37382, S37384]
@@ -14,7 +14,7 @@ related: [S38720, S38501, S38335, S38721, S38725, S36820, S2303]
 proofs: [attacks/round59-bk-star/04-calibration-adversary.md, attacks/round59-bk-star/05-referee-04.md]
 referees: []
 superseded_by:
-tags: [W-tower, kill, admissible-map, descent, BK, norm-based, correction]
+tags: [W-tower, kill, admissible-map, descent, BK, NORM-BASED, correction]
 lean:
 statement_sha: 7f7c7dfb3944ecf9
 ---
@@ -43,3 +43,4 @@ NORM-BASED, through Theorem CC (Lemma Q [[S36820]], [[S2303]](2)).
 
 - 2026-11-23 created in round 59 by referee 05 (of line 04) as the corrected form of S38720.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

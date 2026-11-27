@@ -4,7 +4,7 @@ aliases: [S2110]
 kind: theorem
 title: cell-closure pipeline - polynomial truncated cell count under S1908 gives S0023, division lemma DL(P) trades cell depth for P(n)^j mu N, and S1906 forces r-free tower multiplicity >= m
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0004, S0100, S0101, S0620, S0623, S0710, S0741, S0820, S0821, S0986, S1620, S1720, S1902, S2100, S2101, S2103, S4240]
@@ -38,3 +38,4 @@ hence for fixed $m,K$ and all sufficiently large $r$, $\mu\ge m$ (and $\mu\ge4,6
 - 2026-10-14 refereed Correct by round 30 route 30 (attacks/round30-structure/30-referee22-acell-pipeline.md Section 1.5): end-to-end cell-closure pipeline and tower multiplicity bounds verified; sharpened in S2263(2) to mu >= 7 at m=3 and mu >= 8 at m=4. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N48.md`): Minor. (a) wrongly says S1908 bounds $e_\mu$; repaired by $V_W^{\rm cell}\subseteq V_+$. (c) branch $e=2\mu$ needs a sharper count; repaired. (b) correct, "equivalently" is loose. |
 - 2026-10-31 (a) uses the dimension display, (c) uses $\bar e(\mu)$ at true multiplicity, the clean case of S4240; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

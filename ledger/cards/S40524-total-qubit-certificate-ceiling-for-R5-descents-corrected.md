@@ -4,7 +4,7 @@ aliases: [S40524]
 kind: proposition
 title: total-qubit certificate ceiling for multi-block and direct-Dicke R5 descents (corrected) - capped at O(n_0^(4/3)) under Lambda(K) = K^(1/2+o(1)), and k-partite support induction exponent stays above k/2 even at lambda = 0
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S35340, S36820, S37384, S40443, S40521, S40522]
@@ -39,3 +39,4 @@ Scope note: Prim-based Theorem CC certificates still obey $G_i<\frac{n_i}{4\Lamb
 ## History
 
 - 2026-11-25 created in round 62 by referee 04, superseding [[S40450]] (fixed Statement notation in (a), distinguished induction bound $k/e_k(0)$ from true $\beta_k$ in (b), completed `uses`, clarified scope vs [[S37880]]).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

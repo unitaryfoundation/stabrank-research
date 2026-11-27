@@ -4,7 +4,7 @@ aliases: [S41362]
 kind: theorem
 title: multi-Pauli code-projector R5, uniform directional ball-size cap, and multi-scale packing rigidity for W_m (x) Phi and PBIL_eta (non-NORM-BASED in (a)-(c), NORM-BASED in (d))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S36780, S37700, S40721, S41042, S41123, S41125, S41240]
@@ -48,3 +48,4 @@ Generalizes single-Pauli R5 ([[S37700]] Lemma D0(iv)) to arbitrary rank-$s$ abel
 ## History
 
 - 2026-11-25 created in round 62 (wave 5) by line 25.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

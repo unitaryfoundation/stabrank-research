@@ -4,7 +4,7 @@ aliases: [S35510]
 kind: question
 title: Q - does some near-optimal decomposition of W_m (x) W_m (x) W_m have root-mean-square two-block projected dimension at most m^(1-theta)?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ The $W$-product form of [[S35506]]. A yes gives $\chi(W_m^{\otimes3})\ge2m^{1+2\
 
 - 2026-11-22 created in round 53 by line 09.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

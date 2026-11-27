@@ -4,7 +4,7 @@ aliases: [S38851]
 kind: proposition
 title: Single-frame decompositions of W_m tensor Psi with nonzero coefficients - the identities decouple into decompositions of W_m, every non-unit evaluation fibre has zero or at least two terms, and sum_t 2^(r_t) >= ceil(m/2) chi(Psi) (corrects S38643)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S0030]
@@ -48,3 +48,4 @@ Applied to the kill-count families $t_\pi$ of S38253 (single frame, $U=I$): for 
 
 - 2026-11-23 created in round 59 by referee 08 of line 02; supersedes S38643 (Statement (b) false when some $c_t=0$).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4291]
 kind: theorem
 title: root slices never vanish, and under support preservation the sign laws and single-flat fibres hold on deep chain atoms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0562, S0662, S1541, S1680, S2280, S4290]
@@ -42,3 +42,4 @@ Successor of [[S2282]], which is refuted. Clause (2) of the root, elimination of
 - 2026-10-31 created in round 36 by agent Y13 as successor of S2282.
 - 2026-10-31 Successor of S2282. attacks/round36-referee/Y13-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N120.md`): Correct. (1) by induction with S4290 at $E=\emptyset$ and leaf parity; (2) by valuations of $x_B+\rho x_{u'}$ for $\rho\in\mu_4$; (3) by Walsh inversion and Parseval. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

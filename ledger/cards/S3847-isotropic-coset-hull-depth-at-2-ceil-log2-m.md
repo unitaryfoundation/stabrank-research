@@ -4,7 +4,7 @@ aliases: [S3847]
 kind: theorem
 title: Depth 2 ceil(log2 m) on isotropic coset hulls with a separating subflat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2240, S2262, S2940, S4192]
@@ -38,3 +38,4 @@ Route 33 Theorem 6.2(1); `attacks/round35-repair/referee-R09.md`, section S2951.
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2951.
 - 2026-10-30 Needs the single-point puncture at $k=\lceil\log_2m\rceil$, $m$ odd, kept in S4192(3). attacks/round36-referee/Y3-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R28.md`): Minor. On $W$ the $\tau_l$ are orthogonal, so $f_l=c_l$ has the depth; odd puncture fixed by the unit $2^d-m$. Description cites refuted S2165(3) where S4192(3) is meant. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ related: [S1923, S1925, S2140, S2141, S2144]
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#thm-22]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md]
 superseded_by: S4231
-tags: [dicke, venn-cell, cell-closure, dimension-cap, slicing-barrier, reed-muller]
+tags: [Dicke, venn-cell, cell-closure, dimension-cap, slicing-barrier, reed-muller]
 lean:
 statement_sha: 061d89ae936e25f2
 ---

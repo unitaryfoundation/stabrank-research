@@ -4,7 +4,7 @@ aliases: [S35691]
 kind: theorem
 title: reduction (corrects S35549) - S0338 (gamma(m,m) = Omega(m^2)) gives chi(W_m (x) W_m (x) W_m) >= c m^2, hence S34138 with every eps < 1
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S0320]
@@ -35,3 +35,4 @@ Corrected form of S35549. That card claims S34138 with $\epsilon=1$, which needs
 
 - 2026-11-22 created in round 53 by referee 14 as the corrected form of S35549 (S35549 should get `superseded_by: S35691` if adopted, or be dropped).
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

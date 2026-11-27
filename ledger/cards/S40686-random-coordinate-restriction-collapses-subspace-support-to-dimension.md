@@ -4,7 +4,7 @@ aliases: [S40686]
 kind: lemma
 title: random coordinate restriction collapses subspace coordinate support to at most ((a-s)/(s+1)) dim V
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: []
@@ -36,3 +36,4 @@ Pure linear-algebraic (non-NORM-BASED) support-collapse lemma valid for every li
 ## History
 
 - 2026-11-25 created in round 62 by line 08 (wave 2).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

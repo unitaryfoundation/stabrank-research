@@ -4,7 +4,7 @@ aliases: [S3665]
 kind: theorem
 title: Inter-pair phase and coefficient lock on Type 2+2 and Type 4 branches with e_eff >= e_sh + 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2342, S3664]
@@ -39,3 +39,4 @@ Proof: both valuations equal $-e_{\mathrm{eff}}$ by S3664(2), so the two residue
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3327.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N21.md`): Correct. S3664(2) makes both residues units; since $e_{\mathrm{eff}} - e_{\mathrm{sh}} \ge 3$, reduction of S3664(1) mod $\varpi^3$ locks $\tau_{l_3}\overline{\tau_{l_1}} = \eta$; substitution gives $\tilde{c}_T \in M$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

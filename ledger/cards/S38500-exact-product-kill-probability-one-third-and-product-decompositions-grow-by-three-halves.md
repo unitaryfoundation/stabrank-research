@@ -4,7 +4,7 @@ aliases: [S38500]
 kind: theorem
 title: exact product kill probability - a uniform stabilizer bra on m qubits is orthogonal to a fixed stabilizer state with probability (2^m - 1)/(3 2^m); random-bra count for any phi; product decompositions of W_m (x) Psi have |T| >= (3 2^m/(2^(m+1)+1))(1 - 40/m) chi(Psi), factor tending to 3/2
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38331, S38332]
@@ -41,3 +41,4 @@ Checks: for $\phi$ a stabilizer state, $q_\phi=\frac{2^{m+1}+1}{3\cdot2^m}$ and 
 
 - 2026-11-23 created in round 58 by the referee of line 03 (file 08).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

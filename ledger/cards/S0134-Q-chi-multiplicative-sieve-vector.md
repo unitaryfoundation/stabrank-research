@@ -4,7 +4,7 @@ aliases: [S0134]
 kind: question
 title: Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0125]
@@ -36,3 +36,4 @@ If yes, the rigid sieve tower [[S0125]] is a rank-attaining decomposition of dep
 - 2026-10-05 claimed by round 26 route 01 (`attacks/round26-towers/00-brief.md`).
 - 2026-10-06 $m=2$ answered yes by S0581 (round 28 route 03); question kept open for $m\ge3$ and for the sub-sum clause.
 - 2026-10-12 coordinator (ledger review): the round-26 claim lapsed (no route has worked on it since 2026-10-06); status reset to stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

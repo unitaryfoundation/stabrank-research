@@ -14,7 +14,7 @@ related: [S2420, S0047, S0708, S2141, S2143, S2240]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#lem-11, attacks/round36-referee/referee-N02.md]
 referees: [attacks/round36-referee/referee-N25.md]
 superseded_by:
-tags: [dicke, layer-section, rref-pivot, protrusion, outside-layer, venn-cell, successor]
+tags: [Dicke, layer-section, rref-pivot, protrusion, outside-layer, venn-cell, successor]
 lean:
 statement_sha: 168f91ac6e6c386b
 ---

@@ -4,7 +4,7 @@ aliases: [S4152]
 kind: theorem
 title: Universal 3-cell quadric-atom exclusion and isotropic dimension drop for almost pure 3-cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2240, S2342, S2403, S2860, S3681, S3684, S3680]
@@ -51,3 +51,4 @@ Route 29 Theorem 2.1. Clauses that stand and repair: `attacks/round36-referee/re
 - 2026-10-30 Created as successor of S2861: isotropy clause now has its hypothesis on the punctured cell; rests on S3681, S3684; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N81.md`): Minor. Every clause rederived from the balance mod $\varpi^3$. Slips: $\ell_{12}=m_1\bmod 2$ is S3680, not S3681, and clause 3 at $\delta\le0$ is left unsaid; there $X=\emptyset$ makes it vacuous. |
 - 2026-10-31 Per attacks/round36-referee/referee-N81.md, S3680 gives the equation $\ell_{12}=m_1\bmod2$ for $\delta\ge1$, now reached only through S3681 and S3684.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

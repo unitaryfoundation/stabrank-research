@@ -4,7 +4,7 @@ aliases: [S3747]
 kind: computation
 title: Experiment 4 as scripted - random Walsh-Dicke expansion checks, Alt_5 enumeration on 8 configurations, N_iso counts on 32
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S3502, S4284]
@@ -14,7 +14,7 @@ related: [S3567, S3566, S2322]
 proofs: [scripts/round32_krypton_audit.py, attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: []
 superseded_by:
-tags: [computation, diagonal-clifford, walsh-hadamard, dicke, pure-cz]
+tags: [computation, diagonal-clifford, walsh-hadamard, Dicke, pure-cz]
 lean:
 statement_sha: aaa5a893f3c5ff7e
 ---
@@ -45,3 +45,4 @@ Script `scripts/round32_krypton_audit.py`, Experiment 4; output table in route 1
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a restatement of S3567.
 - 2026-10-31 Round 36: items 2 and 3 use S3501(2), unchanged in S4284; re-pointed; attacks/round36-referee/Y12-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

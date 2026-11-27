@@ -4,7 +4,7 @@ aliases: [S4330]
 kind: theorem
 title: Sum over hubs of the factor-M-free Erdos-Rado bound, with the further flat ranging over all of H
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S3708]
@@ -14,7 +14,7 @@ related: [S3369, S3706, S3707, S3366]
 proofs: [attacks/round38-prove/P02-note.md#s4330]
 referees: [attacks/round38-prove/referee-Q03.md]
 superseded_by:
-tags: [dicke, multi-cell-sunflower, erdos-rado, factor-M-free, hub-sum, successor, round38]
+tags: [Dicke, multi-cell-sunflower, erdos-rado, factor-M-free, hub-sum, successor, round38]
 lean:
 statement_sha: 33d004e3ea25b983
 ---
@@ -46,3 +46,4 @@ This is an in-layer count, so it does not by itself feed the closure step: see t
 - 2026-10-31 created in round 38 by agent P02 as the successor of S3369.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q03.md`): Correct. S3708 per hub, $0<B(T_0)\le B$, union bound, $|\mathcal T|\le\binom M{m_0}$. Rate: $\log M=O(\log n)$ and $M^{m_0}B^k=o(n^k)$. |
 - 2026-10-31 Created in round 38 as the successor of S3369: S3708 summed over hubs with the further flat over all of $H$; see attacks/round38-prove/P02-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -5,7 +5,7 @@ kind: theorem
 status: refuted
 referees: []
 priority: high
-tags: [dicke-state, sunflower-lemma, w-state-pullback, majority-support, cell-hull-puncture, syndrome-rank, synthesis]
+tags: [dicke-state, sunflower-lemma, W-state-pullback, majority-support, cell-hull-puncture, syndrome-rank, synthesis]
 uses: [S0030, S2801, S2822, S2840, S2841, S2842, S2844, S3120, S3121, S3122, S3123, S3124, S3125, S3244]
 related: [S0045, S2149, S3480, S3481, S3483, S0001, S0004, S0041]
 proofs: [attacks/round32-krypton/12-writeup-dicke-hull-codes-and-sunflowers.md, writeup/dicke_hull_codes_and_sunflowers.tex]

@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2346, S2803, S2805, S4320, S4321, S4322, S4325]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
-tags: [dicke, pair-hub, triple-hub, ov3-to-ov5, ov3-to-ov6, leader-pair, round31]
+tags: [Dicke, pair-hub, triple-hub, ov3-to-ov5, ov3-to-ov6, leader-pair, round31]
 superseded_by: S4320
 statement_sha: 895bae56dea189a4
 ---

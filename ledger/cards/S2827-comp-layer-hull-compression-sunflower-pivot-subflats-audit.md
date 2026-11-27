@@ -12,7 +12,7 @@ round: attacks/round31-argon
 uses: [S2820, S2821, S2822, S2823, S2824]
 related: [S2569, S2825, S2826, S4146]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [computation, dicke, layer-hull, sunflower, distance-4-code, outside-layer-subflat]
+tags: [computation, Dicke, layer-hull, sunflower, distance-4-code, outside-layer-subflat]
 superseded_by: S4146
 statement_sha: a1ea0fb11711e14f
 ---

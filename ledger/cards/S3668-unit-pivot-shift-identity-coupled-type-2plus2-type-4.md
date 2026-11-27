@@ -4,7 +4,7 @@ aliases: [S3668]
 kind: theorem
 title: Unit-pivot shift identity on coupled Type 2+2 and Type 4 branches with e_eff >= e_sh + 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2952, S3664, S3665]
@@ -40,3 +40,4 @@ Proof: S3664 and S3665 give the phase relations; $L$ is $K$-linear with coeffici
 
 - 2026-10-30 created in round 35 by agent succ-04, successor of S3328.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N73.md`): Correct. Substitution from S3664 and S3665; $L(c) = \tilde{c}_T$; coefficients in $\mu_4$; final clause is S3664(2) with $e_1 \ge e_{\mathrm{sh}}+3$ so $\equiv_{\mathrm{sh}}$ is defined. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

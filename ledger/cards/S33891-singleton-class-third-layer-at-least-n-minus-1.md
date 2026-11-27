@@ -4,7 +4,7 @@ aliases: [S33891]
 kind: theorem
 title: singleton-class third layer - every decomposition of D^n_3 by stabilizer states without directions of weight at most 2 has at least n - 1 terms, n >= 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33563, S33890]
@@ -35,3 +35,4 @@ Removes the equality case of [[S33563]] ($|T|\ge n-2$, equality only at $n=2^m-1
 
 - 2026-11-22 created in round 52 by line 42.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/50-referee-42.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

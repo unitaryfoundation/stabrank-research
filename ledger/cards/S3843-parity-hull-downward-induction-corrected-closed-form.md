@@ -4,7 +4,7 @@ aliases: [S3843]
 kind: theorem
 title: Parity-hull 2(m-1)-step downward induction with corrected closed form
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S3842]
@@ -37,3 +37,4 @@ Hypotheses of `S3842` checked for all $d>d^{\mathrm{par}}_{\mathrm{cut}}(m)$ in 
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 2 of S2946.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Correct. Closed form equals the recursion; both size hypotheses of S3842 hold for $d>d^{\mathrm{par}}_{\mathrm{cut}}(m)$; the partner has dimension $\ge d^{\mathrm{par}}_{\mathrm{cut}}(m+1)+2$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

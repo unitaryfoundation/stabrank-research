@@ -4,7 +4,7 @@ aliases: [S4500]
 kind: theorem
 title: Universal families of 2^n symmetric matrices suffice in the Walsh-modulated full-support transfer
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S2322, S4260]
@@ -41,3 +41,4 @@ Size: a family with average cost at most $C$ on every Lagrangian has at least $2
 - 2026-10-31 created in round 39 by agent L06.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T11.md`): Correct. Conjugation law rederived; count over $S(s)$ uses only $\Pr[Ba=b]=2^{-n}$; trace form injective; integrality gives $2M-1$. Rechecked at $n=1,2$. |
 - 2026-10-31 Round 39 line report, with what failed and why: `attacks/round39-fullsupport/L06-report.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S33190]
 kind: lemma
 title: code steps, corrected - k terms with pairwise commuting Lagrangian elements whose X-parts are linearly independent and restrict to a distance-3 code on m qubits give |T| >= chi(D^(n-m)_2) + k
 status: proved
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0373]
@@ -35,3 +35,4 @@ Proof (that of `12`, Lemma 5, now complete). $\Phi=R_P\prod_i\frac12(1+\epsilon_
 
 - 2026-11-21 created in round 52 (wave 2) by referee line 21 as the corrected form of [[S33095]] (proposed: S33095 status refuted, `superseded_by: S33190`).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

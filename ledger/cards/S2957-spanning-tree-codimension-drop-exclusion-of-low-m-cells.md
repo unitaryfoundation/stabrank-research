@@ -5,7 +5,7 @@ slug: spanning-tree-codimension-drop-exclusion-of-low-m-cells
 kind: theorem
 title: Spanning-tree codimension drop and pairwise-disjoint Kraft cap excluding low-dimension m-cells
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 - 2026-10-30 attacks/round35-repair/W2-D-report.md open items: S2942 re-pointed to S3840.
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; clause 2 comes through S2944(3), clause 1 through S2345(2) (R09).
 - 2026-10-30 attacks/round35-repair/W3-D-report.md: clause 1 cites S2345(2) by name, which stands and is S4061.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

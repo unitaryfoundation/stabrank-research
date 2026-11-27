@@ -4,7 +4,7 @@ aliases: [S4043]
 kind: theorem
 title: Additive layer bound on a telescoping tree whose leaves pay M at cost D_k(T*)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S3797, S3887, S4090, S4160]
@@ -14,7 +14,7 @@ related: [S2887, S2890, S3225, S3892, S4041]
 proofs: [attacks/round35-repair/W3-B-note.md#sec-2]
 referees: [attacks/round36-referee/referee-N94.md]
 superseded_by:
-tags: [round35, dicke, telescoping-tree, additive-hub-bound]
+tags: [round35, Dicke, telescoping-tree, additive-hub-bound]
 lean:
 statement_sha: 81a7a66a9b0015d5
 ---
@@ -46,3 +46,4 @@ Proof: the leaves partition $\mathbb F_2^n$ (S2881(1)). A low leaf costs $\le D_
 - 2026-10-30 attacks/round36-referee/Z2-report.md: a low leaf costs $D_k(T_*)$ by S2420(1), which stands; re-pointed to S4090.
 - 2026-10-30 Uses only the partition, S4160(1), attacks/round36-referee/Z9-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N94.md`): Correct. Leaves partition by S4160(1), low leaves cost $D_k(T_*)$ by S4090(1) and monotonicity, regular leaves by hypothesis; $M\ge1$ and $|\mathcal L_{\mathrm{term}}|\ge1$ give the last line. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

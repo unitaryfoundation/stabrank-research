@@ -4,7 +4,7 @@ aliases: [S2130]
 kind: theorem
 title: "Cell structure and interface localization of valuation-class carries"
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0164, S2100, S2120, S4190, S4252]
@@ -43,3 +43,4 @@ Theorem 3.1 of `attacks/round30-structure/23-cell-01-rank.md`. Shows that for $j
 - 2026-10-30 Clause 2 needs rank 1 at depth at least 3 and (1a), (1b), kept in S4190. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 Edge S0165 dropped: proof splits $\sum g_ls_l=\varpi^et$; the carry is S0164's, S0165 is a label; see attacks/round36-referee/Y5-report.md.
 - 2026-10-31 Clause 2 needs T = K_T and the preamble, both kept in S4252. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

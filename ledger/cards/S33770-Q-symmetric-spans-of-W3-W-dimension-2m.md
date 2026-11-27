@@ -4,7 +4,7 @@ aliases: [S33770]
 kind: question
 title: corrected Qsym - does every Sym(m)-invariant stabilizer span containing W_3 (x) W_m have dimension >= 2m - C; excluding single-standard-copy spans suffices but is not shown equivalent
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33620, S33627]
@@ -35,3 +35,4 @@ The uses are unchanged and need only (Q-dim). It doubles the symmetric-span boun
 
 - 2026-11-22 created in round 52 by referee line 38 (check of line 33), as the corrected form of S33628.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

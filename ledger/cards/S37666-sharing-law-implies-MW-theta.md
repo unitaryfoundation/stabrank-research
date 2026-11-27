@@ -4,7 +4,7 @@ aliases: [S37666]
 kind: theorem
 title: the sharing law SH(theta) (S37665) implies the product law MW(theta) (S33303), hence S0622 with S37660
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S37661, S0004]
@@ -35,3 +35,4 @@ Reduction card. Write $K_j=\chi(W_j\otimes D^b_2)$, $\kappa=\chi(D^b_2)$. For $a
 
 - 2026-11-23 created in round 57 by line 01 (product law).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/08-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -16,13 +16,13 @@ A **loopy cluster bridge hypergraph** $\mathfrak{H} = (\mathcal{G}, \{B_p\}_{p \
 
 ## Open: conjectures and questions (1)
 
-- [[S4441-Q-log-depth-without-NM|S4441]] **open** Q - does the logarithmic depth bound of S4412 survive mixed footprints, without hypothesis NM (question, inherited)
+- [[S4441-Q-log-depth-without-NM|S4441]] **open** Q - does the logarithmic depth bound of S4412 survive mixed footprints, without hypothesis NM (question, priority parked, inherited)
 
 ## Refereed (3)
 
-- [[S4273-loopy-cluster-rank-2-firewall-and-cut-ideal-deficit|S4273]] **refereed** Loopy cluster rank-2 firewall, cell constancy on each cell, and the cut-ideal rank deficit (theorem, priority high)
-- [[S4412-log-depth-rank-attaining-loopy-cluster-hypergraphs|S4412]] **refereed** rank-attaining 0/1 targets on loopy cluster hypergraphs without mixed footprints have e(B,t) <= 2 log2 M, with block doubling along levels (theorem, priority high)
-- [[S4413-log-depth-for-lifts-with-rank-attaining-pullback|S4413]] **refereed** a 0/1 lift whose affine pullback is a rank-attaining loopy cluster hypergraph without mixed footprints has coefficient depth at most 2 log2 M (proposition)
+- [[S4273-loopy-cluster-rank-2-firewall-and-cut-ideal-deficit|S4273]] **refereed** Loopy cluster rank-2 firewall, cell constancy on each cell, and the cut-ideal rank deficit (theorem, priority archived)
+- [[S4412-log-depth-rank-attaining-loopy-cluster-hypergraphs|S4412]] **refereed** rank-attaining 0/1 targets on loopy cluster hypergraphs without mixed footprints have e(B,t) <= 2 log2 M, with block doubling along levels (theorem, priority archived)
+- [[S4413-log-depth-for-lifts-with-rank-attaining-pullback|S4413]] **refereed** a 0/1 lift whose affine pullback is a rank-attaining loopy cluster hypergraph without mixed footprints has coefficient depth at most 2 log2 M (proposition, priority archived)
 
 ## Refuted: do not state these again (6)
 

@@ -3,7 +3,7 @@ id: S2902
 kind: theorem
 title: "Single-flat log law at M=7 and M=8 in the full-rank mod-2 fibre regime"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -13,7 +13,7 @@ concludes: []
 related: [S2107]
 proofs: [attacks/round31-argon/31-single-flat-l1-m7-m8-s2108.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [single-flat, log-law, full-rank-fibre, m7, m8]
+tags: [single-flat, log-law, full-rank-fibre, M7, m8]
 statement_sha: 5b1ec338e17b5f90
 ---
 
@@ -37,3 +37,4 @@ Translate $0 \in A$ to a full-rank fibre $F_a$ so that $\rho_0 = \mathrm{rank}(N
 - 2026-10-30 N14 Gap: Cases A and B stand; Case C is unproved at $v_\varpi(\Sigma_z)=3$ and leans on S2901; S0500, S0544 are not invoked directly, attacks/round36-referee/Z9-report.md.
 - 2026-10-30 round 36: Case C remains unproved at $M=8$; the status stays as the protocol requires, and the verdict is in attacks/round36-referee/referee-N14.md.
 - 2026-10-31 Case A at $M=8$ uses $\varpi^6L_V\subseteq L_{\rm char}(V)$, now sealed in S4243(2); attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

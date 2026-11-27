@@ -4,7 +4,7 @@ aliases: [S4150]
 kind: theorem
 title: Z4 phase laws on affine planes and cubes and phase-atom reflection on deep cells with quadric deficit at least 1/4
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2240, S2242, S2403, S3801]
@@ -14,7 +14,7 @@ related: [S2843, S2842, S3360]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-41, attacks/round36-referee/referee-N12.md]
 referees: [attacks/round36-referee/referee-N34.md]
 superseded_by:
-tags: [round36, dicke, z4-quadratic-phase, symplectic-form, phase-atom-reflection]
+tags: [round36, Dicke, z4-quadratic-phase, symplectic-form, phase-atom-reflection]
 lean:
 statement_sha: a8775de36ad74380
 ---
@@ -57,3 +57,4 @@ Route 28 Theorem 4.1. Counterexample and clauses that stand: `attacks/round36-re
 - 2026-10-30 created in round 36 by agent Z8 as the successor of S2843.
 - 2026-10-30 Created as successor of S2843: clause 1 unchanged, density corrected to at least 1/4, index set made explicit; attacks/round36-referee/Z8-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N34.md`): Correct. Second difference of $q_l$ is $2\widetilde{B}_l$, constant in $x$. Confinement is S2242(2), S2403(1); codimension is S3801; the exact density dichotomy on the radical is re-proved in Notes. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

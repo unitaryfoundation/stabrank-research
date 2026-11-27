@@ -4,7 +4,7 @@ aliases: [S3706]
 kind: lemma
 title: Off low flats a deep hub with shallow sum never has exactly one further deep piece
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240]
@@ -14,7 +14,7 @@ related: [S3367, S3707, S3708]
 proofs: [attacks/round35-repair/succ-07-note.md#sec-5]
 referees: [attacks/round36-referee/referee-N103.md]
 superseded_by:
-tags: [round35, dicke, multi-cell-sunflower, deep-hub, overlap-forcing]
+tags: [round35, Dicke, multi-cell-sunflower, deep-hub, overlap-forcing]
 lean:
 statement_sha: 0f06ace0055cfee6
 ---
@@ -35,3 +35,4 @@ Proof in `attacks/round35-repair/succ-07-note.md` Section 5, from S2240(1) and t
 
 - 2026-10-30 created in round 35 by agent succ-07.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N103.md`): Correct. S2240(1) minus the $T_0$ sum leaves the residual sum in $\varpi^{-e_{\mathrm{sh}}}R$; a single residual term has valuation at most $-e_{\mathrm{sh}}-1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

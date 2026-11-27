@@ -14,7 +14,7 @@ related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, S4361, S4362]
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md]
 referees: []
 superseded_by: S4361
-tags: [dicke, weight-k, round32, krypton, unit-modulus-indicator, phantom-immunity, point-indicator, grassmannian-slicing, singleton-pinned, k-independent-threshold, kraft-inequality]
+tags: [Dicke, weight-k, round32, krypton, unit-modulus-indicator, phantom-immunity, point-indicator, grassmannian-slicing, singleton-pinned, k-independent-threshold, kraft-inequality]
 statement_sha: 7a3bb0f0aa839854
 ---
 

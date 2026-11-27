@@ -4,7 +4,7 @@ aliases: [S0583]
 kind: computation
 title: u' tensor u' has exactly two rank-attaining spans, both rigid of depth 2; e_min(u' tensor u') = 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0001, S0100, S0101, S0374]
@@ -34,3 +34,4 @@ Exact enumeration on 4 qubits (36720 stabilizer rays): $s_1$ over orbit represen
 
 - 2026-10-06 created in round 28 route 03.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): independent ray enumeration, rank-2 exclusion, full enumeration over all 25245 rays covering 0000 (`scripts/r28_06_spans.py`, log `attacks/round28-amax/data/r28_06_spans.log`) reproduces exactly the two rigid spans; lattice data re-derived by hand. Note: $\chi(a)\ge3$ is the rank-2 exclusion, not [[S0374]] (which gives $\le3$).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

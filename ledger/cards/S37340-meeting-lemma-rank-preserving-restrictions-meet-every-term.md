@@ -4,7 +4,7 @@ aliases: [S37340]
 kind: lemma
 title: meeting lemma - in an optimal decomposition of h at most chi(h) - chi(h 1_F) terms miss an affine subspace F; if the restriction keeps the rank, every term meets F
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S0001]
@@ -35,3 +35,4 @@ $\mathbf 1_F$ is a product of projectors $\frac12(I\pm Z_\ell)$, which map stabi
 
 - 2026-11-23 created in round 56 by line 03.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

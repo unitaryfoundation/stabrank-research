@@ -4,7 +4,7 @@ aliases: [S4374]
 kind: proposition
 title: Pfaffian symbol of a congruence between Clifford phases on a flat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100, S3785]
@@ -41,3 +41,4 @@ Proof of 1: the $k$-th alternating sum of $\tau$ over the cube on $x_1,\dots,x_k
 - 2026-10-31 created in round 38 by agent P06.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q11.md`): Correct. Expansion over pairs $(S,G)$ with $S\cup V(G)=[k]$ recomputed, $k=1,2,3$ by hand; involution numbers are even for $s\ge2$. Clause 2 recomputed with $\varpi\eta=-2$ and tested on $(1,(-1)^x,i^x)$. |
 - 2026-10-31 Created in round 38: Pfaffian symbol of a congruence, necessary conditions for depth; attacks/round38-prove/P06-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

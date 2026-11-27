@@ -4,7 +4,7 @@ aliases: [S0166]
 kind: proposition
 title: an extra dependence that is a valuation class is replaceable iff its carry has rank below the class size; the deep chain is replaceable at every level
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0055, S0160, S0164, S4212]
@@ -33,3 +33,4 @@ The precise form in which an extra $\mathbb F_2$-dependence certifies replaceabi
 - 2026-10-02 created in round 25 by agent 04.
 - 2026-10-07 refereed Correct, round 28 route 05 (chain carries recomputed from Prop 10.7's cover table).
 - 2026-10-31 Edge S0165 re-pointed to S4212: only part (2) is used, unchanged; see attacks/round36-referee/Y5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

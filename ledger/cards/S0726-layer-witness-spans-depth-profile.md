@@ -4,7 +4,7 @@ aliases: [S0726]
 kind: computation
 title: lattice depth of every known Dicke witness span for n <= 10 - a_max <= 2, e_min(V,t) in {0,2}, no extra rays
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0101, S0185, S0329, S0370, S0371, S4201]
@@ -34,3 +34,4 @@ Route file Sections 1 to 8 (tables in Sections 2, 4, 6, 7); script `scripts/r29_
 - 2026-10-10 created in round 29 by route 06.
 - 2026-10-10 round 29 route 08 (referee route 21): at $(10,2)$ the second exponent-$2$ divisor is carried by a six-piece exact real $2$-cover web, not by a same-flat pair ([[S0765]], mechanism [[S0764]]); the span is rigid, so the profile is intrinsic.
 - 2026-10-30 Round 36: the $W_n$ row and rank $\chi$ at the six cells have $k\le n/2$, so S4201 holds them; it keeps Note 6h's matchings in its Description. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

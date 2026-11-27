@@ -4,7 +4,7 @@ aliases: [S0370]
 kind: computation
 title: upper bounds at n = 9, 10: chi(D^9_k) <= 8, 8, 6 (k = 2, 3, 4) and chi(D^10_k) <= 11, 11, 13, 6 (k = 2..5), by exactly verified witnesses
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-04
 round: attacks/dicke-program
 uses: [S0001, S0004]
@@ -33,3 +33,4 @@ Records `D9-2-upper-8.json`, `D9-3-upper-8.json`, `D9-4-upper-6.json`, `D10-2-up
 - 2026-10-04 card created from commits 6075f78 and 96d66d6.
 - 2026-10-10 round 29 route 08 (referee route 21): the bound $\chi(D^{10}_2)\le11$ (and by reflection at $(10,8)$) is superseded by [[S0760]] ($\le9$, record `D10-2-upper-9.json` in the same witness folder, re-verified exactly by `scripts/r29_06_layer.py`, `scripts/r29_08_verify.py` and the referee's own verifier). The other cells of the Statement are unchanged.
 - 2026-10-27 proof pointer `attacks/dicke-program/pipelines/results/witnesses/d9` (a directory) replaced by `attacks/dicke-program/pipelines/results/witnesses/d9/SUMMARY.md`: the raw records were removed from the repository under ledger rule 8; the summary carries the certified facts, run metadata and a SHA-256 manifest, and the records remain at git commit 337c0eb. Statement untouched.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

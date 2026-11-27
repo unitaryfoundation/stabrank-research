@@ -4,7 +4,7 @@ aliases: [S3165]
 kind: theorem
 title: Layer-cell hull codimension-2 puncture law and telescoping coset elimination of phantom subflats
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2108, S2149, S2801]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: [attacks/round35-repair/referee-R18.md]
 superseded_by:
-tags: [dicke, layer-cell-hull, codimension-2-puncture, telescoping-coset, phantom-subflat, round31]
+tags: [Dicke, layer-cell-hull, codimension-2-puncture, telescoping-coset, phantom-subflat, round31]
 statement_sha: 1b47634c80ad1575
 ---
 
@@ -53,3 +53,4 @@ Proved in `attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md` (
 - 2026-10-30 attacks/round36-referee/Z4-report.md: clause 1 sharpens the cell terms of S2623(1), which stand in cell form as S4114(1).
 - 2026-10-30 Uses S2842(2) with $E=\Omega_T^\circ$, which S4156(2) covers as written; attacks/round36-referee/Z8-report.md.
 - 2026-10-30 Clause 2 uses the partition and disjointness only, S4160(1) and (2), attacks/round36-referee/Z9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

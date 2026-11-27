@@ -4,7 +4,7 @@ aliases: [S3854]
 kind: theorem
 title: Base-level forced non-vanishing and singleton-overhead Kraft law on the zero-support kernel subflat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2303, S2620, S2621, S2761, S2781, S2782, S2960]
@@ -38,3 +38,4 @@ Route 34 Theorem 2.1(1); `attacks/round35-repair/referee-R10.md`, section S2961.
 
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2961.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N31.md`): Minor. Every step checks, including the $\lvert T\rvert=2$ repair for complex $c_l$. Sealed text does not define $r_{\lambda,\mathrm{rel}}(S,F)$; read it as S2620's quantity on $A=F$, any basis choice. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

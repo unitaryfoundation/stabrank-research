@@ -4,7 +4,7 @@ aliases: [S3692]
 kind: theorem
 title: Exact Z[i] phase identity on coefficient-linked type 2+1+1 cells
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2860, S3680, S3681]
@@ -48,3 +48,4 @@ The link $c_{l_3} - \varpi^{\delta_{13}} c_{l_1} \in \varpi^{-e_{\mathrm{sh}}} R
 
 - 2026-10-30 created in round 35 by agent succ-05b, as successor of S3348 part 2.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R18.md`): Correct. Note section 4 proves both clauses: $v(u+\tau_3)=\delta_{34}$ gives $\delta_{34}\in\{1,2\}$, then $\tau_4=-u'$ and the sum telescopes. Lemma 1's two rows rechecked directly. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ related: [S38645, S0134, S0109, S0182, S39060, S38331]
 proofs: [attacks/round59-bk-star/12-large-m-scalars.md]
 referees: [attacks/round59-bk-star/15-referee-12.md]
 superseded_by:
-tags: [mod-4-sieve, fidelity, extent, calibration, norm-based]
+tags: [mod-4-sieve, fidelity, extent, calibration, NORM-BASED]
 lean:
 statement_sha: d016c3336d8c99f1
 ---

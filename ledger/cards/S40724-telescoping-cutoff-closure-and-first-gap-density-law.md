@@ -4,7 +4,7 @@ aliases: [S40724]
 kind: theorem
 title: telescoping-cutoff closure and first-gap density law - a first gap Delta forces a closing prefix of size Delta^(2-o(1)) vanishing on Y with N and reaching pi_u^B - O(log K) (NORM-BASED)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S35820, S36660, S36780, S36820, S37300, S40400, S40401, S40406, S40721, S40722]
@@ -39,3 +39,4 @@ Sharpens single-annulus closure ([[S40401]], [[S40722]]) by peeling Lemma Q ([[S
 ## History
 
 - 2026-11-25 created in round 62 (wave 2) by line 09.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

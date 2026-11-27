@@ -4,7 +4,7 @@ aliases: [S38094]
 kind: question
 title: Q - is chi(W_3^(x)3) = 5 (no four-term decomposition with terms entangled across every block cut) and is chi(W_4^(x)3) = 8 (product optimal)?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S38092]
@@ -35,3 +35,4 @@ Known ([[S38092]]): $4\le\chi(W_3^{\otimes3})\le5$, with $5$ forced for decompos
 
 - 2026-11-23 created in round 57 by line 13.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

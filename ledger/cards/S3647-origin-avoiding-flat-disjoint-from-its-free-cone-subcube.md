@@ -4,7 +4,7 @@ aliases: [S3647]
 kind: lemma
 title: An origin-avoiding flat is disjoint from the coordinate subcube of any subset of its free cone
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2560]
@@ -35,3 +35,4 @@ Note `attacks/round35-repair/succ-0203-note.md`, section 5, Lemma 5.1. Sanity ch
 
 - 2026-10-30 created in round 35 by agent succ-0203. Split from S3300(1).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N104.md`): Correct. Subcube lies in $\mathrm{dir}(W)$, so a common point $x$ gives $0=x+x\in W$. Also fine at $C=\emptyset$ and $\dim W=0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

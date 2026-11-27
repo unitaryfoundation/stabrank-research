@@ -4,7 +4,7 @@ aliases: [S39100]
 kind: conjecture
 title: Conj SML_loc corrected - S38982 with the width function r0(m) required only for m >= m0 (as stated, 2 <= r0(m) <= m/4 is impossible for m <= 7); at every partial-block stall some optimal decomposition loses c0 r chi(W_m^j)/m dimensions under a move of width r <= r0(m); implies PBIL_eta (S39101)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -42,3 +42,4 @@ Restatement checks (referee 13, `13-referee-10.md` §1.2).
 
 - 2026-11-23 created in round 59 (wave 2) by referee 13 as the corrected form of S38982.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

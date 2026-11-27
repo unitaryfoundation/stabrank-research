@@ -4,7 +4,7 @@ aliases: [S39982]
 kind: proposition
 title: location-sensitive leverage on the units is pinned - full leverage on the isolating flats is membership, and a single function with leverage 2^m/m at every unit is a unimodular ball function, so these certificates are counts below fs(W_m)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S0004, S4460, S4483]
@@ -14,7 +14,7 @@ related: [S39063, S39981, S39983, S39984, S39601]
 proofs: [attacks/round61-gain/03-many-flats-norm.md]
 referees: [attacks/round61-gain/07-referee-03.md]
 superseded_by:
-tags: [leverage, pinning, full-support, W-state, norm-based, restatement, round61]
+tags: [leverage, pinning, full-support, W-state, NORM-BASED, restatement, round61]
 lean:
 statement_sha: 5456eddb0223b2a8
 ---
@@ -40,3 +40,4 @@ Proofs. (a) Phases restrict to phases on flats (S39401, round 60), so $V|_{H_i}$
 
 - 2026-11-23 created in round 61 by line 03.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -12,7 +12,7 @@ related: [S0103, S0107, S4213]
 proofs: [attacks/round25-exchange/04-F2-dependence.md]
 referees: [attacks/round28-amax/05-referee-r25-04.md]
 superseded_by: S4213
-tags: [exact, 2-adic, Smith, barrier]
+tags: [exact, 2-adic, smith, barrier]
 statement_sha: cca81d2c9af47efb
 ---
 

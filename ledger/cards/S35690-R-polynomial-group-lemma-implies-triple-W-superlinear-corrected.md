@@ -4,7 +4,7 @@ aliases: [S35690]
 kind: theorem
 title: reduction (corrects S35542) - PG(beta) with beta < 3 (S34739) gives chi(W_m (x) W_m (x) W_m) >= (m^3/C_0)^(1/beta), hence S34138 with every eps < 3/beta - 1
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ Corrected form of S35542. That card claims S34138 with $\epsilon=3/\beta-1$ exac
 
 - 2026-11-22 created in round 53 by referee 14 as the corrected form of S35542 (S35542 should get `superseded_by: S35690` if adopted, or be dropped).
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): [[S34739]] is deprecated, so this reduction no longer bears on an open card.

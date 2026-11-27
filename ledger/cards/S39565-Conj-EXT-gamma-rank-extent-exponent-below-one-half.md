@@ -14,7 +14,7 @@ related: [S2302, S2306, S2320, S2303, S39564, S39566, S4552, S39264]
 proofs: []
 referees: []
 superseded_by:
-tags: [extent, rank-extent, Sinha-Lovitz, open, round60]
+tags: [extent, rank-extent, sinha-lovitz, open, round60]
 lean:
 statement_sha: 74837e39f8bc1aa6
 ---

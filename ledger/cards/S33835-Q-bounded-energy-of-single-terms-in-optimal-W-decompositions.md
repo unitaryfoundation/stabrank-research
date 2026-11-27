@@ -4,7 +4,7 @@ aliases: [S33835]
 kind: question
 title: Q - is the energy |c_t|^2 |A_t| of each term of an optimal decomposition of W_m bounded by an absolute constant (known supremum at least 4)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -14,7 +14,7 @@ related: [S33537, S33830, S33832, S33833]
 proofs: []
 referees: []
 superseded_by:
-tags: [W-state, stability, norm-based, open]
+tags: [W-state, stability, NORM-BASED, open]
 lean:
 statement_sha: 454a9e99e12eda88
 ---
@@ -35,3 +35,4 @@ A local (one-coefficient) form of the excess-$0$ case of [[S33537]]: a yes gives
 
 - 2026-11-22 created in round 52 (wave 4) by line 40.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

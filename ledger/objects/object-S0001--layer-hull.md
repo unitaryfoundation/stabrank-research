@@ -10,7 +10,7 @@ The 36 cards of [[object-S0001]] tagged `layer-hull` (case ignored), by effectiv
 
 ## Proved, not refereed (4)
 
-- [[S2965-comp-zero-support-kernel-refinement-and-hull-swap-check|S2965]] **proved** Capped numerical verification of zero-support kernel refinement, phantom-vacuum degree drop, and hull swap embedding (computation, inherited)
+- [[S2965-comp-zero-support-kernel-refinement-and-hull-swap-check|S2965]] **proved** Capped numerical verification of zero-support kernel refinement, phantom-vacuum degree drop, and hull swap embedding (computation, priority archived, inherited)
 - [[S3146-comp-distance4-hull-quotient-and-rref-degree-drop-audit|S3146]] **proved** Capped computational verification of hull (k-1)-subset swap-class uniqueness, RREF joint incidence bounds, and distance-4 quotient code packing at k = 2, 3, 5, 7 (computation, inherited)
 - [[S3243-comp-even-hull-quotient-code-steiner-triple-bound|S3243]] **proved** Numerical verification of distance-4 even hull quotient code and partial Steiner triple system bound on n = 7..10 (computation, inherited)
 - [[S4146-comp-layer-hull-parity-quotient-code-and-pivot-subflats|S4146]] **proved** Numerical check of layer-hull parity, free-cone vanishing, distance-4 quotient code, sunflower weights, and pivot-pinned outside subflats (computation, inherited)
@@ -19,7 +19,7 @@ The 36 cards of [[object-S0001]] tagged `layer-hull` (case ignored), by effectiv
 
 - [[S2821-two-part-hull-swap-code-decomposition-and-distance4-quotient|S2821]] **refereed** Two-part swap-code decomposition of Dicke layer hulls, distance-4 even quotient code, and free-cone-free hull layer bounds (theorem, priority high, inherited)
 - [[S2823-disjoint-hull-swap-subcubes-and-outside-layer-subflats|S2823]] **refereed** Disjoint hull-swap subcubes and 100-percent outside-layer swap subflats in Dicke layer hulls (proposition, priority high, inherited)
-- [[S2964-chained-layer-hull-free-cone-elimination-and-swap-bounds|S2964]] **refereed** Chained layer-hull and cell-hull free-cone elimination and swap-capped capacity bounds for all mu0 (theorem, priority high)
+- [[S2964-chained-layer-hull-free-cone-elimination-and-swap-bounds|S2964]] **refereed** Chained layer-hull and cell-hull free-cone elimination and swap-capped capacity bounds for all mu0 (theorem, priority archived)
 - [[S3142-distance4-hull-quotient-code-steiner-packing-and-k3-formula|S3142]] **refereed** Distance-4 hull quotient code partial Steiner r-system packing, cross-layer support exclusion, and quadratic k = 3 hull bounds (theorem, priority high)
 - [[S3242-partial-steiner-triple-system-linear-smax-hull-bound|S3242]] **refereed** Partial Steiner triple system property of reduced weight-3 layer hulls and linear-smax layer bound (proposition, priority high)
 - [[S3898-free-cone-collapse-into-one-hull-swap-class|S3898]] **refereed** Affine hull of the free-cone layer is the parity subflat and the free cone is one hull swap class (lemma)
@@ -35,8 +35,8 @@ The 36 cards of [[object-S0001]] tagged `layer-hull` (case ignored), by effectiv
 - [[S3966-swap-multiplicity-cap-with-corrected-cutoff|S3966]] **refereed** Swap-multiplicity cap for active cells with the relative-phase cutoff raised by 3(m-1) (theorem, inherited)
 - [[S3967-active-cell-hull-degree-drop-bound-under-the-swap-cap|S3967]] **refereed** Active-cell degree-drop bound on A_T cap Lambda_k and on the in-layer cell hull under the swap cap (theorem, inherited)
 - [[S3968-hull-dimension-cutoff-with-relative-phase-degree-corrected|S3968]] **refereed** Downward-induction hull dimension cutoff with relative-phase degree, raised by 3(m-1) (theorem, inherited)
-- [[S4142-hull-subflat-kraft-and-single-step-hull-pruning|S4142]] **refereed** Hull-subflat Kraft inequality and single-step downward hull pruning for flats meeting the outside region (theorem, priority high, inherited)
-- [[S4143-deep-3cell-constraints-at-cutoff-2-sized-dichotomy-and-hull-pruning|S4143]] **refereed** Seven constraints on deep 3-cells of the cutoff-2 discrepancy locus, with sized symplectic dichotomy and hull pruning (theorem, priority high)
+- [[S4142-hull-subflat-kraft-and-single-step-hull-pruning|S4142]] **refereed** Hull-subflat Kraft inequality and single-step downward hull pruning for flats meeting the outside region (theorem, priority archived, inherited)
+- [[S4143-deep-3cell-constraints-at-cutoff-2-sized-dichotomy-and-hull-pruning|S4143]] **refereed** Seven constraints on deep 3-cells of the cutoff-2 discrepancy locus, with sized symplectic dichotomy and hull pruning (theorem, priority archived)
 
 ## Refuted: do not state these again (9)
 

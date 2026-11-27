@@ -4,7 +4,7 @@ aliases: [S35123]
 kind: computation
 title: PG(3,2) star junk - the 15 junk points (relations = simplex code) have stabilizer rank between 5 and 7, so PG(3,2) stars give 37/525 > 1/15 and cannot beat the hexad
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0030, S0309, S35122]
@@ -34,3 +34,4 @@ The zero-sum subsets of $J$ are exactly the 15 hyperplane complements, so in red
 - 2026-11-22 created in round 52 by numerics task NC4.
 - 2026-11-22 referee NC4R (`attacks/round52-first-rungs/numerics/NC4-referee.md`): Correct. The geometry, the relations (simplex code), the spread and the lower bound 5 were recomputed (`numerics/nc4r_pg.py`). The record's 7 cleaners sum exactly to $-\mathbf 1_J$. A Description line on PG(3,2) minus a point was added.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NC4-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

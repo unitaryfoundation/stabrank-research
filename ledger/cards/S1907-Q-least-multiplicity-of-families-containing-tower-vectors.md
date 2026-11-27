@@ -4,7 +4,7 @@ aliases: [S1907]
 kind: question
 title: Q - least multiplicity of polynomial-size stabilizer families whose span contains a tower vector - is it 2^Omega(m)
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0822]
@@ -32,3 +32,4 @@ The sharp test of the multiplicity form [[S1726]] (route file Prop 4.1). If the 
 
 - 2026-10-10 created in round 30 by route 15.
 - 2026-10-10 checked by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Sections 3, 5): well posed ($\mu_*\le2^m$ via the tower basis for $a\ge1$); Prop 4.1 arithmetic and the product-family remark re-derived. Description fixes: the S0991-conditional bound is $(1-o(1))m/(1+a)$, i.e. $m/(1+a)-O(\log m)$, not $m/(1+a)-o(1)$; added the unconditional $\mu_*\ge2$. Stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

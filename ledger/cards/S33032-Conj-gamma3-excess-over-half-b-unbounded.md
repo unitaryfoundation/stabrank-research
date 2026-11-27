@@ -4,7 +4,7 @@ aliases: [S33032]
 kind: conjecture
 title: gamma(3,b) - b/2 tends to infinity (weakest form of R1)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0350]
@@ -33,3 +33,4 @@ The unbounded-excess form of R1 ([[S32804]]); R1 implies it. By the telescoping 
 
 - 2026-11-21 created in round 52 (wave 2) by line 10.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

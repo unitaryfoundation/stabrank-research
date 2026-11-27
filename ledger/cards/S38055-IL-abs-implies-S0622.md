@@ -4,7 +4,7 @@ aliases: [S38055]
 kind: theorem
 title: the absolute increment law IL-abs (S38054) implies chi(D^n_3) >= (c_0/192) n^(2+eps) for n >= max(2 b_0, 16), hence S0622 at k = 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S33285, S0004]
@@ -14,7 +14,7 @@ related: [S37912, S37911, S38056, S0623]
 proofs: [attacks/round57-layer-three/12-sharing-abs.md]
 referees: [attacks/round57-layer-three/15-referee-12.md]
 superseded_by:
-tags: [Dicke, third-layer, increment, reduction, superquadratic]
+tags: [Dicke, third-layer, increment, reduction, super-quadratic]
 lean:
 statement_sha: 814c0b41f921664f
 ---
@@ -43,3 +43,4 @@ No second-layer input is used. With [[S0623]] it gives the project goal.
 
 - 2026-11-23 created in round 57 (wave 2) by line 12.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/15-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

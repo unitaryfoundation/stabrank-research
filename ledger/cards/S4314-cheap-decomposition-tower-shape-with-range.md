@@ -4,7 +4,7 @@ aliases: [S4314]
 kind: theorem
 title: tower shape of a cheap rank-attaining decomposition on the full cube, for epsilon < 3, epsilon' > epsilon/5 and n large
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round37-referee
 uses: [S0001, S0041, S0100, S0101, S0164, S0169, S4180, S4212, S4234]
@@ -43,3 +43,4 @@ Proof. $e\ge1$: pick $\epsilon''\in(\epsilon/5,3/5)$, which exists as $\epsilon<
 - 2026-10-31 created in round 37 by agent Y15 as the corrected form of S0480.
 - 2026-10-31 Created as corrected form of S0480: the three range conditions of S4234(4) added, levels written out; attacks/round37-referee/Y15-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R37.md`): Minor. $e\ge1$ and (i)-(v) rederived from S4234(1),(4), S0101, S0169, S4212, S4180. The sealed text leaves $a_N$, $e^*_T$, its $U$ and $c_{-1}$ undefined; one line imports them. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

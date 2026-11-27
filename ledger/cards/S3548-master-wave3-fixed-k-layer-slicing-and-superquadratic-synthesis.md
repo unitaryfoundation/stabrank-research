@@ -13,7 +13,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004, S2880, S2886, S3106, S3743, S3744, S3746]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
-tags: [dicke, super-quadratic, referee-synthesis, six-routes, wave3-closure]
+tags: [Dicke, super-quadratic, referee-synthesis, six-routes, wave3-closure]
 superseded_by: S3225
 statement_sha: 19d8c8bfff31075a
 ---

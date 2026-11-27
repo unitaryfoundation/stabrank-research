@@ -4,7 +4,7 @@ aliases: [S0688]
 kind: lemma
 title: restriction to a flat meeting every atom is a lattice isomorphism on L_V and can only lower a_max
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0373, S0541]
@@ -37,3 +37,4 @@ Referee notes (route 14). Restriction of a ray to a general flat is a ray or $0$
 
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 refereed Correct by round 29 route 14 (`attacks/round29-depth/14-referee-04.md` S0688: injectivity, $\pi_F(L_V)=L_{\pi_FV}$, rays to rays, exponent of the quotient re-derived; compared with S0586). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -6,7 +6,7 @@ Start here when you work on this card. It collects what the ledger's graph says 
 
 ## The card
 
-[[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: file `ledger/cards/S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half.md`; kind conjecture; declared stated; effective open; priority high; round `attacks/round60-skeleton-uncertainty`; tags extent, rank-extent, Sinha-Lovitz, open, round60.
+[[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]: file `ledger/cards/S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half.md`; kind conjecture; declared stated; effective open; priority high; round `attacks/round60-skeleton-uncertainty`; tags extent, rank-extent, sinha-lovitz, open, round60.
 
 ### Statement
 
@@ -87,7 +87,7 @@ _no live card lists it in `uses`_
 - [[S39566-EXT-gamma-implies-superquadratic-chi-T-n|S39566]] **refereed** reduction - EXT_gamma (S39565) gives chi(T^(x)n) >= (n log2(4 - 2 sqrt 2) / C)^(1/gamma), hence the goal S0023 (theorem, priority high)
 - [[S4552-chain-theorem-for-T|S4552]] **refereed** Chain theorem for T - t log2(2t) >= (beta/8 - o(1)) n^2, exact and robust, a factor 1/beta = 4.38 above the universal rank-extent bound (theorem, priority high)
 - [[S39264-UTG-on-T-power-bases-implies-chi-T-N-at-least-c-N-to-the-2-plus-eps-without-towers|S39264]] **refereed** UTG on T-power bases implies chi(T^(x)N) >= c N^(2+eps) directly, without towers; the cap makes UTG exactly goal strength (theorem)
-- [[S40482-deficit-weighted-single-step-elimination-barrier-for-general-stabilizer-codes-with-Z-stabilizers|S40482]] **refereed** deficit-weighted single-step elimination barrier for arbitrary stabilizer codes including Z-type stabilizers closes open door (b) of S39692 (theorem)
+- [[S40482-deficit-weighted-single-step-elimination-barrier-for-general-stabilizer-codes-with-Z-stabilizers|S40482]] **refereed** deficit-weighted single-step elimination barrier for arbitrary stabilizer codes including Z-type stabilizers closes open door (b) of S39692 (theorem, priority archived)
 - [[S40642-sdp-relaxation-tau-sdp-duality-extent-equivalence-and-non-rounding|S40642]] **refereed** SDP relaxation tau_sdp of tau - exact duality, equivalence to extent up to dim V, and impossibility of black-box rounding to tau (theorem)
 - [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] **open** Conj FID_fs_gamma - every unit vector in the span of s full-support phases has full-support stabilizer fidelity at least 2^(-C s^gamma) for some gamma < 1/2 (conjecture, priority high)
 - [[S40649-reduction-FID-fs-gamma-implies-exact-S0023-and-QUP-gamma|S40649]] **refereed** reduction - FID_fs_gamma (S40648) implies both exact S0023 (superquadratic chi(T^n)) and QUP_gamma / AND_(2+eps) (S39404) (theorem, priority high)

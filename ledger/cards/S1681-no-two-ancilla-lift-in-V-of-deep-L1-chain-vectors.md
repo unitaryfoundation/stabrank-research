@@ -4,7 +4,7 @@ aliases: [S1681]
 kind: computation
 title: two ancillas, L = 1 - no 0/1 lift in V of a deep two-strand chain vector with edge bound >= M, for every two-ancilla functional; so no lossless two-ancilla lift into V of a rank-6 deep vector
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0662, S0663, S1320, S1321, S1540, S1541, S1543, S1545, S1680, S0921]
@@ -35,3 +35,4 @@ Answers the smallest case of [[S1546]] (two ancillas, $L=1$) negatively for all 
 
 - 2026-10-10 created in round 30 by route 04.
 - 2026-10-10 refereed Correct after fix by round 30 route 19 (`attacks/round30-structure/19-referee-04.md` Sections 3, 7): coverage of lossless lifts with contracted span $V$ re-derived (S1320(3), S0663); the $\varphi=\mathbf 1$ tables of both chains reproduced exactly by independent code; the $6$ functional classes and the vacuity for non-full-support $\varphi$ checked (`scripts/r30_19_phis.py`); complex-functional box logs audited. Statement fixed before first build: old final clause "none is lossless in the sense of [[S1321]]", new "in particular no lossless lift ([[S1321]]) through two ancillas of a $c\in V$ with $\chi(c)=6$ and $e^{\min}(V,c)\ge3$ has a rank-attaining decomposition whose contraction lies in $V$" (lifts such as $c\otimes\delta_0$ of deep $0/1$ $c$ are lossless with $\chi(c)\le5$); title likewise; `uses` + S1321; Description corrected (modulus claim only for $\varphi=\mathbf 1$, scope, box logs). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

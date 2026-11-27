@@ -4,7 +4,7 @@ aliases: [S0622]
 kind: conjecture
 title: Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps)
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004]
@@ -43,3 +43,4 @@ The layer-free form of the working goal [[S0045]] (which is the case $k=5$). It 
 ## History
 
 - 2026-10-10 created in round 29 by route 01.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

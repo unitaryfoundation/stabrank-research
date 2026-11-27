@@ -6,14 +6,14 @@ The 16 cards of [[object-S0041]] tagged `barrier` (case ignored), by effective s
 
 ## Refereed (9)
 
-- [[S0055-deep-chain-depth-is-cheap|S0055]] **refereed** deep chain (Prop 10.7): depth 2L from 2L+1 pieces, so depth alone is cheap (proposition)
-- [[S0070-flag-recursion-cap|S0070]] **refereed** flag recursion with mass-based section bounds is capped at alpha >= 2 (route 57) (proposition)
-- [[S0176-bounded-level-carry-shadows-cheap|S0176]] **refereed** bounded-level carry shadows are polynomially cheap: quadric level sets have rho_2 <= r/2 + 2, so the shadow sees depth only at doubly exponential cost (proposition)
-- [[S0440-profile-totally-deep-exchange-stable-corrected|S0440]] **refereed** profile of a totally deep exchange-stable web, corrected (relative test vector, flip may be absorbed by the target) (proposition)
-- [[S0501-chains-never-rigid-corrected|S0501]] **refereed** halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is (proposition)
-- [[S4210-deep-chains-absent-tails-of-size-2|S4210]] **refereed** generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions (tails of size at least 2, chains with their coefficients) (proposition)
-- [[S4213-free-runs-and-nesting-below-e-star|S4213]] **refereed** two mechanisms of depth below the minimal depth e*: free runs are bounded by the lattice gap of the class, nesting adds extra dependences (proposition)
-- [[S4222-deep-chain-excluded-from-rank-attaining-webs|S4222]] **refereed** the deep chain is Z^(c_0)-invariant with vanishing minus-projection, and neither it nor a decoration with its coefficients is a sub-web of a rank-attaining decomposition (proposition)
+- [[S0055-deep-chain-depth-is-cheap|S0055]] **refereed** deep chain (Prop 10.7): depth 2L from 2L+1 pieces, so depth alone is cheap (proposition, priority archived)
+- [[S0070-flag-recursion-cap|S0070]] **refereed** flag recursion with mass-based section bounds is capped at alpha >= 2 (route 57) (proposition, priority archived)
+- [[S0176-bounded-level-carry-shadows-cheap|S0176]] **refereed** bounded-level carry shadows are polynomially cheap: quadric level sets have rho_2 <= r/2 + 2, so the shadow sees depth only at doubly exponential cost (proposition, priority archived)
+- [[S0440-profile-totally-deep-exchange-stable-corrected|S0440]] **refereed** profile of a totally deep exchange-stable web, corrected (relative test vector, flip may be absorbed by the target) (proposition, priority archived)
+- [[S0501-chains-never-rigid-corrected|S0501]] **refereed** halving-chain webs (corrected): coherent with atom count = piece count, never rigid; all pairs but the top pair can be made rigid, the top pair never is (proposition, priority archived)
+- [[S4210-deep-chains-absent-tails-of-size-2|S4210]] **refereed** generalised deep chains and Z-criterion sub-webs are absent from rank-attaining decompositions (tails of size at least 2, chains with their coefficients) (proposition, priority archived)
+- [[S4213-free-runs-and-nesting-below-e-star|S4213]] **refereed** two mechanisms of depth below the minimal depth e*: free runs are bounded by the lattice gap of the class, nesting adds extra dependences (proposition, priority archived)
+- [[S4222-deep-chain-excluded-from-rank-attaining-webs|S4222]] **refereed** the deep chain is Z^(c_0)-invariant with vanishing minus-projection, and neither it nor a decoration with its coefficients is a sub-web of a rank-attaining decomposition (proposition, priority archived)
 - [[S4317-padding-barrier-corrected|S4317]] **refereed** padding barrier corrected - the cell cover is intrinsic, n hyperplanes make cells points, the cell goal matches the lower bound up to a shift of n, padding forces K >= 3 (theorem)
 
 ## Refuted: do not state these again (4)

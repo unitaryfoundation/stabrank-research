@@ -4,7 +4,7 @@ aliases: [S4046]
 kind: theorem
 title: Three-regime slicing on a coordinate subcube with the full-support sector paid
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0047, S2880, S3797, S3993, S4041]
@@ -14,7 +14,7 @@ related: [S4006, S3187, S3744, S4047]
 proofs: [attacks/round35-repair/W3-B-note.md#sec-4, attacks/round35-repair/W2-K-note.md#sec-6]
 referees: [attacks/round36-referee/referee-N94.md]
 superseded_by:
-tags: [dicke, three-regime-slicing, coordinate-subcube, round35]
+tags: [Dicke, three-regime-slicing, coordinate-subcube, round35]
 lean:
 statement_sha: 94d1c9bff75b591e
 ---
@@ -41,3 +41,4 @@ Proof: S4041(2) at $F=\mathcal Q$, then the rest of S4006's proof, unchanged: su
 
 - 2026-10-30 created in round 35 by agent W3-B, corrected form of S4006.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N94.md`): Correct. S4041(2) at $\mathcal Q$, subadditivity, $\Delta_3\subseteq\mathrm{Ov}_3$ by definition, and the S3993 partition. S2883(2) of the older proof is not needed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3723]
 kind: lemma
 title: Type (2+1+1) 4-cell with gap at least 3 - top pair has constant ratio on the cell, effective shell e_3, pivot shift cancels
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2342, S3720]
@@ -35,3 +35,4 @@ Successor of the surviving part of clause (1) of [[S3523]]. Dropped: the claim $
 
 - 2026-10-30 created in round 35 by agent succ-14.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R11.md`): Correct. $d=e_{l_1}-e_{l_3}\ge3$ on $\Omega_T$ feeds [[S3720]]; ultrametric at a cell point gives $v(c_{\mathrm{eff}})=-e_{l_3}$; a sum of two $\mu_4$ elements with $v\ge3$ vanishes. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4381]
 kind: theorem
 title: Exactly nine profiles of S4380 have a rank-6 quadratic realisation
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S3789, S4380]
@@ -45,3 +45,4 @@ Consequences: $\max|w_l|\le3$, $\sum|w_l|\le12$. The Class II of S3400 is three 
 - 2026-10-31 created in round 38 by agent P07, successor of S3400(2), (3).
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q13.md`): Correct. Twelve exclusions (ten by density, two by S3789) and nine realisations rechecked entry by entry, with every parity column and rank. $21-12=9$. |
 - 2026-10-31 attacks/round38-prove/P07-report.md: successor of S3400(2), (3); exactly nine profiles are realisable.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

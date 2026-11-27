@@ -4,7 +4,7 @@ aliases: [S34132]
 kind: proposition
 title: mod-4 barrier at the third layer, 1_{|x| = 3 mod 4} has rank <= 2 and equals delta_(n,3) off the weights 7, 11, 15, ...
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -33,3 +33,4 @@ $\mathbf 1_{\{|x|\equiv k\,(4)\}}=\frac12\mathbf 1_P+\frac12 i^{-k}\,i^{|x|}\mat
 
 - 2026-11-22 created in round 52 by line 47.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/56-referee-47.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

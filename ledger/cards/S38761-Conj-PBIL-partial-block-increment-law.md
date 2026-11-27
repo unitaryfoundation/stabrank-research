@@ -4,7 +4,7 @@ aliases: [S38761]
 kind: conjecture
 title: Conj PBIL (partial-block increment law) - below the cap, whenever f(c) = chi(W_m^j x W_c) <= 2 chi(W_m^j) with m/2+1 <= c <= m, removing some r block qubits drops f by at least c0 r chi(W_m^j)/m; implies TG' (S38763)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -44,3 +44,4 @@ Restatement checks.
 
 - 2026-11-23 carded by the round-59 coordinator from the proposal of referee 05 (which was not allowed to create new conjecture cards).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

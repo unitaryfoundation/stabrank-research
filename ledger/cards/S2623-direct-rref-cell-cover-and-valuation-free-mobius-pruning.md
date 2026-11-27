@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S4114]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4114
-tags: [dicke, mobius-pruning, valuation-free, rref-pivot, coherent-pair-vanishing, round31]
+tags: [Dicke, mobius-pruning, valuation-free, rref-pivot, coherent-pair-vanishing, round31]
 statement_sha: 5588891f8479a1e1
 ---
 

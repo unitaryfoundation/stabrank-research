@@ -4,7 +4,7 @@ aliases: [S40840]
 kind: proposition
 title: realizable stabilizer-Lagrangian disjoint-cycles barrier against dense forcing (corrects S40725) - K stabilizer states on N qubits satisfy all annulus and excess-distance telescoping-cutoff laws yet have min pairwise distance >= H0 and max MST<=N cluster size O(N/Lambda(K))
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S36660, S36780, S40603]
@@ -42,3 +42,4 @@ Corrected replacement for [[S40725]]. Fixes two issues: (i) in [[S40725]](a)(2) 
 ## History
 
 - 2026-11-25 created in round 62 by referee 12 as corrected replacement for S40725.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

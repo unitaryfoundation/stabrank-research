@@ -4,7 +4,7 @@ aliases: [S36173]
 kind: proposition
 title: where the R5-move method stops - moves of rate at most one cap any induction at a + b, and no single vanishing face forces a group move of rate above one
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S35970, S36240]
@@ -37,3 +37,4 @@ Barrier for the method of [[S35823]] and [[S36171]] (round 54). (a) Moves that k
 
 - 2026-11-22 created in round 54 (wave 2) by line 12.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/14-referee-12.md, attacks/round54-second-layer/15-referee-12b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

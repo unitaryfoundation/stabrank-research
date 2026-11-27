@@ -4,7 +4,7 @@ aliases: [S4375]
 kind: lemma
 title: An integral combination of two independent differences of mu_4 functions has depth at most 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100]
@@ -38,3 +38,4 @@ Sharp: $1-(-1)^h$ and $(-1)^g-(-1)^{g+h}$ differ by $4gh$ for Boolean $g,h$. No 
 - 2026-10-31 created in round 38 by agent P06.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q12.md`): Correct. Value set, supports, $v(\kappa)\le1$ and rigidity of $\mu_4$ modulo $\varpi^3$ all check. Depth at least 5 forces $S_2=\varpi^j\xi S_1$. Sharp example recomputed: $\frac14(S_1-S_2)=gh$. |
 - 2026-10-31 Created in round 38: two independent differences of $\mu_4$ functions have depth at most 4; attacks/round38-prove/P06-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

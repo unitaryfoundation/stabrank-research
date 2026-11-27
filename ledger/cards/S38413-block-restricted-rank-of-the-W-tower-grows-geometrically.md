@@ -4,7 +4,7 @@ aliases: [S38413]
 kind: theorem
 title: block-restricted rank of the W tower grows geometrically - decompositions of W_m^(x)k whose terms have Schmidt rank at most 2^r across every block cut need at least chi(W_m) rho^(k-1) terms, rho = 1/(1 - 2^(-r)/7 + 3/(7(m-1)))
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38250, S38252]
@@ -38,3 +38,4 @@ Meaning. Nontrivial iff $2^r<\frac{m-1}3$ (so $m\ge5$ for $r=0$); factor $\to\fr
 
 - 2026-11-23 created in round 58 by the referee of line 01 (file 05).
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

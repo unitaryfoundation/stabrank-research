@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2885, S2886]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-2]
 referees: []
-tags: [dicke, full-support-sector, coordinate-subcube, shifted-subcube, self-reduction, sinha-lovitz, round31]
+tags: [Dicke, full-support-sector, coordinate-subcube, shifted-subcube, self-reduction, sinha-lovitz, round31]
 superseded_by: S3990
 statement_sha: 860feb7b8165bdbd
 ---

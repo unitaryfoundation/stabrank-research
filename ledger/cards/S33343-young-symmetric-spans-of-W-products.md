@@ -4,7 +4,7 @@ aliases: [S33343]
 kind: theorem
 title: a decomposition of W_a (x) W_b whose span is invariant under prod Sym(B_i) on the W_b side has at least sum over blocks of size >= 6 of (|B_i| - 1) terms; optimal spans of psi_{3,b} are not S_b-invariant or unique for large b
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0350, S1663, S1664]
@@ -33,3 +33,4 @@ Representation theory of $S_b$ on the span, with no projection of individual ter
 
 - 2026-11-21 created in round 52 by line 17.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/27-referee-17.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

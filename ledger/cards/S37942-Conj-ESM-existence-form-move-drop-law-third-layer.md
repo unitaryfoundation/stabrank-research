@@ -4,7 +4,7 @@ aliases: [S37942]
 kind: conjecture
 title: Conj ESM - existence-form move-drop law at layer 3 - for c in [ceil(m/2)+2, m] some optimal decomposition of W_m (x) W_m (x) W_c has a move removing r coordinates of the third block with drop at least c0 r m^(1+eps)
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0337, S37941]
@@ -44,3 +44,4 @@ Restatement check. No size hypothesis on $T$. Not vacuous under a lower bound on
 
 - 2026-11-23 created by the round-57 referee of line 04 (`09-referee-04.md`), merging S37785 and S37703.
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

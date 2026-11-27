@@ -4,7 +4,7 @@ aliases: [S4430]
 kind: theorem
 title: tower shape off U of a cheap rank-attaining decomposition, for epsilon < 3, epsilon' > epsilon/5, n large - Smith bounds on minimal-depth solutions, rank-attaining carries on the actual coefficients
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0001, S0041, S0140, S0141, S0160, S0164, S4213, S4214, S4234]
@@ -50,3 +50,4 @@ Proof. (1): S4234(1) and (4); $e^*\ge1$ by monotonicity of $e^*_T$ in $T$ and S4
 - 2026-10-31 created in round 38 by agent P12 as the successor of S0174.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q21.md`): Correct. (1) S4234(1),(4), Lemma A, S4213(1). (2) Blocks and log law, constants recomputed. (3) Mod $\varpi$ recursion on $X$, S0141 for actual sub-sums. (4) Uniqueness. Sieve-pair check reproduced. |
 - 2026-10-31 Created in round 38 as the successor of S0174, off-$U$ form with explicit range; see attacks/round38-prove/P12-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S0823]
 kind: proposition
 title: every 2-dimensional stabilizer span has relaxed lattice exponent 0 after adding at most dim/2 + 2 states
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0822, S4181]
@@ -35,3 +35,4 @@ By [[S0110]] (with its referee fix F1: same flat and ratio $\pm(-1)^\ell$, $\ell
 - 2026-10-30 Edge S0110 re-pointed to S4181: the route's case (ii) at constant $\lambda$ moves to clause (iii) or (iv) after rescaling $s_2$; Statement unaffected; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N55.md`): Minor. Route's case (ii) mishandles constant $\lambda\ne0$ (there $L_V\ne L_B+Ru$); [[S4181]](iii) with $\gamma\in\mu_4$ repairs it. Count $r+4$ and the formula for $u$ check. |
 - 2026-10-31 Per attacks/round36-referee/referee-N55.md, S0101 is not invoked, since $L_V\subseteq L_S(V')$ comes from explicit generators.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

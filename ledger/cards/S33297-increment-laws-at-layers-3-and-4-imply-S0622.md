@@ -4,7 +4,7 @@ aliases: [S33297]
 kind: theorem
 title: IL3 (S33292) and IL4 (S33293) together imply chi(D^n_4) = Omega(n^3), hence S0622 at k = 4
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0311]
@@ -14,7 +14,7 @@ related: [S0623, S33294, S33295]
 proofs: [attacks/round52-first-rungs/15-layer-amplification.md]
 referees: [attacks/round52-first-rungs/25-referee-15.md]
 superseded_by:
-tags: [Dicke, fourth-layer, growth-law, reduction, superquadratic]
+tags: [Dicke, fourth-layer, growth-law, reduction, super-quadratic]
 lean:
 statement_sha: 17ca04c3bbdd9f36
 ---
@@ -35,3 +35,4 @@ Reduction card. It uses no input at layer 2 beyond the linear bound [[S0311]]. B
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/25-referee-15.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

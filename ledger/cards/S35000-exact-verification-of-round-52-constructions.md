@@ -4,7 +4,7 @@ aliases: [S35000]
 kind: computation
 title: exact computer verification of the explicit constructions of round 52 (hexad tile, W gadget family, h_2(6) hulls, robust W families, W_4 x W_b products, pure psi_(3,3), cleaning families, seven-family, six-Clifford relation, star)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S34761, S34760, S33001, S33000, S34340, S34463, S34161, S34280, S33252, S34583, S34640, S34610, S34734]
@@ -46,3 +46,4 @@ Task NV of round 52. Exact arithmetic only (Gaussian rationals as Python fractio
 
 - 2026-11-22 created in round 52 by numerics task NV.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/numerics/NV-referee.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,10 +4,10 @@ title: Universal Ambient Relative-Phase Subflat and Reduced-Equation Set Identit
 kind: lemma
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N68.md]
-priority: high
+priority: archived
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, general-k, ambient-subflat, zero-crosstalk, m-cells, reduced-equation, parity-locking]
+tags: [Dicke, general-k, ambient-subflat, zero-crosstalk, m-cells, reduced-equation, parity-locking]
 uses: [S2260, S2940]
 related: [S0622, S2107, S3103]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md]
@@ -41,3 +41,4 @@ For (1), $\Omega_{T,a}^\circ \subseteq A_{T,a} \setminus (U_{\le T_*} \cup \math
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; Lemma 2.1 is set theory and clause 2 takes the lock as a hypothesis.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Minor. Both identities are set theory plus bijectivity on $W_T^{\mathrm{lock}}$. The sealed text drops "nonempty": $\widetilde A_{T,a}$ can be empty, and then it is no flat of the stated dimension. |
 - 2026-10-31 Per attacks/round36-referee/referee-N68.md, these are never invoked; S2940 is the one real use and S2260 supplies the setting.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

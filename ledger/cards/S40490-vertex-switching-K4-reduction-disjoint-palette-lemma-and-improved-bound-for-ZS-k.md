@@ -4,7 +4,7 @@ aliases: [S40490]
 kind: proposition
 title: vertex-switching reduction ZS(k) <= 1 + ZS_{K_4}(k), monochromatic K_{s,t} disjoint-palette lemma, and sharpened bound ZS(k) <= 2^(k(2^k-1)+2)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S38944]
@@ -37,3 +37,4 @@ Elementary structural sharpening of [[S38944]] toward Question ZS ([[S38948]]). 
 ## History
 
 - 2026-11-25 created in round 62 by line 03.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

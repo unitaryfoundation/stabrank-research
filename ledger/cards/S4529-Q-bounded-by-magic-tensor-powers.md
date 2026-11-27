@@ -4,7 +4,7 @@ aliases: [S4529]
 kind: proposition
 title: Q(bp) <= 2^p times the full-support rank of the p-th tensor power of the multi-controlled-Z phase on b bits
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -36,3 +36,4 @@ Expand $\delta_{1\cdots1}=\prod_B\frac12(1-g_b(x_B))$ into $2^p$ tensor products
 - 2026-10-31 created in round 39 by agent L08.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T16.md`): Minor. Expansion into $2^p$ pinned tensor powers checks, including $b=1,2$ and $S=\emptyset$. Same defect: $Q$ undefined in sealed text; proved for $Q=\mathrm{fs}(\lvert0^n\rangle)$, not for a mixed reading with S2303's real $Q
 - 2026-10-31 The Description's reading that beating the tower needs a new idea is overtaken by S4532, which beats it at $n=6$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

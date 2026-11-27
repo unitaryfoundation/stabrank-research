@@ -4,7 +4,7 @@ aliases: [S35211]
 kind: question
 title: PG below 3/2 - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3/2?
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001]
@@ -38,3 +38,4 @@ The goal-level form of the polynomial group lemma [[S34739]], which asks for $\b
 ## History
 
 - 2026-11-22 created by the coordinator while choosing round 53, so that the chain from round 52 to the goal shows in FRONTIER. Priority high: it is the only open card of round 52 with a chain to S0023.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

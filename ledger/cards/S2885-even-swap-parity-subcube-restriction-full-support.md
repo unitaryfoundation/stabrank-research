@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2562, S2567, S2884]
 proofs: [attacks/round31-argon/30-telescoping-coset-hub-elimination.md#sec-4, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, parity-subcube, swap-class, column-multiplicity, full-support-promotion, round31]
+tags: [Dicke, parity-subcube, swap-class, column-multiplicity, full-support-promotion, round31]
 superseded_by: S4161
 statement_sha: 22181c972b14e7b6
 ---

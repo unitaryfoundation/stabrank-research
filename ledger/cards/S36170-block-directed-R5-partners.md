@@ -4,7 +4,7 @@ aliases: [S36170]
 kind: theorem
 title: block-directed partners (NORM-BASED) - a term with large projection on a coordinate set J has a partner sharing a signed Pauli with two X-ones in J
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0373, S2303, S34250, S35820]
@@ -14,7 +14,7 @@ related: [S35822, S35821, S35970, S36171, S36173]
 proofs: [attacks/round54-second-layer/12-past-three-quarters.md]
 referees: [attacks/round54-second-layer/14-referee-12.md, attacks/round54-second-layer/15-referee-12b.md]
 superseded_by:
-tags: [cancellation, alignment, uncertainty, norm-based, second-layer, W-state]
+tags: [cancellation, alignment, uncertainty, NORM-BASED, second-layer, W-state]
 lean:
 statement_sha: 5ae8bf649550d1d9
 ---
@@ -37,3 +37,4 @@ NORM-BASED, through [[S2303]](2). Sharpens line 02's lonely-term bound ([[S35822
 
 - 2026-11-22 created in round 54 (wave 2) by line 12.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/14-referee-12.md, attacks/round54-second-layer/15-referee-12b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -14,7 +14,7 @@ related: [S3040, S3896, S3897]
 proofs: [attacks/round31-argon/38-lower-shell-free-cone-global-elimination.md]
 referees: [attacks/round36-referee/referee-N47.md]
 superseded_by:
-tags: [round35, dicke, downward-subcube, point-indicator-degree, free-cone]
+tags: [round35, Dicke, downward-subcube, point-indicator-degree, free-cone]
 lean:
 statement_sha: ea842449b8c05a5d
 ---

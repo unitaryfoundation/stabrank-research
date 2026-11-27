@@ -4,7 +4,7 @@ aliases: [S37061]
 kind: proposition
 title: no escape inside the profile class - every profile-minimal optimal decomposition of the nine-term petal vector h_3, and of its inflations, has a unique top term lying in the zero set of the vector
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S37060, S36862]
@@ -37,3 +37,4 @@ Proof. $m=0$: by S37060 every profile-minimal $D$ has one 3-flat $\Psi$ and eigh
 
 - 2026-11-23 created in round 55 by line 18 (LNP0).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/22-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

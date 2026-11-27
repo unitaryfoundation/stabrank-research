@@ -4,7 +4,7 @@ aliases: [S34370]
 kind: theorem
 title: reduction, SC (sparse covering of a positive fraction of triples) implies chi(D^n_3) >= (theta/7) n^(1+eps), hence S33281
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ What the hypothesis contains is discussed in `56-referee-47.md` 4.4. It is suffi
 
 - 2026-11-22 created in round 52 by referee line 56, as the re-pointed form of S34137 (line 47).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

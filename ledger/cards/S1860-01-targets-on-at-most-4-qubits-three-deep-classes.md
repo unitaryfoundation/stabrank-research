@@ -4,7 +4,7 @@ aliases: [S1860]
 kind: computation
 title: 0/1 targets on at most 4 qubits - chi <= 3 always; e_min = 2 exactly for u' tensor u', 1_{|x|<=2} and the 10-point quadric 1_{Lambda_2 u Lambda_3}, else 0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0100, S0101, S0180, S0181, S1760]
@@ -33,3 +33,4 @@ Supersedes [[S0589]], whose Statement listed only the first two deep classes: it
 
 - 2026-10-10 created in round 30 by route 13 (referee of route 08) as the replacement of S0589.
 - 2026-10-10 refereed Correct by round 30 route 13 (`attacks/round30-structure/13-referee-08.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

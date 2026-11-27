@@ -4,7 +4,7 @@ aliases: [S4403]
 kind: theorem
 title: under support preservation every deep two-strand lift in V is lossy - chi(c) < 4L+2 for every gamma
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0921, S1320, S1541, S1542, S3720, S4291, S4292, S4294]
@@ -38,3 +38,4 @@ Consequence: a lift in $V$ of a deep $c$ with $\chi(c)=M$ must violate (S). So t
 - 2026-10-31 created in round 38 by agent P09.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q17.md`): Correct. Local forms, equal valuations, rule (R), the $e=2$ dichotomy and both block counts rechecked, with $L=1$, $L=2$, $\gamma=0$. Cases $d=0$, $d+\delta\ge3$, $d=\delta=1$ are exhaustive. |
 - 2026-10-31 Partial result on S2283, S3733: under (S) every deep lift is lossy. attacks/round38-prove/P09-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

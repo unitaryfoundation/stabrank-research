@@ -4,7 +4,7 @@ aliases: [S3360]
 kind: theorem
 title: "Global ambient sunflower-to-Wp exact stabilizer pullback theorem on F2^p and Odd(F2^p)"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-26
 date: 2026-10-26
 round: attacks/round32-krypton
@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001, S0004]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-11]
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N66.md]
-tags: [dicke, sunflower, W-state-pullback, ambient-pullback, multi-cell, Z4-quadratic-phase, round32]
+tags: [Dicke, sunflower, W-state-pullback, ambient-pullback, multi-cell, z4-quadratic-phase, round32]
 statement_sha: 755c9066540b6810
 ---
 
@@ -48,3 +48,4 @@ Proved in `attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4
 - 2026-10-30 Uses the form $\widetilde B_l$ of S2843(1), which stands in S4150(1); attacks/round36-referee/Z8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N66.md`): Minor. All clauses recomputed, including the $\mathbb{Z}_4$ formula. Symbols $a_u, B_{uv}, \widetilde{B}_l, W_l$ are not defined in the sealed text. Route's "or 0 if $\widetilde{W}_l = \emptyset$" was dropped. |
 - 2026-10-31 Per attacks/round36-referee/referee-N66.md, these are never invoked by Theorem 1.1, which is exactly the sealed Statement; S0030 belongs to Theorem 1.2 only.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

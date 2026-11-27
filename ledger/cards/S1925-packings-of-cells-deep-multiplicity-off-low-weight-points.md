@@ -4,7 +4,7 @@ aliases: [S1925]
 kind: proposition
 title: packings of small layer decompositions keep the cell multiplicity at points of weight >= k but have deep multiplicity M at the origin - the best known k=2 asymptotics have mu_W = M
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0041, S0371]
@@ -32,3 +32,4 @@ Proof: the pieces of the $i$-th copy lie in $\{x_j=0,\ j\notin V_i\}$, so $x$ me
 
 - 2026-10-10 created in round 30 by route 16.
 - 2026-10-10 refereed Correct by round 30 route 20 (`attacks/round30-structure/20-referee-16.md` Section 7): disjointness of the block indicators, the multiplicity bounds at weight $\ge k$ and the low-weight formula, the $D^5_2$ identity, $M=\binom n2/5$, $m_W(0)=M$, and $m_W\le2$ off $0$ re-derived. Computed independently by `uv run --with numpy python scripts/r30_20_pack.py`, which builds $PG(2,4)$, checks the design and sums the 42 pieces exactly: identity holds, $m_W(0)=42$, $\max_{x\ne0}m_W=2$. Existence: Hanani, $S(2,5,n)$ for all $n\equiv1,5\pmod{20}$. The Description's remarks on $k=3,4$ cells are not part of the Statement. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

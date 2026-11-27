@@ -4,7 +4,7 @@ aliases: [S3887]
 kind: theorem
 title: Additive layer slicing on a telescoping coset tree with leaves satisfying subflat slicing
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2880, S3797, S4090, S4119, S4160]
@@ -14,7 +14,7 @@ related: [S3027, S2887, S3885, S3886]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-5, attacks/round35-repair/referee-R12.md]
 referees: [attacks/round36-referee/referee-N27.md]
 superseded_by:
-tags: [round35, dicke, telescoping-tree, additive-hub-bound]
+tags: [round35, Dicke, telescoping-tree, additive-hub-bound]
 lean:
 statement_sha: de9470c719ed3178
 ---
@@ -44,3 +44,4 @@ Proof: the leaves partition $\mathbb{F}_2^n$ (S2881(1) at each split); a low lea
 - 2026-10-30 attacks/round36-referee/Z4-report.md: the last sentence is the second display of S3021(2), which stands in S4119(2) with $a_N$.
 - 2026-10-30 Uses the split and the partition only, S4160(1); the sealed citation of S2881 means that clause, attacks/round36-referee/Z9-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N27.md`): Minor. Main display: partition S4160(1), S4090(1), $L(F_v)\cap F^H_{\mathrm{full}}(F_v)=\emptyset$. Last sentence cites S4119(2), which assumes $s\ge1$; at $s=0$ the sum is empty and that proof runs unchanged. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

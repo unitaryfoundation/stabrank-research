@@ -10,7 +10,7 @@ Let $\omega=e^{i\pi/4}$, $K=\mathbb Q(\omega)$, $\pi=1-\omega$, $v_\pi$ the $\pi
 
 ## Open: conjectures and questions (1)
 
-- [[S1309-Q-growth-of-T-state-depth|S1309]] **open** growth of e_min_pi(t_n) - bounded, logarithmic in chi(T^n), or linear in n? (question)
+- [[S1309-Q-growth-of-T-state-depth|S1309]] **open** growth of e_min_pi(t_n) - bounded, logarithmic in chi(T^n), or linear in n? (question, priority parked)
 
 ## Proved, not refereed (2)
 

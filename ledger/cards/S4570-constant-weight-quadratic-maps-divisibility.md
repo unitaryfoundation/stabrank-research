@@ -4,7 +4,7 @@ aliases: [S4570]
 kind: proposition
 title: A constant-weight quadratic map has weight divisible by 2^(ceil(h/2)-1) and at least (2/3)(1-2^-h)2^ceil(h/2) coordinates, with no independence hypothesis
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S0039]
@@ -35,3 +35,4 @@ Lemma 2.3 of `attacks/round23-capture/53-compute-E.md` proved this for even $h$ 
 
 - 2026-10-31 created in round 40 by agent M04.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U08.md`): Correct. Dickson weights, oddness of $2^h-1$, the bound $\mathrm{wt}(f)\le\frac342^h$ and $(2^h-1)N=2\sum_jn_j\mathrm{wt}(f_j)$ give every clause. Instances at $h=1,\dots,6$ recomputed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

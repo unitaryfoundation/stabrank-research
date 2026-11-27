@@ -4,7 +4,7 @@ aliases: [S33925]
 kind: theorem
 title: reduction - if at most C non-stabilizer Q(i)-points phi have kappa_phi(b) <= ceil(b/2) + k for all b and all k <= eps_0 b, then sigma(b) >= min(B + eps_0 b, (1 + 1/(C+5)) B), so lambda_gen > 1/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33924]
@@ -35,3 +35,4 @@ Let $\sigma(b)=B+e$. If $e-1>\varepsilon_0b$ or $e\ge B$ there is nothing to sho
 
 - 2026-11-22 created in round 52 by line 43.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/48-referee-43.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

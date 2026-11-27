@@ -4,7 +4,7 @@ aliases: [S0386]
 kind: question
 title: target-relative exchange law (0/1 targets)
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0112]
@@ -34,3 +34,4 @@ If $A_{01}(M) < A(M)$, the 0/1 constraint is a genuine lever for S0112. If $A_{0
 - 2026-10-06 coordinator review (round 26 close): proofs pointer removed from a question card; related and tags filled in.
 - 2026-10-06 claimed by round 28 route 03 (attacks/round28-amax/00-brief.md)
 - 2026-10-07 round 28 closed: definition card S0585 for $A_{01}(M)$; $A_{01}(M)=A(M)$ for $M\le3$ (S0584, S0589); first possible gap at $M=4$, decided by S0588; the first question implies S0112 (reduction S0587). Both questions open, back to `stated`.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

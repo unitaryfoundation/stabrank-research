@@ -3,7 +3,7 @@ id: S2982
 title: Disjoint-puncture dyadic denominator law and greedy binary gap under overlap cap
 kind: theorem
 status: refereed
-priority: high
+priority: archived
 tags: [project-b, s0045, s0351, s2149, s2842, s2801, kraft-inequality, dyadic-fractions, overlap-pruning, codim-2]
 uses: [S0001, S0004, S2100, S2142, S2240, S2780, S4156]
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S2981, S2983, S2984, S2985, S2986, S2801]
@@ -89,3 +89,4 @@ Full details are given in Theorem 3.1 of `attacks/round31-argon/35-codim2-hull-k
 - 2026-10-30 attacks/round35-repair/W3-C-report.md: S2801 edge dropped; $c_j\ge2$ is S2842(2) for $E$ in layer, as route Thm 3.1 has it; clause 2 is a disjoint count.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: route 35 never names S2784; $c_j\ge2$ comes from the hull law, S2842(2) or its successor.
 - 2026-10-30 Its $c_j\ge2$ is S2842(2) for $E$ in the layer, unchanged in S4156(2); attacks/round36-referee/Z8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

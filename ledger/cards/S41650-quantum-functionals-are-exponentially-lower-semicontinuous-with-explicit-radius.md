@@ -4,7 +4,7 @@ aliases: [S41650]
 kind: theorem
 title: quantum functionals are exponentially lower semicontinuous - within tau (norm of g Psi / norm of g)^N of Psi^N, log F^theta is at least N (E^theta(g Psi normalised) - 2 tau log d) - 1, hence (F^theta)^flat = F^theta (given the literature inputs)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561, S41640]
@@ -54,3 +54,4 @@ Literature: Christandl, Vrana and Zuiddam, universal points in the asymptotic sp
 ## History
 
 - 2026-11-26 created from `attacks/round64-spectral-point/12-tiny-radius-spectral.md` (round 64, wave 2, proposed id kept; Theorem 3.4 with Corollary 3.5). Referee `attacks/round64-spectral-point/31-referee-lines-12-13.md`, claim B5: "Correct, conditional on two literature inputs", which the referee confirmed from memory and not from the papers. The inputs are therefore written into the Statement as (L1) to (L3), and what is refereed is the derivation from them. The referee notes a notational clash: the authors' $E^\theta$ is the maximum over the moment polytope, here $E^\theta(t)$ is the marginal-entropy value at $t$. Novelty unchecked.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4192]
 kind: theorem
 title: Punctured-flat Gram identity and bound and odd-|T| ceiling on non-flat cells, without the claims on k and r = 1
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0100, S0423, S0424, S2100, S4241]
@@ -14,7 +14,7 @@ related: [S2165, S1908, S2108, S2160, S2162, S2163, S2220, S2221]
 proofs: [attacks/round30-structure/25-single-flat-thin-cells.md, attacks/round36-referee/referee-N41.md, attacks/round36-referee/Y3-note.md#n3]
 referees: [attacks/round36-referee/referee-N43.md]
 superseded_by:
-tags: [non-flat-cell, punctured-flat, Gram-matrix, Smith-normal-form, S1908, round36]
+tags: [non-flat-cell, punctured-flat, Gram-matrix, smith-normal-form, S1908, round36]
 lean:
 statement_sha: e1b4b40cba7fb70b
 ---
@@ -53,3 +53,4 @@ Proof. (1) Row restriction: $\ker(N_T|_S)=\ker N_T$ by the rank hypothesis, so $
 - 2026-10-30 Created by Y3 as the successor of S2165. attacks/round36-referee/Y3-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N43.md`): Correct. Row restriction, the Gram split, the $s=1$ case and the coset argument for $k>\lceil\log_2|T|\rceil$ all check; $|T|=5$ rests on S2161 and S2100(ii). |
 - 2026-10-31 Clause 1 at $|T|=5$ uses the first display on an affine subflat, kept in S4241; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

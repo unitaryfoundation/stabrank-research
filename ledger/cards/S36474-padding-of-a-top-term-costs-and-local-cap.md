@@ -4,7 +4,7 @@ aliases: [S36474]
 kind: proposition
 title: padding of a top term - in an optimal decomposition a top term cancelled on its support by r other terms needs r >= 3 and overhang sum of e >= r+1 (r+2 if profile-minimal); paddings exist locally and cap every single-term argument at rate (r+1)/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S36091, S36371]
@@ -35,3 +35,4 @@ Case (B) of S36473. The overhang $c_tt+\sum c_ju_j=\sum_jc_ju_j\mathbf 1_{A_{u_j
 
 - 2026-11-22 created in round 55 by line 01.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/06-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

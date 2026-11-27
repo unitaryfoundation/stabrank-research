@@ -4,7 +4,7 @@ aliases: [S4024]
 kind: theorem
 title: Terminal cell cap on a flat punctured only by low pieces
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4010]
@@ -39,3 +39,4 @@ Relation to S3205. The sealed card is a different theorem from route Theorem 6.1
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3205.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. $F\cap\mathcal P_T\subseteq U_{\le T_*}$, so $2^{\dim F-b}\le|L|2^{T_*}+2^{T_*}$. All hypotheses are stated; nothing further is claimed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

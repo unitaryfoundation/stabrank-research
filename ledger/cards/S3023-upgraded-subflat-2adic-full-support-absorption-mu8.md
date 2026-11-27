@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2149, S2346]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: []
-tags: [dicke, subflat-closure, full-support-absorption, multiplicity-8, relative-fibre, ax-mceliece, round31]
+tags: [Dicke, subflat-closure, full-support-absorption, multiplicity-8, relative-fibre, ax-mceliece, round31]
 superseded_by: S3881
 statement_sha: d715ba202ae351d6
 ---

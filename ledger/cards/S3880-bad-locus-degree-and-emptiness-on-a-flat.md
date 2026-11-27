@@ -4,7 +4,7 @@ aliases: [S3880]
 kind: theorem
 title: Deep bad-locus degree 2(rho-1)+r on a flat and its emptiness below the proper-subflat cutoff
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S2620, S3797, S4040]
@@ -14,7 +14,7 @@ related: [S3023, S3024]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md#sec-3]
 referees: [attacks/round36-referee/referee-N27.md]
 superseded_by:
-tags: [round35, dicke, subflat-closure, bad-locus, reed-muller]
+tags: [round35, Dicke, subflat-closure, bad-locus, reed-muller]
 lean:
 statement_sha: 21c5f1c4c406fa8b
 ---
@@ -37,3 +37,4 @@ Successor of clause (1) of S3023, which is correct; the card exists so that S302
 - 2026-10-30 created in round 35 by agent W2-F, successor of S3023(1).
 - 2026-10-30 attacks/round35-repair/W3-B-report.md: the proof uses only the inclusion of S2883(1), now S4040, and its notation, now S3797.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N27.md`): Correct. S2620(1) with $\mathcal S=\mathbb C\setminus\varpi^{-e_{\mathrm{sh}}}R$ gives the degree. S4040 and $M2^{d-A-\lceil\log_2M\rceil-1}<2^{d-A}$ against S2620(3) give emptiness. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

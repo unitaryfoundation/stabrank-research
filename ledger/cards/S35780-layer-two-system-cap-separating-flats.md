@@ -4,7 +4,7 @@ aliases: [S35780]
 kind: proposition
 title: cap of the layer-2 inequality system - K0 copies of Even, one half and O(log n) separating flats Ev(P) satisfy every support-level inequality including the face lemma
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S2303, S35500, S35502, S35611, S35660, S32863, S33091]
@@ -35,3 +35,4 @@ The layer-2 analogue of the caps [[S35505]], [[S35613]], [[S35662]], with $\lflo
 
 - 2026-11-22 created in round 54 by line 01.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/08-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

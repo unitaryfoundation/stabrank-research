@@ -4,7 +4,7 @@ aliases: [S0056]
 kind: conjecture
 title: Conj 10.7a: rank-attaining decompositions have depth <= C M^theta, theta < 3/10
 status: stated
-priority: normal
+priority: parked
 date: 2026-09-29
 round: attacks/round24-k5
 uses: [S0041]
@@ -30,3 +30,4 @@ With [[S0054]] this implies the goal [[S0045]]. Coordinator's caution: it is as 
 - 2026-10-02 card created (backfill of round 24).
 - 2026-10-03 Proposition 10.7b, the implication to [[S0045]], is carded as [[S0357]] (refereed).
 - 2026-10-31 The sealed conjecture invokes nothing of S0054; the implication is S0357. Edge dropped, S4234 kept as context; attacks/round36-referee/Y7-report.md.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -10,18 +10,18 @@ For $n\ge1$, $x\in\mathbb F_2^n$ and $|x|$ the Hamming weight: $t_{q,j}=\mathbf 
 
 ## Open: conjectures and questions (3)
 
-- [[S1348-Q-mod3-spans-depth-below-log-n|S1348]] **open** do polynomial-dimension stabilizer spans containing the MOD_3 indicator have depth below (1 - delta) log2 n (question, priority high)
-- [[S1349-Q-mod3-level-counting-cap|S1349]] **open** the level-counting cap for MOD_3 - is the loss 2^(D/2) in the depth intrinsic, or can it be poly(D) (question, priority high)
-- [[S1350-Q-mod3-exact-rank-and-depth-small-n|S1350]] **open** exact chi and e_min of the MOD_3 indicator for n <= 8 - does the forced depth grow with n (question)
+- [[S1348-Q-mod3-spans-depth-below-log-n|S1348]] **open** do polynomial-dimension stabilizer spans containing the MOD_3 indicator have depth below (1 - delta) log2 n (question, priority parked)
+- [[S1349-Q-mod3-level-counting-cap|S1349]] **open** the level-counting cap for MOD_3 - is the loss 2^(D/2) in the depth intrinsic, or can it be poly(D) (question, priority parked)
+- [[S1350-Q-mod3-exact-rank-and-depth-small-n|S1350]] **open** exact chi and e_min of the MOD_3 indicator for n <= 8 - does the forced depth grow with n (question, priority parked)
 
 ## Stated: no proof attached, or resting on an open card (1)
 
-- [[S1422-level-counting-cap-every-target|S1422]] **stated** the top-level counting relation of S0346(3) is satisfiable for every 0/1 target with log2 r <= n/2^floor(D/2) + D, and with r <= (n+1)/4 + 1 once 2^floor(D/2) >= n (proposition, priority high, declared refereed, inherited)
+- [[S1422-level-counting-cap-every-target|S1422]] **stated** the top-level counting relation of S0346(3) is satisfiable for every 0/1 target with log2 r <= n/2^floor(D/2) + D, and with r <= (n+1)/4 + 1 once 2^floor(D/2) >= n (proposition, priority archived, declared refereed, inherited)
 
 ## Proved, not refereed (3)
 
-- [[S1346-level-counting-mod3-majority-exponential|S1346]] **proved** level counting does not collapse on MOD_3 and majority - log2(4r) >= (c0 sqrt(n) - C0) / 2^floor(D/2) - 2 at depth D (theorem, priority high, declared refereed)
-- [[S1429-mod3-exact-rank-and-depth-n-le-7|S1429]] **proved** exact chi and e_min of t_(3,j) for n <= 6 (chi(t_(3,0)) = 1,3,3,3, e_min = -,0,2,2, unique optimal decompositions at n = 5,6) and chi(t^7_(3,0)) in [4,7] (computation, declared refereed)
+- [[S1346-level-counting-mod3-majority-exponential|S1346]] **proved** level counting does not collapse on MOD_3 and majority - log2(4r) >= (c0 sqrt(n) - C0) / 2^floor(D/2) - 2 at depth D (theorem, priority archived, declared refereed)
+- [[S1429-mod3-exact-rank-and-depth-n-le-7|S1429]] **proved** exact chi and e_min of t_(3,j) for n <= 6 (chi(t_(3,0)) = 1,3,3,3, e_min = -,0,2,2, unique optimal decompositions at n = 5,6) and chi(t^7_(3,0)) in [4,7] (computation, priority archived, declared refereed)
 - [[S3427-computational-verification-finite-n-crossover-thresholds|S3427]] **proved** Computational verification of DP rank-extent recurrences and finite-n crossovers (computation, inherited)
 
 ## Refereed (9)
@@ -29,9 +29,9 @@ For $n\ge1$, $x\in\mathbb F_2^n$ and $|x|$ the Hamming weight: $t_{q,j}=\mathbf 
 - [[S1341-weight-mod-2a-classes-are-T-power|S1341]] **refereed** weight classes mod 2^a (a >= 3) are T^n in disguise, and mod 3 classes are R_(2pi/3)^n in disguise (proposition)
 - [[S1342-linear-T-count-mod-q-and-majority|S1342]] **refereed** linear T-count of t_(q,j) and maj_n - chi <= chi(T^(4(n - h(n)) + O(log n log q))), so polynomial lower bounds transfer (proposition)
 - [[S1343-sparse-cubic-targets-T-equivalent-linear-shadow|S1343]] **refereed** sparse cubic phase states and zero sets - T-equivalent (ring cubic) and F2 shadow at most the number of monomials plus 1 (proposition)
-- [[S1347-rho2-orthogonal-targets-n-le-6|S1347]] **refereed** exact F2 flat rank of MOD_3 classes, majority and the ring-cubic zero set for n <= 6 (computation)
+- [[S1347-rho2-orthogonal-targets-n-le-6|S1347]] **refereed** exact F2 flat rank of MOD_3 classes, majority and the ring-cubic zero set for n <= 6 (computation, priority archived)
 - [[S1420-mod3-T-count-two-sided-transfer|S1420]] **refereed** MOD_3 indicator two-sided transfer - chi(T^(floor(n/3)))/6 <= max_j chi(t_(3,j)) <= chi(t^(n+2)_(3,0)) <= chi(T^(8(n+2))) (theorem, priority high)
-- [[S1482-degree-of-mod3-and-majority-full-support-rank|S1482]] **refereed** deg of 1_{|x| = r mod 3} is the largest k <= n with k != -r mod 3; full-support decompositions of MOD_3 need M log2 M >= n - 1 (proposition)
+- [[S1482-degree-of-mod3-and-majority-full-support-rank|S1482]] **refereed** deg of 1_{|x| = r mod 3} is the largest k <= n with k != -r mod 3; full-support decompositions of MOD_3 need M log2 M >= n - 1 (proposition, priority archived)
 - [[S1702-mod3-targets-exponential-coefficient-mass|S1702]] **refereed** every decomposition of the MOD_3 targets has coefficient mass L >= L_mu >= delta (sqrt 6 - sqrt 2)^n, exponential in n (proposition, priority high)
 - [[S2304-unconditional-mod3-and-fourier-mod3-quadratic-lower-bound|S2304]] **refereed** unconditional Omega(n^2 / log n) exact and approximate stabilizer rank lower bounds for MOD_3 and its Fourier transform (theorem, priority high)
 - [[S3422-sharpened-mod3-stabilizer-rank-and-finite-n-thresholds|S3422]] **refereed** Sharpened MOD_3 stabilizer rank lower bounds and explicit finite-n thresholds (theorem, priority high, inherited)

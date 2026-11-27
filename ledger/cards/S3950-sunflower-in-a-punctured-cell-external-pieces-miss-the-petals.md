@@ -4,7 +4,7 @@ aliases: [S3950]
 kind: lemma
 title: A sunflower in a punctured cell spans a subflat of the cell layer hull, and external pieces miss its petals
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S2240, S2621, S2841, S3360]
@@ -14,7 +14,7 @@ related: [S3120, S2844, S3951]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-11]
 referees: [attacks/round36-referee/referee-N32.md]
 superseded_by:
-tags: [round35, dicke, sunflower-subflat, W-state-pullback, deep-cell]
+tags: [round35, Dicke, sunflower-subflat, W-state-pullback, deep-cell]
 lean:
 statement_sha: 92a2bab6567b0151
 ---
@@ -47,3 +47,4 @@ Route 42 Theorem 1.1(3), proof of (3), read with the index set $\mathcal{E}$ on 
 
 - 2026-10-30 created in round 35 by agent W2-I as the successor of S3120.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N32.md`): Correct. Set-theoretic on both branches; $p=2$ is covered through S3360. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

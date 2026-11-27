@@ -4,7 +4,7 @@ aliases: [S1424]
 kind: theorem
 title: the approximate-degree law S1423 implies chi(T^m) >= 2^(c sqrt m), hence the goal
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S1420]
@@ -36,3 +36,4 @@ Smolensky's theorem (quoted) gives $\deg_{\epsilon_0}(t^{(n)}_{3,0})\ge c_0\sqrt
 - 2026-10-10 created in round 29 by route 41.
 - 2026-10-10 refereed Correct by round 29 route 43 (`attacks/round29-depth/43-referee-41.md` section Reductions): arithmetic re-derived; only the upper inequality of S1420 (resting on S0302) is used, not S0307. Literature-dependent on Smolensky (existence of $\epsilon_0,c_0$ only), so status stays `proved` with the `literature:` entry in `proofs`.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R15.md`): Correct. Hypothesis at $t^{(n)}_{3,0}$, Smolensky (reproved in Notes), $\chi(t^{(n)}_{3,0})\le\chi(T^{\otimes8n})$, monotonicity. Only bookkeeping: monotonicity's source is not in `uses`. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -3,7 +3,7 @@ id: S3401
 title: "Cramer-Williamson det = +-32 Collapse Theorem for Class II Corank-1 Fibres at M = 7"
 kind: theorem
 status: refereed
-priority: high
+priority: archived
 tags: [single-flat-log-law, mod-2-fibres, cramer-rule, hadamard-determinant, smith-normal-form, M7]
 uses: [S2462]
 related: [S1908, S2107, S0100]
@@ -38,3 +38,4 @@ Subtracting column 1 from columns $2, \dots, n$ in an $n \times n$ $\{\pm 1\}$-m
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N107.md`): Minor. All clauses check. "15 Class II profiles in S3400" is route Table 1; S3400 seals 9. Script for $(1,1,1,1,2,2,2)$ covers only subsets with the all-ones row; repaired, and proved by hand for all subsets. |
 - 2026-10-31 Per attacks/round36-referee/referee-N107.md, S0544 is never invoked, since no Smith exponent $s_{\mathbb R}$ is used.
 - 2026-10-31 The proof never uses the table of S3400; see `attacks/round38-prove/referee-Q13.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

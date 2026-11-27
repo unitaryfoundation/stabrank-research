@@ -4,7 +4,7 @@ aliases: [S37022]
 kind: lemma
 title: sigma-layers are zero-sums on the support - at any term, the terms meeting its support grouped between invariance-codimension gaps of size H_K within the block-projection budget sum to zero there; no layer is a single term; layer-closed sets do not exist
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S36780, S36820, S35820, S36660]
@@ -38,3 +38,4 @@ Lemma Q (S36820) on every face $A_u\cap\{x_a=x_b=1\}$, $a\ne b\in B$, with the a
 
 - 2026-11-22 created in round 55 by line 17.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/20-referee-17.md, attacks/round55-beyond-linear/23-referee-17b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

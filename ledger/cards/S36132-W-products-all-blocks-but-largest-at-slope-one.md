@@ -4,7 +4,7 @@ aliases: [S36132]
 kind: theorem
 title: W products at slope one except the largest block (NORM-BASED) - chi(W_a1 (x) ... (x) W_ak) >= sum a_j - max a_j / 2 - E_k(m), E_k(m) <= 12(k-1) + 144 sqrt(8km log2(16km))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0030, S36130, S36131]
@@ -14,7 +14,7 @@ related: [S35823, S35500, S34130, S0363, S35824, S34138, S36133]
 proofs: [attacks/round54-second-layer/11-higher-layers.md]
 referees: [attacks/round54-second-layer/13-referee-11.md]
 superseded_by:
-tags: [W-state, product, lower-bound, norm-based, second-layer, third-layer]
+tags: [W-state, product, lower-bound, NORM-BASED, second-layer, third-layer]
 lean:
 statement_sha: 5813f7b952ce3ec5
 ---
@@ -39,3 +39,4 @@ At $k=2$ this is [[S35823]] with a smaller error. For $W_m^{\otimes k}$: $\ge(k-
 
 - 2026-11-22 created in round 54 by line 11.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/13-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

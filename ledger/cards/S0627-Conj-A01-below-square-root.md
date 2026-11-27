@@ -4,7 +4,7 @@ aliases: [S0627]
 kind: conjecture
 title: Conj - A_01(M) <= C M^theta for some theta < 1/2 (sub-square-root 0/1 exchange law)
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0585]
@@ -34,3 +34,4 @@ The weakest polynomial exchange law that the round-29 reductions can use: it imp
 ## History
 
 - 2026-10-10 created in round 29 by route 01.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

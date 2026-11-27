@@ -12,7 +12,7 @@ related: [S41605, S41671, S41673, S41583, S0023, S2305]
 proofs: []
 referees: []
 superseded_by:
-tags: [gram-matrix, conditioning, stabilizer-states, refuted, round64]
+tags: [Gram-matrix, conditioning, stabilizer-states, refuted, round64]
 lean:
 statement_sha: 8674ea797b993b15
 ---

@@ -4,7 +4,7 @@ aliases: [S1100]
 kind: computation
 title: real single-flat spans of dimension 6 on flats of dimension <= 4 have a_max <= 5 - all 23 deep classes realised on F_2^4, every realisation has a_max in {0,2}
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0420, S0544, S4180]
@@ -35,3 +35,4 @@ Corrected replacement of [[S0941]], whose Statement omits the two classes withou
 
 - 2026-10-10 proposed by round 29 route 25 (referee wave) as the replacement of S0941; id from route 25's block S1100 to S1119. Needs a referee other than route 25 for the J/K part.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only the $\rho_2$ criterion for $a_{\max}=0$ is used; see attacks/round36-referee/Y2-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

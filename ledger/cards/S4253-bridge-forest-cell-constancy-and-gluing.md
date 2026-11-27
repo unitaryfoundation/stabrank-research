@@ -4,7 +4,7 @@ aliases: [S4253]
 kind: theorem
 title: forced cell-constancy dichotomy and forest gluing in coordinate-free bridge forests
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0100, S0921, S2100, S2200, S4252]
@@ -52,3 +52,4 @@ Proof. Blocks are disjoint and $B_b$ misses $B_p$, so only the listed pieces mee
 - 2026-10-31 created in round 36 by agent Y9 as the successor of S2126.
 - 2026-10-31 Created by Y9 as the successor of S2126. attacks/round36-referee/Y9-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N116.md`): Correct. In the S2200 setting $N_p$, $F_b$ are genuine cells; items 1-3 are two-point Cramer; identity of item 4 verified cell by cell; $E_c$ is at most one state in each of four cases. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S34105]
 kind: proposition
 title: the scaled odd-Hamming barrier survives the anchored and odd-parity constraints - weight 0 on every X-weight-2 class and on every Z^S class with 1 <= |S| <= 5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S33563, S33805, S33951]
@@ -35,3 +35,4 @@ Extends [[S33951]] to the constraints added by line 46: the anchored sharing bou
 
 - 2026-11-22 created in round 52 by line 46.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/51-referee-46.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S34462]
 kind: theorem
 title: chi^(2)(W_5) = 5, hence chi^(2)(W_b) >= ceil(b/2)+2 for every b >= 4 and no robust family of excess one beyond b = 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33862, S34460, S34461]
@@ -40,3 +40,4 @@ The consequences use the peel $D(b)\ge D(b-2)$ ([[S34460]]) and $D(4)=2$ ([[S338
 
 - 2026-11-22 created in round 52 by line 59; unrefereed.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/67-referee-59.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

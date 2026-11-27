@@ -4,7 +4,7 @@ aliases: [S1661]
 kind: computation
 title: the 18-ray symmetric dictionary reproduces the unique layer optima; S_n-orbits and joint Young symmetry of the known witness spans for n <= 10
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0004, S0041, S0371, S0726, S0765, S1660, S1663]
@@ -32,3 +32,4 @@ Route file Sections 6.1, 6.3. Commands: `uv run --with numpy python scripts/r30_
 
 - 2026-10-10 created in round 30 by route 03.
 - 2026-10-10 refereed by round 30 route 12 (`attacks/round30-structure/12-referee-03.md` Section 2): `check 6`, `check 7`, the six `dec` runs and `r30_03_orb.py` on all 12 cells re-run on the laptop, every number reproduced. Correct after a Statement fix made before the first build: (c) said "all cells with $n\le8$: a sieve pair" and "In the witness spans of S0726", but the $(4,2)$ witness has no negative piece and the $W_n$ witnesses of S0726 were not run; the new (c) names the cells run, excepts $(4,2)$, and lists the orbit sizes per cell (old text in the referee file, Section 10). Description: the $(6,3)$ caveat. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

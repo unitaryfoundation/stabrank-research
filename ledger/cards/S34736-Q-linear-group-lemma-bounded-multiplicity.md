@@ -4,7 +4,7 @@ aliases: [S34736]
 kind: question
 title: LG(K) - is every combination of stabilizer states that vanishes on the weights 7, 11, ... and has every such point in at most K supports nonzero on at most C(K) times (number of terms) weight-3 points?
 status: stated
-priority: high
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001]
@@ -43,3 +43,4 @@ Why [[S34730]] does not extend. Bounded multiplicity gives, on a face flat $U$, 
 
 - 2026-11-22 created in round 52 by line 68.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

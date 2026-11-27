@@ -4,7 +4,7 @@ aliases: [S4151]
 kind: theorem
 title: Disjoint-pair translation slicing on deep and high cells with outside-layer void cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0047, S2240, S2241, S2840, S2841, S4081, S4090, S4156]
@@ -14,7 +14,7 @@ related: [S2844, S2422, S3950, S3955, S3956, S3368]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-51, attacks/round36-referee/referee-N12.md, attacks/round35-repair/W2-I-note.md#sec-3]
 referees: [attacks/round36-referee/referee-N46.md]
 superseded_by:
-tags: [round36, dicke, disjoint-pair-reflection, deep-cell-slicing, outside-layer-forcing]
+tags: [round36, Dicke, disjoint-pair-reflection, deep-cell-slicing, outside-layer-forcing]
 lean:
 statement_sha: 6186a1e5454949e2
 ---
@@ -59,3 +59,4 @@ Route 28 Theorem 5.1. The (H) branch argument: `attacks/round35-repair/W2-I-note
 - 2026-10-30 created in round 36 by agent Z8 as the successor of S2844.
 - 2026-10-30 Created as successor of S2844: cubic bound needs $|E_T|\ge f(k,3)+1$, S2422(2) dropped, high branch index set corrected; attacks/round36-referee/Z8-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N46.md`): Minor. Clauses 1, 2 hold on both branches. Clause 3 uses $e_j$ undefined in the sealed text and needs $c_{l_j}\ne0$ on 3-cells, as S4081 assumes. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

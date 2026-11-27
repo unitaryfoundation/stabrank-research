@@ -4,7 +4,7 @@ aliases: [S4280]
 kind: theorem
 title: Deep 4-cell nullvector classification on parity sub-hulls and hull collapse under the Phi_T of S4020
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S2620, S2621, S3381, S3760, S3761, S3762, S3970, S3971, S3987, S4010, S4019, S4020]
@@ -14,7 +14,7 @@ related: [S3383, S3203, S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3103, 
 proofs: [attacks/round32-krypton/07-unit-modulus-phantom-immune-downward-cascade.md, attacks/round35-repair/W2-L-note.md, attacks/round36-referee/referee-N84.md]
 referees: [attacks/round36-referee/referee-N119.md]
 superseded_by:
-tags: [dicke, deep-4-cell, nullvector-classification, unit-modulus-indicator, degree-collapse, round36, successor]
+tags: [Dicke, deep-4-cell, nullvector-classification, unit-modulus-indicator, degree-collapse, round36, successor]
 lean:
 statement_sha: a717d8cb470717ff
 ---
@@ -59,3 +59,4 @@ Proof of clauses 1-3: route 07 Theorem 4.1, read through [[S3987]] with $I=\{l_1
 - 2026-10-31 created in round 36 by agent Y12 as successor of S3383 (`attacks/round36-referee/Y12-report.md`).
 - 2026-10-31 Round 36: successor of S3383, clause 4 under the $\Phi_T$ of S4020; see attacks/round36-referee/Y12-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N119.md`): Minor. Clauses 1-3 rechecked by valuations; clause 4 is S4020(B). Only slip: for $T_{\mathrm{red}}$, S3987 is sealed for strata over all of $T$, so it is rerun on coarser strata. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

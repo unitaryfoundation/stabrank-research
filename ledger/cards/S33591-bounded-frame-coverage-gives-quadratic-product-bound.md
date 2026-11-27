@@ -4,7 +4,7 @@ aliases: [S33591]
 kind: proposition
 title: bounded frame coverage - a product decomposition of W_a (x) W_b whose L-factors each contain at most t weight-one strings has at least a ceil(b/2)/t terms
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S0301]
@@ -33,3 +33,4 @@ Line 32, Proposition 2. The bra $\langle e_i|$ on $L$ maps the target to $W_b$ a
 
 - 2026-11-22 created in round 52 (wave 3) by line 32.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/37-referee-32.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S36632]
 kind: proposition
 title: survival counts plus the operator picture at the block cut are capped at O(m) - random states plus the Bell ladder meet survival, Kraft at A|B, S35901, the dichotomy S35903 and graded Sylvester S35940 (corrected S36591)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S36590, S35900, S35901, S35903, S35940]
@@ -14,7 +14,7 @@ related: [S35902, S33090, S36591, S36630, S35780, S35782, S1125]
 proofs: [attacks/round55-beyond-linear/04-global-count.md, attacks/round55-beyond-linear/05-referee-04.md]
 referees: []
 superseded_by:
-tags: [barrier, second-layer, operator-picture, norm-based, survival-count, round55]
+tags: [barrier, second-layer, operator-picture, NORM-BASED, survival-count, round55]
 lean:
 statement_sha: 222b2ec6c29b8fd9
 ---
@@ -37,3 +37,4 @@ Not covered: Kraft at other cuts. At a cut splitting no Bell pair, every $\Lambd
 
 - 2026-11-22 created in round 55 by the referee of line 04 (file 05), correcting the proposed S36591 (S35904 replaced by S35940; block cut made explicit).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

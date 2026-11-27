@@ -4,7 +4,7 @@ aliases: [S1541]
 kind: lemma
 title: in a two-strand chain span L_S = L_B, and a vector of depth at least 2L+1 has no integral coordinate in any ray basis
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0662, S0663]
@@ -35,3 +35,4 @@ The valuation skeleton of the deep vectors of [[S0663]], used to show that $0/1$
 
 - 2026-10-10 created in round 29 by route 47.
 - 2026-10-10 refereed Correct after fixes by round 29 route 50 (`attacks/round29-depth/50-referee-47.md` Section 2): (1) against the ray list of [[S0663]] ($6L$ rays, $M=4L+2$), (2) by the direct-sum count, (3) by the two recursions re-derived; depth formula re-implemented independently and matched route 47's histograms. Statement fixed before first build: old "(3) If $c\in V$ has $e^{\min}(V,c)\ge2L+1$", new "(3) If $c\in L_V$ has $e^{\min}(V,c)\ge2L+1$" (false for non-integral $c$, e.g. $\varpi^{-2L-1}u^0$). `uses` + S0101. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

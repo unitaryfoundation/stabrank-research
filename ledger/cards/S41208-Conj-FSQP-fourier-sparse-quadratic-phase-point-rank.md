@@ -4,7 +4,7 @@ aliases: [S41208]
 kind: conjecture
 title: Conj FSQP(alpha) - Fourier-sparse quadratic-phase point-rank lower bound on F_2^w
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0039]
@@ -46,3 +46,4 @@ Restatement check:
 ## History
 
 - 2026-11-25 created in round 62 by line 21 (wave 4).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

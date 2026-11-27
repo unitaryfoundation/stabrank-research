@@ -4,7 +4,7 @@ aliases: [S3622]
 kind: lemma
 title: Local coefficient replacement on a full phase atom - depth e_sh+2 except on Hadamard 4-atoms, e_sh+4 there
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S2240, S2940]
@@ -41,3 +41,4 @@ Proof of the bounds: normalize so the first row and column are $+1$; subtracting
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of the depth clause S3261(2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N15.md`): Correct. $N\sim1\oplus2B$ and Smith over $R$ give the depth; the $3\times3$ determinant $\pm2$ case is unique by Hadamard uniqueness, and any extra row gives a minor $\pm1$. $\epsilon\in\{0,2,4\}$ exactly as sealed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

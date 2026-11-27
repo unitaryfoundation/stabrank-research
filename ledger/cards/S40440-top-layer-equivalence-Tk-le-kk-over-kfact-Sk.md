@@ -4,7 +4,7 @@ aliases: [S40440]
 kind: lemma
 title: top-layer equivalence - S_k(K) <= T_k(K) <= (k^k / k!) S_k(K) for every k >= 1 and K >= 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S35340]
@@ -35,3 +35,4 @@ Closes the comparison between $T_k(K)$ (top-layer support of vectors supported o
 ## History
 
 - 2026-11-25 created in round 62 by line 02.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4501]
 kind: theorem
 title: Explicit Kerdock families of alternating matrices suffice in the real Walsh transfer with factor 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S2322, S4284, S4260]
@@ -41,3 +41,4 @@ The factor $3$ cannot be $1$: at $n=4$, $k=1$ every alternating $B$ gives $\math
 
 - 2026-10-31 created in round 39 by agent L06.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T11.md`): Correct. Alternating diagonal, radical computation, truncation and all of S4284 clauses 1-3 rechecked with the law of $\mathcal K$; $n=1,2,3$ checked. `uses` needs S4260. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

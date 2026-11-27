@@ -4,7 +4,7 @@ aliases: [S4012]
 kind: theorem
 title: k-independent puncture bound and no unpunctured subflat above the exponent on singleton-pinned flats
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4010, S4011]
@@ -42,3 +42,4 @@ What was wrong with S3200. Clause 4 is false. At $k=1$, $n=5$, $T_*=1$, $T$ the 
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3200.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. Each clause is the definition of cell exponent with $|F\cap\Lambda_k|=1$, plus a union bound over $L\sqcup(H\setminus T)$; the parenthetical on $b^*(|T|)$ follows from S4011 and monotonicity. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

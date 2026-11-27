@@ -4,7 +4,7 @@ aliases: [S33926]
 kind: question
 title: NC3 - are there no two-qubit Cliffords G_1, G_2, G_3 and a, b != 0 with M_3 - a M_1 - b M_2 = h f^T (M_j(x,y) = <y|G_j|x>, h the indicator of the nonzero vectors, 0 != f with f(00) = 0)? A yes gives tau_3(3) = 6
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34071]
@@ -33,3 +33,4 @@ By [[S33923]] a five-term family for the $\tau_3(3)$ pencil contains three such 
 
 - 2026-11-22 created in round 52 by line 43.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

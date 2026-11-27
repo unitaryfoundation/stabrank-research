@@ -5,7 +5,7 @@ kind: proposition
 status: deprecated
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
 priority: high
-tags: [dicke, walsh-hadamard, 2-adic, multilinear-polynomial, full-support]
+tags: [Dicke, walsh-hadamard, 2-adic, multilinear-polynomial, full-support]
 uses: [S3502, S3504, S3506]
 related: [S0420, S2323, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]

@@ -10,13 +10,13 @@ Let $E\in R^{X\times H}$ be the off-$U$ evaluation matrix of the high pieces of 
 
 ## Refereed (7)
 
-- [[S0161-extra-dependences-are-the-socle|S0161]] **refereed** extra F2-dependences are the socle of the lattice gap; their number is rho - rho_2; height bounded by minors (lemma)
-- [[S0163-three-digits-of-a-unit-lift|S0163]] **refereed** digits 0, 1, 2 of a unit lift of an F2-dependence: odd cover, affine sub-flats, pairwise intersections plus quadric level sets (proposition)
-- [[S0166-replaceability-criterion-and-chain|S0166]] **refereed** an extra dependence that is a valuation class is replaceable iff its carry has rank below the class size; the deep chain is replaceable at every level (proposition)
-- [[S0170-quadric-hadamard-towers|S0170]] **refereed** quadric Hadamard towers: a single F2-dependence of 2^d same-flat pieces with height 2d = 2 log_2 |D| (proposition)
-- [[S4213-free-runs-and-nesting-below-e-star|S4213]] **refereed** two mechanisms of depth below the minimal depth e*: free runs are bounded by the lattice gap of the class, nesting adds extra dependences (proposition)
-- [[S4214-top-class-extra-dependence-range-corrected|S4214]] **refereed** the top valuation class of a minimal-depth solution is an extra F2-dependence generating the target's cyclic submodule; the bound at k=5 for epsilon < 5 epsilon' and large n (lemma)
-- [[S4430-cheap-decomposition-tower-shape-off-U|S4430]] **refereed** tower shape off U of a cheap rank-attaining decomposition, for epsilon < 3, epsilon' > epsilon/5, n large - Smith bounds on minimal-depth solutions, rank-attaining carries on the actual coefficients (theorem)
+- [[S0161-extra-dependences-are-the-socle|S0161]] **refereed** extra F2-dependences are the socle of the lattice gap; their number is rho - rho_2; height bounded by minors (lemma, priority archived)
+- [[S0163-three-digits-of-a-unit-lift|S0163]] **refereed** digits 0, 1, 2 of a unit lift of an F2-dependence: odd cover, affine sub-flats, pairwise intersections plus quadric level sets (proposition, priority archived)
+- [[S0166-replaceability-criterion-and-chain|S0166]] **refereed** an extra dependence that is a valuation class is replaceable iff its carry has rank below the class size; the deep chain is replaceable at every level (proposition, priority archived)
+- [[S0170-quadric-hadamard-towers|S0170]] **refereed** quadric Hadamard towers: a single F2-dependence of 2^d same-flat pieces with height 2d = 2 log_2 |D| (proposition, priority archived)
+- [[S4213-free-runs-and-nesting-below-e-star|S4213]] **refereed** two mechanisms of depth below the minimal depth e*: free runs are bounded by the lattice gap of the class, nesting adds extra dependences (proposition, priority archived)
+- [[S4214-top-class-extra-dependence-range-corrected|S4214]] **refereed** the top valuation class of a minimal-depth solution is an extra F2-dependence generating the target's cyclic submodule; the bound at k=5 for epsilon < 5 epsilon' and large n (lemma, priority archived)
+- [[S4430-cheap-decomposition-tower-shape-off-U|S4430]] **refereed** tower shape off U of a cheap rank-attaining decomposition, for epsilon < 3, epsilon' > epsilon/5, n large - Smith bounds on minimal-depth solutions, rank-attaining carries on the actual coefficients (theorem, priority archived)
 
 ## Refuted: do not state these again (2)
 

@@ -4,7 +4,7 @@ aliases: [S0991]
 kind: conjecture
 title: Conj - F2 flat rank (and integral rank) is exactly multiplicative on tensor products of quadric level sets
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0820, S0822]
@@ -32,3 +32,4 @@ Implies a positive answer to [[S0834]] with $c=1$ (since $\chi_R\ge\rho_2$ and $
 
 - 2026-10-10 created in round 29 by route 19.
 - 2026-10-10 checked by round 29 route 32 (`attacks/round29-depth/32-referee-19.md`, S0991 section). The logic was checked. The Conjecture gives S0834 with $c=1$, and S0832 false ($m=r=\sqrt{n/2}$ level-$0$ blocks: $\chi\le2^m$, $\chi_R\ge r^m$). S0828 is not contradicted, but it is not established on every span containing the product vector either; "untouched" means only that. The m = 2 data were re-checked independently (S0990). Stays stated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

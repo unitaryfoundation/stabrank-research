@@ -10,15 +10,15 @@ The 18 cards of [[object-S0041]] tagged `fixed-k` (case ignored), by effective s
 
 ## Refereed (9)
 
-- [[S2687-fixed-k-dicke-pruned-3cell-and-4overlap-slicing|S2687]] **refereed** Fixed-k Dicke pruned 3-cell and 4-overlap layer-slicing reduction combining component collapse and self-puncture (theorem, priority high, inherited)
-- [[S3860-crossover-dimension-and-values|S3860]] **refereed** Reed-Muller crossover dimension d_0^*(D,k), persistence, and values for k = 3, 5, 7 (lemma)
-- [[S3876-ambient-refined-layer-slicing-inequality|S3876]] **refereed** ambient-refined layer slicing inequality with pair and hull covers (theorem)
-- [[S3877-conditional-fixed-k-lower-bounds-from-slicing|S3877]] **refereed** conditional fixed-k lower bounds from ambient-refined layer slicing (theorem)
-- [[S3957-cell-capacity-minimum-of-hull-matching-and-sunflower-bounds|S3957]] **refereed** Cell capacity bounded by the minimum of the hull, swap, matching and Erdos-Rado bounds (proposition)
-- [[S4116-low-dimension-cell-counting-on-the-deep-web-fixed-k|S4116]] **refereed** Necessary conditions on 3-cells of H_>=3, codimension drop for low intersection flats, and fixed-k bounds at mu0 = 2, 3 with the family on H_deep (theorem, priority high)
-- [[S4360-ambient-telescoping-web-on-relative-phase-subflats|S4360]] **refereed** Ambient telescoping high-cell web on relative-phase subflats and its slicing inequality (theorem, priority high)
-- [[S4363-fixed-k-M-free-hull-bounds-and-working-dimension-table|S4363]] **refereed** M-free dimension bound for parity sub-hulls without visible pieces and the working-dimension table at k in {3, 5, 7} (theorem, priority high)
-- [[S4422-subflat-slicing-with-the-full-sector-paid-at-isolating-dimension-k|S4422]] **refereed** Subflat slicing with the full sector paid at isolating dimension k, and the hub-tree bounds up to a_full <= 2 a_N / k (theorem, priority high)
+- [[S2687-fixed-k-dicke-pruned-3cell-and-4overlap-slicing|S2687]] **refereed** Fixed-k Dicke pruned 3-cell and 4-overlap layer-slicing reduction combining component collapse and self-puncture (theorem, priority archived, inherited)
+- [[S3860-crossover-dimension-and-values|S3860]] **refereed** Reed-Muller crossover dimension d_0^*(D,k), persistence, and values for k = 3, 5, 7 (lemma, priority archived)
+- [[S3876-ambient-refined-layer-slicing-inequality|S3876]] **refereed** ambient-refined layer slicing inequality with pair and hull covers (theorem, priority archived)
+- [[S3877-conditional-fixed-k-lower-bounds-from-slicing|S3877]] **refereed** conditional fixed-k lower bounds from ambient-refined layer slicing (theorem, priority archived)
+- [[S3957-cell-capacity-minimum-of-hull-matching-and-sunflower-bounds|S3957]] **refereed** Cell capacity bounded by the minimum of the hull, swap, matching and Erdos-Rado bounds (proposition, priority archived)
+- [[S4116-low-dimension-cell-counting-on-the-deep-web-fixed-k|S4116]] **refereed** Necessary conditions on 3-cells of H_>=3, codimension drop for low intersection flats, and fixed-k bounds at mu0 = 2, 3 with the family on H_deep (theorem, priority archived)
+- [[S4360-ambient-telescoping-web-on-relative-phase-subflats|S4360]] **refereed** Ambient telescoping high-cell web on relative-phase subflats and its slicing inequality (theorem, priority archived)
+- [[S4363-fixed-k-M-free-hull-bounds-and-working-dimension-table|S4363]] **refereed** M-free dimension bound for parity sub-hulls without visible pieces and the working-dimension table at k in {3, 5, 7} (theorem, priority archived)
+- [[S4422-subflat-slicing-with-the-full-sector-paid-at-isolating-dimension-k|S4422]] **refereed** Subflat slicing with the full sector paid at isolating dimension k, and the hub-tree bounds up to a_full <= 2 a_N / k (theorem, priority archived)
 
 ## Refuted: do not state these again (4)
 

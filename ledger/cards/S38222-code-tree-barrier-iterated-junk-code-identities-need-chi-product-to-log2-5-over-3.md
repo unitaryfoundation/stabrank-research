@@ -4,7 +4,7 @@ aliases: [S38222]
 kind: theorem
 title: code-tree barrier - decompositions of psi1 x psi2 x psi3 built by iterating junk-code identities with per-block triangles and product leaves have at least (chi1 chi2 chi3)^(log2(5)/3) terms (one level at least 5/8 chi1 chi2 chi3); two blocks (chi1 chi2)^(log2(3)/2); so at least ceil(m/2)^(log2 5) for W_m^(x)3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S38090, S38093]
@@ -41,3 +41,4 @@ Proof idea. With $h_\theta$ = sum over the pieces of (product of factor ranks)$^
 
 - 2026-11-23 created in round 57 by the referee of line 13 (file 17).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round58-tower-growth/04-tower-adversary.md, attacks/round58-tower-growth/06-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

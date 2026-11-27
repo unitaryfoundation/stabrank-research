@@ -4,8 +4,8 @@ title: Pointwise subcube covering inequality and weight-2^{k+1} shift-difference
 kind: theorem
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N110.md]
-priority: high
-tags: [dicke, stabilizer-rank, walsh-hadamard, full-support, covering-bound]
+priority: archived
+tags: [Dicke, stabilizer-rank, walsh-hadamard, full-support, covering-bound]
 uses: [S3504, S3505]
 related: [S2545, S3515, S0001, S0004, S4260]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
@@ -33,3 +33,4 @@ By `S3504` Claim 2, $(\Pi_S^{(-)} F_{B,k})(0, z_{\bar{S}}) = i^{q_B(\mathbf{1}_S
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: covering inequality $\sum_j2^{-t_{j,S}}\ge1$ verified
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N110.md`): Minor. Cover and Kraft sum follow from S3504(2) and S3505(2); annihilation is constancy in $z_{\bar S}$. Only slip: "weight-$2^{k+1}$" needs $w\ne0$, since $L_{S,0}=0$, where annihilation is vacuous. |
 - 2026-10-31 Listed, never invoked: the decomposition is a hypothesis (referee N110); moved to related; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

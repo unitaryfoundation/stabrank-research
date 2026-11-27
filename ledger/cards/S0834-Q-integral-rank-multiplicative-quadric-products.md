@@ -4,7 +4,7 @@ aliases: [S0834]
 kind: question
 title: Q - is integral rank multiplicative on tensor products of quadric level sets (sieve-tower vectors)?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0820, S0822]
@@ -33,3 +33,4 @@ Upper bound $(r+1)^m$ by tensoring ladders ([[S0822]]); lower bound $r$ only, ri
 - 2026-10-10 created in round 29 by route 11.
 - 2026-10-10 checked by round 29 route 18 (`attacks/round29-depth/18-referee-11.md` Section 9). Statement corrected before first build: old "Equivalently at the shadow level, is $\rho_2(q_1\otimes\cdots\otimes q_m)\ge(cr)^m$?" (wrong: the shadow bound only implies the $\chi_R$ bound, and the shadow of the product is $\prod g_j$, not $\otimes q_j$); new "A sufficient condition: $\rho_2(g_1\otimes\cdots\otimes g_m)\ge(cr)^m$, ...". Description: lower bound $r$ made rigorous; S0828 remark softened.
 - 2026-10-10 round 29 route 19 (referee route 32): answered positively at $m=2$ for all computed sizes ($n\le8$): $\rho_2$, hence $\chi_R$, equals the product in five exact cases, and `4:0 x 4:0` has $\rho_2\ge6$ against the additive value $5$ ([[S0990]]). Exact multiplicativity conjectured in [[S0991]].
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

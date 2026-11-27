@@ -4,7 +4,7 @@ aliases: [S36960]
 kind: theorem
 title: layer-one excess of high-dimensional terms - a zero-sum free decomposition of W_m whose top term has dimension at least (4s+2Lambda(K)+2)(8s+2)^s has at least ceil(m/2)+s terms; optimal decompositions of W_m have all terms of dimension m^(1/2+o(1))
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0004, S0030, S36660, S36781]
@@ -35,3 +35,4 @@ The layer-1 run of the near-cluster closure S36781, written as the sanity test o
 
 - 2026-11-22 created in round 55 by referee B of line 10 (file 15).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

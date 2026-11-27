@@ -4,7 +4,7 @@ aliases: [S33091]
 kind: theorem
 title: second layer across a cut - Schmidt ranks of the terms of any decomposition of D^(a+b)_2 sum to at least chi(D^a_2) + chi(D^b_2) - 1; superadditivity up to one for product decompositions; cross-CZ form sharp at (3,3)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0316, S33090, S32875]
@@ -35,3 +35,4 @@ Let $a,b\ge2$, $[a+b]=A\sqcup B$ with $|A|=a$, $\delta_m=\sum_{|x|=2}|x\rangle$ 
 
 - 2026-11-21 created in round 52 (wave 2) by line 12.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/21-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

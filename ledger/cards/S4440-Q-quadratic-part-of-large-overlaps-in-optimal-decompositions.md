@@ -4,7 +4,7 @@ aliases: [S4440]
 kind: question
 title: Q - in an optimal decomposition of a Dicke state, must the relative quadratic part of a large overlap vanish
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0001, S0041]
@@ -34,3 +34,4 @@ S3066 claimed four laws for overlaps of pieces. Laws 1 and 4 fail for general de
 ## History
 
 - 2026-10-31 created in round 38 by the coordinator, on referee Q09's advice, when S3066 was deprecated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S2860]
 kind: lemma
 title: Phase-ratio quadric geometry, symplectic rank drop, and isotropy codimension bound on flat intersections
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -50,3 +50,4 @@ Proved in `attacks/round31-argon/29-quadric-atom-bent-cover-obstruction.md` Sect
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N13.md`): Correct. Every clause checked. The step $\tilde r_{12}\ne 2r_{12}$, left to "standard classification", follows because the radical lies in $W_{12}^0$. |
 - 2026-10-30 Referee N13: listed, never invoked in the proof; attacks/round36-referee/Z8-report.md.
 - 2026-10-31 Uses the form $\widetilde B_{\tau}$ and its rank, which stand in S4261; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

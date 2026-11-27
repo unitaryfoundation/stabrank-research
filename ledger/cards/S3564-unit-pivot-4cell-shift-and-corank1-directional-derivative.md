@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2107, S2108, S2149, S3565, S0001, S0041, S0100, S0164, S4365, S4366]
 proofs: [attacks/round32-krypton/16-computational-round32-k7-ov4-and-m8-audit.md]
 referees: []
-tags: [dicke, unit-pivot-shift, 4-cells, 2plus1plus1, single-flat, corank-1, directional-derivative, m7, m8, round32, krypton]
+tags: [Dicke, unit-pivot-shift, 4-cells, 2plus1plus1, single-flat, corank-1, directional-derivative, M7, m8, round32, krypton]
 superseded_by: S4366
 statement_sha: aeabe0dfc7358049
 ---

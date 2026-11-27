@@ -4,7 +4,7 @@ aliases: [S37062]
 kind: question
 title: Q-LE - does every nonzero vector have an optimal decomposition with a term of maximal dimension that no sub-sum pads; first test the nine-term petal vector h_3 outside the profile class
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S37060]
@@ -37,3 +37,4 @@ First test, $h_3$ (24 support points, rank 9): its optimal decompositions of lex
 
 - 2026-11-23 created in round 55 by line 18 (LNP0).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

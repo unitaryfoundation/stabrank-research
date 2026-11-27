@@ -4,7 +4,7 @@ aliases: [S4302]
 kind: theorem
 title: "Direct tower-free cell cardinality and layer-drop capacity bounds via Erdos-Rado, with the true chain in the weight-3 puncture bound"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S2841, S3950, S3952, S3955, S4090]
@@ -14,7 +14,7 @@ related: [S3124, S3954, S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-51, attacks/round36-referee/referee-N122.md]
 referees: [attacks/round36-referee/referee-N123.md]
 superseded_by:
-tags: [dicke, erdos-rado-sunflower, cell-cardinality, layer-drop, tower-free, round36, successor]
+tags: [Dicke, erdos-rado-sunflower, cell-cardinality, layer-drop, tower-free, round36, successor]
 lean:
 statement_sha: 3bf721abf6b69e08
 ---
@@ -59,3 +59,4 @@ Clause 3 stays conditional. No card proves $p_{\max}(T) = O(\log nM)$ in general
 - 2026-10-31 created in round 36 by agent Y14 as the successor of S3124 (`attacks/round36-referee/Y14-report.md`).
 - 2026-10-31 Successor of S3124 with the true chain in clause 2; attacks/round36-referee/Y14-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N123.md`): Correct. The 'any subset' sentence is exactly the route's Erdos-Rado induction. Clause 2 covers $Y_3$ by $\mathcal E\subseteq L\cup(H\setminus T)$ on both branches, so S3952 applies; ceilings at $p=5,\dots,8$ rechecked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2150, S2405, S4116]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4116
-tags: [dicke, low-dimension-cells, component-disjointness, codimension-drop, fixed-k, super-quadratic, round31]
+tags: [Dicke, low-dimension-cells, component-disjointness, codimension-drop, fixed-k, super-quadratic, round31]
 statement_sha: 38f5027a2f5899a8
 ---
 

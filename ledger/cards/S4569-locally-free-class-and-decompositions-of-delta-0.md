@@ -4,7 +4,7 @@ aliases: [S4569]
 kind: theorem
 title: Locally free class - lists Gram-close to a free list have log2 B at most (1/2) log^2 s + O(log s), and small decompositions of delta_0 are far from every free list
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S4460, S4560, S4564, S4567]
@@ -38,3 +38,4 @@ The widest class of this round's line M03: any $s$ products of rank-$2$ phases, 
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U07.md`): Correct. Row sum gives $\|G-G^0\|\le s\epsilon$, then $\theta=\frac12$. Constants: $\log_2\frac53+\frac32<2.24$ and $\log_23+\frac32<3.09$. Clause 2 contradicts $K(0)=2^n$ throughout $\Lambda<\sqrt{2n}-4$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

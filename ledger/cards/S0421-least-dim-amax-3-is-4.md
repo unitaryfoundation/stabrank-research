@@ -4,7 +4,7 @@ aliases: [S0421]
 kind: theorem
 title: answer to S0187 - the least dimension with a_max >= 3 is 4, and a_max <= floor(log2 dim V) + 1 is false
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0100, S0125, S0123, S0124, S0122, S0422, S0392, S4181, S0105, S4220]
@@ -39,3 +39,4 @@ Review note 2026-10-06: the value $a_{\max}=4$ at $M=4$ is machine-verified (`sc
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Minor. Every clause follows from S0183, S0125, S0124, S0422; $a_{\max}(V_2^{\otimes2})=4$ rechecked by hand. Sealed $V_1$ is undefined and needs S0105, which is not in `uses`. |
 - 2026-10-31 Per attacks/round36-referee/referee-N57.md, S0105 defines $V_1$ and gives $a_{\max}(V_1)=1$ and rigidity; it was only in related.
 - 2026-10-31 Edge S0183 re-pointed to S4220: only $a_{\max}\le2$ in dimension at most 3 is used; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

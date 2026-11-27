@@ -15,7 +15,7 @@ concludes: []
 related: [S0351, S0622, S2149, S4150]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-41, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, z4-quadratic-phase, symplectic-form, phase-atom-reflection, deep-3-cell, round31]
+tags: [Dicke, z4-quadratic-phase, symplectic-form, phase-atom-reflection, deep-3-cell, round31]
 superseded_by: S4150
 statement_sha: 7da37a00791cee3c
 ---

@@ -4,7 +4,7 @@ aliases: [S37884]
 kind: theorem
 title: reduction - SH(theta) of S37746 with theta > 1 implies chi(W_m^(x)3) < (m/2)^3 for all large m = 2n with n coprime to 30, i.e. product decompositions of W_m^(x)3 are not optimal there
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37883]
@@ -37,3 +37,4 @@ Meaning: the universal quantifier of SH ("every optimal decomposition") makes SH
 
 - 2026-11-23 created in round 57 by referee 07 (of line 03).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); one-sided assumes/concludes moved to related: S37746; proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

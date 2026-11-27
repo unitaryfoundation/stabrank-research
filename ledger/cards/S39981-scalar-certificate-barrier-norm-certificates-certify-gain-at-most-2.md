@@ -4,7 +4,7 @@ aliases: [S39981]
 kind: theorem
 title: scalar-certificate barrier - peak, fidelity, full-support and Clifford extent, Walsh l1 and every modulus-profile scalar certify a gain of W_m over a point of at most 2 (resp. O(log m)), also through tensor powers, symmetrization and the isolating flats
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S0004, S4483, S39980]
@@ -14,7 +14,7 @@ related: [S2303, S2302, S4484, S39063, S39600, S39601, S39982, S39984]
 proofs: [attacks/round61-gain/03-many-flats-norm.md]
 referees: [attacks/round61-gain/07-referee-03.md]
 superseded_by:
-tags: [barrier, full-support, W-state, norm-based, uncertainty-principle, gain, round61]
+tags: [barrier, full-support, W-state, NORM-BASED, uncertainty-principle, gain, round61]
 lean:
 statement_sha: d4c7a7cf97bf3012
 ---
@@ -45,3 +45,4 @@ Why. The scalars are intensive under the direct sums that glue unit problems ($R
 
 - 2026-11-23 created in round 61 by line 03.
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`); refereed by attacks/round61-gain/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

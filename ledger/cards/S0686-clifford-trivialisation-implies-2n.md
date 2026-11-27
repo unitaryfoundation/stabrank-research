@@ -4,7 +4,7 @@ aliases: [S0686]
 kind: theorem
 title: reduction: Clifford trivialisation (S0685) implies a_max(V) <= 2n on n qubits (S0687)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0684]
@@ -35,3 +35,4 @@ Immediate from S0684: a trivialising Clifford $C$ has $h(C)\le n$ Hadamards (Bra
 
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 refereed Correct after fixes by round 29 route 14 (`attacks/round29-depth/14-referee-04.md` S0685/S0686): `kind` set to theorem (reduction cards are theorem-kind, ledger README); `concludes: [S0687]` is valid only with S0687's corrected one-question Statement ("Is $a^*(n)\le2n$ for all $n$?"), see S0687. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

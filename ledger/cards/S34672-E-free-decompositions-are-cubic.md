@@ -4,7 +4,7 @@ aliases: [S34672]
 kind: proposition
 title: E-free decompositions are cubic - if no support meets the weights 7, 11, 15, ..., every covering term has odd part of dimension at most 9 and at most 130 weight-3 points, so at least binom(n,3)/130 terms
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001]
@@ -45,3 +45,4 @@ Proof.
 
 - 2026-11-22 created in round 52 by referee line 66.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

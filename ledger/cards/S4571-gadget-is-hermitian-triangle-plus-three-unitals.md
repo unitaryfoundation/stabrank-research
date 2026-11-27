@@ -4,7 +4,7 @@ aliases: [S4571]
 kind: theorem
 title: Structure of the E(6) gadget - Hermitian forms on F_4^3, a triangle and three unitals, part of the norm-form group on F_64, symmetry group of order 54
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S4532, S4492, S4471]
@@ -42,3 +42,4 @@ The gadget is not sporadic in appearance only: it is a self-polar triangle toget
 
 - 2026-10-31 created in round 40 by agent M04.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U08.md`): Correct. All six $f_j$ expanded in $a,b,c$ by hand; Gram determinants, fibres, monomial count 54 (independently $\mu_9\rtimes C_6$) and the field identity rechecked at points of each pattern. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

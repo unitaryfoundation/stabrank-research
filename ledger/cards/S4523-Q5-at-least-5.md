@@ -4,7 +4,7 @@ aliases: [S4523]
 kind: theorem
 title: Q(5) >= 5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S1481, S4522]
@@ -35,3 +35,4 @@ Hand proof by the rank $\rho$ of the linear parts mod 2 of the normalised expone
 
 - 2026-10-31 created in round 39 by agent L08.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T15.md`): Correct. $\rho=3$: $v_\pi(\det M)=3$. $\rho=0$: depth at most 4. Lemma 2.4 gives real $c$ for $\rho=1,2$; the class splitting, parity step and final contradictions all hold. S1481 clause exact. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

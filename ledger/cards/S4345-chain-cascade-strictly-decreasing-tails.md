@@ -4,7 +4,7 @@ aliases: [S4345]
 kind: theorem
 title: Chain cascade on cells with one leader pair and a strictly decreasing tail - phase lock, single shallow term, parity injectivity
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S2240, S2342, S2680, S3920]
@@ -45,3 +45,4 @@ Proof, in the note: partial sums collapse to $C_j\tau_{l_j}$; valuations by the 
 - 2026-10-31 created in round 38 by agent P03, successor of S3332 clause 1.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q06.md`): Correct. Partial sums, valuations down the chain, lock mod $\varpi^3$, table (4), and the mod $\varpi^2$ step at gap one all recomputed; hand test at depths $(5,5,4,3)$ gives four roots with four distinct parities, so $2^s$ is at
 - 2026-10-31 attacks/round38-prove/P03-report.md: successor of S3332 clause 1, every $p \ge 3$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

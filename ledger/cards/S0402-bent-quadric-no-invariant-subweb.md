@@ -4,7 +4,7 @@ aliases: [S0402]
 kind: theorem
 title: bent quadric target on 6 qubits - e_min = 2 and no rank-attaining decomposition has a Pauli-invariant sub-web (refutes S0209)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0100]
@@ -32,3 +32,4 @@ Route 03 of round 26, Theorem 2.4 (with Lemmas 2.1 to 2.3). Proof: a decompositi
 
 - 2026-10-05 created and proved in round 26 by route 03; settles S0209 (refuted).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R09.md`): Correct. All clauses rechecked: $m(S)\le3$ excludes distinct flats, the common flat is $\mathbb F_2^6$, the ratio is forced, valuations are $-2$, and Lemma 2.3 leaves only scalars. Part A log agrees. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

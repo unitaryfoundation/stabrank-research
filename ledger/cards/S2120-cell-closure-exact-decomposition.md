@@ -4,7 +4,7 @@ aliases: [S2120]
 kind: proposition
 title: "Exact cell-closure decomposition of V^cell and L_{B^cell}"
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S2100]
@@ -35,3 +35,4 @@ Proposition 1.1 of `attacks/round30-structure/23-cell-01-rank.md`. Refines the c
 
 - 2026-10-14 refereed Correct by round 30 route 27 (attacks/round30-structure/27-referee23-poset-01-depth.md Section 1.2.1): Boolean Mobius inversion identity and direct-sum decomposition over disjoint realised cells verified. Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N41.md`): Minor. All three clauses re-derived. Only slip: the sealed citation "(S1901)" is the tensor lemma, not the cell closure; the object is defined inline, so nothing depends on it. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

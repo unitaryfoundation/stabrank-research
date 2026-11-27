@@ -4,7 +4,7 @@ aliases: [S1963]
 kind: theorem
 title: NAND- and XOR-type two-block compositions - chi(1 - u (x) v) >= chi(1 - u) + 1; chi(XOR(g, g)) >= max(chi g, chi g^c) + 1 unless chi(1 - 2g) = max - 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0373, S1962]
@@ -33,3 +33,4 @@ Proof (route 18, Theorem 4.6), both parts through [[S1962]]. (a) The slices of $
 
 - 2026-10-10 created in round 30 by route 18.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N109.md`): Correct. (a), (b) and the degree-2 equality family re-derived. Requires reading the empty set as a flat, the convention of S1961's Description. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

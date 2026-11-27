@@ -4,7 +4,7 @@ aliases: [S4295]
 kind: theorem
 title: under support preservation a deep two-strand lift in V with gamma a unit is unit-scalar, so chi(c) <= 2L+3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S1542, S4291, S4293, S4294]
@@ -36,3 +36,4 @@ The form of [[S3732]] that the proof gives. Sealed S3732 has regime (a) or (b) i
 - 2026-10-31 created in round 36 by agent Y13, conditional replacement of S3732.
 - 2026-10-31 Conditional form of S3732. attacks/round36-referee/Y13-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N120.md`): Correct. $|F_x|=1$, $F_x=F_{u^0}(x)$, so $d=0$, $\sigma_l\in\mu_4$; $\tilde r_l=\sigma_l^{-1}\tilde s_l$ meet every hypothesis of S1542. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

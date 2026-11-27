@@ -4,7 +4,7 @@ aliases: [S33003]
 kind: lemma
 title: two-term gadgets for W have dimension at most 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S33001]
@@ -35,3 +35,4 @@ So among $(a,a-4,D)$-gadgets of [[S33001]] the $5$-gadget of [[S33000]] ($D=4$) 
 
 - 2026-11-21 created in round 52 by line 09.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/22-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S36553]
 kind: theorem
 title: LC2 (S36552) implies gamma(a,b) >= kappa (min(a,b) - E_kappa) for every kappa, hence gamma(m,m)/m -> infinity and chi(D^n_2)/n -> infinity (S35867)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0004, S0030, S0320, S35821]
@@ -39,3 +39,4 @@ Rate above one is needed in the block chosen by the maximal term, whichever it i
 
 - 2026-11-22 created in round 55 by line 03.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

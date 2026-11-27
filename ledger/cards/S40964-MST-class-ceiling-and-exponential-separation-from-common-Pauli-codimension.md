@@ -4,7 +4,7 @@ aliases: [S40964]
 kind: proposition
 title: exact MST-class ceiling at n0^2/4 even at Lambda(K) = 1 and exponential separation from common-Pauli codimension (closes S40524 Scope Note (i), non-NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S36780, S40720, S40721]
@@ -14,7 +14,7 @@ related: [S37880, S38018, S38297, S38980, S40524, S40723, S40727, S40840, S40962
 proofs: [attacks/round62-dicke-beyond-32-25/15-attacking-BJ4-SC-and-directional-diversity.md]
 referees: [attacks/round62-dicke-beyond-32-25/17-referee-15.md]
 superseded_by:
-tags: [barrier, ceiling, spanning-tree, Lagrangian-distance, Pauli-projection, graph-state, W-tower, non-norm-based, round62]
+tags: [barrier, ceiling, spanning-tree, Lagrangian-distance, Pauli-projection, graph-state, W-tower, non-NORM-BASED, round62]
 lean:
 statement_sha: 71b8c5cfeb7bd157
 ---
@@ -40,3 +40,4 @@ Resolves Scope Note (i) of [[S40524]] and pinpoints the exact structural boundar
 ## History
 
 - 2026-11-25 created in round 62 (wave 3) by line 15.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

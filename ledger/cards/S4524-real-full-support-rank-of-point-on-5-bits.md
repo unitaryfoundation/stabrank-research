@@ -4,7 +4,7 @@ aliases: [S4524]
 kind: proposition
 title: the real full-support rank of the point indicator on F_2^5 is at least 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S1481, S4522]
@@ -37,3 +37,4 @@ A real decomposition with $s\le5$ independent terms has coefficients $c=M^{-1}e_
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T15.md`): Correct. Minimal real decomposition: $\pm1$ determinants and cofactors give $v_2(c_j)\ge-2$ at $s=4,5$, so $D\le4<5$ against S1481. $s\le3$ is excluded by S4522. |
 - 2026-10-31 With S4532, restriction gives $E(5)\le7$ with real phases, so the real rank at $n=5$ lies in $\{6,7\}$.
 - 2026-10-31 Closed by S4575: the real rank of $\delta_0$ is exactly 7 at $h=5$ and $h=6$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

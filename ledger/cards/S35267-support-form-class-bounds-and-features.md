@@ -4,7 +4,7 @@ aliases: [S35267]
 kind: proposition
 title: class bounds for weight-k support vectors - bounded dimension, junk budget, bounded degree, bounded E-components and (NORM-BASED) bounded coefficient mass are linear; a construction with support K^(3/2) needs degree sqrt(K)/6, E-components K^(1/4)/20 and terms of dimension K^(1/6)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S34733, S35470, S35261, S35262]
@@ -14,7 +14,7 @@ related: [S35211, S34731, S35263, S35266]
 proofs: [attacks/round53-pg/02-support-rank-adversary.md]
 referees: [attacks/round53-pg/08-referee-02.md]
 superseded_by:
-tags: [support-rank, restricted-class, junk, norm-based, third-layer]
+tags: [support-rank, restricted-class, junk, NORM-BASED, third-layer]
 lean:
 statement_sha: 23e895dd6786a6da
 ---
@@ -37,3 +37,4 @@ Products: $\chi(W_{a_1}\otimes\cdots\otimes W_{a_k})\ge\max_i\lceil a_i/2\rceil$
 
 - 2026-11-22 created in round 53 by line 02.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); refereed by attacks/round53-pg/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

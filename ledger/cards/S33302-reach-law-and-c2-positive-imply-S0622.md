@@ -4,7 +4,7 @@ aliases: [S33302]
 kind: theorem
 title: the reach law RL3 (S33300) and S0338 together imply S0622 at k = 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0301, S0309, S33286]
@@ -14,7 +14,7 @@ related: [S0623, S33301]
 proofs: [attacks/round52-first-rungs/15-layer-amplification.md]
 referees: [attacks/round52-first-rungs/25-referee-15.md]
 superseded_by:
-tags: [Dicke, third-layer, growth-law, reduction, superquadratic]
+tags: [Dicke, third-layer, growth-law, reduction, super-quadratic]
 lean:
 statement_sha: cfa7053025fdc14b
 ---
@@ -35,3 +35,4 @@ Reduction card. As in [[S33301]], $\chi(D^n_3)\ge n^\theta\chi(D^{n-1}_2)/C$, an
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/25-referee-15.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

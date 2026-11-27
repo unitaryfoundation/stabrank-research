@@ -4,7 +4,7 @@ aliases: [S1121]
 kind: theorem
 title: depth-energy inequality at the second layer - sum_l ((min(d_l, a_N + 2 + delta_l) + 1)^2 + 1) >= n(n-1)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S1120]
@@ -39,3 +39,4 @@ Two shapes satisfy it: about $n^{1+\epsilon}$ pieces of depth and dimension $n^{
 
 - 2026-10-10 created in round 29 by route 26.
 - 2026-10-10 refereed Correct by round 29 route 28 (`attacks/round29-depth/28-referee-26.md` §2: $T_l=a+2+\delta_l$, $2D_2(T)\le(T+1)^2+1$, expansion checked). Description fixed before first build: "$\approx n^2$" made quantitative, "equality up to constants" corrected to equality, the $d_l\ge\delta_l$ sentence rephrased. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

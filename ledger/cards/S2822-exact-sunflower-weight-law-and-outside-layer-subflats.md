@@ -12,7 +12,7 @@ round: attacks/round31-argon
 uses: [S4101]
 related: [S0338, S0351, S2823, S2824]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, layer-hull, sunflower, outside-layer-protrusion, affine-subflat]
+tags: [Dicke, layer-hull, sunflower, outside-layer-protrusion, affine-subflat]
 statement_sha: 7ab4997614c9e904
 ---
 

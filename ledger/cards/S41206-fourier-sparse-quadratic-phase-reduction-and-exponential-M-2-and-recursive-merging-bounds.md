@@ -14,7 +14,7 @@ related: [S4394, S40926, S41208]
 proofs: [attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md]
 referees: []
 superseded_by: S41322
-tags: [point-rank, quadratic-phases, Fourier, AND, lower-bound, non-norm-based, round62]
+tags: [point-rank, quadratic-phases, Fourier, AND, lower-bound, non-NORM-BASED, round62]
 lean:
 statement_sha: 7e3849f88518910e
 ---

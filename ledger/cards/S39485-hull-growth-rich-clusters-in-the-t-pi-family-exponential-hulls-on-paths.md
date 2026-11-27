@@ -4,7 +4,7 @@ aliases: [S39485]
 kind: proposition
 title: hull growth is not fixed by stall-type structure - rank-one families of the GL_m-twisted states t_pi (near-full, maximally entangled, incoherent) form one merging cluster with hull 2|V|, while path families with linear peak 3s-2 have merging clusters with hull 4^(q-1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S2300, S38253, S4451]
@@ -39,3 +39,4 @@ Proof. (a) The signed stabilizer group of $t_\pi$ is $\{X^xZ^{\pi^{\mathsf T}z}\
 
 - 2026-11-23 created in round 60 by line 03 (structured block elimination).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/09-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

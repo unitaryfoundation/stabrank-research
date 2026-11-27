@@ -4,7 +4,7 @@ aliases: [S4467]
 kind: proposition
 title: The peak K is not O(E(S)/s), although K = E/s on groups, on three real phases and on sunflowers
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4460, S4464]
@@ -35,3 +35,4 @@ $E/s$ equals the sharp $K$ on three families: groups ($s^2$), $s=3$ ($7$), sunfl
 
 - 2026-10-31 created in round 39 by agent L02.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T04.md`): Correct. Counts $r(0)=s$, $r=c$, $r=2$, $r=2$ sum to $s^2$; the $E$ formula is exact; $K=19$, $E=89$, $E/s=17.8$; ratio at least $c^{1/2}/26$ along $m=\lceil c^{3/2}\rceil$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

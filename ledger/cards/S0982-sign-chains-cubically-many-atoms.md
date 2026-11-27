@@ -4,7 +4,7 @@ aliases: [S0982]
 kind: proposition
 title: sign chains can have about (M/3)^3 atoms - the atom closure of a sign chain is not linear in M
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0562, S0541, S0980]
@@ -33,3 +33,4 @@ Coordinates $(y^1,y^2,y^3,z)\in(\mathbb F_2^s)^3\times\mathbb F_2^2$, $p=2^s$, a
 - 2026-10-10 created in round 29 by route 19.
 - 2026-10-10 refereed Correct by round 29 route 32 (`attacks/round29-depth/32-referee-19.md`, S0982 section). The definition's clauses were asserted by an independent builder. The exact count is $|\mathcal A|=p^3+2p+4$. `uv run --with numpy python scripts/r29_32_chain.py cubic 1` gives $M=13$ and $16$ atoms; `... cubic 2` gives $M=19$, $\dim V=16$ and $76$ atoms, all flats. `priority: normal`, which is not a ledger value, changed to `normal`. Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N40.md`): Correct. Every clause of S0562 holds for the construction; $M=2+3(p+1)+2=3p+7$; the level-1 signature determines $(v,w,u)$, so there are $p^3$ distinct atoms. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

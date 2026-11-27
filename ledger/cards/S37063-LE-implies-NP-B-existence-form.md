@@ -4,7 +4,7 @@ aliases: [S37063]
 kind: theorem
 title: LE implies the existence form of NP-B-poly at every threshold, hence the second-layer milestone
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S0004]
@@ -35,3 +35,4 @@ Specialization: for $h=W_a\otimes W_b$, S37062 supplies an optimal decomposition
 
 - 2026-11-23 created in round 55 by line 18 (LNP0).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/22-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

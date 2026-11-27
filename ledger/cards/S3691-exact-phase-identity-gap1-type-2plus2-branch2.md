@@ -4,7 +4,7 @@ aliases: [S3691]
 kind: theorem
 title: Exact Z[i] phase identity on branch 2 of gap-1 type 2+2 cells at depth e_sh+5
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S2860, S3682]
@@ -52,3 +52,4 @@ Use: on such a cell, with both pairs in single classes on one tree of a rooted s
 
 - 2026-10-30 created in round 35 by agent succ-05b, as successor of S3348 part 1.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R18.md`): Correct. Rederived from the balance: $\omega_{12}=1$ on $\ell_{34}=1$, $\tau_3+\tau_4=\varpi v$, $v=i\tau_1$ by injectivity modulo $\varpi^3$. The floor $e_1\ge e_{\mathrm{sh}}+5$ is exactly what the proof uses. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

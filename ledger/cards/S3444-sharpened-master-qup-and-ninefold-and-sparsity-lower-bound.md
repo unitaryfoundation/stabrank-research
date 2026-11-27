@@ -4,7 +4,7 @@ title: Sharpened master QUP and ninefold improved AND quadratic-exponential spar
 kind: theorem
 status: refereed
 referees: [attacks/round38-prove/referee-Q15.md]
-priority: high
+priority: archived
 tags: [quadratic-uncertainty-principle, full-support-stabilizer-rank, communication-complexity, boolean-analysis, sparsity]
 uses: [S2303, S2385, S3421, S4391]
 proofs: [attacks/round32-krypton/10-writeup-diagonal-clifford-and-intrinsic-qup.md, writeup/diagonal_clifford_intrinsic_qup.tex, attacks/round38-prove/P08-note.md]
@@ -39,3 +39,4 @@ Part 1 is immediate from `S3442`. For Part 2, take $g(x) = \mathbf{1}[x=0^n]$, s
 - 2026-10-29 status set to `stated` (proof withdrawn) after the round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Routes 09 and 10, Agents 09 and 10): verdict Overclaimed: $n^2/(32\log_2(2n))$ unproved (case split fails for $n\ge297$); provable form is S3421(2); "ninefold" is at most 4.5
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q15.md`): Minor. Every inequality holds: S3421(2) with S4391 gives $n\le4\sqrt{sL_s}$; split at $s=2n^2$ gives $1/32$. Three citations in the sealed prose are wrong; repair in Notes. |
 - 2026-10-31 Proved: S3421(2) with S4391 gives $n\le4\sqrt{s\log_2(2s)}$, hence $n^2/(32\log_2(2n))$ by a case split at $s=2n^2$; see attacks/round38-prove/P08-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

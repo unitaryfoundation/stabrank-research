@@ -4,7 +4,7 @@ aliases: [S1902]
 kind: proposition
 title: n-free bounded-multiplicity law - multiplicity mu gives relative exponent 2 mu at dimension 5^mu N, independent of the number of qubits
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0825, S1722]
@@ -34,3 +34,4 @@ Let $V$ be spanned by stabilizer states $\tau_l\mathbf 1_{A_l}$ ($l\le M$) of mu
 - 2026-10-10 refereed Correct by round 30 route 21 (`attacks/round30-structure/21-referee-15.md` Section 3): atom values in $R$ without independence; inclusion-exclusion over $T\subseteq T'\subseteq T(x)$; $i^{\lambda+2q}=i^{a+2b}$ forces $\lambda=a$, $q=b$, so each set is a quadric level set on the flat $F$; the half-sum identity with $2^{|T|}$ a unit times $\varpi^{2|T|}$; the count $\sum_{\emptyset\ne T\subseteq T'}4^{|T|}=5^{|T'|}-1$; $V\subseteq V''$. Random-family runs re-executed (`r30_15_fam.py rand 4 6 3 5 1`, `rand 5 8 4 6 2`, `rand 5 10 6 4 7`): identical output, half-sum exponent $\le2$. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N51.md`): Correct. Half-sum identity, the count $5^{\lvert T'\rvert}-1$, $V\subseteq V''$ and $2^{\lvert T\rvert}\mathbf 1_a\in L_S(V'')$ all check, including dependent spanning sets. |
 - 2026-10-31 Per attacks/round36-referee/referee-N51.md, S0710 is never invoked, since $r$ occurs in neither the Statement nor the proof of Proposition 2.2.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

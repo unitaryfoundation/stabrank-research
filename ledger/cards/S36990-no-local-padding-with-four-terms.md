@@ -4,7 +4,7 @@ aliases: [S36990]
 kind: proposition
 title: LNP0 for four terms - a profile-minimal optimal decomposition with at most four terms never has a top term inside the zero set of its sum; every instance of the 4-term padding template is excluded
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S36474, S36991]
@@ -35,3 +35,4 @@ The case $r_0=3$ of LNP$_0$ (S36863), hence (S36864, direct part) NP (S36476) an
 
 - 2026-11-22 created in round 55 by the referee of line 12.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

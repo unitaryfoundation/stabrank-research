@@ -14,7 +14,7 @@ related: [S1723, S1908, S1921, S2143, S2144]
 proofs: [attacks/round30-structure/24-layer-cell-pruning.md#lem-21]
 referees: [attacks/round30-structure/29-referee-24-layer-protrusion.md]
 superseded_by:
-tags: [dicke, venn-cell, atom-polynomial, z4-quadratic, phase-rank, deep-web]
+tags: [Dicke, venn-cell, atom-polynomial, z4-quadratic, phase-rank, deep-web]
 lean:
 statement_sha: f7be605305b1515c
 ---

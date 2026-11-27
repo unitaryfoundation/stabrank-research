@@ -4,7 +4,7 @@ aliases: [S38986]
 kind: proposition
 title: forest group moves - commuting Paulis with forest X-patterns on r block qubits give a width-r move whose kernel contains the sum of 2^(r-1)-1 Pauli eigenspace kernels and whose kills are a union of at most 2^(r-1)-1 R5 kill sets; cluster certificates then need width log2(g/m^2) + O(log log), and generator-wise certificates fail at every width once g >= m^2/c0
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S35821, S37381, S37384, S36820, S37852, S37853]
@@ -14,7 +14,7 @@ related: [S38984, S38985, S38982, S38760, S37700, S38682]
 proofs: [attacks/round59-bk-star/10-shared-moves.md]
 referees: [attacks/round59-bk-star/13-referee-10.md]
 superseded_by:
-tags: [W-tower, partial-block, shared-move, Pauli-group, certificate-cap, NORM-BASED]
+tags: [W-tower, partial-block, shared-move, pauli-group, certificate-cap, NORM-BASED]
 lean:
 statement_sha: 62b282e5c33f2b87
 ---
@@ -54,3 +54,4 @@ NORM-BASED only in item 5 and the reading (thresholds of S37381, S37384, S36820)
 
 - 2026-11-23 created in round 59 (wave 2) by line 10.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/13-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

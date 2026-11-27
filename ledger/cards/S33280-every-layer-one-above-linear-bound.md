@@ -4,7 +4,7 @@ aliases: [S33280]
 kind: theorem
 title: chi(D^n_k) >= chi(D^(n-k+2)_2) >= floor((n-k)/2) + 2 for n >= k+5; chi(D^n_3) >= ceil(n/2) for n >= 8
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0311, S0314, S32860]
@@ -37,3 +37,4 @@ The same slicing turns every lower bound $g(m)$ on $\chi(D^m_2)$ into $\chi(D^n_
 
 - 2026-11-21 created in round 52 by line 15.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/25-referee-15.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

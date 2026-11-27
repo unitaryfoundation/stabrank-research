@@ -4,7 +4,7 @@ aliases: [S1180]
 kind: computation
 title: no decomposition of delta_{7,2} with at most five terms has depth 2; so every one has depth at least 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004, S0316, S0328, S0767, S1182, S4200]
@@ -36,3 +36,4 @@ Referee (round 29 route 42, `attacks/round29-depth/42-referee-29.md`): level rel
 - 2026-10-10 created in round 29 by route 29.
 - 2026-10-10 refereed Correct after fixes by round 29 route 42 (`attacks/round29-depth/42-referee-29.md`): [[S0347]] moved from `uses` to `related` (the triple classification it cites is replaced by a brute-force enumeration); [[S0144]] added to `related`; Evidence paragraph added. Statement unchanged. Status set to refereed.
 - 2026-10-30 Round 36: uses level relations and the five-term $(7,2)$ clause, both standing in S4200; the refuted 'minimal' clause is not used. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

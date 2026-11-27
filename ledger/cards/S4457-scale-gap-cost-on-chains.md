@@ -4,7 +4,7 @@ aliases: [S4457]
 kind: theorem
 title: Tight configuration for the scale gap - on chains of sunflowers S4450 costs the diameter, order sqrt(s) bits, while B = 3s - 2
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4450, S4451]
@@ -37,3 +37,4 @@ This is the answer to whether a scale-gap argument beats $\sqrt s$: by itself it
 
 - 2026-10-31 created in round 39 by agent L01.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T02.md`): Minor. Needs $\mathbb E\pi=\pm\frac12$; repaired before sealing to phases $(-1)^{uv}$. The cluster and cost clauses stand.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

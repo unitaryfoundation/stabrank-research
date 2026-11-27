@@ -4,7 +4,7 @@ aliases: [S33033]
 kind: theorem
 title: logical incidence bound - in a decomposition of W_3 (x) phi by Z_L-odd stabilizer states, no Pauli on R is a nontrivial logical of more than 18 (|T| - chi(phi)) of the Schmidt-rank-4 codes
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0373, S32800, S32803]
@@ -37,3 +37,4 @@ This is how the junk row (more precisely the junk space $\mathcal O\cap W_3^\per
 
 - 2026-11-21 created in round 52 (wave 2) by line 10.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/19-referee-10.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S1908, S2107, S2149, S4030, S4031, S3971]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by: S4031
-tags: [dicke, kraft-sum-rule, downward-induction, arbitrary-mu0, phantom-cluster, zero-vanishing, round31]
+tags: [Dicke, kraft-sum-rule, downward-induction, arbitrary-mu0, phantom-cluster, zero-vanishing, round31]
 statement_sha: 086a0654167e73da
 ---
 

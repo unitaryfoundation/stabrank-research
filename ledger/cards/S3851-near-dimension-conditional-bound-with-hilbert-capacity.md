@@ -4,7 +4,7 @@ aliases: [S3851]
 kind: theorem
 title: Near-dimension conditional bound |L| >= delta C(n,k)/D_k(T_*) off the residual low locus
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S3840, S3846, S4170]
@@ -40,3 +40,4 @@ What was wrong. S2956 uses $D_3(T)=3T-5$, which is no capacity: a $T$-subcube ho
 - 2026-10-30 created in round 35 by agent W2-D as successor of S2956 and of S2954(2), second bullet.
 - 2026-10-30 $k\ge2$: the union form reruns S4170(3) with $E=U_{\le T_*}\cup X$; attacks/round36-referee/Y1-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R01.md`): Minor. Off $U\cup X$ the pointwise formula gives $G=\mathbf 1_{\Lambda_k}$, so $\binom nk\le|L|D_k(T_*)+h_X(k)$. The formula needs S2940(3), which `uses` omits. Rate follows from $T_*=O(\log n)$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

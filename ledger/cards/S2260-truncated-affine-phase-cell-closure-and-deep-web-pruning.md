@@ -4,7 +4,7 @@ aliases: [S2260]
 kind: theorem
 title: "truncated affine-phase-cell closure V_mu^acell(W) and deep-web pruning up to mu = 7"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0100, S0101, S0420, S0425, S0544, S0710, S0741, S0820, S0821, S2100, S2101, S2103, S2162, S2163, S4240, S4241]
@@ -46,3 +46,4 @@ Proved in `attacks/round30-structure/30-referee22-acell-pipeline.md` Section 2 (
 
 - 2026-10-14 created in round 30 by agent 4 (route 30).
 - 2026-10-31 (c) uses the dimension of $V_\mu^{\rm cell}(W)$ and the first display of S2161 only, both kept; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

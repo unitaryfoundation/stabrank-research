@@ -11,5 +11,5 @@ Let $0<c\le\frac12$ and $g:\mathbb N\to\mathbb R_{\ge0}$ nondecreasing. $\mathrm
 ## Refereed (2)
 
 - [[S0706-halving-gives-a-law-for-A|S0706]] **refereed** halving gives a law - H(c,C) gives A(M) <= C(1 + log M), H(c,C M^theta) gives A(M) <= C' M^theta (theorem, priority archived)
-- [[S0717-no-sublinear-subspan-halving-gap-or-profile-law|S0717]] **refereed** no sub-span halving with o(M) loss, no profile law, no cyclic gap lemma - all refuted by the two-strand chains (proposition)
+- [[S0717-no-sublinear-subspan-halving-gap-or-profile-law|S0717]] **refereed** no sub-span halving with o(M) loss, no profile law, no cyclic gap lemma - all refuted by the two-strand chains (proposition, priority archived)
 

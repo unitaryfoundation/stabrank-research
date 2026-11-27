@@ -4,7 +4,7 @@ aliases: [S3909]
 kind: proposition
 title: The layer count does not bound the Hilbert count on the 4-overlap locus
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2240, S3907]
@@ -14,7 +14,7 @@ related: [S3103, S3104, S3910, S3621, S3627]
 proofs: [attacks/round35-repair/W2-G-note.md#sec-5]
 referees: [attacks/round37-referee/referee-R20.md]
 superseded_by:
-tags: [dicke-layer, k-7, closure, hilbert-function, counterexample]
+tags: [dicke-layer, k7, closure, hilbert-function, counterexample]
 lean:
 statement_sha: 1f76f2dbd2badfb4
 ---
@@ -44,3 +44,4 @@ Note `attacks/round35-repair/W2-G-note.md`, section 5. No computation.
 
 - 2026-10-30 created in round 35 by agent W2-G.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R20.md`): Correct. Exact trivially; points are low, $F$ high, $U=\Lambda_7$ misses $F$, locus is $F$. RM$(7,n-1)$ minimum weight $2^{n-8}$ exceeds $245506$ even points of weight $\le6$ at $n=26$, and for larger $n$; $h=D_7(n-1)\ge\binom n7
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

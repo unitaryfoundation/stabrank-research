@@ -13,7 +13,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S4422, S2107]
 proofs: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, super-quadratic, synthesis, hub-elimination, valuation-induction, layer-hull]
+tags: [Dicke, super-quadratic, synthesis, hub-elimination, valuation-induction, layer-hull]
 statement_sha: 2d1559e936f1e13d
 ---
 

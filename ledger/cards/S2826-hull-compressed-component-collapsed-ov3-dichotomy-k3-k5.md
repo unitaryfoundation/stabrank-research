@@ -12,7 +12,7 @@ round: attacks/round31-argon
 uses: [S0052, S2343, S2345, S2346, S2543, S2544, S2567, S2820, S2821, S2823, S2824, S2825]
 related: [S0023, S0045, S0351, S0622, S2149, S4066]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, third-layer, fifth-layer, component-collapse, layer-hull, 3-overlap]
+tags: [Dicke, third-layer, fifth-layer, component-collapse, layer-hull, 3-overlap]
 superseded_by: S4066
 statement_sha: 4a39486b74885f48
 ---

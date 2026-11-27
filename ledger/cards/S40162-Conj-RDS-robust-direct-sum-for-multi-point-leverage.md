@@ -4,7 +4,7 @@ aliases: [S40162]
 kind: conjecture
 title: Conj RDS_eta - robust direct sum for leverage - near-maximal leverage at the m units costs m^eta times the same leverage at one point; weaker than SOFT-LEV and still gives a superquadratic full-support rank of W_m
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S0004, S4460, S40161]
@@ -14,7 +14,7 @@ related: [S39984, S39983, S39981, S40160, S2303, S39601, S39063, S4484]
 proofs: []
 referees: []
 superseded_by:
-tags: [conjecture, leverage, robust-rank, full-support, W-state, gain, norm-based, direct-sum, open, round61]
+tags: [conjecture, leverage, robust-rank, full-support, W-state, gain, NORM-BASED, direct-sum, open, round61]
 lean:
 statement_sha: 69bf4f59f4e2b219
 ---
@@ -52,3 +52,4 @@ Plausibility (SKETCH). The same direct-sum question as GAIN, asked of robust lev
 
 - 2026-11-23 created in round 61 by referee 07 (refereeing line 03).
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

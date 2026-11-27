@@ -4,7 +4,7 @@ aliases: [S1945]
 kind: question
 title: Q - for dual hyperovals of non-translation o-polynomials (Segre, Lunelli-Sce, ...), is rho_2 of the union polynomial in e times q? in particular is rho_2(Im(s^6+s)) polynomial in e?
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0820, S1944]
@@ -31,3 +31,4 @@ This is [[S1725]] restricted to the densest natural family ($G=K_{q+1}$, $\beta(
 ## History
 
 - 2026-10-10 created in round 30 by route 17.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

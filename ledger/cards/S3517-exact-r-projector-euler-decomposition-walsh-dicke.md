@@ -4,8 +4,8 @@ title: Exact r-projector Euler decomposition of the Walsh-Dicke polynomial F_{B,
 kind: proposition
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
-priority: normal
-tags: [dicke, walsh-hadamard, clifford, subcube-difference]
+priority: archived
+tags: [Dicke, walsh-hadamard, Clifford, subcube-difference]
 uses: [S3504]
 related: [S2323, S3502, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
@@ -30,3 +30,4 @@ Under $H_u^{\otimes n}$, $\Pi_J^{(-)}$ conjugates to the diagonal computational-
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: conjugation and $\binom kr$ count verified
 - 2026-10-29 spurious `uses` entries removed: S2320 (referee review: not used by the proof).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S0384]
 kind: proposition
 title: the exchange-stable tower law e <= 2 log2 |W_(e-1)| is equivalent to A(M) <= 2 log2 M
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0381, S0150, S0151, S0144, S0164]
@@ -32,3 +32,4 @@ The corrected ($e^{\min}$) form of [[S0171]], whose literal form is refuted by [
 
 - 2026-10-05 created in round 26 by agent 02.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R08.md`): Correct. (ii)$\Rightarrow$(i): S0151 on the deep web gives $e\le A(\lvert W\rvert)$, $\lvert W\rvert\ge2$. (i)$\Rightarrow$(ii): S0381 plus S0151, $\lvert W_{a-1}\rvert\le M$. Both sides are false by S0664; the equivalence stands
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

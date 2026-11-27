@@ -4,7 +4,7 @@ aliases: [S33951]
 kind: proposition
 title: scaled Hamming barrier - the uniform odd-Hamming system at any weight W >= n - 2 covers, survives every small restriction, and is 2W/(n+1)-diverse, so linear constraints cannot prove TD even with quadratic floors
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S33563, S33805]
@@ -37,3 +37,4 @@ Why it is needed. S33805 and line 39 (Section 1.6) read the barrier as "TD ([[S3
 
 - 2026-11-22 created in round 52 by referee line 44 (scope fix for the barrier reading of S33805, line 39).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ related: [S1421, S1425, S1483, S1710, S2520, S2523, S2527]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: [attacks/round37-referee/referee-R26.md]
 superseded_by:
-tags: [approximate-degree, clustering, extent, sampling, Sinha-Lovitz, round31]
+tags: [approximate-degree, clustering, extent, sampling, sinha-lovitz, round31]
 lean:
 statement_sha: 409233d4cad577a8
 ---

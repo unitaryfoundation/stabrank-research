@@ -4,7 +4,7 @@ aliases: [S4354]
 kind: proposition
 title: A web exact off E restarts as a decomposition with singletons, and the inequality for a second cutoff step
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S0047, S2342, S3621, S3920, S4342]
@@ -43,3 +43,4 @@ Proof: 1 is pointwise, and normalization of high deep pieces only moves a root o
 
 - 2026-10-31 created in round 38 by agent P04, true core of S3336 clause 2 and S3337 clause 1.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q07.md`): Correct. Clause 1 is pointwise, singletons have dimension $0 \le T'$, and $T^\flat(k, e') \ge k$ always. Clause 2 is Lemma 0 for that decomposition, then (H1), (H2), $E_0 \subseteq E_1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

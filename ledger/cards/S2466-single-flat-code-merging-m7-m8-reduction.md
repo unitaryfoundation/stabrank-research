@@ -12,7 +12,7 @@ concludes: []
 related: [S2107]
 proofs: [attacks/round31-argon/09-single-flat-l1-code-merging.md]
 referees: []
-tags: [single-flat, m7, m8, code-merging, mod2-fibre, isotropic-coset]
+tags: [single-flat, M7, m8, code-merging, mod2-fibre, isotropic-coset]
 superseded_by: S3787
 statement_sha: 3e6233b5e9740f73
 ---

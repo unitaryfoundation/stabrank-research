@@ -15,7 +15,7 @@ related: [S0023, S0045, S0351, S0622, S2149, S2150]
 proofs: [attacks/round31-argon/44-phantom-cluster-deletion-and-rank-drop.md]
 referees: []
 superseded_by: S3986
-tags: [dicke, fixed-k, super-quadratic, phantom-reduced-discrepancy, k3-k5-k7, round31]
+tags: [Dicke, fixed-k, super-quadratic, phantom-reduced-discrepancy, k3-k5-k7, round31]
 statement_sha: a21db23759002df9
 ---
 

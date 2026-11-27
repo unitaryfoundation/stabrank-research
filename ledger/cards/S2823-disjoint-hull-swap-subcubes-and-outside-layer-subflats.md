@@ -12,7 +12,7 @@ round: attacks/round31-argon
 uses: [S2560, S2820, S2821]
 related: [S0338, S0351, S2822, S2824]
 proofs: [attacks/round31-argon/27-layer-hull-compression-k2-k3.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, layer-hull, swap-subcube, outside-layer-protrusion]
+tags: [Dicke, layer-hull, swap-subcube, outside-layer-protrusion]
 statement_sha: 45c54e6285063b94
 ---
 

@@ -4,7 +4,7 @@ aliases: [S37943]
 kind: theorem
 title: ESM (S37942) implies chi(W_m^(x)3) >= c0 (floor(m/2) - 1) m^(1+eps) and chi(D^n_3) >= n^(2+eps') for every eps' < eps, hence S0622 at k = 3
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37941, S34130]
@@ -14,7 +14,7 @@ related: [S37786, S37704, S37944, S37945]
 proofs: [attacks/round57-layer-three/09-referee-04.md]
 referees: []
 superseded_by:
-tags: [W-state, third-layer, reduction, superquadratic]
+tags: [W-state, third-layer, reduction, super-quadratic]
 lean:
 statement_sha: c158659ab97b3c81
 ---
@@ -35,3 +35,4 @@ Reduction card. [[S37941]] with $\Phi=W_m\otimes W_m$, $a=m$, $g=c_0m^{1+\epsilo
 
 - 2026-11-23 created by the round-57 referee of line 04 (`09-referee-04.md`).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

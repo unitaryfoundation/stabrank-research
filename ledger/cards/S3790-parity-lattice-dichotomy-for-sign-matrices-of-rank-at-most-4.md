@@ -4,7 +4,7 @@ aliases: [S3790]
 kind: lemma
 title: Parity-lattice dichotomy for sign matrices of rank at most 4
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: []
@@ -44,3 +44,4 @@ The proof needs no script. For $\rho\le3$ the only nonsingular determinant is $\
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2464(2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. $B$ is a basis of the parity lattice when $|\det B|=2^{\rho-1}$; in case 2, Cramer exchange and $\|y\|=1$ force columns and rows $\pm$; all-ones row and column fix signs. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

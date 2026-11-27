@@ -4,7 +4,7 @@ aliases: [S1160]
 kind: lemma
 title: 1_{Lambda_2} = sieve pair on the even-weight hyperplane minus sum_{j>=1} 1_{Lambda_{4j+2}}, so chi(D^n_2) and the rank of the correction differ by at most 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0004, S0041]
@@ -40,3 +40,4 @@ Why it matters. This is the mechanism behind the small optimal decompositions. B
 
 - 2026-10-10 created in round 29 by route 28 (referee of route 26) from route 26's uncarded Proposition 3.2. The proof is route 26's and was checked in the route 28 referee file. Coordinator: route 28 drafted this card, so decide whether it counts as refereed.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R26.md`): Minor. Identity, rank comparison and small cases all check by hand. The value $\chi(W_7)=4$ rests on S0030, which is only in `related`, not in `uses`. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

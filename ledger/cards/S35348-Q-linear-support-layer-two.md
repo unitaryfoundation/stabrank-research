@@ -4,7 +4,7 @@ aliases: [S35348]
 kind: question
 title: linear support rank at layer 2 - is chi(g) >= c |supp g| for every vector g supported on the weight-2 layer (S_2(K) <= C K)?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S35340]
@@ -35,3 +35,4 @@ The layer-2 analogue of the exact layer-1 statement ([[S35346]], $c=\frac12$ the
 
 - 2026-11-22 created in round 53 by line 04.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S3626]
 kind: lemma
 title: Dimension caps of cells with an unselected atom - T_3+2 at 3-cells, T_4+3 at 4-cells
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2940, S3622, S3623, S3624]
@@ -39,3 +39,4 @@ The $+3$ at 4-cells is the unreduced ambient cap; route 01's $+2$ needs the lock
 
 - 2026-10-30 created in round 35 by agent succ-01, successor of the caps in S3266 and S3272(2).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Correct. An unselected atom has $\dim A_{Q,a}\le T_*(e)+\Delta_m$; the S3623 depth clause gives $e\le e_{\mathrm{sh}}+2$ or $+4$; atoms are fibres of an affine map to $\mathbb F_2^{\lvert Q\rvert-1}$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

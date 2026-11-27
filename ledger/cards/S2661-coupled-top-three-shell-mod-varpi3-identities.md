@@ -4,7 +4,7 @@ aliases: [S2661]
 kind: theorem
 title: "Coupled top-three-shell modulo-varpi^2 and modulo-varpi^3 identities and parity-transfer law on F2^n \\ U_<=T*"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ related: [S2344, S2401, S2502, S2506, S2662, S2663]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N06.md]
 superseded_by:
-tags: [top-shell, modulo-varpi-cubed, parity-transfer, valuation-shells, Dicke-state, round31]
+tags: [top-shell, modulo-varpi-cubed, parity-transfer, valuation-shells, dicke-state, round31]
 statement_sha: 6990b4cfd37e3349
 ---
 
@@ -48,3 +48,4 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 2 
 - 2026-10-22 created in round 31 wave 2 by agent 19.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N06.md`): Correct. Normalized coefficients give both congruences; the parity laws follow from $\Sigma_e\equiv\lvert T_e\rvert$ mod $\varpi$. Every clause matches the proof. |
 - 2026-10-30 Round 36: uses trimmed per referee N06; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

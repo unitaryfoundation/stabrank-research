@@ -4,7 +4,7 @@ aliases: [S40523]
 kind: theorem
 title: multi-block summed descent (NORM-BASED, corrected metadata) - chi(Psi tensor W_m^(x)ell) >= g + ell^2 m^2 / (800 D_(ell,m)(K)) when K < 2g, doubling up to (ell m)^(4/3 - o(1)) and bypassing S38471
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0373, S35500, S35821, S36660, S40522]
@@ -39,3 +39,4 @@ Simultaneous multi-block upgrade of the summed descent [[S38296]], improving the
 ## History
 
 - 2026-11-25 created in round 62 by referee 04, superseding [[S40446]] (fixed inaccurate "refuting S38471" wording in title/Description to "bypassing S38471 / excluding the stagnating profile of S38471"; Statement unchanged).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

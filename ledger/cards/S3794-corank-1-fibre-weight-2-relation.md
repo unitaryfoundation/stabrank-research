@@ -4,7 +4,7 @@ aliases: [S3794]
 kind: lemma
 title: Corank-1 fibre with a weight-2 relation gives a_max at most 6
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100]
@@ -40,3 +40,4 @@ This branch does not use S2465 or any rejected card.
 
 - 2026-10-30 created in round 35 by agent W2-A, partial successor of S2904(2).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R05.md`): Correct. $\varpi^4c_a(\tau_a-\tau_b)\in R^A$ and valuation at most 2 give $\varpi^6c_a\in R$; then $\varpi^6t\in L_S(V)$. Three lines, hypothesis explicit. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

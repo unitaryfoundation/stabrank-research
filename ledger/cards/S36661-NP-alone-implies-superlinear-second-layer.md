@@ -4,7 +4,7 @@ aliases: [S36661]
 kind: theorem
 title: NP alone implies gamma(m,m)/m -> infinity and chi(D^n_2)/n -> infinity
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0320, S36473, S36660, S35821, S36372]
@@ -35,3 +35,4 @@ Reduction: the proof of S36477 with UC (S36475) discharged by S36660. Fix $R$, $
 
 - 2026-11-22 created in round 55 by referee 06 (of line 01).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); one-sided assumes/concludes moved to related: S36476; refereed by attacks/round55-beyond-linear/09-referee-UC.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

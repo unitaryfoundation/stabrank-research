@@ -14,7 +14,7 @@ related: [S3141, S2821, S3963, S3967]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
 referees: [attacks/round36-referee/referee-N76.md]
 superseded_by:
-tags: [round35, dicke, layer-hull, degree-drop, column-multiplicity]
+tags: [round35, Dicke, layer-hull, degree-drop, column-multiplicity]
 lean:
 statement_sha: f33b4578705cf4c7
 ---

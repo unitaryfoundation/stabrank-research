@@ -4,7 +4,7 @@ aliases: [S0561]
 kind: computation
 title: a three-level sign chain of multiplicity 3 with dim V = 12 on 7 qubits has a_max(V) = 6; the K <= 3 lattice lemma needs C >= 6
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0101, S0392, S0562]
@@ -32,3 +32,4 @@ A three-level sign chain ([[S0562]]) on $\mathbb F_2^5\times\mathbb F_2^2$ with 
 
 - 2026-10-06 created and computed in round 28 by route 02.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): chain rebuilt from seed $104$, trial $52$, and evaluated with independent code (`scripts/r28_06_route02.py one 2 104 52 5 same 0.7`, log `attacks/round28-amax/data/r28_06_chain52.log`): $|\Sigma(V)|=14$, $L_V/L_S\cong R/\varpi^6$, $e^{\min}(V,t)=6$, multiplicity $3$.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

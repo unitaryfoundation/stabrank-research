@@ -4,7 +4,7 @@ aliases: [S2501]
 kind: theorem
 title: "Iterated residue-parity law and effective pair-collapse on general m-cells"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0100, S2100, S2120, S2500]
@@ -41,3 +41,4 @@ Theorem 1.2 of `attacks/round31-argon/11-loopy-hypergraph-01-depth.md`. Shows th
 - 2026-10-22 created in round 31 by agent 11.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R04.md`): Correct. Clause 1 is unit plus unit mod $\varpi$; clause 2 is S2500's pointwise argument on the collapsed sum; clause 3 covers both $e_k\ge1$ and $e_k\le0$. |
 - 2026-10-30 The proof is the parity law on collapsed sums; S2122 is not invoked. attacks/round36-referee/Y3-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

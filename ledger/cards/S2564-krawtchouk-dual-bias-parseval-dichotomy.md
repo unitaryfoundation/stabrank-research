@@ -4,7 +4,7 @@ kind: theorem
 status: refuted
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 priority: high
-tags: [krawtchouk, fourier-analysis, dual-bias, column-classes, parseval, dicke, affine-flats]
+tags: [krawtchouk, fourier-analysis, dual-bias, column-classes, parseval, Dicke, affine-flats]
 uses: [S2560, S2563]
 related: [S1644, S2561, S2562, S2569, S4110]
 created: 2026-10-22

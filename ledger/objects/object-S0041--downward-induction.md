@@ -6,17 +6,17 @@ The 19 cards of [[object-S0041]] tagged `downward-induction` (case ignored), by 
 
 ## Refereed (11)
 
-- [[S3366-unconditional-single-flat-pair-intersection-sunflower-bound-and-downward-induction|S3366]] **refereed** Unconditional single-flat pair-intersection sunflower bound and multi-cell sunflower downward induction with phantom reset (theorem, priority high, inherited)
-- [[S3843-parity-hull-downward-induction-corrected-closed-form|S3843]] **refereed** Parity-hull 2(m-1)-step downward induction with corrected closed form (theorem)
-- [[S3954-sunflower-dimension-ceiling-with-threshold-at-least-T-star|S3954]] **refereed** Sunflower dimension ceiling, one downward step, with supersets bounded by some d at least T_* (theorem, inherited)
+- [[S3366-unconditional-single-flat-pair-intersection-sunflower-bound-and-downward-induction|S3366]] **refereed** Unconditional single-flat pair-intersection sunflower bound and multi-cell sunflower downward induction with phantom reset (theorem, priority archived, inherited)
+- [[S3843-parity-hull-downward-induction-corrected-closed-form|S3843]] **refereed** Parity-hull 2(m-1)-step downward induction with corrected closed form (theorem, priority archived)
+- [[S3954-sunflower-dimension-ceiling-with-threshold-at-least-T-star|S3954]] **refereed** Sunflower dimension ceiling, one downward step, with supersets bounded by some d at least T_* (theorem, priority archived, inherited)
 - [[S3966-swap-multiplicity-cap-with-corrected-cutoff|S3966]] **refereed** Swap-multiplicity cap for active cells with the relative-phase cutoff raised by 3(m-1) (theorem, inherited)
 - [[S3968-hull-dimension-cutoff-with-relative-phase-degree-corrected|S3968]] **refereed** Downward-induction hull dimension cutoff with relative-phase degree, raised by 3(m-1) (theorem, inherited)
 - [[S3996-swap-dimension-and-free-cone-cap-on-a-coordinate-subcube|S3996]] **refereed** Downward-induction swap-dimension and free-cone cap on a coordinate subcube (theorem, inherited)
 - [[S4031-arbitrary-mu0-downward-induction-with-corrected-closed-form|S4031]] **refereed** Arbitrary-mu0 downward induction on flat-closed cells with corrected closed form (theorem)
 - [[S4092-downward-induction-carry-pruning-and-outside-layer-vanishing|S4092]] **refereed** Downward-induction carry pruning with the Smith ceiling and full-web outside-layer cell vanishing (theorem, priority high)
 - [[S4134-downward-induction-swap-dimension-cap-pointwise|S4134]] **refereed** Downward-induction zero-support kernel and max-column-class cap, with layer bound in T_* and log M (theorem)
-- [[S4140-punctured-flat-local-sinha-lovitz-and-pruning-with-zero-guard|S4140]] **refereed** Punctured-flat local Sinha-Lovitz bound under a sign guard and sharpened downward cell pruning with the deep clause capped at level 130 (theorem, priority high)
-- [[S4142-hull-subflat-kraft-and-single-step-hull-pruning|S4142]] **refereed** Hull-subflat Kraft inequality and single-step downward hull pruning for flats meeting the outside region (theorem, priority high, inherited)
+- [[S4140-punctured-flat-local-sinha-lovitz-and-pruning-with-zero-guard|S4140]] **refereed** Punctured-flat local Sinha-Lovitz bound under a sign guard and sharpened downward cell pruning with the deep clause capped at level 130 (theorem, priority archived)
+- [[S4142-hull-subflat-kraft-and-single-step-hull-pruning|S4142]] **refereed** Hull-subflat Kraft inequality and single-step downward hull pruning for flats meeting the outside region (theorem, priority archived, inherited)
 
 ## Refuted: do not state these again (6)
 

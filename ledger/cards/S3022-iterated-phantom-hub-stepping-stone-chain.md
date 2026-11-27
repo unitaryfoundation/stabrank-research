@@ -4,7 +4,7 @@ aliases: [S3022]
 kind: theorem
 title: Iterated phantom-hub stepping-stone chain and forced zero-sum termination on heavy intersection flats
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S4162]
 proofs: [attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md]
 referees: [attacks/round35-repair/referee-R12.md]
-tags: [dicke, stepping-stone-chain, phantom-hub, core-refinement, telescoping-split, round31]
+tags: [Dicke, stepping-stone-chain, phantom-hub, core-refinement, telescoping-split, round31]
 statement_sha: 7230b044ca7f2621
 ---
 
@@ -45,3 +45,4 @@ Proved in `attacks/round31-argon/37-hub-absorption-tree-ov3-ov4.md` Section 2.2 
 - 2026-10-30 attacks/round36-referee/Z2-report.md: route 37 Theorem 2.2 uses S3020, S3021, S2881 only; S2420 not invoked; edge dropped.
 - 2026-10-30 attacks/round36-referee/Z4-report.md: uses the phantom-hub clauses of S3021, which stand in S4119; the third display of clause 2 is not used.
 - 2026-10-30 Clause 2 uses the split and full-support promotion, which stand in S4160; S2888(1) is only a budget comparison, attacks/round36-referee/Z9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

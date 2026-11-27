@@ -4,7 +4,7 @@ aliases: [S0689]
 kind: proposition
 title: Pauli closure as enlargement: depth in sum_g gV is bounded by 2 r_X plus the depth of the restricted pieces
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0682, S0680, S0100, S0104, S0543, S0940, S0681, S4180]
@@ -38,3 +38,4 @@ Referee notes (route 14). (i) The tensor clause uses $\sum_{g\in G}g(V_4^{\otime
 - 2026-10-10 created in round 29 by route 04.
 - 2026-10-10 refereed Correct after fixes by round 29 route 14 (`attacks/round29-depth/14-referee-04.md` S0689: general bound via S0682 on $W_G$, the $Z_I$ case, the tensor clause and the $V_4$/$R_3$ examples re-derived and recomputed; `uses` completed with S0103, S0104, S0543, S0546, S0681). Status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

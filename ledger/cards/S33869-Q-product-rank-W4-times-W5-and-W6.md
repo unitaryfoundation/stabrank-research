@@ -4,7 +4,7 @@ aliases: [S33869]
 kind: question
 title: is P_0(4,5) = P_0(4,6) = 6 (product rank of W_4 (x) W_5 and W_4 (x) W_6)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33590]
@@ -33,3 +33,4 @@ Line 41. Known: $5\le P_0(4,5)\le6$ and $5\le P_0(4,6)\le6$ ([[S33866]], by hand
 
 - 2026-11-22 created in round 52 (wave 4) by line 41.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). answered by S34161 (yes).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

@@ -4,7 +4,7 @@ aliases: [S34764]
 kind: question
 title: junk rank of 7-set packings - is inf chi(sum over B of |1_B>)/|B-family| = 0 over families of 7-sets with pairwise intersections <= 2? (proved - c*_3 <= (2 + rho*)/35, rho* <= 1/3)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0309, S34132]
@@ -40,3 +40,4 @@ A yes gives $c^*_3\le\frac2{35}$, the ceiling of all 7-block sieve schemes. It i
 
 - 2026-11-22 created in round 52 by line 69.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

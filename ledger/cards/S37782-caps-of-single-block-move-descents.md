@@ -4,7 +4,7 @@ aliases: [S37782]
 kind: proposition
 title: caps of single-block move descents - closure clusters with UC threshold K^lambda stop at m^(2/(1+lambda)) (m^(4/3) at lambda = 1/2); moves certified by the spanning-tree lemma stop at O(k m^2) at every layer
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S37700, S37381, S37384, S35821]
@@ -38,3 +38,4 @@ Let $R\ge1$, $m\ge2$, $\lambda\in(0,1]$ and $H(K)\ge K^\lambda$ for all $K$.
 
 - 2026-11-23 created in round 57 by line 04 (third-layer adversary).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/09-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

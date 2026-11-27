@@ -4,7 +4,7 @@ aliases: [S1144]
 kind: computation
 title: exactly verified decompositions of 1_{Lambda_2} with lattice depth 4 - 5, 6, 6 pieces at n = 5, 6, 7 (shallow optimum 2, 3, 5 or 6; the n = 7 one is rigid and matches chi(D^7_2) <= 6); 7 pieces at n = 8
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0100, S0101, S0371, S0940, S1141, S4220]
@@ -37,3 +37,4 @@ Ground truth for the round-29 question "can deep structures buy pieces" at small
 - 2026-10-10 created in round 29 by route 27.
 - 2026-10-10 refereed Correct after fixes by round 29 route 33 (`attacks/round29-depth/33-referee-27.md`, S1144): all four instances ($n=5$ from the stated polynomials; $n=6,7,8$ from the first DEEP lines of `r29_27_deep_n6F.log`, `_n7E.log`, `_n8E.log`) rebuilt with own code (`scripts/r29_33_deep.py n5 n6 n7 n8`): identity exact, every piece a stabilizer state, $\Sigma$ by the atom-flat enumerator, $e^{\min}=4$ by brute force over all bases, profiles as stated. Lower bounds via S0183, S0371 checked; the $n=7$ conditional is consistent with S0727. Description fixes: "cost 3 more" now "the best found costs 3 more" (proved extra $\ge2$, $\ge1$); rank-attainment of the $n=7$ span comes from $\dim V=6$, not rigidity. `uses` + S0101. Status set to refereed.
 - 2026-10-31 Edge S0183 re-pointed to S4220: the lower bounds use only $a_{\max}\le2$ in dimension at most 3; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

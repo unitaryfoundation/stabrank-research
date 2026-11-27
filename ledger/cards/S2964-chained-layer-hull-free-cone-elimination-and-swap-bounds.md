@@ -4,7 +4,7 @@ aliases: [S2964]
 kind: theorem
 title: "Chained layer-hull and cell-hull free-cone elimination and swap-capped capacity bounds for all mu0"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2826, S2963, S2965, S2801, S4134, S4140]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
 referees: [attacks/round35-repair/referee-R10.md]
-tags: [dicke, layer-hull, cell-hull, free-cone-vanishing, swap-heavy-branch, distance-4-code, arbitrary-mu0]
+tags: [Dicke, layer-hull, cell-hull, free-cone-vanishing, swap-heavy-branch, distance-4-code, arbitrary-mu0]
 statement_sha: aeee568a5de30750
 ---
 
@@ -60,3 +60,4 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 - 2026-10-30 Rests on S2962(2), S2821, S2842; S2763(3) is named only as the term that vanishes; attacks/round36-referee/Z6-report.md.
 - 2026-10-30 attacks/round36-referee/Z7-report.md: S2783(2) appears only in a route remark outside the sealed text; the card rests on S2962(2).
 - 2026-10-30 Uses S2842(2) with $E=\Omega_T^\circ$, which S4156(2) covers as written; attacks/round36-referee/Z8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

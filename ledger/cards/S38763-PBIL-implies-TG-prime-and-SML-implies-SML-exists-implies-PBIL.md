@@ -4,7 +4,7 @@ aliases: [S38763]
 kind: theorem
 title: chain lemma - SML (S38725) implies SML_exists (S38762) implies PBIL (S38761) implies TG' (S38190) with delta = min(1, c0/4), same eps, m0' = max(m0, 4), by restart telescoping
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004]
@@ -41,3 +41,4 @@ Same restart telescoping as S37704 (round 57). With S38726 (SML ⇒ TG$'$ direct
 
 - 2026-11-23 carded by the round-59 coordinator; proof by referee 05.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

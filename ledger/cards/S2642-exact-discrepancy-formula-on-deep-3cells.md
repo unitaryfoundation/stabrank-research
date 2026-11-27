@@ -4,7 +4,7 @@ aliases: [S2642]
 kind: theorem
 title: "Exact discrepancy formula on deep 3-cells under 2-cell-preserving coefficient replacements"
 status: refereed
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -43,3 +43,4 @@ Proved in `attacks/round31-argon/18-iterated-component-collapse-3cells.md`, Sect
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N05.md`): Minor. Formulas hold; $\delta=2$ at $e_3=e_{\rm sh}+1$ is not given by S2401(3), but one congruence mod $\varpi^3$ repairs it. |
 - 2026-10-30 attacks/round36-referee/Z1-report.md: phases are S4080(1)-(4a). Gap 2 at $e_3=e_{sh}+1$ needs S4080(3), which states it (attacks/round36-referee/referee-N05.md).
 - 2026-10-30 attacks/round36-referee/Z4-report.md: listed, never invoked (attacks/round36-referee/referee-N05.md). The Z1 line handles S2401.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S40485]
 kind: theorem
 title: fat-kernel extraction for W_m tensor a subspace Q reduces linear absorption on any number of qubits to E_infinity
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0300, S39561, S39720]
@@ -39,3 +39,4 @@ This is the engine behind the unconditional $m^2/\log m$ bound on GTG and linear
 ## History
 
 - 2026-11-25 created in round 62 by line 03.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

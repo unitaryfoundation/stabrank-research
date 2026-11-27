@@ -4,7 +4,7 @@ aliases: [S1426]
 kind: theorem
 title: S1425 with exponent beta < 1/4 implies chi(T^m) >= m^(1/(2 beta) - o(1)), superquadratic
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S1420]
@@ -36,3 +36,4 @@ Smolensky (quoted): $c_0\sqrt n\le\deg_{\epsilon_0}(t^{(n)}_{3,0})\le C\chi(t^{(
 - 2026-10-10 created in round 29 by route 41.
 - 2026-10-10 refereed Correct after fix by round 29 route 43 (`attacks/round29-depth/43-referee-41.md` section Reductions): exponent arithmetic re-derived ($1/(2\beta)>2$ iff $\beta<1/4$); only the upper inequality of S1420 is used (S0302), not S0307. Statement (unbuilt) amended: old "then $\chi(T^{\otimes m})\ge c\,m^{1/(2\beta)}$ for all large $m$, so $\chi(T^{\otimes m})\ge m^{2+\epsilon}$ with $\epsilon=\frac1{2\beta}-2>0$ ([[S0023]]).", new "then there is $c>0$ with ... for all large $m$, so for every $0<\epsilon<\frac1{2\beta}-2$, $\chi(T^{\otimes m})\ge m^{2+\epsilon}$ for all large $m$" (the constant $c$ may be below $1$). Literature-dependent on Smolensky, so status stays `proved` with the `literature:` entry.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R15.md`): Minor. Proof divides by $\beta$, but the sealed text allows $\beta\le0$. Repair: then the hypothesis contradicts Smolensky, so the implication is vacuous. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

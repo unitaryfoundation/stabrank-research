@@ -4,7 +4,7 @@ aliases: [S37106]
 kind: theorem
 title: NP-B-poly in existence form with exponent A implies chi(W_m x W_m) >= m^(1+epsilon) and chi(D^n_2) >= n^(1+epsilon) for every epsilon < min(1/7, 1/(A+1))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S0320, S36821, S36660, S35821, S36372]
@@ -35,3 +35,4 @@ Reduction, NORM-BASED through S36821(b) as S36823 is. Proof: the descent inequal
 
 - 2026-11-23 created in round 55 by line 19 (LNP0 adversary).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/21-referee-19.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

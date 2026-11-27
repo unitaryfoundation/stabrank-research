@@ -4,7 +4,7 @@ aliases: [S0440]
 kind: proposition
 title: profile of a totally deep exchange-stable web, corrected (relative test vector, flip may be absorbed by the target)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0041, S0101, S0240, S0141, S0142, S0144, S0150, S0151, S4180, S0442, S4210, S4221, S4224]
@@ -42,3 +42,4 @@ Corrected successor of [[S0153]] (round 25 route 03, Cor 3.4), from the round-26
 - 2026-10-31 Per attacks/round36-referee/referee-N96.md, item (5) of S0442 is invoked; S0152 and S0241 serve only section 13, and sealed S0053 concerns $\mathbf 1_{\Lambda_5}$ only.
 - 2026-10-31 Edge S0143 re-pointed to S4210: item (5) uses clauses (1)-(3), unchanged; see attacks/round36-referee/Y5-report.md.
 - 2026-10-31 Edges re-pointed: (5) uses the rank equalities and the $Z$-type bound, S4221; (6) uses only standing clauses, S4224; see attacks/round36-referee/Y6-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

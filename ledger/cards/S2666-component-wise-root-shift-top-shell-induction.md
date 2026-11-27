@@ -4,7 +4,7 @@ aliases: [S2666]
 kind: theorem
 title: "Component-wise root-shift top-shell induction preserving original shells and eliminating gap >= 3 cells"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ related: [S2344, S2506, S2664, S2665, S2667]
 proofs: [attacks/round31-argon/19-top-shell-valuation-induction.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N06.md]
 superseded_by:
-tags: [component-collapse, root-shift, top-shell, gap-three-cells, Dicke-state, round31]
+tags: [component-collapse, root-shift, top-shell, gap-three-cells, dicke-state, round31]
 statement_sha: dfdff52fc9970373
 ---
 
@@ -46,3 +46,4 @@ Proved in `attacks/round31-argon/19-top-shell-valuation-induction.md` Section 7 
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N06.md`): Minor. Both clauses hold. The proof omits $\lvert T_{\mathrm{deep}}(x)\rvert\le2$ (S2240(2), S2342(2) repair it); "lower shell" must mean $e_{\mathrm{sh}}<e'<e$. |
 - 2026-10-30 attacks/round36-referee/Z1-report.md: route 19 never invokes it; the phase step is S2662 (attacks/round36-referee/referee-N06.md).
 - 2026-10-30 Round 36: needs clause 1 and Branch A of S2662, which stand; re-pointed to S4120, and uses trimmed per N06; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

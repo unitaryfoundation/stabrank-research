@@ -4,7 +4,7 @@ aliases: [S36130]
 kind: lemma
 title: k-block move - in an optimal decomposition of W_a1 (x) ... (x) W_ak every non-diagonal Pauli shared by two terms is block-even and removes two coordinates of one block for two terms
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S0030, S0373, S34250]
@@ -37,3 +37,4 @@ Compared with [[S35821]] (layer 2, round 54 line 02), the partner notion is weak
 
 - 2026-11-22 created in round 54 by line 11.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/13-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

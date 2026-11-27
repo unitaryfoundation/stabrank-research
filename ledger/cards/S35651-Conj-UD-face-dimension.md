@@ -4,7 +4,7 @@ aliases: [S35651]
 kind: conjecture
 title: UD - in every decomposition of D^n_3 with K terms every term covering a triple has odd-part dimension at most C sqrt(K log K) + C
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004]
@@ -37,3 +37,4 @@ Status of the statement after line 13: it is **equivalent** to the near-quadrati
 
 - 2026-11-22 created in round 53 by line 13 (the target of the wave-3 brief).
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

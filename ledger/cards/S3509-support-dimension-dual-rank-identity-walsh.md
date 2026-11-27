@@ -4,7 +4,7 @@ title: Support-dimension dual rank identity and principal-minor bound for Walsh 
 kind: proposition
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md]
-priority: normal
+priority: archived
 tags: [stabilizer-rank, walsh-hadamard, symplectic, support-dimension]
 uses: [S3507]
 related: [S2303, S2323, S0001]
@@ -32,3 +32,4 @@ By `S3507`, $M^{(l)} = G_l (A_l^{\mathrm{sym}})^{-1} G_l^T$ where $\mathrm{col}(
 
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: rank identity verified
 - 2026-10-29 spurious `uses` entries removed: S3505 (referee review: not used by the proof).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

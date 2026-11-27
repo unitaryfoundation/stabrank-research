@@ -4,7 +4,7 @@ aliases: [S33625]
 kind: theorem
 title: reduction - if tau_3(l) >= (3/2 + eps) l - C then every decomposition of W_3 (x) W_{3l} by Sym(3)^l-invariant stabilizer states has at least (1/2 + eps/3) 3l - C terms (R1 in the class of the block construction)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S33622]
@@ -37,3 +37,4 @@ Not covered: spans that are $\mathrm{Sym}(3)^\ell$-invariant without invariant t
 
 - 2026-11-22 created in round 52 by line 33.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/38-referee-33.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

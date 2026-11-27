@@ -4,7 +4,7 @@ aliases: [S32871]
 kind: question
 title: good triple - does every decomposition of delta_{n,2} with at most n terms have a 3-set C with at most (1/2 - eps) n terms entangled across C without C-local X-symmetry?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0301, S0367]
@@ -33,3 +33,4 @@ A whole-layer form of the missing lemma [[S0368]]: the split is chosen after the
 
 - 2026-11-21 created in round 52 by line 03.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

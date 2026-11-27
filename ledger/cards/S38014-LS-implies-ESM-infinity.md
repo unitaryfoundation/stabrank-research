@@ -4,7 +4,7 @@ aliases: [S38014]
 kind: theorem
 title: LS implies ESM-infinity - a layered relative sharing law with alpha > 1/2 yields an absolute move-drop law m^(1+eps) at the least layer k with alpha beta_(k-1) > 1
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S0030, S37941, S38010]
@@ -37,3 +37,4 @@ Using the refereed second layer ([[S37385]], $\beta_2=\frac65-\delta$) lowers th
 
 - 2026-11-23 created in round 57 by line 11 (layer induction).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); refereed by attacks/round57-layer-three/16-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

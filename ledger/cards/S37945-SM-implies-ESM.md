@@ -4,7 +4,7 @@ aliases: [S37945]
 kind: theorem
 title: SM (S37703) implies ESM (S37942) with the same eps and c0 = 1
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004, S37941]
@@ -35,3 +35,4 @@ Reduction card. For $\lceil m/2\rceil+2\le c\le m$ (inside SM's range $\frac m2+
 
 - 2026-11-23 created by the round-57 referee of line 04 (`09-referee-04.md`).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

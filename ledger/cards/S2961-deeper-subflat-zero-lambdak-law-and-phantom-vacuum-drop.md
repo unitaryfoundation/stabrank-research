@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S2962, S2963, S2964, S2965]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
 referees: []
-tags: [dicke, singleton-pinning, deeper-subflat, phantom-cluster, reed-muller, sinha-lovitz, kraft-inequality]
+tags: [Dicke, singleton-pinning, deeper-subflat, phantom-cluster, reed-muller, sinha-lovitz, kraft-inequality]
 superseded_by: S3854
 statement_sha: 5b58b5839e3fb6eb
 ---

@@ -4,7 +4,7 @@ aliases: [S4382]
 kind: lemma
 title: Smith exponents of a 6x6 sign block at M=7 are at most 2 unless the nullvector has weight 2 or 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S3401, S3791]
@@ -38,3 +38,4 @@ Proof: $k\max|w_l|\le5$ (S3401(2)) gives $k\le2$ if $\max|w_l|\ge2$. If $\max|w_
 - 2026-10-31 created in round 38 by agent P07, partial successor of S3400(3).
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q13.md`): Minor. Lemma 4.1 ($k\le3$) holds: adjugate formula, forest and tree minors, both cases. Then $v_2\det=5+v_2(k)$ with exponents $\ge1$ after the first. Same S3401 scope slip as S4380. |
 - 2026-10-31 attacks/round38-prove/P07-report.md: true part of the Smith sentence of S3400(3).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

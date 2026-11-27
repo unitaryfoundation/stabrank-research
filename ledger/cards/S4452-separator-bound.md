@@ -4,7 +4,7 @@ aliases: [S4452]
 kind: theorem
 title: Separator bound - a family with small dual separator and many parts beats the square-root exponent
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S3421, S4391]
@@ -41,3 +41,4 @@ It is one-shot. It does not recurse, because a restriction to a coset is not con
 
 - 2026-10-31 created in round 39 by agent L01.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T01.md`): Correct. Lifts are independent bits on each coset, mean-zero parts are orthogonal, leverage adds, S3421(2) bounds each part. Second display follows from S4391. Card's partition, which drops all terms proportional to $\phi_*$, wor
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

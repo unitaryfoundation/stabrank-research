@@ -13,7 +13,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S3552]
 proofs: []
 referees: []
-tags: [conjecture, dicke, subcube-decoupling, nonfree-rest, adaptive-cascade, s0622]
+tags: [conjecture, Dicke, subcube-decoupling, nonfree-rest, adaptive-cascade, s0622]
 superseded_by: S3745
 statement_sha: ae21ce0854541620
 ---

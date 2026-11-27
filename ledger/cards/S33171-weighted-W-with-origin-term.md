@@ -4,7 +4,7 @@ aliases: [S33171]
 kind: lemma
 title: weighted W with an origin term - chi(zeta |0^m> + sum alpha_i |e_i>) >= ceil(m/2) for every zeta and nonzero alpha_i
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0317]
@@ -33,3 +33,4 @@ The form of the weighted $W$ bound with a point mass at the origin. [[S0317]] Hi
 
 - 2026-11-21 created in round 52 by referee line 20 (check of line 13).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

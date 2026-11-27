@@ -4,7 +4,7 @@ aliases: [S3642]
 kind: conjecture
 title: Hilbert subcompleteness of the ambient-pruned jump and Ov5 remainder at k = 7
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S0047, S2240, S2940, S3640, S3641]
@@ -14,7 +14,7 @@ related: [S3285, S3304, S3103, S3104, S3273, S3569, S3643, S0622]
 proofs: []
 referees: []
 superseded_by:
-tags: [conjecture, dicke-layer, k-7, 4-cell, jump-cell]
+tags: [conjecture, dicke-layer, k7, 4-cell, jump-cell]
 lean:
 statement_sha: 3d90d2fe51edbfdb
 ---
@@ -39,3 +39,4 @@ Stated in `attacks/round35-repair/succ-0203-note.md`, section 4. No evidence in 
 ## History
 
 - 2026-10-30 created in round 35 by agent succ-0203, as the hypothesis of S3643, replacing the hypothesis of S3285.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

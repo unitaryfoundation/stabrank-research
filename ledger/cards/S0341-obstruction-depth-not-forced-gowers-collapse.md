@@ -4,6 +4,7 @@ aliases: [S0341]
 kind: theorem
 title: closed route: depth is not forced (a (3/32) n^2 decomposition of delta_{n,2} with coefficients in {+-1, +-1/2}); Gowers norms of stabilizer states depend on the dimension alone
 status: refereed
+priority: archived
 date: 2026-10-02
 round: attacks/dicke-program
 uses: [S0001, S0004, S0312]
@@ -31,3 +32,4 @@ Note 8b, Theorems 4 and 6 (route record). Also there: coefficients of a minimal 
 
 - 2026-10-02 card created from Note 8b of the Dicke series (closed route).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N49.md`): Minor. Every clause rechecked from Note 8b. Slip: $p_j$ and the unit-entry, expectation-norm convention are unstated. "Minimal" is safe here: Lemma 1 needs only independence of the terms. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

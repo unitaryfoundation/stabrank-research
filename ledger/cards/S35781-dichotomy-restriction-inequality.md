@@ -4,7 +4,7 @@ aliases: [S35781]
 kind: lemma
 title: dichotomy-restriction inequality - on a flat with sparse partial cover the full terms cancel, so the partial terms alone must have at least chi of the restriction
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S2303, S35660]
@@ -35,3 +35,4 @@ Let $\mathcal B(s)=2^{12\sqrt{s\log_2(2s)}}$, $g=\sum_{t\in T}c_tt$ with $T$ a f
 
 - 2026-11-22 created in round 54 by line 01.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/08-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

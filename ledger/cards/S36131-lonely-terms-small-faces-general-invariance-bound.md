@@ -4,7 +4,7 @@ aliases: [S36131]
 kind: theorem
 title: lonely terms have small vanishing faces (NORM-BASED) - if all ratio invariances of a term have dimension at most r, faces of codimension c where the target vanishes have dimension at most 12 sqrt(s log2 2s), s = 2^(c+r+1)(K-1); block-product and Dicke-layer forms
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S0004, S2303, S34250]
@@ -14,7 +14,7 @@ related: [S35820, S35822, S36130, S36132]
 proofs: [attacks/round54-second-layer/11-higher-layers.md]
 referees: [attacks/round54-second-layer/13-referee-11.md]
 superseded_by:
-tags: [uncertainty, norm-based, Fourier, cancellation, structure, third-layer]
+tags: [uncertainty, NORM-BASED, Fourier, cancellation, structure, third-layer]
 lean:
 statement_sha: e37e27197449f72b
 ---
@@ -37,3 +37,4 @@ In optimal decompositions of W products the hypothesis of (a) is "no partner" in
 
 - 2026-11-22 created in round 54 by line 11.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/13-referee-11.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

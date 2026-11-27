@@ -4,7 +4,7 @@ aliases: [S39268]
 kind: question
 title: Q GTG - generic tower growth - is S(W_m (x) C^(2^n)) >= (1+delta) 2^n whenever 2^n < m^(2+eps)? (the generic slice of UTG)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S0300, S0335]
@@ -55,3 +55,4 @@ Restatement checks.
 
 - 2026-11-23 created in round 59 by line 18 (uniformity in Psi).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

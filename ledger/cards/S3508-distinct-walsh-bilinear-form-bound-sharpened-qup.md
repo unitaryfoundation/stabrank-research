@@ -4,8 +4,8 @@ title: Distinct Walsh bilinear-form bound M_distinct <= M and sharpened QUP span
 kind: proposition
 status: refereed
 referees: [attacks/round32-krypton/17-referee-coordinator-review.md, attacks/round36-referee/referee-N97.md]
-priority: high
-tags: [dicke, stabilizer-rank, walsh-hadamard, qup, bilinear-form]
+priority: archived
+tags: [Dicke, stabilizer-rank, walsh-hadamard, qup, bilinear-form]
 uses: [S2324, S3507, S4260]
 related: [S2240, S2241, S2545, S0001]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
@@ -33,3 +33,4 @@ Immediate from `S3507` Claim 3, which proves that for each $l \in \{1, \dots, M\
 - 2026-10-29 refereed Correct by an independent read-only referee pass of the round-32 review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13); every step checked. Remark: immediate from S3507(3)
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N97.md`): Correct. $A_l$ is a disjoint union of the subflats, so $H_u^{\otimes n}D_Bs_l=\sum_\kappa\hat\tau_{l,\kappa}$, and the $\kappa$ factors are global phase times $(-1)^{z\cdot\kappa}$. Counting is then immediate. |
 - 2026-10-31 Names the reduction of a nonzero target; the clause stands in S4260; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

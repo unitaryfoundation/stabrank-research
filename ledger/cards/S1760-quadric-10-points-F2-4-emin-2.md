@@ -4,7 +4,7 @@ aliases: [S1760]
 kind: computation
 title: the 10-point quadric 1_{Lambda_2 u Lambda_3} on F_2^4 has chi = 2, a unique optimal decomposition and e_min = 2 - a third e_min = 2 class missing from S0589
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0100, S0101, S0180, S0181, S0373, S1429]
@@ -35,3 +35,4 @@ On $\mathbb F_2^4$ let $t=\mathbf 1_{\{e_2(x)=1\}}=\mathbf 1_{\Lambda_2\cup\Lamb
 
 - 2026-10-10 created in round 30 by route 08.
 - 2026-10-10 refereed Correct by round 30 route 13 (`attacks/round30-structure/13-referee-08.md`); `uses` gains S0180, S0181 (the hand proof) and drops S0589 (to be deprecated; moved to `related`). Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

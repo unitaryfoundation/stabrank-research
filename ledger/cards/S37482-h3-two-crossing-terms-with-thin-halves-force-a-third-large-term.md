@@ -4,7 +4,7 @@ aliases: [S37482]
 kind: proposition
 title: petal vector h_3 - if exactly two terms of an optimal decomposition cross a half-split of the a-register and each of their halves holds at most one support point, another term has dimension at least three
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S0001, S37060]
@@ -35,3 +35,4 @@ Repairs item (E2) of line 03 of round 56 (`03-canonical-choice.md` §1.4), which
 
 - 2026-11-23 created by referee 07 of round 56 (referee of line 03).
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

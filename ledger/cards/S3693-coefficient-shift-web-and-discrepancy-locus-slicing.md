@@ -4,7 +4,7 @@ aliases: [S3693]
 kind: theorem
 title: Coefficient-shift web and discrepancy-locus layer slicing
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0047, S2240, S2880, S4170]
@@ -49,3 +49,4 @@ Not claimed. Route Thm 4.1(1) takes undirected spanning forests; along an up-ste
 - 2026-10-30 created in round 35 by agent succ-05b, as successor of S3348 part 3 and of the slicing content of S3356.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N30.md`): Minor. Both clauses hold. The last step needs S3783: sealed S0052 has no exceptional set and its threshold fails at this $T_*$. $a_N$ is undefined on the card; read $\lceil\log_2\binom nk\rceil$ (route 30 line 198). |
 - 2026-10-30 $k\ge2$: S4170(3) at $e=e_{\mathrm{sh}}+2$ is the closure N30 asks for; attacks/round36-referee/Y1-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

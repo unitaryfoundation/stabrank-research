@@ -4,7 +4,7 @@ aliases: [S0763]
 kind: lemma
 title: the F2 kernel of the supports counts the nonzero invariant factors of L_V/L_B; real bases have all of them >= 2 and real targets even depth
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100]
@@ -33,3 +33,4 @@ Route file section A, Lemma A.1 and Computed A.0b (`uv run --with numpy python s
 
 - 2026-10-10 created in round 29 by route 08.
 - 2026-10-10 refereed by round 29 route 21 (`attacks/round29-depth/21-referee-08.md` (c)): Correct. Alternative proofs: (a) the number of positive Smith exponents of the support-and-phase matrix over $R$ is $M-\mathrm{rank}_{\mathbb F_2}$ of its reduction mod $\varpi$, which is the support matrix; (b) for real pieces the matrix is integral and its Smith form over $\mathbb Z_{(2)}$ is one over $R$ with $2=-i\varpi^2$, so every exponent is even (stronger than $\ge2$). The lemma concerns the basis-dependent $L_V/L_B$; it describes $L_V/L_S(V)$ only when $L_S(V)=L_B$. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

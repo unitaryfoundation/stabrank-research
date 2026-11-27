@@ -15,7 +15,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S3103, S0001]
 proofs: [attacks/round32-krypton/06-sunflower-w-pullback-and-erdos-rado-on-ov4.md#thm-41]
 referees: []
-tags: [dicke, multi-cell-sunflower, pair-hub, triple-hub, ov4, factor-M-free, erdos-rado, round32]
+tags: [Dicke, multi-cell-sunflower, pair-hub, triple-hub, ov4, factor-M-free, erdos-rado, round32]
 superseded_by: S3707
 statement_sha: c11899b281d793a7
 ---

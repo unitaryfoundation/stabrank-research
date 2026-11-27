@@ -4,7 +4,7 @@ aliases: [S4030]
 kind: theorem
 title: Active-cell Kraft covering law and low-codimension partner on flat-closed cells
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S2621]
@@ -42,3 +42,4 @@ Route 44 Theorem 4.1(3) (S3163) repeats this proof with $\psi_{\mathrm{rel}}(\rh
 
 - 2026-10-30 created in round 35 by agent W3-A as successor of clause 1 of S2622.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. S2621(2) minus two quarter-terms; union bound; averaging; flat-closure gives codim $\ge1$. Case $L=\emptyset$ checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

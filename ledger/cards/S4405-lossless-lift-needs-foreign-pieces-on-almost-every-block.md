@@ -4,7 +4,7 @@ aliases: [S4405]
 kind: theorem
 title: a block of a deep lift with a quiet point in each atom is degenerate, so a lossless lift needs foreign pieces on almost every block
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0662, S1320, S1541, S1680, S3720]
@@ -36,3 +36,4 @@ A local form of [[S4403]]: the sign laws and the fibre argument need only the pi
 - 2026-10-31 created in round 38 by agent P09.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q18.md`): Minor. Sign laws, Walsh inversion, S3720 and the block count all check. One repair: $\vert\sigma_B\vert^2=2^{v(\sigma_B)}$ is not in a sealed clause of S1320; Parseval on the fibre gives it in one line. |
 - 2026-10-31 Partial result on S2283, attacks/round38-prove/P09-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S2280]
 kind: theorem
 title: "2-adic valuation-tower mod-varpi indicator cascade for lifts of deep two-strand chain vectors"
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0001, S0100, S0373, S0662, S0663, S1320, S1540, S1541, S1680, S4254]
@@ -41,3 +41,4 @@ In a general lift in $V$ ([[S1680]]), the non-zero Walsh slices $b_z = \sum_{l \
 
 - 2026-10-14 created in round 30 by route 31.
 - 2026-10-31 Reads slices in the sigma normalisation, as a Pauli image of the ray; this is S4254 clause 2. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S0743]
 kind: proposition
 title: known deep mechanisms die under polynomial enlargement - towers depth 0 at 2^n, sign-chain targets depth <= 2 at dimension M^2/2, A_01 records depth 0 at dimension 4 and 6
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0101, S0741, S0562, S0125, S0940, S0583, S1860]
@@ -40,3 +40,4 @@ Consequence: suppose sign chains do gain depth $2$ per level (routes 02 and 03).
 - 2026-10-10 refereed by round 29 route 10 (fixes applied before first build): `uses` now include the data cards S0125, S0546, S0583, S0589 (S0380 moved to related); Description restricted to chain targets (full $L_V$ open).
 - 2026-10-14 uses updated from S0589 to its replacement [[S1860]].
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N56.md`): Minor. Items 1 to 4 all check. Item 3's proof needs $F^{L-1}$, undefined at $L=0$; repaired with cells $T^0_a$ and $V'=V$, $\dim\le M\le M^2/2$. The sealed $KK'$ form is the route's $K^2$ proof verbatim. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S0378]
 kind: lemma
 title: restriction chain for the sieve tower - chi(t_2^(n0) tensor m) >= chi(u tensor m) >= chi(u' tensor m)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0125]
@@ -36,3 +36,4 @@ Restriction to a flat never increases stabilizer rank (each piece restricts to a
 - 2026-10-06 renumbered from S0364 to S0378 at the merge with origin/main, whose Dicke reduction cards already occupy S0350 to S0373.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 2): restriction monotonicity, the three identifications (checked as vectors by `scripts/r29_25_r01.py`) and extension by zero from $H^m$ re-derived. Description confirmed with independent code: $\chi(u'^{\otimes2})=3$ (no rank-2 decomposition on 4 qubits; Cor 2.3 identity checked), $u$ has $15$ optimal spans and $t_2$ at $n_0=5$ has $36$, all rigid. Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Correct. Each link re-derived: restriction to $x_5=\dots=0$, odd hyperplane bijection with extension by zero, $y_1=0$. $\chi(t_2)\le2$ is S0125. General clause is restriction to a product flat. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

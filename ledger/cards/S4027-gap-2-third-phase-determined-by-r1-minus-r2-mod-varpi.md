@@ -4,7 +4,7 @@ aliases: [S4027]
 kind: theorem
 title: Gap 2 on a deep 3-cell - the third phase class is decided by r_1 minus r_2 modulo varpi
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S2342, S4080]
@@ -43,3 +43,4 @@ Proof: reduce the cell congruence modulo $\varpi^4$, which is available because 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S2641 clause 2.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: gap 2 phase, S4080(3).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R13.md`): Correct. Reduction modulo $\varpi^4$ gives $\rho=1$ and $\sigma-i\equiv\varpi(r_1+r_2)\pmod{\varpi^2}$; both bullets and both valuation claims follow; checked on explicit coefficient triples. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1482]
 kind: proposition
 title: deg of 1_{|x| = r mod 3} is the largest k <= n with k != -r mod 3; full-support decompositions of MOD_3 need M log2 M >= n - 1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S1340, S1481]
@@ -33,3 +33,4 @@ statement_sha: fea010a446c716ce
 
 - 2026-10-10 created in round 29 by route 44.
 - 2026-10-10 refereed Correct by round 29 route 45 (`attacks/round29-depth/45-referee-44.md` section S1482): Lucas reduction, the $\mathbb F_4$ parity argument ($r_3\equiv2e+o\equiv-k$) and the majority coefficient $a_{2^m}$ re-derived; brute force from full truth tables (no Lucas) for $2\le n\le20$, `scripts/r29_45_symdeg.py 20`, 0 mismatches. (b): $\kappa=0$ so $D\ge n-1$ by S1481; Cramer on a nonsingular $M\times M$ minor, $v_\pi(\det)\le2\log_2|\det|\le M\log_2M$ (Hadamard, unit-modulus entries) gives $D\le M\log_2M$; this is the Hadamard clause of [[S0103]] for one basis, re-derived directly. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

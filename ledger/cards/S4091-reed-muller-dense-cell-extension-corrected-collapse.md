@@ -14,7 +14,7 @@ related: [S2421, S0420, S0425, S2107, S2108, S2143, S2144, S2161, S2162, S2220, 
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#thm-21, attacks/round36-referee/referee-N02.md]
 referees: [attacks/round36-referee/referee-N25.md]
 superseded_by:
-tags: [dicke, reed-muller, venn-cell, punctured-cell, single-flat, smith-exponent, successor]
+tags: [Dicke, reed-muller, venn-cell, punctured-cell, single-flat, smith-exponent, successor]
 lean:
 statement_sha: 931cb9778c0d4adc
 ---

@@ -4,7 +4,7 @@ aliases: [S41040]
 kind: proposition
 title: staircase dense-junk barrier (corrects S40960) - near-optimal linearly independent decompositions of W_m and W_a (x) W_b (x) Phi_0 violate constant-floor BJ, SC(eta), and sparse-cover dense-junk with no log blowup (partly NORM-BASED in (c))
 status: proved
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0301, S0314, S36780, S37385, S40800, S40841]
@@ -47,3 +47,4 @@ Parts (a)–(b) are non-NORM-BASED; part (c) is NORM-BASED solely via [[S37385]]
 ## History
 
 - 2026-11-25 created in round 62 by referee 17 as corrected replacement for [[S40960]].
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

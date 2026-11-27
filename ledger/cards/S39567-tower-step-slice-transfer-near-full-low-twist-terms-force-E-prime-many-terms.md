@@ -4,7 +4,7 @@ aliases: [S39567]
 kind: theorem
 title: tower-step slice transfer - if every term meeting a stabilizer bra b has (m - n_t) + r_t <= tau, a decomposition of W_m (x) Psi has at least E'(floor(m - 1 - log2 m), tau) terms; twists r_t are what block the AND case at a stall
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S38330, S39220, S39561]
@@ -41,3 +41,4 @@ Consequences.
 
 - 2026-11-23 created in round 60 by line 05.
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/10-referee-05.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

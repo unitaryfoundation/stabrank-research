@@ -4,7 +4,7 @@ aliases: [S4157]
 kind: computation
 title: Script checks of sunflower protrusion, reconstruction multiplicities, hyperplane immunity and Z4 phase laws at k = 3 and k = 5
 status: proved
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: []
@@ -14,7 +14,7 @@ related: [S2845, S2840, S2841, S4150, S4151, S4156]
 proofs: [scripts/r31_28_sunflower_protrusion_check.py, attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#sec-6, attacks/round36-referee/referee-N12.md]
 referees: []
 superseded_by:
-tags: [round36, dicke, computation, sunflower, codimension-1-immunity, z4-phase-law]
+tags: [round36, Dicke, computation, sunflower, codimension-1-immunity, z4-phase-law]
 lean:
 statement_sha: 59c829ceaadc57dd
 ---
@@ -44,3 +44,4 @@ Script read in round 36 by referee N12 and agent Z8, and not re-run in that roun
 
 - 2026-10-30 created in round 36 by agent Z8 as the corrected form of S2845.
 - 2026-10-30 Created as corrected S2845: states what the script asserts; attacks/round36-referee/Z8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

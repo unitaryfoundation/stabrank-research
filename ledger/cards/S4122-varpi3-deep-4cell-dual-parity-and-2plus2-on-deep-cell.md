@@ -4,7 +4,7 @@ aliases: [S4122]
 kind: theorem
 title: Modulo-varpi^3 deep 4-cell classification with dual parity laws and 2+2 lower-pair lock on the deep cell
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2240, S2342, S2680]
@@ -54,3 +54,4 @@ Every live user of the old (3b) reads it on the deep cell $\Omega_T^\circ$.
 - 2026-10-30 created in round 36 by agent Z5, successor of S2683.
 - 2026-10-30 Created in round 36 as successor of S2683, with clause (3b) on the deep cell; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N34.md`): Correct. Each clause recomputed from S2240(1), S2680(1) and the expansion of $\mu_4$ mod $\varpi^3$. Clause (3b) on the deep cell is proved in Z5-note and I recheck it. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

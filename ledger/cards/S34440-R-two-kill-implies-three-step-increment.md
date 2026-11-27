@@ -4,7 +4,7 @@ aliases: [S34440]
 kind: theorem
 title: reduction - the two-kill statement TK implies Q5 (tau_3(l) >= tau_3(l-3) + 5 for all l >= 3)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S34430, S34433]
@@ -35,3 +35,4 @@ Fix $\ell\ge3$. If $\tau_3(\ell)=\tau_3(\ell-1)+2$, then $\tau_3(\ell)-\tau_3(\e
 
 - 2026-11-22 created in round 52 by line 58.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/64-referee-58.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

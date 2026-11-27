@@ -4,7 +4,7 @@ aliases: [S1765]
 kind: question
 title: is every rank-attaining span of every union of layers of depth <= 2, and does e_min(t_S) = 2 force a unique (hence S_n-invariant) rank-attaining span
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S0004, S0100]
@@ -31,3 +31,4 @@ Let $t_S=\sum_{j\in S}\mathbf 1_{\Lambda_j}$ on $\mathbb F_2^n$. (a) Is $e^{\min
 ## History
 
 - 2026-10-10 created in round 30 by route 08.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

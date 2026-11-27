@@ -4,7 +4,7 @@ aliases: [S35312]
 kind: proposition
 title: the star ladder - layer-k star numbers P_k(m) satisfy P_0(m) = m - 3, P_(k-1)(m-1) <= P_k(m) <= sum_p P_(k-1)(m-p) <= binom(m-3,k+1), chi(D^m_k) <= 2 P_k(m) + 2, and P_1(m) = m - 4 for m <= 7
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S34132, S34734]
@@ -41,3 +41,4 @@ Readings. Lower bounds climb: $P(n)\ge P_2(n-1)\ge P_1(n-2)\ge n-6$. So the weak
 
 - 2026-11-22 created in round 53 by line 03.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); cites cards not adopted: S35311; refereed by attacks/round53-pg/07-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S36470]
 kind: lemma
 title: double stars - the pair-faces of a maximal term served by one cut partner all meet a fixed 2-set; a star in the cut case, 2-element vertex covers of a quadratic monomial graph in the phase case
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S36092]
@@ -35,3 +35,4 @@ Checks the coordinator's sketch of round 55 (true). Cut case: a flat containing 
 
 - 2026-11-22 created in round 55 by line 01.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/06-referee-01.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

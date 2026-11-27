@@ -4,7 +4,7 @@ aliases: [S4240]
 kind: theorem
 title: truncated cell closure with exponent 5 at mu = 4 - intersections of at most mu deep pieces plus H_mu give n-free dimension M + |H_mu| + mu binom(|W|, <= mu)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0100, S0101, S0420, S0425, S0710, S0741, S0820, S0821, S2100, S2101]
@@ -48,3 +48,4 @@ Proof. Up to $r\le e_\mu$ this is route 22 Theorem 2.1 and Corollary 2.2: Moebiu
 - 2026-10-31 created in round 36 by agent Y8 as successor of S2102.
 - 2026-10-31 Created as successor of S2102: exponent 5 at $\mu=4$, sealed 4 kept when no non-flat $|T|=4$ cell is realised; attacks/round36-referee/Y8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N115.md`): Correct. Route 22 Theorem 2.1 and Corollary 2.2 re-derived; $e_\mu\le e_*(\mu)$ from S2100(ii), S0420, bordering; clean case from S0425; $\chi_R$ via S0101. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

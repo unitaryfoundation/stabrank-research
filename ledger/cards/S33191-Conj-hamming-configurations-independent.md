@@ -4,7 +4,7 @@ aliases: [S33191]
 kind: conjecture
 title: Hamming configurations, corrected - for all large n some optimal decomposition of delta_{n,2} has four terms with commuting Lagrangian elements whose independent X-parts restrict to a Hamming code on seven qubits
 status: stated
-priority: high
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004]
@@ -33,3 +33,4 @@ Corrects [[S33096]], whose condition ("every nonzero $u$ in the span") allows $u
 
 - 2026-11-21 created in round 52 (wave 2) by referee line 21 as the corrected form of [[S33096]] (proposed: `superseded_by: S33191` on S33096).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

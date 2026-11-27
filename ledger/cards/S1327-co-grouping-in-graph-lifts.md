@@ -4,7 +4,7 @@ aliases: [S1327]
 kind: lemma
 title: co-grouping - in a graph lift the deepest pieces at a point share a slice in even numbers; a multiplicity-2 deep pair travels together on a flat
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0144, S1320, S1321]
@@ -35,3 +35,4 @@ A graph lift distributes the pieces of $c$ over the ancilla slices along affine 
 
 - 2026-10-10 created in round 29 by route 36.
 - 2026-10-10 refereed Correct after fixes by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 4): parity at $(x,y)$ via [[S0144]], the pair consequence and the flat $E_{ll'}$ re-derived. Statement fixed before first build: old "with $\Lambda_l:A_l\to\mathbb F_2^k$ affine and $\epsilon_l(x)=\varphi(\Lambda_l(x))^{-1}$", new "with $\Lambda_l:A_l\to\mathbb F_2^k$ affine, $\Lambda_l(A_l)\subseteq\mathrm{supp}\,\varphi$, and $\epsilon_l(x)=\varphi(\Lambda_l(x))^{-1}$" (the inverse needs it). Description: relation to unit-scalar lifts noted. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

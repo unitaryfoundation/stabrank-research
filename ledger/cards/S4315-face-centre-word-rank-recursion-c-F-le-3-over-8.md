@@ -4,7 +4,7 @@ aliases: [S4315]
 kind: theorem
 title: Bevins 2026 - word-rank recursion R_(k+4) <= 8 R_k for the face-centre dictionary, hence c_F <= 3/8
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round37-referee
 uses: [S3600, S3611, S3613]
@@ -43,3 +43,4 @@ Proof (R27 notes). $a,b,c$ are stabilizer states, and $v=\frac{i}{(1+\sqrt3)(1+i
 - 2026-10-31 created in round 37 by agent Y15 as the corrected form of S3612.
 - 2026-10-31 Created as corrected form of S3612: word-rank recursion, $c_F\le3/8$, S3613 now in uses; attacks/round37-referee/Y15-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R37.md`): Minor. Every identity rechecked by hand, including all 32 monomials. The substitution step needs $L(V)=\{a,b,c\}$, which no pointer shows; three-line proof in the notes. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

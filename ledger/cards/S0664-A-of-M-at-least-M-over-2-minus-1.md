@@ -4,7 +4,7 @@ aliases: [S0664]
 kind: theorem
 title: A(M) >= 2 floor((M-2)/4) + 2 >= M/2 - 1, so A(14) >= 8 > 2 log2 14 and the log law S0426 is false
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0392, S0421, S0422, S0663, S0662]
@@ -36,3 +36,4 @@ Two-strand chains ([[S0663]], $L\ge1$) give $A(4L+2)\ge2L+2$ for $M\ge6$; for $2
 - 2026-10-10 refereed Correct by round 29 route 12 (independent enumeration scripts/r29_12_verify.py; fixes applied before first build): S0421 added to uses for $M\le5$.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N54.md`): Correct. $L=\lfloor(M-2)/4\rfloor$ with S0663, S0422 for $M\ge6$; $A(2)\ge2$ for $M\le5$; $g(M)\ge(M-1)/2$; $8>7.61$. Explicit S0662 instance verified for every $L$. |
 - 2026-10-31 Per attacks/round36-referee/referee-N54.md, the explicit instance gives a non-degenerate chain at each $L$; S0663 is only universally quantified.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

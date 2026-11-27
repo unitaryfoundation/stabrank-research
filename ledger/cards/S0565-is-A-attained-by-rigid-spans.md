@@ -4,7 +4,7 @@ aliases: [S0565]
 kind: question
 title: Question - is A(M) attained by rigid spans, A_rig(M) = A(M)? (would make S0131 imply S0426)
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0120, S0392]
@@ -31,3 +31,4 @@ Every record value known is attained by a rigid span ($A(2)=A(3)=2$, $A(4)\ge4$ 
 ## History
 
 - 2026-10-06 created in round 28 by route 02.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

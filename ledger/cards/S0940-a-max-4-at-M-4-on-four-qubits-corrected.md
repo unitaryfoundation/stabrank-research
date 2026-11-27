@@ -4,7 +4,7 @@ aliases: [S0940]
 kind: computation
 title: a_max = 4 at M = 4 on 4 qubits (corrected) - the rigid real family V4 attains the lower bound A(4) >= 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0101, S0124, S0392]
@@ -38,3 +38,4 @@ Status: `proved`, not refereed. The independent recomputation in `scripts/r29_17
 
 - 2026-10-10 created in round 29 route 17 as the corrected replacement of S0546.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 4), a second agent as the card requests. Own enumeration of the $36720$ four-qubit rays (`scripts/r29_25_lib.py`, code independent of `r29_17_v4.py`): cells $[5,3,3,5]$, none a flat, only $\mathbb F_2^4$ is a flat union of cells, exactly $4$ cell-constant rays, own determinantal divisors $[0,2,2,4]$ (`scripts/r29_25_amax.py`). Tensor clause from [[S0124]] (refereed); beam clause read from the round-28 log (maxima $4$ at $M=4,5,6$), not re-run. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

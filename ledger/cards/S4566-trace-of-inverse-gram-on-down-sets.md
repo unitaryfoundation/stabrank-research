@@ -4,7 +4,7 @@ aliases: [S4566]
 kind: proposition
 title: Exact trace of the inverse Gram matrix on down-sets of product phases, giving lambda_min at least s^(-log2(1+gamma))
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: []
@@ -37,3 +37,4 @@ The conditioning companion of S4464, which gives the peak. In the setting of the
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U06.md`): Correct. $\bar AGA^T=I$ gives $\mathrm{tr}\,G^{-1}=\lVert A\rVert_F^2=\sum_U\prod_{i\in U}\gamma_i$. Count: $\Delta_1\subseteq\Delta_0$, $\psi(1)=0$, $\psi'\ge0$, $\beta\ge1$. Checked at $m=1$, star, tower. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

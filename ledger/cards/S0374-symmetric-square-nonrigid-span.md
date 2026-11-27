@@ -4,7 +4,7 @@ aliases: [S0374]
 kind: lemma
 title: symmetric square - a vector in a non-rigid 2-dim stabilizer span has chi(psi tensor psi) at most 3
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0001, S0122]
@@ -36,3 +36,4 @@ The $M=2$ shadow of the QPG mechanism for $T$ ([[S0006]]: $T$ lies in a $6$-ray 
 - 2026-10-06 renumbered from S0360 to S0374 at the merge with origin/main, whose Dicke reduction cards already occupy S0350 to S0373.
 - 2026-10-10 refereed Correct by round 29 route 25 (`attacks/round29-depth/25-referee-wave.md` Section 2): normalisation $g_1=g_2+g_3$ by rescaling, coefficient-matrix identity and the $m$-fold bound re-derived; numerically the identity holds in all 91 non-rigid spans among 400 random pairs of 3-qubit rays (`scripts/r29_25_rigid.py 400 7`, ray counts `{2: 309, 3: 80, 6: 11}`). Status set to refereed.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N57.md`): Correct. Identity checked as $2\times2$ coefficient matrices; the $m$-fold bound is pairing plus $\chi(\psi)\le2$; S0122 supplies the third ray of a non-rigid span. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

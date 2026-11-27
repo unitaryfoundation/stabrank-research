@@ -4,7 +4,7 @@ aliases: [S36514]
 kind: proposition
 title: hyperplane pairs and split reduction - same-support two-term paddings are hyperplane pairs, restriction keeps or collapses them, and every decomposition rewrites without growing into one whose only hyperplane pairs are disjoint halves
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S34250, S35821]
@@ -35,3 +35,4 @@ Normal form against cheap paddings. Cut pairs by a hyperplane, carving pairs ([[
 
 - 2026-11-22 created in round 55 by line 02.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/08-referee-02.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

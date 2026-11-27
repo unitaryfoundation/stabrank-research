@@ -4,7 +4,7 @@ aliases: [S4212]
 kind: proposition
 title: carry recursion for every t, carry shadows for integral t with the top carry apart; minimality is that every carry is rank-attaining in its class
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0041, S0060, S0141, S0164]
@@ -52,3 +52,4 @@ Minimality in sub-sum form, applied to the valuation filtration. It converts the
 - 2026-10-31 created in round 36 by agent Y5 as the successor of S0165.
 - 2026-10-31 Successor of S0165: shadows for integral $t$ below the top carry, top-carry identity added, part (2) kept; attacks/round36-referee/Y5-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N112.md`): Correct. Recursion by splitting $W_j$; integrality from $\varpi^et-\sum_{v(g_l)>j}g_ls_l\in\varpi^{j+1}R^{2^n}$; top-carry identity direct; (2) is S0141 plus scaling, telescoping from $\chi(0)=0$, $J_0\ne\emptyset$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

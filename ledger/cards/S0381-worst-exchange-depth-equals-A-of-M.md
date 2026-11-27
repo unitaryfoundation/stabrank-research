@@ -4,7 +4,7 @@ aliases: [S0381]
 kind: theorem
 title: worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0100, S0101, S0380, S0392, S4180]
@@ -37,3 +37,4 @@ Refereed 2026-10-06 by two independent referees (round 27, `attacks/round27-gene
 - 2026-10-06 refereed Correct by referees A and B of round 27; status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N67.md`): Correct. Both inequalities and the "more precisely" clause re-derived. $u$ clears denominators, S4180 gives $e^{\min}\le a_{\max}$, and S0380 is applied only to the integral vector $ut_0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

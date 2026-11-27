@@ -5,7 +5,7 @@ title: Codimension-1 Hyperplane Peeling into Deeper Overlaps and Sharpened Downw
 kind: theorem
 status: refuted
 priority: high
-tags: [round-31, wave-3, codim1-peeling, downward-induction, multi-overlap, layer-cell-hull, grassmannian-slicing]
+tags: [round31, wave3, codim1-peeling, downward-induction, multi-overlap, layer-cell-hull, grassmannian-slicing]
 uses: [S0001, S0004, S0052, S0065, S2240, S2422, S2760, S2761, S2780, S2781, S2782, S2783, S2784, S2801, S2821, S2842, S3200, S3201, S3202, S3203]
 related: [S0045, S0622, S2149, S3205, S3206]
 proofs: [attacks/round31-argon/46-point-anchored-grassmannian-ov4-elimination.md]

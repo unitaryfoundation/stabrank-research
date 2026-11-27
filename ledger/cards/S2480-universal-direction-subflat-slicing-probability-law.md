@@ -4,7 +4,7 @@ aliases: [S2480]
 kind: lemma
 title: Universal direction subflat-slicing probability law and Kraft subcritical threshold
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0100, S2100]
@@ -41,3 +41,4 @@ Establishes the exact coset-avoidance probability law for slicing an unpunctured
 
 - 2026-10-22: Created in Round 31 (Branch `argon`) by Agent 10.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R03.md`): Minor. Clauses 1-2 correct. Route gets clause 3 for one variable at a time; sealed text wants one $W$ for both. Repair: $X(W)=\sum_l|W\cap B_l|$ dominates both and has mean $<K$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

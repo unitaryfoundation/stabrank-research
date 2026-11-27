@@ -14,7 +14,7 @@ related: [S3160, S3164]
 proofs: []
 referees: []
 superseded_by:
-tags: [round35, dicke, phantom-cluster, effective-rank, definition]
+tags: [round35, Dicke, phantom-cluster, effective-rank, definition]
 lean:
 statement_sha: 2a1757ed4d85272e
 ---

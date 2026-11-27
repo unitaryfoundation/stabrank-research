@@ -4,7 +4,7 @@ aliases: [S0727]
 kind: question
 title: is e_min(1_{Lambda_k}) <= 2 for every layer, and is it ever 1
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100]
@@ -33,3 +33,4 @@ At every cell where $\chi(D^n_k)$ is known exactly ($n\le8$) the value is $0$ ($
 
 - 2026-10-10 created in round 29 by route 06.
 - 2026-10-10 round 29 route 08 (referee route 21): [[S0763]](c) shows that a span with a real lattice-maximal basis has only even nonzero exponents, so the value $1$ needs a rank-attaining span with no real lattice-maximal basis; every known layer span is real. At $(7,2)$ a rank-$5$ decomposition would have depth $\ge3$ ([[S1180]], [[S1181]]), the first layer cell with exchange depth above $2$.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

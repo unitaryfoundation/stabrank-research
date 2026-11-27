@@ -4,7 +4,7 @@ aliases: [S37024]
 kind: theorem
 title: Conj ULL - in every zero-sum free decomposition of a vector vanishing where a block has weight at least 2, every term u has a term at Lagrangian distance in [r,Cr] for every r at least A Lambda(K) within the block-projection budget
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S36780, S36660, S37302]
@@ -35,3 +35,4 @@ A single-scale, single-centre law. Proved part (S37020(a)): it holds with $C=7$ 
 
 - 2026-11-22 created in round 55 by line 17.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved in round 56 by S37302 (frame change S37300), C=7, A=4; S37261 gives C=2; kind changed from conjecture to theorem.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

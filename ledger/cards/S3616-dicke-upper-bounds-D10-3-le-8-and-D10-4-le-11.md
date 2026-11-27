@@ -4,7 +4,7 @@ aliases: [S3616]
 kind: computation
 title: chi(D^10_3) <= 8 and chi(D^10_4) <= 11 by exactly verified witnesses (improving S0370's 11 and 13)
 status: proved
-priority: normal
+priority: archived
 created: 2026-10-27
 date: 2026-10-27
 round: attacks/dicke-program
@@ -34,3 +34,4 @@ attacks/dicke-program/pipelines/results/witnesses/d9/VERIFY_2026-10-27.log (13 r
 ## History
 
 - 2026-10-27 created by the coordinator while summarising the d9 folder (branch radon).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

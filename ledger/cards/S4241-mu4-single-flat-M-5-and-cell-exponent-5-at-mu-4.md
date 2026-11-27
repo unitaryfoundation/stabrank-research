@@ -4,7 +4,7 @@ aliases: [S4241]
 kind: theorem
 title: Exact resolution of mu_4 single-flat M = 5 - a_max <= 4 - and the cell-closure basis exponent at mu <= 5, with 5 at mu = 4
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0100, S0420, S0710, S2100, S2101, S2160]
@@ -50,3 +50,4 @@ Proof. First display: route 25 Lemma 1.3, Theorem 1.4, Lemma 1.6, Theorem 1.5, T
 - 2026-10-31 Created as successor of S2161: first display and $\mu_B=5$ verbatim, exponent 5 in $L_{B^{\rm cell}}$ at $\mu_B=4$; attacks/round36-referee/Y8-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N115.md`): Correct. Dual reduction, Lemma 1.6, $\beta$ argument and scripts sound; Consequence re-derived at each $\mu_B$. Computation outputs quoted, not re-run. |
 - 2026-10-31 Coordinator reran the four `scripts/r30_25_*` and `scripts/r30_28_check_M5_30.py` checks: 30 survivors at $e=5$, and across them 966 rank-5 subsets with maximum exponent 2, 150 realisable with maximum 0. Results are in `attacks/round36-referee/README.md`.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

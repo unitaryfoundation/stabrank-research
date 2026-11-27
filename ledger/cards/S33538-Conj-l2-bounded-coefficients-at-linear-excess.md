@@ -14,7 +14,7 @@ related: [S33122, S33536, S33537, S33531, S33127]
 proofs: []
 referees: []
 superseded_by:
-tags: [W-state, stability, norm-based, open]
+tags: [W-state, stability, NORM-BASED, open]
 lean:
 statement_sha: bdd3acbd17a784fa
 ---

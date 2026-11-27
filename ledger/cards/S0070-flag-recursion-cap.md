@@ -4,6 +4,7 @@ aliases: [S0070]
 kind: proposition
 title: flag recursion with mass-based section bounds is capped at alpha >= 2 (route 57)
 status: refereed
+priority: archived
 date: 2026-09-28
 round: attacks/round23-capture
 uses: [S0041]
@@ -29,3 +30,4 @@ Barriers for Target 4.2 ([[S0071]]); the best exponent there stayed $\alpha(\gam
 
 - 2026-10-02 card created (backfill of round 23).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R22.md`): Correct. Cone divisibility, sections $\ge\lvert Q\rvert/4$, cover bound, flag cap, random $L$-rich sets and the GV+RM competitor all rederived with constants. Routes 49, 55 are pruned; the recursion rederives in one line. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

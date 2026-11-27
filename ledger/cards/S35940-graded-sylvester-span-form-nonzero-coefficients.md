@@ -4,7 +4,7 @@ aliases: [S35940]
 kind: lemma
 title: graded Sylvester, span form of S33090 - for a decomposition with all coefficients nonzero, sum of the Schmidt ranks of the terms is at least dim U_A + dim U_B - Schmidt rank of the target
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S33090]
@@ -37,3 +37,4 @@ This is the first step of the proof of the refereed [[S33090]]; S33090 then uses
 
 - 2026-11-22 created in round 54 by the referee of line 04 (file 05), correcting the proposed card S35904, which should not be adopted.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

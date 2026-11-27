@@ -4,7 +4,7 @@ aliases: [S33373]
 kind: theorem
 title: cap on L-bra counting - no weighting of stabilizer bras on the odd space kills every 2^j-dimensional code with probability 1/(2^(j+1)+1); certified slope below 1/2 + 2^(-j-2) in every Schmidt-rank class, for every a
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0326, S33371]
@@ -33,3 +33,4 @@ Route file Section 1.5 (Proposition C). Proof: average over a Clifford-random co
 
 - 2026-11-21 created in round 52 (wave 2b) by line 18.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/26-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

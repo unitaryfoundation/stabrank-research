@@ -4,7 +4,7 @@ aliases: [S2183]
 kind: theorem
 title: Norm-Nonincreasing Block-Twist Exclusion and Deep-Atom Fibre Obstruction for Two-Strand Chains
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-14
 round: attacks/round30-structure
 uses: [S0144, S0662, S0663, S0921, S1680, S1683, S0373, S4181, S4254]
@@ -50,3 +50,4 @@ Proved in `attacks/round30-structure/26-general-lossless-lifts.md` (Theorem 4.1,
 - 2026-10-31 Per attacks/round36-referee/referee-N68.md, fibres of stabilizer states need S0373 and pair depth needs S4181; S0381 and S1545 are never invoked, and S0165 is left to the repair agents.
 - 2026-10-31 Edge S0165 dropped: never invoked, as referee N68 records; the citation of S0165(1) is a wrong label; see attacks/round36-referee/Y5-report.md.
 - 2026-10-31 The parenthesis on support-preserving lifts needs only the shift map, kept in S4254. Verdict Gap stands; no one-line repair, so no successor. attacks/round36-referee/Y9-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

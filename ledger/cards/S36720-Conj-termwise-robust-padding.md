@@ -4,7 +4,7 @@ aliases: [S36720]
 kind: conjecture
 title: termwise robust padding - every split-reduced decomposition of W_a (x) W_b refines termwise, at most C pieces per term, so that after a q-random restriction and any split reduction no term of dimension at least C log2(2K/eta) is R5-free on its support, with probability above 1 - eta
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0004, S36514]
@@ -37,3 +37,4 @@ Use (proved in the referee file): if S36720 holds and every split-reduced decomp
 
 - 2026-11-22 created in round 55 by the referee of line 02 (file 08), replacing S36515. If adopted, set `superseded_by: S36720` on S36515.
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

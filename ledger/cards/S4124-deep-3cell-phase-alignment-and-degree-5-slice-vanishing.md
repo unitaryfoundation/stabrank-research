@@ -4,7 +4,7 @@ aliases: [S4124]
 kind: theorem
 title: Phase alignment on flats inside deep 3-cells and degree-5 Reed-Muller slice vanishing
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0041, S2240, S2342, S4171]
@@ -54,3 +54,4 @@ Clause 1 needs only S2240(1) and $e_1 \ge e_{\mathrm{sh}} + 2$, and holds at all
 - 2026-10-30 Created in round 36 as successor of S2800, in the route setting with target the layer indicator; attacks/round36-referee/Z5-report.md.
 - 2026-10-30 The layer-section bound is Lemma 2.1, S4171(1); attacks/round36-referee/Y1-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R32.md`): Correct. Mod $\varpi^2$ reduction gives $b$, the identity $i^{\lambda'-\lambda}=i^s(-1)^{s\lambda}$ the ratios, degrees $2+1+2$ give $5$, S4171(1) the slice bound. Numerics $D_3(14)=470$, $D_5(20)=21700$ checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

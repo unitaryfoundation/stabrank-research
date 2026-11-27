@@ -3,8 +3,8 @@ id: S3516
 title: Exact k=3 graphical Walsh-Dicke polynomial and mod-16 cubic universality
 kind: proposition
 status: refereed
-priority: normal
-tags: [dicke, k3, walsh-hadamard, 2-adic, graph-theory]
+priority: archived
+tags: [Dicke, k3, walsh-hadamard, 2-adic, graph-theory]
 uses: [S3502, S3500]
 related: [S2302, S2323, S3503, S0001, S4284]
 proofs: [attacks/round32-krypton/13-diagonal-clifford-walsh-dicke-attack.md]
@@ -31,3 +31,4 @@ Specialize `S3502` to $k = 3$ and $B \in \mathrm{Alt}_n(\mathbb{F}_2)$, where $i
 - 2026-10-29 round-32 referee review (`attacks/round32-krypton/17-referee-coordinator-review.md`, section 3, Route 13, Agent 13): verdict Minor: cubic coefficient verified; $N^{\mathrm{odd}}_B(j,l)$ undefined in the card Status unchanged.
 - 2026-10-31 Round 36: the proof specializes S3502 only; S3501 served only for $\mathrm{Alt}_n$, which S3500 defines; edge moved to S3500; attacks/round36-referee/Y12-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Minor. Formula, $C_{B,\{j,l\}}$ and mod-16 clause follow from S3502. $N^{\mathrm{odd}}_B$ is undefined in the sealed text and the gloss "wedges" is loose (a wedge has even parity); one-line definition repairs it. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

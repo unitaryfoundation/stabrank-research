@@ -5,7 +5,7 @@ slug: deep-4cell-parity-fibre-cap-and-2plus1plus1-extinction
 kind: theorem
 title: Parity-fibre cap <= 4 on all deep 4-cells and delta >= 3 extinction of coherent (2+1+1) 4-cells
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -52,3 +52,4 @@ Proved in `attacks/round31-argon/33-zero-crosstalk-4cell-extension-k5-k7.md` (Se
 - 2026-10-30 attacks/round35-repair/W3-A-report.md: the sealed S2344(1) is the even-leader law, which stands and is S2400(1), already in uses.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: the step in clause 3 forcing $\tau_{l_2}=-\tau_{l_1}$ is the profile S4080(0).
 - 2026-10-30 Round 36: needs S2683 (2) and (3b) on the deep cell, which stand; re-pointed to S4122; attacks/round36-referee/Z5-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

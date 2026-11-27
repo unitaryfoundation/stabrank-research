@@ -7,7 +7,7 @@ referees: []
 priority: normal
 date: 2026-10-26
 round: attacks/round32-krypton
-tags: [dicke, computation, verification, ambient-subflat, zero-crosstalk, 4-cells, k7, k9]
+tags: [Dicke, computation, verification, ambient-subflat, zero-crosstalk, 4-cells, k7, k-9]
 uses: [S3260, S3261, S3262, S3263, S3264, S3265, S3268, S3271, S3275, S3276, S3277]
 related: [S0622, S2107, S3103, S3273]
 proofs: [attacks/round32-krypton/01-ambient-subflat-zero-crosstalk-4cells-k7.md, scripts/r32_01_ambient_subflat_4cell_verify.py]

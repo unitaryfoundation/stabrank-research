@@ -4,7 +4,7 @@ aliases: [S34763]
 kind: proposition
 title: cleaning cost - any r-term covering family of D^n_3 has cleaning cost chi(D^n_3) +- r (Hamming large sets cost chi +- (n-2)); in a block-sieve scheme the cleaners active on a block B number >= chi(D^|B|_3) - 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S34132]
@@ -41,3 +41,4 @@ Reading: in a block-sieve scheme the junk is a sum of pieces on subcubes that pa
 
 - 2026-11-22 created in round 52 by line 69.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/73-referee-69.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -14,7 +14,7 @@ related: [S40760, S40761, S40881, S40884]
 proofs: [attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md]
 referees: [attacks/round62-dicke-beyond-32-25/16-referee-13.md]
 superseded_by:
-tags: [block-elimination, multi-cluster, symplectic, non-abelian, extent, Sinha-Lovitz, NORM-BASED, round62]
+tags: [block-elimination, multi-cluster, symplectic, non-abelian, extent, sinha-lovitz, NORM-BASED, round62]
 lean:
 statement_sha: 26712255fc949bf1
 ---

@@ -4,7 +4,7 @@ aliases: [S4441]
 kind: question
 title: Q - does the logarithmic depth bound of S4412 survive mixed footprints, without hypothesis NM
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S4412]
@@ -34,3 +34,4 @@ S4412 proves the bound when no child footprint meets pieces with different cell 
 ## History
 
 - 2026-10-31 created in round 38 by the coordinator, on referee Q19's advice, when S2510 was deprecated.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

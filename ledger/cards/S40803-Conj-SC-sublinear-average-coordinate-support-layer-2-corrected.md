@@ -4,7 +4,7 @@ aliases: [S40803]
 kind: conjecture
 title: Conj SC(eta) (corrects S40690) - sublinear average block-A coordinate support at layer 2 for eta in (0, 1) - some optimal decomposition of W_a (x) W_m has mean |C(pi_A(V_w))| <= a^(1 - eta)
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S36780]
@@ -51,3 +51,4 @@ Corrected replacement for [[S40690]], restricting the parameter range from $\eta
 ## History
 
 - 2026-11-25 created in round 62 by referee 11 as corrected replacement for S40690.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

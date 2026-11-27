@@ -4,7 +4,7 @@ aliases: [S1064]
 kind: lemma
 title: real targets - conjugate rank-attaining spans have equal e_min; a real decomposition with at most 2M terms and depth at most e+2 always exists
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100]
@@ -33,3 +33,4 @@ Let $t\in\mathbb Q(i)^{2^n}$ be real-valued. (1) If $V$ is a rank-attaining span
 
 - 2026-10-10 created in round 29 by route 23.
 - 2026-10-10 refereed Correct after fixes by round 29 route 30 (`attacks/round29-depth/30-referee-23.md` Section 5): (1) and the factor $2$ in (2) re-derived (normal form $c\,i^{\ell}(-1)^q\mathbf 1_A$ checked); the $+2$ is correct but not sharp, the depth loss is at most $1$ and zero for even $e$ (added to the Description; Statement unchanged). Note for the build: S0763, S0764 in `related` and the Description are not yet in the ledger. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

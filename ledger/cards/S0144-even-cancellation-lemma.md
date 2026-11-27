@@ -4,7 +4,7 @@ aliases: [S0144]
 kind: lemma
 title: even cancellation: the number of pieces at the minimal valuation of a point is even
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041]
@@ -35,3 +35,4 @@ Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §7: 
 - 2026-10-02 created and proved in round 25 by agent 03.
 - 2026-10-05 refereed Correct by round 26 route 05 (attacks/round26-towers/05-referee-r25-03.md).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N36.md`): Correct. Residue field $\mathbb F_2$: a sum of units is $0$ mod $\varpi$ iff their number is even. The hypothesis excludes the empty case. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

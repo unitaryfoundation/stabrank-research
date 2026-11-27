@@ -4,7 +4,7 @@ aliases: [S37850]
 kind: conjecture
 title: Conj SM' - shared-move law with corrected range (corrects S37703) - for m/2 + 2 <= c <= m some optimal decomposition of W_m x W_m x W_c admits one stabilizer move removing r <= c - m/2 coordinates and killing at least r m^(1+eps) terms
 status: stated
-priority: high
+priority: parked
 date: 2026-11-23
 round: attacks/round57-layer-three
 uses: [S0001, S0004]
@@ -41,3 +41,4 @@ Restatement check: no size hypothesis on $T$; the move lemma is one-directional,
 
 - 2026-11-23 created in round 57 by referee 06 (referee B of line 02) as the corrected form of S37703 (S37703 should get `superseded_by: S37850`).
 - 2026-11-23 adopted into the ledger from round 57 (`attacks/round57-layer-three/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

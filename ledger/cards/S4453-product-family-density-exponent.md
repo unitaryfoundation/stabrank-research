@@ -4,7 +4,7 @@ aliases: [S4453]
 kind: theorem
 title: Density exponent is tensor stable - s terms of a product family have density at least s^(-kappa); tower phases have s^(-2)
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001]
@@ -37,3 +37,4 @@ So polynomial density survives tensoring: a counterexample to density $\ge s^{-\
 
 - 2026-10-31 created in round 39 by agent L01.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T01.md`): Correct. Induction with $s_{\alpha_0}\le s/w$ uses $\kappa\ge0$ and independence correctly. For the phases, $\kappa=2$ needs level sets of mass at most $\frac34$, rechecked; zero coefficients reduce to $s'\le s$. Tight on the tow
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

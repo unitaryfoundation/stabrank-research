@@ -4,7 +4,7 @@ aliases: [S3811]
 kind: theorem
 title: top-slice intersection law - cells of size at most 3 meet the top depth slice in exactly two pieces
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2120, S2500]
@@ -38,3 +38,4 @@ Proof. On a cell $T$ meeting $W_{\max}$, the top pieces are $T_{\max}=T\cap W_{\
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2506, clause 1.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N69.md`): Correct. S2500 with cells of size at most 3 gives the 2-point intersection; each $l\in W_{\max}$ lies in a realised cell since $A_l\ne\emptyset$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

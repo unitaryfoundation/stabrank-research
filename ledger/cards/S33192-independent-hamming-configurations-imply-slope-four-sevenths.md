@@ -4,7 +4,7 @@ aliases: [S33192]
 kind: theorem
 title: corrected reduction - Hamming configurations with independent X-parts (S33191) give liminf chi(D^n_2)/n >= 4/7, hence R2 (S32867)
 status: proved
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S33190]
@@ -35,3 +35,4 @@ Reduction card; corrects [[S33097]], whose proof applies [[S33095]] to configura
 
 - 2026-11-21 created in round 52 (wave 2) by referee line 21 as the corrected form of [[S33097]] (proposed: `superseded_by: S33192` on S33097).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

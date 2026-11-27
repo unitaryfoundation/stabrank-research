@@ -10,9 +10,9 @@ The *face-centre state* is $F=(1+\sqrt3)|0\rangle+(1+i)|1\rangle$ (unnormalized)
 
 ## Refereed (5)
 
-- [[S3613-face-centre-chi-F-10-le-15|S3613]] **refereed** chi(F^10) <= 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907) (theorem)
+- [[S3613-face-centre-chi-F-10-le-15|S3613]] **refereed** chi(F^10) <= 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907) (theorem, priority archived)
 - [[S3614-no-single-postselected-clifford-transfer-between-F-and-T-powers|S3614]] **refereed** no postselected Clifford map sends F^k to a multiple of T^m x stabilizer, or T^k to a multiple of F^m x stabilizer (Q(zeta_8) meets Q(zeta_12) in Q(i)) (lemma)
-- [[S4315-face-centre-word-rank-recursion-c-F-le-3-over-8|S4315]] **refereed** Bevins 2026 - word-rank recursion R_(k+4) <= 8 R_k for the face-centre dictionary, hence c_F <= 3/8 (theorem)
+- [[S4315-face-centre-word-rank-recursion-c-F-le-3-over-8|S4315]] **refereed** Bevins 2026 - word-rank recursion R_(k+4) <= 8 R_k for the face-centre dictionary, hence c_F <= 3/8 (theorem, priority archived)
 - [[S41400-higher-order-stabilizer-renyi-moments-bell-projector-coset-splitting-and-equivalence|S41400]] **refereed** Higher-order stabilizer Renyi moments Psi_q(|f>) (q >= 1) - 2q-copy Bell projector, m-fold self-dual convolution, Bell-sampling duality, generalized coset-splitting monotonicity, code floor 1/D, qubit reduction, and Renyi equivalence with SRE_gamma (theorem, priority high)
 - [[S41401-direct-Psi-q-holder-dp-halving-S41165-and-beating-S4391-on-T-state|S41401]] **refereed** Direct Psi_q Holder DP - unconditional Sinha-Lovitz-free bounds halving S41165(4) to 4 sqrt(2 s log2(2s)) + 8 and beating S4391 on chi(T^n) by 65 percent via Psi_4 (theorem, priority high)
 

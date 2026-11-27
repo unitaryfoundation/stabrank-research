@@ -14,7 +14,7 @@ related: [S2320, S2322, S39060, S39440]
 proofs: [attacks/round60-skeleton-uncertainty/02-full-support-reduction.md]
 referees: [attacks/round60-skeleton-uncertainty/08-referee-02.md]
 superseded_by:
-tags: [full-support, frame, Hadamard, diagonal-Clifford, Sinha-Lovitz, round60]
+tags: [full-support, frame, hadamard, diagonal-clifford, sinha-lovitz, round60]
 lean:
 statement_sha: afaf78f40fedc3d0
 ---

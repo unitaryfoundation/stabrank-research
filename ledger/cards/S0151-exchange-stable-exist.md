@@ -4,7 +4,7 @@ aliases: [S0151]
 kind: theorem
 title: exchange-stable decompositions exist and attain e_min of every sub-sum and the lattice depth of their span
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-02
 round: attacks/round25-exchange
 uses: [S0001, S0041, S0100, S0140, S0141, S0150]
@@ -37,3 +37,4 @@ Referee (round 26 route 05, `attacks/round26-towers/05-referee-r25-03.md`) §1: 
 - 2026-10-30 Edge S0103 dropped: finiteness of stabilizer rays gives the lex-minimal basis, as the round 26 referee recorded; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N61.md`): Minor. The existence step cites a Cramer bound that needs integral $t$ and unlisted S0103; finiteness of stabilizer rays repairs it. Read $t\in\mathbb Q(i)^{2^n}$. All other clauses follow from the definitions and S0141. |
 - 2026-10-31 Per attacks/round36-referee/referee-N61.md, S0101 is never needed, since clause (4) is an exchange of $W=[M]$ with no lattice input.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

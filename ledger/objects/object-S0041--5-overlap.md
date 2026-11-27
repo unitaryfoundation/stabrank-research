@@ -6,9 +6,9 @@ The 15 cards of [[object-S0041]] tagged `5-overlap` (case ignored), by effective
 
 ## Refereed (3)
 
-- [[S3683-leader-pair-cell-overlap-forcing|S3683]] **refereed** Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank (theorem, priority high, inherited)
-- [[S3687-type4-ov5-forcing|S3687]] **refereed** Forcing into U or Ov_5 on Type 4 cells of positive quartet rank (theorem, inherited)
-- [[S4351-pruned-slicing-polynomial-bound-and-on-layer-form|S4351]] **refereed** Pruned slicing for the shifted web - quartic bound when O is empty, on-layer form, and the empty-top case (theorem)
+- [[S3683-leader-pair-cell-overlap-forcing|S3683]] **refereed** Forcing into U or Ov_(m+1) on leader-pair m-cells of positive restricted rank (theorem, priority archived, inherited)
+- [[S3687-type4-ov5-forcing|S3687]] **refereed** Forcing into U or Ov_5 on Type 4 cells of positive quartet rank (theorem, priority archived, inherited)
+- [[S4351-pruned-slicing-polynomial-bound-and-on-layer-form|S4351]] **refereed** Pruned slicing for the shifted web - quartic bound when O is empty, on-layer form, and the empty-top case (theorem, priority archived)
 
 ## Refuted: do not state these again (10)
 

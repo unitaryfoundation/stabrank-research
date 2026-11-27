@@ -4,7 +4,7 @@ aliases: [S40221]
 kind: conjecture
 title: Conj RFSW_eps - near-maximal leverage at the m units costs m^(2+eps) phases; the disjunction of RDS and robust AND, implied by both, and it implies FSW
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-23
 round: attacks/round61-gain
 uses: [S0001, S0004, S39984, S40161]
@@ -14,7 +14,7 @@ related: [S40162, S40220, S39600, S40160, S39982, S2303, S4484]
 proofs: []
 referees: []
 superseded_by:
-tags: [conjecture, leverage, robust-rank, full-support, W-state, norm-based, open, round61]
+tags: [conjecture, leverage, robust-rank, full-support, W-state, NORM-BASED, open, round61]
 lean:
 statement_sha: b5457fbefd91d6f9
 ---
@@ -50,3 +50,4 @@ Restatement check (PROVED unless marked).
 
 - 2026-11-23 created in round 61 by referee 09 (second check of the wave-1 referee cards).
 - 2026-11-24 adopted into the ledger from round 61 (`attacks/round61-gain/`).
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

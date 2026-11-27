@@ -4,7 +4,7 @@ aliases: [S4252]
 kind: theorem
 title: pinned-piece theorem with the corrected depth chain - local independence pins piece valuation
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0100, S0420, S2100, S2120]
@@ -58,3 +58,4 @@ Proof. $\epsilon_T(V,t)\le s(\rho_T)$ and $\le e(B^{\mathrm{cell}})$ are [[S2100
 - 2026-10-31 created in round 36 by agent Y9 as the successor of S2124.
 - 2026-10-31 Created by Y9 as the successor of S2124. attacks/round36-referee/Y9-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N116.md`): Correct. $\epsilon_T(V,t)\le\epsilon_T(V)\le e(B^{\rm cell})$ and $\le\epsilon_T\le s(\rho_T)$ by S2100; monotonicity of $s$ by the $-2$ bordering; pinning, contrapositive and clause 3 all rechecked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

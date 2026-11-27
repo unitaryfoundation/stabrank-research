@@ -4,7 +4,7 @@ aliases: [S3812]
 kind: theorem
 title: no-gap-3 theorem on every top-depth component of a linearly independent tuple
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S2120, S2500, S3811]
@@ -40,3 +40,4 @@ The proof is a direct reduction and does not use [[S2502]], which the root liste
 
 - 2026-10-30 created in round 35 by agent W2-B as the primary successor of S2506.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R19.md`): Correct. Every cell meeting $C$ is a pair plus at most one piece of depth $\le E_{\max}-3$; $\alpha_l$ is read off $u_l$ mod $\varpi^3$, so no holonomy arises; $S_C=0$ contradicts independence. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

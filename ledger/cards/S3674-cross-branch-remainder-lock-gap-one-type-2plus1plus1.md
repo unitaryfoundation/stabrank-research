@@ -4,7 +4,7 @@ aliases: [S3674]
 kind: lemma
 title: Cross-branch remainder lock at e_3 - e_4 = 1 on Type 2+1+1 deep 4-cells
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2342, S3660, S3661]
@@ -42,3 +42,4 @@ Proof: at $\delta_{34} = 1$ the residues of $\varpi^{e_4}\tilde{c}_{123}(\zeta, 
 
 - 2026-10-30 created in round 35 by agent succ-04, sign-corrected route Lemma 1.3.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R27.md`): Correct. Sign chain (G2), (F3), $\tilde c^+-i\tilde c^-=(1-i)(c_{l_3}+\overline{\eta^*}c_{12})$ all recomputed; both $\tilde c_{1234}^\pm\in M$ and $1-i=-i\varpi$ give the conclusion. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

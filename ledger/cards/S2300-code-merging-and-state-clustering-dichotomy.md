@@ -14,7 +14,7 @@ related: [S1702, S1703, S1710, S0059]
 proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)", attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
-tags: [extent, code-merging, clustering, Sinha-Lovitz, round31]
+tags: [extent, code-merging, clustering, sinha-lovitz, round31]
 lean:
 statement_sha: 966cdc500ef3f70c
 ---

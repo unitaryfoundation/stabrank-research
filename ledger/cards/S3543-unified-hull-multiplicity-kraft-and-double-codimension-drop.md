@@ -13,7 +13,7 @@ concludes: []
 related: [S0023, S0045, S0351, S0622, S2149, S0001, S0004, S2825, S2983, S3225]
 proofs: [attacks/round32-krypton/15-referee-wave3-and-round32-audit.md]
 referees: []
-tags: [dicke, hull-multiplicity, kraft-inequality, double-codimension-drop, referee-synthesis]
+tags: [Dicke, hull-multiplicity, kraft-inequality, double-codimension-drop, referee-synthesis]
 superseded_by: S2944
 statement_sha: b1c33cfac45d8a3f
 ---

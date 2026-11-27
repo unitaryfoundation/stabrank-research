@@ -4,7 +4,7 @@ aliases: [S35470]
 kind: theorem
 title: matching lemma and polynomial support ceiling, corrected - chi(g) >= ceil(nu/2) on a layer, S_k(K) <= k!(2K)^k, exponent chain for k >= 2, N(K) <= 384 K^3
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round53-pg
 uses: [S0001, S0004, S0030, S33171]
@@ -43,3 +43,4 @@ Lines 01 (S35223) and 04 (S35343) of round 53 prove $N(K)=O(K^3)$ independently;
 
 - 2026-11-22 created by referee 08 of round 53 as the corrected form of S35260 (exponent chain restricted to $k\ge2$; $\beta_0=0$, $\beta_1=1$ stated). Status proved: the proof is line 02's; referee 08 checked it but wrote this Statement, so a further referee is needed for refereed.
 - 2026-11-23 adopted into the ledger from round 53 (`attacks/round53-pg/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

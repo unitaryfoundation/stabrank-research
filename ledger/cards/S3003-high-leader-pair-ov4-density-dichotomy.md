@@ -5,7 +5,7 @@ title: High-dimension leader-pair closure-gap elimination and 4-overlap density 
 kind: theorem
 status: refuted
 priority: high
-tags: [dicke, fixed-k, leader-pair, 4-overlap, kraft-inequality, round31]
+tags: [Dicke, fixed-k, leader-pair, 4-overlap, kraft-inequality, round31]
 uses: [S0001, S0047, S0052, S0100, S2240, S2242, S2341, S2403, S2480, S2644, S2681, S2803, S2804, S3000, S3001, S3002]
 related: [S0023, S0045, S0351, S0622, S2805]
 proofs: [attacks/round31-argon/36-leader-pair-absorption-k3-k5.md]

@@ -4,7 +4,7 @@ aliases: [S0383]
 kind: proposition
 title: perturbed deep chain - rank-attaining decompositions of depth 2L with 2L deep pieces and multiplicity 3 (but e_min 0)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-05
 round: attacks/round26-towers
 uses: [S0055, S0380, S0141, S0108]
@@ -32,3 +32,4 @@ Take $t=\mathbf 1_{H_0}+\sum_lk_ls_l$ with integral $k$ from [[S0380]]: coeffici
 
 - 2026-10-05 created in round 26 by agent 02.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R08.md`): Correct. Prop 10.7 rechecked by hand; S0380 (1)-(3) with $b=(1,2^{-t},2^{-t})$ gives every clause; $V$ is the block-constant functions, so $L_S(V)=L_V$ and $e^{\min}(t)=0$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

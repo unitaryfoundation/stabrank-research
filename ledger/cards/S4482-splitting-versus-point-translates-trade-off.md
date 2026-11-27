@@ -4,7 +4,7 @@ aliases: [S4482]
 kind: proposition
 title: trade-off between splitting and point translates - fs(D^n_k) <= 2^a Q(n-2a) sum_j binom(n-2a, k-2j)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0004, S4480]
@@ -39,3 +39,4 @@ Check: $n=3$, $k=1$, $a=1$: $2\cdot2\cdot1=4$.
 
 - 2026-10-31 created in round 39 by agent L04.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T07.md`): Correct. Iteration, disjoint-layer count $|P|$, translates of $\delta_0$ and factor $2^a$ checked, with small instances. The Description remark on polynomial $Q$ is false near $k=n/2$, see Notes; it is not sealed. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

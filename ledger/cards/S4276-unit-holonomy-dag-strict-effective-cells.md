@@ -4,7 +4,7 @@ aliases: [S4276]
 kind: theorem
 title: Unit-holonomy DAG for phantom-reduced step digraphs with strict effective cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0100, S2204, S2500, S3721, S4274, S4275]
@@ -51,3 +51,4 @@ The phantom-collapsible hypothesis only supplies the setting of $T^*$; the proof
 - 2026-10-31 created in round 36 by agent Y11 as the corrected form of S3526.
 - 2026-10-31 Created by Y11 as the corrected form of S3526. attacks/round36-referee/Y11-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N118.md`): Correct. Tie and tight link on each effective 2-cell; $w_a-w_b\in R$ along paths; the bracket is non-zero of valuation $1$ or $2$, so the gap is $1$ or $2$ and depth strictly decreases. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

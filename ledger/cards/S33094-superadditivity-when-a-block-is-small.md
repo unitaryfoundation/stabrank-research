@@ -4,7 +4,7 @@ aliases: [S33094]
 kind: theorem
 title: superadditivity up to one when one block has at most six qubits; chi(D^10_2) >= chi(D^7_2) + 1 closes the cell (3,7); chi(D^(a+b)_2) >= chi(D^a_2) + floor(b/3)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0314, S0371, S33093]
@@ -33,3 +33,4 @@ Iterate [[S33093]] $\lfloor b/3\rfloor$ times and use monotonicity [[S0314]]; fo
 
 - 2026-11-21 created in round 52 (wave 2) by line 12.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/21-referee-12.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

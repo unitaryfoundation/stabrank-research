@@ -4,7 +4,7 @@ aliases: [S37261]
 kind: theorem
 title: linear local law - in a zero-sum free decomposition of a vector vanishing where a block has weight at least 2, at every term u every window (tau, tau+H_K] of Lagrangian distances is occupied while the sum of delta+1 over the ball of radius tau is at most pi_u - 2; hence ULL with C=2, A=2
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round56-milestone
 uses: [S37300, S37022, S36780, S36660, S37260]
@@ -37,3 +37,4 @@ Let $B$ be a coordinate set, $\phi:\mathbb F_2^n\to\mathbb C$ with $\phi(x)=0$ w
 
 - 2026-11-23 created in round 56 by line 01.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); refereed by attacks/round56-milestone/08-referee-01a.md, attacks/round56-milestone/09-referee-01b.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

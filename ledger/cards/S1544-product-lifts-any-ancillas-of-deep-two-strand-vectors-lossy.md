@@ -4,7 +4,7 @@ aliases: [S1544]
 kind: theorem
 title: product lifts with any number of ancillas of a depth at least 2L+1 vector of a two-strand chain lose a rank
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0662, S0663, S1060, S1320, S1541]
@@ -35,3 +35,4 @@ Extends route 36's one-ancilla product lifts ([[S1326]], computed for $L\le3$) t
 
 - 2026-10-10 created in round 29 by route 47.
 - 2026-10-10 refereed Correct by round 29 route 50 (`attacks/round29-depth/50-referee-47.md` Section 5): slice coordinates, one-modulus columns, exclusion of modulus $1$ by [[S1541]], the Gauss-sum form $h\pm n\in\{0\}\cup\mu_4\varpi^j$, the unit analysis and the block count $3+4(L-1)+2$ re-derived; the scope (piece basis and $\{u',B\}$, $\{u',\sigma\}$ at triple $L-1$) is exactly what the proof covers. Description: scope remark and the S0925 caveat; `uses` + S1060 (the block costs). Statement unchanged. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

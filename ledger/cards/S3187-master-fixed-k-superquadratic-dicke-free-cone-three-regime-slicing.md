@@ -14,7 +14,7 @@ concludes: []
 related: [S0023, S0045, S2149]
 proofs: [attacks/round31-argon/45-free-cone-subcube-self-reduction-induction.md#sec-8]
 referees: []
-tags: [dicke, round31, subcube-self-reduction, three-regime-slicing, super-quadratic, conditional-transfer]
+tags: [Dicke, round31, subcube-self-reduction, three-regime-slicing, super-quadratic, conditional-transfer]
 superseded_by: S4047
 statement_sha: dc987fa3a9ff1af3
 ---

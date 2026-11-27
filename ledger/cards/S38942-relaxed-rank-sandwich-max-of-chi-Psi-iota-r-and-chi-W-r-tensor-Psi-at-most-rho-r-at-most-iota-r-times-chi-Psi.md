@@ -4,7 +4,7 @@ aliases: [S38942]
 kind: theorem
 title: relaxed-rank sandwich - max of chi(Psi), iota_r(m) and chi(W_r tensor Psi) is at most rho_r(m;Psi), which is at most min of iota_r(m) chi(Psi) and chi(W_m tensor Psi); so rho_2 = chi(Psi) and rho_4 is at most 2 chi(Psi)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
 uses: [S0001, S0004, S38940, S38941]
@@ -39,3 +39,4 @@ Meaning for Conj CG (S38646). (i) An argument whose maps factor through weights 
 
 - 2026-11-23 created in round 59 by line 09.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); refereed by attacks/round59-bk-star/16-referee-09.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

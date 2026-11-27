@@ -4,7 +4,7 @@ aliases: [S0624]
 kind: conjecture
 title: Conj - layer-k depth law - e_min(1_{Lambda_k}) <= n^(1-2/k-delta) for some k >= 3, delta > 0
 status: stated
-priority: high
+priority: parked
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0041, S0100]
@@ -34,3 +34,4 @@ The general-$k$ form of the sufficient condition in [[S0111]]/[[S0112]] (which i
 ## History
 
 - 2026-10-10 created in round 29 by route 01.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction. Priority was high.

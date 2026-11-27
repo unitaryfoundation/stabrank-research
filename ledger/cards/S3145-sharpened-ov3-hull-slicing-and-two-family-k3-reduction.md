@@ -11,7 +11,7 @@ round: attacks/round31-argon
 uses: [S0001, S0047, S0052, S2343, S2345, S2346, S2401, S2700, S2704, S2705, S2708, S2801, S2802, S2820, S2821, S2826, S3142, S3143, S3144, S3751, S3752]
 related: [S0023, S0045, S0351, S0622, S2149]
 proofs: [attacks/round31-argon/43-distance4-hull-quotient-code-ov3-k3.md]
-tags: [dicke, third-layer, fifth-layer, seventh-layer, component-collapse, ov3, layer-hull]
+tags: [Dicke, third-layer, fifth-layer, seventh-layer, component-collapse, ov3, layer-hull]
 superseded_by: S3963
 statement_sha: 9e5e0072b4a6827f
 ---

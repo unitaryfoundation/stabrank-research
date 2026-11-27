@@ -4,7 +4,7 @@ aliases: [S37100]
 kind: lemma
 title: twelve-point affine circuits - a vector supported on a 12-point circuit with mu4 values has rank at least 5, and every 5-term decomposition of it into flats of dimension at most 2 uses only 2-flats
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S0030]
@@ -35,3 +35,4 @@ Let $X\subseteq\mathbb F_2^n$ with $|X|=12$ be such that the only nonempty $E\su
 
 - 2026-11-23 created in round 55 by line 19 (LNP0 adversary).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/21-referee-19.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

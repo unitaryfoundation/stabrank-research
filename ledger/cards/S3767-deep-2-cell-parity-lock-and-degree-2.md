@@ -4,7 +4,7 @@ aliases: [S3767]
 kind: theorem
 title: an active deep 2-cell has one parity sub-hull and full-hull degree at most 2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2242, S3760, S3764]
@@ -37,3 +37,4 @@ The sealed S2981 states $D_T^*\le3$ here and gives no parity statement. This car
 
 - 2026-10-30 created in round 35 by agent recard-35; replaces the citation of S2242(2) out of range by a direct check.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N19.md`): Correct. Valuation tie is direct. The route's parity citation is out of range at $e_1\le2$, but report 6.1 proves constancy mod $\varpi^2$ for every $e_1\ge1$; I rechecked it. S3764 at $m=2$ gives the degree. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

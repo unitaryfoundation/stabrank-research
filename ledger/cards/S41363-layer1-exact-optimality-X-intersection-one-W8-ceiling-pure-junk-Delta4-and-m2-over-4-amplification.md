@@ -14,7 +14,7 @@ related: [S0185, S0186, S0339, S40802, S40841, S41240, S41360]
 proofs: [attacks/round62-dicke-beyond-32-25/25-bounded-distance-connectivity-and-shell-pruning.md]
 referees: []
 superseded_by: S41521
-tags: [W-state, exact-optimality, rigidity, junk-excess, layer-1, second-layer, amplification, non-norm-based, round62]
+tags: [W-state, exact-optimality, rigidity, junk-excess, layer-1, second-layer, amplification, non-NORM-BASED, round62]
 lean:
 statement_sha: 18959dadee3a539e
 ---

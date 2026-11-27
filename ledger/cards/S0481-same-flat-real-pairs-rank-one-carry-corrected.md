@@ -4,7 +4,7 @@ aliases: [S0481]
 kind: proposition
 title: same-flat real pairs (corrected S0167): the carry has rank 1 iff g1 = g2 and q+1 is a product of two affine functions, or g1 = -g2 and q is; rigid pairs never
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-07
 round: attacks/round28-amax
 uses: [S0001, S0041, S0100, S4181]
@@ -35,3 +35,4 @@ Corrected form of [[S0167]], whose Statement glossed "the surviving level set $\
 - 2026-10-07 created in round 28 by the route 05 referee as the corrected form of S0167.
 - 2026-10-30 Edge S0110 re-pointed to S4181: only the name rigid pair is taken, and this card already has the $q+c+1$ rule; see attacks/round36-referee/Y2-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R25.md`): Correct. Both level-set cases, the $g_2=\pm ig_1$ exclusion, the $q+c+1$ rule and the rigid corollary all re-derived. $i^{\pm q}$ is not Clifford since reduction mod 2 would make $q$ affine. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

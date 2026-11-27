@@ -14,7 +14,7 @@ related: [S0338, S0351, S1125, S2149, S2240, S2605, S2606]
 proofs: [attacks/round31-argon/16-computational-audit-dicke-sl.md#sec-4, scripts/round31_argon_audit.py]
 referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
-tags: [dicke, layer-2, affine-flat, column-multiplicity, graph-decomposition, protrusion]
+tags: [Dicke, layer-2, affine-flat, column-multiplicity, graph-decomposition, protrusion]
 statement_sha: 9132895697029f3f
 ---
 

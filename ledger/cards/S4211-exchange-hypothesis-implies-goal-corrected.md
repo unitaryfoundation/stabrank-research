@@ -4,7 +4,7 @@ aliases: [S4211]
 kind: theorem
 title: the exchange hypothesis E*: a depth bound f(|W|) for totally deep exchange-stable webs gives e_min(t) <= max(0, f(chi(t))); polynomial f gives the goal, log f gives (n/log n)^5
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0001, S0041, S0302, S4234, S0100, S4235, S0150, S0151, S0152, S4170]
@@ -48,3 +48,4 @@ Quantifiers, as in S0155: one exchange-stable decomposition of $\mathbf 1_{\Lamb
 - 2026-10-31 created in round 36 by agent Y5 as the successor of S0155.
 - 2026-10-31 Successor of S0155: first sentence with $\max(0,f)$, $t\ne0$; polynomial and log clauses kept; S0357 not listed; attacks/round36-referee/Y5-report.md.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N112.md`): Correct. First sentence is S0152. Polynomial clause: S4234(4) at $T=\lfloor n^{3/5-\epsilon'}\rfloor$ against $e\le CM^\theta$; parameters exist. Log clause: S4170(4) with $M\le N$. Transfer at $n=\lfloor m/4\rfloor+1$. |
+- 2026-11-27 archived (ledger cleanup): [[S0156]] is refuted, so this reduction no longer bears on an open card.

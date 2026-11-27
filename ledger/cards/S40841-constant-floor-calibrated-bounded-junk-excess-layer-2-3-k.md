@@ -4,7 +4,7 @@ aliases: [S40841]
 kind: theorem
 title: constant-floor calibrated bounded-junk-excess bootstrap - S40726 and S40728 hold verbatim with any constant floor c_fl >= 0, resolving S40688 S0319 zero-floor conflict (NORM-BASED)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0314, S37700, S3796, S40726]
@@ -46,3 +46,4 @@ Calibrated companion to [[S40726]] and [[S40728]] addressing the zero-floor conf
 ## History
 
 - 2026-11-25 created in round 62 by referee 12 as constant-floor calibrated companion to S40726 and S40728 (resolving S40688 S0319 zero-floor conflict).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

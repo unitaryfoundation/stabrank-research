@@ -4,7 +4,7 @@ aliases: [S34223]
 kind: proposition
 title: scope of the scaled Hamming barrier for W_eps - it blocks W_eps exactly when the fed-in floors have a slow four-step window, e.g. smooth floors c j^2 with eps/10 < c < eps/8
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S33801, S33951, S34100, S34101, S34105]
@@ -40,3 +40,4 @@ Proof. (a) is arithmetic. (b): covering weight $\frac W{n-2}$ and survival of ev
 
 - 2026-11-22 created in round 52 by referee line 51 (scope fix for S34105 and line 46 Section 1.4).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

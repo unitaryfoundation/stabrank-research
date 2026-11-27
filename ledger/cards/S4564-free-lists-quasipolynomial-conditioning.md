@@ -4,7 +4,7 @@ aliases: [S4564]
 kind: theorem
 title: Arbitrary subsets of a product of conditioned alphabets have lambda_min at least 2^(-O(log^2 s)), independent of the number of blocks
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S3505, S4460, S4561, S4451]
@@ -39,3 +39,4 @@ Proof. By S4561(2) restrict to at most $s-1$ coordinates on which $S$ stays inje
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U06.md`): Correct. Lemma 4.1 rechecked line by line, including the Schur identity; refinement gives $r\le\lvert S\rvert-1$; $\ell$ is nondecreasing; the closed forms follow from the recursion; $\gamma\le3$ from S3505 at $J=[n]$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

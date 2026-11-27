@@ -4,7 +4,7 @@ aliases: [S1429]
 kind: computation
 title: exact chi and e_min of t_(3,j) for n <= 6 (chi(t_(3,0)) = 1,3,3,3, e_min = -,0,2,2, unique optimal decompositions at n = 5,6) and chi(t^7_(3,0)) in [4,7]
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0180, S0371, S0373, S1340, S1347, S4200]
@@ -34,3 +34,4 @@ $\chi=3$ at $n=4,5,6$ and $\chi\ge3$ are proved by hand from the rank-2 classifi
 - 2026-10-10 created in round 29 by route 41.
 - 2026-10-10 refereed Correct after fix by round 29 route 43 (`attacks/round29-depth/43-referee-41.md` section S1429): hand proofs of $\chi=1,3,3,3$ and the depth claims re-derived; route 41's `r29_41_rank3.py 4 mod 0` and `r29_41_lift.py 8` re-run on the box (same output); an independent enumerator (`scripts/r29_43_enum.py`: states by Clifford closure, orthogonal-projection quotient, exact re-solve) finds the same 197 decompositions of $t^{(4)}_{3,0}$ (identical set, coefficients and depths; 115 of depth 0, 82 of depth 2) and of $t^{(4)}_{3,1}$, and an independent lift (`scripts/r29_43_lift.py`) reproduces every count up to $n=7$ and checks the two upper-bound identities; the three shape searches `r29_41_plus1.py` re-run (none found). Description: the sieve citation corrected (S0182 moved to `related`). Status set to refereed.
 - 2026-10-30 Round 36: uses S0346(1) on $t_{3,0}$ with $r\le3$; S4200(1) seals it for every 0/1 vector. See attacks/round36-referee/Y4-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

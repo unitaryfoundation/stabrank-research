@@ -4,7 +4,7 @@ aliases: [S2924]
 kind: lemma
 title: Three-sunflower outside-layer protrusion law and universal codimension-1 puncture immunity
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -15,7 +15,7 @@ related: [S0338, S0351, S2149]
 proofs: [attacks/round31-argon/32-computational-wave2-dicke-ov3.md#sec-3]
 referees: [attacks/round35-repair/referee-R07.md]
 superseded_by:
-tags: [dicke, sunflower, affine-plane-protrusion, puncture-immunity, round31-wave2]
+tags: [Dicke, sunflower, affine-plane-protrusion, puncture-immunity, round31-wave2]
 statement_sha: d7f074706ccc439e
 ---
 
@@ -40,3 +40,4 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 3
 
 - 2026-10-22 created and proved in round 31 wave 2 by Agent 32.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Direct coordinate count and affine-functional parity; hypotheses and range match. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

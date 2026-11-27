@@ -4,7 +4,7 @@ aliases: [S2423]
 kind: theorem
 title: Unconditional master Mobius-polynomial Dicke layer cell-pruning and codimension pruning
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0001, S0047, S2142]
@@ -14,7 +14,7 @@ related: [S1724, S1922, S2144, S2145, S2147, S2240]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#thm-41, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md, attacks/round36-referee/referee-N02.md]
 superseded_by:
-tags: [dicke, cell-pruning, mobius-inversion, reed-muller, codimension-pruning, ladder-free]
+tags: [Dicke, cell-pruning, Mobius-inversion, reed-muller, codimension-pruning, ladder-free]
 statement_sha: 8ebd7efa6326a8d7
 ---
 
@@ -38,3 +38,4 @@ Proved in `attacks/round31-argon/07-repair-s2144-outside-layer-carry.md` (Sectio
 - 2026-10-22 created in round 31 by Agent 07 to provide a clean, unconditional replacement for deprecated cards S2144, S2145, and S2147.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N02.md`): Minor. S2142(2) does not apply to $B_T^{\mathrm{hi}}$ (its $t_{\mathrm{sh}}$ hypothesis fails); a two-line atom construction repairs it. $\mu=0$ window undefined but vacuous. Every other clause checked. |
 - 2026-10-30 attacks/round36-referee/Z2-report.md: attacks/round36-referee/referee-N02.md, S0065 and S2140 never invoked; the fact cited to S2420 is $h_A(k)\le D_k(\dim A)$ of S0047.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

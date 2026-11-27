@@ -10,10 +10,10 @@ Let $V\subseteq\mathbb Q(i)^{2^n}$ be stabilizer-spanned. A *splitting* of $V$ i
 
 ## Refereed (7)
 
-- [[S0701-glue-lemma|S0701]] **refereed** glue lemma - a_max(W' + W'') <= gamma(W',W'') + max(a_max(W'), a_max(W'')) (lemma)
-- [[S0702-sub-basis-splittings|S0702]] **refereed** sub-basis splittings - coordinate submodules, G = Q/(Q_B' + Q_B''), two-sided glue bound, additive length (lemma)
-- [[S0703-known-bounds-are-glue-bounds|S0703]] **refereed** adjoining, Pauli splitting and disjoint supports are glue bounds - gamma = k_0, gamma <= 2, gamma = 0 (proposition)
-- [[S0704-glue-stable-under-tensoring|S0704]] **refereed** glue is stable under tensoring - G(W' x U, W'' x U) = G(W',W'') tensor L_U (lemma)
+- [[S0701-glue-lemma|S0701]] **refereed** glue lemma - a_max(W' + W'') <= gamma(W',W'') + max(a_max(W'), a_max(W'')) (lemma, priority archived)
+- [[S0702-sub-basis-splittings|S0702]] **refereed** sub-basis splittings - coordinate submodules, G = Q/(Q_B' + Q_B''), two-sided glue bound, additive length (lemma, priority archived)
+- [[S0703-known-bounds-are-glue-bounds|S0703]] **refereed** adjoining, Pauli splitting and disjoint supports are glue bounds - gamma = k_0, gamma <= 2, gamma = 0 (proposition, priority archived)
+- [[S0704-glue-stable-under-tensoring|S0704]] **refereed** glue is stable under tensoring - G(W' x U, W'' x U) = G(W',W'') tensor L_U (lemma, priority archived)
 - [[S0705-def-split-and-halving-properties|S0705]] **refereed** the splitting properties Split(c,g), Split_half(C) and the halving property H(c,g) (definition)
 - [[S0707-character-families-split-with-glue-2|S0707]] **refereed** full-image character families split into two halves of the same type with glue <= 2, so a_max <= 2 log2 M (proposition, priority archived)
 - [[S0710-def-relative-exponent-and-relaxed-halving|S0710]] **refereed** relative exponent r(V,V') of an enlargement and the relaxed halving property Rel(c,C,theta) (definition)

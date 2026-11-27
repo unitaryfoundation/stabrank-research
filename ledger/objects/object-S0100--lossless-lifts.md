@@ -10,12 +10,12 @@ The 20 cards of [[object-S0100]] tagged `lossless-lifts` (case ignored), by effe
 
 ## Refereed (6)
 
-- [[S2280-universal-mod-varpi-valuation-tower-cascade|S2280]] **refereed** 2-adic valuation-tower mod-varpi indicator cascade for lifts of deep two-strand chain vectors (theorem, priority high)
-- [[S3728-vertical-fibres-and-walsh-active-dimension|S3728]] **refereed** vertical fibres of a cylinder-confined lifted stabilizer state are parallel cosets, and dim U = k + d - h with d <= h <= 2d (lemma)
-- [[S4401-pinning-transfers-between-support-preserved-slices|S4401]] **refereed** on support-preserved Walsh slices the cell graph is constant, and each top-shell component is pinned or its twisted pieces satisfy an exact unit relation (theorem, inherited)
-- [[S4403-support-preservation-makes-every-deep-lift-lossy|S4403]] **refereed** under support preservation every deep two-strand lift in V is lossy - chi(c) < 4L+2 for every gamma (theorem, inherited)
-- [[S4411-affine-gluing-of-fibres-under-a-hull-condition|S4411]] **refereed** affine fibre maps on flats glue to one affine section under a hull condition, and the lift pulls back to a 0/1 vector with the same coefficients (theorem)
-- [[S4413-log-depth-for-lifts-with-rank-attaining-pullback|S4413]] **refereed** a 0/1 lift whose affine pullback is a rank-attaining loopy cluster hypergraph without mixed footprints has coefficient depth at most 2 log2 M (proposition)
+- [[S2280-universal-mod-varpi-valuation-tower-cascade|S2280]] **refereed** 2-adic valuation-tower mod-varpi indicator cascade for lifts of deep two-strand chain vectors (theorem, priority archived)
+- [[S3728-vertical-fibres-and-walsh-active-dimension|S3728]] **refereed** vertical fibres of a cylinder-confined lifted stabilizer state are parallel cosets, and dim U = k + d - h with d <= h <= 2d (lemma, priority archived)
+- [[S4401-pinning-transfers-between-support-preserved-slices|S4401]] **refereed** on support-preserved Walsh slices the cell graph is constant, and each top-shell component is pinned or its twisted pieces satisfy an exact unit relation (theorem, priority archived, inherited)
+- [[S4403-support-preservation-makes-every-deep-lift-lossy|S4403]] **refereed** under support preservation every deep two-strand lift in V is lossy - chi(c) < 4L+2 for every gamma (theorem, priority archived, inherited)
+- [[S4411-affine-gluing-of-fibres-under-a-hull-condition|S4411]] **refereed** affine fibre maps on flats glue to one affine section under a hull condition, and the lift pulls back to a 0/1 vector with the same coefficients (theorem, priority archived)
+- [[S4413-log-depth-for-lifts-with-rank-attaining-pullback|S4413]] **refereed** a 0/1 lift whose affine pullback is a rank-attaining loopy cluster hypergraph without mixed footprints has coefficient depth at most 2 log2 M (proposition, priority archived)
 
 ## Refuted: do not state these again (11)
 

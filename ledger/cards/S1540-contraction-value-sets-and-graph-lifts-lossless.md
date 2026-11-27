@@ -4,7 +4,7 @@ aliases: [S1540]
 kind: lemma
 title: contractions of 0/1 vectors take values in D_phi, and a unit-scalar lift of a rank-attaining decomposition is automatically lossless
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S1320, S1321]
@@ -35,3 +35,4 @@ Turns the lift question of [[S1330]] into a finite value question for each ancil
 
 - 2026-10-10 created in round 29 by route 47.
 - 2026-10-10 refereed Correct after fixes by round 29 route 50 (`attacks/round29-depth/50-referee-47.md` Section 1): (1)-(3) re-derived. Statement fixed before first build (naming of route 46): old "has a graph lift $\tilde t=\sum_l\beta_l\tilde s_l$", new "has a unit-scalar lift ([[S1321]]) $\tilde t=\sum_l\beta_l\tilde s_l$"; title likewise. Description: naming, Lemma 0.1 of route 50, the S0925 caveat. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

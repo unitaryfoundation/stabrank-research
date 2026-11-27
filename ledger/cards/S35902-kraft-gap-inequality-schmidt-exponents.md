@@ -4,7 +4,7 @@ aliases: [S35902]
 kind: lemma
 title: NORM-BASED - Kraft-gap inequality for Schmidt exponents - the high part of a decomposition needs low-rank mass 2^rho / B_*, exponent gaps are at most log2 B_*(N) + log2(N+1), and every uncertainty function has beta(k) > k^2/4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round54-second-layer
 uses: [S0001, S35900]
@@ -14,7 +14,7 @@ related: [S35901, S35903, S35905, S1125, S0338]
 proofs: [attacks/round54-second-layer/04-operator-uncertainty.md]
 referees: [attacks/round54-second-layer/05-referee-04.md]
 superseded_by:
-tags: [uncertainty-principle, operator-picture, norm-based, barrier, round54]
+tags: [uncertainty-principle, operator-picture, NORM-BASED, barrier, round54]
 lean:
 statement_sha: bc34346eb7e64855
 ---
@@ -35,3 +35,4 @@ The answer to the warning of task (2), round 54 line 04: a split of the terms at
 
 - 2026-11-22 created in round 54 by line 04.
 - 2026-11-23 adopted into the ledger from round 54 (`attacks/round54-second-layer/`); refereed by attacks/round54-second-layer/05-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S39487]
 kind: theorem
 title: reduction - RC_a (S39486) for one minimal list gives log2 of the peak ratio at most ((1 + C 2^a) 2^a + 2) s^(a/(1+a)) L^(1/(1+a)) + log2(s+1), hence fs(W_m^(x)J) >= n^((1+a)/a - o(1)) for J <= m^o(1)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S2300, S4394, S39480]
@@ -41,3 +41,4 @@ What it does not give: a bound on $\chi(W_m^{\otimes J})$ or on a stalled decomp
 
 - 2026-11-23 created in round 60 by line 03 (structured block elimination).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); one-sided assumes/concludes moved to related: S39486; refereed by attacks/round60-skeleton-uncertainty/09-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

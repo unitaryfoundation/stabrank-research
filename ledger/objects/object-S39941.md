@@ -16,12 +16,12 @@ Phases are $\mathbb Z_4$-quadratic phases on $\mathbb F_2^m$; $e_1,\dots,e_m$ ar
 
 ## Proved, not refereed (4)
 
-- [[S39942-trace-theorem-shadow-bound-for-direct-sum-arguments|S39942]] **proved** trace theorem - a direct-sum argument for W_m on isolating flats certifies at most 4 kappa Q(floor(log2 t)+2) times Q(D), and Q(floor(log2 t)+2) for clean families (theorem, priority high, declared refereed)
-- [[S39943-direct-sum-gain-needs-kappa-rich-families|S39943]] **proved** direct-sum barrier for W_m - clean and random lossy families certify gain at most 9.7 t^0.468, gain m^eta needs W-content kappa >= m^(eta/2)/4 or exponential AND at scale log m, and the canonical family is GAIN itself (proposition, priority high, declared refereed)
-- [[S40130-absolute-trace-bound-for-W-m-on-any-read-set|S40130]] **proved** absolute trace bound - on any read set U, fs_U(W_m) <= sum_j c(S_j) Q(m+1-|S_j|) <= 2 kappa(U) Q(m-1); clean read sets certify nothing beyond Q(m-1); fs(W_5) <= 4 + Q(5) (proposition, priority high, declared refereed)
-- [[S40131-certificate-barriers-are-target-free-and-cap-fs-W-m-at-order-m-squared|S40131]] **proved** the certificate barriers S4455, S4476, S4517 are target-free - stabilizer certificates, Pauli elimination and Gauss covers prove at most order m^2 for fs(W_m) and fs_U(W_m), so they cannot prove FSW or GAIN (proposition, declared refereed)
+- [[S39942-trace-theorem-shadow-bound-for-direct-sum-arguments|S39942]] **proved** trace theorem - a direct-sum argument for W_m on isolating flats certifies at most 4 kappa Q(floor(log2 t)+2) times Q(D), and Q(floor(log2 t)+2) for clean families (theorem, priority archived, declared refereed)
+- [[S39943-direct-sum-gain-needs-kappa-rich-families|S39943]] **proved** direct-sum barrier for W_m - clean and random lossy families certify gain at most 9.7 t^0.468, gain m^eta needs W-content kappa >= m^(eta/2)/4 or exponential AND at scale log m, and the canonical family is GAIN itself (proposition, priority archived, declared refereed)
+- [[S40130-absolute-trace-bound-for-W-m-on-any-read-set|S40130]] **proved** absolute trace bound - on any read set U, fs_U(W_m) <= sum_j c(S_j) Q(m+1-|S_j|) <= 2 kappa(U) Q(m-1); clean read sets certify nothing beyond Q(m-1); fs(W_5) <= 4 + Q(5) (proposition, priority archived, declared refereed)
+- [[S40131-certificate-barriers-are-target-free-and-cap-fs-W-m-at-order-m-squared|S40131]] **proved** the certificate barriers S4455, S4476, S4517 are target-free - stabilizer certificates, Pauli elimination and Gauss covers prove at most order m^2 for fs(W_m) and fs_U(W_m), so they cannot prove FSW or GAIN (proposition, priority archived, declared refereed)
 
 ## Refereed (1)
 
-- [[S39944-weight-window-cap-for-W-m|S39944]] **refereed** weight-window cap - W_m equals a combination of 4 binom(m, <=R) phases off the weights 4R+5, 4R+9, ...; FSW must read weight >= 13, and FSW and GAIN are statements about a function supported on weights >= 13 (proposition)
+- [[S39944-weight-window-cap-for-W-m|S39944]] **refereed** weight-window cap - W_m equals a combination of 4 binom(m, <=R) phases off the weights 4R+5, 4R+9, ...; FSW must read weight >= 13, and FSW and GAIN are statements about a function supported on weights >= 13 (proposition, priority archived)
 

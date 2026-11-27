@@ -4,7 +4,7 @@ aliases: [S2960]
 kind: theorem
 title: "Zero-support kernel refinement law, non-refining flat disjointness, and monotone column-class growth"
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -14,7 +14,7 @@ concludes: []
 related: [S2149, S2762, S2763, S2961, S2962, S2963, S2964, S2965]
 proofs: [attacks/round31-argon/34-singleton-pinning-downward-cascade.md]
 referees: [attacks/round35-repair/referee-R10.md]
-tags: [dicke, affine-flats, zero-support-kernel, column-classes, refinement-law, codimension]
+tags: [Dicke, affine-flats, zero-support-kernel, column-classes, refinement-law, codimension]
 statement_sha: 7ab060fe7c004629
 ---
 
@@ -48,3 +48,4 @@ Proved in `attacks/round31-argon/34-singleton-pinning-downward-cascade.md` (Sect
 - 2026-10-22: Created and proved in Round 31 Wave 3 by Agent 34.
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R10.md`): Minor. Rank formula, sandwich and disjointness all check. Inclusion $\mathrm{Ref}_H(A_T,x_0)\subseteq\mathrm{Ref}_H(A_T)$ is unargued but follows from clause 2's class count. |
 - 2026-10-30 attacks/round36-referee/Z4-report.md: route 34 never cites S2568; the kernel subflat comes from S2761 and S2560.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

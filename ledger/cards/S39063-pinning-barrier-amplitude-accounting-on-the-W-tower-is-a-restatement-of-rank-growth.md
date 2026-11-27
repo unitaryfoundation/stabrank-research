@@ -14,7 +14,7 @@ related: [S38190, S38297, S38299, S38721, S38761, S38608, S39064, S39065]
 proofs: [attacks/round59-bk-star/12-large-m-scalars.md]
 referees: [attacks/round59-bk-star/15-referee-12.md]
 superseded_by:
-tags: [barrier, amplitude-accounting, conditioning, fidelity, extent, W-tower, norm-based]
+tags: [barrier, amplitude-accounting, conditioning, fidelity, extent, W-tower, NORM-BASED]
 lean:
 statement_sha: daf8a70940e62e45
 ---

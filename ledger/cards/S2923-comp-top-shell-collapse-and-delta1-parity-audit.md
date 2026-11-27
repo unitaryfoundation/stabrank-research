@@ -4,7 +4,7 @@ aliases: [S2923]
 kind: computation
 title: Computational verification of top-shell even multiplicity, mod-varpi-cubed collapse, and delta-1 parity confinement on Dicke layers
 status: proved
-priority: normal
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -37,3 +37,4 @@ Verified in `scripts/round31_wave2_dicke_ov3.py` (Experiment 2A–2B) and docume
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Overclaimed. Only deep pieces built; shallow and low are a comment. Mod-$\varpi$ ANF argument shows no completion exists for 10 of 12; other 2 have $T_*<k$. Checks true by construction. "Mod $\varpi^5$" is $v\ge3$
 - 2026-10-30 attacks/round35-repair/W2-C-report.md: S2602 entry dropped; computation on S2922, not on S2602; stays Overclaimed with its History note, no successor.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: audit of S2400 and S2922; no step rests on S2401.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

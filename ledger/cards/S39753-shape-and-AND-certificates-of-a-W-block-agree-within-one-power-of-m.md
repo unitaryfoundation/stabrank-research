@@ -4,7 +4,7 @@ aliases: [S39753]
 kind: proposition
 title: shape versus AND certificates - on every decomposition of W_m (x) Psi the survival-weighted and the full marginal Q-prices agree within 2m, and the FSW certificate F_1/(2 mu_Q) lies between C_A/(2m) and (m+1) C_A, C_A the AND certificate of S39443
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S39443, S39522, S39750]
@@ -44,3 +44,4 @@ Context. $G$ is the creation ratio $\rho_1$ of S39522 up to a factor 2 ($\frac12
 
 - 2026-11-23 created in round 60 by referee 11 (of referee 06's cards).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

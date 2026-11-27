@@ -4,7 +4,7 @@ aliases: [S4574]
 kind: theorem
 title: Every (6,11,8) map is nine rank-2 forms on a spread of the elliptic quadric plus a doubled bent, and no (8,m,8) map has m <= 12, so constant-weight maps cannot improve E(8) <= 14
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S0001, S0039, S4570]
@@ -38,3 +38,4 @@ Since $E(8)\le14$ is the tensor bound and $E(8)\le13$ is what would improve the 
 
 - 2026-10-31 created in round 40 by agent M04.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U09.md`): Minor. Clause 1 and the nonexistence for $m\le12$ verified. The term count holds with multiplicity, since repeated coordinates give fewer phases; repaired before sealing.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S4355]
 kind: lemma
 title: Ambient rank-one piece on chain cells at every p, with depth at most e_sh for a shift of shallow difference
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S3920, S4345]
@@ -44,3 +44,4 @@ Proof: 1, 2, 3 are S4345(3), (4). For 4, $D_p = \Lambda(d)$ with $\Lambda$ linea
 
 - 2026-10-31 created in round 38 by agent P04, part of the true core of S3337 clause 3.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q08.md`): Correct. All four clauses follow from S4345(2), (3), (4): partial sums, $\Omega_{T,\xi}\subseteq A_{T,a(\xi)}$, and $D_p=\Lambda(c)-\Lambda(c-d)$ with $\mu_4$ coefficients acting on an $R$-module. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3878]
 kind: theorem
 title: zero-crosstalk web correcting deep 3-cells on high parity hulls
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0420, S2240, S2260, S2343, S3870, S4080]
@@ -41,3 +41,4 @@ Proof. Fix $(T,a)$. By [[S2401]] the two parities $\lambda_{l_1}\oplus\lambda_{l
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S2802(1).
 - 2026-10-30 attacks/round36-referee/Z1-report.md: leader parity is S4080(5); the second parity is fixed by the slice.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. Sign matrix with 3 columns has invariant factors dividing $(1,2,2)$, so $f_l\in\varpi^{-(e_{\mathrm{sh}}+2)}R$; hulls of the two slices are disjoint; pointwise case split at $|T_{\mathrm{deep}}(x)|\in\{0,2,3\}$ holds. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

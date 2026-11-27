@@ -4,7 +4,7 @@ aliases: [S4081]
 kind: theorem
 title: Outside-layer exact 3-cell vanishing, gap cap delta in {1,2}, and mixed-layer cap e_3 <= 2, e_1 <= 4 with range e_3 >= -1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S2240, S2241, S2400]
@@ -52,3 +52,4 @@ Proof. Clauses 1, 2: at a point off $U_{\le T_*}\cup\Lambda_k$ the three active 
 - 2026-10-30 created in round 36 by agent Z1 as successor of S2402.
 - 2026-10-30 attacks/round36-referee/Z1-report.md: successor of S2402.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N33.md`): Correct. Full table of $\alpha$ recomputed: $\delta=2$ gives $(e_1,e_3)=(2,0),(3,1),(4,2),(1,-1)$; $\delta=1$ gives $(1,0),(2,1),(3,2)$. Matches sealed range and caps. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

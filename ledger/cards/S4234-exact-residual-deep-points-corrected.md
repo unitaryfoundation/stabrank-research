@@ -4,7 +4,7 @@ aliases: [S4234]
 kind: theorem
 title: exact residual (corrected S0054): layer points off cl_k(U) have nu_T(y) > (2/k)(T+1-a_N)-3 at every k >= 2; at k = 5 a cheap decomposition has (1-o(1))N such points and off-U depth above that threshold
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round36-referee
 uses: [S0041, S0047, S4170]
@@ -65,3 +65,4 @@ Companion facts in the old Description: depth alone is cheap ([[S0055]]); junk r
 
 - 2026-10-31 created in round 36 by agent Y7 as the corrected form of [[S0054]] (`attacks/round36-referee/Y7-report.md`).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N114.md`): Correct. Clauses 1 to 4 rederived at every $k\ge2$; real $T$ survives because $D+k/2>T+1$ when $D>T$; uniform count checked in all cases of $(\epsilon',T)$, including $\epsilon'\ge3/5$ and $T<1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

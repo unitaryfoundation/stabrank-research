@@ -15,7 +15,7 @@ concludes: []
 related: [S0351, S0622, S2149, S4151]
 proofs: [attacks/round31-argon/28-affine-plane-3point-protrusion-k3-k5.md#thm-51, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, disjoint-pair-reflection, deep-cell-slicing, outside-layer-forcing, third-layer, fifth-layer, round31]
+tags: [Dicke, disjoint-pair-reflection, deep-cell-slicing, outside-layer-forcing, third-layer, fifth-layer, round31]
 superseded_by: S4151
 statement_sha: 5b6ce4748e393d97
 ---

@@ -14,7 +14,7 @@ related: [S2422, S2142, S2143, S2144, S2145, S2241, S2242]
 proofs: [attacks/round31-argon/07-repair-s2144-outside-layer-carry.md#thm-31, attacks/round36-referee/referee-N02.md, attacks/round36-referee/Z2-note.md#sec-2]
 referees: [attacks/round36-referee/referee-N25.md]
 superseded_by:
-tags: [dicke, downward-induction, carry-pruning, outside-layer-vanishing, reed-muller, venn-cell, successor]
+tags: [Dicke, downward-induction, carry-pruning, outside-layer-vanishing, reed-muller, venn-cell, successor]
 lean:
 statement_sha: 1faa0c6c20928632
 ---

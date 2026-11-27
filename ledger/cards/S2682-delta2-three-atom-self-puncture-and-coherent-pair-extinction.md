@@ -4,7 +4,7 @@ aliases: [S2682]
 kind: theorem
 title: Delta-2 single-atom confinement, three-atom self-puncture, and global extinction of delta-ge-3 and coherent-pair 3-cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 created: 2026-10-22
 round: attacks/round31-argon
@@ -52,3 +52,4 @@ Proved in `attacks/round31-argon/20-top-shell-4overlap-parity-hyperplane.md` Sec
 - 2026-10-30 attacks/round36-referee/Z1-report.md: clause 2 uses S2401(2), now S4080(2). S2402 is never invoked (attacks/round36-referee/referee-N07.md).
 - 2026-10-30 Round 36: uses trimmed per referee N07; attacks/round36-referee/Z5-report.md.
 - 2026-10-31 Clause 3 names Branch 1 with its own parenthesis as hypothesis, and that branch is S4262(3)(a); see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

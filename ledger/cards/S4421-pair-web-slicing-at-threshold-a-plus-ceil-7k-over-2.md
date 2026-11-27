@@ -4,7 +4,7 @@ aliases: [S4421]
 kind: theorem
 title: Pair-web slicing at threshold a + ceil(7k/2) for every a >= min(k, a_N), and the k = 2, 3 bounds
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0041, S0047, S2243, S3621]
@@ -14,7 +14,7 @@ related: [S2544, S3832, S4064, S4170, S2880, S3631, S0351, S0338, S1125]
 proofs: [attacks/round38-prove/P11-note.md#s2544]
 referees: [attacks/round38-prove/referee-Q20.md]
 superseded_by:
-tags: [dicke, pair-web, slicing, second-layer, third-layer, successor, round38]
+tags: [Dicke, pair-web, slicing, second-layer, third-layer, successor, round38]
 lean:
 statement_sha: 58e3b44cafeff949
 ---
@@ -46,3 +46,4 @@ Proof: [[S2243]] at $T_1$ gives a web of depth $\le4$ equal to the layer off $U_
 - 2026-10-31 created in round 38 by agent P11 as successor of S2544.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q20.md`): Correct. S2243 at $T_1\ge k$; pair pieces lie on $A_P$; S3621(1) at $X=U^{\mathrm{pair}}\cup E$ with $a\ge\min(k,\lceil\log_2\lvert P\rvert\rceil)$; direct count if $\Lambda_k\subseteq X$. Clauses 2, 3 are arithmetic, rechecked. 
 - 2026-10-31 Created in round 38 as successor of S2544: S3832 with $a_N$ replaced by any $a\ge\min(k,a_N)$, via S3621; see attacks/round38-prove/P11-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -3,7 +3,7 @@ id: S3321
 title: Injective Linear-Parity Separation of Branches for Type 2+1+1 Deep 4-Cells
 kind: theorem
 status: refereed
-priority: high
+priority: archived
 tags: [round32, unit-pivot, 4-cell, type-2plus1plus1, parity-injectivity, affine-subflat]
 uses: [S2342, S2680, S2940, S3660, S3661]
 related: [S3322, S3325]
@@ -32,3 +32,4 @@ Moreover, the map $b \mapsto a(b) := \bigl(a_1(b), a_2(b), a_3(b)\bigr) \bmod 2 
 - 2026-10-30 attacks/round35-repair/succ-04-report.md: read branches from S3320 as realized branches of S3660; injectivity holds at every gap, proof in attacks/round35-repair/succ-04-note.md section 2, which invokes none of S3000, S3002, S3081.
 - 2026-10-30 attacks/round35-repair/W2-H-report.md: re-pointed as in attacks/round35-repair/succ-04-report.md, uses becomes S2342, S2680, S2940, S3660, S3661; note section 2 replaces S3081(1).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N68.md`): Minor. Parity lock and injectivity re-derived from S3660, S3661 and (F3), (F4). Sealed "from S3320" points at a refuted card; read as the branches of S3660, all clauses hold. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

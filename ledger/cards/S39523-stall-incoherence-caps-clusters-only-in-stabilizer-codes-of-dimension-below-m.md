@@ -4,7 +4,7 @@ aliases: [S39523]
 kind: lemma
 title: clusters at a stall - if a stabilizer code of dimension D contains a term of a decomposition of W_m (x) Psi with more than D units, some unit pair is shared by at most 5 Delta terms of the code; so incoherence caps Sinha-Lovitz clusters only in codes of dimension below m
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S38251]
@@ -14,7 +14,7 @@ related: [S2300, S2301, S38016, S38330, S39520]
 proofs: [attacks/round60-skeleton-uncertainty/04-embedding-adversary.md]
 referees: [attacks/round60-skeleton-uncertainty/07-referee-04.md]
 superseded_by:
-tags: [W-tower, stall, incoherence, clustering, Sinha-Lovitz, barrier]
+tags: [W-tower, stall, incoherence, clustering, sinha-lovitz, barrier]
 lean:
 statement_sha: f2a82138a133c2a6
 ---
@@ -48,3 +48,4 @@ Reading (SKETCH): stall incoherence and Sinha–Lovitz clustering barely interac
 
 - 2026-11-23 created in round 60 by line 04 (embedding adversary).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/07-referee-04.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

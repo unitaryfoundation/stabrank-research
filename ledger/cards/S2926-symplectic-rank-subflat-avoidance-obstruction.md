@@ -4,7 +4,7 @@ aliases: [S2926]
 kind: lemma
 title: Symplectic rank subflat-avoidance obstruction and minimum quadric-atom density on 3-way intersections
 status: refereed
-priority: high
+priority: archived
 created: 2026-10-22
 date: 2026-10-22
 round: attacks/round31-argon
@@ -41,3 +41,4 @@ Proved in `attacks/round31-argon/32-computational-wave2-dicke-ov3.md` (Section 4
 - 2026-10-30 round 35 referee (`attacks/round35-repair/referee-R07.md`): Correct. Radical grows by at most $c$; classical Dickson sum gives the density bound. |
 - 2026-10-30 attacks/round36-referee/Z1-report.md: a lemma on one quadratic form, proved by Dickson's theorem (R07); S2401 is not invoked.
 - 2026-10-31 A lemma on one quadratic form, by Dickson's theorem; route 32 never cites S2340 or S2341; see attacks/round36-referee/Y10-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

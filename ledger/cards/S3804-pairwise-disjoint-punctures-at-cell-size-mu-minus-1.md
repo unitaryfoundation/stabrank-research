@@ -4,7 +4,7 @@ aliases: [S3804]
 kind: proposition
 title: punctures of a cell of size mu - 1 are pairwise disjoint, with Kraft sum below 1 on the hull
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2100, S3801, S3802]
@@ -40,3 +40,4 @@ Proof. A point of $B_{l_1}\cap B_{l_2}$ with $l_1\ne l_2$ would have $|T(x)|\ge\
 
 - 2026-10-30 created in round 35 by agent W2-B as a successor of S2484, clause 3.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R10.md`): Correct. Disjointness by counting; direction clause by note N1; $|T(x)|-|T|=1$ off $\Omega_T$ gives the equality via S3802 with $F=F_*$; codimensions by S3801 and sum $<1$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

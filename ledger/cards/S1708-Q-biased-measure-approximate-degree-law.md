@@ -4,7 +4,7 @@ aliases: [S1708]
 kind: question
 title: biased-measure approximate-degree law - is deg^(p)_eps0(F) <= C_p chi(F)^beta for fixed dyadic p and beta < 1/4
 status: stated
-priority: normal
+priority: parked
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0001, S1425]
@@ -32,3 +32,4 @@ At $p=\frac12$ this is [[S1425]]. By [[S1707]], every counterexample to S1425 of
 
 - 2026-10-10 created in round 30 by route 05.
 - 2026-10-10 checked by round 30 route 11 (`attacks/round30-structure/11-referee-05.md` Section 7): well posed ($p=\frac12$ is S1425 verbatim; the transfer of counterexamples follows from [[S1707]]). Question, status stays `stated`.
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.

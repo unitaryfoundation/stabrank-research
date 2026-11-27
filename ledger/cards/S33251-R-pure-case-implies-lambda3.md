@@ -4,7 +4,7 @@ aliases: [S33251]
 kind: theorem
 title: reduction - the pure case S32940 with eps gives lambda(3) >= 1/2 + 5 eps / 61; so S32940 is equivalent to R1, and pi(b) <= gamma(3,b) + (56/5)(gamma(3,b) - ceil(b/2))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0030, S0326, S0350, S32800, S33250]
@@ -35,3 +35,4 @@ Route file Section 2.2, Theorem 2. Take an optimal decomposition over $\mathcal 
 
 - 2026-11-21 created in round 52 by line 14.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/28-referee-14.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

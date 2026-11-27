@@ -4,7 +4,7 @@ aliases: [S37060]
 kind: proposition
 title: a nine-term local padding whose padded top term is the unique term of maximal dimension - the petal family h_f has rank 2^f+1, and for f=3 the petal decomposition is profile-minimal optimal
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round55-beyond-linear
 uses: [S0001, S0030, S36862]
@@ -39,3 +39,4 @@ Proof idea. The support $\mathcal P_f$ ($3\cdot2^f$ points) has as affine relati
 
 - 2026-11-23 created in round 55 by line 18 (LNP0).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); refereed by attacks/round55-beyond-linear/22-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

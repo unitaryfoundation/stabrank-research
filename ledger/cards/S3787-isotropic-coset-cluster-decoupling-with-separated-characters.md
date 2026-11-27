@@ -4,7 +4,7 @@ aliases: [S3787]
 kind: proposition
 title: Isotropic coset cluster decoupling when the cluster characters stay distinct on every coset
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0100, S0424, S0425, S3785]
@@ -46,3 +46,4 @@ Whether the $a_{\max}$ inequality of S2461(2) survives without (H) is open: R02'
 
 - 2026-10-30 created in round 35 by agent W2-A, successor of S2461, S2466(3).
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N16.md`): Correct. (H) gives one character per class on each coset; S0424 on $U$ (rechecked by a subgroup-averaging argument) gives $\varpi^{e_U}t_\alpha(x_C)\in R$; a sign moves it along the coset. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

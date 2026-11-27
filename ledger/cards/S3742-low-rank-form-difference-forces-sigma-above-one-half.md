@@ -4,7 +4,7 @@ aliases: [S3742]
 kind: lemma
 title: A nonzero form difference of rank below 2s forces the QUP bias Sigma above 1/2
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2324]
@@ -35,3 +35,4 @@ Proof in `attacks/round35-repair/succ-13-15-note.md`, section S3742. The definit
 
 - 2026-10-30 created in round 35 by agent succ-13-15 as a successor of S3511.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R04.md`): Correct. With `qup2.tex` definitions, the $2^{s-1}$ elements of $a+2\mathbb Z_4^{s-1}$ all have $\rho=r\ne0$, so $\Sigma\ge2^{s-1-r/2}\ge2^{-1/2}$; both index cases checked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

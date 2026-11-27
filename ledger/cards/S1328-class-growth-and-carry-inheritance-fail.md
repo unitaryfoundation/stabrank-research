@@ -4,7 +4,7 @@ aliases: [S1328]
 kind: proposition
 title: no class-growth law and no carry inheritance for 0/1 targets - sieve towers have one valuation class; top carries of 0/1 targets need not be 0/1
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0100, S0164, S0169, S0125, S0940, S0583, S0581]
@@ -35,3 +35,4 @@ Answers the two structural hopes of route 36's brief negatively. The tower norma
 
 - 2026-10-10 created in round 29 by route 36.
 - 2026-10-10 refereed Correct after fixes by round 29 route 46 (`attacks/round29-depth/46-referee-36.md` Section 8; `uv run --with numpy python scripts/r29_46_checks.py s1328`: $u'\otimes u'$ identity, $v(g)=(0,0,2)$, carry value $-1$ at $1111$, sieve identity and $g=\varpi^4/4=-1$, profile $(4,4,4,4)$, all exact). Statement fixed before first build: old "Hence there are no constants $c\ge1$, $\delta>0$ such that $|W_{j+c}|\ge(1+\delta)|W_j|$ for all $j$ with $j+c<e$, in every rank-attaining decomposition of every $0/1$ target.", new: the same for $c\in\{1,2,3\}$, larger $c$ conditional on [[S0134]] (the only rank-attaining witness has $e=4$, where the condition is vacuous for $c\ge4$). Description: $V_4^{\otimes m}$ is not rank-attaining. Status set to refereed.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

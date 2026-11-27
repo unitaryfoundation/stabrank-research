@@ -4,7 +4,7 @@ aliases: [S0391]
 kind: theorem
 title: single-class unit lifts - minimality-free reformulation, parity, 2-point graph and component bounds
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round26-towers
 uses: [S0100, S0144, S0164, S0380]
@@ -36,3 +36,4 @@ Props 3.2, 3.4, 3.7 and Cor 3.5 of `attacks/round26-towers/02-tall-towers.md`; r
 
 - 2026-10-06 created by the coordinator at review as the unambiguous restatement of S0389 (round 26 route 02, agent 02's results).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N67.md`): Minor. All four items re-derived. Route Prop 3.4's equality $h=v(\sum\gamma_i\sigma_i)$ fails for the proof's $\zeta$; only $h\le v(\cdot)$ holds, and items 3 and 4 need only that. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

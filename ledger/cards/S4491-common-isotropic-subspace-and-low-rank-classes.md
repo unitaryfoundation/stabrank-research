@@ -4,7 +4,7 @@ aliases: [S4491]
 kind: theorem
 title: classes within rank distance rho of an m-dimensional affine space force s >= 2^(iso(U) - rho) >= 2^(floor(n/(m+1)) - rho), and the half-rank form tight on the tower
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0001, S4490]
@@ -44,3 +44,4 @@ For $s<n^3$: $m\ge n/(3\log_2n+1)-1$. A decomposition of depth at most $2\lceil\
 
 - 2026-10-31 created in round 39 by agent L05.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T09.md`): Correct. Both iso bounds rederived, including $n\ge(m+1)d$; on isotropic $Z$ the forms $B_j+B_0$ and $B_j+C_j$ coincide, so S4490(1) gives $s2^\rho\ge2^{\mathrm{iso}(U)}$. Tower, $m=0$, $n=3$ tests hold. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

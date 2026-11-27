@@ -14,7 +14,7 @@ related: [S1420, S1700, S1703, S1704, S1710, S0023]
 proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 referees: [attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
 superseded_by:
-tags: [MOD3, lower-bound, approximate-rank, extent, Sinha-Lovitz, round31]
+tags: [MOD3, lower-bound, approximate-rank, extent, sinha-lovitz, round31]
 lean:
 statement_sha: 0cd489777cfea33e
 ---

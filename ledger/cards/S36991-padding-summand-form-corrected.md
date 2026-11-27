@@ -4,7 +4,7 @@ aliases: [S36991]
 kind: proposition
 title: padding summand form (corrected S36860) - sub-sums of profile-minimal optimal decompositions are profile-minimal optimal; hull, overhang and symmetry moves, with the overhang count for partners meeting the top support
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
 uses: [S0001, S0316, S36474]
@@ -35,3 +35,4 @@ Corrected version of S36860, found by the referee of line 12: S36860(d) omits th
 
 - 2026-11-22 created in round 55 by the referee of line 12, correcting S36860(d).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

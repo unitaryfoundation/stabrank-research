@@ -4,7 +4,7 @@ aliases: [S4377]
 kind: lemma
 title: A pair of phases with character ratio needs no bound on its own coefficients
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round38-prove
 uses: [S0100]
@@ -38,3 +38,4 @@ Proof: with $H_j=\{\mu=j\}$ the states $\phi_j=\tau_a\mathbf 1_{H_j}$ lie in $\S
 - 2026-10-31 created in round 38 by agent P06.
 - 2026-10-31 round 38 referee (`attacks/round38-prove/referee-Q12.md`): Correct. $\phi_0,\phi_1\in\Sigma(V)$ with disjoint non-empty supports; $h=g_0\phi_0+g_1\phi_1$ integral forces $g_j\in R$. Checked at $M=2$, $e=0$. |
 - 2026-10-31 Created in round 38: a character pair needs no bound on its own coefficients; attacks/round38-prove/P06-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

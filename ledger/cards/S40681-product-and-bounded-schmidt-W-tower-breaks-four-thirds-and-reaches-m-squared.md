@@ -4,7 +4,7 @@ aliases: [S40681]
 kind: theorem
 title: product and bounded-Schmidt-rank W-towers beat 4/3 at layer 3 and approach m^2 at constant height (NORM-BASED)
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
 uses: [S0001, S0004, S0030, S0301, S33590, S33862, S37385, S40680]
@@ -43,3 +43,4 @@ Immediate consequences of the Robust Shell-$E_\infty$ bound [[S40680]]:
 ## History
 
 - 2026-11-25 created in round 62 by line 08 (wave 2).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

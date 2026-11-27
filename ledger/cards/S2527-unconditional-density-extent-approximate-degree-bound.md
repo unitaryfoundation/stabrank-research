@@ -14,7 +14,7 @@ related: [S1421, S1425, S1483, S1702, S1703, S1704, S2526]
 proofs: [attacks/round31-argon/12-approx-degree-feature-clustering.md, "literature: Sinha and Lovitz, arXiv:2610.06819 (2026)"]
 referees: [attacks/round37-referee/referee-R26.md]
 superseded_by:
-tags: [approximate-degree, extent, coefficients, Sinha-Lovitz, round31]
+tags: [approximate-degree, extent, coefficients, sinha-lovitz, round31]
 lean:
 statement_sha: f4884f4fa1f08fd3
 ---

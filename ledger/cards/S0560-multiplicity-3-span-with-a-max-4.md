@@ -4,7 +4,7 @@ aliases: [S0560]
 kind: computation
 title: a multiplicity-3 basis of dimension 6 on 6 qubits spans a rigid V with a_max(V) = 4; the K <= 3 lattice lemma needs C >= 4
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-06
 round: attacks/round28-amax
 uses: [S0100, S0101, S0120, S0392, S0562]
@@ -32,3 +32,4 @@ A two-level sign chain ([[S0562]]): a top pair $u,u'=(-1)^{q}\mathbf 1_{G}$ on $
 
 - 2026-10-06 created and computed in round 28 by route 02.
 - 2026-10-07 refereed Correct, round 28 route 06 (`attacks/round28-amax/06-referee-r28.md`): both examples recomputed with independent $\Sigma(V)$ and lattice code (`scripts/r28_06_route02.py`, logs `attacks/round28-amax/data/r28_06_scan_L1.log`). Correction: the two-level chains of `r28_02_chain.py 1 40 1 9 3` live on $5$ qubits ($m=4$, one level qubit), not $6$; the Statement on $6$ qubits holds by the trivial embedding $V\otimes\delta_0$ (same rays, multiplicity and lattices). Of the $24$ chains with $M=6$ in that run, $12$ (not $9$ of $15$) have $a_{\max}=4$; histogram identical to the route's.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

@@ -4,7 +4,7 @@ aliases: [S3873]
 kind: theorem
 title: gap-3 third pieces of a leader pair, extinction and two-cell emptiness on the leader atom
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2240, S3870, S3871, S3872]
@@ -42,3 +42,4 @@ W2-E-note section 5. Route 36 Theorem 3.1(2), proof line 143.
 
 - 2026-10-30 created in round 35 wave 2 by agent W2-E, successor of S3001(2).
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R29.md`): Correct. S3872(1) and S3871 force the atom $\zeta_{12}$ and $e_3=e_{\mathrm{diff}}$; S2240(1) plus $e_1\ge e_{\mathrm{sh}}+3$, $e_{\mathrm{diff}}\ge e_{\mathrm{sh}}+1$ empties the 2-cell; the set identity follows from cell disjoi
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

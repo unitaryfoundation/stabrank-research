@@ -4,7 +4,7 @@ aliases: [S4022]
 kind: theorem
 title: Downward cutoffs with deep exponents and hull-dimension pruning of deep cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S4010, S4011, S4015, S4018, S4021]
@@ -43,3 +43,4 @@ The route's Stage 2 punctures are by $H_{\mathrm{deep}}$ only. Here all of $H\se
 
 - 2026-10-30 created in round 35 by agent W2-L, successor of S3204 clause 2.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N71.md`): Correct. $b_{\mathrm{deep}}(m)$ is a cell exponent on $F_*(T)$; S4015 gives $>2^{d_*-b-1}$ punctures, the union bound gives $<M2^{d_{\mathrm{cut}}(m+1)}$; the two contradict. Strictness uses $T\ne\emptyset$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

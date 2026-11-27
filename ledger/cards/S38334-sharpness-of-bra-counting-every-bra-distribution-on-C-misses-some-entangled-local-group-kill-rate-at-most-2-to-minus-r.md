@@ -4,7 +4,7 @@ aliases: [S38334]
 kind: proposition
 title: sharpness of bra counting - for every distribution of stabilizer bras on C and every r there is a C-local group of a stabilizer state of entanglement r that is hit with probability below 2^(-r); the random-bra count S38332 is sharp up to the constant 12 among decomposition-independent bra families
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S38331]
@@ -35,3 +35,4 @@ Average over a uniform isotropic $L$ of dimension $m-r$: it contains a fixed non
 
 - 2026-11-23 created in round 58 by line 03.
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); refereed by attacks/round58-tower-growth/08-referee-03.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

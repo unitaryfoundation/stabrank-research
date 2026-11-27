@@ -4,7 +4,7 @@ aliases: [S2481]
 kind: theorem
 title: Kraft subflat-slicing zero-overhead theorem for non-flat cells
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-22
 round: attacks/round31-argon
 uses: [S0100, S0423, S0424, S0710, S2100, S2101, S2480, S4192, S4242, S4312]
@@ -45,3 +45,4 @@ Resolves `S2108` (`L2`) in the Kraft subcritical regime: because character separ
 - 2026-10-30 Needs subset restriction and the odd bound with $k\le d_0$ a hypothesis, kept in S4192. attacks/round36-referee/Y3-report.md.
 - 2026-10-31 Uses the isotropic-coset clause only, kept in S4242(2); attacks/round36-referee/Y8-report.md.
 - 2026-10-31 Clause 3 uses only the end bound of S2220(2) on a pairwise separating $W$, kept in S4312; its sealed 'S2220' now reads S4312; see attacks/round37-referee/Y15-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

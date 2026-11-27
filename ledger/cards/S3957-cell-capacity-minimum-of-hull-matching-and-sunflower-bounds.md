@@ -4,7 +4,7 @@ aliases: [S3957]
 kind: proposition
 title: Cell capacity bounded by the minimum of the hull, swap, matching and Erdos-Rado bounds
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0041, S2820, S2821, S3950, S3955, S4302]
@@ -14,7 +14,7 @@ related: [S3125, S3954, S3956, S2802]
 proofs: [attacks/round31-argon/42-sunflower-disjoint-pair-cell-collapse.md#thm-61]
 referees: [attacks/round37-referee/referee-R29.md]
 superseded_by:
-tags: [round35, dicke, fixed-k, erdos-rado-sunflower, cell-capacity]
+tags: [round35, Dicke, fixed-k, erdos-rado-sunflower, cell-capacity]
 lean:
 statement_sha: 5bb2141146ddea42
 ---
@@ -42,3 +42,4 @@ Route 42 Theorem 6.1(1), first bullet. Referee: `attacks/round35-repair/referee-
 - 2026-10-30 created in round 35 by agent W2-I as the successor of the surviving clause of S3125.
 - 2026-10-31 The term $k!\,p_{\max}^k$ is S3124(1), which stands in S4302(1); attacks/round36-referee/Y14-report.md.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R29.md`): Correct. $F=\mathrm{aff}(E)$ is its own layer hull, so S2820(3), S2821(3) bound $|F\cap\Lambda_k|$; S3955 with $\nu(E)\le p_{\max}$; S4302(1) is Erdos-Rado. Case $r_1=k$ is one point. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

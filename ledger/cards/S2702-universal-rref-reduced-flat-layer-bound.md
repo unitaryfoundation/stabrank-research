@@ -12,7 +12,7 @@ author: round31-argon-21
 uses: [S0001, S1640, S2560, S2562, S2700]
 related: [S0045, S0351, S0622, S2149, S2567, S2703, S2705, S2707]
 proofs: [attacks/round31-argon/21-column-class-meet-3way-k3.md]
-tags: [dicke, affine-flats, rref-information-set, column-multiplicity, layer-bound]
+tags: [Dicke, affine-flats, rref-information-set, column-multiplicity, layer-bound]
 referees: [attacks/round35-repair/referee-R05.md]
 statement_sha: a3e268fbe6d91c66
 ---

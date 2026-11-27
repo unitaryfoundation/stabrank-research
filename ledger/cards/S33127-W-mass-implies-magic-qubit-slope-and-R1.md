@@ -4,7 +4,7 @@ aliases: [S33127]
 kind: theorem
 title: W-mass stability (S33122) implies chi(phi tensor W_b) >= (1/2 + min(eps, eta/12)) b for every non-stabilizer phi, hence lambda(3) > 1/2 and liminf chi(D^n_2)/n > 1/2
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0004, S0373, S0320, S32892, S33120]
@@ -37,3 +37,4 @@ With [[S33124]] this shows that [[S32869]] implies $\lambda(3)\ge\frac12+\min(\e
 
 - 2026-11-21 created in round 52 by line 13.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/20-referee-13.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

@@ -4,7 +4,7 @@ aliases: [S1043]
 kind: computation
 title: all 2-term decompositions of w_k for k <= 8; for n = 7, 8, 9 the sieve pair is the unique optimal decomposition of t_2^(n)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0001, S0100, S0182, S0373]
@@ -35,3 +35,4 @@ Computed by slice-lemma lifts ([[S0373]](4), all levels have $\chi=2$) from the 
 
 - 2026-10-10 created in round 29 by route 22.
 - 2026-10-10 refereed Correct by round 29 route 49 (`attacks/round29-depth/49-referee-22.md`).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

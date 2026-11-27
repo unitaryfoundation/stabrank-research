@@ -4,7 +4,7 @@ aliases: [S33532]
 kind: theorem
 title: every optimal decomposition of W_m has a term of support dimension below max(7, 2 log2(m-1)); a term below 7 if every term has at most 2^(D/2-1) non-orthogonal partners
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0030, S33060, S33530, S33531]
@@ -14,7 +14,7 @@ related: [S33230, S33063, S33064, S32865, S33536, S33535, S4522, S33534]
 proofs: [attacks/round52-first-rungs/30-adaptive-w-stability.md]
 referees: [attacks/round52-first-rungs/35-referee-30.md]
 superseded_by:
-tags: [W-state, stability, norm-based, lower-bound]
+tags: [W-state, stability, NORM-BASED, lower-bound]
 lean:
 statement_sha: fa2df0fe8bc9d9ea
 ---
@@ -35,3 +35,4 @@ Theorem 3 and Corollary 4 of the route file. NORM-BASED. By [[S33530]], non-orth
 
 - 2026-11-22 created in round 52 (wave 3) by line 30.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/35-referee-30.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

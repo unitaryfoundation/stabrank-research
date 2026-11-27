@@ -4,7 +4,7 @@ aliases: [S3842]
 kind: theorem
 title: Parity-hull active-cell Kraft inequality and partner forcing on the full web
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S0001, S0041, S2621, S2940, S3841, S4090]
@@ -42,3 +42,4 @@ Route 33 Theorem 4.3(1); `attacks/round35-repair/referee-R08.md`, section S2946.
 - 2026-10-30 created in round 35 by agent W2-D as successor of clause 1 of S2946.
 - 2026-10-30 attacks/round36-referee/Z2-report.md: uses S2420(1), which stands; the sealed text is unaffected; re-pointed to S4090.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N88.md`): Correct. S3841 on the hull, S2621(1) off the punctures, S4090(1) for the layer, union bound; the codimension-2 and Kraft steps were rechecked. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

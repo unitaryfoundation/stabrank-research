@@ -14,7 +14,7 @@ author: round31-argon-23
 uses: []
 related: [S2741, S2742, S2744, S2745, S2746]
 proofs: [attacks/round31-argon/23-lower-weight-shells-pinning.md, attacks/round31-argon/47-referee-round31-wave1-wave2-key-chains.md]
-tags: [dicke, z4-quadratic-phase, lower-hamming-shells, free-cone-subcube, finite-difference, round31]
+tags: [Dicke, z4-quadratic-phase, lower-hamming-shells, free-cone-subcube, finite-difference, round31]
 statement_sha: e3b403e8fa04f465
 ---
 

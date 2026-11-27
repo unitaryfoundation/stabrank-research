@@ -4,7 +4,7 @@ aliases: [S38410]
 kind: theorem
 title: IR_m (S38256) with constants delta, eps, m0 implies TG (S38019) and TG' (S38190) with delta, eps and max(m0, 3); corrects S38257
 status: proved
-priority: high
+priority: archived
 date: 2026-11-23
 round: attacks/round58-tower-growth
 uses: [S0001, S0004, S38255]
@@ -37,3 +37,4 @@ Remark: (a) is TG itself, so S38256 inherits TG's crossing-step artifact (refere
 
 - 2026-11-23 created in round 58 by the referee of line 01 (file 05), superseding S38257.
 - 2026-11-23 adopted into the ledger from round 58 (`attacks/round58-tower-growth/`); proved; no independent referee yet.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

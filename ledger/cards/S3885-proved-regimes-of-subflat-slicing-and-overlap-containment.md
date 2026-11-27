@@ -4,7 +4,7 @@ aliases: [S3885]
 kind: theorem
 title: Proved regimes of subflat slicing on a flat and the overlap containment of its discrepancy locus
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round35-repair
 uses: [S2880, S3881, S3882, S3886, S3797, S4119]
@@ -14,7 +14,7 @@ related: [S3025, S3023, S3024, S3883, S3884]
 proofs: [attacks/round35-repair/W2-F-note.md#sec-2]
 referees: [attacks/round36-referee/referee-N78.md]
 superseded_by:
-tags: [round35, dicke, pair-hub, triple-hub, subflat-closure]
+tags: [round35, Dicke, pair-hub, triple-hub, subflat-closure]
 lean:
 statement_sha: ba9a51404c59081f
 ---
@@ -51,3 +51,4 @@ Proof: (a) is the first display of S3021(2), (b), (c) are S3881, S3882, (d) is S
 - 2026-10-30 attacks/round36-referee/Z4-report.md: regime (a) is the first display of S3021(2), which stands as the first display of S4119(2).
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N78.md`): Correct. (a)-(d) are S4119(2), S3881, S3882, S3886 verbatim; containment holds on every flat: full and proper deep sectors are disjoint, and full pieces contain $F$. |
 - 2026-10-31 Per attacks/round36-referee/referee-N78.md, S0001 is listed and never invoked.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

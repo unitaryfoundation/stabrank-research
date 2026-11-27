@@ -4,7 +4,7 @@ aliases: [S0634]
 kind: theorem
 title: two-parameter criterion - e_min <= C n^a M^b with a + 2b < 1 for rank-attaining spans of 0/1 vectors gives chi(T^m) >= m^alpha for every alpha < (1-a)/b
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-10
 round: attacks/round29-depth
 uses: [S0004, S0041, S0100, S0302, S0303, S0620, S0623, S4180]
@@ -40,3 +40,4 @@ Referee notes (route 09). (i) The transfer for a general exponent $\alpha=k(1-a)
 - 2026-10-10 created in round 29 by route 01.
 - 2026-10-10 refereed Correct by round 29 route 09 (`attacks/round29-depth/09-referee-01.md` §5, §8: both cases of the minimum, $(1-a)/b>2\iff a+2b<1$, the $a\ge1$ clause and the sharpness remark checked; `uses` completed with S0302, S0303; $V_4$ citation note added). Status set to refereed.
 - 2026-10-30 Edge S0103 re-pointed to S4180: only $e^{\min}\le a_{\max}$ is used; see attacks/round36-referee/Y2-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

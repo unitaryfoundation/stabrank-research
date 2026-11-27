@@ -4,7 +4,7 @@ aliases: [S4562]
 kind: theorem
 title: Robust gluing across a separator - L adds, K is clique sum minus separator, up to the conditional correlation
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-31
 round: attacks/round40-conditioning
 uses: [S4460, S4560]
@@ -37,3 +37,4 @@ Extends S4451(1) from independent blocks to any separator in Hilbert space: no v
 
 - 2026-10-31 created in round 40 by agent M03.
 - 2026-10-31 round 40 referee (`attacks/round40-conditioning/referee-U05.md`): Correct. $G-G^0$ is exactly $E$ and its adjoint. Additivity of $L$ and $N$ reconfirmed by the independent identity $(G^0)^{-1}=[G_1^{-1}]+[G_2^{-1}]-[G_A^{-1}]$. S4560(1) closes it. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

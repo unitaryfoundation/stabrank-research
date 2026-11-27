@@ -4,7 +4,7 @@ aliases: [S1722]
 kind: theorem
 title: bounded multiplicity - a span with a stabilizer spanning set of multiplicity mu has L_V inside L_S(V') with dim V' at most (4 floor(n/2)+5)^mu times the number of nonempty intersections
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-10
 round: attacks/round30-structure
 uses: [S0100, S0541, S0741, S0820, S0821, S0822, S0825]
@@ -46,3 +46,4 @@ Independent construction of $V'$ (referee route 14): `uv run --with numpy python
 
   The independent numerical construction is in Evidence. Status set to refereed.
 - 2026-10-30 round 36 referee (`attacks/round36-referee/referee-N37.md`): Correct. Atoms, inclusion-exclusion, ladders, products and the binomial count all re-derived; last sentence needs S0101, reachable only through S0821. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

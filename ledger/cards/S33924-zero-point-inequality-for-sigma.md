@@ -4,7 +4,7 @@ aliases: [S33924]
 kind: proposition
 title: zero-point inequality for the pencil sigma(b) - a minimal family of excess e < B has its r coefficient zeros at Q(i)-points, at most e-1 at each stabilizer point and at most e - ex_phi elsewhere; B + e <= 6(e-1) + sum (e - ex_phi)^+, i.e. the defect sum of the exceptional set is >= sigma(b)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S0316, S0335, S33120, S33342, S33921]
@@ -33,3 +33,4 @@ The terms with $c_j(p)\ne0$ decompose $p\otimes W_b$. At a stabilizer point with
 
 - 2026-11-22 created in round 52 by line 43.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/48-referee-43.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

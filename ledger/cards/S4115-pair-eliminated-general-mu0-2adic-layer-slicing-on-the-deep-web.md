@@ -4,7 +4,7 @@ aliases: [S4115]
 kind: theorem
 title: Pair-eliminated general-mu0 2-adic layer slicing with the Mobius web on H_deep, starting at multiplicity 3
 status: refereed
-priority: high
+priority: archived
 date: 2026-10-30
 round: attacks/round36-referee
 uses: [S0001, S0004, S0041, S0047, S0420, S2260, S2342, S2343, S4060, S4104, S4240]
@@ -14,7 +14,7 @@ related: [S2624, S2405, S2424, S2580, S2346, S0023, S0622]
 proofs: [attacks/round31-argon/17-s2422-zero-vanishing-lowdim-cells.md#sec-5, attacks/round36-referee/referee-N05.md, attacks/round36-referee/Z4-note.md#sec-1]
 referees: [attacks/round36-referee/referee-N89.md]
 superseded_by:
-tags: [dicke, pair-elimination, general-mu0, 2-adic-slicing, spanning-tree, shell-free, successor]
+tags: [Dicke, pair-elimination, general-mu0, 2-adic-slicing, spanning-tree, shell-free, successor]
 lean:
 statement_sha: 2328178414ff1e4d
 ---
@@ -59,3 +59,4 @@ The ceilings are those of [[S4104]]: S2580's sealed table is false at $\mu_0=4,5
 - 2026-10-30 attacks/round36-referee/Z4-report.md: successor of S2624.
 - 2026-10-31 round 36 referee (`attacks/round36-referee/referee-N89.md`): Minor. Clause 2 re-derived on $H_{\mathrm{deep}}$ with S4060; both counts hold. Clause 1 uses "Case-A", $\Gamma_2^{\mathrm{deep}}$, $C_T^{\mathrm{deep}}$, undefined in the card: read as S2343's components of depth $\ge e_{\math
 - 2026-10-31 Uses the truncated Moebius step only, kept in S4240; attacks/round36-referee/Y8-report.md.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

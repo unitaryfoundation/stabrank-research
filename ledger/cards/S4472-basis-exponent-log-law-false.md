@@ -4,7 +4,7 @@ aliases: [S4472]
 kind: proposition
 title: The exponent of L_V/L_B for a basis of full-support phases can exceed 2 ceil(log2 M), by tensor powers of the spread family
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-31
 round: attacks/round39-fullsupport
 uses: [S0100, S4471]
@@ -37,3 +37,4 @@ Check at $k=1$: $6\le6$. At $k=2$: $12\le12$.
 
 - 2026-10-31 created in round 39 by agent L03.
 - 2026-10-31 round 39 referee (`attacks/round39-fullsupport/referee-T05.md`): Correct. Kronecker power over a DVR: exponents are $k$-fold sums, largest $6k$. $\lceil\log_2216\rceil=8$ so $18>16$; $5.17k+2\le6k$ for $k\ge3$; equality $6,12$ at $k=1,2$. |
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

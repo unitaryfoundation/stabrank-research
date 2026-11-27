@@ -4,7 +4,7 @@ aliases: [S35210]
 kind: computation
 title: corrected check of S33501 on few qubits - three independent stabilizer states spanning a point (n <= 5) have least dimension <= 2, spanning a line (n <= 4) <= 3, both attained (replaces the incomplete S35093)
 status: proved
-priority: normal
+priority: archived
 date: 2026-11-22
 round: attacks/round52-first-rungs
 uses: [S0001, S33501]
@@ -36,3 +36,4 @@ Replaces [[S35093]], whose computation (mode `fcheck` of `nc3_chain.cpp`) is inc
 - 2026-11-22 created in round 52 by the NC3 referee (fix card for S35093). Own computation of the referee, so it needs its own referee before `refereed`.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
 - 2026-11-22 the line case at $n=5$ finished on box `stabrank-r52` (`attacks/round52-first-rungs/numerics/logs/nc3r_fcheck5.log`, exit 0, 2227 s): 181528 ordered spans $(t_2,t_3)$ over the representatives (NC3 found 103640), largest least dimension 3. So the line bound also holds at $n=5$; not part of the Statement, a successor card can state it. Box deleted the same day.
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

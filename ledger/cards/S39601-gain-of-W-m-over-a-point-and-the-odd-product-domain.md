@@ -4,7 +4,7 @@ aliases: [S39601]
 kind: proposition
 title: gain of W_m over a point - Q(m-1) <= fs(W_m) <= (floor(m/2)+2) Q(m-1), fs(W_m)/2 <= ph_O(W_m) <= ph_(O^J)(W_m^(J)), chi(W_m^(J)) <= ph_(O^J)(W_m^(J)), and QUP or a polynomial gain give FSW
 status: refereed
-priority: normal
+priority: archived
 date: 2026-11-23
 round: attacks/round60-skeleton-uncertainty
 uses: [S0001, S0004, S0030, S2303, S4483, S39400, S39401]
@@ -47,3 +47,4 @@ Meaning. The gain $G(m)=\mathrm{fs}(W_m)/Q(m-1)\in[1,\lfloor m/2\rfloor+2]$ is t
 
 - 2026-11-23 created in round 60 by referee 06 (of line 01).
 - 2026-11-24 adopted into the ledger from round 60 (`attacks/round60-skeleton-uncertainty/`); refereed by attacks/round60-skeleton-uncertainty/11-referee-06-cards.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.

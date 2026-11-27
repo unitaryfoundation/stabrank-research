@@ -4,7 +4,7 @@ aliases: [S33372]
 kind: theorem
 title: Theorem A at general a - weighted L-bras charge each term 1/(2^(j+1)+1) times the part of W_a outside its L-range; class bounds and the no-maximal-term constant 1/(a(2^(a-1)+1))
 status: refereed
-priority: high
+priority: archived
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0004, S0032, S0316, S0326, S0373, S33370, S33371]
@@ -35,3 +35,4 @@ Route file Sections 1.4 and 1.7. Contract $L$ with a stabilizer bra $\beta$ draw
 
 - 2026-11-21 created in round 52 (wave 2b) by line 18.
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). refereed by attacks/round52-first-rungs/26-referee-18.md (fixes listed there).
+- 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.

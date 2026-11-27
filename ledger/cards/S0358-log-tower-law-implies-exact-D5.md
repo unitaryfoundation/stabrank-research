@@ -4,7 +4,7 @@ aliases: [S0358]
 kind: theorem
 title: the logarithmic tower law (S0171) gives chi(D^n_5) = Omega((n/log n)^5)
 status: refereed
-priority: normal
+priority: archived
 date: 2026-10-03
 round: attacks/round25-exchange
 uses: [S0001, S0004, S0041, S0357]
@@ -34,3 +34,4 @@ Reduction card. Proof: apply the hypothesis to rank-attaining decompositions of 
 
 - 2026-10-03 card created; instance of the log form of S0357.
 - 2026-10-31 round 37 referee (`attacks/round37-referee/referee-R24.md`): Correct. Hypothesis bounds $e_H(T)\le e\le2\log_2M$ for $\mathbf 1_{\Lambda_5}$, the case $e=0$ being trivial; S0357 log form applies. True implication; its hypothesis is false by S0383. |
+- 2026-11-27 archived (ledger cleanup): [[S0171]] is refuted, so this reduction no longer bears on an open card.

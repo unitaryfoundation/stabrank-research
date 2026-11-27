@@ -4,7 +4,7 @@ aliases: [S32982]
 kind: question
 title: does some optimal decomposition of psi_{3,c} contain p basis-state terms with (gamma(3,c) - p/2)/c < 5/6, e.g. two at c = 4 (gives lambda(3) <= 3/4)?
 status: stated
-priority: normal
+priority: parked
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0301, S0318, S0323, S0325, S32980]
@@ -43,3 +43,4 @@ At $c=4$ the question is a finite scan of the complete list of [[S0325]]. Only d
 
 - 2026-11-21 created in round 52 by referee line 08 (review of line 04).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). .
+- 2026-11-27 parked (ledger cleanup): the exact goal [[S0023]] is settled and no carded reduction leads from this card to the open goals [[S41800]] or [[S41810]]. Unpark by carding such a reduction.
