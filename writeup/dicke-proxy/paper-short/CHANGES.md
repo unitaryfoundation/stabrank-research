@@ -124,11 +124,14 @@ for a repository note; the paper points to that note in one sentence.
 
 ## Layout of the result
 
-15 pages at 10 pt, 1 inch margins: Introduction pp. 1 to 2, Conventions
-with the Lean table pp. 2 to 3, equivalence theorem pp. 4 to 7, Dicke
-proxies pp. 8 to 10, lower bounds and exact values pp. 11 to 14,
-references pp. 14 to 15 in footnotesize (in small type the paper runs
-to 16 pages; that is the one typographic knob used to reach 15).
+16 pages at 10 pt, 1 inch margins, references in footnotesize. A
+readability pass after the first build restructured eight dense proof
+sketches (the generalized Dicke expansion and its circuit, the three
+maps of the converse, the reduction lemma, the transfer circuit, the
+layer-constant proof, the W descent, the two-copy discussion, and the
+exact-values paragraph): objects are named before their symbols, long
+formulas sit in displays, constructions are numbered steps, and no Lean
+identifier appears in running prose. The pass added one page.
 
 ## Lean names cited in Table 1
 
