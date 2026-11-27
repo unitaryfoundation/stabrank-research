@@ -21,7 +21,3 @@ The ledger under `ledger/` is the project's shared state. Cards outrank every PD
 ## Computation
 
 Follow `scripts/README-MEMORY.md`: launch through `scripts/run_capped.py`, one background job per agent. On Linux its `--floor` guard is inactive (it reads `vm_stat`), so only the `--gib` cap protects the machine.
-
-## Privacy
-
-`writeup/dicke-proxy/` and `attacks/dicke-program/` are private joint work. Do not send their content to any external service.
