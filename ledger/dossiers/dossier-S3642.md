@@ -30,9 +30,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S3643-s3642-implies-s0622-at-k7|S3643]] (refereed) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (66 cards in the `uses` cone)
 

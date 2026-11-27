@@ -26,11 +26,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S39783-INC-eta-and-E-AND-A-with-A-above-2-plus-eps-imply-TG-prime-and-TG-prime-implies-INC-vacuously|S39783]] (proved, jointly with [[S39782-Conj-INC-eta-at-capped-stalls-some-unit-has-no-incomplete-term-through-it-and-little-thin-crossing-mass|S39782]]) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S38191-TG-implies-TG-prime-and-TG-prime-implies-goal|S38191]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S39783-INC-eta-and-E-AND-A-with-A-above-2-plus-eps-imply-TG-prime-and-TG-prime-implies-INC-vacuously|S39783]] (proved, jointly with [[S39782-Conj-INC-eta-at-capped-stalls-some-unit-has-no-incomplete-term-through-it-and-little-thin-crossing-mass|S39782]]) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S39781-TG-prime-with-larger-cap-implies-TG-so-TG-and-TG-prime-are-equivalent-conjectures|S39781]] (proved) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 4 hops: [[S39783-INC-eta-and-E-AND-A-with-A-above-2-plus-eps-imply-TG-prime-and-TG-prime-implies-INC-vacuously|S39783]] (proved, jointly with [[S39782-Conj-INC-eta-at-capped-stalls-some-unit-has-no-incomplete-term-through-it-and-little-thin-crossing-mass|S39782]]) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S39722-TG-prime-implies-SBP-a-vacuously|S39722]] (refereed) -> [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]]; [[S39662-under-AND-A-every-decomposition-below-the-cap-has-expensive-marginals-on-every-block-uncapped-SBP-gives-TG|S39662]] (proved, jointly with [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39268-Q-GTG-generic-tower-growth-spanning-number-of-W-m-tensor-full-space|S39268]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39268-Q-GTG-generic-tower-growth-spanning-number-of-W-m-tensor-full-space|S39268]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]].
 
@@ -99,5 +97,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--and|and]] (41), [[object-S0001--full-support|full-support]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--and|and]] (41), [[object-S0001--full-support|full-support]] (157)
 

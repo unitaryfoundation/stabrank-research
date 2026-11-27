@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 780 280" width="780" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Identity wires, one swapped pair, and the two-copy realization of a character projector</title>
+  <desc id="desc">Each panel uses the same four terminals on a unit circle. B and A are at the top left and right, and A prime and B prime are their lower opposite terminals. The identity connects A to A prime and B to B prime across the diagonals. The lines cross without an operation at their intersection. The swap connects A to B prime and B to A prime vertically. In the last panel, two copies of U share their label register at the center C. Four dashed wires connect their data legs to the rectangle. Coordinates in units of the outer radius are u=3/5, v₀=4/5, w=4/5, z₀=3/5, and η=1/2.</desc>
+  <style>
+    text { font-family: 'Atkinson Hyperlegible Next', Arial, sans-serif; fill: #172c3e; }
+    .title { font-size: 17px; font-weight: 650; text-anchor: middle; }
+    .caption { font-size: 14px; text-anchor: middle; }
+    .label { font-size: 14px; font-style: italic; }
+    .wires { fill: none; stroke: #205485; stroke-width: 3; stroke-linecap: round; }
+    .transport { fill: none; stroke: #4c6171; stroke-width: 2; stroke-dasharray: 5 4; }
+    .copy { fill: #dceff0; stroke: #16656b; stroke-width: 2; stroke-linejoin: round; }
+    .inner { fill: #16656b; }
+  </style>
+  <defs>
+    <g id="frame">
+      <rect x="-54" y="-72" width="108" height="144" fill="none" stroke="#bcc7cd" stroke-width="1.4"/>
+    </g>
+    <g id="terminals">
+      <g fill="#172c3e">
+        <circle cx="54" cy="-72" r="3.4"/><circle cx="-54" cy="-72" r="3.4"/>
+        <circle cx="-54" cy="72" r="3.4"/><circle cx="54" cy="72" r="3.4"/>
+      </g>
+      <g class="label">
+        <text x="-62" y="-68" text-anchor="end">B</text><text x="62" y="-68">A</text>
+        <text x="-62" y="77" text-anchor="end">A′</text><text x="62" y="77">B′</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="780" height="280" fill="#fff"/>
+  <g transform="translate(130 134)">
+    <text class="title" y="-106">Identity</text>
+    <use xlink:href="#frame"/>
+    <path class="wires" d="M54 -72 L-54 72 M-54 -72 L54 72"/>
+    <use xlink:href="#terminals"/>
+    <text class="caption" y="107">Two diameter wires</text>
+    <text class="caption" y="128">Cost per pair = 4</text>
+  </g>
+  <g transform="translate(390 134)">
+    <text class="title" y="-106">One swapped pair</text>
+    <use xlink:href="#frame"/>
+    <path class="wires" d="M54 -72 V72 M-54 -72 V72"/>
+    <use xlink:href="#terminals"/>
+    <text class="caption" y="107">Two vertical wires</text>
+    <text class="caption" y="128">Cost per pair = 4v₀</text>
+  </g>
+  <g transform="translate(650 134)">
+    <text class="title" y="-106">Two copies of U</text>
+    <use xlink:href="#frame"/>
+    <path class="transport" d="M-54 -72 L-36 -27 M54 -72 L36 -27 M-54 72 L-36 27 M54 72 L36 27"/>
+    <path class="copy" d="M0 0 L-36 -27 H36 Z M0 0 L-36 27 H36 Z"/>
+    <g class="inner">
+      <circle cx="-36" cy="-27" r="2.5"/><circle cx="36" cy="-27" r="2.5"/>
+      <circle cx="-36" cy="27" r="2.5"/><circle cx="36" cy="27" r="2.5"/>
+      <circle r="3.6"/>
+    </g>
+    <text class="label" x="12" y="5">C</text>
+    <use xlink:href="#terminals"/>
+    <text class="caption" y="107">Contract the label legs at C</text>
+    <text class="caption" y="128">Four transports of length D<tspan dy="3" font-size="11">η</tspan></text>
+  </g>
+</svg>

@@ -33,9 +33,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S37882-SH-exists-implies-superquadratic-third-layer|S37882]] (proved) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -87,5 +87,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--product|product]] (115), [[object-S0004--structure|structure]] (105)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--product|product]] (150), [[object-S0001--structure|structure]] (158)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--product|product]] (150), [[object-S0001--structure|structure]] (158)
 

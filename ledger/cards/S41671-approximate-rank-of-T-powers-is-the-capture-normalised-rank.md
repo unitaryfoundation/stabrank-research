@@ -9,8 +9,8 @@ date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0040]
 assumes: [S41673]
-concludes: [S0023]
-related: [S41583, S41581, S41670, S41660, S41668, S2305, S0300]
+concludes: [S0023, S41800]
+related: [S41583, S41581, S41670, S41660, S41668, S2305, S0300, S41812]
 proofs: [attacks/round64-spectral-point/13-adversary.md]
 referees: [attacks/round64-spectral-point/31-referee-lines-12-13.md]
 superseded_by:
@@ -41,9 +41,9 @@ Also proved in the pointer (Theorem 6.1, Corollary 6.2).
 - The rate $\alpha^*=\lim\frac1m\log_2\varrho_m\in[0,\log_2\xi]$ exists and $(1-\delta^2)2^{\alpha^*m}\le\chi_\delta(T^{\otimes m})\le2^{\alpha^*m+o(m)}$ for every fixed $\delta\in(0,1)$.
 - No accumulation of error: $\chi_\delta(T^{\otimes(m+m')})\le2\delta^{-2}(1-\delta^2)^{-2}\chi_\delta(T^{\otimes m})\chi_\delta(T^{\otimes m'})$.
 - One span $W$ on $n_0$ qubits gives $\chi_\delta(T^{\otimes kn_0})\le2\delta^{-2}\varrho(W)^k$.
-- Capture form of the goal: for fixed $\delta$ and $\beta$, $\chi_\delta(T^{\otimes m})=\Omega(m^\beta)$ if and only if $\mathrm{cap}_W(T^{\otimes m})=O(\dim W\cdot m^{-\beta})$ for every stabilizer span. The approximate form of [[S0023]] is $\mathrm{cap}_W(T^{\otimes m})\le\dim W\cdot m^{-2-\epsilon}$.
+- Capture form of the goal: for fixed $\delta$ and $\beta$, $\chi_\delta(T^{\otimes m})=\Omega(m^\beta)$ if and only if $\mathrm{cap}_W(T^{\otimes m})=O(\dim W\cdot m^{-\beta})$ for every stabilizer span. The fixed-error goal [[S41800]] is $\mathrm{cap}_W(T^{\otimes m})\le\dim W\cdot m^{-2-\epsilon}$.
 
-Reduction fields. A positive answer to [[S41673]] is $\varrho_n=\xi^n$ for all $n$; the lower bound then gives $\chi(T^{\otimes m})\ge\chi_\delta(T^{\otimes m})\ge(1-\delta^2)\xi^m$, hence [[S0023]] in both forms and [[S41583]].
+Reduction fields. A positive answer to [[S41673]] is $\varrho_n=\xi^n$ for all $n$; the lower bound then gives $\chi(T^{\otimes m})\ge\chi_\delta(T^{\otimes m})\ge(1-\delta^2)\xi^m$, hence the fixed-error goal [[S41800]], the exact result [[S0023]] and [[S41583]]. The explicit exact exponent under this hypothesis is recorded in [[S41812]].
 
 Limits. No lower bound beyond the literature is proved here; every span analysed in the pointer has $\varrho(W)\ge\xi^n$ (Section 7). Error reduction ([[S41581]]) moved the problem to error $2^{-Bm}$, this card moves it to small capture; both are equivalent to the constant-error problem.
 
@@ -55,3 +55,4 @@ Limits. No lower bound beyond the literature is proved here; every span analysed
 
 - 2026-11-26 created from `attacks/round64-spectral-point/13-adversary.md` (round 64, wave 2, proposed id kept). Referee `attacks/round64-spectral-point/31-referee-lines-12-13.md`, claim A1: Correct. Cosmetic fix applied in the Statement: the minimum is over spans of positive capture. Novelty unchecked.
 - 2026-11-26 `assumes`/`concludes` added by the ledger editor: the lower bound at $\varrho_n=\xi^n$ is the implication from [[S41673]] to [[S0023]].
+- 2026-11-27 Added [[S41800]] as the explicit fixed-error conclusion of this reduction.

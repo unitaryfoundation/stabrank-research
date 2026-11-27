@@ -42,9 +42,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S38298-TG-double-prime-implies-goal-and-TG-prime-implies-TG-double-prime|S38298]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 Open cards that would settle it: [[S38299-Conj-PG-polynomial-gain-increment-law-for-the-W-tower|S38299]] [[S38335-Conj-BK-bra-kill-on-one-block-of-an-optimal-W-tower-decomposition|S38335]] [[S38501-Conj-BK-star-kill-or-merge-under-an-admissible-map-on-an-optimal-W-tower-decomposition|S38501]] [[S38601-Conj-BK-star-dim-an-admissible-map-loses-a-delta-prime-fraction-of-the-dimension-of-an-optimal-W-tower-span|S38601]] [[S38610-Conj-BK-star-theta-an-admissible-map-loses-a-c-m-to-the-minus-theta-fraction-of-an-optimal-W-tower-span|S38610]] [[S38613-Conj-SK-theta-optimal-W-tower-spans-carry-a-code-skeleton-across-some-block|S38613]] [[S38685-Conj-BK-star-dim-ell-multi-block-kernel-form|S38685]].
 
@@ -76,7 +74,7 @@ _no live card lists it in `uses`_
 - [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] **open** Conj TG' - capped tower growth - chi(W_m^(x)(j+1)) >= min((1+delta) chi(W_m^(x)j), m^(2+eps)) for all j <= 3 log2 m / log2(1+delta); weaker than TG (S38019), same use (conjecture, priority high)
 - [[S38296-summed-descent-over-many-added-W-blocks-threshold-ell-m2-to-two-thirds|S38296]] **refereed** summed descent over l added W blocks - chi(Psi tensor W_m^(x)l) >= 2 chi(Psi) whenever chi(Psi) <= (l m^2)^(2/3) 2^(-C sqrt(log(m l))); hence chi(W_m^(x)J) >= (J m^2)^(2/3 - o(1)) for 3 log2 m < J <= m^3 (theorem, priority high)
 - [[S38018-W-tower-superquadratic-at-subpolynomial-height-implies-goal|S38018]] **proved** height lemma - if chi(W_m^(x)J(m)) >= m^(2+eps) for all large m with J(m) <= m^eta, eta < eps/2, then the goal S0023 holds; the layer may grow (theorem, priority high, declared refereed)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S38471-profile-barrier-at-all-heights-corrects-S38294-stagnating-profile-below-m2-up-to-height-sqrt-m|S38471]] **proved** profile barrier at all heights (corrects S38294) - r*_1 = ceil(m/2), r*_j = A + jB, A = ceil(m^(4/3+kappa)), B = ceil(m^(4/3-kappa/2)) satisfies monotonicity, submultiplicativity, product, merging and the additive product descent at every height, stagnates from height 2 and stays below m^2 up to height sqrt(m) (theorem, priority high)
 - [[S38685-Conj-BK-star-dim-ell-multi-block-kernel-form|S38685]] **open** Conj BK*_dim,ell - in the capped window some optimal decomposition of W_m^(j+ell), ell = ceil(m^theta), and some stabilizer-preserving linear map F with chi(F W_m^(j+ell)) >= chi(W_m^j) have dim span{F t} <= (1 - delta') |T|; weaker than BK*, implies TG'' (conjecture, priority high)
 - [[S38687-BK-star-implies-BK-star-dim-ell|S38687]] **refereed** Conj BK* (S38501) with constants delta', epsilon, m_0 implies Conj BK*_dim,ell (S38685) with the same delta', epsilon, every theta in [0, epsilon/2), and m_0' = max(m_0, ceil(2(1 + delta))) - the multi-block kernel form is the weaker target (theorem)
@@ -114,5 +112,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--tower|tower]] (42)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--tower|tower]] (56)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--tower|tower]] (56)
 

@@ -36,10 +36,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S4195-layer-depth-le-2-implies-goal-corrected-general-e|S4195]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
 - to a milestone, 1 hop: [[S4195-layer-depth-le-2-implies-goal-corrected-general-e|S4195]] (refereed) -> [[S1125-Conj-second-layer-superlinear|S1125]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S0624-Conj-layer-k-depth-sublinear|S0624]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S0624-Conj-layer-k-depth-sublinear|S0624]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (4 cards in the `uses` cone)
 

@@ -22,9 +22,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 4 hops: [[S38614-SK-theta-implies-BK-star-theta|S38614]] (proved) -> [[S38610-Conj-BK-star-theta-an-admissible-map-loses-a-c-m-to-the-minus-theta-fraction-of-an-optimal-W-tower-span|S38610]]; [[S38611-BK-star-theta-implies-PG-theta|S38611]] (refereed) -> [[S38299-Conj-PG-polynomial-gain-increment-law-for-the-W-tower|S38299]]; [[S38300-PG-implies-TG-double-prime|S38300]] (refereed) -> [[S38297-Conj-TG-double-prime-multi-step-capped-tower-growth|S38297]]; [[S38298-TG-double-prime-implies-goal-and-TG-prime-implies-TG-double-prime|S38298]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38297-Conj-TG-double-prime-multi-step-capped-tower-growth|S38297]] [[S38299-Conj-PG-polynomial-gain-increment-law-for-the-W-tower|S38299]] [[S38610-Conj-BK-star-theta-an-admissible-map-loses-a-c-m-to-the-minus-theta-fraction-of-an-optimal-W-tower-span|S38610]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38297-Conj-TG-double-prime-multi-step-capped-tower-growth|S38297]] [[S38299-Conj-PG-polynomial-gain-increment-law-for-the-W-tower|S38299]] [[S38610-Conj-BK-star-theta-an-admissible-map-loses-a-c-m-to-the-minus-theta-fraction-of-an-optimal-W-tower-span|S38610]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -64,5 +64,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
 

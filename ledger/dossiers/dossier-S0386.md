@@ -20,10 +20,10 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S0626-A01-power-law-gives-layer-k-bound|S0626]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]; [[S0354-exact-D5-superquadratic-implies-goal|S0354]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S0587-polynomial-A01-implies-S0112|S0587]] (refereed) -> [[S0112-Conj-e-min-of-layer-sublinear|S0112]]; [[S4235-weakest-exchange-statement-W-per-n|S4235]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]; [[S0354-exact-D5-superquadratic-implies-goal|S0354]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+- to a milestone, 1 hop: [[S0626-A01-power-law-gives-layer-k-bound|S0626]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]
+- to a milestone, 2 hops: [[S0587-polynomial-A01-implies-S0112|S0587]] (refereed) -> [[S0112-Conj-e-min-of-layer-sublinear|S0112]]; [[S4235-weakest-exchange-statement-W-per-n|S4235]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0045-Conj-exact-D5-superquadratic|S0045]] [[S0112-Conj-e-min-of-layer-sublinear|S0112]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0045-Conj-exact-D5-superquadratic|S0045]] [[S0112-Conj-e-min-of-layer-sublinear|S0112]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (5 cards in the `uses` cone)
 
@@ -49,7 +49,7 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S0134-Q-chi-multiplicative-sieve-vector|S0134]] **open** Q: is chi multiplicative on tensor powers of the mod-4 sieve vector 1{|x| = 1 mod 4}? (question)
 - [[S0182-mod4-target-emin|S0182]] **refereed** e_min of the mod-4 indicator 1_{|x| = 1 mod 4} is 2 for n >= 7 and 0 for n <= 6 (theorem)
 - [[S0381-worst-exchange-depth-equals-A-of-M|S0381]] **refereed** worst exchange depth at stabilizer rank M equals the worst lattice exponent A(M) (theorem, priority high)
@@ -74,5 +74,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--exact|exact]] (156), [[object-S0100--2-adic|2-adic]] (180), [[object-S0100--exchange|exchange]] (145)
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards; by this card's tags: [[object-S0041--exact|exact]] (133), [[object-S0041--2-adic|2-adic]] (147), [[object-S0041--exchange|exchange]] (90)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exact|exact]] (182), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exact|exact]] (183), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
 

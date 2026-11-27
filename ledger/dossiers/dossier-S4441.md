@@ -98,5 +98,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S2508]] Loopy cluster bridge hypergraphs in F_2^n: 12 cards
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards
 

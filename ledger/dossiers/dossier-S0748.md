@@ -30,9 +30,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S0749-sieve-pair-pattern-implies-goal|S0749]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 ## What it rests on (4 cards in the `uses` cone)
 
@@ -84,5 +82,5 @@ Every card about the same objects, refuted ones included. Search these before st
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--dicke|dicke]] (177), [[object-S0100--exchange|exchange]] (145), [[object-S0100--relaxed|relaxed]] (40)
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards; by this card's tags: [[object-S0041--exchange|exchange]] (90)
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--exchange|exchange]] (49)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
 

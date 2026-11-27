@@ -8,9 +8,9 @@ priority: high
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0300, S0307, S41561, S41568]
-assumes: [S41565]
-concludes: [S41570]
-related: [S0023, S0308, S41566, S41571]
+assumes: []
+concludes: []
+related: [S0023, S0308, S41565, S41566, S41570, S41571]
 proofs: [attacks/round64-spectral-point/01-liu-zhou-analysis.md, "literature: Liu, Zhou, An exponential lower bound on the exact stabilizer rank, hexagon:2611.01073v1 (2026-11-25), Theorem 1"]
 referees: []
 superseded_by:
@@ -42,3 +42,4 @@ Scope. Exact stabilizer rank only: [[S41568]] needs an exact decomposition and [
 ## History
 
 - 2026-11-26 created; proof checked by the carding agent, not refereed.
+- 2026-11-27 The hypotheses were discharged. The application of this implication, including its proved hypotheses, is recorded in the dependencies of [[S41570]].

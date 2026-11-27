@@ -41,9 +41,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S40649-reduction-FID-fs-gamma-implies-exact-S0023-and-QUP-gamma|S40649]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
@@ -89,7 +89,7 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] **open** Conj QUP_gamma - support uncertainty with exponent gamma < 1/2, def_D(g) <= C ph_D(g)^gamma for every phase sum; equivalently fs(|0^l>) >= (l/C')^(1/gamma) (superquadratic AND) (conjecture, priority high)
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
 - [[S4394-full-support-extent-dp-and-regime-ii-runs|S4394]] **refereed** Full-support extent obeys the dynamic program B_DP, constant 4 unconditionally, and constant 2 sqrt(2) on Regime I/II elimination runs (theorem, priority high)
@@ -115,5 +115,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--full-support|full-support]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--full-support|full-support]] (157)
 

@@ -31,9 +31,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S39525-SC-implies-goal|S39525]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 ## What it rests on (24 cards in the `uses` cone)
 
@@ -113,5 +111,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140), [[object-S0004--and|and]] (21), [[object-S0004--slice|slice]] (21)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152), [[object-S0001--and|and]] (41)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152), [[object-S0001--and|and]] (41)
 

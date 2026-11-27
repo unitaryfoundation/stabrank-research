@@ -6,7 +6,7 @@ The 58 cards of [[object-S0004]] tagged `exact` (case ignored), by effective sta
 
 ## Open: conjectures and questions (5)
 
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S0186-Conj-W-optimal-depth-le-2|S0186]] **open** Conj: every rank-attaining decomposition of W_n has 2-adic depth <= 2 (conjecture)
 - [[S0211-Q-strict-subadditivity-layer|S0211]] **open** is chi(D^n_5) < chi(D^(n-1)_5) + chi(D^(n-1)_4) for all large n? (question)
 - [[S0407-Q-layer-nontrivial-invariant-subweb|S0407]] **open** does some minimal-depth rank-attaining decomposition of the layer have a non-trivially Pauli-invariant deep sub-web? (question, priority parked)

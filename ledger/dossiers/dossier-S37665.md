@@ -27,11 +27,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 3 hops: [[S37666-sharing-law-implies-MW-theta|S37666]] (refereed) -> [[S33303-Conj-W-tensor-D2-product-law-exponent-theta|S33303]]; [[S33305-product-law-and-c2-positive-imply-S0622|S33305]] (refereed, jointly with [[S0338-Conj-second-layer-constant-positive|S0338]]) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S37913-SH-relative-implies-SH-abs|S37913]] (proved) -> [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]]; [[S37912-SH-abs-implies-S0622|S37912]] (proved) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 4 hops: [[S37913-SH-relative-implies-SH-abs|S37913]] (proved) -> [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]]; [[S38056-SH-abs-implies-IL-abs|S38056]] (refereed) -> [[S38054-Conj-IL-abs-absolute-increment-law-W-tensor-D2|S38054]]; [[S38055-IL-abs-implies-S0622|S38055]] (refereed) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S33281-Conj-third-layer-superlinear|S33281]] [[S33303-Conj-W-tensor-D2-product-law-exponent-theta|S33303]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]] [[S38054-Conj-IL-abs-absolute-increment-law-W-tensor-D2|S38054]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S33281-Conj-third-layer-superlinear|S33281]] [[S33303-Conj-W-tensor-D2-product-law-exponent-theta|S33303]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]] [[S38054-Conj-IL-abs-absolute-increment-law-W-tensor-D2|S38054]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -78,5 +76,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--product|product]] (115), [[object-S0004--sharing|sharing]] (30)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--product|product]] (150)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--product|product]] (150)
 

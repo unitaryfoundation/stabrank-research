@@ -12,7 +12,7 @@ $D^n_k\propto\sum_{x\in\mathbb F_2^n,\ |x|=k}|x\rangle$ is the $n$-qubit Dicke s
 
 ## Open: conjectures and questions (157)
 
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S0046-Conj-robust-D5-superquadratic|S0046]] **open** robust chi_delta(D^n_5) >= n^(2+eps), i.e. capture exponent a < 5/2 (conjecture, priority high)
 - [[S0186-Conj-W-optimal-depth-le-2|S0186]] **open** Conj: every rank-attaining decomposition of W_n has 2-adic depth <= 2 (conjecture)
 - [[S0211-Q-strict-subadditivity-layer|S0211]] **open** is chi(D^n_5) < chi(D^(n-1)_5) + chi(D^(n-1)_4) for all large n? (question)
@@ -565,8 +565,8 @@ $D^n_k\propto\sum_{x\in\mathbb F_2^n,\ |x|=k}|x\rangle$ is the $n$-qubit Dicke s
 - [[S1671-jointly-symmetric-top-class-implies-superquadratic-layer|S1671]] **refereed** a positive answer to S1662 implies chi(D^n_k) >= n^(2+eps) at that layer (S0622), hence the goal (theorem)
 - [[S1762-few-optimal-decompositions-force-symmetric-terms|S1762]] **refereed** an S_n-invariant target with fewer than n optimal decompositions and chi < n has only S_n-invariant terms, so its interior weights are 4-periodic (lemma)
 - [[S1921-layer-decompositions-deep-multiplicity-2-near-dimension|S1921]] **refereed** a layer decomposition into M independent stabilizer states whose deep pieces have multiplicity at most 2 has M at least N / D_k(a_N - 1 + ceil(5k/2)) (theorem, priority high)
-- [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem, priority goal)
-- [[S2106-bounded-deep-multiplicity-k-gt-2mu0-implies-goal|S2106]] **refereed** S2105 (bounded deep multiplicity off a sparse set at a layer k > 2 mu_0) implies chi(D^n_k) >= n^(2 + 1/(3 mu_0)), hence S0622 and the goal (theorem, priority goal)
+- [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem)
+- [[S2106-bounded-deep-multiplicity-k-gt-2mu0-implies-goal|S2106]] **refereed** S2105 (bounded deep multiplicity off a sparse set at a layer k > 2 mu_0) implies chi(D^n_k) >= n^(2 + 1/(3 mu_0)), hence S0622 and the goal (theorem)
 - [[S2110-end-to-end-cell-closure-pipeline-and-tower-multiplicity|S2110]] **refereed** cell-closure pipeline - polynomial truncated cell count under S1908 gives S0023, division lemma DL(P) trades cell depth for P(n)^j mu N, and S1906 forces r-free tower multiplicity >= m (theorem, priority high)
 - [[S2263-unified-acell-layer-and-tower-multiplicity-bounds|S2263]] **refereed** unified affine-phase-cell Dicke layer multiplicity bound and sharpened tower multiplicity lower bound under S1906 (theorem, priority high)
 - [[S2442-unconditional-superlinear-and-quadratic-dicke-rank-bounds|S2442]] **refereed** unconditional Omega(k_*^2 log^2(2n/k_*) / log n) exact and robust approximate stabilizer rank lower bounds for Dicke states D^n_k across all regimes (theorem, priority high)

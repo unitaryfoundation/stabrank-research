@@ -1,18 +1,18 @@
 ---
 id: S41563
 aliases: [S41563]
-kind: conjecture
+kind: theorem
 title: OAI26 exact extension - a spectral point extends by one party whose weighted distances to the old parties equal the best exponent of the point on weighted formats
-status: stated
+status: proved
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561]
 related: [S41562, S41564, S41565]
-proofs: []
+proofs: [attacks/round65-exponent/liu-zhou-source-check.md, "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"]
 referees: []
 superseded_by:
-tags: [asymptotic-spectrum, tensor, literature, unverified, OAI26, round64]
+tags: [asymptotic-spectrum, tensor, literature, OAI26, round64]
 lean:
 statement_sha: 523ac39b31f0018f
 ---
@@ -24,7 +24,7 @@ $$\sum_{i\in J}w_i\,d_{\phi'}(p,i)=\sup\Big\{\frac{\log_2\phi(U)}h:\ h\in\mathbb
 
 ## Description
 
-A claimed theorem, carded as open because nobody here has seen a proof. Source: "OpenAI, Euclidean geometry in the asymptotic spectrum of tensors, preprint, November 24, 2026", Theorem 3.1(2), as quoted on page 4 of Liu and Zhou (`hexagon:2611.01073v1`). The Statement transcribes the quotation.
+Take the field to be $\mathbb C$. The minimum of the weighted sum of wire distances over one-party extensions is attained and equals the supremum over the specified formats. [OpenAI, Theorem 3.1(2), November 24 release](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)
 
 Sanity checks. With one nonzero weight the supremum is $0$ and $p$ is a copy of that party. With $w_a=w_b=1$ and the rest $0$ the supremum is $d_\phi(a,b)$ (a level-$2^h$ EPR pair is maximal among two-party tensors of that format), so $p$ lies on a geodesic from $a$ to $b$. With three unit weights and $\phi$ the uniform three-party quantum functional the supremum is $1$ and $p$ is the hub of the star metric. All three are consistent with known points.
 
@@ -37,3 +37,4 @@ Liu and Zhou, `hexagon:2611.01073v1`, page 4. Checks: `attacks/round64-spectral-
 ## History
 
 - 2026-11-26 created from the quotation in Liu–Zhou. To settle: obtain the OpenAI manuscript and referee Theorem 3.1.
+- 2026-11-27 Settled from the cited preprint, Theorem 3.1(2). The source comparison is recorded in `attacks/round65-exponent/liu-zhou-source-check.md`.

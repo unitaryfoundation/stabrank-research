@@ -29,9 +29,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S33305-product-law-and-c2-positive-imply-S0622|S33305]] (refereed, jointly with [[S0338-Conj-second-layer-constant-positive|S0338]]) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S33281-Conj-third-layer-superlinear|S33281]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S33281-Conj-third-layer-superlinear|S33281]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S37665-Conj-SH-sharing-law-for-W-tensor-D2|S37665]].
 

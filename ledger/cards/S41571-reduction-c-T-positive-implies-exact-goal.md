@@ -8,9 +8,9 @@ priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0300]
-assumes: [S41570]
-concludes: [S0023]
-related: [S41569]
+assumes: []
+concludes: []
+related: [S0023, S41569, S41570]
 proofs: [attacks/round64-spectral-point/01-liu-zhou-analysis.md]
 referees: []
 superseded_by:
@@ -27,7 +27,7 @@ If $c_T>0$ ([[S41570]]), then for every $\epsilon>0$ there is $n_0$ with $\chi(T
 
 Proof. $\chi(T^{\otimes n})\ge2^{c_Tn}$ for every $n$ ([[S0300]]: $c_T$ is an infimum), and $2^{c_Tn}\ge n^{2+\epsilon}$ once $n/\log_2n\ge(2+\epsilon)/c_T$.
 
-A trivial link, carded so that the chain [[S41562]], [[S41563]], [[S41564]] $\to$ [[S41565]] $\to$ [[S41570]] $\to$ [[S0023]] appears in the Weights. It is far stronger than goal strength: the goal asks for $n^{2+\epsilon}$, the hypothesis gives $2^{\Omega(n)}$.
+The implication now supplies the final step in the proof of [[S0023]]. The fixed-error question has its own goal [[S41800]].
 
 ## Evidence
 
@@ -36,3 +36,4 @@ A trivial link, carded so that the chain [[S41562]], [[S41563]], [[S41564]] $\to
 ## History
 
 - 2026-11-26 created.
+- 2026-11-27 The hypotheses were discharged. The application of this implication, including its proved hypotheses, is recorded in the dependencies of [[S0023]].

@@ -25,7 +25,7 @@ graph LR
   S0020["S0020 nu(T^6) ≥ 5 (T^6 is not three Pauli pairs)"]:::proved
   S0021["S0021 exact value of chi(T^7) in {7,8,9}"]:::open
   S0022["S0022 is nu(T^8) ≤ 6 (would give exponent 0.369)"]:::open
-  S0023["S0023 super-quadratic lower bound on chi(T^n)"]:::open
+  S0023["S0023 Superquadratic exact stabilizer rank of T powers"]:::proved
   S0030["S0030 chi(W_n) = ceil(n/2) [Lean]"]:::refereed
   S0031["S0031 projection-separation lemma (Lemma A) [Lean partial]"]:::refereed
   S0032["S0032 stabilizer fidelity F(W_n) = 9/(4n)"]:::refereed
@@ -38,7 +38,7 @@ graph LR
   S0042["S0042 robust transfer: chi_delta(D^n_k) = Omega(n^beta) implies chi(T^m) = Omega~(m^beta)"]:::deprecated
   S0043["S0043 exact transfer (Prop 07.1): chi(D^n_5) ≤ chi(T^m), m = O(n)"]:::deprecated
   S0044["S0044 capture exponent a ‹ k/2 gives superquadratic chi_delta(D^n_k)"]:::refereed
-  S0045["S0045 exact chi(D^n_5) ≥ n^(2+eps)  (the working goal)"]:::open
+  S0045["S0045 Superquadratic exact stabilizer rank of the fifth Dicke layer"]:::open
   S0046["S0046 robust chi_delta(D^n_5) ≥ n^(2+eps), i.e. capture exponent a ‹ 5/2"]:::open
   S0047["S0047 closure lemma (round 24, 02 Lemma 2.2)"]:::refereed
   S0048["S0048 tiling theorem (43 Conj 6.5 proved at every k)"]:::refereed
@@ -3049,15 +3049,15 @@ graph LR
   S41521["S41521 layer-1 exact-optimality X-intersection-one and Z_4 flat-vanishing rigidity, W_8 dimension ceiling ≤ 5, pure-junk Delta = 4 on W_{16r}, and exact-size m^2/4 amplification (corrects S41363(a.3) pure-Z hypothesis, (b) d=5 s=4 proof, and (d) zero-vector hypothesis; non-NORM-BASED)"]:::proved
   S41560["S41560 Exact stabilizer-code capture laws for W-towers, pure Dicke states, and T^(x)n, plus sharpened multi-code hull capture of W_m (corrects S41440)"]:::proved
   S41561["S41561 spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank"]:::refereed
-  S41562["S41562 OAI26 Euclidean prices, planar case - a spectral point whose spectral distances are the Euclidean distances divided by the half-perimeter of the hull"]:::open
-  S41563["S41563 OAI26 exact extension - a spectral point extends by one party whose weighted distances to the old parties equal the best exponent of the point on weighted formats"]:::open
-  S41564["S41564 OAI26 midpoint uniqueness - two parties that are both spectral midpoints of a and b are at spectral distance zero"]:::open
-  S41565["S41565 strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j"]:::open
+  S41562["S41562 OAI26 Euclidean prices, planar case - a spectral point whose spectral distances are the Euclidean distances divided by the half-perimeter of the hull"]:::proved
+  S41563["S41563 OAI26 exact extension - a spectral point extends by one party whose weighted distances to the old parties equal the best exponent of the point on weighted formats"]:::proved
+  S41564["S41564 OAI26 midpoint uniqueness - two parties that are both spectral midpoints of a and b are at spectral distance zero"]:::proved
+  S41565["S41565 strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j"]:::proved
   S41566["S41566 reduction - the three OAI26 statements (S41562, S41563, S41564) imply the strict-gap spectral point S41565 (equilateral triangle with the midpoint of a side)"]:::proved
   S41567["S41567 tripartite stabilizer normal form (Bravyi-Fattal-Gottesman) - local Cliffords bring a three-register stabilizer state to EPR pairs, GHZ states and local qubits"]:::proved
   S41568["S41568 spectral rank bound - if EPR pairs cost at most 2^(2/3) then phi(s) ≤ 2^(n/3) on stabilizer states and chi(psi) ≥ 2^(-n/3) phi(psi)"]:::proved
   S41569["S41569 reduction - the strict-gap spectral point S41565 implies c_T › 0, with c_T ≥ log2(2^(-j) phi(Psi)) / (4 (2^(3j) - 1)) (Liu-Zhou Theorem 1, transfer through S0307)"]:::proved
-  S41570["S41570 c_T › 0 - the magic-state conjecture, chi(T^n) ≥ 2^(cn) for all n"]:::open
+  S41570["S41570 Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T › 0"]:::proved
   S41571["S41571 reduction - c_T › 0 (S41570) implies the exact form of the goal S0023"]:::proved
   S41572["S41572 spectral points are at most the three-party asymptotic rank - the bound S41568 needs asymptotic rank above 2^(n/3), and S41565 gives a d x d x d tensor of asymptotic rank above d"]:::proved
   S41573["S41573 the spectral rank bound S41568 is vacuous on symmetric states - tripartite rank at most (n/3+1)^2 and binom(k+2,2) for D^n_k, so the bound is below 1 for n ≥ 18"]:::proved
@@ -3092,6 +3092,19 @@ graph LR
   S41670["S41670 product dictionary - R product states with factors plus and plus-i capture at most min(1, R F^m) of T^m, so any combination of them within delta needs at least (1 - delta^2) xi^m terms"]:::refereed
   S41671["S41671 approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m ≤ chi_delta(T^m) ≤ 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative"]:::refereed
   S41673["S41673 Question SA_T - is cap_W(T^n) ≤ F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)"]:::open
+  S41800["S41800 Superquadratic stabilizer rank of T powers at fixed error"]:::open
+  S41801["S41801 Compatible Euclidean tensor prices in the plane, with wire costs and scaling"]:::proved
+  S41802["S41802 A sparse price sum for partial swaps lower-bounds every character projector"]:::proved
+  S41803["S41803 Random outer linear codes suppress the total weight of competing partial swaps"]:::proved
+  S41804["S41804 Preparing a partial-swap character sector from m(2K+L) T states"]:::proved
+  S41805["S41805 Compressing Bell labels with at most 2k+1 linear hashes"]:::proved
+  S41806["S41806 Tripartite stabilizer cap and transport to the partial-swap rectangle"]:::proved
+  S41807["S41807 Exact T-rank exponent from the weighted enumerator of a divisible code"]:::proved
+  S41808["S41808 A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits"]:::proved
+  S41809["S41809 Partial swaps give exact T-rank exponent at least 312059745/23309949007"]:::proved
+  S41810["S41810 Improve the explicit lower bound on the exact T-rank exponent to 0.014"]:::open
+  S41811["S41811 A sub-square-root rank-extent bound implies superquadratic fixed-error T rank"]:::proved
+  S41812["S41812 Sharp span capture would give an exact exponent of at least 0.2284"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -3131,10 +3144,13 @@ graph LR
   S0020 -.-> S0022
   S0006 -.-> S0022
   S0001 --> S0023
+  S41570 --> S0023
+  S41571 --> S0023
   S0006 -.-> S0023
   S0045 -.-> S0023
-  S0043 -.-> S0023
-  S0042 -.-> S0023
+  S0354 -.-> S0023
+  S41800 -.-> S0023
+  S41810 -.-> S0023
   S0001 --> S0030
   S0004 --> S0030
   S0031 --> S0030
@@ -3169,6 +3185,8 @@ graph LR
   S0043 -.-> S0045
   S0023 -.-> S0045
   S0054 -.-> S0045
+  S0354 -.-> S0045
+  S41574 -.-> S0045
   S0004 --> S0046
   S0040 --> S0046
   S0044 --> S0046
@@ -3939,6 +3957,10 @@ graph LR
   S0108 -.-> S0242
   S4181 -.-> S0242
   S0001 --> S0300
+  S0006 -.-> S0300
+  S41570 -.-> S0300
+  S41809 -.-> S0300
+  S41810 -.-> S0300
   S0001 --> S0301
   S0004 --> S0301
   S0036 -.-> S0301
@@ -4328,6 +4350,7 @@ graph LR
   S0059 -.-> S0361
   S0066 ==> S0361
   S0361 ==> S0023
+  S0361 ==> S0046
   S0001 --> S0362
   S0300 --> S0362
   S0304 --> S0362
@@ -29662,6 +29685,7 @@ graph LR
   S2305 -.-> S39566
   S4552 -.-> S39566
   S39264 -.-> S39566
+  S41811 -.-> S39566
   S39565 ==> S39566
   S39566 ==> S0023
   S0001 --> S39567
@@ -32560,17 +32584,21 @@ graph LR
   S41563 -.-> S41564
   S41565 -.-> S41564
   S41561 --> S41565
+  S41562 --> S41565
+  S41563 --> S41565
+  S41564 --> S41565
+  S41566 --> S41565
   S41562 -.-> S41565
   S41563 -.-> S41565
   S41564 -.-> S41565
   S41570 -.-> S41565
   S0023 -.-> S41565
   S41561 --> S41566
+  S41562 -.-> S41566
+  S41563 -.-> S41566
+  S41564 -.-> S41566
+  S41565 -.-> S41566
   S41569 -.-> S41566
-  S41562 ==> S41566
-  S41563 ==> S41566
-  S41564 ==> S41566
-  S41566 ==> S41565
   S0001 --> S41567
   S41568 -.-> S41567
   S0001 --> S41568
@@ -32587,23 +32615,27 @@ graph LR
   S41568 --> S41569
   S0023 -.-> S41569
   S0308 -.-> S41569
+  S41565 -.-> S41569
   S41566 -.-> S41569
+  S41570 -.-> S41569
   S41571 -.-> S41569
-  S41565 ==> S41569
-  S41569 ==> S41570
   S0001 --> S41570
   S0300 --> S41570
+  S41565 --> S41570
+  S41569 --> S41570
   S0023 -.-> S41570
   S0006 -.-> S41570
   S0304 -.-> S41570
   S0308 -.-> S41570
   S41565 -.-> S41570
   S41574 -.-> S41570
+  S41809 -.-> S41570
+  S41810 -.-> S41570
   S0001 --> S41571
   S0300 --> S41571
+  S0023 -.-> S41571
   S41569 -.-> S41571
-  S41570 ==> S41571
-  S41571 ==> S0023
+  S41570 -.-> S41571
   S41561 --> S41572
   S41568 --> S41572
   S41565 -.-> S41572
@@ -32643,6 +32675,7 @@ graph LR
   S4233 -.-> S41576
   S41575 ==> S41576
   S41576 ==> S0023
+  S41576 ==> S41800
   S0001 --> S41577
   S0040 --> S41577
   S4233 -.-> S41577
@@ -32683,6 +32716,7 @@ graph LR
   S41443 -.-> S41582
   S0046 ==> S41582
   S41582 ==> S0023
+  S41582 ==> S41800
   S0001 --> S41583
   S0040 --> S41583
   S0023 -.-> S41583
@@ -32698,6 +32732,7 @@ graph LR
   S41576 -.-> S41584
   S41583 ==> S41584
   S41584 ==> S0023
+  S41584 ==> S41800
   S0001 --> S41585
   S0040 -.-> S41585
   S3601 -.-> S41585
@@ -32850,8 +32885,10 @@ graph LR
   S41668 -.-> S41671
   S2305 -.-> S41671
   S0300 -.-> S41671
+  S41812 -.-> S41671
   S41673 ==> S41671
   S41671 ==> S0023
+  S41671 ==> S41800
   S0001 --> S41673
   S0040 --> S41673
   S41671 -.-> S41673
@@ -32861,6 +32898,79 @@ graph LR
   S41583 -.-> S41673
   S0023 -.-> S41673
   S2305 -.-> S41673
+  S0001 --> S41800
+  S0040 --> S41800
+  S0023 -.-> S41800
+  S4552 -.-> S41800
+  S41570 -.-> S41800
+  S41575 -.-> S41800
+  S41583 -.-> S41800
+  S41671 -.-> S41800
+  S41673 -.-> S41800
+  S41811 -.-> S41800
+  S41561 --> S41801
+  S41562 -.-> S41801
+  S41801 --> S41802
+  S41803 -.-> S41802
+  S41802 -.-> S41803
+  S0001 --> S41804
+  S41802 -.-> S41804
+  S41803 -.-> S41804
+  S41805 -.-> S41804
+  S41561 --> S41805
+  S41804 --> S41805
+  S41802 -.-> S41805
+  S41806 -.-> S41805
+  S0001 --> S41806
+  S41567 --> S41806
+  S41801 --> S41806
+  S41802 --> S41806
+  S41805 --> S41806
+  S41568 -.-> S41806
+  S41569 -.-> S41806
+  S41803 -.-> S41806
+  S0300 --> S41807
+  S41803 --> S41807
+  S41804 --> S41807
+  S41805 --> S41807
+  S41806 --> S41807
+  S41808 -.-> S41807
+  S41809 -.-> S41807
+  S41810 -.-> S41807
+  S41803 --> S41808
+  S41807 -.-> S41808
+  S41809 -.-> S41808
+  S0001 --> S41809
+  S0300 --> S41809
+  S41807 --> S41809
+  S41808 --> S41809
+  S0023 -.-> S41809
+  S41569 -.-> S41809
+  S41570 -.-> S41809
+  S41810 -.-> S41809
+  S0001 --> S41810
+  S0300 --> S41810
+  S0006 -.-> S41810
+  S41570 -.-> S41810
+  S41807 -.-> S41810
+  S41808 -.-> S41810
+  S41809 -.-> S41810
+  S0001 --> S41811
+  S0040 --> S41811
+  S2301 --> S41811
+  S4550 --> S41811
+  S2305 -.-> S41811
+  S39566 -.-> S41811
+  S39565 ==> S41811
+  S41811 ==> S41800
+  S0001 --> S41812
+  S0300 --> S41812
+  S41670 -.-> S41812
+  S41671 -.-> S41812
+  S41800 -.-> S41812
+  S41809 -.-> S41812
+  S41673 ==> S41812
+  S41812 ==> S41810
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

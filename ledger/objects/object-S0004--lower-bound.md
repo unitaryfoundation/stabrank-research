@@ -6,7 +6,7 @@ The 158 cards of [[object-S0004]] tagged `lower-bound` (case ignored), by effect
 
 ## Open: conjectures and questions (21)
 
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S0046-Conj-robust-D5-superquadratic|S0046]] **open** robust chi_delta(D^n_5) >= n^(2+eps), i.e. capture exponent a < 5/2 (conjecture, priority high)
 - [[S0336-Q-c-separability-of-optimal-decompositions|S0336]] **open** is there c > 0 such that every optimal decomposition of psi_{a,b}, for all large a and b, is c-separable? (quadratic at weight 2) (question, priority high)
 - [[S0338-Conj-second-layer-constant-positive|S0338]] **open** c*_2 > 0: the second Dicke layer has quadratic rank (equivalently c** > 0, gamma(m,m) = Omega(m^2)) (conjecture, priority milestone)

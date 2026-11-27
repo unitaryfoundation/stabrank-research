@@ -36,9 +36,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -60,7 +60,7 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- out of it: [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem, priority goal); assumes [[S1926-Conj-bounded-deep-multiplicity-off-sparse-set|S1926]]; concludes [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S0023-Conj-superquadratic|S0023]]
+- out of it: [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem); assumes [[S1926-Conj-bounded-deep-multiplicity-off-sparse-set|S1926]]; concludes [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S0023-Conj-superquadratic|S0023]]
 
 ## Related
 
@@ -72,12 +72,12 @@ _no live card lists it in `uses`_
 - [[S1922-cheap-layer-decompositions-many-high-multiplicity-points|S1922]] **refereed** exceptional-set form of the multiplicity bound - chi_R of the layer is at most M + |H_mu| + (4 floor(n/2)+5)^mu binom(M, <= mu), H_mu the points in more than mu deep pieces (theorem, priority high)
 - [[S1924-multiplicities-of-known-layer-decompositions|S1924]] **proved** multiplicities of every known layer decomposition for n <= 10 - deep multiplicity 0 or 2 on all complete optimal lists, 4 at a few points of the (9,2) and (10,2) witnesses (computation, declared refereed)
 - [[S1925-packings-of-cells-deep-multiplicity-off-low-weight-points|S1925]] **proved** packings of small layer decompositions keep the cell multiplicity at points of weight >= k but have deep multiplicity M at the origin - the best known k=2 asymptotics have mu_W = M (proposition, declared refereed)
-- [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem, priority goal)
+- [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem)
 - [[S1142-deep-layer-decompositions-at-near-optimal-cost|S1142]] **refereed** depth is nearly free at every layer - spans containing 1_{Lambda_k} with e_min >= 2L+2 and dimension chi(D^n_k) + O_k(n^(k-1)) + 4L + 2 (theorem, priority high)
 - [[S1181-chi-D72-five-forces-deep-span|S1181]] **proved** if chi(D^7_2) = 5 then e_min(1_{Lambda_2}) >= 3 on 7 qubits and every rank-attaining span has a_max >= 3 with four basis terms in the top three levels; so e_min = 2 at (7,2) iff chi(D^7_2) = 6 (theorem, priority high, declared refereed)
 - [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] **open** Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps) (conjecture)
 - [[S2105-Conj-bounded-deep-multiplicity-at-k-gt-2mu0|S2105]] **open** Conj - sharpened bounded deep multiplicity - at some layer k > 2 mu_0 an optimal decomposition has at most mu_0 deep pieces off L/2 points (conjecture, priority high)
-- [[S2106-bounded-deep-multiplicity-k-gt-2mu0-implies-goal|S2106]] **refereed** S2105 (bounded deep multiplicity off a sparse set at a layer k > 2 mu_0) implies chi(D^n_k) >= n^(2 + 1/(3 mu_0)), hence S0622 and the goal (theorem, priority goal)
+- [[S2106-bounded-deep-multiplicity-k-gt-2mu0-implies-goal|S2106]] **refereed** S2105 (bounded deep multiplicity off a sparse set at a layer k > 2 mu_0) implies chi(D^n_k) >= n^(2 + 1/(3 mu_0)), hence S0622 and the goal (theorem)
 - [[S2149-Conj-bounded-high-deep-multiplicity-at-k-gt-2mu0|S2149]] **open** Bounded high-deep layer multiplicity at k greater than 2 mu0 (conjecture, priority high)
 - [[S2150-S2149-implies-S0622-and-goal|S2150]] **stated** S2149 implies S0622 and super-quadratic Dicke stabilizer rank S0023 (theorem, priority high)
 - [[S1928-Q-unbounded-multiplicity-of-cheap-layer-decompositions|S1928]] **open** must a layer decomposition with n^(2+eps) terms have deep multiplicity tending to infinity on (n/log n)^k points, and is multiplicity nearly free in spans (question)
@@ -101,5 +101,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--structure|structure]] (105)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--structure|structure]] (158)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--structure|structure]] (158)
 

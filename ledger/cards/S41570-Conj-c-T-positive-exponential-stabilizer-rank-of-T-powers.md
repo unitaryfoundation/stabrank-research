@@ -1,18 +1,18 @@
 ---
 id: S41570
 aliases: [S41570]
-kind: conjecture
-title: c_T > 0 - the magic-state conjecture, chi(T^n) >= 2^(cn) for all n
-status: stated
+kind: theorem
+title: Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T > 0
+status: proved
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
-uses: [S0001, S0300]
-related: [S0023, S0006, S0304, S0308, S41565, S41574]
-proofs: []
+uses: [S0001, S0300, S41565, S41569]
+related: [S0023, S0006, S0304, S0308, S41565, S41574, S41809, S41810]
+proofs: [attacks/round65-exponent/liu-zhou-source-check.md, "https://hexagonmath.org/pdf/2611.01073v1"]
 referees: []
 superseded_by:
-tags: [T-state, lower-bound, exponent, open, round64]
+tags: [T-state, lower-bound, exponent, round64]
 lean:
 statement_sha: b84830210d4a0551
 ---
@@ -23,16 +23,19 @@ $c_T>0$ ([[S0300]]). Equivalently, there is $c>0$ with $\chi(T^{\otimes n})\ge2^
 
 ## Description
 
-Conjectured by Bravyi, Smith and Smolin (Phys. Rev. X 6, 021043 (2016), Section II). The two forms agree because $c_T=\inf_nn^{-1}\log_2\chi(T^{\otimes n})$ ([[S0300]]). Known: $c_T\le\log_2(3)/4$ ([[S0006]]). It was implicit in the ledger ([[S0300]] calls it the magic-state conjecture, and [[S0304]], [[S0308]] give equivalent forms) but had no card of its own.
+Bravyi, Smith and Smolin posed this conjecture in Phys. Rev. X 6, 021043 (2016), Section II. The two forms in the statement agree because $c_T=\inf_{n\ge1}n^{-1}\log_2\chi(T^{\otimes n})$ ([[S0300]]). The ledger's explicit lower bound is [[S41809]]. The upper bound is $c_T\le\log_2(3)/4$ ([[S0006]]).
 
-Equivalent forms already carded: $\chi(D^{2m}_m)=2^{\Omega(m)}$ ([[S0304]]); exponential rank for the tensor powers of some, or of every, non-stabilizer state on boundedly many qubits ([[S0308]]). Consequences for all Dicke layers: [[S41574]].
+Positivity is equivalent to $\chi(D^{2m}_m)=2^{\Omega(m)}$ for the middle Dicke layer ([[S0304]]) and to exponential rank for the tensor powers of some, or every, non-stabilizer state on boundedly many qubits ([[S0308]]). The consequences for other Dicke layers appear in [[S41574]].
 
-Status on 2026-11-26. Liu and Zhou (`hexagon:2611.01073v1`) derive it from three statements of an OpenAI preprint that has not been checked here: [[S41566]] and [[S41569]] are the proved reductions, [[S41562]], [[S41563]], [[S41564]] the open inputs. It implies the exact goal ([[S41571]]). The earlier conditional route, from #ETH (Huang, Newman and Szegedy), is recorded in the project notes only.
+Liu and Zhou derive positivity from the three spectral-geometry results [[S41562]], [[S41563]] and [[S41564]]. The witness is [[S41565]] and the transfer is [[S41569]]. The earlier conditional route from #ETH (Huang, Newman and Szegedy) is recorded in the project notes.
 
 ## Evidence
+
+Liu and Zhou, Theorem 1 (November 25 preprint). The strict-gap witness and the transfer give the lower bound for every $n$. See `attacks/round65-exponent/liu-zhou-source-check.md`. The goal for a better explicit exponent is [[S41810]].
 
 `attacks/round64-spectral-point/01-liu-zhou-analysis.md`.
 
 ## History
 
 - 2026-11-26 created while carding Liu–Zhou. Searched before stating: the object index of [[S0300]] and the `t-state` tag page of [[S0001]] hold no card with this statement.
+- 2026-11-27 Settled by Liu–Zhou, Theorem 1, via [[S41565]] and [[S41569]].

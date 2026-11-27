@@ -38,9 +38,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S2150-S2149-implies-S0622-and-goal|S2150]] (stated) -> [[S0023-Conj-superquadratic|S0023]] (passes through a reduction that is not proved)
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]]* [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]* (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]* (`*`: only through a reduction that is not proved).
 
 ## What it rests on (22 cards in the `uses` cone)
 
@@ -114,10 +114,10 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] **open** Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps) (conjecture)
 - [[S0745-Q-layer-enlargement-law|S0745]] **open** Q - layer enlargement law - does 1_{Lambda_k} have a representation with (n chi)^C low pieces and shallow high pieces (any number)? (question, priority high)
-- [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem, priority goal)
+- [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem)
 - [[S2150-S2149-implies-S0622-and-goal|S2150]] **stated** S2149 implies S0622 and super-quadratic Dicke stabilizer rank S0023 (theorem, priority high)
 - [[S2240-ambient_congruence_and_deep_1cell_emptiness|S2240]] **refereed** Ambient Congruence Law, Global Deep 1-Cell Emptiness Off U_{<=T_*}, and Protrusion Kraft Sum Rule (theorem)
 - [[S2241-outside_layer_2cell_phase_locking_and_colevel_dichotomy|S2241]] **refereed** Outside-Layer 2-Cell Phase-Ratio Locking, Mixed-Layer Valuation Cap, and Deep 2-Cell Layer Confinement (theorem)
@@ -288,5 +288,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards
 

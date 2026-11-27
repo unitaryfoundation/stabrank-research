@@ -30,9 +30,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S35265-triple-W-superquadratic-implies-goal|S35265]] (refereed) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S35211-Q-polynomial-group-lemma-below-three-halves|S35211]].
 
@@ -61,7 +61,7 @@ _no live card lists it in `uses`_
 - [[S35211-Q-polynomial-group-lemma-below-three-halves|S35211]] **open** PG below 3/2 - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta < 3/2? (question, priority high)
 - [[S34130-block-parity-projection-to-W-products|S34130]] **refereed** block-parity projection, chi(D^n_k) >= chi(W_a1 (x) ... (x) W_ak) for every composition of n into k blocks (theorem)
 - [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] **open** Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps) (conjecture)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0339-Conj-gamma-ge-ab-over-4|S0339]] **open** gamma(a,b) >= ab/4 for all a, b >= 1 (verified for ab <= 20) (conjecture)
 - [[S33120-axis-charge-magic-qubit-tensor-W|S33120]] **refereed** axis charge - every term of every decomposition of phi tensor W_b (phi non-stabilizer) is charged 2^(-R-dimension); sum <= 6(|T| - ceil(b/2)), products <= 6(|T| - ceil(b/2)) (theorem, priority high)
 - [[S35264-PG-below-three-halves-implies-triple-W-superquadratic|S35264]] **refereed** reduction - PG below 3/2 (S35211) implies chi(W_m (x) W_m (x) W_m) >= c m^(2+eps) and gamma(m,m) >= c m^(4/3+eps) (theorem, priority high)
@@ -81,5 +81,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (158)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (197), [[object-S0001--support-rank|support-rank]] (47)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--support-rank|support-rank]] (47)
 

@@ -20,9 +20,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S0357-prop-10-7b-depth-bound-implies-exact-D5|S0357]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]; [[S0354-exact-D5-superquadratic-implies-goal|S0354]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+- to a milestone, 1 hop: [[S0357-prop-10-7b-depth-bound-implies-exact-D5|S0357]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0045-Conj-exact-D5-superquadratic|S0045]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0045-Conj-exact-D5-superquadratic|S0045]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -46,7 +46,7 @@ _no live card lists it in `uses`_
 ## Related
 
 - [[S0055-deep-chain-depth-is-cheap|S0055]] **refereed** deep chain (Prop 10.7): depth 2L from 2L+1 pieces, so depth alone is cheap (proposition)
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S0057-Q-exchange-lemma-optimal-decompositions|S0057]] **open** exchange / optimality lemma for rank-attaining exact decompositions (question, priority parked)
 - [[S4234-exact-residual-deep-points-corrected|S4234]] **refereed** exact residual (corrected S0054): layer points off cl_k(U) have nu_T(y) > (2/k)(T+1-a_N)-3 at every k >= 2; at k = 5 a cheap decomposition has (1-o(1))N such points and off-U depth above that threshold (theorem)
 - [[S0100-exchange-minimal-depth-and-stabilizer-lattice|S0100]] **refereed** exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V) (definition)

@@ -31,12 +31,16 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S0023-Conj-superquadratic|S0023]]: 2026-11-26 **reduced** `attacks/round64-spectral-point/03-error-reduction-and-approximate-goal.md`: attacked the approximate form at constant $\delta$; distillation run as an instrument gives error reduction $\chi_{O(\delta n^{-\ell})}(T^{\otimes m})\le2\chi_\delta(T^{\otimes15^\ell m})$ ([[S41581]]), so the approximate form is equivalent to the same bound at $\delta=n^{-C}$, follows from [[S0046]] ([[S41582]]), and is reduced to an exponential bound at exponentially small error, TE [[S41583]], via [[S41584]]; exactness plus integrality certifies only rank $O(m/\log m)$ there ([[S41585]]).
 - [[S0023-Conj-superquadratic|S0023]]: 2026-11-26 **barrier** `attacks/round64-spectral-point/11-rank-reducing-instruments.md`: aimed at $\chi_\delta(T^{\otimes15k})\ge g\,\chi_{\delta'}(T^{\otimes k})$ with $g>1$ by killing or merging terms in a branch of the 15-qubit distillation instrument; all branches are one stabilizer map composed with Clifford symmetries of $T^{\otimes n}$ ([[S41620]]), and random families of $r\le2^{k/2}$ stabilizer states lose at most $30\log_2n+32$ terms and merge none in any branch, at most $18n$ under any stabilizer map, so term counting must use the relation $\sum_ic_is_i\approx T^{\otimes n}$ ([[S41624]]). The coefficient-weighted form $\chi_{\delta'}(T^{\otimes k})\le8\delta_2^{-2}(\sum_ia_i^{2/3})^3$ is proved ([[S41627]]) and gives no gain: $\sum_ia_i\ge1-\delta$ and nothing forces uneven code amplitudes (rank-extent wall).
 - [[S0023-Conj-superquadratic|S0023]]: 2026-11-26 **reduced** `attacks/round64-spectral-point/13-adversary.md`: adversary search for few-term approximations of $T^{\otimes m}$ at constant error; approximate rank equals the capture-normalised rank $\varrho_m=\min_W\dim W/\mathrm{cap}_W$ up to the factors $(1-\delta^2)$ and $2\delta^{-2}$, so the approximate form is $\mathrm{cap}_W(T^{\otimes m})\le\dim W\cdot m^{-2-\epsilon}$ for all stabilizer spans and follows from subadditive capture SA$_T$ ([[S41673]]) via [[S41671]]. No superadditive span and no construction below the sparsification exponent $\log_2\xi$ was found (product dictionary [[S41670]], plane vectors [[S41660]]); the Gram-conditioning route to the goal is refuted ([[S41668]]).
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-11-26 **reduced** `attacks/round64-spectral-point/02-approximate-rank.md`: tried to make the Liu–Zhou bound robust for $\chi_\delta$ at constant $\delta$; no proof, the approximate form is reduced to a robust gap of the spectral point on $\delta$-balls around $\Psi^{\otimes N}$ ([[S41575]]) via [[S41576]], with the $\delta$-preserving transfer [[S41577]]; the marginal-entropy route to robustness is barred ([[S41578]]), and exact rank alone controls $\chi_\delta$ only for $\delta<2^{-n(r+1)}$ ([[S41579]]).
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-11-26 **reduced** `attacks/round64-spectral-point/03-error-reduction-and-approximate-goal.md`: attacked the approximate form at constant $\delta$; distillation run as an instrument gives error reduction $\chi_{O(\delta n^{-\ell})}(T^{\otimes m})\le2\chi_\delta(T^{\otimes15^\ell m})$ ([[S41581]]), so the approximate form is equivalent to the same bound at $\delta=n^{-C}$, follows from [[S0046]] ([[S41582]]), and is reduced to an exponential bound at exponentially small error, TE [[S41583]], via [[S41584]]; exactness plus integrality certifies only rank $O(m/\log m)$ there ([[S41585]]).
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-11-26 **barrier** `attacks/round64-spectral-point/11-rank-reducing-instruments.md`: aimed at $\chi_\delta(T^{\otimes15k})\ge g\,\chi_{\delta'}(T^{\otimes k})$ with $g>1$ by killing or merging terms in a branch of the 15-qubit distillation instrument; all branches are one stabilizer map composed with Clifford symmetries of $T^{\otimes n}$ ([[S41620]]), and random families of $r\le2^{k/2}$ stabilizer states lose at most $30\log_2n+32$ terms and merge none in any branch, at most $18n$ under any stabilizer map, so term counting must use the relation $\sum_ic_is_i\approx T^{\otimes n}$ ([[S41624]]). The coefficient-weighted form $\chi_{\delta'}(T^{\otimes k})\le8\delta_2^{-2}(\sum_ia_i^{2/3})^3$ is proved ([[S41627]]) and gives no gain: $\sum_ia_i\ge1-\delta$ and nothing forces uneven code amplitudes (rank-extent wall).
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-11-26 **reduced** `attacks/round64-spectral-point/13-adversary.md`: adversary search for few-term approximations of $T^{\otimes m}$ at constant error; approximate rank equals the capture-normalised rank $\varrho_m=\min_W\dim W/\mathrm{cap}_W$ up to the factors $(1-\delta^2)$ and $2\delta^{-2}$, so the approximate form is $\mathrm{cap}_W(T^{\otimes m})\le\dim W\cdot m^{-2-\epsilon}$ for all stabilizer spans and follows from subadditive capture SA$_T$ ([[S41673]]) via [[S41671]]. No superadditive span and no construction below the sparsification exponent $\log_2\xi$ was found (product dictionary [[S41670]], plane vectors [[S41660]]); the Gram-conditioning route to the goal is refuted ([[S41668]]).
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
+- to the goal, 1 hop: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] (proved) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -54,12 +58,12 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- out of it: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] **proved** reduction - TE (S41583) implies chi_delta(T^n) >= n^K for every K at every constant delta <= 1/4, hence the approximate form of S0023 (theorem); assumes [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; concludes [[S0023-Conj-superquadratic|S0023]]
+- out of it: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] **proved** reduction - TE (S41583) implies chi_delta(T^n) >= n^K for every K at every constant delta <= 1/4, hence the approximate form of S0023 (theorem); assumes [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; concludes [[S0023-Conj-superquadratic|S0023]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 ## Related
 
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
-- [[S41570-Conj-c-T-positive-exponential-stabilizer-rank-of-T-powers|S41570]] **open** c_T > 0 - the magic-state conjecture, chi(T^n) >= 2^(cn) for all n (conjecture)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
+- [[S41570-Conj-c-T-positive-exponential-stabilizer-rank-of-T-powers|S41570]] **proved** Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T > 0 (theorem)
 - [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] **open** Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N (conjecture)
 - [[S41579-liouville-transfer-exact-rank-above-r-gives-approximate-rank-above-r-at-tiny-delta|S41579]] **proved** Liouville transfer - if chi(T^n) > r then every span of r stabilizer states is at distance >= 2^(-n(r+1)) from T^n, so chi_delta(T^n) >= min(chi(T^n), ceil(log2(1/delta)/n) - 1) (proposition)
 - [[S41581-error-reduction-theorem-for-approximate-rank-of-T-powers|S41581]] **proved** error reduction for T powers - chi_(delta_l)(T^m) <= 2 chi_delta(T^(15^l m)) with delta_l = O(delta n^(-l)), so constant delta and delta = n^(-C) have the same polynomial exponent (theorem, priority high, declared refereed)
@@ -80,6 +84,7 @@ _no live card lists it in `uses`_
 - [[S41670-product-dictionary-plus-plus-i-capture-of-T-powers-is-subadditive|S41670]] **refereed** product dictionary - R product states with factors plus and plus-i capture at most min(1, R F^m) of T^m, so any combination of them within delta needs at least (1 - delta^2) xi^m terms (theorem)
 - [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem)
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **open** Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal) (question)
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
 
 ## Dead ends nearby
 
@@ -91,6 +96,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 163 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--t-state|t-state]] (97), [[object-S0001--lower-bound|lower-bound]] (197), [[object-S0001--approximate-rank|approximate-rank]] (37)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 165 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--t-state|t-state]] (104), [[object-S0001--approximate-rank|approximate-rank]] (39)
 

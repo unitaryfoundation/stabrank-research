@@ -31,12 +31,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S39264-UTG-on-T-power-bases-implies-chi-T-N-at-least-c-N-to-the-2-plus-eps-without-towers|S39264]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 2 hops: [[S39263-UTG-implies-TG-prime|S39263]] (refereed) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S38191-TG-implies-TG-prime-and-TG-prime-implies-goal|S38191]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S39263-UTG-implies-TG-prime|S39263]] (refereed) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S39781-TG-prime-with-larger-cap-implies-TG-so-TG-and-TG-prime-are-equivalent-conjectures|S39781]] (proved) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 4 hops: [[S39263-UTG-implies-TG-prime|S39263]] (refereed) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S39722-TG-prime-implies-SBP-a-vacuously|S39722]] (refereed) -> [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]]; [[S39662-under-AND-A-every-decomposition-below-the-cap-has-expensive-marginals-on-every-block-uncapped-SBP-gives-TG|S39662]] (proved, jointly with [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -68,7 +65,7 @@ _no live card lists it in `uses`_
 - [[S39266-slope-bound-gamma-m-M-at-least-max-lambda-3-c-double-star-m-times-M-W-M-refutation-of-UTG-refutes-S0338|S39266]] **proved** gamma(m,M) >= max(lambda(3), c** m) M for all m >= 3, M; a single-block refutation of UTG forces lambda(3) <= (1+delta)/2 and c** = 0, refuting S0338 (theorem, declared refereed)
 - [[S39268-Q-GTG-generic-tower-growth-spanning-number-of-W-m-tensor-full-space|S39268]] **open** Q GTG - generic tower growth - is S(W_m (x) C^(2^n)) >= (1+delta) 2^n whenever 2^n < m^(2+eps)? (the generic slice of UTG) (question)
 - [[S39064-transfer-barrier-log-m-T-qubits-carry-the-scalars-of-W-m|S39064]] **refereed** transfer barrier - T^(x k), k = O(log m), has contraction norm, fidelity, extent and Pauli 4-norm no better than W_m, so base-uniform scalar growth laws give chi(T^N) >= 2^(c sqrt N) (theorem)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S39330-absorbers-under-completely-admissible-maps-closure-heredity-factors-compression|S39330]] **proved** absorbers of W_m under completely admissible maps - closure, heredity, factors, compression onto the full space (supersedes S39267) (lemma)
 - [[S39446-SBP-a-and-AND-A-with-A-above-2-plus-a-plus-eps-imply-TG-prime|S39446]] **proved** reduction - SBP_a (S39444) with constants (a, delta, eps, m_0) and AND_A (S39445) with A > 2 + a + eps imply TG' (S38190), hence S0023; at every base below the cap the same gives UTG (S39261) (theorem, priority high, declared refereed)
 - [[S39661-SBP-cap-and-AND-A-with-A-above-2-plus-a-plus-eps-imply-TG-prime|S39661]] **proved** reduction - SBP_a^cap (S39660) with constants (a, delta, eps, m_0) and AND_A (S39445) with A > 2 + a + eps imply TG' (S38190), hence S0023; the base-general form gives UTG (S39261); corrects the scope of S39446 (theorem, priority high, declared refereed)
@@ -86,5 +83,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
 

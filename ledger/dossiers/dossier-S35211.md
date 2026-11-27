@@ -29,11 +29,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S35212-PG-below-three-halves-implies-goal|S35212]] (proved) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S35264-PG-below-three-halves-implies-triple-W-superquadratic|S35264]] (refereed) -> [[S35263-Q-triple-W-product-superquadratic|S35263]]; [[S35265-triple-W-superquadratic-implies-goal|S35265]] (refereed) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
 - to a milestone, 1 hop: [[S35349-PG-below-three-halves-implies-superlinear-second-layer|S35349]] (proved) -> [[S1125-Conj-second-layer-superlinear|S1125]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S35263-Q-triple-W-product-superquadratic|S35263]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S35263-Q-triple-W-product-superquadratic|S35263]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (1 cards in the `uses` cone)
 
@@ -94,5 +92,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--junk|junk]] (74), [[object-S0001--support-rank|support-rank]] (47)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--junk|junk]] (74), [[object-S0001--support-rank|support-rank]] (47)
 

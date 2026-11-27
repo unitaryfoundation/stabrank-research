@@ -9,7 +9,7 @@ date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0040, S41561, S41568, S41577]
 assumes: [S41575]
-concludes: [S0023]
+concludes: [S0023, S41800]
 related: [S41569, S4233]
 proofs: [attacks/round64-spectral-point/02-approximate-rank.md]
 referees: []
@@ -38,3 +38,4 @@ Contrast with the exact reduction [[S41569]]: there the transfer went through th
 ## History
 
 - 2026-11-26 created; proof by the carding agent, not refereed.
+- 2026-11-27 Added [[S41800]] as the explicit fixed-error conclusion of this reduction.

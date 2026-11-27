@@ -43,9 +43,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S3911-s3910-implies-s0622-and-goal|S3911]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (71 cards in the `uses` cone)
 
@@ -176,7 +176,7 @@ _no live card lists it in `uses`_
 - [[S3642-k7-hilbert-subcompleteness-of-ambient-pruned-remainder|S3642]] **open** Hilbert subcompleteness of the ambient-pruned jump and Ov5 remainder at k = 7 (conjecture)
 - [[S3627-conj-k7-hilbert-subcompleteness|S3627]] **open** Conj - at k=7 the jump 4-atoms and Ov_5 have Hilbert function at most (1-delta) C(n,7) for every decomposition of rank n^(2+eps) (conjecture, priority parked)
 - [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] **open** Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps) (conjecture)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 
 ## Dead ends nearby
 
@@ -191,5 +191,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards; by this card's tags: [[object-S0041--dicke-layer|dicke-layer]] (28), [[object-S0041--k-7|k-7]] (15), [[object-S0041--4-overlap|4-overlap]] (32), [[object-S0041--super-quadratic|super-quadratic]] (16)
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards
 

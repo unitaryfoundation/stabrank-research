@@ -21,9 +21,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S3646-s3645-implies-s0045|S3646]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]; [[S0354-exact-D5-superquadratic-implies-goal|S0354]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+- to a milestone, 1 hop: [[S3646-s3645-implies-s0045|S3646]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0045-Conj-exact-D5-superquadratic|S0045]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0045-Conj-exact-D5-superquadratic|S0045]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (66 cards in the `uses` cone)
 
@@ -158,7 +158,7 @@ _no live card lists it in `uses`_
 ## Related
 
 - [[S3646-s3645-implies-s0045|S3646]] **refereed** S3645 implies S0045 (theorem)
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S3932-pruned-slicing-at-k-5|S3932]] **refereed** Pruned slicing at k = 5 with cutoffs a_sharp+12 and a_sharp+17, and the conditional rank bound (theorem)
 - [[S4352-pruned-234-slicing-at-k-5|S4352]] **refereed** Pruned 2-3-4 slicing at k = 5 with cutoffs a_sharp+12 and a_sharp+17 and a quadratic budget (theorem)
 
