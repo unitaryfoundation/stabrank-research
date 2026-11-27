@@ -1299,6 +1299,9 @@ def handoff(cards, eff, out_dir):
             dfs(cid)
 
     files, rounds = set(), set()
+    for cid in seeds:
+        if cards[cid]["priority"] == "goal":
+            files.add(f"ledger/dossiers/dossier-{cid}.md")
     for cid in cone:
         fm = cards[cid]["fm"]
         for ptr in as_list(fm.get("proofs")) + as_list(fm.get("referees")):

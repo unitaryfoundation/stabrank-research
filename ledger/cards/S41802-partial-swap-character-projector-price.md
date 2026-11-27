@@ -9,7 +9,7 @@ date: 2026-11-27
 round: attacks/round65-exponent
 uses: [S41801]
 related: [S41803]
-proofs: [attacks/round65-exponent/exponent-proof.md#s41802-a-rectangle-projector-with-nearly-the-price-of-the-identity]
+proofs: [attacks/round65-exponent/exponent-proof.md#s41802-a-rectangle-projector-with-nearly-the-price-of-the-identity, attacks/round65-exponent/partial-swap-geometry.svg]
 referees: []
 tags: [asymptotic-spectrum, partial-swap, projector]
 statement_sha: 4da129abd6f40872
