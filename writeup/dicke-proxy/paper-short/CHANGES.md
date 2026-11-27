@@ -124,14 +124,11 @@ for a repository note; the paper points to that note in one sentence.
 
 ## Layout of the result
 
-16 pages at 10 pt, 1 inch margins, references in footnotesize. A
-readability pass after the first build restructured eight dense proof
-sketches (the generalized Dicke expansion and its circuit, the three
-maps of the converse, the reduction lemma, the transfer circuit, the
-layer-constant proof, the W descent, the two-copy discussion, and the
-exact-values paragraph): objects are named before their symbols, long
-formulas sit in displays, constructions are numbered steps, and no Lean
-identifier appears in running prose. The pass added one page.
+15 pages at 10 pt, 1 inch margins: Introduction pp. 1 to 2, Conventions
+with the Lean table pp. 2 to 3, equivalence theorem pp. 4 to 7, Dicke
+proxies pp. 8 to 10, lower bounds and exact values pp. 11 to 14,
+references pp. 14 to 15 in footnotesize (in small type the paper runs
+to 16 pages; that is the one typographic knob used to reach 15).
 
 ## Lean names cited in Table 1
 
@@ -150,3 +147,26 @@ identifier appears in running prose. The pass added one page.
 `Slice.Basic.slice_item1`, and the fourteen witness theorems
 `dicke_<n>_<k>_stabRankP_le_<r>` in `Dicke.Dicke*Rank*`. Every name was
 checked against the source under `lean/Dicke/` on 2026-11-27.
+
+## Revision after external review notes (2026-11-27, later the same day)
+
+Two readers' notes on the first short build were checked and adopted where correct.
+
+- Corrections. Equation (eq:w3w3) read delta_{3,1} (x) delta_{3,1} = (u (x) u + v (x) v)/2 - |111>(x)|111>
+  with v = S^{(x)3} u = i(delta_{3,1} - delta_{3,3}); the sign of the v (x) v term must be minus (checked
+  numerically), and the proof's "u + v = 2 delta_{3,1}" was wrong under that convention. The long version
+  (paper/main.tex line 1571 and its proof near line 4007) carries the same sign. The converse proof's last
+  step took k = ceil(m/2), which gives 6k = 3m + 3 > 3m for odd m; k = floor(m/2) gives 2k + 1 >= m and
+  6k <= 3m in every case.
+- Title: "has the stabilizer-rank exponent of the magic state" overclaimed equality; now "has a
+  stabilizer-rank exponent within constant factors of the magic state".
+- Abstract and introduction: the external exponential claim is now separated from the unconditional
+  results (own paragraph, after the paper's results), the slogan "the question never depended on the
+  state" is replaced by the statement c_T > 0 iff every non-stabilizer state has positive exponent, the
+  popcount refinement h(n) is kept out of the introduction, and the exact-values claim says "except at
+  three cells, each to within one".
+- W theorem: the sketch now proves the weighted form directly by induction over the class
+  zeta|0^m> + sum alpha_i |e_i>, as the Lean proof does (w_weighted_lower), instead of the auxiliary
+  g_n argument; g_n is introduced where the two-copy computations use it.
+- Not adopted: cutting the two-copy computations and the exact-values census to a supplement (one note
+  reached 9 pages that way). That is a scope decision for both authors; it would save about four pages.

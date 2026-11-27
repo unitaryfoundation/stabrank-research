@@ -71,8 +71,8 @@
 
 \emergencystretch=1em
 
-\title{Every non-stabilizer state has the stabilizer-rank exponent of
-    the magic state}
+\title{Every non-stabilizer state has a stabilizer-rank exponent within
+    constant factors of the magic state}
 \author{Farrokh Labib \and Vincent Russo}
 \date{\today}
 
@@ -82,24 +82,24 @@
 \begin{abstract}
 The stabilizer rank of a quantum state is the least number of stabilizer
 states whose linear combination equals it. We prove that every
-non-stabilizer state $\psi$ on $d$ qubits has the same stabilizer-rank
-growth exponent as the magic state $T = \ket{0} + e^{i\pi/4} \ket{1}$ up
-to explicit constants: writing $c_\psi$ for the exponent of
+non-stabilizer state $\psi$ on $d$ qubits has a stabilizer-rank exponent
+within explicit constant factors of that of the magic state $T = \ket{0}
++ e^{i\pi/4} \ket{1}$: writing $c_\psi$ for the exponent of
 $\chi(\psi^{\otimes m})$ in $m$, we have $c_T/3 \leq c_\psi \leq 4(2^d -
 1)\, c_T$. The proof passes through Dicke states, whose rank at any fixed
 Hamming weight transfers to $T$ with linear overhead, and the middle
 Dicke layer on $2m$ qubits has rank at least $\chi(T^{\otimes m})/(m +
-1)$. Combined with the exponential lower bound on $\chi(T^{\otimes n})$
-that follows from the Euclidean spectral points released by OpenAI in
-November 2026, every non-stabilizer state has a positive exponent, and
-the middle layer is an explicit permutation-symmetric family of
-exponential rank. The spanning number $\chi(\Sym_m)$ of the symmetric
-subspace satisfies $\chi(\Sym_{5a + q}) \leq 3^a \chi(\Sym_{a + q})$, so
-the exponent $\log_2(3)/4$ known for $T$ bounds every single-qubit
-tensor power. The $W$ state on $n$ qubits has rank $\ceil{n/2}$, every
-layer of weight $k$ has rank at least $\ceil{(n - k + 1)/2}$, and the
-ranks of all
-Dicke states on at most eight qubits are determined.
+1)$. If the exponential lower bound on $\chi(T^{\otimes n})$ claimed in
+November 2026 from OpenAI's Euclidean spectral points holds, then every
+non-stabilizer state has a positive exponent and the middle layer is an
+explicit permutation-symmetric family of exponential rank. The spanning
+number $\chi(\Sym_m)$ of the symmetric subspace satisfies
+$\chi(\Sym_{5a + q}) \leq 3^a \chi(\Sym_{a + q})$, so the exponent
+$\log_2(3)/4$ known for $T$ bounds every single-qubit tensor power. The
+$W$ state on $n$ qubits has rank $\ceil{n/2}$, every layer of weight $k$
+has rank at least $\ceil{(n - k + 1)/2}$, and the ranks of the Dicke
+states on at most eight qubits are determined except at three cells,
+each to within one.
 \end{abstract}
 
 \section{Introduction}
@@ -117,48 +117,29 @@ time polynomial in $n$ times the approximate rank of $T^{\otimes t}$,
 where $T = \ket{0} + e^{i\pi/4} \ket{1}$ is the magic
 state~\cite{bravyi2016improved, bravyi2019simulation}. Upper bounds on
 $\chi(T^{\otimes m})$ stand at $2^{0.3963 m}$~\cite{qassim2021improved}.
-Lower bounds stood at $\Omega(m)$ for the exact
-rank~\cite{peleg2022lower, labib2022stabilizer, lovitz2022new} and at
+The lower bounds proved by direct arguments are $\Omega(m)$ for the
+exact rank~\cite{peleg2022lower, labib2022stabilizer, lovitz2022new} and
 $\Omega(m^2 / \log m)$ for the approximate rank at constant
-error~\cite{mehraban2024quadratic, gosset2026state, sinha2026improved}
-until November 2026, when a release of mathematics by OpenAI assigned to
-every tensor placed in a Euclidean space a price that adds under direct
-sums, multiplies under tensor products, and does not increase under
-local linear maps, a point of Strassen's asymptotic
-spectrum~\cite{strassen1988asymptotic, openai2026euclidean}. Within a
-day, two groups derived from it that $\chi(T^{\otimes n}) \geq 2^{cn}$
-for some constant $c > 0$: Liu and Zhou in a five-page
-preprint~\cite{liu2026exponential}, and Ryan in a Lean 4 development
-that proves the bound for every non-stabilizer qubit
-state~\cite{ryan2026exponential}. The argument places three blocks of
-qubits at the vertices of a triangle, bounds the price of every
-stabilizer state through the tripartite normal form
-of~\cite{bravyi2006ghz}, and transfers the resulting bound to $T$ by the
-density of Clifford$+T$ circuits. The constant $c$ is not computed. Ryan's
-derivation is machine-checked
-together with OpenAI's Lean library, so its trust base is that library's
-definitions, while the Liu and Zhou route also uses an extension theorem
-of the release that has no Lean counterpart, and neither the release nor
-these corollaries has been refereed.
+error~\cite{mehraban2024quadratic, gosset2026state, sinha2026improved}.
 
-This paper shows that the question never depended on the state. For a
-nonzero vector $\psi$ on a fixed number of qubits let $c_\psi = \lim_m
-m^{-1} \log_2 \chi(\psi^{\otimes m})$ be its stabilizer-rank exponent.
+This paper compares the exponents of different states. For a nonzero
+vector $\psi$ on a fixed number of qubits let $c_\psi = \lim_m m^{-1}
+\log_2 \chi(\psi^{\otimes m})$ be its stabilizer-rank exponent.
 Theorem~\ref{thm:universal} proves that every non-stabilizer state
 $\psi$ on $d$ qubits satisfies
 \begin{equation*}
     \frac{c_T}{3} \leq c_\psi \leq 4(2^d - 1)\, c_T,
 \end{equation*}
-with finite forms for every $m$. With the magic-state
-bound, every non-stabilizer state has exponent at least $c_T/3 > 0$.
-This is the dichotomy of~\cite{ryan2026exponential} with explicit
-constants, reached by a different route: a postselected Clifford map
-reduces $\psi$ to a non-stabilizer single-qubit state, six copies of
-that state concentrate into a CCZ state~\cite{rizzo2026universal}, and
-CCZ states convert into magic states by
-catalysis~\cite{gidney2019efficient}. The statement includes states
-whose amplitudes lie outside the ring of Clifford$+T$ amplitudes, for
-which no gadget argument applies.
+with finite forms for every $m$. So the exponent of every non-stabilizer
+state lies within constant factors of $c_T$, and $c_T$ is positive if
+and only if some non-stabilizer state, equivalently every
+non-stabilizer state, has a positive exponent. The proof reduces $\psi$
+to a non-stabilizer single-qubit state by a postselected Clifford map,
+concentrates six copies of that state into a CCZ
+state~\cite{rizzo2026universal}, and converts CCZ states into magic
+states by catalysis~\cite{gidney2019efficient}. The statement includes
+states whose amplitudes lie outside the ring of Clifford$+T$
+amplitudes, for which no gadget argument applies.
 
 The route runs through Dicke states. The Dicke state of $n$ qubits and
 weight $k$ is the unit vector
@@ -170,30 +151,50 @@ weight $k$ is the unit vector
 the normalized sum of the computational basis states over the strings
 of Hamming weight $k$; the Dicke states form a basis of the symmetric
 subspace $\Sym_n$, and $\wst{n} = \dk{n}{1}$ is the $W$ state. An exact
-postselected preparation computes the Hamming weight with $n - h(n)$
-Toffoli gates, where $h(n)$ is the number of ones in the binary
-expansion of $n$, each realized from four magic states, and gives
-$\chi(\dk{n}{k}) \leq \chi(T^{\otimes 4(n - h(n))})$ at every layer
-(Theorem~\ref{thm:transfer}), so a lower bound at any fixed weight
-transfers to the magic state with no robustness hypothesis and no
-logarithmic loss. In the other direction the spanning number
+postselected preparation of $\dk{n}{k}$ from $\ket{0^n}$ and $4n - 4$
+copies of $T$ gives $\chi(\dk{n}{k}) \leq \chi(T^{\otimes (4n - 4)})$ at
+every layer (Theorem~\ref{thm:transfer}), so a lower bound at any fixed
+weight transfers to the magic state with no robustness hypothesis and
+no logarithmic loss. In the other direction the spanning number
 $\spn{m}$, the least number of stabilizer states whose span contains
 $\Sym_m$, satisfies $\chi(T^{\otimes m}) \leq \spn{m} \leq (m + 1)
-\chi(\dk{2m}{m})$ (Corollary~\ref{cor:middle}). The middle layer is
-therefore an explicit permutation-symmetric family with $\chi(\dk{2m}{m})
-\geq 2^{cm}/(m + 1)$, and it is not a tensor power, so it lies outside
-the reach of~\cite{ryan2026exponential}. The spectral-point argument is
-blind to fixed layers, since a Dicke state split into three blocks has
-flattening rank at most $k + 1$ across every cut. The polynomial
-questions at fixed weight remain, and they have a finite form
-(Section~\ref{sec:proxies}): the limit $c^{*}_k$ of $\chi(\dk{n}{k}) /
-\binom{n}{k}$ exists and is the infimum of $\chi(\hyp) / \abs{E(\hyp)}$
-over finite $k$-uniform hypergraphs $\hyp$, where $\chi(\hyp)$ is the
-rank of the indicator of the edge set. We compute $c^{*}_1 = 1/2$, bound
-the next five constants by explicit decompositions, and determine the
-rank of every Dicke state on at most eight qubits
-(Section~\ref{sec:lower}). Positivity of $c^{*}_3$ would be a cubic
-lower bound for the magic state with an explicit constant.
+\chi(\dk{2m}{m})$ (Corollary~\ref{cor:middle}). The polynomial
+questions at fixed weight have a finite form (Section~\ref{sec:proxies}):
+the limit $c^{*}_k$ of $\chi(\dk{n}{k}) / \binom{n}{k}$ exists and is
+the infimum of $\chi(\hyp) / \abs{E(\hyp)}$ over finite $k$-uniform
+hypergraphs $\hyp$, where $\chi(\hyp)$ is the rank of the indicator of
+the edge set. We compute $c^{*}_1 = 1/2$, bound the next five constants
+by explicit decompositions, and determine the rank of every Dicke state
+on at most eight qubits except at three cells (Section~\ref{sec:lower}).
+Positivity of $c^{*}_3$ would be a cubic lower bound for the magic state
+with an explicit constant.
+
+On November 24, 2026, OpenAI released a construction of points of
+Strassen's asymptotic spectrum of tensors~\cite{strassen1988asymptotic}
+that assigns to a tensor placed in a Euclidean space a price additive
+under direct sums, multiplicative under tensor products, and
+nonincreasing under local linear maps, in which a bit shared by two
+sites costs their distance~\cite{openai2026euclidean}. Liu and
+Zhou~\cite{liu2026exponential} and Ryan~\cite{ryan2026exponential}
+derived from it that $\chi(T^{\otimes n}) \geq 2^{cn}$ for some constant
+$c > 0$: three blocks of qubits are placed at the vertices of a
+triangle, the price of every stabilizer state is bounded through the
+tripartite normal form of~\cite{bravyi2006ghz}, and the bound transfers
+to $T$ by the density of Clifford$+T$ circuits. The constant is not
+computed. Ryan's derivation is machine-checked together with OpenAI's
+Lean library, so its trust base is that library's definitions; the Liu
+and Zhou route also uses an extension theorem of the release that has
+no Lean counterpart; neither the release nor these corollaries has been
+refereed. The results of this paper are unconditional, and if the
+claim holds they yield two further statements
+(Corollaries~\ref{cor:dichotomy} and~\ref{cor:chain}): every
+non-stabilizer state has exponent at least $c/3$, which is the dichotomy
+of~\cite{ryan2026exponential} with explicit constants, and the middle
+Dicke layer satisfies $\chi(\dk{2m}{m}) \geq 2^{cm}/(m + 1)$, an explicit
+permutation-symmetric family of exponential rank that is not a tensor
+power. The spectral argument says nothing about fixed layers, since a
+Dicke state split into three blocks has flattening rank at most $k + 1$
+across every cut.
 
 The same five-block identity behind the transfer gives upper bounds. For
 all integers $a, q \geq 0$ with $a + q \geq 1$ we prove $\spn{5a + q}
@@ -219,7 +220,7 @@ Section~\ref{sec:prelim} fixes conventions. Section~\ref{sec:universality}
 proves the equivalence theorem, Section~\ref{sec:proxies} the exact
 transfer, the lifting theorem, and the layer constants, and
 Section~\ref{sec:lower} the $W$ theorem, the bounds on two copies of a
-$W$ state, and the exact values. A statement followed by a Lean name is
+$W$ state, and the exact values. A statement that ends with a dagger is
 proved in Lean 4; Section~\ref{sec:prelim} says what that means.
 
 \section{Conventions}
@@ -657,8 +658,11 @@ state. Two restrictions, one erasure, and a three-qubit Clifford unitary
 then send $\delta_{6,1} - \delta_{6,5}$ to $\ccz / (2 \sqrt 2)$. The
 $k$-fold tensor power of the composed map sends $\psi^{\otimes 6k}$ to a
 nonzero multiple of $\ccz^{\otimes k}$, and Lemma~\ref{lem:projections}
-gives the third inequality. The last claim of the theorem takes $k =
-\ceil{m/2}$ and the monotonicity of Proposition~\ref{prop:cpsi}.
+gives the third inequality. For the last claim of the theorem take $k =
+\floor{m/2}$, so that $2k + 1 \geq m$ and $6k \leq 3m$; the monotonicity
+of Proposition~\ref{prop:cpsi} gives $\chi(T^{\otimes m}) \leq
+\chi(T^{\otimes (2k + 1)}) \leq 2 \chi(\psi^{\otimes 6k}) \leq 2
+\chi(\psi^{\otimes 3m})$.
 
 \subsection{Reduction to one qubit}
 
@@ -1165,36 +1169,31 @@ The upper bound pairs off the $n$ points of the layer. The indicator of
 two points is a stabilizer state, since two points form an affine line,
 so $\ceil{n/2}$ such indicators sum to $\delta_{n,1}$.
 
-The lower bound is an induction that removes one term per step. Put $g_n
-= \delta_{n,0} + \delta_{n,1}$, the indicator of the strings of weight at
-most one. The odd-parity projection followed by the CNOT circuit
+The lower bound is proved in the weighted form of
+Equation~\eqref{eq:W-weighted}, by induction on $m$ over the class of
+vectors $\psi = \zeta \ket{0^m} + \sum_{i \leq m} \alpha_i \ket{e_i}$
+with every $\alpha_i \neq 0$ and $\zeta$ arbitrary; the $W$ state is the
+case $\zeta = 0$, and for $m \leq 1$ there is nothing to prove. The
+descent step is a dichotomy. Either $\chi(\psi) \geq \abs{\supp \psi}
+\geq m$, or some term of an optimal decomposition of $\psi$ is not a
+point mass. In the second case the Lagrangian of that term contains a
+pair $(a, z)$ with $a \neq 0$, and Lemma~\ref{lem:projections} gives a
+Hermitian Pauli operator $Q$ with $X$-part $a$ and a sign $\epsilon$
+with $\chi(\Pi^\epsilon_Q \psi) \leq \chi(\psi) - 1$. After a
+permutation of the qubits, $a = (\bar a, 1)$ with $\bar a \in
+\F_2^{m-1}$, and by Equation~\eqref{eq:pauli} the restriction of
+$\Pi^\epsilon_Q \psi$ to the hyperplane $\{x_m = 0\}$ is
 \begin{equation*}
-    x \mapsto (x_1, \dots, x_{n-1}, x_n + x_1 + \cdots + x_{n-1})
+    \frac{1}{2} \Bigl( \zeta \ket{0^{m-1}} + \sum_{i < m} \alpha_i
+    \ket{e_i} + \epsilon \theta \alpha_m \ket{\bar a} \Bigr)
 \end{equation*}
-maps $\delta_{n,1}$ to $g_{n-1} \otimes \ket{1}$, so $\chi(\wst{n}) =
-\chi(g_{n-1})$, and it suffices to show that $\chi(g_n) \geq \floor{n/2}
-+ 1$.
-
-The descent step is a dichotomy. For a nonzero vector $\psi$, either
-$\chi(\psi) \geq \abs{\supp \psi}$, or some term of an optimal
-decomposition of $\psi$ is not a point mass. In the second case the
-Lagrangian of that term contains a pair $(a, z)$ with $a \neq 0$, and
-Lemma~\ref{lem:projections} gives a Hermitian Pauli operator $Q$ with
-$X$-part $a$ and a sign $\epsilon$ with $\chi(\Pi^\epsilon_Q \psi) \leq
-\chi(\psi) - 1$. Apply this to $\psi = g_n$. After a permutation of the
-qubits, $a = (\bar a, 1)$ with $\bar a \in \F_2^{n-1}$, and by
-Equation~\eqref{eq:pauli} the restriction of $\Pi^\epsilon_Q g_n$ to the
-hyperplane $\{x_n = 0\}$ is $(g_{n-1} + \epsilon \theta \ket{\bar a})/2$
-for a fourth root of unity $\theta$. One more restriction, or the
-odd-parity map when $\bar a = 0$, removes the extra point $\ket{\bar a}$
-whatever its coefficient and leaves a copy of $g_{n-2}$. Hence
-\begin{equation*}
-    \chi(g_n) \geq \min\bigl( n + 1,\ \chi(g_{n-2}) + 1 \bigr),
-\end{equation*}
-and induction from $\chi(g_0) = \chi(g_1) = 1$ gives $\chi(g_n) \geq
-\floor{n/2} + 1$. The weighted form runs the same descent in the class
-of vectors $\zeta \ket{0^m} + \sum_i \alpha_i \ket{e_i}$ with all
-$\alpha_i \neq 0$, which the restrictions preserve.
+for a fourth root of unity $\theta$: the translate $X^a$ of every other
+term of $\psi$ has $x_m = 1$ and is cut off. If $\bar a = 0$, this
+vector lies in the class on $m - 1$ qubits with a new value of $\zeta$.
+If $\bar a \neq 0$, restricting one coordinate in the support of $\bar
+a$ to $0$ removes the extra point and leaves a vector of the class on
+$m - 2$ qubits. In both cases the induction hypothesis gives $\chi(\psi)
+\geq 1 + \ceil{(m - 2)/2} = \ceil{m/2}$.
 
 \begin{corollary}
 \label{thm:linear}
@@ -1268,7 +1267,7 @@ u_{3,1}$ and $v = v_{3,1}$ the parity-class vectors of
 Equation~\eqref{eq:uv},
 \begin{equation}
     \label{eq:w3w3}
-    \delta_{3,1} \otimes \delta_{3,1} = \frac{1}{2} \bigl( u \otimes u +
+    \delta_{3,1} \otimes \delta_{3,1} = \frac{1}{2} \bigl( u \otimes u -
     v \otimes v \bigr) - \ket{111} \otimes \ket{111},
 \end{equation}
 so $\gamma(3, 3) \leq 3$.
@@ -1278,10 +1277,11 @@ so $\gamma(3, 3) \leq 3$.
 The states $\wst{1}$ and $\wst{2}$ are stabilizer states, the upper
 bound is Equation~\eqref{eq:subadd} with Theorem~\ref{thm:W}, and the
 lower bound restricts one coordinate on the smaller side to $1$. For
-Equation~\eqref{eq:w3w3}, $u + v = 2 \delta_{3,1}$ and $u - v = 2
-\ket{111}$, since $i^{\abs{x}}$ is $i$ at weight $1$ and $-i$ at weight
-$3$; expanding $(u + v)^{\otimes 2} + (u - v)^{\otimes 2}$ gives the
-identity.
+Equation~\eqref{eq:w3w3}, $u = \delta_{3,1} + \delta_{3,3}$ and $v = i
+(\delta_{3,1} - \delta_{3,3})$, since $i^{\abs{x}}$ is $i$ at weight $1$
+and $-i$ at weight $3$. Hence $u \otimes u - v \otimes v = 2 (\delta_{3,1}
+\otimes \delta_{3,1} + \delta_{3,3} \otimes \delta_{3,3})$, and
+$\delta_{3,3} = \ket{111}$.
 \end{proof}
 
 \begin{proposition}
@@ -1360,10 +1360,13 @@ reduces to a weighted $W$ state, to which Equation~\eqref{eq:W-weighted}
 applies. Item 2 is item 1 with $k = 2$ together with
 Equation~\eqref{eq:subadd}.
 
-Items 3 and 4 are exhaustive exact computations. By the CNOT circuit of
-the $W$ theorem, $\gamma(a, b) = \chi(g_{a-1} \otimes g_{b-1})$, so
-$\gamma(3, 4)$ is the rank of a five-qubit vector with twelve unit
-entries. Its lower bound $4$ was decided twice: by a projection search
+Items 3 and 4 are exhaustive exact computations. Put $g_n = \delta_{n,0}
++ \delta_{n,1}$, the indicator of the strings of weight at most one. The
+odd-parity projection followed by the CNOT circuit $x \mapsto (x_1,
+\dots, x_{n-1}, x_n + x_1 + \cdots + x_{n-1})$ maps $\delta_{n,1}$ to
+$g_{n-1} \otimes \ket{1}$, so $\gamma(a, b) = \chi(g_{a-1} \otimes
+g_{b-1})$, and $\gamma(3, 4)$ is the rank of a five-qubit vector with
+twelve unit entries. Its lower bound $4$ was decided twice: by a projection search
 over the complete list of the $2\,423\,520$ five-qubit stabilizer
 states, and by a slice-and-lift enumeration from the three-term
 decompositions of $\psi_{3,3}$. Every decision in either computation is
