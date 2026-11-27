@@ -20,9 +20,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S0747-universal-enlargement-implies-layer-enlargement|S0747]] (refereed) -> [[S0745-Q-layer-enlargement-law|S0745]]; [[S0744-layer-enlargement-law-implies-goal|S0744]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0745-Q-layer-enlargement-law|S0745]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0745-Q-layer-enlargement-law|S0745]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (5 cards in the `uses` cone)
 
@@ -91,5 +91,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0741]] relaxed exchange depth e^(K)(t) - least depth of t in a stabilizer span of dimension at most K: 57 cards
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--exchange|exchange]] (145), [[object-S0100--relaxed|relaxed]] (40), [[object-S0100--lattice|lattice]] (53)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
 

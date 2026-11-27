@@ -29,9 +29,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S38013-ESM-infinity-implies-S0622|S38013]] (proved) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S38011-Conj-LS-layered-relative-sharing-exponent-above-one-half|S38011]].
 
@@ -96,5 +96,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--sharing|sharing]] (30)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards
 

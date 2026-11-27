@@ -84,5 +84,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards; by this card's tags: [[object-S0041--exact|exact]] (133), [[object-S0041--2-adic|2-adic]] (147), [[object-S0041--exchange|exchange]] (90)
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--exact|exact]] (58), [[object-S0004--2-adic|2-adic]] (53), [[object-S0004--exchange|exchange]] (49)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exact|exact]] (182), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exact|exact]] (183), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
 

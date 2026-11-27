@@ -34,16 +34,11 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S0352-layer-constant-positive-k-ge-3-implies-goal|S0352]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S0353-layer-constant-positivity-propagates-down|S0353]] (proved) -> [[S0338-Conj-second-layer-constant-positive|S0338]]; [[S33302-reach-law-and-c2-positive-imply-S0622|S33302]] (refereed, jointly with [[S33300-Conj-reach-law-third-layer|S33300]]) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S0353-layer-constant-positivity-propagates-down|S0353]] (proved) -> [[S0338-Conj-second-layer-constant-positive|S0338]]; [[S33305-product-law-and-c2-positive-imply-S0622|S33305]] (refereed, jointly with [[S33303-Conj-W-tensor-D2-product-law-exponent-theta|S33303]]) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S33424-third-layer-constant-implies-integrated-increment-law|S33424]] (proved) -> [[S33421-Conj-integrated-increment-law-third-layer|S33421]]; [[S33422-integrated-increment-law-and-S1125-imply-S0622|S33422]] (proved) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S33426-third-layer-constant-implies-W-tensor-D2-multiplicative|S33426]] (proved) -> [[S33306-Conj-W-tensor-D2-multiplicative|S33306]]; [[S33307-W-D2-multiplicativity-and-second-layer-superlinear-imply-S0622|S33307]] (refereed) -> [[S0622-Conj-some-fixed-layer-superquadratic|S0622]]; [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
 - to a milestone, 1 hop: [[S0353-layer-constant-positivity-propagates-down|S0353]] (proved) -> [[S0338-Conj-second-layer-constant-positive|S0338]]
 - to a milestone, 2 hops: [[S0353-layer-constant-positivity-propagates-down|S0353]] (proved) -> [[S0338-Conj-second-layer-constant-positive|S0338]]; [[S33283-second-layer-quadratic-implies-superlinear|S33283]] (refereed) -> [[S1125-Conj-second-layer-superlinear|S1125]]
 - to a milestone, 3 hops: [[S0353-layer-constant-positivity-propagates-down|S0353]] (proved) -> [[S0338-Conj-second-layer-constant-positive|S0338]]; [[S35908-quadratic-milestone-implies-TS|S35908]] (refereed) -> [[S35906-Q-wall-removal-TS|S35906]]; [[S35907-TS-implies-superlinear-second-layer|S35907]] (refereed) -> [[S1125-Conj-second-layer-superlinear|S1125]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0338-Conj-second-layer-constant-positive|S0338]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S33281-Conj-third-layer-superlinear|S33281]] [[S33306-Conj-W-tensor-D2-multiplicative|S33306]] [[S33421-Conj-integrated-increment-law-third-layer|S33421]] [[S34138-Q-triple-W-product-superlinear|S34138]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] [[S35906-Q-wall-removal-TS|S35906]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0338-Conj-second-layer-constant-positive|S0338]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S33281-Conj-third-layer-superlinear|S33281]] [[S33306-Conj-W-tensor-D2-multiplicative|S33306]] [[S33421-Conj-integrated-increment-law-third-layer|S33421]] [[S34138-Q-triple-W-product-superlinear|S34138]] [[S35750-Conj-UDcov-opt-optimal-decomposition-covering-dimension|S35750]] [[S35906-Q-wall-removal-TS|S35906]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S0336-Q-c-separability-of-optimal-decompositions|S0336]] [[S0338-Conj-second-layer-constant-positive|S0338]] [[S0339-Conj-gamma-ge-ab-over-4|S0339]] [[S33292-Conj-increment-law-third-layer|S33292]] [[S33298-Conj-straddle-law-third-layer|S33298]] [[S33306-Conj-W-tensor-D2-multiplicative|S33306]] [[S33421-Conj-integrated-increment-law-third-layer|S33421]] [[S35348-Q-linear-support-layer-two|S35348]].
 
@@ -84,8 +79,8 @@ _no live card lists it in `uses`_
 - [[S0338-Conj-second-layer-constant-positive|S0338]] **open** c*_2 > 0: the second Dicke layer has quadratic rank (equivalently c** > 0, gamma(m,m) = Omega(m^2)) (conjecture, priority milestone)
 - [[S0312-layer-constant-records-small-k|S0312]] **refereed** c*_1 = 1/2, c*_2 <= 3/16, c*_3 <= 1/12, c*_4 <= 9/256, c*_5 <= 1/64, c*_6 <= 27/4096 (theorem)
 - [[S0313-positivity-propagation-and-decay-exponent|S0313]] **proved** c*_k0 = 0 forces c*_k = 0 for all k >= k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum (theorem, declared refereed)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] **open** Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps) (conjecture)
 - [[S1143-deep-layer-constant-equals-layer-constant|S1143]] **refereed** the deep layer constant equals the layer constant - lim f_e(n)/C(n,k) = c*_k for every fixed e; a depth-specific lower bound is never easier than c*_k > 0 (theorem, priority high)
 - [[S2603-dicke-product-state-extent-lower-bound|S2603]] **refereed** Exact product-state stabilizer extent lower bound for Dicke states at the magic crossover angle (proposition, priority high)
@@ -255,5 +250,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0301]] layer constant c*_k, c* at k = 2, W product gamma(a,b), c**: 116 cards
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--layer-constant|layer-constant]] (23), [[object-S0004--lower-bound|lower-bound]] (158)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--lower-bound|lower-bound]] (197)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards
 

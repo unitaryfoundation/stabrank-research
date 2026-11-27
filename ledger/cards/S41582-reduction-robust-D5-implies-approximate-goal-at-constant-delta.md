@@ -9,7 +9,7 @@ date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0004, S0040, S4233, S41577, S41581]
 assumes: [S0046]
-concludes: [S0023]
+concludes: [S0023, S41800]
 related: [S0045, S41443]
 proofs: [attacks/round64-spectral-point/03-error-reduction-and-approximate-goal.md]
 referees: []
@@ -38,3 +38,4 @@ It does not make [[S0046]] easier. The unconditional constant-$\delta$ Dicke bou
 ## History
 
 - 2026-11-26 created. Not refereed.
+- 2026-11-27 Added [[S41800]] as the explicit fixed-error conclusion of this reduction.

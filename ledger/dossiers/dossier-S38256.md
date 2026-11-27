@@ -21,10 +21,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S38410-IR-m-implies-TG-and-TG-prime-for-m-at-least-3|S38410]] (proved) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 2 hops: [[S38410-IR-m-implies-TG-and-TG-prime-for-m-at-least-3|S38410]] (proved) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S38191-TG-implies-TG-prime-and-TG-prime-implies-goal|S38191]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (14 cards in the `uses` cone)
 
@@ -69,7 +68,7 @@ _no live card lists it in `uses`_
 - [[S38251-forced-structure-of-a-small-gain-near-full-twisted-incoherent|S38251]] **refereed** forced structure of a small gain - in a decomposition of W_m (x) Psi with Delta = |T| - chi(Psi) excess, terms are near-full on the new block, untwisted unit-slice pairs are rare, and no Pauli realizes the twist between two slices on more than 5 Delta terms (theorem, priority high)
 - [[S38252-gain-law-in-the-schmidt-rank-across-the-new-cut|S38252]] **refereed** gain law in the Schmidt rank across the new cut - |T| - chi(Psi) >= (1/7) sum_t 2^(-r_t) - 3|T|/(7(m-1)) for every decomposition of W_m (x) Psi; product decompositions grow by 7/6 for every Psi, uncapped (theorem, priority high)
 - [[S38253-kill-counts-alone-cannot-prove-tower-growth-and-the-uncertainty-cap|S38253]] **refereed** barrier - kill counts of two-point (twisted) contractions are met by fully twisted families with Delta/K <= 1/(2^m - 1), and global-count uncertainty arguments are vacuous above about (m log m)^2 terms in the tower (proposition)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S38255-small-gain-gives-a-G-reduced-incoherent-re-signing-family|S38255]] **refereed** a small gain chi(W_m (x) Psi) < (1+delta) chi(Psi) gives a G-reduced, 5 delta chi(Psi)-incoherent re-signing family of width m for Psi with fewer than (1+delta) chi(Psi) members (theorem, priority high)
 - [[S38411-Conj-IR-prime-m-capped-windowed-incoherent-re-signing|S38411]] **open** Conj IR'_m - capped and windowed form of IR_m - families for W_m^(x)j with chi > m^(5/4) and fewer than min((1+delta) chi, m^(2+eps)) members have a Pauli coherent on more than 5 delta chi members (conjecture, priority high)
 - [[S38412-IR-prime-m-and-product-descent-imply-TG-prime|S38412]] **proved** IR'_m (S38411) with the product descent S37700 implies TG' (S38190), hence the goal S0023 (theorem, priority high)
@@ -89,5 +88,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--tower|tower]] (42)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--tower|tower]] (56)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--tower|tower]] (56)
 

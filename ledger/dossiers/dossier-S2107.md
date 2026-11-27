@@ -214,5 +214,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--single-flat|single-flat]] (65), [[object-S0100--a-max|a-max]] (21), [[object-S0100--exchange|exchange]] (145), [[object-S0100--cells|cells]] (33)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
 

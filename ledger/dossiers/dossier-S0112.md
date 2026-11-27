@@ -20,9 +20,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S4235-weakest-exchange-statement-W-per-n|S4235]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]; [[S0354-exact-D5-superquadratic-implies-goal|S0354]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+- to a milestone, 1 hop: [[S4235-weakest-exchange-statement-W-per-n|S4235]] (refereed) -> [[S0045-Conj-exact-D5-superquadratic|S0045]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0045-Conj-exact-D5-superquadratic|S0045]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0045-Conj-exact-D5-superquadratic|S0045]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S0386-target-relative-exchange-law-(0-1-targets)|S0386]].
 
@@ -87,5 +87,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--exact|exact]] (156), [[object-S0100--2-adic|2-adic]] (180), [[object-S0100--exchange|exchange]] (145)
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards; by this card's tags: [[object-S0041--exact|exact]] (133), [[object-S0041--2-adic|2-adic]] (147), [[object-S0041--exchange|exchange]] (90)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exact|exact]] (182), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exact|exact]] (183), [[object-S0001--2-adic|2-adic]] (155), [[object-S0001--exchange|exchange]] (121)
 

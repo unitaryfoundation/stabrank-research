@@ -33,9 +33,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S38686-BK-star-dim-ell-implies-TG-double-prime|S38686]] (refereed) -> [[S38297-Conj-TG-double-prime-multi-step-capped-tower-growth|S38297]]; [[S38298-TG-double-prime-implies-goal-and-TG-prime-implies-TG-double-prime|S38298]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38297-Conj-TG-double-prime-multi-step-capped-tower-growth|S38297]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38297-Conj-TG-double-prime-multi-step-capped-tower-growth|S38297]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S38335-Conj-BK-bra-kill-on-one-block-of-an-optimal-W-tower-decomposition|S38335]] [[S38501-Conj-BK-star-kill-or-merge-under-an-admissible-map-on-an-optimal-W-tower-decomposition|S38501]].
 
@@ -69,7 +69,7 @@ _no live card lists it in `uses`_
 - [[S38680-span-form-of-BK-star-symmetries-exchange-and-phi-fixing-maps-add-no-freedom|S38680]] **refereed** Span form of BK* - the kernel of an admissible map on an optimal span is at most chi(Phi) - chi(F Phi); admissible Phi-fixing maps (all Clifford symmetries) and exchange inside a span never raise it (theorem)
 - [[S38681-sub-web-calculus-collapse-and-rank-drop-superadditive-witness-hierarchy|S38681]] **refereed** Sub-web calculus - over any partition of an optimal decomposition into sub-webs, kernels of admissible maps and rank drops are superadditive; sub-web exchange acts additively; BK* sits at sub-webs of size 2 and TG-prime at the trivial partition (theorem)
 - [[S38683-rigidity-profile-of-collapse-free-spans-kill-type-stall-consequences-transfer|S38683]] **refereed** Rigidity profile of a collapse-free span - if every admissible map of full image rank has kernel at most kappa_0 on V, then every basis of V is near-full, entangled and incoherently twisted with Delta replaced by kappa_0, and V has little low-entanglement, product or Pauli-pair content (theorem, priority high)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 
 ## Dead ends nearby
 
@@ -82,5 +82,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
 

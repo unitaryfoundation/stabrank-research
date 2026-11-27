@@ -37,9 +37,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S3221-reduction-s2149-mu2-to-s0622-via-s2346|S3221]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (16 cards in the `uses` cone)
 
@@ -98,7 +98,7 @@ _no live card lists it in `uses`_
 - [[S3743-capped-deep-shadow-hypothesis-gives-min-rank-bound|S3743]] **refereed** A deep-shadow hypothesis capped at B pieces gives chi(D^n_k) >= min(B+1, delta C(n,k) / D_k(T_*)) (proposition)
 - [[S4062-near-dimension-conditional-with-hilbert-3-overlap|S4062]] **refereed** Conditional near-dimension bound from a Hilbert bound on the deep 3-overlap, rate (n/log n)^k (theorem, priority high)
 - [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] **open** Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps) (conjecture)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S2150-S2149-implies-S0622-and-goal|S2150]] **stated** S2149 implies S0622 and super-quadratic Dicke stabilizer rank S0023 (theorem, priority high)
 - [[S4093-general-mu0-2adic-truncated-cell-slicing-with-smith-ceiling|S4093]] **refereed** General-mu0 2-adic truncated cell slicing with Smith ceiling 5 at mu0 = 4 (theorem, priority high)
 - [[S4104-high-deep-cell-and-acell-layer-slicing-with-true-smith-ceilings|S4104]] **refereed** High-deep truncated cell and affine-phase-cell layer slicing for all mu_0 >= 1 with true Smith ceilings (theorem, priority high)
@@ -117,5 +117,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S0041]] layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth: 714 cards
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards
 

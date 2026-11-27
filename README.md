@@ -1,9 +1,8 @@
-# Stabilizer rank: towards a super-quadratic lower bound
+# Stabilizer rank of magic states and Dicke states
 
-Research notes (an Obsidian vault) on the stabilizer rank $\chi$ of magic states,
-Dicke states and related targets. Goal: $\chi(T^{\otimes n})\ge n^{2+\epsilon}$;
-current working form: exact $\chi(D^n_5)\ge n^{2+\epsilon}$ (ledger S0045), which
-suffices by the exact transfer (S0043).
+Liu and Zhou proved that the exact stabilizer rank of $T^{\otimes n}$ grows exponentially, settling the original superquadratic goal. The partial-swap construction gives the explicit lower bound $c_T\ge 0.013387405734\ldots$. The two open goals are to raise this exponent to $0.014$ and to establish superquadratic rank at fixed approximation error. The fifth Dicke layer remains an independent milestone.
+
+The [Round 65 guide](attacks/round65-exponent/README.md) links the settled goal, the two open questions, and the nine cards of the explicit lower bound. The [frontier](ledger/FRONTIER.md) lists the full set of reductions.
 
 **Start with the ledger.** `ledger/` is the project's shared state, modelled on
 the statement-DAG approach of the Prove2Me FLT formalization: one immutable card

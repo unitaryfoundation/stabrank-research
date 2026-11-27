@@ -6,7 +6,7 @@ The 133 cards of [[object-S0041]] tagged `exact` (case ignored), by effective st
 
 ## Open: conjectures and questions (10)
 
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S0056-Conj-depth-of-optimal-decompositions|S0056]] **open** Conj 10.7a: rank-attaining decompositions have depth <= C M^theta, theta < 3/10 (conjecture)
 - [[S0057-Q-exchange-lemma-optimal-decompositions|S0057]] **open** exchange / optimality lemma for rank-attaining exact decompositions (question, priority parked)
 - [[S0071-Q-schur-cube-exponent|S0071]] **open** Target 4.2 / Conj 5.5: Schur-power exponent alpha < k/2 for divisible codes (question, priority parked)

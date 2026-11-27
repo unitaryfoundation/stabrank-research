@@ -20,11 +20,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S39408-QUP-and-CMP-stall-imply-TG-prime|S39408]] (refereed, jointly with [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S38191-TG-implies-TG-prime-and-TG-prime-implies-goal|S38191]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S39408-QUP-and-CMP-stall-imply-TG-prime|S39408]] (refereed, jointly with [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S39781-TG-prime-with-larger-cap-implies-TG-so-TG-and-TG-prime-are-equivalent-conjectures|S39781]] (proved) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 4 hops: [[S39408-QUP-and-CMP-stall-imply-TG-prime|S39408]] (refereed, jointly with [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]) -> [[S38190-Conj-TG-prime-capped-tower-growth|S38190]]; [[S39722-TG-prime-implies-SBP-a-vacuously|S39722]] (refereed) -> [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]]; [[S39662-under-AND-A-every-decomposition-below-the-cap-has-expensive-marginals-on-every-block-uncapped-SBP-gives-TG|S39662]] (proved, jointly with [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]]) -> [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]]; [[S38020-TG-implies-goal|S38020]] (proved) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (6 cards in the `uses` cone)
 
@@ -93,5 +91,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S39400]] phase count ph_D, support deficit def_D, AND function A(s), uncertainty function U(s), effective count K_eff^D of a stabilizer family on an affine domain: 14 cards
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152), [[object-S0001--uncertainty-principle|uncertainty-principle]] (49)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152), [[object-S0001--uncertainty-principle|uncertainty-principle]] (49)
 

@@ -36,9 +36,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S39224-SG5-implies-CG-with-r0-5-hence-TG-prime|S39224]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S38646-Conj-CG-cap-growth-weight-local-relaxed-rank-of-W-tower-step-grows|S38646]] [[S39024-Conj-CG-theta-relaxed-W-tower-step-with-identities-kept-up-to-weight-m-to-the-theta-grows|S39024]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S38646-Conj-CG-cap-growth-weight-local-relaxed-rank-of-W-tower-step-grows|S38646]] [[S39024-Conj-CG-theta-relaxed-W-tower-step-with-identities-kept-up-to-weight-m-to-the-theta-grows|S39024]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -80,5 +80,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--w-tower|w-tower]] (140)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--w-tower|w-tower]] (152)
 

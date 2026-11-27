@@ -30,10 +30,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S0833-polynomial-integral-rank-implies-log-law|S0833]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 1 hop: [[S1706-01-integral-rank-law-implies-exp-sqrt-T-bound|S1706]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0828-Conj-log-enlargement-law|S0828]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0828-Conj-log-enlargement-law|S0828]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (5 cards in the `uses` cone)
 
@@ -89,5 +88,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0820]] integral rank chi_R(t) - fewest stabilizer states with an R-integral combination equal to t: 75 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards
 

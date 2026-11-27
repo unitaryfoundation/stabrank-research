@@ -20,9 +20,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S1324-no-deep-lossless-lifts-implies-S0627|S1324]] (refereed) -> [[S0627-Conj-A01-below-square-root|S0627]]; [[S0628-A01-below-square-root-implies-goal|S0628]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+No chain of reduction cards leads from this card to a goal or a milestone.
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S0627-Conj-A01-below-square-root|S0627]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] [[S0627-Conj-A01-below-square-root|S0627]] (`*`: only through a reduction that is not proved).
 
 Open cards that would settle it: [[S0925-Conj-01-depth-log-over-all-rank-attaining-spans|S0925]].
 
@@ -130,5 +130,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--0-1-target|0/1-target]] (39), [[object-S0100--exchange|exchange]] (145)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exchange|exchange]] (121)
 

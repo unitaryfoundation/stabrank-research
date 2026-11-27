@@ -691,6 +691,12 @@ def write_frontier(cards, eff, errors, warnings, rows):
 
     block("Errors", errors,
           "Fix these before trusting anything below.") if errors else None
+    goal_links = [
+        f"{c['title']} ([{c['id']}](cards/{c['stem']}.md), "
+        f"[known reductions](dossiers/dossier-{c['id']}.md))"
+        for c in cards.values() if c["priority"] == "goal" and is_open(c)
+    ]
+    block("Open project goals", goal_links)
     if warnings:
         block("Warnings", warnings)
 

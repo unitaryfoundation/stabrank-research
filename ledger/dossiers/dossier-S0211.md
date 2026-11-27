@@ -54,7 +54,7 @@ _no live reduction card names it_
 ## Related
 
 - [[S0018-restriction-plus-1|S0018]] **refereed** chi(T^n) >= chi(T^(n-2)) + 1 and the cat analogue (theorem)
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
 - [[S0406-layer-no-Z-only-split-tree|S0406]] **refereed** for k >= 2 and large n the layer 1_{Lambda_k} has no split tree with only Z-type steps (proposition)
 - [[S0408-pascal-defect-inequality|S0408]] **refereed** Pascal defect inequality for Dicke ranks - two consecutive tight steps force chi(D^(n-1)_(k-1)) = chi(D^(n-2)_(k-2)) (proposition)
 - [[S0742-few-coordinate-Z-symmetries-of-layer-spans|S0742]] **refereed** a rank-attaining span of 1_{Lambda_k} is Z_i-invariant for at most k chi^(1/k) coordinates i (proposition)
@@ -76,5 +76,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--exact|exact]] (58)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exact|exact]] (182)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exact|exact]] (183)
 

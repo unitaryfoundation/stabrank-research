@@ -30,9 +30,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S0830-two-parameter-enlargement-implies-goal|S0830]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 ## What it rests on (5 cards in the `uses` cone)
 

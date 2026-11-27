@@ -1,0 +1,39 @@
+---
+id: S41800
+aliases: [S41800]
+kind: conjecture
+title: Superquadratic stabilizer rank of T powers at fixed error
+status: stated
+priority: goal
+date: 2026-11-27
+round: attacks/round65-exponent
+uses: [S0001, S0040]
+related: [S0023, S4552, S41570, S41575, S41583, S41671, S41673, S41811]
+tags: [T-state, approximate-rank, lower-bound, goal]
+statement_sha: 8f1afd60cd4a0c85
+---
+
+## Statement
+
+There are constants $0<\delta<1$ and $\epsilon>0$ such that $\chi_\delta(T^{\otimes n})\ge n^{2+\epsilon}$ for all sufficiently large $n$.
+
+## Description
+
+This is the fixed-error question originally posed in [[S0023]]. The exponential theorem [[S41570]] concerns exact decompositions. At fixed Euclidean error the ledger records $\chi_\delta(T^{\otimes n})=\Omega_\delta(n^2/\log n)$ ([[S4552]]). The reductions from a robust spectral gap ([[S41576]]), robust Dicke rank ([[S41582]]), tiny-error exponential rank ([[S41584]]), subspace capture ([[S41671]]) and rank–extent control ([[S41811]]) all reach this goal.
+
+## Evidence
+
+`attacks/round64-spectral-point/00-brief.md` states the fixed-error goal.
+
+## Attempts
+
+- 2026-11-26 `attacks/round64-spectral-point/02-approximate-rank.md` **reduced**: tried to make the Liu–Zhou bound robust for $\chi_\delta$ at constant $\delta$; no proof, the approximate form is reduced to a robust gap of the spectral point on $\delta$-balls around $\Psi^{\otimes N}$ ([[S41575]]) via [[S41576]], with the $\delta$-preserving transfer [[S41577]]; the marginal-entropy route to robustness is barred ([[S41578]]), and exact rank alone controls $\chi_\delta$ only for $\delta<2^{-n(r+1)}$ ([[S41579]]).
+- 2026-11-26 `attacks/round64-spectral-point/03-error-reduction-and-approximate-goal.md` **reduced**: attacked the approximate form at constant $\delta$; distillation run as an instrument gives error reduction $\chi_{O(\delta n^{-\ell})}(T^{\otimes m})\le2\chi_\delta(T^{\otimes15^\ell m})$ ([[S41581]]), so the approximate form is equivalent to the same bound at $\delta=n^{-C}$, follows from [[S0046]] ([[S41582]]), and is reduced to an exponential bound at exponentially small error, TE [[S41583]], via [[S41584]]; exactness plus integrality certifies only rank $O(m/\log m)$ there ([[S41585]]).
+- 2026-11-26 `attacks/round64-spectral-point/11-rank-reducing-instruments.md` **barrier**: aimed at $\chi_\delta(T^{\otimes15k})\ge g\,\chi_{\delta'}(T^{\otimes k})$ with $g>1$ by killing or merging terms in a branch of the 15-qubit distillation instrument; all branches are one stabilizer map composed with Clifford symmetries of $T^{\otimes n}$ ([[S41620]]), and random families of $r\le2^{k/2}$ stabilizer states lose at most $30\log_2n+32$ terms and merge none in any branch, at most $18n$ under any stabilizer map, so term counting must use the relation $\sum_ic_is_i\approx T^{\otimes n}$ ([[S41624]]).
+  The coefficient-weighted form $\chi_{\delta'}(T^{\otimes k})\le8\delta_2^{-2}(\sum_ia_i^{2/3})^3$ is proved ([[S41627]]) and gives no gain: $\sum_ia_i\ge1-\delta$ and nothing forces uneven code amplitudes (rank-extent wall).
+- 2026-11-26 `attacks/round64-spectral-point/13-adversary.md` **reduced**: adversary search for few-term approximations of $T^{\otimes m}$ at constant error; approximate rank equals the capture-normalised rank $\varrho_m=\min_W\dim W/\mathrm{cap}_W$ up to the factors $(1-\delta^2)$ and $2\delta^{-2}$, so the approximate form is $\mathrm{cap}_W(T^{\otimes m})\le\dim W\cdot m^{-2-\epsilon}$ for all stabilizer spans and follows from subadditive capture SA$_T$ ([[S41673]]) via [[S41671]].
+  No superadditive span and no construction below the sparsification exponent $\log_2\xi$ was found (product dictionary [[S41670]], plane vectors [[S41660]]); the Gram-conditioning route to the goal is refuted ([[S41668]]).
+
+## History
+
+- 2026-11-27 Split the fixed-error question from the settled exact assertion of [[S0023]]. The four Round 64 entries above retain their original dates and sources.

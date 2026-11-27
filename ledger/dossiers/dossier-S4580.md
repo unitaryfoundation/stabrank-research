@@ -35,11 +35,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S39566-EXT-gamma-implies-superquadratic-chi-T-n|S39566]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 2 hops: [[S40650-reduction-S4580-tau-subexponential-implies-FID-fs-gamma|S40650]] (refereed) -> [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]]; [[S40649-reduction-FID-fs-gamma-implies-exact-S0023-and-QUP-gamma|S40649]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-- to the goal, 3 hops: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41168-reduction-EXT-gamma-implies-SRE-gamma|S41168]] (refereed) -> [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]]; [[S41167-reduction-SRE-gamma-implies-exact-S0023|S41167]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
+- to the goal, 2 hops: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (proved) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (7 cards in the `uses` cone)
 
@@ -71,7 +69,7 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0067-Q-single-flat-point-capture|S0067]] **open** single-flat point capture, Conj 47.1(eps) for eps < 1/2 (question)
 - [[S0046-Conj-robust-D5-superquadratic|S0046]] **open** robust chi_delta(D^n_5) >= n^(2+eps), i.e. capture exponent a < 5/2 (conjecture, priority high)
 - [[S2301-pauli-block-elimination-and-rank-extent-bound|S2301]] **refereed** Pauli block elimination and the subexponential stabilizer rank-extent bound xi(v) <= 2^(12 sqrt(k log2(2k))) ||v||^2 (theorem, priority high)
@@ -100,5 +98,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--extent|extent]] (50), [[object-S0001--full-support|full-support]] (157)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--extent|extent]] (51), [[object-S0001--full-support|full-support]] (157)
 

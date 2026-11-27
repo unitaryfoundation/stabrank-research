@@ -54,9 +54,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] (refereed) -> [[S0023-Conj-superquadratic|S0023]]
-
-Proving it would settle: [[S0023-Conj-superquadratic|S0023]] (`*`: only through a reduction that is not proved).
+No chain of reduction cards leads from this card to a goal or a milestone.
 
 Open cards that would settle it: [[S0336-Q-c-separability-of-optimal-decompositions|S0336]] [[S0338-Conj-second-layer-constant-positive|S0338]] [[S0339-Conj-gamma-ge-ab-over-4|S0339]] [[S0351-Conj-third-layer-constant-positive|S0351]] [[S0624-Conj-layer-k-depth-sublinear|S0624]] [[S0627-Conj-A01-below-square-root|S0627]] [[S0712-Conj-relaxed-halving|S0712]] [[S0727-Q-layer-exchange-depth-le-2|S0727]] [[S0925-Conj-01-depth-log-over-all-rank-attaining-spans|S0925]] [[S1322-Conj-no-deep-lossless-01-lifts|S1322]] [[S1926-Conj-bounded-deep-multiplicity-off-sparse-set|S1926]] [[S2105-Conj-bounded-deep-multiplicity-at-k-gt-2mu0|S2105]] [[S2149-Conj-bounded-high-deep-multiplicity-at-k-gt-2mu0|S2149]] [[S33292-Conj-increment-law-third-layer|S33292]] [[S33293-Conj-increment-law-fourth-layer|S33293]] [[S33298-Conj-straddle-law-third-layer|S33298]] [[S33300-Conj-reach-law-third-layer|S33300]] [[S33303-Conj-W-tensor-D2-product-law-exponent-theta|S33303]] [[S33306-Conj-W-tensor-D2-multiplicative|S33306]] [[S33308-Conj-D2-tensor-D2-multiplicative|S33308]] [[S33421-Conj-integrated-increment-law-third-layer|S33421]] [[S35211-Q-polynomial-group-lemma-below-three-halves|S35211]] [[S35263-Q-triple-W-product-superquadratic|S35263]] [[S35348-Q-linear-support-layer-two|S35348]] [[S35352-Q-PGk-below-half-layer|S35352]] [[S3642-k7-hilbert-subcompleteness-of-ambient-pruned-remainder|S3642]] [[S3745-conj-terminal-subcube-non-free-rest-carded-form|S3745]] [[S37665-Conj-SH-sharing-law-for-W-tensor-D2|S37665]] [[S37785-Conj-ESh-existence-form-sharing-third-layer|S37785]] [[S37850-Conj-SM-prime-shared-move-law-corrected-range|S37850]] [[S37881-Conj-SH-exists-some-optimal-decomposition-sharing-pauli|S37881]] [[S37910-Conj-MW-theta-above-four-fifths|S37910]] [[S37911-Conj-SH-abs-absolute-sharing-law-W-tensor-D2|S37911]] [[S37942-Conj-ESM-existence-form-move-drop-law-third-layer|S37942]] [[S37976-Conj-NS-narrow-optimal-decompositions-of-W-cubed|S37976]] [[S38011-Conj-LS-layered-relative-sharing-exponent-above-one-half|S38011]] [[S38012-Conj-ESM-infinity-absolute-move-drop-law-at-some-layer|S38012]] [[S38054-Conj-IL-abs-absolute-increment-law-W-tensor-D2|S38054]] [[S38220-Conj-DICH-half-high-drop-moves-at-stages-below-m-to-five-halves|S38220]] [[S3910-conj-k7-stratified-ov4-hilbert-subcompleteness|S3910]] [[S4063-Conj-hilbert-bound-on-deep-3-overlap-after-small-modification|S4063]].
 
@@ -82,8 +80,8 @@ _no live card lists it in `uses`_
 - into it: [[S0633-log-exchange-law-every-layer-superpolynomial|S0633]] **refereed** a logarithmic 0/1 law A_01(M) <= C log2 M + C' gives chi(D^n_k) = Omega_k((n/log n)^k) at every k, so chi(T^m) is superpolynomial (theorem, priority high); assumes [[S0157-Conj-universal-exchange-law-log|S0157]]
 - into it: [[S0713-relaxed-halving-implies-superquadratic-layer|S0713]] **refereed** relaxed halving with theta < 1/2 (S0712) gives chi(D^n_k) >= n^(2+eps) at a fixed layer k (S0622) (theorem, priority high); assumes [[S0712-Conj-relaxed-halving|S0712]]
 - into it: [[S1671-jointly-symmetric-top-class-implies-superquadratic-layer|S1671]] **refereed** a positive answer to S1662 implies chi(D^n_k) >= n^(2+eps) at that layer (S0622), hence the goal (theorem); assumes [[S1662-Q-jointly-symmetric-top-class|S1662]]
-- into it: [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem, priority goal); assumes [[S1926-Conj-bounded-deep-multiplicity-off-sparse-set|S1926]]
-- into it: [[S2106-bounded-deep-multiplicity-k-gt-2mu0-implies-goal|S2106]] **refereed** S2105 (bounded deep multiplicity off a sparse set at a layer k > 2 mu_0) implies chi(D^n_k) >= n^(2 + 1/(3 mu_0)), hence S0622 and the goal (theorem, priority goal); assumes [[S2105-Conj-bounded-deep-multiplicity-at-k-gt-2mu0|S2105]]
+- into it: [[S1927-bounded-deep-multiplicity-implies-goal|S1927]] **refereed** S1926 (bounded deep multiplicity off a sparse set at a layer k > 3 mu_0) implies chi(D^n_k) >= n^(2 + 1/(2 mu_0)), hence S0622 and the goal (theorem); assumes [[S1926-Conj-bounded-deep-multiplicity-off-sparse-set|S1926]]
+- into it: [[S2106-bounded-deep-multiplicity-k-gt-2mu0-implies-goal|S2106]] **refereed** S2105 (bounded deep multiplicity off a sparse set at a layer k > 2 mu_0) implies chi(D^n_k) >= n^(2 + 1/(3 mu_0)), hence S0622 and the goal (theorem); assumes [[S2105-Conj-bounded-deep-multiplicity-at-k-gt-2mu0|S2105]]
 - into it: [[S2150-S2149-implies-S0622-and-goal|S2150]] **stated** S2149 implies S0622 and super-quadratic Dicke stabilizer rank S0023 (theorem, priority high); assumes [[S2149-Conj-bounded-high-deep-multiplicity-at-k-gt-2mu0|S2149]]
 - into it: [[S3221-reduction-s2149-mu2-to-s0622-via-s2346|S3221]] **refereed** Direct reduction of S0622 and S0023 to S2149 at mu0 = 2 via component-collapsed deep-pair elimination (theorem, priority high); assumes [[S4063-Conj-hilbert-bound-on-deep-3-overlap-after-small-modification|S4063]]
 - into it: [[S3628-s3627-implies-s0622|S3628]] **refereed** S3627 implies S0622 at k=7 (theorem); assumes [[S3627-conj-k7-hilbert-subcompleteness|S3627]]
@@ -117,8 +115,8 @@ _no live card lists it in `uses`_
 
 ## Related
 
-- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** exact chi(D^n_5) >= n^(2+eps)  (the working goal) (conjecture, priority goal)
-- [[S0023-Conj-superquadratic|S0023]] **open** super-quadratic lower bound on chi(T^n) (conjecture, priority goal)
+- [[S0045-Conj-exact-D5-superquadratic|S0045]] **open** Superquadratic exact stabilizer rank of the fifth Dicke layer (conjecture, priority milestone)
+- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0303-polynomial-transfer-fixed-layer|S0303]] **refereed** a bound Omega(n^alpha) at any fixed Dicke layer gives chi(T^m) = Omega(m^alpha), no log loss (theorem)
 - [[S0351-Conj-third-layer-constant-positive|S0351]] **open** c*_3 > 0: the third Dicke layer has cubic rank, chi(D^n_3) = Omega(n^3) (conjecture, priority high)
 - [[S0623-fixed-layer-superquadratic-implies-goal|S0623]] **refereed** S0622 (superquadratic at some fixed layer) implies the goal S0023 (theorem)
@@ -290,5 +288,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0004]] W_n and Dicke states D^n_k: 1122 cards; by this card's tags: [[object-S0004--exact|exact]] (58), [[object-S0004--lower-bound|lower-bound]] (158), [[object-S0004--general-k|general-k]] (37)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exact|exact]] (182), [[object-S0001--lower-bound|lower-bound]] (197)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exact|exact]] (183)
 

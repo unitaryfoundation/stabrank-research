@@ -8,9 +8,9 @@ priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561]
-assumes: [S41562, S41563, S41564]
-concludes: [S41565]
-related: [S41569]
+assumes: []
+concludes: []
+related: [S41562, S41563, S41564, S41565, S41569]
 proofs: [attacks/round64-spectral-point/01-liu-zhou-analysis.md, "literature: Liu, Zhou, An exponential lower bound on the exact stabilizer rank, hexagon:2611.01073v1 (2026-11-25), proof of Claim 1"]
 referees: []
 superseded_by:
@@ -38,3 +38,4 @@ The argument is not effective: it gives neither $j$ nor $\Psi$ nor the size of t
 ## History
 
 - 2026-11-26 created; proof transcribed and checked by the carding agent, not refereed.
+- 2026-11-27 The hypotheses were discharged. The application of this implication, including its proved hypotheses, is recorded in the dependencies of [[S41565]].

@@ -71,5 +71,5 @@ Every card about the same objects, refuted ones included. Search these before st
 
 - [[object-S1340]] orthogonal target families - weight-mod-q classes t_(q,j), majority, sparse cubic phase states and zero sets: 16 cards
 - [[object-S0100]] exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V): 665 cards; by this card's tags: [[object-S0100--exact|exact]] (156)
-- [[object-S0001]] stabilizer rank chi and the T state: 2224 cards; by this card's tags: [[object-S0001--exact|exact]] (182)
+- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--exact|exact]] (183)
 
