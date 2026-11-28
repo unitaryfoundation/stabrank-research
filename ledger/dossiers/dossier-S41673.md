@@ -18,7 +18,7 @@ for every $n\ge1$ and every subspace $W$ of the $n$-qubit space that is spanned 
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round64-spectral-point`._
+- 2026-11-28 **partial** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: exact top-2 stabilizer fidelities of $|T\rangle^{\otimes n}$ settle all 2-dimensional stabilizer spans for every $n\ge 1$ and all stabilizer spans at $n\le 6$ ([[S41819]]); first remaining open case is $(n, \dim W) = (7, 3)$.
 
 ### On cards one reduction away
 
@@ -33,6 +33,9 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-11-26 **reduced** `attacks/round64-spectral-point/03-error-reduction-and-approximate-goal.md`: attacked the approximate form at constant $\delta$; distillation run as an instrument gives error reduction $\chi_{O(\delta n^{-\ell})}(T^{\otimes m})\le2\chi_\delta(T^{\otimes15^\ell m})$ ([[S41581]]), so the approximate form is equivalent to the same bound at $\delta=n^{-C}$, follows from [[S0046]] ([[S41582]]), and is reduced to an exponential bound at exponentially small error, TE [[S41583]], via [[S41584]]; exactness plus integrality certifies only rank $O(m/\log m)$ there ([[S41585]]).
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-11-26 **barrier** `attacks/round64-spectral-point/11-rank-reducing-instruments.md`: aimed at $\chi_\delta(T^{\otimes15k})\ge g\,\chi_{\delta'}(T^{\otimes k})$ with $g>1$ by killing or merging terms in a branch of the 15-qubit distillation instrument; all branches are one stabilizer map composed with Clifford symmetries of $T^{\otimes n}$ ([[S41620]]), and random families of $r\le2^{k/2}$ stabilizer states lose at most $30\log_2n+32$ terms and merge none in any branch, at most $18n$ under any stabilizer map, so term counting must use the relation $\sum_ic_is_i\approx T^{\otimes n}$ ([[S41624]]). The coefficient-weighted form $\chi_{\delta'}(T^{\otimes k})\le8\delta_2^{-2}(\sum_ia_i^{2/3})^3$ is proved ([[S41627]]) and gives no gain: $\sum_ia_i\ge1-\delta$ and nothing forces uneven code amplitudes (rank-extent wall).
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-11-26 **reduced** `attacks/round64-spectral-point/13-adversary.md`: adversary search for few-term approximations of $T^{\otimes m}$ at constant error; approximate rank equals the capture-normalised rank $\varrho_m=\min_W\dim W/\mathrm{cap}_W$ up to the factors $(1-\delta^2)$ and $2\delta^{-2}$, so the approximate form is $\mathrm{cap}_W(T^{\otimes m})\le\dim W\cdot m^{-2-\epsilon}$ for all stabilizer spans and follows from subadditive capture SA$_T$ ([[S41673]]) via [[S41671]]. No superadditive span and no construction below the sparsification exponent $\log_2\xi$ was found (product dictionary [[S41670]], plane vectors [[S41660]]); the Gram-conditioning route to the goal is refuted ([[S41668]]).
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-11-28 **partial** `attacks/round66-exponent-push/31-pushing-punctured-glue-and-noncyclic-triorthogonal-past-014.md`: joint punctured-glue on $\mathrm{RM}(2,7)$ with exact 1D saddle-point and $p=9$ single-orbit exclusion lifted $c_T$ to $>0.0134390919$ (pure 8-divisible, [[S41815]]) and $>0.0134620017$ (mod-2 self-triorthogonal, [[S41816]]), while [[S41817]] caps all $\mathrm{RM}(2,7)$ punctured-glue codes below $0.0135$ (oracle) and all compressed $\mathrm{RM}(2,8)$ below $0.013446$.
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-11-28 **barrier** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: direct $|\mathrm{CCZ}\rangle$ partial swaps raise $c_{\mathrm{CCZ}}\ge 720/19121$ and $c_{\mathrm{CS}}\ge 360/19121$ ([[S41818]]), but catalysis-immunity and Plotkin/seed conversion barriers ([[S41820]]) block converting them into $c_T > 0.014$.
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]]: 2026-11-28 **partial** `attacks/round66-exponent-push/23-boosting-ramond-crossing-numerator-and-tetrahedral-T4.md`: Ramond zero-mode collapsed free-fermion crossings decouple pure-unitarily to a single binary Dicke state ([[S41821]]) and prove $c_T \ge 0.00574596$ plus $\chi(|D^{2K}_K\rangle)\ge 2^{0.02298384 K - O(\log K)}$ ([[S41822]]), with general-$R$ tower reaching $0.25 N$ and multi-way $C$-splitting collapsed ([[S41823]]); reaching $0.014$ via this route requires binary-Dicke synthesis $\tau_{\mathrm{Dicke}_2} < 1.6417$.
 
 ## Chains to the goal and to milestones
 
@@ -68,6 +71,7 @@ _no live card lists it in `uses`_
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
 - [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S2305-uniform-span-capture-and-robust-rank-fidelity-bound|S2305]] **refereed** uniform stabilizer-span capture cap_k(phi) <= S(k) F_S(phi), resolution of the MT rank-fidelity conjecture, and Omega(n^2 / log n) approximate rank for magic-state powers (theorem, priority high)
+- [[S41819-SA-T-holds-for-all-2D-spans-and-all-n-le-6|S41819]] **refereed** Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n <= 6 (theorem)
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
 
 ## Dead ends nearby
@@ -80,6 +84,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 165 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--t-state|t-state]] (104), [[object-S0001--approximate-rank|approximate-rank]] (39)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 166 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2239 cards; by this card's tags: [[object-S0001--t-state|t-state]] (109), [[object-S0001--approximate-rank|approximate-rank]] (40)
 

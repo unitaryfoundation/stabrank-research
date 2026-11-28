@@ -8,7 +8,7 @@ priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0040]
-related: [S41671, S41670, S41660, S41668, S41583, S0023, S2305]
+related: [S41671, S41670, S41660, S41668, S41583, S0023, S2305, S41819]
 proofs: []
 referees: []
 superseded_by:
@@ -47,7 +47,13 @@ Deciding the first open case is a finite search (two stabilizer states on 5 qubi
 ## Evidence
 
 `attacks/round64-spectral-point/13-adversary.md`, Section 6 (Question SA$_T$ and items 1 to 5) and Section 7.
+Round 66 (`attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`, double-refereed as [[S41819]]) settled the first open cases: every 2-dimensional stabilizer span for all $n\ge 1$ and every stabilizer span of any dimension for $n\le 6$.
+
+## Attempts
+
+- 2026-11-28 `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md` **partial**: exact top-2 stabilizer fidelities of $|T\rangle^{\otimes n}$ settle all 2-dimensional stabilizer spans for every $n\ge 1$ and all stabilizer spans at $n\le 6$ ([[S41819]]); first remaining open case is $(n, \dim W) = (7, 3)$.
 
 ## History
 
 - 2026-11-26 created from `attacks/round64-spectral-point/13-adversary.md` (round 64, wave 2, proposed id kept). Open; the reduction to [[S0023]] is carried by [[S41671]]. Referee `attacks/round64-spectral-point/31-referee-lines-12-13.md` checked Theorem 6.1 and Theorem 5.5' (items used above) and did not referee items 1, 3, 4, 5.
+- 2026-11-28 Round 66 settled all 2-dimensional stabilizer spans ($\forall n$) and all spans at $n\le 6$ via [[S41819]]; first remaining open case moves to $(n, \dim W) = (7, 3)$.

@@ -16,7 +16,13 @@ Can one prove $c_T\ge 7/500=0.014$ for the exact complex stabilizer rank of tens
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
-_none recorded. Attempts are logged from 2026-11-24; for earlier work read the card's History and the README of `attacks/round65-exponent`._
+- 2026-11-28 **partial** `attacks/round66-exponent-push/31-pushing-punctured-glue-and-noncyclic-triorthogonal-past-014.md`: joint punctured-glue on $\mathrm{RM}(2,7)$ with exact 1D saddle-point and $p=9$ single-orbit exclusion lifted $c_T$ to $>0.0134390919$ (pure 8-divisible, [[S41815]]) and $>0.0134620017$ (mod-2 self-triorthogonal, [[S41816]]), while [[S41817]] caps all $\mathrm{RM}(2,7)$ punctured-glue codes below $0.0135$ (oracle) and all compressed $\mathrm{RM}(2,8)$ below $0.013446$.
+- 2026-11-28 **barrier** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: direct $|\mathrm{CCZ}\rangle$ partial swaps raise $c_{\mathrm{CCZ}}\ge 720/19121$ and $c_{\mathrm{CS}}\ge 360/19121$ ([[S41818]]), but catalysis-immunity and Plotkin/seed conversion barriers ([[S41820]]) block converting them into $c_T > 0.014$.
+- 2026-11-28 **partial** `attacks/round66-exponent-push/23-boosting-ramond-crossing-numerator-and-tetrahedral-T4.md`: Ramond zero-mode collapsed free-fermion crossings decouple pure-unitarily to a single binary Dicke state ([[S41821]]) and prove $c_T \ge 0.00574596$ plus $\chi(|D^{2K}_K\rangle)\ge 2^{0.02298384 K - O(\log K)}$ ([[S41822]]), with general-$R$ tower reaching $0.25 N$ and multi-way $C$-splitting collapsed ([[S41823]]); reaching $0.014$ via this route requires binary-Dicke synthesis $\tau_{\mathrm{Dicke}_2} < 1.6417$.
+
+### On cards one reduction away
+
+- [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]: 2026-11-28 **partial** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: exact top-2 stabilizer fidelities of $|T\rangle^{\otimes n}$ settle all 2-dimensional stabilizer spans for every $n\ge 1$ and all stabilizer spans at $n\le 6$ ([[S41819]]); first remaining open case is $(n, \dim W) = (7, 3)$.
 
 ## Chains to the goal and to milestones
 
@@ -49,8 +55,18 @@ _no live card lists it in `uses`_
 - [[S41807-rate-from-a-weighted-swap-code|S41807]] **proved** Exact T-rank exponent from the weighted enumerator of a divisible code (theorem)
 - [[S41808-reed-muller-weighted-moment|S41808]] **proved** A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits (computation)
 - [[S41809-explicit-exponent-from-partial-swaps|S41809]] **proved** Partial swaps give exact T-rank exponent at least 312059745/23309949007 (theorem)
+- [[S41813-mod2-self-triorthogonal-rate-formula|S41813]] **proved** Mod-2 self-triorthogonal lift of the partial-swap rate formula (theorem, declared refereed)
+- [[S41814-punctured-glue-codes-and-saddle-point-moment|S41814]] **proved** Joint punctured-glue codes, 1D saddle-point bound, and p=9 single-orbit exclusion (theorem, declared refereed)
+- [[S41815-pure-S41807-triply-even-exponent-record|S41815]] **proved** Pure triply-even punctured-glue gives exact T-rank exponent at least 394969618368/29389606063177 (theorem, declared refereed)
+- [[S41816-mod2-triorthogonal-punctured-glue-exponent-record|S41816]] **proved** Mod-2 triorthogonal p=9 punctured-glue gives exact T-rank exponent at least 145521018466/10809760770219 (theorem, declared refereed)
+- [[S41817-RM27-punctured-glue-and-RM28-compression-ceilings|S41817]] **proved** Ceilings for RM(2,7) punctured-glue (< 0.0135 oracle) and RM(2,8) odd-multiplicity compression (< 0.013446) (theorem, declared refereed)
+- [[S41818-direct-CCZ-CS-and-universal-state-exponent-records|S41818]] **proved** Direct CCZ partial-swap gives c_CCZ >= 720/19121, c_CS >= 360/19121, and universal c_psi >= 120/19121 (theorem, declared refereed)
+- [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **proved** Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T (theorem, declared refereed)
+- [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **proved** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem, declared refereed)
+- [[S41823-general-R-ramond-hankel-cholesky-tower-and-C-splitting-collapse|S41823]] **proved** General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse (theorem, declared refereed)
 - [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0300-spanning-number-and-exponents|S0300]] **refereed** spanning number S(U), S(m); exponents c_T, c_sym, c_psi (definition)
+- [[S41821-ramond-collapsed-crossing-and-clifford-decoupling-to-dicke|S41821]] **proved** Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state (theorem, declared refereed)
 
 ## Dead ends nearby
 
@@ -62,6 +78,6 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 41 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2231 cards; by this card's tags: [[object-S0001--t-state|t-state]] (104)
+- [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 49 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2239 cards; by this card's tags: [[object-S0001--t-state|t-state]] (109)
 
