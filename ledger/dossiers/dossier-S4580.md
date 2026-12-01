@@ -35,7 +35,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (proved) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 2 hops: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 Proving it would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
