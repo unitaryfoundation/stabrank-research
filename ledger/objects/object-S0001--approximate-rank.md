@@ -11,7 +11,7 @@ The 40 cards of [[object-S0001]] tagged `approximate-rank` (case ignored), by ef
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **open** Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal) (question)
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
 
-## Proved, not refereed (17)
+## Proved, not refereed (16)
 
 - [[S41081-continuous-norm-and-code-merging-barriers-for-mod-r-point-rank-corrected|S41081]] **proved** continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC (corrects S40925) (proposition)
 - [[S41321-stabilizer-code-capture-of-W-m-left-move-chi-delta-destruction-and-r-gg-d-barriers-corrected|S41321]] **proved** exact stabilizer-code capture of W_m, left-move chi_delta-destruction barrier, Z-projection wall, and S39060 MVPR_delta calibration (corrects S41204; NORM-BASED in d) (proposition, priority high)
@@ -29,9 +29,8 @@ The 40 cards of [[object-S0001]] tagged `approximate-rank` (case ignored), by ef
 - [[S41647-chi-flat-properties-TE-is-chi-flat-of-T-above-one-and-postselection-is-free|S41647]] **proved** properties of the robust regularised stabilizer rank chi~^flat - TR_chi iff chi~^flat > 1 (TE is chi~^flat(T) > 1), subadditive, power-multiplicative, monotone under rank-nonincreasing contractions, bounded below by 2^(-j) phi^flat (proposition, declared refereed)
 - [[S41651-binomial-truncation-around-a-stabilizer-state-bounds-the-tiny-radius-rate|S41651]] **proved** stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) > K]^(1/2) of Psi^N is at most sum_(k<=K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness (proposition)
 - [[S41658-zariski-dichotomy-for-the-tiny-radius-gap-TE-iff-TR-chi-at-one-state|S41658]] **proved** Zariski dichotomy at exponentially small radius - sublevel sets of phi^flat and chi~^flat are Zariski closed, so TR_phi is generic or empty in V_j, TR_chi at one state of any kind is equivalent to TE, and TR_phi at one tensor implies TE (theorem, declared refereed)
-- [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **proved** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem)
 
-## Refereed (17)
+## Refereed (18)
 
 - [[S2304-unconditional-mod3-and-fourier-mod3-quadratic-lower-bound|S2304]] **refereed** unconditional Omega(n^2 / log n) exact and approximate stabilizer rank lower bounds for MOD_3 and its Fourier transform (theorem, priority high)
 - [[S2305-uniform-span-capture-and-robust-rank-fidelity-bound|S2305]] **refereed** uniform stabilizer-span capture cap_k(phi) <= S(k) F_S(phi), resolution of the MT rank-fidelity conjecture, and Omega(n^2 / log n) approximate rank for magic-state powers (theorem, priority high)
@@ -49,6 +48,7 @@ The 40 cards of [[object-S0001]] tagged `approximate-rank` (case ignored), by ef
 - [[S41660-rational-points-of-the-plane-of-T-powers-in-a-stabilizer-span|S41660]] **refereed** rational points of the plane span(T^m, (ZT)^m) - a stabilizer span meets the plane in 0, the plane, or a Q(i)-rational line, and a span containing a plane vector off the two cat axes has at least chi(T^m)/2 generators (theorem)
 - [[S41670-product-dictionary-plus-plus-i-capture-of-T-powers-is-subadditive|S41670]] **refereed** product dictionary - R product states with factors plus and plus-i capture at most min(1, R F^m) of T^m, so any combination of them within delta needs at least (1 - delta^2) xi^m terms (theorem)
 - [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem)
+- [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem)
 - [[S41819-SA-T-holds-for-all-2D-spans-and-all-n-le-6|S41819]] **refereed** Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n <= 6 (theorem)
 
 ## Deprecated: withdrawn statements (2)

@@ -67,7 +67,7 @@ _no live card lists it in `uses`_
 - into it: [[S41582-reduction-robust-D5-implies-approximate-goal-at-constant-delta|S41582]] **proved** reduction - a robust fixed-layer Dicke bound at delta = n^(-C) gives chi_delta(T^M) = Omega((M / log M)^beta) at every constant delta <= 1/4, so S0046 implies the approximate form of S0023 (theorem); assumes [[S0046-Conj-robust-D5-superquadratic|S0046]]
 - into it: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] **proved** reduction - TE (S41583) implies chi_delta(T^n) >= n^K for every K at every constant delta <= 1/4, hence the approximate form of S0023 (theorem); assumes [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]
 - into it: [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
-- into it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **proved** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
+- into it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
 
 ## Related
 
@@ -78,7 +78,7 @@ _no live card lists it in `uses`_
 - [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] **open** Conj TE - tiny-error exponential bound - chi_(2^(-Bm))(T^m) >= 2^(c' m) for some constants B and c' > 0 (conjecture, priority high)
 - [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem)
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **open** Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal) (question)
-- [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **proved** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem)
+- [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem)
 - [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **proved** Sharp span capture would give an exact exponent of at least 0.2284 (theorem)
 
 ## Dead ends nearby

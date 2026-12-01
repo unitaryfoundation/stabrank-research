@@ -3097,7 +3097,7 @@ digraph ledger {
   S41808 [label="S41808\nA weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits", fillcolor="#bcd8f5", color="#1565c0"];
   S41809 [label="S41809\nPartial swaps give exact T-rank exponent at least 312059745/23309949007", fillcolor="#bcd8f5", color="#1565c0"];
   S41810 [label="S41810\nImprove the explicit lower bound on the exact T-rank exponent to 0.014", fillcolor="#ffffff", color="#616161"];
-  S41811 [label="S41811\nA sub-square-root rank-extent bound implies superquadratic fixed-error T rank", fillcolor="#bcd8f5", color="#1565c0"];
+  S41811 [label="S41811\nA sub-square-root rank-extent bound implies superquadratic fixed-error T rank", fillcolor="#b7e4b7", color="#2e7d32"];
   S41812 [label="S41812\nSharp span capture would give an exact exponent of at least 0.2284", fillcolor="#bcd8f5", color="#1565c0"];
   S41813 [label="S41813\nMod-2 self-triorthogonal lift of the partial-swap rate formula", fillcolor="#bcd8f5", color="#1565c0"];
   S41814 [label="S41814\nJoint punctured-glue codes, 1D saddle-point bound, and p=9 single-orbit exclusion", fillcolor="#bcd8f5", color="#1565c0"];

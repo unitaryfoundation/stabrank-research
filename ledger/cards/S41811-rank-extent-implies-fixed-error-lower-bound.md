@@ -3,7 +3,7 @@ id: S41811
 aliases: [S41811]
 kind: theorem
 title: A sub-square-root rank-extent bound implies superquadratic fixed-error T rank
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-27
 round: attacks/round65-exponent
@@ -12,7 +12,7 @@ assumes: [S39565]
 concludes: [S41800]
 related: [S2305, S39566]
 proofs: [attacks/round31-argon/01-sinha-lovitz-mod3-lit.md, attacks/round40-conditioning/M02-note.md]
-referees: []
+referees: [attacks/auto-S41811-referee/01-referee-S41811.md]
 tags: [extent, T-state, approximate-rank, reduction]
 statement_sha: 832b47ea2fdb9198
 ---
@@ -42,3 +42,4 @@ This applies the projection argument in [[S2305]] (round 31, Section 5) with the
 ## History
 
 - 2026-11-27 Recorded the fixed-error extension mentioned in round 60.
+- 2026-12-01 referee (`attacks/auto-S41811-referee/01-referee-S41811.md`): Correct. All seven steps checked against S0040, S2301, S4550 and S39565; $1/\cos^2(\pi/8)=4-2\sqrt2$ recomputed; the passage from S39565 as stated to $C>0$, $0<\gamma<\frac12$ written out in the report. Status set to refereed; `ledger/build.py` not yet re-run.

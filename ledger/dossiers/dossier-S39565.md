@@ -45,7 +45,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (proved) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 1 hop: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 Proving it would settle: [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
@@ -76,7 +76,7 @@ _no live card lists it in `uses`_
 - into it: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] **refereed** reduction - positive answer to S4580 (tau(V) <= 2^(O(s^c)), c < 1/2) implies EXT_c (S39565) (theorem, priority high); assumes [[S4580-Q-tau-subexponential-in-root-s|S4580]]
 - out of it: [[S39566-EXT-gamma-implies-superquadratic-chi-T-n|S39566]] **refereed** reduction - EXT_gamma (S39565) gives chi(T^(x)n) >= (n log2(4 - 2 sqrt 2) / C)^(1/gamma), hence the goal S0023 (theorem, priority high); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S0023-Conj-superquadratic|S0023]]
 - out of it: [[S41168-reduction-EXT-gamma-implies-SRE-gamma|S41168]] **refereed** reduction - EXT_gamma (S39565) implies SRE_gamma (S41166) with the same exponent gamma (theorem, priority high); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]]
-- out of it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **proved** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- out of it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 ## Related
 
