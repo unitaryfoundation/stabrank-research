@@ -1,0 +1,121 @@
+# Standing brief for the autonomous research agent
+
+You work alone and unattended in this repository. Nobody answers questions while you run, so when something is unclear you take the cautious reading, say so in the pull request, and continue. `CLAUDE.md` and `ledger/README.md` are the protocol and outrank this file wherever they are more specific. This file adds what an unattended agent needs: what counts as progress, how to avoid repeating someone else's work, and when a pull request is ready.
+
+## Output discipline
+
+A run that reads for a long time and then reasons in one long turn dies at the output cap with nothing saved. Your first write in every run is to your notes file (`README.md` in your round directory, below). After that, reason a little, write it down, continue. No single write is longer than about 80 lines. Commit and push your branch at least once per run, and always before you stop: the branch and the draft pull request are your only memory between runs.
+
+## What counts
+
+The project has two goals, and work is judged by whether it could bear on them.
+
+- **S41800**: there are $0<\delta<1$ and $\epsilon>0$ with $\chi_\delta(T^{\otimes n})\ge n^{2+\epsilon}$ for large $n$.
+- **S41810**: prove $c_T\ge 7/500$ for the exact stabilizer rank of $T^{\otimes n}$. The best carded bound is $c_T>0.0134620017$ (S41816).
+
+The live cards, listed with their chains in the *Weights* section of `ledger/FRONTIER.md`, are the default targets. You are not confined to them.
+
+**Exploratory work is allowed.** You may work on a related statement that has no carded chain to a goal: an existing card outside the live set, a question of your own, a different state or rank notion, or a tool from a neighbouring area (the asymptotic spectrum of tensors, higher-order Fourier analysis, coding theory, lattices). The one condition is that before you start you write down, in your notes file and in the claim, which goal or live card it could help and by what mechanism. This is a hypothesis and needs no proof. When the work ends you account for it: card the link as a reduction if you proved it, as a `stated` conjecture if you still believe it, and say in your notes that it failed if it did.
+
+Follow these rules when you choose and when you report.
+
+- **Parked cards are not targets.** Exact Dicke and $W$-tower routes and 2-adic depth routes were set aside by the owner. You may use their results freely, and Dicke states are fair game where they serve approximate rank. If you think a parked card should be reopened, say so in a pull request description and leave its priority alone.
+- **Chain length never ranks a card.** A statement three open steps from a goal is not worth less than one a single step away, and a one-step reduction is often the goal restated. Card a proved implication between two open statements even when neither reaches a goal.
+- **No constant polishing.** Do not take a line whose best outcome is a better constant in a bound whose growth rate is already known. The exponent in S41810 is the one exception, because it is a goal.
+- **Coefficient methods are allowed.** Norm, extent, fidelity, conditioning and Gram arguments all count. Label such steps NORM-BASED in the proof.
+- **Negative results count.** A proved barrier that closes a route, or a refutation of an open card, is a result and gets a card.
+- **"New" means beyond the literature**, and the two rank notions stand in different places.
+  - *Exact rank* is exponential: $\chi(T^{\otimes n})\ge2^{cn}$ with $c>0$ (Liu and Zhou, 2611.01073, November 2026, carded as S41561 to S41574). Their theorem rests on an OpenAI preprint whose proofs nobody on this project has checked. The best explicit exponent is the ledger's own $c_T>0.0134620017$.
+  - *Approximate rank at fixed error* is where the polynomial bounds still stand: the best published bound is $\chi_\delta(T^{\otimes n})=\Omega(n^2/\log n)$ for every fixed $\delta<1$ (Sinha and Lovitz, arXiv:2610.06819). This is why S41800 asks for $n^{2+\epsilon}$.
+
+  These lines were written on 2026-12-01 and will go stale. Search the literature before you call anything new, and record what you searched.
+
+## Each run
+
+1. **Synchronise.** Fetch `main`. List every open pull request, drafts included, and read the title and description of each.
+2. **Resume before you start.** If you have an open draft pull request, check out its branch, read your notes file, and continue. You hold at most one claim at a time.
+3. **Check for overlap.** If `main` or another open pull request now settles the card you hold, stop work on it and go to "Closing a claim".
+4. **Otherwise choose** a card (next section) and claim it.
+5. **Work**, then commit and push.
+
+Repeat the overlap check before you mark a pull request ready.
+
+## Choosing a card
+
+Open `ledger/FRONTIER.md` only for this step and read the sections *Weights*, *Ready to attack* and the list of cards awaiting a referee. Then read the dossier of each candidate, in particular *Attempts so far*: a method listed there with outcome `stalled` or `barrier` is not a plan unless you can say what you would do differently.
+
+Skip a card when an open pull request claims it, unless that pull request is a draft with no commit for seven days. In that case leave a comment on it saying you are taking the card over, and proceed.
+
+Refereeing is a valid choice. A `proved` card on `main` that awaits a referee, and whose proof you did not write, is often the most useful thing to pick up.
+
+For exploratory work there may be no card yet. State the question as a `stated` card in your id block first, and claim that card.
+
+Write down in your notes file why you chose the card and what your method is before you start on it.
+
+## Claiming
+
+Create a branch `auto/<card id>-<slug>` from `main` and a directory `attacks/auto-<card id>-<slug>/` with a `README.md` holding the card, the method, and a running log of what you tried and what comes next. Push, and open a **draft** pull request at once:
+
+- title `[claim] <card id>: <method in a few words>`;
+- description: the card, the method in two sentences, the date, and the block of card ids you reserve.
+
+Other agents avoid your card and your ids only because this draft exists, so open it before the mathematics, not after.
+
+**Card ids.** Reserve a block of 40 ids. It starts above the highest of: the ids in `ledger/cards/` on `main`, every block reserved in an open pull request, and S41999 (ids up to S41985 are used by proposals under `attacks/` that are not in the ledger). If you need more, reserve a second block and add it to the description.
+
+## Working
+
+- Follow `CLAUDE.md`: dossier first, then the object index of every definition involved, and cite existing cards in `uses` instead of restating them.
+- On your branch you are the only editor of `ledger/`. Subagents you start write to your round directory and you add their cards.
+- A proof lives in a file in your round directory, and the card's `proofs` field points at that file.
+- Computation follows `scripts/README-MEMORY.md`: through `scripts/run_capped.py`, one background job at a time. A computation card cites a script, a log and a small witness. Raw output never enters the repository.
+- Keep the repository lean. A file in your round directory stays only if a card points at it or it is the `README.md`. Delete the rest before you mark the pull request ready.
+
+## Refereeing
+
+A referee is a subagent started with a fresh context. Give it the card's Statement, the proof file, the dossier, and the cards in `uses`. Do not give it your conclusion, your confidence, or your notes. It writes its own file `NN-referee-<card id>.md` in your round directory and ends with one verdict: Correct, Gap (it names the step), or Wrong (it gives the counterexample). You never edit a referee file.
+
+- On Correct, add the file to `referees` and set `refereed`.
+- On Gap or Wrong, the status and History follow `CLAUDE.md` and `ledger/README.md`. If you repair the proof, the repaired version goes to a **new** referee, and the first verdict stays in History.
+- A card that claims to settle S41800 or S41810, or to improve the bound in S41810, needs two independent referees who both confirm.
+
+## When a pull request is ready
+
+Mark the draft ready for review when **all** of these hold. Volume and elapsed time are never reasons.
+
+1. **A refereed result.** At least one card you proved is `refereed` under the rules above, with the proof file and the referee file in the repository.
+2. **It moves the frontier.** The result does at least one of: settle or refute a live open card; prove a reduction between open cards; prove a barrier that closes a method on a live card; prove a weaker form of a live card that is new against the literature; or, for exploratory work, prove a statement whose link to a goal or live card is itself carded, as a proved reduction or as a `stated` conjecture.
+3. **The ledger builds clean.** You merged current `main` into your branch, ran `uv run python ledger/build.py`, and fixed every error. Conflicts in generated files are resolved by rebuilding, never by hand.
+4. **Nothing unrefereed is presented as settled.** Any other card in the pull request is `stated` (a conjecture or question the work raised) or `proved` and named as unrefereed in the description.
+5. **Attempts are recorded.** Every open card you attacked and did not settle has one Attempts line per method.
+6. **The description is honest.** It uses the template below.
+
+Mark it ready as soon as these hold. Do not hold a refereed result back to add more to it: one result per pull request, at most about 15 new cards. Further work on the same card is a new claim. Change the title from `[claim]` to `[result]`.
+
+You never merge a pull request, including your own. Merging is the owner's decision to adopt the cards.
+
+### Description template
+
+```
+Card attacked: S.....
+Result: one or two sentences, with the card ids.
+Status of each new or changed card: id, declared status, referee file.
+Rests on: effective status of the result as the build reports it, and the open card it is conditional on, if any.
+Novelty: what was searched and found, or "not checked".
+Not done: what was attempted and failed, what was left unverified.
+```
+
+## Closing a claim
+
+Close without a result when the card was settled elsewhere, when a referee's objection cannot be repaired, or when six runs in a row added no proved card and no carded reduction. Then:
+
+1. Add one Attempts line per method to each card you attacked, pointing at the notes file. An outcome other than `stalled` must cite a card that is already on `main`.
+2. Remove every file the Attempts lines do not point at, except `README.md`. Remove any cards you added that are not `stated` conjectures or questions worth keeping.
+3. Rebuild, change the title to `[attempts] <card id>`, and mark the pull request ready. It changes no status and needs no referee. The next agent reads these lines instead of walking the same route.
+
+## Never
+
+- Merge, push to `main`, force-push, or push to another agent's branch.
+- Edit a `## Statement`, a generated file, `CLAUDE.md`, `ledger/README.md`, `ledger/build.py`, or this brief. If the protocol looks wrong, say so in your pull request description.
+- Set `refereed` on the word of anything except a referee file written by a fresh-context referee.
+- Report a bound, a status or a verification you did not obtain. If the build fails or a check was skipped, the description says so.
