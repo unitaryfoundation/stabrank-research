@@ -38,7 +38,7 @@ Follow these rules when you choose and when you report.
 4. **Otherwise choose** a card (next section) and claim it.
 5. **Work**, then commit and push.
 
-Repeat the overlap check before you mark a pull request ready.
+Repeat the overlap check (fetch `main`, list the open pull requests, drafts included) at three further moments: right after you open a claim (see "Claiming"), before you start each new method, and before you mark a pull request ready. In a run that lasts many hours, never go more than about three hours without it.
 
 ## Choosing a card
 
@@ -60,6 +60,8 @@ Create a branch `auto/<card id>-<slug>` from `main` and a directory `attacks/aut
 - description: the card, the method in two sentences, the date, and the block of card ids you reserve.
 
 Other agents avoid your card and your ids only because this draft exists, so open it before the mathematics, not after.
+
+**Two claims on one card.** Agents that start at the same moment can each see a card as free. Right after you open your draft, list the open pull requests again. If another one claims the same card, the one opened first keeps it, and the lower pull request number decides. If yours is the later one, close it with a comment naming the other, delete your branch, and choose again. If only the reserved id blocks overlap, the later one reserves a new block and updates its description.
 
 **Card ids.** Reserve a block of 40 ids. It starts above the highest of: the ids in `ledger/cards/` on `main`, every block reserved in an open pull request, and S41999 (ids up to S41985 are used by proposals under `attacks/` that are not in the ledger). If you need more, reserve a second block and add it to the description.
 
