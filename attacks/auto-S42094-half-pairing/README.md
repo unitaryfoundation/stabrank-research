@@ -30,7 +30,7 @@ with $s_0=|00\rangle+i|11\rangle$ and $U=X_2S_1^\dagger$ a Clifford with $U^2=Z_
 
   $L\not\equiv0$ is the same obstacle as case 4. New script `half_gen.py` reproduces $c^*(k)$ for $k\le4$. HALF_gen holds for factors $T,R$ with $m\le4$ and for all $\Psi_n$, $n\le4$, with $m=3$. The run for $m\le6$ with factors $T,R$ is in progress.
 - Run 21. The $T,R$ run for $m\le6$ finished (`half_gen_TR6.log`): HALF_gen holds, with $c=\lfloor m/2\rfloor$ only when the factors pair up. `README.md#04-zero-sum` states the sharper conjecture ZSP: the maximal cost equals the zero-sum packing $\pi(\mathbf n)$, the largest number of disjoint subsets with a vanishing signed sum of fusion indices. This matches all 165 multisets with $m=3$, $n_j\le9$ and all 70 with $m=4$, $n_j\le5$. It also matches all 126 with $m=5$, $n_j\le5$ (`half_gen_psi5.log`).
-- Run 22. `README.md#05-h-frame`. In the Hadamard frame an image is $P_{a,\nu}(t)$, with $P$ a twisted weight enumerator over $\mathbb Z[i]$ and $t=\tan(\pi/8)$. A zero means that $x^2+2x-1$ divides $P$. Test IDENT (`ident.py`): are zeros formal identities in $x$? No. At $k=4$, 620 of 1076 zeros are accidental, and the first appears at $k=2$. So a combinatorial proof on weight enumerators is excluded (stalled method).
+- Run 22. `README.md#05-h-frame`. In the Hadamard frame an image is $P_{a,\nu}(t)$, with $P$ a twisted weight enumerator over $\mathbb Z[i]$ and $t=\tan(\pi/8)$. A zero means that $x^2+2x-1$ divides $P$. Test IDENT (a scratch script, not kept, since no card rests on it): are zeros formal identities in $x$? No. At $k=4$, 620 of 1076 zeros are accidental, and the first appears at $k=2$. So a combinatorial proof on weight enumerators is excluded (stalled method).
 - Run 23. **Correction:** case 3a of `README.md#03-check-pair` was not done. $\tau$ contains $(-1)^{\nu_\beta}$, and $\nu_\beta$ is a coordinate of the point, so the check half and the fusion half share one support, and the bound inside one half costs one more in the ambient space. Carded:
   - the conjecture ZSP as S42098 (`stated`);
   - the reduction ZSP $\Rightarrow$ HALF as S42099 (`proved`, `README.md#04-zero-sum`, Lemma Z);
@@ -201,7 +201,7 @@ where $\sigma_a(u)=(-i)^{N_a(u)}i^{l\cdot u}(-1)^{q(u)}\in\{\pm1,\pm i\}$. For $
 Since $\sqrt2\notin\mathbb Q(i)$, $t$ has minimal polynomial $\mu(x)=x^2+2x-1$ over $\mathbb Q(i)$. So
 $$F(a,\nu)=0\iff\mu\mid P_{a,\nu}\ \text{in}\ \mathbb Z[i][x]\iff P_{a,\nu}(-1-\sqrt2)=0 \text{ as well.}$$
 
-### Test IDENT (`ident.py`): does $F=0$ force $P\equiv0$?
+### Test IDENT (scratch script, not kept; the first accidental zero is checked by hand below): does $F=0$ force $P\equiv0$?
 
 If every zero were a formal identity in $x$, the zero set would be the same for every transcendental $t$, and HALF would become a statement about the weight enumerators of cosets. The test counts the pairs (function, point) with $P(t)=0$ and $P\ne0$.
 
