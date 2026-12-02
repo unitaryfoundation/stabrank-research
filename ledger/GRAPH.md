@@ -3124,6 +3124,10 @@ graph LR
   S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::deprecated
   S42006["S42006 barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k ‹ 2^k C_k and the count chi^k ≥ R_k / C_k certifies at most rank 2"]:::refereed
   S42007["S42007 Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k"]:::open
+  S42080["S42080 Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) ≥ 2^(C sqrt k) with C › 2 sqrt(2 A log2 15)"]:::open
+  S42081["S42081 reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) ≥ n^gamma for every gamma ‹ kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800"]:::proved
+  S42082["S42082 converse dictionary - chi_delta(T^n) ≤ n^beta for large n gives chi_(2^(-Ak))(T^k) ≤ 2^(kappa sqrt k) for every kappa › beta sqrt(2 A log2 15)"]:::proved
+  S42083["S42083 reduction - TE (S41583) implies WTE (S42080) with A = B"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33144,6 +33148,37 @@ graph LR
   S42006 -.-> S42007
   S42002 -.-> S42007
   S42005 -.-> S42007
+  S0001 --> S42080
+  S0040 --> S42080
+  S41583 -.-> S42080
+  S41581 -.-> S42080
+  S41584 -.-> S42080
+  S41800 -.-> S42080
+  S42081 -.-> S42080
+  S42082 -.-> S42080
+  S42083 -.-> S42080
+  S0001 --> S42081
+  S0040 --> S42081
+  S41577 --> S42081
+  S41581 --> S42081
+  S41583 -.-> S42081
+  S41584 -.-> S42081
+  S42082 -.-> S42081
+  S42083 -.-> S42081
+  S42080 ==> S42081
+  S42081 ==> S41800
+  S0001 --> S42082
+  S0040 --> S42082
+  S41581 --> S42082
+  S42080 -.-> S42082
+  S42081 -.-> S42082
+  S41583 -.-> S42082
+  S0001 --> S42083
+  S0040 --> S42083
+  S42081 -.-> S42083
+  S41584 -.-> S42083
+  S41583 ==> S42083
+  S42083 ==> S42080
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000

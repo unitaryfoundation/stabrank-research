@@ -77,5 +77,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0039]] E(h), Clifford phases needed to span delta_0 exactly: 22 cards
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 168 cards
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 172 cards
 

@@ -48,7 +48,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 - this card is a final goal
 
-Open cards that would settle it: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -72,6 +72,7 @@ _no live card lists it in `uses`_
 - into it: [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem); assumes [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
 - into it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
 - into it: [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem); assumes [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]]
+- into it: [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] **proved** reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) >= n^gamma for every gamma < kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800 (theorem); assumes [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]
 
 ## Related
 
@@ -88,6 +89,7 @@ _no live card lists it in `uses`_
 - [[S42001-orthogonal-unitary-flattenings-certify-at-most-rank-two|S42001]] **refereed** barrier - a flattening by Hilbert-Schmidt orthogonal unitaries (Paulis included) has rank at least D(N+1)/(N+D) on some stabilizer state, so it certifies at most stabilizer rank 2 (NORM-BASED) (proposition)
 - [[S42002-linear-rank-methods-certify-at-most-stabilizer-rank-two|S42002]] **refereed** barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED) (theorem)
 - [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **refereed** barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2 (theorem)
+- [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] **open** Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) >= 2^(C sqrt k) with C > 2 sqrt(2 A log2 15) (conjecture, priority high)
 
 ## Dead ends nearby
 
@@ -99,6 +101,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 168 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2247 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110), [[object-S0001--approximate-rank|approximate-rank]] (42)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 172 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--t-state|t-state]] (114), [[object-S0001--approximate-rank|approximate-rank]] (46)
 

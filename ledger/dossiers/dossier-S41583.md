@@ -42,8 +42,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 ## Chains to the goal and to milestones
 
 - to the goal, 1 hop: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 2 hops: [[S42083-reduction-TE-implies-WTE|S42083]] (proved) -> [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]; [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] (proved) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -62,6 +63,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - out of it: [[S41584-reduction-TE-implies-superpolynomial-approximate-rank-at-constant-delta|S41584]] **refereed** reduction - TE (S41583) implies chi_delta(T^n) >= n^K for every K at every constant delta <= 1/4, hence the approximate form of S0023 (theorem); assumes [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; concludes [[S0023-Conj-superquadratic|S0023]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- out of it: [[S42083-reduction-TE-implies-WTE|S42083]] **proved** reduction - TE (S41583) implies WTE (S42080) with A = B (theorem); assumes [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]]; concludes [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]]
 
 ## Related
 
@@ -88,6 +90,9 @@ _no live card lists it in `uses`_
 - [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] **refereed** approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m <= chi_delta(T^m) <= 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative (theorem)
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **open** Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal) (question)
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
+- [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] **open** Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) >= 2^(C sqrt k) with C > 2 sqrt(2 A log2 15) (conjecture, priority high)
+- [[S42081-reduction-WTE-implies-fixed-error-goal-forward-exponent-dictionary|S42081]] **proved** reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) >= n^gamma for every gamma < kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800 (theorem)
+- [[S42082-converse-polynomial-rank-at-constant-error-caps-the-square-root-rate-at-exponential-error|S42082]] **proved** converse dictionary - chi_delta(T^n) <= n^beta for large n gives chi_(2^(-Ak))(T^k) <= 2^(kappa sqrt k) for every kappa > beta sqrt(2 A log2 15) (proposition)
 
 ## Dead ends nearby
 
@@ -99,6 +104,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 168 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2247 cards; by this card's tags: [[object-S0001--t-state|t-state]] (110), [[object-S0001--approximate-rank|approximate-rank]] (42)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 172 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--t-state|t-state]] (114), [[object-S0001--approximate-rank|approximate-rank]] (46)
 

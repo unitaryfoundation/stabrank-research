@@ -69,7 +69,21 @@ neighbours have small subrank).
    This beats S41579 exactly when the saturated lattice of $W$ has small covolume (computational-basis
    spans have covolume 1), and is S41579 in the worst case. Not carded; probably in round 64 file 10.
 
-Next run: decide between (a) TR for $F_E$ at a unit tensor or GHZ network (is the network rank of a
+## Run 2 (2026-12-02)
+
+Method (a), robustness of network rank at unit tensors, is the open question of the asymptotic
+subrank of neighbours of unit tensors (generic orbits are not dense, so no torus degeneration
+returns to $\langle r\rangle$; exact restrictions recover only a $D\times D\times2$ diagonal slice).
+Not a run-sized target. Method (b), Liouville refinements, fails at the covolume of the span
+lattice, which is $2^{\Theta(nR)}$ for spans of large supports.
+
+Result instead: the tiny-error route needs much less than TE. With S41581, a rate
+$\log\chi_{2^{-Ak}}(T^{\otimes k})\ge C\sqrt k$ with $C>2\sqrt{2A\log_215}$ already gives S41800, and
+the converse shows that this square-root scale is the exact counterpart of polynomial rank at
+constant error. File `01-wte-dictionary.md`; cards S42080 (WTE, stated), S42081 (WTE implies
+S41800), S42082 (converse), S42083 (TE implies WTE). Two referees started on S42081.
+
+Old plan (superseded): decide between (a) TR for $F_E$ at a unit tensor or GHZ network (is the network rank of a
 neighbour of $\langle r\rangle^{\otimes N}$ at least $r^{N(1-o(1))}$?), which would at least show that
 network-side robustness is not the obstruction, and (b) a different method on TE. Record run 1 as a
 `stalled` Attempts line on S41583 at close.
