@@ -75,3 +75,42 @@ is also a result: it names exactly what the $c_T$ chain rests on.
   strict spectral comparison used under its exact hypothesis in `thm:conversion`; shrink
   $\rho=H'/(2(1-\delta_0))<1$, refresh $C_*=d_0+2H'$; slot counts $Q=3K/4$, $dQ$ per role.
   Wave 1 complete: U1-U5b all Correct.
+- 2026-12-02: U9 (`11-referee-S42165-U9.md`): Correct. Lens telescoping exact ($2R$ per rail,
+  $C_k=18(k-1)$, uses $R\ge 6g+2$ implied by $R\ge8g$); `lem:reuse` with explicit
+  $R=\lceil 8g+4C_kEg^2/D\rceil=V^{o(1)}$; `thm:collapse` constants check with slack $w^{a/4}$, $w^3$.
+- 2026-12-02: U7b (`09-referee-S42165-U7b.md`): Correct. `lem:subdivision`, samplers (miss bound
+  filled in), `lem:protocol-local` (orthogonal axes by the midpoint inequality, BH II.2.14
+  splitting into $\mathbb R^k\times Y$, cube exclusion makes $Y$ a point), altimeter tail,
+  gain and probe fee. `lem:tag-shorter` is in width.tex (covered by U8), not in two.tex.
+- 2026-12-02: U6 (`07-referee-S42165-U6.md`): Correct. Columnsort lifting with counts, sort/lookup
+  cost via one Tag call, stacking ($d=h^{O(1)}$, stronger than stated), choice of $a<0.02$ not
+  circular, wire matching, hardwired table of $\le\sqrt N$ rows, exactness for $G^{\otimes d}$.
+  Routine fill-ins: enable bit for unselected templates, pinned zero padding, 0/1 principle.
+- 2026-12-02: U10 (`12-referee-S42165-U10.md`): Correct. All asymptotic conditions satisfiable in
+  the order $A,m,Q,D_*,P,X,B,g,R,\ell,U,s,a$ (explicit $g=\lceil(B/P)2^{\sqrt w}\rceil$,
+  $R=\max(8g,Eg^22^{\sqrt w}/D)$); $H(Z(a)-\widehat Z(a))<2RE=H(I)$ from `lem:lens`;
+  $Z(a)=\widehat Z(a)+I$ exactly over $F$; `lem:trace` proved; passage to $\mathbb C$ via Lemma 7.1.
+  Note: the per-map cost $(1+M_0)w^{O(1)}$ used in the appendix follows from the proof of
+  `thm:conversion`, not its statement.
+- 2026-12-02: U7a (`08-referee-S42165-U7a.md`): Correct. Potential argument line by line (box
+  optimality, stock cap, failed-test identity via strict comparison with $C(b_0)$ copies and
+  histogram selector, rounds with $O(\alpha^2)$ remainder, half-reserve feed, final $S\le6<10$).
+  Its Issue 1 (activation hypothesis must hold along subsequences, uniformly in $w$ and the
+  permutation) is met by U7b's verification, whose lower bound $cW^{-4}/(64kN)$ depends only on
+  fixed parameters (file 09, "Assembly"). Remaining: U8.
+- 2026-12-02: U8 (`10-referee-S42165-U8.md`): Correct. Width and compaction: amplification gap
+  $sD/(2h)$, compaction, the packing bound forces $r_*=0$, gap $2^h2^{-C(\log 2h)^2}$;
+  `lem:tag-shorter` checked here. All twelve units Correct. The Sec 2 inputs of Thm 1.2 (Lemma
+  2.3 field comparison, Sec 2.4 limits of spectral spaces) were checked Correct in pull request
+  26, file `auto-S41801-referee-oai26-prices/01-referee-S41563.md`, Secs 3 and 5.
+- 2026-12-02: interface referee launched (fresh context, file 13): coverage of the whole route
+  by the twelve units, and every result one unit assumed matched against the form another unit
+  proved. S42165 becomes `refereed` only if it returns Correct.
+- 2026-12-02: interface referee (`13-referee-S42165-interfaces.md`): Correct. Every route piece
+  from intro.tex to the end of the proof of `thm:flats` is covered; Secs 5-6 are cited only in
+  the completion of Thm 1.1, after the proof of Thm 1.2 ends. All 35 cross-unit inputs match.
+  Three are supplied by checked proofs, not statements (expository): the linear per-map cost of
+  `thm:conversion`, the subsequence reading of `eq:protocol-activation`, the reserved lane
+  coordinates of `thm:compressor`. No closed-wire problem over $\mathbb F_2$. Field route to
+  $\mathbb C$ confirmed. S42165 set to `refereed`. Result: the $c_T$ chain under S41801/S41562
+  no longer rests on an unrefereed input from OAI26.
