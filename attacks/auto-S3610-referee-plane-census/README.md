@@ -30,3 +30,10 @@ script, the log and the statement.
 ## Log
 
 - 2026-12-02 run 7: claim opened.
+- 2026-12-02 run 7: `plane_census_exact.py` run under `run_capped.py --gib 2` (log
+  `plane_census_exact.log`): 60 rays, 710 planes (360/320/30 with 2/3/6 rays, and
+  $\sum\binom r2=1770=\binom{60}2$), exactly 8 non-stabilizer symmetric rank-one rays in the 350
+  planes with at least 3 rays, matched one to one with the eight face-centre states by exact
+  membership tests in $\mathbb Q(i,\sqrt3)$; antipodal face-centre states share a plane (4 planes,
+  each with 3 rays); no degenerate plane; $\mathrm{span}(E_2,O_2)$ holds 2 rays. Every clause of
+  the Statement agrees. Fresh-context referee: `referees.md#01-referee-s3610`.
