@@ -35,4 +35,9 @@ restriction destroys every product superspace) closes the method on S4580.
 
 ## Log
 
-- 2026-12-02 run 17: claimed. Reformulation written above; next, the Gram-change formula (note 01).
+- 2026-12-02 run 17: claimed (draft PR 108). `01-restriction-formula.md`: Lemma 1, the exact Gram change under
+  restriction is a sum over dual codewords $D_2\subseteq T\subseteq D$, so restriction is exact on pairs whose differing
+  forms are independent. `02-where-restriction-must-fail.md`: by the peak bound, any class theorem from lift-restrict
+  gives exponential full-support rank for deltas in that class, so the failure must sit on dependent forms.
+  Proposed class: $k$-wise independent lifts. Next (run 18): test on the $2^{\lceil\ell/2\rceil}$ delta construction, the
+  compressed chain and S4541, then try to prove the class bound.
