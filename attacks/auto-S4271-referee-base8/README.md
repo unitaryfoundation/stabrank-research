@@ -32,4 +32,16 @@ S4580 -> S39565 -> S41800). This is ledger maintenance; it does not move S41800 
 
 ## Log
 
-- 2026-12-02 run 5: claimed. PR 27 merged.
+- 2026-12-02 run 5: claimed (PR 41). PR 27 merged. Fresh referee started (file 01).
+- Users of S4271, first pass (from the cards' own text): S2384 uses clause 2, $(4^q-1)/3$,
+  explicitly. S4394(A) reruns "the induction of S4271 with $D+4b$", so it has the same issue if
+  base 8 is right, and S40484 and S40642 use S4394. S2385 uses "clauses kept in S4271".
+  The others (S2383, S3442, S40642, S40644, S40645, S40648, S40650, S40760, S40888) need a
+  closer read to see which clause they use and whether they use it only through the definition of
+  $\Lambda_{\mathrm{fs}}$ (S40484 cites S4271 only for $\Lambda_{\mathrm{fs}}(|0^w\rangle)\ge2^{w/2}$).
+- Referee 01: Correct, all three clauses as written. The base-8 flag dropped the averaging
+  identity $\mathbb E_{g\in H_{\mathcal C}}\|Q_gv\|^2=\frac12\|(I-P)v\|^2$ (from $\mathbb E_gQ_g=(I-P)/2$):
+  $2\cdot2^{(a+1)/2}\sqrt b\cdot2^{-1/2}\|(I-P)v\|=2^{a/2}\sqrt{4b}\|(I-P)v\|$. I checked this step
+  myself. Recorded: second referee on S4271, flag withdrawn; correction notes on S42129 and
+  S41001. The users of S4271 (including S2384 and S4394(A)) need no change. Claim complete;
+  no new cards.
