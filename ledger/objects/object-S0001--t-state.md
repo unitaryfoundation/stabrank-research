@@ -117,8 +117,8 @@ The 112 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] **refereed** Sharp span capture would give an exact exponent of at least 0.2284 (theorem)
 - [[S41819-SA-T-holds-for-all-2D-spans-and-all-n-le-6|S41819]] **refereed** Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n <= 6 (theorem)
 - [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem)
-- [[S42040-code-capture-of-T-powers-is-at-most-F-to-the-codimension|S42040]] **refereed** code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp) (theorem)
-- [[S42042-SA-T-for-3-dimensional-spans-except-spread-triples|S42042]] **refereed** SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64 (theorem)
+- [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem)
+- [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **refereed** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem)
 
 ## Deprecated: withdrawn statements (5)
 
