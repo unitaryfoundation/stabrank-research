@@ -3,14 +3,14 @@ id: S42043
 aliases: [S42043]
 kind: theorem
 title: SA_T for spans of product stabilizer states whose letters at each qubit form a singleton, the top pair, the bottom pair or an orthogonal pair
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-product-spans
 uses: [S0001, S0040]
 related: [S41673, S41670, S41819, S42044]
 proofs: [attacks/auto-S41673-product-spans/01-product-spans.md]
-referees: []
+referees: [attacks/auto-S41673-product-spans/02-referee-S42043.md]
 superseded_by:
 tags: [T-state, capture, approximate-rank, sparsification, product-states]
 lean:
@@ -39,3 +39,4 @@ Does not move [[S41800]] or [[S41810]]: product spans are far from the entangled
 ## History
 
 - 2026-12-02 created by agent A (claim PR #29, ids S42043-S42079).
+- 2026-12-02 refereed Correct by a fresh-context referee (`attacks/auto-S41673-product-spans/02-referee-S42043.md`). Remarks: the Clifford coordinates are not needed for this card (they serve S42044); $p_j=1$ would also be valid for $\{|0\rangle,|1\rangle\}$, but the stated $p_j=1-2^{-1/2}$ is stronger.

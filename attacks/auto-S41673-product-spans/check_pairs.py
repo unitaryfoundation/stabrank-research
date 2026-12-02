@@ -1,7 +1,8 @@
 """Checks for S42043/S42044 (omega-frame letters c_a, kappa = 3 - 2 sqrt 2, xi = 1 + kappa).
 
 (i)  For each pair {a,b} of the six one-qubit stabilizer letters: is there q in [0, xi] with
-     K1 - q J - (xi - q) I >= 0, K1(a,b) = 1 + conj(c_a) c_b ?  (grid over q, plus exact test)
+     K1 - q J - (xi - q) I >= 0, K1(a,b) = 1 + conj(c_a) c_b ?  (grid over q only; borderline
+     cases print -0.0000, the exact q is in the proof file)
 (ii) Two-word span {u^m, u'^m} with c_u = sqrt(k), c_u' = i sqrt(k) (both fidelity F):
      ratio cap / (2 F^m) for m = 1..30, closed form and direct Gram solve.
 """
@@ -12,7 +13,7 @@ k = 3 - 2 * np.sqrt(2)
 xi = 1 + k
 F = 1 / xi
 # omega-frame letters; original-frame names in brackets (T = (|0> + e^{i pi/4}|1>)/sqrt 2)
-L = {"top+ [+]": np.sqrt(k), "top- [+i]": -np.sqrt(k), "mid+ [0]": 1j, "mid- [1]": -1j,
+L = {"top+ [+]": np.sqrt(k), "top- [+i]": -np.sqrt(k), "mid+ [1]": 1j, "mid- [0]": -1j,
      "bot+ [-i]": 1 / np.sqrt(k), "bot- [-]": -1 / np.sqrt(k)}
 
 

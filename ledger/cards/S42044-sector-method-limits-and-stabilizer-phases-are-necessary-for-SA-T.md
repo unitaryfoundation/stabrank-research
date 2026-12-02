@@ -3,14 +3,14 @@ id: S42044
 aliases: [S42044]
 kind: theorem
 title: barrier - one-qubit sector certificates exist only for five letter pairs, and SA fails for product dictionaries of non-stabilizer letters of fidelity F, so a proof of SA_T must use stabilizer phases
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-product-spans
 uses: [S0001, S0040]
 related: [S41673, S41670, S41819, S42043]
 proofs: [attacks/auto-S41673-product-spans/01-product-spans.md]
-referees: []
+referees: [attacks/auto-S41673-product-spans/03-referee-S42044.md]
 superseded_by:
 tags: [T-state, capture, approximate-rank, sparsification, product-states, barrier]
 lean:
@@ -43,3 +43,4 @@ Does not move [[S41800]] or [[S41810]]. It is a barrier for methods on [[S41673]
 ## History
 
 - 2026-12-02 created by agent A (claim PR #29, ids S42043-S42079).
+- 2026-12-02 refereed Correct by a fresh-context referee (`attacks/auto-S41673-product-spans/03-referee-S42044.md`), all values recomputed by hand; the referee confirms $8\le m\le27$ is the exact first run with ratio above $1$ at $\varphi=\pi/2$. Remarks fixed in the script: the two middle-letter labels in `check_pairs.py` were swapped (labels only), and its docstring promised an exact test it does not run.
