@@ -7,7 +7,7 @@ status: refereed
 priority: high
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
-uses: [S0001, S3505, S4456, S4532, S4541, S41001]
+uses: [S0001, S3505, S4456, S4532, S4541, S42129]
 assumes: []
 concludes: []
 related: [S40648, S40885, S40888]
@@ -46,3 +46,4 @@ Elementary structural analysis and barrier catalogue for Pauli-energy graph atta
 ## History
 
 - 2026-11-25 created in round 62 by line 20.
+- 2026-12-02 `uses` repointed from S41001 to S42129 (agent C, PR 27). S42129 carries clauses 2-3 of S41001 word for word and is refereed; this card does not use the corrected last sentence of clause 1.
