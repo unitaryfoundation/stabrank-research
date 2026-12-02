@@ -16,6 +16,7 @@ Let $\mathcal S_{\rm opt}(k)=\sup\{\xi(|v\rangle)/\||v\rangle\|^2:\ n\ge1,\ |v\r
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
+- 2026-12-02 **stalled** `attacks/auto-S39565-dual-witness/README.md`: single-Pauli split with a qubit count, $S(t,n)\le S(t-a_-,n-1)+S(t-a_+,n-1)$, which gives $\gamma<\frac12$ if every node has a Pauli fixing $t^{1-\gamma}$ of the states; the leaves without a heavy Pauli (such as the compressed chain [[S40641]]) need their own extent bound, a statement as hard as [[S4580]]. Side finding: the compressed chain's span has the stabilizer basis $\psi_k=\prod_{j\le k}i^{\ell_j}$ with a Toeplitz Gram bounded below, so its extent is $O(s)$ and its small $\lambda_{\min}$ is a basis artefact.
 - 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: broke the single-step factor-2 barrier (`S39481`/`S39690`/`S39692`) at the 3-cluster level via exact symplectic-quadratic elimination (`S40644`, `S40760`), achieving factor $4^{1/3} \approx 1.587 < 2$ per state on general-position triples, but code-dimension amplification $D^3$ keeps large-$D$ clustering at $\gamma = 1/2$.
 - 2026-11-25 **barrier** `attacks/round62-dicke-beyond-32-25/07-beyond-sqrt-k-and-tau.md`: multi-cluster code-valued elimination is sharply floored at $2^{\lceil m/2 \rceil} \ge (\sqrt{2})^m$ on generic $m$-tuples (`S40761`), capping all multi-cluster code-valued extent recurrences at $\gamma = 1/2$.
 - 2026-11-25 **partial** `attacks/round62-dicke-beyond-32-25/13-noncode-clifford-elimination-and-fid.md`: generalized `S40644` to arbitrary products of $t$ abelian Pauli homomorphisms (`S40882`) and proved the exact $(2d-1)$-cluster symplectic-Choi elimination hierarchy reaching branching factor $2^{d/(2d-1)} \searrow \sqrt{2}$ per state (`S40883`, breaking `S40760`'s $4^{1/3}$ to $8^{1/5} \approx 1.516$ on an explicit 4-qubit graph-state family), while proving the $D^{2d-1}$ amplification bottleneck blocks constant gains in `S4391`/`S4552` (`S40884`).
@@ -45,7 +46,6 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **barrier** `attacks/auto-S41800-literature-watch/05-linear-rank-barrier.md`: tried to port the flattening certificate that gives exponential fixed-error bounds for Gaussian rank (Wei, Wu, Liu, Liu, arXiv:2610.02172); the robust half ports ([[S42000]]: orthonormal images and rank at most $C$ on stabilizer states give $\chi_\delta\ge(1-\delta^2)D/C$), but every linear map into matrices has rank at least $(1+2^{-n})R/2$ on some stabilizer state ([[S42002]], and [[S42001]] for orthogonal unitaries), because stabilizer states are a 2-design, so no linear rank method certifies more than rank $2$. Left open: maps that are not linear in the state. (A linear reduction followed by a flattening is linear, so it is covered.)
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **stalled** `attacks/auto-S41800-literature-watch/08-degree-k-note.md`: flattenings of $\psi^{\otimes k}$, the first rank method not closed by [[S42002]]; the free set becomes the symmetrised products of $k$ stabilizer states, the 2-design average acquires $2^k$ marginals across the copies that scaling does not control, and two candidate degree-2 maps (the rearrangement $[\psi(x)\psi(x\oplus a)]$ and the Pauli expansion of $\psi\psi^\dagger$) have full rank on cross terms between different stabilizer states. No certificate and no barrier.
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **barrier** `attacks/auto-S42005-bilinear-rank-methods/01-barrier.md`: degree-$k$ rank methods, as a possible route after [[S42002]]; applying [[S42002]] one slot at a time gives $R_k<2^kC_k$ for every $k$-linear map ([[S42006]]), so the count $\chi^k\ge R_k/C_k$ certifies at most rank $2$ for every $k$, and maps linear in $\psi\psi^\dagger$ are covered too. Only the symmetric count is left, and it can certify at most about rank $k+1$ ([[S42007]]).
-- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S41583-oai26-price-robustness/01-wte-dictionary.md`: sharpened the tiny-error route of [[S41584]]; with [[S41581]] a square-root rate $\chi_{2^{-Ak}}(T^{\otimes k})\ge2^{C\sqrt k}$ with $C>2\sqrt{2A\log_215}$ (WTE, [[S42080]]) already gives the goal ([[S42081]]), and the converse [[S42082]] shows this is the exact counterpart of polynomial rank at constant error, so the threshold cannot be lowered through [[S41581]]. Known bounds give no positive square-root rate.
 
 ## Chains to the goal and to milestones
 
@@ -53,7 +53,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 Proving it would settle: [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -78,6 +78,7 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] **refereed** reduction - positive answer to S4580 (tau(V) <= 2^(O(s^c)), c < 1/2) implies EXT_c (S39565) (theorem, priority high); assumes [[S4580-Q-tau-subexponential-in-root-s|S4580]]
+- into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
 - out of it: [[S39566-EXT-gamma-implies-superquadratic-chi-T-n|S39566]] **refereed** reduction - EXT_gamma (S39565) gives chi(T^(x)n) >= (n log2(4 - 2 sqrt 2) / C)^(1/gamma), hence the goal S0023 (theorem, priority high); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S0023-Conj-superquadratic|S0023]]
 - out of it: [[S41168-reduction-EXT-gamma-implies-SRE-gamma|S41168]] **refereed** reduction - EXT_gamma (S39565) implies SRE_gamma (S41166) with the same exponent gamma (theorem, priority high); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]]
 - out of it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
@@ -105,6 +106,8 @@ _no live card lists it in `uses`_
 - [[S41280-code-projection-monotonicity-and-qubit-reduction-for-Psi2-and-SRE-gamma|S41280]] **refereed** Stabilizer-code coset-splitting monotonicity for Psi_2 and exact O(s log s) qubit reduction for SRE_gamma (S41166) (theorem, priority high)
 - [[S41400-higher-order-stabilizer-renyi-moments-bell-projector-coset-splitting-and-equivalence|S41400]] **refereed** Higher-order stabilizer Renyi moments Psi_q(|f>) (q >= 1) - 2q-copy Bell projector, m-fold self-dual convolution, Bell-sampling duality, generalized coset-splitting monotonicity, code floor 1/D, qubit reduction, and Renyi equivalence with SRE_gamma (theorem, priority high)
 - [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **proved** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
+- [[S42120-Q-polynomial-rank-extent|S42120]] **open** Q - is the optimal rank-extent function polynomial, S_opt(k) <= A k^C (question, priority high)
+- [[S42122-Conj-rank-extent-degree-16|S42122]] **open** Conj - rank-extent of degree 16, xi(v) <= A k^16 ||v||^2 whenever chi(v) <= k (conjecture)
 
 ## Dead ends nearby
 
@@ -119,5 +122,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--extent|extent]] (51), [[object-S0001--sinha-lovitz|sinha-lovitz]] (47)
+- [[object-S0001]] stabilizer rank chi and the T state: 2251 cards; by this card's tags: [[object-S0001--extent|extent]] (55), [[object-S0001--sinha-lovitz|sinha-lovitz]] (48)
 
