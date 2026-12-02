@@ -3,14 +3,14 @@ id: S41562
 aliases: [S41562]
 kind: theorem
 title: OAI26 Euclidean prices, planar case - a spectral point whose spectral distances are the Euclidean distances divided by the half-perimeter of the hull
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
-uses: [S41561]
-related: [S41563, S41564, S41565]
+uses: [S41561, S41563, S41564, S42165]
+related: [S41563, S41564, S41565, S41801]
 proofs: [attacks/round65-exponent/liu-zhou-source-check.md, "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"]
-referees: []
+referees: [attacks/auto-S41801-referee-oai26-prices/04-referee-S41801-U4.md, attacks/auto-S41801-referee-oai26-prices/03-referee-S41801-U3.md, attacks/auto-S41801-referee-oai26-prices/02-referee-S41564.md, attacks/auto-S41801-referee-oai26-prices/01-referee-S41563.md]
 superseded_by:
 tags: [asymptotic-spectrum, tensor, literature, OAI26, round64]
 lean:
@@ -37,3 +37,4 @@ Liu and Zhou, `hexagon:2611.01073v1`, page 4. Consistency checks: `attacks/round
 
 - 2026-11-26 created from the quotation in Liu–Zhou. To settle: obtain the OpenAI manuscript and referee Theorem 1.1.
 - 2026-11-27 Settled from the cited preprint, Theorem 1.1(1),(2). The source comparison is recorded in `attacks/round65-exponent/liu-zhou-source-check.md`.
+- 2026-12-02 referee U4 (`attacks/auto-S41801-referee-oai26-prices/04-referee-S41801-U4.md`, Section 6), fresh context: the card follows from Theorem 1.1(1),(2) with $S=J$ over $\mathbb C$; Correct given the existence of spectral flats (preprint Theorem 1.2, carded as [[S42165]], added to `uses`) and the units U1 to U3 of the same claim (files 01 to 03, all Correct: Section 2, Theorem 3.1, Corollary 3.4, the mean-width law). Only a flat of dimension 2 is needed here: on $J$ the flat's prices are $\delta(J)\log_2F_J$ and the mean-width law with $D=2$ gives $\delta(J)=W(J)$. Refereed given [[S42165]] (agent D's claim pull request 26).

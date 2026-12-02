@@ -3,14 +3,14 @@ id: S41563
 aliases: [S41563]
 kind: theorem
 title: OAI26 exact extension - a spectral point extends by one party whose weighted distances to the old parties equal the best exponent of the point on weighted formats
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561]
 related: [S41562, S41564, S41565]
 proofs: [attacks/round65-exponent/liu-zhou-source-check.md, "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"]
-referees: []
+referees: [attacks/auto-S41801-referee-oai26-prices/01-referee-S41563.md]
 superseded_by:
 tags: [asymptotic-spectrum, tensor, literature, OAI26, round64]
 lean:
@@ -38,3 +38,4 @@ Liu and Zhou, `hexagon:2611.01073v1`, page 4. Checks: `attacks/round64-spectral-
 
 - 2026-11-26 created from the quotation in Liu–Zhou. To settle: obtain the OpenAI manuscript and referee Theorem 3.1.
 - 2026-11-27 Settled from the cited preprint, Theorem 3.1(2). The source comparison is recorded in `attacks/round65-exponent/liu-zhou-source-check.md`.
+- 2026-12-02 referee U1 (`attacks/auto-S41801-referee-oai26-prices/01-referee-S41563.md`), fresh context, checked the preprint's proof line by line from the LaTeX at commit 3344da5: Section 2 (spectral points, compactness, (2.1)-(2.3), limits), Lemma 2.2 (strict spectral comparison, proved inline and self-contained; also the strict Positivstellensatz of Strassen and Fritz), and Theorem 3.1(1),(2) with both the inequality for every extension and the attainment. Verdict: Correct; the card is exactly the attainment in Theorem 3.1(2) over $\mathbb C$. Lemma 2.3 (field change) is not needed over $\mathbb C$. Refereed (claim pull request 26).
