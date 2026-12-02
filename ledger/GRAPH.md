@@ -3128,11 +3128,6 @@ graph LR
   S42121["S42121 reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) ≥ ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C)"]:::refereed
   S42122["S42122 Conj - rank-extent of degree 16, xi(v) ≤ A k^16 ||v||^2 whenever chi(v) ≤ k"]:::open
   S42123["S42123 reduction - rank-extent of degree 16 (S42122) gives chi(T^n) ≥ 2^(7n/500) for every n, the exact goal S41810"]:::refereed
-  S42160["S42160 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K)"]:::deprecated
-  S42161["S42161 Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states"]:::open
-  S42162["S42162 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014"]:::deprecated
-  S42163["S42163 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)"]:::proved
-  S42164["S42164 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014 (corrected constant)"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33182,50 +33177,6 @@ graph LR
   S41816 -.-> S42123
   S42122 ==> S42123
   S42123 ==> S41810
-  S0001 --> S42160
-  S41561 --> S42160
-  S41567 --> S42160
-  S41801 --> S42160
-  S41805 --> S42160
-  S41821 --> S42160
-  S41822 --> S42160
-  S41810 -.-> S42160
-  S41823 -.-> S42160
-  S42161 -.-> S42160
-  S42162 -.-> S42160
-  S0001 --> S42161
-  S41810 -.-> S42161
-  S41822 -.-> S42161
-  S42160 -.-> S42161
-  S42162 -.-> S42161
-  S42163 -.-> S42161
-  S42164 -.-> S42161
-  S0001 --> S42162
-  S0300 --> S42162
-  S42160 --> S42162
-  S41822 -.-> S42162
-  S42161 ==> S42162
-  S42162 ==> S41810
-  S0001 --> S42163
-  S41561 --> S42163
-  S41567 --> S42163
-  S41801 --> S42163
-  S41805 --> S42163
-  S41806 --> S42163
-  S41821 --> S42163
-  S41810 -.-> S42163
-  S41822 -.-> S42163
-  S41823 -.-> S42163
-  S42160 -.-> S42163
-  S42161 -.-> S42163
-  S42164 -.-> S42163
-  S0001 --> S42164
-  S0300 --> S42164
-  S42163 --> S42164
-  S41822 -.-> S42164
-  S42162 -.-> S42164
-  S42161 ==> S42164
-  S42164 ==> S41810
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
