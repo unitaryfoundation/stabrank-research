@@ -193,10 +193,10 @@ Most-attempted first, from each card's `## Attempts` section; the lines themselv
 - [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] **Conj FID_fs_gamma - every unit vector in the span of s full-support phases has full-support stabilizer fidelity at least 2^(-C s^gamma) for some gamma < 1/2** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 3 attempts, last 2026-11-25: barrier 2, reduced 1
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]] **Improve the explicit lower bound on the exact T-rank exponent to 0.014** (question, `attacks/round65-exponent`) — 3 attempts, last 2026-11-28: barrier 1, partial 2
 - [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] **Conj SRE_gamma - every unit vector of stabilizer rank at most s obeys the degree-4 Bell-projector / Gowers-U3 bound Psi_2(|f>) >= 2^(-C s^gamma) for some gamma < 1/2** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 2 attempts, last 2026-11-25: barrier 1, partial 1
+- [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)** (question, `attacks/round64-spectral-point`) — 2 attempts, last 2026-12-02: partial 2
 - [[S0046-Conj-robust-D5-superquadratic|S0046]] **robust chi_delta(D^n_5) >= n^(2+eps), i.e. capture exponent a < 5/2** (conjecture, `attacks/round23-capture`) — 1 attempts, last 2026-11-25: partial 1
 - [[S40888-Conj-FID-lin-gamma-linear-shift-fidelity-exponent-below-half|S40888]] **Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma < 1/2) with some linear shift chi_d phi_j of one of the s generators** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 1 attempts, last 2026-11-25: partial 1
 - [[S41207-Conj-MVPR-delta-approximate-rank-mod-r-point-rank-in-r-gg-d-regime|S41207]] **Conj MVPR_delta(alpha) - approximate-rank mod-r vector-valued point-rank above 4/3 in the r >> d, L_Psi << d regime** (conjecture, `attacks/round62-dicke-beyond-32-25`) — 1 attempts, last 2026-11-25: partial 1
-- [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)** (question, `attacks/round64-spectral-point`) — 1 attempts, last 2026-11-28: partial 1
 
 ## Statements without a proof (the `sorry` list)
 
@@ -284,9 +284,6 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S41807-rate-from-a-weighted-swap-code|S41807]] **Exact T-rank exponent from the weighted enumerator of a divisible code** (theorem, `attacks/round65-exponent`) — declared proved
 - [[S41808-reed-muller-weighted-moment|S41808]] **A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits** (computation, `attacks/round65-exponent`) — declared proved
 - [[S41809-explicit-exponent-from-partial-swaps|S41809]] **Partial swaps give exact T-rank exponent at least 312059745/23309949007** (theorem, `attacks/round65-exponent`) — declared proved
-- [[S42040-code-capture-of-T-powers-is-at-most-F-to-the-codimension|S42040]] **code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)** (theorem, `attacks/auto-S41673-three-dim-spans`) — declared proved
-- [[S42041-SA-T-holds-for-spans-that-fill-xi-to-the-D-of-their-code|S42041]] **SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code** (theorem, `attacks/auto-S41673-three-dim-spans`) — declared proved
-- [[S42042-SA-T-for-3-dimensional-spans-except-spread-triples|S42042]] **SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64** (theorem, `attacks/auto-S41673-three-dim-spans`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 

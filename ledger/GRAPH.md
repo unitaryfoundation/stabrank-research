@@ -3124,9 +3124,9 @@ graph LR
   S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::deprecated
   S42006["S42006 barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k ‹ 2^k C_k and the count chi^k ≥ R_k / C_k certifies at most rank 2"]:::refereed
   S42007["S42007 Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k"]:::open
-  S42040["S42040 code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)"]:::proved
-  S42041["S42041 SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code"]:::proved
-  S42042["S42042 SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64"]:::proved
+  S42040["S42040 code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)"]:::refereed
+  S42041["S42041 SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code"]:::refereed
+  S42042["S42042 SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004

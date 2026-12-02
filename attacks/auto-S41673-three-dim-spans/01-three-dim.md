@@ -30,9 +30,9 @@ because $G_Z$ contributes $0$ and $G_X,G_Y$ carry one extra factor $\rho$. By in
 
 (The mixed case is the argument of Theorem 1.1 in `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`, applied to groups of any rank.)
 
-**Corollary C1.** If $W$ is spanned by stabilizer states and $2^{D(W)}$ is the dimension of the smallest stabilizer code containing $W$ (the code of the signed intersection of the groups of a spanning set), then $\mathrm{cap}_W(T^{\otimes n})\le\xi^{D(W)}F^n$. So SA_T holds for $W$ whenever $\dim W\ge\xi^{D(W)}$, i.e. $D(W)\le\log_\xi\dim W\approx4.42\log_2\dim W$.
+**Corollary C1.** If $W$ is spanned by stabilizer states and $2^{D(W)}$ is the dimension of the smallest stabilizer code containing $W$ (the code of the signed intersection of the groups of a spanning set), then $\mathrm{cap}_W(T^{\otimes n})\le\xi^{D(W)}F^n$. So SA_T holds for $W$ whenever $\dim W\ge\xi^{D(W)}$, i.e. $D(W)\le\log_\xi\dim W\approx4.38\log_2\dim W$.
 
-For $\dim W=3$: $\xi^6=2.584<3<\xi^7=3.027$, so every 3-dimensional span with $D(W)\le6$ satisfies SA_T. (Lemma A, $\frac{N+1}2$, is weaker for $D\ge3$ and is kept only as a remark.)
+For $\dim W=3$: $\xi^6=2.5859<3<\xi^7=3.0296$, so every 3-dimensional span with $D(W)\le6$ satisfies SA_T. (Lemma A, $\frac{N+1}2$, is weaker for $D\ge3$ and is kept only as a remark.)
 
 ## Lemma B (projection onto a code)
 
@@ -48,7 +48,7 @@ Claim. Then $\mathrm{cap}_W(T^{\otimes n})<3F^n$.
 
 Proof. $W$ is spanned by stabilizer states and $\dim W=3>\dim C$, so some stabilizer state $s\in W$ is not in $C$, and $W=C+\mathrm{span}(s)$. By Lemma B, $P_Cs=\mu s'$ with $s'$ a stabilizer state of $C$. As $C$ is a one-qubit code, it contains a stabilizer state $s''\perp s'$. Then $\langle s''|s\rangle=\langle s''|P_Cs\rangle=\mu\langle s''|s'\rangle=0$, so
 $$W=\mathrm{span}(s'')\ \oplus\ \mathrm{span}(s',s)\qquad\text{(orthogonal sum)},$$
-and $s',s$ are independent ($s\notin C$). Capture is additive over orthogonal sums, so by [[S41819]] (part 1: every two-dimensional stabilizer span captures strictly less than $2F^n$, and $f\le F^n$),
+and $s',s$ are independent ($s\notin C$). Capture is additive over orthogonal sums, so by [[S41819]] ($f\le F^n$; and every two-dimensional stabilizer span captures strictly less than $2F^n$, Theorem 1.2 of its proof `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`; the card's Statement only says $\le$),
 $$\mathrm{cap}_W=f(s'')+\mathrm{cap}_{\mathrm{span}(s',s)}<F^n+2F^n.\qquad\square$$
 
 ## Case II: $D(W)\le6$

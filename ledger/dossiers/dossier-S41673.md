@@ -18,6 +18,7 @@ for every $n\ge1$ and every subspace $W$ of the $n$-qubit space that is spanned 
 
 Methods already tried on this card that did not settle it. Read the notes before taking the same route.
 
+- 2026-12-02 **partial** `attacks/auto-S41673-three-dim-spans/01-three-dim.md`: code capture $\|P_CT^{\otimes n}\|^2\le F^{n-D}$ ([[S42040]]) settles every span with $\dim W\ge\xi^{D(W)}$ ([[S42041]]), and orthogonal splitting settles 3-dimensional spans with a distance-1 pair ([[S42042]]); open 3-dimensional case: no common stabilizer beyond rank $n-7$ and no distance-1 pair. The perturbative bound around the closest pair fails because the 2-dimensional bounds of [[S41819]] without top states are not sharp; Gram conditioning alone fails (smallest Gram eigenvalue 0.124 for 3-qubit triples).
 - 2026-11-28 **partial** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: exact top-2 stabilizer fidelities of $|T\rangle^{\otimes n}$ settle all 2-dimensional stabilizer spans for every $n\ge 1$ and all stabilizer spans at $n\le 6$ ([[S41819]]); first remaining open case is $(n, \dim W) = (7, 3)$.
 
 ### On cards one reduction away
@@ -76,9 +77,9 @@ _no live card lists it in `uses`_
 - [[S2305-uniform-span-capture-and-robust-rank-fidelity-bound|S2305]] **refereed** uniform stabilizer-span capture cap_k(phi) <= S(k) F_S(phi), resolution of the MT rank-fidelity conjecture, and Omega(n^2 / log n) approximate rank for magic-state powers (theorem, priority high)
 - [[S41819-SA-T-holds-for-all-2D-spans-and-all-n-le-6|S41819]] **refereed** Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n <= 6 (theorem)
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
-- [[S42040-code-capture-of-T-powers-is-at-most-F-to-the-codimension|S42040]] **proved** code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp) (theorem)
-- [[S42041-SA-T-holds-for-spans-that-fill-xi-to-the-D-of-their-code|S42041]] **proved** SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code (theorem)
-- [[S42042-SA-T-for-3-dimensional-spans-except-spread-triples|S42042]] **proved** SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64 (theorem)
+- [[S42040-code-capture-of-T-powers-is-at-most-F-to-the-codimension|S42040]] **refereed** code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp) (theorem)
+- [[S42041-SA-T-holds-for-spans-that-fill-xi-to-the-D-of-their-code|S42041]] **refereed** SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code (theorem)
+- [[S42042-SA-T-for-3-dimensional-spans-except-spread-triples|S42042]] **refereed** SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64 (theorem)
 
 ## Dead ends nearby
 

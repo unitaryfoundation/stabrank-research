@@ -3,14 +3,14 @@ id: S42041
 aliases: [S42041]
 kind: theorem
 title: SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-three-dim-spans
 uses: [S0040, S42040]
 related: [S41673, S41819, S41671]
 proofs: [attacks/auto-S41673-three-dim-spans/01-three-dim.md]
-referees: []
+referees: [attacks/auto-S41673-three-dim-spans/03-referee-S42041.md]
 superseded_by:
 tags: [T-state, capture, approximate-rank, sparsification]
 lean:
@@ -27,7 +27,7 @@ In particular $\mathrm{cap}_W(T^{\otimes n})\le F^n\dim W$ whenever $\dim W\ge\x
 
 The code $C(G_0)$ contains every $s_i$, hence $W$, and it is the smallest stabilizer code containing $W$ (a code containing every $s_i$ has its group inside every $G(s_i)$). Capture is monotone in the subspace, so [[S42040]] gives the bound. The statement answers the subadditive-capture question [[S41673]] positively for every span that fills at least a $\xi^{-D}$ fraction of the dimension count of its code, for instance every 3-dimensional span whose states share a code of dimension at most $2^6$ ($\xi^6\approx2.58$). A counterexample to [[S41673]] must therefore be exponentially sparse in its smallest code: $\dim W<\xi^{D}=2^{0.2284D}$.
 
-Does not move [[S41800]] or [[S41810]]: through [[S41671]] they need SA_T (or a weaker form) for spans of dimension $n^{2+\epsilon}$ in codes of any size, and this card only covers spans with $D\le4.42\log_2\dim W$.
+Does not move [[S41800]] or [[S41810]]: through [[S41671]] they need SA_T (or a weaker form) for spans of dimension $n^{2+\epsilon}$ in codes of any size, and this card only covers spans with $D\le4.38\log_2\dim W$.
 
 ## Evidence
 
@@ -36,3 +36,4 @@ Does not move [[S41800]] or [[S41810]]: through [[S41671]] they need SA_T (or a 
 ## History
 
 - 2026-12-02 created by agent A (claim PR #16, ids S42040-S42079).
+- 2026-12-02 refereed Correct (`attacks/auto-S41673-three-dim-spans/03-referee-S42041.md`); the constant in the Description corrected from 4.42 to 4.38 as the referee noted.

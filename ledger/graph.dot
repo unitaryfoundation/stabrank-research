@@ -3118,9 +3118,9 @@ digraph ledger {
   S42005 [label="S42005\nQ - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states", fillcolor="#f5b7b1", color="#b71c1c"];
   S42006 [label="S42006\nbarrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2", fillcolor="#b7e4b7", color="#2e7d32"];
   S42007 [label="S42007\nQ - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k", fillcolor="#ffffff", color="#616161"];
-  S42040 [label="S42040\ncode capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)", fillcolor="#bcd8f5", color="#1565c0"];
-  S42041 [label="S42041\nSA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code", fillcolor="#bcd8f5", color="#1565c0"];
-  S42042 [label="S42042\nSA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64", fillcolor="#bcd8f5", color="#1565c0"];
+  S42040 [label="S42040\ncode capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)", fillcolor="#b7e4b7", color="#2e7d32"];
+  S42041 [label="S42041\nSA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code", fillcolor="#b7e4b7", color="#2e7d32"];
+  S42042 [label="S42042\nSA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64", fillcolor="#b7e4b7", color="#2e7d32"];
   S0001 -> S0002;
   S0001 -> S0003;
   S0001 -> S0004;

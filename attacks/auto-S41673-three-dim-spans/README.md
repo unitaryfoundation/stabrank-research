@@ -49,3 +49,10 @@ Hypothesis on the goals: neither step moves S41800 or S41810 unless a counterexa
   - (code bound) if $W\subseteq C$, a stabilizer code of dimension $N$, then $\mathrm{cap}_W\le\mathrm{cap}_C\le\frac{N+1}2F^n$: the stabilizer states of $C$ form a 2-design of $C$, so $\mathbb E f^2/\mathbb E f=2\,\mathrm{cap}_C/(N+1)$, and $f\le F^n$. This settles every 3-dimensional span whose three states share a code of dimension 4 ($\frac52F^n$).
   - (projection) the projection of a stabilizer state onto a stabilizer code is $\mu$ times a stabilizer state of the code, $\mu^2\in\{0\}\cup\{2^{-j}\}$.
   - (phase-blind Gram bound) $\mathrm{cap}\le a^T(I-|E|)^{-1}a$, $a_i=\sqrt{f_i}$, when $\|\,|E|\,\|<1$.
+- Result of run 1 (cards S42040-S42042, proofs in `01-three-dim.md`):
+  - S42040 code capture: $\|P_CT^{\otimes n}\|^2\le F^{n-D}$ for every stabilizer code of dimension $2^D$, sharp. Induction on the rank as in S41819's Theorem 1.1.
+  - S42041: SA_T holds for every span with $\dim W\ge\xi^{D(W)}$.
+  - S42042: 3-dimensional spans with a distance-1 pair (orthogonal splitting) or with $D(W)\le6$. Open 3-dimensional case: $D(W)\ge7$, no distance-1 pair (so $n\ge7$; at $n=7$ the three groups meet trivially).
+  - Phase-blind and Gram-conditioning routes for the open case fail (`triples.py 3`: smallest Gram eigenvalue 0.124 already at $D=3$); the bottleneck is the sharpness of the 2-dimensional bounds of S41819 without top states. See Case III in `01-three-dim.md`.
+- Literature searched (2026-12-02): approximate stabilizer rank lower bounds versus extent and sparsification (Mehraban-Tahmasbi 2305.10277, arXiv 2503.04101, Sinha-Lovitz 2610.06819, 2610.03658); stabilizer-code projections of magic states (Rall's signed weight enumerators come closest). Nothing states SA_T or the code-capture bound.
+- Referees for S42040 and for S42041-S42042 started.

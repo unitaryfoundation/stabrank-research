@@ -3,14 +3,14 @@ id: S42040
 aliases: [S42040]
 kind: theorem
 title: code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-three-dim-spans
 uses: [S0001, S0040]
 related: [S41673, S41819, S41670]
 proofs: [attacks/auto-S41673-three-dim-spans/01-three-dim.md]
-referees: []
+referees: [attacks/auto-S41673-three-dim-spans/02-referee-S42040.md]
 superseded_by:
 tags: [T-state, capture, approximate-rank, sparsification]
 lean:
@@ -40,3 +40,4 @@ Literature: a short search (approximate stabilizer rank and extent; stabilizer-c
 ## History
 
 - 2026-12-02 created by agent A (claim PR #16, ids S42040-S42079).
+- 2026-12-02 refereed Correct by a fresh-context referee (`attacks/auto-S41673-three-dim-spans/02-referee-S42040.md`); its minor remarks: the validity of the sign-flipped groups follows from the character with kernel $G_I$, and a mixed qubit forces $r\ge2$.
