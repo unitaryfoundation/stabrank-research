@@ -52,9 +52,9 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 - to the goal, 1 hop: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] (`*`: only through a reduction that is not proved).
 
-Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S42120-Q-polynomial-rank-extent|S42120]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -80,9 +80,11 @@ _no live card lists it in `uses`_
 
 - into it: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] **refereed** reduction - positive answer to S4580 (tau(V) <= 2^(O(s^c)), c < 1/2) implies EXT_c (S39565) (theorem, priority high); assumes [[S4580-Q-tau-subexponential-in-root-s|S4580]]
 - into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
+- into it: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] **refereed** reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma > (1-eps)/(2-eps) (theorem); assumes [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]]
 - out of it: [[S39566-EXT-gamma-implies-superquadratic-chi-T-n|S39566]] **refereed** reduction - EXT_gamma (S39565) gives chi(T^(x)n) >= (n log2(4 - 2 sqrt 2) / C)^(1/gamma), hence the goal S0023 (theorem, priority high); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S0023-Conj-superquadratic|S0023]]
 - out of it: [[S41168-reduction-EXT-gamma-implies-SRE-gamma|S41168]] **refereed** reduction - EXT_gamma (S39565) implies SRE_gamma (S41166) with the same exponent gamma (theorem, priority high); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]]
 - out of it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- out of it: [[S42127-reduction-EXT-gamma-implies-MESO|S42127]] **refereed** reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma) (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]]
 
 ## Related
 
@@ -108,6 +110,8 @@ _no live card lists it in `uses`_
 - [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **proved** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
 - [[S42120-Q-polynomial-rank-extent|S42120]] **open** Q - is the optimal rank-extent function polynomial, S_opt(k) <= A k^C (question, priority high)
 - [[S42122-Conj-rank-extent-degree-16|S42122]] **open** Conj - rank-extent of degree 16, xi(v) <= A k^16 ||v||^2 whenever chi(v) <= k (conjecture)
+- [[S42124-square-rank-transfer-for-the-rank-extent-function|S42124]] **refereed** square-rank transfer - S_opt(K) <= (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits (theorem, priority high)
+- [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] **open** Conj MESO - n-qubit vectors of stabilizer rank at most n^(2-eps) have extent at most 2^(C n^(1-eps)) (conjecture, priority high)
 - [[S42128-noncode-multi-cluster-elimination-barrier-with-explicit-m4-floors|S42128]] **refereed** Universal non-code multi-cluster elimination barrier with explicit m = 4 floors - Frobenius-extent law, 2^(d_*) floor for stabilizer-preserving or rank-bounded M_alpha, and cost >= 8(1-delta)^2/(1+2^(3-n)) resp. 4(1-delta)^2/(1+2^(2-n)) (corrects S41000) (theorem, priority high)
 
 ## Dead ends nearby
@@ -124,5 +128,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2258 cards; by this card's tags: [[object-S0001--extent|extent]] (56), [[object-S0001--sinha-lovitz|sinha-lovitz]] (48)
+- [[object-S0001]] stabilizer rank chi and the T state: 2267 cards; by this card's tags: [[object-S0001--extent|extent]] (60), [[object-S0001--sinha-lovitz|sinha-lovitz]] (50)
 

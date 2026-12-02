@@ -54,7 +54,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 
 - this card is a final goal
 
-Open cards that would settle it: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
+Open cards that would settle it: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S42120-Q-polynomial-rank-extent|S42120]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] [[S4580-Q-tau-subexponential-in-root-s|S4580]].
 
 ## What it rests on (2 cards in the `uses` cone)
 
@@ -109,5 +109,5 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 177 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2258 cards; by this card's tags: [[object-S0001--t-state|t-state]] (118), [[object-S0001--approximate-rank|approximate-rank]] (49)
+- [[object-S0001]] stabilizer rank chi and the T state: 2267 cards; by this card's tags: [[object-S0001--t-state|t-state]] (123), [[object-S0001--approximate-rank|approximate-rank]] (49)
 
