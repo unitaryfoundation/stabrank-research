@@ -32,13 +32,13 @@ Are there constants $A\ge1$ and $C\ge0$ such that for every $n\ge1$ and every su
 **Evidence for.**
 - The compressed chain [[S40641]] has $\lambda_{\min}<2^{-L}$, yet its span has the in-span stabilizer basis $u_0,\dots,u_L$ with $\lambda_{\min}\ge\frac34$ ([[S42820]]). The list $\Phi^+$ of PR 121 (S43740) behaves the same way.
 - Both lists are not closed: they contain pairs at overlap $2^{-1/2}$ ([[S43821]]).
-- At $n\le4$ and $k\le8$, a heuristic search finds closed lists with $1/\lambda_{\min}$ at most $26.2$ (`attacks/auto-S43460-split-structure/03-closed-search.md`).
+- At $n\le4$ and $k\le8$, a heuristic search finds closed lists with $1/\lambda_{\min}$ at most $26.2$ (`attacks/auto-S43460-split-structure/README.md#03-closed-search`).
 
 **What a counterexample needs.** It needs closed lists with $\lambda_{\min}$ superpolynomially small in $k$, and all pairwise overlaps of such a list are $0$ or at most $2^{-3/2}$ ([[S43821]]). If such a list also has a spread near-null vector, then [[S43460]] on its span must use case (a) through a proper superspace ([[S43820]](3)).
 
 ## Evidence
 
-`attacks/auto-S43460-split-structure/04-in-span-frames.md`.
+`attacks/auto-S43460-split-structure/README.md#04-in-span-frames`; small-$n$ search `attacks/auto-S43460-split-structure/closed_search.py` (note `03-closed-search.md`).
 
 ## History
 

@@ -3,14 +3,14 @@ id: S43821
 aliases: [S43821]
 kind: lemma
 title: the plane of two stabilizer states at overlap 2^(-j/2) contains other stabilizer rays iff j <= 2 - four for j = 1, one for j = 2, none for j >= 3
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S43460-split-structure
 uses: [S0001]
 related: [S43820, S43822, S41819]
-proofs: [attacks/auto-S43460-split-structure/02-pair-closure.md]
-referees: []
+proofs: [attacks/auto-S43460-split-structure/README.md#02-pair-closure]
+referees: [attacks/auto-S43460-split-structure/referees.md#06-referee-s43821]
 superseded_by:
 tags: [conditioning, superspace]
 lean:
@@ -25,7 +25,7 @@ Let $\phi_1,\phi_2$ be stabilizer states on $n$ qubits with $|\langle\phi_1|\phi
 
 ## Description
 
-**Proof** (`attacks/auto-S43460-split-structure/02-pair-closure.md`).
+**Proof** (`attacks/auto-S43460-split-structure/README.md#02-pair-closure`).
 - (1):
   - Map $\phi_1$ to $|0^n\rangle$. The support of the image of $\phi_2$ contains $0$, so it is a linear subspace of size $2^j$.
   - A CNOT circuit moves that subspace to the first $j$ coordinates.
@@ -39,8 +39,13 @@ Let $\phi_1,\phi_2$ be stabilizer states on $n$ qubits with $|\langle\phi_1|\phi
 
 ## Evidence
 
-Proof file above. The searches of `attacks/auto-S43460-split-structure/03-closed-search.md` find 4 extra rays for the best non-closed pair (overlap $2^{-1/2}$) and none for the best closed pair (overlap $2^{-3/2}$), at $n=3,4$.
+Proof file above. The searches of `attacks/auto-S43460-split-structure/README.md#03-closed-search` find 4 extra rays for the best non-closed pair (overlap $2^{-1/2}$) and none for the best closed pair (overlap $2^{-3/2}$), at $n=3,4$.
 
 ## History
 
 - 2026-12-02 proved by agent C (claim S43460, PR 123); awaiting a referee.
+- 2026-12-02 fresh-context referee `06-referee-S43821.md`: Correct.
+  - Checked: the support, CNOT and diagonal steps; the general phase form; the reduction to the first $j$ qubits; and the counts. The counts were checked independently: 6 rays on a qubit for $j=1$, and uniqueness of $Z_1Z_2CZ_{12}|{+}{+}\rangle$ for $j=2$.
+  - Two routine steps that the proof left out are supplied in the report.
+  - Wording added to the proof file: the ranges $a_i\in\mathbb Z_4$ and $b_{il}\in\{0,1\}$, and the reduction to $j$ qubits.
+  - Status set to refereed.
