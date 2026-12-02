@@ -13,7 +13,7 @@ The 114 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S41810-Q-improve-the-exact-T-exponent|S41810]] **open** Improve the explicit lower bound on the exact T-rank exponent to 0.014 (question, priority goal)
 - [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] **open** Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d) (conjecture)
 
-## Proved, not refereed (28)
+## Proved, not refereed (27)
 
 - [[S0005-chi-T2-T3|S0005]] **proved** chi(T^2)=2, chi(T^3)=3 (computation)
 - [[S0013-chi-T7-le-9|S0013]] **proved** chi(T^7) <= 9 (theorem, declared refereed)
@@ -42,9 +42,8 @@ The 114 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S41816-mod2-triorthogonal-punctured-glue-exponent-record|S41816]] **proved** Mod-2 triorthogonal p=9 punctured-glue gives exact T-rank exponent at least 145521018466/10809760770219 (theorem, declared refereed)
 - [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **proved** Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T (theorem, declared refereed)
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **proved** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem, declared refereed)
-- [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] **proved** reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers (theorem)
 
-## Refereed (75)
+## Refereed (76)
 
 - [[S0002-cat-state|S0002]] **refereed** cat_m (even part of T^m, QPG) (definition)
 - [[S0003-unit-rank|S0003]] **refereed** unit rank nu (Pauli-pair rank) (definition)
@@ -121,6 +120,7 @@ The 114 cards of [[object-S0001]] tagged `t-state` (case ignored), by effective 
 - [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem)
 - [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem)
 - [[S42123-reduction-rank-extent-degree-16-gives-c-T-at-least-0.014|S42123]] **refereed** reduction - rank-extent of degree 16 (S42122) gives chi(T^n) >= 2^(7n/500) for every n, the exact goal S41810 (theorem)
+- [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] **refereed** reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers (theorem)
 
 ## Deprecated: withdrawn statements (5)
 

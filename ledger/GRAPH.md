@@ -3128,13 +3128,13 @@ graph LR
   S42121["S42121 reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) ≥ ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C)"]:::refereed
   S42122["S42122 Conj - rank-extent of degree 16, xi(v) ≤ A k^16 ||v||^2 whenever chi(v) ≤ k"]:::open
   S42123["S42123 reduction - rank-extent of degree 16 (S42122) gives chi(T^n) ≥ 2^(7n/500) for every n, the exact goal S41810"]:::refereed
-  S42200["S42200 directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) ≥ k/d"]:::proved
-  S42201["S42201 a nonzero homogeneous sextic vanishes at every n-qubit stabilizer state, for every n (from the 6-copy anti-identity of Gross-Nezami-Walter)"]:::proved
+  S42200["S42200 directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) ≥ k/d"]:::refereed
+  S42201["S42201 a nonzero homogeneous sextic vanishes at every n-qubit stabilizer state, for every n (from the 6-copy anti-identity of Gross-Nezami-Walter)"]:::refereed
   S42202["S42202 Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d)"]:::open
-  S42203["S42203 reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers"]:::proved
-  S42204["S42204 the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) › log |Stab_n|, so it certifies chi ≥ k/d for generic states with k/d up to (1-o(1)) (N-1)/ln|Stab_n|"]:::proved
+  S42203["S42203 reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers"]:::refereed
+  S42204["S42204 the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) › log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n|"]:::refereed
   S42205["S42205 Conj DD' - the least nonzero eigenvalue of the stabilizer fat-point frame sum_s Pi_(s^(d+1) Sym^(k-d-1)) is at least 2^(-c n (d+1)) with c ‹ log2(1/cos^2(pi/8)), at k = n^C, d = k / n^(2+eps)"]:::open
-  S42206["S42206 reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n"]:::proved
+  S42206["S42206 reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004

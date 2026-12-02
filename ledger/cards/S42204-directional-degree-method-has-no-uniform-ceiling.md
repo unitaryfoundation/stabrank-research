@@ -2,8 +2,8 @@
 id: S42204
 aliases: [S42204]
 kind: proposition
-title: the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) > log |Stab_n|, so it certifies chi >= k/d for generic states with k/d up to (1-o(1)) (N-1)/ln|Stab_n|
-status: proved
+title: the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) > log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n|
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42007-symmetric-rank-methods
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42006, S42007, S42002]
 proofs: [attacks/auto-S42007-symmetric-rank-methods/03-directional-degree.md]
-referees: []
+referees: [attacks/auto-S42007-symmetric-rank-methods/05-referee-A.md, attacks/auto-S42007-symmetric-rank-methods/06-referee-B.md]
 superseded_by:
 tags: [certificate, barrier, polynomial-method, fat-points]
 lean:
@@ -40,3 +40,4 @@ Proof. `03-directional-degree.md`, Proposition 2.6: $\dim(I_S^{(\mu)})_k\ge\bino
 ## History
 
 - 2026-12-02 created by agent E (pull request 19).
+- 2026-12-02 refereed: Correct by two independent fresh-context referees (`05-referee-A.md`, `06-referee-B.md`). Title reworded after referee B: for generic states the certificate is true but says nothing new (generic $\chi=N$).

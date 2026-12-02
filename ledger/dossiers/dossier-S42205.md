@@ -20,7 +20,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S42206-reduction-DD-prime-implies-DD|S42206]] (proved) -> [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]; [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] (proved) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 2 hops: [[S42206-reduction-DD-prime-implies-DD|S42206]] (refereed) -> [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]; [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] (`*`: only through a reduction that is not proved).
 
@@ -30,7 +30,7 @@ Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powe
 
 For $\psi\in(\mathbb C^2)^{\otimes n}$, the stabilizer rank $\chi(\psi)$ is the least $r$ such that $\psi=\sum_{i=1}^r c_i\,\phi_i$ with each $\phi_i$ an $n$-qubit stabilizer state and $c_i\in\mathbb C$. The magic state is $|T\rangle=(|0\rangle+e^{i\pi/4}|1\rangle)/\sqrt2$, and $T^{\otimes n}$ abbreviates $|T\rangle^{\otimes n}$.
 
-### [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **proved** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
+### [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **refereed** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
 
 Let $n\ge1$, $N=2^n$, $S$ the set of $n$-qubit stabilizer states, and integers $k>d\ge1$. Let
 $$J_{k,d}=\mathrm{span}\{s^{d+1}\cdot y:\ s\in S,\ y\in\mathrm{Sym}^{k-d-1}(\mathbb C^N)\}\subseteq\mathrm{Sym}^k(\mathbb C^N)\subseteq(\mathbb C^N)^{\otimes k},$$
@@ -48,12 +48,12 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- out of it: [[S42206-reduction-DD-prime-implies-DD|S42206]] **proved** reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n (theorem); assumes [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]]; concludes [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]
+- out of it: [[S42206-reduction-DD-prime-implies-DD|S42206]] **refereed** reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n (theorem); assumes [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]]; concludes [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]
 
 ## Related
 
 - [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] **open** Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d) (conjecture)
-- [[S42206-reduction-DD-prime-implies-DD|S42206]] **proved** reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n (theorem)
+- [[S42206-reduction-DD-prime-implies-DD|S42206]] **refereed** reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n (theorem)
 
 ## Dead ends nearby
 

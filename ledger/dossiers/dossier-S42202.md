@@ -32,7 +32,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 1 hop: [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] (proved) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 1 hop: [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 Proving it would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
@@ -44,7 +44,7 @@ Open cards that would settle it: [[S42205-Conj-DD-prime-spectral-gap-of-the-stab
 
 For $\psi\in(\mathbb C^2)^{\otimes n}$, the stabilizer rank $\chi(\psi)$ is the least $r$ such that $\psi=\sum_{i=1}^r c_i\,\phi_i$ with each $\phi_i$ an $n$-qubit stabilizer state and $c_i\in\mathbb C$. The magic state is $|T\rangle=(|0\rangle+e^{i\pi/4}|1\rangle)/\sqrt2$, and $T^{\otimes n}$ abbreviates $|T\rangle^{\otimes n}$.
 
-### [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **proved** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
+### [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **refereed** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
 
 Let $n\ge1$, $N=2^n$, $S$ the set of $n$-qubit stabilizer states, and integers $k>d\ge1$. Let
 $$J_{k,d}=\mathrm{span}\{s^{d+1}\cdot y:\ s\in S,\ y\in\mathrm{Sym}^{k-d-1}(\mathbb C^N)\}\subseteq\mathrm{Sym}^k(\mathbb C^N)\subseteq(\mathbb C^N)^{\otimes k},$$
@@ -62,15 +62,15 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- into it: [[S42206-reduction-DD-prime-implies-DD|S42206]] **proved** reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n (theorem); assumes [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]]
-- out of it: [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] **proved** reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers (theorem); assumes [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]; concludes [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- into it: [[S42206-reduction-DD-prime-implies-DD|S42206]] **refereed** reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n (theorem); assumes [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]]
+- out of it: [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] **refereed** reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers (theorem); assumes [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]; concludes [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 ## Related
 
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **open** Superquadratic stabilizer rank of T powers at fixed error (conjecture, priority goal)
-- [[S42204-directional-degree-method-has-no-uniform-ceiling|S42204]] **proved** the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) > log |Stab_n|, so it certifies chi >= k/d for generic states with k/d up to (1-o(1)) (N-1)/ln|Stab_n| (proposition)
+- [[S42204-directional-degree-method-has-no-uniform-ceiling|S42204]] **refereed** the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) > log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n| (proposition)
 - [[S42205-Conj-DD-prime-spectral-gap-of-the-stabilizer-fat-point-frame|S42205]] **open** Conj DD' - the least nonzero eigenvalue of the stabilizer fat-point frame sum_s Pi_(s^(d+1) Sym^(k-d-1)) is at least 2^(-c n (d+1)) with c < log2(1/cos^2(pi/8)), at k = n^C, d = k / n^(2+eps) (conjecture)
-- [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **proved** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
+- [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **refereed** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
 
 ## Dead ends nearby
 

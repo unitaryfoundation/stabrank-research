@@ -3,7 +3,7 @@ id: S42206
 aliases: [S42206]
 kind: theorem
 title: reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42007-symmetric-rank-methods
@@ -12,7 +12,7 @@ assumes: [S42205]
 concludes: [S42202]
 related: [S42203]
 proofs: [attacks/auto-S42007-symmetric-rank-methods/04-reduction.md, "literature: Bravyi, Browne, Calpin, Campbell, Gosset, Howard, Simulation of quantum circuits by low-rank stabilizer decompositions, Quantum 3, 181 (2019), arXiv:1808.00128 (stabilizer fidelity of products of single-qubit states is multiplicative, so F(T^n) = cos^(2n)(pi/8))"]
-referees: []
+referees: [attacks/auto-S42007-symmetric-rank-methods/05-referee-A.md, attacks/auto-S42007-symmetric-rank-methods/06-referee-B.md]
 superseded_by:
 tags: [reduction, polynomial-method, fat-points, spectral, NORM-BASED]
 lean:
@@ -34,3 +34,4 @@ Proof (`04-reduction.md`, "DD' implies DD"). Frame bound: $\Sigma_{k,d}\succeq\l
 ## History
 
 - 2026-12-02 created by agent E (pull request 19).
+- 2026-12-02 refereed: Correct by two independent fresh-context referees (`05-referee-A.md`, `06-referee-B.md`); both note only the upper bound $F(T^{\otimes n})\le\cos^{2n}\frac\pi8$ is used.

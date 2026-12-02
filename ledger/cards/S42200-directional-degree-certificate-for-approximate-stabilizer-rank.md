@@ -3,7 +3,7 @@ id: S42200
 aliases: [S42200]
 kind: theorem
 title: directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42007-symmetric-rank-methods
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42006, S42007, S42002, S42201, S42202, S41800]
 proofs: [attacks/auto-S42007-symmetric-rank-methods/04-reduction.md, attacks/auto-S42007-symmetric-rank-methods/03-directional-degree.md]
-referees: []
+referees: [attacks/auto-S42007-symmetric-rank-methods/05-referee-A.md, attacks/auto-S42007-symmetric-rank-methods/06-referee-B.md]
 superseded_by:
 tags: [certificate, approximate-rank, polynomial-method, fat-points, NORM-BASED]
 lean:
@@ -44,3 +44,4 @@ Proof. `04-reduction.md`, Step 1: take $\varphi=P_W\psi$ for a span $W$ of $r<k/
 ## History
 
 - 2026-12-02 created by agent E (pull request 19), from method M3 of `attacks/auto-S42007-symmetric-rank-methods/README.md`. Literature search: see the README; no use of fat points or inverse systems for stabilizer rank found.
+- 2026-12-02 refereed: Correct by two independent fresh-context referees (`05-referee-A.md`, `06-referee-B.md`).

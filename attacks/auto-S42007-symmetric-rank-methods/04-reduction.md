@@ -1,6 +1,6 @@
 # 04. Reduction: Conjecture DD implies S41800
 
-Agent E, 2026-12-02. Replaces the SKETCH in Section 5(b) of `03-directional-degree.md`, with the constants of [[S41581]] read from its card and the monotonicity taken from [[S41577]].
+Agent E, 2026-12-02. (Notation added after refereeing, no change to the mathematics: $\ell'$ below is the constant called $\ell$ in [[S42202]]; $s^\alpha$ and $s^{d+1}\cdot y$ are symmetric products in $\mathrm{Sym}^k$.) Replaces the SKETCH in Section 5(b) of `03-directional-degree.md`, with the constants of [[S41581]] read from its card and the monotonicity taken from [[S41577]].
 
 ## Notation
 

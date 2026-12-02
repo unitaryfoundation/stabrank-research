@@ -3,7 +3,7 @@ id: S42201
 aliases: [S42201]
 kind: proposition
 title: a nonzero homogeneous sextic vanishes at every n-qubit stabilizer state, for every n (from the 6-copy anti-identity of Gross-Nezami-Walter)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42007-symmetric-rank-methods
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42200, S42204]
 proofs: [attacks/auto-S42007-symmetric-rank-methods/03-directional-degree.md, "literature: Gross, Nezami, Walter, Schur-Weyl duality for the Clifford group with applications, arXiv:1712.08628 (anti-identity on six copies, stabilizer testing)"]
-referees: []
+referees: [attacks/auto-S42007-symmetric-rank-methods/05-referee-A.md, attacks/auto-S42007-symmetric-rank-methods/06-referee-B.md]
 superseded_by:
 tags: [polynomial-method, fat-points, stabilizer-testing]
 lean:
@@ -38,3 +38,4 @@ Proof. `03-directional-degree.md`, Proposition 2.3 (self-contained): $O$ is an i
 ## History
 
 - 2026-12-02 created by agent E (pull request 19). Novelty: a corollary of Gross-Nezami-Walter; not claimed as new.
+- 2026-12-02 refereed: Correct by two independent fresh-context referees (`05-referee-A.md`, `06-referee-B.md`), both checking the self-contained proof without relying on GNW.

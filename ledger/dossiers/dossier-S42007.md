@@ -44,8 +44,8 @@ _no live reduction card names it_
 
 - [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **refereed** barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2 (theorem)
 - [[S42002-linear-rank-methods-certify-at-most-stabilizer-rank-two|S42002]] **refereed** barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED) (theorem)
-- [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **proved** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
-- [[S42204-directional-degree-method-has-no-uniform-ceiling|S42204]] **proved** the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) > log |Stab_n|, so it certifies chi >= k/d for generic states with k/d up to (1-o(1)) (N-1)/ln|Stab_n| (proposition)
+- [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **refereed** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
+- [[S42204-directional-degree-method-has-no-uniform-ceiling|S42204]] **refereed** the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) > log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n| (proposition)
 
 ## Dead ends nearby
 

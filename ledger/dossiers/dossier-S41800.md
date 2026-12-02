@@ -75,7 +75,7 @@ _no live card lists it in `uses`_
 - into it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
 - into it: [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] **refereed** reduction - RG (S41575) with any witness gives chi_(delta/2)(T^m) >= rho^floor(m / (A log^4 m)), hence the fixed-error goal S41800 (theorem); assumes [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]]
 - into it: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] **refereed** reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) >= ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C) (theorem); assumes [[S42120-Q-polynomial-rank-extent|S42120]]
-- into it: [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] **proved** reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers (theorem); assumes [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]
+- into it: [[S42203-reduction-DD-implies-fixed-error-superquadratic-rank|S42203]] **refereed** reduction - Conjecture DD (S42202) implies S41800, via the directional-degree certificate and error reduction for T powers (theorem); assumes [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]]
 
 ## Related
 
@@ -92,7 +92,7 @@ _no live card lists it in `uses`_
 - [[S42001-orthogonal-unitary-flattenings-certify-at-most-rank-two|S42001]] **refereed** barrier - a flattening by Hilbert-Schmidt orthogonal unitaries (Paulis included) has rank at least D(N+1)/(N+D) on some stabilizer state, so it certifies at most stabilizer rank 2 (NORM-BASED) (proposition)
 - [[S42002-linear-rank-methods-certify-at-most-stabilizer-rank-two|S42002]] **refereed** barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED) (theorem)
 - [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **refereed** barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2 (theorem)
-- [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **proved** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
+- [[S42200-directional-degree-certificate-for-approximate-stabilizer-rank|S42200]] **refereed** directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) >= k/d (theorem)
 - [[S42202-Conj-DD-T-powers-far-from-the-directional-degree-space|S42202]] **open** Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d) (conjecture)
 
 ## Dead ends nearby
