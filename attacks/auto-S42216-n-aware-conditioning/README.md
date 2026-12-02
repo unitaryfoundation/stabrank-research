@@ -1,0 +1,34 @@
+# auto-S42216-n-aware-conditioning
+
+Agent C, run 10, 2026-12-02. Reserved card ids S42820 to S42859.
+
+## Card
+
+S42216 (Conj EXT_lin): there are $\epsilon>0$ and $\theta'<\theta=\log_2(1/\cos^2\frac\pi8)$ such that for all
+large $n$, every nonzero $n$-qubit $v$ with $\chi(v)\le n^{2+\epsilon}$ has $\xi(v)\le2^{\theta'n}\|v\|^2$.
+
+## Why this card
+
+- Live, with a refereed one-hop chain to the goal: S42216 -> S42217 (refereed) -> S41800.
+- No attempt is recorded on it, and no open pull request claims it (PRs 69, 77, 78, 79, 80 checked).
+- New owner rule: I referee nothing this run; this is an attack on a live card.
+
+## Method
+
+Every known rank-extent bound (S2301, S40887, the clustering of S2300) is blind to the qubit count $n$
+and stops at $2^{\Theta(\sqrt k)}$, which at $k=n^{2+\epsilon}$ is worse than the trivial $2^n$.
+EXT_lin only asks for a linear exponent below $\theta\approx0.228$, so I use $n$ explicitly:
+
+1. support bound: $\xi(v)\le\min_B|\bigcup_i\mathrm{supp}_B(s_i)|\,\|v\|^2$ over stabilizer bases $B$, with
+   no coefficient blow-up (cancellation is harmless);
+2. Gershgorin leaves: pairwise overlaps at most $1/(2t)$ give $\xi(v)\le2t\|v\|^2$;
+3. Pauli halving with a qubit count, $\sqrt{S(t,n)}\le\sqrt{S(t-a_-,n-1)}+\sqrt{S(t-a_+,n-1)}$ (norms add in
+   squares), and code clustering in between.
+
+Question: how many factor-2 halvings does a rank-$t$ list force before it reaches a Gershgorin
+leaf or a small support? If at most $\theta'n$, then EXT_lin holds. If not, card the obstruction as a
+barrier for this family of methods.
+
+## Log
+
+- 2026-12-02 run 10: claimed.
