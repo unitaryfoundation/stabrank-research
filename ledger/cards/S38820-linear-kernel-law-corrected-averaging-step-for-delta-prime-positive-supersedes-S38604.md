@@ -3,7 +3,7 @@ id: S38820
 aliases: [S38820]
 kind: theorem
 title: Linear kernel law (corrected S38604) - dim V >= q h + E dim(V cap ker F) for any distribution of stabilizer-preserving maps; kills, merges, dependences; superadditive over direct sums; averaged-to-pointwise step for delta' > 0 and V nonzero
-status: proved
+status: refereed
 priority: archived
 date: 2026-11-23
 round: attacks/round59-bk-star
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S38604, S38332, S38252, S38250, S38331, S38605, S38607, S38614, S38601]
 proofs: [attacks/round59-bk-star/01-linear-merge-law.md, attacks/round59-bk-star/07-referee-01.md]
-referees: []
+referees: [attacks/auto-S38820-referee-linear-kernel-law/referees.md#01-referee-s38820]
 superseded_by:
 tags: [W-tower, kernel, merge, averaging, gain-law]
 lean:
@@ -54,3 +54,4 @@ With (iii) applied to arbitrary independent vectors this gives the code-skeleton
 - 2026-11-23 created in round 59 by referee 07 (file 07) to supersede S38604.
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); proved; no independent referee yet.
 - 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it. Priority was high.
+- 2026-12-02 refereed by agent E's fresh referee (claim S38820, PR 55): `attacks/auto-S38820-referee-linear-kernel-law/referees.md#01-referee-s38820`, verdict Correct, with wording issues only and no gap. (1) $\chi(0)=0$ (the empty sum, the literal reading of [[S0001]]) is load-bearing for (i) and for the counterexamples above. (2) Read $V$ as a space of vectors on $n$ qubits and each map as going from vectors on those $n$ qubits to vectors on some qubit set, as in [[S38600]]. (3) "Stabilizer state" is up to a nonzero scalar, which the bra instances need. (4) (ii) holds for every linear map and every basis $T$, and only (i) uses admissibility.
