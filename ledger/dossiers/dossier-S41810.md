@@ -23,6 +23,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 ### On cards one reduction away
 
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]: 2026-11-28 **partial** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: exact top-2 stabilizer fidelities of $|T\rangle^{\otimes n}$ settle all 2-dimensional stabilizer spans for every $n\ge 1$ and all stabilizer spans at $n\le 6$ ([[S41819]]); first remaining open case is $(n, \dim W) = (7, 3)$.
+- [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]: 2026-12-02 **partial** `attacks/auto-S41673-three-dim-spans/01-three-dim.md`: code capture $\|P_CT^{\otimes n}\|^2\le F^{n-D}$ ([[S42040]]) settles every span with $\dim W\ge\xi^{D(W)}$ ([[S42041]]), and orthogonal splitting settles 3-dimensional spans with a distance-1 pair ([[S42042]]); open 3-dimensional case: no common stabilizer beyond rank $n-7$ and no distance-1 pair. The perturbative bound around the closest pair fails because the 2-dimensional bounds of [[S41819]] without top states are not sharp; Gram conditioning alone fails (smallest Gram eigenvalue 0.124 for 3-qubit triples).
 
 ## Chains to the goal and to milestones
 
@@ -81,5 +82,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
 - [[object-S0300]] spanning number S(U), S(m); exponents c_T, c_sym, c_psi: 49 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2252 cards; by this card's tags: [[object-S0001--t-state|t-state]] (112)
+- [[object-S0001]] stabilizer rank chi and the T state: 2258 cards; by this card's tags: [[object-S0001--t-state|t-state]] (118)
 
