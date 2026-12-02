@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S42205, S42134, S42206, S42202]
 proofs: [attacks/auto-S42205-bosonic-frame/README.md#01-bosonic-sandwich]
-referees: [attacks/auto-S42205-bosonic-frame/01-referee-S43540.md]
+referees: [attacks/auto-S42205-bosonic-frame/referees.md#01-referee-s43540]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, NORM-BASED]
 lean:
