@@ -65,3 +65,6 @@ triorthogonal completion is cheap (small extra columns), beyond RM(2,7).
   (via $c_T\le0.3963$), far beyond known lower bounds.
 - Next: two fresh referees on S42160/S42162 (running); then attack S42161 (upper bound below 4K, or a
   lower bound on $T$-cost of support shaping that closes the route).
+- 2026-12-02: referees A, B: Gap on the rounded-up constant; restated as S42163/S42164 with
+  $0.02298134$. Referees C, D (files 04, 05): both Correct. Attempts lines added on S41810 and S42161.
+  PR 17 marked ready as `[result]`. Claim closed; S42161 is left for a new claim.

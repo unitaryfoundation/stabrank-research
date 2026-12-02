@@ -25,7 +25,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 ### On cards one reduction away
 
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]: 2026-11-28 **partial** `attacks/round66-exponent-push/19-exact-capture-S41812-and-seed-compression-routes.md`: exact top-2 stabilizer fidelities of $|T\rangle^{\otimes n}$ settle all 2-dimensional stabilizer spans for every $n\ge 1$ and all stabilizer spans at $n\le 6$ ([[S41819]]); first remaining open case is $(n, \dim W) = (7, 3)$.
-- [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]: 2026-12-02 **stalled** `attacks/auto-S41810-triorthogonal-completion/README.md`: Hamming-weight comparators built from AND gadgets cost 4 $T$ states per AND and need multiplicative complexity at least the degree minus one, so they stay near $4K$ (Boyar–Peralta give $K-H(K)$ ANDs for the Hamming weight itself); a rank lower bound cannot close the route, since that would need $\chi\ge2^{0.6505K}$ against $c_T\le0.3963$.
+- [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]: 2026-12-02 **stalled** `attacks/auto-S41810-triorthogonal-completion/README.md`: Hamming-weight comparators built from AND gadgets cost 4 $T$ states per AND and need multiplicative complexity at least the degree minus one, so they need at least about $2K$ and the known comparator uses about $4K$ (Boyar–Peralta give $K-H(K)$ ANDs for the Hamming weight itself); a rank lower bound cannot close the route, since that would need $\chi\ge2^{0.6505K}$ against $c_T\le0.3963$.
 
 ## Chains to the goal and to milestones
 
