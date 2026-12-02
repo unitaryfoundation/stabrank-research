@@ -3,16 +3,16 @@ id: S43981
 aliases: [S43981]
 kind: computation
 title: g_2 (x) g_4 has exactly 3,892 and g_2 (x) g_5 exactly 40 optimal five-term decompositions - the complete lists at (3,5) and (3,6)
-status: proved
+status: refereed
 priority: archived
 date: 2026-12-02
 round: attacks/auto-S0324-gamma45
-uses: [S0001, S0004, S0301, S0318, S0324, S0326, S0373]
+uses: [S0001, S0004, S0301, S0318, S0326, S0373]
 assumes: []
 concludes: []
-related: [S43980, S0321, S0325, S0372]
-proofs: [attacks/auto-S0324-gamma45/02-computation.md, attacks/auto-S0324-gamma45/results/optdec_t6.json, attacks/auto-S0324-gamma45/results/optdec_g25.json]
-referees: []
+related: [S43980, S0324, S0321, S0325, S0372]
+proofs: [attacks/auto-S0324-gamma45/README.md#02-computation, attacks/auto-S0324-gamma45/results/optdec_t6.json, attacks/auto-S0324-gamma45/results/optdec_g25.json]
+referees: [attacks/auto-S0324-gamma45/referees.md#01-referee-s43980]
 superseded_by:
 tags: [W-state, exact-values, computation]
 lean:
@@ -29,8 +29,9 @@ Continues the sequence of complete optimal lists: $2$ at $(3,3)$ ([[S0321]]), $1
 
 ## Evidence
 
-`attacks/auto-S0324-gamma45/results/optdec_t6.json` (the $3{,}892$, with exact coefficients, SHA-256 in `02-computation.md`), `attacks/auto-S0324-gamma45/results/optdec_g25.json` (the $40$), logs `logs/avlift_real.log` and `logs/control_final.log`.
+`attacks/auto-S0324-gamma45/results/optdec_t6.json` (the $3{,}892$, with exact coefficients; SHA-256 in `results/SHA256SUMS-private-proofs-dir` and inside the file), `attacks/auto-S0324-gamma45/results/optdec_g25.json` (the $40$), logs `logs/avlift_real.log` and `logs/control_final.log`.
 
 ## History
 
 - 2026-12-02 created in round `attacks/auto-S0324-gamma45` by vprusso.
+- 2026-12-02 refereed Correct by a fresh-context referee (`attacks/auto-S0324-gamma45/referees.md#01-referee-s43980`), who re-verified both lists exactly with independent code, including the closures under $48$ and $240$ permutations.
