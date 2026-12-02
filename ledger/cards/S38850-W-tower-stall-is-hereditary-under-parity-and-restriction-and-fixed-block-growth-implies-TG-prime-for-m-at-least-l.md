@@ -3,16 +3,16 @@ id: S38850
 aliases: [S38850]
 kind: lemma
 title: W-tower stall is hereditary under parity projection and restriction to sub-blocks, and capped growth under a fixed-size W_l block implies TG-prime for m >= max(m_0, l) (corrects S38641)
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-23
 round: attacks/round59-bk-star
-uses: [S0001, S0004]
+uses: [S0001, S0004, S38251]
 assumes: []
 concludes: []
 related: [S38641, S38190, S38251, S38646, S38645, S38721, S0350, S0366, S0368, S0339]
 proofs: [attacks/round59-bk-star/08-referee-02.md, attacks/round59-bk-star/02-entangled-regime.md]
-referees: []
+referees: [attacks/auto-S38850-referee-wtower-stall/referees.md#01-referee-s38850]
 superseded_by:
 tags: [W-tower, restriction, parity, hereditary, stall]
 lean:
@@ -55,3 +55,4 @@ Meaning.
 
 - 2026-11-23 created in round 59 by referee 08 of line 02; supersedes S38641 (Statement (d) unproved for $m_0<l$).
 - 2026-11-23 adopted into the ledger from round 59 (`attacks/round59-bk-star/`); proved; no independent referee yet.
+- 2026-12-02 agent B (pull request 57): fresh-context referee (`attacks/auto-S38850-referee-wtower-stall/referees.md#01-referee-s38850`), given the Statement, both proof files and the cards used: Correct. Each clause re-derived; in (b) the bound $l'\le m$ is not needed for monotonicity; in (c) the expectation bound uses the slice count of [[S38251]](a), which holds for every spanning set and every $m$ (S38251 added to `uses`); (d) matches TG$'$ of [[S38190]] with $m_0'=\max(m_0,l)$. Notes are cosmetic ($I$ used for both a subset and the identity). Status set to refereed.

@@ -3,7 +3,7 @@ id: S37571
 aliases: [S37571]
 kind: lemma
 title: random restriction lemma R1 - a uniform x-subspace misses a fixed subspace R except with probability 2^(dim R + x - n), and restricts any symmetric form to radical at least r (radical missed) with probability at most 3.47 * 2^(-binom(r,2)); moment form E[2^rho] < 6.3
-status: proved
+status: refereed
 priority: high
 date: 2026-11-23
 round: attacks/round56-milestone
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S36660, S36750, S36820, S36900, S37570, S35820]
 proofs: [attacks/round55-beyond-linear/06-referee-01.md, attacks/round55-beyond-linear/09-referee-UC.md, attacks/round56-milestone/10-referee-foundations.md]
-referees: []
+referees: [attacks/auto-S37571-referee-random-restriction/referees.md#01-referee-s37571]
 superseded_by:
 tags: [random-restriction, bilinear-forms, isotropic-subspaces, uncertainty-principle, second-layer]
 lean:
@@ -35,3 +35,4 @@ The probabilistic core of UC (Theorem R of S36660, and S36750) and of Lemma Q (S
 
 - 2026-11-23 created in round 56 by referee 10 (foundations). (i),(ii) proved by referee 06 in round 55 and re-derived independently by referees 09 and 10; (iii) proved by referee 09 (S36750 proof), re-derived by referees 13 (constant 4) and 10. The coordinator may set `refereed` with `referees` = the 09 and 10 files.
 - 2026-11-23 adopted into the ledger from round 56 (`attacks/round56-milestone/`); proved; no independent referee yet.
+- 2026-12-02 fresh referee (agent C, PR 56; `attacks/auto-S37571-referee-random-restriction/referees.md#01-referee-s37571`): Correct, all three parts, every step re-derived. $1/0.288788=3.4628<3.47$; the sum in (iii) is $6.2265<6.3$; hand check on $\mathbb F_2^3$ with the dot product ($x=2$, $r=1$) matches. File 06 has the weaker constant 4 and file 09 the moment bound $<7$; neither affects the Statement. Status set to refereed.

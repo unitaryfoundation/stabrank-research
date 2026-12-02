@@ -3,7 +3,7 @@ id: S36991
 aliases: [S36991]
 kind: proposition
 title: padding summand form (corrected S36860) - sub-sums of profile-minimal optimal decompositions are profile-minimal optimal; hull, overhang and symmetry moves, with the overhang count for partners meeting the top support
-status: proved
+status: refereed
 priority: archived
 date: 2026-11-22
 round: attacks/round55-beyond-linear
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S36860, S36476, S36822, S36863, S36864, S36990, S36514, S36550]
 proofs: [attacks/round55-beyond-linear/12-padding-adversary.md, attacks/round55-beyond-linear/16-referee-12.md]
-referees: []
+referees: [attacks/auto-S36991-referee-padding-summand/referees.md#01-referee-s36991]
 superseded_by:
 tags: [W-state, product, padding, re-basing, normal-form, second-layer]
 lean:
@@ -36,3 +36,4 @@ Corrected version of S36860, found by the referee of line 12: S36860(d) omits th
 - 2026-11-22 created in round 55 by the referee of line 12, correcting S36860(d).
 - 2026-11-23 adopted into the ledger from round 55 (`attacks/round55-beyond-linear/`); proved; no independent referee yet.
 - 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.
+- 2026-12-02 refereed by agent E's fresh referee (claim S36991, PR 59): `attacks/auto-S36991-referee-padding-summand/referees.md#01-referee-s36991`, verdict Correct, with wording issues only and no gap. (1) In the Description of (d), $F_u=A_u\cap A_t$ (a flat, nonempty under the meeting hypothesis); no hull is involved. (2) The second half of (c) uses (b) for $S=\{t\}\cup P$. (3) (e) needs only the optimality half of (b), and is vacuous for $S=\emptyset$. The report also notes that maximality of $\dim A_t$ and profile-minimality enter (d) only in the equality case.
