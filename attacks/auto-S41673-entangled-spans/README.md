@@ -25,3 +25,27 @@ refutation; if not, find the structure of the best spans and try to prove SA_T f
 class (for example spans of one stabilizer code's cosets).
 
 ## Log
+
+- 2026-12-02 SA_T is trivial when $RF^n\ge1$, so the first non-trivial cases are $R=3$ at
+  $n\ge7$, $R=4$ at $n\ge9$, $R=6$ at $n\ge12$ ($\xi^n$: 3.03, 4.16, 6.69).
+- `span_search.py` (state vectors, Clifford-gate moves): $(n,R)=(7,3)$ best ratio 0.714 (three
+  top products); $(9,4)$ from random stabilizer starts only 0.23 (random walks lose fidelity
+  fast, so this is weak evidence).
+- `block_search.py` (words of $b$-qubit stabilizer letters, all 60 at $b=2$, exact
+  multiplicative Gram): $b=2$, $n=12$, $R=6$: best 0.643, again only top letters. Two top
+  words at distance $d$ give exactly $1/(1+2^{-d/2})$, so the supremum over 2-dimensional
+  spans is 1 and is not attained.
+- Block sector method. `block_sector.py`: with the one-q certificate $k\succeq qJ+(\Xi-q)I$,
+  1465/1653 pairs and 16908/30856 triples of 2-qubit letters pass, but the four top letters
+  fail. With arbitrary partitions (`block_cert.py`, SDP) the four top letters pass with margin 0
+  and no fifth letter can be added. `top_plus_one.py` turns this into an exact test (rows of
+  top letters must vanish, then a partition-semimetric LP): every fifth letter fails by a
+  non-real kernel entry or a triangle inequality (card S42046). The Bell letter
+  $(|00\rangle+i|11\rangle)/\sqrt2$ joins three top letters with an explicit hand certificate
+  (card S42045, `01-block-certificates.md`).
+- Outcome: SA_T for a new class of entangled (Bell-pair block) spans, and a barrier saying
+  block certificates cannot go past the full top set. No violation of SA_T anywhere; every best
+  span found consists of top products. Does not move S41800 or S41810.
+- Not done: a direct search over genuinely entangled spans at $n\ge12$ with good starts
+  (top products plus few-gate entangling moves); the 3-dimensional Case III of
+  `attacks/auto-S41673-three-dim-spans/01-three-dim.md`.
