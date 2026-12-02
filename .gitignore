@@ -45,6 +45,9 @@ attacks/round13-pairs/cpp/nu_exact3
 # generated handoff bundle (regenerate with: uv run python ledger/build.py --handoff ledger/handoff)
 ledger/handoff/
 
+# generated static site (regenerate with: uv run python ledger/build_site.py); its sources are ledger/web/
+ledger/site/
+
 # regenerable binary caches of the Dicke pipelines (dictionaries, decomposition lists)
 attacks/dicke-program/pipelines/data/*.npz
 attacks/dicke-program/pipelines/data/lists5_D72.json
