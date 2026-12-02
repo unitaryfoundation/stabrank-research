@@ -8,7 +8,7 @@ priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-three-dim-spans
 uses: [S0001, S0040, S41819, S42041]
-related: [S41673, S42040]
+related: [S41673, S42040, S4550]
 proofs: [attacks/auto-S41673-three-dim-spans/01-three-dim.md]
 referees: [attacks/auto-S41673-three-dim-spans/04-referee-S42042.md]
 superseded_by:

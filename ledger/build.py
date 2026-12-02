@@ -58,8 +58,11 @@ DFS_BUDGET = 50000      # edge visits per card and endpoint class while collecti
 ID_RE = re.compile(r"^S\d{4,5}$")       # S0001 ... S99999 (round 52 uses five digits)
 EXTERNAL_PREFIXES = ("literature:", "memory:", "user:", "http://", "https://")
 
-# "## Attempts" section: what was tried on a card and did not settle it, one line per method:
+# Attempts: what was tried on a card and did not settle it, one line per method:
 #   - YYYY-MM-DD `file with the notes` **outcome**: the method in a phrase; where it broke
+# A line lives in its own file ledger/attempts/<card id>-<date>-<slug>.md, so that two
+# pull requests recording attempts on one card never edit the same file. Lines written
+# into a card's "## Attempts" section before ATTEMPT_FILES_FROM stay there and are read too.
 # stalled  no proof and no obstruction found
 # reduced  the card was reduced to other open cards (cite the reduction card)
 # barrier  the method provably cannot reach the card (cite the card that says so)
@@ -67,6 +70,9 @@ EXTERNAL_PREFIXES = ("literature:", "memory:", "user:", "http://", "https://")
 ATTEMPT_OUTCOMES = ("stalled", "reduced", "barrier", "partial")
 ATTEMPT_RE = re.compile(r"^- (\d{4}-\d{2}-\d{2}) `([^`]+)` \*\*(\w+)\*\*: (.+)$", re.S)
 ATTEMPTS_SINCE = "2026-11-24"           # attempts are logged from this date; no wholesale backfill
+ATTEMPTS = ROOT / "attempts"
+ATTEMPT_FILE_RE = re.compile(r"^(S\d{4,5})-(\d{4}-\d{2}-\d{2})-[a-z0-9][a-z0-9-]*\.md$")
+ATTEMPT_FILES_FROM = "2026-12-04"       # later attempts belong in ledger/attempts/, not in the card
 
 # lean: field.  Entry grammar:  <verdict>: <Module.decl>[, <Module.decl> ...] [(which part)]
 #   proved   the Statement is the conclusion of the named theorem(s)
@@ -177,6 +183,16 @@ def parse_attempts(body, rel, warnings):
     text = section(body, "Attempts")
     if not text:
         return []
+    out = parse_attempt_lines(text, rel, warnings)
+    for a in out:
+        if a["date"] >= ATTEMPT_FILES_FROM:
+            warnings.append(f"{rel}: attempt of {a['date']} is written in the card; move it to "
+                            f"ledger/attempts/<card id>-{a['date']}-<slug>.md")
+    return out
+
+
+def parse_attempt_lines(text, rel, warnings):
+    """Attempt entries in a piece of text: a card's Attempts section or an attempt file."""
     entries, cur = [], None
     for line in text.splitlines():
         if line.startswith("- "):
@@ -285,6 +301,7 @@ def load_cards():
             tags=as_list(fm.get("tags")), statement=stmt.strip(),
             attempts=parse_attempts(body, rel, warnings),
             assumes=as_list(fm.get("assumes")), concludes=as_list(fm.get("concludes")))
+    load_attempt_files(cards, errors, warnings)
     for c in cards.values():
         check_lean(c, errors, warnings)
         for d in c["uses"] + c["related"]:
@@ -296,6 +313,36 @@ def load_cards():
             errors.append(f"{c['file']}: uses itself")
         check_reduction(c, cards, errors)
     return cards, errors, warnings, sealed
+
+
+def load_attempt_files(cards, errors, warnings):
+    """Add the attempts recorded in ledger/attempts/<card id>-<date>-<slug>.md to their cards.
+    One file per pull request and card, so concurrent pull requests never edit the same file."""
+    if not ATTEMPTS.is_dir():
+        return
+    for p in sorted(ATTEMPTS.glob("*.md")):
+        if p.name == "README.md":
+            continue
+        rel = p.relative_to(REPO).as_posix()
+        m = ATTEMPT_FILE_RE.match(p.name)
+        if not m:
+            errors.append(f"{rel}: bad attempt file name "
+                          "(want '<card id>-YYYY-MM-DD-<slug>.md', slug in lower case)")
+            continue
+        cid = m.group(1)
+        if cid not in cards:
+            errors.append(f"{rel}: attempt file for unknown card {cid}")
+            continue
+        found = parse_attempt_lines(p.read_text(encoding="utf-8"), rel, warnings)
+        if not found:
+            warnings.append(f"{rel}: no attempt line found")
+        have = {(a["date"], a["pointer"], a["outcome"]) for a in cards[cid]["attempts"]}
+        for a in found:
+            if (a["date"], a["pointer"], a["outcome"]) in have:
+                warnings.append(f"{rel}: attempt of {a['date']} is also recorded on the card")
+                continue
+            cards[cid]["attempts"].append(a)
+        cards[cid]["attempts"].sort(key=lambda a: a["date"])
 
 
 def resolve_lean(name):
@@ -740,7 +787,8 @@ def write_frontier(cards, eff, errors, warnings, rows):
         attempted.append(row(c, f"{len(c['attempts'])} attempts, last {last}: "
                                 + ", ".join(f"{k} {v}" for k, v in sorted(tally.items()))))
     block("Attempts recorded on open cards", attempted,
-          "Most-attempted first, from each card's `## Attempts` section; the lines themselves "
+          "Most-attempted first, from `ledger/attempts/` and each card's `## Attempts` section; "
+          "the lines themselves "
           f"are in the card's dossier. Attempts are logged from {ATTEMPTS_SINCE}: an open card "
           "missing here has no reported attempt since then, not necessarily none before.")
 

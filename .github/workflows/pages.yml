@@ -2,15 +2,14 @@
 # One-time setup: repository Settings -> Pages -> Source: "GitHub Actions".
 name: Publish the ledger site
 
+# Cost: this workflow has two jobs, each billed as at least one minute on a
+# private repository, and several merges in a row started several runs. It now
+# runs once a day. To publish at once, start it by hand: Actions -> "Publish
+# the ledger site" -> Run workflow.
+
 on:
-  push:
-    branches: [main]
-    paths:
-      - "ledger/cards/**"
-      - "ledger/web/**"
-      - "ledger/build.py"
-      - "ledger/build_site.py"
-      - ".github/workflows/pages.yml"
+  schedule:
+    - cron: "17 4 * * *"      # daily, 04:17 UTC
   workflow_dispatch:
 
 permissions:

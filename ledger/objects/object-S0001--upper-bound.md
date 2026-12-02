@@ -15,7 +15,7 @@ The 55 cards of [[object-S0001]] tagged `upper-bound` (case ignored), by effecti
 
 - [[S35266-support-constant-sigma-k-and-catalogue|S35266]] **stated** support constants sigma_k - S_k(K)/K converges to sigma_k = sup |supp g|/chi(g) over weight-k vectors, sigma is supermultiplicative, sigma_k >= 1/c*_k, sigma_1 = 2, sigma_2 >= 120/19, sigma_3 >= 15; all known constructions are linear (proposition)
 
-## Proved, not refereed (18)
+## Proved, not refereed (17)
 
 - [[S0013-chi-T7-le-9|S0013]] **proved** chi(T^7) <= 9 (theorem, declared refereed)
 - [[S0014-uniform-lift-recursion|S0014]] **proved** recursion chi(T^(n+4)) <= 3 chi(T^n) (theorem, declared refereed)
@@ -34,9 +34,8 @@ The 55 cards of [[object-S0001]] tagged `upper-bound` (case ignored), by effecti
 - [[S37883-box-decomposition-of-W-cubed-no-heavy-block-pauli|S37883]] **proved** box decomposition - for m = 2n, n coprime to 30, W_m^(x)3 is a sum of (m/2)^3 product stabilizer states in which every Pauli with two X-ones in one block fixes at most m/2 terms (theorem, priority archived)
 - [[S37884-SH-universal-implies-products-not-optimal|S37884]] **proved** reduction - SH(theta) of S37746 with theta > 1 implies chi(W_m^(x)3) < (m/2)^3 for all large m = 2n with n coprime to 30, i.e. product decompositions of W_m^(x)3 are not optimal there (theorem, priority archived)
 - [[S38441-Zq-gon-with-vanishing-vertices-any-A-junks-span-the-centre-chebotarev|S38441]] **proved** Z_q-gons with vertices vanishing off A - the centre psi lies in the span of any |A| nontrivial junks (Chebotarev), so chi(psi) <= sum of any |A| junk ranks; 3-sum-free A has |A| <= (q+1)/3 (lemma, priority archived)
-- [[S41651-binomial-truncation-around-a-stabilizer-state-bounds-the-tiny-radius-rate|S41651]] **proved** stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) > K]^(1/2) of Psi^N is at most sum_(k<=K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness (proposition)
 
-## Refereed (30)
+## Refereed (31)
 
 - [[S0006-QPG-upper-bound|S0006]] **refereed** QPG upper bound chi(T^n) = O(3^(n/4)), alpha <= 0.3963 (theorem)
 - [[S0064-chi-D3-upper-bound|S0064]] **refereed** chi(D^n_3) <= C(n,3)/14 (1+o(1)) (theorem, priority archived)
@@ -68,6 +67,7 @@ The 55 cards of [[object-S0001]] tagged `upper-bound` (case ignored), by effecti
 - [[S38370-code-tree-barrier-every-number-of-registers-exponent-log2-phi|S38370]] **refereed** code-tree barrier for every number of registers - every code tree for psi_1 x ... x psi_k has at least (prod chi(psi_b))^(log2 phi) terms, for all k; exponent log2(3)/2 for k <= 2 and log2(5)/3 for k <= 3; sharp uniformly in k (theorem, priority archived)
 - [[S38371-code-trees-cannot-refute-TG-prime-W-tower-partitioned-and-black-box|S38371]] **refereed** code trees cannot refute TG' - partitioned code trees for W_m^(x)k with >= 3 registers have >= ceil(m/2)^(log2 5) terms; two-register code trees for Psi x W_m have >= (ceil(m/2) chi(Psi))^(log2(3)/2) terms, a gain >= m^0.17 for chi(Psi) < m^3 (theorem, priority archived)
 - [[S38946-zero-sum-free-edge-colourings-give-W-imitators-of-rank-2-to-the-q-plus-1-and-Cayley-colourings-are-capped-at-rank-sqrt-m|S38946]] **refereed** an F_2^q edge colouring of K_m with no zero-sum 5-clique gives a 5-imitator of W_m of stabilizer rank at most 2^(q+1); Cayley colourings of F_2^n need n <= 2q+2, so this family built from them has rank at least sqrt(m) (proposition, priority archived)
+- [[S41651-binomial-truncation-around-a-stabilizer-state-bounds-the-tiny-radius-rate|S41651]] **refereed** stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) > K]^(1/2) of Psi^N is at most sum_(k<=K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness (proposition)
 
 ## Deprecated: withdrawn statements (2)
 
