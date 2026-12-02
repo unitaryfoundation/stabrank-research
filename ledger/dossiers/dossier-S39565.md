@@ -77,11 +77,11 @@ _no live card lists it in `uses`_
 ## Reductions
 
 - into it: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] **refereed** reduction - positive answer to S4580 (tau(V) <= 2^(O(s^c)), c < 1/2) implies EXT_c (S39565) (theorem, priority high); assumes [[S4580-Q-tau-subexponential-in-root-s|S4580]]
-- into it: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] **proved** reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma > (1-eps)/(2-eps) (theorem); assumes [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]]
+- into it: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] **refereed** reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma > (1-eps)/(2-eps) (theorem); assumes [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]]
 - out of it: [[S39566-EXT-gamma-implies-superquadratic-chi-T-n|S39566]] **refereed** reduction - EXT_gamma (S39565) gives chi(T^(x)n) >= (n log2(4 - 2 sqrt 2) / C)^(1/gamma), hence the goal S0023 (theorem, priority high); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S0023-Conj-superquadratic|S0023]]
 - out of it: [[S41168-reduction-EXT-gamma-implies-SRE-gamma|S41168]] **refereed** reduction - EXT_gamma (S39565) implies SRE_gamma (S41166) with the same exponent gamma (theorem, priority high); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]]
 - out of it: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
-- out of it: [[S42127-reduction-EXT-gamma-implies-MESO|S42127]] **proved** reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma) (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]]
+- out of it: [[S42127-reduction-EXT-gamma-implies-MESO|S42127]] **refereed** reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma) (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; concludes [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]]
 
 ## Related
 
@@ -106,7 +106,7 @@ _no live card lists it in `uses`_
 - [[S41280-code-projection-monotonicity-and-qubit-reduction-for-Psi2-and-SRE-gamma|S41280]] **refereed** Stabilizer-code coset-splitting monotonicity for Psi_2 and exact O(s log s) qubit reduction for SRE_gamma (S41166) (theorem, priority high)
 - [[S41400-higher-order-stabilizer-renyi-moments-bell-projector-coset-splitting-and-equivalence|S41400]] **refereed** Higher-order stabilizer Renyi moments Psi_q(|f>) (q >= 1) - 2q-copy Bell projector, m-fold self-dual convolution, Bell-sampling duality, generalized coset-splitting monotonicity, code floor 1/D, qubit reduction, and Renyi equivalence with SRE_gamma (theorem, priority high)
 - [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **proved** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
-- [[S42124-square-rank-transfer-for-the-rank-extent-function|S42124]] **proved** square-rank transfer - S_opt(K) <= (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits (theorem, priority high)
+- [[S42124-square-rank-transfer-for-the-rank-extent-function|S42124]] **refereed** square-rank transfer - S_opt(K) <= (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits (theorem, priority high)
 - [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] **open** Conj MESO - n-qubit vectors of stabilizer rank at most n^(2-eps) have extent at most 2^(C n^(1-eps)) (conjecture, priority high)
 
 ## Dead ends nearby

@@ -11,17 +11,14 @@ The 55 cards of [[object-S0001]] tagged `extent` (case ignored), by effective st
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
 - [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] **open** Conj MESO - n-qubit vectors of stabilizer rank at most n^(2-eps) have extent at most 2^(C n^(1-eps)) (conjecture, priority high)
 
-## Proved, not refereed (7)
+## Proved, not refereed (4)
 
 - [[S40760-exact-3-cluster-symplectic-elimination-breaking-factor-two|S40760]] **proved** Exact 3-cluster symplectic elimination identity breaking the Sinha-Lovitz factor-2 barrier to 4^(1/3) = 2^(2/3) per state (corrected replacement for S40645) (theorem, priority high)
 - [[S41000-universal-noncode-multi-cluster-elimination-barrier-frobenius-extent-and-sqrt-two-floor|S41000]] **proved** Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881) (theorem, priority high)
 - [[S41162-projected-fidelity-extent-sdp-duality-fid-ext-separation-and-qubit-reduction|S41162]] **proved** Projected Fidelity-Extent-SDP duality, exponential separation between projected SDP (FID) and full SDP (EXT) at dim V = 1, and qubit reduction for EXT, FID_fs, and FID_lin (theorem, priority high, declared refereed)
 - [[S41480-Psi2-calibrations-refutation-of-xi-minus-3-and-massive-cancellation-dichotomy-corrected|S41480]] **proved** Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 >= xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403) (theorem, priority high)
-- [[S42124-square-rank-transfer-for-the-rank-extent-function|S42124]] **proved** square-rank transfer - S_opt(K) <= (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits (theorem, priority high)
-- [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] **proved** reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma > (1-eps)/(2-eps) (theorem)
-- [[S42127-reduction-EXT-gamma-implies-MESO|S42127]] **proved** reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma) (theorem)
 
-## Refereed (38)
+## Refereed (41)
 
 - [[S1700-measure-weighted-mass-approximate-degree-law|S1700]] **refereed** measure-weighted mass law - deg_eps(f) = O((L_mu/eps) log(L_mu/eps)) with L_mu = sum |c_i| 2^(-codim A_i / 2) (proposition)
 - [[S1702-mod3-targets-exponential-coefficient-mass|S1702]] **refereed** every decomposition of the MOD_3 targets has coefficient mass L >= L_mu >= delta (sqrt 6 - sqrt 2)^n, exponential in n (proposition, priority high)
@@ -61,6 +58,9 @@ The 55 cards of [[object-S0001]] tagged `extent` (case ignored), by effective st
 - [[S41200-split-extent-error-decomposition-for-mod-r-vector-valued-point-rank|S41200]] **refereed** split extent-error code-merging decomposition for mod-r vector-valued point-rank (NORM-BASED) (theorem, priority high)
 - [[S41201-fidelity-driven-mod-r-vector-valued-point-rank-quadratic-when-L-ge-d|S41201]] **refereed** fidelity-driven mod-r vector-valued point-rank - unconditional full quadratic MVPR(2) when L_Psi >= d for all r >= 0 (NORM-BASED) (theorem, priority high)
 - [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] **refereed** A sub-square-root rank-extent bound implies superquadratic fixed-error T rank (theorem)
+- [[S42124-square-rank-transfer-for-the-rank-extent-function|S42124]] **refereed** square-rank transfer - S_opt(K) <= (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits (theorem, priority high)
+- [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] **refereed** reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma > (1-eps)/(2-eps) (theorem)
+- [[S42127-reduction-EXT-gamma-implies-MESO|S42127]] **refereed** reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma) (theorem)
 
 ## Refuted: do not state these again (2)
 

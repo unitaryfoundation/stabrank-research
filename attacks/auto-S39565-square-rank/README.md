@@ -30,6 +30,9 @@ Link to goals: S39565 implies S41800 (S41811). A proof of MESO would prove S3956
   Literature: no square-rank or few-qubit form of the rank-extent question found in the two
   papers searched in run 1 (2610.06819, 2610.03658); the ledger has only the opposite
   reduction to $O(k\log k)$ qubits (S41162(3a)).
+- run 2: both referees Correct on S42124, S42126, S42127 (files 02, 03); all three refereed.
+  Wording fixes applied (at most $t$ terms; $\gamma\le0$ line; encoding-Clifford citation).
+  S42125 (MESO) stays stated. Neither goal moves: this is a reformulation of S39565.
 
 ## Next: attack MESO directly
 

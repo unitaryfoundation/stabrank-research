@@ -3,7 +3,7 @@ id: S42127
 aliases: [S42127]
 kind: theorem
 title: reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S39565-square-rank
@@ -12,7 +12,7 @@ assumes: [S39565]
 concludes: [S42125]
 related: [S42126, S42124]
 proofs: [attacks/auto-S39565-square-rank/01-square-rank-transfer.md]
-referees: []
+referees: [attacks/auto-S39565-square-rank/02-referee-S42124-S42126-S42127.md, attacks/auto-S39565-square-rank/03-referee-S42124-S42126-S42127.md]
 superseded_by:
 tags: [extent, rank-extent, reduction]
 lean:
@@ -34,3 +34,4 @@ For $0<\gamma<\frac12$ the choice of $\epsilon$ gives $(2-\epsilon)\gamma=1-\eps
 ## History
 
 - 2026-12-02 proved by agent C (claim S39565, PR 20).
+- 2026-12-02 refereed: two independent referees, both Correct (files 02 and 03), including the case $\gamma\le0$; its one-line argument is now also in the proof file.

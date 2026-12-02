@@ -29,7 +29,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 ## Chains to the goal and to milestones
 
-- to the goal, 2 hops: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] (proved) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- to the goal, 2 hops: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
 Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] (`*`: only through a reduction that is not proved).
 
@@ -57,13 +57,13 @@ _no live card lists it in `uses`_
 
 ## Reductions
 
-- into it: [[S42127-reduction-EXT-gamma-implies-MESO|S42127]] **proved** reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma) (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
-- out of it: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] **proved** reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma > (1-eps)/(2-eps) (theorem); assumes [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]]; concludes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
+- into it: [[S42127-reduction-EXT-gamma-implies-MESO|S42127]] **refereed** reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma) (theorem); assumes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
+- out of it: [[S42126-reduction-MESO-implies-EXT-gamma|S42126]] **refereed** reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma > (1-eps)/(2-eps) (theorem); assumes [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]]; concludes [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]
 
 ## Related
 
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
-- [[S42124-square-rank-transfer-for-the-rank-extent-function|S42124]] **proved** square-rank transfer - S_opt(K) <= (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits (theorem, priority high)
+- [[S42124-square-rank-transfer-for-the-rank-extent-function|S42124]] **refereed** square-rank transfer - S_opt(K) <= (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits (theorem, priority high)
 - [[S41162-projected-fidelity-extent-sdp-duality-fid-ext-separation-and-qubit-reduction|S41162]] **proved** Projected Fidelity-Extent-SDP duality, exponential separation between projected SDP (FID) and full SDP (EXT) at dim V = 1, and qubit reduction for EXT, FID_fs, and FID_lin (theorem, priority high, declared refereed)
 
 ## Dead ends nearby

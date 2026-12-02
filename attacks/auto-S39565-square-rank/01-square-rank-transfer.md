@@ -68,7 +68,7 @@ For all integers $K\ge2$ and $2\le r\le K$, with $d=\lfloor(4r-6)\log_2(2K)\rflo
 $$\mathcal S_{\rm opt}(K)\ \le\ (2K+1)\,M(K,d)\,\bigl(2^{\lfloor K/r\rfloor+1}-1\bigr).$$
 
 Proof. Put $B=(2K+1)M(K,d)$. For $0\le t\le K$ let $b_t$ be the supremum of $\xi(w)/\|w\|^2$ over
-$w\ne0$ with a $t$-term stabilizer decomposition ($b_0=0$). We show $b_t\le B(2^{\lfloor t/r\rfloor+1}-1)$
+$w\ne0$ with a stabilizer decomposition of at most $t$ terms ($b_0=0$; so $b_t$ is nondecreasing in $t$). We show $b_t\le B(2^{\lfloor t/r\rfloor+1}-1)$
 by induction on $t$. Take $w$ with a $t$-term decomposition and apply Lemma 3 (with this $K$, $r$).
 Second alternative: $\xi(w)\le2K\,M(r-1,d_2)\|w\|^2\le B\|w\|^2$, since $d_2\le d$ and $r-1\le K$.
 First alternative (only possible if $t\ge r$): a code of dimension $2^{d'}$, $d'\le d$, contains $r$
@@ -103,7 +103,10 @@ Assume $\log_2\mathcal S_{\rm opt}(k)\le Ck^\gamma$ for all $k\ge1$, with $C>0$ 
 $k^\gamma\le k^{\gamma'}$ for $\gamma\le\gamma'$ and $k\ge1$, we may assume $0<\gamma<\frac12$. Put
 $\epsilon=(1-2\gamma)/(1-\gamma)\in(0,1)$; then $(2-\epsilon)\gamma=1-\epsilon$. Every $n$-qubit $u$ with
 $\chi(u)\le n^{2-\epsilon}$ has $\xi(u)\le\mathcal S_{\rm opt}(\lfloor n^{2-\epsilon}\rfloor)\|u\|^2
-\le2^{Cn^{(2-\epsilon)\gamma}}\|u\|^2=2^{Cn^{1-\epsilon}}\|u\|^2$. $\square$
+\le2^{Cn^{(2-\epsilon)\gamma}}\|u\|^2=2^{Cn^{1-\epsilon}}\|u\|^2$.
+If $\gamma\le0$ one gets more directly, for every $\epsilon\in(0,1)$ and the same $C$: $Ck^\gamma\le C\le
+Cn^{1-\epsilon}$ for $k,n\ge1$, so $\xi(u)\le2^{Cn^{1-\epsilon}}\|u\|^2$ (the case is vacuous, since
+$\mathcal S_{\rm opt}$ is unbounded). $\square$
 
 So S39565 and MESO are equivalent, with $\gamma=(1-\epsilon)/(2-\epsilon)$ up to an arbitrarily small loss.
 
