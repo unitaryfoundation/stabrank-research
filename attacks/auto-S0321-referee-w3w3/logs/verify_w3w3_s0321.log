@@ -1,0 +1,32 @@
+start 2026-12-02T15:10:18Z head 15a328ac branch auto/S0321-referee-w3w3
+S0321 independent verification, 2026-12-02T15:10:19Z
+A. projection lemma on six qubits: 8064 signed Paulis with nonzero X part tested, 0 project psi to zero or a stabilizer multiple -> chi(psi) >= 3: True (0.2s)
+   control: the rank-2 vector g_2 (x) |0000> gives 96 hits: True
+B. form 1: identity exact True, terms stabilizer [True, True, True], supports [16, 16, 1]
+B. form 2: identity exact True, terms stabilizer [True, True, True], supports [16, 16, 1]
+   the two term sets are distinct: True (shared rays: 1)
+   control: one sign flipped breaks form 1: True
+C. four-qubit dictionary: 36720 states (formula 36720), distinct 36720, all pass the stabilizer test True (1.6s)
+D. residue pass modulo t: 0 parallel pairs -> chi(t) >= 3: True; t itself is not a stabilizer state: True (0.0s)
+   control: the rank-2 vector g_2 (x) |00> gives 6 parallel pairs: True
+   pivot 0/36720, candidates so far 710, decompositions 0 (0s)
+   pivot 5000/36720, candidates so far 2780244, decompositions 2 (1335s)
+   pivot 10000/36720, candidates so far 5061047, decompositions 2 (2321s)
+   pivot 15000/36720, candidates so far 6795965, decompositions 2 (3056s)
+   pivot 20000/36720, candidates so far 8352344, decompositions 2 (3714s)
+   pivot 25000/36720, candidates so far 8585729, decompositions 2 (3842s)
+   pivot 30000/36720, candidates so far 8652648, decompositions 2 (3889s)
+   pivot 35000/36720, candidates so far 8686397, decompositions 2 (3912s)
+E. three-term decompositions of t: 36720 pivots, 8690402 candidate triples, 8690402 exact solves, 2 decompositions found (3914.3s)
+   terms (15, 20336, 20369) coefficients [-1, 1/2, 1/2] supports [1, 16, 16]
+   terms (15, 20337, 20368) coefficients [1, 1/2, 1/2] supports [1, 16, 16]
+F. decomposition (15, 20336, 20369): options per term [65, 65, 65], patterns 274625, cancelling patterns 1 (nonzero 0) -> every lift is the tensor with |11>: True
+F. decomposition (15, 20337, 20368): options per term [65, 65, 65], patterns 274625, cancelling patterns 1 (nonzero 0) -> every lift is the tensor with |11>: True
+   control: terms (w, w) with coefficients (1, -1) admit 64 nonzero cancelling patterns: True
+   (0.0s)
+G. mapped back through L: the 2 decompositions of t are exactly the two block-identity forms of S0318: True
+summary: A True, B True, C True, D True, E True (count 2), F True, G True
+VERDICT: gamma(3,3) = 3 and W_3 (x) W_3 has exactly two three-term decompositions, the two forms of the block identity (3916.4s)
+[run_capped] done, peak RSS 0.13 GiB, exit 0
+rc=0
+end 2026-12-02T16:15:36Z
