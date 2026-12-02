@@ -1,0 +1,6 @@
+# Cards are merged line by line with both sides kept ("union"), so that two
+# pull requests which each append a line to the same card (an Attempts line,
+# a History line) do not conflict. If two branches change the same frontmatter
+# field, both lines survive the merge and ledger/build.py reports the
+# duplicated field as an error; the ledger workflow then fails the pull request.
+ledger/cards/*.md merge=union

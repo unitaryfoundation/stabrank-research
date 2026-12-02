@@ -113,8 +113,8 @@ def split_inline_list(inner):
 def parse_front(text):
     m = re.match(r"\A---\r?\n(.*?)\r?\n---\r?\n(.*)\Z", text, re.S)
     if not m:
-        return None, text
-    fm, key = {}, None
+        return None, text, []
+    fm, key, dups = {}, None, []
     for line in m.group(1).splitlines():
         if not line.strip() or line.lstrip().startswith("#"):
             continue
@@ -127,6 +127,8 @@ def parse_front(text):
         if not sep:
             continue
         key, v = k.strip(), v.strip()
+        if key in fm and line[0] not in " \t":
+            dups.append(key)        # a union merge keeps both sides' lines
         if v == "":
             fm[key] = []
         elif v.startswith("[") and v.endswith("]"):
@@ -134,7 +136,7 @@ def parse_front(text):
             fm[key] = split_inline_list(inner) if inner else []
         else:
             fm[key] = clean(v)
-    return fm, m.group(2)
+    return fm, m.group(2), dups
 
 
 def as_list(v):
@@ -221,10 +223,16 @@ def load_cards():
     for p in sorted(CARDS.glob("*.md"), key=numeric):
         text = p.read_text(encoding="utf-8")
         rel = p.relative_to(REPO).as_posix()
-        fm, body = parse_front(text)
+        fm, body, dups = parse_front(text)
         if fm is None:
             errors.append(f"{rel}: no YAML frontmatter")
             continue
+        for k in sorted(set(dups)):
+            errors.append(f"{rel}: frontmatter field '{k}' appears more than once "
+                          "(two branches changed it and the merge kept both lines); "
+                          "keep one line")
+        if re.search(r"^(<<<<<<<|>>>>>>>) ", text, re.M):
+            errors.append(f"{rel}: unresolved merge conflict markers")
         for k in REQUIRED:
             if k not in fm:
                 errors.append(f"{rel}: missing field '{k}'")
