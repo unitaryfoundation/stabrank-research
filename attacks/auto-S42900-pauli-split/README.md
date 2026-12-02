@@ -38,6 +38,12 @@ against $\frac12F^{n-1}=\frac\xi2F^n$, a gain of $\xi/2<1$.
   factors. Single-qubit splits alone cannot even reprove $f^*(2)\le2$ (the pair
   $|+\rangle^{\otimes k},|{+i}\rangle^{\otimes k}$ never shrinks), so the next step combines the
   splits with the product dictionary bound S41670 and the fidelity gap of S41819.
+- 2026-12-02 (run 20): one-sided absorptions (a Pauli fixing all but $b$ states, all with the
+  same sign) cost an additive $f^*(b)$ each, but up to $n$ of them are needed and $n$ is not
+  bounded by $d$; the code masses $F^j$ of S4550 on the orthogonal flag pieces only restate S4550.
+  Stalled. `#02-sector-lemma` instead extends the sector proof of S41670 from the
+  $\{|+\rangle,|{+i}\rangle\}$ dictionary to every subspace: capture is controlled by a
+  Euclidean capture $g_U$ in dictionary coordinates, averaged over a random qubit set $U$.
 
 # 01-split-lemma
 
@@ -83,3 +89,49 @@ two optimal product states on the same side or loses $\xi$. So the core of S4290
 method is the product dictionary $\{|+\rangle,|{+i}\rangle\}^{\otimes n}$, where S41670 already
 proves subadditive capture by a Gram argument. Next: split down to spans whose states have
 fidelity near $F^n$, use the gap $F_2(n)=\frac12F^{n-2}$ (S41819) for the rest.
+
+# 02-sector-lemma
+
+Notation of S41670: $\rho=2^{-1/2}$, $u'_0,u'_1$ the vectors $|+\rangle,|{+i}\rangle$ with the
+phases of S41670, so that $\langle u'_a,u'_b\rangle=\rho^{[a\ne b]}$ and $\langle u'_a,T\rangle=\beta$
+with $|\beta|^2=F$; $u'_A=\bigotimes_ju'_{A_j}$ for $A\in\{0,1\}^n$. These $2^n$ vectors are a
+basis, so every $w$ has unique *dictionary coordinates* $\mu_w\in\mathbb C^{2^n}$,
+$w=\sum_A\mu_w(A)u'_A$. For $U\subseteq[n]$ let $\pi_U\mu(A_U)=\sum_{A_{U^c}}\mu(A)$ (marginal) and
+$\mathbf 1_U$ the all-ones vector on $\{0,1\}^U$; $\|\cdot\|_2$ is the Euclidean norm of coordinates.
+
+**Lemma 4 (sector lemma).** Let $W$ be any subspace, $V=\{\mu_w:w\in W\}$, and
+$g_U=\|P_{\pi_UV}\mathbf 1_U\|_2^2$ (Euclidean projection onto $\pi_UV\subseteq\mathbb C^{2^{|U|}}$).
+Let $U$ contain each qubit independently with probability $1-\rho$. Then
+$$\mathrm{cap}_W(T^{\otimes n})\ \le\ \frac{F^n}{\mathbb E_U\,[g_U^{-1}]}\ \le\ F^n\,\mathbb E_U[g_U],$$
+with $0^{-1}=\infty$. For $\dim W=1$ the first inequality is an equality.
+
+*Proof.* $\langle T^{\otimes n},w\rangle=\bar\beta^n\sum_A\mu_w(A)$, so
+$|\langle T^{\otimes n},w\rangle|^2=F^n|\Sigma|^2$ with $\Sigma=\sum_A\mu_w(A)=\langle\mathbf 1_U,
+\pi_U\mu_w\rangle$ for every $U$. The Gram matrix is $\bigotimes_j(\rho J+(1-\rho)I)=\sum_U
+(1-\rho)^{|U|}\rho^{n-|U|}I_U\otimes J_{U^c}$, hence $\|w\|^2=\mathbb E_U\|\pi_U\mu_w\|_2^2$
+(S41670). Since $\pi_U\mu_w\in\pi_UV$, Cauchy-Schwarz gives $|\Sigma|^2\le g_U\|\pi_U\mu_w\|_2^2$.
+Average: $\|w\|^2\ge|\Sigma|^2\,\mathbb E_U[g_U^{-1}]$. The second inequality is
+harmonic $\le$ arithmetic mean. If $\dim W=1$, $\pi_UV$ is the line of $\pi_U\mu_w$ and
+Cauchy-Schwarz is an equality for each $U$. $\square$
+
+*Checks.*
+- Top dictionary: if $W$ is spanned by $R$ of the $u'_A$, $\pi_UV$ is spanned by at most
+  $\min(R,2^{|U|})$ coordinate vectors, so $g_U\le\min(R,2^{|U|})$: this is S41670.
+- Trivial bound: $g_U\le\|\mathbf 1_U\|^2=2^{|U|}$ and $\mathbb E\,2^{-|U|}=F^n$ give $\mathrm{cap}\le1$.
+- $\dim W=1$, $W=\mathbb Cs$ with $s$ a stabilizer state: the equality and
+  $|\langle s,T^{\otimes n}\rangle|^2\le F^n$ (S4550) say $\mathbb E_U[g_U(s)^{-1}]\ge1$.
+
+**What the marginals are.** The functional $\mu\mapsto\sum_a\mu(a)$ on one qubit is
+$x\mapsto\langle T,x\rangle/\bar\beta$. Hence $\pi_U\mu_w$ is the coordinate vector, in the
+dictionary on $U$, of the partial contraction $\bar\beta^{-|U^c|}(\langle T|^{\otimes U^c}\otimes
+I_U)w$: the qubits outside $U$ are contracted against $T$. So $g_U$ is a Euclidean capture of
+$\mathbf 1_U$ (the coordinate vector of $T^{\otimes U}$, up to a scalar) by the $|U|$-qubit
+space $(\langle T|^{\otimes U^c}\otimes I)W$, of dimension at most $d$.
+
+**Reduction.** CAP$_\gamma$ follows if, for every stabilizer span of dimension $d$,
+$\mathbb E_U[g_U^{-1}]\ge2^{-Cd^\gamma}$; SA$_T$ (S41673) follows from $\mathbb E_U[g_U^{-1}]\ge1/d$.
+The proof of S41670 is the case where $\pi_UV$ is spanned by coordinate vectors. In
+coordinates the top dictionary is orthonormal although its Gram matrix is ill-conditioned. Next:
+compute the coordinates of stabilizer states (product states:
+$\mu_s=\bigotimes_j\mu_{s_j}$; the six one-qubit states), and test whether stabilizer spans are
+well-conditioned in coordinates, which with $g_U(s)$ would bound $g_U$ by the sum over the terms.
