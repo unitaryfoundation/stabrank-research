@@ -52,6 +52,8 @@ against $\frac12F^{n-1}=\frac\xi2F^n$, a gain of $\xi/2<1$.
   $g_U(s_i)\le1$ is available.
 - 2026-12-02 (run 22): Lemma 4 carded as S43500 (proved; novelty: only S41670 in the ledger
   uses the sector expansion). Fresh referee started (`referees.md#01-referee-s43500`).
+- 2026-12-02: referee verdict Correct, no required fixes; S43500 set refereed. Optional fixes
+  applied (heuristic-search wording on the card; the scalar $\sqrt2e^{i\pi/4}$ in note 03).
 
 # 01-split-lemma
 
@@ -162,8 +164,8 @@ $\begin{pmatrix}1&\rho\\\rho&1\end{pmatrix}$, so $\mu=2\begin{pmatrix}1&-\rho\\-
 For a product state $s=\bigotimes_js_j$, $\pi_U\mu_s=\prod_{j\notin U}\sum\mu_{s_j}\cdot
 \bigotimes_{j\in U}\mu_{s_j}$, so $g_U(s)=\prod_{j\in U}r_j\le1$ and Lemma 4 gives back
 $\prod_j|\langle s_j,T\rangle|^2/F$. For the entangled state $(|00\rangle+i|11\rangle)/\sqrt2$
-(fidelity $\frac12=\frac{\xi^2}2F^2$, the second level of S41819) the coordinates are, up to a
-phase, $(-\rho,1,1,-\rho)$, and $g_{\{1\}}=2$, $g_{\{1,2\}}=0.114$: an entangled term can have
+(fidelity $\frac12=\frac{\xi^2}2F^2$, the second level of S41819) the coordinates are
+$\sqrt2e^{i\pi/4}(-\rho,1,1,-\rho)$, and $g_{\{1\}}=2$, $g_{\{1,2\}}=0.114$: an entangled term can have
 $g_U>1$, so the sum over $U$ must be kept whole.
 
 **Exact comparison** (`sector_test.py n d_max starts steps seed`, local search over spans of
