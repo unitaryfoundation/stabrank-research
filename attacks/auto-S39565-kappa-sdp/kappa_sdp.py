@@ -33,30 +33,36 @@ def stabilizer_states(n):
 
 class Kappa:
     def __init__(self, T):
-        self.T = T; N, d = T.shape; self.d = d
-        R = np.einsum('ti,tj->tij', T, T.conj())              # |t><t|
-        Re, Im = R.real, R.imag
-        top = np.concatenate([Re, -Im], axis=2); bot = np.concatenate([Im, Re], axis=2)
-        B = np.concatenate([top, bot], axis=1).reshape(N, -1).T  # (4d^2, N), real embedding
-        self.lam = cp.Variable(N, nonneg=True); self.P = cp.Parameter((2 * d, 2 * d), symmetric=True)
-        Z = cp.Variable((2 * d, 2 * d), PSD=True)
-        self.prob = cp.Problem(cp.Minimize(cp.sum(self.lam)), [Z == cp.reshape(B @ self.lam, (2 * d, 2 * d), order='C') - self.P])
-    def __call__(self, V):                                   # V: rows spanning the subspace
-        Q, _ = np.linalg.qr(V.T); r = np.linalg.matrix_rank(V, tol=1e-9); Q = Q[:, :r]
-        Pc = Q @ Q.conj().T; Pr = np.block([[Pc.real, -Pc.imag], [Pc.imag, Pc.real]])
-        self.P.value = (Pr + Pr.T) / 2
-        self.prob.solve(solver=cp.CLARABEL)
-        return self.prob.value, r                              # the embedding preserves the LMI, so sum(lam) = kappa
+        self.T = T; self.d = T.shape[1]
+    def __call__(self, V, tol=1e-5, start=64, add=64):
+        """Column generation on the dual: max tr(P Y), Y >= 0, <t|Y|t> <= 1 for t in a working set S.
+        UB = restricted value (>= kappa); LB = tr(P Y)/max_t <t|Y|t> over ALL t (a feasible dual, <= kappa)."""
+        T, d = self.T, self.d
+        Q, _ = np.linalg.qr(V.T); r = np.linalg.matrix_rank(V, tol=1e-9); Q = Q[:, :r]; P = Q @ Q.conj().T
+        w = np.linalg.norm(T @ Q.conj(), axis=1)                # |P_V t|
+        S = list(np.argsort(-w)[:start]); LB = 0.0
+        for _ in range(200):
+            A = np.array([np.outer(T[t].conj(), T[t]).flatten('F') for t in S])   # row . vec_F(Y) = <t|Y|t>
+            Y = cp.Variable((d, d), hermitian=True)
+            prob = cp.Problem(cp.Maximize(cp.real(cp.trace(P @ Y))), [Y >> 0, cp.real(A @ cp.vec(Y, order='F')) <= 1])
+            UB = prob.solve(solver=cp.CLARABEL); Yv = (Y.value + Y.value.conj().T) / 2
+            e, U = np.linalg.eigh(Yv); Yv = (U * np.maximum(e, 0)) @ U.conj().T   # clip to an exactly PSD witness
+            vals = np.real(np.einsum('ti,ij,tj->t', T.conj(), Yv, T)); vmax = vals.max()
+            LB = max(LB, np.real(np.trace(P @ Yv)) / max(vmax, 1.0))
+            if UB <= LB * (1 + tol): break
+            new = [t for t in np.argsort(-vals)[:add] if t not in set(S)]
+            if not new: break
+            S += new
+        return LB, r                                           # lower bound from a PSD Y feasible for every stabilizer state
 
 def search(n, k, iters, seed):
     rng = np.random.default_rng(seed); T = stabilizer_states(n); kap = Kappa(T); N = len(T)
-    G = np.abs(T @ T.conj().T)
     print(f"n={n} states={N} k={k}", flush=True)
     idx = [0] + list(rng.choice(np.arange(1, N), k - 1, replace=False)); best, r = kap(T[idx])
     for it in range(iters):
         cand = list(idx); pos = rng.integers(1, k)
         if rng.random() < 0.7:                                 # near-dependency bias: overlap with a member
-            m = cand[rng.integers(k)]; pool = np.where((G[m] > 0.2) & (G[m] < 0.99))[0]
+            m = cand[rng.integers(k)]; Gm = np.abs(T @ T[m].conj()); pool = np.where((Gm > 0.2) & (Gm < 0.99))[0]
             new = int(rng.choice(pool)) if len(pool) else int(rng.integers(N))
         else:
             new = int(rng.integers(N))

@@ -32,3 +32,19 @@ Computation through `scripts/run_capped.py`, one background job at a time.
   - Validation: 60 stabilizer states at $n=2$ and 1080 at $n=3$.
   - At $n=3$, $k=2$, local search finds $\kappa=2.4=\frac{12}5$, the S42214 seed span $\{|000\rangle,|{+}{+}{+}\rangle\}$. So $\kappa=\xi_V$ there.
   - Background job: $n=3$, $k=3..6$, 600 proposals each.
+- 2026-12-02 run 34: partial results at $n=3$ (local search, so lower bounds on $\max\kappa$):
+  - $k=3$: $4.000$;
+  - $k=4$: $4.738$;
+  - $k=5$: $5.517$.
+
+  At $n=3$, $\kappa\le2^n=8$ always (an orthonormal basis of the whole space), so growth in $k$ needs $n\ge4$.
+  That means 36720 states, with each SDP about 30 times slower.
+  - $k=6$: $6.386$.
+
+  So at $n=3$ the maxima found are $2.4,\,4,\,4.74,\,5.52,\,6.39$ for $k=2..6$, about $k+0.5$ from $k=4$ on, flattening under the cap 8.
+  - A 4-qubit timing run was killed by the run_capped free-memory floor (5.82 GiB free, child at 1.05 GiB). I restarted it in the background: $n=4$, $k=2..5$, 120 proposals.
+  - That job hit the 6 GiB RSS cap. The cause was the dense $36720^2$ overlap matrix and the full LMI.
+  - The script now solves the dual SDP by column generation on a working set of states.
+    - Upper bound: the restricted value.
+    - Lower bound: $\mathrm{tr}(P_VY)/\max_t\langle t|Y|t\rangle$ for the PSD-clipped $Y$, a dual witness feasible for every stabilizer state.
+  - It reproduces $2.4$ and $4$ at $n=3$ in 0.11 GiB. Background job: $n=4$, $k=2..6$, 150 proposals.
