@@ -23,3 +23,9 @@ with $s_0=|00\rangle+i|11\rangle$ and $U=X_2S_1^\dagger$ a Clifford with $U^2=Z_
 - Claimed. Quick test before the claim (scratch, $k\le4$): the cost $c_g$ is at most $v_\pi(F(g))-d$, where $\pi=1-\omega$, and $v_\pi(F)\ge d$ always. But $v_\pi(F(g))-d$ reaches $7$ at $k=4$ while $c\le2$, so valuations alone do not give HALF. Recorded as a stalled method.
 - `01-pairing.md`: the decomposition $F=F^{(0)}+\omega F^{(1)}$ into two images of $T^{\otimes(k-2)}$. When the pair is not separated by $D$, the support splits into two graphs over a hyperplane, and $c^*(k)\le c^*(k-2)+1$ follows except for a hull subtlety (a cost measured relative to the hull is not monotone under subsets). Next: test the hull condition on the $k\le6$ data, and treat the separated case through a one-step Fourier split.
 - Run 19. Pull request 86 is merged (S42097 on `main`); merged `main` into this branch. Data for $k\le5$: every support in the quotient has full affine hull. Proved this in general (`02-full-hull.md`, Lemma 8: the support of $F$ lies in no affine hyperplane), which removes the hull subtlety. The pairing step now holds for a zero row and for two equal rows with $e_i+e_j\notin D$. Open: check pairs ($e_i+e_j\in D$) and distinct nonzero rows (including $d=k$).
+- Run 20. `03-check-pair.md`. The pair sum is $(I+\tau XX)|T\rangle^{\otimes2}$ with $\tau\in\{\pm1,\pm i\}$. For $L\equiv0$:
+  - $\tau=-1$ is proved (cost at most $c^*(k-2)+1$);
+  - $\tau=+1$ reduces to the conjecture HALF_gen: images of $\Psi_{n_1}\otimes\dots\otimes\Psi_{n_m}$, with $\Psi_n$ the fusion of $n$ $T$ states, have cost at most $\lfloor m/2\rfloor$;
+  - $\tau=\pm i$ is circular (a Clifford unitary, not a fusion).
+
+  $L\not\equiv0$ is the same obstacle as case 4. New script `half_gen.py` reproduces $c^*(k)$ for $k\le4$. HALF_gen holds for factors $T,R$ with $m\le4$ and for all $\Psi_n$, $n\le4$, with $m=3$. The run for $m\le6$ with factors $T,R$ is in progress.
