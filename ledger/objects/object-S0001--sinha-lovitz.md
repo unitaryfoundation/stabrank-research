@@ -9,14 +9,13 @@ The 48 cards of [[object-S0001]] tagged `sinha-lovitz` (case ignored), by effect
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **open** Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2 (conjecture, priority high)
 - [[S42120-Q-polynomial-rank-extent|S42120]] **open** Q - is the optimal rank-extent function polynomial, S_opt(k) <= A k^C (question, priority high)
 
-## Proved, not refereed (4)
+## Proved, not refereed (3)
 
 - [[S2601-comp-diagonal-clifford-full-support-audit|S2601]] **proved** Computational verification of diagonal-Clifford simultaneous full-support reduction for n up to 8 (computation, priority archived)
 - [[S39442-partial-Hadamard-frames-price-counts-Z-constraints-hidden-from-S|S39442]] **proved** partial-Hadamard frames - under H_S D_B with B uniform symmetric, E 2^codim = 2^(e+1) - 2^(c-|S|) and E Q(codim) <= 2 Q(e), e = Z-constraints of the term avoiding S; budget loss at most |S| (theorem, declared refereed)
 - [[S40760-exact-3-cluster-symplectic-elimination-breaking-factor-two|S40760]] **proved** Exact 3-cluster symplectic elimination identity breaking the Sinha-Lovitz factor-2 barrier to 4^(1/3) = 2^(2/3) per state (corrected replacement for S40645) (theorem, priority high)
-- [[S40761-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40761]] **proved** Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646) (theorem, priority high)
 
-## Refereed (31)
+## Refereed (32)
 
 - [[S2300-code-merging-and-state-clustering-dichotomy|S2300]] **refereed** stabilizer code merging and the state clustering dichotomy at threshold (2K)^(-1) (lemma, priority high)
 - [[S2301-pauli-block-elimination-and-rank-extent-bound|S2301]] **refereed** Pauli block elimination and the subexponential stabilizer rank-extent bound xi(v) <= 2^(12 sqrt(k log2(2k))) ||v||^2 (theorem, priority high)
@@ -48,6 +47,7 @@ The 48 cards of [[object-S0001]] tagged `sinha-lovitz` (case ignored), by effect
 - [[S39481-fixed-elimination-identities-cost-at-least-two-the-Sinha-Lovitz-factor-is-optimal|S39481]] **refereed** fixed elimination identities cost at least 2 - any identity I - P = sum lambda_a W_a Pi_a with Pi_a projectors of rank at most R killing the code has Haar-average cost at least sqrt(d/(R+1)), so Pauli postselection identities have worst-case factor at least 2(1-2^(-h))/(1+2^(1-N)) and the Sinha-Lovitz factor 2 is optimal (theorem)
 - [[S39523-stall-incoherence-caps-clusters-only-in-stabilizer-codes-of-dimension-below-m|S39523]] **refereed** clusters at a stall - if a stabilizer code of dimension D contains a term of a decomposition of W_m (x) Psi with more than D units, some unit pair is shared by at most 5 Delta terms of the code; so incoherence caps Sinha-Lovitz clusters only in codes of dimension below m (lemma, priority archived)
 - [[S39690-fixed-elimination-identities-cost-at-least-two-already-on-single-stabilizer-residuals|S39690]] **refereed** fixed elimination identities cost at least d/(R+1) already on single stabilizer residuals - the 2-design property of stabilizer states replaces the Haar average of S39481, so no identity determined by the cluster group beats 2(1-2^(-h))/(1+2^(1-N)) against a stabilizer residual (theorem)
+- [[S40761-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40761]] **refereed** Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646) (theorem, priority high)
 - [[S40883-exact-2d-minus-1-cluster-symplectic-choi-elimination-hierarchy-reaching-sqrt-two-floor|S40883]] **refereed** Exact (2d - 1)-cluster symplectic-Choi elimination hierarchy reaching branching factor 2^(d/(2d - 1)) -> sqrt(2) per state (theorem, priority high)
 
 ## Refuted: do not state these again (7)

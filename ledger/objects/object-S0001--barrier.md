@@ -8,7 +8,7 @@ The 190 cards of [[object-S0001]] tagged `barrier` (case ignored), by effective 
 
 - [[S42007-Q-can-a-symmetric-degree-k-rank-method-certify-rank-three|S42007]] **open** Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k (question)
 
-## Proved, not refereed (68)
+## Proved, not refereed (67)
 
 - [[S33193-code-steps-at-W-products-independent|S33193]] **proved** code steps at W_a x W_b, corrected - independent R-side X-parts of distance 2 give gamma(a,b) >= gamma(a,b-m) + k; at a = 3, rate above 5/6 fails for infinitely many b (proposition, priority archived)
 - [[S33440-L-side-counting-fakes-code-multiset-and-product-multiset|S33440]] **proved** L-side counting fakes - every stabilizer bra kills the same fraction of all 2^j-codes, and every hyperplane misses more than half of the stabilizer states of the odd space (proposition, priority archived)
@@ -54,7 +54,6 @@ The 190 cards of [[object-S0001]] tagged `barrier` (case ignored), by effective 
 - [[S40524-total-qubit-certificate-ceiling-for-R5-descents-corrected|S40524]] **proved** total-qubit certificate ceiling for multi-block and direct-Dicke R5 descents (corrected) - capped at O(n_0^(4/3)) under Lambda(K) = K^(1/2+o(1)), and k-partite support induction exponent stays above k/2 even at lambda = 0 (proposition, priority archived)
 - [[S40560-unit-gram-matrix-code-spectrum-loewner-recursion-and-flat-hull-dp-barrier-corrected|S40560]] **proved** unit Gram matrix code spectrum, Loewner-order Pauli elimination recursion, and flat-hull DP barrier for RFSW and RDS (corrected S40483) (theorem, priority archived)
 - [[S40604-global-N-qubit-annulus-forcing-ceiling-corrected|S40604]] **proved** global N-qubit annulus-forcing ceiling (corrects S40409) - sign-free Lemma P escapes S37853(a), but single-annulus forcing with threshold F(K) >= a K^lambda caps R5 descents on N qubits at O(N^(2/(1+lambda))) (O(N^(4/3)) for Lambda) (proposition, priority archived)
-- [[S40761-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40761]] **proved** Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646) (theorem, priority high)
 - [[S40801-unconditional-single-halving-super-fifth-cluster-and-barrier-corrected|S40801]] **proved** unconditional single-halving drop m^(4/15-o(1)) via support collapse, plus multi-move epoch ceiling and Z_S primal-dual barrier (corrects S40687) (NORM-BASED) (theorem, priority archived)
 - [[S40840-realizable-stabilizer-Lagrangian-disjoint-cycles-barrier-corrected|S40840]] **proved** realizable stabilizer-Lagrangian disjoint-cycles barrier against dense forcing (corrects S40725) - K stabilizer states on N qubits satisfy all annulus and excess-distance telescoping-cutoff laws yet have min pairwise distance >= H0 and max MST<=N cluster size O(N/Lambda(K)) (proposition, priority archived)
 - [[S40884-code-dimension-amplification-bottleneck-blocking-constant-gains-in-S4391-and-S4552|S40884]] **proved** Code-dimension amplification D^(2d - 1) blocks constant improvements in S4391 and S4552 from multi-cluster elimination (proposition, declared refereed, inherited)
@@ -79,7 +78,7 @@ The 190 cards of [[object-S0001]] tagged `barrier` (case ignored), by effective 
 - [[S41820-catalysis-immunity-and-seed-conversion-barriers|S41820]] **proved** Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T (theorem, declared refereed)
 - [[S41823-general-R-ramond-hankel-cholesky-tower-and-C-splitting-collapse|S41823]] **proved** General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse (theorem, declared refereed, inherited)
 
-## Refereed (92)
+## Refereed (93)
 
 - [[S0176-bounded-level-carry-shadows-cheap|S0176]] **refereed** bounded-level carry shadows are polynomially cheap: quadric level sets have rho_2 <= r/2 + 2, so the shadow sees depth only at doubly exponential cost (proposition, priority archived)
 - [[S0207-termwise-projection-vacuous-hidden-eigenvectors|S0207]] **refereed** termwise projection never contradicts minimality by counting; dependences are hidden eigenvectors (proposition, priority archived)
@@ -162,6 +161,7 @@ The 190 cards of [[object-S0001]] tagged `barrier` (case ignored), by effective 
 - [[S40640-bent-two-arm-chain-sharp-gershgorin-optimality-for-lambda-star|S40640]] **refereed** Bent two-arm chain - sharp Gershgorin optimality for pairwise-overlap leaf tests on lambda_min and lambda* while tau <= s + 1 (theorem, priority archived)
 - [[S40641-compressed-chain-no-heavy-pauli-tiny-lambda-min-barrier|S40641]] **refereed** Compressed chain on F2^n - linearly independent phase list with no heavy Pauli (bucket <= 4n + 1) yet lambda_min < 2^(-(s-1)) (theorem, priority archived)
 - [[S40642-sdp-relaxation-tau-sdp-duality-extent-equivalence-and-non-rounding|S40642]] **refereed** SDP relaxation tau_sdp of tau - exact duality, equivalence to extent up to dim V, and impossibility of black-box rounding to tau (theorem)
+- [[S40761-multi-cluster-codimension-barrier-symplectic-limit-sqrt-two-floor|S40761]] **refereed** Multi-cluster codimension barrier - symplectic limit m <= 2d on generic phase lists and sharp 2^(ceil(m/2)) >= (sqrt 2)^m elimination floor (corrected replacement for S40646) (theorem, priority high)
 - [[S40885-exact-diagonal-3-design-and-constant-moment-fidelity-barrier-for-full-support-phases|S40885]] **refereed** Exact diagonal 3-design and constant-moment fidelity barrier for full-support Z4-quadratic phases P_fs (theorem, priority high)
 - [[S41161-exact-orthonormal-superspace-ceiling-complement-covering-floor-and-healing-barriers|S41161]] **refereed** Exact-orthonormal superspace ceiling dim_perp(span(|0^n>, |+^n>)) in [n, n+1], stabilizer-code complement covering floor k, and healing barriers for S40887 and S4580 (theorem, priority archived)
 - [[S41402-exactness-of-coset-splitting-and-universal-half-multi-coset-recursion-barrier|S41402]] **refereed** Asymptotic exactness of coset-splitting monotonicity (S41280/S41400) and universal gamma = 1/2 multi-coset splitting recursion barrier on the compressed chain at n = ceil(sqrt(s)) (theorem, priority archived)

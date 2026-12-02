@@ -26,4 +26,7 @@ to new cards in the reserved block and to a new referee.
 
 ## Log
 
-- 2026-12-02 run 3: claimed.
+- 2026-12-02 run 3: claimed (PR 23). Three fresh referees started in parallel: files
+  01 (S40760), 02 (S40761), 03 (S41000; it takes S40761 as given, so its effective status
+  follows S40761).
+- S40761: referee 02 Correct; card set refereed.
