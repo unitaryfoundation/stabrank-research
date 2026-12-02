@@ -31,3 +31,29 @@ triorthogonal completion is cheap (small extra columns), beyond RM(2,7).
   triorthogonality): best $c=0.0141446$ at $B=3$, $u\approx0.605$. Doubled random code
   (cost $2B+2$, always triorthogonal): best $0.012445$ at $B=4$. So 0.014 sits just
   under the unstructured ceiling at $B=3$; the gap from S41816 is the price of structure.
+- 2026-12-02 **Pre-empted.** Round 66 already did the completion idea: line 03 Thm 1 (general
+  Z-checked encodings, exact condition $Z^{\star2}\subseteq(Z+V)^\perp$), line 02 Thm 5
+  ($b_i=0$ padding and AND-gadget completion, +1 dimension per 4 T), and the universal
+  ceilings 0.01414467 (disjoint odd groups, any code) and 0.016342 (all Z-checked). None of
+  these ceilings is carded (`git grep` on cards finds no 0.01634 / 0.014144). To reach 0.014
+  in the disjoint layout a code must be within 1% of the uncoded ceiling; a barrier below
+  0.014 would need a coding-theory theorem on binary codes with $C^{\star2}\subseteq C^\perp$
+  and near-GV weighted enumerators. MacWilliams + dimension counting alone gives only
+  $I\le L-\dim C^{\star2}$ (checked: trivial).
+- Geometry variations (R^d, q-ary, other 4-leg operators, N copies) were closed by round 66
+  lines 05, 06, 07, 10 (files removed, summaries in round66 README).
+- Next: the Ramond/Dicke route (S41821, S41822). It needs $\tau_{\mathrm{Dicke}_2}<1.6417$;
+  current 4. Idea to test: the crossing identity is a sum over Dicke weights $q$; if the
+  $q$-dependence can be reweighted by local maps, $T^{\otimes K}=\sum_q\omega^q\delta_{K,q}$
+  (1 T per qubit) could replace the Dicke slice. Must read line 21 Thm 2.1 to see which
+  party holds the indicator string $S$.
+- 2026-12-02 Read line 21 Thm 1.1/2.1. The Clifford building the witness is diagonal on the
+  Dicke register $C_2$, so a diagonal local filter on $C_2$ can reweight or delete weights.
+  Consequence (01-ball-cover-reduction.md, cards S42160 proved, S42161 question, S42162
+  reduction into S41810): any state nonzero on the Hamming ball of radius $t_K\approx0.197K$
+  with support at most $2^{0.7166K}$ works in place of the Dicke slice. $T^{\otimes K}$ itself
+  fails only because its support is everything: the reduced state of $C_2$ is
+  $\mathrm{diag}|\psi(x)|^2$, so support size is what the cap sees (checked: with full support
+  the gain $1.97(e_1\cdot A)+e_2\cdot B$ is below the cap $2|A|+|B|$).
+- Next: two fresh referees on S42160/S42162; then attack S42161 (upper bound below 4K, or a
+  lower bound on $T$-cost of support shaping that closes the route).

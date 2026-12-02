@@ -3118,6 +3118,9 @@ digraph ledger {
   S42005 [label="S42005\nQ - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states", fillcolor="#f5b7b1", color="#b71c1c"];
   S42006 [label="S42006\nbarrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2", fillcolor="#b7e4b7", color="#2e7d32"];
   S42007 [label="S42007\nQ - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k", fillcolor="#ffffff", color="#616161"];
+  S42160 [label="S42160\nAny state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K)", fillcolor="#bcd8f5", color="#1565c0"];
+  S42161 [label="S42161\nCan a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states", fillcolor="#ffffff", color="#616161"];
+  S42162 [label="S42162\nBall-cover synthesis below 1.6415 T per qubit would give c_T > 0.014", fillcolor="#bcd8f5", color="#1565c0"];
   S0001 -> S0002;
   S0001 -> S0003;
   S0001 -> S0004;
@@ -33138,4 +33141,26 @@ digraph ledger {
   S42006 -> S42007 [style=dotted, arrowhead=none];
   S42002 -> S42007 [style=dotted, arrowhead=none];
   S42005 -> S42007 [style=dotted, arrowhead=none];
+  S0001 -> S42160;
+  S41561 -> S42160;
+  S41567 -> S42160;
+  S41801 -> S42160;
+  S41805 -> S42160;
+  S41821 -> S42160;
+  S41822 -> S42160;
+  S41810 -> S42160 [style=dotted, arrowhead=none];
+  S41823 -> S42160 [style=dotted, arrowhead=none];
+  S42161 -> S42160 [style=dotted, arrowhead=none];
+  S42162 -> S42160 [style=dotted, arrowhead=none];
+  S0001 -> S42161;
+  S41810 -> S42161 [style=dotted, arrowhead=none];
+  S41822 -> S42161 [style=dotted, arrowhead=none];
+  S42160 -> S42161 [style=dotted, arrowhead=none];
+  S42162 -> S42161 [style=dotted, arrowhead=none];
+  S0001 -> S42162;
+  S0300 -> S42162;
+  S42160 -> S42162;
+  S41822 -> S42162 [style=dotted, arrowhead=none];
+  S42161 -> S42162 [style=bold, color="#6a1b9a"];
+  S42162 -> S41810 [style=bold, color="#6a1b9a"];
 }

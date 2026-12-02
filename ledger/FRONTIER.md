@@ -9,6 +9,123 @@ Working on one card: read its dossier `ledger/dossiers/dossier-<id>.md` instead 
 - Superquadratic stabilizer rank of T powers at fixed error ([S41800](cards/S41800-Conj-fixed-error-superquadratic-rank-of-T-powers.md), [known reductions](dossiers/dossier-S41800.md))
 - Improve the explicit lower bound on the exact T-rank exponent to 0.014 ([S41810](cards/S41810-Q-improve-the-exact-T-exponent.md), [known reductions](dossiers/dossier-S41810.md))
 
+## Warnings
+
+- ledger/cards/S0010-chi-T4.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0011-chi-T5-T6.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0012-chi-cat7.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0013-chi-T7-le-9.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0014-uniform-lift-recursion.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S0030-chi-W-exact.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0031-projection-separation-lemma.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0032-fidelity-W.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0034-dicke-prop45-REFUTED.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S0036-dicke-prop415-cstar-k.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S0042-robust-transfer-dicke-to-T.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S0061-dicke-rem-noevidence-REFUTED.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S0062-robust-linear-bounds.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0302-exact-transfer-4n-minus-4h.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0303-polynomial-transfer-fixed-layer.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0304-csym-sandwich-and-middle-layer.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0304-csym-sandwich-and-middle-layer.md: pointer not found on disk: writeup/series/02_spanning_middle_layer.tex
+- ledger/cards/S0305-converse-transfer-six-copies.md: pointer not found on disk: writeup/series/01b_converse_transfer.tex
+- ledger/cards/S0306-two-sided-transfer-single-qubit.md: pointer not found on disk: writeup/series/01b_converse_transfer.tex
+- ledger/cards/S0307-two-sided-transfer-d-qubits.md: pointer not found on disk: writeup/series/01c_all_states_transfer.tex
+- ledger/cards/S0308-universality-of-the-magic-state-exponent.md: pointer not found on disk: writeup/series/01c_all_states_transfer.tex
+- ledger/cards/S0309-layer-constant-exists.md: pointer not found on disk: writeup/series/06d_layer_constants.tex
+- ledger/cards/S0310-layer-constant-two-sided.md: pointer not found on disk: writeup/series/06d_layer_constants.tex
+- ledger/cards/S0311-linear-lower-bound-dicke.md: pointer not found on disk: writeup/series/03_linear_lower_bound.tex
+- ledger/cards/S0312-layer-constant-records-small-k.md: pointer not found on disk: writeup/series/06d_layer_constants.tex
+- ledger/cards/S0312-layer-constant-records-small-k.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0313-positivity-propagation-and-decay-exponent.md: pointer not found on disk: writeup/series/06g_layer_constants_more.tex
+- ledger/cards/S0314-slice-monotonicity.md: pointer not found on disk: writeup/series/03_linear_lower_bound.tex
+- ledger/cards/S0315-dicke-not-stabilizer-rank-ge-2.md: pointer not found on disk: writeup/series/03_linear_lower_bound.tex
+- ledger/cards/S0316-pauli-symmetries-pass-to-terms.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0317-additive-W-product-bound.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0318-gamma-small-values-and-product-bound.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0319-gamma-block-constructions.md: pointer not found on disk: writeup/series/06b_two_w_states.tex
+- ledger/cards/S0320-second-layer-sandwich-c-star-c-double-star.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0321-gamma-3-3-equals-3.md: pointer not found on disk: writeup/series/06b_two_w_states.tex
+- ledger/cards/S0321-gamma-3-3-equals-3.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0322-gamma-3-4-and-4-4-equal-4.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0323-gamma-3-5-and-3-6-equal-5.md: pointer not found on disk: writeup/series/06i_w_products_exact_cells.tex
+- ledger/cards/S0324-gamma-4-5-in-5-6.md: pointer not found on disk: writeup/series/06i_w_products_exact_cells.tex
+- ledger/cards/S0325-optimal-decomposition-lists-33-34-44.md: pointer not found on disk: writeup/series/06i_w_products_exact_cells.tex
+- ledger/cards/S0326-structured-dictionary-parity-compression.md: pointer not found on disk: writeup/series/06i_w_products_exact_cells.tex
+- ledger/cards/S0327-exact-table-n-le-8.md: pointer not found on disk: writeup/series/05_exact_values.tex
+- ledger/cards/S0328-D72-rank-4-exclusion.md: pointer not found on disk: writeup/series/05b_d72_exclusion.tex
+- ledger/cards/S0329-chi-D82-le-6-witness.md: pointer not found on disk: writeup/series/05_exact_values.tex
+- ledger/cards/S0330-five-block-identity-and-lift.md: pointer not found on disk: writeup/series/02e_spanning_beyond_13.tex
+- ledger/cards/S0331-csym-le-log2-3-over-4.md: pointer not found on disk: writeup/series/02e_spanning_beyond_13.tex
+- ledger/cards/S0332-certified-spanning-sets-7-to-14.md: pointer not found on disk: writeup/series/02d_spanning_verified.tex
+- ledger/cards/S0333-S-m-small-values.md: pointer not found on disk: writeup/series/02_spanning_middle_layer.tex
+- ledger/cards/S0334-layer-constant-decay-1-6617.md: pointer not found on disk: writeup/series/02e_spanning_beyond_13.tex
+- ledger/cards/S0335-spanning-number-is-generic-rank.md: pointer not found on disk: writeup/series/02_spanning_middle_layer.tex
+- ledger/cards/S0340-obstruction-pointwise-methods-log.md: pointer not found on disk: writeup/series/08_obstructions.tex
+- ledger/cards/S0341-obstruction-depth-not-forced-gowers-collapse.md: pointer not found on disk: writeup/series/08b_obstructions_analytic.tex
+- ledger/cards/S0342-F2-flat-ranks-exact-values.md: pointer not found on disk: writeup/series/08c_obstructions_f2_flat_rank.tex
+- ledger/cards/S0343-obstruction-profile-rank-one.md: pointer not found on disk: writeup/series/08d_obstructions_profiles.tex
+- ledger/cards/S0344-free-weights-R-free-7-2-le-5.md: pointer not found on disk: writeup/series/08e_free_weights_norms.tex
+- ledger/cards/S0345-fidelity-second-layer-225-over-32.md: pointer not found on disk: writeup/series/08e_free_weights_norms.tex
+- ledger/cards/S0346-obstruction-level-counting-cap.md: pointer not found on disk: writeup/series/08f_filtration.tex
+- ledger/cards/S0347-pair-reduction-at-7-2.md: pointer not found on disk: writeup/series/08f_filtration.tex
+- ledger/cards/S0348-block-projection-to-W-powers.md: pointer not found on disk: writeup/series/07_fidelity_and_blocks.tex
+- ledger/cards/S0349-linear-bound-equality-cells.md: pointer not found on disk: writeup/series/06h_symmetries_and_tightness.tex
+- ledger/cards/S0350-slopes-of-the-W-product.md: pointer not found on disk: writeup/series/06g_layer_constants_more.tex
+- ledger/cards/S0352-layer-constant-positive-k-ge-3-implies-goal.md: pointer not found on disk: writeup/series/06d_layer_constants.tex
+- ledger/cards/S0352-layer-constant-positive-k-ge-3-implies-goal.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0353-layer-constant-positivity-propagates-down.md: pointer not found on disk: writeup/series/06g_layer_constants_more.tex
+- ledger/cards/S0354-exact-D5-superquadratic-implies-goal.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S0355-c-separability-implies-second-layer-constant-positive.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0356-gamma-ge-ab-over-4-implies-second-layer-constant-positive.md: pointer not found on disk: writeup/series/06_second_layer.tex
+- ledger/cards/S0362-csym-le-log2-3-over-4-corrected.md: pointer not found on disk: writeup/series/02e_spanning_beyond_13.tex
+- ledger/cards/S0371-exact-table-n-le-8-optimal-uniqueness.md: pointer not found on disk: writeup/dicke-proxy/paper/main.tex
+- ledger/cards/S0371-exact-table-n-le-8-optimal-uniqueness.md: pointer not found on disk: writeup/series/05_exact_values.tex
+- ledger/cards/S0372-gamma-3-4-and-4-4-equal-4-certified.md: pointer not found on disk: writeup/dicke-proxy/paper/main.tex
+- ledger/cards/S0372-gamma-3-4-and-4-4-equal-4-certified.md: pointer not found on disk: writeup/series/06e_w_product_additive.tex
+- ledger/cards/S0373-slice-lemma.md: pointer not found on disk: writeup/dicke-proxy/paper/main.tex
+- ledger/cards/S0623-fixed-layer-superquadratic-implies-goal.md: pointer not found on disk: writeup/series/01_transfer.tex
+- ledger/cards/S2324-walsh-modulated-peak-and-support-uncertainty.md: pointer not found on disk: writeup/qup2.tex
+- ledger/cards/S3420-sharpened-pauli-block-elimination-rank-extent-bound.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3421-sharpened-clifford-rank-norm-and-quadratic-uncertainty-bound.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3422-sharpened-mod3-stabilizer-rank-and-finite-n-thresholds.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3423-real-product-probe-variational-duality-dicke-fidelity.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3424-exact-variational-octant-phase-transition-dicke-extent.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3425-sharpened-dicke-stabilizer-rank-and-finite-n-crossovers.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3426-sharpened-dicke-full-support-rank-and-local-flat-bounds.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3427-computational-verification-finite-n-crossover-thresholds.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S3440-multistep-weyl-flag-support-codimension-and-hyperbolic-healing.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3441-greedy-flag-majorization-full-support-block-elimination.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3442-unconditional-4sqrt2-full-support-extent-and-qup-exponent.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3443-unconditional-constant-4-state-extent-and-regime-ii-qup.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3444-sharpened-master-qup-and-ninefold-and-sparsity-lower-bound.md: pointer not found on disk: writeup/diagonal_clifford_intrinsic_qup.tex
+- ledger/cards/S3460-master-relative-phase-degree-and-anchor-difference-kraft-theory.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3461-master-varpi3-spanning-tree-and-unit-pivot-23-forest-collapse.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3462-master-ambient-subflat-zero-crosstalk-and-domino-cascade-pruning.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3463-master-single-flat-logarithmic-valuation-law-through-m8.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3464-master-fixed-k-dicke-layer-slicing-and-superquadratic-reductions.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S3480-canonical-three-part-flat-gsym-krawtchouk-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3481-layer-hull-parity-confinement-distance4-quotient-code-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3482-hull-swap-uniqueness-rref-joint-incidence-steiner-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3483-zero-support-singleton-pinning-deeper-avoidance-swap-pruning-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3484-sunflower-w-layer-pullback-syndrome-rank-codim2-immunity-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3485-three-regime-subcube-overlap-and-odd-k-directional-star-synthesis.md: pointer not found on disk: writeup/dicke_hull_codes_and_sunflowers.tex
+- ledger/cards/S3742-low-rank-form-difference-forces-sigma-above-one-half.md: pointer not found on disk: writeup/qup2.tex
+- ledger/cards/S3796-block-projection-and-fidelity-with-range.md: pointer not found on disk: writeup/series/07_fidelity_and_blocks.tex
+- ledger/cards/S4200-pi-adic-level-relations-and-counting-optimal-depth.md: pointer not found on disk: writeup/series/08f_filtration.tex
+- ledger/cards/S4200-pi-adic-level-relations-and-counting-optimal-depth.md: pointer not found on disk: writeup/series/08b_obstructions_analytic.tex
+- ledger/cards/S4201-linear-bound-equality-cells-k-le-n-over-2.md: pointer not found on disk: writeup/series/06h_symmetries_and_tightness.tex
+- ledger/cards/S4230-F2-flat-ranks-exact-values-optimal-depth.md: pointer not found on disk: writeup/series/08c_obstructions_f2_flat_rank.tex
+- ledger/cards/S4230-F2-flat-ranks-exact-values-optimal-depth.md: pointer not found on disk: writeup/series/08b_obstructions_analytic.tex
+- ledger/cards/S4233-robust-transfer-dicke-to-T-fixed-k.md: pointer not found on disk: writeup/dicke/main.tex
+- ledger/cards/S4281-master-relative-phase-degree-and-anchor-difference-kraft-corrected.md: pointer not found on disk: writeup/flat_web_slicing_and_log_law.tex
+- ledger/cards/S4283-sharpened-dicke-full-support-rank-and-local-flat-bounds-corrected.md: pointer not found on disk: writeup/mod3_dicke_extent_rank.tex
+- ledger/cards/S4316-sfc-delta-n-k-and-arbitrary-Phi-arguments.md: pointer not found on disk: writeup/series/08_obstructions.tex
+- ledger/cards/S4584-chi-cat8.md: pointer not found on disk: writeup/tclass/note.tex
+- ledger/cards/S35346-weight-one-layer-exact.md: pointer not found on disk: writeup/wstate/main.tex
+- ledger/cards/S0001-stabilizer-rank.md: lean module of 'LeanProofs.Stabilizer.IsStabP.stabRankP' not found under the public library
+- ledger/cards/S0001-stabilizer-rank.md: lean module of 'LeanProofs.Stabilizer.IsStabP.IsStabP' not found under the public library
+
 ## Tainted: depends on something refuted or deprecated
 
 Repair the chain (new card for the dependency) or deprecate these.
@@ -20,7 +137,7 @@ _none_
 Open non-parked cards with every reduction chain from them to a final `priority: goal` card and to a `priority: milestone` card (a statement worth proving in its own right, whether or not it reaches the goal). A chain is a sequence of reduction cards (`assumes`/`concludes`), written `reduction (effective status) -> conclusion`; hops counts the reduction cards. Chains of every length are listed and length is never used to rank: an interesting statement usually sits several open steps from the goal. A chain that one of its own reduction cards shortcuts (the card also concludes a later card of the chain) is padding and is not listed. Order: priority (goal, milestone, high, normal); within a priority, cards with a chain whose reductions are all proved or refereed, then cards whose chains all pass through a reduction that is only stated or claimed, then cards with no chain; then cards that would settle more open cards first. Within a card, chains whose reductions are all proved or refereed come first. Under 'would settle', `*` marks a card reached only through a reduction that is not proved. 'Implied by' lists the open cards that would settle this one: a card with no chain that is implied by a card with a chain is necessary for that route.
 
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] **Superquadratic stabilizer rank of T powers at fixed error** (priority goal): final goal. Implied by: [[S0046-Conj-robust-D5-superquadratic|S0046]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S4580-Q-tau-subexponential-in-root-s|S4580]]
-- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **Improve the explicit lower bound on the exact T-rank exponent to 0.014** (priority goal): final goal. Implied by: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]]
+- [[S41810-Q-improve-the-exact-T-exponent|S41810]] **Improve the explicit lower bound on the exact T-rank exponent to 0.014** (priority goal): final goal. Implied by: [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]]
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2** (priority high): 1 chain to the goal (hops: 2; 1 with every reduction proved or refereed): 2 hops: [[S40647-reduction-S4580-tau-subexponential-implies-EXT-gamma|S40647]] (refereed) -> [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]]; [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]. Would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]] [[S40648-Conj-FID-fs-gamma-full-support-stabilizer-fidelity-exponent-below-half|S40648]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 - [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] **Conj EXT_gamma - the optimal rank-extent function satisfies log2 S_opt(k) <= C k^gamma for some gamma < 1/2** (priority high): 1 chain to the goal (hops: 1; 1 with every reduction proved or refereed): 1 hop: [[S41811-rank-extent-implies-fixed-error-lower-bound|S41811]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]. Would settle: [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]. Implied by: [[S4580-Q-tau-subexponential-in-root-s|S4580]]
 - [[S0046-Conj-robust-D5-superquadratic|S0046]] **robust chi_delta(D^n_5) >= n^(2+eps), i.e. capture exponent a < 5/2** (priority high): 1 chain to the goal (hops: 1; 1 with every reduction proved or refereed): 1 hop: [[S41582-reduction-robust-D5-implies-approximate-goal-at-constant-delta|S41582]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]. Would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
@@ -33,6 +150,7 @@ Open non-parked cards with every reduction chain from them to a final `priority:
 - [[S4581-Q-multi-cluster-generator|S4581]] **Q - does a list capturing T^n have a signed Pauli fixing n^(1+eps) terms at constant mass cost** (priority high): no chain to a goal or milestone
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)** (priority normal): 2 chains to the goal (hops: 1; 2 with every reduction proved or refereed): 1 hop: [[S41671-approximate-rank-of-T-powers-is-the-capture-normalised-rank|S41671]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] | 1 hop: [[S41812-sharp-capture-implies-explicit-exact-exponent|S41812]] (refereed) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]. Would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S41810-Q-improve-the-exact-T-exponent|S41810]]
 - [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] **Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N** (priority normal): 2 chains to the goal (hops: 1; 2 with every reduction proved or refereed): 1 hop: [[S41576-reduction-RG-implies-exponential-approximate-stabilizer-rank-of-T-powers|S41576]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] | 1 hop: [[S42004-reduction-RG-implies-superpolynomial-fixed-error-rank-for-a-general-witness|S42004]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]. Would settle: [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
+- [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]] **Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states** (priority normal): 1 chain to the goal (hops: 1; 1 with every reduction proved or refereed): 1 hop: [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] (proved) -> [[S41810-Q-improve-the-exact-T-exponent|S41810]]. Would settle: [[S41810-Q-improve-the-exact-T-exponent|S41810]]
 - [[S0067-Q-single-flat-point-capture|S0067]] **single-flat point capture, Conj 47.1(eps) for eps < 1/2** (priority normal): no chain to a goal or milestone. Would settle: [[S38019-Conj-TG-W-tower-constant-factor-growth-to-logarithmic-height|S38019]] [[S38190-Conj-TG-prime-capped-tower-growth|S38190]] [[S39404-Conj-QUP-gamma-support-uncertainty-exponent-below-one-half-equivalently-superquadratic-AND|S39404]] [[S39660-Conj-SBP-cap-single-block-price-at-capped-W-tower-stall-steps-is-at-most-m-to-the-a|S39660]]
 - [[S1703-Q-coefficient-control-polynomial-in-rank|S1703]] **coefficient control - does every 0/1 vector have a decomposition with measure-weighted mass L_mu <= C chi^gamma** (priority normal): no chain to a goal or milestone
 - [[S42007-Q-can-a-symmetric-degree-k-rank-method-certify-rank-three|S42007]] **Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k** (priority normal): no chain to a goal or milestone
@@ -58,6 +176,7 @@ Sorted by priority (goal, high, normal). Parked cards are listed at the end.
 - [[S41575-Conj-RG-robust-strict-gap-spectral-point-on-a-ball-around-tensor-powers|S41575]] **Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N** (conjecture, `attacks/round64-spectral-point`) — priority normal
 - [[S41673-Question-SA-T-is-the-capture-of-T-powers-by-stabilizer-spans-subadditive|S41673]] **Question SA_T - is cap_W(T^n) <= F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)** (question, `attacks/round64-spectral-point`) — priority normal
 - [[S42007-Q-can-a-symmetric-degree-k-rank-method-certify-rank-three|S42007]] **Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k** (question, `attacks/auto-S42005-bilinear-rank-methods`) — priority normal
+- [[S42161-Q-cheap-T-synthesis-of-a-hamming-ball-cover-state|S42161]] **Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states** (question, `attacks/auto-S41810-triorthogonal-completion`) — priority normal
 
 ## Open but blocked: a dependency is itself unsettled
 
@@ -167,6 +286,8 @@ A referee file in `referees:` and status `refereed` close these.
 - [[S41807-rate-from-a-weighted-swap-code|S41807]] **Exact T-rank exponent from the weighted enumerator of a divisible code** (theorem, `attacks/round65-exponent`) — declared proved
 - [[S41808-reed-muller-weighted-moment|S41808]] **A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits** (computation, `attacks/round65-exponent`) — declared proved
 - [[S41809-explicit-exponent-from-partial-swaps|S41809]] **Partial swaps give exact T-rank exponent at least 312059745/23309949007** (theorem, `attacks/round65-exponent`) — declared proved
+- [[S42160-hamming-ball-cover-states-have-exponential-stabilizer-rank|S42160]] **Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K)** (theorem, `attacks/auto-S41810-triorthogonal-completion`) — declared proved
+- [[S42162-reduction-cheap-ball-cover-synthesis-implies-c-T-above-0014|S42162]] **Ball-cover synthesis below 1.6415 T per qubit would give c_T > 0.014** (theorem, `attacks/auto-S41810-triorthogonal-completion`) — declared proved
 
 ## Refereed cards resting on unrefereed dependencies
 

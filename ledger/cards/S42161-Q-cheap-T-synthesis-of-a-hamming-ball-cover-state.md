@@ -1,0 +1,34 @@
+---
+id: S42161
+aliases: [S42161]
+kind: question
+title: Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states
+status: stated
+priority: normal
+date: 2026-12-02
+round: attacks/auto-S41810-triorthogonal-completion
+uses: [S0001]
+related: [S41810, S41822, S42160, S42162]
+proofs: []
+referees: []
+tags: [Dicke, T-state, exponent, T-count]
+statement_sha: 5be45ca958ee13c0
+---
+
+## Statement
+
+With $\theta=42895/10^5$, $\alpha=46010/10^5$, $t_K=\lfloor\alpha\lfloor\theta K\rfloor\rfloor$ and $\beta=h_2(\alpha\theta)$ as in [[S42160]]: is there $\tau<1.6415$ such that, for every sufficiently large even $K$, some vector $\psi_K\in(\mathbb C^2)^{\otimes K}$ with $\langle x|\psi_K\rangle\ne0$ for all $|x|\le t_K$ and with at most $2^{\beta K}$ nonzero computational-basis amplitudes is a sum of $2^{o(K)}$ vectors, each the output (up to a nonzero scalar) of a circuit of Clifford gates, stabilizer ancillas and Pauli postselections applied to $|T\rangle^{\otimes n_K}$ with $n_K\le\tau K+o(K)$?
+
+## Description
+
+A positive answer gives $c_T\ge0.02298135/\tau>0.014$ through [[S42162]]. Exact binary Dicke synthesis at rate $\tau_{\mathrm{Dicke}_2}$ of [[S41822]] would not directly suffice (a single Dicke layer misses the lower weights); a state supported on the ball, with any nonzero amplitudes, would. The known preparation computes the Hamming weight with AND gadgets and costs about $4K$ copies of $|T\rangle$.
+
+What makes it hard: the support must contain the ball, which spans $\mathbb F_2^K$, so it is not affine, and it must have density at most $2^{-(1-\beta)K}=2^{-0.2834K}$. A lower bound of order $\tau\ge1.6415$ for all such states would close the Ramond route of [[S41821]] at the benchmark.
+
+## Evidence
+
+Stated with the reduction in `attacks/auto-S41810-triorthogonal-completion/01-ball-cover-reduction.md`.
+
+## History
+
+- 2026-12-02 Stated by agent D.
