@@ -3,7 +3,7 @@ id: S42130
 aliases: [S42130]
 kind: proposition
 title: exact stabilizer-code capture of W_m, left-move chi_delta-destruction (no bounded-cost removal of a stabilizer summand), Z-projection wall, and S39060 MVPR_delta calibration (corrects the second sentence of (b) of S41321; NORM-BASED in d)
-status: proved
+status: refereed
 priority: high
 date: 2026-12-02
 round: attacks/auto-S41321-referee-mvpr-barriers
@@ -11,8 +11,8 @@ uses: [S0001, S0004, S0040, S0062, S2305, S39060, S40923]
 assumes: []
 concludes: []
 related: [S41321, S41204, S41205, S41207, S40447, S40680, S41081]
-proofs: [attacks/auto-S41321-referee-mvpr-barriers/03-successor-S42130.md, attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md, attacks/round62-dicke-beyond-32-25/24-referee-21.md]
-referees: []
+proofs: [attacks/auto-S41321-referee-mvpr-barriers/README.md#03-successor-s42130, attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md, attacks/round62-dicke-beyond-32-25/24-referee-21.md]
+referees: [attacks/auto-S41321-referee-mvpr-barriers/referees.md#05-referee-s42130]
 superseded_by:
 tags: [barrier, W-state, stabilizer-code, capture, approximate-rank, point-rank, NORM-BASED]
 lean:
@@ -32,14 +32,15 @@ statement_sha: 56cfd1f1cf8693d7
 
 ## Description
 
-Corrected replacement for [[S41321]]. Clauses (a), (c), (d) and the first sentence of (b) are word for word. The second sentence of (b) of S41321 said that keeping $X_u$ on the right "forces $r=\Theta(g_\delta)$ and hence $r>d$ whenever $K>\Theta(\sqrt{ag_\delta})$ ..."; the fresh referee `attacks/auto-S41321-referee-mvpr-barriers/01-referee-S41321.md` found that only the upper budget $r\le2\lfloor g_\delta/4\rfloor$ is shown, with undefined symbols. It is replaced by the precise statement the example proves: a stabilizer summand cannot be removed at bounded cost in $\chi_\delta$. The proof of (d), a sketch in round 62, is written out in `03-successor-S42130.md`, Section 3. NORM-BASED in (d) only.
+Corrected replacement for [[S41321]]. Clauses (a), (c), (d) and the first sentence of (b) are word for word. The second sentence of (b) of S41321 said that keeping $X_u$ on the right "forces $r=\Theta(g_\delta)$ and hence $r>d$ whenever $K>\Theta(\sqrt{ag_\delta})$ ..."; the fresh referee `attacks/auto-S41321-referee-mvpr-barriers/referees.md#01-referee-s41321` found that only the upper budget $r\le2\lfloor g_\delta/4\rfloor$ is shown, with undefined symbols. It is replaced by the precise statement the example proves: a stabilizer summand cannot be removed at bounded cost in $\chi_\delta$. The proof of (d), a sketch in round 62, is written out in `03-successor-S42130.md`, Section 3. NORM-BASED in (d) only.
 
 ## Evidence
 
-- `attacks/auto-S41321-referee-mvpr-barriers/03-successor-S42130.md`.
+- `attacks/auto-S41321-referee-mvpr-barriers/README.md#03-successor-s42130`.
 - `attacks/round62-dicke-beyond-32-25/21-attacking-MVPR-exact-and-approx.md`, Sections 1.4 and 1.5.
 - `attacks/round62-dicke-beyond-32-25/24-referee-21.md`, Section 2.5.
 
 ## History
 
-- 2026-12-02 created by agent C (PR 47) as the corrected replacement for S41321, after the fresh referee `attacks/auto-S41321-referee-mvpr-barriers/01-referee-S41321.md` found a gap in the second sentence of its clause (b).
+- 2026-12-02 created by agent C (PR 47) as the corrected replacement for S41321, after the fresh referee `attacks/auto-S41321-referee-mvpr-barriers/referees.md#01-referee-s41321` found a gap in the second sentence of its clause (b).
+- 2026-12-02 fresh referee (agent C, PR 47; `attacks/auto-S41321-referee-mvpr-barriers/referees.md#05-referee-s42130`): Correct, every clause ((a), (b), (c), (d)(1), (d)(2)). The internal shell steps of [[S40923]] were taken from that refereed card, not re-checked; the change of threshold from 4 to 5 alters constants only, which were re-checked. Cosmetic: "$|X_u|=1$" in (b) is undefined notation; in (c) the surviving vector is a multiple of $|e_i\rangle$ if $W_m$ is normalized. Status set to refereed.

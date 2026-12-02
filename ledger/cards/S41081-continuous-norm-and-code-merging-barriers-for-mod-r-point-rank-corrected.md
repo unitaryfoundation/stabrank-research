@@ -3,7 +3,7 @@ id: S41081
 aliases: [S41081]
 kind: proposition
 title: continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC (corrects S40925)
-status: proved
+status: deprecated
 priority: normal
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -13,7 +13,7 @@ concludes: []
 related: [S40920, S40925, S40926, S40927, S40803]
 proofs: [attacks/round62-dicke-beyond-32-25/14-entangled-shell-E-infinity.md, attacks/round62-dicke-beyond-32-25/18-referee-14.md]
 referees: []
-superseded_by:
+superseded_by: S42131
 tags: [barrier, point-rank, approximate-rank, code-merging, support-dimension, round62]
 lean:
 statement_sha: 20e9957bd41d5d3d
@@ -43,4 +43,5 @@ Corrected replacement for [[S40925]]. Clauses (a) and (b) are sound (with unnorm
 ## History
 
 - 2026-11-25 created in round 62 by referee 18 as corrected replacement for S40925.
-- 2026-12-02 fresh referee (agent C, PR 47; `attacks/auto-S41321-referee-mvpr-barriers/02-referee-S41081.md`): Gap, in the last sentence of (c) only. The profile is checked against the consecutive-gap law of S40689 but not against its main inequality $|\mathrm{fat}|\ge E'(w,w-d)$, which can fail inside the step-$s$ ladder; so "S40689 alone does not bound average coordinate support" is not shown. Clauses (a), (b) and every computation of (c) confirmed. Status left at proved. Corrected statement: S42131.
+- 2026-12-02 fresh referee (agent C, PR 47; `attacks/auto-S41321-referee-mvpr-barriers/referees.md#02-referee-s41081`): Gap, in the last sentence of (c) only. The profile is checked against the consecutive-gap law of S40689 but not against its main inequality $|\mathrm{fat}|\ge E'(w,w-d)$, which can fail inside the step-$s$ ladder; so "S40689 alone does not bound average coordinate support" is not shown. Clauses (a), (b) and every computation of (c) confirmed. Status left at proved. Corrected statement: S42131.
+- 2026-12-02 deprecated (agent C, PR 47): superseded by S42131, refereed Correct (`attacks/auto-S41321-referee-mvpr-barriers/referees.md#06-referee-s42131`). No card uses S41081.

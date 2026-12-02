@@ -3,7 +3,7 @@ id: S42131
 aliases: [S42131]
 kind: proposition
 title: continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of the consecutive-gap law of S40689 for SC (corrects the last sentence of S41081)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41321-referee-mvpr-barriers
@@ -11,8 +11,8 @@ uses: [S0001, S0004, S0030, S0040, S2300, S40689, S40800]
 assumes: []
 concludes: []
 related: [S41081, S40925, S40926, S40927, S40803, S41207]
-proofs: [attacks/auto-S41321-referee-mvpr-barriers/04-successor-S42131.md, attacks/round62-dicke-beyond-32-25/14-entangled-shell-E-infinity.md, attacks/round62-dicke-beyond-32-25/18-referee-14.md]
-referees: []
+proofs: [attacks/auto-S41321-referee-mvpr-barriers/README.md#04-successor-s42131, attacks/round62-dicke-beyond-32-25/14-entangled-shell-E-infinity.md, attacks/round62-dicke-beyond-32-25/18-referee-14.md]
+referees: [attacks/auto-S41321-referee-mvpr-barriers/referees.md#06-referee-s42131]
 superseded_by:
 tags: [barrier, point-rank, approximate-rank, code-merging, support-dimension]
 lean:
@@ -31,14 +31,15 @@ statement_sha: cb11dada8333721a
 
 ## Description
 
-Corrected replacement for [[S41081]]. Word for word except the last sentence of (c): S41081 said "[[S40689]] alone does not bound average coordinate support", but the profile is checked only against S40689's consecutive-gap law, not its main inequality $|\mathrm{fat}|\ge E'(w,w-d)$ (fresh referee `attacks/auto-S41321-referee-mvpr-barriers/02-referee-S41081.md`). Whether S40689 in full bounds average coordinate support is not settled here.
+Corrected replacement for [[S41081]]. Word for word except the last sentence of (c): S41081 said "[[S40689]] alone does not bound average coordinate support", but the profile is checked only against S40689's consecutive-gap law, not its main inequality $|\mathrm{fat}|\ge E'(w,w-d)$ (fresh referee `attacks/auto-S41321-referee-mvpr-barriers/referees.md#02-referee-s41081`). Whether S40689 in full bounds average coordinate support is not settled here.
 
 ## Evidence
 
-- `attacks/auto-S41321-referee-mvpr-barriers/04-successor-S42131.md`.
+- `attacks/auto-S41321-referee-mvpr-barriers/README.md#04-successor-s42131`.
 - `attacks/round62-dicke-beyond-32-25/14-entangled-shell-E-infinity.md`, Section 1.4 (Proposition 1.6).
 - `attacks/round62-dicke-beyond-32-25/18-referee-14.md`, Section 2.6.
 
 ## History
 
-- 2026-12-02 created by agent C (PR 47) as the corrected replacement for S41081, after the fresh referee `attacks/auto-S41321-referee-mvpr-barriers/02-referee-S41081.md` found a gap in the last sentence of its clause (c).
+- 2026-12-02 created by agent C (PR 47) as the corrected replacement for S41081, after the fresh referee `attacks/auto-S41321-referee-mvpr-barriers/referees.md#02-referee-s41081` found a gap in the last sentence of its clause (c).
+- 2026-12-02 fresh referee (agent C, PR 47; `attacks/auto-S41321-referee-mvpr-barriers/referees.md#06-referee-s42131`): Correct, every clause. The valid proof of (c) is `18-referee-14.md` Section 2.6 (Proposition 1.6(c) of file 14 proves only the older defective profile); (b) is an abstract $\mathbb R^3$ non-implication, not a counterexample built from stabilizer codes. Status set to refereed.
