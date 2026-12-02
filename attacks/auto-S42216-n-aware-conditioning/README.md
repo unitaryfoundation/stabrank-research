@@ -48,3 +48,7 @@ barrier for this family of methods.
   dependence among the $\ell$'s, so $S\le2(L+1)$ on S40641's event (claim, not refereed). (3) Block
   elimination (S2301) with a qubit count gains nothing: the Jensen factor 2 cancels the halving.
   Next: a re-basis lemma along spanning trees of the close graph. Run 3 of 6 with no card.
+- 2026-12-02 run 13: `05-compressed-chain-span.md` proves the run-12 claim as card S42820 (proved, sent to
+  a fresh referee). For a random choice of the forms, S40641's list keeps its properties (1)-(3) and its span has
+  $\xi\le\frac43(L+1)$, with rank $s>n^2$ in the regime of S42216. The barrier is list-level only. This settles a test case,
+  not S42216, and does not move the goals.
