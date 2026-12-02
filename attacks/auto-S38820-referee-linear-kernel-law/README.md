@@ -26,3 +26,6 @@ One fresh referee, given the Statement, the proof sources, S0001 and S38600, and
 ## Log
 
 - 2026-12-02 run 10: claimed.
+- 2026-12-02 run 10: `referees.md#01-referee-s38820`, verdict Correct, with wording issues only and no gap ($\chi(0)=0$
+  implicit but load-bearing; ambient qubit space unstated; stabilizer states up to scalar). S38820 set to
+  `refereed`; priority stays `archived`.
