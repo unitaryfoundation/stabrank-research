@@ -1,0 +1,42 @@
+generated rays: 36720  distinct: 36720  expected 2^4*3*5*9*17 = 36720
+all rays are stabilizer states (16 stabilizing Paulis each); 0.5s
+form 1: (u x u + v x v)/2 - e x e -> Gamma image triple [8608, 8641, 36719] coeffs ['1/2', '1/2', '-1']
+    Gamma(u x u) = 0000:1 0001:1 0010:1 0011:1 0100:1 0101:1 0110:1 0111:1 1000:1 1001:1 1010:1 1011:1 1100:1 1101:1 1110:1 1111:1
+    Gamma(v x v) = 0000:1 0001:1 0010:1 0011:-1 0100:1 0101:1 0110:1 0111:-1 1000:1 1001:1 1010:1 1011:-1 1100:-1 1101:-1 1110:-1 1111:1
+    Gamma(e x e) = 1111:1
+form 2: (u x v + v x u)/2 + e x e -> Gamma image triple [8609, 8640, 36719] coeffs ['1/2', '1/2', '1']
+    Gamma(u x v) = 0000:1 0001:1 0010:1 0011:-1 0100:1 0101:1 0110:1 0111:-1 1000:1 1001:1 1010:1 1011:-1 1100:1 1101:1 1110:1 1111:-1
+    Gamma(v x u) = 0000:1 0001:1 0010:1 0011:1 0100:1 0101:1 0110:1 0111:1 1000:1 1001:1 1010:1 1011:1 1100:-1 1101:-1 1110:-1 1111:-1
+    Gamma(e x e) = 1111:1
+planted t1 + 2 t2 + i t3 found from s1 = t1; triples through t1 found: 1
+planted two-term target t1 + t2 detected as a zero class; zero classes: 1
+S0318 image (8608, 8641, 36719) found from its first term; triples through that term: [(8608, 8641, 36719)]
+S0318 image (8609, 8640, 36719) found from its first term; triples through that term: [(8609, 8640, 36719)]
+  s1 =     0 / 36720  hits 0  zero classes 0  0s
+  s1 =  3000 / 36720  hits 0  zero classes 0  77s
+  s1 =  6000 / 36720  hits 0  zero classes 0  145s
+  s1 =  9000 / 36720  hits 2  zero classes 0  204s
+  s1 = 12000 / 36720  hits 2  zero classes 0  257s
+  s1 = 15000 / 36720  hits 2  zero classes 0  306s
+  s1 = 18000 / 36720  hits 2  zero classes 0  351s
+  s1 = 21000 / 36720  hits 2  zero classes 0  386s
+  s1 = 24000 / 36720  hits 2  zero classes 0  416s
+  s1 = 27000 / 36720  hits 2  zero classes 0  437s
+  s1 = 30000 / 36720  hits 2  zero classes 0  451s
+  s1 = 33000 / 36720  hits 2  zero classes 0  459s
+  s1 = 36000 / 36720  hits 2  zero classes 0  463s
+main run done in 464s
+pairs {s1, s2} tested for g2 x g2 in span(s1, s2): 674160840  found: 0
+equal-key adjacent pairs verified exactly: 7772402
+=> chi(g2 x g2) >= 3 (no decomposition with one or two terms)
+number of three-term decompositions: 2
+decomposition (8608, 8641, 36719) -> form 1: (u x u + v x v)/2 - e x e
+    coeff 1/2      u x u  0000:1 0001:1 0010:1 0011:1 0100:1 0101:1 0110:1 0111:1 1000:1 1001:1 1010:1 1011:1 1100:1 1101:1 1110:1 1111:1
+    coeff 1/2      v x v  0000:1 0001:1 0010:1 0011:-1 0100:1 0101:1 0110:1 0111:-1 1000:1 1001:1 1010:1 1011:-1 1100:-1 1101:-1 1110:-1 1111:1
+    coeff -1       e x e  1111:1
+decomposition (8609, 8640, 36719) -> form 2: (u x v + v x u)/2 + e x e
+    coeff 1/2      v x u  0000:1 0001:1 0010:1 0011:1 0100:1 0101:1 0110:1 0111:1 1000:1 1001:1 1010:1 1011:1 1100:-1 1101:-1 1110:-1 1111:-1
+    coeff 1/2      u x v  0000:1 0001:1 0010:1 0011:-1 0100:1 0101:1 0110:1 0111:-1 1000:1 1001:1 1010:1 1011:-1 1100:1 1101:1 1110:1 1111:-1
+    coeff 1        e x e  1111:1
+found set equals the two S0318 forms: True
+[run_capped] done, peak RSS 0.17 GiB, exit 0

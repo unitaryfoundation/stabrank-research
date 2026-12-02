@@ -26,8 +26,19 @@ A fresh-context referee checks the reduction (S0317, S0318, S0326) and writes it
 exact enumeration of the three-term decompositions of $g_2\otimes g_2$ on four qubits (all
 36720 stabilizer states), without the existing scripts' code paths. I run the script through
 `scripts/run_capped.py`; the referee reads the log and gives the verdict in
-`01-referee-S0321.md`.
+`referees.md#01-referee-s0321`.
 
 ## Log
 
-- 2026-12-02: claim opened.
+- 2026-12-02: claim opened (PR 67).
+- 2026-12-02: the referee wrote `enum_g2g2.py`; run through `scripts/run_capped.py` (exit 0,
+  peak 0.17 GiB, 464 s), stdout saved as `enum_g2g2.log`. No decomposition with at most two terms
+  over all $\binom{36720}2$ pairs; exactly two with three terms, the images of the two forms.
+- 2026-12-02: verdict S0321 Correct (`referees.md#01-referee-s0321`); card set to `refereed`,
+  `uses` gains S0316, S0317, S0326, `proofs` gains the script and log, Description names form 2.
+
+## Result
+
+S0321 refereed Correct. No new cards; the reserved ids S42700-S42739 are unused.
+Under the owner's rule of 2026-12-02 this card (archived $W$ route) would no longer qualify as a
+referee target; it was claimed before the rule and finished under the old one.
