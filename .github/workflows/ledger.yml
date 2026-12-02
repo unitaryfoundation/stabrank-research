@@ -1,0 +1,67 @@
+name: ledger
+
+# The files that ledger/build.py generates are committed by this workflow only.
+# A pull request changes cards and notes; it never changes the generated files.
+# That is what keeps open pull requests from conflicting with each other.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ledger-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check a pull request
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generated files must not be changed by a pull request
+        run: |
+          changed=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- \
+            ledger/INDEX.md ledger/FRONTIER.md ledger/GRAPH.md ledger/graph.dot \
+            ledger/OBJECTS.md ledger/objects ledger/dossiers)
+          if [ -n "$changed" ]; then
+            echo "::error::This pull request changes generated ledger files. Reset them to main's version; the ledger workflow rebuilds them on main after the merge."
+            echo "$changed"
+            exit 1
+          fi
+      - name: The ledger must build without errors
+        run: python ledger/build.py
+
+  rebuild:
+    name: Rebuild generated files on main
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the ledger
+        run: python ledger/build.py
+      - name: Commit the regenerated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ledger
+          if git diff --cached --quiet; then
+            echo "Generated files are already up to date."
+            exit 0
+          fi
+          git commit -m "Rebuild generated ledger files [skip ci]"
+          git push || echo "main moved during the build; the run for the newer commit rebuilds."

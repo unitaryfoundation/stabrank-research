@@ -17,6 +17,7 @@ The ledger under `ledger/` is the project's shared state. Cards outrank every PD
 - When you stop work on an open card without settling it, record one line per method you tried under its `## Attempts` (format and outcomes in `ledger/README.md`). If you cannot edit the ledger, put the lines in your report for the coordinator.
 - Only one agent edits `ledger/` at a time. If you are working in parallel with others, write your results and proposed cards to your own directory under `attacks/` and let the coordinator add them.
 - Rebuild with `uv run python ledger/build.py` and fix every error. Never edit `INDEX.md`, `FRONTIER.md`, `GRAPH.md`, `graph.dot`, `OBJECTS.md`, or anything in `ledger/objects/` and `ledger/dossiers/` by hand.
+- Do not commit those generated files on a branch that becomes a pull request. The `ledger` workflow (`.github/workflows/ledger.yml`) rebuilds and commits them on `main` after every merge, and fails a pull request that changes them. Before committing, reset them to `main`'s version; the commands are in `AGENT-BRIEF.md`, section "Generated files".
 
 ## Computation
 
