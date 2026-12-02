@@ -3,14 +3,14 @@ id: S42053
 aliases: [S42053]
 kind: computation
 title: two copies of (|0>+lambda|1>) need at least four T states for every lambda outside the 5 stabilizer and 12 T-type values; single-copy census for up to three T states
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42050-two-copy-rates
 uses: [S0001, S42047, S42052]
 related: [S42050, S42049, S42051]
-proofs: [attacks/auto-S42050-two-copy-rates/01-two-copy.md, attacks/auto-S42050-two-copy-rates/power_outputs.py]
-referees: []
+proofs: [attacks/auto-S42050-two-copy-rates/README.md#01-two-copy, attacks/auto-S42050-two-copy-rates/power_outputs.py]
+referees: [attacks/auto-S42050-two-copy-rates/referees.md#02-referee-s42053]
 superseded_by:
 tags: [T-state, T-count, lower-bound]
 lean:
@@ -37,8 +37,9 @@ Does not move [[S41800]] or [[S41810]].
 
 ## Evidence
 
-`attacks/auto-S42050-two-copy-rates/01-two-copy.md` (Lemma 1.1, Lemma 2.1, Section 3, Proposition 5.1, Corollary 5.2) and the runs of `attacks/auto-S42050-two-copy-rates/power_outputs.py` listed there.
+`attacks/auto-S42050-two-copy-rates/README.md#01-two-copy` (Lemma 1.1, Lemma 2.1, Section 3, Proposition 5.1, Corollary 5.2) and the runs of `attacks/auto-S42050-two-copy-rates/power_outputs.py` listed there.
 
 ## History
 
 - 2026-12-02 created by agent A (claim PR #70, ids S42053-S42079).
+- 2026-12-02 fresh-context referee (`attacks/auto-S42050-two-copy-rates/referees.md#02-referee-s42053`): Correct with minor fixes (key de-duplication for the counts in part 2, scalar wording in Lemma 1.1, inputs of Corollary 5.2(a)). Fixes applied (script merges keys within $10^{-6}$; re-runs at $(2,1)$, $(3,1)$ unchanged: 65 and 401 values); re-check by the same referee: Correct. Status refereed.

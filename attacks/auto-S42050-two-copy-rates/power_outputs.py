@@ -4,7 +4,7 @@ A stabilizer map Lambda from m to l qubits has a stabilizer Choi state Psi on m+
 stabilizer Psi gives one (postselected teleportation): Lambda(v) = (<conj v| (x) I) Psi. Since the
 conjugate of T^{(x) m} is a Clifford image of T^{(x) m}, the outputs of T^{(x) m} are, up to scalars,
 v_y = sum_x omega^{-|x|} Psi(x, y) over all stabilizer states Psi on n = m + l qubits.
-Every stabilizer state is, up to a scalar, sum_{u in F2^k} i^{l.u} (-1)^{q(u)} |G u + t>, with G a k x n
+Every stabilizer state is, up to a scalar, sum_{u in F2^k} i^{l.u} (-1)^{q(u)} |u G + t>, with G a k x n
 row-reduced basis, t a coset representative supported off the pivots, l in F2^k and q a quadratic form
 (monomials u_i u_j, i <= j); the count is 2^n prod_{k=1}^n (2^k + 1).
 usage: power_outputs.py m l
@@ -67,13 +67,25 @@ for k in range(n + 1):
 expect = 2 ** n * np.prod([2 ** j + 1 for j in range(1, n + 1)])
 print(f"m={m} l={L}: {nstates} stabilizer states enumerated (expected {expect})")
 r2 = np.sqrt(2)
-known = {(0.0, 0.0): "stab", (1.0, 0.0): "stab", (-1.0, 0.0): "stab", (0.0, 1.0): "stab", (0.0, -1.0): "stab"}
+known = [(z, "stab") for z in (0, 1, -1, 1j, -1j)]
 for z in [w8, w8 ** 3, w8 ** 5, w8 ** 7] + [s * a for s in (1, -1, 1j, -1j) for a in (r2 - 1, r2 + 1)]:
-    known[(float(np.round(z.real, 7)) + 0.0, float(np.round(z.imag, 7)) + 0.0)] = "T-type"
-cls = {}
+    known.append((complex(z), "T-type"))
+# merge 7-decimal keys that lie within 1e-6 of each other (one true value split at a rounding
+# boundary); distinct true values are at least 1/(2*16^n) > 1e-6 apart for n <= 5
+merged = []                                             # [value, hits]
 for key in sorted(lams, key=lambda q: (abs(complex(*q)), q)):
-    c = known.get(key, "NEW")
+    z = complex(*key)
+    for rec in merged:
+        if abs(rec[0] - z) < 1e-6:
+            rec[1] += lams[key]
+            break
+    else:
+        merged.append([z, lams[key]])
+print(f"{len(lams)} rounded keys, {len(merged)} values after merging within 1e-6")
+cls = {}
+for z, hits in merged:
+    c = next((name for v, name in known if abs(v - z) < 1e-6), "NEW")
     cls[c] = cls.get(c, 0) + 1
     if c == "NEW":
-        print(f"  NEW lambda = {complex(*key):.7f}  |lambda| = {abs(complex(*key)):.7f}  hits {lams[key]}")
+        print(f"  NEW lambda = {z:.7f}  |lambda| = {abs(z):.7f}  hits {hits}")
 print("distinct lambda by class:", cls)
