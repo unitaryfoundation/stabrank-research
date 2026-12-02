@@ -3,7 +3,7 @@ id: S42133
 aliases: [S42133]
 kind: theorem
 title: reduction - Conjecture DD' (S42205) implies Conjecture FLR (S42132), so DD' needs vectors of rank n^(2+eps) to keep stabilizer fidelity 2^(-c n) with c < theta
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42205-low-rank-test-vectors
@@ -11,8 +11,8 @@ uses: [S0001, S0040, S42134]
 assumes: [S42205]
 concludes: [S42132]
 related: [S42206, S42202, S39565]
-proofs: [attacks/auto-S42205-low-rank-test-vectors/01-proof.md]
-referees: []
+proofs: [attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof]
+referees: [attacks/auto-S42205-low-rank-test-vectors/referees.md#02-referee-s42134-s42133]
 superseded_by:
 tags: [reduction, polynomial-method, fat-points, spectral, fidelity, barrier, NORM-BASED]
 lean:
@@ -31,8 +31,9 @@ Barrier form. A family of unit vectors with rank at most $n^{2+\epsilon_0}$ and 
 
 ## Evidence
 
-`attacks/auto-S42205-low-rank-test-vectors/01-proof.md`.
+`attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof`.
 
 ## History
 
 - 2026-12-02 created by agent C (PR 73).
+- 2026-12-02 refereed Correct by a fresh referee (`02-referee-S42134-S42133.md`). Remark: the count $|S_n|=2^n\prod_j(2^j+1)$ is the standard one (Aaronson-Gottesman); any bound $\log_2|S_n|\le n^2/2+O(n)$ suffices.

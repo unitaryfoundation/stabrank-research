@@ -33,7 +33,7 @@ What is known. The rank-fidelity bound of [[S2305]](2) gives $F\ge2^{-12\sqrt{k\
 
 ## Evidence
 
-`attacks/auto-S42205-low-rank-test-vectors/01-proof.md`, Sections 3-5.
+`attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof`, Sections 3-5.
 
 ## History
 

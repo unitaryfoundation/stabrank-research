@@ -3,7 +3,7 @@ id: S42135
 aliases: [S42135]
 kind: theorem
 title: reduction - Conjecture EXT_gamma (S39565) implies Conjecture FLR (S42132), via F(phi) >= 1/xi(phi)
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42205-low-rank-test-vectors
@@ -11,8 +11,8 @@ uses: [S0001, S0040, S2301]
 assumes: [S39565]
 concludes: [S42132]
 related: [S42120, S42125, S2305, S42133]
-proofs: [attacks/auto-S42205-low-rank-test-vectors/01-proof.md]
-referees: []
+proofs: [attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof]
+referees: [attacks/auto-S42205-low-rank-test-vectors/referees.md#03-referee-s42135]
 superseded_by:
 tags: [reduction, rank-extent, fidelity, NORM-BASED]
 lean:
@@ -29,8 +29,9 @@ Proof (`01-proof.md`, Section 4). For a unit vector and any stabilizer decomposi
 
 ## Evidence
 
-`attacks/auto-S42205-low-rank-test-vectors/01-proof.md`.
+`attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof`.
 
 ## History
 
 - 2026-12-02 created by agent C (PR 73).
+- 2026-12-02 refereed Correct by a fresh referee (`03-referee-S42135.md`). Remarks: the step to the extent bound needs $C_E\ge0$, which follows from $\mathcal S_{\rm opt}(1)=1$; the normalisation of $\Lambda_S$ is the one of S2300(1).

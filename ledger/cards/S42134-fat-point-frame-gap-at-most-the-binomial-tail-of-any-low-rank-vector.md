@@ -3,7 +3,7 @@ id: S42134
 aliases: [S42134]
 kind: proposition
 title: low-rank test vectors bound the fat-point frame gap - lambda_(k,d) <= sum_s Pr[Bin(k, |<s|phi>|^2) >= d+1] <= binom(k,d+1) (|S_n|/2^n) F(phi)^d whenever chi(phi) <= (k-1)/d
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42205-low-rank-test-vectors
@@ -11,8 +11,8 @@ uses: [S0001, S0040, S42200]
 assumes: []
 concludes: []
 related: [S42205, S42206, S42132, S42202]
-proofs: [attacks/auto-S42205-low-rank-test-vectors/01-proof.md]
-referees: []
+proofs: [attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof]
+referees: [attacks/auto-S42205-low-rank-test-vectors/referees.md#02-referee-s42134-s42133]
 superseded_by:
 tags: [polynomial-method, fat-points, spectral, fidelity, NORM-BASED]
 lean:
@@ -32,8 +32,9 @@ Use. It is the reverse of the frame bound in [[S42206]]: there $T^{\otimes n}$ i
 
 ## Evidence
 
-`attacks/auto-S42205-low-rank-test-vectors/01-proof.md`.
+`attacks/auto-S42205-low-rank-test-vectors/README.md#01-proof`.
 
 ## History
 
 - 2026-12-02 created by agent C (PR 73).
+- 2026-12-02 refereed Correct by a fresh referee (`02-referee-S42134-S42133.md`). Remark: the Statement takes $\lambda_{k,d}$ from S42205, which is under `related`, not `uses`; L4 needs only the trace $|S_n|$, not the product formula.
