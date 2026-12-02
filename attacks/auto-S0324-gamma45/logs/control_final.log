@@ -1,0 +1,32 @@
+start 2026-12-02T21:45:18Z
+loaded 3892 optimal decompositions of g_2 (x) g_4
+control 1: lifting 392 orbit representatives to g_2 (x) g_5
+   kernel ctrl_g25: done: 392 decompositions, 8 solutions, skipped 0 inconsistent, 0 zero-coefficient, 550s (550s)
+   ctrl_g25: 8 raw lifts, 8 distinct verified, 0 failures
+control 1: 40 optimal decompositions of g_2 (x) g_5 (564s)
+   symmetry closure under 240 permutations: 0 decompositions whose image is missing
+   verify g_2 (x) g_5: 40 decompositions, 0 failures, stabilizer test on 40
+   kernel ctrl_plant0: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 9s (9s)
+   ctrl_plant0: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant1: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant1: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant2: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant2: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant3: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant3: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant4: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant4: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant5: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant5: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant6: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant6: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant7: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant7: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant8: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant8: 1 raw lifts, 1 distinct verified, 0 failures
+   kernel ctrl_plant9: done: 1 decompositions, 1 solutions, skipped 0 inconsistent, 0 zero-coefficient, 8s (8s)
+   ctrl_plant9: 1 raw lifts, 1 distinct verified, 0 failures
+control 2: 10 of 10 planted patterns recovered (651s)
+[run_capped] done, peak RSS 0.36 GiB, exit 0
+rc=0
+end 2026-12-02T21:56:09Z
