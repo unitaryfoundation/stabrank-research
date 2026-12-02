@@ -1,0 +1,33 @@
+start 2026-12-02T14:34:17Z head 127b248d branch auto/S0332-referee-spanning-sets
+S0332 independent verification, 2026-12-02T14:34:17Z
+certificate directory: attacks/dicke-program/proofs/spanning_certificates
+m= 7 r=12 profile=(5, 2)     stabilizer 12/12 real 12/12 canonical-match 12/12 rank 12 distinct-rows 14 layers 8/8 max-denominator 8 dims [0, 1, 3, 4, 6, 7] 0.01s PASS
+      sha256 275b570ed22dc790ba0b5359686630d5c8996e2c33d26414bc1f39a5e71d69c5
+m= 8 r=15 profile=(5, 3)     stabilizer 15/15 real 15/15 canonical-match 15/15 rank 15 distinct-rows 18 layers 9/9 max-denominator 8 dims [1, 3, 4, 5, 7, 8] 0.01s PASS
+      sha256 5f9e2c3dcf60468eaca5e152ef5e22a748f4e9453fa56723306c0c95215cb223
+m= 9 r=18 profile=(5, 4)     stabilizer 18/18 real 18/18 canonical-match 18/18 rank 18 distinct-rows 22 layers 10/10 max-denominator 8 dims [0, 1, 4, 5, 8, 9] 0.02s PASS
+      sha256 934ce7874efa2addd593fbd1aabbc791f101882c9b90d3a9487636358940f498
+m=10 r=24 profile=(5, 3, 2)  stabilizer 24/24 real 24/24 canonical-match 24/24 rank 24 distinct-rows 34 layers 11/11 max-denominator 8 dims [0, 1, 3, 4, 5, 6, 9, 10] 0.05s PASS
+      sha256 9a11bf98b34b545642395cd10a3451b25d20fd880881c24db48603a23d9281f2
+m=11 r=36 profile=(5, 5, 1)  stabilizer 36/36 real 36/36 canonical-match 36/36 rank 36 distinct-rows 48 layers 12/12 max-denominator 16 dims [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11] 0.17s PASS
+      sha256 692003e06c58eda03c1d029c1393f9d50f377eb75b6357f5939972f59681ad5e
+m=12 r=45 profile=(5, 5, 2)  stabilizer 45/45 real 45/45 canonical-match 45/45 rank 45 distinct-rows 64 layers 13/13 max-denominator 16 dims [0, 1, 3, 4, 5, 7, 8, 9, 11, 12] 0.34s PASS
+      sha256 0c0634df0b7a799af4a5d7bade4919d044c0298922e6fe536f1e93687cf05b53
+m=13 r=54 profile=(5, 5, 3)  stabilizer 54/54 real 54/54 canonical-match 54/54 rank 54 distinct-rows 80 layers 14/14 max-denominator 16 dims [1, 4, 5, 8, 9, 12, 13] 0.91s PASS
+      sha256 6a97e35ca9b2eb8cc31a1b04f48a4f8188055f1c956af091714d0b3b1e8dece3
+m=14 r=81 profile=(5, 5, 4)  stabilizer 81/81 real 81/81 canonical-match 81/81 rank 81 distinct-rows 144 layers 15/15 max-denominator 16 dims [0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14] 2.24s PASS
+      sha256 870596665442c1ca8ed76f3241f7ea2a0cdc703831d9a669c04b1c35be8d1e20
+controls:
+  C1 cubic phase rejected                                      ok
+  C2 Dicke layer rejected                                      ok
+  C3 odd mixed term rejected                                   ok
+  C4 S-phased graph state accepted, flagged complex            ok
+  C5 scaled GHZ accepted, real, dim 1                          ok
+  C6 unequal magnitudes rejected                               ok
+  C7 dropping vector 0 of the m=7 list breaks spanning         ok
+  C8 duplicating a vector drops the rank below 12              ok
+  C9 altering one entry of vector 0 breaks spanning            ok
+consequence: log2(54)/13 = 0.44268 (S(13) <= 54 with c_sym = inf_m log2 S(m)/m, S0300)
+VERDICT: all eight certificates verified, controls behave (3.7s)
+[run_capped] done, peak RSS 0.10 GiB, exit 0
+rc=0

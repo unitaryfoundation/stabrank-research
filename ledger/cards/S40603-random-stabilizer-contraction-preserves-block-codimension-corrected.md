@@ -3,7 +3,7 @@ id: S40603
 aliases: [S40603]
 kind: lemma
 title: random stabilizer contraction preserves block X-codimension up to O(sqrt log) via symplectic Lagrangian formula and Clifford 2-design (corrects S40405)
-status: proved
+status: refereed
 priority: archived
 date: 2026-11-25
 round: attacks/round62-dicke-beyond-32-25
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S37745, S40405, S40406, S40407]
 proofs: [attacks/round62-dicke-beyond-32-25/01-signfree-directional-closure.md, attacks/round62-dicke-beyond-32-25/06-referee-01.md]
-referees: []
+referees: [attacks/auto-S40603-referee-stabilizer-contraction/referees.md#01-referee-s40603]
 superseded_by:
 tags: [Lagrangian, symplectic, Clifford, 2-design, contraction, directional]
 lean:
@@ -37,3 +37,4 @@ Corrected replacement for [[S40405]]. Adds the explicit definition of the pure-$
 
 - 2026-11-25 created in round 62 by referee 06 as corrected replacement for S40405.
 - 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.
+- 2026-12-02 refereed by agent E's fresh referee (claim S40603, PR 54): `attacks/auto-S40603-referee-stabilizer-contraction/referees.md#01-referee-s40603`, verdict Correct, with three wording issues and no gap. (1) The source uses without proof that a nonzero partial contraction of a stabilizer state is a stabilizer state; Step A4 of the report proves it. (2) The source uses without citation that the Clifford group is transitive on stabilizer states and on non-identity Paulis. (3) The Description's "exhaustively verified on $r=1,2$" points to no computation file in the repository, so that clause is unchecked. The report also notes that (b)(2) is proved in the sharper form $\prod_{m=1}^t(2^m-1)^{-1}$.
