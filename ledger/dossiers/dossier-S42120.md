@@ -48,7 +48,7 @@ _none recorded. Attempts are logged from 2026-11-24; for earlier work read the c
 
 - to the goal, 1 hop: [[S42121-reduction-polynomial-rank-extent-gives-exponential-fixed-error-rank|S42121]] (refereed) -> [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]
 
-Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] (`*`: only through a reduction that is not proved).
+Proving it would settle: [[S39565-Conj-EXT-gamma-rank-extent-exponent-below-one-half|S39565]] [[S41166-Conj-SRE-gamma-degree-4-bell-projector-gowers-u3-exponent-below-half|S41166]] [[S41583-Conj-TE-exponential-approximate-rank-of-T-powers-at-exponentially-small-error|S41583]] [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]] [[S42080-Conj-WTE-square-root-rate-of-T-powers-at-exponentially-small-error|S42080]] [[S42125-Conj-MESO-square-rank-extent-below-trivial|S42125]] (`*`: only through a reduction that is not proved).
 
 ## What it rests on (3 cards in the `uses` cone)
 
@@ -91,5 +91,5 @@ _none linked; the object indexes below list every refuted card about the same ob
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0001]] stabilizer rank chi and the T state: 2258 cards; by this card's tags: [[object-S0001--extent|extent]] (56), [[object-S0001--sinha-lovitz|sinha-lovitz]] (48)
+- [[object-S0001]] stabilizer rank chi and the T state: 2267 cards; by this card's tags: [[object-S0001--extent|extent]] (60), [[object-S0001--sinha-lovitz|sinha-lovitz]] (50)
 
