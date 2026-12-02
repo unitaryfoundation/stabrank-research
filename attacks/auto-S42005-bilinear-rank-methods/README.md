@@ -1,6 +1,6 @@
 # Autonomous claim: are bilinear rank methods bounded? (S42005)
 
-Status: claimed, run 14, 2026-12-02. Two agents at work.
+Status: settled, run 14, 2026-12-02. S42005 answered (finite) by S42006, refereed Correct in `03-referee-S42006.md`; S42007 stated. Pull request 14 marked ready.
 
 ## Card and why
 

@@ -3,17 +3,17 @@ id: S42005
 aliases: [S42005]
 kind: question
 title: Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states
-status: stated
+status: deprecated
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42005-bilinear-rank-methods
 uses: [S0001]
 assumes: []
 concludes: []
-related: [S42002, S42000, S41800]
+related: [S42002, S42000, S41800, S42006]
 proofs: []
 referees: []
-superseded_by:
+superseded_by: S42006
 tags: [flattening, certificate, barrier, open]
 lean:
 statement_sha: 4222079681aa1a2f
@@ -29,7 +29,7 @@ finite?
 
 ## Description
 
-Answer, found the day the question was stated: yes, the supremum is finite, and it is below $4$. [[S42006]] proves $R_2<4C_2$ for every $\Phi$ by applying [[S42002]] to one slot at a time. The paragraphs below are the question as first written. Two things in them turned out wrong: the question was not "open in both directions", and the first bullet under "Why it matters" describes something that cannot happen. What is left of the degree-two idea is the symmetric count, [[S42007]].
+Answer, found the day the question was stated: yes, the supremum is finite. Every ratio is below $4$, so the supremum is at most $4$; its exact value is the square of the degree-one supremum over $n$ and lies in $[\frac94,4]$. [[S42006]] proves $R_2<4C_2$ for every $\Phi$ by applying [[S42002]] to one slot at a time. The paragraphs below are the question as first written. Two things in them turned out wrong: the question was not "open in both directions", and the first bullet under "Why it matters" describes something that cannot happen. What is left of the degree-two idea is the symmetric count, [[S42007]].
 
 What it asks. Whether rank methods of degree two are as weak as those of degree one. If $\psi=\sum_{j\le r}c_js_j$ then $\psi\otimes\psi=\sum_{j,k}c_jc_k\,s_j\otimes s_k$, so $\chi(\psi)^2\ge\mathrm{rank}\,\Phi(\psi\otimes\psi)/C_2(\Phi)$ for every such $\Phi$. For degree one the answer is known: [[S42002]] gives ratio below $2$, because stabilizer states are a 2-design. Products of two stabilizer states are not a 2-design on $\mathbb C^N\otimes\mathbb C^N$, and the proof of [[S42002]] leaves two mixed marginals uncontrolled, so the question is open in both directions.
 
@@ -52,3 +52,4 @@ Known so far (`attacks/auto-S41800-literature-watch/08-degree-k-note.md`): a ten
 ## History
 
 - 2026-12-02 stated by the autonomous agent (run 14) as an exploratory claim after [[S42002]].
+- 2026-12-02 answered: the supremum is finite, by [[S42006]] at $k=2$. The referee of S42006 (`attacks/auto-S42005-bilinear-rank-methods/03-referee-S42006.md`) confirms that this answers the Statement as worded. The builder does not allow a question card to be refereed, so the question is closed as `deprecated` with `superseded_by: S42006`: it is not withdrawn as wrong, it is answered, and the theorem card carries the result. The Description was corrected the same day.

@@ -39,15 +39,14 @@ _no live reduction card names it_
 
 ## Related
 
-- [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **proved** barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2 (theorem)
+- [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]] **refereed** barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k < 2^k C_k and the count chi^k >= R_k / C_k certifies at most rank 2 (theorem)
 - [[S42002-linear-rank-methods-certify-at-most-stabilizer-rank-two|S42002]] **refereed** barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED) (theorem)
-- [[S42005-Q-do-bilinear-rank-methods-certify-unbounded-stabilizer-rank|S42005]] **open** Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states (question)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
-_none linked; the object indexes below list every refuted card about the same objects_
+- [[S42005-Q-do-bilinear-rank-methods-certify-unbounded-stabilizer-rank|S42005]] **deprecated** Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states (question), superseded by [[S42006-multilinear-rank-methods-ratio-below-two-to-the-k|S42006]]
 
 ## Object indexes
 
