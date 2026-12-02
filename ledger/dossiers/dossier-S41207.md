@@ -47,24 +47,26 @@ _no live reduction card names it_
 
 - [[S40920-unconditional-mod-r-vector-valued-point-rank-bounds|S40920]] **refereed** unconditional mod-r vector-valued point-rank bounds - elementary linear, S37384 d^(4/3), and support-gap quadratic (NORM-BASED in b and c) (theorem, priority high)
 - [[S40926-Conj-MVPR-mod-r-vector-valued-point-rank-above-four-thirds|S40926]] **open** Conj MVPR(alpha) - mod-r vector-valued point-rank above 4/3 for arbitrarily entangled stabilizer decompositions (conjecture, priority parked)
-- [[S41081-continuous-norm-and-code-merging-barriers-for-mod-r-point-rank-corrected|S41081]] **proved** continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC (corrects S40925) (proposition)
 - [[S41200-split-extent-error-decomposition-for-mod-r-vector-valued-point-rank|S41200]] **refereed** split extent-error code-merging decomposition for mod-r vector-valued point-rank (NORM-BASED) (theorem, priority high)
 - [[S41201-fidelity-driven-mod-r-vector-valued-point-rank-quadratic-when-L-ge-d|S41201]] **refereed** fidelity-driven mod-r vector-valued point-rank - unconditional full quadratic MVPR(2) when L_Psi >= d for all r >= 0 (NORM-BASED) (theorem, priority high)
 - [[S41202-approximate-rank-MVPR-delta-quadratic-up-to-r-d-over-log-and-low-dim-profile-forcing|S41202]] **refereed** approximate-rank MVPR_delta(2) holds unconditionally up to r < d / (8 log2(2K)) and forces Omega(B / log K) low-dim middle terms (NORM-BASED) (theorem, priority high)
-- [[S41321-stabilizer-code-capture-of-W-m-left-move-chi-delta-destruction-and-r-gg-d-barriers-corrected|S41321]] **proved** exact stabilizer-code capture of W_m, left-move chi_delta-destruction barrier, Z-projection wall, and S39060 MVPR_delta calibration (corrects S41204; NORM-BASED in d) (proposition, priority high)
-- [[S41442-code-capture-quadratic-MVPR-beyond-r-d-over-log-and-entangled-R-span-barrier|S41442]] **proved** Code-capture quadratic MVPR(2) strictly beyond r = d/log d and entangled R-span collapse barrier (NORM-BASED in a-b) (theorem, priority high, declared refereed)
-- [[S41444-unconditional-constant-delta-approximate-and-exact-uniform-W-tower-N-three-halves-m-cubed|S41444]] **proved** Unconditional constant-delta approximate and exact uniform W-tower breakthrough shattering N^(4/3) up to Omega(N^(3/2)) = Omega(m^3) (NORM-BASED) (theorem, priority high, declared refereed)
+- [[S41442-code-capture-quadratic-MVPR-beyond-r-d-over-log-and-entangled-R-span-barrier|S41442]] **refereed** Code-capture quadratic MVPR(2) strictly beyond r = d/log d and entangled R-span collapse barrier (NORM-BASED in a-b) (theorem, priority high)
+- [[S41444-unconditional-constant-delta-approximate-and-exact-uniform-W-tower-N-three-halves-m-cubed|S41444]] **refereed** Unconditional constant-delta approximate and exact uniform W-tower breakthrough shattering N^(4/3) up to Omega(N^(3/2)) = Omega(m^3) (NORM-BASED) (theorem, priority high)
+- [[S42130-stabilizer-code-capture-of-W-m-left-move-chi-delta-destruction-and-MVPR-delta-calibration|S42130]] **refereed** exact stabilizer-code capture of W_m, left-move chi_delta-destruction (no bounded-cost removal of a stabilizer summand), Z-projection wall, and S39060 MVPR_delta calibration (corrects the second sentence of (b) of S41321; NORM-BASED in d) (proposition, priority high)
+- [[S42131-continuous-norm-and-code-merging-barriers-and-gap-law-non-implication-for-mod-r-point-rank|S42131]] **refereed** continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of the consecutive-gap law of S40689 for SC (corrects the last sentence of S41081) (proposition)
 
 ## Dead ends nearby
 
 Refuted and deprecated cards linked to this one. Read their Evidence before trying the same statement.
 
+- [[S41081-continuous-norm-and-code-merging-barriers-for-mod-r-point-rank-corrected|S41081]] **deprecated** continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC (corrects S40925) (proposition), superseded by [[S42131-continuous-norm-and-code-merging-barriers-and-gap-law-non-implication-for-mod-r-point-rank|S42131]]
 - [[S41204-stabilizer-code-capture-of-W-m-left-move-chi-delta-destruction-and-r-gg-d-code-merging-barriers|S41204]] **deprecated** exact stabilizer-code capture of W_m, left-move chi_delta-destruction barrier, Z-projection wall, and S39060 MVPR_delta calibration (NORM-BASED in d) (proposition, priority high), superseded by [[S41321-stabilizer-code-capture-of-W-m-left-move-chi-delta-destruction-and-r-gg-d-barriers-corrected|S41321]]
+- [[S41321-stabilizer-code-capture-of-W-m-left-move-chi-delta-destruction-and-r-gg-d-barriers-corrected|S41321]] **deprecated** exact stabilizer-code capture of W_m, left-move chi_delta-destruction barrier, Z-projection wall, and S39060 MVPR_delta calibration (corrects S41204; NORM-BASED in d) (proposition, priority high), superseded by [[S42130-stabilizer-code-capture-of-W-m-left-move-chi-delta-destruction-and-MVPR-delta-calibration|S42130]]
 
 ## Object indexes
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 179 cards
-- [[object-S0001]] stabilizer rank chi and the T state: 2274 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (52), [[object-S0001--entangled-terms|entangled-terms]] (36)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 195 cards
+- [[object-S0001]] stabilizer rank chi and the T state: 2336 cards; by this card's tags: [[object-S0001--approximate-rank|approximate-rank]] (68), [[object-S0001--entangled-terms|entangled-terms]] (36)
 

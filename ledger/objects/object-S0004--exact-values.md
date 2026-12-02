@@ -10,9 +10,8 @@ The 46 cards of [[object-S0004]] tagged `exact-values` (case ignored), by effect
 - [[S34467-Q-robust-rank-of-W8|S34467]] **open** Q - is chi^(2)(W_8) = 6? A yes gives lambda^(2) <= 3/4 (question, priority parked)
 - [[S38094-Q-exact-chi-W3-cubed-and-W4-cubed|S38094]] **open** Q - is chi(W_3^(x)3) = 5 (no four-term decomposition with terms entangled across every block cut) and is chi(W_4^(x)3) = 8 (product optimal)? (question, priority parked)
 
-## Proved, not refereed (19)
+## Proved, not refereed (18)
 
-- [[S0321-gamma-3-3-equals-3|S0321]] **proved** gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions (computation, priority archived)
 - [[S0323-gamma-3-5-and-3-6-equal-5|S0323]] **proved** gamma(3,5) = gamma(3,6) = 5 (computation, priority archived)
 - [[S0324-gamma-4-5-in-5-6|S0324]] **proved** gamma(4,5) >= 5, so gamma(4,5) in {5, 6} (computation, priority archived)
 - [[S0325-optimal-decomposition-lists-33-34-44|S0325]] **proved** complete lists of optimal decompositions: 2 at (3,3), 11,208 in 483 orbits at (3,4), 39,453 in 597 orbits at (4,4) (computation, priority archived)
@@ -32,10 +31,11 @@ The 46 cards of [[object-S0004]] tagged `exact-values` (case ignored), by effect
 - [[S34280-product-rank-W4-times-Wb-at-least-half-b-plus-three|S34280]] **proved** P_0(4,b) >= ceil(b/2) + 3 for every b >= 5, so P_0(4,7) and P_0(4,8) lie in {7,8} (proposition, priority archived, declared refereed)
 - [[S38092-small-third-layer-values-chi-W3-cubed-in-4-5-cut-product-rank-5|S38092]] **proved** small third-layer values - 4 <= chi(W_3^(x)3) <= 5, equal to 5 for decompositions into products across a block cut; chi(W_a x W_b x W_c) >= gamma(a,b) + 1 for c >= 3 (theorem, priority archived, declared refereed)
 
-## Refereed (18)
+## Refereed (19)
 
 - [[S0030-chi-W-exact|S0030]] **refereed** chi(W_n) = ceil(n/2) (theorem)
 - [[S0063-rho3-exact|S0063]] **refereed** rho_3 = 225/8, F(D^n_3) = (225/8) C(n,3)^(-1) for n >= 10 (theorem)
+- [[S0321-gamma-3-3-equals-3|S0321]] **refereed** gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions (computation, priority archived)
 - [[S0329-chi-D82-le-6-witness|S0329]] **refereed** chi(D^8_2) <= 6: a six-term decomposition of delta_{8,2} (theorem, priority archived)
 - [[S0760-chi-D10-2-le-9|S0760]] **refereed** chi(D^10_2) <= 9 by an exactly verified 9-term witness (computation, priority archived)
 - [[S4507-walsh-W-exact-values|S4507]] **refereed** Walsh form of W - fs(F_{B,1}) lies between ceil(n/2) and min(p,q) + ceil(2|p-q|/3), the minimum over B is ceil(n/2), and fs(sum u_j) = 1, 2, 2, 3 for n <= 4 (theorem, priority archived)

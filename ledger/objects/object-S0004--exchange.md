@@ -14,7 +14,7 @@ The 49 cards of [[object-S0004]] tagged `exchange` (case ignored), by effective 
 - [[S1765-Q-unions-of-layers-depth-le-2|S1765]] **open** is every rank-attaining span of every union of layers of depth <= 2, and does e_min(t_S) = 2 force a unique (hence S_n-invariant) rank-attaining span (question, priority parked)
 - [[S1768-Conj-periodic-unions-of-layers-symmetric-optima|S1768]] **open** Conj - for n >= 7 a union of layers with 4-periodic interior has rank equal to its symmetric rank and only symmetric optimal decompositions, so e_min is n-independent and <= 2 (conjecture, priority parked)
 
-## Proved, not refereed (16)
+## Proved, not refereed (15)
 
 - [[S0720-emin-layer-4-2-is-0|S0720]] **proved** e_min(1_{Lambda_2}) = 0 on F_2^4 (theorem, priority archived, declared refereed)
 - [[S0721-emin-layer-5-2-is-2|S0721]] **proved** e_min(1_{Lambda_2}) = 2 on F_2^5 (theorem, priority archived, declared refereed)
@@ -30,10 +30,9 @@ The 49 cards of [[object-S0004]] tagged `exchange` (case ignored), by effective 
 - [[S1764-symmetric-01-targets-n6-table|S1764]] **proved** unions of layers on 6 qubits - complete optimal lists for the 55 targets with chi <= 3 (max span depth 2), chi = 4 exactly for 24 more, 48 open in [4,6] (computation, priority archived, declared refereed)
 - [[S1766-symmetric-01-targets-n7-table|S1766]] **proved** unions of layers on 7 qubits - complete optimal lists for the 54 targets with chi <= 3 (max span depth 2, e_min = 2 for 36), chi = 4 exactly for 28 more, and chi(t_(3,0)) <= 6 on 7 qubits (computation, priority archived)
 - [[S1767-symmetric-01-targets-n8-ranks-le-4|S1767]] **proved** unions of layers on 8 qubits - complete optimal lists for the 52 targets with chi <= 3 (max span depth 2, e_min = 2 for 36), chi = 4 exactly for 20 more, the other 439 have chi >= 4 (computation, priority archived)
-- [[S37971-SH-exists-iff-symmetric-optimal-summand-kill-ESM-from-Z-summand|S37971]] **proved** optimal-summand forms - the most terms fixed by +-Q over optimal decompositions equals the largest chi of a Q-symmetric optimal summand; so SH-exists is exactly a large X-symmetric optimal summand, a Z_iZ_j-antisymmetric optimal summand of rank g gives a pair move killing g terms, and a product optimal summand v (x) tau gives drop d chi(v) (theorem, priority archived, declared refereed)
 - [[S38130-kill-form-of-ESM-equivalent-to-Z-antisymmetric-optimal-summand-up-to-three|S38130]] **proved** kill form of ESM equals a Z-antisymmetric optimal summand up to a factor 3 - the most terms of an optimal decomposition of W_m (x) W_m (x) W_c killed by <00|_ij lies between max(s(Z_i), s(Z_iZ_j)) and 2 s(Z_i) + s(Z_iZ_j), s(P) the largest rank of a P-antisymmetric optimal summand (proposition, priority archived)
 
-## Refereed (24)
+## Refereed (25)
 
 - [[S0185-W-depth-restriction-bounds|S0185]] **refereed** depth of optimal decompositions of W_n: lossless restriction for even n, e_max(W_n) <= e_max(W_{n-2}) + 2, and <= 2 for n <= 6 (proposition, priority archived)
 - [[S0359-log-exchange-law-implies-exact-D5|S0359]] **refereed** the universal exchange law in log form (S0157) gives chi(D^n_5) = Omega((n/log n)^5) (theorem, priority archived)
@@ -57,6 +56,7 @@ The 49 cards of [[object-S0004]] tagged `exchange` (case ignored), by effective 
 - [[S1627-glued-deep-layer-spans-miss-rank-by-4L|S1627]] **refereed** the glued deep spans of the second layer have dimension exactly chi(D^(n-1)_2) + ceil((n-1)/2) + 4L, so they miss rank-attainment by at least 4L; parity-respecting versions exist (sketch) (proposition, priority archived, inherited)
 - [[S4195-layer-depth-le-2-implies-goal-corrected-general-e|S4195]] **refereed** S0727 (layer exchange depth <= 2) implies the goal with exponent 3 - eps, S0624, S1125, and chi(T^m) = 2^(Omega(m / log m)), with the k = 2 threshold corrected for general e (theorem, priority high)
 - [[S4225-Zi-invariance-dichotomy-corrected|S4225]] **refereed** Z_i dichotomy, corrected: a rank-attaining decomposition of the layer with P-invariant span exists iff the ranks of the two projections add; depth equality only for Z-type P (proposition, priority archived)
+- [[S37971-SH-exists-iff-symmetric-optimal-summand-kill-ESM-from-Z-summand|S37971]] **refereed** optimal-summand forms - the most terms fixed by +-Q over optimal decompositions equals the largest chi of a Q-symmetric optimal summand; so SH-exists is exactly a large X-symmetric optimal summand, a Z_iZ_j-antisymmetric optimal summand of rank g gives a pair move killing g terms, and a product optimal summand v (x) tau gives drop d chi(v) (theorem, priority archived)
 - [[S37974-ZZ-invariance-defect-of-optimal-spans-at-least-split-deficit|S37974]] **refereed** invariance defect - for every decomposition T of W_m (x) W_m (x) W_c with chi terms and every pair i,j of the third block, dim(span T + Z_iZ_j span T) - |T| is at least the split deficit chi(phi_(c-2)) + gamma(m,m) - chi(phi_c); so an optimal span is Z_iZ_j-invariant only when the split decomposition is optimal (proposition, priority archived)
 - [[S38680-span-form-of-BK-star-symmetries-exchange-and-phi-fixing-maps-add-no-freedom|S38680]] **refereed** Span form of BK* - the kernel of an admissible map on an optimal span is at most chi(Phi) - chi(F Phi); admissible Phi-fixing maps (all Clifford symmetries) and exchange inside a span never raise it (theorem, priority archived)
 

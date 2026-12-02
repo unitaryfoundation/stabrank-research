@@ -12,7 +12,7 @@ The 58 cards of [[object-S0004]] tagged `exact` (case ignored), by effective sta
 - [[S0407-Q-layer-nontrivial-invariant-subweb|S0407]] **open** does some minimal-depth rank-attaining decomposition of the layer have a non-trivially Pauli-invariant deep sub-web? (question, priority parked)
 - [[S0622-Conj-some-fixed-layer-superquadratic|S0622]] **open** Conj - some fixed Dicke layer k has exact chi(D^n_k) >= n^(2+eps) (conjecture, priority parked)
 
-## Proved, not refereed (16)
+## Proved, not refereed (15)
 
 - [[S0720-emin-layer-4-2-is-0|S0720]] **proved** e_min(1_{Lambda_2}) = 0 on F_2^4 (theorem, priority archived, declared refereed)
 - [[S0721-emin-layer-5-2-is-2|S0721]] **proved** e_min(1_{Lambda_2}) = 2 on F_2^5 (theorem, priority archived, declared refereed)
@@ -27,11 +27,10 @@ The 58 cards of [[object-S0004]] tagged `exact` (case ignored), by effective sta
 - [[S1764-symmetric-01-targets-n6-table|S1764]] **proved** unions of layers on 6 qubits - complete optimal lists for the 55 targets with chi <= 3 (max span depth 2), chi = 4 exactly for 24 more, 48 open in [4,6] (computation, priority archived, declared refereed)
 - [[S1766-symmetric-01-targets-n7-table|S1766]] **proved** unions of layers on 7 qubits - complete optimal lists for the 54 targets with chi <= 3 (max span depth 2, e_min = 2 for 36), chi = 4 exactly for 28 more, and chi(t_(3,0)) <= 6 on 7 qubits (computation, priority archived)
 - [[S1767-symmetric-01-targets-n8-ranks-le-4|S1767]] **proved** unions of layers on 8 qubits - complete optimal lists for the 52 targets with chi <= 3 (max span depth 2, e_min = 2 for 36), chi = 4 exactly for 20 more, the other 439 have chi >= 4 (computation, priority archived)
-- [[S4485-small-values-of-Q-and-no-additive-recursion|S4485]] **proved** Q(1) = Q(2) = 2, Q(3) = Q(4) = 4, fs(D^4_1) = 4; additive recursions for fs of layers fail at (4,0) and, with k-1, at (2,1), (4,1) (proposition, priority archived, declared refereed)
 - [[S35000-exact-verification-of-round-52-constructions|S35000]] **proved** exact computer verification of the explicit constructions of round 52 (hexad tile, W gadget family, h_2(6) hulls, robust W families, W_4 x W_b products, pure psi_(3,3), cleaning families, seven-family, six-Clifford relation, star) (computation, priority archived, declared refereed)
 - [[S35150-L5-exhaustive-search-corrected-statement|S35150]] **proved** L5 by exhaustive exact search (corrected count) - among the 464289 three-dim subspaces of the 4-qubit odd sector spanned by W_4 and stabilizer states, none holds five stabilizer states in general position (at most four) (computation, priority archived)
 
-## Refereed (31)
+## Refereed (32)
 
 - [[S0041-layer-decomposition-notation|S0041]] **refereed** layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth (definition)
 - [[S0185-W-depth-restriction-bounds|S0185]] **refereed** depth of optimal decompositions of W_n: lossless restriction for even n, e_max(W_n) <= e_max(W_{n-2}) + 2, and <= 2 for n <= 6 (proposition, priority archived)
@@ -63,6 +62,7 @@ The 58 cards of [[object-S0004]] tagged `exact` (case ignored), by effective sta
 - [[S2442-unconditional-superlinear-and-quadratic-dicke-rank-bounds|S2442]] **refereed** unconditional Omega(k_*^2 log^2(2n/k_*) / log n) exact and robust approximate stabilizer rank lower bounds for Dicke states D^n_k across all regimes (theorem, priority high)
 - [[S4195-layer-depth-le-2-implies-goal-corrected-general-e|S4195]] **refereed** S0727 (layer exchange depth <= 2) implies the goal with exponent 3 - eps, S0624, S1125, and chi(T^m) = 2^(Omega(m / log m)), with the k = 2 threshold corrected for general e (theorem, priority high)
 - [[S4225-Zi-invariance-dichotomy-corrected|S4225]] **refereed** Z_i dichotomy, corrected: a rank-attaining decomposition of the layer with P-invariant span exists iff the ranks of the two projections add; depth equality only for Z-type P (proposition, priority archived)
+- [[S4485-small-values-of-Q-and-no-additive-recursion|S4485]] **refereed** Q(1) = Q(2) = 2, Q(3) = Q(4) = 4, fs(D^4_1) = 4; additive recursions for fs of layers fail at (4,0) and, with k-1, at (2,1), (4,1) (proposition, priority archived)
 - [[S35092-optimal-decompositions-of-W5-and-W6-enumerated|S35092]] **refereed** all optimal decompositions of W_4, W_5, W_6 - exactly 15, 197 and 827, with their support-dimension profiles (computation, priority archived)
 
 ## Deprecated: withdrawn statements (6)
