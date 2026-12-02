@@ -1,0 +1,13 @@
+n=2: 60 stabilizer states
+  rank-1 decompositions: 0; rank-2 decompositions: 1
+  terms: [[0j, (1+0j), (1+0j), 0j], [(1+0j), 0j, 0j, 1j]]
+  C fixes T^n: True | X^n K fixes T^n: True | K fixes T^n: False
+  orbits under unitary <C_i, S_n>: sizes [1]
+  orbits under with X^n K: sizes [1]
+n=3: 1080 stabilizer states
+  rank-1 decompositions: 0; rank-2 decompositions: 0
+  rank-3 decompositions: 16
+  C fixes T^n: True | X^n K fixes T^n: True | K fixes T^n: False
+  orbits under unitary <C_i, S_n>: sizes [8, 8]
+  orbits under with X^n K: sizes [8, 8]
+[run_capped] done, peak RSS 0.03 GiB, exit 0

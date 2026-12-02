@@ -26,4 +26,8 @@ It is in "Proved, awaiting a referee", and the refereed cards S0013 ($\chi(T^7)\
 
 ## Log
 
-- 2026-12-02 run 5: claimed.
+- 2026-12-02 run 5: claimed. `verify_t2_t3.py` run under `run_capped.py --gib 2` (peak 0.03 GiB),
+  output in `verify_t2_t3.log`: 60 and 1080 stabilizer states; for $n=2$ no rank-1 and exactly one
+  rank-2 decomposition, $\{\ket{01}+\ket{10},\ \ket{00}+i\ket{11}\}$; for $n=3$ no rank $\le2$ and
+  exactly 16 rank-3 decompositions, orbits $8+8$ under both the unitary group and with $X^{\otimes n}K$.
+  Fresh referee started on the card, the round 10 tables, the script and the log.
