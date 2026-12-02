@@ -27,3 +27,7 @@ and the cards the proof uses (S0001, S0004, S38251, S38190), and re-derives each
 ## Log
 
 - 2026-12-02 run 9: claim opened.
+- 2026-12-02 run 9: fresh-context referee (`referees.md#01-referee-s38850`): Correct. Every clause
+  re-derived; $l'\le m$ is not needed in (b); the slice count of S38251(a) holds for any spanning
+  set and every $m$, so S38251 is added to the card's `uses`; (d) matches TG$'$ of S38190 with
+  $m_0'=\max(m_0,l)$. Card S38850 set to refereed.
