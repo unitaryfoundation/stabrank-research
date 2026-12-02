@@ -16,4 +16,11 @@ Link to the live card [[S42084]] (Q DENSE, chain S42084 -> [[S42085]] (refereed)
 
 ## Log
 
-- Claimed.
+- Claimed (pull request 83). Overlap check: open PRs 69, 77, 79 (mine), 80, 81, 82; none on S42094 or S42084.
+- Quotient reduction (Lemma 3 of `01-half-k6.md`) implemented in `half_cost.py`; it reproduces run 15 for $k\le5$ (maxima $0,1,1,2,2$; function counts identical).
+- $k=6$: 4922775 functions, 10323 distinct quotient zero sets, maximum cost $3=\lfloor6/2\rfloor$ (`half_cost.log`). So HALF holds for $k\le6$, and the bound is attained by three checks (Lemma 5). Card [[S42095]].
+- Conditional theorem: HALF implies every ball-supported synthesis (interfering or not, sums of $2^{o(K)}$ ball-supported outputs) has $\tau\ge1.60528021-6.3056702\varepsilon$, so [[S42084]] would need $\varepsilon<0.00055655$. Card [[S42096]].
+- Proof attempt for HALF, stalled: $|T\rangle^{\otimes2}=\phi_{\rm even}+\omega\phi_{\rm odd}$ writes an image of $2m$ $T$ states as a sum of $2^m$ stabilizer functions of $z$, but supports of sums of two stabilizer functions can have large cost ($1+(-1)^{Q(z)}$ with $Q$ of rank $2r$ has cost $r$), so "cost at most $\log_2$ of the number of terms" is false. The quotient bounds the rank of such relative forms by $k$; a proof must use more than the term count. The greedy bound $c_g\le\lceil\log_2(|Z|+1)\rceil$ (each functional removes half of $Z+g$ on average) is too weak when the zero set is large.
+- Observation: for $k\le6$ the case $d=k$ adds no zero set beyond $d<k$.
+- Literature (search 2026-12-02: "T-count lower bound support of quantum state affine subspace Clifford+T postselection"): Gosset, Kothari and Wu (arXiv:2411.04790) bound T-counts by counting circuits; arXiv:2610.38189 treats oracle T-counts with affine pieces; nothing on the affine cost of supports was found.
+- Not done: $k=7$ ($2^{28}$ functions at $d=7$); a proof of HALF.

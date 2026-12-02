@@ -8,7 +8,7 @@ priority: normal
 date: 2026-12-02
 round: attacks/auto-S42094-half-cost
 uses: [S42260]
-related: [S42084, S42089, S42261, S42265, S42086, S42262]
+related: [S42084, S42089, S42261, S42265, S42086, S42262, S42095, S42096]
 proofs: []
 referees: []
 tags: [T-count, T-state, barrier, conjecture]
