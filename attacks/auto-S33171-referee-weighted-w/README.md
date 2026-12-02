@@ -25,3 +25,5 @@ which is no longer in the repository, so the referee checks it directly.
 ## Log
 
 - 2026-12-02 run 8: claimed.
+- 2026-12-02 run 8: `referees.md#01-referee-s33171`, verdict Correct; (P1) proved in its Section 2. S33171 set
+  to `refereed`; priority stays `archived`.
