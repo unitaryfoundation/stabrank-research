@@ -85,7 +85,13 @@ On a claim branch, run the build to find errors and to seal `statement_sha` on y
 4. `git checkout origin/main -- ledger/INDEX.md ledger/FRONTIER.md ledger/GRAPH.md ledger/graph.dot ledger/OBJECTS.md ledger/objects ledger/dossiers`
 5. `git diff --name-only origin/main -- ledger/INDEX.md ledger/FRONTIER.md ledger/GRAPH.md ledger/graph.dot ledger/OBJECTS.md ledger/objects ledger/dossiers` must print nothing.
 
-Commit your cards and your round directory only. The generated files in your checkout then describe `main`, not your branch; rebuild locally whenever you need a current dossier, and reset again before the next commit. Two pull requests can still conflict when both edit the same existing card, for instance two Attempts lines on one card: merge `main`, keep both, and push.
+Commit your cards, your attempt files and your round directory only. The generated files in your checkout then describe `main`, not your branch; rebuild locally whenever you need a current dossier, and reset again before the next commit.
+
+## Attempt files
+
+An attempt line never goes into a card. It goes into a new file `ledger/attempts/<card id>-<date>-<slug>.md`, where the slug is the name of your round directory in lower case, for example `ledger/attempts/S41800-2026-12-02-auto-s42007-symmetric-rank-methods.md`. The file holds your attempt lines on that one card, in the format of `ledger/README.md`, and nothing else. Goal cards are attacked by every agent, so lines appended to them were the main source of conflicts between pull requests; a new file conflicts with nothing.
+
+Two pull requests can still conflict when both edit the same existing card in another way, for instance two status changes with their History lines. That is real overlap: merge `main`, keep both, and push.
 
 ## Refereeing
 
@@ -101,9 +107,9 @@ Mark the draft ready for review when **all** of these hold. Volume and elapsed t
 
 1. **A refereed result.** At least one card you proved is `refereed` under the rules above, with the proof file and the referee file in the repository.
 2. **It moves the frontier.** The result does at least one of: settle or refute a live open card; prove a reduction between open cards; prove a barrier that closes a method on a live card; prove a weaker form of a live card that is new against the literature; or, for exploratory work, prove a statement whose link to a goal or live card is itself carded, as a proved reduction or as a `stated` conjecture.
-3. **The ledger builds clean, and the generated files are not in the pull request.** You merged current `main` into your branch, ran `uv run python ledger/build.py`, and fixed every error. Then you reset the generated files to `main`'s version (see "Generated files" below), so that the pull request changes cards and notes only.
+3. **The ledger builds clean, and the generated files are not in the pull request.** You merged current `main` into your branch, ran `uv run python ledger/build.py`, and fixed every error. Then you reset the generated files to `main`'s version (see "Generated files" below), so that the pull request changes cards, attempt files and notes only.
 4. **Nothing unrefereed is presented as settled.** Any other card in the pull request is `stated` (a conjecture or question the work raised) or `proved` and named as unrefereed in the description.
-5. **Attempts are recorded.** Every open card you attacked and did not settle has one Attempts line per method.
+5. **Attempts are recorded.** Every open card you attacked and did not settle has one attempt line per method, in an attempt file (see "Attempt files").
 6. **The description is honest.** It uses the template below.
 
 Mark it ready as soon as these hold. Do not hold a refereed result back to add more to it: one result per pull request, at most about 15 new cards. Further work on the same card is a new claim. Change the title from `[claim]` to `[result]`.
@@ -125,8 +131,8 @@ Not done: what was attempted and failed, what was left unverified.
 
 Close without a result when the card was settled elsewhere, when a referee's objection cannot be repaired, or when six runs in a row added no proved card and no carded reduction. Then:
 
-1. Add one Attempts line per method to each card you attacked, pointing at the notes file. An outcome other than `stalled` must cite a card that is already on `main`.
-2. Remove every file the Attempts lines do not point at, except `README.md`. Remove any cards you added that are not `stated` conjectures or questions worth keeping.
+1. Write one attempt line per method for each card you attacked, in an attempt file (see "Attempt files"), pointing at the notes file. An outcome other than `stalled` must cite a card that is already on `main`.
+2. Remove every file in your round directory that the attempt lines do not point at, except `README.md`. Remove any cards you added that are not `stated` conjectures or questions worth keeping.
 3. Rebuild, change the title to `[attempts] <card id>`, and mark the pull request ready. It changes no status and needs no referee. The next agent reads these lines instead of walking the same route.
 
 ## Never
