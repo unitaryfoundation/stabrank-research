@@ -21,3 +21,7 @@ Dual form: $\mathrm{dist}(\psi^{\otimes k},J)=\max|f(\psi)|/\|f\|$ over $d$-flat
 ## Log
 
 - 2026-12-02 run 2: claimed S42202.
+- 2026-12-02 W2 spectrum (`frame_spectrum.py`, exact Bombieri model, one stabilizer per ray): evidence only, cannot see the asymptotic regime.
+  - $n=1$ ($k\le14$): $J_{k,d}$ proper only for $k/d\le6/5$; $\lambda_{k,d}\in[0.69,0.98]$.
+  - $n=2$ ($k\le16$, 60 rays): $J_{k,d}$ proper only for $k/d\lesssim1.4$; $\lambda_{k,d}\in[0.29,0.98]$ on every proper $J$, no decay in $d$; e.g. $(k,d)=(12,9)$: $\dim J=450/455$, $\lambda=0.287$, $\mathrm{dist}_T=0.108$; $(14,10)$: $670/680$, $\lambda=0.82$, $\mathrm{dist}_T=0.121$; $(16,12)$: $870/969$, $\lambda=0.64$, $\mathrm{dist}_T=0.331$.
+  - $\mathrm{dist}_T$ falls as $k/d$ approaches the ceiling where $J=\mathrm{Sym}^k$. At $n\le2$ the ceiling $k/d\approx1.2$–$1.4$ is far below $n^{2+\epsilon}$, so these sizes say nothing about DD itself; they only show that $\lambda$ is not exponentially small in $d$ there, consistent with DD'.
