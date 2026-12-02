@@ -28,7 +28,7 @@ The 159 cards of [[object-S0004]] tagged `lower-bound` (case ignored), by effect
 - [[S34468-Q-growth-of-robust-excess-of-W|S34468]] **open** Q - is the robust excess chi^(2)(W_b) - ceil(b/2) unbounded, and is its growth linear (lambda^(2) > 1/2)? (question, priority parked)
 - [[S35263-Q-triple-W-product-superquadratic|S35263]] **open** Q3W_2 - is chi(W_m (x) W_m (x) W_m) >= m^(2+eps) for some eps > 0? (implied by S35211, implies the goal) (question, priority parked)
 
-## Proved, not refereed (53)
+## Proved, not refereed (52)
 
 - [[S0328-D72-rank-4-exclusion|S0328]] **proved** delta_{7,2} has no four-term decomposition: chi(D^7_2) >= 5, hence chi(D^8_2), chi(D^8_3), chi(D^9_4) >= 5 (computation, priority archived)
 - [[S32833-few-max-entangled-terms-implies-slope|S32833]] **proved** reduction - a bound |T_max| <= (1/2 - eps) b on optimal decompositions of psi_{a,b} gives lambda(a) >= 1/2 + eps/(a-1+K_a) (theorem, priority archived, declared refereed, inherited)
@@ -81,10 +81,9 @@ The 159 cards of [[object-S0004]] tagged `lower-bound` (case ignored), by effect
 - [[S41444-unconditional-constant-delta-approximate-and-exact-uniform-W-tower-N-three-halves-m-cubed|S41444]] **proved** Unconditional constant-delta approximate and exact uniform W-tower breakthrough shattering N^(4/3) up to Omega(N^(3/2)) = Omega(m^3) (NORM-BASED) (theorem, priority high, declared refereed)
 - [[S41447-tensor-monotonicity-of-chi-delta-and-constant-delta-approximate-rank-for-W-tower-tensor-Phi|S41447]] **proved** Tensor monotonicity of chi_delta and constant-delta approximate stabilizer rank upgrade for W_m^(x)J tensor Phi (NORM-BASED in b) (theorem, priority high, declared refereed)
 - [[S41481-Dicke-and-W-tower-consequences-of-SRE-gamma-and-unconditional-Psi-q-bounds-corrected|S41481]] **proved** Dicke-state and W-tower consequences of SRE_gamma (S41166) - superquadratic chi(D^n_k) = Omega(n^(1/gamma)) across all linear layers including k = floor(n/2), exact (n,k) thresholds, and unconditional Omega(n^2/log n) bounds (corrects S41405) (theorem, priority archived)
-- [[S41574-every-dicke-layer-bounded-below-by-T-power-at-min-k-n-minus-k|S41574]] **proved** chi(D^n_k) >= chi(D^(2m)_m) >= chi(T^m)/(m+1) >= 2^(c_T m)/(m+1) with m = min(k, n-k) - what c_T > 0 gives at every Dicke layer (proposition)
 - [[S41822-exponential-exact-stabilizer-rank-of-binary-dicke-states|S41822]] **proved** Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T >= 0.00574596 (theorem, declared refereed)
 
-## Refereed (69)
+## Refereed (70)
 
 - [[S0030-chi-W-exact|S0030]] **refereed** chi(W_n) = ceil(n/2) (theorem)
 - [[S0062-robust-linear-bounds|S0062]] **refereed** robust linear bounds chi_delta(W_n), chi_delta(D^n_k) at every delta < 1 (theorem)
@@ -155,6 +154,7 @@ The 159 cards of [[object-S0004]] tagged `lower-bound` (case ignored), by effect
 - [[S40684-multi-block-linear-absorption-breaks-m-squared-to-Jm-squared-over-log-and-uniform-Dicke-all-k|S40684]] **refereed** multi-block linear absorption breaks m^2 up to (Jm)^2 / log(Jm) and uniform Dicke linear absorption up to n^2 / log n for all 1 <= k <= n - 1 (NORM-BASED) (theorem, priority archived)
 - [[S40923-multi-block-robust-shell-E-infinity-lower-bound-for-W-m-tensor-J|S40923]] **refereed** multi-block robust shell-E_infinity lower bound for chi^(g)(W_m^(x)J) and average-Schmidt-rank W_m^(x)J tensor Phi (NORM-BASED) (theorem, priority high)
 - [[S41203-unconditional-general-entangled-bounds-for-W-tensor-Phi-beating-N-four-thirds-for-W-tower-tensor-magic|S41203]] **refereed** unconditional general-entangled bounds for W_a tensor Phi and W_m^(x)J tensor Phi breaking N^(4/3) up to N^(3/2)/log N for W-tower tensor magic and Dicke (NORM-BASED) (theorem, priority high)
+- [[S41574-every-dicke-layer-bounded-below-by-T-power-at-min-k-n-minus-k|S41574]] **refereed** chi(D^n_k) >= chi(D^(2m)_m) >= chi(T^m)/(m+1) >= 2^(c_T m)/(m+1) with m = min(k, n-k) - what c_T > 0 gives at every Dicke layer (proposition)
 
 ## Deprecated: withdrawn statements (16)
 

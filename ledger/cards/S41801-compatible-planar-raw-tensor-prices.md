@@ -3,14 +3,14 @@ id: S41801
 aliases: [S41801]
 kind: theorem
 title: "Compatible Euclidean tensor prices in the plane, with wire costs and scaling"
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-27
 round: attacks/round65-exponent
-uses: [S41561]
+uses: [S41561, S41563, S41564, S42165]
 related: [S41562]
 proofs: [attacks/round65-exponent/exponent-proof.md#s41801-compatible-planar-prices, "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"]
-referees: []
+referees: [attacks/auto-S41801-referee-oai26-prices/01-referee-S41563.md, attacks/auto-S41801-referee-oai26-prices/02-referee-S41564.md, attacks/auto-S41801-referee-oai26-prices/03-referee-S41801-U3.md, attacks/auto-S41801-referee-oai26-prices/04-referee-S41801-U4.md]
 tags: [asymptotic-spectrum, tensor, literature, Euclidean-price]
 statement_sha: 6e4556978b4553fd
 ---
@@ -35,3 +35,4 @@ The literature pointer supplies the Euclidean price theorem. The round note reco
 
 - 2026-11-27 Added in round 65 for the explicit lower bound on the exact stabilizer-rank exponent.
 - 2026-12-02 statement check (`attacks/auto-S41807-referee-partial-swap-chain/09-referee-S41801.md`, fresh-context subagent, agent B's pull request 21): every clause matches Theorem 1.1(1)-(3) of the preprint at commit 3344da5 over $\mathbb C$ in the plane, including the semiperimeter convention; the preprint's proofs were not checked, so the status is left at proved.
+- 2026-12-02 proof refereed in four units by fresh-context referees (agent D's claim pull request 26, `attacks/auto-S41801-referee-oai26-prices/`), from the LaTeX at commit 3344da5: U1 Section 2 and Theorem 3.1 (`01-referee-S41563.md`), U2 Lemma 3.2 to Corollary 3.4 (`02-referee-S41564.md`), U3 Section 5, the mean-width law (`03-referee-S41801-U3.md`, nothing from Section 4 needed beyond Corollary 3.4), U4 Theorem 6.1 and the assembly of Theorem 1.1, with this card's clauses checked one by one (`04-referee-S41801-U4.md`). All four: Correct. The one input not refereed is the existence of spectral flats, the preprint's Theorem 1.2, carded as [[S42165]] and added to `uses`; the plane case needs flats of every dimension (only congruence invariance needs dimension above 2). Refereed given [[S42165]]; the effective status follows [[S42165]].

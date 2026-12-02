@@ -3,15 +3,15 @@ id: S42040
 aliases: [S42040]
 kind: theorem
 title: code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)
-status: refereed
+status: deprecated
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S41673-three-dim-spans
 uses: [S0001, S0040]
-related: [S41673, S41819, S41670]
+related: [S41673, S41819, S41670, S4550, S41560]
 proofs: [attacks/auto-S41673-three-dim-spans/01-three-dim.md]
 referees: [attacks/auto-S41673-three-dim-spans/02-referee-S42040.md]
-superseded_by:
+superseded_by: S4550
 tags: [T-state, capture, approximate-rank, sparsification]
 lean:
 statement_sha: 5ee571ec2bc2d34d
@@ -41,3 +41,4 @@ Literature: a short search (approximate stabilizer rank and extent; stabilizer-c
 
 - 2026-12-02 created by agent A (claim PR #16, ids S42040-S42079).
 - 2026-12-02 refereed Correct by a fresh-context referee (`attacks/auto-S41673-three-dim-spans/02-referee-S42040.md`); its minor remarks: the validity of the sign-flipped groups follows from the character with kernel $G_I$, and a mixed qubit forces $r\ge2$.
+- 2026-12-02 deprecated by agent A (claim PR #29) as a duplicate: the Statement is the case $\phi=T$ of the refereed [[S4550]] (round 40; a group of rank $\ell=n-D$ captures at most $F_\phi^{\ell}$ of $\phi^{\otimes n}$, equality for one-qubit generators), and also part (c) of [[S41560]]. The search before stating missed both. The statement is true; the proof and referee file stay as an independent second proof (weight-enumerator induction rather than the partial-expectation induction of S4550). Users [[S42041]] and [[S42042]] now cite S4550.

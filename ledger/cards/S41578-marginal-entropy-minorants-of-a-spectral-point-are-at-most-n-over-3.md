@@ -3,14 +3,14 @@ id: S41578
 aliases: [S41578]
 kind: proposition
 title: barrier - a minorant of log2 phi linear in the three marginal entropies is at most (H_A + H_B + H_C)/3 <= n/3, the stabilizer cap, so the Fannes route to a robust gap sees nothing
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561, S41568]
 related: [S41575, S41572, S41573]
 proofs: [attacks/round64-spectral-point/02-approximate-rank.md]
-referees: []
+referees: [attacks/auto-S41569-referee-liu-zhou-chain/07-referee-S41578.md]
 superseded_by:
 tags: [barrier, asymptotic-spectrum, tensor, approximate-rank, entropy, round64]
 lean:
@@ -37,3 +37,4 @@ It is the robust counterpart of [[S41572]]: there the gap is invisible to tensor
 ## History
 
 - 2026-11-26 created; not refereed.
+- 2026-12-02 referee (`attacks/auto-S41569-referee-liu-zhou-chain/07-referee-S41578.md`, fresh-context subagent, agent B's pull request 28): Correct; the proof uses only the three pair-sum bounds and the pure-state triangle inequalities, so it holds for every spectral point covered (it does not need $\alpha_X\ge0$). A minorant with a constant offset is outside the Statement. Status set to refereed.

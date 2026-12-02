@@ -3,7 +3,7 @@ id: S41569
 aliases: [S41569]
 kind: theorem
 title: reduction - the strict-gap spectral point S41565 implies c_T > 0, with c_T >= log2(2^(-j) phi(Psi)) / (4 (2^(3j) - 1)) (Liu-Zhou Theorem 1, transfer through S0307)
-status: proved
+status: refereed
 priority: high
 date: 2026-11-26
 round: attacks/round64-spectral-point
@@ -12,7 +12,7 @@ assumes: []
 concludes: []
 related: [S0023, S0308, S41565, S41566, S41570, S41571]
 proofs: [attacks/round64-spectral-point/01-liu-zhou-analysis.md, "literature: Liu, Zhou, An exponential lower bound on the exact stabilizer rank, hexagon:2611.01073v1 (2026-11-25), Theorem 1"]
-referees: []
+referees: [attacks/auto-S41569-referee-liu-zhou-chain/03-referee-S41569.md]
 superseded_by:
 tags: [reduction, T-state, lower-bound, asymptotic-spectrum, transfer, exponent, round64]
 lean:
@@ -43,3 +43,4 @@ Scope. Exact stabilizer rank only: [[S41568]] needs an exact decomposition and [
 
 - 2026-11-26 created; proof checked by the carding agent, not refereed.
 - 2026-11-27 The hypotheses were discharged. The application of this implication, including its proved hypotheses, is recorded in the dependencies of [[S41570]].
+- 2026-12-02 referee (`attacks/auto-S41569-referee-liu-zhou-chain/03-referee-S41569.md`, fresh-context subagent, agent B's pull request 28): Correct; [[S0307]] is applied with $d=3j$ qubits (not the register dimension $2^j$), giving the constant $4(2^{3j}-1)$, and its non-stabilizer hypothesis follows from [[S41568]] with $n=3j$. Status set to refereed.

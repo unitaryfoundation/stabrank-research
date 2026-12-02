@@ -3,14 +3,14 @@ id: S41564
 aliases: [S41564]
 kind: theorem
 title: OAI26 midpoint uniqueness - two parties that are both spectral midpoints of a and b are at spectral distance zero
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S41561]
 related: [S41562, S41563, S41565]
 proofs: [attacks/round65-exponent/liu-zhou-source-check.md, "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"]
-referees: []
+referees: [attacks/auto-S41801-referee-oai26-prices/02-referee-S41564.md, attacks/auto-S41801-referee-oai26-prices/01-referee-S41563.md]
 superseded_by:
 tags: [asymptotic-spectrum, tensor, literature, OAI26, round64]
 lean:
@@ -37,3 +37,4 @@ Liu and Zhou, `hexagon:2611.01073v1`, page 4. Checks: `attacks/round64-spectral-
 
 - 2026-11-26 created from the quotation in Liu–Zhou. To settle: obtain the OpenAI manuscript and referee Corollary 3.4.
 - 2026-11-27 Settled from the cited preprint, Corollary 3.4. The source comparison is recorded in `attacks/round65-exponent/liu-zhou-source-check.md`.
+- 2026-12-02 referee U2 (`attacks/auto-S41801-referee-oai26-prices/02-referee-S41564.md`), fresh context, checked prices.tex 407-608 from the LaTeX at commit 3344da5: the exterior-algebra identity and level choice, Lemma 3.2, Proposition 3.3 (joint convexity, every real $t$), Corollary 3.4 and (3.4). Verdict: Correct; the card follows from (3.4) with $c=a$, $e=b$, $t=\frac12$, with no property of the field. U2 took Section 2 and Theorem 3.1(1) as given; those were checked by referee U1 (`attacks/auto-S41801-referee-oai26-prices/01-referee-S41563.md`, Correct). Expository points only (the split values in Prop 3.3 must not depend on $n$; the union in Cor 3.4 is transfinite). Refereed (claim pull request 26).
