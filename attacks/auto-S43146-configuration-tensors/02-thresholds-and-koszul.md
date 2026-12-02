@@ -33,6 +33,15 @@ Reading the table:
 - **Middle layers lose.** They have border rank well above their flattening rank, so they are worse than $\mathcal L_1^{\otimes b}$.
 - **Four qubits, layers 1 to 3.** The bound $70$ gives $\rho\ge5.0$, between the needed $4.96$ and $\mathcal L_1^{\otimes4}$'s $5.0625$. If $\underline R=70$ were attained it would give $c=0.4195>a$, a rate of $0.0685$: above 0.0656, below 0.07.
 
+At $p=4$ ($n=9$) the four-qubit row gives only $67.2$ (rank 4704). The best lower bound stays $70$, and the trivial upper bound is $81$ (restriction of $W^{\otimes4}$).
+- The row beats $\mathcal L_1$ only if $\underline R=70$ exactly, since $71/14>(\frac32)^4$.
+- It cannot reach 0.07, since $70/14=5.0>4.96$.
+
+**Five qubits, layers 1 to 4** ($S=30$, $B=C=210$):
+- Koszul gives $150$, $166.7$ and $175$ at $p=1,2,3$ ($n=3,5,7$), all below the flattening rank $210$. The full-$A$ $p=1$ step exceeded the 6 GiB cap and was killed by `run_capped`.
+- So the best lower bound is $210$, ratio $7.0$, against $7.41$ needed for 0.07 and $(\frac32)^5=7.59$ for $\mathcal L_1$. The trivial upper bound is $243$.
+- The row is undecided: Koszul flattenings are too weak at this size.
+
 ## 3. A pattern
 
 In every row, the Koszul bound is at least $(\frac32)^bS$, the value at which $\rho$ equals $\mathcal L_1$'s:

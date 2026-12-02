@@ -34,3 +34,7 @@ S43146-S43185 (reserved in the claim pull request).
   - **Koszul bounds close most candidates.** The two-qubit $\langle2,2,5\rangle$ mixture (both identifications tested) and the middle layers at $b=2,3,4$ are all closed.
   - **Still open.** Four-qubit layers 1 to 3: $\underline R\ge70$ against the 69 needed for 0.07 and the 70.9 of $\mathcal L_1^{\otimes4}$.
   - **Pattern.** Border rank is at least $(3/2)^bS$ in every case computed.
+  - **Four qubits at $p=4$.** The bound is only 67.2, so 70 stays best.
+- 2026-12-02 run 25, continued: `03-matmul-targets.md`.
+  - **Counting does not cap the method.** Under the VW26 exponents, a single matrix-multiplication target $\langle2^P,2^P,2^Q\rangle^{\otimes m}$ has $c\to\frac12-\frac1{8k}$, which passes the 0.07 bar at $k\ge1.6$. The $(3/2)^bS$ pattern is therefore a finite-size effect.
+  - **The real question.** Realizability: does the Pauli configuration of $T^{\otimes b}$ degenerate to matrix-multiplication tensors with $|G|\approx\tilde R$? S43146 will be stated in this form.
