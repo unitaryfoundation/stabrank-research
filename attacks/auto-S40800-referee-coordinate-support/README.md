@@ -29,4 +29,11 @@ the reserved block and a new referee.
 
 ## Log
 
-- 2026-12-02 run 8: claimed. PR 56 (S37571) marked ready in run 7.
+- 2026-12-02 run 8: claimed (PR 65). PR 56 (S37571) marked ready in run 7.
+- Referee 01: Correct on (a), (b), (c), with four citation-scope remarks recorded in the
+  card's History. S40800 set to refereed.
+
+## Result
+
+S40800 refereed. No open card was attacked, so there are no attempt files. Does not move
+S41800 or S41810.
