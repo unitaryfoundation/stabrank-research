@@ -86,21 +86,48 @@ def target(name):
 
 def main():
     k, name = int(sys.argv[1]), sys.argv[2]
+    support = len(sys.argv) > 3 and sys.argv[3] == "support"
     tgt, n = target(name)
     tgt = tgt / np.linalg.norm(tgt)
     tx = np.array([OMEGA ** bin(x).count("1") for x in range(1 << k)], dtype=np.complex64)
     tgt = tgt.astype(np.complex64)
+    supp = np.abs(tgt) > 0
     total = hits = 0
     best = 0.0
+    lo_max, hi_min = 0.0, 1e9  # largest "zero" and smallest "nonzero" |psi(z)|
+    patterns = set()
     for V in states(k + n):
         psi = np.einsum("x,sxz->sz", tx, V.reshape(-1, 1 << k, 1 << n))
         nr = np.linalg.norm(psi, axis=1)
         ok = nr > 1e-4
+        if support:
+            # psi(z) is a sum of <= 2^k eighth roots of unity: 0 or > 0.07 in modulus
+            ab = np.abs(psi)
+            nz = ab > 0.03
+            if (~nz).any():
+                lo_max = max(lo_max, float(ab[~nz].max()))
+            if nz.any():
+                hi_min = min(hi_min, float(ab[nz].min()))
+            hit = (nz == supp[None, :]).all(axis=1) & ok
+            hits += int(hit.sum())
+            for row in psi[hit][:64]:  # distinct normalised weight patterns
+                w = row[supp] / row[supp][0]
+                patterns.add(tuple(np.round(w, 4).tolist()))
+            total += V.shape[0]
+            continue
         ov = np.abs(psi[ok] @ tgt.conj()) / nr[ok]
         total += V.shape[0]
         if ov.size:
             best = max(best, float(ov.max()))
             hits += int((ov > 1 - 1e-5).sum())
+    if support:
+        print(f"k={k} target={name} mode=support states={total} support_hits={hits} "
+              f"max_zero={lo_max:.3e} min_nonzero={hi_min:.6f}")
+        mods = sorted({tuple(round(abs(c), 3) for c in p) for p in patterns})
+        print(f"sampled_patterns={len(patterns)} modulus_patterns={mods[:20]}")
+        for p in sorted(patterns, key=lambda p: [abs(c) for c in p])[:8]:
+            print("example", [complex(round(c.real, 4), round(c.imag, 4)) for c in p])
+        return
     print(f"k={k} target={name} states={total} best_overlap={best:.12f} exact_hits={hits}")
 
 

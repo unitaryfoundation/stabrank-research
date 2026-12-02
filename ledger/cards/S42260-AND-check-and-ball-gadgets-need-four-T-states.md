@@ -3,14 +3,14 @@ id: S42260
 aliases: [S42260]
 kind: computation
 title: barrier - the AND state, the check state |00>+|01>+|10> and the B(3,1) gadget each need four T states as single postselected-Clifford images, so gate-by-gate gadgets cannot lower the AND threshold 0.4104
-status: proved
+status: refereed
 priority: normal
 date: 2026-12-02
 round: attacks/auto-S42086-and-count-ball
 uses: [S0001]
 related: [S42084, S42086, S42087, S42088, S42161]
 proofs: [attacks/auto-S42086-and-count-ball/01-gadget-cost.md, attacks/auto-S42086-and-count-ball/stab_contract.py]
-referees: []
+referees: [attacks/auto-S42086-and-count-ball/02-referee-S42260.md]
 tags: [T-count, barrier, T-state, computation]
 statement_sha: 08e11d67fca1e2df
 ---
@@ -23,7 +23,7 @@ Call a vector $\psi$ on $n$ qubits a postselected-Clifford image of $|T\rangle^{
 
 Lemma 1 of the proof file: $\psi$ is an image of $|T\rangle^{\otimes k}$ iff $\psi(z)\propto\sum_x\omega^{|x|}S(x,z)$ for a stabilizer vector $S$ on $k+n$ qubits; images of fewer $T$ states are images of more. The case $k=3$ is decided by enumerating all stabilizer vectors on $3+n$ qubits (2423520 at 5 qubits, 315057600 at 6, the known counts): no image, best overlaps $0.99513$ (check state) and $\cos(\pi/8)$ (CCZ and ball state). Four suffice by [[S42087]], postselection of the AND output on 0, and the CNOTs $(a,b,p)\mapsto(a+p,b+p,p)$.
 
-Reading. In the gate-by-gate route to [[S42084]] ([[S42087]]), a gadget is consumed once per gate and must be one term (two terms per gate give $2^m$ terms, beyond the $2^{o(K)}$ of [[S42085]]). So a product gate costs exactly 4 $T$, a two-way check gate also 4 (with only two branches), and the smallest ball gadget 4: no single-gate gadget improves the exchange rate $0.056$ per product, and the threshold of [[S42086]] stays $a<0.4104$. Gains must come from gadgets that span many gates or from interference across the whole state.
+Reading. In the gate-by-gate route to [[S42084]] ([[S42087]]), a gadget is consumed once per gate and must be one term (two terms per gate give $2^m$ terms, beyond the $2^{o(K)}$ of [[S42085]]). This card prices the uniform gadgets only: a one-term gadget with uniform weights (up to Cliffords) costs exactly 4 $T$ for a product, a two-way check and the $B(3,1)$ ball. The route needs only the support of a gadget. With free weights the product and the ball still cost 4 ([[S42265]]), but a two-way check costs 2 ([[S42261]]), which gives the cheaper sufficient question [[S42262]] via [[S42263]].
 
 ## Evidence
 
@@ -32,3 +32,4 @@ Reading. In the gate-by-gate route to [[S42084]] ([[S42087]]), a gadget is consu
 ## History
 
 - 2026-12-02 Computed by agent D (claim pull request 44); awaiting a referee.
+- 2026-12-02 referee (`attacks/auto-S42086-and-count-ball/02-referee-S42260.md`), fresh-context subagent: Correct (Lemmas 1, 2, enumeration form, injectivity, counts against the closed form, contraction, zero filter, positive control count 8 by hand, targets and the four-$T$ constructions). Gap in the Reading only (weighted gadgets not tested); the Reading was rewritten and the weighted cases are [[S42261]] and [[S42265]]. Two minor wording issues fixed in the proof file. Status set to refereed.

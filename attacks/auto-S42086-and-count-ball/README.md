@@ -52,6 +52,16 @@ reduction from it to the goal refereed, a narrow window, and both outcomes are r
     6-qubit stabilizer states, no hit, best overlap $\cos(\pi/8)$.
   - Carded as S42260 (barrier, proof `01-gadget-cost.md`); fresh referee started (file 02).
     Attempt lines in `ledger/attempts/S42086-2026-12-02-auto-s42086-and-count-ball.md`.
+  - Referee (file 02): Correct, with a Gap in the Reading: the route needs only supports, and
+    weighted gadgets were not tested. Support mode added to `stab_contract.py`
+    (`k target support`). Results (`03-weighted-check.md`): the check support $\{00,01,10\}$ is
+    reached from two $T$ (384 vectors, e.g. weights $2,\sqrt2,\sqrt2$; none from one $T$), so a
+    weighted check costs 2 (S42261, hand proof via the phase $2y-(y\oplus a)-(y\oplus b)$).
+    The AND support $\{000,010,100,111\}$ is not reached from three $T$ with any weights
+    (315057600 vectors, S42265), nor the $B(3,1)$ support (CNOT-equivalent).
+  - New sufficient question S42262 (Q CHECK: products at 0.056, checks at 0.028), reduction
+    S42263 (to S42084, $\tau=4a+2b$), counting bound S42264 ($|S|\le3^m2^c2^r$, floor
+    $0.014539$ instead of $0.018346$). S42260 refereed and its Reading rewritten.
 - Constructions considered (no success, recorded for the Attempts file):
   - Guessed-split weight trees: node cost $\approx\log_2s$ products, total overhead
     $\approx c(\log_2b_0+2)/b_0$ per qubit over leaves of size $b_0$; leaves must decode exact

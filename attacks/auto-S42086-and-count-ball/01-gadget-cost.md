@@ -16,19 +16,21 @@ $k+n$ qubits (and $\psi\ne0$).
 
 *Proof.* ($\Rightarrow$) The map $L=(\langle\phi|\otimes I)C(I\otimes|0^a\rangle)$ has matrix
 entries $L_{zx}=\langle z|L|x\rangle$, and $\sum_{x,z}L_{zx}|x\rangle|z\rangle=(I\otimes L)
-\sum_x|x\rangle|x\rangle$. Bell pairs are stabilizer, $I\otimes C$ is Clifford, and projecting
-onto $|0\rangle$ ancillas and onto the stabilizer bra $\langle\phi|$ maps stabilizer vectors to
-stabilizer vectors or to $0$. So $S(x,z)=L_{zx}$ is a stabilizer vector (it is nonzero since
+\sum_x|x\rangle|x\rangle$. Bell pairs tensored with the $|0\rangle$ ancillas are stabilizer,
+$I\otimes C$ is Clifford, and contracting with the stabilizer bra $\langle\phi|$ maps stabilizer
+vectors to stabilizer vectors or to $0$. So $S(x,z)=L_{zx}$ is a stabilizer vector (it is nonzero since
 $\psi\ne0$), and $\psi(z)=\sum_xL_{zx}\omega^{|x|}$. ($\Leftarrow$) Given $S$, prepare $S$ with
 a Clifford from $|0\rangle^{k+n}$ and postselect qubit pairs $(i,i')$ of $|T\rangle^{\otimes k}
 \otimes S$ onto the Bell state $|00\rangle+|11\rangle$ (a stabilizer bra after a Clifford):
 the result is $\sum_x\omega^{|x|}S(x,z)$. $\square$
 
 **Lemma 2.** Images of $|T\rangle^{\otimes k}$ are images of $|T\rangle^{\otimes k'}$ for
-$k'\ge k$, and the set of images is closed under Clifford unitaries on the output.
+$k'\ge k$, and the set of images is closed under Clifford unitaries on the output and under
+postselecting output qubits onto stabilizer bras.
 
 *Proof.* Postselect the extra $T$ qubits onto $\langle0|$ (amplitude 1). Cliffords on the
-output map $S$ to a stabilizer vector. $\square$
+output map $S$ to a stabilizer vector. A postselection of output qubits merges into
+$\langle\phi|$. $\square$
 
 ## 2. Targets
 
@@ -78,11 +80,13 @@ In the gate-by-gate route (S42087 into S42084), every product gate consumes one 
 A two-way check "$ab=0$" without a new wire consumes $Q$, and a 3-qubit ball gadget consumes
 $B$. A gadget is used once per gate, so it must be a single term: a sum of two terms per gate
 gives $2^m$ terms in all, beyond the $2^{o(K)}$ that S42085 allows. Section 3 shows that no
-single-term gadget for a product or a check costs fewer than 4 $T$. So the exchange rate of
-S42086 ($4\cdot0.014=0.056$ per product, threshold $a<0.4104$) cannot be improved gate by
-gate, and check gates are strictly worse than products (same cost, two branches instead of
-three). Gains in the $T$ model must come from gadgets acting on many gates at once, or from
-interference across the whole state.
+single-term gadget with uniform weights (up to Cliffords) for a product, a check or the
+$B(3,1)$ ball costs fewer than 4 $T$.
+
+Correction after the referee (`02-referee-S42260.md`, Issue 1): the route needs only the
+support of a gadget. `03-weighted-check.md` settles the weighted cases: products and balls
+still cost 4 with any weights (S42265), but a check with weights $(2,\sqrt2,\sqrt2)$ costs 2
+(S42261), which gives the cheaper sufficient question S42262.
 
 Literature: stabilizer nullity (Beverland, Campbell, Howard, Kliuchnikov, arXiv:1904.01124)
 gives at least 3 for CCZ and at least 2 for $Q$; whether that paper also proves 4 for CCZ under
