@@ -3124,6 +3124,10 @@ graph LR
   S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::deprecated
   S42006["S42006 barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k ‹ 2^k C_k and the count chi^k ≥ R_k / C_k certifies at most rank 2"]:::refereed
   S42007["S42007 Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k"]:::open
+  S42124["S42124 square-rank transfer - S_opt(K) ≤ (2K+1) M(K,d) (2^(floor(K/r)+1) - 1) with d = floor((4r-6) log2(2K)), M(t,d) the worst extent of rank-t vectors on d qubits"]:::proved
+  S42125["S42125 Conj MESO - n-qubit vectors of stabilizer rank at most n^(2-eps) have extent at most 2^(C n^(1-eps))"]:::open
+  S42126["S42126 reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma › (1-eps)/(2-eps)"]:::proved
+  S42127["S42127 reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma)"]:::proved
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -33144,6 +33148,32 @@ graph LR
   S42006 -.-> S42007
   S42002 -.-> S42007
   S42005 -.-> S42007
+  S0001 --> S42124
+  S2300 --> S42124
+  S2301 --> S42124
+  S41160 --> S42124
+  S39565 -.-> S42124
+  S41162 -.-> S42124
+  S42125 -.-> S42124
+  S42126 -.-> S42124
+  S0001 --> S42125
+  S2301 --> S42125
+  S39565 -.-> S42125
+  S42124 -.-> S42125
+  S41162 -.-> S42125
+  S0001 --> S42126
+  S2301 --> S42126
+  S42124 --> S42126
+  S42127 -.-> S42126
+  S41811 -.-> S42126
+  S42125 ==> S42126
+  S42126 ==> S39565
+  S0001 --> S42127
+  S2301 --> S42127
+  S42126 -.-> S42127
+  S42124 -.-> S42127
+  S39565 ==> S42127
+  S42127 ==> S42125
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
