@@ -1,34 +1,33 @@
-# 04: the zero-sum packing conjecture (notes, run 21)
+# 04: the zero-sum packing conjecture ZSP, and ZSP implies HALF (runs 21 and 23)
 
-Notation of `03-check-pair.md`: $\Psi_n\propto(1+\omega)^n|{+}\rangle+(1-\omega)^n|{-}\rangle$ is the fusion of $n$ $T$ states. Write $\mathbf n=(n_1,\dots,n_m)$, $n_j\ge1$, and $c(\mathbf n)$ for the maximal affine cost of the support of a postselected-Clifford image of $\Psi_{n_1}\otimes\dots\otimes\Psi_{n_m}$ (computed by `half_gen.py --psi`).
+## Definitions
 
-**Zero-sum packing.** $\pi(\mathbf n)$ is the largest number of pairwise disjoint sets $S\subseteq\{1,\dots,m\}$, each with signs $\varepsilon_j\in\{\pm1\}$ such that $\sum_{j\in S}\varepsilon_jn_j=0$. Each such $S$ has at least two elements, so $\pi(\mathbf n)\le\lfloor m/2\rfloor$, and $\pi(1,\dots,1)=\lfloor m/2\rfloor$.
+- $\omega=e^{i\pi/4}$. For an integer $n\ge1$, $\Psi_n=(1+\omega)^n|{+}\rangle+(1-\omega)^n|{-}\rangle$, a one-qubit state. Then $\Psi_1=\sqrt2\,(|0\rangle+\omega|1\rangle)$ is $|T\rangle$ up to a scalar. $\Psi_n$ is the result of fusing $n$ $T$ states (`03-check-pair.md`).
+- For $\mathbf n=(n_1,\dots,n_m)$, a postselected-Clifford image of $\Psi_{\mathbf n}=\Psi_{n_1}\otimes\dots\otimes\Psi_{n_m}$ is meant in the sense of [[S42260]], with $\Psi_{\mathbf n}$ in place of $|T\rangle^{\otimes k}$.
+- For an image $\psi\ne0$, write $P$ for the affine hull of $\mathrm{supp}\,\psi$. For $g\in\mathrm{supp}\,\psi$, $c_g(\psi)$ is the least $\dim P-\dim B$ over affine $B$ with $g\in B\subseteq\mathrm{supp}\,\psi$. Then $c(\mathbf n)=\max_{\psi,g}c_g(\psi)$. For $\mathbf n=(1^k)$ this is $c^*(k)$ of [[S42095]].
+- **Zero-sum packing.** $\pi(\mathbf n)$ is the largest number of pairwise disjoint nonempty $S\subseteq\{1,\dots,m\}$, each admitting signs $\varepsilon_j\in\{\pm1\}$ ($j\in S$) with $\sum_{j\in S}\varepsilon_jn_j=0$.
 
-**Conjecture ZSP.** $c(\mathbf n)=\pi(\mathbf n)$.
+## Conjecture ZSP
 
-ZSP implies HALF_gen ($c\le\lfloor m/2\rfloor$), and so HALF ($\mathbf n=(1,\dots,1)$). It also gives the exact values $c^*(k)=\lfloor k/2\rfloor$.
+For every $m\ge1$ and every $\mathbf n\in\mathbb Z_{\ge1}^m$, $c(\mathbf n)\le\pi(\mathbf n)$.
 
-## Data
+In all computed cases equality holds for the computed quantity (`06-zsp-computation.md`), but the conjecture is the upper bound.
 
-| factors | multisets | $c=\pi$ in |
-|---|---|---|
-| $m=3$, $n_j\le9$ | 165 | all 165, including every case with $c=\pi=0$ (e.g. $(1,2,4)$, $(2,3,4)$) |
-| $m=4$, $n_j\le5$ | 70 | all 70 |
-| $m\le6$, $n_j\in\{1,2\}$ | all $(a,b)$ | all, e.g. $(1^5,2)$: $c=\pi=2$; $(1^4,2^2)$: $c=\pi=3$ (`half_gen_TR6.log`) |
-| $m=5$, $n_j\le5$ | 126 | all 126 (`half_gen_psi5.log`) |
+## Lemma Z (ZSP implies HALF)
 
-Examples that separate $\pi$ from $\lfloor m/2\rfloor$: $(1,2,3)$ has $\pi=1$ ($1+2-3=0$), $(1,2,4)$ has $\pi=0$, $(2,4,6)$ has $\pi=1$, $(1,1,2,4)$ has $\pi=1$.
+If ZSP holds for $\mathbf n=(1^k)$ for every $k$, then [[S42094]] holds.
 
-## Why zero sums (heuristic)
+Proof.
+1. Since $\Psi_1$ is a nonzero multiple of $|T\rangle$, the images of $\Psi_{(1^k)}$ and of $|T\rangle^{\otimes k}$ are the same vectors up to nonzero scalars. Scalars do not change supports, so $c(1^k)$ is the quantity bounded in [[S42094]].
+2. $\pi(1^k)\le\lfloor k/2\rfloor$, because a set $S$ with $\sum_S\varepsilon_j\cdot1=0$ has $|S|$ even and nonzero, hence $|S|\ge2$, and the sets are disjoint.
+3. So $c(1^k)\le\pi(1^k)\le\lfloor k/2\rfloor$, which is the statement of [[S42094]]. $\square$
 
-In the $\pm$ basis the amplitude ratio of $\Psi_n$ is $r^n$ with $r=(1-\omega)/(1+\omega)=-i\tan(\pi/8)$, and $|r|\ne1$. Fusing a set $S$ at $\tau=\pm1$ (`03-check-pair.md`) multiplies ratios, so it produces $\Psi_{|\sum_S\varepsilon_jn_j|}$. The result is the stabilizer state $\Psi_0$ exactly when the signed sum vanishes. Each stabilizer factor obtained this way is a check of cost 1, as $|00\rangle-|11\rangle$ is for $T\otimes T$. So $c\ge\pi$ should follow by composing these checks. The upper bound $c\le\pi$ says that zeros arise only from such magnitude balances, with no accidental cancellation among $\Theta(2^d)$ terms.
+(Equality $\pi(1^k)=\lfloor k/2\rfloor$ holds via $\lfloor k/2\rfloor$ disjoint pairs, but it is not needed.)
+
+## Why zero sums (heuristic, not used)
+
+In the $\pm$ basis $\Psi_n$ has amplitude ratio $r^n$ with $r=(1-\omega)/(1+\omega)=-i\tan(\pi/8)$, and $|r|\ne1$. Fusing a set $S$ at $\tau=\pm1$ multiplies ratios, giving $\Psi_{|\sum_S\varepsilon_jn_j|}$. This is the stabilizer state $\Psi_0$ exactly when the signed sum vanishes, and each such stabilizer factor is a check of cost 1. So $c\ge\pi$ should hold by construction. The upper bound says that zeros arise only from such balances. `05-h-frame.md` shows that these balances are arithmetic (divisibility by $x^2+2x-1$), not formal identities.
 
 ## Use in the pairing induction
 
-ZSP is closed under the moves of case 3. A $\tau=\pm1$ fusion of factors $j,j'$ replaces $n_j,n_{j'}$ by $n_j\pm n_{j'}$ (or removes both when the result is 0), so it suits an induction on $m$ with the packing as the potential. The inductive step needs:
-1. $\pi$ of the fused tuple plus 1 (for a check) is at most $\pi(\mathbf n)$;
-2. the open cases 3c and 4.
-
-Step 1 is a statement about signed sums only: if $n_j=n_{j'}$, then $\pi(\mathbf n\setminus\{j,j'\})+1\le\pi(\mathbf n)$, which is clear. A $\tau=+1$ fusion gives $\pi(\dots,n_j+n_{j'})\le\pi(\mathbf n)$, which is also clear, since a signed sum using $n_j+n_{j'}$ is one using $n_j$ and $n_{j'}$ with the same sign.
-
-Status: conjecture with data. The lower bound $c\ge\pi$ looks provable by construction (not written). The upper bound is HALF in a stronger form.
+The $\tau=\pm1$ fusions of `03-check-pair.md` replace $n_j,n_{j'}$ by $n_j\pm n_{j'}$, so ZSP is the natural class for an induction on $m$. The correction in `03-check-pair.md` still applies: the two halves $\nu_\beta=0,1$ must be combined, and the inductive step is not proved.

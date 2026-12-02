@@ -14,13 +14,19 @@ $$P_\tau(s_1,s_2)=\omega^{s_1+s_2}+\tau\,\omega^{2-s_1-s_2}=\big((I+\tau X\otime
 
 (Check of the $+1$ row: the matrix $\begin{pmatrix}1&\sqrt2\\\sqrt2&1\end{pmatrix}$ has eigenvectors $(1,\pm1)$ with eigenvalues $1\pm\sqrt2$, so the state is $(1+\sqrt2)|{+}{+}\rangle+(1-\sqrt2)|{-}{-}\rangle$; and $H(|0\rangle+\sqrt2|1\rangle)\propto(1+\sqrt2)|0\rangle+(1-\sqrt2)|1\rangle$.)
 
-## 3a. $L\equiv0$ and $\tau=-1$: done
+## Correction (run 23): the two branches share one function
+
+$\tau$ contains $(-1)^{\nu_\beta}$, and $\nu_\beta$ is a coordinate of the point $(a,\nu)$, not a parameter. For $l_\beta$ even and $L\equiv0$:
+$$F(a,\nu)=G(a,\nu'')+\tau_0(-1)^{\nu_\beta}G(a+e_i+e_j,\nu''),$$
+with $G$ a $(k,d-1)$-function. So the check branch ($\tau=-1$) and the fusion branch ($\tau=+1$) are the two halves $\nu_\beta=0,1$ of one support. The quotient translation by $\beta$ changes $\nu_\beta$ by $l_\beta\equiv0$ and does not merge the halves. The bound below, $c^*(k-2)+1$, holds inside the hyperplane $\{\nu_\beta=c\}$. In the ambient space it gives $c^*(k-2)+2$, one too many, unless the subspace extends into the other half. **So 3a is not done.** It needs the check half's subspace to lie also in the fusion half's support. The text below is kept as the computation within one half.
+
+## 3a. $L\equiv0$ and $\tau=-1$, within the half $\{\nu_\beta=c\}$
 
 $F(a,\nu)=(1-i)\sum_{u''}[a_i+a_j+(E_i+E_j)u''=0]\,(-1)^{s_1}\,\omega^{|a_R+E_Ru''|}\phi(u'')(-1)^{\nu''\cdot u''}$, with $R$ the other $k-2$ coordinates. $E_R|_W$ is injective: $E_Rw=0$ gives $Ew\in\{0,e_i+e_j\}$, and $Ew=E\beta$ is impossible for $w\in W$. Also $(E_i+E_j)\beta=0$.
 - If $(E_i+E_j)|_W=0$: $F=(1-i)(-1)^{a_i}[a_i+a_j=0]\,G(a_R,\nu''+E_i|_W)$, with $G$ a $(k-2)$-function. By Lemma 8 for $G$, the cost is at most $c^*(k-2)+1$.
 - Otherwise pick $w_0\in W$ with $(E_i+E_j)w_0=1$ and $W=W_0\oplus\langle w_0\rangle$. The constraint fixes $u''=(a_i+a_j)w_0+w$, $w\in W_0$. The coefficient of $w_0$ enters only as shifts of $a_R$ and $\nu$ and as unit prefactors, so $F$ is a unit times a pull-back of a $(k-2)$-function along a surjective affine map. The cost is at most $c^*(k-2)$.
 
-Either way the cost is at most $\lfloor k/2\rfloor$.
+Either way the cost within the half is at most $c^*(k-2)+1$. By the correction above, this is not yet a bound in $\mathbb F_2^{k+d}$.
 
 ## 3b. $L\equiv0$ and $\tau=+1$: reduces to HALF_gen
 
@@ -37,4 +43,4 @@ Data (`half_gen.py`, factors $T$ and $R$ only): for $m\le4$, every $(a,b)$ with 
 - For $\tau=\pm i$ the pair is a Clifford image of $T\otimes T$, not a fusion, and the count does not drop. Re-expanding gives the original sum, so this is circular. One needs another presentation of $F$ with smaller $d$, or a direct argument.
 - For $L\not\equiv0$, splitting $u=(t,u'')$ gives $F(a,\nu)=G(a,\nu'')+\tau_0\,G(a+e_i+e_j,\nu''+\lambda)$, where $G$ is a $(k,d-1)$-function, $\tau_0=i^{l_\beta}(-1)^{\nu_\beta}$ and $\lambda=B_q(\beta,\cdot)$. The branches of $\tau=\pm\tau_0$ mix along $L$. This is the same obstacle as case 4: a sum of two shifted copies of one function.
 
-Status: 3a is proved here (unrefereed). 3b is conditional on HALF_gen. 3c is open, as is case 4.
+Status (corrected in run 23): case 3 is open. The halves 3a and 3b are bounded separately within $\{\nu_\beta=c\}$, 3b conditionally on HALF_gen. Combining them across the halves is missing, and 3c and case 4 are open.
