@@ -43,3 +43,4 @@ Corrected replacement for [[S40925]]. Clauses (a) and (b) are sound (with unnorm
 ## History
 
 - 2026-11-25 created in round 62 by referee 18 as corrected replacement for S40925.
+- 2026-12-02 fresh referee (agent C, PR 47; `attacks/auto-S41321-referee-mvpr-barriers/02-referee-S41081.md`): Gap, in the last sentence of (c) only. The profile is checked against the consecutive-gap law of S40689 but not against its main inequality $|\mathrm{fat}|\ge E'(w,w-d)$, which can fail inside the step-$s$ ladder; so "S40689 alone does not bound average coordinate support" is not shown. Clauses (a), (b) and every computation of (c) confirmed. Status left at proved. Corrected statement: S42131.

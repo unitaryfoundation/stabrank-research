@@ -29,4 +29,13 @@ and a new referee.
 
 ## Log
 
-- 2026-12-02 run 6: claimed. PR 41 (S4271) ready.
+- 2026-12-02 run 6: claimed (PR 47). PR 41 (S4271) merged. Two fresh referees (files 01, 02).
+- S41321: referee 01 Gap, second sentence of (b) only ("forces $r=\Theta(g_\delta)$, hence $r>d$" is
+  only an upper budget $r\le2\lfloor g_\delta/4\rfloor$). (d) correct but its proof was a sketch.
+  Successor S42130: (b) second sentence replaced by "no bounded-cost removal of a stabilizer
+  summand in $\chi_\delta$", proof of (d) written out (`03-successor-S42130.md`).
+- S41081: referee 02 Gap, last sentence of (c) only (checked against S40689's consecutive-gap
+  law, not its main inequality). Successor S42131 narrows the sentence to the gap law
+  (`04-successor-S42131.md`).
+- No card uses S41321 or S41081. Plan if the successors are Correct: deprecate both with
+  superseded_by. Fresh referees for S42130 and S42131 next (files 05, 06).

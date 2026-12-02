@@ -46,3 +46,4 @@ Corrected replacement for [[S41204]]. Clauses (a) and (c) are sound verbatim. Fi
 ## History
 
 - 2026-11-25 created in round 62 by referee 24 as corrected replacement for S41204.
+- 2026-12-02 fresh referee (agent C, PR 47; `attacks/auto-S41321-referee-mvpr-barriers/01-referee-S41321.md`): Gap, in the second sentence of (b) only. "Forces $r=\Theta(g_\delta)$ and hence $r>d$" is not shown: pigeonhole and averaging give only the upper budget $r\le2\lfloor g_\delta/4\rfloor$, and $a,J,K,d,g_\delta$ are undefined there. Clauses (a), (c), (d) and the first sentence of (b) confirmed; the proof of (d) was only a sketch (completed by the referee). Status left at proved. Corrected statement: S42130.
