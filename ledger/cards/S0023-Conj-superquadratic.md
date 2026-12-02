@@ -3,7 +3,7 @@ id: S0023
 aliases: [S0023]
 kind: theorem
 title: Superquadratic exact stabilizer rank of T powers
-status: proved
+status: refereed
 priority: normal
 date: 2026-09-05
 round: attacks/00-brief.md
@@ -11,6 +11,7 @@ uses: [S0001, S41570, S41571]
 related: [S0006, S0045, S0354, S41800, S41810]
 tags: [T-state, lower-bound, exact]
 proofs: [attacks/round65-exponent/liu-zhou-source-check.md, "https://hexagonmath.org/pdf/2611.01073v1"]
+referees: [attacks/auto-S0023-referee-exact-superquadratic/referees.md#01-referee-s0023]
 statement_sha: 30c19d5756a6b82a
 ---
 
@@ -46,3 +47,4 @@ The original exact-rank goal follows from Liu–Zhou’s exponential theorem [[S
 - 2026-10-02 working reduction recorded: exact $\chi(D^n_5)\ge n^{2+\epsilon}$ ([[S0045]]) suffices via the exact transfer [[S0043]].
 - 2026-10-03 reduction cards wired (`assumes`/`concludes`): [[S0354]] from [[S0045]] (replaces the prose pointer to the deprecated [[S0043]]), [[S0352]] from [[S0351]], [[S0042]] from [[S0046]], [[S0361]] from [[S0066]] (stated only). See Weights in `FRONTIER.md`.
 - 2026-11-27 Exact assertion settled. The fixed-error question is tracked independently on [[S41800]]. Its attempts below the original Statement remain part of this card’s history.
+- 2026-12-02 referee (`attacks/auto-S0023-referee-exact-superquadratic/referees.md#01-referee-s0023`, fresh-context subagent): Correct. The first clause follows from [[S41570]] and [[S41571]] by instantiating $\epsilon$ (quantifier order checked; the equivalence of $c_T>0$ with a uniform bound $2^{cn}$ re-derived from subadditivity and Fekete); the second clause reports what the fixed-error question asks and asserts nothing, so the card is read as the exact bound, as the title, the Description, and the 2026-11-27 History line say. Remarks: deprecation into one theorem and one conjecture card would have removed the two-clause Statement; the PDF pointer is redundant here, its content being carried by [[S41570]]; the file name keeps "Conj". Status set to refereed (pull request 62).
