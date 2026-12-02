@@ -26,4 +26,6 @@ in the reserved block and to a new referee.
 
 ## Log
 
-- 2026-12-02 run 4: claimed.
+- 2026-12-02 run 4: claimed (PR 27). PR 23 (run 3) merged; PR 20 mergeable. Two fresh referees
+  started: files 01 (S41480) and 02 (S41001).
+- S41480: referee 01 Correct; card set refereed.
