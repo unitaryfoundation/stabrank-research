@@ -3,14 +3,14 @@ id: S41573
 aliases: [S41573]
 kind: proposition
 title: the spectral rank bound S41568 is vacuous on symmetric states - tripartite rank at most (n/3+1)^2 and binom(k+2,2) for D^n_k, so the bound is below 1 for n >= 18
-status: proved
+status: refereed
 priority: archived
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0004, S0300, S41561, S41568, S41572]
 related: [S41574, S0622]
 proofs: [attacks/round64-spectral-point/01-liu-zhou-analysis.md]
-referees: []
+referees: [attacks/auto-S41572-referee-spectral-barriers/referees.md#02-referee-s41573]
 superseded_by:
 tags: [Dicke, barrier, asymptotic-spectrum, tensor, symmetric, round64]
 lean:
@@ -35,3 +35,4 @@ Reading. The Liu–Zhou bound never touches a Dicke state, and never touches $T^
 
 - 2026-11-26 created; the carding agent's own observation, not refereed.
 - 2026-11-27 archived (ledger cleanup): a true result outside the dependency cone of every live card, with no bearing on $T$ powers or approximate rank as carded; the open goals are [[S41800]] and [[S41810]]. Cite it freely; set the priority back if a live card comes to use it.
+- 2026-12-02 agent B (pull request 71): fresh-context referee (`attacks/auto-S41572-referee-spectral-barriers/referees.md#02-referee-s41573`), given the Statement, Section 6 of the proof file and the cards used: Correct. The rank bounds hold for every split (terms with $a>n_A$ vanish; grouping by the two smallest registers, which hold at most $2n/3$ qubits, then AM-GM); $\phi\le$ rank follows from the axioms of [[S41561]] alone; [[S41568]] allows arbitrary splits with normalisation $2^{-n/3}$; $(t+1)^2<2^t$ for real $t\ge6$; the tensor-power clause follows since every split of $nN$ qubits splits each copy. Status set to refereed.
