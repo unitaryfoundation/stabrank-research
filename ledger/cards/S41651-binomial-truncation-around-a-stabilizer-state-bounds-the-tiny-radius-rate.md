@@ -3,14 +3,14 @@ id: S41651
 aliases: [S41651]
 kind: proposition
 title: stabilizer truncation near a stabilizer state - chi at error Pr[Bin(N, 1-f) > K]^(1/2) of Psi^N is at most sum_(k<=K) binom(N,k) r_1^k, which bounds the pair (B, rho) of TR_chi for every witness
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-26
 round: attacks/round64-spectral-point
 uses: [S0001, S0040, S41640]
 related: [S41583, S41647, S41648, S41658, S41671, S2305]
 proofs: [attacks/round64-spectral-point/12-tiny-radius-spectral.md]
-referees: []
+referees: [attacks/auto-S41569-referee-liu-zhou-chain/09-referee-S41651.md]
 superseded_by:
 tags: [approximate-rank, upper-bound, truncation, robust-regularisation, barrier, round64]
 lean:
@@ -48,3 +48,4 @@ Limits. An upper bound on approximate rank only; it does not refute $\mathrm{TR}
 ## History
 
 - 2026-11-26 created from `attacks/round64-spectral-point/12-tiny-radius-spectral.md` (round 64, wave 2, proposed id kept). Not refereed: the referee report `attacks/round64-spectral-point/31-referee-lines-12-13.md` covers claims B1 to B6 and Proposition 3.8 is not among them, so the status is `proved`. The overlap is written $f$ here ($F$ in the pointer) to avoid a clash with the stabilizer fidelity of [[S0040]]. The ledger editor re-derived the two displayed bounds while carding; that is not a referee report.
+- 2026-12-02 referee (`attacks/auto-S41569-referee-liu-zhou-chain/09-referee-S41651.md`, fresh-context subagent, agent B's pull request 28): Correct; the truncation error is exactly $\Pr[\mathrm{Bin}(N,1-f)>K]^{1/2}$. Minor: the Chernoff step uses $\Pr[\mathrm{Bin}>\lfloor\kappa N\rfloor]\le\Pr[\mathrm{Bin}\ge\kappa N]$ without saying so. Status set to refereed.
