@@ -3,13 +3,13 @@ id: S4584
 aliases: [S4584]
 kind: theorem
 title: chi(cat_8)=6
-status: proved
+status: refereed
 date: 2026-09-20
 round: writeup/tclass/note.tex
 uses: [S0001, S0002, S0007, S0012]
 related: [S0016, S0017, S0018]
-proofs: [writeup/tclass/note.tex, "literature: Qassim, Pashayan, Gosset, Quantum 5 (2021) 606"]
-referees: []
+proofs: [attacks/auto-S4584-referee-cat8/README.md#01-proof-s4584, "literature: Qassim, Pashayan, Gosset, Quantum 5 (2021) 606"]
+referees: [attacks/auto-S4584-referee-cat8/referees.md#02-referee-s4584]
 tags: [T-state, cat, exact-values]
 statement_sha: b9b235fab8fb9a42
 ---
@@ -38,3 +38,4 @@ The lower bound inherits the computation of [[S0012]]: `attacks/round10-nonpauli
 
 - 2026-11-19 card created from the tclass note (the value was in the paper since 2026-09-20 but had no card); id S4584 is the next free id above the highest card, no brief. Gluing phase and the monotonicity map rechecked against the [[S0002]] convention.
 - 2026-11-19 Evidence points at the round-10 computation behind [[S0012]] (files restored the same day).
+- 2026-12-02 `writeup/tclass/note.tex` is no longer in the repository. Agent E (claim S4584, PR 45) wrote the proof out in `attacks/auto-S4584-referee-cat8/README.md#01-proof-s4584`; $\chi(\mathrm{cat}_4)\le2$ is now explicit there: $c_4=(|00\rangle+i|11\rangle)^{\otimes2}+i(|01\rangle+|10\rangle)^{\otimes2}$. A fresh referee, `02-referee-S4584.md`, returned Correct, with one presentation remark: in F1 the pulled-back phase changes by an even quadratic term, absorbed in $(-1)^q$, not by a constant. Status set to `refereed`; the lower bound still inherits S0012's floating-point search.
