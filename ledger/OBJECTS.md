@@ -6,12 +6,12 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 
 | definition | title | cards | open | refuted or deprecated | index |
 |---|---|---|---|---|---|
-| [[S0001-stabilizer-rank|S0001]] | stabilizer rank chi and the T state | 2274 | 201 | 497 | [[object-S0001]] |
+| [[S0001-stabilizer-rank|S0001]] | stabilizer rank chi and the T state | 2336 | 210 | 504 | [[object-S0001]] |
 | [[S0002-cat-state|S0002]] | cat_m (even part of T^m, QPG) | 11 | 1 | 0 | [[object-S0002]] |
 | [[S0003-unit-rank|S0003]] | unit rank nu (Pauli-pair rank) | 3 | 1 | 0 | [[object-S0003]] |
-| [[S0004-W-and-Dicke-states|S0004]] | W_n and Dicke states D^n_k | 1125 | 157 | 220 | [[object-S0004]] |
+| [[S0004-W-and-Dicke-states|S0004]] | W_n and Dicke states D^n_k | 1128 | 157 | 223 | [[object-S0004]] |
 | [[S0039-E-h-exact-spanning|S0039]] | E(h), Clifford phases needed to span delta_0 exactly | 22 | 4 | 4 | [[object-S0039]] |
-| [[S0040-capture-and-approximate-rank|S0040]] | capture cap_M, approximate rank chi_delta, fidelity F | 179 | 9 | 64 | [[object-S0040]] |
+| [[S0040-capture-and-approximate-rank|S0040]] | capture cap_M, approximate rank chi_delta, fidelity F | 195 | 10 | 68 | [[object-S0040]] |
 | [[S0041-layer-decomposition-notation|S0041]] | layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth | 714 | 26 | 253 | [[object-S0041]] |
 | [[S0100-exchange-minimal-depth-and-stabilizer-lattice|S0100]] | exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V) | 665 | 33 | 223 | [[object-S0100]] |
 | [[S0120-rigid-span|S0120]] | rigid span (exactly dim V stabilizer rays) and lattice-rigid basis | 47 | 3 | 27 | [[object-S0120]] |
@@ -21,8 +21,8 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 | [[S0160-extra-F2-dependence-definition|S0160]] | extra F2-dependence, odd cover, unit lift, height, socle filtration of the off-U system | 11 | 0 | 4 | [[object-S0160]] |
 | [[S0164-valuation-classes-and-carries|S0164]] | valuation classes W_j and carries c_j of an exact decomposition | 81 | 2 | 55 | [[object-S0164]] |
 | [[S0200-termwise-projection-induced-decomposition|S0200]] | termwise Pauli projection, induced decomposition, sub-web, P-invariant sub-web | 20 | 0 | 11 | [[object-S0200]] |
-| [[S0300-spanning-number-and-exponents|S0300]] | spanning number S(U), S(m); exponents c_T, c_sym, c_psi | 51 | 2 | 4 | [[object-S0300]] |
-| [[S0301-layer-constants-and-W-product|S0301]] | layer constant c*_k, c* at k = 2, W product gamma(a,b), c** | 116 | 16 | 9 | [[object-S0301]] |
+| [[S0300-spanning-number-and-exponents|S0300]] | spanning number S(U), S(m); exponents c_T, c_sym, c_psi | 56 | 3 | 4 | [[object-S0300]] |
+| [[S0301-layer-constants-and-W-product|S0301]] | layer constant c*_k, c* at k = 2, W product gamma(a,b), c** | 117 | 16 | 9 | [[object-S0301]] |
 | [[S0392-def-A-of-M-worst-lattice-exponent|S0392]] | A(M) - the worst lattice exponent over stabilizer spans of dimension M | 23 | 1 | 6 | [[object-S0392]] |
 | [[S0562-sign-chains|S0562]] | sign chains - multiplicity-3 families with virtual protrusions, presented depth 2(L+1) | 74 | 1 | 14 | [[object-S0562]] |
 | [[S0585-def-A01-of-M-worst-01-exchange-depth|S0585]] | A_01(M) - the worst exchange-minimal depth of a 0/1 target of stabilizer rank M | 13 | 2 | 1 | [[object-S0585]] |
@@ -40,7 +40,7 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 | [[S2508-loopy-cluster-bridge-hypergraph-definition|S2508]] | Loopy cluster bridge hypergraphs in F_2^n | 12 | 1 | 8 | [[object-S2508]] |
 | [[S3600-word-dictionary-word-rank-and-six-ray-line|S3600]] | word dictionary, letters, word rank R_k, dictionary exponent; the six-ray line and the product-stabilizer rank W_k of T^k | 10 | 0 | 1 | [[object-S3600]] |
 | [[S3606-substitution-map-and-cost-six-ray-line|S3606]] | substitution of order j for the six-ray line and its cost c (Bevins recursion, abstract form) | 3 | 0 | 0 | [[object-S3606]] |
-| [[S3611-face-centre-magic-state-F|S3611]] | the face-centre magic state F (Bloch vector (1,1,1)/sqrt3, eigenvector of the order-3 Clifford SH) and its exponent c_F | 6 | 0 | 1 | [[object-S3611]] |
+| [[S3611-face-centre-magic-state-F|S3611]] | the face-centre magic state F (Bloch vector (1,1,1)/sqrt3, eigenvector of the order-3 Clifford SH) and its exponent c_F | 8 | 0 | 1 | [[object-S3611]] |
 | [[S3760-parity-strata-and-parity-sub-hulls|S3760]] | in-layer set, parity strata, parity sub-hulls and anchor data of an active cell | 53 | 0 | 16 | [[object-S3760]] |
 | [[S3797-sectors-of-a-layer-decomposition-on-a-flat|S3797]] | Sectors of a layer decomposition on an affine flat | 72 | 0 | 41 | [[object-S3797]] |
 | [[S3870-punctured-deep-cell-and-phase-atoms|S3870]] | punctured deep cell in all of F_2^n, ambient-low locus, and phase atoms of a leader pair | 43 | 0 | 31 | [[object-S3870]] |
@@ -54,10 +54,10 @@ One index per definition card that some card is about: `ledger/objects/object-<i
 | [[S39400-def-phase-count-support-deficit-AND-function-uncertainty-function-effective-count|S39400]] | phase count ph_D, support deficit def_D, AND function A(s), uncertainty function U(s), effective count K_eff^D of a stabilizer family on an affine domain | 14 | 4 | 0 | [[object-S39400]] |
 | [[S39900-gain-G-m-lossy-gain-G-d-m-ball-rank-beta-n-and-ball-ratio-rho-n|S39900]] | gain G(m) = fs(W_m)/Q(m-1), lossy gain G_d(m) = fs(W_m)/Q(m-d), ball rank beta(n) = fs of the radius-1 Hamming ball on n bits, ball ratio rho(n) = beta(n)/Q(n-1) | 10 | 4 | 0 | [[object-S39900]] |
 | [[S39941-def-isolating-families-restricted-rank-and-W-content|S39941]] | restricted full-support rank fs_U, isolating families of flats for W_m, traces, window index, W-content kappa, heavy hypergraph | 5 | 0 | 0 | [[object-S39941]] |
-| [[S41561-spectral-points-spectral-distance-and-tripartite-qubit-tensors|S41561]] | spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank | 24 | 1 | 1 | [[object-S41561]] |
+| [[S41561-spectral-points-spectral-distance-and-tripartite-qubit-tensors|S41561]] | spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank | 28 | 1 | 2 | [[object-S41561]] |
 | [[S41640-robust-regularisations-phi-flat-and-chi-flat-and-the-tiny-radius-targets|S41640]] | robust regularisations phi^flat and chi~^flat (largest level that stays excluded on balls of radius 2^(-BN) around tensor powers) and the tiny-radius targets TR_phi, TR_chi | 6 | 0 | 0 | [[object-S41640]] |
 
-## Cards in no object index (38)
+## Cards in no object index (44)
 
 No definition is reachable through their `uses`. Add the definitions the statement is about to `uses` (frontmatter is not sealed).
 
@@ -91,7 +91,7 @@ No definition is reachable through their `uses`. Add the definitions the stateme
 - [[S34735-weight-3-free-flats-are-sum-free-labelings|S34735]] **refereed** weight-3-free flats are sum-free labelings - an affine flat meeting the odd vectors avoids weight 3 iff its coordinate labels Le_i + b have sum-free nonzero values, with at most two zero labels and then injective labels (lemma, priority archived)
 - [[S34738-Q-star-problem-P-n|S34738]] **open** star problem - must any family of affine flats of odd vectors avoiding weight 3, whose points of weight 3 mod 4 partition the weights 7, 11, 15, ..., have at least c n^(1+delta) (conjecturally c n^3) members? (question, priority parked)
 - [[S37023-single-annulus-law-forces-polynomial-ball-growth|S37023]] **refereed** single-annulus law forces polynomial ball growth - in a finite pseudometric space with a 1-Lipschitz budget, an occupied annulus [r,Cr] at every centre and scale gives |B(t,r_J)| at least min(2^J, pi_0/(6C r_J)) with r_J = r_0 (3C+1)^J (lemma, priority archived)
-- [[S37571-random-restriction-lemma-radicals-missed-and-restricted-forms-nearly-nondegenerate|S37571]] **proved** random restriction lemma R1 - a uniform x-subspace misses a fixed subspace R except with probability 2^(dim R + x - n), and restricts any symmetric form to radical at least r (radical missed) with probability at most 3.47 * 2^(-binom(r,2)); moment form E[2^rho] < 6.3 (lemma, priority high)
+- [[S37571-random-restriction-lemma-radicals-missed-and-restricted-forms-nearly-nondegenerate|S37571]] **refereed** random restriction lemma R1 - a uniform x-subspace misses a fixed subspace R except with probability 2^(dim R + x - n), and restricts any symmetric form to radical at least r (radical missed) with probability at most 3.47 * 2^(-binom(r,2)); moment form E[2^rho] < 6.3 (lemma, priority high)
 - [[S38944-zero-sum-5-cliques-2-to-the-k-plus-1-plus-2-at-most-ZS-k-below-2-to-the-k-plus-1-times-2-to-the-k-plus-1-plus-3|S38944]] **refereed** zero-sum 5-cliques - the largest N with an F_2^k edge colouring of K_N having no 5-clique of colour sum zero satisfies 2^(k+1)+2 <= ZS(k) < 2^((k+1)(2^(k+1)+3)), and ZS(1) = 6 (lemma, priority archived)
 - [[S38948-Q-zero-sum-Ramsey-for-5-cliques-over-F-2-to-the-k-is-ZS-k-single-exponential|S38948]] **open** Question ZS - zero-sum Ramsey for 5-cliques over F_2^k - is ZS(k) at most 2^(Ck), i.e. does every F_2^k edge colouring of K_N with N >= 2^(Ck) contain a 5-clique whose ten edge colours sum to zero (question, priority parked)
 - [[S40400-multi-block-bit-flip-fourier-uncertainty|S40400]] **refereed** multi-block bit-flip Fourier uncertainty - a nonzero function supported on weight at most 1 per block in an affine flat has at least 2^(max(d0 - J, 0)) nonzero Fourier coefficients (lemma, priority archived)
@@ -99,9 +99,15 @@ No definition is reachable through their `uses`. Add the definitions the stateme
 - [[S40686-random-coordinate-restriction-collapses-subspace-support-to-dimension|S40686]] **refereed** random coordinate restriction collapses subspace coordinate support to at most ((a-s)/(s+1)) dim V (lemma, priority archived)
 - [[S41803-random-linear-subcode-for-weighted-partial-swaps|S41803]] **refereed** Random outer linear codes suppress the total weight of competing partial swaps (lemma)
 - [[S41808-reed-muller-weighted-moment|S41808]] **refereed** A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits (computation)
+- [[S42086-Q-nondeterministic-AND-count-of-dense-ball-subsets|S42086]] **open** Q AND - is a dense subset of the Hamming ball accepted by a nondeterministic XOR-AND circuit with fewer than 0.4104 K AND gates (question)
+- [[S42088-counting-bound-for-AND-circuits-accepting-ball-subsets|S42088]] **refereed** counting bound - a nondeterministic XOR-AND circuit with m product gates accepting a subset of B(K,r) accepts at most 3^m 2^r points, so Q AND needs a >= 0.3276 (window 0.3276 to 0.4104 open) (proposition)
+- [[S42089-stabilizer-nullity-bound-for-ball-supported-T-circuit-outputs|S42089]] **refereed** stabilizer nullity - one postselected stabilizer circuit on n copies of T whose output is supported in B(K,t_K) and fills the top layer up to 2^(-eps K) needs n >= (0.80264 - 3.1528 eps) K; same for sums of 2^(o(K)) ball-supported outputs (proposition)
+- [[S42262-Q-dense-ball-subsets-by-circuits-with-cheap-checks|S42262]] **open** Q CHECK - is a layer-dense subset of the ball B(K,t_K) accepted by a nondeterministic XOR-AND circuit with aK products and bK two-way checks, 0.056a+0.028b below 0.02298134-eps? (question)
+- [[S42264-counting-bound-for-circuits-with-checks|S42264]] **refereed** counting bound with checks - m products and c two-way checks accept at most 3^m 2^c 2^r points of B(K,r); Q CHECK needs cost at least 0.014539 - 0.028 eps (theorem)
+- [[S42860-cluster-bound-capture-of-a-sum-of-nearly-orthogonal-subspaces|S42860]] **refereed** cluster bound - the capture of a sum of nearly orthogonal subspaces is at most the sum of their captures over lambda_min of the overlap matrix (lemma)
 
-## Tags (1768 in use)
+## Tags (1772 in use)
 
 Most frequent first, with the number of cards carrying each.
 
-Dicke (930), W-state (600), exact (302), 2-adic (291), reduction (287), third-layer (284), lower-bound (265), second-layer (262), NORM-BASED (249), barrier (222), open (211), round31 (207), round35 (196), exchange (195), full-support (193), structure (180), product (167), successor (165), T-state (152), W-tower (152), computation (129), round62 (128), round29 (120), round30 (84), junk (82), round36 (80), reed-muller (76), round39 (76), upper-bound (74), single-flat (72), exact-values (71), conjecture (66), question (66), round38 (66), tower (64), chain (61), extent (60), general-k (60), lattice (60), 0/1-target (57), approximate-rank (57), round60 (56), sinha-lovitz (56), stabilizer-rank (56), dicke-state (55), uncertainty-principle (53), stability (52), transfer (50), multiplicity (49), relaxed (49), round32 (49), restricted-class (48), support-rank (48), definition (47), symmetry (47), zero-crosstalk (46), layer-hull (45), padding (45), round64 (44), tensor (44), closure (43), entangled-terms (43), project-b (43), AND (42), walsh-hadamard (41), 4-cell (40), ambient-subflat (40), unit-pivot (40), cells (39), k7 (38), super-quadratic (38), capture (37), fixed-k (37), pencil (37), round61 (37), 4-overlap (36), exponent (36), gaussian-integers (36), gram (35), kraft-inequality (35)
+Dicke (932), W-state (602), exact (302), reduction (302), 2-adic (291), third-layer (284), lower-bound (272), second-layer (262), NORM-BASED (258), barrier (245), open (216), round31 (207), round35 (196), exchange (195), full-support (195), T-state (193), structure (180), product (167), successor (165), W-tower (153), computation (135), round62 (128), round29 (120), round30 (84), junk (82), round36 (80), reed-muller (76), round39 (76), approximate-rank (74), upper-bound (74), exact-values (72), single-flat (72), conjecture (68), question (68), extent (66), round38 (66), tower (64), chain (62), general-k (60), lattice (60), 0/1-target (57), sinha-lovitz (57), round60 (56), stabilizer-rank (56), dicke-state (55), uncertainty-principle (53), stability (52), capture (50), transfer (50), multiplicity (49), relaxed (49), round32 (49), restricted-class (48), support-rank (48), definition (47), symmetry (47), zero-crosstalk (46), exponent (45), layer-hull (45), padding (45), round64 (44), tensor (44), AND (43), closure (43), entangled-terms (43), project-b (43), walsh-hadamard (41), 4-cell (40), ambient-subflat (40), unit-pivot (40), cells (39), k7 (38), super-quadratic (38), fixed-k (37), gram (37), pencil (37), round61 (37), 4-overlap (36), gaussian-integers (36), fidelity (35)

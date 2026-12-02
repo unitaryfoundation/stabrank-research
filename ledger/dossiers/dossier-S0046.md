@@ -36,6 +36,7 @@ Methods already tried on this card that did not settle it. Read the notes before
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **barrier** `attacks/auto-S42005-bilinear-rank-methods/01-barrier.md`: degree-$k$ rank methods, as a possible route after [[S42002]]; applying [[S42002]] one slot at a time gives $R_k<2^kC_k$ for every $k$-linear map ([[S42006]]), so the count $\chi^k\ge R_k/C_k$ certifies at most rank $2$ for every $k$, and maps linear in $\psi\psi^\dagger$ are covered too. Only the symmetric count is left, and it can certify at most about rank $k+1$ ([[S42007]]).
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S41583-oai26-price-robustness/01-wte-dictionary.md`: sharpened the tiny-error route of [[S41584]]; with [[S41581]] a square-root rate $\chi_{2^{-Ak}}(T^{\otimes k})\ge2^{C\sqrt k}$ with $C>2\sqrt{2A\log_215}$ (WTE, [[S42080]]) already gives the goal ([[S42081]]), and the converse [[S42082]] shows this is the exact counterpart of polynomial rank at constant error, so the threshold cannot be lowered through [[S41581]]. Known bounds give no positive square-root rate.
 - [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42007-symmetric-rank-methods/03-directional-degree.md`: a pattern-refined certificate outside [[S42002]] and [[S42006]]: forms of degree at most $d$ along every stabilizer direction (fat points of order $k-d$ at the stabilizer points) vanish on all spans of fewer than $k/d$ stabilizer states, robustly at error below $k^{-1/2}$ ([[S42200]]), with no constant ceiling ([[S42204]]); the goal follows from Conjecture DD, a polynomial lower bound on the distance from $(T^{\otimes n})^{\otimes k}$ to the inverse system $J_{k,d}$ at $k=n^C$, $d=k/n^{2+\epsilon}$ ([[S42202]], via [[S42203]]). Broke at lower-bounding that distance; a spectral gap of the Clifford-twirled frame would suffice ([[S42205]], [[S42206]]).
+- [[S41800-Conj-fixed-error-superquadratic-rank-of-T-powers|S41800]]: 2026-12-02 **reduced** `attacks/auto-S42202-dd-witnesses/01-witnesses.md`: weakened the hypothesis of the directional-degree route; running [[S41581]] at depth growing like $\log m$, a distance $e^{-c(\ln m)^2}$ from $J_{k,d}$ at $k/d\ge m^\gamma$, $k\le e^{C'(\ln m)^2}$, $c+C'/2<(\gamma-2)(\gamma+2)/(8\ln15)$, suffices (Conjecture DD-qp [[S42207]], via [[S42208]]). Witness constructions broke: products certify at most 2 ([[S42209]]), forms built from vanishing forms at most $5/4$ ([[S42210]]).
 
 ## Chains to the goal and to milestones
 
@@ -81,7 +82,7 @@ _no live card lists it in `uses`_
 - [[S4566-trace-of-inverse-gram-on-down-sets|S4566]] **refereed** Exact trace of the inverse Gram matrix on down-sets of product phases, giving lambda_min at least s^(-log2(1+gamma)) (proposition, priority archived)
 - [[S4577-class-exponent-of-constant-weight-tensors|S4577]] **refereed** Tensor products of constant-weight maps have exact-spanning exponent h/log2(s) below 2.22, so they cannot push the universal capture exponent to 5/2 (proposition, priority archived)
 - [[S4580-Q-tau-subexponential-in-root-s|S4580]] **open** Q - is the conditioning number tau(V) of a span of s full-support phases at most 2^(s^c) for some c < 1/2 (question, priority high)
-- [[S41443-unconditional-constant-delta-approximate-and-exact-pure-Dicke-N-k-star-breakthrough|S41443]] **proved** Unconditional constant-delta approximate and exact pure-Dicke breakthrough chi_delta(D^N_k) >= c N k_* log(2N/k_*)/log(2N) via Gilbert-Varshamov Shell-E_infinity (NORM-BASED) (theorem, priority high, declared refereed)
+- [[S41443-unconditional-constant-delta-approximate-and-exact-pure-Dicke-N-k-star-breakthrough|S41443]] **refereed** Unconditional constant-delta approximate and exact pure-Dicke breakthrough chi_delta(D^N_k) >= c N k_* log(2N/k_*)/log(2N) via Gilbert-Varshamov Shell-E_infinity (NORM-BASED) (theorem, priority high)
 
 ## Dead ends nearby
 
@@ -93,6 +94,6 @@ Refuted and deprecated cards linked to this one. Read their Evidence before tryi
 
 Every card about the same objects, refuted ones included. Search these before stating a new card; the shortest index is the most specific.
 
-- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 179 cards
-- [[object-S0004]] W_n and Dicke states D^n_k: 1125 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (159)
+- [[object-S0040]] capture cap_M, approximate rank chi_delta, fidelity F: 195 cards
+- [[object-S0004]] W_n and Dicke states D^n_k: 1128 cards; by this card's tags: [[object-S0004--lower-bound|lower-bound]] (159)
 

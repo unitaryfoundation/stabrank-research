@@ -20,9 +20,8 @@ The 183 cards of [[object-S0001]] tagged `exact` (case ignored), by effective st
 - [[S1350-Q-mod3-exact-rank-and-depth-small-n|S1350]] **open** exact chi and e_min of the MOD_3 indicator for n <= 8 - does the forced depth grow with n (question, priority parked)
 - [[S34647-Q-tau3-of-5-equals-10|S34647]] **open** Q - is tau_3(5) = 10 (it is 9 or 10), the first open cell of the tau_3 growth question after tau_3(4) = 8 (question, priority parked)
 
-## Proved, not refereed (17)
+## Proved, not refereed (13)
 
-- [[S0023-Conj-superquadratic|S0023]] **proved** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S1346-level-counting-mod3-majority-exponential|S1346]] **proved** level counting does not collapse on MOD_3 and majority - log2(4r) >= (c0 sqrt(n) - C0) / 2^floor(D/2) - 2 at depth D (theorem, priority archived, declared refereed)
 - [[S1429-mod3-exact-rank-and-depth-n-le-7|S1429]] **proved** exact chi and e_min of t_(3,j) for n <= 6 (chi(t_(3,0)) = 1,3,3,3, e_min = -,0,2,2, unique optimal decompositions at n = 5,6) and chi(t^7_(3,0)) in [4,7] (computation, priority archived, declared refereed)
 - [[S1487-approximate-degree-of-01-targets-n-le-5|S1487]] **proved** approximate F2-degree of all 0/1 targets on at most 4 qubits and all symmetric ones on 5 - deg_1/8 <= 2 resp. 3 whatever chi (computation, priority archived, declared refereed)
@@ -33,15 +32,13 @@ The 183 cards of [[object-S0001]] tagged `exact` (case ignored), by effective st
 - [[S1766-symmetric-01-targets-n7-table|S1766]] **proved** unions of layers on 7 qubits - complete optimal lists for the 54 targets with chi <= 3 (max span depth 2, e_min = 2 for 36), chi = 4 exactly for 28 more, and chi(t_(3,0)) <= 6 on 7 qubits (computation, priority archived)
 - [[S1767-symmetric-01-targets-n8-ranks-le-4|S1767]] **proved** unions of layers on 8 qubits - complete optimal lists for the 52 targets with chi <= 3 (max span depth 2, e_min = 2 for 36), chi = 4 exactly for 20 more, the other 439 have chi >= 4 (computation, priority archived)
 - [[S1860-01-targets-on-at-most-4-qubits-three-deep-classes|S1860]] **proved** 0/1 targets on at most 4 qubits - chi <= 3 always; e_min = 2 exactly for u' tensor u', 1_{|x|<=2} and the 10-point quadric 1_{Lambda_2 u Lambda_3}, else 0 (computation, priority archived, declared refereed)
-- [[S34642-tau3-of-4-equals-8|S34642]] **proved** tau_3(4) = 8, so tau_3(l) = 2l for l <= 4 - proved by hand with Theorem 48.1 applied plane by plane (theorem, priority archived, declared refereed)
 - [[S35000-exact-verification-of-round-52-constructions|S35000]] **proved** exact computer verification of the explicit constructions of round 52 (hexad tile, W gadget family, h_2(6) hulls, robust W families, W_4 x W_b products, pure psi_(3,3), cleaning families, seven-family, six-Clifford relation, star) (computation, priority archived, declared refereed)
-- [[S35002-subspace-rank-magic-qubit-two-and-four-dims-exhaustive|S35002]] **proved** exhaustive exact check that the subspace rank of (|0> + 2|1>) tensor C^2 is 4 and of (|0> + 2|1>) tensor C^4 is 7 (computation, priority archived, declared refereed)
-- [[S35094-no-dimension-5-five-term-gadget-in-the-Young-class|S35094]] **proved** no five-term W-gadget of dimension 5 whose terms are invariant under a Young subgroup with at most three blocks (sizes >= 3, at most one singleton) (computation, priority archived, declared refereed)
 - [[S35150-L5-exhaustive-search-corrected-statement|S35150]] **proved** L5 by exhaustive exact search (corrected count) - among the 464289 three-dim subspaces of the 4-qubit odd sector spanned by W_4 and stabilizer states, none holds five stabilizer states in general position (at most four) (computation, priority archived)
 - [[S35210-span-gap-F3-rechecked-on-at-most-five-qubits|S35210]] **proved** corrected check of S33501 on few qubits - three independent stabilizer states spanning a point (n <= 5) have least dimension <= 2, spanning a line (n <= 4) <= 3, both attained (replaces the incomplete S35093) (computation, priority archived)
 
-## Refereed (113)
+## Refereed (117)
 
+- [[S0023-Conj-superquadratic|S0023]] **refereed** Superquadratic exact stabilizer rank of T powers (theorem)
 - [[S0039-E-h-exact-spanning|S0039]] **refereed** E(h), Clifford phases needed to span delta_0 exactly (definition)
 - [[S0041-layer-decomposition-notation|S0041]] **refereed** layer Lambda_k, pieces, high/low threshold T, multiplicity K, depth (definition)
 - [[S0100-exchange-minimal-depth-and-stabilizer-lattice|S0100]] **refereed** exchange-minimal depth e_min(V,t), e_min(t); integral and stabilizer lattices L_V, L_S(V) (definition)
@@ -151,9 +148,12 @@ The 183 cards of [[object-S0001]] tagged `exact` (case ignored), by effective st
 - [[S4524-real-full-support-rank-of-point-on-5-bits|S4524]] **refereed** the real full-support rank of the point indicator on F_2^5 is at least 6 (proposition, priority archived)
 - [[S4546-heavy-letter-elimination-for-product-targets|S4546]] **refereed** Heavy-letter elimination - a product of non-stabilizer factors needs s >= product of A_j/(A_j - 1) strings, so (6/5)^n product stabilizer states for a power of a magic state (proposition)
 - [[S4575-real-rank-of-point-on-5-and-6-bits-is-7|S4575]] **refereed** The real full-support rank of delta_0 is exactly 7 on five bits and on six bits (theorem, priority archived)
+- [[S34642-tau3-of-4-equals-8|S34642]] **refereed** tau_3(4) = 8, so tau_3(l) = 2l for l <= 4 - proved by hand with Theorem 48.1 applied plane by plane (theorem, priority archived)
+- [[S35002-subspace-rank-magic-qubit-two-and-four-dims-exhaustive|S35002]] **refereed** exhaustive exact check that the subspace rank of (|0> + 2|1>) tensor C^2 is 4 and of (|0> + 2|1>) tensor C^4 is 7 (computation, priority archived)
 - [[S35090-no-amplifier-with-at-most-three-terms|S35090]] **refereed** no amplifier with at most three terms - every weighted W-gadget with s <= 3 terms has all exported weights in mu4, so rho = 1 (theorem, priority archived)
 - [[S35091-three-term-W-gadgets-have-dimension-at-most-2|S35091]] **refereed** three-term W-gadgets have support dimension at most 2; two-term gadgets reach dimension 3 or 4 only as the W_4-block and the 5-gadget family (theorem, priority archived)
 - [[S35092-optimal-decompositions-of-W5-and-W6-enumerated|S35092]] **refereed** all optimal decompositions of W_4, W_5, W_6 - exactly 15, 197 and 827, with their support-dimension profiles (computation, priority archived)
+- [[S35094-no-dimension-5-five-term-gadget-in-the-Young-class|S35094]] **refereed** no five-term W-gadget of dimension 5 whose terms are invariant under a Young subgroup with at most three blocks (sizes >= 3, at most one singleton) (computation, priority archived)
 - [[S38091-plane-lemma-cut-product-decompositions-factor-span-at-most-1-plus-K-minus-chi|S38091]] **refereed** plane lemma - in a decomposition of Phi (x) xi into K products w_k (x) z_k with stabilizer w_k, the z_k and xi span at most 1 + K - chi(Phi) dimensions (lemma, priority archived)
 
 ## Refuted: do not state these again (16)

@@ -10,14 +10,14 @@ graph LR
   S0002["S0002 cat_m (even part of T^m, QPG)"]:::refereed
   S0003["S0003 unit rank nu (Pauli-pair rank)"]:::refereed
   S0004["S0004 W_n and Dicke states D^n_k [Lean]"]:::refereed
-  S0005["S0005 chi(T^2)=2, chi(T^3)=3"]:::proved
+  S0005["S0005 chi(T^2)=2, chi(T^3)=3"]:::refereed
   S0006["S0006 QPG upper bound chi(T^n) = O(3^(n/4)), alpha ≤ 0.3963"]:::refereed
   S0007["S0007 chi(cat_6) ≤ 3 (QPG)"]:::refereed
   S0010["S0010 chi(T^4)=4"]:::refereed
   S0011["S0011 chi(T^5)=chi(T^6)=6"]:::refereed
   S0012["S0012 chi(cat_7)=6"]:::refereed
-  S0013["S0013 chi(T^7) ≤ 9"]:::proved
-  S0014["S0014 recursion chi(T^(n+4)) ≤ 3 chi(T^n)"]:::proved
+  S0013["S0013 chi(T^7) ≤ 9"]:::refereed
+  S0014["S0014 recursion chi(T^(n+4)) ≤ 3 chi(T^n)"]:::refereed
   S0016["S0016 chi(T^n) ≥ chi(cat_n) + 1"]:::refereed
   S0017["S0017 chi(T^7) ≥ 7"]:::refereed
   S0018["S0018 chi(T^n) ≥ chi(T^(n-2)) + 1 and the cat analogue"]:::refereed
@@ -25,7 +25,7 @@ graph LR
   S0020["S0020 nu(T^6) ≥ 5 (T^6 is not three Pauli pairs)"]:::proved
   S0021["S0021 exact value of chi(T^7) in {7,8,9}"]:::open
   S0022["S0022 is nu(T^8) ≤ 6 (would give exponent 0.369)"]:::open
-  S0023["S0023 Superquadratic exact stabilizer rank of T powers"]:::proved
+  S0023["S0023 Superquadratic exact stabilizer rank of T powers"]:::refereed
   S0030["S0030 chi(W_n) = ceil(n/2) [Lean]"]:::refereed
   S0031["S0031 projection-separation lemma (Lemma A) [Lean partial]"]:::refereed
   S0032["S0032 stabilizer fidelity F(W_n) = 9/(4n)"]:::refereed
@@ -171,7 +171,7 @@ graph LR
   S0310["S0310 ceil((n-k+1)/2) ≤ chi(D^n_k) ≤ (c*_k + o(1)) C(n,k); c*_(k1+k2) ≤ c*_k1 c*_k2; c*_k ≤ 2^(-1.2716 k + O(log k)) [Lean partial]"]:::refereed
   S0311["S0311 chi(D^n_k) ≥ ceil((n - k + 1)/2), also for every nowhere-zero weighting of the layer [Lean partial]"]:::refereed
   S0312["S0312 c*_1 = 1/2, c*_2 ≤ 3/16, c*_3 ≤ 1/12, c*_4 ≤ 9/256, c*_5 ≤ 1/64, c*_6 ≤ 27/4096 [Lean partial]"]:::refereed
-  S0313["S0313 c*_k0 = 0 forces c*_k = 0 for all k ≥ k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum"]:::proved
+  S0313["S0313 c*_k0 = 0 forces c*_k = 0 for all k ≥ k0; rho = lim (-log2 c*_k)/k exists in [1.6617, infinity] and is the supremum"]:::refereed
   S0314["S0314 slice monotonicity: chi(D^n_k) ≥ max(chi(D^(n-1)_k), chi(D^(n-1)_(k-1))) [Lean]"]:::refereed
   S0315["S0315 D^n_k is not a stabilizer state for n ≥ 3, 0 ‹ k ‹ n; chi(D^n_k) ≥ 2 [Lean]"]:::refereed
   S0316["S0316 Pauli symmetries of a target fix every term of every optimal decomposition up to sign [Lean]"]:::refereed
@@ -179,7 +179,7 @@ graph LR
   S0318["S0318 gamma(1,b) = gamma(2,b) = ceil(b/2); ceil(max(a,b)/2) ≤ gamma(a,b) ≤ ceil(a/2) ceil(b/2); gamma(3,3) ≤ 3"]:::refereed
   S0319["S0319 gamma(3k,3l) ≤ 2kl + gamma(k,l); gamma(3^j,3^j) ≤ (9^j + 3)/4; gamma(5,5) ≤ 7"]:::refereed
   S0320["S0320 c**/4 ≤ c* ≤ c**/2; chi(D^n_2) ≥ gamma(|A|,|B|) for every bipartition; chi(D^(2m)_2) ≤ 2 chi(D^m_2) + gamma(m,m) [Lean partial]"]:::refereed
-  S0321["S0321 gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions"]:::proved
+  S0321["S0321 gamma(3,3) = 3; psi_{3,3} has exactly two three-term decompositions"]:::refereed
   S0322["S0322 gamma(3,4) = gamma(4,4) = 4"]:::deprecated
   S0323["S0323 gamma(3,5) = gamma(3,6) = 5"]:::proved
   S0324["S0324 gamma(4,5) ≥ 5, so gamma(4,5) in {5, 6}"]:::proved
@@ -190,9 +190,9 @@ graph LR
   S0329["S0329 chi(D^8_2) ≤ 6: a six-term decomposition of delta_{8,2} [Lean]"]:::refereed
   S0330["S0330 five-qubit splitting of Sym: S(5a + q) ≤ 3^a S(a + q) [Lean partial]"]:::refereed
   S0331["S0331 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4)"]:::deprecated
-  S0332["S0332 S(7..14) ≤ 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets [Lean partial]"]:::proved
+  S0332["S0332 S(7..14) ≤ 12, 15, 18, 24, 36, 45, 54, 81 by verified real stabilizer spanning sets [Lean partial]"]:::refereed
   S0333["S0333 S(m) = m + 1 for 3 ≤ m ≤ 5 and S(6) = 8 [Lean partial]"]:::refereed
-  S0334["S0334 c*_k ≤ min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))"]:::proved
+  S0334["S0334 c*_k ≤ min_s 4 * 3^((s-3)/4) / C(s,k) = 2^(-1.6617 k + O(log k))"]:::refereed
   S0335["S0335 S(U) = max_{psi in U} chi(psi); generic product states phi_z^m attain S(m) [Lean partial]"]:::refereed
   S0336["S0336 is there c › 0 such that every optimal decomposition of psi_{a,b}, for all large a and b, is c-separable? (quadratic at weight 2)"]:::open
   S0337["S0337 one-step reduction: if every optimal decomposition of psi_{a,b} (a, b ≥ a0) is c-separable then gamma(a,b) ≥ (c/2) ab - (c a0/2)(a + b)"]:::refereed
@@ -211,7 +211,7 @@ graph LR
   S0350["S0350 slopes lambda(a) = lim_b gamma(a,b)/b exist; c** = inf lambda(a)/a; 1/2 ≤ lambda(3) ≤ 5/6; gamma(3^j, t 3^j) ≤ ab/4 + 3t/4; gamma ≥ ab/4 at every cell with ab ≤ 20"]:::proved
   S0351["S0351 c*_3 › 0: the third Dicke layer has cubic rank, chi(D^n_3) = Omega(n^3)"]:::open
   S0352["S0352 c*_k › 0 for some fixed k ≥ 3 gives chi(T^m) = Omega(m^k), hence the goal"]:::refereed
-  S0353["S0353 c*_k › 0 for some k ≥ 2 gives c*_j › 0 for all j ≤ k; c*_3 › 0 implies c*_2 › 0"]:::proved
+  S0353["S0353 c*_k › 0 for some k ≥ 2 gives c*_j › 0 for all j ≤ k; c*_3 › 0 implies c*_2 › 0"]:::refereed
   S0354["S0354 exact chi(D^n_5) ≥ n^(2+eps) gives chi(T^m) = Omega(m^(2+eps)), the goal"]:::refereed
   S0355["S0355 a positive answer to S0336 (c-separability of optimal decompositions) gives c*_2 › 0"]:::refereed
   S0356["S0356 gamma(a,b) ≥ ab/4 for all a, b gives c** ≥ 1/4 and c*_2 ≥ 1/8 › 0"]:::refereed
@@ -220,7 +220,7 @@ graph LR
   S0359["S0359 the universal exchange law in log form (S0157) gives chi(D^n_5) = Omega((n/log n)^5)"]:::refereed
   S0360["S0360 a_max(V) ≤ C log2 dim V for all stabilizer-spanned V (S0132) gives chi(D^n_5) ≥ n^(2+eps)"]:::refereed
   S0361["S0361 WHC (S0066) gives chi_delta(D^n_5) › n^(2+eps) for constant delta ‹ 1, hence the goal up to logs"]:::refereed
-  S0362["S0362 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4) [Lean partial]"]:::proved
+  S0362["S0362 S(n) ≤ 4 * 3^((n-3)/4); c_T ≤ c_sym ≤ log2(3)/4 = 0.3962; every symmetric vector has rank ≤ 4 * 3^((n-3)/4) [Lean partial]"]:::refereed
   S0363["S0363 drop cap: a projection with |u_L| ≥ 2 has drop at most |T| - gamma(a-2,b) on any decomposition T of psi_{a,b}"]:::refereed
   S0364["S0364 drop floor: every optimal decomposition of psi_{a,b}, b ≥ 2, has a term annihilated by a projection with |u_R| ≥ 2"]:::refereed
   S0365["S0365 every optimal decomposition of psi_{3,6} has largest separability constant exactly 1/3, with drop (R) equal to 1 and drop (L) at most 2"]:::proved
@@ -455,11 +455,11 @@ graph LR
   S1301["S1301 T-state depth = twice the varpi-depth of the cat pair (cat_n, C_1 cat_n) minus a parity bit; pi-adic Smith exponents are twice the R-exponents"]:::refereed
   S1302["S1302 T-state depth versus layer depth - layers give T-depth at most twice their depth; a T decomposition gives the mod-8 layer classes in a 4M+4 span with varpi-depth at most d/2 + 6"]:::refereed
   S1303["S1303 covering bound for T-state depth - d_pi ≥ 2 min dim(A_l cap F) - v_pi(T-Gauss sum over F); full-support decompositions have d_pi ≥ n (demo D), and no such test forces more than n"]:::refereed
-  S1304["S1304 pi-adic depth of the known optimal T-state decompositions - n=2 (unique) 0, n=3 (all 16) 3, n=5 and n=6 (QPG-derived) 2, n=7 rank 9 (SA and recursion) 5"]:::proved
+  S1304["S1304 pi-adic depth of the known optimal T-state decompositions - n=2 (unique) 0, n=3 (all 16) 3, n=5 and n=6 (QPG-derived) 2, n=7 rank 9 (SA and recursion) 5"]:::refereed
   S1305["S1305 all 225 rank-4 spans and 449 optimal decompositions of T^4 - e_min_pi(t_4) = 0 (121 spans with L_S = L_V), the rest 2; presented depths 0,2,4,6"]:::refereed
   S1306["S1306 the QPG decomposition of cat_6 and the induced optimal decomposition of cat_7 have e_min = 1 (exponents [0,0,2] and [0^4,2,2]; 3 and 6 rays)"]:::refereed
   S1307["S1307 the 2-adic closure mechanism of round 24 Thm 4.2 forces no depth for the full-support unit target t_n (degree-k tests, k ≥ 4)"]:::refereed
-  S1308["S1308 the QPG contraction recursion adds at most 2 to the pi-depth - T^(4l+3) has spans of dimension ≤ 3^(l+1) with e_min_pi ≤ 2l+3, i.e. depth ≤ 2 log_3(rank) + 1"]:::proved
+  S1308["S1308 the QPG contraction recursion adds at most 2 to the pi-depth - T^(4l+3) has spans of dimension ≤ 3^(l+1) with e_min_pi ≤ 2l+3, i.e. depth ≤ 2 log_3(rank) + 1"]:::refereed
   S1309["S1309 growth of e_min_pi(t_n) - bounded, logarithmic in chi(T^n), or linear in n?"]:::open
   S1320["S1320 lossless contraction - contracting ancillas with a stabilizer functional never raises e_min, and keeps rank-attaining spans when chi is kept"]:::refereed
   S1321["S1321 lossless 0/1 lifts - A_01(M) ≥ e_min(c) for every integral c with a lossless 0/1 lift; unit-scalar lifts keep the whole valuation profile"]:::refereed
@@ -703,7 +703,7 @@ graph LR
   S2382["S2382 Intrinsic n-qubit full-support rank-extent and QUP bound via support codimension"]:::refuted
   S2383["S2383 Rate-2 full-support block elimination under odd-diagonal Weyl projections"]:::refereed
   S2384["S2384 Cluster-local Chevalley-Warning and terminal-cluster leverage bound for quadratic phases"]:::refereed
-  S2385["S2385 Four-regime master quadratic uncertainty principle and full-support rank of point indicators"]:::proved
+  S2385["S2385 Four-regime master quadratic uncertainty principle and full-support rank of point indicators"]:::refereed
   S2400["S2400 Residue-field parity vanishing, global odd-leader cell emptiness off U_≤T*, and valuation-stratified Kraft law"]:::refereed
   S2401["S2401 Complete classification of deep 3-cells off U_≤T* via 2+1 valuation hierarchy and gap-delta phase-atom confinement"]:::refuted
   S2402["S2402 Outside-layer exact 3-cell vanishing, gap cap delta in {1,2}, and mixed-layer valuation cap"]:::refuted
@@ -1151,7 +1151,7 @@ graph LR
   S3441["S3441 Chained greedy flag majorization and multi-step full-support block elimination"]:::refuted
   S3442["S3442 Unconditional 4 sqrt 2 universal exponent constant for full-support extent, Clifford norm, and QUP"]:::refereed
   S3443["S3443 Unconditional constant 4 for state extent and Regime II QUP, and tree-attachment constants"]:::deprecated
-  S3444["S3444 Sharpened master QUP and ninefold improved AND quadratic-exponential sparsity lower bound"]:::proved
+  S3444["S3444 Sharpened master QUP and ninefold improved AND quadratic-exponential sparsity lower bound"]:::refereed
   S3460["S3460 Master Relative-Phase Degree Bound, Universal In-Layer Anchor Difference Formula, and Active-Cell Kraft Downward Induction"]:::refuted
   S3461["S3461 Master Modulo-varpi^3 Spanning-Tree Pair-Web Exchange, 3-Cell Dual-Atom Classification, and Unit-Pivot 2-3 Forest Collapse"]:::refuted
   S3462["S3462 Master Ambient Relative-Phase Subflat Lattice, Inductive Zero-Crosstalk m-Cell Elimination, and Even-Cell Domino Cascade"]:::refuted
@@ -1237,7 +1237,7 @@ graph LR
   S3607["S3607 substitution lemma - order j and cost c give W_(k+j-1) ≤ c W_k and rho ≤ c^(1/(j-1)); conversely c ≥ ceil(W_j / 2)"]:::refereed
   S3608["S3608 no substitution of order 2 to 9 on the six-ray line beats QPG - every such Phi has c^(1/(j-1)) ≥ 3^(1/4), equality only possible at j = 9, c = 9"]:::proved
   S3609["S3609 every order-5 substitution on the six-ray line has cost ≥ 4; the minimal costs at orders 2 and 3 are 2 and 3"]:::proved
-  S3610["S3610 two-qubit stabilizer plane census - planes hold 2, 3 or 6 rays; psi x psi lies in a plane with 3 rays only for the eight face-centre states; the pi/8 plane span(E_2, O_2) holds 2"]:::proved
+  S3610["S3610 two-qubit stabilizer plane census - planes hold 2, 3 or 6 rays; psi x psi lies in a plane with 3 rays only for the eight face-centre states; the pi/8 plane span(E_2, O_2) holds 2"]:::refereed
   S3611["S3611 the face-centre magic state F (Bloch vector (1,1,1)/sqrt3, eigenvector of the order-3 Clifford SH) and its exponent c_F"]:::refereed
   S3612["S3612 Bevins 2026 - c_F ≤ 3/8 for the face-centre state via a 3-letter two-qubit dictionary and an order-5 substitution of cost 8"]:::deprecated
   S3613["S3613 chi(F^10) ≤ 15 for the face-centre state (stabrank repository certificate, rate log2(15)/10 = 0.3907)"]:::refereed
@@ -1790,7 +1790,7 @@ graph LR
   S4463["S4463 Coset fibre decomposition - G of a union of cosets is a direct sum over fibres, peak = 1/nu times a K-term peak on the fibre, and lambda_min of an independent group"]:::refereed
   S4464["S4464 Peak adds over independent sums and multiplies over tensors; exact peak of a down-set of product phases, at most s squared"]:::refereed
   S4465["S4465 Elimination of a block-additive cluster - sunflowers cost a factor q^2 and the uncovered variables, not a code dimension"]:::refereed
-  S4466["S4466 Compression bound K ≤ 2^t s and isotropic restriction of a union of cosets of a real group"]:::proved
+  S4466["S4466 Compression bound K ≤ 2^t s and isotropic restriction of a union of cosets of a real group"]:::refereed
   S4467["S4467 The peak K is not O(E(S)/s), although K = E/s on groups, on three real phases and on sunflowers"]:::refereed
   S4468["S4468 Three independent real phases have peak at most 7, and 7 is attained"]:::refereed
   S4470["S4470 The 2-adic chain of a full-support span counts Smith exponents, lies in Reed-Muller codes, and its leading forms are the Rees symbol"]:::refereed
@@ -1803,15 +1803,15 @@ graph LR
   S4477["S4477 The single-core quadric pattern has at most 8 petals, by the minimum distance of RM(2,n), so its depth is at most 6"]:::refereed
   S4478["S4478 The symbol identity at depth n has a solution of size 6 on six qubits, below the 2^(n/2) of the group-algebra heuristic"]:::refereed
   S4480["S4480 three-bit splitting of Sym for full-support phases - S_fs(n) ≤ 2 S_fs(n-2), S_fs(3a+m) ≤ 2^a S_fs(a+m)"]:::refereed
-  S4481["S4481 every symmetric function has real full-support rank at most 2^((n+1)/2) or 3 2^(n/2-1); fs(D^n_k) ≤ 2^ceil(n/2) with no binomial loss; exact S_fs(n) for n ≤ 4"]:::proved
+  S4481["S4481 every symmetric function has real full-support rank at most 2^((n+1)/2) or 3 2^(n/2-1); fs(D^n_k) ≤ 2^ceil(n/2) with no binomial loss; exact S_fs(n) for n ≤ 4"]:::refereed
   S4482["S4482 trade-off between splitting and point translates - fs(D^n_k) ≤ 2^a Q(n-2a) sum_j binom(n-2a, k-2j)"]:::refereed
-  S4483["S4483 fs(f) ≤ sum_i Q(codim A_i) ≤ chi(f) Q(n); S_fs(n) ≤ S(n) Q(n); exponent bound c_fs ≤ min(1/2, c_Q + c_sym)"]:::proved
-  S4484["S4484 direct-sum barrier - a gain g over Q(n) gives chi(D^n_k) ≥ g and a decomposition of delta_0 with O(2^(n/2)/g) terms"]:::proved
-  S4485["S4485 Q(1) = Q(2) = 2, Q(3) = Q(4) = 4, fs(D^4_1) = 4; additive recursions for fs of layers fail at (4,0) and, with k-1, at (2,1), (4,1)"]:::proved
-  S4486["S4486 counting by Odlyzko - generic subsets of a layer have fs › binom(n,k)/(2 L_n), L_n = 1 + 2n + binom(n,2), against fs(full middle layer) ≤ (3/2) 2^(n/2)"]:::proved
+  S4483["S4483 fs(f) ≤ sum_i Q(codim A_i) ≤ chi(f) Q(n); S_fs(n) ≤ S(n) Q(n); exponent bound c_fs ≤ min(1/2, c_Q + c_sym)"]:::refereed
+  S4484["S4484 direct-sum barrier - a gain g over Q(n) gives chi(D^n_k) ≥ g and a decomposition of delta_0 with O(2^(n/2)/g) terms"]:::refereed
+  S4485["S4485 Q(1) = Q(2) = 2, Q(3) = Q(4) = 4, fs(D^4_1) = 4; additive recursions for fs of layers fail at (4,0) and, with k-1, at (2,1), (4,1)"]:::refereed
+  S4486["S4486 counting by Odlyzko - generic subsets of a layer have fs › binom(n,k)/(2 L_n), L_n = 1 + 2n + binom(n,2), against fs(full middle layer) ≤ (3/2) 2^(n/2)"]:::refereed
   S4487["S4487 translate inequality - sum_j 2^(rank of A_j mod 2) ≥ |supp of Walsh transform of f| for every decomposition; a decomposition of delta_0 has a term of rank ≥ n - log2 s"]:::refereed
   S4488["S4488 mod 4 wall for near-symmetric terms - if every term of a decomposition of a layer has a twin set of co-size at most a then a ≥ floor((n - (k mod 4))/4); tight at k = 0"]:::refereed
-  S4489["S4489 carry reduction - S_fs(3m) ≤ L(m) S_fs(m) with L(m) the rank of the carry-weight functions, max(Q(2m), S_fs(m)) ≤ L(m) ≤ 2^m; L(m) ≤ 2^o(m) Q(2m) would give c_fs = c_Q"]:::proved
+  S4489["S4489 carry reduction - S_fs(3m) ≤ L(m) S_fs(m) with L(m) the rank of the carry-weight functions, max(Q(2m), S_fs(m)) ≤ L(m) ≤ 2^m; L(m) ≤ 2^o(m) Q(2m) would give c_fs = c_Q"]:::refereed
   S4490["S4490 covering inequality - the classes of a full-support decomposition of delta_0 satisfy sum 2^rank_Z(B_j + B) ≥ 2^dim Z for every subspace Z and form B, with a depth refinement"]:::refereed
   S4491["S4491 classes within rank distance rho of an m-dimensional affine space force s ≥ 2^(iso(U) - rho) ≥ 2^(floor(n/(m+1)) - rho), and the half-rank form tight on the tower"]:::refereed
   S4492["S4492 norm-form decomposition of delta_0 on 2c bits - 2^c real phases forming a group, all pairwise rank distances n, Gram matrix a regular simplex"]:::refereed
@@ -1890,7 +1890,7 @@ graph LR
   S4581["S4581 Q - does a list capturing T^n have a signed Pauli fixing n^(1+eps) terms at constant mass cost"]:::open
   S4582["S4582 Q - the compression inequality for the peak kernel of free lists"]:::refuted
   S4583["S4583 Q - is there a (10,m,16) map with m at most 24"]:::open
-  S4584["S4584 chi(cat_8)=6"]:::proved
+  S4584["S4584 chi(cat_8)=6"]:::refereed
   S32800["S32800 only Schmidt-rank-4 terms escape L-bras - 51 |T| ≥ 56 chi(phi) - 5 t_4 for decompositions of W_3 (x) phi by Z_L-odd stabilizer states"]:::refereed
   S32801["S32801 anatomy of a term with Schmidt rank 4 across L | R at a = 3 - translation map of the slices; every such term is k-aligned for some k or L-classical"]:::refereed
   S32802["S32802 Schmidt-rank-4 terms are charged at rate 2^(-dim of R-support) - sum over T_4 of 2^(-d~_s) ≤ 14 (|T| - chi(phi)) for decompositions of W_3 (x) phi"]:::refereed
@@ -1931,7 +1931,7 @@ graph LR
   S32898["S32898 layer coverage - a term of psi_{3,b} whose slices at e_1, e_2, e_3 lie on three distinct cosets meets at most k_s + 3 layer points in those rows; all-X-entangled near-optimal decompositions have mean slice dimension ≥ 3 - o(1)"]:::proved
   S32920["S32920 optimal decompositions of psi_{a,b} have |T minus T_max| ≤ (a+K_a)(gamma(a,b) - ceil(b/2)); one optimal decomposition with |T_max| ≤ (1/2 - eps) b at infinitely many b gives lambda(a) ≥ 1/2 + eps/(a-1+K_a)"]:::proved
   S32940["S32940 pure case over D(3,b) - do decompositions of psi_{3,b} into Schmidt-rank-4 terms of D(3,b), equivalently sums of N Clifford encoders equal to 2|W_b›‹W_3|, force N ≥ (1/2 + eps) b?"]:::open
-  S32941["S32941 refined bra count - 12 n_1 + 5 n_2 ≤ 56 (|T| - chi(phi)) for Z_L-odd decompositions of W_3 (x) phi; product decompositions need 14/11 chi(phi) terms; chi(W_3 (x) phi) = 2 iff chi(phi) = 1"]:::proved
+  S32941["S32941 refined bra count - 12 n_1 + 5 n_2 ≤ 56 (|T| - chi(phi)) for Z_L-odd decompositions of W_3 (x) phi; product decompositions need 14/11 chi(phi) terms; chi(W_3 (x) phi) = 2 iff chi(phi) = 1"]:::refereed
   S32960["S32960 row step for every a - gamma(a,b) ≥ gamma(a,b-2) + 1 for a ≥ 1, b ≥ 2; a cell gamma(a,b0) ≥ (a+b0)/2 + t transports to chi(D^n_2) ≥ n/2 + t for n = a+b0 mod 2"]:::proved
   S32961["S32961 profile caps for decompositions of delta_{n,2} - constant coordinates, a fixed X-type Pauli symmetry, C-local X-symmetries for a fixed 3-set, edge covering"]:::proved
   S32980["S32980 block schemes with point junk, corrected - chi(psi_{3,c} + J) ≤ t with J on j strings gives gamma(3,cl) ≤ lt + j ceil(l/2) and lambda(3) ≤ (t + j/2)/c; only t ≥ gamma(3,c) - chi(J) holds"]:::proved
@@ -1979,7 +1979,7 @@ graph LR
   S33130["S33130 harmonic magic qubits - if phi = X + Z with X, Z, X - Z stabilizer multiples then chi(phi tensor W_3l) ≤ 2l + ceil(l/2); exactly two Clifford classes, Bloch (4,0,3)/5 and (2,2,1)/3"]:::refereed
   S33150["S33150 optimised contraction thresholds - terms with at least 13 weight-one Z-logicals (35 of any type) give slope above 1/2; at excess o(b) at most (28/(5(l-1)) + o(1)) b codes have l weight-one Z-logicals"]:::proved
   S33170["S33170 two-row peel, sharp form - at even b a term of a decomposition of phi tensor W_b with two unequal nonzero layer columns forces at least ceil(b/2) + 2 terms; excess-one decompositions are layer-constant"]:::proved
-  S33171["S33171 weighted W with an origin term - chi(zeta |0^m› + sum alpha_i |e_i›) ≥ ceil(m/2) for every zeta and nonzero alpha_i [Lean]"]:::proved
+  S33171["S33171 weighted W with an origin term - chi(zeta |0^m› + sum alpha_i |e_i›) ≥ ceil(m/2) for every zeta and nonzero alpha_i [Lean]"]:::refereed
   S33190["S33190 code steps, corrected - k terms with pairwise commuting Lagrangian elements whose X-parts are linearly independent and restrict to a distance-3 code on m qubits give |T| ≥ chi(D^(n-m)_2) + k"]:::proved
   S33191["S33191 Hamming configurations, corrected - for all large n some optimal decomposition of delta_{n,2} has four terms with commuting Lagrangian elements whose independent X-parts restrict to a Hamming code on seven qubits"]:::open
   S33192["S33192 corrected reduction - Hamming configurations with independent X-parts (S33191) give liminf chi(D^n_2)/n ≥ 4/7, hence R2 (S32867)"]:::proved
@@ -1989,7 +1989,7 @@ graph LR
   S33230["S33230 Conj weak W-stability, existential form - for some fixed w, decompositions of W_m with all support dimensions › w have excess tending to infinity"]:::open
   S33250["S33250 every term of D(3,b) of Schmidt rank at most 2 across L|R is a combination of two Schmidt-rank-4 terms of D(3,b) (b ≥ 3); so pi(b) ≤ |T| + |T minus T_4|"]:::refereed
   S33251["S33251 reduction - the pure case S32940 with eps gives lambda(3) ≥ 1/2 + 5 eps / 61; so S32940 is equivalent to R1, and pi(b) ≤ gamma(3,b) + (56/5)(gamma(3,b) - ceil(b/2))"]:::proved
-  S33252["S33252 psi_{3,3} is a combination of four Schmidt-rank-4 permutation terms (pi(3) = 4); pure decompositions of psi_{3,b} with 4b/3 + O(1) terms; block-local pure schemes cannot do better"]:::proved
+  S33252["S33252 psi_{3,3} is a combination of four Schmidt-rank-4 permutation terms (pi(3) = 4); pure decompositions of psi_{3,b} with 4b/3 + O(1) terms; block-local pure schemes cannot do better"]:::refereed
   S33253["S33253 the twisted target psi^{B*}_{3,3l} has a pure decomposition with 2l + 2 ceil(l/2) terms (slope 1); every twist for which the block terms are pure differs from psi in at least two rows of every triple, even after local Z-Paulis"]:::proved
   S33254["S33254 decompositions of psi_{3,b} by permutation terms (Schmidt rank 4, L-classical, R-support of dimension 2) need at least 16b/15 terms"]:::refereed
   S33255["S33255 is the pure slope lim pi(b)/b of psi_{3,b} below 4/3? (pi(4) ≤ 5, pi(5) ≤ 6 or pi(6) ≤ 7 would suffice)"]:::open
@@ -2056,8 +2056,8 @@ graph LR
   S33426["S33426 S0351 (c*_3 › 0) implies MW(1) (S33306) - chi(W_a (x) D^b_2) ≥ (c^(3)/2) a chi(D^b_2)"]:::proved
   S33427["S33427 MW(1) (S33306) and S0338 (c*_2 › 0) together imply S0351 (c*_3 › 0)"]:::proved
   S33440["S33440 L-side counting fakes - every stabilizer bra kills the same fraction of all 2^j-codes, and every hyperplane misses more than half of the stabilizer states of the odd space"]:::proved
-  S33460["S33460 pencil rank sigma(b) ≥ ceil(b/2) + 2 for b ≥ 3; sigma(3) = sigma(4) = 4; at b = 3 the rigid t = 2 decomposition is strictly cheaper than the generic rank"]:::proved
-  S33461["S33461 chi((|0› + t|1›) (x) W_b) = sigma(b) for every t outside Q(i) and every b; in particular for the T state, which is a worst case among one-qubit magic states next to W_b"]:::proved
+  S33460["S33460 pencil rank sigma(b) ≥ ceil(b/2) + 2 for b ≥ 3; sigma(3) = sigma(4) = 4; at b = 3 the rigid t = 2 decomposition is strictly cheaper than the generic rank"]:::refereed
+  S33461["S33461 chi((|0› + t|1›) (x) W_b) = sigma(b) for every t outside Q(i) and every b; in particular for the T state, which is a worst case among one-qubit magic states next to W_b"]:::refereed
   S33480["S33480 pairs of Schmidt-rank-4 terms related by an L-local Pauli are charged like low-rank terms - 5 (|T| - t_4 + 2p) ≤ 56 (|T| - chi(phi))"]:::proved
   S33500["S33500 exported points of a W-gadget have pairwise disjoint supports, so b ≤ s; restricting a coordinate of an exported point gives a gadget with the same number of terms"]:::refereed
   S33501["S33501 dimension gap of small spans - F(2)=F(3)=2, F(4)=4, F(r) ≤ F(r-1)+2; a point is never spanned by three stabilizer states of dimension ≥ 3"]:::refereed
@@ -2066,11 +2066,11 @@ graph LR
   S33504["S33504 an s-term W-gadget (s ≥ 3) has dimension at most F(s-1)+2 ≤ 2s-4; no gadget of dimension 5 has fewer than five terms"]:::refereed
   S33505["S33505 full-support W-gadgets have at most two terms; W_6 has no optimal decomposition with all terms of dimension ≥ 4; three-term gadgets of dimension 4 have no free coordinate"]:::refereed
   S33506["S33506 Q - is there a five-term W-gadget of dimension 5 (types (a, a-10) with 10 ≤ a ≤ 15, first (10,0,5))"]:::open
-  S33530["S33530 optimal W decompositions are near-orthogonal - two terms are orthogonal or overlap in exactly the square root of the size of their common support"]:::proved
+  S33530["S33530 optimal W decompositions are near-orthogonal - two terms are orthogonal or overlap in exactly the square root of the size of their common support"]:::refereed
   S33531["S33531 l2 identity for W decompositions - m ≤ ||c||^2 sum |A_t cap E_m|^2 2^(-dim), so high-dimensional decompositions need large l2 coefficient mass and an l2 bound gives the mass form WM"]:::refereed
-  S33532["S33532 every optimal decomposition of W_m has a term of support dimension below max(7, 2 log2(m-1)); a term below 7 if every term has at most 2^(D/2-1) non-orthogonal partners"]:::proved
-  S33533["S33533 gadgets - an (a,b,D)-gadget with D ≥ 7 has a › 2^(D/2); a gadget with all terms on one support has D ≤ 4, with D = 4 only at (a,b) = (5,1) with two terms"]:::proved
-  S33534["S33534 at excess K the squared overlaps of a term with its non-orthogonal partners sharing a signed Pauli sum to at most 2K; sharp in order by splitting a |0› factor"]:::proved
+  S33532["S33532 every optimal decomposition of W_m has a term of support dimension below max(7, 2 log2(m-1)); a term below 7 if every term has at most 2^(D/2-1) non-orthogonal partners"]:::refereed
+  S33533["S33533 gadgets - an (a,b,D)-gadget with D ≥ 7 has a › 2^(D/2); a gadget with all terms on one support has D ≤ 4, with D = 4 only at (a,b) = (5,1) with two terms"]:::refereed
+  S33534["S33534 at excess K the squared overlaps of a term with its non-orthogonal partners sharing a signed Pauli sum to at most 2K; sharp in order by splitting a |0› factor"]:::refereed
   S33535["S33535 light flats - in a minimal decomposition of W_m a support flat of dimension d ≥ D_theta met by the other supports in at most 2^((1-theta)d) points carries at least d+1 terms; |S| ≥ m - |E cap U_R| + |R|"]:::refereed
   S33536["S33536 an l2 bound on normalized coefficients of near-optimal W decompositions implies weak W-stability (bounded excess) and W-mass stability WM (linear excess)"]:::deprecated
   S33537["S33537 Conj L2 at bounded excess - decompositions of W_m with ceil(m/2)+K terms have a representation with normalized coefficients of bounded l2 norm, uniformly in K"]:::open
@@ -2081,7 +2081,7 @@ graph LR
   S33563["S33563 odd Hamming terms - the singleton-class stabilizer states with the most weight-3 points; full reach, every slice served; chi ≥ n - 2 in the singleton class"]:::refereed
   S33564["S33564 Jamison junk lemma - a point covered by a single term s in a window where the target is a point mass forces dim(A_s cap F) other terms to meet that window"]:::refereed
   S33565["S33565 HW - decompositions of D^n_3 by stabilizer states whose direction spaces have minimum distance ≥ 3 need n^(1+eps) terms"]:::open
-  S33590["S33590 product rank of W_a (x) W_b - symmetric, monotone, subadditive; the product slope lambda_0(a) exists; Q18 at j = 0 iff lambda_0(a) ≥ c a; Schmidt rank ≤ 2^j costs at most a factor 2^j"]:::proved
+  S33590["S33590 product rank of W_a (x) W_b - symmetric, monotone, subadditive; the product slope lambda_0(a) exists; Q18 at j = 0 iff lambda_0(a) ≥ c a; Schmidt rank ≤ 2^j costs at most a factor 2^j"]:::refereed
   S33591["S33591 bounded frame coverage - a product decomposition of W_a (x) W_b whose L-factors each contain at most t weight-one strings has at least a ceil(b/2)/t terms"]:::refereed
   S33592["S33592 peel lemma - any Z-odd stabilizer state can be killed by a Pauli projector and at most two restrictions that keep a weighted W state of width f a weighted W state of width ≥ f - 2; N states cost rank at most N"]:::refereed
   S33593["S33593 basis theorem - in a product decomposition of W_a (x) W_b, for every basis of the distinct L-factors, |T| ≥ ceil(b/2) + (1 - 1/ceil(a/2)) times the number of terms whose L-factor lies in the basis"]:::refereed
@@ -2091,7 +2091,7 @@ graph LR
   S33620["S33620 a span of stabilizer states invariant under prod Sym(B_i), |B_i| ≥ 3, has dim ≥ dim of its invariant part + sum over non-invariant blocks of delta(|B_i|), delta = 2,2,4,m-1 for m = 3,4,5,≥6; on the other blocks all terms are invariant"]:::refereed
   S33621["S33621 for odd m, a Sym(m)^l-invariant stabilizer state is, after the CNOT change x_B -› (parity, x_B + parity 1), a stabilizer state on the rest and the l parities times a product of one of three fixed states per block"]:::refereed
   S33622["S33622 a decomposition of W_a (x) W_{m l} by Sym(m)^l-invariant stabilizer states (m odd) has sigma-parts spanning W_a (x) span{e_1..e_l}, so it has at least tau_a(l) terms; for m = 3 the class rank is an exact product-dictionary rank"]:::refereed
-  S33623["S33623 tau_3(l), the least number of stabilizer states whose span contains W_3 (x) e_i for all i ≤ l, equals the rank of W_3 times a generic weighted W_l; subadditive, l + 1 ≤ tau_3(l) ≤ 2l, tau_3(2) = sigma(3) = 4"]:::proved
+  S33623["S33623 tau_3(l), the least number of stabilizer states whose span contains W_3 (x) e_i for all i ≤ l, equals the rank of W_3 times a generic weighted W_l; subadditive, l + 1 ≤ tau_3(l) ≤ 2l, tau_3(2) = sigma(3) = 4"]:::refereed
   S33624["S33624 is tau_3(l) ≥ (3/2 + eps) l - C, i.e. does W_3 times a generic weighted W_l need more than (3/2 + eps) l stabilizer terms (conjectured value 2l)"]:::open
   S33625["S33625 reduction - if tau_3(l) ≥ (3/2 + eps) l - C then every decomposition of W_3 (x) W_{3l} by Sym(3)^l-invariant stabilizer states has at least (1/2 + eps/3) 3l - C terms (R1 in the class of the block construction)"]:::refereed
   S33626["S33626 equivariant restriction - if H ≤ Sym(R) preserves the span of a decomposition of W_a (x) W_b and acts on an H-stable R' through a group containing a Young subgroup, the Young-span bound holds; diagonal and wreath symmetry certify only b/m"]:::refereed
@@ -2115,10 +2115,10 @@ graph LR
   S33830["S33830 energy of W-gadget trees - the l2 mass of the S33001 decompositions tends to e_G/(a-b), blows up for weighted gadgets with b rho^2 ≥ a, and is at least 2^(D+1)/(D+1)^2; gadgets with at most two terms do not amplify"]:::refereed
   S33831["S33831 reduction - the bounded-coefficient conjecture S33537 (already at excess 0) implies bounded W-gadget energy and no amplifiers (S33832), hence bounded gadget dimension"]:::refereed
   S33832["S33832 Conj bounded W-gadget energy and no amplifiers - every gadget of S33001 has energy at most C(a-b), and no weighted gadget has b rho^2 ≥ a"]:::open
-  S33833["S33833 weighted Schur test with exact overlaps for optimal W decompositions - one weighted row condition bounds the l2 mass and every single coefficient; all-high optimal decompositions have partners with joint direction space below 2 log2(m-1)"]:::proved
-  S33834["S33834 direction packing - in a decomposition of W_m with excess K, the terms whose direction space contains a given v have sum of 2^(-dim) at most 2(K+1); at excess 0 every squared Gram row is at most 2 plus a point-partner term"]:::proved
+  S33833["S33833 weighted Schur test with exact overlaps for optimal W decompositions - one weighted row condition bounds the l2 mass and every single coefficient; all-high optimal decompositions have partners with joint direction space below 2 log2(m-1)"]:::refereed
+  S33834["S33834 direction packing - in a decomposition of W_m with excess K, the terms whose direction space contains a given v have sum of 2^(-dim) at most 2(K+1); at excess 0 every squared Gram row is at most 2 plus a point-partner term"]:::refereed
   S33835["S33835 Q - is the energy |c_t|^2 |A_t| of each term of an optimal decomposition of W_m bounded by an absolute constant (known supremum at least 4)"]:::open
-  S33860["S33860 grouped form of product decompositions at fixed a - at most N_(a-1) rows in a subspace through W_b of bounded dimension, and for generic rows the R-span structure equals hyperplane counting on L"]:::proved
+  S33860["S33860 grouped form of product decompositions at fixed a - at most N_(a-1) rows in a subspace through W_b of bounded dimension, and for generic rows the R-span structure equals hyperplane counting on L"]:::refereed
   S33861["S33861 barrier - subadditive certificates on the grouped rows of a product decomposition (chi(W_b) = B, subadditivity, linear algebra on both sides) certify less than 2^a/(2^(a-1)+1) ceil(b/2) ‹ 2 ceil(b/2) on the uniform configuration"]:::proved
   S33862["S33862 A-robust rank - P_0(a,b) ≥ chi^(ceil(a/2))(W_b), where chi^(A)(psi) is the least size of a multiset of stabilizer states whose span keeps psi after deleting any A-1 members; basic bounds and chi^(2)(W_3) = 3, chi^(2)(W_4) = 4"]:::refereed
   S33863["S33863 is liminf_b chi^(A)(W_b)/b › 1 for some A (A-robust rank of W_b above slope one)"]:::open
@@ -2143,15 +2143,15 @@ graph LR
   S33925["S33925 reduction - if at most C non-stabilizer Q(i)-points phi have kappa_phi(b) ≤ ceil(b/2) + k for all b and all k ≤ eps_0 b, then sigma(b) ≥ min(B + eps_0 b, (1 + 1/(C+5)) B), so lambda_gen › 1/2"]:::refereed
   S33926["S33926 NC3 - are there no two-qubit Cliffords G_1, G_2, G_3 and a, b != 0 with M_3 - a M_1 - b M_2 = h f^T (M_j(x,y) = ‹y|G_j|x›, h the indicator of the nonzero vectors, 0 != f with f(00) = 0)? A yes gives tau_3(3) = 6"]:::open
   S33927["S33927 Q-ZP - are there C and eps_0 › 0 such that for every b and every k ≤ eps_0 b at most C non-stabilizer Q(i)-rational qubit states phi have chi(phi (x) W_b) ≤ ceil(b/2) + k?"]:::open
-  S33928["S33928 reduction - NC3 (no Clifford triple with M_3 - a M_1 - b M_2 = h f^T) implies tau_3(3) = 6"]:::proved
+  S33928["S33928 reduction - NC3 (no Clifford triple with M_3 - a M_1 - b M_2 = h f^T) implies tau_3(3) = 6"]:::refereed
   S33929["S33929 is tau_3(3) = 6, i.e. does W_3 times a generic weighted W_3 have stabilizer rank 6 (it is 5 or 6)?"]:::open
   S33950["S33950 skip states are character-twisted lower layers - an X-weight-w stabilizer shared in a decomposition of D^n_k costs chi(D^(n-w)_k + c Z^z D^(n-w)_(k-w))"]:::proved
   S33951["S33951 scaled Hamming barrier - the uniform odd-Hamming system at any weight W ≥ n - 2 covers, survives every small restriction, and is 2W/(n+1)-diverse, so linear constraints cannot prove TD even with quadratic floors"]:::proved
   S33980["S33980 clause (i) of S33832 (bounded W-gadget energy) is equivalent, with the same constant, to the l2 bound for optimal decompositions of W_m at even m; it implies the no-amplifier clause (ii) for even a"]:::proved
-  S34070["S34070 corrected S33922 - Gamma(a,b) frame; every hyperplane of the tau-pencil costs tau(l-1); if tau(l) = tau(l-1)+1 no zero hyperplane is a coordinate one; for l ≥ 3 the coordinate hyperplanes are the only ones symmetric under a Pauli that is not scalar on the pencil"]:::proved
-  S34071["S34071 corrected S33923 - a five-term family for h (x) C[F_2^2 minus 0] would have no P'-local X-stabilizers, no stabilizer state that is a product across L|P', terms over five distinct points of P(V/U), and at least four maximally entangled terms, any three with M_3 - a M_1 - b M_2 = h f^T"]:::proved
+  S34070["S34070 corrected S33922 - Gamma(a,b) frame; every hyperplane of the tau-pencil costs tau(l-1); if tau(l) = tau(l-1)+1 no zero hyperplane is a coordinate one; for l ≥ 3 the coordinate hyperplanes are the only ones symmetric under a Pauli that is not scalar on the pencil"]:::refereed
+  S34071["S34071 corrected S33923 - a five-term family for h (x) C[F_2^2 minus 0] would have no P'-local X-stabilizers, no stabilizer state that is a product across L|P', terms over five distinct points of P(V/U), and at least four maximally entangled terms, any three with M_3 - a M_1 - b M_2 = h f^T"]:::refereed
   S34072["S34072 NC3 holds, in a stronger form - no three two-qubit Cliffords M_j and nonzero a_j have a_1 M_1 + a_2 M_2 + a_3 M_3 = h f^T for any f != 0 (h the indicator of the nonzero vectors of F_2^2)"]:::refereed
-  S34073["S34073 tau_3(3) = 6 - W_3 times a generic weighted W_3 has stabilizer rank 6, so tau_3(l) = 2l for l ≤ 3"]:::proved
+  S34073["S34073 tau_3(3) = 6 - W_3 times a generic weighted W_3 has stabilizer rank 6, so tau_3(l) = 2l for l ≤ 3"]:::refereed
   S34074["S34074 a two-qubit Clifford D with D - lambda 1 of rank one is lambda (1 + kappa v v^dagger) with v a stabilizer state; a rank-one combination of two Cliffords has stabilizer column and row vectors"]:::refereed
   S34100["S34100 anchored untwisting - for every Pauli Q of X-weight 2, chi((I + eps Q) D^n_3) ≥ chi(D^(n-5)_3), so an anchored stabilizer is shared by at most |T| - chi(D^(n-5)_3) terms"]:::refereed
   S34101["S34101 every non-diagonal Pauli is shared boundedly - at most e + chi(D^n_3) - chi(D^(n-5)_3) terms of a decomposition of D^n_3 with excess e, and few twists of any weight force a large Pascal increment"]:::refereed
@@ -2174,7 +2174,7 @@ graph LR
   S34161["S34161 P_0(4,5) = P_0(4,6) = 6 - product decompositions of W_4 (x) W_5 and W_4 (x) W_6 need six terms"]:::proved
   S34190["S34190 singleton-class layer 2 with the sharp degree bound - h_2(n) ≥ n for even n ≥ 6, ≥ n + 1 for odd n ≥ 7, h_3(n) ≥ n for even n ≥ 8; h_2(4) = 3, h_2(5) = 5"]:::proved
   S34220["S34220 W_eps window growth at the third layer - chi(D^n_3) - chi(D^(n-5)_3) ≥ eps (n-1) for all large n"]:::open
-  S34221["S34221 W_eps implies the quadratic third layer - chi(D^n_3) ≥ (eps/10) n^2 - O(n) and chi(T^M) ≥ (eps/160) M^2 - O(M)"]:::proved
+  S34221["S34221 W_eps implies the quadratic third layer - chi(D^n_3) ≥ (eps/10) n^2 - O(n) and chi(T^M) ≥ (eps/160) M^2 - O(M)"]:::refereed
   S34222["S34222 TD* implies W_eps - and TD* at a step with a small five-step window is false, so its diversity hypothesis adds nothing beyond W_eps"]:::proved
   S34223["S34223 scope of the scaled Hamming barrier for W_eps - it blocks W_eps exactly when the fed-in floors have a slow four-step window, e.g. smooth floors c j^2 with eps/10 ‹ c ‹ eps/8"]:::proved
   S34250["S34250 common stabilizers are ratio invariances - the X-parts shared by two stabilizer states are the translations fixing their ratio on the common support"]:::refereed
@@ -2197,14 +2197,14 @@ graph LR
   S34430["S34430 killing lemma with excess - a stabilizer map that kills terms K of a minimal spanning family of U has dim pi(span K) ≤ ex(U) - ex(Phi U), ex = chi_sub - dim; excess is monotone"]:::refereed
   S34431["S34431 every P-odd stabilizer state is killed by a stabilizer map sending phi (x) C^l_(1) onto phi (x) C^(l-1)_(1) or phi (x) C^(l-2)_(1)"]:::refereed
   S34432["S34432 for every non-stabilizer phi, chi_sub(phi (x) C^l_(1)) ≥ chi_sub(phi (x) C^(l-2)_(1)) + 3 - the excess of the pencil grows by one every two coordinates"]:::refereed
-  S34433["S34433 tau_3(l) ≥ ceil(3l/2) + 1 for l ≥ 2; increments of tau_3 are 1 or 2, never two 1's in a row; Q-tau holds iff the density of +1 steps is below 1/2"]:::proved
-  S34434["S34434 rows of the pencil frame - Gamma(a,l) ≥ l + floor((l-1)/2) + ceil(a/2) - 1 for a ≥ 3, and chi_sub(phi (x) C^l_(1)) ≥ 3l/2 for even l and every non-stabilizer phi"]:::proved
-  S34435["S34435 anatomy of a +1 step of tau_3 - all terms hard, in general position mod the pencil, each drop-2 map kills at most one term, no two terms share a stabilizer with nonzero P-X-part"]:::proved
-  S34436["S34436 the relation form of NC3 fails from six terms on - six full-type terms (two-qubit Cliffords on a P-plane) combine to W_3 (x) e_i, while a +1 step of tau_3 at l ≥ 8 needs relations among ≥ 6 terms"]:::proved
+  S34433["S34433 tau_3(l) ≥ ceil(3l/2) + 1 for l ≥ 2; increments of tau_3 are 1 or 2, never two 1's in a row; Q-tau holds iff the density of +1 steps is below 1/2"]:::refereed
+  S34434["S34434 rows of the pencil frame - Gamma(a,l) ≥ l + floor((l-1)/2) + ceil(a/2) - 1 for a ≥ 3, and chi_sub(phi (x) C^l_(1)) ≥ 3l/2 for even l and every non-stabilizer phi"]:::refereed
+  S34435["S34435 anatomy of a +1 step of tau_3 - all terms hard, in general position mod the pencil, each drop-2 map kills at most one term, no two terms share a stabilizer with nonzero P-X-part"]:::refereed
+  S34436["S34436 the relation form of NC3 fails from six terms on - six full-type terms (two-qubit Cliffords on a P-plane) combine to W_3 (x) e_i, while a +1 step of tau_3 at l ≥ 8 needs relations among ≥ 6 terms"]:::refereed
   S34437["S34437 Q5 - is tau_3(l) ≥ tau_3(l-3) + 5 for all l ≥ 3, i.e. do the increments of tau_3 never follow the pattern 1, 2, 1"]:::open
   S34438["S34438 TK (two-kill) - does every minimal family of W_3 (x) C^l_(1) have a term killed at excess ≥ eps(l-1), or two independent terms killed by one map of excess ≥ eps(l-3)"]:::open
-  S34439["S34439 reduction - Q5 (tau_3(l) ≥ tau_3(l-3) + 5) implies tau_3(l) ≥ 5l/3 for all l, hence Q-tau, hence R1 in the Sym(3)-invariant-term class at slope 5/9"]:::proved
-  S34440["S34440 reduction - the two-kill statement TK implies Q5 (tau_3(l) ≥ tau_3(l-3) + 5 for all l ≥ 3)"]:::proved
+  S34439["S34439 reduction - Q5 (tau_3(l) ≥ tau_3(l-3) + 5) implies tau_3(l) ≥ 5l/3 for all l, hence Q-tau, hence R1 in the Sym(3)-invariant-term class at slope 5/9"]:::refereed
+  S34440["S34440 reduction - the two-kill statement TK implies Q5 (tau_3(l) ≥ tau_3(l-3) + 5 for all l ≥ 3)"]:::refereed
   S34460["S34460 robust rank toolkit - transfer through stabilizer-preserving maps, robust peel chi^(A)(W_b) ≥ chi^(A)(W_{b-2})+1, subadditivity, and the excess form of the slope"]:::refereed
   S34461["S34461 linear-algebra form of 2-robustness - avoidable coordinates, two decompositions with different shared coefficients, excess one iff a circuit through an optimal decomposition"]:::refereed
   S34462["S34462 chi^(2)(W_5) = 5, hence chi^(2)(W_b) ≥ ceil(b/2)+2 for every b ≥ 4 and no robust family of excess one beyond b = 3"]:::refereed
@@ -2232,11 +2232,11 @@ graph LR
   S34585["S34585 rho(6) = 6 - the indicator of the odd vectors of weight 3 and 5 in F_2^6 is not spanned by 5 stabilizer states avoiding the units"]:::open
   S34586["S34586 is rho(mu) ≤ 2 mu - 6 for all mu ≥ 4 - a yes refutes S34345 and caps the single-hull window route at its threshold"]:::open
   S34610["S34610 the six-Clifford relation of S34436 for h delta_y^T has two terms with a common stabilizer of nonzero P-X-part, so it violates the disjoint-killer property S34435(e)"]:::proved
-  S34640["S34640 chi_sub of (|0› + 2|1›) tensor C^4 is 7 with an explicit family, chi_sub(phi tensor C^2) = 4 for qubits with trivial Clifford stabilizer, and chi_sub(W_3 tensor C^4) ≥ 7"]:::proved
-  S34641["S34641 if tau_3(4) = 7, every term of a minimal family is either Schmidt rank 4 on a plane H_d or Schmidt rank 2 on a line inside E (reduced form)"]:::proved
-  S34642["S34642 tau_3(4) = 8, so tau_3(l) = 2l for l ≤ 4 - proved by hand with Theorem 48.1 applied plane by plane"]:::proved
-  S34643["S34643 column rule at a +1 step of tau_3 - terms missing a covered column span a hyperplane of V/U, and such sets have at most tau_3(l) - 3 terms"]:::proved
-  S34644["S34644 tau_3(6) ≥ 11 (first open instance of Q5) and tau_3(l) ≥ floor(3l/2) + 2 for l ≥ 3; first open cells now tau_3(5) in {9,10} and Q5 at l = 7"]:::proved
+  S34640["S34640 chi_sub of (|0› + 2|1›) tensor C^4 is 7 with an explicit family, chi_sub(phi tensor C^2) = 4 for qubits with trivial Clifford stabilizer, and chi_sub(W_3 tensor C^4) ≥ 7"]:::refereed
+  S34641["S34641 if tau_3(4) = 7, every term of a minimal family is either Schmidt rank 4 on a plane H_d or Schmidt rank 2 on a line inside E (reduced form)"]:::refereed
+  S34642["S34642 tau_3(4) = 8, so tau_3(l) = 2l for l ≤ 4 - proved by hand with Theorem 48.1 applied plane by plane"]:::refereed
+  S34643["S34643 column rule at a +1 step of tau_3 - terms missing a covered column span a hyperplane of V/U, and such sets have at most tau_3(l) - 3 terms"]:::refereed
+  S34644["S34644 tau_3(6) ≥ 11 (first open instance of Q5) and tau_3(l) ≥ floor(3l/2) + 2 for l ≥ 3; first open cells now tau_3(5) in {9,10} and Q5 at l = 7"]:::refereed
   S34645["S34645 DP_l - do the weight-4 Pauli projections of the tau_3 pencil, tensored with a magic qubit, keep excess at least tau_3(l-1) - (l-1); first instance chi_sub(phi tensor C[plane + point]) = 9"]:::open
   S34646["S34646 if DP_l holds at a +1 step of tau_3, every term is Schmidt rank 2 on {e_a, e_b} or Schmidt rank 4 on {e_a, e_b, e_c, e_abc}, and each used plane carries at least 3 terms"]:::deprecated
   S34647["S34647 Q - is tau_3(5) = 10 (it is 9 or 10), the first open cell of the tau_3 growth question after tau_3(4) = 8"]:::open
@@ -2268,14 +2268,14 @@ graph LR
   S34880["S34880 block-sieve schemes - with every cleaner active on at most K blocks, the cleaners number at least (1/K) sum over B of chi(1_{E_|B|}); the one-block scheme has K = 1 and |T| ≤ chi(D^n_3) + 4, so sharing says nothing about c*_3"]:::proved
   S35000["S35000 exact computer verification of the explicit constructions of round 52 (hexad tile, W gadget family, h_2(6) hulls, robust W families, W_4 x W_b products, pure psi_(3,3), cleaning families, seven-family, six-Clifford relation, star)"]:::proved
   S35001["S35001 L5 by exhaustive exact search - among the 464289 three-dim subspaces of the 4-qubit odd sector through W_4 spanned by stabilizer states, none holds five stabilizer states in general position (at most four)"]:::deprecated
-  S35002["S35002 exhaustive exact check that the subspace rank of (|0› + 2|1›) tensor C^2 is 4 and of (|0› + 2|1›) tensor C^4 is 7"]:::proved
+  S35002["S35002 exhaustive exact check that the subspace rank of (|0› + 2|1›) tensor C^2 is 4 and of (|0› + 2|1›) tensor C^4 is 7"]:::refereed
   S35090["S35090 no amplifier with at most three terms - every weighted W-gadget with s ≤ 3 terms has all exported weights in mu4, so rho = 1"]:::refereed
   S35091["S35091 three-term W-gadgets have support dimension at most 2; two-term gadgets reach dimension 3 or 4 only as the W_4-block and the 5-gadget family"]:::refereed
   S35092["S35092 all optimal decompositions of W_4, W_5, W_6 - exactly 15, 197 and 827, with their support-dimension profiles"]:::refereed
   S35093["S35093 check of S33501 on at most 5 qubits - three stabilizer states spanning a point have least dimension ≤ 2, spanning a line ≤ 3, both attained"]:::deprecated
-  S35094["S35094 no five-term W-gadget of dimension 5 whose terms are invariant under a Young subgroup with at most three blocks (sizes ≥ 3, at most one singleton)"]:::proved
+  S35094["S35094 no five-term W-gadget of dimension 5 whose terms are invariant under a Young subgroup with at most three blocks (sizes ≥ 3, at most one singleton)"]:::refereed
   S35120["S35120 c*_2 ≤ 19/120 - stars of K_8 minus a perfect matching, 8 sieve pairs and a chain of three planes, 120 edges with 19 terms"]:::refereed
-  S35121["S35121 layer-constant records from products - c*_4 ≤ (19/120)^2, c*_5 ≤ 19/1800, c*_6 ≤ (19/120)^3, and new records for k ≤ 10"]:::proved
+  S35121["S35121 layer-constant records from products - c*_4 ≤ (19/120)^2, c*_5 ≤ 19/1800, c*_6 ≤ (19/120)^3, and new records for k ≤ 10"]:::refereed
   S35122["S35122 star tiles classified - junk rank chi(W_(m-1) + |1^(m-1)›) is (m-2)/2 for even m and at least (m-1)/2 for odd m; best star tiles are 19/120 (k=2) and the hexad 1/15 (k=3)"]:::refereed
   S35123["S35123 PG(3,2) star junk - the 15 junk points (relations = simplex code) have stabilizer rank between 5 and 7, so PG(3,2) stars give 37/525 › 1/15 and cannot beat the hexad"]:::refereed
   S35124["S35124 linked 3-flat cleaner designs force a zero-sum hexad of blocks at every link; impossible for k=2 (6-sets meeting in at most one point)"]:::refereed
@@ -2284,30 +2284,30 @@ graph LR
   S35181["S35181 star-tile junk - rank exactly (m+1)/2 for connected Gamma of odd order m; for disconnected Gamma c ≥ ceil((M-2b)/2), so k=3 star tiles and k=2 star tiles with at most 8 odd components cost at least 1/15 and 19/120"]:::proved
   S35210["S35210 corrected check of S33501 on few qubits - three independent stabilizer states spanning a point (n ≤ 5) have least dimension ≤ 2, spanning a line (n ≤ 4) ≤ 3, both attained (replaces the incomplete S35093)"]:::proved
   S35211["S35211 PG below 3/2 - is N(K), the largest number of weight-3 points on which a K-term combination of stabilizer states vanishing on the weights 7, 11, ... can be nonzero, at most C_0 K^beta for some beta ‹ 3/2?"]:::open
-  S35212["S35212 reduction - PG below 3/2 (N(K) ≤ C_0 K^beta with beta ‹ 3/2) implies chi(D^n_3) ≥ n^(2+eps), hence S0622 at k = 3 and the goal S0023"]:::proved
+  S35212["S35212 reduction - PG below 3/2 (N(K) ≤ C_0 K^beta with beta ‹ 3/2) implies chi(D^n_3) ≥ n^(2+eps), hence S0622 at k = 3 and the goal S0023"]:::refereed
   S35220["S35220 weighted W law - a vector supported on the weight-1 layer with m nonzero entries (any nonzero coefficients) has stabilizer rank at least ceil(m/2), so S_1(K) = 2K"]:::deprecated
-  S35221["S35221 random-phase shadows - a rank-K vector on the weight-2 layer has at most 8K vertices; on the weight-3 layer at most 32K vertices, pair shadow at most 8 S_2(2K), links at most S_2(K), codegrees at most 2K"]:::proved
-  S35222["S35222 polynomial support laws - S_2(K) ≤ 8K^2, S_3(K) ≤ (256/3) K^3 and S_3(K) ≤ (32/3) S_2(2K)^(3/2), so the growth exponents satisfy beta_2 ≤ 2 and beta_3 ≤ (3/2) beta_2"]:::proved
+  S35221["S35221 random-phase shadows - a rank-K vector on the weight-2 layer has at most 8K vertices; on the weight-3 layer at most 32K vertices, pair shadow at most 8 S_2(2K), links at most S_2(K), codegrees at most 2K"]:::refereed
+  S35222["S35222 polynomial support laws - S_2(K) ≤ 8K^2, S_3(K) ≤ (256/3) K^3 and S_3(K) ≤ (32/3) S_2(2K)^(3/2), so the growth exponents satisfy beta_2 ≤ 2 and beta_3 ≤ (3/2) beta_2"]:::refereed
   S35223["S35223 polynomial group lemma at the trivial exponent - N(K) ≤ (2048/3) K^3 at layer 3 and N_2(K) ≤ 32 K^2 at layer 2, for every K"]:::deprecated
   S35224["S35224 cancelling groups of polynomial size - a decomposition of D^n_3 partitioned into cancelling groups G_i has binom(n,3) ≤ (2048/3) sum |G_i|^3, so E-components of at most n^(1/2 - eps) terms force n^(2 + 2 eps) terms"]:::deprecated
   S35225["S35225 PG_2 - is every vector supported on the weight-2 layer with stabilizer rank K nonzero on at most C K^beta points, for some beta ‹ 2?"]:::deprecated
   S35226["S35226 reduction - PG_2 with exponent beta gives chi(D^n_2) ≥ c n^(2/beta) and N(K) ≤ C K^(3 beta/2); beta ‹ 2 gives S1125 and PG below 3 (S34739)"]:::deprecated
   S35227["S35227 DL_2 dense layer-2 law - do weighted graph vectors with m vertices and at least m^(2-eta) edges have stabilizer rank at least c m^(1+eps)?"]:::deprecated
-  S35228["S35228 reduction - the dense layer-2 law DL_2 (S35227) holds iff PG_2 (S35225) holds"]:::proved
+  S35228["S35228 reduction - the dense layer-2 law DL_2 (S35227) holds iff PG_2 (S35225) holds"]:::refereed
   S35229["S35229 layer-2 essential junk - an even covering term of dimension d has at least 2^(d-4) - 1 points of weight 2 mod 4 (≥ 6) above each covered pair; without them d ≤ 4"]:::refereed
   S35230["S35230 layer-2 junk budget - a decomposition of D^n_2 with total junk B on weights 6, 10, ... has binom(n,2) ≤ (|T|/2)(log2(1 + B/|T|) + 6)^2; junk-free decompositions need binom(n,2)/11 terms"]:::refereed
   S35231["S35231 DL_3 dense layer-3 law - do weighted 3-graph vectors with m vertices and at least m^(3-eta) triples have stabilizer rank at least c m^(1+eps)?"]:::open
-  S35232["S35232 reduction - the dense layer-3 law DL_3 (S35231) holds iff PG(beta) holds for some beta ‹ 3 (S34739)"]:::proved
+  S35232["S35232 reduction - the dense layer-3 law DL_3 (S35231) holds iff PG(beta) holds for some beta ‹ 3 (S34739)"]:::refereed
   S35260["S35260 polynomial support ceiling - a nonzero vector supported on the weight-k layer with stabilizer rank K has support at most k! (2K)^k, so N(K) ≤ 384 K^3 (PG(3) holds)"]:::deprecated
-  S35261["S35261 layer-2 support vectors - stabilizer rank is at least one sixth of the active qubits, and bounded-degree support hypergraphs give support at most 2(k(Delta-1)+1) times the rank"]:::proved
-  S35262["S35262 E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L)"]:::proved
+  S35261["S35261 layer-2 support vectors - stabilizer rank is at least one sixth of the active qubits, and bounded-degree support hypergraphs give support at most 2(k(Delta-1)+1) times the rank"]:::refereed
+  S35262["S35262 E-components of polynomial size are forced - a decomposition of D^n_3 whose E-components have at most L terms has at least C(n,3)/(384 L^2) terms; at layer 2, at least C(n,2)/(32 L)"]:::refereed
   S35263["S35263 Q3W_2 - is chi(W_m (x) W_m (x) W_m) ≥ m^(2+eps) for some eps › 0? (implied by S35211, implies the goal)"]:::open
   S35264["S35264 reduction - PG below 3/2 (S35211) implies chi(W_m (x) W_m (x) W_m) ≥ c m^(2+eps) and gamma(m,m) ≥ c m^(4/3+eps)"]:::refereed
   S35265["S35265 reduction - chi(W_m (x) W_m (x) W_m) ≥ c m^(2+eps) implies chi(D^n_3) ≥ c' n^(2+eps), hence S0622 at k = 3 and the goal S0023"]:::refereed
   S35266["S35266 support constants sigma_k - S_k(K)/K converges to sigma_k = sup |supp g|/chi(g) over weight-k vectors, sigma is supermultiplicative, sigma_k ≥ 1/c*_k, sigma_1 = 2, sigma_2 ≥ 120/19, sigma_3 ≥ 15; all known constructions are linear"]:::stated
-  S35267["S35267 class bounds for weight-k support vectors - bounded dimension, junk budget, bounded degree, bounded E-components and (NORM-BASED) bounded coefficient mass are linear; a construction with support K^(3/2) needs degree sqrt(K)/6, E-components K^(1/4)/20 and terms of dimension K^(1/6)"]:::proved
+  S35267["S35267 class bounds for weight-k support vectors - bounded dimension, junk budget, bounded degree, bounded E-components and (NORM-BASED) bounded coefficient mass are linear; a construction with support K^(3/2) needs degree sqrt(K)/6, E-components K^(1/4)/20 and terms of dimension K^(1/6)"]:::refereed
   S35268["S35268 PG_2 support form - is S_2(K), the largest support of a vector on the weight-2 layer with stabilizer rank at most K, at most C K^b for some b ‹ 2?"]:::deprecated
-  S35269["S35269 reduction - PG_2 (S_2(K) ≤ C K^b, b ‹ 2) is equivalent to its dense form and implies PG(1+b) for N(K), answering S34739, and the superlinear second layer S1125"]:::proved
+  S35269["S35269 reduction - PG_2 (S_2(K) ≤ C K^b, b ‹ 2) is equivalent to its dense form and implies PG(1+b) for N(K), answering S34739, and the superlinear second layer S1125"]:::refereed
   S35304["S35304 junk budget for any target - a combination of |T| stabilizer states with total junk B on the weights 7, 11, ... is nonzero on at most (|T|/6)(log2(1 + B/|T|) + 6)^3 weight-3 points"]:::refereed
   S35305["S35305 layer-2 junk budget - a covering term with J points of weight 6, 10, ... has even part of dimension ≤ log2(1+J) + 4; so binom(n,2) ≤ (|T|/2)(log2(1 + B/|T|) + 6)^2, and E-free terms hold at most 11 pairs"]:::refereed
   S35310["S35310 normal-form collapse - the junk-L rank of a weight-3-supported vector is its support size up to (log2(1+L)+6)^3/6, so a low-junk normal form for D^n_3 or D^n_2 is equivalent to the lower bound it yields"]:::refereed
@@ -2317,36 +2317,36 @@ graph LR
   S35342["S35342 projection-separation rung - a vector supported on weights ≤ k with chi ≤ K has at most (k+1)K(K+1)...(K+k-1) points of weight k"]:::refereed
   S35343["S35343 polynomial group lemma at the boundary exponent - N(K) ≤ 16K(K+1)(2K+1) ≤ 96 K^3"]:::refereed
   S35344["S35344 M-decompositions of delta_(n,3) split into cancelling groups of at most K terms have |T| ≥ binom(n,3)/(96 K^2); groups of n^(1/2-eps) terms force n^(2+2eps)/600"]:::refereed
-  S35345["S35345 the layer ladder - S_k(K) ≤ S_(k+1)(K), S_k(K1 K2) ≥ S_j(K1) S_(k-j)(K2), binom(n,k) ≤ S_k(chi(D^n_k)), 1 = beta_1 ≤ beta_2 ≤ ... with beta_k ≤ k"]:::proved
+  S35345["S35345 the layer ladder - S_k(K) ≤ S_(k+1)(K), S_k(K1 K2) ≥ S_j(K1) S_(k-j)(K2), binom(n,k) ≤ S_k(chi(D^n_k)), 1 = beta_1 ≤ beta_2 ≤ ... with beta_k ≤ k"]:::refereed
   S35346["S35346 weight-one layer exact - chi(g) ≥ ceil(|supp g|/2) for every vector on weights ≤ 1 with arbitrary coefficients; S_1(K) = T_1(K) = 2K and N_1(K) = 4K"]:::deprecated
   S35347["S35347 PG_2 - is there beta ‹ 2 with chi(g) ≥ c |supp g|^(1/beta) for every vector g supported on the weight-2 layer (S_2(K) ≤ C K^beta)?"]:::deprecated
   S35348["S35348 linear support rank at layer 2 - is chi(g) ≥ c |supp g| for every vector g supported on the weight-2 layer (S_2(K) ≤ C K)?"]:::open
-  S35349["S35349 reduction - S35211 (PG below 3/2) implies PG_2 with the same beta, chi(D^n_2) ≥ n^(4/3+eps), hence the milestone S1125"]:::proved
-  S35350["S35350 reduction - PG_2 (S_2(K) ≤ C K^beta with beta ‹ 2) implies chi(D^n_2) ≥ c n^(2/beta), the milestone S1125"]:::proved
-  S35351["S35351 reduction - linear support rank at layer 2 (S_2(K) ≤ C K) implies chi(D^n_2) ≥ binom(n,2)/C, the milestone S0338"]:::proved
+  S35349["S35349 reduction - S35211 (PG below 3/2) implies PG_2 with the same beta, chi(D^n_2) ≥ n^(4/3+eps), hence the milestone S1125"]:::refereed
+  S35350["S35350 reduction - PG_2 (S_2(K) ≤ C K^beta with beta ‹ 2) implies chi(D^n_2) ≥ c n^(2/beta), the milestone S1125"]:::refereed
+  S35351["S35351 reduction - linear support rank at layer 2 (S_2(K) ≤ C K) implies chi(D^n_2) ≥ binom(n,2)/C, the milestone S0338"]:::refereed
   S35352["S35352 PG_k below k/2 - is there a layer k ≥ 3 and beta ‹ k/2 with chi(g) ≥ c |supp g|^(1/beta) for every vector g supported on the weight-k layer?"]:::open
-  S35353["S35353 reduction - PG_k with beta ‹ k/2 at some layer k ≥ 3 implies chi(D^n_k) ≥ n^(2+eps), i.e. S0622, hence the goal"]:::proved
+  S35353["S35353 reduction - PG_k with beta ‹ k/2 at some layer k ≥ 3 implies chi(D^n_k) ≥ n^(2+eps), i.e. S0622, hence the goal"]:::refereed
   S35354["S35354 activity hypothesis AH_2 - do weight-2 vectors have near-optimal decompositions whose terms meet on average at most |T|^gamma coordinates of a vertex cover, for some gamma ‹ 1?"]:::open
   S35355["S35355 activity transfer - the weight-(k+1) support of g is at most the sum over a cover C of T_k(K_j), K_j the number of decomposition terms active at j"]:::refereed
-  S35356["S35356 reduction - the activity hypothesis AH_2(gamma) with gamma ‹ 1 implies PG_2 with beta = 1 + gamma"]:::proved
+  S35356["S35356 reduction - the activity hypothesis AH_2(gamma) with gamma ‹ 1 implies PG_2 with beta = 1 + gamma"]:::refereed
   S35357["S35357 upward transfer, cover form - the top support of a vector on weights ≤ k+1 has matching number ≤ (k+2) chi, so |top| ≤ (k+1)(k+2) chi T_k(chi); both factors sharp"]:::deprecated
   S35358["S35358 barrier - coordinate-deletion certificates give at most n-k+1 on D^n_k, and the slice chi(D^n_3) ≥ chi(D^(n-1)_2) cannot carry more than a quadratic bound to layer 3"]:::refereed
   S35410["S35410 upward transfer, cover form (corrected sharpness) - matching number ≤ (k+2) chi, cover number ≤ (k+1)(k+2) chi, |top| ≤ (k+1)(k+2) chi T_k(chi); the matching vector is within (k+2)/2 for the matching number and (k+1)(k+2)/2 for the cover number"]:::proved
   S35440["S35440 replacement cost (corrected S35311) - with nonzero coefficients, trading a union G of E-components for low-junk pieces, rest fixed, costs between 6 N_G/(log2(1+L)+6)^3 and N_G terms; replacing one term alone never removes its junk"]:::proved
-  S35470["S35470 matching lemma and polynomial support ceiling, corrected - chi(g) ≥ ceil(nu/2) on a layer, S_k(K) ≤ k!(2K)^k, exponent chain for k ≥ 2, N(K) ≤ 384 K^3"]:::proved
-  S35500["S35500 block dimension reach - fixing k-1 blocks to weight-one patterns, every decomposition of a weight-k vector has |H| ≤ (2 k^k / k!) sum_s ((d_s + k - 1)/(k - 1))^(k-1)"]:::proved
-  S35501["S35501 junk budget one power lower at the third layer - a combination vanishing on E is nonzero on at most (9/2)|T|(log2(1 + B/|T|) + 7)^2 triples"]:::proved
-  S35502["S35502 junk budget one power lower at the second layer - binom(n,2) ≤ 8|T|(log2(1 + B2/|T|) + 5), and decompositions of D^n_2 have sum of (d_s + 1) ≥ (n^2 - 1)/8"]:::proved
-  S35503["S35503 giant high-dimensional webs - binom(n,3) ≤ sum over E-components G of |G| min(C_1 |G|^2, 9 D_G^2); near-linear decompositions of D^n_3 get half their triples from components of n^(1-o(1)) terms of RMS dimension n^(1-o(1))"]:::proved
-  S35504["S35504 block counts for W_a (x) W_b (x) W_c - sum of (d_1 + 1) ≥ a gamma(b,c), sum of (d_12 + 2)^2 ≥ 4 a b ceil(c/2) independently of gamma, exact for product decompositions with d_12 ≤ 2"]:::proved
-  S35505["S35505 cap of the reach and dimension method at layer 3 - chi(D^(n-1)_2) copies of the odd hyperplane satisfy every reach, pair-link, block-count, dimension and junk-count inequality for delta_(n,3)"]:::proved
+  S35470["S35470 matching lemma and polynomial support ceiling, corrected - chi(g) ≥ ceil(nu/2) on a layer, S_k(K) ≤ k!(2K)^k, exponent chain for k ≥ 2, N(K) ≤ 384 K^3"]:::refereed
+  S35500["S35500 block dimension reach - fixing k-1 blocks to weight-one patterns, every decomposition of a weight-k vector has |H| ≤ (2 k^k / k!) sum_s ((d_s + k - 1)/(k - 1))^(k-1)"]:::refereed
+  S35501["S35501 junk budget one power lower at the third layer - a combination vanishing on E is nonzero on at most (9/2)|T|(log2(1 + B/|T|) + 7)^2 triples"]:::refereed
+  S35502["S35502 junk budget one power lower at the second layer - binom(n,2) ≤ 8|T|(log2(1 + B2/|T|) + 5), and decompositions of D^n_2 have sum of (d_s + 1) ≥ (n^2 - 1)/8"]:::refereed
+  S35503["S35503 giant high-dimensional webs - binom(n,3) ≤ sum over E-components G of |G| min(C_1 |G|^2, 9 D_G^2); near-linear decompositions of D^n_3 get half their triples from components of n^(1-o(1)) terms of RMS dimension n^(1-o(1))"]:::refereed
+  S35504["S35504 block counts for W_a (x) W_b (x) W_c - sum of (d_1 + 1) ≥ a gamma(b,c), sum of (d_12 + 2)^2 ≥ 4 a b ceil(c/2) independently of gamma, exact for product decompositions with d_12 ≤ 2"]:::refereed
+  S35505["S35505 cap of the reach and dimension method at layer 3 - chi(D^(n-1)_2) copies of the odd hyperplane satisfy every reach, pair-link, block-count, dimension and junk-count inequality for delta_(n,3)"]:::refereed
   S35506["S35506 RD3 - some near-optimal decomposition of D^n_3 has root-mean-square term dimension at most n^(1-theta)"]:::open
-  S35507["S35507 reduction - RD3 (S35506) with exponent theta gives chi(D^n_3) ≥ n^(1+2 theta)/(30 C^2), hence the superlinear third layer S33281"]:::proved
+  S35507["S35507 reduction - RD3 (S35506) with exponent theta gives chi(D^n_3) ≥ n^(1+2 theta)/(30 C^2), hence the superlinear third layer S33281"]:::refereed
   S35508["S35508 DD3 - dense weight-3 vectors have near-optimal decompositions of root-mean-square dimension at most m^(1-theta), m the number of vertices"]:::open
-  S35509["S35509 reduction - DD3 (S35508) gives the dense law DL3 (S35231) with exponent 2 theta - eta, hence PG(beta) for some beta ‹ 3"]:::proved
+  S35509["S35509 reduction - DD3 (S35508) gives the dense law DL3 (S35231) with exponent 2 theta - eta, hence PG(beta) for some beta ‹ 3"]:::refereed
   S35510["S35510 Q - does some near-optimal decomposition of W_m (x) W_m (x) W_m have root-mean-square two-block projected dimension at most m^(1-theta)?"]:::open
   S35511["S35511 Pascal cap - chi(D^n_3) ≤ 1 + (n-3) chi(D^(n-1)_2), so a superquadratic third layer forces the superlinear second layer S1125"]:::refereed
-  S35512["S35512 reduction - a yes to S35510 gives chi(W_m (x) W_m (x) W_m) ≥ 2 m^(1+2 theta)/C^2, hence a yes to S34138"]:::proved
+  S35512["S35512 reduction - a yes to S35510 gives chi(W_m (x) W_m (x) W_m) ≥ 2 m^(1+2 theta)/C^2, hence a yes to S34138"]:::refereed
   S35540["S35540 junk localization for W products - chi(W_a (x) W_b (x) W_c) is within O(gamma + a + b + c) of the rank of the product of the weight-5,9,13,... indicators"]:::refereed
   S35541["S35541 reduction - JP3 (superlinear rank of the triple product of weight-5,9,13,... indicators) implies S34138; conversely S34138 forces gamma(m,m) + chi(J_m^(x)3) superlinear"]:::refereed
   S35542["S35542 reduction - PG(beta) with beta ‹ 3 (S34739) gives chi(W_m (x) W_m (x) W_m) ≥ (m^3/C_0)^(1/beta), hence S34138"]:::deprecated
@@ -2377,15 +2377,15 @@ graph LR
   S35659["S35659 reduction - UDmin (S35656) implies UDcov (S35657), multiple covering of every triple, and near-quadratic size for Lambda_3-avoiding decompositions of 1_E"]:::refereed
   S35660["S35660 flat dichotomy - on a flat where f is at most a point, the full terms cancel identically or the partial terms cover a 1/B(K) fraction; every high-dimensional term has a companion of almost its dimension"]:::refereed
   S35661["S35661 aligned partners (NORM-BASED) - in a vanishing combination of m full-support stabilizer phases the dominant term has a partner of overlap at least 1/(m-1)"]:::refereed
-  S35662["S35662 cap - phases on Odd plus the n halves Odd cap x_i = 1 satisfy every counting inequality of S35505 and every non-tautological instance of the flat dichotomy, so face uncertainty plus counting proves at most the layer-2 value"]:::proved
+  S35662["S35662 cap - phases on Odd plus the n halves Odd cap x_i = 1 satisfy every counting inequality of S35505 and every non-tautological instance of the flat dichotomy, so face uncertainty plus counting proves at most the layer-2 value"]:::refereed
   S35690["S35690 reduction (corrects S35542) - PG(beta) with beta ‹ 3 (S34739) gives chi(W_m (x) W_m (x) W_m) ≥ (m^3/C_0)^(1/beta), hence S34138 with every eps ‹ 3/beta - 1"]:::proved
   S35691["S35691 reduction (corrects S35549) - S0338 (gamma(m,m) = Omega(m^2)) gives chi(W_m (x) W_m (x) W_m) ≥ c m^2, hence S34138 with every eps ‹ 1"]:::proved
   S35750["S35750 UDcov-opt - some optimal decomposition of D^n_3 covers every triple by a term of support dimension at most C chi^gamma (non-degenerate form of S35657)"]:::open
   S35751["S35751 reduction - chi(D^n_3) ≥ c n^(3/(1+3 gamma)) implies UDcov (S35657) with exponent gamma, so S35657 is equivalent to the bound it implies and S33281 is equivalent to S35657 for some gamma ‹ 2/3"]:::proved
   S35752["S35752 UDmin (S35656) is false for every gamma ‹ 1/3, and for gamma = 1/3 with C ‹ 6^(1/3) - lift one basis term of the trivial decomposition of D^n_3 to the odd hyperplane"]:::proved
-  S35780["S35780 cap of the layer-2 inequality system - K0 copies of Even, one half and O(log n) separating flats Ev(P) satisfy every support-level inequality including the face lemma"]:::proved
+  S35780["S35780 cap of the layer-2 inequality system - K0 copies of Even, one half and O(log n) separating flats Ev(P) satisfy every support-level inequality including the face lemma"]:::refereed
   S35781["S35781 dichotomy-restriction inequality - on a flat with sparse partial cover the full terms cancel, so the partial terms alone must have at least chi of the restriction"]:::refereed
-  S35782["S35782 with the dichotomy-restriction inequality the layer-2 system is still capped at 3n/2 + O(log n) - add the n halves to the separating-flat cap"]:::proved
+  S35782["S35782 with the dichotomy-restriction inequality the layer-2 system is still capped at 3n/2 + O(log n) - add the n halves to the separating-flat cap"]:::refereed
   S35783["S35783 Q-DR - does every configuration of even flats satisfying the layer-2 system and the dichotomy-restriction inequality have at least (1/2 + eps) n members"]:::deprecated
   S35820["S35820 non-aligned pieces are Fourier-spread - invariances grow at most by the codimension under restriction, the radical exceeds the invariances by at most one, and the Walsh transform of a phase on a subflat lives on a coset of the radical's annihilator"]:::refereed
   S35821["S35821 R5 move on W products - terms sharing a signed Pauli whose X-part has weight at least 2 in block B2 cost gamma(a, b-2) extra, and a common stabilizer group with X-parts of dimension at least 3 always has such a Pauli"]:::refereed
@@ -2397,7 +2397,7 @@ graph LR
   S35861["S35861 W-stability at every bounded linear excess - decompositions of W_m with at most C m terms contain beta m terms of support dimension at most w meeting weight 1"]:::open
   S35862["S35862 reduction - W-stability at bounded linear excess (S35861) gives chi(D^n_2)/n -› infinity and S35863; its polynomial form is false, so the face route caps at n log n"]:::proved
   S35863["S35863 QJ - is the rank of J_m = 1{|x| = 1 mod 4, |x| ≥ 5} over stabilizer states avoiding weight 1 superlinear? (known between m/2 - 2 and 2 m ceil(log2 m))"]:::open
-  S35864["S35864 collapse - every average-dimension or total-junk form of 'no giant webs' for decompositions of D^n_2 of size O(chi), universal or existential, is equivalent to S1125"]:::proved
+  S35864["S35864 collapse - every average-dimension or total-junk form of 'no giant webs' for decompositions of D^n_2 of size O(chi), universal or existential, is equivalent to S1125"]:::refereed
   S35865["S35865 layer-2 block splitting - 1_{E2} on a + b qubits is the two block junks plus at most 4a - 2 high-dimensional states minus W_a (x) W_b; the giant web reduces to the cross block gamma(a,b)"]:::refereed
   S35866["S35866 NORM-BASED - in a decomposition of D^n_2 the terms supported on all of Even either cancel identically or leave a support that the other terms must cover with 2^(n - 1 - 12 sqrt(K log2 2K)) points; all-full decompositions need c n^2 / log n terms"]:::deprecated
   S35867["S35867 the second Dicke layer has unbounded slope - chi(D^n_2)/n -› infinity"]:::proved
@@ -2486,27 +2486,27 @@ graph LR
   S36823["S36823 NP-B-poly with exponent A implies chi(W_m x W_m) ≥ m^(1+epsilon) and chi(D^n_2) ≥ n^(1+epsilon) for every epsilon ‹ min(1/7, 1/(A+1)) - the milestone S1125"]:::refereed
   S36860["S36860 padding summand form - a padding is a sub-sum vanishing on the top support; sub-sums of profile-minimal optimal decompositions are profile-minimal optimal; hull, overhang and symmetry moves"]:::deprecated
   S36861["S36861 NP at small shapes - if a or b is at most 2, a padded top term of any optimal decomposition of W_a x W_b by r terms has dimension at most 1 + 12 sqrt(4r log2(8r)) (NORM-BASED)"]:::refereed
-  S36862["S36862 inflation - tensoring a local padding with a stabilizer state keeps it a profile-minimal optimal padded decomposition, with any block projection and a shared block-directed Pauli"]:::proved
+  S36862["S36862 inflation - tensoring a local padding with a stabilizer state keeps it a profile-minimal optimal padded decomposition, with any block projection and a shared block-directed Pauli"]:::refereed
   S36863["S36863 Conj LNP0 - no profile-minimal optimal decomposition of any vector has a term of maximal dimension whose support lies in the zero set of the vector"]:::refuted
-  S36864["S36864 LNP0 implies NP with threshold zero and NP-B at every threshold; conversely every local proof of NP or NP-B proves LNP0"]:::proved
-  S36865["S36865 the 4-term padding template of S36474(d) with real phases in general position sums to a vector of stabilizer rank 3 (Clifford-equivalent to |0^6› + W_6 + |1^6›), so it is never part of an optimal decomposition"]:::proved
+  S36864["S36864 LNP0 implies NP with threshold zero and NP-B at every threshold; conversely every local proof of NP or NP-B proves LNP0"]:::refereed
+  S36865["S36865 the 4-term padding template of S36474(d) with real phases in general position sums to a vector of stabilizer rank 3 (Clifford-equivalent to |0^6› + W_6 + |1^6›), so it is never part of an optimal decomposition"]:::refereed
   S36900["S36900 Fourier-sparse UC with Lambda = min(Lambda, Lambda*) - Lemma Q (S36820) and the polynomial dichotomy S36821(b) hold with 8 + log2 N + 12 sqrt(28 N log2(56 N)) in place of Lambda(N); the exponent range of S36823 is unchanged"]:::refereed
   S36960["S36960 layer-one excess of high-dimensional terms - a zero-sum free decomposition of W_m whose top term has dimension at least (4s+2Lambda(K)+2)(8s+2)^s has at least ceil(m/2)+s terms; optimal decompositions of W_m have all terms of dimension m^(1/2+o(1))"]:::proved
   S36990["S36990 LNP0 for four terms - a profile-minimal optimal decomposition with at most four terms never has a top term inside the zero set of its sum; every instance of the 4-term padding template is excluded"]:::proved
-  S36991["S36991 padding summand form (corrected S36860) - sub-sums of profile-minimal optimal decompositions are profile-minimal optimal; hull, overhang and symmetry moves, with the overhang count for partners meeting the top support"]:::proved
+  S36991["S36991 padding summand form (corrected S36860) - sub-sums of profile-minimal optimal decompositions are profile-minimal optimal; hull, overhang and symmetry moves, with the overhang count for partners meeting the top support"]:::refereed
   S37020["S37020 additive near-cluster closure - Lemma Q at every member of the ball makes the shell ratio 6 instead of 8s+2; a top term with p at least (2 Lambda(K)+2 log s+3) s 6^s has s terms within Lagrangian distance D_s and a block Pauli fixing s+1 terms"]:::refereed
   S37021["S37021 second layer n log n - gamma(m,m) at least (1/8-o(1)) m log_6 m and chi(D^n_2) at least (1/16-o(1)) n log_6 n"]:::refereed
   S37022["S37022 sigma-layers are zero-sums on the support - at any term, the terms meeting its support grouped between invariance-codimension gaps of size H_K within the block-projection budget sum to zero there; no layer is a single term; layer-closed sets do not exist"]:::refereed
   S37023["S37023 single-annulus law forces polynomial ball growth - in a finite pseudometric space with a 1-Lipschitz budget, an occupied annulus [r,Cr] at every centre and scale gives |B(t,r_J)| at least min(2^J, pi_0/(6C r_J)) with r_J = r_0 (3C+1)^J"]:::refereed
   S37024["S37024 Conj ULL - in every zero-sum free decomposition of a vector vanishing where a block has weight at least 2, every term u has a term at Lagrangian distance in [r,Cr] for every r at least A Lambda(K) within the block-projection budget"]:::refereed
   S37025["S37025 ULL implies the second-layer milestone - if S37024 holds with constant C then gamma(m,m) and chi(D^n_2) exceed n^(1+eps) for every eps below beta/(2+3 beta), beta = 1/log2(6C+2)"]:::refereed
-  S37060["S37060 a nine-term local padding whose padded top term is the unique term of maximal dimension - the petal family h_f has rank 2^f+1, and for f=3 the petal decomposition is profile-minimal optimal"]:::proved
-  S37061["S37061 no escape inside the profile class - every profile-minimal optimal decomposition of the nine-term petal vector h_3, and of its inflations, has a unique top term lying in the zero set of the vector"]:::proved
+  S37060["S37060 a nine-term local padding whose padded top term is the unique term of maximal dimension - the petal family h_f has rank 2^f+1, and for f=3 the petal decomposition is profile-minimal optimal"]:::refereed
+  S37061["S37061 no escape inside the profile class - every profile-minimal optimal decomposition of the nine-term petal vector h_3, and of its inflations, has a unique top term lying in the zero set of the vector"]:::refereed
   S37062["S37062 Q-LE - does every nonzero vector have an optimal decomposition with a term of maximal dimension that no sub-sum pads; first test the nine-term petal vector h_3 outside the profile class"]:::open
   S37063["S37063 LE implies the existence form of NP-B-poly at every threshold, hence the second-layer milestone"]:::refereed
   S37100["S37100 twelve-point affine circuits - a vector supported on a 12-point circuit with mu4 values has rank at least 5, and every 5-term decomposition of it into flats of dimension at most 2 uses only 2-flats"]:::refereed
   S37101["S37101 LNP0 is false - the 12-cycle of K66 cut into four rectangles around the chord rectangle is a five-term profile-minimal optimal decomposition with a top term in the zero set of its sum"]:::refereed
-  S37102["S37102 five-term local paddings exist at every block projection, in Odd x Odd parity form, sharing block-directed Paulis - no argument reading only a padded sub-sum proves NP or NP-B at any threshold"]:::proved
+  S37102["S37102 five-term local paddings exist at every block projection, in Odd x Odd parity form, sharing block-directed Paulis - no argument reading only a padded sub-sum proves NP or NP-B at any threshold"]:::refereed
   S37103["S37103 no padding where the product decomposition is optimal - if gamma(a,b) = ceil(a/2) ceil(b/2), every profile-minimal optimal decomposition of W_a x W_b is an exact partition of the grid into flats of dimension at most 2"]:::refereed
   S37104["S37104 switching - every five-term padding whose petals surround a 2-flat and whose twelve petal points form a circuit has an unpadded decomposition of the same profile"]:::refereed
   S37105["S37105 Conj NP-B-poly in existence form - every W_a x W_b has some optimal decomposition with a top term that is not padded, below a polynomial threshold, by few terms sharing a block-directed Pauli"]:::open
@@ -2526,10 +2526,10 @@ graph LR
   S37303["S37303 second-layer milestone - gamma(m,m) at least m^(1+eps) and chi(D^n_2) at least n^(1+eps) for every eps below beta/(2+3 beta), beta = 1/log2(44), so chi(D^n_2) at least n^1.07 for large n"]:::refereed
   S37304["S37304 polynomial ball growth at every term - |B(u,r_J)| at least min(2^J, pi_u/(42 r_J)) with r_J = 4 Lambda(K) 22^J, so no geometric chain surrounds any term, and a term with pi_u at least 336 Lambda(K) has (pi_u/(14784 Lambda(K)))^beta nearby terms fixed by one block Pauli"]:::refereed
   S37340["S37340 meeting lemma - in an optimal decomposition of h at most chi(h) - chi(h 1_F) terms miss an affine subspace F; if the restriction keeps the rank, every term meets F"]:::refereed
-  S37341["S37341 rank-nine restrictions of the petal vector h_3 - every term of every optimal decomposition has linear block projections, every 2-flat term with three support points or two of one group is a petal, and no term is spanned by at most four support points of distinct groups"]:::proved
+  S37341["S37341 rank-nine restrictions of the petal vector h_3 - every term of every optimal decomposition has linear block projections, every 2-flat term with three support points or two of one group is a petal, and no term is spanned by at most four support points of distinct groups"]:::refereed
   S37342["S37342 Q-LE_Y - does every vector vanishing on Y_B1 and Y_B2 have an optimal decomposition with a top term that no shared block-Pauli sub-sum pads at either block of projection at least two"]:::open
   S37343["S37343 LE implies LE_Y, and LE_Y at W_a x W_b implies the NP-B existence form S37105 with p_* = 2 and every A, hence the second-layer milestone for epsilon ‹ 1/7"]:::deprecated
-  S37344["S37344 a shared block Pauli fixing a whole decomposition of a vector vanishing on Y_B forces a two-point block inflation, so every optimal term has block projection one and whole-vector paddings never reach block projection two"]:::proved
+  S37344["S37344 a shared block Pauli fixing a whole decomposition of a vector vanishing on Y_B forces a two-point block inflation, so every optimal term has block projection one and whole-vector paddings never reach block projection two"]:::refereed
   S37380["S37380 steep terms near a larger term are near-cut pieces of it - if d_t - d_v = Delta and delta(t,v) = Delta + kappa then sigma_t(v) ≤ kappa+1, e_t(v) ≥ Delta, sigma_v(t) ≥ Delta + kappa/2, e_v(t) ≤ kappa/2 + 1"]:::refereed
   S37381["S37381 spanning-tree cluster Pauli - the Paulis fixing u and a set N have codimension at most MST_delta(Y) + |N| in Stab(u) for any Y containing N and u, so a block Pauli fixes them all once pi_u - MST(Y) - |N| ≥ 2"]:::refereed
   S37382["S37382 additive closure at every term - in the frame where the centre is full-dimensional only the centre is needed, so the annulus (rho, rho + H_n] around every term is occupied whenever cd_u(B(u,rho)) ≤ pi_u - 2"]:::refereed
@@ -2543,7 +2543,7 @@ graph LR
   S37482["S37482 petal vector h_3 - if exactly two terms of an optimal decomposition cross a half-split of the a-register and each of their halves holds at most one support point, another term has dimension at least three"]:::proved
   S37510["S37510 Pauli translates see every term at level l or l+1 - a stabilizer state with the same Lagrangian as u has sigma_v within 1 of delta(u,v) - e_v(u) on every translate of V_u, and Lemma L holds at any stabilizer-state centre, term or not; together they give the closure on all translates"]:::proved
   S37570["S37570 a stabilizer function whose support has codimension c is a combination of 2^c full-support Z4-quadratic phases; Walsh transforms of phases on flats have constant modulus on a coset of the radical's annihilator; dual radical identity"]:::proved
-  S37571["S37571 random restriction lemma R1 - a uniform x-subspace misses a fixed subspace R except with probability 2^(dim R + x - n), and restricts any symmetric form to radical at least r (radical missed) with probability at most 3.47 * 2^(-binom(r,2)); moment form E[2^rho] ‹ 6.3"]:::proved
+  S37571["S37571 random restriction lemma R1 - a uniform x-subspace misses a fixed subspace R except with probability 2^(dim R + x - n), and restricts any symmetric form to radical at least r (radical missed) with probability at most 3.47 * 2^(-binom(r,2)); moment form E[2^rho] ‹ 6.3"]:::refereed
   S37660["S37660 MW(theta) with theta › 4/5 implies S0622 at k = 3, given the proved second layer n^(6/5)"]:::refereed
   S37661["S37661 pair maps and unit slices for any vector vanishing where a block has weight at least 2 - R5 move and slice count for W_a tensor Phi"]:::refereed
   S37662["S37662 lossy product law - chi(W_a tensor Phi) ≥ (a^2 chi(Phi))^(2/5) 2^(-O(sqrt log(a chi(Phi)))) for every nonzero vector Phi"]:::deprecated
@@ -2568,15 +2568,15 @@ graph LR
   S37781["S37781 third layer at least n^(32/25 - o(1)) - chi(W_m^(x)3) and chi(D^n_3) exceed n^(32/25 - o(1)); layer k exponent beta_k = 4/3 - (2/15)(2/5)^(k-2)"]:::deprecated
   S37782["S37782 caps of single-block move descents - closure clusters with UC threshold K^lambda stop at m^(2/(1+lambda)) (m^(4/3) at lambda = 1/2); moves certified by the spanning-tree lemma stop at O(k m^2) at every layer"]:::refereed
   S37783["S37783 spread product decompositions - W_m (x) W_m and W_m^(x)3 (m = 2^r, r ≥ 3) have product-size decompositions with pairwise distinct block pairs, every block Pauli projector dropping at most 1, resp. m/2, terms"]:::deprecated
-  S37784["S37784 the c-separability route contradicts the product conjecture - S0336 and S0339 cannot both hold; universal drop laws with drop above m/2 at layer 3 force Gamma(2^r) ‹ 8^(r-1)"]:::proved
+  S37784["S37784 the c-separability route contradicts the product conjecture - S0336 and S0339 cannot both hold; universal drop laws with drop above m/2 at layer 3 force Gamma(2^r) ‹ 8^(r-1)"]:::refereed
   S37785["S37785 ESh - existence-form sharing at layer 3 - for m/2 ≤ c ≤ m some optimal decomposition of W_m (x) W_m (x) W_c has a third-block Pauli projector of drop at least m^(1+eps)"]:::open
   S37786["S37786 ESh (S37785) implies chi(W_m^(x)3) ≥ floor(m/4) m^(1+eps), hence chi(D^n_3) ≥ c n^(2+eps) and S0622 at k = 3"]:::refereed
-  S37820["S37820 third layer at least n^(32/25 - o(1)) with explicit ranges (corrects S37701) - chi(W_m^(x3)) ≥ m^(32/25) 2^(-O(sqrt log m)), chi(D^n_3) ≥ n^(32/25) 2^(-O(sqrt log n)) for n ≥ 3, layer k exponent 4/3 - (1/3)(2/5)^(k-1), and chi(W_a x D^b_2) for a ≥ 8, b ≥ 2"]:::proved
+  S37820["S37820 third layer at least n^(32/25 - o(1)) with explicit ranges (corrects S37701) - chi(W_m^(x3)) ≥ m^(32/25) 2^(-O(sqrt log m)), chi(D^n_3) ≥ n^(32/25) 2^(-O(sqrt log n)) for n ≥ 3, layer k exponent 4/3 - (1/3)(2/5)^(k-1), and chi(W_a x D^b_2) for a ≥ 8, b ≥ 2"]:::refereed
   S37850["S37850 Conj SM' - shared-move law with corrected range (corrects S37703) - for m/2 + 2 ≤ c ≤ m some optimal decomposition of W_m x W_m x W_c admits one stabilizer move removing r ≤ c - m/2 coordinates and killing at least r m^(1+eps) terms"]:::open
   S37851["S37851 SM' (S37850) implies chi(W_m^(x3)) ≥ (m/2 - 2) m^(1+eps) and chi(D^n_3) ≥ n^(2+eps/2), hence S0622 at k = 3 (corrects the hypothesis of S37704)"]:::proved
   S37852["S37852 move kill bound - a stabilizer move removing r coordinates of the W block kills at most chi(phi_c) - chi(phi_(c-r)) ≤ ceil(r/2) gamma(m,m) terms of an optimal decomposition; so SM(eps) forces gamma(m,m) ≥ m^(1+eps), and S37703 fails if product decompositions are optimal"]:::proved
   S37853["S37853 certificate ceiling - an R5 descent in a W block of size c whose Paulis come from Lemma P certifies at most c^2/4 terms, and from Theorem CC (or any threshold F(N) ≥ a N^lambda) at most max(3c/2, c^(4/3)/16), resp. O(c^(2/(1+lambda)))"]:::proved
-  S37880["S37880 sign-refined Lemma P (corrected) - if the block projection U of the X-parts of a common sign group G has a vector of weight at least 2, some element of G with two X-ones in B fixes u and a fraction (1/2 - omega)/(1 - omega) of N'; spanning-tree form 25/57"]:::proved
+  S37880["S37880 sign-refined Lemma P (corrected) - if the block projection U of the X-parts of a common sign group G has a vector of weight at least 2, some element of G with two X-ones in B fixes u and a fraction (1/2 - omega)/(1 - omega) of N'; spanning-tree form 25/57"]:::refereed
   S37881["S37881 SH-exists(theta) - for every shape (a,b,c) in [m/2, m]^3 SOME optimal decomposition of W_a (x) W_b (x) W_c has a single-block Pauli fixing c_0 m^theta terms; existential form of S37746, enough for the superquadratic third layer"]:::open
   S37882["S37882 reduction - SH-exists(theta) (S37881) gives chi(W_m^(x)3) ≥ (c_0/4) m^(1+theta), hence for theta › 1 chi(D^n_3) ≥ n^(2+eps) for every eps ‹ theta - 1, i.e. S0622 at k = 3"]:::proved
   S37883["S37883 box decomposition - for m = 2n, n coprime to 30, W_m^(x)3 is a sum of (m/2)^3 product stabilizer states in which every Pauli with two X-ones in one block fixes at most m/2 terms"]:::proved
@@ -2586,32 +2586,32 @@ graph LR
   S37912["S37912 the absolute sharing law SH-abs (S37911) implies chi(D^n_3) ≥ (c_0/192) n^(2+eps) for large n, hence S0622 at k = 3, with no second-layer input"]:::proved
   S37913["S37913 the relative sharing law SH(theta) (S37665) implies the absolute sharing law SH-abs (S37911) with every eps ‹ theta - 4/5, via the second layer n^(6/5)"]:::proved
   S37914["S37914 regime-aware uniformity barrier - a product law chi(W_a (x) W_b) ≥ c a^theta ceil(b/2) for b ≥ 2 a^(1+eta) gives chi(D^n_2) ≥ (c/18) n^(1 + theta/(1+eta)); at eta ‹ 1/5 this exceeds 5/3 for theta › 4/5"]:::proved
-  S37940["S37940 spread product decompositions (corrected S37783) - W_m (x) W_m and W_m^(x)3, m = 2^r, r ≥ 3, in m^2/4 resp. m^3/8 disjoint product terms with every single-block Pauli projector dropping at most 1 resp. m/2; pair products of W_m^(x)3 always share m/16"]:::proved
-  S37941["S37941 existence-form move-drop descent - if for every c in [ceil(a/2)+2, a] some optimal decomposition of Phi (x) W_c has a move to Phi (x) W_(c-r) of drop at least r g, then chi(Phi (x) W_a) ≥ (floor(a/2) - 1) g"]:::proved
+  S37940["S37940 spread product decompositions (corrected S37783) - W_m (x) W_m and W_m^(x)3, m = 2^r, r ≥ 3, in m^2/4 resp. m^3/8 disjoint product terms with every single-block Pauli projector dropping at most 1 resp. m/2; pair products of W_m^(x)3 always share m/16"]:::refereed
+  S37941["S37941 existence-form move-drop descent - if for every c in [ceil(a/2)+2, a] some optimal decomposition of Phi (x) W_c has a move to Phi (x) W_(c-r) of drop at least r g, then chi(Phi (x) W_a) ≥ (floor(a/2) - 1) g"]:::refereed
   S37942["S37942 Conj ESM - existence-form move-drop law at layer 3 - for c in [ceil(m/2)+2, m] some optimal decomposition of W_m (x) W_m (x) W_c has a move removing r coordinates of the third block with drop at least c0 r m^(1+eps)"]:::open
   S37943["S37943 ESM (S37942) implies chi(W_m^(x)3) ≥ c0 (floor(m/2) - 1) m^(1+eps) and chi(D^n_3) ≥ n^(2+eps') for every eps' ‹ eps, hence S0622 at k = 3"]:::proved
   S37944["S37944 ESh (S37785) implies ESM (S37942) with the same eps and c0 = 1/2"]:::proved
   S37945["S37945 SM (S37703) implies ESM (S37942) with the same eps and c0 = 1"]:::proved
   S37946["S37946 universal sharing above m/2 at layer 3 is incompatible with the exact triple product law at powers of two - SH(theta) of S37746 with theta › 1 forces chi(W_(2^r)^(x)3) ≤ 8^(r-1) - 1 for all large r"]:::proved
-  S37970["S37970 drops are span invariants and exchange is superadditive - for an optimal decomposition the drop of a move is dim(span T cap ker M); D_M(psi) ≥ D_M(u) + D_M(psi - u) over optimal summands u; local exchanges move a drop by at most the exchanged size"]:::proved
-  S37971["S37971 optimal-summand forms - the most terms fixed by +-Q over optimal decompositions equals the largest chi of a Q-symmetric optimal summand; so SH-exists is exactly a large X-symmetric optimal summand, a Z_iZ_j-antisymmetric optimal summand of rank g gives a pair move killing g terms, and a product optimal summand v (x) tau gives drop d chi(v)"]:::proved
-  S37972["S37972 averaging pair moves over pairs with one decomposition is at most linear - on weight-one disjoint-support decompositions of W_m (x) W_m (x) W_c the drops of all pair contractions sum to at most |T_2| + (c-1)|T_1|, so products and spread decompositions have pair-average m^2/(4(c-1)) resp. m/4; the universal pair-averaged law implies products are not optimal"]:::proved
+  S37970["S37970 drops are span invariants and exchange is superadditive - for an optimal decomposition the drop of a move is dim(span T cap ker M); D_M(psi) ≥ D_M(u) + D_M(psi - u) over optimal summands u; local exchanges move a drop by at most the exchanged size"]:::refereed
+  S37971["S37971 optimal-summand forms - the most terms fixed by +-Q over optimal decompositions equals the largest chi of a Q-symmetric optimal summand; so SH-exists is exactly a large X-symmetric optimal summand, a Z_iZ_j-antisymmetric optimal summand of rank g gives a pair move killing g terms, and a product optimal summand v (x) tau gives drop d chi(v)"]:::refereed
+  S37972["S37972 averaging pair moves over pairs with one decomposition is at most linear - on weight-one disjoint-support decompositions of W_m (x) W_m (x) W_c the drops of all pair contractions sum to at most |T_2| + (c-1)|T_1|, so products and spread decompositions have pair-average m^2/(4(c-1)) resp. m/4; the universal pair-averaged law implies products are not optimal"]:::refereed
   S37973["S37973 narrow versus wide - CZ twists living off block C never break block-C sharing or kills and are never merged by block-C moves; pair-contraction kills need narrow terms; if chi(W_m^(x)3) ≤ m^(2+eps) every optimal decomposition has mean slice multiplicity at least m^(1/5-eps-o(1)) in every block"]:::refereed
   S37974["S37974 invariance defect - for every decomposition T of W_m (x) W_m (x) W_c with chi terms and every pair i,j of the third block, dim(span T + Z_iZ_j span T) - |T| is at least the split deficit chi(phi_(c-2)) + gamma(m,m) - chi(phi_c); so an optimal span is Z_iZ_j-invariant only when the split decomposition is optimal"]:::refereed
   S37975["S37975 Q realizability R(kappa) - does some optimal decomposition of W_m (x) W_m (x) W_c have pair-contraction drop at least kappa (chi(phi_c) - chi(phi_(c-2)))? the exact content ESM adds to the two-step increment law"]:::open
   S37976["S37976 Conj NS(eta) - some optimal decomposition of W_m (x) W_m (x) W_m has mean third-block slice multiplicity at most m^(1/5 - eta); implies chi(W_m^(x)3) ≥ m^(2+eta-o(1)) and S0622 at k = 3"]:::open
   S37977["S37977 reduction - NS(eta) (S37976) gives chi(W_m^(x)3) ≥ m^(2+eta-o(1)) and chi(D^n_3) ≥ n^(2+eta') for every eta' ‹ eta, i.e. S0622 at k = 3; in general every decomposition T of W_a (x) W_b (x) W_c has |T| ≥ c gamma(a,b) / (mean third-block slice multiplicity of T)"]:::refereed
-  S38010["S38010 layer ladders - drop laws at successive layers of the W tower give chi(W_m^(x)k) ≥ B_k m^(beta_k) with beta_j = 1 + alpha beta_(j-1) (relative gain chi^alpha), beta + (k-k1) theta (gain m^theta), or 2 + eps (absolute gain m^(1+eps))"]:::proved
+  S38010["S38010 layer ladders - drop laws at successive layers of the W tower give chi(W_m^(x)k) ≥ B_k m^(beta_k) with beta_j = 1 + alpha beta_(j-1) (relative gain chi^alpha), beta + (k-k1) theta (gain m^theta), or 2 + eps (absolute gain m^(1+eps))"]:::refereed
   S38011["S38011 Conj LS - layered relative sharing - some alpha › 1/2 such that at every layer k ≥ 3 some optimal decomposition of W_m^(x)(k-1) (x) W_c has a move of length r with drop at least c_0(k) r chi(W_m^(x)(k-1))^alpha"]:::open
   S38012["S38012 Conj ESM-infinity - at some fixed layer k ≥ 3 some optimal decomposition of W_m^(x)(k-1) (x) W_c has a move of length r with drop at least c_0 r m^(1+eps); ESM is the case k = 3"]:::open
-  S38013["S38013 ESM-infinity implies S0622 - an absolute move-drop law c_0 r m^(1+eps) at a fixed layer k gives chi(D^n_k) ≥ n^(2+eps/2) for large n"]:::proved
-  S38014["S38014 LS implies ESM-infinity - a layered relative sharing law with alpha › 1/2 yields an absolute move-drop law m^(1+eps) at the least layer k with alpha beta_(k-1) › 1"]:::proved
-  S38015["S38015 spread decompositions at every layer - W_m^(x)k, m = 2^r, in (m/2)^k disjoint product terms with every single-block Pauli projector dropping at most (m/2)^(k-2); product-type optimal decompositions at layer k have a move killing m^(k-2)/2^(k+2); the universal-sharing barrier is a layer ≤ 3 phenomenon"]:::proved
+  S38013["S38013 ESM-infinity implies S0622 - an absolute move-drop law c_0 r m^(1+eps) at a fixed layer k gives chi(D^n_k) ≥ n^(2+eps/2) for large n"]:::refereed
+  S38014["S38014 LS implies ESM-infinity - a layered relative sharing law with alpha › 1/2 yields an absolute move-drop law m^(1+eps) at the least layer k with alpha beta_(k-1) › 1"]:::refereed
+  S38015["S38015 spread decompositions at every layer - W_m^(x)k, m = 2^r, in (m/2)^k disjoint product terms with every single-block Pauli projector dropping at most (m/2)^(k-2); product-type optimal decompositions at layer k have a move killing m^(k-2)/2^(k+2); the universal-sharing barrier is a layer ≤ 3 phenomenon"]:::refereed
   S38016["S38016 sharing lift lemma - the slices of a stabilizer state over an outer block share one stabilizer group up to signs; an inner Pauli Q lifts to Z^w_A (x) Q, and a random lift kills each Q-compatible term with probability 2^(-pi_t - 1), untwisted terms all at once"]:::refereed
   S38017["S38017 survivor separation - in a decomposition of W_a (x) Psi the pair-map survivors at p split into localized terms (killed by ‹00|_p) and straddlers; the increment chi(W_a Psi) - chi(W_(a-2) Psi) is at least chi(Psi) minus the straddlers of any pair in any optimal decomposition"]:::refereed
-  S38018["S38018 height lemma - if chi(W_m^(x)J(m)) ≥ m^(2+eps) for all large m with J(m) ≤ m^eta, eta ‹ eps/2, then the goal S0023 holds; the layer may grow"]:::proved
+  S38018["S38018 height lemma - if chi(W_m^(x)J(m)) ≥ m^(2+eps) for all large m with J(m) ≤ m^eta, eta ‹ eps/2, then the goal S0023 holds; the layer may grow"]:::refereed
   S38019["S38019 Conj TG - tower growth - for some delta › 0, chi(W_m^(x)(j+1)) ≥ (1+delta) chi(W_m^(x)j) for all j ≤ 3 log2 m / log2(1+delta) with chi(W_m^(x)j) ‹ m^(2+eps)"]:::open
-  S38020["S38020 TG implies the goal S0023 - constant-factor growth of the W tower up to height 3 log2 m / log2(1+delta) gives chi(W_m^(x)J) ≥ m^(2+eps) at J = O(log m), then the height lemma"]:::proved
+  S38020["S38020 TG implies the goal S0023 - constant-factor growth of the W tower up to height 3 log2 m / log2(1+delta) gives chi(W_m^(x)J) ≥ m^(2+eps) at J = O(log m), then the height lemma"]:::refereed
   S38050["S38050 kill anatomy of pair maps - plain kills are pair-local, every other kill needs X(Q) in the support directions, kills = increment minus image excess"]:::refereed
   S38051["S38051 sharing holds outright on slice-light optimal decompositions (even a) and on product decompositions with independent W-block parts"]:::refereed
   S38052["S38052 slice rows see only Paulis diagonal on the W-block; R-side pair moves pay ceil(a/2) junk and need a layer-2 sharing law even on products"]:::refereed
@@ -2654,7 +2654,7 @@ graph LR
   S38295["S38295 product terms count additively - a decomposition of Psi tensor Theta into K product terms psi_t tensor theta_t has K ≥ dim span(psi_t) + dim span(theta_t) - 1 ≥ chi(Psi) + chi(Theta) - 1 (Sylvester); flattenings are additive in height"]:::refereed
   S38296["S38296 summed descent over l added W blocks - chi(Psi tensor W_m^(x)l) ≥ 2 chi(Psi) whenever chi(Psi) ≤ (l m^2)^(2/3) 2^(-C sqrt(log(m l))); hence chi(W_m^(x)J) ≥ (J m^2)^(2/3 - o(1)) for 3 log2 m ‹ J ≤ m^3"]:::refereed
   S38297["S38297 Conj TG'' - multi-step capped tower growth - r_(j+l) ≥ min((1+delta) r_j, m^(2+eps)) with l = ceil(m^theta), theta ‹ eps/2; weaker than TG' (S38190), still implies the goal (S38298)"]:::open
-  S38298["S38298 reduction - TG'' (S38297) implies the goal S0023 through the height lemma S38018; TG' (S38190) implies TG'' with theta = 0 (Description)"]:::proved
+  S38298["S38298 reduction - TG'' (S38297) implies the goal S0023 through the height lemma S38018; TG' (S38190) implies TG'' with theta = 0 (Description)"]:::refereed
   S38299["S38299 Conj PG - polynomial-gain law - r_(j+1) ≥ min((1 + c m^(-theta)) r_j, m^(2+eps)) for j ≤ m^theta log2^2 m, theta ‹ eps/2; implies TG'' (S38300) hence the goal; open window [m^(4/3+2 theta/3-o(1)), m^(2+eps))"]:::open
   S38300["S38300 reduction - the polynomial-gain law PG (S38299) implies TG'' (S38297) with delta = c and the same eps, theta"]:::refereed
   S38330["S38330 normal form over a block - a stabilizer state on C u R is kappa sum_x i^a(x) |x› (x) U|tau(x)› with tau affine of rank r = C|R entanglement; paired with a functional it gives at most 2^r effective phase classes on the C-flat"]:::refereed
@@ -2686,8 +2686,8 @@ graph LR
   S38602["S38602 Conj BK*_dim (dimension loss of an optimal span under an admissible map) implies TG-prime with 1 + delta = 1/(1 - delta'), hence the goal S0023 through S38191"]:::refereed
   S38603["S38603 Conj BK* (kill or merge, ray count) implies Conj BK*_dim (dimension of the image span) with the same constants"]:::refereed
   S38604["S38604 Linear kernel law - for a stabilizer span V containing Theta and any distribution of admissible maps, dim V ≥ q h + E dim(V cap ker F); the kernel splits into kills, merges and higher dependences and is superadditive over direct sums; contains RB and the S38252 gain law"]:::deprecated
-  S38605["S38605 Slice-space bounds - under a bra on the block, merges and dependences are bounded by the overlap of the R-slice spaces of the terms, generic merges by grouping; with independent slice spaces the kernel is the kill set, so S38334 extends to kernel dimension"]:::proved
-  S38606["S38606 Pair-merge lemma - a uniform stabilizer bra on the block maps two stabilizer states with different R-slice spaces to parallel nonzero states with probability at most 1/(2^min(r,r') + 1); Pauli partners (P tensor I) t merge with probability exactly (1 - p_t)/(2^r + 1)"]:::proved
+  S38605["S38605 Slice-space bounds - under a bra on the block, merges and dependences are bounded by the overlap of the R-slice spaces of the terms, generic merges by grouping; with independent slice spaces the kernel is the kill set, so S38334 extends to kernel dimension"]:::refereed
+  S38606["S38606 Pair-merge lemma - a uniform stabilizer bra on the block maps two stabilizer states with different R-slice spaces to parallel nonzero states with probability at most 1/(2^min(r,r') + 1); Pauli partners (P tensor I) t merge with probability exactly (1 - p_t)/(2^r + 1)"]:::refereed
   S38607["S38607 Code-skeleton law - for a stabilizer span V containing W_m tensor Psi and independent v_l in V, dim V ≥ (1 - 40/m) chi(Psi) + sum_l Pr[sigma orthogonal to the C-marginal space of v_l]; code marginals count p(s) as stabilizer terms do; closed Pauli-partner classes count one third per term"]:::proved
   S38608["S38608 Calibration - the optimal span of T tensor T is span{TT, ZT ZT}, only the magic bras ‹T| (merge) and ‹ZT| (kill) collapse it; whenever chi(phi tensor Psi) = chi(Psi) and phi is orthogonal to no stabilizer state, every stabilizer bra on the block is injective on every optimal span"]:::refereed
   S38609["S38609 Stall rigidity of the optimal span - if chi(W_m tensor Psi) ‹ (1 + delta) chi(Psi), every good admissible map loses at most Delta dimensions of an optimal span and maps it to a near-optimal span, slice-space grouping excess is at most Delta, and the code skeleton of the span has mass at most Delta + 40 chi(Psi)/m"]:::proved
@@ -2695,7 +2695,7 @@ graph LR
   S38611["S38611 Conj BK*_theta (polynomial kernel under an admissible map) implies PG_theta with the same epsilon, theta, c, m_0, hence TG'' and the goal S0023"]:::refereed
   S38612["S38612 Conj BK*_dim implies Conj BK*_theta for every theta in [0, epsilon/2) with c = delta' and m_0 enlarged in terms of delta'; so BK*_theta is the weaker target"]:::refereed
   S38613["S38613 Conj SK_theta (skeleton) - on the PG range some optimal span of W_m^(j+1) contains, across some block, independent vectors whose C-marginal spaces a uniform stabilizer bra annihilates with total probability at least (c m^-theta + 40/m) dim V; block-bra form of BK*_theta"]:::open
-  S38614["S38614 Conj SK_theta (code skeleton across a block) implies Conj BK*_theta with the same constants, witnessed by a stabilizer bra on that block"]:::proved
+  S38614["S38614 Conj SK_theta (code skeleton across a block) implies Conj BK*_theta with the same constants, witnessed by a stabilizer bra on that block"]:::refereed
   S38640["S38640 At a stall every rank-preserving admissible map is injective on the span up to Delta dimensions, and the W identities supply only the one coefficient vector c"]:::refereed
   S38641["S38641 Parity projection and restriction to sub-blocks - chi(W_l tensor Psi) is nondecreasing in l, a stall at block size m restricts to a stall at every l, and growth under a fixed-size W_l block implies TG-prime"]:::deprecated
   S38642["S38642 Twist coordinates - relative to a unit e_i the slices of a term over the odd hull are signed products of commuting twisted Paulis applied to one slice, and the full W identity is sum_t G_t(z) = (1 + sum_l z_l) Psi"]:::refereed
@@ -2723,8 +2723,8 @@ graph LR
   S38761["S38761 Conj PBIL (partial-block increment law) - below the cap, whenever f(c) = chi(W_m^j x W_c) ≤ 2 chi(W_m^j) with m/2+1 ≤ c ≤ m, removing some r block qubits drops f by at least c0 r chi(W_m^j)/m; implies TG' (S38763)"]:::open
   S38762["S38762 Conj SML_exists - below the cap, whenever f(c) = chi(W_m^j x W_c) ≤ 2 chi(W_m^j) with m/2+1 ≤ c ≤ m, some optimal decomposition of W_m^j x W_c loses at least c0 r chi(W_m^j)/m dimensions under an admissible map contracting r block qubits onto W_m^j x W_(c-r); weaker than SML (S38725), implies PBIL (S38761)"]:::open
   S38763["S38763 chain lemma - SML (S38725) implies SML_exists (S38762) implies PBIL (S38761) implies TG' (S38190) with delta = min(1, c0/4), same eps, m0' = max(m0, 4), by restart telescoping"]:::proved
-  S38820["S38820 Linear kernel law (corrected S38604) - dim V ≥ q h + E dim(V cap ker F) for any distribution of stabilizer-preserving maps; kills, merges, dependences; superadditive over direct sums; averaged-to-pointwise step for delta' › 0 and V nonzero"]:::proved
-  S38850["S38850 W-tower stall is hereditary under parity projection and restriction to sub-blocks, and capped growth under a fixed-size W_l block implies TG-prime for m ≥ max(m_0, l) (corrects S38641)"]:::proved
+  S38820["S38820 Linear kernel law (corrected S38604) - dim V ≥ q h + E dim(V cap ker F) for any distribution of stabilizer-preserving maps; kills, merges, dependences; superadditive over direct sums; averaged-to-pointwise step for delta' › 0 and V nonzero"]:::refereed
+  S38850["S38850 W-tower stall is hereditary under parity projection and restriction to sub-blocks, and capped growth under a fixed-size W_l block implies TG-prime for m ≥ max(m_0, l) (corrects S38641)"]:::refereed
   S38851["S38851 Single-frame decompositions of W_m tensor Psi with nonzero coefficients - the identities decouple into decompositions of W_m, every non-unit evaluation fibre has zero or at least two terms, and sum_t 2^(r_t) ≥ ceil(m/2) chi(Psi) (corrects S38643)"]:::proved
   S38940["S38940 imitation rank iota_r(m) - least stabilizer rank of a vector on m qubits that agrees with W_m at every x of Hamming weight at most r"]:::refereed
   S38941["S38941 imitation rank is nondecreasing in r and m, subadditive in m, equals 1 for r at most 2, equals ceil(m/2) for m at most r, and is at least ceil(min(r,m)/2)"]:::refereed
@@ -2779,18 +2779,18 @@ graph LR
   S39403["S39403 calibration of absolute skeleton uncertainty - count forms are false at J = 1, compression of effective counts is false at J ≤ 2, and mixed-codimension families carry deficit one per uncontrolled term"]:::refereed
   S39404["S39404 Conj QUP_gamma - support uncertainty with exponent gamma ‹ 1/2, def_D(g) ≤ C ph_D(g)^gamma for every phase sum; equivalently fs(|0^l›) ≥ (l/C')^(1/gamma) (superquadratic AND)"]:::open
   S39405["S39405 Conj CMP_abs - at some height J(m) ≤ m^eta, every decomposition of W_m^(J) below m^(2+eps) has an affine domain of support deficit ≥ m on which its effective count is at most m^o(1) times its size"]:::open
-  S39406["S39406 reduction - QUP_gamma (S39404) and CMP_abs (S39405) imply chi(W_m^(J(m))) ≥ m^(2+eps) for large m, hence the goal S0023 through the height lemma S38018"]:::proved
+  S39406["S39406 reduction - QUP_gamma (S39404) and CMP_abs (S39405) imply chi(W_m^(J(m))) ≥ m^(2+eps) for large m, hence the goal S0023 through the height lemma S38018"]:::refereed
   S39407["S39407 Conj CMP_stall - at every stall step of the W tower some optimal decomposition of W_m^(j+1) has an affine domain of support deficit ≥ m on which its effective count is at most m^o(1) times its size"]:::open
   S39408["S39408 reduction - QUP_gamma (S39404) and CMP_stall (S39407) imply TG-prime (S38190), hence the goal S0023 through S38191"]:::refereed
   S39409["S39409 reduction - a positive answer to S0067 (Conj 47.1(eps) for some eps ‹ 1/2) implies QUP_gamma (S39404) with gamma = eps"]:::refereed
-  S39440["S39440 full-support price of a stabilizer state is exactly Q(codim); a W-tower term's codimension is block codimensions (missing units) plus cross-block X-twist rank"]:::proved
-  S39441["S39441 tower slice - every decomposition of W_m^(x)J satisfies sum of survival-weighted prices ≥ Q(n - 2J); exact for pair products and complete terms; support uncertainty on O^J is dominated by AND"]:::proved
-  S39442["S39442 partial-Hadamard frames - under H_S D_B with B uniform symmetric, E 2^codim = 2^(e+1) - 2^(c-|S|) and E Q(codim) ≤ 2 Q(e), e = Z-constraints of the term avoiding S; budget loss at most |S|"]:::proved
-  S39443["S39443 single-block bound - every decomposition of W_m (x) Psi, any Psi, has sum over terms of the survival-weighted Q-price of the W-block marginal at least Q(m-2)/2; twists are free; exact up to 2 for pairs and complete terms"]:::proved
+  S39440["S39440 full-support price of a stabilizer state is exactly Q(codim); a W-tower term's codimension is block codimensions (missing units) plus cross-block X-twist rank"]:::refereed
+  S39441["S39441 tower slice - every decomposition of W_m^(x)J satisfies sum of survival-weighted prices ≥ Q(n - 2J); exact for pair products and complete terms; support uncertainty on O^J is dominated by AND"]:::refereed
+  S39442["S39442 partial-Hadamard frames - under H_S D_B with B uniform symmetric, E 2^codim = 2^(e+1) - 2^(c-|S|) and E Q(codim) ≤ 2 Q(e), e = Z-constraints of the term avoiding S; budget loss at most |S|"]:::refereed
+  S39443["S39443 single-block bound - every decomposition of W_m (x) Psi, any Psi, has sum over terms of the survival-weighted Q-price of the W-block marginal at least Q(m-2)/2; twists are free; exact up to 2 for pairs and complete terms"]:::refereed
   S39444["S39444 Conj SBP_a - at every W-tower stall in the capped window some optimal decomposition has, on some block, mean single-block price (sigma of S39443) at most m^a"]:::deprecated
   S39445["S39445 Conj AND_A - the full-support rank Q(N) of the point indicator on N bits is at least c N^A for some A › 2 (superquadratic AND exponent)"]:::deprecated
-  S39446["S39446 reduction - SBP_a (S39444) with constants (a, delta, eps, m_0) and AND_A (S39445) with A › 2 + a + eps imply TG' (S38190), hence S0023; at every base below the cap the same gives UTG (S39261)"]:::proved
-  S39447["S39447 barrier for SBP_a - refereed stall facts (first moments of missing units, entanglement lower bounds) allow hull-type missing units of linear size in every block and spread small-support terms, which make the single-block price Q(eta m) resp. Q(m-2)"]:::proved
+  S39446["S39446 reduction - SBP_a (S39444) with constants (a, delta, eps, m_0) and AND_A (S39445) with A › 2 + a + eps imply TG' (S38190), hence S0023; at every base below the cap the same gives UTG (S39261)"]:::refereed
+  S39447["S39447 barrier for SBP_a - refereed stall facts (first moments of missing units, entanglement lower bounds) allow hull-type missing units of linear size in every block and spread small-support terms, which make the single-block price Q(eta m) resp. Q(m-2)"]:::refereed
   S39480["S39480 elimination calculus - a block-elimination recurrence with step factor rho and code bound M gives b_k ≤ M sum rho^j; cheap steps rho = 1 + kappa r^(-beta) give exponent 1/(2+beta), rich clusters log M ≤ C r^a L give a/(1+a), and rho ≥ 2 with exponential codes pins 1/2"]:::refereed
   S39481["S39481 fixed elimination identities cost at least 2 - any identity I - P = sum lambda_a W_a Pi_a with Pi_a projectors of rank at most R killing the code has Haar-average cost at least sqrt(d/(R+1)), so Pauli postselection identities have worst-case factor at least 2(1-2^(-h))/(1+2^(1-N)) and the Sinha-Lovitz factor 2 is optimal"]:::refereed
   S39482["S39482 adaptive cost of one Pauli-average elimination step - rho(u) lies in [1,2], is at least 2(1 - coll/2)^2 and at most 1 + 4 sqrt(1 - p_max) in the syndrome distribution of the residual, equals 1 iff the residual is one syndrome, and symmetries of the vector inside the cluster group cut it to 2(1 - 2^(-h1))"]:::refereed
@@ -2799,12 +2799,12 @@ graph LR
   S39485["S39485 hull growth is not fixed by stall-type structure - rank-one families of the GL_m-twisted states t_pi (near-full, maximally entangled, incoherent) form one merging cluster with hull 2|V|, while path families with linear peak 3s-2 have merging clusters with hull 4^(q-1)"]:::refereed
   S39486["S39486 Conj RC_a (rich clusters) - for some a ‹ 1 and C, in the merging run tree of every minimal list of full-support Z4-quadratic phases spanning the W-tower amplitude 1_(E^J), every cluster I has hull dimension at most (2s)^(C |I|^a); the Sinha-Lovitz bound is the case a = 1"]:::open
   S39487["S39487 reduction - RC_a (S39486) for one minimal list gives log2 of the peak ratio at most ((1 + C 2^a) 2^a + 2) s^(a/(1+a)) L^(1/(1+a)) + log2(s+1), hence fs(W_m^(x)J) ≥ n^((1+a)/a - o(1)) for J ≤ m^o(1)"]:::refereed
-  S39520["S39520 slice lemma - one bra ‹1| per block maps every parity-projected decomposition of W_m^(x)J (x) Psi onto a decomposition of the point indicator on J(m-2) bits, so fs(|0^(J(m-2))›) ≤ sum_t fs(|0^(c'_t)›)"]:::proved
+  S39520["S39520 slice lemma - one bra ‹1| per block maps every parity-projected decomposition of W_m^(x)J (x) Psi onto a decomposition of the point indicator on J(m-2) bits, so fs(|0^(J(m-2))›) ≤ sum_t fs(|0^(c'_t)›)"]:::refereed
   S39521["S39521 point reduction - a nonzero sum of s Z4-quadratic phases on F2^n with support S restricts to delta_0 on n - ceil(log2 S) bits, so fs(|0^(n - ceil(log2 S))›) ≤ s; support-only uncertainty, for skeleton sums or any sums, is equivalent to the AND bound"]:::deprecated
-  S39522["S39522 creation sandwich - the full-support rank F_J(m) of W_m^(x)J on the odd domain O^J lies between max(chi(W_m^(x)J), fs(|0^(J(m-2))›)) and 2^J chi(W_m^(x)J) fs(|0^(J(m-2))›); any gain of skeleton uncertainty over the AND bound is a tower-rank lower bound"]:::proved
+  S39522["S39522 creation sandwich - the full-support rank F_J(m) of W_m^(x)J on the odd domain O^J lies between max(chi(W_m^(x)J), fs(|0^(J(m-2))›)) and 2^J chi(W_m^(x)J) fs(|0^(J(m-2))›); any gain of skeleton uncertainty over the AND bound is a tower-rank lower bound"]:::refereed
   S39523["S39523 clusters at a stall - if a stabilizer code of dimension D contains a term of a decomposition of W_m (x) Psi with more than D units, some unit pair is shared by at most 5 Delta terms of the code; so incoherence caps Sinha-Lovitz clusters only in codes of dimension below m"]:::refereed
   S39524["S39524 Conj SC_J(eps) - slice concentration - at a fixed height J, for every large m some optimal parity-projected decomposition of W_m^(x)J and one qubit per block have every nonzero slice term costing at most m^-(2+eps) fs(|0^(J(m-2))›); the exact form of the absolute SUP route through the AND slice"]:::open
-  S39525["S39525 reduction - slice concentration SC_J(eps) (S39524) implies chi(W_m^(x)J) ≥ m^(2+eps) at a fixed height J, hence the goal S0023 through the height lemma S38018"]:::proved
+  S39525["S39525 reduction - slice concentration SC_J(eps) (S39524) implies chi(W_m^(x)J) ≥ m^(2+eps) at a fixed height J, hence the goal S0023 through the height lemma S38018"]:::refereed
   S39526["S39526 Question EMB - at a fixed height J, is the creation ratio F_J(m) / fs(|0^(J(m-2))›) of the W tower at most m^o(1)? yes means skeleton uncertainty in phase-count form is exponent-equivalent to the AND bound; no means it is strictly easier, with the gain a tower-rank bound"]:::open
   S39560["S39560 point target is universal for support uncertainty - the support-uncertainty function of full-support phase sums equals the inverse of fs(|0^n›) within one bit"]:::deprecated
   S39561["S39561 pinned restriction - a decomposition whose terms have support codimension at most tau inside an affine domain A needs at least E'(w, tau) terms, w = floor(dim A - log2 |supp f cap A|)"]:::refereed
@@ -2815,18 +2815,18 @@ graph LR
   S39566["S39566 reduction - EXT_gamma (S39565) gives chi(T^(x)n) ≥ (n log2(4 - 2 sqrt 2) / C)^(1/gamma), hence the goal S0023"]:::refereed
   S39567["S39567 tower-step slice transfer - if every term meeting a stabilizer bra b has (m - n_t) + r_t ≤ tau, a decomposition of W_m (x) Psi has at least E'(floor(m - 1 - log2 m), tau) terms; twists r_t are what block the AND case at a stall"]:::refereed
   S39600["S39600 Conj FSW_eps - the full-support stabilizer rank of W_m is at least m^(2+eps) for all large m"]:::open
-  S39601["S39601 gain of W_m over a point - Q(m-1) ≤ fs(W_m) ≤ (floor(m/2)+2) Q(m-1), fs(W_m)/2 ≤ ph_O(W_m) ≤ ph_(O^J)(W_m^(J)), chi(W_m^(J)) ≤ ph_(O^J)(W_m^(J)), and QUP or a polynomial gain give FSW"]:::proved
+  S39601["S39601 gain of W_m over a point - Q(m-1) ≤ fs(W_m) ≤ (floor(m/2)+2) Q(m-1), fs(W_m)/2 ≤ ph_O(W_m) ≤ ph_(O^J)(W_m^(J)), chi(W_m^(J)) ≤ ph_(O^J)(W_m^(J)), and QUP or a polynomial gain give FSW"]:::refereed
   S39602["S39602 Conj CMP^Q_stall - at every W-tower stall step some optimal decomposition has Q-weighted effective count on the odd product domain O^(j+1) at most m^o(1) times its size"]:::open
-  S39603["S39603 reduction - FSW (S39600) and the Q-weighted stall compression CMP^Q_stall (S39602) imply TG-prime (S38190), hence the goal S0023 through S38191, with no AND or QUP hypothesis"]:::proved
+  S39603["S39603 reduction - FSW (S39600) and the Q-weighted stall compression CMP^Q_stall (S39602) imply TG-prime (S38190), hence the goal S0023 through S38191, with no AND or QUP hypothesis"]:::refereed
   S39630["S39630 summed slice inequality - over all m^J unit slices of a parity-projected decomposition of W_m^(x)J the slice costs sum to at least m^J fs(|0^(J(m-2))›), so |T| ≥ m^J fs(|0^(J(m-2))›) / max_t Lambda_t; tight on product decompositions with no AND input, equal to S39520 on terms of full support"]:::deprecated
   S39660["S39660 Conj SBP_a^cap - at every W-tower stall step below the cap (chi of the next height below min((1+delta) chi, m^(2+eps))) some optimal decomposition has, on some block, mean single-block price (sigma of S39443) at most m^a; corrects S39444"]:::open
-  S39661["S39661 reduction - SBP_a^cap (S39660) with constants (a, delta, eps, m_0) and AND_A (S39445) with A › 2 + a + eps imply TG' (S38190), hence S0023; the base-general form gives UTG (S39261); corrects the scope of S39446"]:::proved
-  S39662["S39662 under AND_A every decomposition of W_m (x) Psi below (1+delta) m^(2+eps) has mean single-block price above m^a; hence uncapped SBP_a (S39444) with AND_A gives TG (S38019), and S39444 fails at every cap-crossing stall"]:::proved
+  S39661["S39661 reduction - SBP_a^cap (S39660) with constants (a, delta, eps, m_0) and AND_A (S39445) with A › 2 + a + eps imply TG' (S38190), hence S0023; the base-general form gives UTG (S39261); corrects the scope of S39446"]:::refereed
+  S39662["S39662 under AND_A every decomposition of W_m (x) Psi below (1+delta) m^(2+eps) has mean single-block price above m^a; hence uncapped SBP_a (S39444) with AND_A gives TG (S38019), and S39444 fails at every cap-crossing stall"]:::refereed
   S39690["S39690 fixed elimination identities cost at least d/(R+1) already on single stabilizer residuals - the 2-design property of stabilizer states replaces the Haar average of S39481, so no identity determined by the cluster group beats 2(1-2^(-h))/(1+2^(1-N)) against a stabilizer residual"]:::refereed
   S39691["S39691 restatement check of RC_a - the hull bound at the stop scale, which is all that S39487 uses, holds for every list once fs(W_m^(x)J)^(a/(1+a)) log(2 fs)^(1/(1+a)) ≥ C^(-1) n and implies that bound up to constants, so it is the W-tower absolute uncertainty form at gamma = a/(1+a)"]:::refereed
   S39692["S39692 one elimination step of any identity whose pieces land in stabilizer codes costs at least (1 - |Pf|^2/|f|^2) min |U'|/sigma_U'(f) at the target f - for delta_0 and pieces in proper graph-type codes this is 2(1 - |P delta_0|^2), attained by Sinha-Lovitz, list-adapted identities included"]:::refereed
   S39720["S39720 twist-free tower-step slice transfer - if every term meeting the slice Gamma_u has C-marginal codimension at most tau_0, a decomposition of W_m (x) Psi has at least E'(m-2, tau_0 + floor(log2 |T|) + 1) terms, with no condition on the twists"]:::refereed
-  S39721["S39721 single-block price vacuity - a stall in the window whose optimal decomposition has mean single-block price at most m^a forces fs(|0^(m-2)›) ‹ 2(1+delta) m^(2+eps+a); so SBP_a is TG-prime modulo AND"]:::proved
+  S39721["S39721 single-block price vacuity - a stall in the window whose optimal decomposition has mean single-block price at most m^a forces fs(|0^(m-2)›) ‹ 2(1+delta) m^(2+eps+a); so SBP_a is TG-prime modulo AND"]:::refereed
   S39722["S39722 reduction - TG-prime with constants (delta, eps'', m0'') implies SBP_a (S39444) with (a, delta, eps) for every a ≥ 0 and 0 ‹ eps ‹ eps'', vacuously, with m0 = max(m0'', ceil((1+delta)^(1/(eps''-eps))))"]:::refereed
   S39750["S39750 marginal pricing lemma - for any decomposition of phi (x) Psi, fs(phi) is at most twice the sum of Q(codim of the C-marginal) over the terms; for W_m with odd marginals the sum is at least fs(W_m)/4, twist-free and base-uniform"]:::proved
   S39751["S39751 Conj SBP^fs_a - at every capped W-tower stall step some optimal decomposition has, on some block, mean Q-price of the block marginals at most m^a (S39660 without the survival discount)"]:::open
@@ -2837,37 +2837,37 @@ graph LR
   S39782["S39782 Conj INC_eta - at every capped W-tower stall step some optimal decomposition has a block and a unit u through which no incomplete term passes and which at most (1 - 2 eta) m thin terms cross; the smallest statement excluding the S39720 obstruction, TG-prime modulo E-AND"]:::open
   S39783["S39783 reduction - INC_eta (S39782) and E-AND_A (S39784) with A › 2 + eps imply TG-prime (S38190), hence S0023; conversely TG-prime implies INC_eta vacuously, so INC_eta is TG-prime modulo E-AND"]:::proved
   S39784["S39784 Conj E-AND_A - support-dimension form of AND - the least number of stabilizer states of support dimension at least d (any number of qubits) whose span contains a point indicator is at least c0 d^A, for some A › 2"]:::open
-  S39900["S39900 gain G(m) = fs(W_m)/Q(m-1), lossy gain G_d(m) = fs(W_m)/Q(m-d), ball rank beta(n) = fs of the radius-1 Hamming ball on n bits, ball ratio rho(n) = beta(n)/Q(n-1)"]:::proved
+  S39900["S39900 gain G(m) = fs(W_m)/Q(m-1), lossy gain G_d(m) = fs(W_m)/Q(m-d), ball rank beta(n) = fs of the radius-1 Hamming ball on n bits, ball ratio rho(n) = beta(n)/Q(n-1)"]:::refereed
   S39901["S39901 Conj GAIN_eta - fs(W_m) ≥ m^eta Q(m-1) for all large m, some eta › 0 (polynomial gain of W_m over a point)"]:::open
   S39902["S39902 Conj GAIN_infinity - the gain G(m) = fs(W_m)/Q(m-1) tends to infinity; equivalently the ball ratio rho(n) tends to infinity"]:::open
   S39903["S39903 Conj LGAIN_(eta,c) - lossy gain, fs(W_m) ≥ m^eta Q(ceil(cm)) for all large m, some eta › 0 and c in (0,1)"]:::open
-  S39904["S39904 reduction - GAIN_eta implies LGAIN_(eta,c) for every c in (0,1) and implies GAIN_infinity"]:::proved
-  S39905["S39905 reduction - LGAIN_(eta,c) implies fs(W_m) ≥ c^2 m^(2+eta)/(288 log2 m + 144), hence FSW_eps for every eps ‹ eta; the inequality along a sequence with bounded ratios suffices"]:::proved
-  S39906["S39906 ball form and regularity of the gain - beta(m-1) ≤ fs(W_m) ≤ 2 beta(m-1), rho(m-1)/2 ≤ G(m) ≤ 2 rho(m-1), beta(n) ≥ Q(n-1); splitting fs(W_n) ≤ 2 fs(W_(n-2)), beta(n) ≤ 2 beta(n-2) ≤ 2^floor(n/2); G(m) ≥ G(m-1)/2 and G(m) ≤ 2 G(m-2)"]:::proved
-  S39907["S39907 small values - fs(W_3) = 4, so G(1..4) = 2,1,2,1; beta(n) = Q(n-1) for n ≤ 5 (values 1,2,2,4,4), so rho(n) = 1 for n ≤ 5; fs(W_m) = 2 beta(m-1) = 2 Q(m-2) for m = 2,3,4; bounds for m = 5,6,7"]:::proved
-  S39908["S39908 calibration of the gain - S4484 at k = 1 excludes only G(m) above min(2 ceil(m/2), 3 2^ceil(m/2) / (2 Q(m-1))), nothing in [1, floor(m/2)+2]; for m ≥ 5 no decomposition of W_m uses only symmetric phases; |fs(W_m) - fs(h_m)| ≤ 4 for the heavy part h_m = 1[|x| = 1 mod 4, |x| ≥ 5]"]:::proved
+  S39904["S39904 reduction - GAIN_eta implies LGAIN_(eta,c) for every c in (0,1) and implies GAIN_infinity"]:::refereed
+  S39905["S39905 reduction - LGAIN_(eta,c) implies fs(W_m) ≥ c^2 m^(2+eta)/(288 log2 m + 144), hence FSW_eps for every eps ‹ eta; the inequality along a sequence with bounded ratios suffices"]:::refereed
+  S39906["S39906 ball form and regularity of the gain - beta(m-1) ≤ fs(W_m) ≤ 2 beta(m-1), rho(m-1)/2 ≤ G(m) ≤ 2 rho(m-1), beta(n) ≥ Q(n-1); splitting fs(W_n) ≤ 2 fs(W_(n-2)), beta(n) ≤ 2 beta(n-2) ≤ 2^floor(n/2); G(m) ≥ G(m-1)/2 and G(m) ≤ 2 G(m-2)"]:::refereed
+  S39907["S39907 small values - fs(W_3) = 4, so G(1..4) = 2,1,2,1; beta(n) = Q(n-1) for n ≤ 5 (values 1,2,2,4,4), so rho(n) = 1 for n ≤ 5; fs(W_m) = 2 beta(m-1) = 2 Q(m-2) for m = 2,3,4; bounds for m = 5,6,7"]:::refereed
+  S39908["S39908 calibration of the gain - S4484 at k = 1 excludes only G(m) above min(2 ceil(m/2), 3 2^ceil(m/2) / (2 Q(m-1))), nothing in [1, floor(m/2)+2]; for m ≥ 5 no decomposition of W_m uses only symmetric phases; |fs(W_m) - fs(h_m)| ≤ 4 for the heavy part h_m = 1[|x| = 1 mod 4, |x| ≥ 5]"]:::refereed
   S39909["S39909 Question BALL - is beta(n) = fs(radius-1 Hamming ball on n bits) equal to Q(n-1) for every n (true for n ≤ 5)? first open cases n = 6, 7, where Q first beats the tower"]:::open
-  S39940["S39940 S4484 at k=1 - only the pricing clause g ≤ chi(W_m) bites, its Q-clauses exclude no gain below 2^(0.032m), so every G(m) up to order m stays open"]:::proved
+  S39940["S39940 S4484 at k=1 - only the pricing clause g ≤ chi(W_m) bites, its Q-clauses exclude no gain below 2^(0.032m), so every G(m) up to order m stays open"]:::refereed
   S39941["S39941 restricted full-support rank fs_U, isolating families of flats for W_m, traces, window index, W-content kappa, heavy hypergraph"]:::refereed
-  S39942["S39942 trace theorem - a direct-sum argument for W_m on isolating flats certifies at most 4 kappa Q(floor(log2 t)+2) times Q(D), and Q(floor(log2 t)+2) for clean families"]:::proved
-  S39943["S39943 direct-sum barrier for W_m - clean and random lossy families certify gain at most 9.7 t^0.468, gain m^eta needs W-content kappa ≥ m^(eta/2)/4 or exponential AND at scale log m, and the canonical family is GAIN itself"]:::proved
+  S39942["S39942 trace theorem - a direct-sum argument for W_m on isolating flats certifies at most 4 kappa Q(floor(log2 t)+2) times Q(D), and Q(floor(log2 t)+2) for clean families"]:::refereed
+  S39943["S39943 direct-sum barrier for W_m - clean and random lossy families certify gain at most 9.7 t^0.468, gain m^eta needs W-content kappa ≥ m^(eta/2)/4 or exponential AND at scale log m, and the canonical family is GAIN itself"]:::refereed
   S39944["S39944 weight-window cap - W_m equals a combination of 4 binom(m, ≤R) phases off the weights 4R+5, 4R+9, ...; FSW must read weight ≥ 13, and FSW and GAIN are statements about a function supported on weights ≥ 13"]:::refereed
   S39980["S39980 norm profile of W_m against points - peak 2^m/m, full-support fidelity m 2^(-m), full-support and Clifford extent at most sqrt(m), so every scalar is at most its value on a point of m bits"]:::refereed
-  S39981["S39981 scalar-certificate barrier - peak, fidelity, full-support and Clifford extent, Walsh l1 and every modulus-profile scalar certify a gain of W_m over a point of at most 2 (resp. O(log m)), also through tensor powers, symmetrization and the isolating flats"]:::proved
-  S39982["S39982 location-sensitive leverage on the units is pinned - full leverage on the isolating flats is membership, and a single function with leverage 2^m/m at every unit is a unimodular ball function, so these certificates are counts below fs(W_m)"]:::proved
+  S39981["S39981 scalar-certificate barrier - peak, fidelity, full-support and Clifford extent, Walsh l1 and every modulus-profile scalar certify a gain of W_m over a point of at most 2 (resp. O(log m)), also through tensor powers, symmetrization and the isolating flats"]:::refereed
+  S39982["S39982 location-sensitive leverage on the units is pinned - full leverage on the isolating flats is membership, and a single function with leverage 2^m/m at every unit is a unimodular ball function, so these certificates are counts below fs(W_m)"]:::refereed
   S39983["S39983 Conj UNIT-SEP_eta - a phase span whose restriction to every isolating hyperplane H_i contains the point e_i needs m^eta Q(m-1) phases"]:::open
   S39984["S39984 Conj SOFT-LEV_eta - multi-point leverage law - a phase span with leverage at least 2^m/m at every unit e_1..e_m needs m^eta Q(m-1) phases; the unpinned norm form of GAIN"]:::open
   S40020["S40020 fs(W_3) = 4, so the gain of W_3 over a point is G(3) = 2"]:::deprecated
-  S40021["S40021 ball gain H(N) = ph(B_N)/Q(N-1) satisfies H/2 ≤ G ≤ 2H; quadric decompositions give H(N) = 1 for N ≤ 5 and ph(B_6) ≤ 8; G(m) ≤ 2 for m ≤ 6"]:::proved
-  S40022["S40022 Warning barrier - products of degree-2 indicator factors cost at least 2^(N/2)/sqrt(N+1) for the radius-1 ball, an exponential loss against Q"]:::proved
-  S40023["S40023 block-recursion barrier - splitting the units of W_m into k blocks priced as fs(W_b) Q(m-b) costs at least k Q(m-1)"]:::proved
-  S40024["S40024 translate sharing - fs(W_m) ≤ sum over a point decomposition of fs((sum_i X_i) phi_j); full-rank terms cost ceil(m/2), the Hamming-weight route is linear, the tower loses m/4"]:::proved
+  S40021["S40021 ball gain H(N) = ph(B_N)/Q(N-1) satisfies H/2 ≤ G ≤ 2H; quadric decompositions give H(N) = 1 for N ≤ 5 and ph(B_6) ≤ 8; G(m) ≤ 2 for m ≤ 6"]:::refereed
+  S40022["S40022 Warning barrier - products of degree-2 indicator factors cost at least 2^(N/2)/sqrt(N+1) for the radius-1 ball, an exponential loss against Q"]:::refereed
+  S40023["S40023 block-recursion barrier - splitting the units of W_m into k blocks priced as fs(W_b) Q(m-b) costs at least k Q(m-1)"]:::refereed
+  S40024["S40024 translate sharing - fs(W_m) ≤ sum over a point decomposition of fs((sum_i X_i) phi_j); full-rank terms cost ceil(m/2), the Hamming-weight route is linear, the tower loses m/4"]:::refereed
   S40025["S40025 Q TS_o(1) - does delta_0 on m bits have a near-optimal phase decomposition on which sum_i X_i acts cheaply (would refute GAIN_eta for every eta)"]:::open
-  S40100["S40100 gain conjectures versus EMB at J = 1 - GAIN_eta implies the no answer of S39526 at J = 1 (not conversely known), EMB at J = 1 forces G(m) ≤ m^o(1), and LGAIN along a sequence with bounded ratios is LGAIN with c replaced by c/C"]:::proved
-  S40130["S40130 absolute trace bound - on any read set U, fs_U(W_m) ≤ sum_j c(S_j) Q(m+1-|S_j|) ≤ 2 kappa(U) Q(m-1); clean read sets certify nothing beyond Q(m-1); fs(W_5) ≤ 4 + Q(5)"]:::proved
-  S40131["S40131 the certificate barriers S4455, S4476, S4517 are target-free - stabilizer certificates, Pauli elimination and Gauss covers prove at most order m^2 for fs(W_m) and fs_U(W_m), so they cannot prove FSW or GAIN"]:::proved
-  S40160["S40160 point extremality - peak, fidelity and the full-support, Clifford and Walsh extent ratios lie in [1, 2^n] with the point at the top, so every certificate built on them, Gram and lambda_min certificates included, certifies at most Q(ceil(log2 R(g))) ≤ Q(n) for every target on n bits"]:::proved
-  S40161["S40161 leverage sandwich - the multi-point leverage cost v(m) lies between the robust point rank q(m) at leverage 2^m/m and m q(m), and below ceil(m/floor(log2 m)) Q(m-1); so relative SOFT-LEV contains a robust-versus-exact comparison for the point"]:::proved
+  S40100["S40100 gain conjectures versus EMB at J = 1 - GAIN_eta implies the no answer of S39526 at J = 1 (not conversely known), EMB at J = 1 forces G(m) ≤ m^o(1), and LGAIN along a sequence with bounded ratios is LGAIN with c replaced by c/C"]:::refereed
+  S40130["S40130 absolute trace bound - on any read set U, fs_U(W_m) ≤ sum_j c(S_j) Q(m+1-|S_j|) ≤ 2 kappa(U) Q(m-1); clean read sets certify nothing beyond Q(m-1); fs(W_5) ≤ 4 + Q(5)"]:::refereed
+  S40131["S40131 the certificate barriers S4455, S4476, S4517 are target-free - stabilizer certificates, Pauli elimination and Gauss covers prove at most order m^2 for fs(W_m) and fs_U(W_m), so they cannot prove FSW or GAIN"]:::refereed
+  S40160["S40160 point extremality - peak, fidelity and the full-support, Clifford and Walsh extent ratios lie in [1, 2^n] with the point at the top, so every certificate built on them, Gram and lambda_min certificates included, certifies at most Q(ceil(log2 R(g))) ≤ Q(n) for every target on n bits"]:::refereed
+  S40161["S40161 leverage sandwich - the multi-point leverage cost v(m) lies between the robust point rank q(m) at leverage 2^m/m and m q(m), and below ceil(m/floor(log2 m)) Q(m-1); so relative SOFT-LEV contains a robust-versus-exact comparison for the point"]:::refereed
   S40162["S40162 Conj RDS_eta - robust direct sum for leverage - near-maximal leverage at the m units costs m^eta times the same leverage at one point; weaker than SOFT-LEV and still gives a superquadratic full-support rank of W_m"]:::open
   S40190["S40190 sieve barrier, sharp - indicator-product and group-closed decompositions of the radius-1 ball on N bits need 2^ceil((N-1)/2) terms, of the units 2^ceil(m/2), exactly the tower rate"]:::proved
   S40191["S40191 projection lemma for column states - translate sharing on any product of fixed block decompositions of delta_0 loses a factor linear in m"]:::proved
@@ -2880,8 +2880,8 @@ graph LR
   S40403["S40403 sign-free multi-block cheap clusters over distinct Lagrangian classes - no +|N| cap, halved log factor, and direct ball growth from radius-only closure (NORM-BASED)"]:::proved
   S40404["S40404 simultaneous J-block descent gives chi(W_m^(x)J) ≥ (Jm)^(4/3 - o(1)) for J ≥ 10 log2(2m) and chi(D^n_k) ≥ n^(4/3 - o(1)) for 10 log2(2n) ≤ k ≤ n/3, beating S38296 by J^(2/3) and bypassing S38471 (NORM-BASED)"]:::proved
   S40405["S40405 random stabilizer contraction preserves block X-codimension up to O(sqrt log) via symplectic Lagrangian formula and Clifford 2-design"]:::deprecated
-  S40406["S40406 Block-Directional Lemma Q - random stabilizer contraction on R eliminates locally-linear far terms at additive cost O(sqrt log N) (NORM-BASED)"]:::proved
-  S40407["S40407 True Sign-Free Directional Closure (Theorem TDAC) - kills locally-linear obstruction of S37745 with sign-free and radius-only annulus law in delta_B (NORM-BASED)"]:::proved
+  S40406["S40406 Block-Directional Lemma Q - random stabilizer contraction on R eliminates locally-linear far terms at additive cost O(sqrt log N) (NORM-BASED)"]:::refereed
+  S40407["S40407 True Sign-Free Directional Closure (Theorem TDAC) - kills locally-linear obstruction of S37745 with sign-free and radius-only annulus law in delta_B (NORM-BASED)"]:::refereed
   S40408["S40408 junk-aware local closure and tight-regime dichotomy - bounded junk excess beats 6/5 up to 16/13 and 32/25 up to 84/65; staying at 6/5 or 32/25 forces K m^(-o(1)) high-junk-excess terms (NORM-BASED)"]:::deprecated
   S40409["S40409 global N-qubit annulus-forcing ceiling - sign-free Lemma P escapes S37853(a), but single-annulus forcing with threshold F(K) ≥ a K^lambda caps R5 descents on N qubits at O(N^(2/(1+lambda))) (O(N^(4/3)) for Lambda)"]:::deprecated
   S40410["S40410 Conj BJ(delta) - bounded junk excess at layer 2 - some optimal decomposition of W_a (x) W_m has at most |T|^(1 - delta) terms with block-A junk excess above max(a ceil(m/2)/(16 |T|) - 1, 0)"]:::open
@@ -2919,7 +2919,7 @@ graph LR
   S40600["S40600 junk-aware local closure and tight-regime dichotomy (corrects S40408) - bounded junk excess beats 6/5 up to 16/13 and 32/25 up to 84/65; staying below 16/13 or 84/65 forces Omega(m^6 / gamma^4) resp. Omega(m^4 gamma^2 / chi^4) high-junk-excess terms (NORM-BASED)"]:::proved
   S40601["S40601 BJ(delta) implies chi(D^n_2) ≥ n^(min(16/13, 6/(5 - delta)) - o(1)) and chi(D^n_3) ≥ n^(2/5 (2 + min(16/13, 6/(5 - delta))) - o(1)) with explicit ranges (corrects S40411) (NORM-BASED)"]:::proved
   S40602["S40602 multi-block sign-refined Lemma P (corrects S40402) - if pi_u^B - MST_delta(Y) ≥ J + 6 then a Pauli with two X-ones in some block fixes u and at least 1319/3367 of N minus u"]:::proved
-  S40603["S40603 random stabilizer contraction preserves block X-codimension up to O(sqrt log) via symplectic Lagrangian formula and Clifford 2-design (corrects S40405)"]:::proved
+  S40603["S40603 random stabilizer contraction preserves block X-codimension up to O(sqrt log) via symplectic Lagrangian formula and Clifford 2-design (corrects S40405)"]:::refereed
   S40604["S40604 global N-qubit annulus-forcing ceiling (corrects S40409) - sign-free Lemma P escapes S37853(a), but single-annulus forcing with threshold F(K) ≥ a K^lambda caps R5 descents on N qubits at O(N^(2/(1+lambda))) (O(N^(4/3)) for Lambda)"]:::proved
   S40640["S40640 Bent two-arm chain - sharp Gershgorin optimality for pairwise-overlap leaf tests on lambda_min and lambda* while tau ≤ s + 1"]:::refereed
   S40641["S40641 Compressed chain on F2^n - linearly independent phase list with no heavy Pauli (bucket ≤ 4n + 1) yet lambda_min ‹ 2^(-(s-1))"]:::refereed
@@ -2933,8 +2933,8 @@ graph LR
   S40649["S40649 reduction - FID_fs_gamma (S40648) implies both exact S0023 (superquadratic chi(T^n)) and QUP_gamma / AND_(2+eps) (S39404)"]:::refereed
   S40650["S40650 reduction - positive answer to S4580 (tau(V) ≤ 2^(O(s^c)), c ‹ 1/2) implies FID_fs_c (S40648)"]:::refereed
   S40680["S40680 robust shell-E_infinity lower bound - chi^(g)(W_a) ≥ (1/32) a^(2/5) g^(4/5) / (log2(2a))^(1/5) for all a, g ≥ 1 (NORM-BASED)"]:::refereed
-  S40681["S40681 product and bounded-Schmidt-rank W-towers beat 4/3 at layer 3 and approach m^2 at constant height (NORM-BASED)"]:::proved
-  S40682["S40682 E-AND_A implies P_0(m,m) ≥ m^(3A/(2A+1)) and superquadratic constant-height product W-tower; c_Q › 0 implies P_0(m,m) ≥ m^(3/2)/sqrt(log m)"]:::proved
+  S40681["S40681 product and bounded-Schmidt-rank W-towers beat 4/3 at layer 3 and approach m^2 at constant height (NORM-BASED)"]:::refereed
+  S40682["S40682 E-AND_A implies P_0(m,m) ≥ m^(3A/(2A+1)) and superquadratic constant-height product W-tower; c_Q › 0 implies P_0(m,m) ≥ m^(3/2)/sqrt(log m)"]:::refereed
   S40683["S40683 multi-block fat-kernel extraction for W_m^(x)J tensor Q reduces linear absorption to E_infinity(J(m-2) - tau_1) with J-independent codimension"]:::refereed
   S40684["S40684 multi-block linear absorption breaks m^2 up to (Jm)^2 / log(Jm) and uniform Dicke linear absorption up to n^2 / log n for all 1 ≤ k ≤ n - 1 (NORM-BASED)"]:::refereed
   S40685["S40685 coordinate-support and dense-junk local closure - sublinear average support beats 6/5 and 32/25 with no 16/13 cap; tight regime pins linear average support m^(1-5eps-o(1)) (NORM-BASED)"]:::deprecated
@@ -2945,17 +2945,17 @@ graph LR
   S40690["S40690 Conj SC(eta) - sublinear average block-A coordinate support at layer 2 - some optimal decomposition of W_a (x) W_m has mean |C(pi_A(V_w))| ≤ a^(1 - eta)"]:::deprecated
   S40691["S40691 SC(eta) implies chi(D^n_2) ≥ n^((6+eta)/5 - o(1)) and chi(D^n_3) ≥ n^((32+2eta)/25 - o(1)), strictly beating 6/5 and 32/25 with no 16/13 cap (NORM-BASED)"]:::deprecated
   S40720["S40720 half-set multi-block sign-refined Lemma P - if block X-projection of common sign group has dim at least J + 1 (e.g. pi_u^B - MST ≥ J + 1), a Hermitian Pauli with two X-ones in some block fixes at least ceil(|N|/2) elements of N"]:::refereed
-  S40721["S40721 global R-frame alignment and symmetric directional pseudometric d_B^(L0) - one random Lagrangian L0 on R preserves pi_w^B up to O(sqrt log K) for all K terms and induces a true pseudometric ≤ delta"]:::proved
-  S40722["S40722 Symmetric Multi-Block Directional Closure (Sym-TDAC) and Directional Prim (Theorem DCC) over M-equivalence classes in d_B^(L0) (NORM-BASED)"]:::proved
-  S40723["S40723 weighted-edge forest splitting and Weighted Directional Kruskal cluster theorem - certifies a single block-B Pauli fixing at least (P0 / (8 H (1 + h_q))) (|T0| / D_B) terms of T0 (NORM-BASED)"]:::proved
-  S40724["S40724 telescoping-cutoff closure and first-gap density law - a first gap Delta forces a closing prefix of size Delta^(2-o(1)) vanishing on Y with N and reaching pi_u^B - O(log K) (NORM-BASED)"]:::proved
+  S40721["S40721 global R-frame alignment and symmetric directional pseudometric d_B^(L0) - one random Lagrangian L0 on R preserves pi_w^B up to O(sqrt log K) for all K terms and induces a true pseudometric ≤ delta"]:::refereed
+  S40722["S40722 Symmetric Multi-Block Directional Closure (Sym-TDAC) and Directional Prim (Theorem DCC) over M-equivalence classes in d_B^(L0) (NORM-BASED)"]:::refereed
+  S40723["S40723 weighted-edge forest splitting and Weighted Directional Kruskal cluster theorem - certifies a single block-B Pauli fixing at least (P0 / (8 H (1 + h_q))) (|T0| / D_B) terms of T0 (NORM-BASED)"]:::refereed
+  S40724["S40724 telescoping-cutoff closure and first-gap density law - a first gap Delta forces a closing prefix of size Delta^(2-o(1)) vanishing on Y with N and reaching pi_u^B - O(log K) (NORM-BASED)"]:::refereed
   S40725["S40725 realizable stabilizer-Lagrangian disjoint-cycles barrier against dense forcing - K stabilizer states on N qubits satisfy all closure and telescoping-cutoff laws yet have min pairwise distance ≥ H0 and max MST≤N cluster size O(N/Lambda(K))"]:::deprecated
   S40726["S40726 geometric-bucketed thin-frame local closure - upgrades S40600 to m g^(1/4) for every nonzero Phi, raising bounded-junk-excess ceilings to 5/4 (layer 2) and 13/10 or 21/16 (layer 3) and extending unconditional pinning (NORM-BASED)"]:::proved
   S40727["S40727 directional-diversity rigidity and multi-block window shrinking - non-NORM-BASED D_B^avg › ell m / 4300 at all stalls (even above m^(2+eps)) and NORM-BASED D_B^* ≥ (ell m)^2 K^(-1/2-o(1)) lifting S40523 and S40447 to 4/(3 - 2 alpha) (partly NORM-BASED)"]:::proved
   S40728["S40728 BJ(delta) implies chi(D^n_2) ≥ n^(min(5/4, 6/(5 - delta)) - o(1)) and chi(D^n_3) ≥ n^(2/5 (2 + min(5/4, 6/(5 - delta))) - o(1)), and layerwise bounded junk excess at delta_j ≥ 3/(4^j - 1) implies chi(D^n_k) ≥ n^(4/3 - 1/3 4^(-(k-1)) - o(1)) (NORM-BASED)"]:::proved
   S40760["S40760 Exact 3-cluster symplectic elimination identity breaking the Sinha-Lovitz factor-2 barrier to 4^(1/3) = 2^(2/3) per state (corrected replacement for S40645)"]:::refereed
   S40761["S40761 Multi-cluster codimension barrier - symplectic limit m ≤ 2d on generic phase lists and sharp 2^(ceil(m/2)) ≥ (sqrt 2)^m elimination floor (corrected replacement for S40646)"]:::refereed
-  S40800["S40800 coordinate-support and dense-junk local closure (corrects S40685) - sublinear average support beats 6/5 and 32/25 with no 16/13 cap; tight regime pins linear average support m^(1-5eps-o(1)) (NORM-BASED)"]:::proved
+  S40800["S40800 coordinate-support and dense-junk local closure (corrects S40685) - sublinear average support beats 6/5 and 32/25 with no 16/13 cap; tight regime pins linear average support m^(1-5eps-o(1)) (NORM-BASED)"]:::refereed
   S40801["S40801 unconditional single-halving drop m^(4/15-o(1)) via support collapse, plus multi-move epoch ceiling and Z_S primal-dual barrier (corrects S40687) (NORM-BASED)"]:::proved
   S40802["S40802 calibration of BJ (corrects S40688) - optimal W_m terms have dim ≤ m^(1/2+o(1)), O(m log m) W_m has 4/5 high-junk terms, and S0319 has 1/9 terms with Delta=2 › 0 (violating S40410 for large j) but avg support ‹ 4 (NORM-BASED in (a))"]:::proved
   S40803["S40803 Conj SC(eta) (corrects S40690) - sublinear average block-A coordinate support at layer 2 for eta in (0, 1) - some optimal decomposition of W_a (x) W_m has mean |C(pi_A(V_w))| ≤ a^(1 - eta)"]:::open
@@ -2971,30 +2971,30 @@ graph LR
   S40886["S40886 Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND"]:::deprecated
   S40887["S40887 Constructive sub-exponential superspace healing for tau_stab(V) - unconditional n-independent 2^(O(s^(2/3) log s)) and n-dependent 2^(O(sqrt(s log s log n))), beating S4462"]:::refereed
   S40888["S40888 Conj FID_lin_gamma - every unit vector in the span of s full-support phases correlates at level 2^(-C s^gamma) (gamma ‹ 1/2) with some linear shift chi_d phi_j of one of the s generators"]:::open
-  S40889["S40889 reduction - FID_lin_gamma (S40888) implies both FID_fs_gamma (S40648, hence exact S0023 and S39404) and E-AND_A (S39784) with A = 1/gamma"]:::proved
+  S40889["S40889 reduction - FID_lin_gamma (S40888) implies both FID_fs_gamma (S40648, hence exact S0023 and S39404) and E-AND_A (S39784) with A = 1/gamma"]:::refereed
   S40920["S40920 unconditional mod-r vector-valued point-rank bounds - elementary linear, S37384 d^(4/3), and support-gap quadratic (NORM-BASED in b and c)"]:::refereed
   S40921["S40921 pure-R twist-free frame averaging, full-support-preserving Schmidt expansion, and low-Schmidt-rank middle-shell point-rank bound (NORM-BASED in d)"]:::refereed
-  S40922["S40922 average-Schmidt-rank shell-E_infinity lower bound for W_a tensor Phi with exponent -3/5 on average Schmidt rank (NORM-BASED)"]:::proved
+  S40922["S40922 average-Schmidt-rank shell-E_infinity lower bound for W_a tensor Phi with exponent -3/5 on average Schmidt rank (NORM-BASED)"]:::refereed
   S40923["S40923 multi-block robust shell-E_infinity lower bound for chi^(g)(W_m^(x)J) and average-Schmidt-rank W_m^(x)J tensor Phi (NORM-BASED)"]:::refereed
   S40924["S40924 multi-block shell-E_infinity shatters m^2 for single-cut W-towers up to m^(8/3) and product W-towers up to m^(4-delta) (NORM-BASED in a and b)"]:::deprecated
   S40925["S40925 continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC"]:::deprecated
   S40926["S40926 Conj MVPR(alpha) - mod-r vector-valued point-rank above 4/3 for arbitrarily entangled stabilizer decompositions"]:::open
-  S40927["S40927 MVPR(alpha) transfers shell-E_infinity to general entangled W-towers and Dicke states, beating 32/25 and 4/3 up to n^alpha (NORM-BASED in c)"]:::proved
+  S40927["S40927 MVPR(alpha) transfers shell-E_infinity to general entangled W-towers and Dicke states, beating 32/25 and 4/3 up to n^alpha (NORM-BASED in c)"]:::refereed
   S40960["S40960 staircase dense-junk barrier - near-optimal linearly independent decompositions of W_m and W_a (x) W_b (x) Phi_0 violate constant-floor BJ, SC(eta), and sparse-cover dense-junk with no log blowup (partly NORM-BASED in (c))"]:::deprecated
   S40961["S40961 information-set cleanup lemma, multi-sub-epoch scaling barrier closing S40801(b.1), and sharpened unconditional single-Pauli drop m^(3/10) at small-drop stages (partly NORM-BASED)"]:::deprecated
   S40962["S40962 zero-intersection directional diversity, exact Kruskal-covering identity, and non-NORM-BASED average-component rigidity at all ranks K (strengthens S40727(a) and fixes product calibration)"]:::deprecated
   S40963["S40963 fixed-layer directional multiplicity and connectivity dichotomy - non-NORM-BASED (mg)^(2/3) and (mg)^(1/(2-alpha)) gluing continuously at alpha = 1/2 to NORM-BASED (m^2 g)^(2/(5-alpha)) via Kruskal"]:::deprecated
-  S40964["S40964 exact MST-class ceiling at n0^2/4 even at Lambda(K) = 1 and exponential separation from common-Pauli codimension (closes S40524 Scope Note (i), non-NORM-BASED)"]:::proved
+  S40964["S40964 exact MST-class ceiling at n0^2/4 even at Lambda(K) = 1 and exponential separation from common-Pauli codimension (closes S40524 Scope Note (i), non-NORM-BASED)"]:::refereed
   S41000["S41000 Universal non-code multi-cluster elimination barrier - Frobenius-extent law and sqrt(2) per-cluster floor for arbitrary bounded-extent A and stabilizer-preserving or rank-bounded M_alpha (corrected replacement for S40881)"]:::deprecated
-  S41001["S41001 Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886)"]:::proved
+  S41001["S41001 Gram-matrix barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrected replacement for S40886)"]:::deprecated
   S41040["S41040 staircase dense-junk barrier (corrects S40960) - near-optimal linearly independent decompositions of W_m and W_a (x) W_b (x) Phi_0 violate constant-floor BJ, SC(eta), and sparse-cover dense-junk with no log blowup (partly NORM-BASED in (c))"]:::proved
   S41041["S41041 information-set cleanup lemma, multi-sub-epoch scaling barrier closing S40801(b.1), and sharpened unconditional single-Pauli drop m^(3/10) at small-drop stages (corrects S40961, partly NORM-BASED)"]:::proved
   S41042["S41042 zero-intersection directional diversity, exact Kruskal-covering identity, and non-NORM-BASED average-component rigidity at all ranks K (corrects S40962(c) product-grid hypothesis)"]:::proved
   S41043["S41043 fixed-layer directional multiplicity and connectivity dichotomy (corrects S40963) - non-NORM-BASED (mg)^(2/3) and (mg)^(1/(2-alpha)) gluing continuously at alpha = 1/2 to NORM-BASED (m^2 g)^(2/(5-alpha)) via Kruskal"]:::proved
   S41080["S41080 multi-block shell-E_infinity shatters m^2 for single-cut W-towers up to m^(8/3) and product W-towers up to m^(4-delta) (corrects S40924; NORM-BASED in a and b)"]:::proved
-  S41081["S41081 continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC (corrects S40925)"]:::proved
+  S41081["S41081 continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of S40689 for SC (corrects S40925)"]:::deprecated
   S41082["S41082 single-cut W-tower breaks m^3 up to m^(28/9 - o(1)) by combining S40447 with multi-block average-Schmidt-rank shell-E_infinity S40923 (NORM-BASED)"]:::proved
-  S41120["S41120 Subspace-Shrinking Closure (Theorem SSC) and Top-Down Telescoping Codimension Law (TSSC) for arbitrary subgroups H ≤ L_u via CNOT face reduction and Block-Directional Lemma Q (NORM-BASED in (a)-(b), pure algebra in (c))"]:::proved
+  S41120["S41120 Subspace-Shrinking Closure (Theorem SSC) and Top-Down Telescoping Codimension Law (TSSC) for arbitrary subgroups H ≤ L_u via CNOT face reduction and Block-Directional Lemma Q (NORM-BASED in (a)-(b), pure algebra in (c))"]:::refereed
   S41121["S41121 Greedy Subspace-Shrinking Clusters (Theorem GSSC) eliminating Prim ln k loss and bypassing MST ceilings, plus sharpened exact-optimality dimension caps at layer 1 and general products (NORM-BASED except (b.2) at G_a = 0)"]:::deprecated
   S41122["S41122 realizable non-MST common-Pauli and unit-step (Lambda = 1) disjoint-cycles barrier (strengthens S40840, closes non-MST closure hope of S40964(b), non-NORM-BASED)"]:::proved
   S41123["S41123 non-NORM-BASED common-Pauli covering rigidity and zero-intersection distance bound (exponentially dominates S41042 and S41043(a) on S40964(b)-type families at all ranks K)"]:::proved
@@ -3002,9 +3002,9 @@ graph LR
   S41125["S41125 exact-optimal chain barrier refuting universal SC(eta) on W_m and W_a (x) W_m, exact-size m^2/4 saturation of BJ^(4), and odd-parity canonicalization (non-NORM-BASED)"]:::proved
   S41160["S41160 Dimension-free elementary superspace healing tau_stab(V) ≤ 2^((2 sqrt(2) + o(1)) sqrt(s) log2 s) and exact qubit reduction to 2(s-1) log2(2s) qubits"]:::refereed
   S41161["S41161 Exact-orthonormal superspace ceiling dim_perp(span(|0^n›, |+^n›)) in [n, n+1], stabilizer-code complement covering floor k, and healing barriers for S40887 and S4580"]:::refereed
-  S41162["S41162 Projected Fidelity-Extent-SDP duality, exponential separation between projected SDP (FID) and full SDP (EXT) at dim V = 1, and qubit reduction for EXT, FID_fs, and FID_lin"]:::proved
-  S41163["S41163 Pauli-energy support geometry, image-span fidelity bound, and self-dual LP, Kerdock span-average, and S4541 coefficient-weighted barriers"]:::proved
-  S41164["S41164 Explicit polynomial separations between F_lin(Phi; f) and F_fs(f) - s^(-log_3 4) on F2^(2t) and quadratic s^(-2) on F2^(6t) from S4532"]:::proved
+  S41162["S41162 Projected Fidelity-Extent-SDP duality, exponential separation between projected SDP (FID) and full SDP (EXT) at dim V = 1, and qubit reduction for EXT, FID_fs, and FID_lin"]:::refereed
+  S41163["S41163 Pauli-energy support geometry, image-span fidelity bound, and self-dual LP, Kerdock span-average, and S4541 coefficient-weighted barriers"]:::refereed
+  S41164["S41164 Explicit polynomial separations between F_lin(Phi; f) and F_fs(f) - s^(-log_3 4) on F2^(2t) and quadratic s^(-2) on F2^(6t) from S4532"]:::refereed
   S41165["S41165 Stabilizer Renyi-2 / Gowers-U3 functional Psi_2(|f›) - exact 4-copy Bell projector formula, 3-fold self-dual convolution law, single-Pauli splitting monotonicity, and unconditional rank bound"]:::refereed
   S41166["S41166 Conj SRE_gamma - every unit vector of stabilizer rank at most s obeys the degree-4 Bell-projector / Gowers-U3 bound Psi_2(|f›) ≥ 2^(-C s^gamma) for some gamma ‹ 1/2"]:::open
   S41167["S41167 reduction - SRE_gamma (S41166) implies exact S0023 (chi(T^n) ≥ (n log2(4/3) / C)^(1/gamma))"]:::refereed
@@ -3022,7 +3022,7 @@ graph LR
   S41241["S41241 spread and box calibration of S41043 and near-optimal zero-junk spread barrier against directional multiplicity (corrects S41124 proof of 2-term exchange rigidity and statement quantifiers; pure algebra in (a)-(c), NORM-BASED via S37385 in (d))"]:::proved
   S41280["S41280 Stabilizer-code coset-splitting monotonicity for Psi_2 and exact O(s log s) qubit reduction for SRE_gamma (S41166)"]:::refereed
   S41320["S41320 unconditional general-entangled lower bound for intermediate-layer pure Dicke states breaking N^(4/3) and S2442 up to N^(3/2) sqrt(log N) (NORM-BASED)"]:::proved
-  S41321["S41321 exact stabilizer-code capture of W_m, left-move chi_delta-destruction barrier, Z-projection wall, and S39060 MVPR_delta calibration (corrects S41204; NORM-BASED in d)"]:::proved
+  S41321["S41321 exact stabilizer-code capture of W_m, left-move chi_delta-destruction barrier, Z-projection wall, and S39060 MVPR_delta calibration (corrects S41204; NORM-BASED in d)"]:::deprecated
   S41322["S41322 Fourier-sparse quadratic-phase point-rank reduction, exact Z_4 Fourier sparsity 2^(rank M_Q), sharp M=2 bound 4s^3 + s › 2^w, and general-M merging bound (corrects S41206)"]:::proved
   S41360["S41360 higher-field F_q-spread decompositions at exact size m^2/4 and m^3/8 refuting universal bounded-distance connectivity kappa_5 ≤ o(m^2) and common-Pauli covering C_bar_cp(.; 7) ≤ o(m^2) (non-NORM-BASED)"]:::deprecated
   S41361["S41361 subspace-packed staircase and bridging-free tower near-optimal barriers against non-exact proofs of S41043(a.3) and S41123(b.4), plus S41122 closure-axiom ceiling on C_cp and kappa (partly NORM-BASED in (c))"]:::proved
@@ -3036,31 +3036,31 @@ graph LR
   S41404["S41404 Exact closed-form Psi_q(W_m) and Psi_q(D^n_k), Bell-basis multinomial formula and exponential rate R(p) of Psi_2(D^n_{pn}), magic-angle identity R(sin^2(pi/8)) = log2(3/4), and middle-layer Theta(m^-2) scaling"]:::refereed
   S41405["S41405 Dicke-state and W-tower consequences of SRE_gamma (S41166) - superquadratic chi(D^n_k) = Omega(n^(1/gamma)) across all linear layers including k = floor(n/2), exact (n,k) thresholds beating n^(4/3) and n^2, and unconditional Omega(n^2/log n) bounds"]:::deprecated
   S41440["S41440 Exact stabilizer-code capture laws for W-towers, pure Dicke states, and T^(x)n, plus sharpened multi-code hull capture of W_m"]:::deprecated
-  S41441["S41441 Pauli-projector stabilizer-code pullback lemma and perturbed code-capture split decomposition engine (NORM-BASED)"]:::proved
-  S41442["S41442 Code-capture quadratic MVPR(2) strictly beyond r = d/log d and entangled R-span collapse barrier (NORM-BASED in a-b)"]:::proved
-  S41443["S41443 Unconditional constant-delta approximate and exact pure-Dicke breakthrough chi_delta(D^N_k) ≥ c N k_* log(2N/k_*)/log(2N) via Gilbert-Varshamov Shell-E_infinity (NORM-BASED)"]:::proved
-  S41444["S41444 Unconditional constant-delta approximate and exact uniform W-tower breakthrough shattering N^(4/3) up to Omega(N^(3/2)) = Omega(m^3) (NORM-BASED)"]:::proved
+  S41441["S41441 Pauli-projector stabilizer-code pullback lemma and perturbed code-capture split decomposition engine (NORM-BASED)"]:::refereed
+  S41442["S41442 Code-capture quadratic MVPR(2) strictly beyond r = d/log d and entangled R-span collapse barrier (NORM-BASED in a-b)"]:::refereed
+  S41443["S41443 Unconditional constant-delta approximate and exact pure-Dicke breakthrough chi_delta(D^N_k) ≥ c N k_* log(2N/k_*)/log(2N) via Gilbert-Varshamov Shell-E_infinity (NORM-BASED)"]:::refereed
+  S41444["S41444 Unconditional constant-delta approximate and exact uniform W-tower breakthrough shattering N^(4/3) up to Omega(N^(3/2)) = Omega(m^3) (NORM-BASED)"]:::refereed
   S41445["S41445 Simultaneous totally-isotropic subspace lower bound for non-NORM-BASED FSQP and low-Schmidt MVPR"]:::proved
   S41446["S41446 Bent M=2 FSQP uncertainty bound, explicit w=6 s=8 witness refuting M ≥ E(w_eff), and partial-Fourier and additive-energy walls"]:::proved
-  S41447["S41447 Tensor monotonicity of chi_delta and constant-delta approximate stabilizer rank upgrade for W_m^(x)J tensor Phi (NORM-BASED in b)"]:::proved
-  S41480["S41480 Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 ≥ xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403)"]:::proved
+  S41447["S41447 Tensor monotonicity of chi_delta and constant-delta approximate stabilizer rank upgrade for W_m^(x)J tensor Phi (NORM-BASED in b)"]:::refereed
+  S41480["S41480 Tight calibrations of Psi_2^min(s) (s^-3 Kerdock multiplexer and s^-3.400 destructive-interference tensor power), refutation of Psi_2 ≥ xi^-3, and massive-cancellation dichotomy for SRE_gamma (corrects S41403)"]:::refereed
   S41481["S41481 Dicke-state and W-tower consequences of SRE_gamma (S41166) - superquadratic chi(D^n_k) = Omega(n^(1/gamma)) across all linear layers including k = floor(n/2), exact (n,k) thresholds, and unconditional Omega(n^2/log n) bounds (corrects S41405)"]:::proved
   S41520["S41520 higher-field F_q-spread decompositions at exact size m^2/4 and m^3/8 refuting universal bounded-distance connectivity kappa_5 ≤ o(m^2) and common-Pauli covering C_bar_cp(.; 7) ≤ o(m^2) (corrects S41360 proof of D_A^* upper bound; non-NORM-BASED)"]:::proved
   S41521["S41521 layer-1 exact-optimality X-intersection-one and Z_4 flat-vanishing rigidity, W_8 dimension ceiling ≤ 5, pure-junk Delta = 4 on W_{16r}, and exact-size m^2/4 amplification (corrects S41363(a.3) pure-Z hypothesis, (b) d=5 s=4 proof, and (d) zero-vector hypothesis; non-NORM-BASED)"]:::proved
-  S41560["S41560 Exact stabilizer-code capture laws for W-towers, pure Dicke states, and T^(x)n, plus sharpened multi-code hull capture of W_m (corrects S41440)"]:::proved
+  S41560["S41560 Exact stabilizer-code capture laws for W-towers, pure Dicke states, and T^(x)n, plus sharpened multi-code hull capture of W_m (corrects S41440)"]:::deprecated
   S41561["S41561 spectral points on a party set, spectral distance d_phi, the tensors E_ab and G, the spaces V_j, asymptotic rank"]:::refereed
-  S41562["S41562 OAI26 Euclidean prices, planar case - a spectral point whose spectral distances are the Euclidean distances divided by the half-perimeter of the hull"]:::proved
+  S41562["S41562 OAI26 Euclidean prices, planar case - a spectral point whose spectral distances are the Euclidean distances divided by the half-perimeter of the hull"]:::refereed
   S41563["S41563 OAI26 exact extension - a spectral point extends by one party whose weighted distances to the old parties equal the best exponent of the point on weighted formats"]:::refereed
   S41564["S41564 OAI26 midpoint uniqueness - two parties that are both spectral midpoints of a and b are at spectral distance zero"]:::refereed
-  S41565["S41565 strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j"]:::proved
+  S41565["S41565 strict-gap spectral point (Liu-Zhou Claim 1) - EPR pairs cost at most 2^(2/3) and some tensor of format 2^j x 2^j x 2^j has value above 2^j"]:::refereed
   S41566["S41566 reduction - the three OAI26 statements (S41562, S41563, S41564) imply the strict-gap spectral point S41565 (equilateral triangle with the midpoint of a side)"]:::refereed
   S41567["S41567 tripartite stabilizer normal form (Bravyi-Fattal-Gottesman) - local Cliffords bring a three-register stabilizer state to EPR pairs, GHZ states and local qubits"]:::refereed
   S41568["S41568 spectral rank bound - if EPR pairs cost at most 2^(2/3) then phi(s) ≤ 2^(n/3) on stabilizer states and chi(psi) ≥ 2^(-n/3) phi(psi)"]:::refereed
   S41569["S41569 reduction - the strict-gap spectral point S41565 implies c_T › 0, with c_T ≥ log2(2^(-j) phi(Psi)) / (4 (2^(3j) - 1)) (Liu-Zhou Theorem 1, transfer through S0307)"]:::refereed
-  S41570["S41570 Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T › 0"]:::proved
+  S41570["S41570 Exponential exact stabilizer rank of T powers (Liu-Zhou), c_T › 0"]:::refereed
   S41571["S41571 reduction - c_T › 0 (S41570) implies the exact form of the goal S0023"]:::refereed
-  S41572["S41572 spectral points are at most the three-party asymptotic rank - the bound S41568 needs asymptotic rank above 2^(n/3), and S41565 gives a d x d x d tensor of asymptotic rank above d"]:::proved
-  S41573["S41573 the spectral rank bound S41568 is vacuous on symmetric states - tripartite rank at most (n/3+1)^2 and binom(k+2,2) for D^n_k, so the bound is below 1 for n ≥ 18"]:::proved
+  S41572["S41572 spectral points are at most the three-party asymptotic rank - the bound S41568 needs asymptotic rank above 2^(n/3), and S41565 gives a d x d x d tensor of asymptotic rank above d"]:::refereed
+  S41573["S41573 the spectral rank bound S41568 is vacuous on symmetric states - tripartite rank at most (n/3+1)^2 and binom(k+2,2) for D^n_k, so the bound is below 1 for n ≥ 18"]:::refereed
   S41574["S41574 chi(D^n_k) ≥ chi(D^(2m)_m) ≥ chi(T^m)/(m+1) ≥ 2^(c_T m)/(m+1) with m = min(k, n-k) - what c_T › 0 gives at every Dicke layer"]:::refereed
   S41575["S41575 Conj RG - robust strict gap - a spectral point with EPR values at most 2^(2/3) that stays above (2^j rho)^N on a delta-ball around Psi^N"]:::open
   S41576["S41576 reduction - RG (S41575) implies chi_delta(Psi^N) ≥ rho^N and chi_(delta/2)(T^m) ≥ rho^N for m ≥ tau_(delta/2)(Psi^N), hence both forms of S0023"]:::refereed
@@ -3093,29 +3093,29 @@ graph LR
   S41671["S41671 approximate rank of T^m at constant error is the capture-normalised rank - (1 - delta^2) rho_m ≤ chi_delta(T^m) ≤ 2 delta^(-2) rho_m with rho_m = min over stabilizer spans of dim W / cap_W, and rho is submultiplicative"]:::refereed
   S41673["S41673 Question SA_T - is cap_W(T^n) ≤ F^n dim W for every stabilizer span W (subadditive capture, sparsification optimal)"]:::open
   S41800["S41800 Superquadratic stabilizer rank of T powers at fixed error"]:::open
-  S41801["S41801 Compatible Euclidean tensor prices in the plane, with wire costs and scaling"]:::proved
-  S41802["S41802 A sparse price sum for partial swaps lower-bounds every character projector"]:::proved
+  S41801["S41801 Compatible Euclidean tensor prices in the plane, with wire costs and scaling"]:::refereed
+  S41802["S41802 A sparse price sum for partial swaps lower-bounds every character projector"]:::refereed
   S41803["S41803 Random outer linear codes suppress the total weight of competing partial swaps"]:::refereed
   S41804["S41804 Preparing a partial-swap character sector from m(2K+L) T states"]:::refereed
   S41805["S41805 Compressing Bell labels with at most 2k+1 linear hashes"]:::refereed
-  S41806["S41806 Tripartite stabilizer cap and transport to the partial-swap rectangle"]:::proved
-  S41807["S41807 Exact T-rank exponent from the weighted enumerator of a divisible code"]:::proved
+  S41806["S41806 Tripartite stabilizer cap and transport to the partial-swap rectangle"]:::refereed
+  S41807["S41807 Exact T-rank exponent from the weighted enumerator of a divisible code"]:::refereed
   S41808["S41808 A weighted RM(2,7) block on 225 pairs certifies more than 13109/500 bits"]:::refereed
-  S41809["S41809 Partial swaps give exact T-rank exponent at least 312059745/23309949007"]:::proved
+  S41809["S41809 Partial swaps give exact T-rank exponent at least 312059745/23309949007"]:::refereed
   S41810["S41810 Improve the explicit lower bound on the exact T-rank exponent to 0.014"]:::open
   S41811["S41811 A sub-square-root rank-extent bound implies superquadratic fixed-error T rank"]:::refereed
   S41812["S41812 Sharp span capture would give an exact exponent of at least 0.2284"]:::refereed
-  S41813["S41813 Mod-2 self-triorthogonal lift of the partial-swap rate formula"]:::proved
-  S41814["S41814 Joint punctured-glue codes, 1D saddle-point bound, and p=9 single-orbit exclusion"]:::proved
-  S41815["S41815 Pure triply-even punctured-glue gives exact T-rank exponent at least 394969618368/29389606063177"]:::proved
-  S41816["S41816 Mod-2 triorthogonal p=9 punctured-glue gives exact T-rank exponent at least 145521018466/10809760770219"]:::proved
-  S41817["S41817 Ceilings for RM(2,7) punctured-glue (‹ 0.0135 oracle) and RM(2,8) odd-multiplicity compression (‹ 0.013446)"]:::proved
-  S41818["S41818 Direct CCZ partial-swap gives c_CCZ ≥ 720/19121, c_CS ≥ 360/19121, and universal c_psi ≥ 120/19121"]:::proved
+  S41813["S41813 Mod-2 self-triorthogonal lift of the partial-swap rate formula"]:::refereed
+  S41814["S41814 Joint punctured-glue codes, 1D saddle-point bound, and p=9 single-orbit exclusion"]:::refereed
+  S41815["S41815 Pure triply-even punctured-glue gives exact T-rank exponent at least 394969618368/29389606063177"]:::refereed
+  S41816["S41816 Mod-2 triorthogonal p=9 punctured-glue gives exact T-rank exponent at least 145521018466/10809760770219"]:::refereed
+  S41817["S41817 Ceilings for RM(2,7) punctured-glue (‹ 0.0135 oracle) and RM(2,8) odd-multiplicity compression (‹ 0.013446)"]:::refereed
+  S41818["S41818 Direct CCZ partial-swap gives c_CCZ ≥ 720/19121, c_CS ≥ 360/19121, and universal c_psi ≥ 120/19121"]:::refereed
   S41819["S41819 Subadditive capture SA_T holds for all 2-dimensional stabilizer spans (all n) and all spans at n ≤ 6"]:::refereed
-  S41820["S41820 Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T"]:::proved
-  S41821["S41821 Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state"]:::proved
-  S41822["S41822 Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T ≥ 0.00574596"]:::proved
-  S41823["S41823 General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse"]:::proved
+  S41820["S41820 Catalysis-immunity of the binary partial-swap wall and magic-seed conversion barriers for c_T"]:::refereed
+  S41821["S41821 Ramond zero-mode collapsed crossing and pure-unitary Clifford reduction to a single binary Dicke state"]:::refereed
+  S41822["S41822 Exponential exact stabilizer rank of explicit binary Dicke states and non-partial-swap c_T ≥ 0.00574596"]:::refereed
+  S41823["S41823 General-R logarithmic Ramond Hankel-Cholesky tower to 1/4 and universal multi-way C-splitting collapse"]:::refereed
   S42000["S42000 robust flattening bound - operators with orthonormal images of psi and rank at most C on stabilizer states give chi_delta(psi) ≥ (1 - delta^2) D / C (NORM-BASED)"]:::refereed
   S42001["S42001 barrier - a flattening by Hilbert-Schmidt orthogonal unitaries (Paulis included) has rank at least D(N+1)/(N+D) on some stabilizer state, so it certifies at most stabilizer rank 2 (NORM-BASED)"]:::refereed
   S42002["S42002 barrier for linear rank methods - every linear map from n-qubit vectors to matrices has rank at least (1 + 1/N) R/2 on some stabilizer state, R its largest rank, so no flattening certifies stabilizer rank 3 (NORM-BASED)"]:::refereed
@@ -3124,13 +3124,38 @@ graph LR
   S42005["S42005 Q - is the ratio R_2 / C_2 of a bilinear rank method bounded - largest rank of Phi(psi x psi) against largest rank on products of two stabilizer states"]:::deprecated
   S42006["S42006 barrier for degree-k rank methods - a k-linear map to matrices has rank at least ((N+1)/(2N))^k B_k on some product of k stabilizer states, B_k its largest rank on product vectors; so R_k ‹ 2^k C_k and the count chi^k ≥ R_k / C_k certifies at most rank 2"]:::refereed
   S42007["S42007 Q - can a symmetric degree-k rank method certify stabilizer rank 3 - is R_k / C_k^sym ever above k + 1 for a linear map on Sym^k"]:::open
-  S42040["S42040 code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)"]:::refereed
+  S42040["S42040 code capture - a stabilizer code of dimension 2^D captures at most F^(n-D) of T^n (sharp)"]:::deprecated
   S42041["S42041 SA_T holds for every stabilizer span of dimension at least xi^D, 2^D the dimension of its smallest stabilizer code"]:::refereed
   S42042["S42042 SA_T for 3-dimensional stabilizer spans with a distance-1 pair or a common code of dimension at most 64"]:::refereed
+  S42043["S42043 SA_T for spans of product stabilizer states whose letters at each qubit form a singleton, the top pair, the bottom pair or an orthogonal pair"]:::refereed
+  S42044["S42044 barrier - one-qubit sector certificates exist only for five letter pairs, and SA fails for product dictionaries of non-stabilizer letters of fidelity F, so a proof of SA_T must use stabilizer phases"]:::refereed
+  S42045["S42045 block partition certificates give SA_T for block-product spans, including spans with Bell-pair blocks"]:::refereed
+  S42046["S42046 barrier - no two-qubit stabilizer letter can join the four top letters in a block partition certificate"]:::refereed
+  S42047["S42047 Vandermonde reduction - cheap power states (|0›+lambda|1›)^l for enough lambda give lower bounds on c_T through the ball-cover theorem"]:::refereed
+  S42048["S42048 amortised T-rate of (|0›+lambda|1›)^l is at least max(1, log2 H(lambda)) for non-stabilizer lambda, via Weil height and stabilizer nullity"]:::deprecated
+  S42049["S42049 barrier - the symmetric Vandermonde route cannot prove c_T ≥ 0.01736, and at 0.014 it needs at least 457 values lambda in Q(zeta_8) of T-rate strictly between 1 and 1.6415"]:::refereed
+  S42050["S42050 Q RATES - are there enough lambda in Q(zeta_8) whose power states (|0›+lambda|1›)^l have amortised exact T-rate below 1.6415"]:::open
+  S42051["S42051 Q RATES (S42050) implies c_T ≥ 0.014"]:::refereed
+  S42052["S42052 amortised T-rate of (|0›+lambda|1›)^l is at least max(1, log2 H(lambda)) for non-stabilizer lambda, H the Weil height over all places (corrected)"]:::refereed
+  S42053["S42053 two copies of (|0›+lambda|1›) need at least four T states for every lambda outside the 5 stabilizer and 12 T-type values; single-copy census for up to three T states"]:::refereed
   S42080["S42080 Conj WTE - square-root rate at exponentially small error - chi_(2^(-Ak))(T^k) ≥ 2^(C sqrt k) with C › 2 sqrt(2 A log2 15)"]:::open
   S42081["S42081 reduction - a square-root rate kappa at error 2^(-Ak) gives chi_delta(T^n) ≥ n^gamma for every gamma ‹ kappa / sqrt(2 A log2 15), so WTE (S42080) implies S41800"]:::refereed
   S42082["S42082 converse dictionary - chi_delta(T^n) ≤ n^beta for large n gives chi_(2^(-Ak))(T^k) ≤ 2^(kappa sqrt k) for every kappa › beta sqrt(2 A log2 15)"]:::refereed
   S42083["S42083 reduction - TE (S41583) implies WTE (S42080) with A = B"]:::refereed
+  S42084["S42084 Q DENSE - can states supported in the Hamming ball and exponentially dense in each layer be made from tau K T states with 0.02298134 - eps › 0.014 tau"]:::open
+  S42085["S42085 Dense ball-supported synthesis (Q DENSE) implies c_T ≥ (0.02298134 - eps)/tau › 0.014"]:::refereed
+  S42086["S42086 Q AND - is a dense subset of the Hamming ball accepted by a nondeterministic XOR-AND circuit with fewer than 0.4104 K AND gates"]:::open
+  S42087["S42087 Q AND implies Q DENSE with tau = 4a - a nondeterministic XOR-AND circuit with m product gates gives its accepted set as a support from 4m T states"]:::refereed
+  S42088["S42088 counting bound - a nondeterministic XOR-AND circuit with m product gates accepting a subset of B(K,r) accepts at most 3^m 2^r points, so Q AND needs a ≥ 0.3276 (window 0.3276 to 0.4104 open)"]:::refereed
+  S42089["S42089 stabilizer nullity - one postselected stabilizer circuit on n copies of T whose output is supported in B(K,t_K) and fills the top layer up to 2^(-eps K) needs n ≥ (0.80264 - 3.1528 eps) K; same for sums of 2^(o(K)) ball-supported outputs"]:::refereed
+  S42090["S42090 rank bound - a nondeterministic XOR-AND circuit with m products and c checks accepting a layer-dense subset of B(K,t) has 2m + c ≥ K - t - O(eps K), so Q CHECK and Q AND need eps ‹ 0.000557 (window 0.022474 to 0.022981)"]:::deprecated
+  S42091["S42091 rank bound (corrected constants) - a nondeterministic XOR-AND circuit with m products and c checks accepting a layer-dense subset of B(K,t) has 2m + c ≥ K - t - O(eps K), so Q CHECK and Q AND need eps ‹ 0.00055655 (cost window about 0.02247 to 0.02298)"]:::refereed
+  S42092["S42092 affine cost of small T gadgets - the support of any postselected-Clifford image of k ≤ 5 T states can be made affine at any of its points by at most floor(k/2) affine conditions (exact maxima 0, 1, 1, 2, 2)"]:::refereed
+  S42093["S42093 rank bound for gadget circuits - circuits of products and constraints by images of at most five T states that accept a layer-dense subset of B(K,t) use at least 2(K - t) - O(eps K) T states, so in that model S42084 needs eps ‹ 0.00055655"]:::refereed
+  S42094["S42094 Conj HALF - the support of every postselected-Clifford image of k T states contains, through each of its points, an affine subspace of codimension at most floor(k/2) in its affine hull"]:::open
+  S42095["S42095 HALF for k ≤ 6 - the support of any postselected-Clifford image of k ≤ 6 T states contains through each point an affine subspace of codimension at most floor(k/2) in its hull, and floor(k/2) is attained (c* = 0, 1, 1, 2, 2, 3)"]:::refereed
+  S42096["S42096 HALF implies the T-count of every ball-supported synthesis is at least 2(K - t) - O(eps K), so under HALF the ball-supported route of S42084 needs eps ‹ 0.00055655 and tau in (1.6017, 1.6416)"]:::stated
+  S42097["S42097 HALF for k = 7 - the support of any postselected-Clifford image of seven T states contains through each point an affine subspace of codimension at most 3 in its hull, and 3 is attained, so c*(7) = 3"]:::refereed
   S42120["S42120 Q - is the optimal rank-extent function polynomial, S_opt(k) ≤ A k^C"]:::open
   S42121["S42121 reduction - polynomial rank-extent (S42120) gives EXT_gamma for every gamma and chi_delta(T^n) ≥ ((1-delta^2)/A)^(1/C) (4-2 sqrt 2)^(n/C)"]:::refereed
   S42122["S42122 Conj - rank-extent of degree 16, xi(v) ≤ A k^16 ||v||^2 whenever chi(v) ≤ k"]:::open
@@ -3140,12 +3165,19 @@ graph LR
   S42126["S42126 reduction - MESO (S42125) with exponent eps implies EXT_gamma (S39565) for every gamma › (1-eps)/(2-eps)"]:::refereed
   S42127["S42127 reduction - EXT_gamma (S39565) implies MESO (S42125) with eps = (1 - 2 gamma)/(1 - gamma)"]:::refereed
   S42128["S42128 Universal non-code multi-cluster elimination barrier with explicit m = 4 floors - Frobenius-extent law, 2^(d_*) floor for stabilizer-preserving or rank-bounded M_alpha, and cost ≥ 8(1-delta)^2/(1+2^(3-n)) resp. 4(1-delta)^2/(1+2^(2-n)) (corrects S41000)"]:::refereed
+  S42129["S42129 Inside-span witness barrier, exact Pauli-energy equivalence for FID_fs_gamma, and linear-shift fidelity F_lin linked to E-AND (corrects the last sentence of clause 1 of S41001)"]:::refereed
+  S42130["S42130 exact stabilizer-code capture of W_m, left-move chi_delta-destruction (no bounded-cost removal of a stabilizer summand), Z-projection wall, and S39060 MVPR_delta calibration (corrects the second sentence of (b) of S41321; NORM-BASED in d)"]:::refereed
+  S42131["S42131 continuous-norm barrier, small-dim orthogonality and R^3 code-merging obstruction for mod-r point-rank, and non-implication of the consecutive-gap law of S40689 for SC (corrects the last sentence of S41081)"]:::refereed
+  S42132["S42132 Conj FLR - unit vectors of stabilizer rank at most n^(2+eps) on n qubits have stabilizer fidelity at least 2^(-c n) with c ‹ log2(1/cos^2(pi/8))"]:::open
+  S42133["S42133 reduction - Conjecture DD' (S42205) implies Conjecture FLR (S42132), so DD' needs vectors of rank n^(2+eps) to keep stabilizer fidelity 2^(-c n) with c ‹ theta"]:::refereed
+  S42134["S42134 low-rank test vectors bound the fat-point frame gap - lambda_(k,d) ≤ sum_s Pr[Bin(k, |‹s|phi›|^2) ≥ d+1] ≤ binom(k,d+1) (|S_n|/2^n) F(phi)^d whenever chi(phi) ≤ (k-1)/d"]:::refereed
+  S42135["S42135 reduction - Conjecture EXT_gamma (S39565) implies Conjecture FLR (S42132), via F(phi) ≥ 1/xi(phi)"]:::refereed
   S42160["S42160 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298K)"]:::deprecated
   S42161["S42161 Can a Hamming-ball cover state on K qubits be prepared from fewer than 1.6415K T states"]:::open
   S42162["S42162 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014"]:::deprecated
-  S42163["S42163 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)"]:::proved
-  S42164["S42164 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014 (corrected constant)"]:::proved
-  S42165["S42165 OAI26 Theorem 1.2 over C - spectral flats of every finite dimension exist (the unrefereed input of the Euclidean prices)"]:::proved
+  S42163["S42163 Any state covering a Hamming ball of radius 0.197K with support at most 2^(0.7166K) has stabilizer rank 2^(0.02298134K)"]:::refereed
+  S42164["S42164 Ball-cover synthesis below 1.6415 T per qubit would give c_T › 0.014 (corrected constant)"]:::refereed
+  S42165["S42165 OAI26 Theorem 1.2 over C - spectral flats of every finite dimension exist (the unrefereed input of the Euclidean prices)"]:::refereed
   S42200["S42200 directional-degree certificate - if the k-th power of psi is at distance more than sqrt(1-(1-delta^2)^k) from J_(k,d) = span of s^(d+1) y over stabilizer s, then chi_delta(psi) ≥ k/d"]:::refereed
   S42201["S42201 a nonzero homogeneous sextic vanishes at every n-qubit stabilizer state, for every n (from the 6-copy anti-identity of Gross-Nezami-Walter)"]:::refereed
   S42202["S42202 Conj DD - for k = n^C and d = k / n^(2+eps), the k-th power of T^n is at distance at least n^(-l) from J_(k,d)"]:::open
@@ -3153,6 +3185,42 @@ graph LR
   S42204["S42204 the directional-degree certificate has no constant ceiling - J_(k,d) is a proper subspace whenever (d+1) log(1+(N-1)/k) › log |Stab_n|, so nonzero certificates exist with k/d up to (1-o(1)) (N-1)/ln|Stab_n|"]:::refereed
   S42205["S42205 Conj DD' - the least nonzero eigenvalue of the stabilizer fat-point frame sum_s Pi_(s^(d+1) Sym^(k-d-1)) is at least 2^(-c n (d+1)) with c ‹ log2(1/cos^2(pi/8)), at k = n^C, d = k / n^(2+eps)"]:::open
   S42206["S42206 reduction - Conjecture DD' (S42205, spectral gap of the stabilizer fat-point frame) implies Conjecture DD (S42202), by a frame bound with the stabilizer fidelity of T^n"]:::refereed
+  S42207["S42207 Conj DD-qp - for some k at most exp(C' ln^2 m) and k/d at least m^gamma, the k-th power of T^m is at distance at least exp(-c ln^2 m) from J_(k,d), with c + C'/2 ‹ (gamma-2)(gamma+2)/(8 ln 15)"]:::open
+  S42208["S42208 reduction - Conjecture DD-qp (S42207) implies S41800, via the directional-degree certificate and error reduction at depth growing like log m"]:::refereed
+  S42209["S42209 barrier - a product of m nonconstant forms that has degree at most d along every stabilizer direction has d ≥ m(N+1)/(2N); products of linear forms certify at most 2 in the directional-degree method"]:::refereed
+  S42210["S42210 barrier - a form of degree k with degree at most d along every stabilizer direction and k/d › 5/4 is not in the ordinary power I_S^(k-d) of the ideal of the stabilizer points"]:::refereed
+  S42211["S42211 the six-copy sextic is a constant-value witness at T^n - dist((T^n)^(6), J_(6,5)) ≥ (1/2) sqrt(2 - 2 (5/8)^n)"]:::refereed
+  S42212["S42212 capture upper bound - for an orthogonal splitting of psi into pieces in spans of R_j stabilizer states, dist^2(psi^k, J_(k,d)) ≤ prod_j Pr[Bin(k, |u_j|^2) ≤ d R_j]"]:::refereed
+  S42213["S42213 reduction - Conjecture DD (S42202) implies Conjecture DD-qp (S42207)"]:::refereed
+  S42214["S42214 a rank-2 three-qubit state with extent 12/5, so S_opt(k) ≥ (5/12) k^(log2(12/5)) and the rank-extent function is superlinear"]:::refereed
+  S42215["S42215 Exact stabilizer-code capture laws for W-towers, pure Dicke states and T^(x)n, and multi-code hull capture of W_m (corrects the remarks of S41560)"]:::refereed
+  S42216["S42216 Conj EXT_lin - n-qubit vectors of stabilizer rank at most n^(2+eps) have extent at most 2^(theta' n) with theta' ‹ log2(1/cos^2(pi/8))"]:::open
+  S42217["S42217 reduction - EXT_lin (S42216) implies S41800 at every constant error, via the fidelity bound F(w) ≥ (1-delta^2) 2^(-theta' n) for states of approximate rank at most n^(2+eps)"]:::refereed
+  S42218["S42218 reduction - EXT_gamma (S39565) implies EXT_lin (S42216) with eps = (1/gamma - 2)/2 and every theta' › 0"]:::refereed
+  S42219["S42219 Conj SRE_poly - the stabilizer Renyi moment is polynomial in the rank, Psi_2(f) ≥ chi(f)^(-29) / A"]:::open
+  S42220["S42220 reduction - a polynomial lower bound on the stabilizer Renyi moment Psi_q gives chi(T^n) ≥ 2^(lambda_q n / C); SRE_poly (S42219) gives the exact goal S41810"]:::refereed
+  S42221["S42221 Q SRE_poly - is the stabilizer Renyi moment polynomial in the rank, Psi_2(f) ≥ A^(-1) chi(f)^(-C) for some constants A and C"]:::open
+  S42222["S42222 the stabilizer Renyi moments are Lipschitz with an n-free constant, |Psi_q(v) - Psi_q(w)| ≤ 4q ||v - w||"]:::refereed
+  S42223["S42223 reduction - a positive answer to S42221 (Psi_2 polynomial in the rank) gives TE (S41583) with B = 2"]:::refereed
+  S42224["S42224 reduction - polynomial rank-extent (S42120) gives a positive answer to S42221 with degree 4C"]:::refereed
+  S42225["S42225 rank-two calibration of the stabilizer Renyi moment - normal form for rank-2 states, closed form for |0^r› + c|+^r›, and a complex phase giving Psi_2 ≤ chi^(-3.4010)"]:::refereed
+  S42260["S42260 barrier - the AND state, the check state |00›+|01›+|10› and the B(3,1) gadget each need four T states as single postselected-Clifford images, so gate-by-gate gadgets cannot lower the AND threshold 0.4104"]:::refereed
+  S42261["S42261 the weighted check state 2|00›+sqrt2|01›+sqrt2|10› is an output on two T states, and no vector with support {00,01,10} is an image of one"]:::refereed
+  S42262["S42262 Q CHECK - is a layer-dense subset of the ball B(K,t_K) accepted by a nondeterministic XOR-AND circuit with aK products and bK two-way checks, 0.056a+0.028b below 0.02298134-eps?"]:::open
+  S42263["S42263 Q CHECK implies Q DENSE with tau = 4a + 2b - two-way checks cost two T states each in the positive model"]:::refereed
+  S42264["S42264 counting bound with checks - m products and c two-way checks accept at most 3^m 2^c 2^r points of B(K,r); Q CHECK needs cost at least 0.014539 - 0.028 eps"]:::refereed
+  S42265["S42265 barrier - no vector with the support of the AND state or of the B(3,1) ball, with any weights, is an image of three T states"]:::refereed
+  S42740["S42740 Code plus one stabilizer state - projection size 2^{-(D'-m)} and the capture of T powers by C + span(s)"]:::refereed
+  S42741["S42741 SA_T for 3-dimensional stabilizer spans with a pair at distance at most 2, and delimited cases at distance 3, 4, 5"]:::refereed
+  S42742["S42742 SA_T for 3-dimensional spans of nearly orthogonal stabilizer triples (Gram bound)"]:::refereed
+  S42780["S42780 normal form - P_lambda^(x)l is a stabilizer image of T^(x)m iff T^(x)m projected on a stabilizer code with m-l generators decodes to a Clifford image of it; the squared Pauli spectrum test"]:::refereed
+  S42781["S42781 power states at block length 3 to 7 - m_3 ≥ 6, m_4 ≥ 7, m_5 ≥ 8, m_6 ≥ 9, m_7 ≥ 9 for every lambda outside the 5 stabilizer and 12 T-type values; no rate below 1.6415 at block length at most 4"]:::refereed
+  S42782["S42782 Q NOAM - is the amortised exact T-rate r(lambda) at least 2 for every lambda outside the 5 stabilizer and 12 T-type values (no amortisation of single-qubit power states)"]:::open
+  S42820["S42820 the compressed chain of S40641 can be chosen so that its span has extent at most (4/3)(L+1) - list-level ill-conditioning without span-level extent"]:::refereed
+  S42860["S42860 cluster bound - the capture of a sum of nearly orthogonal subspaces is at most the sum of their captures over lambda_min of the overlap matrix"]:::refereed
+  S42861["S42861 overlap of two stabilizer codes - ||P_C1 P_C2||^2 is 0 or 2^-(r_1 - rank H), H the part of G_1 commuting with G_2"]:::refereed
+  S42862["S42862 SA_T survives far sums - pieces with capture at most rho_j dim W_j F^n join to a span satisfying SA_T when lambda_min of the overlap matrix is at least the average rho; sums of far stabilizer codes"]:::refereed
+  S42863["S42863 SA_T in every dimension d for spans of pairwise far stabilizer states, d(d-1) max overlap ≤ (d - top)(1 - theta); distance 2 log2(d-1) + 3.3451 suffices"]:::refereed
   S0001 --> S0002
   S0001 --> S0003
   S0001 --> S0004
@@ -4123,7 +4191,10 @@ graph LR
   S0001 --> S0321
   S0004 --> S0321
   S0301 --> S0321
+  S0316 --> S0321
+  S0317 --> S0321
   S0318 --> S0321
+  S0326 --> S0321
   S0001 --> S0322
   S0004 --> S0322
   S0301 --> S0322
@@ -22034,7 +22105,10 @@ graph LR
   S0001 --> S32941
   S0004 --> S32941
   S0030 --> S32941
+  S0301 --> S32941
   S0316 --> S32941
+  S0326 --> S32941
+  S0373 --> S32941
   S32800 --> S32941
   S32803 --> S32941
   S0367 -.-> S32941
@@ -23023,7 +23097,7 @@ graph LR
   S0373 --> S33460
   S33120 --> S33460
   S33342 --> S33460
-  S33341 -.-> S33460
+  S33341 --> S33460
   S33344 -.-> S33460
   S33130 -.-> S33460
   S32892 -.-> S33460
@@ -23782,6 +23856,7 @@ graph LR
   S33681 -.-> S33980
   S0001 --> S34070
   S0373 --> S34070
+  S33342 --> S34070
   S33623 --> S34070
   S33920 --> S34070
   S33921 --> S34070
@@ -23792,13 +23867,16 @@ graph LR
   S33923 -.-> S34070
   S0317 -.-> S34070
   S0001 --> S34071
+  S0030 --> S34071
   S0316 --> S34071
   S0317 --> S34071
   S0326 --> S34071
+  S0373 --> S34071
   S33120 --> S34071
   S33460 --> S34071
   S33623 --> S34071
   S33920 --> S34071
+  S33921 --> S34071
   S34070 --> S34071
   S33923 -.-> S34071
   S33624 -.-> S34071
@@ -28909,6 +28987,7 @@ graph LR
   S38601 -.-> S38820
   S0001 --> S38850
   S0004 --> S38850
+  S38251 --> S38850
   S38641 -.-> S38850
   S38190 -.-> S38850
   S38251 -.-> S38850
@@ -31539,7 +31618,7 @@ graph LR
   S0001 --> S40889
   S2322 --> S40889
   S39561 --> S40889
-  S41001 --> S40889
+  S42129 --> S40889
   S0023 -.-> S40889
   S39404 -.-> S40889
   S40649 -.-> S40889
@@ -32016,7 +32095,7 @@ graph LR
   S2305 --> S41162
   S40642 --> S41162
   S41160 --> S41162
-  S41001 --> S41162
+  S42129 --> S41162
   S39565 -.-> S41162
   S40648 -.-> S41162
   S40888 -.-> S41162
@@ -32026,14 +32105,14 @@ graph LR
   S4456 --> S41163
   S4532 --> S41163
   S4541 --> S41163
-  S41001 --> S41163
+  S42129 --> S41163
   S40648 -.-> S41163
   S40885 -.-> S41163
   S40888 -.-> S41163
   S0001 --> S41164
   S3505 --> S41164
   S4532 --> S41164
-  S41001 --> S41164
+  S42129 --> S41164
   S40648 -.-> S41164
   S40888 -.-> S41164
   S41163 -.-> S41164
@@ -32449,7 +32528,7 @@ graph LR
   S0001 --> S41441
   S2300 --> S41441
   S41200 --> S41441
-  S41560 --> S41441
+  S42215 --> S41441
   S40920 -.-> S41441
   S41201 -.-> S41441
   S41202 -.-> S41441
@@ -32459,7 +32538,7 @@ graph LR
   S41447 -.-> S41441
   S0001 --> S41442
   S0004 --> S41442
-  S41560 --> S41442
+  S42215 --> S41442
   S41441 --> S41442
   S40926 -.-> S41442
   S41202 -.-> S41442
@@ -32476,7 +32555,7 @@ graph LR
   S4300 --> S41443
   S37385 --> S41443
   S41200 --> S41443
-  S41560 --> S41443
+  S42215 --> S41443
   S41441 --> S41443
   S0046 -.-> S41443
   S0351 -.-> S41443
@@ -32493,7 +32572,7 @@ graph LR
   S40683 --> S41444
   S40923 --> S41444
   S41200 --> S41444
-  S41560 --> S41444
+  S42215 --> S41444
   S41441 --> S41444
   S38297 -.-> S41444
   S40447 -.-> S41444
@@ -32522,7 +32601,7 @@ graph LR
   S2305 --> S41447
   S39060 --> S41447
   S4300 --> S41447
-  S41560 --> S41447
+  S42215 --> S41447
   S41441 --> S41447
   S41444 --> S41447
   S41203 -.-> S41447
@@ -33185,17 +33264,91 @@ graph LR
   S41673 -.-> S42040
   S41819 -.-> S42040
   S41670 -.-> S42040
+  S4550 -.-> S42040
+  S41560 -.-> S42040
   S0040 --> S42041
-  S42040 --> S42041
+  S4550 --> S42041
   S41673 -.-> S42041
   S41819 -.-> S42041
   S41671 -.-> S42041
+  S42040 -.-> S42041
   S0001 --> S42042
   S0040 --> S42042
   S41819 --> S42042
   S42041 --> S42042
   S41673 -.-> S42042
   S42040 -.-> S42042
+  S4550 -.-> S42042
+  S0001 --> S42043
+  S0040 --> S42043
+  S41673 -.-> S42043
+  S41670 -.-> S42043
+  S41819 -.-> S42043
+  S42044 -.-> S42043
+  S0001 --> S42044
+  S0040 --> S42044
+  S41673 -.-> S42044
+  S41670 -.-> S42044
+  S41819 -.-> S42044
+  S42043 -.-> S42044
+  S0001 --> S42045
+  S0040 --> S42045
+  S41673 -.-> S42045
+  S41670 -.-> S42045
+  S42043 -.-> S42045
+  S42044 -.-> S42045
+  S41819 -.-> S42045
+  S42041 -.-> S42045
+  S42046 -.-> S42045
+  S0001 --> S42046
+  S42045 --> S42046
+  S41673 -.-> S42046
+  S42044 -.-> S42046
+  S42043 -.-> S42046
+  S0001 --> S42047
+  S0300 --> S42047
+  S42163 --> S42047
+  S42161 -.-> S42047
+  S42164 -.-> S42047
+  S42084 -.-> S42047
+  S42052 -.-> S42047
+  S42049 -.-> S42047
+  S41810 -.-> S42047
+  S0001 --> S42048
+  S42047 --> S42048
+  S42089 --> S42048
+  S42049 -.-> S42048
+  S42161 -.-> S42048
+  S0001 --> S42049
+  S42047 --> S42049
+  S42052 --> S42049
+  S42163 --> S42049
+  S42161 -.-> S42049
+  S42050 -.-> S42049
+  S41810 -.-> S42049
+  S0001 --> S42050
+  S42047 --> S42050
+  S42052 -.-> S42050
+  S42049 -.-> S42050
+  S42161 -.-> S42050
+  S41810 -.-> S42050
+  S42047 --> S42051
+  S42049 -.-> S42051
+  S42164 -.-> S42051
+  S42050 ==> S42051
+  S42051 ==> S41810
+  S0001 --> S42052
+  S42047 --> S42052
+  S42089 --> S42052
+  S42048 -.-> S42052
+  S42049 -.-> S42052
+  S42161 -.-> S42052
+  S0001 --> S42053
+  S42047 --> S42053
+  S42052 --> S42053
+  S42050 -.-> S42053
+  S42049 -.-> S42053
+  S42051 -.-> S42053
   S0001 --> S42080
   S0040 --> S42080
   S41583 -.-> S42080
@@ -33227,6 +33380,105 @@ graph LR
   S41584 -.-> S42083
   S41583 ==> S42083
   S42083 ==> S42080
+  S0001 --> S42084
+  S42161 -.-> S42084
+  S42163 -.-> S42084
+  S42164 -.-> S42084
+  S42085 -.-> S42084
+  S42086 -.-> S42084
+  S41810 -.-> S42084
+  S0001 --> S42085
+  S0300 --> S42085
+  S42163 --> S42085
+  S42161 -.-> S42085
+  S42164 -.-> S42085
+  S42084 ==> S42085
+  S42085 ==> S41810
+  S42084 -.-> S42086
+  S42087 -.-> S42086
+  S42088 -.-> S42086
+  S42161 -.-> S42086
+  S41810 -.-> S42086
+  S0001 --> S42087
+  S0302 -.-> S42087
+  S42085 -.-> S42087
+  S42088 -.-> S42087
+  S42086 ==> S42087
+  S42087 ==> S42084
+  S42086 -.-> S42088
+  S42087 -.-> S42088
+  S42084 -.-> S42088
+  S42161 -.-> S42088
+  S42088 --> S42089
+  S42084 -.-> S42089
+  S42085 -.-> S42089
+  S42086 -.-> S42089
+  S42161 -.-> S42089
+  S42088 --> S42090
+  S42163 --> S42090
+  S42086 -.-> S42090
+  S42262 -.-> S42090
+  S42264 -.-> S42090
+  S42084 -.-> S42090
+  S42087 -.-> S42090
+  S42263 -.-> S42090
+  S42088 --> S42091
+  S42163 --> S42091
+  S42086 -.-> S42091
+  S42262 -.-> S42091
+  S42090 -.-> S42091
+  S42264 -.-> S42091
+  S42084 -.-> S42091
+  S42087 -.-> S42091
+  S42263 -.-> S42091
+  S42093 -.-> S42091
+  S0001 --> S42092
+  S42260 --> S42092
+  S42261 -.-> S42092
+  S42265 -.-> S42092
+  S42093 -.-> S42092
+  S42084 -.-> S42092
+  S42091 --> S42093
+  S42092 --> S42093
+  S42088 --> S42093
+  S42163 --> S42093
+  S42084 -.-> S42093
+  S42086 -.-> S42093
+  S42262 -.-> S42093
+  S42263 -.-> S42093
+  S42089 -.-> S42093
+  S42087 -.-> S42093
+  S42260 -.-> S42093
+  S42260 --> S42094
+  S42084 -.-> S42094
+  S42089 -.-> S42094
+  S42261 -.-> S42094
+  S42265 -.-> S42094
+  S42086 -.-> S42094
+  S42262 -.-> S42094
+  S42095 -.-> S42094
+  S42096 -.-> S42094
+  S42097 -.-> S42094
+  S42260 --> S42095
+  S42261 --> S42095
+  S42094 -.-> S42095
+  S42096 -.-> S42095
+  S42084 -.-> S42095
+  S42265 -.-> S42095
+  S42094 --> S42096
+  S42088 --> S42096
+  S42089 --> S42096
+  S42163 --> S42096
+  S42084 -.-> S42096
+  S42085 -.-> S42096
+  S42095 -.-> S42096
+  S42091 -.-> S42096
+  S42260 -.-> S42096
+  S42095 --> S42097
+  S42260 --> S42097
+  S42094 -.-> S42097
+  S42096 -.-> S42097
+  S42084 -.-> S42097
   S0001 --> S42120
   S2301 --> S42120
   S39565 -.-> S42120
@@ -33292,6 +33544,78 @@ graph LR
   S39565 -.-> S42128
   S40760 -.-> S42128
   S41402 -.-> S42128
+  S0001 --> S42129
+  S2300 --> S42129
+  S2322 --> S42129
+  S3505 --> S42129
+  S4271 --> S42129
+  S4541 --> S42129
+  S39561 --> S42129
+  S41001 -.-> S42129
+  S40886 -.-> S42129
+  S40648 -.-> S42129
+  S40888 -.-> S42129
+  S39784 -.-> S42129
+  S40889 -.-> S42129
+  S0001 --> S42130
+  S0004 --> S42130
+  S0040 --> S42130
+  S0062 --> S42130
+  S2305 --> S42130
+  S39060 --> S42130
+  S40923 --> S42130
+  S41321 -.-> S42130
+  S41204 -.-> S42130
+  S41205 -.-> S42130
+  S41207 -.-> S42130
+  S40447 -.-> S42130
+  S40680 -.-> S42130
+  S41081 -.-> S42130
+  S0001 --> S42131
+  S0004 --> S42131
+  S0030 --> S42131
+  S0040 --> S42131
+  S2300 --> S42131
+  S40689 --> S42131
+  S40800 --> S42131
+  S41081 -.-> S42131
+  S40925 -.-> S42131
+  S40926 -.-> S42131
+  S40927 -.-> S42131
+  S40803 -.-> S42131
+  S41207 -.-> S42131
+  S0001 --> S42132
+  S0040 --> S42132
+  S42205 -.-> S42132
+  S39565 -.-> S42132
+  S42120 -.-> S42132
+  S2305 -.-> S42132
+  S2301 -.-> S42132
+  S42125 -.-> S42132
+  S0001 --> S42133
+  S0040 --> S42133
+  S42134 --> S42133
+  S42206 -.-> S42133
+  S42202 -.-> S42133
+  S39565 -.-> S42133
+  S42205 ==> S42133
+  S42133 ==> S42132
+  S0001 --> S42134
+  S0040 --> S42134
+  S42200 --> S42134
+  S42205 -.-> S42134
+  S42206 -.-> S42134
+  S42132 -.-> S42134
+  S42202 -.-> S42134
+  S0001 --> S42135
+  S0040 --> S42135
+  S2301 --> S42135
+  S42120 -.-> S42135
+  S42125 -.-> S42135
+  S2305 -.-> S42135
+  S42133 -.-> S42135
+  S39565 ==> S42135
+  S42135 ==> S42132
   S0001 --> S42160
   S41561 --> S42160
   S41567 --> S42160
@@ -33379,6 +33703,237 @@ graph LR
   S42203 -.-> S42206
   S42205 ==> S42206
   S42206 ==> S42202
+  S0001 --> S42207
+  S42200 --> S42207
+  S42202 -.-> S42207
+  S42208 -.-> S42207
+  S41800 -.-> S42207
+  S0001 --> S42208
+  S0040 --> S42208
+  S42200 --> S42208
+  S41581 --> S42208
+  S41577 --> S42208
+  S42203 -.-> S42208
+  S42202 -.-> S42208
+  S42207 ==> S42208
+  S42208 ==> S41800
+  S0001 --> S42209
+  S42200 --> S42209
+  S42202 -.-> S42209
+  S42002 -.-> S42209
+  S42210 -.-> S42209
+  S0001 --> S42210
+  S42200 --> S42210
+  S42201 --> S42210
+  S42202 -.-> S42210
+  S42209 -.-> S42210
+  S0001 --> S42211
+  S42200 --> S42211
+  S42201 --> S42211
+  S42202 -.-> S42211
+  S0001 --> S42212
+  S0040 --> S42212
+  S42200 --> S42212
+  S42202 -.-> S42212
+  S42205 -.-> S42212
+  S42200 --> S42213
+  S42203 -.-> S42213
+  S42208 -.-> S42213
+  S42202 ==> S42213
+  S42213 ==> S42207
+  S0001 --> S42214
+  S2301 --> S42214
+  S42120 -.-> S42214
+  S42122 -.-> S42214
+  S39565 -.-> S42214
+  S42124 -.-> S42214
+  S0001 --> S42215
+  S0004 --> S42215
+  S0040 --> S42215
+  S2300 --> S42215
+  S4090 --> S42215
+  S41160 --> S42215
+  S41560 -.-> S42215
+  S0062 -.-> S42215
+  S39060 -.-> S42215
+  S41321 -.-> S42215
+  S4300 -.-> S42215
+  S4550 -.-> S42215
+  S41443 -.-> S42215
+  S41444 -.-> S42215
+  S42040 -.-> S42215
+  S0001 --> S42216
+  S2301 --> S42216
+  S39565 -.-> S42216
+  S42125 -.-> S42216
+  S42120 -.-> S42216
+  S42124 -.-> S42216
+  S2305 -.-> S42216
+  S41811 -.-> S42216
+  S0001 --> S42217
+  S0040 --> S42217
+  S2301 --> S42217
+  S2305 -.-> S42217
+  S41811 -.-> S42217
+  S42206 -.-> S42217
+  S42216 ==> S42217
+  S42217 ==> S41800
+  S0001 --> S42218
+  S2301 --> S42218
+  S42121 -.-> S42218
+  S42126 -.-> S42218
+  S42217 -.-> S42218
+  S39565 ==> S42218
+  S42218 ==> S42216
+  S0001 --> S42219
+  S41400 --> S42219
+  S42122 -.-> S42219
+  S42120 -.-> S42219
+  S41166 -.-> S42219
+  S41401 -.-> S42219
+  S41480 -.-> S42219
+  S41810 -.-> S42219
+  S0001 --> S42220
+  S41400 --> S42220
+  S42122 -.-> S42220
+  S42123 -.-> S42220
+  S41167 -.-> S42220
+  S41401 -.-> S42220
+  S42219 ==> S42220
+  S42220 ==> S41810
+  S0001 --> S42221
+  S41400 --> S42221
+  S42120 -.-> S42221
+  S41166 -.-> S42221
+  S41401 -.-> S42221
+  S41480 -.-> S42221
+  S41583 -.-> S42221
+  S41800 -.-> S42221
+  S41400 --> S42222
+  S42221 -.-> S42222
+  S42223 -.-> S42222
+  S41165 -.-> S42222
+  S0001 --> S42223
+  S0040 --> S42223
+  S4550 --> S42223
+  S41400 --> S42223
+  S42222 --> S42223
+  S41584 -.-> S42223
+  S42121 -.-> S42223
+  S41800 -.-> S42223
+  S42221 ==> S42223
+  S42223 ==> S41583
+  S2301 --> S42224
+  S41400 --> S42224
+  S41480 --> S42224
+  S39565 -.-> S42224
+  S42121 -.-> S42224
+  S42223 -.-> S42224
+  S42120 ==> S42224
+  S42224 ==> S42221
+  S0001 --> S42225
+  S41400 --> S42225
+  S41480 -.-> S42225
+  S42219 -.-> S42225
+  S42220 -.-> S42225
+  S41166 -.-> S42225
+  S41401 -.-> S42225
+  S0001 --> S42260
+  S42084 -.-> S42260
+  S42086 -.-> S42260
+  S42087 -.-> S42260
+  S42088 -.-> S42260
+  S42161 -.-> S42260
+  S0001 --> S42261
+  S42260 --> S42261
+  S42087 -.-> S42261
+  S42260 -.-> S42261
+  S42263 -.-> S42261
+  S42086 --> S42262
+  S42084 -.-> S42262
+  S42087 -.-> S42262
+  S42088 -.-> S42262
+  S42263 -.-> S42262
+  S42264 -.-> S42262
+  S42087 --> S42263
+  S42261 --> S42263
+  S42085 -.-> S42263
+  S42086 -.-> S42263
+  S42264 -.-> S42263
+  S42262 ==> S42263
+  S42263 ==> S42084
+  S42088 --> S42264
+  S42262 -.-> S42264
+  S42263 -.-> S42264
+  S42086 -.-> S42264
+  S42260 --> S42265
+  S42086 -.-> S42265
+  S42087 -.-> S42265
+  S42261 -.-> S42265
+  S0001 --> S42740
+  S42042 --> S42740
+  S41673 -.-> S42740
+  S4550 -.-> S42740
+  S42040 -.-> S42740
+  S0001 --> S42741
+  S4550 --> S42741
+  S41819 --> S42741
+  S42041 --> S42741
+  S42042 --> S42741
+  S42740 --> S42741
+  S41673 -.-> S42741
+  S41670 -.-> S42741
+  S0001 --> S42742
+  S41819 --> S42742
+  S41673 -.-> S42742
+  S42741 -.-> S42742
+  S41670 -.-> S42742
+  S0001 --> S42780
+  S42047 --> S42780
+  S42053 --> S42780
+  S42050 -.-> S42780
+  S42781 -.-> S42780
+  S42089 -.-> S42780
+  S42780 --> S42781
+  S42053 --> S42781
+  S42047 --> S42781
+  S42050 -.-> S42781
+  S42049 -.-> S42781
+  S42051 -.-> S42781
+  S42782 -.-> S42781
+  S42047 --> S42782
+  S42050 -.-> S42782
+  S42049 -.-> S42782
+  S42781 -.-> S42782
+  S42053 -.-> S42782
+  S42052 -.-> S42782
+  S0001 --> S42820
+  S2301 --> S42820
+  S3505 --> S42820
+  S40641 --> S42820
+  S42216 -.-> S42820
+  S42120 -.-> S42820
+  S40640 -.-> S42820
+  S2301 -.-> S42820
+  S41673 -.-> S42860
+  S42862 -.-> S42860
+  S0001 --> S42861
+  S42860 -.-> S42861
+  S42862 -.-> S42861
+  S4550 --> S42862
+  S42860 --> S42862
+  S42861 --> S42862
+  S41673 -.-> S42862
+  S42041 -.-> S42862
+  S41819 -.-> S42862
+  S42863 -.-> S42862
+  S41819 --> S42863
+  S42860 --> S42863
+  S42861 --> S42863
+  S42862 --> S42863
+  S41673 -.-> S42863
+  S42042 -.-> S42863
+  S41670 -.-> S42863
   classDef refereed fill:#b7e4b7,stroke:#2e7d32,color:#000
   classDef proved fill:#bcd8f5,stroke:#1565c0,color:#000
   classDef claimed fill:#fff3b0,stroke:#b08900,color:#000
