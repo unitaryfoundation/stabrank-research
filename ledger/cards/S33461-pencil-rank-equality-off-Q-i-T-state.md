@@ -3,14 +3,14 @@ id: S33461
 aliases: [S33461]
 kind: proposition
 title: chi((|0> + t|1>) (x) W_b) = sigma(b) for every t outside Q(i) and every b; in particular for the T state, which is a worst case among one-qubit magic states next to W_b
-status: proved
+status: refereed
 priority: normal
 date: 2026-11-21
 round: attacks/round52-first-rungs
 uses: [S0001, S0335, S33342, S33460]
 related: [S33344, S33120, S33130, S32893, S33126]
 proofs: [attacks/round52-first-rungs/27-referee-17.md]
-referees: []
+referees: [attacks/auto-S33460-referee-pencil-rank/referees.md#01-referee-s33460-s33461]
 superseded_by:
 tags: [W-state, magic-qubit, genericity, T-state]
 lean:
@@ -33,3 +33,4 @@ Sharpens the field in [[S33342]](a) from $\mathbb Q(\zeta_8)$ to $\mathbb Q(i)$,
 
 - 2026-11-21 created in round 52 by referee line 27 (check of line 17).
 - 2026-11-22 adopted into the ledger from round 52 (`attacks/round52-first-rungs/`). proved by a round-52 referee line; no independent referee yet.
+- 2026-12-02 refereed by agent E's fresh referee (claim S33460, PR 48): `01-referee-S33460-S33461.md`, verdict Correct on every clause, including the $\mathbb Q(i)$-rationality step and $e^{i\pi/4}\notin\mathbb Q(i)$.
