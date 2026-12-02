@@ -54,7 +54,9 @@ $a_j=(|0\rangle+e^{i\varphi}|1\rangle)/\sqrt2$ with $\varphi\in\{\pm\frac\pi4,\p
 $P_j\in\{I,X,Y,Z\}$ up to phase ($Z$ sends $\frac\pi4\mapsto-\frac{3\pi}4$, $X$ sends $\varphi\mapsto-\varphi$ up to phase).
 Conversely each such product has $\Xi=\Xi_{T^{\otimes n}}$ (a Pauli conjugation only flips signs of $\langle P\rangle$).
 Hence $\{f:\Xi_f=\Xi_{T^{\otimes n}}\}=\{(\bigotimes_jP_j)T^{\otimes n}\}$ up to phases, and $\chi^\Xi_0(T^{\otimes n})=\chi(T^{\otimes n})$
-since Paulis are Cliffords and preserve $\chi$ ([[S0001]]). Numerical check: for $n=2$ exactly 16 of the 256
+since a Pauli string $Q$ is invertible and maps stabilizer states bijectively to stabilizer states, so
+$\chi(Q\psi)=\chi(\psi)$ with $\chi$ as in [[S0001]]. (Referee remark: the TV bound sharpens to
+$\sqrt{1-|\langle v|w\rangle|^4}$ by keeping $\|\rho+\sigma\|_F^2=2+2|\langle v|w\rangle|^2$; not needed.) Numerical check: for $n=2$ exactly 16 of the 256
 sign patterns $s_P$ make $2^{-2}\sum_Ps_P|\langle P\rangle_T|P$ positive semidefinite, all of product form
 (`sign_patterns.py`; $\mathrm{tr}\rho_s=\mathrm{tr}\rho_s^2=1$ for every pattern, so PSD is equivalent to pure).
 
@@ -71,7 +73,8 @@ $K_\ell=\frac74\,56^{\ell/2}15^{\ell(\ell-1)/2-\ell^2}$. Since $\ell>C$, $K_\ell
 nonincreasing in $\delta$ (a larger error allows more spans), so
 $\chi_{1/4}(T^{\otimes n})\ge\frac12\chi_{\delta_\ell}(T^{\otimes m})\ge\frac12\chi_{m^{-C}/\sqrt2}(T^{\otimes m})\ge\frac12m^{2+\epsilon}$.
 
-Step 3 (all $n$). For $n\ge15^\ell\max(m_0,m_1)$ put $m=\lfloor n/15^\ell\rfloor$ and $n'=15^\ell m\le n$. By monotonicity in
+Step 3 (all $n$). For $n\ge15^\ell\max(m_0,m_1,2)$ put $m=\lfloor n/15^\ell\rfloor$ and $n'=15^\ell m\le n$; then
+$m\ge\max(m_0,m_1)$, and $m\ge n/(2\cdot15^\ell)$ since $\lfloor x\rfloor\ge x/2$ for $x\ge1$. By monotonicity in
 the number of qubits ([[S41577]]), $\chi_{1/4}(T^{\otimes n})\ge\chi_{1/4}(T^{\otimes n'})\ge\frac12m^{2+\epsilon}\ge\frac12\big(\frac n{2\cdot15^\ell}\big)^{2+\epsilon}$,
 which is at least $n^{2+\epsilon/2}$ for large $n$. This is S41800 with $\delta=\frac14$ and exponent $\epsilon/2$. $\square$
 
