@@ -31,4 +31,8 @@ barrier for this family of methods.
 
 ## Log
 
-- 2026-12-02 run 10: claimed.
+- 2026-12-02 run 10: claimed (draft PR 81).
+  `01-halving.md`: syndrome-splitting lemma (cancellation-free) and Gershgorin leaves.
+  `02-first-tests.md`: chains cost quasi-polynomially; the AND-pair family costs about $2^{n/2}$
+  with Gershgorin leaves although it looks benign, so the leaf (conditioning) is the obstruction.
+  Next: heavy-Pauli dichotomy aimed at the weaker bound $\xi\le\mathrm{poly}(t)2^{n/2}$.
