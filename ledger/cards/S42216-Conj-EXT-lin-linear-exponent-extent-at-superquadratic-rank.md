@@ -27,17 +27,19 @@ Let $\theta=\log_2(1/\cos^2\frac\pi8)$ and let $\xi$ be the stabilizer extent of
 
 A qubit-dependent weakening of [[S39565]] (EXT_gamma) that still reaches the goal.
 - It implies [[S41800]] at every constant error ([[S42217]]), by the fidelity argument of [[S2305]]: $T^{\otimes n}$ has stabilizer fidelity $2^{-\theta n}$.
-- It is implied by [[S39565]] ([[S42218]]), hence also by [[S42120]] (through [[S42121]]) and by [[S42125]] (through [[S42126]]).
+- It is implied by [[S39565]] ([[S42218]]), hence also by a positive answer to [[S42120]] (through [[S42121]]) and by [[S42125]] (through [[S42126]]).
 
 What it asks. Every $n$-qubit vector has $\xi(v)\le2^n\|v\|^2$, from the computational basis. At rank $n^{2+\epsilon}$, [[S2301]] gives only $2^{12\sqrt{k\log_2(2k)}}>2^n$, so the trivial bound is the best one carded there. EXT_lin asks to beat it by a constant factor below $\theta\approx0.2285$ in the exponent.
 
 Comparison with [[S42125]] (MESO). Write $M(t,d)$ for the worst extent ratio of rank-$t$ vectors on $d$ qubits, as in the square-rank transfer [[S42124]]. MESO is $M(d^{2-\epsilon},d)\le2^{Cd^{1-\epsilon}}$, below the square; EXT_lin is $M(d^{2+\epsilon},d)\le2^{\theta'd}$, above it.
 
+Equivalent capture form (norm duality, noted by referee A of [[S42217]]): with $k=\lfloor n^{2+\epsilon}\rfloor$, EXT_lin at size $n$ says $\mathrm{cap}_k(w)\le2^{\theta'n}F(w)$ for every unit $w$. That is the qubit-dependent form of [[S2305]](1). Necessarily $\theta'>0$, since $\xi(v)\ge\|v\|^2$.
+
 Not refuted by any known example. A counterexample needs a vector of rank $k$ on about $k^{1/(2+\epsilon)}$ qubits with extent $2^{\Omega(k^{1/(2+\epsilon)})}$, so a superpolynomial lower bound on $\mathcal S_{\rm opt}$. The carded lower bounds are polynomial (Description of [[S39565]]).
 
 ## Evidence
 
-`attacks/auto-S42216-linear-extent/01-reductions.md`.
+`attacks/auto-S42216-linear-extent/README.md#01-reductions`.
 
 ## History
 
